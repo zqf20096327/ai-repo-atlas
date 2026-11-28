@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/NVIDIA/jaxpp) · 组织维护
 
-**面向 JAX 的 MPMD 流水线并行库，用于大规模 LLM 训练**
+**面向 JAX 用户的 LLM 大规模训练 MPMD 流水线并行库**
 
-NVIDIA 维护的 JAX 扩展库，通过 mark_stage_end(layer) 注解与 @mpmd_jit_with_loop 装饰器，将 JAX 计算自动拆分为多个独立 jit 并分发到不同设备的 SPMD 模块，实现 MPMD 流水线并行，面向大规模 LLM 训练场景。支持多节点部署（需各节点安装，用 jax.distributed.initialize 初始化，也可配合 Ray），提供 MpmdMesh 包装 JAX Mesh。提供开发/测试 Docker 容器，已在 MaxText 若干模型上测试；API 当前不稳定且暂不接受 PR。
+JaxPP 是一个 JAX 扩展库，通过用户注解 `mark_stage_end(layer)` 与装饰器 `@mpmd_jit_with_loop` 实现 MPMD 流水线并行：自动将 JAX 计算切分为多个 SPMD 模块，分别 jit 并分发到不同设备。核心抽象为 `MpmdMesh`（包装标准 JAX Mesh 指定 mpmd 维度）。支持单节点与多节点运行（每个进程一个参与者，用 `jax.distributed.initialize()` 初始化），提供 `scripts/jax-run` 分配进程与 GPU，提供开发/测试 Docker 容器，并已集成到 MaxText 分支做基准测试。API 尚不稳定且不接受外部 PR，README 自述处于活跃开发中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 维护的 JAX 扩展库，通过 mark_stage_end(layer) 注解与 @mpmd_ji
 
 ## 能力要点
 
-- mark_stage_end 注解 + @mpmd_jit_with_loop 装饰器实现自动计算拆分
-- 多节点并行部署支持，不绑定特定集群启动器（可用 Ray 等）
-- 提供基于 CUDA 13 的开发/测试 Docker 容器与多测试套件
-- 已在 MaxText 多个模型上测试并集成为其 fork
+- 通过注解与装饰器实现 MPMD 流水线并行，自动切分 JAX 计算为多个 SPMD 模块
+- MpmdMesh 包装标准 JAX Mesh 指定并行维度
+- 提供开发与测试用 Docker 容器（基于 NVIDIA CUDA 13.2 镜像）
+- 不依赖特定集群启动器，兼容 Ray 等编排环境
 
 ## 适用场景
 
-- JAX 训练代码中添加流水线并行以训练大模型
-- 多节点多 GPU 环境下做 MPMD 并行训练
-- 为 Flax 模块（如 BERT 类配置）划分流水线阶段
+- 对大规模 LLM 训练做流水线并行切分
+- 在多 GPU/多节点 JAX 环境中运行并行训练任务
+- 基于 MaxText 模型做并行训练基准测试
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ NVIDIA 维护的 JAX 扩展库，通过 mark_stage_end(layer) 注解与 @mpmd_ji
 
 > L3: JaxPP is a JAX library enabling Multiple-Program Multiple-Data (MPMD)
 > L7: JaxPP automatically splits JAX computations into multiple SPMD modules that
-> L195: JaxPP has been tested with several models from MaxText.
+> L14: JaxPP is under active development, and its APIs are currently unstable and subject to change.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `ca97f969828b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a3d5e040beb5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 106 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
-**合成数据驱动的深度研究训练工厂，含 Discord 编排 Claude Code 的机器人**
+**合成数据与 RL 训练工厂：生成任务、跑 agent、评测并回喂训练**
 
-定位为合成数据游乐场/工厂：生成深度研究任务、经 agent 执行、用 BenchFlow 评测轨迹并回灌 RL/LoRA 训练，共八个分区（任务生成、评测、agent 循环、工具服务、RL/SFT 训练、编排与基础设施）。README 详述其中 Delulu 编排器：Discord 机器人将用户请求派发到 Modal 临时沙箱中运行 Claude Code，会话状态持久化在 Modal Volume 上支持 --continue 续聊，OAuth 凭据不经宿主机落盘。需要 Discord/Modal/Claude 订阅账号，机器人进程本身约 50MB 内存，可用 Docker 部署到低配 VPS。
+一个合成数据实验场，按八个分区组织：深度研究任务生成、BenchFlow agentic 评测、共享 agent 循环库、搜索工具 HTTP 服务、slime RL 训练配方、LoRA+PEFT SFT 配方、Delulu 编排器与基础设施平台。主干链路为 datagen → eval → RL training，共享 libs/dr_agent。Delulu 是 Discord 机器人，把 Claude Code 任务派发到 Modal 临时沙箱执行，会话状态持久在 Modal Volume 上，机器人本体极轻量、仅需 Python+Docker 宿主。README 详述 Delulu 与 LoRA-Instruct 两个分区的部署步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 合成任务生成→agent 执行→评测→RL/LoRA 训练的闭环流水线
-- Delulu：Discord @提及触发 Modal 沙箱内运行 Claude Code，线程内自动续会话
-- Claude OAuth 凭据仅存于 Modal Secret 与 Volume，宿主机不落盘
-- 支持 /commit 将工作区成果推送回 GitHub
+- 合成任务生成→评测→RL 训练的闭环主干链路
+- Delulu：Discord 机器人派发 Claude Code 到 Modal 临时沙箱，支持 --continue 会话续接
+- OAuth 凭证仅存于 Modal Secret 与 Volume，宿主机不落盘
+- 含 LoRA+PEFT SFT 与 slime RL 两种训练配方
 
 ## 适用场景
 
-- 在 Discord 里通过对话让 Claude Code 完成任务并延续上下文
-- 批量生成深度研究合成任务并评测 agent 轨迹
-- 用 RL 或 LoRA SFT 配方将评测信号回灌训练模型
+- 搭建深度研究任务的合成数据生成与 agent 评测流水线
+- 通过 Discord 让 Claude Code 在隔离沙箱中执行任务并续接会话
+- 在消费级流程中对开源模型做 LoRA 指令微调实验
 
 ## 场景标签
 
-`编码 Agent` `模型评测` `微调` · 领域:编码与开发
+`模型评测` `微调` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L10: factory for **manufacturing synthetic data to push AI further** — generate tasks,
+> L22: |RL training|`training/rl_deepresearch`|slime RL recipe|
 > L27: The deep-research loop is the spine: `data/datagen` → `eval` → `training/rl_deepresearch`,
-> L35: Discord bot that dispatches Claude Code tasks to ephemeral Modal Sandboxes.
-> L41: 3. Bot dispatches the task to a Modal Sandbox (ephemeral container with Claude Code installed)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `6ed5b7922116` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `0e67fd2d802f` · [字段定义](../../DATASET.md)*

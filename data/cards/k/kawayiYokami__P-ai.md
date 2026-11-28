@@ -2,9 +2,9 @@
 
 ⭐ 109 · Rust · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/kawayiYokami/P-ai) · [官网](https://github.com/kawayiYokami/P-ai) · 个人维护 · 中文 README
 
-**开箱即用的桌面 AI 助理：长期任务、记忆与高并发工作区自动化**
+**开箱即用的自我成长型桌面 AI 助理，面向长期任务与记忆**
 
-基于 Tauri 2 + Rust + Vue 3 的桌面 AI 工作系统，围绕会话、任务、记忆、人格组织、工具与审查构建，定位为非聊天客户端的完整桌面系统。功能包括全局热键召唤、语音唤醒、多会话并行、多人格父子组织、远程会话（微信/飞书/钉钉/OneBot）、长对话压缩归档记忆、LLM 执行操作脚本控制电脑、MCP 与技能自主管理、工具执行审查链。数据全部本地存储，API key 不经中转服务器。提供 Windows/Linux/macOS 安装包与便携版。
+以 Tauri 2 + Rust（tokio 异步并发）+ Vue 3 构建的桌面 AI 工作系统，围绕对话、任务、长期记忆、人格组织、工具审查与远程消息组织；同一聊天运行时亦可通过浏览器与 VS Code 侧边栏使用。支持多人格独立配置与父子组织关系、本地多 Agent 群聊、经微信/飞书/钉钉/OneBot 等协议的远程会话、动态压缩长对话、工具执行审查链与多角度代码审查。数据全部本地存储，无中间服务器；应用内自动更新目前仅覆盖 Windows。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- LLM 可执行操作脚本控制电脑，支持 MCP/技能/人格自主管理
-- 长对话动态压缩归档，会话可持续保持上下文
-- 远程会话支持微信、飞书、钉钉、OneBot 等协议
-- 工具执行与代码变更多角度 AI 审查，工具修改可回滚
+- 多人格独立配置与父子组织关系，本地会话支持多 Agent 群聊
+- 远程会话支持微信、飞书、钉钉、OneBot、QQ 公众等协议
+- 长对话动态压缩归档，单会话可持续进行；工具执行含审查链
+- Windows/Linux/macOS 提供安装包或便携版，API key 与数据均本地存储
 
 ## 适用场景
 
-- 长期运行编程、爬虫、论文分析等持续性任务
-- 通过微信等远程渠道让 AI 持续产出内容或监控信息
-- 本地数据全自管、可从 U 盘便携运行
+- 让 AI 在桌面持续执行编程、爬虫等长时任务并自主委托
+- 通过微信远程联系人让 AI 产出内容并持续运营
+- 同时运行数十个会话监控多个在线渠道
+- 基于本地记忆长期使用，让 AI 逐步理解个人工作习惯
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `编码 Agent` `网页抓取` · 领域:效率与自动化
+`AI 助手` `多智能体` `网页抓取` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: > **A self-growing desktop AI work system — ready-to-use, with agent delegation, long-term memory, tool review, MCP
 > L14: PAI is an actively evolving desktop AI work system. It is not a chat client — it is a complete desktop system organ
+> L90: - Developers who want AI truly embedded in their desktop workflow
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `0571df93dab0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d68a9fcb9efd` · [字段定义](../../DATASET.md)*

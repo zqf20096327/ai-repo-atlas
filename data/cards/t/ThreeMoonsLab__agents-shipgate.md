@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThreeMoonsLab/agents-shipgate) · [官网](https://threemoonslab.com/agents-shipgate/) · 组织维护
 
-**本地静态审查 AI agent 权限变更的合并门禁 CLI 与 GitHub Action**
+**AI 生成的 agent 能力变更的确定性合并门禁 CLI 与 GitHub Action**
 
-开源 CLI 与 GitHub Action，在合并前对 AI 生成的 agent 能力变更做本地静态 Tool-Use Readiness 审查：读取 MCP、OpenAPI、OpenAI Agents SDK、Anthropic Messages API、Google ADK、LangChain/LangGraph、CrewAI、Codex 配置、n8n 等工件，输出确定性的差异报告与合并裁决（blocked/需人工）。默认无 manifest 可直接对比 PR 中的权限与配置变更；不执行 agent、不调用工具/LLM、不联网。自身声明处于 advisory 阶段，静态分析无法枚举动态构建的工具面时返回 insufficient_evidence 转人工。
+面向 AI agent 工具面的本地静态审查工具：扫描 MCP、OpenAPI、OpenAI Agents SDK、Google ADK、LangChain/LangGraph、CrewAI、n8n 等工作流与配置工件，比较基线与工作树之间的授权变更（如 Claude Code allow 规则、MCP server 增删），输出确定性 Tool-Use Readiness 报告与合并裁决。默认无 agent 执行、无 LLM 调用、无网络访问；带 manifest 的仓库可输出 blocked 等裁决，静态无法枚举动态构建的工具面时返回 insufficient_evidence 并转人工。提供 CLI 与 GitHub Action，当前版本默认 advisory 模式。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- diff 命令无 manifest 对比 PR 中权限/MCP 配置变更
-- 确定性裁决引擎，报告与 PR 评论、CI 输出为同一决定的不同投影
-- 对 agent 删除门禁自身的行为有 suppression-immune 检查
-- 静态分析覆盖不足时返回 insufficient_evidence 而非给出错误结论
+- 静态扫描 MCP/OpenAPI/多框架工具面，无 LLM 调用与网络访问
+- 输出确定性合并裁决，退出码与裁决分离为 CI 策略选择
+- 门禁移除检测具备抑制免疫，识别 agent 删除 CI 门禁的场景
+- 每个结果自带覆盖范围说明，动态工具面返回 insufficient_evidence 转人工
 
 ## 适用场景
 
-- 在 CI 中审查 coding agent 修改 agent 权限的 PR
-- 合并前查看工具面变更（新增工具、scope 扩大）
-- 防止 agent 通过删除 CI 门禁使自身 PR 通过
+- PR 修改 .mcp.json 或 .claude/settings.json 时审查授权变化
+- 为 agent 仓库的 MCP/OpenAPI 导出加 CI 门禁
+- 检测 coding agent 是否在 PR 中削弱了审查门禁
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L13: **The deterministic merge gate for AI-generated agent capability changes.**
 > L17: Agents Shipgate is an open-source CLI and GitHub Action for local-first, static
-> L18: Tool-Use Readiness review. It scans MCP, OpenAPI, OpenAI Agents SDK, Anthropic
 > L21: deterministic **Tool-Use Readiness Report** before your agent gets
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `d7b4cb2c49aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dcc12adf904b` · [字段定义](../../DATASET.md)*

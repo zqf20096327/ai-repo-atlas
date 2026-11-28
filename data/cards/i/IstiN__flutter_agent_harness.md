@@ -2,9 +2,9 @@
 
 ⭐ 91 · Dart · MIT · 推送 2026-11-27 · [GitHub](https://github.com/IstiN/flutter_agent_harness) · [官网](https://fa1.dev) · 个人维护
 
-**Dart/Flutter 跨平台 AI agent 框架与终端编码代理 fa**
+**Dart/Flutter 的跨平台 AI agent harness 与终端编码 agent fa**
 
-面向 Dart 与 Flutter 开发者的 AI agent harness：提供流式 provider 适配器（OpenAI 兼容、Anthropic、Google、Ollama、MiniMax 等）、带原生工具调用的异步 agent 循环、JSONL 会话持久化与 token 级上下文压缩；核心为纯 Dart，可运行于 VM、Flutter 桌面/移动端与 Web。附带 pi 风格终端编码代理 fa/fah（TUI 与 headless 模式），架构移植自 pi-mono。工具体系含 bash/read/write、MCP、A2A、LSP、子代理与审批门控；会话存于 ~/.fah/sessions/。通过 curl 安装脚本或 dart pub global activate 安装，另有 Web 演示与 iOS/macOS 应用。
+为 Dart 与 Flutter 提供的跨平台 AI agent harness：流式 provider 适配器、带原生工具调用的 agent 循环、JSONL 会话持久化、基于 token 的上下文压缩、审批门控、轨迹快照与子 agent 消息机制，架构移植自 pi-mono，核心为纯 Dart，可在 VM、Flutter 桌面/移动端与 web 编译运行。附带 pi 风格终端编码 agent `fa`（TUI 与 headless 模式），并提供 macOS 应用、iOS TestFlight beta 与浏览器内 web demo。安装通过安装脚本或 dart pub global activate。README 中大量篇幅为其自报的 Terminal-Bench 与 ProgramBench 跑分记录。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 纯 Dart 核心（lib/ 无 dart:io 与 Flutter 导入），编译目标覆盖 VM/桌面/移动/Web
-- 多 provider 适配：OpenAI 兼容（OpenRouter/DeepSeek/Kimi 等）、Anthropic、Google、Ollama、ChatGPT(Codex OAuth) 等
-- JSONL 分支会话树 + token 级自动上下文压缩
-- 工具体系：bash/read/write、MCP、A2A、LSP、并行子代理、审批门控与轨迹账本
+- 纯 Dart 核心，可在 VM/Flutter 桌面与移动端/web 编译
+- 支持多家 provider 适配器（Anthropic、Google、Ollama、Codex OAuth、Copilot 设备流等）
+- JSONL 会话树持久化，支持分支、导航与 token 触发的自动压缩
+- 审批门控（读/写/执行分级、会话模式、危险 bash 拦截）与轨迹快照账本
 
 ## 适用场景
 
-- 在 Dart/Flutter 应用中嵌入带工具调用的 AI agent 循环
-- 用 fa CLI 在终端做编码/文件处理任务，支持 headless 与管道输出
-- 通过审批分级与轨迹账本管控 agent 的读写与执行行为
+- 在 Flutter 应用中接入带工具调用与流式输出的 agent 能力
+- 在终端用 fa 进行编码任务并以 headless 模式接入 CI 流程
+- 本地通过 Ollama 等运行模型驱动 agent 会话
+- 管理多 agent 协作（子 agent 邮箱、A2A 远程端点）
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: Cross-platform AI agent harness for Dart and Flutter — streaming provider
-> L102: - **Agent core** (`lib/src/`): the async agent loop, steering + follow-up
-> L108: - **Providers**: openai-completions (covers OpenRouter/DeepSeek/Kimi/Grok/…),
+> L110: - **Agent core** (`lib/src/`): the async agent loop, steering + follow-up
+> L116: - **Providers**: openai-completions (covers OpenRouter/DeepSeek/Kimi/Grok/…),
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4e9196d59da2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `107690caddf5` · [字段定义](../../DATASET.md)*

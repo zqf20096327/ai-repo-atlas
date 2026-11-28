@@ -2,9 +2,9 @@
 
 ⭐ 101 · Rust · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
 
-**把重复的 AI 工作固化为可检查、可验证的工作流文件**
+**开发者工具：把重复 AI 任务固化成可检查可验证的工作流文件**
 
-Nika 是一个开源（AGPL-3.0）的本地优先工作流引擎：将自然语言描述编译为 `.nika` 工作流文件，运行前通过静态检查展示将使用的模型、工具、访问范围与费用上限（不调用模型），运行时可使用用户选择的模型（本地或 API），每次运行生成哈希链式记录可事后验证。包含 lethal trifecta 安全检查（私有读取+不可信输入+外发需人工放行）、人工审批门与费用预算拒绝机制。Rust 单二进制提供 CLI/TUI，附带 TypeScript SDK。
+Nika 把可重复的 AI 工作写进可读的 .nika 工作流文件：自然语言描述先编译为文件，运行前 nika check 在不调用模型的情况下报告步骤、所用模型与工具、可触达范围和成本上限，并对「读私有数据+摄入不可信内容+外发数据」组合（lethal trifecta）要求人工确认门。用户自选模型在本地或经 provider API 运行，每次运行留下哈希链式记录并用 nika trace verify 校验。提供单一 Rust 二进制的 CLI/TUI 与 TypeScript SDK，AGPL-3.0。限制：仅在工作目录内操作，Windows 需 WSL2，成本为目录估算而非实际账单。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Nika 是一个开源（AGPL-3.0）的本地优先工作流引擎：将自然语�
 
 ## 能力要点
 
-- 自然语言编译为 `.nika` 工作流文件，静态检查不调用模型
-- lethal trifecta 检测：数据泄露路径需人工门禁放行
-- 运行前费用上限估算，超预算拒绝启动
-- 哈希链运行记录 `nika trace verify` 可验证篡改
+- 运行前静态检查：步骤、权限、成本上限，不调用模型不花钱
+- lethal trifecta 检测，命中即拒绝并要求人工门（nika:prompt）
+- 每次运行生成哈希链记录，可签名并事后校验（trace verify）
+- 单一 Rust 二进制 CLI/TUI + TypeScript SDK，支持本地模型运行
 
 ## 适用场景
 
-- 每周例行从会议记录提取行动项并保存为可复用文件
-- 在本地模型上运行不外发数据的工作流
-- CI 中带人工审批门的构建/发布流程
-- 需要留存可验证运行记录的自动化任务
+- 把每周例会纪要提炼行动项这类重复 AI 任务固化为可版本化的文件
+- 在 CI 中对 AI 步骤设预算上限与人工审批门
+- 用本地模型跑含敏感数据的工作流，不留外部痕迹
+- 事后审计某次 AI 运行实际用了哪些模型、工具和数据
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L43: tamper-evident record you can verify. One Rust binary with a terminal
-> L44: Session and a command line, plus a TypeScript SDK for your applications;
-> L295: (Ollama, llama.cpp, LM Studio, vLLM) work too: `nika catalog` lists them.
+> L35: tamper-evident record you can verify. One Rust binary with a terminal
+> L284: Most open-ended requests need a model to write the workflow, and
+> L297: (Ollama, llama.cpp, LM Studio, vLLM) work too: `nika catalog` lists them.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `f3519bfccab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `37a1acafdf9e` · [字段定义](../../DATASET.md)*

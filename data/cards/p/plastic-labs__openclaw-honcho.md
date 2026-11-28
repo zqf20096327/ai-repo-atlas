@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
 
-**为 OpenClaw agent 接入 Honcho 对话记忆的插件**
+**为 OpenClaw 代理提供用户/代理双模型记忆的插件**
 
-OpenClaw 平台的记忆插件：将对话消息持久化到 Honcho 服务，为用户与 agent 分别建立独立表示模型；提供 honcho_context、honcho_ask 等工具供 AI 会话中检索上下文，并在 before_prompt_build 阶段注入。与内置 memory-core 并行运行而非取代其记忆槽位。支持将既有 workspace 记忆文件非破坏性上传迁移，群聊中按 sender_id 为每个参与者建立独立 peer。需配置 Honcho API key（托管）或自建实例；支持自托管本地服务器。
+OpenClaw 的记忆插件，接入 Honcho 的 peer 范式：分别为用户与代理维护独立表征，实现随对话积累的上下文感知记忆。与内置 memory-core 并行运行而非替换，提供 honcho_context 等查询工具、消息捕获与上下文注入，支持遗留记忆文件的非破坏性迁移、噪声消息过滤、群聊中按发送者拆分 peer，可配置托管 API 或自托管端点。通过 openclaw 插件命令安装。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ OpenClaw 平台的记忆插件：将对话消息持久化到 Honcho 服务，为
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 为用户与 agent 分别建模的 peer 范式记忆
-- 与 memory-core 并行运行，不占用记忆槽位
-- 群聊/DM 中按 sender_id 为每个参与者建立独立记忆
-- 非破坏性迁移既有 memory 文件，保留原始时间戳
+- 基于 Honcho peer 范式分别建模用户与代理的记忆
+- 与 memory-core 并行运行，不占用 memory 插槽
+- 遗留记忆文件（USER.md/MEMORY.md 等）非破坏性上传迁移
+- 群聊中按 sender_id 为每位参与者建立独立 peer 记忆
 
 ## 适用场景
 
-- 让 OpenClaw agent 跨会话记住用户上下文
-- 群聊场景中为每个参与者维持独立记忆
-- 从文件式记忆迁移到 Honcho 托管/自托管记忆
+- 让 OpenClaw 代理长期记住用户偏好并随时间改进对话
+- 在 Discord/Slack 群聊中为每个参与者维护独立记忆
+- 将既有文件式记忆迁移到 Honcho 托管存储
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ OpenClaw 平台的记忆插件：将对话消息持久化到 Honcho 服务，为
 ## 证据(README 行号)
 
 > L5: AI-native memory with dialectic reasoning for OpenClaw. Uses Honcho's peer paradigm to build and maintain separate m
-> L7: This plugin runs alongside OpenClaw's built-in memory (`memory-core`) rather than replacing it. memory-core keeps th
+> L12: openclaw plugins install @honcho-ai/openclaw-honcho
+> L36: Honcho does not take `plugins.slots.memory`. `memory-core` (or whichever memory plugin you select) keeps the slot, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `98369d89d1d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `67bda6836b29` · [字段定义](../../DATASET.md)*

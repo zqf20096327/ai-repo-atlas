@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/) · 个人维护
 
-**自托管健康数据观测台：聚合 Apple Health/穿戴设备数据并提供本地 AI 解读**
+**自托管健康数据仪表盘：聚合多设备记录并本地计算发现**
 
-HealthSave iOS 应用的自托管后端：通过 HealthSave iOS 同步 Apple Health 数据，配合 Whoop/Amazfit 插件与 Garmin/Samsung 导入器，将数据写入自托管 TimescaleDB 的统一记录模型。提供 Web 界面、Grafana 仪表盘、FastAPI 私有 API、Home Assistant/MQTT 路由。统计层计算异常、趋势与相关性，可选的本地 AI（Ollama）对结果做叙述式解读；原始数据默认不出主机，云端叙述为可选且仅限派生结果。macOS/Linux/WSL2 需 Docker Compose v2，Elastic 2.0 源码可用许可。
+为 HealthSave iPhone 应用配套的自托管服务器与仪表盘：通过 iPhone 应用同步 Apple Health，辅以 Whoop/Amazfit 直接插件和 Garmin/Samsung 等文件导入，统一写入本机 TimescaleDB，每台设备数据独立保留。Worker 用普通统计计算趋势、异常值、信号间关联和恢复分，不依赖 AI 模型。可选择性接入本地模型（Ollama）生成周报摘要，或经 MCP 将记录以只读方式连接 Claude Code/Claude Desktop。默认拒绝出站流量，提供 Docker 镜像与 npm/脚本/源码多种安装方式；完整历史回填与自动同步需购买 HealthSave Pro（一次性）。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ HealthSave iOS 应用的自托管后端：通过 HealthSave iOS 同步 Apple Hea
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Apple Health/穿戴设备多源数据写入自托管 TimescaleDB 统一记录
-- 可选本地 Ollama AI 对统计结果做叙述式解读（Interpreted locally 标识）
-- 默认拒绝出站的隐私策略与出站台账，仅派生结果可离开主机
-- 捆绑 Grafana 仪表盘、FastAPI API（60 条路由）与 Home Assistant/MQTT 桥接
+- Apple Health 同步 + Whoop/Amazfit 插件 + Garmin/Samsung 文件导入，统一 TimescaleDB 记录
+- 发现由普通统计计算，无需 AI 模型；可选 Ollama 本地模型生成周报
+- 经 MCP 只读连接 Claude Code / Claude Desktop 查询自己的数据
+- local-first、默认拒绝出站，原始数据不经 HealthSave 服务器
 
 ## 适用场景
 
-- 把 Apple Health 与穿戴设备数据集中到自己的服务器上管理
-- 在家里或 NAS 上搭建健康数据观测台并用 Grafana 做仪表盘
-- 让本地 AI 生成每周健康数据简报而不上传原始记录
-- 把健康信号接入 Home Assistant 做自动化
+- 在自建服务器上集中管理 Apple Watch 与多设备健康数据
+- 对照个人基线查看睡眠、活动、血液指标的发现
+- 通过 Home Assistant/MQTT/Grafana 消费健康信号
+- 用本地 LLM 生成每周健康简报而不上传原始数据
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:个人健康数据/自托管
 
 ## 证据(README 行号)
 
-> L11: HealthSave Observatory is the self-hosted backend for HealthSave. The iOS app can export and sync Apple Health data
-> L32: **Findings.** Statistics compute anomalies, trends and correlations; the local AI *narrates* them on Ollama and is 
-> L111: - **Evidence-linked findings.** Statistics compute anomalies, trends, summaries, and correlations. Local AI can na
+> L145: The API stores every reading with the device it came from. The worker computes findings with plain statistics: tre
+> L139: - **A weekly brief, if you want one.** A local model (Ollama) can summarize findings that were already computed. A
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `05a617e8fffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c7f615f39c2f` · [字段定义](../../DATASET.md)*

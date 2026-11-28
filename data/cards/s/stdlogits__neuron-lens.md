@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/stdlogits/neuron-lens) · [官网](https://neuron-lens.com) · 组织维护
 
-**Qwen3-8B 等模型的 MLP 神经元与注意力头含义编目数据集**
+**Qwen3-8B 与 Gemma 4 12B 全部神经元与注意力头的可解释性目录**
 
-面向机制可解释性研究的公开目录：用 R-lens 与 S-lens 两种基于 Jacobian/RelP 的透镜，从权重直接读出 Qwen3-8B（884,736 个神经元极性条目、1,152 头）与 Gemma 4 12B（1,474,560 条目、768 头）每个单元的读方向与写入含义，并结合 15M token 真实文本上的激活统计、精确 token 驱动测试与 Claude Haiku 生成的文字标签；Gemma 4 还含图像/声音响应数据。附带 16 项 findings，标注各深度上哪些读法可信。目录由 stdlogits/rs-lens 透镜生成，限制：中层单元从两侧都难读，原始读法共享 hub token。
+通过对模型权重施加两种 Jacobian 透镜（R-lens 与 S-lens），结合 15M token 真实文本上的激活统计与精确 token 驱动测量，为 Qwen3-8B（442,368 神经元、1,152 头）与 Gemma 4 12B（737,280 神经元、768 头）的每个单元生成条目，含 reads/acts/drivers/sources/labels 表；Gemma 4 另有图像与声音读取，Pythia、OLMo 3 7B 及 Qwen3 全系亦被编目。产出为公开目录（neuron-lens.com）、透镜权重仓库与 findings/design 文档。透镜拟合在单张 H100 上每文档 11-16 秒，目录浏览通过网站进行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖两个模型共约 236 万个神经元极性条目与 1,920 个注意力头
-- 每条目含权重透镜读、激活统计、精确 token 驱动、可读性测试与文字标签
-- Gemma 4 神经元额外含 49,694 张图像与 46,932 段声音的响应数据
-- 按层深给出哪些读法可信的分层结论表
+- 三种读取途径：权重透镜、15M 位置激活统计、精确 token 驱动
+- R-lens/S-lens 权重覆盖 Qwen3 0.6B-14B、Gemma 4 12B（文本/图像/声音）、Pythia、OLMo 3
+- 每模型提供分层深度带的 reading plan 与发现文档
+- 标签由 Claude Haiku 以文字生成
 
 ## 适用场景
 
-- 查某个 Qwen3-8B 神经元或注意力头的含义与驱动 token
-- 机制可解释性研究中选取层深与分析方法的参考
-- 基于公开目录数据做神经元/头层面的统计分析
+- 查询 Qwen3/Gemma 4 某个神经元或注意力头对哪些 token 放电、写向什么概念
+- 研究 logit lens 之后的 Jacobian 透镜方法并复现拟合
+- 比较大模型不同规模下神经元目录的差异
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L13: - **Catalog:** `stdlogits/neuron-lens`: every
-> L95: Every neuron has a `+` and a `−` pole, so the catalog has 884,736 neuron entries and 1,152 heads for
-> L138: Neurons and heads get the same five tables, one row per pole or per head: `reads` (weight-only lens
+> L9: public catalog, the lenses that produced it, and measurements of how far each way of reading goes.
+> L14: - **Catalog:** `stdlogits/neuron-lens`: every neuron's and
+> L93: Every neuron has a `+` and a `−` pole, so the catalog has 884,736 neuron entries and 1,152 heads for Qwen3-8B, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `10655c50c8a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5e4fdc2e5c71` · [字段定义](../../DATASET.md)*

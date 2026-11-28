@@ -2,9 +2,9 @@
 
 ⭐ 107 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/av/mi) · 个人维护
 
-**约30行代码的沙箱化 agentic 编码 CLI harness**
+**给开发者的极简沙箱化 agentic coding 工具：循环+两工具+LLM**
 
-面向开发者的命令行 agentic harness：一个循环调用 OpenAI 兼容 API，默认带 bash 与 skill 两个工具，模型自主决定何时调用工具与结束。支持 delegate/goal 生成子代理（plan/work/judge 循环，默认最多 128 次迭代），可通过 self 技能让代理自行编写新工具，向 tools/ 目录放置 .mjs 文件即热加载。提供 --sandbox 模式在 Docker 容器内运行，以及 REPL、非交互 -p 模式与 stdin 管道。以 npx 直接运行。
+以约 30 行核心循环实现的 agentic coding harness：LLM 循环调用、工具执行、结果回填。默认提供 bash（完整系统访问）与 skill（markdown 工作簿）两个工具，另带 delegate/goal 实现子代理委派与评审循环。支持自扩展工具（.mjs 热加载）、Docker 沙箱模式、REPL 与非交互/管道模式。接入任意 OpenAI 兼容 API，配置经环境变量或 ~/.mi/config.json，通过 npm 包运行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 兼容任意 OpenAI 兼容 API（OpenAI、ollama、lmstudio、litellm、vllm、本地模型）
-- delegate/gool 工具原生生成子代理，goal 采用 plan/work/judge 迭代循环
-- self 技能与 tools/*.mjs 热加载实现自扩展
-- --sandbox 模式在 Docker 容器内运行（PWD 挂载）
+- bash 工具提供完整系统访问，支持 timeout 与后台任务
+- delegate/goal 工具实现子代理与 judge 评审循环（默认上限 128 次迭代）
+- self-extending：代理可通过 self skill 编写自己的工具
+- --sandbox 模式在 Docker 容器内运行，挂载当前目录
 
 ## 适用场景
 
-- 在终端用自然语言驱动 bash 执行编码任务
-- 通过 goal 工具让子代理迭代完成需评审通过的高层目标
-- 在 Docker 沙箱中做破坏性实验
-- 以 -p 或 stdin 管道接入脚本与 CI
+- 用最小实现理解 agentic loop 的内部机制
+- 在沙箱中让代理执行重构、修测试等编码任务
+- 通过管道/脚本在 CI 中非交互式调用代理
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: agentic coding in 30 loc. a loop, two tools, and an llm.
-> L74: an agentic harness is surprisingly simple. it's a loop that calls an llm, checks if it wants to use tools, executes
+> L16: - `--sandbox` mode: run inside a Docker container with PWD mounted — safe for destructive experiments. the containe
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `72e227b9c3d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `79b1fddcf919` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # PansaLegrand/dojo-video-agent
 
-⭐ 110 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 组织维护
+⭐ 110 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 个人维护
 
-**开源本地视频编辑器：人与 AI agent 共用同一条时间线**
+**本地运行的开源视频编辑器，可与 AI 代理在同一时间线协作剪辑**
 
-基于 TypeScript 的本地运行视频编辑器，用户可手工剪辑或通过对话让 AI agent 执行编辑，两者共享同一 ProjectDocument 与历史记录，命令经校验后应用，支持 Compare 与 Undo。浏览器内完成预览与 MP4 导出，手动编辑、字幕导入无需任何 API key；聊天编辑需自带 GPT Responses API key，语音转录支持 OpenAI 兼容端点与 ElevenLabs Scribe，可选 Kie 音乐生成。密钥保存于本地服务器私有目录。单用户回环地址设计，不作为公共服务部署。商业托管版 DojoClip 为独立产品。
+基于 TypeScript 的单用户本地视频编辑器：导入素材后在时间线上手动剪辑或通过对话让 AI 代理生成修改，经命令验证后直接应用，提供 Compare 与 Undo 检查或撤销编辑，浏览器内完成预览与 MP4 导出。手动剪辑、字幕导入、预览与导出无需 API key；对话编辑、语音转录、音乐生成为可选 BYOK 配置。通过 git clone 与 npm 脚本启动本地服务，要求 Node 20.19+ 与支持 WebCodecs 的浏览器。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 手工编辑与对话式 AI agent 编辑共享同一时间线与历史，支持 Compare/Undo
-- 本地浏览器内渲染与导出 MP4，手动编辑与字幕导入无需 API key
-- BYOK 模式：GPT Responses API、ASR、Kie 音乐密钥按需配置
-- agent 可检查来源、读取技能、执行经验证的修正轮次并导出绑定版本
+- AI 代理与用户在同一时间线协作，对话修改经验证后直接应用，带 Compare/Undo
+- 手动剪辑、字幕导入、预览与 MP4 导出无需任何 API key
+- BYOK 模式：自行配置 GPT Responses API、ASR 与音乐生成密钥
+- 时间线历史、字幕、可编辑图形、浏览器预览与导出内置
 
 ## 适用场景
 
-- 本地导入素材并手工剪辑、加字幕、导出 MP4
-- 通过对话让 AI 修改标题、生成双语字幕、添加动画片头片尾
-- 在不出送素材的前提下试用可编辑的示例工程（无需 key）
+- 在本地剪辑素材并导出 MP4，不上传到云端
+- 通过对话增改标题、字幕与片头片尾
+- 为语音片段生成并翻译字幕
+- 研究或扩展视频编辑代理的工具与技能
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L6: **An open-source video editor where you and an AI agent work on the same timeline.** Run locally, bring your own mod
-> L103: This is a local editing workflow. It needs neither an AI provider nor an account. Rendering and export run in the 
-> L155: |Manual edits, subtitle import, preview, MP4 export|None|
+> L95: Dojo Video Agent includes the shared editor UI, command validation, timeline history, captions, editable graphics, 
+> L111: Create a project and import a short clip. **Manual editing, subtitle import, preview, and MP4 export need no API k
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `81f7894750eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `04ef9220e974` · [字段定义](../../DATASET.md)*

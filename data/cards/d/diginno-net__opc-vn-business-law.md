@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/diginno-net/opc-vn-business-law) · [官网](https://diginno.net) · 组织维护
 
-**越南一人公司法律–税务–会计参考 Skill，供 AI agent 调用**
+**面向越南一人公司场景的法律–税务–会计参考技能库，供 AI agent 读取**
 
-面向越南个体户、自由职业者、新公司创办者与代理会计的 agent 技能包：以 SKILL.md 定义回答流程与 disclaimer，配 9 个专题参考文件（经营主体比较、治理、会计、税务、转换 12 步等）、核对清单模板与一个税收比较 Python 脚本。安装方式为复制目录或 git clone 到 Claude Code/Codex/OpenCode 等 agent 的 skills 目录。声明仅为参考资料而非法律意见，不覆盖诉讼、M&A 等范围；数据更新至 17/10/2026，内容 CC BY 4.0、脚本 MIT。
+以 SKILL.md + 分主题 references 文件组织的参考资料型技能，覆盖经营形态选择、家庭经营户转公司、公司治理、超小企业会计、税种比较、电子发票与 2026 年中小企业法草案等内容，面向越南个体经营者、自由职业者、新创公司主、代账会计与顾问。内置 Python 税负比较 CLI（先筛条件再模拟）、unit test 与 eval 脚本。明确声明仅为参考资料而非法律意见，数据核对日期有限制，需要核对原文并咨询执业律师/会计。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- SKILL.md 定义回答流程、原则、答句模板与 disclaimer
-- 9 个专题参考文件区分现行法规与 2026 草案状态
-- 附带税收比较脚本 so_sanh_thue.py（含自测命令）
-- 适配 Claude Code / Codex / OpenCode 等 harness 的 skills 目录
+- SKILL.md + 9 个专题 references 文件的结构化参考资料组织
+- Python CLI 先筛条件再模拟税负，输入不完整时拒绝下结论
+- 自带 unit test、eval 评分与免责声明机制
+- 支持 Claude Code/Codex/OpenCode 的技能目录安装
 
 ## 适用场景
 
-- 让 AI agent 回答越南个体户与一人公司的法律、税务、会计问题
-- 获取个体户转公司的 12 步转换核对清单
-- 比较按营收百分比与申报法两种税务方式
+- 询问家庭经营户是否应转为一成员有限公司
+- 比较按营收百分比计税与申报计税两种方式
+- 起草家庭经营户转公司的转换清单
+- 查询 2026 年中小企业法草案中一人企业的变化
 
 ## 场景标签
 
- · 领域:法律/税务参考知识
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **Skill tham khảo pháp lý – thuế – kế toán cho doanh nghiệp một người tại Việt Nam.**
 > L19: |`SKILL.md`|Hướng dẫn cho AI: quy trình, nguyên tắc, mẫu câu trả lời, disclaimer|
-> L41: |Claude Code|`~/.claude/skills/opc-vn-business-law/`|
+> L80: Agent sẽ đọc `SKILL.md`, mở file chuyên đề tương ứng, và trả lời theo mẫu có disclaimer.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `14fa95c7d2fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `41a6fbc630aa` · [字段定义](../../DATASET.md)*

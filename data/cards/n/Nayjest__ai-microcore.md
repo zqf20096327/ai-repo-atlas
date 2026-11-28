@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Nayjest/ai-microcore) · 个人维护
 
-**面向 Python 开发者的极简 LLM 适配层，可切换模型与向量库**
+**为 Python 开发者提供的 LLM 与向量库适配层，简化 AI 应用开发**
 
-Python 库，把 LLM API 与向量数据库/语义搜索封装为统一接口，使业务逻辑与具体服务实现解耦；通过配置即可在文本补全与对话补全模型之间切换。支持 OpenAI、Anthropic、MistralAI、Google、Azure 等 20 余个 API 服务，以及 HuggingFace Transformers 本地推理和命令行 LLM 工具（ollama/claude/gemini）。内置 LLM 无关的 MCP 工具集成（工具定义渲染进提示词、从模型输出解析调用）、Jinja2 提示词模板与 ChromaDB/Qdrant 向量检索函数。MIT 许可，个人维护。
+面向 AI 应用开发者的 Python 库，提供对大语言模型 API 与向量数据库/语义搜索服务的适配接口，使服务可切换、业务逻辑与实现细节分离，仅通过配置即可在不同模型与补全模式间切换。核心功能包括 llm() 调用、Jinja2 提示模板渲染、texts.* 语义检索与文档存取，以及 LLM-agnostic 的 MCP 集成（可连接不支持 MCP 的服务商）。支持多种配置来源（configure/.env/环境变量）并提供 test-llm 配置校验命令。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Python 库，把 LLM API 与向量数据库/语义搜索封装为统一接口，
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一接口适配 20+ LLM API 服务，配置即可切换模型
-- LLM 无关的 MCP 工具集成，支持无原生 MCP 的提供商
-- ChromaDB/Qdrant 向量检索：search/get/save/delete 等函数
-- 本地推理：HuggingFace Transformers 与命令行 LLM 工具（ApiType.CLI）
+- 适配多服务商与向量数据库，通过配置切换无需改应用代码
+- LLM-agnostic MCP 集成：将 MCP 工具接入任何 LLM 后端
+- 支持 CLI 方式推理（ollama/claude/gemini 等），无需 API key
+- texts.* 提供语义检索与 ChromaDB 风格 where 过滤，支持 Chroma 与 Qdrant
 
 ## 适用场景
 
-- 构建需要随时切换 LLM 提供商的 AI 应用
-- 为不支持 MCP 的模型接入 MCP 工具服务器
-- 搭配 ChromaDB/Qdrant 做轻量语义检索应用
+- 用统一接口开发 LLM 应用并自由切换模型服务商
+- 为不带 MCP 的模型接入 MCP 工具构建 agent 循环
+- 结合 ChromaDB/Qdrant 做语义检索与文档管理
 
 ## 场景标签
 
-`RAG` `模型网关` · 领域:Agent 开发
+`Agent 框架` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **MicroCore** is a collection of Python adapters for Large Language Models
-> L17: It defines interfaces for features typically used in AI applications,
-> L299: MicroCore supports major API providers via various chat completion / text completion APIs.
+> L23: Thanks to LLM-agnostic MCP integration,
+> L305: ## API providers and models support
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `48eec1729588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f13b2a41d46c` · [字段定义](../../DATASET.md)*

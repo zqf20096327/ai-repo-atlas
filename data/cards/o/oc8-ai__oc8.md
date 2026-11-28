@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · LGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/oc8-ai/oc8) · [官网](https://oc8.ai/) · 组织维护
 
-**企业自托管的 AI agent 编排平台，跨 ERP/CRM/Office 治理运行**
+**企业自托管 AI agent 编排平台：跨 ERP/CRM 受治理地执行业务任务**
 
-开源、自托管的业务 AI agent 编排平台：让 agent 通过统一 MCP 网关接入 ERP、CRM、Microsoft 365、Odoo、Slack 等既有业务系统执行写操作，带人工审批阈值、审计日志与租户隔离。每个 agent 可运行在独立容器中，凭证存于加密 secret store；通过 capa 文件夹机制扩展连接器/技能/部门模板。兼容 Anthropic、OpenAI、OpenRouter、本地 Ollama 及 OpenAI 兼容端点，也支持 Claude Code、Codex 等运行时经网关接入。参考部署为单条 docker compose；声明处于活跃开发中，生产部署前需读范围与限制文档。
+面向企业的开源自托管 AI agent 编排平台：agent 通过 MCP 网关安全操作 ERP、CRM、Microsoft 365、Odoo、Slack 等业务系统，每个 agent 运行在独立容器中，权限最小化。关键机制包括人工审批阈值、审计追踪、租户级行级安全隔离（Postgres RLS）、信封加密密钥库，以及按文件夹安装的 capa 扩展系统（连接器/技能/工具包/部门模板）。支持任意 OpenAI 兼容端点。参考部署为单机 docker compose，无需 Kubernetes。项目仍在活跃开发中，生产部署前需阅读范围与限制文档。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 所有工具调用经统一 MCP 网关，支持审批阈值与审计日志
-- agent 独立容器隔离 + Postgres 行级安全 + 信封加密 secret store
-- capa 机制以可安装文件夹扩展连接器、技能与部门模板
-- LLM 提供方可选 Anthropic/OpenAI/OpenRouter/本地 Ollama 等
+- 每个 agent 独立容器隔离运行，仅获得显式授予的知识与工具
+- 统一 MCP 网关治理所有工具调用，审批阈值可强制执行
+- Postgres RLS 租户隔离与 AES-256-GCM 信封加密密钥库
+- capa 系统以文件夹形式扩展连接器、技能与工具包
 
 ## 适用场景
 
-- 让 AI agent 在真实 ERP/CRM/工单系统中执行写操作并留审批记录
-- 自托管运行治理型多 agent 工作流，数据不出自有基础设施
-- 为不同部门配置带知识库与工具边界的专用 agent
+- 让 agent 自动分类工单、起草回复并升级计费相关请求
+- 在自有基础设施上运行 AI agent 而不外泄业务数据
+- 为删除等高风险操作配置强制人工审批与审计追踪
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `工作流自动化` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  oc8 is an open-source, self-hosted AI agent orchestration platform for businesses.
 > L10:  It lets AI agents securely work across ERP, CRM, Microsoft 365, Odoo, Slack and other business systems through MCP
-> L114: |**MCP tool gateway**|The one and only MCP server an agent ever sees; every external call is governed and auditabl
+> L40:  governed MCP gateway, compatible with standard agent tooling.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `f91bda975189` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `26c306bc2e36` · [字段定义](../../DATASET.md)*

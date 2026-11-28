@@ -2,9 +2,9 @@
 
 ⭐ 96 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/NVIDIA/sports-intelligence-playbooks) · [官网](https://nvidia.github.io/sports-intelligence-playbooks/latest/) · 组织维护
 
-**面向体育领域的多模态 LLM 训练/推理/评测起步套件**
+**基于 NVIDIA AI 栈的体育视频多模态模型训练与推理手册**
 
-基于 NVIDIA AI 栈（NeMo AutoModel 与 Megatron-Bridge 两套可互换的训练栈）的体育智能 AVLM 起步套件：覆盖数据标注、QA/MCQ 数据准备、SFT/LoRA 训练、推理与评测（逐类 MCQ + LLM-judge）的端到端流程，提供 Slurm 与本地通用启动脚本、HF↔Megatron checkpoint 转换与超参搜索。当前配置仅对参考模型测试通过，脚本可复用于体育之外的多模态任务；需配合 NGC 容器运行，解码二进制（FFmpeg 等）不随仓库分发。
+面向体育智能场景的多模态（视频+音频）模型工作流套件：覆盖数据标注、QA/MCQ 数据准备、SFT/LoRA 微调、推理与评测（按类 MCQ 加 LLM-judge）全流程，提供 NeMo AutoModel 与 Megatron-Bridge 两套可互换的训练栈，支持本地 GPU 与 Slurm 两种启动方式，并含 HF↔Megatron 检查点转换、FP8/NVFP4 量化示例。以 NGC 容器分发运行环境，网球/篮球示例数据集可复用脚本；目前不接受外部贡献，编解码器二进制未随仓库提供。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 标注→数据准备→SFT/LoRA→推理→评测的端到端流程
-- NeMo AutoModel 与 Megatron-Bridge 两套可互换训练/推理栈
-- Slurm 与本地通用启动脚本，支持多节点 sbatch
-- 逐类 MCQ 评测 + LLM-judge 评测流水线
+- 数据准备→SFT/LoRA→推理→评测的端到端流程脚本
+- NeMo AutoModel 与 Megatron-Bridge 双训练栈可互换
+- 可复现的 Slurm/本地启动器与 NGC 容器
+- MCQ 评测加 LLM-judge 的开放式回答评估
 
 ## 适用场景
 
-- 对体育视频/音频数据做多模态模型微调与评测
-- 复用脚本构建其他领域的多模态训练流程
-- 在 Slurm 集群上做分布式 SFT/LoRA 训练
+- 为网球、篮球等体育视频构建问答与多选评测数据集
+- 在 Slurm 集群上微调多模态视频-音频模型
+- 将训练好的检查点做 FP8/NVFP4 量化后用于推理
 
 ## 场景标签
 
-`多模态` `微调` `模型评测` · 领域:评测与运维
+`多模态` `微调` `模型评测` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This repository provides a starter kit for sports-intelligence built on **NVIDIA AI stack**: playbooks, training rec
+> L13: - End-to-end path: annotation → QA/MCQ data prep → SFT/LoRA → inference → evaluation
 > L31: - **NeMo AutoModel** — full SFT and LoRA; generic (local) and Slurm launchers; container `nemo-automodel:26.06.00`.
-> L32: - **Megatron-Bridge** — full SFT and LoRA; generic (local) and Slurm launchers; container `nemo:26.06.00`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7330a45ff3ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `05b9200f7d8d` · [字段定义](../../DATASET.md)*

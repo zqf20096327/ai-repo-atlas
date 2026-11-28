@@ -2,15 +2,15 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/diillson/chatcli) · [官网](https://chatcli.edilsonfreitas.com/) · 个人维护
 
-**终端 LLM 客户端：单二进制接入 14 家模型，带编码 agent 与质量验证**
+**终端 LLM 交互 CLI：多提供商接入、coder agent 与质量harness**
 
-用 Go 编写的命令行 AI 应用，单一二进制覆盖终端、浏览器 UI、编辑器（ACP）、MCP 客户端、聊天网关（Telegram/Slack/Discord/WhatsApp）、gRPC 服务与 Kubernetes operator。内置 14 个 LLM 提供商统一接口，支持会话中切换模型与故障转移；/coder 提供 ReAct 循环加 50 个内建工具、策略门控与检查点；质量机制含 Reflexion、RAG+HyDE、Chain-of-Verification、Self-Refine 与带交叉评审的 Mixture-of-Agents；另有 APM 式实时仪表盘、长期记忆与可逆压缩。Apache-2.0 许可。
+用 Go 编写的单二进制命令行应用，通过统一接口接入 14 个 LLM 提供商，支持会话中途切换模型与故障转移。核心功能包括 /coder 自主编码 agent（50 个内置工具、allow/ask/deny 策略、影子仓库检查点）、七种质量模式（ReAct、Reflexion、CoVe、RAG+HyDE、Mixture-of-Agents 交叉评审）、实时运行时仪表盘，以及 Telegram/Slack/Discord/WhatsApp 网关、gRPC 服务器和带 17 个 CRD 的 Kubernetes operator。会话与记忆经 AES-256-GCM 加密，支持 MCP/ACP 扩展。通过 Homebrew 安装，Apache-2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 14 个内置 LLM 提供商统一接口，含回退链与提示缓存
-- /coder agent：50 个内建工具、allow/ask/deny 策略、影子仓库检查点
-- 七种质量模式（Reflexion、RAG+HyDE、Chain-of-Verification、Self-Refine 等）与 MoA 交叉评审
-- 多表面共享会话/记忆/工具：终端、浏览器、编辑器 ACP、MCP、聊天网关、gRPC、Kubernetes
+- 14 个内置 LLM 提供商统一接口，含 fallback 链与跨提供商推理控制
+- /coder agent：ReAct 循环、50 个内置工具、策略门控与可回滚检查点
+- 七种可组合质量模式，含 MoA 交叉评审与 LongMemEval 基准数据
+- 终端、浏览器、编辑器（ACP）、MCP 客户端与聊天网关共享会话与记忆
 
 ## 适用场景
 
-- 在终端里跨多家模型对话，随时切换提供商
-- 让 /coder agent 在受控策略下读写、运行、测试代码
-- 把同一 agent 接入 Slack/Telegram 等聊天渠道
-- 在 Kubernetes 上以 operator 方式做工作负载监控与修复提案
+- 在终端与多个 LLM 提供商交互并中途切换模型
+- 让 coder agent 在策略控制下读写代码、跑测试并生成提交信息
+- 通过 Telegram/Slack 等聊天渠道运行同一 agent
+- 在 Kubernetes 上以 operator 观测工作负载并处理事件
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `RAG` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L10:  14 LLM providers · an autonomous coder agent · a seven-pattern quality harness
+> L47: - **Every major model, one interface.** Switch provider or model mid-conversation; fail over automatically; keep co
+> L48: - **An agent that does the work.** `/coder` reads, edits, runs and tests code under a security policy you control, 
 > L138: 14 built-in providers behind one interface, with a fallback chain, cross-provider reasoning control (`/thinking`) 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `cf843ea66f0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `51c12e27df1b` · [字段定义](../../DATASET.md)*

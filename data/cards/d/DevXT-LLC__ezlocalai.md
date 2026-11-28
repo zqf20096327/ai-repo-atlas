@@ -2,9 +2,9 @@
 
 ⭐ 100 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
 
-**C++17 本地 AI 推理服务器，提供 OpenAI 兼容接口**
+**面向本地部署的 C++ AI 推理服务器，提供 OpenAI 兼容 API**
 
-用 C++17 重写的本地 AI 推理服务器，通过原生 llama.cpp 运行本地 LLM 与嵌入推理，对外提供 OpenAI 兼容 HTTP API，覆盖 chat/视觉、嵌入、语音转文字（Whisper）、文字转语音（Qwen TTS）、图像/音乐/视频生成与唤醒词训练。配合独立 Rust WorkerRouter 做机群路由，含与 Python 版对照的 parity 校验门。提供 CPU 与 CUDA 两种 Docker 镜像及源码 CMake 构建；限制包括物理多 GPU 验证、视频质量验收等仍在进行。
+ezlocalai 的 C++ 实现版本：一个本地 AI 推理服务器，通过 OpenAI 兼容的 HTTP API 提供对话与视觉、 embeddings、语音识别、语音合成、图像/音乐/视频生成及唤醒词训练能力。LLM 推理默认经 llama-server（llama.cpp）本地执行，并与独立的 Rust WorkerRouter 服务协同做集群路由与请求队列。提供 CPU 与 CUDA 两种 Docker Compose 部署路径，带 parity_report 工具对照 Python 参考实现跟踪功能覆盖情况与剩余缺口。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- llama.cpp 原生本地 LLM/嵌入推理，OpenAI 兼容 API
-- Whisper STT、Qwen TTS、stable-diffusion.cpp 图像生成、唤醒词训练
-- CPU 与 CUDA 两套 Docker Compose 部署，七个持久化挂载
-- 与 Python 参考实现对照的 parity_manifest 强制校验工具
+- OpenAI 兼容端点覆盖 chat/vision、embeddings、STT、TTS、图像/音乐/视频生成与唤醒词训练
+- 默认通过 llama-server 本地运行 LLM 推理，支持 pin 上游 llama.cpp 分支构建
+- CPU 与 CUDA 两套 Docker Compose 部署，CPU 基线要求 AVX2/FMA/F16C
+- parity_report 工具对照 Python 参考实现检查覆盖并可在有缺口时使构建失败
 
 ## 适用场景
 
-- 本地部署一套 OpenAI 风格的多模态推理服务
-- 在 CUDA 或纯 CPU 环境运行 LLM、语音、图像生成工作负载
-- 用 WorkerRouter 组成多 worker 推理机群
+- 在内网或本机搭建 OpenAI 兼容的本地推理服务
+- 需要语音、图像、视频等多种生成能力的本地一体化部署
+- 参与 C++ 重写版与 Python 参考实现的功能对齐与验收测试
 
 ## 场景标签
 
-`推理引擎` `语音识别` `语音合成` `图像生成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: ezlocalai is a local AI inference server with an OpenAI-compatible HTTP API:
+> L130: - A pluggable `InferenceBackend` interface. The native executable defaults to llama.cpp through `llama-server` for
+> L8: WorkerRouter for fleet routing.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `db58e68ac1f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8cdf0d66b6c7` · [字段定义](../../DATASET.md)*

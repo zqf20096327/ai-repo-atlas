@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
 
-**给 AI agent 用的多市场股票分析/选股/回测插件（70 工具+21 技能）**
+**给 AI Agent 用的六市场股票研究工具箱：75 工具 + 21 Skills**
 
-面向 AI agent 框架的股票分析工具插件，覆盖 A股/港股/美股/日股/韩股/台股，提供 70 个工具（行情、技术分析、资金流、估值、财报、舆情、风险筛查等）与 21 个 SKILL.md 工作流（综合分析、多因子选股、YAML DSL 策略回测及缠论/波浪等 18 个策略）。底层为共享的 Python CLI 工具集，上层适配 Pi Agent、Hermes、OpenClaw 与 DeepSeek Harness (dsh) 四个平台的注册机制。数据源支持 11 个来源自动 failover，可选环境变量配置 Tushare/Longbridge/Finnhub 等鉴权源。无状态工具不保存持仓或账户历史，部分实验性指标标注 not_validated。
+面向 AI Agent 的股票研究插件，覆盖 A/港/美/日/韩/台六个市场，功能包括个股分析、多因子选股、YAML 策略回测、盘后复盘、持仓风控和 18 套策略方法论 Skill。同一套 Python 工具通过插件机制接入 Pi Agent、Hermes、OpenClaw、DeepSeek Harness，也可作为 MCP 服务器接入桌面客户端。数据源按优先级自动容灾，11 个数据源中多数无需 API Key 即可使用；部分研究工具标注为 not_validated，自选股与账户数据不做持久化。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 70 个工具 + 21 个 SKILL.md 工作流，覆盖六个市场
-- 11 个数据源自动 failover，A 股链路带粘性优选
-- YAML DSL 策略回测引擎，按需最多 3 轮参数优化
-- 同一工具集适配 Pi Agent / Hermes / OpenClaw / dsh 四个平台
+- 75 个工具 + 21 个 Skills，覆盖数据获取、分析计算、筛选回测、搜索舆情、报告渲染
+- 六个市场的代码格式识别与多数据源 Failover 链（如 A 股：腾讯→东财→tushare→新浪）
+- YAML 策略回测 DSL，支持参数优化与滚动样本外验证
+- 大部分功能无需 API Key；提供独立 CLI，输出 JSON
 
 ## 适用场景
 
-- 让 AI agent 对个股做多维度综合分析并输出研报
-- 通过对话在全市场按多因子条件筛选股票
-- 用自然语言触发策略回测或缠论/波浪等特定视角分析
+- 用自然语言让 Agent 分析个股、汇总研报
+- 多因子条件筛选全市场股票并让模型排序
+- 用 YAML 描述买卖条件做策略回测与调参
+- 盘后复盘：涨停池、龙虎榜、板块轮动与市场情绪
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: A 股 / 港股 / 美股 / 日股 / 韩股 / 台股综合分析、多因子选股和策略回测工具集，可作为 Pi Agent Extension、Hermes Agent Plugin、OpenClaw Plugin，或 DeepSeek
-> L10: 底层共享同一套 Python CLI 工具和 SKILL.md 工作流，上层分别适配四个平台的注册机制。
-> L21: - **四平台适配** — 同一套工具同时支持 Pi Agent、Hermes Agent、OpenClaw 和 dsh
+> L8: 给 AI Agent 用的股票研究工具箱，覆盖 **A 股、港股、美股、日股、韩股、台股**。装进你常用的 Agent 后，直接用自然语言查行情、做个股分析、全市场选股、写策略回测、做盘后复盘。
+> L10: 同一套 Python 工具同时支持 Pi Agent、Hermes Agent、OpenClaw、DeepSeek Harness (dsh)，也能作为 MCP 服务器接入 Claude Desktop、Cursor、WorkBu
+> L27: 一共 75 个工具、21 个 Skills，11 个数据源自动容灾。大部分功能不需要任何 API Key。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4efa96fd5d70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `14135407fb87` · [字段定义](../../DATASET.md)*

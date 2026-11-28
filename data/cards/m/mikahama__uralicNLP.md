@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/mikahama/uralicNLP) · [官网](http://uralicnlp.com/) · 个人维护
 
-**面向乌拉尔语系及多语的形态学 NLP Python 库**
+**为乌拉尔及多种语言提供形态分析与词典查询的 NLP 库**
 
-Python 库，为芬兰语、斯科尔特萨米语、莫克沙语等乌拉尔语系语言及英语、俄语、阿拉伯语等提供词形还原、形态分析与生成、语素切分、词典查译、CoNLL-U 解析、机器翻译与分词等功能。形态工具基于 FST（有限状态转换器）与约束语法，模型经命令行按语言下载。另提供 GUI、Java/C#/JS 官方版本，支持通过 MCP 接入 LLM，并可用 LLM 做文本嵌入与语义聚类。约束语法功能需另装 VISL CG-3。
+面向开发者与研究者的 Python NLP 库，支持芬兰语、斯科尔特萨米语、莫克沙语等乌拉尔语言及俄、英、德等非乌拉尔语言。核心能力包括词元化、完整形态学分析、形态生成、形态切分与消歧，基于 FST 与 Constraint Grammar（后者需另装 VISL CG-3）；另提供多语词典查询、CoNLL-U 树库解析、文本聚类、机器翻译与分词。模型需按语言下载，稳定版本构建。提供 ChatGPT 技能与 MCP 接入。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 库，为芬兰语、斯科尔特萨米语、莫克沙语等乌拉尔语�
 
 ## 能力要点
 
-- 词形还原、形态分析与生成、语素切分，覆盖 50+ 语言（含多条少数民族语言）
-- FST 与约束语法（CG）驱动的形态工具，词典与翻译查询
-- 支持 MCP 接入 LLM，并可用 LLM 做文本嵌入与语义聚类
-- 提供 CoNLL-U 解析、分词、机器翻译等附加功能
+- 词元化、形态分析、形态生成与切分（FST 驱动）
+- 覆盖多种低资源/濒危语言（含萨米语支、莫克沙、乌德穆尔特等）
+- 支持 Constraint Grammar 消歧与 CoNLL-U 树库解析
+- 提供 ChatGPT 技能与 MCP 接入，并支持文本聚类与翻译
 
 ## 适用场景
 
-- 对芬兰语、萨米语等乌拉尔语言做形态分析与词形还原
-- 通过词典功能查少数民族语言的词翻译
-- 解析和检索 UD CoNLL-U 树库数据
-- 把乌拉尔语言 NLP 能力通过 MCP 接入 LLM
+- 对芬兰语或濒危乌拉尔语言文本做词元化与形态分析
+- 从词元生成指定语法形式的词形
+- 查询少数语言词汇的多语翻译
+- 解析检索 UD CoNLL-U 格式的树库数据
 
 ## 场景标签
 
- · 领域:自然语言处理/计算语言学
+ · 领域:自然语言处理/语言学工具
 
 ## 证据(README 行号)
 
 > L6: UralicNLP can produce **morphological analyses**, **generate morphological forms**, **lemmatize words** and **give l
-> L40: UralicNLP supports a wide range of LLMs and it can even embed text in some endangered languages Check out LLMs.
+> L36: Who said LLMs don't speak endangered languages? UralicNLP now supports MCP! Connect UralicNLP main functionality di
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6e0b6e4fb4be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6309fb228774` · [字段定义](../../DATASET.md)*

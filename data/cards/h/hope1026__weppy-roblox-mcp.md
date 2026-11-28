@@ -2,34 +2,35 @@
 
 ⭐ 86 · PowerShell · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
-**让 AI agent 直接操作 Roblox Studio 的 MCP 服务器与插件**
+**把 Claude/Codex 等 AI agent 接入 Roblox Studio 的 MCP 服务器与插件**
 
-由 WEPPY MCP Server 与 Roblox Studio 插件组成：AI 编码代理（Claude Code、Codex、Gemini 等）通过 MCP 连入 Studio，直接创建/修改脚本、实例、地形、光照与资产，变更实时反映在 Studio 与 Dashboard。支持最多五个 Studio 窗口按 Studio ID 路由、通过 Roblox Open Cloud 上传图片资产并应用、本地项目镜像的多向同步、Luau 语法校验与结构化 Playtest。需 Node.js 22+ 与 Roblox Studio；功能分 Basic 与 Pro 层级。
+由 MCP Server 与 Roblox Studio 插件组成的工具包：通过 MCP 协议把外部 AI 应用连接到 Studio，使 AI 能直接创建/修改实例、脚本、属性、地形、光照、音频与动画。支持最多五个 Studio 窗口按 ID 路由的多 Place 协作、经 Roblox Open Cloud 上传生成图片的素材流程、本地镜像与双向变更审查的项目同步、Luau 语法校验，以及 Dashboard 连接可视化。提供一行安装脚本、网页安装器与手动注册方式；同步默认关闭、Basic/Pro 分层提供部分功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 工具让 AI 直接在 Studio 内写脚本、改实例、生成地形
-- 多 Place 工作流：一个请求路由到最多五个 Studio 窗口
-- 本地项目镜像同步与冲突审查
-- Luau 语法校验与结构化 Playtest 验证
+- MCP 工具使 AI 直接在 Studio 内执行脚本、地形、光照、素材等操作
+- 最多五个 Studio 窗口接入一个 MCP 服务器，按 Studio ID 路由请求
+- 素材流程：生成图片→本地素材库→Open Cloud 上传→应用到 Studio 属性
+- 本地镜像项目同步与双向变更/冲突审查，附 Luau 语法校验
 
 ## 适用场景
 
-- 让 Claude/Codex 等编码代理直接搭建和修改 Roblox 游戏
-- 多 Place 项目中一次请求同步更新多个场景
-- AI 生成图片资产并上传应用到 Studio
+- 用自然语言让 AI 在 Roblox Studio 里搭建地形、放置生成点
+- 一个请求同时更新 Lobby、Game、Shop 等多个 Place
+- 生成图标/贴图并直接上传应用到 Studio 界面
+- 在应用到 Studio 前审查本地代码改动与冲突
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L3: > **WEPPY Roblox AI Toolkit** is a Roblox Studio AI development product. It includes the **WEPPY MCP Server** for AI
 > L15: The **WEPPY MCP Server** connects AI agents to the **WEPPY Roblox Studio Plugin**. AI directly creates and modifies
+> L72: The **WEPPY Roblox AI Toolkit** connects to every supported AI app through the **WEPPY MCP Server**. Claude Code, C
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ba2dc52e1148` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7c2554fd42b5` · [字段定义](../../DATASET.md)*

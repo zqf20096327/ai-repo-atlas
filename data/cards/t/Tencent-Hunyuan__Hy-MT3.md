@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT3) · 组织维护 · 中文 README
 
-**开源多语言翻译模型系列：覆盖102种语言的文本翻译**
+**腾讯混元第三代多语言翻译模型：102 种语言的开发者翻译模型**
 
-腾讯混元多语言翻译模型家族第三代，提供 1.8B、7B、30B-A3B（MoE）三个规模，语言覆盖从 38 种扩展至 102 种，权重以 FP8 与 GGUF 量化版本发布在 HuggingFace 和 ModelScope。README 给出 transformers、vLLM、SGLang、llama.cpp 四种推理部署路径及推荐采样参数，提供术语表、风格、个性化、结构化数据等任务的 prompt 模板，附完整训练管线（全参/LoRA 微调、DeepSpeed、LLaMA-Factory 集成），并开源基于 rubric 的翻译评测套件 TransRubric。
+腾讯混元多语言翻译模型家族第三代，提供 1.8B、7B、30B-A3B（MoE）三个规格，语言覆盖扩展至 102 种。模型可按默认翻译、术语约束、风格控制、个性化、分隔符保留、结构化数据翻译等指令模板调用；README 提供 transformers、vLLM、SGLang、llama.cpp 四种推理/部署路径及推荐采样参数，并附完整训练管线（全参/LoRA 微调、DeepSpeed、LLaMA-Factory 集成）。同时开源 TransRubric 译文评测套件与 AngelSlim 量化工具；不含默认 system_prompt。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三个规模（1.8B/7B/30B-A3B），支持 102 种语言，提供 FP8 与 GGUF 量化版本
-- 提供术语、风格、个性化、分隔符保留、结构化数据等翻译任务的 prompt 模板
-- 开源 TransRubric 翻译质量评测套件及 rubric 构建提示词
-- 提供完整训练管线，支持全参微调与 LoRA 微调
+- 1.8B / 7B / 30B-A3B（MoE，3B 激活参数）三档规格，支持 102 种语言
+- 提供 transformers、vLLM、SGLang、llama.cpp 四条推理部署路径
+- 附术语、风格、个性化、分隔符保留、结构化数据等翻译指令模板
+- 开源 TransRubric rubric 式译文质量评测套件与 AngelSlim 量化工具
 
 ## 适用场景
 
-- 接入游戏本地化管线翻译游戏文本与术语
-- 对 OCR 结果级联做图片文字翻译
-- 用 TransRubric 对候选译文做细粒度质量评分
-- 基于自有语料对翻译模型做 LoRA 微调
+- 集成到应用管线做 102 种语言的文本翻译
+- 游戏本地化场景按术语与占位符约束批量翻译
+- 基于 LoRA/全参微调训练自有翻译模型
+- 用 TransRubric 做细粒度译文质量评估
 
 ## 场景标签
 
-`模型评测` `微调` `模型量化` · 领域:评测与运维
+`模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L13: Hy-MT3 is the third generation of the Tencent Hy multilingual translation model family. It includes three model siz
-> L60: |**Default Translation**|将以下文本翻译为 `{target_lang}`，注意**只需要输出翻译后的结果，不要额外解释**： `{source_text}`|Translate the following
-> L103: Build vLLM from source:
+> L75: ## Inference and Deployment
+> L99: transformers>=5.6.0
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `ea73d53214f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8a71492bb2c9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ModelTC/ComfyUI-Lightx2vWrapper) · 组织维护 · 中文 README
 
-**ComfyUI 自定义节点：封装 LightX2V 做视频生成**
+**在 ComfyUI 中接入 LightX2V 推理的自定义节点**
 
-将 LightX2V 视频推理封装为 ComfyUI 自定义节点的封装层：提供 8 类节点，包括推理配置（T2V/I2V）、TeaCache 加速（阈值越低加速越多）、int8/fp8 量化（后端 vllm/sgl/q8f 自动检测）、显存优化（CPU offload 等）、轻量 VAE、LoRA 链式加载，以及配置合并与模块化推理节点。支持 wan2.1、hunyuan 架构，模型从 Hugging Face lightx2v 组织下载后放入 ComfyUI/models/lightx2v/ 目录。以 git clone 源码方式安装到 custom_nodes，附带示例工作流 JSON。
+为 ComfyUI 提供的一组 custom nodes，将 LightX2V 的模块化配置与 runner API 封装为 ComfyUI 节点，支持 Wan 2.2 文生/图生视频、SekoTalk、SeedVR2/SwiftVR 视频修复、DA3 MONO 深度估计等工作流。安装方式为 git clone（含 lightx2v 子模块）到 custom_nodes 目录并 pip 安装依赖，模型文件从 Hugging Face 下载放到 ComfyUI/models/lightx2v/。节点管理 GPU runner 常驻与显存卸载，与 ComfyUI 的 model_management 钩子联动。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 文生视频（T2V）与图生视频（I2V）双模式
-- TeaCache 加速、int8/fp8 量化与 CPU offload 显存优化
-- LoRA 链式加载，支持 wan2.1、hunyuan 架构
-- 模块化节点系统，8 类节点可组合配置
+- 暴露 LightX2V 模块化配置与 runner API 为 ComfyUI 节点
+- 附带可运行工作流示例（Wan 2.2、SekoTalk、SeedVR2、SwiftVR、DA3 MONO）
+- GPU runner 常驻与 ComfyUI model_management.free_memory 联动的显存管理
+- 支持 LoRA 加载与模型类列表（Wan 2.1/2.2、SekoTalk、Qwen Image、SeedVR2）
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中用 LightX2V 生成视频
-- 低显存环境下通过量化与 offload 运行大模型视频生成
-- 通过链式 LoRA 定制视频风格
+- 在 ComfyUI 中用 Wan 2.2 做文本/图像生成视频
+- 视频修复与图像/视频深度估计工作流
+- 加载 LoRA 与量化/显存优化配置进行推理
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: A ComfyUI custom node wrapper for LightX2V, enabling modular video generation with advanced optimization features.
-> L12: - **Text-to-Video (T2V) and Image-to-Video (I2V)**: Support for both generation modes
+> L8: ComfyUI custom nodes for LightX2V. The
+> L14: ## Supported workflows
+> L34: Clone the repository with its LightX2V submodule into ComfyUI's
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `1ddeeeff23d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `44806923b679` · [字段定义](../../DATASET.md)*

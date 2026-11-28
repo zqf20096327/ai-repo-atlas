@@ -2,9 +2,9 @@
 
 ⭐ 102 · JavaScript · BSD-3-Clause · 推送 2026-10-23 · [GitHub](https://github.com/mengysun/DataParasite) · 个人维护
 
-**面向科研的批量实体信息采集流水线：LLM 并行网页搜索+结构化输出**
+**基于 coding agent 的可扩展在线数据采集框架**
 
-用于长列表实体的可扩展在线数据采集框架：以单个 Python 脚本读取 CSV 实体列表，按 YAML 任务配置（schema、提示词、模型）并行调用 OpenAI Responses API 进行 agentic 网页搜索，输出含遥测、token 用量与成本估算的 JSONL 及清洗后 CSV。设计为供编码 agent（如 Cursor-agent CLI、Codex CLI）端到端编排，也可人工运行 CLI 或用 ChatGPT 网页版起草配置；联网 agent 可在线自建实体列表实现零输入启动。已知限制：结果中的 URL 引用可能不精确或失效。附 arXiv 论文与示例任务模板。
+DataParasite 面向需要为长实体列表采集结构化数据的研究者：以 CSV 实体清单为输入，通过单个 Python 脚本按实体并行发起 agentic 网络搜索，任务结构由 YAML 配置文件定义（schema、prompt、输出列），输出 JSONL（含 token 用量、耗时、成本估算）并自动生成清洗后的 CSV。主要用法是把任务交给 coding agent（Cursor-agent CLI、Codex CLI），也可脱离 agent 手动运行脚本；支持无输入文件的在线实体列表自采集。限制为结果中引用 URL 可能指向搜索起始页或失效。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单脚本+YAML 配置实现实体级并行 agentic 搜索
-- 支持编码 agent 端到端编排或纯手动 CLI 流程
-- 零输入引导：联网 agent 可在线自建实体列表
-- JSONL 输出记录 token 用量、成本与时间，便于审计
+- 实体采集按实体并行化，将长程任务转为可扩展并行流程
+- 复用现成 coding agent 作编排器，无需自建多 agent 框架
+- YAML 配置文件同时充当可复现的任务文档
+- JSONL 记录含 token 用量、耗时与成本估算，便于审计
 
 ## 适用场景
 
-- 批量采集大量学者/人物等实体的结构化信息
-- 让编码 agent 端到端代为起草配置并执行采集
-- 科学学研究中的长列表数据收集与复现实验
+- 为上百名学者批量采集学术履历等结构化信息
+- 结合 coding agent 的联网能力从公开网页自建实体清单再抽取数据
+- 计算社会科学研究中的数据整理与采集
+- 复用任务模板文件夹适配新的采集问题
 
 ## 场景标签
 
-`科研工具` `网页抓取` · 领域:效率与自动化
+`网页抓取` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: DataParasite is a simple yet versatile context engineered for scalable online data collection with LLMs. The project
-> L14: - A single Python script that performs parallel agentic web search based on a CSV input
-> L60: The default model is `gpt-6-luna` for affordable, high-volume collection. Use `--model gpt-6-sol` or `--model gpt-6
+> L10: Traditional deep research tools excel at individual deep-dive inquiries but struggle with structured data collectio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6f642bae777d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a1f9a6f4ebbd` · [字段定义](../../DATASET.md)*

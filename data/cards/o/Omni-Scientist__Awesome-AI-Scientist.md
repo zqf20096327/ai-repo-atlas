@@ -1,10 +1,10 @@
 # Omni-Scientist/Awesome-AI-Scientist
 
-⭐ 105 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 组织维护
+⭐ 105 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 个人维护
 
-**AI 科学家论文/系统/基准/数据集的策展清单**
+**面向 AI 科研系统研究者的论文/系统/基准聚合清单**
 
-聚合 AI 自动化科研（AI Scientist）领域的资源清单：按端到端 AI 科学家系统、协作科学家与研究 agent、可运行的开源工作台（端到端平台/文献与深度研究平台/实验室自动化）、基准、数据集与学习资源分类，条目附论文、代码、Daily Papers 徽章与网站链接，覆盖化学、生物、材料、ML 工程等学科，2026-08 首次发布并持续接受 PR。
+按科研闭环（选题、发现、实验、写作、验证、知识）组织的 AI Scientist 资源目录，收录端到端 AI 科学家系统、协作科研 agent、可本地运行的开源科研工作台、基准与数据集等条目，每条附 arXiv/Code/Website/Daily Papers 链接。维护者通过版本化 News 记录更新（如 2026-09 新增开源工作台板块），并接受社区 PR 投稿。清单本身不包含安装或运行指引，仅汇总外部资源链接。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 三类大板块：系统/协作科学家/可运行工作台，细分端到端、深度研究、实验室自动化等
-- 条目统一附论文、代码、Daily Papers 徽章与网站链接
-- 开源工作台板块限定为可 clone 并运行的平台
+- 按科研闭环环节组织的分类结构（系统/工作台/基准/数据/学习资源）
+- 收录 40+ 端到端与协作型科研 agent 条目并附论文与代码链接
+- 为有 Hugging Face Daily Papers 页面的条目添加直达徽章
+- 设独立的开源工作台板块，标注可 clone 运行的平台
 
 ## 适用场景
 
-- 查找自动化科研 agent 系统的论文与开源实现
-- 比较可本地运行的科研工作台平台
-- 跟踪 AI for Science 基准与数据集
+- 调研自动化科研领域的系统与论文进展
+- 为科研 agent 研究查找基准与数据集
+- 寻找可本地部署的开源科研工作台
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: Awesome AI Scientist: end-to-end AI scientists, co-scientists and runnable workbenches, across the research loop of 
 > L5: > Papers, systems, benchmarks, datasets and leaderboards for AI that does science.
-> L17: 🔬 Systems · 🧰 Workbenches you can run · 📊 Benchmarks · 📦 Data & environments · 🎓 Learning resources
+> L19: ## Contents
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `4f6cd75df3cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `def2ee6b946e` · [字段定义](../../DATASET.md)*

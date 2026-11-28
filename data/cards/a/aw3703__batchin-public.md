@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
 
-**BatchIn 推理网关的客户端开发资源：SDK/CLI/MCP 连接器与凭证核验**
+**给 Agent 与企业负载提供高可用推理网关与可验证执行凭证**
 
-面向开发者的托管推理 API 客户端集合，含 TypeScript 与 Python SDK、Vercel AI SDK 适配器、MCP 服务器、CLI 及 VaaS 凭证核验客户端，另含公开的 VaaS 合约接口。托管 API 为唯一事实来源，模型仅在账户获授权且 API 目录报告已验证的供应商、定价与账单证据时可用；SDK 如实暴露供应商错误与不可用状态。链上锚定、x402/USDC 支付路径按账户与环境门控。本地开发需 Node 20+ 或 Python 3.10+，测试用固定夹具与模拟传输，无需凭证。
+BatchIn 是一个 AI 推理控制平面与多模型网关：通过对冲双派发（P90 TTFT 超阈值时并发竞速备用集群）、流式令牌指纹审计、零额外令牌的截断 JSON AST 自动修复，以及 Ed25519 签名并锚定 Base Sepolia L2 的执行凭证（VaaS）来处理上游 API 的延迟尖峰、供应商替换模型与输出截断问题。接入方式为 OpenAI 兼容 API、Vercel AI SDK、FastMCP（Cursor/Claude Desktop）与 cURL，提供 Docker Compose 本地部署与 make 发布检查命令。基准数据由其自述表格给出。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- npm/PyPI 双语言 SDK，含模型发现、流式请求与用量元数据
-- MCP 服务器提供目录、推理、定价、追踪与凭证工作流工具
-- VaaS 凭证可在本地核验真实凭证包
-- OpenAI 兼容客户端可用 https://api.batchin.tech/v1 作为 base URL
+- 对冲双派发路由与 32 个模型的已验证路由矩阵
+- 零额外令牌的流式 JSON AST 自动修复引擎
+- Ed25519 签名、锚定 Base Sepolia L2 的执行凭证（VaaS）
+- OpenAI SDK drop-in、FastMCP 工具与 ERC-8004/x402 微支付协议
 
 ## 适用场景
 
-- 通过官方 SDK 接入 BatchIn 托管推理 API 并发现可用模型
-- 在 MCP 客户端中调用目录、推理与定价工具
-- 本地核验 VaaS 凭证包与证据记录
+- 为自主 Agent 集群降低上游 API 的尾部延迟与 504 超时
+- 审计并隔离伪造模型或降级的上游供应商
+- 修复流式输出中被截断的 JSON 结构
+- 为 Agent 执行记录生成链上可验证凭证
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: SDKs, a CLI, an MCP connector, and VaaS receipt verification for the BatchIn API.
-> L62: |`@batchin/ai-sdk`|npm|Vercel AI SDK provider adapter|
+> L11: ### High-Availability AI Inference Control Plane, Hedged Multi-Model Gateway & Verifiable Agent Infrastructure.
+> L30: **BatchIn** solves this through a unified, evidence-driven control plane:
+> L34: - 📜 **Verifiable AI as a Service (VaaS)**: Cryptographic execution receipts signed via RFC 8032 Ed25519 and anchore
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `f07442de6506` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `438ed1c63676` · [字段定义](../../DATASET.md)*

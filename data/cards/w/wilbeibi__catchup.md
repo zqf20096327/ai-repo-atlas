@@ -2,9 +2,9 @@
 
 ⭐ 85 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
-**本地 CLI：在多个 AI 编程 agent 间迁移与恢复会话上下文**
+**本地优先 CLI：在编码 Agent 间交接并恢复会话上下文**
 
-本地优先的命令行工具，读取 14 种 AI 编程 agent（Claude Code、Codex、Cursor、Cline、Kimi 等）的本地会话记录并转为 Markdown，支持按关键词/ID 搜索历史会话；`catchup fork` 可在同 agent 内用原生恢复路径继续，或以 `--into` 将转录注入另一 agent 续做。工具只读（fork 除外），不合并历史，跨 agent fork 仅传递转录而非原生会话状态；Amp、Kimi、ZCode、DeepSeek Harness 不能作为交互式启动目标。经 Homebrew 或 Windows 二进制安装。
+catchup 是一个本地优先的 CLI 工具，用于在 AI 编码 Agent 之间交接会话上下文：将本地会话读取为 Markdown，支持 catchup fork 在同一或另一 Agent 中恢复工作（如把 Claude Code 会话交给 Codex），并提供关键词搜索历史会话、配额到达前交接、状态栏配额显示等能力。面向使用多个编码 Agent 的开发者。支持 14 个 Agent，其中部分工具仅支持读取交接、不支持原生启动；Devin 通过 API key 导入 web 会话。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 读取 14 种编程 agent 的本地会话并转为 Markdown
-- fork --into 跨 agent 交接会话上下文（如 Claude Code → Codex）
-- 按关键词/ID 搜索多项目多 agent 的历史会话
-- 配额可见性：statusline 显示与 Codex 轮末提醒
+- catchup fork --into 可将一个 Agent 的会话交接给另一 Agent
+- 关键词搜索跨项目跨 Agent 的历史会话（catchup -q / --list）
+- 支持 14 个编码 Agent 的会话读取与交接
+- 配额可见性：状态栏显示与可选的 Codex 回合结束提醒
 
 ## 适用场景
 
-- agent 用量达限时，把会话交给另一个 agent 继续
-- 中途换工具时不再向新 agent 重复解释任务
-- 按关键词找回旧会话并干净地恢复工作
+- Claude Code 用量达到上限时，一条命令把会话交给 Codex 继续
+- 中途切换工具或拾起较早工作时，不再重复解释任务背景
+- 生成一份干净的会话记录留存发生了什么
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编程 agent
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: `catchup` is a local-first CLI that hands off session context between AI coding agents. It reads a local session int
 > L11: Works with **Claude Code**, **Codex**, **Copilot CLI**, **Cursor**, **Cline**, **Kimi**, **Antigravity**, **OpenCod
-> L44: Agents: `claude` · `codex` · `copilot` · `cursor` · `cline` · `kimi` · `agy` (Antigravity) · `opencode` · `pi-agent
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `194f980dadfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ac9067ca7c39` · [字段定义](../../DATASET.md)*

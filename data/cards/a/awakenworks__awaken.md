@@ -1,17 +1,17 @@
 # awakenworks/awaken
 
-⭐ 102 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.github.io/awaken/) · 组织维护 · 中文 README
+⭐ 102 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.github.io/awaken/) · 组织维护
 
-**Rust 编写的 AI agent 运行时：多协议服务与在线调优**
+**给开发者的 Rust AI agent 运行时：会话持久化、多协议接入与工具权限**
 
-面向 Rust 开发者的 AI agent 运行时与服务器控制平面：以类型化状态、类型化工具与原子提交组织 agent 执行循环，通过 AI SDK v6、AG-UI/CopilotKit、A2A、MCP、ACP 五种协议适配器从单一后端服务多种客户端。提示词、模型绑定、权限规则、技能与评测循环可通过 Admin Console 或 /v1/config/* 在线调整而无需改代码；运行时提供 HITL 挂起、trace、回放、数据集与 eval。不含内置文件/shell/web 工具，需要 Rust 1.93+。
+以 Rust Runtime 为核心的 agent 应用开发框架，包含本地 Console、Agent 发布、持久化 Session 与工具权限控制。通过 Managed Agents、AI SDK、AG-UI、A2A、MCP 等接口连接前端/后端，支持 Native、ACP 或远程 A2A 等执行方式；工具可配置为允许、拒绝或等待人工决策。会话历史在重连或重启后可读取，中断任务按恢复策略续行。运行可执行文件时无需 Node.js；Linux Namespace 执行需要 bwrap。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单一后端同时服务 AI SDK v6、AG-UI、A2A、MCP、ACP 五种协议
-- 提示词/模型绑定/权限/技能等通过管理配置在线调整，代码保持稳定
-- 类型化状态与 TypedTool，并发工具执行可审计
-- durable dispatch、HITL mailbox 挂起、trace 回放、数据集与 eval 运行
+- 持久化 Session：重连/重启后可读取已提交的历史，中断任务按恢复策略续行
+- 工具权限控制：允许/拒绝/等待人工决策（human-in-the-loop）
+- 多协议接入：Managed Agents、AI SDK、AG-UI、A2A、MCP 接口
+- 支持 Files、MemoryStores、Skills、定时任务、生命周期 webhook 与 Session 预算
 
 ## 适用场景
 
-- 在 Rust 后端构建并运行多协议 AI agent 服务
-- 上线后由运维人员在线调优提示词、模型与权限规则
-- 需要审批（HITL）、trace 与可回放审计的 agent 工作流
+- 在自己的基础设施上构建并托管 AI agent 应用
+- 前端集成 React 聊天界面并保持会话历史
+- 为需要人工审批的工具调用配置权限流程
+- 在 Rust 应用中嵌入 agent 执行能力
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Build agent capability in Rust. Tune prompts, models, permissions, skills, and eval loops live. Serve AI SDK, AG-UI,
-> L39: - **One backend serves many clients.** AI SDK v6, AG-UI / CopilotKit, A2A, MCP, and ACP are adapters over the same 
-> L62: |**Runtime library**|`awaken` / `awaken-runtime`|HTTP/UI/job scheduling, auth, config storage, concrete tools/provi
+> L3: Build and run AI agent applications on your own infrastructure.
+> L84: An Agent defines published behavior; an Environment declares execution needs.
+> L86: use Managed Agents; AI SDK and AG-UI connect application UIs; MCP connects tools;
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `513c5f16cf2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `965cb2b7e926` · [字段定义](../../DATASET.md)*

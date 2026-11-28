@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/851-labs/tokenmaxxing) · [官网](https://tokenmaxxing.sh) · 组织维护
 
-**本地 CLI：汇总编码 agent 的 token 用量并同步到公开排行榜**
+**同步各编码 agent token 用量并公开排行的本地 CLI**
 
-基于 ccusage 构建的命令行工具：读取本机 19 种编码 agent（Claude Code、OpenAI Codex、OpenCode、Gemini CLI 等）的用量数据，生成每日 token 数与 API 等价花费聚合值，同步到公开的个人主页与排行榜，支持 7 天/30 天/全部时间对比。同步幂等、跨设备聚合，后台服务支持 macOS/Linux/Windows。仅上传日聚合数据（日期、模型名、agent 名、token 数、花费），不上传提示词、代码或会话内容，可用 --dry-run 预览载荷。通过 npm 全局安装。
+基于 ccusage 构建的本地 CLI：读取本机各编码 agent 的使用记录，折算为每日 token 数与 API 等价花费，同步到用户的公开主页；排行榜支持按 7 天、30 天或全部时间比较花费或 token 量。同步幂等，多设备聚合到同一主页。隐私层面仅上传每日聚合数据（日期、模型、agent、token 数、费用），不传输提示词、文件路径或代码。通过 npm 全局安装，后台服务支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 读取 19 种编码 agent 的本地用量数据
-- 生成日 token 与 API 等价花费聚合并同步公开排行榜
-- 同步幂等、跨设备聚合，支持 --dry-run 预览上传内容
-- 仅上传日聚合数据，不含提示词、代码或会话内容
+- 读取 Claude Code、OpenAI Codex 等 19 种编码 agent 的本地用量
+- 每日聚合同步至公开主页与排行榜（7 天/30 天/全部）
+- 仅上传聚合数据，支持 --dry-run 预览载荷
+- 通过 ccusage 环境变量发现非默认路径的 agent 记录
 
 ## 适用场景
 
-- 追踪我在各编码 agent 上的 token 花费
-- 与他人对比 token 用量或 API 等价花费
-- 多台机器自动聚合用量到统一个人主页
+- 统计自己各台机器上编码 agent 的 token 消耗与花费
+- 在排行榜上按周期比较用量
+- 以聚合方式公开分享用量而不泄露代码内容
 
 ## 场景标签
 
- · 领域:开发者工具/AI 用量监控
+ · 领域:开发者工具/用量监控
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `82bb897fe67d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c15a4b69863a` · [字段定义](../../DATASET.md)*

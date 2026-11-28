@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**OpenClaw 的 X/Twitter 操作插件：让 agent 搜推、发帖、导粉丝、监控**
+**给 OpenClaw agent 加 X/Twitter 搜索、导粉与发帖能力的插件**
 
-面向 OpenClaw agent 框架的 Twitter/X 插件，通过第三方 Xquik 抓取与 API 服务执行推文搜索、时间线读取、粉丝/关注导出、账号与关键词监控（60 秒轮询）、发帖/回复/点赞/DM 等写操作。写类、私密与付费调用均触发 OpenClaw 逐次审批提示；附带免费本地 explore 目录工具与 SKILL.md 技能安装。计费依赖 Xquik 账户订阅、预付积分或 MPP 无账户按次付费。声明与 X Corp 无关。
+TweetClaw 是 OpenClaw 平台的 X (Twitter) 插件，让 agent 通过自然语言完成推文搜索、时间线读取、粉丝/关注列表导出、关键词监控与发帖回复等操作。后端调用 Xquik 的第三方 REST API，无需 X 官方开发者账号；计费走 Xquik 预付额度或 MPP 机器支付。安全机制上采用双层控制：tweetclaw 工具默认关闭需显式加入 allow 列表，且写操作、私密读取与付费调用均触发逐次审批提示。通过 openclaw plugins install 或 Skills.sh 的 SKILL.md 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 156 个 OpenAPI 操作经 tweetclaw 工具调用，覆盖搜索、导出、监控、发帖等
-- 写类/私密/付费调用逐次审批，explore 免费离线目录
-- 支持账户 API key、预付积分与 MPP（无账户按次付费）三种访问方式
-- SKILL.md 可经 skills.sh 安装为 OpenClaw 技能
+- 通过 openclaw plugins install 安装的 OpenClaw 插件，支持 SKILL.md 技能分发
+- explore 免费本地目录检索 + tweetclaw 结构化调用，共覆盖 192 个 API 操作
+- 写操作、私密读取与付费调用触发逐次审批提示
+- 支持预付额度与 MPP（Machine Payments Protocol）两种付费方式
 
 ## 适用场景
 
-- 让 OpenClaw agent 按关键词搜索推文或读取用户时间线
-- 导出某账号的粉丝/关注列表
-- 监控账号或关键词的新推文并接收事件通知
-- 经审批后由 agent 代发推文、回复或抽奖操作
+- 让 agent 自动回复感谢帖或定时发布推文
+- 搜索并导出某账号的粉丝列表做抽奖活动
+- 监控指定账号或关键词的新推文/回复事件
+- 查询 X 趋势话题与情感分析
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: TweetClaw is the Twitter bot plugin for OpenClaw. It runs on Xquik. Its packaged `SKILL.md` also installs as an Ope
-> L17: Your agent can post, reply, search tweets, export followers & monitor accounts.
+> L1: # TweetClaw, the OpenClaw X (Twitter) Bot Plugin
+> L16: openclaw plugins install clawhub:@xquik/tweetclaw
+> L121: TweetClaw is an OpenClaw plugin, not an MCP server.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `d38dc3c448d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7e56f75615c5` · [字段定义](../../DATASET.md)*

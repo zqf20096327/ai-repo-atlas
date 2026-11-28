@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ratschlab/DeepSpot) · [官网](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v3) · 组织维护
 
-**从 H&E 病理图像预测空间转录组的深度学习模型**
+**从 H&E 病理图像预测空间转录组学的研究模型库**
 
-DeepSpot 是一个深度学习模型与 Python 工具包，从 H&E 组织病理图像预测空间转录组数据，支持 spot 级（Visium）与单细胞级（Xenium，DeepCell 版本）两种分辨率。机制上采用 deep-set 神经网络，将 spot 建模为子 spot 的集合，结合预训练病理基础模型（UNI/H-optimus-0/Phikon，权重需另行下载）提取特征并整合空间上下文，通过基因预测头输出空间基因表达。提供预训练权重、教程 notebook，并公开发布 3780 例 TCGA 样本、超 5600 万 spots 的预测空间转录组数据（约 7TB，经 Hugging Face 分发）。安装为 git clone 加 conda 环境与 setup.py，需额外安装 pyvips。
+DeepSpot 是一个深度学习模型，从 H&E 病理图像预测空间基因表达：先将切片切分为 tile（对应 spot），以 sub-spot 包与邻近 spot 包建模空间上下文，用预训练病理学基础模型提取特征后预测基因表达。支持 Visium spot 级与 Xenium 单细胞级分辨率，提供 Visium/Xenium 预训练权重、训练/推理教程 notebook，并公开 3,780 例 TCGA 样本约 8TB 的预测数据。以 Python 包发布，依赖 conda 环境与 pyvips，用户需自行下载病理基础模型权重。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ DeepSpot 是一个深度学习模型与 Python 工具包，从 H&E 组织病理�
 
 ## 能力要点
 
-- 从 H&E 图像预测空间基因表达，支持 Visium spot 级与 Xenium 单细胞级
-- 基于预训练病理基础模型（UNI/H-optimus-0/Phikon）与空间上下文建模
-- 提供预训练权重与训练/推理教程 notebook
-- 公开 3780 例 TCGA、超 5600 万 spots 的预测空间转录组数据
+- 从 H&E 图像预测空间转录组学，支持 Visium spot 级与 Xenium 单细胞级分辨率
+- 利用病理学基础模型（UNI、H-optimus-0、Phikon）提取 tile 特征
+- 提供预训练权重与带 toy example 的 notebook 教程
+- 公开 3,780 例 TCGA 样本、约 5,600 万 spot 的预测数据集
 
 ## 适用场景
 
-- 病理切片的虚拟空间转录组生成，无需实际测序
-- 肿瘤研究中补充 TCGA 等样本的基因表达空间信息
-- 在 Visium/Xenium 数据上训练或用预训练模型做推断
+- 为自己的 H&E 切片生成虚拟空间转录组学数据
+- 用预训练权重对 Visium/Xenium 数据做推理
+- 下载数据用于数字病理与计算病理研究
 
 ## 场景标签
 
- · 领域:生物信息学/计算病理学
+ · 领域:生物医学/计算病理学
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `c49df5968ebe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ccd4f39f3e59` · [字段定义](../../DATASET.md)*

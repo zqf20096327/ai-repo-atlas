@@ -2,44 +2,45 @@
 
 ⭐ 90 · Go · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/respawn-llc/kent) · [官网](https://kent.sh) · 组织维护
 
-**面向专业工程师的终端编码 Agent，主打长任务输出质量**
+**面向专业软件工程的 agentic 编码平台：用工作流图自动完成开发全程**
 
-Kent 是运行于终端的编码 agent 框架，为专业软件工程师设计，聚焦长时运行任务与输出质量。核心机制包括：模型自主决定的多步 compaction 算法、并行运行的可定制 supervisor agent 审查主 agent 的改动、基于异步 shell 与 0-token ralph loop 的子代理、仅三个内置工具（patch/shell/ask）的 token 优化设计，以及 Git worktrees 并行运行 10+ agent。服务器进程可隔离运行（如 Docker），通过 .toml 文件共享团队配置。明确不支持 MCP、Plan mode 与 WebFetch，不支持 Anthropic/Gemini 订阅通道，已支持 OpenAI Responses 兼容 API、本地模型与 OpenAI API key。
+Kent 将软件构建从想法到部署的流程交给可循环的 agentic graph 执行：工作流支持条件跳转、并行分支、审查与修复循环、人工审批门与脚本节点；agent 可委派子代理、管理 Git worktree、多项目任务看板。产品形态包含桌面应用、远程服务器、TUI 与 CLI，支持 headless 运行与 JSON 输出。可接入订阅账号与 API，支持多 provider 连接与负载均衡。许可证为 AGPL-3.0-only。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型自主决定 compaction 时机与内容的多步算法，宣称可承受 35+ 次压缩
-- 并行 supervisor agent 审查主 agent 改动并引导其遵循指令
-- 仅 patch/shell/ask 三个内置工具，工具异步运行，宣称 1.6-2x token 节省
-- Git worktrees 一等支持，可自动管理并行运行 10+ agent
+- Agentic Graph 工作流：条件跳转、并行分支/汇合、审查-修复循环与人工审批门
+- 四种形态：桌面应用、远程服务器、TUI、CLI，支持 headless JSON 自动化
+- 多 provider 连接、账号负载均衡与配额耗尽自动故障转移
+- 子代理委派、上下文压缩与 worktree 管理
 
 ## 适用场景
 
-- 在大型代码库上让 agent 长时间安全地执行重构或编码任务
-- 通过子代理与 supervisor 组合完成多角色协作的编码工作流
-- 团队通过 .toml 配置文件共享 per-project 提示词与技能包
+- 让 agent 图自动完成从实现到审查再到修复的整个开发流程
+- 同时管理上百个并行 agent 的任务看板
+- 通过 CLI 做 headless 自动化集成
+- 把简单任务交给本地模型、困难任务交给 API 模型以节省成本
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Kent is a high-performance coding agent for professional Agentic Engineers focusing on output quality and long-runn
-> L11: Kent is a coding agent for professional engineers. It gives frontier coding models the features that empower them t
-> L31: - Kent runs a **customizable supervisor agent** in parallel with the main agent. The supervisor reviews the agent's
+> L13: Kent is a new approach to agentic SWE that allows you to let agents take over the **entire process** of building so
+> L53: - Agentic Graphs (aka workflows).
+> L103: - Headless runs through the CLI.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `fa9336ec4afe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `302f611e6803` · [字段定义](../../DATASET.md)*

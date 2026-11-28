@@ -1,10 +1,10 @@
 # AndrewDryga/coop
 
-⭐ 101 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 个人维护
+⭐ 101 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 组织维护
 
-**面向开发者的编码 agent 沙箱运行器：隔离权限、任务队列与无人值守循环**
+**在沙箱中运行编码代理，隔离密钥、文件与网络**
 
-co:op 是一个 Go 编写的 CLI 工具，将 Claude Code、Codex、Gemini CLI、Grok 等编码 agent 放入容器沙箱运行：沙箱仅挂载当前项目目录，SSH 密钥、云登录凭据与 .env 秘密保留在宿主机，配合过滤网络限制出站域名。提供任务队列（coop loop，每任务新起 agent）、fork 工作流、多账号/模型轮换、预设模型团队、MCP 服务器管理、编辑器（Zed/ACP）接入与评测（分离验证者打分）等功能。安装脚本下载静态二进制，macOS/Linux 需 Docker。面向让 agent 无人值守过夜工作的开发者。
+co:op 是一个将 AI 编码代理放入沙箱（box）运行的命令行工具：代理只能看到项目文件夹，SSH 密钥、云登录凭证与其他仓库不进入沙箱，网络默认过滤（仅放行 AI 供应商与已批准域名），.env 等密钥文件按文件名隐藏。支持 Claude Code、Codex、Gemini CLI 与 Grok，并提供任务队列（coop loop 过夜执行）、fork 隔离与审查、多账号/模型轮换、预设团队、用量统计与评测功能。以静态 Go 二进制分发，依赖 Docker，运行于 macOS 与 Linux。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ co:op 是一个 Go 编写的 CLI 工具，将 Claude Code、Codex、Gemini CLI�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 容器沙箱仅挂载项目目录，凭据与秘密留在宿主机（沙箱内 .env 为空文件）
-- 任务队列 + coop loop 无人值守循环，每任务新起 agent，未完成工作进入终审
-- 同一沙箱运行 Claude Code、Codex、Gemini CLI、Grok，支持多账号/模型/预设团队轮换
-- 过滤网络仅放行 AI provider 与批准域名；评测由独立验证者打分
+- 沙箱隔离：单文件夹挂载、密钥隐藏（check-secrets/.coopignore）、默认过滤网络
+- 支持 Claude Code、Codex、Gemini CLI 与 Grok 四种编码代理
+- 任务队列 coop loop 过夜自动执行，每个任务使用新代理并有最终复审
+- fork 隔离工作分支，像 PR 一样审查代理改动
 
 ## 适用场景
 
-- 关闭权限确认让编码 agent 无人值守跑任务队列过夜
-- 防止 agent 因提示注入或误操作泄露 SSH 密钥、.env 或破坏宿主文件
-- 在隔离环境中并行运行多个 agent 并轮换账号额度
-- 从 Zed/ACP 编辑器操控沙箱内的 agent 并复用 MCP 服务器配置
+- 让编码代理过夜处理任务队列而不暴露 API 密钥
+- 限制代理的网络出口，只允许访问已批准域名
+- 在隔离 fork 中执行大规模重构后再合并审查
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ co:op 是一个 Go 编写的 CLI 工具，将 Claude Code、Codex、Gemini CLI�
 
 ## 证据(README 行号)
 
-> L14: co:op runs the agent in a container that sees one folder: your project, at its real path. Your SSH
-> L15: keys, cloud logins and other repos aren't in it. The same box runs Claude Code, Codex, Gemini CLI
-> L136: `coop loop` works through the queue on its own, with a fresh agent for every task. A final review
+> L11: co:op runs the agent in a sandbox (aka box) so it sees one folder: your project. The folder
+> L14: the box, and its network is restricted. co:op supports Claude Code, Codex, Gemini CLI and Grok.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `25927cd0d5c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `d3d5047d969f` · [字段定义](../../DATASET.md)*

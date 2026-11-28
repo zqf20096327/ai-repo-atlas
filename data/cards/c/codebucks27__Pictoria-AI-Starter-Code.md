@@ -2,9 +2,9 @@
 
 ⭐ 102 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/codebucks27/Pictoria-AI-Starter-Code) · 个人维护
 
-**给开发者的 AI 照片生成 SaaS 起始代码（PhotoAI 类）**
+**训练个人照片生成 AI 写真照片的 Next.js SaaS 模板**
 
-基于 Next.js 15 的全栈 SaaS 起始代码：用户上传 10-15 张个人照片训练 Flux LoRA 模型（通过 Replicate API），生成 LinkedIn 头像、社交媒体内容等 AI 照片。内置 Supabase 数据库与认证、Stripe 支付、Resend 邮件通知、用量分析仪表盘与三级定价方案。面向想搭建 PhotoAI 类付费照片生成站的开发者，需自备 Supabase/Replicate/Stripe/Resend 账号。仓库同时是付费完整版教程的引流入口。
+基于 Next.js 15 的 SaaS 起始代码：用户上传 10-15 张个人照片，通过 Replicate 的 Flux Dev LORA trainer 训练自定义模型，再生成 LinkedIn 头像、社交媒体内容等专业照片。技术栈含 Supabase（数据库/认证）、Stripe 支付、Resend 邮件，内置落地页、监控仪表盘与用量分析，提供 Hobby/Pro/Enterprise 三档定价示例。README 附搭建教程视频，需自备 Supabase、Replicate、Stripe、Resend 账号。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 Replicate API 训练 Flux Dev LoRA 模型并生成个性化照片
-- 集成 Supabase 认证与数据库、Stripe 支付、Resend 邮件
-- 事件监控仪表盘与三级定价方案（Hobby/Pro/Enterprise）
-- 提供模型训练的图片要求清单（10-15 张、1:1 分辨率等）
+- 基于个人图像训练 Flux Dev LORA 自定义模型
+- 通过 Replicate API 调用 Flux 系列模型生成照片
+- 内置 Stripe 支付、邮件通知与用量分析
+- 提供 Supabase 数据库、存储桶与 RLS 策略的搭建步骤
 
 ## 适用场景
 
-- 搭建自己的 AI 头像/写真生成 SaaS 站点
-- 学习 AI SaaS 全栈开发（Next.js+Replicate+Stripe）
-- 为求职、社交平台批量生成职业照片
+- 搭建个人 AI 写真/职业头像生成 SaaS
+- 生成 LinkedIn 头像等专业形象照
+- 学习 Next.js 全栈 AI 应用的搭建流程
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`微调` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L21: - 🤖 Train AI model on your personal images
+> L3: Transform your photos with the power of AI! Pictoria AI is your ultimate solution for creating/generating profession
 > L47: - **AI Integration:** Replicate AI API
+> L43: - **Framework:** Next.js 15 (App Router)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9f31c78702ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `750c7c6be287` · [字段定义](../../DATASET.md)*

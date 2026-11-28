@@ -2,9 +2,9 @@
 
 ⭐ 426 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://astraquant.top) · 个人维护 · 中文 README
 
-**加密货币量化交易系统：多 LLM 分析加 Python 风控执行**
+**多 LLM 协同分析+确定性风控的加密货币自动交易系统**
 
-AstraQuant 是加密货币自主交易系统：由多模型委员会（Macro/Trend/Microstructure/Contrarian 四席位）分析市场并产出订单意图，确定性 Python 代码对杠杆、仓位与止损拥有否决权，通过 OKX 原生条件单执行。每 15 分钟运行一轮：行情摄取与因子计算（CVD、OBI、资金费率、IV 偏斜等）→ LLM 分析 → 风控闸门 → 交易所执行。默认以 paper trading（demo）模式启动，实盘需验证只读余额快照后才解锁。提供 Vue 3 前端工作台、管理面板与 OpenAPI 文档，Docker Compose 或 Linux/macOS 裸机部署。仅支持 OKX API 交易。
+以 15 分钟周期运行的加密货币交易系统：LLM 议席（宏观/趋势/微观结构/逆向）分析市场并提出订单意图，由 Python 确定性代码对杠杆、仓位与止损执行绝对否决，订单经 OKX 原生条件单（OCO）在交易所侧对冲。默认以 paper trading 模式启动，实盘执行需配置并通过只读余额快照验证的交易所凭证。仅支持 OKX 原生 API 执行，提供 Docker Compose 与裸机两种部署方式，附 Vue 3 前端工作台与管理面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AstraQuant 是加密货币自主交易系统：由多模型委员会（Macro/Tre
 
 ## 能力要点
 
-- 多模型席位分析 + 三种共识仲裁模式（Paranoid Veto / 加权多数 / Alpha Momentum）
-- 确定性 Python 风控闸门：仓位上限、回撤熔断、R:R 下限、杠杆钳制
-- 每笔订单在交易所侧以原生 OCO 条件单对冲（TP1/TP2/止损）
-- Prompt 缓存架构：共享静态前缀降低 LLM API token 成本
+- 多模型议席机制：可配置 DeepSeek-V3/R1、Claude 3.5 Sonnet、GPT-4o、Qwen 等模型分别承担不同分析席位
+- 确定性 Python 风控门：最大持仓、回撤熔断、杠杆钳制、R:R 下限等规则由代码强制执行
+- Fail-Closed 默认：启动即 paper trading 模式，实盘执行需凭证验证
+- Prompt 缓存架构：90% 以上静态前缀广播，降低 LLM API token 成本
 
 ## 适用场景
 
-- 7×24 自动运行加密货币合约交易策略
-- 用微结构因子（CVD/OBI/资金费率）驱动交易决策
-- 在 paper trading 模式下先验证策略再接实盘
+- 7x24 自动运行加密货币合约交易策略
+- 用多模型共识仲裁过滤单模型分析偏差
+- 在交易所侧以原生条件单管理止损与分批止盈
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ AstraQuant 是加密货币自主交易系统：由多模型委员会（Macro/Tre
 
 ## 证据(README 行号)
 
-> L12: AstraQuant combines large language models (macro, technical, and microstructure analysis) with deterministic Python
-> L60: 1. **Hypothesis vs. Enforcement**: LLMs analyze market structure and propose order intents; deterministic Python co
-> L70: 2. Multi-Model Council (LLMs)   ──> Macro, Trend, and Microstructure seats analyze & synthesize order intent
+> L14: AstraQuant combines large language models (macro, technical, and microstructure analysis) with deterministic Python
+> L62: 1. **Hypothesis vs. Enforcement**: LLMs analyze market structure and propose order intents; deterministic Python co
+> L72: 2. Multi-Model Council (LLMs)   ──> Macro, Trend, and Microstructure seats analyze & synthesize order intent
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `a47202156871` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a221dd664899` · [字段定义](../../DATASET.md)*

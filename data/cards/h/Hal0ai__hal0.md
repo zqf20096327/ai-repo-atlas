@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Hal0ai/hal0) · [官网](https://hal0.dev) · 组织维护
 
-**面向 AMD Strix Halo 的自托管家庭 AI 推理平台**
+**AMD Strix Halo 自托管家庭 AI 推理平台：多后端槽位加 OpenAI 兼容网关**
 
-在 Linux 主机（首选 Ryzen AI Max+ 395 + 128GB 统一内存）上部署的私有 OpenAI 兼容推理设备：聊天、补全、嵌入、重排、转录、语音与图像生成统一暴露在 :8080/v1。每个推理负载作为独立 podman 容器运行于 hal0-slot systemd 单元下，hal0-api 作为唯一控制平面管理槽位状态机并分发请求；硬件探测自动选择 ROCm/Vulkan/CUDA/CPU/NPU 后端。仅支持 Linux + systemd + podman（macOS/Windows 不支持），安装为 curl 一行脚本，另含 Open WebUI、Hermes agent、ComfyUI、Hindsight 记忆引擎等伴随服务。
+将一台 Linux 主机（目标硬件为带 128GB 统一内存的 Ryzen AI Max+ 395）转为 OpenAI 兼容的私有推理设备：聊天、补全、嵌入、重排、转录、语音与图像生成统一在 :8080/v1 端点。每个推理负载以 podman 容器跑在独立 systemd 槽位中，hal0-api 作为唯一控制面负责槽位状态机、请求分发与仪表盘；提供硬件探测自动选择 ROCm/Vulkan/CUDA/CPU/NPU 后端、模型注册表、基准测试与签名自更新。仅支持 Linux + systemd + podman，不支持 macOS/Windows。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每能力一槽位：独立 podman 容器 + 独立硬件后端 + 槽位状态机
-- 单一 :8080/v1 OpenAI 兼容面覆盖聊天/嵌入/重排/转录/语音/图像生成
+- 每能力一个 podman 容器槽位（chat/embed/rerank/STT/TTS/img），各自硬件后端与日志
+- OpenAI 兼容 :8080/v1 网关，piped curl 一行安装，组件清单与幂等供应
 - 硬件探测自动选择 ROCm/Vulkan/CUDA/CPU/NPU 后端
-- Cosign 签名发布与 hal0 update 一键回滚
+- cosign 签名发布，hal0 update 支持单旗标回滚
 
 ## 适用场景
 
-- 把一台 Ryzen AI Max 主机变成家庭私有推理服务
-- 用任意 OpenAI 兼容客户端访问本地多模态能力
-- 在 Proxmox LXC 中部署自托管 AI 推理栈
+- 在 Strix Halo 主机上搭建不按 token 计费的私有推理端点
+- 把聊天、嵌入、语音、图像生成集中到统一的 OpenAI 兼容 API 后供其他应用调用
+- 家庭/实验室环境以 systemd 与容器方式管理多个模型槽位
 
 ## 场景标签
 
-`推理引擎` `模型网关` `图像生成` `多模态` · 领域:Agent 开发
+`推理引擎` `语音合成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L16: `hal0-slot@<name>.service` unit. `hal0-api` on `:8080` is the sole control
-> L59: |**What it is**|One control plane, `hal0-api` on `:8080`, turning a Linux box into an OpenAI-compatible inference a
+> L63: |**What it is**|One control plane, `hal0-api` on `:8080`, turning a Linux box into an OpenAI-compatible inference a
+> L76: |**llama.cpp** / `llama-server` — the inference engine itself.|hal0 runs llama.cpp *inside* systemd-supervised slot
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `885339b1ee88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `a027cb937526` · [字段定义](../../DATASET.md)*

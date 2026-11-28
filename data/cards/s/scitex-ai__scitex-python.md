@@ -2,44 +2,44 @@
 
 ⭐ 86 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/scitex-ai/scitex-python) · [官网](https://scitex.ai) · 组织维护
 
-**面向科研的统一 Python 工具库，含 MCP 工具供 AI agent 开展研究**
+**面向科研工作者的统一 Python 科学工具集，接入 AI agent 接口**
 
-SciTeX 生态的编排层 Python 库：在统一命名空间下提供 73 个模块，覆盖实验跟踪、文件 I/O（50+ 格式）、统计检验（23+）、可复现图表、文献检索（本地 CrossRef/OpenAlex）、LaTeX 手稿编译、通知与容器等，可通过 Python API、CLI 和 MCP 三种接口访问，其中 MCP 暴露 323 个工具供 AI agent 调用。Clew 模块构建 SHA-256 哈希链 DAG，将手稿声明链接到源数据做加密验证。全部包以 AGPL-3.0 提供、可自托管，安装推荐 uv（完整 extras 用 pip 需 30–90 分钟），要求 Python 3.10+。
+通过共享 Python 命名空间串联各专门科学包（文件 I/O、统计、绘图、文献、论文写作、实验会话），提供五种接口：Python API、CLI、MCP 工具、skills 与 Web API。核心机制是伞形包委托实现给独立叶子包，并通过 scitex-clew 记录数据来源与输入-执行-输出关系以支持结果溯源验证。SciTeX Cloud 处于 alpha 阶段，功能与数据格式可能变动。安装需创建虚拟环境后用 uv pip 安装，可选功能需额外 extras。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 73 个模块统一命名空间，Python API / CLI / MCP（323 工具）三接口
-- Clew 用 SHA-256 哈希链 DAG 验证手稿声明到源数据的完整性
-- scitex.io 支持 50+ 文件格式的读写与格式自动识别
-- @scitex.session 装饰器提供自动 CLI、配置冻结与实验输出结构化
+- 五种接口：Python API、CLI、MCP 工具、skills、Web API
+- scitex-clew 记录来源数据与依赖关系，支持向后验证
+- 伞形命名空间整合 scitex.io/stats/plt/scholar/writer/session 等子包
+- FigRecipe 绘图同时保存图形与配方文件
 
 ## 适用场景
 
-- 科研流程从文献检索、统计分析到手稿编译在一个工具包内完成
-- 让 AI agent 通过 MCP 工具执行统计、绘图、文献检索等研究任务
-- 对研究产物做哈希链级验证以满足可审计性要求
+- 将文献检索、数据分析、绘图到论文写作整合在一个 Python 工作流中
+- 让 AI agent 通过 MCP 接口调用统计分析与绘图工具
+- 需要追踪结果来源数据的研究可复现场景
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`数据分析` `科研工具` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L28: |3|**AI agents lack context** -- general-purpose LLMs cannot operate across the full research lifecycle without dom
-> L123: |**MCP**|`scitex mcp start`|323 tools an AI agent calls directly|
-> L125: The Python API is the primary surface; the CLI and MCP server expose the same logic for shells and AI agents. See 
+> L7: SciTeX connects specialized scientific packages through a shared Python namespace, command-line tools, and interface
+> L112: |**MCP tools**|`scitex mcp --help`; package tools are discovered from the installed environment|
+> L147: scitex-clew records source data and inputs–executable–outputs relationships. Verification follows recorded depende
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `090ce8b0377f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c4c8fa17f57b` · [字段定义](../../DATASET.md)*

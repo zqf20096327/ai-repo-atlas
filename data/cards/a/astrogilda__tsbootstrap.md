@@ -1,10 +1,10 @@
 # astrogilda/tsbootstrap
 
-⭐ 98 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 组织维护
+⭐ 98 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 个人维护
 
-**时间序列与参差面板的块自助重采样与不确定性量化库**
+**时序重采样与不确定性量化 Python 库：块自助法+共形预测**
 
-Python 统计库，提供单一类型化入口 bootstrap()，覆盖 IID、移动/循环/平稳/非重叠/锥形块、递归 AR/ARIMA/VAR/筛法及 wild 重采样；结果携带溯源元数据与 OOB/IB 原语。uq 层输出置信区间（percentile/basic/studentized/BCa）、AR 预测带与 EnbPI/自适应保形校准。面板 API 支持不等长序列，可选编译后端在统计量归约时融合生成重采样以控制峰值内存。另附只读 MCP 服务器供 LLM 客户端诊断序列并计算置信区间（≤500 观测）。需 Python 3.10+。
+面向时间序列（含不等长面板数据）的重采样与不确定性估计库：提供 IID、移动块、循环块、平稳块自助法及频率域相位随机化、AR/ARIMA/VAR/sieve 模型法等；通过 conf_int、forecast_intervals、EnbPIEnsemble 等接口生成置信区间与预测区间，含静态/滑动窗口/ACI/AgACI/NexCP 校准器。可选 numba 编译后端流式融合归约以降低内存；提供 sktime 适配器与只读 MCP 服务器（单系列≤500 观测、≤500 次重复）。需 Python 3.10+；共形模块需 scikit-learn，ARIMA 需 models extra。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Python 统计库，提供单一类型化入口 bootstrap()，覆盖 IID、移动
 
 ## 能力要点
 
-- 块/模型/wild 三类重采样方法经同一类型化 bootstrap() 入口调用
-- uq 层提供置信区间、AR 预测带与 EnbPI/ACI/AgACI/NexCP 保形校准
-- 面板 API 支持不等长序列，流式归约路径无需物化重采样张量
-- 只读 MCP 服务器：LLM 客户端可直接诊断序列并计算置信区间
+- 统一入口 bootstrap() 配类型化方法规格，Politis-White 自动块长选择
+- EnbPI 与自适应共形校准（ACI/AgACI/NexCP）预测区间
+- 可选编译后端流式归约，面板 API 支持不等长序列
+- 内置只读 MCP 服务器，供 LLM agent/IDE 调用诊断与区间计算
 
 ## 适用场景
 
-- 为自相关时间序列计算不过度乐观的置信区间
-- 用 EnbPI/保形方法为 sklearn 风格回归器生成预测区间
-- 一次处理上万条不等长面板序列的统计量分布
-- 让 AI agent 通过 MCP 工具免写代码做序列诊断与区间估计
+- 对自相关时间序列估计统计量的置信区间
+- 为 sklearn 回归器生成预测区间并做共形校准
+- 对上万条不等长时间序列批量做融合统计
+- 在 MCP 客户端中不写 Python 直接诊断序列并算自助置信区间
 
 ## 场景标签
 
- · 领域:时间序列统计/不确定性量化
+ · 领域:统计/机器学习工具库
 
 ## 证据(README 行号)
 
-> L34: `tsbootstrap` makes the sampling design explicit through typed method specifications,
-> L52: |Uncertainty workflows|Bootstrap confidence intervals, AR forecast bands, EnbPI and adaptive conformal calibration|
+> L3:  Fast, dependence-aware uncertainty for one time series or ten thousand.
 > L107: The `uq` layer turns resampled series into prediction intervals. `forecast_intervals`
+> L243: |Uncertainty quantification|`uq/`|classical confidence intervals (percentile, basic, studentized, BCa) via `conf_i
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `923656db0ece` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0794da31b9ba` · [字段定义](../../DATASET.md)*

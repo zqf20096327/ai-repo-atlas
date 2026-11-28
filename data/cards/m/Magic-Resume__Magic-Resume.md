@@ -2,35 +2,34 @@
 
 ⭐ 105 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Magic-Resume/Magic-Resume) · [官网](https://www.magic-resume.cn) · 组织维护 · 中文 README
 
-**开源 AI 简历工作台：AI 逐条提出修改，用户逐条采纳**
+**本地优先的简历编辑器，AI 以逐条 diff 提议修改**
 
-基于 Next.js 15 + TypeScript 的浏览器端简历编辑器：实时预览、20 套 ATS 友好模板、版本快照与分享。AI 功能包括 JD 匹配优化、简历健康评分、一键翻译与模拟面试，支持自带 OpenAI/Gemini/Claude/DeepSeek 等 API key。自托管模式纯浏览器运行、数据存 IndexedDB、无需后端；另内置 MCP 服务器，让 Claude Code/Cursor/Windsurf 等编程工具通过 JSON Patch 读写简历。云版本提供多端同步与付费方案。
+Kenmet（原 Magic Resume）是一个开源求职工作台：浏览器端简历编辑器（20 套模板、实时打印级预览、导入 PDF/Word/图片/Markdown、导出 PDF/PNG/JSON），配合自托管的 Polaris AI 助手。AI 修改以逐条 diff 呈现，用户逐条接受或跳过；agent 基于 DeepAgents/LangGraph 构建，会话检查点存于 SQLite，可跨页面刷新恢复。简历存于浏览器 IndexedDB，模型密钥仅随请求携带。编辑器可脱离 agent 独立运行；面试与云同步属托管版功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 就地提出修改、用户逐条 accept/skip 的编辑流
-- 20 套 ATS 友好模板，颜色/字体/版式可调
-- 原生 MCP 服务器，AI 编程工具可基于 schema 做补丁式编辑
-- 自托管模式纯浏览器运行，数据仅存 IndexedDB
+- AI 修改以逐条 diff 提议，未接受不保存
+- 简历本地存于 IndexedDB，密钥加密存放且服务器不存
+- agent 校验简历与源材料，标记无法在源材料中找到的经历条目
+- MCP 服务器供 Claude Code/Codex/Cursor 读写简历
 
 ## 适用场景
 
-- 编辑并优化针对特定 JD 的简历
-- 获取简历健康评分与可执行的修改建议
-- 让 Claude Code/Cursor 等工具直接读写我的简历
-- 多语言简历翻译与 AI 模拟面试练习
+- 针对职位描述优化并翻译简历
+- 从零创建简历并按目标岗位打分
+- 用 AI 编码工具通过 MCP 编辑托管账户中的简历
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7:  The open-source AI resume workbench. The AI proposes edits in place; you accept or skip each one.
-> L26: **Magic Resume is an open-source AI resume workbench: the AI proposes edits in place and you accept or skip each on
-> L68: - **JD matching** — AI reads a job description and rewrites content to fit.
+> L86: `pnpm dev` starts the editor on http://localhost:3000 and the agent on `http://127.0.0.1:4000`. Editing works witho
+> L114: - **The agent** (`apps/agent`) is a DeepAgents harness on LangGraph with a Fastify HTTP layer. It mounts the skill
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e946d262d669` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `88ce371d1a72` · [字段定义](../../DATASET.md)*

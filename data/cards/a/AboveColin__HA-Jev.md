@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AboveColin/HA-Jev) · [官网](https://jev.cdevries.dev/) · 个人维护
 
-**Home Assistant 集成：向 TypeSafe Jev 提问并把回答变成实体**
+**Home Assistant 集成：用决策模型回答家庭问题并转为可自动化实体**
 
-连接 TypeSafe Jev 决策模型 API 的 Home Assistant 自定义组件：把 typed 问题（概率/选项/评分）的每个回答变成可自动化操作的传感器实体，提供 jev.noul/choice/score/ask/box 五个动作、一个 AI Task 实体和面向 Assist 的对话代理；支持附加摄像头快照供 jev.box 定位。附带维修检查、每日 token 预算与费用报告、25 个一键导入蓝图和 15 个示例。需 Home Assistant 2026.9+ 与 typesafe.ai 的 API key，经 HACS 或手动复制安装。
+将 TypeSafe Jev 决策模型接入 Home Assistant：每个问题配置为传感器，输出概率、选项分布或分数值实体；提供五个动作（noul/choice/score/ask/box）供自动化调用并返回响应变量；附带 AI Task 实体响应 ai_task.generate_data 与 2026.11+ 的 ai_task.evaluate，可设为决策默认；为 Assist 提供会话代理；支持附加摄像头快照、定位图中物体；报告每日调用与 token 成本并有预算；内置 25 个蓝图与 15 个示例。需 Home Assistant 2026.9+ 与 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个问题的回答变成传感器实体（概率/选项/评分）
-- jev.noul/choice/score/ask/box 五个动作可在自动化中调用并返回变量
-- 面向 Assist 的对话代理与 AI Task 实体
-- 25 个一键导入蓝图、每日 token 预算与费用报告
+- 问题即传感器：概率/选项分布/分数三类实体可直接自动化
+- 五个动作在自动化内返回响应变量，AI Task 支持 generate_data 与 evaluate
+- 会话代理接入 Assist，动作可附带摄像头快照并定位图中物体
+- 25 个一键导入蓝图，报告每日调用与 token 成本及预算
 
 ## 适用场景
 
-- 把家中某项判断（如概率、选择）变成可自动化的实体
-- 通过语音用 Assist 查询家居状态判断
-- 用现成蓝图处理忘关洗衣机、开窗开暖气等场景
+- 把'洗衣机忘关/开窗开着暖气'这类情况做成自动化判断
+- 用语音通过 Assist 提问并获得数值化回答
+- 按每日 token 预算监控集成开销
+- 利用摄像头快照让动作基于画面回答问题
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: Ask TypeSafe Jev questions about your house and get numbers
+> L12: back. Jev is a decision model, not a chat model. It answers a typed question with a
 > L25: - Questions become sensors: a probability,
-> L38: - A conversation agent for Assist routes
+> L40: - A conversation agent for Assist routes
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `afb9a71c1374` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `05a8d974d98a` · [字段定义](../../DATASET.md)*

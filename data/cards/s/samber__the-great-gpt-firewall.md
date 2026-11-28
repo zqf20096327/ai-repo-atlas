@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/samber/the-great-gpt-firewall) · 个人维护
 
-**记录各网站通过 robots.txt 屏蔽 AI 爬虫的扫描清单**
+**用 robots.txt 屏蔽 AI 爬虫/GPT 的网站清单**
 
-对新闻媒体、流媒体、社交平台、学术出版、开发者站点等约 200 个网站进行 robots.txt 扫描，按 11 个类别列出各站点对 AI Agent/AI 爬虫的封锁状态（通过/封锁/未知）及国别，每月更新并附各类别统计比例。README 说明 robots.txt 指令机制与常见爬虫 User-agent（如 GPTBot），并提供 Python 抓取脚本用于重新扫描生成表格，供关注 AI 爬虫与内容封锁话题的人查阅。
+一个按月更新的策展清单，收录通过 robots.txt 限制 AI Agent、AI 爬虫与 GPT 访问的网站。内容按新闻、流媒体、音乐、社交、科研、开发者等十余个类别组织，每类给出扫描数、放行/屏蔽/未知占比及逐站状态表；附 OpenAI 等爬虫的 robots.txt 用户代理规则示例。仓库提供 Python 爬虫脚本用于扫描并重建 README，清单定位为信息参考而非工具。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 约 200 个网站、11 个类别的 robots.txt 封锁状态扫描结果
-- 每类别附通过/封锁/未知比例统计，每月更新
-- 提供 scrape.py 抓取脚本可重新扫描
-- 声明清单仅作信息用途，认可网站限制爬虫的权利
+- 按 10+ 类别组织、每月更新的网站屏蔽状态清单
+- 附 OpenAI 等爬虫的 robots.txt 用户代理规则示例
+- Python 爬虫脚本可重新扫描并生成表格
+- 征集贡献：扩充网站库、中文网站与新分类
 
 ## 适用场景
 
-- 查看我关注的新闻或流媒体网站是否屏蔽 AI 爬虫
-- 了解各内容行业对 AI Agent 的封锁比例分布
-- 基于扫描脚本自行更新或扩展网站数据
+- 查看特定网站是否在 robots.txt 中屏蔽了 AI 爬虫
+- 了解新闻、科研等类别网站的屏蔽比例
+- 为网站配置 robots.txt 时参考各爬虫用户代理写法
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`网页抓取` `精选清单` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: # The Great GPT Firewall 📛
 > L3: This collection is a curated list of websites that employ the `robots.txt` file to restrict access to AI Agents, AI 
+> L5: It will be updated monthly.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `dfc566623bac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `494e70e3e9f8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FrancoStino/opencode-skills-collection) · [官网](https://www.npmjs.com/package/opencode-skills-collection) · 个人维护
 
-**OpenCode 插件：预置 2400+ AI 技能并自动同步更新**
+**为 OpenCode 用户自动下载并同步 2400+ AI 技能的插件**
 
-面向 OpenCode 编辑器的插件，随 npm 包预置 2400+ 通用 AI 技能并保持自动同步。核心是 SkillPointer 架构：技能按类别存于隐藏 vault，仅注册约 100 个轻量指针技能，避免技能列表涌入模型上下文；模型按需通过 skill 工具加载指针、再用 read 读取 vault 中的 SKILL.md。支持基于风险等级的技能过滤、CI 时危险技能隔离与内容安全扫描、以及配置驱动的技能补丁。安装仅需在 opencode.json 中声明插件，OpenCode 启动时经 Bun 自动下载。
+OpenCode 插件，捆绑 2400+ 通用技能的预打包快照并在启动时自动同步。采用 SkillPointer 架构：技能存放在按类别组织的隐藏 vault 中，仅注册约 100 个轻量指针技能以控制上下文占用；模型在推理时通过 skill 工具加载指针，再用 read 读取所选 SKILL.md。支持按风险等级过滤技能（默认全量加载、过滤需配置）、CI 阶段的内容安全扫描与配置驱动的技能内容补丁。依赖 Bun ≥ 1.3，通过 OpenCode 配置文件安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SkillPointer 架构：仅注册约 100 个指针技能，避免上下文被技能列表淹没
-- 预置 2400+ 技能并自动同步更新
-- 风险等级过滤与 CI 内容安全扫描（隔离危险技能）
-- 配置驱动的技能内容补丁（Skill Patcher）
+- SkillPointer 架构：约 100 个指针技能替代 2450 条注册项，控制上下文占用
+- 按风险等级（safe/critical/offensive 等）的可配置技能过滤
+- CI 阶段检测并剥离递归调用等危险技能模式
+- 配置驱动的 Skill Patcher 可中性化问题指令
 
 ## 适用场景
 
-- 为 OpenCode 一键获得大量现成 AI 技能
-- 控制技能数量对模型上下文的占用
-- 按风险等级屏蔽含敏感操作的技能
+- 为 OpenCode 会话提供按需加载的技能库
+- 避免数千条技能说明涌入模型上下文
+- 屏蔽含攻击性安全工具的技能内容
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: > An OpenCode plugin that bundles and auto-syncs a universal collection of AI skills —
-> L18: **OpenCode Skills Collection** ships a pre-bundled snapshot of 2400+ universal skills for OpenCode.
+> L10: > An OpenCode plugin that bundles and auto-syncs a universal collection of AI skills —
+> L17: **OpenCode Skills Collection** ships a pre-bundled snapshot of 2400+ universal skills for OpenCode.
+> L20: thousands of entries — the plugin uses a **SkillPointer** architecture: skills are stored in a hidden vault organiz
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6a687d3cb5d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `07dcc61cd298` · [字段定义](../../DATASET.md)*

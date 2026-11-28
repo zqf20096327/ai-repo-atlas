@@ -2,15 +2,15 @@
 
 ⭐ 102 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/virastack/start) · [官网](https://virastack.com/start) · 个人维护
 
-**为 Next.js/TanStack Start 生成项目脚手架并配置 AI 编码规则**
+**为 Next.js/TanStack Start 项目生成脚手架并配置 AI 编码规则**
 
-交互式 CLI，用一条命令创建 Next.js 或 TanStack Start 项目：复制模板、按所用的包管理器安装依赖、生成 feature-sliced 架构基础与严格 TypeScript/Zod 配置。它询问用户使用的 AI 编码工具（Claude Code、Cursor），随后运行 @virastack/ai init 写入各工具原生格式的架构规则、AGENTS.md 及三个设计技能（emil-design-eng、better-ui、better-accessibility），并可追加 @virastack/mask、@virastack/password 工具。支持 pnpm/npx/yarn/bun 调用、非交互模式与 --skip-install、离线降级。
+交互式命令行脚手架工具：一键创建 Next.js 或 TanStack Start 项目模板，内置状态管理（TanStack Query、Zustand）、表单（React Hook Form、Zod）、测试（Vitest、MSW）等技术栈。创建过程中询问用户使用的 AI 编码工具（Claude Code、Cursor），并通过 @virastack/ai 为其写入架构规则、AGENTS.md 与设计技能文件；也可选择 none 仅生成通用规则。支持可选模块（users、auth、cart 等）的添加与移除，提供土耳其语提示与非交互模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条命令脚手架 Next.js 或 TanStack Start 项目（含默认状态/表单/UI/测试技术栈）
-- 按所选 AI 工具（Claude Code/Cursor）写入原生格式架构规则与 AGENTS.md
-- 自动安装三个设计技能到 .agents/skills/（Claude Code 下为 .claude/skills/）
-- 支持 pnpm/npm/yarn/bun 与非交互模式、--skip-install、离线降级
+- 交互式 CLI 生成预配置架构的 Next.js/TanStack Start 项目
+- 为 Claude Code/Cursor 写入架构规则、AGENTS.md 与三个设计技能
+- 模块化添加/移除功能模块（users、auth、cart、checkout 等）
+- 支持 pnpm/npm/yarn/bun 四种包管理器与 --skip-install 离线路径
 
 ## 适用场景
 
-- 快速启动带预配置架构的 Next.js 或 TanStack Start 项目
-- 让 Claude Code 或 Cursor 从第一天起遵循项目架构规则
-- 向现有项目追加 mask/password/ai 等 ViraStack 工具
+- 快速初始化带类型安全与测试设施的前端项目
+- 让 AI 编码助手从一开始遵循团队技术栈规则
+- 按需向现有项目添加表单、地址、密码等模块
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L7: *Scaffolding CLI for Next.js and TanStack Start: ViraStack tools and AI rules in one command*
 > L22: - **Built-in AI Protocols:** Asks which AI coding tools you use (Claude Code, Cursor) and sets up **ViraStack AI** 
-> L58: 4. Runs `@virastack/ai init --agent <your choice>`. It never overwrites files you changed.
-> L59: 5. Installs three design skills: `emil-design-eng` (Emil Kowalski), `better-ui` and `better-accessibility` (Jakub K
+> L52: Select none to get plain rules in `.agents/rules/` that any agent can read through `AGENTS.md`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `4ed2bd04abc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `609cc23114d9` · [字段定义](../../DATASET.md)*

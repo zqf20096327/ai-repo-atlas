@@ -2,9 +2,9 @@
 
 ⭐ 104 · Go · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/omarluq/cc-relay) · [官网](https://cc-relay.ai) · 个人维护
 
-**Go 编写的 LLM API 网关：多密钥池化与跨供应商故障转移**
+**面向 Claude Code 的多供应商 LLM API 网关**
 
-面向 Claude Code 等 Anthropic API 客户端的 LLM 网关，用 Go 编写：将多个 Anthropic API key 池化以聚合速率限制，把简单任务路由到更轻量的模型，在多个供应商（Bedrock/Azure/Vertex 及 MiniMax、Z.AI、Ollama 等 Anthropic 兼容供应商）之间自动故障转移，支持企业凭证与个人 key 并用。以 AGPL-3.0 许可的开源仓库形式提供，附 Website、Documentation 与 Go Reference 徽章。README 主体较短，安装运行细节位于文档站。
+用 Go 编写的 LLM API 网关，部署在 Claude Code 与多个上游供应商之间：将多个 Anthropic API key 池化以共享速率限制，按任务把简单请求路由到轻量模型，在供应商之间自动故障转移，并可接入企业 Bedrock/Azure/Vertex 与个人 API key 并存。支持 Moonshot (Kimi)、MiniMax、Z.AI、Ollama 等 Anthropic 兼容供应商。以单个二进制分发（Download 徽章），许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨多个 Anthropic API key 池化速率限制
-- 供应商间自动故障转移（Bedrock/Azure/Vertex 及兼容供应商）
-- 按任务轻重路由到不同模型
-- 支持接入 MiniMax、Z.AI、Ollama 等 Anthropic 兼容供应商
+- 多个 Anthropic API key 的速率限制池化
+- 按任务将请求路由到轻量模型以节省费用
+- 供应商之间自动故障转移
+- 支持企业 Bedrock/Azure/Vertex 与个人 API key 并用
 
 ## 适用场景
 
-- Claude Code 用户聚合多个 API key 突破速率限制
-- 把简单任务路由到更轻量模型以控制成本
-- 供应商不可用时自动切换，避免任务中断
+- 在 Claude Code 中同时使用多个 Anthropic API key
+- 把简单子任务路由到更便宜的模型
+- 在企业云上模型凭据与个人 API key 之间自动切换
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L20:  Claude Code connects to one provider at a time. But what if you want to:
-> L24:  🛡️ Never get stuck with automatic failover between providers
+> L28:  cc-relay makes all of this possible.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8a49ac64596c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7d27923a213a` · [字段定义](../../DATASET.md)*

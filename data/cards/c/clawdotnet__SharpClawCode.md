@@ -2,9 +2,9 @@
 
 ⭐ 110 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/clawdotnet/SharpClawCode) · 组织维护
 
-**.NET 10 的 C# coding-agent 运行时与嵌入式 SDK**
+**面向 .NET 开发者的 C# coding-agent 运行时与 CLI**
 
-面向构建 AI 开发者工具与 agentic CLI 的 .NET 原生 coding agent 运行时，基于 Microsoft Agent Framework，提供持久会话、检查点、append-only 事件日志、权限感知的工具执行、provider 抽象（Anthropic 与 OpenAI 兼容后端）、本地运行时目录（Ollama/llama.cpp）、MCP 支持、插件与技能、Roslyn 级 .NET 代码智能、结构化遥测与 JSON 友好 CLI。既可作独立 CLI（含原生二进制与 NuGet 工具安装）也可通过 SharpClaw.Code 嵌入托管；限制：框架依赖安装需 ASP.NET Core 10 共享运行时，语义加载与构建验证仍需 .NET SDK。
+以 .NET 10 / C# 13 构建的编码代理运行时，提供 CLI 与可嵌入 SDK 两种形态。核心机制包括持久会话（checkpoint、append-only 事件日志）、带权限审批的工具执行、模型提供方抽象、MCP 服务器注册与托管、插件/技能扩展，以及 Roslyn 符号级 .NET 代码智能。要求 .NET SDK 10，可通过 NuGet 工具、原生二进制包或源码构建安装；语义加载与构建验证仍需 .NET SDK。面向构建 AI 开发者工具、agentic CLI 和 MCP 工作流的团队。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 持久会话、检查点与 append-only 事件日志及恢复感知编排
-- 权限模式、审批门与工作区边界的工具执行中介
-- MCP 出站注册与权限感知 stdio/Streamable HTTP 工具托管
-- 提供 REPL 与 build/plan/spec 三种工作流模式及稳定 JSON 输出
+- 持久会话模型：checkpoint、append-only 事件日志与恢复编排
+- 权限模式与审批门控（readOnly/workspaceWrite/dangerFullAccess）
+- 提供方抽象支持 Anthropic 与 OpenAI 兼容后端，本地目录含 Ollama、llama.cpp
+- Roslyn 符号解析、引用查找与带撤销的重命名
 
 ## 适用场景
 
-- 团队在 .NET 生态内构建 C# coding agent 而非拼凑临时脚本
-- 为编辑器或自动化客户端嵌入托管 agent 运行时（SDK + SSE 端点）
-- 构建带会话持久化与可审计性的 MCP 客户端/运行时
+- 为 .NET 生态构建可嵌入的编码助手后端
+- 运行本地或托管的多会话编码代理 CLI
+- 搭建带权限审计的 MCP 客户端/运行时
+- 通过 spec 模式把提示转化为结构化设计文档
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: SharpClaw Code is a C# and .NET-native coding agent runtime for teams building AI developer tools, agentic CLIs, and
-> L12: The repository now ships both a terminal-first agent runtime and an embeddable host SDK through `SharpClaw.Code`, w
-> L134: - building on **Microsoft Agent Framework** without pushing your application core into framework-specific code
+> L112: |Provider abstraction|Run against Anthropic and OpenAI-compatible backends through a typed runtime surface|
+> L116: |.NET intelligence|Resolve exact Roslyn symbols, find references and hierarchy, inspect compiler diagnostics, and 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `a7482df55756` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b48cf14e0991` · [字段定义](../../DATASET.md)*

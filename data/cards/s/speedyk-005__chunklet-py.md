@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/speedyk-005/chunklet-py) · [官网](https://speedyk-005.github.io/chunklet-py/latest) · 个人维护
 
-**面向 RAG/LLM 的文本、代码与文档智能分块 Python 库**
+**面向 LLM/RAG 开发者的多格式文本、代码、文档分块 Python 库**
 
-为开发者、研究者与 AI 工程师提供的文本分块库：提供 SentenceSplitter、DocumentChunker、CodeChunker、SelfTuningChunker 与网页版 ChunkVisualizer 五个工具。采用约束式配置（句子/词元/行/函数等限制可组合），支持 60+ 语言自动检测，处理 PDF、DOCX、EPUB、Markdown、HTML、LaTeX 等 15 种格式，每个分块附带来源、span 等元数据。以 pip 安装的库形式提供，另有 CLI 与源码安装方式；可选功能（结构化文档、代码分块、语言检测等）通过 extras 安装。注意 Version 3 存在破坏性变更。
+Chunklet-py 是一个 Python 文本分块库，将文本、文档和代码切分为带元数据的块，输出包含来源、span 与结构信息。提供五个工具：SentenceSplitter 句子切分、DocumentChunker 文档分块、CodeChunker 代码分块、SelfTuningChunker 混合语料自适应分块和网页可视化工具。约束式配置允许组合句子、token、行数等限制；支持 60+ 种语言自动检测，可插拔 token 计数器与文档处理器；提供 CLI、库调用和 Web 界面三种使用方式。支持 PDF、DOCX、EPUB 等 15 种文档格式。v3 存在破坏性变更，旧包 chunklet 不再维护。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 5 个分块工具：句子切分、文档分块、代码分块、自调优分块、网页可视化
-- 约束式配置：句子/词元/行/函数等限制可组合使用
-- 支持 60+ 语言自动检测与 15 种文档格式（PDF/DOCX/EPUB/LaTeX 等）
-- CLI、Python 库、网页可视化三种使用界面
+- 五个分块工具覆盖句子、文档、代码与混合语料场景
+- 约束式配置：可组合句子/token/section/行数/函数数等限制
+- 多格式支持：PDF、DOCX、EPUB、Markdown、HTML、LaTeX 等 15 种
+- CLI、Python 库、Web 可视化三重接口，块附带来源/span/AST 元数据
 
 ## 适用场景
 
-- 为 RAG 管道准备文本/代码/文档的分块数据
-- 为 LLM 应用预处理长文档并保留结构与元数据
-- 交互式调参并可视化检视分块效果
+- 为 RAG 管道预处理文档并生成带元数据的分块
+- 对源代码做保留结构的分块以供 LLM 处理
+- 多语言文本的句子切分与语言检测
+- 用可视化工具调参观察分块效果
 
 ## 场景标签
 
- · 领域:NLP/RAG 数据处理
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `258ea0fe7d3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3d65f0e51179` · [字段定义](../../DATASET.md)*

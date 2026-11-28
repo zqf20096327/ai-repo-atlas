@@ -2,9 +2,9 @@
 
 ⭐ 110 · C++ · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/shawnshekari/strixite) · [官网](https://huggingface.co/wemoh/Qwen3.8-Flash-Next-strixw) · 个人维护
 
-**面向 AMD Strix Halo 的从零手写 HIP LLM 推理引擎**
+**面向 AMD Strix Halo 单芯片的从零手写 LLM 推理引擎**
 
-个人开发者用 HIP 从零编写的 LLM 推理引擎，专为一个芯片（AMD Strix Halo, gfx1151）和一个模型（Qwen3.8-Flash-Next，512 专家 MoE + 线性注意力）设计。不依赖 llama.cpp/ggml/厂商库，内核手写并与 CPU 参考实现比对。提供 OpenAI 兼容服务器（流式、工具调用、结构化输出）、多 token 预测、RAM/磁盘提示缓存、512k 上下文（YaRN + 8-bit KV cache）、图像输入。仅支持 Linux + Strix Halo + 128GB 内存，Windows/macOS 不支持；权重约 115 GiB 需单独从 Hugging Face 下载；服务器默认无鉴权监听所有接口。
+作者用 HIP 从零编写的 LLM 推理引擎，仅针对一个芯片（AMD Strix Halo, gfx1151）和一个模型（Qwen3.8-Flash-Next）实现，不依赖 llama.cpp/ggml 或厂商库，每个 kernel 手写并与 CPU 参考实现对照。提供 OpenAI 兼容 API 服务器（流式、工具调用、结构化输出）、图像输入、多 token 预测、RAM/磁盘 prompt cache 与 YaRN 512k 上下文。需 128 GB 内存的 Linux 机器与约 120 GB NVMe 空间，从源码构建或用容器镜像运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手写 HIP 内核，不依赖 llama.cpp/ggml/厂商库，内核与 CPU 参考实现比对
-- OpenAI 兼容服务器：流式、工具调用、推理与结构化输出
-- 512k 上下文（YaRN + 8-bit KV cache），RAM 与磁盘提示缓存
-- 容器镜像含服务器与 ROCm 运行时，可用 podman/docker 运行
+- OpenAI 兼容服务器，支持流式、工具调用、结构化输出与 logit_bias
+- 512k 上下文：YaRN + 8-bit KV cache，官方数据中 decode 速度在 0-490k 上下文区间保持平稳
+- prompt cache 存于 RAM/磁盘，长对话续接不重读前文
+- 在 podman/docker 容器镜像中带 ROCm 运行时可直接运行
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上本地运行 Qwen3.8-Flash-Next 做长上下文 agent 编码
-- 将任意 OpenAI 兼容客户端指向本地 5300 端口使用模型
-- 在专用 Linux 机器上搭建长对话不降速的本地推理服务
+- 在 Strix Halo 迷你主机上本地运行大上下文 MoE 模型
+- 为 agent 编码会话提供本地长上下文推理服务
+- 作为 OpenAI 兼容后端接入现有客户端
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L50: strixite is an LLM inference engine I wrote from scratch in HIP for exactly one chip and one model:
-> L62: - **OpenAI-compatible server** - chat completions with streaming, tool calls, reasoning and structured output
+> L53: strixite is an LLM inference engine I wrote from scratch in HIP for exactly one chip and one model:
+> L65: - **OpenAI-compatible server** - chat completions with streaming, tool calls, reasoning, structured output and
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `feb99ecd5596` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1029e4ceb014` · [字段定义](../../DATASET.md)*

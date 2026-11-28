@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/day50-dev/mansnip) · [官网](https://day50.dev) · 个人维护
 
-**把 manpage 相关片段注入 LLM 上下文的 CLI/MCP 工具**
+**向 LLM 提示注入本地 manpage 相关片段的文档检索工具**
 
-DAY50 开源套件中的命令行工具：读取本地 manpage，按查询词输出自包含的可浏览片段，供终端查阅或以 --llm 模式注入提示词上下文，README 展示对比整页 man 的 token 消耗约减少 98%。另附 mcp-server.py 提供 MCP 服务器形式，可被模型调用以获取本机软件文档。通过 pip/pipx/uv 安装，适用于任何 manpage。
+Mansnip 是 DAY50 工具套件之一，用于解决无关文档占用上下文窗口的问题：智能检索本地系统 manpage，仅输出与查询相关的片段，以自包含可浏览的分节形式呈现，包含行号与层级上下文。提供 --llm 模式将结果注入 LLM 提示，另附带 MCP 服务器（mcp-server.py）。作者称相比整页 manpage 可减少约 98% 的 token 成本。同时也可作为 man 的命令行替代来查阅文档。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DAY50 开源套件中的命令行工具：读取本地 manpage，按查询词输
 
 ## 能力要点
 
-- 按查询从 manpage 提取相关片段注入上下文
-- README 给出整页 man 与 mansnip 的 token 消耗对比（98% 减少）
-- 附带可用的 MCP 服务器（mcp-server.py）
-- uvx mansnip 直接运行，支持 --llm 输出模式
+- 智能检索 manpage 并只输出查询相关的片段
+- --llm 模式将文档片段注入 LLM 上下文窗口
+- 附带 MCP 服务器（mcp-server.py）
+- 输出含行号与层级上下文的可浏览分节
 
 ## 适用场景
 
-- 让 LLM 引用本机实际安装软件的 manpage 而非联网文档
-- 减少向上下文注入无关文档的 token 开销
-- 终端中快速检索 manpage 片段替代翻页搜索
+- 让 LLM 使用本机实际安装软件的正确文档而非网络资料
+- 在终端快速定位 manpage 中的内置命令或选项
+- 通过 MCP 服务器向 AI 工具链提供本地文档
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 上下文管理
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: **Mansnip**, part of the DAY50 suite of open-source tools for AI workflows, solves the problem of irrelevant documen
-> L33: There's also a ready-to-go MCP server for it in `mcp-server.py`.
+> L7: Intelligently put only the parts of manpages you care about into your context window:
+> L31: There's also an MCP server in `mcp-server.py`.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `dfb32f57a51f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e5bf138a4b73` · [字段定义](../../DATASET.md)*

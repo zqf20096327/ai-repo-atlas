@@ -2,9 +2,9 @@
 
 ⭐ 105 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 个人维护
 
-**面向 AI agent 的本地一体化记忆引擎：向量+图+列存**
+**本地优先的 AI agent 可解释记忆引擎数据库**
 
-单一二进制同时提供向量检索（HNSW）、图查询（原生 MATCH 子句）与列式过滤，以 VelesQL 统一查询；核心机制包括：why() 沿类型化链接回溯证据路径、无 LLM 的确定性上下文编译器（compile_context，按 token 预算压缩并记录每片段决策）、持久化 MemoryService。本地优先：记忆路径无云端、无 API key。安装途径覆盖 pip、cargo、npm、Docker、WASM 浏览器端；通过 MCP server 接入 Claude Code、Codex CLI 等客户端，支持 Ollama 作为可选语义嵌入后端。默认嵌入器为确定性 hash（词法而非语义），语义召回需自行配置。
+单二进制融合向量、图与列式三种引擎，用统一查询语言 VelesQL 访问；why() 通过图链接返回每条召回背后的证据路径，压缩决策带规则 id、原因与风险级别。写入路径无模型调用，默认离线 hash 嵌入器为词法匹配，可选 Ollama 等本地嵌入模型做语义召回。记忆路径无云、无 API key，数据不出本机。提供 Python/Node SDK、MCP 服务器、REST 接口、WASM 浏览器构建与 Docker 镜像，面向为 AI agent 提供持久记忆的开发者。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 向量+图+列存三引擎融合于单一查询语言
-- why() 沿类型化链接返回召回的证据路径，跨会话可用
-- 确定性上下文编译器：无 LLM、无网络，82.5% 输入 token 节省有 committed harness
-- 提供 MCP memory server、Claude Code hooks、共享守护进程与多客户端接入
+- 向量+图+列式三引擎单二进制，统一 VelesQL 查询
+- why() 返回每条召回的证据路径，含无共同词汇的关联事实
+- 本地优先：无云、无 API key，记忆路径无 LLM 调用
+- 确定性上下文编译器按 token 预算压缩并记录逐片段决策
 
 ## 适用场景
 
-- 给编程 agent 配置可审计的持久记忆，跨会话保留决策原因
-- 在 token 预算内压缩 agent 累积上下文以降低账单开销
-- 本地部署兼具语义检索与关系查询的数据库，数据不出机器
+- 给 AI agent 加可审计的跨会话持久记忆
+- 在离线/隔离环境中本地运行 agent 记忆库
+- 压缩超长工具结果与上下文以降低 token 开销
+- 用一条查询同时做语义相似、图关系与列过滤
 
 ## 场景标签
 
-`向量数据库` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: cargo install velesdb-memory                                    # the local MCP memory server
-> L129: Agents burn most of their budget re-reading redundant context. `compile_context` / `compile_transcript` (MCP, or `
+> L5:  One ~14 MB binary fuses vector + graph + columnar under a single query language — with an agent memory that shows i
+> L74: **Memory used *continuously*, not just available:** `integrations/agent-hooks/` wires six Claude Code hooks — `Sess
+> L66: claude mcp add velesdb-memory -- ~/.cargo/bin/velesdb-memory    # any MCP client works
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `82baacb19f2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f83c8d3b45ab` · [字段定义](../../DATASET.md)*

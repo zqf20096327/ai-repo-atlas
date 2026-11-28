@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/IrtezaAsadRizvi/ai-megalist) · 个人维护
 
-**225+ AI 工具策展索引：按任务与角色组织，附选型建议**
+**按任务场景分类的 300+ AI 工具索引清单**
 
-一个 Awesome 风格的 AI 工具清单仓库：收录 225+ 工具，按“要做的事”分为五大集群 22 个类别（助手、研究、编码、图像、视频、语音、音乐、Agent、本地模型等）。提供三种浏览路径：一句话需求→类别速查、八种职业角色（工程师/科研/营销/创作者/设计师/创始人/学生/知识工作者）的推荐工具栈、完整索引表。每条目附一句适用说明，用 OSS/Local/Free 标注许可与免费层，角色表中的加粗项为默认推荐。MIT 许可，接受 PR。
+以「要完成的任务」为组织维度的 AI 工具策展索引，收录 337 个工具，分五大集群、23 个类别，每个工具附简述。提供三种检索路径：按意图的一行式快速查找表、按八种角色（工程师/研究者/营销/创作者/设计/创始人/学生/知识工作者）的推荐栈、以及完整索引。条目以标签区分开源、本地运行、免费额度等属性，并有社区提交区。MIT 许可，接受 PR。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 225+ 工具按任务而非模型厂商分类，覆盖 22 个类别
-- 八种职业角色的现成工具栈，加粗标注默认选择
-- OSS / Local / Free 约定标注区分开源、本地运行与免费层工具
+- 337 个工具按五集群 23 类别组织
+- 八种角色的即用型工具栈推荐表
+- OSS/Local/Free 属性标签区分开源与本地运行条目
+- 接受社区 PR 提交条目
 
 ## 适用场景
 
-- 按'我要做什么'快速找到对应类别的候选 AI 工具
-- 查看自己职业角色下的推荐工具组合与备选
-- 对比同类工具的定位与免费层信息
+- 想按具体任务快速找到合适的 AI 工具
+- 按职业角色了解该领域的常用工具组合
+- 对比同类工具的替代选项
 
 ## 场景标签
 
@@ -36,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: A curated, opinionated index of AI tools - categorized by the **job to be done**, not by which lab built the model.
-> L19: 3. **Browse the index**: 225+ tools across five clusters and 22 categories.
-> L6: Awesome
+> L17: A curated, opinionated index of AI tools - categorized by the **job to be done**, not by which lab built the model.
+> L21: 3. **Browse the index**: 337 tools across five clusters and 23 categories.
+> L23: > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningf
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `07ca17dd6de0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `670856ae1cf4` · [字段定义](../../DATASET.md)*

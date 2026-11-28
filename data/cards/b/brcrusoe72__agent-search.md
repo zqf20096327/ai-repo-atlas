@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/brcrusoe72/agent-search) · [官网](https://pypi.org/project/agentsearch-client/) · 个人维护
 
-**面向 AI agent 的自托管搜索 API，捆绑 SearXNG，无需第三方 API key**
+**给 AI agent 用的自托管搜索 API 与 MCP 服务器**
 
-在 SearXNG 之上封装 FastAPI 层，向 AI agent 提供多引擎去重搜索、跨引擎评分、递进式内容提取（含浏览器渲染、Wayback Machine、PDF、YouTube 字幕）、查询扩展、域名信任评分、提示注入清洗与失败模式分析等能力。支持 Docker Compose 一键部署与原生 Python 运行，可选 Tor 匿名私有栈与本地 bearer 认证。提供 Python SDK、LangChain 工具示例与 MCP server，可接入 Claude Desktop、Cursor、Windsurf。
+在 SearXNG 之上包一层 FastAPI 服务：去重、跨引擎打分、分层内容抽取（含浏览器渲染、Wayback、Google Cache 等回退链）、查询扩展、域名信任评分、提示注入清洗与缓存，通过 /search、/read 等端点一次调用返回结果与正文。面向需要联网检索的 AI agent 场景，提供 MCP 服务器形态与 Docker 一键部署，也可本地原生运行（Python 3.11+ 与可用的 SearXNG 实例）。另含可选经 Tor 匿名化的私有栈与 bearer token 认证。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- SearXNG 之上的 FastAPI 搜索 API，无需第三方搜索 API key
-- 10 级递进式内容提取链（含浏览器渲染、Wayback、PDF、YouTube 字幕）
-- 7 种策略搜索模式（general/code/academic/news 等）与深度查询扩展
-- MCP server 可接入 Claude Desktop、Cursor、Windsurf；可选 Tor 匿名私有栈
+- 捆绑 SearXNG，无需第三方搜索 API key，一条命令 Docker 部署
+- 分层内容抽取链：直取、Readability、浏览器渲染、Wayback、Google Cache 等多级回退
+- 多引擎去重打分、查询扩展、提示注入清洗、paywall 检测与失败记录
+- 垂直模式直连 GitHub、arXiv、Crossref、Wikipedia、PyPI 等免 key 数据源
 
 ## 适用场景
 
-- 给 AI agent 提供自托管、无按次计费的网页搜索与内容提取服务
-- RAG 流程中获取带提取内容的搜索结果
-- 需要匿名搜索路径时启用 Tor 私有栈
+- 给 agent 或 RAG 流程提供自托管的联网搜索与网页正文抽取
+- 在无第三方搜索 API key 的环境下部署检索服务
+- 需要经 Tor 匿名化出网的检索私有栈
+- 按模式（代码/学术/新闻/参考）定向检索垂直数据源
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `语义搜索` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Self-hosted search API for AI agents. Layered content extraction with isolated browser rendering. Optional Tor-anony
-> L73: AgentSearch wraps SearXNG with a FastAPI layer that adds the pieces agents usually need on top of raw search: dedup
-> L264: ### MCP server (Claude Desktop, Cursor, Windsurf)
+> L104: AgentSearch wraps SearXNG with a FastAPI layer that adds the pieces agents usually need on top of raw search: dedu
+> L148: |`/search`|GET|Multi-engine web search with deduplication and scoring|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `92574425119e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `c339715db0bf` · [字段定义](../../DATASET.md)*

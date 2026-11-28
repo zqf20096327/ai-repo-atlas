@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
 
-**自托管 AI agent 工作台：让非工程师安全地用 LLM 处理敏感数据**
+**自托管隐私优先的 AI agent 工作台：让非工程师安全运行 LLM agent**
 
-自托管的 ChatGPT 式 Web 应用：用户通过 OAuth 或 API key 接入 Gmail、Slack、Drive、GitHub 等已有服务，让 LLM agent 在其上执行任务。面向需要在敏感内部数据上使用 AI 的用户，安全机制在服务端强制执行：私有/公开模式互斥（私有模式无出网通道，公开模式隔离内部资源）、脚本在无出网的 Podman 沙箱运行、写操作需人工批准卡片确认。支持多 LLM 提供商（Claude/OpenAI/Gemini/OpenRouter/Ollama 等）、插件式上游服务接入、技能库与子 agent。本地模式通过 run.py 一键启动，依赖 Python 3.11+ 与 Node.js 18+。
+Quest 是一个自托管的 ChatGPT 风格 Web 应用：用户连接邮箱、文档、Slack 等已有服务，通过 per-user OAuth 或 API key 让 LLM agent 在其上工作，面向处理敏感数据的非技术用户。核心机制包括 private/public 模式互斥（私有没有公网出口、公共无内部资源）、写操作需人工批准的 action request 卡片、无网络出口的 Podman 脚本沙箱、插件架构接入上游服务，以及凭据、模型健康与成本报告的管理面板。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 私有/公开模式互斥：会话不同时持有敏感数据与开放网络通道
-- 写操作经 action request 人工批准（含 diff 预览），重启后待审批保留
-- 多 LLM 提供商抽象（Claude/OpenAI/Gemini/Vertex/OpenRouter/Ollama/vLLM 等）
-- 文件系统发现的插件架构接入上游服务，继承安全模型
+- private/public 模式互斥，保证敏感数据与开放网络通道不同时存在
+- 写操作走 action request 人工批准卡，带 diff 预览
+- 脚本在无网络出口的临时 Podman 容器中执行
+- 插件目录式接入上游服务，含 GitHub/Twitter 参考插件
 
 ## 适用场景
 
-- 在企业内部邮件、文档、Slack 等敏感数据上运行 LLM agent
-- 非工程师用户通过 Web UI 与审批卡片安全使用 AI agent
-- 自托管部署并按用户管理凭据、功能开关与成本报表
+- 让 agent 基于团队邮件、文档、Slack 数据工作而不外泄
+- 非工程团队成员通过 Web UI 配置并使用 AI agent
+- 需要人工审批 agent 对外写操作的场景
+- 自托管部署一个面向内部用户的 LLM agent 平台
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A self-hosted AI agent workbench: a ChatGPT-style web app where people connect the services they
 > L17: Quest runs agentic conversations against multiple LLM providers and gives the agent carefully
+> L74: Everything happens in the web UI: OAuth connect buttons in Settings, approval cards instead of
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2c9474e8f16f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6a8aace1013c` · [字段定义](../../DATASET.md)*

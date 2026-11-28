@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/okunator/cellseg_models.pytorch) · [官网](https://okunator.github.io/cellseg_models.pytorch/) · 个人维护
 
-**PyTorch 细胞/细胞核实例分割模型库，供显微图像分析**
+**给数字病理/显微图像研究者用的细胞核实例分割 PyTorch 库**
 
-基于 PyTorch 构建的 2D 细胞与细胞核实例分割 Python 库，提供六个多任务编码器-解码器模型家族（HoVer-Net、Cellpose、Omnipose、Stardist、CellVit-SAM、InstanSeg）及配套后处理方法；编码器、解码器与预测头可配置，支持细胞类型分类与可选组织分割，可对单张图像、滑动窗口与全切片图像做推理，并支持 ONNX 导出。通过 pip 安装，预训练权重托管于 CSMP Hub（Hugging Face），另提供数据集、变换、损失与指标用于训练评估。
+基于 PyTorch 的 2D 细胞/细胞核实例分割库，包含 HoVer-Net、Cellpose、Omnipose、Stardist、CellViT-SAM、InstanSeg 六个编码器-解码器模型家族及配套后处理方法，支持可配置编码器/解码器/预测头、细胞类型分类与可选组织分割，可对单图、滑动窗口和整张切片推理，并提供训练所需的数据集、变换、损失与指标，全部模型支持 ONNX 导出。预训练权重通过 CSMP Hub（Hugging Face）下载。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 六个细胞/细胞核实例分割模型家族（HoVer-Net、Cellpose、Omnipose、Stardist、CellVit-SAM、InstanSeg）
-- 预训练权重通过 CSMP Hub（Hugging Face）分发
-- 支持单图、滑动窗口与全切片图像推理及 ONNX 导出
-- 提供 9 个带许可说明的制备数据集及训练/评估组件
+- 六个模型家族（HoVer-Net/Cellpose/Omnipose/Stardist/CellViT-SAM/InstanSeg）
+- 预训练 checkpoint 经 CSMP Hub 分发
+- 支持单图、滑动窗口与 whole-slide 图像推理
+- 全部模型支持 ONNX 导出
 
 ## 适用场景
 
-- 在显微图像或数字病理切片上分割细胞与细胞核实例
-- 用 PanNuke 等公开数据集训练或微调分割模型
-- 将分割模型导出为 ONNX 部署
+- 对病理切片或显微图像做细胞/细胞核实例分割
+- 用自备数据集训练微调分割模型
+- 将分割模型导出 ONNX 部署
 
 ## 场景标签
 
-`目标检测` `微调` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L18: **cellseg-models.pytorch** is a library built upon PyTorch that contains multi-task encoder-decoder architectures a
 > L26: - Six model families for cell and nuclei instance segmentation.
+> L30: - Inference on individual images, sliding windows and whole-slide images.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `cb1bd8406596` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f450a5240365` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 106 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/clabby/tact) · 个人维护
 
-**终端编码 Agent：驱动 GPT-6 与 Claude 模型改代码、审代码**
+**终端里的编码 agent TUI：在命令行与浏览器中驱动模型改代码**
 
-基于 Nanocodex 的终端编码代理，开箱运行 OpenAI GPT-6 模型，也可驱动 Anthropic Claude 模型（默认关闭）。每个进程附带 Web 界面，可从浏览器或手机访问，含代码审查面板、实时 diff 与行内评论。支持子代理委派、跨会话长期记忆（本地 SQLite 或远端团队后端）、技能加载与 MCP 服务器调用。提供安装脚本、crates.io 与容器镜像分发。注意：不沙箱化代理命令，代理以用户权限读写文件并运行进程。
+基于 Nanocodex 构建的 Rust 终端编码 agent，默认运行 OpenAI GPT-6 模型，也可驱动 Anthropic Claude 模型；登录复用 Codex 的 ChatGPT 凭据或 API key。每个进程同时提供 Web 界面（含代码评审面板），经 Tailscale 或 SSH 隧道可远程访问。支持 agent 向子 agent 委派任务、跨会话长期记忆（本地 sqlite 或远程后端）、技能加载与 MCP 服务器调用。README 明确警告不做命令沙箱，agent 以当前用户权限读写文件与运行进程。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 终端 UI 与同进程 Web 界面双前端，共享会话、草稿与记录
-- 子代理委派（默认开启，并发上限默认 32）
-- 跨会话记忆：本地 SQLite 或远端团队命名空间后端
-- 支持 MCP 服务器、技能加载与 Tailscale 远程访问
+- 终端 TUI 与浏览器 Web 界面共享同一会话（含代码评审面板）
+- 子 agent 委派与跨会话记忆（本地 sqlite，可接远程团队后端）
+- 复用 Codex ChatGPT 登录凭据，也可走 OPENAI_API_KEY
+- 安装脚本与二进制自带校验和/签名验证的 self-update
 
 ## 适用场景
 
-- 在终端里让 AI 代理读写代码并执行任务
-- 在浏览器或手机上继续查看和操控终端中的代理会话
-- 通过分支审查面板做 AI 代码评审并回发给代理
+- 在终端中让 agent 读取与修改代码仓库
+- 手机/浏览器远程接入本机运行的编码会话
+- 在评审面板中对分支 diff 做 AI 评审与提问
+- 团队共享 agent 记忆（远程 memory 后端）
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L8: Tact is a coding agent for your terminal, built on Nanocodex.
-> L9: It runs OpenAI's GPT-6 models out of the box and can also drive Anthropic's Claude models. Alongside
+> L12: memory across sessions, load skills, and call MCP servers.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `09b2f79be719` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `61002568c9c7` · [字段定义](../../DATASET.md)*

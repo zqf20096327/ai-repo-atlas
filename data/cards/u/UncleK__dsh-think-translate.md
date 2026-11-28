@@ -1,16 +1,16 @@
 # UncleK/dsh-think-translate
 
-⭐ 89 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护
+⭐ 89 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/UncleK/dsh-think-translate) · 个人维护 · 中文 README
 
-**DeepSeek Harness 网页端的思维链实时翻译插件**
+**DeepSeek Harness Web UI 的推理链/任务卡/答案多语言翻译插件**
 
-面向 DeepSeek Harness Web UI 的第三方客户端插件：在显示层实时将模型的推理链、任务卡片与回答翻译为 8 种目标语言之一，原文保留在转录中，译文不进入模型上下文。翻译通过可拖拽排序的服务商链完成，内置 google gtx、bing 与本地 Ollama，可添加 OpenAI 兼容/Anthropic 端点，并可自动发现 DSH 配置中已有的服务商。代码行、路径与正则不被翻译。以 dsh plugin 命令安装，需随 DSH 重启生效。
+以 DSH 插件形式安装的显示层翻译工具：将 DeepSeek Harness Web UI 中的思考链、任务卡、答案及自动审核拒绝理由译为 9 种目标语言，原文保留、译文不进入模型上下文。提供多 provider 按序自动回退、术语表（内置 60 条预设+自定义）、Markdown/代码/路径保护、浏览器端译文缓存。支持本地 Ollama 模型按需加载与空闲释放；凭据经 DSH 托管。与官方翻译插件互斥，需完整重启 DSH 生效。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 推理链/任务卡片/回答实时翻译为 8 种语言，仅在显示层、不消耗上下文
-- 可拖拽排序的服务商链：google/bing/本地 Ollama/OpenAI 兼容/Anthropic 自定义端点
-- 自动发现 DSH profiles 中已配置的服务商，密钥运行时解析不落盘
-- 段落与句子感知分块；代码、路径、URL、正则不翻译
+- 翻译思考链、任务卡、答案与审核拒绝理由，原文保留且译文不进入模型上下文
+- 多 provider 按序回退：Ollama/Google/Bing/OpenAI/Anthropic，失败冷却 30 秒后重试
+- 本地 Ollama 模型按需加载与空闲释放（默认 5 分钟，可选 1-60 分钟或关闭）
+- 内置 60 条 AI/编程术语预设词表，每语言最多 128 条自定义术语
 
 ## 适用场景
 
-- 观看中文思维链模型时以自己语言阅读推理过程
-- 在 Auto review 拒绝卡片上阅读译成目标语言的审查理由
-- 用本地 Ollama 模型离线翻译思考链
+- 非英语用户阅读 DeepSeek Harness 的推理过程与任务清单
+- 本地 Ollama 模型驱动翻译、不经外部 API
+- 团队统一 AI 术语译法（如"智能体"译为 AI agent）
 
 ## 场景标签
 
- · 领域:LLM 客户端插件/翻译
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: Translate the **reasoning / thinking chain (chain-of-thought), task cards and answers** of the DeepSeek Harness Web
-> L19: - **🔗 Dynamic provider chain** — order providers by drag-and-drop and enable/disable each one. Built-ins (google gt
+> L3:  Display-layer translation for DeepSeek Harness.
+> L77: **Ollama · Google · Bing · OpenAI · Anthropic Messages API**
+> L110: ### Local translation models: load and release on demand
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4efa531f150b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a1f6d4ece3e9` · [字段定义](../../DATASET.md)*

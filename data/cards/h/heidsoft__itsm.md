@@ -1,10 +1,10 @@
 # heidsoft/itsm
 
-⭐ 88 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/heidsoft/itsm) · [官网](https://cloudmesh.top) · 个人维护 · 中文 README
+⭐ 88 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/heidsoft/itsm) · [官网](https://cloudmesh.top) · 组织维护 · 中文 README
 
-**面向国内企业的开源 ITIL 服务管理系统（Go + Next.js）**
+**面向国内企业的开源 AI 辅助 ITSM 平台，覆盖 ITIL 核心流程**
 
-覆盖 ITIL 核心流程的企业级 ITSM 系统：工单、事件、问题、变更、SLA、CMDB、BPMN 2.0 工作流、知识库与 RBAC 多租户。AI 定位为辅助（LLM Gateway、分诊、摘要、RAG），要求可降级、留审计且不绕过人工审批；另有 MCP server 让 Agent 直接操作 268 条命令。异步操作用事务 + outbox 模式保证可靠。多数核心流程已可用，服务目录、BPMN、AI 辅助、报表等仍为预览阶段；通过 Docker Compose 部署，界面中文优先。
+以 Go + Next.js 构建的开源 IT 服务管理系统，覆盖 ITIL 事件/问题/变更/SLA/CMDB/知识库，使用 BPMN 2.0 做审批与流程编排，支持多租户隔离、RBAC、审计日志与事务+outbox 可靠异步执行。AI 部分定位为辅助：LLM Gateway 提供分诊、摘要与 RAG 知识检索，可配置降级，不绕过人工审批。提供 Docker Compose 开发与生产部署路径，支持私有化、SaaS、MSP 三种模式，v1.6.x 处于生产加固阶段，部分模块标记为预览。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BPMN 2.0 流程编排绑定工单/事件/变更，事务 + outbox 可靠异步
-- CMDB 配置项与关系参与事件/变更的影响分析，含阿里云发现适配
-- AI 辅助（LLM Gateway、分诊、摘要、RAG）必须可降级并有审计记录，不绕过人工审批
-- 零依赖 MCP server 将 268 条命令暴露给 Claude Desktop 等 Agent 客户端
+- 覆盖 ITIL 事件/问题/变更/SLA/CMDB 流程闭环，BPMN 2.0 审批编排
+- AI 辅助模块：LLM Gateway、分诊、摘要、RAG，支持按配置降级
+- MCP server 将 353 条命令暴露给 Claude Desktop 等 Agent 客户端
+- 多租户隔离、RBAC、审计日志与事务+outbox 异步可靠性
 
 ## 适用场景
 
-- 搭建统一受理与分派员工请求的 IT 服务台
-- 运维治理中做事件、CI、SLA、问题、变更闭环管理
-- 通过 BPMN 配置审批与跨系统流程
-- 私有化、SaaS 或 MSP 模式下的多租户服务管理
+- IT 服务台统一受理、分派和跟踪员工请求
+- 运维治理中事件、CI、SLA、问题、变更的闭环管理
+- 私有化或 SaaS/MSP 模式下的多组织多租户服务
+- 基于开放 API 与 Go + Next.js 做二次开发定制
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L25: - **AI 是辅助不是替代**：分诊、摘要、知识检索可以用 AI，但必须能降级、有审计记录，不会绕过人工审批
-> L52: |AI 辅助|预览|LLM Gateway、分诊、摘要、RAG|
-> L296: |AI/RAG|LLM Gateway、pgvector、OpenAI/兼容接口、Ollama 可选|
+> L5: 一个面向国内企业的开源 IT 服务管理系统，覆盖 ITIL 核心流程，支持 BPMN 工作流编排、CMDB、SLA、知识库和多租户。
+> L43: - **AI 是辅助不是替代**：分诊、摘要、知识检索可以用 AI，但必须能降级、有审计记录，不会绕过人工审批
+> L70: |AI 辅助|预览|LLM Gateway、分诊、摘要、RAG|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `afe93e285900` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8078fbe70fae` · [字段定义](../../DATASET.md)*

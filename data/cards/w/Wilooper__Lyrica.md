@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Wilooper/Lyrica) · [官网](https://test-0k.onrender.com) · 个人维护
 
-**自托管歌词 REST API：聚合 8 源并支持 AI 翻译与多级同步**
+**面向 Web 应用的多源歌词聚合 API，附 AI 翻译**
 
-基于 Python/Flask 的歌词聚合 API 服务：从 LRCLIB、Genius、YouTube Music、NetEase、Apple Music 等 8 个源并行抓取歌词，支持纯文本、行级 LRC、词级与音节级时间戳，并按音节→词→行→纯文本自动降级。AI 部分为通过 Groq LLM（openai/gpt-oss-120b）实现的实时歌词翻译与罗马音转写，以及情感/情绪分析。无需注册即可开箱运行，支持 Docker 部署、Gunicorn 多 worker、代理池与多级缓存。面向需要歌词数据接口的开发者。
+Flask REST API，聚合 LRCLIB、Genius、Apple Music、YouTube Music、NetEase 等 8 个歌词来源，支持纯文本、LRC 行级、逐词卡拉OK与音节级同步时间戳，提供歌曲自动补全端点与心情/情绪元数据。缓存为 L1 内存 LRU + L2 Redis + L3 磁盘三级结构。可选开启基于 Groq LLM 的实时翻译与罗马化。通过 Docker Compose 或 Python 虚拟环境部署，v2-beta 处于测试分支、官方建议生产环境使用 v1.5。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 个歌词源聚合与音节→词→行→纯文本多级同步降级
-- Groq LLM 实时歌词翻译与罗马音转写（多 key 轮换）
-- 情感/情绪分析、曲目元数据、Apple Music 趋势榜与 MusicBrainz 搜索建议
-- L1 内存 + L2 Redis + L3 磁盘三级缓存与代理池轮换
+- 8 个歌词源聚合与默认回退序列（LRCLIB→Lrcmux→Genius→…）
+- 行级/逐词/音节级三档同步时间戳（LRC、Karaoke、Apple Music AMP）
+- L1 内存 + L2 Redis + L3 磁盘三级缓存
+- 可选 Groq LLM 实时翻译与罗马化
 
 ## 适用场景
 
-- 为卡拉OK或音乐播放器应用提供词级/音节级同步歌词接口
-- 获取多语言歌词的实时翻译与罗马音转写
-- 自托管歌词服务并部署到 VPS、Docker 或云平台
+- 卡拉OK播放器获取逐词高亮时间轴
+- 音乐流媒体客户端接入统一歌词 API
+- 无障碍跟读工具使用行级同步歌词
+- 给歌词加翻译与罗马化字幕
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: > **A high-performance Python/Flask REST API for plain & timestamped lyrics, word-level sync, metadata, sentiment an
-> L30: **Lyrica** aggregates song lyrics from **8 active sources** with intelligent sync-level fallback, fast parallel exe
-> L35: - 🌐 **AI Translation**: Translate & romanize lyrics on-the-fly via Groq LLM (`&translate=true`).
+> L5:  High-performance, multi-provider lyrics aggregation API for plain, synchronized (LRC), word-level, and syllable-lev
+> L26: - 🤖 **AI Translation & Romanization**: Real-time lyrics translation and script transliteration via Groq LLMs.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `fd71d1395f68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5b6a23e3d33b` · [字段定义](../../DATASET.md)*

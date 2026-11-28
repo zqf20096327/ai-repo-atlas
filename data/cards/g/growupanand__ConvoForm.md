@@ -2,15 +2,15 @@
 
 ⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
 
-**把传统表单转成 AI 对话式数据收集的开源表单工具**
+**让企业/个人把静态表单变成 AI 对话式数据收集应用**
 
-基于 Next.js/Turborepo 的表单产品：用户用自然语言描述需求由 AI 生成表单，填写者以聊天对话形式回答问题，AI 实时校验回答并追问，另提供实时编辑器与提交页品牌定制。面向需要数据收集的建站/产品团队，支持自托管。技术栈含 PostgreSQL、Drizzle ORM、tRPC、Clerk 认证、Resend 邮件，并带 websocket 服务与 Telegram webhook 渠道服务；本地运行需 Node.js v22+、pnpm、Bun 与 PostgreSQL。
+ConvoForm 将传统静态表单转换为聊天式对话体验：填写者以对话方式逐题回答，AI 实时校验回答并按需追问；创建者可用自然语言描述需求由 AI 生成表单，并通过实时编辑器即时查看改动、自定义提交页品牌样式。技术栈为 Next.js + tRPC + Drizzle ORM + PostgreSQL，认证用 Clerk，另含 realtime server 与 Telegram channels server。本地开发需 Node.js 22+、pnpm、Bun 与 PostgreSQL。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 自然语言描述需求由 AI 生成表单
-- 对话式答题界面与 AI 实时校验追问
-- 表单实时编辑器与提交页品牌定制
-- 提供自托管路径与文档站（Apache 2.0 开源）
+- 自然语言描述需求，AI 生成表单结构
+- 聊天式填写界面，AI 实时校验并追问
+- 实时编辑器即时预览表单改动
+- 含 realtime server 与 Telegram webhook channels server
 
 ## 适用场景
 
-- 用 AI 快速生成调查或报名表单
-- 以聊天对话方式收集用户回答并自动校验
-- 自托管部署到自己的服务器与数据库
+- 把问卷/登记表做成对话式收集流程
+- 用自然语言快速生成调查表单
+- 通过 Telegram 渠道接收表单数据
 
 ## 场景标签
 
- · 领域:表单/数据收集
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 low · 依据 README sha `8099ec023896` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d4ae274e9e01` · [字段定义](../../DATASET.md)*

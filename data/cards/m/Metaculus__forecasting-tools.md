@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Metaculus/forecasting-tools) · 组织维护
 
-**构建 Metaculus AI 预测机器人的 Python 框架与预测工具集**
+**为 Metaculus 构建预测 Bot 并辅助人类做预测的 Python 框架**
 
-Metaculus 官方维护的预测工具框架：提供预置的 Forecasting Bot（MainBot/TemplateBot），可对二元、多选、数值、日期类问题进行研究、生成多个独立预测并聚合为最终预测，可选发布到 Metaculus；用户可继承 TemplateBot 重写预测与研究方法。附带 Metaculus API 封装、基于 litellm 的统一 LLM 接口（重试、成本追踪、结构化输出）、MonetaryCostManager 费用管理与 Streamlit 前端。通过 pip 安装，可选 extras 提供更重依赖；包仍处实验阶段，API 稳定性无保证。
+Python + Streamlit 构建的预测与研究工具集：提供可直接接入 Metaculus FutureEval 锦标赛的预测 Bot（内置 MainBot 与 TemplateBot，可继承自定义研究/预测方法而无需重写聚合与 API 代码）、Metaculus API 封装（读取/发布问题与锦标赛）、基于 litellm 的通用 LLM 封装（重试、结构化输出、代码执行、成本追踪）及费用上限管理。用户需自行配置环境变量（Metaculus token 及可选的搜索 API key），包仍处于实验阶段，API 不保证完全稳定。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Metaculus 官方维护的预测工具框架：提供预置的 Forecasting Bot（
 
 ## 能力要点
 
-- 预置 MainBot/TemplateBot，可继承重写预测与研究方法
-- 基于 litellm 的 GeneralLlm 统一接口：重试、成本追踪、结构化输出（含 pydantic 类型校验）
-- MetaculusClient 封装 API，支持问题/锦标赛交互与群组问题处理
-- MonetaryCostManager 追踪 AI 与 API 花费上限
+- 内置 MainBot/TemplateBot 两个预测 Bot，可继承 TemplateBot 自定义
+- MetaculusClient 封装 Metaculus API，支持多类型问题与锦标赛
+- 基于 litellm 的 GeneralLlm 提供重试、结构化输出与成本追踪
+- MonetaryCostManager 按 max_cost 上限追踪 AI/API 开销
 
 ## 适用场景
 
-- 快速搭建参加 Metaculus FutureEval 机器人锦标赛的预测机器人
-- 对自定义问题生成带研究依据的概率预测
-- 通过统一接口调用多模型并追踪预测任务成本
+- 让 Bot 代表我参加 Metaculus FutureEval 预测锦标赛
+- 对难回答的现实问题批量生成概率预测并保存推理记录
+- 统一封装多家 LLM 并控制 API 花费预算
 
 ## 场景标签
 
- · 领域:AI 预测/预测平台工具
+`模型网关` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: - 🎯 **Forecasting Bot:** General forecaster that integrates with the Metaculus FutureEval bot tournament and provid
 > L23: - **General LLM Wrapper:** A unified interface around litellm with retry logic, the Metaculus proxy, structured out
-> L90: Generally all you have to do to make your own bot is inherit from the TemplateBot and override any combination of t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `58ed2bcdba11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c5d4170b4848` · [字段定义](../../DATASET.md)*

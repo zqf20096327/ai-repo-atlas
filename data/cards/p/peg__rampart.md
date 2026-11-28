@@ -2,9 +2,9 @@
 
 ⭐ 93 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 组织维护
 
-**给 AI agent 运维者的开源策略审批与审计防火墙**
+**AI agent 的本地策略防火墙：审计并控制 agent 行为**
 
-面向操作 AI 编码代理（Claude Code、Codex、Cursor、OpenClaw 等）的开发者与运维人员，在其 hook/插件/代理/进程边界处评估动作并返回 allow/ask/deny，实施本地 YAML 策略（支持热重载与 CLI 快捷规则）。决策进入哈希链审计日志，敏感动作经人工审批队列处理。核心引擎为 Go 二进制，默认本地运行、无需 LLM 或厂商流量；明确定位为安全边界而非沙箱，不能观测已放行进程内的任意系统调用与网络流量。支持 brew、脚本安装器与 go install。
+以 Go 编写的策略引擎，部署在 agent 工具的钩子、插件、代理与进程边界处，对 shell、文件、网络、MCP 等动作在执行前做本地策略判定（deny/ask/放行），生成哈希链审计日志，并支持人工审批队列。面向运维/开发者，为 OpenClaw、Claude Code、Codex、Cursor 等 agent 提供统一管控。策略为本地 YAML 热重载，默认无需 LLM 调用；自身是策略边界而非沙箱，无法观测已放行进程内部的任意系统调用与流量。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 在 10 类 agent 集成边界执行 allow/ask/deny 策略判定
-- 哈希链审计日志，含凭据形状脱敏与审计校验命令
-- 本地 YAML 策略热重载，核心执行与校验不依赖 LLM
-- 对无原生 hook 的 agent 提供 wrap（shell 边界）与 preload（LD_PRELOAD）方式
+- 执行前策略判定：deny/ask/放行，选择性人工审批
+- 哈希链审计日志，凭证形状脱敏
+- 本地 YAML 策略热重载，核心执行不依赖 LLM
+- 多集成边界：原生钩子/插件、MCP stdio 代理、shell wrap/preload
 
 ## 适用场景
 
-- 为多个 AI 编码工具统一配置操作策略与审批流程
-- 审计 agent 在本机执行过的命令、文件与网络动作
-- 拦截读取凭据文件或危险命令等敏感操作并转人工审批
+- 限制 AI coding agent 读取 SSH 私钥等敏感文件
+- 对 kubectl apply 等高危命令强制人工审批
+- 为团队提供 agent 操作的统一审计追踪
+- 通过 MCP 代理管控无原生钩子的 agent
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: **Open-source policy and approval control for AI agents.**
 > L20: It sits at supported hooks, plugins, proxies, and process boundaries; evaluates
-> L21: the action against local policy; and returns `allow`, `ask`, or `deny` before the
-> L85: |**Local and model-free by default**|The policy engine is a Go binary. Core enforcement and verification do not req
+> L86: |**Local and model-free by default**|The policy engine is a Go binary. Core enforcement and verification do not req
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `d200062c4848` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `56ec14959996` · [字段定义](../../DATASET.md)*

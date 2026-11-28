@@ -2,9 +2,9 @@
 
 ⭐ 96 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
 
-**在单张游戏显卡上本地运行 125B MoE 模型的推理引擎分支**
+**让 125B MoE 模型在 RTX 3060 12GB/30GB 内存本地运行的推理引擎分叉**
 
-Strata 的 fork，面向低配硬件用户：把 Qwen3.8-Flash-Next（125B，78-111 GB 量化文件）的三层专家分层放置于显卡、RAM 与 SSD，配合预读学习与替身专家机制，在 RTX 3060 12 GB + 30 GB RAM 的机器上以 50-70 tokens/s（IQ3_S）运行，上下文达 262K，全程离线。另设分支支持 DeepSeek-V4.1-Flash 与 Edge0-145B。README 声明仅在单台机器、单一模型上测过，其他显卡/系统未验证。
+Strata 推理引擎的分叉（MIT），面向在自己硬件上搭建本地 LLM 的玩家与调优者。核心机制是把 MoE 专家按热度分三层放置——显卡、RAM、SSD——并用可学习的预取器预测后续层所需专家、提前从 SSD 读取，配合替身专家替换与草稿头投机解码，使 78GB IQ3_S 量化的 Qwen3.8-Flash-Next 在 30GB 内存下以 50-70 tokens/s 运行（262K 上下文）。全流程本地运行，仅首次从 Hugging Face 下载模型；README 声明结果来自单机单模型测试。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Strata 的 fork，面向低配硬件用户：把 Qwen3.8-Flash-Next（125B，78-
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
@@ -20,16 +20,16 @@ Strata 的 fork，面向低配硬件用户：把 Qwen3.8-Flash-Next（125B，78-
 
 ## 能力要点
 
-- 三层专家存储：显卡→RAM→SSD，30 GB RAM 运行 78-111 GB 模型
-- 学习式预读：提前 1/2/4 层猜测所需专家（85/78/71% 命中）
-- 替身专家 + flip re-check 可选精确复算
-- 262K 上下文，45K 会话次轮 0.4s 恢复
+- 三级专家放置：显卡 → RAM → SSD，可学习预取从 SSD 提前读取专家
+- 替身专家替换机制及可选的翻转复查（STRATA_FRAGILE_RECHECK）
+- 草稿头投机解码与在线自调优（校准、预算自测）
+- 另一分支支持 341GB DeepSeek-V4.1-Flash（5-10 tokens/s）
 
 ## 适用场景
 
-- 在 12 GB 显存的家用显卡上本地运行 125B MoE 模型
-- 低 RAM、大模型的完全离线推理
-- 长上下文（262K）本地对话与代码生成
+- 在一张 RTX 3060 上本地运行超显存容量的 125B MoE 模型
+- 低内存 PC 上离线跑大上下文（131K-262K）对话
+- 围绕 SSD 流式读取路径调优和实验推理引擎
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Strata 的 fork，面向低配硬件用户：把 Qwen3.8-Flash-Next（125B，78-
 
 ## 证据(README 行号)
 
-> L58: **Yes.** On one RTX 3060 12 GB with 30 GB of RAM and an NVMe SSD, this fork runs Qwen3.8-Flash-Next (Qwen 3.8 Flash
-> L123: The model has 512 experts per layer and picks 10 for every token; only some fit on the card. Everything this fork 
-> L35: A fork of Strata by Niko1221 and contributors (MIT). Strata keeps Qwen's experts in
+> L18:  A 125-billion-parameter AI on one gaming card, streaming from your SSD.
+> L45: A fork of Strata by Niko1221 and contributors (MIT). Strata keeps Qwen's experts in
+> L68: **Does it need a cloud service?** No. Everything runs on your PC. Setup downloads the model once from Hugging Face.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `12092c78419f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b031698bef82` · [字段定义](../../DATASET.md)*

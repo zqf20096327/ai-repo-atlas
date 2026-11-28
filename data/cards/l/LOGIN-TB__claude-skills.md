@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/LOGIN-TB/claude-skills) · 组织维护
 
-**德语 Claude Agent Skills 集合：写作、邮件送达与 DACH 营销技能**
+**面向 Claude 用户的德语开源 Agent 技能集（SKILL.md 格式）**
 
-面向 Claude 生态的 SKILL.md 格式技能仓库，共 15 个德语技能：vermenschlichen（改写文本以减少 AI 式语言痕迹）、zustellbarkeit（带确定性检查脚本分析邮件为何进垃圾箱、纯本地运行）、以及 13 个基于 MIT 许可 coreyhaines31/marketingskills 策展改编的 DACH 营销技能（含来源、上游 Commit 与改动文档）。技能可在 Claude Code（插件市场或手动复制）、Claude-App（ZIP 上传）与 API 中加载；其他 Agent 可将正文用作系统提示。仓库声明技能安装不授权其中描述的外部动作，法律引用非法律建议。
+以 SKILL.md 格式打包的 Claude 技能仓库，可通过 Claude Code 插件市场、手动复制到 ~/.claude/skills 或 ZIP 上传到 claude.ai/Desktop/Cowork 安装。包含德语自然化改写技能 vermenschlichen（基于维基社区 AI 写作特征清单，v1.3.0 处理证据标签措辞）、邮件可达性分析技能 zustellbarkeit（本地脚本按 RFC 8058 等规则机械判定）、Apple HIG 审计技能，以及 13 个 DACH 市场营销技能（改编自 MIT 许可的 upstream 仓库）。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 个德语 SKILL.md 技能，可在 Claude Code / Claude-App / API 使用
-- zustellbarkeit 附确定性检查脚本，纯本地运行、不抓取链接或图片
-- 13 个营销技能为 MIT 上游项目的策展德语改编，改动记录于文档
-- 其他 Agent 可将 SKILL.md 正文用作系统提示（开放格式）
+- 提供 Claude Code 插件市场一键安装与手动复制两种方式
+- zustellbarkeit 附带纯本地运行的检查脚本，不访问链接或图片
+- DACH 市场营销套件含 13 个技能，标注 upstream 来源与改动
+- apple-hig 基于 173 页 HIG 页面整理，附带本地 Python 校验器
 
 ## 适用场景
 
-- 让 Claude 按德语写作规则改写文章与邮件草稿
-- 在发送前分析邮件被判为垃圾邮件的结构与内容原因
-- 面向德奥瑞市场执行 SEO 审计、冷邮件等营销任务
+- 改写德语文稿，去除机器生成的语言模式
+- 分析邮件为何进入垃圾箱
+- 按 Apple HIG 对应用做 UI 审计
+- 执行德语区 SEO 与 B2B 外联营销任务
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: Agent Skills zur freien Nutzung. Ein Skill ist eine Markdown-Datei mit Anweisungen, die Claude lädt, sobald sie zum 
-> L68: Die dreizehn Skills sind kuratierte Bearbeitungen der MIT-lizenzierten `coreyhaines31/marketingskills`. Herkunft, g
-> L161: `vermenschlichen` und `zustellbarkeit` sind Eigenentwicklungen. Die dreizehn Marketing-Skills sind kuratierte deut
+> L89: Die dreizehn Skills sind kuratierte Bearbeitungen der MIT-lizenzierten `coreyhaines31/marketingskills`. Herkunft, g
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4857c495b93a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `040ea4bf85ae` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 99 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/4thd1m/asitpofborscht) · [官网](https://sitp.ai) · 个人维护
 
-**深度学习教科书仓库与配套教学用框架 borscht**
+**从零实现深度学习框架与 GPT 的配套教材代码库**
 
-托管 SITP 教科书源码与 `borscht` 教学 Deep Learning 框架的仓库，采用文学编程（literate programming）组织：./models 下按 Bigram 到 nanochat/nanoreasoner 的 12 个模型阅读顺序讲解神经网络架构，./borscht 下从 Python 张量逐步推进到 Rust、RISC-V、CUDA、Tensor Compiler 与推理引擎，讲解框架构建。运行各模块需本机具备 Python 与 Rust 工具链（通过 borscht/setup.sh 准备），并附研究博客系列。
+托管 sitp.ai 教科书的代码仓库：读者先用教学框架 borscht 训练 nanogpt，随后逐步实现该框架本身，内容按张量/自动微分/GPU 内核/编译器/推理运行时五部分组织，覆盖从 bigram 到 GPT 类模型的 17 个模型实现与对应的 autograd、nn、optim 模块。运行需自备 Python 与 Rust 工具链（通过 setup.sh 安装），README 未提供预构建安装包或 Docker 途径。面向希望以动手实现方式学习深度学习系统的读者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 12 个神经网络模型的文学编程阅读路径（Bigram 到 Post-trained Transformer）
-- 教学框架从 Python 张量逐步实现 Rust/CUDA GPU 内核与 Tensor Compiler、推理引擎
-- 覆盖 GPU 架构演进（Volta→Ampere sm80→Hopper sm90）
+- 从零实现教学深度学习框架 borscht（Tensor/autograd/nn/optim）
+- 17 个模型覆盖 bigram 到 GPT 类架构（RNN/LSTM/Transformer 等）
+- Rust FFI 与 CUDA Rust 内核实现（CPU/GEMM/GPU 优化章节）
+- 附教科书章节链接，源码以 literate programming 形式呈现
 
 ## 适用场景
 
-- 按阅读顺序自学深度学习模型与框架内部实现
-- 通过阅读并运行源码理解 autograd 与 GPU 内核加速
-- 跟进从 modded-nanogpt 到分布式训练的研究博客系列
+- 跟随教材从零训练 nanogpt 并实现自动微分框架
+- 学习 CPU 到 GPU 的 GEMM 内核优化路径
+- 理解编译器与推理引擎在深度学习系统中的位置
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: This repository hosts the https://sitp.ai textbook and the `borscht` teaching deep learning framework (`nanogpt` com
-> L30: Ensure you have Python and Rust toolchains on your machine by running `borscht/setup.sh` in your shell.
+> L3: This repository hosts the https://sitp.ai textbook under ./sitp where you will train `nanogpt`
+> L42: Deep neural framework you both use and implement throughout the SITP textbook, located in `./borscht`:
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `fbc0913e91f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8a43f7c94fb4` · [字段定义](../../DATASET.md)*

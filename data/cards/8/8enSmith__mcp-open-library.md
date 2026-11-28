@@ -2,9 +2,9 @@
 
 ⭐ 103 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/8enSmith/mcp-open-library) · 个人维护
 
-**为 AI 助手提供 Open Library 图书/作者检索的 MCP 服务器**
+**面向 AI 助手的 Open Library 图书检索 MCP 服务器**
 
-实现 Model Context Protocol 的服务器，向 Claude Desktop 等 MCP 兼容客户端暴露 7 个只读工具：按标题/作者/主题/ISBN 等多字段检索图书目录、按姓名检索作者、按 OLID/ISBN/LCCN/OCLC 等标识符获取图书详情、封面与作者照片 URL。返回 JSON 投影而非原始载荷；封面工具会校验图片是否存在；工具标注 readOnlyHint。无需安装构建，可用 npx 直接拉取，也提供 git clone 手动安装与 Docker 测试方式。限制：搜索结果分页 limit≤50、offset≤1000。
+实现 Model Context Protocol 的服务器，封装 Internet Archive 的 Open Library API，向 MCP 兼容客户端（如 Claude Desktop）暴露九个只读查询工具：按题名/作者/主题/ISBN 等检索图书与作者、获取作者详情与照片 URL、获取封面 URL、查询作品的完整记录及各版本列表。所有搜索分页返回（默认 10 条、上限 50），失败以 isError 工具结果返回供助手自行纠正。通过 npx 直接运行，也可 Docker 构建测试，运行需 Node v22+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 7 个只读工具覆盖图书/作者检索、详情与封面 URL 获取
-- 返回 JSON 投影而非原始 Open Library 载荷
-- 工具标注 readOnlyHint/openWorldHint，错误以 isError 工具结果返回
-- 支持 npx 免安装运行，并发布到官方 MCP Registry
+- 九个只读查询工具覆盖图书/作者/作品/版本检索，带 readOnlyHint 注解
+- 搜索结果分页（limit 默认 10、上限 50），返回 JSON 投影而非原始载荷
+- 封面/照片工具先验证图片存在再返回 URL
+- 支持 npx 快速启动、Claude Code 一条命令添加、MCP Registry 命名安装
 
 ## 适用场景
 
-- 让 Claude Desktop 等 MCP 客户端检索 Open Library 书目与作者信息
-- 在 AI 助手对话中查询图书封面与作者照片 URL
-- 通过 MCP Inspector 测试和调试服务器工具
+- 让 Claude Desktop 等助手查询图书与作者信息
+- 在对话中按 ISBN 获取书籍详情与封面图
+- 通过作品 key 查询某本书的全部版本信息
 
 ## 场景标签
 
- · 领域:AI 工具接入/图书数据
+ · 领域:AI 生态/MCP 工具
 
 ## 证据(README 行号)
 
 > L9: A Model Context Protocol (MCP) server for the Open Library API that enables AI assistants to search for book and aut
 > L17: This project implements an MCP server that provides tools for AI assistants to interact with the Open Library. It a
-> L87: This server implements the Model Context Protocol, which means it can be used by any MCP-compatible AI assistant or
+> L106: This server implements the Model Context Protocol, which means it can be used by any MCP-compatible AI assistant o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e03f474004c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d2fbd6b8f0f3` · [字段定义](../../DATASET.md)*

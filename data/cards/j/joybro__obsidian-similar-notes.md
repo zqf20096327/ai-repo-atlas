@@ -2,15 +2,15 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
 
-**Obsidian 笔记语义相似查找与语义搜索插件**
+**Obsidian 插件：打开笔记时显示语义相似的笔记并支持语义搜索**
 
-Obsidian 插件，在笔记下方实时展示语义相似笔记，并提供按语义（而非关键词）搜索整个 vault 的功能。模型层支持多种来源：内置 Sentence Transformer（ONNX 权重，Transformers.js 本地运行，含 WebGPU 加速与 CPU 回退）、OpenAI 及任何 OpenAI 兼容 API（含 OpenRouter 接入）、Ollama 嵌入模型（仅桌面端）。索引数据存于设备本地 IndexedDB，各设备独立维护、不随 vault 同步。另提供将相似笔记结果导出 JSON 供外部编码 agent 复用的命令。
+一款 Obsidian 社区插件，打开笔记时在底部与侧边栏显示语义相似的笔记，编辑后数秒自动刷新；提供按含义而非关键词检索 vault 的语义搜索，编辑器中输入 `;;` 可按含义选取笔记并插入链接。默认内置模型（Hugging Face Sentence Transformer 的 ONNX 版本）在本地运行，无需 API key，笔记文本不外发；也可切换 Ollama、任意 OpenAI 兼容 API 或 Google Gemini。索引本地存储于 IndexedDB，不随同步工具跨设备同步；移动端默认使用云 API 以避免内存不足导致崩溃。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Obsidian 插件，在笔记下方实时展示语义相似笔记，并提供按�
 
 ## 能力要点
 
-- 内置 ONNX Sentence Transformer 模型，本地运行无需 API key
-- 支持 OpenAI/兼容 API、OpenRouter、Ollama（仅桌面）多种嵌入来源
-- Transformers.js + WebGPU 加速，Orama 内置向量数据库
-- 相似笔记结果可导出 JSON 供外部 agent 复用
+- 打开笔记时自动显示相似笔记并随编辑刷新
+- Cmd/Ctrl+Shift+O 语义搜索，`;;` 按含义插入链接
+- 内置模型经 Transformers.js 本地运行，支持 WebGPU 加速与 CPU 回退
+- 可导出相似笔记 JSON 供外部 coding agent 复用
 
 ## 适用场景
 
-- 写作时自动发现 vault 中语义相关的笔记
-- 按含义而非关键词搜索自己的笔记库
-- 让本地或云端嵌入模型在私有笔记中做语义检索
+- 写作时在 Obsidian 中发现自己没想到去查的相似笔记
+- 在大型 vault 中按含义而非关键词检索笔记
+- 本地模型保持笔记内容不出电脑的隐私需求
+- 让外部 agent 读取导出的 JSON 复用相似性搜索
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`知识库管理` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Find semantically similar notes using AI. Choose local models for privacy or cloud APIs for flexibility.
-> L9: As you write, similar notes appear at the bottom of your current note.
-> L15: Press `Cmd+Shift+O` (or `Ctrl+Shift+O`) to search your vault by meaning, not just keywords.
+> L21: - **Similar notes while you write**: notes you didn't think to look for show at the bottom of the note and in a sid
+> L24: - **Private by default on desktop**: the built-in model runs on your computer, with no API key and no note text lea
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5702ba7957da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b78b1723fb10` · [字段定义](../../DATASET.md)*

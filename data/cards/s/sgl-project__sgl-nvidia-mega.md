@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/sgl-project/sgl-nvidia-mega) · 组织维护
 
-**SGLang 的 NVIDIA megakernel 插件：加速小批量 decode 步**
+**SGLang 的 NVIDIA megakernel 插件：融合 decode/verify 步骤**
 
-作为 SGLang 框架的通用插件加载（sglang.srt.plugins 入口），通过 --enable-nvidia-megakernel 标志启用，为覆盖的模型（DeepSeek-V4.1-Flash、Kimi K3）将小批量 decode 步替换为 megakernel：各算子通过 mailbox 与 programmatic dependent launch 传递输出，替代逐算子边界。在模型加载时完成缓冲区与内核编译，CUDA graph 安全，fail-stop 同步且无静默回退。要求 SGLang CUDA 13 镜像、多卡 GB300 配置；声明为实验性，覆盖范围与开关可能变更。源码 clone 后 pip install -e 安装。
+SGLang 的 NVIDIA megakernel 插件：将受支持模型的小批量 decode 与 verify 步骤作为融合内核链运行，经 mailbox 与程序化依赖启动传递输出，替代逐算子执行。由 --enable-nvidia-megakernel 开关启用；不带该标志时 SGLang 按原样运行。覆盖特定模型与 GPU（GB300/B300/B200/GB200/Rubin）；不支持的配置在启动时停止并列出原因。实验性阶段。依赖 SGLang CUDA 13 镜像。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 以 SGLang 插件形式加载，--enable-nvidia-megakernel 启用，关闭时 SGLang 运行不受影响
-- 覆盖 DeepSeek-V4.1-Flash（4×GB300）与 Kimi K3（8×GB300）的小批量 decode 步
-- 加载时构建，步骤内无编译/分配；fail-stop 同步与无静默回退设计
-- 不支持配置在启动时即报错并列出原因
+- decode 与 verify 步骤以融合内核链运行（mailbox + 程序化依赖启动）
+- --enable-nvidia-megakernel 开关启用，不带标志时 SGLang 原样运行
+- EAGLE v2 模型可将 topk-1 decode 步作为单个 CUDA graph 运行（默认关闭）
+- 不支持的配置在启动时停止并逐一列出原因
 
 ## 适用场景
 
-- 在 GB300 集群上运行 DeepSeek-V4.1-Flash 或 Kimi K3 推理服务
-- 替换 SGLang 标准 decode 路径以运行 megakernel 实现
-- 用 SGLANG_NVIDIA_MEGAKERNEL_SLOTS 覆盖槽位做测试与二分排查
+- 在 GB300/B300 GPU 上运行受支持模型的小批量解码
+- 加速推测解码的 verify 步骤（EAGLE/MTP/DFlash）
+- 在 SGLang 部署中按开关试验 megakernel，不加标志则保持原行为
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: The package loads as an SGLang general plugin (the `sglang.srt.plugins` entry point) and is turned on with SGLang's 
-> L5: **SGLang-NVIDIA-Mega** holds the NVIDIA megakernels of the SGLang framework: for each model it covers, the code of i
+> L8: The package is an SGLang
+> L9: general plugin.
+> L10: Start SGLang with `--enable-nvidia-megakernel` and it checks the setup at
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `d49af142dee2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `53824d8c6870` · [字段定义](../../DATASET.md)*

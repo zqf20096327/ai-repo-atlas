@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/ZHYsfl/ai-whys) · 个人维护 · 中文 README
 
-**深度学习与强化学习学习路线：39 个从零实现实验配推导笔记**
+**为 AI 学习者提供深度学习/强化学习/Agent 的 42 个实验学习路线**
 
-上海交通大学博士生个人维护的学习项目，由 39 个实验与 17 章笔记组成，覆盖线性回归到 CNN/ResNet、RNN 到 Transformer/BERT、Q-learning 到 PPO。每个实验包含三部分：数学推导笔记（dl.md/rl.md）、30 余张 Excalidraw 手绘插图（pics/）、可运行代码（code/），代码分从零手写与 PyTorch API 两版。面向有 Python 基础、想系统梳理 ML/DL 知识的本科生与准研究生，建议配合 AI coding agent 使用。深度学习代码改写自《动手学深度学习》，强化学习代码改写自《动手学强化学习》并迁移至 gymnasium 最新版 API。
+系统性学习仓库，按深度学习（实验 1–34）、音频/语音延伸（40–41）、强化学习（35–39）、AI Agents（42）四份笔记组织 42 个实验，每个实验配数学推导笔记、30 余张 Excalidraw 原创插图和可运行代码，多数算法提供从零手写与 PyTorch API 两版实现。目标读者为想系统学 AI 的本科生与入学前研究生。建议结合 Kimi Code、Claude Code、Cursor 等 coding agent 陪跑学习。音频与 Agents 子目录为独立 uv/Go 项目，运行需 Python 3.14（子项目 3.12）与 uv。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 39 个实验各配数学推导、插图与可运行代码三件套
-- 代码分从零手写与 PyTorch API 两个版本，附中文注释
-- PPO 等强化学习实验已迁移至 gymnasium 最新版 API
-- Apache 2.0 开源，笔记与插图为原创内容
+- 42 个实验覆盖线性回归到 BERT、Q-Learning 到 PPO、Neural Audio Codec 到 ASR、LLM-driven Agent
+- 每个实验三件套：推导笔记、Excalidraw 插图、可运行代码
+- 多数算法成对出现：*_low_level 从零手写 + *_high_level 用 PyTorch API
+- AI Agents 模块提供 Go 与 Python 双实现，含 Agent Loop、并行工具调用、记忆机制
 
 ## 适用场景
 
-- 按实验 1→39 顺序系统入门深度学习与强化学习
-- 入学前用实验清单自查基础知识掌握程度
-- 配合 AI coding agent 逐行讲解代码与补齐推导
+- 本科生想从零系统学习深度学习、强化学习或 AI Agents
+- 研究生入学前按实验清单自查基础是否过关
+- 想搞懂公式背后代码实现原因的学习者
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`强化学习` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L6: > 一个系统性的 AI 学习路线：**39 个实验、17 章笔记**，从线性回归到 BERT、从 Q-learning 到 PPO，每个算法都从零实现，并讲清每个"为什么"。
-> L12: ## 39 个实验
-> L72: - **想系统性学 AI、但不知道从何开始的本科生**——不需要先修成堆的理论，跟着实验 1 → 39 的顺序走，就是一条完整的深度学习 + 强化学习入门路线。
+> L6: > 一个覆盖**深度学习、强化学习与 AI Agents**的系统性学习仓库：**42 个实验、19 章笔记**。从线性回归到 BERT，从 Q-Learning 到 PPO，从 Neural Audio Codec 到现代 ASR
+> L22: 共 **42 个实验**，编号与四份笔记中的实验声明一一对应（dl.md 实验 1–34，rl.md 实验 35–39，audio-dl.md 实验 40–41，ai_agents.md 实验 42）。每个实验都有三样东西：**笔
+> L87: ## 这个项目适合谁
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `5d86ab791295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e9cf69c35d9c` · [字段定义](../../DATASET.md)*

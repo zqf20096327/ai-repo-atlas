@@ -2,9 +2,9 @@
 
 ⭐ 110 · 推送 2026-11-25 · [GitHub](https://github.com/BeOnAuto/runtime) · [官网](https://on.auto) · 组织维护
 
-**自托管的业务自动化 playbook 运行时，全程记录账本**
+**为企业客户运行 Auto playbooks 的执行运行时**
 
-执行由 agent 构建的 playbook 的运行时：playbook 由 brain（函数集合）与协调函数的 workflows 组成，每次函数或 workflow 调用产生带结果与所用版本的 run，统一记入 ledger；Connections 提供外部服务的授权访问。配套 Auto Studio 用于查看与管理。以 npx 启动本地模式（localhost:5555，无登录），也可通过 Docker 镜像或自托管部署；需 Node.js 26.10+，仅支持 macOS/Linux。Elastic License 2.0 源码可得许可。
+Auto Runtime 是运行 Auto playbooks 的软件组件。使用方式有两条路径：通过 Auto Cloud 直接使用，无需本地安装；企业客户可按需申请在自有基础设施上运行。文档位于 on.auto/docs。README 未给出本地安装命令、系统依赖或许可证信息，功能细节需查阅外部文档。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,14 @@
 
 ## 能力要点
 
-- playbook 结构：brain + workflows，函数可直接运行
-- 每次调用产生 run 记录（结果+版本），统一 ledger
-- npx 一键启动本地模式或 Docker 镜像部署
-- Auto Studio 提供查看与管理界面
+- 运行 Auto playbooks 的运行时软件
+- 提供 Auto Cloud 托管使用方式
+- 企业客户可申请自托管部署
 
 ## 适用场景
 
-- 自托管运行业务自动化 playbook（如 Accounts Payable 示例）
-- 让 agent 生成的工作流在受控权限下反复执行与测试
-- 通过 ledger 审计每次运行的输入输出与版本
+- 通过 Auto Cloud 运行 agentic 业务流程 playbook
+- 企业客户在自有基础设施上运行 Auto 运行时
 
 ## 场景标签
 
@@ -37,8 +35,8 @@
 
 ## 证据(README 行号)
 
-> L5: A playbook contains one **brain**, its reusable function collection, and **workflows** that coordinate those functio
-> L7: Your agent builds and directs the work. **Auto Runtime** stores and executes it; **Auto Studio** lets you inspect an
+> L3: Auto Runtime is the software that runs Auto playbooks.
+> L7: Running Auto Runtime on your own infrastructure is available to enterprise customers on request. To talk to us about
 
 ## 星数曲线
 
@@ -54,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `a09337198b24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ad8116671d3e` · [字段定义](../../DATASET.md)*

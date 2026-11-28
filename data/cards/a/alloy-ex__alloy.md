@@ -2,9 +2,9 @@
 
 ⭐ 93 · Elixir · MIT · 推送 2026-11-27 · [GitHub](https://github.com/alloy-ex/alloy) · [官网](https://alloylabs.dev) · 个人维护
 
-**Elixir 的模型无关 agent 循环库：完成-工具调用-循环**
+**Elixir 的模型无关 agent 循环库，处理 LLM 调用与工具执行**
 
-面向 Elixir 开发者的最小 agent harness，只提供完成-工具调用循环与提供商线格式翻译：支持 6 个 provider（Anthropic、Gemini、OpenAI、Codex、xAI 及兼容任意 OpenAI 兼容 API 的 OpenAICompat），内置 read/write/edit/bash 四个工具，支持流式输出、中间件钩子、默认开启的上下文压缩（工具结果清理+摘要压缩）、memory 工具、Anthropic 提示缓存、推理块保留与预算限制。会话、持久化、调度、UI 等明确排除在库外，交给应用层的 OTP 机制处理。约 1 万行代码，经 Hex 以 mix 依赖安装。限制：bash 工具的受限模式是护栏而非沙箱。
+面向 Elixir 开发者的最小 agent 循环库：发送消息到 LLM、执行工具调用、循环直至完成，一行代码切换 provider。定位为 harness 而非框架，只负责协议与循环（wire-format 转换、tool-call 循环、消息块规范化），不涉及会话、持久化、记忆、调度或 UI，这些交给应用层与 OTP 运行时。含 6 个 provider、4 个内置工具、统一流式事件、上下文压缩、中间件与遥测。4 个必需运行时依赖，约 21,000 行代码。通过 mix.exs 依赖安装，另提供 alloy_agent 附属库处理有监督 agent 进程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 6 个 provider 含 OpenAICompat（可接 Ollama/OpenRouter/DeepSeek/Mistral/Groq 等）
-- 上下文压缩中间件：批量清理工具结果 + 摘要压缩，超长自动恢复
-- 保留 OpenAI 加密推理 / Anthropic 签名思考 / DeepSeek 系 reasoning_content 块
-- Anthropic 提示缓存断点，官方称输入 token 节省 60-90%
+- 6 个 provider 适配（Anthropic、Gemini、OpenAI、Codex、xAI、OpenAICompat）
+- 4 个内置工具（read/write/edit/bash）与 inline 工具定义
+- 统一 :reasoning 开关与版本化流式事件封套
+- 上下文压缩：工具结果清理加摘要式压缩，可配置保留量
 
 ## 适用场景
 
-- 在 Elixir/OTP 应用中嵌入任意 LLM 的工具调用 agent
-- 通过 OpenAICompat 通道接入本地 Ollama 或第三方 API
-- 为 agent 运行加预算限制与遥测事件
+- 在 Elixir/OTP 应用中接入 LLM 工具调用循环
+- 以子 agent 方案在 BEAM 上实现多 agent 协作
+- 需要跨多个 LLM provider 可移植的推理与结构化输出代码
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L8: **Minimal, OTP-native agent loop for Elixir.**
 > L10: Alloy is the completion-tool-call loop and nothing else. Send messages to any LLM, execute tool calls, loop until d
-> L62: - **6 providers** — Anthropic, Gemini, OpenAI, Codex, xAI, and OpenAICompat (works with any OpenAI-compatible API: 
+> L12: Alloy is a harness, not a framework. Four runtime dependencies, ~21,000 lines — small enough to inspect end-to-end,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `3847684f0db3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e4711fd2272c` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 96 · C++ · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/headpiece747/ninfer-5090-windows) · 个人维护
 
-**NInfer 推理引擎的 Windows 原生移植版，面向 RTX 5090**
+**RTX 5090 专用的 Windows 原生本地 LLM 推理引擎**
 
-将 Neroued/ninfer 的 C++/CUDA 引擎用 MSVC 与 CUDA 13.3 在 Windows 11 x64 上原生构建，不依赖 WSL2 或 Docker。面向 RTX 5090 单卡场景，提供本地 CLI 及 OpenAI/Anthropic 兼容 HTTP API，支持文本、图像、视频输入，262,144 token 上下文，随附 8 个基于 Qwen3.8-27B 五条 nvfp4 量化产物线的启动器，采用 DFlash2/MTP 投机解码与资源感知的长上下文 KV 复用。以发布包（含下载模型的 bat 脚本）安装，也可从源码构建；引擎拒绝 v2 产物，需 v3。
+NInfer 引擎的 Windows 原生移植版，用 MSVC 与 CUDA 13.3 在 Windows 11 x64 上编译，不依赖 WSL2 或 Docker。通过本地 CLI 或 OpenAI-/Anthropic 兼容 HTTP API 运行文本、图像、视频输入；单 GPU、单常驻模型，支持 262,144 上下文与 DFlash2/MTP 投机解码。随附 8 个针对 Qwen3.8-27B 四条 nvfp4 产物线的启动器，发布页提供压缩包下载，也可经 build_windows.bat 一键源码构建。限制：仅支持 RTX 5090（sm_120a），仅接受 v3 容器格式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 8 个 Qwen3.8-27B 启动器，覆盖 262,144 token 上下文与视觉能力
-- DFlash2/MTP 投机解码，单卡实测解码 173-366 tok/s
-- OpenAI/Anthropic 兼容 HTTP API 与本地 CLI
-- 资源感知长上下文复用（Device/Host KV 检查点与驱逐规划）
+- 8 个预置启动器覆盖 Qwen3.8-27B 的五条 nvfp4 产物线
+- 支持 DFlash2 与 MTP 投机解码及全 262,144 上下文的视觉输入
+- OpenAI-/Anthropic 兼容 HTTP API 与本地 CLI 两种运行方式
+- 提供 build_windows.bat 一键自动构建（自动下载 FFmpeg/libjpeg-turbo）
 
 ## 适用场景
 
-- 在 RTX 5090 上本地运行 Qwen3.8-27B 长上下文推理服务
-- 通过 OpenAI/Anthropic 兼容 API 接入现有客户端
-- 对比 DFlash2 与 MTP 投机解码路线的吞吐表现
+- 在 RTX 5090 上本地运行 Qwen3.8-27B 的多模态推理
+- 通过 OpenAI 兼容 API 在本机搭建推理服务
+- 复用前缀 checkpoint 加速长上下文重复请求
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: This repository is the native Windows port of Neroued/ninfer:
 > L7: Docker. It runs text, image, and video prompts through a local CLI or OpenAI-/Anthropic-compatible
+> L91: - Windows 11 x64 and an NVIDIA GeForce RTX 5090 (`sm_120a`);
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `118a8891d43d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5f72aee1464d` · [字段定义](../../DATASET.md)*

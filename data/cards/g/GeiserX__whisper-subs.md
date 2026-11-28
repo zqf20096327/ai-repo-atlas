@@ -2,9 +2,9 @@
 
 ⭐ 130 · C# · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/GeiserX/whisper-subs) · [官网](https://geiserx.github.io/whisper-subs/) · 个人维护
 
-**Jellyfin 插件：用本地 Whisper 为媒体库生成字幕**
+**Jellyfin 插件：用本地 Whisper 模型为媒体库自动生成字幕**
 
-运行在 Jellyfin 内的字幕生成插件：对无字幕的媒体用本地 AI 模型转录音频，生成音频同语言的字幕，并可翻译为英语或 24 种欧洲语言，还支持仅覆盖外语对白的 forced 字幕与音乐库 .lrc 歌词。转录默认跑在本机或用户自加的 worker 上，支持 CUDA/Vulkan/ROCm GPU，可切换 Qwen3-ASR 1.7B（经 CrispASR，实验性）。Linux 服务器可从设置页下载引擎与模型，macOS/Windows 需自行安装 whisper-cli。兼容 Jellyfin 10.11 与 12.1，GPL-3.0-or-later。
+运行在 Jellyfin 内部的插件，为库中没有字幕的条目用本地 AI 模型转录音频生成 SRT 字幕，保存在媒体文件旁并即时刷新条目。默认通过旁路部署的 akou 服务器（Docker 容器）承载模型，也可在本机安装 whisper-cli 引擎独立运行；有 GPU 时使用 CUDA、Vulkan 或 ROCm。支持仅覆盖外语对白的强制字幕、跨自定义 worker 分发转录任务、断点续转与用户按需请求（需批准才消耗 CPU）。支持 Jellyfin 10.11 与 12.1。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 Whisper 转录生成同语言字幕并即时刷新播放器
-- 翻译为英语或 24 种欧洲语言（Canary，实验性）
-- 任务可分发到自有 worker 或托管后端，中断后从时间戳续跑
-- 支持 CUDA/Vulkan/ROCm GPU，可换用 Qwen3-ASR 1.7B（实验性）
+- 按音频语言生成字幕，可译为英文或从英文译为 24 种欧洲语言
+- 默认 akou 服务器承载转录，媒体不离开自控硬件
+- 转录任务可分布到多个自建 worker 或托管端点
+- 中断任务从最后时间戳恢复，夜间扫描跳过已检查条目
 
 ## 适用场景
 
-- 为媒体库中无字幕的影片自动生成字幕
-- 外语影片生成英语字幕或英语音频翻译成其他语言
-- 音乐库自动生成 .lrc 歌词（实验性）
+- 家庭媒体服务器上为无字幕影片自动补字幕
+- 为外语电影生成英文翻译字幕
+- macOS/Windows 之外的平台（TrueNAS、unRAID 等）上自托管字幕生成
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `edae88c9da9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `63421a3c550b` · [字段定义](../../DATASET.md)*

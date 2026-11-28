@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/liiiiiiiiil/coding-agent-from-scratch) · 个人维护 · 中文 README
 
-**教程：用纯 Python 从零逐步搭建 AI 编程 Agent**
+**教程仓库：教开发者用纯 Python 从零搭建编程 Agent**
 
-按 Git tag 与能力阶段组织的教程项目，从最简 agent loop 开始逐步实现工具调用、权限闸门、上下文压缩、后台进程、会话持久化、子代理委派、MCP 接入与任务评测，共 53 课。核心只用 Python 标准库，配置兼容 OpenAI Chat Completions 协议的模型服务后可运行，每课源码、diff 与设计取舍可追溯。面向想理解 LLM agent 运行原理的开发者，同时产出可运行的 mini_agent。
+以课程形式组织的教程项目，主线 v0.53 共 53 课，从最小 agent loop 起步，按 Git tag 分阶段逐步加入工具调用、权限闸门、上下文裁剪与压缩、可靠执行与修复循环、子代理委派、MCP/Skills 接入和任务评测。核心 LLM 调用与 agent loop 只用 Python 标准库，外围交互为可选依赖；每课提供源码、diff 与设计取舍记录。要求 Python 3.10+、Git 及一个 OpenAI Chat Completions 协议兼容的模型服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 53 课分阶段构建：agent loop → 工具/权限 → 上下文 → 可靠执行 → 子代理 → MCP → 评测
-- 核心只用 Python 标准库，外围交互为可选依赖
-- 支持多 provider、Anthropic 协议与 MCP 配置
-- 含独立评测链路与回归比较（v0.50–v0.53）
+- 53 课按 Git tag 组织，每课聚焦一个核心概念且 diff 可追溯
+- 核心实现只用 Python 标准库
+- 覆盖权限闸门、上下文压缩、崩溃恢复、子代理委派与评测链路
+- 支持 MCP 客户端与本地 Skills 按需加载
 
 ## 适用场景
 
-- 跟随课程理解 AI 编程 Agent 的工作原理
-- 按 Git tag 追溯每课源码与设计取舍
-- 在兼容 OpenAI 协议的模型服务上运行 mini_agent 执行编码任务
+- 想理解 LLM agent 内部工作机制的开发者按课程逐步实现
+- 参考其权限、上下文管理和可靠执行的设计取舍
+- 通过评测链路对比不同版本 Agent 的能力收益
 
 ## 场景标签
 
-`教程课程` `编码 Agent` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: ### 逐步生长的编程 Agent：使用 Python 从零开始构建一个能干活的 AI Agent
-> L11: 适合想用 Python 标准库理解 LLM agent 如何运行的开发者。每课聚焦一个版本相对上一版新增的核心概念，源码、diff 和设计取舍都可追溯。
+> L5: ### 逐步生长的编程 Agent：使用 Python 从零开始构建一个能干活的 AI Agent
+> L13: 适合想用 Python 标准库理解 LLM agent 如何运行的开发者。每课聚焦一个版本相对上一版新增的核心概念，源码、diff 和设计取舍都可追溯。
+> L15: **当前状态**：主线版本为 `v0.53`，最新课程为第 53 课：回归比较与能力收益验证。离线自测已完成，真实模型评测尚未完成；详情见评测状态和阶段十四计划。教程以默认分支 `docs/tutorials/` 为准；运行某课时
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2519b343a8c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b5b662156e8f` · [字段定义](../../DATASET.md)*

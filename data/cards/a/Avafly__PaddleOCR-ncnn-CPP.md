@@ -2,9 +2,9 @@
 
 ⭐ 111 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Avafly/PaddleOCR-ncnn-CPP) · 个人维护
 
-**C++ 实现的 PP-OCRv3-v6 OCR 推理，基于 ncnn**
+**PP-OCRv3/4/5/6 的 C++ ncnn 推理实现，供本地部署文字识别**
 
-以 ncnn 为推理框架、C++ 实现的 PP-OCRv3/4/5/6 文字识别（检测 DB + 识别 CRNN 相关结构），灵感来自 PaddleOCR 官方项目。Release 页提供含模型与示例图片的完整项目压缩包，解压后以命令行运行可执行文件处理图片。依赖 OpenCV 4.11.0、ncnn 20241226 与 OpenMP，已在 macOS 15、Debian 12、Windows 10/11 上测试；附 CPU 上的延迟与峰值内存基准数据，FP16 可经 config.json 开关但在部分设备可能产生 NaN。
+参考官方 PaddleOCR 项目实现的 C++ 版本，使用 ncnn 推理框架运行 PP-OCRv3/v4/v5/v6 系列模型，覆盖 DB 文本检测与 CRNN 识别流程。通过 config.json 配置模型与参数（含 FP16 开关），Release 页提供含模型与测试图片的完整归档，可直接以命令行对图片执行 OCR。README 给出 7 个模型档位在 CPU 上的延迟与峰值内存基准，声明已在 macOS、Debian、Windows 上测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PP-OCRv3/4/5/6 多版本模型的 C++ 推理实现
-- 基于 ncnn 推理框架，Release 附模型与示例图
-- 给出多模型 CPU 延迟与峰值内存基准
-- FP16 可通过 config.json 启停
+- 支持 PP-OCRv3/v4/v5/v6 多个模型档位（mobile/server/tiny/small/medium）
+- 基于 ncnn 推理，附 CPU 延迟与峰值内存基准表
+- config.json 可开关 FP16
+- Release 页提供含模型与图片的完整运行归档
 
 ## 适用场景
 
-- 在无 Python 环境的服务器或桌面运行 PP-OCR 推理
-- 对比 PP-OCR 各版本模型的速度与内存占用
-- 作为 ncnn 部署 OCR 的 C++ 参考实现
+- 在无 Python 环境的 C++ 工程里集成 PP-OCR 文字识别
+- 在 CPU/服务器环境本地运行 OCR 并参考基准选择模型档位
+- 跨平台部署 OCR demo
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b270850ff7cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `af1866e21efc` · [字段定义](../../DATASET.md)*

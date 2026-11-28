@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/qualcomm/efficient-transformers) · [官网](https://qualcomm.github.io/efficient-transformers/) · 组织维护
 
-**把 HuggingFace 模型移植到高通 Cloud AI 加速卡的推理库**
+**把 HuggingFace 预训练模型转换为 Qualcomm Cloud AI 加速器可运行格式的库**
 
-高通维护的 Python 库，提供 LLM 模块重实现、图变换（低精度执行、等价算子替换）、权重映射 Patcher 与 ONNX 导出器，将 HuggingFace transformers 训练的预训练模型（Llama、Qwen、Gemma、GLM、Mistral 等大量家族）编译为可在 Qualcomm Cloud AI100/AI200 等加速卡上运行的推理格式。支持 FP8/AWQ/GPTQ 量化模型、PEFT 适配器、投机解码、连续批处理与分离式 serving，并附带示例应用、notebook 与单元测试模板。
+面向需要在 Qualcomm Cloud AI（AI100/AI200 等）加速器上部署模型的开发者：读取 HF transformers 格式的预训练模型与 checkpoint，通过重实现 LLM 模块、图变换（低精度执行、数学等价替换）、权重 Patcher、ONNX 导出器等机制生成推理就绪的部署形态，附带示例应用、demo notebook 与单元测试模板。安装需从 Git 仓库或自建 wheel 进行（README 提示避免未经官方确认的 PyPI 包），运行依赖 Qualcomm Cloud AI 硬件及 Apps SDK。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 重实现 LLM 模块并导出为 ONNX 图以适配高通 Cloud AI 加速卡
-- 支持 FP8、AWQ/GPTQ 4-bit 量化与 PEFT 模型推理
-- 覆盖预填充/解码分离编译、连续批处理与投机解码
-- 提供示例应用、demo notebook 与单元测试模板
+- 提供 LLM 模块重实现、图变换、ONNX 导出与权重映射的完整转换链路
+- 支持持续批处理、离散化服务（disaggregated serving）、推测解码、FP8/4-bit 量化模型推理
+- 持续更新对 Llama、Qwen、Gemma、GLM、InternVL 等模型的支持
+- 附示例应用、demo notebook 与单元测试模板
 
 ## 适用场景
 
-- 把 HuggingFace 上的预训练模型部署到 Qualcomm Cloud AI100/AI200
-- 在低精度下编译并运行 LLM/VLM/嵌入模型
-- 对模型做量化与图优化后导出 ONNX
+- 在 Qualcomm Cloud AI 加速器上部署 HuggingFace 上的开源大模型
+- 将预训练 LLM 转换为低精度优化的推理就绪形态
+- 为自有模型参考文档进行适配修改以支持该硬件
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L80: This library provides reimplemented blocks of LLMs which are used to make the models functional and highly performa
-> L84: ## Typically for LLMs, the library provides:
+> L85: 1. Reimplemented blocks from Transformers <link> which enable efficient on-device retention of intermediate states.
 > L90: 6. Exporter module to export the model source into a `ONNX` Graph.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `400e3161e86b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e4349ff63645` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # marcelwa/aigverse
 
-⭐ 93 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 组织维护
 
-**Python 逻辑综合库：AIG 构造、优化与 ML 工作流互操作**
+**面向 EDA/ML 研究者的 Python 逻辑综合与 AIG 处理库**
 
-基于 nanobind 封装 EPFL Logic Synthesis Libraries（mockturtle、kitty、lorina）的 Python 库，提供 And-Inverter Graph（AIG）的构造、操作、逻辑优化（resubstitution/refactoring/rewriting/balancing）、SAT 等价性检查、随机与结构化 AIG 生成、基准电路按需下载，以及 AIGER/Verilog/PLA 等格式的读写。可选安装 adapters 扩展以导出 NetworkX 图与 NumPy 数组，供下游数据科学与机器学习流水线使用；也可桥接已安装的 ABC 可执行文件运行优化脚本。项目处于早期开发阶段，API 可能变动。
+以 Python 优先接口封装 EPFL Logic Synthesis Libraries（mockturtle/kitty/lorina）的 C++ 后端，提供 AIG 构建、逻辑优化（resubstitution/refactoring/rewriting/balancing）、SAT 等价性检查、随机与结构化电路生成、基准电路按需加载与缓存，以及 AIGER/Verilog/PLA 等格式读写。可选 adapters 扩展将 AIG 导出为 NetworkX 图与 NumPy 数组，供机器学习流程使用；还可调用用户自装的 ABC 可执行文件运行优化脚本。API 处于早期开发阶段，可能变更。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 封装 EPFL C++ 综合库，提供 Pythonic 的 AIG 操作与优化接口
-- 读写 AIGER/Verilog/PLA/Bench 格式，支持与其他综合工具互操作
-- 可选 adapters 导出 NetworkX 图与 NumPy 数组，接入 ML 流水线
-- 按需下载并缓存 EPFL 基准电路套件，支持 SAT 等价性检查与 ABC 桥接
+- 封装 EPFL C++ 综合库，提供 Pythonic AIG 操作与优化接口
+- 支持 AIGER/Verilog/PLA/Bench 等格式读写与 SAT 等价性检查
+- 可选 adapters 导出 NetworkX 图与 NumPy 数组用于 ML 流程
+- EPFL 基准套件按需下载并本地缓存
 
 ## 适用场景
 
-- 在 Python 中构建、优化与验证逻辑电路（AIG）
-- 生成 AIG 数据集并导出为图/数组表示用于机器学习实验
-- 复现和评测逻辑综合基准电路上的优化算法
+- 在 Python 中构建、优化和验证逻辑电路
+- 为图神经网络等 ML 模型生成逻辑电路图/数组数据
+- 调用 ABC 优化脚本处理自研网络
+- 加载 EPFL 基准电路做综合实验
 
 ## 场景标签
 
- · 领域:电子设计自动化（EDA）/逻辑综合
+ · 领域:EDA/逻辑综合
 
 ## 证据(README 行号)
 
 > L20: `aigverse` is an open-source infrastructure project that brings mature logic synthesis capabilities into
 > L41: - **ML/Data Science Interoperability**: Optional adapters for graph and array representations used in Python data
-> L288: ### 🧠 Machine Learning Integration
+> L375:   title     = {{aigverse}: A Unified Infrastructure for Machine Learning-Driven Logic Synthesis},
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `26ea6517c540` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `0895edc8360a` · [字段定义](../../DATASET.md)*

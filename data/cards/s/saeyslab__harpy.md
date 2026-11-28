@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/saeyslab/harpy) · [官网](https://harpy.readthedocs.io/en/latest/) · 组织维护
 
-**空间组学（转录组/蛋白组）单细胞分析库**
+**面向科研的单细胞空间组学分析 Python 库**
 
-scverse 生态中的空间组学分析 Python 库：读取空间转录组与蛋白组数据，提供核外图像预处理、分块细胞分割、特征聚合生成 AnnData 表、像素/细胞级聚类与深度特征提取，输出基于 SpatialData 的可互操作结果。分割与深度特征依赖可选组件（Cellpose、Instanseg、KRONOS 基础模型），大图处理用 Dask，可选 CuPy/PyTorch GPU 加速。面向生物信息学分析的开发者与科研用户，配套教程、napari 交互接口与基准测试。
+scverse 生态中的空间转录组学与空间蛋白质组学分析库，桥接 SpatialData 与 AnnData、Scanpy、Squidpy 等下游工具。提供 out-of-core 图像预处理、分块分割、按细胞特征聚合（生成 AnnData 表）、深度特征提取、像素级与细胞级聚类等功能；基于 Dask 的分块工作流可扩展到大规模图像，GPU 加速为可选项。由 Saeys Lab 与 VIB 团队维护，通过 PyPI 安装，BSD 3-Clause 许可。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@ scverse 生态中的空间组学分析 Python 库：读取空间转录组与蛋�
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 核外图像预处理与 Dask 分块工作流，支持超大图像与可选 GPU 加速
-- 从图像/分割掩码/转录本坐标生成 AnnData 表与单细胞表征
-- 像素与细胞级无监督聚类（FlowSOM 可选）
-- 深度特征提取（KRONOS 蛋白组基础模型）与浅层特征提取
+- 基于 SpatialData 的可互操作输出（Zarr backed 存储，按组件写入）
+- Dask 分块工作流处理大规模图像，可选 CuPy/PyTorch GPU 加速
+- 覆盖分割、特征提取、聚类与空间分析的计算构件
+- 提供 spatiato（napari 接口）与 harpy-vitessce 可视化生态组件
 
 ## 适用场景
 
-- 处理 Xenium、MACSima 等平台的空间组学数据并做细胞分割
-- 从高多重免疫荧光图像构建单细胞表征并训练下游分类器
-- 在 Scanpy/Squidpy 生态中衔接 SpatialData 数据做下游分析
+- 对空间转录组学数据做预处理、分割与细胞级特征聚合
+- 构建高度多重成像的单细胞表示并做聚类分析
+- 在 napari 中交互式探索 SpatialData 存储
+- 用 Vitessce 交互式可视化分析结果
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ scverse 生态中的空间组学分析 Python 库：读取空间转录组与蛋�
 
 ## 证据(README 行号)
 
+> L31: Harpy is a spatial omics analysis library for spatial transcriptomics and proteomics, and part of the scverse ecosy
 > L33: In practice, Harpy offers fast, out-of-core image preprocessing, tiled segmentation, along with efficient aggregati
-> L130:  Discover how `Harpy` enables fast, scalable extraction of deep, cell-level features from multiplex imaging data w
-> L54: - Segmentation: `cellpose`, `instanseg-torch`
+> L38: - **Scales to (very) large images**: tiled workflows with Dask; optional GPU acceleration with CuPy and PyTorch.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b29c2ac6eb37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f4cc4a33ec32` · [字段定义](../../DATASET.md)*

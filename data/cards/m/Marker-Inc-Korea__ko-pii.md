@@ -1,16 +1,16 @@
 # Marker-Inc-Korea/ko-pii
 
-⭐ 107 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Marker-Inc-Korea/ko-pii) · 组织维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Marker-Inc-Korea/ko-pii) · 组织维护
 
-**韩语 PII 检测与可逆假名化 Python 库**
+**韩文个人敏感信息 (PII) 检测与假名化 Python 库**
 
-面向公共·受监管行业文档 RAG 与数据预处理/隐私团队的 Python 库：用规则+词典+校验和（无外部 ML 依赖、可离线）检测 33 类韩国特化 PII（住民编号、护照、事业者编号、地址、人名等），以 STRICT/PARANOID/AUDIT 等模式做可逆假名化（tokenize/redact/partial），Vault 分离存储映射并支持还原与审计日志，附 PIPA 法条自动标注。直接读取 TXT/CSV/XLSX/HWP/DOCX/PDF，提供 CLI 与 LlamaIndex/LangChain 集成。限制：规则式 PERSON 检测存在领域依赖与误报，非通用 NER。
+韩文文本个人敏感信息 (PII) 检测与假名化库。采用基于规则、字典和格式验证的方法，在核心功能中不使用模型下载或外部 API 的情况下运行，且无核心运行时依赖。它以 33 种标签检测结构化标识符（如居民登记号码、电话号码、电子邮件、信用卡）以及韩文姓名和地址，并提供基于标签的策略、token 替换、掩码和删除策略、JSON/JSONL 字段路径处理以及用于原文恢复的 Vault 存储。文档明确指出它不能保证匿名化或合规性，需要用户自行验证检测性能。提供 CLI 界面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 规则+词典+校验和的确定性检测，33 类韩国 PII 类别
-- 可逆假名化 + Vault 映射存储与 JSONL 审计日志
-- HWP/HWPX/DOCX/PDF/CSV/XLSX 直接输入，Unicode 绕过归一化
-- 处理模式分级（STRICT/PARANOID/AUDIT 等）与组合风险度、k-匿名评估
+- 33 种标签的韩文 PII 检测及标签策略
+- 无需模型下载或外部 API 的基于规则的运行时，无核心依赖
+- 通过 JSON/JSONL 字段路径配置及可重用的 PolicyProfile
+- 用于原文分离和恢复的 Vault 及可选加密
 
 ## 适用场景
 
-- RAG 入库与 LLM 传输前拦截文档中的个人身份信息
-- 公文批量假名化后对外公开或送入 LLM 处理
-- Python 日志中的 PII 自动假名化
-- 用自有标注文档做标签级漏检/误检对比评估
+- 在发送给 LLM/RAG 之前对客户数据中的个人敏感信息 (PII) 进行假名化
+- 在处理韩文文本的系统中根据隐私策略过滤日志
+- 在发布分析数据前对标识符进行掩码
 
 ## 场景标签
 
- · 领域:数据隐私/文档预处理
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L125: ko-pii 는 RAG 의 **인제스트(벡터 DB 진입 전)와 검색(LLM 전달 전) 양단**에서 PII 를 차단합니다. 같은 Vault 안에서는 같은 인물을 같은 토큰으로 치환해 문맥을 보존하고(Llam
-> L134: - **전처리 레이어** — `DetectionResult` (label/start/end/text/confidence) 표준 객체 출력. ML 파이프라인 앞단에 끼워넣기 편함
-> L16: **한국어 문서의 개인정보를 검출하고 가역적으로 가명화하는 Python 라이브러리.** 외부 ML 의존성 없이 룰 + 사전 + 체크섬만으로 동작. 공공 문서에서 특히 강하며, 어떤 ML 파이프라인의 전처리 
+> L5: 한국어 텍스트의 개인정보를 탐지하고 가명화하는 Python 라이브러리입니다.
+> L6: 코어는 모델 다운로드나 외부 API 없이 규칙·사전·형식 검증으로 동작합니다.
+> L29: - 주민등록번호·전화번호·이메일·카드 등 구조적 식별자와 한국어 이름·주소 등 33개 라벨.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9630851f0b58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0066247a48c3` · [字段定义](../../DATASET.md)*

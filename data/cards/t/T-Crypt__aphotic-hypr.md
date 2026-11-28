@@ -2,9 +2,9 @@
 
 ⭐ 108 · QML · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/T-Crypt/aphotic-hypr) · 个人维护
 
-**基于 Quickshell 的模块化 Hyprland 桌面配置（dotfiles）**
+**基于 Quickshell 的模块化 Hyprland 桌面配置套件**
 
-面向 Arch/AUR 用户的 Hyprland 桌面环境配置集：以单一 Quickshell shell 提供栏、启动器、通知、锁屏、设置与 Command Center，支持八款主题实时切换或从壁纸生成，插件平台可在运行中的桌面安装/移除 AI 聊天、agent 跟踪、开发工具与桌面宠物等插件；Flow 资源图显示争夺 GPU 内存的工作负载并给出修复建议。提供 Developer/Gaming/AI/Security 可选分层配置，通过 git clone 与 install.sh 安装，状态标注为 Beta。
+一个运行于 Arch/AUR 基础上的 Hyprland 桌面环境项目：用 Quickshell 实现统一 shell（栏、通知、锁屏、设置、Command Center），提供 8 个内置主题并可从壁纸实时生成主题、支持运行中热插拔的插件平台（AI 聊天、agent 跟踪、开发工具、桌面宠物）、以及展示 GPU 内存占用与工作负载冲突的资源地图（只建议修复，不自动终止进程）。面向 Arch 桌面用户，通过 git clone 加 install.sh 脚本安装，替换登录管理器并保留 sddm 回退。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 Quickshell shell 覆盖栏/启动器/通知/锁屏/设置/Command Center
-- 插件平台支持在运行中的桌面安装/移除 AI 聊天、agent 跟踪等插件
-- 八款主题实时切换，可从任意壁纸生成主题
-- Flow 资源图显示 GPU 内存争用并给出修复建议
+- Quickshell 单 shell 承载桌面全部组件（栏/启动器/锁屏/设置）
+- 8 个内置主题实时切换，可由任意壁纸生成主题
+- 插件平台支持运行中桌面安装/移除（含 AI 聊天与 agent 跟踪插件）
+- Flow 资源地图显示工作负载 GPU 内存竞争并给出建议
 
 ## 适用场景
 
-- Arch 用户搭建模块化 Hyprland 桌面环境
-- 按 Developer/Gaming/AI/Security 分层选择配置
-- 通过插件方式为桌面添加 AI 聊天与 agent 跟踪功能
+- 在 Arch 上搭建可热插拔插件和主题的 Hyprland 桌面
+- 查看哪些任务在争抢 GPU 内存并获得调整建议
+- 按 Developer/Gaming/AI/Security 等配置档分层启用功能
 
 ## 场景标签
 
- · 领域:桌面环境/Linux 配置
+ · 领域:Linux 桌面环境/工具
 
 ## 证据(README 行号)
 
 > L7:  A modular Hyprland desktop built on one Quickshell shell.
 > L23: - **Plugins for everything extra.** AI chat, agent tracking, dev tools and
+> L27: - **Profiles you opt into.** Developer, Gaming, AI and Security layers sit on
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `871ed615863f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `01f80578d292` · [字段定义](../../DATASET.md)*

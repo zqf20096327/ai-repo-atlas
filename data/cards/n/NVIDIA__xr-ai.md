@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/NVIDIA/xr-ai) · [官网](https://nvidia.github.io/xr-ai/) · 组织维护
 
-**面向 XR 的多模态实时对话 AI agent 开源基础框架**
+**NVIDIA 开源 XR 实时多模态对话 AI 基础框架**
 
-NVIDIA 维护的 XR AI 框架：将 Web、Android、iOS/visionOS 与原生客户端连接到共享媒体枢纽、GPU 加速的 AI 服务、可调用工具的 agent，以及可选的 CloudXR 远程渲染。agent 可感知参与者所见所闻、调用原生工具并返回音频或数据。提供 agent SDK、6 个示例（语音问答、流程引导、视觉监控等）与版本化文档；需在源码树内基于模板构建自有应用。项目声明为 public beta，API 与行为可能变化。
+面向 NVIDIA CloudXR 生态的开源基础项目：通过共享 media hub 连接 web、Android、iOS/visionOS 与原生客户端，接入 GPU 加速的 AI 服务与可调用工具的 agent，可选 CloudXR 远程渲染。agent 能感知参与者所见所闻，调用原生工具并返回音频或数据。仓库含 agent SDK、可运行 agent 栈、平台客户端与模型服务，当前为公开 beta，API 与行为可能变化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 维护的 XR AI 框架：将 Web、Android、iOS/visionOS 与原生客户
 
 ## 能力要点
 
-- 跨 Web/Android/iOS/visionOS/原生客户端连接共享媒体枢纽与 GPU 加速 AI 服务
-- agent 可感知参与者视听输入、调用原生工具并返回音频或数据
-- 从 simple-vlm-example 模板在源码树内构建自有应用
-- 6 个可运行 agent 示例与 NIM 端点配置验证
+- 连接多平台客户端与共享 media hub 的多模态实时对话架构
+- agent 可感知参与者视角、调用原生工具并返回音频/数据
+- 提供多个可运行样本：VLM 问答、路由对话、流程指导、CloudXR 场景操控等
+- 包含 coding-agent skills 与基于源码树的应用构建流程
 
 ## 适用场景
 
-- 为 XR 客户端构建语音+视觉的多模态对话 agent
-- 通过 CloudXR 做语音驱动的远程渲染场景操控
-- 基于示例快速搭建流程引导或视觉监控类 agent 应用
+- 在 VR/AR 头显客户端中接入语音+视觉的对话 agent
+- 构建基于摄像头画面的视觉问答与提醒应用
+- 用语音驱动 CloudXR 远程渲染场景操作
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ NVIDIA 维护的 XR AI 框架：将 Web、Android、iOS/visionOS 与原生客户
 
 > L3: Agentic AI for XR — an open-source foundation for multimodal, real-time
 > L6: XR AI connects web, Android, iOS/visionOS, and native clients to a shared media
-> L8: rendering. Agents can see and hear what a participant experiences, call native
+> L34: Build an application in the XR AI source tree so its unpublished SDK
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `a226c5f50f9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `486c76033ef3` · [字段定义](../../DATASET.md)*

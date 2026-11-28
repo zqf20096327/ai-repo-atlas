@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
 
-**cfDNA 多模态癌症早检研究基准框架，仅供方法学研究**
+**面向 cfDNA 早期癌症检测研究者的开放数据多模态基准方法框架**
 
-从血浆游离 DNA（cfDNA）测序数据出发的多癌早检（MCED）计算框架：将 DELFI 片段长度比值、末端基序、核酸体定位等 5 通道片段组学特征融合为每样本约 70 维向量，再做跨研究 OOF 检测；另含 TCGA 突变 informed 检测面板、Transformer 基础模型与贝叶斯 Kalman 纵向随访的 CET 两阶段架构（后者仅在合成数据上验证）。README 明确声明仅限方法学研究、非临床验证、非医疗器械，并提供 GC 校正、真混杂对照等去批次评估。以 Python 包 + CLI + FastAPI 服务形式提供，附 Docker 与复现脚本。
+开源计算框架，用于基于游离 DNA（cfDNA）的多癌早期检测（MCED）方法研究。融合肿瘤知情突变面板与肿瘤无关片段组学通道，特征涵盖 DELFI、核小体定位、4-mer 末端基序等约 70 维向量，采用两阶段 CET（Capture → Enhance → Triage）流程并含贝叶斯 Kalman 纵向追踪（仅合成数据验证）。全部运行于公开数据（FinaleDB、TCGA、GEO），每个数字可溯源到提交的 JSON 工件。README 明确声明仅为方法研究用途，未经临床验证，并公开征集湿实验室合作者提供带标签血浆队列。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 5 通道片段组学特征融合（DELFI/MFS/核酸体/末端基序等）
-- 跨研究 OOF 基准：GC 校正后 pooled AUC 0.967 ± 0.0035（n=627）
-- 两项独立混杂对照（shuffled-null、true-confound collapse ~0.50）
-- CET 两阶段架构（Transformer 融合 + Kalman 纵向），合成数据上验证
+- 5 通道 DELFI 特征提取与约 70 维多模态特征向量融合
+- 跨研究基准与真混杂对照、留一研究迁移测量
+- 突变面板 LLR 带 CADD/AlphaMissense 加权（TCGA-LUAD，AUC 0.921 @ 0.1% ctDNA）
+- 所有结果数字可溯源至提交的 JSON 工件
 
 ## 适用场景
 
-- 在公开 cfDNA 数据上复现跨研究癌症检测基准
-- 评估片段组学 + 突变通道融合的检测性能
-- 研究纵向采样下的超早期检测方法（合成数据）
+- 在公开 cfDNA 数据上复现和审计 MCED 检测基准
+- 开展片段组学/甲基化特征提取的癌症检测方法研究
+- 为新测序队列接入统一的外部验证与混杂对照协议
 
 ## 场景标签
 
- · 领域:生物信息学/癌症检测
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L16: **DeepCatch** is an open-source computational framework for multi-cancer early detection (MCED) from cell-free DNA 
-> L52: - **Multi-modal fragmentomics** — DELFI (5Mb / 100kb bin ratios), MFS, nucleosome positioning, FSD histograms, THEM
-> L54: - **Honest confound controls** — true-confound control (cancer=study A, healthy=study B) collapses to ~0.50 under p
+> L18: **DeepCatch** is an open-source computational framework for multi-cancer early detection (MCED) from cell-free DNA 
+> L87: - **Multi-modal fragmentomics** — DELFI (5Mb / 100kb bin ratios), MFS, nucleosome positioning, FSD histograms, THEM
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ce2e6fce8f4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7623300069af` · [字段定义](../../DATASET.md)*

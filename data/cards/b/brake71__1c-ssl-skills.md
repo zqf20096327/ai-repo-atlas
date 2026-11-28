@@ -1,10 +1,10 @@
 # brake71/1c-ssl-skills
 
-⭐ 90 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护
 
-**1С:БСП 3.1.11 开发技能包：供 AI 代理选对模块与方法**
+**面向 1C:БСП 应用开发的 AI agent 技能包，提供真实模块与方法参考**
 
-面向 AI 代理（默认 Claude Code，兼容 Codex/OpenCode）的单个 umbrella 技能：包含 ASCII-only 的任务路由 SKILL.md、24 个主题参考文件（场景/签名/示例/反模式），以及按配置 XML 导出校验方法与区域的 Python 脚本 bsp_api.py。目标是让代理选用真实公共模块与方法、区分稳定 API 与服务性 API、不编造接口。绑定 БСП 3.1.11 版本，其他版本需另行核对；配置导出 src/cf 不随仓库分发。提供 bash/PowerShell 安装器与 GitHub Release 归档。
+一个供 AI agent 使用的伞形技能（skill），帮助在 1C:БСП 3.1.11 应用开发中选择真实的公共模块与方法、考虑执行上下文、区分稳定 API 与内部 API。组成包括 SKILL.md 路由器、24 个主题参考手册，以及一个基于配置 XML 导出校验方法/区域的 Python 脚本。通过 curl/PowerShell 安装脚本部署到 Claude Code、Codex、OpenCode 等 agent 的技能目录，也支持从 Release 压缩包或 git clone 手动复制。面向使用 AI agent 进行 1C 平台开发的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md 路由 + 24 个主题 references 的伞形技能结构
-- bsp_api.py 按配置 XML 导出校验方法/区域/行范围
-- 安装器支持 --agent/--ref，原子替换仅 bsp 目录
-- 配套 RED/GREEN 行为评测 runner 与指纹校验
+- SKILL.md 路由器 + 24 个主题参考手册（含场景、签名、示例与反模式）
+- bsp_api.py 脚本按配置 XML 导出校验方法、区域与行号范围
+- 安装脚本支持 Claude Code/Codex/OpenCode 及自定义目录，原子替换仅 bsp 目录
+- 自带 RED/GREEN 行为评测框架（evals 语料库、reference 矩阵、fingerprint）
 
 ## 适用场景
 
-- 让 AI 代理在 1С 应用开发中调用 БСП 的正确公共模块与方法
-- 按参考文件避开服务性 API 与反模式
-- 校验 BSL 代码中调用的方法在配置导出中是否存在
+- 让 AI agent 按 БСП 标准子系统规范编写 1C 代码
+- 校验 agent 回答中的 БСП 方法签名是否存在于本地配置导出
+- 为 1C 开发团队的 AI 编码助手补充领域知识库
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Скил для AI-агента, который помогает применять 1С:БСП 3.1.11 в прикладной
-> L98: Репозиторий поставляет один umbrella-скил `skills/bsp/`:
 > L102: - `references/` — 24 тематических справочника со сценариями, сигнатурами,
+> L109: связанные разделы. Скил рассчитан на
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `013e988373b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cc07b1eccb0f` · [字段定义](../../DATASET.md)*

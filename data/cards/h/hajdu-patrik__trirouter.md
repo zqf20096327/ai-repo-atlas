@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/hajdu-patrik/trirouter) · 个人维护
 
-**多 agent 编码工具的提示路由与编排系统**
+**为 Claude Code、Codex、Antigravity 提供提示词路由与 agent 编排**
 
-在提示发送到 Claude Code、OpenAI Codex 或 Google Antigravity 之前拦截并决策：使用哪个模型与推理力度、可并行多少额外 agent（token 预算控制）、匹配哪个技能、是否为不可逆操作需确认、以何种语言回答。通过各工具的 hook 或 MCP 工具接入，模型/力度由生成的 worker agent 强制执行。路由决策来自 JEV（TypeSafe），无 key 时回退到内置本地分类器（对含错别字的真实流量较弱）。仅依赖 Python 标准库，git clone 后以 install.py 交互安装。
+安装在每个提示词发送前的路由层：对单次请求决定使用哪个模型与推理力度、可并行多少 agent（带 token 预算）、匹配哪个共享技能、是否不可逆操作需先询问、以及回复语言。通过各工具的 hooks 或 MCP 工具接入，以按（模型，力度）生成的 worker agent 实现模型强制切换；无 API key 时用内置本地分类器兜底。Python 3.10+ 仅用标准库，git clone 后运行 install.py 交互安装，配置变更保留 .bak 备份。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过 hook/MCP 工具接入 Claude Code、Codex、Antigravity 并强制执行路由决策
-- 每 (模型, 力度) 对生成一个 worker agent 以落实模型选择
-- 共享 ~/.skills 技能目录，SkillSpector 静态扫描后跨工具链接
-- 保护进行中的工作：新提示会被要求先完成前序任务
-- JEV 不可用时回退本地分类器，零配置可用
+- 每次请求决定模型、推理力度、并行 agent 数与技能匹配
+- 通过 hooks/MCP 覆盖 Claude Code、Codex、Antigravity 的 CLI/桌面/远程界面
+- 无 key 时本地分类器兜底，trirouter learn 可训练本地蒸馏模型
+- 共享 ~/.skills 技能文件夹，接入前可用 SkillSpector 扫描并隔离
 
 ## 适用场景
 
-- 在不同编码 agent 工具间统一模型选择与成本控制
-- 按提示难度自动升降模型档位（如 Sonnet 会话升级到 Opus worker）
-- 让 Claude Code 与 Codex 共享同一技能文件夹
+- 在多个 coding agent 工具间统一路由策略与成本控制
+- 让三个工具共享同一份技能文件夹并互相移交技能
+- 限制不可逆操作的执行并保护进行中的工作不被覆盖
 
 ## 场景标签
 
-`多智能体` `模型网关` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: **trirouter** runs before every prompt you send to Claude Code, OpenAI Codex or Google Antigravity –
-> L57: prompt ─► hook / MCP tool ─► trirouter/core.route()
-> L65: |Claude Code (CLI, desktop *Code*, Remote Control)|`UserPromptSubmit`, `Stop`, `SessionStart`, `SubagentStart`, `Po
+> L61: prompt ─► hook / MCP tool ─► trirouter/core.route()
+> L76: **Model and effort are enforced, not suggested.** No tool lets a hook switch the running model, so trirouter
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `7237deaa4035` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b85e14958eee` · [字段定义](../../DATASET.md)*

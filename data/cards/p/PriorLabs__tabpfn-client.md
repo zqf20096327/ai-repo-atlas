@@ -2,15 +2,15 @@
 
 ⭐ 257 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/PriorLabs/tabpfn-client) · [官网](https://www.priorlabs.ai) · 组织维护
 
-**为数据科学者提供表格基础模型 TabPFN 的云 API 客户端**
+**表格基础模型 TabPFN 的云端 API 客户端库**
 
-该库是 TabPFN 表格基础模型的 Python API 客户端，通过云端服务器完成分类与回归的 fit/predict。核心机制：token 认证、thinking mode（以更长 fit 时间换取预测质量，含 effort 等级、超时、分组/时间列等参数）、KV cache 复用拟合结果、fitted model 的保存/加载与跨机器预测、异步 submit_fit/submit_predict 流程、服务端耗时报告与回归分布绘图。限制：数据会上传至其服务器，禁止上传敏感信息；thinking mode 仅支持 v3 模型且有每日次数预算。
+TabPFN 是面向表格数据的基础模型，本仓库是其官方 Python 客户端，通过云端 API 提供分类与回归预测。支持版本固定（v2–v4）、thinking mode（多档 effort 等级与超时/指标配置）、fit_with_cache 缓存拟合、模型保存加载（JSON 记录或 pickle）、submit_fit/submit_predict 异步提交与等待、拟合耗时统计及回归分布绘图。基于 token 认证，数据上传至服务端处理；thinking mode 仅支持 v3 模型，部分 effort 等级与每日拟合次数受账户配额限制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- sklearn 风格的 TabPFNClassifier/TabPFNRegressor 云端分类与回归
-- thinking mode：多档 effort、超时、group/time 列约束与独立每日预算
-- fitted model 保存/加载，可跨进程与跨机器复用拟合结果
-- submit_fit/wait_for_fit、submit_predict/wait_for_predict 异步流程
+- pip 安装后数行代码完成表格分类/回归预测
+- thinking mode 提供 7 档 effort 等级、超时与优化指标配置
+- 拟合结果以 JSON 记录保存，可跨进程/机器加载复用
+- submit_fit/submit_predict 支持异步提交与后续等待
 
 ## 适用场景
 
-- 在表格数据上快速跑分类/回归基线，不需本地部署模型
-- fit 开销大的任务把拟合结果保存后在其他机器上直接预测
-- 长耗时 thinking mode 拟合用异步提交与轮询等待管理
+- 在 Python/Notebook 中对表格数据做分类与回归预测
+- 拟合一次后多次预测或跨机器复用已拟合模型
+- 长时间拟合任务异步提交、中断后恢复等待
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:数据科学/表格机器学习
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6beb6c5e8ebb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `31391437b14c` · [字段定义](../../DATASET.md)*

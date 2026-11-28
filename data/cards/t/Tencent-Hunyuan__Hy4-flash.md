@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4-flash) · 组织维护 · 中文 README
 
-**腾讯开源的多模态 MoE 模型：文本图像输入、文本生成**
+**腾讯开源图文输入、文本输出的 MoE 模型（220B/12B 激活，1M 上下文）**
 
-腾讯混元发布的开放权重模型系列（Hy4 flash / FP8 / base），总参数 220B、每 token 激活约 12B，接受文本与图像输入并生成文本，上下文窗口 1M tokens。架构采用混合注意力（稀疏+滑窗）、LatentMoE、N-gram 嵌入（Engram），内置 0.85B 投机解码 drafter DFly2 复用 KV cache。可通过 Transformers 本地推理或 vLLM 部署服务并以 OpenAI 兼容 API 访问；权重发布在 Hugging Face、ModelScope、GitCode，另提供 GGUF 版本链接。
+腾讯 Hy 系列的开源权重多模态模型：总参数 220B（含 Engram 参数）、每 token 激活约 12B，接受文本与图像输入并生成文本，上下文长度达 1M tokens。架构采用混合注意力（稀疏+滑窗）、LatentMoE 与 N-gram 嵌入，内置 0.85B 的 DFly2 投机解码 drafter。发布 Instruct、FP8 量化与 base 三个版本，提供 Transformers 加载与 vLLM 部署的 OpenAI 兼容 API 两种使用方式，支持 reasoning_effort 推理模式切换。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1M tokens 上下文窗口，文本+图像输入
-- 220B 总参数、12B 激活的 MoE 架构
-- DFly2 投机解码复用 KV cache，无额外 KV 内存
-- 提供 Instruct、FP8 量化与 base 三种权重
+- 220B 总参数、12B 激活的 MoE 架构，1M token 上下文
+- 文本+图像输入、文本输出的多模态能力
+- DFly2 投机解码 drafter 复用 KV cache，解码速度超 150 tokens/s
+- 权重发布于 Hugging Face、ModelScope、AtomGit 三平台
 
 ## 适用场景
 
-- 部署 OpenAI 兼容 API 服务多模态问答
-- 本地用 Transformers 加载模型做图像描述生成
-- 日常办公任务：深度搜索、文档处理、幻灯片制作
+- 日常生产力任务：深度搜索、文档处理、幻灯片创建
+- 简单前端演示与 computer use 任务
+- 本地部署后通过 OpenAI 兼容 API 提供图文理解服务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L21: **Hy4 flash** is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram pa
 > L184: Use Transformers to load the model for local inference, or deploy a server and access it through the OpenAI-compat
+> L209: For API access, start a server using the vLLM deployment instructions, then run the following client example:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `c80c68258a8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4cc26d152c6c` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # enowdev/antares
 
-⭐ 97 · Go · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/enowdev/antares) · [官网](https://antares.enowx.ai) · 组织维护
+⭐ 97 · Go · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/enowdev/antares) · [官网](https://antares.enowx.ai) · 个人维护
 
-**自托管单二进制 AI 渗透测试 agent 与助手**
+**自托管 AI 渗透测试 agent，单二进制运行，面向授权安全测试**
 
-Go 后端、React 面板与终端 UI 打包为单一二进制的自托管 AI agent：内置 13 个专家角色（含授权渗透测试角色），内置 7,000+ 测试流程，可对 Web 应用按 OWASP 测试并生成报告。agent 具备文件读写、持久 shell、DevTools 协议驱动的真实 Chromium、指纹化 HTTP、长期记忆与原生 RAG（FTS5/tsvector + HNSW）。支持 Telegram/Discord 网关与 MCP 技能目录。面向安全测试人员与需要自托管模型（本地或自有 API key）的用户；README 自称早期版本。
+以单个 Go 二进制交付的自托管 agent 工作区：内置 7,000 余条测试流程，由专家角色分工（只读审查、浏览研究、报告撰写等 13 个角色）执行授权渗透测试，记录带复现步骤的发现并生成报告。工具面覆盖文件读写、持久 shell、DevTools 协议驱动的真实浏览器、带指纹的 HTTP 请求、长期记忆与内置 RAG 检索（混合搜索加 rerank）。支持 Telegram/Discord 接入、斜杠命令、技能与 MCP 服务器的目录式安装，存储可插拔（SQLite/Postgres/memory）。仅限授权测试用途。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Go 后端、React 面板与终端 UI 打包为单一二进制的自托管 AI age
 
 ## 能力要点
 
-- 单二进制自托管，Go 后端+内嵌面板+终端 UI，Linux/macOS/Windows 桌面应用
-- 内置 7,000+ 渗透测试流程，按授权范围（scope）门控的安全专家角色
-- 真实 Chromium（DevTools 协议）+ 指纹化 HTTP（JA3/JA4）+ 长期记忆 + 原生 RAG
-- 任何 OpenAI 兼容端点可用，Anthropic/Gemini 有原生适配器
+- 单二进制包含 Go 后端、React 面板与终端 UI，Linux/macOS/Windows 桌面应用
+- 内置 7,000+ 测试流程与 13 个专家角色，记录发现并生成渗透测试报告
+- 真实浏览器工具（Chromium over DevTools）与浏览器指纹 HTTP 请求
+- 长期记忆、RAG 混合检索与跨会话搜索内置于每轮对话
 
 ## 适用场景
 
-- 对授权目标执行渗透测试并自动生成证据与报告
-- 通过 Web/终端/Telegram/Discord 使用自托管模型的通用 AI 助手
-- 在自有机器上运行带浏览器、shell 与记忆的 agent 工作台
+- 对授权目标执行 Web 应用与 API 的 OWASP 测试并产出报告
+- 通过 Telegram/Discord 远程与 agent 交互执行任务
+- 自托管环境接入自有模型端点运行安全测试工作流
 
 ## 场景标签
 
-`网络安全` `AI 助手` `浏览器自动化` · 领域:效率与自动化
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L5:  A self-hosted AI pentest agent and assistant, in one binary.
 > L28: - **Authorized penetration testing.** Point it at a target you may test:
 > L31:  Over 7,000 testing procedures ship inside the binary; nothing exploitative,
-> L33: - **Everything an agent needs.** Reads and writes files, runs your shell,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f930f06a624a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5d58b4880893` · [字段定义](../../DATASET.md)*

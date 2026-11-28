@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/anjerodev/commitollama) · [官网](https://marketplace.visualstudio.com/items?itemName=commitollama.commitollama) · 个人维护
 
-**VS Code 扩展：用本地 Ollama 模型生成 Git 提交信息**
+**VS Code 扩展：用本地 Ollama 生成 Git 提交信息**
 
-面向 Git 用户的 VS Code 扩展，基于本地 Ollama（或 OpenAI 兼容服务器如 LM Studio）读取暂存区变更生成提交信息，写入提交输入框，自称 GitHub Copilot 提交生成功能的免费本地替代。支持模型快速切换、emoji 与多语言提交格式自定义、自定义提示词与提交类型规则，以及后台预生成文件摘要以加速提交。无需 API key 与联网、无遥测。限制：部分模型不支持其所需的结构化 JSON 输出，建议使用小型非推理模型。
+运行在 VS Code 中的提交信息生成扩展，读取暂存的 Git diff 并调用本地推理服务生成提交信息，写入提交输入框。默认后端为本地 Ollama（127.0.0.1:11434），也可切换到 OpenAI 兼容服务（如 LM Studio 的 1234 端口）或 Ollama Cloud。提供模型快速切换、三种 diff 处理策略（auto/diff/summaries）、提交模板与 emoji/语言/温度等配置项，以及后台预生成文件摘要以加快提交。无 API key、无遥测、可离线使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取暂存区 diff 或文件摘要生成提交信息
-- 支持 Ollama 与 OpenAI 兼容服务器（LM Studio 等）双后端
-- 后台预生成变更摘要，提交时复用缓存加速
-- emoji、语言、提示词与提交类型规则均可自定义
+- 基于本地 Ollama 生成提交信息，无需 API key、可离线运行
+- 支持 OpenAI 兼容服务（LM Studio 等）与 Ollama Cloud 端点切换
+- 后台预生成变更摘要，提交时复用缓存以加快生成
+- 提供提交模板、语言、emoji、温度与自定义 prompt 等配置项
 
 ## 适用场景
 
-- 在 VS Code 中一键生成 Git 提交信息
-- 离线、无 API key 环境下用本地模型写 commit
-- 按团队规范自定义提交格式与语言
+- 在 VS Code 中为暂存的改动自动生成提交信息草稿
+- 离线或无遥测环境下生成 commit message
+- 搭配本地小模型（如 Qwen2.5-Coder 3B）快速生成提交信息
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A free alternative to Github Copilot's commit generator that runs on your device using [Ollama][1].
 > L20: - Install [Ollama][1] on your local machine.
-> L39: 2. Run **Commitollama** from the Source Control title bar (sparkle icon).
+> L41: 4. The generated commit message is written to the commit input box.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5209084d3d7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `66c4632d7229` · [字段定义](../../DATASET.md)*

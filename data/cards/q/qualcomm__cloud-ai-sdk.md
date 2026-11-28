@@ -2,9 +2,9 @@
 
 ⭐ 87 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/qualcomm/cloud-ai-sdk) · [官网](https://quic.github.io/cloud-ai-sdk-pages/latest/) · 组织维护
 
-**高通 Cloud AI 100 加速器的模型部署教程与示例资源库**
+**面向高通 Cloud AI 加速器的模型编译、推理与服务开发资源库**
 
-面向开发者的 Qualcomm Cloud AI 100 平台开发资源仓库，提供三类内容：CV/NLP/多模态模型的部署 recipe（LLM、embedding、语音模型指向 efficient-transformers 仓库）、模型接入与性能调优教程、Python/C++ API 使用示例。支持 vLLM 容器运行 LLM、Open WebUI 教程、Kubernetes 部署，以及 Llama、MPT、StarCoder、Stable Diffusion、Whisper、YOLOv8、DETR 等模型示例。仓库不包含模型本体，模型由第三方提供；文档采用 BSD 3-clause-Clear 许可。
+高通 Cloud AI 平台的开发者资源仓库，包含模型 recipes、教程、推理示例与工具：qaic_models 提供视觉与语音合成模型的导出、编译、运行及 Triton 服务化流程；附带 vLLM 容器运行 LLM、Docker Compose 运行 Stable Diffusion 的工作流，以及基准测试、设备配置工具和面向编码 agent 的技能工作流。目标用户是在 Qualcomm Cloud AI 加速器上部署模型的开发者；仓库本身不含模型文件，仅提供 BSD 3-clause 许可的文档。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 YOLO/ResNet/ViT/Mask R-CNN 等 CV 模型与 80+ NLP encoder 模型的部署 recipe
-- 提供 vLLM 容器方式运行 LLM 的快速启动流程
-- 含模型接入、性能调优、profiling 教程与 Python/C++ 示例代码
-- QAic Bench 脚本支持 vLLM 0.10 基准测试
+- qaic_models 可安装包：视觉与语音模型的导出、编译、运行与 Triton 服务化
+- vLLM 容器在 Cloud AI 设备上运行 LLM 的工作流
+- Docker Compose 完成四个 Stable Diffusion recipes 的导出、编译与推理
+- 面向编码 agent 的模型导入、编译、调优与部署技能
 
 ## 适用场景
 
-- 在 Cloud AI 100 加速器上部署 CV/NLP/LLM 模型推理
-- 学习模型接入与性能调优的方法
-- 用 vLLM 在加速器上搭建 LLM 推理服务
+- 在高通 Cloud AI 加速器上编译并部署 YOLO 等视觉模型
+- 通过 vLLM 容器对 Llama 等 LLM 提供推理服务
+- 用 Docker Compose 运行文本生成图像的推理流程
+- 对模型做性能调优与性能剖析
 
 ## 场景标签
 
-`推理引擎` `教程课程` · 领域:学习与行业
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L35: Qualcomm Cloud AI 100 offers a unique blend of high computational performance, low latency, and low power utilizati
-> L37: This repository provides developers with 3 key resources
-> L40: - Samples - Sample code illustrating usage of APIs - Python and C++ for inference on Cloud AI platforms
+> L7: Model recipes, tutorials, inference samples, and tools for developing on Qualcomm Cloud AI accelerators.
+> L13: |`qaic_models`|Installable recipes for vision and text-to-speech: export, compile, run, and serve with Triton where
+> L18: |Agent skills|Reusable workflows for model onboarding, compilation, performance tuning, and serving with coding age
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `24b45082139e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `318ea692d74f` · [字段定义](../../DATASET.md)*

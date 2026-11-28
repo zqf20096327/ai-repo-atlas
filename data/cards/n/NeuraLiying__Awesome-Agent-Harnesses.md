@@ -2,9 +2,9 @@
 
 ⭐ 97 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) · 个人维护
 
-**LLM agent harness 研究与工程的策展综述清单（论文+产品+文章）**
+**面向工程师与研究者的 agent harness 论文与工具清单**
 
-围绕 agent harness（模型外层的循环、工具、记忆、上下文、运行时与安全）这一抽象层的策展清单，共收录 208 篇论文与 67 个生产级 harness、文章与演讲。内容按 harness 组件组织：生产 harness（Claude Code、Codex、Cursor、OpenHands 等 24 个）、影响力文章 43 篇、综述与立场论文等，每条附 URL、年份、机构与简介。供研究 LLM agent 架构的人员查阅，无安装或运行实体，纯阅读型清单。
+按 harness 组件组织的文献与工具策展清单：将 harness 定义为模型外围的层（agent loop、工具、内存、上下文、运行时、安全），收录 229 篇论文与 69 条生产 harness/文章/演讲条目。内容分为生产 harness 与 SDK、影响力文章、agent loop、工具调用、记忆与上下文管理、多 agent 编排、评测、训练等章节，每条附年份、机构与简介。无代码发布，仅提供目录与链接。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 208 篇论文 + 67 个生产 harness/文章/演讲，标注更新日期
-- 按 harness 组件组织条目（agent loop、工具、记忆、多智能体编排、评测等）
-- 收录 24 个生产级 harness（Claude Code、Codex、Cursor、OpenHands 等）附星数与简介
-- 汇集 Anthropic/OpenAI/Karpathy 等来源的权威定义与文章
+- 按 harness 组件（loop/工具/内存/上下文/运行时）组织的分类结构
+- 收录 25 个生产 harness、SDK 与框架条目
+- 汇总 Anthropic/OpenAI/Karpathy 等机构的文章、演讲与系统卡
+- 229 篇论文含综述与 arXiv 链接
 
 ## 适用场景
 
-- 系统查阅 LLM agent harness 的研究与工程文献
-- 对比生产级 coding agent harness 的实现与出处
-- 按组件（loop/工具/记忆/评测）定位特定方向的论文与文章
+- 查找 agent harness 相关的论文与综述文献
+- 了解 Claude Code、Codex 等生产 harness 的定位与来源
+- 为 agent 设计的某个组件（如记忆、评测）定位参考材料
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated, multiply-verified survey of **agent harness** research and engineering — the right level of abstraction f
-> L5: **Total: 208 papers · 67 production harnesses / essays / talks · last updated 2026-10-14**
-> L40: ## Table of Contents
+> L5: **Total: 229 papers · 69 production harnesses / essays / talks · last updated 2026-11-28**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `94a9a6ebbc1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `675140ec4b43` · [字段定义](../../DATASET.md)*

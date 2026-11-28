@@ -2,9 +2,9 @@
 
 ⭐ 95 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/frjnn/bhtsne) · [官网](https://docs.rs/bhtsne) · 个人维护
 
-**Rust 编写的并行 Barnes-Hut t-SNE 降维库**
+**Rust 实现的并行 t-SNE 降维库，支持 Barnes-Hut 与精确路径**
 
-以 Rust 实现的 t-SNE 降维算法库，提供三种拟合路径：Barnes-Hut 树加速版本（支持 D=2~7 维嵌入）、精确原始算法版本、以及 FFT 加速的 FIt-SNE 路径（D=1 或 2，每 epoch O(n)）。支持自定义数据类型与自定义距离度量，基于 rayon 并行、按可用 CPU 数使用线程。以 Cargo crate 形式分发（v0.7.12），附带 API 文档与示例；另将 Morton Z-order 线性树抽为独立 crate（barnes-hut-tree）可单独复用。限制：Barnes-Hut 路径仅支持 2~7 维嵌入。
+以 Rust crate 形式发布的 t-SNE 实现，提供并行 Barnes-Hut 加速路径与精确路径，通过 Cargo.toml 依赖引入使用；支持自定义数据类型与自定义距离度量（如字符串距离），嵌入维度 D 支持 2-7（Barnes-Hut 路径，基于 Z-order 编码）或任意 D（精确路径）；另提供 FFT 加速的 FIt-SNE 路径处理较大数据集，每轮代价随点数近乎平坦。基于 rayon 自动并行，线程数等于可用 CPU 数。嵌入维度受各路径限制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Barnes-Hut 树加速、精确算法与 FIt-SNE 三种拟合路径
-- 支持自定义数据类型与自定义距离度量（如字符串）
-- 基于 rayon 并行，线程数等于可用 CPU 数
-- Z-order 线性树抽出为独立 crate（barnes-hut-tree）可复用
+- 并行 Barnes-Hut 与 exact 两条 t-SNE 路径，支持自定义数据类型与距离度量
+- FIt-SNE：FFT 加速插值路径，每轮代价 O(n)，适用于较大数据集
+- 基于 rayon 自动按 CPU 核数并行
+- 底层 Morton 线性树以独立 crate barnes-hut-tree 发布，可复用于其他力近似问题
 
 ## 适用场景
 
-- 高维向量数据降维到 2D/3D 用于可视化
-- 大规格数据集（数万点以上）用 FIt-SNE 路径加速嵌入
-- 需要在自有力近似问题中复用 Morton Z-order 树结构
+- 对高维向量数据做 2-7 维嵌入可视化
+- 较大数据集上用 FIt-SNE 路径加速降维
+- 在 Rust 数据科学流程中嵌入 t-SNE 步骤
 
 ## 场景标签
 
- · 领域:机器学习/降维可视化
+ · 领域:机器学习/数据科学
 
 ## 证据(README 行号)
 
 > L9: Parallel Barnes-Hut and exact implementations of the t-SNE algorithm written in Rust. The tree-accelerated version o
-> L42: For larger datasets the crate also provides `fit_sne` and `fit_sne_with_neighbors`, an FFT-accelerated, interpolati
+> L25: The implementation supports custom data types and custom defined metrics. For instance, general vector data can be 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `704946fab3c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `985604c8a5bc` · [字段定义](../../DATASET.md)*

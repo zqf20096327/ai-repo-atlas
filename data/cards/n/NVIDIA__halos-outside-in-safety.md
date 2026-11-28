@@ -2,34 +2,34 @@
 
 ⭐ 86 · C++ · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/halos-outside-in-safety) · 组织维护
 
-**NVIDIA 机器人外部摄像头安全蓝图：用基础设施相机实时控制机器人行为**
+**开发者参考架构：用外部摄像头与 AI 感知实时控制机器人安全行为**
 
-NVIDIA Halos for Robotics 的一部分，为构建物理 AI 安全 agent 提供的开源参考架构（early access，非生产用途）。三支柱组成：可替换的 AI 感知后端（VSS Blueprint）、负责事件集成与决策的 Safety Core（CMake，源码内沿用 PSF 旧名）、基于 Isaac Sim 的 SIL/HIL 闭环测试。参考场景为自动挂车装载：固定摄像头监测工人与叉车并实时判定安全时机。提供 base/sil/hil 三种部署 profile，经 Docker Compose 或 NVIDIA Brev 云实例部署，运行于 x86 或 IGX Thor，需 NGC Early-Access 权限。
+NVIDIA Halos for Robotics 下的开源参考架构，由三部分组成：AI 感知后端（基于 Metropolis VSS Blueprint，可替换）、Safety Core 安全引擎（事件集成、决策与通信，CMake 构建）、闭环测试框架（Isaac Sim 的 SIL/HIL）。摄像头采集画面→AI 感知发布检测事件→Safety Core 输出如 MUTE/UNMUTE 的安全决策，参考场景为仓库自动装车。提供 base/sil/hil 三种 profile，通过 Docker Compose、agent skill 或 NVIDIA Brev 云端部署。声明为原型与评估用途，生产安全系统需自备认证安全层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三支柱架构：AI 感知 + Safety Core + Isaac Sim 闭环测试
-- base/sil/hil 三种部署 profile，Docker Compose 一键部署
-- Brev Launchable 云 GPU 实例上单 notebook 拉起完整闭环
-- 提供 agentic skill（hoisa-deploy-profile）端到端部署
+- 三大支柱：AI 感知（VSS Blueprint 可替换）、Safety Core 决策引擎、SIL/HIL 闭环测试
+- base/sil/hil 三种部署 profile，支持 x86 与 IGX Thor
+- 三种部署途径：agent skill、NVIDIA Brev Launchable 笔记本、Docker Compose
+- 事件流架构：感知发布检测事件，Safety Core 消费并输出决策
 
 ## 适用场景
 
-- 为仓储机器人原型搭建外部摄像头安全监控系统
-- 在 Isaac Sim 中做安全决策的软件在环测试
-- 评估基础设施相机 + AI 感知的安全架构可行性
+- 在仓库装卸场景实时监测工人与自主叉车的安全状态
+- 借助 Isaac Sim 闭环环境原型化与测试安全决策逻辑
+- 为机器人安全系统集成外部基础设施摄像头的感知能力
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ NVIDIA Halos for Robotics 的一部分，为构建物理 AI 安全 agent 提供�
 
 > L11: NVIDIA Halos Outside-In Safety Blueprint is a reference architecture for building safety agents and part of NVIDIA 
 > L13: NVIDIA Halos Outside-In Safety Blueprint extends robot perception beyond onboard sensors by using external infrastr
-> L16: An agent built using the blueprint will leverage fixed infrastructure cameras and vision agents to monitor and anal
+> L22: 1. **AI Perception**: a perception backend with NVIDIA Metropolis Blueprint for video search and summarization (swa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c6ae53c10fe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `fb465ca8d874` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 110 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/NVIDIA/NeMo-Agent-Toolkit-UI) · 组织维护
 
-**NeMo Agent Toolkit 的官方 Web 前端：聊天界面运行 agent 工作流**
+**为 NeMo Agent Toolkit 工作流提供网页聊天界面的前端应用**
 
-NVIDIA 维护的开源 Web UI，作为 NeMo Agent Toolkit（构建 AI agent 与工作流的库）的官方前端组件。提供聊天界面、流式响应、中间推理步骤展示、Human-in-the-Loop 交互（需 WebSocket 模式）、欢迎语与提示建议自定义。通过统一代理架构经环境变量配置，支持 HTTP（OpenAI Chat Completions 兼容）与 WebSocket 两种通信模式，可用 npm 本地开发或 Docker 构建部署。基于 chatbot-ui 与 chatbot-ollama 二次开发。运行前提是已安装并配置 NeMo Agent Toolkit 后端。
+NVIDIA NeMo Agent Toolkit 的官方前端 UI 组件，以 Web 应用形式连接并交互 NeMo Agent Toolkit 工作流。基于 chatbot-ui 与 chatbot-ollama 的代码构建，提供流式响应、Human-in-the-Loop 工作流支持、中间推理步骤展示、聊天历史持久化与可定制欢迎语/提示建议。通过 HTTP/REST 或 WebSocket 两种协议与后端通信，后端地址、工作流名称等功能均经环境变量配置，支持本地 npm 运行与 Docker 部署。需先行安装并配置 NeMo Agent Toolkit 后端方可使用。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ NVIDIA 维护的开源 Web UI，作为 NeMo Agent Toolkit（构建 AI agent 与�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实时流式响应与 agent 中间推理步骤可视化
-- Human-in-the-Loop 工作流（WebSocket 双向通信）
-- OpenAI Chat Completions 兼容的 HTTP 与 WebSocket 双模式
-- 欢迎语、提示建议、主题等通过环境变量与 JSON/Markdown 文件自定义
+- 支持 HTTP/REST 与 WebSocket 双通信模式，WebSocket 为 HITL 工作流必需
+- 展示 agent 中间推理步骤，支持流式与非流式端点（OpenAI Chat Completions 兼容）
+- 环境变量统一配置：欢迎语、提示建议、功能开关、OAuth 登录模式等
+- 提供 Docker 镜像构建与部署路径
 
 ## 适用场景
 
-- 为 NeMo Agent Toolkit 后端工作流提供可视化聊天前端
-- 在 agent 执行中通过弹窗进行人工介入确认
-- 实时查看 agent 的中间推理步骤与数据流
+- 为已部署的 NeMo Agent Toolkit 工作流提供网页聊天入口
+- 调试并可视化 agent 的分步推理与工具调用过程
+- 运行需要人工介入确认的 HITL 交互式工作流
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ NVIDIA 维护的开源 Web UI，作为 NeMo Agent Toolkit（构建 AI agent 与�
 ## 证据(README 行号)
 
 > L6: This is the official frontend user interface component for NeMo Agent Toolkit, an open-source library for building A
-> L27: - NeMo Agent Toolkit installed and configured
+> L20: - 🔌 WebSocket and HTTP API integration
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5fb6fe5ec0d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0ec1ae92a2c0` · [字段定义](../../DATASET.md)*

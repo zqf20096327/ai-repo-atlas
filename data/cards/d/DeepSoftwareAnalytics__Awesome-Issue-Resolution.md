@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · 推送 2026-11-24 · [GitHub](https://github.com/DeepSoftwareAnalytics/Awesome-Issue-Resolution) · [官网](https://deepsoftwareanalytics.github.io/Awesome-Issue-Resolution/) · 组织维护
 
-**LLM 驱动的软件 issue 自动解决综述与论文清单（286 篇，14 类）**
+**LLM 软件工程 issue 解决论文综述清单（397 篇，14 类）**
 
-一项软件工程领域的系统性综述项目：基于对 286 篇论文与在线资源的系统综述，构建 LLM 自动解决 GitHub issue 的理论框架，涵盖评测数据集、训练数据集、免训练方法（agent/工作流）、基于训练的方法（SFT/RL）与分析。仓库按 14 个类别持续更新论文清单，提供可搜索可导出的论文数据库网站，并附带本地 skill（./skill/survey-repo-explorer）从 README 抽取分类论文链接构建知识库，供 agent 辅助文献探索。面向软件工程与 LLM 研究者。
+基于系统性文献综述整理的论文清单：围绕 LLM 驱动的 GitHub issue 解决，收录 397 篇论文与在线资源，按评测数据集、训练自由方法（agent/workflow）、训练方法（SFT/RL）、分析等 14 个类别组织，并同步数据集与训练资源。提供文档网站、可检索可导出 CSV 的数据库管理界面、Bib 引用，以及一个本地 skill（survey-repo-explorer）用于从综述 README 提取论文链接构建知识库，供 agent 辅助文献探索。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 系统综述 286 篇论文，按 14 个类别组织并持续更新
-- 覆盖评测/训练数据集与免训练、SFT/RL 两类方法
-- 提供可按类别/日期/关键词过滤并导出 CSV 的论文数据库
-- 本地 survey-repo-explorer skill 支持构建结构化文献知识库
+- 397 篇论文按 14 个类别组织，持续实时更新
+- 提供本地 skill 从综述 README 构建结构化知识库
+- 数据库可按类别/日期/关键词过滤并导出 CSV
+- 提供 NotebookLM 交互式探索入口与 Bib 引用
 
 ## 适用场景
 
-- 查找 SWE issue 解决领域的评测基准与训练数据集
-- 跟踪 coding agent 方法的最新论文进展
-- 用 agent 辅助浏览该领域的文献知识库
+- 查找 issue 解决方向的评测数据集与训练资源
+- 跟进 SFT/RL 与 agent/workflow 方法的新论文
+- 为文献综述调研构建可检索的论文知识库
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L28: Based on systematic review of **286 papers and online resources**, this survey establishes a holistic theoretical f
-> L80: > **Total: 286 works** across 14 categories
+> L3: **Advances and Frontiers of LLM-based Issue Resolution in Software Engineering A Comprehensive Survey**
+> L28: Based on systematic review of **397 papers and online resources**, this survey establishes a holistic theoretical f
+> L78: > 🧭 **Survey Exploration Skill**: We provide a local skill at **`./skill/survey-repo-explorer`** to extract categor
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `dee6d2268599` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `9ecda62623ff` · [字段定义](../../DATASET.md)*

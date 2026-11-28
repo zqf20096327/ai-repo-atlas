@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/AbductiveLearning/ABLkit) · [官网](https://ablkit.readthedocs.io/) · 组织维护
 
-**反绎学习（ABL）Python 工具包：统一框架下结合机器学习与逻辑推理**
+**给研究者的机器学习+逻辑推理（ABL）Python 工具包**
 
-面向数据与逻辑领域知识同时可用的任务，ABLkit 提供反绎学习（Abductive Learning）范式的高效实现：学习侧支持 scikit-learn 风格模型与 PyTorch 网络（经 BasicNN/ABLModel 包装到示例级），推理侧通过 KBBase 子类定义知识库与 Reasoner 做演绎/反绎推理并最小化不一致性，SimpleBridge 将两侧组合为统一训练框架。提供 SymbolAccuracy、ReasoningMetric 评估指标与 MNIST 加法等 5 个示例；可选安装 SWI-Prolog 支持 Prolog 知识库。附相关论文引用。
+ABLkit 是实现 Abductive Learning（归纳学习）范式的 Python 工具包，该范式在统一框架中结合机器学习与逻辑推理，适用于数据与领域知识都存在的任务。学习端支持任意 scikit-learn 风格基模型或 PyTorch 神经网络（经 BasicNN 封装），推理端通过自定义知识库子类与 Reasoner 执行演绎推理并桥接两者。内置 SymbolAccuracy、ReasoningMetric 评估指标，附带 MNIST Addition、HWF 等多个示例。使用 Prolog 知识库时需另装 SWI-Prolog（可选）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 学习侧兼容 scikit-learn 风格模型与 PyTorch 网络
-- KBBase/Reasoner 构建知识库并最小化反绎推理的不一致性
-- SimpleBridge 统一组合学习与推理的训练框架
-- 附 MNIST Addition、HWF、BDD-OIA 等 5 个示例与配套论文
+- 兼容 scikit-learn 风格模型与 PyTorch 神经网络两种学习端
+- 知识库子类（KBBase）+ Reasoner 实现推理端与归纳推理桥接
+- 内置 SymbolAccuracy 与 ReasoningMetric 两类评估指标
+- 提供 PyPI 安装、源码安装与文档站
 
 ## 适用场景
 
-- 在数据与逻辑领域知识并存的场景下构建神经-符号学习系统
-- 做手写公式识别或可解释推理相关研究实验
-- 快速复现反绎学习论文中的基准任务
+- 在同时拥有数据与逻辑领域知识的任务上训练 ABL 模型（如手写数字加法）
+- 比较多种归纳学习变体与神经符号方法的实验
+- 快速搭建带知识库约束的机器学习原型
 
 ## 场景标签
 
-`模型训练` `科研工具` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `fc0f895d18e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d086b159ef4f` · [字段定义](../../DATASET.md)*

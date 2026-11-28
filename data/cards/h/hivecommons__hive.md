@@ -2,9 +2,9 @@
 
 ⭐ 94 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/hivecommons/hive) · [官网](https://hive.hivecommons.dev/) · 组织维护
 
-**开源 AI agent 编排系统：自动处理 GitHub 仓库的维护任务**
+**AI 编码 agent 的仓库治理与协作调度平面**
 
-面向开源项目维护者的 agent 编排平台：监控仓库中的 issue、PR、CI 失败、CVE 与 dependabot 告警，调度短生命周期的 AI 编码 agent（Claude、Copilot、Codex、Antigravity、Goose 或 OpenAI 兼容模型）执行分类、修复、审查与发布。核心机制包括六级 ACMM 信任等级控制 agent 权限、确定性过滤器与门禁、审计日志、任务级短时效 token。采用 hub/spoke 架构，spoke 可运行于 Kubernetes、Podman 或 Docker Compose；另提供 ClankeR 贡献者算力中继。Apache-2.0，另有官方托管的 hub 服务。
+Hive 定位为维护代码仓库的 AI 编码 agent 的治理层，自称不是模型网关或推理服务器。它将 agent 连接到共享任务队列、项目规则与评审记录，支持任务认领去重、预算与重试上限、权限分支规则、外部文本注入指令过滤，并提供动作日志与评审追踪。代码保留在 GitHub/GitHub Enterprise，任务可来自 GitHub Issues/Projects、Linear 或 Jira；贡献者可自带 agent 与模型密钥。部署方式包括 Docker Compose、Podman、Kubernetes 或托管服务。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 六级 ACMM 信任模型控制 agent 自治程度（仅建议到自动合并）
-- 短生命周期 agent + 外部上下文注入 + 确定性模板驱动提示
-- hub/spoke 架构，spoke 支持 Kubernetes/Podman/Docker Compose 部署
-- ClankeR 贡献者中继：捐算力不共享密钥，任务级短时效 GitHub token
+- 为多个 agent 提供共享队列、任务认领与预算/重试限制
+- 治理机制：权限设置、人工挂起、分支规则保留与提示注入过滤
+- 评审与审计记录：链接变更、评审、检查与操作日志
+- 支持 Docker Compose / Podman / Kubernetes / 托管多种部署方式
 
 ## 适用场景
 
-- 让 AI agent 夜间处理开源仓库的 issue 分类与小修复
-- 在保持人工合并决策的前提下自动化 CI 修复与代码审查
-- 多人项目汇聚贡献者的算力和模型额度处理积压任务
+- 让多个 AI agent 协作处理仓库的 issue、PR 与失败检查
+- 对 agent 的可执行操作做事前权限管控与事后审计
+- 团队中人与 agent 混合协作并避免重复劳动
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: Hive watches the work that piles up in a repository — issues, pull requests, failing CI, CVEs, and dependabot alert
-> L49: **Do I need a paid agent subscription?** No. Hive drives the agent CLIs you already have (Claude, Copilot, Codex, A
+> L21: Hive is the work-governance plane for AI coding agents that maintain repositories. It is not a model gateway or an 
+> L103: An agent can write code. Hive connects agents to a shared queue, project rules and review records.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d6ce9e1e00d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8cb7b5aa4cad` · [字段定义](../../DATASET.md)*

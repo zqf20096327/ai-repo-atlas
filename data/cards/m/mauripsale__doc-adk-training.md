@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mauripsale/doc-adk-training) · 个人维护
 
-**Google ADK 从入门到生产的 40 模块 AI agent 训练课程**
+**开发者学习 Google ADK 构建 AI Agent 的 45 模块训练课程**
 
-面向开发者的 Google Agent Development Kit (ADK) 多模块实操训练课程，覆盖 ADK 2.0 课程体系约 40 个模块：从基础环境搭建、首个 agent、工具与多模态，到多 agent 图工作流、评测与可观测性、MCP 集成、Cloud Run/GKE/Agent Runtime 部署与企业级 capstone 项目。由 Google Cloud 授权培训师/GDE 维护，随 ADK 版本（2.4-2.6）做经验性复验并修订。支持自学与讲师授课两种节奏，提供 Codespaces/Cloud Shell 一键云环境、DevContainer 与本地 uv 三种使用方式；本地设置需 Python 3.11+、gcloud 与启用计费的 Google Cloud 项目。
+由 Google Cloud 授权讲师兼 GDE Maurizio Ipsale 维护的 Google Agent Development Kit (ADK) 系统化培训课程，覆盖 45 个模块，从基础 Agent 概念到多 Agent 系统、评估、可观测性与 Cloud Run/GKE 部署。v2.0 起附带 Docusaurus 形式的学习平台功能：嵌入式知识测验、进度追踪、完成证书、离线全文搜索，以及可对照真实 ADK 运行时审计学生代码的自动评分器。支持 Codespaces/Cloud Shell 一键启动、DevContainer 或本地 uv 环境运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 约 40 个模块覆盖 ADK 2.0 全课程（基础→多 agent→生产部署→capstone）
-- 提供自学(SS)与讲师授课(ILT)双时长估算及 1 天/2 天精简变体
-- 随 ADK 2.4-2.6 版本做经验性复验并修复既有 bug
-- GitHub Codespaces / Cloud Shell 一键零配置环境，另支持 DevContainer
+- 45 个模块覆盖 ADK 基础、工具、多 Agent、生产化到部署的完整课程
+- 内嵌知识测验、进度追踪与完成证书的学习平台功能
+- adk-student-evaluator 自动评分器对照真实 ADK 运行时验证代码
+- 支持 Codespaces / Cloud Shell / DevContainer 零安装启动
 
 ## 适用场景
 
-- 系统学习用 Google ADK 构建、测试与部署 AI agent
-- 企业内训：按讲师授课时长安排 1-2 天工作坊
-- 从零基础进阶到企业级多 agent 系统与 AgentOps 可观测性
+- 自学或授课学习 Google ADK 的 Agent 开发全流程
+- 企业内训团队掌握多 Agent 系统与生产部署
+- 需要课程练习的示例 Agent 代码作参考实现
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L6: Welcome! This repository contains a comprehensive, multi-module training course for the **Google Agent Development K
-> L61: ## ⏱️ Course Outline
+> L20: This repository is now a **fully interactive, gamified Learning Management Platform & Training Course** for the Goo
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a7de1f183e60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e8731ffc2046` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 93 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sky-valley/pi) · 个人维护
 
-**pi agent 工具链的纯 Go 移植：多供应商 LLM API 与编码代理**
+**pi 多供应商 LLM API 与编码代理的纯 Go 移植，面向 Go 团队**
 
-将 Mario Zechner 的 pi（pi-ai 统一 LLM API、pi-agent-core 代理循环、pi-coding-agent CLI）移植为纯 Go 实现，无需 Node.js 运行时。提供 Anthropic/OpenAI/Google 三方四类 wire API 适配（SSE 流式、缓存控制、用量计费）、带工具调用与并行执行的代理运行时、八个内置编码工具与 JSONL 会话持久化，以及 pi CLI。内嵌 1,599 个模型目录（42 供应商）。交互式 TUI、扩展运行时及 Bedrock 等部分上游能力尚未移植。
+将 Mario Zechner 的 pi（统一多供应商 LLM API、agent 循环、编码代理 CLI）移植为纯 Go 实现，无需 Node.js 运行时。按上游模块结构组织为 ai（统一 API 与供应商注册）、agent（AgentLoop/工具调用/steering 队列）、coding（8 个内置编码工具、AGENTS.md/CLAUDE.md 上下文、JSONL 会话持久化）与 pi CLI。内嵌 1,599 个模型目录，另有基于 SSH 的远程执行环境模块 env。未移植上游的交互式 TUI、扩展运行时及部分供应商 wire API，项目信任机制默认不扫描未信任项目的技能。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一多供应商 LLM API：Anthropic/OpenAI/Google，SSE 流式与成本计算
-- 代理运行时：工具调用、顺序/并行执行、steering/follow-up 队列、hooks
-- 八个内置编码工具（read/write/edit/bash/powershell/ls/find/grep）与 JSONL 会话持久化
-- difftest 差分测试框架以原版 pi 请求体为基准校验移植保真度
+- 统一多供应商流式协议与供应商注册：Anthropic/OpenAI/Google wire API 覆盖约 816 个目录模型
+- agent 循环支持工具批处理、串行/并行执行、steering/follow-up 队列与 before/afterToolCall 钩子
+- 内置 read/write/edit/bash/powershell/ls/find/grep 八个编码工具与 AGENTS.md/CLAUDE.md 上下文
+- JSONL 会话持久化兼容 pi 磁盘格式，支持 resume/continue 与 compaction
 
 ## 适用场景
 
-- Go 技术栈团队原生运行 pi 编码代理而无需包装 Node.js 进程
-- 通过 SDK（coding.NewSession）把 pi 编码代理嵌入自己的应用
-- 使用 pi CLI 做单次提示或交互式 REPL 编码会话
+- Go 技术栈团队在无 Node.js 环境下运行 pi 编码代理
+- 通过 SDK 把多供应商 LLM 会话嵌入自有应用
+- 用 difftest 差分测试核验与上游 pi 的请求体一致性
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: |`ai`|`@earendil-works/pi-ai`|Unified multi-provider LLM API: message/content/tool/model types, the channel-based `
+> L3: > **A pure-Go (golang) port of pi** — the `@earendil-works/pi-ai`
 > L22: |`agent`|`@earendil-works/pi-agent-core`|The agent runtime: low-level `AgentLoop`, the stateful `Agent` with tool c
-> L24: |`cmd/pi`|`pi` CLI|The `pi` command — print mode, interactive REPL with slash commands, session resume, `pi models`
+> L23: |`coding`|`@earendil-works/pi-coding-agent`|The coding agent: the eight built-in tools (`read`, `write`, `edit`, `b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `511911b683e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `194502edf061` · [字段定义](../../DATASET.md)*

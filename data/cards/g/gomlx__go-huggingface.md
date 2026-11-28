@@ -2,9 +2,9 @@
 
 ⭐ 93 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/gomlx/go-huggingface) · 组织维护
 
-**Go 语言库：从 HuggingFace Hub 下载模型/分词器/数据集并导入 GoMLX**
+**Go 库：从 HuggingFace Hub 下载模型、文件、分词器与数据集**
 
-面向 Go 开发者的 HuggingFace Hub 工具库，由 GoMLX 团队维护，提供四个相互独立的包：hub（下载模型/数据集文件，与官方 Python 库共享缓存）、tokenizers（含 Go 实现 SentencePiece、句子分桶策略）、models/transformer（实验性，读取模型配置与权重并构建 GoMLX 计算图，支持微调 checkpoint 导出与 //go:embed 嵌入）、datasets（基于 Parquet 的数据集下载与迭代）。自带 hubinfo、dataset_download 等 CLI 工具。模型转换功能标注为 EXPERIMENTAL，覆盖范围持续扩展中。
+GoMLX 生态下的 Go 库，由多个独立组件组成：hub 包读取 Hub 仓库信息并下载文件（与 Python huggingface-hub 共享缓存格式）、tokenizers 提供多种分词器实现、datasets 支持 parquet 数据集下载与逐条迭代、models/transformer（实验性）可将 HuggingFace transformer 模型配置与权重转换为 GoMLX 计算图。附带 hubinfo、dataset_download 等命令行工具，支持 go:embed 将仓库嵌入二进制、导出配置到 checkpoint 目录以支持微调与离线分发。面向 Go/GoMLX 使用者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- hub 包下载文件并与 HuggingFace 官方库共享缓存格式
-- tokenizers 包提供 Go 实现 SentencePiece 分词与句子分桶（Power-of-2/Two-Bits 等策略）
-- models/transformer 实验性支持将 HF transformer 模型转为 GoMLX 计算图
-- datasets 包支持 Parquet 数据集下载、逐文件流式迭代与自动生成 Go struct
+- hub 包下载文件并与 huggingface-hub（Python）共享缓存格式
+- 多种分词器实现（纯 Go SentencePiece、可选用 Rust 库）及句子 bucket 批处理
+- datasets 包支持 parquet 数据集下载、结构体生成与逐条迭代
+- 支持 go:embed 嵌入模型仓库与 checkpoint 离线打包
 
 ## 适用场景
 
-- 在 Go 项目中直接下载和使用 HuggingFace 模型与数据集
-- 用 GoMLX 加载/微调 HF transformer 模型并保存自包含 checkpoint
-- 把模型嵌入 Go 二进制实现离线分发
-- 用 Rust 版 daulet/tokenizers 做高性能分词（可选）
+- 在 Go 项目中下载和缓存 HuggingFace 模型与数据集
+- 为 GoMLX 微调流程导出配置与分词器到 checkpoint
+- 将模型仓库打包进 Docker/二进制做离线分发
+- 读取 parquet 数据集做句子嵌入基准测试
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+ · 领域:机器学习基础设施/模型与数据获取
 
 ## 证据(README 行号)
 
 > L11: Simple APIs for **downloading** (`hub`), **tokenizing** (`tokenizers`), (**experimental**) **model conversion** (`m
-> L14: Each component is independent, and only depends on what it needs -- `hub` has no dependency on `GoMLX`, `tokenizers
+> L193: The `models/transformer` package allows downloading and inspecting HuggingFace transformer models, reading their c
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `06940ec204dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `57e234271580` · [字段定义](../../DATASET.md)*

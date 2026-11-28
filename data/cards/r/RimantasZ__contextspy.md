@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/RimantasZ/contextspy) · 个人维护
 
-**LLM/AI 编码代理的上下文窗口剖析器：拦截请求、分解 token 构成**
+**为 LLM 与 AI 编码代理做上下文剖析、降低 token 成本的工具**
 
-面向 AI 编码代理使用者的上下文画像工具：启动 HTTPS 代理（云端 API 前向代理 / 本地模型反向代理）捕获 LLM 请求，将输入 token 拆分为系统提示、工具定义、工具结果、文件内容、对话历史等 8 类，存入本地 SQLite，并在 localhost Web 仪表盘中可视化 session、延迟、工具使用树图与请求负载。数据全部本地存储；定位为分析会话用的 profiler 而非常驻监控。提供 PyPI、Homebrew、.deb 与独立二进制安装。
+ContextSpy 是一个上下文窗口剖析器：通过 HTTPS 正向代理（云 API）或反向代理（本地模型）拦截发往 LLM 的请求，分析 prompt 组成并按 8 个类别（system prompt、工具定义、工具结果、文件内容、对话历史等）拆分输入 token，将结果存入本地 SQLite，并在本地 Web 仪表盘中可视化会话、热点、对话树与 token 变化。数据全部留在本机，不发送云端。定位为剖析/优化会话期使用，而非常驻监控；数据库 schema 尚在变动。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 代理拦截请求并将输入 token 分解为 8 个类别
-- 支持云端 API（OpenAI/Anthropic/Azure/Copilot 等）与本地 LLM（Ollama/llama.cpp/vLLM）两种模式
-- 本地 SQLite 存储与实时仪表盘（会话跟踪、对话分叉重建、工具使用树图）
-- 会话归档、数据库压缩与手动清理等数据管理命令
+- 两种代理模式：云 API 正向代理与本地 LLM 反向代理
+- 输入 token 按 8 类拆分并做热点分析
+- 本地 SQLite 存储与 localhost 仪表盘，数据不出机器
+- 支持识别 Copilot、Claude Code、Codex CLI、opencode、Cursor 等 agent
 
 ## 适用场景
 
-- 排查 AI 编码代理会话变慢、变贵或撞上下文窗口的原因
-- 分析代理上下文中哪些部分（工具结果、历史等）占用 token
-- 对比多次运行之间的 token 用量变化
+- 排查 AI 编码代理会话为何缓慢或昂贵
+- 定位上下文中占用 token 最多的内容块
+- 优化 agent 会话以避免触达上下文窗口上限
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L17: ContextSpy is a context window profiler for large language models and common agentic AI coding tools.
 > L78: ContextSpy starts an HTTPS proxy (or reverse proxy for locally hosted models) that captures
-> L79: supported LLM invocation endpoints, analyzes them, and stores the results in a local SQLite
+> L146: - **Two proxy modes** — forward proxy for supported cloud APIs (OpenAI, Anthropic, Azure OpenAI,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f2ecfd58cd10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `21da6d2449fd` · [字段定义](../../DATASET.md)*

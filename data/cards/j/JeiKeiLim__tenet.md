@@ -2,9 +2,9 @@
 
 ⭐ 93 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/JeiKeiLim/tenet) · 个人维护
 
-**面向 12+ 小时自主开发周期的跨平台 AI agent 编排框架**
+**面向长时自主开发周期的 AI 编码 agent 编排框架**
 
-Tenet 是包裹在 AI 编码 agent（Claude Code、OpenCode、Codex）外层的 harness：通过访谈生成规格说明，将工作分解为依赖图（DAG），按模型能力分级（frontier/local）调整计划粒度，逐个执行任务并用独立批评者（3 个内置 + 可自定义）评估后推进，支持 12+ 小时长时运行、崩溃恢复与中途重定向。项目知识（.tenet/project/）在运行间自我更新。以 npm 全局安装提供 CLI 与 MCP Server（19 个工具）。升级到 26.6.0 之后版本含一次性的破坏性迁移。
+Tenet 是一个运行在 Claude Code、OpenCode、Codex 等编码 agent 之上的编排层：通过访谈生成规格说明，将工作分解为 DAG 任务图并按模型能力调整粒度，逐任务执行并以独立 critic（代码/测试/交互 e2e 及自定义 critic）评估，支持 12 小时以上长时运行、崩溃恢复与心跳停滞检测，并将项目文档（doctrine）在运行间自我修正。以 npm 包形式全局安装，含 CLI 与 20 个工具的 MCP Server。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Tenet 是包裹在 AI 编码 agent（Claude Code、OpenCode、Codex）外层的 
 
 ## 能力要点
 
-- 访谈→规格→DAG 分解→执行→独立批评者评估的自主循环
-- 按 model_tier（frontier/local）自适应调整计划粒度
-- grounded/ungrounded 双类独立批评者及可配置自定义批评者
-- 12+ 小时自治、server-ID 崩溃恢复、心跳停滞检测
+- spec 驱动的 DAG 任务编排，粒度随 frontier/local 模型分层自适应
+- 3 个内置独立 critic 管线（代码、测试、交互 e2e），critic 集可通过 .tenet/critics.json 配置
+- MCP Server 提供 20 个工具（Zod 校验），CLI 含 init/serve/status/config/db
+- 项目 doctrine 漂移检测与自动整合修订
 
 ## 适用场景
 
-- 让 AI 编码 agent 长时间自主完成多任务特性开发
-- 对 AI 产出代码做独立于实现者的规格符合性评审
-- 在项目中途通过 steer 消息调整 agent 工作优先级
+- 用编码 agent 连续运行多小时的大型功能开发
+- 让较弱本地模型按细粒度计划执行而不偏离规格
+- 在 Claude Code / OpenCode / Codex 之间切换 agent 并保留项目状态
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Tenet 是包裹在 AI 编码 agent（Claude Code、OpenCode、Codex）外层的 
 
 > L7: AI coding agents are powerful but short-lived — they lose context, drift off-spec, skip tests, and can't hold a mult
 > L26: - **Agent-agnostic.** Claude Code, OpenCode, and Codex. Switch agents mid-project without losing state.
-> L120: Four layers: **Core** (DAG execution, heartbeat stall detection, retry, server-ID crash recovery) · **Adapters** (
+> L122: Four layers: **Core** (DAG execution, heartbeat stall detection, retry, server-ID crash recovery) · **Adapters** (
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `7b479f06dfbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `573c50d968ae` · [字段定义](../../DATASET.md)*

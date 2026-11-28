@@ -2,15 +2,15 @@
 
 ⭐ 109 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/skoowoo/hylo) · [官网](https://skoo.build/apps/hylo) · 个人维护 · 中文 README
 
-**个人笔记驱动的自托管 AI agent，兼容 Obsidian**
+**内置个人 AI 的本地笔记应用：把笔记编译成 AI 可用上下文**
 
-面向个人用户的知识型笔记系统与 AI agent 平台：内置 WYSIWYG 编辑器、Wikilink、短笔记流、Raycast 式即时搜索与网页剪藏扩展，与 Obsidian 共用同一 vault、读写标准 Markdown。AI 侧自动发现 PATH 中的 6 种 agent CLI（Claude Code、OpenCode、Codex 等）作为 bot 后端，支持笔记变更/消息/定时等事件触发自动化，并将笔记编译为结构化知识单元与 LLM wiki 网络、抽取七类个人记忆。通过微信/Discord/Telegram/CLI/桌面端访问，服务器为单一 Go 二进制，可自托管实现 24/7 在线。限制：不自带 agent，需用户已安装 agent CLI；建议扁平单层目录结构，文件名需唯一。
+Hylo 是一款笔记应用，内置个人 AI：用户用 WYSIWYG Markdown 编辑器与浏览器剪藏扩展写笔记，AI 将笔记编译为结构化上下文（/_knowledge/ 知识 wiki 与 /_memory/ 个人记忆），并以 Markdown 文件形式存放在用户自己的 vault 中。AI 机器人可在笔记到达或按计划触发自动执行编译、更新记忆等任务，支持通过 WeChat、Discord、Telegram 对话。架构为一个自包含 Go 二进制（内置 SQLite 与全文索引），数据留在本机；需先安装至少一个受支持的 agent CLI（如 Pi）。提供 macOS 桌面安装包与远程部署脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 与 Obsidian 完全兼容：同一 vault 双向读写标准 Markdown
-- 自动发现 6 种 agent CLI 作为 bot 后端，事件触发自动化
-- LLM-Wiki 编译器与七类个人记忆结构化抽取
-- 微信/Discord/Telegram 多渠道接入，服务器为单文件 Go 二进制
+- 笔记编译为结构化上下文：/_knowledge/ 知识 wiki 与 /_memory/ 个人记忆
+- 上下文以 Markdown 存于用户自己的 vault，可共享 Obsidian vault
+- 机器人按笔记到达或计划自动触发，可接入 WeChat/Discord/Telegram
+- 可切换底层 agent CLI：Claude Code、Codex、OpenCode、Cursor Agent、GitHub Copilot CLI、Pi
 
 ## 适用场景
 
-- 在现有 Obsidian vault 上叠加 AI 自动化与个人记忆
-- 通过微信/Discord/Telegram 随时与基于自己笔记的 AI 对话
-- 定时或笔记变更时自动整理知识、推送回顾
+- 在本地管理笔记并让 AI 基于个人上下文回答与执行任务
+- 剪藏网页自动编译进个人知识 wiki
+- 通过微信/Telegram 与自己的个人 AI 对话
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: You just write. Hylo learns who you are from your notes, then works for you around the clock: organizing your notes 
-> L27: - Automatically extracts **personal memories** from your notes (identity, preferences, goals, beliefs, people, and 
-> L108: - **Hylo as your AI layer.** Point Hylo at your Obsidian vault and let it handle the AI side: LLM wiki compilation
+> L5: Hylo is a notes app with a Personal AI built in. You write; AI compiles your notes into context about you; your own 
+> L33: - **Not tied to a vendor.** Hylo drives the agent CLI you choose (**Claude Code, Codex, OpenCode, Cursor Agent, Git
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `45a7ff2b629d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ce32f4ec317d` · [字段定义](../../DATASET.md)*

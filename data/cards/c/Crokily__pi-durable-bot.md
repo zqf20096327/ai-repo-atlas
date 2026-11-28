@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 103 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护
+⭐ 103 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 组织维护
 
-**自托管的开源 AI 同事机器人：接入聊天渠道自主干活**
+**自托管 AI 同事机器人：读取频道消息并自主行动**
 
-用 Node 24+ 运行、MIT 许可的自托管 AI agent 机器人，可接入 Slack、Discord、Telegram、Teams（预览）等渠道。它读取所加入渠道的全部消息，自行判断是否需要行动，在自有计算机上通过 shell、文件、浏览器与屏幕写代码并执行任务，也支持子 agent（children）后台分工、本地 SQLite 长期记忆与定时唤醒。模型不绑定：可用订阅登录、40+ 提供商、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）。Linux 上基于 systemd 管理命令作用域与崩溃恢复。
+基于 pi-durable 构建的开源 AI 同事（bot），接入 Slack、Discord、Telegram、Microsoft Teams（预览）等渠道。它读取被邀请频道内的全部消息、邮件与事件，存入本地 SQLite 日志；通过三种唤醒方式（被 @、自行判断、定时巡查）决定是否回应与行动，并可在自己的机器上用 shell、浏览器等工具写代码、执行任务，崩溃后可从中断处恢复。模型可任选：订阅登录、40+ providers 的 API key、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）。MIT 许可，npm 安装，需 Node 24+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取渠道全部消息并自行决定是否行动（含 judge 分类器机制）
-- code mode：自写脚本，用 read/write/edit/bash/screen 等通用工具完成任务
-- 子 agent（children）后台执行长任务，崩溃后可恢复且消息只送达一次
-- 模型无关：订阅登录、40+ 提供商、OpenAI 兼容端点或 Ollama 本地模型
+- 读取未 @ 它的消息并自行判断是否回应，可配置 judge 分类器预筛
+- code mode：少量通用工具（read/write/edit/bash/screen 等）+ 自写脚本完成任务
+- 本地 SQLite 消息日志与跨频道的长期记忆，任务中断后可恢复
+- 支持订阅登录、40+ providers、OpenAI 兼容端点与本地模型，密钥在工具输出中掩码
 
 ## 适用场景
 
-- 在团队 Slack/Discord 里部署一个自主处理事务的 AI 同事
-- 让机器人监控网页、跑研究、做报表并定时汇报
-- 数据不出本机地运行本地模型的 AI 协作者
+- 在 Slack/Discord 里部署一个能自主值守并主动汇报的团队机器人
+- 让 bot 定时检查网页价格、跟进事项并自行设置提醒
+- 在本地模型下运行一个数据不出机器的私有 AI 同事
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **The open-source Grok Bot alternative: an AI coworker that acts on its own.**
 > L44: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
-> L59: |**How it works**|Calls the tools someone wired in|Writes and runs its own code on its own computer|
+> L67: Every message in every place you invite it to lands in one inbox: channel messages that never mention it, edits, de
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e89651547d12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9543901eaefc` · [字段定义](../../DATASET.md)*

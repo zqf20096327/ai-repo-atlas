@@ -1,10 +1,10 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 个人维护 · 中文 README
+⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
 
-**DeepSeek Harness 官方 MCP 客户端的管理控制台插件**
+**DeepSeek Harness 的 MCP 服务器管理控制台插件**
 
-面向 DeepSeek Harness（dsh）官方 MCP 客户端 @deepseek-ai/dsh-mcp-client 的体验层插件：不替换桥接客户端，通过 /mcp 命令读取各 MCP 服务器的传输、工具数、连接状态与最后错误，派生自愈建议（health），支持服务器增删改（表单→cordis.patch.yml 追加式补丁、批准门控、自动备份）与经官方工具管线的试用调用。设置页提供 MCP 标签页（状态卡片、CRUD、工具试用台、资源浏览器、推荐服务器目录）。写入仅限 profile 补丁层，凭据在渲染前脱敏。兼容 dsh ≥0.2.1-0 <0.3.0、Node ^22.19.0||>=24。
+架在官方 @deepseek-ai/dsh-mcp-client 之上的管理控制台：/mcp 命令提供每 server 的 transport、工具数、连接状态、健康诊断与经官方工具管线的试用调用；设置页提供 server 增删改表单，操作渲染为只追加的 cordis.patch.yml 片段，写入走审批、自动备份并对照 loader 复验。传输、OAuth 与协议不改动；面板内容不进入模型上下文。经 dsh plugin 命令安装，需 Node ^22.19.0 || >=24.9.0 与 DeepSeek Harness 0.2.x 宿主。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- /mcp 命令族：状态行、tools、health（派生自愈建议）、enable/disable、probe、经官方 ctx.tools.execute() 管线的 call 试用
-- 服务器 CRUD 生成 cordis.patch.yml 追加式补丁：批准门控写入、自动备份、写后校验
-- 凭据脱敏：URL/密码/header/token/JWT 渲染前脱敏，header 值不离开宿主
-- 内置社区 MCP 服务器推荐目录（filesystem、git、github、fetch、playwright 等），catalogEntries 可覆盖
+- /mcp 命令：健康诊断、工具列表、连通性探测与试用调用
+- server CRUD 以只追加 patch 片段落地，走审批并自动备份
+- 每次写入对照 loader 重放状态复验，失败如实上报
+- 内置社区 MCP server 目录，支持目录项一键添加
 
 ## 适用场景
 
-- 在设置页为 DeepSeek Harness 添加、编辑、启停 MCP 服务器而不用手写 YAML
-- 查看各 MCP 服务器连接状态并按 health 建议排查故障
-- 在面板里试用调用 mcp__* 工具、预览结果而不进入模型上下文
+- 不改 YAML 地增删改 DeepSeek Harness 里的 MCP 服务器
+- 排查 MCP 服务器连接错误并获得自愈建议
+- 在面板中试用 MCP 工具调用而不进入模型上下文
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/开发者工具
 
 ## 证据(README 行号)
 
-> L46: The MCP management console for the official DeepSeek Harness MCP client — add, edit, remove, and trial-call MCP ser
-> L82: `@deepseek-ai/dsh-mcp-client` is the **only bridge**: one plugin instance per MCP server, configured as a hand-writ
+> L9: 官方 DeepSeek Harness MCP client 的管理控制台：不用再手改 YAML，在 **设置 → 插件 → MCP** 里增删改服务器、看健康诊断、试用工具调用。
+> L40: 官方 MCP client 是桥接层：每个 MCP 服务器一行 `@deepseek-ai/dsh-mcp-client`，由它连接传输、同步工具、注册 `mcp__<server>__<tool>`。`dsh-mcp-panel
+> L88: `dsh-mcp-panel` 是官方 MCP client 之上的体验层：只读运行时视图加上安全可逆的 profile 写入。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b4df2af0c8d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6eb82807f9a4` · [字段定义](../../DATASET.md)*

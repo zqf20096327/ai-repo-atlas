@@ -2,9 +2,9 @@
 
 ⭐ 91 · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/AngusKit/AngusAI) · [官网](https://www.anguskit.com/en/products/ai) · 组织维护 · 中文 README
 
-**企业自托管 AI Agent 开发平台：可视化搭建、验证、一键发布**
+**企业级 AI Agent 开发平台：可视化构建、验证并发布**
 
-AngusKit 旗下面向企业的 AI Agent 开发平台（Build 产品线），提供拖拽式可视化 Agent 搭建，支持通用对话、RAG 问答、工作流驱动、代码解释器四类 Agent；按需挂载知识库、工具与安全护栏，统一模型接入层，Playground 验证后一键发布。本仓库仅承载文档，源码通过私有部署包分发；社区版（GPL-3.0）免费，Team/Enterprise 版为专有商业许可。安装依赖 Docker Compose，包体约 300 MB，社区版限 10 用户/10 个 AI 应用。
+AngusAI 是 AngusKit 的 Agent 开发产品，提供可视化拖拽构建器，支持通用对话、RAG 问答、工作流驱动与代码解释器四类 Agent；可按需挂载知识库、工具与安全护栏，通过 Playground 验证后一键发布。模型经统一接入层访问。代码经私有部署包分发，仓库仅承载文档。社区版免费（限 10 用户/10 应用），Docker Compose 安装需 2 核/4GB 内存/40GB 磁盘。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ AngusKit 旗下面向企业的 AI Agent 开发平台（Build 产品线），提�
 
 ## 能力要点
 
-- 可视化拖拽搭建四类 Agent（对话/RAG/工作流/代码解释器）
-- 按需挂载知识库、工具与安全护栏，统一模型接入层
-- Playground 验证后一键发布，自托管部署
-- 多步骤工作流编排与可复用 Procedure/Skills 打包
+- 拖拽式构建四类 Agent（对话/RAG/工作流/代码解释器）
+- 知识库、工具、护栏按需挂载
+- 统一模型接入层，免逐模型写胶水代码
+- Playground 验证后一键发布为应用
 
 ## 适用场景
 
-- 企业内部自托管搭建和发布 AI Agent 应用
-- 低代码方式配置 RAG 问答与工作流驱动 Agent
-- 在不写胶水代码的前提下统一接入多个模型
+- 在自有基础设施上搭建企业内部 RAG 问答机器人
+- 用可视化流程编排多步骤 Agent 工作流
+- 快速构建并发布面向业务的 AI 应用原型
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `18c8c6ab9836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3ebc9cbc5202` · [字段定义](../../DATASET.md)*

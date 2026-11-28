@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**连接现有 IMAP 邮箱的同意优先邮件客户端，带可选 AI 筛选**
+**面向个人用户的同意优先 IMAP 邮件客户端，AI 筛选可选**
 
-运行在用户自有 IMAP 邮箱上的邮件客户端，提供 macOS/Windows/Linux 桌面版及服务端源码（AGPL-3.0，无账号）。核心机制：新发件人停留在 Screener 等待用户放行，已同意的邮件归入 Ohbox 并以真实 IMAP 文件夹保存，可被其他邮件应用读取；设置以版本化 JSON 存于邮箱内。AI 部分可选：用户自己的 Anthropic/OpenAI/OpenCode Go key 或经 Ollama 的本地模型，为等待中的发件人提出归档建议（含置信度与理由），默认关闭，验证码在送入模型前被剥离。另含全文容错搜索、附件压缩、设备托管（Tailscale）等。Android/iOS 应用未发布。
+基于用户已有 IMAP 邮箱运行的邮件与日历客户端：首次来信者需用户逐地址或域名放行，新闻通讯、订单与发票自动归入独立列表；归档为真实 IMAP 移动，规则存于邮箱内的版本化 JSON，可跨桌面/Cloud/自建服务器迁移。桌面版支持接入 Anthropic/OpenAI 密钥或本地 Ollama 模型做可选的建议与草稿，默认关闭自动分类。提供桌面安装包、手机应用与 Docker Compose 自托管服务器，含搜索、快捷键、追踪像素拦截等机制，不发送使用遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 新发件人停留在 Screener，由用户决定放行；规则以真实 IMAP 文件夹保存
-- AI 筛选可选：自有 API key 或经 Ollama 的本地模型，默认关闭
-- 设置以版本化 JSON 存于邮箱 ohmail/_meta 文件夹，随邮箱迁移
-- 桌面安装可作为其他设备的服务端（Tailscale 隧道，无云端路径）
+- Screener 机制：首次来信者需用户决定放行，规则存于邮箱内
+- AI 建议与草稿为可选：桌面端可用 Anthropic/OpenAI/OpenCode 密钥或本地 Ollama 模型
+- 自托管 Docker Compose 部署，邮箱为唯一数据源，无共享数据库
+- 默认拦截已识别的追踪像素，发送无使用遥测
 
 ## 适用场景
 
-- 在现有 Gmail/M365/自建 IMAP 邮箱上做发件人许可式收件
-- 用本地或自有云端模型辅助筛选新发件人
-- 自托管邮件客户端并在多设备间共享同一邮箱组织结果
+- 在自有 IMAP 邮箱上实现同意优先的来信筛选
+- 自托管一套可连接 iCloud/CalDAV 的邮件与日历服务
+- 用本地模型做邮件分类与草稿，数据不出本机
 
 ## 场景标签
 
- · 领域:邮件/通信工具
+ · 领域:邮件/隐私工具
 
 ## 证据(README 行号)
 
-> L52: With AI on — your own Anthropic, OpenAI or OpenCode Go key, or a local model
-> L53: through Ollama, and off until you turn it on — the Screener
-> L68: Configure nothing and the Screener still holds first contact, rules still file
+> L81: - **AI only if you want it.** Standalone Desktop uses your own Anthropic, OpenAI or OpenCode Go key, or a local mod
+> L100: ## Install
+> L156: Read CONTRIBUTING.md first. Every change is a pull request with a DCO sign-off (`git commit -s`) and a `changelog.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e60e4f0d87ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d1057842368f` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # UNfukashigi/Anima-LoRA-Factory
 
-⭐ 90 · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/UNfukashigi/Anima-LoRA-Factory) · 个人维护 · 中文 README
+⭐ 90 · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/UNfukashigi/Anima-LoRA-Factory) · 个人维护
 
-**无需编程知识、训练 Anima 扩散模型 LoRA 的 GUI 工具**
+**无需编程知识的 Anima 扩散模型 LoRA 训练 GUI 工具**
 
-面向 Anima 图像生成模型的 LoRA 训练 GUI 工具，目标用户为不具备编程知识的创作者。运行 start.bat 即自动安装训练引擎 sd-scripts 并按硬件配置合适的 PyTorch；内置 WD14 Tagger 自动打标与可视化标签编辑器、实时进度显示、最近 30 次训练历史记录、训练完成自动转换为 ComfyUI 可用格式，并可训练结束后自动关机。原生支持 NVIDIA RTX 50（Blackwell/sm_120），自动检测 CUDA 问题并配置 CUDA 13.0 等环境。要求 Windows 10/11 64bit、NVIDIA GPU、Python 3.10，需自行下载 Anima Base Model、Qwen3 Text Encoder 与 Qwen Image VAE；派生模型训练不在官方支持范围。以 zip 安装包分发，另有 SDXL 版本仓库。
+为下一代图像生成模型 Anima 提供 LoRA 训练的 Windows GUI 工具，无需编程知识即可操作。start.bat 一键自动安装训练引擎 sd-scripts 与适配硬件的 PyTorch；内置 WD14 Tagger 自动打标与可视化标签编辑器，进度条实时显示训练状态，自动保存最近 30 次训练配置，支持 2.9B 模型训练、训练后自动转换为 ComfyUI 可用格式，并提供长时训练完成后自动关机选项。需下载模型文件并指定路径后开始训练。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- start.bat 一键自动搭建 sd-scripts 训练环境与硬件适配的 PyTorch
-- 内置 WD14 Tagger 自动打标与可视化标签编辑器
-- 原生支持 RTX 50（Blackwell/sm_120），自动配置 CUDA 13.0
-- 训练完成自动输出 ComfyUI 可直接使用的 LoRA 格式
+- start.bat 全自动环境搭建（sd-scripts + 按硬件匹配 PyTorch）
+- 原生支持 NVIDIA RTX 50 系列 Blackwell/sm_120，自动检测 CUDA 错误并配置 CUDA 13.0 环境
+- 内置 WD14 Tagger 自动打标与可视化标签编辑器，支持触发词
+- 训练完成后自动转换为 ComfyUI 可用格式
 
 ## 适用场景
 
-- 不写代码就能训练 Anima 模型的 LoRA
-- 边看图片边编辑数据集的标签和触发词
-- 在 RTX 50 系列新显卡上进行 LoRA 训练并规避 CUDA 报错
-- 训练好的 LoRA 直接放进 ComfyUI 使用
+- 没有编程经验也想为 Anima 模型训练 LoRA
+- 在 RTX 50 系列显卡上训练插画/漫画风格 LoRA
+- 批量给训练图片打标签并管理触发词
+- 把训练好的 LoRA 直接接入 ComfyUI 工作流
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: Anima LoRA Factory は、次世代画像生成モデル Anima の LoRA 学習を、プログラミングの知識なしで誰でも簡単に行えるように設計された GUI ツールです。 特に最新の NVIDIA RTX 50シリーズ (
-> L21: start.bat を実行するだけで、必要な学習エンジン (sd-scripts) やハードウェアに最適な PyTorch を自動的にセットアップします。
-> L51: 学習完了後、自動的に ComfyUI で即座に使用可能な形式へ変換・出力します。
+> L5: Anima LoRA Factory は、次世代画像生成モデル Anima の LoRA 学習を、プログラミングの知識なしで誰でも簡単に行えるように設計された GUI ツールです。 特に最新の NVIDIA RTX 50シリーズ (
+> L23: start.bat を実行するだけで、必要な学習エンジン (sd-scripts) やハードウェアに最適な PyTorch を自動的にセットアップします。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8241ebd855d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6953a6845396` · [字段定义](../../DATASET.md)*

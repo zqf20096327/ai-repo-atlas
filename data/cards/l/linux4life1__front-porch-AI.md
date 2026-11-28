@@ -2,9 +2,9 @@
 
 ⭐ 96 · Dart · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/linux4life1/front-porch-AI) · [官网](https://frontporchai.app) · 个人维护
 
-**本地优先的开源 AI 角色聊天与扮演桌面应用**
+**本地优先的角色扮演聊天桌面应用，自带 TTS 与图像生成**
 
-用 Flutter 构建的 Windows/macOS/Linux 桌面应用，面向角色扮演聊天用户：默认完全离线运行，可接本地 LLM 后端（KoboldCpp、oMLX、LM Studio 等），也支持 OpenRouter、OpenAI 等远程 API。核心机制包括 Realism Engine（情绪、信任、需求、时间、口袋等可开关的状态模拟）、内置 TTS（Kokoro/Piper/ElevenLabs）与本地图像生成，以及应用内社区角色中心 The Stoop（AGPL-3.0，18+ 门控）。项目自述定位为 Backyard AI 桌面应用关闭后的替代去处，可直接导入 .byaf 存档。
+基于 Flutter 的开源桌面应用（Windows/macOS/Linux），面向角色聊天与 roleplay 用户，默认完全离线运行。核心机制是 Porch Life 真实感引擎：按回合为对话打分更新 bond/trust/mood，故事时钟驱动七项需求衰减，每个聊天独立日志（Journal）与长期 RAG 记忆，所有状态变化可随 regenerate 精确回退。应用自动下载并配置 KoboldCpp，按 GPU 选择构建；TTS（Kokoro/Piper）与 Whisper 语音输入在应用内运行；桌面端通过局域网/Tailscale 提供手机与网页端。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Realism Engine：情绪/信任/需求/时间/口袋等逐项开关的角色状态模拟
-- 内置 TTS（50+ 语音）、Whisper 语音输入与本地图像生成（A1111/Forge/ComfyUI 等）
-- 应用内社区角色中心 The Stoop，支持整组角色（成员+世界书+状态）分享
-- 默认完全离线，兼容 V2 角色卡与 Backyard .byaf 导入
+- Porch Life 引擎：bond/trust/mood 评分、故事时钟、七项需求与可回退的状态变更
+- 本地长期记忆（RAG）与按聊天隔离的 Journal/Growth Rings
+- 自动管理 KoboldCpp 后端，按 GPU（NVIDIA/ROCm/Vulkan/Metal）选择构建
+- 内置 TTS 语音、Whisper 按键说话与 Image Studio 图像生成
 
 ## 适用场景
 
-- 离线进行角色扮演聊天，不依赖云端服务
-- 把 Backyard AI 的角色库存档迁移到本地继续使用
-- 在社区中心发现并分享角色卡和整组角色
+- 在本地离线运行角色扮演聊天，不依赖云端服务
+- 把 Backyard AI 的 .byaf 角色档案迁移到开源替代应用
+- 用群组场景和 Director 模式编排多角色互动故事
+- 把聊天内容整理成小说并导出 EPUB 或有声书
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `语音合成` `语音识别` · 领域:对话与助手
+`聊天机器人` `图像生成` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L1: Front Porch AI — a local-first AI companion for character chat &amp; roleplay
-> L11: **A local-first AI companion for character chat & roleplay — Windows, macOS, and Linux.** Runs fully offline with l
+> L11: Front Porch AI is a free, open-source desktop app (Windows, macOS, Linux) for character chat and roleplay. It runs 
+> L68: The app downloads KoboldCpp, picks the right build for your GPU (NVIDIA, AMD ROCm, Vulkan, Metal, or a build for ol
+> L95: - **Backends:** KoboldCpp, oMLX (Apple Silicon), LM Studio, OpenRouter, Nano-GPT, xAI, or any OpenAI-compatible URL
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `63220f4591df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2541912466fa` · [字段定义](../../DATASET.md)*

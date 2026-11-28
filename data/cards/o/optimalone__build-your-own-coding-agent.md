@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/optimalone/build-your-own-coding-agent) · [官网](https://buildyourowncodingagent.com) · 个人维护
 
-**《Build Your Own Coding Agent》一书配套源码：用纯 Python 从零构建编码 agent**
+**书籍配套代码库：教你用纯 Python 从零构建终端编码 agent**
 
-教学书的配套代码仓库：分 12 章逐步构建终端 AI 编码 agent 'Nanocode'，每章目录是可运行的代码快照，覆盖事件循环、多 provider 接入（Claude/DeepSeek/Ollama 本地模型）、文件读写工具、跨会话持久记忆、命令执行反馈循环、DuckDuckGo 网络搜索与流式输出，最终约 700 行脚本。不依赖 LangChain 等框架，仅用 requests 与 subprocess。需 Python 3.10+ 与 Anthropic API key，DeepSeek/Ollama 为可选项。
+《Build Your Own Coding Agent》一书的配套源码，按 12 章 + 附录提供每章结尾的可运行快照，最终得到约 800 行的终端 AI 编码 agent Nanocode，具备文件读写、shell 命令执行、代码搜索、跨会话记忆、网络搜索等能力。不依赖 LangChain、向量库或编排框架，仅用 requests 与 subprocess。README 声明其为教学基础，而非文件系统或 shell 沙箱；Ollama 本地模型要求 /api/ps 能报告上下文窗口。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 12 章递进式可运行代码快照，从事件循环到最终 agent
-- 支持 Claude、DeepSeek 与 Ollama 本地模型多 provider 接入
-- 不依赖编排框架，仅用 requests/subprocess 实现
-- 含计划模式安全机制与跨会话持久记忆
+- 按章节组织的 12 个可运行快照，最终约 800 行 Python
+- 仅依赖 requests 与 subprocess，不用框架与向量库
+- 支持 Claude、DeepSeek 与 Ollama 本地模型
+- 552 个离线快照测试，在 Python 3.12 与 3.15 验证
 
 ## 适用场景
 
-- 跟随书籍分章学习编码 agent 的构建原理
-- 获得一个可运行的最小终端编码 agent 作为改造起点
-- 了解如何接入本地 Ollama 模型运行 agent
+- 跟着书的章节逐步学习 agent 的构建原理
+- 以最小依赖的实现为基础扩展自己的编码 agent
+- 参考 plan mode 与持久记忆等机制的示例实现
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: This is the companion code repository for **Build Your Own Coding Agent** — a book that teaches you how to build an 
 > L22: Each `chXX/` folder contains a complete, runnable snapshot of the code at the end of that chapter:
+> L9: **Nanocode** is a terminal-based AI coding agent that can:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6d168b73c0ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `7fb9af741ee3` · [字段定义](../../DATASET.md)*

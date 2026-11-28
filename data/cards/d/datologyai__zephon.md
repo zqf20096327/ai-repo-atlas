@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/datologyai/zephon) · [官网](https://zephon.io) · 组织维护
 
-**面向基础模型训练的弹性确定性数据加载库**
+**为基础模型训练提供弹性确定性数据加载的 PyTorch 库**
 
-由 DatologyAI 开发的 Python 数据加载库，将训练内容（数据集、混合比例）与加载变换方式分离，支持在线 tokenization、序列打包、过滤与动态混合，无需离线预处理；通过 lane（canonical_replicas）机制保证在不同 GPU 数量下断点恢复后每个全局 batch 数据一致且可复现。以 PyPI 包提供，可选 extras 支持 S3/GCS/Azure、Hugging Face datasets、Parquet、MDS、LitData、Lance 等数据源，并维护 TorchTitan 与 Megatron-LM 参考集成。自述为 beta 软件，Ray runner 处于实验阶段。
+Zephon 是 DatologyAI 开发的数据加载库，将训练内容的选择与数据加载/转换解耦，支持在线处理（tokenization、序列打包、过滤、动态混合）而无需昂贵的离线预处理。核心机制是弹性确定性：通过 lanes（canonical_replicas）划分数据，作业在被抢占后以不同 GPU 数量恢复时仍产出相同数据，并支持随模型 checkpoint 保存/恢复流水线状态。通过可选 extras 接入 S3/GCS/Azure 及多种分片格式，提供 TorchTitan 与 Megatron-LM 参考集成。当前为 beta 软件，Ray runner 为实验性。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 在线处理（tokenization/打包/过滤/动态混合）替代离线预处理
-- 弹性确定性：改变 GPU/并行度后恢复仍产出相同全局 batch
-- Engine 将 Pipeline 编译为并发阶段，fetch/处理/训练重叠执行
-- 多种 shard 格式与云存储后端的可选 extras
+- 弹性确定性：改变数据并行度恢复训练后每个 global batch 数据不变
+- 在线处理流水线：tokenization、序列打包、过滤、动态混合
+- checkpoint 保存/恢复流水线位置，支持任意整除 lane 数的并行规模
+- 可选 extras 按需接入云存储与 Parquet/HF/MDS/LitData/Lance 等分片格式
 
 ## 适用场景
 
-- 基础模型预训练中替代 PyTorch DataLoader 做数据加载
-- 数据集配比实验需要两次训练运行严格可对比
-- 抢占式调度环境下在变动的 GPU 数量上断点恢复训练
-- S3/HF/Parquet 等分布式 shard 数据的在线打包训练
+- LLM/多模态训练中跨多种分片格式与云存储读取数据
+- 作业被抢占后在更少 GPU 上恢复训练且数据序列不漂移
+- 对比两个数据集的实验中保证除数据外其他条件不变
+- 将数据流水线接入 TorchTitan 或 Megatron-LM 训练框架
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L20: Zephon is a high-performance data loading library that separates **what** you train on
-> L64: A Zephon pipeline has three parts: a `Dataset` that describes your data, a `WorkSource`
-> L85: A `Pipeline` is a plain Python iterable, so it works with whatever training loop you
+> L21: Zephon is a high-performance data loading library that separates **what** you train on
+> L6:  Fast, flexible, elastically deterministic data loading for foundation model training
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b0b7877ea3c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `447dacc3b477` · [字段定义](../../DATASET.md)*

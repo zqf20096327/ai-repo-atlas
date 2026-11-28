@@ -2,9 +2,9 @@
 
 ⭐ 94 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/microsoft/FoundryLocalAndroid) · 组织维护
 
-**面向 Android 开发者的端侧生成式 AI 推理 SDK**
+**Android 端侧生成式 AI 推理 SDK，无需云端运行模型**
 
-微软 Foundry Local 的 Android 端实现：提供 Kotlin API 在 Android 设备上运行生成式 AI 模型，无需云端，支持流式聊天补全、文件与实时音频转录、多轮对话、模型下载与缓存管理及温度/top-k/top-p 等请求控制。提供两种部署模式：IPC 模式（薄 SDK，推理在独立 Foundry Local 服务应用中进行，APK 体积小）与 Embedded 模式（内置完整推理引擎与原生库，不依赖服务应用）。SDK 以 AAR 形式从 GitHub Releases 分发，需手动放入 libs 目录并添加依赖；仓库含 5 个示例应用。项目处于 Preview 阶段，API 可能随版本变化；仓库 MIT 许可不覆盖 SDK AAR，其许可随产物附带。
+微软提供的 Android 端侧 AI 推理解决方案，以 Kotlin API 供应用在本地下载、加载并运行生成式模型，支持流式聊天补全、文件与实时音频转录、多轮对话及模型缓存管理。提供两种部署模式：IPC 模式通过独立的 Foundry Local 服务应用进程执行推理以保持 APK 体积小；Embedded 模式将含原生库的完整推理引擎打包进应用，自包含运行。各模式以独立 AAR 从 GitHub Releases 分发，SDK 部分不适用仓库的 MIT 许可。项目处于 Preview 阶段，API 与行为可能变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Android 设备端运行生成式模型，无云端、按请求零费用
-- IPC 与 Embedded 两种部署模式，暴露同一 Kotlin API
-- 流式聊天补全与文件/实时音频转录
-- 模型下载、加载、卸载与缓存管理，支持协程取消
+- IPC 与 Embedded 两种部署模式，共用同一 Kotlin API
+- 支持流式聊天补全与文件/实时音频转录
+- 模型下载、加载、卸载与缓存管理，含进度回调与协程取消
+- 可选生成参数控制（temperature、top-k、top-p、max tokens）
 
 ## 适用场景
 
-- 在我的 Android 应用中集成离线聊天与语音转录功能
-- 受 APK 体积限制时用 IPC 模式借助服务应用做推理
-- 需要完全自包含推理能力的应用选用 Embedded 模式
+- 在 Android 应用中离线运行聊天与语音转录模型
+- 对隐私有要求、不想将数据发往云端的端侧 AI 功能
+- APK 体积受限时通过 IPC 模式借助服务应用推理
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L4:  Run generative AI models directly on Android devices — no cloud, no cost per request, fully private.
 > L30: Foundry Local runs AI models on the Android device. Choose one deployment mode:
+> L31: - **IPC mode** — Your app includes a thin SDK library (no native code). Inference runs in the Foundry Local service
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `00a5525f96eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3b356b0809a1` · [字段定义](../../DATASET.md)*

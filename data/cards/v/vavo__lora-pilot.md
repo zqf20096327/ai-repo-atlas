@@ -2,15 +2,15 @@
 
 ⭐ 92 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vavo/lora-pilot) · [官网](https://www.lorapilot.com) · 个人维护
 
-**一体化 Docker 镜像：LoRA 训练到图像/视频生成的浏览器工作区**
+**容器化一体化工作台：从数据集训练 LoRA 并生成图像视频**
 
-将数据集准备、模型管理、LoRA 训练、推理与媒体浏览打包进单个 Docker 容器的 Stable Diffusion 工作区。内置 Kohya SS、AI Toolkit、Diffusion Pipe 三套训练栈与 ComfyUI、InvokeAI 推理栈，支持 51 个训练模型组（图像/视频/音频），由 supervisord 编排，全部数据持久化在 /workspace。提供 ControlPilot 控制面板、TagPilot 数据标注、TrainPilot 引导训练与 MediaPilot 成品浏览。可部署到 RunPod 模板或本地 Docker Compose，面向自有 GPU 或云 GPU 用户；文档提示该镜像面向受信任环境，内部控制面不应暴露公网。
+将数据准备、模型管理、LoRA 训练与推理生成打包进单个 Docker 容器，以 /workspace 持久化模型、数据集、输出与配置。内置 Kohya SS、AI Toolkit、Diffusion Pipe 三个训练栈与 ComfyUI、InvokeAI 两个推理界面，由 supervisord 编排，ControlPilot 提供服务管理面板，附带 TagPilot 打标、TrainPilot 引导训练、MediaPilot 输出浏览与 models 命令行下载器。支持本地 Docker Compose 或 RunPod 模板部署，也可接入 AI agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单容器集成 Kohya SS / AI Toolkit / Diffusion Pipe 三套训练栈与 ComfyUI / InvokeAI 推理栈
-- 支持 51 个训练模型组，覆盖图像、视频与音频生成
-- models pull 命令与 Web 界面内置模型下载
-- 所有模型/数据集/输出/配置持久化在 /workspace
+- 62 个训练模型组（图像 39、视频 14、音频 3、进阶 6），覆盖 FLUX、SD、Wan、HunyuanVideo 等系列
+- 集成 Kohya SS / AI Toolkit / Diffusion Pipe 训练栈与 ComfyUI / InvokeAI 推理界面
+- /workspace 持久化设计，模型、数据集、输出、配置、日志统一存放
+- 内置 models 命令行下载器与 ControlPilot 服务管理面板
 
 ## 适用场景
 
-- 在自有 GPU 或 RunPod 上从数据集一路完成 LoRA 训练与出图
-- 在同一工作区内切换多套训练与推理环境，避免环境配置冲突
-- 通过浏览器管理训练队列、日志与生成成品的浏览整理
+- 把自己的图片数据集训练成 LoRA 并在同一环境里出图对比
+- 在单个容器里跑通图像/视频生成模型的数据准备到训练全流程
+- 在 RunPod 上租 GPU 快速部署一套训练推理环境
+- 集中管理多个 SD 系模型的下载与推理服务
 
 ## 场景标签
 
-`微调` `图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: > End-to-end Stable Diffusion workspace in one container, with one persistent `/workspace`.
 > L17: - **Three proven LoRA trainer stacks** in one place: Kohya SS, AI Toolkit, and Diffusion Pipe (plus TrainPilot for 
-> L18: - **51 training model groups** without juggling five half-compatible environments.
+> L45: **62 model groups**, including their listed variants, checked against the pinned trainer source on November 23, 202
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `d42ebd7160d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `bb60af608558` · [字段定义](../../DATASET.md)*

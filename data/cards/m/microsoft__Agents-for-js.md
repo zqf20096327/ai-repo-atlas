@@ -2,9 +2,9 @@
 
 ⭐ 90 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/microsoft/Agents-for-js) · 组织维护
 
-**微软官方的 Microsoft 365 Agent SDK JavaScript/TypeScript 组件库**
+**给开发者构建多渠道企业级 Agent 的 JavaScript/TypeScript SDK**
 
-微软维护的 M365 Agent SDK 的 NodeJS/TypeScript 仓库，提供建构多渠道企业级 agent 的 NPM 组件包：Activity 协议类型、基于 Express/Fastify 的托管、Teams/Slack 扩展、遥测、Azure Blob/CosmosDB 存储扩展，以及与 Copilot Studio 所建 agent 交互的客户端。可集成 Azure AI Foundry SDK、Semantic Kernel 及第三方厂商 AI 组件。要求 Node.js 22+，提供 nightly 构建、sourcaps 调试与基于 debug 库的分类日志。多个包用于替代旧版 botbuilder 系列包。
+Microsoft 365 Agents SDK 的 NodeJS/TypeScript 实现，提供一组 NPM 包用于创建可在 M365、Teams、Copilot Studio、Webchat 等平台运行的对话式 Agent，并支持与 Facebook Messenger、Slack、Twilio 等第三方渠道集成。包覆盖 Activity 协议类型与校验、Express/Fastify 宿主适配、对话框、Teams 扩展、遥测、Azure Blob/CosmosDB 存储等组件，另提供 Copilot Studio Client 直接访问 Copilot Studio 创建的 Agent。要求 Node.js 22+，支持 CommonJS/ES6/TypeScript，各包提供 NPM nightly 构建（@next 标签）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 10 余个 NPM 组件包覆盖 Activity 协议、托管、Teams/Slack 扩展、遥测与存储
-- @microsoft/agents-copilotstudio-client 直接与 Copilot Studio 中创建的 agent 交互
-- 可集成 Azure AI Foundry SDK、Semantic Kernel 及第三方 AI 组件
-- 支持 CommonJS/ES6/TypeScript，含 VSCode sourcemaps 调试与 DEBUG 分类日志
+- 多渠道 Agent 托管：Express/Fastify 宿主适配与 Teams/Slack 渠道扩展
+- Azure Blob 与 CosmosDB 存储扩展、遥测与分级 debug 日志体系
+- Copilot Studio Client 直接与 Copilot Studio Agent 交互
+- 每个 NPM 包提供 @next nightly 构建
 
 ## 适用场景
 
-- 构建部署到 Teams、M365、Webchat 的对话式 agent
-- 用 Copilot Studio Client 在代码中调用 Copilot Studio 创建的 agent
-- 将旧 botbuilder 项目迁移到新的 Agents SDK 组件包
+- 为 Teams/M365 构建企业级多渠道对话 Agent
+- 将已有 Agent 接入 Slack、Messenger、Twilio 等第三方渠道
+- 开发需要身份认证与 SSO 的 Agent 应用
+- 从 TypeScript/JavaScript 项目集成 Agent 托管与状态管理
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L6: The Microsoft 365 Agent SDK simplifies building full stack, multichannel, trusted agents for platforms including M36
 > L8: The M365 Agent SDK is a comprehensive framework for building enterprise-grade agents, enabling developers to integra
+> L18: We offer the following NPM packages to create conversational experiences based on Agents:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `28ac2559a02c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b861ee130b83` · [字段定义](../../DATASET.md)*

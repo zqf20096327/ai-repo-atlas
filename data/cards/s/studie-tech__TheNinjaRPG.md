@@ -2,9 +2,9 @@
 
 ⭐ 106 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
 
-**火影忍者题材网页 RPG（TheNinja-RPG）官方源码，T3 技术栈**
+**网页忍者游戏的官方源码，供开发者本地搭建运行**
 
-基于 Next.js/Clerk/tRPC/PlanetScale/Drizzle/Tailwind（T3 栈）的网页文字 RPG 官方源码。本地运行需注册 Clerk（认证，必需）、UploadThing（文件上传，可选）、Replicate（AI 推理，可选）等外部服务账号，通过 Make 命令（setup/install/dbpush/seed/start）完成环境搭建；支持 Git worktree 并行开发、五种游戏界面布局、Chrome DevTools MCP 隔离测试。源码未附加许可证，作者保留全部版权。
+TheNinja-RPG.com 游戏的官方源码仓库，技术栈为 Next.js/T3（Clerk 认证、tRPC、Drizzle ORM、Planetscale/数据库、Redis）。README 提供本地开发流程：注册外部服务账号、配置 .env、通过 Makefile 命令安装 Bun 依赖、建表、填充种子数据并启动开发服务器；支持并行 Git worktree 后台服务器管理与测试套件。AI 推理经由 Replicate 服务接入，标记为可选。注意：源码无许可证声明，保留排他版权，不允许大量网络副本传播。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Make 命令驱动的本地开发流程（bun 安装、建表、种子数据、启动）
-- 依赖 Clerk 认证（必需）与可选的 UploadThing 文件上传、Replicate AI 推理
-- 五种游戏/欢迎页布局切换（Classic/Pixel/Eclipse 等）
-- Git worktree 并行开发与共享 Docker 服务复用
+- 提供 Makefile 一键式本地搭建流程（setup/install/dbpush/seed/start）
+- 支持并行 Git worktree 的后台开发服务器管理（dev-up/dev-status/dev-down）
+- 提供 5 种游戏与欢迎页布局设计，可在设置中选择
+- AI 推理通过 Replicate 可选接入
 
 ## 适用场景
 
-- 本地搭建并开发 TheNinja-RPG 游戏功能
-- 了解 T3 栈网页游戏的完整工程结构
-- 参与游戏社区的源码贡献开发
+- 本地搭建并运行 TheNinja-RPG 游戏站点
+- 为该游戏贡献代码或研究其 T3 技术栈实现
+- 开发者在真实游戏代码库中学习 Next.js/tRPC/Drizzle 协作方式
 
 ## 场景标签
 
- · 领域:游戏/全栈 Web 应用
+ · 领域:游戏/娱乐
 
 ## 证据(README 行号)
 
-> L3: This is the official source code for the game www.TheNinja-RPG.com.
-> L10: - https://uploadthing.com/ - for file uploads (optional)
 > L11: - https://replicate.com/ - for AI inference (optional)
+> L3: This is the official source code for the game www.TheNinja-RPG.com.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `bd8531fdb61d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `05f94f551b18` · [字段定义](../../DATASET.md)*

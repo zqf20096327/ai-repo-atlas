@@ -2,9 +2,9 @@
 
 ⭐ 108 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护 · 中文 README
 
-**Kubernetes 上的开源 LLM 推理与计量计费平台（Token as a Service）**
+**面向企业的 Kubernetes 上 LLM 部署与计量计费平台**
 
-面向企业级 LLM 服务的平台：管理员在异构加速器集群上部署开源模型（Qwen/DeepSeek/LLaMA 等），按模型×卡型定价；Agent 与 SDK 通过 OpenAI 兼容 API 消费，平台在 Envoy+Wasm 网关做 API Key 鉴权、token 计量与结算。功能覆盖模型目录与一键部署、HAMI vGPU 切片、智能路由、自动扩缩容、多租户 RBAC、配额、SSO、计费发票、成本优化与可观测性。后端为 Go 微服务（单 Deployment 24 个微服务），依赖 PostgreSQL/Redis/Kafka/RabbitMQ/Longhorn/MinIO 等组件，架构较重。
+在 Kubernetes 上部署开源大模型并提供 OpenAI 兼容 API 的推理与计费平台：管理员按模型×加速卡类型定价，网关侧对每把 API Key 做令牌计量、凭证记录与结算。含模型目录一键部署、vGPU 切片、路由组与故障转移、批量推理、多租户 RBAC、SSO、用量分析与成本优化建议。前后端控制台分离，网关鉴权/计量/路由以 Wasm 插件运行，微信 SSO 尚未实现。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API，鉴权/计量/路由在 Envoy+Wasm 网关插件完成
-- 模型×卡型价格矩阵、预付费/后付费模式与计费账本
-- HAMI vGPU 切片池与 AIBrix 分布式推理运行时支持
-- 多租户隔离、配额管理、SSO 联邦与审计日志
+- OpenAI 兼容推理 API（chat/completions/embeddings），网关侧令牌计量与结算
+- HAMI vGPU 切片池：多个小推理任务共调度到单张物理 GPU
+- 路由组虚拟模型名，按权重/成本/延迟策略路由并记录实际服务模型
+- 模型×卡型价格矩阵、预付/后付账户、发票与自动充值
 
 ## 适用场景
 
-- 在 Kubernetes 集群上部署并对外提供多模型推理服务
-- 按 token 用量对内部或外部租户计量计费
-- 管理异构 GPU 集群上的多模型路由与弹性伸缩
+- 企业在自建 GPU 集群上向内部 Agent/应用提供计量计费的模型服务
+- 多租户隔离管理 API Key、配额与模型授权
+- 按令牌用量生成组织/模型维度的账单与成本报表
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **Token as a Service — an open-source LLM inference and metering/billing platform for AI agents and applications, bu
 > L10: **Go TaaS** is an open-source platform for serving and billing large language models on Kubernetes. Administrators 
 > L40: |OpenAI-compatible API|`/v1/chat/completions`, `/v1/completions`, and `/v1/embeddings` served by an Envoy-based gat
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `1827bdf008c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `696af2531b29` · [字段定义](../../DATASET.md)*

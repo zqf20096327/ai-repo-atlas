@@ -2,9 +2,9 @@
 
 ⭐ 128 · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/Vvkmnn/awesome-ai-eval) · 个人维护
 
-**AI 评测资源清单：LLM、RAG 与 agent 的评测工具与基准目录**
+**面向工程师的 LLM/RAG/Agent 评测基准与平台策展清单**
 
-一个 awesome-list 形式的编目仓库，收录 LLM、RAG 管道与 AI agent 的可靠性、准确性与安全性评测资源。按评测框架、检索评测、对抗测试、自托管/托管/云评测平台、通用与专项基准（长上下文、Agent、多模态、安全）、排行榜与论文指南组织。条目以一行简介列出，不提供代码或安装方式。面向需要选型评测工具与基准的开发者。
+一份按类目组织的 AI 评测资源聚合清单：收录约 90 个基准（按 Agent、通用、长上下文、多模态、安全、垂直领域分节）、约 25 个排行榜，以及云托管与自托管两类评测平台条目，另设指南资源节。每个条目附一句功能描述。面向需要为模型、RAG 管线或 Agent 选择评测方式的工程师与研究者。仓库以 awesome-list 形式维护，含贡献指引，本体不提供评测执行代码。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖评测框架、平台、基准、排行榜、论文与指南六大板块
-- 包含 RAG 检索评测、对抗/红队、安全基准等专项类目
-- 收录中文基准条目（FinEval、LAiW、SuperCLUE-Agent）
+- 按 Agent/通用/长上下文/多模态/安全/垂直领域六类组织基准条目
+- 收录云托管、托管与自托管三类评测平台并列对比
+- 包含 MMLU、SWE-bench、GAIA、Humanity's Last Exam 等知名基准条目
+- 附评测课程与失败模式分类等学习资源
 
 ## 适用场景
 
-- 为 LLM/RAG/agent 项目挑选评测框架与工具
-- 查找长上下文、Agent、安全等方向的基准数据集
-- 了解评测平台的托管与自托管选项
+- 为 LLM 应用选型合适的评测基准
+- 查找可自托管的评测与观测平台
+- 为 Agent 的工具调用与安全能力挑选测试集
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: > Assessing the reliability, accuracy, and safety of large language models, RAG pipelines, and AI agents.
-> L9: ## Tools
+> L1: # Awesome AI Eval Awesome
+> L7: ## Contents
+> L11: ## Benchmarks
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6d8057d0a938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8e5b48c09652` · [字段定义](../../DATASET.md)*

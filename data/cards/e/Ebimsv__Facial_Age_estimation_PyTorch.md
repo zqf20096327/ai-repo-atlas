@@ -1,10 +1,10 @@
 # Ebimsv/Facial_Age_estimation_PyTorch
 
-⭐ 89 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Ebimsv/Facial_Age_estimation_PyTorch) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Ebimsv/Facial_Age_estimation_PyTorch) · 个人维护 · 中文 README
 
-**基于 PyTorch 的人脸年龄估计训练与推理管线**
+**基于 PyTorch 的人脸图像年龄估计训练与部署流水线**
 
-人脸年龄估计深度学习工程：提供 5 种骨干网络（MobileNetV3-Large、EfficientNet-B0/B3、ResNet-50、ViT-S/14 DINOv2），采用 Mean-Variance Loss（CVPR 2018）将年龄建模为 [0–100] 上的概率分布，输出 101 类分布而非单一标量。面向计算机视觉开发者与研究人员，使用 UTKFace 数据集训练（约 23,000 张图，年龄 0–116），支持 CPU 与 GPU 训练、AMP 混合精度、OmegaConf 配置覆盖、按年龄/性别/族裔的 MAE 偏差分析、TorchScript 与 ONNX 导出，以及 Gradio 演示界面。当前多数基准结果标记为 TBD，EfficientNet-B3 训练仍在进行中。
+该项目提供从人脸图像估计年龄的完整流水线：训练（5 种 backbone、L1+方差分布损失、AMP 混合精度、断点续训）、评估（MAE/CS@5、按年龄组/性别/族裔的偏差分析）、单图推理与 Gradio 演示，并支持导出 TorchScript 与 ONNX。默认使用 UTKFace 数据集，提供托管下载脚本与去重后的数据划分协议；CPU 亦可运行。基准表尚未填入新模型结果，历史权重仅为验证记录。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 5 种骨干网络支持（MobileNetV3/EfficientNet/ResNet-50/ViT DINOv2）
-- Mean-Variance Loss 将年龄建模为 101 类概率分布
-- 按年龄组、性别、族裔分组的偏差分析（MAE 分解）
-- TorchScript 与 ONNX（动态 batch）导出，及 Gradio 演示
+- 5 种 backbone：MobileNetV3-Large、EfficientNet-B0/B3、ResNet-50、ViT-S/14 DINOv2
+- L1+方差分布损失、AMP+AdamW、OneCycleLR 与断点续训
+- TorchScript 与 ONNX 动态 batch 导出
+- 按年龄组/性别/族裔的逐 epoch 偏差分析，377 个测试
 
 ## 适用场景
 
-- 我在 UTKFace 数据集上训练人脸年龄估计模型并评估 MAE
-- 我上传一张人脸照片，得到预测年龄及其概率分布
-- 我把训练好的年龄估计模型导出为 ONNX 用于部署
+- 上传照片预测年龄并查看概率分布
+- 在 UTKFace 等数据集上训练和复现年龄估计实验
+- 将年龄估计模型导出为 TorchScript/ONNX 用于部署
+- 分析模型在不同年龄组、性别、族裔上的偏差
 
 ## 场景标签
 
-`人脸识别` `微调` · 领域:感知与多模态
+`人脸识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: **Production-ready deep learning pipeline for estimating age from face images.**
 > L27: - 🖥️ **Gradio demo** — upload a photo → see predicted age + full probability distribution
-> L22: - 📐 **Mean-Variance Loss** (CVPR 2018) — models age as a probability distribution over [0–100], outperforming plain
+> L163: This project uses the **UTKFace** dataset — 20,000+ face images labelled with age (0–116), gender, and ethnicity.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `bbe917d2681d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2ebb3e1d7b0f` · [字段定义](../../DATASET.md)*

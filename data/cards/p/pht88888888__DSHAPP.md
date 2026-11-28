@@ -2,15 +2,15 @@
 
 ⭐ 86 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/pht88888888/DSHAPP) · 个人维护 · 中文 README
 
-**在 Android 手机上运行 DSH 编码 Agent 的宿主应用**
+**Android 客户端：内置 Termux+Node 在手机上运行 DSH 编码 Agent**
 
-把 DSH（DeepSeek Harness）桌面端引擎打包进 Android：内置 Termux 环境运行 Node，在其上跑 DSH 引擎，并用 WebView/GeckoView 加载官方 Web GUI，不自绘聊天界面。提供 bash、文件读写、grep/glob、终端 PTY 等 Agent 能力，另有悬浮球、移动端窄屏适配、UI 调试工具与救援模式。通过 Releases 侧载 APK 安装，仅支持 arm64-v8a，targetSdk=28 导致无法上架 Google Play；从源码构建需 JDK 17 且需自备约 135 MB 构建资产。
+把桌面端 DSH（DeepSeek Harness）移植到 Android 的客户端：APK 内置 Termux bootstrap 与 arm64 Node 运行时，其上运行 DSH 引擎，UI 复用官方 Web GUI 并由内置插件做窄屏适配。提供 system（系统 WebView）与 gecko（内置 GeckoView）两种内核的 APK，二者包名不同可同装。bash、文件读写、grep/glob、终端 PTY 等 Agent 工具可用；另含悬浮球、UI 调试、救援模式与诊断导出。仅支持 arm64-v8a，targetSdk 28，只能侧载安装；从源码构建需 JDK 17 并自备约 135MB 构建资产。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内置 Termux 环境 + Node 运行时承载 DSH 引擎
-- 复用官方 Web GUI，双内核（系统 WebView / GeckoView）两包可同装
-- 完整 Agent 能力：bash、文件读写、grep/glob、终端 PTY
-- 四层救援模式与三层日志存储、诊断包一键导出
+- APK 内置 Termux bootstrap 与 arm64 Node，Node 上运行 DSH 引擎
+- bash、文件读写、grep/glob、终端 PTY 等工具在手机上可用
+- system/gecko 双内核 APK，applicationId 不同可同装
+- 救援模式提供四级降级阶梯与 App 内自助摘除
 
 ## 适用场景
 
-- 在 Android 手机上运行完整的 AI 编码 Agent 而非只读聊天界面
-- 老设备或系统 WebView 不可用时用 GeckoView 版运行
-- 让模型自看屏幕点按钮做端到端 UI 自测
+- 在手机上运行 AI 编码 Agent 修改项目文件
+- 在系统 WebView 被裁剪的老设备上用 GeckoView 内核版本运行
+- 通过 UI 调试工具让 Agent 自查屏幕并做端到端测试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: DSH for Android 把 DSH（DeepSeek Harness）桌面端引擎
-> L10: 原样搬进手机：内置 Termux 环境跑一个 Node，在 Node 上跑 DSH 引擎，再用 WebView
-> L25: - **完整的 Agent 能力** —— `bash`、文件读写、`grep`/`glob`、终端 PTY 全部可用，
+> L22: DSH for Android 把桌面端 DSH（DeepSeek Harness）原样搬进手机：
+> L23: APK 内置 Termux 环境跑一个 Node，Node 上跑 DSH 引擎，再用 WebView 加载 DSH 自带的 Web GUI。
+> L38: - **Agent 能力不打折** —— `bash`、文件读写、`grep`/`glob`、终端 PTY 全部可用，模型能真的改你的项目。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8e45f2a94353` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7db9845ad437` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 96 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/hanlulong/openecon-data) · [官网](https://openecon.ai) · 个人维护 · 中文 README
 
-**给 AI agent 提供权威经济数据的 MCP 服务器与 Web 应用**
+**给 AI agent 提供经济数据的 MCP 服务器与自然语言查询 Web 应用**
 
-OpenEcon Data 是一个面向 AI agent 与终端用户的经济数据服务：聚合 FRED、World Bank、IMF、Eurostat 等 11 个来源共 33 万+指标，通过 MCP 服务器（SSE 端点）、Web UI、HTTP API 三种方式提供访问。核心机制是 LLM 解析自然语言提问，语义路由到最合适的指标与数据源，官方 API 取数并附带来源 URL，支持多轮对话、多国对比（G7/BRICS 等自动展开）、模糊澄清与 CSV/JSON/Stata 导出。自部署需 Python 3.10+、Node.js 18+、OpenRouter API key（可换本地模型）与 JWT secret；许可为 AGPL-3.0，另提供商业许可联系渠道。
+聚合 FRED、World Bank、IMF、Eurostat 等 11 个数据源、33 万+ 指标，通过 MCP server 向 Claude Code、Codex 等 agent 提供带来源 URL 的经济数据，另提供 Web UI 与 HTTP API。流程为 LLM 解析自然语言意图、语义路由选择数据源与指标序列、从官方 API 取数后返回图表或结构化数据，支持多轮对话、多国对比、CSV/JSON/DTA/Python 代码导出。自托管需 OPENROUTER_API_KEY（或配置本地模型）、JWT_SECRET、Python 3.10+ 与 Node.js 18+；Pro Mode 默认关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@ OpenEcon Data 是一个面向 AI agent 与终端用户的经济数据服务：�
 
 ## 能力要点
 
-- MCP 服务器支持 Claude Code、Codex 等任意 MCP 兼容 agent
-- 11 个数据源 33 万+指标，结果附带来源 URL 与来源自动降级
-- 自然语言解析 + 语义路由，支持多语言提问与多轮对话
-- 可自部署（FastAPI + React），Python 3.10+/Node.js 18+
+- 11 个数据源、330K+ 索引指标的 MCP server（SSE transport）
+- 自然语言查询：LLM 解析意图并语义路由到对应数据源
+- 多轮对话与 G7/BRICS/EU 等国家组自动展开
+- 每条结果附来源 URL，支持 CSV/JSON/DTA/Python 导出
 
 ## 适用场景
 
-- 给我的 AI agent 接入可溯源的宏观经济数据，避免编造数字
-- 用一句话做 G7/BRICS 多国经济指标对比并导出 CSV
-- 经济学研究者免写 API 代码快速取数做论文分析
-- 记者快速核查经济数据声称是否有官方出处
+- 为 MCP 兼容的 agent 添加可验证的经济数据能力
+- 研究者不写 API 代码快速拉取论文数据
+- 政策分析师一句话做多国宏观对比
+- 记者对照官方数据源核查经济说法
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ OpenEcon Data 是一个面向 AI agent 与终端用户的经济数据服务：�
 
 ## 证据(README 行号)
 
-> L6:  330K indicators from FRED, World Bank, IMF, Eurostat, and 6 more sources — one MCP command away.
-> L195: **MCP Server** — First-class Model Context Protocol support. Give Claude Code, Codex, or any MCP-compatible agent 
-> L223: **Self-Hostable** — AGPL-3.0 licensed. Add new providers by implementing a single base class.
+> L6:  330K indicators from FRED, World Bank, IMF, Eurostat, and 7 more sources — one MCP command away.
+> L198: **MCP Server** — First-class Model Context Protocol support. Give Claude Code, Codex, or any MCP-compatible agent 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `e715bc1bc513` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `805c99d8c981` · [字段定义](../../DATASET.md)*

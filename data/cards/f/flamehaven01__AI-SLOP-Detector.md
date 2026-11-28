@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/flamehaven01/AI-SLOP-Detector) · [官网](https://flamehaven.space/work/ai-slop-detector/) · 个人维护
 
-**面向开发者：静态检测 AI 生成代码中的空壳与造假结构**
+**静态分析器：检测 AI 生成代码中的空函数、假文档与膨胀注释**
 
-证据驱动的静态分析器，针对 AI 辅助代码常见缺陷：空壳函数、无法解析的导入、不可达代码、跨文件复制粘贴、夸大性文档等 27 类检查，输出每文件 0-100 风险分数（加权几何均值）。默认评分路径完全离线、确定性、不调用 LLM，Python 优先，JS/TS 与 Go 为可选 extra。支持软/硬/隔离三级 CI 门禁、GitHub Actions、VS Code 扩展，并暴露 MCP stdio 接口供 agent 工具调用。限制：不检测代码是否由 AI 编写，不证明运行时正确性，不做风格检查。
+面向 Python、JavaScript/TypeScript、Go、Rust 的静态分析工具，在不运行代码的前提下报告疑似未完成的代码（如返回常量的存根函数、吞错处理器、未读取的参数、遗留的 todo!()），共 57 条规则，每个文件给出 0-100 缺陷分。全程本地运行，无 API key、无网络调用、输出确定性可复现。分发形态包括 PyPI 包、npm 包装器、VS Code 扩展、pre-commit 钩子与 CI 门禁（soft/hard/quarantine 三种模式），并为 AI agent 提供 CLI JSON、AI 工单（绑定文件 SHA-256）与 Claude Code 技能。注意 MCP server 实现与官方 stdio 规范不兼容，官方建议使用 CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 27 类 fake-done 检查 + 每文件 0-100 风险分（加权几何均值）
-- 默认路径离线确定性，无需 LLM、API key 或模型下载
-- CI 三级门禁（soft/hard/quarantine）与 VS Code 扩展
-- slop-detector mcp 提供 MCP stdio 接口供 agent 调用
+- 57 条规则覆盖四种语言，Python 用 AST，其他语言基础安装用 regex/token 读取器
+- 确定性输出：同一输入产生字节级一致的 JSON，无需模型与网络
+- AI 工单模式：每条目绑定被扫描文件的 SHA-256，禁止抑制注释等掩盖式修复
+- VS Code 扩展、GitHub Actions CI 门禁、pre-commit 钩子、Claude Code 技能多形态接入
 
 ## 适用场景
 
-- 审阅 AI 辅助生成的代码是否结构完整而非表面完整
-- 在 CI 中拦截空壳函数、幽灵导入等结构性缺陷
-- 对 Python/JS/TS/Go 项目做结构风险评分与趋势跟踪
+- 在 CI 中设置门禁，拦截缺陷分过高或含关键模式的代码合入
+- 让 AI agent 按工单修复代码后再扫描验证是否真正修复
+- 审查 AI 助手生成的代码，找出通过常规 lint 的存根与假实现
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L17:  Runs fully offline &middot; deterministic core scoring &middot; no API key, no model download, nothing leaves your
-> L53: AI-SLOP Detector is an **evidence-based static analyzer** that targets a defect class common in AI-assisted code: s
-> L199: - The default scoring path is deterministic; it does not require an LLM or external API.
+> L38: AI-SLOP Detector is a static analyzer for that gap. It reads your code without
+> L44: - **Deterministic**: the same input gives byte-identical JSON
+> L45: - **Local only**: no API key, no model download, no network call during a scan
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `2788983098dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `19c9a41b70c7` · [字段定义](../../DATASET.md)*

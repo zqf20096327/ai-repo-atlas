@@ -2,9 +2,9 @@
 
 ⭐ 92 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/scccc6ut/npface) · [官网](https://scccc6ut.github.io/npface/) · 个人维护 · 中文 README
 
-**AI agent 用的零依赖 SVG 头盔表情头像组件**
+**给 AI Agent 用的可表情 SVG 头盔头像组件库**
 
-npface 是一个 TypeScript 前端库，渲染一个头盔形状的小脸（SVG，两眼+护目镜+头盔动作），通过传入语义状态名（thinking、search-docs、search-web、working、waiting、error 等 13 种）驱动表情与动作。零依赖、框架无关核心约 9 KB gzip，共享单个 rAF 循环；提供 React 绑定 npface-react，支持 CDN 引入。面向需要为 AI agent 展示工作状态的开发者：后端只需随事件发送状态名即可切换表情，无需服务端动画逻辑。支持自定义状态注册、配色主题、离屏暂停与 prefers-reduced-motion 无障碍处理。MIT 许可。
+面向 AI Agent 前端界面的表情头像库：以纯 SVG/DOM 渲染头盔形象，通过两只眼睛、面罩与微小头部动作表现 13 种状态（思考、检索文档、网页搜索、执行、等待输入、出错等），表达式全部为数据文件并与渲染器分离。零依赖、约 14 KB gzip，提供 React 绑定包与 CDN 直引方式，支持 7 种内置脸型与自定义形状/状态注册。后端只需随事件发送状态名即可驱动动画，并内置离屏暂停与减少动效偏好支持。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ npface 是一个 TypeScript 前端库，渲染一个头盔形状的小脸（SVG�
 
 ## 能力要点
 
-- 13 个语义状态驱动表情（thinking/search-docs/search-web/working/error 等），支持别名与自定义状态注册
-- 零依赖核心，gzip 约 9 KB，共享单个 requestAnimationFrame 循环
-- 提供 React 绑定 npface-react，兼容 Next.js App Router，也支持 CDN 无构建使用
-- 状态即数据：表情定义为纯数据文件，与渲染逻辑分离
+- 13 种语义状态驱动表情，未知状态名自动回退 idle
+- 零依赖纯 SVG/DOM 核心 + React 绑定包（npface-react）
+- 7 种内置脸型，支持自定义形状与自定义状态注册
+- 后端仅需发送状态名（SSE/WebSocket）即可驱动动画
 
 ## 适用场景
 
-- 给 AI agent 界面加一个会随工作状态变化的头像
-- 通过 SSE/WebSocket 状态流实时展示 agent 的检索、思考、执行过程
-- 在任意前端框架中以 CDN 或 npm 方式嵌入轻量表情动画
+- 为 AI Agent/聊天助手界面添加反映工作状态的动画头像
+- Agent 通过 SSE/WebSocket 推送状态，前端实时显示 thinking/working/error 等
+- 为不同角色（客服/安全/运营）配置不同头盔形状的头像
 
 ## 场景标签
 
- · 领域:前端/开发者组件
+ · 领域:前端组件/UI
 
 ## 证据(README 行号)
 
-> L21: `npface` renders a small helmet-shaped face — a deep-navy rounded square helmet, white visor slot, two neon-green r
-> L155: The backend only needs to emit a **state name** alongside its usual events; no animation logic server-side.
+> L4:  表情头盔 · 会表情的 AI 员工头像 An expressive, zero-dependency SVG helmet avatar for AI agents.
+> L193: ### Wiring it to an AI agent
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `f22c7967b7fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `27009336c097` · [字段定义](../../DATASET.md)*

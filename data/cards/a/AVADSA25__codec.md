@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
 
-**macOS 语音控制的开源 AI 工作站，本地运行 7 个子产品**
+**把 Mac 变成纯本地语音控制 AI 工作站的命令层**
 
-将 Mac 变为完全本地运行的语音控制 AI 工作站：由 CODEC v3.5 引擎驱动，包含语音命令层（89 技能）、Whisper 听写、右键 AI 服务、250K 上下文聊天与 12 个多步 agent 小组、浏览器 IDE、实时语音通话及跨设备仪表盘。支持任意本地或云端 LLM，Whisper 做语音识别、Kokoro 做语音合成、UI-TARS 视觉模型实现纯视觉鼠标点击。可同时作为 MCP 客户端与服务器接入 Claude/Cursor/VS Code。MIT 许可，无云依赖。
+CODEC 是运行于 macOS 的开源（MIT）语音命令层，由 Whisper（语音识别）、Kokoro（TTS）、视觉模型（UI-TARS，屏幕定位点击）与可接入的本地或云端 LLM 组成。核心机制：91 个技能多数通过触发词直接执行、绕过 LLM；右键唤起 8 项 AI 服务；12 个多步 agent crew 定时产出文档；可作为 MCP 客户端与服务器，让 Claude/Cursor/VS Code 反向驱动本机。包含 7 个子产品（Core、Dictate、Instant、Chat、Vide、Voice、Overview），带审计日志（JSONL + HMAC 签名）与人工审批的技能写入流程。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 语音命令 + 纯视觉 UI 点击控制（Whisper 转写 + UI-TARS 定位像素坐标）
-- 89 个技能与 12 个多步 agent 小组，多 agent 运行时零外部框架依赖
-- 既是 MCP 客户端也是 MCP 服务器，可被 Claude/Cursor/VS Code 反向驱动
-- 新技能经人工审批流程落盘，全操作 16 类审计日志
+- 语音+视觉鼠标控制：截图后由 UI-TARS 返回像素坐标完成点击
+- 91 个技能中多数绕过 LLM 直接执行，按触发词优先级匹配
+- 同时充当 MCP 客户端与服务器，支持两个实例间 agent 互联
+- 审计日志按 16 类事件分类，JSONL 存储、每行 HMAC 签名
 
 ## 适用场景
 
-- 用语音操控 Mac 完成打字、点按、写代码、管理 Google Workspace
-- 本地运行听写、翻译、润色等 AI 服务，数据不出机器
-- 投递项目描述让 PM2 守护进程长时间自主执行任务
-- 作为 MCP 工具把 Mac 的屏幕与应用暴露给其他 AI 客户端
+- 全程离线用语音操作 Mac 上的应用与浏览器
+- 把 Claude/Cursor/VS Code 接入本机屏幕、应用与技能进行自动化
+- 定时运行研究、邮件分拣、会议纪要等 agent 工作流
+- 在本地转写语音并实时输入文本，替代云端听写工具
 
 ## 场景标签
 
-`语音 Agent` `多智能体` `语音识别` `GUI 自动化` · 领域:Agent 开发
+`语音 Agent` `语音识别` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  CODEC turns a Mac into a voice-controlled AI workstation that runs 100% on your machine.
 > L30: **Sovereign AI Workstation** turns a Mac into a voice-controlled AI workstation that you fully own. Give it a brain
+> L64: 91 skills fire instantly: Google Calendar, Gmail, Drive, Docs, Sheets, Tasks, Keep, Chrome automation, web search, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `66b8c99289e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `bcfc8439bd5b` · [字段定义](../../DATASET.md)*

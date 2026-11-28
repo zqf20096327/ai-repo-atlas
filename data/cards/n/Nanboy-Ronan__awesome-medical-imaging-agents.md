@@ -2,16 +2,16 @@
 
 ⭐ 92 · Python · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
 
-**医学影像 AI agent 论文与系统策展清单（放射/病理/超声等）**
+**医学影像 Agent 领域的论文/基准/系统分类清单**
 
-策展医学影像领域的 agentic AI 研究资源：收录论文、基准、数据集与开源系统，覆盖放射、病理、超声、内镜、分割、医学 VLM 等 agent 类别，涉及 CT、MRI、胸片、PET 等模态。内容组织含可视化分类树、12 个入门标志性系统表格及按类别的论文列表（如 Radiology Agents 52 条），条目多附年份、方法要点与代码链接。面向从事医学影像 agent 研究的读者。
+以分类体系组织的医学影像 Agent 研究资源清单，收录放射、病理、超声、内镜、眼科等领域的论文、基准、数据集与开源系统，按应用领域、临床任务、Agent 机制、评估资源四条轴分类，并提供可检索的论文目录、20 篇对比的证据台账与研究简报。面向医学影像 AI 研究者，仅做资源策展，不含可运行软件；条目附带会议/期刊、年份与代码可用性标注。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | CC0-1.0 |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录论文、基准、数据集与开源系统四类资源
-- 12 个入门标志性系统覆盖主要子领域
-- Radiology Agents 单类即含 52 条条目
-- 覆盖 CT/MRI/X 光/超声/病理/内镜/眼科等十余种模态
+- 按四轴分类体系（应用领域/临床任务/Agent 机制/评估资源）组织条目
+- 收录放射学、病理学、超声、内镜、眼科等多模态影像 Agent 条目
+- 提供 20 篇对比的证据台账与研究简报
+- 可按领域、年份、模态、任务过滤的可检索论文目录
 
 ## 适用场景
 
-- 查找医学影像 agent 领域的代表性论文与代码
-- 了解放射、病理、分割等方向的 agent 研究进展
-- 寻找该领域的基准与数据集资源
+- 查找医学影像 Agent 领域的论文与开源系统
+- 为研究选题梳理各影像模态下的基准与数据集
+- 按临床任务或 Agent 机制浏览相关工作
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: > Agentic AI systems for medical image analysis, including radiology agents, pathology agents, ultrasound agents, su
-> L5: This repository curates research papers, benchmarks, datasets, and open-source systems for medical imaging agents. I
+> L1: # Awesome Medical Imaging Agents Awesome
+> L5: This repository curates research papers, agent benchmarks, and open-source systems for medical imaging agents. It fo
+> L9: Browse the searchable paper catalog to filter by domain, year, modality, task, and theme.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `296f3c5b6763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8f7a9724a151` · [字段定义](../../DATASET.md)*

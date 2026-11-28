@@ -2,9 +2,9 @@
 
 ⭐ 111 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
-**本地运行的的个人任务助理 Agent，记忆可审计**
+**本地优先个人助理：把模糊请求转为可验证的持久任务**
 
-运行在用户自己机器上的个人助理：规划并执行多步任务，逐步骤写入 append-only 账本（记录检索决策、工具调用、所用模型与成本），记忆库通过 ledger 链接回溯源，FTS5 索引可重建。Rust 实现核心代理循环、记忆与 21 个内置工具（含沙箱命令、文件读写、定时任务、子代理委派），TypeScript 实现聊天网关（WeChat/Lark）与浏览器适配器。支持 12 家 LLM 提供商，无 API key 时可用 Ollama 离线运行。提供 Mac 应用、Docker 与源码三种安装方式。
+以对话驱动工作的个人助理系统：用自然语言接收非正式请求，将其转为明确任务并长期运行，交付带来源的对比、文件、测试代码或操作回执。核心机制包括按租户隔离的 Rust Runtime、Go 网关、26 个内置工具（15 常开、11 需开关）、MCP 连接器、FTS5 语义记忆库、任务审批回执与桌面窗口接管；以 `just local-up` 自托管或托管部署运行，发布由确定性 eval 门控。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 每轮对话写入 append-only 账本，记忆与决策可逐条检查
-- 21 个内置工具（13 常开、8 需开关）+ MCP 服务器扩展
-- 12 家 LLM 提供商预适配，Ollama 可离线使用
-- 确定性回放评测与 judge 评分把关每次发布
+- 26 个内置工具（15 常开、11 需开关）并支持 MCP 服务器接入
+- 任务回执记录每次运行中被批准或拒绝的操作
+- FTS5 语义事实、带日期片段与程序性 Skills 的本地记忆
+- 12 家 LLM 提供商预适配，含本地 Ollama，支持热切换模型配置
 
 ## 适用场景
 
-- 在本机运行个人助理，处理多步骤任务且保留完整执行痕迹
-- 需要检查助理每步调用了哪些工具、花费多少的隐私敏感用户
-- 通过微信或飞书与本地助理对话并调用飞书业务能力
+- 在对话中布置可跨天运行的长期任务并回看结果
+- 让助理监控比价结果并从手机调整阈值
+- 通过审批卡片管理日历、邮件与飞书业务操作
+- 用可复放 eval 验证助理回答质量后发布
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **A personal assistant that runs on your own machine, with a memory you can inspect.**
-> L10: It plans, executes, recovers, verifies and delivers multi-step personal tasks; everyday conversation is supporting 
+> L9: Tell Jeeves what you need in your own words. It can answer a quick question, compare current prices, improve a progr
+> L57: - **Act**: 26 built-in tools (15 always on, 11 behind switches) plus MCP servers (docs/configuration.md)
+> L99: Twelve LLM providers are pre-adapted (`jeeves-provider`), including local Ollama. `<home>/models-catalog.json` patc
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `ff991d434629` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `effc3e2a8772` · [字段定义](../../DATASET.md)*

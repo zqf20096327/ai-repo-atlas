@@ -2,9 +2,9 @@
 
 ⭐ 85 · Rust · MIT · 推送 2026-11-23 · [GitHub](https://github.com/rwilliamspbg-ops/Ghostlink) · [官网](https://rwilliamspbg-ops.github.io/Ghostlink/) · 个人维护
 
-**面向本地异构集群的分布式 LLM 推理架构，提供 OpenAI 兼容 API**
+**局域网异构集群上的分布式 LLM 推理编排工具**
 
-Rust 编写的自托管分布式推理架构：在局域网内自动发现节点，通过 llama.cpp 的 ggml-rpc 后端切分 GGUF 模型权重，跨 CPU/GPU/NPU 混合硬件做感知式调度，并对外提供 OpenAI 兼容的 /v1/chat/completions API 与 React GUI（Ghostlink Studio）。后端可在原生 llama-server 与 Ollama 之间切换。启动器提供零配置的集群组建，自动探测 CUDA/DirectML/ROCm/Vulkan/Metal/NPU 加速器。注意：零拷贝 SPSC 环形缓冲与 AF_XDP 内核旁路为实验性研究组件，实际推理不走该通路；预编译二进制仅限 x86_64。
+用 Rust/Go 构建的自托管推理编排层：通过 llama.cpp 的 ggml-rpc 后端把 GGUF 模型权重切分到局域网内多台 CPU/GPU/NPU 机器上协同推理，自动发现节点并做硬件感知放置，对外暴露 OpenAI 兼容的 /v1/chat/completions API，并附带 React GUI、Go 网关与 CLI。提供预编译二进制、源码构建与 Docker 三种安装路径。面向拥有多台消费级硬件、希望自建推理集群的用户。SPSC 环形缓冲与 AF_XDP 属实验性研究组件，不承载正式推理路径。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Rust 编写的自托管分布式推理架构：在局域网内自动发现节点
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 局域网零配置节点发现，跨 CPU/GPU/NPU 分布式推理（基于 ggml-rpc 切分 GGUF 权重）
-- OpenAI 兼容 /v1/chat/completions API 服务器与浏览器 GUI
-- 自动硬件探测：CUDA/DirectML/ROCm/Vulkan/Metal/NPU 多路径探测
-- 推理后端可在原生 llama-server 与 Ollama 间切换
+- 零配置发现局域网节点，经 ggml-rpc 切分 GGUF 权重做跨机分布式推理
+- OpenAI 兼容 /v1/chat/completions API 服务
+- 自动探测 CUDA/DirectML/ROCm/Vulkan/Metal/NPU/CPU 加速器
+- 三种安装方式：预编译二进制、源码构建、Docker compose
 
 ## 适用场景
 
-- 把家里多台新旧设备（游戏显卡 + 旧笔记本 + NPU 超极本 + Mac）组成一个推理集群
-- 自托管 OpenAI 兼容 API 服务，避免供应商锁定
-- 在混合硬件局域网内运行本地 GGUF 模型并对话
+- 把家里多台带 GPU/NPU 的电脑组成一个推理集群
+- 在局域网内自托管 OpenAI 兼容的聊天 API 服务
+- 跨混合 CPU/GPU/NPU 环境部署大模型推理
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Rust 编写的自托管分布式推理架构：在局域网内自动发现节点
 
 > L34: Discover LAN peers → Split GGUF model weights via `ggml-rpc` → Serve OpenAI-compatible `/v1/chat/completions`.
 > L38: - OpenAI-compatible `/v1/chat/completions` API server.
+> L55: - zero-config cluster formation across mixed CPU/GPU/NPU hardware already
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9a3602805804` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f8911bb7cc34` · [字段定义](../../DATASET.md)*

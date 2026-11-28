@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
 
-**面向 AI 代理的声明式数据访问与插件化数据管道框架**
+**给 AI agent 与 ML 管道的声明式数据接入框架**
 
-mloda 是一个 Python 框架，通过声明式 API 让 AI 代理、ML 管道和数据分析描述所需数据（WHAT），由框架解析依赖、链接插件并交付结果（HOW）。核心机制包括三类插件（FeatureGroup 定义转换、ComputeFramework 提供执行后端如 Pandas/Polars/Spark、Extender 提供日志/校验/血缘钩子），并内置结果到数据源的 lineage 追溯。支持 LLM 工具函数、上下文窗口组装和 RAG 特征链式声明等 AI 用例。限制：RAG 与上下文示例需自实现 FeatureGroup；不适用于实时流（<5ms）或单库简单查询。
+以插件为核心的 Python 数据接入层：用户声明需要什么数据，mloda 通过依赖解析自动链接插件并交付结果。三类插件（FeatureGroup 定义转换、ComputeFramework 指定执行后端、Extender 挂载日志/校验/溯源），内置 lineage 可将结果追溯至数据源，同一声明可在 pandas、PyArrow、Polars、Spark 等后端运行。面向 AI agent、ML 管道与数据科学场景，提供 LLM 工具函数、上下文组装、RAG 特征链三种使用模式。限制：不适合单库简单查询、一次性脚本与实时流场景。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ mloda 是一个 Python 框架，通过声明式 API 让 AI 代理、ML 管道和
 
 ## 能力要点
 
-- 声明式 API：用户/代理只描述需求，框架解析依赖并组装管道
-- 三类插件体系：FeatureGroup / ComputeFramework / Extender
-- 单管道内混用多种计算后端（Pandas/Polars/Spark）
-- 内置 lineage 将任意结果追溯回数据源
+- 声明式 API：agent 只描述 WHAT，mloda 解析依赖并交付数据
+- 内置 lineage，结果可追溯至数据源
+- 多计算框架混合路由（pandas/Polars/Spark 等）
+- 三种 AI 使用模式：LLM 工具函数、上下文窗口组装、RAG 特征链
 
 ## 适用场景
 
-- 让 AI 代理以 LLM 工具函数形式获取多源数据
-- 以声明式链式语法构建 RAG 管道（校验→检索→脱敏）
-- 在 notebook 与生产集群间复用同一套插件
+- 让 agent 通过声明式工具函数获取多源数据
+- 为 RAG 管道声明式串联检索、校验、脱敏步骤
+- 跨 notebook 与生产环境复用特征插件
+- 需要审计与调试的数据访问溯源
 
 ## 场景标签
 
-`数据分析` `RAG` · 领域:效率与自动化
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: > **Declarative data access for AI agents. Describe what you need - mloda delivers it.**
-> L41: |Give AI agents data access|Declarative API - agents describe WHAT, not HOW|
-> L99: Give LLMs deterministic data access - they declare what, mloda handles how:
+> L48: |Give AI agents data access|Declarative API - agents describe WHAT, not HOW|
+> L78: **mloda is the connection layer** - separating WHAT you compute from HOW you compute it. Plugins define transformat
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `7d4e2d6fd50a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e9734387a595` · [字段定义](../../DATASET.md)*

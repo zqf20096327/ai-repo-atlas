@@ -2,43 +2,44 @@
 
 ⭐ 111 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant) · 组织维护
 
-**NVIDIA 出品的零售购物助手 AI 蓝图：多智能体导购应用**
+**给开发者的零售购物 AI 助手参考实现蓝图**
 
-基于 LangGraph 编排的多智能体零售购物助手参考应用，微服务架构含 Chain Server（主 API）、Catalog Retriever（商品检索推荐）、Memory Retriever（用户上下文与购物车）、Guardrails（内容安全）与 React 前端。功能覆盖自然语言与图像商品搜索、购物车管理、流式响应与内容审核。部署需 Docker Compose 与 NVIDIA NGC 账号：本地模式需 4x H100（或最低 4x A100）GPU 运行 NIM 容器，云模式经 NVIDIA API Catalog 免本地 GPU；也可经 NVIDIA Brev 一键部署。当前为单操作员本地蓝图，无终端用户认证，官方声明不可暴露给不可信用户或使用真实客户数据。
+NVIDIA 发布的零售购物顾问参考蓝图：基于 LangChain Deep Agents（LangGraph 运行时）的多智能体架构，用户可输入文字或上传图片/视频进行商品搜索，内置含真实图片、价格、尺码的示例商品目录，检索由目录服务做确定性嵌入搜索与排序，购物车金额由代码计算而非生成。默认部署在 NVIDIA 托管端点（无需本地 GPU），也可自备 GPU 用 vLLM 本地部署模型；提供五个 Jupyter 笔记本覆盖部署、可观测性、评测与性能测量。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多智能体架构：检索、记忆、护栏、编排分离的微服务设计
-- 自然语言与图像视觉搜索商品，流式响应生成
-- 内置内容安全与审核（Guardrails）
-- 支持本地 NIM（多 GPU）与云端 API Catalog 两种部署模式
+- 多智能体架构：Orchestrator、目录检索、记忆检索、Guardrails、UI 五个服务
+- 图片与视频理解（Nemotron 3.5 Super VL）与确定性目录检索
+- SSE 流式响应与逐轮可观测性（skill 执行、prompt、工具拒绝原因）
+- 可选内容安全与话题控制 guard 模型，默认关闭
 
 ## 适用场景
 
-- 搭建带商品检索与导购对话的电商购物助手
-- 参考多智能体+RAG+护栏的零售 AI 应用架构
-- 在本地 GPU 集群或云端部署可运行的导购原型
+- 搭建面向购物者的对话式商品搜索与推荐助手
+- 把蓝图指向自有商品目录数据并复用检索契约
+- 用笔记本学习多智能体部署的追踪、评测与性能测量
 
 ## 场景标签
 
-`多智能体` `RAG` `聊天机器人` · 领域:Agent 开发
+`多智能体` `RAG` `LLM 可观测性` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: The Retail Shopping Assistant is an AI-powered blueprint that provides a comprehensive interface for an intelligent
-> L37: The application follows a microservices architecture with specialized agents for different tasks:
+> L21: The Retail Shopping Assistant is a reference conversational shopping advisor
+> L42: - **Natural-language product search** — the agent plans the query, the catalog retrieves deterministically
+> L62: |**Orchestrator**|The Deep Agents turn: skill activation, tool dispatch, grounded response assembly|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `969be65e4d10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dfee0571afc6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/fuyi25/MiniMax-H3-Tiny) · [官网](https://fuyi25.github.io/MiniMax-H3-Tiny/) · 个人维护
 
-**MiniMax H3 结构化剪枝的 14B/17B 视频+音频生成模型**
+**MiniMax H3 的结构化剪枝版本：更小显存做音视频生成**
 
-对 MiniMax H3 Ref2VA（33B）进行结构化剪枝的模型发布与工具库：通过 AdaLN 低秩近似、块移除与 FFN 收窄将参数从 33B 压到 17B/14B，提供四个已发布检查点（含无训练剪枝、少步蒸馏与 OKD 恢复版本），支持文本+参考图联合生成视频与同步音频。附带剪枝脚本、推理脚本、diffusers pipeline、ComfyUI 单文件检查点与自定义节点。许可证分代码（Apache 2.0）与权重（MiniMax 社区许可）两部分。
+对 MiniMax H3 Ref2VA 模型做结构化剪枝的发布：通过 AdaLN 低秩近似、按 block 影响移除 8/50 个 block、FFN 通道收窄三步将 33.1B 压至 17B/14B，产出多个检查点（含无训练剪枝版、few-step 蒸馏版、OKD 恢复版），支持文本+参考图联合生成视频与音频。附带剪枝与推理代码、diffusers pipeline、ComfyUI 单文件检查点与 INT8 版本；恢复（OKD）与 few-step 训练代码尚未发布。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 17B 检查点剪枝后无需训练即可使用，14B 经 33B 蒸馏恢复
-- 少步检查点默认 6 步采样（最低 4 步）
-- 每个检查点提供 ComfyUI 单文件 safetensors 版本
-- 剪枝与推理代码开源，FL2VA/T2VA 工作流支持
+- 17B 检查点由无训练剪枝直接得到
+- 提供 6 步 few-step 检查点（可低至 4 步采样）
+- 每个检查点附带 ComfyUI 单文件版与 INT8 版（INT8 显存约为 bf16 一半）
+- 剪枝流程只需 24 条校准与 8 条调优片段
 
 ## 适用场景
 
-- 从文本和参考图生成带同步音频的视频
-- 在 ComfyUI 中加载轻量版 H3 做视频生成
-- 对 33B 原始模型自行执行结构化剪枝
+- 在自己环境里用更小参数量的 H3 检查点生成带同步音频的视频
+- 在 ComfyUI 中以单文件方式加载 H3-Tiny 检查点
+- 复现或自行对官方 33B 模型执行剪枝流程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: Joint video + audio generation from text and reference images, at about half the size of the original, with recover
-> L40: |`MiniMax-H3-Tiny-17B-Pruned-Ref2VA`|17.1B|AdaLN rank 8 + 8 of 50 blocks removed, **no training**|50 steps|✅|
-> L98: The pipeline is the official diffusers MiniMax H3 workflow with the H3-Tiny transformer and step schedule
+> L101: The pipeline is the official diffusers MiniMax H3 workflow with the H3-Tiny transformer and step schedule
+> L131: kernels. At 1344×768 and 243 frames on one H200, the DiT takes about 17 GB of VRAM instead of 33 GB, sampling runs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `cf33f72d0374` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f54be3d422ba` · [字段定义](../../DATASET.md)*

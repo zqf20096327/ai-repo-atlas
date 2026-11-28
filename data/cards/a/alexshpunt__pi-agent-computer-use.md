@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alexshpunt/pi-agent-computer-use) · [官网](https://pi.dev/packages/pi-agent-computer-use) · 个人维护
 
-**让 Pi 编码 agent 操作 Windows 应用与浏览器的扩展包**
+**让 Pi 编码 agent 操作 Windows 应用与浏览器的 computer-use 扩展**
 
-Pi Agent IDE 的扩展包，为 Pi 编码 agent 提供统一计算机操作接口：读取窗口的 UI Automation 树、元素提示与截图，通过 computer_click/computer_type 等类型化工具执行真实键鼠输入与 UIA 调用；网页部分经 Playwright 处理（可附加到 Chrome/Edge/Electron/WebView2 应用）。原生捕获与输入来自其 Cua Driver 分支。支持 YOLO 与 Safe 两种权限模式、Windows Sandbox 隔离会话、SSH 控制远程 Windows 机器、三连 Escape 紧急停止。每个动作返回 delivered/refused/unknown 回执。平台限定 Windows 与 WSL，以 npm 包分发。
+为 Pi 编码 agent 提供统一的桌面操作接口：agent 可查找窗口、读取 UI Automation 树与截图，随后执行点击、输入、拖拽、绘制笔迹等原生输入，网页操作经由 Playwright 完成。每次动作返回 receipt（delivered/refused/unknown）并报告窗口变化。提供 YOLO/Safe 两种模式、Windows Sandbox 隔离、多会话共用桌面、三击 Escape 紧急停止等机制。平台限定 Windows 与 WSL，原生捕获与输入基于 Cua Driver 的 fork（alexshpunt/cua）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Pi Agent IDE 的扩展包，为 Pi 编码 agent 提供统一计算机操作接�
 
 ## 能力要点
 
-- 读取窗口 UI Automation 树、元素提示与截图，输入始终指向最新所见元素
-- 真实键鼠输入（含笔压、按键保持、输入时间线）与 UIA 后台调用
-- Playwright 网页操作，可附加到 Chrome/Edge 及 Electron/CEF/WebView2 应用
-- Windows Sandbox、隔离用户会话与 SSH 远程机器控制
+- 每个动作有独立类型化工具（computer_click/type/wait 等），经 tool_search 按需加载
+- UI Automation 树 + 截图 + 元素提示标注，支持按 ref/locator/point 定位
+- 动作 receipt 机制区分 delivered/refused/unknown，并报告变化区域
+- Windows Sandbox 隔离会话与多 agent 共用桌面的轮转调度
 
 ## 适用场景
 
-- 让编码 agent 替我操作桌面应用，如填表单、看设置窗口
-- 在 GIMP 等画图软件中让 agent 按参考图作画
-- 让 agent 在浏览器中完成网页操作与检查
-- 在沙箱或隔离会话中运行 agent 以避免干扰本人桌面
+- 让 agent 代为填写浏览器表单、操作设置窗口等桌面任务
+- 驱动 GIMP 等绘图软件按参考图作画并自查修正
+- 在沙箱或远程机器上隔离运行 agent 桌面操作
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Lets your Pi agent use Windows apps and browsers: it reads the window, clicks, types, draws and checks what happene
 > L37: Pi Agent Computer Use gives the Pi coding agent one interface for every Windows app, browsers included. The agent f
+> L48: Native capture and input come from our fork of Cua Driver, alexshpunt/cua. It adds the Windows features computer us
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `52e4e6e62648` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `64daf282b7cd` · [字段定义](../../DATASET.md)*

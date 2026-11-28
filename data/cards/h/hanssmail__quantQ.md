@@ -2,9 +2,9 @@
 
 ⭐ 101 · q · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/hanssmail/quantQ) · 组织维护
 
-**kdb+/q 机器学习书籍配套代码库与算法库**
+**kdb+/q 机器学习与大数据图书配套代码库**
 
-Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的配套仓库，以 .quantQ 命名空间在 q 语言中实现各章算法，并含勘误表。书中之外另扩展了数学函数、生物统计检验、Nelder-Mead 优化、Needleman-Wunsch 序列比对、深度神经网络、SVM、Poisson 回归、量子计算演示、拓扑数据分析、Hopfield 网络、RSA、随机矩阵理论等模块。运行需 q 解释器，进入 lib 目录以 quantQ.q 启动。
+Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的官方代码库，提供 quantQ.q 库，按章节命名约定组织为多个命名空间。除书中内容外，还扩展了数学函数、生物统计、优化、生物信息学序列比对、深度神经网络、SVM、泊松回归、量子计算演示、拓扑数据分析、Hopfield 网络、技术分析等模块。v2.0 添加 854 个单元测试并修复多处缺陷。运行需 q 环境，通过 `q quantQ.q -p 5000` 启动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的配套仓�
 
 ## 能力要点
 
-- 按书章节组织的 .quantQ 命名空间 q 实现与勘误表
-- 深度神经网络实现（dropout、批次、退火学习与正则化）
-- Soft Margin SVM 二分类及 20+ 项评估统计量
-- Needleman-Wunsch/Smith-Waterman 序列比对与 TDA 拓扑数据分析
+- 按图书章节组织的 .q 命名空间库，可在 q 进程中加载运行
+- v2.0 含 854 个单元测试，运行 `q tests/runAll.q` 验证
+- 书中示例的勘误（errata）与仓库修复同步记录
+- 扩展模块覆盖 TDA、DTW、Needleman-Wunsch 序列比对、MEB bootstrap 等
 
 ## 适用场景
 
-- 随书学习 kdb+/q 的机器学习与大数实现
-- 在 q 环境中直接使用统计与机器学习算法函数
-- 查找书中示例的勘误与修正后代码
+- 跟随该书学习 kdb+/q 下的机器学习实现
+- 在 q 环境中直接调用神经网络、SVM、时序计量等函数
+- 对非平稳时间序列做最大熵块 bootstrap
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的配套仓�
 
 > L3: The repository for the Machine Learning and Big Data with kdb+/q book by Novotny et al.
 > L70: We have added deep neural networks. The features implemented include the dropout, batches, and different functional
+> L78: We have added the Support Vector Machine for binary classification using the Soft Margin and Stochastic Gradient De
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e5a1199bf1ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d352aeebe132` · [字段定义](../../DATASET.md)*

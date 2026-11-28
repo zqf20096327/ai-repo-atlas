@@ -2,9 +2,9 @@
 
 ⭐ 111 · Rust · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/keros68/metrik) · 个人维护 · 中文 README
 
-**桌面组件：集中查看多个 AI 编程 Agent 的配额余量与 Token 用量**
+**在桌面组件集中查看多个 AI Agent 的配额与 Token 用量**
 
-基于 Tauri 2 的桌面应用，支持 Windows、macOS 与 Ubuntu 24.04 x86_64。通过解析本机日志（如 ~/.claude/projects、~/.codex/sessions）统计各 Agent 的 Token 用量，并调用各 Agent 官方配额接口读取剩余额度与重置时间，支持 15 种 Agent（ChatGPT/Codex、Claude、GLM、Kimi、OpenCode、Cursor 等）。提供配额卡片、桌面小组件/菜单栏面板、26 周热力图与 CSV 导出，支持经坚果云/OneDrive/Synthg 等共享文件夹做多设备同步。数据库不写入提示词、回复正文与凭据。
+基于 Tauri 2 的本地桌面应用，从本机各 Agent 的日志/数据库文件解析 Token 用量，通过各 Agent 官方接口读取配额余量、重置倒计时与消耗节奏预估，余额低于 15% 可发系统通知；提供桌面小组件/胶囊条形态、26 周热力图与成本估算、CSV 导出和 --quota-json 命令行出口，支持坚果云/OneDrive/Syncthing 文件夹做多设备统计合并。数据库不写入提示词与凭据，无云端服务。Windows/macOS/Ubuntu 提供安装包，源码构建需 Node.js 22+ 与 Rust 1.90+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 解析本机 Agent 日志统计 Token 用量，从官方接口读取配额余量与重置时间
-- 支持 15 种 Agent：ChatGPT/Codex、Claude、GLM、Kimi、OpenCode、Antigravity、Cursor 等
-- 26 周热力图、周趋势、Agent 占比与按项目会话明细，可导出 CSV
-- 通过坚果云/OneDrive/Syncthing 共享文件夹同步多设备近 30 天统计
+- 从本机日志解析用量，配额取自各 Agent 官方接口，无云端服务
+- 支持约 18 种 Agent 的本地数据源与官方配额读取
+- 桌面小组件/胶囊条形态，余额低于 15% 系统通知
+- CSV 导出与 --quota-json 命令行出口，共享文件夹多设备合并
 
 ## 适用场景
 
-- 同时用多个 AI 编程 Agent 时在一个组件里看剩余额度和重置时间
-- 查看自己的 Token 消耗趋势与各 Agent 占比
-- 多台设备合并查看用量统计
+- 同时使用多个 AI 编程 Agent 时统一查看剩余额度
+- 按项目归集会话明细并折算成本
+- 多设备间同步近 30 天用量统计
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/用量监控
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `7a1a3ab6d127` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `63ba6cb7a726` · [字段定义](../../DATASET.md)*

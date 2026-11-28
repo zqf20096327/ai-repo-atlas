@@ -2,43 +2,45 @@
 
 ⭐ 99 · TypeScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/NeoZi12/dispatchseo) · [官网](https://dispatchseo.com) · 个人维护
 
-**让 AI 编码代理接管 SEO 的自托管系统（关键词、内容、排名）**
+**给网站主用的 SEO 自动化后端：AI 研究关键词并生成文章发到你仓库**
 
-自托管的 SEO 管理后端，通过 MCP 协议接入 Claude Code、Codex、Cursor 等编码代理或 claude.ai 应用：代理读取其 playbook，从 Google Search Console、Autocomplete 等来源挖掘关键词并进入审批队列；定时任务将批准的想法构建为指向站点仓库的 Pull Request（指南或小工具），并做每日排名检查与索引验证。后端负责状态、调度与审批门，思考部分发生在代理中。自托管需 Docker（约 1GB 内存）、WordPress 或 GitHub 仓库站点及 Search Console 访问权限；免费档可用，付费数据源可选。
+DispatchSEO 是一个自托管的 SEO 内容自动化后端：从 Search Console 与 Google Autocomplete 挖掘有真实搜索需求的关键词，经人工审批队列（或 auto 模式）后，由定时任务把文章/小工具构建成 GitHub 仓库的 pull request，并提供每日排名检查、Search Console 快照、索引验证与趋势雷达。系统本身只做状态、调度与审批门，内容生成由外接的编码 agent（经 MCP 的 61 个工具）完成；支持 Claude 应用自定义连接器接入，要求 WordPress 或 GitHub 仓库形态的站点，Docker 约 1GB 内存即可运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 服务器提供与仪表盘对等的完整工具集（队列、关键词、排名、GSC 统计、外链等）
-- 定时任务将批准的想法构建为站点仓库的 Pull Request，含 SERP 校验与查重审查
-- 每日排名检查、每小时 Search Console 快照与索引验证
-- 一次部署可管理多站点，各项目独立 MCP token
+- MCP server 提供与仪表盘对等的 61 个工具（队列、关键词、排名、外链等）
+- 定时任务将批准的想法构建为仓库 PR，含 SERP 校验与同质化审查
+- 支持 Claude Code / Codex / Cursor 等多 agent 切换，无需改仓库
+- 免费层仅用 Search Console 与 Autocomplete 数据即可运行
 
 ## 适用场景
 
-- 让我的编码代理自动研究关键词并生成 SEO 内容 PR
-- 每天早上自动构建已批准的内容选题并跟踪排名
-- 通过仪表盘审批队列控制代理产出的内容方向
+- 给存放在 GitHub 仓库的网站（含 Lovable 站点）自动产出 SEO 文章
+- 通过 Search Console 数据挖掘可取胜的关键词并排期发布
+- 用 VPS 或树莓派长期运行无人值守的夜间构建任务
+- 一站管理多个站点的内容发布与排名追踪
 
 ## 场景标签
 
-`编码 Agent` `AI 写作` · 领域:编码与开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L51:  (Claude Code, Codex, Cursor), connects to DispatchSEO over MCP,
-> L174: - **MCP server** with the full tool set: the
+> L15:  DispatchSEO researches keywords with real search demand, writes fact-checked articles and publishes them for you, 
+> L69: The backend is deliberately boring: state, scheduling, and an approval gate.
+> L121: - **An AI to drive it.** Your AI is the engine, and it can be the ordinary
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `b8ae8cbf8a17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `abff5e8644c7` · [字段定义](../../DATASET.md)*

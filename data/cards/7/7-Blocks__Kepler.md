@@ -2,9 +2,9 @@
 
 ⭐ 94 · TypeScript · 推送 2026-11-19 · [GitHub](https://github.com/7-Blocks/Kepler) · [官网](https://kepler.7block.in) · 组织维护
 
-**面向航天运营者的 AI 轨道智能与空间交通管理平台**
+**AI 驱动的空间交通管理平台：监测卫星、碎片并预测碰撞风险**
 
-Kepler 是监测卫星、追踪空间碎片、预测碰撞风险并生成自主规避建议的轨道智能平台，提供实时轨道可视化（CesiumJS 数字孪生地球）、交会分析、轨道风险评估、空间天气监测与交互式仪表盘。AI 部分使用 OpenAI API 与 LangGraph 的多 Agent 决策系统做碰撞预测与机动建议，数据来自 Space-Track、CelesTrak、NASA DONKI、NOAA SWPC。前端 React/TypeScript，后端 FastAPI + PostgreSQL，由 7-Blocks 团队维护，MIT 许可，本地部署需手动配置环境变量、数据库迁移与前后端分别启动。
+Kepler 是一个空间交通管理平台，提供实时轨道可视化、卫星与碎片追踪、基于 AI 的碰撞预测、交会分析、风险评估、自主规避机动建议和空间天气监控，并以仪表盘形式聚合展示。技术栈为 React/TypeScript/CesiumJS 前端 + FastAPI/PostgreSQL 后端，AI 部分使用 OpenAI API、LangGraph、Scikit-learn，数据来自 Space-Track、CelesTrak、NASA DONKI、NOAA SWPC。支持 Docker Compose 与手动部署，MIT 许可，由 7-Blocks 维护，README 主体为贡献流程说明。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Kepler 是监测卫星、追踪空间碎片、预测碰撞风险并生成自主�
 
 ## 能力要点
 
-- AI 碰撞预测与多 Agent 决策系统（OpenAI API + LangGraph）
-- 实时卫星与碎片追踪、交会分析与轨道风险评估
-- CesiumJS 数字孪生地球可视化与空间天气监测
-- 整合 Space-Track / CelesTrak / NASA DONKI / NOAA SWPC 数据源
+- AI 碰撞预测与多 Agent 决策系统（LangGraph + OpenAI API）
+- CesiumJS 数字地球实时轨道可视化
+- 对接 Space-Track、CelesTrak、NASA DONKI、NOAA SWPC 数据源
+- 提供数据库种子脚本生成示例卫星/遥测/交会记录
 
 ## 适用场景
 
-- 监测在轨卫星与空间碎片的实时状态
-- 预测碰撞风险并获取自主规避机动建议
-- 在三维地球可视化中查看轨道态势与交会事件
+- 监测卫星与空间碎片并评估轨道碰撞风险
+- 生成碰撞规避机动建议
+- 可视化实时轨道数据与空间天气
+- 本地搭建空间交通管理演示系统
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ Kepler 是监测卫星、追踪空间碎片、预测碰撞风险并生成自主�
 
 ## 证据(README 行号)
 
-> L48: Kepler is an AI-powered Orbital Intelligence Platform designed to monitor satellites, track space debris, predict c
-> L73: * ⚠️ AI-Based Collision Prediction
+> L49: Kepler is an AI-powered Orbital Intelligence Platform designed to monitor satellites, track space debris, predict c
+> L74: * ⚠️ AI-Based Collision Prediction
+> L76: * 🤖 Multi-Agent AI Decision System
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `959a92d6156f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `7d0bc8efd175` · [字段定义](../../DATASET.md)*

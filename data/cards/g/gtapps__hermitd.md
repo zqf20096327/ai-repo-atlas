@@ -2,15 +2,15 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**本地常驻 Claude Code agent 插件：从聊天渠道启动并托管会话**
+**自托管的常驻 Claude Code 智能体插件，个人或团队可用**
 
-hermitd 是官方 Claude Code CLI 的插件（v1.4.20，MIT 许可），在用户自己的机器上运行常驻 agent，可从终端、Claude 应用或 Discord/Telegram/iMessage 等聊天渠道发起并接管会话。核心机制：心跳定期检查分派的责任（维护研究、监控系统、执行例行任务），持久工作状态与归档会话交接跨重启延续进度；看门狗恢复失败会话；心跳检查与跳过的例行任务不消耗模型 token。需 Claude Code 2.1.308+ 与 Bun 1.4+，支持插件安装、bootstrap 脚本与 Docker Compose v2 三种安装方式，tmux 模式需 tmux。使用 Claude 订阅运行，Linux/macOS/Windows via WSL2。
+hermitd 是一个 Claude Code 插件：在本机以常驻方式运行 Claude Code 智能体，支持多项目会话编排、跨重启的任务与决策持久化、外部 watchdog 会话恢复，以及基于心跳的主动任务检查与定时 routines。可通过 Discord、Telegram、iMessage 或自定义渠道收发任务，自带 agent-browser 浏览器并可与用户交接。运行依赖用户的 Claude 订阅，需 Claude Code 2.1.330+、Bun 1.4.2+ 与 tmux，也提供 Docker Compose v2 部署路径，配置项涵盖预算上限、审批策略与上下文管理等。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,25 @@ hermitd 是官方 Claude Code CLI 的插件（v1.4.20，MIT 许可），在用�
 
 ## 能力要点
 
-- 在自有机器上运行常驻 Claude Code agent，通过 Discord/Telegram/iMessage 等聊天渠道分派与接管工作
-- 心跳、例行任务与监控实现主动跟进；安静检查与跳过的例行任务不消耗模型 token
-- 持久工作状态与归档会话交接跨压缩与重启延续进度，看门狗恢复失败会话
-- 基于经验的学习循环：验证行为变更提案后经用户批准生效
+- 常驻智能体：心跳检查职责、routines 定时任务、watches 监视变更，跨会话续接进度
+- 多项目编排与会话持久化，watchdog 自动恢复失败会话
+- 接入 Discord/Telegram/iMessage/自定义渠道，任务可携请求人、截止日期与结果确认的任务记录
+- 配置含审批策略、预算上限、上下文清理与审计台账
 
 ## 适用场景
 
-- 给团队或个人一个随时可从聊天软件指挥的常驻 coding agent
-- 让 agent 持续维护研究资料、监控系统并跟进未完成工作
-- 在本地网络中让 agent 访问本地数据库、SSH、局域网设备与文件系统
+- 在自己或团队的机器上常驻运行 Claude Code 智能体处理例行工作
+- 通过聊天软件给智能体派活并接收进度更新与决策请求
+- 让智能体持续维护研究资料、监视系统并跟进未完成事项
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L18: **It's Claude Code.** hermitd is a plugin for the official Claude Code CLI, which runs as Anthropic ships it. New C
-> L10: Run an always-on Claude Code agent on your own machine, for you or your team. Start sessions from your chat in any 
+> L10: Run an **always-on Claude Code agent** on your own machine, for **you** or **your team**.
+> L22: **It's Claude Code.** hermitd is a plugin for Claude Code, no new harness, no wrapper around Claude Code. You get a
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4bcf8640e8e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3f2b27b2926e` · [字段定义](../../DATASET.md)*

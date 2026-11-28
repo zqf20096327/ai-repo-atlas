@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/IvenKooLab/loci) · 组织维护 · 中文 README
 
-**AI 编码工具共享记忆库：本地混合检索与带引用问答**
+**给 AI 编码工具的共享记忆库：混合检索、带引文问答、MCP 接入**
 
-将笔记、项目文档与 agent 记忆整合为可检索、可问答的本地知识库。检索采用向量+BM25 混合方式，回答附带 file>section 引用，可选逐条声明核验；数据与索引留在本机，嵌入与对话请求发送到用户配置的 provider，本地端点可全离线。支持 Markdown/text/HTML/org-mode 及聊天导出，可选 PDF/Word/OCR；通过 MCP 工具（brain_search/brain_ask/brain_remember 等 10 个）与 HTTP 服务让多个 AI 客户端共享同一实例，内置 Web 控制台，并提供 harness 记忆发现、agent 记忆统计。需 Python 3.11+，MIT 许可。
+loci 把散落的笔记、项目文档与 agent 记忆整合为本机知识库，结合向量检索与 BM25 输出带 `file > section` 引文的答案。以 MCP 服务器为核心形态，可挂载到 Claude Desktop、Cursor 等 MCP 客户端，同一 LOCI_HOME 实例供多工具共享；另提供终端 CLI 与内置 Web 控制台作为备选前端。索引本地存储，embedding 与聊天请求发往用户配置的 provider，本地端点可全离线运行。附带决策替代链、记忆健康审计、精确键结构化状态等记忆治理机制。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 向量+BM25 混合检索，回答带 file>section 引用与可选声明核验
-- 10 个 MCP 工具共享同一 LOCI_HOME 实例，跨 AI 客户端共享索引与记忆
-- 内置 Web 控制台（搜索/问答/记忆/索引/审计，中英双语、明暗主题）
-- 本地索引与文件，本地端点可全离线；增量索引，记忆以 Markdown 持久化
+- 向量 + BM25 混合检索，答案附 `file > section` 引文，支持逐句核验
+- MCP 服务器暴露 20+ 工具（检索、问答、记忆存取、结构化状态、健康审计等）
+- 决策替代链（supersedes frontmatter）与记忆健康报告（引用/纠正/年龄）
+- 提供 Python 与 Rust 原生两种构建，原生版索引为单个 SQLite 文件
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一份项目知识与记忆
-- 在笔记与项目文档中做带引用的可溯源问答
-- 检查各 coding agent 各自记住了什么并统一管理
-- 在 Obsidian 等现有笔记目录上建立可检索知识库
+- 让多个 AI 编码工具共享同一份项目记忆与决策记录
+- 在笔记库中检索决策并核验其是否仍有效
+- 通过记忆健康报告清理长期未被引用或被纠正的过时笔记
+- 完全离线环境下用 BM25 检索本地文档
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L12: loci combines vector search with BM25 and returns answers with `file > section` citations. Your files and index sta
-> L30: |Carry context between AI tools|MCP tools share one instance; durable memories are Markdown files|
-> L73: Point each MCP client at the **same `LOCI_HOME`** so they share the same config, index and memory files:
+> L14: loci combines vector search with BM25 and returns answers with `file > section` citations. Your files and index sta
+> L16: **MCP is the point.** Mount `loci-mcp` in Claude Desktop, Cursor, Cline or any other MCP host and your assistant ge
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5934395e9143` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `578cb4ed2128` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Routstr/routstr-core) · [官网](http://docs.routstr.com/) · 组织维护
 
-**去中心化 AI 推理付费代理协议核心：Nostr 发现 + Cashu 微支付**
+**面向 AI 推理节点的去中心化支付反向代理**
 
-Routstr Core 是一个基于 FastAPI 的反向代理，部署在 OpenAI 兼容 API 之前，处理按请求计费。协议层结合 Nostr 做节点发现、Cashu 做比特币隐私微支付，用户以 OpenAI SDK 或 cURL 指向 Routstr 节点并用 Cashu token 支付。面向运营推理服务节点的提供者与按请求付费的开发者用户。提供 Docker Compose 引导式部署（含私有模式、Tor 公开栈）、CLI 管理工具与本地开发流程。
+Routstr Core 是一个基于 FastAPI 的反向代理，部署在 OpenAI 兼容 API 前面，按请求计费：通过 Nostr 发布与发现节点，用 Cashu 实现比特币小额隐私支付。用户/开发者将 OpenAI 兼容 SDK 指向某个 Routstr 节点并以 Cashu token 付费；提供方可用 Docker compose 启动节点，节点启动即向 Nostr 发布自身，支持私有模式（仅回环、延后发布）、CLI token 管理与端口配置。提供 provider/client 文档与示例脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Routstr Core 是一个基于 FastAPI 的反向代理，部署在 OpenAI 兼容 A
 
 ## 能力要点
 
-- FastAPI 反向代理，接入 OpenAI 兼容 API 并按请求计费
-- Nostr 节点发现与 Cashu 比特币隐私微支付
-- compose.node.yml 私有部署选项与公网/Tor 双栈
-- 生成全节点管理权限的 CLI token（可撤销）
+- OpenAI 兼容 API 前置的按请求计费反向代理
+- Nostr 节点发现 + Cashu 比特币小额支付
+- Docker compose 一键启动 provider 节点，支持 --private 私有模式
+- CLI token 与 routstr CLI 管理节点
 
 ## 适用场景
 
-- 运营一个按请求收费的 AI 推理提供者节点
-- 用 OpenAI SDK/cURL 指向 Routstr 节点并以 Cashu token 付费
-- 在 Nostr 网络发布并发现推理服务节点
+- 将 OpenAI SDK 指向去中心化节点并按次付费调用模型
+- 把自己的 OpenAI 兼容后端发布为可发现、可付费的 provider 节点
+- 在不暴露身份/银行卡的情况下为 API 调用付费
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Routstr Core 是一个基于 FastAPI 的反向代理，部署在 OpenAI 兼容 A
 
 ## 证据(README 行号)
 
-> L8: Routstr is a decentralized protocol for permissionless, private, and censorship-resistant AI inference. It combines 
 > L10: This repo contains Routstr Core: a FastAPI-based reverse proxy that sits in front of OpenAI-compatible APIs and han
-> L21: If you are a user/developer, you just point an OpenAI-compatible SDK at a Routstr node and pay with a Cashu token.
+> L8: Routstr is a decentralized protocol for permissionless, private, and censorship-resistant AI inference. It combines 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `677269721564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c93a15778d3f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # somastllc/feb-ds-ml-bootcamp-2026
 
-⭐ 100 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/feb-ds-ml-bootcamp-2026) · [官网](https://www.goobolabs.so) · 组织维护
+⭐ 100 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/feb-ds-ml-bootcamp-2026) · [官网](https://www.goobolabs.so) · 个人维护
 
-**一个月 DS/ML 训练营课程仓库：课程视频与作业资源**
+**一个月数据科学与机器学习训练营的课程资料仓库**
 
-Goobo Labs 主办的一个月数据科学与机器学习训练营的课程资料仓库，包含 21 讲课程清单（含作业与最终项目），内容覆盖从数据采集、预处理、训练测试划分、模型选择、训练、评估到部署的完整 ML 工作流，涉及回归、分类、聚类等主题。课程以非公开 YouTube 视频形式交付，学习者可克隆仓库后在 Jupyter/VS Code 中跟练。资料按 CC BY-NC-SA 4.0 许可，仅限非商业使用。仓库本身不含可直接运行的软件产品。
+Somast 主办的一月期数据科学与机器学习训练营配套仓库，收录全部课程、代码示例与作业资源。内容按 ML 完整流程组织：数据采集、预处理、训练/测试切分、建模、评估与部署，课程视频以 YouTube 非公开视频形式发布并附作业与结业项目。使用者可克隆仓库后在 Jupyter/VS Code 中跟随课程练习，内容采用 CC BY-NC-SA 4.0 许可，仅限非商业用途。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ Goobo Labs 主办的一个月数据科学与机器学习训练营的课程资料
 
 ## 能力要点
 
-- 覆盖 ML 完整工作流的 7 步课程大纲
-- 21 讲课程/作业/最终项目清单，视频托管于 YouTube
-- 支持克隆仓库后用 Jupyter/VS Code 跟练
+- 覆盖数据采集到模型部署的完整 ML 工作流课程
+- 21 节课程视频、6 次作业与结业项目配套资源
+- 可克隆仓库在 Jupyter/VS Code 中跟随练习
+- CC BY-NC-SA 4.0 非商业许可
 
 ## 适用场景
 
-- 按周跟学从零到上手的数据科学与机器学习课程
-- 通过作业与最终项目练习回归、分类、聚类等主题
-- 自学完整 ML 工作流：从数据采集到模型部署
+- 跟随视频课程系统学习数据科学与机器学习流程
+- 通过作业与结业项目积累实战经验
+- 在 Jupyter/VS Code 中边看课边复现代码示例
 
 ## 场景标签
 
@@ -37,7 +38,8 @@ Goobo Labs 主办的一个月数据科学与机器学习训练营的课程资料
 ## 证据(README 行号)
 
 > L5: This repo contains all the lessons, code examples, and resources used during our one-month intensive bootcamp.
-> L24: All lessons and assignments are available as **unlisted videos** on the Goobo Labs YouTube Channel.
+> L52: You can clone the repo, open Jupyter/VS Code, and follow along while watching each lesson for hands-on learning.
+> L71: Copyright © 2026 Somast. This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 In
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `19188dc4ea3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5623de6b222d` · [字段定义](../../DATASET.md)*

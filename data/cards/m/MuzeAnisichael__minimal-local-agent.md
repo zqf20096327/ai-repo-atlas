@@ -2,9 +2,9 @@
 
 ⭐ 121 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/MuzeAnisichael/minimal-local-agent) · [官网](https://github.com/MuzeAnisichael/minimal-local-agent/tree/main/docs#readme) · 个人维护 · 中文 README
 
-**本地优先的小型 agent 内核：受限工具、可撤销编辑、可审计运行**
+**本地优先的 Agent 执行内核：可审计、可恢复、可回滚**
 
-面向想理解、嵌入和定制 agent 的开发者，提供一个单模型/单工具循环的本地 agent 内核：限定单一 workspace，权限被拒的工具从模型 schema 中移除；文件写入需经 diff 预览与批准，支持多文件事务、回滚与哈希校验的撤销；运行历史、工具审计与哈希链式执行回执存于本地 SQLite。可经 CLI、回环本地 Web 控制台或 Python 宿主使用，接入 Ollama 或显式配置的 Chat Completions 兼容 API。模型/工具迭代由 PydanticAI 承担。限制：单一活动任务、无内建 shell/浏览器控制，v1.1.0 尚未发布。
+以 Python CLI 形式提供的有状态 Agent 执行内核，自建"规划→执行→校验"循环，PydanticAI 仅作模型调用层。每步写入事件与检查点，工具调用经幂等账本执行，支持中断续跑、失败补偿（逆序撤销文件写入）与产物溯源（trace 回溯到工具与模型调用）。内置文件工具与 MCP 白名单工具（stdio/HTTP），按角色配置模型链，四项调用预算控制成本。默认连本地 Ollama，写文件前默认显示 diff 询问。提供按任务族的评测集，可注入故障对比四种策略的成功率与恢复率。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 权限即工具面：被拒工具从模型 schema 移除而非依赖提示词
-- 受限 diff + 批准 + 事务回滚 + 哈希校验撤销的可审编辑
-- SQLite 存储会话、历史、审计与哈希链式执行回执
-- 可选的限定范围记忆、咨询式规划、显式 peers 与只读实时检查器（默认关闭）
+- 幂等账本 + 检查点：中断续跑、对账、失败补偿撤销文件写入
+- 事件轨迹支持从任意产物回溯到工具调用与模型调用
+- MCP 白名单工具接入（stdio / Streamable HTTP），标注读/写
+- 离线评测集可注入故障，对比基础/记忆/恢复/全量四种策略
 
 ## 适用场景
 
-- 在本地以受控方式让 agent 读写指定 workspace 文件
-- 研究并定制一个代码量小、边界明确的 agent 内核
-- 需要留痕审计与可撤销文件修改的自动化任务
+- 本地运行文件修改类 Agent 任务，且要求可审计、可回滚
+- 需要进程中断后从检查点恢复长任务
+- 对比不同恢复与记忆策略在故障注入下的成功率与成本
+- 接入 MCP 工具并限制可暴露的工具范围
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: One model/tool loop, one bounded workspace, and a local SQLite record of what
-> L24: Built for developers who want to understand, embed, and customize an agent—not
-> L157: PydanticAI handles model/tool iteration; project code handles boundaries,
+> L3: 一个有状态的 Agent 执行内核，采用“大模型 + 工具”的混合架构。运行时自己掌握“规划 → 执行 → 校验”循环：
+> L7: PydanticAI 只用作模型调用层（`Model.request`），循环、状态和工具执行都在本项目内。
+> L20: |MCP 接入|官方 `mcp` SDK，支持 stdio 和 Streamable HTTP；只暴露白名单工具，并标注读 / 写|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `1ef7aa50f150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4b3b6cad09df` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 103 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FFatTiger/hob) · 个人维护 · 中文 README
 
-**自托管单用户个人 AI 助理，后台执行任务并按规则请示**
+**自托管个人 AI 助手：后台任务、多助理协作、行动前确认**
 
-运行在自有机器或服务器上的单用户个人助理应用：主助手即时处理小请求，较长工作交给后台 job（带实时转录、可中途追加指令或停止），并按全局/各助手规则决定哪些动作需用户确认，确认后可沉淀为规则。支持多助手组队（@指定成员、群主分发、各自用不同模型）、定时任务先跑检查脚本有变化才唤醒、完成的工作可写成带版本的技能。内置 Anthropic/OpenAI/Google/DeepSeek/OpenRouter 等模型接入、知识库、Web 搜索、MCP、记忆与可选云端桌面；提供 npm、Docker 与源码三种安装方式，需 Node.js 22+ 和至少一个模型 API key。
+运行在自己机器或服务器上的单用户个人助手（Node.js 22+）。主助理可创建多个分工助理，各自带规则、技能与定时任务；长任务转为后台 job 并以卡片展示实时日志，助理间可用委托卡协作，可组成团队群组处理话题。规则机制决定哪些操作需用户确认，确认可存为新规则。完成的工作可沉淀为版本化技能。支持插件市场（MCP 工具与 provider 插件）、知识库、网页搜索、本地密码库、云端桌面、移动端 PWA。中英文界面，数据集中于 HOB_HOME 目录。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 后台 job 机制：实时转录、追加指令、停止，结果回传对话
-- 规则驱动的审批：可确认动作并保存为规则避免重复询问
-- 多助手组队协作与任务委派（delegation card）
-- 内置多模型供应商、知识库混合检索、MCP、云端桌面（可选）
+- 多助理分工与委托，可组成团队群组协作处理话题
+- 全局与助理级规则控制哪些操作需人工确认，确认可固化为规则
+- 后台任务以 job 卡展示实时日志，可中途追加指令或停止
+- 插件市场含 MCP 自定义插件与社区 provider 插件，兼容 OpenCode 插件
 
 ## 适用场景
 
-- 把长耗时工作交给后台 job 并随时查看进度
-- 按自己的规则控制 AI 哪些动作需要先请示
-- 组建多角色助手团队分工处理一个大任务
+- 把重复性工作交给后台任务自动执行，敏感操作前人工确认
+- 让多个专职助理组成团队分工完成一个项目
+- 绑定知识库并让助理回答时引用来源
+- 在手机浏览器/PWA 上随时查看任务进度并回复助理提问
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5: A self-hosted personal assistant. Tell it what you need: it handles small things on the spot,
 > L21: - **You talk to assistants.** Each assistant has its own duties, rules, skills and schedules. It handles small requ
-> L43: - **Models**: built-in providers such as Anthropic, OpenAI, Google, DeepSeek and OpenRouter only need an API key; a
+> L55: - **Models**: built-in providers such as Anthropic, OpenAI, Google, DeepSeek and OpenRouter only need an API key; a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `95141a60b051` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `95295190d8a1` · [字段定义](../../DATASET.md)*

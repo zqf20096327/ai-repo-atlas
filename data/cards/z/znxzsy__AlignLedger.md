@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/znxzsy/AlignLedger) · 个人维护 · 中文 README
 
-**面向 RLHF/SFT/DPO 的可审计人工反馈标注与审核系统**
+**为 RSI/RLHF 研究提供可审计人工反馈与数据治理的标注平台**
 
-基于 Python 标准库与 SQLite 的小型标注与质检系统，服务于 RLHF、SFT、DPO/KTO 及多模态评估等人工反馈工作流。将模型输出、人工修正、二审、标注者身份与导出决策保存在同一条可审计记录中；每次写入带版本号与幂等键，支持草稿自动保存、随机/批量复核、终审裁定与带 SHA256 清单的冻结导出。提供一条命令启动的本地演示（生成合成数据）与 Docker 部署，可导入自有 details_*.json 数据；共享部署使用会话密钥与一次性邀请码绑定身份。
+以 Python 标准库 + SQLite 实现的人工反馈与数据治理层：将模型输出、人工修正与二次裁决转为可追溯记录，支持初标、复核、终审三阶段分离，写操作带版本与幂等键防止覆盖与重复写入，最终产出带 manifest、SHA256 与完成标记的冻结数据集候选，用于下游 SFT、RLHF、DPO/KTO 准备与多模态评估。无前端构建步骤，一条命令启动本地演示并生成合成数据；提供数据导入器校验结构与哈希源文件。冻结导出仅为候选，需下游验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条写入带版本号与幂等键，编辑保留历史、二审不覆盖原标注
-- 冻结导出附带清单、SHA256 与 FROZEN_OK 标记，未决修正不入导出
-- 接受/修正/未决记录分池管理，含标注者与审核者的工作量与准确率表
-- 导入器校验结构、哈希源文件并拒绝不安全的本地图片路径
+- 每条写入携带版本与幂等键，二次复核不覆盖原标注
+- 冻结导出附带 manifest、SHA256 与 FROZEN_OK 完成标记
+- 基于邀请的身份绑定与标注者/复核者归因，提供工作量与准确率报表
+- 导入器拒绝不安全本地图片路径并校验记录结构
 
 ## 适用场景
 
-- 多人协作标注 RLHF/DPO 训练数据并追溯每条标签的修改者
-- 对标注结果做二审与终审裁定，导出可审计的冻结训练集
-- 多模态模型输出的评估与质检工作流
+- 多人协作标注 LLM 输出并处理浏览器覆盖、重复写入等冲突
+- 为 DPO/KTO 训练准备经复核与终审的数据集候选
+- 追踪标签修改历史以满足问责要求
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: AlignLedger is a small annotation and quality-control system for RLHF, SFT, DPO/KTO, multimodal evaluation, and oth
-> L24: The server separates initial annotation, review, and final adjudication. Reviewers can sample records at random or 
+> L10: **AlignLedger is the human-feedback and data-governance layer for RSI research and iterative model development.** I
+> L14: ## Role in the RSI workflow
+> L16: Here, RSI means recursive self-improvement: evidence from one iteration informs the next. AlignLedger prepares revi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e6aaf245103f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a17185abca0a` · [字段定义](../../DATASET.md)*

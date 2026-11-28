@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/amitray007/headroom) · [官网](https://headroom.theblank.club) · 个人维护
 
-**自托管仪表盘：统一追踪多个 AI 订阅的额度与花费**
+**自托管仪表盘：汇总多个 AI 订阅账户的额度、重置与支出**
 
-面向持有多个 AI 订阅（Claude、Codex、Cursor、Copilot、Grok、Antigravity、Vercel AI Gateway）的用户，在自有服务器上运行的 Web 仪表盘：登录各账号后后台刷新，集中展示剩余额度、重置时间、信用余额与花费，并按余量推荐下一个该用的账号。提供额度告警（应用内/Telegram/webhook）、花费统计与自动动作用规则。凭据以 AES-256-GCM 加密封存，主密钥不入库；默认只读不发送模型请求。注意：读取私有 provider 端点存在账号被限制的风险（README 明确警告）。
+自托管的 Web 仪表盘，聚合 Claude、Codex、Cursor、Copilot、Grok、Antigravity、Vercel AI Gateway 七类订阅账户的用量数据：一次性登录各账户后由后台调度器经 HTTPS 刷新，展示会话/周额度、信用余额、重置时间线与统一货币的支出，并支持 Telegram 通知、webhook 告警与银行化重置等自动化操作。凭据以 AES-256-GCM 加密存于本地，仅单所有者账户，不发送模型请求，默认只读。提供安装脚本、Homebrew、npx/bunx/uvx/pipx、Docker 与源码构建多种安装方式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 7 个 provider 的额度、重置、信用与花费集中展示
-- Compare 按余量对账号排序并推荐下一个使用的账号
-- 凭据 AES-256-GCM 加密，主密钥保存在数据库之外
-- 额度不足/重置/预算告警：应用内通知、Telegram、签名 webhook
+- 一次登录聚合七个提供商的多账户额度、重置与支出视图
+- 后台调度器刷新令牌并保留 90 天历史，监控默认只读
+- 凭据 AES-256-GCM 加密，主密钥不入库，支持 passkeys 与隐私模式
+- 提供只读 MCP server，供 Claude Code/Codex/Cursor 等 agent 查询额度
 
 ## 适用场景
 
-- 多个 AI 订阅账号的额度与重置时间一目了然
-- 避免任务中途因账号额度耗尽而失败
-- 统计各订阅的花费并设置预算告警
+- 同时持有多个 AI 订阅账户时统一查看剩余额度与重置时间
+- 按剩余空间比较同提供商的多个账户并选择下一个使用的账户
+- 设置额度告警与支出预算，通过 Telegram 或 webhook 接收通知
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/用量监控
 
 ## 证据(README 行号)
 
 > L7: Self-hosted dashboard for Claude, Codex, Cursor, Copilot, Grok, Antigravity and Vercel AI Gateway.
-> L29: You pay for several AI plans, often more than one account each. Each one shows its limits somewhere else, in a diff
+> L66: ## Supported providers
+> L191: Headroom has a read-only MCP server, so an agent such as Claude Code, Codex or Cursor can ask about your allowance
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f81c8d0c8135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f1ff52545360` · [字段定义](../../DATASET.md)*

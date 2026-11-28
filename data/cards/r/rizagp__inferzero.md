@@ -1,10 +1,10 @@
 # rizagp/inferzero
 
-⭐ 102 · C++ · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
+⭐ 102 · C++ · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护 · 中文 README
 
-**面向 Intel 核显的从零编写的本地 LLM 推理引擎**
+**在 Intel 核显笔记本上运行本地 LLM 的推理引擎**
 
-用 C++ 基于 Level Zero 编写的推理引擎，针对 Intel 集成显卡（Xe-LPG/Xe2/Xe3）与 Arc B 系列独显，直接加载 GGUF 文件，在 int8 DP4a 单元上构建矩阵运算，支持超出显存的 MoE 专家从 SSD 流式加载、MTP/DFlash2 投机解码与多卡张量并行。提供 OpenAI/Anthropic/Ollama 兼容 API 与带网页搜索、语音对话的 Web UI，可接入 Pi 编码 agent。Windows 与 Linux 提供预编译包，从源码构建需 Visual Studio Build Tools。独显支持为实验性。
+用 C++ 基于 Level Zero 从零编写的推理引擎，面向 Intel 集成 GPU（Xe-LPG/Xe2/Xe3），直接加载 GGUF 模型文件，提供兼容 OpenAI、Anthropic 与 Ollama 的 API 及带网页搜索与语音对话的 Web UI，可一条命令接入 Pi 编码 agent。通过 DP4a 单元构建矩阵运算、从 SSD 流式读取 MoE 专家权重、支持投机解码；所有模型对照独立 f32 CPU 实现校验精度，并公布困惑度与延迟对比数据。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 直接加载 GGUF 文件，服务 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI
-- MoE 模型专家权重可从 SSD 流式加载，运行大于显存的模型
-- MTP + DFlash2 投机解码，声明输出与朴素解码逐字相同
-- 支持多张 Arc Pro 卡张量并行（--gpus N）
+- 加载 GGUF（IQ1-IQ4、Q2_K-Q8_0、MXFP4、NVFP4 等量化类型）
+- 提供 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI（搜索、语音对话、转录）
+- MoE 专家权重从 SSD 流式读取，支持大于显存的模型
+- 投机解码（MTP 块 + DFlash2 drafter）并给出确定性输出保证
 
 ## 适用场景
 
-- 在无独显的 Intel 笔记本上本地运行大模型
-- 为编码 agent（Pi）提供本推理后端
-- 在 32 GB 笔记本上运行 35B 级 MoE 模型长上下文任务
+- 在无独立显卡的 Intel Core Ultra 笔记本上本地运行 LLM
+- 为 Pi 编码 agent 提供本地模型后端
+- 通过 Web UI 在浏览器或手机上进行网页搜索问答与语音对话
+- 在 Arc B580/A770 等独立显卡上做实验性推理
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L6: **Fast local LLMs on an Intel laptop iGPU.** A from-scratch inference engine for **Intel integrated GPUs
 > L8: C++ on **Level Zero**. It loads GGUF files directly, serves an **OpenAI-, Anthropic- and Ollama-compatible API with
+> L30: - **Built for agents and long documents**: prompt and session caches (a new message only processes itself), system
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `45dbafbda636` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5993af708393` · [字段定义](../../DATASET.md)*

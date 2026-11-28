@@ -2,9 +2,9 @@
 
 ⭐ 100 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/takeshy/obsidian-local-llm-hub) · 个人维护
 
-**Obsidian 全本地 AI 枢纽：LLM 对话、RAG、工作流自动化与 MCP 集成**
+**Obsidian 本地 AI 插件：本地 LLM 聊天、RAG 与工作流自动化**
 
-面向 Obsidian 用户的本地 AI 插件：通过 localhost 连接 Ollama、LM Studio、vLLM 或 AnythingLLM 提供流式聊天、语音输入与朗读；用本地嵌入模型（如 nomic-embed-text）索引笔记与 PDF 实现 RAG 及语义搜索；核心的工作流引擎支持自然语言生成/修改工作流与技能（23 种节点、事件触发、热键），并通过函数调用让模型直接操作 vault（13 个工具），可挂载本地 stdio MCP 服务器与 SKILL.md 技能。聊天记录存为 vault 内 Markdown，编辑历史为内存态、重启即清空。
+一个 Obsidian 插件，将工作流自动化、RAG、MCP 集成与 agent skills 全部运行在本地环境：聊天历史存为 vault 内 Markdown，RAG 索引存本地，LLM 请求仅指向 localhost（Ollama / LM Studio / vLLM / AnythingLLM），MCP 服务器以本地 stdio 子进程运行。支持自然语言创建与修改工作流（plan→generate→review 流程，无效 YAML 自动重试）、23 种节点的可视化编辑器、事件触发与热键、带文件引用与 Vault 工具（function calling）的流式聊天、语音输入与朗读、本地加密文件与编辑历史。面向安全策略禁止云 API 的用户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自然语言创建/修改工作流与技能，含计划-生成-审查流程与 YAML 解析重试
-- 23 种节点、12 类的可视化节点编辑器，支持事件触发与热键
-- 本地嵌入模型对 vault（含 PDF）建 RAG 索引，支持关键词过滤与 AI 精炼的语义搜索
-- 函数调用直接操作 vault（13 个工具、三种权限模式），MCP 服务器以本地子进程运行
+- 自然语言生成/修改工作流，含 plan→generate→review 流程与 YAML 解析错误自动重试
+- 23 种节点、12 类别的可视化工作流编辑器，支持事件触发与热键
+- 流式本地聊天：@ 笔记引用、附件、RAG、Vault 工具（12 个 function calling 工具）
+- 语音输入、朗读、语音对话（配合 speech-popup 插件）与本地文件加密
 
 ## 适用场景
 
-- 在公司禁止云端 API 的环境下用本地模型做笔记问答与自动化
-- 让 AI 直接读取、创建、编辑 vault 笔记并执行工作流
-- 对笔记库建本地 RAG 索引做语义搜索
+- 公司禁止云 API 时在笔记库中运行 AI 自动化
+- 用自然语言把重复笔记操作建成可触发的工作流
+- 对笔记内容做本地 RAG 问答
+- 通过语音与本地下拉模型进行对话式笔记操作
 
 ## 场景标签
 
-`工作流自动化` `知识库管理` `RAG` `语义搜索` · 领域:效率与自动化
+`工作流自动化` `RAG` `知识库管理` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Local LLM Hub brings the full power of Gemini Helper's workflow automation, RAG, MCP integration, and agent skills t
-> L115: Streaming chat with your local LLM. Thinking display, file attachments, `@` mentions for vault notes, multiple ses
-> L141: Models with function calling support (Qwen, Llama 3.1+, Mistral) can directly interact with your vault:
+> L125: Streaming chat with your local LLM. Thinking display, file attachments, `@` mentions for vault notes, multiple ses
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b156ca8a3048` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5d677a457ee5` · [字段定义](../../DATASET.md)*

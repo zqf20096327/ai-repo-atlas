@@ -2,9 +2,9 @@
 
 ⭐ 103 · 推送 2026-11-25 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 组织维护
 
-**面向开发者的 AI 新闻月度清单，按月汇总模型与工具动态**
+**面向开发者的月度 AI 新闻与资源清单**
 
-由 GetStream 维护的 AI 资讯聚合仓库：按月份（2026 年 7-10 月）以链接条目形式记录模型发布、API 更新、收购与开源项目动态，条目覆盖 Anthropic、OpenAI、Google、DeepSeek、Qwen、Mistral 等厂商的消息。仓库本体是纯 Markdown 清单，无代码、无安装步骤，读者通过浏览条目并跳转外部链接获取详情。目标读者为跟进 AI 进展的开发者。
+以月为单位维护的 AI 新闻与资源聚合清单，按月份（November 2026、October 2026、September 2026 等）以条目列表收录模型发布、产品更新、API 上线、收购事件与基准发布等内容，每个条目附一行简介或链接。条目覆盖语音、图像、文档解析、时间序列、嵌入式设备等多个方向。仓库本身不提供工具或安装方式，用途是浏览与跟踪当月 AI 动态。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按月组织的 AI 新闻与资源条目列表
-- 条目链接指向模型发布、API、开源项目等外部来源
-- 覆盖多家厂商的模型与工具动态
+- 按月分节的 AI 新闻与资源条目列表
+- 条目覆盖模型发布、API、产品、收购与基准等多类事件
+- 每个条目附简要说明及可选外链
 
 ## 适用场景
 
-- 按月回顾 AI 模型与工具的重要动态
-- 发现新发布的模型与 API 资源
-- 作为开发者的 AI 资讯追踪入口
+- 月初快速浏览上个月 AI 领域发生了什么
+- 跟踪感兴趣的模型或产品发布动态
+- 为技术选型收集当月新资源线索
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 ## 证据(README 行号)
 
 > L3: AI is changing faster than developers can keep up. This repo is a monthly collection of AI news and resources for de
-> L5: ## October 2026
+> L5: ## November 2026
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `24c879c83109` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `745b742cc2bd` · [字段定义](../../DATASET.md)*

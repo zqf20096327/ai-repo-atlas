@@ -2,9 +2,9 @@
 
 ⭐ 200 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
-**把已有 M365 Copilot 许可包装成 OpenAI 兼容后端的代理**
+**把已有 M365 Copilot 许可封装为 OpenAI 兼容后端，供编程 agent 使用**
 
-该仓库将 Microsoft 365 Copilot 的 SignalR WebSocket 协议翻译为 OpenAI 兼容的 /v1/chat/completions 与 /v1/models 接口，供 pi、OpenClaw 等编码 agent 把企业 Copilot 许可当作 LLM 后端使用。因 M365 不原生支持 tool_calls，项目通过提示内注入 Markdown 围栏模板模拟工具调用，并借助 Copilot Studio agent 与 shell 块路由实现多轮 agent 循环。会话跨轮复用以节省每会话 600 条消息配额，并支持 reasoning_content 透传。要求工作/学校 Entra ID 账户，个人账户不受支持；登录需 TOTP 种子或交互式浏览器批准。
+将 Microsoft 365 Copilot 的 SignalR WebSocket 私有协议翻译为 OpenAI 兼容的 /v1/chat/completions 接口，使已有企业 Copilot 许可的工作/学校账号可作为 pi、OpenClaw 等编程 agent 的模型后端。工具调用通过 Markdown 围栏格式模拟，并借助 Copilot Studio agent 与 shell 路由机制使多轮 agentic 循环可行；支持会话复用节省配额、reasoning_content 透传。限制：仅支持 Entra ID 工作账号，登录需 TOTP 种子或交互式审批。以 TypeScript/pnpm 从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容代理端点 /v1/chat/completions 与 /v1/models
-- 以 Markdown 围栏格式模拟 tool_calls 并转换为 OpenAI 格式
-- 通过 PowerPlatform/BAP API 自动创建并缓存 Copilot Studio agent
-- 每会话复用 M365 会话上下文以节省 600 条消息配额
+- 将 M365 Copilot WebSocket/SignalR 协议封装为 OpenAI 兼容 HTTP 接口
+- Markdown 围栏模拟工具调用，shell 路由实现多轮 agentic 任务
+- 首次使用自动经 PowerPlatform API 创建 Copilot Studio agent 注入系统提示
+- 会话复用节省每会话 600 条消息配额，reasoning_content 流式透传
 
 ## 适用场景
 
-- 让 pi、OpenClaw 等编码 agent 复用公司已有的 M365 Copilot 许可作为模型后端
-- 为 OpenAI 兼容客户端提供带工具调用的 M365 Copilot 接入通道
-- 查阅 M365 Copilot 未公开 WebSocket 协议的详细文档（auth/SignalR/节流）
+- 用公司已有的 M365 Copilot 许可给编程 agent 做模型后端
+- 让 pi / OpenClaw 等 OpenAI 兼容客户端接入企业 Copilot
+- 无额外 API 预算时运行 agentic 编码任务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: Use Microsoft 365 Copilot as an LLM backend for OpenAI-compatible coding agents like pi and OpenClaw. Wraps M365 Cop
 > L11: 1. **Standalone proxy** — HTTP server with `/v1/chat/completions` and `/v1/models` endpoints. Works with any OpenAI
+> L12: 2. **OpenClaw plugin** — Config generator + setup CLI for OpenClaw's provider system.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `d7c0a9461cca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `54b0d93e36d5` · [字段定义](../../DATASET.md)*

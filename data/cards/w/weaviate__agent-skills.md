@@ -2,9 +2,9 @@
 
 ⭐ 105 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/weaviate/agent-skills) · 组织维护
 
-**Weaviate 官方 Agent Skills 集合：供 AI 代理操作 Weaviate 数据库**
+**给用 Weaviate 构建 AI 应用的开发者提供 agent 技能包**
 
-Weaviate 维护的 Agent Skills 仓库：每个技能是包含指令、脚本与资源的文件夹，可被 Claude Code、Cursor、GitHub Copilot 等支持 Agent Skills 格式的代理自动发现，用于更准确地操作 Weaviate 数据库。提供创建/探索/查询集合、导入数据（含多向量与 PDF）等工具技能，以及 RAG、多模态 PDF 摄入、聊天机器人等 Cookbooks 蓝图。安装方式包括 npx skills、Claude Code 插件管理器与手动 clone。需配置 Weaviate Cloud 实例与环境变量，要求 Python 3.11+。
+由 Weaviate 维护的 Agent Skills 仓库：以文件夹形式提供指令、脚本与资源，供 Claude Code、Cursor、GitHub Copilot 等支持 Agent Skills 格式的 agent 自动发现并调用。技能覆盖 Weaviate 数据库操作（创建/查询/导入集合，支持关键词、向量、混合检索）、端到端应用蓝图（多模态 PDF 摄取、RAG、Query Agent 聊天机器人）与最佳实践指南。通过 npx、Claude Code 插件管理器或 git clone 安装，需 Python 3.11+ 与 Weaviate Cloud 实例。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Weaviate 维护的 Agent Skills 仓库：每个技能是包含指令、脚本与
 
 ## 能力要点
 
-- 提供集合创建/探索/查询（关键词、向量、混合搜索）与数据导入技能
-- Cookbooks 蓝图覆盖 RAG、多模态 PDF 摄入、Query Agent 聊天机器人等端到端应用
-- 兼容任意支持 Agent Skills 格式的代理（Claude Code、Cursor、GitHub Copilot 等）
-- 三种安装方式：npx skills / Claude Code 插件管理器 / git clone
+- 提供三类技能：Weaviate 数据库工具函数、端到端应用 Cookbooks、最佳实践指南
+- 兼容任何支持 Agent Skills 格式的 agent（Claude Code、Cursor、Copilot 等）
+- 支持关键词、向量、混合检索及多向量与 PDF 数据摄取
+- 提供 /weaviate:quickstart 交互式引导配置环境
 
 ## 适用场景
 
-- 让 Claude Code 或 Cursor 等代理直接查询和管理我的 Weaviate 集合
-- 用代理生成基于 Weaviate 的 RAG 或多模态 PDF 应用
-- 通过交互式 quickstart 命令完成 Weaviate 环境初始化
+- 让 agent 直接查询与管理我的 Weaviate 集合
+- 按 Cookbooks 蓝图搭建多模态 RAG 或聊天机器人应用
+- 按最佳实践指南编写和审查 Weaviate 应用代码
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Agent Skills to help developers build and use AI agents with Weaviate more effectively. Each skill is a folder conta
 > L7: Works with any agent that supports the Agent Skills format.
+> L59: ## Available Skills
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `2809bcd36bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a38404754ada` · [字段定义](../../DATASET.md)*

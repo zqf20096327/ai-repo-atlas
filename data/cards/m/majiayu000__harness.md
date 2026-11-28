@@ -2,9 +2,9 @@
 
 ⭐ 92 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/majiayu000/harness) · 个人维护
 
-**并行 AI 编码 agent 舰队的 Rust 控制平面：编排、策略与审计**
+**Rust 控制平面：治理并行运行的编码 Agent 舰队**
 
-用 Rust 编写的编码 agent 控制平面：以统一生命周期编排 Claude Code CLI、Codex CLI、Anthropic API 等适配器并行执行任务，提供 Starlark 策略引擎、跨 agent 独立代码评审、信号驱动的垃圾清理与整改草案、GitHub webhook 自动化、OpenTelemetry 追踪导出与 MCP 服务器模式。单次任务只需 Docker 与 provider 凭据；舰队模式需 Postgres 14+ 与 API 认证。以源码分发，cargo build 构建，无发布二进制。
+用 Rust 编写的控制平面，为 Claude Code、Codex、Anthropic API 等编码 Agent 提供结构化生命周期管理、策略执行与审查反馈循环。单任务模式经 Docker 容器与出口代理运行一个 Agent，无需服务器；舰队模式提供任务队列、跨 Agent 审查与 Web 仪表盘，需 Postgres 14+ 与 API 令牌。安装提供四平台预编译二进制，也可 cargo 从源码构建（Rust 1.88+，嵌入仪表盘需 Bun）。默认拒绝 root/sudo 环境，网络按 allowlist 收紧。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Claude Code / Codex CLI / Anthropic API 的可插拔适配器编排
-- Starlark 策略引擎（受限方言）做沙箱化规则评估
-- 架构上防止自我评审的跨 agent 代码评审
-- OTLP 追踪导出与 MCP JSON-RPC stdio 服务器模式
+- 统一任务/线程/回合生命周期编排多个并行 Agent，适配器接入 Claude Code CLI、Codex CLI 与 Anthropic API
+- 策略引擎与出口 allowlist 代理控制 Agent 网络访问，支持四种沙箱模式
+- 跨 Agent 审查与 OpenTelemetry 执行轨迹观测
+- Console v3 Web 仪表盘提供九个视图展示提交、审批、事件与用量
 
 ## 适用场景
 
-- 并行运行多个 AI 编码 agent 处理跨 issue/分支的工作
-- 对 agent 执行施加策略与网络白名单管控
-- 通过 webhook 从 issue 评论和 PR 评审触发任务
-- 用 dashboard 与遥测观测 agent 舰队运行状态
+- 在受策略管控的容器沙箱中运行单个编码 Agent 任务
+- 管理跨仓库/分支并行工作的 Agent 舰队并集中审批
+- 通过 OpenTelemetry 轨迹审计 Agent 的执行证据
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L25: Harness is a Rust-native control plane for that fleet. It wraps AI coding agents (Claude Code, Codex, Anthropic API
-> L217: - **Fleet orchestration** — Run many agents in parallel with a unified task/thread/turn lifecycle; pluggable adapt
-> L223: - **MCP server mode** — JSON-RPC stdio interface exposing harness tools as an MCP-compatible server
+> L234: - **Fleet orchestration** — Run many agents in parallel with a unified task/thread/turn lifecycle; pluggable adapt
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `98b6a2036f0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `588331900257` · [字段定义](../../DATASET.md)*

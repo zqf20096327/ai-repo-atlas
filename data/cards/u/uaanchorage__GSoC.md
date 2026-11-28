@@ -2,9 +2,9 @@
 
 ⭐ 118 · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/uaanchorage/GSoC) · [官网](https://www.uaa.alaska.edu/research) · 组织维护
 
-**阿拉斯加大学团队的 GSoC 2027 项目创意清单（4 个课题）**
+**阿拉斯加大学 GSoC 项目创意清单：为贡献者提供可申请课题**
 
-由阿拉斯加大学安克雷奇分校与费尔班克斯分校研究者联合阿拉斯加开源社区维护的 Google Summer of Code 导师组织项目创意清单，2027 年为第四次参与。收录 4 个课题：基于 PlanetLabs 卫星影像与 DeepWaterMap 的海岸线自动提取、DREAMS 项目中的位置与情绪邻近性形式化、面向医疗工作流的云边资源分配框架 WATER、本地 DICOM 影像可共享相册工具。每个课题列出导师、现状、预期成果、技能要求、工作量（350 小时）与难度等级，参与者有机会与研究者在论文中署名。
+University of Alaska（UAA/UAF）研究者和阿拉斯加开源组织作为导师方发布的 Google Summer of Code 项目创意页面，2027 年为第四次参与。清单列出 3 个具体项目（海岸线自动提取、DREAMS 地点-情感邻近性建模、WATER 边缘工作流分配框架），每个条目含导师联系方式、现状、预期成果、所需技能、源码链接、工作量与难度，并提供贡献者指南、AI 使用政策和自行提案模板。面向全球开源贡献者，部分课题含研究成分，可成为论文作者或合著者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4 个研究型课题，覆盖海岸线提取、情绪-位置分析、边缘工作流、DICOM 相册
-- 每条课题含导师联系方式、源码仓库、讨论区与 350 小时工作量标注
-- 贡献者可成为与阿拉斯加大学研究者合作论文的作者或共同作者
-- 提供申请模板、可接受 AI 使用政策与评分标准参考
+- 3 个 2027 GSoC 项目条目，含导师、技能要求与难度标注
+- 每个项目给出源码仓库与讨论区链接
+- 提供贡献者指南、申请模板与 AI 工具使用政策
+- 课题聚焦医疗健康、气候/极地科学等领域，含研究成分
 
 ## 适用场景
 
-- 作为学生挑选 GSoC 课题并联系导师申请
-- 了解医疗信息学、极地/气候科学方向的开放研究项目
-- 按技能（Python/Java、影像处理、云边计算）匹配适合的课题
+- 查找可申请的 GSoC 课题并与导师建立联系
+- 了解海岸线提取、医疗工作流等研究方向的开放问题
+- 按模板提交自己与阿拉斯加相关的开源项目提案
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Alaska: Google Summer of Code (GSoC)
-> L10: # Project Ideas
+> L7: We represent the 49th state, Alaska. Anchorage, the largest city in Alaska, has a vibrant open-source community. Thr
+> L13: # Project Ideas
+> L14: Many of the ideas proposed here have a research component. Contributors who work on these ideas have the potential 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `489618722a5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `59f5a98ca95c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 100 · JavaScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护 · 中文 README
 
-**跨平台科学文献实时翻译阅读器，保留公式与排版**
+**在任意平台实时翻译并阅读科学 PDF 文献**
 
-基于 Electron/Vue/PDF.js 的桌面与 iOS 阅读应用，面向需要阅读外文科学文献的用户：边阅读边做版面检测与翻译，保留公式、表格等内容；支持接入主流 AI 提供商与 OpenAI 兼容自定义服务。提供 Ultra fast/Fast/Precise 三档翻译引擎（本地 PDF Inspector 与 PDFMathTranslate 内核，后者运行于 uv 管理的 Python 环境）。版面分析与 PDF 渲染本地执行，翻译会发送文档文本并可能产生 API 费用；不支持扫描件（无 OCR），macOS 为主要测试平台。
+基于 Electron/Vue/PDF.js 的桌面阅读器，调用 PDFMathTranslate 及上游翻译内核在保留公式、表格版式的前提下实时翻译科学文档；提供三种翻译引擎（Ultra fast/Fast/Precise）、批注高亮、多语言界面与翻译缓存。桌面端提供 macOS/Windows/Linux 安装包，iOS 有配套客户端；翻译文本发送至 OpenAI 类服务，可能产生 API 费用；扫描件 OCR 与复杂版式保真不支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三档翻译引擎（Ultra fast/Fast/Precise），公式与排版保留程度不同
-- 接入主流 AI 提供商或 OpenAI 兼容 API 做翻译
-- 翻译结果跨文档与重启缓存，相同请求复用
-- 标注、目录生成、TF-IDF 术语强调、仿生阅读等阅读辅助功能
+- 三种翻译引擎：PDF Inspector 段落叠加、PDFMathTranslate、PDFMathTranslate-next
+- 边读边译，保留公式与表格版式
+- 翻译文本跨文档、跨重启缓存
+- 支持 OpenAI 兼容 API 自定义翻译服务，密钥经 safeStorage/Keychain 加密存储
 
 ## 适用场景
 
-- 用母语阅读外文论文并保留公式排版
-- 阅读时做高亮与批注，原文与译文对照
-- 通过 OpenAI 兼容接口接入自选翻译服务
+- 用中文实时阅读英文科学论文并保留公式排版
+- 阅读时高亮批注并对照原文与译文
+- 为不同文档选不同速度与精度的翻译内核
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L13: Read scientific documents in your language, in realtime, on any platform.
-> L23: - **Choose your preferred translation service**:
-> L150: |Setting|Engine|Output|
+> L14: Powered by PDFMathTranslate with frontier artificial intelligence.
+> L153: |Fast|PDFMathTranslate|Translated PDF pages with formula preservation|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `008d7c15fff3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e7e09bcc7ae8` · [字段定义](../../DATASET.md)*

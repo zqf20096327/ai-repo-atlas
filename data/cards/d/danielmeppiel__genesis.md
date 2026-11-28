@@ -2,15 +2,15 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/danielmeppiel/genesis) · [官网](https://danielmeppiel.github.io/genesis/) · 个人维护
 
-**面向 AI 编码 agent 的架构设计技能：命名模式与契约的知识库**
+**为 AI 编码 agent 系统做架构设计的 Markdown 技能库**
 
-以 SKILL.md 形式交付的架构层知识库：将软件架构师的角色移植到 LLM 驱动的多 agent 系统，提供 6 个通用原语命名、23 个设计模式、9 个架构模式与 4 个重构模式（含 GoF 映射与 Attention Anchor 等 LLM 特有模式），在被调用时产出命名模式、执行图、验收测试与设计计划。通过 npx skills add 安装，兼容 Claude Code、Cursor、Codex、OpenCode、GitHub Copilot 等 41+ 种 agent 运行时，各运行时以文件名适配。Apache 2.0 许可，配套长文书为 CC BY-NC 4.0。
+Genesis 是一个以 agent 技能形式分发的架构设计层：将软件架构师角色移植到以 LLM 为运行时的 agent 系统中，提供六类命名原语、36 个设计/架构/重构模式及八步设计流程，在写入任何文件前输出命名模式、执行图、验收测试与书面计划。通过 npx skills 零全局安装，以 /genesis 命令在 Claude Code、Cursor、Codex、OpenCode、GitHub Copilot 等 41+ harness 中调用；Runtimes 表列出各 harness 的文件格式映射。附五个完整设计示例，技能本体 Apache 2.0，配套手册 CC BY-NC 4.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 命名 6 个跨运行时通用原语（Persona Scoping File、Module Entrypoint 等）
-- 23 设计模式 + 9 架构模式 + 4 重构模式的目录，含 GoF 映射
-- 调用后先产出命名模式、执行图、验收测试与书面计划，再动文件
-- 5 种运行时（Claude Code/Copilot/Cursor/OpenCode/Codex）适配表
+- 六类跨 harness 通用原语与 23+9+4 模式目录
+- /genesis 命令产出执行图、验收测试与书面计划
+- 技能本体 Apache 2.0，可在 41+ agent harness 中加载
+- 五份含模式选择与拒绝理由的完整示例
 
 ## 适用场景
 
-- 在写 agent skill 之前先做架构分解与契约设计
-- 把膨胀的单体指令文件按模式重构为模块化 skill
-- 让多 lens PR 审查等系统按既定模式生成执行结构
+- 为 PR 审查、发布说明等任务设计多 agent 技能架构
+- 重构漂移的指令文件与技能，偿还 prompt 债务
+- 跨不同 agent harness 保持技能设计可移植
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L137: Full catalogue (23 design patterns + 9 architectural patterns + 4 refactor patterns): `skills/genesis/assets/desig
-> L167: - `skills/genesis/assets/` -- the loadable knowledge base (primitives, patterns, anti-patterns, refactor moves, ru
+> L12: **Genesis ports the software architect's role to agentic systems -- decomposition, contracts, and cross-cutting con
+> L42: After install, summon the skill in your agent (Claude Code, Cursor, GitHub Copilot, OpenCode, Codex) by typing `/ge
+> L113: Every harness implements the same six concepts under different folder names. Genesis names them once so the vocabu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ce5e995ba361` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9b994545d1a6` · [字段定义](../../DATASET.md)*

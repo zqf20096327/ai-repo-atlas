@@ -2,17 +2,17 @@
 
 ⭐ 102 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护 · 中文 README
 
-**LLM API 格式转换库：OpenAI/Anthropic/Google 双向互转**
+**LLM API 格式双向转换库与自托管网关：OpenAI/Anthropic/Google 格式互通**
 
-Python 库，通过中心中间表示（IR）实现 OpenAI（Chat Completions 与 Responses）、Anthropic Messages、Google GenAI 三家 API 格式的双向转换，解决多提供方间的 N² 转换问题；支持流式与请求/响应、文本/图像/工具调用内容，可自动检测提供方。核心零依赖（仅 typing_extensions），提供方 SDK 为可选安装。兼容任何 OpenAI 兼容端点（Ollama v0.13+、TGI、vLLM、LM Studio），另有配套合规测试工具 llm-comply。
+通过中央中间表示（IR）在 OpenAI、Anthropic、Google 等线协议格式间做双向转换，覆盖请求、响应、流式块与工具调用。提供四个层级：单值转换工具箱、原始转换器、一次调用完成 source→IR→target 的 Pipeline，以及带路由、密钥轮换、故障转移、限流与日志的自托管网关。Python 3.11+ 零第三方运行时依赖。定位为 Claude Code、Codex CLI、Aider 等 CLI 客户端的后端，转换过程可能存在有损转换并以警告形式报告。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Python 库，通过中心中间表示（IR）实现 OpenAI（Chat Completions �
 
 ## 能力要点
 
-- hub-and-spoke 架构：每个提供方只需一个到共享 IR 的转换器
-- 支持流式与非流式、文本/图像/工具调用与工具结果
-- 自动检测请求/响应对象的提供方来源
-- 核心零依赖（仅 typing_extensions），提供方 SDK 可选
+- hub-and-spoke IR 架构：每种格式只需一个双向转换器即可任意互转
+- 自托管网关支持加权轮询路由、密钥轮换、故障转移与限流
+- Python 3.11+ 零第三方运行时依赖
+- 内置管理台管理 providers、模型、API key 与可观测性数据
 
 ## 适用场景
 
-- 多提供方 LLM 应用中转换请求与响应格式
-- 构建或验证 LLM API 网关与代理时做格式互转
-- 跨提供方迁移对话内容与工具调用数据
+- 让只说 OpenAI 格式的客户端调用 Anthropic/Google 模型
+- 会话中途切换 provider 时转换已有的对话记录（含工具调用与推理块）
+- 在自有上游凭据与路由的前提下自建 API 网关
+- 应用以 IR 形式保存对话历史，仅在调用边界渲染为具体方言
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 互操作
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: **LLM-Rosetta** — A Python library for converting between different LLM provider API formats using a hub-and-spoke 
-> L25: When building applications that work with multiple LLM providers, you face an N² conversion problem — every provide
-> L57: - Bidirectional conversion: requests to provider format, responses from provider format
+> L21: Representation (IR). Use it as a Python library, or run the self-hosted gateway
+> L267:  failover, rate limits, request log, metrics, error dumps and a usage report.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `0152e3bc8b6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c4163e6f35d4` · [字段定义](../../DATASET.md)*

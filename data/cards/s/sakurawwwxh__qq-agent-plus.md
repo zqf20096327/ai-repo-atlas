@@ -2,9 +2,9 @@
 
 ⭐ 110 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
 
-**面向 Linux 服务器的 QQ 群聊 Agent，带贴纸/语音/主动发言与运维命令**
+**Linux 服务器上的 QQ 群聊 Agent，提供对话与群聊自动化**
 
-基于 Node.js 的自托管 QQ 群聊机器人，通过 OneBot v11 正向 WebSocket 连接外部协议端（如 SnowLuma），每次触发使用独立的 OpenAI Chat Completions 会话。功能覆盖单轮分条发言、QQ 表情包收发与自动收藏、群友长期记忆、轻量与状态机多人游戏、持久化提醒、主动发言三条链路、语音转写与合成（支持本机 whisper.cpp）、图片生成、插件子系统（独立子进程）及网页控制台与一键安装脚本。SQLite/WAL 存储消息状态机，发送结果无法确认时进入 held 待人工核对。需 Linux + systemd 环境。
+面向 Linux 服务器的 QQ 群聊 Agent，通过 OneBot v11 协议端连接 QQ，每次触发使用独立 OpenAI Chat Completions 会话。功能覆盖分条发言、表情包收发、贴纸系统、长期记忆检索（FTS5）、持久化提醒、主动发言、语音转写与合成、图片生成、插件子进程沙箱与技能包。提供 Docker 镜像与 install.sh 一键安装脚本，自动部署协议端与 systemd 服务，带网页控制台与运维命令。要求 2 核 2GB 起的 Linux 主机与 OpenAI 兼容模型服务。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 连接 OneBot v11 协议端，独立 Chat Completions 会话，消息仅处理成功后确认
-- 语音转写支持零 Key 本机 whisper.cpp，视频抽帧交视觉模型
-- 插件跑在独立子进程，manifest 声明式能力授权
-- 一键安装脚本自动装 Docker、协议端与凭据，进程自动降权非 root
+- 分条发言与表情包清单轮换的对话行为控制
+- 语音转写支持托管服务或本机 whisper.cpp 离线运行
+- 插件独立子进程运行，写操作需管理员逐次批准
+- 主动发言、持久化提醒与长期记忆检索
 
 ## 适用场景
 
-- 在 Linux 服务器上自托管一个能分条发言、发表情包的 QQ 群聊机器人
-- 让机器人主持多人游戏、管理持久化提醒与主动发言
-- 通过网页控制台配置模型 API、响应概率与插件
+- 给 QQ 群部署一个能分条回复和发表情包的机器人
+- 让机器人支持语音消息转写与语音回复
+- 在群聊里运行狼人杀等由状态机主持的多人游戏
+- 通过插件和技能包扩展机器人的第三方能力
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` `语音识别` `语音合成` · 领域:Agent 开发
+`聊天机器人` `语音识别` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5: 面向 Linux 服务器的 QQ 群聊 Agent，支持分条发言、表情包收发、长期记忆与内置运维命令。
 > L20: QQ Agent Plus 是面向 Linux 服务器的 QQ 群聊 Agent。它连接外部 OneBot v11 协议端，每次触发使用
-> L21: 独立的 OpenAI Chat Completions 会话，不依赖 DSH、MCP、Electron 或 Windows 运行环境。
+> L41: - **语音**（转写与回复）：语音/音频文件/视频音轨转成文字再交给聊天模型（与模型是否多模态无关）。
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1372a35eac78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e14906fd6add` · [字段定义](../../DATASET.md)*

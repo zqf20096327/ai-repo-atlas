@@ -1,10 +1,10 @@
 # Frank-ZY-Dou/awesome-ai-3d-modeling-robotics
 
-⭐ 98 · 推送 2026-11-27 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 组织维护 · 中文 README
+⭐ 98 · 推送 2026-11-27 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 个人维护 · 中文 README
 
-**带源链接与存档媒体的 AI 3D 建模/CAD/机器人应用案例清单**
+**面向研究者的 AI 用于 3D 建模与机器人公开案例清单**
 
-收录 AI 模型用于 3D 建模、工业设计、CAD、机器人控制与动画的公开案例，来源覆盖 X、LinkedIn、YouTube、Bilibili、Reddit 和 GitHub；每条案例链接原始帖子、标注作者与日期并注明所用的模型。案例按应用而非模型分组，多模型对比保留在对应任务案例内；演示媒体存档在仓库中，无公告帖的机器人案例以论文或代码仓库为来源。条目排序优先带可运行代码的帖子，其次为带在线演示的帖子。属 MIT CDFG 调查报告的配套档案。
+以清单形式收录公开来源的通用 AI 模型在 3D 建模、工业设计与 CAD、机器人控制、动画方面的演示案例，来源取自 X、LinkedIn、YouTube、Bilibili、Reddit 与 GitHub，每条案例标注模型、作者、日期并引用原文，演示视频归档于仓库内。案例按应用场景而非模型分组，子章节内按是否附代码、是否提供在线 demo 排序。配套一篇 MIT CDFG 的调研论文及可检索画廊。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条案例链接原始来源并标注作者、日期与所用模型
-- 演示视频与媒体存档于本仓库
-- 条目按应用场景组织，非按模型组织
-- 排序规则：可运行代码优先，其次在线演示
+- 每条案例标注 Model 字段、作者、日期并附来源链接
+- 演示视频归档在仓库内，链接在收录前逐一核验
+- 案例按应用场景分组，附代码或在线 demo 的排前
+- 配套调研论文与可检索案例画廊
 
 ## 适用场景
 
-- 查找 AI 用于 3D 建模与机器人控制的公开案例与源码
-- 按应用类别浏览并核验各案例的可信来源
-- 配合配套调查报告检索完整案例画廊
+- 查找某个 3D 建模或机器人控制任务的公开 AI 演示案例
+- 调研前沿模型在 CAD 与机器人场景的公开使用情况
+- 为相关研究收集带来源的演示素材
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:AI 应用案例聚合/知识清单
 
 ## 证据(README 行号)
 
-> L3: Companion survey: On the Opportunities and Risks of Frontier Models for 3D Modeling, Computational Design and Roboti
+> L1: # Awesome AI for 3D modeling & Robotics
 > L5: Public, source-linked examples of general AI models used for 3D modeling, industrial design and CAD, robot control, 
-> L7: Every link was opened at its original source before the entry was written; media are archived in this repository. Ca
+> L9: Public demonstrations arrive quickly and from many places, and reviewing each one in full is slow. A public, maintai
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9b3908ff4be0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d656a45a90c7` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # andromanpro/1c-ai-connector
 
-⭐ 109 · 1C Enterprise · MIT · 推送 2026-11-27 · [GitHub](https://github.com/andromanpro/1c-ai-connector) · [官网](https://androman.pro) · 个人维护 · 中文 README
+⭐ 109 · 1C Enterprise · MIT · 推送 2026-11-27 · [GitHub](https://github.com/andromanpro/1c-ai-connector) · [官网](https://androman.pro) · 个人维护
 
-**1С:Предприятие 8.3 的 LLM 集成扩展：连接器、Agent、RAG、MCP**
+**为 1С:Предприятие 8.3 提供 LLM 接入的扩展连接器**
 
-以配置扩展形式安装到 1С:Предприятие 8.3、不改主配置的 AI 子系统平台：统一 LLM 连接器（OpenAI 兼容、Anthropic、Google Gemini、YandexGPT、GigaChat 五种格式）、function calling 的代理循环、基于内置或 Qdrant 后端的知识库 RAG、供外部 AI 代理访问 1C 数据的 MCP 服务器（JSON-RPC 2.0、Basic Auth、白名单）、错误日志的 AI 分析与 Telegram 通知、按文本生成图表。发送前对文本做个人数据检测与替换（ Natasha 服务可选），并声明不检查附件内容、MCP 通道不在检查范围等限制。
+以 1C 扩展（.cfe）形式安装到 1С:Предприятие 8.3 的 AI 连接器，提供带历史与附件的专家聊天、模型调用 1C 数据的工具（function calling 代理循环）、基于内置检索或 Qdrant 的知识库 RAG、通过 HTTP 暴露 1C 工具的 MCP 服务器、错误日志采集与 AI 分析及 Telegram 通知，以及按文本描述生成 Mermaid/PlantUML/GraphViz/BPMN 图。API 密钥存放于 БСП 安全存储，发送前提供个人数据替换控制。经 1C 8.3.27.1989 与 БСП 3.1.11.466 验证，含 1178 项 EDT 测试。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 五种提供商格式统一连接器 + 25+ 预设模型
-- function calling 代理循环，模型可调用 1C 工具并继续推理
-- RAG 双后端：纯 1C 内置检索或 Qdrant（含同步队列）
-- MCP 服务器让外部 AI 代理以工具方式读取 1C 元数据与只读查询
+- 代理循环工具调用：模型可查询元数据并读取所选数据库中用户可访问的数据
+- RAG 知识库检索，内置检索或 Qdrant 向量库
+- MCP 服务器：外部 AI 代理经 HTTP 调用 1C 工具
+- 错误监控日志采集与 AI 分析、Telegram 通知
 
 ## 适用场景
 
-- 在 1C 配置里接入多家 LLM 提供商做聊天与内容生成
-- 让 Claude/Cursor 等外部代理通过 MCP 读取 1C 数据
-- 用 RAG 按自己的知识库回答问题
-- 自动收集错误日志并做 AI 诊断与 Telegram 通知
+- 在 1C 中直接与 LLM 对话并查询业务数据
+- 用 AI 分析 1C 错误日志并推送 Telegram 通知
+- 让外部 AI 代理通过 MCP 访问 1C 系统工具
+- 由文本描述生成流程图与 BPMN 图
 
 ## 场景标签
 
-`RAG` `模型网关` `Agent 框架` · 领域:Agent 开发
+`RAG` `聊天机器人` `代码生成` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L91: **ИИкона (КИИ — Коннектор Искусственного Интеллекта)** — расширение для работы
-> L94: поверх коннектора работают агентская петля с инструментами, семантический поиск
-> L98: Ставится как расширение конфигурации, основную конфигурацию не изменяет.
+> L3: Расширение для работы с языковыми моделями прямо из 1С. Чат с экспертами,
+> L33: Поддерживаются OpenAI-совместимые API, Anthropic, Google Gemini, YandexGPT и GigaChat.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `a505807a95ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `03f7d280b4d3` · [字段定义](../../DATASET.md)*

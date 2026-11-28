@@ -1,10 +1,10 @@
 # PurrPod/purrcat
 
-⭐ 100 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 组织维护
+⭐ 100 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PurrPod/purrcat) · [官网](https://purrpod.github.io/) · 组织维护 · 中文 README
 
-**以信息流为核心的自我托管 Agent 基础框架**
+**面向开发者的可编排插件化 Agent 基础框架**
 
-面向开发者的 Agent 基础设施：核心理念是围绕信息如何进入、流动与留存来组织 Agent，而非仅依赖模型能力。提供 UI 插件通道、YAML 配置的 DAG 工作流、多层混合记忆（短期/情景/语义/知识图谱）与共享上下文的子代理。能力体系全插件化，兼容 MCP 与 Agent Skills；内置 RSI 自进化系统，可生成技能并配评测集验证。Agent 在 Docker 容器沙箱中执行，宿主文件访问受控；工具与技能按需向量检索以维持长会话 KV 缓存。通过安装脚本从源码安装，Electron 桌面端启动，暂无预打包安装器，macOS/Linux 测试覆盖有限。
+以信息论为核心设计理念的 Agent 基础框架，提供 Electron 桌面应用与 8000 端口的 API 服务。核心机制包括：UI 插件作为沟通通道、yaml 编排的 DAG 工作流、多层混合记忆（工作记忆/MEMORY.md/情景与语义记忆/知识图谱）、共享上下文的 SubAgents、以及插件生态（兼容 MCP 服务器与 Agent Skills 格式，内置市场安装）。另有 RSI 自进化系统（Trace2Skill、生成后内置评估、热重载）与 Docker 沙箱隔离执行。目前仅支持源码安装，无预打包桌面安装包。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 工具/技能/Agent Loop/工作流/UI 面板均可插件化并用 YAML 配置
-- RSI 自进化：Trace2Skill、MCP 工具构建及配套 evals.json 评测
-- Docker 沙箱隔离执行与宿主文件访问白名单控制
-- MCP 工具与技能经向量检索按需加载，长会话缓存命中保持高位
+- yaml 配置的 DAG 工作流与 Agent Loop 编排
+- 兼容 MCP 服务器与 Agent Skills 格式的插件生态
+- Trace2Skill 自进化：自动生成技能并经内置评估器校验
+- Docker 沙箱隔离执行与主机文件访问白/黑名单
 
 ## 适用场景
 
-- 搭建符合自己工作流程的可定制 Agent
-- 让 Agent 在受控沙箱中安全执行命令与文件操作
-- 通过插件市场安装 MCP 服务与 Agent Skills 扩展能力
+- 按个人工作流编排 Agent Loop 与信息注入方式
+- 搭建可热插拔 UI 插件与技能扩展的 Agent 平台
+- 在沙箱环境中长期运行带记忆与目标的 Agent
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: An Agent foundation designed around information theory
-> L101: PurrCat aims to be a customizable, extensible, and sustainably evolving Agent foundation.
+> L99: PurrCat aims to be a customizable, extensible, and sustainably evolving Agent foundation.
+> L67: - **Open plugin ecosystem**: Compatible with MCP servers and Agent Skills-format skills, installable through the bu
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f2d73506294e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7ded6f510318` · [字段定义](../../DATASET.md)*

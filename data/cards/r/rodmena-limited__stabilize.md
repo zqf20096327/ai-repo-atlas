@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/rodmena-limited/stabilize) · [官网](https://stabilize.readthedocs.io) · 组织维护
 
-**面向 agentic 系统的 Python 持久化 DAG 工作流引擎**
+**为开发者提供的 Python 持久化 DAG 工作流引擎，内置 agent 工具包**
 
-以库形式嵌入进程运行的持久化工作流引擎：将工作描述为 stage 组成的有向无环图，每步在单事务中提交状态与推进消息，崩溃后从断点恢复，事件日志支持回放审计。运行于 SQLite 或 PostgreSQL，无独立服务器。面向构建 LLM agent 系统的开发者，附带 provider 无关的 LLM 客户端、ReAct 工具调用任务、可持续化挂起的人工审批、流式进度与 fan-in reducer，并内置 Shell/HTTP/Docker/SSH 等通用任务。需 Python 3.11+。
+面向 Python 的队列式持久化工作流引擎：以有向图组织 stage，支持并行执行、崩溃后从提交状态恢复、消息去重与事件审计回放；嵌入式运行于 SQLite 或多节点 PostgreSQL，无需独立服务器。内置 agentic 工具包（OpenAI/Ollama 兼容的 LLMClient、ReAct AgentLoopTask、人工审批门、事件流），文档面向 AI coding agent 提供自述参考文件。需要 Python 3.11+，恢复清扫需显式开启，且仅覆盖 24 小时内的工作流（默认）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单事务提交状态与消息，崩溃后精确恢复在途工作
-- 支持 k-of-n 仲裁、先到先得、互斥、里程碑、有界循环等控制流模式
-- ReAct 工具调用 agent、人工审批、事件流式与回放为内置构件
-- 内置 Shell/HTTP/Python/Docker/SSH/子工作流任务
+- 单事务提交状态+消息+去重记录，崩溃后精确恢复
+- 实现 van der Aalst 工作流模式子集：N-of-M join、竞争、有界循环、里程碑
+- 内置 agent 工具包：ReAct 工具调用、HITL 审批、进度流式、fan-in reducer
+- 提供 stabilize prompt 生成供 coding agent 使用的 API 参考
 
 ## 适用场景
 
-- 构建崩溃后可断点续跑的多 agent 研究流水线
-- 在 agent 工作流中插入需要人工审批的持久化关卡
-- 用同一图模型编排 CI、数据处理等非 LLM 流水线
+- 构建多 agent 研究流水线（并行、仲裁、人工审批）
+- 长时运行 LLM 任务崩溃后从断点恢复
+- 需要审计与回放的有状态业务流水线
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Stabilize is a durable workflow engine for Python. You describe work as a
-> L10: The engine was built for reliable orchestration in general, and it turns out to
-> L15: agentic workflows, from a single model call to a multi-agent system, but the
+> L73: **Agents are first-class.** A small, dependency-light toolkit ships with the
+> L78: **It stays out of your way.** Stabilize is a library. Import it, point it at a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `6181b89e935d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4b0dc967f8b8` · [字段定义](../../DATASET.md)*

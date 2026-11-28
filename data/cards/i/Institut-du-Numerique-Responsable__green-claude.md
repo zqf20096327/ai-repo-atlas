@@ -2,9 +2,9 @@
 
 ⭐ 90 · Shell · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [官网](https://institut-du-numerique-responsable.github.io/green-claude/) · 组织维护
 
-**让 Claude Code 编写更省资源代码的生态设计技能与本地审计工具**
+**为 Claude Code 提供绿色编码规则与本地生态审计的技能**
 
-由法国数字责任研究院（INR）维护的 Claude Code 技能插件：以 107 条通用规则、24 种语言框架的 127 条专属规则、13 条负责任使用实践与 30 条 token 节制规则引导模型编写低资源消耗代码，规则依据 RGESN 2024 与 GR491。附带本地审计脚本 eco-audit.sh（基于模式检测、不调用模型）与 eco-score.sh 密度评分；声明审计仅标记待复核项，不认证 RGESN 合规、不测量能耗。支持 Claude Code 插件管理器、install.sh 脚本，以及打包上传 Claude.ai 与 Claude API 两种渠道。
+Institut du Numérique Responsable 出品的 Claude Code 技能/插件：以 RGESN 2024、GR491、Green Software Foundation 与 W3C Web Sustainability Guidelines 为依据，内置 107 条通用规则、24 种语言/框架的 137 条语言规则、13 条负责任使用实践和 30 条 token 节制规则。Claude 写代码时加载规则进行引导，另附本地审计脚本（不调用模型做检测）、eco-score 密度评分、可选 pre-commit 钩子与 GitHub Actions 工作流。安装途径为插件市场、install.sh，或打包后上传 Claude.ai/Claude API。README 声明规则引导不保证每条回复生效，审计不构成 RGESN 合规认证，分数不等于能耗。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 107 条通用规则覆盖 RGESN 2024 全部 9 个家族，并新增 AI 托管类别
-- 24 种语言/框架的 127 条规则按文件扩展名按需加载
-- 本地审计脚本 eco-audit.sh 基于模式检测，无需调用模型
-- 30 条 NR-TOK 规则面向开发 agent 降低 token 与模型调用消耗
+- 107 条通用规则覆盖 RGESN 2024 的 9 个家族及新增 Hosting for AI 类别
+- 24 种语言/框架的 137 条语言规则，审计按文件扩展名按需加载
+- 本地模式检测的 eco-audit.sh 审计与 eco-score.sh 密度评分（不含能耗计量）
+- 可选 pre-commit 钩子、CI 工作流，以及面向 AI 会话的 13 条资源节制实践
 
 ## 适用场景
 
-- 让 Claude Code 在写代码时默认遵循生态设计规则
-- 对现有文件做生态设计审计或全仓库模式密度评分
-- 团队在 PR 流水线中运行规则测试并发布密度报告
+- 让 Claude Code 在写代码时默认应用生态设计规则
+- 对现有文件做生态设计审计并列出可疑模式
+- 在 PR 流程中跟踪仓库的规则密度变化
+- 控制 AI 编码会话的 token 与算力消耗
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: **Green Claude** helps Claude Code write code that uses fewer resources, with eco-design rules and a local audit too
-> L24: /plugin marketplace add Institut-du-Numerique-Responsable/green-claude
+> L12: **Green Claude** helps Claude Code write code that uses fewer resources, with eco-design rules and a local audit to
+> L16: A project by the Institut du Numérique Responsable: **107 general rules, 137 rules for 24 languages and frameworks,
+> L18: The skill guides the model when loaded; its application is not guaranteed on every response. The audit flags candid
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6c5bc982afcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b434396025a7` · [字段定义](../../DATASET.md)*

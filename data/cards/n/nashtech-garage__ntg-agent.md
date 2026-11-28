@@ -2,9 +2,9 @@
 
 ⭐ 101 · C# · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/nashtech-garage/ntg-agent) · 组织维护
 
-**C# 多代理 RAG 聊天机器人示例工程（NashTech 出品）**
+**基于 Microsoft Agent Framework 的 C# 聊天机器人示例项目**
 
-基于 .NET 10/Aspire 与 Microsoft Agent Framework 构建的聊天机器人实践项目：含 Orchestrator 后端、MCP Server、Blazor 聊天 UI 与管理端，共 5 个服务由 AppHost 编排。文档知识（上传/检索/RAG）由可插拔的 IKnowledgeService 提供，默认为每代理一个 LightRAG 容器，LLM 与 embedding 绑定支持 OpenAI/Ollama/Azure OpenAI/Bedrock/Gemini 等。可选接入 Azure AI Document Intelligence 实现文件上传问答。一条脚本完成本地安装（含 SQL Server 容器与 EF 迁移），Windows 需经 WSL2 运行。
+一个用于探索和构建聊天机器人应用的 C# 项目，采用 .NET Aspire 编排本地服务，包含编排后端、MCP server、Blazor 聊天界面、管理后台和 CopilotKit AG-UI React 客户端。RAG 与文档检索通过 LightRAG 容器实现，每个 agent 各建一个容器；知识提供方经 IKnowledgeService 抽象可配置替换。安装脚本可自动配置环境并提示输入 LLM 凭据；默认管理员账号 admin@ntgagent.com，README 提示在共享环境使用前须修改默认密码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每代理独立 LightRAG 容器，知识后端可经配置插拔
-- LLM/embedding 绑定支持 OpenAI、Ollama、Azure OpenAI、Bedrock、Gemini 等
-- install.sh 一键完成本地依赖检查、LightRAG 栈启动与密钥配置
-- 可选 Azure AI Document Intelligence 实现文档上传问答
+- 通过 .NET Aspire 编排 SQL Server、迁移作业、后端服务与多个 Web 客户端
+- LightRAG 按 agent 维度建容器，知识提供方经抽象接口可配置替换
+- 支持多 LLM/嵌入绑定：openai、ollama、lollms、azure_openai、bedrock、gemini
+- 提供 curl 一键安装脚本与 ./ntg Bash 开发命令助手
 
 ## 适用场景
 
-- 学习用 C#/.NET 技术栈构建多代理 RAG 聊天机器人
-- 在本地快速跑通带聊天 UI 与管理端的 agent 系统
-- 接入自选 LLM 提供商做知识库问答实验
+- 本地搭建带管理后台的聊天机器人示例并接入自己的 LLM 凭据
+- 以 LightRAG 容器为 agent 配置文档上传与 RAG 检索
+- 切换 LLM/embedding 提供方而无需改动应用流程
 
 ## 场景标签
 
-`Agent 框架` `聊天机器人` `RAG` `文档问答` · 领域:Agent 开发
+`聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L2: This project aims to practice building a chatbot in C#
-> L139: Document knowledge (upload, search, RAG) is served by a pluggable provider behind
-> L151: - `LightRag` (default) — one LightRAG container per agent, implemented in the
+> L3: NTG Agent is a C# project for exploring and building chatbot applications with modern AI and agent technologies.
+> L20: - Microsoft Agent Framework
+> L99: The installer lets you select the global LLM and embedding providers independently. The default provider for both i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `bd9023097227` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `298d8571eebe` · [字段定义](../../DATASET.md)*

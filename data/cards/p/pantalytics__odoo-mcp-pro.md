@@ -2,9 +2,9 @@
 
 ⭐ 96 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/pantalytics/odoo-mcp-pro) · [官网](https://www.pantalytics.com/apps/odoo-mcp-server) · 组织维护
 
-**把 Odoo ERP 接入 AI 助手的 MCP 连接器（托管/自托管）**
+**将 AI 助手接入 Odoo ERP 的 MCP 连接器，用自然语言管理业务数据**
 
-基于 Model Context Protocol 的 Odoo 连接器：向 Claude、ChatGPT、Cursor 等 MCP 兼容 AI 工具暴露 record_search/get/aggregate/export/create/update/delete 等工具，让用户用自然语言查询和操作 Odoo 业务数据。兼容 Odoo 14-20，自动选择 JSON/2 或 XML-RPC；无状态代理、API 密钥 AES-128 加密。提供 pantalytics.com 托管版（含 OAuth 2.1、多租户）与 pip 安装的自托管版（单租户、环境变量配置、无 OAuth）。双许可：Elastic 2.0 + MPL-2.0，多租户等属商业包。
+实现 Model Context Protocol 的 Odoo 连接器，把用户的 AI 助手（Claude、ChatGPT、Cursor 等 MCP 兼容工具）接入其 Odoo ERP 实例，暴露 record_search/record_get/record_aggregate/record_create/update/delete 等一组工具供 AI 按问题调用，覆盖任意 Odoo 模型。支持 Odoo 14-20，自动选择 JSON/2 或 XML-RPC 协议。自身为无状态代理，不存储业务数据，权限沿用 Odoo 的 ACL 与 API key。提供托管版（多租户、OAuth 2.1）与自托管版（单租户、无 OAuth）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 暴露 12 类 MCP 工具覆盖搜索/聚合/导入导出/增删改
-- 兼容 Odoo 14-20，自动选择 JSON/2 或 XML-RPC 协议
-- 托管版提供 OAuth 2.1、多租户与加密 API 密钥；自托管版单租户、API key 认证
-- 无状态代理设计，权限沿用 Odoo 用户 ACL 与记录规则
+- 暴露 11 个 MCP 工具：搜索、聚合、CSV 导出、批量增删改、按外部 ID 幂等导入
+- 支持 Odoo 14-20，自动在 JSON/2（19+）与 XML-RPC（14-18）间切换
+- 无状态代理设计，API key AES-128 加密存储且不暴露给 AI
+- 托管版与开源自托管版双形态，托管含 OAuth 2.1 与自动更新
 
 ## 适用场景
 
-- 用自然语言查询 Odoo 发票、销售单、CRM 等业务数据
-- 通过 AI 助手批量创建或更新 Odoo 记录
-- 让 Claude/ChatGPT/Cursor 直接读取公司 ERP 数据完成日常操作
+- 用自然语言查询未付款发票、报价单等 Odoo 业务数据
+- 通过 AI 批量创建线索、更新商机日期等记录操作
+- 将 Odoo 接入 Claude/ChatGPT/Cursor 作为第二操作界面
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L88: odoo-mcp-pro is an Odoo connector that implements MCP (Model Context Protocol) -- an open standard that lets AI ass
 > L24: odoo-mcp-pro is an AI connector for Odoo that uses MCP (Model Context Protocol) -- an open standard that lets AI as
+> L88: odoo-mcp-pro is an Odoo connector that implements MCP (Model Context Protocol) -- an open standard that lets AI ass
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `42e8846c1954` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b86fed744e64` · [字段定义](../../DATASET.md)*

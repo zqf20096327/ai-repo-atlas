@@ -1,10 +1,10 @@
 # SubmitGame/awesome-ai-game-dev-tools
 
-⭐ 95 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 组织维护
+⭐ 95 · Python · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**开源 AI 游戏开发与逆向工具策展清单（150 条活跃工具）**
+**开源 AI 游戏开发工具清单：开发、反编译与混搭游戏**
 
-面向游戏开发者与 AI agent 用户的策展清单：收录 150 个活跃开源工具（100+ 星且一年内有提交），覆盖游戏反编译/重编译、agent 驱动 modding、游戏混搭、AI 资产重制、编码 agent 与 MCP 服务器等类别。星数经 GitHub API 每日刷新，数据存于 data/tools.json，提供带标签过滤的网站浏览，另附人工挑选的教程视频与趋势观察。
+收录开源 AI 游戏开发相关工具的策展清单，分两大板块：一是对自有游戏的反编译、逆向、重制与混搭（含讲解视频/指南、MCP 逆向服务器、decomp/recomp 项目、Agent 改模工具、AI 资产生成）；二是编程 Agent 与 MCP 服务器（接入 Unity、Godot、Unreal、Blender 等引擎）。条目筛选标准为 GitHub 100+ 星且一年内有推送，星数经 GitHub API 实时拉取并每日刷新，数据存于 data/tools.json，并提供带标签过滤的网站。收录 145 个活跃工具与 61 个非活跃条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 150 个活跃工具条目，星数经 GitHub API 每日刷新
-- 覆盖反编译/重编译、agent modding、混搭、AI 资产重制等类别
-- 收录编码 agent 与 Unity/Godot/Unreal/Blender 的 MCP 桥接工具
-- 附教程视频、指南与社区趋势观察
+- 145 个活跃工具条目，星数从 GitHub API 拉取、每日刷新
+- 覆盖游戏逆向：Ghidra/IDA/radare2 相关 MCP 服务器与 agent 工具
+- 收录 Unity/Godot/Unreal/Blender 的 MCP 桥接与编程 Agent
+- 提供带标签过滤的浏览网站与 data/tools.json 数据文件
 
 ## 适用场景
 
-- 寻找可用于游戏逆向与 modding 的 AI agent 工具
-- 为游戏引擎选择合适的 MCP 服务器与编码 agent
-- 查找 AI 贴图放大与资产重制工具
+- 查找用 AI agent 反编译、改模或混搭自有游戏的工具
+- 为 Unity/Godot/Unreal 工作流挑选 MCP 服务器和编程 Agent
+- 了解 AI 游戏逆向与重制领域的教程视频和指南
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: Awesome AI Game Dev Tools
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **150 active tools** · 61 inactive · updated 2026-10-24 · browse with tag filters on the **website** · data in `data
-> L133: ## 2. Agents & MCP servers
+> L7: **145 active tools** · 61 inactive · updated 2026-11-27 · browse with tag filters on the **website** · data in `data
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ef01a30c99b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e97968178cda` · [字段定义](../../DATASET.md)*

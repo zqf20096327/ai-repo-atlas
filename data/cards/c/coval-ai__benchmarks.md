@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/coval-ai/benchmarks) · [官网](https://benchmarks.coval.ai) · 组织维护
 
-**语音 AI 模型的持续基准测试框架：TTS/STT/S2S 延迟与准确率**
+**语音 AI 模型的可复现基准测试（TTS/STT/S2S 时延与准确率）**
 
-Coval 维护的开源基准项目：每 30 分钟对近 40 家语音厂商的 TTS、STT、Speech-to-Speech 模型在贴近真实通话的音频条件下（口音、噪声、混响、远场、削波、电话压缩）持续测量 WER、首音频延迟、实时率等指标，并用 Bradley-Terry/Davidson 模型聚合盲测投票。音频文件固定 SHA-256 哈希，全流程可自带 API key 复现；提供 docker compose 拉起 Postgres、FastAPI 与 runner 的完整栈。站上数据即本仓库产出。
+Coval 维护的开源语音 AI 基准测试仓库：每 30 分钟对近 40 家提供商的 TTS、STT 与语音到语音模型持续评测，覆盖口音、噪声、混响、远场、电话压缩等真实通话条件的数据集。测量指标包括 TTFA、WER、实时因子、语音到语音时延等；音频固定 SHA-256 哈希、评分库锁定版本、方法论变更留有日期记录以保证可复现。架构为调度器+Runner+Postgres+FastAPI，全部结果可自带 API key 复跑。仓库声明为研究性质基准，结果可能不适用于生产流量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Coval 维护的开源基准项目：每 30 分钟对近 40 家语音厂商的 TT
 
 ## 能力要点
 
-- 每 30 分钟对近 40 家语音厂商持续运行基准
-- 8 类贴近真实通话的音频退化条件测试（口音/噪声/混响/电话压缩等）
-- 音频按 SHA-256 哈希固定，未变更哈希则 runner 拒绝评分
-- 盲测 A/B 投票 + Davidson 模型与 bootstrap 置信区间的 Voice Arena
+- 每 30 分钟对近 40 家语音模型提供商持续评测
+- 覆盖口音、噪声、混响、远场、电话压缩等 9 类挑战性音频数据集
+- 音频以 SHA-256 哈希固定，jiwer/whisper-normalizer 锁定版本保证可复现
+- 排行榜按中位数排序并展示 p25-p99 分布
 
 ## 适用场景
 
-- 为语音 agent 选型时比较各 STT/TTS 厂商的延迟与准确率
-- 自带 API key 复现榜单数字以验证结果
-- 在真实通话类音频条件下评估语音模型的鲁棒性
+- 在贴近真实通话条件的音频上对比各 TTS/STT 模型的时延与准确率
+- 自带 API key 复现排行榜数据或评测单个模型
+- 持续追踪语音模型时延随时间的漂移
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Coval 维护的开源基准项目：每 30 分钟对近 40 家语音厂商的 TT
 ## 证据(README 行号)
 
 > L5: **Open-source, continuously running benchmarks for speech-to-text, text-to-speech, and speech-to-speech models.**
-> L16: Every number on the site comes from this repository. You can rerun it with your own API keys.
-> L100:                    Postgres ──▶ FastAPI (/v1/leaderboard, /v1/results, …) ──▶ benchmarks.coval.ai
+> L14: Most voice AI benchmarks are a one-time snapshot on clean studio audio. We run ours **every 30 minutes**, against *
+> L96:  Scheduler       ──▶ Runner (Cloud Run Job) ──▶ Provider APIs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `fb551621b8f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4c0940e4026a` · [字段定义](../../DATASET.md)*

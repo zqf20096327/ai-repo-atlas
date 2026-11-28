@@ -2,9 +2,9 @@
 
 ⭐ 97 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/todoforai/bridge) · 组织维护
 
-**C 编写的边缘桥接运行时：把用户机器与沙箱接入 TODOforAI 后端**
+**把用户机器接入 TODOforAI 后端的 C 语言边缘代理运行时**
 
-以单一 C 二进制实现的 bridge 运行时，通过 Noise_NX_25519_ChaChaPoly_BLAKE2b 加密的 WebSocket 通道将用户主机、Firecracker 沙箱和云 VM 连接到 TODOforAI 后端，经 PTY 执行 exec/output 等多会话命令。内置 shell 辅助工具：tfa-cat 让 AI agent 在终端向模型展示图片与 PDF、实时 tail 包装、adb 手机连接。支持设备策略（workspace 限制 + Linux Landlock 沙箱）、技能发现（.agents/.claude 的 SKILL.md）、systemd/launchd 监管下的自更新与可选的 keep-awake。需从源码 make 构建，依赖仅 libc/libutil。
+一个原生 C 编写的桥接运行时，通过 Noise 加密的 WebSocket 通道把用户本机、Firecracker 沙箱与云 VM 连接到 TODOforAI 后端，接受后端下发的命令并在 PTY 中执行。同一二进制内置 shell 助手：tfa-cat 让 agent 在终端查看图片与 PDF、实时 tail、通过后端中继连接手机的 adb。仅依赖 libc/libutil，make 编译约 190 KB；支持 Linux/macOS/Windows（ConPTY），提供工作区限制与 Landlock 隔离的可选设备策略，通过 login 流程做设备凭据供应与后端公钥固定。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Noise_NX 加密 WebSocket 通道，无需 TLS/OpenSSL，加密库 vendored
-- tfa-cat：cat 替代品，让模型在 agent shell 中看到图片/PDF（PNG/JPEG/GIF/WebP/PDF）
-- 设备策略：workspace 限制 + openat2 RESOLVE_BENEATH + Linux 6.2+ Landlock 沙箱
-- 跨平台 POSIX + Windows（ConPTY，Win10 1809+），同一二进制运行
+- Noise_NX_25519 端到端加密 WebSocket 通道，无 TLS/OpenSSL 依赖
+- 同一二进制跨 Linux/macOS/Windows，仅依赖 libc
+- tfa-cat 内置助手让 agent 终端可携带图片与 PDF 到模型
+- 扫描 .agents/skills 与 .claude/skills 发现 SKILL.md 技能
 
 ## 适用场景
 
-- 让 TODOforAI 后端的 agent 在我的本机执行命令并回传结果
-- 在 agent 的 shell 里直接把截图或 PDF 作为附件交给模型
-- 限制后端只能访问指定 workspace 目录
+- 让 AI agent 远程在本机或云 VM 的 shell 中执行命令
+- 通过后端中继用 adb 远程连接手机
+- 在 agent 运行环境中限制其只能访问指定工作区目录
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Native bridge runtime. Connects user machines, Firecracker sandboxes, and
-> L15: Bridges are **islands by default.** One guaranteed capability: "accept
 > L16: commands from the backend over WebSocket and execute them." Everything
+> L18: configured by the AI at the user's request by running commands through
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `cc3b1f7e3e63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `16caf19d4777` · [字段定义](../../DATASET.md)*

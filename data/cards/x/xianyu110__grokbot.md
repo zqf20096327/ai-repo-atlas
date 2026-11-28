@@ -2,9 +2,9 @@
 
 ⭐ 104 · 推送 2026-10-30 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
 
-**Grok Bot 使用教程：中文图文指南覆盖开通、配置与定时任务**
+**教用户从零上手 Grok Bot 云端 AI Agent 的图文教程**
 
-面向从零开始使用 Grok Bot（xAI 的云端电脑 AI 同事产品）的中文图文教程仓库，以 GitHub Pages 提供在线版。内容覆盖：与 Grok 聊天/Grok Build 的区别、订阅资格（Cursor / SuperGrok）与第三方人民币购买通道、桌面端安装登录、创建 Bot 与 Profile、云端电脑接管与审批、Skill/Routine 定时任务、审批与安全设置、多 Bot 群聊及多个场景 Prompt 模板。截图来自官方文档与公开教程，依据官方文档 docs.x.ai/grok-bot 编写。
+一份面向中文用户的 Grok Bot 产品使用教程，以 GitHub Pages 发布。内容覆盖下载安装与 Cursor 账号登录、Bot 创建与 Profile 写法、任务五要素（Outcome/Sources/Constraints/Deliverable/Review point）、云端电脑接管、Plugin/Connector 连接、Skill 与 Routine 定时任务、审批与安全边界、多 Bot 协作及场景 Prompt 模板。附第三方人民币购买通道说明，标注价格与资格信息以官方页面为准。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 区分 Grok Bot 与 Grok 聊天 / Grok Build 的定位差异
-- 覆盖订阅开通（官方路径与第三方通道）、安装登录到定时任务的完整流程
-- Skill 与 Routine 机制说明及 8 个场景 Prompt 模板（销售/招聘/财务等）
-- 审批、安全边界与多 Bot 共享云电脑的安全注意事项
+- 覆盖从安装登录到 Skill/Routine 定时任务的全流程步骤
+- 提供任务下发五要素模板与场景 Prompt 模板（Sales/Talent/Expense 等）
+- 含审批边界与安全清单（外发/付款/删除须审批）
+- 记录 macOS/Windows/Linux/iOS/Android 平台支持与订阅资格
 
 ## 适用场景
 
-- 从零订阅并开通 Grok Bot，完成首次任务配置
-- 学习用 Skill 和 Routine 把流程固化为定时任务
-- 参考场景 Prompt 模板搭建销售、招聘、周报等助理 Bot
+- 第一次使用 Grok Bot，按步骤完成安装登录并跑通首个任务
+- 想把重复工作固化为 Skill 和定时 Routine
+- 需要了解云端电脑接管、审批与权限回收的安全用法
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Grok Bot 完整使用指南（2026 图文版）
-> L7: > 依据优先：官方文档 docs.x.ai/grok-bot；资格与价格以 x.ai/bot / App 内账单为准
-> L14: **Grok Bot ≠ grok.com 聊天，也 ≠ Grok Build。**
+> L6: > 适用：想从 0 把 Grok Bot 用到「能定时交作业」的人
+> L15: 它是一支跑在**云端电脑**上的 AI 同事：能登录网站、点界面、写文件、定时干活；你合上笔记本，它还在跑。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `a4d3f1173d13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5de4cc65e9bd` · [字段定义](../../DATASET.md)*

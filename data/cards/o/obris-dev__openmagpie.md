@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管社交监听工具：用本地 LLM 对社区帖子做相关性筛选**
+**自托管开源社交监听：本地 LLM 筛选平台上的相关帖子**
 
-面向希望及时发现产品相关讨论的自托管用户：从 X/Twitter、YouTube、Reddit、Hacker News 及 RSS/Atom 源拉取帖子，用户以自然语言描述关注标准，由任意 OpenAI 兼容端点（Ollama、vLLM、LM Studio、llama.cpp 等）的 LLM 对新帖打分，命中的帖子经 webhook 或日志投递。技术栈为 Django 后端加 magpie CLI，通过 curl 脚本或 git clone 配合 Docker 与 uv 快速启动。限制：X/Twitter 连接器走非官方路线需浏览器会话 cookie；Web UI 尚未交付匹配结果，匹配目前显示在终端与 CLI 日志中。
+自托管社交监听工具：将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用户用自然语言描述关注点，由任意 OpenAI 兼容端点（Ollama、vLLM、llama.cpp、LM Studio 或托管 API）运行的 LLM 对新帖评分，匹配项经 semantic_filter 门槛后通过 webhook、OpenBower 信号或日志送达。Docker+uv 一键 quickstart，magpie CLI 管理认证、feed、watch 与 action 链，后台调度用 make 启停，Apache 2.0 许可，UI/托管版在路上。
 
 ## 筛选速览
 
@@ -14,32 +14,31 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言标准 + LLM 打分的 semantic_filter 门槛机制
-- 支持任意 OpenAI 兼容 /v1 端点（本地 Ollama/vLLM/llama.cpp/LM Studio 或托管 API），默认 Ollama
-- Feed/Watch/action chain 模型，webhook 支持 POST/PUT/PATCH 与 instant/digest 两种投递模式
-- 每次轮询、判定、投递均落库可审计（magpie activity summary / delivery list）
+- 自然语言描述监听标准，本地 LLM 对每条新帖评分过滤
+- 支持 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 来源
+- action 链架构：semantic_filter 门控后 webhook/OpenBower/日志交付，含即时与摘要两种模式
+- BYO LLM：任何 OpenAI 兼容 /v1 端点均可，交付调用可逐条检查
 
 ## 适用场景
 
-- 我在 Reddit/HN 上第一时间发现提到我产品或其解决痛点的帖子
-- 我按自然语言标准过滤社区信息流，命中项推送到自己的 webhook
-- 我在自有硬件上跑监听，标准和匹配数据不出我的基础设施
+- 监控社媒上关于自己产品的讨论与提问并当天回应
+- 监听用户对竞品的不满与替代品求推荐
+- 自托管替代付费社交监听 SaaS，数据与模型自己掌控
 
 ## 场景标签
 
-`网页抓取` `工作流自动化` · 领域:效率与自动化
+ · 领域:社交监听/舆情监控
 
 ## 证据(README 行号)
 
 > L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
-> L66: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
-> L163: - **Auditable.** Every poll, judgement, and delivery is a row you can inspect (`magpie activity summary` / `delive
+> L67: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a88c3d4bf45f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0012a46594e2` · [字段定义](../../DATASET.md)*

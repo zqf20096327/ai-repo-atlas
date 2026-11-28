@@ -2,9 +2,9 @@
 
 ⭐ 85 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sanidhyy/genius-ai) · [官网](https://ai-genius.netlify.app/) · 个人维护
 
-**Next.js 16 全栈 SaaS AI 平台：对话/图像/代码/音乐生成**
+**基于 Next.js 的多模态 AI SaaS 平台模板**
 
-基于 Next.js 16、React 19、TypeScript、Prisma 与 MySQL 构建的 SaaS AI 应用，含对话、图像生成、代码生成、音乐生成页面。用户在 Settings 中配置自己的 OpenAI 与 Replicate 凭据，凭据经加密存储于 httpOnly cookie。集成 Clerk 认证、Aiven MySQL 数据库、Stripe 支付与 Crisp 客服组件，部署面向 Netlify/Vercel。安装需 Node.js 环境，配置十余项 .env 密钥后以 npm/pnpm 运行。
+一个 Next.js 16 SaaS 应用的开源模板，集成对话、图像生成、代码生成与音乐生成页面；采用 React、TypeScript、Tailwind CSS、Prisma 与 MySQL（Aiven 数据库），使用 Clerk 做用户认证、Stripe 处理订阅付费、Crisp 提供客服聊天，并在 Netlify/Vercel 部署。用户需自行配置 OpenAI 与 Replicate 的 API 密钥（存于加密 httpOnly cookie），通过 .env 完成十余项密钥配置后方可运行。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 对话、图像生成、代码生成等多 AI 功能页面
-- 用户自带 OpenAI/Replicate 凭据，加密存于 httpOnly cookie
-- 集成 Clerk 认证、Stripe 支付、Aiven MySQL、Crisp 客服
+- 提供对话、图像生成、代码生成、音乐生成四类功能页面
+- Clerk 认证 + Stripe 订阅付费 + Prisma/MySQL 数据层
+- OpenAI 与 Replicate 用户凭据经加密 httpOnly cookie 存储
+- 支持 Netlify 与 Vercel 部署
 
 ## 适用场景
 
-- 搭建带订阅付费的 AI 生成服务 SaaS 站点
-- 学习 Next.js 全栈 AI 应用工程的结构与集成方式
-- 作为带认证与支付的多模态 AI 应用脚手架二次开发
+- 搭建一个支持多模态 AI 生成的 SaaS 应用
+- 学习 Next.js 全栈应用的组织结构
+- 需要接入 Stripe 订阅与 Clerk 认证的项目参考
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L1: # Genius - A Modern Next.js 16 SaaS AI Platform.
 > L87: Generate two separate secrets with `openssl rand -hex 32` and set them as `AI_SETTINGS_COOKIE_NAME` and `VERIFICATI
+> L124: React JS Next JS Typescript Tailwind CSS Netlify Prisma MySQL
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0b19b7764d10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `66a238c2275b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 97 · HTML · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kennethlaw325/awesome-llm-knowledge-systems) · 个人维护 · 中文 README
 
-**LLM 知识工程统一知识地图：串联 RAG、记忆、技能系统与 MCP 等概念**
+**面向工程师的 LLM 知识工程统一指南（14 章，含 RAG/记忆/技能等）**
 
-一份以知识地图形式编写的 LLM 知识工程指南（awesome-list 类），自述分析了 50+ 清单与综述后，将 RAG、Context/Harness Engineering、Skill Systems、Agent Memory、MCP、Progressive Disclosure 等分散领域串联为带编号章节的统一框架。正文按时间线追踪 2026 年行业事件（模型发布、安全产品、记忆研究、治理动态），条目均注明章节与出处指针，且对厂商声明与未复现数字做来源标注。提供英/中/日/韩/西多语言版本。面向从事 LLM 应用与 agent 工程的开发者和研究者作概念导航用。
+一份连接 RAG、上下文工程、Harness 工程、技能系统、Agent 记忆、MCP 与渐进式披露的统一指南，作者称分析了 50+ 份清单与综述后绘制完整知识地图。内容组织为 14 章正文加术语表，按月度更新章节并维护事实勘误日志（changelog），提供 30 秒动画地图与静态图。提供英文、繁中、简中、日、韩、西六种语言版本，英文版为翻译争议的裁定依据。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 串联 RAG、Context/Harness Engineering、Skill Systems、Agent Memory、MCP 等领域的统一章节结构
-- 按时间波次追踪 2026 年模型、安全、记忆与治理动态并给出章节引用
-- 对厂商自报数字与未复现结果逐条标注来源性质
-- 提供 6 种语言的 README 版本
+- 14 章统一框架连接 RAG、Context/Harness 工程、技能系统、Agent 记忆与 MCP
+- 六语言翻译版本，英文源为裁定依据
+- 月度更新时间线与事实勘误 changelog，逐条标注证据来源与局限
+- 30 秒动画地图与静态知识地图
 
 ## 适用场景
 
-- 查领域术语与概念在整体知识工程版图中的位置
-- 按时间线了解 2026 年 agent/记忆/安全生态的事件与出处
-- 作为进入各子领域（记忆、技能、MCP、harness）的索引入口
+- 系统学习 RAG、记忆与技能系统之间的边界划分
+- 跟踪 agent 记忆/安全领域的最新研究与产品动态
+- 按阅读路径快速定位某一主题（如技能安全、长时运行 agent）
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`Agent 记忆` `RAG` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: > I analyzed 50+ awesome lists, surveys, and guides -- none of them connected the dots. RAG papers don't mention har
-> L9: The mid-September 2026 wave adds ten timeline entries — nine external plus this guide's own survival-gate result — a
+> L1: # The Map Everyone's Missing: LLM Knowledge Engineering in 2026
+> L7: > I analyzed 50+ awesome lists, surveys, and guides -- none of them connected the dots. RAG papers don't mention har
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `070b7f4e3427` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `50568bb646e4` · [字段定义](../../DATASET.md)*

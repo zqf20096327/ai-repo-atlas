@@ -2,9 +2,9 @@
 
 ⭐ 108 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/lobehub/acceptance) · [官网](https://lobehub.com/acceptance) · 组织维护
 
-**面向 Coding Agent 的开源验收测试工具：把需求变成可核验检查**
+**为 AI Agent 产出做验收测试：生成检查项并附证据报告**
 
-Acceptance 是一个供编码智能体使用的端到端验收测试技能与 CLI：用户用自然语言描述期望结果，agent 将其转化为可观测的检查项，真实运行产品（Web/CLI/Electron/macOS/iOS 模拟器），发布附带截图、录屏与日志的报告。团队可在同一链接上审阅、按区域标注问题、逐条接受或退回检查项。报告与证据发布到 LobeHub，占用账户存储；需 Node.js 22.15+ 与 LobeHub 账户，报告分享权限的细分设置尚未上线。
+面向 Agent 开发流程的验收测试工具：用户用自然语言描述预期结果，编码 Agent 将其转化为可观察的检查项，运行真实产品并生成报告，每个检查项附带截图、录像与日志。支持 Web、CLI、Electron、macOS 与 iOS Simulator 五类环境，覆盖暗色主题、多语言小屏、键盘焦点等人工检查点。报告默认本地生成于 .acceptances/ 目录，无需账号；登录 LobeHub 后可发布为团队评审链接，并可将单个检查项退回，历史反馈会进入下一轮。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Acceptance 是一个供编码智能体使用的端到端验收测试技能与 CL
 
 ## 能力要点
 
-- 把自然语言需求转化为可编辑的可观测检查项
-- 覆盖 Web/CLI/Electron/macOS/iOS 模拟器，逐步截图与录屏留证
-- 报告支持团队协作审阅、像素区域标注、逐条接受或退回
-- 兼容支持 Agent Skills 的多种编码智能体（Claude Code、Codex、Cursor 等）
+- 自然语言描述转为可编辑检查项，Agent 运行真实产品采集证据
+- 每个检查项附截图、带章节的录像与日志，支持圈选区域退回
+- 覆盖 Web/CLI/Electron/macOS/iOS Simulator 五类表面
+- 本地 report.html 无需账号即可评审，登录 LobeHub 可分享
 
 ## 适用场景
 
-- 审阅 agent 在后台或云端沙箱完成的工作，通过报告核验结果
-- 检查界面细节问题：暗色模式溢出、小屏幕换行、键盘焦点顺序
-- 团队协作验收 agent 交付的功能，逐条退回未通过项
+- 验收 AI Agent 完成的功能改动，查看截图与录像证据
+- 团队在设计/产品/工程间共享同一份报告并逐项接受或退回
+- 检查暗色模式、多语言 320px 小屏、键盘 Tab 顺序等界面问题
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: Acceptance is open-source acceptance testing for Agents. Your coding agent turns a request into observable checks, 
 > L67: Any coding agent that can load skills and drive the surface you want to check. Use it with **LobeHub, OpenClaw, Cla
+> L82: Web checks run in a browser, CLI checks in the terminal, and native checks on the desktop or in the iOS Simulator. 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `099f6a2db001` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2ca9402bfe74` · [字段定义](../../DATASET.md)*

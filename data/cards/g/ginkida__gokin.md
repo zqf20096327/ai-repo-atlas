@@ -2,9 +2,9 @@
 
 ⭐ 110 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ginkida/gokin) · [官网](https://gokin.ginkida.dev) · 个人维护
 
-**终端里的 AI 编程代理：自然语言操作代码、命令与 git**
+**终端里的开源 AI 编码 CLI：自然语言操作代码库**
 
-Go 编写的开源 CLI 编程助手，通过自然语言执行文件操作、代码搜索、shell 命令、git 工作流与任务管理，内置 59 个工具并支持 MCP。支持三种提供方：GLM（默认）、DeepSeek（经 Anthropic 兼容 API）与 Ollama（完全本地）。声称零遥测、TLS 强制、密钥自动脱敏与三级权限控制。提供 headless/JSON 输出模式用于 CI 自动化，会话支持恢复、分叉与回滚，并有 Claude SDK 风格控制帧的兼容层。安装提供一键脚本与源码构建（需 Go 1.25+）。
+用 Go 编写的终端 AI 编码代理，通过自然语言理解代码库并执行文件操作、代码搜索、shell 命令、git 工作流与任务管理。支持三种提供方：GLM（默认）、DeepSeek（经 Anthropic 兼容 API）与 Ollama（本地运行）。宣称零遥测、密钥自动脱敏、强制 TLS、沙箱与三级权限控制；内置 59 个工具、支持 MCP、5 个并行 agent 共享内存。提供交互式 TUI 与无头/CI 模式（-p/--headless），支持 json/stream-json 输出、结构化输出校验、会话持久化与 /rewind 回退。需 Go 1.25+ 从源码构建或用安装脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Go 编写的开源 CLI 编程助手，通过自然语言执行文件操作、代
 
 ## 能力要点
 
-- 三种提供方统一接口：GLM（默认）/DeepSeek/Ollama（完全本地）
-- 59 个内置工具 + MCP 支持，5 个并行 Agent 共享内存
-- headless 模式输出 json/stream-json，支持 --json-schema 结构化输出校验
-- 会话恢复/分叉/回滚，含代码与对话的时间线还原
+- 59 个内置工具并支持 MCP 接入
+- GLM/DeepSeek/Ollama 三种提供方，Ollama 支持完全本地离线运行
+- 无头模式支持 json/stream-json 输出与 JSON Schema 结构化输出校验
+- 会话持久化、检查点回退（/rewind）与 fork 会话
 
 ## 适用场景
 
-- 在终端用自然语言改代码、跑测试、建 PR
-- 在 CI 中用单次 headless 调用做代码审查或总结
-- 通过 Ollama 在本地离线使用编程助手
+- 在终端用自然语言解释、重构和修改项目代码
+- 在 CI 脚本中无头运行测试修复或代码审查
+- 通过 Ollama 在离线环境下使用本地模型编码
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11:  AI-powered coding agent for your terminal GLM · DeepSeek · Ollama — 100% open source
 > L23: Most AI coding tools are closed-source, route your code through third-party servers, and give you zero control over
-> L25: Three providers, one interface: **GLM (default), DeepSeek** (via Anthropic-compatible APIs) and **Ollama** (fully l
+> L90: > Explain how auth works in this project
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ca24148820cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `17a760fd5a7f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/todoforai/edge) · [官网](https://todofor.ai) · 组织维护
 
-**把本机接入 TODO for AI 服务器的连接器，赋予 agent 本地操作能力**
+**将本地机器接入 TODO for AI 服务器的连接器，供 agent 执行本地操作**
 
-TODO for AI 的 Web 连接器组件：在本机运行并连接 TODO for AI 服务器，使 agent 获得 shell 执行（流式输出与 PTY）、文件读写搜索（gitignore 感知）、DOCX/XLSX/PDF 编辑、git 感知的文件变更跟踪，以及通过浏览器扩展（CDP）驱动用户自己的 Chrome/Firefox 浏览器。支持自动配置 Python venv、Node 包与原生二进制，可按需安装 gh、rg 等 CLI 工具。首次运行走设备流登录，凭据存入系统凭据存储。提供 curl 脚本、npm 与源码（Bun）三种安装方式，预编译二进制覆盖 Windows/macOS/Linux。
+TODO for AI 的本地 Web 连接器：将用户机器接入 TODO for AI 服务器，为其中的 TODO 提供本地 shell、文件系统与浏览器访问能力。功能覆盖流式 shell 执行（含 PTY）、文件读写搜索、DOCX/XLSX/PDF 编辑、git 感知的文件变更跟踪、自动配置 Python venv/Node.js 包等运行时，以及按需安装 gh、rg 等 CLI 工具。首次运行通过浏览器设备流登录，凭证存于平台凭证存储。README 声明不再提供下载，仅保留给既有安装与开发。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ TODO for AI 的 Web 连接器组件：在本机运行并连接 TODO for AI 服�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@ TODO for AI 的 Web 连接器组件：在本机运行并连接 TODO for AI 服�
 
 ## 能力要点
 
-- Shell 执行（流式输出、PTY 支持中断与 stdin）与文件系统操作
-- DOCX/XLSX/PDF 读写编辑
-- 通过 TODOforAI 扩展以 CDP 驱动用户自己的 Chrome/Firefox 浏览器
-- 自动配置 Python venv/Node 包，按需安装 gh、rg、supabase 等 CLI 工具
+- 流式 shell 执行（PTY、中断、stdin）与文件系统读写搜索
+- DOCX/XLSX/PDF 文档读取与编辑
+- 自动配置 Python venv、Node.js 包与原生二进制运行时
+- 通过浏览器扩展以 CDP 驱动用户自己的浏览器
 
 ## 适用场景
 
-- 让 TODO for AI 的 agent 在本机执行命令与编辑文档
-- 让 agent 操控我自己的浏览器完成任务
-- 为 agent 提供本地文件系统与 git 感知的工作区访问
+- 让 TODO for AI 的 agent 在本地执行 shell 命令与文件操作
+- agent 编辑本地 DOCX/XLSX 文档
+- 通过浏览器扩展让 agent 操作用户浏览器
 
 ## 场景标签
 
-`浏览器自动化` `Agent 框架` · 领域:Agent 开发
+`浏览器自动化` `编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: The **Web connector** for TODO for AI — connects your machine to the TODO for AI server and gives TODOs shell, file,
-> L52: - **Shell** — execute commands with streaming output and PTY (interrupt, stdin)
+> L5: > **Edge is no longer offered as a download.** To connect your computer to TODO for AI, use the Bridge or one of the
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d37a0d8b4382` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `f932b6906c55` · [字段定义](../../DATASET.md)*

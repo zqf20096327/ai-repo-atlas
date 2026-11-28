@@ -2,9 +2,9 @@
 
 ⭐ 105 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/AI-Hypercomputer/tpu-codesign) · [官网](https://ai-hypercomputer.github.io/tpu-codesign/) · 组织维护
 
-**面向 Google Cloud TPU 的模型架构设计与优化指南（在线书籍）**
+**面向 TPU 用户的模型架构设计与优化指南文档**
 
-由 AI-Hypercomputer（Google）维护的活文档/在线书籍：提供基于硬件事实的模型架构设计原则（13 条）、MoE 协同设计模式（如 LatentMoE、共享专家）、低精度数值规则（FP8 block size 等）、并行性与系统映射指南，以及约 100B 参数 Ironwood LatentMoE 参考配置。面向在 TPU v7x（Ironwood）及后续代际上训练和推理 LLM/MoE 的工程与研究人员。站点由 docs/ 下 Markdown 经 Material for MkDocs 构建，可本地预览。
+Google 维护的在线指南，提供面向 Google Cloud TPU（Ironwood/TPU v7x 等）训练与服务 LLM/MoE 的硬件相关设计原则：13 条 shape 规则与架构原则、MoE 协同设计模式、低精度数值规则、并行策略与系统映射，含约 100B LatentMoE 参考配置与 XProf 诊断清单。文档以 MkDocs 站点、单页 Markdown 和章节形式分发，属知识性资料而非可运行软件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 13 条硬件导向设计原则，含每章质量风险分级
-- 覆盖 MoE 协同设计、FP8 低精度数值、并行性映射（D2D/ICI torus/DCN）
-- 提供约 100B 参数 Ironwood LatentMoE 参考配置与 XProf 诊断清单
-- 以在线书籍/博客与单页 Markdown 两种形式提供
+- 13 条硬件相关设计原则，覆盖 shape 规则、架构选择与并行映射
+- MoE 协同设计模式与 FP8 等低精度数值规则
+- 提供约 100B Ironwood LatentMoE 参考配置与 6-signal XProf 诊断清单
+- 包含 Trillium (TPU v6e) 与 Ironwood 对照说明
 
 ## 适用场景
 
-- 在 Google Cloud TPU 上设计或改造 LLM/MoE 架构时查阅设计原则
-- 训练/推理部署前核对低精度数值与并行策略选择
-- 按 6 信号 XProf 清单排查 TPU 性能问题
+- 在 TPU 上设计或调整 LLM/MoE 架构时查阅硬件适配原则
+- 为 TPU 训练与服务选择并行策略与低精度方案
+- 按诊断清单排查 TPU 上的性能问题
 
 ## 场景标签
 
-`模型训练` `模型量化` `教程课程` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Google designed TPUs from the ground up for machine learning efficiency and performance per total cost of ownership 
-> L7: * **Online Book & Blog:** <https://ai-hypercomputer.github.io/tpu-codesign/>
-> L25: The book and blog are built from the Markdown files in `docs/` using Material for MkDocs:
+> L10: ## Chapters
+> L26: The book and blog are built from the Markdown files in `docs/` using Material for MkDocs:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1906566decfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `6cfb18ad9eb1` · [字段定义](../../DATASET.md)*

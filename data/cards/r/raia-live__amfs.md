@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/raia-live/amfs) · [官网](https://www.sense-lab.ai) · 组织维护
 
-**AI agent 的递归自我改进引擎：每次运行产出经验供下次运行使用**
+**给 AI agent 提供跨运行自我改进的记忆与经验引擎**
 
-面向 AI agent 开发者的记忆与学习引擎：每次运行记录决策轨迹（请求、依赖、动作、结果），运行结束后按结果调整各条目的置信度，下一次运行前返回简报与动作建议（act/explore/escalate）。条目带证据状态（untested/validated/contested/discredited）与按时间、类型、结果、读取频率衰减的置信度。存储支持文件系统（零配置）、Postgres+pgvector、S3；提供 Python/TypeScript SDK、40 工具的 MCP 服务器、HTTP 服务器与 Docker 部署。改进限定于运行时简报与先验，非开放式能力增长；完整回路需 Postgres 与 Cortex worker。
+原名 AMFS 的 Agent Memory File System，现称 SenseLab：为 AI agent 记录每次运行的决策轨迹，按结果对所依赖的知识做置信度升降与衰减，下次运行返回 briefing 与行动建议（act/explore/escalate）。提供文件系统/Postgres/S3 存储适配器、40 工具的 MCP 服务器、REST API、CLI 与 Python/TypeScript SDK，并带 CrewAI、LangGraph、LangChain、AutoGen 等框架集成。本地模式零配置，团队模式可用自托管服务器（Postgres+pgvector）；Apache 2.0，TypeScript SDK 为 BUSL 1.1。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 决策轨迹记录与 record_attempt() 区分失败/恢复归因
-- briefing()/retrieve() 混合检索返回动作建议与 regime shift 检测
-- 四类条目（fact/belief/experience/procedure）与四信号置信度衰减
-- MCP 服务器 40 工具、REST API、CLI、Docker 镜像，多框架集成钩子
+- 决策轨迹按结果更新置信度，区分 untested/validated/contested/discredited 状态
+- 自动生成对比教训（X 失败、Y 有效）与 regime shift 检测
+- 支持文件系统、Postgres+pgvector、S3 三种存储后端，改环境变量即可切换
+- MCP 服务器 40 个工具、HTTP REST API、CLI 与双语言 SDK
 
 ## 适用场景
 
-- 让部署/运维类 agent 不重复踩同样的坑
-- 为编码 agent（Cursor/Claude Code 等）通过 MCP 提供经验记忆
-- 团队多 agent 共享自托管的知识与简报服务
+- 让部署类 agent 不再重复上周失败过的操作
+- 多 agent 团队共享同一份经验知识库
+- 为后续微调导出带结果的监督样本轨迹
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L104:  Agents over MCP, frameworks and SDKs on top; the engine in the middle with record, recall and learn; filesystem, 
-> L149: |`amfs-integrations-strands`, `-crewai`, `-langgraph`, `-langchain`, `-autogen`|Framework hooks. See Strands and C
 > L3:  The recursive self-improvement engine for AI agents
+> L32: This repo is that engine, open source. It runs on a laptop with zero setup, or on your own Postgres for a team of a
+> L143: |`amfs-mcp-server`|MCP server for coding agents and desktop clients. stdio by default, `--transport http` too.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `478acf098dd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f655b0c96d57` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 90 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](agentduel.com) · 组织维护
 
-**双编码代理盲战对局的桌面应用：一个提示词，用户投票选优**
+**让两个编码 Agent 同题对战、由用户投票选优的桌面应用**
 
-基于 Paseo 的 Electron 桌面应用：在隔离的本地 worktree 中让两个匿名编码代理处理同一提示词，用户对比结果并投 A、B 或平局，胜出的结果作为聊天历史继续。模型从池中随机抽取，投票后才揭示身份；官方下载经其闭源云服务与 OpenRouter 调用模型，需邮箱注册；本地开发可用 BYOK 模式跑自己的 OpenRouter key。执行与 SQLite 历史均留在本机。
+Electron 桌面应用：用户提交一次编码任务，随机抽取两个模型在各自仓库副本中执行，随后查看差异摘要、变更文件并预览两个版本，在模型名未揭晓前投票保留其一或判平，胜出结果应用到本地仓库。执行全部在本地（本地 daemon 与 Arena 运行时），模型调用经官方云服务转发 OpenRouter，或 BYOK 构建直连；历史记录存于本地 SQLite。基于 Paseo 分叉，捆绑引擎源自 OpenCode 分叉，AGPL-3.0-or-later 许可。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 两个匿名编码代理在同一提示词上对局，投票后揭示模型身份
-- 隔离本地 worktree 执行，SQLite 记录历史与产物
-- 官方下载含托管云服务模式，本地开发支持 BYOK 自带 OpenRouter key
-- 投票选中的结果延续为聊天历史并写入仓库
+- 盲测对战机制：投票前不揭晓模型名，消除标识偏差
+- 两个 Agent 各自在仓库独立副本中执行，胜出结果直接合入
+- 官方下载含推理服务，BYOK 构建可用自有 OpenRouter key 本地运行
+- Arena 历史以 SQLite 存储在本地桌面端
 
 ## 适用场景
 
-- 对比不同模型在同一编码任务上的表现
-- 以盲测投票方式挑选心仪的编码代理
-- 本地隔离环境中运行代理对局并保留历史
+- 对同一编码任务对比两个模型的实现并选用更好的版本
+- 为自己常用的编码模型积累人工投票评价
+- 本地开发环境中用自己的 API key 运行 Agent 对战
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: Agent Duel runs two blinded coding agents against one prompt in isolated local
-> L109: - `arena-backend/packages/arena-service` — battle routes (model draw, model proxy,
+> L52: See leaderboard for model performance
+> L140: Agent Duel adds blinded coding-agent battles, side-by-side comparison, and voting that carries the selected result
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `87021d3c28e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `43df7ecd0cad` · [字段定义](../../DATASET.md)*

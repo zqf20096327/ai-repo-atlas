@@ -2,15 +2,15 @@
 
 ⭐ 102 · Python · 推送 2026-11-27 · [GitHub](https://github.com/Francis1998/agentic-career-search) · [官网](https://github.com/Francis1998/agentic-career-search#why-this-exists) · 个人维护
 
-**自主求职发现的 AI agent 编排引擎：可解释决策与运行管控**
+**求职者用的职位发现后端：119 个 ATS 适配器、可解释评分、定时刷新与简历匹配**
 
-基于 Python 3.11+ 与 FastAPI 的 AI-agent 后端，用于自主职位发现、排序与求职流程管理。核心机制包括带理由追踪的确定性决策引擎、状态机式运行生命周期与持久事件日志、外部集成的工具/适配器抽象、超时与取消等安全控制，以及多 LLM 提供商的可选增强（LLM 不可用时回退到确定性基线）。求职功能以 HITL 草稿为主：申请草稿、面试准备、薪资区间估算、跨源去重、ATS 关键词覆盖等数十项服务，明确不自动提交申请或发送消息。
+以 FastAPI 后端形式提供的职位发现服务：通过 119 个 ATS 与招聘板适配器（Greenhouse、Lever、Workday、Ashby、SmartRecruiters、schema.org JSON-LD）抓取公开职位，每个职位存有确定性评分、匹配词与决策轨迹；提供搜索、CSV/JSONL/Atom 导出、年薪化薪资过滤、简历-职位匹配（简历不落盘）、申请状态跟踪、cron/间隔定时调度，以及只读 MCP 服务器供 AI 助手查询。确定性核心可离线运行，LLM 摘要为可选增强。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 确定性决策引擎输出评分与理由追踪
-- 状态机运行生命周期与持久事件日志支持回放式排障
-- 多 LLM 提供商可选增强，故障时回退确定性基线
-- 数十项 HITL 求职服务（申请草稿/面试准备/薪资估算/跨源去重），不自动提交或发送
+- 119 个 ATS/招聘板适配器与跨板去重
+- 每个职位带确定性评分与决策轨迹（matched terms、rationale、plan steps）
+- 只读 MCP 服务器提供 11 个工具，接入 Claude Desktop/Code、VS Code、Cursor
+- 简历-职位匹配使用 254 技能别名词库，简历不存储
 
 ## 适用场景
 
-- 运行可解释、可审计的自主职位发现流水线
-- 跨多个招聘来源聚合职位并做模糊去重
-- 生成需人工审阅的申请草稿、外联邮件与面试准备材料
-- 离线跟踪申请阶段、offer 截止日与谈判要点
+- 从多个招聘板聚合职位并按可解释评分筛选
+- 定时调度保持职位流新鲜并订阅 Atom feed
+- 用简历文本对职位流排序并查看匹配/缺失技能
+- 跟踪从 saved 到 offer 的申请流水线
 
 ## 场景标签
 
-`Agent 框架` `AI 写作` · 领域:Agent 开发
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: AI-agent backend for autonomous job discovery, explainable decisions, and production-style operations.
-> L73: - optional LLM enrichment via multiple providers,
+> L5: **An agentic job-discovery backend that explains every decision.** Point it at public
+> L30: - **can't be asked about** → a read-only MCP server lets Claude Desktop, Claude Code,
+> L165: |Sources|119 adapters (ATS, job boards, vendor-neutral JSON-LD) behind one `CareerSourceAdapter` contract|Supporte
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `9cea12e7343a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a66934ee73d6` · [字段定义](../../DATASET.md)*

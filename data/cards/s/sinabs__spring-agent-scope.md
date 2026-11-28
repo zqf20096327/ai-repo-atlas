@@ -2,9 +2,9 @@
 
 ⭐ 100 · Java · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
 
-**给 Java 开发者的 Spring Boot agent 服务脚手架：多轮对话、会话隔离**
+**基于 AgentScope Java 2.0 的 Spring Boot agent 服务工程实践项目**
 
-基于 Spring Boot 4 与 AgentScope Java 2.0、JDK 25 的单体 agent 服务工程（Yoke）：提供 /api/chat 多轮对话端点与 /api/chat/stream 的 AG-UI 协议 SSE 流式端点；每个请求构建临时 HarnessAgent 并在结束后关闭，会话历史按 (userId, sessionId) 隔离存于 Redis，支持压缩与重启存活。内置天气、计算器、检索等工具与两个子 agent，模型通过官方 starter 接入 OpenAI 兼容 API、Anthropic、Gemini 与 Ollama。暂无身份认证，同会话并发请求未串行化，也未经负载测试。运行需 JDK 25 与 Docker（本地 Redis）。
+Yoke 是友客AI的开源项目，以逐课方式把 AgentScope Java V2 集成进 Spring Boot，解决多轮会话的真实工程问题：每次请求构建临时 agent 并在用后关闭，会话历史存 Redis 按 (userId, sessionId) 隔离、跨重启保留并自动压缩；提供 SSE 流式端点（AG-UI 协议）、内置工具与知识库检索工具、MCP 接入，以及默认关闭的 A2A/Nacos 互操作。当前无认证，userId 由调用方自报，同会话并发请求未做串行化。需 JDK 25 与 Docker。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每请求临时 agent + Redis 按会话隔离存储历史，重启存活、副本共享
-- POST /api/chat 与 AG-UI 协议的 SSE 流式端点，流式输出推理过程
-- 模型接入 OpenAI 兼容 API（DashScope/DeepSeek）、Anthropic、Gemini、Ollama，切换仅需改依赖与配置
-- 内置工具（天气/计算器/检索/子 agent）与 HTTP MCP 服务器接入，无文件/shell/web 工具
+- 每请求临时 agent + Redis 会话历史（隔离、共享、自动压缩）
+- POST /api/chat/stream 以 AG-UI 协议经 SSE 推送推理过程
+- 工具、知识库检索（带稳定引文 id）、外部 MCP、两个子 agent
+- 模型经 AgentScope 官方 starter 接入 OpenAI 兼容 API、Anthropic、Gemini、Ollama
 
 ## 适用场景
 
-- 以 Spring Boot 工程为起点搭建可对外的多轮对话 agent 服务
-- 学习 AgentScope Java V2 在真实工程中的分层与会话管理决策
-- 通过 AG-UI 协议接入前端做流式推理展示
+- 学习如何把 AgentScope Java 集成到生产级 Spring Boot 服务
+- 搭建带会话隔离与流式输出的多轮对话 agent 服务
+- 参考多副本部署下会话历史存 Redis 的实现方案
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`聊天机器人` `教程课程` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L14: **Yoke** · AgentHarness: a monolithic agent service built on Spring Boot and AgentScope Java (V2).
-> L18: Yoke is an open-source project of 友客AI (YouKe AI). We read the AgentScope Java V2 and Spring source code together a
-> L31: - Models are plugged in through the official AgentScope starters: OpenAI-compatible APIs (works with DashScope, Dee
+> L29: - Every request builds a temporary `HarnessAgent` and closes it afterwards. Conversation history lives in Redis, so
+> L32: - Models are plugged in through the official AgentScope starters: OpenAI-compatible APIs (works with DashScope, Dee
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `1192a873aac1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e3c5965e5291` · [字段定义](../../DATASET.md)*

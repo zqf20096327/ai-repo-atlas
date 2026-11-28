@@ -2,9 +2,9 @@
 
 ⭐ 96 · HTML · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/heng1234/claude-web) · 个人维护 · 中文 README
 
-**Claude Code CLI 的本地 Web 界面，支持多会话与工具可视化**
+**给 Claude Code CLI 提供本地 Web 界面的开发者工作台**
 
-Claude Code 的本地 GUI 包装器：Code 模式经 Claude Agent SDK 原生持久会话（Node bridge），普通聊天沿用 claude CLI 路径，通过 SSE 展示回答、工具执行、思考状态与文件改动。功能覆盖图片/文档输入、代码工作区（Git 分支、Project Map、Worktrees、checkpoint 回滚、Agent Loop）、MCP 连接器目录（密钥本机加密）、会话管理与导入 CLI 历史、Chrome MV3 侧栏插件。需 Python 3.9+（Code 模式需 Node.js 18+）与已有 Claude Code 登录凭据；数据存本机，不接触 Anthropic API Key。
+CCW Desk（原 Claude Code Web）为 Claude Code CLI 提供本地 Web 界面，前端经 SSE 展示回答流、工具执行、思考状态与文件改动。Code 模式通过 Claude Agent SDK 与常驻 Node bridge 持有原生持久会话，沿用 Session ID、Hooks、MCP 与自动 compact；普通聊天走 `claude` CLI 路径。支持 Git checkpoint 回滚、断线续跑、MCP 连接器一键目录、局域网/公网访问码认证与 Chrome MV3 插件。需 Python 3.9+ 与 Node.js 18+，依赖本机 Claude Code 登录凭据，无容器沙盒。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Claude Code 的本地 GUI 包装器：Code 模式经 Claude Agent SDK 原生持�
 
 ## 能力要点
 
-- Code 模式使用 Claude Agent SDK 原生持久会话，普通聊天走 claude CLI 路径
-- 代码工作区含 Git checkpoint 回滚、Project Map、Worktrees、Agent Loop 预算控制
-- 内置分类 MCP 连接器目录，密钥用本机主密钥加密存储
-- Chrome MV3 Side Panel 插件可读取当前页并转入完整会话
+- Code 模式经 Claude Agent SDK 原生持久会话，支持分叉、checkpoint 回退与断线续跑
+- Bash/Read/Write/Edit 等工具执行可视化与文件改动 diff 查看
+- 内置 MCP 连接器目录（GitHub/Notion/Postgres 等）与密钥本机加密保存
+- 手机端访问码/Authenticator 设备认证与 Chrome MV3 Side Panel 插件
 
 ## 适用场景
 
-- 在浏览器或手机上使用本机 Claude Code 会话
-- 代码开发中查看工具执行进度、文件 diff 并做 checkpoint 回滚
-- 导入并继续 ~/.claude/projects/ 中的 CLI 历史会话
-- 通过 MCP 连接器接入 GitHub、Notion、Sentry 等服务
+- 在浏览器里管理多个 Claude Code 会话并查看工具执行过程
+- 需要回滚 AI 文件改动时用 Git checkpoint 做事务式恢复
+- 在手机上通过局域网访问本机 Claude Code 会话
+- 为 Claude Code 安装与启停 Skills、Agents、MCP 等扩展
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: Claude Code Web 2.0 是 Claude Code 的本地 Web 界面。Code 模式使用 Claude Agent SDK 原生持久会话，普通聊天保留 `claude` CLI 路径；两种 runtime 有严格
-> L15: > 🔒 **隐私说明**：本工具只是 `claude` CLI 的本地 GUI 包装器，不上传任何数据到第三方服务。所有对话、图片、会话历史都存在本机 `history/` `uploads/` `claude-web.db` 中
-> L125: 1. Python 3.9+
+> L8: **Claude Code 的本地可视化工作台。**
+> L10: CCW Desk（原 Claude Code Web）是 Claude Code 的本地 Web 界面。Code 模式使用 Claude Agent SDK 原生持久会话，普通聊天保留 `claude` CLI 路径；两种 run
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `060ebe7c1dce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8f2e2aa08ee5` · [字段定义](../../DATASET.md)*

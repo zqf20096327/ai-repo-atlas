@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chase-manning/ai-hedge-fund) · 个人维护
 
-**每4小时由Claude提案、确定性代码执行的多资产AI交易基金**
+**公开运行的 AI 交易实验：Claude 提案，代码执行**
 
-一个固定工作流的多资产交易基金：调度器每4小时对11个市场（美股指数、大盘股、黄金、原油、美元/日元、比特币、以太坊）取快照，调用Claude生成目标权重、24小时概率、止损与做空论点，再经确定性风险门控（仓位、总/净敞口、回撤、停损限制）后由代码执行下单，模型本身不下单。全程输入、推理摘要、订单与成本均记日志并发布到公开仪表盘。支持paper/testnet/live三档模式，默认离线假模型路径无需API key，主网交易需显式开启FUND_ALLOW_MAINNET。作者声明这是实验而非投资建议，无回测，仅有前向实盘记录。
+开源 Python 项目，在 Hyperliquid 的 11 个永续合约市场公开运行交易基金。每个 4 小时周期由 Claude 提出目标权重、24 小时涨跌概率、止损与论点，再经确定性风险闸门约束后执行；模型从不下单。所有输入、决策、推理摘要、订单与成本记录并发布到 git 分支与静态仪表盘。仅做前向评估，不做回测，实盘上限 1,000 美元，默认需人工确认。安装使用 uv 与 Python 3.13。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Claude提议目标权重与论点、确定性风险门控与代码下单的分工机制
-- 全部决策、订单、成本记日志并发布到公开dashboard（前向-only评估，无回测）
-- 离线FakeClaude路径无需API key即可paper运行（基于20日均线固定规则）
-- 多层安全：专用钱包、不可提现agent key、净值上限、回撤自动平仓、主网默认关闭
+- Claude 提出交易提案，确定性风险闸门负责下单（模型从不直接发单）
+- 所有决策、推理与成本记录并公开发布，含 Brier 评分与校准
+- 多层安全：专用钱包、不可提现 agent key、1,000 美元实盘上限、20% 回撤熔断
+- 支持 --fake-llm 离线模式与纸面账户，无需 API key 即可运行
 
 ## 适用场景
 
-- 研究LLM在真实多资产交易中的前向表现（含成本与Brier评分）
-- 观察'模型提案+代码执行+风险门控'的自动交易架构实现
-- 在paper或testnet模式下复现完整交易周期与评分流程
+- 以纸面模式模拟观察 AI 交易决策流程
+- 在 Hyperliquid 上以小额资金运行公开交易实验
+- 查看公开仪表盘上每个周期的模型提案与执行记录
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: - Asks Claude for a target weight, a 24 hour probability, a stop and a short thesis for every market.
+> L3: An open-source Python experiment that runs a trading fund in public across 11 perpetual futures markets. Claude prop
+> L15: - Asks Claude for a target weight, the probability the price is higher in 24 hours, a stop and a short thesis for e
 > L16: - Passes that proposal through a deterministic risk gate. The model never sends an order.
-> L35:     D --> C[Claude<br/>targets, forecasts, theses]
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5526f4d8a4ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `559d73259cc4` · [字段定义](../../DATASET.md)*

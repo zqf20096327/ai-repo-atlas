@@ -1,10 +1,10 @@
 # makethisbetter/makethisbetter-js
 
-⭐ 97 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/makethisbetter/makethisbetter-js) · [官网](https://makethisbetter.dev) · 组织维护
+⭐ 97 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/makethisbetter/makethisbetter-js) · [官网](https://makethisbetter.dev) · 个人维护
 
-**带标注截图与 AI 分诊的用户反馈挂件 SDK**
+**给 Web 应用嵌入截图标注反馈组件并生成 AI 分诊任务**
 
-面向 Web 应用的前端反馈组件（npm/CDN 引入）：用户两步提交带标注截图、控制台错误、DOM 状态与浏览器信息的反馈，SDK 自动捕获元素选择器、错误位置等上下文，支持最长 60 秒的 rrweb 交互回放（不录屏不录音，凭据类敏感数据强制过滤），并基于暴怒点击、死点击、表单失败等信号主动邀请反馈。提交前 AI 助手可追问一个问题澄清需求，云端 AI 分诊将反馈转为结构化任务供 Claude Code、Cursor、Codex 等编码 agent 接手；Widget 也支持自建后端（此路径不含 AI 分诊）。内置 7 种语言、三级身份验证（匿名/JWT/动态 JWT）。
+面向用 AI agent 交付 Web 产品的团队：在页面嵌入两行代码后，用户可对问题元素做标注截图、录制约 60 秒 rrweb 交互回放并附评论提交；SDK 自动收集控制台错误、DOM 状态、浏览器信息与挫败感信号（狂点、死链、表单失败等），提交前可由 AI 追问一次澄清。支持 7 种语言、JWT 身份验证、敏感数据固定过滤，可对接自建后端；AI 分诊、看板与 GitHub/Linear 同步由云端平台提供。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 标注截图 + 控制台错误 + DOM 状态 + 元素选择器的两步反馈提交
-- 最长 60 秒 rrweb 交互回放，凭据类敏感数据固定过滤且不可关闭
-- 6 种挫败信号检测（暴怒点击/死点击/错误页等）主动邀请反馈
-- AI 分诊输出结构化任务，供 Claude Code/Cursor/Codex 编码 agent 接手
-- 支持自建后端（Self-Hosting API）与 7 种内置语言
+- 元素标注截图与 rrweb 交互回放（≤60 秒，凭证固定过滤，不可通过配置关闭）
+- 6 类挫败感信号检测并主动弹出反馈入口
+- AI 分诊将反馈转为结构化任务供 Claude Code/Cursor/Codex 领取
+- 支持 React/Vue/Astro/Rails/静态站点与自建后端对接
 
 ## 适用场景
 
-- 在 Web 应用中收集带标注截图与回放的用户反馈
-- 让用户报障直接流转为编码 agent 可处理的任务
-- 检测用户挫败信号并主动触发反馈收集
-- 自托管反馈后端并接入自有看板流程
+- 让用户用截图标注报告线上 bug
+- 把用户反馈自动转成编码 agent 可执行的任务
+- 检测用户挫败行为并主动收集反馈
+- 自托管时按规范实现后端接收提交
 
 ## 场景标签
 
- · 领域:开发者工具/用户反馈
+ · 领域:开发工具/用户反馈
 
 ## 证据(README 行号)
 
+> L5:  Feedback widget with screenshots, annotations, and AI triage.
 > L20: This widget gives your users a way to report exactly what went wrong — annotated screenshot, console errors, DOM st
-> L326: The cloud platform at makethisbetter.dev adds AI triage, dashboard, GitHub/Linear sync, and email notifications on
+> L334: The cloud platform at makethisbetter.dev adds AI triage, dashboard, GitHub/Linear sync, and email notifications on
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `dfbf9ec9ab28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `329f25bdf715` · [字段定义](../../DATASET.md)*

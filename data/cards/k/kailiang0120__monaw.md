@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护
 
-**Windows 开源 AI 桌面助手：聊天驱动文件、命令与浏览器自动化**
+**Windows 桌面 AI 代理：文件、浏览器与桌面自动化**
 
-基于 Electron + React + Python(FastAPI) 的 Windows 桌面 AI 助手，面向终端用户。聊天界面连接一个自定义 agent 循环（更新上下文→调用模型→授权→执行→观察），可读写文件、运行 shell 命令、通过 Chrome DevTools MCP 控制用户 Chrome、用 pywinauto 控制 Windows 应用，并支持 MCP 工具接入、定时任务与 Telegram 远程下发。模型接入三通道：OpenAI API（Responses API）、ChatGPT 账号登录（Codex SDK）、Google Gemini API。数据与记忆存于本地（SQLite/Markdown），API key 经 Electron safeStorage 加密。仅支持 Windows 10/11，macOS 未测试；通过 clone 源码加 setup.bat/start.bat 运行，暂不接受外部贡献。
+基于 Electron + Python 后端的 Windows 桌面 AI 助手应用：读写项目文件、运行 shell 命令、经 Chrome 扩展自动化浏览器、用 pywinauto 操作 Windows 应用。模型连接支持 ChatGPT 账号登录、OpenAI API key、Google Gemini API key 三种方式；支持 MCP 工具接入、任务调度、Telegram 远程下发、四级权限与沙箱设置。数据本地存储，密钥经 Windows 数据保护加密。仅提供 Windows x64 安装包，安装包未签名，macOS/Linux 构建不可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- agent 循环（上下文→模型→授权→执行→观察）带审批模式与沙箱策略
-- 三种模型通道：OpenAI API / ChatGPT 账号（Codex SDK）/ Gemini API
-- 本地优先存储：SQLite 会话、Markdown 记忆、safeStorage 加密密钥
-- MCP 工具（stdio/Streamable HTTP）、定时任务、Telegram 远程任务
+- 文件/浏览器/Windows 桌面三类自动化：shell 命令、Chrome 扩展、pywinauto
+- 三种模型接入：ChatGPT 账号登录、OpenAI API、Gemini API，可在聊天框切换
+- MCP 工具（stdio 与 Streamable HTTP）、任务调度、Telegram 远程任务
+- Default/Full Access/Auto Review/Custom 四级权限与独立沙箱设置，本地存储与密钥加密
 
 ## 适用场景
 
-- 用对话让 AI 读写项目文件、跑命令、操作 Windows 应用
-- 自动化操作自己的 Chrome 浏览器完成网页任务
-- 通过 Telegram 远程下发并接收 agent 任务结果
-- 设置定时任务让 agent 周期性执行工作
+- 自动化日常桌面任务并跨工具连接在一个聊天入口
+- 让代理读写项目文件并审查 Git 跟踪的改动
+- 通过 Chrome 扩展自动化浏览器操作
+- 通过 Telegram 远程下发任务并接收结果
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: **An open-source AI desktop assistant for Windows, built with Electron, React, and Python.**
-> L7: Monaw connects a chat interface to an agent that can work with project files, run commands, automate Chrome and Wind
-> L9: The application runs on your PC. Chat history, settings, memory, and artifacts are stored locally; model requests go
+> L5:  Your AI assistant for files, browsers, and Windows apps.
+> L31: |**Choose your model**|Connect an OpenAI API key, sign in with your ChatGPT account, or use a Google Gemini API key
+> L173: |Agent orchestration|A **custom Python runtime and turn loop** assemble prompts, call models, authorize actions, e
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `287a2c286845` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fc72dd23fed3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/bkuan001/halo-record) · [官网](https://pypi.org/project/halo-record/) · 个人维护
 
-**给 AI agent 运维者：哈希链防篡改审计日志与可自验报告**
+**为 AI agent 生成防篡改审计记录的 Python 库**
 
-面向部署 AI agent 的团队：以零依赖的 Python 包（另有 TypeScript 包）在工具调用、模型调用、数据访问等边界处捕获动作，生成追加式哈希链 Runtime Record（JSONL），并渲染为 Runtime Report HTML 页面——读者浏览器内重算哈希链验证，也可用 halo verify 命令独立核验。记录格式开放，本包为参考实现，含 recorder、verifier、witness client 与 report server。提供 LangChain/LangGraph、MCP、OpenTelemetry GenAI、Claude Code/Codex hook、网关日志等多条接入路径。限制（LIMITS.md 自述）：链本身仅对操作者以外各方防篡改，需外部 checkpoint 才能证明记录未被删除，且不能证明全部动作均被捕获。
+以哈希链的 Runtime Record 记录 agent 的工具调用、模型调用、数据访问与审批动作，支持追加写入；HTML Runtime Report 在读者浏览器中重算哈希链以校验记录未被改动，另有 `halo verify` 命令直接校验 JSONL。零运行时依赖、仅标准库，可选 witness 检查点与 RFC 3161 时间戳。提供原生 recorder、MCP 拦截器、LangChain 回调、OTel 适配等接入路径，记录内容做密钥/PII 掩码摘要。作者注明哈希链不能证明所有动作都被捕获。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 零运行时依赖，pip 仅安装一个包，约 8,700 行代码
-- 哈希链记录 + 浏览器内重验的 Runtime Report + halo verify 独立核验
-- 可选外部 witness checkpoint、RFC 3161 时间戳等四个 opt-in 网络调用
-- 记录级 verification 块可封存 guardrail/policy 判定（allowed/blocked/modified/unverified）
+- 哈希链 Runtime Record：任何持检查点方可验证记录未被改动
+- Runtime Report 在浏览器端重算哈希链，`halo verify` 可独立校验 JSONL
+- 零运行时依赖（仅标准库），默认无网络调用
+- 接入路径覆盖 MCP、LangChain/LangGraph、OpenTelemetry GenAI spans、网关日志
 
 ## 适用场景
 
-- 向客户安全团队提供可自行验证的 agent 行为报告
-- 满足 ISO 42001、EU AI Act 记录保留类的审计合规要求
-- 对 Claude Code / Codex 等编码 agent 的每次工具调用留痕
+- 客户安全团队质询“agent 对我们的数据做了什么”时提供可自查的报告
+- 对照 ISO 42001、EU AI Act 记录条款准备审计材料
+- 为自家 agent 的工具调用留存防篡改日志
 
 ## 场景标签
 
-`网络安全` `LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Tamper-evident **audit trails for AI agents** — hash-chained Runtime Records, rendered as a Runtime Report your cust
-> L9: The record format is open and free to implement. This package is the reference implementation: recorder, verifier, w
-> L122: |Native recorder (`from halo_record import trace`)|OpenTelemetry GenAI spans|
+> L13: The record format is open and free to implement. This package is the reference implementation: recorder, verifier, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0554b7eb39ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `62ef62fe37d0` · [字段定义](../../DATASET.md)*

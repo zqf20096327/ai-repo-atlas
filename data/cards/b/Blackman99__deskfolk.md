@@ -2,34 +2,35 @@
 
 ⭐ 103 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
 
-**本地优先的桌面多智能体委托应用：交活、走人、回来看结果**
+**面向个人用户的多 Bot 桌面 Agent 工作台，任务托管与结果回看**
 
-运行在 macOS（Windows 预览版）的桌面应用，把多日多步任务以工单形式交给多个 Bot（Producer 负责拆票分派，制作者与审阅者分工），支持在应用内播放、阅读、批注产出文件；Bot 声称完成时应用先执行检查与评审再交付。无需 API key：可复用本机已登录的 Claude Code、Codex、Grok 等编码 agent 或任意 ACP agent，也可连接 OpenAI、Anthropic、DeepSeek、Qwen、Ollama、LM Studio 等模型源。带权限模式、可随时叫停、复盘改进与手机端查看。Rust + SvelteKit 构建，MIT 许可。
+开源桌面应用（Rust + Svelte，Bun 生态），用户把任务交给 Bot 完成，无需 API key 即可复用本机已登录的 Claude Code、Codex、Grok、OpenCode、Antigravity、ZCode 或任意 ACP agent，也可接入 OpenAI、Anthropic、DeepSeek、Qwen、Ollama、LM Studio、llama.cpp 等地址或本地运行时。机制包括按 job/ticket 组织文件、权限模式先询问、完成定义（检查、评审、用户确认）、任务地图回放与手机端查看。平台为 macOS、Windows 与 Linux（preview）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以工单（ticket）组织多日多步任务，制作者/审阅者分工
-- 复用本机已登录的编码 agent（Claude Code/Codex/Grok 等）或任意 ACP agent，无需 API key
-- 完成需通过检查、评审与用户确认；支持权限模式与随时叫停
-- 产出的文件（含影片）在应用内播放、阅读与批注
+- 无需 API key，复用本机已登录的 CLI agent 或任意 ACP agent
+- 按 job/ticket 组织文件，支持播放、阅读与批注
+- 完成的定义包含检查、评审与用户确认，说停即停
+- 任务地图按文件夹逐步回放工作过程
 
 ## 适用场景
 
-- 把多天多步骤的作业委托给本地 agent，人离开后由应用监督执行
-- 通过手机查看对话、结果与任务检查情况
-- 让多个本地已登录的编码 agent 分工协作完成一项工作
+- 把多步骤任务交给 Bot 后离开，回来查看结果
+- 在一个窗口中与 Claude Code、Codex 等进行项目会话
+- 接入 Ollama/LM Studio 等本地模型运行
+- 通过手机查看会话进度与检查结果
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11:  Files are kept by job and ticket, and played, read and annotated right in the app; every turn is on the flow, with
 > L13:  No API key needed: pick the Claude Code, Codex, Grok, OpenCode, Antigravity or ZCode you have signed in on this co
+> L22:  Platform: macOS, Windows (preview), Linux (preview)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `092eb98b9c67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `081e7b2fcebc` · [字段定义](../../DATASET.md)*

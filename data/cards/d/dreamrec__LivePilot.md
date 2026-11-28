@@ -1,10 +1,10 @@
 # dreamrec/LivePilot
 
-⭐ 104 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/dreamrec/LivePilot) · [官网](https://github.com/dreamrec/LivePilot) · 组织维护
+⭐ 104 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/dreamrec/LivePilot) · [官网](https://github.com/dreamrec/LivePilot) · 个人维护
 
-**把 AI 客户端接入 Ableton Live 12 的 MCP 服务器（474 个工具/57 个领域）**
+**把 MCP 兼容 AI 客户端接入 Ableton Live 12 进行音乐编辑的 MCP 服务器**
 
-面向音乐制作人的 MCP 服务器：通过运行在 Ableton 进程内的 Python Remote Script（TCP 9878）、可选的 Max for Live 桥（OSC/UDP）与 FastMCP 服务器，让 Claude Code、Claude Desktop、Cursor、Codex、VS Code、Windsurf 等 MCP 客户端直接操控 Live 的轨道、片段、设备、混音与自动化。内置 5,264 设备图谱、三源样本搜索引擎（含本地 Splice 目录）、自然语言到计划的 Composer 流水线、44 个语义动作及 12 个规划/评估系统（SongBrain、Taste Graph、Wonder Mode 等）。集内改动走 Ableton undo 栈，下载与安装器改动不可撤销。仅支持 Ableton Live 12+，macOS 与 Windows。
+LivePilot 通过 Remote Script 与 MCP 服务器将 AI 客户端连接到 Ableton Live 12，提供 474 个工具（57 个域），覆盖音符、编曲、乐器、效果器、机架与路由的读取与编辑；支持前后音频对比（listen_ab）、5264 条浏览器条目的设备图谱快照与 120 个富化档案。依赖 Node.js 18+、Python 3.12+ 与 Live 12；可选 Analyzer 需 Max for Live。Remote Script 同一时刻仅接受一个 TCP 客户端。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 474 个工具、57 个领域，覆盖轨道/片段/设备/混音/自动化与 Arrangement View 控制
-- 5,264 设备图谱（120 个含 YAML 声音档案）与三源样本搜索（Ableton 库/本地 Splice SQLite/文件系统）
-- Composer 将自然语言解析为 CompositionIntent 并生成工具调用计划（不自主执行）
-- SongBrain/Taste Graph/Wonder Mode 等 12 个规划与评估系统，集内改动走 Ableton undo 栈
+- 474 个工具覆盖 57 个域，控制 Live 的音符/乐器/效果/编排/路由
+- capture_audio 与 listen_ab 支持改动前后音频测量对比
+- 内置 5264 条浏览器条目快照与 120 个设备富化档案
+- 按 Live 版本划分 Core/Enhanced/Full/Collaborative 四个能力层级
 
 ## 适用场景
 
-- 用对话方式在 Ableton Live 12 中搭轨道、改混音、做编曲
-- 编辑前后对比音频频谱，保留有效版本
-- 卡壳时用 Wonder Mode 生成多个变体预览再决定
-- 让 AI 客户端搜索设备库与本地 Splice 样本再加载
+- 用自然语言让 AI 客户端编辑 Live 中的编曲与音色
+- 改动音色前用 A/B 音频对比辅助决策
+- 在机架内定位子设备参数并做调制映射
+- 发现并加载 Live 浏览器中的设备与预设
 
 ## 场景标签
 
- · 领域:音乐制作/DAW 工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: > LivePilot works with any MCP client, including Claude Code, Claude Desktop, Codex,
-> L124: **MCP Server** (`mcp_server/`) — Python FastMCP server. Validates inputs, routes commands to the Remote Script ove
-> L17:  LivePilot connects an AI client to Ableton Live 12. Sketch ideas, edit the set,
+> L17: LivePilot connects an MCP-compatible AI client to Ableton Live 12. Edit notes,
+> L112: - **MCP server:** validates requests, routes commands, runs offline analysis,
+> L49: LivePilot works with Codex, Claude Code, Cursor, VS Code, Windsurf, and other MCP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `2b91b912627a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `02ecea1d37af` · [字段定义](../../DATASET.md)*

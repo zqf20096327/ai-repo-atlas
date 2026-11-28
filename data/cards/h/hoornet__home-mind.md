@@ -2,9 +2,9 @@
 
 ⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
 
-**给智能家居用户的带认知记忆的 Home Assistant AI 助手**
+**给 Home Assistant 加持久记忆与语音控制的 AI 助手**
 
-自托管的 Home Assistant 对话助手：通过 HA Assist（语音或文本）交互，控制设备、查询传感器。核心机制是经 Shodh Memory 实现持久认知记忆（语义搜索、自然衰减），可记住传感器基线与用户纠正，支持按请求遗忘并先确认。读取 HA 楼层/房间分配生成 Home Layout Index，启动时预扫描灯光能力生成注入提示词的速查表。多 LLM 支持（Anthropic/OpenAI/Ollama/OpenAI 兼容端点），以 HA 插件或 Docker Compose 部署，自述处于 early access。
+面向 Home Assistant 的自托管 AI 助手，通过 HA Assist（Wyoming 协议）接入语音与文本对话，经集成→服务器→LLM+Shodh Memory+HA REST API 的链路控制设备。核心机制是认知记忆：跨会话记住传感器基线、设备昵称、用户偏好与纠正，支持按需遗忘（先引用原文再确认删除）。启动时构建 Home Layout Index 与 Device Capability Index 注入提示词。提供 HA add-on 与 Docker Compose 两种部署方式，服务器首次构建需在本机从源码编译。声明处于 early access，定位为便利助手而非可依赖组件。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 经 Shodh Memory 实现跨会话持久记忆与按请求遗忘（先确认再删）
-- Home Layout Index 与 Device Capability Index 注入每次提示词
-- 多 LLM 提供商：Anthropic、OpenAI、Ollama 本地推理及 OpenAI 兼容端点
-- 两种部署方式：Home Assistant 插件（amd64）或 Docker Compose
+- 认知记忆支持语义检索与自然衰减，可跨会话记住传感器基线与偏好
+- 多 LLM 支持：Anthropic、OpenAI、Ollama 本地推理及 OpenAI 兼容端点（如 Gemini）
+- Home Layout Index 与 Device Capability Index 自动注入楼层/设备能力信息
+- 按需遗忘前先引用确切记忆并等待确认，多匹配时不删除
 
 ## 适用场景
 
-- 用语音或文字向家中的 AI 助手询问传感器读数并控制设备
-- 让助手记住我对设备昵称、偏好和纠正，下次会话仍生效
-- 在 Home Assistant 上自托管一个注重隐私、支持本地推理的对话助手
+- 让智能家居助手记住我对设备的称呼和纠正
+- 用语音通过 HA Assist 查询传感器并控制设备
+- 本地 Ollama 推理实现隐私优先的自托管对话
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L8: AI assistant for Home Assistant with cognitive memory. Adds learning capabilities, persistent memory, and voice cont
-> L28: - **Multi-LLM support.** Anthropic (Claude), OpenAI, Ollama (local inference), or any OpenAI-compatible endpoint su
+> L80: The short path: **HA Assist (voice or text) → Home Mind integration → Home Mind server → LLM + Shodh Memory + HA RE
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5118d557cc23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `771fb18fcfea` · [字段定义](../../DATASET.md)*

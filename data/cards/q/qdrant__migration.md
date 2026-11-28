@@ -2,9 +2,9 @@
 
 ⭐ 86 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/qdrant/migration) · 组织维护
 
-**将 17 种向量库/数据源的数据迁移到 Qdrant 的 CLI 工具**
+**Qdrant 官方数据迁移 CLI：从 17 类来源迁向量数据**
 
-Qdrant 官方维护的数据迁移 CLI：从 Chroma、Pinecone、Milvus、Weaviate、Redis、MongoDB、OpenSearch、Elasticsearch、Azure AI Search、pgvector、FAISS、S3 Vectors、DynamoDB、Turbopuffer、Solr 及其他 Qdrant 实例等 17 种源读取数据写入 Qdrant，支持中断后可恢复传输。以容器镜像和独立二进制分发（Chroma 与 FAISS 仅容器镜像支持）；macOS/Linux 可用 Homebrew 安装二进制。限制：Weaviate/Redis/MongoDB 等源需在迁移前手动创建 Qdrant 集合并匹配向量维度；Pinecone 仅 serverless 索引支持完整列举。
+Qdrant 提供的命令行迁移工具，将 Chroma、Pinecone、Milvus、Weaviate、Redis、MongoDB、OpenSearch/Elasticsearch、pgvector、FAISS 等来源的数据迁移到 Qdrant，支持中断后断点续传。以容器镜像和独立二进制两种形式分发，二进制不支持 FAISS（仅容器镜像可用）。README 按来源给出示例命令与参数表，部分来源（Weaviate/Redis/MongoDB）需先手动创建维度匹配的 Qdrant 集合。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Qdrant 官方维护的数据迁移 CLI：从 Chroma、Pinecone、Milvus、Weavia
 
 ## 能力要点
 
-- 17 种数据源到 Qdrant 的迁移通道
-- 支持中断后可恢复（resumable）传输
+- 支持 17 类迁移来源，包括另一个 Qdrant 实例
+- 中断后可断点续传（resumable transfers）
 - 容器镜像与独立二进制两种分发形式
-- 每个源提供独立的 CLI 参数集（认证、集合、TLS 等）
+- 按来源提供 CLI 参数表与示例命令
 
 ## 适用场景
 
-- 把现有 Pinecone/Milvus/Chroma 向量库迁移到 Qdrant
-- 搜索引擎/数据库（Elasticsearch、Solr、MongoDB）中的向量数据迁移入库
-- Qdrant 实例之间的数据搬迁
+- 把 Chroma/Pinecone 等向量库的数据迁到 Qdrant
+- 将 Postgres pgvector、Elasticsearch 中的向量数据迁移
+- 在 Qdrant 实例之间复制数据
+- 从 S3 Vectors、DynamoDB 导入向量数据
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:数据库/向量检索基础设施
 
 ## 证据(README 行号)
 
 > L3: CLI tool for migrating data to Qdrant with support for resumable transfers in case of interruptions.
-> L5: ## Supported Sources
+> L29: The tool is distributed as a container image and as a standalone binary. The binary supports every source except FA
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c963b34dd299` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d68363ae21b1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ArkanDash/Advanced-RVC-Inference) · 个人维护
 
-**RVC 语音转换的 Web UI：模型下载、推理、训练与实时变声**
+**面向开发者的 RVC 语音转换推理 Web UI 与 CLI**
 
-基于 Retrieval-based Voice Conversion 的推理工具，提供 Gradio Web UI 与 CLI 两种使用方式：支持从 HuggingFace 等下载 RVC 模型、音轨分离、批量推理、训练流水线与实时变声。训练环节支持 HiFi-GAN NSF、BigVGAN 等 4 种声码器和 AdamW、Prodigy 等 8 种优化器。安装方式为 git clone + pip 安装或直接从 PyPI 安装，支持 CUDA 与 ZLUDA（AMD GPU），另提供 Google Colab 笔记本。使用条款禁止出售语音模型及冒充原声等用途。
+围绕 RVC 的推理工具集，提供模型下载器、语音切分、批量推理、训练流水线、实时转换与完整 CLI，以 Web UI（默认端口 7860）和命令行两种方式运行。安装走 git clone + pip 或 PyPI，支持 CUDA GPU 与通过 ZLUDA 在 AMD GPU 上运行，另提供 Google Colab 笔记本。README 列有使用条款，禁止将转换语音用于攻击、冒充、诈骗或售卖等用途。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Web UI（rvc-gui）与 CLI（rvc-cli）双入口，含批量推理与实时转换
-- 内置训练流水线，支持 4 种声码器与 8 种优化器
-- 支持 CUDA 与 ZLUDA（AMD GPU 自动检测）
-- 提供 Google Colab 笔记本（完整 UI 与轻量 CLI 两种）
+- Web UI 与 CLI 双入口，支持批量推理与实时转换
+- 内置模型下载器与语音切分
+- 支持 CUDA GPU，ZLUDA 下可自动检测 AMD GPU
+- 提供 Colab 笔记本（完整 Web UI 与 headless CLI 两种）
 
 ## 适用场景
 
-- 下载 RVC 模型并批量转换语音
-- 在本地或 Colab 上训练自己的 RVC 语音模型
-- 实时变声与音轨分离
+- 把音频按已训练的 RVC 模型批量转换为指定音色
+- 通过浏览器界面快速下载模型并做语音转换推理
+- 在 Colab 上无需本地 GPU 运行转换
 
 ## 场景标签
 
- · 领域:语音转换/音频 AI
+ · 领域:音频/语音转换
 
 ## 证据(README 行号)
 
 > L3: **A state-of-the-art web UI crafted to streamline rapid and effortless RVC inference — featuring a model downloader,
-> L82: # Voice conversion
-> L83: rvc-cli infer -m model.pth -i input.wav -o output.wav
+> L60: rvc-cli infer -m model.pth -i input.wav -o output.wav
+> L54: The interface will be available at `http://localhost:7860`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b1bfa069e8b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a1dc303b8296` · [字段定义](../../DATASET.md)*

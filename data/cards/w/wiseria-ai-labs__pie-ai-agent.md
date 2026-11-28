@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wiseria-ai-labs/pie-ai-agent) · [官网](https://pie.chat) · 组织维护 · 中文 README
 
-**Chrome 侧边栏 AI 浏览器代理：读页面、填表单、自动化任务**
+**开源 Chrome 侧边栏浏览器 AI 代理：代你操作网页完成任务**
 
-以 Manifest V3 扩展形式安装在 Chrome/Edge 等 Chromium 浏览器侧边栏的 AI 浏览器代理：用自然语言描述任务，由模型规划步骤并执行页面读取、点击、输入、跨标签页操作；支持读取 PDF、富文本编辑器内输入、网页数据导出为文件、定时运行任务，以及把常用任务录制为可复用的 Skill。模型接入采用 BYOK（11 个提供商，密钥本地加密）或官方订阅；可选 Pie Link 组件连接本地脚本与 Claude Code、Codex、Cursor 等编码工具。技术栈为 React 19 + TypeScript + Vite。
+Pie 是 Chrome/Chromium 浏览器的 Manifest V3 扩展，以侧边栏形式运行：用自然语言描述任务后，它规划步骤并代为读取页面与 PDF、点击输入、切换标签页、跨标签汇总信息、填写表单、将页面数据导出为 CSV。支持把常用任务保存为可复用的 /command（Skills）、定时运行任务，可选安装 Pie Link 伴随程序以运行本地脚本并移交任务给本地 AI 编码工具。模型接入采用 BYOK（11 家服务商，密钥本机加密）或官方订阅；无遥测，不接受外部 PR。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自然语言驱动浏览器操作：读取、点击、输入、跨标签页自动化
-- BYOK 接入 11 个模型提供商，API key 本地加密、无遥测
-- 任务录制为可复用 Skill，支持定时后台运行
-- Pie Link 可调用本地脚本并转交 Claude Code/Codex/Cursor
+- 侧边栏代理读取页面与 PDF、填表、跨标签汇总、导出 CSV
+- BYOK 支持 11 家服务商，密钥本机加密、无遥测
+- Skills：录制或手写可复用 /command，支持定时后台任务
+- Pie Link 伴随程序可运行本地脚本并移交 Claude Code/Codex/Cursor
 
 ## 适用场景
 
-- 让 AI 替我完成网页上的多步骤操作，如比价、填表
-- 从网页和 PDF 中提取结构化数据并导出文件
-- 把重复性浏览任务录成命令，定时自动执行
+- 让 AI 代我填表、比价、汇总多个打开的标签页
+- 把网页表格数据抽取导出成文件
+- 把重复性网页操作录制成可复用的技能定时执行
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Pie is a free, open-source AI browser agent for Chrome. It lives in the side panel and does tasks for you: reads pa
-> L28: Pie is an AI assistant that *uses* your browser, not just chats in it. It
-> L30: in everyday language and Pie figures out the steps and carries them out on the
+> L70: - **Bring your own key (BYOK).** Paste an API key from any provider below.
+> L77: Supported BYOK providers: **Anthropic Claude · OpenAI · Google Gemini ·
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `45e7238569d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `fb3443ab4b63` · [字段定义](../../DATASET.md)*

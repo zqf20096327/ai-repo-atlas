@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/NameetP/pdfmux) · [官网](https://pdfmux.com) · 个人维护
 
-**带自审计的 PDF 提取与校验工具，检出静默丢页**
+**PDF 提取与自审计工具：为 RAG 管线提供带页级校验的文档解析**
 
-面向 RAG 管线与 AI agent 的 PDF 提取工具：按页路由到 7 个内置提取后端，附 BYOK LLM 回退（Gemini/Claude/GPT-4o/Ollama），审计置信度并自动用更强后端重提取失败页，仍读不了的页会被标记而非静默丢弃。另提供 pdfmux verify 命令，可对任意提取引擎（Reducto、Mistral OCR、LlamaParse、Docling 等）的输出做对照源 PDF 的校验，输出逐页 PASS/REVIEW/FAIL 与静默丢页清单。支持离线验签 Ed25519 签名清单；验签免费，签名生成属付费云服务。以 pip 包、CLI、Python API 与 7 工具 MCP server 形式提供，需 Python 3.11+。
+pdfmux 是一个 Python/CLI 形式的 PDF 提取工具：按页面内容类型在 7 个内置后端间路由，低置信度页面可用 BYOK LLM 兜底重提，并对无法读取的页面给出标记而非静默丢弃。v1.8.1 起提供 verify 命令，可对任意提取引擎的输出对照源 PDF 打分，输出 PASS/REVIEW/FAIL、置信度、覆盖率与被静默丢弃的页码；清单带 SHA-256 签名。Cloud 侧提供 Ed25519 签名清单，验证离线免费，生成付费。支持 RAG 分块、schema 提取、批处理、MCP server。要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 按页路由 7 个提取后端 + BYOK LLM 回退，自动重提取失败页
-- verify 命令可校验任意引擎输出，定位静默丢页
-- 输出逐页置信度/覆盖率/幻觉风险与表格完整性判定
-- RAG 分块、schema 预设、watch 模式、成本预估等 CLI 功能
+- 按页路由 7 个内置提取后端，失败页自动换更强后端重提
+- pdfmux verify 可审计任意引擎输出，检出静默丢弃页
+- 提取清单带 SHA-256 内容签名；Cloud 版出 Ed25519 签名清单，离线验证
+- MCP server（7 个工具）供 AI agent 经 stdio/HTTP 读取 PDF
 
 ## 适用场景
 
-- RAG 管线中把 PDF 转成干净 Markdown/JSON/分块
-- 排查现有提取引擎静默丢页问题
-- 通过 MCP 让 Claude Desktop/Cursor 等 agent 读取 PDF
+- 为 RAG 索引准备 PDF 文本并核对是否有页面丢失
+- 用 verify 检查现有提取管线的静默失败页
+- 发票/合同/简历等固定类型文档的结构化提取
+- 让 agent 通过 MCP 工具读取并校验 PDF
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L15: - **Self-healing extraction.** The only PDF extractor that audits its own output. Catches blank pages, scrambled co
-> L57: # invoice.pdf -> invoice.md (2 pages, 95% confidence, via pymupdf4llm)
-> L172: |MCP server|AI agents read PDFs via stdio or HTTP|`pdfmux serve`|
+> L76: `pdfmux verify` audits **any extraction engine's output** against the source PDF and tells you which pages it silen
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d6b93aa756d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `3e79e79aaece` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 95 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ESIPFed/Geoweaver) · [官网](https://geoweaver.dev) · 组织维护
 
-**科研数据流水线的工作流编排与管理工具，面向地学等研究场景**
+**科研人员的脚本工作流管理器：记录、复跑与分享数据流水线**
 
-浏览器中运行的软件，用于编写与执行全栈数据处理工作流：支持注册 SSH 远程主机并分发执行过程，过程类型覆盖 Python、Bash、R 等；提供可视化工作流构建、顺序与并行执行、Jupyter Notebook 导入导出与版本跟踪、执行历史记录与日志、数据管道依赖可视化。可用 pip 安装 pygeoweaver 启动、运行 jar 包或 Docker 运行；2.2+ 版本需要 Java 17 及以上，Docker 为可选方式。由 ESIP 联盟维护，应用于地球科学研究中的 ML 工作流管理。
+把散落的 Python/shell 脚本和 Jupyter notebook 组织成可在本机、SSH 服务器与 HPC 集群上运行的工作流：浏览器画布连接步骤，每次运行留存代码、日志、状态与耗时，支持版本对比、检查点恢复和 zip 导出导入。单 Java 程序内置 H2 数据库（可选 MySQL/PostgreSQL），提供 CLI 与 JSON 命令行。源自地球科学 AI 工作流场景，3.x 起提供 Agent API 供 AI 编码代理安全调用，Agent API 默认仅监听本机、通过 SSH+令牌鉴权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可视化工作流编排，支持并行/串行与跨资源分发执行
-- SSH 主机注册与远程过程执行管理
-- Jupyter Notebook 导入导出与过程代码版本控制
-- 执行历史、日志记录与数据管道依赖可视化
+- 步骤用现有 Python/shell/notebook，无需改写或学工作流语言
+- 每次运行留存代码、完整日志与状态，支持检查点恢复
+- 可在本机、SSH 服务器、HPC 节点、Jupyter 服务器、Google Earth Engine 上执行
+- Agent API（JSON HTTP）供 Claude Code/Codex/Cursor 等代理构建与运行工作流
 
 ## 适用场景
 
-- 把地学科研中的数据处理与机器学习步骤组织为可复用的工作流
-- 通过 SSH 在远程服务器上执行和监控 Python/Bash/R 过程
-- 长期研究项目中记录执行历史与过程版本，追踪研究进展
+- 把多台服务器上的科研脚本整理成可复跑的工作流
+- 数月后回溯某次结果用的是哪份代码与日志
+- 让 AI 编码代理代为编写并运行科学计算流程，事后在浏览器审查
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L32: Geoweaver is an in-browser software allowing users to easily compose and execute full-stack data processing workflo
-> L214: Sun, Z. et al., "Geoweaver: Advanced cyberinfrastructure for managing hybrid geoscientific AI workflows." ISPRS In
+> L10: **Geoweaver turns the scripts behind your research into workflows you can run, rerun and share, on your laptop, on 
+> L77: |**Agent API**|A JSON HTTP API for AI coding agents, answering only this computer by default (Agent API).|
+> L98: Geoweaver gives an AI coding agent (Claude Code, Codex, Cursor) a safe, reproducible place to run science code: the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `150fd1bda6cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d4b4a68425c6` · [字段定义](../../DATASET.md)*

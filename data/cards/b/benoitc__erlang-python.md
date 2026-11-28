@@ -2,9 +2,9 @@
 
 ⭐ 110 · Erlang · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/benoitc/erlang-python) · 个人维护
 
-**在 BEAM 中嵌入 Python 的互操作库：Erlang/Elixir 调用 Python 并行执行**
+**让 Erlang/Elixir 调用 Python 与其 ML 生态的嵌入式互操作库**
 
-通过 dirty NIF 将 Python 解释器嵌入 BEAM VM 的互操作库，供 Erlang/Elixir 开发者调用 Python 函数、求值表达式、流式读取生成器，并支持 Python 回调 Erlang 函数与双向消息传递。提供 worker/owngil/isolated 三种执行模式应对 GIL 与并行问题（free-threading 3.13t+ 或 3.14+ 子解释器可获真并行），每个 Erlang 进程可绑定隔离的 Python 环境。附带 embeddings、语义搜索、RAG、AI 聊天等示例，需自行编译（rebar3），依赖 Erlang/OTP 27+、Python 3.12+ 与 C 编译器。
+erlang_python 将 Python 嵌入 BEAM 虚拟机，通过 dirty NIF 在 dirty scheduler 上执行 Python，不阻塞 Erlang 调度器；提供函数调用、表达式求值、生成器流式迭代、async/await、双向回调与消息传递，并支持三种并行模式（worker、OWN_GIL 子解释器、BEAM 进程扇出）。面向 Erlang/Elixir 开发者，README 给出嵌入向量、语义搜索、RAG 与 LLM 示例。要求 OTP 28+、Python 3.12+ 与 C 编译器，用 rebar3 编译。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- dirty NIF 执行，Python 运行不阻塞 BEAM 调度器
-- worker/owngil/isolated 三种上下文模式，free-threading 与子解释器支持真并行
-- 进程级隔离的 Python 环境与可重入的 Python→Erlang→Python 回调
-- 带语义搜索、RAG、AI 聊天等 AI/ML 示例
+- dirty NIF 执行，Python 不阻塞 BEAM 调度器
+- 三种并行模式：worker 线程、OWN_GIL 子解释器（Python 3.14+）、BEAM 进程
+- 支持 venv 激活、Python→Erlang 日志转发与分布式追踪
+- 进程级隔离的 Python 环境与 ETS 共享状态 API
 
 ## 适用场景
 
-- 在 Erlang/Elixir 服务中调用 Python 的 ML/AI 库（如 sentence-transformers）
-- 构建 OTP 监督的有状态 Python actor
-- 利用 BEAM 轻量进程对 Python 任务做并行分发
+- 在 Erlang/Elixir 应用中调用 Python 的 ML/嵌入模型
+- 构建 Erlang 与 Python 混合的 RAG 或语义搜索服务
+- 用 OTP 监督模式管理带状态的 Python actor
 
 ## 场景标签
 
- · 领域:编程语言互操作/开发库
+ · 领域:编程语言互操作/ML 基础设施
 
 ## 证据(README 行号)
 
+> L7: **Combine Python's ML/AI ecosystem with Erlang's concurrency.**
 > L14: erlang_python embeds Python into the BEAM VM, letting you call Python functions,
 > L33: - **AI/ML ready** - Examples for embeddings, semantic search, RAG, and LLMs
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `bbd0c3433190` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ee3a312679bb` · [字段定义](../../DATASET.md)*

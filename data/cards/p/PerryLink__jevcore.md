@@ -2,9 +2,9 @@
 
 ⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/PerryLink/jevcore) · [官网](https://www.npmjs.com/package/jevcore) · 个人维护 · 中文 README
 
-**给 agent 的类型化决策工具：Jev 是非/选择/评分判断与校准概率**
+**为 DSH/MCP agent 提供类型化判定问答的插件**
 
-面向 DeepSeek Harness、任意 MCP 宿主与普通 Node 的三个包（jevcore 核心、jevcore-dsh 插件、jevcore-mcp 服务器），提供 jev_ask/jev_rank/jev_check 三个工具，让 agent 获取类型化答案（noul/choice/score）与校准概率而非散文。默认离线 mock provider，零网络调用；live 路径经 TypeSafe 或 OpenRouter，需显式配置密钥，出站内容逐特性声明并经敏感字段与密钥形状两轮脱敏。安全与上下文两个 gate 默认关闭、需显式开启。运行需 Node（dsh 包要求 ^22.19.0||>=24，其余 >=20）。
+jevcore 是面向 DeepSeek Harness 与 MCP 宿主的判定层：不生成散文，只回答三类类型化问题（noul 是/否、choice、score），返回校准后的概率。提供三个包——框架无关的 core、DSH 插件（三个工具加两个可选门控）、MCP stdio 服务器。默认 provider 为离线 mock、出口为 OFF，不做网络调用；每个功能在启动时打印出口报告，敏感值经两遍脱敏后才发送。需要 Node >=20（DSH 插件需 ^22.19 || >=24）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个工具返回类型化答案与校准概率，拒绝散文输出
-- 默认离线 mock provider，live 路径需显式密钥，出站逐特性声明
-- 两轮脱敏（敏感字段名+密钥形状）与模型不可自行放宽约束的设计
-- 同一核心以 DSH 插件、MCP stdio 服务器、纯 Node 库三种形式提供
+- 类型化问答接口：noul/choice/score 返回校准概率而非文本
+- 默认离线 mock provider，出口 egress=OFF，逐功能打印出口报告
+- 敏感字段与密钥形状的两遍脱敏（password/token/sk-/JWT 等）
+- safety 与 context 两个门控默认关闭，需显式 opt-in
 
 ## 适用场景
 
-- 在 DeepSeek Harness 中给 agent 增加类型化判断工具
-- 通过 MCP 在非 DSH 宿主中使用相同决策工具
-- 在路由/门控场景以低成本决策替代模型往返
+- 给 DeepSeek Harness 里的 agent 接入判定式问答
+- 在 MCP 宿主中以 stdio 服务器形式运行同一套判定工具
+- 需要对模型触发的工具调用做安全门控时显式启用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: TypeSafe Jev for DeepSeek Harness
-> L29: |`jevcore`|The decisions. Imports nothing from DeepSeek Harness or Cordis.|You want Jev in a plain script, a servic
-> L31: |`jevcore-mcp`|The same three tools over MCP, with a stdio binary|Your host speaks MCP but is not DSH|
+> L33: |`jevcore`|The decisions. Imports nothing from DeepSeek Harness or Cordis.|You want Jev in a plain script, a servic
+> L34: |`jevcore-dsh`|The DSH plugin: one service, three tools, two opt-in gates|You are running DeepSeek Harness|
+> L35: |`jevcore-mcp`|The same three tools over MCP, with a stdio binary|Your host speaks MCP but is not DSH|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `70760af9447d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5aed3ee55f49` · [字段定义](../../DATASET.md)*

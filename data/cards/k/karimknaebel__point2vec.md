@@ -1,10 +1,10 @@
 # karimknaebel/point2vec
 
-⭐ 102 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/karimknaebel/point2vec) · [官网](https://karimknaebel.github.io/point2vec/) · 个人维护
+⭐ 102 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/karimknaebel/point2vec) · [官网](https://karimknaebel.github.io/point2vec/) · 组织维护
 
-**点云自监督预训练模型：学习点云表征用于分类与分割**
+**点云自监督表征学习模型实现：预训练+分类/分割微调**
 
-GCPR 2023 论文 point2vec 的官方 PyTorch 实现：在 ShapeNet 上以自监督方式预训练 Transformer，得到点云表征；提供 Model Zoo 中在 ModelNet40（94.65/94.77）、ScanObjectNN（87.47）、ShapeNetPart（84.59）上微调后的分类与部件分割检查点。训练与复现脚本基于 PyTorch Lightning 与 Weights & Biases，环境指定 Python 3.10.4、CUDA 11.6、cuDNN 8.4.0；README 说明 ModelNet40 结果跨运行方差较大，需在指定环境（Volta GPU 如 V100）下才能精确复现。面向点云/三维视觉方向的研究人员。
+配套 GCPR 2023 论文的 point2vec 官方实现，基于 PyTorch 与 Lightning 在 ShapeNet 上自监督预训练点云表征，提供 ModelNet40/ScanObjectNN 分类、ShapeNetPart 部件分割、Few-Shot 分类的微调脚本。附带 Model Zoo 预训练与微调 checkpoint、Data2vec-pc 基线复现脚本及 PCA 表征可视化；使用 Weights & Biases 记录日志，复现论文精度需精确匹配 CUDA/cuDNN/Python 版本与 Volta GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ GCPR 2023 论文 point2vec 的官方 PyTorch 实现：在 ShapeNet 上以自监�
 
 ## 能力要点
 
-- ShapeNet 自监督预训练的点云 Transformer
-- 提供分类（ModelNet40/ScanObjectNN/少样本）与部件分割的微调脚本
-- Model Zoo 提供预训练与微调检查点
-- 附 data2vec-pc 与 from-scratch 基线复现命令
+- 提供 ShapeNet 预训练及分类/分割/Few-Shot 微调的完整脚本
+- Model Zoo 提供预训练与微调 checkpoint 下载
+- 附 Data2vec-pc 基线与从头训练对照脚本
+- PCA 可视化学习到的点云表征
 
 ## 适用场景
 
-- 对自有点云数据做下游分类或分割任务的预训练初始化
-- 复现论文中各数据集的实验结果
-- 对比自监督点云表征学习方法（data2vec-pc 基线）
+- 复现论文的点云自监督预训练与下游评测结果
+- 获取预训练 checkpoint 做点云分类或部件分割微调
+- 研究点云 Transformer 表征的语义结构
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`模型训练` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Self-Supervised Representation Learning on Point Clouds
-> L37: |Type|Dataset|Evaluation|Config|Checkpoint|
-> L58: ./scripts/pretraining_shapenet.bash --data.in_memory true
+> L40: |Classification fine-tuned|ModelNet40|**94.65** / **94.77** (OA / Voting)|A & B|checkpoint|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `63f1301a8a0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `bf7144d507d5` · [字段定义](../../DATASET.md)*

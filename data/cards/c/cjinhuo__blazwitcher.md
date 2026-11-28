@@ -2,9 +2,9 @@
 
 ⭐ 106 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/cjinhuo/blazwitcher) · [官网](https://blazwitcher.vercel.app/) · 个人维护 · 中文 README
 
-**Chrome/Edge 标签、书签、历史的拼音模糊搜索扩展，带 AI 标签分组**
+**Chrome/Edge 扩展：拼音模糊搜索标签、书签与历史，AI 分组标签**
 
-本地浏览器扩展，面向 Chrome 与 Microsoft Edge，用于全局搜索已打开标签、书签与历史记录（默认近 14 天 1000 条），支持中英混拼的拼音模糊搜索，按匹配权重与最近使用时间排序；支持域名搜索、分词乱序匹配、/t /b /h 定向搜索与全键盘操作。AI 功能为基于域名、标题与既有分组情况的增量式标签分组，分组后 16 秒内可回退快照。通过 Chrome 商店安装。
+运行在 Chrome 与 Microsoft Edge 的本地浏览器扩展，用于全局检索已打开标签、书签与历史记录（默认检索 14 天内最近 1000 条历史），支持中英文混合拼音模糊搜索，结果按连续匹配权重与最近使用时间排序。AI 功能为标签增量智能分组，依据域名、标题与既有分组生成标签组，16 秒内可回退到分组前快照。支持全键盘操作、/t /b /h 定向检索与自定义快捷键，另有仅支持 macOS Chrome 的 Raycast 版本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 中英混合拼音模糊搜索（首字母、域名、分词乱序匹配）
-- AI 增量式标签分组，16 秒内可回退初始快照
-- /t /b /h 定向搜索标签、书签、历史
-- 全键盘操作与自定义快捷键（默认 Cmd/Ctrl+Shift+K）
+- 中英文混合拼音模糊搜索（基于 text-search-engine）
+- AI 增量标签分组，16 秒内可回退快照
+- /t /b /h 命令定向检索标签/书签/历史
+- 全键盘操作与可自定义快捷键
 
 ## 适用场景
 
-- 多标签工作者快速切换或从历史/书签打开目标页面
-- 中文用户用拼音首字母搜标签和书签
-- 用命令一键对当前窗口标签做 AI 分组
+- 多标签工作时快速切换到目标标签页
+- 用拼音模糊搜索快速找到历史浏览记录
+- 一键让 AI 整理当前窗口的标签分组
 
 ## 场景标签
 
- · 领域:浏览器/效率工具
+ · 领域:浏览器工具/效率工具
 
 ## 证据(README 行号)
 
 > L26:  A browser extension for Chrome and Microsoft Edge to blaze through your tabs, bookmarks, and history — with powerf
-> L46: Intelligently group all tabs in the last focused window based on domain names, titles, and existing grouping situat
+> L47: ## AI Tab Grouping
+> L48: Intelligently group all tabs in the last focused window based on domain names, titles, and existing grouping situat
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ce40868e7fe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3a81f6e232b5` · [字段定义](../../DATASET.md)*

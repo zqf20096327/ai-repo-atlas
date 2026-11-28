@@ -2,9 +2,9 @@
 
 ⭐ 111 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Quor-a/ZorvAI) · [官网](https://github.com/Quor-a/ZorvAI/releases) · 个人维护 · 中文 README
 
-**Android 设备端 AI Agent 助手：离线推理、235 工具操控手机**
+**安卓端开源设备端 AI Agent 助手：离线推理+手机操控**
 
-Kotlin + Jetpack Compose 开发的安卓端 AI 智能体应用：设备上运行 MNN / llama.cpp 离线大模型，通过无障碍 / Shizuku / ROOT / 应用内 Linux（proot）等 L1–L5 分级特权通道操控系统，内置 235 个工具、四类记忆、RAG 知识库、多供应商 TTS 与端侧流式 STT，并支持飞书 / QQ / 微信接入与 APK 级插件扩展。采用 Tool-first 注册表设计，任务经策划→ReAct 执行→交付闸门闭环驱动。需 Android 8.0+，从源码构建需 JDK 17+ 与 NDK。
+运行于 Android 8.0+ 的设备端 AI Agent 应用：将推理与执行放在手机本地，内置 235 个工具（读屏/点按、文件、终端、定时、知识库等），L1–L5 分级特权执行并要求逐级授权；内置 MNN / llama.cpp 离线推理引擎、本地 STT/TTS、proot Ubuntu 24.04 沙箱、MCP 客户端、APK 级插件框架（14 种扩展点），并通过飞书/QQ/微信通道在线。Kotlin + Jetpack Compose 编写，源码构建需 JDK 17+、Android SDK 与 NDK。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Kotlin + Jetpack Compose 开发的安卓端 AI 智能体应用：设备上运行
 
 ## 能力要点
 
-- MNN / llama.cpp 离线推理引擎编译进 APK，断网可用
-- 235 个内置工具 + L1–L5 分级特权执行，未授权返回引导文案
-- 内置 proot Ubuntu 24.04 / LANXIU 双 Linux 沙箱终端
-- APK 级插件框架，14 种扩展点无需改宿主代码
+- 235 个内置工具 + Tool-first 注册表机制，L1–L5 特权分级授权
+- MNN / llama.cpp 离线推理引擎编译进 APK，配本地 STT/TTS 与 RAG
+- proot Ubuntu 24.04 沙箱（约 64MB rootfs 随包内置）与终端模拟器
+- APK 级插件框架提供 14 种扩展点，ACI 协议让任意 App 暴露为可调用能力
 
 ## 适用场景
 
-- 让 AI 在手机上替我执行读屏、点按、文件与定时任务
-- 断网环境下使用本地大模型对话与工具调用
-- 通过飞书 / QQ / 微信远程与 AI 助手交互
-- 在手机终端里跑 Ubuntu Linux 环境
+- 在手机上离线运行 AI Agent 完成设备操控任务
+- 通过飞书/QQ/微信接入自己的 AI 机器人
+- 开发 APK 插件为 Agent 添加新工具与界面
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `聊天机器人` · 领域:效率与自动化
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: ### 运行在 Android 上的设备端 AI Agent · 智能体助手
 > L56: > Zorv AI 把「对话助手」做成一个真正能操作手机的 Agent：它在设备上运行，能用无障碍 / Shizuku / ROOT 等通道操控系统，调用 **235 个内置工具**，运行 **MNN / llama.cpp 离线
+> L72: 1. **让 AI 能动手**。内置 235 个工具，覆盖读屏/点按、文件、通信、定时、终端、知识库等；更高权限的能力（Shizuku、设备管理员、ROOT、应用内 Linux）按 **L1–L5** 分级，**每一级都要你显式授
+> L99: |**离线 LLM 引擎**|内置 **MNN / llama.cpp** 本地推理（`QuroLocalEngineNative`），支持流式、`<think>` 思考段流式上屏、本地工具调用、会话常驻复用|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `d92193eeb00c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c14e41dcd2cf` · [字段定义](../../DATASET.md)*

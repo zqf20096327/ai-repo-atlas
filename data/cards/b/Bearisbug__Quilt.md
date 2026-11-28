@@ -2,9 +2,9 @@
 
 ⭐ 105 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/Bearisbug/Quilt) · 个人维护 · 中文 README
 
-**本地运行的 AI 原型设计工具：一句话生成多屏 HTML 原型**
+**本地运行的设计工具：一句话生成多屏 HTML 原型并支持 agent 读写画布**
 
-完全在本地单进程运行的无限画布设计工具：用户描述一个应用，系统规划 4-6 屏主流程并生成符合设计系统的自包含 HTML 屏幕，经 lint、截图后平铺在可平移缩放的画布上；支持原样点按链接播放原型、元素级零 token 编辑与 AI 重生成子树、共享组件、修订树回滚。生成通道可选本地 Claude 订阅（claude CLI）、Anthropic/Gemini/OpenAI 兼容 API key 或已打开的 Claude Code 会话；另通过 MCP（53 个工具）让本地编码 agent 读写画布。需要 Node.js 22+、pnpm 11 与 Chrome/Edge，数据存于 ~/.quilt。
+Quilt 是一个在本地单进程运行的设计工具，无账号、无云后端，数据存储于 ~/.quilt。用户用一句话描述应用，工具规划 4–6 屏主流程并逐屏生成自包含 HTML，排布到无限画布上，支持点击原型、元素级编辑、设计系统令牌、共享组件、版本历史与局域网多人协作。生成通道可选 claude CLI、Anthropic/Gemini API key 或 OpenAI 兼容端点。通过 MCP 在 127.0.0.1:3100/mcp 暴露 57 个工具和 7 个资源，供本地编码 agent 读写画布；也可将任务交给运行中的 Claude Code 会话。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一句话生成多屏 HTML 设计并作为原型点按播放
-- 元素级零 token 编辑与 AI 重生成子树、每屏最多 4 个候选版本
-- 本地 MCP 服务暴露 53 个工具与 7 个资源，供编码 agent 读写画布
-- 多通道生成：本地 Claude 订阅、Anthropic/Gemini/OpenAI 兼容端点、Claude Code 会话
+- 一句话生成 4–6 屏 HTML 设计并布局到无限画布，每屏最多 4 个候选
+- MCP 双向集成：57 个工具、7 个资源，编码 agent 可读写画布
+- 原型支持屏幕间跳转、状态保持与离线 HTML 导出
+- 本地单进程运行，数据存于 ~/.quilt，支持中英文界面
 
 ## 适用场景
 
-- 快速把想法变成可点击的多屏应用原型
-- 让本地编码 agent 通过 MCP 直接读写设计画布
-- 维护项目级设计系统并一键重排所有屏幕
+- 把一句话需求快速变成可点击的多屏原型
+- 让本地编码 agent 通过 MCP 读取设计并参与生成/修改
+- 在画布上维护设计系统令牌并同步所有屏幕
+- 局域网内多人共同查看和编辑同一项目
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  AI-native infinite-canvas design tool.
-> L28: - **Generate** ("造"). Type what the app is. The planner lays out a 4–6 screen main flow (or exactly the number you 
+> L28: - **Generate.** Describe the app. Quilt plans a 4–6 screen main flow (or the 1–4 screens you ask for), generates ea
+> L38: - **MCP, both ways.** Your coding agent gets 57 tools and 7 resources at `http://127.0.0.1:3100/mcp`. Quilt can als
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `97275263bc67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `39ae7bbd3bd9` · [字段定义](../../DATASET.md)*

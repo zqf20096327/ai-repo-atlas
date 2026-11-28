@@ -1,36 +1,36 @@
 # riponcm/GemType
 
-⭐ 167 · JavaScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/riponcm/GemType) · [官网](https://gemtype.matily.org) · 组织维护
+⭐ 167 · JavaScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/riponcm/GemType) · [官网](https://gemtype.matily.org) · 个人维护
 
-**自带 Gemini API key 的开源语法检查与改写浏览器扩展**
+**面向写作者的免费 AI 语法检查与改写工具，自带 Gemini key 即用**
 
-面向在浏览器、Word、桌面与移动端写作的用户，实时标记语法/拼写错误并支持一键修正，另提供 Improve/Fix/Shorten/Formal/Casual 五种改写操作。核心机制是 bring-your-own-key：文本经用户自己的 Gemini API key 直达 Google API，无中间服务器、无遥测。技术实现采用覆盖层定位（不修改页面 DOM）、snippet 锚定、去抖与缓存控制配额。Google Docs 不支持；暂不能接入本地模型（可插拔后端在路线图中）。
+开源（GPL-3.0）的 AI 写作助手，以浏览器扩展、桌面应用、Word 加载项和 Android/iPhone 键盘形式提供，可在任意网站文本框、任意桌面应用中检查语法、拼写与标点，并提供 Fix/Improve/Shorten/Formal/Casual/My/English 七种改写与英译。运行时使用用户自备的免费 Gemini API key，无 GemType 服务器、无账号、无追踪，文本直接从设备发送到 Google API。默认按需检查以节省免费配额，支持自定义规则、美式/英式拼写选择与本地仪表盘统计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器扩展 + Word 加载项 + 桌面托盘应用 + Android/iOS 键盘，多端同一核心
-- 覆盖层方式绘制下划线，不修改页面 DOM，兼容 React/Vue/ProseMirror 编辑器
-- 去抖检查、未变更文本跳过、结果缓存，控制免费配额消耗
-- 自动检测语言，支持 Gemini 可识别的任意语言
+- BYOK 模式：用户自备免费 Gemini API key，无订阅与服务器
+- 多端覆盖：Chrome/Edge/Firefox 扩展、桌面应用、Word 加载项、双平台键盘
+- 七种改写操作含改写预览，每条语法建议附原因
+- 多语言检测检查，支持 Banglish/Hinglish 等罗马化文本转英
 
 ## 适用场景
 
-- 在 Gmail、LinkedIn、X、Reddit、GitHub 等网站写作时实时修正语法
-- 选中任意文字一键改写语气或长度
-- 桌面任意应用中用全局热键修正与改写文本
-- 在 Android/iOS 任意应用输入时修正文字
+- 在 Gmail、LinkedIn、X、Reddit 等网站写作时检查并修正语法
+- 选中文本一键改写语气或缩短篇幅
+- 把孟加拉语、印地语等输入翻译成地道英文后发送
+- 在 Word、Slack 等任意桌面应用中用快捷键修正选中文本
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L50: - **Live grammar and spelling checking** — underlines appear in any text field about a second after you stop typing
-> L54: - **Context-aware suggestions** — an LLM judges whole sentences in any language, not just pattern rules
-> L55: - **Bring your own key** — uses your free Google AI Studio key; no account, no subscription, no middleman server
+> L3: # GemType — free AI grammar checker and writing assistant
+> L27: **GemType is a free, open-source AI writing assistant and Grammarly alternative.** It checks grammar, spelling and 
+> L122: - The text you ask GemType to check is sent **only** to Google's Gemini API (`generativelanguage.googleapis.com`),
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `2611622447a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f079908adae4` · [字段定义](../../DATASET.md)*

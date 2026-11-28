@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/shengyanlin/claude-overlay) · 个人维护
 
-**Windows 屏幕感知悬浮 Claude Code 聊天窗，用自有订阅**
+**面向终端用户的悬浮屏幕感知 Claude Code 聊天窗**
 
-基于 Tkinter 的无边框置顶悬浮窗，通过 claude-agent-sdk 启动本地已安装的 claude CLI 子进程与 Anthropic 通信，使用用户现有 Claude 订阅登录、无需 API key。每条消息自动用 Pillow ImageGrab 逐显示器截图并标注主副屏，由 Claude 的 Read 工具读取；可编辑当前打开的文档（如经 PowerShell/COM 驱动 PowerPoint/Excel），支持多实例命名、会话恢复、图片与 PDF 附件。仅支持 Windows 10/11，需 Python 3.10+ 与已登录的 Claude Code CLI，提供 setup.cmd 一键安装。
+一个置顶悬浮聊天窗口，随消息携带各显示器（或活动窗口）截图，驱动用户已有的 claude CLI 登录运行完整 Claude Code agent，可在订阅内使用而无需 API key；支持粘贴图片、附加 PDF/Word/PowerPoint 文件、多会话持久化、多实例并行、Claude/Codex 一键切换。基于 Python/Tkinter 与 claude-agent-sdk，Windows 与 macOS 通过 setup 脚本安装。默认 PERMISSION_MODE 为 bypassPermissions，README 提示其可无确认编辑文件与运行命令的安全风险，提供只读模式与 plan 模式。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 悬浮窗自动逐显示器截图，Claude 直接读取屏幕内容作答
-- 驱动本机 claude CLI 登录，使用现有订阅，无需 API key
-- 可对屏幕上打开的文件执行编辑/命令（如 PowerShell/COM 操作 Office）
-- 多实例命名、会话重启恢复、启动时自动检查更新
+- 每条消息携带每显示器最新截图以感知屏幕上下文
+- 驱动用户自身 claude CLI 登录，无需 API key
+- 可编辑已打开的幻灯片/文档/表格、修改文件并运行命令
+- 标题栏一键切换 Claude 或 Codex（各自登录）
 
 ## 适用场景
 
-- 不切窗口直接对屏幕上的报错、文档、表格提问
-- 让 Claude 直接修改当前打开的幻灯片或 Excel 文件
-- 全屏演示或通话时临时唤起悬浮助手查证内容
+- 在任意应用中直接向 Claude 提问当前屏幕内容
+- 让 agent 直接修改正在编辑的文档或表格
+- 多任务并行运行多个命名的悬浮对话
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L112: Overlay (Tkinter UI)  →  claude-agent-sdk  →  spawns the `claude` CLI  →  Anthropic
-> L117: - **Brain** — `claude-agent-sdk` spawns your installed `claude` CLI as a subprocess
-> L119: - **Eyes** — Pillow `ImageGrab` snapshots **each monitor separately**; the prompt
+> L16: **Claude Overlay** is a small always-on-top chat window that floats over whatever you're
+> L29: - 👁️ **Sees what you see.** Every message carries a fresh screenshot of each monitor (or
+> L147: The overlay is not an API client. It starts the `claude` CLI you already have installed
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `f13f2b95f0f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `98dc865ea56d` · [字段定义](../../DATASET.md)*

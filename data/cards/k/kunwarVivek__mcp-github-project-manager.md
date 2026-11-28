@@ -2,44 +2,44 @@
 
 ⭐ 105 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kunwarVivek/mcp-github-project-manager) · [官网](https://github.com/kunwarVivek/mcp-github-project-manager#readme) · 个人维护
 
-**面向 AI 编码代理的 GitHub 项目管理 MCP 服务器**
+**给 AI coding agents 提供 GitHub Projects 工作队列的 MCP server**
 
-实现 Model Context Protocol 的服务器，把 GitHub Projects v2 变成 AI 代理的自主项目管理层：代理注册、原子领取任务、心跳监控、互相评审，全部状态存于 GitHub（issues/项目字段/评论），无需外部数据库。提供 20 个复合工具共 169 个动作，覆盖 PRD 生成、任务分解、冲刺规划、triage、Actions/Releases/分支保护等 GitHub API 操作，并支持按角色配置多家 AI 提供商；无 AI key 时非 AI 工具仍可用。供 Claude Code、Cursor、Codex 等 MCP 客户端调用。
+一个 MCP server，将 GitHub Projects v2 转为 agent 项目管理层：agents 注册、认领任务、心跳、提交工作产品待审、按 token 预算消费。提供 21 个复合工具（action 路由到 175 个操作），覆盖 Projects v2、Issues、PR、里程碑、Sprint、分支保护、Releases、GitHub Actions 等 GitHub 原生操作，状态全部存于 GitHub（issue 字段、专用分支文件、评论），无外部数据库。AI 生成/分析/规划工具需 provider key，其余功能无 key 可用。面向使用 Claude Code、Codex、Cursor 等 MCP 客户端的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 20 个复合工具暴露 169 个动作，含 MCP Resources/Prompts/Sampling
-- 代理注册、原子领取、心跳监控、按代理 token 预算与失效恢复
-- PRD→任务→Issues→里程碑→冲刺的生成管线
-- 全部状态存于 GitHub，零外部基础设施
+- 21 个复合工具经 action 路由覆盖 175 个操作，附 6 个只读 Resources 与 6 个 Prompt 模板
+- agent 注册/任务认领/心跳/工作产品评审的编排循环，支持优先级、技能匹配等多种认领策略
+- 按 agent 的 token 预算强制执行（警告阈值与硬停）
+- 状态全部存于 GitHub 原生存储，无外部基础设施
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等编码代理提供任务骨干与多代理协作底座
-- 用 AI 从项目想法生成 PRD 并拆解为 GitHub issues 与冲刺
-- 监控代理群的任务进度、工作产品与 token 消耗
+- 让多个 coding agent 通过任务队列分工协作而不冲突
+- 把想法经 PRD→任务→GitHub issues 的流水线物化为 issue
+- 用 agent 预算与用量记账控制 agent 运行开销
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **The agentic task substrate for AI coding agents.** An MCP server that turns GitHub Projects v2 into a fully autono
-> L13: This MCP server implements the Model Context Protocol to provide a complete **agentic project management layer** ov
-> L41: |**Custom harnesses**|Any MCP-compatible client — see `examples/basic/agent-loop.ts`|
+> L7: **The task substrate for AI coding agents.** An MCP server that turns GitHub Projects v2 into an agentic project-man
+> L120: The AI tools are optional. Without a provider key, everything else works unchanged.
+> L118: **Deterministic GitHub surface** — projects, issues, pull requests, milestones, sprints, labels, branches, release
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `898b61cc787d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `71f82163412f` · [字段定义](../../DATASET.md)*

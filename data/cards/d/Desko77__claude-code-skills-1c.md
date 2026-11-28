@@ -1,10 +1,10 @@
 # Desko77/claude-code-skills-1c
 
-⭐ 102 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Desko77/claude-code-skills-1c) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Desko77/claude-code-skills-1c) · 个人维护
 
-**给 Claude Code 的 1С 开发技能包：121 技能+40 规则，无 Configurator 操作源码**
+**给1C开发者的Claude Code技能包：无Configurator处理1C源码**
 
-面向把 1С 源码置于 git 管理的开发者：为 Claude Code 提供 121 个技能、40 条规则与 1 个子代理，让 agent 以平台格式（XML dump）直接编译/反编译元数据对象、表单、角色、СКД、扩展与外部处理，基础操作无需运行 1С 平台或 Configurator。内置 14 个验证器与配置索引校验名称与结构（不含表达式类型与 BSL 语义）。附带 БСП（2624 方法）、ЗУП 等 API 参考与调用前校验，可与 AI-EDT 插件（MCP 服务器）组合获得 EDT 语义模型。分层设计：基础 XML 生成无平台依赖，高级技能需 1С 或 MCP。
+面向 Claude Code 的 122 个技能、49 条规则与命令的集合，让 agent 对 1C:Enterprise 源码执行结构化操作：从紧凑 JSON 组装元数据对象、表单、角色、SKD、扩展、外部处理并反向解析。脚本直接改写 XML 导出，基础操作无需运行平台或 Configurator；14 个验证器基于导出做命名与结构检查。附 BSP（2624 方法）与 ЗУП API 参考。限制：表达式类型、BSL 语义与查询计划仍需平台。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 从紧凑 JSON 编译元数据/表单/角色/СКД/扩展并反向解析，无需 Configurator
-- 14 个验证器 + 1c-config-index 与其余配置交叉校验（引用类型、表单数据路径、角色权限等）
-- БСП API 参考：2624 方法/284 模块，check 命令拒绝库中不存在的调用
-- 可选 AI-EDT MCP 插件在 1C:EDT 内提供 100+ 语义操作（调试、诊断、元数据编辑）
+- 122 个技能覆盖配置、元数据、表单、扩展、SKD 等组装与解析
+- 14 个验证器基于 XML 导出交叉核对配置索引，无需平台或 EDT
+- BSP API 参考（2624 方法/284 模块）含调用校验命令
+- 可选配套 AI-EDT MCP 服务器提供 1C:EDT 语义模型
 
 ## 适用场景
 
-- 让 agent 生成 1С 配置对象与表单并自动通过结构校验
-- 在不动支持锁的前提下通过扩展（cfe）改造典型配置
-- 反编译他人的 .epf 处理以理解其功能
-- 重构后用配置索引查找断链（类型、路径、权限）
+- 把 1C 源码放入 git 后让 agent 完成 scaffold 与例行修改
+- 解析他人的 .epf 外部处理以理解其行为
+- 不脱离支持状态下对典型配置做扩展开发
 
 ## 场景标签
 
-`代码生成` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `623647081e9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8b4929b56129` · [字段定义](../../DATASET.md)*

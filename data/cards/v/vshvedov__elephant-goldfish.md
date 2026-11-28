@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/vshvedov/elephant-goldfish) · [官网](https://drensin.medium.com/elephants-goldfish-and-the-new-golden-age-of-software-engineering-c33641a48874) · 个人维护
 
-**面向 AI 编程 agent 的可复用工作流：大象/金鱼协作模式**
+**为 AI 编程 agent 提供第二视角审查的可复用工作流**
 
-基于 Dave Rensin 文章中的 Elephant/Goldfish 模式，为 Claude Code、Codex、Gemini CLI 提供可复用的软件开发工作流：五个阶段命令（eg-brainstorm 头脑风暴、eg-prd 需求文档、eg-new-feature 新功能、eg-fix-bug 修 bug、eg-precommit-review 提交前评审）。核心机制是用无上下文的金鱼子代理（subagent）对有大象（主会话）的产出做独立验证与发散。安装通过让 agent 拉取仓库中的 BOOTSTRAP.md 完成，Claude/Gemini 版本会按本地技术栈定制模板，Codex 版本安装共享技能并在运行时检查仓库。作者提示代价是更高 token 消耗与更长的过程。
+一套装在 Claude Code、Codex、Gemini CLI、Cursor、Grok Build 中的 agentic 工作流：主会话保留上下文，另起不带历史的新 agent 对问题、设计或 diff 做独立审查，用于暴露首次决策中被忽略的假设。提供 6 个命令覆盖问答、头脑风暴、PRD、新功能、修 bug 与提交前审查；通过 GitHub CLI 拉取各 agent 的适配器 BOOTSTRAP.md 安装，安装时对比变更以保留项目自定义。审查会显式报告缺口，不会静默提交代码。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 五个阶段命令覆盖头脑风暴→PRD→实现→评审的流水线
-- 金鱼子代理以无上下文方式独立验证大象的设计与诊断
-- Adaptive Injection：按目标仓库的语言/框架/测试命令定制模板
-- Claude Code、Codex、Gemini CLI 三平台可并存安装同一工作流
+- 6 个工作流命令：问答、头脑风暴、PRD、新功能、修 bug、提交前审查
+- 新开无上下文 agent 做独立审查，避免主会话惯性假设
+- 支持 5 个 agent 宿主的适配器，且可共存
+- 安装与更新对比变更，保留项目级自定义
 
 ## 适用场景
 
-- 让 AI 编程 agent 在写代码前先做设计与需求评审
-- 用独立子代理交叉检验 bug 诊断与设计文档
-- 为已有项目引入结构化的 PRD 与提交前评审流程
+- 在实现新功能前让独立 agent 审查设计方案
+- 修 bug 时获取独立诊断并留存失败记录
+- 把跨会话的需求拆成编号任务逐个执行
+- 提交前分别审查暂存、未暂存与未跟踪的改动
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: A reusable workflow for software work with Claude Code, Codex, and Gemini CLI, built around the elephant/goldfish pa
-> L111: |Brainstorm|`/eg-brainstorm`|`Use $eg-brainstorm ...`|`eg-brainstorm` Skill|
-> L127: A fresh subagent spawned with no prior context. It receives only what you hand it: a problem statement, a design d
+> L3: A small workflow harness for Claude Code, Codex, Gemini CLI, Cursor and Grok Build.
+> L13: ## Pick a workflow
+> L28: ## Install
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d373aa5fe8a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fcf668d16f9b` · [字段定义](../../DATASET.md)*

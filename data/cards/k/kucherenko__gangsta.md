@@ -2,9 +2,9 @@
 
 ⭐ 89 · Shell · MIT · 推送 2026-11-08 · [GitHub](https://github.com/kucherenko/gangsta) · [官网](https://gangsta.page) · 个人维护
 
-**给 AI 编码 agent 的黑帮组织化技能框架，用规格驱动开发**
+**面向开发者的规格驱动 AI agent 技能框架**
 
-面向 Cursor、Claude Code、GitHub Copilot、OpenCode、Codex、Gemini CLI 等 AI 编码 agent 的技能框架：以'规格即法律'为核心，将开发流程组织为 6 阶段 Heist 流水线（侦察、对抗式头脑风暴、规格起草、任务分解、并行执行、交付验证），每阶段需用户批准。角色体系含 Don、Consigliere、Underboss 等层级，配套 TDD 强制、Git worktree 隔离、代码审查等技能，以及跨会话的家族账本（经验/失败/戒律）。通过 npx skills CLI 或各 agent 插件市场安装。
+以黑帮组织模型构建的 spec-driven 开发技能框架：会话启动时引导 Don 编排器，将开发任务组织为侦察、对抗辩论、规格起草、任务分解、并行执行、交付验证的 6 阶段 Heist 流程，每阶段门需用户批准；配合角色层级（Consigliere/Underboss/Crew Lead/Worker）、跨任务经验账本（Ledger）与五条治理法则。通过 skills CLI 或各 agent 的插件机制安装到 Cursor、Claude Code、GitHub Copilot、OpenCode、Codex、Gemini CLI 等环境，不提供独立模型或服务。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 6 阶段规格驱动 Heist 流水线，每阶段设用户审批门
-- Don/Consigliere/Underboss/Worker 层级化 agent 角色体系
-- 家族账本跨会话沉淀成功经验、失败诊断与戒律
-- 支持 Cursor/Claude Code/Copilot/OpenCode/Codex/Gemini CLI 六类 agent 安装
+- 6 阶段 Heist 流程：侦察→辩论→规格→分解→执行→交付，每阶段门需用户批准
+- 角色层级与子 agent：含安全审计、任务分解、TDD 强制的 Worker
+- Family Ledger 跨任务记录洞察、失败与约束
+- 支持 skills CLI 一次性安装到多个已检测到的 agent
 
 ## 适用场景
 
-- 让编码 agent 按规格先行、阶段审批的流程开发功能
-- 给通用 AI agent 增加系统化调试与 TDD 强制技能
-- 在多 agent 协作中引入层级治理与状态文件化检查点
+- 在 Claude Code 等 agent 环境中按规格驱动流程开发新功能
+- 用对抗辩论（Multi-Agent Debate）打磨设计想法后再写规格
+- 要求 agent 执行 TDD 与代码审查等开发纪律
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: An AI agentic skills framework for spec-driven development, built on the organizational model of mafia.
-> L17: When you start a session, the framework bootstraps The Don — an orchestrator that analyzes your intent and routes t
+> L83: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a2a1f0fa4c9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `aa858949c9a6` · [字段定义](../../DATASET.md)*

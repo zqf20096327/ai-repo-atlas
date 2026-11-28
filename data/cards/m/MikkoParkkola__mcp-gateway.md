@@ -2,9 +2,9 @@
 
 ⭐ 92 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
 
-**自托管 MCP 网关：把大量 MCP 服务器与 API 聚合到少量工具面**
+**自托管 MCP 网关：为 AI 客户端聚合工具目录并按需调用**
 
-单个 Rust 二进制的 MCP 网关与代理：部署在 AI 客户端与后端工具之间，代理仅暴露 9-17 个固定元工具（如 gateway_search_tools / gateway_invoke），按需发现并调用后端 MCP 服务器与 REST API 工具，以降低工具定义占用的上下文；README 注明额外检索跳转会增加 token 与回合开销，价值在目录容量与策略路由。支持 110+ 内置能力、OpenAPI 导入、工具投毒校验、mTLS、热重载与断路器等。面向需要接入大量 MCP 工具的 agent 使用者，个人与非商业用途免费，商业使用需商业许可。
+单一 Rust 二进制实现的 MCP 网关与代理，置于 AI 客户端与其工具之间。它将全部 MCP 服务器与 REST API 目录移出暴露的工具列表，客户端只加载固定的少量元工具，通过 gateway_search_tools 搜索、gateway_invoke 调用后端工具。支持从 Claude Desktop、Cursor、Zed 等客户端自动导入配置，内置 110+ 能力、OpenAPI 导入、工具描述投毒校验、可选 mTLS、热重载、熔断与限流，并提供 Web 仪表盘。README 注明基准测试中元路径令牌用量更高，价值在于目录容量与策略路由。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 聚合多后端为 9-17 个固定元工具的 MCP 网关/代理
-- 110+ 内置能力，可导入 OpenAPI spec 接入 REST API
-- 工具投毒描述校验、SHA-256 能力锁定、mTLS 与消息签名
-- 约 8ms 热重载后端与配置，断路器/限流/健康检查
+- 固定元工具表面（search/invoke）替代全部后端定义，支持大量工具目录
+- 内置 110+ 能力，可通过 YAML 或 OpenAPI 导入接入 REST API
+- 工具投毒校验、SHA-256 能力固定、可选 mTLS 与消息签名
+- 约 8ms 热重载后端与配置，附熔断、重试、限流与健康检查
 
 ## 适用场景
 
-- 我在用多个 MCP 客户端时统一管理和路由所有 MCP 服务器
-- 工具太多撑爆上下文，需要按需发现而非全量加载
-- 把内部 REST API 通过 OpenAPI 导入给 agent 使用
-- 对后端工具做安全校验与按用户身份传递
+- 把多个 MCP 服务器聚合到一个自托管网关后统一管理
+- 为接入大量工具的 agent 控制暴露的工具定义数量
+- 给 agent 添加自有 REST API 作为可调用工具
+- 对后端工具做投毒校验与按用户身份路由
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/Agent 工具接入
 
 ## 证据(README 行号)
 
 > L20: MCP Gateway is a single Rust binary that sits between an AI client and all of its tools. Connect MCP servers and RE
 > L190: MCP Gateway is a tool and capability **router**. It routes MCP tool, resource, and prompt traffic to backend MCP s
+> L192: It is not a chat-completions or embeddings proxy. When a backend asks for `sampling/createMessage`, the connected 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `3eec54498a85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `152cbcd70093` · [字段定义](../../DATASET.md)*

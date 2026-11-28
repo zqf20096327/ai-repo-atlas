@@ -2,9 +2,9 @@
 
 ⭐ 88 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
 
-**自托管 GPU 模型推理服务：把 Linux 机器变成兼容 OpenAI 的 API**
+**自有基础设施上三步部署模型的推理网关与运行时**
 
-Goethe 是用 Rust 编写的自托管推理服务，将带 NVIDIA GPU 的 Linux 机器（x86_64/aarch64）转变为统一 API 端点，兼容 OpenAI、Anthropic 和 LiteLLM 客户端。三步流程：安装模型、经 API 服务、配置访问权限。支持多模型并行、跨 GPU 切分大模型、API key 的限速/过期/撤销，重启或崩溃后已加载模型自动恢复。自带 CUDA 13 运行时与编译器，仅需 NVIDIA 驱动；支持 Ampere 至 Blackwell 架构 GPU，Volta/Turing 不支持。通过 curl 安装脚本一键安装。
+Rust 编写的自托管推理服务：把一台机器变成兼容 OpenAI、Anthropic、LiteLLM API 的模型网关，模型按名称路由，多模型可并存、大模型可跨 GPU 分片。内置密钥哈希存储、限速与过期控制、per-model/per-key 指标（TTFT、decode 速度、GPU 占用），重启后自动恢复已加载模型。提供一键安装脚本、Docker 镜像与交互式菜单；自带 CUDA 运行时，仅需 NVIDIA 驱动，优化 kernel 包不可用时回退到 SGlang 或 llama.cpp。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@ Goethe 是用 Rust 编写的自托管推理服务，将带 NVIDIA GPU 的 Linux 
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 兼容 OpenAI / Anthropic / LiteLLM 客户端 API，所有模型同一地址
-- 多模型并行与跨 GPU 切分，重启后模型自动恢复
-- 自带 CUDA 13 运行时与编译器，仅需 NVIDIA 驱动（535+）
-- API key 级访问控制：限速、过期、作用域、撤销
+- 一个地址同时兼容 OpenAI/Anthropic/LiteLLM 客户端
+- 密钥仅存哈希，支持限速、过期、作用域与吊销
+- goethe metrics 按 model/key 统计 TTFT、decode 速度与 GPU 使用
+- 支持 GGUF 模型（经 llama.cpp）与跨 GPU 模型分片
 
 ## 适用场景
 
-- 在自己的工作站或服务器上托管 LLM 供团队和应用调用
-- 通过 Tailscale/WireGuard 等私有网络共享自托管模型 API
-- 多块 GPU 上并行运行或切分大模型
+- 在自有服务器或云 GPU 上托管模型并给团队共享一个 API 地址
+- 让 prompts 和数据不出自控硬件的私有推理部署
+- 一台机器并排跑多个模型并按名称路由请求
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型网关` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: Goethe turns a Linux machine into your own API, compatible with OpenAI, Anthropic and LiteLLM clients. Install it, 
-> L44: - **Easy to serve.** Every model you load is served at the same URL; a request picks its model by name.
+> L20: Goethe turns a machine into your own API, compatible with OpenAI, Anthropic and LiteLLM clients. Install it, add a 
+> L44: goethe start    # quick setup: install a model, serve it and open the gateway
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b500a9effd70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cea6332041c8` · [字段定义](../../DATASET.md)*

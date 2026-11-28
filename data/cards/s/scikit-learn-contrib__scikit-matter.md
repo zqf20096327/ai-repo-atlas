@@ -2,9 +2,9 @@
 
 ⭐ 99 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/scikit-learn-contrib/scikit-matter) · [官网](https://scikit-matter.readthedocs.io/en/latest) · 组织维护
 
-**材料科学与化学社区方法构建的 scikit-learn 兼容工具库**
+**面向材料科学与化学领域的 scikit-learn 兼容机器学习方法集**
 
-Python 库 scikit-matter（包名 skmatter），汇集源自材料科学与化学社区、与 scikit-learn 兼容的机器学习工具，可 import 后在 scikit-learn 工作流中使用。通过 pip（pip install skmatter）或 conda（conda-forge 渠道）安装，支持 Python 3.11 与 3.14，CI 覆盖 Ubuntu、macOS 与 Windows。配套论文发表于 Open Research Europe 2023，文档含教程与示例。
+scikit-matter 提供 scikit-learn 兼容的工具集合，实现源自材料科学与化学社区的方法，以 skmatter 包名发布。用户通过 pip 或 conda 安装后可直接 import skmatter 在自己的项目中使用。README 还提供稳定版与开发版文档、教程与示例入口，支持 Python 3.11/3.14 在 Ubuntu、macOS、Windows 上的测试，并给出论文引用信息。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 库 scikit-matter（包名 skmatter），汇集源自材料科学与化�
 
 ## 能力要点
 
-- scikit-learn 兼容的估计器/工具集合
-- 方法源自材料科学与化学社区
-- 提供 stable 与 latest 两版在线文档及教程
-- 有正式发表的配套论文（Open Res Europe 2023, 3:81）
+- 实现材料科学与化学社区产生的机器学习方法
+- 与 scikit-learn 兼容的工具集合
+- 支持 pip 与 conda-forge 安装
+- 提供稳定版与开发版文档及教程示例
 
 ## 适用场景
 
-- 在材料科学/化学数据的机器学习流程中使用这些方法
-- 在现有 scikit-learn 工作流中引入化学社区开发的工具
-- 科研工作中按论文引用并复现方法
+- 在材料科学项目中直接调用与 scikit-learn 兼容的特征选择等方法
+- 化学/材料数据的机器学习建模工作流
+- 为机器学习方法贡献数据集或教程的科研协作者
 
 ## 场景标签
 
- · 领域:材料科学/化学 机器学习
+ · 领域:科研计算/材料科学机器学习
 
 ## 证据(README 行号)
 
 > L5: A collection of ``scikit-learn`` compatible utilities that implement methods born out of
-> L6: the materials science and chemistry communities.
+> L29: You can then ``import skmatter`` and use scikit-matter in your projects!
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `58eab128fa44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `20beecf1a1ad` · [字段定义](../../DATASET.md)*

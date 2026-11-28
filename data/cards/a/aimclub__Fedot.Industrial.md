@@ -1,16 +1,16 @@
 # aimclub/Fedot.Industrial
 
-⭐ 88 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/aimclub/Fedot.Industrial) · [官网](https://github.com/aimclub/Fedot.Industrial/wiki) · 组织维护
+⭐ 88 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/aimclub/Fedot.Industrial) · [官网](https://github.com/aimclub/Fedot.Industrial/wiki) · 组织维护 · 中文 README
 
-**面向工业时间序列的 AutoML 框架：自动完成分类/回归/预测建模**
+**面向工业时序任务的 AutoML 框架：分类/回归/预测/异常检测**
 
-Fedot.Ind 是基于 FEDOT AutoML 框架构建的 Python 库，面向工业时间序列问题，提供分类、回归、预测与异常检测能力。高层 API FedotIndustrial 提供 fit/predict/get_metrics 接口，fit 阶段自动完成特征提取与流水线优化，输入支持 NumPy 数组与 Pandas DataFrame。开发环境要求 Python 3.10 或 3.11，暂不支持 3.12。README 附带 UCR 等 112 个数据集上的多算法基准结果与建筑能耗、PMSM 转子温度等真实案例 notebook。
+基于 FEDOT AutoML 框架构建的 Python 库，针对工业问题时序预测、分类与回归提供自动化建模。核心机制为 FedotIndustrial 类的 fit/predict 接口：fit 执行特征抽取与管道优化并返回组合管道，predict 输出目标值，get_metrics 计算质量指标；支持异常检测任务，输入接受 NumPy 数组或 Pandas DataFrame。README 提供在 UCR 等 112 个数据集上的基准结果、多变量分类与回归对比表及建筑能耗真实案例 notebook。要求 Python 3.10 或 3.11，3.12 尚不支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ Fedot.Ind 是基于 FEDOT AutoML 框架构建的 Python 库，面向工业时间
 
 ## 能力要点
 
-- fit/predict 接口自动完成特征提取与流水线构建调优
-- 支持时间序列分类、回归、预测与异常检测
-- 提供基准测试基础设施与核学习（Kernel Learning）文档
-- 附建筑能耗预测等真实工业案例 notebook
+- fit/predict 高层 API：自动特征抽取、管道优化与指标评估
+- 覆盖分类、回归、时序预测与异常检测四类任务
+- neural core 可脱离 FEDOT 独立安装，基础预测包不依赖 PyTorch
+- 附带 UCR 112 数据集基准与建筑能耗案例 notebook
 
 ## 适用场景
 
-- 用少量代码对工业时间序列做分类或回归建模
-- 自动搜索与调优时间序列预测流水线，替代手工建模
-- 复现或对比 UCR 等时间序列基准上的算法表现
+- 工业传感器时序数据的自动分类与异常检测
+- 建筑能耗等时序预测建模
+- 时序回归任务（如能耗、空气质量预测）
 
 ## 场景标签
 
- · 领域:工业/时间序列机器学习
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L73: Fedot.Ind is a automated machine learning framework designed to solve industrial problems related
-> L74: to time series forecasting, classification, and regression. It is based on
-> L111: Fedot.Ind provides a high-level API that allows you to use its capabilities in a simple way.
-> L112: The API can be used for classification, regression, and time series forecasting problems, as well as
+> L116: Fedot.Ind provides a high-level API that allows you to use its capabilities in a simple way.
+> L131: - ``FedotIndustrial.fit()`` begins the feature extraction, optimization and returns the resulting composite pipeli
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `0d3efda632b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e1242db00368` · [字段定义](../../DATASET.md)*

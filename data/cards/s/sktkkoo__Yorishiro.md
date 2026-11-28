@@ -1,10 +1,10 @@
 # sktkkoo/Yorishiro
 
-⭐ 88 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sktkkoo/Yorishiro) · 个人维护 · 中文 README
+⭐ 88 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/sktkkoo/Yorishiro) · 个人维护
 
-**让 AI 以虚拟形象常驻的 macOS 终端（Claude Code/Codex）**
+**让 Claude Code/Codex 等终端 agent 以 VRM 形象同框栖居的 macOS 终端**
 
-基于 Tauri 的 macOS 终端应用，在终端中本地运行 Claude Code 或 Codex，并以 VRM 角色（Yori）呈现：运行中视线游移、报错时表情反应、需批准时灯光提示。用户与 AI 共享同一环境，AI 可实时改灯效、场景与 UI；核心之外的一切通过 packs（persona/scene/effect/ui/ambient-ui/amenity 六类）持久化修改并热重载。支持五种视图模式、外部终端 attach、Codex 语音对话（GPT Live）、屏幕/摄像头共享、自定义 VRM 头像。用户 packs 为本地可信代码，不做沙箱。安装提供 Homebrew cask 与签名公证的 dmg（Apple Silicon/Intel）。
+一款 macOS 终端应用，在终端内运行用户已装的 Claude Code 或 Codex，并在旁边呈现配套 VRM 角色回应 agent 状态：思考时视线游移、出错时表情变化、需审批时灯光提示。agent 与用户共享同一环境，可实时改灯光、场景与 UI；除核心外的部分通过六类 pack（persona/scene/effect/ui/ambient-ui/amenity）持久扩展，可经对话重写并热加载，一键回退。用户 pack 为本地可信代码，无沙箱，也无公共 pack 注册表。提供 Homebrew/DMG 安装与源码运行两种途径。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 在终端内本地运行 Claude Code 或 Codex，附带 VRM 角色与场景
-- 六类 packs 构成 persona/场景/UI/反应，支持热重载与一键回退
-- 五种视图模式与外部终端 companion/attach 命令
-- Codex 语音对话（GPT Live）与屏幕/摄像头共享、Agent pointing（实验性）
+- 终端内本地运行 Claude Code 或 Codex，按可用性自动选择启动的 agent
+- VRM 角色（内置 Yori）呈现 agent 思考/出错/审批等状态，环境实时可变
+- 六类 pack 体系：可经对话创建/改写人格、场景、UI 等，支持热加载与一键回退
+- Codex 支持语音对话（GPT Live）、屏幕/摄像头共享与 agent 指点
 
 ## 适用场景
 
-- 在终端里以常驻虚拟形象的方式与 Claude Code/Codex 协作
-- 通过对话创建和修改 persona 与场景 packs
-- 从惯用的外部终端连接 Yorishiro 会话
-- 语音或共享屏幕与当前 agent 会话交互
+- 希望终端里的 coding agent 有可视化形象和状态反馈
+- 通过对话定制 agent 人格、场景与 UI 并即时生效
+- 用外部终端连接已运行的 Yorishiro 会话继续工作
+- 与 Codex 进行语音或屏幕共享的多模态协作
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L9:  A terminal your AI inhabits
 > L33: Yorishiro runs Claude Code or Codex locally inside its terminal.
-> L63: On launch, the configured terminal agent starts inside the terminal and **Yori**, the bundled VRM character, appear
-> L65: At launch, Yorishiro starts your preferred agent if available, including when both Claude Code and Codex are instal
+> L157: Everything in Yorishiro is composed of **packs**. There are six types:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3c82b81655e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `aadd026b5008` · [字段定义](../../DATASET.md)*

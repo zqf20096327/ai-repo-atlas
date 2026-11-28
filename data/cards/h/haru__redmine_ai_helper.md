@@ -2,15 +2,15 @@
 
 ⭐ 111 · Ruby · MIT · 推送 2026-11-27 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
 
-**为 Redmine 加 AI 聊天、智能补全与向量搜索的插件**
+**给 Redmine 加 AI 聊天、Agent、补全与向量搜索的插件**
 
-面向 Redmine 用户的 AI 辅助插件：在界面右侧添加 AI 聊天侧边栏，提供议题/Wiki 摘要、源码解释、子任务生成、行内补全（TAB 接受）、错字检查、经办人建议、待办建议、自定义命令与项目健康报告（含 REST API 与历史对比）。支持多模态附件分析（图片/PDF/文本/代码/音频），集成 MCP Server、Qdrant 向量搜索（相似议题与重复议题检测），并通过 Socket Mode 网关从 Slack 等外部聊天工具访问，网关以独立后台进程运行。向量搜索相关功能仅在配置后才可用。
+Redmine 插件，在界面右侧添加 AI 聊天侧边栏（可切换为可移动弹窗），提供问题搜索与摘要、仓库代码解释、子任务生成、行内补全、错别字检查、待办建议、负责人推荐、自定义命令、项目健康报告（支持 REST API 与 cron 定时生成）等功能。支持多模态附件分析（图片/PDF/音频等）与多种 AI 模型服务；集成 MCP Server，向量搜索依赖 Qdrant（相似问题与重复问题检测需先配置向量搜索）。另提供 Chat Channel Gateway，可从 Slack 等外部聊天工具使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 聊天侧边栏与议题/Wiki 摘要、子任务生成、行内补全
-- Qdrant 向量搜索：相似议题查找与新建议题查重（需配置）
-- 项目健康报告：Markdown/PDF 导出、历史对比、REST API 与 cron 定时生成
-- Slack 网关以独立进程外连运行，Redmine 无需公网 URL
+- AI 聊天侧边栏与多模态附件分析（图片/PDF/音频等）
+- 向量搜索支持相似问题检索与重复问题检测（依赖 Qdrant）
+- MCP Server 集成与多 AI 模型/服务支持
+- 项目健康报告生成、历史对比与 Markdown/PDF 导出，REST API 可用 cron 调度
 
 ## 适用场景
 
-- 在 Redmine 中直接向 AI 提问、总结议题与 Wiki 内容
-- 写议题和 Wiki 时获得行内补全与错字纠正
-- 通过向量搜索发现相似历史议题、避免重复建单
-- 用 Slack 在聊天工具中访问 Redmine AI 助手
+- 在 Redmine 内用 AI 摘要问题、生成子任务和评论草稿
+- 提交新问题前用向量搜索检查重复问题
+- 定期自动生成项目健康报告并跟踪趋势
+- 从 Slack 中直接向 Redmine AI 助手提问
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L13: The Redmine AI Helper Plugin adds AI chat functionality to Redmine, enhancing project management efficiency through
-> L32: - MCP server integration
+> L33: - MCP server integration
+> L34: - Vector search using Qdrant
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `032a2bc7932a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ddf076632c1f` · [字段定义](../../DATASET.md)*

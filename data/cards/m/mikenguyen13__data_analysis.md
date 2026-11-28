@@ -2,9 +2,9 @@
 
 ⭐ 101 · Stata · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
 
-**面向零基础读者的数据分析与因果推断开源书籍（R）**
+**面向零基础读者的数据分析/因果推断/计量经济学开源教材**
 
-用 bookdown 编写的在线开放书籍，覆盖描述统计、回归（OLS/GLS/MLE/惩罚回归）、广义线性与混合模型、因果推断（DID 现代估计量、断点回归、合成控制、工具变量、匹配、DAG）、敏感性分析与可复现工作流，面向缺乏统计背景、想建立统计直觉与 R 实践能力的读者。纸质版由 Springer Cham 分四卷出版，在线版以 CC BY-NC-SA 4.0 发布。本地构建需 R 与 bookdown，PDF 路线需 LuaLaTeX，用 renv 锁定包版本。
+以 bookdown 编写的开放在线教材，覆盖描述统计、推断、回归、广义线性与混合模型，重点章节介绍现代因果推断方法（交错 DID 新估计量、断点回归、合成控制、工具变量、DAG 等）。面向无统计学背景、希望兼顾统计直觉与 R 实践能力的读者。印刷版由 Springer Cham 以四卷本出版，本仓库托管在线开源版；支持本地渲染为 HTML/PDF/EPUB，用 renv 锁定 R 包版本，并部署到 GitHub Pages 与 Posit Connect Cloud，配有旧 URL 重定向机制。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从描述统计到现代因果推断方法（含 Callaway-Sant'Anna、rdrobust、sensemakr 等工具）
-- Springer Cham 2025 四卷纸质版对应的开放在线版
-- bookdown 构建，可渲染 HTML/PDF/EPUB 三种格式
+- 内容覆盖从描述统计到因果推断的完整链路，含交错 DID、断点回归、合成控制等现代估计量
+- bookdown 构建，可本地渲染 HTML/PDF/EPUB，renv 锁定包环境
+- 印刷版为 Springer Cham 四卷本（2025），仓库托管开源在线版
+- 部署流程含 sitemap 生成、canonical 链接与旧域名重定向 stub
 
 ## 适用场景
 
-- 零基础读者系统学习统计与 R 实践技能
-- 查找因果推断现代估计量（DID/RDV/合成控制等）方法参考
-- 复现书中示例并本地构建书籍
+- 零基础自学数据分析与因果推断的统计直觉与 R 技能
+- 查找交错 DID、断点回归等因果推断方法的讲解与 R 实现
+- 作为计量经济学实验设计与回归建模的参考教材
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 ## 证据(README 行号)
 
 > L16: A book on data analysis, causal inference, and econometrics, written for readers with little to no prior background
-> L29: * **Causal inference**: difference-in-differences with the modern staggered estimators (Goodman-Bacon, Callaway-San
+> L61: The book is built with bookdown and renders to HTML (gitbook), PDF (LuaLaTeX), and EPUB.
+> L22: The online edition runs from descriptive statistics through inference, regression, and causal inference, with a str
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `de28014809d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f58291e82b33` · [字段定义](../../DATASET.md)*

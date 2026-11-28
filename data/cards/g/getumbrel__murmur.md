@@ -2,15 +2,15 @@
 
 ⭐ 94 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/getumbrel/murmur) · 组织维护
 
-**自托管 Hermes AI agent 的多端聊天界面与客户端**
+**面向 Hermes Agent 的多端聊天界面，随处连接你的 AI 代理**
 
-Umbrel 团队开发的 Hermes Agent 前端应用：用户创建带个性的 agent（Buddy），通过浏览器、桌面应用（macOS/Windows/Linux）、手机、WhatsApp 和 Telegram 与单个或多个 agent 对话，agent 的记忆与会话数据保存在 Hermes 中，Murmur 读写同一份数据。可连接 ChatGPT 账号或本地模型，也支持 Ollama、OpenRouter、OpenAI、Anthropic 等。安装途径包括 Umbrel 应用商店、桌面安装包和 Docker，附带 Hermes 0.22.0，兼容 0.21.4 以上版本。
+Murmur 是开源代理 Hermes Agent 的前端应用：以 Buddy 角色形式管理多个代理，支持单聊、群聊、任务计划展示、语音通话、WhatsApp/Telegram 接入，并可连接 Notion、Linear 等外部应用。代理与记忆数据保留在用户的 Hermes 实例中，Murmur 仅做读写同步。提供 umbrelOS 应用、macOS/Windows/Linux 桌面安装包、Docker 部署和源码开发方式。要求 Hermes Agent 0.21.4 或更新版本，模型可接入 ChatGPT 计划、本地模型、Ollama 或各 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@ Umbrel 团队开发的 Hermes Agent 前端应用：用户创建带个性的 agen
 
 ## 能力要点
 
-- 浏览器/桌面/手机/WhatsApp/Telegram 多端访问同一组 agent
-- 支持群聊、@指定 agent、任务审批与计划展示
-- 可连接本地模型（Ollama、Umbrel 上运行的模型）或 OpenRouter/OpenAI/Anthropic 等 API
-- 自带 Hermes 运行或对接网络中已有的 Hermes 实例
+- 同一代理与聊天记录在浏览器、桌面端与手机间同步
+- 内置 Hermes 0.23.4，或连接网络上已有的 Hermes 实例
+- 支持 WhatsApp/Telegram 短信接入与代理群聊
+- 敏感操作前以自然语言询问并等待用户允许
 
 ## 适用场景
 
-- 在家里自托管的服务器上运行自己的 AI agent 并随时随地聊天
-- 给家人或自己创建多个有分工的 agent 并通过 WhatsApp/Telegram 联系
-- 在 Umbrel 上本地运行模型，不依赖云端对话服务
+- 在自己的硬件上运行并与多个个性化 AI 代理聊天
+- 通过手机 WhatsApp/Telegram 随时与家中代理对话
+- 让代理连接 Notion、Linear 等应用代为执行任务
+- 多个 Hermes 实例的代理集中在一个列表管理
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Umbrel 团队开发的 Hermes Agent 前端应用：用户创建带个性的 agen
 
 ## 证据(README 行号)
 
+> L7:  Chat with your own AI agents, one at a time or all together.
 > L22: Murmur is the app for Hermes Agent, the open-source agent that runs on your own hardware, remembers what matters, u
-> L134: - **Hermes does the work.** Agents are Hermes profiles and chats are Hermes sessions. Murmur reads and writes the 
-> L135: - **Hermes comes along.** On umbrelOS and with Docker Compose, Murmur runs its own Hermes right beside it, private
+> L48: Sign in with your ChatGPT plan, or run a model right on your Umbrel: Murmur picks one that fits its memory and sets
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9d9d16525dd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1e4122c2e762` · [字段定义](../../DATASET.md)*

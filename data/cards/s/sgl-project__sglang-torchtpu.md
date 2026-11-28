@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/sgl-project/sglang-torchtpu) · 组织维护
 
-**SGLang 的 PyTorch 原生 TPU 推理服务后端插件**
+**在 Google TPU 上运行 SGLang 推理服务的后端插件**
 
-sgl-project 维护的 SGLang 生态组件：通过 torch_tpu 与 Pallas 内核把 SGLang 服务引擎带到 Google TPU7x（Ironwood）上，提供 OpenAI 兼容 API，支持 eager 执行与 TPU 编译。特性包括张量/专家/数据/流水线/上下文并行、前缀缓存、KV offload、分离式 prefill/decode、FP8/MXFP4/INT4 低精度推理及 EAGLE3 等投机解码。模型覆盖 GPT-OSS、DeepSeek、Qwen、Gemma 等，部分为实验性集成。仅面向 TPU 硬件，需 Linux x86_64 与 Python 3.11-3.14。
+SGLang 的 TPU 插件，通过 torch_tpu 与 Pallas 内核将 SGLang 推理引擎带到 Google TPU（TPU7x Ironwood）。提供 OpenAI 兼容 API、前缀缓存、KV 卸载、PD 分离与编码器分离等 serving 能力，支持张量/专家/数据/流水线/上下文并行，以及 EAGLE3、MTP 等投机解码。安装方式包括 Docker 镜像、release wheel 或源码；单机单元测试可无 TPU 运行，端到端测试需 TPU 硬件。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ sgl-project 维护的 SGLang 生态组件：通过 torch_tpu 与 Pallas 内核�
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 torch_tpu + Pallas 内核在 TPU7x 上运行 SGLang 服务引擎
-- OpenAI 兼容 API，支持多种并行策略与分离式 prefill/decode
-- FP8/MXFP4/INT4 W4A16 低精度推理与 FP8 KV cache
-- 支持 EAGLE3、MTP 等投机解码方案
+- PyTorch 原生开发流程 + torch.compile 部署到 TPU7x
+- 支持 PD 分离、编码器分离（EPD）、TP 重分片等多种拓扑
+- 投机解码：EAGLE3、DFlash、DFlash2、DSPark、MTP
+- 低精度推理：FP8、MXFP4、INT4 W4A16、FP8 KV cache
 
 ## 适用场景
 
-- 在 TPU7x 集群上部署 LLM/VLM 推理服务
-- 用 PyTorch 工作流开发并编译 TPU serving 配置
-- 以 OpenAI 兼容客户端接入 SGLang TPU 后端
+- 在 Google TPU 上部署大模型与视觉语言模型服务
+- 用 OpenAI 兼容客户端接入 SGLang 推理接口
+- 对 TPU 上的模型服务做 benchmark 与精度测试
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ sgl-project 维护的 SGLang 生态组件：通过 torch_tpu 与 Pallas 内核�
 
 ## 证据(README 行号)
 
-> L5:  PyTorch-native LLM serving on Google TPUs.
 > L11: SGLang-TorchTPU brings SGLang to Google TPUs through **torch_tpu** and **Pallas kernels**. Serve large language and
+> L130: SGLang-TorchTPU is the PyTorch-native TPU backend in the SGLang ecosystem, alongside the JAX-based SGL-JAX. It bri
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c36b0dd9d68e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3293e83051e2` · [字段定义](../../DATASET.md)*

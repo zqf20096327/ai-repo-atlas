@@ -2,9 +2,9 @@
 
 ⭐ 101 · Go · 推送 2026-11-19 · [GitHub](https://github.com/kodelyx/free-gemini-api) · [官网](https://github.com/kodelyx/free-gemini-api#readme) · 个人维护
 
-**逆向 Google Gemini 网页协议的免费 OpenAI 兼容代理服务器**
+**开源 Gemini 代理：以 OpenAI 兼容 API 免费接入 Google Gemini 4 模型**
 
-用 Go 编写的本地代理引擎，通过逆向 Google 的 JSPB 扩展协议，把 Gemini 网页接口转换为 OpenAI 兼容的 /v1/chat/completions 端点，声称支持多个模型 ID 与高中低三档 thinking 控制。账号侧通过配套 Chrome 扩展自动发现本地服务器并同步会话 Cookie，支持 1–100+ 账号池负载均衡与限速冷却；使用 HTTP/3 QUIC 传输，SQLite 记录用量统计并可导出 Excel。运行方式为 go run 源码或 Docker Compose，依赖用户自己的 Google 登录态。
+用 Go 编写的本地代理服务器，将浏览器中的 Google Gemini 会话凭证（通过配套 Chrome 扩展提取 cookie）转换为 OpenAI 兼容的 REST 与流式 API，监听 127.0.0.1:8001。支持 hydrogen/neon 等 12 个模型别名、Neon 的 High/Medium/Low 思考深度控制、Agentic Task 模式切换、多账号池化负载均衡（1-100+ 账号、分层与冷却保护），提供 SQLite 用量统计与 Excel/JSON 导出，可作为 MCP 服务器运行。需要 Google 账号会话，Neon/Ultra 级模型依赖相应账号分层。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 REST/流式端点，含多档 thinking 级别模型别名
-- Chrome 扩展自动同步会话 Cookie 到本地账号池
-- 多账号负载均衡与自动限速冷却
-- SQLite 用量统计、JSON/Excel 导出与 MCP 服务器模式
+- OpenAI 兼容 API：/v1/chat/completions 流式接口，适配官方 OpenAI SDK
+- 多账号池化：最少占用负载均衡、Free/Pro/Ultra 分层与冷却保护
+- Chrome 扩展零配置 cookie 桥接（本地 WebSocket 同步）
+- Pure Go 实现 HTTP/3 QUIC 与 TLS 1.3 指纹模拟
 
 ## 适用场景
 
-- 在 Cursor/Cline 等客户端中以 OpenAI 兼容接口调用 Gemini
-- 多账号池化分摊请求负载
-- 本地统计 token 用量并导出报表
+- 把 Gemini 接入 Cursor、Cline 等编程工具作为后端
+- 用本地 OpenAI SDK 调用 Gemini 并控制思考深度
+- 管理多个 Google 账号做池化请求分发
+- 统计 token 用量并导出成本报表
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: Until now, Argon's thinking controls were locked behind Google's internal web interface. This repository reverse-en
-> L125: |`POST`|`/v1/chat/completions`|OpenAI-compatible chat & streaming completions (Default: `gemini-3.8-flash`, Fronti
+> L10:  The open-source, drop-in OpenAI-compatible proxy engine that unlocks Google's official <ins>Gemini 4 Hydrogen</ins
+> L36: |**🛡️ Distributed Account Pooling**|Connect 1 to 100+ accounts with automatic least-busy load-balancing, tier segre
+> L140: |`POST`|`/v1/chat/completions`|OpenAI-compatible chat & streaming completions (Models: `hydrogen`, `neon-high`, `a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `0b7d9e194b6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9b09119bb11e` · [字段定义](../../DATASET.md)*

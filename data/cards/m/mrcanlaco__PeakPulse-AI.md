@@ -2,9 +2,9 @@
 
 ⭐ 97 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mrcanlaco/PeakPulse-AI) · [官网](https://pulse.freqpilot.dev) · 个人维护 · 中文 README
 
-**金融衍生品市场的实时异常检测与时间序列 ML 引擎**
+**实时金融衍生品市场异常检测与时序 ML 雷达系统**
 
-基于 Binance USD-M 永续合约公开数据（资金费率、持仓量、Taker 成交比、多空比等）的实时扫描系统：以 5 分钟周期扫描数百个交易对，运行冻结的 ML 模型输出概率预测，并带独立的异常雷达层（0-100 观察分）与 Telegram 告警。训练管线采用 Walk-Forward 验证、embargo、point-in-time as-of join 与校准，serving 端 checksum 校验失败即 fail-closed。非托管、不自动下单，遵循 Human-in-the-loop。提供 React Dashboard、Docker Compose 一键部署与 Windows 批处理启动脚本。
+面向加密货币衍生品市场的实时监控平台：采集 Binance Futures 的 OHLCV、资金费率、持仓量、Taker 成交量比等 Point-in-Time 数据存入 DuckDB，用冻结的 ML bundle 打分识别过热与反转形态，并通过 Telegram 与 Web Dashboard（React + Vite）分发信号。采用两层架构：Fibo Short 主引擎发可执行信号，V3.1 Radar 层仅在界面展示；强调 Human-in-the-loop、非托管、不自动下单，ExecutionEngine 处于锁定状态。提供 Docker Compose 部署与 Windows/Linux 运行脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Walk-Forward 验证、embargo、as-of join 等反数据泄漏机制
-- 冻结模型 bundle 带 SHA-256 校验与 isotonic 校准，fail-closed serving
-- 24/7 扫描数百个 Binance Futures 交易对并发送 Telegram 告警
-- React + Vite Web Dashboard 展示 K 线图与实时信号流
+- 24/7 扫描 Binance Futures 数百交易对的 5 分钟周期实时检测
+- Walk-Forward 验证、embargo、as-of join、checksum 与 fail-closed serving 机制
+- 冻结模型 bundle（SHA-256 校验）+ 校准器才允许 live 报警
+- Docker Compose 一键部署，Windows/Linux 脚本与自恢复 Supervisor
 
 ## 适用场景
 
-- 实时监控加密衍生品市场的波动与异常信号
-- 通过 Telegram 接收异常告警并在 Dashboard 查看详情
-- 复用其反泄漏训练管线构建自己的金融时间序列模型
+- 监控加密合约市场的资金费率与持仓量异常
+- 接收带入场/止损/止盈计划的 Telegram 信号并人工决策
+- 部署在 VPS 上 24 小时运行市场雷达与仪表盘
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+ · 领域:金融科技/量化监控
 
 ## 证据(README 行号)
 
-> L17: Khác với các công cụ phân tích kỹ thuật truyền thống chỉ dựa vào giá đóng/mở cửa (OHLCV), **PeakPulse AI** kết hợp 
-> L66: - 🔍 **Live Scanner Daemon (24/7):** Tự động quét theo thời gian thực hàng trăm cặp giao dịch Binance Futures theo c
-> L71:  - Đánh giá mô hình bằng **Walk-Forward Validation**, embargo và các kiểm tra hồi quy point-in-time nhằm giảm rủi r
+> L72: - 🔍 **Live Scanner Daemon (24/7):** Tự động quét theo thời gian thực hàng trăm cặp giao dịch Binance Futures theo c
+> L75: - 🤖 **Machine Learning & Self-Learning Daemon:**
+> L111: 1. **Tầng 1 — Quét Quá nhiệt & Lưu trữ (V3.1 ML Radar):** Quét nến OHLCV 5m, Open Interest, Funding Rate, Taker Vo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `f2c72ba0e704` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ab59d084df0b` · [字段定义](../../DATASET.md)*

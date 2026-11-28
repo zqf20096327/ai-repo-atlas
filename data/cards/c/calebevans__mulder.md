@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/calebevans/mulder) · 个人维护
 
-**自主数字取证调查 agent：对取证证据自动产出事件报告**
+**自动化数字取证与应急响应调查的 Agent 管线**
 
-面向 DFIR/事件响应人员的自主调查工具：输入含磁盘镜像、内存转储、PCAP、事件日志的证据目录，经五阶段（编目、提取、跨系统分析、对抗性替代叙事、报告）流水线运行，阶段间设质量门禁；产出带 MITRE ATT&CK 映射的事件报告、IOC 导出与审计日志。关键机制：全部 140+ 工具调用走类型化 MCP 接口、禁用 shell 与网络，提交时在 API 边界校验证据引用以防捏造；三个流水线角色可分配给不同模型以控制成本。README 给出 Claude Opus、Kimi、GLM 等模型在 NIST CFReDS 数据集上的多次运行评分卡。以 pipx/uv 安装或 Docker 镜像运行，需 SIFT 或自行安装取证工具链。
+Mulder 读取磁盘镜像、内存转储、PCAP 和事件日志等取证证据，运行五阶段自主调查（编目、提取、跨系统分析、对抗性替代叙事、报告），阶段间设置质量门。全部 140+ 工具调用经类型化 MCP 接口，禁用 shell 与内置工具；append-only 审计日志在 API 边界校验 evidence_refs，结构性阻止伪造证据引用的报告。输出含 MITRE ATT&CK 映射的 Markdown/HTML 报告、FTS5 案例数据库、STIX 2.1 IOC 导出。可通过 pipx/uv 安装或 Docker 运行，也可作为 MCP server 接入。README 展示了三款模型在 NIST CFReDS 案例上的评分结果，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 五阶段自主调查流水线，阶段间质量门禁与有界重试
-- 140+ 工具调用全部走类型化 MCP 接口，禁用 shell 与 Claude Code 内置工具
-- 提交时校验 evidence_refs 指向追加式审计日志中的真实 tool_call_id，结构性阻止捏造引用
-- 整合 35+ 开源取证工具（Volatility 3、Sleuth Kit、Zeek、YARA 等）
+- 五阶段调查管线与对抗性『替代叙事』自审阶段
+- 全 MCP 类型化工具调用，禁用 shell 与网络访问，append-only 审计日志校验证据引用
+- 集成 35+ 开源取证工具（Volatility 3、Sleuthkit、EZ Tools、Zeek 等）
+- 支持多模型分配三个 pipeline 角色以做成本优化
 
 ## 适用场景
 
-- 对磁盘镜像/内存转储/网络抓包做自动化事件调查并生成报告
-- 输出带 MITRE ATT&CK 映射与 IOC 导出（STIX 2.1/CSV）的结构化取证结论
-- 用对抗性自查阶段挑战初步结论，降低误报与叙事偏差
+- 对磁盘镜像、内存转储、PCAP 证据做自动化事件调查
+- 生成带 MITRE ATT&CK 映射与 IOC 导出的事件报告
+- 威胁狩猎中跨系统关联事件并识别覆盖缺口
+- 作为 MCP server 为 Claude Desktop 等提供取证工具
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4: Mulder takes a directory of forensic evidence (disk images, memory dumps, PCAPs, event logs) and runs a five-phase a
-> L30: Each investigation runs through five phases with quality gates between them. Phases 2-4 use a plan-and-execute pipe
-> L42: **No shell access, no built-in tools.** All 140+ tool invocations go through typed MCP interfaces with validated pa
+> L6: Mulder takes a directory of forensic evidence (disk images, memory dumps, PCAPs, event logs) and runs a five-phase a
+> L32: Each investigation runs through five phases with quality gates between them. Phases 2-4 use a plan-and-execute pipe
+> L46: **Anti-hallucination at the API boundary.** Every finding must cite `evidence_refs` that are real `tool_call_id` va
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b912df12f6d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f34653ed2b49` · [字段定义](../../DATASET.md)*

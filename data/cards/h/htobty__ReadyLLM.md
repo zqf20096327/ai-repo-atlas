@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/htobty/ReadyLLM) · 个人维护 · 中文 README
 
-**通过可视化界面部署、监控与调优本地 LLM 的 Web 工具**
+**给本地 LLM 用户做参数调优与部署监控的可视化平台**
 
-FastAPI + React 构建的本地及局域网 LLM 部署管理工具：以"目标机"（本机或 SSH 远程）为单位管理推理引擎（llama.cpp/vLLM/SGLang/ComfyUI），探测硬件并推荐适配模型，从 HuggingFace/ModelScope/hf-mirror 三源下载模型并校验完整性。提供 GPU/吞吐/延迟的 WebSocket 实时监控、两阶段参数自动调优、可接入自有 LLM API 的 AI Agent 调优，以及在 ComfyUI 之上的文生图/文生视频面板。限制：vLLM 在 Windows 需经 WSL2 运行。
+通过 Web 界面统一管理本地或 LAN 远程目标机上的 LLM 推理：支持 llama.cpp / vLLM / SGLang 一键启停与参数调整、WebSocket 实时推送 GPU/显存/吞吐/延迟曲线、两阶段自动参数搜索与基准测试，也可接入用户自有 LLM API 做多轮迭代调优；并基于 ComfyUI 提供文生图/文生视频能力。面向需要自建本地推理服务的开发者，需 Python 3.9+ 与 Node.js 18+ 运行控制端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ FastAPI + React 构建的本地及局域网 LLM 部署管理工具：以"目标�
 
 ## 能力要点
 
-- 统一目标机管理：本机或 SSH 远程，自动探测 OS 与 GPU/显存/内存
-- 一键部署 llama.cpp/vLLM/SGLang，引擎缺失时可自动下载/编译安装
-- 两阶段参数自动调优（延迟/吞吐/prefill 目标）+ LLM 驱动的 Agent 调优
-- 基于 ComfyUI 的文生图、文生视频、分镜生成与 AI 超分
+- 两阶段参数搜索调优，附显存可行性预检与基准测试
+- WebSocket 实时监控 GPU 利用率、显存、吞吐与延迟
+- 统一目标管理：本地或 SSH 远程机，自动探测 OS 与硬件
+- 模型商店支持 hf-mirror / ModelScope / HuggingFace 三源下载
 
 ## 适用场景
 
-- 给本地或局域网多台机器统一部署和运行 LLM 推理服务
-- 不知道模型该用什么参数时做自动调优并实时监控性能
-- 在同一个界面里同时管理文本模型和 ComfyUI 图像/视频生成
+- 给本机或局域网机器上的 llama.cpp/vLLM 服务找到适配硬件的启动参数
+- 下载模型并一键部署推理服务
+- 持续监控本地 LLM 服务的吞吐与延迟
+- 用 ComfyUI 生成图像和视频内容
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ FastAPI + React 构建的本地及局域网 LLM 部署管理工具：以"目标�
 
 > L7: Deploy, monitor, and tune large language models through a visual interface — plus image / video generation on top of
 > L57: - **One-click deployment**: start / stop inference services (llama.cpp, vLLM, SGLang) with manually tweakable runti
+> L59: - **Smart tuning**:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `84957d058db4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4e716d9b0f08` · [字段定义](../../DATASET.md)*

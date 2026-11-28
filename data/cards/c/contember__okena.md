@@ -2,9 +2,9 @@
 
 ⭐ 104 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
 
-**Rust 原生终端复用器，带 AI 工具状态与用量集成**
+**用 Rust/GPUI 构建的终端复用器：多项目工作区与工作区恢复**
 
-基于 Rust 与 GPUI（Zed 编辑器的 UI 框架）构建的原生终端复用器，提供分屏、标签页、可脱离窗口、命令面板与工作区自动恢复。支持 dtach/tmux/screen 会话持久化、git worktree 管理、okena.yaml 项目服务与 Docker Compose 集成、远程 HTTP/WebSocket 控制 API 及 React Native 移动端。AI 相关部分为可选启用的 Claude Code 实时状态与用量跟踪、OpenAI Codex 状态监控，及面向 Claude Code 的图片粘贴与 Shift+Enter 多行输入。三平台提供安装脚本，macOS/Linux/Windows 均支持。
+Okena 是基于 Rust 与 GPUI（Zed 编辑器 UI 框架的 retained-mode 构建）的原生终端复用器，提供分屏、标签页、可分离窗口、命令面板与工作区状态自动持久化。功能覆盖 alacritty_terminal 终端仿真、搜索、图片粘贴、会话持久化（dtach/tmux/screen 后端）、git worktree 管理、Docker Compose 服务面板、远程 HTTP/WebSocket 控制与移动端/Web 客户端。通过官方脚本安装于 macOS/Linux/Windows，内置自动更新与 SHA256 校验；也可用 cargo 从源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 分屏/标签/可脱离窗口与命令面板
-- dtach/tmux/screen 会话持久化（含 WSL）
-- 可选启用的 Claude Code 状态与用量跟踪、Codex 状态监控
-- 远程控制 API 与 React Native 移动端伴侣应用
+- 分屏、标签、可分离窗口与工作区自动保存/恢复
+- 基于 dtach/tmux/screen 的会话持久化与自动检测
+- git worktree 管理：创建、同步监视、关闭时 merge/stash
+- Claude Code / Codex 状态与用量监控（设置中可选择性开启）
 
 ## 适用场景
 
-- 多项目多终端的日常工作区管理
-- 在终端中配合 Claude Code 等 AI 工具并跟踪其用量
-- 通过手机或浏览器远程操作本地终端
+- 在同一界面管理多个项目的终端、服务与 git worktree
+- 重启应用后恢复此前的布局与终端状态
+- 通过远程 API 或移动端/Web 客户端访问本地终端
+- 监控 Claude Code 与 Codex 的状态和用量限额
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: A fast, native terminal multiplexer built in Rust with GPUI (the UI framework from Zed editor).
+> L5: A fast, native terminal multiplexer built in Rust with GPUI Fast, a retained-mode build of GPUI (the UI framework fr
 > L112: ### AI Tool Integration
+> L63: - **Session backends** - Keep terminals alive across app restarts using dtach, tmux, or screen (Unix)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `2302fe91f6f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `148d77f35938` · [字段定义](../../DATASET.md)*

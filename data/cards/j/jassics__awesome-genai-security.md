@@ -2,9 +2,9 @@
 
 ⭐ 92 · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
 
-**GenAI/Agentic AI 安全领域链接与资源的策展清单**
+**GenAI/LLM/Agent 安全资源的策展清单**
 
-面向从业者的策展清单：汇总与 GenAI、LLM、RAG、MCP、Agent 及 Agentic AI 安全相关的书籍、视频、课程、认证、红队资料、教程博客与真实攻击事件记录。内容按 LLM/RAG/MCP/Agents 等子域拆分为独立分类页，主页保留跨领域材料（书籍、课程、认证、法规与事件时间线）。已合并 awesome-agentic-ai-security 清单，声明定位为实践导向而非学术跟踪。
+面向 GenAI、LLM、RAG、MCP、Agent 及 Agentic AI 安全领域的链接与参考资料清单，收录图书、视频、播客、教程（免费或付费）、课程、认证、红队指南及攻击事件时间线。按 LLM、RAG、MCP、Agent、多 Agent、运行时、可观测性、事件响应等子领域分页面组织，每个类别含论文/标准、工具、攻击事件与 CTF 实践。定位为 practitioner-focused，学术追踪指向关联清单 awesome-llm-security 与 awesome-mcp-security。许可为 GPL v3，接受 PR。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 LLM/RAG/MCP/Agents/A2A/运行时/可观测性等 7 个安全子域分类页
-- 收录书籍、课程、认证、红队指南与学习路线等跨领域资源
-- 按时间倒序记录 GenAI 安全真实攻击与泄露事件（15 起以上）
-- 已合并 awesome-agentic-ai-security 清单
+- 按 8 个 GenAI 安全子领域组织，各含论文/标准、工具、攻击与 CTF
+- 收录图书、课程、认证、学习路线图与面试题库
+- 维护按时间排列的真实攻击事件时间线及威胁演化观察
+- 合并了 awesome-agentic-ai-security 清单，并提供关联专深清单
 
 ## 适用场景
 
-- 系统学习 LLM 与 Agentic AI 安全知识并规划职业路径
-- 查找各安全子域的工具、标准与实践资源
-- 跟踪 GenAI 相关真实攻击事件与漏洞案例
+- 系统学习 GenAI/LLM 安全的入门与进阶路径
+- 准备 AI 安全岗位的认证与面试
+- 为 Agent/RAG 系统做威胁建模时查找攻击案例与红队指南
+- 跟踪 GenAI 领域的安全事件与供应链威胁
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: A curated list of links, references, books, videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices, etc.
-> L14: ## GenAI Security Categories
+> L15: Each sub-domain of GenAI security has its own page with papers/standards, tools, attacks & incidents, and practice/
+> L28: Cross-cutting material that doesn't belong to a single category — books, courses, certifications, regulation, and t
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `098324d5a377` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `82f01352d482` · [字段定义](../../DATASET.md)*

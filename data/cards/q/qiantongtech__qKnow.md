@@ -2,9 +2,9 @@
 
 ⭐ 299 · Java · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/qiantongtech/qKnow) · [官网](https://community.qknow.ai/) · 组织维护 · 中文 README
 
-**面向企业的开源知识增强 Agent 平台，构建 RAG 与知识图谱应用**
+**面向企业知识场景的开源 AI Agent 构建平台**
 
-qKnow 是一个围绕知识增强的开源 AI Agent 平台：将手册、政策与业务数据组织为知识库与知识图谱，在可视化画布上编排模型、知识与工具节点构建 Workflow/Chatflow/Agent（Bot），支持全文/向量/混合检索、Top-K 与相似度阈值调参、引用溯源与检索测试。技术上前后端分离，后端 JDK 17 + Spring Boot 3 + Spring AI，存储用 MySQL/Redis/Neo4j/Weaviate，支持 Docker Compose 部署或源码运行，采用附带附加条款的 Apache 2.0 许可。
+qKnow 围绕知识增强构建：将手册、政策与业务数据整理为知识库和知识图谱，在可视化画布上连接模型、知识与工具节点编排 Workflow、Chatflow 与 Agent（Bot），再通过应用中心绑定 Bot 与知识资源生成可复用的应用实例。支持从文档或数据库抽取实体与关系构建图谱，提供全文/向量/混合检索测试与引用溯源。技术栈为 JDK 17 + Spring Boot 3 + Spring AI 后端、Vue 3 前端，依赖 MySQL、Redis、Neo4j、Weaviate 存储，提供 Docker Compose 与源码两种部署方式。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ qKnow 是一个围绕知识增强的开源 AI Agent 平台：将手册、政策�
 
 ## 能力要点
 
-- 知识库 RAG 与实体/关系抽取构建知识图谱，答案可引用溯源
-- 可视化画布编排 Workflow/Chatflow/Agent，可接入 MCP 服务与业务 API
-- Bot 与应用实例分离，一个 Bot 可复用绑定到多个业务应用
-- 支持 Docker Compose 部署与源码运行两种方式
+- 知识库 RAG 与知识图谱问答结合，支持实体/关系抽取与图谱可视化
+- 可视化画布编排 Workflow、Chatflow、Agent，可接入 MCP 服务与业务 API
+- 检索测试支持全文/向量/混合搜索，可调 Top-K 与相似度阈值，答案附引用溯源
+- 应用复用机制：一个 Bot 可绑定不同知识资源生成多个应用实例
 
 ## 适用场景
 
-- 把产品手册与政策文件建成知识库做企业知识问答
-- 抽取文档与数据库中的实体关系构建行业知识图谱
-- 编排支持工单查询等工具调用的业务 Bot
-- 多个团队复用同一问答逻辑并绑定各自知识资源
+- 把产品手册、政策文件整理成知识库供团队问答
+- 构建能查工单进度、答产品问题的客服 Bot
+- 从文档和数据库抽取实体关系构建企业知识图谱
+- 多个团队复用同一问答逻辑但绑定各自的知识材料
 
 ## 场景标签
 
-`知识图谱` `RAG` `文档问答` `工作流自动化` · 领域:效率与自动化
+`RAG` `知识图谱` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `732b26a79e05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d6b43db7d815` · [字段定义](../../DATASET.md)*

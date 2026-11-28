@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/HeshamFS/materials-simulation-skills) · [官网](https://www.skills.sh/heshamfs/materials-simulation-skills) · 个人维护
 
-**给 AI 编程代理的 24 个计算材料学/数值模拟技能包**
+**为 AI 编码 agent 提供计算材料学与数值模拟技能集合**
 
-遵循开放 Agent Skills 标准的技能合集：将数值稳定性、时间步进、网格收敛、求解器诊断、SLURM 部署、V&V、FAIR 数据与 CMSO 本体等领域知识打包为可被 Claude Code、Codex、Cursor、GitHub Copilot 等 20+ 工具自动发现加载的技能（指令+脚本）。提供 npx/gh skill 生态安装器与 mss CLI 捆绑安装，CI 中以确定性 eval 覆盖全部用例（115 用例/725 断言）；明确声明 agent 提升幅度未验证。
+提供 24 个遵循开放 Agent Skills 标准的技能，覆盖数值方法、模拟工作流、HPC 部署、验证与确认（V&V）、FAIR 数据、鲁棒性与材料本体等 8 个类别，可在 Claude Code、Codex、Cursor 等 20+ 工具中使用。每个技能是指令加经测试的小脚本，agent 按需自动加载；所有脚本可手动运行核验，规则标注来源（如 ASME V&V20）。README 声明尚未证明带技能的 agent 科学回答更优。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 24 个技能覆盖 8 类：核心数值方法、模拟工作流、HPC 部署、V&V、FAIR 数据、本体等
-- 兼容 20+ agent 工具，生态安装器开箱即用，另带 mss CLI 按捆绑包安装
-- CI 强制 100% 确定性 eval 覆盖（115 用例、725 断言），规则引用 ASME V&V20 等标准
-- README 显式声明 live-agent 提升未验证、确定性通过不等于物理模拟正确
+- 24 个技能覆盖 8 个类别（数值、工作流、HPC、V&V、本体等）
+- 遵循开放 Agent Skills 标准，兼容 20+ agent 工具
+- 每个脚本经单元/集成/解析基准/负对照测试并有 CI 覆盖
+- 提供 mss CLI 列出、打包安装与手动运行技能脚本
 
 ## 适用场景
 
-- 让 AI 编程代理自动检查 CFL 稳定性、网格收敛等数值问题
-- 生成 SLURM 脚本与诊断 HPC 运行时故障
-- 为材料模拟项目做验证与确认（V&V）和 FAIR 数据打包
+- 让 agent 检查时间步长/网格的数值稳定性与收敛性
+- 生成 SLURM 脚本并诊断 HPC 运行时问题
+- 为模拟数据做 FAIR 可复现性打包
+- 对求解器不收敛等失败做跨代码的失败分诊
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: > **New to Agent Skills?** A "skill" is a portable folder of instructions + small scripts that an AI coding agent *
-> L27: No prompt engineering, no copy-pasting formulas. **24 skills** span numerical methods, simulation workflows, HPC de
-> L50: npx skills add HeshamFS/materials-simulation-skills          # any agent → ~/.agents/skills/
+> L7: Agent Skills
+> L18: **24 skills** cover numerical methods, simulation workflows, HPC deployment, verification and validation, FAIR data
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3dec4b9df65f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `96dc9458f7ae` · [字段定义](../../DATASET.md)*

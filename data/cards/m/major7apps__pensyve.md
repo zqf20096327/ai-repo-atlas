@@ -2,9 +2,9 @@
 
 ⭐ 101 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/major7apps/pensyve) · 组织维护
 
-**AI agent 的持久化记忆运行时：跨会话存取事实与对话**
+**为 AI agent 提供跨会话持久记忆的运行时**
 
-开源的 agent 记忆运行时，存储事实、对话（情景）、观察与动作结果四类记录，供后续会话检索。Rust 引擎用 SQLite 做本地存储并在本地运行 embedding 模型做语义搜索，无需账号或 API key；可通过 Python SDK、MCP server（供 Claude Code/Cursor/Codex 使用）、CLI、REST 网关访问，TypeScript/Go SDK 经自托管网关连接。注意：Pensyve Cloud 已于 2026-10-01 关闭，项目处于维护模式，仅提供安全修复与依赖更新，不再新增功能。
+开源的 AI agent 持久记忆运行时，以 Rust 引擎实现，用 SQLite 本地存储并在本地运行嵌入模型做语义检索，存储事实、对话、观察与行动结果四类记录，供 agent 在后续会话中检索复用。提供四种接入方式：Python SDK（进程内运行引擎）、本地 MCP 服务器（供 Claude Code/Codex/Cursor 等客户端调用）、HTTP 网关（REST 与 MCP HTTP，支持 PostgreSQL）、CLI 工具。本地使用无需账号或 API key；嵌入模型首次加载时可能需下载。项目处于维护模式，仅做安全与依赖更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四类记忆记录：事实/对话/动作结果/观察
-- 本地 SQLite 存储 + 本地 embedding 模型语义搜索，无需 API key
-- 多接入方式：Python SDK、MCP server（stdio/HTTP）、CLI、REST 网关
-- consolidation 机制提升重复事实并更新记忆保留
+- 四种接入接口：Python SDK、MCP 服务器、HTTP 网关、CLI
+- 本地嵌入模型语义检索，本地使用无需账号或 API key
+- 四类记忆记录（语义/情景/程序性/观察）与巩固机制
+- LangChain/LangGraph 适配器，TypeScript/Go SDK 经网关接入
 
 ## 适用场景
 
-- 给 Python agent 增加跨会话持久记忆
-- 让 Claude Code、Cursor 或 Codex 通过 MCP 读写记忆
-- 用 TypeScript/Go SDK 共享自托管的团队记忆库
+- 给 Python agent 添加跨会话的持久记忆
+- 让 Claude Code、Cursor、Codex 等客户端跨会话记住上下文
+- 自托管共享记忆存储供多客户端经 REST 访问
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L10: Pensyve is an open-source runtime for persistent AI agent memory. It stores facts,
-> L12: in later sessions. You can use it through Python, a Model Context Protocol
-> L16: locally to search by meaning. TypeScript and Go clients connect to a gateway
+> L104: Pensyve's local MCP memory server lets clients such as Claude Code, Codex,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `6ef96734deca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7534a702e096` · [字段定义](../../DATASET.md)*

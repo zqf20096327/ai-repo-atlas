@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/shuishuipingan/trae2api-hub) · [官网](https://trae2api-hub-eybpg15659n.qoder.zone/) · 个人维护 · 中文 README
 
-**Trae 国际/国内双区多账号 OpenAI 兼容网关**
+**为自托管用户提供 Trae 双区多账号的 OpenAI 兼容网关**
 
-把 Trae 国际版与国内版的原生模型服务封装为 OpenAI 兼容 API，提供 Chat Completions、Responses（Codex / Claude Code）与 Anthropic Messages 三种协议，支持双区账号池、按模型归属自动换区、模型目录、流式推理与工具调用。附带 Web 监控看板，含额度预警与自动降级、API Key 模型白名单与日配额、配置备份/恢复与一键更新。单进程标准库实现，推理链路零 pip 依赖，提供本机脚本、Docker Compose 与 GHCR 镜像三种部署方式。SOLO Agent 通道需有效 accessToken 与匹配的 device_id/machine_id，非无账号方案。
+将 Trae 国际版与国内版的原生模型服务封装为 OpenAI 兼容 API 的反向代理网关，支持 Chat Completions、Responses（Codex/Claude Code）与 Anthropic Messages 三种协议。核心机制包括：浏览器 OAuth 导入账号的双区账号池、按模型归属自动换区路由、API Key 级白名单与日配额、额度预警与自动降级，以及带 8 个页签的 Web 监控看板。标准库实现，CN/INTL 推理链路零 pip 依赖；国际版 1.0.0 起直连官方接口，不再依赖 Trae 桌面版。企业版账号未接入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双区账号池：多账号权重、冷却、轮换、会话亲和与自动换区路由
-- 三种 API 协议：OpenAI Chat Completions / Responses / Anthropic Messages
-- API Key 治理：模型通配白名单、日配额（请求数/Token）、按 Key 用量透视
-- 额度预警与自动降级，响应头 X-Trae-Degraded 标记
+- 双区账号池：多账号、权重、冷却、失败重试与自动轮换
+- API Key 治理：模型通配白名单、日配额、用量透视
+- 额度预警 + 自动降级，响应头 X-Trae-Degraded 标记
+- 玻璃拟态 Web 看板与配置一键备份/恢复
 
 ## 适用场景
 
-- 把 Trae 账号封装成 OpenAI 兼容接口给 Cursor、Cline、Claude Code 等客户端使用
-- 多账号池化管理 Trae 额度并自动降级到备用模型
-- 团队内按 API Key 分配配额与限制可用模型
+- 把 Trae 账号封装成 OpenAI 兼容接口供 Cursor、Claude Code 等客户端调用
+- 团队内分发受白名单与日配额约束的 API Key
+- 管理多个 Trae 账号的额度并在耗尽时自动切换备用模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Trae2API-Hub** 把 Trae **国际版**与**国内版**的原生模型服务封装成标准 **OpenAI 兼容 API**，支持 Chat Completions、Responses（Codex / Claude 
-> L64: - OpenAI **Chat Completions**：`/v1/chat/completions`
-> L68: - 兼容 Cursor、Continue、Cline、Codex、Claude Code、OpenAI SDK 等
+> L67: - OpenAI **Chat Completions**：`/v1/chat/completions`
+> L77: - 单进程、标准库实现，CN/INTL 推理链路零 pip 依赖
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `602dbb03bf95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b2be9e3bc4eb` · [字段定义](../../DATASET.md)*

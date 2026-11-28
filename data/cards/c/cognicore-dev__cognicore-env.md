@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
 
-**给 AI agent 的持久记忆、反思与安全层 Python 库**
+**为 Claude Code/Codex 提供本地会话记忆与续接的 MCP 工具**
 
-面向 AI agent 开发者的记忆与反思基础设施库：跨会话存储经验（包括失败的尝试）、按语义召回、从重复失败中提炼教训、在输入到达 agent 前拦截提示注入。默认零强制依赖、进程内运行，检索采用 BM25 加多跳图遍历（可选语义检索 extra）。提供 MCP server（含托管端点，OAuth 2.1 登录）供 Claude Code、Cursor 等客户端接入，附带 mem0 迁移、CLI、回放分支及可选 RL 训练组件。已知限制：词法检索在会话词汇与查询差异大时失效。
+以本地 SQLite 存储编码会话记忆的工具：会话结束时由 hooks 抽取决策、待办与关键值，重开项目时启动 hook 供给约 700 token 的简报，agent 可通过 recall 工具检索细节；检索在进程内完成，默认规则抽取器无需模型 API key。按 Git 仓库分组会话，保存前对检测到的密钥做脱敏。提供 CLI、本地 MCP 服务器、Python SDK、可选托管同步，并支持导入 ChatGPT 导出的历史对话。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 零强制依赖，进程内运行，无需向量库与嵌入服务
-- BM25 + 多跳图检索适配 LongMemEval 多会话证据组合
-- NexusShield 在提示注入到达 agent 前拦截
-- MCP server（含托管端点）与 Claude 插件、mem0 签名导入导出
+- 会话间的本地记忆续接：启动 hook 生成带预算的简报，recall 工具补充检索
+- BM25 + 多跳检索在进程内运行，无需向量库或 embedding 服务
+- MCP server 提供 10 个工具，兼容任意 MCP 客户端
+- 可导入 ChatGPT ZIP/JSON 导出并按项目检索、回溯来源
 
 ## 适用场景
 
-- 让我的编码 agent 记住上次会话中已失败与已验证的方案
-- 为 MCP 客户端（Claude Code/Cursor）接入持久记忆而无需改代码
-- 在 agent 前置拦截提示注入与越狱尝试
-- 跨环境迁移经过签名验证的记忆数据
+- 在 Claude Code 与 Codex 之间交接未完成的任务与上下文
+- 给自研 Python agent 接入可检索的本地记忆库
+- 把 ChatGPT 历史导出整理为可检索的项目决策档案
 
 ## 场景标签
 
-`Agent 记忆` `网络安全` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: CogniCore is a memory and reflection layer that keeps it. It runs in-process, on plain Python —
-> L64: |**MCP server**|Use CogniCore from Claude Code, Cursor and any other MCP-compatible client|
+> L3: **Local-first session memory for Claude Code and Codex**
+> L32: 1. **Capture.** At the end of a coding session, hooks extract decisions, open tasks, facts, and exact values such a
+> L71: |Another MCP client|Configure the local server or add the hosted endpoint|Use the memory tools from your client|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2ac0b9e7b2fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5f5a8a98f303` · [字段定义](../../DATASET.md)*

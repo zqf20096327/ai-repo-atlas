@@ -2,9 +2,9 @@
 
 ⭐ 92 · HTML · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护 · 中文 README
 
-**面向 AI agent 开发者的持久记忆与学习开放协议**
+**AI Agent 的持久记忆与学习开放协议**
 
-KIP 2.0（规范草案）为 agent 开发者定义持久记忆与学习的认知状态协议：以真值中立的 Proposition 与带立场的 Assertion 区分陈述与信念，读取时计算信念投影，三种变更各留独立历史；提供 Watch 主动注意、结果证据通道、技能生命周期与签名 Cognitive Capsule 导出。仓库含规范、TypeScript 工具链与 VS Code 扩展；不含生产引擎，自声明无学习结果，v1 已冻结。
+KIP（Knowledge Interaction Protocol）是面向 AI Agent 持久记忆与学习的开放协议：将经验、证据、知识与技能组织为可携带、可审计的认知状态。核心机制包括真值中立的 Proposition 与携带立场/证据的 Assertion 分离、读取时经 Epistemic Projection 计算 Belief、三类变更保留独立历史、Watch/action_gate 等主动层机制，以及通过 Outcome Evidence 与 Skill 生命周期连接结果反馈。协议只定义信号，策略由 Brain 实现层持有。当前默认版本 2.0 为规范草案，v1.0 已冻结供迁移参考；仓库不含生产引擎。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ KIP 2.0（规范草案）为 agent 开发者定义持久记忆与学习的认知
 
 ## 能力要点
 
-- 区分 Meaning/Belief/Authority：Proposition 真值中立，信念为读取时计算的 Epistemic Projection
-- 主动层四机制：Watch（含 silence watch）、action_gate、LIST DEPENDENTS、PURGE PAYLOAD
-- 技能生命周期 proposed→trialed→adopted→revoked，晋升需不可变 EvaluationRecord 佐证
-- 认知状态以签名 Cognitive Capsule 导出，导入由目标端治理
+- Proposition 与 Assertion 分离，Belief 为读取时计算结果而非存储字段
+- 三类变更（世界变化/声明有误/记录错误）保持各自历史可审计
+- 认知状态可导出为签名 Cognitive Capsule，导入由目的地治理
+- 协议定义信号，准入/巩固等策略归可替换的 Brain 实现
 
 ## 适用场景
 
-- 为自研 agent 接入可审计、可跨引擎迁移的持久记忆层
-- 让 agent 依据真实结果反馈修订信念与技能
-- 多个 Brain 共享同一认知状态并互相审计决策
+- 为 AI Agent 提供持久、可审计的记忆服务
+- 需要区分'说过的话'与'当前采信内容'的知识管理
+- 在不同部署间迁移 Agent 认知状态
+- 记录决策的真实结果以修正后续行为
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # KIP 2.0 — Cognitive State Protocol for Agent Memory
+> L89: KIP does not define an admission threshold, an interruption policy, a salience algorithm, a consolidation schedule,
 > L105: This repository defines the protocol and its tooling; it does not contain a production engine or Brain. Each imple
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `822a0cf65382` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7271097df188` · [字段定义](../../DATASET.md)*

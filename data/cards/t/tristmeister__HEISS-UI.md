@@ -2,9 +2,9 @@
 
 ⭐ 86 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tristmeister/HEISS-UI) · [官网](https://heiss-ui.vercel.app/) · 个人维护
 
-**ComfyUI 的本地简洁前端：免节点图写提示词生成图像/视频**
+**给 ComfyUI 用户的本地图像生成前端，无需节点图**
 
-运行在用户已有 ComfyUI 之上的本地前端：提供提示词输入框、画廊与按模型整理的设置，ComfyUI 仍负责执行任务并保留节点、模型与输出。内置 30 个模型家族的推荐设置，支持导入自定义 ComfyUI 工作流并转为控件、局部重绘、原生 2K、SeedVR2 一键放大、组件自动下载与多设备（手机/局域网）访问。以 Windows/macOS(Apple Silicon)/Linux 打包 zip 发布，需本机或局域网内运行 ComfyUI。
+运行在用户已有 ComfyUI 之上的本地前端，ComfyUI 继续执行任务并管理节点、模型与输出，本产品提供提示框、图库与针对所选模型的设置面板。内置 30 个模型家族的推荐配置，支持导入自己的 ComfyUI 工作流（API 格式最佳）并自动映射常用输入为控件，提供 SeedVR2 一键放大、局部重绘（beta，18 个图像家族）、多设备访问与 Touch ID/Windows Hello 加锁的隐藏相册。发布包内置 Node.js 与依赖，解压后启动脚本即可在浏览器打开。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 30 个模型家族开箱即用，含 SDXL、Flux.2、Qwen-Image、Wan 2.2 等
-- 导入自有 ComfyUI 工作流并转为控件，图在底层运行
-- 原生 2K 生成与 SeedVR2 一键放大至 2K/4K
-- 局部重绘（beta），支持 18 个图像家族，无需额外节点
+- 30 个模型家族开箱即用，附制作者推荐设置
+- 导入 ComfyUI 工作流自动转为控件，图在下方照常运行
+- SeedVR2 一键 2K/4K 放大，含倒计时队列
+- 手机布局与局域网多设备共享同一图库与模型
 
 ## 适用场景
 
-- 不想面对节点图、只想写提示词出图的 ComfyUI 用户
-- 在手机和平板上远程使用 PC 上的 ComfyUI
-- 把自制工作流封装成简洁界面供日常使用
+- 在浏览器里用提示词生成图片而不搭节点图
+- 把已有 ComfyUI 工作流变成简单的表单控件
+- 用手机让家里的 PC 出图并查看同一图库
+- 对生成图的局部做涂抹重绘
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L19: HEISS UI sits on top of the ComfyUI you already run. You get a prompt box, a gallery and the settings that matter f
+> L21: The node graph is for building workflows. HEISS UI is for the everyday loop of prompt, wait, look, tweak, and your 
 > L25: - **30 model families, ready to go.** From SD 1.5 and SDXL to Flux.2, Qwen-Image, Krea 2 and Wan 2.2, each with its
-> L43: **1. Download** the zip for your system from the latest release:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8a3540c9fe98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f36308214e49` · [字段定义](../../DATASET.md)*

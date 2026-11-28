@@ -1,10 +1,10 @@
 # demixr/demixr-app
 
-⭐ 102 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
+⭐ 102 · Dart · MIT · 推送 2026-11-24 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 个人维护
 
-**手机/桌面端本地音乐源分离应用：拆分人声贝斯鼓等音轨**
+**移动端音乐源分离应用：将歌曲拆为 4 个音轨**
 
-基于 Flutter 的跨平台音乐源分离应用，在 Android、iOS 与 macOS 上本地运行 Demucs v4 (htdemucs) 模型，将歌曲分离为 Vocals、Bass、Drums、Other 四轨。支持从设备加载 mp3/wav 或从 YouTube 下载歌曲，提供分轨本地库与可对各轨静音的播放器。模型提供 ExecuTorch（CoreML/Vulkan，GPU）与 ONNX Runtime（CPU）两种后端，首次使用时下载；6-stem 变体因吉他钢琴分离质量不佳被排除。Android 提供 APK，macOS 提供 dmg，iOS 已实现但因苹果开发者账号费用未发布。项目自述仍在开发中。
+基于 Flutter 的跨平台应用，在 Android/iOS/macOS 上对本地歌曲或 YouTube 下载的歌曲做音乐源分离，输出人声、贝斯、鼓、其他四个音轨，内置播放器可对各音轨静音/取消静音。分离核心使用 Demucs v4（htdemucs）模型，提供 ExecuTorch GPU 与 ONNX Runtime CPU 两种可下载后端；解码、分块重叠相加与逆 STFT 在 Dart 层运行。安装包格式为 Android APK 与 macOS dmg；iOS 版需自行从源码构建，未上架应用商店；项目声明仍在开发中。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- Demucs v4 (htdemucs) 模型在移动端本地运行，分离 4 轨音源
-- 双后端可选：ExecuTorch GPU（CoreML/Vulkan）或 ONNX Runtime CPU
-- 支持设备本地 mp3/wav 与 YouTube 歌曲下载，含分轨播放器
-- 跨平台：Android/macOS 可下载安装，iOS 已实现在设备运行
+- 使用 Demucs v4（htdemucs）混合 Transformer 模型做 4 音轨分离
+- 双后端可选：ExecuTorch（CoreML/Vulkan GPU）与 ONNX Runtime（CPU）
+- 支持 mp3/wav/flac/m4a/ogg/opus 等格式读取与 YouTube 下载
+- 内置播放器可分别静音/取消静音各音轨
 
 ## 适用场景
 
-- 把自己喜欢的歌曲拆成人声/伴奏等分轨用于练习或 remix
-- 在手机上离线做音乐源分离，不依赖服务器
-- 播放时单独静音某条音轨（如去人声听伴奏）
+- 把设备里的歌曲分离出人声、贝斯、鼓等音轨
+- 从 YouTube 下载歌曲并做本地分离
+- 练习或扒带时单独听某一音轨
 
 ## 场景标签
 
- · 领域:音频/音乐技术
+ · 领域:音频/移动应用
 
 ## 证据(README 行号)
 
 > L3: > Music source separation on mobile
+> L27: * Source separation in 4 different stems: `Vocals`, `Bass`, `Drums` and `Other`
 > L33: The **demixing** uses Demucs v4 (htdemucs),
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ffd87bc3d9a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6a88d6d70c88` · [字段定义](../../DATASET.md)*

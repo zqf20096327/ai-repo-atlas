@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/beynar/svelte-streamdown) · [官网](https://svelte-streamdown.beynar.workers.dev/) · 个人维护
 
-**面向 AI 流式应用的 Svelte Markdown 渲染组件库**
+**面向 AI 流式应用的开源 Svelte Markdown 渲染组件库**
 
-Vercel Streamdown 的 Svelte 移植，提供 Svelte 组件用于在 AI 流式应用中渲染 Markdown 内容：支持未完结块的渐进渲染、incomplete 信号、限高自滚动代码块与表格；内建 Tailwind 排版主题、逐组件可定制 snippets 与类型安全 props。功能覆盖代码高亮（@tanstack/highlight）、KaTeX 数学（opt-in）、Mermaid 图（流式实时绘制）、复杂表格（colspan/rowspan/全屏/多格式导出）、脚注、引用弹层与 GitHub Alert 等。通过 npm/pnpm/yarn 安装。
+Vercel Streamdown 的 Svelte 移植版，为流式 AI 应用提供一体化 Markdown 渲染：支持未完结 Markdown 块的渐进解析、token/block 流入动画与流中块的 incomplete 信号与自滚动容器；内置代码高亮（@tanstack/highlight）、复制/下载、KaTeX 数学公式（opt-in 组件）、Mermaid 图实时渲染、复杂表格（复制导出 MD/HTML/CSV/TSV、全屏）、GitHub Alert、脚注与内联引用弹窗；提供图片/链接安全控制与组件级自定义主题，通过 npm/pnpm/yarn 安装。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Vercel Streamdown 的 Svelte 移植，提供 Svelte 组件用于在 AI 流式应
 
 ## 能力要点
 
-- 流式渐进渲染，未完结块优雅处理并提供 incomplete 信号
-- KaTeX 数学（opt-in）与 Mermaid 图流式实时绘制
-- 复杂表格：colspan/rowspan、全屏、复制导出为 Markdown/HTML/CSV/TSV
-- 每个组件可用 Svelte snippets 定制，粒度化主题系统
+- 未完结 Markdown 块的流式渐进解析与 incomplete 信号
+- KaTeX 数学、Mermaid 图、复杂表格与脚注等富 Markdown 支持
+- 图片来源白名单与链接安全控制
+- 全组件可用 Svelte snippet 自定义并支持主题化
 
 ## 适用场景
 
-- 在 Svelte 聊天应用中流式渲染 LLM 返回的 Markdown
-- 渲染包含代码块、公式、图表的 AI 生成内容
-- 需要图片来源白名单与链接安全控制的渲染场景
+- 在 Svelte 应用中流式渲染 LLM 回复的 Markdown
+- 渲染含数学公式与 Mermaid 图的 AI 生成内容
+- 为 AI 聊天界面添加可复制的代码块与内联引用弹窗
 
 ## 场景标签
 
- · 领域:前端/AI 应用界面组件
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A **Svelte port** of Streamdown by Vercel - an all in one markdown renderer, designed specifically for AI-powered st
+> L19: Perfect for AI-powered applications that need to stream and render markdown content safely and beautifully, with su
 > L26: - **Progressive Rendering**: Perfect for streaming AI responses
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `97bc0451c644` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `bb6afa28f437` · [字段定义](../../DATASET.md)*

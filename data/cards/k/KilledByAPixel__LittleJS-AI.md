@@ -2,9 +2,9 @@
 
 ⭐ 90 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KilledByAPixel/LittleJS-AI) · 个人维护
 
-**AI 辅助的 LittleJS HTML5 游戏开发工具包：模板+助手模块+agent 指令与 Claude Code 插件**
+**为 AI 编码工具制作 HTML5 游戏的 LittleJS 工具包**
 
-围绕 LittleJS 开源 HTML5 引擎的 AI 辅助开发工具包：提供可复制的起始模板、菜单/音效/精灵等辅助模块，以及面向编码 AI 的指令文档；以 Claude Code 插件形式分发，内置 5 个技能（引擎规范、项目脚手架、API 查询、形状美术、关卡编辑器），并声明适配 GitHub Copilot、Codex、Cursor。游戏通过纯 script 标签加载全局 API，可从 file:// 直接运行，无服务器与依赖；可用单文件 build.mjs 构建打包。50+ 成品游戏存于 LittleJS Arcade 仓库。
+围绕 LittleJS HTML5 游戏引擎构建的 AI 辅助工具包，提供起始模板、菜单/音效/精灵等辅助模块、文档与提示词，并封装为 Claude Code 插件（含五个 skill：引擎规范、脚手架生成、API 查阅、图集图形、关卡编辑器）。用户用自然语言请求游戏，AI 生成完整可运行项目，可从 file:// 直接打开，无需服务器或 npm install。仓库本身不包含游戏成品，游戏收集在独立的 LittleJS Arcade 仓库。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Claude Code 插件内置 5 个技能：脚手架/API 查询/引擎规范/美术/关卡编辑
-- 起始模板与菜单、程序化音效、精灵生成等辅助模块
-- 游戏从 file:// 直接运行，无服务器与外部依赖
-- 单文件构建脚本（build.mjs）产出自包含 index.html 与 zip
+- Claude Code 插件形式安装，附带五个 skill（脚手架/规范/API 查阅/图形/关卡编辑器）
+- 生成的游戏从 file:// 直接打开，无需服务器与 npm install
+- 提供 8 个功能模板与菜单、音效、纹理生成等辅助脚本
+- 内置 3D 渲染器，与 2D 共享画布
 
 ## 适用场景
 
-- 用 Claude Code 等编码 AI 直接生成可玩的 HTML5 游戏
-- 从模板和辅助模块快速搭建游戏原型或参与 game jam
-- 浏览 LittleJS Arcade 中 50+ 成品并 fork 作为起点
+- 用自然语言让 AI 生成完整可玩的 HTML5 游戏项目
+- 以 LittleJS 模板为起点做游戏原型或 game jam 作品
+- 用内置关卡编辑器为自己的游戏制作 2D/3D 关卡
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: *An AI-assisted toolkit for making HTML5 games with LittleJS — starter templates, helper modules, agent instructions
-> L29: The plugin ships five skills:
-> L43: For other tools, LittleJS also works great with GitHub Copilot, Codex, and Cursor.
+> L9: This repo is the **AI-assisted LittleJS toolkit** — everything you need to build games, but not the games themselves
+> L18: ## 🤖 Claude Code Plugin
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `387e0e2ce915` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5dc8e142f179` · [字段定义](../../DATASET.md)*

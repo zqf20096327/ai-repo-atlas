@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/bashebr/ai-native-sdlc) · 个人维护
 
-**给编码 Agent 的 AI-Native SDLC 工作流技能与插件**
+**给编码代理团队用的 AI 原生 SDLC 工作流技能/插件**
 
-实现 Anthropic AI-Native SDLC playbook 的可复用工作流仓库，同一份技能文件夹可分别安装为 Codex skill（~/.codex/skills）或 Claude Code skill（~/.claude/skills），也可作为 Codex plugin 发布。工作流为 Plan→Design→Build→Test→Deploy→Maintain 有向图循环，每阶段提交版本化产物，人工审批集中在各阶段交接的 gate，代理可推进到生产 gate 但不越过。附带脚手架脚本（init_workflow.py/init_org.py）、自治 agent 组织（CEO 人工 + CTO 代理等多角色）、hooks 护栏（production-gate.sh、scan_secrets.py）、控制带监控与 CI evals 示例。MIT 许可，基于 Anthropic Applied AI 团队 2026 年 playbook。
+一个可复用的工作流仓库，实现 Plan→Design→Build→Test→Deploy→Maintain 循环，以 Codex skill、Claude Code skill、Codex plugin 三种形态分发。每个阶段提交版本化产物供下一阶段读取，交接点设人工审批门，防护以确定性钩子（如 production-gate.sh 阻止未经授权的部署）运行，并提供确定性 agent org 循环、GitHub Actions 单回合调度、evals 与监控控制带。基于 Anthropic 的 AI-Native SDLC 手册，MIT 许可。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 同一技能文件夹支持安装为 Codex skill、Claude Code skill 或 Codex plugin 三种形态
-- 每阶段提交版本化产物（intent.md/spec.md/plan.md），人工审批集中在 gate
-- 自治 agent 组织脚手架：CTO/产品经理/工程师/审查者角色与多渠道需求收集
-- 确定性 hooks 护栏：生产 gate 阻止未授权部署、secrets 扫描阻止凭证入库
+- 六阶段循环：每阶段产出版本化 artifact，人工审批门拦截生产发布
+- Codex skill / Claude Code skill / Codex plugin 三种安装形态
+- agent org 组织：orchestrator 路由、确定性 next/advance 循环、六种停止原因
+- 提供 GitHub Actions 循环、CI evals、监控控制带与秘密扫描钩子
 
 ## 适用场景
 
-- 让编码 agent 按完整 SDLC 循环驱动项目并在各 gate 等待人工批准
-- 团队以 fork/继承方式定制自己的 agent 工作流基线
-- 在已有项目中引入意图→规格→计划→构建的产物化模板
+- 让编码代理按统一流程从想法走到部署，且不越过生产门
+- 团队把该仓库 fork 为组织级工作流基线并注入自有规范
+- 在 GitHub Actions 中以单回合有界循环运行代理并开 PR 人工把关
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L9: - A **Codex skill** at `skills/ai-native-sdlc/`, installable into `~/.codex/skills`.
-> L10: - A **Claude Code skill** — the same folder, installable into `~/.claude/skills`.
+> L17: Writing code is no longer the bottleneck — agents produce it in hours. The bottleneck moved to the process around t
 > L41: **Framework mapping.** The skill is framework-neutral: Claude Code calls repository memory CLAUDE.md and keeps skil
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e1340d2dfc85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a00786a2de6c` · [字段定义](../../DATASET.md)*

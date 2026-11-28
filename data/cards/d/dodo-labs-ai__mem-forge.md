@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/dodo-labs-ai/mem-forge) · [官网](https://dodolabs.dev/memforge) · 组织维护
 
-**给 AI agent 的团队记忆层：把文档/工单/聊天变成可溯源记忆**
+**为编码 agent 构建团队记忆层：把文档/工单/聊天变成可引用的事实库**
 
-自托管的 agent 记忆层：连接 Notion、Confluence、Jira、GitHub、Teams 等来源，经同步抽取为带引用的短记忆存储于本地（SQLite/FTS5/Chroma）；来源更新后对相关记忆做保留、替换或退役并链接版本关系；agent 通过 MCP 检索记忆并打开原始出处，提供 Claude Code 与 Codex 插件。需 Docker Compose 与 OpenRouter/OpenAI/Anthropic 的模型 key。开源版限单人单机、仅监听 127.0.0.1、无账号认证，处于 beta。
+从 Confluence、Jira、Teams 等来源预先同步内容，由模型将文档转化为带出处的精确事实记忆；每次同步重新检查已变更文档对应的事实，保留、替换或退役，冲突事实会连同标注一起返回。agent 通过 MCP 按关键词或语义搜索记忆，搜索结果不含文档全文，仅在需要时读取原文。开源版 Apache-2.0、单机单用户、仅监听本机，需 Docker Compose 与模型 API key，通过 Claude Code/Codex 插件接入；团队共享版为托管云订阅。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 连接 Confluence/Notion/Jira/GitHub/Teams 同步抽取带引用的记忆
-- 来源变更后记忆自动复核（保留/替换/退役）并保留历史版本
-- 本地存储（SQLite/FTS5/Chroma），自带模型 key，插件不上传会话记录
-- Claude Code 与 Codex 插件经 MCP 检索记忆并引用来源
+- 同步时由模型把来源转写为带条件与例外的精确事实记忆
+- 持续检测陈旧事实与文档冲突，冲突时连同标注一并返回
+- 每条事实引用原文段落并链接原始页面/工单/文件
+- 通过 MCP 提供 agent 搜索接口，结果不占上下文全文
 
 ## 适用场景
 
-- 让编码 agent 在改代码前先查团队既有决策与惯例
-- 把散落在 Notion/Confluence/Jira 的团队知识变成 agent 可引用的记忆
-- 文档更新后自动维护 agent 记忆的新旧版本关系
+- 让编码 agent 在改代码前先查团队决策与约定
+- 把散落在 wiki、工单、聊天里的知识集中为可搜索记忆
+- 文档更新后自动复核并清理过时事实
 
 ## 场景标签
 
@@ -37,7 +37,9 @@
 
 ## 证据(README 行号)
 
-> L130: 4. **Recall.** Agents search memory and open its sources over MCP.
+> L20: - **Turns your team's wiki, tickets and chat into memory your coding agents can
+> L34:  their conditions and exceptions. Agents search them over MCP by keyword, and by
+> L135: 4. **Recall.** Agents search memory and open its sources over MCP.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `31b518807179` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ea3a7fc03f45` · [字段定义](../../DATASET.md)*

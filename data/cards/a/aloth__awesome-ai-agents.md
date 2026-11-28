@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · CC0-1.0 · 推送 2026-11-26 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 个人维护
 
-**AI agent 框架、工具与研究资源的策展清单**
+**AI agent 框架、工具、平台与论文的资源清单**
 
-以 awesome list 形式收录 AI agent 生态项目：涵盖多智能体编排框架（AutoGen、CrewAI、LangGraph、AgentScope 等）、单智能体框架（LangChain、LlamaIndex、PydanticAI 等）、代码 agent（Claude Code、Aider、OpenCode、Cursor 等）以及平台与研究资源。条目附一句话描述与许可证信息，接受 PR 贡献，采用 CC0-1.0 许可。本体为清单而非软件，无安装运行流程。
+以 awesome-list 形式维护的 AI agent 生态目录，收录多智能体编排、单 agent、编码 agent 等类别的框架与工具条目，每条附一句话简介与许可证说明，并接受社区通过 issue 或 PR 投稿补充。采用 CC0-1.0 许可，附带 DOI，定位为追踪 LLM agent 生态演化的参考索引，本身不提供可运行的软件。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按多智能体编排、单智能体、代码 agent 等类别组织条目
-- 每条目附项目描述与许可证信息
-- 开放 PR 贡献的项目收录机制
+- 按多智能体编排、单 agent、编码 agent 等类别组织条目
+- 收录来自 Microsoft、OpenAI、AWS、字节跳动等组织的框架条目
+- 通过 issue/PR 接受社区贡献，采用 CC0-1.0 许可并带 DOI
 
 ## 适用场景
 
-- 选型前查找和比较 AI agent 框架
-- 了解 agent 生态中代码 agent 工具的分布
-- 为研究方向收集 agent 相关开源项目线索
+- 选型时查找某类 agent 框架有哪些开源选项
+- 了解多智能体编排与编码 agent 生态的覆盖范围
+- 作为投稿或收录 agent 项目的目录索引
 
 ## 场景标签
 
@@ -36,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L5: > A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
-> L7: AI Agents are autonomous systems that use LLMs to reason, plan, and take actions. This list tracks the rapidly evolv
+> L6: > A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
+> L8: AI Agents are autonomous systems that use LLMs to reason, plan, and take actions. This list tracks the rapidly evolv
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `8120dbcc7f5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b2692762803b` · [字段定义](../../DATASET.md)*

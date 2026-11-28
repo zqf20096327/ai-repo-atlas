@@ -2,15 +2,15 @@
 
 ⭐ 86 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Snapchat/GiGL) · [官网](https://snapchat.github.io/GiGL/) · 组织维护
 
-**面向十亿级图的 GNN 训练与推理框架**
+**为开发者提供十亿级图神经网络的训练与推理库**
 
-Snapchat 开源的图神经网络训练与推理库，面向十亿级规模图数据。架构以水平扩展为目标，覆盖数据预处理、模型训练与推理的端到端工作流，支持节点分类、链接预测等有监督/无监督任务。提供三种使用方式：Python import 调用组件、命令行模块执行、以及 local 与 Vertex AI（基于 Kubeflow Pipelines）的流水线编排。运行前需配置 Resource Config 与 Task Config 两个 YAML 文件。测试体系含 lint/单测/集成/云端端到端与性能测试。有 KDD 2025 论文，MIT 许可。
+面向超大规模（十亿节点级）图的 GNN 训练与推理开源库，覆盖数据预处理与转换、模型训练、推理全流程，支持节点分类、链接预测等监督/无监督任务，架构按水平扩展设计。提供三种使用方式：Python 导入调用组件、命令行独立运行各模块、以及基于 local 或 Vertex AI（Kubeflow Pipelines）的流水线编排；任务需提供 Resource Config 与 Task Config 两类配置文件。测试体系含 lint、单元、集成与 GCP 端到端云集成测试，性能测试未对开源用户开放。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Snapchat 开源的图神经网络训练与推理库，面向十亿级规模图�
 
 ## 能力要点
 
-- 支持十亿级规模图的 GNN 训练与推理
-- 水平扩展架构覆盖预处理、训练、推理全流程
-- 三种使用方式：import 调用、命令行、Vertex AI/Kubeflow 流水线编排
-- 支持节点分类与链接预测等任务
+- 支持十亿规模图的 GNN 训练与推理，架构按水平扩展设计
+- 三种使用方式：import gigl 调用、命令行独立运行、Vertex AI/Kubeflow 编排
+- 云集成测试利用 Dataflow、Dataproc、Vertex AI 服务
+- 附 KDD 2025 论文引用条目
 
 ## 适用场景
 
-- 在大规模图数据上训练 GNN 做节点分类或链接预测
-- 以流水线编排方式跑通端到端 GraphML 任务
-- 将 GiGL 组件嵌入现有机器学习工作流
+- 在十亿级图上训练节点分类或链接预测模型
+- 将 GNN 训练组件接入现有 Python 工作流
+- 通过 Vertex AI 编排端到端图机器学习流水线
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Snapchat 开源的图神经网络训练与推理库，面向十亿级规模图�
 
 > L3: GiGL is an open-source library for training and inference of Graph Neural Networks at very large (billion) scale.
 > L52: To easily get started or incorporate GiGL into your existing workflows, you can simply `import gigl` and call the
+> L81: GiGL also supports pipeline orchestration using different orchestrators. Currently supported include local, and Ver
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `857d358f39e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `730a51290920` · [字段定义](../../DATASET.md)*

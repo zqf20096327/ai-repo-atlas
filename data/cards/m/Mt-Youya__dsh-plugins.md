@@ -1,10 +1,10 @@
 # Mt-Youya/dsh-plugins
 
-⭐ 109 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Mt-Youya/dsh-plugins) · [官网](https://npmjs.com/package/@cyrusdoyle/dsh-plugins) · 个人维护 · 中文 README
+⭐ 109 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Mt-Youya/dsh-plugins) · [官网](https://npmjs.com/package/@cyrusdoyle/dsh-plugins) · 个人维护
 
-**DeepSeek Harness 的会话洞察插件集合，查看每轮喂给模型的内容**
+**DSH 的会话洞察插件包：拆解 AI 会话每轮真实上下文构成**
 
-面向 DeepSeek Harness（DSH，0.2.1-rc.5+）的插件集合，可整包安装或单独安装成员。当前成员 Sessions Insight 展示 Claude Code、DSH 或 Codex 每轮会话实际喂给模型的构成：输入组成、工具调用、压缩与费用，并支持确认后的会话删除与 handoff。设置由 Host 保存；余额与版本检查默认关闭，开启后仅访问两个固定 HTTPS 端点，密钥不存储不记录。以 pnpm monorepo 组织，通过 dsh plugin 命令或插件管理器从 npm 安装。
+面向 DeepSeek Harness（DSH）宿主的插件集合，核心是 Sessions Insight 面板：解析 Claude Code、DSH、Codex、Cursor、Pi、Antigravity、VS Code 系及 Cline·Roo 的本地会话日志，展示每轮喂给模型的上下文构成（系统提示、工具定义、记忆、历史、工具结果、图片）及用量是精确 usage 还是字符估算。只读日志不回写，删除会话需确认；余额与版本检查默认关闭，出站仅限两个固定 HTTPS 端点。要求 DSH 0.2.1-rc.5+。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Sessions Insight 展示每轮会话的输入构成、工具调用、压缩与费用
-- 余额/版本检查默认关闭，出站流量限定两个固定 HTTPS 端点，密钥不存储
-- 支持整包安装与单插件安装（npm 或本地目录）
-- pnpm monorepo，集合与成员共享版本号一起发布
+- 解析 8 类 AI 编码工具的会话日志，输出上下文构成与成本
+- 区分精确 usage 与字符折算的估算值
+- 只读设计：不回写源日志，删除会话需确认
+- 通过 handoff 路由在 DSH 会话间传递简报
 
 ## 适用场景
 
-- 查看 AI 编码会话中每轮实际发送给模型的内容与开销
-- 确认后清理本地会话记录
-- 将现有 DSH 会话通过 handoff 移交到新会话
+- 查看每次 AI 编码会话实际消耗的上下文与费用
+- 排查上下文压缩与工具定义占用
+- 在多个 AI 工具的会话日志间统一查看
 
 ## 场景标签
 
- · 领域:AI 开发者工具/插件
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: A plugin collection for DeepSeek Harness (DSH). Install this one bundle to get every plugin listed below; each plugi
-> L14: |Sessions Insight|`@cyrusdoyle/dsh-sessions-insight`|Opens up what each turn of a Claude Code, DSH or Codex session
+> L14: |Sessions Insight|`@cyrusdoyle/dsh-sessions-insight`|Opens up what each turn of a Claude Code, DSH, Codex, Cursor, 
+> L18: Requires DSH 0.2.1-rc.5 or newer (see `docs/adr/0002-asar-021-is-the-contract.md`). First decide which profile to i
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `d286c66424ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `26dd4780d46e` · [字段定义](../../DATASET.md)*

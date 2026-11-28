@@ -1,10 +1,10 @@
 # Wetzel402/Skylite-UX
 
-⭐ 108 · TypeScript · AGPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/Wetzel402/Skylite-UX) · [官网](https://wetzel402.github.io/Skylite-UX/) · 组织维护
+⭐ 108 · TypeScript · AGPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/Wetzel402/Skylite-UX) · [官网](https://wetzel402.github.io/Skylite-UX/) · 个人维护
 
-**自托管家庭管理应用：日历、待办与购物清单**
+**自托管开源家庭事务管理平台：日历、待办、购物清单**
 
-开源自托管的家庭管理平台，定位为商业家庭管理服务的替代：用户自带硬件、无订阅费用，提供家庭日历、待办清单、购物清单与用户管理功能，餐饮规划尚未实现。技术栈为 Nuxt/Nuxt UI/TailwindCSS/Prisma/PostgreSQL，通过 Docker 分发。项目声明使用 AI 辅助开发工具，并在贡献指南中说明 AI 生成代码的审查流程。采用 MIT 许可证。
+定位为商业家庭管理服务的自托管替代品，允许用户使用自有硬件、避免订阅费用，并与其它自托管服务配合使用。已实现家庭日历、待办清单、购物清单和用户管理，餐饮规划尚未实现。技术栈为 Nuxt/Nuxt UI、TailwindCSS、Prisma 与 PostgreSQL，提供 Docker 发布；README 说明开发过程使用 AI 辅助工具并有配套的 AI 代码审查流程。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 家庭日历、待办清单、购物清单与用户管理
-- 自托管、自带硬件、无订阅的模式
-- Nuxt/Prisma/PostgreSQL 技术栈，Docker 分发
-- 声明使用 AI 辅助开发并公开代码审查流程
+- 家庭日历、待办清单、购物清单等家庭管理功能
+- 自托管部署，支持自带硬件、无订阅模式
+- 基于 Nuxt + Prisma + PostgreSQL 构建
+- 开发采用 AI 辅助工具并有专门的代码审查流程
 
 ## 适用场景
 
-- 在自家服务器上管理家庭日历与待办
-- 与现有自托管服务（如 Home Assistant）搭配使用
-- 替代带订阅的商业家庭管理产品
+- 家庭共享管理日程、待办和购物清单
+- 在自有硬件上自托管替代订阅制家庭管理服务
+- 与 Home Assistant 等自托管生态配合使用
 
 ## 场景标签
 
- · 领域:自托管家庭管理应用
+ · 领域:生活工具/自托管家庭管理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `9ef89fbb1d4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `f1a8dcac1a6d` · [字段定义](../../DATASET.md)*

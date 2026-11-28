@@ -2,9 +2,9 @@
 
 ⭐ 99 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/bulutarkan/mac-mcp) · [官网](https://bulutarkan.github.io/mac-mcp/) · 个人维护
 
-**让 Claude/ChatGPT 等 AI 应用操控你 Mac 的本地 MCP 服务器**
+**让 AI 应用操作 Mac 的本地 MCP 服务器与菜单栏应用**
 
-面向 macOS 的本地服务器与菜单栏应用：通过 MCP 协议让 Claude Desktop、ChatGPT、Codex、OpenCode 等 AI 应用操作 Mac 的应用、文件、终端和浏览器，操作经由 macOS Accessibility 与可见的 Safari/Chrome 自动化完成，关键动作需用户审批。支持向 10 个 agent CLI 委派任务、基于本地文档索引的问答（索引留在本机）、定时任务与 Recipes 一键重放。提供 .pkg 安装包（Apple Silicon，macOS 14+）与 shell/npx 安装脚本（macOS 13+），MIT 许可。
+一个运行在 macOS 本地的 MCP 服务器加菜单栏应用，将 Claude、ChatGPT、Codex 等 MCP 应用接入 Mac 的应用、文件、终端和浏览器：通过 macOS Accessibility 操作系统应用的按钮与菜单，在 Safari/Chrome 中执行可见的浏览器自动化，可向 Codex、Claude Code 等 agent CLI 委派任务并回收报告，支持本地文档问答索引、定时任务与可一键回放的 Recipes。提供权限档案与可选 Server Approval；README 声明它不是沙箱，AI 读取的内容会发给对应应用的提供商。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 macOS Accessibility 操作 Notes/Finder/Mail 等原生应用
+- 通过 macOS Accessibility 让 AI 应用操作 Notes、Finder、Mail 等系统应用
 - Safari/Chrome 可见、不抢焦点的浏览器自动化
-- 向 Codex、Claude Code 等 10 个 agent CLI 委派任务并读取报告
-- 文档问答的索引保留在本机，权限配置与 Server Approval 审批机制
+- 向 Codex、Claude Code、OpenCode 等 agent CLI 委派任务并生成报告
+- 本地文档索引问答与定时任务/Recipes 回放
 
 ## 适用场景
 
-- 让 Claude/ChatGPT 直接在 Mac 上替我操作应用、文件和浏览器
-- 把重复性 AI 任务做成定时任务或一键重放的 Recipes
-- 让 agent 基于我的合同、发票等本地文档回答问题并给出出处
+- 让 Claude 或 ChatGPT 帮我操作 Mac 上的应用和文件
+- 把任务委派给 Codex、Claude Code 等 agent 并查看执行报告
+- 让 AI 读取本地合同、发票等文件夹并回答问题
+- 把 AI 做过的操作保存为 Recipe 一键重放
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` `文档问答` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` `浏览器自动化` `编码 Agent` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b12ea6f45682` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7c59b5ad159b` · [字段定义](../../DATASET.md)*

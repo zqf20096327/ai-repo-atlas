@@ -2,44 +2,43 @@
 
 ⭐ 113 · JavaScript · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/AI-in-One-Dashboard) · [官网](https://aka.ms/Analytics-Hub) · 组织维护
 
-**面向企业 AI 决策者的 M365 Copilot/Agent 采用度 Power BI 看板**
+**监测 Microsoft 365 Copilot 采用情况的免费 Power BI 仪表盘**
 
-微软发布的免费 Power BI 模板，读取 PAX（Portable Audit eXporter）脚本从 Microsoft Purview、Entra/MAC、Agent 365 预处理出的 rollup CSV，展示近 20 页关于 M365 Copilot、Copilot Chat 与 Agent 的使用、采用、习惯、健康度与许可报告。提供 3-in-1 自动检测版（本地/SharePoint/OneLake）与 SharePoint 版（支持 Service 定时刷新），内置行级安全与隐私控制；附合成示例数据与独立处理脚本。限制：不能读原始 Purview/Entra 导出文件，需租户开启统一审计日志，当前仅英文，且标注为实验性模板。
+由 Microsoft Copilot Analytics 团队维护的开源 Power BI 仪表盘，覆盖 Microsoft 365 Copilot、Copilot Chat 与 agent 采用监测：提供近 20 个报告页，展示使用量、采用、使用习惯、agent 健康度与许可证情况，内置行级安全与隐私控制。提供 SharePoint、本地 CSV 与 Fabric OneLake 三个版本，安装步骤与文档放在官方网站，仓库本身不直接承载使用入口。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 PAX 预处理的 rollup 文件，展示 Copilot/Agent 采用度与许可分析
-- 双版本：3-in-1 自动检测（本地/SharePoint/OneLake）与支持定时刷新的 SharePoint 版
-- 预处理在上游完成，官方称 Power BI 加载时间通常减少约 80%
-- 附无租户可用的合成示例数据与独立处理器脚本
+- 近 20 个报告页覆盖使用、采用、习惯、agent 健康与许可证维度
+- 内置行级安全（RLS）与隐私控制
+- 提供 SharePoint / 本地 CSV / Fabric OneLake 三种数据源版本
 
 ## 适用场景
 
-- 我作为 AI 或业务负责人，想统一查看组织内 Copilot 和 Agent 的使用与采用情况
-- 我想优化 AI 许可分配和员工赋能投入
-- 我想在 Power BI Service 中定时刷新 AI 采用度报表
+- 企业 IT 统计员工使用 Microsoft 365 Copilot 的采用情况
+- 按行级安全让不同角色查看各自范围的 Copilot 使用数据
+- 评估组织内 Copilot 许可证分配与使用习惯
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:商业智能/企业分析
 
 ## 证据(README 行号)
 
-> L3: ### One Power BI dashboard for all Microsoft Copilot and Agent adoption signals.
-> L148: - **Comprehensive visibility into M365 Copilot, unlicensed Copilot Chat, and Agent usage** across your organizatio
-> L144: ## 📊 What This Dashboard Provides
+> L3: ### One dashboard for Microsoft 365 Copilot, Copilot Chat and agent adoption.
+> L9: **Built and maintained by the Microsoft Copilot Analytics team** · Free · Open source
+> L19: Choose the right edition, get the files, and follow the step-by-step guides to set up and use your report.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `bae2657051a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `06362f7e1f66` · [字段定义](../../DATASET.md)*

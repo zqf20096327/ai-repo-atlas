@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
 
-**自托管 Web 文件服务器与轻量服务器管理工具，集成 AI Agent**
+**自部署 Web 文件服务器，集成 AI Agent 与服务器运维功能**
 
-基于 Node.js 的自托管 Web 文件服务器与服务器管理工具，UI 采用 filebrowser，支持移动端访问。文件功能覆盖在线预览、编辑（Markdown 所见即所得）与云盘挂载（百度网盘/SFTP/S3/WebDAV/SMB）；另提供内网穿透、Web SSH 终端、Windows 远程桌面（RDP）、系统监控、CI/CD 命令流水线、大文件日志查看与多用户权限管理。AI Agent 为可选功能，需配置大模型 API，可接入 QQ、企业微信、飞书、钉钉等平台机器人。提供 npm、一键脚本、二进制包、Docker 与源码构建五种安装方式。
+FileCat 是一个自部署的 Web 文件服务器与轻量级服务器管理工具，提供文件浏览上传下载、在线预览与 Office 编辑、WebDAV/SMB/SFTP/S3 挂载与对外服务、内网穿透、Web 终端、RDP 远程桌面、CI/CD 工作流、Git 管理、系统监控与多用户权限体系。其中 AI Agent 需自行配置 API 后接入大语言模型辅助运维与文件处理，并可对接 QQ/企业微信/飞书/钉钉机器人。UI 采用 filebrowser 实现，支持 npm/二进制/Docker/源码安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 在线文件浏览/上传/编辑/预览与 Markdown 所见即所得编辑
-- 挂载百度网盘/SFTP/S3/WebDAV/SMB 为本地文件夹
-- 内网穿透、Web SSH 终端、RDP 远程桌面、系统监控、CI/CD 流水线
-- AI Agent 辅助服务器管理与文件处理（需配置 API）
+- 文件管理与在线预览：图片、视频、Office、Markdown、代码等格式
+- 网盘与协议挂载：百度网盘/SFTP/S3/WebDAV/SMB 挂载为本地目录
+- AI Agent 辅助运维与文件处理（需自行配置 API）
+- 内网穿透、Web 终端、RDP 远程桌面与系统监控
 
 ## 适用场景
 
-- 通过浏览器随时管理服务器上的文件
-- 内网服务穿透到公网或打通多个内网
-- 在网页内使用 SSH 终端与 Windows 远程桌面运维服务器
-- 让 AI Agent 经 IM 平台机器人辅助处理服务器任务
+- 通过浏览器随时随地管理服务器上的文件
+- 把内网服务暴露到公网或在多内网间通信
+- 搭建文件私有云并对外提供 SMB/WebDAV/SFTP 服务
+- 接入机器人后通过 AI 辅助服务器运维
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L30: FileCat is a self-hosted Web file server and a **lightweight server management tool**. Once deployed, you can manag
-> L36: > **Core philosophy**: Centered around file management, FileCat integrates AI Agent, remote desktop, intranet tunne
-> L45: |AI Agent|Integrates large language models to assist with server management and file processing (API configuration 
+> L30: FileCat 是一个需要自己部署的 Web 文件服务器，同时也是一款**轻量级服务器管理工具**。部署后，你可以随时随地通过浏览器管理服务器上的文件，并享受丰富的运维功能。
+> L34: > **核心理念**：以文件管理为核心，融合 AI Agent、远程桌面、内网穿透、系统监控等能力，让服务器管理变得更简单。
+> L55: |AI Agent|集成大语言模型智能辅助运维与文件处理（需自行配置 API），支持接入 QQ / 企业微信 / 飞书 / 钉钉 机器人|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9428014d0227` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9051530c0ad8` · [字段定义](../../DATASET.md)*

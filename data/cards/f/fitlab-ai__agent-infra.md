@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/fitlab-ai/agent-infra) · 组织维护 · 中文 README
 
-**给 AI 编程代理团队的协作基础设施：统一技能、工作流与沙箱**
+**为 AI 编程代理提供统一任务生命周期与技能基础设施**
 
-面向在同一仓库混用多种 AI 编程 CLI 的团队，为 Claude Code、Codex、Antigravity CLI、OpenCode、TraeCode CLI 提供统一的共享层：相同的任务生命周期（分析→计划→编码→独立代码评审→PR）、技能词汇表、项目治理文件与隔离开发沙箱。通过 npm/Shell 脚本/Homebrew 安装 CLI，`ai init` 初始化项目后在 AI TUI 内渲染模板并同步技能。任务按风险选择精简/标准/完整路径，附带飞书命令桥、双语文档与可审计的追加式流程数据归档。限制：依赖 Node.js 环境，Codex 的 run-task 编排通道处于实验状态。
+面向在同一仓库中混用多个 AI 编程 CLI（Claude Code、Codex、Antigravity CLI、OpenCode 等）的团队，提供共享协作层：统一的任务生命周期（analyze→plan→code→review-code 三档风险路径）、统一的技能词汇与治理文件、任务级隔离沙箱、可审计的流程数据归档，以及飞书 IM 命令桥接。通过 Bootstrap CLI 初始化项目，之后由 AI 技能驱动日常工作；各 TUI 命令前缀不同但工作流语义一致，任务状态可跨工具切换延续。MIT 许可，npm/Homebrew/shell 三种安装方式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 一套操作模型覆盖 5 种 AI 编程客户端，任务中途可切换工具
-- 风险选择的三级任务生命周期，每条路径都含独立代码评审
-- 任务级沙箱经 broker 校验请求/清单/租约后启动单请求执行器
-- 飞书消息桥接内置命令与只读任务视图
+- 一条从 Issue 到合并 PR 的任务生命周期，按风险选择三档路径
+- 任务级沙箱经 broker 校验后执行单请求 executor，写入原子落地
+- 多 AI TUI 共享同一技能与治理文件，工具切换时工作流状态跟随
+- 飞书消息桥接到内置命令、任务只读视图与沙箱管理
 
 ## 适用场景
 
-- 团队统一多个 AI 编程 CLI 的工作流与治理文件
-- 从 GitHub Issue 到合并 PR 的全流程任务管理
-- 用隔离沙箱执行 AI 生成的代码变更
+- 团队在同一仓库混用多个 AI 编程 CLI 时统一流程
+- 从 GitHub Issue 自动生成任务并走分析与评审后出 PR
+- 需要任务历史与实现证据可审计的开发流程
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `abfb85e2bbdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `43000150bc4d` · [字段定义](../../DATASET.md)*

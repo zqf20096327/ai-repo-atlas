@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/ttlequals0/Audicle) · 个人维护
 
-**把收藏文章转成自托管播客的自建服务**
+**自托管服务：把收藏文章转成个人播客订阅源**
 
-自托管的 Podcasting 2.0 服务：粘贴 URL 或上传文档（含扫描 PDF、DOCX、Markdown、HTML、图片），经提取流水线生成带克隆语音朗读、章节、封面、LLM 撰写的单集摘要与 WebVTT 字幕的播客节目，输出可被 Pocket Casts、Overcast、Apple Podcasts 订阅的 RSS 源。后端为 FastAPI + SQLite，TTS 使用 Chatterbox（独立 GPU 容器），无 GPU 时可 CPU 运行但更慢。通过 Docker Compose 部署，Web UI 兼作 PWA。注意 Chatterbox 输出携带 Resemble PerTh 水印且无法关闭。
+Self-hosted Podcasting 2.0 服务，将粘贴的 URL 或上传的文档（PDF/DOCX/EPUB/Markdown/HTML/图片，含扫描件）转换为播客单集，输出克隆语音朗读、章节、封面、LLM 撰写的内容摘要与 WebVTT 字幕；EPUB/PDF 可按章节拆分。生成标准 RSS 源，可在常规播客客户端订阅。需 Docker 与 docker-compose 部署，启动后经 Settings UI 配置 LLM provider、管理员密码与参考音色；无 GPU 时可在 CPU（含 Apple Silicon）运行，速度较慢。TTS 引擎为 Chatterbox，输出带不可听水印。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多格式输入（URL/PDF/DOCX/Markdown/HTML/图片）转为带章节与字幕的播客单集
-- 语音克隆朗读，TTS 由 Chatterbox 独立容器提供
-- LLM 生成单集摘要
-- 支持 CPU-only 部署
+- 文档转播客单集：克隆语音朗读、章节、封面、摘要与 WebVTT 字幕
+- 标准 RSS 播客源，可在 Pocket Casts/Overcast/Apple Podcasts 订阅
+- TTS 用 Chatterbox，提供独立 GPU 容器，也支持 CPU-only 部署
+- 提供 REST API 与单集 webhooks，前端为可安装的 PWA
 
 ## 适用场景
 
-- 通勤时用自己的克隆语音收听收藏的文章
-- 在 Apple Podcasts 等播客客户端订阅自建阅读列表频道
-- 保持阅读列表与语音数据自托管、不依赖第三方音频平台
+- 把阅读清单变成可在播客客户端收听的音频节目
+- 用自己的声音朗读保存的文章与书籍章节
+- 自托管环境下保持阅读记录隐私，音频归自己掌控
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: Paste a URL or upload a document (PDF including scanned, DOCX, Markdown, text, HTML, or an image), wait a few minute
-> L88: tts-wrapper/    TTS model server (Chatterbox; separate GPU container)
+> L5: Self-hosted Podcasting 2.0 service that turns saved articles into a personal podcast feed.
+> L7: Paste a URL or upload a document (PDF including scanned, DOCX, EPUB, Markdown, text, HTML, or an image), wait a few 
+> L22: That's what this is. No GPU? It runs on CPU too (including Apple Silicon), just slower.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `89eba0cf706d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b157d188659b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 94 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://hooosberg.com/apps/agentlimb/) · 个人维护 · 中文 README
 
-**让任意 MCP AI agent 操控本机 Chrome 的浏览器控制扩展**
+**让 MCP AI 代理驱动真实 Chrome 的浏览器控制扩展**
 
-Chrome 扩展加本地 MCP host 的组合：MCP 客户端经 stdio 连接本地 host，host 通过 SSE/POST 与扩展通信，扩展以 CDP debugger 与常驻 a11y 脚本执行 17 个工具（标签页管理、读页、表单填写、javascript_eval、browser_batch 批量动作等）。配对方式为复制一段提示词打开 30 分钟接入窗口，首个连接的 AI 被自动信任，无确认页与配对码。附带按站点 Markdown 记录的 site_memory、多 Chrome 配置路由与每个 AI 隔离的侧边栏聊天窗口。零 npm 依赖，100% 本地运行。
+由三部分组成的本地浏览器控制方案：Chrome MV3 扩展（侧面板、content 脚本、service worker）、本地 MCP host（stdio MCP 服务器 + 127.0.0.1 HTTP/SSE 桥接）和复制授权提示。任何 MCP 客户端通过复制连接提示在 30 分钟窗口内完成首次授权，无确认页面与配对码。提供 16 个工具（标签页、导航、表单、javascript_eval、截图、network/console 读取、browser_batch 等），支持最多 6 个 host 并存、多浏览器/多 profile 路由、后台标签页操作与任务锁串行执行。零 npm 依赖，仅用 Node 内置模块。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Chrome 扩展加本地 MCP host 的组合：MCP 客户端经 stdio 连接本地 
 
 ## 能力要点
 
-- 17 个浏览器工具（含 browser_batch 单次最多 20 个动作、site_memory 站点记忆）
-- 复制提示词即完成首次授权：30 分钟窗口、无确认页、无配对码
-- 常驻 CDP attach + SSE 推送 + 后台标签可操作
-- 每客户端隔离信任与聊天窗口，最多同时连接 6 个 MCP host
+- 16 个浏览器控制工具，browser_batch 单次最多提交 20 个动作
+- SSE 长连接推送 + 持久化 debugger attach，支持后台标签页操作
+- 多浏览器/多 profile 路由，工具可选 browser 参数并自动消歧
+- 30 分钟 intake 窗口授权机制，按客户端分别保存信任
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等 MCP 客户端直接操作我的 Chrome 完成网页任务
-- 多账号多 Chrome 配置下由 AI 并行/顺序操作不同浏览器
-- 通过侧边栏与当前控制的 AI 对话查看其正在操作的页面
+- 让 Claude Code/Cursor 等 MCP 客户端代我操作真实浏览器页面
+- 多账号场景下让 AI 在多个 Chrome profile 间路由执行任务
+- 本地环境下自动化网页表单填写与页面信息读取
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Chrome 扩展加本地 MCP host 的组合：MCP 客户端经 stdio 连接本地 
 ## 证据(README 行号)
 
 > L12: A universal browser-control extension: it gives any MCP-capable agent hands, so it can drive your Chrome.
-> L53: ┌─────────────┐  stdio MCP   ┌──────────────────────┐  SSE (push)  ┌─────────────────────┐
-> L68: |Local host|`host/` `bin/`|MCP stdio server + local HTTP/SSE bridge|
+> L59: ┌─────────────┐  stdio MCP   ┌──────────────────────┐  SSE (push)  ┌─────────────────────┐
+> L74: |Local host|`host/` `bin/`|MCP stdio server + local HTTP/SSE bridge|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5cbfd9e3aade` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d50c292fe076` · [字段定义](../../DATASET.md)*

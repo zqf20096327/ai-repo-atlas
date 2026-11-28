@@ -2,9 +2,9 @@
 
 ⭐ 92 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/agentcathq/webmcp-react) · 组织维护
 
-**让 React 应用把功能暴露为 WebMCP 工具供 AI agent 调用的 hooks 库**
+**把 React 应用功能暴露为 WebMCP 工具的 hooks 库**
 
-面向 Web 开发者的 React hooks 库，将应用功能注册为 W3C WebMCP 规范定义的 document.modelContext 上的类型化工具，供 WebMCP 兼容 agent（如 Codex）发现和调用；无原生支持的环境自动安装 polyfill。输入用 Zod 定义并带类型推断，也可直接传 JSON Schema；支持 SSR（Next.js/Remix）、Strict Mode、执行状态、AbortSignal 取消、回调、annotations 与动态注册。无法直接访问该 API 的客户端（Claude Code、Cursor）可经 WebMCP Bridge 扩展桥接。npm 安装。
+提供 React hooks（WebMCPProvider/useMcpTool），在 document.modelContext 上注册带类型输入的工具，供 WebMCP 兼容的 AI agent 发现并调用。Zod 定义输入可获得完整类型推断，也支持直接传 JSON Schema；原生 API 缺失时安装内置 polyfill；支持 SSR（Next.js/Remix）、React StrictMode 防重复注册、执行状态与取消（AbortSignal）、动态注册/注销及回调。需 React 18+ 与 Zod 3.25+（或 JSON Schema）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- useMcpTool 将工具注册到 document.modelContext，agent 可发现并调用
-- 无原生支持时自动安装轻量 polyfill，并逐版跟踪 Chrome 原生行为
-- Zod-first 定义输入并获类型推断，亦支持原始 JSON Schema
-- SSR 安全（Next.js/Remix）、Strict Mode 安全、每次执行独立 AbortSignal
+- Zod-first 输入定义与类型推断，兼容 JSON Schema
+- 内置 polyfill 在无原生 WebMCP 的浏览器运行
+- SSR 与 StrictMode 安全，工具随组件挂载/卸载自动注册注销
+- 工具执行响应式状态、AbortSignal 取消与 annotations 元数据
 
 ## 适用场景
 
-- 让自己的网页应用功能被 AI agent（Codex、MCP 客户端等）直接调用
-- 在服务端渲染的 Next.js/Remix 应用中注册 WebMCP 工具
-- 为可被 agent 操作的工具标注 readOnly/consequential 等行为提示
+- 让 AI agent 直接调用网页应用内的功能（如下单、查询、翻译）
+- 为 Next.js/Remix 应用添加可被 MCP 客户端发现的工具
+- 通过 Wordle 演示与 DevPanel 调试工具注册状态
 
 ## 场景标签
 
- · 领域:Web 前端开发/AI agent 集成
+ · 领域:AI 生态/Web 前端开发
 
 ## 证据(README 行号)
 
 > L3: React hooks for exposing typed tools on `document.modelContext`, aligned with the current WebMCP specification.
+> L65: WebMCP is a proposed web standard from the W3C Web Machine Learning Community Group. It adds `document.modelContext
 > L67: This library provides the React bindings for that API. `<WebMCPProvider>` installs a polyfill when native support i
-> L73: Agents with built-in WebMCP browser support, such as Codex, discover and call tools directly from the page. Clients
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `86e45579522c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3215d64169dc` · [字段定义](../../DATASET.md)*

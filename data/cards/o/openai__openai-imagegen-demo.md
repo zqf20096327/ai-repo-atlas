@@ -2,9 +2,9 @@
 
 ⭐ 97 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
 
-**OpenAI 官方 Next.js 照片亭 Demo：用 Image API 生成人像风格**
+**OpenAI Image API 的 Next.js 大头贴风格图生成演示应用**
 
-基于 Next.js（App Router）+ TypeScript + Tailwind CSS 构建的照片亭示例应用：拍摄或上传人像后，通过 OpenAI Image API（/images/edits）生成多种风格图像，支持 Sunburst、Flare（默认）与 GPT Image 2 模型选择，最多同时选 4 种风格，支持流式部分生成、失败风格单独重试、结果预览与下载。需配置 OPENAI_API_KEY，通过 npm 安装依赖并运行开发服务器，代码组织与风格提示词均可自定义。
+一个基于 Next.js（App Router）的大头贴演示应用：用户拍摄或上传人像，通过 OpenAI Image API 的 `/images/edits` 编辑接口生成多种风格图像，可选择 GPT Image 2.6 Sunburst/Flare（默认 Flare）与 GPT Image 2 等模型，支持流式部分图像生成与失败重试。需自备 OpenAI API key，通过 npm 安装依赖并以开发服务器方式运行。MIT 许可，由 OpenAI 官方仓库提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 拍摄或上传人像并经 /images/edits 生成多风格图像
-- Sunburst / Flare / GPT Image 2 模型选择器
-- 流式部分生成与失败风格重试
-- 风格提示词与模型选项可在源码文件中自定义
+- 调用 OpenAI Image API /images/edits 接口做多风格图像生成
+- 支持流式部分图像生成与保留已完成图像的重试机制
+- 模型选择器与复杂度（low/medium/high）可选
+- 风格预设、模型选项、尺寸质量等均可在配置文件中自定义
 
 ## 适用场景
 
-- 学习 OpenAI Image API 编辑模式的接入方式
-- 体验多风格人像生成的完整 Web 流程
-- 作为 Next.js 流式图像生成应用的参考实现
+- 体验 OpenAI 图像生成 API 的流式编辑能力
+- 作为 Next.js 集成 OpenAI Image API 的起步模板
+- 拍摄或上传人像快速生成多种风格照片
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L8: This repo contains a simple photobooth demo built with Next.js that lets you capture or upload a portrait and create
-> L19: - Integration with the OpenAI Image API
+> L20: - Integration with the OpenAI Image API
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `bcadf4851bdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3a59b9d473c0` · [字段定义](../../DATASET.md)*

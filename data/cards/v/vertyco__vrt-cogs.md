@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vertyco/vrt-cogs) · 个人维护
 
-**面向 Red-DiscordBot 的实用与娱乐插件（cog）合集**
+**Red-DiscordBot 的实用与娱乐功能插件集（cogs）**
 
-为 Red-DiscordBot（可自托管的 Discord 机器人）提供约 50 个插件（cog），覆盖封禁申诉、银行备份与经济追踪、服务器备份、工单系统、反核防护、Google 表单/Gmail 集成、PalWorld 与 Space Engineers 服务器管理、Xbox 工具，以及 BotArena、MarbleMunch、Sandfall 等在 Discord Activity 中运行的多人游戏。其中 AI 部分：基于 ChatGPT（可自托管）的服务器问答助手 cog，支持 embeddings 与自定义函数扩展；用 OpenAI GPT-Image 模型生成和编辑图片的 ImGen cog。
+为自托管 Discord 机器人 Red-DiscordBot 提供的一组插件集合，覆盖服务器管理、经济系统、娱乐游戏与 AI 功能：包括接入 OpenAI 模型的 Discord AI 助手（可配置提示词、嵌入与自定义函数）、GPT-Image 图像生成、封禁申诉、服务器备份恢复、经济追踪、工单系统、等级系统，以及 Discord Activity 内的多人小游戏框架（ActivityHub）。作者以个人维护，部分 cog 为他人早期作品的移植。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Assistant cog：基于 ChatGPT 的服务器问答助手，支持 embeddings 与自定义函数
-- ImGen cog：用 OpenAI GPT-Image 模型生成/编辑图片，含按服务器 API key 与冷却控制
-- 覆盖经济、工单、反核防护、游戏服务器管理等多类运维与娱乐功能
-- ActivityHub：把 Discord Activity 变成游戏菜单，游戏可插拔扩展
+- Assistant cog：在 Discord 中接入 ChatGPT 或自托管模型，支持嵌入优化与自定义函数
+- ImGen cog：调用 OpenAI GPT-Image 模型生成与编辑图像，支持分服务器 API key 与冷却
+- ActivityHub：将 Discord Activity 变成内置 Snake、2048 等游戏的游戏菜单
+- 包含服务器备份、经济管理、工单等约 40 个运维与娱乐 cog
 
 ## 适用场景
 
-- 给自己的 Red-DiscordBot 添加问答助手、图片生成等 AI 功能
-- 搭建封禁申诉、工单、反核防护等服务器管理功能
-- 在 Discord Activity 中与好友一起玩内置小游戏
-- 从 Discord 远程管理 PalWorld / Space Engineers 服务器
+- 给自托管的 Red-DiscordBot 添加 AI 助手或图像生成功能
+- 管理 Discord 服务器的封禁申诉、工单与经济系统
+- 在 Discord Activity 中与社区成员一起玩小游戏
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`AI 助手` `聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Various useful and fun plugins (cogs) for **Red-DiscordBot**, a Discord bot you can run on your own computer!
 > L20: |Assistant|Get your own AI assistant in Discord Automate your server with OpenAI's ChatGPT language model (or self-
-> L40: |ImGen|Generate and edit images with OpenAI's GPT-Image models. Create images from text prompts, edit existing imag
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `825c5f6cf9d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `897afbe1008a` · [字段定义](../../DATASET.md)*

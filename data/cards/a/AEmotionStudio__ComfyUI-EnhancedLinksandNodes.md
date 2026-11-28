@@ -1,16 +1,16 @@
 # AEmotionStudio/ComfyUI-EnhancedLinksandNodes
 
-⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-EnhancedLinksandNodes) · [官网](https://aemotionstudio.org/) · 组织维护
+⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-EnhancedLinksandNodes) · [官网](https://aemotionstudio.org/) · 个人维护
 
-**ComfyUI 界面扩展：为连线与节点添加可定制动画**
+**给 ComfyUI 工作流的连线与节点加自定义动画效果的扩展**
 
-ComfyUI 的自定义节点扩展，为工作流编辑器提供视觉动画：9 种连线动画风格、13 种连线样式、4 种节点动画风格、独立粒子系统与 5 种文本动画。提供侧边栏设置面板、节点右键菜单、逐节点开关动画等配置途径，并含静态模式、渲染时暂停等性能选项。v2.0.1 为 TypeScript 重写版本，注册 60+ 项设置。声明无需额外依赖包，通过 ComfyUI Manager 或 git clone 安装。仅作用于界面视觉，不改变工作流计算逻辑。
+以 ComfyUI custom_nodes 形式安装的前端扩展，在 ComfyUI 自身绘制的连线与节点之上叠加动画与视觉效果：13 种连线动画、15 种路径形状、9 种节点效果、8 种 GPU 绘制的节点背景图案、13 种标题动画，以及 11 个一键套用的 look 预设。扩展不新增任何节点、无 Python 依赖，仅要求 ComfyUI frontend 1.39.5+；FX 面板提供 96 项设置，兼容经典节点、Subgraphs 及 KJNodes 等扩展。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ ComfyUI 的自定义节点扩展，为工作流编辑器提供视觉动画：9 �
 
 ## 能力要点
 
-- 9 种连线动画与 13 种连线样式
-- 4 种节点动画与独立粒子系统（6 种颜色模式）
-- 侧边栏设置面板支持实时预览，注册 60+ 项设置
-- 静态模式、渲染时暂停、粒子密度调节等性能选项
+- 13 种连线动画与 15 种路径形状，装饰原生连线渲染
+- 9 种节点效果、8 种 GPU 节点背景、13 种动画标题
+- 运行可视化：进度环、执行路径拖尾、错误脉冲与完成特效
+- 连线物理（Cable/Spring/Syrup）与连接辅助手势动画
 
 ## 适用场景
 
-- 为 ComfyUI 工作流编辑器定制视觉外观
-- 通过完成动画获得节点任务完成的视觉反馈
-- 重度工作流中关闭部分动画以保持性能
+- 给 ComfyUI 工作流界面换上动画视觉效果
+- 演示或直播时用 Presenter 等 look 提高可读性
+- 通过运行特效跟踪节点执行与错误位置
 
 ## 场景标签
 
- · 领域:开发工具/界面扩展
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **A visually stunning extension for ComfyUI that adds beautiful, customizable animations to both links and nodes in 
-> L91: ### Option 1: ComfyUI Manager (Recommended)
+> L3: **Beautiful, customizable animations for the links and nodes of your ComfyUI workflow, drawn on top of ComfyUI's own
+> L134: Needs ComfyUI frontend 1.39.5 or later. The extension adds no nodes and has no Python dependencies.
+> L165: |**ComfyUI frontend**|1.39.5 or later; tested on 1.39.5 and 1.57.1.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `605ddf415694` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c9942e3df9a2` · [字段定义](../../DATASET.md)*

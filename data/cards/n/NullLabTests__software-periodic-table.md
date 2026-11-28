@@ -2,15 +2,15 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
 
-**115 个软件构件本体：供编码 agent 检索与组装的元素表**
+**115 个软件元素本体与组合框架，供 LLM 编码代理选用**
 
-面向 LLM 编码 agent 的数据工件与组装框架：将应用软件拆解为 115 个跨 6 个家族（Objects/Properties/Actions/Interfaces/Intelligence/Rules）的有限元素，以 JSON 本体（含 JSON Schema 与校验器）为唯一事实源，配套严格 TypeScript 参考实现、组合系统提示词与评测 harness。使用方式为检索增强或直接注入提示词。README 明确撤回了此前的 39% token 节省数据，评测 harness 尚未在真实模型上运行，参考实现仅为契约级形状而非可运行时。
+该仓库提供机器可读的 115 元素软件本体（分 Objects/Properties/Actions/Interfaces/Intelligence/Rules 六族），配 JSON Schema 与校验器，附严格 TypeScript 类型化参考实现与行为测试。面向编码代理与 LLM 提供两种使用方式：将本体载入上下文/向量库做检索增强生成，或将组合系统提示注入代理。另含基线对比评估框架；README 声明尚未发布实测结果，早前的 39% token 节省数据已撤回。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 115 元素 JSON 本体，含 JSON Schema、校验器与 CI 一致性门禁
-- 115/115 元素均有经测试的 TypeScript 参考实现（npm run coverage）
-- 两种 agent 用法：检索增强生成与直接提示词注入，附组合系统提示词
-- 可复现的基线 vs 组合评测 harness（尚未对真实 LLM 运行）
+- 115 个软件元素的机器可读本体，六族划分，JSON Schema 校验器强制不变量
+- 115/115 元素均提供 TypeScript 类型化参考实现并带行为测试
+- 提供组合系统提示与检索模式两种编码代理接入方式
+- 自带基线对比的评估框架（未发布实跑结果）
 
 ## 适用场景
 
-- 让编码 agent 通过检索与组装本体现有构件来生成应用功能
-- 为业务应用开发提供有限、可校验的软件元素词表
-- 以可复现 harness 评测组合式与生成式代码产出的召回与正确性
+- 让编码代理从本体中检索并组装业务应用功能
+- 避免每次生成重复产出常见的软件构件
+- 对组合式生成方法做可复现的评估实验
 
 ## 场景标签
 
-`Agent 框架` `代码生成` · 领域:Agent 开发
+`代码生成` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: **A finite ontology of recurring software elements — and a composition framework for building applications with LLMs
-> L110: Coding agents and LLMs are the primary consumers of this library. Two usage patterns are supported:
-> L123: 4. **Agent-first.** Retrieval, typing, and prompting are first-class concerns. The library is designed to be consu
+> L15: 1. A machine-readable **ontology** of 115 software elements (the Periodic Table), organized into six families, with
+> L145: Coding agents and LLMs are the primary consumers of this library. Two usage patterns are supported:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f21d07cd27c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5bd136f91961` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护 · 中文 README
 
-**Go 语言多智能体应用构建框架，面向 LLM agent 开发**
+**给 Go 开发者提供的构建 LLM Agent 应用的库**
 
-AgentScope 的 Go 实现，以 Go 接口、contexts 与 channels 实现 agent 核心概念，可嵌入服务或命令行程序。支持工具调用与人工确认、多智能体流水线与 leader/worker 团队、检索与记忆中间件、HTTP 服务与浏览器 UI、追踪与评测。提供 OpenAI、Anthropic、DashScope、DeepSeek、Gemini、Moonshot、xAI、Ollama 等适配器，附 60 余个示例。需 Go 1.25+；部分包为实验性接口，权限检查不提供完整进程隔离。
+AgentScope Go 是一个 Go 语言库，用于以 Agent、工具与多 Agent 工作流的方式构建 LLM 应用，通过 Go 的接口、context 与 channel 实现 AgentScope 核心概念，可嵌入服务或命令行程序。支持工具调用确认、消息路由与 leader/worker 团队、记忆/检索中间件、流式输出、追踪与评测。安装需 Go 1.25+ 与模型 API key；各包稳定性不同，部分接口为实验性；权限检查不提供完整进程/网络隔离。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AgentScope 的 Go 实现，以 Go 接口、contexts 与 channels 实现 agent �
 
 ## 能力要点
 
-- 以 Go 接口实现 AgentScope 核心概念，可嵌入服务或 CLI
-- 8 家模型提供方适配器（含 Ollama 本地模型）
-- 60+ 示例覆盖工具调用、多智能体、RAG、评测、边缘部署等
-- MCP 工具发现、A2A 通信、追踪与负载测试支持
+- 支持 OpenAI、Anthropic、DashScope、DeepSeek、Ollama、MiniMax 等 10 家模型的适配器
+- 提供 pipeline、消息路由与 leader/worker 团队等多 Agent 协作机制
+- 支持流式输出、中间件、长期记忆、RAG、MCP 工具调用与 A2A 通信
+- 提供 70+ 官方示例，覆盖评测、追踪、护栏、成本上限与边端部署
 
 ## 适用场景
 
-- 在 Go 服务中构建带工具调用与人工确认的助手
-- 编排多智能体流水线或 leader/worker 团队
-- 构建带记忆与检索的应用并评测运行记录
-- 在边缘/本地环境用 Ollama 路由模型调用
+- 在 Go 服务中构建工具调用助手并请求人工确认
+- 编排多 Agent 工作流与团队协作
+- 为 LLM 应用接入记忆、RAG 与追踪评测
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ AgentScope 的 Go 实现，以 Go 接口、contexts 与 channels 实现 agent �
 ## 证据(README 行号)
 
 > L11: AgentScope Go is a Go library for building LLM applications with agents, tools
-> L21: - **Multi-agent workflows:** coordinate agents with pipelines, message routing
+> L23: - **Multi-agent workflows:** coordinate agents with pipelines, message routing
+> L80: Adapters are available for **OpenAI** (Chat Completions and Responses),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2ea47927957c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `747d81f119e2` · [字段定义](../../DATASET.md)*

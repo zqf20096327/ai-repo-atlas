@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ml8s/liki) · [官网](https://liki.hk) · 个人维护 · 中文 README
 
-**面向 AI agent 的专业命理 Skill：八字/紫微/六爻/奇门/择日/风水/起名**
+**面向 AI 助手的中文命理技能：八字紫微六爻等可溯源排盘**
 
-以 npx skills 安装的命理 Skill，供命理咨询者、命理师与应用开发者通过对话获得排盘与断语。核心机制：排盘由天文历算引擎处理，与 lunar-python/sxtwl/bazi-calculator 三个开源实现对算（192 个节气边界案例）；断语来自 829 条规则真值表，每条带经典原文出处；考时为显式流程，列出候选并用真实事件校准。输出结构化 JSON 并附 SHA-256 摘要。需联网，通过 liki.hk 托管的 engine-mcp 与 counsel-mcp 两个 MCP 端点提供服务；城市地理编码可能调用 Nominatim，可自部署关闭。
+Liki Skill 将 liki.hk 命理引擎以 MCP 技能形式接入 Claude、Codex、Cursor 等支持 MCP 的助手与 IDE，覆盖八字、紫微斗数、六爻、奇门遁甲、风水、择日与中文起名。排盘由天文引擎计算，与 lunar-python、sxtwl、bazi-calculator 三实现交叉校验；论断从含 829 条断言的真值表命中并附古籍出处，出生时辰不明时按已知事件校准。协议为 MCP Streamable HTTP，使用托管端点，无需 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 排盘经 192 个节气边界案例与三个开源实现四方对算（all_oracles_must_agree）
-- 829 条断语、893 个条件组的规则真值表，每条附经典出处
-- 考时显式流程：候选集+原因，用真实事件校准，证据不足明说
-- 输出结构化 JSON + SHA-256 摘要，标准 MCP 工具可接入产品
+- 天文引擎排盘，与三个开源实现交叉校验（all_oracles_must_agree）
+- 829 条真值表断言输出论断并引用《三命通会》等古籍出处
+- 出生时辰候选集校准流程，证据不足时明确标注
+- 标准 MCP 工具与结构化 JSON 输出，可嵌入自有产品
 
 ## 适用场景
 
-- 想认真了解自己命盘的人直接问八字、起名、择日
-- 命理师/内容创作者用同一工具获得一致盘面
-- 应用开发者通过 MCP 与结构化 JSON 接入命理能力
+- 在 AI 助手里排八字命盘并获得带出处的解读
+- 用六爻占卜或奇门遁甲咨询具体决策
+- 为搬家、开业等挑选日期
+- 为宝宝按五行起名
 
 ## 场景标签
 
- · 领域:传统文化/命理服务
+ · 领域:传统文化/命理工具
 
 ## 证据(README 行号)
 
-> L70: npx skills add https://liki.hk
-> L136: 需要。Skill 通过 liki.hk 托管的 `engine-mcp`（排盘）与 `counsel-mcp`（断语）两个 MCP 端点提供服务——安装即用，无需任何配置。
+> L22: Liki Skill is the assistant-facing distribution of **Liki Astrology**. It is powered by a
+> L30: The wire protocol is MCP Streamable HTTP.
+> L128: Yes — and in any host that supports MCP. The skill ships as standard MCP tools with structured JSON output, so dev
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `a7d46afe62e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d53e0191ee05` · [字段定义](../../DATASET.md)*

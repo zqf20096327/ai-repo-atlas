@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/JaydenTeoh/Soft-MTP) · [官网](https://arxiv.org/abs/2610.38331) · 个人维护
 
-**多 token 预测训练方法（Soft-MTP）官方代码库**
+**面向语言模型研究者的 Soft-MTP 训练与投机解码复现代码库**
 
-论文 Multi-Token Prediction Done Right 的官方实现：提供 Soft-MTP 目标函数（含 KL 梯度恢复技巧）、标准 MTP、直接 KL 与 NTP 四种训练目标，基于 FineWeb-Edu 数据训练 167M–1.2B 四档模型。附带 Hugging Face 预训练检查点（含 MTP 头用于自投机解码）、lm-evaluation-harness 下游评测与投机解码评测脚本。训练需 PyTorch 2.9+（Muon 优化器）、多 GPU torchrun，默认数据下载约 120GB 磁盘。MIT 许可。
+论文 Multi-Token Prediction Done Right 的官方代码库，实现 Soft-MTP 目标：通过 KL 梯度恢复技巧支持多头 token 预测训练与自投机解码。仓库提供数据获取脚本（FineWeb-Edu 预分词 token）、4 种模型规模的训练配置、torchrun 多卡训练入口、W&B 指标追踪与 lm-evaluation-harness 下游评测，以及投机解码指标（tok/fwd、acceptance、speedup）的评测脚本；预训练 checkpoint 发布在 Hugging Face，MTP 头可用于自投机解码。需 PyTorch 2.9+ 以使用 Muon 优化器，默认配置需约 120 GB 磁盘存放 token 数据。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四种可切换训练目标：soft_mtp / hard_mtp / direct_kl / ntp
-- KL 梯度恢复技巧，pytest 验证与显式 KL 最小化梯度一致
-- Hugging Face 提供 167M–1.2B 预训练检查点，含 MTP 头用于自投机解码
-- 投机解码评测：tok/fwd、per-head acceptance、speedup 等指标
+- 提供 combined_mtp_loss() 单函数实现 NTP/MTP/Soft-MTP/direct_KL 四种训练目标
+- 预训练 checkpoint（167M–1.2B）发布于 Hugging Face，MTP 头支持自投机解码
+- 投机解码评测输出 tok/fwd、acceptance、wall-clock speedup 等指标
+- 提供 KL 梯度恢复等价性的 pytest 数值验证
 
 ## 适用场景
 
-- 复现论文中的 Soft-MTP 训练与评测
-- 研究多 token 预测目标对语言模型预训练的影响
-- 加载检查点进行自投机解码实验
+- 复现论文中多 token 预测训练目标的对比实验
+- 在自己训练的语言模型上应用 Soft-MTP 目标
+- 评测多头草稿自投机解码的加速效果
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7:  Official codebase for Multi-Token Prediction Done Right
-> L30: The models from the paper for NTP, MTP and Soft-MTP objectives are available on the
-> L110: python -m src.eval_spec --ckpts output/167m_fineweb_soft_mtp/checkpoint-60000 \
+> L42: `combined_mtp_loss()` (in src/models/loss.py) is a single function covering all objectives.
+> L107: To evaluate the speculative decoding performance of the models after training, use:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `83975f0a274d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a3df9967d544` · [字段定义](../../DATASET.md)*

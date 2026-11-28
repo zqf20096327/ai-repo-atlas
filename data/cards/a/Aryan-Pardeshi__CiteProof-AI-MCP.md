@@ -2,9 +2,9 @@
 
 ⭐ 107 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Aryan-Pardeshi/CiteProof-AI-MCP) · [官网](https://citeproof.top/) · 个人维护
 
-**系统综述审计工具集：MCP 审计服务器 + 证据落地研究应用**
+**为 AI 文献综述做引文与证据核查的 MCP 审计工具集**
 
-两部分组成：一是无内置 LLM 的 MCP 服务器（24 个审计工具），为 Claude Science 等 agent 记录并核验系统综述流程——引文与引语是否真实出现于原文、PRISMA 计数守恒、两审稿人 Cohen's kappa、DOI 有效性与偏倚风险规则；二是多 agent 研究应用，24 个 agent 分 5 阶段经 3 个人工审批门产出全文论文，证据记录与 PRISMA 计数由代码确定性生成，导出 PDF/DOCX。限制：MCP 端不做检索与 PDF 解析，校验仅到'已解析'而非'被支持'。
+由两部分组成：MCP server 提供 40 个证据与审计工具，对 agent 产出的引文做逐条核查——引文与原文匹配、DOI 经 Crossref/doi.org 查询、引用与参考文献列表匹配、PRISMA 计数守恒校验、Cohen's kappa 评分者一致性、RoB 2/ROBINS-I 偏倚判定规则；server 本身不含语言模型，仅审计执行搜索的 agent。另有 CiteProof Research 网页应用，含 24-agent 流水线、3 个人工质量门，依赖 OpenAI 兼容端点，输出 PDF/DOCX 论文。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 24 个 MCP 审计工具：引语核验、PRISMA 流量不变量、Cohen's kappa、DOI/撤稿查询、RoB 2/ROBINS-I/N-O 规则检查
-- MCP 服务器无内置 LLM、无需 API key，存储决策并拒绝不良输入
-- 研究应用 24 agent / 5 阶段 / 3 个人工审批门（LangGraph interrupt），产出带 PRISMA 流程图与证据映射的全文论文
-- 证据存储与 PRISMA 计数为确定性计算，非 LLM 生成；导出 .pdf/.docx/.md
+- MCP server 含 40 个证据与审计工具，内部无语言模型、无需 API key
+- 引文核查：原文匹配、DOI 与撤稿查询、参考文献匹配、PRISMA 计数校验
+- 支持 Claude Science/Claude Desktop/Claude Code 等本地 stdio MCP 客户端
+- Research 应用提供 24-agent 流水线与 3 个人工审批质量门
 
 ## 适用场景
 
-- 为我的系统综述建立可导出的 PRISMA 与筛选审计轨迹
-- 核验 AI 综述中引语、数字与引用是否真正来自原文
-- 经人工审批门产出证据落地、引用可溯源的学术论草稿
+- 系统综述中为 AI agent 的引文留存可导出的审计轨迹
+- 核查 AI 生成的引文是否真实存在于原文
+- 跟踪 PRISMA 流程计数与筛选记录
+- 生成带证据溯源的完整研究论文草稿
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Audit tools for AI literature reviews.** CiteProof checks that a review's citations, quotes, counts and risk-of-bi
-> L29: CiteProof MCP keeps the records a systematic review needs and checks them: a protocol, a PRISMA record, a screening
-> L31: The server has no language model inside. The agent searches, reads, decides and writes. The server stores each deci
+> L3: **Anti-hallucination checks for AI literature reviews.** CiteProof checks recorded quotes and numbers against the so
+> L29: |**What it is**|An MCP server with 40 evidence and audit tools|A web app with a 24-agent research pipeline|
+> L41: The server has no language model inside. The agent searches, reads, decides and writes. The server stores each deci
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8d34a9986286` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e656f60fe412` · [字段定义](../../DATASET.md)*

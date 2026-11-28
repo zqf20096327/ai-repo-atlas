@@ -2,9 +2,9 @@
 
 ⭐ 91 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/experdot/pointer) · [官网](https://github.com/experdot/pointer/wiki) · 个人维护 · 中文 README
 
-**桌面 AI 聊天客户端：树状对话分支，对话以 Markdown 文件本地存储**
+**面向个人用户的本地 Markdown 存储式桌面 AI 聊天应用**
 
-基于 Electron 35、React 19 与 TypeScript 的跨平台桌面 AI 聊天客户端，连接任意 OpenAI 兼容 API（OpenAI、DeepSeek 及兼容网关），支持为每条消息单独选择模型、可混用多模型。对话历史以树状分支组织，重新生成或继续会生成兄弟分支。所有对话保存为工作区普通文件夹内的 .pointer.md Markdown 文件，数据全部留在本地，可被外部编辑器修改并自动同步回 UI。当前 CI 仅自动发布 Windows 安装包，macOS/Linux 需本地构建。
+基于 Electron 的桌面 AI 聊天应用，主打隐私与纯文本对话：用户自行配置 OpenAI 兼容端点（base URL、API key、模型名），支持按消息切换模型、流式输出带推理内容。对话以树形分支组织，历史以 Markdown 文件存储于本地普通目录，配 SQLite 索引；支持导入 ChatGPT/DeepSeek 聊天数据、多账号多工作区。明确不支持 MCP、内置搜索与音视频。三平台提供安装包，macOS 包为未签名测试构建，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 树状对话分支，可切换分支并沿所选路径继承上下文
-- 每条消息可选不同 LLM，同一对话可混用多模型
-- 对话以普通 Markdown 文件存于本地工作区，可同步或提交 git
-- 导入 ChatGPT（OpenAI 导出）、DeepSeek 与 Pointer 数据，多维导出格式
+- 对话历史以 Markdown 文件本地存储，可被外部编辑并同步回 UI
+- 树形分支消息历史与长对话大纲、话题、全文搜索
+- 导入 ChatGPT / DeepSeek 聊天数据，多格式导出矩阵
+- 无遥测、无行为追踪，请求直达用户配置的服务
 
 ## 适用场景
 
-- 在本地桌面应用中与多家 LLM 服务对话且数据不上传
-- 对比多个模型在同一对话中的回答
-- 用 Markdown 文件管理与备份自己的 AI 对话记录
+- 把 AI 对话记录当作 Markdown 文件纳入自己的备份与 git 管理
+- 在同一会话中混合使用多个模型并沿分支探索不同回答
+- 从 ChatGPT/DeepSeek 迁移历史对话到本地管理
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: Pointer is a cross-platform desktop AI chat client built with Electron 35, React 19 and TypeScript. It talks to any
-> L42: - Import ChatGPT (OpenAI export), DeepSeek and Pointer data
+> L15: Pointer is a desktop AI chat app built around security and privacy. Choose your models, explore different ideas thr
+> L30: - Configure multiple LLMs (base URL, API key, model name) and reusable model parameter configs (system prompt, temp
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `79a9ef8a9405` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ddb15ffd424a` · [字段定义](../../DATASET.md)*

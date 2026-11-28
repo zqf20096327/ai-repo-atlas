@@ -2,9 +2,9 @@
 
 ⭐ 94 · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/0x11c11e/awesome-ai-research-tools) · 个人维护
 
-**面向科研全流程的 AI 工具策展清单（文献、引用、写作等）**
+**面向科研人员的 AI 研究工具策展清单（2026 年链接核验版）**
 
-按研究流程阶段组织的 AI 工具清单：覆盖文献发现、科研 Agent、论文问答、引用管理、引文网络可视化、学术写作、数据分析、转录、开放数据集/API、笔记知识与资源追踪等类别，每条目附一句功能描述。清单声明链接经 2026 年 8 月核验，移除下线或转型工具，并附最近新增条目表格与移除记录。采用 CC0 许可，接受 PR。面向研究人员、学生与专业人士选用工具。
+一份按研究流程阶段组织的 AI 工具清单，覆盖文献发现、研究 Agent、论文阅读问答、引用管理、引用网络可视化、学术写作、数据分析、转录、开放数据集与知识管理约 12 个类别。声明所有链接于 2026 年 8 月逐一核验，下线或转型工具已被移除。面向研究者、学生与专业人士，采用 CC0-1.0 许可，含近年新增条目表与外部资源追踪器。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 按研究阶段（发现/阅读/引用/写作等）分类组织条目
-- 声明全部链接经 2026 年 8 月实地核验
-- 记录本轮新增条目与下线/转型移除的工具
+- 按研究流程 12 类组织条目：发现、Agent、阅读、引用、写作、分析等
+- 声明 2026 年 8 月全量链接核验，移除失效与转型工具
+- 含开放学术数据集/API 分类（OpenAlex、Semantic Scholar API、CORE）
+- CC0-1.0 许可，接受 PR 贡献
 
 ## 适用场景
 
-- 按研究阶段查找合适的 AI 辅助工具
-- 了解科研 AI 工具生态中可用的开放数据集与 API
-- 追踪科研 AI 工具的下线与迁移情况
+- 为文献综述寻找文献检索与筛选工具
+- 为课题组挑选论文问答与引用管理工具
+- 了解科研 AI 工具在各研究环节的分布情况
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A curated list of AI-powered tools for academic and scientific research — refreshed and link-verified for 2026.
+> L1: # Awesome AI Research Tools
 > L13: > Tools to accelerate every stage of the research pipeline — discovery, reading, citation, analysis, writing, and d
+> L22: - 2Dsearch - Visual canvas-based Boolean query builder for systematic search.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `15fb4dc83071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `faa49a8c0864` · [字段定义](../../DATASET.md)*

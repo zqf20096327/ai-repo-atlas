@@ -2,43 +2,44 @@
 
 ⭐ 89 · Go · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
 
-**本地优先的 AI 开发知识层：抽取架构知识供 AI 工具查询**
+**给开发者的编码 agent 编排工具：多 agent 并行产出已测 PR**
 
-用一条命令把代码项目的架构、决策、模式与约束抽取为本地 SQLite 知识库，AI 工具通过 slash 命令调用 taskwing CLI 获取上下文，无 MCP 服务、无守护进程、无网络调用。面向在 Claude Code、Codex、Cursor 等工具中开发并希望代码上下文不出本机的开发者。功能包括知识检索、计划分解为任务、任务生命周期执行、符号搜索与调用图、通过 Claude Code hooks 的自主任务执行（含熔断限制）。兼容多家 LLM 提供商（OpenAI/Anthropic/Gemini/Bedrock/Ollama），MIT 许可。
+单二进制 Go CLI 的编码 agent 编排层：lead agent 把任务拆成互不共享文件的子任务，每个子任务由一个 agent 在独立沙箱中并行构建；一个独立会话预先写出隐藏测试（lead 与 worker 不可见），在干净沙箱中对合并结果运行，最终输出一个 draft PR。引擎自身不含模型代码、不持 API key，通过 Box 和 Agent 两个适配器接入用户已有的 agent CLI 与沙箱。当前沙箱支持 boat 与本地模式，agent 实测路径为 Claude Code，其余标为未在真实运行中验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | AGPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 许可风险 | `viral` | AGPL-3.0 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一条命令抽取架构到本地 SQLite 知识库，无云无账号
-- slash 命令为纯 prompt 驱动 CLI，兼容任何可运行 shell 命令的 AI 客户端
-- 计划分解为任务及任务生命周期管理（next/start/complete/verify）
-- Claude Code hooks 自主任务执行，含 --max-tasks/--max-minutes 熔断机制
+- lead 拆分任务、每子任务一个独立沙箱 agent 并行构建，合并为一个 draft PR
+- 隐藏考试机制：测试先行写入并对 agent 不可见，在干净沙箱验证合并结果
+- 通过 Box/Agent 适配器接入用户已有的 agent CLI 与沙箱，引擎自身不调用模型
+- 提供 JSON 行协议（taskwing engine --json）供脚本、CI 与编辑器驱动
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 AI 助手跨会话记住项目架构决策
-- 本地化保存代码知识库，避免上下文流经云端
-- 把执行计划分解为带架构上下文的任务并逐步执行
+- 把一个大任务交给多个并行 agent 而不让它们互相冲突
+- 在合并前用预先写好的隐藏测试验证 agent 产出
+- 用现有 Claude Code 订阅在不新增 API key 的情况下编排 agent
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: **TaskWing takes the opposite approach.** One command extracts your architecture into a local knowledge base on you
-> L55: Slash commands are pure prompts that drive the `taskwing` CLI directly - no
+> L35: |**Orchestrates your agents**|Your coding agent plans the task. TaskWing starts one agent session per piece, then c
+> L48: - **Your agent, your subscription.** The engine has no model code and no API key of its own. The lead is your own c
+> L49: - **Plugs into what you have.** Bring your sandbox provider and your agent CLIs. TaskWing connects them through two
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `fcb6113d5ae5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ea39e49875d5` · [字段定义](../../DATASET.md)*

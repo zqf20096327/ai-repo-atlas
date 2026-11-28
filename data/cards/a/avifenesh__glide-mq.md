@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/avifenesh/glide-mq) · [官网](https://www.glidemq.dev) · 个人维护
 
-**面向 Node.js 的高性能消息队列，内置 LLM/Agent 编排原语**
+**给 Node.js 开发者提供带 AI 原语的 Valkey/Redis 消息队列**
 
-基于 Valkey/Redis Streams 的 Node.js 任务队列，核心由 Rust NAPI 绑定（valkey-glide）实现，通过持久化 Valkey Function 在单次 FCALL 中完成当前任务并取下一任务（每任务 1 RTT），键带 hash-tag 实现零配置集群。除常规队列能力（工作流 DAG、调度、重试、限流、广播、批处理、去重、OpenTelemetry、内存测试）外，内置七种 AI 原语：成本追踪、token 流式输出、人工审批挂起/恢复、模型 fallback 链、TPM 限流、预算上限与用量汇总，并支持基于 Valkey Search 的向量检索。生产环境需 Valkey 7.0+ 或 Redis 7.0+，提供至少一次投递语义。
+基于 Valkey/Redis Streams 与 Rust NAPI 绑定（valkey-glide）的 Node.js 任务队列库。通过服务端函数（FUNCTION LOAD + FCALL）实现单次 RTT 完成当前任务并取下一个任务，键值带 hash-tag 以零配置支持集群。提供七项面向 LLM/agent 工作流的原语：用量与成本记录、token 流推送、人工审批挂起/恢复、模型回退链、TPM 限流、flow 级预算上限、自适应锁时长；另支持 DAG 工作流、cron 调度、死信队列、去重、压缩与 OpenTelemetry。生产运行需 Valkey 7.0+ 或 Redis 7.0+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单次 FCALL 完成任务并取下一任务（1 RTT）
-- Rust NAPI 绑定客户端，无 JS 协议解析
-- 七种 AI 编排原语（成本/流式/挂起恢复/fallback/TPM/预算/用量汇总）
-- FlowProducer 工作流：父子树、DAG、fan-in/fan-out、step jobs
+- 单次服务端调用（FCALL）完成当前任务并取下一个任务（1 RTT）
+- 七项 AI 原语内建：成本跟踪、token 流、挂起/恢复、回退链、TPM 限流、预算上限、锁时长
+- hash-tag 键实现零配置集群路由，Rust NAPI 客户端
+- In-memory TestQueue/TestWorker 无需 Valkey 即可测试
 
 ## 适用场景
 
-- Node.js 服务处理后台任务、定时任务与分布式工作流
-- LLM 流水线中做成本追踪、token 限流与预算控制
-- 需要人工审批环节的 agent 工作流（挂起/恢复）
-- Valkey/Redis 集群上运行免配置的高吞吐队列
+- 为 LLM 管道编排任务并按 job 记录 token 与成本
+- 带人工审批环节的 agent 工作流（挂起等待、恢复执行）
+- 后台异步任务与 cron 定时调度
+- 多模型回退与 TPM/预算双重控制的任务处理
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+ · 领域:后端基础设施/消息队列
 
 ## 证据(README 行号)
 
-> L8: High-performance message queue for Node.js with first-class AI orchestration. Built on Valkey/Redis Streams with a R
-> L40: - **LLM pipelines and model orchestration** - cost tracking, token streaming, model failover, budget caps without e
-> L54: ## AI-native primitives
+> L12: High-performance message queue for Node.js with first-class AI orchestration. Built on Valkey/Redis Streams with a 
+> L58: ## AI-native primitives
+> L60: Seven primitives for LLM and agent workflows, built into the core API.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9d002bc6201c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9c4dfef89bce` · [字段定义](../../DATASET.md)*

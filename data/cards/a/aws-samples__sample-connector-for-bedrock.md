@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · MIT-0 · 推送 2026-11-18 · [GitHub](https://github.com/aws-samples/sample-connector-for-bedrock) · [官网](https://aws-samples.github.io/sample-connector-for-bedrock/) · 组织维护
 
-**面向开发者的 Amazon Bedrock API 转发与虚拟密钥/成本管理工具**
+**面向 AWS 用户的 Bedrock API 转发与虚拟密钥管理工具**
 
-Bedrock 及其他 AWS 生成式 AI 服务的 API 转发工具（BRConnector）：兼容任意可自定义 Host 与 API Key 的 OpenAI/Anthropic 客户端，支持 bedrock-converse 接入全部 Bedrock 模型、SageMaker LLM 部署模型与 Ollama 等自定义模型。提供虚拟 API key 发放（普通用户/管理员两类）、逐次调用成本记录、按 key 的月度配额与余额控制，以及后台模型与参数管理。以 Docker 镜像（DockerHub/ECR）与 CloudFormation 部署（含 Lambda Web Functions）提供。MIT-0 许可，声明仅供个人学习与研究用途。
+AWS 示例仓库提供的 API 转发工具，将请求转发到 Amazon Bedrock 及其他生成式 AI 服务，并支持 OpenAI/Anthropic 兼容客户端接入。提供虚拟 API 密钥管理、按调用记录成本、月度配额与余额控制、模型后端定义与分组绑定，兼容 Sagemaker LMI 部署模型与 Ollama 等自定义模型。通过 CloudFormation/ECS Fargate/Lambda 部署，提供 Docker 镜像，另含可选的浏览器版 Claude Code。成本计算不能作为 AWS 计费依据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Bedrock 及其他 AWS 生成式 AI 服务的 API 转发工具（BRConnector）�
 
 ## 能力要点
 
-- 兼容任意 OpenAI/Anthropic 客户端，含 /v1/messages 透传路由
-- 虚拟 API key 发放与逐次调用成本记录、月度配额/余额控制
-- 支持 Bedrock（bedrock-converse）、SageMaker LMI 与 Ollama 等自定义模型
-- 提供 Docker 镜像与 CloudFormation/Lambda Web Functions 部署方式
+- 兼容可自定义 Host 与 API Key 的 OpenAI/Anthropic 客户端
+- 虚拟 API 密钥：普通用户与管理员分级，月度配额与余额控制
+- 记录每次调用成本并汇总总成本
+- 支持 Bedrock 全部模型、Sagemaker LMI 与 Ollama 等自定义模型
 
 ## 适用场景
 
-- 团队内为多个用户分发 Bedrock 访问密钥并控制用量成本
-- 让 Claude Code 或 Anthropic SDK 客户端经代理接入 Bedrock
-- 统一管理多个后端模型（Bedrock/SageMaker/Ollama）并绑定到分组或密钥
+- 为团队发放带配额控制的 API 密钥接入 Bedrock
+- 统一管理多个模型后端并绑定到用户组
+- 追踪并控制生成式 AI 调用成本
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Bedrock 及其他 AWS 生成式 AI 服务的 API 转发工具（BRConnector）�
 
 > L3: This is a Bedrock (and other generative AI tools from AWS) API forwarding tool that can issue virtual keys, log chat
 > L5: It is compatible with any OPENAI client or Anthropic client that can define Host and API Key.
+> L40: - Create API keys. Keys can be created for regular users and administrators. Regular users can chat, while administ
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `9d05694096be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7eddf5c27c65` · [字段定义](../../DATASET.md)*

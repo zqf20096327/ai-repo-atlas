@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/fedbiomed/fedbiomed) · [官网](https://fedbiomed.org) · 组织维护
 
-**面向生物医学研究的联邦学习/联邦分析框架**
+**面向生物医学研究的联邦学习协作框架**
 
-开源联邦学习框架，基于 Python、PyTorch 和 Scikit-learn，用于在医疗数据不集中的场景下开发和部署协作式机器学习分析（联邦学习与联邦分析）。采用 node/researcher 架构：节点管理本地数据集并参与训练，研究者端通过 Jupyter Notebook 或脚本发起训练（如 MNIST 上的联邦平均训练）。通过 pip 安装，支持 Linux/macOS 与 Windows WSL2，提供 CLI 和基于 Flask/ReactJS 的节点 GUI 管理数据集。
+Fed-BioMed 是一个开源项目，基于 Python、PyTorch 与 Scikit-learn，支持在非中心化方式下开展统计分析与机器学习，涵盖联邦学习与联邦分析。架构包含 node、researcher 等组件：节点通过 CLI 启动并管理本地数据集，researcher 端以 Jupyter Notebook 或脚本方式发起训练；另提供基于 Flask 与 ReactJS 的 Node GUI 用于数据集管理与部署，支持多节点同机部署、HTTPS 证书配置与调试模式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 基于 PyTorch 与 Scikit-learn 的联邦学习/联邦分析框架
-- node/researcher 架构，研究者端以 Jupyter Notebook 或脚本发起训练
-- CLI 一条命令启动节点、上传数据集并配置 IP/组件目录
-- Flask + ReactJS 节点 GUI，支持 HTTPS 与多节点 GUI 并行
+- 基于 Python/PyTorch/Scikit-learn 的联邦学习与联邦分析框架
+- pip 一条命令安装 node、node-api、gui、researcher 多组件
+- Node GUI（Flask + ReactJS）管理与部署数据集，支持 HTTPS 与多 GUI 实例
+- 提供 researcher notebook（MNIST 联邦平均示例）与脚本两种运行方式
 
 ## 适用场景
 
-- 多家医院/机构在不共享原始数据的前提下联合训练模型
-- 在分布式数据上开展协作式统计分析
-- 研究者通过 Notebook 管理和运行联邦训练实验
+- 跨机构医疗数据在不集中存储的前提下开展联合模型训练
+- 在多台机器上部署测试节点并统一由 researcher 端发起联邦实验
+- 通过 GUI 向联邦节点上传和部署本地数据集
 
 ## 场景标签
 
-`模型训练` `数据分析` · 领域:效率与自动化
+ · 领域:生物医学/联邦学习
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `5ae7d16dc37a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fab19fa2dd1d` · [字段定义](../../DATASET.md)*

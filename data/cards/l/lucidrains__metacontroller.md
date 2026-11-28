@@ -2,9 +2,9 @@
 
 ⭐ 107 · Jupyter Notebook · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lucidrains/metacontroller) · 个人维护
 
-**MetaController 论文的 PyTorch 实现：自回归模型的分层强化学习**
+**科研复现：Google 论文 MetaController 的 PyTorch 实现**
 
-Google Paradigms of Intelligence 团队论文 "Emergent temporal abstractions in autoregressive models enable hierarchical reinforcement learning" 的开源 PyTorch 实现。提供 Transformer 与 MetaController 组件，通过潜在时间抽象实现分层强化学习；用法示例展示 GRPO 训练流程，并支持用进化策略（ES）替换 GRPO 的末段训练。代码在 BabyAI gridworld、PinPad 等环境上有社区贡献的测试与扩展（行为克隆、发现阶段训练、线性探测）。以 pip 包形式安装，面向复现论文与做分层 RL 研究的用户。
+lucidrains 对论文《Emergent temporal abstractions in autoregressive models enable hierarchical reinforcement learning》（Google Paradigms of Intelligence 团队）的 PyTorch 实现：提供 Transformer 与 MetaController 模块，通过潜变量在自回归模型上做时间抽象与分层强化学习训练，支持 GRPO 之外用进化策略（ES）训练最后部分，并包含 BabyAI 网格世界任务的行为克隆与发现阶段训练、线性探测等贡献。以 pip 包发布，README 以代码示例展示用法，并附论文引用条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Google Paradigms of Intelligence 团队论文 "Emergent temporal abstractions in
 
 ## 能力要点
 
-- 实现论文提出的 MetaController，用于自回归模型的分层强化学习
-- 支持以进化策略（ES）替代 GRPO 的末段训练
-- 提供 Transformer 与 MetaController 的 Python API
-- 社区在 BabyAI、PinPad 环境上贡献了测试与训练扩展
+- 论文提出的 MetaController 分层强化学习方法的 PyTorch 实现
+- 支持以进化策略（ES over GRPO）训练最后部分
+- 包含 BabyAI 网格世界任务的行为克隆与发现阶段训练（社区贡献）
+- 以 pip 包 metacontroller-pytorch 提供
 
 ## 适用场景
 
 - 复现论文中的分层强化学习实验
-- 在 BabyAI/PinPad 等环境上做时间抽象与分层 RL 研究
-- 比较 GRPO 与进化策略在潜在动作学习中的效果
+- 在自回归模型上研究时间抽象与潜变量机制
+- 在 BabyAI 类网格世界环境上做行为克隆实验
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Google Paradigms of Intelligence 团队论文 "Emergent temporal abstractions in
 ## 证据(README 行号)
 
 > L5: Implementation of the MetaController proposed in Emergent temporal abstractions in autoregressive models enable hier
-> L33: ```python
-> L45: model.meta_controller = meta_controller
+> L10: $ pip install metacontroller-pytorch
+> L35: from metacontroller import Transformer, MetaController
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `c94cc6ef6deb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `91a3a22aa31b` · [字段定义](../../DATASET.md)*

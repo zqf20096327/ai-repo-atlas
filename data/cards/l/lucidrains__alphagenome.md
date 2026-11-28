@@ -4,7 +4,7 @@
 
 **DeepMind AlphaGenome 基因组注意力模型的 PyTorch 复现**
 
-lucidrains 实现的 AlphaGenome——DeepMind 的基因组注意力模型（DNA 序列调控变异效应预测）的 PyTorch 版本，架构已与官方 JAX 实现对齐，支持加载官方 JAX 预训练权重并做转换。提供 unet transformer 主体、多种输出头（含剪接预测头）、训练脚本与测试套件；预训练权重需通过 HF_TOKEN 从 HuggingFace 获取。官方代码发布后项目转由 Anshul Kundaje 实验室继续维护。
+lucidrains 对 DeepMind AlphaGenome（统一 DNA 序列的调节变异效应预测模型）的 PyTorch 实现：提供 unet transformer 主干与多种输出头（含拼接/splicing 预测头、有机体嵌入与损失函数由贡献者补齐），架构与官方 JAX 实现对齐以支持预训练权重转换与 TFRecord 数据集。可从 HuggingFace 加载预训练权重（需 HF_TOKEN），训练支持 CPU 运行最小架构，附回归测试。README 声明官方代码已发布，项目由 Anshul Kundaje 实验室接续维护。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ lucidrains 实现的 AlphaGenome——DeepMind 的基因组注意力模型（DNA
 
 ## 能力要点
 
-- 与官方 JAX 实现对齐，兼容预训练权重
-- 提供多种输出头（含剪接预测头）与损失函数
-- TFRecord 数据集支持及评分、评估模块
-- 提供权重转换工具与回归测试套件
+- AlphaGenome 的 PyTorch 实现，架构与官方 JAX 实现对齐
+- 支持加载/转换官方 JAX 预训练权重与 TFRecord 数据集
+- 提供多种输出头，含拼接预测头
+- 最小架构（576,444 参数）可在 CPU 上运行训练
 
 ## 适用场景
 
-- 用 PyTorch 生态做基因组序列建模与剪接预测
-- 加载 DeepMind 官方 JAX 预训练权重继续研究
-- 在自有数据上微调 DNA 序列调控预测模型
+- 在 PyTorch 生态中运行 AlphaGenome 做调节变异效应预测
+- 加载官方预训练权重进行 DNA 序列相关研究
+- 在无法直接使用 JAX 的环境中训练/评估该架构
 
 ## 场景标签
 
- · 领域:基因组学/深度学习
+ · 领域:生命科学/深度学习
 
 ## 证据(README 行号)
 
 > L5: Implementation of AlphaGenome, Deepmind's updated genomic attention model
 > L15: - Xinming Tu for aligning the architecture with the official JAX implementation, enabling pretrained weight compati
-> L125:     author  = {Avsec, {\v Z}iga and Latysheva, Natasha and Cheng, Jun and Novati, Guido and Taylor, Kyle R. and Wa
+> L43: The main unet transformer, without any heads
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `34a92fef0a15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6fd97f7de743` · [字段定义](../../DATASET.md)*

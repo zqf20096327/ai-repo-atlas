@@ -2,9 +2,9 @@
 
 ⭐ 107 · Rust · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
 
-**Rust 编写的 Redis 兼容内存 KV 存储与 PostgreSQL 查询缓存代理**
+**给需要 Redis 兼容缓存与向量检索的开发者提供 Rust 内存数据库**
 
-单个 Rust 二进制提供两个功能：KV 引擎讲 RESP2/RESP3 协议，任何 Redis 客户端可直接连接，支持 String/Hash/List/JSON/Stream/向量搜索/全文搜索等数据类型；DB 缓存代理讲 PostgreSQL 线协议，应用只改一个环境变量即可接入，首个 SQL 模式查询转发至上游 Postgres 并缓存，后续相同查询从内存返回（约 1µs）。基于自研 customhash 分片无锁并发哈希表。通过 Docker 镜像或 cargo 源码编译安装，提供 RDB 快照与代理 TTL/模式等配置项。README 中列有与 Redis Cluster（12 节点）的基准对比数据。
+用 Rust 编写的内存多模型数据库与查询加速缓存，采用 thread-per-core 模型、无锁分片哈希表与 epoch 内存回收，关键并发不变量经 Verus 形式化验证。兼容 RESP2/RESP3 协议，现有 Redis 客户端可直接连接；内置 HNSW 向量检索、原生 JSON 文档存储，并可作为 PostgreSQL 线协议缓存代理提供表级失效缓存。支持 RDB/AOF 持久化与基于 Raft 的分布式集群。提供 Docker 镜像与源码构建（需 Rust 1.85+）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- RESP2/RESP3 兼容 KV 引擎，任何 Redis 客户端可直接使用
-- PostgreSQL 线协议缓存代理，改环境变量即可接入，相同查询约 1µs 返回
-- 数据类型含 JSON、向量搜索、全文搜索、Stream、HyperLogLog 等
-- 基于 customhash 无锁并发哈希表，支持 RDB 快照
+- Redis 线协议兼容（RESP2/RESP3），现有客户端零改动接入
+- HNSW 向量相似检索，支持 Cosine/L2/IP 距离与 SQ8 标量量化
+- PostgreSQL 线协议缓存代理，带表感知自动失效
+- RDB+AOF 双持久化与 16,384 槽 Raft 集群
 
 ## 适用场景
 
-- 用单个二进制替换现有 Redis 客户端连接的 KV 存储
-- 为 PostgreSQL 应用加一层查询结果缓存而不改代码
-- 在内存 KV 中做向量与全文检索
+- 替代现有 Redis 实例承接缓存与 KV 工作负载
+- 为应用中的向量相似搜索提供检索后端
+- 作为 PostgreSQL 前置缓存代理加速 SQL 查询
+- 存储和查询 JSON 文档数据
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: A Redis-compatible in-memory KV store **and** a PostgreSQL query caching proxy — both in one Rust binary. The KV eng
-> L52: **Data types:** String · Hash · List · Set · Sorted Set · JSON · Stream · Bitmap · HyperLogLog · Geospatial · Vecto
+> L22: **FyroDB** is a modern, ultra-high-performance in-memory database and caching layer built from the ground up in Rus
+> L27: - **Vector Similarity Search**: High-performance HNSW indexing with cosine, Euclidean, and inner-product distance m
+> L29: - **PostgreSQL Acceleration Proxy**: An intelligent read-through/write-through caching layer that speaks the Postgr
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 low · 依据 README sha `72e0e12b2f8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e107877dafdb` · [字段定义](../../DATASET.md)*

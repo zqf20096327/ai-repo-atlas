@@ -2,9 +2,9 @@
 
 ⭐ 110 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/ancs21/awesome-openai-whisper) · 个人维护
 
-**OpenAI Whisper 生态资源策展清单：模型变体、应用与教程**
+**OpenAI Whisper 语音识别资源策展清单**
 
-围绕 OpenAI Whisper 语音识别模型的策展清单（awesome list），按通用资源、API/演示、模型变体、应用、视频、教程、文章等类别组织条目。收录内容包括 whisper.cpp、Faster Whisper、Whisper JAX 等模型实现，字幕生成、流式转录、说话人识别等应用，以及多平台教程视频。面向需要查找 Whisper 相关工具、实现与学习资料的开发者与使用者，条目以链接列表形式组织，不含代码实现。
+围绕 OpenAI Whisper 的资源聚合清单，按资源类型分为通用资源、API/演示服务、模型变体、应用、视频、教程与文章等类别。收录 whisper.cpp、Faster Whisper、Whisper JAX 等模型移植与重实现，以及字幕生成、录音转写、语音听写等应用项目，并汇总官方论文、代码入口与第三方教程文章，供需要语音转文字方案的开发者检索选型。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 按模型变体、应用、教程、文章等类别组织条目
-- 收录 whisper.cpp、Faster Whisper、Whisper JAX 等多种实现
-- 覆盖字幕生成、流式转录、说话人识别等应用条目
+- 收录 Whisper 系模型变体（whisper.cpp、Faster Whisper、Whisper JAX、ONNX/OpenVINO/TFLite 导出版）
+- 汇总 API 服务与在线演示（Replicate、Hugging Face Space、托管 API 等）
+- 按 API/模型变体/应用/视频/教程/文章分类组织条目
 
 ## 适用场景
 
-- 为语音转文字项目挑选合适的 Whisper 实现或部署方式
-- 查找 Whisper 相关教程与学习资料
-- 了解 Whisper 生态中的应用与工具覆盖范围
+- 查找适合自己平台和性能需求的 Whisper 模型实现
+- 寻找基于 Whisper 的字幕生成或语音转写工具
+- 查找 Whisper 入门教程与技术文章
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `语音识别` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # awesome-openai-whisper
 > L2: A curated list of awesome OpenAI's Whisper
+> L4: ## General Resources
+> L23: ## Model Variants
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ca9a30051031` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dcaeb03e7098` · [字段定义](../../DATASET.md)*

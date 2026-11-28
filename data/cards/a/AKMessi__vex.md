@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/AKMessi/vex) · 个人维护
 
-**终端优先的 AI 视频剪辑代理：用自然语言驱动剪辑**
+**面向创作者的 AI 视频生成与剪辑 Studio，自然语言驱动**
 
-Vex 是源码可得、非商用的终端 AI 视频剪辑代理：用自然语言下达指令，LLM 驱动工具循环，在安全工作副本上用 FFmpeg/MoviePy 完成剪辑、调色、字幕、静音清理、短视频生成、转录与解说视觉生成（Hyperframes/Remotion/Manim/Blender 渲染栈）。原始素材不被改动，项目带时间线历史与撤销重建。多 provider 支持，Gemini 为默认，也可配置 Claude、Groq 或本地 OpenAI 兼容服务。需 Python 3.11+ 与 FFmpeg。
+以 Python 构建的终端/浏览器 AI 视频工具：可用自然语言从零生成视频，或导入素材后以英文指令完成剪辑。核心机制包括基于 FFmpeg 的安全编辑（原始素材不动、改工作副本）、时间线状态与 undo/redo、本地 Whisper 转写、Shorts Director 短视频规划，以及 Auto Visuals：用 Hyperframes/Remotion/Manim/Blender 生成解说性画面并经校验后合成。需 Python 3.11+ 与 FFmpeg；为 source-available、非商业许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Vex 是源码可得、非商用的终端 AI 视频剪辑代理：用自然语言
 
 ## 能力要点
 
-- 自然语言驱动的 FFmpeg 剪辑工具循环，编辑安全工作副本
-- Whisper 本地转录、字幕感知动效与自动调色
-- Shorts Director 自动生成竖屏短视频（选题、字幕、评分、清单）
-- 解说视觉生成：Hyperframes/Remotion/Manim/Blender 多渲染器与验证流程
+- 自然语言驱动的剪辑：修剪、静音清理、自动调色、字幕烧录、格式转码
+- 本地 Whisper 转写与字幕工作流，自动生成竖版 shorts
+- Auto Visuals：以 Hyperframes/Remotion/Manim 生成转写对齐的自定义画面
+- 多模型可配：默认 Gemini，也支持 Claude、Groq Qwen 及本地 OpenAI 兼容服务
 
 ## 适用场景
 
-- 不懂 FFmpeg 命令也能在终端完成裁剪、转码、字幕等剪辑
-- 把长播客或口播视频自动切成带字幕的竖屏短视频
-- 给讲解视频按转录内容自动生成并合成解说视觉动画
+- 用英文指令修剪口播视频并去除停顿
+- 把长播客自动切成多条带字幕的竖版短视频
+- 为解说视频按转写内容自动插入配图与动画
+- MOV 转 MP4 并压缩导出
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L12: Vex is a source-available, non-commercial AI video editing agent for the terminal. Launch `vex`, talk to it in plai
-> L37: - Multi-provider ready: Gemini by default, Claude, Groq Qwen native vision, or local OpenAI-compatible providers wh
+> L10: Vex is a source-available, non-commercial AI video studio. Describe a video to
+> L79: - Multi-provider ready: Gemini by default, Claude, Groq Qwen native vision, or local OpenAI-compatible providers wh
+> L110: - Transcribe video locally with Whisper
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8f66e03166e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `63eecb704cc0` · [字段定义](../../DATASET.md)*

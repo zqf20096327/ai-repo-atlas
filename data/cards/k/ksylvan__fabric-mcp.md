@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ksylvan/fabric-mcp) · 个人维护
 
-**把 Fabric AI 框架能力接入 MCP 客户端的 MCP 服务器**
+**把 Fabric AI 框架接入 MCP 客户端的协议桥接服务器**
 
-独立运行的 MCP 服务器，将 MCP 请求翻译为对运行中 Fabric 实例（fabric --serve）REST API 的调用，使 IDE 扩展、聊天界面等 MCP 客户端能直接使用 Fabric 的 patterns、models、strategies 与配置。提供 fabric_run_pattern 等 MCP 工具，并将 Fabric patterns 同时暴露为 MCP prompts。支持 stdio 与 HTTP streamable 两种传输方式，通过 FABRIC_BASE_URL / FABRIC_API_KEY 等环境变量配置。依赖外部已运行的 Fabric 实例。
+实现一个独立的 MCP 服务器，将 Model Context Protocol 请求翻译为对运行中 Fabric 实例（fabric --serve）REST API 的调用，使 IDE 扩展、聊天界面等 MCP 客户端能直接使用 Fabric 的模式（patterns）、模型列表、策略与配置。同时把 Fabric 模式暴露为 MCP prompts 供可感知 prompt 的客户端发现与调用，支持 stdio 与 HTTP 流式两种传输方式。功能已声明完成，需 Python ≥3.10 与运行中的 Fabric 服务。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- MCP 请求翻译为 Fabric REST API 调用（fabric --serve）
-- 提供列出/获取/运行 patterns、列出 models/strategies、读取配置的 MCP 工具
-- Fabric patterns 同时暴露为 MCP prompts
-- 支持 stdio 与 HTTP streamable 两种传输
+- 提供列出模式、获取模式详情、运行模式、列出模型/策略、读取配置等 MCP 工具
+- 将 Fabric patterns 暴露为 MCP prompts，可在客户端直接调用模板
+- 支持 stdio（默认）与 HTTP streamable 两种传输方式
+- 通过环境变量配置 Fabric REST API 地址、API key 与日志级别
 
 ## 适用场景
 
-- 在 IDE 中调用 Fabric 的 patterns 做代码解释或重构
-- 在 MCP 兼容聊天界面中使用 Fabric 提示词模板
-- 让 MCP 客户端复用已有 Fabric 实例的模型与配置
+- 在 IDE 的 AI 助手中调用 Fabric 的代码解释/重构模式
+- 在 MCP 兼容聊天界面中使用自定义 Fabric prompt 模板
+- 为多个 MCP 客户端统一暴露一套 Fabric 配置与模式
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:LLM 基础设施/协议集成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ed06dc23e872` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fdc0a14b31d8` · [字段定义](../../DATASET.md)*

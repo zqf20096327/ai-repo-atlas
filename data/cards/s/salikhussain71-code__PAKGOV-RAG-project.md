@@ -2,9 +2,9 @@
 
 ⭐ 136 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/salikhussain71-code/PAKGOV-RAG-project) · 个人维护
 
-**巴基斯坦宪法乌尔都语-英语双语 RAG 问答研究项目**
+**乌尔都-英双语 RAG 研究项目：问答巴基斯坦法律文件并给出引用**
 
-面向巴基斯坦宪法 PDF 文档的双语检索增强生成系统：PDF 提取与分块（6,711 chunk，保留页码与条款元数据）、BM25+FAISS 密集检索经 RRF(k=60) 融合、答案仅基于检索片段生成并附页码引用，证据不足时返回 insufficient evidence 而非猜测。包含 50 题固定评测集（英语/乌尔都语/混合），对比三种检索器并公开失败分析；已扩展至参议院 10 份官方 PDF，2 份扫描件 OCR 尚待处理。提供 Streamlit 演示与评测复现脚本。
+面向巴基斯坦宪法与参议院文件的研究型 RAG 系统：PDF 抽取（PyMuPDF/pdfplumber）、分块、多语言 MiniLM 嵌入、BM25 与 FAISS 稠密检索经 RRF 融合，答案为抽取式且必须附来源引用，证据不足时返回 insufficient evidence 而非猜测。项目在固定 50 题评测集上对比三种检索器并公开失败案例（13 条 R@5 未命中的分析），提供 Streamlit 演示与一条命令复现结果表。语料为 6,711 个分块，扩展部分含 10 份参议院 PDF，其中 2 份扫描件 OCR 尚未完成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- BM25 + 密集向量经 Reciprocal Rank Fusion (k=60) 混合检索
-- 答案仅从检索片段生成并带页码引用，无证据时拒绝作答
-- 50 题固定评测集上对比 BM25/密集/混合三种检索器，失败案例全部记录并提交原始输出
-- 语料 6,711 chunk，含页码与条款元数据；乌尔都语文本 NFC 规范化
+- BM25 + FAISS 稠密检索经 Reciprocal Rank Fusion (k=60) 融合
+- 抽取式回答并附 [Source: ...] 引用，证据不足时拒绝作答
+- 50 题评测集（英/乌/混合）对比三种检索器并公开失败分析
+- 乌尔都文本 Unicode NFC 归一化与跨语言相似度检查
 
 ## 适用场景
 
-- 用英语、乌尔都语或混合语言查询巴基斯坦宪法条款
-- 复现并检验低资源语言上的检索质量评测结果
-- 研究混合检索与引用接地生成在法律文档上的表现
+- 用英语或乌尔都语查询巴基斯坦宪法条款并获得带出处的答案
+- 研究低资源语言（乌尔都语）检索质量并进行复现实验
+- 参考其混合检索 + 引用溯源 + 失败记录的 RAG 评测方法
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Bilingual (Urdu + English) Retrieval-Augmented-Generation over the Constitution of Pakistan**
-> L16: PAKGOV-RAG answers questions about the Constitution of Pakistan in English, Urdu, or a mix of both. It retrieves re
-> L65: 5. **Generation:** answers built only from retrieved chunks, with page citations; `insufficient evidence` when supp
+> L82: PAKGOV-RAG answers questions about the **Constitution of Pakistan** in **English, Urdu, or a mix of both**.
+> L84: 1. It **retrieves** the most relevant passages (BM25 + dense, fused with Reciprocal Rank Fusion).
+> L89: It is also a small, honest study of retrieval quality on a **low-resource language**. Three retrievers are compared
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `da9b9f333698` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2e315c4094ea` · [字段定义](../../DATASET.md)*

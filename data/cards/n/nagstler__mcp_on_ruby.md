@@ -2,9 +2,9 @@
 
 ⭐ 96 · Ruby · MIT · 推送 2026-10-31 · [GitHub](https://github.com/nagstler/mcp_on_ruby) · 个人维护
 
-**Rails 应用的 MCP 服务器实现：以 Rails 方式暴露工具与资源给 AI 客户端**
+**把 Rails 控制器暴露为 MCP 工具的 Gem**
 
-Model Context Protocol 的 Ruby/Rails 实现，以 Ruby gem 形式提供。开发者通过 Rails 生成器安装后，可用 DSL 定义带 JSON Schema 校验的工具（Tools）和带 URI 模板的资源（Resources），将 Rails 应用暴露为 AI 可访问接口，挂载于 /mcp 路径。内置认证、限流、DNS rebinding 防护与 CORS 等安全机制，SSE 实时传输为规划中功能。要求 Ruby 2.7+ 与 Rails 6.0+，生产依赖仅 json-schema、rack、webrick。提供 Claude Desktop 接入指南与 RSpec 测试支持。
+一个 Ruby Gem，将现有 Rails 控制器转换为 Model Context Protocol 工具，供 Claude、Cursor 等 MCP 客户端调用。核心机制是工具调用走原有路由、中间件、认证与授权栈：HTTP 传输转发 Authorization 头，stdio 传输配置 stdio 用户身份；写操作需显式声明 write: true，并提供只读开关、来源校验与通知事件。基于官方 mcp gem 构建，支持 Rails 7.1–8.1 与 Ruby 3.2+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Model Context Protocol 的 Ruby/Rails 实现，以 Ruby gem 形式提供。开�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Model Context Protocol 的 Ruby/Rails 实现，以 Ruby gem 形式提供。开�
 
 ## 能力要点
 
-- Rails 集成：生成器、自动加载、中间件、Railtie
-- 工具系统带 JSON Schema 校验，资源系统支持 URI 模板
-- 认证、限流、DNS rebinding 防护、CORS 等安全机制
-- 与 Claude Desktop 等 MCP 客户端对接的接入指南
+- 控制器即工具：复用路由、认证、策略与序列化，无需平行 API
+- HTTP（Streamable HTTP）与 stdio 双传输，支持 Claude Code/Desktop、Cursor、MCP Inspector
+- 安全默认：写操作需 write: true，提供 allow_writes 开关与浏览器来源防护
+- RSpec 集成（mcp_call/mcp_tools）与 ActiveSupport::Notifications 事件
 
 ## 适用场景
 
-- 把现有 Rails 应用的功能封装成 AI agent 可调用的 MCP 工具
-- 向 Claude Desktop 等客户端暴露 Rails 应用的数据资源
-- 在企业 Rails 服务中集中管理 AI 访问接口的认证与限流
+- 让已有 Rails 应用的接口可被 AI agent 以用户身份调用
+- 在复用现有认证与授权的前提下向 MCP 客户端暴露工具
+- 通过 bin/rails mcp:tools 与 mcp:doctor 检查工具暴露与配置
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 生态/MCP 服务端框架
 
 ## 证据(README 行号)
 
-> L7: **Model Context Protocol (MCP) server for Rails applications**
-> L9: Expose your Rails app as an AI accessible interface — define tools and resources the Rails way.
-> L17: 🛠️ **Tools System** - Callable functions with JSON Schema validation
+> L3: **Make your Rails app usable by AI agents.**
+> L5: Your existing controllers become Model Context Protocol tools, running through
+> L41: - **Built on the official SDK.** The protocol layer is the official `mcp` gem, so protocol updates arrive without a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `1ead2252a06f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `7e087a3f3dde` · [字段定义](../../DATASET.md)*
