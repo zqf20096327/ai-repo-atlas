@@ -1,6 +1,6 @@
 # mr-karan/hodor
 
-⭐ 117 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
+⭐ 118 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
 **面向开发者的 Agentic 代码审查工具，自动审查 PR/MR**
 
@@ -45,12 +45,12 @@ Hodor 是一个 Agentic 代码审查工具，支持 GitHub PR、GitLab MR、Gite
 ```mermaid
 xychart-beta
     title "mr-karan/hodor 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 111 --> 118
-    line [112, 114, 112, 115, 116, 117, 117]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 111 --> 119
+    line [112, 114, 112, 115, 116, 117, 118]
 ```
 
-2026-10-26 112 → 2026-11-28 117（+5）
+2026-10-27 112 → 2026-11-29 118（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # fruyorsan/Kiro
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/fruyorsan/Kiro) · 个人维护
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/fruyorsan/Kiro) · 个人维护
 
 **替换 Windows/Linux 任务栏的灵动岛与 Dock 桌面工具**
 
@@ -41,6 +41,18 @@ Kiro 用带弹簧动画的灵动岛刘海和 Dock 替换 Windows 10/11 及 Linux
 > L3: ### A taskbar replacement and desktop customization for Windows and Linux.
 > L42: - **AI without a browser tab.** Claude, ChatGPT and Gemini answer inside the notch,
 > L61: |**Automatic Performance Mode**|When a fullscreen game or app is in front, Kiro stops capturing previews/icons, slo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fruyorsan/Kiro 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-11-28 10 → 2026-11-29 11（+1）
 
 
 ---

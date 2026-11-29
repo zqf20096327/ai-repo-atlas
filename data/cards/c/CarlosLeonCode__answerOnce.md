@@ -1,6 +1,6 @@
 # CarlosLeonCode/answerOnce
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/CarlosLeonCode/answerOnce) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/CarlosLeonCode/answerOnce) · 个人维护
 
 **Chromium 求职申请表自动填充扩展，资料存本地文件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CarlosLeonCode/answerOnce 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-11-28 3（+0）
+2026-11-26 3 → 2026-11-29 4（+1）
 
 
 ---

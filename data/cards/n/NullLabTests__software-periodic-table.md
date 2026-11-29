@@ -1,6 +1,6 @@
 # NullLabTests/software-periodic-table
 
-⭐ 86 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
 
 **115 个软件元素本体与组合框架，供 LLM 编码代理选用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NullLabTests/software-periodic-table 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "NullLabTests/software-periodic-table 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 84 --> 87
-    line [85, 86, 85, 86, 86]
+    line [86, 85, 86, 86]
 ```
 
-2026-10-26 85 → 2026-11-28 86（+1）
+2026-10-27 86 → 2026-11-29 86（+0）
 
 
 ---

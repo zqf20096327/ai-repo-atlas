@@ -1,6 +1,6 @@
 # ahmed-mohamed-sn/olliePy
 
-⭐ 54 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/ahmed-mohamed-sn/olliePy) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/ahmed-mohamed-sn/olliePy) · 个人维护
 
 **面向数据科学家的 Python EDA 与机器学习误差分析工具**
 
@@ -46,12 +46,12 @@ Python 包，供数据科学家探索数据并评估分析机器学习实验：�
 ```mermaid
 xychart-beta
     title "ahmed-mohamed-sn/olliePy 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 52 --> 55
-    line [53, 54, 53, 54, 54]
+    line [53, 54, 53, 54, 53]
 ```
 
-2026-10-26 53 → 2026-11-28 54（+1）
+2026-10-27 53 → 2026-11-29 53（+0）
 
 
 ---

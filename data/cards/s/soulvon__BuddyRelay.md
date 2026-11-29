@@ -42,6 +42,18 @@
 > L35: > 1. **唯一运行宿主**：本扩展**必须且只能运行在电脑桌面端的 CodeBuddy IDE 编辑器中**（Windows / macOS / Linux）。WorkBuddy 桌面客户端、WorkBuddy 手机 App、
 > L148: |**BuddyRelay 插件安装宿主 (.vsix)**|✅ 原生完整支持|✅ 原生完整支持|❌ 独立软件，无扩展系统|❌ 独立软件，无扩展系统|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soulvon/BuddyRelay 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `453d50fc5df4` · [字段定义](../../DATASET.md)*

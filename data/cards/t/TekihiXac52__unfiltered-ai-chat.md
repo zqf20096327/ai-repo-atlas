@@ -1,6 +1,6 @@
 # TekihiXac52/unfiltered-ai-chat
 
-⭐ 66 · C++ · MIT · 推送 2026-11-24 · [GitHub](https://github.com/TekihiXac52/unfiltered-ai-chat) · [官网](https://github.com/TekihiXac52/unfiltered-ai-chat/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Windows 便携版 LLM 聊天客户端，带角色预设**
 
@@ -11,7 +11,7 @@ UnfilteredAiChat 是一个以本地方式运行的 LLM 聊天工具，提供 Win
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

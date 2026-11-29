@@ -1,6 +1,6 @@
 # Desert-Ant-Labs/demo-flow
 
-⭐ 5 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Desert-Ant-Labs/demo-flow) · [官网](https://desertant.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **macOS 本地模型自动化工作台：串联设备端模型运行流程**
 
@@ -11,7 +11,7 @@ macOS 桌面应用，将 Desert Ant 设备端模型按步骤组合为流程并�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

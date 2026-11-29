@@ -1,6 +1,6 @@
 # 7wdn/7paws
 
-⭐ 155 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/7wdn/7paws) · 个人维护 · 中文 README
+⭐ 166 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/7wdn/7paws) · 个人维护 · 中文 README
 
 **Windows/macOS 3D 小猫桌宠：响应键鼠、AI 定制猫咪外观**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "7wdn/7paws 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 12 --> 168
-    line [25, 82, 122, 155]
+    title "7wdn/7paws 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 11 --> 180
+    line [25, 82, 122, 155, 166]
 ```
 
-2026-11-25 25 → 2026-11-28 155（+130）
+2026-11-25 25 → 2026-11-29 166（+141）
 
 
 ---

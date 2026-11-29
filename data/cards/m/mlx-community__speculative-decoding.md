@@ -41,6 +41,18 @@
 > L7: Speculative decoding accelerates LLM inference by using a smaller "draft" model to propose multiple tokens, which ar
 > L11: - Native Swift implementation optimized for Apple Silicon
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mlx-community/speculative-decoding 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1b3f1b8c4ed4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Cedriceuh/freetoken-rdna3
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/Cedriceuh/freetoken-rdna3) · 个人维护
 
 **在 AMD RDNA3 消费级显卡上本地运行 Qwen3.8-Flash-Next 的推理服务器**
 
@@ -45,13 +45,13 @@ FreeToken MoE 引擎针对 RDNA3（ROCm）的调优构建，让用户在一或�
 
 ```mermaid
 xychart-beta
-    title "Cedriceuh/freetoken-rdna3 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 3 --> 17
-    line [4, 5, 4, 11, 12, 13, 14, 15, 16, 16]
+    title "Cedriceuh/freetoken-rdna3 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 3 --> 18
+    line [5, 4, 11, 12, 13, 14, 15, 16, 17]
 ```
 
-2026-10-26 4 → 2026-11-28 16（+12）
+2026-10-27 5 → 2026-11-29 17（+12）
 
 
 ---

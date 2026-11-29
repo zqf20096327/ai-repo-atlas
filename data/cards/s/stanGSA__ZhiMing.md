@@ -1,6 +1,6 @@
 # stanGSA/ZhiMing
 
-⭐ 90 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
+⭐ 91 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
 
 **给对命理与 AI 感兴趣的用户：事实可核验的多智能体命理咨询应用与 MCP Server**
 
@@ -40,6 +40,18 @@
 > L17: **ZhiMing** is a **framework-free LLM agent harness** written from scratch in Python (no LangChain, no LangGraph), 
 > L63: `mcp_server/` exposes **10 deterministic calculation and lookup tools** over standard Model Context Protocol (MCP) 
 > L141: Copy `.env.example` to `.env` and set `DEEPSEEK_API_KEY` (default model `deepseek-flash` in `config.yaml`). OpenAI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stanGSA/ZhiMing 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 89 --> 92
+    line [90, 91]
+```
+
+2026-11-28 90 → 2026-11-29 91（+1）
 
 
 ---

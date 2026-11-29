@@ -1,6 +1,6 @@
 # IanuaIDP/ianua
 
-⭐ 23 · Rust · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
+⭐ 24 · Rust · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
 
 **给团队应用与 AI agent 提供统一登录、网关与权限管控**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IanuaIDP/ianua 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 7 --> 24
-    line [8, 10, 15, 18, 20, 21, 23]
+    title "IanuaIDP/ianua 星数(近 8 点)"
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 7 --> 25
+    line [8, 10, 15, 18, 20, 21, 23, 24]
 ```
 
-2026-11-19 8 → 2026-11-28 23（+15）
+2026-11-19 8 → 2026-11-29 24（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # solvi-ai/solvi
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/solvi-ai/solvi) · [官网](https://solvi-ai.github.io/solvi/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/solvi-ai/solvi) · [官网](https://solvi-ai.github.io/solvi/) · 组织维护
 
 **面向开发者的可校验决策系统框架：模型提议、代码裁决**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "solvi-ai/solvi 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-25", "2026-11-29"]
     y-axis "stars" 3 --> 15
-    line [4, 10, 12, 13, 14, 13, 13]
+    line [4, 10, 12, 13, 14, 13, 14]
 ```
 
-2026-10-26 4 → 2026-11-28 13（+9）
+2026-10-27 4 → 2026-11-29 14（+10）
 
 
 ---

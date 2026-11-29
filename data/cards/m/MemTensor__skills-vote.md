@@ -1,6 +1,6 @@
 # MemTensor/skills-vote
 
-⭐ 310 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/MemTensor/skills-vote) · [官网](https://skills.vote) · 组织维护 · 中文 README
+⭐ 309 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/MemTensor/skills-vote) · [官网](https://skills.vote) · 组织维护 · 中文 README
 
 **Agent 技能全生命周期治理系统：采集、推荐到进化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MemTensor/skills-vote 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
     y-axis "stars" 305 --> 311
-    line [306, 307, 308, 306, 309, 310, 310]
+    line [306, 307, 308, 306, 309, 310, 309]
 ```
 
-2026-10-26 306 → 2026-11-28 310（+4）
+2026-10-27 306 → 2026-11-29 309（+3）
 
 
 ---

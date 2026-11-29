@@ -1,6 +1,6 @@
 # nefelibata5136-code/deepseek-harness-digital-life
 
-⭐ 32 · JavaScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nefelibata5136-code/deepseek-harness-digital-life) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/nefelibata5136-code/deepseek-harness-digital-life) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的多 agent 持久数字生命实验性基础设施**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nefelibata5136-code/deepseek-harness-digital-life 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 13 --> 33
-    line [19, 25, 29, 30, 31, 14, 31, 32, 32]
+    title "nefelibata5136-code/deepseek-harness-digital-life 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 13 --> 34
+    line [25, 29, 30, 31, 14, 31, 32, 33]
 ```
 
-2026-10-26 19 → 2026-11-28 32（+13）
+2026-10-27 25 → 2026-11-29 33（+8）
 
 
 ---

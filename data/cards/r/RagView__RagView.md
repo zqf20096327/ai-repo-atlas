@@ -44,13 +44,13 @@ RagView 是一个托管在 RagView.ai 上的 RAG 技术基准评测平台：用�
 
 ```mermaid
 xychart-beta
-    title "RagView/RagView 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "RagView/RagView 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 81 --> 84
-    line [82, 83]
+    line [82, 83, 83]
 ```
 
-2026-10-26 82 → 2026-11-28 83（+1）
+2026-10-27 82 → 2026-11-29 83（+1）
 
 
 ---

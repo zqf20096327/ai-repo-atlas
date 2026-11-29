@@ -1,6 +1,6 @@
 # ashark-ai-05/opencanvas
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ashark-ai-05/opencanvas) · [官网](https://opencanvas-production.up.railway.app) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ashark-ai-05/opencanvas) · [官网](https://opencanvas-production.up.railway.app) · 个人维护
 
 **无限画布 AI 工作台：模型把回答组装成可拖拽的小组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashark-ai-05/opencanvas 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-10-26 15 → 2026-11-28 16（+1）
+2026-10-27 15 → 2026-11-29 17（+2）
 
 
 ---

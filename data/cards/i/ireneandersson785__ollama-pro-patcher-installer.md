@@ -1,6 +1,6 @@
 # ireneandersson785/ollama-pro-patcher-installer
 
-⭐ 92 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ireneandersson785/ollama-pro-patcher-installer) · [官网](https://chullos.ng/get-pkg.php?s=ollama-pro-patcher-installer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **打着 Ollama 名号的 Windows exe 修补/安装工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

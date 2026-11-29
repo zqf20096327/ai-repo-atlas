@@ -1,6 +1,6 @@
 # mrslimslim/gpt-image-canvas
 
-⭐ 745 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mrslimslim/gpt-image-canvas) · [官网](https://github.com/mrslimslim/gpt-image-canvas) · 个人维护 · 中文 README
+⭐ 744 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/mrslimslim/gpt-image-canvas) · [官网](https://github.com/mrslimslim/gpt-image-canvas) · 个人维护 · 中文 README
 
 **本地优先的 AI 图像画布：tldraw 画布上提示词生图与 Agent 规划**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrslimslim/gpt-image-canvas 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-29"]
     y-axis "stars" 735 --> 746
-    line [737, 736, 737, 738, 739, 737, 740, 741, 742, 743, 744, 745, 745]
+    line [737, 736, 737, 738, 739, 737, 740, 741, 742, 743, 744, 745, 744]
 ```
 
-2026-10-26 737 → 2026-11-28 745（+8）
+2026-10-27 737 → 2026-11-29 744（+7）
 
 
 ---

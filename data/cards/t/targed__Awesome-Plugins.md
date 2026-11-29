@@ -1,10 +1,10 @@
 # targed/Awesome-Plugins
 
-⭐ 154 · JSON · MIT · 推送 2026-11-27 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
+⭐ 154 · JSON · MIT · 推送 2026-11-28 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
 
-**ChatGPT 等语言模型插件的策展清单与在线状态页**
+**ChatGPT 等语言模型插件清单，附插件站点状态监控页**
 
-仓库定位为 ChatGPT 及兼容 GPT 架构的语言模型的插件、附加组件与扩展清单，并允许用户提交新插件。README 当前内容为基于 Upptime 的开源在线状态监控页：用 GitHub Issues 记录事故、Actions 执行可用性监测、Pages 生成状态页，表格列出各插件站点的响应时间与历史可用率。清单本体条目通过外链查看，README 内不含插件明细与安装说明。
+仓库描述为一个收录 ChatGPT 及 GPT 架构兼容语言模型的插件、扩展清单（awesome list）；可见 README 主体为由 Upptime 驱动的开源在线状态监控与状态页，用 GitHub Issues 记录事故、Actions 做可用性监测、Pages 展示状态页，逐条列出各插件站点的响应时间与历史可用率，当前整体状态为部分中断。插件条目的具体描述通过外部链接提供，并开放提交入口。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录面向 ChatGPT 及 GPT 兼容模型的插件、附加组件与扩展
-- 基于 Upptime 的自动在线状态监控与状态页（Issues+Actions+Pages）
+- 收录 ChatGPT 及 GPT 架构兼容模型的插件/扩展清单（仓库描述）
+- 由 Upptime 驱动：Issues 记录事故、Actions 监测、Pages 展示状态页
+- 逐插件展示响应时间图与多周期可用率数据
 - 提供插件提交入口
 
 ## 适用场景
 
-- 查找 ChatGPT 生态中的插件与扩展
-- 查看各插件站点的实时可用性与响应时间
-- 提交发现的插件到清单
+- 查找 ChatGPT 及 GPT 兼容模型的可用插件
+- 查看各插件站点的在线状态与响应时间
+- 提交自己发现的插件
 
 ## 场景标签
 
@@ -36,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L3: More information and descriptions about each plugin can be found **here**
 > L7: This repository contains the open-source uptime monitor and status page for targed, powered by Upptime.
 > L15: With Upptime, you can get your own unlimited and free uptime monitor and status page, powered entirely by a GitHub 
 
@@ -44,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "targed/Awesome-Plugins 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 152 --> 155
     line [153, 154, 153, 154, 154]
 ```
 
-2026-10-26 153 → 2026-11-28 154（+1）
+2026-10-27 153 → 2026-11-29 154（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `62e5245e5fff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `fdfed8fd2a16` · [字段定义](../../DATASET.md)*

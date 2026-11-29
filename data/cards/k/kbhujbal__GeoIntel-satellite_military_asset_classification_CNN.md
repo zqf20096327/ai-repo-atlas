@@ -1,6 +1,6 @@
 # kbhujbal/GeoIntel-satellite_military_asset_classification_CNN
 
-⭐ 28 · Python · MIT · 推送 2025-12-02 · [GitHub](https://github.com/kbhujbal/GeoIntel-satellite_military_asset_classification_CNN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **卫星图像军事车辆检测系统：SAHI 切片推理识别小目标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

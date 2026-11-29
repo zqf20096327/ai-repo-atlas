@@ -41,6 +41,18 @@
 > L36: - **只对模型可见的主对话上下文**：主对话的用户/助手文字消息、工具结果摘要和所有引用会写入 `context.md`，通过 DSH 的 system-prompt 注入；聊天界面不显示。
 > L106: - **这是桌面端插件**：只对 DSH Desktop 生效，Web 版 / 纯 CLI 不会加载。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stilla-maris/dsh-quote-ask 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7b8d61e3792f` · [字段定义](../../DATASET.md)*

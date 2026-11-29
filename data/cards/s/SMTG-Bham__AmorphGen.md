@@ -1,6 +1,6 @@
 # SMTG-Bham/AmorphGen
 
-⭐ 18 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
 
 **科研用户的非晶结构生成工具：熔淬 MD 与随机放置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SMTG-Bham/AmorphGen 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 17, 18, 18]
+    x-axis ["2026-10-27", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 17, 18, 19]
 ```
 
-2026-10-26 14 → 2026-11-28 18（+4）
+2026-10-27 14 → 2026-11-29 19（+5）
 
 
 ---

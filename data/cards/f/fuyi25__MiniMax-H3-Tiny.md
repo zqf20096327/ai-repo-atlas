@@ -1,6 +1,6 @@
 # fuyi25/MiniMax-H3-Tiny
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/fuyi25/MiniMax-H3-Tiny) · [官网](https://fuyi25.github.io/MiniMax-H3-Tiny/) · 个人维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/fuyi25/MiniMax-H3-Tiny) · [官网](https://fuyi25.github.io/MiniMax-H3-Tiny/) · 个人维护
 
 **MiniMax H3 的结构化剪枝版本：更小显存做音视频生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fuyi25/MiniMax-H3-Tiny 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 31 --> 93
-    line [36, 39, 51, 71, 88]
+    title "fuyi25/MiniMax-H3-Tiny 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 30 --> 109
+    line [36, 39, 51, 71, 88, 103]
 ```
 
-2026-11-23 36 → 2026-11-28 88（+52）
+2026-11-23 36 → 2026-11-29 103（+67）
 
 
 ---

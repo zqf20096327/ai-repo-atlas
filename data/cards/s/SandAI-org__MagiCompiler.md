@@ -1,6 +1,6 @@
 # SandAI-org/MagiCompiler
 
-⭐ 341 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/SandAI-org/MagiCompiler) · 组织维护
+⭐ 341 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/SandAI-org/MagiCompiler) · 组织维护
 
 **面向大模型训练与多模态推理的编译器加速框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SandAI-org/MagiCompiler 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28"]
+    title "SandAI-org/MagiCompiler 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 334 --> 342
-    line [335, 337, 338, 337, 338, 340, 341]
+    line [335, 337, 338, 337, 338, 340, 341, 341]
 ```
 
-2026-10-26 335 → 2026-11-28 341（+6）
+2026-10-27 335 → 2026-11-29 341（+6）
 
 
 ---

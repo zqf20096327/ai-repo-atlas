@@ -1,6 +1,6 @@
 # wbopan/retro-harness
 
-⭐ 71 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/wbopan/retro-harness) · [官网](https://paper-rho.wenbo.io) · 组织维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/wbopan/retro-harness) · [官网](https://paper-rho.wenbo.io) · 组织维护 · 中文 README
 
 **无标注优化 LLM agent 技能与工作流的研究框架**
 
@@ -45,12 +45,12 @@ RHO（Retrospective Harness Optimization）研究代码库：利用 agent 自身
 ```mermaid
 xychart-beta
     title "wbopan/retro-harness 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 66 --> 72
-    line [67, 68, 67, 68, 69, 71, 71]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 66 --> 73
+    line [67, 68, 67, 68, 69, 71, 72]
 ```
 
-2026-10-26 67 → 2026-11-28 71（+4）
+2026-10-27 67 → 2026-11-29 72（+5）
 
 
 ---

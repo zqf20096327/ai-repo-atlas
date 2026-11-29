@@ -1,10 +1,10 @@
 # boommanpro/gaia-workflow-engine
 
-⭐ 223 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 个人维护 · 中文 README
+⭐ 223 · Java · MIT · 推送 2026-11-28 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 个人维护 · 中文 README
 
-**可视化画布编排 AI 工作流的规则引擎平台**
+**可视化 AI 工作流编排平台：画布或对话建流、本地运行**
 
-基于 flowgram.ai 前端与 Spring Boot + SQLite 后端的可视化 AI 工作流平台：在无限画布上拖拽编排 LLM 调用、条件分支、循环、HTTP 请求、代码执行等节点，并支持在侧栏对话中由 AI 分步规划、自动创建节点与连线。内置节点单测与整流试运行、版本 diff、运行观测 API。执行引擎可切换内置 AgentScope 或火山方舟托管 Agent，另提供 MCP 接口供外部 Coding Agent 构建工作流。面向需要编排 AI 流程的开发者与团队。
+基于 flowgram.ai 与 Java 服务端的工作流编排平台：在无限画布上拖拽节点（LLM 调用、代码执行、HTTP 请求、条件分支、循环）搭建 AI 流程，支持侧栏对话由 AI 自动规划并创建节点连线、节点单测与整流试运行、cron 定时触发、版本记录与 diff 回滚。SQLite 单文件存储，模型端点由用户自配 OpenAI 兼容网关；内置 MCP 服务端供外部 Coding Agent 接入建流。交付形式含 Docker Compose、macOS 桌面版与源码运行。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 无限画布拖拽编排：LLM 调用、条件分支、循环、HTTP、代码执行节点
-- 侧栏对话生成工作流：CreatePlan 分步规划，Canvas 工具自动建节点连线
-- 执行引擎可切换：内置 AgentScope 或火山方舟 Managed Agents
-- MCP 接入外部 Coding Agent（DeepSeek、Claude Code 等），画布实时增量渲染
+- 画布拖拽编排：LLM/代码/HTTP/条件分支/循环节点，节点单测与整流试运行
+- 对话式建流：AI 分步规划并自动创建节点与连线，执行轨迹可查
+- 内置 MCP 服务端，外部 Agent（如 Claude Code）可直接在画布上增量建流
+- SQLite 本地存储 + cron 定时触发 + 版本 diff 与回滚
 
 ## 适用场景
 
-- 不写代码在画布上编排 LLM 工作流并试运行
-- 通过对话让 AI 自动生成并调试工作流
-- 用 Claude Code 等 MCP 客户端远程构建工作流草稿
-- 中小规模场景以单 jar 或 Docker Compose 部署工作流服务
+- 把抓数据→喂 AI→整理格式的重复链路拖成工作流一键复跑
+- 不写前端给团队做 AI 小工具
+- 本地私有化部署、自选模型端点跑编排流程
+- 让 Coding Agent 把搭建过程沉淀成可复用工作流
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: 可视化 AI 工作流编辑器
-> L16: 在无限画布上拖拽编排 AI 工作流：LLM 调用、条件分支、循环、HTTP 请求、代码执行。也可以在侧栏对话里描述需求，由 AI 规划步骤、自动创建节点和连线，直接在画布上试运行。
-> L58: - 执行引擎可切换：内置 AgentScope，或火山方舟 Managed Agents
+> L7: 开源可视化 AI 工作流引擎 · 画布编排 × 对话生成 × 本地运行
+> L37: 无限画布上自由缩放、拖拽、连线。LLM 调用、代码执行、HTTP 请求、条件分支、循环——常用的积木都在节点面板里。
+> L75: > 无论哪种方式，跑通 AI 建流的最后一步相同：在 **管理 → 配置 → 模型配置** 填写一个 OpenAI 兼容端点（API Host / API Key / 模型名），保存即时生效，无需重启。默认执行引擎为内置 Agen
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "boommanpro/gaia-workflow-engine 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-29"]
     y-axis "stars" 215 --> 224
     line [216, 217, 216, 218, 220, 221, 223, 223]
 ```
 
-2026-10-26 216 → 2026-11-28 223（+7）
+2026-10-27 216 → 2026-11-29 223（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `541a4e88b345` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2dfb3bdeaf67` · [字段定义](../../DATASET.md)*

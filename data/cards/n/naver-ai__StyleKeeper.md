@@ -1,6 +1,6 @@
 # naver-ai/StyleKeeper
 
-⭐ 482 · Python · Apache-2.0 · 推送 2025-12-02 · [GitHub](https://github.com/naver-ai/StyleKeeper) · [官网](https://curryjung.github.io/VisualStylePrompt/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **扩散模型免训练视觉风格化生成方法（ICCV 2025 论文官方实现）**
 
@@ -11,7 +11,7 @@ NAVER AI Lab 与延世大学发布的 StyleKeeper/VSP 论文 PyTorch 官方实�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

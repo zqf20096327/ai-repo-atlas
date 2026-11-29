@@ -1,6 +1,6 @@
 # yingpengma/cc-super-agent
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/yingpengma/cc-super-agent) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/yingpengma/cc-super-agent) · 个人维护 · 中文 README
 
 **为 Claude Code 提供 Router–Worker 多代理编排的个人代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yingpengma/cc-super-agent 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-11-02 5 → 2026-11-28 7（+2）
+2026-11-02 5 → 2026-11-29 8（+3）
 
 
 ---

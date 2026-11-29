@@ -41,6 +41,18 @@ TreeBoost 是用 Rust 实现的表格数据梯度提升库，训练 GBDT、线�
 > L38: TreeBoost is a gradient boosting library for tabular data, in Rust. It trains gradient-boosted decision trees, line
 > L7: Trains a baseline model in one call and exposes full control over boosting modes, configs, and backends. Backends: S
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ml-rust/treeboost 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c6a958658f7c` · [字段定义](../../DATASET.md)*

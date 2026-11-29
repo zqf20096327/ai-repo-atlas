@@ -1,6 +1,6 @@
 # ShouldBeQuincy/LectureFlow
 
-⭐ 8 · Go · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/ShouldBeQuincy/LectureFlow) · 个人维护 · 中文 README
+⭐ 8 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/ShouldBeQuincy/LectureFlow) · 个人维护 · 中文 README
 
 **本地讲座录音转写、纠错与翻译的桌面学习工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ShouldBeQuincy/LectureFlow 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-11-29"]
     y-axis "stars" 5 --> 9
     line [6, 7, 8, 8]
 ```
 
-2026-10-26 6 → 2026-11-28 8（+2）
+2026-10-26 6 → 2026-11-29 8（+2）
 
 
 ---

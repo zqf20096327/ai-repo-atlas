@@ -1,6 +1,6 @@
 # Academic-ID/sapienAI
 
-⭐ 209 · Shell · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Academic-ID/sapienAI) · [官网](https://academicid.io/) · 组织维护
+⭐ 210 · Shell · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Academic-ID/sapienAI) · [官网](https://academicid.io/) · 组织维护
 
 **面向科研人员的自托管 AI 研究工作区与学术聊天应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Academic-ID/sapienAI 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-28"]
+    title "Academic-ID/sapienAI 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-29"]
     y-axis "stars" 207 --> 211
-    line [208, 209, 208, 209, 210, 209, 209]
+    line [209, 208, 209, 210, 209, 210]
 ```
 
-2026-10-26 208 → 2026-11-28 209（+1）
+2026-10-27 209 → 2026-11-29 210（+1）
 
 
 ---

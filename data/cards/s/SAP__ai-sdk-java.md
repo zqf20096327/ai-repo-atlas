@@ -45,12 +45,12 @@ SAP 官方的 Java SDK，用于将 SAP AI Core、Generative AI Hub 与 Orchestra
 ```mermaid
 xychart-beta
     title "SAP/ai-sdk-java 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-10-26 44 → 2026-11-28 45（+1）
+2026-10-27 44 → 2026-11-29 45（+1）
 
 
 ---

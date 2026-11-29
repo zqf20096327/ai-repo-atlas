@@ -1,6 +1,6 @@
 # Guidely-org/awesome-ai-engineering
 
-⭐ 21 · 推送 2025-12-12 · [GitHub](https://github.com/Guidely-org/awesome-ai-engineering) · 组织维护
+⭐ 22 · 推送 2025-12-12 · [GitHub](https://github.com/Guidely-org/awesome-ai-engineering) · 组织维护
 
 **AI 工程学习资源、框架与库的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Guidely-org/awesome-ai-engineering 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 18, 21, 21]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 18, 21, 22]
 ```
 
-2026-10-26 18 → 2026-11-28 21（+3）
+2026-10-27 18 → 2026-11-29 22（+4）
 
 
 ---

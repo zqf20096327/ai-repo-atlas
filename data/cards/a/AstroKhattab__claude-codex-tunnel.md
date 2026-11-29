@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AstroKhattab/claude-codex-tunnel 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-28"]
+    x-axis ["2026-11-23", "2026-11-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-23 4 → 2026-11-28 4（+0）
+2026-11-23 4 → 2026-11-29 4（+0）
 
 
 ---

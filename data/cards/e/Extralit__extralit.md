@@ -1,6 +1,6 @@
 # Extralit/extralit
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Extralit/extralit) · [官网](https://extralit.ai/) · 组织维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Extralit/extralit) · [官网](https://extralit.ai/) · 组织维护
 
 **LLM 辅助的科学文献结构化数据提取与人机协同标注平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Extralit/extralit 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-10-26 48 → 2026-11-28 49（+1）
+2026-10-27 48 → 2026-11-29 50（+2）
 
 
 ---

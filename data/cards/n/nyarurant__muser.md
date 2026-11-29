@@ -1,6 +1,6 @@
 # nyarurant/muser
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/nyarurant/muser) · 个人维护
 
 **Windows 终端 CLI：把本机注册为 Muse 设备进行协作编码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nyarurant/muser 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-11-27"]
+    x-axis ["2026-11-02", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-02 3 → 2026-11-27 3（+0）
+2026-11-02 3 → 2026-11-29 3（+0）
 
 
 ---

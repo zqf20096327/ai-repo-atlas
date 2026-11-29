@@ -1,6 +1,6 @@
 # zakariaf/RAG-Cache
 
-⭐ 13 · Python · 推送 2025-12-02 · [GitHub](https://github.com/zakariaf/RAG-Cache) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 查询缓存层：精确+语义匹配降低 API 成本与延迟**
 

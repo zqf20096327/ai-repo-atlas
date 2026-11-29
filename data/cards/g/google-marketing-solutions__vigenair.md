@@ -1,6 +1,6 @@
 # google-marketing-solutions/vigenair
 
-⭐ 245 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/google-marketing-solutions/vigenair) · 组织维护
+⭐ 244 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/google-marketing-solutions/vigenair) · 组织维护
 
 **用 Google Cloud 生成式 AI 将长视频广告改造为多格式短视频变体的 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/vigenair 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-29"]
     y-axis "stars" 240 --> 246
-    line [241, 242, 241, 243, 244, 245, 245]
+    line [241, 242, 241, 243, 244, 245, 244]
 ```
 
-2026-10-26 241 → 2026-11-28 245（+4）
+2026-10-27 241 → 2026-11-29 244（+3）
 
 
 ---

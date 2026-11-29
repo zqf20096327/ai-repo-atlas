@@ -1,6 +1,6 @@
 # ChrisBurkett/ClaudeStrike
 
-⭐ 12 · Python · GPL-3.0 · 推送 2025-12-02 · [GitHub](https://github.com/ChrisBurkett/ClaudeStrike) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Kali Linux 渗透测试人员的 Claude 终端助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

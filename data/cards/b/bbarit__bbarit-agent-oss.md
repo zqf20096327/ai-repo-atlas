@@ -1,6 +1,6 @@
 # bbarit/bbarit-agent-oss
 
-⭐ 151 · Rust · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/bbarit/bbarit-agent-oss) · [官网](https://bbarit.com) · 组织维护 · 中文 README
+⭐ 150 · Rust · NOASSERTION · 推送 2026-07-21 · [GitHub](https://github.com/bbarit/bbarit-agent-oss) · [官网](https://bbarit.com) · 组织维护 · 中文 README
 
 **终端里的开源 AI 编程 agent，单一 Rust 二进制，多模型接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bbarit/bbarit-agent-oss 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
     y-axis "stars" 147 --> 152
-    line [149, 148, 150, 151, 151]
+    line [149, 148, 150, 151, 150]
 ```
 
-2026-10-26 149 → 2026-11-28 151（+2）
+2026-10-27 149 → 2026-11-29 150（+1）
 
 
 ---

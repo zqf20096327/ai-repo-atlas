@@ -1,6 +1,6 @@
 # Adityaraj0421/naksha-studio
 
-⭐ 358 · JavaScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Adityaraj0421/naksha-studio) · [官网](https://github.com/Adityaraj0421/naksha-studio/releases/latest) · 个人维护
+⭐ 359 · JavaScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Adityaraj0421/naksha-studio) · [官网](https://github.com/Adityaraj0421/naksha-studio/releases/latest) · 个人维护
 
 **面向 AI 编码 CLI 的虚拟设计团队插件（30 角色、70 命令）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Adityaraj0421/naksha-studio 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 347 --> 359
-    line [348, 349, 350, 348, 353, 355, 354, 355, 356, 357, 358, 358]
+    title "Adityaraj0421/naksha-studio 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 347 --> 360
+    line [349, 350, 348, 353, 355, 354, 355, 356, 357, 358, 359]
 ```
 
-2026-10-26 348 → 2026-11-28 358（+10）
+2026-10-27 349 → 2026-11-29 359（+10）
 
 
 ---

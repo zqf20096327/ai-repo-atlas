@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "123zhaozheng/SlideForge 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
+    title "123zhaozheng/SlideForge 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 4 --> 77
-    line [10, 71]
+    line [10, 71, 71]
 ```
 
-2026-11-27 10 → 2026-11-28 71（+61）
+2026-11-27 10 → 2026-11-29 71（+61）
 
 
 ---

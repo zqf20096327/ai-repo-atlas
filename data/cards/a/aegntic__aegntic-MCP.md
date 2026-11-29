@@ -1,6 +1,6 @@
 # aegntic/aegntic-MCP
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/aegntic/aegntic-MCP) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/aegntic/aegntic-MCP) · 个人维护
 
 **将 Obsidian 笔记库构建为多层 RAG 与知识图谱的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 > L9: An elite Retrieval-Augmented Generation (RAG) system that transforms Obsidian vaults into AI-paired cognitive workfl
 > L29: - **Claude Code Compatible**: Full Model Context Protocol server implementation
 > L114: 2. **`query_rag`** - Query the elite RAG system with multi-layer retrieval
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aegntic/aegntic-MCP 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
 
 
 ---

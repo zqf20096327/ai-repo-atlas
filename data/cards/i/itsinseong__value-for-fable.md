@@ -1,6 +1,6 @@
 # itsinseong/value-for-fable
 
-⭐ 240 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/itsinseong/value-for-fable) · 个人维护 · 中文 README
+⭐ 241 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/itsinseong/value-for-fable) · 个人维护 · 中文 README
 
 **为 Claude Code 注入运营结构、以 Sonnet 单价接近 Opus 品质的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itsinseong/value-for-fable 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 235 --> 241
-    line [236, 237, 238, 239, 240, 240]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 235 --> 242
+    line [236, 237, 238, 239, 240, 241]
 ```
 
-2026-10-26 236 → 2026-11-28 240（+4）
+2026-10-27 236 → 2026-11-29 241（+5）
 
 
 ---

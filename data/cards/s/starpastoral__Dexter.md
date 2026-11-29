@@ -1,6 +1,6 @@
 # starpastoral/Dexter
 
-⭐ 12 · Rust · 推送 2026-02-08 · [GitHub](https://github.com/starpastoral/Dexter) · 个人维护
+⭐ 13 · Rust · 推送 2026-02-08 · [GitHub](https://github.com/starpastoral/Dexter) · 个人维护
 
 **终端 AI 命令助手：把自然语言路由到 CLI 工具并执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "starpastoral/Dexter 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-10-26 10 → 2026-11-28 12（+2）
+2026-10-27 10 → 2026-11-29 13（+3）
 
 
 ---

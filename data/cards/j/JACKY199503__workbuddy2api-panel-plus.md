@@ -1,6 +1,6 @@
 # JACKY199503/workbuddy2api-panel-plus
 
-⭐ 33 · Go · MIT · 推送 2026-10-16 · [GitHub](https://github.com/JACKY199503/workbuddy2api-panel-plus) · [官网](https://github.com/JACKY199503/workbuddy2api-panel-plus) · 个人维护 · 中文 README
+⭐ 34 · Go · MIT · 推送 2026-10-16 · [GitHub](https://github.com/JACKY199503/workbuddy2api-panel-plus) · [官网](https://github.com/JACKY199503/workbuddy2api-panel-plus) · 个人维护 · 中文 README
 
 **把 CodeBuddy 账号变成 OpenAI 兼容 API 的多账号网关增强版**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JACKY199503/workbuddy2api-panel-plus 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 31, 33, 33]
+    title "JACKY199503/workbuddy2api-panel-plus 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 30 --> 35
+    line [32, 33, 31, 33, 34]
 ```
 
-2026-10-26 31 → 2026-11-28 33（+2）
+2026-10-27 32 → 2026-11-29 34（+2）
 
 
 ---

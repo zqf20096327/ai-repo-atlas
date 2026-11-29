@@ -41,6 +41,18 @@ Windows 桌面代码编辑器，内置 Monaco 编辑器引擎，支持 50+ 语�
 > L19: - **AI Assistant** - Built-in chat with local LLM models via Ollama integration
 > L49: ### Setup AI Features (Optional)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TDYSKY/TDYCODER 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-28 11 → 2026-11-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ebcbd68d80f3` · [字段定义](../../DATASET.md)*

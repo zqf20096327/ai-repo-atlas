@@ -1,6 +1,6 @@
 # pan-nie/Nmail
 
-⭐ 16 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/pan-nie/Nmail) · [官网](https://nmail.whizzzest.com) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/pan-nie/Nmail) · [官网](https://nmail.whizzzest.com) · 个人维护 · 中文 README
 
 **本地优先的 AI 邮件客户端：多账号聚合、AI 分类代管**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pan-nie/Nmail 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-28"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-29"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 18]
 ```
 
-2026-10-26 15 → 2026-11-28 16（+1）
+2026-10-27 15 → 2026-11-29 18（+3）
 
 
 ---

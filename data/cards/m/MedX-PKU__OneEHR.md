@@ -41,6 +41,18 @@
 > L8: OneEHR is a Python package for longitudinal EHR experiments. It uses standardized EHR tables and a TOML experiment c
 > L13: - **42 built-in model architectures**: tabular ML, recurrent and non-recurrent DL, irregular-time, multimodal, KG-e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MedX-PKU/OneEHR 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7b0ad4a6200d` · [字段定义](../../DATASET.md)*

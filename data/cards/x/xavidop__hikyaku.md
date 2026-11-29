@@ -42,6 +42,18 @@ Go 编写的消息中继工具：从 webhook、WebSocket、Kafka、SQS 等端点
 > L29: - **AI routing with real confidence.** A decision model answers one yes/no question per candidate destination and g
 > L32: - **An LLM proxy.** An OpenAI-compatible endpoint routes chat requests to a model by rules or by a decision model, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xavidop/hikyaku 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2d8208dbc9e7` · [字段定义](../../DATASET.md)*

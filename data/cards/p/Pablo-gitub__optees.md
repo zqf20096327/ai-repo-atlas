@@ -1,6 +1,6 @@
 # Pablo-gitub/optees
 
-⭐ 12 · Mathematical Programming System · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/Pablo-gitub/optees) · [官网](https://optees.it) · 个人维护
+⭐ 11 · Mathematical Programming System · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/Pablo-gitub/optees) · [官网](https://optees.it) · 个人维护
 
 **本地数学优化桌面工作台，供人、脚本与 AI agent 使用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pablo-gitub/optees 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 13, 12, 12]
+    title "Pablo-gitub/optees 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 10 --> 14
+    line [12, 13, 12, 11]
 ```
 
-2026-10-26 13 → 2026-11-28 12（-1）
+2026-10-27 12 → 2026-11-29 11（-1）
 
 
 ---

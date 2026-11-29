@@ -1,6 +1,6 @@
 # Blink-h/agent-startup-kit
 
-⭐ 204 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Blink-h/agent-startup-kit) · 个人维护
+⭐ 205 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Blink-h/agent-startup-kit) · 个人维护
 
 **面向 Claude Code/VS Code 的 SaaS 开发可复用 AI 编码工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Blink-h/agent-startup-kit 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-29"]
     y-axis "stars" 202 --> 207
-    line [204, 203, 206, 205, 204, 204]
+    line [204, 203, 206, 205, 204, 205]
 ```
 
-2026-10-26 204 → 2026-11-28 204（+0）
+2026-10-27 204 → 2026-11-29 205（+1）
 
 
 ---

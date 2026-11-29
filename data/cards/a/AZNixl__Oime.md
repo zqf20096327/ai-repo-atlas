@@ -1,6 +1,6 @@
 # AZNixl/Oime
 
-⭐ 12 · Kotlin · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/AZNixl/Oime) · [官网](https://github.com/AZNixl/Oime/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/AZNixl/Oime) · [官网](https://github.com/AZNixl/Oime/releases/latest) · 个人维护 · 中文 README
 
 **给 Android 用户的 RIME 输入法：方案即放即用，带离线语音与 AI 输入**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AZNixl/Oime 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 11, 12]
+    title "AZNixl/Oime 星数(近 6 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 11, 12, 13]
 ```
 
-2026-11-14 10 → 2026-11-28 12（+2）
+2026-11-14 10 → 2026-11-29 13（+3）
 
 
 ---

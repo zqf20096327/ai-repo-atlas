@@ -40,6 +40,18 @@
 > L8: **pure-harness** 是一个基于 Python 的微型 Agent 执行基础设施教学与实验库。就现阶段实践与生产而言，“**决定 Agent 可靠性的往往不是模型本身，而是包在它外面的 Harness**”。本项目参考综
 > L18: - 📖 **单文件自包含 / Notebook-first**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaixinjiuxing666/pure-harness 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-11-28 19 → 2026-11-29 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `db7c812bcdfa` · [字段定义](../../DATASET.md)*

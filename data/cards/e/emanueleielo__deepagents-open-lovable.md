@@ -1,6 +1,6 @@
 # emanueleielo/deepagents-open-lovable
 
-⭐ 114 · TypeScript · 推送 2026-10-05 · [GitHub](https://github.com/emanueleielo/deepagents-open-lovable) · 个人维护
+⭐ 115 · TypeScript · 推送 2026-10-05 · [GitHub](https://github.com/emanueleielo/deepagents-open-lovable) · 个人维护
 
 **用自然语言对话生成完整 React 应用的开源前端开发平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emanueleielo/deepagents-open-lovable 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 111 --> 115
-    line [112, 113, 112, 114, 114]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 111 --> 116
+    line [112, 113, 112, 114, 115]
 ```
 
-2026-10-26 112 → 2026-11-28 114（+2）
+2026-10-27 112 → 2026-11-29 115（+3）
 
 
 ---

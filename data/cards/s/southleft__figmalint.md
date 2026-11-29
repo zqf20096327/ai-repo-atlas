@@ -45,13 +45,13 @@ Figma 社区插件，用多种 AI 提供商（Anthropic/OpenAI/Google/OpenRouter
 
 ```mermaid
 xychart-beta
-    title "southleft/figmalint 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-26", "2026-11-28"]
+    title "southleft/figmalint 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 79 --> 85
-    line [80, 81, 83, 84]
+    line [80, 81, 83, 84, 84]
 ```
 
-2026-10-26 80 → 2026-11-28 84（+4）
+2026-10-27 80 → 2026-11-29 84（+4）
 
 
 ---

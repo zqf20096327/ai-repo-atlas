@@ -1,6 +1,6 @@
 # titisseptian-SS/omniroute-explorer
 
-⭐ 13 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/titisseptian-SS/omniroute-explorer) · 个人维护
+⭐ 212 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/titisseptian-SS/omniroute-explorer) · 个人维护
 
 **连接多提供商统一端点的 LLM 路由探索工具**
 
@@ -40,6 +40,18 @@
 > L7: OmniRoute Explorer is a lightweight desktop-style and tool built on OmniRoute, the openly accessible. Through a sing
 > L18: **Unified Provider Access** — Reach a broad spectrum of providers through one consistent, OpenAI-compatible endpoin
 > L33: - **OmniRoute ** — the routing core that powers Explorer, delivering intelligent model selection and token-efficien
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "titisseptian-SS/omniroute-explorer 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 231
+    line [13, 212]
+```
+
+2026-11-28 13 → 2026-11-29 212（+199）
 
 
 ---

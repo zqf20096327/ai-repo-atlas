@@ -1,6 +1,6 @@
 # Brainwires/rullama-framework
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Brainwires/rullama-framework) · [官网](https://brainwires.dev/) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Brainwires/rullama-framework) · [官网](https://brainwires.dev/) · 组织维护
 
 **Rust AI agent 框架：多提供商、工具编排、MCP 与 RAG**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Brainwires/rullama-framework 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 21（+0）
 
 
 ---

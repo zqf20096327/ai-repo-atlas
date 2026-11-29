@@ -38,6 +38,18 @@
 > L3: This is an AI-based project to generate ideas based on user input. It uses advanced machine learning algorithms to p
 > L6: - AI-driven idea generation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SilentProgrammer-max/Ayesha-AI-Idea-Generator 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b9a27bde5d01` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L28: > *"Instead of repeatedly querying a raw database with RAG, what if an AI continuously reads, extracts, synthesizes
 > L159: |**Ollama** *(100% Local / Offline)*|`llama3.3`, `qwen2.5`, `mistral`, custom|✅ (nomic/bge)|**Free**|ollama.com|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abubakarsiddik31/axiom-wiki 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
+```
+
+2026-11-28 112 → 2026-11-29 112（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ac40448ee6ef` · [字段定义](../../DATASET.md)*

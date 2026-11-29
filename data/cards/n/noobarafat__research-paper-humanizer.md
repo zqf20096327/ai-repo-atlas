@@ -1,6 +1,6 @@
 # noobarafat/research-paper-humanizer
 
-⭐ 5 · MIT · 推送 2026-10-16 · [GitHub](https://github.com/noobarafat/research-paper-humanizer) · 个人维护
+⭐ 6 · MIT · 推送 2026-10-16 · [GitHub](https://github.com/noobarafat/research-paper-humanizer) · 个人维护
 
 **降低论文 AI 检测分数的 Claude 改写技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noobarafat/research-paper-humanizer 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-10-26 4 → 2026-11-28 5（+1）
+2026-10-27 4 → 2026-11-29 6（+2）
 
 
 ---

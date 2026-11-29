@@ -1,6 +1,6 @@
 # RuochenLyu/x2markdown
 
-⭐ 15 · JavaScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/RuochenLyu/x2markdown) · [官网](https://chromewebstore.google.com/detail/x2markdown/acljfllclafamkhdjjkldogcadfbigmo) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/RuochenLyu/x2markdown) · [官网](https://chromewebstore.google.com/detail/x2markdown/acljfllclafamkhdjjkldogcadfbigmo) · 个人维护 · 中文 README
 
 **一键把网页或 X 帖子转为干净 Markdown 的 Chrome 扩展**
 
@@ -46,12 +46,12 @@ Manifest V3 Chrome 扩展：在任意 http/https 页面右键即可复制为 Mar
 ```mermaid
 xychart-beta
     title "RuochenLyu/x2markdown 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 14, 15, 15]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 14, 15, 16]
 ```
 
-2026-10-26 14 → 2026-11-28 15（+1）
+2026-10-27 14 → 2026-11-29 16（+2）
 
 
 ---

@@ -44,13 +44,13 @@ ICCV 2025 Highlight 论文的官方实现：多帧光流估计模型，针对 Fu
 
 ```mermaid
 xychart-beta
-    title "msu-video-group/memfof 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "msu-video-group/memfof 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 109 --> 112
-    line [110, 111]
+    line [110, 111, 111]
 ```
 
-2026-10-26 110 → 2026-11-28 111（+1）
+2026-10-27 110 → 2026-11-29 111（+1）
 
 
 ---

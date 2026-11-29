@@ -1,6 +1,6 @@
 # nagstler/mcp_on_ruby
 
-⭐ 96 · Ruby · MIT · 推送 2026-10-31 · [GitHub](https://github.com/nagstler/mcp_on_ruby) · 个人维护
+⭐ 96 · Ruby · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nagstler/mcp_on_ruby) · 个人维护
 
 **把 Rails 控制器暴露为 MCP 工具的 Gem**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nagstler/mcp_on_ruby 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29"]
     y-axis "stars" 94 --> 98
     line [97, 95, 97, 95, 96, 96]
 ```
 
-2026-10-26 97 → 2026-11-28 96（-1）
+2026-10-27 97 → 2026-11-29 96（-1）
 
 
 ---

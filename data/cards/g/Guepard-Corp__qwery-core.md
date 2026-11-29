@@ -1,6 +1,6 @@
 # Guepard-Corp/qwery-core
 
-⭐ 136 · TypeScript · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Guepard-Corp/qwery-core) · [官网](https://agent.qwery.run) · 组织维护
+⭐ 136 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Guepard-Corp/qwery-core) · [官网](https://agent.qwery.run) · 组织维护
 
 **终端里的 AI 数据分析师：自然语言查询多种数据源**
 
@@ -46,12 +46,12 @@ Qwery 是一个运行在终端的 AI 数据代理，用户用自然语言提问�
 ```mermaid
 xychart-beta
     title "Guepard-Corp/qwery-core 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
     y-axis "stars" 133 --> 137
     line [134, 135, 134, 135, 136, 136]
 ```
 
-2026-10-26 134 → 2026-11-28 136（+2）
+2026-10-27 134 → 2026-11-29 136（+2）
 
 
 ---

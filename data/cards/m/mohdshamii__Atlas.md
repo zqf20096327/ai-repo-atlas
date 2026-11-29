@@ -1,6 +1,6 @@
 # mohdshamii/Atlas
 
-⭐ 10 · HTML · 推送 2026-10-22 · [GitHub](https://github.com/mohdshamii/Atlas) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **印度北方邦 civic/地理数据可视化与分析平台**
 

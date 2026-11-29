@@ -1,10 +1,10 @@
 # jfarcand/mirroir-mcp
 
-⭐ 430 · Swift · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
+⭐ 435 · Swift · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
 
-**让 AI agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
+**让 agent 通过 macOS iPhone Mirroring 操控真实 iPhone 的 MCP 服务器**
 
-基于 macOS iPhone Mirroring 的 MCP 服务器，向 MCP 客户端暴露 43 个工具（点击、输入、滑动、读屏、听音、启动应用等），使 agent 能操作用户自己的 iPhone，无需开发者模式、Xcode 或越狱，手机端不安装任何组件。探索过程可固化为 SKILL.md 技能，编译为无 LLM 参与的确定性回放并在 CI 运行（pass/fail/DRIFT）。默认本地 OCR 读屏，可选 AI vision 模式。默认仅暴露 14 个只读工具，需在 permissions.json 中放行更多。要求 macOS 15+ 与通过 iPhone Mirroring 连接的 iPhone，通过 npx 或 brew 安装。
+基于 Rust 的 MCP 服务器，通过 macOS iPhone Mirroring 驱动真实 iPhone，提供 44 个工具（点按、输入、滑动、读屏、听音、启动应用、run_steps）供 MCP 客户端调用。读屏支持本地 OCR（Apple Vision + 端上 YOLO）与 AI vision 两种模式；探索结果可生成 SKILL.md 技能并编译为无 LLM 的确定性回放，可在 CI 中运行并输出 DRIFT 判定。默认只暴露 14 个只读工具，需 macOS 15+ 与一台 iPhone。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 43 个 MCP 工具驱动 iPhone，手机端零安装、无 OAuth
-- 探索生成 SKILL.md 技能，可编译为无 AI 参与的确定性回放接入 CI
-- 读屏双模式：本地 Apple Vision OCR（默认）与 AI vision
-- 默认只读权限、blockedApps 黑名单、无遥测、kill switch
+- 44 个 MCP 工具驱动真实 iPhone，无需 Developer Mode、Xcode 或越狱
+- 技能编译为无模型参与的确定性回放，可在 CI 运行并给出 DRIFT 判定
+- 读屏双模式：本地 OCR 默认，可选 AI vision
+- 默认只读、permissions.json 权限控制、blockedApps 与 kill switch
 
 ## 适用场景
 
-- 让编码 agent 代我在手机应用间办事：建歌单、写提醒清单
-- 在 CI 中回放技能做移动端自动化测试并检测漂移
-- 驱动真实 iPhone 玩游戏或做演示
-- 给 MCP 客户端接入手机控制能力而不交出密码
+- 让编码 agent 在我的 iPhone 上跨应用完成操作
+- 把 agent 的一次操作沉淀为可复用技能和 CI 测试
+- 用 agent 自动化测试移动端应用的界面流程
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` `OCR` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L11: jfarcand/mirroir-mcp MCP server
 > L28: No Developer Mode, no Xcode, nothing installed on the phone. mirroir-mcp drives your iPhone through macOS iPhone Mi
 > L50: your agent ──MCP──▶ mirroir ──iPhone Mirroring──▶ your iPhone
-> L72: - **Tools.** 43 MCP tools: tap, type, swipe, read the screen, listen, launch, and `run_steps` to repeat a sequence 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jfarcand/mirroir-mcp 星数(近 25 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 251 --> 446
-    line [267, 268, 269, 270, 271, 272, 273, 267, 285, 289, 291, 296, 297, 298, 333, 362, 376, 385, 394, 398, 403, 414, 424, 425, 430]
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 251 --> 451
+    line [268, 269, 270, 271, 272, 273, 267, 285, 289, 291, 296, 297, 298, 333, 362, 376, 385, 394, 398, 403, 414, 424, 425, 430, 435]
 ```
 
-2026-10-26 267 → 2026-11-28 430（+163）
+2026-10-27 268 → 2026-11-29 435（+167）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `289da4b7c5ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `af14f79f0efa` · [字段定义](../../DATASET.md)*

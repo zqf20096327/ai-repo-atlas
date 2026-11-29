@@ -1,6 +1,6 @@
 # aahl/mcp-vods
 
-⭐ 27 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/aahl/mcp-vods) · [官网](https://zread.ai/aahl/mcp-vods) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/aahl/mcp-vods) · [官网](https://zread.ai/aahl/mcp-vods) · 个人维护 · 中文 README
 
 **影视搜索 MCP 服务器：为 AI 提供追剧播放地址检索与电视播放**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aahl/mcp-vods 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 25 --> 28
-    line [27, 26, 27, 27]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 25 --> 29
+    line [27, 26, 27, 28]
 ```
 
-2026-10-26 27 → 2026-11-28 27（+0）
+2026-10-27 27 → 2026-11-29 28（+1）
 
 
 ---

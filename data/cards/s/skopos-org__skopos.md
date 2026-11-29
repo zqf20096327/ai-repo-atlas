@@ -1,6 +1,6 @@
 # skopos-org/skopos
 
-⭐ 3 · Elixir · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/skopos-org/skopos) · [官网](https://skopos-org.github.io/skopos/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 NOC 团队的 AI 自主事件调查与修复平台**
 
@@ -11,7 +11,7 @@ Skopos 是一个基础设施事件自主处置平台，覆盖从告警到确认�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

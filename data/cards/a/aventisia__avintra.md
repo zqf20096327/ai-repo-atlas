@@ -42,6 +42,18 @@
 > L43: - **Agent Builder**: a visual canvas of triggers, nodes and paths, with templates, sub-agents, loops and routers
 > L54: Avintra runs from source today.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aventisia/avintra 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e4f2b2186015` · [字段定义](../../DATASET.md)*

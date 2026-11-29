@@ -1,6 +1,6 @@
 # alesha-pro/inference-optimization-playbook
 
-⭐ 115 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alesha-pro/inference-optimization-playbook) · 个人维护
+⭐ 124 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alesha-pro/inference-optimization-playbook) · 个人维护
 
 **消费级 GPU 上 MoE 大模型推理调优的实测假设手册，供人与编码 Agent 使用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alesha-pro/inference-optimization-playbook 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 32 --> 122
-    line [39, 77, 84, 92, 109, 115]
+    title "alesha-pro/inference-optimization-playbook 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 31 --> 132
+    line [39, 77, 84, 92, 109, 115, 124]
 ```
 
-2026-11-22 39 → 2026-11-28 115（+76）
+2026-11-22 39 → 2026-11-29 124（+85）
 
 
 ---

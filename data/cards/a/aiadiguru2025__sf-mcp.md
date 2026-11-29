@@ -1,6 +1,6 @@
 # aiadiguru2025/sf-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/aiadiguru2025/sf-mcp) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/aiadiguru2025/sf-mcp) · 个人维护
 
 **连接 Claude 与 SAP SuccessFactors 的 MCP 服务器：62 个 HR 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiadiguru2025/sf-mcp 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 13, 15, 16, 17, 17]
+    title "aiadiguru2025/sf-mcp 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 12 --> 19
+    line [14, 15, 13, 15, 16, 17, 18]
 ```
 
-2026-10-26 13 → 2026-11-28 17（+4）
+2026-10-27 14 → 2026-11-29 18（+4）
 
 
 ---

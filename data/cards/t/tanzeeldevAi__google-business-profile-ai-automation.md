@@ -1,6 +1,6 @@
 # tanzeeldevAi/google-business-profile-ai-automation
 
-⭐ 13 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/tanzeeldevAi/google-business-profile-ai-automation) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/tanzeeldevAi/google-business-profile-ai-automation) · 个人维护
 
 **面向本地商家的 Google Business Profile 审计与自动运营工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tanzeeldevAi/google-business-profile-ai-automation 星数(近 5 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-02", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 15]
 ```
 
-2026-11-02 10 → 2026-11-28 13（+3）
+2026-11-02 10 → 2026-11-29 15（+5）
 
 
 ---

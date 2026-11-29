@@ -1,10 +1,10 @@
 # MichaelKinsy/PiG
 
-⭐ 903 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/MichaelKinsy/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 907 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MichaelKinsy/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
-**给终端开发者的 Go 原生单二进制编码 Agent（上游 Pi 的移植）**
+**终端编程 Agent Pi 的 Go 原生单二进制移植版**
 
-PiG 将 TypeScript 编写的终端编码 Agent Pi（1.6.1）按行为对等契约移植为 Go 单二进制，运行不需要 Node.js。提供 Agent 循环、TUI、providers/模型目录与认证、扩展 SDK（Go/Rust/Python/Common Lisp/TypeScript），支持将扩展、技能与提示打包成 Piglet 组合为可执行 Agent。当前为 0.x 预稳定版，用成对 parity 场景对照上游验证，Windows 支持为预览，0.8.0 起新增 Unix socket 的多会话 RPC 服务（无认证）。
+PiG 将上游 TypeScript 实现的 Pi 终端编程 Agent 以行为对齐方式移植为 Go 原生二进制，运行不依赖 Node.js（TypeScript 扩展除外）；以固定锚定的 Pi 1.7.0 为行为基准，用配对场景检验移植一致性，并以 parity 文档记录差异。扩展可用 Go/Rust/Python/Common Lisp 编写，可将扩展、技能与提示打包为 Piglet 成独立可执行 Agent。当前为 0.x 预稳定版，Windows 支持为预览，且不提供模型输出沙箱。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ PiG 将 TypeScript 编写的终端编码 Agent Pi（1.6.1）按行为对等契�
 
 ## 能力要点
 
-- 上游行为为契约的等价移植，用 parity 场景与升级台账对照 Pi 1.6.1
-- Go 原生单二进制，无需 Node.js；扩展可写 Go/Rust/Python/Common Lisp
-- Piglet 机制可将扩展、技能、提示组合成独立可执行 Agent
-- pig --mode rpc 通过 Unix socket 提供多会话 RPC 服务
+- 单文件原生二进制，运行无需 Node.js
+- 以 Pi 1.7.0 为行为基准的配对 parity 验证
+- 多语言扩展 SDK 与 Piglet 可分享 Agent 组合
+- RPC 模式可在 Unix socket 上服务多会话
 
 ## 适用场景
 
-- 在终端用编码 Agent 辅助项目开发，无需 Node.js 环境
-- 编写多语言扩展定制 Agent 行为并打包分享
-- 通过 RPC socket 驱动多个并行 Agent 会话
+- 在终端运行编程 Agent 而不安装 Node.js 环境
+- 基于 Go SDK 编写或嵌入自定义 Agent 扩展
+- 打包专属工具集为可分发的独立 Agent 可执行文件
+- 通过 RPC socket 同时服务多个 Agent 会话
 
 ## 场景标签
 
@@ -39,20 +40,20 @@ PiG 将 TypeScript 编写的终端编码 Agent Pi（1.6.1）按行为对等契�
 
 > L19: PiG is Pi, the minimal and extensible coding agent for the terminal, rebuilt in Go as one native binary. The binary
 > L116: PiG's current package scope covers Pi's agent, AI, coding-agent, and TUI
-> L140: |`coding/`|Public coding-agent SDK, extension contracts, Package support, and Piglet support.|
+> L181: PiG runs with the permissions of the user who starts it. PiG does not provide a security sandbox for model output,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MichaelKinsy/PiG 星数(近 26 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 722 --> 919
-    line [748, 751, 763, 770, 775, 783, 787, 789, 738, 826, 837, 847, 853, 858, 865, 867, 874, 879, 883, 886, 888, 892, 893, 898, 899, 903]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 722 --> 923
+    line [751, 763, 770, 775, 783, 787, 789, 738, 826, 837, 847, 853, 858, 865, 867, 874, 879, 883, 886, 888, 892, 893, 898, 899, 903, 907]
 ```
 
-2026-10-26 748 → 2026-11-28 903（+155）
+2026-10-27 751 → 2026-11-29 907（+156）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9fb84c007fe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `03380d460c89` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ningbainb/deepseek-harness-desktop
 
-⭐ 964 · JavaScript · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/ningbainb/deepseek-harness-desktop) · [官网](https://ningbainb.github.io/deepseek-harness-desktop/) · 个人维护 · 中文 README
+⭐ 964 · JavaScript · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/ningbainb/deepseek-harness-desktop) · [官网](https://ningbainb.github.io/deepseek-harness-desktop/) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的桌面 GUI 客户端，打包零配置运行环境**
+**DeepSeek Harness 的社区桌面客户端：对话、编程与任务自动化工作台**
 
-基于官方 DSH Runtime 的社区开源桌面工作台，用 Electron 封装 DeepSeek Harness Web Surface 并统一管理本地运行时：AI 对话与代码修改、文件浏览与 Git 操作、Skills 与插件市场、任务看板交给真实 DSH Agent Session 执行、SSH/手机远程接入，以及 15 套主题皮肤与桌宠。安装包内置 Node.js、Git、pnpm 与 DSH，无需手动准备组件；按 BSD-3-Clause 发布，Windows 为正式版，macOS/Linux 为未签名 Preview。
+基于官方 DSH Runtime 的 Electron 桌面工作台，提供 AI 对话与代码修改、项目文件浏览编辑、Git/SCM 操作、任务看板与定时任务、Skills 与插件生态、多模型切换与用量看板。安装包内含 Node.js、DSH、pnpm 与 MinGit，无需单独准备环境。支持 Browser Use / Computer Use 智能操控（默认关闭或逐次审批）、手机远程控制、SSH/Web Terminal/SFTP 远程开发及 QQ Bot 接入；内置 15 套皮肤与桌宠。Windows 为正式版，macOS arm64 与 Linux x64 为未签名 Preview。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 零配置安装包内置 Node.js、Git、pnpm 与 DSH Runtime
-- 任务看板支持定时任务并记录 Task Run 与 Evidence
-- SSH/手机远程/Web Terminal/SFTP/端口转发/多主机集群
-- Browser Use 与 Computer Use 智能操控（默认关闭、逐次审批）
+- 安装包内置 DSH、Node.js、pnpm 与 MinGit，零配置启动
+- 任务看板交由真实 DSH Agent Session 执行并保存 Task Run 与 Evidence
+- SSH、Web Terminal、SFTP、手机远程与 QQ Bot 接入的远程开发能力
+- Browser Use / Computer Use 智能操控，操作需逐次确认
 
 ## 适用场景
 
-- 不想手动配 Node/Git，安装即用的 Harness 开发环境
-- 通过手机或 QQ Bot 远程控制本机 AI 编程会话
-- 用任务看板管理周期性开发与自动化任务
+- 在桌面应用中完成 AI 对话、代码修改与 Git 操作的一体化开发流程
+- 用任务看板与定时调度处理周期性开发维护工作
+- 通过手机或 SSH 在远程环境接入本机 Harness 工作区
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`AI 助手` `编码 Agent` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: DeepSeek Harness Desktop 是基于官方 DSH 的社区开源桌面工作台，用于对话、项目、插件和任务自动化。
-> L236: 桌面版直接运行 DeepSeek Harness Web Surface，并由桌面宿主管理本地 DSH Runtime。
-> L26: 支持 Windows 10 / 11 x64、macOS 13+ Apple Silicon arm64 Preview 和 Linux x64 Preview。安装包包含 Node.js 与 DSH。Windows 内置 Git
+> L172: 下载安装 EXE 后即可启动完整 Harness 环境。
+> L242: 桌面版直接运行 DeepSeek Harness Web Surface，并由桌面宿主管理本地 DSH Runtime。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ningbainb/deepseek-harness-desktop 星数(近 23 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 848 --> 974
-    line [863, 869, 874, 876, 883, 888, 891, 858, 918, 927, 929, 930, 932, 935, 936, 941, 949, 950, 952, 954, 957, 962, 964]
+    line [869, 874, 876, 883, 888, 891, 858, 918, 927, 929, 930, 932, 935, 936, 941, 949, 950, 952, 954, 957, 962, 964, 964]
 ```
 
-2026-10-26 863 → 2026-11-28 964（+101）
+2026-10-27 869 → 2026-11-29 964（+95）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `30d2cfd187b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f11205df2f17` · [字段定义](../../DATASET.md)*

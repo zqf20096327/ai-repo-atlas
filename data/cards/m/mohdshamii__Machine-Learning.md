@@ -1,6 +1,6 @@
 # mohdshamii/Machine-Learning
 
-⭐ 12 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/mohdshamii/Machine-Learning) · [官网](https://mohdshamii.github.io/Machine-Learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生与初学者的机器学习交互式学习站点**
 

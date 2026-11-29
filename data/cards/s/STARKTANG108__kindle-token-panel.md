@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "STARKTANG108/kindle-token-panel 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-28"]
+    title "STARKTANG108/kindle-token-panel 星数(近 4 点)"
+    x-axis ["2026-10-26", "2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 7 --> 12
-    line [8, 10, 11]
+    line [8, 10, 11, 11]
 ```
 
-2026-10-26 8 → 2026-11-28 11（+3）
+2026-10-26 8 → 2026-11-29 11（+3）
 
 
 ---

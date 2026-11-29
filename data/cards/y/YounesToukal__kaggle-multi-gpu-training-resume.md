@@ -1,6 +1,6 @@
 # YounesToukal/kaggle-multi-gpu-training-resume
 
-⭐ 4 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/YounesToukal/kaggle-multi-gpu-training-resume) · 个人维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/YounesToukal/kaggle-multi-gpu-training-resume) · 个人维护
 
 **在 Kaggle 双 T4 GPU 上训练并可跨 12 小时会话续训的 PyTorch 模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YounesToukal/kaggle-multi-gpu-training-resume 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-26 4 → 2026-11-28 4（+0）
+2026-11-26 4 → 2026-11-29 5（+1）
 
 
 ---

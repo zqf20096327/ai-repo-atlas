@@ -41,6 +41,18 @@
 > L25: PyTorch 모델은 torch-mlir을 통해 표준 MLIR의 linalg 연산으로 변환되고(1\~3), 파이프라인이 이 연산들을 분석해 NPU 특화 IR 연산으로 바꿉니다(4). 이후 연산별 커널을 구성
 > L74: Docker만 있으면 됩니다. 이미지(내려받기 약 380MB)는 GitHub Container Registry에서 받습니다.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soadri/ai-model-ir-pipeline 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ec7a787def08` · [字段定义](../../DATASET.md)*

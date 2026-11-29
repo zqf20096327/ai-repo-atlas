@@ -45,13 +45,13 @@ DSH（DeepSeek Harness）插件：下载官方 OpenCode 二进制，在隔离环
 
 ```mermaid
 xychart-beta
-    title "XDTrees/dsh-opencode-xdbridge 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-20", "2026-11-28"]
+    title "XDTrees/dsh-opencode-xdbridge 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 13 --> 17
-    line [15, 16, 15, 14]
+    line [15, 16, 15, 14, 14]
 ```
 
-2026-10-26 15 → 2026-11-28 14（-1）
+2026-10-27 15 → 2026-11-29 14（-1）
 
 
 ---

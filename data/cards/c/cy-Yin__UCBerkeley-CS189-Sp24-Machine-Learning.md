@@ -1,6 +1,6 @@
 # cy-Yin/UCBerkeley-CS189-Sp24-Machine-Learning
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2026-02-04 · [GitHub](https://github.com/cy-Yin/UCBerkeley-CS189-Sp24-Machine-Learning) · [官网](https://people.eecs.berkeley.edu/~jrs/189s24/) · 个人维护
+⭐ 43 · Jupyter Notebook · MIT · 推送 2026-02-04 · [GitHub](https://github.com/cy-Yin/UCBerkeley-CS189-Sp24-Machine-Learning) · [官网](https://people.eecs.berkeley.edu/~jrs/189s24/) · 个人维护
 
 **UC Berkeley CS189/289A 2024 春季机器学习课程资料与作业解答合集**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "cy-Yin/UCBerkeley-CS189-Sp24-Machine-Learning 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-10-26 41 → 2026-11-28 42（+1）
+2026-10-27 41 → 2026-11-29 43（+2）
 
 
 ---

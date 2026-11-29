@@ -1,6 +1,6 @@
 # Sidiora-Labs/hyperfide-oss
 
-⭐ 620 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Sidiora-Labs/hyperfide-oss) · [官网](https://www.hyperfide.com) · 组织维护
+⭐ 585 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Sidiora-Labs/hyperfide-oss) · [官网](https://www.hyperfide.com) · 组织维护
 
 **单二进制 agent 工作流引擎：管理任务规划、代码图谱与记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sidiora-Labs/hyperfide-oss 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 619 --> 638
-    line [637, 625, 624, 623, 622, 621, 622, 620, 620]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 580 --> 642
+    line [637, 625, 624, 623, 622, 621, 622, 620, 585]
 ```
 
-2026-11-16 637 → 2026-11-28 620（-17）
+2026-11-16 637 → 2026-11-29 585（-52）
 
 
 ---

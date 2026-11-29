@@ -1,6 +1,6 @@
 # Deodat-Lawson/LaunchStack
 
-⭐ 898 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Deodat-Lawson/LaunchStack) · 个人维护
+⭐ 898 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Deodat-Lawson/LaunchStack) · 个人维护
 
 **AI 原生应用引擎：文档摄取、RAG、知识图谱与后台任务**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 AI 原生应用引擎，提供文档摄取、OCR、RAG、�
 ```mermaid
 xychart-beta
     title "Deodat-Lawson/LaunchStack 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-29"]
     y-axis "stars" 893 --> 899
     line [894, 896, 897, 898, 898]
 ```
 
-2026-10-26 894 → 2026-11-28 898（+4）
+2026-10-27 894 → 2026-11-29 898（+4）
 
 
 ---

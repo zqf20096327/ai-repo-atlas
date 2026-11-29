@@ -45,12 +45,12 @@ AI DIAL 生态的适配器组件：在独立容器中运行，把 AWS Bedrock �
 ```mermaid
 xychart-beta
     title "epam/ai-dial-adapter-bedrock 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

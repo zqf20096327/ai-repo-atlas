@@ -1,6 +1,6 @@
 # arvkevi/disarray
 
-⭐ 35 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/arvkevi/disarray) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/arvkevi/disarray) · 个人维护
 
 **从 pandas DataFrame 直接计算混淆矩阵指标的扩展库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arvkevi/disarray 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 33 --> 36
+    line [35, 34]
 ```
 
-2026-10-26 35 → 2026-11-28 35（+0）
+2026-10-27 35 → 2026-11-29 34（-1）
 
 
 ---

@@ -41,6 +41,18 @@ Helio 是构建在 Helius 文档站内的助手，由编写文档的团队维护
 > L25: It answers the two things people actually get stuck on: making an RPC call, and keeping a subscription alive. It is
 > L29: Every answer is grounded in the documentation index behind the site. If a page does not exist, the answer says so i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LiowNathan/helio 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
+```
+
+2026-11-28 112 → 2026-11-29 112（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `556c62019546` · [字段定义](../../DATASET.md)*

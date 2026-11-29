@@ -1,10 +1,10 @@
 # emarco177/langchain-course
 
-⭐ 1,806 · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 1,811 · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
-**用 LangChain/LangGraph 构建 AI Agent 的实战课程仓库**
+**面向开发者的 LangChain/LangGraph AI Agent 实战课程仓库**
 
-以项目驱动的课程代码仓库，通过 7 个按分支组织的 Agent 项目（hello-world、search-agent、rag-gist、system-one-models 等）及若干外部仓库项目（Ice Breaker、Reflection Agent、Agentic RAG）教授 LangChain v1+ 与 LangGraph 的使用。按 commits 顺序跟踪学习进度，技术栈覆盖 Tavily、Pinecone、FAISS、Streamlit。前置要求 Python 3.10+ 与软件工程基础，明确声明非零基础课程。
+以项目驱动的教学仓库，通过按分支组织（如 project/hello-world、project/search-agent）与外部仓库项目，引导学习者用 LangChain v1+ 的 create_agent 接口与 LangGraph 构建 7 个 Agent 项目，涵盖搜索 Agent、RAG、反思/Reflexion 自纠错 Agent、文档助手等；配套按提交顺序学习的方式、环境变量与 uv 包管理器设置说明；要求学习者具备 git、Python、类与调试基础，非零基础课程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 个项目按 git 分支组织，每条 commit 对应一节课
-- 覆盖 create_agent、工具调用、结构化输出、RAG 与反思型 Agent
-- 技术栈包括 LangChain v1+、LangGraph、Tavily、Pinecone、FAISS、Streamlit
-- LLM 访问支持开源本地（Ollama）或云服务（OpenAI/Anthropic/Gemini）
+- 7 个按分支组织与外部仓库的项目，含搜索 Agent、RAG、反思与 Reflexion Agent
+- 使用 LangChain v1 的 create_agent 接口与自定义工具、Tavily 集成、结构化输出
+- 按 commit 顺序逐步学习的教学组织方式
+- 技术栈含 LangGraph、Pinecone、FAISS、Streamlit
 
 ## 适用场景
 
-- 按分支和 commits 循序渐进学习 LangChain Agent 开发
-- 克隆外部项目仓库练习 RAG 与反思型 Agent 的实现
-- 为构建检索增强和工具调用型应用积累实操代码
+- 学习用 LangChain v1 与 LangGraph 从零构建 AI Agent
+- 按分支与提交逐步理解 Agent 项目实现过程
+- 掌握工具调用、RAG 与向量数据库集成等实践
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: **Learn LangChain and LangGraph by building real world AI Agents (Python, Latest Version V.1.0+)**
 > L17: This course takes you through building 7 real-world AI agent projects, from simple hello-world applications to adva
-> L37: - **Interactive Learning** - Follow commits chronologically for step-by-step learning
+> L35: - **Modern Tech Stack** - LangChain v0.3+, LangGraph, Pinecone, FAISS, Streamlit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "emarco177/langchain-course 星数(近 23 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 1732 --> 1812
-    line [1738, 1744, 1746, 1748, 1753, 1754, 1755, 1738, 1774, 1778, 1781, 1784, 1786, 1789, 1791, 1792, 1794, 1796, 1798, 1799, 1800, 1804, 1806]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 1731 --> 1818
+    line [1744, 1746, 1748, 1753, 1754, 1755, 1738, 1774, 1778, 1781, 1784, 1786, 1789, 1791, 1792, 1794, 1796, 1798, 1799, 1800, 1804, 1806, 1811]
 ```
 
-2026-10-26 1,738 → 2026-11-28 1,806（+68）
+2026-10-27 1,744 → 2026-11-29 1,811（+67）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `52d47eaf6def` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d1c1da584dc3` · [字段定义](../../DATASET.md)*

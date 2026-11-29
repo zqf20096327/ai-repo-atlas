@@ -1,6 +1,6 @@
 # WeWorker/WeWorker
 
-⭐ 412 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/WeWorker/WeWorker) · [官网](https://www.weworker.cc) · 组织维护 · 中文 README
+⭐ 460 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/WeWorker/WeWorker) · [官网](https://www.weworker.cc) · 组织维护 · 中文 README
 
 **桌面 AI agent：自然语言驱动浏览器在网站执行实际操作**
 
@@ -45,13 +45,13 @@ Electron 桌面应用，将自然语言请求转换为真实网站操作：AI ag
 
 ```mermaid
 xychart-beta
-    title "WeWorker/WeWorker 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 133 --> 437
-    line [158, 199, 200, 258, 266, 330, 361, 412]
+    title "WeWorker/WeWorker 星数(近 9 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 128 --> 490
+    line [158, 199, 200, 258, 266, 330, 361, 412, 460]
 ```
 
-2026-11-02 158 → 2026-11-28 412（+254）
+2026-11-02 158 → 2026-11-29 460（+302）
 
 
 ---

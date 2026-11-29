@@ -1,6 +1,6 @@
 # pymc-devs/pytensor
 
-⭐ 655 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/pymc-devs/pytensor) · [官网](https://pytensor.readthedocs.io) · 组织维护
+⭐ 656 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/pymc-devs/pytensor) · [官网](https://pytensor.readthedocs.io) · 组织维护
 
 **多维数组数学表达式的定义、优化与求值 Python 库**
 
@@ -46,12 +46,12 @@ Python 库，用于定义、优化并求值涉及多维数组的数学表达式�
 ```mermaid
 xychart-beta
     title "pymc-devs/pytensor 星数(近 8 点)"
-    x-axis ["2026-10-25", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 647 --> 656
-    line [648, 649, 650, 651, 653, 654, 655, 655]
+    x-axis ["2026-10-26", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 647 --> 657
+    line [648, 649, 650, 651, 653, 654, 655, 656]
 ```
 
-2026-10-25 648 → 2026-11-28 655（+7）
+2026-10-26 648 → 2026-11-29 656（+8）
 
 
 ---

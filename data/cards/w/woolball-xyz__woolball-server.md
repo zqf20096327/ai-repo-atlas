@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "woolball-xyz/woolball-server 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "woolball-xyz/woolball-server 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 67 --> 70
-    line [68, 69]
+    line [68, 69, 69]
 ```
 
-2026-10-26 68 → 2026-11-28 69（+1）
+2026-10-27 68 → 2026-11-29 69（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # capsulerun/vpod
 
-⭐ 79 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/capsulerun/vpod) · [官网](https://docs.vpod.sh/) · 组织维护
+⭐ 84 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/capsulerun/vpod) · [官网](https://docs.vpod.sh/) · 组织维护
 
 **面向不可信代码的轻量 Linux 沙箱：浏览器与服务器均可运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "capsulerun/vpod 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-18", "2026-11-28"]
-    y-axis "stars" 77 --> 80
-    line [78, 79, 78, 79, 79]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-18", "2026-11-29"]
+    y-axis "stars" 77 --> 85
+    line [78, 79, 78, 79, 84]
 ```
 
-2026-10-26 78 → 2026-11-28 79（+1）
+2026-10-27 78 → 2026-11-29 84（+6）
 
 
 ---

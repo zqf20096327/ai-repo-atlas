@@ -1,6 +1,6 @@
 # professorpalmer/Puppetmaster
 
-⭐ 484 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/professorpalmer/Puppetmaster) · 个人维护
+⭐ 485 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/professorpalmer/Puppetmaster) · 个人维护
 
 **给 agent 编排工程任务的控制平面：持久化作业、worker 与结果管理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "professorpalmer/Puppetmaster 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 470 --> 485
-    line [471, 472, 475, 476, 477, 480, 481, 482, 484]
+    title "professorpalmer/Puppetmaster 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 470 --> 486
+    line [471, 472, 475, 476, 477, 480, 481, 482, 484, 485]
 ```
 
-2026-10-26 471 → 2026-11-28 484（+13）
+2026-10-27 471 → 2026-11-29 485（+14）
 
 
 ---

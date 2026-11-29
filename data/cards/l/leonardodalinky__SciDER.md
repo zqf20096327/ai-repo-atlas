@@ -1,6 +1,6 @@
 # leonardodalinky/SciDER
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/leonardodalinky/SciDER) · [官网](https://leonardodalinky.github.io/scider-proj-page/) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/leonardodalinky/SciDER) · [官网](https://leonardodalinky.github.io/scider-proj-page/) · 组织维护
 
 **面向科研的端到端 AI 研究员：从想法到数据分析、实验与成稿论文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leonardodalinky/SciDER 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 87 --> 90
-    line [88, 89, 88, 88]
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 86 --> 90
+    line [88, 89, 88, 87]
 ```
 
-2026-10-26 88 → 2026-11-28 88（+0）
+2026-10-27 88 → 2026-11-29 87（-1）
 
 
 ---

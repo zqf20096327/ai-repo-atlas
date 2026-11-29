@@ -1,6 +1,6 @@
 # realkalash/fluent_gpt_app
 
-⭐ 29 · Dart · NOASSERTION · 推送 2026-06-26 · [GitHub](https://github.com/realkalash/fluent_gpt_app) · 个人维护
+⭐ 28 · Dart · NOASSERTION · 推送 2026-06-26 · [GitHub](https://github.com/realkalash/fluent_gpt_app) · 个人维护
 
 **跨平台 GPT 桌面聊天客户端，Fluent 界面多聊天室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "realkalash/fluent_gpt_app 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 27 --> 30
+    line [29, 28]
 ```
 
-2026-10-26 29 → 2026-11-28 29（+0）
+2026-10-27 29 → 2026-11-29 28（-1）
 
 
 ---

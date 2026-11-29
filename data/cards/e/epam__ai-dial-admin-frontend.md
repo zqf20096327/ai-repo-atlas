@@ -45,12 +45,12 @@ EPAM AI DIAL 生态的管理端 UI：基于 Next.js 与 NX 构建的 Web 应用�
 ```mermaid
 xychart-beta
     title "epam/ai-dial-admin-frontend 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

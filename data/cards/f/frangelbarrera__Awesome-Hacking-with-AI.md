@@ -1,6 +1,6 @@
 # frangelbarrera/Awesome-Hacking-with-AI
 
-⭐ 52 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
 
 **AI 安全领域策展清单：AI 助攻安全与 AI 系统安全双线资源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "frangelbarrera/Awesome-Hacking-with-AI 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28"]
+    title "frangelbarrera/Awesome-Hacking-with-AI 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 43 --> 53
-    line [45, 47, 44, 46, 48, 49, 50, 51, 52]
+    line [45, 47, 44, 46, 48, 49, 50, 51, 52, 51]
 ```
 
-2026-10-26 45 → 2026-11-28 52（+7）
+2026-10-27 45 → 2026-11-29 51（+6）
 
 
 ---

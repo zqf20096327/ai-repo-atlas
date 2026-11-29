@@ -1,6 +1,6 @@
 # keezwus/sketch2naiwa
 
-⭐ 4 · Python · 推送 2026-10-21 · [GitHub](https://github.com/keezwus/sketch2naiwa) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **简笔画/照片/视频转奶娃角色生成的课程项目，一键脚本本地运行**
 

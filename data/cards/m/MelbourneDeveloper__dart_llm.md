@@ -1,6 +1,6 @@
 # MelbourneDeveloper/dart_llm
 
-⭐ 19 · Dart · 推送 2026-03-26 · [GitHub](https://github.com/MelbourneDeveloper/dart_llm) · 个人维护
+⭐ 18 · Dart · 推送 2026-03-26 · [GitHub](https://github.com/MelbourneDeveloper/dart_llm) · 个人维护
 
 **纯 Dart 实现的极小 GPT 语言模型：内置训练与文本生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MelbourneDeveloper/dart_llm 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-10-26 19 → 2026-11-28 19（+0）
+2026-10-27 19 → 2026-11-29 18（-1）
 
 
 ---

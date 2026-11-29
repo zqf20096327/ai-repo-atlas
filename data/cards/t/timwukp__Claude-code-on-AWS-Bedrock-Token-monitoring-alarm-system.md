@@ -1,6 +1,6 @@
 # timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · [官网](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · [官网](https://github.com/timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system) · 组织维护
 
 **多租户 AWS Bedrock token 用量监控与成本治理平台**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "timwukp/Claude-code-on-AWS-Bedrock-Token-monitoring-alarm-system 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

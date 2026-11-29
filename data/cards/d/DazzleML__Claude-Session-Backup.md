@@ -47,12 +47,12 @@ Python CLI 工具 csb，备份 ~/.claude/projects/ 下的 Claude Code 会话 JSO
 ```mermaid
 xychart-beta
     title "DazzleML/Claude-Session-Backup 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-12", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-12", "2026-11-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-26 16 → 2026-11-28 17（+1）
+2026-10-27 16 → 2026-11-29 17（+1）
 
 
 ---

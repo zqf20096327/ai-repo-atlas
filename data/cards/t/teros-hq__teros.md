@@ -1,6 +1,6 @@
 # teros-hq/teros
 
-⭐ 78 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
+⭐ 79 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
 
 **开源自托管 AI agent 运行平台：构建、运行带工具能力的智能体**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "teros-hq/teros 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 63 --> 79
-    line [64, 65, 66, 67, 68, 71, 78]
+    title "teros-hq/teros 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 63 --> 80
+    line [64, 65, 66, 67, 68, 71, 78, 79]
 ```
 
-2026-10-26 64 → 2026-11-28 78（+14）
+2026-10-27 64 → 2026-11-29 79（+15）
 
 
 ---

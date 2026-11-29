@@ -1,6 +1,6 @@
 # codingworkflow/claude-code-api
 
-⭐ 337 · Python · GPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/codingworkflow/claude-code-api) · [官网](https://www.codingworkflow.com/) · 个人维护
+⭐ 335 · Python · GPL-3.0 · 推送 2026-06-25 · [GitHub](https://github.com/codingworkflow/claude-code-api) · [官网](https://www.codingworkflow.com/) · 个人维护
 
 **为 Claude Code CLI 提供 OpenAI 兼容接口的 API 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codingworkflow/claude-code-api 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29"]
     y-axis "stars" 333 --> 338
-    line [334, 335, 336, 337, 337]
+    line [334, 335, 336, 337, 335]
 ```
 
-2026-10-26 334 → 2026-11-28 337（+3）
+2026-10-27 334 → 2026-11-29 335（+1）
 
 
 ---

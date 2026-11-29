@@ -1,6 +1,6 @@
 # microsoft/Build-CLI
 
-⭐ 296 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/Build-CLI) · [官网](https://build.microsoft.com) · 组织维护
+⭐ 297 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/microsoft/Build-CLI) · [官网](https://build.microsoft.com) · 组织维护
 
 **把 Microsoft 大会议程接入终端的 GitHub Copilot CLI 技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/Build-CLI 星数(近 7 点)"
-    x-axis ["2026-10-25", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 291 --> 297
-    line [292, 293, 294, 292, 294, 295, 296]
+    title "microsoft/Build-CLI 星数(近 8 点)"
+    x-axis ["2026-10-26", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 291 --> 298
+    line [292, 293, 294, 292, 294, 295, 296, 297]
 ```
 
-2026-10-25 292 → 2026-11-28 296（+4）
+2026-10-26 292 → 2026-11-29 297（+5）
 
 
 ---

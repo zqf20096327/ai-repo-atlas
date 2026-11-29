@@ -1,6 +1,6 @@
 # liberalchang/LiberAstra
 
-⭐ 3 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/liberalchang/LiberAstra) · [官网](https://liberalchang.github.io/LiberAstra/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管 AIGC 编排台：统一接入 ComfyUI/Ollama/语音服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

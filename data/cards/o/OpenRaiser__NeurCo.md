@@ -40,6 +40,18 @@ NeurCo 是一个视频生成编译框架：离线对冻结的视频模型做探�
 > L11: NeurCo probes a frozen video model and turns what that model can reliably do into a capability manual. A request is
 > L35: VComBench has 380 compositional tasks across T2V, I2V, and R2V, with 1,617 scored requirements over 34 controls. Th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenRaiser/NeurCo 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `dfa0489b776e` · [字段定义](../../DATASET.md)*

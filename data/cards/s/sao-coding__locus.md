@@ -1,6 +1,6 @@
 # sao-coding/locus
 
-⭐ 108 · Rust · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
+⭐ 137 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 GPU 渲染数据库客户端**
 
@@ -40,6 +40,18 @@
 > L12: A database client for Windows that stays smooth. GPU-rendered, written in Rust, one small exe.
 > L14: Locus talks to MySQL / MariaDB, PostgreSQL, SQLite, Redis, Oracle and SQL Server. Results stream into the
 > L5:  Windows 10 and 11
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sao-coding/locus 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 106 --> 139
+    line [108, 137]
+```
+
+2026-11-28 108 → 2026-11-29 137（+29）
 
 
 ---

@@ -1,6 +1,6 @@
 # JesperDramsch/data-science-gui.de
 
-⭐ 41 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/JesperDramsch/data-science-gui.de) · [官网](https://data-science-gui.de) · 个人维护
+⭐ 42 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/JesperDramsch/data-science-gui.de) · [官网](https://data-science-gui.de) · 个人维护
 
 **Skillshare Python 数据科学与商业分析课程的配套 Notebook 集合**
 
@@ -45,12 +45,12 @@ Skillshare 平台《Data Science and Business Analytics with Python》课程的�
 ```mermaid
 xychart-beta
     title "JesperDramsch/data-science-gui.de 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-10-26 41 → 2026-11-28 41（+0）
+2026-10-27 41 → 2026-11-29 42（+1）
 
 
 ---

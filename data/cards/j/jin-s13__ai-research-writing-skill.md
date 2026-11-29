@@ -1,6 +1,6 @@
 # jin-s13/ai-research-writing-skill
 
-⭐ 71 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/jin-s13/ai-research-writing-skill) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/jin-s13/ai-research-writing-skill) · 个人维护 · 中文 README
 
 **面向 ML/AI 研究者的 agent 技能：把代码仓库转为证据支撑的论文包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jin-s13/ai-research-writing-skill 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 57 --> 72
-    line [58, 60, 61, 58, 63, 64, 66, 71, 71]
+    title "jin-s13/ai-research-writing-skill 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 57 --> 73
+    line [60, 61, 58, 63, 64, 66, 71, 72]
 ```
 
-2026-10-26 58 → 2026-11-28 71（+13）
+2026-10-27 60 → 2026-11-29 72（+12）
 
 
 ---

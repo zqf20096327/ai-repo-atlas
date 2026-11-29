@@ -45,12 +45,12 @@ Python 图采样扩展库，为 NetworkX/NetworKit 等图数据提供顶点、�
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/littleballoffur 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 713 --> 715
     line [714, 714]
 ```
 
-2026-10-26 714 → 2026-11-28 714（+0）
+2026-10-27 714 → 2026-11-29 714（+0）
 
 
 ---

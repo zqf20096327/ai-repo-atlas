@@ -1,6 +1,6 @@
 # lifan-builds/poe2brain
 
-⭐ 48 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
+⭐ 91 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
 **为 AI 助手提供 Path of Exile 2 0.5.5 版本计算与数据的 MCP 引擎**
 
@@ -41,6 +41,18 @@
 > L11:  Give Claude Code, Cursor, Antigravity, Codex, or Cherry Studio
 > L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **45 MCP tools** (`poe2brain-mc
 > L105: 2. **Headless Path of Building 2 (`poe2brain.pob`)** — Persistent native `LuaJIT` + `PathOfBuilding-PoE2` (`tree 0
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifan-builds/poe2brain 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 44 --> 95
+    line [48, 91]
+```
+
+2026-11-28 48 → 2026-11-29 91（+43）
 
 
 ---

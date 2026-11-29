@@ -45,12 +45,12 @@ Go 编写的 CLI 工具与服务：定时轮询 V2EX 节点与 Hacker News 列�
 ```mermaid
 xychart-beta
     title "quailyquaily/quaily-journalist 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

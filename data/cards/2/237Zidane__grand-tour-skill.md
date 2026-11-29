@@ -1,6 +1,6 @@
 # 237Zidane/grand-tour-skill
 
-⭐ 157 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/237Zidane/grand-tour-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **代码库导览技能：让 agent 阅读仓库并测验你的理解**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

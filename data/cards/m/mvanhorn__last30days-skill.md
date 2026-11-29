@@ -1,10 +1,10 @@
 # mvanhorn/last30days-skill
 
-⭐ 76,325 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护 · 中文 README
+⭐ 76,790 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
-**让 AI agent 汇总近30天多平台舆情并生成简要报告的技能**
+**面向个人用户的近30天话题情报 skill：聚合多平台讨论生成摘要**
 
-一个安装到 Claude Code、Codex、Cursor 等 50+ Agent Skills 宿主的技能，接收人物、公司或话题作为查询，并行检索 Reddit、X、YouTube、HN、Polymarket 等 20 余个来源，按点赞、upvote、市场赔率等真实用户互动信号打分，再由 agent 合成一份带引用的简报。零配置即可用 Reddit、HN、Polymarket、GitHub、专利与招聘页面；X、YouTube、TikTok 等来源需通过首次运行向导配置凭据或本地工具。提供 Claude Code 插件市场与 npx 两种安装路径。
+以 AI agent skill 形式提供的检索聚合工具：并行搜索 Reddit、X、YouTube、TikTok、HN、Polymarket、GitHub 等 30 余个来源，按点赞、upvote、赔率等真实互动信号排序，由 agent judge 综合为一份简报。零配置即用 Reddit/HN/Polymarket/GitHub 等免费源，其余来源通过 setup wizard 配置 API key 或浏览器会话解锁；部分来源依赖可选 CLI 工具。可通过 Claude Code 插件市场安装，也支持 Codex、Cursor、Gemini CLI 等 Agent Skills 宿主。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 并行检索 Reddit、X、YouTube、HN、Polymarket 等 20+ 来源
-- 按 upvote/点赞/真金赔率等社区互动信号排序合成
-- 支持人物、公司、话题及趋势发现（discovery）模式
-- 零配置即用部分来源，其余经设置向导在 30 秒内解锁
+- 并行检索 30 余个平台并按真实互动数据打分排序
+- 支持 Claude Code 插件市场安装及 50+ Agent Skills 宿主（npx skills add）
+- 免费源零配置可用，其余通过 setup wizard 30 秒配置解锁
+- 发现模式：输入开放问题返回 5-10 个按速度排序的新兴话题
 
 ## 适用场景
 
-- 会面前快速了解某人近30天的动态与社区评价
-- 调研一家公司未发布的产品线索（招聘页、专利、股价）
-- 发现正在升温的 AI/科技话题
-- 对比多个工具近期的社区口碑
+- 见面前调研某人近 30 天的动态与社区讨论
+- 了解一家公司正在招聘、申请专利、发布什么
+- 寻找正在升温的 AI 话题并获取后续检索入口
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L19: **An AI agent-led search engine scored by upvotes, likes, and real money - not editors.**
-> L29: **Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:**
 > L39: Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider i
+> L43: You can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch R
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mvanhorn/last30days-skill 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 73159 --> 76612
-    line [73446, 75051, 75698, 76325]
+    title "mvanhorn/last30days-skill 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 73112 --> 77124
+    line [73446, 75051, 75698, 76325, 76790]
 ```
 
-2026-11-25 73,446 → 2026-11-28 76,325（+2,879）
+2026-11-25 73,446 → 2026-11-29 76,790（+3,344）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `2fe0a3eea4cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `037b80654498` · [字段定义](../../DATASET.md)*

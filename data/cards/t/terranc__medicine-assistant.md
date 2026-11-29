@@ -1,6 +1,6 @@
 # terranc/medicine-assistant
 
-⭐ 50 · TypeScript · 推送 2025-12-20 · [GitHub](https://github.com/terranc/medicine-assistant) · [官网](https://yao.asdasd.vip) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · 推送 2025-12-20 · [GitHub](https://github.com/terranc/medicine-assistant) · [官网](https://yao.asdasd.vip) · 个人维护 · 中文 README
 
 **原研药查询 Web 应用，帮助用户查询原研药信息**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "terranc/medicine-assistant 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "terranc/medicine-assistant 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49, 50, 50]
+    line [50, 49, 50, 49]
 ```
 
-2026-10-26 49 → 2026-11-28 50（+1）
+2026-10-27 50 → 2026-11-29 49（-1）
 
 
 ---

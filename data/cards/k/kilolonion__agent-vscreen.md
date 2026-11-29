@@ -1,10 +1,10 @@
 # kilolonion/agent-vscreen
 
-⭐ 191 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
+⭐ 196 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**安卓后台虚拟屏：让手机/电脑/云端的 AI agent 操作应用**
+**给手机/电脑/云端 AI agent 用的安卓后台虚拟副屏**
 
-在 Android 手机上开启一个不可见的虚拟显示屏，供外部 AI agent 在其中打开并操作应用（点击、滑动、输入、按键），主屏幕使用不被占用；悬浮窗实时镜像画面并支持随时接管或停止。通过 vscreen CLI、MCP 或 HTTP 三种协议接入，权限来源为 Shizuku（或兼容 fork）或 Root；每个 agent 有独立 token 与权限表，支付等高风险操作需本机生物识别/PIN 确认。要求 Android 11+，手机上不运行任何 AI 模型。
+安卓应用（Android 11+，需 Shizuku 或 root），在不可见的虚拟显示器上打开并操作其他应用，主屏幕不受影响；悬浮窗实时展示 agent 动作，用户可随时接管或停止。通过 vscreen CLI、MCP 或 HTTP 接入任意 agent，手机上不运行任何 AI 模型（model-agnostic）。内置端上 OCR（PP-OCRv6/ML Kit）、每 agent 独立 token 与权限表，支付等高风险操作需生物识别/PIN 确认；远程接入走 Tailscale/SSH，公开 MCP 默认关闭。提供 APK 安装包，也可从源码构建（需 JDK 21 与 Android SDK）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 隔离虚拟屏上的后台应用操作，主屏使用不受影响
-- CLI / MCP / HTTP 三种协议接入，模型无关
+- 虚拟显示器上后台执行点击/滑动/输入/按键并逐步校验，主屏不受影响
+- CLI / MCP / HTTP 三种接入方式，本地(127.0.0.1)/Tailscale 私有远程/公开 MCP
 - 每 agent 独立 token 与 6 行权限表，高风险操作需生物识别/PIN 确认
-- 端上 OCR（PP-OCRv6 / ML Kit）与时间线感知、人工接管机制
+- 悬浮窗实时镜像，长按可随时接管/停止，支持 ask/teach/handoff
 
 ## 适用场景
 
-- 让手机上的 agent 在后台屏开计时器、发消息等操作
-- 电脑或云端的 agent 远程驱动手机应用完成自动化任务
-- 后台任务运行时随时长按悬浮窗接管人工操作
+- 让手机上的 agent 在后台副屏操作应用，同时自己继续用手机
+- 让电脑或云端的 agent 远程驱动安卓应用
+- 需要人在环控制的手机自动化：随时接管、口令提问、密码交接
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L11: **A background second screen on your Android phone, for any AI agent: on the phone, on a computer or in the cloud.*
 > L15: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
 > L46: - **Any agent, any model**: no AI model runs on the phone; anything speaking CLI, MCP, or HTTP can connect.
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "kilolonion/agent-vscreen 星数(近 17 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 35 --> 205
-    line [49, 56, 61, 65, 67, 78, 107, 125, 131, 152, 155, 162, 164, 171, 172, 178, 191]
+    title "kilolonion/agent-vscreen 星数(近 18 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 35 --> 210
+    line [49, 56, 61, 65, 67, 78, 107, 125, 131, 152, 155, 162, 164, 171, 172, 178, 191, 196]
 ```
 
-2026-11-10 49 → 2026-11-28 191（+142）
+2026-11-10 49 → 2026-11-29 196（+147）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0b0ff8b31650` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e98b34f57d71` · [字段定义](../../DATASET.md)*

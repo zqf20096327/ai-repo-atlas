@@ -1,6 +1,6 @@
 # cjxxx222/quizforge
 
-⭐ 4 · Python · 推送 2026-10-14 · [GitHub](https://github.com/cjxxx222/quizforge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给备考者：PDF 题库自动抽取与间隔重复刷题系统**
 

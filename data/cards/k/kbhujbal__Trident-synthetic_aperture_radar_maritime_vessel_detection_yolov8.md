@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kbhujbal/Trident-synthetic_aperture_radar_maritime_vessel_detection_yolov8 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "kbhujbal/Trident-synthetic_aperture_radar_maritime_vessel_detection_yolov8 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36, 37, 37]
+    line [37, 36, 37, 37]
 ```
 
-2026-10-26 36 → 2026-11-28 37（+1）
+2026-10-27 37 → 2026-11-29 37（+0）
 
 
 ---

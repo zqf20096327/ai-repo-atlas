@@ -1,6 +1,6 @@
 # Tom6814/jmcomic-apk-mod-skill
 
-⭐ 17 · 推送 2026-08-28 · [GitHub](https://github.com/Tom6814/jmcomic-apk-mod-skill) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-08-28 · [GitHub](https://github.com/Tom6814/jmcomic-apk-mod-skill) · 个人维护 · 中文 README
 
 **面向 LLM 的 APK 逆向修改知识文档：自动化去广告**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tom6814/jmcomic-apk-mod-skill 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 13, 16, 17, 17]
+    title "Tom6814/jmcomic-apk-mod-skill 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29"]
+    y-axis "stars" 12 --> 19
+    line [14, 15, 13, 16, 17, 18]
 ```
 
-2026-10-26 13 → 2026-11-28 17（+4）
+2026-10-27 14 → 2026-11-29 18（+4）
 
 
 ---

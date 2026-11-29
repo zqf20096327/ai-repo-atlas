@@ -1,6 +1,6 @@
 # towardsai/ai-tutor-app
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/towardsai/ai-tutor-app) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/towardsai/ai-tutor-app) · 组织维护
 
 **面向应用 AI/LLM/RAG/Python 学习的 agentic RAG 导师应用**
 
@@ -45,12 +45,12 @@ Towards AI 团队构建的对话式 AI 导师：Next.js 前端 + FastAPI 后端�
 ```mermaid
 xychart-beta
     title "towardsai/ai-tutor-app 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
     y-axis "stars" 32 --> 36
     line [33, 34, 33, 34, 35, 35]
 ```
 
-2026-10-26 33 → 2026-11-28 35（+2）
+2026-10-27 33 → 2026-11-29 35（+2）
 
 
 ---

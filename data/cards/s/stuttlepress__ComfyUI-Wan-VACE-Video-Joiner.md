@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stuttlepress/ComfyUI-Wan-VACE-Video-Joiner 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "stuttlepress/ComfyUI-Wan-VACE-Video-Joiner 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 106 --> 111
-    line [109, 107, 109, 110]
+    line [109, 107, 109, 110, 110]
 ```
 
-2026-10-26 109 → 2026-11-28 110（+1）
+2026-10-27 109 → 2026-11-29 110（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TheWind-upBird/Analogagent
 
-⭐ 16 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/TheWind-upBird/Analogagent) · [官网](https://arxiv.org/abs/2603.23910) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/TheWind-upBird/Analogagent) · [官网](https://arxiv.org/abs/2603.23910) · 组织维护
 
 **LLM 多智能体驱动的模拟电路设计自动化框架**
 
@@ -44,13 +44,13 @@ KDD 2026（AI4Science, Oral）论文配套实现：用多智能体系统执行�
 
 ```mermaid
 xychart-beta
-    title "TheWind-upBird/Analogagent 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 12, 15, 16, 16]
+    title "TheWind-upBird/Analogagent 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 11 --> 18
+    line [13, 14, 12, 15, 16, 17]
 ```
 
-2026-10-26 12 → 2026-11-28 16（+4）
+2026-10-27 13 → 2026-11-29 17（+4）
 
 
 ---

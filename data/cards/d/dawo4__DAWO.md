@@ -1,6 +1,6 @@
 # dawo4/DAWO
 
-⭐ 25 · Vue · 推送 2026-10-18 · [GitHub](https://github.com/dawo4/DAWO) · [官网](https://github.com/dawo4/DAWO/releases) · 个人维护 · 中文 README
+⭐ 24 · Vue · 推送 2026-10-18 · [GitHub](https://github.com/dawo4/DAWO) · [官网](https://github.com/dawo4/DAWO/releases) · 个人维护 · 中文 README
 
 **面向长篇网文作者的本地优先 AI 写作桌面软件**
 
@@ -46,12 +46,12 @@ Electron + Vue 3 桌面应用，供十万字以上长篇网文创作：九大结
 ```mermaid
 xychart-beta
     title "dawo4/DAWO 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29"]
     y-axis "stars" 21 --> 26
-    line [23, 22, 23, 24, 25, 25]
+    line [23, 22, 23, 24, 25, 24]
 ```
 
-2026-10-26 23 → 2026-11-28 25（+2）
+2026-10-27 23 → 2026-11-29 24（+1）
 
 
 ---

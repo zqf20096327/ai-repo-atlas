@@ -1,6 +1,6 @@
 # PixelML/agenticflow-skill
 
-⭐ 12 · JavaScript · 推送 2026-07-07 · [GitHub](https://github.com/PixelML/agenticflow-skill) · [官网](https://agenticflow.ai) · 组织维护
+⭐ 11 · JavaScript · 推送 2026-07-07 · [GitHub](https://github.com/PixelML/agenticflow-skill) · [官网](https://agenticflow.ai) · 组织维护
 
 **让 AI 编码助手操作 AgenticFlow 平台的 Claude 技能插件**
 
@@ -46,12 +46,12 @@ AgenticFlow 官方工具包，以 Claude skill/插件形式为 Claude Code、Cur
 ```mermaid
 xychart-beta
     title "PixelML/agenticflow-skill 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 11（-1）
 
 
 ---

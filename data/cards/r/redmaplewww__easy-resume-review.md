@@ -1,6 +1,6 @@
 # redmaplewww/easy-resume-review
 
-⭐ 11 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/redmaplewww/easy-resume-review) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/redmaplewww/easy-resume-review) · 个人维护 · 中文 README
 
 **私有部署的 AI 技术简历审查平台：七维评分+两轮复核**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "redmaplewww/easy-resume-review 星数(近 3 点)"
-    x-axis ["2026-10-19", "2026-10-22", "2026-11-28"]
+    x-axis ["2026-10-20", "2026-10-22", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    line [10, 11, 10]
 ```
 
-2026-10-19 10 → 2026-11-28 11（+1）
+2026-10-20 10 → 2026-11-29 10（+0）
 
 
 ---

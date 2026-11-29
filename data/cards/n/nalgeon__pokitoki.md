@@ -1,6 +1,6 @@
 # nalgeon/pokitoki
 
-⭐ 342 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/nalgeon/pokitoki) · 个人维护
+⭐ 341 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/nalgeon/pokitoki) · 个人维护
 
 **接入 OpenAI/Claude/Gemini 等模型的 Telegram AI 聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nalgeon/pokitoki 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29"]
     y-axis "stars" 339 --> 343
-    line [341, 340, 341, 342, 342]
+    line [341, 340, 341, 342, 341]
 ```
 
-2026-10-26 341 → 2026-11-28 342（+1）
+2026-10-27 341 → 2026-11-29 341（+0）
 
 
 ---

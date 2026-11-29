@@ -1,6 +1,6 @@
 # Molyleaf/Outline-RAG
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/Molyleaf/Outline-RAG) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/Molyleaf/Outline-RAG) · 个人维护 · 中文 README
 
 **为 Outline Wiki 附加 RAG 对话问答的系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Molyleaf/Outline-RAG 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-28"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 11, 12, 13, 13]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 11, 12, 13, 14]
 ```
 
-2026-10-26 11 → 2026-11-28 13（+2）
+2026-10-27 11 → 2026-11-29 14（+3）
 
 
 ---

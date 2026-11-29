@@ -40,6 +40,18 @@ macOS 菜单栏应用：监听麦克风与系统音频，在设备端完成语�
 > L7: Earpiece listens to your calls on your Mac, transcribes them on-device, notices when a question is aimed at you
 > L66:  transcript text goes to Claude, through the Claude Code CLI you already use.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AllanLotta/earpiece 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `db60e3b11918` · [字段定义](../../DATASET.md)*

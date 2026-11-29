@@ -1,6 +1,6 @@
 # mohdshamii/100
 
-⭐ 13 · JavaScript · 推送 2026-11-16 · [GitHub](https://github.com/mohdshamii/100) · [官网](https://mohdshamii.github.io/100/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI/ML 工程自学课程清单：9 个百项列表+路线图**
 

@@ -44,13 +44,13 @@ Hermes Agent 插件，包含 hub、桌面面板与手机/手表客户端，为�
 
 ```mermaid
 xychart-beta
-    title "KeyArgo/hail-hermes 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    title "KeyArgo/hail-hermes 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-11-26 7 → 2026-11-28 8（+1）
+2026-11-26 7 → 2026-11-29 8（+1）
 
 
 ---

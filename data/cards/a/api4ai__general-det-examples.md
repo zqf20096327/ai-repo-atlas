@@ -44,13 +44,13 @@ API4AI 官方维护的示例仓库，演示如何调用其云端 Object Detectio
 
 ```mermaid
 xychart-beta
-    title "api4ai/general-det-examples 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "api4ai/general-det-examples 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-10-26 12 → 2026-11-28 13（+1）
+2026-10-27 12 → 2026-11-29 13（+1）
 
 
 ---

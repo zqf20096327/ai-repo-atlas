@@ -1,6 +1,6 @@
 # dajin10/antigravity-zh-hud-pack
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-zh-hud-pack) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-zh-hud-pack) · 个人维护 · 中文 README
 
 **Antigravity 桌面客户端的中文汉化与 Token/配额监控拓展包**
 
@@ -39,6 +39,18 @@
 
 > L6: > 为 **Antigravity** 桌面客户端打造的一站式增强拓展包：集成 **中英双语 / 简体中文界面汉化 (v2.3.0)**、**输入框底部实时算力 / Token / 模型配额监控状态栏 (HUD)** 与 **全局文
 > L116: Antigravity 是基于 **Electron**（内嵌 Chromium 渲染进程 + 本地 `language_server` 后端服务）构建的桌面客户端。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dajin10/antigravity-zh-hud-pack 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-11-28 4 → 2026-11-29 5（+1）
 
 
 ---

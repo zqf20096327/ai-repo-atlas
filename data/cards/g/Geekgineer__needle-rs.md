@@ -1,6 +1,6 @@
 # Geekgineer/needle-rs
 
-⭐ 110 · Rust · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/Geekgineer/needle-rs) · [官网](https://needle-rs.pages.dev) · 个人维护
+⭐ 109 · Rust · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/Geekgineer/needle-rs) · [官网](https://needle-rs.pages.dev) · 个人维护
 
 **Needle AI 工具调用模型的纯 Rust/WASM 推理运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Geekgineer/needle-rs 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-29"]
     y-axis "stars" 105 --> 111
-    line [106, 107, 108, 109, 110, 110]
+    line [106, 107, 108, 109, 110, 109]
 ```
 
-2026-10-26 106 → 2026-11-28 110（+4）
+2026-10-27 106 → 2026-11-29 109（+3）
 
 
 ---

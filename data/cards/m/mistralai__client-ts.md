@@ -1,6 +1,6 @@
 # mistralai/client-ts
 
-⭐ 162 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/mistralai/client-ts) · 组织维护
+⭐ 164 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/mistralai/client-ts) · 组织维护
 
 **Mistral AI 平台的 TypeScript SDK，接入聊天/嵌入等 API**
 
@@ -47,12 +47,12 @@ Mistral AI 官方 TypeScript 客户端库，封装 La Plateforme 平台的 Chat 
 ```mermaid
 xychart-beta
     title "mistralai/client-ts 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 157 --> 163
-    line [158, 159, 160, 158, 162, 161, 162, 162]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 157 --> 165
+    line [158, 159, 160, 158, 162, 161, 162, 164]
 ```
 
-2026-10-26 158 → 2026-11-28 162（+4）
+2026-10-27 158 → 2026-11-29 164（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # calcitem/Sanmill
 
-⭐ 206 · Dart · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/calcitem/Sanmill) · [官网](https://play.google.com/store/apps/details?id=com.calcitem.sanmill) · 个人维护 · 中文 README
+⭐ 205 · Dart · AGPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/calcitem/Sanmill) · [官网](https://play.google.com/store/apps/details?id=com.calcitem.sanmill) · 个人维护 · 中文 README
 
 **九子棋（直棋）开源游戏：Flutter GUI + Rust AI 引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "calcitem/Sanmill 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
     y-axis "stars" 204 --> 207
-    line [205, 206, 206]
+    line [205, 206, 205]
 ```
 
-2026-10-26 205 → 2026-11-28 206（+1）
+2026-10-27 205 → 2026-11-29 205（+0）
 
 
 ---

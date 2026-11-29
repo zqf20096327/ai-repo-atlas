@@ -1,6 +1,6 @@
 # alconley/spectrix
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/alconley/spectrix) · 个人维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/alconley/spectrix) · 个人维护
 
 **面向核物理实验数据的 AI 辅助谱分析与可视化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alconley/spectrix 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 10（-1）
 
 
 ---

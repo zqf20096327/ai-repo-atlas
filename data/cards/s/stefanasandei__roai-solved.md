@@ -1,6 +1,6 @@
 # stefanasandei/roai-solved
 
-⭐ 51 · Jupyter Notebook · MIT · 推送 2026-07-04 · [GitHub](https://github.com/stefanasandei/roai-solved) · 个人维护
+⭐ 52 · Jupyter Notebook · MIT · 推送 2026-07-04 · [GitHub](https://github.com/stefanasandei/roai-solved) · 个人维护
 
 **AI 奥林匹克竞赛题解集：IOAI 类赛事任务解法汇编**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "stefanasandei/roai-solved 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-12", "2026-11-14", "2026-11-28"]
-    y-axis "stars" 48 --> 52
-    line [49, 50, 51, 51]
+    x-axis ["2026-10-27", "2026-11-12", "2026-11-14", "2026-11-29"]
+    y-axis "stars" 48 --> 53
+    line [49, 50, 51, 52]
 ```
 
-2026-10-26 49 → 2026-11-28 51（+2）
+2026-10-27 49 → 2026-11-29 52（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # hyperactive-project/Hyperactive
 
-⭐ 551 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/hyperactive-project/Hyperactive) · [官网](https://hyperactive.readthedocs.io/en/latest/#) · 个人维护
+⭐ 552 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/hyperactive-project/Hyperactive) · [官网](https://hyperactive.readthedocs.io/en/latest/#) · 个人维护
 
 **统一接口的优化算法库：31 种算法用于调参与黑盒优化**
 
@@ -45,12 +45,12 @@ Python 优化算法统一接口库，提供 31 种算法（局部、全局、种
 ```mermaid
 xychart-beta
     title "hyperactive-project/Hyperactive 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-20", "2026-11-29"]
     y-axis "stars" 550 --> 553
-    line [551, 552, 551, 551]
+    line [551, 552, 551, 552]
 ```
 
-2026-10-26 551 → 2026-11-28 551（+0）
+2026-10-27 551 → 2026-11-29 552（+1）
 
 
 ---

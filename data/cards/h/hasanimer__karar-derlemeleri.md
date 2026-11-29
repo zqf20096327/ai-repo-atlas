@@ -1,6 +1,6 @@
 # hasanimer/karar-derlemeleri
 
-⭐ 4 · Python · 推送 2026-11-27 · [GitHub](https://github.com/hasanimer/karar-derlemeleri) · 个人维护
+⭐ 10 · Python · 推送 2026-11-28 · [GitHub](https://github.com/hasanimer/karar-derlemeleri) · 个人维护
 
 **面向 AI/RAG 的土耳其判例汇编数据集（35 册，约13.4万条判决）**
 
@@ -40,6 +40,18 @@
 
 > L7: **35 derleme · 66.332 sayfa · yaklaşık 134 bin karar künyesi.** İndirme ve dönüştürme tarihi: 27.11.2026.
 > L19: |Veri|`veri/kararlar/<kod>.jsonl.gz`: karar başına bir kayıt; veri/README.md|Geliştiriciler (RAG, analiz)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hasanimer/karar-derlemeleri 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 11
+    line [4, 10]
+```
+
+2026-11-28 4 → 2026-11-29 10（+6）
 
 
 ---

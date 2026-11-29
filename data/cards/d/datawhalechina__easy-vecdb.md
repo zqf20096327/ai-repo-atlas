@@ -1,6 +1,6 @@
 # datawhalechina/easy-vecdb
 
-⭐ 434 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/datawhalechina/easy-vecdb) · [官网](https://datawhalechina.github.io/easy-vecdb/) · 组织维护 · 中文 README
+⭐ 435 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/datawhalechina/easy-vecdb) · [官网](https://datawhalechina.github.io/easy-vecdb/) · 组织维护 · 中文 README
 
 **面向开发者与研究者的向量数据库原理与实践教程**
 
@@ -46,12 +46,12 @@ Datawhale 出品的系统性学习项目，内容分基础学习篇与实践篇�
 ```mermaid
 xychart-beta
     title "datawhalechina/easy-vecdb 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 426 --> 435
-    line [427, 428, 429, 430, 427, 431, 432, 433, 434, 434]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 426 --> 436
+    line [427, 428, 429, 430, 427, 431, 432, 433, 434, 435]
 ```
 
-2026-10-26 427 → 2026-11-28 434（+7）
+2026-10-27 427 → 2026-11-29 435（+8）
 
 
 ---

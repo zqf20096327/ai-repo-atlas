@@ -1,6 +1,6 @@
 # JYYYYYT/dev-report-weekly
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/JYYYYYT/dev-report-weekly) · 个人维护
+⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/JYYYYYT/dev-report-weekly) · 个人维护
 
 **从本地 Git 提交生成可审计周报的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JYYYYYT/dev-report-weekly 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-10-26 38 → 2026-11-28 38（+0）
+2026-10-27 38 → 2026-11-29 37（-1）
 
 
 ---

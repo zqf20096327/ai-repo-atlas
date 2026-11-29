@@ -1,6 +1,6 @@
 # yes999zc/home-mate
 
-⭐ 99 · Rust · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/yes999zc/home-mate) · [官网](https://mymate.homes) · 个人维护 · 中文 README
+⭐ 113 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/yes999zc/home-mate) · [官网](https://mymate.homes) · 个人维护 · 中文 README
 
 **自托管 AI 家庭语音伴侣：把语音大脑装进智能音箱/NAS**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yes999zc/home-mate 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 62 --> 102
-    line [65, 77, 99]
+    title "yes999zc/home-mate 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 61 --> 117
+    line [65, 77, 99, 113]
 ```
 
-2026-11-26 65 → 2026-11-28 99（+34）
+2026-11-26 65 → 2026-11-29 113（+48）
 
 
 ---

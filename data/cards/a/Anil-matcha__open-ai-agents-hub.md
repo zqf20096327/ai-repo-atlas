@@ -1,6 +1,6 @@
 # Anil-matcha/open-ai-agents-hub
 
-⭐ 37 · JavaScript · 推送 2026-08-29 · [GitHub](https://github.com/Anil-matcha/open-ai-agents-hub) · [官网](https://muapi.ai/agents) · 个人维护
+⭐ 38 · JavaScript · 推送 2026-08-29 · [GitHub](https://github.com/Anil-matcha/open-ai-agents-hub) · [官网](https://muapi.ai/agents) · 个人维护
 
 **自托管平台：单一界面构建、托管并对话各类 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/open-ai-agents-hub 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 31 --> 38
-    line [32, 33, 32, 34, 35, 36, 37, 37]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 31 --> 39
+    line [32, 33, 32, 34, 35, 36, 37, 38]
 ```
 
-2026-10-26 32 → 2026-11-28 37（+5）
+2026-10-27 32 → 2026-11-29 38（+6）
 
 
 ---

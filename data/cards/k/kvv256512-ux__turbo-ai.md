@@ -1,6 +1,6 @@
 # kvv256512-ux/turbo-ai
 
-⭐ 72 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/kvv256512-ux/turbo-ai) · 个人维护
+⭐ 73 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/kvv256512-ux/turbo-ai) · 个人维护
 
 **Turbo Pascal 7.0 风格的 Pi coding agent 终端前端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kvv256512-ux/turbo-ai 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 66 --> 73
-    line [68, 70, 67, 72, 72]
+    title "kvv256512-ux/turbo-ai 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 66 --> 74
+    line [70, 67, 72, 73]
 ```
 
-2026-10-26 68 → 2026-11-28 72（+4）
+2026-10-27 70 → 2026-11-29 73（+3）
 
 
 ---

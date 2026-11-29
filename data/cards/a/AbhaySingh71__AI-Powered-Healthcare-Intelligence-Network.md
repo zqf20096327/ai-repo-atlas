@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AbhaySingh71/AI-Powered-Healthcare-Intelligence-Network 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "AbhaySingh71/AI-Powered-Healthcare-Intelligence-Network 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 26 --> 30
-    line [27, 28, 27, 29, 29]
+    line [28, 27, 29, 29]
 ```
 
-2026-10-26 27 → 2026-11-28 29（+2）
+2026-10-27 28 → 2026-11-29 29（+1）
 
 
 ---

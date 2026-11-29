@@ -1,6 +1,6 @@
 # mariosplen/rfid_inventory_app
 
-⭐ 12 · Dart · 推送 2026-03-29 · [GitHub](https://github.com/mariosplen/rfid_inventory_app) · 个人维护
+⭐ 11 · Dart · 推送 2026-03-29 · [GitHub](https://github.com/mariosplen/rfid_inventory_app) · 个人维护
 
 **RFID+AI 辅助库存管理应用：手机扫码拍照自动录入物品**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mariosplen/rfid_inventory_app 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 11（-1）
 
 
 ---

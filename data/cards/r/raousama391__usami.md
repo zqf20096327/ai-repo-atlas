@@ -1,6 +1,6 @@
 # raousama391/usami
 
-⭐ 3 · Swift · MIT · 推送 2026-10-16 · [GitHub](https://github.com/raousama391/usami) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-10-16 · [GitHub](https://github.com/raousama391/usami) · 个人维护
 
 **macOS 全系统 AI 写作助手：任意应用中改写、翻译选中文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raousama391/usami 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-26 3 → 2026-11-28 3（+0）
+2026-10-27 3 → 2026-11-29 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch
 
-⭐ 56 · Python · GPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch) · 个人维护
+⭐ 57 · Python · GPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch) · 个人维护
 
 **ComfyUI 加载期补丁：将 28 块 Anima LoRA 正确映射到 40 块 Anima-2.9B**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-28"]
-    y-axis "stars" 45 --> 57
-    line [47, 48, 49, 46, 50, 52, 54, 55, 56, 56]
+    title "sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-29"]
+    y-axis "stars" 45 --> 58
+    line [48, 49, 46, 50, 52, 54, 55, 56, 57]
 ```
 
-2026-10-26 47 → 2026-11-28 56（+9）
+2026-10-27 48 → 2026-11-29 57（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # off-grid-ai/skills
 
-⭐ 186 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/off-grid-ai/skills) · [官网](https://www.wednesday.is/mcp/) · 个人维护
+⭐ 187 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/off-grid-ai/skills) · [官网](https://www.wednesday.is/mcp/) · 个人维护
 
 **为 AI 编程 agent 提供 49 个工程流程技能的集合**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "off-grid-ai/skills 星数(近 6 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 174 --> 187
-    line [175, 177, 179, 184, 185, 186]
+    title "off-grid-ai/skills 星数(近 7 点)"
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 174 --> 188
+    line [175, 177, 179, 184, 185, 186, 187]
 ```
 
-2026-11-18 175 → 2026-11-28 186（+11）
+2026-11-18 175 → 2026-11-29 187（+12）
 
 
 ---

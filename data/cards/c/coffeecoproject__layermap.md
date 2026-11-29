@@ -1,6 +1,6 @@
 # coffeecoproject/layermap
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/coffeecoproject/layermap) · [官网](https://www.npmjs.com/package/layermap) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/coffeecoproject/layermap) · [官网](https://www.npmjs.com/package/layermap) · 组织维护
 
 **为编码 agent 提供代码调用图谱的 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@ LayerMap 以各语言的编译器/类型检查器解析调用关系（非 tree-s
 ```mermaid
 xychart-beta
     title "coffeecoproject/layermap 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-29"]
     y-axis "stars" 7 --> 12
     line [8, 9, 10, 11, 11]
 ```
 
-2026-10-26 8 → 2026-11-28 11（+3）
+2026-10-27 8 → 2026-11-29 11（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # DIYgod/pinky
 
-⭐ 2,837 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护
+⭐ 2,867 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
-**让人审核下 AI 经 MCP 操控 iPhone/Android 手机**
+**让 AI 代理在人工审批下操作 iPhone/Android 手机**
 
-Pinky 是一个桌面与手机端应用：把 iPhone 或 Android 手机通过 MCP 暴露给任意 agent（Claude Code、Claude Desktop、Codex、Cursor 等），用户在电脑上观看屏幕、批准风险步骤、随时接管并查看带截图与录屏的操作记录。审批规则由 Pinky 的网关强制执行，银行/钱包/密码管理类应用默认对 agent 不可见。手机端 App 亦可独立用用户选择的模型执行任务。当前状态为 pre-alpha，提供 macOS（dmg/brew）、Windows（exe）、Linux（deb/tar.gz）安装包。
+Pinky 是一个桌面应用（macOS/Windows/Linux）加手机端 App：通过 MCP 协议让 Claude Code、Codex、Cursor 等任意代理操作真实的 iPhone 或 Android 手机。关键机制是网关层强制执行审批——支付、删除、发送等操作等待用户点击确认，代理无法自行放行；银行/密码类应用默认不可见，并保留每步的截图、录屏与 HTML 报告。手机端 App 可脱离电脑独立用所选模型执行任务。当前为 pre-alpha 状态。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Pinky 是一个桌面与手机端应用：把 iPhone 或 Android 手机通过 MC
 
 ## 能力要点
 
-- 经 MCP 让任意 agent 操控真实手机，网关强制人工审批风险操作
-- 支持 Android 10-17 与 iOS 16+，含隐藏第二屏、远程解锁与定时任务
-- 手机端 App 可脱离电脑独立运行，可选 DeepSeek/Qwen/Kimi/GLM/Claude/GPT/Gemini/Ollama 等模型
-- 每步留文字、截图与带标记录屏，可导出 HTML 报告
+- 网关层强制审批：支付/交易/发送等步骤等待用户确认，代理无法自我放行
+- Android 13+ 支持隐藏第二屏幕，代理操作不占用手机主屏
+- 每次运行留下分步文字、截图与录屏，可导出 HTML 报告
+- 手机端 App 可自选模型（DeepSeek/Qwen/Kimi/GLM/Claude/GPT/Gemini/Ollama/LM Studio）独立执行任务
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 代为操作手机完成日常任务
-- 支付、发消息等敏感操作前逐条人工批准
-- 在电脑上回看 agent 操作手机的完整记录
+- 让桌面上的编码代理在真机上代为操作手机 App
+- 支付、转账等敏感操作前必须人工点击确认的场景
+- 定时任务与条件触发的手机自动化
+- 在手机上直接给 AI 下达任务，无需电脑
 
 ## 场景标签
 
@@ -39,20 +40,19 @@ Pinky 是一个桌面与手机端应用：把 iPhone 或 Android 手机通过 MC
 
 > L7: Pinky lets any agent (Claude Code, Claude Desktop, Codex, Cursor or a script) operate a real iPhone or Android phone
 > L11: - **Any agent, one click.** Settings › Agents connects Claude Code, Claude Desktop, Codex, Cursor and more, and any
-> L26: **Status:** pre-alpha. Claude Code has used real phones through it end to end (an Android phone over USB, an iPhone
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "DIYgod/pinky 星数(近 14 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2003 --> 2912
-    line [2078, 2139, 2208, 2287, 2373, 2458, 2535, 2585, 2637, 2675, 2717, 2782, 2809, 2837]
+    title "DIYgod/pinky 星数(近 15 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2000 --> 2945
+    line [2078, 2139, 2208, 2287, 2373, 2458, 2535, 2585, 2637, 2675, 2717, 2782, 2809, 2837, 2867]
 ```
 
-2026-11-13 2,078 → 2026-11-28 2,837（+759）
+2026-11-13 2,078 → 2026-11-29 2,867（+789）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b0c2adab57eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `56d947124484` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # context-graph-ai/contextdb
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/context-graph-ai/contextdb) · [官网](https://contextdb.tech) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/context-graph-ai/contextdb) · [官网](https://contextdb.tech) · 组织维护
 
 **面向 agentic memory 的嵌入式数据库：单文件统一关系/图/向量存储**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "context-graph-ai/contextdb 星数(近 4 点)"
-    x-axis ["2026-10-25", "2026-11-08", "2026-11-26", "2026-11-28"]
+    title "context-graph-ai/contextdb 星数(近 5 点)"
+    x-axis ["2026-10-26", "2026-11-08", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 23 --> 29
-    line [24, 26, 27, 28]
+    line [24, 26, 27, 28, 28]
 ```
 
-2026-10-25 24 → 2026-11-28 28（+4）
+2026-10-26 24 → 2026-11-29 28（+4）
 
 
 ---

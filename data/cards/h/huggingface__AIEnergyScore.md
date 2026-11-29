@@ -1,6 +1,6 @@
 # huggingface/AIEnergyScore
 
-⭐ 44 · Python · MIT · 推送 2025-12-02 · [GitHub](https://github.com/huggingface/AIEnergyScore) · [官网](https://huggingface.github.io/AIEnergyScore/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 模型能效基准测试框架：测量并对比模型能耗**
 
@@ -11,7 +11,7 @@ Hugging Face 维护的 AI 能效评测项目：通过 Docker 镜像（内置 opt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

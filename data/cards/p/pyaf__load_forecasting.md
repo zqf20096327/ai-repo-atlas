@@ -1,6 +1,6 @@
 # pyaf/load_forecasting
 
-⭐ 651 · Jupyter Notebook · MIT · 推送 2026-03-25 · [GitHub](https://github.com/pyaf/load_forecasting) · 组织维护
+⭐ 652 · Jupyter Notebook · MIT · 推送 2026-03-25 · [GitHub](https://github.com/pyaf/load_forecasting) · 组织维护
 
 **德里短期电力负荷预测本科项目：ARIMA/RNN/LSTM 等多模型对比**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "pyaf/load_forecasting 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 647 --> 652
-    line [648, 649, 651, 651]
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 647 --> 653
+    line [648, 649, 651, 652]
 ```
 
-2026-10-26 648 → 2026-11-28 651（+3）
+2026-10-27 648 → 2026-11-29 652（+4）
 
 
 ---

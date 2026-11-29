@@ -1,6 +1,6 @@
 # TartarusAIDev/awesome-ai-coding-agents
 
-⭐ 20 · Python · CC0-1.0 · 推送 2026-11-17 · [GitHub](https://github.com/TartarusAIDev/awesome-ai-coding-agents) · [官网](https://tartarusai.dev/?utm_source=github&utm_medium=repo-homepage&utm_campaign=awesome-ai-coding-agents&utm_content=about) · 组织维护
+⭐ 21 · Python · CC0-1.0 · 推送 2026-11-17 · [GitHub](https://github.com/TartarusAIDev/awesome-ai-coding-agents) · [官网](https://tartarusai.dev/?utm_source=github&utm_medium=repo-homepage&utm_campaign=awesome-ai-coding-agents&utm_content=about) · 组织维护
 
 **AI 编程 agent 策展对比清单：42 款工具的结构化数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TartarusAIDev/awesome-ai-coding-agents 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-11-28"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-18", "2026-11-29"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-18 20 → 2026-11-28 20（+0）
+2026-11-18 20 → 2026-11-29 21（+1）
 
 
 ---

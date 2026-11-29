@@ -1,6 +1,6 @@
 # LofiSu/OfferHunter
 
-⭐ 29 · TeX · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LofiSu/OfferHunter) · 个人维护 · 中文 README
+⭐ 113 · TeX · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LofiSu/OfferHunter) · 个人维护 · 中文 README
 
 **用 STAR 法则为 AI 求职者生成简历的开源技能**
 
@@ -39,6 +39,18 @@
 
 > L9: OfferHunter 是一个开源的简历写作技能。把项目笔记或旧简历交给 Claude、ChatGPT、Codex、Grok 等助手，就能从头写一份简历、调整栏目顺序，或按岗位描述改写项目经历。支持中文、英文和双语稿。
 > L27: mkdir -p .claude/skills && cp -R OfferHunter/skills/resume-engineering .claude/skills/
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LofiSu/OfferHunter 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 21 --> 121
+    line [29, 113]
+```
+
+2026-11-28 29 → 2026-11-29 113（+84）
 
 
 ---

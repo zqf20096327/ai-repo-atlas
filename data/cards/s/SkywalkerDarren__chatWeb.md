@@ -1,6 +1,6 @@
 # SkywalkerDarren/chatWeb
 
-⭐ 916 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/SkywalkerDarren/chatWeb) · 个人维护 · 中文 README
+⭐ 915 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/SkywalkerDarren/chatWeb) · 个人维护 · 中文 README
 
 **网页/PDF/DOCX/TXT 内容问答与摘要工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SkywalkerDarren/chatWeb 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 915 --> 918
-    line [917, 916, 916]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 914 --> 918
+    line [917, 916, 915]
 ```
 
-2026-10-26 917 → 2026-11-28 916（-1）
+2026-10-27 917 → 2026-11-29 915（-2）
 
 
 ---

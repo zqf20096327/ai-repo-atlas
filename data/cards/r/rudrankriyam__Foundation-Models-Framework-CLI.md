@@ -1,6 +1,6 @@
 # rudrankriyam/Foundation-Models-Framework-CLI
 
-⭐ 67 · Swift · MIT · 推送 2026-07-06 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · [官网](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · 个人维护
+⭐ 67 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · [官网](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · 个人维护
 
 **在终端与脚本中调用 Apple Foundation Models 的 Swift CLI**
 
@@ -46,12 +46,12 @@ Swift 命令行工具 afm，面向在终端、脚本、本地服务器与 agent 
 ```mermaid
 xychart-beta
     title "rudrankriyam/Foundation-Models-Framework-CLI 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-10-26 67 → 2026-11-28 67（+0）
+2026-10-27 67 → 2026-11-29 67（+0）
 
 
 ---

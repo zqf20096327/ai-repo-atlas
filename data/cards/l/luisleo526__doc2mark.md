@@ -47,12 +47,12 @@ Python 库（3.10+），将 PDF、Word、Excel、PowerPoint、图片、HTML、�
 ```mermaid
 xychart-beta
     title "luisleo526/doc2mark 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-10-26 51 → 2026-11-28 51（+0）
+2026-10-27 51 → 2026-11-29 51（+0）
 
 
 ---

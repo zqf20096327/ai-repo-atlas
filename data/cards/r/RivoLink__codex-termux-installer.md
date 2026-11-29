@@ -1,6 +1,6 @@
 # RivoLink/codex-termux-installer
 
-⭐ 10 · Shell · MIT · 推送 2026-01-08 · [GitHub](https://github.com/RivoLink/codex-termux-installer) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-01-08 · [GitHub](https://github.com/RivoLink/codex-termux-installer) · 个人维护
 
 **一条命令在 Android/Termux 安装 OpenAI Codex CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RivoLink/codex-termux-installer 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-11-28"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-02", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-02 10 → 2026-11-28 10（+0）
+2026-11-02 10 → 2026-11-29 11（+1）
 
 
 ---

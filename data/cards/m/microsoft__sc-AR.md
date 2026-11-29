@@ -45,12 +45,12 @@ Microsoft 研究团队发布的论文配套代码库，实现 Adaptive Resamplin
 ```mermaid
 xychart-beta
     title "microsoft/sc-AR 星数(近 2 点)"
-    x-axis ["2026-10-25", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-11-29"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-25 14 → 2026-11-28 14（+0）
+2026-10-26 14 → 2026-11-29 14（+0）
 
 
 ---

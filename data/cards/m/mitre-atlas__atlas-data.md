@@ -1,6 +1,6 @@
 # mitre-atlas/atlas-data
 
-⭐ 210 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mitre-atlas/atlas-data) · [官网](https://atlas.mitre.org) · 组织维护
+⭐ 211 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mitre-atlas/atlas-data) · [官网](https://atlas.mitre.org) · 组织维护
 
 **MITRE ATLAS 数据仓库：AI 系统对抗 TTP 知识库的权威数据与工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mitre-atlas/atlas-data 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 202 --> 211
-    line [203, 206, 207, 208, 207, 208, 209, 210]
+    title "mitre-atlas/atlas-data 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 202 --> 212
+    line [203, 206, 207, 208, 207, 208, 209, 210, 211]
 ```
 
-2026-10-26 203 → 2026-11-28 210（+7）
+2026-10-27 203 → 2026-11-29 211（+8）
 
 
 ---

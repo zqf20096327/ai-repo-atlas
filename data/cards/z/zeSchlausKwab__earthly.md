@@ -1,6 +1,6 @@
 # zeSchlausKwab/earthly
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/zeSchlausKwab/earthly) · [官网](https://earthly.city) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zeSchlausKwab/earthly) · [官网](https://earthly.city) · 个人维护
 
 **基于 Nostr 的协作地图编辑器，含 AI 制图助手与离线能力**
 
@@ -46,12 +46,12 @@ Earthly.city 是运行于 Web 与 Android 的协作式地图编辑器：支持�
 ```mermaid
 xychart-beta
     title "zeSchlausKwab/earthly 星数(近 2 点)"
-    x-axis ["2026-10-25", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-11-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-25 15 → 2026-11-28 15（+0）
+2026-10-26 15 → 2026-11-29 15（+0）
 
 
 ---

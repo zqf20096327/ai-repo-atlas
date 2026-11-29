@@ -1,6 +1,6 @@
 # dmw-net/xiaomoAgent
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/dmw-net/xiaomoAgent) · [官网](https://github.com/dmw-net/xiaomoAgent/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/dmw-net/xiaomoAgent) · [官网](https://github.com/dmw-net/xiaomoAgent/releases/latest) · 个人维护 · 中文 README
 
 **Windows 本地优先陪伴型 AI Agent，支持长期记忆与主动对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dmw-net/xiaomoAgent 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 2 --> 5
     line [4, 3, 4, 3, 3]
 ```
 
-2026-10-26 4 → 2026-11-28 3（-1）
+2026-10-27 4 → 2026-11-29 3（-1）
 
 
 ---

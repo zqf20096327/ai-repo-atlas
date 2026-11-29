@@ -44,12 +44,12 @@ Myo armband 采集的表面肌电（EMG）数据集，覆盖休眠、屈曲、�
 ```mermaid
 xychart-beta
     title "aljazfrancic/myo-readings-dataset 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 21（+0）
 
 
 ---

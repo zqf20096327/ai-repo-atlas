@@ -1,6 +1,6 @@
 # LISK819129/OpenNPC
 
-⭐ 23 · C# · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/LISK819129/OpenNPC) · [官网](https://lisk819129.github.io/OpenNPC/) · 个人维护
+⭐ 24 · C# · NOASSERTION · 推送 2026-09-21 · [GitHub](https://github.com/LISK819129/OpenNPC) · [官网](https://lisk819129.github.io/OpenNPC/) · 个人维护
 
 **给游戏开发者的性格驱动 NPC 对话 AI 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LISK819129/OpenNPC 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 20, 23, 23]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 20, 23, 24]
 ```
 
-2026-10-26 20 → 2026-11-28 23（+3）
+2026-10-27 20 → 2026-11-29 24（+4）
 
 
 ---

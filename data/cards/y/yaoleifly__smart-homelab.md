@@ -1,6 +1,6 @@
 # yaoleifly/smart-homelab
 
-⭐ 46 · HTML · 推送 2026-03-20 · [GitHub](https://github.com/yaoleifly/smart-homelab) · 个人维护 · 中文 README
+⭐ 45 · HTML · 推送 2026-03-20 · [GitHub](https://github.com/yaoleifly/smart-homelab) · 个人维护 · 中文 README
 
 **为 OpenWrt 路由器提供自托管 AI 辅助监控仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yaoleifly/smart-homelab 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-11-28"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-19", "2026-11-29"]
+    y-axis "stars" 44 --> 47
+    line [46, 45]
 ```
 
-2026-11-19 46 → 2026-11-28 46（+0）
+2026-11-19 46 → 2026-11-29 45（-1）
 
 
 ---

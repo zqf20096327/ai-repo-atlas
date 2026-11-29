@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "douglasjunior/agent-remote-control 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-28"]
+    title "douglasjunior/agent-remote-control 星数(近 5 点)"
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-18", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 12
-    line [3, 6, 10, 11]
+    line [3, 6, 10, 11, 11]
 ```
 
-2026-11-01 3 → 2026-11-28 11（+8）
+2026-11-01 3 → 2026-11-29 11（+8）
 
 
 ---

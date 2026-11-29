@@ -1,6 +1,6 @@
 # SoundByGAIA/usta
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/SoundByGAIA/usta) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/SoundByGAIA/usta) · 组织维护
 
 **面向无编码者与小模型开发者的开源本地 AI 编码代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SoundByGAIA/usta 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-11-28"]
+    x-axis ["2026-11-02", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-02 3 → 2026-11-28 3（+0）
+2026-11-02 3 → 2026-11-29 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # asterisk-labs/geozl
 
-⭐ 11 · C · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/asterisk-labs/geozl) · [官网](http://asterisk.coop/geozl/) · 组织维护
+⭐ 10 · C · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/asterisk-labs/geozl) · [官网](http://asterisk.coop/geozl/) · 组织维护
 
 **面向地球观测数据的 OpenZL 地理空间编解码扩展**
 
@@ -45,12 +45,12 @@ GeoZL 在 OpenZL 基础上为地球观测数据添加空间预测、NoData 处�
 ```mermaid
 xychart-beta
     title "asterisk-labs/geozl 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-26 11 → 2026-11-28 11（+0）
+2026-11-26 11 → 2026-11-29 10（-1）
 
 
 ---

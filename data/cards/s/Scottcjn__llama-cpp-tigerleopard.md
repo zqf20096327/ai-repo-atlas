@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Scottcjn/llama-cpp-tigerleopard 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-11-28"]
+    title "Scottcjn/llama-cpp-tigerleopard 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-18", "2026-11-28", "2026-11-29"]
     y-axis "stars" 66 --> 71
-    line [70, 68, 67]
+    line [70, 68, 67, 67]
 ```
 
-2026-10-29 70 → 2026-11-28 67（-3）
+2026-10-29 70 → 2026-11-29 67（-3）
 
 
 ---

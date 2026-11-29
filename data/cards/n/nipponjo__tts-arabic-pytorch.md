@@ -1,6 +1,6 @@
 # nipponjo/tts-arabic-pytorch
 
-⭐ 146 · Jupyter Notebook · 推送 2025-12-13 · [GitHub](https://github.com/nipponjo/tts-arabic-pytorch) · 个人维护
+⭐ 147 · Jupyter Notebook · 推送 2025-12-13 · [GitHub](https://github.com/nipponjo/tts-arabic-pytorch) · 个人维护
 
 **阿拉伯语 TTS 模型库：Tacotron2/FastPitch 文本转语音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nipponjo/tts-arabic-pytorch 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-29"]
     y-axis "stars" 144 --> 148
-    line [145, 146, 147, 146, 146]
+    line [145, 146, 147, 146, 147]
 ```
 
-2026-10-26 145 → 2026-11-28 146（+1）
+2026-10-27 145 → 2026-11-29 147（+2）
 
 
 ---

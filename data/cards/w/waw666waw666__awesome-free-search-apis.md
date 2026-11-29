@@ -1,6 +1,6 @@
 # waw666waw666/awesome-free-search-apis
 
-⭐ 15 · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/waw666waw666/awesome-free-search-apis) · 个人维护 · 中文 README
+⭐ 15 · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/waw666waw666/awesome-free-search-apis) · 个人维护 · 中文 README
 
 **给无法联网的 AI 配免费搜索/抓取/嵌入 API 额度的清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "waw666waw666/awesome-free-search-apis 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
     y-axis "stars" 6 --> 16
     line [7, 10, 12, 15, 15]
 ```
 
-2026-11-23 7 → 2026-11-28 15（+8）
+2026-11-23 7 → 2026-11-29 15（+8）
 
 
 ---

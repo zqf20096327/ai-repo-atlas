@@ -1,6 +1,6 @@
 # vinzify/Agent-Session-Hub
 
-⭐ 11 · Rust · MIT · 推送 2026-11-10 · [GitHub](https://github.com/vinzify/Agent-Session-Hub) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-11-10 · [GitHub](https://github.com/vinzify/Agent-Session-Hub) · 个人维护
 
 **终端里查找、预览并恢复 AI 编码 CLI 会话历史的工具**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具，面向使用 Codex CLI、Claude Code、OpenCode 和 
 ```mermaid
 xychart-beta
     title "vinzify/Agent-Session-Hub 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-08", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-08 11 → 2026-11-28 11（+0）
+2026-11-08 11 → 2026-11-29 12（+1）
 
 
 ---

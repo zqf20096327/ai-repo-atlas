@@ -1,6 +1,6 @@
 # LintenAI/linten
 
-⭐ 244 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/LintenAI/linten) · [官网](https://linten.app) · 组织维护
+⭐ 245 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/LintenAI/linten) · [官网](https://linten.app) · 组织维护
 
 **自托管开源 AI 网关：统一 OpenAI 格式调用 100+ 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LintenAI/linten 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 239 --> 245
-    line [242, 240, 241, 242, 241, 242, 244]
+    title "LintenAI/linten 星数(近 8 点)"
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 239 --> 246
+    line [242, 240, 241, 242, 241, 242, 244, 245]
 ```
 
-2026-11-12 242 → 2026-11-28 244（+2）
+2026-11-12 242 → 2026-11-29 245（+3）
 
 
 ---

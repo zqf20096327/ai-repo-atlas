@@ -1,6 +1,6 @@
 # sonic160/dtr_digital_model_simulink
 
-⭐ 24 · MATLAB · MIT · 推送 2025-12-02 · [GitHub](https://github.com/sonic160/dtr_digital_model_simulink) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Simulink 机器人数字模型：仿真生成故障数据训练 AI 故障诊断模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

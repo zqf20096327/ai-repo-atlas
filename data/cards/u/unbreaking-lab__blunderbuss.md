@@ -1,6 +1,6 @@
 # unbreaking-lab/blunderbuss
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/unbreaking-lab/blunderbuss) · [官网](https://unbreakinglab.org/project/blunderbuss) · 个人维护
+⭐ 6 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/unbreaking-lab/blunderbuss) · [官网](https://unbreakinglab.org/project/blunderbuss) · 个人维护
 
 **面向开发者的安全约束型 LLM 编码任务执行器**
 
@@ -40,6 +40,18 @@ Rust 编写的 LLM 编码 harness：用户在 blunderbuss.local.md 中以 markdo
 > L9: `blunderbuss` is a coding harness that acknowledges LLMs are dangerous, not just because they often take unexpected 
 > L22: - **Vendor agnostic:** `blunderbuss` is built on the `genai` crate, and so allows you to use any provider/model you
 > L56: - **`model`:** Specifies the model to use for this task, with a provider specified before the `::`. Full reference 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "unbreaking-lab/blunderbuss 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-28 5 → 2026-11-29 6（+1）
 
 
 ---

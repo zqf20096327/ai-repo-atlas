@@ -1,6 +1,6 @@
 # houtini-ai/houtini-lm
 
-⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/houtini-ai/houtini-lm) · [官网](https://houtini.com/how-to-cut-your-claude-code-bill-with-houtini-lm/) · 个人维护
+⭐ 123 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/houtini-ai/houtini-lm) · [官网](https://houtini.com/how-to-cut-your-claude-code-bill-with-houtini-lm/) · 个人维护
 
 **MCP 服务器：把 Claude Code 的有界任务分流给本地或云端 LLM**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "houtini-ai/houtini-lm 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "houtini-ai/houtini-lm 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 120 --> 124
-    line [121, 122, 123]
+    line [121, 122, 123, 123]
 ```
 
-2026-10-26 121 → 2026-11-28 123（+2）
+2026-10-27 121 → 2026-11-29 123（+2）
 
 
 ---

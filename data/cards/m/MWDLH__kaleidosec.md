@@ -45,13 +45,13 @@ Kaleidosec 不提供扫描器或 payload 生成，注入的是一套决策协议
 
 ```mermaid
 xychart-beta
-    title "MWDLH/kaleidosec 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    title "MWDLH/kaleidosec 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-11-28 26（+1）
+2026-11-26 25 → 2026-11-29 26（+1）
 
 
 ---

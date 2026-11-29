@@ -40,6 +40,18 @@
 > L10: An intelligent system monitoring agent that uses NetData for metrics collection and AI to analyze alerts and recomm
 > L61: - **AI-Powered Remediation** - Uses LLMs to analyze alerts and recommend actions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goshops-com/opsagent 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `481bebf268bb` · [字段定义](../../DATASET.md)*

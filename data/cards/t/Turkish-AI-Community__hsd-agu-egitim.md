@@ -1,6 +1,6 @@
 # Turkish-AI-Community/hsd-agu-egitim
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Turkish-AI-Community/hsd-agu-egitim) · [官网](https://kredi-pusula.onrender.com/) · 组织维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Turkish-AI-Community/hsd-agu-egitim) · [官网](https://kredi-pusula.onrender.com/) · 组织维护
 
 **3周 ML/MLOps/GenAI 训练营课程与项目文档（KrediPusula）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Turkish-AI-Community/hsd-agu-egitim 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-10-26 33 → 2026-11-28 33（+0）
+2026-10-27 33 → 2026-11-29 34（+1）
 
 
 ---

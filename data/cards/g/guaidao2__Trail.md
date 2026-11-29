@@ -42,6 +42,18 @@
 > L11: Trail puts planning, execution, human oversight, evidence, and replay in one auditable workspace: onboard a host an
 > L46: - 🤖 **Agentic execution** translates natural-language intent into governed, auditable security actions.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guaidao2/Trail 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e5300aa54dc3` · [字段定义](../../DATASET.md)*

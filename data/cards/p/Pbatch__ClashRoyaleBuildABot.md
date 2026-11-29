@@ -1,6 +1,6 @@
 # Pbatch/ClashRoyaleBuildABot
 
-⭐ 394 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Pbatch/ClashRoyaleBuildABot) · 组织维护
+⭐ 395 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Pbatch/ClashRoyaleBuildABot) · [官网](https://pbatch.github.io/ClashRoyaleBuildABot/) · 组织维护
 
 **为玩 Clash Royale 制作机器人的开发平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pbatch/ClashRoyaleBuildABot 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 374 --> 395
-    line [376, 375, 381, 382, 383, 387, 388, 389, 391, 392, 394]
+    title "Pbatch/ClashRoyaleBuildABot 星数(近 12 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 373 --> 397
+    line [376, 375, 381, 382, 383, 387, 388, 389, 391, 392, 394, 395]
 ```
 
-2026-10-26 376 → 2026-11-28 394（+18）
+2026-10-27 376 → 2026-11-29 395（+19）
 
 
 ---

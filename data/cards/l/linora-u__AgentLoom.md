@@ -1,6 +1,6 @@
 # linora-u/AgentLoom
 
-⭐ 168 · Python · 推送 2026-11-13 · [GitHub](https://github.com/linora-u/AgentLoom) · [官网](https://github.com/linora-u/AgentLoom#readme) · 个人维护 · 中文 README
+⭐ 168 · Python · 推送 2026-11-28 · [GitHub](https://github.com/linora-u/AgentLoom) · [官网](https://github.com/linora-u/AgentLoom#readme) · 个人维护 · 中文 README
 
 **面向多智能体应用开发的 YAML 工作流编排框架**
 
@@ -46,12 +46,12 @@ AgentLoom 以'带执行契约的应用'方式构建多智能体系统：用 YAML
 ```mermaid
 xychart-beta
     title "linora-u/AgentLoom 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
     y-axis "stars" 167 --> 170
     line [169, 168, 168]
 ```
 
-2026-10-26 169 → 2026-11-28 168（-1）
+2026-10-27 169 → 2026-11-29 168（-1）
 
 
 ---

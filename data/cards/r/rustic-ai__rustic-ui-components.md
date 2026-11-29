@@ -1,6 +1,6 @@
 # rustic-ai/rustic-ui-components
 
-⭐ 71 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/rustic-ai/rustic-ui-components) · [官网](https://rustic-ai.github.io/rustic-ui-components/) · 组织维护
+⭐ 71 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rustic-ai/rustic-ui-components) · [官网](https://rustic-ai.github.io/rustic-ui-components/) · 组织维护
 
 **构建多模态对话界面的 React 组件库**
 
@@ -44,12 +44,12 @@ Rustic AI 的 UI 组件库：提供一组可复用的 React 组件，用于构�
 ```mermaid
 xychart-beta
     title "rustic-ai/rustic-ui-components 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-10-26 71 → 2026-11-28 71（+0）
+2026-10-27 71 → 2026-11-29 71（+0）
 
 
 ---

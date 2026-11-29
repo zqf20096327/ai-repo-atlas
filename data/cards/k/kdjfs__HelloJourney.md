@@ -1,6 +1,6 @@
 # kdjfs/HelloJourney
 
-⭐ 26 · Java · GPL-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/kdjfs/HelloJourney) · 个人维护 · 中文 README
+⭐ 41 · Java · GPL-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/kdjfs/HelloJourney) · 个人维护 · 中文 README
 
 **面向旅行者的 AI 行程规划工作台：生成可验证可编辑的行程**
 
@@ -40,6 +40,18 @@ HelloJourney 是一个全栈 AI 旅行规划平台，将目的地、预算和偏
 > L7: **HelloJourney** 是一个可验证、可编辑、可局部重新规划、可撤销的 AI Travel Workspace。系统通过原生 Tool Calling 调用地图与天气能力，用结构化输出和 Review Agent 约束行程
 > L13: - **AI itinerary planning** with multi-provider LLM support and context-aware follow-up chat.
 > L14: - **Agentic pipeline**: native tool calling, structured JSON output, and a Review Agent that blocks invalid plans.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kdjfs/HelloJourney 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 25 --> 42
+    line [26, 41]
+```
+
+2026-11-28 26 → 2026-11-29 41（+15）
 
 
 ---

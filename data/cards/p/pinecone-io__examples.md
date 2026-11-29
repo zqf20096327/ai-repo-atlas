@@ -1,6 +1,6 @@
 # pinecone-io/examples
 
-⭐ 3,047 · Jupyter Notebook · MIT · 推送 2026-10-23 · [GitHub](https://github.com/pinecone-io/examples) · [官网](https://docs.pinecone.io) · 组织维护
+⭐ 3,046 · Jupyter Notebook · MIT · 推送 2026-10-23 · [GitHub](https://github.com/pinecone-io/examples) · [官网](https://docs.pinecone.io) · 组织维护
 
 **Pinecone 向量数据库的示例应用与 Jupyter Notebook 合集**
 
@@ -45,13 +45,13 @@ Pinecone 官方维护的示例仓库，分两类内容：./docs 下由 Pinecone 
 
 ```mermaid
 xychart-beta
-    title "pinecone-io/examples 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-11", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 3046 --> 3052
-    line [3049, 3050, 3051, 3049, 3050, 3047, 3047]
+    title "pinecone-io/examples 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-11", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 3045 --> 3052
+    line [3050, 3051, 3049, 3050, 3047, 3046]
 ```
 
-2026-10-26 3,049 → 2026-11-28 3,047（-2）
+2026-10-27 3,050 → 2026-11-29 3,046（-4）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ModelTC/ComfyUI-Lightx2vWrapper 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-28"]
+    title "ModelTC/ComfyUI-Lightx2vWrapper 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-29"]
     y-axis "stars" 94 --> 97
-    line [95, 96, 95, 95]
+    line [96, 95, 95]
 ```
 
-2026-10-26 95 → 2026-11-28 95（+0）
+2026-10-27 96 → 2026-11-29 95（-1）
 
 
 ---

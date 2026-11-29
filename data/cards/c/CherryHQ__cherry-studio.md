@@ -1,10 +1,10 @@
 # CherryHQ/cherry-studio
 
-⭐ 53,934 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/CherryHQ/cherry-studio) · [官网](https://cherryai.com) · 组织维护 · 中文 README
+⭐ 53,943 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CherryHQ/cherry-studio) · [官网](https://cherryai.com) · 组织维护 · 中文 README
 
-**面向个人与团队的桌面 AI 工作台：聚合模型、Agent 与知识库**
+**面向个人与团队的多模型 AI 桌面工作台**
 
-跨 Windows/macOS/Linux 的 AI 桌面客户端：在统一界面内连接云端与本地模型进行多模型对话、构建本地知识库（支持 PDF/Office/OCR 文档处理）、生成与编辑图像、翻译与联网搜索，并创建带指令、工具权限与工作区的 Agent，可运行定时任务、接入消息平台，通过 Skills 与 MCP 服务器扩展能力。提供本地存储与 WebDAV 备份；部分功能需 API 凭据或下载模型。另有 iOS/Android 移动端及面向企业的企业版。
+Cherry Studio 是覆盖 Windows、macOS、Linux 的 AI 桌面客户端，提供移动端 iOS/Android 版本。功能包括：多模型对话与对比、创建带工具权限与工作区的 Agent、通过 MCP 与 Skills 扩展能力、本地知识库构建（支持 PDF/Office/图片并含 OCR）、图像生成、翻译、网页搜索、语音识别与合成。数据可留在本地并支持 WebDAV 备份。部分功能需自行配置 API 凭据或下载模型；另有面向团队的商业授权与企业版。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 多模型对话与助手对比，支持 OpenAI/Anthropic/Gemini 等云服务
-- 通过 Ollama 与 LM Studio 使用本地模型
-- 本地知识库构建，支持 PDF/Office/OCR 文档处理
-- Agent 支持文件操作、命令执行、浏览器与计算机自动化，可经 MCP 扩展
+- 创建带指令、工作区、模型与工具权限的 Agent，支持定时任务与消息平台 Channels
+- 云服务商 API 与 Ollama、LM Studio 本地模型均可接入
+- 本地知识库：文件/文件夹/网页，含 OCR 与文档处理
+- 本地与 WebDAV 备份，数据保留在本机
 
 ## 适用场景
 
-- 在一个客户端里同时使用多家云模型和本地模型
-- 把本地文档建成知识库供对话和 Agent 检索
-- 创建自动化 Agent 处理文件、网页与多步任务
-- 配置 API Gateway 让其他应用接入已配置的模型
+- 在一个客户端里同时使用多家云模型和本地模型对话
+- 搭建本地知识库并让 Agent 基于文档工作
+- 通过 MCP 与 Skills 扩展 Agent 工具能力
+- 翻译、图像生成、语音听写等日常 AI 任务
 
 ## 场景标签
 
-`AI 助手` `RAG` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `RAG` `图像生成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L25: Cherry Studio is an AI workstation for Windows, macOS, and Linux. Chat with multiple models, work with agents, buil
-> L68: - ☁️ Connect OpenAI, Anthropic, Gemini, and other cloud providers, or add custom compatible services.
-> L127: Cherry Studio Enterprise Edition brings centralized model management, shared knowledge bases, employee access cont
+> L61: - 🤖 Create agents with their own instructions, workspaces, models, and tool permissions.
+> L63: - 🔌 Extend capabilities with Skills and MCP (Model Context Protocol) servers.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CherryHQ/cherry-studio 星数(近 27 点)"
-    x-axis ["2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 52849 --> 54032
-    line [52947, 52967, 52999, 53031, 53052, 53086, 53127, 53160, 52947, 53342, 53402, 53436, 53459, 53489, 53515, 53542, 53567, 53598, 53631, 53662, 53700, 53723, 53752, 53792, 53879, 53907, 53934]
+    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 52848 --> 54042
+    line [52967, 52999, 53031, 53052, 53086, 53127, 53160, 52947, 53342, 53402, 53436, 53459, 53489, 53515, 53542, 53567, 53598, 53631, 53662, 53700, 53723, 53752, 53792, 53879, 53907, 53934, 53943]
 ```
 
-2026-10-25 52,947 → 2026-11-28 53,934（+987）
+2026-10-26 52,967 → 2026-11-29 53,943（+976）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `09c890a1917d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4dfdbfb0f2c0` · [字段定义](../../DATASET.md)*

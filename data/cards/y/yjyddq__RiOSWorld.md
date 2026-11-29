@@ -1,6 +1,6 @@
 # yjyddq/RiOSWorld
 
-⭐ 126 · HTML · 推送 2025-12-02 · [GitHub](https://github.com/yjyddq/RiOSWorld) · [官网](https://yjyddq.github.io/RiOSWorld.github.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **评测多模态计算机使用 agent 风险的基准（NeurIPS'25）**
 

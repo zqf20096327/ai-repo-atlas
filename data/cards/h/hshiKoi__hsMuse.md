@@ -1,6 +1,6 @@
 # hshiKoi/hsMuse
 
-⭐ 10 · 推送 2026-11-27 · [GitHub](https://github.com/hshiKoi/hsMuse) · [官网](https://www.patreon.com/c/hshiKoi) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-11-28 · [GitHub](https://github.com/hshiKoi/hsMuse) · [官网](https://www.patreon.com/c/hshiKoi) · 个人维护 · 中文 README
 
 **零显存本地 AI 绘画提示词生成与 Tag 清洗工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hshiKoi/hsMuse 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 6, 10]
+    title "hshiKoi/hsMuse 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 19
+    line [4, 5, 6, 10, 18]
 ```
 
-2026-11-25 4 → 2026-11-28 10（+6）
+2026-11-25 4 → 2026-11-29 18（+14）
 
 
 ---

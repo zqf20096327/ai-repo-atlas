@@ -1,6 +1,6 @@
 # s0cks/tev1-datapoint-extractor
 
-⭐ 3 · Go · 推送 2026-10-20 · [GitHub](https://github.com/s0cks/tev1-datapoint-extractor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将散文段落分类为数据点类型的 Go CLI 工具**
 

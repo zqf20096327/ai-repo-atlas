@@ -1,6 +1,6 @@
 # Fleey/deepseek-harness-trae
 
-⭐ 4 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/Fleey/deepseek-harness-trae) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 接入 Trae 企业版模型的插件**
 

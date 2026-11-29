@@ -1,6 +1,6 @@
 # honestDS/MonoLight
 
-⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/honestDS/MonoLight) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/honestDS/MonoLight) · 组织维护 · 中文 README
 
 **自托管 AI 助手运行时：执行命令/编辑文件并带执行前安全审计**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "honestDS/MonoLight 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28"]
+    title "honestDS/MonoLight 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 10 --> 26
-    line [11, 19, 21, 22, 23, 24, 25]
+    line [11, 19, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-08 11 → 2026-11-28 25（+14）
+2026-11-08 11 → 2026-11-29 25（+14）
 
 
 ---

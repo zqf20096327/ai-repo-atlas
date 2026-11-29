@@ -1,10 +1,10 @@
 # jackson-cmd/risk-aware-trading-agents
 
-⭐ 484 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jackson-cmd/risk-aware-trading-agents) · [官网](https://jackson-cmd.github.io/risk-aware-trading-agents/) · 个人维护 · 中文 README
+⭐ 497 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jackson-cmd/risk-aware-trading-agents) · [官网](https://jackson-cmd.github.io/risk-aware-trading-agents/) · 个人维护 · 中文 README
 
-**面向美股交易者的风险感知 LLM 交易智能体与回测基准**
+**面向美股个人交易与研究的 LLM 交易智能体及防未来函数回测基准**
 
-一个双重用途的 Python 包：既是 LLM 交易智能体公开基准（rta-bench-1 排行榜），也是一组美股交易 AI 智能体。基准侧提供 2020/2022/2026 三个冻结市场（价格、VIX、按发布分钟回放的新闻）、盲测模式与防未来函数检查；交易侧包含四类 agent 检查市场、日历、公司与新闻，确定性风控最终决定每笔订单，默认纸质交易、实盘需三次显式开关。支持 CLI、仪表盘、MCP 接入 Claude 等助手、Python API 四种使用方式，英文与中文双语，10 家券商。
+提供两部分功能：一是防偷看的新闻回测——每条新闻按发布分钟重放、订单按次日开盘成交，附三个冻结市场（2020、2022、2026）的价格/VIX/新闻点位数据与每次运行的 look-ahead 检查，结果公开为 rta-bench-1 排行榜；二是一组美股交易智能体，检查宏观日历、VIX 与交叉验证的新闻后下单，带 30% 现金下限与确定性风控，默认纸面交易，实盘需三次显式开关。通过 dashboard、CLI、MCP server 与 Python 四种方式使用，新闻数据需自备（许可原因不随包分发）。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 新闻按发布分钟回放、次日开盘成交的防未来函数回测，每次运行带 look-ahead 检查
-- 公开 LLM 交易智能体排行榜 rta-bench-1，覆盖 2020/2022/2026 三个冻结市场
-- 四类 agent + 确定性风控的组合：VIX 市况、FOMC/CPI 日历、30% 现金下限、交叉验证新闻
-- 通过 MCP 接入 Claude/Codex/Gemini，用自然语言描述策略由 AI 写码回测
+- 新闻按发布分钟重放的回测与逐次 look-ahead 检查
+- 三个冻结市场数据集（2020 股灾、2022 熊市、2026）供研究复现
+- MCP server 与 Claude Desktop 扩展（.mcpb）一键接入
+- 默认纸面交易，风控由确定性 risk manager 终审
 
 ## 适用场景
 
-- 在不能偷看未来的新闻回测中验证美股策略
-- 研究并复现 LLM 交易智能体的表现并提交排行榜
-- 先做纸质交易、每日与 SPY 对比后再考虑实盘
-- 通过 Claude 等 MCP 客户端用自然语言测试自己的策略
+- 用自备新闻源做不含未来函数的美股策略回测
+- 向公开 LLM 交易智能体排行榜提交并复现实验
+- 多策略并行纸面交易并每日对照 SPY 排名
+- 用 Claude/Codex/Gemini 以自然语言描述策略并生成回测代码
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`模型评测` `金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: Risk-Aware Trading Agents · 风险感知交易智能体: a benchmark and leaderboard for LLM trading agents with news replayed by the 
+> L5: Most news backtests join headlines to prices by calendar date, so a headline published after the close is traded at 
 > L7: **The same package is also a set of AI trading agents for US stocks that check the macro calendar, the fear index an
-> L89: Most trading bots either chase every signal or need a quant team to configure. This one follows a simple, explainab
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jackson-cmd/risk-aware-trading-agents 星数(近 15 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 0 --> 528
-    line [44, 108, 121, 147, 203, 225, 242, 286, 342, 368, 424, 471, 480, 483, 484]
+    title "jackson-cmd/risk-aware-trading-agents 星数(近 16 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 542
+    line [44, 108, 121, 147, 203, 225, 242, 286, 342, 368, 424, 471, 480, 483, 484, 497]
 ```
 
-2026-11-12 44 → 2026-11-28 484（+440）
+2026-11-12 44 → 2026-11-29 497（+453）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `f54255b81a40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `269ce6365e3b` · [字段定义](../../DATASET.md)*

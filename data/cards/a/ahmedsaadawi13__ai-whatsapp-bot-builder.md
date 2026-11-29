@@ -1,6 +1,6 @@
 # ahmedsaadawi13/ai-whatsapp-bot-builder
 
-⭐ 10 · PHP · 推送 2026-10-17 · [GitHub](https://github.com/ahmedsaadawi13/ai-whatsapp-bot-builder) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多租户 SaaS 平台：为商家构建知识库驱动的 WhatsApp AI 客服机器人**
 

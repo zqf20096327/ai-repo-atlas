@@ -1,6 +1,6 @@
 # adhikasp/mcp-client-cli
 
-⭐ 675 · Python · MIT · 推送 2025-12-02 · [GitHub](https://github.com/adhikasp/mcp-client-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端里运行 LLM 提示词并连接 MCP 服务器的 CLI 客户端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

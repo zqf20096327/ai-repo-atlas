@@ -1,6 +1,6 @@
 # rryam/LumoKit
 
-⭐ 130 · Swift · MIT · 推送 2026-08-31 · [GitHub](https://github.com/rryam/LumoKit) · 个人维护 · 中文 README
+⭐ 130 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rryam/LumoKit) · 个人维护 · 中文 README
 
 **Swift 端上 RAG 管线库：文档解析→分块→向量索引→语义搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rryam/LumoKit 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
     y-axis "stars" 129 --> 132
     line [131, 130, 130]
 ```
 
-2026-10-26 131 → 2026-11-28 130（-1）
+2026-10-27 131 → 2026-11-29 130（-1）
 
 
 ---

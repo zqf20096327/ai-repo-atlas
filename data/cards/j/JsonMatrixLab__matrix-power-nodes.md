@@ -1,6 +1,6 @@
 # JsonMatrixLab/matrix-power-nodes
 
-⭐ 22 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/JsonMatrixLab/matrix-power-nodes) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/JsonMatrixLab/matrix-power-nodes) · 组织维护
 
 **ComfyUI 自定义节点包：通过 WaveSpeed 生成 25 镜头 AI 图像数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JsonMatrixLab/matrix-power-nodes 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-11", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 19 --> 23
-    line [21, 20, 21, 22, 22]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-11", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 19 --> 24
+    line [21, 20, 21, 22, 23]
 ```
 
-2026-10-26 21 → 2026-11-28 22（+1）
+2026-10-27 21 → 2026-11-29 23（+2）
 
 
 ---

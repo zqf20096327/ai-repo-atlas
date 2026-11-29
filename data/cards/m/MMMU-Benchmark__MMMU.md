@@ -1,6 +1,6 @@
 # MMMU-Benchmark/MMMU
 
-⭐ 601 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/MMMU-Benchmark/MMMU) · [官网](https://mmmu-benchmark.github.io/) · 组织维护 · 中文 README
+⭐ 603 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/MMMU-Benchmark/MMMU) · [官网](https://mmmu-benchmark.github.io/) · 组织维护 · 中文 README
 
 **多模态模型的多学科理解与推理评测基准（MMMU/MMMU-Pro）**
 
@@ -44,13 +44,13 @@ MMMU 及其加强版 MMMU-Pro 的官方评测代码仓库，配套 Hugging Face 
 
 ```mermaid
 xychart-beta
-    title "MMMU-Benchmark/MMMU 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 598 --> 603
-    line [599, 600, 599, 600, 601, 602, 601, 601]
+    title "MMMU-Benchmark/MMMU 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 598 --> 604
+    line [600, 599, 600, 601, 602, 601, 603]
 ```
 
-2026-10-26 599 → 2026-11-28 601（+2）
+2026-10-27 600 → 2026-11-29 603（+3）
 
 
 ---

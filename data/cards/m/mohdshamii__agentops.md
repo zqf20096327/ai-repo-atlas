@@ -1,6 +1,6 @@
 # mohdshamii/agentops
 
-⭐ 10 · Python · 推送 2026-10-24 · [GitHub](https://github.com/mohdshamii/agentops) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **探索 Agent 架构的个人项目：多步推理、工具执行与向量记忆**
 

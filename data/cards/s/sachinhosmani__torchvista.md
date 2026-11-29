@@ -1,6 +1,6 @@
 # sachinhosmani/torchvista
 
-⭐ 770 · Python · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/sachinhosmani/torchvista) · [官网](https://sachinhosmani.github.io/torchvista/) · 个人维护
+⭐ 771 · Python · GPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/sachinhosmani/torchvista) · [官网](https://sachinhosmani.github.io/torchvista/) · 个人维护
 
 **给 PyTorch 开发者的 notebook 前向传播交互可视化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sachinhosmani/torchvista 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 766 --> 771
-    line [767, 768, 767, 769, 768, 769, 770, 770]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 766 --> 772
+    line [767, 768, 767, 769, 768, 769, 770, 771]
 ```
 
-2026-10-26 767 → 2026-11-28 770（+3）
+2026-10-27 767 → 2026-11-29 771（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # stateful-y/kedro-dagster
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/stateful-y/kedro-dagster) · [官网](https://kedro-dagster.readthedocs.io/) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/stateful-y/kedro-dagster) · [官网](https://kedro-dagster.readthedocs.io/) · 组织维护
 
 **将 Kedro 数据科学流水线接入 Dagster 编排的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stateful-y/kedro-dagster 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-26 24 → 2026-11-28 24（+0）
+2026-10-27 24 → 2026-11-29 24（+0）
 
 
 ---

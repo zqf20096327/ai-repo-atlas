@@ -1,6 +1,6 @@
 # Noullama/noullama
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Noullama/noullama) · [官网](https://noullama.dev) · 个人维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Noullama/noullama) · [官网](https://noullama.dev) · 个人维护
 
 **在本地运行决策模型的工作台与 API**
 
@@ -40,6 +40,18 @@
 > L6:  A local workbench and API for decision models using llama.cpp
 > L13: - serves them to your own code through a **local API** and a **Python client**
 > L16: Linux x86-64 only, in early beta.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Noullama/noullama 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
 
 
 ---

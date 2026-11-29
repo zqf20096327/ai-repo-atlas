@@ -1,6 +1,6 @@
 # seven0x16/chalklee
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/seven0x16/chalklee) · [官网](https://www.chalklee.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/seven0x16/chalklee) · [官网](https://www.chalklee.com) · 个人维护 · 中文 README
 
 **给老师用的开源本地题库与备课桌面工具**
 
@@ -41,6 +41,18 @@
 > L3:  开源的本地题库与备课工具 ——把电脑里的 PDF 和 Word 变成可编辑、可搜题、可交给 AI 直接修改的试卷与讲义。
 > L84: |**接入模型服务**|原稿转换、ChalkLee AI 对话|DeepSeek、Kimi、智谱、阿里云百炼、火山方舟、MiniMax、硅基流动、OpenRouter、OpenAI、Anthropic、Gemini、Ollama 
 > L86: |**在 AI 应用里使用 ChalkLee（MCP）**|原稿转换、改题、组卷等|WorkBuddy、豆包工作、千问办公、Codex，以及 Cursor、Cherry Studio、Trae 等支持 MCP 的应用|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seven0x16/chalklee 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhenhanchen1-cyber/minimax-h3-nvidia-uncensored
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/zhenhanchen1-cyber/minimax-h3-nvidia-uncensored) · [官网](https://gitcode.com/nxxwjbl/minimax-h3-ascend-uncensored) · 个人维护 · 中文 README
+⭐ 24 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/zhenhanchen1-cyber/minimax-h3-nvidia-uncensored) · [官网](https://gitcode.com/nxxwjbl/minimax-h3-ascend-uncensored) · 个人维护 · 中文 README
 
 **MiniMax-H3 视频模型在 NVIDIA 卡（8GB 显存起）的本地部署脚本与工作流包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhenhanchen1-cyber/minimax-h3-nvidia-uncensored 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 8 --> 24
-    line [9, 10, 11, 9, 14, 15, 16, 17, 18, 19, 22, 23, 23]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 8 --> 25
+    line [9, 10, 11, 9, 14, 15, 16, 17, 18, 19, 22, 23, 24]
 ```
 
-2026-10-26 9 → 2026-11-28 23（+14）
+2026-10-27 9 → 2026-11-29 24（+15）
 
 
 ---

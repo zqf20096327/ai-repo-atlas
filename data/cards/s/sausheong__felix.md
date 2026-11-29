@@ -1,6 +1,6 @@
 # sausheong/felix
 
-⭐ 52 · Go · 推送 2026-08-03 · [GitHub](https://github.com/sausheong/felix) · 个人维护
+⭐ 53 · Go · 推送 2026-08-03 · [GitHub](https://github.com/sausheong/felix) · 个人维护
 
 **自托管单二进制 AI agent 网关，多 LLM 接入与本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sausheong/felix 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-12", "2026-11-28"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-12", "2026-11-29"]
+    y-axis "stars" 49 --> 54
+    line [50, 51, 52, 53]
 ```
 
-2026-10-26 50 → 2026-11-28 52（+2）
+2026-10-27 50 → 2026-11-29 53（+3）
 
 
 ---

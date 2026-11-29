@@ -1,10 +1,10 @@
 # selimfirat/pysad
 
-⭐ 322 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
+⭐ 322 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护 · 中文 README
 
-**给开发者的 Python 流式异常检测库：50+ 在线检测器逐点打分**
+**面向 Python 流式异常检测的在线检测器算法库**
 
-PySAD 是流式异常检测库：数据点到达时逐点学习与打分（fit_partial/score_partial），覆盖多元与单变量数据流，内置 LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等 50+ 已发表算法，10 个漂移监测器，以及 conformal/SPOT 等校准器把任意分数归一到 [0,1] 并配阈值过滤产生告警。提供 prequential 评估工具、管道组合（|、&）与 LODA 特征归因。支持 Python 3.11-3.14，核心检测器为纯 NumPy/SciPy 实现，无需 JVM；MCP server 与 Rust 内核为可选组件。
+PySAD 提供 50+ 种多变量与单变量流式异常检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），每个数据点到达时即评分并增量学习，配合保形校准器、阈值过滤器输出告警，内置 10 种漂移监测器与 prequential 评估工具（AUROC/AUPR）。核心用纯 NumPy/SciPy 实现，无需 JVM；带 pysad-live CLI 与 MCP 服务器，可通过适配器接入 PyOD、River、scikit-learn、CapyMoa 生态。目标用户是处理实时数据流的开发者与科研人员。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ PySAD 是流式异常检测库：数据点到达时逐点学习与打分（fit_p
 
 ## 能力要点
 
-- 50+ 在线检测器覆盖统计、森林/草图、子序列、图等类别
-- Conformal/SPOT/高斯尾校准器统一分数尺度并生成告警
-- prequential 评估与流回放器，支持 ODDS/NAB 等标注数据集
-- 提供 MCP server（pysad[mcp]）暴露检测器与漂移监测
+- 50+ 在线检测器覆盖统计、森林/草图、子序列、图等方法类别
+- 保形/极值/高斯尾校准器将任意原始分数归一到 [0,1] 并触发告警
+- 用 | 与 & 组合预处理、检测、校准的管道语法，LODA.explain_partial 提供特征归因
+- 通过 PySADToRiverAdapter 等适配器接入 River、scikit-learn、CapyMoa、PyOD
 
 ## 适用场景
 
-- 对传感器或日志数据流逐点检测异常并触发告警
-- 处理存在概念漂移的持续数据流监控
-- 欺诈检测与入侵检测等流式场景的实验与评估
-- 通过 MCP 客户端调用异常检测器做分析
+- 对传感器或指标数据流逐点做在线异常评分与告警
+- 检测欺诈、入侵等带概念漂移的流式场景
+- 在 17 个 ODDS 数据集与 58 条 NAB 序列上做 prequential 基准评估
+- 把已有 PyOD 批量检测器包装为滑窗在线模型
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:机器学习/异常检测
 
 ## 证据(README 行号)
 
 > L7:  Streaming anomaly detection in Python for multivariate and univariate data streams.
-> L8:  PySAD scores and learns from each point as it arrives, with calibrated alerts, drift handling, and prequential eval
-> L51: Every detector learns from and scores one point at a time with `fit_partial`, `score_partial` and `fit_score_partia
+> L53: Every detector learns from and scores one point at a time with `fit_partial`, `score_partial` and `fit_score_partia
+> L57: Covers multivariate and univariate streams: robust/seasonal statistics (`MAD`, `SeasonalHybridESD`, `FluxEV`), fore
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "selimfirat/pysad 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-29"]
     y-axis "stars" 313 --> 323
     line [314, 315, 314, 318, 319, 320, 321, 322, 321, 322, 322]
 ```
 
-2026-10-26 314 → 2026-11-28 322（+8）
+2026-10-27 314 → 2026-11-29 322（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `10df2d73df6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4716dc2e52d0` · [字段定义](../../DATASET.md)*

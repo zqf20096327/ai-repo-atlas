@@ -40,6 +40,18 @@
 > L14: Overtime is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their
 > L49: - **Everything else you'd expect.** A computer and browser for every agent, memory, schedules, approvals, integrati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dim-pan/overtime 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3562481456ac` · [字段定义](../../DATASET.md)*

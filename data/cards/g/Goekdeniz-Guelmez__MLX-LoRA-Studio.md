@@ -1,6 +1,6 @@
 # Goekdeniz-Guelmez/MLX-LoRA-Studio
 
-⭐ 294 · Swift · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Goekdeniz-Guelmez/MLX-LoRA-Studio) · [官网](https://goekdeniz-guelmez.github.io/MLX-LoRA-Studio/) · 个人维护
+⭐ 295 · Swift · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Goekdeniz-Guelmez/MLX-LoRA-Studio) · [官网](https://goekdeniz-guelmez.github.io/MLX-LoRA-Studio/) · 个人维护
 
 **Apple Silicon 上的本地 Mac 应用：图形化 LLM 微调训练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Goekdeniz-Guelmez/MLX-LoRA-Studio 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-23", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 280 --> 295
-    line [281, 282, 284, 281, 287, 289, 290, 291, 293, 294]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 280 --> 296
+    line [282, 284, 281, 287, 289, 290, 291, 293, 294, 295]
 ```
 
-2026-10-26 281 → 2026-11-28 294（+13）
+2026-10-27 282 → 2026-11-29 295（+13）
 
 
 ---

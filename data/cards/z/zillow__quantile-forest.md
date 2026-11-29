@@ -1,6 +1,6 @@
 # zillow/quantile-forest
 
-⭐ 257 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/zillow/quantile-forest) · [官网](https://zillow.github.io/quantile-forest/) · 组织维护
+⭐ 257 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/zillow/quantile-forest) · [官网](https://zillow.github.io/quantile-forest/) · 组织维护
 
 **给数据科学家的分位数回归森林库：预测区间与不确定性估计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zillow/quantile-forest 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-29"]
     y-axis "stars" 254 --> 258
     line [255, 256, 257, 257]
 ```
 
-2026-10-26 255 → 2026-11-28 257（+2）
+2026-10-27 255 → 2026-11-29 257（+2）
 
 
 ---

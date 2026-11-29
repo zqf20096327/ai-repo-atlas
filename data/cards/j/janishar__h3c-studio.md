@@ -1,6 +1,6 @@
 # janishar/h3c-studio
 
-⭐ 21 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/janishar/h3c-studio) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/janishar/h3c-studio) · 个人维护
 
 **在 Apple Silicon 上本地驱动 h3.c 生成 MiniMax-H3 视频音频的 Web 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "janishar/h3c-studio 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 15 --> 22
-    line [16, 18, 19, 20, 21, 21]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 15 --> 23
+    line [16, 18, 19, 20, 21, 22]
 ```
 
-2026-10-26 16 → 2026-11-28 21（+5）
+2026-10-27 16 → 2026-11-29 22（+6）
 
 
 ---

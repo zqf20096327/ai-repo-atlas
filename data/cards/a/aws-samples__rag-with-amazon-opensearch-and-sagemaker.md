@@ -43,12 +43,12 @@ AWS 官方示例项目：以 Amazon OpenSearch Service 作向量知识库存储 
 ```mermaid
 xychart-beta
     title "aws-samples/rag-with-amazon-opensearch-and-sagemaker 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-10-26 31 → 2026-11-28 31（+0）
+2026-10-27 31 → 2026-11-29 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # eynort/cubit
 
-⭐ 4 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/eynort/cubit) · [官网](https://github.com/eynort/cubit/blob/main/docs/GUIDE.md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Minecraft 玩家提供开箱即用的自动化机器人：战斗、挖矿、挂机 24/7**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

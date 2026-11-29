@@ -1,6 +1,6 @@
 # nanless/audio-research-workbench
 
-⭐ 45 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nanless/audio-research-workbench) · [官网](https://nanless.github.io/audio-research-portal/) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nanless/audio-research-workbench) · [官网](https://nanless.github.io/audio-research-portal/) · 个人维护 · 中文 README
 
 **音频/语音/音乐 AI 论文的中文精读门户与日更生产引擎**
 
@@ -40,6 +40,18 @@
 > L16: 语音、音乐、声学与 Audio LLM 方向每天在 arXiv 和顶会涌出几十篇新作——只扫摘要容易漏掉关键约束，逐篇啃原 PDF 又往往耗掉整个上午。**音频研究工作台（Audio Research Workbench）**把日
 > L18: - **公开知识门户（音频研究门户 / Audio Research Portal）**：采用 **Studio Monograph 2.0** 排版，归档 **9,400+ 篇中文精读与专题汇总（含 9,200+ 篇单篇精读、覆
 > L20: - **内容生产引擎（本仓库）**：默认通过语言模型服务（LLM/API）完成抓取去重、筛选、四文件来源封存、深度分析、八维评分、九维分类与面向初学研究者的中文长文（代码中称 **Reader**），全部通过三层审查门禁后才推送发
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nanless/audio-research-workbench 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
+```
+
+2026-11-28 45 → 2026-11-29 46（+1）
 
 
 ---

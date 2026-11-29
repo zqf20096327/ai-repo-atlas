@@ -1,6 +1,6 @@
 # louisfb01/ai-engineering-cheatsheets
 
-⭐ 364 · 推送 2026-10-21 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 个人维护
+⭐ 364 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 个人维护
 
 **AI 工程师速查表集：按决策表查找常见问题的推荐做法**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "louisfb01/ai-engineering-cheatsheets 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-11-28"]
+    title "louisfb01/ai-engineering-cheatsheets 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-11-29"]
     y-axis "stars" 353 --> 365
-    line [354, 355, 356, 357, 358, 359, 354, 361, 362, 363, 364, 364]
+    line [355, 356, 357, 358, 359, 354, 361, 362, 363, 364, 364]
 ```
 
-2026-10-26 354 → 2026-11-28 364（+10）
+2026-10-27 355 → 2026-11-29 364（+9）
 
 
 ---

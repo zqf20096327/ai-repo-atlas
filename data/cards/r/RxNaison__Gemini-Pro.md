@@ -1,6 +1,6 @@
 # RxNaison/Gemini-Pro
 
-⭐ 83 · Kotlin · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/RxNaison/Gemini-Pro) · 个人维护
+⭐ 85 · Kotlin · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/RxNaison/Gemini-Pro) · 个人维护
 
 **访问 Google AI Studio 的 Android WebView 客户端，附增强功能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RxNaison/Gemini-Pro 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 78 --> 84
-    line [79, 80, 79, 80, 81, 82, 83, 83]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 78 --> 86
+    line [79, 80, 79, 80, 81, 82, 83, 85]
 ```
 
-2026-10-26 79 → 2026-11-28 83（+4）
+2026-10-27 79 → 2026-11-29 85（+6）
 
 
 ---

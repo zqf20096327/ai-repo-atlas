@@ -1,10 +1,10 @@
 # david-xinyuwei/david-share
 
-⭐ 450 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
+⭐ 450 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/david-xinyuwei/david-share) · 个人维护 · 中文 README
 
-**面向工程师的 Azure AI Agents 与深度学习实操项目与基准合集**
+**Azure 上的 AI agent 构建与深度学习实验代码集**
 
-微软 AI 系统工程师 Xinyu Wei 的个人实践仓库，按 AI Agents、深度学习、算法解析、多模态四个领域组织自包含项目：在 Microsoft Foundry 与 Azure 上构建、托管与运营 agent，涵盖微调与强化学习、推理优化（vLLM、投机解码、KV cache）、FP8/FP4 量化、NVIDIA/AMD GPU 选型基准，每项目含 README、脚本、原始结果与 CI 检查。仓库整体超过 3 GB，提供 sparse-checkout 按需克隆单个项目，大文件经 Git LFS 存储。
+微软工程师 Xinyu Wei（魏新宇）的实践项目合集，按 AI Agents、Deep Learning、DL Algorithm Insights、Multimodal Models 及两本书的配套代码分区组织。每个文件夹为独立项目，含各自 README，部分附带脚本、原始结果与 CI 校验。内容覆盖在 Microsoft Foundry 与 Azure 上构建与托管 agent、模型 API 与网关基准测试、微调与强化学习、推理优化（vLLM、SGLang、投机解码、KV cache）、FP8/FP4 精度与量化、NVIDIA 与 AMD GPU 选型基准。仓库超过 3 GB，提供 git sparse-checkout 按需下载单个项目，大文件经 Git LFS 存储，MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 按领域组织的自包含项目，每个文件夹含独立 README
-- 多数项目附带产出数据的脚本、原始结果与 CI 检查
-- vLLM/SGLang/量化/GPU 基准（H100、H200、MI300X）实测内容
-- 提供 git sparse-checkout 命令按需下载单个项目文件夹
+- 按 AI Agents / Deep Learning / 多模态等分区，每文件夹为自含项目
+- 含 GPU 选型与精度量化基准（NVIDIA H100/H200、AMD MI300X）
+- 被取代的项目归档保留，链接持续有效
+- git sparse-checkout 支持只下载单个项目文件夹
 
 ## 适用场景
 
-- 在 Microsoft Foundry 与 Azure 上部署和运营 agent 时找参考实现
-- 在 NVIDIA/AMD GPU 上做推理优化与精度量化实验前查基准数据
-- 学习大模型微调、分布式训练与多模态评测的实操流程
+- 在 Microsoft Foundry 上构建与托管 AI agent 时参考实现代码
+- 对比 Azure GPU 上的推理优化与量化方案实测数据
+- 查阅大模型微调、RL 与分布式训练的动手实验
+- 配合作者的 LLM 与边缘 AI 书籍运行配套代码
 
 ## 场景标签
 
-`模型评测` `微调` `模型量化` `推理引擎` · 领域:评测与运维
+`模型评测` `多模态` `微调` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L11: This repository collects the hands-on work of **Xinyu Wei (魏新宇)**, Microsoft AI Lead Senior System Engineer, in two
-> L14: - **Deep learning**: fine-tuning and reinforcement learning, inference optimization, precision and quantization, GP
-> L40: |🔬 DL Algorithm Insights|One algorithm or systems topic per folder, explained in depth with experiments|
+> L7: **Hands-on projects on building AI agents and on training, serving and measuring the models behind them, mostly on A
+> L16: Each folder is a self-contained project with its own README. Many recent projects also include the scripts, raw res
+> L42: |🔬 DL Algorithm Insights|One algorithm or systems topic per folder, explained in depth with experiments|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "david-xinyuwei/david-share 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-28"]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-29"]
     y-axis "stars" 448 --> 452
     line [450, 451, 450, 449, 450, 450]
 ```
 
-2026-11-14 450 → 2026-11-28 450（+0）
+2026-11-14 450 → 2026-11-29 450（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `561ca4433aae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `20697707ab3a` · [字段定义](../../DATASET.md)*

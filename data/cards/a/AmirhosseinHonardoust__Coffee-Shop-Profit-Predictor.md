@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Coffee-Shop-Profit-Predictor 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-25", "2026-11-29"]
     y-axis "stars" 38 --> 42
     line [41, 39, 39]
 ```
 
-2026-10-26 41 → 2026-11-28 39（-2）
+2026-10-27 41 → 2026-11-29 39（-2）
 
 
 ---

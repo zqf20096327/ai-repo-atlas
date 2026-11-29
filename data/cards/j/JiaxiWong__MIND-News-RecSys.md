@@ -1,6 +1,6 @@
 # JiaxiWong/MIND-News-RecSys
 
-⭐ 38 · Jupyter Notebook · 推送 2025-12-02 · [GitHub](https://github.com/JiaxiWong/MIND-News-RecSys) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DIN 新闻推荐模型：BERT 语义热启动解决冷启动**
 

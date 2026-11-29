@@ -1,6 +1,6 @@
 # khalilur14103026/crypto-accumulation-scanner
 
-⭐ 18 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/khalilur14103026/crypto-accumulation-scanner) · 个人维护
+⭐ 211 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/khalilur14103026/crypto-accumulation-scanner) · 个人维护
 
 **给加密货币交易者的社区版囤积形态扫描机器人，Telegram 推送排名清单**
 
@@ -40,6 +40,18 @@
 > L7: Crypto Accumulation Scanner is a community-built bot that quietly watches the market for coins coiling in long, flat
 > L18: 🔍 **Quiet-accumulation detection** — the scanner sweeps the market for coins coiling in long, flat bases with shrin
 > L35: - **/crypto-accumulation-scanner** — the headline command. Kicks off a fresh market-wide sweep for coins coiling in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khalilur14103026/crypto-accumulation-scanner 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 230
+    line [18, 211]
+```
+
+2026-11-28 18 → 2026-11-29 211（+193）
 
 
 ---

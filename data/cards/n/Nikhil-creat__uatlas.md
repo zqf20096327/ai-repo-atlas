@@ -45,12 +45,12 @@ Agentic RAG 开发者助手：通过 GitHub API 摄取仓库，按函数/类/标
 ```mermaid
 xychart-beta
     title "Nikhil-creat/uatlas 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-26 3 → 2026-11-28 3（+0）
+2026-10-27 3 → 2026-11-29 3（+0）
 
 
 ---

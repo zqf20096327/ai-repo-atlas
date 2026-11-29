@@ -1,6 +1,6 @@
 # TheRealFREDP3D/Ollama-Colab
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TheRealFREDP3D/Ollama-Colab) · [官网](https://github.com/TheRealFREDP3D/Ollama-Colab) · 个人维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TheRealFREDP3D/Ollama-Colab) · [官网](https://github.com/TheRealFREDP3D/Ollama-Colab) · 个人维护
 
 **在 Google Colab 免费 GPU 上运行 Ollama 并暴露公网 HTTPS 端点的笔记本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheRealFREDP3D/Ollama-Colab 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-02", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 13, 14, 15]
+    title "TheRealFREDP3D/Ollama-Colab 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-08", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 13, 14, 15, 16]
 ```
 
-2026-10-26 13 → 2026-11-28 15（+2）
+2026-10-27 13 → 2026-11-29 16（+3）
 
 
 ---

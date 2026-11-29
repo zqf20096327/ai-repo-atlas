@@ -1,6 +1,6 @@
 # ondateta/teta
 
-⭐ 43 · Dart · AGPL-3.0 · 推送 2025-12-10 · [GitHub](https://github.com/ondateta/teta) · [官网](https://teta.so) · 组织维护
+⭐ 42 · Dart · AGPL-3.0 · 推送 2025-12-10 · [GitHub](https://github.com/ondateta/teta) · [官网](https://teta.so) · 组织维护
 
 **开源 AI 应用构建器：用描述生成移动应用（macOS）**
 
@@ -43,12 +43,12 @@ Teta 是开源的 AI 驱动应用构建器，用户通过描述来构建移动�
 ```mermaid
 xychart-beta
     title "ondateta/teta 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
     y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    line [42, 43, 42]
 ```
 
-2026-10-26 42 → 2026-11-28 43（+1）
+2026-10-27 42 → 2026-11-29 42（+0）
 
 
 ---

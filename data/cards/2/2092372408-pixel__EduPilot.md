@@ -1,6 +1,6 @@
 # 2092372408-pixel/EduPilot
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/2092372408-pixel/EduPilot) · [官网](https://github.com/2092372408-pixel/EduPilot/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的教材 AI 成课与复习学习工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

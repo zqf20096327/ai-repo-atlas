@@ -1,6 +1,6 @@
 # alexshpunt/pi-agent-computer-use
 
-⭐ 108 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/alexshpunt/pi-agent-computer-use) · [官网](https://pi.dev/packages/pi-agent-computer-use) · 个人维护
+⭐ 108 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alexshpunt/pi-agent-computer-use) · [官网](https://pi.dev/packages/pi-agent-computer-use) · 个人维护
 
 **让 Pi 编码 agent 操作 Windows 应用与浏览器的 computer-use 扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexshpunt/pi-agent-computer-use 星数(近 15 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28"]
+    title "alexshpunt/pi-agent-computer-use 星数(近 16 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 0 --> 118
-    line [6, 57, 61, 62, 64, 70, 85, 90, 94, 97, 101, 103, 104, 105, 108]
+    line [6, 57, 61, 62, 64, 70, 85, 90, 94, 97, 101, 103, 104, 105, 108, 108]
 ```
 
-2026-11-02 6 → 2026-11-28 108（+102）
+2026-11-02 6 → 2026-11-29 108（+102）
 
 
 ---

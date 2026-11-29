@@ -1,6 +1,6 @@
 # sqwishai/ippon
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/sqwishai/ippon) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/sqwishai/ippon) · 组织维护
 
 **macOS 本地决策模型运行时：输出概率化判断结果**
 
@@ -40,6 +40,18 @@
 > L12: **Run decision models on your Mac, blazing fast,** down to **51 ms** text (14 ms on cached context), **39 ms** audi
 > L124: To share one model with every app and agent on your Mac, serve it. In a terminal, `ippon serve kettei-core` prints
 > L193: From another process, language, or the Sqwish Labs SDK, `ippon serve` answers the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sqwishai/ippon 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
+```
+
+2026-11-28 59 → 2026-11-29 60（+1）
 
 
 ---

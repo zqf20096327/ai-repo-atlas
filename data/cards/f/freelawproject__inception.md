@@ -1,6 +1,6 @@
 # freelawproject/inception
 
-⭐ 65 · Python · BSD-2-Clause · 推送 2026-09-04 · [GitHub](https://github.com/freelawproject/inception) · 组织维护
+⭐ 66 · Python · BSD-2-Clause · 推送 2026-09-04 · [GitHub](https://github.com/freelawproject/inception) · 组织维护
 
 **法律文本嵌入生成微服务：为检索查询与法院判决生成语义向量**
 
@@ -46,12 +46,12 @@ FreeLaw Project 维护的 FastAPI 微服务，基于 SentenceTransformers 模型
 ```mermaid
 xychart-beta
     title "freelawproject/inception 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 64, 65, 65]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 64, 65, 66]
 ```
 
-2026-10-26 64 → 2026-11-28 65（+1）
+2026-10-27 64 → 2026-11-29 66（+2）
 
 
 ---

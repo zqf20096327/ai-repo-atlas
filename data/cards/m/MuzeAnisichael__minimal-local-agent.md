@@ -1,6 +1,6 @@
 # MuzeAnisichael/minimal-local-agent
 
-⭐ 121 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/MuzeAnisichael/minimal-local-agent) · [官网](https://github.com/MuzeAnisichael/minimal-local-agent/tree/main/docs#readme) · 个人维护 · 中文 README
+⭐ 113 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/MuzeAnisichael/minimal-local-agent) · [官网](https://github.com/MuzeAnisichael/minimal-local-agent/tree/main/docs#readme) · 个人维护 · 中文 README
 
 **本地优先的 Agent 执行内核：可审计、可恢复、可回滚**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MuzeAnisichael/minimal-local-agent 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 119 --> 122
-    line [120, 121, 121]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 112 --> 122
+    line [120, 121, 113]
 ```
 
-2026-10-26 120 → 2026-11-28 121（+1）
+2026-10-27 120 → 2026-11-29 113（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # mir-ashiq/metaai-api
 
-⭐ 99 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/mir-ashiq/metaai-api) · [官网](https://github.com/mir-ashiq/VibesAI-api) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/mir-ashiq/metaai-api) · [官网](https://github.com/mir-ashiq/VibesAI-api) · 个人维护
 
 **非官方 Meta AI Python SDK 与 FastAPI 服务器：文生图、对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mir-ashiq/metaai-api 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-29"]
     y-axis "stars" 94 --> 100
-    line [97, 96, 95, 96, 97, 99, 99]
+    line [97, 96, 95, 96, 97, 99, 98]
 ```
 
-2026-10-26 97 → 2026-11-28 99（+2）
+2026-10-27 97 → 2026-11-29 98（+1）
 
 
 ---

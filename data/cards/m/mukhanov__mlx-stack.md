@@ -1,6 +1,6 @@
 # mukhanov/mlx-stack
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mukhanov/mlx-stack) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mukhanov/mlx-stack) · 个人维护
 
 **macOS 菜单栏应用：把本地 MLX/llama.cpp 模型服务给编码 agent**
 
@@ -40,6 +40,18 @@
 > L5: Turn an Apple Silicon Mac into a local AI coding server. MLX Stack is a native macOS menu-bar app that runs models t
 > L106: Loading a model writes the supported harness configuration and points the agents at the client proxy on `127.0.0.1
 > L126: The proxy speaks both APIs:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mukhanov/mlx-stack 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-11-28 3 → 2026-11-29 9（+6）
 
 
 ---

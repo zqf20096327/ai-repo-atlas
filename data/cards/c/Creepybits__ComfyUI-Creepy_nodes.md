@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Creepybits/ComfyUI-Creepy_nodes 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-28"]
+    title "Creepybits/ComfyUI-Creepy_nodes 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-29"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 33, 33]
+    line [34, 33, 33]
 ```
 
-2026-10-26 33 → 2026-11-28 33（+0）
+2026-10-27 34 → 2026-11-29 33（-1）
 
 
 ---

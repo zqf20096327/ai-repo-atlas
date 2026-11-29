@@ -1,10 +1,10 @@
 # milvus-io/milvus-sdk-java
 
-⭐ 500 · Java · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
+⭐ 500 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
 
-**Java 开发者连接 Milvus 向量数据库的官方 SDK**
+**Milvus 向量数据库的 Java 客户端 SDK**
 
-Milvus 向量数据库的 Java SDK，通过 Maven Central 发布，提供 milvus-sdk-java 主包与自 v2.5.2 拆分的 milvus-sdk-java-bulkwriter 批量写入包。README 给出 Maven/Gradle/Kotlin 三种依赖引入方式，附 SDK 与 Milvus 各版本的兼容对照表（2.0 至 3.0.x），并针对 Java 17+ 的 Spring Boot 应用提供自动配置 MilvusClientV2 的 starter 包。要求 Java 8 以上，examples 目录含示例代码。
+为 Java 应用提供连接与操作 Milvus 向量数据库的 SDK，提供 MilvusClientV2 客户端与连接配置。通过 Maven Central 分发，兼容 Milvus 2.0 至 3.0.x 各版本。自 v2.5.2 起拆分为 milvus-sdk-java 与 milvus-sdk-java-bulkwriter 两个包，BulkWriter 因依赖较多可按需引入。另提供 Spring Boot starter（Java 17+）自动配置客户端，支持可选的 zstd gRPC 压缩。要求 Java 8 或更高，依赖 SLF4J 记录日志。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Milvus 向量数据库的 Java SDK，通过 Maven Central 发布，提供 milvus
 
 ## 能力要点
 
-- Maven Central 发布，支持 Maven/Gradle/Groovy/Kotlin 引入
-- 提供 SDK 与 Milvus 2.0–3.0.x 的版本兼容对照表
-- v2.5.2 起拆分出独立的 bulkwriter 包以减少依赖
+- 提供 MilvusClientV2 客户端与 ConnectConfig 连接配置
+- v2.5.2 起拆分出独立的 BulkWriter 包
 - 提供 Spring Boot starter 自动配置 MilvusClientV2
+- 支持可选 zstd gRPC 压缩（需服务端支持）
 
 ## 适用场景
 
-- 在 Java 项目中读写 Milvus 向量数据库
-- 批量导入数据到 Milvus（BulkWriter 包）
-- Spring Boot 应用中通过配置项接入 Milvus 客户端
+- 在 Java 项目中通过 Maven/Gradle 接入 Milvus
+- Spring Boot 应用自动装配 Milvus 客户端
+- 批量导入数据时按需引入 BulkWriter 包
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:数据库/向量检索基础设施
 
 ## 证据(README 行号)
 
-> L1: # Milvus Java SDK
+> L5: Java SDK for Milvus. To contribute to this project, please read our contribution guidelines first.
 > L79: For Spring Boot applications (Java 17+), the `milvus-sdk-java-spring-boot-starter` package auto-configures a `Milvu
 
 ## 星数曲线
@@ -45,13 +45,13 @@ Milvus 向量数据库的 Java SDK，通过 Maven Central 发布，提供 milvus
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-sdk-java 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29"]
     y-axis "stars" 498 --> 502
     line [499, 500, 499, 500, 501, 500, 500]
 ```
 
-2026-10-26 499 → 2026-11-28 500（+1）
+2026-10-27 499 → 2026-11-29 500（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9984d027ab11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `82b94e2f3758` · [字段定义](../../DATASET.md)*

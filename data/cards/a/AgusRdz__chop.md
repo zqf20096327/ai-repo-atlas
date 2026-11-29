@@ -1,6 +1,6 @@
 # AgusRdz/chop
 
-⭐ 48 · Go · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AgusRdz/chop) · [官网](https://getchop.run/) · 个人维护
+⭐ 49 · Go · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AgusRdz/chop) · [官网](https://getchop.run/) · 个人维护
 
 **AI coding agent 的 CLI 输出压缩器，减少 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgusRdz/chop 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 45 --> 49
-    line [46, 47, 48, 48]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 45 --> 50
+    line [46, 47, 48, 49]
 ```
 
-2026-10-26 46 → 2026-11-28 48（+2）
+2026-10-27 46 → 2026-11-29 49（+3）
 
 
 ---

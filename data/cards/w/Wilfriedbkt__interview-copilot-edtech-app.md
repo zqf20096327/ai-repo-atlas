@@ -1,6 +1,6 @@
 # Wilfriedbkt/interview-copilot-edtech-app
 
-⭐ 153 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Wilfriedbkt/interview-copilot-edtech-app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面试实时辅导应用：转录问题并生成答题提示**
 

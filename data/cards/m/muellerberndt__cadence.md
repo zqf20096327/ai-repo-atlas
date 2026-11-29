@@ -1,10 +1,10 @@
 # muellerberndt/cadence
 
-⭐ 645 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 组织维护
+⭐ 645 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
-**给研究者用的在线局部学习神经网络 Python 库**
+**从实时经验中学习的类脑神经网络 Python 库**
 
-Cadence 是一个 Python 库，实现持续运行的平衡态神经网络：连接在运行中以局部可塑性规则更新，无反向传播，训练与使用不分离。默认提供 System 1（感知、记忆、可塑性与动作，含工作痕迹、历史、回忆与联想四种记忆），可选 System 2 观察者区域做慢速修正。需 Python 3.11+ 与 NumPy，可选 Numba/SciPy 加速，支持 CUDA 与 Apple MLX 后端；README 标注其为 alpha 研究软件，部分能力仍在开发中。
+Cadence 是一个 Python 库，实现持续运行的平衡态网络：神经元相互驱动至活动收敛，动作从收敛状态读取，每个突触依据两次收敛之差做局部更新，无反向传播、无训练/使用切换。默认 System 1 提供感知、记忆、可塑性与动作；可选 System 2 添加观察者区域做自我观察与慢速修正。通过 pip 安装，支持 NumPy CPU、Numba 加速、MLX 与 PyTorch 后端，README 标注其为 alpha 研究软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Cadence 是一个 Python 库，实现持续运行的平衡态神经网络：连�
 
 ## 能力要点
 
-- 局部可塑性在线学习，无反向传播、无训练/使用切换
-- Brain.compose 一接口组装含四种记忆的持续大脑
-- 支持 Numba/SciPy、CUDA (PyTorch) 与 Apple MLX 后端
-- 浏览器内实时演示（机械臂、Atari、Connect Four 等）
+- 局部可塑性的持续学习：无反向传播、无训练/推理切换
+- 工作痕迹、历史、回忆与联想四种记忆，支持 grow/graft 扩展与移植
+- 私有想象接口在不改写实时记忆与状态下检查响应
+- 多后端：NumPy CPU、Numba、Apple MLX、PyTorch CUDA、Pyodide WebAssembly
 
 ## 适用场景
 
-- 研究平衡传播与局部学习机制
-- 构建从连续交互流中在线学习的智能体
-- 在仿真环境中测试记忆、奖励与持续学习
+- 研究持续/在线学习与平衡传播机制
+- 构建需要边运行边学习的交互式智能体
+- 在浏览器中体验看、动、玩的实时学习演示
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Cadence 是一个 Python 库，实现持续运行的平衡态神经网络：连�
 
 > L12: Cadence is a Python library for brains that learn while they live. Animal and human brains learn
 > L34: The brain settles: its neurons drive each other until their activity comes to rest, the action
-> L161: ## For machine-learning readers
+> L54: failed and cheap stable operation are work in progress; Cadence is alpha research software.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "muellerberndt/cadence 星数(近 19 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 434 --> 664
-    line [454, 455, 457, 456, 457, 458, 453, 572, 617, 624, 625, 630, 636, 637, 642, 643, 644, 643, 645]
+    line [455, 457, 456, 457, 458, 453, 572, 617, 624, 625, 630, 636, 637, 642, 643, 644, 643, 645, 645]
 ```
 
-2026-10-26 454 → 2026-11-28 645（+191）
+2026-10-27 455 → 2026-11-29 645（+190）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `97d0bd6b5510` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bc9883a097cb` · [字段定义](../../DATASET.md)*

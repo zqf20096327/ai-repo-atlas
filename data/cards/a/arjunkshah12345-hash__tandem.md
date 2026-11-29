@@ -1,6 +1,6 @@
 # arjunkshah12345-hash/tandem
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/arjunkshah12345-hash/tandem) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/arjunkshah12345-hash/tandem) · 个人维护
 
 **自托管主动式 AI 助手：晨报、后台任务与发送前审批**
 
@@ -40,6 +40,18 @@
 > L3:  An open-source, self-hosted, proactive AI assistant. Works with any model.
 > L10: - **Tasks that run in the background.** Hand off longer jobs. Tandem works through them, asks when it's stuck, and 
 > L44: ## Quick start
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arjunkshah12345-hash/tandem 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

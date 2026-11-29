@@ -1,6 +1,6 @@
 # 2nd1st/open-mcp-apps
 
-⭐ 41 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/2nd1st/open-mcp-apps) · [官网](https://openmcp.app) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/2nd1st/open-mcp-apps) · [官网](https://openmcp.app) · 个人维护 · 中文 README
 
 **为 MCP 主机提供 AI 可构建的持久化小程序引擎与应用商店**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2nd1st/open-mcp-apps 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-12", "2026-11-18", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-29"]
     y-axis "stars" 35 --> 42
-    line [36, 37, 38, 39, 40, 41, 41]
+    line [36, 37, 38, 39, 40, 41, 40]
 ```
 
-2026-10-26 36 → 2026-11-28 41（+5）
+2026-10-27 36 → 2026-11-29 40（+4）
 
 
 ---

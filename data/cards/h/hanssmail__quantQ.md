@@ -1,6 +1,6 @@
 # hanssmail/quantQ
 
-⭐ 101 · q · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/hanssmail/quantQ) · 组织维护
+⭐ 102 · q · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/hanssmail/quantQ) · 组织维护
 
 **kdb+/q 机器学习与大数据图书配套代码库**
 
@@ -46,12 +46,12 @@ Novotny 等人《Machine Learning and Big Data with kdb+/q》一书的官方代�
 ```mermaid
 xychart-beta
     title "hanssmail/quantQ 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 100 --> 102
-    line [101, 101]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 100 --> 103
+    line [101, 102]
 ```
 
-2026-10-26 101 → 2026-11-28 101（+0）
+2026-10-27 101 → 2026-11-29 102（+1）
 
 
 ---

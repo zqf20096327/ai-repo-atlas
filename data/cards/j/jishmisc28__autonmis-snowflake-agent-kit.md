@@ -1,6 +1,6 @@
 # jishmisc28/autonmis-snowflake-agent-kit
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/jishmisc28/autonmis-snowflake-agent-kit) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/jishmisc28/autonmis-snowflake-agent-kit) · 个人维护
 
 **为自主 AI agent 提供 Snowflake 连接池与前缀缓存稳定化**
 
@@ -39,6 +39,18 @@
 
 > L8: Production-grade Snowflake integration layer for autonomous AI agents, combining **connection-pooled query streaming
 > L14: When conversational LLM agents (LangGraph, AutoGen, CrewAI, PydanticAI) query enterprise Snowflake data warehouses,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jishmisc28/autonmis-snowflake-agent-kit 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-11-28 3 → 2026-11-29 5（+2）
 
 
 ---

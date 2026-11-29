@@ -1,6 +1,6 @@
 # SwapnilAkhade824/bangladeshi-fish-cnn-classification
 
-⭐ 5 · Jupyter Notebook · 推送 2026-10-31 · [GitHub](https://github.com/SwapnilAkhade824/bangladeshi-fish-cnn-classification) · [官网](https://swapnilakhade824.github.io/bangladeshi-fish-cnn-classification/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研/学生：15 种孟加拉淡水鱼的 CNN 图像分类课程项目**
 

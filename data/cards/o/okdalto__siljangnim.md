@@ -1,6 +1,6 @@
 # okdalto/siljangnim
 
-⭐ 33 · TypeScript · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/okdalto/siljangnim) · [官网](https://siljangnim.vercel.app) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/okdalto/siljangnim) · [官网](https://siljangnim.vercel.app) · 个人维护 · 中文 README
 
 **由 AI agent 驱动的创意编程工作室：对话生成实时视觉**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "okdalto/siljangnim 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    line [32, 33, 32]
 ```
 
-2026-10-26 32 → 2026-11-28 33（+1）
+2026-10-27 32 → 2026-11-29 32（+0）
 
 
 ---

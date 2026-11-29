@@ -1,6 +1,6 @@
 # ayush-thakur02/LCM-LoRA
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ayush-thakur02/LCM-LoRA) · [官网](https://ayush-thakur02.github.io) · 个人维护
+⭐ 33 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ayush-thakur02/LCM-LoRA) · [官网](https://ayush-thakur02.github.io) · 个人维护
 
 **Colab 笔记本：用 LCM LoRA 少步数生成图像**
 
@@ -38,6 +38,18 @@
 
 > L3: Few-step image generation with Latent Consistency Models and LoRA adapters, packaged as a
 > L16: 4. Generate an image from a prompt with a small number of inference steps.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayush-thakur02/LCM-LoRA 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-11-28 33 → 2026-11-29 33（+0）
 
 
 ---

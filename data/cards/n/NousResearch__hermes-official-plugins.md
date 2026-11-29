@@ -1,10 +1,10 @@
 # NousResearch/hermes-official-plugins
 
-⭐ 824 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
+⭐ 830 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
 
-**为 Hermes Agent 提供官方插件目录：接入 Home Assistant、Spotify 等服务**
+**Hermes Agent 官方插件集：一条命令安装官方集成**
 
-Nous Research 维护的 Hermes Agent 官方插件合集，经 Hermes 插件目录以固定 commit 分发。核心包含智能体循环、记忆、技能、网关、模型路由与工具运行时；产品/厂商相关功能以插件形式按需安装，涵盖 Home Assistant 设备控制、Spotify 播放、Claude 订阅作为模型后端、Langfuse 追踪、逆向工程、3D 生成、沙箱终端后端、Agent 迁移导入与 MCP 服务输出等。各插件标注所需依赖与账户要求。
+Nous Research 维护的 Hermes Agent 第一方插件仓库，经 Hermes 插件目录（按评审过的 commit 固定版本）分发。插件覆盖：Home Assistant 与 Spotify 等产品集成、个人微信/QQ/X 加密私信等消息网关、Claude 订阅作为模型提供方、Memory Wiki 仪表盘、Langfuse 观测、Blender/Snyk/Meshy 等 MCP 服务器封装、Bubblewrap 与 Apptainer 沙箱终端后端，以及从 Claude Code/Cursor 等 agent 迁移配置的导入器。各插件通过 hermes plugins install 安装，部分需对应平台账号或外部工具。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Nous Research 维护的 Hermes Agent 官方插件合集，经 Hermes 插件目�
 
 ## 能力要点
 
-- 一个仓库收录全部官方插件，通过 hermes plugins install 一行安装
-- Claude Subscription DirectSDK 插件可经 Claude Code CLI 用 Pro/Max 订阅驱动模型调用
-- 提供 OpenClaw/Claude Code/Codex/Cursor 等外部 Agent 配置的一键导入
-- 含 Bubblewrap/Singularity 沙箱终端后端与 MCP Serve 服务输出
+- 全部第一方插件经 Hermes 插件目录评审并固定到 commit 安装
+- 覆盖消息网关（微信/QQ/X 加密私信）、Home Assistant、Spotify 等集成
+- Claude Pro/Max 订阅可直接作为模型提供方（经 Claude Code CLI）
+- 内置 OpenClaw/Claude Code/Codex/Cursor 等 agent 配置一键导入
 
 ## 适用场景
 
-- 让 Hermes Agent 控制 Home Assistant 设备并接收通知
-- 用 Claude 订阅而非 API key 为 Agent 提供模型
-- 把现有 Cursor/Claude Code 等 Agent 配置迁移到 Hermes
-- 通过 MCP 让 Claude Code/Cursor 调用 Hermes 的消息与会话能力
+- 让 Hermes Agent 控制智能家居设备并接收通知
+- 在微信/QQ/X 私信中与自己的 agent 对话
+- 用订阅而非按 token 计费的方式运行 Hermes
+- 把已有 Claude Code/Cursor 的配置迁移到 Hermes
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` `Agent 框架` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@ Nous Research 维护的 Hermes Agent 官方插件合集，经 Hermes 插件目�
 ```mermaid
 xychart-beta
     title "NousResearch/hermes-official-plugins 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 425 --> 860
-    line [489, 510, 518, 522, 535, 550, 556, 563, 461, 630, 650, 657, 668, 686, 718, 736, 751, 763, 768, 775, 779, 786, 790, 795, 813, 819, 824]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 425 --> 866
+    line [510, 518, 522, 535, 550, 556, 563, 461, 630, 650, 657, 668, 686, 718, 736, 751, 763, 768, 775, 779, 786, 790, 795, 813, 819, 824, 830]
 ```
 
-2026-10-26 489 → 2026-11-28 824（+335）
+2026-10-27 510 → 2026-11-29 830（+320）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `4e63df135085` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `66d061b2870b` · [字段定义](../../DATASET.md)*

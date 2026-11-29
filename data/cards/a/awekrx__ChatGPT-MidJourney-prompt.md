@@ -1,6 +1,6 @@
 # awekrx/ChatGPT-MidJourney-prompt
 
-⭐ 347 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/awekrx/ChatGPT-MidJourney-prompt) · 个人维护
+⭐ 346 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/awekrx/ChatGPT-MidJourney-prompt) · 个人维护
 
 **为 MidJourney 生成创意提示词的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awekrx/ChatGPT-MidJourney-prompt 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-20", "2026-11-29"]
     y-axis "stars" 344 --> 348
-    line [345, 346, 347, 347]
+    line [345, 346, 347, 346]
 ```
 
-2026-10-26 345 → 2026-11-28 347（+2）
+2026-10-27 345 → 2026-11-29 346（+1）
 
 
 ---

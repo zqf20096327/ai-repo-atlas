@@ -1,6 +1,6 @@
 # MajoorWaldi/ComfyUI-Majoor-OmniCam
 
-⭐ 95 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/MajoorWaldi/ComfyUI-Majoor-OmniCam) · 个人维护
+⭐ 96 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/MajoorWaldi/ComfyUI-Majoor-OmniCam) · 个人维护
 
 **给 ComfyUI 用户的摄像机布局与动画自定义节点集**
 
@@ -44,13 +44,13 @@ ComfyUI 自定义节点集，含 Director（3D 视口内布置摄像机/物体�
 
 ```mermaid
 xychart-beta
-    title "MajoorWaldi/ComfyUI-Majoor-OmniCam 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 89 --> 96
-    line [91, 92, 93, 90, 91, 93, 94, 95, 95]
+    title "MajoorWaldi/ComfyUI-Majoor-OmniCam 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 89 --> 97
+    line [92, 93, 90, 91, 93, 94, 95, 96]
 ```
 
-2026-10-26 91 → 2026-11-28 95（+4）
+2026-10-27 92 → 2026-11-29 96（+4）
 
 
 ---

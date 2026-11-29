@@ -1,6 +1,6 @@
 # ion-elgreco/rivers
 
-⭐ 112 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ion-elgreco/rivers) · [官网](https://orchestrator.rs) · 个人维护
+⭐ 113 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ion-elgreco/rivers) · [官网](https://orchestrator.rs) · 个人维护
 
 **Rust 实现的数据与 ML 流水线编排平台，Python 定义资产**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ion-elgreco/rivers 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 106 --> 113
-    line [107, 108, 111, 112, 112]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 106 --> 114
+    line [107, 108, 111, 112, 113]
 ```
 
-2026-11-22 107 → 2026-11-28 112（+5）
+2026-11-22 107 → 2026-11-29 113（+6）
 
 
 ---

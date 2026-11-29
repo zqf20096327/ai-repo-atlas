@@ -1,6 +1,6 @@
 # gouravraghuwanshi/saturn-agent
 
-⭐ 8 · Kotlin · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/gouravraghuwanshi/saturn-agent) · [官网](https://gouravraghuwanshi.github.io/saturn-agent/) · 个人维护
+⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/gouravraghuwanshi/saturn-agent) · [官网](https://gouravraghuwanshi.github.io/saturn-agent/) · 个人维护
 
 **在 Android 手机上运行 agent 完成任务的独立应用**
 
@@ -41,6 +41,18 @@ Saturn 是一个 Android 应用，内嵌 Pi agent 运行循环与设备端 Linux
 > L12: Saturn is an agent that can do anything on your phone, not just code. Pi runs the agent loop, and Saturn gives it a
 > L16: - **On-device Linux userland:** Ships Node.js, bash, git, ripgrep, ssh, and built-in utilities (`jq`, `pdftotext`, 
 > L23: - **Flexible models:** Sign in with ChatGPT, Claude, Copilot, and others, or bring your own API key (OpenRouter, An
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gouravraghuwanshi/saturn-agent 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 7 --> 15
+    line [8, 14]
+```
+
+2026-11-28 8 → 2026-11-29 14（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # zth0828/mmx-mcp-server
 
-⭐ 30 · JavaScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/zth0828/mmx-mcp-server) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/zth0828/mmx-mcp-server) · 个人维护 · 中文 README
 
 **封装 mmx CLI 的 MiniMax 全模态 MCP Server**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zth0828/mmx-mcp-server 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
     y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    line [31, 30, 31]
 ```
 
-2026-10-26 31 → 2026-11-28 30（-1）
+2026-10-27 31 → 2026-11-29 31（+0）
 
 
 ---

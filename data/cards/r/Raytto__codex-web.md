@@ -1,6 +1,6 @@
 # Raytto/codex-web
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Raytto/codex-web) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Raytto/codex-web) · 个人维护 · 中文 README
 
 **自托管的 Codex CLI 网页工作台：语音派活、远程执行、周期任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Raytto/codex-web 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-11-28 10（+0）
+2026-11-26 10 → 2026-11-29 10（+0）
 
 
 ---

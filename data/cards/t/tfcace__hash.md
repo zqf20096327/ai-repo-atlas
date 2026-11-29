@@ -1,6 +1,6 @@
 # tfcace/hash
 
-⭐ 33 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tfcace/hash) · [官网](https://runhash.dev) · 个人维护
+⭐ 33 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tfcace/hash) · [官网](https://runhash.dev) · 个人维护
 
 **内嵌 AI 助手的 Go 语言终端 shell，`??` 唤起任意 ACP agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tfcace/hash 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-26 33 → 2026-11-28 33（+0）
+2026-10-27 33 → 2026-11-29 33（+0）
 
 
 ---

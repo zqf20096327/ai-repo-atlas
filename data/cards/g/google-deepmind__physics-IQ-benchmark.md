@@ -1,6 +1,6 @@
 # google-deepmind/physics-IQ-benchmark
 
-⭐ 394 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
+⭐ 395 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
 
 **评测生成式视频模型物理理解能力的数据集与评测流程**
 
@@ -45,13 +45,13 @@ Physics-IQ 是用于评测生成式视频模型物理理解能力的基准数据
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/physics-IQ-benchmark 星数(近 14 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 380 --> 395
-    line [382, 383, 384, 385, 387, 381, 388, 389, 390, 391, 392, 393, 394, 394]
+    title "google-deepmind/physics-IQ-benchmark 星数(近 13 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 380 --> 396
+    line [383, 384, 385, 387, 381, 388, 389, 390, 391, 392, 393, 394, 395]
 ```
 
-2026-10-26 382 → 2026-11-28 394（+12）
+2026-10-27 383 → 2026-11-29 395（+12）
 
 
 ---

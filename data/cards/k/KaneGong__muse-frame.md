@@ -41,6 +41,18 @@
 > L27: - From Home, open **Generation platform** to connect your provider. Check the selected model, the prompt and the ac
 > L44: Software is AGPL-3.0-only. The corresponding source archive, file manifest and SHA-256 checksums accompany the 0.6.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KaneGong/muse-frame 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c1cf3bfc0a26` · [字段定义](../../DATASET.md)*

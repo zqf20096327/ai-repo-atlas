@@ -1,6 +1,6 @@
 # gulagala001/oh-my-dsh
 
-⭐ 53 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/gulagala001/oh-my-dsh) · [官网](https://gulagala001.github.io/oh-my-dsh/) · 个人维护 · 中文 README
+⭐ 53 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gulagala001/oh-my-dsh) · [官网](https://gulagala001.github.io/oh-my-dsh/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的插件包：长任务工作流、记忆与上下文管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gulagala001/oh-my-dsh 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-23", "2026-11-28"]
+    title "gulagala001/oh-my-dsh 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-23", "2026-11-29"]
     y-axis "stars" 39 --> 54
-    line [40, 41, 43, 44, 45, 40, 50, 51, 52, 53, 53]
+    line [41, 43, 44, 45, 40, 50, 51, 52, 53, 53]
 ```
 
-2026-10-26 40 → 2026-11-28 53（+13）
+2026-10-27 41 → 2026-11-29 53（+12）
 
 
 ---

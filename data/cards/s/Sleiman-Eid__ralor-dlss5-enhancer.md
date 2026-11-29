@@ -1,6 +1,6 @@
 # Sleiman-Eid/ralor-dlss5-enhancer
 
-⭐ 118 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) · 个人维护
+⭐ 3 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) · 个人维护
 
 **面向玩家的游戏 DLSS 升采样与帧生成调校工具**
 
@@ -39,6 +39,18 @@
 
 > L10: Step into a world where every blade of grass, every rain-slicked cobblestone, and every distant horizon shimmers wi
 > L41: Under the hood, Ralor Dlss5 Enhancer doesn't just flip DLSS on and call it a day — it rewires the whole frame pipel
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sleiman-Eid/ralor-dlss5-enhancer 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 129
+    line [118, 3]
+```
+
+2026-11-28 118 → 2026-11-29 3（-115）
 
 
 ---

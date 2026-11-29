@@ -1,6 +1,6 @@
 # ThinkFlowLab/agentdescent
 
-⭐ 219 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
+⭐ 218 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
 
 **并行异步自进化 agent 框架：演化提示、技能与代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/agentdescent 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-28"]
+    title "ThinkFlowLab/agentdescent 星数(近 10 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 202 --> 222
-    line [203, 206, 211, 215, 219, 221, 220, 221, 219]
+    line [203, 206, 211, 215, 219, 221, 220, 221, 219, 218]
 ```
 
-2026-11-08 203 → 2026-11-28 219（+16）
+2026-11-08 203 → 2026-11-29 218（+15）
 
 
 ---

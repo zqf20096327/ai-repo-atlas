@@ -1,6 +1,6 @@
 # murataslan1/cursor-ai-tips
 
-⭐ 245 · 推送 2026-03-12 · [GitHub](https://github.com/murataslan1/cursor-ai-tips) · 个人维护
+⭐ 244 · 推送 2026-03-12 · [GitHub](https://github.com/murataslan1/cursor-ai-tips) · 个人维护
 
 **Cursor AI IDE 使用技巧与最佳实践清单（英文维护）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "murataslan1/cursor-ai-tips 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 244 --> 246
-    line [245, 245]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 243 --> 246
+    line [245, 244]
 ```
 
-2026-10-26 245 → 2026-11-28 245（+0）
+2026-10-27 245 → 2026-11-29 244（-1）
 
 
 ---

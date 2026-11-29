@@ -1,6 +1,6 @@
 # juanluisrto/boltbar
 
-⭐ 3 · Swift · MIT · 推送 2026-10-27 · [GitHub](https://github.com/juanluisrto/boltbar) · [官网](https://juanluis.me/boltbar) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 原生 AI 聊天条，⌥Space 快捷调用 GPT 与 Claude**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,10 +1,10 @@
 # roomi-fields/gemini-notebook-mcp
 
-⭐ 244 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/roomi-fields/gemini-notebook-mcp) · [官网](https://notebooklm.roomi-fields.com/) · 个人维护
+⭐ 249 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/roomi-fields/gemini-notebook-mcp) · [官网](https://notebooklm.roomi-fields.com/) · 个人维护
 
-**让 Agent 与自动化平台以 REST/MCP 调用 NotebookLM 的服务器**
+**非官方 NotebookLM/Gemini Notebook 的 MCP 服务器与 REST API**
 
-非官方的 NotebookLM（现更名 Gemini Notebook）接入层：提供 62 端点的本地 HTTP REST API、MCP 服务器与 UTCP 接口，附带 Rust/Ruby 客户端，供 Claude Code、Cursor、Codex、n8n、Zapier、Make 等调用。功能覆盖带引用的问答、源管理、聊天历史读取、多笔记库管理，以及音频/视频/信息图/报告/演示等 Studio 内容的程序化生成与下载。支持多账号轮换与自动重认证。项目通过未公开的 batchexecute RPC 接口工作，以 Playwright 浏览器为自动回退，接口可能随 Google 变更而失效。
+非官方项目，通过 NotebookLM/Gemini Notebook 的内部 batchexecute RPC 接口（Playwright 浏览器作为回退）对外提供 62 个端点的本地 HTTP REST API、MCP 服务器与 UTCP 接口，另发布 Rust 与 Ruby 客户端。能力包括带引用出处的问答（返回来源名称与引用原文摘录）、Studio 全套内容生成（音频、视频、信息图、报告、演示、数据表、闪卡、测验、思维导图）、来源与笔记本管理、聊天历史读写、多账号轮换与自动重新认证。HTTP API 默认绑定 loopback，远程访问与 Docker 需设置 NOTEBOOKLM_API_KEY。面向需要批量调用 NotebookLM 的开发者与自动化用户。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 62 端点 HTTP REST API + MCP 服务器 + UTCP 三种调用方式
-- 带引用问答：返回来源名称与引用原文摘录
-- Studio 全量生成：音频、视频、信息图、报告、演示、数据表、闪卡、测验、思维导图
-- 多账号轮换自动重认证，支持批量 1000+ 问题通宵运行
+- 62 端点 REST API + MCP 服务器 + UTCP 接口三套接入方式
+- 带引用原文摘录的问答，支持 5 种引用格式
+- Studio 全套生成：音频/视频/信息图/报告/演示/数据表等 9 类
+- 多账号轮换与自动重认证，支持个人与 Workspace 账号
 
 ## 适用场景
 
-- 把 NotebookLM 作为 n8n/Zapier 工作流中的一个节点处理文档问答
-- 批量跑博士文献综述问题并轮换账号应对每日配额
-- 让 Claude Code 等 Agent 直接查询与操作自己的笔记库
-- 对同一批源一键生成播客、视频、幻灯片等多种产物
+- 在 n8n/Zapier/Make 工作流中把 NotebookLM 当作一个步骤调用
+- 让 Claude Code/Cursor/Codex 等 agent 通过 MCP 调用 NotebookLM
+- 跨多个笔记本批量跑上千个研究问题并落盘答案与引用
+- 从同一组来源批量生成播客、视频、幻灯片等并下载
 
 ## 场景标签
 
-`文档问答` `科研工具` `工作流自动化` `编码 Agent` · 领域:效率与自动化
+`RAG` `文档问答` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L1: # NotebookLM REST API + MCP server
 > L3: **Automate Google Gemini Notebook — formerly, and still widely known as, NotebookLM — at scale. 62-endpoint HTTP RES
-> L26: 🔗 **No-code automation pipelines** — The 62-endpoint REST API means NotebookLM becomes a step in n8n, Zapier, Make,
+> L17: > This is not affiliated with Google. It talks to the same `batchexecute`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "roomi-fields/gemini-notebook-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 240 --> 245
-    line [241, 242, 243, 244]
+    title "roomi-fields/gemini-notebook-mcp 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 240 --> 250
+    line [241, 242, 243, 244, 249]
 ```
 
-2026-11-21 241 → 2026-11-28 244（+3）
+2026-11-21 241 → 2026-11-29 249（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `025be93a4134` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a7b999f65620` · [字段定义](../../DATASET.md)*

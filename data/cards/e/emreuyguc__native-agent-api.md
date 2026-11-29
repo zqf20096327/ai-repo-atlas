@@ -1,6 +1,6 @@
 # emreuyguc/native-agent-api
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/emreuyguc/native-agent-api) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/emreuyguc/native-agent-api) · 个人维护
 
 **自托管 HTTP 网关：把 Claude Code/Codex CLI 变成 REST/SSE/WebSocket 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emreuyguc/native-agent-api 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-11-28"]
+    x-axis ["2026-11-10", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-11-28 3（+0）
+2026-11-10 3 → 2026-11-29 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # josephHelfenbein/NeuroPBR
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/josephHelfenbein/NeuroPBR) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/josephHelfenbein/NeuroPBR) · 个人维护
 
 **用 iPhone 拍照重建 PBR 材质：完整训练管线+iOS 端侧推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "josephHelfenbein/NeuroPBR 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10, 11, 11]
+    line [10, 11, 10, 11, 10]
 ```
 
-2026-10-26 10 → 2026-11-28 11（+1）
+2026-10-27 10 → 2026-11-29 10（+0）
 
 
 ---

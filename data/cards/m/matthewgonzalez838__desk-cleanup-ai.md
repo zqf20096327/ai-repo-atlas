@@ -1,6 +1,6 @@
 # matthewgonzalez838/desk-cleanup-ai
 
-⭐ 42 · C++ · MIT · 推送 2026-11-25 · [GitHub](https://github.com/matthewgonzalez838/desk-cleanup-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 内容识别的 Windows 文件整理去重便携工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

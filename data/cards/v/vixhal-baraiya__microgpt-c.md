@@ -1,6 +1,6 @@
 # vixhal-baraiya/microgpt-c
 
-⭐ 855 · C · MIT · 推送 2026-08-17 · [GitHub](https://github.com/vixhal-baraiya/microgpt-c) · 个人维护
+⭐ 856 · C · MIT · 推送 2026-08-17 · [GitHub](https://github.com/vixhal-baraiya/microgpt-c) · 个人维护
 
 **单文件纯 C 实现的字符级 GPT 训练与推理库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vixhal-baraiya/microgpt-c 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 847 --> 856
-    line [850, 849, 848, 850, 851, 853, 855, 855]
+    title "vixhal-baraiya/microgpt-c 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 847 --> 857
+    line [849, 848, 850, 851, 853, 855, 856]
 ```
 
-2026-10-26 850 → 2026-11-28 855（+5）
+2026-10-27 849 → 2026-11-29 856（+7）
 
 
 ---

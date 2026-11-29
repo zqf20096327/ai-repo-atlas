@@ -46,12 +46,12 @@ SUSE 维护的 MCP（Model Context Protocol）通用代理系统：以统一服�
 ```mermaid
 xychart-beta
     title "SUSE/suse-ai-up 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-26 32 → 2026-11-28 32（+0）
+2026-10-27 32 → 2026-11-29 32（+0）
 
 
 ---

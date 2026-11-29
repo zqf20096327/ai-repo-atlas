@@ -1,6 +1,6 @@
 # oil-oil/codex
 
-⭐ 108 · PowerShell · 推送 2026-11-18 · [GitHub](https://github.com/oil-oil/codex) · 个人维护 · 中文 README
+⭐ 109 · PowerShell · 推送 2026-11-18 · [GitHub](https://github.com/oil-oil/codex) · 个人维护 · 中文 README
 
 **让其他 Agent 把 Codex CLI 当作可持续会话的编码子 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oil-oil/codex 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 103 --> 109
-    line [104, 105, 107, 108, 108]
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 103 --> 110
+    line [104, 105, 107, 108, 109]
 ```
 
-2026-11-14 104 → 2026-11-28 108（+4）
+2026-11-14 104 → 2026-11-29 109（+5）
 
 
 ---

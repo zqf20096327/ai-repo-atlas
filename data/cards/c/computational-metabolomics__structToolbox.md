@@ -46,12 +46,12 @@ R/Bioconductor 包，基于 struct 包的类模板为代谢组学及其他组学
 ```mermaid
 xychart-beta
     title "computational-metabolomics/structToolbox 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lengfengng-tech/dsh-workspace-memories
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lengfengng-tech/dsh-workspace-memories) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 DSH 提供每工作区持久记忆的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的插件，为每个工作区提供独立记忆目录�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # OrrisTech/Awesome-AI-Design-Tools
 
-⭐ 13 · 推送 2026-09-27 · [GitHub](https://github.com/OrrisTech/Awesome-AI-Design-Tools) · [官网](https://designaitool.com) · 组织维护
+⭐ 13 · 推送 2026-11-28 · [GitHub](https://github.com/OrrisTech/Awesome-AI-Design-Tools) · [官网](https://figviz.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-design-tools) · 组织维护
 
 **AI 设计工具策展清单：按设计领域分类收录工具条目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "OrrisTech/Awesome-AI-Design-Tools 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

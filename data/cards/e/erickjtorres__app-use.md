@@ -1,6 +1,6 @@
 # erickjtorres/app-use
 
-⭐ 69 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/erickjtorres/app-use) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/erickjtorres/app-use) · 个人维护
 
 **让 AI agent 通过 Appium 控制移动应用的 Python 框架**
 
@@ -45,12 +45,12 @@ App Use 是一个 Python 库，用于连接 AI agent 与 iOS/Android 移动应�
 ```mermaid
 xychart-beta
     title "erickjtorres/app-use 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-10-26 69 → 2026-11-28 69（+0）
+2026-10-27 69 → 2026-11-29 69（+0）
 
 
 ---

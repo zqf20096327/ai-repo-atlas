@@ -1,6 +1,6 @@
 # TCXX/ObjaversePlusPlus
 
-⭐ 116 · Python · NOASSERTION · 推送 2025-12-04 · [GitHub](https://github.com/TCXX/ObjaversePlusPlus) · [官网](https://huggingface.co/datasets/cindyxl/ObjaversePlusPlus) · 组织维护
+⭐ 115 · Python · NOASSERTION · 推送 2025-12-04 · [GitHub](https://github.com/TCXX/ObjaversePlusPlus) · [官网](https://huggingface.co/datasets/cindyxl/ObjaversePlusPlus) · 组织维护
 
 **带质量标注的精选 3D 物体数据集，供筛选训练数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TCXX/ObjaversePlusPlus 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 115 --> 117
-    line [116, 116]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 114 --> 117
+    line [116, 115]
 ```
 
-2026-10-26 116 → 2026-11-28 116（+0）
+2026-10-27 116 → 2026-11-29 115（-1）
 
 
 ---

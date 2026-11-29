@@ -1,6 +1,6 @@
 # JK-Ai-Era/octopi
 
-⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/JK-Ai-Era/octopi) · 个人维护 · 中文 README
+⭐ 107 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/JK-Ai-Era/octopi) · 个人维护 · 中文 README
 
 **可嵌入的 Agent 引擎：为产品提供会话运行时与治理**
 
@@ -39,6 +39,18 @@ Octopi 定位为可嵌入的 agent 引擎：宿主产品保留身份与权限边
 
 > L34: Octopi is an **embeddable agent engine** — a component you build AI-powered
 > L40: - **The engine keeps the runtime.** Session, Run, memory, context, tools,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JK-Ai-Era/octopi 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 96 --> 108
+    line [97, 107]
+```
+
+2026-11-28 97 → 2026-11-29 107（+10）
 
 
 ---

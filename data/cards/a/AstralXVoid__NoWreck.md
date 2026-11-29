@@ -1,6 +1,6 @@
 # AstralXVoid/NoWreck
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/AstralXVoid/NoWreck) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/AstralXVoid/NoWreck) · 个人维护
 
 **CLI 工具：核验 AI 代码变更声明与实际结构改动是否一致**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AstralXVoid/NoWreck 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 11（-1）
 
 
 ---

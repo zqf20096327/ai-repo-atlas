@@ -1,6 +1,6 @@
 # Spritz-Labs/spritz
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/Spritz-Labs/spritz) · [官网](https://app.spritz.chat) · 组织维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/Spritz-Labs/spritz) · [官网](https://app.spritz.chat) · 组织维护
 
 **Web3 去中心化聊天应用：加密通信、视频通话、直播与自定义 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Spritz-Labs/spritz 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 20（-1）
 
 
 ---

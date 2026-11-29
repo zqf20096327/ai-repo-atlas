@@ -1,6 +1,6 @@
 # di37/EvalSurfer
 
-⭐ 12 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/di37/EvalSurfer) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/di37/EvalSurfer) · 个人维护
 
 **AI 应用评测框架：由用户已有 agent 担任评审，框架提供确定性度量工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "di37/EvalSurfer 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 13（+1）
 
 
 ---

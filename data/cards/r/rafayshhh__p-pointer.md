@@ -1,6 +1,6 @@
 # rafayshhh/p-pointer
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/rafayshhh/p-pointer) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/rafayshhh/p-pointer) · 个人维护
 
 **用自然语言让 AI 代操作 Photoshop 的桌面代理**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "rafayshhh/p-pointer 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-11-28 3（+0）
+2026-11-25 3 → 2026-11-29 3（+0）
 
 
 ---

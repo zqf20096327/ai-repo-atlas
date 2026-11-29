@@ -1,6 +1,6 @@
 # minicoohei/ai-agent-camp
 
-⭐ 348 · Python · 推送 2026-10-07 · [GitHub](https://github.com/minicoohei/ai-agent-camp) · [官网](https://ai-agent.camp) · 个人维护
+⭐ 346 · Python · 推送 2026-10-07 · [GitHub](https://github.com/minicoohei/ai-agent-camp) · [官网](https://ai-agent.camp) · 个人维护
 
 **面向非工程师的 AI Agent 实训课程仓库（Claude Code/Cursor/Codex）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "minicoohei/ai-agent-camp 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-28"]
+    title "minicoohei/ai-agent-camp 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-29"]
     y-axis "stars" 344 --> 350
-    line [346, 345, 347, 348, 349, 348, 348]
+    line [345, 347, 348, 349, 348, 346]
 ```
 
-2026-10-26 346 → 2026-11-28 348（+2）
+2026-10-27 345 → 2026-11-29 346（+1）
 
 
 ---

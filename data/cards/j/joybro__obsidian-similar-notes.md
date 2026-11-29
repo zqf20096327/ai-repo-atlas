@@ -1,6 +1,6 @@
 # joybro/obsidian-similar-notes
 
-⭐ 109 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
 
 **Obsidian 插件：打开笔记时显示语义相似的笔记并支持语义搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "joybro/obsidian-similar-notes 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-10-26 109 → 2026-11-28 109（+0）
+2026-10-27 109 → 2026-11-29 109（+0）
 
 
 ---

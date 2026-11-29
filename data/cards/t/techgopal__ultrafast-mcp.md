@@ -1,6 +1,6 @@
 # techgopal/ultrafast-mcp
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/techgopal/ultrafast-mcp) · 个人维护
+⭐ 15 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/techgopal/ultrafast-mcp) · 个人维护
 
 **Rust 语言的 MCP 协议实现框架，供开发者构建 MCP 服务器与客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "techgopal/ultrafast-mcp 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-26 15 → 2026-11-28 15（+0）
+2026-10-27 15 → 2026-11-29 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlexHettle/MeadowPy
 
-⭐ 35 · Python · 推送 2026-11-26 · [GitHub](https://github.com/AlexHettle/MeadowPy) · 个人维护
+⭐ 35 · Python · 推送 2026-11-28 · [GitHub](https://github.com/AlexHettle/MeadowPy) · 个人维护
 
 **面向初学者的 Python IDE，内置本地 AI 助手与调试器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlexHettle/MeadowPy 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-10-26 34 → 2026-11-28 35（+1）
+2026-10-27 34 → 2026-11-29 35（+1）
 
 
 ---

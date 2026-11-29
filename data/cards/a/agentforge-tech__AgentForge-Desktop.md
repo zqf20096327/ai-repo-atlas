@@ -1,6 +1,6 @@
 # agentforge-tech/AgentForge-Desktop
 
-⭐ 3 · Java · 推送 2026-11-27 · [GitHub](https://github.com/agentforge-tech/AgentForge-Desktop) · 组织维护 · 中文 README
+⭐ 3 · Java · 推送 2026-11-28 · [GitHub](https://github.com/agentforge-tech/AgentForge-Desktop) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI agent 工作台：装一个应用即可与 agent 对话**
 
@@ -41,6 +41,18 @@
 > L5: A local-first AI agent workbench for macOS and Windows. AgentForge Desktop pairs a Vue 2 + Vite + Electron shell wit
 > L17: - **Zero setup** — Electron launches the backend JAR on a free local port with a one-time token; no JDK, Maven, or 
 > L19: - **Real agent loop** — streaming reasoning, tool calls, workspace-aware execution, and cancellable runs, not a cha
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agentforge-tech/AgentForge-Desktop 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # assassin808/learn-from-lessons
 
-⭐ 45 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/assassin808/learn-from-lessons) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/assassin808/learn-from-lessons) · 个人维护
 
 **让编码 agent 从用户纠正中沉淀经验教训的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "assassin808/learn-from-lessons 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28"]
+    title "assassin808/learn-from-lessons 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 29 --> 50
-    line [30, 39, 43, 45, 46, 47, 49, 45]
+    line [30, 39, 43, 45, 46, 47, 49, 45, 44]
 ```
 
-2026-11-10 30 → 2026-11-28 45（+15）
+2026-11-10 30 → 2026-11-29 44（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # ComsIndeed/llm-json-stream-dart
 
-⭐ 15 · Dart · MIT · 推送 2026-06-24 · [GitHub](https://github.com/ComsIndeed/llm-json-stream-dart) · [官网](https://pub.dev/packages/llm_json_stream) · 个人维护
+⭐ 14 · Dart · MIT · 推送 2026-06-24 · [GitHub](https://github.com/ComsIndeed/llm-json-stream-dart) · [官网](https://pub.dev/packages/llm_json_stream) · 个人维护
 
 **Dart 流式 JSON 解析库：LLM 流式响应边到边解析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ComsIndeed/llm-json-stream-dart 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-10-26 15 → 2026-11-28 15（+0）
+2026-10-27 15 → 2026-11-29 14（-1）
 
 
 ---

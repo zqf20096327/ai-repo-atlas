@@ -47,12 +47,12 @@ WP2TXT 读取 bzip2 压缩的 Wikipedia XML dump，去除 MediaWiki 标记，输
 ```mermaid
 xychart-beta
     title "yohasebe/wp2txt 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 195 --> 197
     line [196, 196]
 ```
 
-2026-10-26 196 → 2026-11-28 196（+0）
+2026-10-27 196 → 2026-11-29 196（+0）
 
 
 ---

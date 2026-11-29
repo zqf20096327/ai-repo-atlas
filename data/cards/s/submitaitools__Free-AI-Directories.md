@@ -1,6 +1,6 @@
 # submitaitools/Free-AI-Directories
 
-⭐ 83 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/submitaitools/Free-AI-Directories) · [官网](https://submitaitools.org) · 组织维护
+⭐ 85 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/submitaitools/Free-AI-Directories) · [官网](https://submitaitools.org) · 组织维护
 
 **免费 AI 工具目录站清单：附 DA 分数与提交链接**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "submitaitools/Free-AI-Directories 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 79 --> 84
-    line [80, 82, 83, 80, 83, 83]
+    title "submitaitools/Free-AI-Directories 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 79 --> 86
+    line [82, 83, 80, 83, 85]
 ```
 
-2026-10-26 80 → 2026-11-28 83（+3）
+2026-10-27 82 → 2026-11-29 85（+3）
 
 
 ---

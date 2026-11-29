@@ -1,6 +1,6 @@
 # cablate/llm-atomic-wiki
 
-⭐ 153 · Shell · 推送 2026-04-20 · [GitHub](https://github.com/cablate/llm-atomic-wiki) · 个人维护 · 中文 README
+⭐ 152 · Shell · 推送 2026-04-20 · [GitHub](https://github.com/cablate/llm-atomic-wiki) · 个人维护 · 中文 README
 
 **个人知识库编译框架：扩展 Karpathy LLM Wiki 模式**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cablate/llm-atomic-wiki 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
     y-axis "stars" 150 --> 154
-    line [151, 152, 151, 152, 153, 153]
+    line [151, 152, 151, 152, 153, 152]
 ```
 
-2026-10-26 151 → 2026-11-28 153（+2）
+2026-10-27 151 → 2026-11-29 152（+1）
 
 
 ---

@@ -44,12 +44,12 @@ OptunaHub Registry 的前端仓库：提供 OptunaHub 网站的 Web 界面，Opt
 ```mermaid
 xychart-beta
     title "optuna/optunahub-web 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

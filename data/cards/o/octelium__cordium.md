@@ -1,6 +1,6 @@
 # octelium/cordium
 
-⭐ 92 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/octelium/cordium) · [官网](https://octelium.com/docs/cordium) · 组织维护
+⭐ 93 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/octelium/cordium) · [官网](https://octelium.com/docs/cordium) · 组织维护
 
 **面向开发者与 AI agent 的身份驱动沙箱执行与无凭证基础设施访问平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "octelium/cordium 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 84 --> 93
-    line [85, 86, 87, 88, 89, 90, 91, 92]
+    title "octelium/cordium 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 84 --> 94
+    line [85, 86, 87, 88, 89, 90, 91, 92, 93]
 ```
 
-2026-10-26 85 → 2026-11-28 92（+7）
+2026-10-27 85 → 2026-11-29 93（+8）
 
 
 ---

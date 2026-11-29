@@ -1,6 +1,6 @@
 # LM-Kit/Maestro
 
-⭐ 42 · C# · MIT · 推送 2026-02-10 · [GitHub](https://github.com/LM-Kit/Maestro) · [官网](https://lm-kit.com/) · 组织维护
+⭐ 41 · C# · MIT · 推送 2026-02-10 · [GitHub](https://github.com/LM-Kit/Maestro) · [官网](https://lm-kit.com/) · 组织维护
 
 **离线运行本地大模型的桌面 AI 助手/聊天 Agent 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LM-Kit/Maestro 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 40 --> 43
+    line [42, 41]
 ```
 
-2026-10-26 42 → 2026-11-28 42（+0）
+2026-10-27 42 → 2026-11-29 41（-1）
 
 
 ---

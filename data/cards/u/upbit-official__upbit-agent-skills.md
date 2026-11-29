@@ -1,6 +1,6 @@
 # upbit-official/upbit-agent-skills
 
-⭐ 38 · 推送 2026-11-26 · [GitHub](https://github.com/upbit-official/upbit-agent-skills) · 组织维护
+⭐ 37 · 推送 2026-11-26 · [GitHub](https://github.com/upbit-official/upbit-agent-skills) · 组织维护
 
 **让 AI agent 通过自然语言调用 Upbit 交易所 API 的技能包**
 
@@ -45,12 +45,12 @@ Upbit（Dunamu）官方发布的 AI agent 技能集：通过 npx skills 命令�
 ```mermaid
 xychart-beta
     title "upbit-official/upbit-agent-skills 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-10-26 38 → 2026-11-28 38（+0）
+2026-10-27 38 → 2026-11-29 37（-1）
 
 
 ---

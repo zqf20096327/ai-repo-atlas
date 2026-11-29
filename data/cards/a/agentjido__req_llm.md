@@ -1,6 +1,6 @@
 # agentjido/req_llm
 
-⭐ 611 · Elixir · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
+⭐ 611 · Elixir · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
 
 **Elixir 开发者跨厂商统一调用 LLM API 的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentjido/req_llm 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-22", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-18", "2026-11-22", "2026-11-29"]
     y-axis "stars" 601 --> 612
     line [602, 604, 606, 607, 608, 610, 611, 611]
 ```
 
-2026-10-26 602 → 2026-11-28 611（+9）
+2026-10-27 602 → 2026-11-29 611（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # EricTechPro/jarvis
 
-⭐ 28 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
+⭐ 92 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
 
 **语音驱动的桌面 AI 助手：看屏、指点、画图、点击并调用工具**
 
@@ -40,6 +40,18 @@
 > L5:  Talk to your computer like Jarvis.
 > L97: - Local     Ollama, LM Studio
 > L37: cd jarvis/showcase/tauri
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EricTechPro/jarvis 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 22 --> 98
+    line [28, 92]
+```
+
+2026-11-28 28 → 2026-11-29 92（+64）
 
 
 ---

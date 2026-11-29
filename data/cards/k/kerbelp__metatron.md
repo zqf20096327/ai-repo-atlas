@@ -1,6 +1,6 @@
 # kerbelp/metatron
 
-⭐ 27 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kerbelp/metatron) · [官网](https://getmetatron.com/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kerbelp/metatron) · [官网](https://getmetatron.com/) · 个人维护
 
 **为 AI 编程 agent 提供 git 内团队决策上下文层的工具**
 
@@ -45,12 +45,12 @@ Metatron 把代码库的实现决策（模式、被否决的做法、边界情�
 ```mermaid
 xychart-beta
     title "kerbelp/metatron 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-26 27 → 2026-11-28 27（+0）
+2026-10-27 27 → 2026-11-29 27（+0）
 
 
 ---

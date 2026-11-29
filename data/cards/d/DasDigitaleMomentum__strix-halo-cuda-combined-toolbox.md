@@ -1,6 +1,6 @@
 # DasDigitaleMomentum/strix-halo-cuda-combined-toolbox
 
-⭐ 21 · Shell · MIT · 推送 2026-10-16 · [GitHub](https://github.com/DasDigitaleMomentum/strix-halo-cuda-combined-toolbox) · [官网](https://www.das-digitale-momentum.de/en/open-source/#strix-halo-cuda-combined-toolbox) · 个人维护
+⭐ 22 · Shell · MIT · 推送 2026-10-16 · [GitHub](https://github.com/DasDigitaleMomentum/strix-halo-cuda-combined-toolbox) · [官网](https://www.das-digitale-momentum.de/en/open-source/#strix-halo-cuda-combined-toolbox) · 个人维护
 
 **在单容器中同时编译 ROCm 与 CUDA 后端运行 llama.cpp 的双 GPU 推理工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DasDigitaleMomentum/strix-halo-cuda-combined-toolbox 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 20, 22, 21, 21]
+    line [20, 21, 20, 22, 21, 22]
 ```
 
-2026-10-26 20 → 2026-11-28 21（+1）
+2026-10-27 20 → 2026-11-29 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NLP-LOVE/Introduction-NLP
 
-⭐ 2,271 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/NLP-LOVE/Introduction-NLP) · [官网](http://era.dx3906.info) · 个人维护 · 中文 README
+⭐ 2,270 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/NLP-LOVE/Introduction-NLP) · [官网](http://era.dx3906.info) · 个人维护 · 中文 README
 
 **《自然语言处理入门》一书的学习笔记与知识梳理**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "NLP-LOVE/Introduction-NLP 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-01", "2026-11-16", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 2270 --> 2275
-    line [2273, 2274, 2273, 2272, 2271, 2271]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-16", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 2269 --> 2275
+    line [2273, 2274, 2273, 2272, 2271, 2270]
 ```
 
-2026-10-26 2,273 → 2026-11-28 2,271（-2）
+2026-10-27 2,273 → 2026-11-29 2,270（-3）
 
 
 ---

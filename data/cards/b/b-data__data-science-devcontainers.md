@@ -46,12 +46,12 @@ b-data GmbH 维护的 dev container 镜像集合，提供 linux/amd64 与 linux/
 ```mermaid
 xychart-beta
     title "b-data/data-science-devcontainers 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-26 41 → 2026-11-28 41（+0）
+2026-10-27 41 → 2026-11-29 41（+0）
 
 
 ---

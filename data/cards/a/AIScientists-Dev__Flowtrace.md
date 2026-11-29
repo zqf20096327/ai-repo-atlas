@@ -1,6 +1,6 @@
 # AIScientists-Dev/Flowtrace
 
-⭐ 484 · TypeScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/AIScientists-Dev/Flowtrace) · [官网](https://morphmind.ai) · 组织维护 · 中文 README
+⭐ 482 · TypeScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/AIScientists-Dev/Flowtrace) · [官网](https://morphmind.ai) · 组织维护 · 中文 README
 
 **把 agent 的工作流转为可留存、可复用、可逐步验证的 trace 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIScientists-Dev/Flowtrace 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-28"]
+    title "AIScientists-Dev/Flowtrace 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-29"]
     y-axis "stars" 481 --> 486
-    line [483, 482, 483, 484, 483, 484, 483, 484, 485, 483, 484, 484]
+    line [482, 483, 484, 483, 484, 483, 484, 485, 483, 484, 482]
 ```
 
-2026-10-26 483 → 2026-11-28 484（+1）
+2026-10-27 482 → 2026-11-29 482（+0）
 
 
 ---

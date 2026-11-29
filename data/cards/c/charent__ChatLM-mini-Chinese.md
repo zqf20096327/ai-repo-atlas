@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "charent/ChatLM-mini-Chinese 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-28"]
+    title "charent/ChatLM-mini-Chinese 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29"]
     y-axis "stars" 1737 --> 1740
-    line [1738, 1739]
+    line [1738, 1739, 1739]
 ```
 
-2026-11-23 1,738 → 2026-11-28 1,739（+1）
+2026-11-23 1,738 → 2026-11-29 1,739（+1）
 
 
 ---

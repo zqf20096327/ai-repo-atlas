@@ -43,12 +43,12 @@ Hector Pulido 的 GitHub 个人主页配置仓库，README 由生成器自动生
 ```mermaid
 xychart-beta
     title "HectorPulido/HectorPulido 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

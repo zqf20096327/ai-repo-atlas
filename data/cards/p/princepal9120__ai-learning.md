@@ -1,6 +1,6 @@
 # princepal9120/ai-learning
 
-⭐ 28 · Jupyter Notebook · 推送 2026-04-29 · [GitHub](https://github.com/princepal9120/ai-learning) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI/ML/GenAI/Agentic AI 学习路线资源清单**
 

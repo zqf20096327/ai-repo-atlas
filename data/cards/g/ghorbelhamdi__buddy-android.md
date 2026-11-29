@@ -1,10 +1,10 @@
 # ghorbelhamdi/buddy-android
 
-⭐ 344 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护
+⭐ 349 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护
 
-**Android 浮窗 AI 助手：让 agent 替你操作手机**
+**给 Android 用户的悬浮球 AI 助手：代读屏、点击与输入**
 
-一个 Android 浮动聊天气泡应用，将 Claude Code、Codex、OpenCode、Antigravity CLI、Grok、Copilot、Pi 等 agent 接入手机：读取屏幕、点击、输入以完成用户指令，发送/购买/删除前先请求确认。agent 运行在应用内的 Alpine proot Linux 中，通过本地 MCP 服务器调用无障碍服务的手机工具。支持多 agent 协作聊天、后台隐藏屏执行、例程复用、应用内浏览器，以及通过 llama.cpp 在手机 NPU/GPU/CPU 上离线运行 Gemma/Qwen 模型。需 Android 11+ 64 位，无需 PC、adb 或 root；Google Play 拒绝其上架，通过 APK 或 F-Droid 分发。
+一个 Android 悬浮气泡应用，接入 Claude Code、Codex、OpenCode、Antigravity、Grok、Copilot、Pi 等 agent，通过无障碍服务读取屏幕并执行点击、输入、滚动等操作，完成发消息、购物、智能家居等任务。agent 在应用内的 Alpine Linux（proot）中运行，经本地 MCP 服务器调用手机工具；发送/支付/删除类操作默认需用户批准。支持多 agent 协作、通知自动化、例行任务、内置浏览器与手机上运行本地模型（llama.cpp）。需 Android 11+ 64 位，无需 root、adb 或 PC。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 本地 MCP 服务器暴露读屏/点击/输入等手机工具给 agent
-- 多 agent 团队协作（leader+workers、pipeline、doer+checker 模式）
-- llama.cpp 在手机 NPU/GPU/CPU 离线运行 Gemma/Qwen，或连接 Ollama/LM Studio/llama.cpp 服务器
-- 操作前强制确认（Send/Pay/Delete 类按钮硬限制），不输入密码
+- 悬浮气泡内多个 agent（Claude Code/Codex/OpenCode/Grok 等）代操作手机应用
+- 发送、发布、购买、删除前强制用户批准（Buddy 侧硬限制）
+- 手机本地运行 Gemma/Qwen（llama.cpp，NPU/GPU/CPU）或连接电脑上的 Ollama/LM Studio/llama.cpp
+- 多 agent 团队模式：leader+workers、pipeline、doer+checker
 
 ## 适用场景
 
-- 用自然语言让 agent 代发消息、购物、操作智能家居
-- 通知到达时按规则自动回复并经确认
-- 无账号地用 OpenCode 免费模型离线驱动手机任务
-- 在手机上直接让 agent 构建并安装 APK 应用
+- 用自然语言让 AI 代发消息、比价购物、操作设置
+- 收到 WhatsApp 客户询问时按预设话术自动回复
+- 把已完成的任务步骤存为例行任务一键重跑
+- 在手机上让 agent 生成并安装一个简单 APK 应用
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `多智能体` `推理引擎` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "ghorbelhamdi/buddy-android 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 101 --> 366
-    line [127, 134, 137, 138, 141, 146, 148, 156, 123, 198, 209, 216, 218, 223, 232, 249, 269, 288, 294, 303, 308, 313, 318, 325, 333, 340, 344]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 101 --> 371
+    line [134, 137, 138, 141, 146, 148, 156, 123, 198, 209, 216, 218, 223, 232, 249, 269, 288, 294, 303, 308, 313, 318, 325, 333, 340, 344, 349]
 ```
 
-2026-10-26 127 → 2026-11-28 344（+217）
+2026-10-27 134 → 2026-11-29 349（+215）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `0697f858b9db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1d2a754e0f36` · [字段定义](../../DATASET.md)*

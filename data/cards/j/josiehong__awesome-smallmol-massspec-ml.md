@@ -1,6 +1,6 @@
 # josiehong/awesome-smallmol-massspec-ml
 
-⭐ 42 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/josiehong/awesome-smallmol-massspec-ml) · 个人维护
+⭐ 43 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/josiehong/awesome-smallmol-massspec-ml) · 个人维护
 
 **小分子质谱机器学习论文与代码策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "josiehong/awesome-smallmol-massspec-ml 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-10-26 42 → 2026-11-28 42（+0）
+2026-10-27 42 → 2026-11-29 43（+1）
 
 
 ---

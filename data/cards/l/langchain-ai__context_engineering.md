@@ -44,13 +44,13 @@ LangChain 官方团队维护的上下文工程教学仓库，包含 4 个 Jupyte
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/context_engineering 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "langchain-ai/context_engineering 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 201 --> 204
-    line [203, 202, 203]
+    line [203, 202, 203, 203]
 ```
 
-2026-10-26 203 → 2026-11-28 203（+0）
+2026-10-27 203 → 2026-11-29 203（+0）
 
 
 ---

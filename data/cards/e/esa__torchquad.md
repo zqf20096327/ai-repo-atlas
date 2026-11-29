@@ -1,6 +1,6 @@
 # esa/torchquad
 
-⭐ 229 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/esa/torchquad) · [官网](https://www.esa.int/gsp/ACT/open_source/torchquad/) · 组织维护
+⭐ 228 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/esa/torchquad) · [官网](https://www.esa.int/gsp/ACT/open_source/torchquad/) · 组织维护
 
 **面向科研与 ML 社区的 GPU 高维数值积分库**
 
@@ -47,12 +47,12 @@ torchquad 提供 GPU 上的任意维数值积分，基于 autoray 构建，支�
 ```mermaid
 xychart-beta
     title "esa/torchquad 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 228 --> 230
-    line [229, 229]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 227 --> 230
+    line [229, 228]
 ```
 
-2026-10-26 229 → 2026-11-28 229（+0）
+2026-10-27 229 → 2026-11-29 228（-1）
 
 
 ---

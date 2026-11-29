@@ -1,10 +1,10 @@
 # monbooru/monbooru
 
-⭐ 160 · Go · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://monbooru.github.io/demo/) · 个人维护
+⭐ 161 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://monbooru.github.io/demo/) · 个人维护
 
-**个人图片库的自托管 booru 式标签画廊**
+**个人媒体库的自托管 Danbooru 风格标签画廊**
 
-单二进制 Go 应用，本地部署的 Danbooru 风格标签画廊，管理本地图片、视频、GIF 与漫画压缩包。核心机制：手动打标或用 ONNX 模型（WD14、JoyTag 等）本地自动打标，按标签检索；读取 A1111/Forge 与 ComfyUI 的生成元数据；SHA-256 去重与近似重复检测；文件监视器自动入库。应用本身不联网，在线功能由可选伴生工具 monloader 承担；每个画廊对应一个 SQLite 文件，定位为本地网络使用，不建议暴露公网。
+自托管的单机图库应用：以 Danbooru 风格的标签体系管理本地图片、视频、GIF 与漫画压缩包，支持文件监视、SHA-256 去重、标签管理（合并/别名/implication/来源追踪）、复杂搜索语法与批量操作。可选本地 ONNX 模型自动打标（WD14、PixAI 等，CPU 或 GPU）；联网功能由可选伴侣程序 monloader/monworker 承担。主体为单个 Go 二进制，每库一个 SQLite 文件，通过浏览器访问 localhost:8455。README 明确不建议直接暴露公网。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 本地 ONNX 自动打标（WD14 SwinV2、JoyTag、Camie v2 等，CPU/GPU 可运行）
-- 读取 A1111/Forge 与 ComfyUI 生成元数据（提示词、模型、种子、工作流）
-- SHA-256 去重与近似重复检测，带并排审阅清理工具
-- 单 Go 二进制 + 每画廊一个 SQLite 文件，无数据库服务器
+- 本地 ONNX 模型自动打标（WD14、JoyTag、PixAI 等，可多模型并行，支持视频与压缩包）
+- 标签来源追踪（provenance）：可按来源查看、映射与移除标签
+- SHA-256 去重与近似重复检测及并排清理工具
+- 读取 A1111/Forge 与 ComfyUI 的生成元数据（提示词、模型、种子、完整工作流）
 
 ## 适用场景
 
-- 整理本地动漫/漫画图片收藏并按标签检索
-- 离线环境给个人图片库自动打标签
-- 管理 AI 生图产出的图片并保留生成参数
-- 在本地网络自建带密码访问的私人画廊
+- 本地收藏的图片/漫画用标签体系组织并快速检索
+- 用本地模型为动漫图片批量自动打标
+- 管理 AI 生成图并保留完整的生成参数
+- 在局域网内多设备（含手机）浏览个人图库
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: Your own private, lightweight and fast booru: a tag-based image gallery, in the style of Danbooru, for your files.
-> L5: Designed for organizing your local media collection: images, videos, animated GIFs and manga archives. Tag it by han
+> L3: Your own private, lightweight and fast booru: a Danbooru-style tag-based gallery for your local media.
+> L28: - **Auto-tagging** with ONNX models (WD14 SwinV2, animetimm EVA02, JoyTag, Camie v2, PixAI, or any compatible model
+> L6: Monbooru is fully functional as a standalone application. The app itself never touches the internet; online features
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "monbooru/monbooru 星数(近 23 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 108 --> 164
-    line [112, 117, 123, 129, 130, 112, 138, 141, 143, 145, 146, 147, 149, 150, 151, 153, 154, 153, 155, 156, 158, 159, 160]
+    title "monbooru/monbooru 星数(近 24 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 108 --> 165
+    line [112, 117, 123, 129, 130, 112, 138, 141, 143, 145, 146, 147, 149, 150, 151, 153, 154, 153, 155, 156, 158, 159, 160, 161]
 ```
 
-2026-10-26 112 → 2026-11-28 160（+48）
+2026-10-27 112 → 2026-11-29 161（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `b8f085b28883` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b552039505dd` · [字段定义](../../DATASET.md)*

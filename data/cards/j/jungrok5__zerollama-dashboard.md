@@ -1,6 +1,6 @@
 # jungrok5/zerollama-dashboard
 
-⭐ 34 · HTML · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/jungrok5/zerollama-dashboard) · [官网](https://jungrok5.github.io/zerollama-dashboard/) · 个人维护
+⭐ 35 · HTML · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/jungrok5/zerollama-dashboard) · [官网](https://jungrok5.github.io/zerollama-dashboard/) · 个人维护
 
 **单 HTML 文件的 llama.cpp 服务器监控面板，带聊天面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jungrok5/zerollama-dashboard 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 31, 32, 33, 34, 34]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 31, 32, 33, 34, 35]
 ```
 
-2026-10-26 31 → 2026-11-28 34（+3）
+2026-10-27 31 → 2026-11-29 35（+4）
 
 
 ---

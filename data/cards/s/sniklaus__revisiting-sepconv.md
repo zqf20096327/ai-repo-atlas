@@ -1,6 +1,6 @@
 # sniklaus/revisiting-sepconv
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/sniklaus/revisiting-sepconv) · 个人维护
+⭐ 93 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/sniklaus/revisiting-sepconv) · 个人维护
 
 **视频帧插值论文的 PyTorch 参考实现：两帧生成中间帧**
 
@@ -45,12 +45,12 @@ Revisiting Adaptive Convolutions for Video Frame Interpolation (WACV 2021) 的�
 ```mermaid
 xychart-beta
     title "sniklaus/revisiting-sepconv 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-28"]
+    x-axis ["2026-11-16", "2026-11-29"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-16 93 → 2026-11-28 93（+0）
+2026-11-16 93 → 2026-11-29 93（+0）
 
 
 ---

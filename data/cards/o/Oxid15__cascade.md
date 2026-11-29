@@ -1,6 +1,6 @@
 # Oxid15/cascade
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/Oxid15/cascade) · [官网](https://oxid15.github.io/cascade/en/latest) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Oxid15/cascade) · [官网](https://oxid15.github.io/cascade/en/latest) · 个人维护
 
 **本地优先的轻量 MLOps 库：用 Python 与文件系统跟踪实验/数据/模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Oxid15/cascade 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # eracle/OpenOutSend
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/eracle/OpenOutSend) · [官网](https://openoutreach.app) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/eracle/OpenOutSend) · [官网](https://openoutreach.app) · 个人维护
 
 **面向 B2B 冷邮件外联的发送端 CLI：接收线索并按节奏发送**
 
@@ -46,12 +46,12 @@ OpenOutreach 双件中的发送半部：通过管道读取 OpenOutFind 产出的
 ```mermaid
 xychart-beta
     title "eracle/OpenOutSend 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-29"]
     y-axis "stars" 15 --> 23
     line [16, 17, 18, 19, 20, 21, 22, 22]
 ```
 
-2026-10-26 16 → 2026-11-28 22（+6）
+2026-10-27 16 → 2026-11-29 22（+6）
 
 
 ---

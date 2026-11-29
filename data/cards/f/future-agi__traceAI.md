@@ -1,10 +1,10 @@
 # future-agi/traceAI
 
-⭐ 268 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 268 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
 
-**为 AI 应用与框架提供基于 OpenTelemetry 的调用链追踪框架**
+**面向 AI 应用的 OpenTelemetry 链路追踪框架**
 
-traceAI 提供 AI 应用的可观测追踪：在 SDK 边界插桩，将 LLM 调用、agent、工具执行与检索以 OpenTelemetry span 与 context 串联，支持内容脱敏与经自有 OTel 管道导出。覆盖 80 个集成族、5 种语言（Python/TypeScript/Java/Go/C#），提供 Node.js 零代码追踪、各语言自动插桩与显式 instrumentor。追踪默认发送到 Future AGI 平台，也可配置自有的 tracer provider 与 exporter。Apache 2.0 许可。
+基于 OpenTelemetry 的 AI 应用链路追踪框架：追踪 LLM 调用、Agent、工具与检索过程，以 span 串联模型调用、检索与工具执行。提供零代码接入（Node.js 预加载及 Python/Java/Go/.NET/Ruby 自动探针）与显式 SDK 插桩两种方式，覆盖 80 个集成家族、5 种语言，Apache 2.0 许可。默认捕获提示词与响应内容，可通过环境变量隐藏输入、输出与错误详情，并支持内容掩码与自建 OpenTelemetry 导出管道。追踪结果发送至 Future AGI 平台，也可使用自备 tracer provider 与 exporter。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ traceAI 提供 AI 应用的可观测追踪：在 SDK 边界插桩，将 LLM 调�
 
 ## 能力要点
 
-- 零代码追踪：Node.js 通过 @traceai/auto 预加载即可捕获 AI 调用
-- 5 种语言的 SDK/自动插桩与手动 span API
-- 80 个集成族清单，覆盖模型提供方、agent 框架、RAG/向量库、网关等
-- 内容脱敏配置（FI_HIDE_INPUTS/OUTPUTS/ERROR_DETAILS）
+- 基于 OpenTelemetry span 与 context 追踪 LLM/Agent/工具/检索调用
+- 零代码接入：Node.js 预加载及 Python/Java/Go/.NET/Ruby 自动探针
+- 80 个集成家族，覆盖模型提供商、Agent 框架、向量库、网关等类别
+- 内容掩码与 FI_HIDE_* 环境变量控制捕获内容
 
 ## 适用场景
 
-- 为 LLM 应用接入 OpenTelemetry 追踪并保留现有可观测栈
-- 排查 agent/工具/检索链路中的模型调用
-- 在导出前对提示词与响应内容做脱敏
+- 为 LLM 应用接入分布式链路追踪
+- 排查 Agent 与 RAG 流水线中各环节调用
+- 将既有 OpenTelemetry 观测栈与 AI 调用追踪打通
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ traceAI 提供 AI 应用的可观测追踪：在 SDK 边界插桩，将 LLM 调�
 
 > L3: **OpenTelemetry tracing for AI applications.**
 > L5: Trace LLM calls, agents, tools, and retrieval. Keep your application code and your observability stack.
+> L185: **80 integration families, with language coverage you can inspect.** Each SDK link opens its package source. A das
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "future-agi/traceAI 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28", "2026-11-29"]
     y-axis "stars" 249 --> 269
-    line [260, 261, 262, 264, 265, 266, 250, 266, 267, 268]
+    line [261, 262, 264, 265, 266, 250, 266, 267, 268, 268]
 ```
 
-2026-10-26 260 → 2026-11-28 268（+8）
+2026-10-27 261 → 2026-11-29 268（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `05b71342c4e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `176ab6948329` · [字段定义](../../DATASET.md)*

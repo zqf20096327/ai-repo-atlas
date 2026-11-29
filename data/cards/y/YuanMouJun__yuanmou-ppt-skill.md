@@ -1,6 +1,6 @@
 # YuanMouJun/yuanmou-ppt-skill
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/YuanMouJun/yuanmou-ppt-skill) · [官网](https://ppt.resourcehub.dpdns.org) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/YuanMouJun/yuanmou-ppt-skill) · [官网](https://ppt.resourcehub.dpdns.org) · 个人维护 · 中文 README
 
 **装进 agent 的一句话生成可编辑 PPTX 的技能**
 
@@ -39,6 +39,18 @@
 
 > L12: **在你的 agent 里打一句话，拿回一份真能交付的 `.pptx`。**
 > L24: 跨 agent 通用——WorkBuddy、Trae、Qoder、CodeBuddy、OpenClaw、Claude Code、Cursor、Codex、Antigravity 都能装。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YuanMouJun/yuanmou-ppt-skill 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-28 5 → 2026-11-29 6（+1）
 
 
 ---

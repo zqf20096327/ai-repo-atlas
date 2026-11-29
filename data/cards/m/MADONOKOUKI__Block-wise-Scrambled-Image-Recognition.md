@@ -46,12 +46,12 @@ AAAI-20 AIoT Workshop 论文 "Block-wise Scrambled Image Recognition Using Adapt
 ```mermaid
 xychart-beta
     title "MADONOKOUKI/Block-wise-Scrambled-Image-Recognition 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

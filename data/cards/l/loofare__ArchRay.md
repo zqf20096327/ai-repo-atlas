@@ -40,6 +40,18 @@ ArchRay 以技能/命令形式装入 Claude Code、Cursor、Codex、Pi、Antigra
 > L5:  Equip your AI coding agent to read real source code and build interactive, 100% offline 3D Spatial &amp; 2D Bento a
 > L44:  AI Coding Agent (/archray) -> Deterministic ELK -> Offline Single HTML" width="100%" />
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loofare/ArchRay 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e067b0d50b4f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Bruce848647703/Atlas-MultiAsset-Advisor
 
-⭐ 115 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
+⭐ 123 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor) · 个人维护 · 中文 README
 
 **面向个人投资者的 DeepSeek 多资产投资顾问 Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bruce848647703/Atlas-MultiAsset-Advisor 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 34 --> 122
-    line [41, 69, 81, 91, 104, 106, 115]
+    title "Bruce848647703/Atlas-MultiAsset-Advisor 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 33 --> 131
+    line [41, 69, 81, 91, 104, 106, 115, 123]
 ```
 
-2026-11-08 41 → 2026-11-28 115（+74）
+2026-11-08 41 → 2026-11-29 123（+82）
 
 
 ---

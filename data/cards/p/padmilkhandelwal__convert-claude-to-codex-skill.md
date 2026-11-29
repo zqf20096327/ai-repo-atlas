@@ -1,6 +1,6 @@
 # padmilkhandelwal/convert-claude-to-codex-skill
 
-⭐ 16 · MIT · 推送 2026-05-05 · [GitHub](https://github.com/padmilkhandelwal/convert-claude-to-codex-skill) · 个人维护
+⭐ 15 · MIT · 推送 2026-05-05 · [GitHub](https://github.com/padmilkhandelwal/convert-claude-to-codex-skill) · 个人维护
 
 **将 Claude 技能自动转换为 Codex CLI 可用技能的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "padmilkhandelwal/convert-claude-to-codex-skill 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 14, 15, 16, 16]
+    line [14, 15, 14, 15, 16, 15]
 ```
 
-2026-10-26 14 → 2026-11-28 16（+2）
+2026-10-27 14 → 2026-11-29 15（+1）
 
 
 ---

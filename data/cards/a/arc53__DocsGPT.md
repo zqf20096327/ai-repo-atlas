@@ -1,10 +1,10 @@
 # arc53/DocsGPT
 
-⭐ 18,389 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/arc53/DocsGPT) · [官网](https://app.docsgpt.cloud/) · 组织维护
+⭐ 18,391 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/arc53/DocsGPT) · [官网](https://www.docsgpt.cloud/) · 组织维护 · 中文 README
 
-**基于自有文档构建私有 AI agent 与企业搜索的自托管平台**
+**自托管的文档知识 AI agent 平台，回答带出处**
 
-DocsGPT 将文档、网站和连接的应用转化为带引用来源的 AI agent：支持可视化工作流编排、知识库同步（Google Drive、SharePoint、Confluence、GitHub、S3 等）与 GraphRAG，提供 web 搜索、REST API、MCP 服务器、沙箱代码等工具，并内置 PII/提示注入防护栏。可在自有环境完全自托管，支持云或本地模型，包含 SSO、团队与配额等团队功能。安装器依赖 Docker，也支持 pip、Kubernetes 与离线部署。
+DocsGPT 将文档、网站和连接的应用转换为可回答问题并附引用来源的 AI agent。核心机制包括：从 PDF、Office 文件、网页、音频等构建知识库并可与 Google Drive、SharePoint、Confluence、GitHub、S3 等保持同步（含 GraphRAG）；拖拽式可视化工作流编辑器；沙箱代码执行与 REST API/MCP 工具接入；PII 与提示注入防护栏；面向团队的 SSO、访问控制与用量配额。全部 MIT 许可，可在本地或云端模型下完全自托管运行。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@ DocsGPT 将文档、网站和连接的应用转化为带引用来源的 AI agent
 
 ## 能力要点
 
-- agent 与深度研究模式：多步生成带来源引用的回答
-- 可视化工作流构建器：拖拽式串联 agent、条件与沙箱代码
-- 多模型接入：OpenAI、Anthropic、Google、Groq 或经 Ollama/vLLM 用本地模型
-- MIT 许可，自托管含 SSO（OIDC/SCIM）、角色权限与用量配额
+- 基于文档的 agent 构建，每个回答附带来源引用
+- 拖拽式可视化工作流（agent、条件、状态、沙箱代码）
+- 支持 OpenAI、Anthropic、Google、Groq、OpenRouter 及 Ollama/vLLM 本地模型
+- 提供 widget、OpenAI 兼容 API、MCP 服务器及 Discord/Slack/Telegram 机器人
 
 ## 适用场景
 
-- 把产品手册和内部文档变成可引用来源的问答助手
-- 在自有环境搭建企业知识搜索与 agent 工作流
-- 通过网页组件或 OpenAI 兼容 API 把 agent 集成到产品中
+- 把产品手册和内部文档做成可问答的知识库客服
+- 企业内部知识检索与带引用来源的搜索
+- 为团队搭建带权限与配额的自托管 AI 助手平台
+- 用可视化工作流串联多个 agent 和外部工具
 
 ## 场景标签
 
-`RAG` `文档问答` `工作流自动化` · 领域:效率与自动化
+`文档问答` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L44: DocsGPT turns your documents, sites and connected apps into AI agents that answer with sources. Build agents and
-> L60: - 🤖 **Agents and deep research:** agents with their own prompt, knowledge, tools and model, plus a research mode fo
-> L65: - 🧠 **Any model:** OpenAI, Anthropic, Google, Groq, OpenRouter, or local models through Ollama, vLLM and other Open
+> L3:  Open-source AI agents grounded in your docs. Private, self-hosted, any model.
+> L45: DocsGPT turns your documents, sites and connected apps into AI agents that answer with sources. Build agents and
+> L61: - 🤖 **Agents and deep research:** agents with their own prompt, knowledge, tools and model, plus a research mode fo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arc53/DocsGPT 星数(近 20 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 18328 --> 18394
-    line [18333, 18334, 18335, 18340, 18344, 18349, 18352, 18333, 18365, 18369, 18373, 18375, 18373, 18376, 18374, 18373, 18380, 18379, 18383, 18389]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 18328 --> 18396
+    line [18334, 18335, 18340, 18344, 18349, 18352, 18333, 18365, 18369, 18373, 18375, 18373, 18376, 18374, 18373, 18380, 18379, 18383, 18389, 18391]
 ```
 
-2026-10-26 18,333 → 2026-11-28 18,389（+56）
+2026-10-27 18,334 → 2026-11-29 18,391（+57）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `aec0c85dc9a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `69153821020a` · [字段定义](../../DATASET.md)*

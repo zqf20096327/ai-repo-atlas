@@ -1,6 +1,6 @@
 # 1ove9/antenna-forge
 
-⭐ 1,038 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/1ove9/antenna-forge) · [官网](https://1ove9.github.io/antenna-forge/frontend/playground.html) · 个人维护 · 中文 README
+⭐ 1,039 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/1ove9/antenna-forge) · [官网](https://1ove9.github.io/antenna-forge/frontend/playground.html) · 个人维护 · 中文 README
 
 **AI 驱动的天线逆向设计平台：真电磁仿真在环的拓扑探索优化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "1ove9/antenna-forge 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-15", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 1035 --> 1039
-    line [1036, 1037, 1038, 1038]
+    x-axis ["2026-10-27", "2026-11-15", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 1035 --> 1040
+    line [1036, 1037, 1038, 1039]
 ```
 
-2026-10-26 1,036 → 2026-11-28 1,038（+2）
+2026-10-27 1,036 → 2026-11-29 1,039（+3）
 
 
 ---

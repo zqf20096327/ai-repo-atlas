@@ -1,6 +1,6 @@
 # voocel/openclaw-mini
 
-⭐ 704 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/voocel/openclaw-mini) · 个人维护 · 中文 README
+⭐ 702 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/voocel/openclaw-mini) · 个人维护 · 中文 README
 
 **给学习者的 OpenClaw 核心架构极简复现，含 Agent Loop、记忆与网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voocel/openclaw-mini 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 702 --> 705
-    line [704, 703, 704, 704]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 701 --> 705
+    line [704, 703, 704, 702]
 ```
 
-2026-10-26 704 → 2026-11-28 704（+0）
+2026-10-27 704 → 2026-11-29 702（-2）
 
 
 ---

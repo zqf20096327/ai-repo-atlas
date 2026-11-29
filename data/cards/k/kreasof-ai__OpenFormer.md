@@ -1,6 +1,6 @@
 # kreasof-ai/OpenFormer
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/kreasof-ai/OpenFormer) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/kreasof-ai/OpenFormer) · 组织维护
 
 **基于 tinygrad 的 LLM 运行与微调库，面向非 NVIDIA GPU**
 
@@ -46,12 +46,12 @@ Kreasof AI 开源的库，用于在 AMD、Intel、Apple Silicon 等 GPU 上运�
 ```mermaid
 xychart-beta
     title "kreasof-ai/OpenFormer 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-10-26 30 → 2026-11-28 30（+0）
+2026-10-27 30 → 2026-11-29 29（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hazrat-Ali9/AI-ML-Core-Foundations
 
-⭐ 74 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/Hazrat-Ali9/AI-ML-Core-Foundations) · [官网](https://github.com/Hazrat-Ali9/AI-ML-Core-Foundation) · 个人维护
+⭐ 75 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/Hazrat-Ali9/AI-ML-Core-Foundations) · [官网](https://github.com/Hazrat-Ali9/AI-ML-Core-Foundation) · 个人维护
 
 **AI/ML 基础学习仓库：数学、算法与实践代码合集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/AI-ML-Core-Foundations 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 52 --> 76
-    line [54, 55, 54, 60, 64, 66, 68, 69, 73, 74]
+    title "Hazrat-Ali9/AI-ML-Core-Foundations 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 52 --> 77
+    line [54, 55, 54, 60, 64, 66, 68, 69, 73, 74, 75]
 ```
 
-2026-10-26 54 → 2026-11-28 74（+20）
+2026-10-27 54 → 2026-11-29 75（+21）
 
 
 ---

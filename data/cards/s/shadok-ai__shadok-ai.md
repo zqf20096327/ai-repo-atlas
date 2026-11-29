@@ -1,6 +1,6 @@
 # shadok-ai/shadok-ai
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/shadok-ai/shadok-ai) · [官网](https://shadok.ai) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/shadok-ai/shadok-ai) · [官网](https://shadok.ai) · 组织维护
 
 **并行运行与管控多个 Claude Code agent 的驾驶舱工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shadok-ai/shadok-ai 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28"]
+    title "shadok-ai/shadok-ai 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29"]
     y-axis "stars" 10 --> 16
-    line [11, 12, 13, 11, 14, 15, 15]
+    line [12, 13, 11, 14, 15, 14]
 ```
 
-2026-10-26 11 → 2026-11-28 15（+4）
+2026-10-27 12 → 2026-11-29 14（+2）
 
 
 ---

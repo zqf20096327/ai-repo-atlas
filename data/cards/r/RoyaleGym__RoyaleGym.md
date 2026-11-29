@@ -1,6 +1,6 @@
 # RoyaleGym/RoyaleGym
 
-⭐ 27 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/RoyaleGym/RoyaleGym) · [官网](https://royalegym.github.io/RoyaleGym/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/RoyaleGym/RoyaleGym) · [官网](https://royalegym.github.io/RoyaleGym/) · 个人维护
 
 **用 Python 训练 Clash Royale 机器人对战的 RL 环境库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "RoyaleGym/RoyaleGym 星数(近 11 点)"
-    x-axis ["2026-10-24", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 5 --> 29
-    line [7, 10, 15, 17, 18, 19, 20, 22, 24, 25, 27]
+    title "RoyaleGym/RoyaleGym 星数(近 12 点)"
+    x-axis ["2026-10-25", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 5 --> 30
+    line [7, 10, 15, 17, 18, 19, 20, 22, 24, 25, 27, 28]
 ```
 
-2026-10-24 7 → 2026-11-28 27（+20）
+2026-10-25 7 → 2026-11-29 28（+21）
 
 
 ---

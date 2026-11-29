@@ -1,6 +1,6 @@
 # qihaiyan/springcamp
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/qihaiyan/springcamp) · [官网](https://springcamp.cn) · 个人维护 · 中文 README
+⭐ 29 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qihaiyan/springcamp) · [官网](https://springcamp.cn) · 个人维护 · 中文 README
 
 **30+ 个可独立运行的 Spring Boot 实战示例集合，配中文博客讲解**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qihaiyan/springcamp 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29"]
     y-axis "stars" 26 --> 30
     line [27, 28, 27, 28, 29, 29]
 ```
 
-2026-10-26 27 → 2026-11-28 29（+2）
+2026-10-27 27 → 2026-11-29 29（+2）
 
 
 ---

@@ -46,12 +46,12 @@ Openapi 团队维护的 LLM 优化知识库：以 Markdown 与原始 OpenAPI 3 �
 ```mermaid
 xychart-beta
     title "openapi/openapi-llm-wiki 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 12（+0）
 
 
 ---

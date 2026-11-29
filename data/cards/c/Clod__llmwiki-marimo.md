@@ -1,6 +1,6 @@
 # Clod/llmwiki-marimo
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Clod/llmwiki-marimo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的个人 LLM 维基：把文档编成可阅读可对话的知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

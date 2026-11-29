@@ -1,6 +1,6 @@
 # YEBICHU/index-lander
 
-⭐ 8 · HTML · 推送 2026-10-14 · [GitHub](https://github.com/YEBICHU/index-lander) · [官网](https://index.yebichu.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **向投资者发布 BVB 蓝筹算法指数月度配置的静态报告站**
 

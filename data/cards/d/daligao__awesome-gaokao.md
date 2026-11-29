@@ -1,6 +1,6 @@
 # daligao/awesome-gaokao
 
-⭐ 13 · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/daligao/awesome-gaokao) · 个人维护 · 中文 README
+⭐ 15 · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/daligao/awesome-gaokao) · 个人维护 · 中文 README
 
 **面向高考考生与教育者的开源备考资源精选清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daligao/awesome-gaokao 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 12, 13, 13]
+    x-axis ["2026-11-08", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 10 --> 16
+    line [11, 13, 12, 13, 15]
 ```
 
-2026-11-08 11 → 2026-11-28 13（+2）
+2026-11-08 11 → 2026-11-29 15（+4）
 
 
 ---

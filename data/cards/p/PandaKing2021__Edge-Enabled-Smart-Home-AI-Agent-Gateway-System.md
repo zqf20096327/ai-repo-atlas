@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PandaKing2021/Edge-Enabled-Smart-Home-AI-Agent-Gateway-System 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "PandaKing2021/Edge-Enabled-Smart-Home-AI-Agent-Gateway-System 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 15 --> 18
-    line [17, 16, 17, 16, 16]
+    line [16, 17, 16, 16]
 ```
 
-2026-10-26 17 → 2026-11-28 16（-1）
+2026-10-27 16 → 2026-11-29 16（+0）
 
 
 ---

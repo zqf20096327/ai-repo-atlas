@@ -44,13 +44,13 @@ ComfyUI 自定义节点扩展，替换原生 Save Image 节点后，将 seed、�
 
 ```mermaid
 xychart-beta
-    title "cyberdeliaAI/comfyui-cyberdelia-metadata 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-28"]
+    title "cyberdeliaAI/comfyui-cyberdelia-metadata 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10, 10]
+    line [11, 10, 10]
 ```
 
-2026-10-26 10 → 2026-11-28 10（+0）
+2026-10-27 11 → 2026-11-29 10（-1）
 
 
 ---

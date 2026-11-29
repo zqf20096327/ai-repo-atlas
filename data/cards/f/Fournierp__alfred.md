@@ -1,6 +1,6 @@
 # Fournierp/alfred
 
-⭐ 44 · Jupyter Notebook · Apache-2.0 · 推送 2025-12-02 · [GitHub](https://github.com/Fournierp/alfred) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **S&P 500 股票信息可视化与情感分析预测的 Web 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

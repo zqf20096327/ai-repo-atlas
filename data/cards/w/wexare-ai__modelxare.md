@@ -1,6 +1,6 @@
 # wexare-ai/modelxare
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wexare-ai/modelxare) · [官网](https://modelxare.com) · 组织维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wexare-ai/modelxare) · [官网](https://modelxare.com) · 组织维护
 
 **去中心化小模型平台：签名发布、本地校验并在设备/浏览器运行**
 
@@ -40,6 +40,18 @@
 > L30: - **Run natively.** `pnpm modelxare` runs the same releases on your own machine with native llama.cpp and ONNX Runt
 > L139: - **Native engines.**
 > L145: - **The API.**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wexare-ai/modelxare 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 39
+    line [3, 36]
+```
+
+2026-11-28 3 → 2026-11-29 36（+33）
 
 
 ---

@@ -1,6 +1,6 @@
 # SilasEigen/neb
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/SilasEigen/neb) · [官网](https://neuralenginebyte.org) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/SilasEigen/neb) · [官网](https://neuralenginebyte.org) · 个人维护
 
 **用神经网络训练步骤作工作量证明的加密货币**
 
@@ -45,13 +45,13 @@ NEB 是一条工作量证明的 layer-1 区块链：每次挖矿尝试是对链�
 
 ```mermaid
 xychart-beta
-    title "SilasEigen/neb 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 11
-    line [3, 6, 7, 8, 9, 10]
+    title "SilasEigen/neb 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 12
+    line [3, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-21 3 → 2026-11-28 10（+7）
+2026-11-21 3 → 2026-11-29 11（+8）
 
 
 ---

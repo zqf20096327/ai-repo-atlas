@@ -1,10 +1,10 @@
 # AleksNeStu/ai-real-estate-assistant
 
-⭐ 327 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://realty.kittray.com) · 个人维护
+⭐ 327 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://realty.kittray.com) · 个人维护 · 中文 README
 
-**自托管 AI 房产搜索助手：自然语言问房源、算贷款与估值**
+**自托管房产问答助手：自然语言检索自有房源并给金融分析**
 
-面向房产搜索的开源对话式助手：对自有房源目录建语义索引，接受自然语言查询（含自动过滤抽取），用 ChromaDB 做 RAG 混合检索并 MMR 重排；聊天背后挂贷款、租买对比、ROI、TCO、比较市场分析与多年估值预测等工具；界面支持 9 种语言，输出带 EU AI Act 合规标签。部署提供托管平台一键、自托管 Docker Compose、CI 部署与拉取 GHCR 镜像四条路径；自托管无需付费模型 key 即可回答。
+开源对话式房产助手，覆盖房源检索、金融分析与市场洞察：对自有房源目录做语义索引，支持自然语言查询（如“克拉科夫 50 万以下两居室”）。聊天后台带工具集（房贷计算、租买对比、ROI、TCO、估值与多年价格预测），检索采用 ChromaDB 混合语义+关键词与 MMR 重排，含查询复杂度分类器路由。提供 17 个 LLM 供应商接入与自动回退链、9 种语言、FastAPI 后端与 Next.js 前端，支持托管平台一键部署、VPS compose、CI 部署或直接拉取 GHCR 多架构镜像。Quick start 无需 API key 即可用内置演示模型。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 17 个 LLM provider 路由，含自动 fallback 链与按请求选择
-- 混合 RAG + 向量检索：ChromaDB + MMR 重排，按查询复杂度分流
-- 房产金融工具集：贷款、租买对比、ROI、TCO、CMA、估值预测
-- 支持自托管 Docker Compose、Kubernetes 与托管平台一键部署
+- 17 个 LLM 供应商路由与自动回退链，按请求切换模型
+- 混合 RAG + 向量检索（ChromaDB + MMR 重排）
+- 聊天内置工具集：房贷、租买对比、ROI、TCO、CMA、估值预测
+- 多种部署路径：Render 一键、VPS compose、CI 自动部署、GHCR 多架构镜像
 
 ## 适用场景
 
-- 在自己服务器上为自有房源目录搭建自然语言搜索
-- 通过聊天向租客/买家提供贷款、ROI、估值等分析工具
-- 上传自有文档建知识库并查询
-- 按城市/街区做市场趋势分析
+- 在自己的服务器上为自有房源目录搭建自然语言搜索
+- 给房产网站加聊天助手与房贷/ROI 等金融计算工具
+- 用示例 Excel/CSV 样表试跑房源导入与分析链路
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `RAG` `文档问答` · 领域:对话与助手
+`聊天机器人` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: An open-source conversational assistant for property search, financial analysis
 > L190: |**Conversational search**|Natural-language queries with automatic filter extraction; hybrid semantic + keyword re
-> L199: 1. **Multi-provider LLM routing** — `17` providers with an automatic fallback
+> L202: 2. **Hybrid RAG + vector search** — a query-complexity classifier routes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AleksNeStu/ai-real-estate-assistant 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28"]
+    title "AleksNeStu/ai-real-estate-assistant 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 319 --> 328
-    line [320, 321, 322, 323, 325, 326, 325, 326, 327]
+    line [320, 321, 322, 323, 325, 326, 325, 326, 327, 327]
 ```
 
-2026-10-26 320 → 2026-11-28 327（+7）
+2026-10-27 320 → 2026-11-29 327（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9e956b017cc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2f8e0c094e53` · [字段定义](../../DATASET.md)*

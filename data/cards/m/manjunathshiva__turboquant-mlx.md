@@ -1,6 +1,6 @@
 # manjunathshiva/turboquant-mlx
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/manjunathshiva/turboquant-mlx) · [官网](https://pypi.org/project/turboquant-mlx-full/) · 个人维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/manjunathshiva/turboquant-mlx) · [官网](https://pypi.org/project/turboquant-mlx-full/) · 个人维护
 
 **面向 Apple Silicon 的 LLM 权重与 KV cache 极限压缩工具（TurboQuant 的 MLX 实现）**
 
@@ -46,12 +46,12 @@ Google TurboQuant 论文的 MLX 实现，通过 Hadamard 旋转 + Lloyd-Max 码�
 ```mermaid
 xychart-beta
     title "manjunathshiva/turboquant-mlx 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-12", "2026-11-13", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-12", "2026-11-13", "2026-11-27", "2026-11-29"]
     y-axis "stars" 90 --> 96
     line [91, 93, 94, 95, 95]
 ```
 
-2026-10-26 91 → 2026-11-28 95（+4）
+2026-10-27 91 → 2026-11-29 95（+4）
 
 
 ---

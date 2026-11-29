@@ -1,6 +1,6 @@
 # AARCNoa/zhiyou
 
-⭐ 14 · Kotlin · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/AARCNoa/zhiyou) · 个人维护 · 中文 README
+⭐ 15 · Kotlin · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/AARCNoa/zhiyou) · 个人维护 · 中文 README
 
 **给微信加 AI 好友记忆与群聊摘要的 LSPosed 模块**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AARCNoa/zhiyou 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 15
-    line [3, 9, 11, 14]
+    title "AARCNoa/zhiyou 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 16
+    line [3, 9, 11, 14, 15]
 ```
 
-2026-11-25 3 → 2026-11-28 14（+11）
+2026-11-25 3 → 2026-11-29 15（+12）
 
 
 ---

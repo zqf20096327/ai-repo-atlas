@@ -1,6 +1,6 @@
 # YahboomTechnology/dofbot-jetson_nano
 
-⭐ 91 · HTML · 推送 2026-07-28 · [GitHub](https://github.com/YahboomTechnology/dofbot-jetson_nano) · [官网](https://category.yahboom.net/products/dofbot-jetson_nano) · 组织维护 · 中文 README
+⭐ 92 · HTML · 推送 2026-07-28 · [GitHub](https://github.com/YahboomTechnology/dofbot-jetson_nano) · [官网](https://category.yahboom.net/products/dofbot-jetson_nano) · 组织维护 · 中文 README
 
 **亚博智能 DOFBOT 六自由度 AI 视觉机械臂（Jetson NANO）配套代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YahboomTechnology/dofbot-jetson_nano 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-12", "2026-11-28"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    x-axis ["2026-10-27", "2026-11-12", "2026-11-29"]
+    y-axis "stars" 89 --> 93
+    line [90, 91, 92]
 ```
 
-2026-10-26 90 → 2026-11-28 91（+1）
+2026-10-27 90 → 2026-11-29 92（+2）
 
 
 ---

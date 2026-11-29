@@ -1,6 +1,6 @@
 # LevRa7/remote-harness-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
 
 **把 Gemini/ChatGPT/Claude 变成远程执行节点的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 > L3: > **An open-source MCP server that turns Gemini, ChatGPT, and Claude (App & Web — including free accounts!) from a c
 > L11: **Remote Harness MCP** closes that gap. It is a free, open-source **Model Context Protocol (MCP)** server that conn
 > L35: - **Loopback-only bind (`127.0.0.1`)** — the standalone server never listens on `0.0.0.0` by default; public ingres
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LevRa7/remote-harness-mcp 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-11-28 12 → 2026-11-29 13（+1）
 
 
 ---

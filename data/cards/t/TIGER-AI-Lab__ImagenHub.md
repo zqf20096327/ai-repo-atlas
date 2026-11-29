@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/ImagenHub
 
-⭐ 180 · Python · MIT · 推送 2025-12-02 · [GitHub](https://github.com/TIGER-AI-Lab/ImagenHub) · [官网](https://tiger-ai-lab.github.io/ImagenHub/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **条件图像生成模型的统一推理与评测基准库（ICLR 2024）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

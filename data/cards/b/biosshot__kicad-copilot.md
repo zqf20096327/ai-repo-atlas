@@ -1,6 +1,6 @@
 # biosshot/kicad-copilot
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/biosshot/kicad-copilot) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/biosshot/kicad-copilot) · 个人维护
 
 **面向 AI agent 的 KiCad MCP 服务器：自然语言生成原理图与 PCB**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "biosshot/kicad-copilot 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 18 --> 37
-    line [20, 21, 22, 19, 23, 24, 36, 36]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 18 --> 38
+    line [20, 21, 22, 19, 23, 24, 36, 37]
 ```
 
-2026-10-26 20 → 2026-11-28 36（+16）
+2026-10-27 20 → 2026-11-29 37（+17）
 
 
 ---

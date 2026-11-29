@@ -1,6 +1,6 @@
 # flare-collection/flare-redact
 
-⭐ 55 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 组织维护
 
 **零依赖 TypeScript 密钥与 PII 脱敏库，覆盖日志与 LLM 提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "flare-collection/flare-redact 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 51 --> 56
-    line [52, 53, 54, 55, 55]
+    x-axis ["2026-10-27", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 51 --> 57
+    line [52, 53, 54, 55, 56]
 ```
 
-2026-10-26 52 → 2026-11-28 55（+3）
+2026-10-27 52 → 2026-11-29 56（+4）
 
 
 ---

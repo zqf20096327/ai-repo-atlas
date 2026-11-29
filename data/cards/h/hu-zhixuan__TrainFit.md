@@ -1,6 +1,6 @@
 # hu-zhixuan/TrainFit
 
-⭐ 4 · 推送 2026-11-26 · [GitHub](https://github.com/hu-zhixuan/TrainFit) · 个人维护 · 中文 README
+⭐ 5 · 推送 2026-11-28 · [GitHub](https://github.com/hu-zhixuan/TrainFit) · 个人维护 · 中文 README
 
 **面向健身饮食记录者的主动式 AI 健康管理 Android 应用**
 
@@ -47,12 +47,12 @@ Android 平台的个人健康管理应用，提供语音/拍照记录饮食与�
 ```mermaid
 xychart-beta
     title "hu-zhixuan/TrainFit 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-27", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-27 4 → 2026-11-28 4（+0）
+2026-11-27 4 → 2026-11-29 5（+1）
 
 
 ---

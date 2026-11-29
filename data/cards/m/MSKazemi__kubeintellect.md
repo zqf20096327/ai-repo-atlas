@@ -1,6 +1,6 @@
 # MSKazemi/kubeintellect
 
-⭐ 40 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
 
 **面向 SRE/运维的人类审批制 Kubernetes AI 诊断与操作助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MSKazemi/kubeintellect 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28"]
+    title "MSKazemi/kubeintellect 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28", "2026-11-29"]
     y-axis "stars" 33 --> 41
-    line [34, 35, 34, 36, 38, 39, 40]
+    line [34, 35, 34, 36, 38, 39, 40, 40]
 ```
 
-2026-10-26 34 → 2026-11-28 40（+6）
+2026-10-27 34 → 2026-11-29 40（+6）
 
 
 ---

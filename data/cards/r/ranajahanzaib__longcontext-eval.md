@@ -40,6 +40,18 @@
 > L12: **A rigorous open-source scientific benchmarking platform for evaluating how Large Language Models and context-mana
 > L22: Existing LLM evaluation benchmarks (such as RULER, Needle-in-a-Haystack, or generic question-answering leaderboards
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ranajahanzaib/longcontext-eval 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `00f84a4a0da4` · [字段定义](../../DATASET.md)*

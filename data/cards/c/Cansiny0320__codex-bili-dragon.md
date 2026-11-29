@@ -1,6 +1,6 @@
 # Cansiny0320/codex-bili-dragon
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Cansiny0320/codex-bili-dragon) · [官网](https://github.com/Cansiny0320/codex-bili-dragon#readme) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Cansiny0320/codex-bili-dragon) · [官网](https://github.com/Cansiny0320/codex-bili-dragon#readme) · 个人维护 · 中文 README
 
 **运行在 Codex 里的 B 站伙伴插件：逛视频、写日记、回复消息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cansiny0320/codex-bili-dragon 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-28"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-10-26", "2026-11-01", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-10-26 3 → 2026-11-28 4（+1）
+2026-10-26 3 → 2026-11-29 5（+2）
 
 
 ---

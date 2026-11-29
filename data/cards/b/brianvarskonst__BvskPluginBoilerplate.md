@@ -44,12 +44,12 @@ Shopware 6.7 插件开发模板，定位为供编码代理使用：开发者向 
 ```mermaid
 xychart-beta
     title "brianvarskonst/BvskPluginBoilerplate 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-26 16 → 2026-11-28 16（+0）
+2026-10-27 16 → 2026-11-29 16（+0）
 
 
 ---

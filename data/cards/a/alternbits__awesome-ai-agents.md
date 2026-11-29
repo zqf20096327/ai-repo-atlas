@@ -1,6 +1,6 @@
 # alternbits/awesome-ai-agents
 
-⭐ 154 · MIT · 推送 2026-02-02 · [GitHub](https://github.com/alternbits/awesome-ai-agents) · 个人维护
+⭐ 155 · MIT · 推送 2026-02-02 · [GitHub](https://github.com/alternbits/awesome-ai-agents) · 个人维护
 
 **AI Agent 项目策展清单：收录开源与闭源 agent 项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alternbits/awesome-ai-agents 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 151 --> 155
-    line [153, 152, 153, 154, 154]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 151 --> 156
+    line [153, 152, 153, 154, 155]
 ```
 
-2026-10-26 153 → 2026-11-28 154（+1）
+2026-10-27 153 → 2026-11-29 155（+2）
 
 
 ---

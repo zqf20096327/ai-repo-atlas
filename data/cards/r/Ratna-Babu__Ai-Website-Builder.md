@@ -1,6 +1,6 @@
 # Ratna-Babu/Ai-Website-Builder
 
-⭐ 225 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
+⭐ 224 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
 
 **面向无编程经验用户的自然语言生成网站工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ratna-Babu/Ai-Website-Builder 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-28"]
+    title "Ratna-Babu/Ai-Website-Builder 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-29"]
     y-axis "stars" 213 --> 226
-    line [215, 216, 217, 218, 214, 219, 221, 223, 224, 225, 225]
+    line [216, 217, 218, 214, 219, 221, 223, 224, 225, 224]
 ```
 
-2026-10-26 215 → 2026-11-28 225（+10）
+2026-10-27 216 → 2026-11-29 224（+8）
 
 
 ---

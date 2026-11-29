@@ -1,6 +1,6 @@
 # benchopt/benchopt
 
-⭐ 363 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
+⭐ 363 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/benchopt/benchopt) · [官网](https://benchopt.github.io) · 组织维护
 
 **面向 ML 工作流的可复现基准测试框架**
 
@@ -46,12 +46,12 @@ Benchopt 是一个针对机器学习工作流的基准测试套件，以 Python 
 ```mermaid
 xychart-beta
     title "benchopt/benchopt 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29"]
     y-axis "stars" 327 --> 366
     line [330, 358, 359, 360, 359, 360, 361, 363, 363]
 ```
 
-2026-10-26 330 → 2026-11-28 363（+33）
+2026-10-27 330 → 2026-11-29 363（+33）
 
 
 ---

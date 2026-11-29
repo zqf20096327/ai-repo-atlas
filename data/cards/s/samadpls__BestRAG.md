@@ -1,6 +1,6 @@
 # samadpls/BestRAG
 
-⭐ 21 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/samadpls/BestRAG) · [官网](https://bestrag.samadpls.com) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/samadpls/BestRAG) · [官网](https://bestrag.samadpls.com) · 个人维护
 
 **在 Postgres/Qdrant 上做混合检索的 RAG Python 库**
 
@@ -40,6 +40,18 @@ Python 库（3.10+，MIT），在已有 Postgres+pgvector 或 Qdrant 上实现�
 > L13:  BestRAG finds passages by meaning and by exact words, then merges the two lists. Use default local models or your 
 > L18: - **Finds exact words too.** BM25 finds names and codes like `XJ-9042`, even when search by meaning misses them.
 > L19: - **Your own embeddings, or the built-in local model.** Use OpenAI, Cohere, Gemini and more with no model download.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samadpls/BestRAG 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
+```
+
+2026-11-28 21 → 2026-11-29 22（+1）
 
 
 ---

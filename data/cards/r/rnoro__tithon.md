@@ -1,6 +1,6 @@
 # rnoro/tithon
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/rnoro/tithon) · [官网](https://rnoro.github.io/tithon/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/rnoro/tithon) · [官网](https://rnoro.github.io/tithon/) · 个人维护
 
 **让 Jupyter 内核与输出在客户端断开后存活的守护进程工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rnoro/tithon 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-15", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    line [14, 15, 14]
 ```
 
-2026-10-26 14 → 2026-11-28 15（+1）
+2026-10-27 14 → 2026-11-29 14（+0）
 
 
 ---

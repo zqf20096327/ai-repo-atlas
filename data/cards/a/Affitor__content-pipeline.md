@@ -1,6 +1,6 @@
 # Affitor/content-pipeline
 
-⭐ 43 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/Affitor/content-pipeline) · [官网](https://affitor-content-pipeline.vercel.app) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/Affitor/content-pipeline) · [官网](https://affitor-content-pipeline.vercel.app) · 组织维护
 
 **AI 内容管线：检索热点并生成带品牌插图的 LinkedIn 帖子**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Affitor/content-pipeline 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 40 --> 44
+    line [42, 43, 41]
 ```
 
-2026-10-26 42 → 2026-11-28 43（+1）
+2026-10-27 42 → 2026-11-29 41（-1）
 
 
 ---

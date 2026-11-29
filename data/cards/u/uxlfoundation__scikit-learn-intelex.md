@@ -1,6 +1,6 @@
 # uxlfoundation/scikit-learn-intelex
 
-⭐ 1,358 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/uxlfoundation/scikit-learn-intelex) · [官网](https://uxlfoundation.github.io/scikit-learn-intelex/) · 组织维护
+⭐ 1,359 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/uxlfoundation/scikit-learn-intelex) · [官网](https://uxlfoundation.github.io/scikit-learn-intelex/) · 组织维护
 
 **scikit-learn 加速扩展：为 CPU/GPU 提速训练与推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uxlfoundation/scikit-learn-intelex 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 1355 --> 1359
-    line [1356, 1358, 1357, 1358, 1358]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 1355 --> 1360
+    line [1356, 1358, 1357, 1358, 1359]
 ```
 
-2026-10-26 1,356 → 2026-11-28 1,358（+2）
+2026-10-27 1,356 → 2026-11-29 1,359（+3）
 
 
 ---

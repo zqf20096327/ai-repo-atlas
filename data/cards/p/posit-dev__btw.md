@@ -1,6 +1,6 @@
 # posit-dev/btw
 
-⭐ 147 · R · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/posit-dev/btw) · [官网](https://posit-dev.github.io/btw/) · 组织维护
+⭐ 148 · R · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/posit-dev/btw) · [官网](https://posit-dev.github.io/btw/) · 组织维护
 
 **R 与 LLM 连接工具包：为 R 会话提供上下文与 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "posit-dev/btw 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 142 --> 148
-    line [143, 144, 145, 143, 146, 147, 147]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 142 --> 149
+    line [143, 144, 145, 143, 146, 147, 148]
 ```
 
-2026-10-26 143 → 2026-11-28 147（+4）
+2026-10-27 143 → 2026-11-29 148（+5）
 
 
 ---

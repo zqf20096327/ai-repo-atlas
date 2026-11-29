@@ -45,12 +45,12 @@ WACV 2026 论文 'End-to-End Fine-Tuning of 3D Texture Generation using Differen
 ```mermaid
 xychart-beta
     title "AHHHZ975/Differentiable-Texture-Learning 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

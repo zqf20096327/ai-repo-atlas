@@ -1,6 +1,6 @@
 # krika2810/agent-trace
 
-⭐ 8 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/krika2810/agent-trace) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/krika2810/agent-trace) · 个人维护
 
 **Claude Code 追踪插件：逐条展示模型请求与工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "krika2810/agent-trace 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-11-08 7 → 2026-11-28 8（+1）
+2026-11-08 7 → 2026-11-29 8（+1）
 
 
 ---

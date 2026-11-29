@@ -1,6 +1,6 @@
 # JialingRichard/nextunit-bench
 
-⭐ 4 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/JialingRichard/nextunit-bench) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/JialingRichard/nextunit-bench) · 组织维护
 
 **面向 LLM coding agent 的 PHM 部署式基准（24 数据集）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JialingRichard/nextunit-bench 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-11-28 4（+1）
+2026-11-26 3 → 2026-11-29 4（+1）
 
 
 ---

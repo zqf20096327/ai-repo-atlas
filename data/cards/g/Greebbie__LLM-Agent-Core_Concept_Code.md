@@ -1,6 +1,6 @@
 # Greebbie/LLM-Agent-Core_Concept_Code
 
-⭐ 21 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/Greebbie/LLM-Agent-Core_Concept_Code) · 个人维护 · 中文 README
+⭐ 22 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/Greebbie/LLM-Agent-Core_Concept_Code) · 个人维护 · 中文 README
 
 **中文 LLM 与 Agent 实战教程：从 Transformer 原理到可运行 Agent 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Greebbie/LLM-Agent-Core_Concept_Code 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 10 --> 22
-    line [12, 11, 12, 19, 21, 21]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 10 --> 23
+    line [12, 11, 12, 19, 21, 22]
 ```
 
-2026-10-26 12 → 2026-11-28 21（+9）
+2026-10-27 12 → 2026-11-29 22（+10）
 
 
 ---

@@ -46,12 +46,12 @@ kedro-vertexai 是一个 Kedro 插件，将 Kedro 流水线 DSL 翻译为 Kubefl
 ```mermaid
 xychart-beta
     title "getindata/kedro-vertexai 星数(近 2 点)"
-    x-axis ["2026-10-25", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-11-29"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-10-25 39 → 2026-11-28 39（+0）
+2026-10-26 39 → 2026-11-29 39（+0）
 
 
 ---

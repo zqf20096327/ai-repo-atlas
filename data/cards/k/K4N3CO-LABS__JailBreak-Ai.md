@@ -1,6 +1,6 @@
 # K4N3CO-LABS/JailBreak-Ai
 
-⭐ 12 · Kotlin · MIT · 推送 2026-07-20 · [GitHub](https://github.com/K4N3CO-LABS/JailBreak-Ai) · 个人维护
+⭐ 13 · Kotlin · MIT · 推送 2026-07-20 · [GitHub](https://github.com/K4N3CO-LABS/JailBreak-Ai) · 个人维护
 
 **Android 上的 AI 红队工具：生成越狱 payload 提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "K4N3CO-LABS/JailBreak-Ai 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-28"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-26", "2026-11-02", "2026-11-29"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-26 11 → 2026-11-28 12（+1）
+2026-10-26 11 → 2026-11-29 13（+2）
 
 
 ---

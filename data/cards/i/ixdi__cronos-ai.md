@@ -1,6 +1,6 @@
 # ixdi/cronos-ai
 
-⭐ 4 · Rust · 推送 2026-10-15 · [GitHub](https://github.com/ixdi/cronos-ai) · [官网](https://ixdi.github.io/cronos-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者提供有监督的 agent 辅助软件工厂工作流**
 

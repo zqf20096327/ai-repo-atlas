@@ -1,6 +1,6 @@
 # wsargent/groundedllm
 
-⭐ 81 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/wsargent/groundedllm) · [官网](https://tersesystems.com/blog/2025/04/13/writing-an-llm-that-just-works-for-my-brother/) · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/wsargent/groundedllm) · [官网](https://tersesystems.com/blog/2025/04/13/writing-an-llm-that-just-works-for-my-brother/) · 个人维护
 
 **带搜索与抽取工具、可记忆的开箱即用 AI 问答 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wsargent/groundedllm 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-10-26 81 → 2026-11-28 81（+0）
+2026-10-27 81 → 2026-11-29 82（+1）
 
 
 ---

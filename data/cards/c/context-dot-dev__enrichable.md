@@ -1,6 +1,6 @@
 # context-dot-dev/enrichable
 
-⭐ 312 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/context-dot-dev/enrichable) · [官网](https://www.enrichable.io) · 组织维护
+⭐ 313 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/context-dot-dev/enrichable) · [官网](https://www.enrichable.io) · 组织维护
 
 **面向销售/增长团队的 AI 表格：按提示生成名单并联网逐行调研**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "context-dot-dev/enrichable 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 10 --> 339
-    line [37, 275, 292, 297, 301, 309, 310, 312]
+    title "context-dot-dev/enrichable 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 10 --> 340
+    line [37, 275, 292, 297, 301, 309, 310, 312, 313]
 ```
 
-2026-11-20 37 → 2026-11-28 312（+275）
+2026-11-20 37 → 2026-11-29 313（+276）
 
 
 ---

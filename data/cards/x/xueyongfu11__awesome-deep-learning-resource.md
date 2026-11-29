@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "xueyongfu11/awesome-deep-learning-resource 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-10-26 71 → 2026-11-28 71（+0）
+2026-10-27 71 → 2026-11-29 71（+0）
 
 
 ---

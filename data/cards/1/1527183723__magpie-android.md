@@ -1,6 +1,6 @@
 # 1527183723/magpie-android
 
-⭐ 5 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/1527183723/magpie-android) · 个人维护 · 中文 README
+⭐ 6 · Go · MIT · 推送 2026-11-21 · [GitHub](https://github.com/1527183723/magpie-android) · 个人维护 · 中文 README
 
 **把 magpie LLM 网关移植成 Android APK 供手机 agent 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1527183723/magpie-android 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-25 3 → 2026-11-28 5（+2）
+2026-11-25 3 → 2026-11-29 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sociaro-Research/open-media-gateway
 
-⭐ 37 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Sociaro-Research/open-media-gateway) · [官网](https://sociaro.com) · 组织维护
+⭐ 38 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Sociaro-Research/open-media-gateway) · [官网](https://sociaro.com) · 组织维护
 
 **自托管的 AI 媒体生成网关：统一 API 与控制台接入多家图像/视频/语音/音乐服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sociaro-Research/open-media-gateway 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-28"]
-    y-axis "stars" 13 --> 39
-    line [21, 22, 25, 26, 27, 15, 32, 33, 35, 34, 37, 37]
+    title "Sociaro-Research/open-media-gateway 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-29"]
+    y-axis "stars" 13 --> 40
+    line [22, 25, 26, 27, 15, 32, 33, 35, 34, 37, 38]
 ```
 
-2026-10-26 21 → 2026-11-28 37（+16）
+2026-10-27 22 → 2026-11-29 38（+16）
 
 
 ---

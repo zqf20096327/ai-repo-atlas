@@ -1,10 +1,10 @@
 # EvotecIT/OfficeIMO
 
-⭐ 749 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
+⭐ 750 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 个人维护
 
-**无需 Office/COM 的 .NET 文档创建、转换与读取库**
+**无需 MS Office 的 .NET Office/PDF 文档读写转换库**
 
-OfficeIMO 是一组 MIT 许可、不依赖 COM 与 Microsoft Office 的 .NET 库，覆盖 Word、Excel、PowerPoint、PDF、Markdown 等二十余种格式的创建、读取、编辑、转换与提取。按格式拆分 NuGet 包并按需引用；文档从内置主题起步，样式随主题统一。转换结果以 OfficeConversionReport 报告丢失项，批处理支持冲突策略与断点续跑。附带 PSWriteOffice（PowerShell）、officeimo CLI（含 MCP 服务）、OfficeIMO Studio 桌面应用与 Verify 快照测试工具。跨平台运行于 Windows/macOS/Linux 与容器。
+以托管代码实现 Word、Excel、PowerPoint、PDF 等 95 种格式的创建、读取、编辑、转换，共 342 条转换路由，转换结果附带丢失内容报告。不需要 Microsoft Office 或 COM，无原生依赖，可在 Windows/macOS/Linux、容器与构建代理运行，支持 NativeAOT 与 WebAssembly。使用方式包括 NuGet 分格式包、PowerShell 模块、officeimo CLI、MCP 服务器、桌面应用与浏览器工具；文档可读入带来源位置的文本块供检索或 AI 管线使用，并提供隐藏数据移除与签名功能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OfficeIMO 是一组 MIT 许可、不依赖 COM 与 Microsoft Office 的 .NET 库
 
 ## 能力要点
 
-- 按格式拆分的 NuGet 包与转换适配器（OfficeIMO.{Source}.{Target}）
-- 内置主题系统（Modern/Classic/Minimal/Boardroom/Dark）统一表格、图表样式
-- officeimo CLI 通过 MCP 向 AI Agent 提供转换、提取与搜索服务
-- OfficeDocumentReader 支持任意格式的读取、搜索与分块，用于索引和 AI 摄取
+- 95 种格式、342 条转换路由，转换返回丢失内容报告
+- 无需 Microsoft Office 与 COM，支持 NativeAOT 和 WebAssembly
+- MCP 服务器模式供 AI agent 调用读取、搜索与转换
+- 读取器输出带来源位置的文本/表格/元数据分块
 
 ## 适用场景
 
-- 在 .NET 服务中批量生成 Word 报告、Excel 图表与 PowerPoint 演示文稿
-- 无 Office 环境的容器/CI 中进行文档格式转换
-- 将 Office/PDF 等文档读取、分块后送入检索或 AI 摄取流程
-- 通过 PowerShell（PSWriteOffice）脚本化操作文档
+- 在 .NET 应用中生成和编辑 Word/Excel/PPT 文档
+- 批量把 Office 文档转换为 PDF 等格式并审计丢失内容
+- 为检索或 AI 管线抽取文档文本与分块
+- 在终端或 CI 任务中用 CLI 处理文档转换
 
 ## 场景标签
 
@@ -38,22 +38,21 @@ OfficeIMO 是一组 MIT 许可、不依赖 COM 与 Microsoft Office 的 .NET 库
 
 ## 证据(README 行号)
 
-> L7: OfficeIMO creates, edits, reads and converts Word, Excel, PowerPoint, PDF, Markdown and two dozen other document for
-> L118: - OfficeIMO.Tool: the `officeimo` command line, from `dotnet tool install --global OfficeIMO.Tool`. It also serves
-> L124: Every library targets `netstandard2.0`, `net8.0` and `net10.0`; Windows builds also target `net472`, so .NET Frame
+> L9: OfficeIMO creates, edits, reads and converts Word, Excel, PowerPoint and PDF files, plus Visio, Project, Access, Ope
+> L78: `OfficeDocumentReader` from OfficeIMO.Reader.All reads any supported format into text, tables, metadata and chunks 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EvotecIT/OfficeIMO 星数(近 25 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 622 --> 760
-    line [636, 640, 643, 644, 645, 647, 648, 633, 666, 683, 686, 689, 691, 696, 706, 713, 714, 718, 719, 721, 722, 725, 731, 743, 749]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 622 --> 761
+    line [640, 643, 644, 645, 647, 648, 633, 666, 683, 686, 689, 691, 696, 706, 713, 714, 718, 719, 721, 722, 725, 731, 743, 749, 750]
 ```
 
-2026-10-26 636 → 2026-11-28 749（+113）
+2026-10-27 640 → 2026-11-29 750（+110）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2dd4ce6cfd2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `77e2058dda54` · [字段定义](../../DATASET.md)*

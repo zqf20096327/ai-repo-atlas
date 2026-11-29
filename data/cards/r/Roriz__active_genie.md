@@ -1,6 +1,6 @@
 # Roriz/active_genie
 
-⭐ 166 · Ruby · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Roriz/active_genie) · [官网](https://activegenie.ai/) · 个人维护
+⭐ 166 · Ruby · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Roriz/active_genie) · [官网](https://activegenie.ai/) · 个人维护
 
 **Ruby 开发者的 GenAI 功能工具库：比较/评分/排序模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Roriz/active_genie 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
     y-axis "stars" 165 --> 168
     line [167, 166, 166]
 ```
 
-2026-10-26 167 → 2026-11-28 166（-1）
+2026-10-27 167 → 2026-11-29 166（-1）
 
 
 ---

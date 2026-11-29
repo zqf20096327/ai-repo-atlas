@@ -1,6 +1,6 @@
 # software-mansion/runntime
 
-⭐ 126 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
+⭐ 127 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
 
 **Web 开发者在浏览器 GPU 上运行 AI 模型的 TypeScript 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "software-mansion/runntime 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 93 --> 129
-    line [96, 98, 102, 104, 110, 111, 96, 119, 121, 123, 124, 125, 126]
+    title "software-mansion/runntime 星数(近 14 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 93 --> 130
+    line [96, 98, 102, 104, 110, 111, 96, 119, 121, 123, 124, 125, 126, 127]
 ```
 
-2026-10-26 96 → 2026-11-28 126（+30）
+2026-10-27 96 → 2026-11-29 127（+31）
 
 
 ---

@@ -1,6 +1,6 @@
 # TDK-99/SnapplAI
 
-⭐ 39 · Python · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/TDK-99/SnapplAI) · 个人维护
+⭐ 39 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/TDK-99/SnapplAI) · 个人维护
 
 **AI 自动筛选 LinkedIn 职位并按 CV 匹配打分，邮件推送最优岗位**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TDK-99/SnapplAI 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-21", "2026-11-28"]
+    title "TDK-99/SnapplAI 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-21", "2026-11-28", "2026-11-29"]
     y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39]
+    line [36, 37, 38, 39, 39]
 ```
 
-2026-10-26 36 → 2026-11-28 39（+3）
+2026-10-27 36 → 2026-11-29 39（+3）
 
 
 ---

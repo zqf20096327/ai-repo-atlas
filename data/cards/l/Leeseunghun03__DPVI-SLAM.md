@@ -41,6 +41,18 @@ DPV-SLAM 的修改版，采用 DEIO 的 IMU 后端估计米制尺度轨迹：以
 > L5: A modified version of DPV-SLAM that uses the IMU backend of DEIO to estimate metric-scale trajectories.
 > L67: python evaluate_euroc.py --eurocdir <eurocdir> --scenes MH_01_easy --plot --save_trajectory
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Leeseunghun03/DPVI-SLAM 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a2e8a4ff22b3` · [字段定义](../../DATASET.md)*

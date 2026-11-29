@@ -1,6 +1,6 @@
 # LGDiMaggio/predictive-maintenance-mcp
 
-⭐ 119 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LGDiMaggio/predictive-maintenance-mcp) · [官网](https://lgdimaggio.github.io/predictive-maintenance-mcp/) · 个人维护
+⭐ 120 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LGDiMaggio/predictive-maintenance-mcp) · [官网](https://lgdimaggio.github.io/predictive-maintenance-mcp/) · 个人维护
 
 **给可靠性工程师提供振动诊断能力的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LGDiMaggio/predictive-maintenance-mcp 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 105 --> 120
-    line [106, 107, 106, 110, 113, 114, 117, 118, 119, 119]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 105 --> 121
+    line [106, 107, 106, 110, 113, 114, 117, 118, 119, 120]
 ```
 
-2026-10-26 106 → 2026-11-28 119（+13）
+2026-10-27 106 → 2026-11-29 120（+14）
 
 
 ---

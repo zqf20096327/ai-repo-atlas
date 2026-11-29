@@ -1,6 +1,6 @@
 # mohdshamii/FarmAIQ
 
-⭐ 14 · Jupyter Notebook · 推送 2026-11-25 · [GitHub](https://github.com/mohdshamii/FarmAIQ) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度小农的精准农业决策平台：作物推荐、病害诊断、市场行情**
 

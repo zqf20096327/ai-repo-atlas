@@ -1,6 +1,6 @@
 # NikolaiRadke/AI.duino
 
-⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/NikolaiRadke/AI.duino) · [官网](http://www.monstermaker.de) · 个人维护
+⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/NikolaiRadke/AI.duino) · [官网](http://www.monstermaker.de) · 个人维护
 
 **Arduino IDE 的 AI 编程助手插件，接入多家云端与本地模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NikolaiRadke/AI.duino 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-29"]
     y-axis "stars" 58 --> 65
     line [60, 59, 61, 62, 63, 64, 64]
 ```
 
-2026-10-26 60 → 2026-11-28 64（+4）
+2026-10-27 60 → 2026-11-29 64（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # d4rken/clankermux
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/d4rken/clankermux) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/d4rken/clankermux) · 个人维护
 
 **自托管编码代理网关：把多个模型账号聚合到一个 API 后**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "d4rken/clankermux 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

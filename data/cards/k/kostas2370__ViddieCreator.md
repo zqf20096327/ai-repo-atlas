@@ -41,6 +41,18 @@
 > L29: |Long video to shorts|Find highlights in transcripts from uploads or YouTube videos, then trim, reframe, caption, a
 > L55: This repository is Viddie’s public showcase. Development takes place in a private repository. Use GitHub Issues to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kostas2370/ViddieCreator 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-11-28 28 → 2026-11-29 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `52df37ff46b1` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # iaryasharma/Bunbun
 
-⭐ 6 · C++ · MIT · 推送 2026-11-18 · [GitHub](https://github.com/iaryasharma/Bunbun) · 个人维护
+⭐ 8 · C++ · MIT · 推送 2026-11-18 · [GitHub](https://github.com/iaryasharma/Bunbun) · 个人维护
 
 **Windows/Linux 灵动岛桌面工具，注视并代理你的编程 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iaryasharma/Bunbun 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 8]
 ```
 
-2026-11-08 4 → 2026-11-28 6（+2）
+2026-11-08 4 → 2026-11-29 8（+4）
 
 
 ---

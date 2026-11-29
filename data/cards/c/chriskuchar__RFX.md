@@ -45,12 +45,12 @@ Breiman 与 Cutler 原始随机森林方法论的 Python 实现，C++/CUDA 后�
 ```mermaid
 xychart-beta
     title "chriskuchar/RFX 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-26 17 → 2026-11-28 17（+0）
+2026-10-27 17 → 2026-11-29 17（+0）
 
 
 ---

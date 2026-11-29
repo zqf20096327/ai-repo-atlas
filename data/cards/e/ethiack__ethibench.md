@@ -1,6 +1,6 @@
 # ethiack/ethibench
 
-⭐ 110 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/ethiack/ethibench) · [官网](https://ethiack.com) · 组织维护
+⭐ 111 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/ethiack/ethibench) · [官网](https://ethiack.com) · 组织维护
 
 **AI 渗透测试 agent 的评测框架：按漏洞发现打分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ethiack/ethibench 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 106 --> 111
-    line [107, 108, 107, 108, 109, 110, 110]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 106 --> 112
+    line [107, 108, 107, 108, 109, 110, 111]
 ```
 
-2026-10-26 107 → 2026-11-28 110（+3）
+2026-10-27 107 → 2026-11-29 111（+4）
 
 
 ---

@@ -42,6 +42,18 @@
 > L59: - **Works with your tools.** OpenAI-compatible API on `http://localhost:7606/v1`.
 > L181: 1. Your node asks for a model. The coordinator reserves the fastest free machine and returns its public key.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tomDeprez/Tor6IA 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3bbf5e8d39ed` · [字段定义](../../DATASET.md)*

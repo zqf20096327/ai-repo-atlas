@@ -46,12 +46,12 @@ EMNLP 论文 "Recent advances in large language model benchmarks against data co
 ```mermaid
 xychart-beta
     title "SeekingDream/Static-to-Dynamic-LLMEval 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 491 --> 493
     line [492, 492]
 ```
 
-2026-10-26 492 → 2026-11-28 492（+0）
+2026-10-27 492 → 2026-11-29 492（+0）
 
 
 ---

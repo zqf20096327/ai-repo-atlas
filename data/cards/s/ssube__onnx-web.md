@@ -1,6 +1,6 @@
 # ssube/onnx-web
 
-⭐ 232 · Python · MIT · 推送 2025-12-02 · [GitHub](https://github.com/ssube/onnx-web) · [官网](https://discord.gg/7CdQmutGuw) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网页运行 Stable Diffusion 等 ONNX 模型的图像生成服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |

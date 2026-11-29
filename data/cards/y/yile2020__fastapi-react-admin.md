@@ -1,10 +1,10 @@
 # yile2020/fastapi-react-admin
 
-⭐ 262 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
+⭐ 262 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
 
-**开发者可起步业务逻辑的 FastAPI+React 中后台基础工程**
+**AI 协作开发的管理后台基础工程：权限/审批/AI助手开箱即用**
 
-从 Java+Vue 旧系统重写沉淀而来的中后台基础（admin foundation）：后端 FastAPI+Celery，前端 React 19+shadcn/ui，web、Electron 桌面与 Expo 移动端同仓（pnpm+turbo monorepo）。内置行级数据权限、RBAC、飞书式审批工作流、文件存储（本地/S3、秒传/断点续传）、Open API、消息通知与定时任务。面向 AI 编码场景：50+ 目录级 CLAUDE.md/AGENTS.md 规则文件、OpenAPI 生成的类型契约、1,600+ 无 mock 测试在 CI 运行。内置权限绑定的 AI 助手（pydantic-ai）并提供 MCP 网关。
+FastAPI + React 19 + shadcn/ui 的 monorepo 管理后台基座，后端与 web 管理端、Electron 桌面模板、Expo 移动端模板同仓。内置行级数据权限、飞书式审批流设计器、权限绑定的 AI 助手（写入需预览确认并留审计，工具经 MCP 网关暴露）、S3 分片续传文件、OpenAPI 类型契约。CI 运行 1,600+ 无 mock 的真实数据库与浏览器测试，50+ 目录级 CLAUDE.md/AGENTS.md 规则文件供编码助手读取。需 Node ≥22.13、Python ≥3.11、uv 与 Docker。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 行级数据权限：同一张表按部门等数据范围控制可见行
-- 审批工作流：表单设计器、或签/会签/退回/加签/超时处理，含 AI 预审与 AI 审批节点
-- AI 助手按登录用户权限与数据范围约束写操作，预览确认+审计，另提供 MCP 网关
-- 50+ 目录级 CLAUDE.md/AGENTS.md 规则文件配合 AI 编码
+- 行级数据权限：角色决定同一表中可见的行
+- AI 助手权限与数据范围绑定，写入操作预览确认并审计，附 MCP 网关
+- React 19 <Activity> 多标签保活，URL 承载视图状态
+- 1,400+ 后端 pytest + 150+ Playwright E2E，对真实数据库与浏览器、无 mock
 
 ## 适用场景
 
-- 为新的内部管理系统跳过登录/权限/审批等基建直接写业务逻辑
-- 搭建需要行级数据权限的中后台
-- 在 AI 辅助编码流程中使用带规则文件与类型契约的仓库
+- 新管理系统直接在基座上写业务逻辑，跳过登录/权限/审批等首周工作
+- 需要部门级数据隔离的后台（如部门经理只看本部门用户）
+- AI 编码助手参与开发、需要契约检查与架构约束护航的团队
+- 一套代码同时产出 web、桌面与移动端客户端
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L9: Row-level permissions · multi-tab that keeps state · approval workflow · an AI assistant that can't overreach · S3 s
+> L7: **A batteries-included admin foundation · FastAPI + React 19 + shadcn/ui**
+> L64: - **A backend inside the AI ecosystem** — Python + FastAPI, with the built-in AI assistant on pydantic-ai
 > L71: - **An AI assistant that can't overreach** — it can do exactly what the signed-in user can do; write actions are pr
-> L100: |**AI assistant**|full-page chat + side drawer · tool calls bound by permissions and data scopes · preview + confi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yile2020/fastapi-react-admin 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
     y-axis "stars" 234 --> 264
     line [236, 237, 257, 262, 262]
 ```
 
-2026-11-20 236 → 2026-11-28 262（+26）
+2026-11-20 236 → 2026-11-29 262（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `eb4720232f6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4f1a8bda6cd7` · [字段定义](../../DATASET.md)*

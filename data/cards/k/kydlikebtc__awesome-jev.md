@@ -1,6 +1,6 @@
 # kydlikebtc/awesome-jev
 
-⭐ 605 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
+⭐ 605 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
 
 **TypeSafe AI 决策模型 Jev 的发布看板与案例目录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kydlikebtc/awesome-jev 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-11-28"]
+    title "kydlikebtc/awesome-jev 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-11-29"]
     y-axis "stars" 592 --> 606
-    line [593, 594, 593, 594, 595, 596, 593, 599, 602, 603, 605, 605]
+    line [594, 593, 594, 595, 596, 593, 599, 602, 603, 605, 605]
 ```
 
-2026-10-26 593 → 2026-11-28 605（+12）
+2026-10-27 594 → 2026-11-29 605（+11）
 
 
 ---

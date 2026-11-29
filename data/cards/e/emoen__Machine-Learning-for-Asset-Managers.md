@@ -1,6 +1,6 @@
 # emoen/Machine-Learning-for-Asset-Managers
 
-⭐ 681 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/emoen/Machine-Learning-for-Asset-Managers) · 个人维护
+⭐ 682 · Python · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/emoen/Machine-Learning-for-Asset-Managers) · 个人维护
 
 **《Machine Learning for Asset Managers》一书的代码片段与练习实现**
 
@@ -43,13 +43,13 @@ Python 库，逐章实现 Marcos López de Prado《Machine Learning for Asset Ma
 
 ```mermaid
 xychart-beta
-    title "emoen/Machine-Learning-for-Asset-Managers 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 673 --> 682
-    line [674, 676, 678, 679, 680, 679, 680, 681]
+    title "emoen/Machine-Learning-for-Asset-Managers 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 673 --> 683
+    line [674, 676, 678, 679, 680, 679, 680, 681, 682]
 ```
 
-2026-10-26 674 → 2026-11-28 681（+7）
+2026-10-27 674 → 2026-11-29 682（+8）
 
 
 ---

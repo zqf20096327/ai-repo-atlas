@@ -1,6 +1,6 @@
 # wzxsdf/DeepRAG
 
-⭐ 17 · Python · 推送 2026-11-27 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
+⭐ 29 · Python · 推送 2026-11-28 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
 
 **基于 LangGraph 的 CRAG 纠正式检索增强生成问答系统**
 
@@ -40,6 +40,18 @@
 > L19: DeepRAG 是一个**检索增强生成（RAG / Retrieval-Augmented Generation）**问答系统的完整工程实现，核心是 **CRAG（Corrective RAG，纠正式检索增强生成）**状态机：检索
 > L27: DeepRAG is a production-style **Agentic RAG** system implementing **CRAG (Corrective Retrieval-Augmented Generation
 > L23: > 适合场景：企业知识库问答、RAG 架构学习/二次开发、需要**可量化、可回归**的检索增强系统工程实践。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wzxsdf/DeepRAG 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 16 --> 30
+    line [17, 29]
+```
+
+2026-11-28 17 → 2026-11-29 29（+12）
 
 
 ---

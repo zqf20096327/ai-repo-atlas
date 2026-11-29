@@ -1,6 +1,6 @@
 # kalpmodi/akira
 
-⭐ 24 · Dockerfile · MIT · 推送 2026-07-12 · [GitHub](https://github.com/kalpmodi/akira) · 个人维护
+⭐ 23 · Dockerfile · MIT · 推送 2026-07-12 · [GitHub](https://github.com/kalpmodi/akira) · 个人维护
 
 **在编码 Agent 内运行的 AI 渗透测试技能系统，覆盖侦察到报告全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kalpmodi/akira 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-27", "2026-11-29"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    line [23, 24, 23]
 ```
 
-2026-10-26 23 → 2026-11-28 24（+1）
+2026-10-27 23 → 2026-11-29 23（+0）
 
 
 ---

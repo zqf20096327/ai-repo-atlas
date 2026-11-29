@@ -1,6 +1,6 @@
 # sheaf-lang/sheaf
 
-⭐ 60 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/sheaf-lang/sheaf) · [官网](https://www.sheaf-lang.org) · 组织维护
+⭐ 61 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sheaf-lang/sheaf) · [官网](https://www.sheaf-lang.org) · 组织维护
 
 **面向机器学习的函数式 Lisp 方言，编译到 GPU 运行**
 
@@ -46,12 +46,12 @@ Sheaf 是一门用于机器学习的函数式语言：语法受 Clojure 启发�
 ```mermaid
 xychart-beta
     title "sheaf-lang/sheaf 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 55 --> 61
-    line [56, 58, 59, 60, 60]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 55 --> 62
+    line [56, 58, 59, 60, 61]
 ```
 
-2026-10-26 56 → 2026-11-28 60（+4）
+2026-10-27 56 → 2026-11-29 61（+5）
 
 
 ---

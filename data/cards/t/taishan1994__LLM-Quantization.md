@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "taishan1994/LLM-Quantization 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "taishan1994/LLM-Quantization 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 79 --> 82
-    line [80, 81]
+    line [80, 81, 81]
 ```
 
-2026-10-26 80 → 2026-11-28 81（+1）
+2026-10-27 80 → 2026-11-29 81（+1）
 
 
 ---

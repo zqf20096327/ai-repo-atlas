@@ -1,6 +1,6 @@
 # deepseekv5/jutian-agent
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/deepseekv5/jutian-agent) · [官网](https://deepseekv5.github.io/jutian-agent/) · 组织维护 · 中文 README
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/deepseekv5/jutian-agent) · [官网](https://deepseekv5.github.io/jutian-agent/) · 组织维护 · 中文 README
 
 **本地优先的开源 AI 桌面工作台：对话执行任务、代码、集群**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepseekv5/jutian-agent 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-10-26 12 → 2026-11-28 15（+3）
+2026-10-27 12 → 2026-11-29 15（+3）
 
 
 ---

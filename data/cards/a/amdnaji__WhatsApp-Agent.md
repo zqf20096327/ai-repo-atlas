@@ -41,6 +41,18 @@ Kahrman 是一个面向 WhatsApp 的 AI Agent 框架与起步模板：通过 web
 > L8: **Kahrman (كهرمان)** is a flexible, plug-and-play **AI Agent Framework for WhatsApp**, designed with first-class sup
 > L44: - 🛠️ **Tool Calling & Live Actions:** Built on the Vercel AI SDK to seamlessly execute backend functions, API calls
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amdnaji/WhatsApp-Agent 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9e855e174e3a` · [字段定义](../../DATASET.md)*

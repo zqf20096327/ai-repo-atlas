@@ -1,6 +1,6 @@
 # DjangoPeng/agentic-ai
 
-⭐ 154 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/DjangoPeng/agentic-ai) · 个人维护 · 中文 README
+⭐ 155 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/DjangoPeng/agentic-ai) · 个人维护 · 中文 README
 
 **OpenClaw + Claude Code 生产部署与 Agent 业务流实战知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DjangoPeng/agentic-ai 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 152 --> 155
-    line [153, 154, 153, 154, 154]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 152 --> 156
+    line [153, 154, 153, 154, 155]
 ```
 
-2026-10-26 153 → 2026-11-28 154（+1）
+2026-10-27 153 → 2026-11-29 155（+2）
 
 
 ---

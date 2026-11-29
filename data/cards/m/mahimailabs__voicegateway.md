@@ -1,6 +1,6 @@
 # mahimailabs/voicegateway
 
-⭐ 59 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/mahimailabs/voicegateway) · [官网](https://voicegateway.dev) · 组织维护
+⭐ 60 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/mahimailabs/voicegateway) · [官网](https://voicegateway.dev) · 组织维护
 
 **LiveKit 语音 Agent 的开源观测与分析面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahimailabs/voicegateway 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 53 --> 60
-    line [54, 56, 58, 59, 59]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 53 --> 61
+    line [54, 56, 58, 59, 60]
 ```
 
-2026-10-26 54 → 2026-11-28 59（+5）
+2026-10-27 54 → 2026-11-29 60（+6）
 
 
 ---

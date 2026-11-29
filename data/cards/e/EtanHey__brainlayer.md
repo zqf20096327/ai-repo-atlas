@@ -1,6 +1,6 @@
 # EtanHey/brainlayer
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/EtanHey/brainlayer) · [官网](https://brainlayer.etanheyman.com/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/EtanHey/brainlayer) · [官网](https://brainlayer.etanheyman.com/) · 个人维护
 
 **给 MCP 兼容 AI agent 提供跨会话持久记忆的本地服务器**
 
@@ -39,6 +39,18 @@
 
 > L14: BrainLayer gives any MCP-compatible AI agent persistent memory across conversations — and gives a whole **fleet** o
 > L78: The agent-facing MCP server is **BrainBar** on `/tmp/brainbar.sock`. It defines 16 tools, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EtanHey/brainlayer 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
 
 
 ---

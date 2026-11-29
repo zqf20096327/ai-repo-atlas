@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/customer-chatbot-solution-accelerator 星数(近 2 点)"
-    x-axis ["2026-10-25", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-11-29"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-10-25 50 → 2026-11-28 50（+0）
+2026-10-26 50 → 2026-11-29 50（+0）
 
 
 ---

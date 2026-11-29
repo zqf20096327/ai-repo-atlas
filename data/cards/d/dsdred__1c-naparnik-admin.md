@@ -1,6 +1,6 @@
 # dsdred/1c-naparnik-admin
 
-⭐ 13 · Go · 推送 2026-11-27 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
 
 **给 1С:Напарник 提供 OpenAI/Anthropic/Gemini 兼容网关与管理面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dsdred/1c-naparnik-admin 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 8 --> 14
-    line [9, 13]
+    title "dsdred/1c-naparnik-admin 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 15
+    line [9, 13, 14]
 ```
 
-2026-11-27 9 → 2026-11-28 13（+4）
+2026-11-27 9 → 2026-11-29 14（+5）
 
 
 ---

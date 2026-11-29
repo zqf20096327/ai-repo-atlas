@@ -1,6 +1,6 @@
 # OpenMontageInc/Commonroom
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OpenMontageInc/Commonroom) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OpenMontageInc/Commonroom) · 组织维护
 
 **让用户与多个 AI 编码代理共享同一工作区的桌面工具**
 
@@ -40,6 +40,18 @@ Commonroom 是一个 Electron 桌面应用，为每个项目文件夹提供一�
 > L11: folders. You and any mix of AI coding agents — Claude Code, Codex, Antigravity,
 > L24: - **One chat per project.** Pick a folder; Commonroom keeps that room's history, members and sessions.
 > L44: 2. Download and run the latest **Commonroom Setup** from Releases.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenMontageInc/Commonroom 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-11-28 6 → 2026-11-29 7（+1）
 
 
 ---

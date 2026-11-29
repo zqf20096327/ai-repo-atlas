@@ -42,6 +42,18 @@
 > L5: The complete productivity suite for Claude Code developers. **40+ CLI shortcuts**, **real-time context monitoring**,
 > L88: - **Extension & MCP Browser**: Search, discover, and install tools
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aegntic/cldcde 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-11-28 12 → 2026-11-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `64afa3958808` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ayazelrico/Old-Version-Of-Milyonus-Agent
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/ayazelrico/Old-Version-Of-Milyonus-Agent) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的带验证记忆核心的开源自主 agent，抗记忆投毒**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

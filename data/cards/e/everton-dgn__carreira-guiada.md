@@ -1,6 +1,6 @@
 # everton-dgn/carreira-guiada
 
-⭐ 4 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/everton-dgn/carreira-guiada) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/everton-dgn/carreira-guiada) · 个人维护
 
 **求职者用 AI agent 自动化简历、投递与跟进流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "everton-dgn/carreira-guiada 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-12", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-12 3 → 2026-11-28 4（+1）
+2026-11-12 3 → 2026-11-29 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lorentzenchr/model-diagnostics
 
-⭐ 46 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lorentzenchr/model-diagnostics) · [官网](https://lorentzenchr.github.io/model-diagnostics/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lorentzenchr/model-diagnostics) · [官网](https://lorentzenchr.github.io/model-diagnostics/) · 个人维护
 
 **Python 库：机器学习模型的校准诊断与性能评估**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lorentzenchr/model-diagnostics 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 44 --> 47
     line [45, 46, 45, 46, 46]
 ```
 
-2026-10-26 45 → 2026-11-28 46（+1）
+2026-10-27 45 → 2026-11-29 46（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hamc/blastproof
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/hamc/blastproof) · [官网](https://www.npmjs.com/package/blastproof) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/hamc/blastproof) · [官网](https://www.npmjs.com/package/blastproof) · 个人维护
 
 **面向 PR 的 AI 端到端测试代理：按 diff 影响选跑、补草稿并打分卡合并**
 
@@ -46,12 +46,12 @@ Node.js CLI（Node >= 20.19）形式的 CI 端到端测试代理：以纯英文 
 ```mermaid
 xychart-beta
     title "hamc/blastproof 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 10（-1）
 
 
 ---

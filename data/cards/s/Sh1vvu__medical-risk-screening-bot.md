@@ -1,6 +1,6 @@
 # Sh1vvu/medical-risk-screening-bot
 
-⭐ 15 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Sh1vvu/medical-risk-screening-bot) · 个人维护
+⭐ 210 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/Sh1vvu/medical-risk-screening-bot) · 个人维护
 
 **面向普通用户的 Telegram 糖尿病/心脏病早期风险筛查机器人**
 
@@ -40,6 +40,18 @@
 > L7: Medical Risk Screening Bot brings multi-model early risk screening for diabetes and heart disease straight into Tele
 > L42: **`/screen`** — jump straight into a screening session. Presents the available risk modules (diabetes, heart diseas
 > L94: Not at all — and it never claims to be. This is a student machine-learning project built for early, informal risk *
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sh1vvu/medical-risk-screening-bot 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 229
+    line [15, 210]
+```
+
+2026-11-28 15 → 2026-11-29 210（+195）
 
 
 ---

@@ -1,6 +1,6 @@
 # hendersontrent/GeneralizedAdditiveModels.jl
 
-⭐ 39 · Julia · MIT · 推送 2026-05-11 · [GitHub](https://github.com/hendersontrent/GeneralizedAdditiveModels.jl) · 个人维护
+⭐ 40 · Julia · MIT · 推送 2026-05-11 · [GitHub](https://github.com/hendersontrent/GeneralizedAdditiveModels.jl) · 个人维护
 
 **Julia 语言原生实现的广义可加模型（GAM）拟合库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hendersontrent/GeneralizedAdditiveModels.jl 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-10-26 39 → 2026-11-28 39（+0）
+2026-10-27 39 → 2026-11-29 40（+1）
 
 
 ---

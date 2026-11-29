@@ -1,6 +1,6 @@
 # Contextwaise/contextwaise-typescript
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Contextwaise/contextwaise-typescript) · [官网](https://contextwaise.com/docs/sdk) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Contextwaise/contextwaise-typescript) · [官网](https://contextwaise.com/docs/sdk) · 组织维护
 
 **面向 agent 开发者的工具结果上下文裁剪 SDK**
 
@@ -46,12 +46,12 @@ Contextwaise 的 TypeScript SDK：在工具结果返回时立即裁剪，保留�
 ```mermaid
 xychart-beta
     title "Contextwaise/contextwaise-typescript 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-27", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-27 4 → 2026-11-28 4（+0）
+2026-11-27 4 → 2026-11-29 5（+1）
 
 
 ---

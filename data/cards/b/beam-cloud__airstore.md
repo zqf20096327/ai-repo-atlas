@@ -1,6 +1,6 @@
 # beam-cloud/airstore
 
-⭐ 189 · Go · AGPL-3.0 · 推送 2026-04-28 · [GitHub](https://github.com/beam-cloud/airstore) · [官网](https://www.airstore.ai/) · 组织维护
+⭐ 189 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/beam-cloud/airstore) · [官网](https://www.airstore.ai/) · 组织维护
 
 **把 Gmail/GitHub 等数据源挂载为虚拟文件系统供 AI agent 读取**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "beam-cloud/airstore 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-20", "2026-11-29"]
     y-axis "stars" 186 --> 190
     line [187, 188, 189, 189]
 ```
 
-2026-10-26 187 → 2026-11-28 189（+2）
+2026-10-27 187 → 2026-11-29 189（+2）
 
 
 ---

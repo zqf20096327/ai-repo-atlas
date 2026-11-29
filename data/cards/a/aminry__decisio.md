@@ -1,6 +1,6 @@
 # aminry/decisio
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/aminry/decisio) · [官网](https://opendecisio.com) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/aminry/decisio) · [官网](https://opendecisio.com) · 组织维护
 
 **自托管决策推理服务器：输入分类问题，输出每个选项的校准概率**
 
@@ -45,13 +45,13 @@ Decisio 是一个开源推理服务器：文本输入后不经文本生成，直
 
 ```mermaid
 xychart-beta
-    title "aminry/decisio 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
+    title "aminry/decisio 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
     y-axis "stars" 7 --> 12
-    line [8, 9, 10, 8, 10, 11, 11]
+    line [9, 10, 8, 10, 11, 11]
 ```
 
-2026-10-26 8 → 2026-11-28 11（+3）
+2026-10-27 9 → 2026-11-29 11（+2）
 
 
 ---

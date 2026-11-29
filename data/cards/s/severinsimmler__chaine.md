@@ -45,12 +45,12 @@ Chaine 是实现线性链条件随机场（CRF）的 Python 库，面向 NLP 序
 ```mermaid
 xychart-beta
     title "severinsimmler/chaine 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

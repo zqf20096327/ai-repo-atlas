@@ -1,6 +1,6 @@
 # huggingface/legion
 
-⭐ 98 · Python · 推送 2026-11-27 · [GitHub](https://github.com/huggingface/legion) · 组织维护
+⭐ 103 · Python · 推送 2026-11-27 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
 **在 Harbor 任务上运行多智能体协作团队的开源编排工具**
 
@@ -44,13 +44,13 @@ Legion（2026-11-24 前名为 Flock）协调多个智能体共同完成 Harbor �
 
 ```mermaid
 xychart-beta
-    title "huggingface/legion 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 17 --> 105
-    line [24, 79, 98]
+    title "huggingface/legion 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 17 --> 110
+    line [24, 79, 98, 103]
 ```
 
-2026-11-26 24 → 2026-11-28 98（+74）
+2026-11-26 24 → 2026-11-29 103（+79）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0xTaoZ/onebrain
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/0xTaoZ/onebrain) · 个人维护 · 中文 README
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/0xTaoZ/onebrain) · 个人维护 · 中文 README
 
 **在 Mac 群聊里协同运行多个编码 agent 并共享一份团队记忆**
 
@@ -40,6 +40,18 @@ OneBrain 是一款 macOS（Apple Silicon）桌面应用（Rust + Tauri 构建）
 > L6:  A Mac group chat for people who run Claude Code, Codex and Gemini on the same work.
 > L39:  It finds the coding CLIs you already use. No API keys, your own subscriptions.
 > L51: OneBrain runs the CLIs you already have, with your own subscriptions. It never sees your keys. The app shows up as 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xTaoZ/onebrain 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 28 --> 37
+    line [29, 36]
+```
+
+2026-11-28 29 → 2026-11-29 36（+7）
 
 
 ---

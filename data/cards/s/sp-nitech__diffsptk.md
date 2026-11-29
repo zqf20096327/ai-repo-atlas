@@ -1,6 +1,6 @@
 # sp-nitech/diffsptk
 
-⭐ 202 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/sp-nitech/diffsptk) · [官网](http://sp-tk.sourceforge.net) · 组织维护
+⭐ 202 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/sp-nitech/diffsptk) · [官网](http://sp-tk.sourceforge.net) · 组织维护
 
 **语音信号处理研究者的可微分 DSP 工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sp-nitech/diffsptk 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 201 --> 203
     line [202, 202]
 ```
 
-2026-10-26 202 → 2026-11-28 202（+0）
+2026-10-27 202 → 2026-11-29 202（+0）
 
 
 ---

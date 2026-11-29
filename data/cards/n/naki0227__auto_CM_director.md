@@ -1,6 +1,6 @@
 # naki0227/auto_CM_director
 
-⭐ 10 · TypeScript · 推送 2026-01-27 · [GitHub](https://github.com/naki0227/auto_CM_director) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI Agent 自主导演并渲染软件项目宣传视频的框架**
 

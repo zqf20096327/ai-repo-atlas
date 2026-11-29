@@ -1,6 +1,6 @@
 # pandeymynk/clipcutter
 
-⭐ 25 · Python · 推送 2026-11-26 · [GitHub](https://github.com/pandeymynk/clipcutter) · [官网](https://clipcutter-nine.vercel.app) · 个人维护
+⭐ 26 · Python · 推送 2026-11-26 · [GitHub](https://github.com/pandeymynk/clipcutter) · [官网](https://clipcutter-nine.vercel.app) · 个人维护
 
 **本地运行的直播视频→9:16 竖版剪辑自动生成工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pandeymynk/clipcutter 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 9 --> 26
-    line [10, 11, 12, 24, 25, 25]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 9 --> 27
+    line [10, 11, 12, 24, 25, 26]
 ```
 
-2026-11-20 10 → 2026-11-28 25（+15）
+2026-11-20 10 → 2026-11-29 26（+16）
 
 
 ---

@@ -1,10 +1,10 @@
 # ClawLabsAI/free-ai-models
 
-⭐ 294 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
+⭐ 296 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**每日更新的免费 LLM API 清单：按质量排名并标注数据政策**
+**免费 LLM API 每日更新排行清单，附数据文件**
 
-以仓库形式维护的免费模型（免费 LLM API）清单，每天由 GitHub Action 重新生成 data/models.json 并保存历史快照。评分方法为开源的 scoring/score.js，结合 Artificial Analysis 基准指数与 LM Arena 评分，含无测量模型的家族/先验折算。每条记录列出托管方是否可能用你的 prompt 训练、保留时长、上下文窗口、工具支持与实时可用状态。数据为纯 JSON，可经 curl/jq/Python/OpenAI SDK 消费；克隆仓库后可用 npm 复算排名。不提供模型本身，仅提供数据与评分。
+每日更新的免费 LLM API 清单：按可复算的开源评分文件排序，评分基于 Artificial Analysis 基准指数与 LM Arena 评分，并标注每个免费端点的服务方及其提示词训练/保留政策。数据以 models.json 形式每日重新生成并保留历史快照，id 采用 OpenRouter 格式可直接用于 OpenAI SDK、LiteLLM 及 Cline 等编码工具。仓库另附各免费 API 提供方的 base_url、限额与注意事项表，评分方法可通过 git clone 后本地重跑。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每日重生成的 data/models.json 及按日快照 data/history/
-- 开源可复算的评分方法（基准+LM Arena 按 55/45 混合）
-- 逐条标注托管方数据政策：是否用 prompt 训练、保留时长
-- 免费端点实时可用状态列
+- models.json 每日重新生成并保留每日快照（data/history/）
+- 评分文件 scoring/score.js 纯净可重跑，权重可修改后提交 PR
+- 标注每个免费端点服务方是否会用提示词训练及保留时长
+- 附 8 家免费 API 提供方的 base_url、限额与数据政策表
 
 ## 适用场景
 
-- 给应用挑一个不会拿 prompt 训练的免费模型
-- 用 jq/脚本直接读 JSON 数据取当天最佳免费模型
-- 在 OpenRouter 上按 data_collection: deny 拒绝会用数据训练的托管方
-- 对评分权重有异议时改权重复算并提 PR
+- 为项目挑选免费 LLM API 并了解各家数据使用政策
+- 程序化读取 models.json 自动选择支持工具调用且不训练的模型
+- 通过 OpenRouter id 直接在 Cline/Aider 等工具中使用免费模型
 
 ## 场景标签
 
@@ -40,19 +39,20 @@
 
 > L10: **A daily-updated list of every free AI model (free LLM API) available right now,
 > L26: - **It is data, not just a page.** `data/models.json` is
+> L34: > Last updated: **Sat, 28 Nov 2026 12:47:18 UTC** · 11 free chat models · ranked by the open score in this repo · f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ClawLabsAI/free-ai-models 星数(近 24 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 230 --> 299
-    line [238, 243, 245, 246, 249, 251, 235, 260, 262, 263, 264, 266, 267, 269, 272, 275, 278, 280, 281, 285, 288, 290, 294, 294]
+    title "ClawLabsAI/free-ai-models 星数(近 23 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 229 --> 302
+    line [243, 245, 246, 249, 251, 235, 260, 262, 263, 264, 266, 267, 269, 272, 275, 278, 280, 281, 285, 288, 290, 294, 296]
 ```
 
-2026-10-26 238 → 2026-11-28 294（+56）
+2026-10-27 243 → 2026-11-29 296（+53）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1280a574de1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67588ac502c1` · [字段定义](../../DATASET.md)*

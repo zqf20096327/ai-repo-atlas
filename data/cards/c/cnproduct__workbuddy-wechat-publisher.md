@@ -1,6 +1,6 @@
 # cnproduct/workbuddy-wechat-publisher
 
-⭐ 83 · TypeScript · 推送 2026-03-29 · [GitHub](https://github.com/cnproduct/workbuddy-wechat-publisher) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **微信公众号内容生产技能包：写作→配图→排版→发布草稿箱**
 

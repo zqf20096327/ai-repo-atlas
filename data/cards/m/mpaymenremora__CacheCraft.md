@@ -1,6 +1,6 @@
 # mpaymenremora/CacheCraft
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/mpaymenremora/CacheCraft) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/mpaymenremora/CacheCraft) · 个人维护
 
 **语义缓存策略基准工具：回放请求日志测各缓存策略收益**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mpaymenremora/CacheCraft 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 17 --> 24
-    line [23, 22, 23, 21, 20, 19, 18, 18]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 16 --> 24
+    line [23, 22, 23, 21, 20, 19, 18, 17]
 ```
 
-2026-10-26 23 → 2026-11-28 18（-5）
+2026-10-27 23 → 2026-11-29 17（-6）
 
 
 ---

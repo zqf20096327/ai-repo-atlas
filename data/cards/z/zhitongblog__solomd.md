@@ -1,10 +1,10 @@
 # zhitongblog/solomd
 
-⭐ 1,762 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
+⭐ 1,769 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
 
-**本地优先的 Markdown 笔记编辑器，内置 MCP 服务器供 AI 客户端操作 vault**
+**本地优先的 Markdown 编辑器，内置本地 AI 与 MCP 服务器**
 
-基于 Tauri 2 + Vue 3 + Rust 的 Markdown 编辑器，覆盖 macOS/Windows/Linux/iOS/Android 五平台。提供 WYSIWYG/Live Preview/分屏三种写作模式、9 种格式导出、加密云与 Git 同步、AutoGit 快照、离线语义 RAG 搜索。AI 部分：内置 Agent Panel 对 vault 问答与内联改写，OPR 自动发现本地模型服务，支持 20+ BYOK 云服务商（密钥存于系统钥匙串），并捆绑 16 工具的 solomd-mcp 服务器供 Claude Desktop/Cursor 等客户端操作笔记。
+基于 Tauri 2 + Vue 3 + Rust 的跨平台 Markdown 笔记应用，覆盖 macOS/Windows/Linux/iOS/Android 五平台。核心为纯所见即所得/实时预览/分屏三种编辑模式、[[Wikilinks]] 双链库、9 种格式导出（无需 Pandoc）、按 workspace 绑定云盘或 Git 的端到端加密同步、libgit2 内置的 AutoGit 快照。AI 部分包括行内改写、Agent 面板笔记对话、设备端 Rust 嵌入器的离线语义 RAG 搜索、OPR 本地模型自动发现与 20+ BYOK 云端 provider，并捆绑 16 工具的 solomd-mcp 服务器供 AI 客户端驱动笔记库。MIT 许可，无账号与托管服务器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 捆绑 16 工具 MCP 服务器，支持多 vault federation 与 stdio/HTTP 传输
-- OPR 一键自动发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp 服务
-- 9 种格式导出内置，无需外部 Pandoc
-- 每平台原生安装包，约 14-30 MB，MIT 许可
+- 三种编辑模式与 9 格式内置导出（PDF/DOCX/EPUB/LaTeX 等，免 Pandoc）
+- 捆绑 solomd-mcp 服务器：16 个工具，支持多 vault 联合与 stdio/HTTP 传输
+- OPR 一键发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp，20+ BYOK provider 密钥存 OS keychain
+- 100% 离线的设备端语义 RAG 搜索与 AutoGit 版本快照
 
 ## 适用场景
 
-- 本地文件夹式管理笔记并用 wikilink 与反链组织知识库
-- 让 Claude Code/Cursor 通过 MCP 直接读写、检索、导出笔记
-- 内联改写与翻译选中文本，或对整库做多轮问答
-- 在无网络环境下使用语义搜索自己的笔记
+- 在本地文件夹中写作、双链组织笔记并多平台加密同步
+- 通过 Claude Desktop/Cursor 等 AI 客户端读写和检索自己的笔记库
+- 离线环境下对笔记做语义搜索与 AI 改写翻译
+- 一条命令把周记汇总为周报并自动提交 git 快照
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` `RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L33: Your notes live in a plain folder. **SoloMD gives you Typora’s quiet, centered writing feel, Obsidian’s local-first
+> L49: 2. **Connected local vault across 5 platforms.** Native apps for **macOS, Windows (x64 + ARM64), Linux (x64 + ARM64
 > L50: 3. **Local AI & MCP endpoint.** Inline AI rewrite (`⌘J`), right-side Agent Panel (streamed chat-with-vault, `[[wiki
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "zhitongblog/solomd 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 1319 --> 1802
-    line [1371, 1383, 1395, 1411, 1429, 1448, 1457, 1465, 1359, 1526, 1544, 1561, 1576, 1596, 1609, 1622, 1634, 1652, 1657, 1669, 1683, 1694, 1704, 1719, 1735, 1752, 1762]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 1318 --> 1810
+    line [1383, 1395, 1411, 1429, 1448, 1457, 1465, 1359, 1526, 1544, 1561, 1576, 1596, 1609, 1622, 1634, 1652, 1657, 1669, 1683, 1694, 1704, 1719, 1735, 1752, 1762, 1769]
 ```
 
-2026-10-26 1,371 → 2026-11-28 1,762（+391）
+2026-10-27 1,383 → 2026-11-29 1,769（+386）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `fdf07dc1261f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `edd0690009d9` · [字段定义](../../DATASET.md)*

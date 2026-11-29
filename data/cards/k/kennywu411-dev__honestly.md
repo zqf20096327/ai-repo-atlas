@@ -1,6 +1,6 @@
 # kennywu411-dev/honestly
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kennywu411-dev/honestly) · [官网](https://pypi.org/project/honestly/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kennywu411-dev/honestly) · [官网](https://pypi.org/project/honestly/) · 个人维护 · 中文 README
 
 **拦截 AI 编码代理“测试通过”虚报的确定性 hook 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kennywu411-dev/honestly 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-28"]
+    x-axis ["2026-11-08", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-11-28 3（+0）
+2026-11-08 3 → 2026-11-29 3（+0）
 
 
 ---

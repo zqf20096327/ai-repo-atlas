@@ -1,6 +1,6 @@
 # darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP
 
-⭐ 442 · 推送 2026-11-27 · [GitHub](https://github.com/darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP) · [官网](http://gourav.is-a.dev/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP/) · 个人维护
+⭐ 444 · 推送 2026-11-27 · [GitHub](https://github.com/darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP) · [官网](http://gourav.is-a.dev/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP/) · 个人维护
 
 **面向学生的 AI/ML/DL/CV/NLP 项目代码链接清单（200+ 条）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 426 --> 443
-    line [429, 430, 432, 427, 433, 434, 435, 436, 437, 438, 439, 440, 442]
+    title "darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP 星数(近 14 点)"
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 426 --> 445
+    line [429, 430, 432, 427, 433, 434, 435, 436, 437, 438, 439, 440, 442, 444]
 ```
 
-2026-10-26 429 → 2026-11-28 442（+13）
+2026-10-27 429 → 2026-11-29 444（+15）
 
 
 ---

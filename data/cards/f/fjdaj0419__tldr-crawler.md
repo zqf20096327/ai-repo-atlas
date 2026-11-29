@@ -41,6 +41,18 @@
 > L42: - 🧠 **Dual engines** — DeepSeek or Anthropic Claude, switchable in the options page with a built-in connection test
 > L88: No key is required to use the crawler: the spider still crawls and highlights, and the list keeps local summaries. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fjdaj0419/tldr-crawler 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `715d07a350b7` · [字段定义](../../DATASET.md)*

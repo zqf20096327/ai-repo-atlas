@@ -1,6 +1,6 @@
 # aimasteracc/tree-sitter-analyzer
 
-⭐ 61 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/aimasteracc/tree-sitter-analyzer) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aimasteracc/tree-sitter-analyzer) · 个人维护 · 中文 README
 
 **本地代码智能 MCP 服务器：为 AI agent 提供跨语言调用图与结构化查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aimasteracc/tree-sitter-analyzer 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-10-26 61 → 2026-11-28 61（+0）
+2026-10-27 61 → 2026-11-29 61（+0）
 
 
 ---

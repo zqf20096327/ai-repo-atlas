@@ -1,6 +1,6 @@
 # lbedner/aegis-stack
 
-⭐ 148 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
+⭐ 149 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
 
 **生成含 AI 能力的 FastAPI 全栈应用脚手架与控制平面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lbedner/aegis-stack 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 144 --> 149
-    line [145, 146, 148, 148]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 144 --> 150
+    line [145, 146, 148, 149]
 ```
 
-2026-10-26 145 → 2026-11-28 148（+3）
+2026-10-27 145 → 2026-11-29 149（+4）
 
 
 ---

@@ -45,13 +45,13 @@ FinSecAI 是一个以 Docker Compose 微服务隔离的虚构网上银行系统�
 
 ```mermaid
 xychart-beta
-    title "TheVingance/TCC-PromptInjection 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "TheVingance/TCC-PromptInjection 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 12 --> 15
-    line [14, 13, 14, 13, 13]
+    line [13, 14, 13, 13]
 ```
 
-2026-10-26 14 → 2026-11-28 13（-1）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

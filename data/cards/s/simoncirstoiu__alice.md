@@ -1,6 +1,6 @@
 # simoncirstoiu/alice
 
-⭐ 415 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/simoncirstoiu/alice) · 个人维护
+⭐ 416 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/simoncirstoiu/alice) · 个人维护
 
 **面向 Frigate 摄像头用户的 YOLO 数据集标注与训练工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "simoncirstoiu/alice 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 410 --> 416
-    line [411, 412, 413, 415, 415]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 410 --> 417
+    line [411, 412, 413, 415, 416]
 ```
 
-2026-10-26 411 → 2026-11-28 415（+4）
+2026-10-27 411 → 2026-11-29 416（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # kksty/saker
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/kksty/saker) · 个人维护 · 中文 README
+⭐ 5 · Go · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/kksty/saker) · 个人维护 · 中文 README
 
 **给授权渗透测试者的多 Agent 协作测试平台**
 
@@ -44,13 +44,13 @@ Go 服务端加 Web 控制台构成的单用户单实例多项目平台，复用
 
 ```mermaid
 xychart-beta
-    title "kksty/saker 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "kksty/saker 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-27 3 → 2026-11-28 4（+1）
+2026-11-27 3 → 2026-11-29 5（+2）
 
 
 ---

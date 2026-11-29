@@ -1,16 +1,16 @@
 # janosh/matbench-discovery
 
-⭐ 261 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 个人维护
+⭐ 262 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
 
-**评测 ML 原子间势模型在材料发现任务中表现的基准排行榜**
+**评估 ML 模型高通量材料发现能力的交互式排行榜**
 
-面向材料模拟领域研究者的评测框架与交互式排行榜：对机器学习原子间势模型在晶体稳定性预测、几何优化、声子与热导率、分子动力学、双原子势能曲线等任务上排名，覆盖 GNN 原子间势、GNN 一次预测器、贝叶斯优化器与随机森林等方法。以准确性、鲁棒性与计算成本权衡为指标辅助模型选型；稳定性评估使用的凸包由 DFT 参考能量构建而非模型预测。需 Python 3.14+，经 PyPI 分发，配套论文发表于 Nat Mach Intell。
+Matbench Discovery 是一个针对 ML interatomic potentials 的交互式基准排行榜，覆盖晶体稳定性预测、几何优化、声子与热导率、分子动力学和双原子势能曲线等任务，收录 GNN 势、单次预测器、迭代贝叶斯优化器和浅层指纹随机森林等方法，并暴露准确率、鲁棒性与计算成本的权衡以辅助模型选择。评测所用凸包基于 DFT 参考能量构建而非模型预测；以 Python 包发布，要求 Python 3.14+，新模型按贡献指南通过 PR 提交。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 跨晶体稳定性、声子、热导率、分子动力学等多任务的排行榜
-- 覆盖 GNN 原子间势、贝叶斯优化器、随机森林等方法
-- 报告准确性、鲁棒性与计算成本的权衡指标
+- 跨 6 类任务（稳定性/几何/声子热导/分子动力学/势能曲线）的统一评测
+- 凸包由 DFT 参考能量构建的明确定义（README 明确声明）
+- 交互式排行榜暴露准确率、鲁棒性与计算成本权衡
+- 配套论文发表于 Nature Machine Intelligence
 
 ## 适用场景
 
-- 为静态与有限温度材料模拟挑选 ML 原子间势模型
-- 提交新模型到排行榜参与评测
-- 比较不同方法在各材料预测任务上的表现
+- 为静态与有限温材料模拟挑选合适的 interatomic potential 模型
+- 将新训练的模型提交到排行榜对比评测
+- 理解稳定性评测指标中 DFT 参考凸包的影响
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L14: Matbench Discovery is an interactive leaderboard that ranks ML interatomic potentials across crystal stability pred
-> L20: The benchmark exposes accuracy, robustness, and computational-cost trade-offs across these tasks to help users choo
+> L10: Matbench Discovery is an interactive leaderboard that ranks ML interatomic potentials across crystal stability pred
+> L12: The benchmark exposes accuracy, robustness, and computational-cost trade-offs across these tasks to help users choo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "janosh/matbench-discovery 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 255 --> 262
-    line [256, 257, 258, 256, 259, 260, 259, 260, 261]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 255 --> 263
+    line [257, 258, 256, 259, 260, 259, 260, 261, 262]
 ```
 
-2026-10-26 256 → 2026-11-28 261（+5）
+2026-10-27 257 → 2026-11-29 262（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `eb493d7e49be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b7d6b5ca9846` · [字段定义](../../DATASET.md)*

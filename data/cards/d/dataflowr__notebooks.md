@@ -1,6 +1,6 @@
 # dataflowr/notebooks
 
-⭐ 1,269 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/dataflowr/notebooks) · [官网](https://dataflowr.github.io/website/) · 个人维护
+⭐ 1,268 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/dataflowr/notebooks) · [官网](https://dataflowr.github.io/website/) · 个人维护
 
 **深度学习课程配套代码与 Jupyter notebook 集合**
 
@@ -45,12 +45,12 @@ Dataflowr 深度学习课程的代码与 notebook 仓库，按 école polytechni
 ```mermaid
 xychart-beta
     title "dataflowr/notebooks 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-01", "2026-11-13", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 1268 --> 1273
-    line [1272, 1271, 1272, 1271, 1269, 1269]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-01", "2026-11-13", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 1267 --> 1273
+    line [1272, 1271, 1272, 1271, 1269, 1268]
 ```
 
-2026-10-26 1,272 → 2026-11-28 1,269（-3）
+2026-10-27 1,272 → 2026-11-29 1,268（-4）
 
 
 ---

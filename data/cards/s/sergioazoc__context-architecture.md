@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sergioazoc/context-architecture 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-11-28"]
+    title "sergioazoc/context-architecture 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-28", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-02 10 → 2026-11-28 11（+1）
+2026-11-02 10 → 2026-11-29 11（+1）
 
 
 ---

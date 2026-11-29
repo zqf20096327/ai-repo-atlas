@@ -45,12 +45,12 @@ Redpanda Data 维护的 agent 开发体验项目，README 仅给出定位口号�
 ```mermaid
 xychart-beta
     title "redpanda-data/agent 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-10-26 67 → 2026-11-28 67（+0）
+2026-10-27 67 → 2026-11-29 67（+0）
 
 
 ---

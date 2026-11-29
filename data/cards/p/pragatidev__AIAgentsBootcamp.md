@@ -44,13 +44,13 @@ Udemy 课程《AI Agents Bootcamp》的配套代码仓库，含三次课程重�
 
 ```mermaid
 xychart-beta
-    title "pragatidev/AIAgentsBootcamp 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "pragatidev/AIAgentsBootcamp 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 35 --> 39
-    line [36, 37, 38]
+    line [36, 37, 38, 38]
 ```
 
-2026-10-26 36 → 2026-11-28 38（+2）
+2026-10-27 36 → 2026-11-29 38（+2）
 
 
 ---

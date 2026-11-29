@@ -1,6 +1,6 @@
 # redwoodjs/local-ci
 
-⭐ 817 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/redwoodjs/local-ci) · [官网](https://local-ci.dev) · 组织维护
+⭐ 818 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/redwoodjs/local-ci) · [官网](https://local-ci.dev) · 组织维护
 
 **在本地机器上运行 GitHub Actions 的开发者工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "redwoodjs/local-ci 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 809 --> 818
-    line [810, 812, 811, 810, 813, 815, 817, 817]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 809 --> 819
+    line [810, 812, 811, 810, 813, 815, 817, 818]
 ```
 
-2026-10-26 810 → 2026-11-28 817（+7）
+2026-10-27 810 → 2026-11-29 818（+8）
 
 
 ---

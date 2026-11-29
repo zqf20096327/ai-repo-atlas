@@ -1,6 +1,6 @@
 # ykarapazar/fontes
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护
 
 **法律检索 MCP 服务器：让 AI 应用实时查法院判例与立法**
 
@@ -40,6 +40,18 @@
 > L5: Fontes is a free, open-source MCP server. It lets your AI app **look up court decisions and
 > L9: publisher). It is a standard Model Context Protocol (MCP) server, so it works in any app that
 > L15: - **For developers:** one MCP server with nine fixed research tools (plus `report_bug`); the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ykarapazar/fontes 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 23 --> 31
+    line [24, 30]
+```
+
+2026-11-28 24 → 2026-11-29 30（+6）
 
 
 ---

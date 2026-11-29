@@ -45,12 +45,12 @@ ROTE（Rollout Testing of Exact memorization）生成指定 LZW 复杂度的符�
 ```mermaid
 xychart-beta
     title "nla-group/rote 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-26 15 → 2026-11-28 15（+0）
+2026-10-27 15 → 2026-11-29 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lewin671/rawsmith
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Lewin671/rawsmith) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **供 AI 助手调用的本地 RAW 照片显影 CLI，编辑即 JSON 配方**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

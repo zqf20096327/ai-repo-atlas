@@ -1,10 +1,10 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 379 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
+⭐ 379 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
 
-**Jev/System One 生态的证据分级索引，每两小时自动重建**
+**Jev System One 模型生态的证据分级索引清单，每 2 小时自动重建**
 
-围绕 TypeSafe 的 System One 模型 Jev 构建的策展索引：收录 778 个条目，覆盖官方 SDK、社区客户端、MCP 工具、Agent 应用与开源复现，按 official/observed/inferred/unverified 四级证据等级标注验证程度，并列出九类已知缺陷（jaggedness）。索引由仓库内流水线每两小时自动采集重建，条目含星标、语言、更新时间等来自数据源的字段，站点提供 20 种语言界面。内容以清单形式呈现，不含本产品的安装或运行说明。
+围绕 TypeSafe 的 System One 模型 Jev 维护的策展索引：收录 788 条条目，覆盖官方 SDK、社区客户端、MCP 工具、agent 与应用，按 official/observed/inferred/unverified 四级证据等级标注每条目的验证程度，并明示模型已知的九类缺陷（计数不可靠、多级间接弱等）。流水线每两小时自动重建，提供 20 种语言界面与配套站点。面向需要选型 Jev 生态工具的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 778 个条目按四级证据等级（official/observed/inferred/unverified）分级标注
-- 流水线每两小时自动重建，数据来自源头而非手工快照
-- 收录官方 SDK、社区客户端、MCP 工具、应用与开源模型等类别
-- 界面提供 20 种语言版本
+- 按 official/observed/inferred/unverified 四级标注每条目的证据强度
+- 每 2 小时自动重建，788 条条目、26 种实现语言
+- 官方页面明示 Jev 模型的九类已知缺陷与校准提示
+- 20 种语言界面并收录中文社区精选列表
 
 ## 适用场景
 
-- 查找接入 TypeSafe Jev System One API 的 SDK 或客户端
-- 筛选经源码核验（observed 级）的 Jev 生态工具
-- 了解 Jev 模型的已知缺陷类别与官方建议
+- 为 Jev API 选型官方或社区 SDK 与客户端
+- 按证据等级过滤，优先查看已核实源码的项目
+- 接入前了解 System One 模型的已知局限与适用任务类型
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
-> L68: Jev is TypeSafe AI's first **System One model**. It does not write prose. It takes a state plus questions whose ans
-> L84: |`official`|Published by TypeSafe AI itself.|
+> L20:  Every entry below was collected, filtered and re-checked by the pipeline in this repository. Numbers and timestamp
+> L82: |Grade|What it means|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wh000wh000/awesome-jev-live 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-29"]
     y-axis "stars" 375 --> 381
     line [376, 377, 378, 376, 378, 379, 380, 379, 379]
 ```
 
-2026-10-26 376 → 2026-11-28 379（+3）
+2026-10-27 376 → 2026-11-29 379（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `4c32ee6297a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `315fd2b56039` · [字段定义](../../DATASET.md)*

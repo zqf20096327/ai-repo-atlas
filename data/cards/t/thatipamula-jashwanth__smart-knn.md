@@ -45,12 +45,12 @@ SmartKNN 是基于最近邻的 Python 学习库，提供回归与分类能力。
 ```mermaid
 xychart-beta
     title "thatipamula-jashwanth/smart-knn 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-26 33 → 2026-11-28 33（+0）
+2026-10-27 33 → 2026-11-29 33（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # Tencent-Hunyuan/Hyra-results
 
-⭐ 268 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/Tencent-Hunyuan/Hyra-results) · [官网](https://hy.tencent.com/research/hyra) · 组织维护
+⭐ 268 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Tencent-Hunyuan/Hyra-results) · [官网](https://hy.tencent.com/research/hyra) · 组织维护 · 中文 README
 
-**腾讯混元 Hyra 研究智能体的成果工件集：科学/数学问题解法与模型**
+**腾讯混元研究 Agent Hyra 的科研成果工件合集仓库**
 
-该仓库是 Hyra（Hunyuan Research Agent）的配套成果库，收集其在科学、数学、工程与创意设计等开放问题上产出的具体解法：包含数学猜想的论文与 Lean 4 形式化、SAT 证明与可复算证书，以及带权重和代码的模型（PDE 基础模型 HyPDE、单细胞嵌入模型 HyCell、分子力场 HyFF、蛋白质模型 HyInv/HyPLM-Flash）。各文件夹存放最终解工件及自包含的复现脚本，并附与已发表先前结果的对照表。
+腾讯 Hyra（Hunyuan Research Agent）发布页的配套工件仓库，收录该 agent 在科学、数学、工程与创意设计等开放问题上产出的解决方案，随发布博客一同公开。每个目录存放最终解的工件及复现脚本，涵盖数学证明（Lean 4 形式化）、EEG/PDE/单细胞/力场等基础模型权重与代码包、量子码距离证书等；结果表逐项与先前已发表最优值对照并给出指标定义与来源引用。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收集 Hyra 在科学、数学、工程、创意设计问题上的解法工件及复现脚本
-- 发布多个带权重与代码的模型：HyPDE（323M）、HyCell（16.1M）、HyFF 力场系列、HyInv/HyPLM-Flash
-- 数学成果附 Lean 4 形式化、drat-trim 校验的 SAT 证明与可复算证书
-- 提供与已发表先前最优结果的逐项指标对照表
+- 收录多个 AI4Science 基础模型的权重、包与代码（HyEEG、HyPDE、HyCell、HyFF、HyInv、HyPLM-Flash）
+- 数学结果附带 Lean 4 形式化与机器验证证明（如 drat-trim 检查的 SAT 证明）
+- 结果表逐项标注先前最优来源与指标定义，附复现脚本
 
 ## 适用场景
 
-- 查看 AI 研究智能体在各学科开放问题上的产出成果
-- 下载并复现 PDE、单细胞、分子模拟等 AI4Science 模型权重
-- 查阅数学猜想结果的论文、形式化证明与证书
+- 查阅 Hyra agent 在各科学/数学问题上产出的结果工件
+- 下载并复现其发布的 EEG、PDE、单细胞等模型权重与代码
+- 核对各结果相对先前已发表值的指标与证明材料
 
 ## 场景标签
 
@@ -37,22 +36,22 @@
 
 ## 证据(README 行号)
 
+> L3: Companion artifacts for **Hyra**: **H**un**y**uan **R**esearch **A**gent.
 > L5: This repository collects concrete solutions that Hyra produced across a range of
-> L7: released alongside the Hyra launch post. Each folder holds the final solution
-> L79: - **2026-08-19**: 🧾 **Three new results, each with a Lean 4 formalization of its
+> L139: |Track|Task|Metric|Prev best|Hyra|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hyra-results 星数(近 18 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 153 --> 278
-    line [163, 164, 163, 222, 240, 248, 250, 252, 253, 254, 256, 258, 259, 260, 261, 264, 267, 268]
+    line [164, 163, 222, 240, 248, 250, 252, 253, 254, 256, 258, 259, 260, 261, 264, 267, 268, 268]
 ```
 
-2026-10-26 163 → 2026-11-28 268（+105）
+2026-10-27 164 → 2026-11-29 268（+104）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5de1e068ad49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67c3c2110089` · [字段定义](../../DATASET.md)*

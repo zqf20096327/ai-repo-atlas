@@ -1,1 +1,80 @@
-{"fn": "mrcanlaco/PeakPulse-AI", "sha": "ab59d084df0b", "source": "readme", "identity": {"one_liner": "实时金融衍生品市场异常检测与时序 ML 雷达系统", "review": "面向加密货币衍生品市场的实时监控平台：采集 Binance Futures 的 OHLCV、资金费率、持仓量、Taker 成交量比等 Point-in-Time 数据存入 DuckDB，用冻结的 ML bundle 打分识别过热与反转形态，并通过 Telegram 与 Web Dashboard（React + Vite）分发信号。采用两层架构：Fibo Short 主引擎发可执行信号，V3.1 Radar 层仅在界面展示；强调 Human-in-the-loop、非托管、不自动下单，ExecutionEngine 处于锁定状态。提供 Docker Compose 部署与 Windows/Linux 运行脚本。", "highlights": ["24/7 扫描 Binance Futures 数百交易对的 5 分钟周期实时检测", "Walk-Forward 验证、embargo、as-of join、checksum 与 fail-closed serving 机制", "冻结模型 bundle（SHA-256 校验）+ 校准器才允许 live 报警", "Docker Compose 一键部署，Windows/Linux 脚本与自恢复 Supervisor"], "use_cases": ["监控加密合约市场的资金费率与持仓量异常", "接收带入场/止损/止盈计划的 Telegram 信号并人工决策", "部署在 VPS 上 24 小时运行市场雷达与仪表盘"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "self-host", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["金融异常检测", "时序机器学习", "加密货币", "实时数据管道"], "domain": "金融科技/量化监控", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["越南语为主的 README", "多语言徽标含简体中文"]}, "trust": {"confidence": "high", "evidence": ["L72: - 🔍 **Live Scanner Daemon (24/7):** Tự động quét theo thời gian thực hàng trăm cặp giao dịch Binance Futures theo chu kỳ", "L75: - 🤖 **Machine Learning & Self-Learning Daemon:**", "L111: 1. **Tầng 1 — Quét Quá nhiệt & Lưu trữ (V3.1 ML Radar):** Quét nến OHLCV 5m, Open Interest, Funding Rate, Taker Volume v"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-11-28", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "mrcanlaco/PeakPulse-AI",
+ "sha": "ab59d084df0b",
+ "source": "readme",
+ "identity": {
+  "one_liner": "实时金融衍生品市场异常检测与时序 ML 雷达系统",
+  "review": "面向加密货币衍生品市场的实时监控平台：采集 Binance Futures 的 OHLCV、资金费率、持仓量、Taker 成交量比等 Point-in-Time 数据存入 DuckDB，用冻结的 ML bundle 打分识别过热与反转形态，并通过 Telegram 与 Web Dashboard（React + Vite）分发信号。采用两层架构：Fibo Short 主引擎发可执行信号，V3.1 Radar 层仅在界面展示；强调 Human-in-the-loop、非托管、不自动下单，ExecutionEngine 处于锁定状态。提供 Docker Compose 部署与 Windows/Linux 运行脚本。",
+  "highlights": [
+   "24/7 扫描 Binance Futures 数百交易对的 5 分钟周期实时检测",
+   "Walk-Forward 验证、embargo、as-of join、checksum 与 fail-closed serving 机制",
+   "冻结模型 bundle（SHA-256 校验）+ 校准器才允许 live 报警",
+   "Docker Compose 一键部署，Windows/Linux 脚本与自恢复 Supervisor"
+  ],
+  "use_cases": [
+   "监控加密合约市场的资金费率与持仓量异常",
+   "接收带入场/止损/止盈计划的 Telegram 信号并人工决策",
+   "部署在 VPS 上 24 小时运行市场雷达与仪表盘"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "self-host",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "金融异常检测",
+   "时序机器学习",
+   "加密货币",
+   "实时数据管道"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "quant-finance"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "越南语为主的 README",
+   "多语言徽标含简体中文"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L72: - 🔍 **Live Scanner Daemon (24/7):** Tự động quét theo thời gian thực hàng trăm cặp giao dịch Binance Futures theo chu kỳ",
+   "L75: - 🤖 **Machine Learning & Self-Learning Daemon:**",
+   "L111: 1. **Tầng 1 — Quét Quá nhiệt & Lưu trữ (V3.1 ML Radar):** Quét nến OHLCV 5m, Open Interest, Funding Rate, Taker Volume v"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-11-28",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

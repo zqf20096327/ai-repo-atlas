@@ -1,6 +1,6 @@
 # vieforge/vieforge
 
-⭐ 10 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护
 
 **给 AI 编程 Agent 降低云端 token 消耗的三层混合编排工具**
 
@@ -39,6 +39,18 @@
 
 > L22: Turn any consumer workstation into a **checkpointed, budget-guarded, multi-project local AI worker** to cut Cloud A
 > L46: |**Tier 2 (Backbone)**|Python Stdlib + SQLite WAL + Local LLM (Ollama / OpenAI-compat)|Per-item checkpoints, SHA-25
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vieforge/vieforge 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-11-28 10 → 2026-11-29 11（+1）
 
 
 ---

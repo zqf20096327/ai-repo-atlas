@@ -45,13 +45,13 @@ VS Code 扩展，将 Calva 的 Clojure 工具暴露给 VS Code AI agent 框架�
 
 ```mermaid
 xychart-beta
-    title "BetterThanTomorrow/calva-backseat-driver 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-28"]
+    title "BetterThanTomorrow/calva-backseat-driver 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29"]
     y-axis "stars" 62 --> 67
-    line [63, 64, 65, 63, 65, 66, 66]
+    line [64, 65, 63, 65, 66, 66]
 ```
 
-2026-10-26 63 → 2026-11-28 66（+3）
+2026-10-27 64 → 2026-11-29 66（+2）
 
 
 ---

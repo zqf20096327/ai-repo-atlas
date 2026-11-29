@@ -1,10 +1,10 @@
 # PetroIvaniuk/llms-tools
 
-⭐ 331 · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/PetroIvaniuk/llms-tools) · 个人维护
+⭐ 331 · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/PetroIvaniuk/llms-tools) · 个人维护
 
-**面向 AI 学习者的 LLM 工具与研究项目清单**
+**面向 AI 学习者与从业者的 LLM 工具与项目清单**
 
-一份以清单形式组织的资源集合，收录可直接使用的 AI 工具、开源模型与研究项目，范围以 LLM 为主并延伸至计算机视觉等其他 AI 领域。内容按课程、视频、阅读材料、可视化、竞赛、模型时间线表格、开源模型列表等类别组织，另收录 2024 诺贝尔奖与 2025 图灵奖相关条目。仓库欢迎社区贡献，README 本身不含安装或运行指令。
+一份持续更新的 LLM 及 AI 领域资源汇编：按课程、视频、阅读材料、可视化、竞赛、模型厂商时间线表格、开源模型等板块组织条目，覆盖 Google、OpenAI、Meta、Anthropic、DeepSeek 等厂商的模型沿革及 Gemma、gpt-oss、Kimi、GLM 等开源/新模型条目，并延伸至计算机视觉等相邻研究方向。内容为链接与简介式罗列，欢迎社区贡献，本身不含可安装的软件或代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按课程/视频/阅读/可视化/竞赛/模型等类别组织的资源清单
-- 多厂商 LLM 与开源模型的时间线表格（2021-2026）
-- 收录超出 LLM 范围的 CV 等 AI 研究项目
-- 欢迎社区贡献
+- 按 Courses/Video/Reading/Visualization/Competition 等板块组织的资源清单
+- 主流厂商 LLM 2021-2026 沿革对照表
+- 开源模型汇总表及数十条模型/项目简介
+- 延伸收录计算机视觉等其他 AI 研究方向
 
 ## 适用场景
 
-- 查找某年度各厂商发布的 LLM 模型条目
-- 系统学习 LLM 时收集课程、视频与报告资料
-- 浏览开源模型以了解领域动态
+- 了解各大厂商 LLM 的版本演进脉络
+- 查找入门与进阶的 AI 学习资料和演讲视频
+- 浏览值得关注的开源模型与新发布项目
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L1: # LLMs Tools & Research Projects
 > L2: The repository contains a list of ready-to-use AI Tools, Open Sources, and Research Projects \
 > L16: ## Large Language Models (LLMs) and Chatbots
-> L56: ### Models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PetroIvaniuk/llms-tools 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 328 --> 332
     line [329, 330, 329, 330, 331, 331]
 ```
 
-2026-10-26 329 → 2026-11-28 331（+2）
+2026-10-27 329 → 2026-11-29 331（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `24f949c0e0e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ba9fa3c3e0bc` · [字段定义](../../DATASET.md)*

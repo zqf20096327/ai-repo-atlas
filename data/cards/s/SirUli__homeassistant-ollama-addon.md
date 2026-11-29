@@ -1,6 +1,6 @@
 # SirUli/homeassistant-ollama-addon
 
-⭐ 83 · 推送 2026-11-27 · [GitHub](https://github.com/SirUli/homeassistant-ollama-addon) · [官网](https://wolf-u.li) · 个人维护
+⭐ 83 · 推送 2026-11-28 · [GitHub](https://github.com/SirUli/homeassistant-ollama-addon) · [官网](https://wolf-u.li) · 个人维护
 
 **为 Home Assistant 提供 Ollama 的插件仓库封装**
 
@@ -42,13 +42,13 @@ Home Assistant 插件（addon）仓库，用于在 Home Assistant 环境中运�
 
 ```mermaid
 xychart-beta
-    title "SirUli/homeassistant-ollama-addon 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "SirUli/homeassistant-ollama-addon 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 81 --> 84
-    line [82, 83, 82, 83, 83]
+    line [83, 82, 83, 83]
 ```
 
-2026-10-26 82 → 2026-11-28 83（+1）
+2026-10-27 83 → 2026-11-29 83（+0）
 
 
 ---

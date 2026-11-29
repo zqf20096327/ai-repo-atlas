@@ -1,6 +1,6 @@
 # Godde3s/hermes-stack
 
-⭐ 37 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Godde3s/hermes-stack) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Godde3s/hermes-stack) · 个人维护 · 中文 README
 
 **一键把免费 HF Space 部署为个人 AI 服务器栈**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Godde3s/hermes-stack 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-29"]
     y-axis "stars" 35 --> 39
-    line [37, 38, 36, 37, 38, 37, 37]
+    line [37, 38, 36, 37, 38, 37, 38]
 ```
 
-2026-10-26 37 → 2026-11-28 37（+0）
+2026-10-27 37 → 2026-11-29 38（+1）
 
 
 ---

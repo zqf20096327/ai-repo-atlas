@@ -1,6 +1,6 @@
 # yifei-gpt/nano-llama.cpp
 
-⭐ 11 · C++ · MIT · 推送 2026-06-03 · [GitHub](https://github.com/yifei-gpt/nano-llama.cpp) · 个人维护
+⭐ 12 · C++ · MIT · 推送 2026-06-03 · [GitHub](https://github.com/yifei-gpt/nano-llama.cpp) · 个人维护
 
 **为开发者提供的轻量 C++/CUDA LLM 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yifei-gpt/nano-llama.cpp 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-28"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-29"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-10 10 → 2026-11-28 11（+1）
+2026-11-10 10 → 2026-11-29 12（+2）
 
 
 ---

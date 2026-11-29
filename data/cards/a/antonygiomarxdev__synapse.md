@@ -1,6 +1,6 @@
 # antonygiomarxdev/synapse
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/antonygiomarxdev/synapse) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/antonygiomarxdev/synapse) · 个人维护
 
 **面向消费级 GPU 的 MoE 模型分布式推理基础设施**
 
@@ -46,12 +46,12 @@ Rust 编写的 Mixture-of-Experts 推理基础设施：将专家分片（expert 
 ```mermaid
 xychart-beta
     title "antonygiomarxdev/synapse 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 11（-1）
 
 
 ---

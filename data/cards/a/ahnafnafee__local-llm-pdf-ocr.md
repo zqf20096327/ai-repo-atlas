@@ -1,6 +1,6 @@
 # ahnafnafee/local-llm-pdf-ocr
 
-⭐ 137 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ahnafnafee/local-llm-pdf-ocr) · [官网](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) · 个人维护
+⭐ 138 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ahnafnafee/local-llm-pdf-ocr) · [官网](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) · 个人维护
 
 **本地视觉 LLM 将扫描 PDF/图片转为可搜索文档（Web UI/CLI）**
 
@@ -46,12 +46,12 @@ Python 编写的 OCR 工具，通过任意 OpenAI 兼容视觉服务接口对扫
 ```mermaid
 xychart-beta
     title "ahnafnafee/local-llm-pdf-ocr 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 127 --> 138
-    line [128, 129, 128, 130, 132, 133, 134, 135, 136, 137, 137]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 127 --> 139
+    line [128, 129, 128, 130, 132, 133, 134, 135, 136, 137, 138]
 ```
 
-2026-10-26 128 → 2026-11-28 137（+9）
+2026-10-27 128 → 2026-11-29 138（+10）
 
 
 ---

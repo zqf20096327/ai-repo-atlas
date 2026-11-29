@@ -1,6 +1,6 @@
 # dlebech/diffusers-streamlit
 
-⭐ 27 · Python · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/dlebech/diffusers-streamlit) · 个人维护
+⭐ 27 · Python · MIT-0 · 推送 2026-11-28 · [GitHub](https://github.com/dlebech/diffusers-streamlit) · 个人维护
 
 **用 Streamlit 玩开源文生图模型的极简 Web 界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | MIT-0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dlebech/diffusers-streamlit 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-11-28"]
+    x-axis ["2026-11-14", "2026-11-29"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-14 27 → 2026-11-28 27（+0）
+2026-11-14 27 → 2026-11-29 27（+0）
 
 
 ---

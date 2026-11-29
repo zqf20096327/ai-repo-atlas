@@ -1,6 +1,6 @@
 # AhmadJeddi/Resnet-DCBAM
 
-⭐ 44 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/AhmadJeddi/Resnet-DCBAM) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/AhmadJeddi/Resnet-DCBAM) · 个人维护
 
 **PyTorch 实现的 DCBAM 注意力模块与 ResNet50 骨干网络**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "AhmadJeddi/Resnet-DCBAM 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-29"]
     y-axis "stars" 38 --> 45
-    line [39, 40, 39, 41, 42, 43, 44, 44]
+    line [39, 40, 39, 41, 42, 43, 44, 43]
 ```
 
-2026-10-26 39 → 2026-11-28 44（+5）
+2026-10-27 39 → 2026-11-29 43（+4）
 
 
 ---

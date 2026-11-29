@@ -1,6 +1,6 @@
 # agent-next/video-agent
 
-⭐ 124 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/agent-next/video-agent) · [官网](https://open-video.ai) · 组织维护
+⭐ 125 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/agent-next/video-agent) · [官网](https://open-video.ai) · 组织维护
 
 **本地视频生成运行时：在自己 GPU 上跑 MiniMax H3**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agent-next/video-agent 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-28"]
-    y-axis "stars" 115 --> 125
-    line [118, 116, 117, 118, 123, 124, 124]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-29"]
+    y-axis "stars" 115 --> 126
+    line [118, 116, 117, 118, 123, 124, 125]
 ```
 
-2026-10-26 118 → 2026-11-28 124（+6）
+2026-10-27 118 → 2026-11-29 125（+7）
 
 
 ---

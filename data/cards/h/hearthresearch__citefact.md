@@ -41,6 +41,18 @@
 > L67: 3. **Check** - citations and quotes are verified deterministically; claims are extracted verbatim and judged per (c
 > L168: - Author-year (APA-like) citation styles only; numeric styles (Vancouver/IEEE) are on the roadmap
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hearthresearch/citefact 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `888b66b63926` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Emirborovac/phone-connector-for-claude
 
-⭐ 94 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Emirborovac/phone-connector-for-claude) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Emirborovac/phone-connector-for-claude) · 个人维护
 
 **让 Claude Code 控制安卓手机/模拟器的插件，代管应用操作**
 
@@ -40,6 +40,18 @@
 > L8:  Claude Code plugin
 > L66: - It taps, types and scrolls through **ADB**, Android's own developer connection. No hacks and no root.
 > L71: You need Claude Code and Python 3.8+ (already on most Macs and Linux machines; on Windows get it from python.org or
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Emirborovac/phone-connector-for-claude 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 91 --> 95
+    line [94, 92]
+```
+
+2026-11-28 94 → 2026-11-29 92（-2）
 
 
 ---

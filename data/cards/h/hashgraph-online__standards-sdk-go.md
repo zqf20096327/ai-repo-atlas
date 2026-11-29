@@ -1,6 +1,6 @@
 # hashgraph-online/standards-sdk-go
 
-⭐ 324 · Go · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/hashgraph-online/standards-sdk-go) · [官网](https://hol.org) · 组织维护
+⭐ 325 · Go · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/hashgraph-online/standards-sdk-go) · [官网](https://hol.org) · 组织维护
 
 **Go 实现的 Hiero 共识规范（HCS）官方 SDK**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hashgraph-online/standards-sdk-go 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 320 --> 325
-    line [321, 322, 324]
+    title "hashgraph-online/standards-sdk-go 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 320 --> 326
+    line [321, 322, 324, 325]
 ```
 
-2026-10-26 321 → 2026-11-28 324（+3）
+2026-10-27 321 → 2026-11-29 325（+4）
 
 
 ---

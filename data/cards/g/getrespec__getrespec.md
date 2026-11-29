@@ -41,6 +41,18 @@
 > L15: No platform to sign up for: Respec is a folder. Open it with your own coding agent (Claude Code, Codex, Cursor…) an
 > L24: 4. **The loop** – every module goes: lesson (opening with a real situation from your chosen project or domain) → sc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getrespec/getrespec 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `52ca8dac96bd` · [字段定义](../../DATASET.md)*

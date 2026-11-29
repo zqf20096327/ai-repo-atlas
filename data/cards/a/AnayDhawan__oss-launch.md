@@ -1,6 +1,6 @@
 # AnayDhawan/oss-launch
 
-⭐ 17 · Shell · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/AnayDhawan/oss-launch) · 个人维护
+⭐ 17 · Shell · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AnayDhawan/oss-launch) · 个人维护
 
 **让 agent 把裸仓库补齐开源文件的技能（脚手架）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnayDhawan/oss-launch 星数(近 4 点)"
-    x-axis ["2026-10-23", "2026-10-24", "2026-11-13", "2026-11-28"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "AnayDhawan/oss-launch 星数(近 3 点)"
+    x-axis ["2026-10-24", "2026-11-13", "2026-11-29"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-10-23 15 → 2026-11-28 17（+2）
+2026-10-24 16 → 2026-11-29 17（+1）
 
 
 ---

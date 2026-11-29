@@ -1,6 +1,6 @@
 # lycorp-jp/PASQA
 
-⭐ 27 · Python · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/lycorp-jp/PASQA) · 组织维护
+⭐ 28 · Python · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/lycorp-jp/PASQA) · 组织维护
 
 **面向音高重音正确性的日语语音质量 MOS 预测模型**
 
@@ -45,12 +45,12 @@ LY Corporation 为论文发布（已被 INTERSPEECH 2026 接收）的 MOS 预测
 ```mermaid
 xychart-beta
     title "lycorp-jp/PASQA 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-10-26 25 → 2026-11-28 27（+2）
+2026-10-27 25 → 2026-11-29 28（+3）
 
 
 ---

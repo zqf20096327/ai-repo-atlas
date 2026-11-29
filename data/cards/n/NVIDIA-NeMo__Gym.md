@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/Gym
 
-⭐ 1,363 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/NVIDIA-NeMo/Gym) · [官网](https://docs.nvidia.com/nemo/gym/main/about/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **模型与 agent 的环境化评估/训练基础设施库**
 
@@ -11,7 +11,7 @@ NeMo Gym 是 NVIDIA NeMo 生态中用于评估与训练模型和 agent 的库：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

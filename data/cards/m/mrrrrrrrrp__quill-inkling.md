@@ -1,6 +1,6 @@
 # mrrrrrrrrp/quill-inkling
 
-⭐ 4 · C++ · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/mrrrrrrrrp/quill-inkling) · 个人维护
+⭐ 5 · C++ · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/mrrrrrrrrp/quill-inkling) · 个人维护
 
 **面向 Windows+NVIDIA 的 Inkling 2 Mini 本地推理引擎与安装器**
 
@@ -47,12 +47,12 @@ quill 是一个用 C++/CUDA 编写的推理引擎，专门服务于单一模型 
 ```mermaid
 xychart-beta
     title "mrrrrrrrrp/quill-inkling 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-27", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-27 4 → 2026-11-28 4（+0）
+2026-11-27 4 → 2026-11-29 5（+1）
 
 
 ---

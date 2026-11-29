@@ -1,6 +1,6 @@
 # duzhenxun/pop-agent
 
-⭐ 151 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
+⭐ 158 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
 
 **给本地编码 agent 提供可实时观察与中途介入的 Web UI**
 
@@ -41,6 +41,18 @@
 > L19: **What it is**: a front end that lays an agent's *process* open — thinking blocks, tool calls, changed files, token
 > L21: **What it isn't**: not another agent engine, and not a SaaS that moves your sessions to the cloud. It doesn't rewri
 > L97: |**pi** (default)|native SDK|full plugin / skill ecosystem, lazy tool loading, approval gate, subagents, **native s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duzhenxun/pop-agent 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 150 --> 159
+    line [151, 158]
+```
+
+2026-11-28 151 → 2026-11-29 158（+7）
 
 
 ---

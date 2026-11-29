@@ -1,6 +1,6 @@
 # PoCInnovation/Workshops
 
-⭐ 390 · Jupyter Notebook · MIT · 推送 2025-12-18 · [GitHub](https://github.com/PoCInnovation/Workshops) · [官网](http://poc-innovation.fr) · 组织维护
+⭐ 389 · Jupyter Notebook · MIT · 推送 2025-12-18 · [GitHub](https://github.com/PoCInnovation/Workshops) · [官网](http://poc-innovation.fr) · 组织维护
 
 **面向开发者的技术研讨会主题与材料集合**
 
@@ -42,12 +42,12 @@ PoC Innovation 组织维护的研讨会（Workshop）主题与材料仓库，覆
 ```mermaid
 xychart-beta
     title "PoCInnovation/Workshops 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 389 --> 392
-    line [390, 391, 390, 390]
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 388 --> 392
+    line [390, 391, 390, 389]
 ```
 
-2026-10-26 390 → 2026-11-28 390（+0）
+2026-10-27 390 → 2026-11-29 389（-1）
 
 
 ---

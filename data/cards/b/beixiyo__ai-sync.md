@@ -1,6 +1,6 @@
 # beixiyo/ai-sync
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/beixiyo/ai-sync) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/beixiyo/ai-sync) · 个人维护 · 中文 README
 
 **在 AI CLI 工具间迁移配置的脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "beixiyo/ai-sync 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-28"]
+    x-axis ["2026-11-23", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-11-28 10（+0）
+2026-11-23 10 → 2026-11-29 10（+0）
 
 
 ---

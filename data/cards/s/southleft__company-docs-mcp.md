@@ -1,6 +1,6 @@
 # southleft/company-docs-mcp
 
-⭐ 51 · TypeScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/southleft/company-docs-mcp) · [官网](https://southleft.com) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/southleft/company-docs-mcp) · [官网](https://southleft.com) · 个人维护
 
 **把公司文档变成 AI 可检索知识库的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "southleft/company-docs-mcp 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 48 --> 52
-    line [49, 51, 51]
+    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 48 --> 53
+    line [49, 51, 52]
 ```
 
-2026-10-26 49 → 2026-11-28 51（+2）
+2026-10-27 49 → 2026-11-29 52（+3）
 
 
 ---

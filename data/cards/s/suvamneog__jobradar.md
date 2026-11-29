@@ -1,6 +1,6 @@
 # suvamneog/jobradar
 
-⭐ 199 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/suvamneog/jobradar) · 个人维护
+⭐ 200 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/suvamneog/jobradar) · 个人维护
 
 **监控 56 家公司招聘板、用 LLM 按简历给职位打分的求职提醒工具**
 
@@ -45,13 +45,13 @@ Python 编写的职位监控与筛选工具：抓取 56 家公司在 Greenhouse�
 
 ```mermaid
 xychart-beta
-    title "suvamneog/jobradar 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 192 --> 200
-    line [193, 194, 193, 195, 197, 199]
+    title "suvamneog/jobradar 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 192 --> 201
+    line [193, 194, 193, 195, 197, 199, 200]
 ```
 
-2026-10-26 193 → 2026-11-28 199（+6）
+2026-10-27 193 → 2026-11-29 200（+7）
 
 
 ---

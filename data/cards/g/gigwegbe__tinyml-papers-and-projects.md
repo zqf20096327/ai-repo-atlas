@@ -1,6 +1,6 @@
 # gigwegbe/tinyml-papers-and-projects
 
-⭐ 1,036 · MIT · 推送 2025-12-08 · [GitHub](https://github.com/gigwegbe/tinyml-papers-and-projects) · 个人维护
+⭐ 1,035 · MIT · 推送 2025-12-08 · [GitHub](https://github.com/gigwegbe/tinyml-papers-and-projects) · 个人维护
 
 **TinyML 论文与项目精选清单：面向嵌入式机器学习研究者**
 
@@ -44,13 +44,13 @@ TinyML 领域的策展清单：按年份（2016-2025）收录论文条目，覆�
 
 ```mermaid
 xychart-beta
-    title "gigwegbe/tinyml-papers-and-projects 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28"]
+    title "gigwegbe/tinyml-papers-and-projects 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29"]
     y-axis "stars" 1034 --> 1038
-    line [1035, 1036, 1035, 1036, 1037, 1036, 1035, 1036, 1036]
+    line [1036, 1035, 1036, 1037, 1036, 1035, 1036, 1035]
 ```
 
-2026-10-26 1,035 → 2026-11-28 1,036（+1）
+2026-10-27 1,036 → 2026-11-29 1,035（-1）
 
 
 ---

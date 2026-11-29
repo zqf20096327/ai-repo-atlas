@@ -1,10 +1,10 @@
 # SeekStorm/SeekStorm
 
-⭐ 1,942 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/SeekStorm/SeekStorm) · [官网](https://seekstorm.com) · 个人维护
+⭐ 1,942 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/SeekStorm/SeekStorm) · [官网](https://seekstorm.com) · 个人维护
 
-**Rust 编写的词法/向量/混合搜索库与多租户服务器**
+**给应用与 Agent 提供毫秒级词法/向量/混合搜索的 Rust 库与服务器**
 
-Rust 实现的搜索引擎，以三种形态提供：嵌入进程的库、多租户 REST API 服务器、供 AI agent 调用的 MCP 服务器。词法侧提供 BM25F 排序、6 种分词器（含中文分词）、38 语言词干化与 N-gram 短语索引；向量侧提供多向量索引、Model2Vec 内置推理或外部嵌入导入、IVF 分片索引与量化；两种索引由一个查询规划器融合（RRF）。支持实时索引、分面、地理邻近、纠错补全、CSV/JSON/NDJSON/PDF 摄取，Apache 2.0 许可，2020 年起在生产使用。
+Rust 实现的搜索引擎，同时以三种形态提供：进程内库（cargo add）、多租户 REST 服务器（含嵌入式 Web UI、API key 管理、CSV/JSON/NDJSON/PDF 摄取）、以及面向 AI Agent 的 MCP 服务器。双引擎架构：倒排索引（BM25F、6 种分词器含中文分词、39 语言词干化）加 IVF ANN 向量索引，查询级融合（RRF），支持实时索引、分面、地理搜索、纠错补全。提供 Python/TypeScript/Rust/C#/Java SDK，Apache 2.0 许可，2020 年起投入生产。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 实现的搜索引擎，以三种形态提供：嵌入进程的库、多租
 
 ## 能力要点
 
-- 词法+向量双引擎经 RRF 融合的混合搜索，分面与过滤在向量检索期间生效
-- 内嵌 Model2Vec 推理生成嵌入，或导入外部嵌入（F32/I8、多种相似度度量）
-- 内置 MCP 服务器，为 agent/RAG 暴露搜索与索引工具
-- 同一二进制索引在库、服务器、云之间通用，无需重建索引
+- 词法（BM25F）+ 向量（IVF ANN）双引擎，按查询选择或以 RRF 融合
+- 内置 MCP 服务器供 Claude Desktop、Cursor 等 Agent 客户端调用搜索
+- 库/服务器/云共用同一二进制索引，无需重建
+- REST API、多租户、嵌入式 Web UI 与五语言客户端 SDK
 
 ## 适用场景
 
-- 为应用或网站搭建带分面、纠错、即时搜索的产品/站点搜索
-- 为 RAG 和 agent 提供经 MCP 接入的混合检索
-- 在自己的 JSON/CSV/NDJSON/PDF 数据上构建搜索引擎
-- 将搜索库直接嵌入应用内运行，无需独立服务器
+- 为网站或应用搭建商品/站内搜索（分面、纠错、即时搜索）
+- 给 RAG 与 Agent 提供经 MCP 的混合检索
+- 对自有 JSON/CSV/NDJSON/PDF 数据建搜索引擎
+- 以库形式嵌入应用，无需单独运行服务器
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Rust 实现的搜索引擎，以三种形态提供：嵌入进程的库、多租
 
 ## 证据(README 行号)
 
-> L4: Embed as a library, run as a multi-tenant server, or give your agents search via MCP.
+> L3: Sub-millisecond lexical, vector &amp; hybrid search in Rust.
 > L48: |🤖 **Agent-ready**|Built-in MCP server for RAG and agentic search.|
 > L177: The MCP server runs as a child process over stdio and embeds SeekStorm directly: no server process or network conn
 
@@ -47,13 +47,13 @@ Rust 实现的搜索引擎，以三种形态提供：嵌入进程的库、多租
 ```mermaid
 xychart-beta
     title "SeekStorm/SeekStorm 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 1918 --> 1944
-    line [1924, 1928, 1931, 1932, 1920, 1936, 1938, 1939, 1938, 1939, 1941, 1942]
+    line [1928, 1931, 1932, 1920, 1936, 1938, 1939, 1938, 1939, 1941, 1942, 1942]
 ```
 
-2026-10-26 1,924 → 2026-11-28 1,942（+18）
+2026-10-27 1,928 → 2026-11-29 1,942（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `1fb92538497b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a44b50cacf03` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # alirostami01/aima-4e-persian
 
-⭐ 23 · HTML · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/alirostami01/aima-4e-persian) · [官网](https://alirostami.com/aima-4e-persian) · 个人维护
+⭐ 24 · HTML · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/alirostami01/aima-4e-persian) · [官网](https://alirostami.com/aima-4e-persian) · 个人维护
 
 **AIMA 第4版教科书的波斯语翻译开源项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alirostami01/aima-4e-persian 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 14 --> 24
-    line [15, 22, 23, 23]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 14 --> 25
+    line [15, 22, 23, 24]
 ```
 
-2026-11-23 15 → 2026-11-28 23（+8）
+2026-11-23 15 → 2026-11-29 24（+9）
 
 
 ---

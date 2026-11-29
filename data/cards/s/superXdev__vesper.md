@@ -40,6 +40,18 @@ Vesper 从公开信息调研一家公司及最多 4 个竞品，输出客户获�
 > L5: Vesper researches a company and up to 4 competitors from public information, then shows how they appear to acquire c
 > L189: Vesper always runs a rule-based analysis. An AI engine, when configured, adds positioning and cross-source insight
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "superXdev/vesper 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3ebd6ae8e0c9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # qdxiao/llmjsonrepair
 
-⭐ 12 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/qdxiao/llmjsonrepair) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/qdxiao/llmjsonrepair) · [官网](https://go.dev/play/p/dTQxHA5zIhQ) · 个人维护 · 中文 README
 
 **修复 LLM 输出残缺 JSON 的 Go 库**
 
@@ -40,6 +40,18 @@ Go 语言库，针对 LLM 输出的 JSON 因截断、缺少引号、括号未闭
 > L7: Go library for salvaging malformed LLM JSON when retrying is not an option.
 > L44: 专门用于修复大模型输出 JSON 格式错误的 Go 语言库
 > L121: A Go library specifically designed to repair malformed JSON output from Large Language Models (LLMs)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qdxiao/llmjsonrepair 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-11-28 12 → 2026-11-29 13（+1）
 
 
 ---

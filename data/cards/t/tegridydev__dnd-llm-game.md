@@ -1,6 +1,6 @@
 # tegridydev/dnd-llm-game
 
-⭐ 126 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/tegridydev/dnd-llm-game) · 个人维护
+⭐ 126 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/tegridydev/dnd-llm-game) · 个人维护
 
 **本地多 LLM 扮演 AI 地下城主的单人 D&D 游戏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tegridydev/dnd-llm-game 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 124 --> 127
     line [126, 125, 126, 126]
 ```
 
-2026-10-26 126 → 2026-11-28 126（+0）
+2026-10-27 126 → 2026-11-29 126（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xiangyfff/diff-review-agent
 
-⭐ 14 · Java · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Xiangyfff/diff-review-agent) · 个人维护 · 中文 README
+⭐ 14 · Java · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Xiangyfff/diff-review-agent) · 个人维护 · 中文 README
 
 **给 Java 团队审查 git diff 的多阶段 LLM 代码审查 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Xiangyfff/diff-review-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-29"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-26 14 → 2026-11-28 14（+0）
+2026-11-26 14 → 2026-11-29 14（+0）
 
 
 ---

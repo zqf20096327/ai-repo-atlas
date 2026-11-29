@@ -1,6 +1,6 @@
 # builtbyahnaf/Project-Nirqoba
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/builtbyahnaf/Project-Nirqoba) · 个人维护
+⭐ 3 · C++ · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/builtbyahnaf/Project-Nirqoba) · 个人维护
 
 **静态类型通用编程语言，统一系统/数值/AI 开发**
 
@@ -40,6 +40,18 @@
 > L9: **Nirqoba** is an ambitious, statically typed, high-performance systems and scientific programming language built by
 > L40: |**Numerical & AI (Planned)**|First-class tensors, computational graphs, automatic differentiation, reduced precisi
 > L94: The language is actively progressing through its architectural milestones. Current active version: **`0.621-beta`**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "builtbyahnaf/Project-Nirqoba 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

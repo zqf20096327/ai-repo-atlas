@@ -1,6 +1,6 @@
 # doctarock/local-ai-home-assistant
 
-⭐ 20 · JavaScript · GPL-3.0 · 推送 2026-07-27 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
+⭐ 20 · JavaScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
 
 **接入 Home Assistant 的本地自托管 AI 助手（Nova）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "doctarock/local-ai-home-assistant 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-26 20 → 2026-11-28 20（+0）
+2026-10-27 20 → 2026-11-29 20（+0）
 
 
 ---

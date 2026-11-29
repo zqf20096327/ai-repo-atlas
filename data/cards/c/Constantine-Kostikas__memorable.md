@@ -41,6 +41,18 @@
 > L12: - **Local:** Postgres with pgvector in Docker and embeddings from Ollama, both on `127.0.0.1`.
 > L96: 6. Register the MCP server with Claude Code (`claude mcp add --scope user`).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Constantine-Kostikas/memorable 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c087b57e3337` · [字段定义](../../DATASET.md)*

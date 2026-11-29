@@ -1,6 +1,6 @@
 # cem-akkaya/MGDynamicNavigation
 
-⭐ 19 · C++ · MIT · 推送 2025-12-15 · [GitHub](https://github.com/cem-akkaya/MGDynamicNavigation) · [官网](https://github.com/cem-akkaya/MGDynamicNavigation) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2025-12-15 · [GitHub](https://github.com/cem-akkaya/MGDynamicNavigation) · [官网](https://github.com/cem-akkaya/MGDynamicNavigation) · 个人维护
 
 **UE5 插件：让 AI 在移动平台（船/电梯）上可靠寻路移动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cem-akkaya/MGDynamicNavigation 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-26 19 → 2026-11-28 19（+0）
+2026-10-27 19 → 2026-11-29 20（+1）
 
 
 ---

@@ -45,13 +45,13 @@ HoldemBench 用重复发牌的单挑无限注德州扑克测量 AI agent 的出�
 
 ```mermaid
 xychart-beta
-    title "ChrystianSchutz/poker-holdembench 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "ChrystianSchutz/poker-holdembench 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 6
-    line [4, 3, 4, 5]
+    line [4, 3, 4, 5, 5]
 ```
 
-2026-10-26 4 → 2026-11-28 5（+1）
+2026-10-27 4 → 2026-11-29 5（+1）
 
 
 ---

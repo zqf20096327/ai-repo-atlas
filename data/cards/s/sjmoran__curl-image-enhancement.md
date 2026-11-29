@@ -44,13 +44,13 @@ Huawei Noah's Ark Lab 发表的 ICPR 2020 论文 CURL 的官方代码。方法�
 
 ```mermaid
 xychart-beta
-    title "sjmoran/curl-image-enhancement 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    title "sjmoran/curl-image-enhancement 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 221 --> 225
-    line [222, 223, 224]
+    line [222, 223, 224, 224]
 ```
 
-2026-10-26 222 → 2026-11-28 224（+2）
+2026-10-27 222 → 2026-11-29 224（+2）
 
 
 ---

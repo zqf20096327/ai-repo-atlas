@@ -45,13 +45,13 @@ AtmosGrid 结合地面监测数据、Sentinel-5P/TROPOMI 卫星观测与机器�
 
 ```mermaid
 xychart-beta
-    title "ayushcmd/atmos-grid 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
+    title "ayushcmd/atmos-grid 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 50 --> 64
-    line [51, 61, 63]
+    line [51, 61, 63, 63]
 ```
 
-2026-11-26 51 → 2026-11-28 63（+12）
+2026-11-26 51 → 2026-11-29 63（+12）
 
 
 ---

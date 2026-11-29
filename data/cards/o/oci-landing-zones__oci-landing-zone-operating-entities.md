@@ -46,12 +46,12 @@ Oracle 维护的 OCI 落地区（Landing Zone）开源资产库，面向客户�
 ```mermaid
 xychart-beta
     title "oci-landing-zones/oci-landing-zone-operating-entities 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-13", "2026-11-29"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-10-26 67 → 2026-11-28 68（+1）
+2026-10-27 67 → 2026-11-29 68（+1）
 
 
 ---

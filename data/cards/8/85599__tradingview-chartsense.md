@@ -1,6 +1,6 @@
 # 85599/tradingview-chartsense
 
-⭐ 5 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/85599/tradingview-chartsense) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/85599/tradingview-chartsense) · 个人维护
 
 **从 TradingView 截图生成技术面解读的可审计本地工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "85599/tradingview-chartsense 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-10-27", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-10-26 4 → 2026-11-28 5（+1）
+2026-10-27 4 → 2026-11-29 6（+2）
 
 
 ---

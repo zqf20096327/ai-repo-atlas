@@ -1,6 +1,6 @@
 # sanhuang520-ship-it/awesome-chinese-ai-tools
 
-⭐ 12 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools) · [官网](https://sanhuang520-ship-it.github.io/awesome-chinese-ai-tools/) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools) · [官网](https://sanhuang520-ship-it.github.io/awesome-chinese-ai-tools/) · 个人维护 · 中文 README
 
 **中文 Agent Skills 合集：212 条目、13 个原创、带可复现实测证据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sanhuang520-ship-it/awesome-chinese-ai-tools 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-15", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    line [11, 12, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 12（+1）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

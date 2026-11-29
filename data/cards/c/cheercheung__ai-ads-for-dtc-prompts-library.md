@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cheercheung/ai-ads-for-dtc-prompts-library 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-28"]
+    title "cheercheung/ai-ads-for-dtc-prompts-library 星数(近 5 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-11-13 3 → 2026-11-28 6（+3）
+2026-11-13 3 → 2026-11-29 6（+3）
 
 
 ---

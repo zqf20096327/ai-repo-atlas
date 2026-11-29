@@ -1,6 +1,6 @@
 # alesha-pro/llm.asm
 
-⭐ 2,147 · Assembly · MIT · 推送 2026-11-27 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 2,855 · Assembly · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
 **纯 x86-64 汇编实现的 Qwen3 推理、裸机 OS 与 Mini-GPT 训练器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "alesha-pro/llm.asm 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 0 --> 2345
-    line [159, 1455, 2147]
+    title "alesha-pro/llm.asm 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 3124
+    line [159, 1455, 2147, 2855]
 ```
 
-2026-11-26 159 → 2026-11-28 2,147（+1,988）
+2026-11-26 159 → 2026-11-29 2,855（+2,696）
 
 
 ---

@@ -1,6 +1,6 @@
 # shaiss/CodeSorcerer
 
-⭐ 12 · TypeScript · 推送 2025-12-02 · [GitHub](https://github.com/shaiss/CodeSorcerer) · [官网](https://replit.com/@ShaiPerednik/Code-Sorcerer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 AI 对代码仓库做多维度审计评分的工具**
 

@@ -1,6 +1,6 @@
 # smyrgeorge/agent-ui
 
-⭐ 3 · Emacs Lisp · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
+⭐ 4 · Emacs Lisp · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
 
 **让 Emacs 里的编码 agent 以画布展示工作进度的包**
 
@@ -40,6 +40,18 @@
 > L3: **A canvas where coding agents show their work, in Emacs.**
 > L5: Agent UI gives a coding agent running in agent-shell a canvas at the
 > L150: `agent-ui-mode` ties Agent UI to agent-shell. Each session's agent finds its own canvas, is told about it in its
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smyrgeorge/agent-ui 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

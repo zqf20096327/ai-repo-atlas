@@ -1,6 +1,6 @@
 # Jweokk/ai-native-organization-book
 
-⭐ 29 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Jweokk/ai-native-organization-book) · 个人维护 · 中文 README
+⭐ 29 · Python · 推送 2026-11-28 · [GitHub](https://github.com/Jweokk/ai-native-organization-book) · 个人维护 · 中文 README
 
 **免费开源书籍：AI 原生组织的定义、证据与落地方法**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Jweokk/ai-native-organization-book 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-11-27", "2026-11-29"]
     y-axis "stars" 23 --> 30
     line [24, 25, 24, 25, 26, 27, 28, 29, 29]
 ```
 
-2026-10-26 24 → 2026-11-28 29（+5）
+2026-10-27 24 → 2026-11-29 29（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # John99101/claude-code-project-template
 
-⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/John99101/claude-code-project-template) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/John99101/claude-code-project-template) · 个人维护
 
 **给 Claude Code 用户一键生成项目配置与安全钩子的工具包**
 
@@ -40,6 +40,18 @@
 > L5: One command, and Claude reads your repo, asks a few multiple-choice questions, and writes the whole setup for you:
 > L6: `CLAUDE.md`, rules, permissions, hooks, skills, agents and MCP servers, all matched to your real stack.
 > L90: > **Requirements:** Claude Code and Python 3.8+ (the hooks use only the standard library). Tested on every push on 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "John99101/claude-code-project-template 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-11-28 4 → 2026-11-29 5（+1）
 
 
 ---

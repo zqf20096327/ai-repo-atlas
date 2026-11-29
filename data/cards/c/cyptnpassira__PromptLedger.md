@@ -1,6 +1,6 @@
 # cyptnpassira/PromptLedger
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/cyptnpassira/PromptLedger) · [官网](https://rustdesk.com) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/cyptnpassira/PromptLedger) · [官网](https://rustdesk.com) · 个人维护
 
 **提示词版本管理与确定性评测工具：模板指纹、快照对比、报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyptnpassira/PromptLedger 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28"]
-    y-axis "stars" 20 --> 25
-    line [24, 22, 24, 22, 21, 21]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29"]
+    y-axis "stars" 19 --> 25
+    line [24, 22, 24, 22, 21, 20]
 ```
 
-2026-10-26 24 → 2026-11-28 21（-3）
+2026-10-27 24 → 2026-11-29 20（-4）
 
 
 ---

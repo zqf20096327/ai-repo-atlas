@@ -1,6 +1,6 @@
 # leovan/data-science-introduction-with-python
 
-⭐ 77 · TeX · NOASSERTION · 推送 2026-01-01 · [GitHub](https://github.com/leovan/data-science-introduction-with-python) · [官网](https://ds-python.leovan.tech) · 个人维护 · 中文 README
+⭐ 76 · TeX · NOASSERTION · 推送 2026-01-01 · [GitHub](https://github.com/leovan/data-science-introduction-with-python) · [官网](https://ds-python.leovan.tech) · 个人维护 · 中文 README
 
 **以 Python 为基础的数据科学入门中文教程**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "leovan/data-science-introduction-with-python 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 75 --> 78
+    line [77, 76]
 ```
 
-2026-10-26 77 → 2026-11-28 77（+0）
+2026-10-27 77 → 2026-11-29 76（-1）
 
 
 ---

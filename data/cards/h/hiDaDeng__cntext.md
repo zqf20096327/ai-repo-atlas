@@ -1,10 +1,10 @@
 # hiDaDeng/cntext
 
-⭐ 473 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/hiDaDeng/cntext) · [官网](https://textdata.cn/) · 个人维护 · 中文 README
+⭐ 473 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hiDaDeng/cntext) · [官网](https://textdata.cn/) · 个人维护 · 中文 README
 
-**面向计算社会科学的中英文文本分析与语义投影 Python 库**
+**面向计算社会科学研究者的中文文本分析 Python 库**
 
-为计算社会科学研究者提供的 Python 文本分析库，含六大模块：读取 PDF/DOCX/CSV 等文件与文本清洗、词频/可读性/词典情感/相似度等统计、词嵌入训练与加载（Word2Vec/GloVe/FastText/SoPmi）、语义投影测量（WEPA 语义轴打分）以及 LLM 辅助结构化文本分析。内置 NRC、DUTIR、HowNet、NTUSD 等中英文 YAML 词典。核心的 WEPA 方法通过正负锚点词构造语义轴，将文本投影得到构念相关的语言显著性指标。限制：WEPA 分数不可解释为潜在心理状态的直接观测或临床诊断；原始论文数据因隐私不随仓库分发。
+cntext 是为处理文本数据的计算社会科学研究者提供的 Python 包，支持文件读取、词典分析、词频统计、可读性、相似度、词向量训练、语义投影及 LLM 辅助结构化文本分析。内置中英文 YAML 词典（HowNet、DUTIR、NRC、Loughran-McDonald 等），可从 txt/pdf/docx/csv 等文件构建研究数据集，并重点提供 WEPA（词嵌入投影法）的可复现工作流，配套论文演示与测试文件。通过 pip 安装，支持 Python 3.9–3.12。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- WEPA 语义投影工作流：锚点词构轴、文本投影打分，附论文复现与最小示例
-- 支持 Word2Vec/GloVe/FastText/SoPmi 嵌入训练、加载与词典扩展
-- 内置 NRC/LoughranMcDonald/DUTIR/HowNet/NTUSD 等中英文 YAML 词典
-- LLM 模块提供结构化文本分析（analysis_by_llm 等）
+- WEPA 语义投影测量工作流，一行调用完成打分，配套可复现演示文件
+- 内置 15+ 中英德 YAML 词典资源，覆盖情感、金融、不确定性等类别
+- 支持训练 Word2Vec/GloVe/FastText 模型与种子词典扩展
+- llm 模块支持以 LLM 做分类、抽取、摘要等结构化文本分析
 
 ## 适用场景
 
-- 我从社交媒体或财报文本测量心理构念的语言显著性
-- 我用词典法做中英文情感、不确定性（EPU）等内容分析
-- 我训练词嵌入并做语义投影、语义距离等指标计算
+- 从中文年报提取 MD&A 段落并构建企业层面文本指标
+- 基于词典或词向量对文本做情感与语义类别打分
+- 用 WEPA 方法从社交媒体文本测量心理构念
+- 复现论文中的语义投影测量流程
 
 ## 场景标签
 
-`科研工具` `语义搜索` `文档解析` · 领域:知识与检索
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: **cntext** is a Python package for computational social science researchers who work with text data. It supports fil
-> L124: |`mind`|`generate_concept_axis`, `project_text`, `wepa`, `sematic_projection`, `project_word`, `semantic_centroid`
+> L41: WEPA is a **theory-driven semantic projection workflow** for measuring construct-related linguistic salience in use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hiDaDeng/cntext 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-29"]
     y-axis "stars" 467 --> 474
     line [468, 469, 470, 468, 472, 473, 472, 473, 473]
 ```
 
-2026-10-26 468 → 2026-11-28 473（+5）
+2026-10-27 468 → 2026-11-29 473（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `0706bb0bec7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aa1a7a0b2ec3` · [字段定义](../../DATASET.md)*

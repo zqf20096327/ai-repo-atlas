@@ -1,6 +1,6 @@
 # mongodb-developer/genai-devday-notebooks
 
-⭐ 123 · Jupyter Notebook · 推送 2026-11-25 · [GitHub](https://github.com/mongodb-developer/genai-devday-notebooks) · 组织维护
+⭐ 123 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/mongodb-developer/genai-devday-notebooks) · 组织维护
 
 **MongoDB GenAI 开发者日的 Jupyter 教程合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mongodb-developer/genai-devday-notebooks 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-16", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-16", "2026-11-26", "2026-11-29"]
     y-axis "stars" 117 --> 124
     line [118, 119, 122, 123, 123]
 ```
 
-2026-10-26 118 → 2026-11-28 123（+5）
+2026-10-27 118 → 2026-11-29 123（+5）
 
 
 ---

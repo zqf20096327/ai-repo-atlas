@@ -1,6 +1,6 @@
 # rixinhahaha/snip
 
-⭐ 353 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/rixinhahaha/snip) · [官网](https://snipit.dev) · 个人维护
+⭐ 354 · JavaScript · MIT · 推送 2026-05-07 · [GitHub](https://github.com/rixinhahaha/snip) · [官网](https://snipit.dev) · 个人维护
 
 **截图标注工具，兼作 AI 编程代理的可视化输出与审核层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rixinhahaha/snip 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 347 --> 354
-    line [348, 350, 348, 352, 353, 353]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 347 --> 355
+    line [348, 350, 348, 352, 353, 354]
 ```
 
-2026-10-26 348 → 2026-11-28 353（+5）
+2026-10-27 348 → 2026-11-29 354（+6）
 
 
 ---

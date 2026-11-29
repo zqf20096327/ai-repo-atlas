@@ -1,6 +1,6 @@
 # maseval/MASEval
 
-⭐ 43 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/maseval/MASEval) · [官网](https://maseval.github.io/MASEval/) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/maseval/MASEval) · [官网](https://maseval.github.io/MASEval/) · 组织维护
 
 **多智能体系统评测基准框架：统一接口跑基准测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maseval/MASEval 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-13", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-10-27", "2026-11-13", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-10-26 41 → 2026-11-28 43（+2）
+2026-10-27 41 → 2026-11-29 44（+3）
 
 
 ---

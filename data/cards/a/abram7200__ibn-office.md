@@ -1,6 +1,6 @@
 # abram7200/ibn-office
 
-⭐ 3 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/abram7200/ibn-office) · [官网](https://abram7200.github.io/ibn-office/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把本机多个 AI 编码代理编排成团队协作的办公室层**
 
@@ -11,7 +11,7 @@ IBN Office 在 Windows 上运行，把用户已装的 AI 代理（Claude Code、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # MaxonT/awesome-agent-workflows
 
-⭐ 40 · HTML · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/MaxonT/awesome-agent-workflows) · 个人维护 · 中文 README
+⭐ 41 · HTML · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/MaxonT/awesome-agent-workflows) · 个人维护 · 中文 README
 
 **按星标排名的 AI agent 框架与工作流项目清单（中英双语）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MaxonT/awesome-agent-workflows 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 0 --> 43
-    line [3, 22, 30, 31, 34, 37, 39, 40, 40]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 0 --> 44
+    line [3, 22, 30, 31, 34, 37, 39, 40, 41]
 ```
 
-2026-10-26 3 → 2026-11-28 40（+37）
+2026-10-27 3 → 2026-11-29 41（+38）
 
 
 ---

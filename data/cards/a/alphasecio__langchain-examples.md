@@ -1,6 +1,6 @@
 # alphasecio/langchain-examples
 
-⭐ 552 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alphasecio/langchain-examples) · [官网](https://go.alphasec.io/langchain-examples) · 个人维护
+⭐ 551 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/alphasecio/langchain-examples) · [官网](https://go.alphasec.io/langchain-examples) · 个人维护
 
 **四合一 LangChain Streamlit 示例应用：联网调研/摘要/新闻速递/文档问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alphasecio/langchain-examples 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
     y-axis "stars" 550 --> 553
-    line [551, 552, 552]
+    line [551, 552, 551]
 ```
 
-2026-11-25 551 → 2026-11-28 552（+1）
+2026-11-25 551 → 2026-11-29 551（+0）
 
 
 ---

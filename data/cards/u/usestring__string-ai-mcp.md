@@ -45,13 +45,13 @@ String AI Web Access API 的官方 MCP 服务器：为 LLM 客户端提供网页
 
 ```mermaid
 xychart-beta
-    title "usestring/string-ai-mcp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
+    title "usestring/string-ai-mcp 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 9 --> 14
-    line [10, 12, 13]
+    line [10, 12, 13, 13]
 ```
 
-2026-11-25 10 → 2026-11-28 13（+3）
+2026-11-25 10 → 2026-11-29 13（+3）
 
 
 ---

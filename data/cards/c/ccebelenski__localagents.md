@@ -1,6 +1,6 @@
 # ccebelenski/localagents
 
-⭐ 22 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ccebelenski/localagents) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ccebelenski/localagents) · 个人维护
 
 **把 Claude Code 的代理任务转给本地模型执行的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ccebelenski/localagents 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-18", "2026-11-28"]
-    y-axis "stars" 12 --> 23
-    line [13, 19, 22, 22]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-18", "2026-11-29"]
+    y-axis "stars" 12 --> 24
+    line [13, 19, 22, 23]
 ```
 
-2026-10-26 13 → 2026-11-28 22（+9）
+2026-10-27 13 → 2026-11-29 23（+10）
 
 
 ---

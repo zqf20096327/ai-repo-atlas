@@ -1,10 +1,10 @@
 # best-of-ai/best-of-ai
 
-⭐ 787 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/best-of-ai/best-of-ai) · [官网](https://bestofai.io) · 组织维护
+⭐ 788 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/best-of-ai/best-of-ai) · [官网](https://bestofai.io) · 组织维护
 
-**面向找工具用户的 AI 工具策展目录（143 类 2213+ 条）**
+**面向 AI 工具选型者的分类目录：收录 2214+ 工具**
 
-由社区驱动的 AI 工具策展目录，收录 143 个类别、2213+ 款工具，README 中提供按质量排名的 Top 107 榜单及 Productivity、Chatbots、Academia、Audio、Automation、Customer Support、Data、Food、Gaming、Graphic Design 等分类样例，每条附简短说明与定价模式标注。完整交互式目录（搜索、过滤、详细评测）托管在 bestofai.io，接受工具提交并按规则定期更新；README 本身不含安装或运行内容。
+社区驱动的 AI 工具目录，收录 2214+ 工具并按 143 个类别组织，附带按质量排名的 Leaderboard 与按职业（设计师/开发者/营销等）组织的工具组合。README 提供 Leaderboard 前 107 名与 Productivity、Chatbots、Academia、Audio、Automation、Customer Support、Data、Food、Gaming 等分类的部分条目；完整交互式目录（搜索、过滤、详情）托管于 bestofai.io。条目多为闭源商业产品，标注定价模式（Free/Freemium/Paid）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 143 个类别、2213+ 款工具的策展目录
-- Top 107 排名榜单附定位标签与定价模式
-- 按职业提供精选工具栈（设计/开发/营销等）
-- 多语言 README 与完整站内搜索/过滤入口
+- 收录 2214+ AI 工具，按 143 个类别组织
+- 提供按质量/创新排名的 107 条 Leaderboard
+- 按职业（设计师/开发者/营销）组织工具组合
+- 多语言页面与社区提交渠道
 
 ## 适用场景
 
-- 为项目寻找合适的 AI 编码或生产力工具
-- 按职业浏览精选 AI 工具组合
-- 提交自己的 AI 工具进入目录
+- 按类别浏览可用的 AI 工具再逐一评估
+- 为新项目挑选特定职业角色的工具组合
+- 了解 AI 工具生态在各领域的覆盖情况
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L16: **Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2213+ 
-> L26: Visit **bestofai.io** for the full interactive directory with search, filters, and detailed reviews.
+> L16: **Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2214+ 
+> L22: - **Broad coverage** — 143 categories from Code Assistants to Video to Healthcare
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "best-of-ai/best-of-ai 星数(近 23 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 740 --> 791
-    line [744, 747, 748, 747, 745, 754, 756, 757, 758, 759, 760, 762, 763, 765, 768, 770, 771, 774, 775, 777, 783, 785, 787]
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 741 --> 792
+    line [747, 748, 747, 745, 754, 756, 757, 758, 759, 760, 762, 763, 765, 768, 770, 771, 774, 775, 777, 783, 785, 787, 788]
 ```
 
-2026-10-26 744 → 2026-11-28 787（+43）
+2026-10-27 747 → 2026-11-29 788（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `29460f6356d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `380073676b6c` · [字段定义](../../DATASET.md)*

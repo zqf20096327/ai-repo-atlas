@@ -1,6 +1,6 @@
 # Git-FED/MuseAi-Account-Backup
 
-⭐ 23 · HTML · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Git-FED/MuseAi-Account-Backup) · [官网](https://git-fed.github.io/MuseAi-Account-Backup/) · 个人维护
+⭐ 124 · HTML · MIT · 推送 2026-10-06 · [GitHub](https://github.com/Git-FED/MuseAi-Account-Backup) · [官网](https://git-fed.github.io/MuseAi-Account-Backup/) · 个人维护
 
 **AI agent 账号锁定后的业务连续性备份工具包（模板+离线工作表）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Git-FED/MuseAi-Account-Backup 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 14 --> 130
-    line [111, 114, 118, 119, 120, 121, 23]
+    title "Git-FED/MuseAi-Account-Backup 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 13 --> 134
+    line [111, 114, 118, 119, 120, 121, 23, 124]
 ```
 
-2026-11-02 111 → 2026-11-28 23（-88）
+2026-11-02 111 → 2026-11-29 124（+13）
 
 
 ---

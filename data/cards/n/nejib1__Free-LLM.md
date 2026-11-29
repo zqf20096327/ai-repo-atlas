@@ -1,10 +1,10 @@
 # nejib1/Free-LLM
 
-⭐ 1,155 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
+⭐ 1,165 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**免费 LLM API 目录 + 单端点聚合路由器，面向开发者和编码代理用户**
+**免费 LLM API 目录与聚合路由器：聚合 79 家免费供应商于单一端点**
 
-持续追踪免费 LLM API 的目录：收录 79 家提供商、460+ 免费模型，标注每家的注册要求（是否需卡/手机/邮箱）与速率限制，数据每晚从数据库重建并同步。附带 Free-LLM Router：通过 npm 安装后在本地运行，把多个免费 key 聚合到一个 OpenAI/Anthropic 兼容端点，配额用尽或限流时自动切换到下一个可用提供商，并提供针对 Claude Code、Codex、Cursor、Aider 的配置向导。
+仓库由两部分组成：一是每晚从 free-llm.com 数据库重建的免费 LLM API 目录，覆盖 79 家供应商、460+ 免费模型，逐条记录速率限制、是否需要信用卡/手机号/邮箱，并跟踪免费层变动日志；二是 Free-LLM Router，将多个免费 key 聚合在一个 OpenAI 与 Anthropic 兼容的本地端点后，请求按可用性自动切换到下一个供应商。通过 npm 全局安装后运行 free-llm 命令，附带 Claude Code、Codex、Cursor、OpenCode 的配置指引。面向想零成本使用 LLM API 的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 79 家免费 API 提供商与 460+ 免费模型的目录，含注册门槛与限额信息
-- Free-LLM Router 将多个免费 key 聚合为单一 OpenAI/Anthropic 兼容端点并自动 failover
-- 本地运行，key 加密存储，无遥测、零依赖
-- 免费额度变动日志（新增/终止/缩减）每日更新
+- 460+ 免费模型目录，标注限额、注册要求与免费层变动日志
+- Router 将多个免费 key 聚合为单一 OpenAI/Anthropic 兼容端点，配额耗尽自动切换
+- key 加密存储于本地、无账号、无遥测、零依赖
+- 提供 Claude Code / Codex / Cursor / OpenCode 一键接入配置
 
 ## 适用场景
 
-- 为编码代理（Claude Code/Codex/Cursor/Aider）配置免费模型接入
-- 对比不同提供商的免费额度与注册要求
-- 用路由器把多家小额度免费 key 汇成一个稳定端点
-- 本地运行模型实现无限制私有使用
+- 零预算下查找当前可用的免费 LLM API 及其限额
+- 让编程 agent（Claude Code/Codex/Cursor）跑在免费模型上
+- 多个小额免费计划聚合成一个大配额池自动故障切换
+- 本地运行 Ollama 等自托管方案实现无限私用
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3:  460+ free LLM models from 79 free API providers — find, compare &amp; configure free models in seconds, plus 9 loca
 > L24: - 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
 > L88: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
+> L99: - **One address, every free key**: OpenAI, Anthropic Messages, Codex Responses, Ollama and MCP APIs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nejib1/Free-LLM 星数(近 9 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 1049 --> 1164
-    line [1058, 1068, 1073, 1081, 1087, 1099, 1117, 1143, 1155]
+    title "nejib1/Free-LLM 星数(近 10 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 1048 --> 1175
+    line [1058, 1068, 1073, 1081, 1087, 1099, 1117, 1143, 1155, 1165]
 ```
 
-2026-11-19 1,058 → 2026-11-28 1,155（+97）
+2026-11-19 1,058 → 2026-11-29 1,165（+107）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `1fdb26f50ede` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3eea0ee33258` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # binhdzs1tg/halis-code
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/binhdzs1tg/halis-code) · [官网](https://www.npmjs.com/package/halis-code) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **带防护栏的终端/桌面双形态编码 Agent 工具**
 
@@ -11,7 +11,7 @@ Halis Code 是一个编码 Agent，流式读取、编辑并运行用户项目中
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

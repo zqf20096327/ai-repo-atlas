@@ -43,13 +43,13 @@ Helsinki-NLP 维护的 OPUS-MT 训练包：基于 MarianNMT 与 OPUS 平行语�
 
 ```mermaid
 xychart-beta
-    title "Helsinki-NLP/OPUS-MT-train 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "Helsinki-NLP/OPUS-MT-train 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 403 --> 406
-    line [404, 405]
+    line [404, 405, 405]
 ```
 
-2026-10-26 404 → 2026-11-28 405（+1）
+2026-10-27 404 → 2026-11-29 405（+1）
 
 
 ---

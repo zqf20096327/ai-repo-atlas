@@ -1,6 +1,6 @@
 # JustVugg/tools-factory
 
-⭐ 65 · Go · MIT · 推送 2026-07-06 · [GitHub](https://github.com/JustVugg/tools-factory) · 个人维护
+⭐ 64 · Go · MIT · 推送 2026-07-06 · [GitHub](https://github.com/JustVugg/tools-factory) · 个人维护
 
 **把任意 API 表面生成为经验证的 AI agent 工具（Go CLI/MCP/技能）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JustVugg/tools-factory 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-23", "2026-11-28"]
+    title "JustVugg/tools-factory 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-23", "2026-11-29"]
     y-axis "stars" 59 --> 66
-    line [60, 61, 60, 62, 63, 64, 65, 65]
+    line [61, 60, 62, 63, 64, 65, 64]
 ```
 
-2026-10-26 60 → 2026-11-28 65（+5）
+2026-10-27 61 → 2026-11-29 64（+3）
 
 
 ---

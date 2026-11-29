@@ -1,6 +1,6 @@
 # Synapsr/Pelli-Instant
 
-⭐ 14 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
 
 **摄影师的本地 AI 选片工具：自动剔除糊片闭眼与重复**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Synapsr/Pelli-Instant 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 15
-    line [4, 5, 6, 8, 9, 10, 11, 14]
+    title "Synapsr/Pelli-Instant 星数(近 9 点)"
+    x-axis ["2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 16
+    line [4, 5, 6, 8, 9, 10, 11, 14, 15]
 ```
 
-2026-11-10 4 → 2026-11-28 14（+10）
+2026-11-10 4 → 2026-11-29 15（+11）
 
 
 ---

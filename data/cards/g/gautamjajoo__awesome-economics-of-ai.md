@@ -1,6 +1,6 @@
 # gautamjajoo/awesome-economics-of-ai
 
-⭐ 4 · 推送 2026-10-13 · [GitHub](https://github.com/gautamjajoo/awesome-economics-of-ai) · [官网](https://jajoo.xyz/economics-of-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 成本与经济影响研究的资源导航清单**
 

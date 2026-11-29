@@ -1,6 +1,6 @@
 # Enriquefft/openclaw-kapso-whatsapp
 
-⭐ 212 · Go · MIT · 推送 2026-03-29 · [GitHub](https://github.com/Enriquefft/openclaw-kapso-whatsapp) · 个人维护
+⭐ 211 · Go · MIT · 推送 2026-03-29 · [GitHub](https://github.com/Enriquefft/openclaw-kapso-whatsapp) · 个人维护
 
 **给 OpenClaw AI agent 接入 WhatsApp 号码的 Go 桥接服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Enriquefft/openclaw-kapso-whatsapp 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-31", "2026-11-16", "2026-11-19", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-16", "2026-11-19", "2026-11-27", "2026-11-29"]
     y-axis "stars" 210 --> 213
-    line [211, 212, 211, 212, 211, 212, 212]
+    line [211, 212, 211, 212, 211, 212, 211]
 ```
 
-2026-10-26 211 → 2026-11-28 212（+1）
+2026-10-27 211 → 2026-11-29 211（+0）
 
 
 ---

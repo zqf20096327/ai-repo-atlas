@@ -1,6 +1,6 @@
 # zhou2040321-prog/free-ai-api
 
-⭐ 6 · 推送 2026-11-27 · [GitHub](https://github.com/zhou2040321-prog/free-ai-api) · [官网](https://apifuli.com) · 个人维护 · 中文 README
+⭐ 10 · 推送 2026-11-28 · [GitHub](https://github.com/zhou2040321-prog/free-ai-api) · [官网](https://apifuli.com) · 个人维护 · 中文 README
 
 **面向开发者的免费 AI API 中转站：接入 GPT/Gemini 模型**
 
@@ -40,6 +40,18 @@
 > L17: 分享一下自己搭建的 AI 中转站，主要给有 AI 编程、接口调试和日常学习需求的朋友免费使用。
 > L30: 调用接口会扣除站内额度。可用余额、并发和模型状态以站内实际情况为准。
 > L87: 这是第三方中转站，并非模型厂商的官方服务。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhou2040321-prog/free-ai-api 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 5 --> 11
+    line [6, 10]
+```
+
+2026-11-28 6 → 2026-11-29 10（+4）
 
 
 ---

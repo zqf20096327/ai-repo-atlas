@@ -1,6 +1,6 @@
 # datasifaw/dataiku-projet-bancaire-analytics
 
-⭐ 104 · 推送 2026-11-26 · [GitHub](https://github.com/datasifaw/dataiku-projet-bancaire-analytics) · 个人维护
+⭐ 104 · 推送 2026-11-28 · [GitHub](https://github.com/datasifaw/dataiku-projet-bancaire-analytics) · 个人维护
 
 **Dataiku 银行数据分析项目的文档仓库**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "datasifaw/dataiku-projet-bancaire-analytics 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-29"]
     y-axis "stars" 0 --> 113
     line [8, 97, 99, 100, 99, 8, 100, 101, 103, 104, 104]
 ```
 
-2026-10-26 8 → 2026-11-28 104（+96）
+2026-10-27 8 → 2026-11-29 104（+96）
 
 
 ---

@@ -1,6 +1,6 @@
 # Q-shuang-dot/officeace2api
 
-⭐ 44 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Q-shuang-dot/officeace2api) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Q-shuang-dot/officeace2api) · 个人维护 · 中文 README
 
 **把模型网关反代成 OpenAI 兼容 API 的零依赖 Node 网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Q-shuang-dot/officeace2api 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 26 --> 45
-    line [27, 28, 33, 34, 28, 42, 43, 42, 43, 44]
+    title "Q-shuang-dot/officeace2api 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 26 --> 46
+    line [27, 28, 33, 34, 28, 42, 43, 42, 43, 44, 45]
 ```
 
-2026-10-26 27 → 2026-11-28 44（+17）
+2026-10-27 27 → 2026-11-29 45（+18）
 
 
 ---

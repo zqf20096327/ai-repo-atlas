@@ -1,6 +1,6 @@
 # bailuo14/StarMory
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/bailuo14/StarMory) · 个人维护 · 中文 README
+⭐ 12 · Rust · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/bailuo14/StarMory) · 个人维护 · 中文 README
 
 **带长期记忆的 Windows 本地大模型客户端，面向角色扮演陪伴**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bailuo14/StarMory 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-11-28 11（+0）
+2026-11-26 11 → 2026-11-29 12（+1）
 
 
 ---

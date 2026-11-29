@@ -1,6 +1,6 @@
 # memfreeme/memfree
 
-⭐ 1,513 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/memfreeme/memfree) · [官网](https://www.memfree.me?ref=github.com) · 组织维护 · 中文 README
+⭐ 1,514 · TypeScript · MIT · 推送 2026-07-06 · [GitHub](https://github.com/memfreeme/memfree) · [官网](https://www.memfree.me?ref=github.com) · 组织维护 · 中文 README
 
 **混合 AI 搜索引擎与 AI 页面生成器，面向个人用户**
 
@@ -46,13 +46,13 @@ MemFree 是开源的混合 AI 搜索引擎：从用户个人知识库（本地�
 
 ```mermaid
 xychart-beta
-    title "memfreeme/memfree 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-31", "2026-11-02", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-28"]
+    title "memfreeme/memfree 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-02", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-29"]
     y-axis "stars" 1511 --> 1516
-    line [1513, 1514, 1515, 1514, 1513, 1512, 1513, 1512, 1513, 1513]
+    line [1514, 1515, 1514, 1513, 1512, 1513, 1512, 1513, 1514]
 ```
 
-2026-10-26 1,513 → 2026-11-28 1,513（+0）
+2026-10-27 1,514 → 2026-11-29 1,514（+0）
 
 
 ---

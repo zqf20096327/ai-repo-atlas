@@ -41,6 +41,18 @@
 > L90: - **On top of your tools, not in front of them.** No gateway, no proxy. Hooks, spans and SDK
 > L98: Not a gateway or policy enforcer (your code and your tools enforce; DecisionTrace records),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Liquicent/liquicent-decisiontrace 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `969ca4da40d9` · [字段定义](../../DATASET.md)*

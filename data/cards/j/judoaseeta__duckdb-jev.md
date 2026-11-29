@@ -1,6 +1,6 @@
 # judoaseeta/duckdb-jev
 
-⭐ 13 · C++ · MIT · 推送 2026-09-21 · [GitHub](https://github.com/judoaseeta/duckdb-jev) · [官网](https://pgjev.com) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2026-09-21 · [GitHub](https://github.com/judoaseeta/duckdb-jev) · [官网](https://pgjev.com) · 个人维护
 
 **DuckDB 扩展：用自然语言条件对表行做 LLM 判断查询**
 
@@ -45,13 +45,13 @@ jev for DuckDB 是用 C++ 编写的 DuckDB 扩展，把 pg-jev 移植到 DuckDB�
 
 ```mermaid
 xychart-beta
-    title "judoaseeta/duckdb-jev 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 10 --> 14
-    line [12, 13, 11, 13, 13]
+    title "judoaseeta/duckdb-jev 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 10 --> 15
+    line [13, 11, 13, 14]
 ```
 
-2026-10-26 12 → 2026-11-28 13（+1）
+2026-10-27 13 → 2026-11-29 14（+1）
 
 
 ---

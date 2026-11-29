@@ -1,6 +1,6 @@
 # JiayuJeff/PlanBench-XL
 
-⭐ 41 · Python · 推送 2026-09-19 · [GitHub](https://github.com/JiayuJeff/PlanBench-XL) · [官网](https://planbench-xl.github.io/) · 组织维护
+⭐ 42 · Python · 推送 2026-09-19 · [GitHub](https://github.com/JiayuJeff/PlanBench-XL) · [官网](https://planbench-xl.github.io/) · 组织维护
 
 **评测 LLM 工具调用 agent 长程规划能力的基准（1,665 工具）**
 
@@ -46,12 +46,12 @@ EMNLP 2026 论文官方仓库，提供零售领域基准：327 条查询、56 �
 ```mermaid
 xychart-beta
     title "JiayuJeff/PlanBench-XL 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-27", "2026-11-29"]
     y-axis "stars" 40 --> 43
-    line [42, 41, 41]
+    line [42, 41, 42]
 ```
 
-2026-10-26 42 → 2026-11-28 41（-1）
+2026-10-27 42 → 2026-11-29 42（+0）
 
 
 ---

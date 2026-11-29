@@ -1,6 +1,6 @@
 # metiutek/editorimage-ai
 
-⭐ 10 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/editorimage-ai) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/metiutek/editorimage-ai) · 个人维护
 
 **用自然语言驱动的开源 AI 图像编辑器，供个人与 agent 使用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "metiutek/editorimage-ai 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 8, 9, 10]
+    title "metiutek/editorimage-ai 星数(近 8 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 8, 9, 10, 11]
 ```
 
-2026-11-02 3 → 2026-11-28 10（+7）
+2026-11-02 3 → 2026-11-29 11（+8）
 
 
 ---

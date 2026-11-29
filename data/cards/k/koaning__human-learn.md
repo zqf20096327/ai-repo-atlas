@@ -1,6 +1,6 @@
 # koaning/human-learn
 
-⭐ 834 · Jupyter Notebook · MIT · 推送 2026-03-09 · [GitHub](https://github.com/koaning/human-learn) · [官网](https://koaning.github.io/human-learn/) · 个人维护
+⭐ 835 · Jupyter Notebook · MIT · 推送 2026-03-09 · [GitHub](https://github.com/koaning/human-learn) · [官网](https://koaning.github.io/human-learn/) · 个人维护
 
 **给 ML 用户的规则系统构建与基准库（scikit-learn 兼容）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "koaning/human-learn 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 831 --> 835
-    line [832, 833, 832, 833, 834, 834]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 831 --> 836
+    line [832, 833, 832, 833, 834, 835]
 ```
 
-2026-10-26 832 → 2026-11-28 834（+2）
+2026-10-27 832 → 2026-11-29 835（+3）
 
 
 ---

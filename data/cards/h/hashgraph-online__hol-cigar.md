@@ -45,13 +45,13 @@ CIGAR（Context Intelligence Graph Agentic Runtime）由 HOL 开发，是开源�
 
 ```mermaid
 xychart-beta
-    title "hashgraph-online/hol-cigar 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-28"]
+    title "hashgraph-online/hol-cigar 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-11-28 11（+1）
+2026-11-23 10 → 2026-11-29 11（+1）
 
 
 ---

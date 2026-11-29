@@ -1,6 +1,6 @@
 # open-spaced-repetition/fsrs-browser
 
-⭐ 59 · Rust · BSD-3-Clause · 推送 2026-06-14 · [GitHub](https://github.com/open-spaced-repetition/fsrs-browser) · [官网](https://www.npmjs.com/package/fsrs-browser) · 组织维护
+⭐ 60 · Rust · BSD-3-Clause · 推送 2026-06-14 · [GitHub](https://github.com/open-spaced-repetition/fsrs-browser) · [官网](https://www.npmjs.com/package/fsrs-browser) · 组织维护
 
 **在浏览器中运行 FSRS 间隔重复算法并训练参数的 WASM 库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "open-spaced-repetition/fsrs-browser 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-10-26 57 → 2026-11-28 59（+2）
+2026-10-27 57 → 2026-11-29 60（+3）
 
 
 ---

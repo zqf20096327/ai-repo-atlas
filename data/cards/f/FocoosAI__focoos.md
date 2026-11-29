@@ -1,6 +1,6 @@
 # FocoosAI/focoos
 
-⭐ 351 · Python · MIT · 推送 2025-12-11 · [GitHub](https://github.com/FocoosAI/focoos) · [官网](https://focoosai.github.io/focoos/) · 组织维护
+⭐ 352 · Python · MIT · 推送 2025-12-11 · [GitHub](https://github.com/FocoosAI/focoos) · [官网](https://focoosai.github.io/focoos/) · 组织维护
 
 **计算机视觉模型库：选择、微调并部署检测/分割模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FocoosAI/focoos 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 349 --> 352
-    line [350, 351, 350, 351, 351]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 349 --> 353
+    line [350, 351, 350, 351, 352]
 ```
 
-2026-10-26 350 → 2026-11-28 351（+1）
+2026-10-27 350 → 2026-11-29 352（+2）
 
 
 ---

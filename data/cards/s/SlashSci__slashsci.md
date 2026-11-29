@@ -1,6 +1,6 @@
 # SlashSci/slashsci
 
-⭐ 4 · 推送 2026-11-27 · [GitHub](https://github.com/SlashSci/slashsci) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-11-28 · [GitHub](https://github.com/SlashSci/slashsci) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
 
 **面向科研人员的本地优先文献管理与沉浸式译读工具**
 
@@ -40,6 +40,18 @@ SlashSci Library 是一款处于内测阶段的桌面文献管理应用，覆盖
 > L10:  为 AI 时代重构的文献管理
 > L60:  本地优先，为 Agent 而生 ：全库以开放格式存于本机，一键导出迁移；内置 MCP 服务，Claude Code 等 Agent 可直接检索
 > L74: - **本机存储**：文献以 JSON、Markdown 和 XML 等开放格式保存在本机文件夹，不上传服务器，也不被任何平台锁定。SQLite 只做可重建的索引。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SlashSci/slashsci 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
 
 
 ---

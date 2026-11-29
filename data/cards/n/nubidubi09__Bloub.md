@@ -1,6 +1,6 @@
 # nubidubi09/Bloub
 
-⭐ 5 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nubidubi09/Bloub) · [官网](https://nubidubi09.github.io/Bloub/) · 个人维护
+⭐ 9 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nubidubi09/Bloub) · [官网](https://nubidubi09.github.io/Bloub/) · 个人维护
 
 **驻留 Mac 刘海区的主动式 AI 助手，含浏览器与 agent 模式**
 
@@ -40,6 +40,18 @@
 > L11: An AI assistant for the Mac. He lives in the notch and has a full app window with a chat and a coding mode.
 > L12: Bloub is a small cloud with eyes, written in Swift, and runs on Claude with your own API key.
 > L148: Opus 5.5, Sonnet 5.5 or Haiku 5.5.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nubidubi09/Bloub 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-11-28 5 → 2026-11-29 9（+4）
 
 
 ---

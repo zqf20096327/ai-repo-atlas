@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/automlops
 
-⭐ 260 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/GoogleCloudPlatform/automlops) · 组织维护
+⭐ 257 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/GoogleCloudPlatform/automlops) · 组织维护
 
 **生成并部署 GCP 上 CI/CD 集成 MLOps 流水线的 Python 框架**
 
@@ -46,12 +46,12 @@ AutoMLOps 是 Google Cloud Platform 组织下的 MLOps 流水线生成与运维�
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/automlops 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-13", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 257 --> 261
-    line [258, 259, 260, 260]
+    x-axis ["2026-10-27", "2026-11-13", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 256 --> 261
+    line [258, 259, 260, 257]
 ```
 
-2026-10-26 258 → 2026-11-28 260（+2）
+2026-10-27 258 → 2026-11-29 257（-1）
 
 
 ---

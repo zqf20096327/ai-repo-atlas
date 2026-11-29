@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tyui592/awesome-precipitation-nowcasting 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    title "tyui592/awesome-precipitation-nowcasting 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 197 --> 200
-    line [198, 199]
+    line [198, 199, 199]
 ```
 
-2026-11-26 198 → 2026-11-28 199（+1）
+2026-11-26 198 → 2026-11-29 199（+1）
 
 
 ---

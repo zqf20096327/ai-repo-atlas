@@ -1,6 +1,6 @@
 # peg/rampart
 
-⭐ 93 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 组织维护
+⭐ 93 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 组织维护
 
 **AI agent 的本地策略防火墙：审计并控制 agent 行为**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "peg/rampart 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-22", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-22", "2026-11-29"]
     y-axis "stars" 90 --> 94
     line [91, 92, 93, 93]
 ```
 
-2026-10-26 91 → 2026-11-28 93（+2）
+2026-10-27 91 → 2026-11-29 93（+2）
 
 
 ---

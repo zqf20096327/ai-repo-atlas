@@ -1,6 +1,6 @@
 # Wither033/ComfyUI-MiniMaxH3-PixelHead
 
-⭐ 3 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/ComfyUI-MiniMaxH3-PixelHead) · [官网](https://huggingface.co/pocis/MiniMax-H3-Video-PixelHead) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wither033/ComfyUI-MiniMaxH3-PixelHead) · [官网](https://huggingface.co/pocis/MiniMax-H3-Video-PixelHead) · 个人维护
 
 **ComfyUI 中 MiniMax-H3 视频的低显存像素解码头（预览版）**
 
@@ -39,6 +39,18 @@
 > L3: 3D video direct pixel readout head for **MiniMax-H3** in ComfyUI (`45.7 MiB` BF16 vs `2.68 GB` stock ViT3D Video VAE
 > L44: 1. **`16×` larger pixel volume per DiT token**: 2D heads (`Qwen-Image 2.1`, `Krea-2`) reconstruct `16×16 = 256` pix
 > L60: 1. Clone into `ComfyUI/custom_nodes` (or `comfy node install comfyui-minimaxh3-pixelhead`):
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wither033/ComfyUI-MiniMaxH3-PixelHead 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

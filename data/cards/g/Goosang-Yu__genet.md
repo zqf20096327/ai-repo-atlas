@@ -1,6 +1,6 @@
 # Goosang-Yu/genet
 
-⭐ 22 · Python · 推送 2025-12-02 · [GitHub](https://github.com/Goosang-Yu/genet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基因组编辑分析 Python 库：gRNA 设计与编辑效率预测**
 

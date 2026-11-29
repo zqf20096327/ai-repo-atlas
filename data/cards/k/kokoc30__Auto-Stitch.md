@@ -1,6 +1,6 @@
 # kokoc30/Auto-Stitch
 
-⭐ 4 · 推送 2026-11-07 · [GitHub](https://github.com/kokoc30/Auto-Stitch) · [官网](https://autostitch.app) · 个人维护
+⭐ 3 · 推送 2026-11-07 · [GitHub](https://github.com/kokoc30/Auto-Stitch) · [官网](https://autostitch.app) · 个人维护
 
 **面向创作者的 AI 剪辑平台：长视频转竖版短视频（产品展示）**
 
@@ -45,12 +45,12 @@ Auto Stitch 是一个专有（proprietary）AI 辅助视频剪辑应用，将长
 ```mermaid
 xychart-beta
     title "kokoc30/Auto-Stitch 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29"]
     y-axis "stars" 0 --> 53
-    line [49, 6, 4, 4]
+    line [49, 6, 4, 3]
 ```
 
-2026-11-10 49 → 2026-11-28 4（-45）
+2026-11-10 49 → 2026-11-29 3（-46）
 
 
 ---

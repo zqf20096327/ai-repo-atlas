@@ -1,6 +1,6 @@
 # LeeFly-cn/TripStar-Java
 
-⭐ 67 · JavaScript · GPL-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/LeeFly-cn/TripStar-Java) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · GPL-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/LeeFly-cn/TripStar-Java) · 个人维护 · 中文 README
 
 **面向旅行者的多智能体旅行攻略生成系统（Java 后端）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LeeFly-cn/TripStar-Java 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 62 --> 68
-    line [63, 64, 63, 65, 66, 67, 67]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 62 --> 69
+    line [63, 64, 63, 65, 66, 67, 68]
 ```
 
-2026-10-26 63 → 2026-11-28 67（+4）
+2026-10-27 63 → 2026-11-29 68（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # monbooru/monworker
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/monbooru/monworker) · 个人维护
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/monbooru/monworker) · 个人维护
 
 **monbooru 的机器学习打标 worker，CPU/GPU 运行 ONNX 自动打标模型**
 
@@ -45,12 +45,12 @@ monbooru 图像集合自托管体系中的机器学习组件，负责运行自�
 ```mermaid
 xychart-beta
     title "monbooru/monworker 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-11-28 3（+0）
+2026-11-27 3 → 2026-11-29 4（+1）
 
 
 ---

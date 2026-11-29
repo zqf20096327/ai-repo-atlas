@@ -46,12 +46,12 @@ SymbolPeek 是一个 stdio MCP 服务器，为 AI 编程 agent 提供代码库�
 ```mermaid
 xychart-beta
     title "pioner92/symbolpeek-mcp 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 21（+0）
 
 
 ---

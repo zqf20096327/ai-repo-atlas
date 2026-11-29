@@ -42,6 +42,18 @@
 > L37: |编辑器插件 `XiangsuMcpPlus`|`editor-plugin/`|像塑用户插件。每个工程窗口里开一个只监听 `127.0.0.1`、带随机令牌的 RPC 服务，调用编辑器自身的模块|
 > L38: |MCP 服务|`src/server.mjs`|stdio MCP。转发官方 MCP（`http://127.0.0.1:17320/mcp`），并把插件能力包装成工具|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Muqian-Sun/xiangsu-mcp-plus 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `736635dce048` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xavidop/genkitx-github 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "xavidop/genkitx-github 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 43 --> 46
-    line [45, 44]
+    line [45, 44, 44]
 ```
 
-2026-10-26 45 → 2026-11-28 44（-1）
+2026-10-27 45 → 2026-11-29 44（-1）
 
 
 ---

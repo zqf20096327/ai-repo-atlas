@@ -40,6 +40,18 @@
 > L26: O Promptorium é uma IDE desktop, feita em Flutter, para trabalhar com o **Claude Code CLI** e, desde a 0.23, também
 > L68: O Promptorium não chama nenhuma API. Cada execução é um processo do CLI do provedor, e por isso ele usa a assinatur
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayroncachina/promptorium 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `50119c62bbb1` · [字段定义](../../DATASET.md)*

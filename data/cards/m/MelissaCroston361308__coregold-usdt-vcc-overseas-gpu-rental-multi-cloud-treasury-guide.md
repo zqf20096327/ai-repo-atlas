@@ -1,6 +1,6 @@
 # MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide
 
-⭐ 15 · 推送 2026-11-26 · [GitHub](https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-11-26 · [GitHub](https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 算力租户的 CoreGold 虚拟卡支付开卡充值教程**
 
@@ -37,6 +37,18 @@
 
 > L1: # coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide
 > L2: 11 月 25 日行业报道显示随着高端芯片供应紧俏，AI 初创团队对海外云端算力租赁的依赖度持续上升——聊聊在 RunPod、Lambda、AWS 等多云算力平台间抢卡租算力时，怎么用 CoreGold 虚拟卡 做到资金秒到、随时切
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 14 --> 33
+    line [15, 32]
+```
+
+2026-11-28 15 → 2026-11-29 32（+17）
 
 
 ---

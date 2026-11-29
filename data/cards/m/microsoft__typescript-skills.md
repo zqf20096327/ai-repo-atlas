@@ -42,6 +42,18 @@
 > L5: Skills use the Agent Skills format.
 > L24: The skills provide instructions for configuring projects, managing build
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/typescript-skills 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-11-28 12 → 2026-11-29 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e1c0d6302354` · [字段定义](../../DATASET.md)*

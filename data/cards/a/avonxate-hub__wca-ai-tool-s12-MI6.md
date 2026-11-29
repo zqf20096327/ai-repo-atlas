@@ -40,6 +40,18 @@
 > L3: Duka Stock Advisor is an AI-powered stock management assistant designed to help small shop and duka owners monitor i
 > L5: The application uses the Google Gemini API and maintains conversation history throughout a session so that the AI ca
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "avonxate-hub/wca-ai-tool-s12-MI6 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ea1336fd8699` · [字段定义](../../DATASET.md)*

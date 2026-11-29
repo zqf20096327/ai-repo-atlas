@@ -1,6 +1,6 @@
 # Navitallabs/navital-gym
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Navitallabs/navital-gym) · [官网](https://navitallabs.com/labs/navital-gym) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Navitallabs/navital-gym) · [官网](https://navitallabs.com/labs/navital-gym) · 组织维护
 
 **面向印度现实任务的 AI Agent 确定性评测环境套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Navitallabs/navital-gym 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-11-28"]
+    x-axis ["2026-11-02", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-02 3 → 2026-11-28 3（+0）
+2026-11-02 3 → 2026-11-29 3（+0）
 
 
 ---

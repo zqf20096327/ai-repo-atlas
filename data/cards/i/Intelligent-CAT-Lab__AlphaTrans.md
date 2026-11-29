@@ -45,13 +45,13 @@ FSE 2025 论文 AlphaTrans 的 artifact 仓库：神经符号组合式方法将 
 
 ```mermaid
 xychart-beta
-    title "Intelligent-CAT-Lab/AlphaTrans 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "Intelligent-CAT-Lab/AlphaTrans 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 37 --> 41
-    line [38, 40]
+    line [38, 40, 40]
 ```
 
-2026-10-26 38 → 2026-11-28 40（+2）
+2026-10-27 38 → 2026-11-29 40（+2）
 
 
 ---

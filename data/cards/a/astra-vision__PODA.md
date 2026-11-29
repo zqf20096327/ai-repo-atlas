@@ -40,6 +40,18 @@ PØDA 是 ICCV 2023 发表的零样本域自适应框架，核心机制为 Promp
 > L13: TL; DR: PØDA (or PODA) is a simple feature augmentation method for zero-shot domain adaptation guided by a single t
 > L33:  We propose Prompt-driven Instance Normalization (PIN) to augment feature styles based on "feature/target domain de
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "astra-vision/PODA 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 124 --> 126
+    line [125, 125]
+```
+
+2026-11-28 125 → 2026-11-29 125（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1d5123d45c9b` · [字段定义](../../DATASET.md)*

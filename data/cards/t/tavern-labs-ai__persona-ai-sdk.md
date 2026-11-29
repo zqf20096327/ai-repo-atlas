@@ -1,6 +1,6 @@
 # tavern-labs-ai/persona-ai-sdk
 
-⭐ 173 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tavern-labs-ai/persona-ai-sdk) · [官网](https://www.npmjs.com/package/ai-persona-sdk) · 组织维护
+⭐ 172 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tavern-labs-ai/persona-ai-sdk) · [官网](https://www.npmjs.com/package/ai-persona-sdk) · 组织维护
 
 **给开发者的 AI 角色人设 SDK：内置人设卡、持久记忆与模型适配器**
 
@@ -46,13 +46,13 @@ TypeScript SDK（npm 包 ai-persona-sdk），面向需要在多轮对话中保�
 
 ```mermaid
 xychart-beta
-    title "tavern-labs-ai/persona-ai-sdk 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-28"]
-    y-axis "stars" 172 --> 193
-    line [192, 187, 178, 176, 175, 173]
+    title "tavern-labs-ai/persona-ai-sdk 星数(近 7 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 170 --> 194
+    line [192, 187, 178, 176, 175, 173, 172]
 ```
 
-2026-11-02 192 → 2026-11-28 173（-19）
+2026-11-02 192 → 2026-11-29 172（-20）
 
 
 ---

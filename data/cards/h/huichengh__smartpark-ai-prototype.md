@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huichengh/smartpark-ai-prototype 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-27", "2026-11-28"]
+    title "huichengh/smartpark-ai-prototype 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 93 --> 96
-    line [95, 94, 95]
+    line [95, 94, 95, 95]
 ```
 
-2026-10-26 95 → 2026-11-28 95（+0）
+2026-10-27 95 → 2026-11-29 95（+0）
 
 
 ---

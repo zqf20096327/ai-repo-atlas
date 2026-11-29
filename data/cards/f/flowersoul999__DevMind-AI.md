@@ -1,6 +1,6 @@
 # flowersoul999/DevMind-AI
 
-⭐ 3 · Python · 推送 2026-10-25 · [GitHub](https://github.com/flowersoul999/DevMind-AI) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 GitHub PR/Issue 研发协作的多 Agent 分析平台**
 

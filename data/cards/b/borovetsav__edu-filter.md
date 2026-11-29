@@ -1,6 +1,6 @@
 # borovetsav/edu-filter
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/borovetsav/edu-filter) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 YouTube 长课程自动插入小结与测验的 Chrome 扩展**
 
@@ -11,7 +11,7 @@ Chrome 扩展（Manifest V3），监控 YouTube 课程播放进度，每约 40 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # murongg/TokPeek
 
-⭐ 14 · Swift · MIT · 推送 2026-10-20 · [GitHub](https://github.com/murongg/TokPeek) · 个人维护 · 中文 README
+⭐ 13 · Swift · MIT · 推送 2026-10-20 · [GitHub](https://github.com/murongg/TokPeek) · 个人维护 · 中文 README
 
 **macOS 菜单栏应用：本地追踪 AI token 用量与费用**
 
@@ -45,12 +45,12 @@ SwiftUI + Rust（tokscale-core）构建的本地优先 macOS 菜单栏应用：�
 ```mermaid
 xychart-beta
     title "murongg/TokPeek 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-10-26 14 → 2026-11-28 14（+0）
+2026-10-27 14 → 2026-11-29 13（-1）
 
 
 ---

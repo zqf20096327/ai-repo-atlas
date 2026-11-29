@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirzayasirabdullahbaig07/Insurance-Claim-Prediction 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-28"]
+    title "mirzayasirabdullahbaig07/Insurance-Claim-Prediction 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-29"]
     y-axis "stars" 22 --> 27
-    line [23, 25, 26, 23, 26, 25, 25]
+    line [25, 26, 23, 26, 25, 25]
 ```
 
-2026-10-26 23 → 2026-11-28 25（+2）
+2026-10-27 25 → 2026-11-29 25（+0）
 
 
 ---

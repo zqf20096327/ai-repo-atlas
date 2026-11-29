@@ -1,6 +1,6 @@
 # Red2076-arch/waifu2x-image-upscaler-windows
 
-⭐ 358 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 个人维护
+⭐ 1,116 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 个人维护
 
 **给 Windows 用户的本地 AI 图像放大与去噪工具**
 
@@ -41,6 +41,18 @@
 > L10: **Waifu2x AI Image Upscaler for Windows** is a free, open-source AI image enhancement and photo upscaling applicati
 > L24: - 🧠 **AI Image Super Resolution** — Enlarge low-resolution images with neural network image enhancement while prese
 > L115: The image processing engine uses the ncnn neural network inference framework together with Vulkan to provide hardw
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Red2076-arch/waifu2x-image-upscaler-windows 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 283 --> 1191
+    line [358, 1116]
+```
+
+2026-11-28 358 → 2026-11-29 1,116（+758）
 
 
 ---

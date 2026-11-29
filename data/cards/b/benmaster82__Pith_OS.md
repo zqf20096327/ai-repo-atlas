@@ -1,6 +1,6 @@
 # benmaster82/Pith_OS
 
-⭐ 3 · Assembly · MIT · 推送 2026-11-27 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
+⭐ 7 · Assembly · MIT · 推送 2026-11-27 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
 
 **在 Linux 与裸机 x86-64 汇编上运行 LiquidAI LFM 模型的推理引擎**
 
@@ -40,6 +40,18 @@
 > L3:  LiquidAI language models in x86-64 NASM, on Linux and as a standalone operating system.
 > L8:  Runs on Linux and on bare metal with BIOS or UEFI
 > L28: Pithos CORE runs LiquidAI LFM3-1.7B, the main model, from its Q4_K_M GGUF, and LFM2.5-350M, the compact model, from
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "benmaster82/Pith_OS 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-11-28 3 → 2026-11-29 7（+4）
 
 
 ---

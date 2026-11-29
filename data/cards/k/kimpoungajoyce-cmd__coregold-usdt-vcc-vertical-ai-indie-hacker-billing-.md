@@ -1,6 +1,6 @@
 # kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-
 
-⭐ 68 · 推送 2026-11-23 · [GitHub](https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 85 · 推送 2026-11-23 · [GitHub](https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海独立开发者的虚拟卡开卡与账单管理教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing- 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 10 --> 73
-    line [15, 41, 56, 68]
+    title "kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing- 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 92
+    line [15, 41, 56, 68, 85]
 ```
 
-2026-11-25 15 → 2026-11-28 68（+53）
+2026-11-25 15 → 2026-11-29 85（+70）
 
 
 ---

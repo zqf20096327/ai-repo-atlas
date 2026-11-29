@@ -1,6 +1,6 @@
 # Chipagosfinest/software-factory
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Chipagosfinest/software-factory) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Chipagosfinest/software-factory) · 个人维护
 
 **面向工程团队的 agent 原生软件交付研究语料库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chipagosfinest/software-factory 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-11-28 10（+0）
+2026-11-26 10 → 2026-11-29 11（+1）
 
 
 ---

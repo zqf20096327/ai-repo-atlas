@@ -1,6 +1,6 @@
 # margelo/react-native-fast-tflite
 
-⭐ 1,241 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/margelo/react-native-fast-tflite) · [官网](https://mrousavy.com) · 组织维护
+⭐ 1,242 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/margelo/react-native-fast-tflite) · [官网](https://mrousavy.com) · 组织维护
 
 **React Native 的 TensorFlow Lite 高性能运行库，支持 GPU 加速**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "margelo/react-native-fast-tflite 星数(近 10 点)"
-    x-axis ["2026-10-25", "2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29"]
     y-axis "stars" 1239 --> 1245
-    line [1240, 1241, 1242, 1240, 1242, 1243, 1244, 1243, 1241, 1241]
+    line [1240, 1241, 1242, 1240, 1242, 1243, 1244, 1243, 1241, 1242]
 ```
 
-2026-10-25 1,240 → 2026-11-28 1,241（+1）
+2026-10-26 1,240 → 2026-11-29 1,242（+2）
 
 
 ---

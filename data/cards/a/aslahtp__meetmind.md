@@ -42,6 +42,18 @@ Electron 桌面应用（Windows/macOS/Linux），录系统声音与麦克风，�
 > L35: **MeetMind is a free, open-source (GPL-3.0) desktop app for Windows 10 and 11, macOS 14.2+ (beta) and Linux (beta) 
 > L59: - **Choice of note-generation model**: Google Gemini, Groq (Llama 3.3, GPT-OSS) or Anthropic Claude (Sonnet 5.5, Fa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aslahtp/meetmind 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b016f8f18687` · [字段定义](../../DATASET.md)*

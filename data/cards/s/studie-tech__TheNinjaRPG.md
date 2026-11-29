@@ -1,6 +1,6 @@
 # studie-tech/TheNinjaRPG
 
-⭐ 106 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
+⭐ 106 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/studie-tech/TheNinjaRPG) · [官网](https://www.theninja-rpg.com) · 组织维护
 
 **网页忍者游戏的官方源码，供开发者本地搭建运行**
 
@@ -45,12 +45,12 @@ TheNinja-RPG.com 游戏的官方源码仓库，技术栈为 Next.js/T3（Clerk �
 ```mermaid
 xychart-beta
     title "studie-tech/TheNinjaRPG 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 103 --> 107
     line [104, 105, 106, 104, 106, 106]
 ```
 
-2026-10-26 104 → 2026-11-28 106（+2）
+2026-10-27 104 → 2026-11-29 106（+2）
 
 
 ---

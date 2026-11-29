@@ -1,6 +1,6 @@
 # october-dev/car-use
 
-⭐ 10 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/october-dev/car-use) · [官网](https://car-use.dev) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/october-dev/car-use) · [官网](https://car-use.dev) · 组织维护
 
 **让 AI agent 通过 OBD-II 读取并诊断真实车辆的工具**
 
@@ -45,13 +45,13 @@ car-use 是一个命令行工具，将车辆诊断能力暴露给 AI agent：age
 
 ```mermaid
 xychart-beta
-    title "october-dev/car-use 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10]
+    title "october-dev/car-use 星数(近 5 点)"
+    x-axis ["2026-11-12", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 9, 10, 11]
 ```
 
-2026-11-12 7 → 2026-11-28 10（+3）
+2026-11-12 7 → 2026-11-29 11（+4）
 
 
 ---

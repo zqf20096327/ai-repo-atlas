@@ -1,6 +1,6 @@
 # joshpocock/Stride-AI-Agents
 
-⭐ 365 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/joshpocock/Stride-AI-Agents) · [官网](https://strideagents.com) · 个人维护
+⭐ 364 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/joshpocock/Stride-AI-Agents) · [官网](https://strideagents.com) · 个人维护
 
 **面向 n8n 等场景的开源 AI agent 代码集合（开发中）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joshpocock/Stride-AI-Agents 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 362 --> 366
-    line [363, 364, 363, 364, 365, 365]
+    line [363, 364, 363, 364, 365, 364]
 ```
 
-2026-10-26 363 → 2026-11-28 365（+2）
+2026-10-27 363 → 2026-11-29 364（+1）
 
 
 ---

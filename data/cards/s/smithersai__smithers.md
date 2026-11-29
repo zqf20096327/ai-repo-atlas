@@ -1,6 +1,6 @@
 # smithersai/smithers
 
-⭐ 451 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
+⭐ 451 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
 **面向开发者的 agentic 工作流框架：把 issue 变成可审查的变更**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "smithersai/smithers 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
     y-axis "stars" 439 --> 452
     line [440, 446, 448, 449, 450, 451, 450, 451, 451]
 ```
 
-2026-10-26 440 → 2026-11-28 451（+11）
+2026-10-27 440 → 2026-11-29 451（+11）
 
 
 ---

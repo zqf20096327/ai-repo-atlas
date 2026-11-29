@@ -1,10 +1,10 @@
 # arxhr007/lxask
 
-⭐ 234 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
+⭐ 242 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
 
-**离线 Linux 命令助手：1.5B 本地模型生成并自检 shell 命令**
+**本地离线 Linux 命令助手：1.5B 模型生成并自校验命令**
 
-基于 Qwen2.5-Coder-1.5B（LoRA 微调+沙盒强化学习）的 Linux 命令助手，以 Rust+llama.cpp 在本地 CPU 运行：用自然语言请求即可获得命令，逐部分解释，对输出对照 man pages 与 tldr 校验并标记无法确认之处，可保留“不用 X”类限制、对模糊请求反问。安装约 1.1 GB 磁盘、峰值约 1.3 GB 内存，无需 GPU/网络/API key。提供 Ctrl+G 集成、--command-only 脚本模式与局域网 serve 模式；每日一次后台检查新版本（可关闭）。
+Rust 编写的 Linux 命令行助手，内置经 LoRA 与强化学习微调的 Qwen2.5-Coder-1.5B 模型（GGUF，llama.cpp），将自然语言请求转为 shell 命令。安装后完全离线运行，约 1.1 GB 磁盘、峰值约 1.3 GB 内存，无需 GPU。每条命令会对照 man pages 与 tldr 做语法解析与文档校验，标注无法确认的部分，并保留“不用 X”等约束、对模糊请求追问。提供 Ctrl+G 集成、脚本模式与局域网共享服务模式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 CPU 运行的 1.5B 微调模型，无网络/账号/API key
-- 命令对照 man pages 与 tldr 校验并标记未确认部分
-- 支持“without X”限制保留与模糊请求反问
-- Ctrl+G 快捷键、脚本模式与 homelab 局域网 serve
+- 微调 1.5B 模型本地 CPU 推理，安装后无需网络与 API key
+- 命令对照 man pages 与 tldr 自校验，标注无法确认的部分
+- Ctrl+G 将自然语言行直接替换为命令
+- 模型权重、训练管线、数据与评测集全部公开
 
 ## 适用场景
 
-- 忘记命令时用自然语言问一条并解释
-- 无网络环境（服务器/容器）生成 Linux 命令
-- 要求“不用某个工具”的替代命令方案
-- 解释已有命令的每一部分含义
+- 忘记命令时用自然语言查询并得到可粘贴的 shell 命令
+- 无网络环境下的命令辅助与解释
+- 离线生成带约束条件的命令（如“不用 lsof”）
+- 在树莓派或低配机器上运行命令助手
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L6:  A Linux command assistant that runs on your own machine:
-> L17:  Qwen2.5-Coder-1.5B
 > L30: - 🔒 **Private and offline.** Everything runs locally on your CPU. Nothing you ask leaves your machine.
+> L128: Qwen2.5-Coder-1.5B fine-tuned on tldr-pages, NL2Bash and questions and answers written by
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "arxhr007/lxask 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 0 --> 257
-    line [3, 4, 8, 62, 109, 140, 179, 220, 229, 234]
+    title "arxhr007/lxask 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 265
+    line [3, 4, 8, 62, 109, 140, 179, 220, 229, 234, 242]
 ```
 
-2026-10-30 3 → 2026-11-28 234（+231）
+2026-10-30 3 → 2026-11-29 242（+239）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `edbf731aed8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fde36f94e105` · [字段定义](../../DATASET.md)*

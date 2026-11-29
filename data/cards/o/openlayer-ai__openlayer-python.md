@@ -45,12 +45,12 @@ Openlayer（持续模型改进平台）的官方 Python 库，封装其 REST API
 ```mermaid
 xychart-beta
     title "openlayer-ai/openlayer-python 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-26 18 → 2026-11-28 18（+0）
+2026-10-27 18 → 2026-11-29 18（+0）
 
 
 ---

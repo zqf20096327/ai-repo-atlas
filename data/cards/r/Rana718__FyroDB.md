@@ -1,6 +1,6 @@
 # Rana718/FyroDB
 
-⭐ 107 · Rust · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
+⭐ 112 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
 
 **给需要 Redis 兼容缓存与向量检索的开发者提供 Rust 内存数据库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rana718/FyroDB 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 72 --> 110
-    line [75, 76, 77, 78, 80, 103, 107]
+    title "Rana718/FyroDB 星数(近 8 点)"
+    x-axis ["2026-10-26", "2026-11-10", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 72 --> 115
+    line [75, 76, 77, 78, 80, 103, 107, 112]
 ```
 
-2026-10-26 75 → 2026-11-28 107（+32）
+2026-10-26 75 → 2026-11-29 112（+37）
 
 
 ---

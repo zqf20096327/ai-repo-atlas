@@ -1,6 +1,6 @@
 # z1xz277/nexa
 
-⭐ 3 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/z1xz277/nexa) · [官网](https://info.nexa-web.workers.dev/) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/z1xz277/nexa) · [官网](https://info.nexa-web.workers.dev/) · 个人维护
 
 **Windows 11 编码工作区：集成代理与逐次权限控制**
 
@@ -40,6 +40,18 @@
 > L3: Nexa is a focused Windows 11 desktop workspace for coding. It combines project files, a code editor, a terminal, and
 > L48: |Agent|Read and change files inside the project|Writes, edits, memory updates, and commands require approval|
 > L59: - `src/core/agent.ts`: streaming loop, tool dispatch, approvals, and run lifecycle.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "z1xz277/nexa 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

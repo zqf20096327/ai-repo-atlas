@@ -1,6 +1,6 @@
 # calypso-so/elephant-mcp
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/calypso-so/elephant-mcp) · [官网](https://www.calypso.so/elephant) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/calypso-so/elephant-mcp) · [官网](https://www.calypso.so/elephant) · 组织维护
 
 **让 AI 客户端问答你的 PDF 与文档并给出页码出处的 MCP 服务器**
 
@@ -40,6 +40,18 @@ Calypso 出品的 MCP 服务器，提供 10 个工具：elephant-ask 从已保�
 > L5: **The MCP server that lets your AI chat with your PDFs, documents and web pages, and show the page each answer came 
 > L98: Elephant is a hosted MCP server. You give your client one URL; it opens a sign-in, you pick a team and press Allow.
 > L121: The same server ships on npm as `@calypsohq/elephant-mcp-server` for clients that want a local stdio server, or fo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calypso-so/elephant-mcp 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

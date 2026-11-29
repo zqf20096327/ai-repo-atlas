@@ -40,6 +40,18 @@
 > L3: 基于 MiniMax 全栈 API 的情感陪伴 AI：`abab6.5s-chat` 负责 Persona 对话与记忆抽取，Speech 2.8/2.6 负责克隆音色和语音合成。
 > L35: - 双轨长期记忆 RAG、异步记忆提取与 Persona Guardrail。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "insistgang/Luyao_AI_Project 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `86dc849afd1a` · [字段定义](../../DATASET.md)*

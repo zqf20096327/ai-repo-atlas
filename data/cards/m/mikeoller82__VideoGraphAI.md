@@ -1,6 +1,6 @@
 # mikeoller82/VideoGraphAI
 
-⭐ 74 · Python · 推送 2026-02-11 · [GitHub](https://github.com/mikeoller82/VideoGraphAI) · 个人维护
+⭐ 73 · Python · 推送 2026-02-11 · [GitHub](https://github.com/mikeoller82/VideoGraphAI) · 个人维护
 
 **面向 YouTube Shorts 创作者的 AI 短视频自动生成工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mikeoller82/VideoGraphAI 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 70 --> 75
-    line [72, 71, 74, 74]
+    line [72, 71, 74, 73]
 ```
 
-2026-10-26 72 → 2026-11-28 74（+2）
+2026-10-27 72 → 2026-11-29 73（+1）
 
 
 ---

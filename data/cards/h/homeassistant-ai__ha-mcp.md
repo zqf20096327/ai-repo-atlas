@@ -1,10 +1,10 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,153 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,161 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
-**让 Claude/ChatGPT 等 AI 助手通过 MCP 配置与自动化 Home Assistant**
+**让 Claude/ChatGPT 等 AI 助手通过 MCP 管理 Home Assistant**
 
-提供 87 个工具的 MCP 服务器，将 Home Assistant 暴露给 MCP 客户端，使其能读取和控制家庭自动化实例。推荐方式是通过 Home Assistant 内置 Marketplace 安装 in-process 集成，适用于 OS/Supervised/Container/Core 全部安装类型；另有 add-on、Docker、PyPI/uvx、本地 stdio 等安装路径。远程访问经 Nabu Casa、Webhook Proxy 或 OpenAI Tunnel；stdio 传输存在已知连接问题，仅建议用于演示测试。需要管理员长期访问令牌或专用账号。
+HA-MCP 是一个 MCP 服务器，提供 87 个工具，使 Claude、ChatGPT 等 AI 客户端能够配置和自动化 Home Assistant。官方推荐以 HA-MCP integration 形式通过内置 Marketplace 安装并在 Home Assistant 进程内运行，适用于 OS、Supervised、Container、Core 全部安装类型；另有 app（add-on）、Docker、PyPI/uvx、本地 stdio 等安装方式，但同一客户端只能配置一种。支持 webhook 远程访问、本地网络直连、OIDC 认证，并提供连接托管 demo 环境的一键脚本（Windows/macOS/Linux）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 提供 87 个 MCP 工具管理 Home Assistant
-- 支持集成、add-on、Docker、PyPI/uvx、stdio 多种安装方式
-- 远程访问支持 Nabu Casa、Webhook Proxy、OpenAI Tunnel 与 OIDC 认证
-- 自带侧边栏设置面板管理工具、功能开关与备份
+- 提供 87 个工具供 AI 客户端操作 Home Assistant
+- 支持 Marketplace 集成、add-on、Docker、PyPI/uvx、stdio 多种安装方式
+- 支持 webhook 远程访问、本地网络直连与 OIDC 认证
+- 提供接入托管 demo 环境的一键安装脚本
 
 ## 适用场景
 
-- 用 Claude 或 ChatGPT 对话式配置和自动化 Home Assistant
-- 在 Container/Core 安装上通过 Docker/PyPI 独立运行 MCP 服务器
-- 通过演示环境先试用再接入自己的 Home Assistant
+- 通过对话让 AI 助手配置和自动化家庭设备
+- 在 Claude Desktop 或 ChatGPT 中连接自建的 Home Assistant 实例
+- 没有公网地址时通过隧道或 webhook 代理远程接入
 
 ## 场景标签
 
- · 领域:智能家居/自动化
+ · 领域:智能家居/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L5:  # HA-MCP — Manage Home Assistant with AI
 > L18:  Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
-> L24: The recommended way to run ha-mcp is the **HA-MCP integration**. It installs into Home Assistant through the built-
+> L42: 6. Paste that URL into your AI client — done.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "homeassistant-ai/ha-mcp 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 4903 --> 8448
-    line [5233, 5277, 5303, 5323, 5352, 5370, 5379, 5392, 5198, 5505, 6551, 7225, 7675, 7749, 7814, 7868, 7907, 7951, 7984, 8000, 8021, 8035, 8070, 8088, 8124, 8136, 8153]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 4902 --> 8457
+    line [5277, 5303, 5323, 5352, 5370, 5379, 5392, 5198, 5505, 6551, 7225, 7675, 7749, 7814, 7868, 7907, 7951, 7984, 8000, 8021, 8035, 8070, 8088, 8124, 8136, 8153, 8161]
 ```
 
-2026-10-26 5,233 → 2026-11-28 8,153（+2,920）
+2026-10-27 5,277 → 2026-11-29 8,161（+2,884）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `b7f29c8ba8f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0d5f4b0ca360` · [字段定义](../../DATASET.md)*

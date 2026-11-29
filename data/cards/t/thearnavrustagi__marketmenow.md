@@ -1,6 +1,6 @@
 # thearnavrustagi/marketmenow
 
-⭐ 138 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/thearnavrustagi/marketmenow) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/thearnavrustagi/marketmenow) · 个人维护
 
 **面向初创团队的自动化营销 Agent：一条命令生成并发布 7 平台内容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thearnavrustagi/marketmenow 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 137 --> 139
-    line [138, 138]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 136 --> 139
+    line [138, 137]
 ```
 
-2026-10-26 138 → 2026-11-28 138（+0）
+2026-10-27 138 → 2026-11-29 137（-1）
 
 
 ---

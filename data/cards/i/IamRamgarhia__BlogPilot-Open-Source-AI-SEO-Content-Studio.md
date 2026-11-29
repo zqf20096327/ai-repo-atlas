@@ -1,6 +1,6 @@
 # IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio
 
-⭐ 38 · TypeScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio) · [官网](https://dicecodes.com/) · 组织维护
+⭐ 39 · TypeScript · MIT · 推送 2026-08-15 · [GitHub](https://github.com/IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio) · [官网](https://dicecodes.com/) · 组织维护
 
 **自托管的 AI SEO 内容工作室：写作、审计、评分一站式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-28"]
-    y-axis "stars" 29 --> 39
-    line [30, 33, 30, 33, 34, 35, 36, 37, 38, 38]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-29"]
+    y-axis "stars" 29 --> 40
+    line [30, 33, 30, 33, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-10-26 30 → 2026-11-28 38（+8）
+2026-10-27 30 → 2026-11-29 39（+9）
 
 
 ---

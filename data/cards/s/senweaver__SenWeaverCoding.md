@@ -1,6 +1,6 @@
 # senweaver/SenWeaverCoding
 
-⭐ 18 · Rust · MIT · 推送 2026-09-02 · [GitHub](https://github.com/senweaver/SenWeaverCoding) · 个人维护 · 中文 README
+⭐ 19 · Rust · MIT · 推送 2026-09-02 · [GitHub](https://github.com/senweaver/SenWeaverCoding) · 个人维护 · 中文 README
 
 **桌面 AI 代码编辑器与自主编码 agent 运行时（Rust+Tauri）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "senweaver/SenWeaverCoding 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-10-26 18 → 2026-11-28 18（+0）
+2026-10-27 18 → 2026-11-29 19（+1）
 
 
 ---

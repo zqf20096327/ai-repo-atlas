@@ -1,6 +1,6 @@
 # iammm0/mph-agent
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/iammm0/mph-agent) · [官网](https://mphagent.site) · 个人维护 · 中文 README
+⭐ 46 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/iammm0/mph-agent) · [官网](https://mphagent.site) · 个人维护 · 中文 README
 
 **把自然语言转成 COMSOL 可打开 .mph 文件的建模智能体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iammm0/mph-agent 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 41 --> 47
-    line [42, 43, 44, 42, 46, 45, 45]
+    line [42, 43, 44, 42, 46, 45, 46]
 ```
 
-2026-10-26 42 → 2026-11-28 45（+3）
+2026-10-27 42 → 2026-11-29 46（+4）
 
 
 ---

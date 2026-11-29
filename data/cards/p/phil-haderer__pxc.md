@@ -1,6 +1,6 @@
 # phil-haderer/pxc
 
-⭐ 134 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
+⭐ 153 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
 **PhotoCraft 伴侣应用：本地模型生成文生图与图层级图像编辑**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "phil-haderer/pxc 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 19 --> 144
-    line [29, 72, 134]
+    title "phil-haderer/pxc 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 17 --> 165
+    line [29, 72, 134, 153]
 ```
 
-2026-11-26 29 → 2026-11-28 134（+105）
+2026-11-26 29 → 2026-11-29 153（+124）
 
 
 ---

@@ -45,12 +45,12 @@ BrowserAttach 是一个 stdio MCP server，通过本地配对的浏览器扩展�
 ```mermaid
 xychart-beta
     title "EvannZhongg/BrowserAttach 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-10-26 4 → 2026-11-28 4（+0）
+2026-10-27 4 → 2026-11-29 4（+0）
 
 
 ---

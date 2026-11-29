@@ -1,6 +1,6 @@
 # vavo/lora-pilot
 
-⭐ 92 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vavo/lora-pilot) · [官网](https://www.lorapilot.com) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vavo/lora-pilot) · [官网](https://www.lorapilot.com) · 个人维护
 
 **容器化一体化工作台：从数据集训练 LoRA 并生成图像视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vavo/lora-pilot 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-22", "2026-11-28"]
-    y-axis "stars" 88 --> 93
-    line [89, 91, 92, 92]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-22", "2026-11-29"]
+    y-axis "stars" 88 --> 94
+    line [89, 91, 92, 93]
 ```
 
-2026-10-26 89 → 2026-11-28 92（+3）
+2026-10-27 89 → 2026-11-29 93（+4）
 
 
 ---

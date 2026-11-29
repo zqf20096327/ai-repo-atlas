@@ -1,10 +1,10 @@
 # the-snowpear/omp-studio
 
-⭐ 251 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 个人维护 · 中文 README
+⭐ 255 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 组织维护 · 中文 README
 
-**oh-my-pi AI 编码 Agent 的跨平台桌面 GUI 工作台**
+**oh-my-pi 编码 Agent 的跨平台桌面 GUI 与可编排工作台**
 
-基于 Electron 与 React 的桌面应用，为 oh-my-pi（omp）编码 Agent 提供图形外壳：多会话并行对话、子 Agent 管理、审批、Git/Worktree、终端、托管浏览器、Computer Use、MCP/Skills 与 SSH/WSL 2 工作区集成在同一窗口。通过类型化 Studio Bridge 对接 Runtime，不解析 TUI 文本或模拟按键；界面元素可拖拽为浮窗、吸附分屏或钉成独立系统窗口，布局重启后恢复。另提供独立 Web 工作台（含局域网 HTTPS 访问与设备配对）。模型与登录沿用 OMP 的 models.yml / omp login，仓库不内置供应商密钥。
+基于 Electron 与 React 的桌面应用，为 oh-my-pi（omp）AI 编码 Agent 提供图形化外壳：多会话并行对话、子 Agent 状态面板、Git/Worktree、终端、托管浏览器、电脑操作、MCP/Skills 管理与 SSH/WSL 工作区集成在同一窗口。窗口可拖动、吸附、分屏、钉为独立系统窗口，布局重启后恢复。通过类型化 Studio Bridge 直连 Runtime，不解析 TUI 文本；模型与登录沿用 OMP 的 models.yml / omp login，仓库不内置供应商密钥。另提供独立 Web 工作台用于局域网访问。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 窗口化工作台：对话与工具可拖成浮窗、吸附分屏、钉成独立系统窗口
-- 类型化 Studio Bridge 直接对接 Runtime，Renderer 不持有 token 与进程句柄
-- 内置 Git、终端、托管浏览器、Computer Use、SSH/WSL 2 工作区、评测与语音输入
-- 独立 Web 工作台支持局域网 HTTPS、设备配对与接管
+- 对话与工具窗口可浮动、吸附分屏、钉成独立系统窗口，布局重启恢复
+- 通过类型化 Studio Bridge 对接 Runtime，Renderer 不接触 token 或进程句柄
+- Time Travel 按回合保存工作区快照，可分别恢复代码或对话
+- 统一模型配置页管理 Anthropic、OpenAI、OpenRouter、本地 LM Studio 等供应商
 
 ## 适用场景
 
-- 在图形界面同时运行多场编码 Agent 对话并逐场审批计划
-- 在桌面上集中管理子 Agent 的状态、Token 用量与花费
-- 通过浏览器或手机在局域网内接管本机项目会话
-- 用 Time Travel 按回合快照恢复代码或对话
+- 在同一窗口并行管理多场编码 Agent 对话与审批
+- 给子 Agent 的派生关系、Token 用量与花费做集中监控
+- 通过 SSH/WSL 工作区在远程主机上运行 Agent 与 Git 操作
+- 在局域网用手机或浏览器接管本机已有会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L26: **OMP Studio** 是 oh-my-pi（`omp`）AI Coding Agent 的跨平台桌面 GUI 与可视化工作台（支持 Windows、macOS 与 Linux）。它基于 Electron 与 React，将
-> L330: 支持 OMP 能连接的全部供应商，例如 Anthropic、OpenAI、OpenRouter、本地 LM Studio 等。密钥和登录走 OMP 的 `models.yml` / `omp login`，本仓库不内置任何密钥。
+> L326: OMP Studio 是 omp 的桌面外壳。模型、登录、Skills 和会话都沿用 OMP 自己的配置与格式；Studio 通过 Bridge 调用 Runtime 的语义能力，不包装终端。上游 OMP 的缺陷请提交到 can
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "the-snowpear/omp-studio 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 218 --> 254
-    line [221, 229, 238, 247, 251]
+    title "the-snowpear/omp-studio 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 218 --> 258
+    line [221, 229, 238, 247, 251, 255]
 ```
 
-2026-11-23 221 → 2026-11-28 251（+30）
+2026-11-23 221 → 2026-11-29 255（+34）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `d083ee035468` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `af2526fc9f66` · [字段定义](../../DATASET.md)*

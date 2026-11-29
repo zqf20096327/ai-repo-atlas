@@ -1,6 +1,6 @@
 # sacdallago/biotrainer
 
-⭐ 55 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sacdallago/biotrainer) · [官网](https://biocentral.cloud/app) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/sacdallago/biotrainer) · [官网](https://biocentral.cloud/app) · 个人维护
 
 **蛋白质机器学习框架：简化蛋白质预测模型训练与评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sacdallago/biotrainer 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-10-26 55 → 2026-11-28 55（+0）
+2026-10-27 55 → 2026-11-29 56（+1）
 
 
 ---

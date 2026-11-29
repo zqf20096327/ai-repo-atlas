@@ -45,13 +45,13 @@ Obsidian 社区插件，将 Claude Code、Codex、Cursor Agent、Grok Build、Op
 
 ```mermaid
 xychart-beta
-    title "lee259/oh-my-claudian 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "lee259/oh-my-claudian 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 15 --> 21
-    line [16, 18, 16, 20, 20]
+    line [18, 16, 20, 20]
 ```
 
-2026-10-26 16 → 2026-11-28 20（+4）
+2026-10-27 18 → 2026-11-29 20（+2）
 
 
 ---

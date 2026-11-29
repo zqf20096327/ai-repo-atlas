@@ -1,6 +1,6 @@
 # DolphinMiner/agentstudio
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/DolphinMiner/agentstudio) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/DolphinMiner/agentstudio) · 个人维护
 
 **本地优先的 Mac 收件箱：人与多个 AI 代理统一对话与审批**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DolphinMiner/agentstudio 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 8, 9, 10]
+    title "DolphinMiner/agentstudio 星数(近 6 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 8, 9, 10, 11]
 ```
 
-2026-11-08 8 → 2026-11-28 10（+2）
+2026-11-08 8 → 2026-11-29 11（+3）
 
 
 ---

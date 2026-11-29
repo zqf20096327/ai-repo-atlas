@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "CastelDazur/awesome-local-ai 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    title "CastelDazur/awesome-local-ai 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 24 --> 28
-    line [25, 26, 27]
+    line [25, 26, 27, 27]
 ```
 
-2026-10-26 25 → 2026-11-28 27（+2）
+2026-10-27 25 → 2026-11-29 27（+2）
 
 
 ---

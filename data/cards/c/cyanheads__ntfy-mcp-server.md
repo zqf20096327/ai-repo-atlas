@@ -1,6 +1,6 @@
 # cyanheads/ntfy-mcp-server
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/cyanheads/ntfy-mcp-server) · [官网](https://www.npmjs.com/package/ntfy-mcp-server) · 个人维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/cyanheads/ntfy-mcp-server) · [官网](https://www.npmjs.com/package/ntfy-mcp-server) · 个人维护
 
 **让 AI agent 通过 MCP 收发管理 ntfy 推送通知的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyanheads/ntfy-mcp-server 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28"]
+    title "cyanheads/ntfy-mcp-server 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
     y-axis "stars" 22 --> 27
-    line [23, 24, 25, 23, 25, 26, 26]
+    line [24, 25, 23, 25, 26, 26]
 ```
 
-2026-10-26 23 → 2026-11-28 26（+3）
+2026-10-27 24 → 2026-11-29 26（+2）
 
 
 ---

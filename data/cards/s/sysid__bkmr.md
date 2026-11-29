@@ -1,16 +1,16 @@
 # sysid/bkmr
 
-⭐ 269 · Rust · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
+⭐ 270 · Rust · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/sysid/bkmr) · 个人维护
 
-**本地优先的知识管理 CLI：为人和 AI agent 存储与语义检索内容**
+**本地优先知识管理 CLI，为人类与 AI 代理提供记忆检索**
 
-Rust 编写的 CLI 工具，将 URL 书签、代码片段、shell 命令、Markdown、环境变量和纯文本统一存入本地 SQLite 库，按内容类型分发动作（打开浏览器、复制剪贴板、执行脚本等）。检索层提供 FZF 模糊搜索与 FTS+语义混合搜索，嵌入在本地 ONNX 上离线运行，无 API key。通过 _mem_ 系统标签与 hsearch 为 AI agent 提供持久化读写记忆接口，并可将 bkmr-memory 技能安装到 agent 的 skills 目录；内置 LSP 服务器支持编辑器补全，配 Neovim 与 IntelliJ 插件。
+基于 Rust 与 SQLite 的本地知识管理工具，管理 URL 书签、代码片段、Shell 命令、Markdown、环境变量等内容类型，按类型执行相应动作（打开浏览器、复制、执行、渲染）。搜索层提供全文检索（FTS+FZF）与混合检索（FTS+语义、RRF 融合），嵌入在本地用 ONNX 离线生成，无需 API key。通过 `_mem_` 系统标签与 `hsearch` 构成 AI 代理的读写长期记忆接口，并提供可安装到代理技能目录的 bkmr-memory 技能；CLI 支持 `--json`、非交互模式，内置 LSP 服务器供编辑器补全片段。Linux 剪贴板依赖外部工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Rust 编写的 CLI 工具，将 URL 书签、代码片段、shell 命令、Markd
 
 ## 能力要点
 
-- 混合搜索（FTS+语义，RRF 融合），本地嵌入离线运行
-- _mem_ 系统标签与 hsearch 构成 agent 读写记忆接口
-- bkmr-memory 技能可安装至 Claude Code 等 agent skills 目录
-- 内置 LSP 服务器，兼容 VS Code/Vim/Emacs 与 JetBrains 插件
+- `_mem_` 标签 + `hsearch` 混合检索构成的代理读写记忆接口
+- 本地 ONNX 嵌入，语义搜索离线运行、无 API key
+- 内置 LSP 服务器，兼容 VS Code/Vim/Emacs 等编辑器
+- 按内容类型自动分派动作（7 类系统标签）
 
 ## 适用场景
 
-- 把生产环境配置、事实信息作为 agent 的长期记忆存取
-- 统一管理书签、代码片段和 shell 命令并快速检索
-- 在编辑器内通过 LSP 补全直接调用代码片段
-- 用 JSON 导出做书签备份与选择性恢复
+- 为 Claude 类代理安装持久长期记忆技能
+- 统一管理书签、代码片段与 Shell 命令并按语义检索
+- 在编辑器内通过补全快速调用保存的片段
+- 以 JSON 输出把知识库接入自动化管道
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Rust 编写的 CLI 工具，将 URL 书签、代码片段、shell 命令、Markd
 
 ## 证据(README 行号)
 
-> L26: - **Agent-friendly**: JSON output, non-interactive mode, and `_mem_` system tag for AI agent memory
-> L29: - **Privacy-focused**: Fully local — database, embeddings, and search all run offline
+> L10: # Beyond Bookmarks and Snippets: Knowledge Management for Humans and Agents
+> L25: - **Developer- and agent-focused**: Integrates seamlessly with workflow and toolchain
 > L36: Persistent long-term memory for AI agents. The `_mem_` system tag and `hsearch` (hybrid FTS + semantic search) crea
 
 ## 星数曲线
@@ -47,13 +47,13 @@ Rust 编写的 CLI 工具，将 URL 书签、代码片段、shell 命令、Markd
 ```mermaid
 xychart-beta
     title "sysid/bkmr 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 266 --> 270
-    line [267, 268, 269, 269]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 266 --> 271
+    line [267, 268, 269, 270]
 ```
 
-2026-10-26 267 → 2026-11-28 269（+2）
+2026-10-27 267 → 2026-11-29 270（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fd3b145080fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0a9fb0583a1a` · [字段定义](../../DATASET.md)*

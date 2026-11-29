@@ -1,6 +1,6 @@
 # prathameshk421/Heimdall
 
-⭐ 3 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/prathameshk421/Heimdall) · [官网](https://heimdall-sage.vercel.app) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/prathameshk421/Heimdall) · [官网](https://heimdall-sage.vercel.app) · 个人维护
 
 **为 AI 代码评审提供证明层的自托管 CI 门禁工具**
 
@@ -40,6 +40,18 @@
 > L24: point at a real bug. **Heimdall** is an open-source harness that you run on your own infrastructure. It puts AI rev
 > L32: - **Proof, not opinions.** A finding counts only when its test fails twice on the pull request and passes on the fi
 > L34: - **A gate no model can talk past.** Plain Go rules decide the merge. Only a person can approve, on the exact commi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prathameshk421/Heimdall 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

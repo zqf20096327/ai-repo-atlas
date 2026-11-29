@@ -1,6 +1,6 @@
 # opendilab/LightRFT
 
-⭐ 379 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/opendilab/LightRFT) · [官网](https://opendilab.github.io/LightRFT) · 组织维护 · 中文 README
+⭐ 378 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/opendilab/LightRFT) · [官网](https://opendilab.github.io/LightRFT) · 组织维护 · 中文 README
 
 **面向 LLM/VLM 的轻量强化微调训练框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "opendilab/LightRFT 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 378 --> 393
-    line [392, 391, 390, 392, 379, 380, 381, 380, 379, 379]
+    title "opendilab/LightRFT 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 377 --> 393
+    line [391, 390, 392, 379, 380, 381, 380, 379, 378]
 ```
 
-2026-10-26 392 → 2026-11-28 379（-13）
+2026-10-27 391 → 2026-11-29 378（-13）
 
 
 ---

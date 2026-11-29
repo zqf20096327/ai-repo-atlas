@@ -1,6 +1,6 @@
 # doeixd/discern
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/doeixd/discern) · [官网](https://github.com/doeixd/discern#readme) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/doeixd/discern) · [官网](https://github.com/doeixd/discern#readme) · 个人维护
 
 **Effect 之上的不确定性感知语义模式匹配与策略库**
 
@@ -46,12 +46,12 @@ TypeScript 库，构建在 Effect v4 的 Decision/DecisionModel 之上，提供�
 ```mermaid
 xychart-beta
     title "doeixd/discern 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-26 17 → 2026-11-28 17（+0）
+2026-10-27 17 → 2026-11-29 18（+1）
 
 
 ---

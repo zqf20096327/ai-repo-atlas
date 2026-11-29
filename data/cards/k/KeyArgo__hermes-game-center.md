@@ -1,6 +1,6 @@
 # KeyArgo/hermes-game-center
 
-⭐ 9 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/KeyArgo/hermes-game-center) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/KeyArgo/hermes-game-center) · 个人维护
 
 **Hermes Agent 桌游/棋牌插件：18 种游戏与拒绝非法着法的裁判**
 
@@ -46,13 +46,13 @@ Hermes Agent 插件，提供 11 种 Play 棋牌游戏（国际象棋、围棋、
 
 ```mermaid
 xychart-beta
-    title "KeyArgo/hermes-game-center 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
+    title "KeyArgo/hermes-game-center 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 3 --> 10
-    line [4, 8, 9]
+    line [4, 8, 9, 9]
 ```
 
-2026-11-25 4 → 2026-11-28 9（+5）
+2026-11-25 4 → 2026-11-29 9（+5）
 
 
 ---

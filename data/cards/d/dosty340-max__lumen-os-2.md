@@ -1,6 +1,6 @@
 # dosty340-max/lumen-os-2
 
-⭐ 13 · C · MIT · 推送 2026-10-16 · [GitHub](https://github.com/dosty340-max/lumen-os-2) · [官网](https://youtu.be/ANYIBMva0wI) · 个人维护
+⭐ 14 · C · MIT · 推送 2026-10-16 · [GitHub](https://github.com/dosty340-max/lumen-os-2) · [官网](https://youtu.be/ANYIBMva0wI) · 个人维护
 
 **由 Claude Code 从零编写的手机操作系统，含自研浏览器与 YouTube 播放器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dosty340-max/lumen-os-2 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 5 --> 14
-    line [8, 9, 11, 12, 13, 6, 13, 13]
+    title "dosty340-max/lumen-os-2 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 5 --> 15
+    line [9, 11, 12, 13, 6, 13, 14]
 ```
 
-2026-10-26 8 → 2026-11-28 13（+5）
+2026-10-27 9 → 2026-11-29 14（+5）
 
 
 ---

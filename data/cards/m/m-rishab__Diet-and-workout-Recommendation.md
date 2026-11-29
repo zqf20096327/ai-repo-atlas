@@ -45,12 +45,12 @@ Streamlit Web 应用：用户填写年龄、性别、身高体重、地区、饮
 ```mermaid
 xychart-beta
     title "m-rishab/Diet-and-workout-Recommendation 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-26 12 → 2026-11-28 12（+0）
+2026-10-27 12 → 2026-11-29 12（+0）
 
 
 ---

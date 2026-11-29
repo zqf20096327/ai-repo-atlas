@@ -1,6 +1,6 @@
 # Eneryleen/ai-web-design-codex
 
-⭐ 11 · CC-BY-4.0 · 推送 2026-06-21 · [GitHub](https://github.com/Eneryleen/ai-web-design-codex) · 个人维护
+⭐ 12 · CC-BY-4.0 · 推送 2026-06-21 · [GitHub](https://github.com/Eneryleen/ai-web-design-codex) · 个人维护
 
 **面向人类与 AI agent 的网页设计知识库（60 篇指南）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Eneryleen/ai-web-design-codex 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 12（+1）
 
 
 ---

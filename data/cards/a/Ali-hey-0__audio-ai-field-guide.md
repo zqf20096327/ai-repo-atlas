@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ali-hey-0/audio-ai-field-guide 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "Ali-hey-0/audio-ai-field-guide 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 143 --> 146
-    line [144, 145]
+    line [144, 145, 145]
 ```
 
-2026-10-26 144 → 2026-11-28 145（+1）
+2026-10-27 144 → 2026-11-29 145（+1）
 
 
 ---

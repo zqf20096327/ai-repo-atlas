@@ -1,6 +1,6 @@
 # zucchini-chat/personal-agent-scaffold
 
-⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/zucchini-chat/personal-agent-scaffold) · [官网](https://zucchini.chat) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zucchini-chat/personal-agent-scaffold) · [官网](https://zucchini.chat) · 个人维护
 
 **个人 AI 助理模板：在 Claude Code/Codex 中管理日程与事务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zucchini-chat/personal-agent-scaffold 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-11-28 4（+0）
+2026-11-26 4 → 2026-11-29 4（+0）
 
 
 ---

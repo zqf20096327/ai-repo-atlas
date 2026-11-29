@@ -1,6 +1,6 @@
 # real-Elysia886/inkflow
 
-⭐ 38 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/real-Elysia886/inkflow) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/real-Elysia886/inkflow) · 个人维护 · 中文 README
 
 **多智能体协同的长篇小说创作引擎，面向小说作者**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "real-Elysia886/inkflow 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 36 --> 39
-    line [37, 38, 37, 38, 38]
+    line [37, 38, 37, 38, 37]
 ```
 
-2026-10-26 37 → 2026-11-28 38（+1）
+2026-10-27 37 → 2026-11-29 37（+0）
 
 
 ---

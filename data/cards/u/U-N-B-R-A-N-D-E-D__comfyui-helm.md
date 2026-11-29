@@ -1,6 +1,6 @@
 # U-N-B-R-A-N-D-E-D/comfyui-helm
 
-⭐ 7 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/U-N-B-R-A-N-D-E-D/comfyui-helm) · [官网](https://www.kafein.agency/unbranded/helm) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/U-N-B-R-A-N-D-E-D/comfyui-helm) · [官网](https://www.kafein.agency/unbranded/helm) · 个人维护
 
 **ComfyUI 无训练激活导向插件：用一个标量调节图像/视频生成方向**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "U-N-B-R-A-N-D-E-D/comfyui-helm 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-10-30 4 → 2026-11-28 7（+3）
+2026-10-30 4 → 2026-11-29 8（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # zjp1997720/zhijian-ai-bluebook-workbuddy-harness
 
-⭐ 256 · 推送 2026-08-16 · [GitHub](https://github.com/zjp1997720/zhijian-ai-bluebook-workbuddy-harness) · [官网](https://zjp1997720.github.io/zhijian-ai-bluebook-workbuddy-harness/) · 个人维护 · 中文 README
+⭐ 257 · 推送 2026-08-16 · [GitHub](https://github.com/zjp1997720/zhijian-ai-bluebook-workbuddy-harness) · [官网](https://zjp1997720.github.io/zhijian-ai-bluebook-workbuddy-harness/) · 个人维护 · 中文 README
 
 **拆解 WorkBuddy 提示词/记忆/插件/安全边界的蓝皮书（60页）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zjp1997720/zhijian-ai-bluebook-workbuddy-harness 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 242 --> 257
-    line [244, 245, 247, 248, 249, 250, 243, 251, 252, 253, 255, 256, 256]
+    title "zjp1997720/zhijian-ai-bluebook-workbuddy-harness 星数(近 12 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 242 --> 258
+    line [245, 247, 248, 249, 250, 243, 251, 252, 253, 255, 256, 257]
 ```
 
-2026-10-26 244 → 2026-11-28 256（+12）
+2026-10-27 245 → 2026-11-29 257（+12）
 
 
 ---

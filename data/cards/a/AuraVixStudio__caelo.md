@@ -45,12 +45,12 @@ Electron + Python sidecar 架构的开源桌面应用，将 xAI Grok、Google Ge
 ```mermaid
 xychart-beta
     title "AuraVixStudio/caelo 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-10-26 25 → 2026-11-28 26（+1）
+2026-10-27 25 → 2026-11-29 26（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Picovoice 维护的 LLM 压缩（量化）算法基准评测框架：对 GPTQ �
 ```mermaid
 xychart-beta
     title "Picovoice/llm-compression-benchmark 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-26 22 → 2026-11-28 22（+0）
+2026-10-27 22 → 2026-11-29 22（+0）
 
 
 ---

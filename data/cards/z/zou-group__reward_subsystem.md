@@ -1,6 +1,6 @@
 # zou-group/reward_subsystem
 
-⭐ 10 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/zou-group/reward_subsystem) · [官网](https://arxiv.org/abs/2602.00986) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/zou-group/reward_subsystem) · [官网](https://arxiv.org/abs/2602.00986) · 组织维护 · 中文 README
 
 **研究论文复现代码：定位 LLM 中的稀疏奖励子系统神经元**
 
@@ -39,6 +39,18 @@ NeurIPS 2026 论文 Sparse Reward Subsystem 的官方代码库。提供七步流
 > L9: We find sparse sets of neurons in LLM hidden states: **value neurons**, which encode how likely the model is to solv
 > L15: - **[October 2026]** The code for training value and dopamine probes and for reproducing the pruning curves is now 
 > L42: The two measurements behind these claims are the curves this repository reproduces: **AUC vs. pruning ratio** for t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zou-group/reward_subsystem 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-11-28 10 → 2026-11-29 11（+1）
 
 
 ---

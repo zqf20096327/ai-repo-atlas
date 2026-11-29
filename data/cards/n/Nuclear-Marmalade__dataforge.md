@@ -1,6 +1,6 @@
 # Nuclear-Marmalade/dataforge
 
-⭐ 59 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Nuclear-Marmalade/dataforge) · [官网](https://nuclearmarmalade.com) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Nuclear-Marmalade/dataforge) · [官网](https://nuclearmarmalade.com) · 个人维护
 
 **开源企业数据富化引擎：用免费数据源和本地 AI 补全企业信息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nuclear-Marmalade/dataforge 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 57 --> 62
+    line [58, 59, 61]
 ```
 
-2026-10-26 58 → 2026-11-28 59（+1）
+2026-10-27 58 → 2026-11-29 61（+3）
 
 
 ---

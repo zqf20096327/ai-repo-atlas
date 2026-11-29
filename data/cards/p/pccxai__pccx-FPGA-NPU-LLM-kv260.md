@@ -1,6 +1,6 @@
 # pccxai/pccx-FPGA-NPU-LLM-kv260
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/pccxai/pccx-FPGA-NPU-LLM-kv260) · [官网](https://docs.pccx.ai/en/docs/v002/) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/pccxai/pccx-FPGA-NPU-LLM-kv260) · [官网](https://docs.pccx.ai/en/docs/v002/) · 组织维护
 
 **KV260 上的开源 SystemVerilog NPU，面向 Gemma 类 LLM 加速**
 
@@ -47,12 +47,12 @@ Altifigence 运营的开源半导体项目：在 AMD/Xilinx Kria KV260 开发板
 ```mermaid
 xychart-beta
     title "pccxai/pccx-FPGA-NPU-LLM-kv260 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 22（+1）
 
 
 ---

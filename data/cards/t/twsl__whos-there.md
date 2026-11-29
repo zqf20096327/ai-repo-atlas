@@ -44,12 +44,12 @@ knockknock 的后继项目，以单个回调（NotificationCallback）集成到 
 ```mermaid
 xychart-beta
     title "twsl/whos-there 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-10-26 78 → 2026-11-28 78（+0）
+2026-10-27 78 → 2026-11-29 78（+0）
 
 
 ---

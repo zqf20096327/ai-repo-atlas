@@ -45,13 +45,13 @@ Hugging Face 维护的动手课程：教 ML 工程师、研究者与爱好者使
 
 ```mermaid
 xychart-beta
-    title "huggingface/openenv-course 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "huggingface/openenv-course 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 89 --> 92
-    line [90, 91]
+    line [90, 91, 91]
 ```
 
-2026-10-26 90 → 2026-11-28 91（+1）
+2026-10-27 90 → 2026-11-29 91（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mehmetsongur/Machine-Learning-in-Economics-and-Finance
 
-⭐ 32 · Jupyter Notebook · 推送 2026-11-17 · [GitHub](https://github.com/mehmetsongur/Machine-Learning-in-Economics-and-Finance) · [官网](https://www.songurmehmet.com/dersler/ekonomi-ve-finansta-makine-ogrenmesi.html) · 组织维护
+⭐ 33 · Jupyter Notebook · 推送 2026-11-17 · [GitHub](https://github.com/mehmetsongur/Machine-Learning-in-Economics-and-Finance) · [官网](https://www.songurmehmet.com/dersler/ekonomi-ve-finansta-makine-ogrenmesi.html) · 组织维护
 
 **大学课程资料库：经济学与金融中的机器学习（14 周）**
 
@@ -45,12 +45,12 @@ Dicle 大学 'Machine Learning in Economics and Finance' 课程的每周资料�
 ```mermaid
 xychart-beta
     title "mehmetsongur/Machine-Learning-in-Economics-and-Finance 星数(近 5 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 14 --> 33
-    line [15, 28, 31, 32, 32]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 14 --> 34
+    line [15, 28, 31, 32, 33]
 ```
 
-2026-11-01 15 → 2026-11-28 32（+17）
+2026-11-01 15 → 2026-11-29 33（+18）
 
 
 ---

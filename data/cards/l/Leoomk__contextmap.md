@@ -1,6 +1,6 @@
 # Leoomk/contextmap
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Leoomk/contextmap) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Leoomk/contextmap) · 个人维护
 
 **为 AI 编码助手提供本地 AST 代码上下文映射的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Leoomk/contextmap 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 8
-    line [4, 7]
+    title "Leoomk/contextmap 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 9
+    line [4, 7, 8]
 ```
 
-2026-11-27 4 → 2026-11-28 7（+3）
+2026-11-27 4 → 2026-11-29 8（+4）
 
 
 ---

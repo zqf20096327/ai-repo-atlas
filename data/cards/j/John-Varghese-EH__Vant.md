@@ -1,6 +1,6 @@
 # John-Varghese-EH/Vant
 
-⭐ 27 · Rust · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
+⭐ 50 · Rust · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
 
 **把家用 GPU 电脑变成可远程访问的私有 AI 服务器**
 
@@ -40,6 +40,18 @@ Vant 是一个以 Tauri v2（Rust 后端）构建的单二进制工具，分服�
 > L34: |**Primary Function**|Drives bare-metal GPU/NPU acceleration, manages 16 AI containers, and orchestrates encrypted 
 > L75: ## 16 Supported AI Engines & Services
 > L77: Vant includes ready-to-run deployment profiles for 16 leading open-source AI tools:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "John-Varghese-EH/Vant 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 25 --> 52
+    line [27, 50]
+```
+
+2026-11-28 27 → 2026-11-29 50（+23）
 
 
 ---

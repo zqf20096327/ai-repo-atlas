@@ -1,6 +1,6 @@
 # jamesward/ai4jvm
 
-⭐ 42 · HTML · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/jamesward/ai4jvm) · [官网](https://ai4jvm.com/) · 个人维护
+⭐ 42 · HTML · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/jamesward/ai4jvm) · [官网](https://ai4jvm.com/) · 个人维护
 
 **Java/Kotlin AI 生态资源策展指南**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jamesward/ai4jvm 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-26 42 → 2026-11-28 42（+0）
+2026-10-27 42 → 2026-11-29 42（+0）
 
 
 ---

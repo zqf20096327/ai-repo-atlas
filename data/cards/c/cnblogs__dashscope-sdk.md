@@ -1,6 +1,6 @@
 # cnblogs/dashscope-sdk
 
-⭐ 119 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
+⭐ 119 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
 
 **.NET 开发者访问阿里云百炼 DashScope 服务的非官方 SDK**
 
@@ -47,12 +47,12 @@ Cnblogs 维护的非官方 DashScope（百炼）服务 .NET SDK，提供三个 N
 ```mermaid
 xychart-beta
     title "cnblogs/dashscope-sdk 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-10-26 119 → 2026-11-28 119（+0）
+2026-10-27 119 → 2026-11-29 119（+0）
 
 
 ---

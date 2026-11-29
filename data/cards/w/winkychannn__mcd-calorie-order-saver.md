@@ -1,6 +1,6 @@
 # winkychannn/mcd-calorie-order-saver
 
-⭐ 3 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/winkychannn/mcd-calorie-order-saver) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向控卡与预算敏感人群的麦当劳点餐搭配推荐助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

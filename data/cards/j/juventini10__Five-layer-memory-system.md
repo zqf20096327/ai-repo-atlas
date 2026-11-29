@@ -1,6 +1,6 @@
 # juventini10/Five-layer-memory-system
 
-⭐ 24 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/juventini10/Five-layer-memory-system) · [官网](https://github.com/juventini10/Five-layer-memory-system) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/juventini10/Five-layer-memory-system) · [官网](https://github.com/juventini10/Five-layer-memory-system) · 个人维护 · 中文 README
 
 **跨 8 端 AI 工具的五层记忆系统安装包，让 AI 持续记住用户**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "juventini10/Five-layer-memory-system 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 21, 23, 24, 24]
+    title "juventini10/Five-layer-memory-system 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 20 --> 26
+    line [22, 21, 23, 24, 25]
 ```
 
-2026-10-26 21 → 2026-11-28 24（+3）
+2026-10-27 22 → 2026-11-29 25（+3）
 
 
 ---

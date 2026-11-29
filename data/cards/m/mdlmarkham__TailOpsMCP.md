@@ -44,13 +44,13 @@ TailOpsMCP 是一个 MCP（Model Context Protocol）服务器，作为单一控�
 
 ```mermaid
 xychart-beta
-    title "mdlmarkham/TailOpsMCP 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "mdlmarkham/TailOpsMCP 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 18, 19, 19]
+    line [19, 18, 19, 19]
 ```
 
-2026-10-26 18 → 2026-11-28 19（+1）
+2026-10-27 19 → 2026-11-29 19（+0）
 
 
 ---

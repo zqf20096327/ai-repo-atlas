@@ -1,6 +1,6 @@
 # Lihaila/dissentry
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Lihaila/dissentry) · [官网](https://dissentry.lihaila.com) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Lihaila/dissentry) · [官网](https://dissentry.lihaila.com) · 个人维护 · 中文 README
 
 **让多个模型互相核查 AI 回答的多模型问答客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lihaila/dissentry 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-29"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-25 5 → 2026-11-28 5（+0）
+2026-11-25 5 → 2026-11-29 5（+0）
 
 
 ---

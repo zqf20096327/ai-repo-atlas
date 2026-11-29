@@ -1,6 +1,6 @@
 # iamajmeena/neonclipping
 
-⭐ 2,925 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/iamajmeena/neonclipping) · 个人维护
+⭐ 3,017 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/iamajmeena/neonclipping) · 个人维护
 
 **把长视频本地转成带字幕竖屏短片段的剪辑引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamajmeena/neonclipping 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 1594 --> 3046
-    line [1715, 2079, 2310, 2627, 2718, 2925]
+    title "iamajmeena/neonclipping 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 1585 --> 3147
+    line [1715, 2079, 2310, 2627, 2718, 2925, 3017]
 ```
 
-2026-11-22 1,715 → 2026-11-28 2,925（+1,210）
+2026-11-22 1,715 → 2026-11-29 3,017（+1,302）
 
 
 ---

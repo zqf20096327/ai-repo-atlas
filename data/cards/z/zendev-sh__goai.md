@@ -1,10 +1,10 @@
 # zendev-sh/goai
 
-⭐ 241 · Go · MIT · 推送 2026-11-08 · [GitHub](https://github.com/zendev-sh/goai) · [官网](https://goai.sh/) · 个人维护
+⭐ 241 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zendev-sh/goai) · [官网](https://goai.sh/) · 组织维护
 
-**Go 开发者的统一 AI SDK：一套 API 接入 25+ 提供商**
+**给 Go 开发者的统一 LLM SDK，一个 API 接 25+ 提供商**
 
-面向 Go 开发者的 AI 应用 SDK，受 Vercel AI SDK 启发。提供 8 个核心函数（文本/对象生成、流式、嵌入、图像、视频生成）、自动工具循环、从 Go 类型反射生成 JSON Schema 的结构化输出、MCP 客户端（stdio/HTTP/SSE 及 OAuth+PKCE）、Langfuse 与 OpenTelemetry 集成、10 个生命周期钩子与重试机制。核心仅依赖 golang.org/x/oauth2 与 coder/websocket。安装需 Go 1.25+，通过 go get 获取。
+面向 Go 语言的 AI 应用开发 SDK，提供 8 个核心函数（文本/对象生成与流式、嵌入、图像与视频生成），统一封装 25+ 模型提供商。关键机制包括：基于 Go 泛型从类型反射生成 JSON Schema 的结构化输出、带 MaxSteps 的自动工具循环、支持 stdio/HTTP/SSE 与 OAuth 2.1+PKCE 的 MCP 客户端、Langfuse 与 OpenTelemetry 可观测性集成。核心依赖仅 oauth2 与 websocket，要求 Go 1.25+，通过 go get 安装。README 含与 Vercel AI SDK 的基准测试数据。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 25+ 提供商统一 API，含 OpenAI/Anthropic/Google/Bedrock/Ollama/vLLM 等
-- GenerateObject[T] 经反射从 Go 类型自动生成 JSON Schema
+- 8 个核心函数：GenerateText/StreamText/GenerateObject/StreamObject/Embed/EmbedMany/GenerateImage/GenerateVideo
+- 25+ 提供商统一 API，含 Ollama、vLLM、llama.cpp 本地后端与通用 OpenAI 兼容接入
 - MCP 客户端支持 stdio/HTTP/SSE 与 OAuth 2.1+PKCE 远程服务器
-- 8 个核心函数覆盖文本、流式、嵌入、图像与视频生成
+- 10 个生命周期钩子与 Langfuse/OTel 追踪集成
 
 ## 适用场景
 
-- 在 Go 后端中接入多家 LLM 提供商并统一调用接口
-- 用类型化工具定义构建带自动工具循环的 Agent
-- 为生成链路接入 Langfuse/OpenTelemetry 追踪
+- 在 Go 服务中统一接入多家 LLM 提供商
+- 构建带工具调用循环的 AI Agent 应用
+- 通过 MCP 让模型使用外部工具
+- 需要流式输出与结构化 JSON 输出的生成功能
 
 ## 场景标签
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "zendev-sh/goai 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-29"]
     y-axis "stars" 227 --> 242
     line [228, 229, 230, 232, 233, 228, 237, 238, 239, 240, 241, 241]
 ```
 
-2026-10-26 228 → 2026-11-28 241（+13）
+2026-10-27 228 → 2026-11-29 241（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `22bdd630d7f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e38933a6e892` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ TypeScript 编写的 DSH 插件，将钉钉群消息接入 DeepSeek Harness：�
 
 ```mermaid
 xychart-beta
-    title "HiQ-AI/dingtalk-dsh-assistant 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-11-28"]
+    title "HiQ-AI/dingtalk-dsh-assistant 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-28", "2026-11-29"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-12 11 → 2026-11-28 12（+1）
+2026-11-12 11 → 2026-11-29 12（+1）
 
 
 ---

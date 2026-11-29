@@ -41,6 +41,18 @@
 > L51: - **AI Assistant** - Supports: OpenAI API, ONNX Runtime GenAI (local), and llama.cpp (local, GGUF models)
 > L80: Notolog supports three AI backends:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "notolog/notolog 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-11-28 31 → 2026-11-29 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cfad6d9c3ae1` · [字段定义](../../DATASET.md)*

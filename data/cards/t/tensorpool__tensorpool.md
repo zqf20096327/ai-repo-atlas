@@ -1,6 +1,6 @@
 # tensorpool/tensorpool
 
-⭐ 438 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/tensorpool/tensorpool) · [官网](https://tensorpool.dev/) · 组织维护
+⭐ 439 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/tensorpool/tensorpool) · [官网](https://tensorpool.dev/) · 组织维护
 
 **通过 git 风格 CLI 提交 ML 训练任务与租用 GPU 集群**
 
@@ -45,12 +45,12 @@ TensorPool CLI 是面向机器学习开发者的命令行工具，提供 git 风
 ```mermaid
 xychart-beta
     title "tensorpool/tensorpool 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-29"]
     y-axis "stars" 436 --> 440
-    line [437, 438, 439, 438, 438]
+    line [437, 438, 439, 438, 439]
 ```
 
-2026-10-26 437 → 2026-11-28 438（+1）
+2026-10-27 437 → 2026-11-29 439（+2）
 
 
 ---

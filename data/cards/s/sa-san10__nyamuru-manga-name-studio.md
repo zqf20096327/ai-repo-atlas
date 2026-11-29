@@ -1,6 +1,6 @@
 # sa-san10/nyamuru-manga-name-studio
 
-⭐ 39 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/sa-san10/nyamuru-manga-name-studio) · [官网](https://sa-san10.github.io/nyamuru-manga-name-studio/) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/sa-san10/nyamuru-manga-name-studio) · [官网](https://sa-san10.github.io/nyamuru-manga-name-studio/) · 个人维护
 
 **与 LLM 和图像生成 AI 配合创作漫画分镜稿的开源 PWA 工作室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sa-san10/nyamuru-manga-name-studio 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-28"]
-    y-axis "stars" 33 --> 40
-    line [34, 35, 34, 38, 39, 39]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29"]
+    y-axis "stars" 33 --> 41
+    line [34, 35, 34, 38, 39, 40]
 ```
 
-2026-10-26 34 → 2026-11-28 39（+5）
+2026-10-27 34 → 2026-11-29 40（+6）
 
 
 ---

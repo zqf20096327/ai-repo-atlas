@@ -1,6 +1,6 @@
 # eugene-kamenev/Infernix-dgx-spark-gb10
 
-⭐ 22 · C++ · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
+⭐ 26 · C++ · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
 
 **面向 DGX Spark 设备的 Qwen 模型 C++/CUDA 推理引擎**
 
@@ -40,6 +40,18 @@
 > L3: **Infernix** is a high-performance, from-scratch C++20/CUDA inference engine for the Qwen3.5, Qwen3.6, Qwen3.8, and 
 > L5: > **Project Lineage & DGX Spark (`GB10`) Retune:** This project is built on the **Infernix** inference engine (which
 > L19: - **OpenAI & Anthropic APIs**: `/v1/chat/completions`, `/v1/responses`, `/v1/messages`, and `/v1/decide` with strea
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eugene-kamenev/Infernix-dgx-spark-gb10 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 21 --> 27
+    line [22, 26]
+```
+
+2026-11-28 22 → 2026-11-29 26（+4）
 
 
 ---

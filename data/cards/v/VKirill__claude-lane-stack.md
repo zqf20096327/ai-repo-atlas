@@ -1,6 +1,6 @@
 # VKirill/claude-lane-stack
 
-⭐ 125 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/VKirill/claude-lane-stack) · [官网](https://github.com/VKirill/claude-lane-stack) · 个人维护
+⭐ 125 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/VKirill/claude-lane-stack) · [官网](https://github.com/VKirill/claude-lane-stack) · 个人维护
 
 **单人使用的多 agent 编码流水线：Claude Code 任 PM 调度各厂商 CLI 写码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VKirill/claude-lane-stack 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 123 --> 126
     line [124, 125, 124, 125, 125]
 ```
 
-2026-10-26 124 → 2026-11-28 125（+1）
+2026-10-27 124 → 2026-11-29 125（+1）
 
 
 ---

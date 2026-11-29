@@ -1,6 +1,6 @@
 # AlexDo96/agentic-workstation-optimizer
 
-⭐ 5 · PowerShell · MIT · 推送 2026-11-08 · [GitHub](https://github.com/AlexDo96/agentic-workstation-optimizer) · [官网](https://github.com/AlexDo96/agentic-workstation-optimizer#readme) · 个人维护 · 中文 README
+⭐ 5 · PowerShell · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AlexDo96/agentic-workstation-optimizer) · [官网](https://github.com/AlexDo96/agentic-workstation-optimizer#readme) · 个人维护 · 中文 README
 
 **给 Windows 用户和 AI Agent 提供系统/网络/游戏性能调优的 PowerShell 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AlexDo96/agentic-workstation-optimizer 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-11-28"]
+    x-axis ["2026-11-10", "2026-11-29"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-10 5 → 2026-11-28 5（+0）
+2026-11-10 5 → 2026-11-29 5（+0）
 
 
 ---

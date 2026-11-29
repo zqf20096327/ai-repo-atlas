@@ -1,6 +1,6 @@
 # llm-jp/awesome-japanese-llm
 
-⭐ 1,449 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/llm-jp/awesome-japanese-llm) · [官网](https://llm-jp.github.io/awesome-japanese-llm) · 组织维护
+⭐ 1,449 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/llm-jp/awesome-japanese-llm) · [官网](https://llm-jp.github.io/awesome-japanese-llm) · 组织维护
 
 **日语 LLM 及评测基准的汇总清单（有志维护）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "llm-jp/awesome-japanese-llm 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28"]
+    title "llm-jp/awesome-japanese-llm 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 1441 --> 1450
-    line [1442, 1446, 1447, 1445, 1446, 1447, 1449]
+    line [1442, 1446, 1447, 1445, 1446, 1447, 1449, 1449]
 ```
 
-2026-10-26 1,442 → 2026-11-28 1,449（+7）
+2026-10-27 1,442 → 2026-11-29 1,449（+7）
 
 
 ---

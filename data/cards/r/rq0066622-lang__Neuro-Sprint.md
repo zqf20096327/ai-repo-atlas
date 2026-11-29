@@ -1,6 +1,6 @@
 # rq0066622-lang/Neuro-Sprint
 
-⭐ 55 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/rq0066622-lang/Neuro-Sprint) · 个人维护
+⭐ 55 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/rq0066622-lang/Neuro-Sprint) · 个人维护
 
 **纯前端 HTML/CSS/JS 脑力训练网页应用，含 5 个认知训练模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rq0066622-lang/Neuro-Sprint 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-10-26 55 → 2026-11-28 55（+0）
+2026-10-27 55 → 2026-11-29 55（+0）
 
 
 ---

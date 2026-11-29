@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_MiniCPM-V-4.7-1B
 
-⭐ 3 · Python · 推送 2026-10-13 · [GitHub](https://github.com/47thtechcorner/RayCodes_MiniCPM-V-4.7-1B) · [官网](https://youtu.be/SQg5L6f50Bs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 MiniCPM-V 4.7 1B 的离线多模态图像分析工具**
 

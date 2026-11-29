@@ -41,6 +41,18 @@
 > L26: Schnäppli turns that into a structured search (products, sensible alternatives with a reason for each, exclusions, 
 > L32: 3. **Analyses** the rest with your AI provider: what the item really is, its condition, what's included, red flags,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DuarteSantos8/schnaeppli 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `150fec3bc06a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # adamd1985/articles_materials
 
-⭐ 116 · Jupyter Notebook · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/adamd1985/articles_materials) · [官网](https://medium.com/@adamdarmanin) · 个人维护
+⭐ 116 · Jupyter Notebook · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/adamd1985/articles_materials) · [官网](https://medium.com/@adamdarmanin) · 个人维护
 
 **金融工程与量化交易相关的文章代码合集（notebook/脚本）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "adamd1985/articles_materials 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-28"]
+    x-axis ["2026-10-28", "2026-11-29"]
     y-axis "stars" 115 --> 117
     line [116, 116]
 ```
 
-2026-10-28 116 → 2026-11-28 116（+0）
+2026-10-28 116 → 2026-11-29 116（+0）
 
 
 ---

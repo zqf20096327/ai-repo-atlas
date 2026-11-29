@@ -1,6 +1,6 @@
 # FrigateCaptain/ElucidatingYourLLM
 
-⭐ 14 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/FrigateCaptain/ElucidatingYourLLM) · 个人维护
+⭐ 14 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FrigateCaptain/ElucidatingYourLLM) · 个人维护
 
 **给 Cursor/Claude Code/OpenClaw 的 AI 助手规则集，减少幻觉与失控行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FrigateCaptain/ElucidatingYourLLM 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-26 14 → 2026-11-28 14（+0）
+2026-10-27 14 → 2026-11-29 14（+0）
 
 
 ---

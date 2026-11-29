@@ -1,6 +1,6 @@
 # wb14123/seq2seq-couplet
 
-⭐ 5,474 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/wb14123/seq2seq-couplet) · [官网](https://ai.binwang.me/couplet) · 个人维护 · 中文 README
+⭐ 5,473 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/wb14123/seq2seq-couplet) · [官网](https://ai.binwang.me/couplet) · 个人维护 · 中文 README
 
 **用 seq2seq 深度学习模型生成对联的项目**
 
@@ -40,6 +40,18 @@
 > L1: This is a project use seq2seq model to play couplets (对对联)。 This project is written with Tensorflow. You can try the
 > L19: Open `couplet.py` and config the file locations and hyperparams. Then run `python couplet.py` to train the model. Y
 > L29: Open `server.py` and config the `vocab_file` and `model_dir` params. Then run `python server.py` will start a web s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wb14123/seq2seq-couplet 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 5472 --> 5475
+    line [5474, 5473]
+```
+
+2026-11-28 5,474 → 2026-11-29 5,473（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kirinonakar/Novelgen
 
-⭐ 41 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kirinonakar/Novelgen) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kirinonakar/Novelgen) · 个人维护
 
 **面向读者的桌面端 AI 小说生成器：从创意自动产出完整小说**
 
@@ -46,12 +46,12 @@ Rust/Tauri 桌面应用，面向想读到自己设想小说但缺乏时间或写
 ```mermaid
 xychart-beta
     title "kirinonakar/Novelgen 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 38 --> 42
     line [39, 40, 39, 40, 41, 41]
 ```
 
-2026-10-26 39 → 2026-11-28 41（+2）
+2026-10-27 39 → 2026-11-29 41（+2）
 
 
 ---

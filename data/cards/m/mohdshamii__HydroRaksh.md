@@ -1,6 +1,6 @@
 # mohdshamii/HydroRaksh
 
-⭐ 13 · Python · 推送 2026-11-12 · [GitHub](https://github.com/mohdshamii/HydroRaksh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度的 AI 地下水智能与水资源决策支持平台**
 

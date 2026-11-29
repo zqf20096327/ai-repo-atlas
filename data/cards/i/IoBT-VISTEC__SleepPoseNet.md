@@ -1,6 +1,6 @@
 # IoBT-VISTEC/SleepPoseNet
 
-⭐ 26 · Jupyter Notebook · 推送 2025-12-02 · [GitHub](https://github.com/IoBT-VISTEC/SleepPoseNet) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **UWB 雷达睡眠体位转换识别研究数据集与论文配套仓库**
 

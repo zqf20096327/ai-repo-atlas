@@ -1,10 +1,10 @@
 # opensec-git/Pi-Bolt
 
-⭐ 874 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
+⭐ 876 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
 
-**Pi 编码 agent 的 AOT 原生编译发行版，无需 Node/Bun**
+**将 Pi 编码 agent 预编译为单一原生可执行文件，供开发者快速启动**
 
-将 Pi 编码 agent 预先编译为单一原生可执行文件，保留 Pi 的命令、会话、设置、providers 与扩展兼容性，启动时无需解析或 JIT 编译。README 给出与 Node 24 及 Bun 版 Pi 的启动耗时、CPU 与内存对比数据。提供 curl/PowerShell 安装脚本、Homebrew、Scoop、mise、npm、AUR 等安装途径，支持 Linux x86-64/ARM64、macOS Apple silicon、Windows x64 与 Termux。重负载扩展可切换 JIT 构建，或用 `pi-bolt compile` 将插件编译进可执行文件。
+Pi-Bolt 把 Pi 编码 agent 在构建时编译为机器码，发布为覆盖 Linux x86-64/ARM64、macOS（Apple silicon）、Windows x64 与 Android（Termux）的单一可执行文件，运行无需 Node.js、Bun 或 npm。与 Node/Bun 上的 Pi 使用相同命令、会话、设置、providers 与扩展，配置复用 ~/.pi/agent；通过 pi-bolt compile 可把常用扩展编译进可执行文件，重负载扩展可切换 JIT 构建变体。支持 curl/PowerShell 脚本、Homebrew、Scoop、mise、npm、AUR 等安装途径，并可通过 --acp 接入 Zed/JetBrains/VS Code/Neovim 编辑器、通过 --mcp 作为 MCP server 供其他 agent 调用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一原生可执行文件，运行无需 Node.js、Bun 或 npm
-- 与 Pi 共享 `~/.pi/agent` 配置，扩展原样可用
-- 可通过 `--acp` 接入 Zed/JetBrains/VS Code 等 ACP 编辑器，通过 `--mcp` 作为 MCP 服务器
-- 提供 JIT 变体与 `pi-bolt compile` 编译插件机制
+- 单一原生可执行文件，无需 Node.js/Bun/npm 运行环境
+- 与 Pi 共用命令、会话、设置、providers 与扩展，配置在 ~/.pi/agent
+- --acp 接入 Zed、JetBrains、VS Code、Neovim 等编辑器 agent 面板；--mcp 作为 MCP server
+- pi-bolt compile 将扩展编译进可执行文件；提供 JIT 变体支持 bun:ffi 重负载插件
 
 ## 适用场景
 
-- 在无 Node.js 环境的机器上运行 Pi 编码 agent
-- 在 Android Termux 中使用编码 agent
-- 把编码 agent 作为 MCP 服务器交给其他 agent 调用
-- 在编辑器 agent 面板中使用 Pi 配置与扩展
+- 在无 Node 环境的机器上直接运行 Pi 编码 agent
+- 在 Termux 的 Android 设备上使用编码 agent
+- 在 Zed/JetBrains/VS Code 等编辑器中运行 agent 面板
+- 让 Claude Code 等其他 agent 通过 MCP 调用 Pi-Bolt 执行任务
 
 ## 场景标签
 
@@ -39,21 +39,20 @@
 ## 证据(README 行号)
 
 > L7:  The Pi coding agent, compiled ahead of time to native code.
-> L36: Pi-Bolt is the Pi you already use, with the same commands, sessions, settings, providers and extensions, but every 
-> L60: - **The same Pi:** same commands, sessions, settings and providers; every Pi extension works unchanged.
+> L194: - **Editors:** `pi-bolt --acp` runs Pi-Bolt in the agent panel of Zed, JetBrains IDEs, VS Code, Neovim and other
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "opensec-git/Pi-Bolt 星数(近 25 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 498 --> 908
-    line [568, 603, 627, 642, 654, 668, 678, 684, 532, 764, 789, 803, 814, 820, 827, 834, 841, 849, 851, 856, 860, 863, 869, 871, 874]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 498 --> 910
+    line [603, 627, 642, 654, 668, 678, 684, 532, 764, 789, 803, 814, 820, 827, 834, 841, 849, 851, 856, 860, 863, 869, 871, 874, 876]
 ```
 
-2026-10-26 568 → 2026-11-28 874（+306）
+2026-10-27 603 → 2026-11-29 876（+273）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b9d21fc77d78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `85feaf3b9baf` · [字段定义](../../DATASET.md)*

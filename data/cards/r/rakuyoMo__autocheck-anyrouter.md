@@ -1,6 +1,6 @@
 # rakuyoMo/autocheck-anyrouter
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/rakuyoMo/autocheck-anyrouter) · [官网](https://anyrouter.top/register?aff=sL91) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/rakuyoMo/autocheck-anyrouter) · [官网](https://anyrouter.top/register?aff=sL91) · 个人维护 · 中文 README
 
 **GitHub Actions 定时自动签到工具：面向 Claude Code API 中转站（多账号）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rakuyoMo/autocheck-anyrouter 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    line [33, 34, 33]
 ```
 
-2026-10-26 33 → 2026-11-28 34（+1）
+2026-10-27 33 → 2026-11-29 33（+0）
 
 
 ---

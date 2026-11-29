@@ -1,6 +1,6 @@
 # Clare-Nie/MemOnce
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Clare-Nie/MemOnce) · [官网](https://clare-nie.github.io/MemOnce/) · 个人维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Clare-Nie/MemOnce) · [官网](https://clare-nie.github.io/MemOnce/) · 个人维护
 
 **面向研究者的长上下文记忆架构：单次检索的紧凑全局记忆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Clare-Nie/MemOnce 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 3 --> 41
-    line [6, 8, 10, 19, 29, 31, 38]
+    title "Clare-Nie/MemOnce 星数(近 8 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 43
+    line [6, 8, 10, 19, 29, 31, 38, 40]
 ```
 
-2026-11-13 6 → 2026-11-28 38（+32）
+2026-11-13 6 → 2026-11-29 40（+34）
 
 
 ---

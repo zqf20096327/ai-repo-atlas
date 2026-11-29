@@ -1,6 +1,6 @@
 # NVIDIA/nurec-skills
 
-⭐ 51 · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/NVIDIA/nurec-skills) · 组织维护
+⭐ 52 · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/NVIDIA/nurec-skills) · 组织维护
 
 **教 AI agent 驱动 NVIDIA 神经重建流水线的技能文件仓库**
 
@@ -47,12 +47,12 @@ NVIDIA 维护的 agent 技能（skills）仓库：6 个 SKILL.md 格式的薄协
 ```mermaid
 xychart-beta
     title "NVIDIA/nurec-skills 星数(近 6 点)"
-    x-axis ["2026-10-25", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 48, 50, 51, 51]
+    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 47 --> 53
+    line [48, 49, 48, 50, 51, 52]
 ```
 
-2026-10-25 48 → 2026-11-28 51（+3）
+2026-10-26 48 → 2026-11-29 52（+4）
 
 
 ---

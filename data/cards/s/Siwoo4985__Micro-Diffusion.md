@@ -1,6 +1,6 @@
 # Siwoo4985/Micro-Diffusion
 
-⭐ 36 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/Siwoo4985/Micro-Diffusion) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/Siwoo4985/Micro-Diffusion) · 个人维护
 
 **约150行纯Python的离散文本扩散教学实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Siwoo4985/Micro-Diffusion 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-10-26 35 → 2026-11-28 36（+1）
+2026-10-27 35 → 2026-11-29 37（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # tinystruct/tinystruct
 
-⭐ 365 · Java · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
+⭐ 365 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/tinystruct/tinystruct) · [官网](https://tinystruct.org) · 组织维护 · 中文 README
 
 **Java Web/CLI 开发框架，供开发者构建可接入 AI 的模块化应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tinystruct/tinystruct 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-29"]
     y-axis "stars" 362 --> 367
     line [363, 364, 365, 366, 365, 365]
 ```
 
-2026-10-26 363 → 2026-11-28 365（+2）
+2026-10-27 363 → 2026-11-29 365（+2）
 
 
 ---

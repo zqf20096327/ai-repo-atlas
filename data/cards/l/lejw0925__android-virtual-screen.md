@@ -1,6 +1,6 @@
 # lejw0925/android-virtual-screen
 
-⭐ 42 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/lejw0925/android-virtual-screen) · 个人维护 · 中文 README
+⭐ 43 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/lejw0925/android-virtual-screen) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 Android 独立虚拟屏与认证 MCP 控制服务**
 
@@ -45,13 +45,13 @@ Android 应用：为本机 AI Agent 创建独立虚拟显示，Agent 可在虚�
 
 ```mermaid
 xychart-beta
-    title "lejw0925/android-virtual-screen 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 13 --> 44
-    line [17, 20, 22, 23, 28, 31, 15, 37, 38, 39, 40, 42, 42]
+    title "lejw0925/android-virtual-screen 星数(近 12 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 13 --> 45
+    line [20, 22, 23, 28, 31, 15, 37, 38, 39, 40, 42, 43]
 ```
 
-2026-10-26 17 → 2026-11-28 42（+25）
+2026-10-27 20 → 2026-11-29 43（+23）
 
 
 ---

@@ -1,6 +1,6 @@
 # khushitheonexai-cloud/events-tracker
 
-⭐ 18 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/khushitheonexai-cloud/events-tracker) · 个人维护
+⭐ 209 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/khushitheonexai-cloud/events-tracker) · 个人维护
 
 **团队活动日历平台，含 AI 化的 Telegram 事件录入与问答**
 
@@ -40,6 +40,18 @@
 
 > L7: Events Tracker is a unified team calendar and tracking workspace built for events, talks, and forums of every scale.
 > L28: **🤖 Intelligent event intake** — Forward an invite, PDF, or poster to the Telegram bot and watch it become a struct
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khushitheonexai-cloud/events-tracker 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 228
+    line [18, 209]
+```
+
+2026-11-28 18 → 2026-11-29 209（+191）
 
 
 ---

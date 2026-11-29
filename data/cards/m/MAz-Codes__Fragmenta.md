@@ -1,6 +1,6 @@
 # MAz-Codes/Fragmenta
 
-⭐ 71 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
+⭐ 71 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
 
 **面向音乐人的开源文本生成音频桌面应用：数据集、LoRA 训练到现场演奏**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MAz-Codes/Fragmenta 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-11", "2026-11-19", "2026-11-28"]
+    title "MAz-Codes/Fragmenta 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-19", "2026-11-28", "2026-11-29"]
     y-axis "stars" 67 --> 72
-    line [68, 69, 70, 71]
+    line [68, 69, 70, 71, 71]
 ```
 
-2026-10-26 68 → 2026-11-28 71（+3）
+2026-10-27 68 → 2026-11-29 71（+3）
 
 
 ---

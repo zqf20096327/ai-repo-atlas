@@ -1,6 +1,6 @@
 # Hrutin-Suriya-Kotni/until-hired
 
-⭐ 3 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Hrutin-Suriya-Kotni/until-hired) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Hrutin-Suriya-Kotni/until-hired) · 个人维护
 
 **求职全流程 AI 教练 Agent Skills：从摸底到入职跟踪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hrutin-Suriya-Kotni/until-hired 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-11-28"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-18", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-18 3 → 2026-11-28 3（+0）
+2026-11-18 3 → 2026-11-29 4（+1）
 
 
 ---

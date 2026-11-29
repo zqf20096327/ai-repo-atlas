@@ -1,6 +1,6 @@
 # Ikalus1988/MisakaNet
 
-⭐ 567 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护
+⭐ 567 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护
 
 **面向 AI 编码代理的 git 化失败教训记忆库，经 MCP 检索**
 
@@ -40,6 +40,18 @@ MisakaNet 是为 AI 编码代理提供的失败恢复知识层：每条教训是
 > L13: > MisakaNet is where that payment is kept: a git-backed **failure memory**. Every lesson is a Markdown
 > L51: Every lesson is a Markdown file: reviewed like code, graded by evidence, retrieved with BM25 over the
 > L58: |**Lessons**|failure-recovery knowledge base, open and auditable under `lessons/`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ikalus1988/MisakaNet 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 566 --> 568
+    line [567, 567]
+```
+
+2026-11-28 567 → 2026-11-29 567（+0）
 
 
 ---

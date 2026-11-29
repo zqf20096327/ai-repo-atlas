@@ -1,6 +1,6 @@
 # caru-ini/modal-comfyui
 
-⭐ 56 · Python · 推送 2026-10-31 · [GitHub](https://github.com/caru-ini/modal-comfyui) · 个人维护
+⭐ 57 · Python · 推送 2026-10-31 · [GitHub](https://github.com/caru-ini/modal-comfyui) · 个人维护
 
 **在 Modal 云上部署 ComfyUI 的脚手架：自动扩缩容与模型管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caru-ini/modal-comfyui 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56, 56]
+    x-axis ["2026-10-27", "2026-11-14", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 52 --> 58
+    line [53, 54, 55, 56, 57]
 ```
 
-2026-10-26 53 → 2026-11-28 56（+3）
+2026-10-27 53 → 2026-11-29 57（+4）
 
 
 ---

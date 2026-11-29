@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "lalaland-ai/lala-companion 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-11", "2026-11-28"]
-    y-axis "stars" 41 --> 45
-    line [44, 43, 42, 42]
+    title "lalaland-ai/lala-companion 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-11", "2026-11-29"]
+    y-axis "stars" 41 --> 44
+    line [43, 42, 42]
 ```
 
-2026-10-26 44 → 2026-11-28 42（-2）
+2026-10-27 43 → 2026-11-29 42（-1）
 
 
 ---

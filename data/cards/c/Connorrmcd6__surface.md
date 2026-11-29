@@ -1,6 +1,6 @@
 # Connorrmcd6/surface
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/Connorrmcd6/surface) · [官网](https://surface.gradientdev.xyz) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Connorrmcd6/surface) · [官网](https://surface.gradientdev.xyz) · 个人维护
 
 **文档新鲜度守门工具：代码逻辑变更时强制人工重确认文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Connorrmcd6/surface 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-10-26 28 → 2026-11-28 28（+0）
+2026-10-27 28 → 2026-11-29 28（+0）
 
 
 ---

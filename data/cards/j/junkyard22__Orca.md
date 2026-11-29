@@ -44,13 +44,13 @@ TypeScript/Node.js monorepo，面向 Windows 的多角色 AI 编排运行时：B
 
 ```mermaid
 xychart-beta
-    title "junkyard22/Orca 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    title "junkyard22/Orca 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43]
+    line [41, 42, 43, 43]
 ```
 
-2026-10-26 41 → 2026-11-28 43（+2）
+2026-10-27 41 → 2026-11-29 43（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # itsabhijithhere/zone-playground
 
-⭐ 3 · JavaScript · 推送 2026-11-24 · [GitHub](https://github.com/itsabhijithhere/zone-playground) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 zOne 开发流程的 Claude Code 插件集：规划构建、测试、Azure DevOps 与工时**
 

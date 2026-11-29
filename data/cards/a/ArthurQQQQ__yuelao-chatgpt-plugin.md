@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArthurQQQQ/yuelao-chatgpt-plugin 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-11-28"]
+    x-axis ["2026-11-21", "2026-11-29"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-21 5 → 2026-11-28 5（+0）
+2026-11-21 5 → 2026-11-29 5（+0）
 
 
 ---

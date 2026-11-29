@@ -1,6 +1,6 @@
 # oxide-lab/Oxide-Lab
 
-⭐ 119 · Rust · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/oxide-lab/Oxide-Lab) · [官网](https://oxidelab.tech) · 个人维护
+⭐ 120 · Rust · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/oxide-lab/Oxide-Lab) · [官网](https://oxidelab.tech) · 个人维护
 
 **本地运行 LLM 的私有桌面聊天应用，数据不出本机**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oxide-lab/Oxide-Lab 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-28"]
-    y-axis "stars" 115 --> 120
-    line [116, 117, 118, 119, 119]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-29"]
+    y-axis "stars" 115 --> 121
+    line [116, 117, 118, 119, 120]
 ```
 
-2026-10-26 116 → 2026-11-28 119（+3）
+2026-10-27 116 → 2026-11-29 120（+4）
 
 
 ---

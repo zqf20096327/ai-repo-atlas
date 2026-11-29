@@ -1,6 +1,6 @@
 # No-Country-simulation/G10-BRASIL-equipo-26
 
-⭐ 6 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/No-Country-simulation/G10-BRASIL-equipo-26) · [官网](https://mentoria-tech.streamlit.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把技术文档转成个性化学习材料的 RAG 教育平台**
 
@@ -11,7 +11,7 @@ Hackathon ONE G10 的参赛项目：接收 PDF/Markdown/TXT 技术文档，通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # nicepkg/ai-workflow
 
-⭐ 296 · HTML · MIT · 推送 2026-01-20 · [GitHub](https://github.com/nicepkg/ai-workflow) · [官网](https://ai-workflow.xiaominglab.com/) · 组织维护 · 中文 README
+⭐ 297 · HTML · MIT · 推送 2026-01-20 · [GitHub](https://github.com/nicepkg/ai-workflow) · [官网](https://ai-workflow.xiaominglab.com/) · 组织维护 · 中文 README
 
 **面向 14+ AI 编码工具的 170+ 预置技能合集，一条命令加载领域专长**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicepkg/ai-workflow 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 287 --> 297
-    line [288, 291, 292, 294, 295, 296, 296]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 287 --> 298
+    line [288, 291, 292, 294, 295, 296, 297]
 ```
 
-2026-10-26 288 → 2026-11-28 296（+8）
+2026-10-27 288 → 2026-11-29 297（+9）
 
 
 ---

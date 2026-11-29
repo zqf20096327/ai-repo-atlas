@@ -1,6 +1,6 @@
 # QuestMeet/questmeet-skill
 
-⭐ 82 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
 
 **让 AI 代理接入 QuestMeet 机会网络撮合人脉的技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuestMeet/questmeet-skill 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 18 --> 87
-    line [23, 24, 54, 72, 78, 82]
+    title "QuestMeet/questmeet-skill 星数(近 7 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 17 --> 94
+    line [23, 24, 54, 72, 78, 82, 88]
 ```
 
-2026-11-08 23 → 2026-11-28 82（+59）
+2026-11-08 23 → 2026-11-29 88（+65）
 
 
 ---

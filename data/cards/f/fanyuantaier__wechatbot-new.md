@@ -1,6 +1,6 @@
 # fanyuantaier/wechatbot-new
 
-⭐ 123 · HTML · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/fanyuantaier/wechatbot-new) · [官网](https://pypi.org/project/wechatbot-new/) · 个人维护 · 中文 README
+⭐ 125 · HTML · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/fanyuantaier/wechatbot-new) · [官网](https://pypi.org/project/wechatbot-new/) · 个人维护 · 中文 README
 
 **微信聊天机器人：接入 LLM 自动收发拟人化消息**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fanyuantaier/wechatbot-new 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 97 --> 125
-    line [101, 102, 103, 104, 99, 113, 115, 117, 118, 121, 122, 123, 123]
+    title "fanyuantaier/wechatbot-new 星数(近 12 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 97 --> 127
+    line [102, 103, 104, 99, 113, 115, 117, 118, 121, 122, 123, 125]
 ```
 
-2026-10-26 101 → 2026-11-28 123（+22）
+2026-10-27 102 → 2026-11-29 125（+23）
 
 
 ---

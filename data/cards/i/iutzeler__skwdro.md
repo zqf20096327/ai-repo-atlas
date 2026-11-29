@@ -45,12 +45,12 @@ skwdro 是一个 Python 包，提供大量估计器的 WDRO（Wasserstein 分布
 ```mermaid
 xychart-beta
     title "iutzeler/skwdro 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-26 25 → 2026-11-28 25（+0）
+2026-10-27 25 → 2026-11-29 25（+0）
 
 
 ---

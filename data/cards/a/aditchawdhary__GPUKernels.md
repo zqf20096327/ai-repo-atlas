@@ -1,6 +1,6 @@
 # aditchawdhary/GPUKernels
 
-⭐ 10 · Cuda · 推送 2026-11-27 · [GitHub](https://github.com/aditchawdhary/GPUKernels) · 个人维护
+⭐ 11 · Cuda · 推送 2026-11-27 · [GitHub](https://github.com/aditchawdhary/GPUKernels) · 个人维护
 
 **CUDA C++ GPU 内核学习实现集：覆盖注意力/GEMM/卷积**
 
@@ -37,6 +37,18 @@
 ## 证据(README 行号)
 
 > L40: ## Matrix Multiplication
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aditchawdhary/GPUKernels 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-11-28 10 → 2026-11-29 11（+1）
 
 
 ---

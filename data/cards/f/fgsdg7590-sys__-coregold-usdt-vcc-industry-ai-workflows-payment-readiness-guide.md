@@ -1,6 +1,6 @@
 # fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide
 
-⭐ 41 · 推送 2026-11-24 · [GitHub](https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 59 · 推送 2026-11-24 · [GitHub](https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者订阅海外 AI 服务的 CoreGold 虚拟卡开通指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 11 --> 43
-    line [13, 28, 41]
+    title "fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 63
+    line [13, 28, 41, 59]
 ```
 
-2026-11-26 13 → 2026-11-28 41（+28）
+2026-11-26 13 → 2026-11-29 59（+46）
 
 
 ---

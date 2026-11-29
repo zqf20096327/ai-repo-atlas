@@ -45,12 +45,12 @@ GitHub Action，供用户在 CI 工作流中向 GitHub Models 发送提示词并
 ```mermaid
 xychart-beta
     title "v-fidelusaleksander/prompt-action 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-12", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-12", "2026-11-29"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-26 12 → 2026-11-28 13（+1）
+2026-10-27 12 → 2026-11-29 13（+1）
 
 
 ---

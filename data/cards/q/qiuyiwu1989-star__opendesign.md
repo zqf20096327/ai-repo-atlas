@@ -1,6 +1,6 @@
 # qiuyiwu1989-star/opendesign
 
-⭐ 74 · JavaScript · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/qiuyiwu1989-star/opendesign) · [官网](https://opendesign.cc) · 个人维护 · 中文 README
+⭐ 75 · JavaScript · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/qiuyiwu1989-star/opendesign) · [官网](https://opendesign.cc) · 个人维护 · 中文 README
 
 **从真实网站提取设计系统，经 MCP 供 AI 编程 Agent 使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qiuyiwu1989-star/opendesign 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-10-26 74 → 2026-11-28 74（+0）
+2026-10-27 74 → 2026-11-29 75（+1）
 
 
 ---

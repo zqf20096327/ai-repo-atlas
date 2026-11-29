@@ -1,6 +1,6 @@
 # fightheyyy/XIAOBA
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/fightheyyy/XIAOBA) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/fightheyyy/XIAOBA) · 个人维护 · 中文 README
 
 **开源 Personal Agent：有记忆、会跟进、能执行实际任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fightheyyy/XIAOBA 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    line [16, 17, 16]
 ```
 
-2026-10-26 16 → 2026-11-28 17（+1）
+2026-10-27 16 → 2026-11-29 16（+0）
 
 
 ---

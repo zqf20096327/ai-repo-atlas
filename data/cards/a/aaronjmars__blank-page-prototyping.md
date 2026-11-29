@@ -1,6 +1,6 @@
 # aaronjmars/blank-page-prototyping
 
-⭐ 11 · JavaScript · 推送 2026-11-05 · [GitHub](https://github.com/aaronjmars/blank-page-prototyping) · 个人维护
+⭐ 11 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/aaronjmars/blank-page-prototyping) · 个人维护
 
 **拍照上传手绘页面草图，GPT-4o 生成 HTML 原型**
 
@@ -45,12 +45,12 @@ Next.js 应用：通过手机或摄像头拍摄手绘/打印的页面草图，�
 ```mermaid
 xychart-beta
     title "aaronjmars/blank-page-prototyping 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 11（+0）
 
 
 ---

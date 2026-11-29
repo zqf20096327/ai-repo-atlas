@@ -1,6 +1,6 @@
 # BlackMixture/Mix-Studio
 
-⭐ 307 · JavaScript · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/BlackMixture/Mix-Studio) · [官网](https://blackmixture.com) · 个人维护
+⭐ 306 · JavaScript · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/BlackMixture/Mix-Studio) · [官网](https://blackmixture.com) · 个人维护
 
 **基于 ComfyUI 的本地 AI 图像/视频生成工作台**
 
@@ -44,13 +44,13 @@ Mix Studio 是运行在本地浏览器中的 Web 界面，构建并提交 ComfyU
 
 ```mermaid
 xychart-beta
-    title "BlackMixture/Mix-Studio 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-28"]
+    title "BlackMixture/Mix-Studio 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-25", "2026-11-29"]
     y-axis "stars" 299 --> 308
-    line [300, 301, 302, 300, 304, 303, 304, 305, 306, 307, 307]
+    line [301, 302, 300, 304, 303, 304, 305, 306, 307, 306]
 ```
 
-2026-10-26 300 → 2026-11-28 307（+7）
+2026-10-27 301 → 2026-11-29 306（+5）
 
 
 ---

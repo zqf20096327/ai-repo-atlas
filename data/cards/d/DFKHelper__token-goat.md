@@ -1,6 +1,6 @@
 # DFKHelper/token-goat
 
-⭐ 149 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/DFKHelper/token-goat) · [官网](https://www.npmjs.com/package/token-goat) · 个人维护
+⭐ 149 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/DFKHelper/token-goat) · [官网](https://www.npmjs.com/package/token-goat) · 个人维护
 
 **为 AI 编程工具削减 token 成本与上下文占用的 CLI 优化层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DFKHelper/token-goat 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-28"]
+    title "DFKHelper/token-goat 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-28", "2026-11-29"]
     y-axis "stars" 142 --> 150
-    line [143, 144, 145, 143, 146, 147, 148, 149]
+    line [143, 144, 145, 143, 146, 147, 148, 149, 149]
 ```
 
-2026-10-26 143 → 2026-11-28 149（+6）
+2026-10-27 143 → 2026-11-29 149（+6）
 
 
 ---

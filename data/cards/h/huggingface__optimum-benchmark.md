@@ -1,6 +1,6 @@
 # huggingface/optimum-benchmark
 
-⭐ 341 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/huggingface/optimum-benchmark) · 组织维护
+⭐ 340 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/huggingface/optimum-benchmark) · 组织维护
 
 **给 HuggingFace 生态用户做多后端推理/训练性能基准测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/optimum-benchmark 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 340 --> 343
-    line [341, 342, 341, 342, 341, 341]
+    x-axis ["2026-10-27", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 339 --> 343
+    line [341, 342, 341, 342, 341, 340]
 ```
 
-2026-10-26 341 → 2026-11-28 341（+0）
+2026-10-27 341 → 2026-11-29 340（-1）
 
 
 ---

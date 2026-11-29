@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,331 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,333 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**从零学 Python、数据科学与机器学习的教程笔记本合集**
+**面向学习者的 Python、数据科学与机器学习教程集**
 
-以 Jupyter Notebook 组织的学习资料库：Python 部分按章节覆盖基础语法、内置函数、NumPy/Pandas 等库、API 调用、设计原则、练习题、测验与面试题；机器学习部分涵盖回归、分类、聚类、神经网络、模型部署与多个端到端项目（房价预测、欺诈检测、MNIST 手写识别等）；数据科学部分包含数据探索、网页抓取与 EDA 问答。面向初学者到有经验的开发者，推荐配合 VS Code、Jupyter Notebook 或 Google Colab 使用。
+以 Jupyter Notebook 教程为主的编程学习资料仓库，内容按 Python 基础语法、内置函数、常用库、API 使用、练习题、测验与面试准备等章节组织；另含数据科学分阶材料与机器学习专题，覆盖回归、分类、聚类、神经网络、模型部署及十余个端到端实战项目（房价预测、欺诈检测、手写数字识别等）。面向初学者、数据爱好者和有一定经验的开发者，通过 Google Colab 或本地 Jupyter 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 9 章 Python 教程：基础语法到设计原则与面试准备
-- 机器学习路线图与 10 余个端到端实战项目
-- 数据科学分 6 级递进教程及 25 道数据分析问答
-- 支持通过 Google Colab 云端运行笔记本
+- Python 语法、内置函数、库与 API 使用的分章教程（ipynb 格式）
+- 数据科学 Level 0-5 分阶材料与 25 道数据分析问答
+- 机器学习专题含回归/分类/聚类/神经网络与 MLOps 内容
+- 十余个端到端 ML 项目：MNIST、欺诈检测、推荐系统等
 
 ## 适用场景
 
-- 我想从零开始系统学习 Python 基础语法
-- 我需要练习机器学习项目来准备面试或求职
-- 我想在浏览器里用 Colab 直接运行教程笔记本
+- 从零开始学习 Python 基础语法和常用库
+- 准备 Python 编程面试（题库与解答）
+- 按分阶路径入门数据科学与机器学习
+- 在 Google Colab 中直接运行教程笔记本
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
+> L32: Welcome to a treasure trove of Python programming expertise, Data Science mastery, and essential survival skills fo
 > L130: #### 4. Machine Learning Materials
-> L162: * **Novices** - Explore the fundamentals of Python programming.
+> L168: * **Python Proficiency** - Elevate your Python skills from beginner to advanced levels with my curated tutorials, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Tanu-N-Prabhu/Python 星数(近 21 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 2307 --> 2333
-    line [2309, 2311, 2312, 2313, 2312, 2314, 2315, 2310, 2323, 2324, 2325, 2324, 2325, 2326, 2327, 2326, 2327, 2328, 2331, 2330, 2331]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2308 --> 2335
+    line [2311, 2312, 2313, 2312, 2314, 2315, 2310, 2323, 2324, 2325, 2324, 2325, 2326, 2327, 2326, 2327, 2328, 2331, 2330, 2331, 2333]
 ```
 
-2026-10-26 2,309 → 2026-11-28 2,331（+22）
+2026-10-27 2,311 → 2026-11-29 2,333（+22）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e37e82804899` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `deb3b8aed565` · [字段定义](../../DATASET.md)*

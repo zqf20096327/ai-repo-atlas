@@ -1,6 +1,6 @@
 # CipherNoct/douyin-cli
 
-⭐ 317 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/CipherNoct/douyin-cli) · 个人维护 · 中文 README
+⭐ 318 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/CipherNoct/douyin-cli) · 个人维护 · 中文 README
 
 **给抖音账号运营者的评论管理 CLI：抓评论并用 AI 生成回复**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CipherNoct/douyin-cli 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 305 --> 318
-    line [306, 307, 309, 310, 312, 314, 317]
+    title "CipherNoct/douyin-cli 星数(近 8 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 305 --> 319
+    line [306, 307, 309, 310, 312, 314, 317, 318]
 ```
 
-2026-11-19 306 → 2026-11-28 317（+11）
+2026-11-19 306 → 2026-11-29 318（+12）
 
 
 ---

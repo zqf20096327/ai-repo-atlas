@@ -1,6 +1,6 @@
 # dvdsosa/zotero-native-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/dvdsosa/zotero-native-mcp) · [官网](https://github.com/dvdsosa/zotero-native-mcp#readme) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/dvdsosa/zotero-native-mcp) · [官网](https://github.com/dvdsosa/zotero-native-mcp#readme) · 个人维护
 
 **离线读写 Zotero 10+ 文献库的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dvdsosa/zotero-native-mcp 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 9 --> 16
-    line [11, 12, 10, 13, 14, 15, 15]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 9 --> 17
+    line [11, 12, 10, 13, 14, 15, 16]
 ```
 
-2026-10-26 11 → 2026-11-28 15（+4）
+2026-10-27 11 → 2026-11-29 16（+5）
 
 
 ---

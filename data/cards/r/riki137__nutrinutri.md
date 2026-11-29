@@ -1,6 +1,6 @@
 # riki137/nutrinutri
 
-⭐ 25 · Dart · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/riki137/nutrinutri) · [官网](https://nutrinutri.popelis.sk) · 个人维护
+⭐ 26 · Dart · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/riki137/nutrinutri) · [官网](https://nutrinutri.popelis.sk) · 个人维护
 
 **开源非营利的 AI 营养追踪应用：拍照或文字记录饮食**
 
@@ -45,12 +45,12 @@ Flutter 编写的营养追踪应用，面向关注饮食与健康的个人用户
 ```mermaid
 xychart-beta
     title "riki137/nutrinutri 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 24, 25, 25]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 24, 25, 26]
 ```
 
-2026-10-26 24 → 2026-11-28 25（+1）
+2026-10-27 24 → 2026-11-29 26（+2）
 
 
 ---

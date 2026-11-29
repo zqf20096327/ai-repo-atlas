@@ -1,6 +1,6 @@
 # microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop
 
-⭐ 48 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop) · 组织维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop) · 组织维护 · 中文 README
 
 **微软 Agent Framework + Foundry 供应链实战工作坊（5 个 LAB）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop 星数(近 5 点)"
-    x-axis ["2026-10-25", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 46 --> 49
-    line [47, 48, 47, 48, 48]
+    line [47, 48, 47, 48, 47]
 ```
 
-2026-10-25 47 → 2026-11-28 48（+1）
+2026-10-26 47 → 2026-11-29 47（+0）
 
 
 ---

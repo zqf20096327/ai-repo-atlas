@@ -46,12 +46,12 @@ Super Roc 是一个针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最
 ```mermaid
 xychart-beta
     title "kingjones30/superroc 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-25 4 → 2026-11-28 5（+1）
+2026-11-25 4 → 2026-11-29 5（+1）
 
 
 ---

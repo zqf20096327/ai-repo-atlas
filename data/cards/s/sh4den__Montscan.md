@@ -1,6 +1,6 @@
 # sh4den/Montscan
 
-⭐ 457 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/sh4den/Montscan) · [官网](https://montscan.github.io) · 个人维护
+⭐ 456 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/sh4den/Montscan) · [官网](https://montscan.github.io) · 个人维护
 
 **自托管扫描文档处理器：本地视觉模型自动命名归档**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sh4den/Montscan 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-28"]
+    title "sh4den/Montscan 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29"]
     y-axis "stars" 453 --> 459
-    line [454, 456, 457, 456, 458, 457]
+    line [454, 456, 457, 456, 458, 457, 456]
 ```
 
-2026-10-26 454 → 2026-11-28 457（+3）
+2026-10-27 454 → 2026-11-29 456（+2）
 
 
 ---

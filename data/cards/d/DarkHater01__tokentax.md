@@ -1,6 +1,6 @@
 # DarkHater01/tokentax
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/DarkHater01/tokentax) · [官网](https://darkhater01.github.io/tokentax/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI agent token 浪费测量基准：tax=花费/必要，按模型×harness 排名**
 
@@ -11,7 +11,7 @@ TokenTax 是一个测量 agent token 开销中浪费比例的基准工具，核�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

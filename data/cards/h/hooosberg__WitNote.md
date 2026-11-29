@@ -1,6 +1,6 @@
 # hooosberg/WitNote
 
-⭐ 571 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://hooosberg.com/apps/witnote/) · 个人维护 · 中文 README
+⭐ 570 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://hooosberg.com/apps/witnote/) · 个人维护 · 中文 README
 
 **本地优先的 Markdown 双栏编辑器，内置轻量 AI 写作助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hooosberg/WitNote 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-25", "2026-11-28"]
+    title "hooosberg/WitNote 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-22", "2026-11-25", "2026-11-29"]
     y-axis "stars" 566 --> 572
-    line [567, 568, 567, 569, 570, 571, 570, 571, 571]
+    line [568, 567, 569, 570, 571, 570, 571, 570]
 ```
 
-2026-10-26 567 → 2026-11-28 571（+4）
+2026-10-27 568 → 2026-11-29 570（+2）
 
 
 ---

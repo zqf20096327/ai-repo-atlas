@@ -1,6 +1,6 @@
 # tomcounsell/ai
 
-⭐ 31 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/tomcounsell/ai) · [官网](https://valorengels.com) · 个人维护
+⭐ 31 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/tomcounsell/ai) · [官网](https://valorengels.com) · 个人维护
 
 **单人运行的自主 AI 雇员系统：可纠正的 agent 内核与工作流**
 
@@ -44,13 +44,13 @@ Valor 是为维护者 Tom 个人定制的 AI 员工系统：一个身份通过 T
 
 ```mermaid
 xychart-beta
-    title "tomcounsell/ai 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28"]
+    title "tomcounsell/ai 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
     y-axis "stars" 28 --> 33
-    line [29, 30, 31, 29, 32, 31, 31]
+    line [30, 31, 29, 32, 31, 31]
 ```
 
-2026-10-26 29 → 2026-11-28 31（+2）
+2026-10-27 30 → 2026-11-29 31（+1）
 
 
 ---

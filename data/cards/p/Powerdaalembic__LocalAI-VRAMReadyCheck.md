@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Powerdaalembic/LocalAI-VRAMReadyCheck 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-29"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-25 33 → 2026-11-28 33（+0）
+2026-11-25 33 → 2026-11-29 33（+0）
 
 
 ---

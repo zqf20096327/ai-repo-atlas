@@ -1,10 +1,10 @@
 # tugcantopaloglu/godot-mcp
 
-⭐ 528 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/tugcantopaloglu/godot-mcp) · 个人维护
+⭐ 530 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tugcantopaloglu/godot-mcp) · 个人维护
 
-**让 AI 助手全面控制 Godot 引擎的 MCP 服务器（157 个工具）**
+**让 AI 助手全面控制 Godot 引擎的 MCP 服务器**
 
-基于 Model Context Protocol 的服务器，向 AI 助手开放 Godot 4.x 引擎的完整控制能力：157 个工具覆盖运行时代码执行（game_eval）、节点属性读写与内省、信号管理、动画/物理/音频/3D 渲染操作、无头场景文件编辑、GDScript 语法诊断、项目创建与导出、网络与输入模拟等。支持 C#/.NET 项目脚手架与脚本生成。要求 Godot 4.4 及以上，在 Godot 4.7 测试。由原 20 工具的 godot-mcp fork 扩展而来。
+一个 Model Context Protocol 服务器，向 AI 助手暴露 159 个工具，覆盖 Godot 4.x 的场景操作、运行时代码执行（game_eval 支持 await）、节点属性/信号读写、动画、物理、音频、网络、2D/3D 渲染与文件 I/O 等；支持 GDScript 语法/类型校验和 .NET/C# 项目脚手架与脚本生成。由原 godot-mcp（20 个工具）扩展而来，要求 Godot 4.4+，测试于 Godot 4.7。提供无头场景操作与无头导出构建（可接 CI/CD）。
 
 ## 筛选速览
 
@@ -12,46 +12,48 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 157 个工具：运行时代码执行、节点内省、场景文件无头编辑
-- GDScript 语法/类型诊断（validate_script，批量校验 git 变更文件）
-- C#/.NET 项目脚手架与 C# 脚本生成（csproj SDK 版本匹配 Godot）
-- 物理/动画/音频/3D 渲染/网络/输入模拟等引擎子系统运行时控制
+- 159 个工具覆盖引擎运行时与无头操作两类路径
+- game_eval 在运行中的游戏里执行任意 GDScript 并返回值
+- validate_script/validate_scripts 无头校验 GDScript 语法与类型错误
+- create_project 支持 dotnet:true 生成 .NET/C# 项目脚手架
 
 ## 适用场景
 
-- 让 AI 助手驱动 Godot 进行游戏开发与调试
-- Agent 编辑代码后无头校验 GDScript 语法与类型错误
-- 通过 AI 运行时操控节点、信号与场景结构进行自动化测试
+- 让 Claude Code / Cursor 等 AI 助手直接操作 Godot 工程与场景
+- AI 代理在运行中的游戏里读写节点属性、连接信号、模拟输入做测试
+- 无头批校验 git 变更的 GDScript 文件
+- 无头触发项目导出构建并接入 CI/CD
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A comprehensive Model Context Protocol (MCP) server that gives AI assistants **full control** over the Godot game en
-> L3: # Godot MCP - Full Control
+> L13: The original godot-mcp provided 20 tools for basic project management and scene creation. This fork extends it to *
+> L29: - **Correctness and robustness fixes** across the headless scene operations and the runtime interaction server (res
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tugcantopaloglu/godot-mcp 星数(近 20 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 494 --> 531
-    line [500, 503, 504, 505, 506, 508, 497, 510, 512, 513, 512, 515, 518, 519, 520, 521, 522, 525, 528, 528]
+    title "tugcantopaloglu/godot-mcp 星数(近 19 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 494 --> 533
+    line [503, 504, 505, 506, 508, 497, 510, 512, 513, 512, 515, 518, 519, 520, 521, 522, 525, 528, 530]
 ```
 
-2026-10-26 500 → 2026-11-28 528（+28）
+2026-10-27 503 → 2026-11-29 530（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `f0ee88af1e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `04adbd72fab4` · [字段定义](../../DATASET.md)*

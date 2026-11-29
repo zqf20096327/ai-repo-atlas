@@ -1,6 +1,6 @@
 # ramonsesma/live-studio
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/ramonsesma/live-studio) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/ramonsesma/live-studio) · 个人维护
 
 **Ableton Live 模块化超级扩展：144 模块 414 工具加 AI 副驾**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ramonsesma/live-studio 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 15, 18, 19, 19]
+    title "ramonsesma/live-studio 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 14 --> 21
+    line [16, 17, 15, 18, 19, 20]
 ```
 
-2026-10-26 15 → 2026-11-28 19（+4）
+2026-10-27 16 → 2026-11-29 20（+4）
 
 
 ---

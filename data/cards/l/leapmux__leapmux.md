@@ -1,6 +1,6 @@
 # leapmux/leapmux
 
-⭐ 124 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/leapmux/leapmux) · [官网](https://leapmux.dev) · 组织维护 · 中文 README
+⭐ 124 · Go · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/leapmux/leapmux) · [官网](https://leapmux.dev) · 组织维护 · 中文 README
 
 **在同一工作区运行多个 AI 编码 Agent 的多路复用器**
 
@@ -46,12 +46,12 @@ LeapMux 在一个工作区中并行运行多个编码 Agent 与 shell 终端，�
 ```mermaid
 xychart-beta
     title "leapmux/leapmux 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
     y-axis "stars" 115 --> 125
     line [116, 118, 116, 119, 120, 121, 122, 124, 124]
 ```
 
-2026-10-26 116 → 2026-11-28 124（+8）
+2026-10-27 116 → 2026-11-29 124（+8）
 
 
 ---

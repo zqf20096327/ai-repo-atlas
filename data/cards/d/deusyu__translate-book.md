@@ -1,16 +1,16 @@
 # deusyu/translate-book
 
-⭐ 2,487 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护
+⭐ 2,486 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**将整本书并行翻译为任意语言的 Agent Skill**
+**整本书并行翻译的 Agent Skill：PDF/DOCX/EPUB 译成任意语言**
 
-一个可安装到 Claude Code、Codex、Cursor、OpenClaw 等 Agent Skills 兼容代理的技能：将 PDF/DOCX/EPUB/Markdown 图书转换为 Markdown 后切块，由 8 个并行子代理各持独立上下文翻译，经 SHA-256 清单校验后合并，输出 HTML/DOCX/EPUB/PDF 多格式。支持块级断点续译与选择性重译、相邻块只读上下文、防注入的 shell 安全命令设计。依赖 Calibre 与 Pandoc，仅支持 macOS/Linux（Windows 需 WSL）。用户需自备可启动子代理的 agent 运行时。
+一个可安装到 Claude Code、Codex、Cursor、OpenClaw 等 Agent Skills 兼容 agent 的技能，将整本书按约 6000 字符分块，由 8 个并行子 agent 翻译，经 manifest SHA-256 校验后合并，输出 HTML/DOCX/EPUB/PDF 与 Markdown。支持块级断点续译、邻近块上下文消解指代、术语表敏感的重译。依赖 Calibre 与 Pandoc 做格式转换，仅支持 macOS/Linux（Windows 需 WSL）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 8 个并行子代理分块翻译，每个子代理独立上下文窗口
-- chunk 级断点续译与 run_state.json 追踪的选择性重译
-- SHA-256 清单校验防止过期或损坏输出被合并
-- 输出 HTML（浮动目录）、DOCX、EPUB、PDF 多格式
+- 8 个并行子 agent 翻译，每个块独立上下文窗口
+- 块级断点续译与 run_state.json 重译追踪
+- SHA-256 manifest 校验防止陈旧/损坏输出合并
+- 多格式输出：HTML（浮动目录）、DOCX、EPUB、PDF
 
 ## 适用场景
 
-- 把整本 PDF/EPUB 图书翻译成中文或其他语言
-- 长文档翻译中避免单会话上下文溢出与截断
-- 翻译中断后从块级别续译，无需从头重跑
+- 把整本 PDF/EPUB 书籍翻译成中文或其他语言
+- 翻译中断后从断点续译，只重译个别块
+- 为公式/表格较多的 PDF 先做布局感知预提取再翻译
 
 ## 场景标签
 
- · 领域:翻译/文档处理
+`AI 写作` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates ent
 > L7:  translate-book — a whole book, translated in parallel: split into chunks, translated by 8 parallel sub-agents, veri
-> L37: - **Agent runtime** — any agent that supports Agent Skills and can launch sub-agents from a skill (see Compatibilit
+> L20: Each chunk gets its own independent subagent with a fresh context window. This prevents context accumulation and ou
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "deusyu/translate-book 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    title "deusyu/translate-book 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2453 --> 2490
-    line [2456, 2461, 2473, 2474, 2487]
+    line [2456, 2461, 2473, 2474, 2487, 2486]
 ```
 
-2026-11-23 2,456 → 2026-11-28 2,487（+31）
+2026-11-23 2,456 → 2026-11-29 2,486（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `67a81286aca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5d3d09209992` · [字段定义](../../DATASET.md)*

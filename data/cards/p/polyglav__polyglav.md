@@ -1,6 +1,6 @@
 # polyglav/polyglav
 
-⭐ 23 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.github.io/polyglav/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.github.io/polyglav/) · 个人维护
 
 **终端里的多智能体任务编排 AI 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "polyglav/polyglav 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
+    title "polyglav/polyglav 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 10 --> 24
-    line [11, 15, 19, 20, 21, 22, 23]
+    line [11, 15, 19, 20, 21, 22, 23, 23]
 ```
 
-2026-11-20 11 → 2026-11-28 23（+12）
+2026-11-20 11 → 2026-11-29 23（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # jhkang-rsrch/rfantibody-gui
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2025-12-02 · [GitHub](https://github.com/jhkang-rsrch/rfantibody-gui) · [官网](https://jhkang-rsrch.github.io/posts/rfantibody-gui/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为结构生物学研究者提供 RFantibody 抗体设计与 AF3 预测的 Web 图形界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

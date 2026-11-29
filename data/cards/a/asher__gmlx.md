@@ -1,6 +1,6 @@
 # asher/gmlx
 
-⭐ 51 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
 
 **Apple Silicon 上运行 GGUF 模型的本地推理平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asher/gmlx 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 42 --> 52
-    line [43, 45, 46, 43, 48, 49, 50, 51]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 42 --> 53
+    line [45, 46, 43, 48, 49, 50, 51, 52]
 ```
 
-2026-10-26 43 → 2026-11-28 51（+8）
+2026-10-27 45 → 2026-11-29 52（+7）
 
 
 ---

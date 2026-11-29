@@ -1,6 +1,6 @@
 # Well-Made/ComfyUI-SHARP-Gaussian-Stereo
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
+⭐ 18 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
 
 **ComfyUI 节点：单图生成高斯泼溅并在立体查看器中检视**
 
@@ -40,6 +40,18 @@
 > L9: The package runs Apple's SHARP model on a ComfyUI image and exports the predicted scene as a `.ply` Gaussian Splat. 
 > L15: - Standalone implementation: no runtime dependency on `ComfyUI-Sharp`, `ComfyUI-GeometryPack`, `comfy-env`, or `com
 > L40: - A working ComfyUI installation with a CUDA-capable GPU and its supported PyTorch build.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Well-Made/ComfyUI-SHARP-Gaussian-Stereo 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 13 --> 19
+    line [14, 18]
+```
+
+2026-11-28 14 → 2026-11-29 18（+4）
 
 
 ---

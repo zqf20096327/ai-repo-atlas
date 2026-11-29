@@ -1,6 +1,6 @@
 # damionrashford/RivalSearchMCP
 
-⭐ 141 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/damionrashford/RivalSearchMCP) · 个人维护
+⭐ 142 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/damionrashford/RivalSearchMCP) · 个人维护
 
 **给 AI agent 用的确定性研究 MCP 服务器：聚合网络/社交/学术/新闻检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "damionrashford/RivalSearchMCP 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 133 --> 142
-    line [134, 137, 138, 140, 141, 141]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 133 --> 143
+    line [134, 137, 138, 140, 141, 142]
 ```
 
-2026-10-26 134 → 2026-11-28 141（+7）
+2026-10-27 134 → 2026-11-29 142（+8）
 
 
 ---

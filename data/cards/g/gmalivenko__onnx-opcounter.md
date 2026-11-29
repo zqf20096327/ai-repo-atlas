@@ -1,6 +1,6 @@
 # gmalivenko/onnx-opcounter
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/gmalivenko/onnx-opcounter) · 个人维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/gmalivenko/onnx-opcounter) · 个人维护
 
 **统计 ONNX 模型参数量与 MACs 的 Python 库/CLI 工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "gmalivenko/onnx-opcounter 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 93 --> 96
+    line [95, 94]
 ```
 
-2026-10-26 95 → 2026-11-28 95（+0）
+2026-10-27 95 → 2026-11-29 94（-1）
 
 
 ---

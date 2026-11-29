@@ -1,6 +1,6 @@
 # cloro-dev/web-search-api-benchmark
 
-⭐ 3 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/cloro-dev/web-search-api-benchmark) · [官网](https://cloro.dev/blog/web-search-api-benchmark/) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cloro-dev/web-search-api-benchmark) · [官网](https://cloro.dev/blog/web-search-api-benchmark/) · 组织维护
 
 **面向 AI agents 的 Web 搜索 API 基准评测：10 家 API 的准确率/成本/延迟**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cloro-dev/web-search-api-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-11-28"]
+    x-axis ["2026-11-18", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-11-28 3（+0）
+2026-11-18 3 → 2026-11-29 3（+0）
 
 
 ---

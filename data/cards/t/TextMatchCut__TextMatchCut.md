@@ -1,6 +1,6 @@
 # TextMatchCut/TextMatchCut
 
-⭐ 22 · TypeScript · GPL-3.0 · 推送 2025-12-06 · [GitHub](https://github.com/TextMatchCut/TextMatchCut) · [官网](https://textmatchcut.github.io/) · 组织维护
+⭐ 23 · TypeScript · GPL-3.0 · 推送 2025-12-06 · [GitHub](https://github.com/TextMatchCut/TextMatchCut) · [官网](https://textmatchcut.github.io/) · 组织维护
 
 **生成分词对齐混剪视频的跨平台本地桌面应用**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "TextMatchCut/TextMatchCut 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 19, 20, 21, 22]
+    title "TextMatchCut/TextMatchCut 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 19, 20, 21, 22, 23]
 ```
 
-2026-10-26 19 → 2026-11-28 22（+3）
+2026-10-27 19 → 2026-11-29 23（+4）
 
 
 ---

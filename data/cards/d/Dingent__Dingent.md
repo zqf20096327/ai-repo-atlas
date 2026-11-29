@@ -1,6 +1,6 @@
 # Dingent/Dingent
 
-⭐ 54 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Dingent/Dingent) · [官网](https://ngdc.cncb.ac.cn/dingent/) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Dingent/Dingent) · [官网](https://ngdc.cncb.ac.cn/dingent/) · 组织维护
 
 **跨平台 LLM Agent 框架：后端+前端+协作的一体化部署**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dingent/Dingent 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-28"]
+    title "Dingent/Dingent 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-28", "2026-11-29"]
     y-axis "stars" 50 --> 55
-    line [51, 52, 54]
+    line [51, 52, 54, 54]
 ```
 
-2026-10-26 51 → 2026-11-28 54（+3）
+2026-10-27 51 → 2026-11-29 54（+3）
 
 
 ---

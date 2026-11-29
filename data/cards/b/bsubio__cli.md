@@ -1,6 +1,6 @@
 # bsubio/cli
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/bsubio/cli) · [官网](https://www.bsub.io) · 组织维护
 
 **bsub.io 批处理云服务的命令行客户端：提交/查询批处理任务**
 
@@ -11,7 +11,7 @@ bsub.io 在线批处理服务的 CLI 工具：用户通过 register 命令注册
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ bsub.io 在线批处理服务的 CLI 工具：用户通过 register 命令注册
 ```mermaid
 xychart-beta
     title "bsubio/cli 星数(近 2 点)"
-    x-axis ["2026-10-19", "2026-11-21"]
+    x-axis ["2026-10-20", "2026-11-29"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-19 18 → 2026-11-21 18（+0）
+2026-10-20 18 → 2026-11-29 18（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L27: 北辰 Pi 把 Pi 的模型、会话、工具、技能、扩展、认证与原生自动压缩装进一个 Windows 桌面 Agent：界面尽量少，控制必须明确，数据必须能测，边界必须说清。
 > L39: |**本地优先 / Local first**|原生接入 Ollama、LM Studio、vLLM 和 OpenAI-compatible 本地端点，也支持 OpenAI Responses、Anthropic Messages
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuyao-zhang/beichen-pi-desktop 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-11-28 16 → 2026-11-29 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5a1f4d1b1476` · [字段定义](../../DATASET.md)*

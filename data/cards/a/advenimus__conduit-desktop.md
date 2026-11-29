@@ -1,6 +1,6 @@
 # advenimus/conduit-desktop
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
 
 **供 AI agent（Claude Code/Codex）驱动的跨平台远程连接管理器**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，管理 SSH、RDP、VNC 与 Web 会话，凭据存于本�
 ```mermaid
 xychart-beta
     title "advenimus/conduit-desktop 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-11", "2026-11-28"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-29"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-10-26 19 → 2026-11-28 21（+2）
+2026-10-27 19 → 2026-11-29 22（+3）
 
 
 ---

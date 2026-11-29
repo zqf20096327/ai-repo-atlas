@@ -1,6 +1,6 @@
 # adongwanai/adong-media-desk
 
-⭐ 9 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/adongwanai/adong-media-desk) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/adongwanai/adong-media-desk) · 个人维护 · 中文 README
 
 **给自媒体创作者的本地个人 IP 内容生产工作台**
 
@@ -41,6 +41,18 @@
 > L29: 它运行在 DeepSeek Harness（DSH）里。你可以在对话中让 Agent 搜资料、读素材、加图、改稿，看到实际工具过程，右侧同步展示内容；同一篇稿子持续共用会话。账号、文风和素材由你自己配置，稿件与设置保存在本机，模型
 > L101: 记下选题后直接点 **生成小红书图文**，无需先填写目标、观点或结构。由 DSH 原生 Agent 按任务读取独立工作区的 `CLAUDE.md`、你保存的风格和相关文档 / Skills，直接生成自然段正文，流式显示，完成后自
 > L27: **阿东IP工作台，把选题、写作、图文排版、口播视频和账号运营放进一个本地工作台。** 看到一条资讯，记成灵感；有了一个想法，直接生成稿子；再把同一篇内容做成长文、图文卡片、口播和各平台版本，接着排期、存草稿、看数据和复盘。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adongwanai/adong-media-desk 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
+```
+
+2026-11-28 9 → 2026-11-29 13（+4）
 
 
 ---

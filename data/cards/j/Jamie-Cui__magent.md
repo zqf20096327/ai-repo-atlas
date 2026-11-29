@@ -1,6 +1,6 @@
 # Jamie-Cui/magent
 
-⭐ 47 · Emacs Lisp · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Jamie-Cui/magent) · [官网](https://jamie-cui.github.io/magent/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Emacs Lisp 编写的多智能体 AI 编程助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

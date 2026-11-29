@@ -1,6 +1,6 @@
 # Antares422/dsh-design-board
 
-⭐ 3 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Antares422/dsh-design-board) · 个人维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Antares422/dsh-design-board) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供设计画布插件，按内置设计体系生成可交互页面**
 
@@ -40,6 +40,18 @@
 
 > L10: **给 DeepSeek Harness 装上一块设计画布。**
 > L18: - **165 套内置设计体系**：涵盖 Apple、Linear、Airbnb、Stripe、Notion、Vercel 等风格，每套均包含设计规范、CSS 变量表与参考组件。在右上角预览并选用后，AI 即按该规范直接出稿；未指
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Antares422/dsh-design-board 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

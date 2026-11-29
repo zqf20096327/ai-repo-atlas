@@ -1,6 +1,6 @@
 # VictorCV-DAM/ha-nexus-mcp
 
-⭐ 6 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/VictorCV-DAM/ha-nexus-mcp) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/VictorCV-DAM/ha-nexus-mcp) · 个人维护
 
 **Home Assistant 的点击即装 Agentic MCP 对话客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VictorCV-DAM/ha-nexus-mcp 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-10-26 4 → 2026-11-28 6（+2）
+2026-10-27 4 → 2026-11-29 7（+3）
 
 
 ---

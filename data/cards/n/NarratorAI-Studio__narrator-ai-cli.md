@@ -1,6 +1,6 @@
 # NarratorAI-Studio/narrator-ai-cli
 
-⭐ 147 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/NarratorAI-Studio/narrator-ai-cli) · 组织维护 · 中文 README
+⭐ 148 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/NarratorAI-Studio/narrator-ai-cli) · 组织维护 · 中文 README
 
 **电影解说视频生成平台的 CLI 客户端：一句话生成解说成片**
 
@@ -45,13 +45,13 @@ Narrator AI 平台的命令行客户端：通过自然语言指令或命令调�
 
 ```mermaid
 xychart-beta
-    title "NarratorAI-Studio/narrator-ai-cli 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28"]
+    title "NarratorAI-Studio/narrator-ai-cli 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29"]
     y-axis "stars" 143 --> 149
-    line [144, 145, 146, 144, 148, 147, 147]
+    line [145, 146, 144, 148, 147, 148]
 ```
 
-2026-10-26 144 → 2026-11-28 147（+3）
+2026-10-27 145 → 2026-11-29 148（+3）
 
 
 ---

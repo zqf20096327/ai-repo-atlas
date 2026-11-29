@@ -1,6 +1,6 @@
 # pnnl/cactus
 
-⭐ 52 · Jupyter Notebook · BSD-2-Clause · 推送 2026-04-07 · [GitHub](https://github.com/pnnl/cactus) · 组织维护
+⭐ 53 · Jupyter Notebook · BSD-2-Clause · 推送 2026-04-07 · [GitHub](https://github.com/pnnl/cactus) · 组织维护
 
 **给化学家的 LLM Agent：调用化学信息学工具回答分子问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pnnl/cactus 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-10-26 52 → 2026-11-28 52（+0）
+2026-10-27 52 → 2026-11-29 53（+1）
 
 
 ---

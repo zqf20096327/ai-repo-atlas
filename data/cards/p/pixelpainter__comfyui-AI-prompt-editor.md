@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixelpainter/comfyui-AI-prompt-editor 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-12", "2026-11-28"]
+    title "pixelpainter/comfyui-AI-prompt-editor 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-28", "2026-11-29"]
     y-axis "stars" 27 --> 31
-    line [29, 28, 29, 30]
+    line [29, 28, 29, 30, 30]
 ```
 
-2026-10-26 29 → 2026-11-28 30（+1）
+2026-10-27 29 → 2026-11-29 30（+1）
 
 
 ---

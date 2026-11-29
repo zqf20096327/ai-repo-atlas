@@ -1,6 +1,6 @@
 # vinta/pangu.js
 
-⭐ 4,863 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
+⭐ 4,864 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vinta/pangu.js) · [官网](https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd) · 个人维护 · 中文 README
 
 **为中英文/数字/符号间自动插入空格的 JS 库与 Chrome 扩展**
 
@@ -45,13 +45,13 @@ pangu.js 提供 JavaScript 库、命令行工具与 Chrome 扩展，在中日韩
 
 ```mermaid
 xychart-beta
-    title "vinta/pangu.js 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 4851 --> 4864
-    line [4854, 4853, 4854, 4856, 4852, 4861, 4862, 4861, 4860, 4861, 4863, 4863]
+    title "vinta/pangu.js 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 4851 --> 4865
+    line [4853, 4854, 4856, 4852, 4861, 4862, 4861, 4860, 4861, 4863, 4864]
 ```
 
-2026-10-26 4,854 → 2026-11-28 4,863（+9）
+2026-10-27 4,853 → 2026-11-29 4,864（+11）
 
 
 ---

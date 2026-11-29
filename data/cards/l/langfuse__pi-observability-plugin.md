@@ -1,6 +1,6 @@
 # langfuse/pi-observability-plugin
 
-⭐ 37 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/langfuse/pi-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/pi-agent) · 组织维护
+⭐ 38 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/langfuse/pi-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/pi-agent) · 组织维护
 
 **将 pi 编码 agent 会话追踪上报 Langfuse 的观测插件**
 
@@ -44,13 +44,13 @@ Langfuse 官方为 pi 编码 agent 提供的可观测性扩展：监听 Pi 生�
 
 ```mermaid
 xychart-beta
-    title "langfuse/pi-observability-plugin 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28"]
-    y-axis "stars" 20 --> 38
-    line [21, 24, 25, 26, 21, 36, 37, 37]
+    title "langfuse/pi-observability-plugin 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29"]
+    y-axis "stars" 20 --> 39
+    line [24, 25, 26, 21, 36, 37, 38]
 ```
 
-2026-10-26 21 → 2026-11-28 37（+16）
+2026-10-27 24 → 2026-11-29 38（+14）
 
 
 ---

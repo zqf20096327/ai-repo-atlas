@@ -1,6 +1,6 @@
 # agnilem/parley-astro
 
-⭐ 22 · CSS · MIT · 推送 2026-10-13 · [GitHub](https://github.com/agnilem/parley-astro) · [官网](https://parley.startfrom.co) · 组织维护
+⭐ 23 · CSS · MIT · 推送 2026-10-13 · [GitHub](https://github.com/agnilem/parley-astro) · [官网](https://parley.startfrom.co) · 组织维护
 
 **面向 AI/SaaS 初创的网站模板（Astro 与 Next.js 双版本）**
 
@@ -44,13 +44,13 @@ MIT 许可的静态网站模板，为 AI agent 与 SaaS 产品提供落地页、
 
 ```mermaid
 xychart-beta
-    title "agnilem/parley-astro 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 19, 20, 21, 22, 22]
+    title "agnilem/parley-astro 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 18 --> 24
+    line [20, 19, 20, 21, 22, 23]
 ```
 
-2026-10-26 19 → 2026-11-28 22（+3）
+2026-10-27 20 → 2026-11-29 23（+3）
 
 
 ---

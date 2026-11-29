@@ -1,6 +1,6 @@
 # axonixtools/PocketMCP
 
-⭐ 21 · Kotlin · MIT · 推送 2026-10-17 · [GitHub](https://github.com/axonixtools/PocketMCP) · 个人维护
+⭐ 22 · Kotlin · MIT · 推送 2026-10-17 · [GitHub](https://github.com/axonixtools/PocketMCP) · 个人维护
 
 **把 Android 手机变成 MCP 服务器，供 AI agent 远程调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axonixtools/PocketMCP 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 18, 19, 20, 21, 21]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 18, 19, 20, 21, 22]
 ```
 
-2026-10-26 18 → 2026-11-28 21（+3）
+2026-10-27 18 → 2026-11-29 22（+4）
 
 
 ---

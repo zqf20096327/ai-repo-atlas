@@ -1,6 +1,6 @@
 # nclabteam/FedEasy
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/nclabteam/FedEasy) · [官网](https://fedeasy.readthedocs.io/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nclabteam/FedEasy) · [官网](https://fedeasy.readthedocs.io/) · 组织维护
 
 **供科研人员的联邦学习实验框架：单机模拟多客户端训练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nclabteam/FedEasy 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # geroldmeisinger/ComfyUI-outputlists-combiner
 
-⭐ 211 · Python · GPL-3.0 · 推送 2026-09-14 · [GitHub](https://github.com/geroldmeisinger/ComfyUI-outputlists-combiner) · 个人维护
+⭐ 212 · Python · GPL-3.0 · 推送 2026-09-14 · [GitHub](https://github.com/geroldmeisinger/ComfyUI-outputlists-combiner) · 个人维护
 
 **ComfyUI 自定义节点集：从表格/JSON/文本生成输出列表与组合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geroldmeisinger/ComfyUI-outputlists-combiner 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 208 --> 212
-    line [209, 210, 211, 211]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 208 --> 213
+    line [209, 210, 211, 212]
 ```
 
-2026-10-26 209 → 2026-11-28 211（+2）
+2026-10-27 209 → 2026-11-29 212（+3）
 
 
 ---

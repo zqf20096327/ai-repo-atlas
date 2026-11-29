@@ -41,6 +41,18 @@ TradingAIHub 的 markdown 镜像清单，收录 100+ 条面向金融与交易的
 > L9: ## Use it from your AI agent
 > L11: This list is the markdown mirror of TradingAIHub. The same data is available to agents with no API key:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tradingaihub/awesome-finance-ai-tools 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1b15ed6a98fd` · [字段定义](../../DATASET.md)*

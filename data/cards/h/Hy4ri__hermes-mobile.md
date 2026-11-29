@@ -1,10 +1,10 @@
 # Hy4ri/hermes-mobile
 
-⭐ 511 · Kotlin · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Hy4ri/hermes-mobile) · [官网](https://hy4ri.github.io/hermes-mobile/) · 个人维护
+⭐ 513 · Kotlin · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Hy4ri/hermes-mobile) · [官网](https://hy4ri.github.io/hermes-mobile/) · 个人维护
 
-**Hermes Agent 的 Android 原生客户端：手机端对话与管理**
+**管理 Hermes Agent 的原生 Android 客户端应用**
 
-面向 Hermes Agent 用户的原生 Android 客户端，基于 Kotlin 与 Jetpack Compose 构建。通过 REST API 与 WebSocket 网关连接运行在主机上的 Hermes dashboard，可在手机上与 agent 聊天、管理 cron 任务、技能、插件、模型/提供商选择、查看实时日志、Kanban 任务板、会话历史与用量分析。聊天历史本地存储于 Room，通知支持内联回复。需先在可达主机上运行 dashboard 才能使用，提供 F-Droid、Obtainium 与 GitHub Release APK 三种安装途径。
+Hermes Agent 的原生 Android 伴侣应用，基于 Kotlin/Jetpack Compose 构建。通过 REST API 与 WebSocket 网关连接 Hermes dashboard，提供聊天（本地 Room 存储、内联回复通知）、cron 任务管理与完成通知、profiles/skills/plugins/toolsets 与模型/提供商选择管理、实时日志查看、看板任务、会话历史、用量分析等。要求 dashboard 运行在手机可达的主机上；支持 F-Droid、Obtainium 与 GitHub APK 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 经 REST API 与 WebSocket 网关连接 Hermes dashboard
-- 聊天历史本地存储（Room），通知支持内联回复
-- 管理技能、插件、模型选择、cron 任务与实时日志
-- 七种主题预设及 Material You 动态配色
+- 通过 REST API 与 WebSocket 网关连接 Hermes dashboard
+- 聊天历史本地 Room 存储，通知支持内联回复
+- 管理 profiles、skills、plugins、toolsets 与模型/提供商选择
+- cron 任务管理与完成通知、实时日志流与过滤
 
 ## 适用场景
 
-- 在手机上随时与自己的 Hermes Agent 对话
-- 远程管理 agent 的 cron 任务、技能与模型配置
-- 查看 agent 运行日志、MCP 服务器与连接状态
+- 在手机上与 Hermes Agent 聊天并查看会话历史
+- 远程管理 agent 的 cron 任务、技能与插件
+- 监控 agent 进程、日志与 WebSocket 连接状态
+- 管理 agent 的用量分析与订阅计费
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L2:  Native Android companion app for your Hermes AI agent.
-> L23: Hermes Mobile is a native Android app for your Hermes Agent. Chat with your agent and manage cron jobs, skills, mod
-> L25: The app connects to the Hermes dashboard over its REST API and WebSocket gateway, so the dashboard must run on a ho
+> L24: Hermes Mobile is a native Android app for your Hermes Agent. Chat with your agent and manage cron jobs, skills, mod
+> L26: The app connects to the Hermes dashboard over its REST API and WebSocket gateway, so the dashboard must run on a ho
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Hy4ri/hermes-mobile 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 311 --> 529
-    line [338, 342, 347, 348, 352, 357, 366, 375, 329, 423, 435, 445, 451, 455, 456, 463, 469, 472, 476, 482, 481, 482, 487, 491, 499, 504, 511]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 311 --> 531
+    line [342, 347, 348, 352, 357, 366, 375, 329, 423, 435, 445, 451, 455, 456, 463, 469, 472, 476, 482, 481, 482, 487, 491, 499, 504, 511, 513]
 ```
 
-2026-10-26 338 → 2026-11-28 511（+173）
+2026-10-27 342 → 2026-11-29 513（+171）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ad7503c18761` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2b268708e2f6` · [字段定义](../../DATASET.md)*

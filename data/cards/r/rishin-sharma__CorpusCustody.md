@@ -1,6 +1,6 @@
 # rishin-sharma/CorpusCustody
 
-⭐ 30 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/rishin-sharma/CorpusCustody) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/rishin-sharma/CorpusCustody) · 个人维护
 
 **训练数据许可证与来源合规门：按用途校验 SPDX 义务并拦截语料入库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rishin-sharma/CorpusCustody 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 29 --> 35
-    line [33, 34, 33, 32, 30, 30]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 27 --> 35
+    line [33, 34, 33, 32, 30, 28]
 ```
 
-2026-10-26 33 → 2026-11-28 30（-3）
+2026-10-27 33 → 2026-11-29 28（-5）
 
 
 ---

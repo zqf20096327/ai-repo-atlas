@@ -1,6 +1,6 @@
 # ilovepixelart/pi-code
 
-⭐ 41 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ilovepixelart/pi-code) · [官网](https://npmjs.com/package/pi-code) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ilovepixelart/pi-code) · [官网](https://npmjs.com/package/pi-code) · 个人维护
 
 **为 pi 编码 agent 复用 Claude Code 配置与功能的扩展包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ilovepixelart/pi-code 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 35 --> 42
-    line [36, 38, 37, 36, 37, 38, 39, 40, 41, 41]
+    x-axis ["2026-10-27", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 35 --> 43
+    line [36, 38, 37, 36, 37, 38, 39, 40, 41, 42]
 ```
 
-2026-10-26 36 → 2026-11-28 41（+5）
+2026-10-27 36 → 2026-11-29 42（+6）
 
 
 ---

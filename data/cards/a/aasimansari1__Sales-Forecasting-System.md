@@ -1,6 +1,6 @@
 # aasimansari1/Sales-Forecasting-System
 
-⭐ 80 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/aasimansari1/Sales-Forecasting-System) · 个人维护
+⭐ 81 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/aasimansari1/Sales-Forecasting-System) · 个人维护
 
 **全栈销售预测平台：5 种 ML 模型预测销量并管理库存**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aasimansari1/Sales-Forecasting-System 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 9 --> 86
-    line [29, 28, 15, 65, 66, 74, 78, 79, 80, 80]
+    title "aasimansari1/Sales-Forecasting-System 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 9 --> 87
+    line [28, 15, 65, 66, 74, 78, 79, 80, 81]
 ```
 
-2026-10-26 29 → 2026-11-28 80（+51）
+2026-10-27 28 → 2026-11-29 81（+53）
 
 
 ---

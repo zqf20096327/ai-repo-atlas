@@ -1,6 +1,6 @@
 # mancingr21-creator/telegram-channel-forwarder-ai
 
-⭐ 19 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mancingr21-creator/telegram-channel-forwarder-ai) · 个人维护
+⭐ 211 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mancingr21-creator/telegram-channel-forwarder-ai) · 个人维护
 
 **Windows 用户的 Telegram 频道转发工具，带 AI 改写**
 
@@ -39,6 +39,18 @@
 
 > L7: Telegram Channel Forwarder AI is a community-minded companion for anyone who curates and reshapes Telegram channels 
 > L19: - 🤖 **AI Content Rewriter:** Built-in Gemini-powered rewriting reshapes every incoming post to match your channel's
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mancingr21-creator/telegram-channel-forwarder-ai 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 230
+    line [19, 211]
+```
+
+2026-11-28 19 → 2026-11-29 211（+192）
 
 
 ---

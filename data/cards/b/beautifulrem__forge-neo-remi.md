@@ -1,10 +1,10 @@
 # beautifulrem/forge-neo-remi
 
-⭐ 713 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
+⭐ 1,050 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/beautifulrem/forge-neo-remi) · 个人维护 · 中文 README
 
-**面向 Anima 等 DiT 模型的本地 AI 图像生成 WebUI**
+**面向 AI 绘画用户的 Gradio-free Stable Diffusion WebUI 下游分支**
 
-Forge Neo 的下游分支，构建于 Stable Diffusion WebUI Forge 与 AUTOMATIC1111 之上，用 FastAPI + React 19 SPA 替代 Gradio，提供持久任务队列、SQLite 队列与 REST/WebSocket API。功能覆盖生图、img2img、画廊看板、资产谱系、参数对比、非节点式多阶段流水线与 Recipes，支持 Anima 2B/2.9B/3.8B、Qwen-Image、FLUX、SDXL 等模型家族及 GGUF/FP8 等量化格式。面向 8–24 GB 消费级 GPU 与 Apple Silicon 用户，需 Python 3.13 与 Node.js 构建前端。
+Forge Neo 的独立下游分支，基于 FastAPI + SQLite 队列 + React 19 SPA 构建，替代 Gradio 前端。提供持久任务队列、REST API（/api/v2、/sdapi/v1、WebSocket）、非节点式可组合工作流（Recipes 与线性多阶段流水线）、图库与资产谱系、参数 diff 对比。聚焦 Anima 2B/2.9B/3.8B 系列，并支持多类 DiT 模型、LoRA、ControlNet、GGUF/FP8 等量化格式；面向 8–24 GB 消费级 GPU 与 Apple Silicon 统一内存。注意：旧 Gradio 第三方扩展需移植后方可使用。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ Forge Neo 的下游分支，构建于 Stable Diffusion WebUI Forge 与 AUTOMATIC
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Gradio-free React 19 SPA + FastAPI，含持久任务队列与 REST /sdapi/v1 API
-- Anima 2B/2.9B/3.8B 全支持，含 LoRA、ControlNet-LLLite、Control-LoRA/VACE
-- 支持 GGUF、FP8、INT8-ConvRot、NVFP4、SVDQuant 等量化与加速路径
-- Worker 隔离、多 GPU 池与 Apple Silicon MPS/MLX 支持（worker 模式为预览）
+- FastAPI + React 19 的 Gradio-free Web UI，含 REST API 与 WebSocket
+- 持久任务队列与多阶段流水线（生成→精修→完成）及阶段缓存
+- 支持 Anima 2B/2.9B/3.8B、SDXL、FLUX、Qwen-Image 等模型家族与 LoRA/ControlNet
+- GGUF/FP8/INT8/NVFP4 等量化格式与 Apple Silicon MPS/MLX 支持
 
 ## 适用场景
 
-- 在消费级 GPU 上本地运行 Anima/Qwen-Image/FLUX 等模型生成图像
-- 通过 REST API 把图像生成接入自己的工作流
-- 用 Recipes 与线性流水线做提示词扩写→生成→精修的多阶段流程
-- 用画廊看板与资产谱系管理生成的图片与迭代历史
+- 本地消费级 GPU 上运行多家族文生图模型的 Web 工作台
+- 通过 REST API 将图像生成接入自动化流程
+- 用流水线与 Recipes 管理多阶段批量出图与参数复用
 
 ## 场景标签
 
@@ -40,8 +39,20 @@ Forge Neo 的下游分支，构建于 Stable Diffusion WebUI Forge 与 AUTOMATIC
 
 > L3: **A zero-node, conflict-safe, studio-grade AI image creation workbench built on Stable Diffusion WebUI Forge Neo — A
 > L14: Forge Neo Remi is a downstream distribution of Forge Neo, itself built on Stable Diffusion WebUI Forge and AUTOMATI
-> L24: - **Anima-first inference & conflict-safe runtime.** Full 2B / 2.9B / 3.8B support (28/40/52-block layouts + native
+> L23: - **End-to-end creative loop.** Organize outputs with **Gallery Boards**, trace parent/child **Asset Lineage**, ins
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beautifulrem/forge-neo-remi 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 680 --> 1083
+    line [713, 1050]
+```
+
+2026-11-28 713 → 2026-11-29 1,050（+337）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `08ebfb6e2ce1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `38dd9114652c` · [字段定义](../../DATASET.md)*

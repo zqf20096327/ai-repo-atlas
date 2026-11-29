@@ -1,6 +1,6 @@
 # sepiablue-ai/ComfyUI-H3-AudioFirst-X2-Stream
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-H3-AudioFirst-X2-Stream) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 节点包：音频优先两遍生成 MiniMax H3 视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

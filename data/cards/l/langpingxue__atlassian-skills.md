@@ -1,6 +1,6 @@
 # langpingxue/atlassian-skills
 
-⭐ 43 · Python · 推送 2026-04-10 · [GitHub](https://github.com/langpingxue/atlassian-skills) · [官网](https://medium.com/@xuelangping/introducing-atlassian-skills-extending-ai-agent-with-atlassian-integration-fa19f6056df7) · 个人维护
+⭐ 44 · Python · 推送 2026-04-10 · [GitHub](https://github.com/langpingxue/atlassian-skills) · [官网](https://medium.com/@xuelangping/introducing-atlassian-skills-extending-ai-agent-with-atlassian-integration-fa19f6056df7) · 个人维护
 
 **Claude Code 的 Atlassian 集成技能：操作 Jira/Confluence/Bitbucket**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langpingxue/atlassian-skills 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-10-26 41 → 2026-11-28 43（+2）
+2026-10-27 41 → 2026-11-29 44（+3）
 
 
 ---

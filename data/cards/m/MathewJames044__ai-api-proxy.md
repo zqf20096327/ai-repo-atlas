@@ -1,6 +1,6 @@
 # MathewJames044/ai-api-proxy
 
-⭐ 17 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/MathewJames044/ai-api-proxy) · 个人维护
+⭐ 211 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/MathewJames044/ai-api-proxy) · 个人维护
 
 **开发者用的多模型 AI 请求统一路由代理**
 
@@ -41,6 +41,18 @@
 > L7: AI API Proxy is a desktop integration utility that consolidates requests to multiple artificial intelligence model p
 > L90: The proxy exposes a standardized chat-completions endpoint that mirrors the request and response schema used by the
 > L99: The routing layer abstracts provider-specific differences in authentication schemes, request envelopes, and error s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MathewJames044/ai-api-proxy 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 230
+    line [17, 211]
+```
+
+2026-11-28 17 → 2026-11-29 211（+194）
 
 
 ---

@@ -1,6 +1,6 @@
 # iemqv/ultimate-frontend
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/iemqv/ultimate-frontend) · [官网](https://www.npmjs.com/package/ultimate-frontend) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/iemqv/ultimate-frontend) · [官网](https://www.npmjs.com/package/ultimate-frontend) · 个人维护
 
 **给编码 agent 装的前端技能：设计、修 UI、验证可用性**
 
@@ -39,6 +39,18 @@
 
 > L3: One skill for coding agents that design, build, and review web interfaces. Give your agent a brief, a mockup, or a b
 > L11: Choose your agent and reload it. Requires Node.js 20 or later. Supports Codex, Claude Code, Cursor, GitHub Copilot,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iemqv/ultimate-frontend 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-11-28 4 → 2026-11-29 7（+3）
 
 
 ---

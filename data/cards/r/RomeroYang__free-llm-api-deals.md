@@ -1,6 +1,6 @@
 # RomeroYang/free-llm-api-deals
 
-⭐ 10 · Python · CC-BY-4.0 · 推送 2026-11-27 · [GitHub](https://github.com/RomeroYang/free-llm-api-deals) · [官网](https://aiplug.work/en/deals) · 组织维护 · 中文 README
+⭐ 10 · Python · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/RomeroYang/free-llm-api-deals) · [官网](https://aiplug.work/en/deals) · 组织维护 · 中文 README
 
 **为开发者汇总 LLM API 免费额度与折扣的数据清单**
 
@@ -39,6 +39,18 @@
 
 > L3: A source-linked, machine-readable collection of free tiers, trial credits, limited-time offers, and price cuts acros
 > L5: The data is published by AI Plug, a self-hosted multi-provider LLM API relay. The Chinese deals page shows the same 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RomeroYang/free-llm-api-deals 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
 
 
 ---

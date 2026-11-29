@@ -1,6 +1,6 @@
 # kayba-ai/Context-Engineering-For-Agents
 
-⭐ 12 · 推送 2025-12-02 · [GitHub](https://github.com/kayba-ai/Context-Engineering-For-Agents) · [官网](https://kayba.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 agent 开发者讲解上下文工程原理与实践的教程指南**
 

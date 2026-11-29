@@ -1,6 +1,6 @@
 # YouBTech01/YBT-Army-135M
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/YouBTech01/YBT-Army-135M) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/YouBTech01/YBT-Army-135M) · 个人维护
 
 **离线运行的 135M 小型语言模型助手，带聊天界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YouBTech01/YBT-Army-135M 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-28"]
-    y-axis "stars" 3 --> 9
-    line [4, 7, 8, 8]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-13", "2026-11-29"]
+    y-axis "stars" 3 --> 10
+    line [4, 7, 8, 9]
 ```
 
-2026-11-02 4 → 2026-11-28 8（+4）
+2026-11-02 4 → 2026-11-29 9（+5）
 
 
 ---

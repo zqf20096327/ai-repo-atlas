@@ -1,6 +1,6 @@
 # EvolvingAgentsLabs/evolving-agents
 
-⭐ 457 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/EvolvingAgentsLabs/evolving-agents) · [官网](https://evolvingagentslabs.github.io/#director) · 组织维护
+⭐ 458 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/EvolvingAgentsLabs/evolving-agents) · [官网](https://evolvingagentslabs.github.io/#director) · 组织维护
 
 **给用 Claude Code 的团队管理代理记忆的指挥代理插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EvolvingAgentsLabs/evolving-agents 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-26", "2026-11-29"]
     y-axis "stars" 456 --> 459
-    line [457, 458, 457, 457]
+    line [457, 458, 457, 458]
 ```
 
-2026-10-26 457 → 2026-11-28 457（+0）
+2026-10-27 457 → 2026-11-29 458（+1）
 
 
 ---

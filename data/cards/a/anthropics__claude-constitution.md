@@ -1,6 +1,6 @@
 # anthropics/claude-constitution
 
-⭐ 153 · CC0-1.0 · 推送 2026-01-29 · [GitHub](https://github.com/anthropics/claude-constitution) · 组织维护
+⭐ 154 · CC0-1.0 · 推送 2026-01-29 · [GitHub](https://github.com/anthropics/claude-constitution) · 组织维护
 
 **Anthropic 发布的 Claude 价值观与行为准则文档**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "anthropics/claude-constitution 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-13", "2026-11-19", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 147 --> 154
-    line [149, 148, 149, 151, 152, 153, 153]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-13", "2026-11-19", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 147 --> 155
+    line [149, 148, 149, 151, 152, 153, 154]
 ```
 
-2026-10-26 149 → 2026-11-28 153（+4）
+2026-10-27 149 → 2026-11-29 154（+5）
 
 
 ---

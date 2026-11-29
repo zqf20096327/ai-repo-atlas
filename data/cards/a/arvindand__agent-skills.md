@@ -1,6 +1,6 @@
 # arvindand/agent-skills
 
-⭐ 18 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/arvindand/agent-skills) · [官网](https://arvindand.hashnode.dev/why-i-reach-for-skills-before-mcp) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/arvindand/agent-skills) · [官网](https://arvindand.hashnode.dev/why-i-reach-for-skills-before-mcp) · 个人维护
 
 **面向 AI 编程助手的可移植技能包：文档查询、GitHub 操作等**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arvindand/agent-skills 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    line [17, 18, 17]
 ```
 
-2026-10-26 17 → 2026-11-28 18（+1）
+2026-10-27 17 → 2026-11-29 17（+0）
 
 
 ---

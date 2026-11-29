@@ -1,6 +1,6 @@
 # instavm/open-skills
 
-⭐ 453 · Python · Apache-2.0 · 推送 2026-01-23 · [GitHub](https://github.com/instavm/open-skills) · 组织维护
+⭐ 451 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/instavm/open-skills) · 组织维护
 
 **在 Mac 本地沙箱中运行 Claude Skills 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "instavm/open-skills 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-10", "2026-11-29"]
     y-axis "stars" 450 --> 454
-    line [452, 451, 452, 453, 453]
+    line [452, 451, 452, 453, 451]
 ```
 
-2026-10-26 452 → 2026-11-28 453（+1）
+2026-10-27 452 → 2026-11-29 451（-1）
 
 
 ---

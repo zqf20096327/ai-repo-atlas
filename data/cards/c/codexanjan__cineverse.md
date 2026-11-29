@@ -1,6 +1,6 @@
 # codexanjan/cineverse
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/codexanjan/cineverse) · [官网](https://cineverseai.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给影迷的电影推荐引擎：自然语言与心情偏好的混合推荐**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

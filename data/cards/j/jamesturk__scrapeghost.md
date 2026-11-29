@@ -1,6 +1,6 @@
 # jamesturk/scrapeghost
 
-⭐ 1,438 · Python · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/jamesturk/scrapeghost) · [官网](https://jamesturk.github.io/scrapeghost/) · 个人维护
+⭐ 1,437 · Python · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/jamesturk/scrapeghost) · [官网](https://jamesturk.github.io/scrapeghost/) · 个人维护
 
 **用 GPT API 抓取网页并结构化提取数据的 Python 库（已停止维护）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jamesturk/scrapeghost 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 1437 --> 1443
-    line [1439, 1440, 1439, 1441, 1442, 1441, 1440, 1439, 1438, 1438]
+    title "jamesturk/scrapeghost 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 1436 --> 1443
+    line [1440, 1439, 1441, 1442, 1441, 1440, 1439, 1438, 1437]
 ```
 
-2026-10-26 1,439 → 2026-11-28 1,438（-1）
+2026-10-27 1,440 → 2026-11-29 1,437（-3）
 
 
 ---

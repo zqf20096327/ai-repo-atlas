@@ -1,10 +1,10 @@
 # martian56/redcell
 
-⭐ 422 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/martian56/redcell) · 个人维护
+⭐ 423 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**授权安全测试者的多 Agent 自动渗透测试平台**
+**AI agent 在 Kali 容器中端到端执行渗透测试并生成报告**
 
-以 LLM Agent 团队执行端到端渗透测试并生成报告的平台：编排器经 LangGraph plan/act 循环分配目标给执行器 Agent，在 Kali 容器内运行 nmap、nuclei、Metasploit 等工具并记录发现；提供操作员控制台，含聊天驱动、实时 Agent 图、Agent 浏览器与反向 shell 终端。模型经 LiteLLM 可插拔，支持 OpenAI/Anthropic/Ollama 等。支持会话检查点、PDF/JSON/SARIF 报告导出。仅限教育、研究与合法授权测试。
+面向授权安全测试者的多 agent 渗透测试平台：orchestrator 通过 LangGraph plan/act 循环规划任务，executor agent 在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具，记录 hosts、漏洞与 findings。操作员通过 React 控制台以聊天驱动运行、查看实时 agent 浏览器与 reverse shell 终端，并支持 findings 人工核验去重。模型经 LiteLLM 可插拔，支持断点恢复，报告导出 PDF/JSON/SARIF。技术栈为 FastAPI + PostgreSQL + Redis + MinIO。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- LangGraph plan/act 多 Agent 引擎，编排器委派执行器在 Kali 容器内运行真实工具
-- 模型经 LiteLLM 可插拔，支持 OpenAI/Anthropic/DeepSeek/Ollama 等
-- Agent 捕获反向 shell 并提供交互终端，支持经 shell 的网络跳板
-- 报告导出 PDF/JSON/SARIF，由模型生成并按优先级整理
+- LangGraph plan/act 多 agent 引擎，orchestrator 委派 executor 运行 shell 工具
+- Kali 容器内真实执行，支持 docker exec 本地或 SSH 远程服务器
+- LiteLLM 模型可插拔（OpenAI/Anthropic/Google/DeepSeek/Ollama 等），运行中途 checkpoint 恢复
+- findings 三角验证/去重，报告导出 PDF、JSON、SARIF
 
 ## 适用场景
 
-- 对自己拥有或获书面授权的系统运行自动化渗透测试
-- 对 DVWA/Juice Shop 等本地漏洞靶场进行练习
+- 对自己的系统或实验环境执行授权的自动化渗透测试
+- 用 DVWA、Juice Shop、WebGoat 等靶场练习
 - 对公开 git 仓库或本地目录做源码安全审查
+- 生成带执行摘要与修复建议的渗透测试报告
 
 ## 场景标签
 
-`网络安全` `多智能体` `代码审查` · 领域:Agent 开发
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "martian56/redcell 星数(近 19 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 340 --> 429
-    line [347, 348, 352, 347, 356, 359, 361, 362, 364, 408, 410, 412, 414, 416, 415, 417, 418, 419, 422]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 340 --> 430
+    line [348, 352, 347, 356, 359, 361, 362, 364, 408, 410, 412, 414, 416, 415, 417, 418, 419, 422, 423]
 ```
 
-2026-10-26 347 → 2026-11-28 422（+75）
+2026-10-27 348 → 2026-11-29 423（+75）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `051c3f8937b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `408ee5220ca8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough
 
-⭐ 11 · 推送 2026-11-27 · [GitHub](https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 28 · 推送 2026-11-27 · [GitHub](https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向新手的 CoreGold 虚拟卡开户与 Apple Pay/Google Pay 绑定教程**
 
@@ -38,6 +38,18 @@
 
 > L2: 如果你从来没买过 USDT、也没开过美区虚拟卡，但又急着订阅 ChatGPT、Claude 或美区 App Store / Google Play 应用——这篇纯小白零门槛通关手册带你 5 分钟一次走通全部步骤。
 > L5: 很多刚接触海外 AI 工具、编程助手或者美区手机应用的朋友，一看到 **USDT、TRC20、虚拟信用卡（VCC）、AVS 账单地址** 这些词就觉得头大，生怕操作复杂或者转错钱。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 10 --> 29
+    line [11, 28]
+```
+
+2026-11-28 11 → 2026-11-29 28（+17）
 
 
 ---

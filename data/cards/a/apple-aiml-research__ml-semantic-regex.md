@@ -45,12 +45,12 @@ Apple AIML Research 的语义正则（semantic regexes）方法配套仓库：�
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-semantic-regex 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 21（+0）
 
 
 ---

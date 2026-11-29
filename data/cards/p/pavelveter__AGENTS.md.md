@@ -41,6 +41,18 @@
 > L285: 1. Copy `AGENTS.md` and the supporting Markdown files into your project.
 > L264: The core engineering rules are not tied to OpenCode.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pavelveter/AGENTS.md 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
+```
+
+2026-11-28 95 → 2026-11-29 95（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `50c6200d7bdc` · [字段定义](../../DATASET.md)*

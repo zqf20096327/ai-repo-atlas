@@ -41,6 +41,18 @@
 > L12:  把请求交给已运行的 Clash／mihomo 内核 —— Agent 只要认 `HTTPS_PROXY` 就能用，**不需要 TUN**；
 > L33: 典型例子是 **Cursor**、**Antigravity**（VS Code 系 AI 编辑器）和各类 CLI Agent。它们要么只认 `HTTPS_PROXY`，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "debug-null/tunless 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dd534193ebc7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # rndaom/Hermes3DS
 
-⭐ 3 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/rndaom/Hermes3DS) · [官网](https://github.com/rndaom/Hermes3DS/releases/latest) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/rndaom/Hermes3DS) · [官网](https://github.com/rndaom/Hermes3DS/releases/latest) · 个人维护
 
 **在 3DS 掌机上与 Hermes Agent 对话的家庭brew客户端**
 
@@ -39,6 +39,18 @@
 
 > L11: Hermes 3DS is a homebrew app for the 3DS plus a small plugin for the Hermes gateway on your computer. Replies
 > L63: The plugin makes the 3DS one more chat platform for your Hermes gateway: the same agent, with the same tools
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rndaom/Hermes3DS 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

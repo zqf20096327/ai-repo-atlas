@@ -1,6 +1,6 @@
 # cotletdev/contractor-foreman-api-mcp-server
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/cotletdev/contractor-foreman-api-mcp-server) · [官网](https://cotlet.dev/integrations/contractor-foreman-api-mcp-server) · 组织维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/cotletdev/contractor-foreman-api-mcp-server) · [官网](https://cotlet.dev/integrations/contractor-foreman-api-mcp-server) · 组织维护
 
 **把 Contractor Foreman 接入 ChatGPT/Claude 等 AI agent 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cotletdev/contractor-foreman-api-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-11-08 7 → 2026-11-28 8（+1）
+2026-11-08 7 → 2026-11-29 8（+1）
 
 
 ---

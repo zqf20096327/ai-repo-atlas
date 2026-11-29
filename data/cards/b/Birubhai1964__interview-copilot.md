@@ -1,6 +1,6 @@
 # Birubhai1964/interview-copilot
 
-⭐ 3 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Birubhai1964/interview-copilot) · 个人维护
+⭐ 211 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/Birubhai1964/interview-copilot) · 个人维护
 
 **面试场景的实时 AI 辅导应用：转录问题并生成回答框架**
 
@@ -39,6 +39,18 @@
 
 > L7: Interview Copilot is an EdTech application built to close the distance between learning and landing your dream job. 
 > L18: 🎙️ **Live Question Capture:** Transcribes interview questions in real time so you never miss a beat, whether you're
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Birubhai1964/interview-copilot 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 231
+    line [3, 211]
+```
+
+2026-11-28 3 → 2026-11-29 211（+208）
 
 
 ---

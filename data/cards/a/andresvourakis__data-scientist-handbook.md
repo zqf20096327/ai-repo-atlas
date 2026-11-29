@@ -1,6 +1,6 @@
 # andresvourakis/data-scientist-handbook
 
-⭐ 1,459 · 推送 2026-11-03 · [GitHub](https://github.com/andresvourakis/data-scientist-handbook) · 个人维护
+⭐ 1,458 · 推送 2026-11-03 · [GitHub](https://github.com/andresvourakis/data-scientist-handbook) · 个人维护
 
 **面向数据科学学习者的资源策展清单（免费+付费）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andresvourakis/data-scientist-handbook 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29"]
     y-axis "stars" 1456 --> 1460
-    line [1458, 1459, 1458, 1457, 1458, 1459, 1459]
+    line [1458, 1459, 1458, 1457, 1458, 1459, 1458]
 ```
 
-2026-10-26 1,458 → 2026-11-28 1,459（+1）
+2026-10-27 1,458 → 2026-11-29 1,458（+0）
 
 
 ---

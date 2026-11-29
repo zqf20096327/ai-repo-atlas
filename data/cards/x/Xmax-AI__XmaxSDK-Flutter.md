@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Flutter
 
-⭐ 41 · Dart · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Flutter) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 42 · Dart · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Flutter) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **接入 Xmax 实时交互式视频生成云服务的 Flutter SDK**
 
@@ -46,12 +46,12 @@ Xmax 官方提供的 Flutter SDK，供开发者将 Xmax 云端实时视频生成
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-Flutter 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 39 --> 43
-    line [40, 42, 40, 41, 41]
+    line [40, 42, 40, 41, 42]
 ```
 
-2026-10-26 40 → 2026-11-28 41（+1）
+2026-10-27 40 → 2026-11-29 42（+2）
 
 
 ---

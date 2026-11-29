@@ -1,6 +1,6 @@
 # RiccardoNocita/Jailed-Claude
 
-⭐ 8 · Shell · MIT · 推送 2026-11-12 · [GitHub](https://github.com/RiccardoNocita/Jailed-Claude) · 个人维护
+⭐ 8 · Shell · MIT · 推送 2026-11-28 · [GitHub](https://github.com/RiccardoNocita/Jailed-Claude) · 个人维护
 
 **把 Claude Code CLI 装进 Docker 沙箱运行的隔离包装器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RiccardoNocita/Jailed-Claude 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-16", "2026-11-28"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-16", "2026-11-29"]
     y-axis "stars" 3 --> 9
     line [4, 6, 7, 8, 8]
 ```
 
-2026-10-29 4 → 2026-11-28 8（+4）
+2026-10-29 4 → 2026-11-29 8（+4）
 
 
 ---

@@ -46,12 +46,12 @@ SmartTensors 框架的 Julia 模块，实现带 k-means 聚类与物理约束的
 ```mermaid
 xychart-beta
     title "SmartTensors/NMFk.jl 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-26 20 → 2026-11-28 20（+0）
+2026-10-27 20 → 2026-11-29 20（+0）
 
 
 ---

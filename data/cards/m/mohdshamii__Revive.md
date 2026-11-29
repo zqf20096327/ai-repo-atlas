@@ -1,6 +1,6 @@
 # mohdshamii/Revive
 
-⭐ 17 · Jupyter Notebook · 推送 2026-10-21 · [GitHub](https://github.com/mohdshamii/Revive) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多模态临床辅助诊断平台：8 种疾病的机器学习风险分层**
 

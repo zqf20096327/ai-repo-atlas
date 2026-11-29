@@ -1,6 +1,6 @@
 # Synlabs-ai/synrag
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Synlabs-ai/synrag) · [官网](https://ai.synlabs.pro) · 组织维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Synlabs-ai/synrag) · [官网](https://ai.synlabs.pro) · 组织维护
 
 **给 AI Agent 提供本地检索与引用上下文的 CPU 检索引擎**
 
@@ -40,6 +40,18 @@
 > L3: **CPU-native search and context for AI agents.**
 > L42: |🤖 **Agents first**|MCP server for Claude, Cursor and any MCP client; REST API; dependency-free Python SDK; OpenAI-
 > L151: The engine ships as a binary in Releases; its source is not published.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Synlabs-ai/synrag 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-11-28 7 → 2026-11-29 8（+1）
 
 
 ---

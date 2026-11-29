@@ -1,6 +1,6 @@
 # Sheltercosmo/jev4pg
 
-⭐ 262 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Sheltercosmo/jev4pg) · [官网](https://jev4pg.com) · 个人维护 · 中文 README
+⭐ 263 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Sheltercosmo/jev4pg) · [官网](https://jev4pg.com) · 个人维护 · 中文 README
 
 **为 PostgreSQL 提供自然语言转 SQL 与语义算子的扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sheltercosmo/jev4pg 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 257 --> 263
-    line [258, 259, 260, 258, 261, 262, 262]
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 257 --> 264
+    line [258, 259, 260, 258, 261, 262, 263]
 ```
 
-2026-10-26 258 → 2026-11-28 262（+4）
+2026-10-27 258 → 2026-11-29 263（+5）
 
 
 ---

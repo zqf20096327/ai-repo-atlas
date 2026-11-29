@@ -1,6 +1,6 @@
 # MARKASCHARAN/BorrowIQ
 
-⭐ 17 · TypeScript · 推送 2026-03-09 · [GitHub](https://github.com/MARKASCHARAN/BorrowIQ) · [官网](https://borrowiq.vercel.app) · 个人维护
+⭐ 16 · TypeScript · 推送 2026-03-09 · [GitHub](https://github.com/MARKASCHARAN/BorrowIQ) · [官网](https://borrowiq.vercel.app) · 个人维护
 
 **给 DeFi 借贷用户的链上信用评分与动态定价协议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MARKASCHARAN/BorrowIQ 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
     y-axis "stars" 14 --> 18
-    line [15, 17, 17]
+    line [15, 17, 16]
 ```
 
-2026-11-25 15 → 2026-11-28 17（+2）
+2026-11-25 15 → 2026-11-29 16（+1）
 
 
 ---

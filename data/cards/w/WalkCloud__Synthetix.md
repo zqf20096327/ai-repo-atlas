@@ -1,6 +1,6 @@
 # WalkCloud/Synthetix
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/WalkCloud/Synthetix) · [官网](https://synthetix-doc.com) · 组织维护 · 中文 README
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/WalkCloud/Synthetix) · [官网](https://synthetix-doc.com) · 组织维护 · 中文 README
 
 **自托管 AI 知识库与长文写作工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WalkCloud/Synthetix 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    title "WalkCloud/Synthetix 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-10-26 21 → 2026-11-28 23（+2）
+2026-10-27 21 → 2026-11-29 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # dajin10/antigravity-multi-vault
 
-⭐ 3 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-multi-vault) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dajin10/antigravity-multi-vault) · 个人维护 · 中文 README
 
 **为 Antigravity IDE 用户提供 N 账号仓切换的桌面工作台 Skill**
 
@@ -40,6 +40,18 @@
 > L5: > **从 1 个账号起步，无限扩展至 N 个账号的 Antigravity 多仓工作台 Skill。**
 > L7: > **人类用户无需手动敲命令**：把本仓库交给你的 AI Agent（Antigravity / Claude Code / Codex），说一句 **“帮我安装并启动这个多仓工作台”**，AI 将自动完成环境检查、依赖安装、Sk
 > L16: 检查 Python 3.8+ 与 `PySide6`（用于渲染无边框圆角 WebEngine 桌面工作台）：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dajin10/antigravity-multi-vault 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

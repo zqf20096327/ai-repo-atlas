@@ -1,6 +1,6 @@
 # coder/portabledesktop
 
-⭐ 33 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/coder/portabledesktop) · 组织维护
+⭐ 34 · Go · MIT · 推送 2026-10-28 · [GitHub](https://github.com/coder/portabledesktop) · 组织维护
 
 **为 AI agent 提供可控真实 Linux 桌面的 Go 单二进制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coder/portabledesktop 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-10-26 32 → 2026-11-28 33（+1）
+2026-10-27 32 → 2026-11-29 34（+2）
 
 
 ---

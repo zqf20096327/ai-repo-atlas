@@ -42,6 +42,18 @@
 > L7: OCI Console의 여러 설정 화면을 직접 따라가는 대신, 검토 가능한 Terraform 코드와 에이전트 가이드를 사용합니다. Terraform 적용 전에는 생성되는 리소스, 외부에 공개되는 포트와 과금 
 > L126: 첫 버전은 한 대의 OCI Compute에서 하나 이상의 소규모 컨테이너 서비스를 운영하는 시작점을 제공합니다. 다음 항목은 포함하지 않습니다.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "soohyunme/oci-service-starter 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-11-28 9 → 2026-11-29 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `c8be93f33974` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # miguelestradam3/logistic_regression_with_smote
 
-⭐ 46 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/miguelestradam3/logistic_regression_with_smote) · 个人维护
+⭐ 47 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/miguelestradam3/logistic_regression_with_smote) · 个人维护
 
 **用逻辑回归与 SMOTE 预测人格类型的机器学习教学笔记本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "miguelestradam3/logistic_regression_with_smote 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-27", "2026-11-29"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-27 46 → 2026-11-28 46（+0）
+2026-11-27 46 → 2026-11-29 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qwwiwi/codex-cli-telegram-plugin
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/qwwiwi/codex-cli-telegram-plugin) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qwwiwi/codex-cli-telegram-plugin) · 个人维护
 
 **把 OpenAI Codex CLI 接入私人 Telegram 聊天的桥接服务**
 
@@ -40,6 +40,18 @@ Bun/TypeScript 编写的 Telegram bot 与 Codex CLI 之间的桥：以子进程�
 > L19: **A small Bun/TypeScript bridge between a Telegram bot and OpenAI Codex CLI.** It starts `codex app-server` (the JS
 > L74: - Linux with systemd user services for `install.sh` and `update.sh`; `loginctl enable-linger` so the bot keeps runn
 > L76: - A ChatGPT account with Codex access. The bridge checks at start that Codex is signed in through ChatGPT.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qwwiwi/codex-cli-telegram-plugin 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-28 6 → 2026-11-29 6（+0）
 
 
 ---

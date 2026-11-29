@@ -1,10 +1,10 @@
 # kobimusic/dettato
 
-⭐ 361 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/kobimusic/dettato) · [官网](https://huggingface.co/collections/kobimusic/dettato) · 个人维护
+⭐ 371 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kobimusic/dettato) · [官网](https://huggingface.co/collections/kobimusic/dettato) · 个人维护
 
-**给音频录音自动转录为多乐器 MIDI 文件的工具**
+**给音频录音生成多乐器 MIDI 文件的转写模型包**
 
-命令行与 Python 库形式的音频到 MIDI 转录器：输入任意录音，输出按乐器分轨并含鼓轨的 MIDI 文件与 JSON 元数据。内部为四模型链路（15.3M 转录器、4.9M 证据修复器、2.9M 分轨器、5.0M 鼓模型），共 28.1M 参数，权重 Apache-2.0 并经 Hugging Face Hub 首次运行时下载，训练数据不含受版权录音。支持 CUDA/MPS/CPU 三种设备，README 说明分轨是较弱环节、非量化到节拍，并给出九个公开基准上的分数表。
+KobiMusic 的 dettato 是音频到 MIDI 的转写工具：输入录音，输出按乐器分轨并含鼓轨的 MIDI 文件。由四个模型串联：转写器识别 88 键音符，证据修复器修正起止与漏检，分组器把音符归入乐器轨，鼓模型写鼓点。权重经 Hugging Face Hub 首次使用时下载，支持 CLI 与 Python API，权重与代码均为 Apache-2.0。训练数据为合成录音与 CC 数据集。限制包括乐器轨分配可能出错、音符不量化到节拍。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 四模型链路：转录、证据修复、乐器分轨、鼓检测，可单独调用各阶段
-- 输出性能 MIDI（保留录音时值，不量化到节拍）与 JSON 元数据（调音估计、鼓模型信息）
-- 递归扫描文件夹批量转录，自动按原目录结构输出
-- 代码与权重均为 Apache-2.0，权重可经 DETTATO_WEIGHTS 离线加载
+- 四模型流水线：转写、证据修复、乐器分组、鼓点生成，共 28.1M 参数
+- 在九个公开基准上报告 composite F1 59.2，各阶段可单独使用
+- 自动使用 CUDA/MPS/CPU，支持递归处理文件夹并保留目录结构
+- 可通过 DETTATO_WEIGHTS 环境变量离线加载权重
 
 ## 适用场景
 
-- 把整张文件夹里的录音批量转成按乐器分轨的 MIDI
-- 做音乐信息检索研究时用 88 键 onset/frame/offset 输出做下游处理
-- 鼓轨与编队打击乐的自动检测与转写
-- 需要可离线、可商用的转录流水线时本地运行模型权重
+- 把歌曲录音转成按乐器分轨的 MIDI 文件
+- 批量转写文件夹中的音频并保留目录结构
+- 用 Python API 将转写功能接入自己的音频处理流程
 
 ## 场景标签
 
@@ -40,20 +39,19 @@
 
 > L11: KobiMusic's **dettato** is an audio to MIDI transcriber. You give it a recording and it writes a MIDI file, with on
 > L17: dettato is four models in a chain. The transcriber (15.3M parameters) finds the notes. The evidence repairer (4.9M)
-> L89: - Uses the GPU when there is one: CUDA, else Apple silicon's MPS (`--device cpu` to force the CPU).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "kobimusic/dettato 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 0 --> 396
-    line [10, 24, 28, 40, 136, 224, 265, 294, 327, 349, 361]
+    title "kobimusic/dettato 星数(近 12 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 407
+    line [10, 24, 28, 40, 136, 224, 265, 294, 327, 349, 361, 371]
 ```
 
-2026-11-16 10 → 2026-11-28 361（+351）
+2026-11-16 10 → 2026-11-29 371（+361）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `38a870d481c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `23ed37080307` · [字段定义](../../DATASET.md)*

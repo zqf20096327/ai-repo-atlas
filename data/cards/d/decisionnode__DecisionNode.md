@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "decisionnode/DecisionNode 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "decisionnode/DecisionNode 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 80 --> 84
-    line [83, 82, 81]
+    line [83, 82, 81, 81]
 ```
 
-2026-10-26 83 → 2026-11-28 81（-2）
+2026-10-27 83 → 2026-11-29 81（-2）
 
 
 ---

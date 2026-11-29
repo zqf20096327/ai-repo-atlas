@@ -1,6 +1,6 @@
 # EagleRanger/windows-app-automation-skills
 
-⭐ 4 · 推送 2026-11-02 · [GitHub](https://github.com/EagleRanger/windows-app-automation-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI Agent 的 Windows 办公软件自动化 Skill 合集**
 

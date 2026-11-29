@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "t-kalinowski/deep-learning-with-r-code 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
+    title "t-kalinowski/deep-learning-with-r-code 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 65 --> 69
-    line [66, 67, 68]
+    line [66, 67, 68, 68]
 ```
 
-2026-10-26 66 → 2026-11-28 68（+2）
+2026-10-27 66 → 2026-11-29 68（+2）
 
 
 ---

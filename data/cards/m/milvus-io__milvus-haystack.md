@@ -45,12 +45,12 @@ Milvus 官方维护的 Haystack Document Store 集成包：以 MilvusDocumentSto
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-haystack 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-26 24 → 2026-11-28 24（+0）
+2026-10-27 24 → 2026-11-29 24（+0）
 
 
 ---

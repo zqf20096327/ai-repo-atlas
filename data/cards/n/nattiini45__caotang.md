@@ -1,6 +1,6 @@
 # nattiini45/caotang
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nattiini45/caotang) · [官网](https://caotang.app/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nattiini45/caotang) · [官网](https://caotang.app/) · 个人维护 · 中文 README
 
 **本地优先的小说与剧本写作工作室，带可审批的 AI agent**
 
@@ -40,6 +40,18 @@
 
 > L29: Caotang is a writing studio for novels and other long fiction. Your manuscript stays on your machine. An AI agent c
 > L31: Caotang has the structure Scrivener writers know: a binder of chapters and scenes, a corkboard, an inspector, a cod
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nattiini45/caotang 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # opendatalab/MinerU-HTML
 
-⭐ 303 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/opendatalab/MinerU-HTML) · [官网](https://opendatalab.com/ai-ready/AICC#playground) · 组织维护 · 中文 README
+⭐ 304 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/opendatalab/MinerU-HTML) · [官网](https://opendatalab.com/ai-ready/AICC#playground) · 组织维护 · 中文 README
 
 **SLM 驱动的 HTML 正文提取工具，输出干净正文供 RAG 与语料构建**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "opendatalab/MinerU-HTML 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 296 --> 304
-    line [298, 299, 297, 300, 302, 301, 302, 303, 303]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 296 --> 305
+    line [298, 299, 297, 300, 302, 301, 302, 303, 304]
 ```
 
-2026-10-26 298 → 2026-11-28 303（+5）
+2026-10-27 298 → 2026-11-29 304（+6）
 
 
 ---

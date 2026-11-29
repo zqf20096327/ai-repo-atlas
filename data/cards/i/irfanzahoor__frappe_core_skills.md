@@ -1,6 +1,6 @@
 # irfanzahoor/frappe_core_skills
 
-⭐ 10 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/irfanzahoor/frappe_core_skills) · 个人维护
+⭐ 11 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/irfanzahoor/frappe_core_skills) · 个人维护
 
 **为 Claude Code 提供 Frappe/ERPNext v14–v16 编码规范技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "irfanzahoor/frappe_core_skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 8 --> 11
-    line [9, 10]
+    title "irfanzahoor/frappe_core_skills 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-11-26 9 → 2026-11-28 10（+1）
+2026-11-26 9 → 2026-11-29 11（+2）
 
 
 ---

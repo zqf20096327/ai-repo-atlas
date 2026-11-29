@@ -1,10 +1,10 @@
 # edgehero/pi-dispatch
 
-⭐ 199 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
+⭐ 200 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**自托管编排多 coding agent 后台运行的工具**
+**自托管编排多个 AI 编码代理后台运行并管控花费的工具**
 
-pi-dispatch 在自有电脑或服务器上后台运行 pi coding agent：每个任务在用后即弃的 Docker/Podman 容器中执行，任务启动前检查花费限额，所有任务在一个 Web 控制台（localhost:4790）上实时展示。按工作类型提供三档参与度：在环（旁观并介入）、近环（agent 提问时暂停等待）、离环（定时/issue 标签/评论触发，第二个 agent 复审）。GitHub/GitLab 项目默认停在提议变更处，由人决定是否合并。需 Docker 与 Node.js 22.19+，通过 npm 安装，AI 费用由用户自己的 provider key 或订阅承担。
+pi-dispatch 在用户自己的电脑或服务器上后台运行 pi 编码代理，把代理从旁操作扩展为成群运行。每个任务在一次性密封容器中执行，花费达到用户设定上限即停止；GitHub/GitLab 项目默认在拟议变更处停下，由人决定是否合并。工作模式分三档：伴随监督、需要时询问、完全后台（第二代理复核）。本地网页控制台实时汇总所有任务状态。安装需 Docker 与 Node.js 22.19+，经 npm 分发。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ pi-dispatch 在自有电脑或服务器上后台运行 pi coding agent：每个�
 
 ## 能力要点
 
-- 每个任务在密封的一次性 Docker/Podman 容器中运行
-- 任务启动前检查花费限额，超限拒绝
-- 三档参与度：in the loop / near the loop / out of the loop
-- Zero touch 指标统计各项目需要人工介入的频率（7/30/90 天）
+- 每个任务在密封的一次性容器中运行，结束后销毁
+- 任务启动前检查花费上限，超限即拒绝
+- in loop / near loop / out of loop 三档参与模式逐类工作选择
+- 本地控制台页面实时展示全部任务与零人工率统计
 
 ## 适用场景
 
-- 让多个 agent 在后台并行处理修 issue、每夜整理等任务
-- issue 被打标签或收到评论时自动触发 agent 修复
-- 在服务器上长期运行 agent 任务并通过控制台集中查看
+- 给 issue 打标签后自动触发修复任务
+- 夜间定时跑整理类代码任务
+- 多项目让代理群后台处理，人只审核最终变更
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L34: **1. Have these ready.** A computer or server that stays on (on a Mac or Windows machine, jobs run only while you a
-> L35: Docker and Node.js 22.19 or newer, and a key from an AI
+> L19: a sealed box that is thrown away afterwards, stops at the spending limit you set, and shows up live on one web page
+> L24: It is free and open source. You pay your AI provider for what the agent uses, or use a subscription you already hav
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "edgehero/pi-dispatch 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 186 --> 200
-    line [187, 188, 189, 187, 195, 196, 197, 196, 197, 198, 199]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 186 --> 201
+    line [188, 189, 187, 195, 196, 197, 196, 197, 198, 199, 200]
 ```
 
-2026-10-26 187 → 2026-11-28 199（+12）
+2026-10-27 188 → 2026-11-29 200（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `37361872a4ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c4034c54cc03` · [字段定义](../../DATASET.md)*

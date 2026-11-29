@@ -1,6 +1,6 @@
 # JackLuciano/claude-bridge-blender
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-10-14 · [GitHub](https://github.com/JackLuciano/claude-bridge-blender) · [官网](https://github.com/JackLuciano/claude-bridge-blender#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Blender 内对话驱动建模的 Claude 桥接插件**
 
@@ -11,7 +11,7 @@ Blender 4.2+ 扩展插件，在 3D 视图侧栏提供聊天面板，通过 Claud
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

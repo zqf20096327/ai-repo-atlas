@@ -1,6 +1,6 @@
 # madeindigio/remembrances-mcp
 
-⭐ 10 · Go · MIT · 推送 2026-09-29 · [GitHub](https://github.com/madeindigio/remembrances-mcp) · [官网](https://madeindigio.github.io/remembrances-mcp/) · 组织维护
+⭐ 10 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/madeindigio/remembrances-mcp) · [官网](https://madeindigio.github.io/remembrances-mcp/) · 组织维护
 
 **Go 编写的 MCP 服务器：为 AI agent 提供多层长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madeindigio/remembrances-mcp 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-29"]
     y-axis "stars" 9 --> 13
     line [12, 11, 10, 10]
 ```
 
-2026-10-26 12 → 2026-11-28 10（-2）
+2026-10-27 12 → 2026-11-29 10（-2）
 
 
 ---

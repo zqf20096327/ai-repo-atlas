@@ -1,6 +1,6 @@
 # gordidima-rgb/deloist-agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/gordidima-rgb/deloist-agent) · [官网](https://deloist.com) · 个人维护
 
 **Windows 桌面 AI 机器人团队应用：多角色分身、审批与例行任务**
 
@@ -11,7 +11,7 @@ Rust 编写、运行于 Windows 10/11 的桌面应用，托管一支各有角色
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Rust 编写、运行于 Windows 10/11 的桌面应用，托管一支各有角色
 ```mermaid
 xychart-beta
     title "gordidima-rgb/deloist-agent 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-19"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-16", "2026-11-29"]
+    y-axis "stars" 1 --> 30
+    line [28, 3]
 ```
 
-2026-11-16 28 → 2026-11-19 28（+0）
+2026-11-16 28 → 2026-11-29 3（-25）
 
 
 ---

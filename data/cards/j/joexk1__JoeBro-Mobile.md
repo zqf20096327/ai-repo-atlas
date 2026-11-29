@@ -1,6 +1,6 @@
 # joexk1/JoeBro-Mobile
 
-⭐ 4 · Swift · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/joexk1/JoeBro-Mobile) · [官网](https://joebro.pages.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **iPhone 端伴侣应用：在手机上查看并操控你 Mac 上运行的 AI agent**
 
@@ -11,7 +11,7 @@ JoeBro 的 iPhone 伴侣端，需与 Mac 上的 JoeBro（1.3+）配对使用，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

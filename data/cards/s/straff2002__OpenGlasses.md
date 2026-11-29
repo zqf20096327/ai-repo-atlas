@@ -1,6 +1,6 @@
 # straff2002/OpenGlasses
 
-⭐ 142 · Swift · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
+⭐ 142 · Swift · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
 
 **给 iPhone/眼镜等苹果设备用户的私有多模型语音 AI 助手**
 
@@ -41,6 +41,18 @@ Avenkin 是面向个人的隐私型 AI 助手 iOS 应用，覆盖 iPhone、AirPo
 > L5: Avenkin is a private AI assistant that works for you, not for a platform: your choice of AI, your memory on your dev
 > L67: Take your assistant beyond Wi-Fi and mobile coverage. Run compatible local models with **Apple MLX** or **llama.cpp
 > L91: Avenkin is in beta. The quickest way in is TestFlight, Apple's app for pre-release builds; building from source is 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "straff2002/OpenGlasses 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 141 --> 143
+    line [142, 142]
+```
+
+2026-11-28 142 → 2026-11-29 142（+0）
 
 
 ---

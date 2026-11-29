@@ -1,1 +1,88 @@
-{"fn": "asaotomo/Hx0-HawkEye", "sha": "272e8cfcbb7f", "source": "readme", "identity": {"one_liner": "面向安全测试人员的浏览器抓包/改包/Fuzz 扩展，集成 AI 分析", "review": "Chrome/Firefox 浏览器扩展形态的安全工作台，在真实标签页与登录态内提供抓包、拦截改包、WebSocket 帧重放、三点微型 Fuzz、147 项工具的编解码工作台、敏感信息与暗链检测，无需配置系统代理。AI 部分采用 BYOK：用户接入自有模型 API 后可用智能解码建议、Payload 生成、批量报文分析、页面助手与浏览器级 Agent；MCP Server（PRO）需另装 Node.js。功能分为社区版与专业版（PRO）。", "highlights": ["浏览器内闭环抓包/拦截/重放/微型 Fuzz，不改系统代理", "147 项编解码工具，最多 16 步组合配方，含 SM 系列", "BYOK 接入多家模型 API，AI 解码建议在本地核验", "HawkEye MCP Server 暴露 54 项工具给外部 Agent Host"], "use_cases": ["授权测试中在浏览器内完成抓包、改包与重放排查", "对响应批量做敏感信息与暗链初筛", "CTF 中多层编码的智能解码与还原", "通过 MCP 让外部 Agent 调用浏览器与安全工具"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "none", "deploy": "library", "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["浏览器扩展", "安全测试", "抓包/重放", "Fuzz", "MCP"], "domain": "网络安全/浏览器工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["deepseek", "xai", "ollama"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["全中文 README", "支持国密 SM2/SM3/SM4/SM9 与 GmSSL", "适配 QQ/网易等国内邮箱", "腾讯元宝搜索"]}, "trust": {"confidence": "mid", "evidence": ["L55: **基础抓包无需配置系统代理。** Hx0 鹰眼是一款面向 Chrome、Firefox 和主流 Chromium 浏览器的轻量级安全工作台。它在用户真实标签页与登录态中统一提供**抓包与拦截改包（含 WebSocket）、流量重放、微型 ", "L64: #### 🤖 杀手锏：全流程 AI 智能赋能 (BYOK)", "L93: |**AI 分析（可选）**|单包分析基于实际捕获的请求/响应证据；批量分析在独立工作台逐条归纳并汇总。AI 任务台支持多阶段任务、Skills 与运行中补充线索。提供 OpenAI、DeepSeek、Grok、MiniMax、Gemini"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-11-28", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "asaotomo/Hx0-HawkEye",
+ "sha": "272e8cfcbb7f",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向安全测试人员的浏览器抓包/改包/Fuzz 扩展，集成 AI 分析",
+  "review": "Chrome/Firefox 浏览器扩展形态的安全工作台，在真实标签页与登录态内提供抓包、拦截改包、WebSocket 帧重放、三点微型 Fuzz、147 项工具的编解码工作台、敏感信息与暗链检测，无需配置系统代理。AI 部分采用 BYOK：用户接入自有模型 API 后可用智能解码建议、Payload 生成、批量报文分析、页面助手与浏览器级 Agent；MCP Server（PRO）需另装 Node.js。功能分为社区版与专业版（PRO）。",
+  "highlights": [
+   "浏览器内闭环抓包/拦截/重放/微型 Fuzz，不改系统代理",
+   "147 项编解码工具，最多 16 步组合配方，含 SM 系列",
+   "BYOK 接入多家模型 API，AI 解码建议在本地核验",
+   "HawkEye MCP Server 暴露 54 项工具给外部 Agent Host"
+  ],
+  "use_cases": [
+   "授权测试中在浏览器内完成抓包、改包与重放排查",
+   "对响应批量做敏感信息与暗链初筛",
+   "CTF 中多层编码的智能解码与还原",
+   "通过 MCP 让外部 Agent 调用浏览器与安全工具"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "none",
+  "deploy": "library",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "浏览器扩展",
+   "安全测试",
+   "抓包/重放",
+   "Fuzz",
+   "MCP"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "deepseek",
+   "xai",
+   "ollama"
+  ],
+  "scenario_tags_v2": [
+   "cybersecurity"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "支持国密 SM2/SM3/SM4/SM9 与 GmSSL",
+   "适配 QQ/网易等国内邮箱",
+   "腾讯元宝搜索"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L55: **基础抓包无需配置系统代理。** Hx0 鹰眼是一款面向 Chrome、Firefox 和主流 Chromium 浏览器的轻量级安全工作台。它在用户真实标签页与登录态中统一提供**抓包与拦截改包（含 WebSocket）、流量重放、微型 ",
+   "L64: #### 🤖 杀手锏：全流程 AI 智能赋能 (BYOK)",
+   "L93: |**AI 分析（可选）**|单包分析基于实际捕获的请求/响应证据；批量分析在独立工作台逐条归纳并汇总。AI 任务台支持多阶段任务、Skills 与运行中补充线索。提供 OpenAI、DeepSeek、Grok、MiniMax、Gemini"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-11-28",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

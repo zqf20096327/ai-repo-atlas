@@ -1,6 +1,6 @@
 # mominalix/ESG-Analysis-Using-Retrieval-Augmented-Generation-Engine
 
-⭐ 42 · Python · 推送 2026-11-01 · [GitHub](https://github.com/mominalix/ESG-Analysis-Using-Retrieval-Augmented-Generation-Engine) · 个人维护
+⭐ 43 · Python · 推送 2026-11-01 · [GitHub](https://github.com/mominalix/ESG-Analysis-Using-Retrieval-Augmented-Generation-Engine) · 个人维护
 
 **面向 ESG 文档的证据溯源 RAG 应用：检索、引用核查与报告生成**
 
@@ -45,12 +45,12 @@ ESG Evidence Studio 是一个证据落地的 RAG 应用：FastAPI 后端 + Strea
 ```mermaid
 xychart-beta
     title "mominalix/ESG-Analysis-Using-Retrieval-Augmented-Generation-Engine 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-16", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-16", "2026-11-29"]
     y-axis "stars" 41 --> 45
-    line [43, 44, 43, 42, 42]
+    line [43, 44, 43, 42, 43]
 ```
 
-2026-10-26 43 → 2026-11-28 42（-1）
+2026-10-27 43 → 2026-11-29 43（+0）
 
 
 ---

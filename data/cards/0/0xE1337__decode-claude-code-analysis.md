@@ -1,6 +1,6 @@
 # 0xE1337/decode-claude-code-analysis
 
-⭐ 22 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/0xE1337/decode-claude-code-analysis) · [官网](https://0xE1337.github.io/decode-claude-code-analysis/) · 个人维护 · 中文 README
+⭐ 23 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/0xE1337/decode-claude-code-analysis) · [官网](https://0xE1337.github.io/decode-claude-code-analysis/) · 个人维护 · 中文 README
 
 **Claude Code v2.1.88 架构深度解析文档（12 章）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xE1337/decode-claude-code-analysis 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-26 22 → 2026-11-28 22（+0）
+2026-10-27 22 → 2026-11-29 23（+1）
 
 
 ---

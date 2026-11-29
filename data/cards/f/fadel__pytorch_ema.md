@@ -1,6 +1,6 @@
 # fadel/pytorch_ema
 
-⭐ 445 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/fadel/pytorch_ema) · 个人维护
+⭐ 446 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/fadel/pytorch_ema) · 个人维护
 
 **PyTorch 小库：维护模型参数的指数移动平均**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fadel/pytorch_ema 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-23", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-23", "2026-11-29"]
     y-axis "stars" 444 --> 447
-    line [446, 445, 445]
+    line [446, 445, 446]
 ```
 
-2026-10-26 446 → 2026-11-28 445（-1）
+2026-10-27 446 → 2026-11-29 446（+0）
 
 
 ---

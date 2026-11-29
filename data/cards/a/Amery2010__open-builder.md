@@ -1,6 +1,6 @@
 # Amery2010/open-builder
 
-⭐ 113 · TypeScript · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/Amery2010/open-builder) · [官网](https://builder.u14.app) · 个人维护 · 中文 README
+⭐ 114 · TypeScript · GPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/Amery2010/open-builder) · [官网](https://builder.u14.app) · 个人维护 · 中文 README
 
 **开源 AI 网页应用生成器：对话式构建、编辑与预览**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Amery2010/open-builder 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 91 --> 115
-    line [93, 109, 110, 111, 112, 113, 113]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 91 --> 116
+    line [93, 109, 110, 111, 112, 113, 114]
 ```
 
-2026-10-26 93 → 2026-11-28 113（+20）
+2026-10-27 93 → 2026-11-29 114（+21）
 
 
 ---

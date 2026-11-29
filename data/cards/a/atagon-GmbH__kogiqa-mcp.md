@@ -1,6 +1,6 @@
 # atagon-GmbH/kogiqa-mcp
 
-⭐ 86 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/atagon-GmbH/kogiqa-mcp) · [官网](https://www.npmjs.com/package/kogiqa-mcp) · 组织维护
+⭐ 86 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/atagon-GmbH/kogiqa-mcp) · [官网](https://www.npmjs.com/package/kogiqa-mcp) · 组织维护
 
 **供 LLM agent 使用的无选择器浏览器自动化 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atagon-GmbH/kogiqa-mcp 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-29"]
     y-axis "stars" 85 --> 92
     line [91, 88, 87, 86, 86]
 ```
 
-2026-10-26 91 → 2026-11-28 86（-5）
+2026-10-27 91 → 2026-11-29 86（-5）
 
 
 ---

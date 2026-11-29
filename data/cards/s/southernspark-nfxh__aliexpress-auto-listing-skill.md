@@ -1,6 +1,6 @@
 # southernspark-nfxh/aliexpress-auto-listing-skill
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-08-07 · [GitHub](https://github.com/southernspark-nfxh/aliexpress-auto-listing-skill) · 个人维护 · 中文 README
+⭐ 42 · Python · NOASSERTION · 推送 2026-08-07 · [GitHub](https://github.com/southernspark-nfxh/aliexpress-auto-listing-skill) · 个人维护 · 中文 README
 
 **速卖通自动上架 AI 技能包：1688采集→店小秘→一键上架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "southernspark-nfxh/aliexpress-auto-listing-skill 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 24 --> 39
-    line [25, 28, 29, 30, 31, 32, 33, 38]
+    title "southernspark-nfxh/aliexpress-auto-listing-skill 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 24 --> 43
+    line [25, 28, 29, 30, 31, 32, 33, 38, 42]
 ```
 
-2026-10-26 25 → 2026-11-28 38（+13）
+2026-10-27 25 → 2026-11-29 42（+17）
 
 
 ---

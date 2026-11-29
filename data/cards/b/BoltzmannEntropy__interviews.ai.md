@@ -1,6 +1,6 @@
 # BoltzmannEntropy/interviews.ai
 
-⭐ 4,901 · 推送 2026-11-21 · [GitHub](https://github.com/BoltzmannEntropy/interviews.ai) · [官网](https://interviews.ai) · 个人维护
+⭐ 4,902 · 推送 2026-11-21 · [GitHub](https://github.com/BoltzmannEntropy/interviews.ai) · [官网](https://interviews.ai) · 个人维护
 
 **为深度学习求职者与研究生提供带完整解答的面试题集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BoltzmannEntropy/interviews.ai 星数(近 5 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 4898 --> 4902
-    line [4899, 4900, 4899, 4901, 4901]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 4898 --> 4903
+    line [4899, 4900, 4899, 4901, 4902]
 ```
 
-2026-11-19 4,899 → 2026-11-28 4,901（+2）
+2026-11-19 4,899 → 2026-11-29 4,902（+3）
 
 
 ---

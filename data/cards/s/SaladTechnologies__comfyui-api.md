@@ -1,6 +1,6 @@
 # SaladTechnologies/comfyui-api
 
-⭐ 462 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/SaladTechnologies/comfyui-api) · 组织维护
+⭐ 463 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/SaladTechnologies/comfyui-api) · 组织维护
 
 **把 ComfyUI 包装成无状态、可横向扩展的图像生成 API 服务器**
 
@@ -46,12 +46,12 @@ SaladTechnologies 维护的 ComfyUI API 封装服务器：接收 ComfyUI prompt 
 ```mermaid
 xychart-beta
     title "SaladTechnologies/comfyui-api 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 456 --> 463
-    line [457, 459, 457, 459, 460, 461, 462, 462]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 456 --> 464
+    line [457, 459, 457, 459, 460, 461, 462, 463]
 ```
 
-2026-10-26 457 → 2026-11-28 462（+5）
+2026-10-27 457 → 2026-11-29 463（+6）
 
 
 ---

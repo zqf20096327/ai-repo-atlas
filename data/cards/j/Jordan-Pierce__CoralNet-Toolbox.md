@@ -1,6 +1,6 @@
 # Jordan-Pierce/CoralNet-Toolbox
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/Jordan-Pierce/CoralNet-Toolbox) · [官网](https://pypi.org/project/coralnet-toolbox/) · 组织维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/Jordan-Pierce/CoralNet-Toolbox) · [官网](https://pypi.org/project/coralnet-toolbox/) · 组织维护
 
 **珊瑚礁底栖影像的人机协同标注与模型开发工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jordan-Pierce/CoralNet-Toolbox 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-10-26 57 → 2026-11-28 58（+1）
+2026-10-27 57 → 2026-11-29 59（+2）
 
 
 ---

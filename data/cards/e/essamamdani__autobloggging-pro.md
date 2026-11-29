@@ -43,12 +43,12 @@ AutoBlogging Pro 是一个 WordPress 插件（v0.1.0），基于仓库描述用�
 ```mermaid
 xychart-beta
     title "essamamdani/autobloggging-pro 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-26 23 → 2026-11-28 23（+0）
+2026-10-27 23 → 2026-11-29 23（+0）
 
 
 ---

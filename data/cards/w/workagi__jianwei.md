@@ -1,6 +1,6 @@
 # workagi/jianwei
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/workagi/jianwei) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/workagi/jianwei) · 组织维护 · 中文 README
 
 **自托管信息聚合监控：统一跟踪 X、公众号、搜索与 RSS 更新**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "workagi/jianwei 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 12（+1）
 
 
 ---

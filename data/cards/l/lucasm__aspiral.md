@@ -1,6 +1,6 @@
 # lucasm/aspiral
 
-⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
+⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
 
 **开源网页与 AI 多源聚合搜索助手，含隐私/碳足迹提示**
 
@@ -46,12 +46,12 @@ Aspiral（前身为 Findto）是一个开源搜索助手：在同一界面用同
 ```mermaid
 xychart-beta
     title "lucasm/aspiral 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-29"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-26 104 → 2026-11-28 104（+0）
+2026-11-26 104 → 2026-11-29 104（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aploide/spettro
 
-⭐ 38 · Go · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/Aploide/spettro) · [官网](https://spettro.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端多 agent 编程助手，连接本地/远端模型自动规划编码测试**
 
@@ -11,7 +11,7 @@ Go 编写、基于 Bubble Tea TUI 的终端多 agent 编程助手。通过 spett
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

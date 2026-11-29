@@ -1,6 +1,6 @@
 # sachin-sinha/BangDB
 
-⭐ 59 · Shell · 推送 2026-11-10 · [GitHub](https://github.com/sachin-sinha/BangDB) · [官网](http://bangdb.com) · 个人维护
+⭐ 59 · Shell · 推送 2026-11-28 · [GitHub](https://github.com/sachin-sinha/BangDB) · [官网](http://bangdb.com) · 个人维护
 
 **面向开发者/企业的融合 NoSQL 数据库，含流处理与机器学习**
 
@@ -46,12 +46,12 @@ C/C++ 编写的 NoSQL 数据库，支持键值、文档、列、时序与大对�
 ```mermaid
 xychart-beta
     title "sachin-sinha/BangDB 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-10-26 59 → 2026-11-28 59（+0）
+2026-10-27 59 → 2026-11-29 59（+0）
 
 
 ---

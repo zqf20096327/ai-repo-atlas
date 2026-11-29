@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleHelix
 
-⭐ 1,122 · Python · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/PaddlePaddle/PaddleHelix) · 组织维护 · 中文 README
+⭐ 1,121 · Python · NOASSERTION · 推送 2026-03-31 · [GitHub](https://github.com/PaddlePaddle/PaddleHelix) · 组织维护 · 中文 README
 
 **生物计算工具集：药物发现、疫苗设计与精准医疗的深度学习平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleHelix 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-11-29"]
     y-axis "stars" 1120 --> 1124
-    line [1123, 1122, 1123, 1122, 1121, 1122, 1122]
+    line [1123, 1122, 1123, 1122, 1121, 1122, 1121]
 ```
 
-2026-10-26 1,123 → 2026-11-28 1,122（-1）
+2026-10-27 1,123 → 2026-11-29 1,121（-2）
 
 
 ---

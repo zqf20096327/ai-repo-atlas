@@ -1,6 +1,6 @@
 # SuryaUT/EMG-Winter-Soldier-Arm
 
-⭐ 13 · C · MIT · 推送 2026-07-29 · [GitHub](https://github.com/SuryaUT/EMG-Winter-Soldier-Arm) · 个人维护
+⭐ 12 · C · MIT · 推送 2026-07-29 · [GitHub](https://github.com/SuryaUT/EMG-Winter-Soldier-Arm) · 个人维护
 
 **EMG 肌电控制仿生手臂：ESP32-S3 上端到端手势分类与驱动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SuryaUT/EMG-Winter-Soldier-Arm 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-14", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-14", "2026-11-29"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    line [12, 13, 12]
 ```
 
-2026-10-26 12 → 2026-11-28 13（+1）
+2026-10-27 12 → 2026-11-29 12（+0）
 
 
 ---

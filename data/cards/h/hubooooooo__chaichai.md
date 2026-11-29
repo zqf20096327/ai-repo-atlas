@@ -1,6 +1,6 @@
 # hubooooooo/chaichai
 
-⭐ 9 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/hubooooooo/chaichai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 AI 助手接入 189 个软件拆解工具，帮你用中文看懂软件运作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

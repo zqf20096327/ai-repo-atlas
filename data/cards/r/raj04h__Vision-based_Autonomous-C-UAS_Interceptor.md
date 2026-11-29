@@ -1,6 +1,6 @@
 # raj04h/Vision-based_Autonomous-C-UAS_Interceptor
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/raj04h/Vision-based_Autonomous-C-UAS_Interceptor) · [官网](https://deepwiki.com/raj04h/Vision-Based-Autonomous-Counter-Drone-System) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/raj04h/Vision-based_Autonomous-C-UAS_Interceptor) · [官网](https://deepwiki.com/raj04h/Vision-Based-Autonomous-Counter-Drone-System) · 个人维护
 
 **视觉自主反无人机的拦截无人机系统：检测、跟踪并追捕空中目标**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raj04h/Vision-based_Autonomous-C-UAS_Interceptor 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-28 11 → 2026-11-28 13（+2）
+2026-10-28 11 → 2026-11-29 14（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # elkimek/get-based
 
-⭐ 168 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
+⭐ 170 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
 
-**本地优先的个人健康仪表盘，整合化验、DNA、可穿戴与可选 AI 分析**
+**个人健康数据仪表盘：整合化验、DNA、穿戴与光照记录**
 
-getbased 是开源、本地优先的健康仪表盘 PWA，数据默认存于浏览器存储，无需账号。用户可导入化验报告（数值、单位、参考范围）、原始 DNA、可穿戴数据、体测与光照记录，查看趋势与 Biology Scores。可选功能包括：基于所选健康上下文与文档的 AI 问答、端侧或远程语音、知识库索引、加密同步与密码保护分享、Agent Access。声明 Biology Scores 与 AI 解释仅支持学习与健康用途，不替代医疗诊断。支持 Vercel/Cloudflare Pages 部署或 Node.js 本地运行。
+开源、local-first 的浏览器端健康仪表盘，无账户要求。可导入化验报告（数值/单位/参考区间）、原始 DNA、穿戴设备与人体测量数据，追踪日晒、UV、室内光照与 EMF，记录病史、饮食、睡眠与用药史，支持多档案、Biology Scores 与趋势对比。核心追踪功能无需 AI；AI 问答为可选项，支持 PPQ、OpenRouter、本地 OpenAI 兼容服务器等路径。数据默认存于浏览器存储，提供加密同步、密码保护分享与备份导出。部署方式为一键 Vercel/Cloudflare 或本地 Node.js 运行；声明 AI 解释不替代医疗诊断。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ getbased 是开源、本地优先的健康仪表盘 PWA，数据默认存于浏�
 
 ## 能力要点
 
-- 化验、DNA、可穿戴、光照、生活方式记录整合到单一浏览器工作区
-- 可选 AI：远程激活前标识目的地并请求批准，语音可端侧运行
-- 配置文件加密同步、密码保护分享与本地知识库索引
-- 纯 PWA，无终端的 Vercel/Cloudflare 一键部署，AGPL-3.0-or-later 许可
+- 化验报告、DNA、穿戴、光照与生活方式数据整合入一个浏览器工作区
+- 数据默认存于浏览器存储，支持加密同步与密码保护分享
+- 可选 AI 问答支持多服务商路径与本地 OpenAI 兼容服务器
+- 纯 PWA，无需终端即可一键部署自有 HTTPS 副本
 
 ## 适用场景
 
-- 把多次化验报告的趋势和自算指标放在本地统一查看
-- 结合 DNA 与可穿戴数据记录生活方式与补充剂历史
-- 在自托管部署中用本地 OpenAI 兼容服务做健康语境问答
-- 生成独立档案并为家人创建定制健康报告
+- 集中管理历次血液化验指标并查看趋势
+- 导入 DNA 数据并按 SNP 记录健康信息
+- 自托管个人健康仪表盘且数据不出本地
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+ · 领域:健康/个人数据管理
 
 ## 证据(README 行号)
 
 > L3: **getbased** is an open-source, local-first health dashboard. Bring labs, DNA,
-> L54: Normal tracking works without AI. Supported AI paths include PPQ, Routstr,
-> L71: **getbased** is a pure PWA: all health records stay in your own browser storage, and you can run your own private H
+> L22: - Ask optional AI questions using selected health context, your documents and interpretive lenses. Voice can run on
+> L26: **Insight**. Biology Scores and AI explanations support learning and wellness;
+> L59: Normal tracking works without AI. Supported AI paths include PPQ, Routstr,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "elkimek/get-based 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 146 --> 170
-    line [149, 151, 153, 156, 157, 148, 161, 162, 163, 164, 166, 168, 168]
+    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 146 --> 172
+    line [149, 151, 153, 156, 157, 148, 161, 162, 163, 164, 166, 168, 170]
 ```
 
-2026-10-26 149 → 2026-11-28 168（+19）
+2026-10-27 149 → 2026-11-29 170（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d11aeb8820fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `da50c78d3549` · [字段定义](../../DATASET.md)*

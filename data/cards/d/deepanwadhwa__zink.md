@@ -46,12 +46,12 @@ ZINK 提供 Python 包与 Docker REST API，用零样本 NER 模型（GLiNER 架
 ```mermaid
 xychart-beta
     title "deepanwadhwa/zink 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-10-26 112 → 2026-11-28 112（+0）
+2026-10-27 112 → 2026-11-29 112（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Lauricamphoric300/Termux-Commands
 
-⭐ 18 · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lauricamphoric300/Termux-Commands) · 个人维护
+⭐ 17 · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Lauricamphoric300/Termux-Commands) · 个人维护
 
 **在 Android Termux 上一键安装常用 Linux 包的脚本工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Lauricamphoric300/Termux-Commands 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-18", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-18", "2026-11-29"]
     y-axis "stars" 14 --> 19
-    line [15, 17, 18, 18]
+    line [15, 17, 18, 17]
 ```
 
-2026-10-26 15 → 2026-11-28 18（+3）
+2026-10-27 15 → 2026-11-29 17（+2）
 
 
 ---

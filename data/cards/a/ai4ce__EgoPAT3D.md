@@ -1,6 +1,6 @@
 # ai4ce/EgoPAT3D
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2025-12-02 · [GitHub](https://github.com/ai4ce/EgoPAT3D) · [官网](https://ai4ce.github.io/EgoPAT3D/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **CVPR 2022 第一人称 3D 动作目标预测数据集与基线方法**
 
@@ -11,7 +11,7 @@ CVPR 2022 论文的官方仓库：发布 EgoPAT3D 多模态数据集（约 108 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

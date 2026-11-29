@@ -1,6 +1,6 @@
 # yazgx97/MLSecOps-DevSecOps-Awesome
 
-⭐ 22 · Groovy · MIT · 推送 2026-11-19 · [GitHub](https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome) · 个人维护
+⭐ 22 · Groovy · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome) · 个人维护
 
 **MLSecOps/DevSecOps 资源与工具策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yazgx97/MLSecOps-DevSecOps-Awesome 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-29"]
     y-axis "stars" 21 --> 24
     line [22, 23, 22, 22]
 ```
 
-2026-10-26 22 → 2026-11-28 22（+0）
+2026-10-27 22 → 2026-11-29 22（+0）
 
 
 ---

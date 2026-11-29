@@ -1,6 +1,6 @@
 # Devinterview-io/python-ml-interview-questions
 
-⭐ 61 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/python-ml-interview-questions) · 组织维护
+⭐ 60 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/python-ml-interview-questions) · 组织维护
 
 **面向求职者的 Python/ML 面试问答清单（100 题）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Devinterview-io/python-ml-interview-questions 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
     y-axis "stars" 58 --> 62
-    line [59, 60, 59, 60, 61, 61]
+    line [59, 60, 59, 60, 61, 60]
 ```
 
-2026-10-26 59 → 2026-11-28 61（+2）
+2026-10-27 59 → 2026-11-29 60（+1）
 
 
 ---

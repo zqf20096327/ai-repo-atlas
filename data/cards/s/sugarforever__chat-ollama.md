@@ -1,6 +1,6 @@
 # sugarforever/chat-ollama
 
-⭐ 3,530 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/sugarforever/chat-ollama) · 组织维护
+⭐ 3,531 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/sugarforever/chat-ollama) · 组织维护
 
 **自托管 AI agent 对话应用：本地/托管模型加文档知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sugarforever/chat-ollama 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 3523 --> 3531
-    line [3524, 3528, 3527, 3528, 3530]
+    title "sugarforever/chat-ollama 星数(近 6 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 3523 --> 3532
+    line [3524, 3528, 3527, 3528, 3530, 3531]
 ```
 
-2026-11-15 3,524 → 2026-11-28 3,530（+6）
+2026-11-15 3,524 → 2026-11-29 3,531（+7）
 
 
 ---

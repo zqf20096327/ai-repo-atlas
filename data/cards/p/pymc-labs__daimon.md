@@ -1,6 +1,6 @@
 # pymc-labs/daimon
 
-⭐ 27 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/pymc-labs/daimon) · [官网](https://daimon.pymc-labs.com/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/pymc-labs/daimon) · [官网](https://daimon.pymc-labs.com/) · 组织维护
 
 **面向团队聊天的开源数据科学 agent，运行分析并回帖**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pymc-labs/daimon 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    title "pymc-labs/daimon 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 23 --> 28
-    line [24, 26, 27]
+    line [24, 26, 27, 27]
 ```
 
-2026-10-26 24 → 2026-11-28 27（+3）
+2026-10-27 24 → 2026-11-29 27（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DataFog/datafog-python
 
-⭐ 80 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DataFog/datafog-python) · [官网](https://datafog.ai) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DataFog/datafog-python) · [官网](https://datafog.ai) · 组织维护
 
 **面向 AI 应用的离线 PII 检测与脱敏 Python 库**
 
@@ -47,12 +47,12 @@ Python 库，通过 regex 引擎检测并脱敏个人身份信息（邮箱/电�
 ```mermaid
 xychart-beta
     title "DataFog/datafog-python 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 78 --> 81
+    line [80, 79]
 ```
 
-2026-10-26 80 → 2026-11-28 80（+0）
+2026-10-27 80 → 2026-11-29 79（-1）
 
 
 ---

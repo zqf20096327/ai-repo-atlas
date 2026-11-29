@@ -1,6 +1,6 @@
 # phd-benel/PowerLine-MTYOLO
 
-⭐ 17 · 推送 2026-10-09 · [GitHub](https://github.com/phd-benel/PowerLine-MTYOLO) · [官网](https://www.mdpi.com/2504-446X/9/7/505) · 组织维护
+⭐ 18 · 推送 2026-10-09 · [GitHub](https://github.com/phd-benel/PowerLine-MTYOLO) · [官网](https://www.mdpi.com/2504-446X/9/7/505) · 组织维护
 
 **多任务 YOLO 模型：无人机影像中同时分割电缆与检测断股**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phd-benel/PowerLine-MTYOLO 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-26 17 → 2026-11-28 17（+0）
+2026-10-27 17 → 2026-11-29 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LucasDuys/forge
 
-⭐ 57 · JavaScript · MIT · 推送 2026-07-15 · [GitHub](https://github.com/LucasDuys/forge) · [官网](https://lucasduys.github.io/forge/) · 个人维护
+⭐ 58 · JavaScript · MIT · 推送 2026-07-15 · [GitHub](https://github.com/LucasDuys/forge) · [官网](https://lucasduys.github.io/forge/) · 个人维护
 
 **Claude Code 插件：把一行想法自动变成已测试已提交的代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LucasDuys/forge 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 55 --> 59
-    line [56, 58, 56, 57, 57]
+    line [56, 58, 56, 57, 58]
 ```
 
-2026-10-26 56 → 2026-11-28 57（+1）
+2026-10-27 56 → 2026-11-29 58（+2）
 
 
 ---

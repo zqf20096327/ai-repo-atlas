@@ -1,6 +1,6 @@
 # Wuki60/MrCuisineVibeConnect
 
-⭐ 89 · Kotlin · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 组织维护
+⭐ 94 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 组织维护
 
 **Lidl Monsieur Cuisine 料理机器人的第三方替换界面与应用生态**
 
@@ -46,13 +46,13 @@ Toque 替换 Lidl Monsieur Cuisine Connect/Smart 机器人原厂应用，运行�
 
 ```mermaid
 xychart-beta
-    title "Wuki60/MrCuisineVibeConnect 星数(近 11 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 9 --> 96
-    line [16, 36, 56, 58, 60, 63, 65, 72, 82, 84, 89]
+    title "Wuki60/MrCuisineVibeConnect 星数(近 12 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 101
+    line [16, 36, 56, 58, 60, 63, 65, 72, 82, 84, 89, 94]
 ```
 
-2026-11-16 16 → 2026-11-28 89（+73）
+2026-11-16 16 → 2026-11-29 94（+78）
 
 
 ---

@@ -1,6 +1,6 @@
 # bug-ops/zeph
 
-⭐ 67 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
+⭐ 67 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
 
 **记忆优先的长期任务 AI agent：本地/云/去中心化运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bug-ops/zeph 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "bug-ops/zeph 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 64 --> 68
-    line [65, 66, 67]
+    line [65, 66, 67, 67]
 ```
 
-2026-10-26 65 → 2026-11-28 67（+2）
+2026-10-27 65 → 2026-11-29 67（+2）
 
 
 ---

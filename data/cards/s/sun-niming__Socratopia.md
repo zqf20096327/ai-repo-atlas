@@ -41,6 +41,18 @@
 > L19: |Agent 评测任务包|`agent-task-datasets/`（三套；含评分方锚点答案）|
 > L30: **这是打包产物的仓库，不是可编译的源码树。** 没有构建流水线会从源码重新生成 bundle，所有改动都是对编译产物（webpack/esbuild 输出）的外科式补丁，靠 `node --check` / acorn 加就地冒
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sun-niming/Socratopia 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e508aa7b3a81` · [字段定义](../../DATASET.md)*

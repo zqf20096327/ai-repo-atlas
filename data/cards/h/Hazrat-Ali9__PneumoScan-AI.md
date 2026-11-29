@@ -1,6 +1,6 @@
 # Hazrat-Ali9/PneumoScan-AI
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2026-05-08 · [GitHub](https://github.com/Hazrat-Ali9/PneumoScan-AI) · [官网](https://github.com/Hazrat-Ali9/PneumoScan-AI) · 个人维护
+⭐ 43 · Jupyter Notebook · MIT · 推送 2026-05-08 · [GitHub](https://github.com/Hazrat-Ali9/PneumoScan-AI) · [官网](https://github.com/Hazrat-Ali9/PneumoScan-AI) · 个人维护
 
 **胸部 X 光片肺炎检测与肺部异常分割的深度学习项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/PneumoScan-AI 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 20 --> 44
-    line [22, 23, 22, 28, 32, 34, 36, 37, 41, 42]
+    title "Hazrat-Ali9/PneumoScan-AI 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 20 --> 45
+    line [22, 23, 22, 28, 32, 34, 36, 37, 41, 42, 43]
 ```
 
-2026-10-26 22 → 2026-11-28 42（+20）
+2026-10-27 22 → 2026-11-29 43（+21）
 
 
 ---

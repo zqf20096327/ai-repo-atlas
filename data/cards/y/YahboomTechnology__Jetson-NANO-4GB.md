@@ -1,6 +1,6 @@
 # YahboomTechnology/Jetson-NANO-4GB
 
-⭐ 29 · 推送 2026-08-14 · [GitHub](https://github.com/YahboomTechnology/Jetson-NANO-4GB) · [官网](https://category.yahboom.net/products/jetson-nano-sub) · 组织维护 · 中文 README
+⭐ 30 · 推送 2026-08-14 · [GitHub](https://github.com/YahboomTechnology/Jetson-NANO-4GB) · [官网](https://category.yahboom.net/products/jetson-nano-sub) · 组织维护 · 中文 README
 
 **Jetson Nano 4GB 开发套件的硬件介绍与支持文档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "YahboomTechnology/Jetson-NANO-4GB 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-10-26 28 → 2026-11-28 29（+1）
+2026-10-27 28 → 2026-11-29 30（+2）
 
 
 ---

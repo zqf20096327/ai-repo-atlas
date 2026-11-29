@@ -1,6 +1,6 @@
 # ID-Robots/clawbox
 
-⭐ 36 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/ID-Robots/clawbox) · [官网](https://clawbox.com) · 组织维护
 
 **运行在 NVIDIA Jetson 上的私人 AI 助手整机及配套操作系统**
 
@@ -44,13 +44,13 @@ ID Robots Ltd. 生产的桌面级 AI 助手硬件：NVIDIA Jetson Orin Nano 8GB�
 
 ```mermaid
 xychart-beta
-    title "ID-Robots/clawbox 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 30 --> 37
-    line [31, 32, 33, 31, 33, 34, 35, 36]
+    title "ID-Robots/clawbox 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 30 --> 38
+    line [31, 32, 33, 31, 33, 34, 35, 36, 37]
 ```
 
-2026-10-26 31 → 2026-11-28 36（+5）
+2026-10-27 31 → 2026-11-29 37（+6）
 
 
 ---

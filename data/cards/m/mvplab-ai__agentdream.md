@@ -1,6 +1,6 @@
 # mvplab-ai/agentdream
 
-⭐ 19 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
 
 **给 AI agent 做睡眠期记忆整理的 CLI/库：合并去重、纠错、出报告**
 
@@ -41,6 +41,18 @@ agentdream 读取 agent 已有的记忆存储（markdown 文件夹、JSON/JSONL�
 > L149: agentdream is a **maintenance pass** over a memory store you already have. It is not a new memory
 > L155: |**agentdream**|Sleep-time consolidation CLI / library / MCP server|Your machine (stdlib-only; optional local or A
 > L9: **Sleep-time memory consolidation ("dreaming") for any agent and any model — local-first, reviewable, zero dependenc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mvplab-ai/agentdream 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
+```
+
+2026-11-28 19 → 2026-11-29 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pixie-agent/pixie
 
-⭐ 11 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/pixie-agent/pixie) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/pixie-agent/pixie) · 个人维护 · 中文 README
 
 **可插拔 agent CLI 的桌面工作台：多会话并行与知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pixie-agent/pixie 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-28"]
+    x-axis ["2026-11-16", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-16 11 → 2026-11-28 11（+0）
+2026-11-16 11 → 2026-11-29 11（+0）
 
 
 ---

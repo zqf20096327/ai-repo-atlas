@@ -1,6 +1,6 @@
 # nashtech-garage/ntg-agent
 
-⭐ 101 · C# · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/nashtech-garage/ntg-agent) · 组织维护
+⭐ 103 · C# · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/nashtech-garage/ntg-agent) · 组织维护
 
 **基于 Microsoft Agent Framework 的 C# 聊天机器人示例项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nashtech-garage/ntg-agent 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 97 --> 102
-    line [98, 99, 100, 101, 101]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 97 --> 104
+    line [98, 99, 100, 101, 103]
 ```
 
-2026-10-26 98 → 2026-11-28 101（+3）
+2026-10-27 98 → 2026-11-29 103（+5）
 
 
 ---

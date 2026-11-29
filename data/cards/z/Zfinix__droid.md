@@ -46,12 +46,12 @@ Droid 是一个 Android 应用（dev.aster.probe），通过无障碍服务让 A
 ```mermaid
 xychart-beta
     title "Zfinix/droid 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
+    x-axis ["2026-11-27", "2026-11-29"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-27 11 → 2026-11-28 11（+0）
+2026-11-27 11 → 2026-11-29 11（+0）
 
 
 ---

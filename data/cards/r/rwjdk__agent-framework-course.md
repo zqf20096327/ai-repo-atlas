@@ -1,6 +1,6 @@
 # rwjdk/agent-framework-course
 
-⭐ 42 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/rwjdk/agent-framework-course) · [官网](https://www.udemy.com/course/ai-in-c-sharp-using-the-microsoft-agent-framework/?referralCode=34AF1BFA81E5E0C407A2) · 个人维护
+⭐ 43 · C# · MIT · 推送 2026-11-11 · [GitHub](https://github.com/rwjdk/agent-framework-course) · [官网](https://www.udemy.com/course/ai-in-c-sharp-using-the-microsoft-agent-framework/?referralCode=34AF1BFA81E5E0C407A2) · 个人维护
 
 **C# 版 Microsoft Agent Framework 入门课程**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "rwjdk/agent-framework-course 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-23", "2026-11-28"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-10-27", "2026-11-23", "2026-11-29"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-10-26 41 → 2026-11-28 42（+1）
+2026-10-27 41 → 2026-11-29 43（+2）
 
 
 ---

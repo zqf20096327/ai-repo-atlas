@@ -1,6 +1,6 @@
 # chengyuZou/EmaAgent-Python-Prototype
 
-⭐ 24 · Python · 推送 2026-04-23 · [GitHub](https://github.com/chengyuZou/EmaAgent-Python-Prototype) · [官网](https://www.bilibili.com/video/BV19WZgBfEJ9/?spm_id_from=333.1387.0.0) · 个人维护 · 中文 README
+⭐ 23 · Python · 推送 2026-04-23 · [GitHub](https://github.com/chengyuZou/EmaAgent-Python-Prototype) · [官网](https://www.bilibili.com/video/BV19WZgBfEJ9/?spm_id_from=333.1387.0.0) · 个人维护 · 中文 README
 
 **面向 Live2D 角色的多模式 AI 智能体应用（对话/工具/剧情RAG）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chengyuZou/EmaAgent-Python-Prototype 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-10-26 24 → 2026-11-28 24（+0）
+2026-10-27 24 → 2026-11-29 23（-1）
 
 
 ---

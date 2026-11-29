@@ -1,6 +1,6 @@
 # AryabhattaLabs/agent-tool-result-reducer
 
-⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/AryabhattaLabs/agent-tool-result-reducer) · [官网](https://aryabhattalabs.com/#developers) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/AryabhattaLabs/agent-tool-result-reducer) · [官网](https://aryabhattalabs.com/#developers) · 组织维护
 
 **为 LLM agent 压缩超大 JSON 工具结果并保留缺失说明的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AryabhattaLabs/agent-tool-result-reducer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-26 4 → 2026-11-28 4（+0）
+2026-11-26 4 → 2026-11-29 3（-1）
 
 
 ---

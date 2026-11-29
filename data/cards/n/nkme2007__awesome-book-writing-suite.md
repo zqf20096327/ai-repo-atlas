@@ -1,6 +1,6 @@
 # nkme2007/awesome-book-writing-suite
 
-⭐ 18 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/nkme2007/awesome-book-writing-suite) · 个人维护
+⭐ 17 · MIT · 推送 2026-04-15 · [GitHub](https://github.com/nkme2007/awesome-book-writing-suite) · 个人维护
 
 **面向作者的 Claude 图书写作工作室：12 个技能按流水线编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nkme2007/awesome-book-writing-suite 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-25", "2026-11-29"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    line [17, 18, 17]
 ```
 
-2026-10-26 17 → 2026-11-28 18（+1）
+2026-10-27 17 → 2026-11-29 17（+0）
 
 
 ---

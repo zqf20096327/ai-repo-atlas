@@ -40,6 +40,18 @@
 > L14: **12 phases · 46 modules · 461 topics · 18 months**
 > L20: The full course, laid out exactly like the site's sidebar. Expand a module to see its lessons; every item opens tha
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ehsaanqazi/ai-mastery 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-11-28 9 → 2026-11-29 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `66398f6c4d31` · [字段定义](../../DATASET.md)*

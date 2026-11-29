@@ -1,6 +1,6 @@
 # liberation-data/fornax
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/liberation-data/fornax) · [官网](https://fornax4j.org/) · 组织维护
+⭐ 3 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/liberation-data/fornax) · [官网](https://fornax4j.org/) · 组织维护
 
 **让 Java 开发者在 JVM 内以方法调用方式运行本地开源生成模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liberation-data/fornax 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
+    x-axis ["2026-11-27", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-28 3（+0）
+2026-11-27 3 → 2026-11-29 3（+0）
 
 
 ---

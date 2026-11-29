@@ -1,6 +1,6 @@
 # TheAlgorithms/Mojo
 
-⭐ 63 · Mojo · MIT · 推送 2026-02-09 · [GitHub](https://github.com/TheAlgorithms/Mojo) · 组织维护
+⭐ 64 · Mojo · MIT · 推送 2026-02-09 · [GitHub](https://github.com/TheAlgorithms/Mojo) · 组织维护
 
 **用 Mojo 实现的算法合集，面向教学**
 
@@ -44,12 +44,12 @@ TheAlgorithms 社区维护的算法仓库的 Mojo 版本：以 Mojo 语言实现
 ```mermaid
 xychart-beta
     title "TheAlgorithms/Mojo 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-10-26 62 → 2026-11-28 63（+1）
+2026-10-27 62 → 2026-11-29 64（+2）
 
 
 ---

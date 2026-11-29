@@ -1,6 +1,6 @@
 # masteranime/n8n-claude-skills
 
-⭐ 34 · Shell · MIT · 推送 2026-04-26 · [GitHub](https://github.com/masteranime/n8n-claude-skills) · 个人维护
+⭐ 35 · Shell · MIT · 推送 2026-04-26 · [GitHub](https://github.com/masteranime/n8n-claude-skills) · 个人维护
 
 **面向 Claude Code 的 n8n 工作流开发技能包（5 个 SKILL）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "masteranime/n8n-claude-skills 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 33, 34, 34]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 33, 34, 35]
 ```
 
-2026-10-26 33 → 2026-11-28 34（+1）
+2026-10-27 33 → 2026-11-29 35（+2）
 
 
 ---

@@ -44,13 +44,13 @@ Python 编写的 Hyperliquid 永续合约自动交易系统：LLM 仅输出结�
 
 ```mermaid
 xychart-beta
-    title "web3spreads/quant-flow 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "web3spreads/quant-flow 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43]
+    line [41, 42, 43, 43]
 ```
 
-2026-10-26 41 → 2026-11-28 43（+2）
+2026-10-27 41 → 2026-11-29 43（+2）
 
 
 ---

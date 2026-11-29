@@ -1,6 +1,6 @@
 # instantcms-dev/instantcms-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/instantcms-dev/instantcms-mcp) · [官网](https://www.npmjs.com/package/@maxisoft/instantcms-mcp) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/instantcms-dev/instantcms-mcp) · [官网](https://www.npmjs.com/package/@maxisoft/instantcms-mcp) · 组织维护
 
 **InstantCMS 2 开发用 MCP 服务器：101 个工具与源码校验的 API 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "instantcms-dev/instantcms-mcp 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 12, 12]
 ```
 
-2026-10-26 11 → 2026-11-28 12（+1）
+2026-10-27 11 → 2026-11-29 12（+1）
 
 
 ---

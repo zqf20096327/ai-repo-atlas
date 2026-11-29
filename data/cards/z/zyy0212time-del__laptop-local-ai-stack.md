@@ -41,6 +41,18 @@
 > L18: > **The best local model turned out not to be a model at all — it was a stack.**
 > L172: The evaluation behind this story is the published **Reasoning Budget Arena** —
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zyy0212time-del/laptop-local-ai-stack 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3e68b8c845f9` · [字段定义](../../DATASET.md)*

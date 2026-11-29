@@ -1,6 +1,6 @@
 # shynloc/ACKS-Office-Suite-Simplify
 
-⭐ 12 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/shynloc/ACKS-Office-Suite-Simplify) · [官网](https://pypi.org/project/acks-office/) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/shynloc/ACKS-Office-Suite-Simplify) · [官网](https://pypi.org/project/acks-office/) · 组织维护 · 中文 README
 
 **面向 AI Agent 与 Python 的四格式办公文档引擎（生成/读取/转换）**
 
@@ -45,12 +45,12 @@ ACKS Studio 出品的 Python 库（安装名 acks-office），按主题生成 Wo
 ```mermaid
 xychart-beta
     title "shynloc/ACKS-Office-Suite-Simplify 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-26 11 → 2026-11-28 12（+1）
+2026-10-27 11 → 2026-11-29 13（+2）
 
 
 ---

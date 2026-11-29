@@ -1,6 +1,6 @@
 # SenpaiSpide664/ai-visual-prompt-cookbook
 
-⭐ 5 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook) · 个人维护
+⭐ 208 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook) · 个人维护
 
 **给图像生成者的可复用 JSON 风格提示词数据集**
 
@@ -39,6 +39,18 @@
 
 > L1: # AI Visual Prompt Cookbook: Structured Style Prompt Collection — Dataset
 > L7: The AI Visual Prompt Cookbook is a structured dataset of reusable style definitions for AI image generation, distrib
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SenpaiSpide664/ai-visual-prompt-cookbook 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 228
+    line [5, 208]
+```
+
+2026-11-28 5 → 2026-11-29 208（+203）
 
 
 ---

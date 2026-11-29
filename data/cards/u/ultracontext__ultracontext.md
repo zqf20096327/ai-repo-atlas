@@ -1,6 +1,6 @@
 # ultracontext/ultracontext
 
-⭐ 452 · JavaScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/ultracontext/ultracontext) · [官网](https://ultracontext.com) · 组织维护
+⭐ 454 · JavaScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/ultracontext/ultracontext) · [官网](https://ultracontext.com) · 组织维护
 
 **多 AI agent 间实时捕获与共享上下文的开源基础设施**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ultracontext/ultracontext 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 423 --> 454
-    line [425, 426, 425, 440, 441, 442, 443, 452, 452]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 423 --> 456
+    line [425, 426, 425, 440, 441, 442, 443, 452, 454]
 ```
 
-2026-10-26 425 → 2026-11-28 452（+27）
+2026-10-27 425 → 2026-11-29 454（+29）
 
 
 ---

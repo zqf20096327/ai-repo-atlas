@@ -1,6 +1,6 @@
 # vgtitov/bsl-ai-toolkit
 
-⭐ 37 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/vgtitov/bsl-ai-toolkit) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/vgtitov/bsl-ai-toolkit) · 个人维护
 
 **给 1C:Enterprise (BSL) 开发者的 AI agent 工具集：规则/技能/MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vgtitov/bsl-ai-toolkit 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-28"]
+    title "vgtitov/bsl-ai-toolkit 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-29"]
     y-axis "stars" 32 --> 38
-    line [34, 35, 34, 33, 34, 35, 36, 37, 37]
+    line [35, 34, 33, 34, 35, 36, 37, 36]
 ```
 
-2026-10-26 34 → 2026-11-28 37（+3）
+2026-10-27 35 → 2026-11-29 36（+1）
 
 
 ---

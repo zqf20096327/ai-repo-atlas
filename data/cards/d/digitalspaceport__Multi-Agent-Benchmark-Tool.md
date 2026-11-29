@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "digitalspaceport/Multi-Agent-Benchmark-Tool 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-28"]
+    title "digitalspaceport/Multi-Agent-Benchmark-Tool 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29"]
     y-axis "stars" 15 --> 20
-    line [16, 17, 16, 18, 19, 19]
+    line [17, 16, 18, 19, 19]
 ```
 
-2026-10-26 16 → 2026-11-28 19（+3）
+2026-10-27 17 → 2026-11-29 19（+2）
 
 
 ---

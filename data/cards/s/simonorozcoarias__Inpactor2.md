@@ -41,6 +41,18 @@ Inpactor2 接收基因组组装的 FASTA 文件，使用多个神经网络（Inp
 > L6: Inpactor2 was designed and developed to detect reference LTR retrotransposons (LTR-RTs), filtering out those element
 > L10: Inpactor2 receives as input a genomic assembly and generates a library of semi-curated and classified LTR-RTs (in f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "simonorozcoarias/Inpactor2 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-11-28 30 → 2026-11-29 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7a71f7171a6a` · [字段定义](../../DATASET.md)*

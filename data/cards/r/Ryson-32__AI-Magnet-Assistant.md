@@ -1,6 +1,6 @@
 # Ryson-32/AI-Magnet-Assistant
 
-⭐ 210 · Vue · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Ryson-32/AI-Magnet-Assistant) · 个人维护 · 中文 README
+⭐ 209 · Vue · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Ryson-32/AI-Magnet-Assistant) · 个人维护 · 中文 README
 
 **聚合多引擎磁力链接并用 AI 筛选整理的桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ryson-32/AI-Magnet-Assistant 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-15", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-15", "2026-11-29"]
     y-axis "stars" 206 --> 211
-    line [207, 209, 210, 210]
+    line [207, 209, 210, 209]
 ```
 
-2026-10-26 207 → 2026-11-28 210（+3）
+2026-10-27 207 → 2026-11-29 209（+2）
 
 
 ---

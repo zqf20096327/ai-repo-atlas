@@ -1,6 +1,6 @@
 # Deepnar/presentation-forge
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Deepnar/presentation-forge) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Deepnar/presentation-forge) · 个人维护
 
 **本地自托管的 AI 学术演示文稿与报告生成器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Deepnar/presentation-forge 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-15", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-26 17 → 2026-11-28 18（+1）
+2026-10-27 17 → 2026-11-29 18（+1）
 
 
 ---

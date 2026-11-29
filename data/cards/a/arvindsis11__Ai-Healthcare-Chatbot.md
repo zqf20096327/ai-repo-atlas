@@ -44,13 +44,13 @@ FastAPI 后端 + Next.js 前端的全栈医疗健康对话应用：通过 RAG �
 
 ```mermaid
 xychart-beta
-    title "arvindsis11/Ai-Healthcare-Chatbot 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    title "arvindsis11/Ai-Healthcare-Chatbot 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
     y-axis "stars" 147 --> 152
-    line [148, 150, 151]
+    line [148, 150, 151, 151]
 ```
 
-2026-10-26 148 → 2026-11-28 151（+3）
+2026-10-27 148 → 2026-11-29 151（+3）
 
 
 ---

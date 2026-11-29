@@ -1,6 +1,6 @@
 # Wehuman01/aweswitch
 
-⭐ 28 · Python · MPL-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/Wehuman01/aweswitch) · 个人维护 · 中文 README
+⭐ 28 · Python · MPL-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Wehuman01/aweswitch) · 个人维护 · 中文 README
 
 **本地 CLI 启动器：切换 AI agent 的 API/模型配置档案**
 
@@ -45,12 +45,12 @@ Python CLI 工具，从 ~/.config/aweswitch/config.json 读取档案，提供两
 ```mermaid
 xychart-beta
     title "Wehuman01/aweswitch 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-10-26 28 → 2026-11-28 28（+0）
+2026-10-27 28 → 2026-11-29 28（+0）
 
 
 ---

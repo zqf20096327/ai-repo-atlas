@@ -45,12 +45,12 @@ WildEye Conservation 开发的 Web 应用，用 AI 分类配合人工标注处�
 ```mermaid
 xychart-beta
     title "WildEyeConservation/TrapTagger 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-10-26 45 → 2026-11-28 45（+0）
+2026-10-27 45 → 2026-11-29 45（+0）
 
 
 ---

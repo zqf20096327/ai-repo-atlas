@@ -1,6 +1,6 @@
 # thegreatola/motion-graphics-prompts
 
-⭐ 5 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/thegreatola/motion-graphics-prompts) · [官网](https://x.com/thegreatola) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让编码 agent 生成产品视频的提示词合集（23 个版本）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

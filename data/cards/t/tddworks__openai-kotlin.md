@@ -1,6 +1,6 @@
 # tddworks/openai-kotlin
 
-⭐ 58 · Kotlin · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/tddworks/openai-kotlin) · 个人维护
+⭐ 59 · Kotlin · Apache-2.0 · 推送 2025-12-18 · [GitHub](https://github.com/tddworks/openai-kotlin) · 个人维护
 
 **Kotlin 多平台 LLM 客户端 SDK：统一接入多家 AI 提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tddworks/openai-kotlin 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-13", "2026-11-28"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-10-27", "2026-11-13", "2026-11-29"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-10-26 57 → 2026-11-28 58（+1）
+2026-10-27 57 → 2026-11-29 59（+2）
 
 
 ---

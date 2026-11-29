@@ -41,6 +41,18 @@
 > L23: - **Pose:** pretrained YOLO11s-pose (CNN), 17 keypoints per frame.
 > L25: - **Phase model:** a unidirectional (causal) 2-layer LSTM over the last 32 frames (2.1 s), exported to ONNX.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aashritha-2005/MotionIQ-Squat-analysis 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-11-28 16 → 2026-11-29 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c011e9c58b50` · [字段定义](../../DATASET.md)*

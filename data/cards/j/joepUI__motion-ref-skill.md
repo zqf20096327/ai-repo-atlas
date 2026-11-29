@@ -40,6 +40,18 @@
 > L16: AI agent skill for UI motion design. 119 production-ready effects across 13 categories — describe your product scen
 > L18: Works with Claude Code, Codex, OpenClaw, and any SKILL.md-compatible agent.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joepUI/motion-ref-skill 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-28 11 → 2026-11-29 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5dfbaa46b8ed` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zoompilot/zoompilot
 
-⭐ 37 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zoompilot/zoompilot) · [官网](https://zoompilot.ai) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zoompilot/zoompilot) · [官网](https://zoompilot.ai) · 个人维护
 
 **面向马自达 CX-5/CX-9 的开源驾驶辅助系统（sunnypilot 分支）**
 
@@ -45,12 +45,12 @@ sunnypilot 的马自达优化分支，运行在 comma 设备上，目标为 2022
 ```mermaid
 xychart-beta
     title "zoompilot/zoompilot 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 29 --> 38
-    line [30, 31, 32, 30, 34, 36, 37, 37]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 29 --> 39
+    line [30, 31, 32, 30, 34, 36, 37, 38]
 ```
 
-2026-10-26 30 → 2026-11-28 37（+7）
+2026-10-27 30 → 2026-11-29 38（+8）
 
 
 ---

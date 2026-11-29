@@ -1,6 +1,6 @@
 # YN35/minisora
 
-⭐ 11 · Python · MIT · 推送 2025-12-02 · [GitHub](https://github.com/YN35/minisora) · [官网](https://note.com/__ramu0e__/n/ndf8da03ec7f3?sub_rt=share_pb) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为研究/学习者提供 OpenAI Sora 训练流程的最小 PyTorch 复现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

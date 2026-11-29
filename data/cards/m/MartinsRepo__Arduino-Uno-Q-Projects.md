@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MartinsRepo/Arduino-Uno-Q-Projects 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "MartinsRepo/Arduino-Uno-Q-Projects 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-10-26 40 → 2026-11-28 41（+1）
+2026-10-27 40 → 2026-11-29 41（+1）
 
 
 ---

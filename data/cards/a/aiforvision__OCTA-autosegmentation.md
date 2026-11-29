@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiforvision/OCTA-autosegmentation 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "aiforvision/OCTA-autosegmentation 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 50 --> 54
-    line [51, 52, 51, 53, 53]
+    line [52, 51, 53, 53]
 ```
 
-2026-10-26 51 → 2026-11-28 53（+2）
+2026-10-27 52 → 2026-11-29 53（+1）
 
 
 ---

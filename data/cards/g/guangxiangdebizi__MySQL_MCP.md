@@ -1,6 +1,6 @@
 # guangxiangdebizi/MySQL_MCP
 
-⭐ 81 · TypeScript · 推送 2025-12-17 · [GitHub](https://github.com/guangxiangdebizi/MySQL_MCP) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · 推送 2025-12-17 · [GitHub](https://github.com/guangxiangdebizi/MySQL_MCP) · 个人维护 · 中文 README
 
 **让 AI 助手安全操作 MySQL 数据库的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guangxiangdebizi/MySQL_MCP 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-10-26 81 → 2026-11-28 81（+0）
+2026-10-27 81 → 2026-11-29 82（+1）
 
 
 ---

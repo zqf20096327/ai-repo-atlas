@@ -45,13 +45,13 @@ smoothstone 提供一个名为 stone 的命令行工具与 agent 技能：模型
 
 ```mermaid
 xychart-beta
-    title "Students-of-Local/smoothstone 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    title "Students-of-Local/smoothstone 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 81 --> 84
-    line [82, 83]
+    line [82, 83, 83]
 ```
 
-2026-11-26 82 → 2026-11-28 83（+1）
+2026-11-26 82 → 2026-11-29 83（+1）
 
 
 ---

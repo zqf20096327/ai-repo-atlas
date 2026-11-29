@@ -1,6 +1,6 @@
 # uveshm003/ai-dev-toolkit
 
-⭐ 16 · CC0-1.0 · 推送 2026-11-24 · [GitHub](https://github.com/uveshm003/ai-dev-toolkit) · 个人维护
+⭐ 20 · CC0-1.0 · 推送 2026-11-24 · [GitHub](https://github.com/uveshm003/ai-dev-toolkit) · 个人维护
 
 **AI 编程智能体的技能/插件/MCP/工作流策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uveshm003/ai-dev-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 17
-    line [3, 14, 16, 16]
+    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 2 --> 21
+    line [3, 14, 16, 20]
 ```
 
-2026-11-21 3 → 2026-11-28 16（+13）
+2026-11-21 3 → 2026-11-29 20（+17）
 
 
 ---

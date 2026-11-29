@@ -1,6 +1,6 @@
 # amluckydave/shiyu
 
-⭐ 41 · Vue · MIT · 推送 2026-03-20 · [GitHub](https://github.com/amluckydave/shiyu) · [官网](https://amluckydave.github.io/shiyu/) · 个人维护 · 中文 README
+⭐ 42 · Vue · MIT · 推送 2026-03-20 · [GitHub](https://github.com/amluckydave/shiyu) · [官网](https://amluckydave.github.io/shiyu/) · 个人维护 · 中文 README
 
 **英语学习桌面应用：AI 划词翻译标注与 FSRS 间隔复习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amluckydave/shiyu 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 37 --> 42
-    line [38, 39, 38, 40, 41, 41]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 37 --> 43
+    line [38, 39, 38, 40, 41, 42]
 ```
 
-2026-10-26 38 → 2026-11-28 41（+3）
+2026-10-27 38 → 2026-11-29 42（+4）
 
 
 ---

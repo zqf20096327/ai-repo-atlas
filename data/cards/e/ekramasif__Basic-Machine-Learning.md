@@ -1,6 +1,6 @@
 # ekramasif/Basic-Machine-Learning
 
-⭐ 81 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/ekramasif/Basic-Machine-Learning) · [官网](https://nbviewer.org/github/ekramasif/Basic-Machine-Learning/tree/main/) · 个人维护
+⭐ 80 · Jupyter Notebook · MIT · 推送 2026-03-02 · [GitHub](https://github.com/ekramasif/Basic-Machine-Learning) · [官网](https://nbviewer.org/github/ekramasif/Basic-Machine-Learning/tree/main/) · 个人维护
 
 **机器学习与深度学习教程资源策展清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ekramasif/Basic-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 79 --> 82
+    line [81, 80]
 ```
 
-2026-10-26 81 → 2026-11-28 81（+0）
+2026-10-27 81 → 2026-11-29 80（-1）
 
 
 ---

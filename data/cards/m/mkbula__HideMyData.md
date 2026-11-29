@@ -1,6 +1,6 @@
 # mkbula/HideMyData
 
-⭐ 192 · Swift · GPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/mkbula/HideMyData) · 个人维护
+⭐ 193 · Swift · GPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/mkbula/HideMyData) · 个人维护
 
 **macOS 本地 PII 检测与涂黑工具（PDF/图片）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mkbula/HideMyData 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-14", "2026-11-28"]
-    y-axis "stars" 190 --> 193
-    line [192, 191, 192, 192]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-14", "2026-11-29"]
+    y-axis "stars" 190 --> 194
+    line [192, 191, 192, 193]
 ```
 
-2026-10-26 192 → 2026-11-28 192（+0）
+2026-10-27 192 → 2026-11-29 193（+1）
 
 
 ---

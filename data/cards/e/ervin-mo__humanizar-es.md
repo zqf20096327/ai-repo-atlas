@@ -1,6 +1,6 @@
 # ervin-mo/humanizar-es
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/ervin-mo/humanizar-es) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/ervin-mo/humanizar-es) · 个人维护
 
 **本地运行的西语/英语 AI 文本人性化改写工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ervin-mo/humanizar-es 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-28"]
-    y-axis "stars" 6 --> 12
-    line [8, 7, 10, 11, 11]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-29"]
+    y-axis "stars" 6 --> 13
+    line [8, 7, 10, 11, 12]
 ```
 
-2026-10-26 8 → 2026-11-28 11（+3）
+2026-10-27 8 → 2026-11-29 12（+4）
 
 
 ---

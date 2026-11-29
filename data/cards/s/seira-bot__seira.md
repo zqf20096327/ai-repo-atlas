@@ -1,6 +1,6 @@
 # seira-bot/seira
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
 **把 Claude Code、Codex 等 25+ AI 引擎组队放进一个聊天桌面应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "seira-bot/seira 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 20 --> 49
-    line [22, 24, 31, 36, 40, 47]
+    title "seira-bot/seira 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 18 --> 68
+    line [22, 24, 31, 36, 40, 47, 64]
 ```
 
-2026-11-22 22 → 2026-11-28 47（+25）
+2026-11-22 22 → 2026-11-29 64（+42）
 
 
 ---

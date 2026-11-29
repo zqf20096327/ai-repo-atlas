@@ -1,6 +1,6 @@
 # dezoito/markitdown-api
 
-⭐ 90 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/dezoito/markitdown-api) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/dezoito/markitdown-api) · 个人维护
 
 **将 Office/PDF 等文件转为 Markdown 的轻量 REST API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dezoito/markitdown-api 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 88 --> 92
+    line [89, 90, 91]
 ```
 
-2026-10-26 89 → 2026-11-28 90（+1）
+2026-10-27 89 → 2026-11-29 91（+2）
 
 
 ---

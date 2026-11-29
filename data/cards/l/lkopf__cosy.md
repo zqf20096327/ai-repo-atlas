@@ -45,12 +45,12 @@ NeurIPS 2024 论文 CoSy: Evaluating Textual Explanations of Neurons 的官方�
 ```mermaid
 xychart-beta
     title "lkopf/cosy 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-26 21 → 2026-11-28 21（+0）
+2026-10-27 21 → 2026-11-29 21（+0）
 
 
 ---

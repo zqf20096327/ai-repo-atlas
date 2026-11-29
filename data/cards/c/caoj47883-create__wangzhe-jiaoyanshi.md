@@ -42,6 +42,18 @@
 > L28: - **AI 问答**：结合本地数据的 RAG 上下文，调用你自己的 OpenAI 兼容接口；
 > L156: - **AI**：前端组装本地数据 RAG 上下文，交给 Java 原生层直连外部接口（绕开 WebView CORS）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caoj47883-create/wangzhe-jiaoyanshi 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `da13b3bf61cb` · [字段定义](../../DATASET.md)*

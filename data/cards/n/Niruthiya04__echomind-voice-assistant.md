@@ -1,6 +1,6 @@
 # Niruthiya04/echomind-voice-assistant
 
-⭐ 16 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Niruthiya04/echomind-voice-assistant) · 个人维护
+⭐ 210 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/Niruthiya04/echomind-voice-assistant) · 个人维护
 
 **本地优先的语音转录与 RAG 记忆问答桌面助手**
 
@@ -40,6 +40,18 @@
 > L7: EchoMind Voice Assistant is a local-first desktop application that captures spoken input, transcribes it in real tim
 > L44: **3. Memory indexing.** Finalized transcript segments are chunked, embedded with a local embedding model, and writt
 > L46: **4. Retrieval-augmented chat.** When you ask a question, EchoMind embeds the query, retrieves the most relevant tr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Niruthiya04/echomind-voice-assistant 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 229
+    line [16, 210]
+```
+
+2026-11-28 16 → 2026-11-29 210（+194）
 
 
 ---

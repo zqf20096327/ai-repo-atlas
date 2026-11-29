@@ -1,6 +1,6 @@
 # AH100-1/Unlearning
 
-⭐ 12 · Jupyter Notebook · 推送 2025-12-02 · [GitHub](https://github.com/AH100-1/Unlearning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Bad-Teacher 蒸馏的机器遗忘与模型压缩实验代码（ResNet-18/CIFAR-10）**
 

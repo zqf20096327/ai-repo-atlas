@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dream-num/workbuddy-univer-office 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-28"]
+    title "dream-num/workbuddy-univer-office 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-11-28", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-16 11 → 2026-11-28 10（-1）
+2026-11-16 11 → 2026-11-29 10（-1）
 
 
 ---

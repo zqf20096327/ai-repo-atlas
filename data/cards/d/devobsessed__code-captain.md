@@ -45,12 +45,12 @@ Code Captain 是安装在 Cursor、GitHub Copilot+VS Code、Claude.dev 三类 AI
 ```mermaid
 xychart-beta
     title "devobsessed/code-captain 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-26 15 → 2026-11-28 15（+0）
+2026-10-27 15 → 2026-11-29 15（+0）
 
 
 ---

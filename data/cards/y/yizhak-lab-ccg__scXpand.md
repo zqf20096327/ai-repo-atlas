@@ -1,6 +1,6 @@
 # yizhak-lab-ccg/scXpand
 
-⭐ 19 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/yizhak-lab-ccg/scXpand) · [官网](https://scxpand.readthedocs.io) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/yizhak-lab-ccg/scXpand) · [官网](https://scxpand.readthedocs.io) · 组织维护
 
 **从单细胞RNA测序数据检测T细胞克隆性扩增的Python工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yizhak-lab-ccg/scXpand 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-26 19 → 2026-11-28 19（+0）
+2026-10-27 19 → 2026-11-29 20（+1）
 
 
 ---

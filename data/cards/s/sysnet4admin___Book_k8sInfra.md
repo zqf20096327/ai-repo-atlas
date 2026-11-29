@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sysnet4admin/_Book_k8sInfra 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-11-28"]
+    title "sysnet4admin/_Book_k8sInfra 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-11-28", "2026-11-29"]
     y-axis "stars" 501 --> 505
-    line [502, 504]
+    line [502, 504, 504]
 ```
 
-2026-11-21 502 → 2026-11-28 504（+2）
+2026-11-21 502 → 2026-11-29 504（+2）
 
 
 ---

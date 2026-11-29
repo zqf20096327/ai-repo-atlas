@@ -1,6 +1,6 @@
 # tensorkithq/openbeam
 
-⭐ 83 · TypeScript · 推送 2026-08-29 · [GitHub](https://github.com/tensorkithq/openbeam) · [官网](https://openbeam.tensorkit.ai) · 组织维护
+⭐ 80 · TypeScript · 推送 2026-08-29 · [GitHub](https://github.com/tensorkithq/openbeam) · [官网](https://openbeam.tensorkit.ai) · 组织维护
 
 **面向直播讲道的实时经文检测浏览器应用**
 
@@ -47,12 +47,12 @@ OpenBeam 是桌面应用 Rhema 的云端版本：通过浏览器麦克风采集�
 ```mermaid
 xychart-beta
     title "tensorkithq/openbeam 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 80 --> 84
-    line [81, 82, 83, 83]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 79 --> 84
+    line [81, 82, 83, 80]
 ```
 
-2026-10-26 81 → 2026-11-28 83（+2）
+2026-10-27 81 → 2026-11-29 80（-1）
 
 
 ---

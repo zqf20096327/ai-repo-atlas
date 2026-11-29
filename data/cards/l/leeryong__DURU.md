@@ -1,6 +1,6 @@
 # leeryong/DURU
 
-⭐ 33 · 推送 2026-09-07 · [GitHub](https://github.com/leeryong/DURU) · 组织维护
+⭐ 32 · 推送 2026-09-07 · [GitHub](https://github.com/leeryong/DURU) · 组织维护
 
 **本地 PC 文档问答 AI 代理：基于自己的文档生成附带出处的回答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leeryong/DURU 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 31 --> 34
+    line [33, 32]
 ```
 
-2026-10-26 33 → 2026-11-28 33（+0）
+2026-10-27 33 → 2026-11-29 32（-1）
 
 
 ---

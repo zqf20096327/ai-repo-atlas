@@ -1,6 +1,6 @@
 # gravion-ux/agent-skills
 
-⭐ 3 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/gravion-ux/agent-skills) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gravion-ux/agent-skills) · 个人维护
 
 **面向 agent 开发者的 1,224 条技能目录与 BM25 路由库**
 
@@ -40,6 +40,18 @@
 > L7: A library of **1,224 agent skills** across **42 domains**, with a deterministic router that
 > L36: - Not a runtime that executes anything for you. The skills are instructions for an agent;
 > L104: 1. **Deterministic scorer (`agentskills route`).** BM25 over five weighted fields —
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gravion-ux/agent-skills 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L13: **在线服务说明**：个人可在 xiaotai.chat 自助注册并绑定设备，测试设备当前暂无用量与时长限制；微信语音通话已由「探鸽小钛」小程序接入，无需个人额外申请资质；也支持更换自有模型接口或自建业务服务器。
 > L79: ESP32-S3 / ESP32-P4 使用 **ESP-IDF v5.5.5**；构建前执行 `. tools/activate_esp_idf.sh`，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tangeai/xiaotai 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-11-28 20 → 2026-11-29 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fa91c24b8783` · [字段定义](../../DATASET.md)*

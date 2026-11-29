@@ -1,6 +1,6 @@
 # YukiCatalano8591/llm-fallback-router
 
-⭐ 59 · C++ · MIT · 推送 2026-11-25 · [GitHub](https://github.com/YukiCatalano8591/llm-fallback-router) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向免费层 LLM 的路由与故障回退工具**
 
@@ -11,7 +11,7 @@ Windows x64 便携版 LLM 运行时：将请求路由到多个免费层服务商
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

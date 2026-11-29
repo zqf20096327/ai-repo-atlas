@@ -1,6 +1,6 @@
 # VerisimilitudeX/DNAnalyzer
 
-⭐ 187 · Java · MIT · 推送 2026-11-23 · [GitHub](https://github.com/VerisimilitudeX/DNAnalyzer) · 个人维护
+⭐ 186 · Java · MIT · 推送 2026-11-23 · [GitHub](https://github.com/VerisimilitudeX/DNAnalyzer) · 个人维护
 
 **本地化隐私 DNA 分析平台：基因数据不出设备**
 
@@ -46,12 +46,12 @@ DNAnalyzer 是一个以本地计算为核心的基因组分析工具：解析 FA
 ```mermaid
 xychart-beta
     title "VerisimilitudeX/DNAnalyzer 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-29"]
     y-axis "stars" 184 --> 188
-    line [185, 187, 187]
+    line [185, 187, 186]
 ```
 
-2026-10-26 185 → 2026-11-28 187（+2）
+2026-10-27 185 → 2026-11-29 186（+1）
 
 
 ---

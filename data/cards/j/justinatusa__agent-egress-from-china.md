@@ -1,6 +1,6 @@
 # justinatusa/agent-egress-from-china
 
-⭐ 4 · CC-BY-4.0 · 推送 2026-10-13 · [GitHub](https://github.com/justinatusa/agent-egress-from-china) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **写给程序员的小书：讲解国内内网中 AI Agent 稳定出网访问海外服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

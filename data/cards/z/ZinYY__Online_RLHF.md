@@ -1,6 +1,6 @@
 # ZinYY/Online_RLHF
 
-⭐ 95 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ZinYY/Online_RLHF) · [官网](https://arxiv.org/abs/2502.07193) · 个人维护
+⭐ 96 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ZinYY/Online_RLHF) · [官网](https://arxiv.org/abs/2502.07193) · 个人维护
 
 **NeurIPS'25 论文的 Online RLHF 训练流程 PyTorch 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZinYY/Online_RLHF 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-10-26 95 → 2026-11-28 95（+0）
+2026-10-27 95 → 2026-11-29 96（+1）
 
 
 ---

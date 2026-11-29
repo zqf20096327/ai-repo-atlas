@@ -43,13 +43,13 @@ IEEE TNSRE 2022 论文官方实现，提供基于时空图卷积网络（STGCN�
 
 ```mermaid
 xychart-beta
-    title "fokhruli/STGCN-rehab 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "fokhruli/STGCN-rehab 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 44 --> 47
-    line [45, 46]
+    line [45, 46, 46]
 ```
 
-2026-10-26 45 → 2026-11-28 46（+1）
+2026-10-27 45 → 2026-11-29 46（+1）
 
 
 ---

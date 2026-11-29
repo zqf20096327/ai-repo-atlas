@@ -1,6 +1,6 @@
 # PIsberg/vibetags
 
-⭐ 25 · Java · MIT · 推送 2026-11-27 · [GitHub](https://github.com/PIsberg/vibetags) · 个人维护
+⭐ 26 · Java · MIT · 推送 2026-11-28 · [GitHub](https://github.com/PIsberg/vibetags) · 个人维护
 
 **Java 注解处理器：编译期生成 29 个 AI 编码工具的护栏配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PIsberg/vibetags 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-10-26 25 → 2026-11-28 25（+0）
+2026-10-27 25 → 2026-11-29 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # remembra-ai/remembra
 
-⭐ 17 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/remembra-ai/remembra) · [官网](https://remembra.dev) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/remembra-ai/remembra) · [官网](https://remembra.dev) · 组织维护
 
 **跨工具跨机器的编码 agent 会话交接工具（MCP server + CLI）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "remembra-ai/remembra 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-26 16 → 2026-11-28 17（+1）
+2026-10-27 16 → 2026-11-29 17（+1）
 
 
 ---

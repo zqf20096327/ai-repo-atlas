@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tirandagan/agentic-paper-reviewer 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28"]
+    title "tirandagan/agentic-paper-reviewer 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-11-21 3 → 2026-11-28 6（+3）
+2026-11-21 3 → 2026-11-29 6（+3）
 
 
 ---

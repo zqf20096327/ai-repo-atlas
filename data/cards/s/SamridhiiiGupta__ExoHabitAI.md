@@ -1,6 +1,6 @@
 # SamridhiiiGupta/ExoHabitAI
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-03-31 · [GitHub](https://github.com/SamridhiiiGupta/ExoHabitAI) · [官网](https://b13-exohabitai-samridhigupta.onrender.com/) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-03-31 · [GitHub](https://github.com/SamridhiiiGupta/ExoHabitAI) · [官网](https://b13-exohabitai-samridhigupta.onrender.com/) · 个人维护
 
 **系外行星宜居性预测系统：Flask API + 交互式仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SamridhiiiGupta/ExoHabitAI 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-10-26 18 → 2026-11-28 18（+0）
+2026-10-27 18 → 2026-11-29 19（+1）
 
 
 ---

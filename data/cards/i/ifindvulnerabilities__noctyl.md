@@ -1,6 +1,6 @@
 # ifindvulnerabilities/noctyl
 
-⭐ 6 · JavaScript · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/ifindvulnerabilities/noctyl) · [官网](https://cyberwatch.cc/projects/noctyl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者的可定制 agent harness，统一接入本地与外部模型**
 
@@ -11,7 +11,7 @@ Noctyl 是一个开源、可定制的 agent harness，将本地模型与外部 p
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

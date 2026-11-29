@@ -1,6 +1,6 @@
 # Ndarrr07/pro-llm-api-hub
 
-⭐ 13 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Ndarrr07/pro-llm-api-hub) · 个人维护
+⭐ 211 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/Ndarrr07/pro-llm-api-hub) · 个人维护
 
 **给研究者的免费 LLM API 结构化数据集：可溯源、可复验**
 
@@ -40,6 +40,18 @@
 > L1: # Pro LLM API Hub: Structured Multi LLM API Reference — Dataset
 > L7: This dataset documents the Pro LLM API Hub, a structured compilation of large language model APIs assembled to suppo
 > L18: The dataset is organized as a flat table of level records, serialized as JSON, with one row per API offering. Each 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ndarrr07/pro-llm-api-hub 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 230
+    line [13, 211]
+```
+
+2026-11-28 13 → 2026-11-29 211（+198）
 
 
 ---

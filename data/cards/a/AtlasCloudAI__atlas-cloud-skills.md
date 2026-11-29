@@ -1,6 +1,6 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 47 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
+⭐ 47 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
 
 **让编码 Agent 调用 Atlas Cloud 300+ 模型的技能包**
 
@@ -45,13 +45,13 @@ Atlas Cloud 官方维护的 agent 技能包，供 Claude Code、Codex、Gemini C
 
 ```mermaid
 xychart-beta
-    title "AtlasCloudAI/atlas-cloud-skills 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28"]
+    title "AtlasCloudAI/atlas-cloud-skills 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 42 --> 48
-    line [43, 44, 45, 43, 45, 46, 47]
+    line [43, 44, 45, 43, 45, 46, 47, 47]
 ```
 
-2026-10-26 43 → 2026-11-28 47（+4）
+2026-10-27 43 → 2026-11-29 47（+4）
 
 
 ---

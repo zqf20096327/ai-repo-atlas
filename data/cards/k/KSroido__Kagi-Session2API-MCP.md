@@ -1,6 +1,6 @@
 # KSroido/Kagi-Session2API-MCP
 
-⭐ 44 · Python · 推送 2026-05-26 · [GitHub](https://github.com/KSroido/Kagi-Session2API-MCP) · 个人维护 · 中文 README
+⭐ 43 · Python · 推送 2026-05-26 · [GitHub](https://github.com/KSroido/Kagi-Session2API-MCP) · 个人维护 · 中文 README
 
 **用 Kagi 会话 token 免费调用搜索与摘要的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KSroido/Kagi-Session2API-MCP 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 42 --> 45
+    line [44, 43]
 ```
 
-2026-10-26 44 → 2026-11-28 44（+0）
+2026-10-27 44 → 2026-11-29 43（-1）
 
 
 ---

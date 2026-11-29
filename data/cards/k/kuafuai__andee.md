@@ -1,10 +1,10 @@
 # kuafuai/andee
 
-⭐ 5,619 · Kotlin · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/kuafuai/andee) · [官网](https://heyandee.com) · 组织维护 · 中文 README
+⭐ 5,627 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kuafuai/andee) · [官网](https://heyandee.com) · 组织维护 · 中文 README
 
-**住进手机/Mac 的个人 agent，像人一样操作任意 App**
+**住在手机/Mac 上的个人 agent：像人一样操作任意 App**
 
-Andee 是运行在 Android 手机/平板与 Mac 上的个人 agent：通过读取屏幕、点击、输入来操作任意 App，无需应用侧集成、无需 Root。它把长任务交给 Mac 端的 DeepSeek Harness 助手并继续与用户对话，主动跟踪任务状态、预读通知、以设备本地的记事本保存记忆，密码经本地 vault 输入、不回读。安装方式为 CodeFlying 在线构建或 GitHub 下载 APK/DMG，release 包不含密钥，需自行填入模型/语音 key 或切换本地模式。README 声明项目为实验性质、无 SLA，并披露调试 WebSocket 端口无鉴权等已知限制。
+Andee 是一个开源个人 agent，安装为 Android APK 或 Mac 应用后，通过读屏、点击、输入的方式操作设备上的任意应用，无需目标应用做集成，无需 root 或自定义 ROM。核心机制包括：主 agent 与 Mac 上的 DeepSeek Harness helper 分工处理长任务、设备本地的记忆笔记本、通知先读与按规则静默处理、密码金库由系统代填不可读回。需授予 Overlay、Accessibility、屏幕录制等权限；README 注明可花钱转账路径无防护栏，且 debug WebSocket 服务器不认证客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Andee 是运行在 Android 手机/平板与 Mac 上的个人 agent：通过读�
 
 ## 能力要点
 
-- 屏幕读取+点击方式操作任意手机 App，无需应用集成或 Root
-- 长任务下放 Mac 端助手（DeepSeek Harness），主对话不中断
-- 记忆与密码存于设备本地，无 analytics SDK
-- 任务清单跟踪、通知预读摘要、主动收尾可开关
+- 读屏+点击操作任意手机应用，无需应用端集成、无需 root
+- 长任务交给 Mac 上的 helper agent，主对话保持进行
+- 设备本地记忆笔记本与密码金库（密码不离开设备）
+- 支持任意模型：可填 CodeFlying key 或切换 On-device 自备模型与语音 key
 
 ## 适用场景
 
-- 让 agent 代你在手机 App 里完成点击、输入类操作
-- 把耗时长的调研/文件处理交给 Mac 端助手后台跑
-- 让 agent 帮你过滤通知并跟进未完成的承诺
+- 让 agent 代为操作手机上的应用完成日常任务
+- 把耗时的研究、代码仓库、文件处理任务交给 Mac 端 helper
+- 自动整理通知，只一句话汇报重要事项
+- 在不透露密码的前提下让 agent 代为登录
 
 ## 场景标签
 
@@ -39,20 +40,20 @@ Andee 是运行在 Android 手机/平板与 Mac 上的个人 agent：通过读�
 
 > L53: ## Andee is a personal agent
 > L55: Tell it what you want. It does it on your phone and on your Mac, the way you would: it opens the app, taps, types,
-> L112: It lives in two places today, an Android phone or tablet and a Mac, and it can drive a small robot dog. It is the
+> L82: - **Any app, nothing to set up in the app.** It looks at the screen and taps like you do. On the Mac it also uses
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kuafuai/andee 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2381 --> 6542
-    line [2880, 3078, 3202, 3254, 3308, 3342, 3346, 3382, 2727, 3874, 4395, 4780, 5188, 6106, 6132, 6144, 6148, 6151, 6157, 6153, 6163, 6173, 6180, 6186, 6196, 5437, 5619]
+    line [3078, 3202, 3254, 3308, 3342, 3346, 3382, 2727, 3874, 4395, 4780, 5188, 6106, 6132, 6144, 6148, 6151, 6157, 6153, 6163, 6173, 6180, 6186, 6196, 5437, 5619, 5627]
 ```
 
-2026-10-26 2,880 → 2026-11-28 5,619（+2,739）
+2026-10-27 3,078 → 2026-11-29 5,627（+2,549）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `6ae59bb2393e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `91fa110f5068` · [字段定义](../../DATASET.md)*

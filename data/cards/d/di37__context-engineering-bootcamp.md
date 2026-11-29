@@ -1,6 +1,6 @@
 # di37/context-engineering-bootcamp
 
-⭐ 15 · Typst · 推送 2026-04-25 · [GitHub](https://github.com/di37/context-engineering-bootcamp) · 个人维护
+⭐ 16 · Typst · 推送 2026-04-25 · [GitHub](https://github.com/di37/context-engineering-bootcamp) · 个人维护
 
 **LLM 上下文工程学习笔记库：RAG/系统提示/MCP/Agent/记忆**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "di37/context-engineering-bootcamp 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-26 15 → 2026-11-28 15（+0）
+2026-10-27 15 → 2026-11-29 16（+1）
 
 
 ---

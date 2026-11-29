@@ -1,10 +1,10 @@
 # southleft/figma-console-mcp
 
-⭐ 3,454 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/southleft/figma-console-mcp) · [官网](https://southleft.com) · 组织维护
+⭐ 3,460 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/southleft/figma-console-mcp) · [官网](https://southleft.com) · 个人维护
 
-**把设计系统作为 API 暴露给 AI 的 Figma MCP 服务器**
+**把设计系统作为 API 的 Figma MCP 服务器，供 AI 客户端接入**
 
-面向设计系统的 Model Context Protocol 服务器，连接 AI 助手与 Figma，双向工作：读取变量、组件、样式等结构化数据，并支持写入 Figma（创建组件、框架、管理 token）。内置确定性检查覆盖设计-代码一致性、可访问性（14 项 WCAG 检查）与设计系统健康审计。提供 NPX、Cloud Mode、Remote SSE、本地 Git 四种接入方式，工具按 toolsets 分组加载以降低 token 占用；Remote SSE 未配对时只读。
+面向 Figma 的 Model Context Protocol 服务器，连接 Claude 等 AI 客户端，支持双向操作：读取设计变量、组件与样式，写入组件/画框/设计令牌，并运行设计-代码一致性、可访问性（WCAG）与设计系统健康度的确定性检查。提供 158 个工具按工具集加载以降低 token 占用；连接方式包括 Remote SSE（只读）、Cloud Mode（124 工具）、NPX 与本地 Git（全量）。需要 Node.js 18+、Figma Desktop 及 Figma 个人访问令牌。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 145 个工具覆盖设计提取、创建、变量管理与审计
-- 双向 token 同步：导出 DTCG JSON 等 10 种格式并回写 Figma
-- 代码库→设计系统提取（figma_ds_*）与确定性保真度评测
-- 14 项 WCAG 可访问性检查与 Lighthouse 式健康审计
+- 158 个工具覆盖读取、写入、令牌管理与实时监控
+- 双向令牌同步：导出 DTCG JSON 等 10 种格式并可回推 Figma
+- 14 项 WCAG 可访问性检查与设计-代码一致性确定性对比
+- 四种接入方式：Remote SSE、Cloud Mode、NPX、本地 Git
 
 ## 适用场景
 
-- 用 AI 助手直接读取和修改 Figma 设计系统
-- 审计生成的 Figma 设计与代码是否符合设计规范
-- 从现有代码库提取设计 token 并同步到 Figma
-- 批量生成组件文档与版本变更日志
+- 让 AI 助手直接读取并生成符合团队设计系统的 Figma 设计
+- 用 AI 将生产代码库的实际样式提取为 DTCG 设计令牌
+- 在 CI 中审计生成代码与设计系统的一致性与可访问性
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: > **Your design system as an API.** A design-system-focused Model Context Protocol server for Figma. It works in bot
-> L35: - **🔄 Four ways to connect** - Remote SSE, Cloud Mode, NPX, or Local Git
-> L63: |**Total tools available**|**145**|**114** after pairing|Read-only subset|
+> L15: Figma Console MCP connects AI assistants (like Claude) to Figma, enabling:
+> L38: - **🔄 Four ways to connect** - Remote SSE, Cloud Mode, NPX, or Local Git
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "southleft/figma-console-mcp 星数(近 27 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 2508 --> 3540
-    line [2598, 2605, 2611, 2619, 2624, 2632, 2633, 2637, 2594, 3208, 3268, 3285, 3293, 3303, 3317, 3318, 3328, 3344, 3359, 3368, 3375, 3384, 3387, 3398, 3428, 3449, 3454]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2508 --> 3546
+    line [2605, 2611, 2619, 2624, 2632, 2633, 2637, 2594, 3208, 3268, 3285, 3293, 3303, 3317, 3318, 3328, 3344, 3359, 3368, 3375, 3384, 3387, 3398, 3428, 3449, 3454, 3460]
 ```
 
-2026-10-26 2,598 → 2026-11-28 3,454（+856）
+2026-10-27 2,605 → 2026-11-29 3,460（+855）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `72b73b2013c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3f8f56b759d8` · [字段定义](../../DATASET.md)*

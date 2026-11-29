@@ -1,6 +1,6 @@
 # AbrahamPaulJ/tensorlens
 
-⭐ 4 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/AbrahamPaulJ/tensorlens) · 个人维护
+⭐ 4 · C++ · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AbrahamPaulJ/tensorlens) · 个人维护
 
 **IDA 插件：在二进制中定位嵌入的 ML 模型并还原 TFLite 内核**
 
@@ -40,6 +40,18 @@
 > L5: **ML models and the runtimes that run them, inside the binary, in IDA.**
 > L20: |**Find models**|TFLite, ONNX, ncnn and ExecuTorch, embedded anywhere in the database or the input file, also insid
 > L170: No Python, no dependencies: the flatbuffer, protobuf and zip readers are built in. Works in every IDA
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AbrahamPaulJ/tensorlens 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-28 4 → 2026-11-29 4（+0）
 
 
 ---

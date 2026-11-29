@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "christopheduc-me/ai-agent-boilerplate 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "christopheduc-me/ai-agent-boilerplate 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 15, 16, 16]
+    line [16, 15, 16, 16]
 ```
 
-2026-10-26 15 → 2026-11-28 16（+1）
+2026-10-27 16 → 2026-11-29 16（+0）
 
 
 ---

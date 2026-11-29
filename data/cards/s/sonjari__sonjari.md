@@ -1,6 +1,6 @@
 # sonjari/sonjari
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/sonjari/sonjari) · [官网](https://sonjari.com) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/sonjari/sonjari) · [官网](https://sonjari.com) · 个人维护
 
 **Windows 本地 GPU 上运行的 AI 代理：浏览器研究与文档产出**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sonjari/sonjari 星数(近 2 点)"
-    x-axis ["2026-10-21", "2026-11-28"]
-    y-axis "stars" 2 --> 12
-    line [3, 11]
+    title "sonjari/sonjari 星数(近 3 点)"
+    x-axis ["2026-10-22", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 13
+    line [3, 11, 12]
 ```
 
-2026-10-21 3 → 2026-11-28 11（+8）
+2026-10-22 3 → 2026-11-29 12（+9）
 
 
 ---

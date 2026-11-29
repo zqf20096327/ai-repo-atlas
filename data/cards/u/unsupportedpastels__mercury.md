@@ -1,6 +1,6 @@
 # unsupportedpastels/mercury
 
-⭐ 62 · Kotlin · MIT · 推送 2026-11-21 · [GitHub](https://github.com/unsupportedpastels/mercury) · 个人维护
+⭐ 62 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/unsupportedpastels/mercury) · 个人维护
 
 **Hermes Agent 的非官方开源移动客户端（Android + iOS）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unsupportedpastels/mercury 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-29"]
     y-axis "stars" 55 --> 63
     line [56, 58, 59, 56, 60, 61, 62, 62]
 ```
 
-2026-10-26 56 → 2026-11-28 62（+6）
+2026-10-27 56 → 2026-11-29 62（+6）
 
 
 ---

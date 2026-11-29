@@ -1,6 +1,6 @@
 # CodeUpdaterBot/ClickUi
 
-⭐ 428 · Python · AGPL-3.0 · 推送 2026-09-07 · [GitHub](https://github.com/CodeUpdaterBot/ClickUi) · [官网](https://clickui.app) · 个人维护
+⭐ 427 · Python · AGPL-3.0 · 推送 2026-09-07 · [GitHub](https://github.com/CodeUpdaterBot/ClickUi) · [官网](https://clickui.app) · 个人维护
 
 **桌面 AI 助手应用：语音/文字对话，接入多种模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CodeUpdaterBot/ClickUi 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-28"]
-    y-axis "stars" 427 --> 431
-    line [429, 430, 429, 428, 428]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-29"]
+    y-axis "stars" 426 --> 431
+    line [429, 430, 429, 428, 427]
 ```
 
-2026-10-26 429 → 2026-11-28 428（-1）
+2026-10-27 429 → 2026-11-29 427（-2）
 
 
 ---

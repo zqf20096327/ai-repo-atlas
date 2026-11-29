@@ -1,6 +1,6 @@
 # Lyl101010/antigravity-codex-monitor
 
-⭐ 9 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Lyl101010/antigravity-codex-monitor) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Lyl101010/antigravity-codex-monitor) · 个人维护 · 中文 README
 
 **为 Antigravity 提供实时监控 Codex 任务并派单的 MCP App**
 
@@ -40,6 +40,18 @@
 > L12: 面向 **Google Antigravity** 的原生 **MCP Server / MCP App**（Model Context Protocol）实时协作监控面板与 `codex-worker` 派单套件。
 > L14: 当你让 Antigravity（Gemini）统筹规划并把编码、重构、写脚本、补单测等任务派发给本地官方 **OpenAI Codex CLI（`codex exec`）** 执行时，以往 `codex exec` 只能在后台黑盒
 > L36: - **一个插件，开箱即用**：内置侧栏监控面板 + 跨平台派单脚本（Windows `run-codex.ps1` / macOS & Linux `run-codex.sh`）+ 内嵌 `codex-worker` Skill
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lyl101010/antigravity-codex-monitor 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 20
+    line [9, 19]
+```
+
+2026-11-28 9 → 2026-11-29 19（+10）
 
 
 ---

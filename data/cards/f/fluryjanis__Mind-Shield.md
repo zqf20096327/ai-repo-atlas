@@ -1,6 +1,6 @@
 # fluryjanis/Mind-Shield
 
-⭐ 11 · HTML · MIT · 推送 2026-10-10 · [GitHub](https://github.com/fluryjanis/Mind-Shield) · [官网](https://fluryjanis.github.io/Mind-Shield/) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-10-10 · [GitHub](https://github.com/fluryjanis/Mind-Shield) · [官网](https://fluryjanis.github.io/Mind-Shield/) · 个人维护
 
 **浏览器扩展：在向 AI 提简单问题时加入反思停顿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fluryjanis/Mind-Shield 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 10（-1）
 
 
 ---

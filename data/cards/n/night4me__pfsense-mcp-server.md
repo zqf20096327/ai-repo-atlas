@@ -1,6 +1,6 @@
 # night4me/pfsense-mcp-server
 
-⭐ 12 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/night4me/pfsense-mcp-server) · [官网](https://night4me.github.io/pfsense-mcp-server/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/night4me/pfsense-mcp-server) · [官网](https://night4me.github.io/pfsense-mcp-server/) · 个人维护
 
 **给 AI 助手提供 pfSense 只读访问的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "night4me/pfsense-mcp-server 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-29"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13, 12, 12]
+    line [11, 12, 13, 12, 13]
 ```
 
-2026-10-26 11 → 2026-11-28 12（+1）
+2026-10-27 11 → 2026-11-29 13（+2）
 
 
 ---

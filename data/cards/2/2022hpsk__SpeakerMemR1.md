@@ -1,6 +1,6 @@
 # 2022hpsk/SpeakerMemR1
 
-⭐ 104 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/2022hpsk/SpeakerMemR1) · [官网](https://2022hpsk.github.io/SpeakerMemR1/) · 组织维护
+⭐ 103 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/2022hpsk/SpeakerMemR1) · [官网](https://2022hpsk.github.io/SpeakerMemR1/) · 组织维护
 
 **多方对话的以说话者为中心双轨记忆研究框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2022hpsk/SpeakerMemR1 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-29"]
     y-axis "stars" 102 --> 106
-    line [103, 104, 105, 104, 104]
+    line [103, 104, 105, 104, 103]
 ```
 
-2026-10-26 103 → 2026-11-28 104（+1）
+2026-10-27 103 → 2026-11-29 103（+0）
 
 
 ---

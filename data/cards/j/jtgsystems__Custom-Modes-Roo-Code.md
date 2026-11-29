@@ -1,6 +1,6 @@
 # jtgsystems/Custom-Modes-Roo-Code
 
-⭐ 184 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jtgsystems/Custom-Modes-Roo-Code) · [官网](https://jtgsystems.com) · 组织维护
+⭐ 184 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jtgsystems/Custom-Modes-Roo-Code) · [官网](https://jtgsystems.com) · 组织维护
 
 **面向 Roo Code 的 225 个 AI agent 配置库，10 类职业角色**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jtgsystems/Custom-Modes-Roo-Code 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-29"]
     y-axis "stars" 183 --> 186
     line [185, 184, 184]
 ```
 
-2026-10-26 185 → 2026-11-28 184（-1）
+2026-10-27 185 → 2026-11-29 184（-1）
 
 
 ---

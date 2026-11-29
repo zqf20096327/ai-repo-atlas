@@ -1,6 +1,6 @@
 # Shekhar23/claude-zero-to-hero-android-KMP
 
-⭐ 10 · 推送 2026-03-29 · [GitHub](https://github.com/Shekhar23/claude-zero-to-hero-android-KMP) · 个人维护
+⭐ 11 · 推送 2026-03-29 · [GitHub](https://github.com/Shekhar23/claude-zero-to-hero-android-KMP) · 个人维护
 
 **40 份技能文档，让 Claude Code 生成符合规范的 Android/KMP 代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shekhar23/claude-zero-to-hero-android-KMP 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-26 10 → 2026-11-28 10（+0）
+2026-10-27 10 → 2026-11-29 11（+1）
 
 
 ---

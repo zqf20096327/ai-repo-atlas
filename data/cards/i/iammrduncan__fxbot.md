@@ -1,6 +1,6 @@
 # iammrduncan/fxbot
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/iammrduncan/fxbot) · [官网](https://fxbot.sh) · 个人维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/iammrduncan/fxbot) · [官网](https://fxbot.sh) · 个人维护
 
 **自托管的个人 AI 助手平台：任意模型、自有机器、手机访问**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iammrduncan/fxbot 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19]
+    title "iammrduncan/fxbot 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 14 --> 27
+    line [15, 16, 17, 18, 19, 26]
 ```
 
-2026-11-11 15 → 2026-11-28 19（+4）
+2026-11-11 15 → 2026-11-29 26（+11）
 
 
 ---

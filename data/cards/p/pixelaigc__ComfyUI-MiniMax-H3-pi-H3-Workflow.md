@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    title "pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 43 --> 91
-    line [47, 80, 82, 87]
+    line [47, 80, 82, 87, 87]
 ```
 
-2026-11-25 47 → 2026-11-28 87（+40）
+2026-11-25 47 → 2026-11-29 87（+40）
 
 
 ---

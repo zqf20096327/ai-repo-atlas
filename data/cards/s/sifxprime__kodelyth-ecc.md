@@ -45,13 +45,13 @@ Kodelyth ECC 是分发给多种 AI 编码工具的本地工具包：70 个专家
 
 ```mermaid
 xychart-beta
-    title "sifxprime/kodelyth-ecc 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "sifxprime/kodelyth-ecc 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-10-26 11 → 2026-11-28 12（+1）
+2026-10-27 11 → 2026-11-29 12（+1）
 
 
 ---

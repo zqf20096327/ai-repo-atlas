@@ -1,10 +1,10 @@
 # OWASP/www-project-agent-memory-guard
 
-⭐ 214 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
+⭐ 214 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**给 AI agent 的记忆投毒运行时防御库（OWASP ASI06）**
+**为 AI agent 提供内存投毒的运行时防御**
 
-OWASP 官方 Lab 项目，作为 ASI06（Memory & Context Poisoning）的参考实现，在 agent 与其记忆存储之间拦截每次读写操作：内置 prompt 注入、敏感数据泄露、受保护键篡改、尺寸异常与自我强化循环检测器，配合 YAML 声明式策略执行 allow/redact/quarantine/block 动作。本地运行、无需 API key，中位延迟 62 µs；每个决策输出结构化 SecurityEvent，支持快照回滚、来源分类溯源与 OpenTelemetry 导出。提供 LangChain 中间件、OpenAI Agents/AutoGen/mem0/CrewAI 集成示例，以及独立的记忆系统安全基准 amg-bench。
+OWASP 官方 Lab 项目，针对 ASI06（内存与上下文投毒）的参考实现。以 Python 库形式部署在 agent 与其内存存储之间，对每次内存写入做检测：SHA-256 完整性基线、提示注入/密钥泄露/受保护键篡改/尺寸异常/自我强化循环检测器，配合 YAML 声明式策略执行 allow/redact/quarantine/block 动作，并输出结构化 SecurityEvent 与快照回滚。无 API key、无外部调用、本地运行。提供 LangChain 中间件及 OpenAI Agents、AutoGen、mem0、CrewAI 集成示例，附带 amg-bench 评测工具。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ OWASP 官方 Lab 项目，作为 ASI06（Memory & Context Poisoning）的参考�
 
 ## 能力要点
 
-- 运行时拦截 agent 记忆读写，检测可跨上下文重置存活的投毒
-- 内置 5 类检测器 + YAML 策略（allow/redact/quarantine/block）
-- 为 LangChain 提供 GuardedChatMessageHistory 与中间件包，覆盖 OpenAI Agents/AutoGen/mem0/CrewAI 集成示例
-- 附带框架无关的 AMSB 基准（amg-bench）可给任意记忆系统评分
+- 写入内存前的检测器管道与 YAML 策略强制执行
+- 自带 AMSB 基准：三方法适配器对任意内存系统打 resilience 分与评级
+- source_class 来源分类、自我强化冷却期、retire_if 回滚机制
+- OpenTelemetry 导出与 NIST AI RMF/EU AI Act 合规映射文档
 
 ## 适用场景
 
-- 为持久化记忆的 agent 加上记忆写入/读取安全筛查
-- 按 NIST AI RMF / EU AI Act 映射落地 agent 记忆治理
-- 用 amg-bench 评估自建记忆系统对投毒攻击的韧性
+- 为 LangChain/CrewAI 等框架的 agent 内存加防护
+- 用 amg-bench 评估现有内存系统抗投毒能力
+- 安全团队对 agent 内存操作做审计与回滚
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`Agent 记忆` `模型评测` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L9:  🏆 Official OWASP Lab Project · reference implementation for ASI06: Memory &amp; Context Poisoning
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
 
@@ -45,13 +46,13 @@ OWASP 官方 Lab 项目，作为 ASI06（Memory & Context Poisoning）的参考�
 ```mermaid
 xychart-beta
     title "OWASP/www-project-agent-memory-guard 星数(近 18 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
     y-axis "stars" 187 --> 216
     line [190, 191, 193, 189, 200, 201, 202, 203, 204, 205, 206, 208, 209, 210, 211, 212, 214, 214]
 ```
 
-2026-10-26 190 → 2026-11-28 214（+24）
+2026-10-27 190 → 2026-11-29 214（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cfa3295095fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1c5e0be0bd5c` · [字段定义](../../DATASET.md)*

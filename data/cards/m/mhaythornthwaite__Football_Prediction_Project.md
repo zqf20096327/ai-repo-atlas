@@ -1,6 +1,6 @@
 # mhaythornthwaite/Football_Prediction_Project
 
-⭐ 321 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/mhaythornthwaite/Football_Prediction_Project) · [官网](http://matthaythornthwaite.pythonanywhere.com/) · 个人维护
+⭐ 320 · Python · MIT · 推送 2026-03-25 · [GitHub](https://github.com/mhaythornthwaite/Football_Prediction_Project) · [官网](http://matthaythornthwaite.pythonanywhere.com/) · 个人维护
 
 **用经典机器学习预测英超比赛结果的分析项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mhaythornthwaite/Football_Prediction_Project 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29"]
     y-axis "stars" 316 --> 322
-    line [317, 318, 317, 319, 320, 319, 320, 321, 321]
+    line [317, 318, 317, 319, 320, 319, 320, 321, 320]
 ```
 
-2026-10-26 317 → 2026-11-28 321（+4）
+2026-10-27 317 → 2026-11-29 320（+3）
 
 
 ---

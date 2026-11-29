@@ -1,6 +1,6 @@
 # phuocka/a-company
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/phuocka/a-company) · [官网](https://github.com/phuocka/a-company#readme) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/phuocka/a-company) · [官网](https://github.com/phuocka/a-company#readme) · 个人维护
 
 **自托管多 agent AI 队友平台：Web/桌面/移动端持久机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phuocka/a-company 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-28"]
-    y-axis "stars" 12 --> 16
-    line [13, 15, 15]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-29"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16]
 ```
 
-2026-11-13 13 → 2026-11-28 15（+2）
+2026-11-13 13 → 2026-11-29 16（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Maneet7805/Phrasor
 
-⭐ 4 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Maneet7805/Phrasor) · [官网](https://maneet7805.github.io/Phrasor/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 托盘应用：热键把草稿提示词改写为清晰版本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

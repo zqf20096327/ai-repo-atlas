@@ -1,6 +1,6 @@
 # abhinavsaini1/grand-tour-codebase-walkthrough
 
-⭐ 17 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) · 个人维护
+⭐ 212 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) · 个人维护
 
 **开发者的代码库交互式架构讲解与验证问答工具**
 
@@ -40,6 +40,18 @@
 
 > L7: Grand Tour Codebase Walkthrough is a desktop application that generates an interactive architectural tour of a codeb
 > L40: The walkthrough is driven by static analysis of the project itself, not by a language model's memory of it. On laun
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abhinavsaini1/grand-tour-codebase-walkthrough 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 0 --> 231
+    line [17, 212]
+```
+
+2026-11-28 17 → 2026-11-29 212（+195）
 
 
 ---

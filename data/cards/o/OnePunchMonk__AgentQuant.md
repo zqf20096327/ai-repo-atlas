@@ -1,10 +1,10 @@
 # OnePunchMonk/AgentQuant
 
-⭐ 228 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/OnePunchMonk/AgentQuant) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OnePunchMonk/AgentQuant) · 个人维护
 
-**量化研究 agent 的实验框架：记录失败证据并按门控选择实验**
+**量化研究 agent 的实验测试台架：记录失败证据并检验改进**
 
-AgentQuant 是面向研究 agent 的实验 harness：生成候选策略、回测、记录带出处的试验与笔记，并支持按市场时间截点查询记忆；提供 frozen/random/grid/memory/mutation 等搜索基线与时间切分的对比，以及运行清单、轨迹、研究备忘等导出与回放。量化策略是其首个测试场景，README 明确说明验证过的自主自我改进仍是未决问题，示例为合成数据且非交易业绩基准。Python 3.10+，离线演示无需 API key。
+AgentQuant 是面向研究型 agent 的实验测试框架：生成候选量化策略、回测评估，并将成功与失败的尝试连同出处存入带时点可见性规则的记忆库，供后续实验选择与策略比较。提供 CLI 与演示脚本，可离线在合成价格上运行，无需 API key；可选 llm/data/backtest/regime 扩展接入模型提供方。README 明确指出基于证据的自适应改进尚未被对照实验证实，演示结果为诊断性、非交易绩效基准。
 
 ## 筛选速览
 
@@ -16,43 +16,42 @@ AgentQuant 是面向研究 agent 的实验 harness：生成候选策略、回测
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 带失败记录的试验台账与搜索感知对比工具（gate 包）
-- 点时证据存储：按市场时间截点查询记忆
-- 五种搜索基线（frozen/random/grid/memory/mutation）对比
-- 运行清单、轨迹与 episode bundle 导出回放
+- 记录失败与成功尝试的试验台账与时点记忆检索
+- 冻结/随机/网格/记忆/变异五种搜索策略基线与时间序切分
+- 运行清单、trace、episode 包与研究备忘录的导出回放
+- 演示离线运行于合成价格，无需 API key
 
 ## 适用场景
 
-- 研究 agent 提出实验、回测并从记录的证据中改进
-- 对比不同实验选择策略是否优于随机搜索
-- 在合成数据上离线复现量化策略研究流程
+- 检验 agent 选实验的能力是否随证据积累而改进
+- 对量化策略生成流程做可复现的回测与失败复盘
+- 比较不同搜索策略在候选实验上的表现
 
 ## 场景标签
 
-`金融量化` `Agent 记忆` · 领域:Agent 开发
+`金融量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: AgentQuant is a research harness for agents that propose experiments, test them, and use recorded evidence to choose
-> L13: - **Run bounded research loops.** Generate candidate strategies, backtest them, inspect failures, and evaluate the 
-> L17: - **Study promotion safeguards.** The gate package provides a trial ledger and search-aware comparison tools; their
+> L43: Optional extras include `llm` for model providers and web research, plus `data`, `backtest`, and `regime`; see pypr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OnePunchMonk/AgentQuant 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 216 --> 229
-    line [218, 217, 218, 220, 221, 222, 224, 228, 228]
+    title "OnePunchMonk/AgentQuant 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 215 --> 239
+    line [217, 218, 220, 221, 222, 224, 228, 237]
 ```
 
-2026-10-26 218 → 2026-11-28 228（+10）
+2026-10-27 217 → 2026-11-29 237（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2f92b59d98ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d74459ad6519` · [字段定义](../../DATASET.md)*

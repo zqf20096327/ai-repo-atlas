@@ -1,6 +1,6 @@
 # stuinfla/Repo-Explainer
 
-⭐ 72 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/stuinfla/Repo-Explainer) · [官网](https://repo-explainer-six.vercel.app) · 个人维护
+⭐ 73 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/stuinfla/Repo-Explainer) · [官网](https://repo-explainer-six.vercel.app) · 个人维护
 
 **把任意 GitHub 仓库自动生成可视化讲解页的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stuinfla/Repo-Explainer 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 63 --> 73
-    line [64, 65, 66, 64, 67, 68, 69, 68, 71, 72, 72]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 63 --> 74
+    line [64, 65, 66, 64, 67, 68, 69, 68, 71, 72, 73]
 ```
 
-2026-10-26 64 → 2026-11-28 72（+8）
+2026-10-27 64 → 2026-11-29 73（+9）
 
 
 ---

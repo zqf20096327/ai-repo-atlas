@@ -1,6 +1,6 @@
 # cadugrillo/s7-mcp-bridge
 
-⭐ 28 · TypeScript · MIT · 推送 2026-03-20 · [GitHub](https://github.com/cadugrillo/s7-mcp-bridge) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-03-20 · [GitHub](https://github.com/cadugrillo/s7-mcp-bridge) · 个人维护
 
 **连接 AI 代理与西门子 S7 PLC 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cadugrillo/s7-mcp-bridge 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
     y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    line [27, 28, 27]
 ```
 
-2026-10-26 27 → 2026-11-28 28（+1）
+2026-10-27 27 → 2026-11-29 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mathcodes/contentfordevelopers
 
-⭐ 34 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/mathcodes/contentfordevelopers) · [官网](https://contentfordevelopers-9kjp4bov8-mathcodes-projects.vercel.app/) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mathcodes/contentfordevelopers) · [官网](https://www.contentfordevelopers.com) · 个人维护
 
 **算法题解与可视化学习资料的开源协作仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mathcodes/contentfordevelopers 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-10-26 34 → 2026-11-28 34（+0）
+2026-10-27 34 → 2026-11-29 34（+0）
 
 
 ---

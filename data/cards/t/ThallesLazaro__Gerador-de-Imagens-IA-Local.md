@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThallesLazaro/Gerador-de-Imagens-IA-Local 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-11-28"]
+    title "ThallesLazaro/Gerador-de-Imagens-IA-Local 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    line [3, 4, 6, 7, 7]
 ```
 
-2026-11-02 3 → 2026-11-28 7（+4）
+2026-11-02 3 → 2026-11-29 7（+4）
 
 
 ---

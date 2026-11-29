@@ -1,6 +1,6 @@
 # tensorpass/aiconnect
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
+⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
 **网站 AI 功能 SDK：让访客用自己的 AI 账号付费回答**
 
@@ -45,13 +45,13 @@ TensorPass 开源的网站 AI 接入 SDK：在页面中添加 AI 聊天、可回
 
 ```mermaid
 xychart-beta
-    title "tensorpass/aiconnect 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 22 --> 49
-    line [24, 27, 28, 29, 30, 31, 33, 42, 46, 47]
+    title "tensorpass/aiconnect 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 22 --> 51
+    line [24, 27, 28, 29, 30, 31, 33, 42, 46, 47, 49]
 ```
 
-2026-11-16 24 → 2026-11-28 47（+23）
+2026-11-16 24 → 2026-11-29 49（+25）
 
 
 ---

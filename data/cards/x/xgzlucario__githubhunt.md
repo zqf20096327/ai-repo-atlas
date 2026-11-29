@@ -1,6 +1,6 @@
 # xgzlucario/githubhunt
 
-⭐ 157 · Python · MIT · 推送 2025-12-25 · [GitHub](https://github.com/xgzlucario/githubhunt) · 个人维护 · 中文 README
+⭐ 158 · Python · MIT · 推送 2025-12-25 · [GitHub](https://github.com/xgzlucario/githubhunt) · 个人维护 · 中文 README
 
 **AI Agent 驱动的自然语言 GitHub 仓库搜索工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xgzlucario/githubhunt 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 155 --> 158
-    line [157, 156, 157, 157]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 155 --> 159
+    line [157, 156, 157, 158]
 ```
 
-2026-10-26 157 → 2026-11-28 157（+0）
+2026-10-27 157 → 2026-11-29 158（+1）
 
 
 ---

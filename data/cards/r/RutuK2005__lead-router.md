@@ -1,6 +1,6 @@
 # RutuK2005/lead-router
 
-⭐ 5 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/RutuK2005/lead-router) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/RutuK2005/lead-router) · 个人维护
 
 **线索分发前的清洗去重与 LLM 打分服务**
 
@@ -45,12 +45,12 @@ FastAPI webhook 服务：接收 Meta 广告线索、网站表单或任意扁平 
 ```mermaid
 xychart-beta
     title "RutuK2005/lead-router 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-23 3 → 2026-11-28 5（+2）
+2026-11-23 3 → 2026-11-29 6（+3）
 
 
 ---

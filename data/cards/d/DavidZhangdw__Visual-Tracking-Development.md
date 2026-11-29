@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DavidZhangdw/Visual-Tracking-Development 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 601 --> 603
     line [602, 602]
 ```
 
-2026-10-26 602 → 2026-11-28 602（+0）
+2026-10-27 602 → 2026-11-29 602（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # corefense-security/trowl
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
 
 **为嵌入式 Linux 镜像扫描安全加固缺口、CVE 与 SBOM 差异**
 
@@ -46,12 +46,12 @@ Trowl 是面向嵌入式 Linux 镜像的构建后安全扫描器：解包镜像�
 ```mermaid
 xychart-beta
     title "corefense-security/trowl 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 3 --> 17
-    line [4, 16, 16]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 3 --> 18
+    line [4, 16, 17]
 ```
 
-2026-11-25 4 → 2026-11-28 16（+12）
+2026-11-25 4 → 2026-11-29 17（+13）
 
 
 ---

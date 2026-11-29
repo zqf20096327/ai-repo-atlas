@@ -1,10 +1,10 @@
 # paiml/practical-mlops-book
 
-⭐ 991 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 个人维护
+⭐ 991 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
 
-**O'Reilly《Practical MLOps》一书的示例代码仓库**
+**《Practical MLOps》图书代码示例仓库：MLOps 学习**
 
-存放 O'Reilly 出版书籍 Practical MLOps 配套代码的公开仓库，按 12 个章节组织源代码链接与示例，内容涵盖 MLOps 基础、生产部署、持续交付、AutoML、监控日志，以及 AWS/Azure/GCP 三大云平台的 MLOps 实践，另收录社区贡献的配方与参考课程链接。面向该书读者与 MLOps 学习者，仓库本身不含完整可运行工程，多为指向外部仓库的代码链接。
+O'Reilly 图书《Practical MLOps》的配套代码仓库，作者为 Noah Gift 与 Alfredo Deza。按 12 章组织代码与链接：MLOps 基础、模型部署与日志、持续交付、AutoML、AWS/Azure/GCP 云平台实践、模型互操作、命令行工具构建及案例研究，并收录读者贡献的社区示例项目（FastAPI+Kubernetes、TensorFlow.js 图像分类等）。仓库定位为只读的图书配套资源，同时导流至 Pragmatic AI Labs 的 Coursera/edX 课程。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 12 个章节组织配套源代码链接
-- 覆盖 AWS/Azure/GCP 三大云的 MLOps 主题
-- 收录社区贡献的实践配方（社区配方节）
+- 按 12 章组织图书配套代码与外部仓库链接
+- 覆盖 AWS/Azure/GCP 三大云平台的 MLOps 章节
+- 收录读者贡献的社区实践项目
+- 提供 Docker 容器化与持续交付示例
 
 ## 适用场景
 
-- 随书练习 Practical MLOps 各章示例代码
-- 按云平台查找 MLOps 部署参考项目
-- 浏览社区贡献的 ML 项目案例
+- 按章节跟随图书学习 MLOps 流程与代码
+- 查找模型部署、监控、持续交付的示例代码
+- 参考读者社区项目上手 ML 应用实践
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L17: ## Practical MLOps, an O'Reilly Book
-> L19: This is a public repo where code samples are stored for the book Practical MLOps.
+> L3: **O'Reilly Media.** Code samples for the book by Noah Gift and Alfredo Deza.
+> L29: ### Chapter 1: Introduction to MLOps
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "paiml/practical-mlops-book 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-29"]
     y-axis "stars" 989 --> 994
     line [990, 991, 993, 992, 991, 991]
 ```
 
-2026-10-26 990 → 2026-11-28 991（+1）
+2026-10-27 990 → 2026-11-29 991（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `4450870586b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `402170f91a5a` · [字段定义](../../DATASET.md)*

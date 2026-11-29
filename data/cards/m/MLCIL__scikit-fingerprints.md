@@ -1,6 +1,6 @@
 # MLCIL/scikit-fingerprints
 
-⭐ 407 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MLCIL/scikit-fingerprints) · [官网](https://scikit-fingerprints.readthedocs.io/latest/) · 组织维护
+⭐ 408 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MLCIL/scikit-fingerprints) · [官网](https://scikit-fingerprints.readthedocs.io/latest/) · 组织维护
 
 **面向化学信息学开发者的 scikit-learn 兼容分子指纹计算库**
 
@@ -47,12 +47,12 @@ scikit-learn 兼容的 Python 库，用于计算分子指纹、分子过滤器�
 ```mermaid
 xychart-beta
     title "MLCIL/scikit-fingerprints 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 400 --> 408
-    line [401, 402, 401, 403, 404, 405, 404, 405, 406, 407, 407]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 400 --> 409
+    line [401, 402, 401, 403, 404, 405, 404, 405, 406, 407, 408]
 ```
 
-2026-10-26 401 → 2026-11-28 407（+6）
+2026-10-27 401 → 2026-11-29 408（+7）
 
 
 ---

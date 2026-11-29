@@ -40,6 +40,18 @@
 > L2:  给你的 Agent 接入 B 站，支持 MCP、CLI、SDK。
 > L38: |@bili-agent-kit/mcp|接入支持 stdio MCP 的 AI 助手|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cansiny0320/bili-agent-kit 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `010925597bf8` · [字段定义](../../DATASET.md)*

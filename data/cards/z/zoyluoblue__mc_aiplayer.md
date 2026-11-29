@@ -1,6 +1,6 @@
 # zoyluoblue/mc_aiplayer
 
-⭐ 141 · Java · MIT · 推送 2026-09-02 · [GitHub](https://github.com/zoyluoblue/mc_aiplayer) · [官网](https://github.com/zoyluoblue/mc_aiplayer/wiki) · 个人维护 · 中文 README
+⭐ 142 · Java · MIT · 推送 2026-09-02 · [GitHub](https://github.com/zoyluoblue/mc_aiplayer) · [官网](https://github.com/zoyluoblue/mc_aiplayer/wiki) · 个人维护 · 中文 README
 
 **服务端 Fabric 模组：LLM 驱动的真实玩家在 Minecraft 中自主生存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zoyluoblue/mc_aiplayer 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-29"]
     y-axis "stars" 140 --> 157
-    line [155, 156, 155, 148, 146, 147, 148, 149, 141, 141]
+    line [155, 156, 155, 148, 146, 147, 148, 149, 141, 142]
 ```
 
-2026-10-26 155 → 2026-11-28 141（-14）
+2026-10-27 155 → 2026-11-29 142（-13）
 
 
 ---

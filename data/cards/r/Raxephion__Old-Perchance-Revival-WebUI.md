@@ -40,6 +40,18 @@
 > L7: Welcome to **Perchance Revival**! This is a user-friendly Gradio web application designed to bring back the experien
 > L9: Generate images effortlessly and for free, directly on your own PC. This version is designed to **prioritize and uti
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Raxephion/Old-Perchance-Revival-WebUI 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-11-28 14 → 2026-11-29 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b1e714a9cfd7` · [字段定义](../../DATASET.md)*

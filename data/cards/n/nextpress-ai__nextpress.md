@@ -1,6 +1,6 @@
 # nextpress-ai/nextpress
 
-⭐ 13 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/nextpress-ai/nextpress) · [官网](https://nextpress.ai) · 组织维护
+⭐ 13 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/nextpress-ai/nextpress) · [官网](https://nextpress.ai) · 组织维护
 
 **自托管的 WordPress 兼容 CMS，以 JavaScript/TypeScript 实现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nextpress-ai/nextpress 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

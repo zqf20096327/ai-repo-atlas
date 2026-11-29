@@ -1,6 +1,6 @@
 # CHANPAJN/chrome-live-for-antigravity
 
-⭐ 18 · JavaScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/CHANPAJN/chrome-live-for-antigravity) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CHANPAJN/chrome-live-for-antigravity) · 个人维护 · 中文 README
 
 **让 Antigravity 操作日常已登录 Chrome/Edge 的 MCP 桥接工具**
 
@@ -40,6 +40,18 @@
 > L28: `chrome-live-for-antigravity` bridges Antigravity directly to your own Chrome or Edge browser:
 > L131:   AG["Google Antigravity\nChat & Inline Monitor"] <-->|"stdio JSON-RPC\n+ MCP Apps ui://"| MCP["Local MCP Server"]
 > L133:   MCP <-->|"127.0.0.1:28196\nMutual HMAC-SHA256"| DMN
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CHANPAJN/chrome-live-for-antigravity 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 17 --> 26
+    line [18, 25]
+```
+
+2026-11-28 18 → 2026-11-29 25（+7）
 
 
 ---

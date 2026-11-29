@@ -1,6 +1,6 @@
 # ynymhrb/long-horizon-runtime
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ynymhrb/long-horizon-runtime) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ynymhrb/long-horizon-runtime) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的长任务插件：计划、确认、跟踪并跨会话恢复任务**
 
@@ -40,6 +40,18 @@
 
 > L11: Long Horizon Runtime 是 DeepSeek Harness 的长任务插件。它适合研究、开发、排障、资料整理这类需要拆步骤、持续推进的工作：先看计划，确认后执行；过程随时可见，任务中断也能接着做。
 > L88: 在 DSH Web 打开 **设置 → 长任务**，可以调整执行器和执行组、模型与工具额度，以及编排模板。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ynymhrb/long-horizon-runtime 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 19 --> 24
+    line [20, 23]
+```
+
+2026-11-28 20 → 2026-11-29 23（+3）
 
 
 ---

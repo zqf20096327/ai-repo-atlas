@@ -40,6 +40,18 @@
 > L2: A computer vision project for AI teeth xray analysis. This repo features a YOLO26 object detection model trained on 
 > L5: The model detects 6 classes on panoramic xrays: Prosthesis, Root Canal, caries, impaction, restoration and root stum
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoahOksuz/DentalXrayAI 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-11-28 50 → 2026-11-29 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `11c7873f7cab` · [字段定义](../../DATASET.md)*

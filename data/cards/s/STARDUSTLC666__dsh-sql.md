@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-sql
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/STARDUSTLC666/dsh-sql) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-sql) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用的安全多引擎数据库插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（>=0.2.2-rc.3）的数据库插件：统一管理 SQLite/MySQL
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-sql 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-25 10 → 2026-11-28 10（+0）
+2026-11-25 10 → 2026-11-29 10（+0）
 
 
 ---

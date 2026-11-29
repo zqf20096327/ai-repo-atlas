@@ -1,6 +1,6 @@
 # mohdshamii/Test-Series
 
-⭐ 8 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/mohdshamii/Test-Series) · [官网](https://mohdshamii.github.io/Test-Series) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 GATE DA 考生提供纯前端在线模拟考试与题库**
 

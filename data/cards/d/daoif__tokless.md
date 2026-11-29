@@ -1,6 +1,6 @@
 # daoif/tokless
 
-⭐ 68 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
+⭐ 73 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 削减盲目读取与 Token 消耗的省流套件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "daoif/tokless 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 8 --> 73
-    line [13, 27, 41, 61, 67, 68]
+    title "daoif/tokless 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 7 --> 79
+    line [13, 27, 41, 61, 67, 68, 73]
 ```
 
-2026-11-22 13 → 2026-11-28 68（+55）
+2026-11-22 13 → 2026-11-29 73（+60）
 
 
 ---

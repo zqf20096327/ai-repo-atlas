@@ -1,6 +1,6 @@
 # paipiange/gongzuotai
 
-⭐ 8 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/paipiange/gongzuotai) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/paipiange/gongzuotai) · 个人维护 · 中文 README
 
 **内容创作者的多平台 AI 文案配图视频工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "paipiange/gongzuotai 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 5 --> 9
-    line [6, 8]
+    title "paipiange/gongzuotai 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-11-27 6 → 2026-11-28 8（+2）
+2026-11-27 6 → 2026-11-29 9（+3）
 
 
 ---

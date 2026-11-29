@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/Open-MAI-Dx-Orchestrator
 
-⭐ 84 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/The-Swarm-Corporation/Open-MAI-Dx-Orchestrator) · [官网](https://swarms.ai) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-07-27 · [GitHub](https://github.com/The-Swarm-Corporation/Open-MAI-Dx-Orchestrator) · [官网](https://swarms.ai) · 组织维护
 
 **微软 Sequential Diagnosis 论文的开源多智能体医学诊断实现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Swarm-Corporation/Open-MAI-Dx-Orchestrator 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-28"]
+    title "The-Swarm-Corporation/Open-MAI-Dx-Orchestrator 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29"]
     y-axis "stars" 70 --> 86
-    line [73, 75, 77, 78, 71, 81, 82, 83, 84, 85, 84, 84]
+    line [75, 77, 78, 71, 81, 82, 83, 84, 85, 84, 85]
 ```
 
-2026-10-26 73 → 2026-11-28 84（+11）
+2026-10-27 75 → 2026-11-29 85（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # LuoDi-Nate/financial-management
 
-⭐ 379 · Java · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
+⭐ 378 · Java · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
 
 **自托管家庭资产管理：全家资产全局图+真实年化+AI体检**
 
@@ -46,13 +46,13 @@ Spring Boot + MySQL 的自托管 Web 应用，按「月度快照」方式记录�
 
 ```mermaid
 xychart-beta
-    title "LuoDi-Nate/financial-management 星数(近 11 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-28"]
+    title "LuoDi-Nate/financial-management 星数(近 10 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-29"]
     y-axis "stars" 368 --> 380
-    line [370, 371, 372, 373, 374, 369, 376, 375, 376, 379, 379]
+    line [371, 372, 373, 374, 369, 376, 375, 376, 379, 378]
 ```
 
-2026-10-26 370 → 2026-11-28 379（+9）
+2026-10-27 371 → 2026-11-29 378（+7）
 
 
 ---

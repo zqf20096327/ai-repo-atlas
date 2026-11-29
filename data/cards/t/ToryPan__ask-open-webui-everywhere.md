@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ToryPan/ask-open-webui-everywhere 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-18", "2026-11-28"]
+    title "ToryPan/ask-open-webui-everywhere 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-18", "2026-11-28", "2026-11-29"]
     y-axis "stars" 47 --> 51
-    line [48, 49, 50]
+    line [48, 49, 50, 50]
 ```
 
-2026-10-26 48 → 2026-11-28 50（+2）
+2026-10-27 48 → 2026-11-29 50（+2）
 
 
 ---

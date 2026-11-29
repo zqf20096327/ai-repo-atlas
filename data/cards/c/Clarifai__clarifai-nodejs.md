@@ -45,12 +45,12 @@ Clarifai 官方维护的 Node.js 客户端库，供开发者以代码调用 Clar
 ```mermaid
 xychart-beta
     title "Clarifai/clarifai-nodejs 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-26 25 → 2026-11-28 25（+0）
+2026-10-27 25 → 2026-11-29 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # originalankur/GenerateAgents.md
 
-⭐ 263 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/originalankur/GenerateAgents.md) · 个人维护
+⭐ 261 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/originalankur/GenerateAgents.md) · 个人维护
 
 **自动为 GitHub/本地仓库生成 AGENTS.md 的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "originalankur/GenerateAgents.md 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-26", "2026-11-29"]
     y-axis "stars" 257 --> 264
-    line [258, 259, 260, 258, 260, 261, 262, 263, 263]
+    line [258, 259, 260, 258, 260, 261, 262, 263, 261]
 ```
 
-2026-10-26 258 → 2026-11-28 263（+5）
+2026-10-27 258 → 2026-11-29 261（+3）
 
 
 ---

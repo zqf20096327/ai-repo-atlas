@@ -45,12 +45,12 @@ AI21 Labs 官方的 TypeScript/JavaScript 库，封装 AI21 API 请求：Chat �
 ```mermaid
 xychart-beta
     title "AI21Labs/ai21-typescript 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 13（+0）
 
 
 ---

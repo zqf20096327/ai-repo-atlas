@@ -41,6 +41,18 @@
 > L6: One server, three apps, two bridges: ExtendScript through the CEP bridge (every app) and modern **UXP** for Premiere
 > L28: Other MCP clients (Cursor, VS Code, Claude Code...): point them at `node <install folder>\server.js` over stdio.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kai217/Adobe-after-effects-premiere-mcp 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `bf7143028186` · [字段定义](../../DATASET.md)*

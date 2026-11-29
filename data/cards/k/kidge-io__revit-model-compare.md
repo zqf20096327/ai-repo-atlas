@@ -1,6 +1,6 @@
 # kidge-io/revit-model-compare
 
-⭐ 4 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/kidge-io/revit-model-compare) · 组织维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/kidge-io/revit-model-compare) · 组织维护 · 中文 README
 
 **用几何匹配衡量 AI/插件生成的 Revit MEP 模型与参考模型的差异**
 
@@ -46,12 +46,12 @@ pyRevit 扩展，提供三个按钮：导出 MEP 元素到 CSV（ID、系统、�
 ```mermaid
 xychart-beta
     title "kidge-io/revit-model-compare 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-14", "2026-11-28"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-01", "2026-11-14", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-01 3 → 2026-11-28 4（+1）
+2026-11-01 3 → 2026-11-29 5（+2）
 
 
 ---

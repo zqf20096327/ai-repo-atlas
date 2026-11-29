@@ -1,16 +1,16 @@
 # micz/ThunderAI
 
-⭐ 374 · JavaScript · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/micz/ThunderAI) · [官网](https://micz.it/thunderbird-addon-thunderai/) · 个人维护 · 中文 README
+⭐ 375 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/micz/ThunderAI) · [官网](https://micz.it/thunderbird-addon-thunderai/) · 个人维护 · 中文 README
 
-**Thunderbird 邮件 AI 插件：在邮箱内分析、改写、翻译邮件**
+**Thunderbird 邮件客户端的 AI 增强扩展**
 
-运行在 Thunderbird 140+ 上的插件，将 AI 接入邮箱：提供回复起草、校对（交互式变更逐项接受/拒绝）、改写语气、摘要、翻译、自动打标签、分类，以及从邮件提取日历事件与任务等操作；API 接入模式下可对收件自动执行打标签、垃圾邮件过滤、摘要与翻译。支持 ChatGPT 网页、OpenAI/Gemini/Claude API、本地 Ollama 及任意 OpenAI 兼容服务器，可按功能分别指定不同提供商与模型；自定义提示词与占位符可导入导出，企业场景支持 policies.json 预配置。日历/任务提取需配套插件 ThunderAI Sparks，隐私脱敏需配套插件 ThunderAI Privacy（64 位、Thunderbird 153+）。
+一个 Thunderbird 扩展（Add-on），将 AI 能力接入邮箱：支持回复、校对、改写、摘要、翻译、打标签、分类邮件，并可将邮件转为日历事件或任务。可接入 ChatGPT、OpenAI API、Google Gemini、Claude API 等云服务，也可通过 Ollama 或任何 OpenAI 兼容服务器本地运行。支持自定义提示词与数据占位符，提供自动打标签、垃圾邮件过滤、自动摘要、自动翻译等 API 集成功能，并支持 Thunderbird 企业策略部署。需 Thunderbird 140.0+，GPL v3 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 邮件操作：回复、校对、改写、摘要、翻译、打标签、分类、提取日历事件与任务
-- 自动处理：收件自动打标签、垃圾过滤、自动摘要与自动翻译
-- 多提供商接入：ChatGPT 网页、OpenAI/Gemini/Claude API、Ollama、OpenAI 兼容服务器，可按功能独立配置
-- 企业策略支持：policies.json 预配置或强制设置，附带设置向导
+- 邮件动作：回复/校对/改写/摘要/翻译/打标签/分类/提取日历事件与任务
+- 接入云服务（ChatGPT/OpenAI/Gemini/Claude）或本地运行（Ollama/OpenAI 兼容服务器）
+- 自动处理：自动打标签、垃圾邮件过滤、自动摘要、自动翻译
+- 支持 Thunderbird Enterprise Policies 与 policies.json 企业部署
 
 ## 适用场景
 
-- 在 Thunderbird 里直接让 AI 起草和润色邮件回复
-- 对收到的邮件自动打标签、过滤垃圾邮件并生成摘要
-- 从邮件中提取日历事件和任务并设置自然语言规则提醒
-- 企业环境通过 policies.json 统一部署和配置插件
+- 在 Thunderbird 中用 AI 撰写和润色邮件回复
+- 自动为收件邮件打标签、过滤垃圾邮件
+- 将邮件内容提取为日历事件或任务
+- 企业环境通过 policies.json 统一配置 AI 连接与提示词
 
 ## 场景标签
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "micz/ThunderAI 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 360 --> 375
-    line [361, 363, 361, 368, 370, 371, 372, 371, 372, 371, 373, 374, 374]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 360 --> 376
+    line [361, 363, 361, 368, 370, 371, 372, 371, 372, 371, 373, 374, 375]
 ```
 
-2026-10-26 361 → 2026-11-28 374（+13）
+2026-10-27 361 → 2026-11-29 375（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `41eff2c106f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `82e3d5244974` · [字段定义](../../DATASET.md)*

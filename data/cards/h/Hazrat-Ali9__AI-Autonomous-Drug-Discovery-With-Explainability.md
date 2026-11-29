@@ -1,6 +1,6 @@
 # Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability
 
-⭐ 31 · 推送 2026-08-18 · [GitHub](https://github.com/Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability) · [官网](https://github.com/Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability) · 个人维护
+⭐ 32 · 推送 2026-08-18 · [GitHub](https://github.com/Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability) · [官网](https://github.com/Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability) · 个人维护
 
 **药物发现 AI 平台：分子预测、生成与可解释决策**
 
@@ -45,13 +45,13 @@ Python 实现的计算药物发现项目，整合分子属性预测（生物活�
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability 星数(近 8 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 8 --> 33
-    line [10, 11, 15, 22, 25, 26, 30, 31]
+    title "Hazrat-Ali9/AI-Autonomous-Drug-Discovery-With-Explainability 星数(近 9 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 8 --> 34
+    line [10, 11, 15, 22, 25, 26, 30, 31, 32]
 ```
 
-2026-11-08 10 → 2026-11-28 31（+21）
+2026-11-08 10 → 2026-11-29 32（+22）
 
 
 ---

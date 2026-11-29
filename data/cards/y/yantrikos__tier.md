@@ -1,6 +1,6 @@
 # yantrikos/tier
 
-⭐ 14 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/yantrikos/tier) · [官网](https://zenodo.org/records/19228710) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yantrikos/tier) · [官网](https://zenodo.org/records/19228710) · 个人维护
 
 **按模型规模自适应路由工具的 Python SDK，提升小模型工具调用准确率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yantrikos/tier 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-26 14 → 2026-11-28 14（+0）
+2026-10-27 14 → 2026-11-29 14（+0）
 
 
 ---

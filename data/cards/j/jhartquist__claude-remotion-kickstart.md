@@ -1,6 +1,6 @@
 # jhartquist/claude-remotion-kickstart
 
-⭐ 126 · TypeScript · MIT · 推送 2025-12-09 · [GitHub](https://github.com/jhartquist/claude-remotion-kickstart) · [官网](https://youtu.be/z7Bkf3Vc63U) · 个人维护
+⭐ 124 · TypeScript · MIT · 推送 2025-12-09 · [GitHub](https://github.com/jhartquist/claude-remotion-kickstart) · [官网](https://youtu.be/z7Bkf3Vc63U) · 个人维护
 
 **用 Claude Code 与 Remotion 以代码方式生成视频的启动模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jhartquist/claude-remotion-kickstart 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-22", "2026-11-29"]
     y-axis "stars" 121 --> 127
-    line [122, 123, 124, 122, 123, 124, 125, 126, 126]
+    line [122, 123, 124, 122, 123, 124, 125, 126, 124]
 ```
 
-2026-10-26 122 → 2026-11-28 126（+4）
+2026-10-27 122 → 2026-11-29 124（+2）
 
 
 ---

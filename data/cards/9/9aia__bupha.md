@@ -1,6 +1,6 @@
 # 9aia/bupha
 
-⭐ 3 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/9aia/bupha) · [官网](https://9aia.com/bupha) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/9aia/bupha) · [官网](https://9aia.com/bupha) · 个人维护
 
 **为 agent 仓库提供 push-to-verdict CI 流水线的 tamias 集成组件**
 
@@ -45,12 +45,12 @@ bupha 不是独立产品，而是 tamias 的 CI 集成（type: bupha），以 ta
 ```mermaid
 xychart-beta
     title "9aia/bupha 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-28 3（+0）
+2026-11-26 3 → 2026-11-29 3（+0）
 
 
 ---

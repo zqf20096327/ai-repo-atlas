@@ -40,6 +40,18 @@ Node.js 命令行工具，将 PDF 转换为面向 LLM 的 XML 封装文本、Mar
 > L15: LLMs like ChatGPT, Claude, and Gemini work best with clean, structured text -not raw PDF bytes. Most PDF-to-text to
 > L171: - **Node.js** >= 20.0.0
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chetnasinghx/pdfforai 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `bf1c68a33801` · [字段定义](../../DATASET.md)*

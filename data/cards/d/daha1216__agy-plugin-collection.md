@@ -1,6 +1,6 @@
 # daha1216/agy-plugin-collection
 
-⭐ 8 · 推送 2026-11-24 · [GitHub](https://github.com/daha1216/agy-plugin-collection) · 个人维护 · 中文 README
+⭐ 10 · 推送 2026-11-24 · [GitHub](https://github.com/daha1216/agy-plugin-collection) · 个人维护 · 中文 README
 
 **为 Google Antigravity 用户整理的第三方插件与工具索引清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "daha1216/agy-plugin-collection 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8]
+    title "daha1216/agy-plugin-collection 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 8, 10]
 ```
 
-2026-11-26 6 → 2026-11-28 8（+2）
+2026-11-26 6 → 2026-11-29 10（+4）
 
 
 ---

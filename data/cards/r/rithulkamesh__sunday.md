@@ -1,6 +1,6 @@
 # rithulkamesh/sunday
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/rithulkamesh/sunday) · [官网](http://sunday.rithul.dev/) · 个人维护
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/rithulkamesh/sunday) · [官网](http://sunday.rithul.dev/) · 个人维护
 
 **本地优先的语音/屏幕 agent harness 实验项目**
 
@@ -46,12 +46,12 @@ Sunday 是一个开放的实验性 agent harness，围绕可替换模型封装�
 ```mermaid
 xychart-beta
     title "rithulkamesh/sunday 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-10-26 4 → 2026-11-28 4（+0）
+2026-10-27 4 → 2026-11-29 4（+0）
 
 
 ---

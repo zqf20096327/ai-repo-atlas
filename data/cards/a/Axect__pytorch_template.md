@@ -1,6 +1,6 @@
 # Axect/pytorch_template
 
-⭐ 10 · Python · MIT · 推送 2026-05-06 · [GitHub](https://github.com/Axect/pytorch_template) · [官网](https://axect.github.io/pytorch_template) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Axect/pytorch_template) · [官网](https://axect.github.io/pytorch_template) · 个人维护
 
 **研究者用 YAML 驱动的 PyTorch 实验流水线模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Axect/pytorch_template 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-26 10 → 2026-11-28 10（+0）
+2026-10-27 10 → 2026-11-29 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kaspler/wavescribe
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Kaspler/wavescribe) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Kaspler/wavescribe) · 个人维护
 
 **给需要收听广播的用户：离线转写翻译电台内容并可告警**
 
@@ -41,6 +41,18 @@
 > L6: and with FM and other radio through an inexpensive RTL-SDR receiver. Everything runs on your Mac,
 > L14: Early alpha, for macOS on Apple Silicon.
 > L145: - Transcribes speech in 25 European
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kaspler/wavescribe 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-28 5 → 2026-11-29 6（+1）
 
 
 ---

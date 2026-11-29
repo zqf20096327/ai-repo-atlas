@@ -1,6 +1,6 @@
 # gigialc/sandboxrouter
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gigialc/sandboxrouter) · [官网](https://www.sandboxrouter.ai) · 个人维护
 
 **为 AI agent 统一接入 30+ 代码沙箱供应商的路由器**
 
@@ -41,6 +41,18 @@
 > L3: **One API for every sandbox.** A free, open-source router for the places an AI agent can run code: Agent37, Alibaba 
 > L29: AI agents need a disposable computer to run code a model wrote: install packages, run tests, do an RL rollout. Doze
 > L37: - **TypeScript, Python, HTTP and a CLI.** Plus desktops and phones for computer-use models.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gigialc/sandboxrouter 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-28 3 → 2026-11-29 4（+1）
 
 
 ---

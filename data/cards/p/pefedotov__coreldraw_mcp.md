@@ -1,6 +1,6 @@
 # pefedotov/coreldraw_mcp
 
-⭐ 4 · C# · MIT · 推送 2026-10-19 · [GitHub](https://github.com/pefedotov/coreldraw_mcp) · 个人维护
+⭐ 4 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/pefedotov/coreldraw_mcp) · 个人维护
 
 **把运行中的 CorelDRAW 变成 MCP 服务器的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pefedotov/coreldraw_mcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-22 3 → 2026-11-28 4（+1）
+2026-11-22 3 → 2026-11-29 4（+1）
 
 
 ---

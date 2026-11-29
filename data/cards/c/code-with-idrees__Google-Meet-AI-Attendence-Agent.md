@@ -1,6 +1,6 @@
 # code-with-idrees/Google-Meet-AI-Attendence-Agent
 
-⭐ 11 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/code-with-idrees/Google-Meet-AI-Attendence-Agent) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/code-with-idrees/Google-Meet-AI-Attendence-Agent) · 个人维护
 
 **自动加入 Google Meet 上课并应答点名、生成笔记的本地 AI 机器人**
 
@@ -46,12 +46,12 @@ Python 编写的自主机器人，通过 Playwright 控制浏览器加入 Google
 ```mermaid
 xychart-beta
     title "code-with-idrees/Google-Meet-AI-Attendence-Agent 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-26 11 → 2026-11-28 11（+0）
+2026-10-27 11 → 2026-11-29 10（-1）
 
 
 ---

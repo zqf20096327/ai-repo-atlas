@@ -1,6 +1,6 @@
 # Karimk899/free-llm-router
 
-⭐ 65 · C++ · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Karimk899/free-llm-router) · [官网](https://github.com/Karimk899/free-llm-router/releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免费额度 LLM 路由器：将请求分配到免费提供商并自动回退**
 
@@ -11,7 +11,7 @@ FreeLlmRouter 以 OpenAI 兼容的 CLI/路由器形式运行，将请求路由�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

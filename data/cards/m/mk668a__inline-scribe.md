@@ -41,6 +41,18 @@ Chrome 扩展，在任何网页文本框按 Alt+G 触发校对，以 Track-Chang
 > L27: By default inline-scribe uses **Chrome's built-in Gemini Nano** — there is nothing to
 > L121: - **The LLM never produces the diff.** Small local models are great at fixing prose and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mk668a/inline-scribe 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6572c9e6c24a` · [字段定义](../../DATASET.md)*

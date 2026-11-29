@@ -1,6 +1,6 @@
 # heurica-labs/anvil
 
-⭐ 49 · Swift · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
+⭐ 50 · Swift · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/heurica-labs/anvil) · [官网](https://heurica.dev) · 组织维护
 
 **原生 macOS 编码代理应用：描述改动即自动探索、编辑、运行测试**
 
@@ -39,6 +39,18 @@
 
 > L17: Anvil is a native Mac coding agent in the spirit of Claude Code and Codex, built with SwiftUI. Describe a change an
 > L7: 5x faster and 12x cheaper than opencode on the same model. 1 A native Mac app that reads, edits, runs and tests unti
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "heurica-labs/anvil 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
+```
+
+2026-11-28 49 → 2026-11-29 50（+1）
 
 
 ---

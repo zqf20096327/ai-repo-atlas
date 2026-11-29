@@ -1,6 +1,6 @@
 # baokhang83/fluencyloop
 
-⭐ 46 · HTML · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/baokhang83/fluencyloop) · [官网](https://baokhang83.github.io/fluencyloop/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Claude Code/Codex 的 AI 结对开发工作流插件：边写代码边沉淀决策知识**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

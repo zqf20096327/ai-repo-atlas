@@ -1,6 +1,6 @@
 # huggingface/transformers-mic
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/huggingface/transformers-mic) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/huggingface/transformers-mic) · 组织维护
 
 **为框架 CI 提供可执行模型集成契约（MIC）标准与工具**
 
@@ -40,6 +40,18 @@
 > L5: A **Model Integration Contract (MIC)** is a proposed standard: next to a Hub
 > L32: This repository holds the `tmic` CLI, the fixture builder and the runner. MICs are
 > L36: In Transformers, the contracts job runs on PRs and reports failures without
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/transformers-mic 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HelloThisIsFlo/omnifocus-operator
 
-⭐ 11 · Python · 推送 2026-11-23 · [GitHub](https://github.com/HelloThisIsFlo/omnifocus-operator) · 个人维护
+⭐ 10 · Python · 推送 2026-11-23 · [GitHub](https://github.com/HelloThisIsFlo/omnifocus-operator) · 个人维护
 
 **面向 AI agent 的 OmniFocus MCP 服务器：让 agent 读写任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HelloThisIsFlo/omnifocus-operator 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-13", "2026-11-29"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    line [10, 11, 10]
 ```
 
-2026-10-26 10 → 2026-11-28 11（+1）
+2026-10-27 10 → 2026-11-29 10（+0）
 
 
 ---

@@ -43,13 +43,13 @@ vLLM 项目官方品牌素材仓库，提供完整版与紧凑版 Logo 的 SVG�
 
 ```mermaid
 xychart-beta
-    title "vllm-project/media-kit 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "vllm-project/media-kit 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 10 --> 13
-    line [12, 11]
+    line [12, 11, 11]
 ```
 
-2026-10-26 12 → 2026-11-28 11（-1）
+2026-10-27 12 → 2026-11-29 11（-1）
 
 
 ---

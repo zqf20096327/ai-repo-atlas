@@ -46,13 +46,13 @@ Time image 是一组面向 ComfyUI 的八个自定义节点：提示词+参考�
 
 ```mermaid
 xychart-beta
-    title "shiguanggougouo/Time-image 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-11-28"]
+    title "shiguanggougouo/Time-image 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 7]
+    line [3, 4, 7, 7]
 ```
 
-2026-11-18 3 → 2026-11-28 7（+4）
+2026-11-18 3 → 2026-11-29 7（+4）
 
 
 ---

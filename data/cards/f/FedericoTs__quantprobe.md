@@ -1,6 +1,6 @@
 # FedericoTs/quantprobe
 
-⭐ 93 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/FedericoTs/quantprobe) · [官网](https://federicots.github.io/quantprobe/) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FedericoTs/quantprobe) · [官网](https://federicots.github.io/quantprobe/) · 个人维护
 
 **下载前预测 GGUF 模型在你机器上的速度与内存放置**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FedericoTs/quantprobe 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 89 --> 94
     line [91, 92, 90, 93, 93]
 ```
 
-2026-10-26 91 → 2026-11-28 93（+2）
+2026-10-27 91 → 2026-11-29 93（+2）
 
 
 ---

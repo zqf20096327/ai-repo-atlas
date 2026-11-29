@@ -44,13 +44,13 @@ Chatway 官方的托管远程 MCP 服务器：让 ChatGPT、Claude、Gemini CLI�
 
 ```mermaid
 xychart-beta
-    title "Chatway-app/chatway-mcp-server 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28"]
+    title "Chatway-app/chatway-mcp-server 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 33, 34, 34]
+    line [34, 33, 34, 34]
 ```
 
-2026-10-26 33 → 2026-11-28 34（+1）
+2026-10-27 34 → 2026-11-29 34（+0）
 
 
 ---

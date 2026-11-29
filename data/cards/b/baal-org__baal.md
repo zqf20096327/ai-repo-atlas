@@ -1,6 +1,6 @@
 # baal-org/baal
 
-⭐ 939 · Python · Apache-2.0 · 推送 2025-12-03 · [GitHub](https://github.com/baal-org/baal) · [官网](https://baal.readthedocs.io) · 组织维护
+⭐ 939 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/baal-org/baal) · [官网](https://baal.readthedocs.io) · 组织维护
 
 **给研究与工业界的贝叶斯主动学习 PyTorch 库**
 
@@ -46,12 +46,12 @@ Python 主动学习库，面向科研与工业场景。支持 Monte-Carlo Dropou
 ```mermaid
 xychart-beta
     title "baal-org/baal 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-29"]
     y-axis "stars" 936 --> 941
     line [937, 938, 939, 940, 939, 939]
 ```
 
-2026-10-26 937 → 2026-11-28 939（+2）
+2026-10-27 937 → 2026-11-29 939（+2）
 
 
 ---

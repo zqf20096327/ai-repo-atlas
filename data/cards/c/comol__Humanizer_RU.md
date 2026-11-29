@@ -1,6 +1,6 @@
 # comol/Humanizer_RU
 
-⭐ 18 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/comol/Humanizer_RU) · [官网](https://skills.sh/comol/Humanizer_RU) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/comol/Humanizer_RU) · [官网](https://skills.sh/comol/Humanizer_RU) · 个人维护 · 中文 README
 
 **俄语文本去 AI 腔工具：规则体检查器加 Agent Skill 供大模型修文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "comol/Humanizer_RU 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-10-26 17 → 2026-11-28 18（+1）
+2026-10-27 17 → 2026-11-29 19（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # anupbagale/mri-recon-tutorial
 
-⭐ 6 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/anupbagale/mri-recon-tutorial) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的 MRI 重建动手教学笔记本（6 册）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

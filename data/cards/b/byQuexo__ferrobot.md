@@ -1,6 +1,6 @@
 # byQuexo/ferrobot
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/byQuexo/ferrobot) · [官网](https://github.com/byQuexo/ferrobot/wiki) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/byQuexo/ferrobot) · [官网](https://github.com/byQuexo/ferrobot/wiki) · 个人维护
 
 **自托管多 Agent 团队平台：每个 Agent 有独立沙箱电脑、邮箱与记忆**
 
@@ -41,6 +41,18 @@
 > L19: ferrobot is a small Rust daemon on your machine and a thin desktop app on top.
 > L22: never enter a sandbox: agents reach their model through the daemon's proxy,
 > L79: - **Providers and drivers.** Claude (Agent SDK), any OpenAI-compatible API
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byQuexo/ferrobot 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
 
 
 ---

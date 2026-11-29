@@ -1,6 +1,6 @@
 # Jim137/qkan
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
 
 **论文官方实现的量子启发 Kolmogorov-Arnold 网络库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jim137/qkan 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 31, 32, 33]
+    title "Jim137/qkan 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 31, 32, 33, 34]
 ```
 
-2026-10-26 31 → 2026-11-28 33（+2）
+2026-10-27 31 → 2026-11-29 34（+3）
 
 
 ---

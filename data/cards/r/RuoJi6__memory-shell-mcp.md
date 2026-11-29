@@ -1,6 +1,6 @@
 # RuoJi6/memory-shell-mcp
 
-⭐ 30 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/RuoJi6/memory-shell-mcp) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/RuoJi6/memory-shell-mcp) · 个人维护 · 中文 README
 
 **检测与清除 Java 内存马的 MCP 服务器，支持本地/SSH 执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RuoJi6/memory-shell-mcp 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 26 --> 31
-    line [28, 27, 28, 30, 30]
+    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 26 --> 32
+    line [28, 27, 28, 30, 31]
 ```
 
-2026-10-26 28 → 2026-11-28 30（+2）
+2026-10-27 28 → 2026-11-29 31（+3）
 
 
 ---

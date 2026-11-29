@@ -1,6 +1,6 @@
 # null-byte00/gardelycode-community
 
-⭐ 3 · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/null-byte00/gardelycode-community) · [官网](https://null-byte00.github.io/gardelycode-community/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Windows 免费对话式 AI 编程桌面应用：说出需求即生成并预览应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

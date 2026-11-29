@@ -1,6 +1,6 @@
 # Yog-Sotho/LLM-fine-tuner
 
-⭐ 38 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/Yog-Sotho/LLM-fine-tuner) · [官网](https://yog-sotho.github.io/LLM-fine-tuner/) · 个人维护
+⭐ 38 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Yog-Sotho/LLM-fine-tuner) · [官网](https://yog-sotho.github.io/LLM-fine-tuner/) · 个人维护
 
 **无代码 LLM 微调工具：上传数据点击训练得到可导出模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yog-Sotho/LLM-fine-tuner 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-29"]
     y-axis "stars" 34 --> 39
     line [35, 36, 35, 37, 38, 38]
 ```
 
-2026-10-26 35 → 2026-11-28 38（+3）
+2026-10-27 35 → 2026-11-29 38（+3）
 
 
 ---

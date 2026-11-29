@@ -1,10 +1,10 @@
 # nlpodyssey/openai-agents-go
 
-⭐ 278 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/nlpodyssey/openai-agents-go) · 组织维护
+⭐ 278 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nlpodyssey/openai-agents-go) · 个人维护
 
-**Go 开发者的多 Agent 工作流编排框架**
+**Go 版多 Agent 工作流框架，供 Go 开发者构建 LLM 智能体应用**
 
-OpenAI Agents Python SDK 的 Go 移植版，行为与 API 尽量贴近原实现。以 Agent（配置指令/工具/护栏/移交的 LLM）、Handoffs（Agent 间控制权移交）、Guardrails（输入输出校验）为核心概念，提供 agent loop 执行机制与结构化输出、流式输出、会话记忆、MCP 客户端/服务端、语音响应等能力。Provider-agnostic 设计，支持 OpenAI Responses 与 Chat Completions API 及其他 LLM。需要 Go 1.25+，示例需设置 OPENAI_API_KEY。
+OpenAI Agents Python SDK 的 Go 语言移植，目标是在行为与 API 上尽量贴近原实现。核心概念包括 Agent（LLM 配置指令、工具、护栏与移交）、Handoffs（代理间控制权转移）与 Guardrails（输入输出校验），并提供带 MaxTurns 限制的代理循环与结构化输出机制。SDK 与具体模型提供商解耦，支持 OpenAI Responses 和 Chat Completions API 及其他 LLM；示例目录覆盖流式输出、MCP 服务器/客户端、语音响应、会话记忆等场景。需 Go 1.26.0 及以上。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI Agents Python SDK 的 Go 移植版，行为与 API 尽量贴近原实现�
 
 ## 能力要点
 
-- Provider-agnostic：支持 OpenAI Responses/Chat Completions 及其他 LLM
-- Agent loop 机制：工具调用、handoff、MaxTurns 循环上限、结构化输出
-- MCP 客户端与服务端示例（文件系统、git、远程搜索等）
-- 内置工具：代码解释器、computer use、文件搜索、网络搜索
+- Handoffs 机制实现多 Agent 间控制权转移
+- 带 MaxTurns 参数的代理循环与结构化最终输出
+- 支持 OpenAI Responses/Chat Completions API 及其他 LLM
+- 示例覆盖 MCP、语音、会话记忆、自定义模型提供商
 
 ## 适用场景
 
-- 在 Go 服务中构建多 Agent 协作工作流
-- 开发客服、金融研究等多 Agent 编排应用
-- 为已有 Go 系统接入 LLM 与工具调用能力
+- 用 Go 构建多 Agent 协作工作流
+- 为代理接入自定义模型提供商与代理网关
+- 构建带持久会话记忆的交互式研究/客服机器人
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ OpenAI Agents Python SDK 的 Go 移植版，行为与 API 尽量贴近原实现�
 ## 证据(README 行号)
 
 > L3: The OpenAI Agents SDK is a lightweight yet powerful framework for building
-> L7: This is a Go port of OpenAI Agents Python SDK
-> L29: |model_providers|Integrating custom model providers and proxies like LiteLLM.|
+> L5: and Chat Completions APIs, as well as other LLMs.
+> L14: 1. **Agents**: LLMs configured with instructions, tools, guardrails, and handoffs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nlpodyssey/openai-agents-go 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-27", "2026-11-29"]
     y-axis "stars" 272 --> 280
     line [273, 274, 273, 277, 278, 279, 278, 278]
 ```
 
-2026-10-26 273 → 2026-11-28 278（+5）
+2026-10-27 273 → 2026-11-29 278（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `87ba7b02ddcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3fcb84d3e94a` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Streamlit 演示应用：上传 PDF 后在聊天框提问，用 Couchbase 向量
 
 ```mermaid
 xychart-beta
-    title "couchbase-examples/rag-demo 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    title "couchbase-examples/rag-demo 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-10-26 25 → 2026-11-28 26（+1）
+2026-10-27 25 → 2026-11-29 26（+1）
 
 
 ---

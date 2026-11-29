@@ -1,6 +1,6 @@
 # BStronger1/yangbin-ai-agent
 
-⭐ 7 · Java · 推送 2026-11-26 · [GitHub](https://github.com/BStronger1/yangbin-ai-agent) · 个人维护 · 中文 README
+⭐ 7 · Java · 推送 2026-11-28 · [GitHub](https://github.com/BStronger1/yangbin-ai-agent) · 个人维护 · 中文 README
 
 **面向开发者的多空间 AI 智能体工作台（对话/任务/编程）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BStronger1/yangbin-ai-agent 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-16", "2026-11-28"]
+    title "BStronger1/yangbin-ai-agent 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7]
+    line [3, 5, 6, 7, 7]
 ```
 
-2026-10-26 3 → 2026-11-28 7（+4）
+2026-10-27 3 → 2026-11-29 7（+4）
 
 
 ---

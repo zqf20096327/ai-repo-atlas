@@ -1,6 +1,6 @@
 # Eyalm321/hyperpanes
 
-⭐ 10 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Eyalm321/hyperpanes) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Eyalm321/hyperpanes) · 个人维护
 
 **面向 AI agent 的平铺终端工作区：命名彩色窗格监控多个 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Eyalm321/hyperpanes 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-11-28 10（+0）
+2026-11-26 10 → 2026-11-29 10（+0）
 
 
 ---

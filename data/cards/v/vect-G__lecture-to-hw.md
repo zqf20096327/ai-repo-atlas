@@ -1,6 +1,6 @@
 # vect-G/lecture-to-hw
 
-⭐ 134 · MIT · 推送 2026-05-08 · [GitHub](https://github.com/vect-G/lecture-to-hw) · 个人维护 · 中文 README
+⭐ 135 · MIT · 推送 2026-05-08 · [GitHub](https://github.com/vect-G/lecture-to-hw) · 个人维护 · 中文 README
 
 **把课件与作业题自动转成 Markdown 作业答案的 Codex skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vect-G/lecture-to-hw 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 128 --> 135
-    line [129, 130, 129, 133, 134, 134]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 128 --> 136
+    line [129, 130, 129, 133, 134, 135]
 ```
 
-2026-10-26 129 → 2026-11-28 134（+5）
+2026-10-27 129 → 2026-11-29 135（+6）
 
 
 ---

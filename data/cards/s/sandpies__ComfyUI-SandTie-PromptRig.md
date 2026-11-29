@@ -1,6 +1,6 @@
 # sandpies/ComfyUI-SandTie-PromptRig
 
-⭐ 4 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/sandpies/ComfyUI-SandTie-PromptRig) · [官网](https://huggingface.co/sandpies/ComfyUI-SandTie-PromptRig) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sandpies/ComfyUI-SandTie-PromptRig) · [官网](https://huggingface.co/sandpies/ComfyUI-SandTie-PromptRig) · 个人维护
 
 **ComfyUI 节点：为 MiniMax H3 视频工作流组装六字段提示词**
 
@@ -40,6 +40,18 @@
 > L1: # ComfyUI SandTie PromptRig (H3)
 > L7: > **Stop hand-typing 6-field MiniMax H3 walls of text.** Drop **SandTie PromptRig (H3)** into any stock MiniMax H3 w
 > L18: **SandTie PromptRig (H3)** wraps the entire H3 authoring engine from ComfyUI-Hand-Tie-Clips into **one plug-and-pla
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sandpies/ComfyUI-SandTie-PromptRig 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-11-28 4 → 2026-11-29 5（+1）
 
 
 ---

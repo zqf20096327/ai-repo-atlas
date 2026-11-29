@@ -1,6 +1,6 @@
 # Hetu-108/luoshu-bot
 
-⭐ 3 · Python · 推送 2026-11-19 · [GitHub](https://github.com/Hetu-108/luoshu-bot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **QQ 群聊机器人：本地大模型驱动的人格化聊天**
 

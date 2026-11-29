@@ -1,6 +1,6 @@
 # marcus/td
 
-⭐ 258 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/marcus/td) · 个人维护
+⭐ 259 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/marcus/td) · 个人维护
 
 **AI 编码会话间的任务追踪 CLI，充当外部记忆**
 
@@ -46,12 +46,12 @@ Go 编写的轻量 CLI，为 AI 编码会话（Claude Code、Cursor、Codex、Co
 ```mermaid
 xychart-beta
     title "marcus/td 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 254 --> 259
-    line [255, 258, 258]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 254 --> 260
+    line [255, 258, 259]
 ```
 
-2026-10-26 255 → 2026-11-28 258（+3）
+2026-10-27 255 → 2026-11-29 259（+4）
 
 
 ---

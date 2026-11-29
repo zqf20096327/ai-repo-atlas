@@ -1,6 +1,6 @@
 # Icecubesaad/OpenLLM-Studio
 
-⭐ 63 · TypeScript · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
+⭐ 63 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
 
 **本地运行 LLM 的桌面客户端：GPU 加速、HuggingFace 下载**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Icecubesaad/OpenLLM-Studio 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
     y-axis "stars" 61 --> 64
     line [62, 63, 62, 63, 63]
 ```
 
-2026-10-26 62 → 2026-11-28 63（+1）
+2026-10-27 62 → 2026-11-29 63（+1）
 
 
 ---

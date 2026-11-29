@@ -41,6 +41,18 @@
 > L58: MCP client (Claude Code)  ─stdio─▶  ista_mcp/server.py  ─ssh/scp over Tailscale─▶  Laptop at the car (Windows + IST
 > L88: claude mcp add-json ista-garage --scope user '{
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chrisbray85/headless-ista 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `79496c961ae1` · [字段定义](../../DATASET.md)*

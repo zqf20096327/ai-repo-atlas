@@ -41,6 +41,18 @@
 > L17: npm i openai-react-native
 > L53: - [x] Chat Completion
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "backmesh/openai-react-native 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-11-28 46 → 2026-11-29 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `71b10e278fe0` · [字段定义](../../DATASET.md)*

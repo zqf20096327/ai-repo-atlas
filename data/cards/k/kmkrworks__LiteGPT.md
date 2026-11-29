@@ -1,6 +1,6 @@
 # kmkrworks/LiteGPT
 
-⭐ 34 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/kmkrworks/LiteGPT) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kmkrworks/LiteGPT) · 个人维护
 
 **201M 参数的开源小语言模型及完整训练管线**
 
@@ -45,12 +45,12 @@ LiteGPT V2 是从零实现的 201M 参数语言模型：自带架构实现（RoP
 ```mermaid
 xychart-beta
     title "kmkrworks/LiteGPT 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-11-28"]
+    x-axis ["2026-11-10", "2026-11-29"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-10 34 → 2026-11-28 34（+0）
+2026-11-10 34 → 2026-11-29 34（+0）
 
 
 ---

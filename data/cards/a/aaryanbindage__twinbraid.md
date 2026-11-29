@@ -1,6 +1,6 @@
 # aaryanbindage/twinbraid
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/aaryanbindage/twinbraid) · [官网](https://aaryanbindage.github.io/twinbraid/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/aaryanbindage/twinbraid) · [官网](https://aaryanbindage.github.io/twinbraid/) · 个人维护
 
 **让两个编码 agent 在同一工作区协作的桌面编排器**
 
@@ -39,6 +39,18 @@ Electron 桌面应用与 CLI，将两个已有编码 agent（Claude Code、Codex
 
 > L4: Claude Code, Codex, local models (Ollama, LM Studio, llama.cpp), Gemini CLI, Aider, or any OpenAI-compatible API. An
 > L126: **Is this a new agent?** No. It orchestrates agents you already have. Twinbraid itself calls no model except the l
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aaryanbindage/twinbraid 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-11-28 4 → 2026-11-29 5（+1）
 
 
 ---

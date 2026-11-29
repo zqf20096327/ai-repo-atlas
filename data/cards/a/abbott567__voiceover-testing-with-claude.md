@@ -1,6 +1,6 @@
 # abbott567/voiceover-testing-with-claude
 
-⭐ 4 · HTML · MIT · 推送 2026-10-19 · [GitHub](https://github.com/abbott567/voiceover-testing-with-claude) · [官网](https://www.craigabbott.co.uk/blog/2026/automated-screen-reader-testing-with-claude-code-voiceover-and-gherkin/) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-10-19 · [GitHub](https://github.com/abbott567/voiceover-testing-with-claude) · [官网](https://www.craigabbott.co.uk/blog/2026/automated-screen-reader-testing-with-claude-code-voiceover-and-gherkin/) · 个人维护
 
 **用 Claude Code 驱动 macOS VoiceOver 自动执行屏幕阅读器无障碍测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abbott567/voiceover-testing-with-claude 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-23 3 → 2026-11-28 4（+1）
+2026-11-23 3 → 2026-11-29 5（+2）
 
 
 ---

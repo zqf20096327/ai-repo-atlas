@@ -1,6 +1,6 @@
 # gary95271/xuanji-landing
 
-⭐ 86 · HTML · 推送 2026-06-14 · [GitHub](https://github.com/gary95271/xuanji-landing) · [官网](https://xuanji.dev) · 组织维护 · 中文 README
+⭐ 87 · HTML · 推送 2026-06-14 · [GitHub](https://github.com/gary95271/xuanji-landing) · [官网](https://xuanji.dev) · 组织维护 · 中文 README
 
 **国内直连 Claude/DeepSeek 的办公 AI 客户端服务平台宣传页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gary95271/xuanji-landing 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-10-26 85 → 2026-11-28 86（+1）
+2026-10-27 85 → 2026-11-29 87（+2）
 
 
 ---

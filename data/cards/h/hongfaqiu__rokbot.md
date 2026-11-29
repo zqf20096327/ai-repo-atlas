@@ -1,6 +1,6 @@
 # hongfaqiu/rokbot
 
-⭐ 69 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
+⭐ 132 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
 
 **自托管私有 AI 助手：六端接入，数据与模型自管**
 
@@ -41,6 +41,18 @@
 > L5:  部署在你自己服务器上的私有 AI 助手：数据留在本地，模型自己选，网页、桌面和手机随时接力。
 > L33: - **模型自己选**：兼容 OpenAI Chat Completions、OpenAI Responses 和 Anthropic Messages，接哪家服务、用哪个模型由你决定。
 > L46: - **六端覆盖**：网页、Mac、Windows、Linux（x64 / arm64）、安卓和 iOS 连同一台 Host，电脑上布置的任务可以在手机上接着看。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hongfaqiu/rokbot 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 63 --> 138
+    line [69, 132]
+```
+
+2026-11-28 69 → 2026-11-29 132（+63）
 
 
 ---

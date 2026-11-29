@@ -1,6 +1,6 @@
 # nla-group/fABBA
 
-⭐ 55 · Python · BSD-3-Clause · 推送 2026-09-26 · [GitHub](https://github.com/nla-group/fABBA) · 组织维护
+⭐ 56 · Python · BSD-3-Clause · 推送 2026-09-26 · [GitHub](https://github.com/nla-group/fABBA) · 组织维护
 
 **时间序列快速符号化近似库：压缩、降维与重构**
 
@@ -45,12 +45,12 @@ Python 库，实现 ABBA 系列符号时间序列近似方法：先将时间序�
 ```mermaid
 xychart-beta
     title "nla-group/fABBA 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-10-26 55 → 2026-11-28 55（+0）
+2026-10-27 55 → 2026-11-29 56（+1）
 
 
 ---

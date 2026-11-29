@@ -1,6 +1,6 @@
 # ronnieops/pi-search-hub
 
-⭐ 53 · TypeScript · 推送 2026-07-24 · [GitHub](https://github.com/ronnieops/pi-search-hub) · 个人维护
+⭐ 52 · TypeScript · 推送 2026-07-24 · [GitHub](https://github.com/ronnieops/pi-search-hub) · 个人维护
 
 **为 pi 编码 agent 提供统一 web 搜索与网页读取的扩展**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ronnieops/pi-search-hub 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-28"]
+    title "ronnieops/pi-search-hub 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-29"]
     y-axis "stars" 48 --> 54
-    line [49, 50, 49, 51, 52, 53, 53]
+    line [50, 49, 51, 52, 53, 52]
 ```
 
-2026-10-26 49 → 2026-11-28 53（+4）
+2026-10-27 50 → 2026-11-29 52（+2）
 
 
 ---

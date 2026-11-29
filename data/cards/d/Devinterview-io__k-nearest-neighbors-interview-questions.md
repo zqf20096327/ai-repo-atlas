@@ -44,12 +44,12 @@ Devinterview.io 的 K-Nearest Neighbors（K-NN）面试题仓库，提供 45 道
 ```mermaid
 xychart-beta
     title "Devinterview-io/k-nearest-neighbors-interview-questions 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-26 14 → 2026-11-28 14（+0）
+2026-10-27 14 → 2026-11-29 14（+0）
 
 
 ---

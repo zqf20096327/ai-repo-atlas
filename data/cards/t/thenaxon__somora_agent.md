@@ -1,6 +1,6 @@
 # thenaxon/somora_agent
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/thenaxon/somora_agent) · [官网](https://somora.ai) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/thenaxon/somora_agent) · [官网](https://somora.ai) · 个人维护
 
 **本地优先的个人 AI agent 团队：多 agent 共享记忆、任意模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thenaxon/somora_agent 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
     y-axis "stars" 33 --> 37
     line [34, 35, 34, 35, 36, 36]
 ```
 
-2026-10-26 34 → 2026-11-28 36（+2）
+2026-10-27 34 → 2026-11-29 36（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # DevvGwardo/hermes-duet
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/DevvGwardo/hermes-duet) · [官网](https://devvgwardo.github.io/hermes-duet/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DevvGwardo/hermes-duet) · [官网](https://devvgwardo.github.io/hermes-duet/) · 个人维护
 
 **为 Hermes agent 提供主动式手机助手：单线程、晨报与审批卡**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevvGwardo/hermes-duet 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-11-28"]
+    title "DevvGwardo/hermes-duet 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-11-14 3 → 2026-11-28 5（+2）
+2026-11-14 3 → 2026-11-29 5（+2）
 
 
 ---

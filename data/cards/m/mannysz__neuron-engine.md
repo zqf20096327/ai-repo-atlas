@@ -1,6 +1,6 @@
 # mannysz/neuron-engine
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mannysz/neuron-engine) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mannysz/neuron-engine) · 个人维护
 
 **为 AI 编码代理提供本地持久记忆的 CLI 工具**
 
@@ -44,13 +44,13 @@ neuron-engine 是面向 AI 编码代理的本地优先持久记忆 CLI，将项�
 
 ```mermaid
 xychart-beta
-    title "mannysz/neuron-engine 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "mannysz/neuron-engine 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-11-27 10 → 2026-11-28 12（+2）
+2026-11-27 10 → 2026-11-29 13（+3）
 
 
 ---

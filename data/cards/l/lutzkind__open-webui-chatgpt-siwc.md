@@ -1,6 +1,6 @@
 # lutzkind/open-webui-chatgpt-siwc
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/lutzkind/open-webui-chatgpt-siwc) · 个人维护
 
 **把 ChatGPT 订阅接入自托管 Open WebUI 的 SIWC 适配器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lutzkind/open-webui-chatgpt-siwc 星数(近 7 点)"
-    x-axis ["2026-10-22", "2026-10-25", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-24"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 5, 7, 8, 8]
+    x-axis ["2026-10-23", "2026-10-25", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 5, 7, 8, 10]
 ```
 
-2026-10-22 4 → 2026-11-24 8（+4）
+2026-10-23 4 → 2026-11-29 10（+6）
 
 
 ---

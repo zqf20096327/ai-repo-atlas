@@ -1,6 +1,6 @@
 # chunonesoft/open-superagent
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/chunonesoft/open-superagent) · [官网](https://github.com/chunonesoft/open-superagent#readme) · 组织维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/chunonesoft/open-superagent) · [官网](https://github.com/chunonesoft/open-superagent#readme) · 组织维护 · 中文 README
 
 **给用自建 GitLab 和钉钉的团队接入的编程智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chunonesoft/open-superagent 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-28"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7, 7]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-29"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 6, 7, 8]
 ```
 
-2026-11-08 3 → 2026-11-28 7（+4）
+2026-11-08 3 → 2026-11-29 8（+5）
 
 
 ---

@@ -44,13 +44,13 @@ NeurIPS'26 论文 SkillOrchestra 的官方代码库。框架不端到端学习�
 
 ```mermaid
 xychart-beta
-    title "jiayuww/SkillOrchestra 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-26", "2026-11-28"]
+    title "jiayuww/SkillOrchestra 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 79 --> 84
-    line [80, 82, 83]
+    line [80, 82, 83, 83]
 ```
 
-2026-10-26 80 → 2026-11-28 83（+3）
+2026-10-27 80 → 2026-11-29 83（+3）
 
 
 ---

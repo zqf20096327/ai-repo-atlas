@@ -1,6 +1,6 @@
 # Anil-matcha/AI-B-roll
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/AI-B-roll) · [官网](https://www.vadoo.tv/b-roll) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Anil-matcha/AI-B-roll) · [官网](https://www.vadoo.tv/b-roll) · 个人维护
 
 **用 AI 为视频生成 B-roll 素材的工具，依赖 MuAPI**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/AI-B-roll 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-28"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 15, 18, 19, 20, 20]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-29"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 15, 18, 19, 20, 21]
 ```
 
-2026-10-26 15 → 2026-11-28 20（+5）
+2026-10-27 15 → 2026-11-29 21（+6）
 
 
 ---

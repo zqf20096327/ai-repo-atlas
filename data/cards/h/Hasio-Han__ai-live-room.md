@@ -1,6 +1,6 @@
 # Hasio-Han/ai-live-room
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/Hasio-Han/ai-live-room) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/Hasio-Han/ai-live-room) · 个人维护 · 中文 README
 
 **给抖音主播提供本地大模型驱动的竖屏 AI 互动直播间**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hasio-Han/ai-live-room 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-20 3 → 2026-11-28 4（+1）
+2026-11-20 3 → 2026-11-29 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # caglarsu/ai-coders-library
 
-⭐ 38 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
 
 **AI 辅助开发者的技能/工具/agent 编目清单**
 
@@ -40,6 +40,18 @@
 > L3: A curated directory of skills, tools, agents and models for developers who build with AI coding assistants.
 > L21: This page is long and may reach you cut off or summarised. Read the plain-text index instead: https://raw.githubuse
 > L37: |Name|Stars|What it does|Use it when|Works with|Install|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caglarsu/ai-coders-library 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 37 --> 47
+    line [38, 46]
+```
+
+2026-11-28 38 → 2026-11-29 46（+8）
 
 
 ---

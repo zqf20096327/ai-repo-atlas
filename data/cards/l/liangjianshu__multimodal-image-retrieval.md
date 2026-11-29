@@ -1,6 +1,6 @@
 # liangjianshu/multimodal-image-retrieval
 
-⭐ 128 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/liangjianshu/multimodal-image-retrieval) · [官网](https://liangjianshu.github.io/multimodal-image-retrieval/overview/) · 个人维护 · 中文 README
+⭐ 129 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/liangjianshu/multimodal-image-retrieval) · [官网](https://liangjianshu.github.io/multimodal-image-retrieval/overview/) · 个人维护 · 中文 README
 
 **多模态图像检索实战项目：文搜图/图搜图与微调训练指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liangjianshu/multimodal-image-retrieval 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-11-28"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-15", "2026-11-29"]
     y-axis "stars" 126 --> 130
-    line [127, 129, 128, 128]
+    line [127, 129, 128, 129]
 ```
 
-2026-11-08 127 → 2026-11-28 128（+1）
+2026-11-08 127 → 2026-11-29 129（+2）
 
 
 ---

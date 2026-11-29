@@ -42,6 +42,18 @@
 > L19: - **Dual Inference Modes**: Runs seamlessly in deterministic synthetic demonstration mode or against locally fitted
 > L26: Test initial requests interactively. The laboratory predicts expected user turns and follow-up probability while re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ranajahanzaib/interaction-cost 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `b2d4ea75d1fb` · [字段定义](../../DATASET.md)*

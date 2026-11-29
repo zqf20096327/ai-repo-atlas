@@ -1,6 +1,6 @@
 # dougliell/Cheapsfield
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/dougliell/Cheapsfield) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/dougliell/Cheapsfield) · 个人维护
 
 **面向广告/建筑创作者的本地生成式图像视频桌面工作室**
 
@@ -45,12 +45,12 @@ Windows 桌面应用，内置 ComfyUI 以无头子进程方式本地运行，通
 ```mermaid
 xychart-beta
     title "dougliell/Cheapsfield 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 4 --> 11
-    line [5, 9, 10, 10]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 4 --> 12
+    line [5, 9, 10, 11]
 ```
 
-2026-11-02 5 → 2026-11-28 10（+5）
+2026-11-02 5 → 2026-11-29 11（+6）
 
 
 ---

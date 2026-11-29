@@ -1,6 +1,6 @@
 # jmont-dev/ollama-hpp
 
-⭐ 230 · C++ · MIT · 推送 2026-04-25 · [GitHub](https://github.com/jmont-dev/ollama-hpp) · 个人维护
+⭐ 231 · C++ · MIT · 推送 2026-04-25 · [GitHub](https://github.com/jmont-dev/ollama-hpp) · 个人维护
 
 **C++ 单头文件库：封装 Ollama API，在 C++ 中调用本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jmont-dev/ollama-hpp 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 228 --> 231
-    line [229, 230, 229, 230, 230]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 228 --> 232
+    line [229, 230, 229, 230, 231]
 ```
 
-2026-10-26 229 → 2026-11-28 230（+1）
+2026-10-27 229 → 2026-11-29 231（+2）
 
 
 ---

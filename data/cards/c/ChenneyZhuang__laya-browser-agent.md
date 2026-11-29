@@ -1,6 +1,6 @@
 # ChenneyZhuang/laya-browser-agent
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/ChenneyZhuang/laya-browser-agent) · [官网](https://github.com/ChenneyZhuang/laya-browser-agent#readme) · 个人维护 · 中文 README
+⭐ 30 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/ChenneyZhuang/laya-browser-agent) · [官网](https://github.com/ChenneyZhuang/laya-browser-agent#readme) · 个人维护 · 中文 README
 
 **本地运行 Laya 决策模型驱动浏览器 agent 的中立接入框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChenneyZhuang/laya-browser-agent 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 22 --> 30
-    line [23, 24, 25, 23, 26, 27, 28, 29, 29]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 22 --> 31
+    line [23, 24, 25, 23, 26, 27, 28, 29, 30]
 ```
 
-2026-10-26 23 → 2026-11-28 29（+6）
+2026-10-27 23 → 2026-11-29 30（+7）
 
 
 ---

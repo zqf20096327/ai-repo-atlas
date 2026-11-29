@@ -1,6 +1,6 @@
 # jonigl/ollama-mcp-bridge
 
-⭐ 107 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/jonigl/ollama-mcp-bridge) · [官网](https://jonigl.github.io/ollama-mcp-bridge/) · 个人维护
+⭐ 108 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/jonigl/ollama-mcp-bridge) · [官网](https://jonigl.github.io/ollama-mcp-bridge/) · 个人维护
 
 **在 Ollama API 前接入多 MCP 服务器工具的桥接层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonigl/ollama-mcp-bridge 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-28"]
-    y-axis "stars" 103 --> 108
-    line [104, 105, 104, 105, 106, 107, 107]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29"]
+    y-axis "stars" 103 --> 109
+    line [104, 105, 104, 105, 106, 107, 108]
 ```
 
-2026-10-26 104 → 2026-11-28 107（+3）
+2026-10-27 104 → 2026-11-29 108（+4）
 
 
 ---

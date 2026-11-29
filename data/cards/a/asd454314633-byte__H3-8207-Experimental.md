@@ -1,6 +1,6 @@
 # asd454314633-byte/H3-8207-Experimental
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/asd454314633-byte/H3-8207-Experimental) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 上的 MiniMax-H3 中文六段连续视频生成实验导演台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

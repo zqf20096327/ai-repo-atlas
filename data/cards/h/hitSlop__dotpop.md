@@ -41,6 +41,18 @@ macOS 桌面应用与 CLI 组成的迷你应用平台：每个应用打包为单
 > L72: The Pop Wins tutorial below defines `countOne`. Each app exposes its own actions through `describe`; `apply` and `b
 > L88: - Local documents need no account or server. Choose **Sync across devices** when creating a pop to keep it in sync 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hitSlop/dotpop 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `957b694b3c05` · [字段定义](../../DATASET.md)*

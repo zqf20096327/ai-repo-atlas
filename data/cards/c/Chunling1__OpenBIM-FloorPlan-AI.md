@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chunling1/OpenBIM-FloorPlan-AI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    title "Chunling1/OpenBIM-FloorPlan-AI 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-11-26 10 → 2026-11-28 12（+2）
+2026-11-26 10 → 2026-11-29 12（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bodhan-AI/Bodhan-AI-Cookbook 星数(近 2 点)"
-    x-axis ["2026-10-23", "2026-11-28"]
+    title "Bodhan-AI/Bodhan-AI-Cookbook 星数(近 3 点)"
+    x-axis ["2026-10-23", "2026-11-28", "2026-11-29"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-23 3 → 2026-11-28 10（+7）
+2026-10-23 3 → 2026-11-29 10（+7）
 
 
 ---

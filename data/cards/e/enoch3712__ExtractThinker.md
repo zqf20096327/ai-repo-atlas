@@ -1,6 +1,6 @@
 # enoch3712/ExtractThinker
 
-⭐ 1,606 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/enoch3712/ExtractThinker) · [官网](https://enoch3712.github.io/ExtractThinker) · 个人维护
+⭐ 1,607 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/enoch3712/ExtractThinker) · [官网](https://enoch3712.github.io/ExtractThinker) · 个人维护
 
 **Python 文档智能库：用 Pydantic 契约把文档转为校验过的类型化数据**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "enoch3712/ExtractThinker 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28"]
+    title "enoch3712/ExtractThinker 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29"]
     y-axis "stars" 1601 --> 1608
-    line [1603, 1602, 1603, 1604, 1606, 1607, 1606, 1607, 1606, 1606]
+    line [1602, 1603, 1604, 1606, 1607, 1606, 1607, 1606, 1607]
 ```
 
-2026-10-26 1,603 → 2026-11-28 1,606（+3）
+2026-10-27 1,602 → 2026-11-29 1,607（+5）
 
 
 ---

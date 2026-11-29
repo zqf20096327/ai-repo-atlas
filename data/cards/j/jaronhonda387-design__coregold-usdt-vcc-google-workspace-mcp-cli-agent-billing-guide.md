@@ -1,6 +1,6 @@
 # jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide
 
-⭐ 7 · 推送 2026-11-27 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-11-27 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 Google Cloud/Workspace MCP 计费绑卡操作指南**
 
@@ -39,6 +39,18 @@
 > L7: On November 26, 2026, Google rolled out updated Workspace agent access rules requiring AI agents interacting with Gm
 > L11: ## Practical Knowledge: 5 Rules for Google Cloud & MCP Agent Billing
 > L32: ### Step 1: Register on CoreGold
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 6 --> 26
+    line [7, 25]
+```
+
+2026-11-28 7 → 2026-11-29 25（+18）
 
 
 ---

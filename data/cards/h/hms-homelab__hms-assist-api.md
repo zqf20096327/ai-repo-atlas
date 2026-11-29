@@ -1,6 +1,6 @@
 # hms-homelab/hms-assist-api
 
-⭐ 10 · C++ · MIT · 推送 2026-06-09 · [GitHub](https://github.com/hms-homelab/hms-assist-api) · [官网](https://shmaestro.com/projects/assist) · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-06-09 · [GitHub](https://github.com/hms-homelab/hms-assist-api) · [官网](https://shmaestro.com/projects/assist) · 个人维护
 
 **本地语音助手后端：三级意图分类控制 Home Assistant**
 
@@ -46,12 +46,12 @@ C++ 实现的语音助手 API 后端，属 maestro-hub 家庭自动化平台的�
 ```mermaid
 xychart-beta
     title "hms-homelab/hms-assist-api 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-26 10 → 2026-11-28 10（+0）
+2026-10-27 10 → 2026-11-29 11（+1）
 
 
 ---

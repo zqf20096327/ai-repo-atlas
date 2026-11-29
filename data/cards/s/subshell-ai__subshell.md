@@ -1,6 +1,6 @@
 # subshell-ai/subshell
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/subshell-ai/subshell) · [官网](https://subshell.sh) · 组织维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/subshell-ai/subshell) · [官网](https://subshell.sh) · 组织维护
 
 **自托管仪表盘：跨设备访问并管理编码 agent CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "subshell-ai/subshell 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 18 --> 24
-    line [19, 21, 22, 19, 23, 23]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 18 --> 25
+    line [19, 21, 22, 19, 23, 24]
 ```
 
-2026-10-26 19 → 2026-11-28 23（+4）
+2026-10-27 19 → 2026-11-29 24（+5）
 
 
 ---

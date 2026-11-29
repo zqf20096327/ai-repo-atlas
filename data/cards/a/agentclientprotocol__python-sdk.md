@@ -1,10 +1,10 @@
 # agentclientprotocol/python-sdk
 
-⭐ 355 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
+⭐ 355 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
 
-**Agent Client Protocol 的 Python SDK：构建 ACP 客户端与 agent**
+**ACP 协议 Python SDK：构建 ACP agent 与客户端**
 
-面向 Agent Client Protocol (ACP) 的 Python SDK，提供随上游 ACP schema 生成并同步更新的 Pydantic 模型（acp.schema）、asyncio 基类与 stdio JSON-RPC 传输层、生命周期辅助方法，以及会话累积器、工具调用追踪器、权限代理等 contrib 工具。附带流式、权限、Gemini bridge 与 duet 等可运行示例。适用人群为需要类型化模型与事件流的 agent 作者、在 Python 应用中嵌入 ACP 端点的客户端集成方及工具团队。README 提及 kimi-cli 等采用者。
+Agent Client Protocol 的 Python SDK，面向构建 ACP agent 与客户端的开发者。提供生成的 Pydantic 模型与基于 stdio、Streamable HTTP、WebSocket 的 asyncio 传输层；HTTP/WebSocket 传输需安装 http extra。文档覆盖连接 Zed、Toad 等编辑器的 Quickstart、协议扩展方法、实验性 v2 运行时与双栈路由器。要求 Python 3.10–3.15，通过 PyPI 或 uv 安装，开发流程含 make 格式化、类型检查与 pytest 测试。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 随上游 ACP schema 生成并同步的 Pydantic 模型
-- asyncio 基类与 stdio JSON-RPC 传输层
-- 会话累积器、工具调用追踪器、权限代理等 contrib 工具
-- 提供流式、权限、Gemini bridge 等可运行示例
+- 生成式 Pydantic 模型与 asyncio 传输（stdio/HTTP/WebSocket）
+- 支持连接 Zed、Toad、Lody、T3 Code 等 ACP 客户端
+- 含实验性协议 v2 运行时与双栈 AgentProtocolRouter
 
 ## 适用场景
 
-- 用 Python 实现 ACP 兼容的 agent 或客户端
-- 在 Python 应用中嵌入 ACP 通信或包装现有 CLI
-- 实验权限流程与流式交互而不重写传输层
+- 为自己的 agent 实现 ACP 协议接入
+- 用 Python 以编程方式驱动 ACP agent
+- 在 Web 传输上部署 ACP 服务
 
 ## 场景标签
 
@@ -37,21 +36,21 @@
 
 ## 证据(README 行号)
 
-> L7: Build ACP-compliant agents and clients in Python with generated schema models, asyncio transports, and runnable demo
-> L21: - **Spec parity:** Generated Pydantic models in `acp.schema` track every ACP release so payloads stay valid.
+> L12: Python SDK for building Agent Client Protocol (ACP) agents and clients, with generated Pydantic models and asyncio 
+> L46: - Quickstart — Connect your agent to Zed, Toad, Lody, or T3 Code, or drive agents programmatically.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agentclientprotocol/python-sdk 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-27", "2026-11-29"]
     y-axis "stars" 340 --> 356
     line [341, 342, 343, 344, 341, 346, 347, 348, 349, 352, 354, 355, 355]
 ```
 
-2026-10-26 341 → 2026-11-28 355（+14）
+2026-10-27 341 → 2026-11-29 355（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `e3b7a4d90732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a44aa7763bf3` · [字段定义](../../DATASET.md)*

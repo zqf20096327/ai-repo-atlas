@@ -1,6 +1,6 @@
 # kninrin-droid/code-mode-antigravity
 
-⭐ 5 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kninrin-droid/code-mode-antigravity) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kninrin-droid/code-mode-antigravity) · 个人维护
 
 **给 AI agent 提供持久 Python REPL 以合并工具调用省 token**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kninrin-droid/code-mode-antigravity 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-11-29"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-26 5 → 2026-11-28 5（+0）
+2026-11-26 5 → 2026-11-29 6（+1）
 
 
 ---

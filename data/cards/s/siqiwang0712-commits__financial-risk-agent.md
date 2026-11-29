@@ -1,6 +1,6 @@
 # siqiwang0712-commits/financial-risk-agent
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/siqiwang0712-commits/financial-risk-agent) · [官网](https://financial-risk-agent.vercel.app) · 个人维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/siqiwang0712-commits/financial-risk-agent) · [官网](https://financial-risk-agent.vercel.app) · 个人维护 · 中文 README
 
 **面向企业财报的证据溯源金融风险分析与决策保证研究系统**
 
@@ -46,12 +46,12 @@ FinRisk 是从 SEC/XBRL 结构化数据与年报 PDF 中生成金融风险评估
 ```mermaid
 xychart-beta
     title "siqiwang0712-commits/financial-risk-agent 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 74 --> 77
-    line [76, 75, 75]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 70 --> 77
+    line [76, 75, 71]
 ```
 
-2026-10-26 76 → 2026-11-28 75（-1）
+2026-10-27 76 → 2026-11-29 71（-5）
 
 
 ---

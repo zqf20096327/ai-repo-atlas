@@ -1,10 +1,10 @@
 # GoogleCloudPlatform/asl-ml-immersion
 
-⭐ 2,619 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/GoogleCloudPlatform/asl-ml-immersion) · 组织维护
+⭐ 2,621 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/GoogleCloudPlatform/asl-ml-immersion) · 组织维护
 
-**Google Cloud 上的 AI/ML 与生成式 AI 培训课程代码仓库**
+**Google Cloud 上的机器学习与生成式 AI 训练课程资源库**
 
-由 Google Cloud Advanced Solutions Lab 团队维护的培训内容仓库，包含三大模块：asl_core（TensorFlow/Keras 实现的 DNN、CNN、RNN、transformers、SNGP 等模型架构）、asl_mlops（模型规模化训练调优部署与 Kubeflow 管线 MLOps）、asl_genai（基于 Gemini 与 Google ADK 的生成式 AI 与 Agent 系统）。提供 Cloud Shell 安装脚本与 Makefile 构建 venv 和 Jupyter 内核，在 Vertex AI Workbench 或 Cloud Workstations 上运行 notebook 实验（labs 与 solutions 对照）。
+Google Cloud Advanced Solutions Lab (ASL) 团队维护的教学仓库，包含三个模块：asl_core（TensorFlow/Keras 实现的多类模型架构与多模态数据）、asl_mlops（基于 Google Cloud Agent Platform 的模型训练、调优、服务与 Kubeflow MLOps 流水线）、asl_genai（使用 Gemini 与 Google ADK 的生成式 AI 与 Agent 系统）。材料以 labs/solutions 配对的 Jupyter notebook 组织，在 Cloud Shell 运行安装脚本配置 Google Cloud 环境，部署于 Agent Platform Workbench 或 Cloud Workstations。仅限 Googlers 贡献。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 三大模块覆盖模型架构、MLOps 与生成式 AI/Agent
-- labs 与 solutions 双 notebook 结构用于练习与验证
-- setup_env.sh 一键配置项目基础设施（APIs、IAM、Buckets）与计算环境
-- 内容主要基于 TensorFlow/Keras，另含 Scikit-learn、PyTorch 与 Google ADK
+- 三模块覆盖经典 ML、MLOps 与生成式 AI/Agent 主题
+- labs + solutions 配对的 notebook 学习结构
+- Cloud Shell 一键脚本配置 APIs、IAM、Bucket 等基础设施
+- 可选挂载 Nvidia T4 GPU，多数 notebook 不强制要求加速器
 
 ## 适用场景
 
-- 参加 ASL 培训营的学员跟随 notebook 学习 AI/ML
-- 在 Google Cloud 上动手实验从建模到 MLOps 的完整流程
-- 学习使用 Gemini 与 Google ADK 构建生成式 AI 与 Agent 系统
+- 跟练 ASL bootcamp 的机器学习与生成式 AI 课程实验
+- 学习在 Google Cloud 上训练、调优与部署模型
+- 参考 Google ADK 构建 Agent 系统的示例代码
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L4: This repository contains AI and Machine Learning contents meant to be run on Google Cloud. This is maintained by Goo
-> L6: This repository contains 3 main modules to covers various AI/ML topics:
+> L7: - `asl_core`: A wide range of model architectures (DNN, CNN, RNN, transformers, SNGP, etc.) targeting many data moda
+> L14: All learning materials are in the contets folder. This folder is organized by different topics. Each folder contain
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/asl-ml-immersion 星数(近 13 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 2614 --> 2620
-    line [2616, 2615, 2616, 2617, 2616, 2617, 2618, 2617, 2615, 2617, 2618, 2619, 2619]
+    title "GoogleCloudPlatform/asl-ml-immersion 星数(近 12 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 2614 --> 2622
+    line [2615, 2616, 2617, 2616, 2617, 2618, 2617, 2615, 2617, 2618, 2619, 2621]
 ```
 
-2026-10-26 2,616 → 2026-11-28 2,619（+3）
+2026-10-27 2,615 → 2026-11-29 2,621（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `55b8d1efe766` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `95e15b38f291` · [字段定义](../../DATASET.md)*

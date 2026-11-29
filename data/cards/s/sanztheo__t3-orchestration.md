@@ -41,6 +41,18 @@
 > L93: A free, open-source Claude Code plugin that adds a coordinator/worker multi-agent workflow and an
 > L126: - **Claude Code only** (see the FAQ).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sanztheo/t3-orchestration 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-29 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `69ade4a340b2` · [字段定义](../../DATASET.md)*

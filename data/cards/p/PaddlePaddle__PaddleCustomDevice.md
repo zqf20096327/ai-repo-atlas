@@ -44,12 +44,12 @@ PaddlePaddle 官方的自定义硬件接入实现仓库：按 Custom Device 接�
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleCustomDevice 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-10-26 109 → 2026-11-28 109（+0）
+2026-10-27 109 → 2026-11-29 109（+0）
 
 
 ---

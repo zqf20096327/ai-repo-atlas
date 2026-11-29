@@ -1,6 +1,6 @@
 # mohdshamii/Industrial-training
 
-⭐ 11 · Jupyter Notebook · 推送 2026-11-18 · [GitHub](https://github.com/mohdshamii/Industrial-training) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **工业实训期间的 18 个 Python/ML/Web 学习项目合集**
 

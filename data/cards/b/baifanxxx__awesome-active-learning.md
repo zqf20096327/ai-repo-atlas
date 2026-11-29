@@ -1,6 +1,6 @@
 # baifanxxx/awesome-active-learning
 
-⭐ 810 · CC0-1.0 · 推送 2026-03-26 · [GitHub](https://github.com/baifanxxx/awesome-active-learning) · 个人维护
+⭐ 811 · CC0-1.0 · 推送 2026-03-26 · [GitHub](https://github.com/baifanxxx/awesome-active-learning) · 个人维护
 
 **主动学习（Active Learning）论文与资源策展清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "baifanxxx/awesome-active-learning 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 806 --> 811
-    line [807, 808, 809, 807, 810, 810]
+    title "baifanxxx/awesome-active-learning 星数(近 5 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 806 --> 812
+    line [808, 809, 807, 810, 811]
 ```
 
-2026-10-26 807 → 2026-11-28 810（+3）
+2026-10-27 808 → 2026-11-29 811（+3）
 
 
 ---

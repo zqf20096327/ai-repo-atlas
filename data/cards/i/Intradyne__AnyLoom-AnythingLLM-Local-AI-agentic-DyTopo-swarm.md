@@ -1,6 +1,6 @@
 # Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm
 
-⭐ 13 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm) · 个人维护
 
 **单 GPU 全本地运行的多 agent AI 助手栈：隐私问答与文档 RAG**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28"]
+    title "Intradyne/AnyLoom-AnythingLLM-Local-AI-agentic-DyTopo-swarm 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-11-29"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 10, 11, 12, 13]
+    line [10, 11, 10, 11, 12, 13, 12]
 ```
 
-2026-10-26 10 → 2026-11-28 13（+3）
+2026-10-27 10 → 2026-11-29 12（+2）
 
 
 ---

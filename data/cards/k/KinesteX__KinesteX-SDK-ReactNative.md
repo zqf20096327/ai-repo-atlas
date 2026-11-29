@@ -46,12 +46,12 @@ KinesteX 提供的即插即用 AI 动作分析 SDK，供健康、安全与健身
 ```mermaid
 xychart-beta
     title "KinesteX/KinesteX-SDK-ReactNative 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-26 14 → 2026-11-28 14（+0）
+2026-10-27 14 → 2026-11-29 14（+0）
 
 
 ---

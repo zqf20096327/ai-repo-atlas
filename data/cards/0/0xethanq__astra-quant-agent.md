@@ -1,10 +1,10 @@
 # 0xethanq/astra-quant-agent
 
-⭐ 426 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://astraquant.top) · 个人维护 · 中文 README
+⭐ 426 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://astraquant.top) · 个人维护 · 中文 README
 
-**多 LLM 协同分析+确定性风控的加密货币自动交易系统**
+**自托管 OKX 永续合约的 AI 量化决策与执行系统**
 
-以 15 分钟周期运行的加密货币交易系统：LLM 议席（宏观/趋势/微观结构/逆向）分析市场并提出订单意图，由 Python 确定性代码对杠杆、仓位与止损执行绝对否决，订单经 OKX 原生条件单（OCO）在交易所侧对冲。默认以 paper trading 模式启动，实盘执行需配置并通过只读余额快照验证的交易所凭证。仅支持 OKX 原生 API 执行，提供 Docker Compose 与裸机两种部署方式，附 Vue 3 前端工作台与管理面。
+面向 OKX USDT 本位永续合约（V5 API）的自托管算法交易系统：以确定性 Python 微观结构分析与硬性风控闸门（32 项参数）为核心，叠加可配置的多席位 LLM 议会（Macro/Tech/Risk/CIO）决策。提供实时行情与持仓遥测的公共 Web 工作台、带配置 diff 提案与一键回滚的 AI 助手控制台、交易台账与策略复盘。Docker Compose 部署，DEMO/LIVE 密钥隔离防止误下真实订单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多模型议席机制：可配置 DeepSeek-V3/R1、Claude 3.5 Sonnet、GPT-4o、Qwen 等模型分别承担不同分析席位
-- 确定性 Python 风控门：最大持仓、回撤熔断、杠杆钳制、R:R 下限等规则由代码强制执行
-- Fail-Closed 默认：启动即 paper trading 模式，实盘执行需凭证验证
-- Prompt 缓存架构：90% 以上静态前缀广播，降低 LLM API token 成本
+- 多席位 LLM 议会决策，支持逐席位模型绑定与回退单一主模型
+- 确定性 Python 风控闸门（32 项参数）与 DEMO/LIVE 硬隔离
+- 配置变更以 diff 提案卡呈现，带策略快照与一键回滚
+- 交易后自动归因复盘，经验规则可回注后续提示词
 
 ## 适用场景
 
-- 7x24 自动运行加密货币合约交易策略
-- 用多模型共识仲裁过滤单模型分析偏差
-- 在交易所侧以原生条件单管理止损与分批止盈
+- 自托管运行 OKX 永续合约的模拟与实盘量化交易
+- 通过 AI 助手检查持仓、风险冲突与运行日志
+- 对策略配置做带快照与回滚的受控修改
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L14: AstraQuant combines large language models (macro, technical, and microstructure analysis) with deterministic Python
-> L62: 1. **Hypothesis vs. Enforcement**: LLMs analyze market structure and propose order intents; deterministic Python co
-> L72: 2. Multi-Model Council (LLMs)   ──> Macro, Trend, and Microstructure seats analyze & synthesize order intent
+> L17: **AstraQuant** is a self-hosted algorithmic trading and operations system built natively for **OKX USDT-Margined Pe
+> L62:  - **Model Council**: Enable or bypass multi-seat deliberation (`Macro`, `Tech`, `Risk`, `CIO`) with per-seat model
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "0xethanq/astra-quant-agent 星数(近 18 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
     y-axis "stars" 393 --> 429
-    line [399, 401, 402, 403, 404, 407, 408, 396, 412, 415, 416, 417, 421, 422, 423, 424, 425, 426]
+    line [401, 402, 403, 404, 407, 408, 396, 412, 415, 416, 417, 421, 422, 423, 424, 425, 426, 426]
 ```
 
-2026-10-26 399 → 2026-11-28 426（+27）
+2026-10-27 401 → 2026-11-29 426（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a221dd664899` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3fc5dfe916c4` · [字段定义](../../DATASET.md)*

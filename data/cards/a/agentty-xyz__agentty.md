@@ -1,6 +1,6 @@
 # agentty-xyz/agentty
 
-⭐ 45 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
 **终端中的 Agentic 开发环境：统一驱动多款 CLI 编码 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentty-xyz/agentty 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 39 --> 46
-    line [41, 40, 41, 42, 44, 45]
+    title "agentty-xyz/agentty 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 39 --> 47
+    line [41, 40, 41, 42, 44, 45, 46]
 ```
 
-2026-10-26 41 → 2026-11-28 45（+4）
+2026-10-27 41 → 2026-11-29 46（+5）
 
 
 ---

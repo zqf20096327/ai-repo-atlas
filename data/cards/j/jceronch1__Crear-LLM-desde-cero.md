@@ -1,6 +1,6 @@
 # jceronch1/Crear-LLM-desde-cero
 
-⭐ 6 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jceronch1/Crear-LLM-desde-cero) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jceronch1/Crear-LLM-desde-cero) · 个人维护
 
 **西语教学项目：从零构建并训练自己的 LLM（含 13 课课程）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jceronch1/Crear-LLM-desde-cero 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-26 5 → 2026-11-28 6（+1）
+2026-11-26 5 → 2026-11-29 7（+2）
 
 
 ---

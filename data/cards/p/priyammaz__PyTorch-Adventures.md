@@ -1,6 +1,6 @@
 # priyammaz/PyTorch-Adventures
 
-⭐ 325 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/priyammaz/PyTorch-Adventures) · 个人维护
+⭐ 326 · Jupyter Notebook · MIT · 推送 2026-09-29 · [GitHub](https://github.com/priyammaz/PyTorch-Adventures) · 个人维护
 
 **面向学习者的 PyTorch 深度学习教程仓库，从零实现到前沿架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "priyammaz/PyTorch-Adventures 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28"]
-    y-axis "stars" 315 --> 326
-    line [317, 318, 319, 320, 321, 316, 323, 325, 325]
+    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    y-axis "stars" 315 --> 327
+    line [317, 318, 319, 320, 321, 316, 323, 325, 326]
 ```
 
-2026-10-26 317 → 2026-11-28 325（+8）
+2026-10-27 317 → 2026-11-29 326（+9）
 
 
 ---

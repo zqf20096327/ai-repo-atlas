@@ -1,6 +1,6 @@
 # Pipelex/pipelex
 
-⭐ 951 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
+⭐ 950 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
 
 **用编码 agent 构建 AI 方法并以 MCP/Webapp/API 运行的运行时**
 
@@ -45,13 +45,13 @@ Pipelex 是一个 Python 运行时与配套体系：用户用自然语言描述�
 
 ```mermaid
 xychart-beta
-    title "Pipelex/pipelex 星数(近 10 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-28"]
+    title "Pipelex/pipelex 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-29"]
     y-axis "stars" 947 --> 953
-    line [948, 949, 950, 948, 949, 950, 951, 952, 951, 951]
+    line [949, 950, 948, 949, 950, 951, 952, 951, 950]
 ```
 
-2026-10-26 948 → 2026-11-28 951（+3）
+2026-10-27 949 → 2026-11-29 950（+1）
 
 
 ---

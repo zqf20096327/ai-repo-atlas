@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-writer
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/wonseokjung/connect-ai-writer) · [官网](https://wonseokjung.github.io/connect-ai-writer/) · 个人维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-writer) · [官网](https://wonseokjung.github.io/connect-ai-writer/) · 个人维护
 
 **给个人创作者与YouTuber的AI写作代理：一键产出多平台帖与配图**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wonseokjung/connect-ai-writer 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "wonseokjung/connect-ai-writer 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 13
+    line [5, 9, 12]
 ```
 
-2026-11-27 5 → 2026-11-28 9（+4）
+2026-11-27 5 → 2026-11-29 12（+7）
 
 
 ---

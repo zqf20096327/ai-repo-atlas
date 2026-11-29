@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-eval-metrics
 
-⭐ 10 · Python · Apache-2.0 · 推送 2025-12-02 · [GitHub](https://github.com/Unstructured-IO/unstructured-eval-metrics) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **文档解析系统评测框架：度量生成式解析输出的结构与内容质量**
 
@@ -11,7 +11,7 @@ SCORE（Structural and Content Robust Evaluation）框架的实现仓库，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # piotrekno1/second-shift
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/piotrekno1/second-shift) · [官网](https://second-shift.app/) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/piotrekno1/second-shift) · [官网](https://second-shift.app/) · 个人维护
 
 **给平台/安全/SRE 团队的 Git 中定义无人值守 agent 任务系统**
 
@@ -46,12 +46,12 @@ SecondShift 让团队在仓库中以 skill 加 YAML 定义 agent 任务，按计
 ```mermaid
 xychart-beta
     title "piotrekno1/second-shift 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-29"]
     y-axis "stars" 3 --> 10
     line [4, 6, 7, 8, 9, 9]
 ```
 
-2026-10-28 4 → 2026-11-28 9（+5）
+2026-10-28 4 → 2026-11-29 9（+5）
 
 
 ---

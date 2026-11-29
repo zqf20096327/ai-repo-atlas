@@ -1,6 +1,6 @@
 # aws-samples/layout-aware-document-processing-and-retrieval-augmented-generation
 
-⭐ 121 · Jupyter Notebook · MIT-0 · 推送 2025-12-02 · [GitHub](https://github.com/aws-samples/layout-aware-document-processing-and-retrieval-augmented-generation) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **版面感知文档抽取与索引的示例 notebook：提升 RAG 检索**
 
@@ -11,7 +11,7 @@ AWS 官方 samples 仓库提供的示例 notebook，演示利用 Amazon Textract
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

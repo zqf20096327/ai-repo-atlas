@@ -1,6 +1,6 @@
 # nirvanasangsara-AI/phosphor-hud
 
-⭐ 12 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
+⭐ 17 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
 
 **macOS 悬浮 HUD：汇总多个 AI 编码订阅的用量与限额**
 
@@ -41,6 +41,18 @@
 > L4:  Native SwiftUI for macOS. Claude Code, Codex, Google AI, Grok, Copilot and 30+ more. No cookies scraped, ever.
 > L26: - **Always on top, natively.** A SwiftUI panel with no web runtime that floats over every Space. Compact mode, opac
 > L55: macOS 14+ and the Xcode Command Line Tools. To try it without logging in to anything, run
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nirvanasangsara-AI/phosphor-hud 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 11 --> 18
+    line [12, 17]
+```
+
+2026-11-28 12 → 2026-11-29 17（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/Mongoku
 
-⭐ 1,428 · Svelte · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
+⭐ 1,427 · Svelte · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
 
 **基于浏览器的 MongoDB Web 管理客户端**
 
@@ -45,12 +45,12 @@ Mongoku 是一个用 TypeScript/Node.js/SvelteKit 构建的 MongoDB Web 客户�
 ```mermaid
 xychart-beta
     title "huggingface/Mongoku 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-29"]
     y-axis "stars" 1426 --> 1430
-    line [1427, 1428, 1427, 1428, 1429, 1428, 1428]
+    line [1427, 1428, 1427, 1428, 1429, 1428, 1427]
 ```
 
-2026-10-26 1,427 → 2026-11-28 1,428（+1）
+2026-10-27 1,427 → 2026-11-29 1,427（+0）
 
 
 ---

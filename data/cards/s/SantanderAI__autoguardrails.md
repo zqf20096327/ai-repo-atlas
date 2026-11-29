@@ -45,12 +45,12 @@ Santander AI Lab 开源的护栏研究库/评测框架，借鉴 autoresearch 思
 ```mermaid
 xychart-beta
     title "SantanderAI/autoguardrails 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
     y-axis "stars" 127 --> 130
     line [129, 128, 128]
 ```
 
-2026-10-26 129 → 2026-11-28 128（-1）
+2026-10-27 129 → 2026-11-29 128（-1）
 
 
 ---

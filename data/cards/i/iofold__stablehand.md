@@ -1,6 +1,6 @@
 # iofold/stablehand
 
-⭐ 15 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/iofold/stablehand) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/iofold/stablehand) · 组织维护
 
 **自托管 agent 运行时：定时运行代理，带审批、预算与运行回执**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iofold/stablehand 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
     y-axis "stars" 11 --> 16
     line [13, 12, 14, 15, 15]
 ```
 
-2026-10-26 13 → 2026-11-28 15（+2）
+2026-10-27 13 → 2026-11-29 15（+2）
 
 
 ---

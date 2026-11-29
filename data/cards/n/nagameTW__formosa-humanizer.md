@@ -1,6 +1,6 @@
 # nagameTW/formosa-humanizer
 
-⭐ 27 · Markdown · MIT · 推送 2026-10-22 · [GitHub](https://github.com/nagameTW/formosa-humanizer) · 个人维护 · 中文 README
+⭐ 28 · Markdown · MIT · 推送 2026-10-22 · [GitHub](https://github.com/nagameTW/formosa-humanizer) · 个人维护 · 中文 README
 
 **把 AI 写的繁体中文改写为台湾用语风格的 Claude 技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nagameTW/formosa-humanizer 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-28"]
+    title "nagameTW/formosa-humanizer 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-29"]
     y-axis "stars" 19 --> 29
-    line [21, 22, 23, 20, 26, 27, 28, 27, 27]
+    line [22, 23, 20, 26, 27, 28, 27, 28]
 ```
 
-2026-10-26 21 → 2026-11-28 27（+6）
+2026-10-27 22 → 2026-11-29 28（+6）
 
 
 ---

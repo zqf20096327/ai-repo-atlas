@@ -1,6 +1,6 @@
 # iMaatin/Mentat
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/iMaatin/Mentat) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/iMaatin/Mentat) · 个人维护
 
 **双层编码 agent：本地模型构建沙盒镜像，云端模型只见脱敏代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iMaatin/Mentat 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-13", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-29"]
     y-axis "stars" 6 --> 15
-    line [7, 13, 14, 14]
+    line [7, 13, 14, 13]
 ```
 
-2026-10-26 7 → 2026-11-28 14（+7）
+2026-10-27 7 → 2026-11-29 13（+6）
 
 
 ---

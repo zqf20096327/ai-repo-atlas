@@ -1,6 +1,6 @@
 # starlitxiling/starfane
 
-⭐ 5 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/starlitxiling/starfane) · [官网](https://github.com/starlitxiling/starfane/releases) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/starlitxiling/starfane) · [官网](https://github.com/starlitxiling/starfane/releases) · 个人维护 · 中文 README
 
 **单二进制 Rust 控制平面，统一管理多个编码 Agent 会话**
 
@@ -41,6 +41,18 @@
 > L5:  Lightweight, single-binary Rust control plane for coordinating Claude Code, Codex CLI, Antigravity (<code>agy</code
 > L24: - **Zero Headless, BYO-`tmux` & `zellij` (0.44+)**: Keep your real, long-lived interactive `claude`, `codex`, and `
 > L30: - **Swarm, Subagents & Evidence-Gated Playbooks**: Automatically folds native subagents and Swarm workers under par
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "starlitxiling/starfane 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-28 5 → 2026-11-29 5（+0）
 
 
 ---

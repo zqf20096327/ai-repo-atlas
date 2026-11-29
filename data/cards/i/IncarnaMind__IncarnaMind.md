@@ -1,10 +1,10 @@
 # IncarnaMind/IncarnaMind
 
-⭐ 861 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
+⭐ 862 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
 
-**让 AI 写出的内容逐句对照你的文件核验的桌面应用**
+**桌面端 AI 产出核查库：逐句对照你的文件验证 AI 写作**
 
-面向 macOS/Windows/Linux 的开源桌面应用，把用户文件集中在 Library 中排序与检索；接入 Claude Code 等 agent 或内置助手生成 Note，并对其逐句对照源文件核验，仅标出需人工查看的句子并给出对应页码；表格数字以代码在本机重算并展示过程。另提供本地会议转写、Word 编辑导出（支持八种引注格式脚注）、Zotero/BibTeX 等参考文献导入。模型可来自 ChatGPT 订阅、自有 API key 或 Ollama 本地模型，配合 Ollama 可完全离线。需注意核验无法发现文件本身的内容错误，也可能漏检语气义务变化。
+开源桌面应用（macOS/Windows/Linux），将用户的文件集中为可检索的 Library，连接 Claude Code 等外部 agent 或自备 key/本地模型，把 AI 写入的 Note 逐句对照源文件核查，标注需要人工查看的句子并附决定性页面；表格数字在本机重算并展示过程。另支持会议本机转写、Word 保留原样编辑与八种引用样式导出、arXiv/Zotero 等文献检索。核查只比对文本与本地文件，文件本身的错误不会被查出；测试版未签名，公开 alpha 定于 2027 年初。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 逐句核验：仅标记需查看的句子并一键打开决定性页面
-- 表格数字在本机以代码重算并展示计算过程
-- 支持 Claude Code 等 agent 接入，也可用 ChatGPT 计划、自有 key 或 Ollama 本地模型
-- Word 原样保留未改动部分并支持 tracked changes 导出
+- 逐句核查 AI 写入内容，标注页面出处与支持状态
+- 表格数字由本机代码重算并展示计算过程
+- 本地读取 PDF/Word/PowerPoint/Excel 并带页码引用问答
+- 支持 MCP 服务器与 SKILL.md 技能接入
 
 ## 适用场景
 
-- 让 AI 基于我的合同/财报写备忘录，并逐句核对是否有出处
-- 在本地离线环境中对保密文件做带引注的问答
-- 会议实时转写并生成标注发言人出处的纪要
-- 编辑并导出 Word 文件而不破坏未改动部分
+- 让 Claude Code 等代理依据本地文件撰写备忘录并逐句核验
+- 对收到的 PDF/Word/表格做逐句事实核查
+- 会议实时转写并生成标注发言人的引用笔记
+- 本地文献库管理与引用导出
 
 ## 场景标签
 
-`AI 助手` `文档问答` `语音识别` · 领域:对话与助手
+`文档问答` `知识库管理` `科研工具` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5:  The artifact layer for any agent: what your AI writes, checked against your files.
+> L7:  A free, open-source desktop app for macOS, Windows and Linux. Your files in one Library, sorted and searchable, you
 > L57: |**Check**|Check a Note, or a PDF, Word file, deck or workbook someone sent you, against your files, sentence by se
-> L64: Works fully offline with Ollama: nothing leaves your computer.
+> L61: |**Write and analyse**|No agent? IncarnaMind's own assistant drafts, charts spreadsheets and asks many documents th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "IncarnaMind/IncarnaMind 星数(近 12 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 842 --> 862
-    line [845, 847, 848, 843, 856, 857, 858, 860, 859, 860, 861, 861]
+    title "IncarnaMind/IncarnaMind 星数(近 11 点)"
+    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 842 --> 863
+    line [847, 848, 843, 856, 857, 858, 860, 859, 860, 861, 862]
 ```
 
-2026-10-26 845 → 2026-11-28 861（+16）
+2026-10-27 847 → 2026-11-29 862（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `1f08607a6ab4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `792b827ef686` · [字段定义](../../DATASET.md)*

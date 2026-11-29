@@ -1,6 +1,6 @@
 # intersystems-community/FHIR-AI-Hackathon-Kit
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-10-15 · [GitHub](https://github.com/intersystems-community/FHIR-AI-Hackathon-Kit) · [官网](https://community.intersystems.com/post/building-medical-history-chatbot-fhir-vector-search-and-rag-beginners) · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-10-15 · [GitHub](https://github.com/intersystems-community/FHIR-AI-Hackathon-Kit) · [官网](https://community.intersystems.com/post/building-medical-history-chatbot-fhir-vector-search-and-rag-beginners) · 组织维护
 
 **InterSystems IRIS for Health 的 FHIR/AI 动手教程集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intersystems-community/FHIR-AI-Hackathon-Kit 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 11, 12, 13, 13]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 11, 12, 13, 14]
 ```
 
-2026-10-26 11 → 2026-11-28 13（+2）
+2026-10-27 11 → 2026-11-29 14（+3）
 
 
 ---

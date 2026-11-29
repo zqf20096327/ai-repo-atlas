@@ -1,6 +1,6 @@
 # RutuK2005/delhi-bus-reliability
 
-⭐ 9 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/RutuK2005/delhi-bus-reliability) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/RutuK2005/delhi-bus-reliability) · 个人维护
 
 **德里公交线路串车检测与到站时间预测工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RutuK2005/delhi-bus-reliability 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 5 --> 10
-    line [6, 8, 9, 9]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 9, 10]
 ```
 
-2026-11-23 6 → 2026-11-28 9（+3）
+2026-11-23 6 → 2026-11-29 10（+4）
 
 
 ---

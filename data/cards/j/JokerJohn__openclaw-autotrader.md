@@ -45,12 +45,12 @@ JokerJohn 维护的公开实盘挑战记录仓库：一只 OpenClaw 🦞 交易�
 ```mermaid
 xychart-beta
     title "JokerJohn/openclaw-autotrader 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-10-26 47 → 2026-11-28 47（+0）
+2026-10-27 47 → 2026-11-29 47（+0）
 
 
 ---

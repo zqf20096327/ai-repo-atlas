@@ -1,6 +1,6 @@
 # TIBHannover/GeoEstimation
 
-⭐ 159 · 推送 2026-01-19 · [GitHub](https://github.com/TIBHannover/GeoEstimation) · [官网](https://labs.tib.eu/geoestimation) · 组织维护
+⭐ 160 · 推送 2026-01-19 · [GitHub](https://github.com/TIBHannover/GeoEstimation) · [官网](https://labs.tib.eu/geoestimation) · 组织维护
 
 **照片地理位置估计论文的官方仓库（代码与模型已撤除）**
 
@@ -46,12 +46,12 @@ ECCV 2018 论文《Geolocation Estimation of Photos using a Hierarchical Model a
 ```mermaid
 xychart-beta
     title "TIBHannover/GeoEstimation 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 158 --> 160
-    line [159, 159]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 158 --> 161
+    line [159, 160]
 ```
 
-2026-10-26 159 → 2026-11-28 159（+0）
+2026-10-27 159 → 2026-11-29 160（+1）
 
 
 ---

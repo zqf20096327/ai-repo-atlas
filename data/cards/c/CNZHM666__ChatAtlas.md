@@ -1,6 +1,6 @@
 # CNZHM666/ChatAtlas
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/CNZHM666/ChatAtlas) · [官网](https://github.com/CNZHM666/ChatAtlas/releases/latest) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CNZHM666/ChatAtlas) · [官网](https://github.com/CNZHM666/ChatAtlas/releases/latest) · 个人维护 · 中文 README
 
 **把多平台 AI 对话整理成可溯源交接 wiki 的 Chrome 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CNZHM666/ChatAtlas 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-25 3 → 2026-11-28 4（+1）
+2026-11-25 3 → 2026-11-29 4（+1）
 
 
 ---

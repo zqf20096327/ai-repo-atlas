@@ -1,6 +1,6 @@
 # koelony/munia
 
-⭐ 27 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/koelony/munia) · [官网](https://oratype.sennettlau.me) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/koelony/munia) · [官网](https://oratype.sennettlau.me) · 个人维护 · 中文 README
 
 **macOS 语音键盘：任意应用内说话即得整洁文本**
 
@@ -41,6 +41,18 @@
 > L17: Munia is a voice keyboard for macOS. Hold or tap a shortcut and speak. Munia turns your
 > L86: whisper.cpp handles speech recognition inside the app,
 > L87: and llama.cpp's server handles AI polish. Press
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "koelony/munia 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
+```
+
+2026-11-28 27 → 2026-11-29 28（+1）
 
 
 ---

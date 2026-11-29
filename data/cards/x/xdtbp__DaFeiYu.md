@@ -1,6 +1,6 @@
 # xdtbp/DaFeiYu
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/xdtbp/DaFeiYu) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/xdtbp/DaFeiYu) · 个人维护 · 中文 README
 
 **为手机用户提供的仿 DeepSeek App 第三方安卓对话客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xdtbp/DaFeiYu 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
     y-axis "stars" 6 --> 11
-    line [7, 9, 10, 10]
+    line [7, 9, 10, 9]
 ```
 
-2026-11-25 7 → 2026-11-28 10（+3）
+2026-11-25 7 → 2026-11-29 9（+2）
 
 
 ---

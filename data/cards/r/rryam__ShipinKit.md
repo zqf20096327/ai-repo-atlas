@@ -1,6 +1,6 @@
 # rryam/ShipinKit
 
-⭐ 32 · Swift · MIT · 推送 2026-07-31 · [GitHub](https://github.com/rryam/ShipinKit) · 个人维护
+⭐ 33 · Swift · MIT · 推送 2026-07-31 · [GitHub](https://github.com/rryam/ShipinKit) · 个人维护
 
 **面向 Swift 开发者的 Runway/Luma 视频生成 API 封装 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rryam/ShipinKit 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-10-26 32 → 2026-11-28 32（+0）
+2026-10-27 32 → 2026-11-29 33（+1）
 
 
 ---

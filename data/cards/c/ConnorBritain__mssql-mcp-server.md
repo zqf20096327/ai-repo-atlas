@@ -1,6 +1,6 @@
 # ConnorBritain/mssql-mcp-server
 
-⭐ 38 · C# · MIT · 推送 2026-08-04 · [GitHub](https://github.com/ConnorBritain/mssql-mcp-server) · 个人维护
+⭐ 39 · C# · MIT · 推送 2026-08-04 · [GitHub](https://github.com/ConnorBritain/mssql-mcp-server) · 个人维护
 
 **面向 DBA 的 SQL Server MCP 服务器，20 个工具覆盖探查与管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ConnorBritain/mssql-mcp-server 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-28"]
-    y-axis "stars" 34 --> 39
-    line [36, 35, 36, 37, 38, 38]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-29"]
+    y-axis "stars" 34 --> 40
+    line [36, 35, 36, 37, 38, 39]
 ```
 
-2026-10-26 36 → 2026-11-28 38（+2）
+2026-10-27 36 → 2026-11-29 39（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohdshamii/HamOrSpam-Classifier
 
-⭐ 16 · Jupyter Notebook · 推送 2026-05-15 · [GitHub](https://github.com/mohdshamii/HamOrSpam-Classifier) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **垃圾邮件分类系统：TF-IDF+逻辑回归识别 ham/spam**
 

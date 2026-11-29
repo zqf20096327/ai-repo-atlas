@@ -1,6 +1,6 @@
 # zhexin233-ui/double11-radar
 
-⭐ 4 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/zhexin233-ui/double11-radar) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管双十一线报监控，AI 双级筛好价并推送**
 

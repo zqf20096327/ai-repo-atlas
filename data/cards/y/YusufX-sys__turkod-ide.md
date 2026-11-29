@@ -1,6 +1,6 @@
 # YusufX-sys/turkod-ide
 
-⭐ 10 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/YusufX-sys/turkod-ide) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/YusufX-sys/turkod-ide) · [官网](https://turkod.pages.dev) · 个人维护
 
 **土耳其语语法编程学习桌面 IDE，内置 AI 助手 Kodi**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YusufX-sys/turkod-ide 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-11-28"]
+    x-axis ["2026-11-20", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-20 10 → 2026-11-28 10（+0）
+2026-11-20 10 → 2026-11-29 10（+0）
 
 
 ---

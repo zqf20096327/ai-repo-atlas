@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SagarBiswas-MultiHAT/ChatAutomationForMarketing-AI-Assistant 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28"]
+    title "SagarBiswas-MultiHAT/ChatAutomationForMarketing-AI-Assistant 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-28", "2026-11-29"]
     y-axis "stars" 33 --> 38
-    line [34, 35, 34, 35, 36, 37]
+    line [34, 35, 34, 35, 36, 37, 37]
 ```
 
-2026-10-26 34 → 2026-11-28 37（+3）
+2026-10-27 34 → 2026-11-29 37（+3）
 
 
 ---

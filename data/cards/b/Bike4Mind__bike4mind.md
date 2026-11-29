@@ -1,6 +1,6 @@
 # Bike4Mind/bike4mind
 
-⭐ 97 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Bike4Mind/bike4mind) · [官网](https://bike4mind.com/) · 组织维护
+⭐ 97 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Bike4Mind/bike4mind) · [官网](https://bike4mind.com/) · 组织维护
 
 **开源核心的 AI 工作台：notebook、agent、RAG、多模型接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bike4Mind/bike4mind 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-28"]
+    title "Bike4Mind/bike4mind 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29"]
     y-axis "stars" 89 --> 98
-    line [91, 94, 90, 95, 96, 97, 97]
+    line [94, 90, 95, 96, 97, 97]
 ```
 
-2026-10-26 91 → 2026-11-28 97（+6）
+2026-10-27 94 → 2026-11-29 97（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # vanvuongngo/ClaraN
 
-⭐ 21 · Kotlin · MIT · 推送 2025-12-02 · [GitHub](https://github.com/vanvuongngo/ClaraN) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的多端 AI 工作区：Ollama 聊天、移动与桌面应用**
 
@@ -11,7 +11,7 @@ ClaraVerse 的 hardfork，基于 Tauri+Qwik+Rust 的本地 AI 聊天应用，面
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

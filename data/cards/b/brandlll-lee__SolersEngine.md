@@ -1,6 +1,6 @@
 # brandlll-lee/SolersEngine
 
-⭐ 38 · C++ · MIT · 推送 2026-09-05 · [GitHub](https://github.com/brandlll-lee/SolersEngine) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **内嵌 AI agent 的 Godot 4.7.1 引擎分支，支持人机同库协作开发**
 
@@ -11,7 +11,7 @@ Solers 是基于 Godot 4.7.1 的引擎分支，核心是在编辑器内运行一
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

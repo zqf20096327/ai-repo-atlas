@@ -1,6 +1,6 @@
 # abdofallah/IqraAI
 
-⭐ 10 · C# · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/abdofallah/IqraAI) · [官网](https://www.iqra.bot) · 组织维护
+⭐ 10 · C# · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/abdofallah/IqraAI) · [官网](https://www.iqra.bot) · 组织维护
 
 **无代码编排语音/对话 Agent 的平台，供企业构建可靠对话系统**
 
@@ -47,12 +47,12 @@ Iqra AI 定位为 LLM 与业务代码之间的编排基础设施，提供可视�
 ```mermaid
 xychart-beta
     title "abdofallah/IqraAI 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-26 10 → 2026-11-28 10（+0）
+2026-10-27 10 → 2026-11-29 10（+0）
 
 
 ---

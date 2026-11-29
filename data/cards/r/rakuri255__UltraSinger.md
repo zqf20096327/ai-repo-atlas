@@ -1,10 +1,10 @@
 # rakuri255/UltraSinger
 
-⭐ 566 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
+⭐ 566 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rakuri255/UltraSinger) · 个人维护
 
-**从歌曲自动生成 UltraStar 卡拉OK、MIDI 与乐谱的 AI 工具**
+**从音乐自动生成 UltraStar 歌词音高文件与 MIDI 的 AI 工具**
 
-面向卡拉OK/音乐爱好者的命令行工具：输入本地音频、YouTube 链接或已有 UltraStar 文件，使用多个 AI 模型完成人声分离、Whisper 歌词转录、SwiftF0 音高检测，自动生成 UltraStar.txt、MIDI 与音符文件，并可重新校准已有文件的音高、计算游戏内得分。可选 MuseScore 生成乐谱，支持 NVIDIA CUDA GPU 加速（可选）或纯 CPU 运行，提供 Docker/Podman 容器方案与 Colab 入口。项目自述仍在开发中，部分选项未完成，仅建议用于知识共享许可的歌曲。
+UltraSinger 是一个从音频/视频自动创建 UltraStar.txt、MIDI 和乐谱的工具：使用多个 AI 模型从人声中转录文本并检测音高，自动打节拍、加文本、生成卡拉OK文件，还支持对现有 UltraStar 文件重新定音并计算游戏内可能得分。输入支持本地文件、YouTube 链接与 UltraStar 文件；人声先经分离再送入模型，音高用 SwiftF0 模型检测（默认量化到歌曲调性）。转录用 Whisper（支持多语言，非默认语言可从 Hugging Face 拉取音素模型）；乐谱生成需系统安装 MuseScore。项目仍在开发中，建议仅用于 Creative Commons 许可歌曲。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Whisper 转录 + SwiftF0 音高检测自动生成 UltraStar/MIDI 文件
-- 支持本地音频、YouTube 链接与已有 UltraStar 文件重校音高
-- GPU（CUDA）/CPU 双路径，安装脚本按系统自动配置
-- 可重新校准已有文件并计算游戏内简单/精确两种得分
+- 多 AI 模型组合：Whisper 转录 + SwiftF0 音高检测 + 人声分离
+- 输入支持本地文件、YouTube 与已有 UltraStar 文件重定音
+- 输出 UltraStar.txt、MIDI 与乐谱，支持多格式版本
+- GPU（NVIDIA CUDA）加速可选，也可强制 CPU 运行
 
 ## 适用场景
 
-- 把自己喜欢的歌转成 UltraStar 卡拉OK文件
-- 重新校准音高不准的旧 UltraStar 文件
-- 从人声生成 MIDI 与乐谱（需 MuseScore）
+- 从歌曲自动生成 UltraStar 卡拉OK文件
+- 给现有 UltraStar 文件重新定音并计算游戏得分
+- 从音乐生成 MIDI 与乐谱
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "rakuri255/UltraSinger 星数(近 11 点)"
-    x-axis ["2026-10-25", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-28"]
+    x-axis ["2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-29"]
     y-axis "stars" 547 --> 567
     line [548, 549, 550, 549, 551, 548, 559, 561, 563, 566, 566]
 ```
 
-2026-10-25 548 → 2026-11-28 566（+18）
+2026-10-26 548 → 2026-11-29 566（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `9e5c20d85c63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `1d6f8ea74803` · [字段定义](../../DATASET.md)*

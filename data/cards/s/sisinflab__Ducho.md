@@ -1,6 +1,6 @@
 # sisinflab/Ducho
 
-⭐ 29 · Python · 推送 2026-06-24 · [GitHub](https://github.com/sisinflab/Ducho) · [官网](https://dl.acm.org/doi/10.1145/3589335.3651440) · 组织维护
+⭐ 30 · Python · 推送 2026-06-24 · [GitHub](https://github.com/sisinflab/Ducho) · [官网](https://dl.acm.org/doi/10.1145/3589335.3651440) · 组织维护
 
 **面向多模态推荐的特征抽取框架：统一接口抽取物品/交互特征**
 
@@ -46,12 +46,12 @@ Ducho v2.0 是一个 Python 框架，用于在多模态推荐场景中抽取物�
 ```mermaid
 xychart-beta
     title "sisinflab/Ducho 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-10-26 29 → 2026-11-28 29（+0）
+2026-10-27 29 → 2026-11-29 30（+1）
 
 
 ---

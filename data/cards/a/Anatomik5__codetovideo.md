@@ -1,6 +1,6 @@
 # Anatomik5/codetovideo
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Anatomik5/codetovideo) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Anatomik5/codetovideo) · 个人维护
 
 **给开发者一句话生成 Web 应用演示/宣传视频的本地工具**
 
@@ -46,12 +46,12 @@ CTV 面向想为自己的 Web 应用制作演示或宣传视频的开发者：LL
 ```mermaid
 xychart-beta
     title "Anatomik5/codetovideo 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29"]
+    y-axis "stars" 9 --> 15
+    line [10, 13, 14]
 ```
 
-2026-11-26 10 → 2026-11-28 13（+3）
+2026-11-26 10 → 2026-11-29 14（+4）
 
 
 ---

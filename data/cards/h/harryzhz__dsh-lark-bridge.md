@@ -1,6 +1,6 @@
 # harryzhz/dsh-lark-bridge
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/harryzhz/dsh-lark-bridge) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/harryzhz/dsh-lark-bridge) · 个人维护 · 中文 README
 
 **把 Claude Code/Codex 等 Coding Agent 接入飞书群的 DSH 插件**
 
@@ -40,6 +40,18 @@
 
 > L18: > 基于 DeepSeek Harness (DSH)（Desktop & Web）构建，受 dsh-superagent 与 botmux 启发。默认使用 DSH 原生预设与模型；一键安装脚本已配套 dsh-external-a
 > L25:  默认直接使用 DSH 原生预设与模型；搭配 dsh-external-agents 开箱支持 **Claude Code / Codex / Antigravity / TRAE CLI**。研发群、告警群、发布群可各自绑定代码
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "harryzhz/dsh-lark-bridge 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-28 5 → 2026-11-29 5（+0）
 
 
 ---

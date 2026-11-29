@@ -41,6 +41,18 @@
 > L21: MANGAL DRISHTI (**Mars Autonomous Navigation, Geospatial Analysis & Learning**) is an end-to-end computer vision, q
 > L29: 2. **Semantic Segmentation Models (PyTorch + AMP)**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DDharm007/mars-terrain-ai 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-28 5 → 2026-11-29 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `bf0d7b7e9721` · [字段定义](../../DATASET.md)*

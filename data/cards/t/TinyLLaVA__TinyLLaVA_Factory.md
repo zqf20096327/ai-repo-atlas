@@ -1,6 +1,6 @@
 # TinyLLaVA/TinyLLaVA_Factory
 
-⭐ 1,010 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/TinyLLaVA/TinyLLaVA_Factory) · [官网](https://arxiv.org/abs/2402.14289) · 组织维护
+⭐ 1,011 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/TinyLLaVA/TinyLLaVA_Factory) · [官网](https://arxiv.org/abs/2402.14289) · 组织维护
 
 **小规模多模态大模型的模块化训练代码库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TinyLLaVA/TinyLLaVA_Factory 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-06", "2026-11-20", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-20", "2026-11-29"]
     y-axis "stars" 1009 --> 1012
-    line [1011, 1010, 1011, 1010, 1010]
+    line [1011, 1010, 1011, 1010, 1011]
 ```
 
-2026-10-26 1,011 → 2026-11-28 1,010（-1）
+2026-10-27 1,011 → 2026-11-29 1,011（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Heek1/prooffit
 
-⭐ 3 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Heek1/prooffit) · [官网](https://prooffit.onrender.com) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Heek1/prooffit) · [官网](https://prooffit.onrender.com) · 个人维护
 
 **对比简历与职位要求并逐条给出证据支撑匹配报告的工具**
 
@@ -46,12 +46,12 @@ ProofFit 读取 PDF 简历与职位描述，抽取 must-have/nice-to-have 要求
 ```mermaid
 xychart-beta
     title "Heek1/prooffit 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
+    x-axis ["2026-11-27", "2026-11-29"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-28 3（+0）
+2026-11-27 3 → 2026-11-29 3（+0）
 
 
 ---

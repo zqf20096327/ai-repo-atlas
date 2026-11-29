@@ -1,6 +1,6 @@
 # willynikes2/knowledge-base-server
 
-⭐ 190 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/willynikes2/knowledge-base-server) · 个人维护
+⭐ 190 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/willynikes2/knowledge-base-server) · 个人维护
 
 **给 AI agent 提供持久记忆的 MCP 知识库服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "willynikes2/knowledge-base-server 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-06", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-29"]
     y-axis "stars" 189 --> 192
     line [190, 191, 190, 190]
 ```
 
-2026-10-26 190 → 2026-11-28 190（+0）
+2026-10-27 190 → 2026-11-29 190（+0）
 
 
 ---

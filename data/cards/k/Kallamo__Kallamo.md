@@ -1,6 +1,6 @@
 # Kallamo/Kallamo
 
-⭐ 43 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Kallamo/Kallamo) · [官网](https://kallamo.com) · 组织维护
+⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Kallamo/Kallamo) · [官网](https://kallamo.com) · 组织维护
 
 **BYOK 桌面平台：构建 AI 人设、知识库与多步工作流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kallamo/Kallamo 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-28"]
-    y-axis "stars" 19 --> 45
-    line [21, 27, 34, 21, 39, 40, 41, 43]
+    title "Kallamo/Kallamo 星数(近 9 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-28", "2026-11-29"]
+    y-axis "stars" 19 --> 48
+    line [21, 27, 34, 21, 39, 40, 41, 43, 46]
 ```
 
-2026-10-26 21 → 2026-11-28 43（+22）
+2026-10-27 21 → 2026-11-29 46（+25）
 
 
 ---

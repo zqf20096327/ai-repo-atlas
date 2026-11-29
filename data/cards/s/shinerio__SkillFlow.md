@@ -1,6 +1,6 @@
 # shinerio/SkillFlow
 
-⭐ 24 · Go · MIT · 推送 2026-08-31 · [GitHub](https://github.com/shinerio/SkillFlow) · 个人维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shinerio/SkillFlow) · 个人维护 · 中文 README
 
 **跨平台桌面应用：统一管理并同步技能、提示词与记忆到多个 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shinerio/SkillFlow 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-26 24 → 2026-11-28 24（+0）
+2026-10-27 24 → 2026-11-29 24（+0）
 
 
 ---

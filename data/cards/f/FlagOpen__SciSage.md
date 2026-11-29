@@ -41,6 +41,18 @@ SciSage 是一个多智能体科学综述生成框架，流程覆盖从 arXiv �
 > L12: - **Intelligent Analysis**: AI-powered paper understanding and outline generation
 > L13: - **Structured Content Generation**: Section-wise detailed analysis with proper citations
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FlagOpen/SciSage 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-29 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `acba665f4a34` · [字段定义](../../DATASET.md)*

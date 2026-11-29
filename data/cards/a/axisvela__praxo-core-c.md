@@ -1,6 +1,6 @@
 # axisvela/praxo-core-c
 
-⭐ 3 · C · MIT · 推送 2026-11-27 · [GitHub](https://github.com/axisvela/praxo-core-c) · [官网](https://axisvela.github.io/praxo-core/languages/c/) · 组织维护
+⭐ 4 · C · MIT · 推送 2026-11-28 · [GitHub](https://github.com/axisvela/praxo-core-c) · [官网](https://axisvela.github.io/praxo-core/languages/c/) · 组织维护
 
 **面向 C 开发者的可嵌入 AI Agent 框架实现**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 契约的 C11 实现，提供策略、工具调用、事件与检查�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-c 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-28"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-11-29"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-11-28 3（+0）
+2026-11-27 3 → 2026-11-29 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Fan-Luo/Legal-RAG
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/Fan-Luo/Legal-RAG) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/Fan-Luo/Legal-RAG) · 个人维护 · 中文 README
 
 **面向法律文本的图增强 RAG 问答系统，支持混合检索与路由**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fan-Luo/Legal-RAG 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-27", "2026-11-29"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-26 13 → 2026-11-28 13（+0）
+2026-10-27 13 → 2026-11-29 14（+1）
 
 
 ---

@@ -39,6 +39,18 @@ Python 原型项目，模拟多家银行作为客户端在本地交易数据上�
 > L3: A Python prototype showing how several banks could train a shared fraud-detection model **without pooling their tran
 > L18: 4. **Aggregate**: TensorFlow Federated runs weighted Federated Averaging over 10 rounds, with SGD on the clients an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RahulAutade2288/fraud-detection-federated 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-29"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
+```
+
+2026-11-28 110 → 2026-11-29 110（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f07b60c274a9` · [字段定义](../../DATASET.md)*

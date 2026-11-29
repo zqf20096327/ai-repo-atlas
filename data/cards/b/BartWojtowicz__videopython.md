@@ -1,6 +1,6 @@
 # BartWojtowicz/videopython
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/BartWojtowicz/videopython) · [官网](https://videopython.com/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/BartWojtowicz/videopython) · [官网](https://videopython.com/) · 个人维护
 
 **面向 Python 与 AI agent 的本地视频编辑库：JSON 计划+流式渲染**
 
@@ -46,12 +46,12 @@ Python 库，将视频编辑表示为经校验的 Pydantic 模型或 JSON 计划
 ```mermaid
 xychart-beta
     title "BartWojtowicz/videopython 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-29"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-26 20 → 2026-11-28 20（+0）
+2026-10-27 20 → 2026-11-29 20（+0）
 
 
 ---

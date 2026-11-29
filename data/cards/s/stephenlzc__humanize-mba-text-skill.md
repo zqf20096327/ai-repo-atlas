@@ -1,6 +1,6 @@
 # stephenlzc/humanize-mba-text-skill
 
-⭐ 63 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/stephenlzc/humanize-mba-text-skill) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/stephenlzc/humanize-mba-text-skill) · 个人维护 · 中文 README
 
 **面向中国 MBA 论文的 AI 写作痕迹检测与改写建议工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stephenlzc/humanize-mba-text-skill 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28"]
-    y-axis "stars" 54 --> 64
-    line [55, 56, 58, 59, 55, 62, 63, 63]
+    title "stephenlzc/humanize-mba-text-skill 星数(近 7 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29"]
+    y-axis "stars" 54 --> 65
+    line [56, 58, 59, 55, 62, 63, 64]
 ```
 
-2026-10-26 55 → 2026-11-28 63（+8）
+2026-10-27 56 → 2026-11-29 64（+8）
 
 
 ---

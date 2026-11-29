@@ -1,6 +1,6 @@
 # zjunlp/JevLoop
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/zjunlp/JevLoop) · 组织维护 · 中文 README
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/zjunlp/JevLoop) · 组织维护 · 中文 README
 
 **零依赖的 TypeScript Agent 循环运行时：决策交给决策模型，LLM 只负责写作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/JevLoop 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-28"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-10-26 24 → 2026-11-28 25（+1）
+2026-10-27 24 → 2026-11-29 26（+2）
 
 
 ---
