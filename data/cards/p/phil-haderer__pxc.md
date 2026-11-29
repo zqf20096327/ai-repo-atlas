@@ -2,9 +2,9 @@
 
 ⭐ 153 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
-**PhotoCraft 伴侣应用：本地模型生成文生图与图层级图像编辑**
+**为 PhotoCraft 图像编辑器提供本地生成式 AI 功能的伴生应用**
 
-运行于本机的伴侣应用，衔接 PhotoCraft 图像编辑器与 ComfyUI：将用户提示词或画布选区发送给 ComfyUI 中的本地模型，生成结果以新图层返回文档。支持文生图、扩展、填充、移除、编辑、精修、放大七种模式，内置 7 个模型的一键下载与目录归位，含提示词改进 LLM、83+34 个风格提示词模板，并支持多台客户端共用一个 ComfyUI 服务端。要求 PhotoCraft 0.20.2–0.23.1、约 8 GB 显存，每模型需 13–38 GB 磁盘空间。
+PxC 是 PhotoCraft 图像编辑器的伴生桌面应用，通过本地运行的 ComfyUI 调用扩散模型，提供文生图、扩展画布、填充选区、移除选区、编辑、细化与放大七种生成模式，结果以新图层形式返回 PhotoCraft 文档。内置 7 个本地模型与 83 个文生图风格提示词，可让文本模型改写提示词、描述画布与把涂鸦转为提示词。支持团队共用一台 ComfyUI 服务器。需 GPU 至少 8 GB VRAM，每个模型占 13–19 GB 以上磁盘。Windows 与 Linux 提供安装脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 七种生成模式：文生图/扩展/填充/移除/编辑/精修/放大，结果以新图层返回
-- 7 个本地模型一键下载并自动放入 ComfyUI 对应目录，支持 bf16/fp8/nvfp4/GGUF 自选文件
-- 内置 LLM 功能：改进提示词、描述画布与参考图、草图转提示词
-- 团队用法：多台 PxC 指向同一 ComfyUI 服务端，队列可见他人任务
+- 七种生成模式：文生图/扩展/填充/移除/编辑/细化/放大，结果作为新图层返回
+- 内置 7 个本地模型，一键 Download missing files 自动归位 ComfyUI 模型文件
+- LLM 辅助：改写提示词、描述画布与参考图、把涂鸦转为提示词
+- 团队模式：多台 PxC 指向同一 ComfyUI 服务器并显示队列
 
 ## 适用场景
 
-- 在 PhotoCraft 中用本地模型做选区填充、物体移除与画布扩展
-- 无网络依赖地生成图像并将结果直接作为图层继续编辑
-- 小团队共用一台 GPU 机器跑 ComfyUI 推理队列
+- 在 PhotoCraft 中用本地模型做图层的填充、移除与扩展
+- 离线环境下进行文生图与图像编辑工作流
+- 团队共用一台 GPU 服务器跑 ComfyUI 排队生成
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L7: **A companion app that brings Photoshop-style generative AI to PhotoCraft, running on your own PC.**
 > L8: Pick a function, type a prompt, press Generate: the result arrives as a new layer in your document.
-> L97: - **ComfyUI** runs the AI models on your graphics card.
+> L29: - **Seven SOTA models:** Flux 3 Klein, Flux 2 Klein, Qwen Image 2.1, Fibo 2.0 Edit Turbo, Krea 2 Turbo, MOSS Image 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `2143d8063341` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ffbab34b2123` · [字段定义](../../DATASET.md)*

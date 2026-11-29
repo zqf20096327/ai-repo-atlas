@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/GAIK-project/gaik-toolkit) · [官网](https://gaik-project.github.io/gaik-toolkit/) · 组织维护
 
-**面向企业的生成式 AI 知识管理工具包：组件+指南+评估**
+**面向企业的生成式 AI 知识管理组件与指南套件**
 
-GAIK 项目下的 Python 工具包，为构建知识中心型 GenAI 解决方案提供可复用组件与分层指南。软件组件覆盖文档解析、带引用溯源的结构化抽取、转录、pgvector 混合检索 RAG、分类、报告撰写、Text-to-SQL、语音合成与 LLM 评估，各组件以 pip extras 形式分发；另含 MCP 服务器（六种工具供 agent 调用）、Solution Configuration Wizard（从业务描述生成蓝图/BPMN/POC/文档）与实验性桌面应用。组件接受统一 provider 配置，Azure OpenAI 为默认。面向缺乏技术能力的中小企业与开发团队。
+GAIK 项目下的 Python 组件与指南集合，覆盖从战略选择到可部署代码：文档解析、带引用溯源的结构化抽取、转录、pgvector 混合检索与 RAG、分类、报告撰写、Text-to-SQL agent、LLM 评测等，各组件以 pip extras 形式分发。提供 MCP 服务器供 coding agent 调用六种工具，以及把业务问题描述转成蓝图、BPMN 流程与可运行 PoC 的 Solution Wizard。另有实验性桌面应用，在本地运行解析、抽取、分类与转录。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ GAIK 项目下的 Python 工具包，为构建知识中心型 GenAI 解决方案
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 结构化抽取附每个值的引用溯源（source-tracing）
-- MCP 服务器提供文档解析、转录、抽取、分类等六种 agent 工具
-- Solution Wizard 从业务描述生成 blueprint、BPMN 工作流与可运行 POC
-- 多 provider 配置：Azure/OpenAI/Google/Anthropic/LiteLLM/OpenAI 兼容服务器
+- MCP 服务器 gaik-mcp 提供解析/转录/抽取/分类/写入 Word 六种工具
+- Solution Wizard 将业务问题描述生成蓝图、BPMN 与可运行 PoC
+- 多 provider 配置：同一代码可在 Azure OpenAI、Google、Anthropic、LiteLLM 等后端运行
+- 分层架构覆盖策略、需求、业务、实现、评测、安全合规与指南七层
 
 ## 适用场景
 
-- 从业务文档、录音、视频中抽取结构化知识并保留证据引用
-- 用 pgvector 混合检索搭建企业内部知识问答
-- 生成带逐句引用的业务报告与销售提案
-- 让编码 agent 通过 MCP 服务器调用文档解析与抽取能力
+- 从 PDF、Word、扫描件和表格中抽取带引用溯源的结构化字段
+- 用 pgvector 为组织文档库搭建混合检索与 RAG 问答
+- 给编码 agent 接入 MCP 工具来处理文档与转录
+- 按战略层框架为企业选择和评估 GenAI 用例
 
 ## 场景标签
 
-`数据分析` `语音合成` `文档解析` `RAG` · 领域:效率与自动化
+`数据分析` `模型评测` `文档解析` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  Components and guidance for building knowledge-centric generative AI solutions,
-> L56: |🔎|**Search and RAG**: pgvector hybrid search, reranking, answers|`pg-vector-store`, `rag-workflow`|
-> L182: |**Implementation Layer**|Solution development either via no-code or code-based approach, integration, and monitor
+> L55: |🔎|**Search and RAG**: pgvector hybrid search, reranking, answers|`pg-vector-store`, `rag-workflow`|
+> L109: Components take one provider config, so the same code runs on any supported provider.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `7eae522673c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6ed4a134930c` · [字段定义](../../DATASET.md)*

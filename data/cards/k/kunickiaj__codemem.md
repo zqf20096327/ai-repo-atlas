@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**为 OpenCode/Claude Code 等编码代理提供跨会话持久记忆**
+**为 OpenCode/Claude Code 等 agent 提供跨会话持久编码记忆的工具**
 
-面向 OpenCode、Claude Code、Codex 与 Pi 编码代理的持久记忆工具：捕获编码过程中的决策、失败路径与仓库特定陷阱，存入本地 SQLite，通过 FTS5 BM25 与 sqlite-vec 语义检索混合召回并自动注入后续提示词。支持 P2P 同步在多机与队友间共享项目记忆，多代理共享同一项目级存储，并内置本地 Web 查看器与可选 OAuth 保护的远程 MCP 端点。限制：观察者处理使用配置的模型提供商，会产生费用；OpenCode 2 集成标注为 beta；语义运行时固定 CPU 推理，Intel Mac 在语义初始化失败时降级为关键词检索。
+codemem 为 OpenCode、Claude Code、Codex、Pi 等 agent 提供跨会话、跨机器、跨队友的持久编码记忆：捕获决策、死路与仓库特有陷阱，并在后续提示中自动注入相关上下文。检索采用 FTS5 BM25 词法与 sqlite-vec 语义搜索混合重排；存储为本机 SQLite，可选 P2P 同步与共享。通过插件接入宿主（npx 配置）并提供 MCP 端点、本地 Web viewer。限制：语义嵌入依赖 ONNX Runtime CPU 推理，observer 处理会将上下文发送到所配置模型，可能产生费用。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- FTS5 BM25 + sqlite-vec 混合检索与重排序，自动向代理注入上下文
-- 本地优先 SQLite 存储，支持 P2P 跨机同步与队友共享
-- OpenCode/Claude Code/Codex/Pi 多代理共享一个项目级记忆库
-- 内置本地 Web 查看器与 OAuth 保护的 Streamable HTTP MCP 远程端点
+- 混合检索：FTS5 BM25 + sqlite-vec 语义搜索合并重排
+- 本地 SQLite 存储，支持 P2P 同步与队友共享
+- OpenCode/Claude Code/Codex/Pi 共享同一项目记忆库
+- OAuth 保护的远程 Streamable HTTP MCP 端点
 
 ## 适用场景
 
-- 让编码代理在新会话中自动回忆此前的决策与仓库陷阱
-- 跨多台机器和队友同步项目记忆
-- 浏览与审计代理捕获的会话与观察者输出
+- 让新会话自动回顾上次任务中做过的决策
+- 在多台机器间同步项目编码知识
+- 团队成员之间共享仓库特有的坑与修复经验
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and 
-> L21: - **Optional sync and sharing** — peer-to-peer sync carries selected project memory across machines; share project 
-> L26: - **Multi-agent** — OpenCode, Claude Code, Codex, and pi share one project-scoped store
+> L17: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and 
+> L19: - **Automatic context injection** — relevant memories reach the agent without asking it to search; unchanged memori
+> L22: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a57de832423c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `61d2118abda8` · [字段定义](../../DATASET.md)*

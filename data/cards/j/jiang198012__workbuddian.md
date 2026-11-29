@@ -2,44 +2,44 @@
 
 ⭐ 79 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jiang198012/workbuddian) · [官网](https://obsidian.md/plugins?id=workbuddian) · 个人维护 · 中文 README
 
-**把 CodeBuddy CLI/Hermes agent 变成 Obsidian 内 AI 聊天的插件**
+**Obsidian 插件：把本机 CodeBuddy/Hermes agent 接入 Vault 对话**
 
-Obsidian 社区插件，将本地 CodeBuddy CLI（WorkBuddy 桌面版内置）或 Hermes agent 作为后端，在 Vault 内提供流式对话、`@` 引用（子代理/MCP/笔记/文件四源聚合）、图片分析、行级 diff 与一键撤销、气泡内批准卡、会话分叉与 MCP 可视化管理。依赖 WorkBuddy 桌面版（≥5.0.5）提供 CLI 与账号。仅支持 Windows/macOS 桌面端 Obsidian 1.7.2+，Linux 暂不支持；原生通路存在约 50 秒单次代理与 640 KiB 请求/响应限制，部分 Windows 场景未验收。
+Obsidian 社区插件，将本机运行的 AI agent（CodeBuddy CLI、WorkBuddy 桌面端内置 CLI 或 Hermes Agent）接入 Vault，在侧栏或编辑区面板中流式对话。支持 @ 引用笔记与文件作为上下文、agent 每步操作的气泡批准卡、三种权限模式、对 Vault 文件编辑的行级 diff 与一键撤销、会话管理与导出。仅支持 Windows/macOS 桌面端（Obsidian 1.7.2+），Linux 暂不支持；两种后端均通过 ACP 运行，Hermes 在远程 gateway 场景下降级为纯对话的轻量模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双后端：CodeBuddy CLI 与 Hermes agent 自由切换
-- `@` 四源聚合引用（子代理/MCP/笔记/任意文件）
-- Write/Edit/Bash/MCP 气泡内批准卡与行级 diff 一键撤销
-- MCP 可视化管理、会话分叉、双面板独立会话
+- 双后端切换：CodeBuddy CLI 与 Hermes Agent，均通过 ACP 运行
+- agent 写文件/执行命令/MCP 调用前弹出批准卡，三种权限模式
+- 行级 diff 展示与 Vault 内局部编辑一键撤销
+- @ 引用笔记、文件、子代理与 MCP 服务器作为上下文
 
 ## 适用场景
 
-- 在 Obsidian 笔记中直接与本地 CLI agent 对话并引用笔记内容
-- 让 AI 读写 Vault 文件、查看 diff 并按需撤销编辑
-- 管理 MCP 服务器与自定义子代理并在对话中调用
+- 在 Obsidian 笔记旁直接与本地 agent 对话并引用笔记内容
+- 让 agent 编辑笔记，逐条批准并随时撤销改动
+- 用模板发起翻译、代码审查、笔记整理等任务
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` · 领域:编码与开发
+`知识库管理` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12: **Workbuddian** 是一个 **Obsidian 社区插件**，把本地 **CodeBuddy CLI** 或 **Hermes agent** 变成你笔记里的 **AI 聊天助手**——不用切窗口，直接在 Vault
-> L27: |**双后端**|本地 **CodeBuddy CLI**(完整能力)或 **Hermes agent**(gateway 纯对话)自由切换;Hermes 免配置自动发现,模型列表与 Desktop 一致|
-> L258: - **CodeBuddy / WorkBuddy** — 本插件的后端 CLI,本地编程 agent。
+> L12: **Workbuddian** 是一个 Obsidian 社区插件，把你本机的 AI agent 接进 Vault：**Hermes Agent**，或 **CodeBuddy CLI**（也可以直接用 **WorkBuddy**
+> L27: |**两种后端**|**CodeBuddy CLI**（官方 CLI，或 WorkBuddy 桌面端内置的 CLI）与 **Hermes Agent**。两者都通过 ACP 运行，工具调用、批准卡、思考过程、上下文用量、会话分叉都
+> L14: > ⚠️ **仅桌面端**（Windows / macOS），需要 Obsidian 1.7.2+。Linux 暂不支持。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `bea5ab8a44c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67559f02d992` · [字段定义](../../DATASET.md)*

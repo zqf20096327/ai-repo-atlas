@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
-**终端编码 agent 与其持久化运行时内核**
+**崩溃后可恢复的持久化 agent 框架与终端/浏览器编码 agent**
 
-kiso 由两部分组成：上限 2,200 行 TypeScript 的持久化 agent 运行时内核，以及构建其上的终端编码 agent（kiso-code）。核心机制为事件溯源会话：崩溃或终端关闭后可从已提交前缀精确恢复；批准模式构成 deny>allow>ask 链；长任务过半窗口时按阶段压缩上下文。支持 DeepSeek、Claude、GPT、ChatGPT 订阅及任意 OpenAI 兼容网关，密钥不写入配置文件。要求 Node ≥ 22 的 macOS 或 Linux，扩展以 .mjs 文件形式加载，内置 MCP、skills、subagents 等五个。
+以 2,200 行 TypeScript 内核为底座的持久化 agent 框架：会话以 JSONL 日志落盘，崩溃或 kill -9 后 kiso resume 从已提交前缀继续，结果未知的副作用交人工裁决；支持后台任务、四种审批模式与持久化的免询问规则、会话互发消息（预览）。终端版与浏览器版（kiso web，仅 macOS/Linux）基于同一内核，另提供 SDK 供自建 agent。需要 Node ≥ 22，暂不支持 Windows 与离机云端运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ kiso 由两部分组成：上限 2,200 行 TypeScript 的持久化 agent 运行�
 
 ## 能力要点
 
-- 事件溯源会话，崩溃后从已提交前缀精确恢复
-- 批准模式链（deny>allow>ask）与不可恢复目标的强制拒绝规则
-- 内核上限 2,200 行，会话为可读 JSONL 日志，46 项 ADR 记录设计决策
-- 无密钥首次运行：脚本化演示回合后再连接模型
+- kill -9/崩溃后 kiso resume 从持久化已提交前缀继续会话
+- deny > allow > ask 审批链与持久化规则，任何模式下拦截不可恢复的破坏性命令
+- npm 一键安装，含终端 TUI 与本机浏览器版两种前端
+- 内核上限 2,200 行、49 个 ADR、每版本基准测试
 
 ## 适用场景
 
-- 在终端中让 agent 执行编码任务并在崩溃后继续
-- 通过 SDK 用持久化会话存储与类型化事件流构建自己的 agent
-- 用批准模式和扩展机制控制 agent 的执行权限
+- 长时间编码任务中途中断后从断点恢复会话
+- 以不同审批等级控制 agent 的文件编辑与 shell 执行
+- 在浏览器中查看每个运行的改动、文件与后台任务
+- 用 kiso-runtime SDK 构建自己的持久化 agent
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ kiso 由两部分组成：上限 2,200 行 TypeScript 的持久化 agent 运行�
 
 ## 证据(README 行号)
 
-> L3:  kiso is a durable agent runtime with a kernel capped at 2,200 lines, and a coding agent for your terminal built on 
-> L63: The agent is built on `@vincemakes/kiso-runtime`: a durable, append-only session store, an agent factory and a type
+> L6: A TypeScript kernel capped at 2,200 lines, and a coding agent built on it.
+> L19: - **Your tasks are long, and things die.** A crash, a `kill -9`, a closed laptop: `kiso resume` continues from what
+> L21: - **You build agents yourself.** The harness is a library: a durable session store, an agent factory and a typed ev
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2a8d6e80e2f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d8f39bea691d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Ta0p1/ResolveLab) · 个人维护 · 中文 README
 
-**注入故障的工具环境：评测并后训练 LLM agent 的恢复能力**
+**带副作用评分的故障注入工具环境：评测与后训练 LLM agent**
 
-面向 agent 工程的实验环境：内置一个持久化 SQLite 同步服务和一个基于真实 HTTP 的票据服务，向其中注入故障，用于评测 agent 的故障恢复工作流并做小模型后训练（LoRA/BC/DAgger）。采用注册的 train/dev/test 划分、独立结果校验器与可重放审计脚本；策略端支持 Ollama 本地模型原生工具调用。服务与事件均为合成，作者声明不证明生产环境可靠性或向新工具的迁移。
+围绕一个真实 HTTP 票务服务（CaseDesk）构建的 agent 评测与训练环境：服务注入分页近似命中、If-Match 412、Retry-After 429、提交后 502 等故障，评分器从服务器状态、提交日志与读取版本判定回合结果，而非采信 agent 自述。环境同时提供可重放验证的教师标注，产出 DAgger 训练数据；研究先注册后运行，测试输入与权重哈希锁定，可离线复跑审计。Quick start 无 GPU、无 API key，复现训练实验需一块 8 GB GPU。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 合成服务 + 故障注入 + 独立结果评分的评测环境
-- 带注册 train/dev/test 划分与多种子的 LoRA/BC/DAgger 后训练管线
-- 无 GPU 即可重放审计的验证脚本（verify_http_study 等）
-- 支持 Ollama 本地模型原生工具调用，无隐藏规则回退
+- 从服务器状态/提交日志做副作用评分，写错记录、重复提交、假成功均判失败
+- 研究注册、输入哈希锁定、已发布回合可无 GPU 重放
+- 提供 CaseDeskEnv RL 环境（reset/step、稀疏可验证奖励）与 resolvelab CLI
+- 已发布 Qwen3-0.6B/1.7B + LoRA 的 BC 与 DAgger 对比研究及方言迁移研究
 
 ## 适用场景
 
-- 评测 LLM agent 在故障场景下的恢复与升级决策能力
-- 对 Qwen3 小模型做 BC/DAgger 后训练并配对评测
-- 导出带溯源的 JSONL 轨迹做结果审计
+- 评测工具调用 agent 在故障注入下的实际系统行为
+- 为后训练生成重放验证的 DAgger/BC 数据
+- 在 held-out API 方言上测 agent 技能是否迁移
+- 把 CaseDeskEnv 当 RL 环境训练策略
 
 ## 场景标签
 
-`模型评测` `微调` · 领域:评测与运维
+`模型评测` `微调` `强化学习` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L9: local-model tool use, independent outcome checks and small-model post-training with
-> L173: resolvelab eval --seeds 42 73 101 --output artifacts/reference.json --require-policy reference
-> L174: resolvelab eval --policies ollama --seeds 42 --output artifacts/local-model.json
+> L18: that hid a lost acknowledgement. ResolveLab runs agents against a real HTTP service that
+> L91: ## Quick start (no GPU, no API key)
+> L140: Every model sees the study's prompt, demonstration and tool contract; reports and traces use
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dd823733827a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f4086641d935` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # sgfsd/game-russificator
 
-⭐ 83 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/sgfsd/game-russificator) · [官网](https://t.me/TRAPYCHINO) · 个人维护 · 中文 README
+⭐ 83 · Python · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/sgfsd/game-russificator) · [官网](https://t.me/TRAPYCHINO) · 个人维护
 
-**自动将 Unity/Ren'Py/RPG Maker 游戏俄化的桌面工具**
+**给俄语玩家一键俄化 PC 游戏：本地或云 AI 翻译游戏文本**
 
-面向玩家的 Windows 桌面程序：自动识别游戏引擎，提取并翻译游戏文本为俄语，向字体补绘西里尔字母，并把翻译嵌回游戏文件，可一键回退；另提供覆盖任意游戏的屏幕实时翻译（OCR + 叠加译文）。三种翻译方式：离线 OPUS-MT 机器翻译、本地 LLM（Gemma 4 via llama.cpp，支持 NVIDIA/AMD/Intel Vulkan 或 CPU，可用自定义 .gguf）、或用户自有 API 密钥调用云端模型（Gemini/DeepSeek/OpenRouter/Ollama 等）。运行需 Windows 10/11 64 位，GPL v3。
+面向俄语玩家的 Windows 桌面工具：自动识别 Unity、Ren'Py、RPG Maker 引擎，提取游戏文本并翻译为俄语后嵌入游戏文件，同时向游戏字体补绘西里尔字母，支持一键回滚。提供三种翻译途径：离线 OPUS-MT 机翻（约 245MB）、通过 llama.cpp 在本机运行 Gemma 4 模型、以及用户自带 API key 的云模型。对 Unreal/Godot 等不支持文件改写的游戏以屏幕覆盖方式实时翻译。翻译表格可导出为 CSV 校对后回填。仅支持 Windows 10/11 64 位。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自动检测引擎（Unity Mono/IL2CPP、Ren'Py、RPG Maker 全系）并嵌入翻译
-- 向游戏字体按原字重补绘西里尔字母，避免乱码与字号错乱
-- 本地 LLM 翻译：Gemma 4 经 llama.cpp，支持自定义 .gguf，NVIDIA/AMD/Intel/CPU
-- 屏幕实时翻译：PP-OCRv5 识别任意游戏画面文字并原位叠加译文
+- 自动识别游戏引擎，一键完成翻译、字体补绘与回滚
+- 三种翻译途径：离线 OPUS-MT、本地 Gemma 4（llama.cpp）、云 API
+- 向游戏字体按原字形规则补绘西里尔字母
+- CSV 翻译表导出/导入，支持人工校对回填
 
 ## 适用场景
 
-- 我想把没有俄文本地化的 PC 游戏一键翻成俄语
-- 老电脑离线用机器翻译、有显卡或 API 密钥时用 LLM 翻译游戏
-- 对不支持文件改动的游戏（Unreal/Godot/在线游戏）用屏幕实时翻译
-- 为朋友打包带安装器的俄化补丁（自动定位 Steam/GOG/Epic 游戏）
+- 给只有英文的游戏生成俄语版并保留原文件可回退
+- 对 Unreal/Godot 游戏用屏幕覆盖实时显示俄语翻译
+- 导出翻译表格校对术语后重新注入游戏
+- 打包能自动定位 Steam/GOG/Epic 游戏的俄化包分享给朋友
 
 ## 场景标签
 
@@ -39,9 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Автоматическая русификация PC-игр на Unity, Ren'Py и RPG Maker — и живой перевод поверх
-> L73: |1|**Машинный переводчик** (OPUS-MT, офлайн)|любой, даже очень старый ПК|~245 МБ, 2 ГБ ОЗУ|черновое, дословное|
-> L74: |2|**Нейросеть на компьютере** (Gemma 4 через llama.cpp)|ПК с 8+ ГБ ОЗУ или видеокартой|2,6–7 ГБ на диске|хорошее|
-> L172: игра, распознавать **всё, что на нём написано**, и показывать перевод поверх оригинала:
+> L138: |2|**Нейросеть на компьютере** (Gemma 4 через llama.cpp)|ПК с 8+ ГБ ОЗУ или видеокартой|2,6–7 ГБ на диске|хорошее|
+> L169: |Ollama, LM Studio|своя модель на своём ПК|
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `df585033885b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3874e21e59f2` · [字段定义](../../DATASET.md)*

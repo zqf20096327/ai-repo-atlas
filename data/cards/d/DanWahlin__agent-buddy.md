@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/DanWahlin/agent-buddy) · [官网](https://getagentbuddy.com) · 个人维护
 
-**在 ESP32 设备或桌面上显示 AI 编程助手状态的桌面伴侣**
+**把 ESP32 小屏变成显示 AI 编码代理状态的桌面伴侣**
 
-运行在 Waveshare ESP32-S3 触控屏或桌面透明窗口上的动画角色，通过各编程 agent（GitHub Copilot、Claude Code、Codex CLI、Grok Build、Hermes Agent、OpenClaw）的 lifecycle hooks 报告事件，以 Working、Needs attention、Complete 等动画与 agent 徽章显示其状态，并在屏幕底部显示 Copilot AI credits 与 token 用量。后台 companion daemon 汇合多个 agent 事件并经 USB 或本地 Wi-Fi 发送到设备；全部本地运行，无云服务。支持换装角色包、本地设置页与可选声音提示。桌面应用提供 macOS/Windows/Linux 安装包，也可用 flash.py 与 npm 从源码运行。
+Agent Buddy 将 Waveshare ESP32-S3 触摸屏设备（或桌面透明窗口应用）变成一个动画角色，通过各编码代理的 lifecycle hooks 读取 GitHub Copilot、Claude Code、Codex、Grok Build、Hermes Agent、OpenClaw 的工作状态，以 Idle/Working/Needs attention/Complete 等动画与代理徽标显示，并展示 AI credits 与 token 用量。全部本地运行，无云服务与账号；支持 USB 或本地 Wi-Fi 连接，桌面应用可一键安装固件与配置 hooks，也可用 Python flash.py 与 Node.js 伴生服务手动部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 6 种编程 agent 的生命周期 hooks 驱动角色状态与徽章
-- 固件+角色包经 USB 或本地 Wi-Fi 推送到 Waveshare ESP32-S3 触控屏
-- 桌面应用以透明窗口显示同一角色，无需额外依赖
-- 显示 Copilot AI credits（AIC）与 agent token 用量
+- 读取 6 个编码代理的 lifecycle hooks 并合并为统一状态动画
+- 支持 Waveshare ESP32-S3 AMOLED/LCD 多款板型固件安装
+- 无云服务、无账号，全部本地运行（USB 或本地 Wi-Fi）
+- 桌面应用自动安装代理 hooks，可换装自定义角色
 
 ## 适用场景
 
-- 在桌面小屏上实时看到编程 agent 是否在干活或等我确认
-- 同时用多个 coding agent 时跟踪各自状态
-- 不接设备时在桌面窗口显示同样的角色动画
+- 让硬件小屏实时显示 AI 编码代理是否在等我审批
+- 不用盯着终端也能知道代理何时完成任务
+- 在没有设备时用桌面透明窗口获得同样的状态动画
 
 ## 场景标签
 
- · 领域:开发者工具/嵌入式硬件
+ · 领域:开发者工具/硬件伴侣
 
 ## 证据(README 行号)
 
-> L30: - **Agent-aware states:** Working, Needs attention, and Complete animations driven
-> L56:     A["AI agents<br/>Copilot, Claude, Codex,<br/>Grok, Hermes, OpenClaw"] -- lifecycle hooks --> D["Companion daemo
-> L65: 3. **The companion daemon** runs in the background on your computer. It combines
+> L36: - **Agent-aware states:** Working, Needs attention, and Complete animations driven
+> L63:     A["AI agents<br/>Copilot, Claude, Codex,<br/>Grok, Hermes, OpenClaw"] -- lifecycle hooks --> D["Companion servi
+> L70: 2. **Hooks** in each agent's config report events such as "started a tool",
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1d3e67641d19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `43ab0b0c8de4` · [字段定义](../../DATASET.md)*

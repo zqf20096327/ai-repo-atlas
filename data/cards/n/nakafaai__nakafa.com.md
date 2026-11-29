@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/nakafaai/nakafa.com) · [官网](https://nakafa.com) · 组织维护
 
-**面向 K-12 到大学学习的源码可见教育平台（结构化学习/测评/古兰经/政治分析）**
+**面向 K-12 至大学学生的结构化学习平台（含评估、古兰经学习）**
 
-Nakafa 是生产站点 nakafa.com 的源码仓库，包含 React/Next.js 应用、设计系统、Convex 事务后端、渲染器与 Agent 能力契约；教学内容与签名发布工件由独立 Aksara 仓库拥有，本仓库仅消费已验证契约。技术栈为 Node.js 24、pnpm、Turborepo、Next.js 16、Convex、Vitest。本地开发需配置 Portless HTTPS 代理与 Google OAuth 凭据，另提供验收构建流程（隔离 Convex 数据库 + Aksara 签名发布）。采用 source-available 许可，README 声明非开源。
+基于 TanStack Start 与 React 19 的教育平台，覆盖结构化学习、测评、古兰经学习与政治分析，生产站点为 nakafa.com。仓库包含 React 应用、设计系统、Convex 后端、渲染器与集成；教学内容由独立的 Aksara 仓库持有并通过签名发布协议分发。后端包含 native Agent 能力，内容支持英语、印尼语、德语三种 locale。部署目标为 Cloudflare Workers，生产部署仅由 GitHub Actions 在合并到 main 后执行。许可证为 source-available 模型。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Nakafa 是生产站点 nakafa.com 的源码仓库，包含 React/Next.js 应用�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Nakafa 是生产站点 nakafa.com 的源码仓库，包含 React/Next.js 应用�
 
 ## 能力要点
 
-- React/Next.js + Convex 的多应用 monorepo（www/mcp/api/cas/email）
-- 内容与签名发布由独立 Aksara 仓库拥有，本仓库只消费验证契约
-- Portless 本地 HTTPS 代理与可复现的验收构建流程
-- 英/印尼/德三语 locale 契约驱动路由、校验与结账本地化
+- 结构化学习、测评、古兰经学习与政治分析多模块平台
+- 内容与代码分离：Aksara 仓库持有签名发布的教学内容
+- 内置 CAS 数学引擎（Python Durable Object）
+- 提供 Convex MCP 与 REST 的 Cloudflare Worker 边缘入口
 
 ## 适用场景
 
-- 搭建并二次开发 nakafa.com 学习平台
-- 在教育平台中接入 Agent 能力与多语言内容契约
-- 本地复现生产模式验收测试
+- 学生按课程结构进行学习与测评练习
+- 教师使用平台进行结构化教学
+- 本地搭建开发环境参与平台开发
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:教育/在线学习
 
 ## 证据(README 行号)
 
 > L5: Nakafa is a source-available educational platform for structured learning,
-> L149: - `packages/backend`: Confect schema, functions, workflows, native Agent capabilities, and integrations
-> L197: validation, Convex validators, AI language handling, date formatting, checkout
+> L14: contains only live Nakafa product, formatting, and agent contracts. It is not an
+> L171: - `packages/backend`: Confect schema, functions, workflows, native Agent capabilities, and integrations
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `969f22ce3cd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ee3f38716c74` · [字段定义](../../DATASET.md)*

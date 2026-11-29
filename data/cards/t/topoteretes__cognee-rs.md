@@ -2,9 +2,9 @@
 
 ⭐ 76 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
 
-**Rust 实现的设备端 AI 记忆引擎：把文本/文件/URL 变为可查询知识图谱**
+**Rust 版 AI 记忆引擎：将文本/文件/URL 变为可查询记忆**
 
-Cognee 的 Rust 实现：通过 remember/recall/improve/forget 四动词记忆 API，将原始文本、文件和 URL 摄入并构建知识图谱，recall 自动路由检索方式，支持会话级瞬态记忆与按数据集/条目删除。默认嵌入 SQLite+Ladybug+LanceDB 全本地栈，需 OpenAI 兼容 LLM API key，嵌入与 LLM 可切换到 ONNX/Ollama 本地运行。以 cognee-cli 二进制与 cognee-lib crate 形式提供，另有 JS/Python/C/Java 四种语言绑定（Python 尚未上 PyPI）。限制：跨进程图存储锁不在范围内；Rust 高层 API 需先手工组装组件。
+以 Rust 实现的设备端 AI 记忆引擎，将原始文本、文件与 URL 摄取为持久的知识图谱并提供检索。核心是 remember/recall/improve/forget 四动词记忆 API，通过 cognee-cli 使用；recall 未指定查询类型时自动路由检索方式。默认特性集内嵌 SQLite、Ladybug 图存储与 LanceDB，无外部服务依赖；LLM 需 OpenAI 兼容 API key，可用 ONNX 或 Ollama 本地嵌入。库发布于 crates.io，并提供 JS/TS、Python（源码构建）、C FFI、Java 四种语言绑定，定位为 Python cognee SDK 的配套。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Cognee 的 Rust 实现：通过 remember/recall/improve/forget 四动词记忆 A
 
 ## 能力要点
 
-- remember/recall/improve/forget 四动词记忆 API，recall 自动路由检索
-- 默认全嵌入式本地栈：SQLite + Ladybug 图存储 + LanceDB 向量库
-- 支持 Ollama/ONNX 全本地运行 LLM 与嵌入
-- 提供 JS/Python/C/Java 四种语言绑定与 OpenTelemetry 观测
+- remember/recall/improve/forget 四动词记忆 API 与会话级临时记忆
+- 默认内嵌 SQLite + Ladybug + LanceDB，无外部服务依赖
+- 提供 JS/TS、Python、C、Java 四种语言绑定
+- 支持 ONNX/Ollama 本地嵌入与 Phi4 级设备端小模型
 
 ## 适用场景
 
-- 为 AI agent/应用构建持久化、可查询的记忆层
-- 本地离线运行知识图谱摄入与检索
-- 在 Rust 项目中以库形式集成记忆能力
+- 为 AI Agent 添加持久化知识图谱记忆
+- 设备端小模型场景下构建本地记忆存储
+- 通过 CLI 记录并检索个人/团队知识条目
 
 ## 场景标签
 
-`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **On-device AI memory in Rust.** Turn raw text, files, and URLs into a
+> L9: to be a drop-in companion to the Python `cognee` SDK.
 > L21: The four-verb **memory API** (`remember` / `recall` / `improve` / `forget`)
-> L62: The default feature set wires the fully embedded, no-external-service stack:
+> L194: |**JavaScript/TypeScript** (Neon)|`npm install @cognee/cognee-ts` (npm)|ts/README.md|`import { Cognee } from '@cog
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `bb570fbc5b71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `241e594ebc57` · [字段定义](../../DATASET.md)*

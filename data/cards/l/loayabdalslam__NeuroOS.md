@@ -2,17 +2,17 @@
 
 ⭐ 74 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/loayabdalslam/NeuroOS) · 个人维护
 
-**AI 驱动的桌面环境：Electron 桌面系统内置 AI 助手**
+**以 agent 为核心的本地桌面操作环境：14 个应用由一个 agent 循环驱动**
 
-基于 Electron 30 + React 19 + TypeScript 构建的桌面环境应用，提供窗口管理、任务栏、开始菜单等桌面系统交互，以及文件管理器（工作区、上传、搜索）、终端模拟器、PIN 认证多用户系统。AI 部分：聊天助手支持 Ollama、OpenAI、Gemini 及 OpenAI 兼容 API，流式输出，可通过工具打开应用、生成文件、浏览工作区；另含 Agent Studio、LLM Manager、MCP Connectors、自动化引擎。通过 git clone 源码与 npm 运行，需配置 .env 的 API key。许可为专有软件（保留所有权利）。
+基于 Electron+React+TypeScript 的单用户桌面环境，内置 14 个应用（聊天、文件、终端、浏览器、笔记本、P2P 邮件、自动化画布、记忆图谱等）运行在同一内核上；一个 AgentService 循环驱动全部界面，通过 46 个内置工具（分 8 类）以策略门控方式操作系统，每项工具支持 auto/ask/deny 权限。状态以本地 JSON 文件存储，无账号与遥测，密钥存于系统钥匙串。面向想用 agent 实际操作文件、终端和浏览器的开发者、科研人员与本地化偏好者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `None` |  |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 窗口/任务栏/开始菜单等桌面环境与多用户 PIN 认证
-- AI 助手接入 Ollama/OpenAI/Gemini/OpenAI 兼容 API，流式响应
-- AI 工具集成：代开应用、生成保存文件、浏览工作区
-- 内置 Agent Studio、LLM Manager、MCP Connectors、自动化引擎
+- 一个 AgentService 循环驱动聊天、笔记、自动化、插件与 ACP agent 等全部界面
+- 46 个内置工具跨 8 个类别，每个工具有 auto/ask/deny 策略门控与内联审批卡
+- 本地优先：状态为可读 JSON，无数据库、无账号、无遥测、无云记忆
+- 支持 TypeScript 工具、无构建步骤插件与通过 stdio 接入任意 ACP agent 进程
 
 ## 适用场景
 
-- 在桌面环境中通过 AI 助手打开应用和管理文件
-- 把本机文件夹设为工作区并用 AI 生成保存文件
-- 配置多个 LLM 提供商并切换模型使用
+- 让 agent 实际操作文件系统、shell 和浏览器并保留审批记录
+- 在单一工作区集中管理资料、笔记、笔记本、记忆与草稿供 agent 读取
+- 在本机离线运行邮件、发布与记忆功能，不依赖云端账号
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `知识库管理` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  An AI-powered desktop operating system built with Electron, React & TypeScript
-> L9: **NeuroOS** is a fully-featured desktop environment that runs inside Electron, designed to feel like a real operatin
+> L30: Neuro OS is not a chat window with a sidebar. It is a small operating environment: a simulated
+> L51: - **One agent, every surface.** The same `AgentService` loop powers chat, notebook cells,
+> L57: - **The agent acts, you approve.** 46 built-in tools across eight categories, each with an explicit
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d75147f105aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f3a140743ea6` · [字段定义](../../DATASET.md)*

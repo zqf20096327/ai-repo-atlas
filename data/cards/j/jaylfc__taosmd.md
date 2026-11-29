@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
 
-**离线本地优先的框架无关 AI agent 记忆系统**
+**本地离线运行的 AI 记忆系统：零损失归档+知识图谱+混合检索**
 
-面向在低配硬件（8 GB+ RAM，如树莓派、迷你主机、旧笔记本）上离线运行 agent 的开发者，提供零损失原文归档、知识图谱与混合检索组成的持久记忆层。关键机制：对话先进入只追加、不可覆写的原文档案，检索用的记忆从档案派生；校验器将每条抽取事实对照原文核验，不支持的事实排除出召回。安装路径包括 pip、安装脚本（自动装 Ollama 与 Qwen3-4B、ONNX 嵌入模型）与源码安装，支持 MCP server，多 agent 通过 agent 标签隔离。
+面向 Agent 与个人设备的本地优先记忆层：所有对话原文先写入只增不改的归档，知识图谱与向量索引从归档派生；每条抽取的事实回查原文验证，无法支撑的比例会报告并被排除出召回。检索采用关键词+向量混合融合，嵌入用 ONNX 模型（all-MiniLM-L6-v2 / snowflake-arctic-embed-s），事实抽取与回答用 Ollama 拉取的 Qwen3-4B，RK3588 上提供 NPU 模型。8 GB+ RAM、Python 3.10+ 即可离线运行，无云依赖。限制：pip -e 源码安装不含测试依赖，需 uv sync。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 零损失 append-only 原文归档，摘要与结构叠加其上、从不覆写
-- 事实校验器对照原文核验抽取结果，不支持的事实不进入召回
-- 离线运行：8 GB+ RAM，CPU 可用，NPU/GPU 可选，RK3588 提供 NPU 优化模型
-- 多 agent 共享服务进程、按 agent 标签行级隔离，支持 MCP server
+- 零损失 append-only 归档，记忆从不覆盖原文
+- 事实验证器逐条核对抽取事实与原文并报告不可支撑率
+- LongMemEval-S 上 97.0% Recall@5（Orange Pi 5 Plus 16 GB 参考机）
+- 多 Agent 各自隔离索引，支持 MCP 服务器与规则块注入
 
 ## 适用场景
 
-- 给我的编程 agent（Claude Code/Cursor 等）装一个本地持久记忆
-- 在无外网的树莓派或迷你主机上离线运行带记忆的 agent
-- 保留全部对话原文以便事后审计，不被摘要覆写
+- 为本地/离线 Agent 提供持久记忆与历史检索
+- 在树莓派、迷你主机等低配设备上运行记忆层
+- 需要原文可审计、记忆不可篡改的场景
+- 多 Agent 共享一个记忆服务但相互隔离
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Framework-agnostic AI memory system. Provable, auditable memory. 97.0% Recall@5 on LongMemEval-S.**
-> L7: Provable Memory: a zero-loss archive that is never overwritten, plus a verifier that checks every extracted fact aga
-> L24: Zero cloud dependencies. Zero API keys. NPU if you have one, CPU if you don't, cluster if you want the throughput.
+> L9: Most memory systems pull facts out of your conversations and throw the source away. So when a fact is wrong, nothing
+> L38: The cleanest way to install taOSmd is to ask your agent to do it. Paste this message into Claude Code, Cursor, your
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b893125d4e15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8002efd8a6cb` · [字段定义](../../DATASET.md)*

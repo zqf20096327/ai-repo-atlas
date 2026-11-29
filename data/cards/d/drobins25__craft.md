@@ -2,15 +2,15 @@
 
 ⭐ 74 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
-**Claude Code 插件：受控写入门禁+品味记忆的开发工作流框架**
+**Claude Code 插件：以问答驱动功能的规划、构建与测试**
 
-面向 Claude Code 用户的插件：默认将代码库设为只读，所有修改须经 Write Gate（planned story / adhoc tweak / mockup / annotate 等通道）落地；本地记录项目历史、设计 tokens（tokens.yaml）与决策，用于后续故事与校验器复用。提供可视化 Mockup 漏斗（三方案 HTML 实时预览、口头收敛）、页面标注（annotate）、A/B/C/D 面板（dial）、笔记本捕获与项目 dashboard。通过 claude plugin 命令安装，另含只读 guide 问答 agent 与 /craft:become 生成可移植 agent。
+Craft 以 Claude Code 插件形式运行，通过 /craft:annotate、/craft:mockup、/craft:dial 三个命令让用户在浏览器实况页面上用图钉标注需求并即时看到变化；写文件操作被 Write Gate 门控，代码库在用户批准前保持只读（shell 命令不在门控范围内）。提供决策记忆（/craft:decisions）、品味引擎（loved 标记扩散为 design tokens）、浏览器驱动的 QA（/craft:analyze qa）以及跨会话的项目笔记。安装通过 Claude Code 插件市场完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 默认只读代码库，写入需经批准的 Write Gate 通道
-- Mockup/annotate/dial 三种在浏览器页面上实时收敛设计的命令
-- 设计决策落入 tokens.yaml 并带来源，供后续故事与校验器执行
-- /craft:become 将工具/角色研究成可移植 agent；笔记本记录品味并主动扩散
+- Write Gate：Write/Edit 工具在用户开启通道前保持阻止，每窗口独立门控
+- 三命令工作流：annotate 实况标注、mockup 三选一收敛、dial A/B/C/D 面板微调
+- 决策记忆与品味引擎：loved 标记积累后提议扩散为 tokens.yaml 设计标准
+- 浏览器驱动的 QA，确认的发现自动归档到 /craft:bugs
 
 ## 适用场景
 
-- 在 Claude Code 中以受控门禁方式推进开发，避免意外写入
-- 对着实际页面用评论和点击迭代 UI 设计而非文字描述
-- 沉淀项目决策与设计偏好，跨功能复用
+- 在真实运行页面上以图钉标注方式迭代前端设计
+- 让 Claude Code 在代码库只读保护下规划并构建功能
+- 把已认可的设计决策沉淀为 tokens 供后续构建遵循
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L25: A Claude Code plugin that acts as an intelligent harness for your development workflow: your codebase is read-only 
-> L31: ```
+> L25: Craft is a Claude Code plugin that asks you the product questions and works out the technical ones. Features get pl
+> L27: Claude's Write and Edit tools stay gated until you open a channel: a planned story, an investigated fix, a live twe
+> L32: claude plugin marketplace add drobins25/craft
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `a524323e80a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3ebdea264306` · [字段定义](../../DATASET.md)*

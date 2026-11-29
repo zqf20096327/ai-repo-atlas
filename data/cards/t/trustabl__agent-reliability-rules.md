@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/trustabl/agent-reliability-rules) · 组织维护
 
-**AI agent SDK 可靠性/安全检测规则包，供 Trustabl 扫描器调用**
+**Trustabl 扫描器读取的 agent 可靠性检测规则包**
 
-存放确定性检测规则的仓库（Apache-2.0），引擎不在二进制中内置规则，而是在每次扫描时从本仓库解析规则（本地缓存、可离线、可固定 tag）。规则按 10 个包组织：Claude Agent SDK、Claude skills、OpenAI Agents SDK、Google ADK、MCP servers、LangChain/LangGraph、CrewAI、AutoGen、Pydantic AI、Vercel AI SDK，覆盖 tool/agent/subagent/skill/repo 五个作用域。每个 .yaml 定义一条或多条规则，manifest.yaml 声明 schema_version 做兼容门控。规则谓词与 schema 实现位于引擎仓库，本仓库不含可执行代码。
+本仓库以 YAML 形式存放 Trustabl 扫描器在扫描时解析的检测规则，引擎本身不内嵌规则，每次扫描时从本仓库解析并缓存（支持离线回退与版本固定）。覆盖十个规则包：Claude Agent SDK、Claude skills、OpenAI Agents SDK、Google ADK、MCP 服务器、LangChain/LangGraph、CrewAI、AutoGen、Pydantic AI、Vercel AI SDK，作用域分工具、agent、子 agent、skill 与仓库五级。仓库含 manifest.yaml 模式门控与规则编写约定；规则威胁模型说明在 trustabl-rulebook 仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 10 个 agent SDK/框架专用检测规则包
-- 引擎扫描时动态拉取规则（缓存/离线/固定版本）
-- manifest.yaml 的 schema_version 门控防止新旧不匹配
-- 规则 ID 前缀区分 SDK，编号区分 tool/agent/repo 作用域
+- 十个 SDK 规则包，覆盖 tool/agent/subagent/skill/repo 五种作用域
+- 引擎扫描时解析规则并记录 commit SHA 到 ScanID，可版本固定与离线使用
+- manifest.yaml 的 schema_version 门控防止新旧引擎/规则包错配
+- 提供 trustabl rules validate/pull 等规则管理命令
 
 ## 适用场景
 
-- 为 Trustabl 扫描器提供 agent 代码的可靠性与安全检测规则
-- 为特定 agent SDK（如 Claude、OpenAI Agents、CrewAI）编写或查找检测规则
-- 审计扫描结果对应的规则包版本（ScanID 记录 commit SHA）
+- 为 Trustabl 扫描器获取或固定某个版本的检测规则
+- 按规则模式为本仓库编写新的 agent 可靠性检测规则
+- 离线环境下用缓存规则包执行扫描
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:AI agent 开发工具/可靠性检测
 
 ## 证据(README 行号)
 
-> L18: open-source tool for AI agent reliability — it finds and fixes reliability,
+> L7: The detection rule packs the Trustabl scanner reads at scan time. Apache-2.0,
 > L19: safety, and security defects in agent code. The engine resolves them from this
-> L12: Ten packs: Claude Agent SDK, Claude skills, OpenAI Agents SDK, Google ADK, MCP
+> L31: trustabl scan ./repo              # resolves the latest rules, caches, scans
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6c712de996ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7d3d13873c54` · [字段定义](../../DATASET.md)*

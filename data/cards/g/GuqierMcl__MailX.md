@@ -2,9 +2,9 @@
 
 ⭐ 72 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 个人维护 · 中文 README
 
-**本地优先的 AI 邮件客户端：统一收件箱并整理邮件**
+**本地优先的桌面邮件客户端，内置 AI 助手与翻译**
 
-基于 Tauri/Rust 的桌面邮件客户端，将多个邮箱合并为统一收件箱，邮件、草稿与附件存于本地，无云中转与遥测，支持 IMAP/SMTP 账户手动接入。内置 AI 助手可跨账户查找待回复邮件、起草回复与整理收件箱，操作前需确认并引用所用邮件；MailX 本身不带模型，需用户自行添加模型提供方，也支持通过本地 MCP 服务器接入自己的工具。提供 macOS/Windows/Linux 安装包，可从源码构建。
+基于 Rust 与系统 WebView 的 Tauri 桌面邮件客户端，支持聚合多个邮箱、IMAP IDLE 实时更新、本地全文搜索、富文本撰写与发送队列。内置 AI 助手可跨账户找出待回复邮件、起草回复并整理收件箱，操作前征询用户确认并引用来源邮件；翻译功能可保持排版原样。邮件、草稿与附件存储在本地，无云端中继与遥测。提供 Windows/macOS/Linux 安装包，也可用 Bun 与 Rust 从源码构建。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多邮箱统一收件箱，预置 Gmail、Outlook、QQ、163 等服务，其他 IMAP/SMTP 服务器可手动添加
-- 内置 AI 助手：查找待回复邮件、起草回复、整理收件箱，操作前询问并引用来源邮件
-- 本地优先：无账户、无云中转、无遥测，搜索在本机运行，密码存于系统密钥链
-- 内置本地 MCP 服务器（默认关闭），DeepL/Microsoft/Google 翻译可选配置
+- 内置 AI 助手：查找待回复邮件、起草回复、整理收件箱，可经本地 MCP server 接入自有工具
+- 聚合多邮箱：Gmail/iCloud/Outlook/Exchange/QQ/163 等开箱即用，任意 IMAP/SMTP 可手动添加
+- 本地优先：邮件与附件存于本地数据库，本地全文搜索，无账户/云中继/遥测
+- 隔离沙箱渲染邮件正文，远程图片默认阻止；翻译支持 DeepL/Microsoft/Google 自带密钥
 
 ## 适用场景
 
-- 在单一客户端管理 Gmail、QQ 邮箱、163 等多个账户
-- 让 AI 助手扫读全部邮箱并起草回复，人工确认后发送
-- 无网络依赖地在本地检索已缓存的邮件内容
+- 用一个收件箱统一管理多个个人或工作邮箱
+- 让 AI 助手起草回复并整理堆积的收件箱
+- 离线或隐私敏感环境下本地检索与阅读邮件
+- 翻译外文邮件而不破坏原文排版
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:桌面工具/效率软件
 
 ## 证据(README 行号)
 
 > L5: The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.
-> L20: - **Local first** — Mail, drafts and attachments live on your own computer, so the app opens straight into what it 
-> L21: - **AI native** — The built-in assistant works on your mail directly: it finds what needs a reply across every acco
+> L30: - **AI native** — The built-in assistant finds what needs a reply across all accounts, drafts responses, and helps 
+> L35: - **Local first** — Mail, drafts, and attachments live on your computer, with local full-text search and zero MailX
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `67a4c6a62127` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `28a9554cca14` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · JavaScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/lightsifter/sift-light) · 个人维护 · 中文 README
 
-**面向 AI agent 的本地证据优先文本搜索插件（MCP/Pi/OMP）**
+**面向 AI agent 的本地证据优先搜索插件**
 
-通用本地搜索插件，帮助 agent 在文件、文档、笔记、日志等文本中定位内容：少量命中直接返回文本与位置，命中多时先给出文件与片段概览再分页查看；支持多条件组合、文件夹限定、分页续读与源变更校验。默认走快速精确路径，可选启用本地嵌入模型（npx 安装、E5 worker，缓存 512 MiB）做 concept/hybrid 语义检索，并明确语言导航类请求会直接拒绝而非降级。通过 Pi、OMP 扩展与 MCP 服务器接入，另提供 audit/validate/capabilities 等模式。
+本地通用搜索插件，帮助 agent 定位文件、文档、笔记与日志等文本材料：少量命中直接返回文本与位置，大量命中先返回文件与片段地图，支持书签式续读、多条件组合、按文件夹收窄范围。默认走精确匹配路径不加载嵌入模型；可选启用本地 Concept 模型提供语义/hybrid 搜索，带分批处理、缓存、长任务 operationId 续跑与来源验证机制。不提供语言服务级导航（定义/引用等），明确拒绝此类请求。通过 npm 安装，面向 Pi、OMP、MCP 客户端等宿主。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 精确/概念/混合三种检索模式，语义检索默认关闭需显式开启
-- 分页快照与 inspectRequest 续读，源变更可用 validate 模式校验（current/stale/unknown）
-- JavaScript/TypeScript/TSX/Go/Python 的 AST 结构与角色分析能力清单
-- audit 模式输出带覆盖声明的有界核查回执
+- 精确/概念/hybrid 三种搜索模式，语义候选显式标注且不取代字面证据
+- 长任务返回 operationId 与 nextRequest 续跑，不重启查询
+- 嵌入缓存（512 MiB）、分批 200 文件处理与全局合并排序
+- mode: audit 输出覆盖回执，validate 校验已存证据是否过期
 
 ## 适用场景
 
-- 让编程 agent 用一句话定位代码库中的报错或段落
-- 在大量文档中先看命中地图再决定打开哪个文件
-- 校验 agent 已引用的源码证据是否仍与工作区一致
+- 让 agent 在本地仓库中查找错误信息、句子或符号
+- 大范围搜索时先看文件地图再决定读什么
+- 记住的措辞不准时用自然语言混合检索
+- 校验此前的搜索证据在源文件变更后是否仍有效
 
 ## 场景标签
 
@@ -40,6 +41,7 @@
 > L5: **sift-light — Evidence-first search for AI agents.**
 > L7: **A general-purpose local search plugin that helps agents find files, documents, notes, logs and other text material
 > L27: For routine development work, searches with a known name, symbol, filename or error text use the fast exact path by
+> L62: Use `mode: "capabilities"` with the project root for a compact, names-only inventory. JavaScript, TypeScript and TS
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ad659862689c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3f24290dbfa7` · [字段定义](../../DATASET.md)*

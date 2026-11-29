@@ -2,9 +2,9 @@
 
 ⭐ 84 · HTML · MIT · 推送 2026-10-29 · [GitHub](https://github.com/harrisliangsu/ai-agent-engineer-handbook) · [官网](https://harrisliangsu.github.io/ai-agent-engineer-handbook/) · 个人维护 · 中文 README
 
-**中文 AI Agent 工程师面试与学习手册：四层工程体系+JD 拆解+92 道面试题**
+**面向 AI Agent/LLM 应用工程师的中文面试与学习手册**
 
-面向 AI Agent / LLM 应用方向求职、转型、带队或招聘的工程师的中文一手手册。知识部分按 Prompt→Context→Agent→Harness 四层组织，每层一篇长文并附 50+ 条参考；实战部分收录中国与北美 22 条真实 JD 摘录与薪资数据，以及 92 道 11 类面试题（含难度分级与一手来源 URL）。另含四篇 Anthropic/OpenAI 文章的非官方中译与知识图谱。可在线阅读、看 Markdown 或本地起 HTTP 服务阅读；内容由作者用 Claude Code 与本地 deep-research 工作流整理，并声明数字可能随时间过时。
+以 Markdown 章节与本地 HTML 页面形式发布的知识手册：先按 Prompt → Context → Agent → Harness 四层组织知识长文（每层一章，含综述与 50+ 条参考文献），再落到中国市场 14 条与欧美 8 条真实 JD 摘录、92 道 11 分类面试题（每题带难度分级与来源 URL）。提供 GitHub Pages 在线站点、Markdown 与本地 HTTP 服务三种阅读方式。作者声明内容由 Claude Code 与自用 deep-research 工作流整理，并带局限性说明。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 四层工程知识体系（Prompt/Context/Agent/Harness），bibilography 50+ 条核心参考
-- 22 条中国与北美真实 JD verbatim 摘录 + 薪资分级 + 45+ 来源
-- 92 道题、11 大分类，每题含难度分级与一手论文/文档 URL
-- 四篇 Anthropic/OpenAI 经典文章非官方中译 + 全景知识图谱
+- 四层知识体系：提示词/上下文/Agent/驾驭工程各一章深度长文
+- 92 道面试题分 11 类，附难度分级与一手来源 URL
+- 收录中国市场 14 条与欧美 8 条真实 JD 摘录及薪资数据
+- 中英平行文件：章节.md 旁配 章节.en.md
 
 ## 适用场景
 
-- 准备 AI Agent / LLM 应用方向的工程面试
-- 按应届/中级/资深/架构师路径系统学习 Agent 工程
-- 招聘方校准岗位要求、面试官按层出题
+- 准备 AI Agent / LLM 应用方向的岗位面试
+- 从后端等方向转型 LLM 应用工程师时按路径学习
+- 招聘方或面试官按分类和难度出题、校准岗位标准
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: 中文 AI Agent / LLM 应用工程师的一站式手册：先建立 **Prompt → Context → Agent → Harness** 四层工程坐标，再落到真实 JD 与面试题库。
+> L13: **适合谁**：在 AI Agent / LLM 应用方向求职、转型或带队的工程师；招聘方校准岗位；面试官按层出题。
+> L95: **92 道题，11 大分类（A–K）**。每题：⭐ 难度分级 + 200–500 字技术答案 + 一手论文或官方文档 URL。下表难度按题目标题里的星级统计（A11 与 K 章是后加入的，总题数已不是早期的 86 / 10 类）
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `69d6798c5563` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `08dc7fe79679` · [字段定义](../../DATASET.md)*

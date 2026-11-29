@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/CoderLuii/HolyCode) · [官网](https://holycode.cloud) · 个人维护
 
-**容器化 AI 编码工作站：打包 OpenCode 与 50+ 开发工具**
+**把 OpenCode 打包成 Docker 容器的即用型 AI 编码工作站**
 
-以 Docker 容器形式封装 OpenCode（带 Web UI 的 AI 编码代理）的托管工作站：预装 50+ 开发工具、双语言运行时、沙箱化无头浏览器（Chromium+Xvfb+seccomp）、进程监督，设置与会话通过 bind mount 持久化，支持 PUID/PGID 权限映射。可接入 10+ AI 提供商（Anthropic/OpenAI/Gemini/Groq/Bedrock/Azure/Ollama 等），支持 Claude 订阅登录；可选 Paperclip 代理看板（端口 3100）。另有 HolyCode Cloud 托管服务。multi-arch 支持 amd64/arm64。
+将 OpenCode 编码代理封装进单个容器，预装 50+ 开发工具、两个语言运行时和沙箱化 headless 浏览器（Chromium+Xvfb），通过 bind mount 持久化设置、会话与插件状态，便于跨机器迁移。支持 Claude 订阅认证插件（无需单独 API key）、可选 Paperclip agent 看板（端口 3100），提供 amd64/arm64 镜像、Linux/macOS/WSL2 平台支持及托管云服务。需 Docker 环境，浏览器组件需配合特定 seccomp 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Docker 一键启动的 OpenCode 编码工作站，50+ 预装开发工具
-- 10+ AI 提供商接入，含 Claude 订阅认证（无需单独 API key）
-- 沙箱化无头浏览器（seccomp profile、setuid sandbox）
-- Paperclip 代理看板：雇佣 OpenCode worker 管理多代理任务
+- 单容器预装 50+ 开发工具与沙箱 headless 浏览器栈
+- bind mount 持久化会话/配置/插件，跨机器恢复状态
+- Claude 订阅认证插件，无需单独 API key
+- 可选 Paperclip agent 看板，UI 管理 OpenCode worker
 
 ## 适用场景
 
-- 换机器或重建容器后快速恢复完整 AI 编码环境
-- 在任意设备上通过浏览器使用预配置好的编码代理
-- 在隔离容器中运行多提供商模型的编码代理与浏览器自动化
+- 换机器或重建容器后快速恢复 AI 编码环境
+- 在一台服务器上跑多个 OpenCode 编码代理 worker
+- 本地运行无头浏览器配合编码代理做网页自动化
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: OpenCode running in a container with everything already installed. 50+ dev tools, 10+ AI providers, a sandboxed hea
-> L45: It wraps OpenCode, an AI coding agent with a built-in web UI. All your settings, sessions, MCP configs, plugins, an
-> L143: OpenCode is provider-agnostic. Set whichever API key you use and you're done.
+> L25: OpenCode running in a container with everything already installed. 50+ dev tools, 10+ AI providers, a sandboxed hea
+> L49: It wraps OpenCode, an AI coding agent with a built-in web UI. All your settings, sessions, MCP configs, plugins, an
+> L51: It's the same idea as HolyClaude but wrapping OpenCode instead of Claude Code. And here's the thing: OpenCode isn't
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c992fc84c846` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `25531ff3d16a` · [字段定义](../../DATASET.md)*

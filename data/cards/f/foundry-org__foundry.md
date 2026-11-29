@@ -2,9 +2,9 @@
 
 ⭐ 77 · C++ · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
-**CUDA 图持久化系统：让 LLM 推理引擎跳过预热秒级冷启动**
+**为 LLM 推理引擎提供 CUDA 图快速冷启动恢复的系统**
 
-通过模板化上下文物化，把捕获的 CUDA 图的结构与执行上下文（内存布局、内核二进制、图模板）序列化到磁盘，LOAD 时重建相同的驱动侧状态，使 LLM serving 引擎可跳过 warmup 直接从磁盘恢复，数秒内启动。提供 SGLang、vLLM、TensorRT-LLM 集成代码与 recipe；通过拦截 CUDA 驱动调用实现确定性内存布局，恢复后的图以原生速度回放。要求 Linux x86_64、CUDA 12.0+ 的 NVIDIA 驱动，预编译 wheel 按 torch/CUDA 版本配对发布在 PyPI，也支持源码编译。
+Foundry 通过模板式上下文物化将捕获的 CUDA 图及其执行上下文持久化到磁盘：拦截 CUDA driver 调用，强制确定性内存布局并序列化内核二进制，使恢复过程与具体内核无关、无需手写修补规则。LLM 推理引擎（SGLang、vLLM、TensorRT-LLM）可直接从磁盘重载 CUDA 状态、跳过预热，数秒完成启动。通过推理引擎集成使用，提供预编译 wheel，也支持源码编译。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CUDA 图 SAVE/LOAD 物化：恢复后以原生速度回放
-- SGLang/vLLM/TensorRT-LLM 引擎集成（SGLang 单卡/DP/TP/EP 已端到端验证）
-- SGLang 8×H100 上 256 张 decode 图恢复耗时 2-4 秒级，替代 30 秒以上的 warmup
-- PyPI 预编译 wheel（foundry-core），按 torch/CUDA 版本配对分索引发布
+- 拦截三类 CUDA driver 调用，序列化 VMM 内存布局、模块 fatbin 与捕获图
+- 图按拓扑分组，一个模板图加上按需成员参数重建全部图
+- SGLang/vLLM/TensorRT-LLM 引擎集成与验证状态表
+- 8×H100 实测恢复 256 张 decode 图约 2-3.5 秒
 
 ## 适用场景
 
-- 让 vLLM/SGLang 服务跳过冷启动预热快速上线
-- 弹性伸缩场景下频繁拉起推理实例时缩短就绪时间
-- 研究 CUDA 图捕获与恢复的确定性内存布局机制
+- Serving 引擎频繁扩缩容时缩短 GPU 节点冷启动时间
+- 弹性调度场景下跳过 vLLM/SGLang 的图捕获预热
+- 多 GPU 拓扑（TP/EP）下恢复推理引擎运行状态
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L10: With Foundry, LLM serving engines can directly reload CUDA states from disk and skip the warmup process to start in
-> L36: ## Inference-Engine Integrations
+> L38: Foundry ships engine integrations under `foundry/python/foundry/integration/`. Per-engine setup instructions live u
+> L152: Foundry is used through an inference engine, not by calling its Python API
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9c0bf42acb70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `74e8e3593205` · [字段定义](../../DATASET.md)*

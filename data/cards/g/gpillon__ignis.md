@@ -2,9 +2,9 @@
 
 ⭐ 74 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
-**单卡 Blackwell GPU 上服务 Qwen3.8 与图像模型的 OpenAI 兼容推理服务器**
+**为编码 agent 及其子 agent 在单张 RTX 卡上运行 Qwen 系列的推理引擎**
 
-面向本地编码 agent 工作负载的推理服务器：在单张 RTX 5090 / RTX PRO 6000（SM120a）上加载 NVFP4 量化的 Qwen3.8-27B、125B Flash-Next MoE（trellis 码重量化）及 Qwen-Image-2.1-Turbo，通过 OpenAI v1 API 提供流式/非流式补全与图像生成/编辑。Rust 负责调度与 serving，前向计算在 C++/CUDA 库中；提供八条常驻解码 lane、字节预算的分页 KV、DFlash2 投机解码、Playground/Monitor/Prometheus。限制：仅支持一个模型家族与一类显卡；图像模型权重限非商业使用；16 GB 卡版本据 README 尚未实际运行过。提供 Windows/Linux 预编译包与容器镜像。
+Ignis 是一个单 GPU 推理引擎，专门服务 Qwen3.8（27B 与 125B Flash-Next MoE）与 Qwen-Image-2.1-Turbo，通过 OpenAI 兼容 HTTP API 交付流式与非流式补全，Playground、Monitor 与 Prometheus 指标内置于同一二进制。架构为 Rust 调度/服务层加 C++/CUDA 内核库，含八 lane 批量解码轮次、字节预算的分页 KV 缓存、DFlash2 投机解码、模型免重启切换与闲置卸载。以 Windows zip、Linux tar.gz 与 ghcr 容器镜像预编译分发，面向单个主 agent 加少量子 agent 并发访问同一张卡的负载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在单张 RTX 5090 上服务 Qwen3.8-27B（单 lane 约 167-491 tok/s）与 125B Flash-Next MoE
-- OpenAI v1 兼容 API，内置 Playground、Monitor 与 Prometheus 指标
-- hq-e8-2b KV 格式使 KV 容量为 BF16 的 7.11 倍，支持最长 896K 上下文
-- Qwen-Image-2.1-Turbo 图像生成/编辑（2048² 图约 7.9 秒），模型间免重启切换
+- OpenAI 兼容 v1 API，Playground、Monitor 与 Prometheus 指标内置于同一二进制
+- 支持文本、图像生成/编辑（/v1/images/generations）与模型免重启热切换
+- DFlash2 投机解码与按字节预算的 hq-e8-2b KV 格式
+- 以预编译发布包与 ghcr 容器镜像分发，无需自行编译
 
 ## 适用场景
 
-- 本地跑编码 agent（主 agent 加多个子 agent 共用一张卡）
-- 用 OpenAI 兼容客户端接入本地 Qwen3.8 模型推理
-- 单张 5090/RTX PRO 6000 上同时获得文本与图像生成能力
+- 给编码 agent 及其子 agent 提供单卡本地 OpenAI 兼容推理后端
+- 在单张 RTX 卡上运行 Qwen3.8 与图像生成模型的服务
+- 通过 Playground 与 Prometheus 指标监控本地推理服务
 
 ## 场景标签
 
@@ -37,9 +37,10 @@
 
 ## 证据(README 行号)
 
-> L5:  A single-GPU inference engine for Qwen3.8 (the 27B and the 125B Flash-Next MoE) and Qwen-Image-2.1, built for the l
-> L45: completions over the OpenAI v1 API, and is shaped around the workload a
-> L90: library behind a flat, device-resident step-level C ABI. The engine is its own
+> L45: Ignis is a deliberately specialized engine: **one model family, NVIDIA RTX
+> L49: completions over the OpenAI v1 API, and is shaped around the workload a
+> L115: Take a build from **Releases** — a
+> L116: Windows `.zip`, a Linux `.tar.gz`, or the `linux/amd64` container image on
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `616fc018b8e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e38781e00cd7` · [字段定义](../../DATASET.md)*

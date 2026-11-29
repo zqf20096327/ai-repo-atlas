@@ -2,35 +2,35 @@
 
 ⭐ 79 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DataFog/datafog-python) · [官网](https://datafog.ai) · 组织维护
 
-**面向 AI 应用的离线 PII 检测与脱敏 Python 库**
+**面向 AI agent 与 LLM 应用的离线 PII 检测与脱敏库**
 
-Python 库，通过 regex 引擎检测并脱敏个人身份信息（邮箱/电话/SSN/信用卡等），可选 spaCy/GLiNER NER 引擎处理非结构化实体，支持德语结构化 ID。提供两个执行点：Claude Code hook 拦截 agent 工具调用中的 PII，LiteLLM 网关 guardrail 对任意代理供应商的请求/响应做脱敏或阻断。零网络调用，核心安装仅一条依赖；提供 CLI 与向后兼容 API。OCR 与 Spark 面为可选且在 4.9 中已标记废弃、5.0 将移除。
+DataFog 是一个 Python 库，用于检测与脱敏个人可识别信息（PII）：默认正则引擎做结构化 PII 识别，可选 spaCy/GLiNER NER 引擎处理非结构化文本，内置德语地区实体集。针对 AI 场景提供两个拦截点：Claude Code hook 拦截 agent 工具调用，LiteLLM guardrail 在网关处脱敏请求与响应。全程零网络调用，核心安装仅一个依赖；提供 CLI 与向后兼容 API。OCR 与 Spark 功能已声明弃用，5.0 将移除。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- regex 引擎离线检测 EMAIL/PHONE/SSN/CREDIT_CARD 等实体
-- Claude Code hook 拦截工具调用中的 PII（约 70–90ms/次）
-- LiteLLM 网关 guardrail，进程内扫描（约 40µs/条消息）
-- allowlist 精确值与正则豁免机制
+- 离线 PII 防火墙：Claude Code hook 与 LiteLLM 网关 guardrail 两个现成拦截点
+- 正则引擎默认高精度实体集（EMAIL/PHONE/CREDIT_CARD/SSN），凭证类实体（JWT、API_KEY 等）为原生引擎新增
+- 可选 spaCy/GLiNER NER 与德语地区实体，allowlist 支持精确值与正则豁免
+- 原生 Rust 引擎 + 纯 Python 回退，遥测默认关闭
 
 ## 适用场景
 
-- LLM 应用发送提示词前扫描并脱敏 PII
-- Claude Code agent 工具调用时拦截含 PII 的命令与结果
-- LiteLLM 网关层对多供应商请求做统一 PII 防护
-- 合规场景下对结构化 PII 做确定性检测
+- 在 prompt 发给 LLM 前扫描并脱敏其中的 PII
+- 为 Claude Code agent 的工具调用加 PII 拦截钩子
+- 在 LiteLLM 网关层统一脱敏各 provider 的请求与响应
+- 对文本批量做结构化 PII 检测与匿名化
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Python 库，通过 regex 引擎检测并脱敏个人身份信息（邮箱/电�
 
 ## 证据(README 行号)
 
+> L3: DataFog is a Python library for detecting and redacting personally identifiable information (PII).
 > L8: - An offline PII firewall for AI agents: a Claude Code hook and a LiteLLM
-> L33: - **LiteLLM guardrail** (`DataFogGuardrail`): redacts or blocks PII in
-> L88: # 1) Scan prompt text before sending to an LLM
+> L16: DataFog includes two ready-made enforcement points that catch PII at the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `effa0d2244c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fa64181a291d` · [字段定义](../../DATASET.md)*

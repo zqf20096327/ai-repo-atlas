@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dropps07/forkcast) · [官网](https://forkcast-frontend.onrender.com) · 个人维护
 
-**面向个人用户的多天个性化膳食计划与食谱清单应用**
+**用 AI 生成个性化多日膳食计划并生成购物清单的应用**
 
-Web 应用，根据用户的饮食、预算与烹饪时间生成多天膳食计划，每餐链接到真实烹饪网站上的完整食谱；支持食品储藏追踪，并可将计划转换为带 Blinkit/BigBasket/Instamart 一键搜索链接的购物清单。AI 链以 Gemini 为主、Groq 兜底，SSE 流式输出，模型响应经 Zod 校验，食谱图片走 SSRF 安全代理。提供 Demo Mode，无 AI key 也能使用。
+面向普通用户的膳食计划 Web 应用：按饮食偏好、预算与烹饪时间生成多日计划，每餐链接到真实菜谱网站的完整菜谱；支持食材库存追踪，可将计划转为一键跳转 Blinkit/BigBasket/Instamart 搜索链接的购物清单。AI 链路以 Gemini 为主、Groq 自动回退，生成结果经 Zod 校验，另提供 Tavily 网络搜索模式；内置 Demo Mode 无需 AI key 即可使用。前端 React+Vite，后端 Express，通过 SSE 流式输出计划，含限速与部署蓝图。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Web 应用，根据用户的饮食、预算与烹饪时间生成多天膳食计�
 
 ## 能力要点
 
-- 两种生成模式：AI 生成与基于 Tavily 的实时网页搜索
-- Gemini 主模型自动回退到 Groq 备用模型
-- 储藏室追踪：规划时绕开已有食材
-- 前后端各含测试（Vitest，52 项）
+- 双生成模式：纯模型生成与 Tavily 实时网络搜索菜谱
+- SSE 流式输出，计划逐日生成
+- 库存（pantry）追踪，规划器绕开已有食材
+- Zod 校验 AI 响应与 SSRF 安全的图片代理
 
 ## 适用场景
 
-- 按饮食偏好和预算生成一周的膳食计划
-- 根据家里已有食材生成避开它们的菜单
-- 把膳食计划变成购物清单并在印度电商平台搜索
+- 按饮食偏好和预算生成一周膳食计划
+- 根据家里已有食材规划每餐
+- 把计划一键变成电商平台购物清单
 
 ## 场景标签
 
- · 领域:生活服务/餐饮工具
+ · 领域:生活/食品工具
 
 ## 证据(README 行号)
 
-> L4: > Generate a personalised multi-day meal plan, browse full recipes from real cooking sites, track what's in your pan
-> L12: - **Personalised meal plans** — multi-day plans generated for your diet, cuisine, budget and cooking time, streamed
-> L33: |AI|Google Gemini (`gemini-3.5-flash-lite`), Groq (`openai/gpt-oss-20b`), Tavily web search|
+> L8: No account needed. Open the demo, answer a few questions about diet, budget and time, and get a full multi-day plan 
+> L14: - **Two generation modes** — AI Generated (pure model output) and Web Search (recipes found on the live web via Tav
+> L23: The AI chain is Gemini first, Groq second. The default model is `gemini-3.5-flash-lite`, which is roughly 95 percen
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `4af4036e025b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e15e06fa9e4c` · [字段定义](../../DATASET.md)*

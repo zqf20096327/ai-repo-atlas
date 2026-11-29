@@ -2,9 +2,9 @@
 
 ⭐ 140 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/edmozley/freeitsm) · [官网](https://freeitsm.co.uk) · 个人维护
 
-**面向 IT 团队的自托管免费 ITSM 平台，含 24 个模块**
+**自托管免费开源 ITSM 平台，含 AI 辅助功能**
 
-基于 PHP 8.1–8.4 + MySQL 8.0 的自托管 IT 服务管理平台，提供 24 个集成模块（工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS 等）与终端用户自助门户。AI 功能包括回复清理、知识问答、表单生成、课程编写、RCA 草拟，采用自带密钥或本地模型服务器接入，无云端回退。支持 Docker 或 WAMP/XAMPP/LAMP 手动安装，MIT 许可、无按席位收费。
+基于 PHP + MySQL 的自托管 IT 服务管理平台，包含 24 个集成模块：工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS 等，并带有面向最终用户的自助服务门户。支持 Docker 或 WAMP/XAMPP/LAMP 手动部署。AI 功能采用自带密钥模式（Anthropic、OpenAI、OpenRouter、Azure OpenAI），或连接本地模型服务（Ollama、LM Studio、vLLM 或任何 OpenAI 兼容端点），无云端回退；AI 用于回复清理、知识问答、表单生成、课程编写、RCA 草拟等场景。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 24 个集成模块覆盖工单、资产、CMDB、知识库、工作流、LMS 等
-- AI 功能自带密钥接入（Anthropic/OpenAI/OpenRouter/Azure）或本地模型（Ollama/LM Studio/vLLM）
+- 24 个集成模块覆盖工单、资产、知识库、CMDB、工作流、LMS 等
+- AI 功能自带密钥或接本地模型服务器（Ollama/LM Studio/vLLM/OpenAI 兼容端点）
 - 多渠道转工单：邮件、WhatsApp、Telegram、Slack、Teams、Mattermost、网页聊天组件
-- Docker 一键部署，MIT 许可无按席位费用
+- Docker 一键部署或 WAMP/XAMPP/LAMP 手动安装，数据留在自有服务器
 
 ## 适用场景
 
-- 企业内部搭建自托管 IT 服务台与工单系统
-- 管理 IT 资产与 CMDB 配置项
-- 为终端用户提供自助服务门户与知识库
-- 通过本地模型服务器保持数据在内网使用 AI 功能
+- 为 IT 团队自托管工单与资产管理而无需按席位付费
+- 用统一门户接收邮件、聊天与社交媒体渠道的用户请求
+- 在内网用本地模型服务运行知识问答与回复清理等 AI 功能
+- 用 CMDB 与虚拟化数据管理配置项与资产
 
 ## 场景标签
 
-`工作流自动化` `知识库管理` · 领域:效率与自动化
+`工作流自动化` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `56462a5a4e8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1bc2c5053479` · [字段定义](../../DATASET.md)*

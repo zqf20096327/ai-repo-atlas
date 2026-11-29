@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
-**面向本地 LLM 的自托管 agent harness，含工具/权限门/插件**
+**为本地 LLM 提供开源自托管 coding agent 运行框架**
 
-开源、自托管的本地 LLM agent 框架：通过 OpenAI 兼容 API 连接 vLLM、llama.cpp、Ollama 或 LM Studio，也可代为启动模型服务。Agent 以 YAML 定义，内置读写、bash、web search、MCP 等工具，每次工具调用前有权限门检查（fail closed）。记忆、手机端、Discord、图像生成、无头浏览器等以插件形式按需开关，数据（SQLite 记忆、事件流、日志）留在本机，无账号无遥测。处于 pre-1.0 早期阶段，接口与配置可能变动。
+面向本地运行模型的 agent harness：通过 OpenAI 兼容 API 接入用户已在本地运行的模型（vLLM、llama.cpp、Ollama、LM Studio），或代为启动模型服务；agent 以 YAML 定义，配备工具、MCP 服务器与覆盖每次工具调用的权限门。核心为小型 agent 循环，记忆、手机端、Discord、图像生成、自改进循环与无头浏览器以插件形式按需启停。面向希望在自己机器上运行 coding/research agent、且无需账号与遥测的用户。README 标注为早期阶段（pre-1.0），接口与配置模式可能变更。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 支持 vLLM/llama.cpp/Ollama/LM Studio 四种本地运行时，统一 OpenAI 兼容客户端接入
-- 每次工具调用前的权限门，读取不可信内容的 agent 不获得改机工具
-- 从 GGUF tensor 表估算 llama.cpp 启动规格，读取模型自身上下文窗口定价
-- 插件体系：记忆、手机页、Discord、ComfyUI 图像生成、沙箱无头浏览器等一条命令开关
+- 接入 vLLM、llama.cpp、Ollama、LM Studio 四种本地运行时（OpenAI 兼容客户端）
+- YAML 定义 agent，含工具、MCP 服务器与 fail-closed 权限门
+- 从 GGUF 张量表为 llama.cpp 启动定价、按 GPU/RAM 容量放置 MoE 专家权重
+- 插件式架构：memory、mobile、Discord、图像生成（ComfyUI）、无头浏览器按需启停
 
 ## 适用场景
 
-- 在本机模型上跑编码或研究 agent，无需账号和遥测
-- 把现有本地模型服务接入带权限控制的 agent 框架
-- 通过手机、Zed 或 Discord 远程驱动本地 agent 会话
+- 在自己机器上用本地模型运行 coding/research agent
+- 将封闭源的 agent harness 替换为本地模型方案
+- 给无原生工具调用的本地模型接入 XML/Hermes 回退工具调用
+- 通过终端、Zed、手机页面或 Discord 驱动同一 agent 会话
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: LocalHarness is an open-source, self-hosted agent harness for local LLMs. It connects to a model you serve over an O
-> L39: Point it at vLLM, llama.cpp, Ollama or LM Studio; the agents, tools, permission gate and plugins are the same on al
+> L46: ## Supported runtimes
+> L48: Point it at vLLM, llama.cpp, Ollama or LM Studio; the agents, tools, permission gate and plugins are the same on al
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9e46f9d76153` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `80bb827b570d` · [字段定义](../../DATASET.md)*

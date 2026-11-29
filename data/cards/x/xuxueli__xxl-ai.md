@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/xuxueli/xxl-ai) · [官网](http://www.xuxueli.com/xxl-ai/) · 个人维护 · 中文 README
 
-**云本结合的 AI Agent 开发平台：云版编排发布 + 本地桌面工作台**
+**云本结合的 AI Agent 开发平台：编排、发布与管理 Agent**
 
-XXL-AI 是一个 AI Agent 开发平台，提供两种交付形态：云版为 B/S Web 应用，以 Agent 编排为中枢，标准化扩展 MCP + SKILL + RAG，配套多模型供应商接入（OpenAI 兼容协议）、多业务空间（Tenant）隔离、RBAC 权限、SSE 流式对话与 Docker Compose 一键部署（依赖 MySQL + Redis + Milvus），面向团队；本地版为 Electron + Vue3 桌面客户端，项目目录绑定工作区，提供 Plan/Build 双模式、终端/文件/浏览器面板，数据仅落本地 SQLite，零外部依赖，面向个人。GPL v3 开源。
+XXL-AI 是一个 AI Agent 开发平台，提供两种交付形态：云版为 Web 服务端，以 Agent 编排为核心，组合模型、系统指令、知识库、MCP 与 SKILL 构建并一键发布 Agent，配套多业务空间隔离、RBAC 权限、SSE 流式对话与集群部署；本地版为 mac/win/linux 桌面客户端，围绕本机项目目录提供对话、文件读写、终端、Git 与浏览器工具面板，多 Agent 编排，数据仅落本地 SQLite。云版依赖 MySQL + Redis + Milvus，随带 Docker Compose 部署栈。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ XXL-AI 是一个 AI Agent 开发平台，提供两种交付形态：云版为 B/
 
 ## 能力要点
 
-- 云版：Agent 编排（模型+指令+知识库+MCP+SKILL 组合）与 UUID 一键发布
-- RAG 知识库（Milvus 向量化检索）与远程/本地 MCP 工具接入
-- 本地版桌面客户端：Plan/Build 双模式、项目目录沙箱、终端/文件/浏览器面板
-- 本地版零依赖（仅本地 SQLite），离线可用；云版支持集群部署
+- 云版 Agent 编排：模型+指令+知识库+MCP+SKILL 组合，发布生成 UUID 公开访问地址
+- RAG 知识库文档分片向量化入库 Milvus，对话检索自动注入上下文
+- 统一接入 OpenAI 兼容协议的多模型供应商管理
+- 本地版零服务依赖、离线可用，数据仅落本地 SQLite，三档权限审批
 
 ## 适用场景
 
-- 团队搭建多用户 Agent 平台并公开发布 Agent
-- 个人在本机项目目录上用桌面 Agent 工作台执行编码与文件任务
-- 统一接入 Deepseek、智谱 GLM、Ollama 等多模型供应商构建知识库问答
+- 为团队快速构建并一键发布带知识库与工具的 Agent
+- 按业务空间隔离数据、用 RBAC 治理 Agent 权限
+- 在个人桌面端让 Agent 直接操作本机项目与终端
+- 断网环境下使用本地工作台进行多 Agent 对话
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: XXL-AI is an AI Agent development platform delivered in two forms — **Cloud** (web / server) and **Desk** (desktop 
-> L53: - 1、Agent 编排：模型 + 系统指令 + 知识库 + MCP + SKILL 组合为 Agent，各类资源均支持多选绑定；
-> L101: - 10、多供应商模型：兼容 OpenAI 协议（OpenCodeGo / Ollama / Deepseek / 智谱GLM 等），支持 `{session}` 请求头占位，首次启动预置四个供应商；
+> L3:  XXL-AI, an AI Agent development platform.
+> L27: XXL-AI 是一个「**云本结合**」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用：
+> L29: > - **云版**：以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7ca2a542174d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e0b701d4ff22` · [字段定义](../../DATASET.md)*

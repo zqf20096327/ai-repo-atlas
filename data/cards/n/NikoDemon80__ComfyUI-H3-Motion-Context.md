@@ -2,15 +2,15 @@
 
 ⭐ 1,400 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) · 个人维护
 
-**ComfyUI 节点包：让 MiniMax H3 视频片段的运动与音频跨剪辑连续**
+**ComfyUI 节点包：将 MiniMax H3 视频片段串联为动作与音频连续的链条**
 
-面向 ComfyUI 用户（需 0.34.0+，旧版兼容 0.3.1）的自定义节点集，用于将 MiniMax H3 生成的视频片段链接成链：从前一片段的 latent 直接切片出尾部帧与音频，避免像素解码/重编码往返，使后续片段延续相同运动、速度、方向与持续音轨。提供 Save/Load Latent 跨运行携带 latent、Trim 去除钉住头部、Seam Probe 检测接缝，以及 Run/Approve/Chain 循环生成控制节点。首次使用时对照 ComfyUI 代码做布局校验，不通过则拒绝运行。需手动放入 custom_nodes 目录安装。
+面向 ComfyUI 的自定义节点包，用于将多段 MiniMax H3 生成的视频片段串联，使运动与音频在接缝处延续。核心机制：从上一片段的 latent 中直接切出接续帧（不经像素编解码往返），携带窗口以接缝为终点回溯读取已播音频，实现真正的音频延续；提供 Save/Load Latent 跨运行传递、Trim 去除接续头帧、Seam Probe 检测接缝、Chain Upscale 整链升分辨率。要求 ComfyUI 0.34.0+，渲染前对布局做校验，不匹配时拒绝运行。安装方式为放入 custom_nodes 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 latent 直切前一片段尾部，避免像素往返导致的色彩漂移与画质软化
-- 音频以在接缝处结束并向后回溯的窗口钉住，使音轨延续而非重新起调
-- Save/Load Latent 节点通过文件跨运行携带含视频与音频双流的 H3 latent
-- Chain 节点支持循环推进 Load/Save 索引连续生成多个片段
+- latent 直切片段尾部，避免每接缝一次解码-缩放-重编码的有损往返
+- 携带音频窗口以接缝为终点，使模型延续原音轨而非重写相似音轨
+- Save/Load Latent 节点经文件在多次运行间传递片段，Chain 节点循环生成多段
+- 启动时校验 ComfyUI 代码布局，假设失效即拒绝运行并说明原因
 
 ## 适用场景
 
-- 把多个 H3 生成片段接成运动与音频都连续的长视频
-- 在 ComfyUI 工作流中续接带节拍音轨的视频链
-- 通过 HTTP API 远程携带 latent 文件在外部工具中管理剪辑链
+- 用 MiniMax H3 逐段生成长视频，保持动作与配乐跨片段连续
+- 对已完成的片段链整体提升分辨率而不重新打开接缝
+- 检测片段接缝是真实延续还是近似模仿
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L53: Drop the folder in `ComfyUI/custom_nodes/` and restart. At startup you'll
-> L79: MiniMaxH3ImageToVideo / MiniMaxH3ReferenceToVideo (or the t2v path)
+> L3: Chain MiniMax H3 clips so motion and sound keep going across the cut.
+> L53: ## Install
+> L55: Drop the folder in `ComfyUI/custom_nodes/` and restart. At startup you'll
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `ea02745eaf54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e480f3e7790d` · [字段定义](../../DATASET.md)*

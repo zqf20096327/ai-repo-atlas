@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
 
-**Paseo 的个人 AI bot 插件：创建带记忆与技能的像素 bot**
+**Paseo 的个人 AI 机器人插件：配置指令、模型、记忆与定时任务**
 
-作为 Paseo（0.9.2+）的插件安装：用户可创建多个 bot，为每个 bot 配置指令、模型 provider、审批模式与头像；bot 通过 MEMORY.md 保持记忆并记录每日聊天日志；支持定时/webhook 例行任务、多 bot 团队（Chief of Staff 分派任务）、从 GitHub 导入技能、从 Claude Code/Desktop/Cursor 导入 MCP 服务器、通过 Composio 接入 1,000+ 应用，以及 /learn 把任务经验写成技能。Composio API key 保留在 Paseo 主机，bot 经本地中继受限访问。
+为 Paseo 应用提供的机器人插件：用户为每个机器人配置指令、模型提供商、头像、审批模式，机器人通过 MEMORY.md 与每日日志维护记忆，支持带时区的 cron 例程与 webhook 触发、多机器人团队协作（Chief of Staff 分派任务）、从 GitHub 与 Claude Code/Cursor 导入技能与 MCP 服务器，以及接入 Composio 目录的应用（Gmail、Slack、Notion）。运行于标准 Paseo 应用，无需自定义构建，宿主需 Paseo 0.16.0+ 且已配置 agent 提供商。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个 bot 有可编辑的 MEMORY.md 记忆与每日日志
-- 定时/一次性/webhook 触发的例行任务
-- 多 bot 团队模式，由 Chief of Staff 分派请求
-- 从 GitHub 导入技能、从 Claude Code/Desktop/Cursor 导入 MCP 服务器，经 Composio 接 1,000+ 应用
+- 每个机器人维护 MEMORY.md 记忆与每日聊天日志
+- Cron/固定间隔/webhook 例程，支持运行历史与中断控制
+- 机器人团队由 Chief of Staff 分派任务，支持 ask_bot 委派
+- 内置像素/现代/轨道头像生成器，无需图像服务或 API key
 
 ## 适用场景
 
-- 创建承担邮件分拣、研究等角色的个人 AI bot 并与之对话
-- 让 bot 按日程或 webhook 自动执行例行任务
-- 组建 bot 团队协作处理复杂请求
+- 用不同角色的机器人处理邮件分拣、研究等例行任务
+- 定时执行带时区的自动化例程并汇总结果到指定聊天
+- 让机器人之间互相委派任务并在团队中协作
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`聊天机器人` `工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Personal bots for Paseo, like Grok Bot or Hermes Bots. Give each bot instructions, a model, memory, skills and tools
+> L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
 > L11: |**Bots**|Instructions, provider and model, host, approval mode and an avatar. Start blank or from a role such as E
-> L34: paseo plugin install npm:@oliexe/paseo-bots
+> L13: |**Routines**|Cron schedules with time zones, fixed intervals, one-time runs and local webhooks. Manage run history
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `649d51f6855d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0cdb6fb8fc2a` · [字段定义](../../DATASET.md)*

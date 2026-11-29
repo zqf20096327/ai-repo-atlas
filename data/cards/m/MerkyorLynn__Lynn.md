@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
 
-**开源桌面 AI Agent 与 CLI：对话任务、实时语音、本地模型**
+**给个人用户的开源桌面 AI 助手与 CLI，提供对话、任务执行与本地模型运行**
 
-Lynn 是同时提供 Electron 桌面 GUI 与独立 CLI 的开源 AI Agent，面向终端用户的对话、搜索、文件处理、代码任务与实时语音，也可作为 Codex / Claude Code 等其他 Agent 或 CI 的无头 worker（输出 JSON/JSONL）。默认工作模型为云端 Step 5 Preview，语音由 StepAudio 2.5 Realtime 承接；本地方案为 Qwen3.8-27B Coder390 EfficientThink 的 llama.cpp GGUF Q2/Q3（要求 16GB/24GB 显存或 Apple 统一内存）。CLI 经 npm 一行安装，Windows 安装包内置 llama.cpp 运行时。
+同时提供 Electron 桌面 GUI 与独立 CLI 的开源 AI Agent：以对话完成搜索、文件处理、代码任务与实时语音。默认模型 Step 5 Preview 由 Brain 路由托管，本地可安装 llama.cpp GGUF 格式的 Qwen3.8-27B Coder390（Q2/Q3 两档，按显存推荐并做 SHA-256 校验）。CLI 可输出 JSON/JSONL，作为 Codex/Claude 等工具的无头 worker，支持 MCP、会话搜索与手机续聊。安装为一行 npm 命令或桌面安装包，本地模型对显存/统一内存有明确容量门槛。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@ Lynn 是同时提供 Electron 桌面 GUI 与独立 CLI 的开源 AI Agent，面�
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- GUI 桌面助手 + 可作无头 worker 的 CLI，共享模型与工具链
-- 实时语音对话（StepAudio 2.5 Realtime，GUI 麦克风与 CLI /voice）
-- 本地 Coder390 Q2/Q3 GGUF（llama.cpp，内置 Q4 MTP），按显存分档校验安装
-- Fleet 模式可把任务派给 Codex / Claude Code / Kimi 等外部 worker 并统一输出 JSONL
+- 桌面 GUI 与 CLI 共享模型与工具能力，CLI 可作为其他 Agent/CI 的无头 worker
+- 本地模型 Coder390 Q2/Q3 按 16GB/24GB 显存分档，内置 Q4 MTP，SHA-256 校验
+- 实时语音对话（StepAudio 2.5 Realtime）与长期记忆
+- 一个 --agent 把任务派给 Codex/Claude Code/Qwen/Kimi 等，统一输出 Fleet JSONL
 
 ## 适用场景
 
-- 在桌面端用对话完成搜索、文件处理与代码任务并确认每处改动
-- 把 Lynn CLI 当作终端 TUI 或 CI / 其他 Agent 的后台 worker
-- 在 16GB+ 显存或 Apple Silicon 设备上本地运行代码任务模型
+- 用对话完成搜索、文件处理、编码等日常任务
+- 在终端把 Lynn 作为其他 Agent 或 CI 的无头 worker
+- 在满足显存条件的设备上本地运行代码模型
+- 通过 MCP 扫码接入 Kimi 数据源与实时语音对话
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `语音 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7:  开源桌面 AI 助手 · 聊天与任务进度一目了然 · 实时语音 · 长期记忆
 > L22: Lynn 是同时提供桌面 GUI 与独立 CLI 的开源 AI Agent：用对话完成搜索、文件处理、代码任务和实时语音，也可以作为其他 Agent 或 CI 的无头 worker。**当前 GUI / CLI 均为 V0.87.
-> L30: |默认对话、编码与工具任务|**Step 5 Preview**（`step-5-preview`）|GUI / CLI 默认由 Brain 托管|
-> L33: |本地文本与代码任务|**Qwen3.8-27B Coder390 EfficientThink**|设置中明确选择、安装、启动 llama.cpp Q2 / Q3|
+> L79: 桌面端管理对话、文件、任务进度与改动确认；CLI 提供终端交互、代码任务和无头 worker。两者共享默认模型与工具执行能力。CLI 可输出机器可读的 JSON / JSONL，供终端、CI 或其他 Agent 调用，无需把桌面窗
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `292f69dc59f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `93efd6a2f165` · [字段定义](../../DATASET.md)*

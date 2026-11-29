@@ -2,9 +2,9 @@
 
 ⭐ 72 · Haskell · MIT · 推送 2026-11-24 · [GitHub](https://github.com/tweag/tricorder) · 组织维护
 
-**Haskell 开发反馈工具：持续构建、诊断并服务人类与 LLM agent**
+**为 Haskell 开发者与 LLM 编码代理提供构建诊断反馈的 CLI/TUI 工具**
 
-面向 Haskell 开发者（含 LLM 编码 agent）的持续构建与反馈 CLI：后台守护进程持续构建代码、呈现诊断并运行测试，多个客户端（TUI、status 命令）通过 socket 共享同一守护进程避免重复构建。提供面向人类的 `tricorder ui` 实时 TUI、面向 agent 的 SKILL 说明、`status --json` 机器可读输出、依赖源码查询与多包项目自动发现。支持 cabal/stack 项目，通过 Hackage/Stackage、Nix 或预编译二进制安装，仅支持 Linux 与 macOS。
+面向 Haskell 项目的开发反馈工具：在每次代码变更后持续构建、呈现诊断信息并运行测试，支持 cabal 与 stack 项目，多包项目自动发现组件。提供面向人类的 tricorder ui TUI 实时界面与面向代理的 CLI/SKILL；构建由后台 daemon 承担，多个客户端（TUI、status 命令）通过 socket 共享同一构建状态；tricorder status --json 输出机器可读结果；tricorder source 可从磁盘定位依赖模块源码。配置经 .tricorder.yaml 或 CLI 参数，支持 Linux 与 macOS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 后台守护进程构建，多客户端共享构建状态
-- 面向 agent 的 SKILL 与 `--json` 机器可读输出
-- 多包项目（cabal.project/stack.yaml）自动发现组件并构建测试
-- `tricorder source` 从磁盘查找依赖源码以探索库 API
+- tricorder ui TUI 实时展示构建统计
+- 提供 SKILL 供编码代理经 CLI 使用
+- 后台 daemon 共享构建状态，多客户端免重复构建
+- status --json 机器可读输出与多包项目自动发现
 
 ## 适用场景
 
-- Haskell 项目开发中持续获取构建状态与诊断
-- 让 Claude Code、Copilot 等编码 agent 通过 CLI 查询构建与测试反馈
-- 多包 Haskell 项目的统一构建与测试运行
+- Haskell 开发时持续获得构建与诊断反馈
+- 让 Claude Code/Copilot 等编码代理读取构建诊断
+- 多包 Haskell 项目的跨包构建与测试
 
 ## 场景标签
 
- · 领域:开发者工具/Haskell
+ · 领域:开发工具/编程语言生态
 
 ## 证据(README 行号)
 
 > L3: Tricorder aims to empower users developing programs with Haskell and LLM
 > L17: - **Designed for agents** - A `SKILL` is provided to inform agentic usage via
-> L52: For using Tricorder with Claude Code, Copilot, or another coding agent, see
+> L39: - **Machine-readable output** - Using `tricorder status --json` we can get
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1dc20d55818b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8abcf44fa842` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 72 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
-**AI 原生工作区平台：一个提示词生成可运行应用与 AI agent**
+**给非工程团队：一句话生成带 AI 代理与自动化的在线应用**
 
-Taskade 是公司运营的商业 SaaS 平台，本仓库托管公开文档、产品对比与可复制的 App Kits，并非产品源码。产品功能：通过自然语言提示生成带数据库、AI agent、自动化流程、登录与域名的托管应用（Taskade Genesis）；支持自定义 agent、多 agent 协作、长期记忆、100+ 集成与多视图项目管理。提供 Web、桌面、移动与浏览器端，含 REST API、MCP 服务器与 Claude Code 插件。免费档起步，付费方案另计。
+Taskade Genesis 的公开文档与资源仓库：从一个提示生成包含数据库、AI 代理、自动化流程和界面的托管应用，基于 Workspace DNA（Projects 作记忆、Agents 作智能、Automations 作执行）。产品本体为 taskade.com 的 SaaS 服务，本仓库仅含文档、对比文章与可克隆的 App Kits，并明确声明不含产品源码。提供 Claude Code 插件、SKILL.md、托管 MCP 服务器、REST API 等开发者接入面，支持 Web/macOS/Windows/Linux/iOS/Android 及浏览器扩展等多端。内置 Stripe 结账、100+ 集成。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Taskade 是公司运营的商业 SaaS 平台，本仓库托管公开文档、产
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个提示词生成带数据库、agent 与自动化的托管应用
-- 自定义 AI agent、多 agent 团队协作与长期记忆
-- 工作流自动化：触发器、分支逻辑、100+ 连接器
-- 提供 REST API、托管 MCP 服务器与 Claude Code 插件
+- 一个提示生成托管应用：数据库、AI 代理、自动化与界面一体
+- AI 代理支持知识训练（PDF、网页、YouTube）与多代理协作
+- 提供托管 MCP 服务器、Claude Code 插件、SKILL.md 与 REST API
+- 仓库含文档与可克隆 App Kits，明确不含产品源码
 
 ## 适用场景
 
-- 用一句提示词快速搭建 CRM、门户、表单等内部工具
-- 在项目管理中部署训练于自有文档的 AI agent
-- 通过自动化流程连接表单、邮件与 Slack/Stripe 等服务
+- 不用写代码，把内部工具需求描述成一个可用的托管应用
+- 为业务数据搭建带 AI 代理的客服或知识库入口
+- 把表单、支付、通知串成一条自动化工作流
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` `知识库管理` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L46: **Taskade is an AI-native workspace platform that turns a single prompt into a complete, running application.** It 
-> L96: |🏗️|**Taskade Genesis AI App Builder**|Turn one prompt into a live, shareable app: dashboards, CRMs, portals, forms
+> L5: **Taskade Genesis** turns one prompt into a live app with its own data, AI agents, automations, and interface, conne
+> L15:  This repo holds public docs, honest comparisons, and clone-ready App Kits. It is not the product source. Bug repor
+> L79: **Taskade is an AI-native workspace where one prompt builds a running app with its own data, AI agents and automati
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b04c8371b9b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3c844757c761` · [字段定义](../../DATASET.md)*

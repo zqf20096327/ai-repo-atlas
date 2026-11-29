@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Hal0ai/hal0) · [官网](https://hal0.dev) · 组织维护
 
-**AMD Strix Halo 自托管家庭 AI 推理平台：多后端槽位加 OpenAI 兼容网关**
+**自托管家庭 AI 推理平台：一台 Linux 主机跑多后端模型槽位**
 
-将一台 Linux 主机（目标硬件为带 128GB 统一内存的 Ryzen AI Max+ 395）转为 OpenAI 兼容的私有推理设备：聊天、补全、嵌入、重排、转录、语音与图像生成统一在 :8080/v1 端点。每个推理负载以 podman 容器跑在独立 systemd 槽位中，hal0-api 作为唯一控制面负责槽位状态机、请求分发与仪表盘；提供硬件探测自动选择 ROCm/Vulkan/CUDA/CPU/NPU 后端、模型注册表、基准测试与签名自更新。仅支持 Linux + systemd + podman，不支持 macOS/Windows。
+将一台 Linux 主机（面向 AMD Strix Halo/Ryzen AI Max+ 395 统一内存硬件）转为 OpenAI 兼容的推理设备：聊天、补全、嵌入、重排、转录、语音与图像生成均通过 hal0-api 的 :8080/v1 统一入口提供。每个推理负载以独立 podman 容器槽位运行，由 systemd 管理，带状态机、模型注册表、硬件探测与自动后端选择（ROCm/Vulkan/CUDA/CPU/NPU）、hal0 bench 基准管线、签名更新与回滚。仅支持 Linux + systemd + podman；默认无鉴权（可信局域网定位），无 TLS 终结。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每能力一个 podman 容器槽位（chat/embed/rerank/STT/TTS/img），各自硬件后端与日志
-- OpenAI 兼容 :8080/v1 网关，piped curl 一行安装，组件清单与幂等供应
-- 硬件探测自动选择 ROCm/Vulkan/CUDA/CPU/NPU 后端
-- cosign 签名发布，hal0 update 支持单旗标回滚
+- OpenAI 兼容 :8080/v1 单一入口，覆盖聊天/嵌入/重排/转录/TTS/图像生成
+- 按能力划分的 podman 容器槽位，systemd 监管与生命周期状态机
+- 硬件探测驱动自动后端选择（ROCm/Vulkan/CUDA/CPU/NPU）
+- cosign 签名更新带单旗标回滚，Proxmox VE 一行脚本部署
 
 ## 适用场景
 
-- 在 Strix Halo 主机上搭建不按 token 计费的私有推理端点
-- 把聊天、嵌入、语音、图像生成集中到统一的 OpenAI 兼容 API 后供其他应用调用
-- 家庭/实验室环境以 systemd 与容器方式管理多个模型槽位
+- 在家里自己的硬件上自托管 OpenAI 兼容推理端点
+- 把聊天、嵌入、语音、图像等多个模型能力分槽位统一管理
+- 在 Proxmox/LXC 环境部署带 GPU/NPU 直通的家庭推理节点
 
 ## 场景标签
 
-`推理引擎` `语音合成` `图像生成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L16: `hal0-slot@<name>.service` unit. `hal0-api` on `:8080` is the sole control
-> L63: |**What it is**|One control plane, `hal0-api` on `:8080`, turning a Linux box into an OpenAI-compatible inference a
-> L76: |**llama.cpp** / `llama-server` — the inference engine itself.|hal0 runs llama.cpp *inside* systemd-supervised slot
+> L9: hal0 turns a Linux box — ideally a Ryzen AI Max+ 395 with 128 GB of unified
+> L69: |**What it is**|One control plane, `hal0-api` on `:8080`, turning a Linux box into an OpenAI-compatible inference a
+> L82: |**llama.cpp** / `llama-server` — the inference engine itself.|hal0 runs llama.cpp *inside* systemd-supervised slot
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `a027cb937526` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `cd160be9fc99` · [字段定义](../../DATASET.md)*

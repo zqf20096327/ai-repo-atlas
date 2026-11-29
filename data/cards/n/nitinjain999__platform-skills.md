@@ -2,9 +2,9 @@
 
 ⭐ 72 · Shell · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/nitinjain999/platform-skills) · 个人维护
 
-**面向平台/DevOps/SRE 工程师的运维领域参考手册与 AI 插件层**
+**平台工程手册：为 DevOps/SRE 提供云原生运维指南与 AI 交互层**
 
-覆盖 Kubernetes、Kyverno、OpenShift、Argo CD、Flux CD、AWS/Azure、Terraform、GitHub Actions、可观测性等约 35 个领域的参考手册：references/ 目录提供深度指南，examples/ 提供可复制的示例资产。核心是知识库本身，各层（Claude 插件、Codex skill、Cursor rules、Copilot 指令）独立工作、agent 集成为可选：Claude Code 提供 51 个斜杠命令，Claude/Codex 通过 SKILL.md 路由到对应章节。安装方式为 git clone 后按所选工具运行安装脚本或插件命令。
+以 references/ 与 examples/ 为主体的平台工程参考手册，覆盖 Kubernetes、OpenShift、Argo CD、Flux CD、Terraform、GitHub Actions、AWS、Azure、OPA/Rego、KEDA、Karpenter、Falco、Datadog、Dynatrace、可观测性等约 35 个领域，每个领域提供深度指南与可直接复制的示例资产。可选层提供 Claude Code 插件（51 个斜杠命令）、Codex skill、Cursor rules 与 Copilot instructions，使 AI 工具在提问时路由到手册对应章节；各层相互独立，不装集成也可作为纯手册使用。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@
 
 ## 能力要点
 
-- references/ 与 examples/ 构成的独立领域参考手册（K8s/GitOps/云/安全等）
-- Claude Code 插件层提供 51 个斜杠命令与自动激活
-- Codex skill、Cursor rules、Copilot instructions 等多种可选集成层，可独立使用
+- 约 35 个平台工程领域的参考指南与可复制示例资产
+- Claude Code 提供 51 个斜杠命令与相关文件自动激活
+- 同时支持 Codex skill、Cursor rules、Copilot 团队指令多种接入方式
+- 各集成层独立，可直接作为 GitHub/本地纯手册浏览
 
 ## 适用场景
 
-- 合并前让 AI 按 handbook 审查 Terraform/K8s/GitHub Actions 变更
-- 团队将平台工程基线以 Copilot 指令形式提交到仓库共享
-- 直接浏览 references/ 作为平台工程速查手册
+- 合并前审查 Terraform/Kubernetes/GitHub Actions 变更的安全与回滚考虑
+- 在 Claude/Codex/Cursor/Copilot 中交互式查询平台工程最佳实践
+- 为团队建立统一的平台工程知识库
+- 排查 Flux/Argo CD 等故障时按证据到修复到回滚的流程操作
 
 ## 场景标签
 
@@ -37,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: > A production-grade field handbook for platform, DevOps, SRE, and cloud engineers covering Kubernetes, Flux CD, Ter
-> L82: This repository is a reference handbook for developers, DevOps engineers, SREs, cloud engineers, and platform teams
-> L90: All layers work independently. Agent integrations are optional.
+> L84: - **Handbook** — `references/` and `examples/` are the main product. Every domain has a deep-dive guide and working
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1d4d02ed994f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f1acc1891819` · [字段定义](../../DATASET.md)*

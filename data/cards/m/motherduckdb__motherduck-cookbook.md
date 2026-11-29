@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/motherduckdb/motherduck-cookbook) · [官网](http://motherduck.com/docs/cookbook) · 组织维护
 
-**MotherDuck 官方示例项目集：dbt/接入/边缘集成等可复用代码模板**
+**给 MotherDuck 用户提供可直接运行的示例项目集**
 
-MotherDuck 维护的官方 cookbook 仓库，收录自包含的示例工程：dbt 与 SQLMesh 转换项目、dlt/Python 数据接入、Cloudflare Workers/Vercel/Next.js 边缘应用、Grafana/Datadog 可观测性集成，以及 flight-plans/ 目录下的单文件 Flight 模板。每个示例带 YAML front matter（九个键）与结构化 README，同一源码同时供给 GitHub、文档站与 MotherDuck MCP server。通过 get-starter 脚本可拉取单个示例，构建校验用 uv 运行 scripts/build-catalog.py，CI 发布 catalog.json。多数示例需 MotherDuck 账号与 token。
+MotherDuck 官方示例集（cookbook），包含两类条目：仓库根目录的独立示例项目（dbt 转换、数据摄取、应用/边缘集成、可观测性等）与 flight-plans/ 下的单文件 Flight 模板。每个示例为自包含文件夹，README 采用带 YAML front matter 的固定结构（工作原理、运行命令、安全注意事项等），可通过 get-starter 脚本拉取单个示例，也可经 MotherDuck MCP server 供 agent 读取。运行多数示例需要 MotherDuck 账号与 token。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MotherDuck 维护的官方 cookbook 仓库，收录自包含的示例工程：db
 
 ## 能力要点
 
-- 示例按 dbt 转换/数据接入/边缘应用/集成 UI/Flight 模板分类组织
-- 每个示例 README 以 agent skill 风格编写，含 front matter、可调参数表与运行命令
-- get-starter 脚本按需拉取单个示例（git sparse checkout）
-- 同一源码供给 GitHub、文档站与 MotherDuck MCP server 三个出口
+- 示例带结构化 front matter 与统一章节，供 agent 与人类阅读
+- get-starter 脚本用 git sparse checkout 拉取单个示例
+- CI 发布 catalog.json，含每个示例的文件清单与元数据
+- 示例覆盖 dbt、dlt、Cloudflare Workers、Vercel、Grafana 等集成
 
 ## 适用场景
 
-- 我需要参考现成代码在 MotherDuck 上搭 dbt 数据管道
-- 我要把数据从 S3/PostgreSQL/API 接入 MotherDuck
-- 我需要监控和可视化 MotherDuck 的查询与存储指标
+- 按场景找 MotherDuck 数据摄取、转换、可视化的可运行起点
+- 让 agent 读取示例并通过 Flight 模板适配部署
+- 搭建 MotherDuck 的监控与可观测性仪表板
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ MotherDuck 维护的官方 cookbook 仓库，收录自包含的示例工程：db
 ## 证据(README 行号)
 
 > L5: A cookbook of opinionated, ready-to-use examples for building with MotherDuck.
-> L13: The same source feeds several surfaces from one place: GitHub, the
+> L90: Every example README starts with YAML front matter holding these nine keys,
+> L213: - **MotherDuck account** - sign up (free tier available)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8dbf7af5cc92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2b252d4c13f6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 90 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
 
-**把本地代码目录通过 MCP 隧道安全接入网页版 AI 客户端的 CLI**
+**把本地代码目录通过 MCP 隧道安全接入网页版 AI 编码客户端的工具**
 
-一个 Node.js 命令行工具，在本地启动受令牌保护的 MCP 守护进程，并通过 Cloudflare 隧道生成带 Bearer token 的 HTTPS 端点，供 Claude Web、ChatGPT Web、Gemini、DeepSeek 等网页 AI 客户端粘贴接入。接入后模型可对指定项目目录执行读写、编辑与终端测试。安全机制包括目录囚笼、symlink 边界检查、仅绑定 127.0.0.1、--disable-shell 限制执行、实时流量审计；支持 npx 免安装运行与命名隧道固定 URL。
+一个 Node.js CLI 守护进程：在本地为选定的项目文件夹启动 MCP 服务器，自动创建 Cloudflare HTTPS 隧道并生成带 Bearer token 的端点，供 Claude Web、ChatGPT、Gemini、DeepSeek 等网页 AI 客户端粘贴使用，使其获得对本地项目的读写、编辑、shell 执行、git 操作等工具。提供目录白名单（jail）、审批模式、撤销与回收站、SSE 流式长调用、终端仪表盘与 diff 审查面板；可选 Docker 沙箱将 shell 执行隔离在容器内。需要 Node.js >=18。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 零配置 Anycast 隧道 + 自动生成 24 字节加密令牌并复制端点到剪贴板
-- 目录囚笼与 realpath/symlink 边界校验，禁止越出项目根目录
-- 内置 read/write/edit/bash/pwsh 等本地编码工具集，可 --disable-shell
-- 终端仪表盘支持实时流量流、目录切换、快捷键复制 URL/token
+- 自动创建 Cloudflare Anycast 隧道，复制带 token 的 MCP URL 到剪贴板
+- 目录 jail + Bearer token 认证 + 回收站/撤销快照等安全机制
+- 文件读写/编辑、shell、git、规划与文档抓取等 MCP 工具集
+- 可选 Docker Compose 沙箱（非 root、只读根文件系统、资源限额）
 
 ## 适用场景
 
-- 让网页版 Claude/ChatGPT 直接读写本地项目文件而无需开放端口
-- 在受控沙箱下让 AI 客户端执行终端测试命令
-- 用命名 Cloudflare 隧道获得固定的 MCP 接入地址
+- 让网页版 Claude/ChatGPT/Gemini 直接操作本地项目文件并跑测试
+- 不开端口、不复制粘贴代码地把云端 AI 接到本地开发环境
+- 用 Docker 沙箱隔离 AI 对本机 shell 的执行
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5: **Universal Local-to-Web AI Coding Harness**
 > L15:  Securely connect your local codebases and development environments to Claude Web, ChatGPT, Gemini, and DeepSeek in
-> L110: Cloud-based AI models cannot safely access files on your physical machine without open ports or copy-pasting code 
-> L113: * **Native Tool Suite:** Exposes native coding tools (`read`, `write`, `edit`, `str_replace_editor`, `pwsh`, `bash
+> L177: Cloud-based AI models cannot safely access files on your physical machine without open ports or copy-pasting code 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `06a56dc2bb1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `43f8007b7dd9` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fkxianzhou/ComfyUI-Jimeng-API) · 个人维护 · 中文 README
 
-**ComfyUI 插件：通过火山方舟 API 调用即梦/豆包 Seedream、Seedance 模型**
+**ComfyUI 节点插件：接入火山方舟即梦/豆包模型生成图像与视频**
 
-为 ComfyUI 提供火山方舟（即梦/豆包）视觉模型 API 节点：覆盖 Seedream 3/4/5 图像生成、Seedance 1.0–2.5 视频生成（含文生视频、图生视频、多模态参考、视频编辑延长）及 Seed 2.0/2.1 视觉理解。机制上通过火山方舟 API 客户端节点加载密钥，支持多 Key 管理、异步并发提交、配额上限控制与任务列表查询。需自备 API Key，最低支持 ComfyUI 0.25.1，通过克隆仓库到 custom_nodes 或 ComfyUI Manager 安装。
+为 ComfyUI 提供火山方舟视觉模型 API 节点，覆盖图像生成（Seedream 4.0/5.0 Pro/5.5）、视频生成（Seedance 2.0/2.5 系列）与视觉理解（Seed 2.1/2.0）。关键机制：api_keys.json 多 Key 管理与节点内切换、任务异步提交与并发生成、配额上限设置防超支。最低支持 ComfyUI 0.25.1，Classic Canvas 与 Nodes 2.0 前端均受支持。通过 git clone 到 custom_nodes 目录或 ComfyUI Manager 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 图像生成节点覆盖 Seedream 3/4/5（含组图生成、提示词优化、联网搜索）
-- 视频生成覆盖 Seedance 1.0–2.5（多模态参考、视频编辑/延长、音频生成，2.5 最长 30 秒）
-- 多 API Key 管理与图像/视频配额上限控制
-- 异步并发任务提交与任务历史查询
+- 多 Key 管理与节点内灵活切换
+- 异步提交与并发生成，不阻塞队列
+- 图像透明背景遮罩输出（Seedream 5.5）
+- 视频多模态参考、编辑/延长与联网搜索增强
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中调用火山方舟 Seedream 生成图像
-- 用 Seedance 从文本或参考图/视频生成视频
-- 对图片或视频做视觉理解与多轮问答
-- 批量生成时控制额度消耗并查询任务历史
+- 在 ComfyUI 工作流中调用即梦模型生成图像
+- 生成多模态参考视频并管理生成任务历史
+- 用豆包视觉理解模型对图片/视频做多轮问答
 
 ## 场景标签
 
-`图像生成` `视频生成` `多模态` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: 本项目为 ComfyUI 提供了火山方舟的视觉模型（即梦/豆包） API 节点。用户可以通过这些节点在 ComfyUI 中使用多种图像生成和视频生成功能。
-> L47:  - `火山方舟 API 客户端`: **(必须)** 用于加载并创建一个可供其他节点使用的客户端实例。
+> L5: - 支持 `Seedream 5.5`（含透明背景）和 `Seedance 2.5 Flash`，继续提供 Seedream 4.0 / 5.0 Pro、Seedance 2.0 / Fast / Mini 及 2.5 标准版。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `049f0f5f36cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fe514edc5c1c` · [字段定义](../../DATASET.md)*

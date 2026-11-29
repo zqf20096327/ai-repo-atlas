@@ -1,10 +1,10 @@
 # cloud-barista/cb-tumblebug
 
-⭐ 82 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · 组织维护 · 中文 README
+⭐ 82 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/cloud-barista/cb-tumblebug) · 组织维护
 
-**多云基础设施统一管理框架，供运维在 AWS/Azure/GCP 等上开通资源**
+**多云基础设施统一管理与编排系统**
 
-Cloud-Barista 项目的多云基础设施管理系统：通过统一接口在 AWS、Azure、GCP、阿里云等 CSP 上开通、管理与编排资源，底层由 CB-Spider 提供云 API 抽象，附带 MC-Terrarium（VPN 等）、OpenBao 凭据加密、ETCD/PostgreSQL 存储与 CB-MapUI 地图式 GUI，以 Docker Compose 全栈启动，另提供 Helm/Kubernetes（Beta）部署。云凭据经加密文件注册并混合加密传输。AI 部分为 MCP Server，可通过 Claude/VS Code 等 AI 助手用自然语言控制基础设施。README 声明未达 1.0、功能尚不稳定。
+Cloud-Barista 项目的多云基础设施管理系统，通过统一接口在 AWS、Azure、GCP、阿里云等多个云服务商上供给、管理与编排资源。核心机制包括多云编排、资源自动供给、凭据加密管理（OpenBao 密钥管理）、可视化基础设施地图。通过 Docker Compose 启动含 API 服务器、CB-Spider、ETCD、PostgreSQL、Traefik 等组件栈，并提供 MCP Server 以自然语言管理基础设施；另支持 Helm 在 Kubernetes 上部署（Beta）。README 注明项目未达 1.0，功能尚未稳定，不建议贸然用于生产。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Cloud-Barista 项目的多云基础设施管理系统：通过统一接口在 AW
 
 ## 能力要点
 
-- 单一平台编排 AWS/Azure/GCP/阿里云等多 CSP 资源
-- Docker Compose 一键启动全栈，另提供 Helm/Kubernetes 部署（Beta）
-- 凭据加密存储（OpenBao）与混合加密传输
-- MCP Server 支持经 Claude/VS Code 等用自然语言管理基础设施
+- 多云编排：单一平台管理 AWS/Azure/GCP/阿里云等
+- MCP Server 支持通过 Claude、VS Code 等 AI 助手以自然语言管理基础设施
+- 凭据混合加密存储，OpenBao 管理 CSP 凭据
+- Docker Compose 一键启动全组件栈，支持 Helm/Kubernetes 部署（Beta）
 
 ## 适用场景
 
-- 跨多个云厂商统一开通和管理计算、网络资源
-- 在多个云上部署 GPU 实例运行 AI/LLM 工作负载
-- 通过 AI 助手以自然语言操作多云基础设施
+- 跨多个云服务商统一供给和管理基础设施
+- 通过 AI 助手用自然语言操作多云资源
+- 跨云部署 GPU 实例运行 AI/ML 工作负载
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6aa6688d73cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `070a758e3f48` · [字段定义](../../DATASET.md)*

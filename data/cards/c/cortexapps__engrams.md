@@ -2,9 +2,9 @@
 
 ⭐ 76 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/cortexapps/engrams) · [官网](https://engramsfactory.com/) · 组织维护
 
-**自托管 AI 编码 agent 编排器：Firecracker 微VM 中运行并快照**
+**企业自托管 agent 沙箱平台：在自己的云中运行编码 agent**
 
-在企业自有云上运行的 AI coding agent 编排平台：每个会话是一个 OCI 镜像加 agent harness，在 Firecracker microVM（KVM 隔离）中启动；agent 空闲时将 VM 内存与磁盘快照为内容寻址分块并销毁 VM，下个 prompt 到达时恢复（同主机 <100ms）。提供 dashboard、CLI、Slack/Webhook 集成与自动化流水线，Claude Code 与 Codex 作为 harness 附带；模型 key 需自备（Anthropic/OpenAI 或 OpenRouter）。自述为 0.x 项目，生产部署需 Kubernetes + Terraform/Helm。
+由 Cortex 开源的自托管软件工厂：会话以 OCI 镜像加 agent harness 形式定义，每个 agent 运行在独立的 Firecracker microVM 中，空闲时对 VM 内存与磁盘做快照并在下一提示到来时恢复。生产部署为 Kubernetes 上两个 Helm release，数据经 GCS/S3 与云密钥管理，流量经宿主机过滤代理。附 dashboard、CLI、Slack 集成、24 个内置连接器与触发式 automation。0.x 阶段，接口与线格式会变更，并携带每日 rebase 上游的 Firecracker fork。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Firecracker microVM 硬件级隔离运行 AI 编码 agent
-- 空闲会话快照为内容寻址分块，按需恢复（同主机 <100ms）
-- 存储按哈希去重，基础镜像只存一份
-- 24 个内置连接器与触发式自动化流水线
+- 每会话独立 Firecracker microVM，KVM 硬件级隔离
+- 空闲会话快照为内容寻址块，恢复最快低于 100 ms，存储按哈希去重
+- dashboard、CLI、Slack、24 个内置连接器与触发式 automation
+- Claude Code 与 Codex 作为内置 harness 提供，也可接入自有 agent
 
 ## 适用场景
 
-- 企业内自托管运行 Claude Code/Codex 等编码 agent 并审计其操作
-- 通过 Slack、PR、定时任务触发 agent 流水线
-- 控制成本：空闲会话不占计算资源
+- 在企业自己的云中运行编码 agent 并保证代码与密钥不出账号
+- 通过 Slack 线程、PR 或 webhook 触发持久化记录的 agent 流水线
+- 为大量 agent 会话做低成本快照与快速恢复
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: engrams is a self-hosted orchestrator for AI coding agents. It runs each agent in its own Firecracker microVM, snaps
-> L7: A session is a plain OCI image plus an agent harness. You build the image with `docker build`, enable it once, and e
-> L25: - **engrams is not a model provider.** You bring an Anthropic or OpenAI key, or point it at a router such as OpenRo
+> L7: It is an open source alternative to Devin and Factory.ai that runs in your own cloud. It runs Claude Code, Codex, or
+> L9: A session is a plain OCI image plus an agent harness. You build the image with `docker build`, enable it once, and e
+> L27: - **engrams is not a model provider.** You bring an Anthropic or OpenAI key, or point it at a router such as OpenRo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `8dea3244176e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e56472b176d5` · [字段定义](../../DATASET.md)*

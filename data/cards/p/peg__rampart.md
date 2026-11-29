@@ -1,10 +1,10 @@
 # peg/rampart
 
-⭐ 93 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 组织维护
+⭐ 93 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
 
-**AI agent 的本地策略防火墙：审计并控制 agent 行为**
+**为本地模型 AI 编码代理提供策略与审批控制的守门层**
 
-以 Go 编写的策略引擎，部署在 agent 工具的钩子、插件、代理与进程边界处，对 shell、文件、网络、MCP 等动作在执行前做本地策略判定（deny/ask/放行），生成哈希链审计日志，并支持人工审批队列。面向运维/开发者，为 OpenClaw、Claude Code、Codex、Cursor 等 agent 提供统一管控。策略为本地 YAML 热重载，默认无需 LLM 调用；自身是策略边界而非沙箱，无法观测已放行进程内部的任意系统调用与流量。
+Go 编写的策略与审批控制层，部署在 Claude Code、Codex、Cursor 等 AI 代理的 hooks、插件、代理进程等集成边界上，在宿主执行动作前对 shell、文件读取、网络、MCP 等调用做出 allow/ask/deny 判定。策略为 YAML 本地文件并热重载，`ask` 决策进入人工审批队列，审计记录哈希链化并脱敏凭证。核心策略引擎不依赖 LLM 或厂商流量；README 明确其是安全边界而非沙箱，看不到已放行进程内部的系统调用与流量。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 执行前策略判定：deny/ask/放行，选择性人工审批
-- 哈希链审计日志，凭证形状脱敏
-- 本地 YAML 策略热重载，核心执行不依赖 LLM
-- 多集成边界：原生钩子/插件、MCP stdio 代理、shell wrap/preload
+- 执行前策略判定：对 shell/文件/网络/MCP 动作返回 allow、ask 或 deny
+- 人工审批队列（dashboard/CLI）与哈希链审计追踪
+- 本地无模型默认：策略引擎为 Go 二进制，核心执行与验证无需 LLM 调用
+- 提供 MCP stdio 代理、shell wrap、LD preload 等非原生代理的接入方式
 
 ## 适用场景
 
-- 限制 AI coding agent 读取 SSH 私钥等敏感文件
-- 对 kubectl apply 等高危命令强制人工审批
-- 为团队提供 agent 操作的统一审计追踪
-- 通过 MCP 代理管控无原生钩子的 agent
+- 为使用本地模型的编码代理统一设置操作白名单与危险命令拦截
+- 要求敏感文件读取、kubectl 部署等动作先经人工审批
+- 对多个 AI 代理工具保持一致的审计与决策留痕
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Open-source policy and approval control for AI agents.**
-> L20: It sits at supported hooks, plugins, proxies, and process boundaries; evaluates
-> L86: |**Local and model-free by default**|The policy engine is a Go binary. Core enforcement and verification do not req
+> L17: Rampart adds operator-owned policies and a consistent audit trail across its
+> L87: |**Local and model-free by default**|The policy engine is a Go binary. Core enforcement and verification do not req
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `56ec14959996` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4e67e1c8df42` · [字段定义](../../DATASET.md)*

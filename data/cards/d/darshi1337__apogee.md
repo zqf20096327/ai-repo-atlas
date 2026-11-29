@@ -2,9 +2,9 @@
 
 ⭐ 128 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**本地优先的浏览器 AI 摘要扩展：为网页/视频/PDF/DOCX 生成摘要**
+**浏览器内本地 AI 摘要扩展：文章/视频/PDF/DOCX 本地总结**
 
-离线优先的浏览器扩展，对文章、视频、PDF、DOCX 与粘贴文本生成摘要与问答。浏览器内生成走 WebGPU（Chromium）或 WebAssembly（Firefox 默认），也可连接本机 Ollama 或 llama-server；远程生成（OpenRouter/OpenCode）需单独同意并使用用户自己的 key。提供 37 种输出语言翻译、来源句高亮回跳、时间戳视频时间线、敏感站点缓存排除。通过 Chrome Web Store 与 Firefox Add-ons 安装，MIT 许可。
+一款本地优先的浏览器扩展，为网页文章、YouTube/Bilibili 视频、PDF、DOCX 文件与粘贴文本生成摘要与问答。推理在设备上通过 WebGPU 或 WebAssembly 完成，也可连接本机 127.0.0.1 上的 Ollama 或 llama-server；远程生成（OpenRouter/OpenCode）需单独授权并使用用户自己的 key，本地生成无需账户或 API key。功能含带时间戳的视频时间线、句子级来源定位、37 种语言翻译、敏感站点缓存排除。以 Chrome 商店与 Firefox Add-ons 安装包分发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地生成默认运行：分词、推理、检索、缓存均在设备端
-- WebGPU/WASM 浏览器内推理，或 127.0.0.1 回环连接 Ollama 与 llama-server
-- 摘要要点点击可滚动到页面来源句（grounding）
-- 支持 37 种输出语言翻译与自定义提示指令
+- WebGPU/WebAssembly 浏览器内推理，本地生成无需后端、API key 或云账户
+- 可选连接本机 Ollama 或 llama-server（仅限 127.0.0.1 回环）
+- 摘要要点点击定位到页面原文句子，支持 37 种输出语言翻译
+- 可选 OpenRouter/OpenCode 远程生成，需逐项单独授权
 
 ## 适用场景
 
-- 在浏览器里本地总结文章、PDF、DOCX 与粘贴文本
-- 为 YouTube/Bilibili 视频生成交互式时间线并跳转关键片段
-- 对长文档做本地检索问答
-- 在无网络环境下使用已缓存模型进行摘要
+- 阅读长文章或论文 PDF 时在浏览器内直接生成本地摘要
+- 看 YouTube/Bilibili 视频时点击时间线跳转关键片段
+- 对 Reddit/Hacker News 等讨论帖生成结构化 Markdown 摘要
+- 不希望页面内容上传云端、需要离线摘要能力的场景
 
 ## 场景标签
 
-`文档问答` `AI 写作` `文档解析` · 领域:内容生成
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: A local-by-default AI summarizer in your browser for articles, videos, PDFs, DOCX files, and pasted text. It runs on
-> L19: Apogee is an AI browser assistant for articles, videos, emails, and more. In-browser generation uses your GPU with 
+> L23: For power users, Apogee also talks straight to a local Ollama instance over `127.0.0.1`. It also talks to a `llama-
 > L25: > Apogee summarizes pages, videos, PDFs, DOCX files, and pasted text locally by default. Local generation needs no 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ac853f7fa6ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e3eff3a5b023` · [字段定义](../../DATASET.md)*

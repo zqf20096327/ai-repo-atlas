@@ -2,9 +2,9 @@
 
 ⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ultrametricai/ultrametric) · [官网](https://ultrametric.ai) · 组织维护
 
-**面向创始人的开源创业知识库：流程、法务、厂商评测与计算模块**
+**面向创始人的 agentic 时代创业全流程开放知识库与 Vendor 排名**
 
-覆盖创业全程的开源仓库：按 agent/表单/人工路由并计时的创始人流程、按 AI 可访问性打分的厂商排行榜（银行、payroll、政府服务等）、可运行的创业计算模块（cap table、SAFE 转换、稀释、runway、期权税务、特拉华特许税等）、分辖区整理的法规条目、公开法律文档汇编、突发情况（传票、数据泄露）路由图与创始人经验库。模块代码在 lib/openstartup/，公式引用来源并在测试中回放公开例题；支持 14 个国家/地区，数据以 JSON Schema 校验，通过 PR 贡献并自动校验。
+以开放仓库形式收录创业全生命周期内容：按司法辖区组织的创始人流程步骤、公司注册/股权/税务/现金流的计算模块（含公式与测试）、公开法律文档清单、突发情境处置指南、创业经验文库，以及按 AI agent 可接入程度对银行、支付、法务等供应商的排名。配套 rankings-engine 爬取与评分代码、JSON Schema 数据校验和多国辖区数据，接受 PR 补充内容。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 厂商按 AI/agent 可访问性（API、CLI、MCP、computer use）打分排行
-- 可运行的创业计算模块（cap table、SAFE、稀释、runway、税务）含来源引用与测试
-- 创始人流程按 agent/表单/人工路由、计时并标注可撤销程度
-- 分 14 个国家/地区整理法规、申报与厂商可用性
+- 按 agent 可访问/可控程度对创业供应商分市场排名
+- 股权、SAFE、税表、runway 等计算模块公式引用来源并配测试
+- 流程步骤含耗时、可逆性评估与 agent/人工路由标记
+- 多国辖区数据（美国为基线，另有英印德法葡加等）
 
 ## 适用场景
 
-- 查找哪些银行、payroll、法务厂商对 AI agent 最可接入
-- 运行 SAFE 转换、稀释、runway 等标准创业计算
-- 按国家查阅公司设立、税务申报的法规与流程
-- 获取公开的法律文档模板与创始人经验阅读库
+- 查找各创业环节中 AI agent 可操作的供应商
+- 复用开源模块计算 cap table、稀释、runway 等数据
+- 查阅某国的公司注册、税号办理等流程指引
+- 为所在国家补充辖区数据或修正开放文档
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: ├── open-rankings/ per-market products, stories, evidence, verdicts
-> L16: ├── open-lore/ founder advice and stories, who said it, the reading library
 > L33: We've looked at all the tools and vendors needed for founders to start and operate their company. Vendors are then 
+> L89: The standard startup calculations are ready to run: cap table math, SAFE conversion,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `59759faf3c73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `61c7566acba6` · [字段定义](../../DATASET.md)*

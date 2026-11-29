@@ -2,9 +2,9 @@
 
 ⭐ 100 · MIT · 推送 2026-10-26 · [GitHub](https://github.com/songqiang321/Awesome-AI-Papers) · 个人维护
 
-**AI 领域论文与代码合集（awesome list），覆盖 NLP/LLM 等**
+**AI 领域论文与代码的资源收集清单**
 
-论文与代码的策展清单仓库：按 NLP（Word2Vec、Seq2Seq、Pretraining）、大语言模型等章节组织，条目为论文名称、作者、年份并附 paper/code/相关资源链接，覆盖 GPT 系列、BERT 系列、LLaMA 系列、Gemini、Gemma、Mistral、T5 等模型论文及配套实现。面向希望按主题查找 AI 论文与开源实现的读者。仓库为纯文档清单，无安装或运行内容。
+以目录树形式组织的 AI 论文聚合仓库，按 NLP（Word2Vec、Seq2Seq、预训练）、计算机视觉、扩散模型、GNN 等主题分类，每个条目列出论文名称、作者、发表年份与 venue，并附带 paper/code 链接；LLM 小节下还收录开源模型仓库、教程与工具链链接。面向查找某一研究方向经典论文及配套实现的读者。README 未提供安装或运行步骤，仓库本体不含可执行代码。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 按 NLP 子方向与大语言模型等章节组织条目
-- 每条目附论文链接与代码/实现链接
-- 覆盖 GPT/BERT/LLaMA/Gemini/T5 等主流模型论文谱系
+- 按 NLP/CV/扩散模型/GNN 等主题分类的论文清单
+- 条目附带 paper 与 code 链接
+- LLM 小节附有开源实现、教程与相关工具链接
 
 ## 适用场景
 
-- 按主题查找经典与最新 AI 论文
-- 顺着论文条目找到对应的开源实现与学习资源
-- 梳理 LLM 预训练技术发展脉络
+- 查找某个研究方向的相关论文及配套代码
+- 梳理从 Word2Vec 到 LLM 的发展脉络
+- 为大模型学习寻找入门教程与开源实现参考
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repository is used to collect papers and code in the field of AI. The contents contain the following parts:
-> L16: ## NLP
+> L5: ## Table of Content
+> L20: - **Efficient Estimation of Word Representations in Vector Space**, _Mikolov et al._, arxiv 2013. \[paper\]
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `38752bc497c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `06191f89b669` · [字段定义](../../DATASET.md)*

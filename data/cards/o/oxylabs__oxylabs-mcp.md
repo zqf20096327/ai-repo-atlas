@@ -2,9 +2,9 @@
 
 ⭐ 105 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · [官网](https://oxylabs.io) · 组织维护
 
-**为 AI 模型接入网页抓取能力的 Oxylabs MCP 服务器**
+**给 AI 助手接入网页抓取能力的 MCP 服务器**
 
-Oxylabs 官方维护的 Model Context Protocol 服务器，作为 AI 助手与外部网页数据之间的桥接层。提供 10 个 MCP 工具：Web Scraper API 侧的通用 URL 抓取、Google/Amazon 搜索与商品解析；AI Studio 侧的 AI 抽取、按提示词爬站、浏览器代理与网页搜索。功能包括 JavaScript 渲染、HTML 转 Markdown、CAPTCHA 处理与 195+ 国家代理。使用需持有 Oxylabs API 凭据（Web Scraper API 账户或 AI Studio API key），支持官方托管实例（免安装）或本地 uvx 运行，也支持自托管 streamable-HTTP 传输。
+Oxylabs 官方的 MCP 服务器，在 AI 模型与网页数据之间架桥：提供 10 个工具，覆盖任意 URL 抓取、JavaScript 渲染、Google/Amazon 搜索与商品页解析、AI 驱动的抽取/爬取/浏览器代理/网页搜索/站点映射，输出 JSON/CSV/Markdown 等格式。支持托管实例（免安装）与本地运行（uvx 或源码），凭据经环境变量或 HTTP 头传递。使用需具备 Oxylabs Web Scraper API 账号或 AI Studio API key，提供 1 周试用与 1000 免费 credits。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Oxylabs 官方维护的 Model Context Protocol 服务器，作为 AI 助手与�
 
 ## 能力要点
 
-- 10 个 MCP 工具：通用抓取、搜索/商品解析、AI 抽取、按提示词爬站与浏览器代理
-- JavaScript 无头浏览器渲染与 HTML 自动转 Markdown
-- 官方托管实例可免安装接入，或用 uvx 本地运行
-- 支持自托管 streamable-HTTP 传输，凭据按请求传递
+- 提供 universal_scraper 等 10 个 MCP 工具，含 JS 渲染与 geo 定向
+- AI Studio 工具支持 prompt 驱动的爬取、浏览器操作与站点映射
+- 支持托管实例与本地运行（uvx/源码），及 streamable-HTTP 自托管
+- HTML 自动转 Markdown、CAPTCHA 处理与 195+ 国家代理池
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端直接抓取并总结网页内容
-- 为 LLM 提供 Google/Amazon 等结构化数据源
-- 构建需要访问 JavaScript 重渲染页面的 AI 数据流水线
+- 让 Claude/Cursor 等 MCP 客户端抓取并总结网页内容
+- 以 prompt 驱动爬虫跨多页收集站点数据
+- 提取 Google 搜索与 Amazon 商品页的结构化数据
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L19: The Oxylabs MCP server provides a bridge between AI models and the web. It enables them to scrape any URL, render J
-> L21: It is built on the Model Context Protocol (MCP), the open standard for connecting AI assistants to external tools a
+> L29: The Oxylabs MCP server provides a bridge between AI models and the web. It enables them to scrape any URL, render J
+> L31: It is built on the Model Context Protocol (MCP), the open standard for connecting AI assistants to external tools a
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `39aae1c7c93d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e1a11c69ba59` · [字段定义](../../DATASET.md)*

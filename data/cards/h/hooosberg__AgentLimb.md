@@ -2,9 +2,9 @@
 
 ⭐ 95 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/hooosberg/AgentLimb) · [官网](https://agentlimb.com/) · 个人维护 · 中文 README
 
-**让 MCP AI 代理驱动真实 Chrome 的浏览器控制扩展**
+**让任意 MCP AI agent 驱动真实 Chrome 的浏览器控制扩展**
 
-由三部分组成的本地浏览器控制方案：Chrome MV3 扩展（侧面板、content 脚本、service worker）、本地 MCP host（stdio MCP 服务器 + 127.0.0.1 HTTP/SSE 桥接）和复制授权提示。任何 MCP 客户端通过复制连接提示在 30 分钟窗口内完成首次授权，无确认页面与配对码。提供 16 个工具（标签页、导航、表单、javascript_eval、截图、network/console 读取、browser_batch 等），支持最多 6 个 host 并存、多浏览器/多 profile 路由、后台标签页操作与任务锁串行执行。零 npm 依赖，仅用 Node 内置模块。
+由 Chrome 扩展与本地 MCP host 组成的浏览器控制层：agent 通过 stdio MCP 经本地 HTTP/SSE 桥接与扩展通信，扩展以 CDP 持久调试会话操作页面。首次授权方式是复制一段连接提示词，30 分钟窗口内第一个连接的 AI 自动被信任，无需确认页与配对码。提供 16 个浏览器工具（含批量提交 20 个动作的 browser_batch），支持多 Chrome 配置文件路由、后台标签页操作、每客户端独立信任与单控制器串行执行。全部本地运行，零 npm 依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 16 个浏览器控制工具，browser_batch 单次最多提交 20 个动作
-- SSE 长连接推送 + 持久化 debugger attach，支持后台标签页操作
-- 多浏览器/多 profile 路由，工具可选 browser 参数并自动消歧
-- 30 分钟 intake 窗口授权机制，按客户端分别保存信任
+- 16 个浏览器控制工具，browser_batch 单次提交最多 20 个动作
+- 复制提示词即完成首次授权，30 分钟窗口内首个连接的 AI 自动信任
+- 多 Chrome 配置文件自动识别与 browser 参数路由
+- SSE 长连接推送 + 持久 CDP 会话，后台标签页可操作
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端代我操作真实浏览器页面
-- 多账号场景下让 AI 在多个 Chrome profile 间路由执行任务
-- 本地环境下自动化网页表单填写与页面信息读取
+- 让 Claude Code、Codex、Cursor 等 MCP 客户端操作我本地的 Chrome
+- 多账号场景下让 AI 按配置文件分别操作不同浏览器
+- 自动化网页表单填写与页面信息读取
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L12: A universal browser-control extension: it gives any MCP-capable agent hands, so it can drive your Chrome.
-> L59: ┌─────────────┐  stdio MCP   ┌──────────────────────┐  SSE (push)  ┌─────────────────────┐
-> L74: |Local host|`host/` `bin/`|MCP stdio server + local HTTP/SSE bridge|
+> L67: Three roles, zero dependencies (Node built-ins and plain JS only — no npm packages):
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d50c292fe076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9c6825f00717` · [字段定义](../../DATASET.md)*

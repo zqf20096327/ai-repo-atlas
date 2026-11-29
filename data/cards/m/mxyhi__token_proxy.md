@@ -2,9 +2,9 @@
 
 ⭐ 94 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
-**本地 AI API 网关：统一池化多订阅账号供各 agent 使用**
+**本地 AI API 网关：聚合各订阅/密钥供所有 agent 共用**
 
-基于 yetone/magpie 的分支项目，在本地运行 API 网关，把用户付费的 Claude、ChatGPT、Copilot、Gemini、Grok 等订阅账号与 API key 汇入统一池，供 70 多个 AI agent 工具使用；网关监听 127.0.0.1:9208，支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议互转（含流式、工具调用）。提供基于配额的故障切换与五种路由组策略、订阅账号发现、可选的本地隐私掩码（规则+本地模型）、token 用量 SQLite 计数。提供 macOS/Windows/Linux 安装包，预发布版未做 Apple 签名/公证。
+基于 yetone/magpie 的本地网关应用，将用户已付费的各家订阅与 API key 汇入单一本地网关（127.0.0.1:9208），供 Claude Code、Codex 等 agent 共用；网关在 OpenAI Chat/Responses、Anthropic Messages、Gemini 格式间转换，支持流式、工具调用与推理。提供配额耗尽后的多账户/多模型故障转移（5 种路由模式）、隐私脱敏（本机掩码并在回复中还原）、SQLite 记账、插件系统。提供 macOS/Windows/Linux 安装包，Linux 需 GTK 3 与 WebKitGTK；预发布包未签名公证。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 本地网关支持四种 API 协议互转（含流式、工具调用、reasoning）
-- 路由组五种模式（smart/order/rotate/usage/pace）实现配额故障切换
-- 本地隐私掩码：规则+1.6GB 本地模型识别敏感值，出机前替换、回包还原
-- 一键为 Claude Code / Codex 等 agent 改写配置切换模型
+- 本地网关统一转换 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种 API 格式
+- 路由组 5 种模式（smart/order/rotate/usage/pace）与意图路由
+- 本机隐私脱敏：规则加本地模型（1.6GB，CPU），占位符在回复中还原
+- CLI 与 GUI 双形态，token-proxy provider/claude/codex/plugin 子命令
 
 ## 适用场景
 
-- 多个付费订阅账号打通给所有 agent 使用，配额耗尽自动切换
-- 在 Claude Code 上使用 ChatGPT 订阅、在 Codex 上使用 Claude 订阅
-- 把密钥等敏感信息在本地掩码后再发给厂商
-- 同一 agent 在多模型/多 provider 间切换而无需手改配置
+- 把多个已付费订阅池化，任意 agent 均可调用
+- 某一订阅配额耗尽时自动切换到下一账户或模型
+- 发送前在本机掩码密钥、密码等敏感值
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L43: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L93: The gateway at `127.0.0.1:9208` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
+> L95:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:9208, which routes them thr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `64b13285a043` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9509000376f1` · [字段定义](../../DATASET.md)*

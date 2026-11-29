@@ -2,35 +2,35 @@
 
 ⭐ 76 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/genieincodebottle/aiml-companion) · [官网](https://aimlcompanion.ai) · 个人维护
 
-**AI/ML 交互式学习平台及 24 个端到端配套项目仓库**
+**AI/ML 学习平台的教学项目集：33 个端到端项目配套在线课程**
 
-AI-ML Companion 是通过实时动画可视化和浏览器内可运行 Python 代码教授 AI/ML 的交互式学习平台：28 条学习路径、400+ 模块，覆盖数学基础到深度学习、LLM、Agentic AI、MLOps 与云端 GenAI，提供英/印地/西三语讲解与 PWA 离线安装。本仓库收录 24 个端到端配套项目，从经典 ML、CV 到多 Agent 系统与生产 LLM，多数按行业最佳实践结构组织，含大量测试与交互式讲解。免费层含 8 条完整路径，Premium 解锁全部内容。
+AI-ML Companion 平台的开源项目伴随仓库：收录 33 个端到端项目，覆盖经典 ML、计算机视觉、深度学习、RAG、多智能体系统、推理工程、MLOps 与数据工程，每个项目标注技术栈、难度与平台对应课程模块。平台侧提供 32 条 track、500+ 模块的交互式可视化教学，浏览器内可运行 Python，含测验与进度跟踪，三语旁白，提供免费层（8 条完整 track）与 Premium 付费层解锁全部目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 28 条路径、400+ 模块，实时可视化加浏览器内可运行 Python
-- 24 个端到端项目，覆盖经典 ML、CV、DL、LLM、多 Agent、MLOps、数据工程
-- 英/印地/西班牙语三语讲解，技术术语保留英文
-- PWA 形式，手机与桌面可安装、可离线使用
+- 33 个端到端项目覆盖 ML/CV/DL/LLM/Agent/MLOps/数据工程
+- 配套平台提供 32 tracks、500+ 模块与实时动画可视化
+- 浏览器内可运行 Python、测验与进度跟踪，PWA 支持离线
+- 免费层含 8 条完整 track，Premium 解锁全部内容
 
 ## 适用场景
 
-- 初学者以直觉优先的方式入门 AI/ML
-- 工程师转向 ML/MLOps/LLM/Agentic AI 岗位时系统学习
-- 准备 AI/ML 面试时查阅 Interview Q&A 路径
-- 跟随 24 个项目练习从建模到部署的完整流程
+- 从零建立 ML/LLM 直觉的入门学习
+- 工程师转型 ML/MLOps/LLM/Agent 方向的实践项目
+- 准备 AI/ML 岗位面试
+- 按行业最佳实践结构搭建 RAG 或多智能体示例系统
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ AI-ML Companion 是通过实时动画可视化和浏览器内可运行 Python �
 
 ## 证据(README 行号)
 
-> L16: These 24 projects are the hands-on companion to **AI-ML Companion**, an interactive platform for learning AI and ma
-> L18: - **28 tracks, 400+ modules** from Python and math foundations to deep learning, LLMs, agentic AI, MLOps, and cloud
+> L18: These 33 projects are the hands-on companion to **AI-ML Companion**, an interactive platform for learning AI and ma
+> L41: ## Projects
+> L84: All 11 agentic projects, what each one teaches and a suggested order: projects/agentic-ai/README.md.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b401e4e12aae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `9d9671539460` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **自托管的 A股/港股/美股 AI 盯盘与持仓分析工具**
 
-自托管的股票监控应用：管理多券商账户持仓与盈亏，通过 TradingAgents 多智能体流程（技术/情绪/新闻/基本面四个分析师角色、多空辩论、风险评审、PM 决策）对持仓做深度研究，并按交易日历执行盘前/盘中/收盘的定时 agent 工作流。支持 AI 打分的候选机会、组合条件价格提醒、基于信号与 T+1/T+2 结算规则的模拟交易，报告可推送至 Telegram/企业微信/钉钉/飞书/Bark/webhook。通过 Docker 部署，模型服务由用户自配 OpenAI 兼容接口或本地 Ollama。
+以 Docker 部署的自托管股票监控平台，覆盖中国大陆、香港和美国市场的股票与上市 ETF。核心机制：基于 TradingAgents 的多角色深度分析（分析师、多空辩论、风险审查、投资经理决策），支持按交易日历调度的盘前/盘中/收盘定时 Agent、组合条件价格提醒、模拟交易与权益曲线跟踪，结果可通过 Telegram、企业微信、钉钉、飞书、Bark 或 webhook 推送。可配置 OpenAI 兼容服务或经 Ollama 使用本地模型。限制：ETF 深度分析不提供持仓、费率等结构化数据；模拟交易未建模 ETF 的 T+0 例外与费率表。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TradingAgents 九智能体深度研究：多空辩论、风险评审、PM 决策备忘录
-- 按市场日历执行的盘前/盘中/收盘定时 agent 工作流
-- 组合条件价格提醒（AND/OR 逻辑、冷却、每日上限、到期）
-- 模拟交易含 A股 T+1、港股 T+2 等结算规则与现金账户模型
+- 九个 Agent 的 TradingAgents 研究流程：多空辩论、风险审查与 PM 决策备忘录
+- 盘前/盘中/收盘定时 Agent，内置 2026 年市场日历并过滤非交易日
+- 价格提醒支持 AND/OR 组合条件、冷却、每日限额与多通知渠道
+- 模拟交易含 T+1/T+2 结算规则与市场本地时钟处理
 
 ## 适用场景
 
-- 让 AI agent 团队定时分析我的持仓并给出决策备忘录
-- 设置多条件组合的价格提醒并推送到企业微信/Telegram
-- 在真实下单前用模拟盘跟踪信号表现
-- 自托管部署，用自己的模型额度跑盯盘分析
+- 自托管盯盘多账户持仓并获取 AI 深度分析
+- 设置多条件价格提醒并通过即时通讯工具接收推送
+- 用模拟交易跟踪策略的权益曲线和绩效
 
 ## 场景标签
 
-`多智能体` `金融量化` · 领域:Agent 开发
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Monitor A-shares, Hong Kong, and U.S. stocks, manage your portfolios, and research ideas with TradingAgents. Self-h
 > L25: > 🧠 **Start from a portfolio holding → let a nine-agent TradingAgents research team analyze it → follow the bull/be
-> L60: |**Scheduled agents**|Run pre-market, intraday, and closing workflows on eligible exchange trading days using your 
+> L62: |**AI research**|Follow technical, sentiment, news, and fundamentals analysis through debate, risk review, and a po
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `71c07f83eeb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2571e0213857` · [字段定义](../../DATASET.md)*

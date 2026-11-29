@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/neondatabase/examples) · [官网](https://fuzzy-semantic-search-nextjs-theta.vercel.app) · 组织维护
 
-**Neon 云 Postgres 的集成示例与起步工程合集**
+**Neon 数据库的集成示例与 starter 项目合集**
 
-Neon 官方维护的示例仓库：每个子目录是独立可运行示例，克隆后配置 DATABASE_URL 即可运行。收录 Next.js + Drizzle 起步模板、基于 pgvector 的 RAG/语义检索/混合检索/聊天机器人启动器、部署于 Neon Functions 的 Discord/Telegram/WhatsApp 机器人示例，以及 neon functions new 脚手架所用模板。面向使用 Neon（基于 Lakebase Postgres 的云后端原语集，支持存储计算分离、空闲缩容至零与数据库分支）的开发者。
+Neon 官方示例仓库，每个子目录是自包含项目：克隆后配置 DATABASE_URL 即可运行。内容覆盖 Next.js+Drizzle 脚手架、基于 pgvector 的 RAG/语义检索/混合检索/聊天机器人 starter、托管于 Neon Functions 的 Discord/Telegram/WhatsApp 机器人、结合向量与 BM25 全文检索的文档 CRUD API，以及 `neon functions new` 的模板 registry。面向使用 Neon（Databricks 旗下 Lakebase Postgres 云服务）的开发者与 agent 平台。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Neon 官方维护的示例仓库：每个子目录是独立可运行示例，克
 
 ## 能力要点
 
+- 提供 RAG、语义检索、混合检索与聊天机器人 starter（pgvector）
 - 每个子目录为自包含示例，配置 DATABASE_URL 即可运行
-- 含 pgvector 上的 RAG/语义检索/混合检索/聊天机器人启动器
-- 涵盖 Next.js、Discord/Telegram/WhatsApp 机器人等场景
-- 包含 neon functions new 脚手架模板源
+- 含 Discord/Telegram/WhatsApp 机器人示例（Neon Functions 托管）
+- registry 目录提供脚手架模板来源
 
 ## 适用场景
 
-- 为我的应用找一个 Neon 集成起步模板
-- 在 Neon 上快速搭建 pgvector RAG 或语义检索原型
-- 参考官方示例学习 Neon Functions 与数据库分支用法
+- 在 Neon 上快速搭建 RAG 或向量检索应用原型
+- 用 starter 项目在 Neon Functions 上部署聊天机器人
+- 为开发/预览环境搭建 Neon 数据库脚手架
 
 ## 场景标签
 
-`RAG` `语义搜索` `聊天机器人` · 领域:对话与助手
+`代码生成` `聊天机器人` `RAG` `语义搜索` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5b30d1109f7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `daa546593165` · [字段定义](../../DATASET.md)*

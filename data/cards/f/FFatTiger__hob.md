@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FFatTiger/hob) · 个人维护 · 中文 README
 
-**自托管个人 AI 助手：后台任务、多助理协作、行动前确认**
+**自托管个人助手：后台任务执行、多助手协作、行动前确认**
 
-运行在自己机器或服务器上的单用户个人助手（Node.js 22+）。主助理可创建多个分工助理，各自带规则、技能与定时任务；长任务转为后台 job 并以卡片展示实时日志，助理间可用委托卡协作，可组成团队群组处理话题。规则机制决定哪些操作需用户确认，确认可存为新规则。完成的工作可沉淀为版本化技能。支持插件市场（MCP 工具与 provider 插件）、知识库、网页搜索、本地密码库、云端桌面、移动端 PWA。中英文界面，数据集中于 HOB_HOME 目录。
+单用户自托管的个人助手应用：主助手处理即时请求，长任务转为后台 job 并以 job card 展示实时过程；请求按职责转交给专属助手并以 delegation card 追踪；全局与助手级规则决定哪些动作需人工确认，确认后可固化为规则。支持助手群组协作、带前置检查脚本的时间调度、插件市场（GitHub/Cloudflare/Gmail/IMAP 等 MCP 工具与 provider 插件）、知识库、记忆、本地密码库与可选云桌面。单 Node 进程运行，数据集中于 HOB_HOME 目录。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多助理分工与委托，可组成团队群组协作处理话题
-- 全局与助理级规则控制哪些操作需人工确认，确认可固化为规则
-- 后台任务以 job 卡展示实时日志，可中途追加指令或停止
-- 插件市场含 MCP 自定义插件与社区 provider 插件，兼容 OpenCode 插件
+- 后台 job 卡片实时展示执行过程，可中途追加指令或停止
+- 规则驱动的确认机制：批准的动作可保存为规则免重复询问
+- 插件市场支持 MCP 服务器作为自定义插件接入
+- 完成的做法可固化为带版本管理的技能供后续复用
 
 ## 适用场景
 
-- 把重复性工作交给后台任务自动执行，敏感操作前人工确认
-- 让多个专职助理组成团队分工完成一个项目
-- 绑定知识库并让助理回答时引用来源
-- 在手机浏览器/PWA 上随时查看任务进度并回复助理提问
+- 把重复性工作交给后台任务并随时查看进度
+- 按自己的审批规则控制助手哪些操作需要确认
+- 将多个助手组成团队分工处理较大任务
+- 用自带密码库安全地让助手代为登录网站
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L5: A self-hosted personal assistant. Tell it what you need: it handles small things on the spot,
 > L21: - **You talk to assistants.** Each assistant has its own duties, rules, skills and schedules. It handles small requ
-> L55: - **Models**: built-in providers such as Anthropic, OpenAI, Google, DeepSeek and OpenRouter only need an API key; a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `95295190d8a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `89c6807bdb89` · [字段定义](../../DATASET.md)*

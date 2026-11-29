@@ -1,10 +1,10 @@
 # vbcherepanov/total-agent-memory
 
-⭐ 78 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vbcherepanov/total-agent-memory) · [官网](https://totalmemory.dev) · 个人维护 · 中文 README
 
-**面向 AI 编程代理的本地持久记忆 MCP 服务器**
+**为 AI 编程 agent 提供本地持久记忆的 MCP 服务器**
 
-开源记忆服务器，通过 MCP 为 Claude Code、Codex CLI、Cursor 等编程代理提供跨会话的本地持久记忆，存储决策、修复、事实与错误并在后续会话中检索。每个存储是一个基于 SQLite 的目录，检索融合 BM25 全文、本地稠密向量、模糊匹配与知识图（倒数排序融合），事实可带有效期。默认配置在写入与搜索时不调用 LLM，结果可离线复现。面向日常使用编程代理的开发者与需要可本地运行的记忆基线的研究者，也可作为团队服务器运行。提供 79 个 MCP 工具与仪表盘。
+TAM 是面向 AI 编程 agent 的开源记忆服务器：在本地 SQLite 上存储决策、方案、事实、错误与会话摘要，通过 MCP 提供给 Claude Code、Codex CLI、Cursor 等任意 MCP 客户端使用，无需改代码。检索融合 BM25、本地嵌入、模糊匹配与知识图谱，经本地交叉编码器重排；默认配置写入和检索均不调用 LLM，可离线复现。事实可带有效期并可被新值取代。面向日常使用编程 agent 的开发者和需要本地可检视记忆基线的研究者，也可作为带角色与审计的团队服务器运行。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- BM25+本地稠密向量+模糊匹配+知识图的倒数排序融合检索
-- 默认配置写入与搜索均不调用 LLM，结果确定性可复现
-- 事实支持有效期，新值可退休旧值（kg_add_fact / kg_at）
-- 可作团队服务器：个人/部门/公司分区、角色、审计跟踪
+- 74 个 MCP 工具，本地检索融合 BM25/嵌入/知识图谱并交叉编码器重排
+- 默认路径不调用 LLM，检索可离线测量与复现
+- 事实带有效期（kg_add_fact/kg_at），新值可取代旧值
+- 多种安装渠道：PyPI、Docker、npx 连接器、Claude Code 插件
 
 ## 适用场景
 
-- 让编程代理在后续会话中记住项目决策与约定
-- 本地运行、可检查可修改的记忆检索研究基线
-- 团队共享记忆并按角色与作者管理、留审计记录
+- 让编程 agent 跨会话记住技术决策与项目约定
+- 新会话直接查询此前的方案与错误修复记录
+- 团队共享记忆：个人/部门/公司分区与审计
+- 本地可复现的记忆基线用于研究评测
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: through the Model Context Protocol (MCP), so
-> L21: Each store is one directory built around a SQLite database. Recall combines
+> L16: total-agent-memory (TAM) is an open-source memory server for AI coding agents.
+> L20: through the Model Context Protocol (MCP), so
+> L21: any MCP client can use it without code changes.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `669f2bfe2a73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5837d8792bf2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
 
-**为 TypeScript 开发者统一各沙箱云的代码执行 API**
+**为服务端 TypeScript 提供统一沙箱 API，覆盖多个云提供商**
 
-面向服务端 TypeScript 的沙箱抽象层 SDK：用同一套 API 在 15 个云沙箱提供方（E2B、Daytona、Vercel Sandbox、Upstash Box、Railway 等）、本地 Docker 或进程内实现上创建沙箱、运行命令、读写文件、启动开发服务器并获取预览 URL，切换提供方只需更换一个 import。提供 sandboxTools 将沙箱暴露为 agent 可调用的工具（run/读写文件/后台进程），适配 AI SDK、Mastra、OpenAI Agents SDK 等框架，注册的密钥不会传给模型。需 Node.js 22+ 或 Bun 1.3+，不支持 edge 运行时；部分提供方需额外安装其官方 SDK 作为可选 peer。MIT 许可，标注 EARLY_ACCESS。
+Sandbox SDK 为服务端 TypeScript 提供单一 API 来创建沙箱、运行命令、读写编辑文件、启动开发服务器并获取预览 URL。同一代码可运行在 15 个云提供商（E2B、Daytona、Vercel Sandbox、Upstash Box、Railway 等）、本地 Docker 或 Node.js 进程内的 agentOS 上，切换提供商只需更改一处 import。提供 sandboxTools 将沙箱转为 agent 可调用的工具，支持 AI SDK、Mastra、OpenAI Agents SDK 等框架。需 Node.js 22+ 或 Bun 1.3+，不支持 edge 运行时；pause/snapshot 仅在支持的提供商上可用。README 标注处于早期访问阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一套 API 覆盖 15 个云沙箱提供方，切换只需改一个 import
-- sandboxTools 将沙箱转为 agent 工具，密钥不传给模型
-- 支持 pause/resume/snapshot、按 key 复用沙箱、await using 自动清理
-- 提供 Provider 接口与 runConformance 测试工具以接入自定义提供方
+- 一个 API 支持 15 个云提供商，切换仅需改一处 import
+- sandboxTools 将沙箱转为 agent 工具，注册的密钥不会到达模型
+- 提供 memory() 进程内假沙箱用于测试，无需账号和 Docker
+- 提供 Provider 接口与 runConformance 测试工具以接入自定义提供商
 
 ## 适用场景
 
-- 为 AI agent 提供可运行命令和编辑文件的隔离沙箱
-- 在多个沙箱云之间迁移而不重写业务代码
-- 在本地 Docker 中运行不信任代码并锁定权限
-- 为多用户应用按用户 key 维持各自的持久沙箱
+- 为 AI agent 提供命令执行、文件编辑与预览服务的沙箱环境
+- 在多个云沙箱提供商之间切换而无需重写代码
+- 在本地 Docker 中运行沙箱代码以便开发测试
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `894b2fab09b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `0568e9f011c2` · [字段定义](../../DATASET.md)*

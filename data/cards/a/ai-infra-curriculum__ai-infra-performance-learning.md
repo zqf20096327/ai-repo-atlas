@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-performance-learning) · 组织维护
 
-**AI/ML 性能工程师课程仓库：GPU 优化与推理加速方向**
+**面向资深工程师的 AI/ML 性能优化学习课程（8 模块 3 项目）**
 
-AI Career Curriculum 生态下的免费开源课程仓库，面向资深 AI 基础设施工程师、ML 平台工程师与转向 AI 负载的性能工程师。内容为 8 个模块（200-250 小时）的学习路径，覆盖 GPU 架构与 CUDA 编程、Nsight/PyTorch Profiler 性能分析、量化/剪枝/蒸馏/TensorRT 模型压缩、Flash Attention 自定义 CUDA kernel、分布式推理与生产部署。含 3 个规划中的项目（仓库尚未建立脚手架）。学习需自备 NVIDIA GPU、CUDA Toolkit 12.0+ 等环境。
+开源 AI 职业课程体系中的性能工程专项轨道：将资深 AI 基础设施工程师培养为 AI/ML 性能工程师。内容覆盖 GPU 架构与 CUDA 编程、NVIDIA Nsight 性能剖析、量化/剪枝/蒸馏/TensorRT 模型压缩、Flash Attention 等 Transformer 内核优化、张量并行的分布式推理，以及含 continuous batching 与 PagedAttention 的 LLM serving 部署。总计 200-250 小时、8 个模块与 3 个项目；三个项目仓库尚未搭建，标注为 planned。要求 Python/PyTorch 经验、CUDA Toolkit 与 NVIDIA GPU 环境。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ AI Career Curriculum 生态下的免费开源课程仓库，面向资深 AI 基�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 模块课程，估计 200-250 小时，含测验与 3 次实践考试
-- 覆盖 CUDA 编程、Nsight 性能分析、模型压缩、分布式推理与 LLM serving
-- 3 个项目（压缩流水线/自定义 CUDA kernel/高性能推理系统）均为 planned 状态，仓库未建立
-- 每个模块可独立运行
+- 8 模块学习路径：GPU 基础、CUDA 编程、性能剖析、模型压缩、分布式推理等
+- 3 个实践项目：模型压缩流水线、Transformer 自定义 CUDA 内核、高性能 LLM 推理系统
+- 给出硬件与软件前置要求（NVIDIA GPU、CUDA Toolkit 12.0+、PyTorch 2.1+ 等）
+- 附精选阅读清单与按模块组织的独立可运行课程内容
 
 ## 适用场景
 
-- 系统学习 GPU 优化与 CUDA 编程成为 AI/ML 性能工程师
-- 在职基础设施工程师转向推理性能优化方向
-- 按模块自学 LLM serving 的 continuous batching 与 PagedAttention 技术
+- 系统学习 GPU/CUDA 优化并转向 AI/ML 性能工程方向
+- 为生产环境准备模型压缩与推理加速方案
+- 设计大规模 LLM serving 系统的参考学习路径
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L7: > **Specialized Track**: Performance Engineering & Optimization for AI/ML Systems
 > L19: This learning repository is designed to transform senior AI infrastructure engineers into specialized **AI/ML Perfo
 > L81: - **Total Duration**: 200-250 hours (10-12 weeks full-time, 20-25 weeks part-time)
-> L277: 📁 Project 1 — _planned (project repo not yet scaffolded; see modules 03-05 for the underlying techniques)_
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `11ad75b489a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9e2ac51354d6` · [字段定义](../../DATASET.md)*

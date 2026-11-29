@@ -2,45 +2,44 @@
 
 ⭐ 88 · Kotlin · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/dengxuezhao/TypeFree) · 个人维护 · 中文 README
 
-**Android 原生 AI 语音输入法与全局悬浮胶囊（BYOK 多引擎）**
+**Android 端 AI 语音 + Rime 码表双引擎开源输入法**
 
-纯 Kotlin + Jetpack Compose + Material 3 构建的开源 Android 输入法：语音识别与 AI 润色/帮写/改写/快译组成两阶段管线，凭证由用户自带（Google Gemini、阿里云百炼、火山豆包、硅基流动、DeepSeek、Groq 或自定义 OpenAI 兼容网关），支持本地 whisper.cpp + Ollama 全离线组合。另集成原生 librime 1.17.0 引擎与雾凇拼音等三种方案、智能剪贴板实体提取与大爆炸拆词、端侧隐私脱敏与读屏多模态帮回（Android 11+ 无障碍截屏）。要求 Android 8.0+，提供预编译 APK，也可源码编译。
+基于 Kotlin/Compose 与 C++ librime 1.17.0 构建的 Android 原生输入法，打字侧提供 26 键三向手势、9 键拼音、6 种双拼、五笔 86/虎码/键道等码表导入与智能英文滑行输入；AI 侧支持 sherpa-onnx 端侧离线语音与 llama.cpp 本地 Qwen 0.8B 净写，或用户自备 API Key（BYOK）直连多家云端语音与 LLM 服务。采用 Open-Core 模式：GPL-3.0 开源核心，另提供含 Pro 付费席位激活的官方完整版 APK。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 两阶段管线：流式 ASR 识别 + LLM 润色，流式边说边上屏
-- BYOK 多服务商凭证保险箱，支持局域网 whisper.cpp + Ollama 全离线
-- 原生 librime 1.17.0（arm64-v8a）集成雾凇拼音/小鹤双拼/小鹤音形
-- 端侧敏感信息正则脱敏、读屏截屏用完即焚零落盘
+- 内置 librime 引擎与雾凇拼音，支持 .zip 方案包与预编译二进制双轨导入
+- sherpa-onnx 离线语音 + llama.cpp 本地 Qwen 0.8B，零 Key 断网可用
+- BYOK 直连 Gemini Live / DeepSeek / 阿里云百炼 / 豆包 / OpenAI / 本地 Ollama
+- 端侧隐私脱敏引擎 LocalPiiRedactor 与无痕/敏感界面熔断
 
 ## 适用场景
 
-- 用语音在任意 App 输入并自动去口癖润色
-- 微信/QQ 等聊天场景按屏幕上下文让 AI 起草回复
-- 自带 API Key 或局域网本地模型，替代订阅制语音输入服务
-- 在手机上使用雾凇拼音等 Rime 方案打字
+- 需要五笔、双拼、音形等高效码表的 Android 用户
+- 想让语音听写与帮写数据不出设备
+- 用自有 API Key 在键盘内直接问 AI 与润色文本
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5:  受现代极简声波美学启发，纯原生 Kotlin + Jetpack Compose + Material 3 构建的开源 Android AI 语音键盘与全局悬浮胶囊。
-> L6:  全面践行 BYOK (Bring Your Own Key) 与私有化部署理念，零订阅门槛、零第三方隐私采集，让自然语音输入与智能改写回归纯粹自由。
-> L94:  - **第 1 层 · 服务商凭证保险箱 (`Provider Vault`)**：点击对应厂商（Google Gemini、阿里云百炼、火山引擎、硅基流动、DeepSeek 或自定义 OpenAI 兼容网关），填入 API K
+> L7:  Android 原生「智能英文 / librime 中文码表全键盘 + 端侧离线 / BYOK AI 语音与创作」双引擎输入法
+> L33: - **想打字时**：原生 C++ `librime 1.17.0`（含 `librime-lua`）+ 26 键三向手势 / 9 键拼音（T9）+ **智能英文 QWERTY（滑行输入、自动纠错、下一词预测）** + 中英混输与
+> L34: - **想说话或求助 AI 时**：既可**零 Key 纯端侧离线运行**（`sherpa-onnx` 离线语音 + `llama.cpp` 本地 Qwen 0.8B 净写/基础改写），也可用你自己的 API Key 直连 Gem
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1bc38067ccc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1912da3966a9` · [字段定义](../../DATASET.md)*

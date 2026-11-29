@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/rajtilakjee/keepyourmouthshut) · 个人维护
 
-**面向开发者的 AI 播客生成应用：输入主题产出脚本与配音**
+**面向开发者的 AI 生成播客脚本与配音应用**
 
-基于 Flask 的开源播客生成应用：终端用户提交若干输入后，应用调用 LLM 生成播客脚本，再经 TTS 引擎产出语音配音文件，附带 Pixabay 免版税背景音乐，无需专业录音设备。默认 LLM 为 llmOS（Mistral-7B），默认 TTS 为 edge-tts（en-GB-SoniaNeural），本 fork 另加入 60db 作为 TTS/LLM/STT 的可选 peer 提供方，通过 .env 开关切换。本地运行需安装 FFMPEG、配置 llmOS API key 并以 pip 安装依赖后启动 Flask 应用。
+开源应用：用户输入素材后，自动生成播客脚本并合成音频配音文件，另配背景音乐输出完整剧集。后端为 Python/FastAPI，前端为 Next.js，默认 LLM 走 llmOS（Mistral-7B），默认 TTS 用 edge-tts。本 fork 增加 60db 作为 TTS/LLM/STT 的可选对等 provider，通过环境变量独立切换、可混合使用。本地安装需克隆仓库，依赖 FFMPEG、uv、Node.js 及 llmOS API key。GPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 根据用户输入生成播客脚本与语音配音文件
-- 默认 llmOS（Mistral-7B）+ edge-tts 流水线
-- 60db 可选 peer 提供方，覆盖 TTS/LLM/STT，开关独立可混用
-- 内置 Pixabay 免版税背景音乐，可部署到 AWS/Zappa
+- 根据用户输入生成播客脚本与音频配音
+- 默认 edge-tts（en-GB-SoniaNeural）+ llmOS（Mistral-7B）
+- 60db 作为可切换的 TTS/LLM/STT peer provider（含同步/流式/WebSocket）
+- FastAPI 后端 + Next.js 前端，输出 zip 下载
 
 ## 适用场景
 
-- 无录音设备的情况下生成完整播客节目
-- 开发者以本地 Flask 应用方式运行并自定义 LLM/TTS 提供方
-- 将播客生成流程部署为 AWS 服务或 Serverless 函数
+- 无需录音设备即可制作整集播客节目
+- 切换或混用不同 TTS/LLM 服务商生成配音
+- 本地部署播客生成流水线做二次开发
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: KeepYourMouthShut is an AI-assisted open-source app that provides a 360-degree podcast solution 🎙️ It has a develope
-> L38: - llmOS — default LLM (Mistral-7B)
-> L39: - edge-tts — default TTS (`en-GB-SoniaNeural`)
+> L39: - llmOS — default LLM (Mistral-7B)
+> L40: - edge-tts — default TTS (`en-GB-SoniaNeural`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `85fb7b935b1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `de66de1bda02` · [字段定义](../../DATASET.md)*

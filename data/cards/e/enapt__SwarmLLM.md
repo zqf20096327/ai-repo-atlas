@@ -2,35 +2,35 @@
 
 ⭐ 94 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**在自己电脑上运行本地 AI 聊天模型，并可多机协作运行大模型**
+**让普通电脑本地跑开源聊天模型，并可联网组队运行大模型**
 
-基于 Rust（1.90+）的免费开源应用：在本地以聊天界面运行开源模型（来自 Meta、Google、Alibaba、Mistral 等），模型以层为单位切分，多台计算机经互联网接力协作运行单机放不下的大模型；无中心服务器，节点通过 libp2p 相互发现，模型分片到达时校验。提供 OpenAI 与 Anthropic 兼容 API，可接入 Claude Code、Home Assistant 等工具。以预编译二进制、.deb/.rpm 包与 Docker 镜像分发，应用自动更新，落后两个以上版本会被断开 swarm。
+Rust 编写的免费开源应用：在本机运行开源模型（Llama、Qwen 等）提供 ChatGPT 式聊天界面，并把模型按层切分、由多台互联网上的计算机接力执行（分布式推理）。提供 OpenAI/Anthropic 兼容 API，可接入 Claude Code、Home Assistant 等现有工具；无账户、无订阅、无加密货币。提供 Windows/macOS/Linux 安装包、deb/rpm 与 Docker 镜像，自动更新，不支持 Intel 芯片 Mac，公共群集下隐私仅有部分保障。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 模型按层切分多机接力推理，27B–70B 模型可跨机运行
-- OpenAI 与 Anthropic 兼容 API
-- 无账户、无订阅、无加密货币激励，应用自动更新
-- 支持 21 种语言界面与 Private Mode 本地隔离
+- 将模型按层切分，多台机器经互联网接力推理，可运行 27B–70B 级模型
+- 提供 OpenAI- 与 Anthropic- 兼容 API
+- 模型分片下载与到达时校验，无中心服务器（libp2p）
+- 21 种语言界面，提供 Docker/deb/rpm 与自动更新
 
 ## 适用场景
 
-- 离线/本地跑私有聊天助手，对话不出本机
-- 给 Claude Code、Continue 等编码工具配本地模型免按 token 计费
-- 家庭/办公室多台设备组网共享大模型
-- 让闲置旧电脑加入 swarm 提供算力
+- 在本地跑一个对话不留出行的私人助手
+- 给 Claude Code/Cline 等编码工具接一个无按 token 计费的本地模型
+- 把家里或办公室几台电脑组成一组跑单机装不下的大模型
+- 让闲置旧电脑加入群集供他人使用
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L114:  or Anthropic's API — chat apps, agent frameworks, Home Assistant, OpenClaw —
+> L12: SwarmLLM is a free app that gives you a ChatGPT-style assistant running on
+> L14: Mistral and others. When a model is too big for one machine, computers running
 > L128: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
-> L139: - **No central server.** Computers find each other on their own, even behind
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `713da18a53ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fcd075f082ff` · [字段定义](../../DATASET.md)*

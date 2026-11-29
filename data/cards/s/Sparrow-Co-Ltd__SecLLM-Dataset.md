@@ -1,10 +1,10 @@
 # Sparrow-Co-Ltd/SecLLM-Dataset
 
-⭐ 74 · Python · CC-BY-4.0 · 推送 2026-11-23 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护
+⭐ 74 · Python · CC-BY-4.0 · 推送 2026-11-23 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
 
-**SAST 产出的安全漏洞数据集：供 LLM 训练检测/解释/修补漏洞**
+**面向 LLM 训练的安全漏洞检测/修复静态分析数据集**
 
-由 Sparrow Co., Ltd. 维护的静态分析安全漏洞数据集：从真实开源代码中用 Sparrow SAST 检出漏洞，以 JSON Lines 记录，每条含完整源文件、漏洞行号、韩/英双语类型描述与安全/危险示例、source→branch→sink 污点流，以及经 SAST 复验的修复补丁。覆盖 Java/JavaScript/TypeScript/Python/Go/C++/C 七种语言共 15,042 条核心记录，另有 1,231 条无补丁测试记录；社区层接受 Semgrep/CodeQL 等第三方工具贡献。提供 validate.py 脚本校验 schema 与统计，仅依赖 Python 标准库。
+由 SAST 工具（Sparrow）在真实开源代码上产生的漏洞发现构建的 JSON Lines 数据集，覆盖 Java、C/C++、Python、JavaScript/TypeScript、Go 七种语言。每条记录含完整源文件、漏洞行、韩/英双语漏洞类型描述、同类型危险/安全示例、污点流轨迹（source→branch→sink）及经复测确认的修复补丁；核心数据仅保留经至少两名 LLM 审查员标注为真阳性的发现，另设社区贡献数据层。仓库附带 schema 校验脚本与模型 SFT 训练代码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每条记录含完整源文件、污点流轨迹与经 SAST 复验的修复补丁
-- 7 种语言、共 15,042 条核心记录 + 1,231 条独立测试记录
-- 韩/英双语的漏洞类型描述与安全/危险代码示例
-- 提供仅依赖 Python 标准库的 schema 校验与统计脚本
+- 每条记录含完整源文件、污点流轨迹与经 SAST 复测确认的补丁
+- 韩/英双语漏洞类型描述与危险/安全示例
+- 核心数据仅保留经两名独立 LLM 审查员确认的真阳性发现
+- 附带 schema 校验脚本与模型 SFT 训练代码
 
 ## 适用场景
 
-- 训练/评测 LLM 做漏洞检测、解释生成与补丁生成
-- 研究 LLM 在程序修复任务上的推理路径学习
-- 用测试集（无公开补丁）做漏洞修补能力的盲评
+- 训练或评测模型做漏洞检测、解释生成与补丁生成
+- 构建基于污点流的推理路径学习数据
+- 按语言切分的测试集上对比不同模型修复能力
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`模型评测` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L8: > **A static-analysis-based dataset for training LLMs to detect, explain, and patch security vulnerabilities**
-> L10: SecLLM-Dataset collects security vulnerabilities that a static application security testing (SAST) tool
-> L11: found in real open-source code, packaged as JSON Lines for LLM training and evaluation.
+> L10: > **A static-analysis-based dataset for training LLMs to detect, explain, and patch security vulnerabilities**
+> L13: found in real open-source code, packaged as JSON Lines for LLM training and evaluation.
+> L54: Files are **JSON Lines**: one line is one vulnerability instance (a JSON object).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `5d02d57dbb11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `936d7d82d212` · [字段定义](../../DATASET.md)*

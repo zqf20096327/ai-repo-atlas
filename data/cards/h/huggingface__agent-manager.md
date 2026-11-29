@@ -2,9 +2,9 @@
 
 ⭐ 77 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/huggingface/agent-manager) · 组织维护
 
-**在浏览器中集中管理多个 AI 编程 CLI 会话的私有工作区**
+**在私有云端集中管理多个 AI 编码 CLI 会话的工作台**
 
-部署在 Hugging Face Docker Space 上的自托管应用：在统一界面中运行 Claude Code、Codex、Gemini CLI、opencode、Hermes、OpenClaw、fx 等编程 agent，支持按项目分组并排查看多个会话、在终端与对话阅读器之间切换、浏览编辑工作区文件、统一管理可复用 skills、查看 token 用量与费用估算、定时执行 prompt，并可连接远程机器上的 agent。通过挂载在 /data 的私有存储桶持久化文件、登录状态与会话历史。应用自身无登录机制，需保持 Space 与存储桶私有。
+以 Hugging Face Docker Space 形式部署的 Web 工作台，用于从浏览器运行并管理 Claude Code、Codex、opencode 等多个编码 agent CLI：并排查看多任务、读取格式化对话或终端、浏览和编辑工作区文件、统一管理可复用 skills、查看 token 用量与费用，并支持定时提示与设备通知。依赖挂载在 /data 的私有存储桶跨重启保留文件与登录状态；应用本身无登录机制，需保持 Space 与存储桶为私有。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 并排运行与管理 7 种编程 agent CLI 会话，支持跨设备接续
-- 私有存储桶挂载 /data 持久化文件、登录与会话历史
-- 会话间共享 skills、本地 API 互访与共享文件夹
-- token 用量/费用查看与定时 prompt、设备通知
+- 从浏览器并排运行与查看多个编码 agent CLI 会话
+- 私有存储桶挂载 /data，跨重启保留文件、登录与对话历史
+- Space 重启后可重启合格会话并恢复对话
+- token 用量、费用估算与配额信息查看（因 provider 而异）
 
 ## 适用场景
 
-- 同时跟进多个 AI 编程 agent 的任务并排监控
-- 跨设备接续浏览器中的 agent 会话
-- 让多个 agent 共享上下文与文件协同做同一项目
+- 在一处同时跟进多个编码 agent 任务
+- 关闭浏览器后让 agent 继续运行并换设备接续
+- 团队内集中管理可复用 agent skills 与会话共享
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 管理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: Run Claude Code, Codex, Gemini CLI, opencode, Hermes, OpenClaw and fx from your
-> L39: - **Give agents shared context.** Manage reusable skills in one place and let
+> L16: Run Claude Code, Codex, Antigravity CLI, opencode, pi, Hermes, OpenClaw and fx from
+> L55: You need a Hugging Face account and access to at least one supported coding agent.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `0461cb73d0ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c9cb519e322c` · [字段定义](../../DATASET.md)*

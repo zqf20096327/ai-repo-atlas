@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/EvgenRublev/Minimax_Studio) · [官网](https://t.me/Evgeny_Rublev) · 个人维护
 
-**本地离线的 MiniMax H3 电影感视频+音频生成桌面工作室**
+**Windows 本地视频生成工作室：离线用 MiniMax H3 产出带音轨电影级视频**
 
-面向 Windows + NVIDIA GPU 用户的完全本地视频生成应用：基于 ComfyUI 后端运行 MiniMax H3 模型，支持双通道（低清→latent upscale→高清）生成带声音的视频，可输入图片/视频/音频参考。内置 Qwen3.5 9B（.gguf）LLM 助手辅助写提示词并理解参考图，whisper CPU 语音输入，DLSS 5 超分、RIFE/FILM 补帧、Face Refine、ControlNet 运动控制等。通过 install.bat 一键安装约 9 GB 组件，start.bat 以 Electron 窗口启动；需 8+ GB VRAM、CUDA 12.x 驱动、约 25 GB 磁盘；模型（Diffusion ~22.9 GB 等）需在 UI 内另行下载。
+面向 Windows 10/11 x64 + NVIDIA GPU（8GB+ VRAM）用户的本地视频生成工作台，通过 start.bat/install.bat 一键部署 ComfyUI、Python 3.12、torch cu130、22 个自定义节点与 Electron 桌面窗口，全程离线运行、无云与遥测。核心机制：两遍式生成（low-res→latent upscale→high-res）、参考图/视频/音频（最多 9/3/3）、内置 Qwen3.5 9B LLM 助手辅助提示词与看参考、transcribe.cpp 语音输入、ComfyUI 双内核切换（0.44+/0.33.x 回退以适配 8–12GB 显卡）。限制：模型需在 UI 内手动下载，DLSS Upscale 依赖专有 NVIDIA 运行时需手工拷贝，需 25GB 磁盘空间。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MiniMax H3 两通道视频+音频生成，Draft 单通道快速模式
-- LLM 助手默认 Qwen3.5 9B（Q4_K_M，含视觉），支持自定义 .gguf
-- DLSS 5 超分、RIFE/FILM 补帧、Face Refine、ControlNet 运动控制
-- 完全离线运行，install.bat/start.bat 单文件安装与启动
+- 两遍式视频+音频生成，参考图/视频/音频输入与视频续写（3 机制锚定接缝）
+- 内置 Qwen3.5 9B（gguf）LLM 助手，standard/bonsai/custom 三后端，可换自定义 .gguf
+- DLSS 5 Upscale、Tile Upscale、RIFE/FILM 补帧、按点击选脸的 Face Refine
+- start.bat 一键启动，Electron 独立窗口，关窗即停全部子进程
 
 ## 适用场景
 
-- 本地生成带声音的电影感视频，不依赖云端
-- 用图片/视频/音频参考控制生成结果
-- 对生成视频做超分、补帧、人脸修复等后处理
+- 在本地 NVIDIA 显卡上离线生成带音轨的电影感视频
+- 用图片/视频/音频参考控制视频生成并续写长片
+- 8–12GB 显存显卡通过内核回退与 VRAM 参数调优跑生成
 
 ## 场景标签
 
-`视频生成` `图像视频处理` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Локальный веб-интерфейс для генерации кинематографичных видео со звуком на базе модели **MiniMax H3**. Работает полн
 > L91: - **Генерация видео + аудио** — двухпроходная (low-res → latent upscale → high-res)
+> L94: - **LLM-ассистент** — по умолчанию **Qwen3.5 9B** (Q4_K_M, ~5.7 ГБ, со зрением); необязательный **Bonsai 2 27B** ск
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `2dca3cf3ad0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `1b4e9b187316` · [字段定义](../../DATASET.md)*

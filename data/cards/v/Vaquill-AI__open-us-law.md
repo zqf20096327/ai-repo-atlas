@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Vaquill-AI/open-us-law) · [官网](https://huggingface.co/datasets/vaquill/open-us-law) · 组织维护
 
-**美国成文法结构化开放语料库：509万条法条及采集管线**
+**面向研究者的美国一手法律开放数据集，含采集管线**
 
-由 Vaquill AI 维护的美国一级法律开放语料：收录 5,081,709 条法律条节，覆盖州成文法、美国法典、CFR、州行政法规、州宪法与法院规则等，统一为 27 列 Parquet 模式（含引用、层级、生效状态、官方来源 URL），季度快照发布于 Hugging Face 并镜像至 R2。仓库同时公开全部爬虫与批量摄取脚本（Apache-2.0），输出 JSONL，可复现可审计。数据许可为 CC BY-NC 4.0，非商业用途免费，商业许可需联系团队；部分州来源限美国境内访问。
+从政府出版来源自动采集的美国法律结构化语料：成文法、法规、宪法、法院规则等 8 类共 500 万+ 条目，每条保留来源链接，以 Parquet 文件在 Hugging Face 提供下载，并附按联邦/各州分类的抓取器源码。数据为季度快照，遵守 CC BY-NC 4.0；API 面向学生、学术研究者与法律援助免费开放，有速率限制且无可用性保证。数据集本身不含法律建议，条目可能包含已废止法律及页面残留文本。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 5,081,709 条条节、308 个文件，统一 27 列模式
-- 覆盖 50 州+DC+波多黎各的成文法与各联邦语料
-- 全部爬虫与批量摄取脚本开源（Apache-2.0），输出 JSONL
-- 每条条节携带政府出版方回链与 act_status 生效状态
+- 500 万+ 条目覆盖 8 类法律文本，含联邦与 45+ 州
+- 每条保留政府出版源链接，法律文本为公有领域
+- Parquet 格式分发，附按法律类型组织的抓取器源码
+- 非商业用途免费 API，含 1,000 起始额度
 
 ## 适用场景
 
-- 法律检索与研究使用免费结构化法条数据
-- 构建法律 AI/RAG 系统的训练或检索语料
-- 复现与审计语料的采集管线
-- 法律援助、教学、新闻等非商业场景查阅原始法条
+- 下载特定州或类型的成文法用于法律研究
+- 用抓取器自行采集政府网站的法律文本
+- 为非商业法律援助项目接入免费 API
 
 ## 场景标签
 
- · 领域:法律/开放数据
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **Open, structured US primary law - plus the scrapers that build it.**
-> L52: The built snapshot is published on Hugging Face. **You do not need to run any of the scrapers below to use it** - t
-> L78: Parquet, one 27-column schema across every jurisdiction (the 24 columns of earlier snapshots, unchanged, plus `offi
+> L3: **US law in one free download, collected from government publishers.**
+> L13: ## What's inside
+> L35: Files are in Parquet, a format for data tools. They don't open in Word or a PDF reader.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a356cd7d51da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `080c148a0c87` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 116 · Jupyter Notebook · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/adamd1985/articles_materials) · [官网](https://medium.com/@adamdarmanin) · 个人维护
 
-**金融工程与量化交易相关的文章代码合集（notebook/脚本）**
+**金融工程与量化交易的笔记本和脚本合集**
 
-作者 Adam Darmanin 的个人文章配套代码集合，包含金融工程、量化研究与算法交易主题的 notebook 和脚本。README 仅提供目录、依赖与许可说明：依赖通过 pipreqs 从 notebook 反向生成 requirements.txt，所有金融时序数据来自 Yahoo Finance 的免费数据集。媒体素材为自有、已购许可或公有领域/Creative Commons 授权，整体采用 CC BY-NC 4.0 许可。README 未展示具体算法或 AI 模型内容细节。
+一组围绕金融工程、量化研究与算法交易的 Jupyter 笔记本与脚本合集，附 requirements.txt（由 pipreqs 生成）声明依赖，所用的金融时间序列数据集来自 Yahoo Finance。README 主要内容为目录、依赖说明与许可条款，未提供统一安装流程或运行界面，使用者需按各笔记本自行运行。作者以 CC BY-NC 4.0 许可发布，禁止商业用途。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 金融工程/量化/算法交易主题的 notebook 与脚本集合
-- 依赖清单由 pipreqs 从 notebook 自动生成
-- 数据源统一为 Yahoo Finance 免费时序数据
+- 覆盖金融工程、量化研究与算法交易的笔记本与脚本集合
+- 提供 requirements.txt 依赖文件
+- 数据集来自免费的 Yahoo Finance 金融时间序列
+- 采用 CC Attribution-NonCommercial 4.0 许可
 
 ## 适用场景
 
-- 学习金融工程与量化交易的实现代码
-- 参考算法交易 notebook 的数据处理方式
-- 获取可复现实验的免费金融时序数据来源
+- 学习金融工程与量化研究相关的代码实现
+- 参考算法交易策略的笔记本示例
+- 获取可复现的量化研究脚本与依赖清单
 
 ## 场景标签
 
@@ -36,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: # Financial Engineering Articles
 > L3: Collection of notebooks and scripts related to financial engineering, quant-research and algo-trading.
 
 ## 星数曲线
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `546744b36947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `19bb216c44a9` · [字段定义](../../DATASET.md)*

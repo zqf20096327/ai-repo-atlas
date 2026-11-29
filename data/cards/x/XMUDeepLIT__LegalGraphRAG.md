@@ -2,15 +2,15 @@
 
 ⭐ 74 · Python · 推送 2026-10-31 · [GitHub](https://github.com/XMUDeepLIT/LegalGraphRAG) · [官网](https://arxiv.org/abs/2605.28120) · 组织维护 · 中文 README
 
-**法律判决预测的多智能体图 RAG 评测框架（论文官方代码）**
+**法律判决预测的多智能体图检索 RAG 评测框架（ACL'26 论文官方代码）**
 
-ACL'26 论文 LegalGraphRAG 的官方实现：面向法律推理的评测框架，整合多智能体图检索增强生成，提供可复现的主实验流水线。自动计算罪名、法条、刑期三类指标；内置 14,049 案例图语料与 568 案例 CAIL 评测集（另含 CMDL 1,374 条）；支持 Qwen、DeepSeek、GPT、InternLM、GLM、Gemma 等模型与多 GPU 分布执行。主实验需 Python 3.10+、CUDA 环境与本地嵌入服务（默认 bge-m3，经 localhost:11434 端点）。基线系统（HippoRAG2、LightRAG 等）不含在仓库内。
+ACL'26 论文的官方代码，提供法律判决预测的主实验可复现管线：基于 14,049 案例的图谱语料构建图数据库，结合多智能体图检索与 LLM 生成罪名、法条与刑期预测，并配套 CAIL（568 案）与 CMDL（1,374 条）评测集及准确率/Micro-F1/绝对误差计算脚本。内置多个基线协议（direct、naive_rag、raptor 等），支持 Qwen3-8B 等本地模型与 GPT-4o-mini 等 API 模型，嵌入服务默认走本地 Ollama 端点（bge-m3）。运行需 CUDA 环境与按 worker 加载 8B 模型的显存。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@ ACL'26 论文 LegalGraphRAG 的官方实现：面向法律推理的评测框架�
 
 ## 能力要点
 
-- 自动计算罪名/法条/刑期的 exact-match、Micro-F1 与月数 MAE 指标
-- 内置 14,049 案例图语料与 568 案例 CAIL 评测集
-- 支持 Qwen/DeepSeek/GPT/InternLM/GLM/Gemma 等模型，多 GPU 分布运行
-- 图数据库可持久化复用（--no-build-graph 跳过重建）
+- 14,049 案例图谱语料与 568 案 CAIL 评测集随仓库附带（含 SHA256 校验）
+- 罪名/法条/刑期三类指标的自动评测脚本
+- 内置 direct 与多种检索基线协议（naive_rag、raptor、gretriever 等）
+- 多 GPU 执行，案例自动分配到指定设备
 
 ## 适用场景
 
-- 复现论文主实验并生成 Table 2 指标
-- 在 CAIL/CMDL 数据集上评测法律判决预测
-- 更换 LLM 后端对比图 RAG 法律推理效果
+- 复现论文法律判决预测的主实验结果
+- 在 CAIL/CMDL 数据集上对比不同 RAG 检索协议
+- 构建中文法律领域的图检索增强管线
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ ACL'26 论文 LegalGraphRAG 的官方实现：面向法律推理的评测框架�
 ## 证据(README 行号)
 
 > L3: > An evaluation framework for legal judgment prediction that integrates multi-agent graph retrieval and provides a r
-> L7: - ✅ **Automated Evaluation**: Computes charge, law-article, and imprisonment metrics for the main LegalGraphRAG expe
-> L112: Baseline systems such as HippoRAG2, RAPTOR, LightRAG, LegalDelta, and ADAPT are not included in this repository. T
+> L8: - ✅ **Multi-Model Support**: Supports Qwen, DeepSeek, GPT, InternLM, GLM, Gemma, and more.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `7f7bd9a1ccf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `60f3824c43e6` · [字段定义](../../DATASET.md)*

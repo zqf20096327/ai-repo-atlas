@@ -2,15 +2,15 @@
 
 ⭐ 102 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/joexk1/JoeBro) · [官网](https://joebro.pages.dev) · 个人维护
 
-**给个人用户的本地优先 macOS AI 工作区应用**
+**本地优先的 Mac 工作台：统一管理 Claude Code 等 agent 与自选模型**
 
-原生 SwiftUI macOS 桌面应用，内置纯 Python 标准库后端（随应用启动、本地 127.0.0.1:8765 通信）。用户自带模型：可接 Ollama 等本地模型或 OpenAI/DeepSeek/Anthropic 等任意 OpenAI 兼容 API key。功能包括聊天与 Agent 模式（读文件、编辑 Word 文档、跑终端、搜索网页）、Deep Research 生成带引用报告、IMAP 邮件、日历、持久化长期记忆（Brain）、技能学习、API 工具/MCP 服务器/插件三层工具体系，以及 Telegram 机器人远程编排。数据存本地 SQLite，默认开启 Cloak Mode 脱敏。要求 macOS 26+ Apple Silicon，提供未公证 dmg 下载，需 Xcode 26 构建源码。限制：手机配对需自建姐妹仓库 JoeBro Mobile，且仅在 Mac 运行时可用。
+面向 macOS 的开源本地优先工作台，将 Claude Code、Codex、OpenCode 会话、自定义 API 模型与本地模型（Ollama、LM Studio）汇集在单一窗口，提供跨 agent 共享记忆（经 MCP 读写）、Night Shift 夜间排队任务（各任务在独立 git 分支/worktree 运行并生成 diff 审查卡）、工具/技能/MCP 服务器统一池、深研报告与工作区编辑器。数据存于本地 SQLite，无账号无遥测，Cloak Mode 默认在请求离开前遮蔽密钥与敏感信息。需 macOS 26 及 Apple Silicon，后端为 Python 标准库随应用捆绑。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Agent 模式可读文件、编辑 .docx、跑终端、调用自建 API 工具/MCP 服务器/插件
-- 长期记忆 Brain 以单条事实存储并生成可交互记忆图谱
-- 零外部依赖后端（纯 Python 标准库），无需 pip 安装
-- 默认 Cloak Mode：密钥与敏感信息在请求发出前替换为占位符
+- Claude Code、Codex、OpenCode 会话以实时聊天形式呈现在侧栏，可在中途回消息与点击应答
+- 多 agent 共享记忆库，经 MCP 读写并记录写入者与模型
+- Night Shift 夜间任务在独立 git 分支运行，早晨输出 diff 与测试结果审查卡
+- 本地 SQLite 存储与 Cloak Mode 请求前敏感信息遮蔽
 
 ## 适用场景
 
-- 在一个窗口里用自有模型聊天、处理邮件、管理日历和文档
-- 让 Agent 代为执行文件编辑、终端命令与网页研究
-- 通过 Telegram 机器人远程驱动 Mac 上的工作区
+- 在统一界面管理多个编码 agent 的会话与审批
+- 让本地模型与 API 模型在同一聊天池中切换使用
+- 夜间排队编码任务，早晨审查 diff 后决定合入
+- iPhone 上查看运行中 agent 并远程批准操作
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: JoeBro is another way. It hands a busy person the full power of modern AI without asking them to become a software 
-> L33: - **Chat** with any model, with live streaming, extended thinking, and a real agent mode. Sort chats into folders t
-> L107: - **Bring your own models.** Run local models with Ollama (or anything OpenAI-compatible) over your network, or pa
+> L16: JoeBro is a free, open-source, local-first Mac workspace for your AI agents. Your files, your chats, your memory an
+> L18: Inside it: Claude Code, Codex and OpenCode sessions, your own API keys and local models (Ollama, LM Studio) as agen
+> L156: There is nothing to set up. The backend is plain Python standard library, bundled in the app and started when JoeB
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `f0e3a1ace2fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a2e59b095420` · [字段定义](../../DATASET.md)*

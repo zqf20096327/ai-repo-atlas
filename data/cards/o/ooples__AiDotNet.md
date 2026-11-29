@@ -2,9 +2,9 @@
 
 ⭐ 75 · C# · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
 
-**.NET 平台的全功能 AI/ML 算法库：分类/回归/视觉/音频/RL 等**
+**.NET 平台的 AI/ML 框架库，覆盖训练与推理**
 
-面向 .NET 开发者的机器学习库，宣称覆盖 8,100+ 公共类、139 个模块：神经网络（160+ 架构）、分类/回归/聚类经典算法、计算机视觉（YOLO/DETR/SAM 等）、语音识别与 TTS（Whisper/VITS 等）、视频处理、50+ 强化学习 agent、扩散模型、LoRA 微调与 RAG 组件。API 采用 AiModelBuilder 链式配置模式，支持 AutoML 自动调参。要求 .NET 10/8 或 .NET Framework 4.7.1+，经 NuGet 以 dotnet add package 安装，README 提供按任务索引的快速入门与示例。
+以 C# 编写的 .NET AI/ML 库，自称包含 2,100+ 个模型类型（按编译程序集中带 [ModelDomain] 属性的公共类型统计），覆盖神经网络、经典 ML、视觉、音频、视频、强化学习、扩散模型、LoRA、RAG 等家族。张量引擎为托管 .NET 实现，可选安装 oneDNN、CLBlast 等原生加速包与多种 GPU 后端。通过 NuGet 包安装，要求 .NET 10.0/.NET 8.0+ 或 .NET Framework 4.7.1+。README 含按任务分类的快速入口与多个代码示例。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 160+ 神经网络架构与 155+ 经典 ML 算法
-- 覆盖计算机视觉、音频（Whisper/TTS/音乐生成）、视频、强化学习
-- AiModelBuilder 链式配置与 AutoML 自动调参
-- 纯 .NET 实现，支持 CUDA/OpenCL/Vulkan GPU 加速
+- 按编译程序集统计 2,100+ 模型、10,500+ 公共类型
+- GPU 后端支持 CUDA、HIP、Metal、OpenCL、Vulkan、WebGPU
+- 可选原生加速包（oneDNN、CLBlast），无加速包时用托管内核运行
+- 覆盖分类、回归、聚类、CV、音频、视频、RL、时序等任务快速入口
 
 ## 适用场景
 
-- 在 .NET 项目中训练分类、回归、聚类模型
-- 集成 YOLO 目标检测、Whisper 语音转录等能力
-- 构建强化学习 agent（DQN/PPO/SAC 等）
+- 在 .NET 应用中做分类、回归、聚类等经典机器学习
+- 用 C# 跑目标检测、OCR、姿态估计等视觉任务
+- 接入 Whisper 语音识别与 TTS 音频处理
+- 构建 RAG 应用或微调 LoRA
 
 ## 场景标签
 
-`语音合成` `语音识别` `目标检测` `强化学习` · 领域:内容生成
+`RAG` `微调` `目标检测` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L71: dotnet add package AiDotNet
-> L160: ### Classification (50 Algorithms)
-> L372: ### Audio Processing (250+ Models)
+> L3: ### The Most Comprehensive AI/ML Framework for .NET
+> L83: dotnet add package AiDotNet
+> L96: **Requirements:** .NET 10.0 / .NET 8.0+ (or .NET Framework 4.7.1+)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f595cbc068b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b4d8c7826146` · [字段定义](../../DATASET.md)*

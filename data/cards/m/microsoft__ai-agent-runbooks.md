@@ -2,9 +2,9 @@
 
 ⭐ 78 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/ai-agent-runbooks) · 组织维护
 
-**微软平台的 AI Agent 实施指南与模式清单**
+**面向企业的 AI Agent 生产部署手册与场景蓝图集**
 
-微软维护的社区驱动仓库，汇集在生产环境构建和部署 AI Agent 的实施手册（runbooks）、技术模式与场景蓝图，基于 Copilot Studio、Azure AI Foundry 与 Microsoft 365 Copilot。内容包括 30 余个端到端场景（HR 入职、发票编排、合同审查、邮箱分流等）、Copilot Studio 编排、企业 RAG、多 Agent 协作与治理成本控制等模式，以及模板和参考资料。内容为文档形式，不提供可安装的软件产品。
+微软维护的社区驱动知识仓库，为在 Microsoft 平台（Copilot Studio、Azure AI Foundry、Microsoft 365 Copilot）上构建企业级 AI Agent 提供结构化 runbook、经过验证的技术模式与场景蓝图。内容按 overview、scenarios、patterns、references 四个目录组织，收录数十个端到端场景实现（HR 入职、工单分诊、合同审查、邮件分派等），并提供 Copilot Studio 编排、RAG 模式与多 Agent 设计的实现模式文档。无安装运行环节，属于文档与蓝图集合。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 30+ 预构建企业 Agent 场景（HR 入职、发票处理、合同审查等）
-- 覆盖 Copilot Studio 编排、企业 RAG、多 Agent 协作等实施模式
-- 包含治理、许可成本、渠道部署等企业落地主题
-- 四层结构：overview / scenarios / patterns / references
+- 按 overview/scenarios/patterns/references 四目录组织的手册结构
+- 收录数十个预构建 Agent 场景蓝图（HR、IT 服务台、法务、D365 等）
+- 提供 Copilot Studio 编排、RAG 模式、多 Agent 设计的技术模式文档
+- 含 12 个 persona 型 Cowork 场景套件与验收测试说明
 
 ## 适用场景
 
-- 按场景查找微软技术栈的 AI Agent 实施参考
-- 学习企业 RAG 与多 Agent 编排的落地模式
-- 规划 Agent 治理、许可成本与渠道发布
+- 在 Copilot Studio 上从零搭建第一个企业 Agent
+- 为 HR/IT/法务等业务域查找可复用的 Agent 实现蓝图
+- 参考多 Agent 编排与 RAG 的实现模式设计企业方案
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: Welcome to **AI Agent Runbooks** — your go-to hub for building and deploying production-ready AI Agent solutions on 
 > L7: **AI Agent Runbooks** is an open, community-driven repository that provides hands-on implementation guides, validate
-> L17: ├── 📂 02-patterns/          → Learn technical patterns and industry best practices
+> L16: ├── 📂 01-scenarios/         → Explore pre-built AI Agent use cases and end-to-end implementations
+> L26: |🎯 Agent Scenarios|Explore pre-built use cases such as HR Onboarding Agent, Helpdesk Agent, and more|`01-scenarios/
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `46ed5303434e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8cd9323b5ee6` · [字段定义](../../DATASET.md)*

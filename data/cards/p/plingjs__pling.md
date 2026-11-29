@@ -2,9 +2,9 @@
 
 ⭐ 126 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
-**让网页向 AI agent 声明可控能力边界的开放能力层**
+**给 Web 应用声明 agent 能力边界的开放接口层**
 
-Pling 是面向 Web 应用的开放能力层：页面声明 agent 可检查与执行的操作，agent 通过与人类相同的控件和业务逻辑执行，校验、授权、状态与最终裁决权保留在应用侧。提供 14 个框架包（核心注册表、DOM 原语、agent 循环、Surface 协议、Vue/React/Vanilla 适配器、Node 网关等），并定义 pling.surface/0.1 外部 agent 契约与 MCP 支持。明确声明不是浏览器 agent、后端 API 替代或通用点击层。当前版本 0.1.0-alpha.9，API 与协议可能变化；开发需克隆后 pnpm build，入门示例使用确定性脚本化模型、无需 provider key。
+Pling 提供 Web 应用与 agent 运行时之间的受控接口层：应用主动声明允许 agent 检查与执行的操作（动作、记录、区域、只读状态），agent 通过与人相同的控件和业务逻辑执行，校验、授权、状态与最终决定权保留在应用侧。仓库以 pnpm monorepo 组织，拆分为 core、agent、surface、surface-gateway 等 13 个 npm 包，提供 Vue 3/React/Vue 2/原生 JS 适配器与助手 UI，`pling.surface/0.1` 协议定义外部 agent 的 describe/invoke 契约。当前为 0.1.0-alpha 版本，API 可能变动；入门示例使用确定性脚本模型，无需 provider key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pling 是面向 Web 应用的开放能力层：页面声明 agent 可检查与�
 
 ## 能力要点
 
-- 页面显式声明 agent 可用的操作、记录、区域与只读状态
-- agent 与人共用同一 handler、校验与确认门槛
-- pling.surface/0.1 协议定义 describe/invoke 受控外部访问
-- 14 个包覆盖核心、agent 循环、Surface 网关与 Vue/React/Vanilla 适配
+- 应用声明式命名 agent 可执行的操作，而非从 DOM 选择器猜测
+- `pling.surface/0.1` 协议定义外部 agent 的 describe/invoke 契约
+- surface-gateway 提供 WebSocket 会话、MCP、作用域、撤销与审计
+- 提供 Vue 3 / React / Vue 2.7 / 原生 JS 四类前端适配器
 
 ## 适用场景
 
-- 为自己的 Web 应用构建带确认与审计边界的 AI 助手
-- 让外部 agent 通过受控协议访问页面能力而非猜测选择器
-- 跨设备任务连续性与委托访问管理
+- 为现有 Web 应用添加受控的 agent 操作接口
+- 在 agent 自动化中保留确认、授权与审计边界
+- 构建跨设备任务连续性的 agent 会话（HTTP/delegation）
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Pling 是面向 Web 应用的开放能力层：页面声明 agent 可检查与�
 ## 证据(README 行号)
 
 > L5: Pling is an open capability layer for web applications. A page declares what an
-> L37: |`@plingjs/agent`|Agent loop, context assembly, confirmation, continuity, and telemetry|
+> L11: layer. It provides a bounded, auditable interface between a web application and
+> L40: |`@plingjs/surface-gateway`|Reference Node transport and control plane for page sessions, pairing, MCP, scope, revo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `3de6772423c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3829a69d0ca4` · [字段定义](../../DATASET.md)*

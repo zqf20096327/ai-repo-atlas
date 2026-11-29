@@ -2,9 +2,9 @@
 
 ⭐ 93 · Dart · MIT · 推送 2026-11-28 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
-**给 Dart/Flutter 开发者的端上 LLM 推理包**
+**给 Dart/Flutter 开发者的设备端 LLM 推理 Dart 包**
 
-llamadart 是一个 Dart 包，为 Flutter/Dart 应用提供端上 LLM 推理：GGUF 模型经 llama.cpp 运行，.litertlm 包经 LiteRT-LM 运行，统一在单一 Dart API 后，覆盖 Android、iOS、macOS、Linux、Windows 与 Web（Web 为实验性）。能力包括流式聊天与文本生成、结构化 JSON 输出、工具调用、嵌入、重排序、多模态输入、语音识别与合成、以及原生平台文生图（预览）。模型加载到设备后原生推理无需网络；消费者无需本地 C++ 工具链，构建钩子自动解析原生运行时归档。
+一个 Dart 包，通过统一 API 在 Android、iOS、macOS、Linux、Windows 与 Web（实验性）上运行本地模型：GGUF 走 llama.cpp，.litertlm 走 LiteRT-LM。功能覆盖流式聊天与文本生成、JSON 结构化输出、工具调用、嵌入与重排序、多模态输入、语音识别/合成、文生图（Preview）以及 LoRA 适配器。消费者无需本地 C++ 工具链，构建钩子自动解析原生运行时归档；Web 需运行一次 setup 脚本并依赖 WebGPU 桥。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ llamadart 是一个 Dart 包，为 Flutter/Dart 应用提供端上 LLM 推理：
 
 ## 能力要点
 
-- GGUF（llama.cpp）与 .litertlm（LiteRT-LM）双运行时按模型文件类型自动路由
-- 流式生成、结构化 JSON 输出、工具调用与可取消任务句柄
-- 嵌入、重排序、多模态输入、语音转文本与文本转语音、原生文生图（预览）
-- 运行时 LoRA 适配器、可观测性钩子与类型化能力检查
+- 统一 Dart API 封装 llama.cpp 与 LiteRT-LM 双运行时
+- 支持流式生成、工具调用、嵌入、重排序与多模态输入
+- 原生平台支持语音识别/合成与文生图（Preview）
+- Web 端通过 WebGPU 桥与单线程核心自动回退策略运行
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行 GGUF 本地大模型
-- 移动端集成带工具调用的多轮对话与语音输入输出
-- 在浏览器中经 WebGPU 桥运行本地模型
-- 在设备端做嵌入、重排序与图像生成
+- 在 Flutter 应用中离线运行 GGUF 模型做聊天与文本生成
+- 移动端部署 LiteRT-LM 的 Gemma/Qwen 模型并使用 GPU/NPU
+- 浏览器内加载 GGUF 模型实现设备端推理
+- 为本地模型添加语音输入输出与图像理解能力
 
 ## 场景标签
 
@@ -39,8 +39,6 @@ llamadart 是一个 Dart 包，为 Flutter/Dart 应用提供端上 LLM 推理：
 ## 证据(README 行号)
 
 > L7: `llamadart` is a Dart package for on-device inference. It runs GGUF models
-> L8: through `llama.cpp` and `.litertlm` bundles through LiteRT-LM, on Android, iOS,
-> L9: macOS, Linux, Windows and the web, behind one Dart API. Web support is
 > L49: All five engine types implement `LlamadartEngine<C extends EngineCapabilities>`
 
 ## 星数曲线
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1142f41c91fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d29cec4e2792` · [字段定义](../../DATASET.md)*

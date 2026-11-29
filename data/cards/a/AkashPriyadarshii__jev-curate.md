@@ -2,34 +2,34 @@
 
 ⭐ 116 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AkashPriyadarshii/jev-curate) · [官网](https://jev-curate.vercel.app) · 个人维护
 
-**面向微调数据准备的 Parquet/JSONL 数据集筛选 CLI**
+**用 Jev 模型按 rubric 过滤打分 Parquet/JSONL 训练数据集**
 
-Rust/Python 双端 CLI 与库，流式读取 Parquet/JSONL 数据集，按 YAML 预设（reasoning-math、anti-sycophancy、code-correctness 或自定义）调用 TypeSafe 的 Jev 模型 API 对每行做 Noul/Score/Choice 判定，输出 clean/rejected/errors 三路结果，保留原始文本不改写。带本地 secret_scan 与 sanity 预过滤的 --dry-run 模式，无需 API key；支持 --resume、有界流式背压、限速与自定义 endpoint 的离线 mock 测试。Python 绑定经 maturin 构建提供。
+Rust/Python 双语言 CLI 与库，流式读取 Parquet/JSONL 大数据集，逐行调用 TypeSafe 的 Jev 模型（jev-latest）做 rubric 判定，输出 clean/rejected/errors 三类文件；内置 reasoning-math、anti-sycophancy、code-correctness 预设与自定义 YAML rubric。核心机制是每行单次请求完成全部 rubric 问题（speculative fan-out）、主机侧 secret_scan 与坏行预过滤、令牌桶限速与 --resume 断点续跑。不重写内容、无本地嵌入/向量库。模型判定走 api.typesafe.ai 远程 API，需 API key；--dry-run 可零 API 调用运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每行单次 HTTP 请求内并发执行全部 rubric 判定（speculative fan-out）
-- clean/rejected/errors 三路输出，rejected 附拒绝原因
-- --dry-run 本地预过滤（secret_scan + sanity）零 API 调用
-- cargo 与 pip 双通道安装，支持 Parquet 输出并保留 Arrow schema
+- 每行单 HTTP 请求并发评估全部 rubric 问题（fan-out），输出 Noul/Score/Choice 判定
+- 三个预建 YAML rubric 预设，支持自定义 rubric.yaml
+- 有界流式通道 + --resume，支持断点续跑与 --format parquet 保留 Arrow schema
+- 主机侧 secret_scan 与 sanity 预过滤，--dry-run 零 API 调用
 
 ## 适用场景
 
-- 微调前从大规模 Parquet/JSONL 训练集中筛除低质量行
-- 按自定义 YAML rubric 批量给合成数据打分分类
-- 清洗掉含敏感信息或不完整代码的数据行
+- 为微调/pretraining 清洗百万级 Parquet/JSONL 样本
+- 按数学推理深度或代码质量等 rubric 批量筛掉低质行
+- 先 dry-run 本地扫敏感信息与坏行再决定是否调 API
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Rust/Python 双端 CLI 与库，流式读取 Parquet/JSONL 数据集，按 YAML 
 
 ## 证据(README 行号)
 
+> L3: High-throughput synthetic & pretraining dataset sifter in Rust and Python, powered by TypeSafe AI's Jev model (`jev-
 > L67: - **Single-round-trip rubrics per row**: Evaluates all rubric questions concurrently in one HTTP request per row vi
-> L129: |`--model`|`jev-latest`|Jev model (or `JEV_MODEL` env; pin `jev-1.13.0` for repro).|
-> L166: - **Not a local vector DB**: No embeddings, no vector indices, zero PyTorch/CUDA runtime requirements.
+> L155: |Jev `Choice` / `Score` / `Noul` judgments|TypeSafe System One (`api.typesafe.ai`)|~$4.20 per 100M tokens ($0.042/
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `dae555806d33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3883cde40d10` · [字段定义](../../DATASET.md)*

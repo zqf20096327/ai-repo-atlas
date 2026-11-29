@@ -2,9 +2,9 @@
 
 ⭐ 145 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/miaotouy/aio-hub) · [官网](http://aiohub-app.com) · 个人维护 · 中文 README
 
-**本地优先的个人 AI 工作站：聊天与工具台二合一**
+**本地优先的桌面 AI 工作站：对话工作区+开发日常工具集**
 
-基于 Tauri + Vue 3 的跨平台桌面应用，定位为本地优先的 AI 能力枢纽。旗舰功能是 LLM 对话工作空间，提供统一上下文管道、上下文压缩、74 个宏、兼容 SillyTavern 的正则与世界书；同时内置网页蒸馏、OCR、窗口自动化、媒体生成、Git 工具等人类工作台。工具通过注册表以 agentCallable 方式受控共享给 Agent，带审批与任务管理；经 VCP 连接器可作分布式节点并桥接远端工具。提供 Windows/macOS/Linux 安装包，源码构建需 Bun、Node.js、Rust 等环境。
+基于 Tauri + Vue 3 + TypeScript 构建的跨平台桌面应用，核心是高度模块化的 LLM 对话工作空间：统一上下文管道（正则清洗、注入组装、RAG、世界书、Token 限制）、上下文分析器、74 个宏、兼容 SillyTavern 正则与角色卡。同时提供 OCR、网页蒸馏、窗口自动化、Git 管理、FFmpeg 媒体处理等人类工作台工具，工具注册表中标记 agentCallable 的方法供 Agent 在审批边界内调用，并可通过 VCP 协议作分布式节点互操作。提供 Windows/macOS/Linux 安装包，源码构建需 Bun/Rust 工具链。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 统一上下文管道与可视化排序，兼容 SillyTavern 正则/世界书/角色卡
-- 工具注册表仅暴露 agentCallable 方法给 Agent，含审批与任务管理
-- VCP 双向互操作：本地能力注册到远端，远端插件桥接为本地工具
-- 非线性对话图谱、会话级撤销重做与 PNG 角色卡导入导出
+- 统一上下文管道与上下文分析器，可视化查看发送给 LLM 的原始请求
+- 兼容 SillyTavern 角色（V2/V3）、世界书、正则与快捷动作
+- Agent Skills 渐进式披露与沙箱脚本执行（Bun/Node/Python）
+- VCP 双向互操作：本地能力注册为分布式节点、远端工具桥接
 
 ## 适用场景
 
-- 在本地桌面管理多厂商 LLM 对话与长会话
-- 导入 SillyTavern 角色卡与世界书继续角色扮演
-- 让 Agent 在审批边界内调用本机 OCR、网页蒸馏等工具
-- 集中处理 OCR、FFmpeg 转码、正则批量替换等日常任务
+- 管理和深度调试复杂的 LLM 对话上下文与角色扮演会话
+- 本机批量 OCR、字幕提取、视频转码等日常文件处理
+- 在授权审批边界内让 Agent 调用本地工具
+- 与 SillyTavern 生态的角色卡和世界书资产互通
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `OCR` · 领域:对话与助手
+`OCR` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  本地优先的 AI 能力枢纽 | 人类工作台与 Agent 运行时
-> L46: AIO Hub 的聊天功能是一个专为复杂任务和深度探索而设计的、高度模块化的**对话式 AI 智能体工作站**。
-> L38: - **Agent 运行时**：Agent 可调用已注册并启用的方法。系统负责校验参数、按策略请求审批、管理执行任务，并将结果返回对话。
+> L76: - **广泛适配**: 原生支持 OpenAI, Anthropic, Gemini, xAI (Grok), SiliconFlow, DeepSeek, Vertex AI 等，兼容 Ollama 等本地模型。
+> L103: 工具注册表同时承载工具页、内部服务和 Agent 方法。只有显式标记为 `agentCallable` 的方法才会进入模型可发现目录；调用还会经过参数规范化、审批策略、异步任务管理和结果回注。这样，人可以直接接管高复杂度工作台，
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `ae96db3ebe56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9b3d774a89d7` · [字段定义](../../DATASET.md)*

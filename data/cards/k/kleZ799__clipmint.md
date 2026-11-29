@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kleZ799/clipmint) · [官网](https://klez799.github.io/clipmint/) · 个人维护
 
-**本地运行的长视频转竖屏短视频 AI 剪辑生成器**
+**本地运行的 AI 长视频切条工具，生成带字幕的短视频**
 
-面向内容创作者的桌面应用：读取播客、vlog、教程、直播录像等长视频，本地 faster-whisper 转录音频，按视频类型规则排序精彩片段，裁切为 9:16 并逐词烧录字幕、剪除停顿、生成标题与标签，可直接或定时上传 YouTube。提供自然语言式排版指令、说话人跟踪裁剪、LLM 排序的 Gemini→Groq→OpenAI 回退链。Windows 为已测试构建，Mac/Linux 构建未经真机验证；单文件可执行、自更新、免订阅无水印。
+开源桌面应用，把播客、访谈、vlog、教程和游戏直播 VOD 切成 9:16 的 Shorts/Reels/TikTok：本地 faster-whisper 转录，按视频类型（直播/vlog/播客/教程/体育）用不同规则挑选片段，逐词烧录字幕、剪掉冷场、生成标题与标签，可直接或定时上传 YouTube。视频不出本机，仅转录文本发给排名用 AI；提供 Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude 的降级链。自带打包版，无需安装 Python 或 ffmpeg。Mac/Linux 构建为未实测的 beta。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 faster-whisper 转录，视频默认不上传
-- LLM 排序带回退链（Gemini→Groq→OpenAI）
-- 逐词字幕烧录与说话人跟踪裁剪
-- 片段评分拆解（Hook/Moment/Look/Energy/Pace）并说明排序理由
+- 本地 faster-whisper 转录，视频不上传，仅转录文本发给排名 AI
+- 按视频类型（直播/vlog/播客/教程/体育）分别排名并解释每条片段的得分理由
+- 多 AI 供应商降级链：Gemini→Groq→OpenRouter→Ollama→OpenAI→Claude
+- 摄像头叠加游戏画面、人脸跟随裁剪、定时批量上传 YouTube
 
 ## 适用场景
 
-- 把播客或直播录像自动切成 YouTube Shorts / Reels / TikTok 竖屏片段
-- 用一句话指令控制画面布局与剪辑要求
-- 定时将生成的片段发布到自己的 YouTube 频道
+- 把游戏直播 VOD 当天切成带字幕的 Shorts
+- 把播客/访谈自动切成多平台短视频并定时发布
+- 全本地化处理（Ollama），转录与画面不出本机
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L133: Transcribes the audio locally with faster-whisper, then ranks every moment for
-> L112: **Gemini → Groq → OpenAI**, free before paid, switching on a spent quota *or* on
 > L5: A free, open-source AI clip generator for podcasts, interviews, vlogs,
+> L163: Transcribes the audio locally with faster-whisper, then ranks every moment for
+> L122: **Gemini → Groq → OpenRouter → Ollama → OpenAI → Claude**, free before paid, switching on a spent quota *or* on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `05afadff844b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `32fa145a2b08` · [字段定义](../../DATASET.md)*

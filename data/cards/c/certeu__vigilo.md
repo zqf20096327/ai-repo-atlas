@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · EUPL-1.2 · 推送 2026-11-25 · [GitHub](https://github.com/certeu/vigilo) · 组织维护
 
-**安全团队对自有 Web 应用跑可复现的 AI 渗透测试流水线**
+**对自有应用做 AI 驱动安全评估的多用户平台**
 
-CERT-EU 开发的 AI 驱动渗透测试流水线：专用 agent 分别负责侦察、按漏洞类别（注入/XSS/认证/SSRF/GraphQL/供应链等）并行发现、利用取证，并由对抗性 critic 复核每条 finding 后生成带证据的报告；白盒模式还按每条确认漏洞生成修复分支与 merge request。以 Docker Compose 部署的多用户 Web 平台（React UI + FastAPI + Temporal + Postgres）或命令行两种方式运行，需要配置一个 LLM 后端凭证（Anthropic/Bedrock/Foundry/Codex 等）才能执行扫描。灰盒模式目前仅限 CLI。
+CERT-EU 开发的安全评估平台，以 API、worker 与 UI 的多用户 Web 平台运行，提供两种模式：白盒模式接收代码仓库（上传或 GitLab），由 agent 团队走 survey→plan→investigate→prove→review→patch→report 流程，产出带证据的发现与经复核的补丁分支；灰盒模式无需源码，仅提供应用地址与测试账号，由自治 agent 探索并验证。每条发现附可复现证据、严重性依据、修复与复测流程，另输出 ModSecurity/nginx/Apache 防御规则。README 标注为实验性软件，容器、云与 AI-agent 评估尚未实现。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@ CERT-EU 开发的 AI 驱动渗透测试流水线：专用 agent 分别负责侦�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 专用 agent 按漏洞类别并行发现，对抗性 critic 复核每条 finding
-- 白盒模式：读取源码并按每条确认漏洞生成修复分支与 merge request
-- 灰盒模式：无源码，输出 WAF 规则、日志签名与 SIEM 查询等检测建议
-- Web 平台以 Docker Compose 一键部署（Traefik TLS + Temporal + Postgres）
+- 白盒七阶段流水线：survey、plan、investigate、prove、review、patch、report
+- 灰盒 agent 循环 observe→understand→hypothesise→act→analyse→verify，每条发现附请求/响应证据
+- 以 findings ledger 协调多 agent，方法论以 Markdown playbook（12 个技能）而非硬编码检查存在
+- Safe by design：范围在引擎层于线缆处强制、默认非破坏性、运行可恢复
 
 ## 适用场景
 
-- 对我们团队维护的代码仓库跑可复现的自动化渗透测试
-- 测试无法获取源码的第三方 SaaS/供应商产品并产出蓝队检测建议
-- 按确认漏洞逐条接收修复补丁分支用于评审合并
+- 对自有代码仓库做白盒安全评审并获取已验证补丁
+- 无源码的应用（供应商产品/遗留系统）做灰盒安全评估
+- 对自己运营的网络段做主机与服务清单及 TLS/认证检查
+- 为防御方生成 WAF、Web 服务器与检测规则
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **AI-powered penetration-testing pipeline.** Specialized agents run a full vulnerability
-> L8: Vigilo was built by **CERT-EU** so security teams can run repeatable, agent-driven pentests
+> L3: **AI-driven security assessment of your own applications, built by security people for
+> L17: - **White-box**, when you have the source code: a team of agents reviews it, proves
+> L96: (dedicated test accounts, or a session). Autonomous agents then work through it the way
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `c73ad322f37b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `1638239cc2eb` · [字段定义](../../DATASET.md)*

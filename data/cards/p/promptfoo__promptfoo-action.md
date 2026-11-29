@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/promptfoo/promptfoo-action) · 组织维护
 
-**在 GitHub Actions 中运行 Promptfoo 提示词评测的官方 Action**
+**在 CI 中对 LLM 提示/Agent/RAG 做评测的 GitHub Action**
 
-Promptfoo 官方 GitHub Action：当受监控文件变更时触发 Promptfoo 评测，支持 pull_request、push、workflow_dispatch 三类事件，按变更文件匹配 prompts glob 选择性评测，并在 PR 评论或 workflow summary 中输出通过/失败计数，可选共享至 Promptfoo 网页查看器。提供 20+ 配置输入（通过率阈值、并发、repeat 重跑容忍 LLM 非确定性、磁盘缓存等）与多家模型厂商 API key 输入。面向希望在 CI/CD 中自动化 LLM 提示词评测的开发者。
+Promptfoo 官方 GitHub Action：当受监控的 prompt 相关文件变更时，在 pull request、push、手动触发等事件中运行 Promptfoo 评测，并在 PR 上发布通过/失败计数评论或写入 workflow summary。通过声明式 YAML 配置，提供变更文件筛选（含 file:// 自定义 provider 依赖检测）、磁盘缓存与 actions/cache 配合、repeat 多次运行缓解非确定性输出、pass 阈值门禁等机制。运行依赖 npx 拉取 promptfoo。
 
 ## 筛选速览
 
@@ -13,33 +13,31 @@ Promptfoo 官方 GitHub Action：当受监控文件变更时触发 Promptfoo 评
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 pull_request / push / workflow_dispatch 三类事件与变更文件过滤
-- repeat + repeat-min-pass 机制容忍 LLM 评测的非确定性输出
-- 支持 Promptfoo 磁盘缓存配置与 actions/cache 持久化，输出缓存统计
-- 识别 Promptfoo 配置中的 file:// 自定义 provider 与通配符依赖以决定是否跳过评测
+- PR/push/workflow_dispatch 三类事件触发的提示评测
+- 变更文件与 file:// 自定义 provider 依赖检测决定是否跳过评测
+- repeat/repeat-min-pass 处理非确定性 LLM 评测结果
+- 磁盘缓存配置并支持 actions/cache 持久化
 
 ## 适用场景
 
-- 在 PR 中自动评测变更的提示词并收到通过/失败评论
-- 在 CI 中对提示词套件设置通过率阈值做门禁
-- 对非确定性 LLM 评测用多次重跑降低抖动误报
+- PR 中变更 prompt 后自动跑评测并留评论
+- 在 CI 中按 pass 阈值阻断质量回退的合并
+- 手动触发对指定文件集或与 base 分支的对比评测
 
 ## 场景标签
 
-`提示工程` `模型评测` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: This GitHub Action uses Promptfoo to evaluate
-> L6: On pull requests, the action evaluates the current checkout and posts a summary
-> L231: LLM eval outputs are non-deterministic. Use `repeat` to run each test multiple times and `repeat-min-pass` to requ
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `0990a34598db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dc1393d20e30` · [字段定义](../../DATASET.md)*

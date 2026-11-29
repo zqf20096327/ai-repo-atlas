@@ -1,10 +1,10 @@
 # rookiestar28/ComfyUI-Doctor
 
-⭐ 78 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rookiestar28/ComfyUI-Doctor) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rookiestar28/ComfyUI-Doctor) · 个人维护 · 中文 README
 
-**ComfyUI 实时诊断调试助手：捕获错误并给出修复建议**
+**ComfyUI 实时诊断调试套件，面向 ComfyUI 用户排错**
 
-面向 ComfyUI 的实时诊断与调试辅助自定义节点：自动捕获启动与运行时的终端错误，提取节点级上下文，按优先级给出 50+ 修复模式的本地建议，并可选接入 LLM 聊天工作流做深度排查。支持 Ollama/LM Studio 及内置提供商等白名单化 LLM 目的地，凭据加密存储并限制出站目的地；另提供 JSON 模式管理与热重载、遥测统计、OpenAPI 契约与安全审计 SOP。面向 ComfyUI 用户与自定义节点开发者。
+以 ComfyUI 自定义节点形式提供的实时诊断与调试工具：捕获运行时错误、定位问题节点、给出本地化修复建议，内置 50+ 热更新模式库，并可选接入 LLM 聊天工作流做深度排查。支持本地 Ollama/LM Studio 及内置 provider，凭据加密存储，聊天回复经过安全渲染。提供九种语言的界面，覆盖 Desktop、ComfyUI 内置前端与独立前端等多种宿主版本契约。开发工具链要求 Node.js >=18 <26。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 自动拦截终端输出并提取节点级错误上下文，给出优先级修复建议
-- 50+ 修复模式，支持基于 JSON 的模式管理与热重载
-- 可选 LLM 聊天排查，出站目的地限白名单（Ollama/LM Studio/运营者列出的 base URL）
-- 凭据加密存储，Authorization/X-API-Key 无条件脱敏
+- 实时捕获运行时错误并给出节点级修复建议，50+ 热更新模式
+- 可选 LLM 聊天排查，支持本地 Ollama/LM Studio 与自定义白名单 base URL
+- 9 种语言界面与凭据加密存储
+- 版本感知的宿主兼容性契约覆盖（Desktop/内置/独立前端）
 
 ## 适用场景
 
-- ComfyUI 报错时快速定位问题节点并获取修复建议
-- 通过内置聊天与 LLM 对接做深度排障
-- 审计与统计历史错误（按节点类型统计失败次数）
+- 排查 ComfyUI 工作流的报错与节点配置问题
+- 通过对话让 LLM 协助分析复杂故障
+- 检测缺失模型资源与版本不兼容问题
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:开发者工具/AI 图像生成工作流调试
 
 ## 证据(README 行号)
 
 > L7: ComfyUI-Doctor is a real-time diagnostics and debugging assistant for ComfyUI. It captures runtime errors, identifie
-> L15: - Sent LLM requests only to approved destinations: the built-in providers, local Ollama/LM Studio, and exact base U
+> L36: - Sent LLM requests only to approved destinations: the built-in providers, local Ollama/LM Studio, and exact base U
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0d7dec24bd01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ed07e059c12c` · [字段定义](../../DATASET.md)*

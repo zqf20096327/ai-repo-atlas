@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/xuemian168/kuno) · [官网](https://qut.edu.kg/) · 个人维护 · 中文 README
 
-**面向多语言场景的轻量博客 CMS，Go + Next.js，Docker 部署**
+**面向博主的自托管多语言博客 CMS（Go + Next.js + Docker）**
 
-全栈博客系统：Go 后端加 Next.js 前端，SQLite 存储，内置 Markdown 编辑器（支持 Mermaid 图表）、70+ 语言界面、分类标签管理、管理后台与 SEO 设置。提供 LLMs.txt 输出以适配 AI 搜索引擎。部署以 Docker 为主：一键脚本、Docker Compose、蓝绿部署（< 2s 停机）与健康检查自动回滚，也支持本地无 Docker 开发。默认管理员账号为 admin，需首次登录后修改密码。Apache 2.0 许可，由个人维护并标注 TikHub 赞助。
+前后端分离的全栈博客系统：Go 后端提供 API 与 SQLite 存储，Next.js 前端负责展示，通过 Docker 镜像部署，支持蓝绿发布（停机 <2s）、健康检查与失败自动回滚。内容侧提供带实时预览和 Mermaid 图的 Markdown 编辑器、分类标签管理、管理后台、站点品牌定制与使用统计；国际化基于 next-intl 覆盖 70+ 语言界面。首次访问进入安装向导，通过服务器日志中的一次性 setup code 领取管理员账号；密码找回需以 RECOVERY_MODE 环境变量重启容器，期间停止对外服务。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 70+ 语言界面（next-intl 驱动的 i18n-first 设计）
-- Markdown 编辑器带实时预览与 Mermaid 图表支持
-- Docker 一键部署，蓝绿策略 < 2s 停机，失败自动回滚
-- LLMs.txt 支持，面向 AI 搜索引擎的 SEO 输出
+- 70+ 语言 i18n 界面（next-intl）
+- 蓝绿部署与健康检查自动回滚（停机 <2s）
+- SEO 支持 LLMs.txt 供 AI 搜索引擎读取
+- 更新前自动保存 SQLite 快照，保留最近 5 份
 
 ## 适用场景
 
-- 搭建多语言个人或团队博客站点
-- 通过 Docker 在服务器上一键部署并低停机升级 CMS
-- 让博客内容被 AI 搜索引擎更好地抓取（LLMs.txt）
+- 自托管一个多语言个人或团队博客
+- 用 Docker 一键部署并配合 Watchtower 实现一键更新
+- 通过管理后台管理分类、标签与站点品牌
 
 ## 场景标签
 
- · 领域:内容管理/博客
+ · 领域:内容管理/博客系统
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `189cba5e8b8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `59698b1dd44c` · [字段定义](../../DATASET.md)*

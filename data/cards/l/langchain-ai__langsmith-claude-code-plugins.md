@@ -2,9 +2,9 @@
 
 ⭐ 74 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/langchain-ai/langsmith-claude-code-plugins) · [官网](https://langchain.com) · 组织维护
 
-**将 Claude Code 会话追踪上报 LangSmith 的插件**
+**把 Claude Code 会话追踪上传到 LangSmith 的插件**
 
-LangChain 官方维护的 Claude Code 插件：把每轮对话、工具调用输入输出、token 用量与子代理结构作为 trace 发送到 LangSmith 项目，供回读 agent 实际执行过程。默认关闭，需配置 API key 启用；支持按会话 mute 内容、上传前脱敏（API key/JWT/PEM 等）、管理员托管文件锁定配置。Mac 平台插件自带构建，其余平台需 Node.js 20+。通过 Claude Code 的 /plugin 命令安装。
+面向使用 Claude Code 的开发者与团队的追踪插件：开启后把每轮对话、模型调用（模型名、token 计数）、工具与子代理的输入输出上传到 LangSmith 供查看。支持个人与组织两种安装方式，管理员可用受管文件锁定设置（含文件属主与符号链接校验）、选择项目或 agent 工作区、按会话静默隐藏内容。上传前默认剥离密钥；凭据失效时默认仅暂停上传，也可开启 strict_auth 阻断提示。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ LangChain 官方维护的 Claude Code 插件：把每轮对话、工具调用输
 
 ## 能力要点
 
-- 追踪模型调用、工具与技能调用、子代理嵌套结构至 LangSmith
-- 上传前默认脱敏（API key、JWT、PEM、Authorization 等模式）
-- 单会话 mute 与 defaultMuted 全局内容隐藏，保留结构占位
-- 管理员可通过 managed.json 托管文件锁定用户配置
+- 记录模型调用、工具/技能调用与嵌套子代理结构
+- git 仓库内的文件操作附带仓库名、分支、提交与作者标记
+- 上传前默认剥离 API key、JWT、PEM 等密钥模式
+- 管理员可通过受管 JSON 文件锁定设置并经 MDM 分发
 
 ## 适用场景
 
-- 在 LangSmith 中回看 Claude Code agent 每步做了什么
-- 按技能统计 agent 使用情况与 token 消耗
-- 团队管理员统一锁定追踪与脱敏策略
+- 在 LangSmith 中回看 Claude Code 代理实际执行了什么
+- 团队统一开启追踪并将轨迹集中到指定项目/工作区
+- 处理敏感会话时静默单条对话，只上传结构不上传内容
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ LangChain 官方维护的 Claude Code 插件：把每轮对话、工具调用输
 
 ## 证据(README 行号)
 
-> L3: Sends your Claude Code conversations to LangSmith so you can read back what the agent actually did.
-> L41: Each model call carries the conversation so far and the assistant's reply. You also get the model name, provider an
+> L3: Sends your Claude Code conversations to LangSmith so you can see what the agent actually did.
+> L13: ## Install
+> L97: Each model call includes the conversation so far and the reply along with the model name, provider and token counts
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d116e553ca13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `6f6e869508dc` · [字段定义](../../DATASET.md)*

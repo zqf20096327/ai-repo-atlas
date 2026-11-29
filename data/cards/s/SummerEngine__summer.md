@@ -2,9 +2,9 @@
 
 ⭐ 115 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/SummerEngine/summer) · [官网](https://summerengine.com/) · 组织维护
 
-**让 AI agent 构建、测试、发布完整游戏的 MCP 服务、CLI 与技能包**
+**给 AI agent 接入游戏引擎的 MCP 服务器与 CLI**
 
-本仓库是连接 AI 编码 agent 与 Summer Engine 游戏引擎的工具层，包含 MCP server（本地与云端两种）、summer CLI 和游戏开发技能库。agent 通过这些工具驱动引擎编辑器：搭建场景、写脚本、运行游戏、截图、读取错误，并执行云端操作如资产生成、商店发布、定价与分析。技能覆盖移动、战斗、多人、VFX、音频、UI 等主题。引擎本体为独立桌面应用（约 660 MB）由 CLI 下载；云端功能需注册 Summer 账号，生成资产与付费构建消耗 credits；权限通过 Studio 中六个开关控制。
+Summer Engine 官方连接层：通过 MCP 服务器、游戏开发 skills 和 `summer` CLI 把用户的 AI 编码 agent（Claude Code、Cursor、Codex 等）接入 Summer Engine。agent 可构建场景、写脚本、运行测试、截图读错，登录后还可生成资产、发布到 summer.games、读分析数据。含六项 agent 权限开关、审批链接与操作日志；构建无需登录，云端功能需账号与积分。仓库本身不含引擎，CLI 按需下载约 660 MB 的桌面应用，需 Node 22+。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP server + CLI + 游戏开发技能打包为单个 npm 包 summer-engine
-- 支持 Claude Code、Cursor、Codex 等多种 agent 的接入配置命令
-- .summer/ 项目记忆使新 agent 可续接上次中断的项目
-- Studio 提供六个 agent 权限开关与操作审计、审批链接
+- MCP 服务器驱动运行中的编辑器：建场景、写脚本、运行游戏、截图、读错误
+- 游戏开发 skills 覆盖移动、战斗、多人、VFX、音频、UI、关卡设计等
+- `.summer/` 项目记忆让新 agent 接续上次进度
+- 六项 agent 权限开关与审批/撤销机制
 
 ## 适用场景
 
-- 让 Claude Code 或 Cursor 等 agent 从模板或概念图直接搭出一款可玩的多人游戏
-- 通过 agent 生成音效、音乐、语音、图像、3D 模型等游戏资产
-- 将构建好的游戏发布到 summer.games 商店并读取玩家数据分析
+- 让 Claude Code 或 Cursor 通过 MCP 直接在引擎里搭建并测试游戏
+- 由 agent 生成音效、图像、3D 模型等资产并放入项目
+- 通过 agent 把游戏发布到 summer.games 并读取玩家分析
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:游戏开发/AI agent 基础设施
 
 ## 证据(README 行号)
 
-> L3: ### The game engine built for AI.
+> L1: # Summer Engine: MCP server, CLI and skills
 > L43: Summer Engine is the game engine built for AI. This repo connects your AI coding agent (Claude Code, Cursor, Codex,
-> L47: |**MCP server** (`summer mcp`)|Tools your agent calls to drive the running editor: build scenes, write scripts, pla
+> L51: This repo is not the engine itself. The CLI downloads the Summer Engine app for you.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b5041cd2d947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `728e9b109d10` · [字段定义](../../DATASET.md)*

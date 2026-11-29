@@ -2,9 +2,9 @@
 
 ⭐ 73 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
-**给 AI 编程 Agent 削减盲目读取与 Token 消耗的省流套件**
+**为 AI 编程 Agent 省流与账单透视的零依赖 CLI 套件**
 
-纯 Node.js 零依赖的 CLI 工具，为 AI 编程 Agent 提供：毫秒级语法骨架导航（输出 [L起-L止] 行号地图）、PreToolUse 钩子拦截无行号的整文件盲读、剥离 MCP Schema 的净身子角色，以及 0 Token 离线的本地 Token 账单体检。通过 npx 一键挂载到 Antigravity、Claude Code、Codex CLI；其他工具可用全局 CLI 配合 AGENTS.md 规范接入。README 中的 A/B 节省数据基于 v0.1.0 版本，新版未重跑对照。
+tokless 是挂在 Antigravity、Claude Code、Codex CLI 等编程 Agent 上的 Node.js CLI（>=18，零外部依赖）：skeleton/slice 用 AST 提取函数/类/类型定义与行号骨架并按符号切片，减少整文件盲读；audit 离线解析本地会话账单，定位 Top 5 花费步骤、缓存断层与闲置 MCP；install 自动检测宿主并挂载技能与规则，可选 PreToolUse 盲读护栏（>800 行无行号时返回骨架）。README 内附一次 Tauri/Rust/React 工程 A/B 对照数据，需 Node.js >= 18。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 零外部依赖，纯 Node.js 标准库实现（>=18）
-- skeleton 子命令提取多语言文件 [L起-L止] 行号骨架，无需预建索引
-- PreToolUse 钩子拦截超过 200 行的盲读并返回骨架（阈值可用环境变量调整）
-- audit 子命令离线解析会话日志与项目规则配置，不消耗模型 Token
+- AST 提取函数/类/类型骨架与 [L起-L止] 行号地图，支持 JS/TS、Python、Go、Rust、Java、C/C++ 等多语言
+- tokless audit 离线解剖会话账单，定位最烧钱步骤与 Prefix Cache 断层
+- npx tokless install 一键自动检测并挂载 Antigravity / Claude Code / Codex CLI
+- 零外部依赖，仅基于 Node.js 标准库实现
 
 ## 适用场景
 
-- AI 编程任务 Token 额度消耗过快，想按行号切片精读源码
-- 为 Claude Code / Antigravity / Codex CLI 配置防盲读钩子
-- 离线审计项目 AGENTS.md/SKILL.md 体积与 MCP 空载配置
+- AI 编程工具反复整文件读代码导致上下文膨胀时提取骨架按需切片
+- 排查 AI 编程会话中 Token 与账单异常消耗的来源
+- 给 Cursor / Windsurf 等非原生宿主适配省流规则
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: **面向主流 AI 编程 Agent（原生支持 Google Antigravity、Claude Code、Codex CLI，开放 `targets/` 插件架构扩展更多工具）的纯 Node.js 零依赖省流套件——毫秒级 `
-> L100: `tokless` 把「跨所有 AI 编程工具通用的省流内核」与「特定客户端的深度钩子/日志解析」拆得清清楚楚，绝不混为一谈：
+> L13: `tokless` 是面向主流 AI 编程 Agent（原生一键挂载 **Google Antigravity**、**Claude Code**、**Codex CLI**，通用支持 Cursor / Windsurf / Cl
+> L17: 3. **查真账捉黑洞（`tokless audit`）**：0 模型 Token 离线解剖本地会话账单，一眼定位最烧钱的 Top 5 步骤、跨模型切换/闲置引起的 Prefix Cache 断层，并自动体检项目规则、MCP 空载
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `9b864d03e830` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a6ea4502402a` · [字段定义](../../DATASET.md)*

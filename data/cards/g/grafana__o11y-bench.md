@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/grafana/o11y-bench) · [官网](https://o11ybench.ai/) · 组织维护
 
-**评测 LLM agent 在可观测性/SRE 任务上表现的开放基准**
+**基于 Harbor 的可观测性 LLM agent 开源基准评测套件**
 
-基于 Harbor 构建的开放基准，将 agent 置于由 Grafana、Prometheus、Loki、Tempo 组成的真实可观测性环境中运行任务，采用确定性检查加评分细则进行判分，输出机器可读工件与 HTML 报告。任务规格源自 tasks-spec/，每 job 设统一场景时钟使不同时间启动的运行结果一致。默认提供自定义 agent，也可切换 Harbor 内置 agent 或自定义导入路径；模型经 LiteLLM 接入 OpenAI/Anthropic/Google/OpenRouter。本地运行需 mise、uv、Docker 及模型 provider API key。
+在 Harbor 之上构建的可观测性/SRE 任务基准，将 agent 运行在含 Prometheus、Loki、Tempo 的真实 Grafana 环境中。仓库提供任务规格、默认自定义 agent、确定性检查加 rubric 的评分逻辑，以及合成观测环境的 Docker 镜像。每次运行产出机器可读工件与 HTML 报告，任务由 tasks-spec/ 生成并支持断点续跑、自定义 agent 导入路径、gcx CLI 与 mcp-grafana 两种接入方式。需本地安装 mise、uv、Docker 及模型 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在真实 Grafana/Prometheus/Loki/Tempo 栈上运行并评测 agent
-- 确定性检查与 rubric 标准双重判分，产出 HTML 报告
-- 场景时钟机制使不同时间启动的运行与重评分结果一致
-- 支持 OpenRouter 前缀运行任意可用模型，支持多种 agent 切换
+- 真实 Grafana 栈（Prometheus/Loki/Tempo）作为评测环境
+- 确定性检查 + rubric 评分，产出 HTML 报告与机器可读工件
+- 支持默认 agent、Harbor 内置 agent 与自定义导入路径
+- 标准套件覆盖 Anthropic/OpenAI/Google 多模型与推理档位矩阵
 
 ## 适用场景
 
-- 对比不同模型在可观测性/SRE 任务上的表现
-- 评测自定义 Harbor agent 或 LangChain 编写的 agent
-- A/B 对比 mcp-grafana 或 gcx 不同构建版本的效果
+- 评测 LLM agent 在 SRE 排查任务上的表现
+- 对比不同模型在可观测性任务上的成绩
+- 接入自定义 agent 跑同一基准矩阵
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L11: `o11y-bench` is an open benchmark for evaluating LLM agents on observability and SRE tasks.
-> L12: It is built on top of Harbor and runs agents against a real
+> L13: Grafana stack with Prometheus, Loki, and Tempo.
 > L35: 4. Grades the result against deterministic checks plus rubric criteria
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b98de77672d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3e9eb7f6681f` · [字段定义](../../DATASET.md)*

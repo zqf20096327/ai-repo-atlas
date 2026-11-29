@@ -2,9 +2,9 @@
 
 ⭐ 1,838 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/wm94i/Work-Review) · [官网](https://aiqst.com) · 个人维护 · 中文 README
 
-**本地优先的个人工作回顾工具：记录活动并生成日报**
+**本地优先的个人工作回溯工具，自动记录并生成日报**
 
-本地优先的个人工作回顾工具，自动记录前台应用、浏览器页面、窗口标题、使用时长及可选截图与 OCR，汇总为可查看的时间线；基于本地记录生成日/周/月报告并支持 Markdown/Obsidian 导出。AI 默认关闭，配置自有模型后可用于问答与摘要，支持 Ollama、LM Studio、OpenAI 兼容接口等多种服务；数据默认存于本地 SQLite，提供关键词过滤、匿名化、锁定暂停等隐私控制。仅面向个人使用，README 明确不用于员工监控。
+桌面应用，自动记录前台应用、浏览器页面、窗口标题、使用时长与可选截图/OCR，汇总为时间线供回溯、统计与提问；核心是本地记录，数据默认存 SQLite。AI 为可选增强：未配置模型时用零配置的基础模板输出结构化日报，配置后走自选模型做问答与摘要；支持 Markdown/Obsidian 导出、敏感关键词过滤、每应用匿名化等隐私控制。提供 macOS/Windows/Linux 安装包，明确不面向员工监控场景。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自动记录前台应用、页面、窗口标题、时长与可选截图/OCR
-- 基于本地记录的问答与日/周/月报告生成
-- 支持 Ollama、LM Studio、DeepSeek 等多种模型服务，模型调用使用用户自有 API key
-- 个人 Agent 工作流：技能、定时任务与 MCP 工具调用审批
+- 自动记录前台应用、窗口标题、浏览器 URL、时长与可选截图/OCR
+- 本地 SQLite 存储，AI 默认关闭，模型调用走用户自己的 API key
+- 日报支持 Markdown/Obsidian 导出、段落管理与自动导出
+- Assistant 扩展：本地 SKILL.md 工作流、定时任务、MCP 工具逐次审批
 
 ## 适用场景
 
-- 回顾今天实际做了什么、时间花在哪里
-- 快速汇总生成每日工作报告
-- 按项目规则统计任务耗时与上下文切换
-- 通过 Telegram/飞书/钉钉/企业微信远程查询记录与生成报告
+- 回顾自己一天/一周实际做了什么、时间花在哪
+- 快速生成并整理每日/每周工作报告
+- 对本地记录提问，如某任务花了多久
 
 ## 场景标签
 
- · 领域:生产力/时间追踪工具
+ · 领域:个人效率/时间追踪
 
 ## 证据(README 行号)
 
 > L5:  A local-first personal work review tool that records context, helps you review your day, and generates daily report
-> L41: - **Privacy-first and locally controllable** — Data is stored in local SQLite by default; AI is optional, and model
 > L164: The core of Work Review is always **local recording**. AI's role is to make records easier to read and review, not
+> L171: Supported providers: Ollama (local) / LM Studio (local) / OpenAI compatible / DeepSeek / Qwen / Zhipu / Kimi / Dou
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `49a801e409dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fe4fd8b272f9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Synthefy/synthefy-nori) · [官网](https://docs.synthefy.com/nori/) · 组织维护
 
-**表格数据基础模型：免训练上下文学习回归并给出预测分布**
+**面向表格回归的基础模型：免训练上下文学习预测并给出分布**
 
-Synthefy 维护的开源表格基础模型，通过上下文学习做回归：fit 仅存储标注行作为上下文，predict 单次前向即出结果，无需任务专属训练或微调。提供 nori-6m/1-5/30m/100m 四个规模（nori-1-5 约 21M 参数），权重托管在 Hugging Face Hub 公开可下载。模型完全在合成数据上训练，内置 999 分位 pinball 头输出预测区间。以 scikit-learn 风格估计器 NoriRegressor 提供，另支持 remote/SageMaker 客户端模式与时间序列预测包。设备自动优先 CUDA、Apple MPS、CPU。
+Nori 是一个表格数据回归基础模型，通过 in-context learning 在单次前向传播中对新查询行做出预测，无需任务特定训练或微调；训练数据全部为合成数据。仓库提供训练、推理、评测工具及 Hugging Face 权重（nori-6m/1-5/30m/100m 四个尺寸），以 scikit-learn 风格的 NoriRegressor 接口使用，支持本地、remote 托管与 SageMaker 三种执行模式，默认检查点带 999 分位数 pinball 头输出预测分布。remote 托管模式需 API key。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Synthefy 维护的开源表格基础模型，通过上下文学习做回归：fi
 
 ## 能力要点
 
-- 上下文学习回归：无训练循环、无梯度更新，单次前向预测
-- 999 分位 pinball 头，原生输出分位数/完整预测分布与预测区间
-- 四个模型规模，权重公开托管于 Hugging Face Hub，首次调用自动下载
-- 支持 pandas 数值/类别/文本混合列，缺失值经学习 mask 嵌入原生处理
+- fit 仅存储上下文行、predict 单次前向输出，无训练循环与超参数
+- 999 分位数 pinball 头支持 quantiles/full 预测分布输出
+- 接受原始 pandas DataFrame，自动编码数值/类别/自由文本列
+- 权重托管于 Hugging Face Hub 四个尺寸仓库，首次调用自动下载缓存
 
 ## 适用场景
 
-- 拿少量标注行直接做表格回归预测，跳过训练调参流程
-- 为回归结果生成预测区间和不确定性量化
-- 在类别/有序目标（评分、计数）上做离散化预测
+- 对小样本表格回归任务直接获得带预测区间的结果
+- 不写训练代码、把模型当 scikit-learn 估计器做回归
+- 通过 remote/SageMaker 模式调用托管推理
+- 需要 CRPS/区间评分等校准与不确定性量化评估
 
 ## 场景标签
 
- · 领域:机器学习/表格数据基础模型
+ · 领域:机器学习/表格数据建模
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `047c92195e17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dcd16b10de97` · [字段定义](../../DATASET.md)*

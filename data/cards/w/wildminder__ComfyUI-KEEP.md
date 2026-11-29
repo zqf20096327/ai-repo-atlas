@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/wildminder/ComfyUI-KEEP) · 个人维护
 
-**ComfyUI 上的 KEEP 视频人脸超分辨率自定义节点**
+**给 ComfyUI 用户提供视频人脸超分辨率的节点包**
 
-为 ComfyUI 提供实现 KEEP 算法（Kalman 启发特征传播）的自定义节点，用于视频帧序列与单张图像的人脸修复与超分辨率。包含三个节点：Load KEEP Models（加载 KEEP 主模型与人脸检测模型，支持接入标准 Upscale Model Loader 的放大模型）、KEEP Single Image、KEEP Image Sequence（支持 max_clip_length 控制 VRAM 占用）。提供通用与 Asian 两种模型，人脸检测可选 RetinaFace、YOLOv5 等骨干，支持多脸处理与跟踪。通过 git clone 到 custom_nodes 目录并 pip 安装依赖使用，模型首次运行自动下载，失败可手动下载。核心算法与模型来自原 KEEP 项目（ECCV 2024 论文）。
+将 ECCV 2024 的 KEEP 算法（Kalman-Inspired Feature Propagation）移植为 ComfyUI 的三个 V3 节点：加载模型、单图人脸修复、帧序列修复。序列路径通过光流在帧间传播特征，保持人脸一致性。权重在首次运行时自动下载并以 sha256 校验；模型包只在节点运行时占用 GPU。节点代码采用 Apache-2.0，但 KEEP 权重与内置的 basicsr/facelib 为 S-Lab License 1.0，仅限非商业用途。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实现 KEEP 算法的视频人脸超分辨率，支持单图与帧序列处理
-- 2025-07 更新支持多脸处理与跟踪
-- 可接入任意 ComfyUI 兼容放大模型，背景与人脸可用不同模型
-- final_upscale_factor 精确控制输出尺寸；max_clip_length 用于显存管理
+- 三个 V3 节点：模型加载、单图修复、帧序列修复（光流传播）
+- 支持四种人脸检测器：RetinaFace（ResNet50/MobileNet0.25）与 YOLOv5（n/l）
+- 可接入任意 ComfyUI UPSCALE_MODEL 处理背景与人脸区域
+- 权重首次运行自动下载并做 sha256 校验
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中修复和增强视频帧中的人脸
-- 对低分辨率单张人像照片做人脸修复与放大
-- 在视频修复流程中分别对人脸与背景使用不同的放大模型
+- 修复视频中人脸模糊的帧序列并保持人脸一致
+- 对单张人脸图像做超分辨率修复
+- 在 ComfyUI 工作流中搭配自定义放大模型使用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: This repository provides custom nodes for ComfyUI that implement the **KEEP** algorithm for face super-resolution. 
-> L25: * **High-Quality Face Restoration:** Utilizes the core KEEP model for detailed face enhancement.
+> L5: ComfyUI custom node pack for video face super-resolution — the
+> L16: **KEEP** (*Kalman-Inspired FEaturE Propagation for Video Face Super-Resolution*, ECCV 2024) restores faces in video
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b8a312058278` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `05ad82913fc6` · [字段定义](../../DATASET.md)*

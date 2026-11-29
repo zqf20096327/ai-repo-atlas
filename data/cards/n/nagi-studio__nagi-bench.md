@@ -2,9 +2,9 @@
 
 ⭐ 83 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
-**LLM Agent 一次生成能力测评案例集与社区盲评榜单**
+**LLM 测评案例集：同题对比各 Agent 产出并社区盲评**
 
-NAGI STUDIO 维护的 LLM 测评数据仓库：以「模型 × Harness × 思考配额」组合为测评单位（称为 Agent），对固定提示词逐字一次生成可运行作品（HTML/SVG/React 等），并排展示供社区 Arena 匿名盲评，按 Bradley-Terry 评分生成榜单。已覆盖 Anthropic、OpenAI、Google、DeepSeek 等 20 余家厂商的上百个组合。贡献只需添加产出文件与 JSON 登记文件，CI 自动校验；站点与投票后端在私有仓库，本仓库是数据源。
+NAGI STUDIO 维护的 LLM 测评案例仓库：以固定提示词为题目，把「模型 × Harness × 思考配额」组合视为测评单位（Agent），要求逐字使用提示词、一次生成不许返工，产出可运行的 HTML/SVG/React 作品并排展示；站点提供匿名 Arena 盲评投票与基于 Bradley-Terry 评分的社区榜单。贡献者无需写代码，只需添加产出文件与 JSON 登记并通过 bun 脚本校验；站点源码在私有仓库，本仓库是数据源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NAGI STUDIO 维护的 LLM 测评数据仓库：以「模型 × Harness × 思考
 
 ## 能力要点
 
-- 测评单位为 Agent = 模型 × Harness × 思考配额，换任一即记为不同条目
-- Arena 匿名盲评 + Bradley-Terry 社区榜单，带 Turnstile 防刷
-- 6 个固定案例（体素世界、SVG 绘画、3D 射击等），提示词逐字使用、一次生成
-- 贡献免代码：加产出文件 + models/*.json 登记，bun 脚本本地自检
+- 六个固定提示词案例（单文件 HTML/SVG/React/3D 等形态）
+- 测评单位为 Agent = 模型 × Harness × 思考配额，默认拉满 effort 并如实标注
+- Arena 匿名盲评 + Bradley-Terry 社区榜单，Turnstile 防刷
+- 贡献仅需添加产出文件与 models/*.json 登记，CI 自动校验
 
 ## 适用场景
 
-- 对比不同模型与 Harness 在同一提示词下的实际产出质量
-- 参与匿名盲评投票并查看社区榜单
-- 为自己的模型/Harness 组合提交产出补充空位
+- 我想看同一道题在不同模型与编码工具组合下的真实产出
+- 我想为某个模型补跑缺失案例并提交 PR 参与榜单
+- 我想按厂商浏览上百个模型×Harness 组合的测评记录
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ NAGI STUDIO 维护的 LLM 测评数据仓库：以「模型 × Harness × 思考
 ## 证据(README 行号)
 
 > L6: NAGI STUDIO 的 LLM 测评案例集：把「模型 × Harness × 思考配额」组合放进同一道题，并排对比它们交出的可运行作品，再交给大家匿名盲评。
+> L60: > 完整提示词见 `cases.json`。
 > L70: > 模型只是权重，套上运行环境才成为一个能干活的智能体（Agent）。**本仓库的测评单位就是一个 Agent。**
-> L79: 已经有上百个「模型 × Harness × 思考配额」组合跑过这些案例，覆盖 Anthropic、OpenAI、Google、DeepSeek、xAI、Moonshot、Zhipu、Alibaba 等厂商。逐个看作品请去 benc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `aa7ceee3f0ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `69a0522a67a5` · [字段定义](../../DATASET.md)*

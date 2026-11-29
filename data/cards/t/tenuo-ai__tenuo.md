@@ -2,9 +2,9 @@
 
 ⭐ 110 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/tenuo-ai/tenuo) · [官网](https://tenuo.ai) · 组织维护
 
-**为 AI agent 提供任务级加密授权，约束工具与参数**
+**面向 AI agent 的任务级授权库：加密凭据约束工具调用**
 
-Tenuo 是面向 AI agent 的授权库：以签名的 warrant（warrant 列明允许调用的工具、参数约束与有效期）承载权限，在动作执行前校验调用是否越界。支持跨框架、跨组织与离线（air-gapped）验证，委派生成的子 warrant 只能收窄父级权限（Subtractive Delegation）。提供 Python/TypeScript/Rust SDK，可嵌入 agent 运行时、MCP 工具服务器、API 网关或 Kubernetes 边界实施；核心与 sidecar 为 Apache-2.0 自托管，另提供可选的 Tenuo Cloud 托管控制面。
+Tenuo 提供 capability-based 的授权机制：签发的 warrant（warrant 含允许的工具、参数约束与过期时间）随请求传递，在工具执行前校验，委托只能缩小父级权限（Subtractive Delegation），支持离线验证与持有者绑定签名。提供 Python/TypeScript/Rust SDK、Docker 镜像与 Helm chart，可嵌入 agent 运行时、MCP 服务器、API 边界或 Kubernetes。核心自托管部分为 Apache-2.0；另有可选的托管控制面 Tenuo Cloud。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Tenuo 是面向 AI agent 的授权库：以签名的 warrant（warrant 列明允
 
 ## 能力要点
 
-- 签名 warrant 携带工具白名单、参数约束与有效期，动作执行前拦截越界调用
-- 委派链条单调收窄，每跳不可扩大父级权限
-- 离线本地验证，无需中心授权服务，检查在 50μs 内完成
-- 支持 Python/TypeScript/Rust，可接入 LangChain、MCP、FastAPI、Temporal 等边界
+- warrant 为签名凭据，列出可用工具、参数约束与过期时间，执行前校验
+- 委托单调递减：子 warrant 不能超出父级（Subtractive Delegation）
+- 离线验证：无需联网查询，检查在 50 μs 内完成
+- 提供 Python/TypeScript/Rust SDK 与 authorizer sidecar、Helm chart
 
 ## 适用场景
 
-- 限制多 agent 系统中每个 agent 只能调用其任务所需工具
-- 在 MCP 工具服务器或 API 网关处对 agent 调用做统一鉴权
-- 跨组织委派任务时给对方发放受限权限并独立验证
-- 为敏感操作要求签名的人工审批凭证
+- 多 agent 系统中限制每个 agent 只能调用其任务所需的工具
+- 在 MCP 工具服务器或 API 网关处强制执行授权边界
+- 跨语言、跨组织的 agent 委托链上验证权限
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e8f8b8eb56c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e0c64f17e0ef` · [字段定义](../../DATASET.md)*

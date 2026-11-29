@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/5235aa-web/pebbleagent) · 个人维护 · 中文 README
 
-**给开发者的桌面 AI agent：带工具、技能、MCP 与跨会话记忆**
+**面向个人用户的桌面 AI agent：工具、技能、MCP 与跨会话记忆**
 
-基于 Tauri 2 + Vue 3 + Python 后端的桌面 AI agent，通过 WebSocket JSON-RPC 与网关通信。核心机制包括：将仓库索引为章节化代码知识库并随项目同步、本地 SQLite 经验账本跨会话记住用户纠正与偏好（规则匹配而非额外模型调用）、写前快照与回滚、三级权限模式与防篡改审计日志、MCP 服务器按项目审批安装（sha256 校验）、按模型峰值/低谷分档的实时成本跟踪。桌面 shell 仅 Windows 可构建，macOS 仅支持 web 模式，Linux 未测试。
+基于 Tauri 2 + Vue 3 + Python 后端的桌面 agent 应用，核心功能包括：将代码仓库索引为章节化知识库（CKB）并随项目同步、基于 SQLite 的跨会话经验账本（规则驱动，无需额外模型调用）、写前快照与回滚、三级权限模式与链式校验和审计日志、MCP 服务器管理（sha256 校验、按项目审批）、实时计费统计（含中国节假日峰谷价格）、沙箱 HTML 预览与元素批注反馈。Windows 提供打包安装包，macOS 以 Web UI 模式运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 代码知识库：索引仓库、对照源码校验并保持同步
-- 跨会话经验账本：SQLite 存储、全文相关性召回、自动淘汰过期条目
-- 权限与审计：tool:pattern 规则、路径白名单、链式校验和审计日志
-- HTML 沙箱预览与反馈桥：点击元素留注释让 agent 迭代
+- 代码知识库：仓库索引、章节化组织、与源码同步
+- 跨会话经验账本：全文本相关性召回，捕获与召回靠规则不靠额外模型调用
+- MCP 服务器经 sha256 校验安装，按项目审批后启动
+- 三级权限模式 + 防篡改审计日志（链式校验和）
 
 ## 适用场景
 
-- 让 AI agent 直接在自己的仓库里读代码、改文件并可回滚
-- 通过 MCP 面板按项目安装和审批外部服务器
-- 跟踪与不同 LLM 提供商对话的实时 token 成本
-- 让 agent 生成 HTML 页面并通过批注迭代设计
+- 让 agent 在本地工作区中读写代码并保留偏好与约束记忆
+- 通过 MCP 面板安装与管理多协议 MCP 服务器
+- 生成 HTML 页面并在预览中点击元素批注让 agent 迭代
+- 需要每次敏感操作有审计日志与可回滚快照的场景
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **A light,extensible desktop AI agent with tools, skills, MCP servers, a self-maintained code knowledge base, and cr
-> L23: - **Skills and MCP servers.** Two bundled skills (`ckb` and `frontend-design`) load on demand; MCP servers over std
+> L3: **A light, extensible desktop AI agent with tools, skills, MCP servers, a self-maintained code knowledge base, and c
+> L27: - **Code Knowledge Base (CKB).** The agent indexes your repository into a chaptered knowledge base, verifies it aga
+> L65: 3. Open **Settings** in the app to configure your LLM provider & API key (or edit `llm_providers.json` in `%USERPRO
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `1db20536193a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d4992c2c2248` · [字段定义](../../DATASET.md)*

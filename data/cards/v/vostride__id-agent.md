@@ -1,10 +1,10 @@
 # vostride/id-agent
 
-⭐ 84 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/vostride/id-agent) · [官网](https://vostride.com/) · 组织维护
+⭐ 84 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/vostride/id-agent) · [官网](https://vostride.com/) · 组织维护 · 中文 README
 
-**面向 AI agent 的词组式 ID 生成库，替代 UUID 省约 token**
+**为 AI agent 生成省 token、可读的词组 ID（UUID 替代）**
 
-为 AI agent 场景提供基于英文单词的紧凑 ID：默认 8 词约 96 bits 熵、约 14 tokens，相比 UUID v4 约 23 tokens 减少 token 消耗；词表 4096 词，每词在 o200k_base 分词器下恰为 1 个 BPE token。支持随机 ID（密码学安全随机）、基于 HMAC-SHA256 的确定性 ID、解析、校验、双向别名映射（用于上下文 token 压缩）与重复 ID 检测。以 JavaScript/TypeScript 与 Python 双语言包提供，熵可通过词数 1-16 配置（约 12-192 bits）。
+id-agent 提供 JavaScript/TypeScript 与 Python 两套实现，生成基于 4096 词表的连字符词组 ID，替代 UUID 在 prompt、工具调用、日志与内存中的使用。每个词在 o200k_base 分词器上是单一 BPE token，默认 8 词约 14 token，熵可通过词数从 12 到 192 比特配置；随机 ID 使用加密安全随机数，确定性 ID 基于 HMAC-SHA256。附带解析、校验、双向别名映射与重复检测功能，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 词组 ID 默认 8 词约 96 bits 熵、约 14 tokens，低于 UUID v4 的约 23 tokens
-- 4096 词表，每词恰为 o200k_base 的 1 个 BPE token
-- 随机 ID 与 HMAC-SHA256 确定性 ID、解析、校验、别名映射、重复检测
-- JavaScript/TypeScript 与 Python 双实现共享同一词表与熵模型
+- 词组 ID 每个词为 o200k_base 上单 BPE token，默认 8 词约 14 token
+- 熵可配置（1-16 词，12-192 比特），基于 4096 词表
+- HMAC-SHA256 确定性 ID 与加密安全随机 ID
+- 提供解析、校验、别名映射与重复检测工具
 
 ## 适用场景
 
-- 我在 agent 的工具调用、日志与记忆传递中用可读 ID 替代 UUID 以省 token
-- 把长 ID 映射为短词组别名压缩 LLM 上下文
-- 按业务规模（测试/团队/生产）选择不同词数控制碰撞概率
+- 给 agent 的会话、任务、工具结果生成可读 ID
+- 在 LLM 上下文中用别名映射压缩长 ID 的 token 开销
+- 需要同输入生成相同 ID 的确定性标识场景
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发者库
+ · 领域:AI agent 开发工具
 
 ## 证据(README 行号)
 
-> L22: AI agents pass IDs through prompts, tool calls, logs, traces, and memory. UUIDs are great for databases, but they a
-> L24: Where UUIDs cost about 23 tokens and get hallucinated by LLMs, id-agent produces memorable word-based IDs at about 
-> L129: id-agent is implemented as first-class packages for:
+> L13: AI agents pass IDs through prompts, tool calls, logs, traces, and memory. UUIDs are great for databases, but they a
+> L127: id-agent is implemented as first-class packages for:
+> L136: id-agent uses a curated wordlist of 4096 English words, each verified as a single BPE token on the o200k_base toke
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `54bbe2ef656a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1ce99db709f1` · [字段定义](../../DATASET.md)*

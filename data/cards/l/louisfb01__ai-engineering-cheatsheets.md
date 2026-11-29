@@ -1,10 +1,10 @@
 # louisfb01/ai-engineering-cheatsheets
 
-⭐ 364 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 个人维护
+⭐ 364 · 推送 2026-11-28 · [GitHub](https://github.com/louisfb01/ai-engineering-cheatsheets) · [官网](https://academy.towardsai.net/?ref=1f9b29) · 组织维护
 
-**AI 工程师速查表集：按决策表查找常见问题的推荐做法**
+**AI 工程决策速查表：查表选模型、RAG、Agent 方案**
 
-由 Towards AI 课程衍生的三份速查表：AI Engineering Playbook 覆盖技术/模型/RAG/评测等选型决策表；Agent 架构与运维指南给出工作流、单 Agent、多 Agent 的取舍及运维机制；Anti-Slop 写作指南基于 6,750 份评审草稿总结 AI 写作特征与改写规则。使用方式为查表定位情境后按推荐执行；模型与工具偏好标注快照时间，需自行验证。内容与 Towards AI 付费课程及新书相关联。
+由 Towards AI 维护的三份 AI 工程速查表合集，以决策表形式给出常见工程问题的推荐做法：技术/模型/RAG/评估选型的 Playbook、workflow 与单/多 Agent 的架构与运维指南、基于 6,750 份评测草稿的 AI 写作去味指南。模型与工具偏好标注了时间快照，提示读者需在自己工作负载上验证。内容源自其付费课程与即将出版的书籍，本身不含代码。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 三份速查表以决策表形式组织，按情境给出推荐做法
-- Agent 指南覆盖工作流/单 Agent/多 Agent 取舍及运维机制
-- Anti-Slop 指南基于 6,750 份评审草稿给出写作规则
-- 模型与工具偏好附快照时间（2026 年 8 月/10 月）
+- 三份决策表：技术/模型/RAG/评估选型、Agent 架构运维、AI 写作
+- 基于 6,750 份评测草稿的 AI 写作规则与检查清单
+- 标注模型工具偏好的时间快照（2026 年 10/11 月）
+- 配套课程、书籍与网络研讨会资源列表
 
 ## 适用场景
 
-- 选型 RAG/评测/记忆模式时查决策表找起点
-- 决定该用工作流还是单/多 Agent 架构
-- 改进 AI 生成文案，去除 AI 写作特征
+- 开工前查表确定 RAG 或 Agent 的架构选型
+- 需要多 Agent 还是单 workflow 时做决策参考
+- 用 AI 写作时按规则清单去除 AI 味
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f3c33765a69c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7ab8c08967f9` · [字段定义](../../DATASET.md)*

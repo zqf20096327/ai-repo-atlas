@@ -2,9 +2,9 @@
 
 ⭐ 84 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/swcstudiospace/PumpGrok) · 组织维护
 
-**Solana memecoin 研究用十席位 agent 指令与技能包**
+**面向加密交易者的 Solana memecoin 多智能体研究台（agent 指令包）**
 
-面向 Grok Bot、Cursor、Claude Code、Grok Build 等宿主 agent 运行时的加载包：含十个专员席位定义（CHIEF/SCOUT/RISK 等）、35 个 SKILL.md 技能、常驻安全守则与只读 Python CLI（Jupiter 报价、链上权限、优先费、票据、模拟成交记录）。私钥不进入系统，仅人工批准的票据可发送；CLI 的 paper buy/sell 在 Phase 4 验证前返回 unavailable。默认 research 模式，无实盘层级，不附带策略，Python 3.12 + uv 安装。
+PumpGrok 是打包为 agent 指令、35 个技能、安全章程与只读 Python 辅助工具的十席位 Solana memecoin 交易台，需加载到宿主 agent 运行时（Grok Bot、Cursor、Claude Code 或 Grok Build）中使用。它自身不是交易机器人或签名器：私钥不进入系统，仅人审批的 ticket 可发送；默认 research 模式，paper 级别为模拟成交，无实盘级别。CLI 只读取 Jupiter 报价、铸币权限等数据并写本地账本。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 十席位 + 35 技能 + RISK 否决/人工审批/单次发送的守则
-- 只读 CLI：Jupiter 报价、mint/freeze 权限、优先费、票据、模拟成交
-- 无 API key、无私钥、无私钥签名；依赖经 uv.lock 锁定
-- 为 Grok Bot/Claude Code/Cursor/Grok Build 提供插件清单
+- 十专家席位（CHIEF/SCOUT/RISK/WHALE 等）与 35 个 SKILL.md 技能
+- 强制章程：RISK 否决、ticket 人工审批、单一发送、无私钥
+- 只读操作 CLI 读取 Jupiter 报价与链上权限，写本地 paper 账本 sqlite
+- 为四类宿主运行时提供插件清单，支持轮询与事件两种唤醒模式
 
 ## 适用场景
 
-- 在宿主 agent 运行时中搭建只读型 memecoin 研究席位
-- 以票据流程记录并审批研究/模拟操作
-- 审计 Jupiter 路由、持币集中度等链上数据
+- 用 agent 运行时搭建 memecoin 纸面交易研究台
+- 以只读方式筛选代币并做风险审计流程演练
+- 记录与追踪交易台决策与模拟账本
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: PumpGrok is a ten-seat Solana memecoin trading desk packaged as agent instructions, 35 skills, a hard security const
-> L22: - A host that can load `agents/`, `skills/`, and `rules/` (Grok Bot, Cursor, Claude Code, or Grok Build)
+> L18: - Plugin manifests for Grok Bot (`plugin.json`), Claude Code (`.claude-plugin/`), Cursor (`.cursor-plugin/`), and G
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b9d0c3b74c91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4f0ffaf5dc8b` · [字段定义](../../DATASET.md)*

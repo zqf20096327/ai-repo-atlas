@@ -2,9 +2,9 @@
 
 ⭐ 74 · Rust · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/axocoatl/axocoatl) · [官网](https://axocoatl.ai) · 个人维护
 
-**无人值守运行编程 agent 并出具签名回执的 CI 工具**
+**无人值守运行编码 agent 的宿主：执行检查、评审并出具签收回执**
 
-用 Rust 编写的单一可执行文件，用于在沙箱中无人值守地运行编程 agent（Claude Code、Codex 或本地模型）。运行以 YAML loadout 定义 writer、检查与 reviewer；沙箱为 rootless Podman 容器、无直接网络、经守护进程的出口代理按路由放行。主机在最终文件上执行用户指定的测试命令，另一个模型审查变更，产出 CI 退出码、SHA-256 校验的记录与 Ed25519 签名的 in-toto 回执，可验证、可保留为分支或 PR。内置 fix/qa/audit 等 loadout，支持本地 Ollama 模型或 OpenRouter。限制：本地审查模型需较大内存，Ubuntu 22.04 及更早版本被拒绝安装。
+一个开源 Rust 可执行文件，提供托管编码 agent 的运行环境：用户在仓库中提出改动请求，在仪表盘中跟踪会话（对话、文件、预览、终端、Git）。宿主按配置运行检查，并启动一个独立的只读评审模型，每次运行以 CI 退出码结束并产出可离线验证的签名字回执，记录判定、模型、检查与文件哈希。Writer 支持 Claude Code、Codex、Ollama 或 OpenRouter；仓库工具默认在本地 rootless Podman 中运行。已验证的安装路径为 Apple 芯片 macOS 与 Ubuntu 24.04。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Podman 沙箱隔离：无直接网络、非 root 用户、出口代理逐连接记录并拦截越权模型调用
-- 主机在最终文件上运行用户检查命令，另一模型审查，产出 CI 退出码与 JUnit/JSON Lines 记录
-- 每次运行产出 Ed25519 签名的 in-toto/DSSE 回执，可离线验证并与 checkout 比对
-- 五个内置 loadout（fix/fix-claude-code/fix-codex/qa/audit），可用 YAML 自定义
+- 宿主强制运行检查并由不同模型完成只读评审，失败轮次保留可追溯
+- 每次运行产出签名回执，记录模型、检查、评审与文件哈希，可离线验证
+- Writer 可选 Claude Code、Codex、Ollama、OpenRouter，支持本地与托管模型
+- 内置 headless fix loadout 与仪表盘两种工作方式
 
 ## 适用场景
 
-- 在 CI 中无人值守运行编程 agent 修 bug，由测试与审查模型把关
-- 让本地小模型编写代码、更强模型审查，全程本地运行
-- 需要可验证的变更回执与完整审计记录的自动化代码维护
-- 把 agent 产物保留为分支或 PR 并附签名回执
+- 无人值守让编码 agent 修问题并自动跑检查与评审
+- 保留每次 agent 改动的签名证据用于事后审计
+- 用本地小模型配合更强评审模型的组合完成任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L6: Claude Code, Codex or a local model works in a sandbox its model credential never
-> L83: the budgets and the prompt. `axocoatl run` hands one to the running daemon, which runs
-> L106: - **A verdict for CI.** Exit codes: 0 pass, 1 checks failed, 2 needs attention, 3 usage,
+> L3: **Run coding agents unattended, and let the host decide when they are done.**
+> L93: For unattended fixes, choose a writer and a different reviewer. The host runs
+> L114: One open-source Rust executable. No Axocoatl account or product telemetry.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `fb10ddd2d643` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2b2c5c9a09e1` · [字段定义](../../DATASET.md)*

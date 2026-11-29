@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/unstoppableweb/unstoppable-code) · [官网](https://unstoppable.ai) · 组织维护
 
-**把多个编码 agent 聚合到一个 IDE 的桌面/移动客户端**
+**并行运行多个编码 agent 的 AI IDE**
 
-面向使用编码 agent 的开发者的 AI IDE：将 Claude Code、Codex、Cursor 及本地模型聚合在一个应用中，可在流水线不同步骤选用不同提供商的模型，把提示、脚本与检查串成可复用工作流；支持每个任务独立 Git worktree 的并行 agent 工作、集成终端与浏览器，以及用移动 App 远程控制桌面。桌面与移动客户端以 MIT 许可发布，账号、AI 积分、云功能等托管服务闭源且不在本仓库；仓库不接受 pull request，且发布的是源码快照，可能滞后。
+一个桌面与移动客户端，让用户在单个应用中并行运行 Claude Code、Codex、Cursor 及本地模型，每个任务使用独立 worktree、终端与浏览器，按仓库分组。提供后台静默运行、需要审批时手机推送、用量达到限额时切换 provider 继续会话、多模型混排的流水线编排与定时触发、以及从 Claude Code 与 Codex 导入项目和会话。桌面端支持 Apple Silicon/Intel、Windows x64、Linux x64/arm64 安装包，也可从源码构建；账户与云服务为托管闭源服务。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 聚合 Claude Code、Codex、Cursor 与本地模型于单一应用
-- 流水线不同步骤可选用不同提供商的模型
-- 每个任务独立 Git worktree 支持并行 agent 工作
-- iOS/Android 移动端远程控制桌面上的工作
+- 多 agent 并行运行，每个任务独立 worktree、终端和浏览器
+- 用量达限时同一会话切换到其他 provider 或自有 AI 网关
+- 多模型混排流水线（如 Claude 构建、GPT 审查、末尾跑测试），可共享给团队
+- 移动端推送审批，脱离桌面也能回复 agent
 
 ## 适用场景
 
-- 在多个编码 agent 与模型之间按任务切换使用
-- 并行运行多个 agent 各自处理独立改动
-- 离开电脑时用手机查看和控制桌面上的 agent 工作
+- 同时开多个编码任务，手机上审批 agent 的提问
+- 按订阅计划混合使用 Claude Code、Codex、Cursor
+- 订阅达到用量上限时切到 OpenRouter 网关继续任务
+- 设置定时触发的多 agent 流水线
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: Unstoppable Code brings Claude Code, Codex, Cursor, and local models into one
-> L30: - **Work in parallel:** give each task its own Git worktree so agents can work
+> L7:  Run Claude Code, Codex, Cursor, and local models in parallel, each in its own
+> L52: - **Every agent, on your subscription:** run Claude Code, Codex, and Cursor on
+> L145: - `clients/desktop/`: the desktop app for macOS, Windows, and Linux
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1f86a8eb04f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5ef1be9d3d6f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/SAC-pytorch) · 个人维护
 
-**PyTorch 实现的 Soft Actor-Critic 强化学习算法库**
+**Soft Actor-Critic 强化学习算法的 PyTorch 实现**
 
-提供 Soft Actor-Critic（SAC）无模型强化学习算法的 PyTorch 实现及多篇论文的改进变体，覆盖 Dropout Q-Functions、塑性维持正则、SimBa 网络结构、分位数 Critic、Transformer-based Critic 等方向，每项改进均在 Citations 部分给出对应论文出处。面向强化学习研究与开发者，可通过 Python API 导入使用，附带的训练脚本以 uv run 运行 LunarLander 玩具示例。README 未列出 pip 安装命令与硬件要求。
+以 PyTorch 实现的 Soft Actor-Critic 及其多项改进：基础 SAC 之外还提供 Soft Mellowmax 单 critic 变体（仅在恰好一个 critic 时支持）和 DAMPER 回报优先梯度控制。使用方式为导入 SAC 类并传入 actor 与 critics 构造智能体，附带 LunarLander 训练脚本，用 uv 运行。README 大部分篇幅为约 20 篇所引论文的 BibTeX 引文。未提供安装包或文档站。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- SAC 算法的 PyTorch 实现
-- 集成多篇论文的改进（Dropout Q-Functions、SimBa、ReLU²、Simplicial Embeddings 等）
-- 提供 train_lunar.py 玩具训练脚本（uv run）
+- SAC 基础算法的 PyTorch 实现，通过构造 actor/critic 使用
+- 支持 Soft Mellowmax 单 critic 变体（仅限一个 critic）
+- 支持 DAMPER 回报优先梯度控制，含命令行开关
+- 附 LunarLander 训练脚本，可用 uv 运行
 
 ## 适用场景
 
-- 在 PyTorch 中直接使用 SAC 训练连续控制任务
-- 复现或对比 SAC 各改进论文的效果
-- 作为强化学习研究的算法基线代码
+- 在连续控制任务上训练 SAC 智能体
+- 实验 Soft Mellowmax、DAMPER 等 SAC 改进
+- 机器人或游戏环境中做 model-free 强化学习研究
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L1: ## SAC (Soft Actor Critic) - Pytorch
 > L3: Implementation of Soft Actor Critic and some of its improvements in Pytorch. Interest comes from watching this lectu
-> L15: uv run train_lunar.py
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `6c89a94147ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `28adcefdf2b8` · [字段定义](../../DATASET.md)*

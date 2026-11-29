@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/DeepSeek-Harness-Video-Director) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的可视化视频生产插件：画布式编排多源生成**
+**DeepSeek Harness 的节点画布视频生成编排插件**
 
-构建于 DeepSeek Harness 之上的视频生产插件，把脚本、提示词、图像、音频与视频生成组织为无限画布上的节点图（vd-workflow）。初学者可使用内置工作流，不必手工拼装各提供方调用；支持在同一项目中混用 Ollama、OpenAI 兼容端点、Codex Plan 与一个 ComfyUI 后端，含 Qwen3.8-27B 与 MiniMax-H3 的本地管线。需要已安装的 dsh CLI，通过 git clone + pnpm 构建后以插件形式装入；不自动安装模型或外部服务，媒体编辑功能需 ffmpeg。
+为 DeepSeek Harness 提供的可视化节点式视频制作插件：将脚本、提示词、图像、音频、视频生成为可连接的画布图（vd-node/vd-workflow），内置图像、H3 视频、H3 音频与提示词增强工作流。支持混合 Ollama、OpenAI 兼容端点、Codex Plan 与 ComfyUI 后端，项目级管理会话、任务与资产，任务队列支持断线重试、取消与可移植导出。安装需 Git、Node.js、pnpm 与已装的 dsh CLI，从源码构建后以 dsh plugin 命令装入 web profile；不静默安装模型或外部服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 画布式节点图连接文本/图像/音频/视频生成与输出
-- 同一项目混用 Ollama、OpenAI 兼容端点、Codex Plan 与 ComfyUI 后端
-- 内置图像、H3 视频、H3 音频与提示增强等开箱工作流
-- 跨浏览器标签共享工作流队列，主机重启后排队能力恢复
+- 无限画布上连接文本/图像/音频/视频生成节点，内置多套开箱工作流
+- 同一项目混合 Ollama、OpenAI 兼容端点、Codex Plan 与 ComfyUI 后端
+- 全本地部署路径：Ollama + ComfyUI，支持 Qwen3.8-27B 与 MiniMax-H3 流水线
+- 任务队列持久化：SSH 隧道断线自动退避重试，主机重启后按序恢复排队快照
 
 ## 适用场景
 
-- 在本地用 Ollama + ComfyUI 搭建全本地的图像/视频/音频生产管线
-- 不写代码，通过画布和内置工作流生成 MiniMax-H3 视频与音频
-- 在多个生成提供方之间按节点切换模型完成多阶段媒体创作
+- 在本地机器上搭建脚本到成片的视频生成流水线
+- 用画布把提示词增强、视频与音频生成节点串联执行
+- 为 DeepSeek Harness 侧边栏扩展多媒体制作能力
 
 ## 场景标签
 
-`视频生成` `图像生成` `工作流自动化` · 领域:效率与自动化
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L17: DeepSeek-Harness Video-Director is a video-production plugin built for DeepSeek Harness. It turns script, image, au
-> L12:  A visual, node-based video director for DeepSeek Harness.
+> L18: DeepSeek-Harness Video-Director is a video-production plugin built for DeepSeek Harness. It turns script, image, au
+> L22: We call canvas elements **vd-nodes** and the overall canvas graph a **vd-workflow**. A ComfyUI-backed vd-node execu
+> L83: You only need one working provider to begin. Video-Director does not silently install models, ComfyUI custom-node p
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `22a3ff73b689` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `7ebbcd835e00` · [字段定义](../../DATASET.md)*

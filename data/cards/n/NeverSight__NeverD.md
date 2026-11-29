@@ -1,16 +1,16 @@
 # NeverSight/NeverD
 
-⭐ 117 · C++ · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/NeverSight/NeverD) · 组织维护 · 中文 README
+⭐ 117 · C++ · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
 
-**基于 LLVM 的二进制分析与反编译引擎，面向 AI 代理**
+**给逆向工程师与 AI agent 用的二进制分析与反编译引擎**
 
-NeverD 是原生程序与智能合约的分析/反编译引擎，以 1:1 指令级 lift 为核心：加载 PE、ELF、Mach-O、EVM 字节码与 Solana SBF ELF，经手写语义的 Low/Med/High IR 管线输出 LLVM IR、C、Solidity、Rust 或重写后的二进制。默认严格模式，无 lifter 的指令抛异常而非猜测。CLI、集成方与 AI 代理通过纯 C API 使用同一引擎 libneverd；另有实验性 Android/iOS 源码恢复与可选 Qt 桌面工作台。项目标注 WIP，CMake 构建本地 LLVM fork 需 30–60 分钟。
+基于 LLVM 的原生程序与智能合约分析/反编译引擎，围绕 1:1 指令级提升构建，加载 PE/ELF/Mach-O、EVM 字节码与 Solana SBF ELF，手写语义 lifter，严格模式下未支持的指令抛错而非猜测。输出 LLVM IR、C、Rust、Solidity 面向的重构或改写后的二进制；单条流水线提供 lift、decompile、patch 多出口。CLI、集成方与 AI agent 通过纯 C API 使用同一引擎 libneverd。标注 WIP，改写与移动端恢复等路径为实验性。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ NeverD 是原生程序与智能合约的分析/反编译引擎，以 1:1 指令�
 
 ## 能力要点
 
-- 1:1 指令级 lift，严格模式默认开启，不支持指令抛 UnliftedInstruction
-- 单一管线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
-- 纯 C API（libneverd）供 CLI、集成方与 AI 代理共用，输出结构化 JSON 分析
-- 覆盖 x86-64/i386/AArch64/ARM32 及 MIPS、RISC-V、PowerPC、EVM、SBF 等目标
+- 1:1 指令级提升，手写语义 lifter，严格模式默认开启
+- 一条流水线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→改写二进制
+- 纯 C API 供 CLI、集成方与 AI agent 共用，输出结构化 JSON 分析
+- 覆盖 x86-64/i386/AArch64/ARM32/EVM/SBF，含 RISC-V、PowerPC、MIPS 档位
 
 ## 适用场景
 
-- 将无源码的二进制反编译为 C/Rust/Solidity 供审计
-- 为 AI 代理提供确定性的二进制结构化分析输出
-- 对 PE/ELF/Mach-O 做函数级补丁与二进制重写
-- 恢复 APK/IPA 中的源码（实验性）
+- 对原生二进制做反编译并恢复为 C/LLVM IR
+- 分析历史 EVM 合约字节码并输出 Solidity 面向代码
+- 为 Android/iOS 应用做实验性源码恢复
+- 给 AI agent 提供确定性的二进制分析接口
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `1c9619a97a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c19880bb3c7c` · [字段定义](../../DATASET.md)*

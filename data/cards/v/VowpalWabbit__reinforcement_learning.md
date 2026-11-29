@@ -2,9 +2,9 @@
 
 ⭐ 74 · C++ · MIT · 推送 2026-11-24 · [GitHub](https://github.com/VowpalWabbit/reinforcement_learning) · 组织维护
 
-**强化学习交互循环的 C++ 客户端库：Predict/Log/Learn/Update**
+**强化学习交互侧 C++ 集成库：Predict/Log/Learn/Update**
 
-Vowpal Wabbit 生态的交互侧集成库，为在线强化学习回路提供 Predict、Log、Learn、Update 等接口，并声明与最新版 VW 集成。面向需要在应用中嵌入强化学习决策循环的开发者，以 C++ 库形式提供源码构建：支持 Vcpkg + CMake Presets 一条路径，另给出 Ubuntu（apt + vcpkg）、macOS（homebrew）、Windows（vcpkg + Visual Studio）的系统特定构建说明。依赖 Boost、OpenSSL、cpprestsdk、flatbuffers 等，README 含 OpenSSL 与 cpprestsdk 的排障说明。
+Vowpal Wabbit 生态下的强化学习客户端库，提供 RL 循环交互侧的集成接口（Predict、Log、Learn、Update），以 C++14 编写并提供可选的 Python 绑定（pybind11，支持 Python 3.6+ 及 manylinux wheel）。源码经 git clone 获取，使用 vcpkg + CMake Presets 构建，Ubuntu/macOS/Windows 均有系统级依赖与构建说明（boost、cpprestsdk、flatbuffers、openssl、zlib 等），NuGet 打包可选开启。面向需要在其应用中接入 VW 强化学习回路的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Vowpal Wabbit 生态的交互侧集成库，为在线强化学习回路提供 Pr
 
 ## 能力要点
 
-- 提供 Predict / Log / Learn / Update 的 RL 交互循环接口
-- 与最新版 Vowpal Wabbit 集成（CI 跟踪）
-- 覆盖 Linux/macOS/Windows 三平台的构建说明（Vcpkg+CMake、apt、homebrew、Visual Studio）
+- 提供 RL 循环交互侧接口：Predict、Log、Learn、Update
+- 可选 Python 绑定（pybind11），提供 manylinux_2_28 wheel
+- vcpkg + CMake Presets 构建，Linux/macOS/Windows 三平台构建说明
+- 原生 NuGet 构建可打包依赖（RL_BUILD_NUGET=ON）
 
 ## 适用场景
 
-- 在生产服务中嵌入在线强化学习的预测与学习循环
-- 需要低延迟客户端库对接 Vowpal Wabbit 决策服务的场景
-- 跨平台 C++ 环境下搭建 RL 日志与更新链路
+- 在 C++ 应用中接入 Vowpal Wabbit 的强化学习学习回路
+- 为 RL 决策服务记录交互日志并回传更新
+- 通过 Python 绑定在 Python 项目中调用该库
 
 ## 场景标签
 
- · 领域:机器学习/强化学习基础设施
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L6: # RL Client Library
 > L7: Interaction-side integration library for Reinforcement Learning loops: Predict, Log, [Learn,] Update
-> L4: Integration with latest VW
+> L16: ### Building with Vcpkg + CMake Presets
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4aa976acb515` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3194b5778d5f` · [字段定义](../../DATASET.md)*

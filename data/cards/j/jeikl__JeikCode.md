@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/jeikl/JeikCode) · [官网](https://jeikcode.top) · 个人维护 · 中文 README
 
-**Rust 编写的跨平台 AI 编码 Agent（TUI/WebUI/桌面/OpenWrt）**
+**面向复杂工程开发的 Rust 跨平台 AI 编码 Agent**
 
-以纯 Rust 实现的开源 AI 编码 Agent，面向高复杂度生产软件工程场景。提供基于 Tree-Sitter 的语义代码图谱（12+ 语言、增量补丁）、98–99% KV-Cache 前缀保护机制、约 9k 的精简系统提示、Git 类状态机原子文件编辑与一键回滚。原生支持 OpenAI Chat/Responses、Anthropic Claude、Google Gemini、Ollama 五种协议，并对外暴露 OpenAI/Anthropic/Gemini 兼容服务端点。运行覆盖 Windows/macOS/Linux(x86/ARM) 与 OpenWrt 路由器，提供桌面安装包、CLI 一键脚本与 MCP 集成。注意：许可证为改编自 CC BY-NC 4.0 的非商业许可，商用需另行授权。
+以纯 Rust 编写的开源 AI Coding Agent，针对高复杂度生产软件工程场景。核心机制包括：基于 Tree-Sitter 的语义代码图谱（覆盖 12+ 语言）、append-only 字节不变性实现的 KV-Cache 保护、约 9k token 的精简系统提示，以及 TUI/WebUI/Tauri 桌面/后台守护进程/OpenWrt 路由器的多端形态。原生支持 OpenAI Chat/Responses、Anthropic、Gemini、Ollama 五种协议格式，并对外暴露 OpenAI/Anthropic/Gemini 兼容服务端点。许可为非商业+署名强制，商业用途需另行授权。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Tree-Sitter 语义代码图谱，支持 12+ 语言与业务自然语言查询
-- KV-Cache 前缀冻结保护（98–99%），宣称大幅降低 token 消耗
-- TUI/WebUI/Tauri 桌面/后台守护进程/OpenWrt 多端统一运行
-- 原生支持 OpenAI Chat/Responses、Anthropic、Gemini、Ollama 五种协议
+- 基于 Tree-Sitter 的语义代码图谱，支持业务自然语言查询代码
+- append-only 字节不变性机制实现 KV-Cache 保护
+- 支持 TUI/WebUI/桌面/守护进程/OpenWrt 路由器多平台形态
+- 原生接入 5 种协议格式并暴露三协议兼容网关端点
 
 ## 适用场景
 
-- 在终端或桌面用 AI Agent 进行复杂项目的编码与代码审查
-- 在 OpenWrt 路由器等低功耗设备上运行编码 Agent
-- 通过 OpenAI/Anthropic/Gemini 兼容端点让其他工具接入本 Agent
+- 在高复杂度代码库中进行 AI 辅助的代码阅读与修改
+- 通过业务自然语言检索理解陌生代码
+- 在 NAS、软路由等无头设备上以 CLI 运行编码 Agent
+- 为其他工具提供 OpenAI/Anthropic/Gemini 兼容的网关端点
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8d0c37ddd82e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `90047dd333de` · [字段定义](../../DATASET.md)*

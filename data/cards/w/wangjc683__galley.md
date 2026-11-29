@@ -2,9 +2,9 @@
 
 ⭐ 74 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/wangjc683/galley) · 个人维护 · 中文 README
 
-**本地优先的桌面个人 AI 助理，操作终端、文件与浏览器完成任务**
+**本地运行的个人 AI 助理：替你在终端、文件与浏览器中完成任务**
 
-运行在用户自己电脑上的 Tauri+Rust 桌面 AI 助理：通过主对话分派子任务到工作台，可执行终端命令、文件操作、键鼠控制、屏幕视觉，并经浏览器扩展操作用户已登录的 Chrome/Edge。支持接入任意模型（ChatGPT 账号登录或 API Key，含 Ollama 本地模型），任务解法沉淀为可复用技能，记忆与数据留在本机。附带 galley CLI 供 Claude Code 等外部 agent 作为 Supervisor 接入；macOS/Windows 提供安装包，iPhone 应用开发中。
+基于 Tauri + Rust Core + Python runner 的桌面 AI 助理应用，内置 GenericAgent 衍生引擎，可直接操作终端、文件、键鼠、屏幕视觉与已登录的 Chrome/Edge 浏览器。长任务交由工作台子任务执行，完成后汇报；支持自建待办与提醒、用户备忘录、定时任务、WeChat/飞书/Telegram/Discord IM 通道。GUI 与 CLI 为对等前端，外部 agent（如 Claude Code）可经 galley CLI 以 Supervisor 身份接入同一会话。数据与记忆留在本机。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 系统级执行：终端、文件、键鼠、屏幕视觉、ADB 手机
-- 操作已登录浏览器的扩展，无需重新登录
-- 任意模型接入：内置多家预设，兼容 OpenAI/Anthropic 端点及 Ollama 本地模型
-- galley CLI 供 Claude Code/Codex 等外部 agent 作为 Supervisor 共用会话
+- 系统级执行：终端、文件、键鼠、屏幕视觉、ADB 控制手机
+- 浏览器扩展接入用户已登录的 Chrome/Edge，无需重复登录
+- 子任务交接与回报机制，assistant 校验子任务结果
+- galley CLI 供外部 agent（Claude Code/Codex）作为 Supervisor 接入
 
 ## 适用场景
 
-- 在本机用自然语言完成订票、查单、填表等日常任务
-- 把长任务交给子任务工作台并行执行并汇报结果
-- 让 Claude Code 等外部 agent 通过 CLI 接管和分派任务
+- 让助理在本机代为订票、查订单、填表单
+- 用自然语言把周期性工作设为定时任务
+- 在微信/飞书等 IM 上与同一助理对话
+- 让 Claude Code 通过 CLI 检查和驱动 Galley 会话
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L25: **Galley is a personal assistant that runs on your own computer.**
-> L27: - **It does the work** — terminal, files, and the browser you're already signed into: booking tickets, checking ord
-> L45: - 🖥️ **System-level execution** — terminal, files, keyboard and mouse, screen vision, even a phone over ADB: from l
+> L44: Powered by the bundled engine — a derivative work of GenericAgent, shipped inside the installer, ready on first lau
+> L50: - 🔌 **Any model, including local ones** — sign in with ChatGPT to use your plan, or bring your own API key: presets
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1a46e6384dbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `22b0408afe3b` · [字段定义](../../DATASET.md)*

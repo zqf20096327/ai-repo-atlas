@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/stbenjam/skillsaw) · [官网](https://skillsaw.org/) · 个人维护
 
-**AI 编码代理指令文件的 linter：校验结构与安全**
+**AI 编码代理配置文件的 linter：检查 skills/hooks/MCP 配置**
 
-面向使用 AI 编码代理的团队的 lint 工具：校验 Claude Code、OpenAI Codex、Cursor、Copilot、Grok Build、Google Antigravity 等多种生态的 agent 指令与插件文件（SKILL.md、AGENTS.md、plugin.json、hooks.json、MCP 配置等）的结构与格式，并检测供应链风险（危险生命周期钩子、prompt 注入隐藏载荷、危险环境变量、嵌入凭据）。提供确定性自动修复、baseline 渐进采用、字母评级与多种输出格式（JSON/SARIF/HTML 等），支持本地、CI 与 agent 工作流。无需安装即可用 uvx 运行。
+面向 AI 编码代理的配置文件 linter，覆盖 skills（SKILL.md）、插件、指令文件（CLAUDE.md/AGENTS.md）、hooks 与 MCP 配置，跨多个代理生态校验结构（schema、frontmatter、manifest），检测供应链风险（危险生命周期钩子、未列入白名单的 MCP 服务器、prompt 注入、隐藏编码载荷），并按研究指南审查内容质量。提供 skillsaw fix 确定性自动修复、baseline 渐进采纳、CI 集成与多种输出格式（JSON/SARIF/HTML 等），并输出字母等级报告卡。以 PyPI 包分发，可用 uvx 免安装运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖十余种 AI 编码生态的结构与 schema 校验
-- 供应链安全检查：RCE 钩子、不可见 Unicode 注入、高危环境变量、凭据
-- 安全修复自动执行（skillsaw fix），其余给出面向 agent 的修复指引
-- 每次运行输出基于违规密度的字母评级与报告卡
+- 跨多个代理生态的结构与兼容性校验（SKILL.md、插件、MCP 配置等）
+- 供应链安全检查：危险 hooks、MCP 白名单、prompt 注入与隐藏载荷检测
+- skillsaw fix 提供确定性自动修复，baseline 支持只拦截新增问题
+- 支持 CI 集成与 JSON/SARIF/HTML/Code Climate 输出格式
 
 ## 适用场景
 
-- 团队统一审查 CLAUDE.md / AGENTS.md 等代理指令文件的质量
-- 在 CI 或 PR 中拦截 agent 配置的供应链攻击与注入风险
-- 把存量项目逐步纳入 lint 约束而不阻断现有工作
+- 为使用 skills/插件/MCP 的代理仓库做配置质量检查
+- 在 CI 中拦截供应链风险（如 curl|sh 钩子、未审 MCP 服务器）
+- 渐进式治理存量配置，通过 baseline 只关注新增违规
 
 ## 场景标签
 
- · 领域:开发工具/AI 代理配置
+ · 领域:开发者工具/代码与配置质量
 
 ## 证据(README 行号)
 
 > L7: A linter for the files that steer AI coding agents.
-> L12: prose. skillsaw gives them a linter. It validates structure across every major
-> L13: AI coding ecosystem, guards against many supply-chain attacks, and applies content
+> L62: - **Multi-ecosystem structure & compatibility:** schema, frontmatter, and manifest validation for Agent Skills (`SK
+> L86: skillsaw works locally, in CI, and inside coding-agent workflows. It provides
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d037091043e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a0d5969b6f48` · [字段定义](../../DATASET.md)*

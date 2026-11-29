@@ -1,10 +1,10 @@
 # meshapplied/goethe
 
-⭐ 89 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 组织维护
+⭐ 89 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/meshapplied/goethe) · [官网](https://goethe.sh) · 个人维护
 
-**自有基础设施上三步部署模型的推理网关与运行时**
+**自托管推理网关：在自己机器上三步提供 OpenAI 兼容 API**
 
-Rust 编写的自托管推理服务：把一台机器变成兼容 OpenAI、Anthropic、LiteLLM API 的模型网关，模型按名称路由，多模型可并存、大模型可跨 GPU 分片。内置密钥哈希存储、限速与过期控制、per-model/per-key 指标（TTFT、decode 速度、GPU 占用），重启后自动恢复已加载模型。提供一键安装脚本、Docker 镜像与交互式菜单；自带 CUDA 运行时，仅需 NVIDIA 驱动，优化 kernel 包不可用时回退到 SGlang 或 llama.cpp。
+Rust 编写的模型服务网关，把一台机器变成兼容 OpenAI/Anthropic/LiteLLM 的 API 端点：安装后添加模型，应用、团队或其它机器指向同一地址即可调用。通过优化内核包加速受支持的 GPU 模型，无内核包时回退到 SGlang 或 llama.cpp 运行时；GGUF 模型经 llama.cpp 提供。提供 API key 哈希存储与限速/过期/撤销管理、按模型和 key 的指标统计、跨多 GPU 拆分大模型与重启自动恢复。依赖 NVIDIA 驱动，自带 CUDA 运行时。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ Rust 编写的自托管推理服务：把一台机器变成兼容 OpenAI、Anthr
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个地址同时兼容 OpenAI/Anthropic/LiteLLM 客户端
-- 密钥仅存哈希，支持限速、过期、作用域与吊销
-- goethe metrics 按 model/key 统计 TTFT、decode 速度与 GPU 使用
-- 支持 GGUF 模型（经 llama.cpp）与跨 GPU 模型分片
+- 单地址同时兼容 OpenAI、Anthropic、LiteLLM 三种 API 的自托管网关
+- 优化内核包加速，不可用时依次回退 SGlang/llama.cpp
+- API key 仅存哈希，支持限速/过期/作用域/续期/撤销
+- 自带 CUDA 13 运行时与编译器，机器无需另装 CUDA toolkit
 
 ## 适用场景
 
-- 在自有服务器或云 GPU 上托管模型并给团队共享一个 API 地址
-- 让 prompts 和数据不出自控硬件的私有推理部署
-- 一台机器并排跑多个模型并按名称路由请求
+- 在自有工作站或服务器上托管模型并对外提供 API
+- 团队或多台机器共享同一模型服务地址
+- 数据不出本地的私有化 LLM 部署
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Rust 编写的自托管推理服务：把一台机器变成兼容 OpenAI、Anthr
 
 ## 证据(README 行号)
 
+> L16:  Run and share your models on your own infra in 3 steps, and run them fast.
 > L20: Goethe turns a machine into your own API, compatible with OpenAI, Anthropic and LiteLLM clients. Install it, add a 
-> L44: goethe start    # quick setup: install a model, serve it and open the gateway
+> L99: - Optimised kernel packs need `goethe login` on the node. If optimised kernels are not available for a given model,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cea6332041c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `932560ddb7ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 79 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Gyyyn/OpenWebTTS) · 个人维护
 
-**本地自托管的 TTS 网页应用：用本地模型朗读 PDF/EPUB**
+**自托管 TTS 网页应用：本地朗读 PDF/EPub 文档**
 
-面向终端用户的自托管文本转语音 Web 应用：读取 PDF、EPUB 等文档及 URL，用本地 TTS 引擎生成语音朗读，无需订阅与联网跟踪。支持 Piper、Kokoro、Coqui（XTTS2）、Chatterbox（开发中）多种引擎，内置模型下载器；提供 10 秒 wav 语音克隆、无文本 PDF 的自动 OCR、自动跳过页眉页脚等文档处理功能。运行方式为克隆仓库、Python venv 装依赖并用 npm 构建，详见 BUILD.md。Coqui 部分仅支持 XTTS2。
+开源、隐私优先的自托管文本转语音网页界面，定位为 Speechify 与 ElevenReader 的替代品。读取 PDF、EPub 及 URL 等文档并转语音，支持多 TTS 引擎（Piper、Kokoro、Coqui、Kitten、Google Cloud TTS），支持用 10 秒 wav 文件克隆声音，含自动 OCR、跳过页眉页脚、离线运行与无障碍选项。安装方式为 clone 仓库后用 venv 安装 Python 依赖并用 npm 构建，详见 BUILD.md。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 Piper/Kokoro/Coqui/Chatterbox 多引擎并内置模型下载器
-- 10 秒 wav 文件即可语音克隆
-- 无文本 PDF 自动 OCR 并跳过页眉页脚
-- 离线优先、可自托管
+- 支持 Piper、Kokoro、Coqui、Kitten、Google Cloud TTS 等多 TTS 引擎
+- 10 秒 wav 文件进行声音克隆
+- 自动 OCR 处理无文本层 PDF
+- 自托管、可离线运行
 
 ## 适用场景
 
-- 本地朗读 PDF/EPUB 等文档且不上传数据
-- 用阅读障碍辅助工具收听文档内容
-- 用自己的声音克隆配音朗读
+- 本地朗读 PDF/EPub 文档而不上传到云端
+- 为阅读障碍用户配置无障碍 TTS 阅读器
+- 用自己的声音克隆朗读文档
 
 ## 场景标签
 
-`语音合成` `OCR` · 领域:内容生成
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: # OpenWebTTS: Local Text-to-Speech Web UI
-> L7: OpenWebTTS is the open-source, privacy-first alternative to Speechify and ElevenLabs. Run it locally, use any TTS en
-> L27: See `BUILD.md` for detailed instructions. If you know what you're doing: clone the repo, install Python dependencie
+> L7: OpenWebTTS is the open-source, privacy-first alternative to Speechify and ElevenReader. Run it locally, use any TTS 
+> L29: ## Supported TTS models
+> L33: |**Piper**|Supported|**Recommended:** Use the integrated model downloader. **Manual:** Download a voice model from 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `522dd17c431c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7c549ebbdd35` · [字段定义](../../DATASET.md)*

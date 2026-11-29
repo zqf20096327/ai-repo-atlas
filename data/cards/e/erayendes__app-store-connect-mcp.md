@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
 
-**为 AI 客户端提供 App Store Connect 全量 API 的本地 MCP 服务器**
+**让 AI 通过 MCP 直接操作 App Store Connect/TestFlight 的本地服务器**
 
-基于 Apple OpenAPI 规范生成的 MCP 服务器，覆盖 App Store Connect API 与 App Store Server API（StoreKit 2），提供 13 个 profile、33 个子 profile、共 928 个工具（剔除 123 个已废弃操作，888 个生成工具加 40 个手写工具），用户可按需选择 profile。本地运行：从 macOS Keychain 读取 App Store Connect 密钥并签发短期令牌直连 Apple。对改价、删除、发布等不可逆操作默认要求确认。可通过 npx 一条命令完成安装向导，需 Node.js 20.19+。作者以个人身份在业余时间维护，MIT 许可。
+Heimdall 是一个基于 Apple 官方 OpenAPI 规范生成的 MCP 服务器，覆盖 App Store Connect API 与 App Store Server API（StoreKit 2），提供 14 个 profile、790 个工具。每个 profile 作为独立的小 MCP 服务器运行，可按需增删，提供 starter packs 按角色推荐组合。写入类操作前要求确认，支持只读模式；密钥存于 macOS Keychain，本地运行经 stdio 通信。个人业余开发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 从 Apple OpenAPI 规范生成 928 个工具，覆盖 13 个 profile（TestFlight、订阅、定价、评论、Xcode Cloud 等）
-- 本地运行，密钥存于 Keychain，签发短期令牌直连 Apple
-- 高风险变更（定价、删除、发布、外部测试）默认确认后才执行
-- npx 一条命令安装向导，含密钥配置与 profile 选择
+- 从 Apple OpenAPI 规范生成 738 个工具并手写 52 个，共 790 个
+- 14 个 profile/51 个子 profile 按需加载与增删
+- 写入前确认机制（CONFIRM 输入、专用确认窗口）与审计日志（audit 命令）
+- 密钥经 macOS Keychain 保存，本地 stdio 通信不经中间层
 
 ## 适用场景
 
-- 让 Claude/Codex/Cursor 等 AI 客户端直接操作我的 App Store Connect 账户
-- 用对话方式汇总商店评论、查询各国订阅价格
-- 通过 AI 完成版本送审、TestFlight 分组等日常操作
+- 让 AI 汇总差评并起草回复、排查卡在审核的构建
+- 一句话在全球各国家/地区调整订阅定价
+- 通过 AI 完成 TestFlight 分组添加构建等操作
 
 ## 场景标签
 
- · 领域:iOS/macOS 开发者工具
+ · 领域:开发者工具/App Store 运营
 
 ## 证据(README 行号)
 
-> L33: One MCP server for the **App Store Connect API** and the **App Store Server API (StoreKit 2)**, built from Apple's 
-> L45: ### Runs on your machine
+> L29: One package for the **App Store Connect API** and the **App Store Server API (StoreKit 2)**, built from Apple's own
+> L43: ### Runs on your machine
+> L80: npx -y @erayendes/asc-mcp setup
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `94facbafe33a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b0f9e0a2ee68` · [字段定义](../../DATASET.md)*

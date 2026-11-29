@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
 
-**开源网页与 AI 多源聚合搜索助手，含隐私/碳足迹提示**
+**面向普通用户的跨搜索引擎与 AI 工具聚合助手**
 
-Aspiral（前身为 Findto）是一个开源搜索助手：在同一界面用同一关键词检索多个网络来源与 AI，提供新闻/视频信息流、实时趋势、语音搜索、本地存储的搜索历史与自动补全。每个搜索来源显示估计的安全、隐私与碳足迹等级，来源由社区按开放访问、隐私与合规标准筛选。不存储用户搜索，以网页应用形式提供，移动与桌面商店版本标注为即将上线。
+开源的 Web 与 AI 检索助手：同一关键词可同时提交到多个搜索引擎与 AI 工具，并提供社区策展的新闻/视频信息流、本地趋势、来源的安全/隐私/碳足迹信息、本地保存的最近 10 条搜索历史、自动补全、语音搜索与以图/文件反向搜索。搜索源由社区按开放性与合规标准策展，不存储用户搜索。通过 Aspiral.app 网页使用，AGPL-3.0-only 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Aspiral（前身为 Findto）是一个开源搜索助手：在同一界面用同
 
 ## 能力要点
 
-- 同一关键词跨多来源去中心化检索
-- 来源的隐私、安全与碳足迹估计等级展示
-- 语音搜索、自动补全与本地存储的最近 10 条搜索历史
-- 社区按开放访问与隐私合规标准筛选来源
+- 同一关键词同时查询多个搜索引擎与 AI 工具
+- 搜索源附带安全、隐私与碳足迹估计信息
+- 语音搜索与图像/文件反向搜索
+- 本地保存最近 10 条搜索历史，声明不存储用户搜索
 
 ## 适用场景
 
-- 一次输入同时查询多个搜索与 AI 来源
-- 查看各搜索来源的隐私与碳足迹估计后再选择
-- 浏览社区筛选的可信来源新闻与趋势
+- 一次输入同时对比多个搜索源与 AI 工具的结果
+- 查看社区策展的可信新闻与视频信息流
+- 了解各搜索源的隐私与碳足迹水平
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Aspiral（前身为 Findto）是一个开源搜索助手：在同一界面用同
 
 ## 证据(README 行号)
 
-> L14: ## Open Source Assistant for the Web and AI
-> L16: Aspiral is an open source assistant to search and discover content across the Web, AI, and trusted sources.
-> L28: |**Decentralized Search**|Search the same term on multiple sources.|✅|
+> L16: **Aspiral** is an open-source assistant built to search and discover content across the Web, AI, and trusted source
+> L18: - Query the same term across multiple search engines and AI tools at once.
+> L40: - **Search Source Info:** View estimated level of security, privacy and carbon footprint of selected search source.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c459a7ae8ca3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a09eefd7b01b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Balanov/shim
 
-⭐ 88 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护 · 中文 README
+⭐ 88 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
 
-**零依赖的本地优先终端 AI harness：接任意模型、MCP 与 Skills**
+**终端里的本地优先 AI harness：接任意模型、MCP 与技能**
 
-Go 编写的单静态二进制 CLI，作为终端与模型、MCP 服务器、Agent Skills 之间的适配层。内置 OpenAI 兼容与 Anthropic 适配器及多家预设（Ollama、LM Studio、llama.cpp、OpenRouter 等），本地 GGUF 权重需经这些推理服务器运行，Shim 自身不含推理引擎。可用本地小模型作命令路由，把自然语言管理请求翻译为白名单命令，变更类命令需确认；默认 ask 权限模式要求写文件、shell 与 MCP 调用须确认。仅用 Go 标准库，配置为纯 JSON，会话为 JSONL 追加，密钥仅从环境变量读取。
+面向偏好终端的用户，Shim 定位为终端、模型 API、MCP 服务器与 Agent Skills 之间的适配器：单个静态二进制、零运行时依赖、无遥测。自然语言经白名单路由翻译为命令（变更类命令需确认），也提供完整脚本化 CLI；支持 OpenAI 兼容与 Anthropic 适配器及多个预设 provider，MCP 支持 stdio 与 Streamable HTTP，技能按需懒加载 SKILL.md。默认 ask 权限模式，含只读/自动模式与工作区路径防护。README 声明其非推理引擎、非 OS 沙箱。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的单静态二进制 CLI，作为终端与模型、MCP 服务器、Age
 
 ## 能力要点
 
-- 单个静态二进制，零运行时依赖，仅用 Go 标准库
-- 支持任意 OpenAI 兼容/Anthropic HTTP API，附 Ollama/LM Studio/llama.cpp 等预设
-- MCP（stdio 与 Streamable HTTP）与 SKILL.md 懒加载技能发现
-- 本地小模型作为白名单命令路由，变更操作需确认
+- 单个静态二进制，零运行时依赖（仅 Go 标准库），无 TUI/守护进程
+- 自然语言经白名单路由翻译为 CLI 命令，变更操作需确认
+- 原生 OpenAI 兼容与 Anthropic 适配器，预设 ollama/lmstudio/llamacpp 等接入
+- MCP over stdio 与 Streamable HTTP，SKILL.md 按目录懒加载
 
 ## 适用场景
 
-- 在终端统一接入多家云端与本地模型
-- 给 coding agent 挂载 MCP 工具与 Agent Skills
-- 用自然语言管理模型、技能与 MCP 配置
+- 在终端里用自然语言配置和管理多个模型与 MCP 工具
+- 接入本地推理服务器（Ollama/LM Studio/llama.cpp）离线使用
+- 统一管理 Agent Skills 并按权限模式控制 agent 行为
 
 ## 场景标签
 
@@ -37,9 +37,10 @@ Go 编写的单静态二进制 CLI，作为终端与模型、MCP 服务器、Age
 
 ## 证据(README 行号)
 
-> L27: - **Use a local mini-model as the command router.** It translates management requests into an allowlisted command. 
+> L1: SHIM — any model, any tool, just type. One small adapter between the terminal, models, MCP, Skills and tools.
+> L2:  A tiny, local-first AI harness for people who prefer a terminal.
+> L24: **Shim is the small adapter between you and all of that.**
 > L117: “Any model” means any model exposed through a supported HTTP API. GGUF and other local weights run through Ollama,
-> L195: |OpenCode|Full-featured provider-agnostic terminal workspace|No TUI/server surface; conversational setup and a tin
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `2ad200575458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ddf12b2efe8f` · [字段定义](../../DATASET.md)*

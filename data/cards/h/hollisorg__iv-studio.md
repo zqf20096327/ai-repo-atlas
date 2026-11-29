@@ -2,9 +2,9 @@
 
 ⭐ 152 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
-**本地 AI 短片制作桌面应用：固定角色演员+剪辑+语音音乐**
+**在本地 PC 上用 AI 生成短片的桌面工作室，支持循环角色与剪辑**
 
-Infinite Variance 出品的免费开源桌面应用，用于在本地 PC 制作短片：给固定角色（recurring actor）配置面孔与声音，编写镜头、生成预览并全尺寸成片，支持 MiniMax H3、Seedance 2.5、MiniMax H3 Image 等模型，通过驱动本地 ComfyUI 渲染，也可选用 RunPod/Modal/Comfy Cloud 云 GPU。内置图像、音乐、配音生成与视频剪辑器，提供 217 个 MCP 工具供 Claude Code、Codex、Hermes 等 agent 操作，聊天也支持本地 Ollama 模型与 Whisper 离线语音识别。提供 Windows/macOS/Linux 安装包。
+Infinite Variance 出品的免费桌面应用（Electron），用于在个人电脑上制作短片：为循环角色设定面孔与声音，写镜头、预览、全尺寸渲染，生成图片、歌曲与台词，并在内置编辑器中剪辑导出。渲染由用户自己的 ComfyUI 驱动，也可切换到 RunPod/Modal 云 GPU 或 Comfy Cloud。内置 247 个 MCP 工具，Claude Code、Codex 或 Hermes 可通过聊天控制应用操作；本地语音识别用 Whisper。首次 H3 渲染前需同意携带 MiniMax 使用限制的条款。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Infinite Variance 出品的免费开源桌面应用，用于在本地 PC 制作�
 
 ## 能力要点
 
-- 固定角色（面孔+声音）跨镜头生成，MiniMax H3 / Seedance 2.5 视频与图像生成
-- 驱动本地 ComfyUI 渲染，数据不离开本机，可选 RunPod/Modal/Comfy Cloud 云 GPU
-- 217 个 MCP 工具供 Claude Code / Codex / Hermes 操作，聊天支持本地 Ollama
-- 内置剪辑器、配音/音乐/音效生成、Whisper 离线语音输入与字幕
+- 循环角色系统：给角色设定面孔与声音后跨镜头复用
+- 聊天集成 Claude Code/Codex/Hermes 与本地 Ollama 模型，247 个 MCP 工具
+- 内置 Whisper 语音识别、Stable Audio 3 音效与多模型 LoRA 管理
+- 支持本地 ComfyUI、RunPod/Modal 云 GPU 与 Comfy Cloud 多种渲染后端
 
 ## 适用场景
 
-- 在本地电脑制作带固定角色形象的 AI 短片
-- 通过对话让 Claude Code 等 agent 代为写提示词、渲染与管理剪辑
-- 没有强显卡时改用按秒计费的自有云 GPU 渲染
+- 在自己的电脑上制作带固定演员的 AI 短片
+- 用 Claude Code 等编码 agent 通过对话驱动镜头生成与剪辑
+- 没有强显卡时按秒计费地在云 GPU 上渲染镜头
 
 ## 场景标签
 
-`视频生成` `图像生成` `语音合成` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: A free Infinite Variance desktop app for making short films with
-> L20: MiniMax H3 on your own PC. Give a recurring actor a face
 > L22: pictures, songs and spoken lines, cut it all together and export. IV Studio drives your own
+> L68: - **Local AI.** Pick Local AI and the chat runs on a model in your own Ollama, free and on your
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `6367fcf64a9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `22571f75b017` · [字段定义](../../DATASET.md)*

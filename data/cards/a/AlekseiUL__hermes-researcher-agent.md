@@ -2,15 +2,15 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AlekseiUL/hermes-researcher-agent) · [官网](https://t.me/Sprut_AI) · 个人维护
 
-**面向 Hermes Agent 的公共源研究 agent 配置档案**
+**面向研究者的隐私安全 Hermes 研究代理配置：产出证据分级决策简报**
 
-为 Hermes Agent 打包的研究员 profile 发行版：以一条命令从 GitHub 安装整个档案，含研究技能包、安全边界与辅助脚本。工作流为问题→决策框架→模式路由→来源梯度→证据收集→谱系归组→反例搜索→证据门→决策简报；内置 GitHub 牵引力检查、Reddit 公开回退搜索、YouTube 有界采集、文档转 Markdown、来源可达性诊断等 Python 工具。默认不携带 API key、私有数据或凭据，登录墙与限流源被标注为覆盖缺口而非绕过。面向需要可复用、证据分级研究 profile 的构建者与团队。
+为 Hermes Agent 打包的研究者配置发行：覆盖公开来源检索、GitHub/Reddit/YouTube 采集、文档转 Markdown 摄入、来源谱系去重与反例搜索，输出含结论、证据、解释、警示与下一步的决策简报。内置 evidence gate 与 research-run/v1 可复现产物校验，默认不触碰私有数据、cookie 或凭据；Python 助手脚本可独立运行，安装无需 API key，模型提供方由用户自行配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 证据门与反例门：决策相关声明须寻找反证或记录覆盖缺口
-- 来源谱系检查：镜像与转载算一条证据线而非独立证明
-- GitHub 牵引力 / Reddit 公开回退 / YouTube 有界采集等无 Cookie 辅助脚本
-- 文档摄取技能将 PDF/DOCX/PPTX 等转为 Markdown 后进入证据门
+- evidence gate：检查来源质量、新鲜度、警示与下一步动作
+- 来源谱系检查：同一公告的镜像转载只计一条证据线
+- 反例门槛：决策相关断言须寻找相反证据或记录覆盖缺口
+- 文档摄入技能：PDF/DOCX/PPTX/XLSX/EPUB 等转 Markdown
 
 ## 适用场景
 
-- 比较工具、仓库或供应商并拿到带证据分级的决策简报
-- 核查 GitHub 仓库的真实采用度而非仅看 star
-- 跨机器复用同一套安全研究 profile
+- 对工具、厂商、仓库或公开说法做证据分级对比研究
+- 判断某 GitHub 仓库是真有采用还是只有 star
+- 把公开文档批量转成 Markdown 后做带引用的分析
 
 ## 场景标签
 
-`科研工具` `网页抓取` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L7: A privacy-safe Hermes Agent profile for public-source research, document ingestion, source scouting, evidence gradin
 > L11: This repository packages a clean researcher profile for Hermes Agent. It is built for people who need an AI researc
-> L17: This repository packages a Hermes profile distribution for:
-> L37: - **Hermes profile distribution** — install the whole profile from GitHub with one command.
+> L38: - **Evidence gate** — every serious answer checks source quality, freshness, caveats, and next move.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `4e0eda8c565a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5ea397df8259` · [字段定义](../../DATASET.md)*

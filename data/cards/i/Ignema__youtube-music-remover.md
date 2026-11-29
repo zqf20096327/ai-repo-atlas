@@ -2,9 +2,9 @@
 
 ⭐ 78 · Kotlin · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Ignema/youtube-music-remover) · [官网](https://f-droid.org/packages/com.musicremover.app/) · 个人维护
 
-**用 AI 音频分离从视频中去除背景音乐、保留人声**
+**从视频/音频中分离并去除背景音乐、保留人声的工具**
 
-Murem 提供视频背景音乐去除功能：通过 AI 音频分离模型（Kim Vocal 2 默认、UVR-MDX-NET、Mel-Band/BS-RoFormer 等）分离人声与伴奏，支持 yt-dlp 覆盖的 YouTube、TikTok 等 1000+ 站点及本地文件。形态包括 Jupyter notebook、Gradio Web UI、FastAPI API 服务器和 Android 应用（APK 从 Releases 下载，可经 mDNS 连接 PC 服务器或 Termux 本地运行）。声明仅供教育与个人使用，需自行遵守平台条款与版权法。
+Murem 通过 AI 人声分离模型（MDX-NET、RoFormer 等）从视频或音频文件中移除背景音乐并保留人声与对白，输入支持 yt-dlp 覆盖的 YouTube、Instagram、TikTok 等 1000+ 站点链接及本地文件。提供四种形态：Android 应用（可在手机上用 ONNX Runtime 完全离线处理）、PC 服务器（FastAPI + WebSocket 任务接口）、Gradio Web UI 和 Jupyter notebook。Android 端含处理队列、波形播放器、cookies 管理等功能；服务器端可用 Docker 运行，GPU 可选加速。声明仅用于教育和个人用途。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Murem 提供视频背景音乐去除功能：通过 AI 音频分离模型（Kim 
 
 ## 能力要点
 
-- 支持 yt-dlp 覆盖的 1000+ 视频站点与本地文件
-- 5 个内置分离模型 + 自定义 audio-separator 模型
-- 提供 notebook、Gradio Web UI、API 服务器与 Android 应用四种形态
-- 批处理队列、任务取消、WebSocket 实时进度等 API 功能
+- Android 端三种处理模式：手机内 ONNX 离线、Termux 本地服务器、PC 服务器（可用 GPU）
+- 内置 yt-dlp 支持粘贴多个链接、导入 .txt 及本地音视频文件
+- 提供 REST API 与 WebSocket 的任务处理接口，含批量处理与取消
+- 服务器端支持任意 audio-separator 模型与 RoFormer 模型
 
 ## 适用场景
 
-- 去除视频背景音乐以保留人声对白
-- 批量处理多个视频链接的人声分离
-- 通过手机应用远程调用 PC 上的分离服务器
+- 从 YouTube 等平台视频链接中去除背景音乐只留人声
+- 在手机上离线处理本地音视频文件
+- 用 PC 服务器配合 GPU 批量处理大量链接
 
 ## 场景标签
 
- · 领域:音频处理/视频工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L8: Remove background music from any video while keeping the vocals and dialogue intact.
-> L10: Uses AI-powered audio separation to isolate vocal tracks. Supports YouTube, TikTok, Instagram, Twitter, Vimeo, and 
+> L10: Remove the background music from any video or audio file and keep the voices and dialogue.
+> L12: Murem uses AI vocal separation. It takes links from YouTube, Instagram, TikTok, Vimeo and 1000+ other sites through
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3ca1428b7101` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `58efd1b49343` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Elevatormusic/hermes-warm-compaction) · 个人维护
 
-**Hermes Agent 的上下文压缩插件：利用前缀缓存加速压缩**
+**为 Hermes Agent 提供热缓存上下文压缩的插件**
 
-面向 Hermes Agent 的 context engine 插件。压缩时将主模型的最后一次请求连同新增行与交接指令重发，使服务器复用已缓存前缀、只读取新行，从而缩短压缩耗时；主模型生成含 Goal/User instructions 等六个标题的 Markdown 交接摘要，代码层附加记录命令与文件变更的 work ledger。仅使用文档化插件 API，无需补丁宿主；带模型回退与 ledger-only 回退路径。需 Hermes Agent 45871e10 或更高版本、Python 3.10+，无第三方依赖；加速效果依赖同一模型与服务器前缀缓存。
+作为 Hermes Agent 的 context engine 插件，在每次上下文压缩时让主模型在已缓存的前缀上续写交接摘要，服务器只需读取新增内容，从而缩短压缩耗时。插件仅使用 Hermes 文档化插件 API，不修改宿主代码；包含由代码生成的工作台账、模型回退摘要与仅台账摘要三级降级路径。可配置压缩阈值、尾部保留、摘要词数、提供商白名单等；要求 Hermes 特定版本与 Python 3.10，无第三方依赖。README 中的耗时与事实保留数据来自约 105K token 的合成会话测试。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 压缩时重发上次请求以复用前缀缓存，中位压缩时间 16.8s（对比内置 78.5s）
-- 生成六标题 Markdown 交接摘要并保留近期原文尾部
-- 代码生成的 work ledger 记录命令退出码与文件变更
-- 支持阈值、尾部长度、超时等多项配置，含模型回退与 ledger-only 回退
+- 主模型在缓存前缀上写交接摘要，服务器只读新增行
+- 代码生成的工作台账：记录命令退出码与被改动文件
+- 三级降级：warm 请求→模型回退→仅台账摘要
+- 仅用文档化插件 API，无需修改 Hermes 宿主
 
 ## 适用场景
 
-- Hermes Agent 长会话中加速上下文压缩
-- 本地模型写不出有效摘要时仍能压缩并保留工作记录
-- 对比不同压缩引擎的耗时与事实保留率
+- 长会话中降低 Hermes Agent 自动压缩的等待时间
+- 使用支持前缀缓存的 OpenAI 兼容服务器部署 agent
+- 为小型本地模型配置带降级保护的压缩策略
 
 ## 场景标签
 
- · 领域:LLM 基础设施/Agent 工具
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8df1c8d44ae7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `667650b94410` · [字段定义](../../DATASET.md)*

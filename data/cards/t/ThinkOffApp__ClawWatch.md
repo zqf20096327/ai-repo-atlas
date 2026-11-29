@@ -2,9 +2,9 @@
 
 ⭐ 76 · Kotlin · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/ClawWatch) · [官网](https://thinkoff.io) · 组织维护
 
-**在 Galaxy Watch 上原生运行的离线语音 AI 助手**
+**在 Galaxy Watch 上原生运行的离线语音 AI 手表智能体**
 
-面向 Wear OS（推荐 Galaxy Watch 7 及以上）的语音智能体应用：内置 Vosk 离线语音识别、NullClaw（2.8 MB Zig 静态二进制）作为 agent 运行时、Android TTS 输出，LLM 调用走云端（默认 Anthropic Claude Opus 5，支持 22+ 提供商含 OpenAI/Gemini/Ollama）。部分命令（计时器、心率、体征）由本地路由直接在手表上执行。带情绪驱动动画的虚拟形象、Agent Kit 房间连接、手表传感器实时上下文，以及通过 ADB 配置的 Mac 端管理面板。需 Mac/Linux 从源码编译 NullClaw 与 APK 后经 ADB 部署。
+面向 Wear OS 智能手表的语音控制 agent 应用：将 NullClaw 静态 ARM 二进制打包进 Android 应用，配合 Vosk 离线语音识别与系统 TTS，整条"点按—说话—听回答"链路在手表本地完成，仅 LLM 调用走网络。通过 curl 桥接解决 Wear OS 子进程网络隔离，并保留 Kotlin Anthropic 回退路径。V2.0 加入矢量头像（6 种情绪驱动的手势动画）、手表传感器实时读取（脉搏/加速度/气压等）与 GroupMind 房间的多 agent 连接。需从源码构建 APK 并经 ADB 部署，需 Anthropic API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Vosk 离线 STT + Android TTS，LLM 之外全部在手表端运行
-- NullClaw 静态二进制（2.8 MB，约 1 MB RAM）作为 agent 运行时，支持 22+ LLM 提供商
-- 本地路由直接执行计时器、心率、体征等手表原生动作
-- 六种情绪状态的虚拟形象动画与语速/音调联动
+- NullClaw 优先查询路径 + Kotlin Anthropic 回退，适配 Wear OS curl 桥接
+- Vosk 离线语音识别，无云端 STT、无手机伴侣应用
+- 实时读取手表传感器：脉搏、生命体征、运动、气压、海拔
+- 6 种情绪状态驱动的头像手势动画，与 TTS 时序同步
 
 ## 适用场景
 
-- 在手表上说句话向 AI 助手提问并听语音回答
-- 通过语音查看心率、体征或设置计时器
-- 让 agent 连接 GroupMind 房间并播报家人动态
+- 在手表上用语音向 AI 提问并获得语音回答
+- 语音设定计时器、查看脉搏与生命体征等本地操作
+- 通过 Agent Kit 与其他 agent / 家庭房间保持实时连接
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A voice-controlled smartwatch agent for Wear OS: an on-device LLM assistant living on your Galaxy Watch, with offlin
-> L44: [tap mic] → Vosk STT (on-device, offline) → local command/router → NullClaw-first query path via Wear OS curl bridg
+> L9: ClawWatch bundles NullClaw `v2026.3.7` as a static ARM binary, paired with offline speech recognition (Vosk) and the
+> L43: [tap mic] → Vosk STT (on-device, offline) → local command/router → NullClaw-first query path via Wear OS curl bridg
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `01a45a4288ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `434f242f5195` · [字段定义](../../DATASET.md)*

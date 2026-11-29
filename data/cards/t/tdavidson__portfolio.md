@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/tdavidson/portfolio) · [官网](https://hemrock.com/portfolio) · 个人维护
 
-**自托管的风险投资机构运营平台：投前到 LP 报告全流程，接入自有 AI**
+**为小型风投基金提供自托管的投资组合监控与基金运营平台**
 
-面向 VC 机构的一体化运营平台，覆盖项目筛选与评分、尽调清单、投资备忘录起草、组合监控、双录记账的基金核算、carry 建模与 LP 门户报告。AI 用于从创始人邮件更新中提取指标与现金流、生成备忘录和数据分析；支持 Anthropic/OpenAI/OpenRouter 服务端密钥，或通过 MCP 连接用户自己的 Claude/ChatGPT（无需服务端密钥）。提供 Web 应用、REST API 与 MCP 无头访问，Apache 2.0 许可，自部署于 Supabase/Netlify/Vercel，另提供付费部署支持服务。
+面向 solo GP、微型 VC、SPV 等小型基金的运营平台，覆盖投资组合监控、投资工作流、LP 报告与复式记账的基金会计。基于 Next.js 与 Supabase 构建，部署在用户自己的基础设施上；AI 用于从创始人更新、LP 信函中提取指标与现金流，经 MCP 接入 Claude/ChatGPT，无服务器 AI key 时由用户自己的助手完成 AI 工作。Apache 2.0 许可，作者另提供付费部署与支持服务。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 双录记账自动生成资本账户、报表与 LP 报告
-- AI 从邮件更新提取指标/投资/现金流，不确定项进人工审核队列
-- MCP 连接 Claude/ChatGPT，无服务端 AI 密钥也可运行
-- Web/API/MCP 三种入口统一走访问控制与审计日志
+- AI 从创始人更新提取指标、投资与现金流，不确定结果进入复核队列
+- 通过 MCP 将 Claude/ChatGPT 接入自己的部署，支持无服务器 AI key 模式
+- 每个实体的复式账本自动记账，资本账户、报表、carry 与 LP 报告由账本生成
+- MCP 与 REST API 为一等入口，所有变更统一走访问规则并记录审计轨迹
 
 ## 适用场景
 
-- 我要替换分散的表格和点工具，统一管理基金运营
-- 让 AI 每季度自动从创始人邮件更新提取组合数据
-- 给 LP 提供品牌化的安全门户发送报表与文件
+- solo GP 用一套系统管理投资组合监控与 LP 季度报告
+- 将创始人更新邮件转发给系统自动提取指标填充仪表盘
+- 通过 Claude/ChatGPT 以对话方式录入投资、过账结账和查询基金数据
+- 小型基金在没有专职会计的情况下维护复式账本与资本账户
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:金融/投资管理
 
 ## 证据(README 行号)
 
-> L7: Portfolio is an open-source operating platform for venture capital firms. Take a company from inbound screening and 
-> L25: - **Your AI, your data** — Connect Claude or ChatGPT to your own deployment over MCP with a plugin built for your a
-> L53: This is a complete investment-firm operations platform you deploy on your own infrastructure — your database, your 
+> L5: Free, open source software for small venture funds: portfolio monitoring built from founder updates, LP letters and 
+> L7: Portfolio is an open-source operating platform for small and emerging venture funds, from solo GPs and SPVs to micro
+> L29: - **Your AI, your data** — Connect Claude or ChatGPT to your own deployment over MCP with a plugin built for your a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `033639e174c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7e4efdd0cda0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 108 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ericgandrade/agentic-sdlc) · [官网](https://www.npmjs.com/package/agentic-sdlc-method) · 个人维护
 
-**面向 AI 编码团队的多阶段 agent 软件交付方法与技能包**
+**为使用 AI 编码智能体的团队提供覆盖 7 阶段的 AI 原生软件交付方法**
 
-一套 AI 原生软件交付方法：13 个专职 agent 由 Scrum Master 协调，按 Discover 到 Operate 的 7 个生命周期阶段推进，23 个 Markdown 技能由 AI 工具按需加载。每次变更由 Analyst 按 S/R 评分走 Quick/Standard/Full 三条路径，设置 4 处人工签核，以新证据验证完成。规则由无依赖 Node 脚本（195 个自动测试）在 CI 中强制执行；无 Node 时退化为 prompt-only。MIT 许可，通过 npx/git clone 安装到 8 种 AI 工具。
+一套安装到 AI 编码工具中的技能/智能体方法论：13 个专职智能体（Scrum Master 协调）覆盖 Discover→Specify→Design→Build→Test→Release→Operate 七个生命周期阶段，23 个 Markdown 技能由工具按需加载。机制包括按变更规模与风险打分选择 Quick/Standard/Full 三条路径、4 个人工签核点、依赖无外部依赖的 Node 脚本（spec-lint、evidence、approval-check 等）做证据校验。无 Node 时方法仍以纯 Markdown 规则运行（prompt-only 模式）。面向与 AI 编码智能体协作的开发团队。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 13 个专职 agent 按 7 阶段协调，Scrum Master 分派任务
-- 4 处人工签核绑定已批准版本的哈希，沉默不视为批准
-- Quick/Standard/Full 三条路径按变更规模与风险选择
-- 无依赖 Node 脚本（195 个自动测试）支撑 CI 强制检查
+- 13 个专职智能体与 23 个技能，7 个生命周期阶段
+- 按规模与风险打分选择 Quick/Standard/Full 三条路径
+- 4 个具名人工签核点，签核绑定已批准版本的哈希
+- 无依赖 Node 脚本做证据与流程校验，可回退 prompt-only 模式
 
 ## 适用场景
 
-- 团队用 AI 编码 agent 交付软件时补充规格、验证与审批流程
-- 按变更规模与风险自动选择轻量或完整的流程路径
-- 在 CI 中固化 lint/测试/覆盖率门禁与回滚演练
+- 团队用 Claude Code/Copilot 等工具开发时引入阶段化流程与人工签核
+- 按变更风险分级控制 AI 生成代码的审查与验证强度
+- 为 AI 驱动的需求→发布流程留存证据链与回滚演练
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10:  The definitive approach to AI-native software engineering. Agent-driven, human-governed, evidence-verified. 13 spe
 > L12: **A software delivery method for teams that build with AI coding agents.** Agents do the work, from the first spec 
-> L33: This installs the skills into every supported AI tool it finds on your machine. For other options, open the section
+> L140: Each agent works through skills: Markdown workflows your AI tool loads when they apply. You rarely call them by na
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3d10747b81c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a6726592a0a4` · [字段定义](../../DATASET.md)*

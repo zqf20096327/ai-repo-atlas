@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/philipbrembeck/pi-advisor) · [官网](https://www.npmjs.com/package/pi-advisor-flow) · 个人维护
 
-**Pi 编程 Agent 的第二意见工作流插件：执行/顾问双模型分工**
+**为 Pi 编码代理提供双模型顾问-执行者审查流程的插件**
 
-面向 Pi Coding Agent 的可配置扩展：Executor 模型负责执行任务，另一个 Advisor 模型在关键决策、反复失败和最终评审时提供第二意见，通过 ask_advisor 工具与 /advisor 系列命令触发。提供评审门控、循环检测、模型白名单、回退模型、用量计费统计与隐私控制（历史/仓库上下文/密钥脱敏）。需 Pi 1.0.0+，经 pi install 安装，另含可选的 Jev 分类器筛选与 Codemode 集成。
+作为 Pi 编码代理的插件，将执行模型与顾问模型分离：执行者负责写代码，顾问在关键决策、停滞尝试和最终审查时通过 ask_advisor 工具或自动审查门提供第二意见（风险、替代方案、验证步骤），但不运行工具、不接管工作。提供循环检测、模型白名单、token/成本核算、隐私脱敏、图像审查与可选 fallback 模型等配置，经 /advisor-settings 等命令管理。要求 Pi 1.0.0+，经 npm 或 GitHub 安装。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Executor/Advisor 双模型分离，同模型咨询默认跳过
-- 评审门控与重复工具调用循环检测
-- 模型白名单、回退模型与调用预算记账
-- 隐私控制：仓库上下文、密钥脱敏、结果记录可选
+- ask_advisor 工具与自动审查门（计划前、失败后、完成前）提供第二意见
+- 循环检测评估重复工具调用，输出 proceed/revise/blocked 决定
+- 执行者与顾问独立的模型与推理配置，同模型调用默认跳过
+- 按响应的 token 与成本核算，纳入 Pi 的 /cost 汇总
 
 ## 适用场景
 
-- 让快模型执行、强模型只在关键决策时介入的编码工作流
-- 在多次失败或完成前触发模型自查评审
-- 统计顾问建议的采纳率与验证通过率
+- 日常实现用快速模型，关键决策时调用前沿模型复核
+- 代理反复失败时自动触发审查并决定继续或回退
+- 完成前让顾问模型对改动做最终验证性审查
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: A configurable second-opinion workflow for Pi coding agents, inspired by the "Steering Black-Box LLMs with Advisor M
 > L9: `pi-advisor-flow` keeps one model focused on execution and makes a second, smarter model available for consequential
-> L48: pi install npm:pi-advisor-flow
+> L44: ## Install
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `79968b47cdee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c62a0c025688` · [字段定义](../../DATASET.md)*

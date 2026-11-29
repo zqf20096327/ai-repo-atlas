@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/madrury/py-glm) · 个人维护
 
-**给 Python 用户提供广义线性模型的拟合与推断库**
+**Python 广义线性模型库：拟合、推断与模拟**
 
-以 Fisher scoring 拟合广义线性模型的 Python 库，支持 R 风格模型公式（由 formulaic 提供变换语言）、offset、频率权重与精度权重、线性约束假设检验、ridge 正则化和参数/非参数 bootstrap。提供 sklearn 风格的 fit/predict 接口，predict 统一返回条件期望而非类别标签。要求 Python 3.13+，从 GitHub 以 pip 安装，绘图功能需 matplotlib 可选 extra；缺失值不自动处理，需用户先行清理。
+用 Fisher scoring 拟合广义线性模型的 Python 库，支持多种指数族分布、R 风格公式（基于 formulaic）、offset、频率/精度两种权重、线性约束假设检验、ridge 正则化与 bootstrap 重采样。拟合与预测采用 sklearn 风格接口，predict 始终返回条件期望。提供系数推断、Wald 检验、嵌套模型检验及模型模拟模块；缺失值需用户自行处理。要求 Python 3.13+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Fisher scoring 拟合多种指数族模型（含带离散参数的 QuasiPoisson/Gamma）
-- R 风格模型公式：分类变量、三次样条与有状态变换
-- 系数推断、Wald 检验（约束方程/嵌套模型/约束数组）与 summary_frame 输出
-- 参数与非参数 bootstrap，响应模拟模块
+- 多种指数族（Gaussian/Bernoulli/Poisson/Exponential/Gamma/QuasiPoisson）拟合
+- R 风格模型公式与状态化变换，类别新水平显式报错
+- 频率权重与精度权重两种加权方式，支持 offset
+- 系数推断、线性约束 Wald 检验与参数/非参数 bootstrap
 
 ## 适用场景
 
-- 对保险理赔等暴露数据拟合 Poisson/Gamma 回归模型
+- 对计数/比例等非正态响应做回归建模
+- 车险等精算场景下用 offset 与暴露期建模费率
 - 对回归系数做假设检验与置信区间推断
-- 用 bootstrap 评估模型系数的稳定性
+- 通过 bootstrap 评估估计的稳定性
 
 ## 场景标签
 
- · 领域:统计学习/回归分析
+ · 领域:统计学习/机器学习
 
 ## 证据(README 行号)
 
 > L3: `py-glm` is a library for fitting, inspecting, and simulating from generalized
-> L5: model formulas, offsets, frequency and precision weights, hypothesis tests on
+> L6: linear constraints, ridge regularization, and bootstrap resampling.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `80bfd0c32dcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `145b98221692` · [字段定义](../../DATASET.md)*

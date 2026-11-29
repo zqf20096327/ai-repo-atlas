@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alexshpunt/pi-agent-computer-use) · [官网](https://pi.dev/packages/pi-agent-computer-use) · 个人维护
 
-**让 Pi 编码 agent 操作 Windows 应用与浏览器的 computer-use 扩展**
+**给 Pi coding agent 加 Windows 应用与浏览器操控能力的扩展**
 
-为 Pi 编码 agent 提供统一的桌面操作接口：agent 可查找窗口、读取 UI Automation 树与截图，随后执行点击、输入、拖拽、绘制笔迹等原生输入，网页操作经由 Playwright 完成。每次动作返回 receipt（delivered/refused/unknown）并报告窗口变化。提供 YOLO/Safe 两种模式、Windows Sandbox 隔离、多会话共用桌面、三击 Escape 紧急停止等机制。平台限定 Windows 与 WSL，原生捕获与输入基于 Cua Driver 的 fork（alexshpunt/cua）。
+Pi coding agent 的扩展包：让 agent 通过原生 UI Automation 树、截图与真实输入操作 Windows 应用与浏览器。agent 查找窗口、读取控件树与截图，执行点击、键入、拖拽或浏览器动作，每次操作返回回执说明送达情况与变更内容。输入后台投递不打扰用户指针，支持 YOLO/Safe 模式、Windows Sandbox 隔离、多 agent 共享桌面轮流操作、三连 Escape 紧急停止。原生捕获来自其 Cua Driver fork，网页走 Playwright。平台限 Windows 与 WSL。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个动作有独立类型化工具（computer_click/type/wait 等），经 tool_search 按需加载
-- UI Automation 树 + 截图 + 元素提示标注，支持按 ref/locator/point 定位
-- 动作 receipt 机制区分 delivered/refused/unknown，并报告变化区域
-- Windows Sandbox 隔离会话与多 agent 共用桌面的轮转调度
+- 读取窗口的 UI Automation 树与截图，元素带短提示可在截图上定位
+- 后台窗口消息输入，多个 agent 可同时操作同一桌面
+- Playwright 集成：开浏览器、附着运行中的 Chrome/Edge/Electron/WebView2
+- Windows Sandbox 一次性隔离桌面与 SSH 远程机器操作
 
 ## 适用场景
 
-- 让 agent 代为填写浏览器表单、操作设置窗口等桌面任务
-- 驱动 GIMP 等绘图软件按参考图作画并自查修正
-- 在沙箱或远程机器上隔离运行 agent 桌面操作
+- 让 coding agent 操控本机应用完成任务，如填表单、画图
+- 在浏览器中自动化网页操作并读取控制台与网络日志
+- 在沙箱中隔离运行不可信的 agent 桌面任务
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: Pi Agent Computer Use
 > L5:  Lets your Pi agent use Windows apps and browsers: it reads the window, clicks, types, draws and checks what happene
 > L37: Pi Agent Computer Use gives the Pi coding agent one interface for every Windows app, browsers included. The agent f
-> L48: Native capture and input come from our fork of Cua Driver, alexshpunt/cua. It adds the Windows features computer us
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `64daf282b7cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e699e3e75a59` · [字段定义](../../DATASET.md)*

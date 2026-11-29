@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/pkill37/gitshaman.com) · [官网](https://gitshaman.com) · 个人维护
 
-**语义代码智能工具：静态源码浏览与本地代码分析 CLI**
+**面向开发者的静态优先语义代码浏览与本地仓库分析工具**
 
-GitShaman 是一个 static-first 的 Next.js 源码浏览器，结合 VS Code 风格工作区、索引搜索、Monaco 导航、语义图与仓库级讨论。配套 CLI 可对本地 Git 仓库执行源码分析：生成结构索引与嵌入向量，支持语义搜索（如用自然语言查询代码行为），并在本地启动浏览器工作区。默认嵌入 provider 为本机 Ollama（embeddinggemma 模型），可切换 OpenRouter；无 provider 时仍可完成结构分析。另含基于 Sphinx 的 Quiz 理解检查与向社区策展集贡献仓库的分享流程。
+GitShaman 由两部分组成：gitshaman.com 是静态优先的 Next.js 源码浏览站，提供精选指南、VS Code 风格工作区、索引搜索与语义图；CLI 则对本地 Git 仓库建立 SQLite 源码索引（符号、引用、文件关系、全文搜索），并可将代码块转为嵌入向量以支持语义搜索。默认嵌入提供方为本机 Ollama 的 embeddinggemma 模型，Ollama 不可用时仍可产出结构性索引。需 Node.js 22+ 与 npm，源码构建安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GitShaman 是一个 static-first 的 Next.js 源码浏览器，结合 VS Code �
 
 ## 能力要点
 
-- 对本地 Git 仓库生成结构索引与嵌入向量的 CLI（analyze/embed/viz 等 11 个命令）
-- 语义搜索：将源码块转为嵌入向量，支持自然语言查询代码
-- 默认 Ollama 本机嵌入（embeddinggemma），可配置 OpenRouter，无 provider 时仍可结构分析
-- 基于 Sphinx 的 Quiz 理解检查，支持 Anki 导出与社区策展共享
+- CLI 对本地 Git 仓库生成符号/引用/全文搜索的 SQLite 索引
+- 嵌入向量驱动的语义代码搜索，默认 Ollama embeddinggemma 本地运行
+- 可选 OpenRouter 作为嵌入提供方，凭据经环境变量注入
+- gitshaman share 通过 GitHub PR 向精选语料库贡献公共仓库分析
 
 ## 适用场景
 
-- 在本地浏览器工作区浏览和语义搜索自己的 Git 仓库
-- 用自然语言定位代码行为（如重试逻辑的位置）
-- 通过 Quiz 与 Git 钩子做变更理解检查
+- 在自己的 Git 仓库中建立索引并用自然语言查找相关代码
+- 本地浏览与分析大型代码库（如 Android 平台快照）
+- 为公开仓库生成可复现的分析配方并贡献到精选合集
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ GitShaman 是一个 static-first 的 Next.js 源码浏览器，结合 VS Code �
 ## 证据(README 行号)
 
 > L5: GitShaman is a static-first Next.js source browser. It combines curated guides, a VS Code-like
-> L68: `gitshaman embed` converts chunks of the analyzed source code into embeddings: lists of numbers
-> L78: The default provider is Ollama at `http://127.0.0.1:11434`, using the `embeddinggemma` model.
+> L84: If Ollama is unavailable, `analyze` still produces structural indexes and reports skipped
+> L65: `gitshaman embed` converts chunks of the analyzed source code into embeddings: lists of numbers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `503d162e8ccd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3b350a27bf40` · [字段定义](../../DATASET.md)*

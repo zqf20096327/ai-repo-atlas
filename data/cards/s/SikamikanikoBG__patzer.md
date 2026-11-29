@@ -2,9 +2,9 @@
 
 ⭐ 84 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/SikamikanikoBG/patzer) · [官网](https://sikamikanikobg.github.io/patzer/) · 个人维护
 
-**自托管的私有国际象棋平台：复盘、对弈与本地 LLM 教练**
+**自托管国际象棋平台：复盘、对弈与本地 LLM 教练**
 
-单容器自托管国际象棋应用：从 Chess.com/Lichess 导入公开对局或粘贴 PGN，用内置 Stockfish 做 Game Review（走法分级、准确率、eval 曲线、'What's the threat?'）；支持七档 Stockfish 人机对弈、同服 WebSocket 好友对战、69 课互动教程、开局训练器与多用户家庭管理。AI Coach 需接入用户自有的 Ollama 或 vLLM 主机（或 DeepSeek API），LLM 只解释服务端由 Stockfish 与 chess.js 计算的事实，回答经引擎校验后才展示。Docker 部署，也提供源码开发与远程部署脚本。
+单 Docker 容器的自托管象棋平台，覆盖 Chess.com/Lichess 式工作流：拉取公开棋局或粘贴 PGN 后用内置 Stockfish 做逐手分类、准确率、估算 Elo 与引擎线路；支持对 Stockfish 七档对弈、同服务器 WebSocket 实时 PvP、69 课教学与开局训练。AI Coach 接用户自己的 Ollama/LM Studio/vLLM 主机，服务器端用 chess.js 与 Stockfish 预先算好事实供 LLM 解释，并对照引擎结论过滤答案；无 LLM 时 Coach 面板仅显示引擎事实。多用户家庭向，含管理员控制台、儿童模式与多语言。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Chess.com/Lichess 对局导入与 chess.com 式走法分级复盘（内置 Stockfish）
-- AI Coach 接入自有 Ollama/vLLM，事实由服务端计算、回答经引擎校验防幻觉
-- 多用户家庭场景：admin 控制台、儿童模式走法警告、五语界面
-- 单 Docker 容器，可运行于树莓派/NAS/旧笔记本
+- 内置 Stockfish 的逐手复盘分类、准确率与估算 Elo
+- AI Coach 接用户自备的 Ollama/LM Studio/vLLM 主机，服务器端先算事实再交 LLM 解释
+- 单 Docker 容器部署，无云端依赖，数据留本地
+- 多用户家庭配置：管理员控制台、儿童模式、7 语言 UI 与教练提示词
 
 ## 适用场景
 
-- 在家庭服务器上私有化复盘我的 Chess.com 和 Lichess 对局
-- 和家人在同一服务器上对弈并用本地 LLM 教练学棋
-- 不把棋局数据上传云端，用本地模型跑 AI 教练
+- 在家庭服务器上自托管象棋学习与对弈平台
+- 复盘自己在 Chess.com/Lichess 的公开棋局
+- 用本地小模型获得基于引擎事实的走法讲解
+- 给孩子配置儿童模式的学棋环境
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L96: > **What works without any extras:** play vs Stockfish, play vs friend on the same server,
-> L100: > **What needs an LLM:** the AI Coach commentary voice. Until you point Patzer at an Ollama or
-> L101: > vLLM host, the *Coach* panel just shows the engine facts in plain text.
+> L5:  Your private Chess.com. Self-hosted, AI-coached, family-friendly.
+> L26: - **Bring your own LLM.** The AI coach runs against your own Ollama, LM Studio or vLLM host. The coach teaches, but
+> L109: > **What needs an LLM:** the AI Coach commentary voice. Until you point Patzer at an Ollama, LM Studio or
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1afbdc4ba63e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ee75b31f8cf9` · [字段定义](../../DATASET.md)*

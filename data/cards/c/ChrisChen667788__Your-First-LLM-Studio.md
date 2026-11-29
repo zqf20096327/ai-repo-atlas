@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · 个人维护 · 中文 README
 
-**面向 Apple Silicon 的本地优先 LLM 工作台，集成 Agent、对比、微调与评测**
+**面向 Apple Silicon 用户的本地优先 LLM 评测与管理工作台**
 
-本地优先的 LLM 工作台，运行于 Apple Silicon 并以 MLX 为本地运行时，统一覆盖工具化 Agent 会话、模型/提示词对比（Compare Studio）、数据集与 LoRA 微调、基准评测（含 MATH-500 定量快照与 Math-Verify 评分）、模型发现、检索验证、实验时间线与管理员监控。面向需要对比模型行为、调试运行时、跑评测、准备适配器的使用者。通过统一运行时契约接入 MLX、Ollama、llama.cpp、LocalAI、vLLM、SGLang。注意 README 大量声明证据门控状态：分发为 HOLD、生产为 BLOCKED，多项能力处于预览/待证据阶段；仪表盘数字含标注历史本地证据与示意性动画。
+First LLM Studio 是运行在 Apple Silicon 上的本地优先 LLM 工作台，将本地 MLX 运行时与远程 API 目标统一到一个操作界面，提供 Agent 会话、模型对比、微调、基准评测、模型发现、运行时遥测与管理监控等路由功能。用户可对新模型做硬件适配估算、同提示对比、内建任务评测与回归复查；桌面版提供 DMG 打包与验签分发，运行时层统一对接 MLX、Ollama、llama.cpp、vLLM 等本地运行时，并支持 MCP 扩展与 OpenAI 兼容接口。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一运行时契约覆盖 MLX/Ollama/llama.cpp/LocalAI/vLLM/SGLang，聊天与 SSE 在 Apple Silicon 通过
-- MATH-500 评测快照固定校验、Math-Verify 0.9.0 评分与可复现运行指纹
-- 自包含 Apple Silicon 桌面应用（ZIP/DMG 打包、原生 arm64 启动器、签名与公证流程）
-- v1.3.x 起加入 MCP 服务器注册与 Ed25519 签名扩展安装、macOS Seatbelt 隔离
+- 统一运行时契约对接 MLX、Ollama、llama.cpp、LocalAI、vLLM、SGLang
+- 覆盖 Agent 会话、Compare 对比、Fine-tune 微调、Benchmark 评测、Retrieval 检索等路由
+- 提供硬件适配提示与风险信号的模型发现/安装验证
+- 桌面版提供 ZIP/DMG 打包、签名与公证分发
 
 ## 适用场景
 
-- 在同一工作台内对比本地与远程模型的提示词行为
-- 在 Mac 上准备数据集并执行 LoRA 微调与适配器导出
-- 运行固定数据集的基准评测并留存可复查证据
+- 在新模型与日常使用的基线模型之间做同任务对比后决定是否更换
+- 用自己的文档和提示集跑评测并查看得分、延迟与吞吐
+- 在 Mac 上本地微调并导出 LoRA 适配器
+- 调试本地运行时并查看遥测与运行恢复
 
 ## 场景标签
 
-`提示工程` `LLM 可观测性` `模型评测` `微调` · 领域:Agent 开发
+`模型评测` `微调` `LLM 可观测性` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L38: First LLM Studio is a local-first LLM workbench for Apple Silicon. It brings local MLX runtimes, remote API targets
-> L71: |`v1.2.1` Runtime Fabric|Implements one normalized runtime contract across MLX, Ollama, llama.cpp, LocalAI, vLLM, a
-> L30: Latest development batch: v5.8.0-v5.9.4 Activation Operations. Extends verified intake with pinned operational poli
+> L56: First LLM Studio is a local-first LLM workbench for Apple Silicon. It brings local MLX runtimes, remote API targets
+> L89: |`v1.2.1` Runtime Fabric|Implements one normalized runtime contract across MLX, Ollama, llama.cpp, LocalAI, vLLM, a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `7ef046295aee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b4195d178dd5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 124 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/diqierjia/StrataGate-AgentMemory) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness agent 提供跨会话分层记忆的插件**
+**为 DeepSeek Harness 提供跨会话分层记忆的插件**
 
-StrataGate 是面向 DeepSeek Harness 的跨会话记忆插件。它以日>Note 记录近期进展，将对话按 L0-L5 六级视图分层、旧对话逐步精简且原文可展开，把重要决策沉淀为带时间与来源的 Event，并通过主题目录、可选知识图谱、语义检索与重排支持按需查找。回答前设有证据门检查，检索命中不自动强化记忆，仅实际使用才更新权重。通过 dsh 命令安装，需重启 profile 生效。
+StrataGate 是 DeepSeek Harness 的跨会话记忆插件：对话按每 6 轮封存为 Block 并保留 L0–L5 六级视图，旧对话默认精简、原文可展开；每日 Markdown 笔记记录进度与下一步并默认载入最近三天；重要事实抽取为带来源链接的 Event，组织成 Topic 目录，可选知识图谱、向量检索与重排。回答前做证据充分性检查，仅实际用于最终答案的 Event 更新权重。通过 dsh plugin 命令安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ StrataGate 是面向 DeepSeek Harness 的跨会话记忆插件。它以日>Note 
 
 ## 能力要点
 
-- 对话记忆按 L0-L5 六级视图存储，旧记录精简、原文可展开
-- Event 记录重要决策并保留时间与来源引用
-- 证据门机制：回答前评估检索证据是否充分
-- 知识图谱与语义检索可选启用，默认关闭
+- 对话记忆 Block 六级视图（L0–L5），旧对话精简且原文可展开
+- 长期 Event 携来源链接，配 Topic 目录与可选知识图谱
+- 证据门控：回答前校验证据充分性，不足则继续检索或声明不确定
+- 仅最终答案实际使用的 Event 增加采用计数并减缓衰减
 
 ## 适用场景
 
-- 让 AI agent 跨会话记住项目进展并接续之前工作
-- 回溯历史对话中某个决策的原始措辞与上下文
-- 整理长期积累的偏好、决策与需求信息
+- 让 agent 在新会话中恢复此前工作进度与待办
+- 跨会话查找历史决策、偏好与变更及其原始出处
+- 压缩 agent 长对话的默认上下文占用并按需展开细节
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ StrataGate 是面向 DeepSeek Harness 的跨会话记忆插件。它以日>Note 
 ## 证据(README 行号)
 
 > L9: StrataGate is a cross-session memory plugin for DeepSeek Harness. Daily notes help resume recent work, layered conve
-> L67: ## Quick start: DeepSeek Harness
+> L47: ## Quick start: DeepSeek Harness
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `24046d197bac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eb07857cb4cb` · [字段定义](../../DATASET.md)*

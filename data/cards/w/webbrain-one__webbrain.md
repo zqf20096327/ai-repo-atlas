@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,765 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,765 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
 
-**浏览器 AI agent 扩展：在侧栏读页面、操作网页、跑多步任务**
+**面向 Chrome/Firefox/Edge 用户的浏览器 AI agent 扩展**
 
-WebBrain 是面向 Chrome/Firefox/Edge 的浏览器扩展，在侧栏提供 AI agent：读取当前页面并回答问题，或代替用户点击、输入、导航、填表、上传下载，执行最多可配置 195 步的多步工具循环。提供 Ask/Act/Dev 三种权限模式与逐站权限确认。模型可选：托管默认模型（无需 key）、本地 llama.cpp/Ollama/vLLM 等 OpenAI 兼容服务器，或 129 张内置云 API provider 卡（Chromium 上）。支持保存工作流、定时任务、/watch 页面轮询、技能加载与 token 感知的上下文自动压缩。从商店安装或从源码加载 unpacked 扩展；永久安装 Firefox 版需签名。
+WebBrain 是一个浏览器扩展，在侧边栏中提供 AI agent：可读取当前页面并回答问题（Ask）、执行点击/输入/导航/表单填写等操作（Act）、查看源码与网络并进行可逆页面编辑（Dev）。模型来源可选：托管默认模型（无需配置）、本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM 等），或各类云 API，内置 129 张 provider 卡片。通过 accessibility tree 读取页面，Act 前可生成计划供批准，逐站权限提示，支持保存可复用 workflow、定时任务与页面轮询。以浏览器扩展商店安装或源码加载，GPL-3.0-or-later。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ WebBrain 是面向 Chrome/Firefox/Edge 的浏览器扩展，在侧栏提供 AI a
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式权限控制与逐站操作确认
-- 接入 llama.cpp/Ollama/vLLM 等本地服务器与 129 张云 API provider 卡
-- 多步 agent 循环（可配置至 195 步）与 Vision 截图坐标操作模式
-- 保存工作流、/schedule 定时任务与 /watch 条件轮询
+- Ask/Act/Dev 三种模式控制 agent 权限，/ask /act /dev 可手动切换
+- 支持本地 OpenAI 兼容服务器与 129 个内置云 provider 卡片（Chromium）
+- Vision 模式基于截图坐标操作，只发送变化区域
+- 成功运行可保存为可复用 workflow，支持 /schedule 与 /watch 定时轮询
 
 ## 适用场景
 
-- 在侧栏让 AI 总结当前页面、提取链接与表格
-- 让 agent 自动填表、点击、在多个页面间执行多步操作
-- 用本地模型在浏览器里跑隐私可控的 AI 任务
-- 用 /watch 轮询页面并在条件满足时触发动作
+- 让 AI 总结当前页面或找出页面中的特定链接
+- 自动化填写表单、上传下载等多步浏览器操作
+- 轮询页面并在条件满足时自动执行动作
+- 用本地模型在浏览器内运行 agent 而不上传数据到云端
 
 ## 场景标签
 
-`浏览器自动化` `聊天机器人` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
-> L26: type, and navigate its way through. It runs on the model you choose — a local
-> L126: Settings → Models → LLM ships **129 built-in provider cards on Chromium** (128 on Firefox),
+> L123: **Cloud APIs** — OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, AWS
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `a9933b620568` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7a522a3cf58c` · [字段定义](../../DATASET.md)*

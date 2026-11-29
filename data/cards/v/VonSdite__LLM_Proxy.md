@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · 推送 2026-11-26 · [GitHub](https://github.com/VonSdite/LLM_Proxy) · 个人维护 · 中文 README
 
-**统一 LLM 接入层：多上游多协议代理与凭据池管理**
+**给个人与团队的自托管 LLM API 网关**
 
-基于 Flask + gevent 的统一 LLM 代理服务：对下游提供 OpenAI Chat Completions、OpenAI Responses 与 Claude Messages 三种兼容接口，对上游收敛多 Provider 与 Codex / Claude OAuth 账号文件代理。内置 Provider 管理、Auth Group 多 Key 池化调度（并发限制、429 冷却、请求与 Token 配额）、白名单、日志统计、请求 trace 调试、Hook 扩展与请求脱敏。面向需要在局域网或团队内网部署统一模型入口的开发者与团队；通过 pip 安装依赖并以 python main.py 运行。
+以 Python 实现的自托管 LLM API 网关，将多个上游统一到一个入口：同时提供 OpenAI Chat Completions、OpenAI Responses、Claude Messages 与图片接口，并在网关内做跨协议请求、响应和流式事件转换。路由层支持 provider/model 路由、模型映射、多目标优先级与故障切换；凭据池提供多 Key 调度、配额与 429 冷却；下游提供 API Key、权限、IP 白名单与用量统计界面。需 Python 3.12+ 与 uv，管理界面基于 Vue 3，生产构建资源已内置于仓库。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 同一 Provider 同时服务 /v1/chat/completions、/v1/responses、/v1/messages 三种下游协议
-- Codex / Claude OAuth 账号文件代理：登录认证、配额查询、候选切换
-- Auth Group 多 Key 池化：并发限制、429 冷却、分钟/日请求与 Token 配额
-- Hook 扩展机制与安全脱敏（凭据/敏感信息占位符替换）
+- 同时提供 OpenAI 与 Claude 协议接口并内置跨协议转换
+- provider/model 路由、模型映射、多目标优先级与故障切换
+- Auth Group 多 Key 调度、配额与 429 冷却，Codex OAuth 认证文件管理
+- 用量可观测面板：Token、成功率、首字延迟、TPS 与费用，支持 Excel 导出
 
 ## 适用场景
 
-- 在 NAS 或内网服务器部署统一 LLM 入口，客户端只需记住一个地址
-- 多个上游 Key 分摊压力，统一处理并发、配额与冷却
-- 上游已切 Responses 而客户端仍走 Chat Completions 的协议迁移期兼容
+- 把多个上游模型统一到一个 API 入口并按模型名路由
+- 给团队分发下游 API Key 并控制权限、配额与 IP 白名单
+- 统计各上游请求量、延迟与费用
+- 通过 Hook 自定义请求响应或集中维护 Claude/Codex 的本机配置
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > 一个面向多上游、多协议、多认证形态的统一 LLM 接入层。
-> L5: LLM_Proxy 把模型服务、鉴权方式、协议转换和后台运维收敛到同一个 Flask + gevent 服务中，对下游提供 OpenAI Chat Completions、OpenAI Responses 和 Claude Mess
-> L19: - 对下游保持稳定接口：支持 `POST /v1/chat/completions`、`POST /v1/responses`、`POST /v1/messages`、`GET /v1/models`
+> L5:  面向个人与团队的自托管 LLM API 网关。
+> L6:  统一接入 OpenAI、Claude 与兼容上游，在一个后台完成路由、认证、转换、观测与扩展。
+> L31: |**🔀 多协议网关**|同时提供 OpenAI Chat Completions、OpenAI Responses、Claude Messages 与图片接口；内置跨协议请求、响应和流式事件转换。|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b0790c271c42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `28081a5dcdcd` · [字段定义](../../DATASET.md)*

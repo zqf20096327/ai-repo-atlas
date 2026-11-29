@@ -2,9 +2,9 @@
 
 ⭐ 75 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/Hazrat-Ali9/AI-ML-Core-Foundations) · [官网](https://github.com/Hazrat-Ali9/AI-ML-Core-Foundation) · 个人维护
 
-**AI/ML 基础学习仓库：数学、算法与实践代码合集**
+**AI/ML 基础学习教程仓库：算法、数学与实践项目**
 
-面向 AI/ML 初学者的教学型代码仓库：按目录组织线性代数/统计等数学基础、数据预处理、回归/分类/聚类/降维算法、模型评估指标与神经网络入门，配套 Jupyter Notebook 练习和小项目。技术栈为 Python 与 NumPy、Pandas、Scikit-learn、Matplotlib、Seaborn，TensorFlow/PyTorch 为可选。通过 git clone 后在 Jupyter Notebook 中运行，MIT 许可。
+为 AI/ML 初学者整理的学习型仓库，内容按目录组织：数学基础（线性代数、概率、统计、微积分）、数据预处理、监督/无监督算法、模型评估指标、神经网络入门、练习题与迷你项目。实现基于 Python/Jupyter Notebook，配合 NumPy、Pandas、Scikit-learn、Matplotlib 等库，深度学习部分为可选的 TensorFlow/PyTorch。面向学生、转行开发者与需要快速原型的研究者，通过 git clone 获取后在 Jupyter 中运行。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖数学基础、预处理、监督/无监督算法、评估与神经网络的目录结构
-- 基于 Scikit-learn、NumPy、Pandas、Matplotlib 的实践实现
-- Jupyter Notebook 练习题与迷你项目
+- 覆盖数学基础、核心 ML 算法与模型评估的学习路径
+- Scikit-learn/NumPy/Pandas/Matplotlib 的实践实现
+- Jupyter notebook 形式的练习与迷你项目
+- 可选的 TensorFlow/PyTorch 深度学习内容
 
 ## 适用场景
 
-- 初学者系统学习 ML 数学与算法基础并动手实践
-- 开发者转行数据科学/机器学习时的入门练习材料
-- 研究者快速搭建 ML 原型参考代码
+- 系统学习 AI/ML 基础概念与算法
+- 从理论过渡到动手实践的入门练习
+- 开发者转行数据科学时的参考资料
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2506dad58f4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9618922e895d` · [字段定义](../../DATASET.md)*

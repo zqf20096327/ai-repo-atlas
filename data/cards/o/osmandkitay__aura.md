@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/osmandkitay/aura) · 个人维护
 
-**让网站以声明式 manifest 向 AI agent 暴露操作能力的开放协议**
+**让网站以声明式清单向 AI agent 开放 HTTP 动作的协议工具链**
 
-AURA 是一个开放协议规范，配套 npm 包与参考实现：网站在 /.well-known/aura.json 发布 manifest，声明 capabilities（动词）、resources（名词）与 HttpAction（RFC 6570 URL 模板、JSON Pointer 参数映射），agent 读取后直接调用声明的 HTTP 端点，替代 UI 抓取；可选 AURA-State 头描述会话上下文。manifest 是描述性而非授权性，鉴权与校验由服务端执行。提供 TypeScript 类型、JSON Schema、aura-validate CLI、Next.js 参考服务器与 Node.js 参考客户端（后者用 OpenAI API 规划动作）。规范标注为实验性 v1.0，可能有破坏性变更。
+AURA 是一个使网页能力可被 AI agent 直接使用的开放协议提案：发布者通过 aura.config.json 声明动作含义、风险、来源与 API 目标，本地编译器从 OpenAPI 3.0/3.1 描述推导自包含 HTTP recipe，发布到静态托管的 .well-known/aura.json；兼容的消费者读取描述符、校验计划并直接调用目标 API。仓库提供 derive/publish/validate 三个 CLI 和参考 runner。协议处于 2.0.0-alpha.3 阶段，无 W3C/IETF 背书；仅支持线性单计划、单 API 源、有限认证方式，不含 planner、模型或托管运行时。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AURA 是一个开放协议规范，配套 npm 包与参考实现：网站在 /.w
 
 ## 能力要点
 
-- manifest 声明 capabilities/resources/HttpAction，agent 直接调用声明的 HTTP 端点
-- AURA-State 头提供会话级能力上下文（advisory，服务端为准）
-- npm 包提供 TypeScript 类型、JSON Schema 与 aura-validate CLI
-- 含 Next.js 参考服务器与 Node.js 参考客户端（agent/crawler/test-workflow）
+- derive/publish/validate CLI：从 OpenAPI 推导并发布 .well-known/aura.json 描述符
+- aura-runner 本地执行已声明的 HTTP 计划并输出结构化结果
+- 描述符托管与 API 托管可分离，第三方可为已有 API 发布 recipe
+- 发布者声明（publisher/source/aliases/origin）随描述符保留可见
 
 ## 适用场景
 
-- 网站向 AI agent 暴露可调用能力，替代脆弱的页面抓取
-- 为 LLM 工具调用方提供可审计的小型动作清单
-- 用 CLI 校验本站 manifest 的合法性与引用一致性
+- 为已有 API 发布可供 agent 消费的机器可读动作描述
+- 在本地校验并执行 agent 对站点 API 的调用计划
+- 了解面向 agent 的 web 动作声明协议设计
 
 ## 场景标签
 
@@ -37,8 +37,10 @@ AURA 是一个开放协议规范，配套 npm 包与参考实现：网站在 /.w
 
 ## 证据(README 行号)
 
-> L3: AURA is an open protocol for making a website's capabilities machine-readable and explicitly permissioned to act on.
-> L21: AURA (Agent-Usable Resource Assertion) is a small, explicit contract between a website and an AI agent. A site publ
+> L6: AURA makes supported HTTP actions explicit, publishable, and usable through
+> L20: The local compiler derives self-contained HTTP recipes; `publish` emits a small
+> L22: validates a supplied plan and calls the declared API directly.
+> L105: support in agent products are not supplied by the runner.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8d912ca3e329` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `626caf4b6f2f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · PHP · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sibidharan/zealphp) · [官网](https://php.zeal.ninja) · 个人维护
 
-**基于 OpenSwoole 的 PHP HTTP 服务器框架：常驻进程内跑传统 PHP 并获得异步能力**
+**让现有 PHP 代码以常驻服务器方式运行的 HTTP 框架**
 
-ZealPHP 是构建在 OpenSwoole 之上的 PHP 应用服务器与框架：PHP 进程本身即 HTTP 服务器，常驻运行，内建 WebSocket、SSE、协程、共享内存、定时器与任务工作进程。核心机制是 ext-zealphp 扩展覆盖 session/header/超全局变量等函数，使传统请求式 PHP 在协程并发下不改代码运行；类图需在并发前预热，无自动加载器的应用走 legacy-cgi 子进程模式。提供 30+ PSR-15 中间件、可插拔 Store/Counter 后端（Redis/Valkey）、跨节点发布订阅与文件式 REST API。自述处于 Active alpha（v0.4.x），API 在 v1.0 前可能变化。
+基于 OpenSwoole 的 PHP HTTP 服务器框架，PHP 本身作为常驻 HTTP 服务器运行，提供 WebSocket、SSE、协程、共享内存（Store/Counter）、定时器与任务工作器等原语。主打 coroutine-legacy 兼容运行时：传统请求式 PHP 代码（$_GET/$_SESSION/header/exit 等）经 ext-zealphp 函数覆盖后在协程并发下不变运行，并支持逐文件迁移现有 PHP 应用。提供 30+ PSR-15 内置中间件、文件式 REST（ZealAPI）与模板组件。当前为 v0.4.x alpha，API 在 v1.0 前可能变更。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ZealPHP 是构建在 OpenSwoole 之上的 PHP 应用服务器与框架：PHP 进
 
 ## 能力要点
 
-- coroutine-legacy 兼容运行时：传统 PHP 代码在协程并发下运行，超全局变量按协程隔离
-- 内建 WebSocket、SSE、共享内存 Store/Counter、定时器与跨节点发布订阅
-- 30+ PSR-15 中间件，覆盖常见 Apache mod_rewrite/nginx 配置模式
-- 可插拔存储后端：一行配置切换到 Redis/Valkey 实现跨节点共享状态
+- coroutine-legacy 兼容运行时：传统 PHP 代码在协程并发下不变运行
+- 内置 WebSocket、SSE、协程、共享内存、定时器等异步原语
+- 30+ PSR-15 内置中间件，覆盖常见 Apache/nginx 行为
+- 支持 WordPress 等现有 PHP 应用的兼容模式迁移
 
 ## 适用场景
 
-- 把已有 PHP 应用迁移到常驻异步运行时，获得 WebSocket/SSE 能力
-- 在单个 PHP 应用内实现实时功能，不引入 Node.js/Go 边车服务
-- 多人实时应用（如带房间与观战的联机游戏）的原型开发
+- 为现有 PHP 应用补充 WebSocket/SSE 实时能力
+- 将传统 PHP 项目逐文件迁移到协程运行时
+- 用纯 PHP 替代 Node/Go sidecar 做实时服务
 
 ## 场景标签
 
- · 领域:Web 开发/PHP 框架
+ · 领域:Web 开发/后端框架
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `69fbff7a26a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `46b48840846e` · [字段定义](../../DATASET.md)*

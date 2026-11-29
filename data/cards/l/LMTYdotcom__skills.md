@@ -2,15 +2,15 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LMTYdotcom/skills) · [官网](https://lmty.com) · 组织维护
 
-**面向 GTM 竞争情报工作的 AI Agent 技能包，装入各类助手使用**
+**给 GTM/销售从业者的 Agent 技能包：竞争情报与销售赋能**
 
-由 LMTY 维护的 Agent Skills/Plugin 技能包，覆盖竞争简报、深度调研、定位与信息审计、定价评审、发布准备、battlecard、异议应对、商机准备与赢单分析等 16 项竞争性 GTM 任务。技能可安装到 Claude Code、Codex、ChatGPT、GitHub Copilot、Cursor、Gemini CLI 及任意支持 Agent Skills 的客户端，助手按请求自动选择技能；每个技能可独立运行。可选连接 LMTY 服务（MCP，内置配置）：连接后基于已跟踪竞争对手与带日期的证据工作，未连接则每次从零调研并声明为快照。技能行为遵循明确规则：未观察不等于不存在、事实与解释分离、断言附带观察日期。MIT 许可，发布包签名。
+一组可安装到 AI 助手的 Agent Skills/插件，覆盖竞争简报、竞品深挖、battlecard、定位与信息审计、定价与包装评审、发布准备、赢单输单分析、deal prep 与公司调研、社交聆听等场景。通过自然语言请求触发，助手自动选择匹配技能并按固定方法执行；可作为插件安装进 Claude Code、Codex、GitHub Copilot、Cursor、Gemini CLI 等客户端，也提供无需安装的 playbook 提示词短版。可选连接 LMTY 账号以读取已追踪的竞品与历史数据，不连接时从零调研并标注为快照。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 16 项竞争情报技能，覆盖简报/定位/定价/battlecard/赢单分析等
-- 支持 Claude Code、Codex、ChatGPT、Copilot、Cursor、Gemini CLI 及通用 Agent Skills 客户端
-- 可选连接 LMTY MCP 服务器获取持续跟踪的竞争数据与带日期的证据链
-- 技能行为规范：未观察≠不存在、事实与解释分离、断言携带日期
+- 约 38 个技能按 competitive-/company-/social- 三类组织，自然语言触发自动路由
+- 安装为 Claude Code/Codex/Copilot CLI 等的 Agent Plugin，含 LMTY MCP 服务器配置
+- company- 类技能读取 LMTY 公开公司档案，无需账号；social- 类技能需账号
+- 每个技能提供 playbooks/ 下的精简提示词版，可复制到任意助手使用
 
 ## 适用场景
 
-- 让 AI 助手每周自动产出竞争简报
-- 销售在通话前快速生成对特定竞品的 battlecard 与异议应对
-- 审计自家定价/文案/资料在竞品变化后是否过时
-- 复盘赢单输单并归纳买家实际反馈
+- 开销售会议前快速准备竞品 battlecard 与 objection 应对
+- 产品发布前用市场证据做定位压力测试与发布就绪评估
+- 每周生成竞争市场简报并追踪竞品定价与产品变动
+- 以投研视角整理目标公司的客户、招聘与合作伙伴信号
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:商业/市场与销售
 
 ## 证据(README 行号)
 
-> L14: Add the pack once, then ask in plain English, "Give me this week's
-> L16: a repeatable method for completing the work. The skills work in Claude Code,
-> L27: |Skill|Ask something like|You get|
+> L9: Use your AI assistant for work you already do: researching a company
+> L17: a repeatable method for completing the work. The skills work in Claude Code,
+> L138: The installed skill is the full method, with its reference files and output
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `218267525bb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `aec568b3f1cc` · [字段定义](../../DATASET.md)*

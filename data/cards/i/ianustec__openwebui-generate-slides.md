@@ -1,35 +1,35 @@
 # ianustec/openwebui-generate-slides
 
-⭐ 80 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ianustec/openwebui-generate-slides) · [官网](https://ianustec.com) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/ianustec/openwebui-generate-slides) · [官网](https://ianustec.com) · 组织维护
 
-**Open WebUI 工具：从模型生成的 JSON 规格生成原生 PPTX 演示文稿**
+**Open WebUI 工具：模型输出 JSON 生成原生可编辑 PPTX**
 
-面向 Open WebUI 平台的 Tool 插件，形式为单文件 generate_slides.py。模型产出 JSON 规格后调用 generate_slides，引擎用 python-pptx 直接构建原生可编辑的 .pptx（含原生图表、约 25 种布局、主题系统、图标），不导出 HTML 或图片。文件经 Files API 保存并在聊天中返回下载链接。另含 inspect_slides（模板形状清单）与 edit_presentation（生成后小修），以及克隆用户模板的 Template Mode（默认经阀门关闭，需管理员开启）。依赖 python-pptx、pillow 由 Open WebUI 自动安装，要求 Open WebUI >= 0.4.0。
+一个 Open WebUI Tool，接收模型生成的 JSON 规格，用 python-pptx 直接构建原生 .pptx 幻灯片（非 HTML/图片导出），输出文件通过 Open WebUI Files API 保存并在聊天中返回下载链接。提供约 25 种布局、7 类原生 Office 图表、主题系统与 Lucide 图标；支持模板模式（克隆用户 .pptx 模板形状并覆写内容）与生成后编辑（edit_presentation）。安装方式为从 Open WebUI 社区导入或手动粘贴到 Tools 注册表，声明依赖由 Open WebUI 自动安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- python-pptx 构建原生可编辑 .pptx，支持 7 种原生 Office 图表类型
-- 约 25 种布局与 12 个命名主题（auto 可从内容推断）
-- Template Mode 克隆用户 .pptx 模板并在安全区覆盖内容
-- inspect_slides / edit_presentation 支持模板检视与生成后编辑（默认关闭，阀门控制）
+- 用 python-pptx 生成原生可编辑 .pptx（文本、图表、形状）
+- 约 25 种布局与 bar/line/pie 等 7 类原生图表
+- 模板模式：克隆用户模板形状并在安全区覆写内容
+- 生成后可调用 edit_presentation 做字体缩放、文本替换等修正
 
 ## 适用场景
 
-- 在自托管 Open WebUI 中通过对话生成品牌风格演示文稿
-- 基于公司模板 .pptx 批量产出保持视觉样式的幻灯片
-- 生成后在聊天中对已产出的 deck 做小范围修正
+- 在 Open WebUI 对话中让模型直接产出可下载的 PPT 演示文稿
+- 按企业自有 .pptx 模板批量生成保持视觉风格的幻灯片
+- 对已生成的文稿做标题字号、文本换行等小幅修改
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A Open WebUI **Tool** that generates
-> L56: The model calls `generate_slides(content)`, where `content` is a **single JSON string**.
-> L197: 1. For a custom template, the model may call **`inspect_slides`** first, then **`generate_slides`** with the same 
+> L6: **native PowerPoint (.pptx)** presentations from a JSON spec produced by the model.
+> L7: It doesn't export HTML or images: it builds the slides directly with `python-pptx`,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `8e8386b75a88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `50ad2769936d` · [字段定义](../../DATASET.md)*

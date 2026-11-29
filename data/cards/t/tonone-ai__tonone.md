@@ -2,15 +2,15 @@
 
 ⭐ 84 · Go Template · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
 
-**给 Claude Code 安装的 100 专家 agent 团队插件（10 团队 + 431 技能）**
+**给 Claude Code 装 140 个专家 agent，按 S/M/L 范围规划工作**
 
-面向独立创始人的 Claude Code 插件：安装后引入 100 个按领域划分的专家 agent（工程 15、产品 12、运营 4、法务 10、设计 10、数据科学 10、安全运营 10 等 10 个团队）和 431 个技能。工程主管 Apex 通过 /apex-plan 将需求切分为深度档位，展示各档使用的专家与 token/成本预算后执行；/apex-profile 可裁剪名单，/apex-takeover 对继承代码库做并行勘察。另有 Codex CLI 的 git clone 使用路径。MIT 许可。
+安装到 Claude Code 的开源 agent 团队插件：140 个专家 agent 分属 15 个团队（工程、产品、营销、财务、法律等），外加 573 个 SKILL.md 工作流文档。用户向 lead agent（Apex/Helm）描述任务，系统按 S/M/L/XL 深度分层给出方案，列出参与的专家、token 预算与成本后再执行。每个专家支持 Build/Review/Recon 三种模式。提供精简版 tonone-core（15 agent/85 skills）、MCP 服务器 tonone-mcp 与 skills CLI 安装方式。需 Claude Code v1.0+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100 个专家 agent 分 10 个团队，附 431 个技能
-- /apex-plan 按深度档位（S/M/L/XL）报价并执行
-- /apex-profile 可将名单裁剪为项目子集
-- 支持 Codex CLI：克隆仓库后经 AGENTS.md 与 SKILL.md 调用
+- 140 个专家 agent 覆盖 15 个职能团队（工程/产品/收入/营销/财务等）
+- lead agent 先给出 S/M/L 深度分层方案、token 预算与成本再执行
+- 573 个 SKILL.md 格式技能，可通过 npx skills 单独安装到其他 agent
+- tonone-mcp 只读 MCP 服务器推荐适配任务的 agent 与技能
 
 ## 适用场景
 
-- 独立创始人用一个插件覆盖工程/产品/法务/运营等职能
-- 规划并分档执行构建任务并预览专家与成本
-- 接手陌生代码库时做多专家并行勘察
+- solo founder 借助专家 agent 团队完成从工程到法务的多职能工作
+- 接手陌生代码库时用 /apex-takeover 做并行侦察
+- 按项目需求用 /apex-profile 裁剪 agent 名单以控制上下文开销
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: 100 specialist agents in 10 teams for Claude Code, plus 431 skills. Tell the lead what you're building. It scopes th
-> L20: Tonone is an open-source AI team you install into Claude Code. Not a generalist assistant — specialists. Each agent
-> L26: **Prerequisites:** Claude Code v1.0+
+> L5: 140 specialist agents in 15 teams for Claude Code, plus 573 skills. Tell the lead what you're building. It scopes th
+> L26: Tonone is an open-source AI team you install into Claude Code. Not a generalist assistant — specialists. Each agent
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `914d85e4b493` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a8af0b7fb60a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jeffreycayao/Dev-Labs) · [官网](http://devlabs.atmt.dev/) · 个人维护
 
-**桌面多 agent 编排应用：把终端编码 CLI 组成协作团队**
+**把终端编码 CLI 编排成多 agent 团队的本地桌面应用**
 
-Electron 桌面应用，将 Claude Code、Codex、Gemini CLI、Grok、Kimi、Qwen、OpenCode、Cursor 等终端编码 CLI 包装为多 agent 团队：每个 agent 以真实进程运行在伪终端中，以 3D 办公室形象呈现，拥有 Markdown 长期记忆、收件箱与工位；编排者 Ramon 负责规划、路由与裁决，仅关键事项升级给人。通过本地 git 仓库形式的 hive 协调，提供 token 预算、熔断器、交付物管理等。需至少一个 agent CLI 登录后使用，密钥经 OS 加密与本地代理。macOS/Windows/Linux 提供安装包。
+本地优先的 Electron 桌面应用，把用户已订阅的终端编码 CLI（Claude Code、Codex、Gemini CLI、Grok 等 12 种及自定义命令）包装为独立进程 agent，通过名为 Ramon 的编排器分配任务；agent 经共享 git 仓库（hive）的 outbox/inbox 邮箱协作，各有 Markdown 长期记忆与 3D 办公室头像。提供 268 个预置 persona、技能仓库、MCP 连接器、审批门控与熔断器。依赖用户自有的 AI 账户订阅，不自带模型服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron 桌面应用，将 Claude Code、Codex、Gemini CLI、Grok、Kimi、Qwe
 
 ## 能力要点
 
-- 将 12 种终端 agent CLI 包装为真实进程并统一编排
-- 编排者 Ramon 负责规划、路由、裁决与升级
-- hive：本地 git 仓库形式的共享文件、邮箱与事件日志
-- token 预算、熔断器、人工审批等控制机制
+- 将 12 种终端编码 CLI 及自定义命令包装为可编排的多 agent 团队
+- hive 机制：本地 git 仓库邮件箱协作 + 单一提交者避免锁冲突
+- Ramon 编排器统一接单、派发与升级审批，支持语音指令
+- 审批门控、token 预算与熔断器等自主性控制
 
 ## 适用场景
 
-- 把已订阅的多个编码 CLI 组成团队协作完成任务
-- 用自然语言向一个管理者分派多 agent 工作
-- 多楼层管理多个仓库/文件夹的并行 agent 任务
+- 用已付费的 AI 编码订阅组织多个 agent 并行完成开发任务
+- 给非开发者提供自然语言下单、产出网页/文档等交付物的工作台
+- 管理电商店铺运营类 agent 团队（接 Pancake POS 等连接器）
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Electron 桌面应用，将 Claude Code、Codex、Gemini CLI、Grok、Kimi、Qwe
 
 ## 证据(README 行号)
 
-> L84: DevLabs is a desktop app that wraps **real terminal-agent CLIs** as fully capable agents,
 > L7: **Free, open source and local-first.** A multi-agent harness that works with the AI
+> L84: DevLabs is a desktop app that wraps **real terminal-agent CLIs** as fully capable agents,
+> L12: Wraps Claude Code, OpenAI Codex, Antigravity and Gemini CLI,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e6a4f6a9e359` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `27b0df2f0f02` · [字段定义](../../DATASET.md)*

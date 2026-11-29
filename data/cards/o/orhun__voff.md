@@ -2,9 +2,9 @@
 
 ⭐ 100 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/orhun/voff) · 个人维护
 
-**Rust TUI 的编码 agent 团队编排工具：自动组队并行执行任务**
+**为编程 agent 搭建团队工作流的 Rust 终端工具**
 
-基于 Rust/ratatui 的终端工作流构建器，面向编码 agent：按项目自动创建 agent 团队，由 lead 分派任务并行执行，经审批后写入工作区，并提供内置评审与验收检查。支持混用 Codex、Claude 与 Ollama 的不同提供方与模型，支持嵌套团队、并行任务、token 用量与每 agent 成本估算，配置保存于 .voff/config.toml。安装途径为 cargo install 或 Arch Linux 包。
+基于 Ratatui 的终端工作流构建器：根据项目自动创建一组 coding agent（Lead 与多个子 agent），将任务分配给多个 agent 并行实现，通过审批与评审机制整合结果，本地保存任务历史与状态。支持在同一团队中混用 Codex、Claude、Ollama、llama.cpp 提供的模型，跟踪 token 用量与每个 agent 的成本估算。通过 Cargo 安装，Arch Linux 亦有 pacman 包，面向使用 coding agent 的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按项目自动生成 agent 团队并并行执行任务
-- 可在同一团队混用 Codex、Claude、Ollama 的模型
-- lead 依据验收准则检查结果、请求修复并整合
+- 自动按项目创建 agent 团队并并行执行任务
+- 混用 Codex、Claude、Ollama、llama.cpp 的模型于同一团队
+- 内置评审流程：Lead 校验结果并请求修复
 - 跟踪 token 用量与每 agent 成本估算
 
 ## 适用场景
 
-- 给项目组建多 agent 团队并行拆分实现任务
-- 在终端实时查看任务从计划到落地的流程
-- 混用不同提供方的编码模型组成协作团队
+- 把一个开发任务拆分给多个 agent 并行实现
+- 在终端里可视化查看 agent 工作流进展
+- 控制多 agent 协作的 token 与成本开销
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L40: - Mix providers and models from **Codex**, **Claude**, and **Ollama** in one team.
-> L17: 2. Assign a task and have agents implement it in parallel.
+> L3:  Workflow builder for coding agents 🐶
+> L40: - Mix providers and models from **Codex**, **Claude**, **Ollama**, and **llama.cpp** in one team.
+> L41: - Delegate through nested teams and run independent tasks in parallel.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3f20ffa7d8c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f18b4bb699f5` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # pengpengyi92/dsh-quant
 
-⭐ 77 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护 · 中文 README
 
-**面向 AI agent 的量化研究插件：59 个量化工具覆盖数据到报告全链路**
+**面向 AI agent 的量化研究插件工具集（59 个 quant 工具）**
 
-dsh-quant 是运行于 dsh 插件框架 Node 运行时内的量化研究工具包，以插件形式向 agent 提供 59 个 quant_* 工具，覆盖数据、alpha、ML、风险、执行、生态 6 个域，可经 quant_research_pipeline 一次调用完成 PDAT→PET 研究链（行情获取→质量检查→因子评估→回测→指标→风险→纸面/基金模拟→报告）。实现为 21 个 TypeScript 文件、零运行时依赖；Python 类数据源通过知识库指引 agent 自行 spawn。内部 alpha 与研究模型不开源，开源的是范式与框架。附带 UI 工作台与零依赖 CLI。
+以 dsh-plugin 形式发布的量化研究工具集，运行在 dsh harness 的 Node 运行时中，向 agent 注册 59 个 quant_* 工具，覆盖数据、因子、回测、ML、风险、执行模拟与报告六个领域，形成 PDAT→PET 研究链路。设计上以模型为第一消费者：工具 schema 注入系统提示、等长 null 对齐、纯函数无共享状态可并行调用、零运行时依赖；数值方法带手工计算的基线测试。内部策略与私有研究不开源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ dsh-quant 是运行于 dsh 插件框架 Node 运行时内的量化研究工具�
 
 ## 能力要点
 
-- 59 个 quant_* 工具覆盖 6 个域，298 个测试，零运行时依赖
-- 工具 schema 注入系统提示，等长 null 对齐，全部并发安全
-- quant_research_pipeline 一次调用完成数据→回测→风险→报告全链
-- 提供 K 线/净值曲线 UI 工作台与纯 Node 终端 CLI
+- 59 个 quant_* 工具覆盖数据/因子/ML/风险/执行/生态六域，quant_research_pipeline 一次调用跑完整链路
+- 以 agent 为第一消费者：schema 注入系统提示、等长 null 对齐、全工具 concurrency-safe 可并行
+- 0 个 Python 文件、21 个 TypeScript 源文件、零运行时依赖，数值方法带手工计算基线
+- 附 UI workbench（dsh-quant-ui）与零依赖终端 CLI
 
 ## 适用场景
 
-- 让编程 agent 通过工具调用完成端到端量化研究流水线
-- 在 dsh 框架中按插件范式组装自己的数据源、因子与交易系统
-- 计算期权希腊字母、债券久期、VaR 回测等量化指标并生成 Markdown 报告
+- 让 agent 在对话中完成数据获取、因子评估、回测到风险报告的量化研究流程
+- 为自有 alpha、数据源或回测模块编写插件接入五模块框架
+- 用 CLI 浏览 FICC 机构研究档案与实时行情
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `2bb3924de031` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3530a9c0a458` · [字段定义](../../DATASET.md)*

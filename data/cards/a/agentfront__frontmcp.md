@@ -2,9 +2,9 @@
 
 ⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
 
-**TypeScript 框架：构建含认证与测试的 MCP 服务器**
+**给开发者的 TypeScript MCP 服务器构建框架**
 
-FrontMCP 提供 TypeScript 框架，开发者以带 Zod schema 的类型化类编写 MCP 的 tools、resources 与 prompts，框架负责传输、依赖注入、会话、认证与执行流程。支持 MCP 2026-07-28 及更早版本，同一服务器可在本地与生产环境运行，部署目标覆盖 Node.js、Vercel、AWS Lambda 和 Cloudflare Workers。提供 CLI（create/init/dev/build/test/inspector）与多个扩展包（auth、testing、adapters、observability 等），并有官方插件生态与在线 playground。要求 Node 24+，采用 Apache-2.0 许可。
+FrontMCP 是一个用 TypeScript 构建 MCP 服务器的框架：开发者以类型化类配合 Zod schema 编写 tools、resources 和 prompts，框架负责传输、依赖注入、会话、认证、测试、agents 与后台任务，并通过 Model Context Protocol 提供服务（支持 MCP 2026-07-28 无状态修订版及更早版本）。可部署到 Node.js、Vercel、AWS Lambda 和 Cloudflare Workers。通过 npx CLI 创建或初始化项目，功能以 @frontmcp/* 包与官方插件形式提供。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ FrontMCP 提供 TypeScript 框架，开发者以带 Zod schema 的类型化类�
 
 ## 能力要点
 
-- 用类型化类 + Zod schema 编写 MCP tools/resources/prompts
-- 内置认证（OAuth/JWKS/DCR）、E2E 测试框架与依赖注入
-- 部署目标覆盖 Node.js、Vercel、AWS Lambda、Cloudflare Workers
-- 提供 CLI 脚手架、多官方插件与浏览器 playground
+- 以类型化类与 Zod schema 编写 MCP tools/resources/prompts
+- 内置依赖注入、认证（OAuth/JWKS）、测试与后台任务
+- 支持 Node.js、Vercel、AWS Lambda、Cloudflare Workers 多种构建目标
+- 提供 CLI（create/init/dev/build/test/inspector）与浏览器 Playground
 
 ## 适用场景
 
-- 为企业内部 API 构建 MCP 工具服务端
-- 将 MCP 服务器部署到 Serverless 平台
-- 为 MCP 工具添加认证、限流与人工审批门
+- 为 AI agent 构建、部署带认证的 MCP 工具服务器
+- 从 OpenAPI 规范生成 MCP tools
+- 在边缘运行时（Cloudflare Workers）托管无状态 MCP 服务器
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 框架
+ · 领域:AI 生态/开发框架
 
 ## 证据(README 行号)
 
 > L18: **FrontMCP is the TypeScript framework for MCP servers.** You write tools, resources and prompts as typed classes w
-> L44: [TypeScript MCP server frameworks for production][docs-compare] puts FrontMCP next to [the official TypeScript SDK]
+> L22: Classes in, protocol out. FrontMCP handles transport, DI, sessions, auth and execution flow, and the same server ru
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `16ba2adaa8dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0fa87d1b7432` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 84 · JavaScript · ISC · 推送 2026-11-26 · [GitHub](https://github.com/YogurtJ/OhMyBuddy) · [官网](https://github.com/YogurtJ/OhMyBuddy#readme) · 个人维护 · 中文 README
 
-**自托管个人 AI 助理：带可见长期记忆，浏览器/手机/微信可用**
+**自托管的个人 AI 助理：跨设备访问、可记忆、可接入微信**
 
-基于 Pi coding agent 构建的自托管 Web 应用，分两部分共享同一运行时：Buddy 个人助理（长期记忆、笔记本、习得技能，记忆变更以回执展示且可编辑撤销）与 Workspace 编码代理工作区（线程、流式工具调用、diff、子代理、定时任务）。自带模型接入 Claude/GPT/Gemini/DeepSeek/Qwen 等多家 API key 或 OpenAI 兼容端点，可选装微信连接器收发消息与文件，密钥与历史留在本机。需 Node.js 22、bash 与 ripgrep，从 Releases 下载 tar.gz 安装，无需 GPU。
+一个自托管的 Web 应用，把 Pi coding agent 包装成可从任意浏览器、平板、手机或微信访问的个人 AI 助理。提供两侧能力：Buddy 个人助理（持久记忆、笔记本、可查改的记忆回执、主动消息）与 Workspace 编码工作区（线程、工具调用流、diff、子代理、定时任务）。会话使用 Pi 原生 JSONL 文件，与 Pi CLI 兼容。运行需 Node.js 22.x、bash 与 ripgrep，无需前端构建步骤或 GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Buddy 长期记忆与技能，变更以回执展示、可审查编辑撤销
-- Workspace 提供线程、子代理、diff、定时任务与 !command 执行
-- 多提供方接入：Anthropic/OpenAI/Gemini/DeepSeek/Qwen/Kimi 等，含 OpenAI 兼容端点
-- 微信连接器可对话、收发文件与定时通知
+- 基于 Pi coding agent，会话以 Pi 原生 JSONL 存储，兼容 Pi CLI
+- 持久记忆与笔记本以回执形式可见、可编辑、可撤销
+- 支持子代理并行、cron 定时任务、MCP 服务器与 Pi 扩展管理
+- 可选微信连接器，通过 QR 登录绑定 ClawBot 机器人身份
 
 ## 适用场景
 
-- 在自己电脑上运行一个跨设备记住我的私人 AI 助理
-- 在桌面发起编码任务、手机或微信上继续查看与接管
-- 通过对话生成图片/视频并用语音朗读回复
+- 在自己电脑上运行一个使用自有 API key、跨会话记住我的助理
+- 在工位启动长任务后用手机或微信跟进进度
+- 用微信发消息让家里电脑上的 agent 办事并回传文件
+- 把聊天、agent、定时任务和媒体生成集中到一个工具里
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `图像生成` `语音合成` · 领域:编码与开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **A self-hosted AI buddy that remembers you and gets real work done, from any browser, your phone or WeChat.**
-> L30: - **Buddy: a personal assistant that knows you.** A Buddy has a name, a look and a personality. It keeps one ongoin
-> L38: - **Your models, your keys, your machine.** Use any provider Pi supports, including Anthropic, OpenAI, Google Gemin
+> L26: OhMyBuddy is a self-hosted web app that turns the Pi coding agent into a personal AI assistant you can reach from a
+> L7: An open-source personal AI agent with a full coding-agent workspace, built on the Pi coding agent.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0d207ed0e836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1b1a18c92b15` · [字段定义](../../DATASET.md)*

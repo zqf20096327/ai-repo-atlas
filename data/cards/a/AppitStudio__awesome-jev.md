@@ -1,10 +1,10 @@
 # AppitStudio/awesome-jev
 
-⭐ 116 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护
+⭐ 116 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护 · 中文 README
 
-**面向开发者收集 Jev 模型资源与可运行决策示例的目录**
+**Jev 决策模型应用与开发者资源的策展清单**
 
-独立社区维护的 Jev 资源目录。Jev 是 TypeSafe 的 System One 决策模型：输入状态与类型化问题，返回选项、分数与概率。目录收录使用 Jev 的应用、官方 SDK 文档（JavaScript/Python）、HTTP API 参考，以及可在本地用合成 mock 响应运行的示例工作流，无需账号或 API key。另提供 awesome-jev-guide 技能，供编码代理按自然语言描述选择并改编示例、搭建入门项目。
+由 TypeSafe 的 Jev（System One 决策模型）社区维护的独立资源目录：收录使用 Jev 的应用列表、官方 SDK 与工具入口（JavaScript/Python SDK、HTTP API 参考、Agent skill）、开发者入门文档与可本地运行的示例工作流。配套 awesome-jev-guide 技能，通过 npx 安装到编码 agent 中，用自然语言引导用户选择示例、适配项目或搭建入门工程；离线示例可在无账号、无 API key、无安装包的情况下运行。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 收录使用 Jev 的社区应用目录，附用例、安装、限制与验证范围说明
-- 提供 npx skills add 安装的编码代理引导技能
-- 示例支持本地合成 mock 响应运行，无需账号/API key/包安装
-- 官方 SDK 覆盖 JavaScript/TypeScript 与 Python 客户端
+- 收录 Jev 驱动应用的项目目录，含用例、设置、限制与验证说明
+- awesome-jev-guide 技能：在编码 agent 中用自然语言选择/适配示例
+- 官方 SDK 入口：JavaScript、Python 客户端与 HTTP API 参考
+- 离线示例可用合成 mock 响应本地运行，无需账号与 API key
 
 ## 适用场景
 
-- 想了解 Jev 决策接口能构建什么应用
-- 让编码代理按我的工作流选择并改编示例项目
-- 本地离线试跑完整决策工作流再决定接入
+- 想为 Jev 决策接口找一个可参考的入门示例
+- 用编码 agent 引导我了解 Jev 并搭建 starter 项目
+- 浏览社区里基于 Jev 的应用并查看其验证范围
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Awesome Jev Awesome
+> L3: > Discover Jev-powered apps, developer resources, and runnable decision examples.
 > L5: Jev is TypeSafe AI's System One model: give it state and typed questions, then use the returned choices, scores, and
-> L11: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `69774b83927a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c2c79cced54f` · [字段定义](../../DATASET.md)*

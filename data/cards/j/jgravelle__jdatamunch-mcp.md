@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/jgravelle/jdatamunch-mcp) · 个人维护
 
-**面向编码代理的表格数据检索 MCP 服务器，省 token 查询 CSV/Excel**
+**面向 AI agent 的表格数据 MCP 服务器，节省上下文 token**
 
-jDataMunch 是一个 stdio MCP 服务器，供 Claude Code、Cursor 等 MCP 客户端中的代理与分析师查询 CSV/Excel/Parquet/JSONL 文件。机制：先在本地对文件做列级画像（类型、基数、空值率、分布）并存储索引；过滤、聚合、join、SQL 在服务端执行，仅返回结果，原始文件不进入上下文窗口。README 给出 39 个工具，含数据质量检查、跨数据集 join、语义搜索、GitHub 仓库索引。全部本地运行，不上传数据。限制：节省随文件大小变化，小文件差异可忽略；Excel/Parquet 需可选 extras。个人使用免费，商用需付费许可（Dual-Use License）。
+一个 MCP 服务器，供编码 agent 和分析师查询 CSV/Excel/Parquet/JSONL 文件而无需把行数据粘贴进上下文。对文件做一次剖析（列、类型、基数、空值率、分布）并本地存储索引；过滤、聚合、连接在服务端执行，仅返回结果，支持 run_sql 与跨数据集 join，共 39 个工具。全部本地运行，无托管服务；默认唯一网络行为是匿名节省计数器，可用环境变量关闭。Excel/Parquet 需可选 extras。非商业用途免费，商业用途需付费许可。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ jDataMunch 是一个 stdio MCP 服务器，供 Claude Code、Cursor 等 MCP 客�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 索引一次后服务端执行过滤/聚合/join，仅返回结果（README 称 99%+ token 节省）
-- 39 个工具：列画像、get_rows、aggregate、run_sql、suggest_joins、数据质量检查、语义搜索
-- 支持 CSV/TSV/JSONL 内置，Excel/Parquet 经可选 extras，可从 GitHub 仓库增量索引
-- 本地运行，索引与查询不上传数据；匿名节省计数器可环境变量关闭
+- 39 个 MCP 工具：describe/get_rows/aggregate/run_sql/join 等
+- 索引一次后服务端执行过滤与聚合，返回带误差界的抽样统计
+- index_repo 可从 GitHub 仓库按 HEAD SHA 增量索引数据文件
+- offloadable 注解以三态标签标记可否交给更便宜的模型，默认关闭
 
 ## 适用场景
 
-- 让编码代理探索大型 CSV/Excel 而不把整表贴进上下文
-- 对陌生数据集做列画像、分布与相关性分析
-- 跨多个数据集做 join 与数据质量检查
-- 在删除或重命名列之前做 schema 影响预检
+- 让 Claude Code/Cursor 等 agent 探索百万行 CSV 而不撑爆上下文
+- 用自然语言对本地数据做过滤、分组计数和跨表 join
+- 检查数据质量问题：空值率、基数异常、schema 漂移
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ jDataMunch 是一个 stdio MCP 服务器，供 Claude Code、Cursor 等 MCP 客�
 
 ## 证据(README 行号)
 
+> L1: # jDataMunch MCP: Tabular Data Retrieval for AI Agents
 > L3: **jDataMunch is an MCP server for coding agents and analysts that answers questions about CSV, Excel, Parquet, and J
-> L5: Index a dataset once, then retrieve column profiles, filtered rows, server-side aggregations, and cross-dataset join
+> L49: There is no install step. `jdatamunch-mcp` is a stdio MCP server with no CLI subcommands, so nothing needs to land 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `61d21b8df472` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3a11ec656766` · [字段定义](../../DATASET.md)*

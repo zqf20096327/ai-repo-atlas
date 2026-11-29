@@ -2,9 +2,9 @@
 
 ⭐ 90 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](agentduel.com) · 组织维护
 
-**让两个编码 Agent 同题对战、由用户投票选优的桌面应用**
+**让两个编码 agent 盲测对战的桌面应用，用户投票选出胜者并沿用其结果**
 
-Electron 桌面应用：用户提交一次编码任务，随机抽取两个模型在各自仓库副本中执行，随后查看差异摘要、变更文件并预览两个版本，在模型名未揭晓前投票保留其一或判平，胜出结果应用到本地仓库。执行全部在本地（本地 daemon 与 Arena 运行时），模型调用经官方云服务转发 OpenRouter，或 BYOK 构建直连；历史记录存于本地 SQLite。基于 Paseo 分叉，捆绑引擎源自 OpenCode 分叉，AGPL-3.0-or-later 许可。
+基于 Electron 的桌面应用，源自 Paseo 的 fork，内置基于 OpenCode vendored fork 的对战引擎。工作流程：用户提交一次编码任务，两个模型随机抽取、在各自仓库副本上工作，用户先盲选胜者（A/Tie/B）后才看到模型名，胜者改动被应用到本地仓库。执行留在本机（daemon + Arena 运行时 + 本地仓库），模型调用经 Agent Duel 云服务转发 OpenRouter，或 BYOK 版直连；历史记录存于本地 SQLite。云端服务闭源且不在本仓库。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Electron 桌面应用：用户提交一次编码任务，随机抽取两个模�
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 盲测对战机制：投票前不揭晓模型名，消除标识偏差
-- 两个 Agent 各自在仓库独立副本中执行，胜出结果直接合入
-- 官方下载含推理服务，BYOK 构建可用自有 OpenRouter key 本地运行
-- Arena 历史以 SQLite 存储在本地桌面端
+- 盲测投票：投票前不显示模型名，投后揭晓并应用胜者改动
+- 每局在仓库独立副本上运行，提供 Difference 摘要与 Files changed 对比
+- 提供 macOS/Windows/Linux 安装包，推理免费
+- 本地 SQLite 保存对战历史与工件（sha256 存储 artifacts）
 
 ## 适用场景
 
-- 对同一编码任务对比两个模型的实现并选用更好的版本
-- 为自己常用的编码模型积累人工投票评价
-- 本地开发环境中用自己的 API key 运行 Agent 对战
+- 对同一编码任务并排比较两个模型的实现质量
+- 挑选满意版本直接应用到自己的仓库继续开发
+- 本地 BYOK 模式下用自己的 key 运行对战且不上传投票
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Electron 桌面应用：用户提交一次编码任务，随机抽取两个模�
 
 ## 证据(README 行号)
 
-> L52: See leaderboard for model performance
-> L140: Agent Duel adds blinded coding-agent battles, side-by-side comparison, and voting that carries the selected result
+> L41: The shipped product is the Electron desktop app. `packages/app` can run in a
+> L53: See leaderboard for model performance
+> L139: Agent Duel is a fork of Paseo, which provides the desktop app, local daemon, and agent integrations. Its bundled b
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `43df7ecd0cad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `16375e1ba787` · [字段定义](../../DATASET.md)*

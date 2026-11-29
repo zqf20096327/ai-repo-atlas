@@ -2,43 +2,45 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
 
-**单文件本地 AI 栈：运行本地模型并对文件/代码/网页做带引用的问答**
+**单文件本地模型引擎：管理本地模型并对其文件、代码与爬取网页做带引用的搜索**
 
-以单一可执行程序提供本地 AI 完整栈：基于 llama.cpp 的模型管理与多 GPU 调度（chat/embedding/vision/rerank），对本地文件、笔记、代码与抓取的网页建立索引，用户以自然语言提问并获得标注文件与行号的引用式回答。同时提供 MCP server 供 coding agent 接入、Web 爬虫入库、REST API、CLI、TUI、Python 库及 Obsidian 插件。声明处于 beta，接口与命令名可能在版本间变动；仅需云模型时才联网。
+lilbee 将本地模型运行与检索整合为单一可执行文件：内置模型管理器（浏览/拉取 Hugging Face 模型，llama.cpp 引擎，Metal/Vulkan/CUDA/ROCm 构建）、混合检索与重排管线、网页爬虫、120+ 文件类型阅读器与 OCR、MCP 服务器及 Anthropic/OpenAI 风格 API。答案逐行/逐页给出引用，文件与索引留在本机，无遥测。当前为 active beta，PyPI 发布均为 pre-release，需 --pre 安装，命令与磁盘格式可能在版本间变化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 llama.cpp 的内置模型管理与多 GPU（Metal/Vulkan/CUDA/ROCm）调度
-- 答案引用精确到文件与行号的本地检索问答
-- 提供 MCP server、REST API、CLI、TUI、Python 库与 Obsidian 插件多接入面
-- 自带二进制携带 Python 运行时与 llama.cpp，无需外部模型服务器或容器
+- 单一可执行文件包含搜索引擎、模型运行器、爬虫、MCP 服务器与 HTTP API
+- 多 GPU 调度：chat/embedding/vision/rerank 跨所有显卡分配，超大模型可跨卡运行
+- 每个回答给出可点击引用，定位到源文件行或页
+- MS MARCO（8.8M 段落）上公布检索管线 MRR@10 0.365
 
 ## 适用场景
 
-- 对本地文件、笔记和代码做带引用来源的问答搜索
-- 让 coding agent 通过 MCP 获取已索引内容的引用式回答
-- 用单机方案运行和管理本地模型并保持数据不出本机
+- 在本地硬件上对我的文件、笔记和代码提问并获得带出处的答案
+- 把整个文档站点爬取进本地库后离线搜索
+- 让编码 agent 通过 MCP 接入本地模型的检索能力
+- 在一台机器的多块 GPU 上调度运行本地模型
 
 ## 场景标签
 
-`文档问答` `推理引擎` · 领域:知识与检索
+`RAG` `文档问答` `语义搜索` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L39: lilbee runs and manages your models: chat, embedding, vision, and rerank, placed across every GPU you have. It puts
-> L47: Models are no different: lilbee has its own model manager and multi-GPU fleet, built on llama.cpp, so one executabl
+> L7:  The whole local AI stack in one executable: it runs and manages the models, and searches everything you own with th
+> L39: lilbee runs your models and puts them to work as a search engine you can talk to. It searches your files, notes, co
+> L55: lilbee is built for consumer hardware and for people who don't want to babysit infrastructure. It isn't another mod
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ac48fb83057c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bc86b25bfd33` · [字段定义](../../DATASET.md)*

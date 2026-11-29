@@ -2,15 +2,15 @@
 
 ⭐ 81 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/ozankasikci/agent-sessions) · [官网](https://ozankasikci.github.io/agent-sessions/) · 个人维护
 
-**macOS 桌面应用：实时监控多个 AI 编码 agent 会话**
+**macOS 桌面应用：集中监控多个 AI 编码 agent 会话**
 
-用 Rust（Tauri 2.x）与 React 编写的 macOS 桌面应用，用于集中查看和管理多个 AI 编码 agent 会话：支持 Claude Code 与 OpenCode 两种 agent，实时检测会话状态（Thinking/Processing/Waiting/Idle），提供全局快捷键切换可见性、点击聚焦会话终端、会话重命名与快捷 URL 等功能。仅支持 macOS，且终端限定 iTerm2 与 Terminal。通过 Homebrew cask 或 Releases 页面的 DMG 安装。
+用 Rust 与 Tauri 编写的 macOS 桌面应用，从各 agent 的本地日志目录（如 ~/.claude/projects/）读取会话，实时展示所有活跃编码 agent 会话的状态（Thinking/Processing/Waiting/Idle），支持全局热键切换可见性、点击聚焦对应终端、自定义会话名称与快捷 URL。数据仅本地读取，不上传；当前仅支持 iTerm2 与 Terminal 终端。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 集中查看所有活跃编码 agent 会话并实时检测状态
-- 支持 Claude Code 与 OpenCode 两种 agent
-- 全局快捷键、会话重命名、点击聚焦终端
-- Tauri 2.x + React + TypeScript 技术栈
+- 从本地日志读取会话，数据不外发
+- 实时检测会话状态（Thinking/Processing/Waiting/Idle）
+- 全局热键切换可见性（默认 Ctrl+Space，可配置）
+- 支持 Claude Code、Codex、Antigravity、OpenCode 四种 agent
 
 ## 适用场景
 
-- 同时运行多个 AI 编码 agent 时在一处查看各自状态
-- 用快捷键快速切换到某个 agent 的终端
-- 为会话标注自定义名称并记录 dev server 链接
+- 在多个终端里并行运行编码 agent 时统一监控
+- 快速查看各 agent 是否在等待输入或空闲
+- 从会话列表一键聚焦到对应终端窗口
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/ productivity
 
 ## 证据(README 行号)
 
 > L8: A macOS desktop app to monitor your AI coding agents in real-time.
-> L14: - **Claude Code** - Anthropic's official CLI for Claude
+> L21: Sessions are read locally from each agent's own logs (nothing is sent anywhere):
+> L39: > **Note:** Currently supports macOS only with iTerm2 and Terminal. Support for other terminals coming soon.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `717877a7d8fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e85eb59dc2e0` · [字段定义](../../DATASET.md)*

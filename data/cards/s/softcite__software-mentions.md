@@ -2,9 +2,9 @@
 
 ⭐ 84 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/softcite/software-mentions) · 组织维护
 
-**从学术文献 PDF/XML 中识别软件提及与引用的 GROBID 模块**
+**从学术文献 PDF/XML 中识别软件提及与引用的服务**
 
-面向学术文本挖掘的 GROBID 模块：在学术论文 PDF、出版商 XML 中识别软件提及，可选用 CRF、BiLSTM-CRF、ELMo 或微调 BERT 类模型（SciBERT/LinkBERT），并将提及与参考文献标记关联、经 CrossRef/Unpaywall 消歧，支持 Wikidata 实体链接、PDF 坐标输出及软件使用/创建/共享的分类判定。训练数据为 4,971 篇标注文章的 Softcite 数据集。以 Docker 镜像（约 11GB）方式提供推荐部署，也可用 JDK 1.8+ 从源码构建；深度学习模型需 GPU（仅 Linux 主机支持）。
+GROBID 模块形式的服务，识别学术文本、出版商 XML 和 PDF 中的软件提及，并将软件引用与参考文献区匹配消歧（CrossRef/Unpaywall），可结合 Wikidata 做实体链接，并分类每条提及是使用、创建还是公开共享。模型可选 CRF（Wapiti）或深度学习（BiLSTM-CRF、ELMo、SciBERT/LinkBERT，经 DeLFT）。官方推荐以约 8-11GB 的 Docker 镜像运行，默认端口 8060 并提供控制台演示页与 Python 客户端；源码构建需 JDK 及配套安装 GROBID、DeLFT、Pub2TEI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 GROBID 的结构感知提取：跳过图表、公式、参考文献区等无关区域
-- 支持 CRF、BiLSTM-CRF、ELMo、微调 SciBERT/LinkBERT 等多种模型
-- 软件提及与参考文献关联并经 CrossRef/Unpaywall 消歧，可输出 PDF 坐标
-- CRF 模型在单台中等配置服务器上约每秒处理 2 个 PDF
+- 识别学术 PDF/XML 中的软件提及并输出 PDF 坐标（bounding box）
+- 支持 CRF 与深度学习模型（BiLSTM-CRF、ELMo、SciBERT/LinkBERT）可选组合
+- 软件提及与参考文献识别、CrossRef/Unpaywall 消歧及 Wikidata 实体链接联动
+- 区分软件的使用/创建/公开共享属性并提供文档级汇总
 
 ## 适用场景
 
-- 批量挖掘科学文献中的软件使用与引用情况
-- 监测科研软件的开放科学情况（如法国 Open Science 监测用例）
-- 处理 PLOS 等大规模学术文献集合的软件实体抽取
+- 批量挖掘科研论文中的软件提及用于研究软件计量
+- 监测科研产出中的开源科学与数据/软件共享情况
+- 生成带软件标注的可交互增强 PDF
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: The goal of this GROBID module is to recognize any software mentions in scholar textual documents, publisher XML and
-> L27: As the other GROBID models, the module relies only on state-of-the-art machine learning. The tool can use linear CR
+> L29: As the other GROBID models, the module relies only on state-of-the-art machine learning. The tool can use linear CR
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `35e577b22a77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5f9f5a452356` · [字段定义](../../DATASET.md)*

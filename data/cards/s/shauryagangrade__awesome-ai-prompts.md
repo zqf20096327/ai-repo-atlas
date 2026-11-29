@@ -2,9 +2,9 @@
 
 ⭐ 81 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/shauryagangrade/awesome-ai-prompts) · [官网](https://awesome-ai-prompts.vercel.app) · 个人维护
 
-**面向 AI 编码代理的可复制提示词策展清单**
+**面向开发者的可复制粘贴 AI 编码 agent 提示词清单**
 
-策展型的 AI 提示词列表：收录供开发者复制粘贴到 Claude、ChatGPT、Copilot、Cursor、opencode 等编码代理中的提示词文件，每条为单文件 Markdown，强调先读代码、小步确认、以测试与命令输出为验证的工作流。提供按类别组织的目录、单页目录网站（website/index.html 及每条提示词独立页面）、多语言翻译目录（i18n/）与贡献流程（含本地校验脚本与 CI 门禁）。使用方式为 git clone 后浏览并复制粘贴，无安装包或运行时依赖。
+为使用 AI 编码 agent 的开发者整理的可复制粘贴提示词列表，内容为强调验证而非猜测的工作流：先读代码再修改、小步确认、以测试为护栏。每条提示词自包含，可粘贴到任意支持文本提示的 agent 中使用。提供单页与带硬约束的多段 spec 两种格式，按类别目录组织，配套 changelog、链接与一致性 CI 检查脚本，以及静态站点浏览目录。翻译须由人工编写并测试，不使用机器翻译。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提示词与厂商无关，可用于 Claude/ChatGPT/Copilot/Cursor/opencode 等任意代理
-- 两种格式：单页快捷提示与带硬约束和验证要求的 [spec] 提示
-- 提供单页目录网站与 llms.txt 索引，脚本 build-all.py 可重新生成
-- 贡献流程配备本地校验脚本（链接/一致性/markdownlint/em-dash 检查）与 CI 门禁
+- 工具无关：可粘贴到 Claude、ChatGPT、Copilot、Cursor、opencode 等
+- 验证优先：每条提示词要求提供证据与可验证结果
+- 两种格式：单页提示词与多段 spec 提示词（带硬约束与必需验证）
+- 提供静态站点目录与 llms.txt agent 索引
 
 ## 适用场景
 
-- 复制现成提示词让编码代理按验证优先流程实现功能或修 bug
-- 为高风险大型任务选用带硬约束的 spec 提示
-- 用仓库自带的四个贡献提示词，让代理自动完成从 issue 到可合并 PR 的流程
+- 让 AI 编码 agent 解释仓库时要求给出 file:line 证据
+- 为大型高风险功能实现获取带验证步骤的 spec 提示词
+- 复用贡献新提示词、修复 issue 的 agent 工作流
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A curated list of copy-paste AI prompts for **any developer who uses AI coding
-> L34: - **Tool-agnostic** - works with Claude, ChatGPT, Copilot, Cursor, opencode,
+> L16: A curated list of copy-paste AI prompts for **any developer who uses AI coding
+> L41: ## Why these are different {#quality-standards}
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `376d09851673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4df8cdab78b2` · [字段定义](../../DATASET.md)*

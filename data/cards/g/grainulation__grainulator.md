@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/grainulation/grainulator) · [官网](https://grainulator.dev) · 组织维护
 
-**给 AI agent 的证据台账与验证工作流工具（CLI + MCP）**
+**为 AI 代理的模型辅助工作提供证据记录与核验的 CLI/插件**
 
-面向 Claude Code、Codex 等 coding/agent 环境的证据管理工具：以本地 ledger 记录带类型、来源与证据层级的 claim，提供冲突检测、弱支撑信号与待调查缺口，并把后续动作分为 Auto/Manual 两类清单；支持会话停止/恢复与无凭证导出，可接入用户提供的 verifier 形成命令循环。以 CLI 和 MCP server 两种形式交付，通过插件接入 Claude Code/Codex，其他 agent 经 MCP 连接。需 Node.js 24+，v2.0.4 为 GitHub release 而非 npm 发布。文档明言：编译器只核验台账结构与支撑记录，不判定来源真伪，评测亦未确立一般性准确率或效率增益。
+Grainulator 为模型辅助的研究与工程任务提供流程化工具：以本地账本记录类型化声明、来源、证据层级与出处，随任务在不同模型和会话间携带；检测冲突与弱支持信号，并将后续行动分为代理可自动继续与需用户决策两类清单。通过插件配合 Claude Code 与 Codex 使用，另提供 CLI 和 MCP 接口供其他代理接入，支持离线演示与可配置验证命令循环。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 本地 ledger：带类型/来源/证据层级的 claim，跨模型与会话保留
-- 冲突检测、弱支撑信号与 Auto/Manual 后续动作清单
-- CLI 与 MCP server 双形态，插件接入 Claude Code/Codex
-- 可附加自定义 verifier 的受管命令循环
+- 本地证据账本：类型化声明、来源与证据层级随任务跨模型/会话保留
+- 冲突检测、弱支持信号与明确缺口清单
+- 通过插件、CLI 与 MCP 三种途径接入代理
+- 托管验证命令循环，支持离线无凭证演示
 
 ## 适用场景
 
-- 让 agent 在调研中记录证据、核查假设并输出可继续/需人工的待办
-- 跨模型、跨会话携带研究上下文与证据台账
-- 对 agent 产出的结论做冲突与弱支撑检查
+- 让编码代理在执行迁移等任务时记录并核验证据
+- 跨多个模型会话延续同一研究任务上下文
+- 对代理产出进行冲突与弱支持检查并保留可审计记录
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:开发者工具/AI 代理工作流
 
 ## 证据(README 行号)
 
+> L5:  Evidence and verification for the model you already use.
 > L27: Good models still need a way to keep track of evidence, revisit assumptions, and verify their work. Grainulator giv
 > L37: Grainulator works with Claude Code and Codex through plugins. It also provides a command-line tool and an MCP conne
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `fc5170d05a4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2eae46c3f14d` · [字段定义](../../DATASET.md)*

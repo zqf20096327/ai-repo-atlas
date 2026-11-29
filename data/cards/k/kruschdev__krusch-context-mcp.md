@@ -2,9 +2,9 @@
 
 ⭐ 83 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kruschdev/krusch-context-mcp) · [官网](https://krusch.dev) · 个人维护
 
-**给 AI 编码代理的持久化项目记忆 MCP 服务器**
+**给 AI 编码 agent 提供跨会话持久记忆的 MCP 服务器**
 
-面向 Cursor、Claude Code、Windsurf 等 AI 编码代理的本地 MCP 服务器：通过 5 个标准化动词（retrieve/remember/revise/nudge/health）跨会话存取架构决策、不变量、缺陷诊断等项目知识；写入采用封闭分类与近重复检测（相似度≥0.85 提示替代），事实被替代时保留时间谱系，nudge 可作为 pre-commit 审计器将 diff 与活跃约束比对。默认 SQLite 存储、零 Docker，嵌入默认离线关键词模式，可选 Ollama 或 OpenRouter 云端嵌入；PostgreSQL 仅在多机多代理集中持久化时需要。需 Node.js ≥22。
+面向 Cursor、Claude Code、Windsurf、Antigravity 等 AI 编码 agent 的 MCP 记忆服务器，通过 5 个动词（retrieve/remember/revise/nudge/health）在会话间保存架构决策、不变量、经验与缺陷诊断。内置近重复检测（相似度≥0.85）、失效规则血缘追踪、SHA-256 行跨度溯源与漂移自愈。默认用 node:sqlite 离线运行（关键词提取+启发式索引），可选 Ollama/OpenRouter 嵌入与 PostgreSQL/pgvector。自报 LoCoMo 90.26% 等基准，无第三方复现。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 严格 5 个 MCP 动词，约 350 prompt tokens
-- 封闭分类写入（decision/invariant/bug/lesson/blocker）与近重复检测
-- supersede/invalidate 带时间谱系与强制失效原因
-- span 溯源（anchor_hash）与代码漂移自愈/标记 [DRIFTED]
+- 5 个 MCP 动词构成的 agent 记忆读写与审计循环
+- SHA-256 行跨度溯源，代码移动时自动修复行号或标记 [DRIFTED]
+- 闭式分类（decision/invariant/bug/lesson/blocker）防记忆污染
+- 默认零 GPU 零 API key 的 100% 本地离线模式
 
 ## 适用场景
 
-- 让编码代理跨会话记住架构决策与项目规则
-- 提交前用 nudge 审计 diff 是否违反项目不变量
-- 替代并追溯过时事实，避免记忆冲突污染
+- 让编码 agent 跨会话记住项目架构决策与规则
+- 提交前用 nudge 校验 diff 是否违反项目不变量
+- 多机多 agent 集中共享项目记忆（Postgres 模式）
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: **Krusch Context MCP** gives AI coding agents (Cursor, Claude Code, Windsurf, Antigravity) persistent working memor
-> L42: Krusch Context MCP exposes strictly **5 canonical verbs** designed to fit into standard coding workflows:
+> L25: **Krusch Context MCP** gives AI coding agents (Cursor, Claude Code, Windsurf, Antigravity) persistent working memor
+> L74: ## 🛠️ The 5-Verb Agent Loop
+> L114: * **Zero-GPU Default**: If neither Ollama nor an API key is present, the engine runs 100% offline using determinis
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8e2e0ec19c0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0da8a3e75006` · [字段定义](../../DATASET.md)*

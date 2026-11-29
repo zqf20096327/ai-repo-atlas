@@ -2,9 +2,9 @@
 
 ⭐ 91 · Cuda · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kindlingai/gr8) · 组织维护
 
-**面向消费级硬件本地 AI 的从零 CUDA 推理引擎**
+**在消费级硬件上从零实现的 CUDA 本地推理引擎**
 
-gr8 是用 CUDA 从零编写的推理引擎，不依赖 vLLM、PyTorch 或 NCCL，在 1–6 台 DGX Spark（GB10）盒子或 RTX 5090 上运行 GLM-5.3、GLM-5.3-Flash、DeepSeek-V4.1-Flash、Qwen3.8-Flash-Next、Inkling-2-Mini 等模型，首盒提供 OpenAI 兼容 API。核心机制包括混合精度 int4 KV 压缩（RoPE 保持 BF16、Hadamard 旋转 INT4）、张量并行、模型秒级切换，以及 Web 监控页 Kindling dash。各模型以 Docker recipe 镜像形式部署。当前为 Beta 发布。
+gr8 是一个从零用 CUDA 编写的推理引擎，面向 DGX Spark（GB10）设备，在 1–6 台机器上以张量并行/RDMA 方式服务 GLM、DeepSeek、Qwen 等多个模型，对首个节点暴露 OpenAI 兼容 API。服务运行时不依赖 vLLM、PyTorch 或 NCCL。按模型提供 Docker recipe（kindlingai/recipes 仓库中的 Compose 配置），附带 Kindling dash 网页监控解码/预填充速度、KV 缓存与节点状态，支持模型间秒级切换。当前为 beta 版本。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ gr8 是用 CUDA 从零编写的推理引擎，不依赖 vLLM、PyTorch 或 NCCL�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 从零 CUDA 实现，服务时不用 vLLM/PyTorch/NCCL
-- OpenAI 兼容 API 与多模型秒级切换
-- 混合精度 int4 KV 压缩（Hadamard 旋转 + 张量核解码）
-- Kindling dash 网页监控与模型控制
+- 从零实现的 CUDA 推理引擎，serve 时不使用 vLLM/PyTorch/NCCL
+- 支持 1–6 台 DGX Spark（GB10）间的张量并行，含 RDMA
+- 提供 OpenAI 兼容 API 与 Kindling dash 监控/控制页面
+- int4 KV 缓存采用 Hadamard 旋转的混合精度压缩方案
 
 ## 适用场景
 
-- 在 DGX Spark 集群上本地部署大模型服务
-- 消费级 GPU（RTX 5090）上运行量化模型
-- 多盒张量并行跑 1M 级长上下文模型
+- 在没有大型集群的本地 DGX Spark 设备上服务大模型
+- 多台 GB10 机器组成小集群跑长上下文推理
+- 通过 OpenAI 兼容 API 接入本地部署的模型
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: # gr8: a CUDA inference engine for DGX Spark
 > L10: the model, see below), with an OpenAI-compatible API on the first box. gr8 is written from scratch in CUDA and uses
-> L11: vLLM, PyTorch or NCCL at serve time. *Beta release. If you run it, please tell us what breaks:
+> L9: gr8 serves GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash, Qwen3.8-Flash-Next, Inkling-2-Mini, Qwen3-VL-Embedding and D
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ec7fddebcb00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4ea17992daaa` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 86 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/stuinfla/ruvnet-brain) · [官网](https://isovision.ai/ruvnet-brain/) · 个人维护
 
-**为 Claude Code 提供的 RuvNet 技术栈本地知识库与检索插件**
+**给 Claude Code/Codex 接入 rUv 生态源码检索的本地知识包**
 
-从 RuvNet 生态（RuVector/RVF、Ruflo、AgentDB、SPARC 等）公开源码构建的本地知识包，通过一个 MCP 工具 search_ruvnet 供 Claude Code 和 Codex 检索源码片段、实现体、符号与能力卡片，使编码助手依据真实源码回答而非凭记忆作答。本地检索无需外部 embedding API；附带本地控制台（RNBC）查看安装环境、协调更新器与 --doctor 诊断命令。要求 Node.js 18+ 和已安装的 Claude Code 或 Codex。
+基于 RuvNet（RuVector/RVF、Ruflo、AgentDB 等）公开源码与文档构建的本地知识包，通过 `search_ruvnet` MCP 工具向 Claude Code/Codex 提供带仓库与文件路径标注的源码证据检索，配合技能、hooks 与本地控制台（RNBC）检查安装环境与更新。检索结合词法与向量通道及重排，本地检索不依赖外部嵌入 API。安装需 Node.js 18+，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 MCP 工具 search_ruvnet 提供带仓库/文件路径标签的源码证据检索
-- 本地知识包含 210 个公开存储、176,584 个源码片段（4.6.0 基线）
-- 本地检索无需外部 embedding API 或 API key
-- RNBC 控制台、--doctor 诊断与协调更新器（ruvnet-brain-update）
+- 单一 MCP 工具 `search_ruvnet` 返回带仓库/路径标签的源码证据
+- 本地 RVF 知识库，检索无需外部嵌入 API 或其 key
+- npx 一行安装与 `--mcp`/`--ask` 临时运行模式
+- RNBC 控制台检查环境、管理协调更新（每日 03:30 计划任务）
 
 ## 适用场景
 
-- 让 Claude Code 在使用 RuvNet 组件开发时引用真实源码实现
-- 按需求描述查找 RuvNet 生态中合适的构件及其 API 位置
-- 查看安装环境实际状态并保持知识包与工具更新
+- 在 Claude Code 中按需求描述查找 RuvNet 生态合适的构建块
+- 让助手引用真实源码解释 Ruflo/RVF/AgentDB 的实现机制
+- 查看本地安装组件状态并执行协调更新
 
 ## 场景标签
 
-`RAG` `编码 Agent` · 领域:编码与开发
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L44: - **A local knowledge bundle** built from public RuvNet source and documentation, with
-> L47:  `search_ruvnet` MCP tool, skills and lifecycle hooks that encourage source-grounded work.
-> L72: Local knowledge retrieval does not require an external embedding API or its API key.
+> L46: - **A coding companion** delivered through native Claude Code and Codex plugins: the
+> L141: Public source is indexed into local RVF stores. At query time, the reader combines routing
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `3d9759056549` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7791efc5fede` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 75 · Lean · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
-**Lean 4 形式化验证库：图灵机与 Busy Beaver 停机证明**
+**给数学研究者的 Lean 4 形式化库：将著名猜想归约到小图灵机停机问题**
 
-包含两个 Lean 4 形式化库：Cryptids 部分为哥德巴赫猜想、ZF 一致性、黎曼猜想给出经过内核检查的状态归约与端到端停机等价证明（Halts M ↔ 数学命题）；BusyBeaver 部分为 BB(6) 的 53 台与 BB(3,3) 的 6 台 holdout 图灵机提供行为证明，其中部分机器经由自主 agentic 流程发现。全部证明无 sorry、仅依赖标准 Lean 公理，并区分构造性与经典证明经 CI 审计。面向形式化方法与计算理论研究者，需 Lean 4 (v4.35.0-rc4) 工具链与 Mathlib 缓存构建。
+包含两个 Lean 4 形式化库：Cryptids 库为 Goldbach、黎曼假设、ZF 一致性、Erdős 三元猜想、Brocard 问题、Tao 弱 Collatz、Legendre、Kurepa、Oppermann 等猜想提供认证的状态归约与端到端停机等价证明；BusyBeaver 库为 BB(6) 与 BB(3,3) holdout 机器提供内核验证的行为证明。所有证明由内核检查且无 sorry，CI 按零公理/构造性/经典三个公理层级审计。通过 lake 构建，配 leanprover/comparator 审计与独立 Python 验证脚本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 哥德巴赫/ZF 一致性/黎曼猜想的端到端 Lean 4 停机等价证明
-- BB(6) 53 台、BB(3,3) 6 台 holdout 图灵机的内核验证行为证明
-- 全部证明无 sorry，区分构造性与经典公理并经 comparator CI 审计
-- 提供独立 Python 3 验证脚本与机器转移表 artifacts
+- 两个 Lean 4 库：猜想检查图灵机（Cryptids/）与 Busy Beaver holdout 证明（BusyBeaver/）
+- 全部证明由内核检查、无 sorry，CI 按 0 公理/构造性/经典三级审计
+- 包含多个新构造机器（brocard_27、legendre_21、kurepa_19、oppermann_22 等）与状态归约链
+- artifacts/ 提供规范转移表与归约文档，verify.py 提供独立验证脚本
 
 ## 适用场景
 
-- 核对猜想检查图灵机与数学命题等价性的形式化证明
-- 复现并审计 Busy Beaver holdout 机器的停机/不停机证明
-- 作为 (Q,2) 图灵机形式化与状态归约的参考实现
+- 在 Lean 4 中检查与复验知名数学猜想的停机归约
+- 研究 Busy Beaver holdout 机器的行为证明与 Collatz 类加速
+- 为可计算性理论教学或研究获取带出处的机器转移表
 
 ## 场景标签
 
- · 领域:形式化验证/计算理论
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `2cd21efaa586` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1c99b72f6c76` · [字段定义](../../DATASET.md)*

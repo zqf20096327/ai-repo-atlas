@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · 推送 2026-11-24 · [GitHub](https://github.com/Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search) · 个人维护
 
-**求职自动化全栈平台：AI 定制简历并跟踪投递**
+**AI Agent 化的求职自动化平台：找职位、改简历、自动投递**
 
-FastAPI + React 的全栈求职工作流平台：从 LinkedIn、Indeed、Glassdoor 与 Exa AI 语义搜索发现职位，基于 LLM 做简历内容优化与 PDF/DOCX 生成，通过 browser-use + Playwright 执行平台化投递，并提供申请状态跟踪、审批流、漏斗分析与 LLM 用量监控。LLM 接入经 LiteLLM + Portkey 网关，支持 OpenAI、Groq、Gemini、OpenRouter。README 的 Current Status 标注 LinkedIn/Indeed/Glassdoor 爬虫、自动投递、LLM 简历生成管道仍为 In Progress。提供 Docker Compose 与本地开发两种安装路径。
+多租户 FastAPI + React 平台，覆盖求职全流程：从 LinkedIn/Indeed/Glassdoor/Exa 抓取职位并去重，TF-IDF 关键词重叠做 ATS 打分，LLM 按职位描述定制简历与求职信并输出 HTML/PDF/DOCX，用 browser-use + Playwright 执行表单提交（默认模拟模式），带审批状态机、人工介入处理验证码/2FA、月度 LLM 预算上限与 LLM 评审自诊断。LLM 通过 LiteLLM 走 AWS Bedrock，含 Claude/Gemma 回退链。需配置 AWS 凭证与 Docker/Redis/PostgreSQL 或 SQLite。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@ FastAPI + React 的全栈求职工作流平台：从 LinkedIn、Indeed、Glassdo
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多平台职位发现（LinkedIn/Indeed/Glassdoor/Exa AI 语义搜索）
-- 多因子 ATS 评分（技能、关键词、经验、教育）
-- browser-use + Playwright 浏览器自动化投递，支持 review/autonomous/batch 三种模式
-- LiteLLM + Portkey 网关接入 OpenAI、Groq、Gemini、OpenRouter
+- 多平台职位发现：LinkedIn/Indeed/Glassdoor/Exa 语义搜索，异步去重入库
+- LLM 动态简历/求职信定制，输出 HTML/PDF/DOCX，附 ATS 多因子打分
+- browser-use + Playwright 代理式表单提交，默认 simulated 模式不实际投递
+- LLM Judge 评估装置、逐用户技能蒸馏与 6 小时滚动异常检测
 
 ## 适用场景
 
-- 集中管理职位发现、简历定制与投递跟踪
-- 按职位自动定制简历并生成 ATS 友好文档
-- 通过仪表盘查看投递漏斗与 ATS 分数分布
+- 批量发现匹配职位并自动打分排序
+- 针对具体 JD 生成定制简历和求职信
+- 在 review 模式下人工审批后由浏览器代理代为提交申请
+- 追踪投递漏斗、面试转化与 LLM 花费预算
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` `AI 写作` · 领域:效率与自动化
+`浏览器自动化` `AI 写作` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: - **Resume Tailoring** with LLM-powered content optimization and PDF/DOCX generation
-> L31: - **AI:** LiteLLM + Portkey gateway with OpenAI, Groq, Gemini, OpenRouter support
+> L10: AutoApply AI is an enterprise-grade, multi-tenant agentic platform that automates and manages the modern job search
+> L16: - **Dynamic Resume & Cover Letter Tailoring:** LLM-powered tailoring targeting specific job descriptions, generatin
+> L39: - **AI Engine:** AWS Bedrock via LiteLLM (default `bedrock/us.anthropic.claude-sonnet-4-6`), Bedrock Mantle OpenAI-
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9a3c916d042d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bb939016a158` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
 
-**PyTorch 可微分参数曲线库：用于 KAN、连续嵌入与形状约束建模**
+**给 PyTorch 开发者提供可微参数曲线层，构建连续嵌入、形状受限模型或 KAN**
 
-面向 PyTorch 用户的可微参数曲线模块库：提供系数可学习的 B 样条曲线、Legendre 多项式曲线等，通过自定义 autograd 函数保证梯度传播，向量化操作支持批量与多曲线求值。支持三类用法：连续嵌入层、单调函数等形状受限模型（如广告竞价胜率建模）、以及基于 B 样条或 Legendre 多项式基的 Kolmogorov-Arnold 网络（KAN）。系数可由外部网络生成后在 forward 时传入。要求 Python 3.12+ 与 PyTorch 2.9+，以 pip 包形式提供。
+一个 PyTorch 库，提供向量化、可微分的参数曲线层（B-Spline 与 Legendre 基），系数可学习；通过 Y = curves(X) 将批量标量映射为其特征曲线上的点。支持自定义 autograd、Clenshaw/Cox-DeBoor 数值算法、多种无界域输入映射（rational/arctan/clamp）与 Legendre 梯度检查点。要求 Python 3.12+ 与 PyTorch 2.9+，面向需要曲线参数化的模型构建者，附文档站点、示例笔记本、基准测试与引用条目。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 自定义 autograd 函数保证曲线求值的梯度传播，向量化支持批量多曲线
-- 提供 B 样条、Legendre 多项式等可学习参数曲线及多种输入映射预设
-- 支持用 B 样条构造 KAN、单调形状约束模型与连续嵌入
-- Legendre 曲线支持梯度检查点以时间换内存
+- B-Spline 与 Legendre 两种参数基，系数可学习且可外部生成
+- 自定义 autograd 函数保证梯度正确回传，向量化批量计算
+- 多种 input_map 处理无界域，支持自定义映射函数
+- Legendre 曲线支持 checkpoint_segments 换计算省内存
 
 ## 适用场景
 
-- 在 PyTorch 模型中用可学习 B 样条/Legendre 曲线构造 KAN 层
-- 将类别或数值特征映射为连续可微嵌入
-- 构建带单调性等形状约束的函数（如广告竞价胜率预测）
+- 给数值特征构建连续嵌入并接入下游网络
+- 广告竞价中建模单调递增的胜率函数
+- 构建基于 B 样条或 Legendre 多项式的 KAN 网络
 
 ## 场景标签
 
- · 领域:机器学习/深度学习库
+ · 领域:机器学习/深度学习组件库
 
 ## 证据(README 行号)
 
-> L8: A PyTorch module for _vectorized_ and _differentiable_ parametric curves with learnable coefficients, such as a B-sp
-> L89: ## Use case 3 - Kolmogorov-Arnold networks
+> L8: A PyTorch library for _vectorized_ and _differentiable_ parametric curves with learnable coefficients. Give each num
+> L14: We support curves parametrized by the B-Spline and Legendre bases, with various modifications to support unbounded 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `70f4c4f901c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9618a14f2243` · [字段定义](../../DATASET.md)*

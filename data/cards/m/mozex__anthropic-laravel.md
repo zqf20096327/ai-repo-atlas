@@ -2,9 +2,9 @@
 
 ⭐ 75 · PHP · MIT · 推送 2026-11-13 · [GitHub](https://github.com/mozex/anthropic-laravel) · [官网](https://mozex.dev/docs/anthropic-laravel) · 个人维护
 
-**Laravel 的 Anthropic API 集成包：Facade、配置发布与测试假件**
+**在 Laravel 中以 Facade 方式接入 Anthropic Claude API 的 PHP 包**
 
-基于社区维护的 Anthropic PHP SDK 封装的 Laravel 包：提供服务容器集成、Anthropic Facade、可发布配置、artisan 安装命令（写入 ANTHROPIC_API_KEY 到 .env），以及配合 Laravel 测试习惯的 Anthropic::fake()。参数原样透传 API，覆盖 Messages、流式输出、工具调用、扩展思考、网页搜索、代码执行、引用、token 计数与批处理。要求 PHP 8.2+，通过 composer 安装；非 Laravel 项目可用其框架无关的底层 PHP 包。
+面向 Laravel 开发者的 Anthropic API 集成包：把 Messages、流式、工具调用、扩展思考、批处理、文件、token 计数等 API 能力封装到 `Anthropic::` Facade 之后。附带测试用 `Anthropic::fake()`、命名连接与按租户密钥、每次请求的事件分发、用量台账与每日 token 预算、队列重试中间件、`anthropic:doctor` 诊断命令与一条 `anthropic:install` 安装命令。基于社区维护的 Anthropic PHP SDK，与 laravel/ai 并存使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Anthropic Facade 覆盖 messages/models/batches/files/completions，无需手动实例化客户端
-- Anthropic::fake() 测试假件：预设响应并断言发出的请求
-- php artisan anthropic:install 一条命令发布配置并写入 API key
-- 参数透传 API，新功能上线即可用
+- Anthropic:: Facade 覆盖 Messages、流式、工具调用、扩展思考、批处理、文件与 token 计数
+- Anthropic::fake() 测试替身与每次请求的事件分发
+- 用量台账与按用户/功能计量的每日 token 预算
+- ThrottlesAnthropic 队列中间件处理限流、过载与月度支出上限
 
 ## 适用场景
 
-- 在 Laravel 应用中接入 Anthropic Claude API
-- 为调用 Anthropic 的代码编写可断言的单元测试
-- 快速配置项目的 Anthropic 凭据与配置文件
+- 在 Laravel 应用中调用 Claude 生成回复并流式输出到浏览器
+- 为多租户 SaaS 配置每租户独立的 API 密钥与用量预算
+- 在测试中断言应用发出的 Claude 请求
+- 用队列任务调用批处理接口并以半价批量处理请求
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 客户端
+ · 领域:LLM 基础设施/API 集成
 
 ## 证据(README 行号)
 
-> L11: Laravel wrapper for Anthropic PHP, the community-maintained PHP SDK for the Anthropic API. Adds a Facade, a publish
-> L29: **`Anthropic::` Facade for everything.** `Anthropic::messages()`, `Anthropic::models()`, `Anthropic::batches()`, `A
+> L11: The Claude companion for Laravel. It puts the Anthropic API behind an `Anthropic::` facade, the Claude-specific par
+> L58: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a405a4e68360` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1d0cb021a310` · [字段定义](../../DATASET.md)*

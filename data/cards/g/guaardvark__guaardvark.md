@@ -2,9 +2,9 @@
 
 ⭐ 370 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
 
-**自托管 AI 工作室：本地 GPU 上跑 RAG、代理与生成**
+**自托管 AI 工作室：本地 GPU 上跑 RAG、代理与媒体生成**
 
-在自有 GPU 上运行的自托管 AI 工作室：本地 RAG 问答（pgvector 混合检索、重排、引用出处）、使用真实 Ubuntu 桌面与浏览器的屏幕代理、git worktree 隔离的并行编码代理群、LoRA 训练，以及视频/图像/音乐/语音生成。内置 MCP 服务器供 Claude Code、Cursor 等代理驱动全部流程，出口连接集中在 egress.json 文件管理。提供 Linux 一键安装脚本、Docker、WSL2、Apple Silicon 与 PyPI CLI 多种途径。
+在自有 GPU 上运行的自托管 AI 工作室：本地 RAG 问答（pgvector 混合检索、交叉编码器重排、来源引用）、使用真实 Ubuntu 桌面与浏览器的屏幕代理、并行编码代理群、LoRA 训练，以及视频/图像/音乐/语音生成。通过 Ollama 与 ComfyUI 等本地运行时执行，无云 API key 与遥测；内置 MCP 服务器供 Claude Code、Cursor 等编码代理调用。Linux 脚本安装，另有 Docker、WSL2、Apple Silicon 与 PyPI CLI 途径。屏幕代理仅限 Linux。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 本地 RAG：pgvector 混合检索、cross-encoder 重排、来源引用与检索轨迹
-- 屏幕代理控制隔离的 Ubuntu 桌面，视觉模型闭环定位点击
-- 13 个本地视频模型与多款图像模型，单张 16 GB 显卡可运行
-- 内置 MCP 服务器与 16 个代理技能，可被外部编码代理驱动
+- 本地 RAG：pgvector 混合检索、重排序与带出处的引用
+- 屏幕代理控制隔离的 Ubuntu 桌面，经视觉模型闭环点击
+- 13 个本地视频模型、8 个图像模型与 LoRA 训练
+- 内置 MCP 服务器，可被 Claude Code/Cursor 等代理驱动
 
 ## 适用场景
 
-- 在本地对自己上传的文档做带引用的知识问答
-- 让代理在真实桌面与浏览器里自动完成操作任务
-- 在自己的 GPU 上训练角色 LoRA 并生成图像视频
-- 多个编码代理并行处理重构任务后按依赖合并
+- 在本地 GPU 上与自己的文档问答并追溯出处
+- 让代理在隔离桌面上操作浏览器完成任务
+- 用自己的照片训练角色 LoRA 并生成图像视频
+- 多代理并行处理代码重构任务
 
 ## 场景标签
 
-`多智能体` `GUI 自动化` `编码 Agent` `图像生成` · 领域:Agent 开发
+`RAG` `文档问答` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cff5a700edce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `81e22e84a4f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 110 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/doomL/langchain-langgraph-tutorial) · 个人维护
 
-**LangChain/LangGraph/LangSmith 实战教程集：25 个 Jupyter notebook**
+**LangChain/LangGraph/LangSmith 中文外的28篇上手教程集，配 Groq 模型**
 
-面向学习者的 Python 教程仓库，以 25 个自包含 Jupyter notebook 覆盖 LangChain 基础（链、Agent、RAG、记忆）、LangGraph 图工作流、进阶模式（HITL、Supervisor、Swarm、时间旅行、Functional API）与前沿主题（Deep Agents、LangChain 1.0 工具、Middleware、MCP/A2A 协议）。全部教程使用 Groq 免费层推理（llama-3.1-8b-instant 与 qwen3-32b），通过 .env 配置 API key 运行，需 Python 3.10+，不要求先验 LangChain 经验。MIT 许可。
+由 28 个自包含 Jupyter notebook 组成的教程系列，主题覆盖 LangChain 基础（LCEL、chain、agent、RAG、memory）、LangGraph（StateGraph、条件边、子图）、进阶模式（HITL、Supervisor、Swarm、Time Travel）与前沿主题（Deep Agents、MCP/A2A、streaming、fault tolerance）。2026 年 11 月版本对照 LangChain 1.5.2/LangGraph 1.2.24 校对并记录 API 迁移。运行需 Python 3.11+、Groq API key（部分教程可无 key 运行），OpenRouter 仅 Tutorial 23 可选。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 25 个自包含 Jupyter notebook，四个阶段递进（基础→LangGraph→进阶模式→前沿）
-- 全部示例基于 Groq 免费层推理（llama-3.1-8b-instant、qwen3-32b）
-- 覆盖 Corrective RAG、Supervisor、Swarm、Deep Agents、MCP & A2A 等模式
-- 可切换任意 Groq 模型，支持可选 LangSmith 追踪
+- 28 个自包含 Jupyter notebook，从基础 chain 到生产级多 agent 系统
+- 覆盖 Corrective RAG、Supervisor/Swarm、MCP & A2A 协议等模式
+- 2026 年 11 月更新：对照 LangChain 1.5.2/LangGraph 1.2.24 校对并列出 API 迁移表
+- 使用 Groq 免费层模型 llama-3.1-8b-instant 与 qwen/qwen3-32b，可换任意 Groq 模型
 
 ## 适用场景
 
-- 系统学习 LangChain 与 LangGraph 开发
-- 查找多 Agent 架构（Supervisor/Swarm/Deep Agents）的参考实现
-- 跟随示例搭建生产级 LLM 应用（FastAPI 部署、Prometheus 监控）
+- 从零开始学习 LangChain 与 LangGraph 的核心概念
+- 参考可运行的 notebook 实现多 agent、RAG、HITL 等模式
+- 将教程示例迁移到 LangChain 1.x 的新 API
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **25 hands-on tutorials — from your first chain to production multi-agent systems**
+> L3: **28 hands-on tutorials — from your first chain to production multi-agent systems**
 > L21: This series takes you from the very basics of LangChain all the way to cutting-edge patterns like Corrective RAG, D
+> L23: |Phase|Tutorials|Topics|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `c1facdae1c14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7358f0f010d6` · [字段定义](../../DATASET.md)*

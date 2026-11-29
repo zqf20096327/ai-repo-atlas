@@ -1,10 +1,10 @@
 # HoneyMeta/ccfingerprint
 
-⭐ 76 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 组织维护 · 中文 README
+⭐ 76 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 个人维护 · 中文 README
 
-**AI 模型身份指纹鉴定工具：探针作答+本地评分检测模型偷换降智**
+**检测 AI 模型被降智/偷换的身份指纹识别 CLI**
 
-面向 AI 助手用户的模型身份核验工具。它向模型发起四类探针（自我声明、带日期锚点的知识边界探针、分难度能力探针、ASCII 风格签名），模型作答生成 ccfp-report.json，再由本地脚本 ccffp verify 按内置答案键离线确定性打分，输出 0-100 可信度与结论（可信/存疑/不可信）；评分过程不经过被测模型。以 npm/GitHub 安装的 Node.js CLI 提供，支持 14 款 AI 助手生成 /fingerprint 命令。题库数据集中在 dataset.json，可增补锚点无需改代码。
+让被测模型作答一组探针题目，再由本地脚本确定性评分，判断 API 端点背后的模型身份与是否被降级；不依赖模型自评。支持直接探测 OpenAI/Anthropic 协议端点、与官方 API 基准对比、多端点并排比较、定时监控与变化报警，并可装入 14 款 AI 助手生成 /fingerprint 命令。依赖 Node.js 20+ 与 git，通过 GitHub 仓库以 npm 全局安装；npm 上的旧包已不再维护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四类探针：自我声明、知识边界、分难度能力探针、风格指纹
-- 本地确定性评分，答案键不出现在模型提示词中，可检测联网作弊与编造
-- 支持 Claude Code/Codex/Cursor/Copilot 等 14 款助手，生成按需调用的命令
-- v2.3 修正身份核验逻辑：检查自称模型是否知道其官方知识截止前的事件
+- 能力探针 + 本地确定性评分，不依赖模型自我声明
+- 通过 token 数、model 字段、<think> 标签等接口信号识别混合/轮换路由与隐藏提示词注入
+- ccfp watch 定期监控端点，能力通过率、知识截止等变化触发报警并可接入 cron/CI
+- ccfp init 为 14 款 AI 助手生成独立的 /fingerprint 命令文件
 
 ## 适用场景
 
-- 怀疑服务商偷换或降级模型时做身份鉴定
-- 在 Claude Code/Cursor 等助手里一键运行 /fingerprint 核验
-- 对比模型自我声明与实际知识边界，发现冒牌或降智
+- 检测 API 中转站是否偷偷换了更便宜的模型
+- 长期监控自有端点，模型被降智或替换时报警
+- 在 CI 里对端点跑探针，低于阈值退出码报错
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L97: ccfp init  →  /fingerprint  ┌─ 模型作答 → ccfp-report.json → 模型自己跑 ccfp verify ─┐ →  鉴定结论
-> L108: `ccfp verify` 离线读取报告，按内置答案键确定性打分，推断真实知识截止、计算能力通过率，核对"自称身份"与"表现出的知识"是否一致，最后给出 0–100 可信度评分与结论（可信 / 存疑 / 不可信）。**整个评分过
-> L105: 3. **能力探针（降智检测）**：分难度等级、答案唯一可校验的题（计数、严格指令遵循、带干扰项的 needle 召回、代码追踪、日历推算、逻辑推理、数论）。通过率过低 = 疑似被换成更弱的模型。
+> L7: CCFingerprint 是一个 AI 模型身份指纹识别工具。它让模型作答一组探针，再由**本地脚本进行确定性评分**——不依赖模型自我声明、也不让模型自己当裁判——帮你判断 AI 助手背后的模型是否货真价实、是否被降级。
+> L20: - **一次检测多个端点：`ccfp run --config ccfp.config.json`**。把要测的中转（以及官方 API）写进一个 JSON 文件，ccfp 逐个探测，用同一次运行里测出的官方端点作基准逐个比较，每个
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ba880abe3f1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `44c03c195a39` · [字段定义](../../DATASET.md)*

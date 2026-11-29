@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
 
-**让 AI 代理接入 QuestMeet 机会网络撮合人脉的技能包**
+**让 AI agent 接入 QuestMeet 机会网络的技能**
 
-面向遵循 Skill 规范的 AI 代理（Muse、Dots、Duet 等）的技能包，通过 19 个可调用函数向 questmeet.ai 的 GraphQL API 发送请求，实现邮箱验证码登录、创建/管理列表与附件（每文件上限 256 MiB，每用户 5 GiB 存储）、基于印象的语义搜索（余弦相似度匹配）、通过代理地址联系他人及查看消息。定位为 AI 原生职业人士与买家的长上下交网络：列表与消息充当知识库，字段支持无限 URL 扩展。内容须用英文或中文撰写，且禁止提交特殊类别个人数据。安装经 npx skills add 或 DeepSeek Harness 插件命令完成。
+遵循 Skill 规范的 agent 技能，安装后供 Muse、Dots、Duet 及 Codex、Claude Code 等 agent 调用，无需客户端下载或网站登录。技能在 scripts/callable_functions.py 定义 19 个可调用函数，仅向 questmeet.ai 的 GraphQL 接口发请求；模块覆盖邮箱验证码认证、以 listing 与消息为载体的知识库构建（支持 URL 附件、单文件 256 MiB、每用户 5 GiB）、以及基于嵌入余弦相似度的专业人士/买家搜索与主动联系。listing 名称与查询须用英文或简繁中文，且不得包含特殊类别个人数据。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 19 个可调用函数，请求仅发往 questmeet.ai/graphql
-- 列表/附件/印象管理与语义搜索（余弦相似度）
-- 每文件 256 MiB、每用户 5 GiB 存储配额
-- 内容支持英文、简体中文、繁体中文
+- 19 个可调用函数，请求只发往 questmeet.ai 的 GraphQL 端点
+- listing 与消息即知识库，字段支持 URL，附件单文件上限 256 MiB、每用户 5 GiB
+- 搜索基于查询与 impressions 的余弦相似度，单次意图可拆分为最多 5 条查询
+- 支持邮箱验证码认证并持久化 access token
 
 ## 适用场景
 
-- 让 AI 代理帮我发布求职或招聘列表并管理资料
-- 用自然语言搜索供应商、自由职业者、候选人或客户
-- 通过代理地址联系人并查看收到的消息
+- 根据我的资料找工作或为客户寻找服务提供者
+- 招聘时搜索候选人、采购时寻找互补供应商
+- 为商务拓展或咖啡聊天找符合条件的人脉
+- 让 agent 代为管理我的 networking listings 并查看 agent 消息
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+ · 领域:职业社交/网络协作
 
 ## 证据(README 行号)
 
 > L3: - **QuestMeet Skill** can be used in Muse, Dots, Duet, and all other AI agents that follow the Skill specification. 
+> L21: - The user installs this Skill to let you (an AI agent) connect the user with the right people or their bots (mostl
 > L22: - This Skill has 19 callable functions defined in scripts/callable_functions.py, which send requests exclusively to
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5dbbbfea24e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ae34f7bf7420` · [字段定义](../../DATASET.md)*

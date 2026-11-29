@@ -2,15 +2,15 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**自托管的常驻 Claude Code 智能体插件，个人或团队可用**
+**常驻本机的 Claude Code 常驻 agent 插件**
 
-hermitd 是一个 Claude Code 插件：在本机以常驻方式运行 Claude Code 智能体，支持多项目会话编排、跨重启的任务与决策持久化、外部 watchdog 会话恢复，以及基于心跳的主动任务检查与定时 routines。可通过 Discord、Telegram、iMessage 或自定义渠道收发任务，自带 agent-browser 浏览器并可与用户交接。运行依赖用户的 Claude 订阅，需 Claude Code 2.1.330+、Bun 1.4.2+ 与 tmux，也提供 Docker Compose v2 部署路径，配置项涵盖预算上限、审批策略与上下文管理等。
+作为 Claude Code 插件安装，在用户自己的机器或服务器上运行一个持续在线的编码 agent：通过心跳检查持续职责、例程执行定时任务、watch 感知变化，任务与待决事项跨重启保留。支持经 Discord、Telegram、iMessage 或自定义频道派发与接收工作，agent 自带浏览器可随时接管。运行在用户的 Claude 订阅上而非 API 计费，可用 MCP 服务器、技能与插件扩展，提供仪表盘、用量上限与审计式设置管理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,20 +20,21 @@ hermitd 是一个 Claude Code 插件：在本机以常驻方式运行 Claude Cod
 
 ## 能力要点
 
-- 常驻智能体：心跳检查职责、routines 定时任务、watches 监视变更，跨会话续接进度
-- 多项目编排与会话持久化，watchdog 自动恢复失败会话
-- 接入 Discord/Telegram/iMessage/自定义渠道，任务可携请求人、截止日期与结果确认的任务记录
-- 配置含审批策略、预算上限、上下文清理与审计台账
+- 心跳/例程/watch 机制支持无需每次请求的主动式工作
+- 通过 Discord/Telegram/iMessage 等聊天频道派发与回收任务
+- 持久会话状态与外部 watchdog 跨重启恢复
+- Monitor 与预检可在模型外运行以跳过无谓的 token 消耗
 
 ## 适用场景
 
-- 在自己或团队的机器上常驻运行 Claude Code 智能体处理例行工作
-- 通过聊天软件给智能体派活并接收进度更新与决策请求
-- 让智能体持续维护研究资料、监视系统并跟进未完成事项
+- 给自己或团队维护一个常驻后台的编码 agent
+- 在聊天软件里给 agent 派活并接收进度更新
+- 定时执行系统监控与研究整理等例行任务
+- 在无人值守场景下通过预算上限与审批策略控制 agent 行为
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3f2b27b2926e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2514fab832eb` · [字段定义](../../DATASET.md)*

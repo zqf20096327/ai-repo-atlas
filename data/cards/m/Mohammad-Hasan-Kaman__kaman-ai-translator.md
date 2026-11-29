@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
-**把 PDF/EPUB 整本书自动译为学术波斯语的桌面应用**
+**把 PDF/EPUB 书籍翻译为波斯语等语言的桌面应用**
 
-基于 PyQt6 的 Windows 桌面翻译工具，面向长篇书籍的英↔波斯翻译：按段落智能分块并携带滚动上下文尾，逐书检测标题与重复标签生成结构模板注入提示词，支持暂停/续译/取消与逐页即时保存，扫描页经图像 OCR 处理，可选 QC 复查环自动比对修正。引擎接 Google Gemini 或任意 OpenAI 兼容端点（Ollama/LM Studio/llama.cpp 本地或云端），API key 以 Windows DPAPI 加密存储。提供可执行文件与源码运行两种方式，303 项离线测试。
+面向波斯语用户的桌面翻译工作室（PyQt6，Windows 安装包或源码运行），将 PDF/EPUB 整本书翻译为学术风格文本，支持英/波/阿任意方向配对。关键机制包括段落级分块与滚动上下文、逐书结构模板注入提示词、页眉页脚剔除、扫描页图像 OCR、自动质检循环、逐页保存与断点续译、Reviewed 人工核验标记；API 密钥经 Windows DPAPI 加密存储，支持暂停/恢复与 RTL HTML/Markdown 导出。翻译质量取决于用户自行配置的提供商与模型。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 整本书批量翻译，逐页保存、跨重启续译
-- 逐书结构模板与滚动上下文保持术语一致
-- 扫描页图像 OCR 翻译，不跳过
-- QC 复查环自动标记并修正漏译与语义漂移
-- 导出 Markdown 与含页面图片的 RTL HTML 书
+- 整本书批处理翻译，支持暂停/恢复/取消与跨重启断点续译
+- 滚动上下文与逐书结构模板保证术语一致性
+- 扫描页通过图像 OCR 翻译
+- API 密钥用 Windows DPAPI 加密，无遥测
 
 ## 适用场景
 
-- 把英文 PDF/EPUB 书整本译成波斯语并导出成品 PDF
-- 对长文档翻译做逐页人工复核与质检
-- 用本地 Ollama/LM Studio 端点离线翻译书籍
+- 将整本英文书籍翻译为学术波斯语
+- 用本地 Ollama/LM Studio 离线翻译书籍
+- 翻译过程中逐页人工审核并标记通过
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **A Persian-first desktop studio that turns PDF & EPUB books into fluent, academic Persian — and back into English —
-> L61: - **Google Gemini** (official SDK), or **any OpenAI-compatible endpoint** — Ollama / LM Studio / llama.cpp locally,
+> L10: **A Persian-first desktop studio that turns PDF & EPUB books into fluent, academic translations between English, Pe
+> L68: - **Google Gemini** (official SDK), or **any OpenAI-compatible endpoint** — Ollama / LM Studio / llama.cpp locally,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d8657ce88665` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2d34097f7ccf` · [字段定义](../../DATASET.md)*

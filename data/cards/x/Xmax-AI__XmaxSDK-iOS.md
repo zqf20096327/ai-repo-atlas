@@ -2,9 +2,9 @@
 
 ⭐ 72 · Swift · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-iOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
-**面向 iOS 开发者的实时交互式视频生成 SDK（Xmax 模型客户端）**
+**面向 iOS 开发者接入 Xmax 实时交互视频生成的原生 SDK**
 
-XmaxSDK 是原生 iOS SDK（Swift 6，iOS 15.0+），用于接入 Xmax 模型实现实时交互式视频生成。实现端到端管线：媒体采集、视频流传输、逐帧生成与端上渲染，支持角色替换、虚拟试穿、视频风格化、AI 伴陪角色、Live Photo 动画等用例。需 Xmax API key（按量计费），依赖 Agora RTC SDK 与腾讯云 COS SDK；声称端到端延迟为数百毫秒、最高 1080p 实时生成。提供 Swift Package Manager、CocoaPods 与手动集成三种安装方式，附 UIKit/SwiftUI 示例工程。
+XmaxSDK 是接入 Xmax 模型的原生 iOS SDK，覆盖媒体采集、视频流传输、逐帧生成与端侧渲染的完整管线，支持角色替换、虚拟试穿、视频风格重绘、AI 伴侣、动态照片等实时用例。通过 Swift Package Manager、CocoaPods 或手动集成安装，需 iOS 15.0+、Swift 6、Xcode 26 及 Xmax API key；依赖 Agora RTC SDK 与腾讯云 COS SDK，提供 UIKit/SwiftUI 双端接口、事件监听与资源清理机制。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ XmaxSDK 是原生 iOS SDK（Swift 6，iOS 15.0+），用于接入 Xmax 模型实
 
 ## 能力要点
 
-- 端到端管线：采集、推流、逐帧生成与端上渲染
-- 支持角色替换/虚拟试穿/风格化/AI 伴陪/Live Photo 等实时用例
-- 提供 SPM、CocoaPods、手动 xcframework 三种安装方式
-- UIKit 与 SwiftUI 双实现示例工程与事件监听接口
+- 端到端管线：媒体采集、流式传输、逐帧生成、端侧渲染
+- 支持角色替换、虚拟试穿、风格重绘、AI 伴侣、动态照片五类实时用例
+- 提供 UIKit 与 SwiftUI 两套视图接口及状态/帧/网络质量/性能告警监听器
+- 支持 SPM、CocoaPods 与手动集成三种安装方式
 
 ## 适用场景
 
-- 在 iOS 应用中加入实时摄像头视频的角色替换或换装功能
-- 为直播/创意应用接入低延迟 AI 视频风格化
-- 通过绘制轨迹让静态图片中角色动起来
+- 直播中实时将出镜者替换为指定虚拟形象
+- 相机画面中实时换装并保持体型与动作
+- 为应用添加参考图驱动的实时视频风格转换
+- 在摄像头画面中召唤可与手势交互的虚拟角色
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: We introduce XmaxSDK, a native iOS SDK designed for real-time interactive video generation via Xmax models. XmaxSDK 
 > L108: - An Xmax API key
+> L117: XmaxSDK supports **Swift Package Manager**,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3f83c80cc944` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6df47ab2e66e` · [字段定义](../../DATASET.md)*

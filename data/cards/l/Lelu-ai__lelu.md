@@ -2,9 +2,9 @@
 
 ⭐ 85 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**AI agent 授权引擎：每次行动前判定允许/拒绝/人工审查**
+**AI agent 动作授权引擎：每次调用前置检查并留审计**
 
-部署在 AI agent 与外部操作之间的开源授权引擎：agent 执行任何动作前通过一次 HTTP 调用询问 Lelu，返回 allow、deny、human_review 或 compute 四种决策，全部写入审计日志。机制包括 5 层提示注入过滤、基于 LLM 提供方 log-probs 的置信度门控、YAML+OPA/Rego 策略评估、风险模型与人工审查队列（Slack/Teams/PagerDuty）。提供 TypeScript/Python/Go SDK、MCP server 与 Claude Code 插件，MIT 许可，可 npx 一键本地运行或自行构建，stack 为 Go+Next.js+SQLite/Postgres。
+位于 agent 与外部动作之间的开源授权引擎：agent 执行退款、发邮件、删记录等操作前调用 Lelu，返回 allow/deny/human_review/compute 四种决策，全部写入签名哈希链审计日志。管道包含提示注入过滤、置信度门控、YAML/OPA-Rego 策略评估、风险模型、人工审核队列（Slack/Teams/PagerDuty）与行为异常评分。README 明确声明其为建议层而非强制层、单进程 SQLite 存储、默认单 API key 等限制，17 项独立审计发现已关闭。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四类决策（allow/deny/human_review/compute）全量审计日志
-- 5 层提示注入过滤与提供方验证的置信度门控
-- YAML + OPA/Rego 策略评估，deny-first
-- Claude Code 插件经 PreToolUse 钩子拦截 Bash/Edit/Write，默认影子模式
+- 四种决策输出：allow/deny/human_review/compute，全部写入签名审计日志
+- 5 层提示注入过滤与置信度门控（仅能收紧决策）
+- 人工审核暂停→批准→恢复流程，支持 Slack/Teams/PagerDuty
+- Claude Code 插件经 PreToolUse 钩子接入每次工具调用，默认影子模式
 
 ## 适用场景
 
-- 给生产环境 agent 加动作级权限门控
-- 提示注入与低置信度行为触发人工审查
-- 为 Claude Code / LangChain / CrewAI 等 agent 框架接入合规审计
+- 给能执行删库、退款、发邮件的 agent 加人工审批关卡
+- 给 Claude Code 编码 agent 配置危险命令拦截与影子模式
+- 自托管记录 agent 每个决策的审计日志
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L29: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
-> L42: Okta tells you **who can do what**. Lelu tells you **when they're doing it wrong**. Traditional auth tools (OPA, Ca
-> L143: No — it sits on top. Lelu evaluates OPA/Rego and YAML policies as one step of its pipeline, then adds what those t
+> L32: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
+> L45: Lelu sits next to your policy engine, not in place of it. OPA, Cedar, Cerbos and your identity provider decide who 
+> L118: **Four outcomes. Every decision audited. No other changes to how you build.** Works with OpenAI, Anthropic, LangCh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4a0f0aac6a14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a25aa061523e` · [字段定义](../../DATASET.md)*

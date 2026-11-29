@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
-**为 AI 助手提供 Path of Exile 2 0.5.5 版本计算与数据的 MCP 引擎**
+**为 PoE2 玩家与 AI Agent 提供 0.5.5 版本机制计算与查询的引擎**
 
-面向玩家与 AI 客户端的 PoE2（0.5.5）情报引擎：通过 45 个 MCP 工具与 JSON CLI，暴露离线 SQLite+FTS5 数据库、headless LuaJIT PathOfBuilding-PoE2 守护进程、官方 trade2 价格、装备打造概率求解与自带校验的 loot filter 编译器。六大模块覆盖机制反幻觉、配装审计、套利扫描、刷图正则等；要求 Python 3.12+ 与 uv，Windows 无需 C 编译器，不使用 POESESSID。
+面向 Path of Exile 2 (Patch 0.5.5) 的 Python 3.12+ 引擎，提供 48 个 MCP 工具与 JSON 输出的 CLI 命令，数据源包括离线 SQLite+FTS5 数据库、无头 LuaJIT PathOfBuilding-PoE2 守护进程、官方 trade2 定价、精确制造概率求解器与 loot filter 编译器。定位为 AI 客户端（Claude Code/Cursor 等）接入的知识与计算后端，自述无需 POESESSID、Windows 零编译。附 22 题离线基准 PoE2Bench-0.5.5 及复现脚本。安装通过 git clone + uv sync 完成。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 45 个 MCP 工具与 1:1 JSON CLI 双通道接入
-- headless LuaJIT PoB2 守护进程：配装审计、what-if 沙盒、支持宝石/珠宝排名
-- 条件词缀池精确打造概率（p50/p80/p95 Monte Carlo）
-- 自校验 .filter 编译器与 NeverSink 0.10.4a 重样式化、双语语音提示
+- 48 个 MCP 工具 + 1:1 JSON CLI 命令，供 AI Agent 调用
+- 无头 LuaJIT PoB2 计算：dewatering 审计、升级瓶颈诊断、what-if 沙盒
+- 离线 SQLite+FTS5 数据库含 769 条 GGG 弹窗与 54 条 0.5.5 反幻觉规则，支持 zh-CN/zh-TW 别名
+- 7-trap 校验的 loot filter 编译器与双语语音提示生成
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 AI 客户端直接查询 PoE2 0.5.5 机制与数值
-- 导入角色做配装审计并给出前 5 个升级瓶颈
-- 计算打造概率与成本，避免被通货膨胀 DPS 误导
-- 编译可用的 loot filter 并生成 EN/ZH 语音提示
+- 让 Claude Code/Cursor 等 Agent 直接查询 PoE2 机制与计算 DPS
+- 按 sleeper 等 preset 在构建索引中筛选低关注高 DPS 构建
+- 计算制造概率并扫描制造成本利润
+- 生成并校验符合 0.5.5 的 loot filter
 
 ## 场景标签
 
- · 领域:游戏/游戏数据分析
+ · 领域:游戏/数据工具
 
 ## 证据(README 行号)
 
 > L11:  Give Claude Code, Cursor, Antigravity, Codex, or Cherry Studio
-> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **45 MCP tools** (`poe2brain-mc
-> L105: 2. **Headless Path of Building 2 (`poe2brain.pob`)** — Persistent native `LuaJIT` + `PathOfBuilding-PoE2` (`tree 0
+> L30: **`poe2brain`** replaces guesswork with a single typed Python 3.12+ engine exposing **48 MCP tools** (`poe2brain-mc
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `226c4983c31b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `caa5b226cb5e` · [字段定义](../../DATASET.md)*

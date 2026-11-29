@@ -2,9 +2,9 @@
 
 ⭐ 205 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nornzach/oh-my-pi-gui) · [官网](https://nornzach.github.io/oh-my-pi-gui/) · 个人维护 · 中文 README
 
-**omp 编码 Agent 的桌面 GUI：并行会话与用量管理**
+**为 omp 编码 Agent 提供桌面 GUI：并行会话、工具调用与用量统计**
 
-基于 Electron/React 的 omp 编码 Agent 桌面图形客户端，与 omp TUI 共享 ~/.omp 配置与会话。DMG/NSIS/便携包内置 agent 运行时，无需单独安装 omp、Bun 或 Node。提供多标签并行会话（各自 Git worktree）、分屏对比、工具调用可视化渲染（diff/Bash/Mermaid 等）、内置终端与浏览器视图、模型/提供商管理、角色分配、本地统计与用量看板、MCP 服务器管理、定时任务、SSH 设置与中英文俄界面。会话运行仍需配置模型凭证；worktree 依赖 Git。
+基于 Electron + React 的 omp 编码 Agent 桌面客户端：支持多标签并行会话（各自 Git worktree）、分屏对比、diff/工具调用的可视化渲染、模型与 Provider 管理（OAuth/API key、自定义端点拉取模型列表）、本地用量统计面板、MCP 服务器管理、定时任务、SSH 配置与语音输入。DMG/NSIS/便携包内置 omp Agent，无需单独安装 omp/Bun/Node，与 TUI 共享 ~/.omp 配置与会话；Git/OpenSSH/MCP 等外部工具需另行配置。提供 macOS/Windows/Linux 版本。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 多标签并行会话，各含独立 sidecar 与 Git worktree
-- 工具调用可视化：diff、Bash、Mermaid、可折叠思考过程
-- 提供商与模型管理，兼容 OpenAI/Anthropic 端点拉取模型列表
-- 内置本地统计看板：请求、token、成本、缓存与速度
+- 并行会话标签，各会话独立 sidecar 与 Git worktree
+- Provider 管理：可从兼容 OpenAI/Anthropic 端点拉取模型列表
+- 本地统计仪表盘：请求、token、成本、缓存与速度
+- 内置 Agent 免单独安装 omp/Bun/Node，与 TUI 共享配置
 
 ## 适用场景
 
-- 在图形界面同时运行多个编码 Agent 会话并分屏对比
-- 管理多个模型提供商、为角色分配不同模型
-- 查看本地 token/成本/缓存统计与提供商用量
-- 把请求设为后台定时任务并在 review 队列审阅
+- 在图形界面同时管理多个编码 Agent 会话
+- 可视审查 Agent 的 diff 与工具调用过程
+- 统计各 Provider 的 token 用量与成本
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **A desktop home for parallel coding agents.**
 > L19: Built on omp, this Electron desktop app bundles its own agent: **users of the DMG, NSIS, and portable packages do n
-> L46: |**Providers**|Sign in, add/edit/remove custom providers, and fetch a model list from compatible OpenAI or Anthropi
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `48bb22635fe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6068f6f2e342` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 143 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tusKANNy/seismic) · 组织维护
 
-**面向学习型稀疏向量的检索引擎：索引与近精确召回**
+**面向学习型稀疏向量的微秒级检索引擎（Rust+Python）**
 
-以 Rust 编写并提供 Python 绑定的稀疏向量搜索引擎，对稀疏向量集合建立索引并以微秒级延迟返回近似检索结果。提供标准索引、压缩索引（DotPacking8）与大词表索引（>65K 词元）三种变体，支持在索引中加载文档原文以配合 RAG 管道、多线程批量查询，并附带 Jupyter 示例与预优化配置。安装依赖 Python>=3.8；源码编译需 Rust 工具链。采用 MIT 许可并附加引用许可条款。
+以 Rust 编写并提供 Python 绑定的稀疏向量检索引擎：读取 jsonl 格式的稀疏向量集合（token→分数），建立倒排索引并以近似算法检索，提供标准、压缩（DotPacking8）与大词表（>65K token）三种索引变体，支持多线程批量查询与加载文档原文的 RAG 检索模式。通过 pip 安装，或从源码编译以启用硬件特定优化。采用 MIT 许可并附加引用许可：使用该软件产出材料时须引用其论文。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 三种索引变体：标准、压缩（DotPacking8）、大词表（LV）
-- RAG-ready：可随检索结果返回文档原文
-- Python 与 Rust 双 API（pip 包 pyseismic-lsr / cargo add seismic）
+- 三种索引变体：标准、DotPacking8 压缩、大词表 SeismicIndexLV
+- RAG 模式：load_content=True 检索时返回文档原文
 - 多线程 batch_search 批量查询
+- Python API（pyseismic-lsr）与 Rust API（cargo add seismic）双接口
 
 ## 适用场景
 
-- 为学习型稀疏表示（如 SPLADE 编码向量）构建检索索引
-- 在 RAG 管道中作为稀疏检索组件返回文档内容
-- 在 MS MARCO 等数据集上复现稀疏检索实验
+- 为 SPLADE 类学习型稀疏表示构建检索索引
+- 在 RAG 流水线中做稀疏向量检索并返回文档内容
+- 大规模稀疏向量集合的内存压缩与快速查询
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`RAG` `向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Seismic is a fast and lightweight search engine for learned sparse embeddings, written in Rust with Python bindings.
+> L35: and then exploit Seismic to retrieve your set of queries quickly
 > L48: - **Multiple index variants** — Standard (`SeismicIndex`), compressed (`SeismicIndexDotPacking8`), and large vocabu
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7c62dc7af331` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2e96afa67312` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 73 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/stac-extensions/mlm) · [官网](https://stac-extensions.github.io/mlm/) · 组织维护
 
-**描述机器学习模型元数据的 STAC 扩展规范（遥感影像模型编目）**
+**为遥感 ML 模型提供 STAC 标准元数据扩展规范**
 
-STAC MLM 是一个元数据扩展规范，为训练于遥感/俯视影像的机器学习模型定义标准化字段：模型架构、任务、框架、加速器与内存要求、输入/输出变换与形状、超参数、预训练来源、训练数据集交叉引用与论文引用，使模型可作为 STAC Collection/Item 被搜索和复用，并记录部署推理服务所需信息。规范偏向监督学习但相关字段可选。提供 JSON Schema、pystac 官方集成（v1.13.0 起）与 stac-model Pydantic 包。前身 DLM/ml-model 扩展已合并重构。
+STAC 的机器学习模型（MLM）扩展规范，定义一组标准字段用于描述基于航拍/卫星影像训练的 ML 模型：传感器波段、输入输出变换与形状、权重与架构元数据、超参数、训练数据交叉引用、科学文献引用，以及部署推理服务所需的运行时环境（加速器类型、显存占用、框架版本）。字段可用于 STAC Collection、Item 与 Asset，使模型可随数据集一同被检索与复用。规范偏监督学习，相关字段可选。配套提供 Pydantic 实现包 stac-model 与 pystac 官方集成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 定义 mlm:name/architecture/tasks/input/output 等标准化模型元数据字段
-- 记录加速器类型/数量/内存大小等推理运行时要求
-- 官方 pystac 集成（v1.13.0 起）与 stac-model Pydantic 实现
-- 包含 scene-classification、object-detection、semantic-segmentation 任务示例
+- 定义模型名称、架构、任务、框架版本等标准元数据字段
+- 描述推理运行时需求：加速器类型、数量、显存占用与 batch size 建议
+- 记录权重、代码、超参数与训练数据集交叉引用及论文引用
+- 提供 stac-model（Pydantic）与 pystac v1.13.0+ 官方扩展集成
 
 ## 适用场景
 
-- 将地学 ML 模型编目为 STAC 条目，与关联数据集一同检索
-- 记录模型部署推理所需的波段、预处理与硬件信息
-- 构建可跨目录发现和复用的模型集合
+- 为遥感模型构建可检索的 STAC 模型目录
+- 记录部署推理服务所需的运行环境与硬件要求
+- 为已发表模型补充论文引用与训练数据出处
 
 ## 场景标签
 
- · 领域:地理空间/ML 元数据规范
+ · 领域:地理空间/数据标准
 
 ## 证据(README 行号)
 
 > L20: The STAC Machine Learning Model (MLM) extension provides a standard set of fields to describe machine learning mode
-> L25: 1) to enable building model collections that can be searched alongside associated STAC datasets
 > L34: 4. Flexible description of the runtime environment to be able to run the model
+> L44: > Francis Charette-Migneault, Ryan Avery, Brian Pondi, Joses Omojola, Simone Vaccari, Parham Membari, Devis Peressu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `59303e649b3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8b2b6de6eea5` · [字段定义](../../DATASET.md)*

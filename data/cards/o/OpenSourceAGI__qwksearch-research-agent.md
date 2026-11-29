@@ -1,10 +1,10 @@
 # OpenSourceAGI/qwksearch-research-agent
 
-⭐ 79 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 组织维护
+⭐ 79 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/OpenSourceAGI/qwksearch-research-agent) · [官网](https://qwksearch.com) · 个人维护
 
-**AI 研究搜索代理：多源检索、正文提取与大纲摘要写作**
+**面向研究者的网络搜索与文本抽取工具集：搜索、引用、摘要有出处**
 
-QwkSearch 是一个以“自组织思维导图”为定位的 AI 研究搜索平台：STREAM 支持跨 100+ 站点、10 个类别的搜索，对文章/PDF/YouTube/URL 做正文提取、APA 引用格式化与摘要；REASON 提供基于 Lexical 的嵌套文档研究编辑器，含 AI 改写、全文检索、团队协作与 SQLite 存储。模型可选 Claude、GPT、Gemini、Grok、Llama 及中文 LLM 等。另含 Tauri 桌面应用、浏览器标签管理扩展、VS Code 扩展，以及十余个 npm 包（PDF/网页/引用/字幕提取、MCP server 等）。
+一个 Web 研究 Agent 平台，包含多个模块：STREAM 提供 100+ 站点跨 10 类别的搜索、文章/PDF/YouTube 预览与 APA 引用摘要、追问生成；REASON 是基于 Lexical 的富文本研究编辑器，支持嵌套文档树、AI 改写、团队协作与 Google Docs 导入导出；Tractor 负责正文抽取、YouTube 字幕、PDF 转 HTML 与引用元数据识别。以 monorepo 形式发布十余个 npm 包，提供 Tauri 桌面端、浏览器扩展与 VS Code 扩展，可部署到 Cloudflare Workers。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ QwkSearch 是一个以“自组织思维导图”为定位的 AI 研究搜索平
 
 ## 能力要点
 
-- 100+ 站点跨 10 类别的搜索与文章/PDF/YouTube 摘要
-- 多语言模型可选（Claude、GPT、Gemini、Grok、Llama、中文 LLM 等）
-- 基于 Lexical 的嵌套文档研究编辑器（AI 改写、全文检索、SQLite 存储）
-- Tauri 桌面应用、浏览器扩展、VS Code 扩展与十余个独立 npm 包
+- STREAM 搜索支持 100+ 站点、10 个类别与文件上传问答
+- Tractor 集成 Readability/Mercury 算法与 100+ 站点适配器做正文抽取
+- PDF 转 HTML 支持 Cloudflare Workers/serverless/浏览器环境，可选 granite-docling OCR
+- 提供 qwksearch-mcp-server，将搜索/抽取/渲染作为 MCP 工具暴露
 
 ## 适用场景
 
-- 对搜索结果、PDF 与 YouTube 视频提问并获取带引用的摘要
-- 用嵌套文档树组织研究笔记并让 AI 改写文本
-- 划词快捷搜索（桌面应用）与管理浏览器标签
+- 读长文前先抽取要点、生成 APA 引用与摘要
+- 监控某研究方向的文献并按主题模型组织知识库
+- 在编辑器侧边栏提出带引用的研究问题
+- 给 Claude Desktop 等客户端接入网络搜索工具
 
 ## 场景标签
 
-`RAG` `知识库管理` `科研工具` · 领域:知识与检索
+`RAG` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L52: - 🔍 **Web Search** - 100+ popular sites search across 10 categories: Web Search, Academic, Videos, Images, Files, N
-> L53: - 📝 **Article Preview** - Extract, format with APA cite, and summarize articles, PDFs, Youtube, and URLs before rea
 > L54: - 🤖 **Choice of Language Model** - Claude, GPT, Gemini, Grok, Llama, Chinese LLMs, etc
+> L79: 1. **Main Content Detection**: Extract the main content from a URL by combining Mozilla Readability and Postlight M
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `70f2299742b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `8997d12192f0` · [字段定义](../../DATASET.md)*

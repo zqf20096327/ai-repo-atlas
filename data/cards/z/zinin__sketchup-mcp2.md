@@ -2,9 +2,9 @@
 
 ⭐ 77 · Ruby · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zinin/sketchup-mcp2) · 个人维护
 
-**把 Claude 等 MCP 客户端接入 SketchUp 做自然语言 3D 建模的桥接服务**
+**让 Claude 等 MCP 客户端对 SketchUp 进行提示驱动的 3D 建模**
 
-双进程桥接架构：Python MCP 服务器（sketchup-mcp2，FastMCP）向 LLM 暴露类型化工具，Ruby SketchUp 扩展在 SketchUp 内运行 TCP 服务器（127.0.0.1:9876）对活动模型执行命令。工具覆盖几何创建/变换、材质、布尔运算、倒角/圆角、榫卯接合、导出 skp/obj/stl 等格式、模型内省、撤销及默认开启的 eval_ruby 任意 Ruby 执行逃生口。支持多客户端并发、版本握手、原子撤销。TCP 套接字无鉴权，README 用大篇幅说明安全模型与 SSH 隧道方案。面向使用 Claude Code/Desktop 等 MCP 客户端的 3D 建模用户与开发者。
+由 Python MCP 服务器与 SketchUp Ruby 扩展组成的桥接工具：服务器经 Model Context Protocol 向 AI 客户端暴露类型化工具，扩展在 SketchUp 内运行 TCP 服务器并将工具调用应用到实时模型。提供几何创建、布尔运算、材质、榫卯、多格式导出、场景查询等工具，带 HMAC token 认证与每调用单步撤销。默认启用 eval_ruby 任意 Ruby 执行，需在设置中手动关闭。MIT 许可，自 mhyrr/sketchup-mcp 分叉后重写。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 类型化工具目录：几何/材质/布尔/倒角圆角/榫卯接合/多格式导出/模型内省/撤销
-- 默认开启 eval_ruby 任意 Ruby 执行，可在设置中关闭；套接字无鉴权，附安全模型说明
-- 多客户端并发（全局 FIFO 串行化）与一次性版本握手
-- 每次变更包裹在 start_operation/commit_operation 中，单次撤销可整体回滚
+- MCP 服务器 + SketchUp Ruby 扩展的双端桥接架构，PyPI 分发
+- 工具覆盖几何/布尔/材质/榫卯/导出（skp/obj/dae/stl/png/jpg）/场景内省
+- HMAC nonce token 认证，token 不经网络传输，支持多客户端同时连接
+- eval_ruby 逃生舱口执行任意 Ruby，默认开启并可关闭
 
 ## 适用场景
 
-- 用自然语言让 Claude 在 SketchUp 中创建和修改家具、柜体等模型
-- 导出 STL 供 3D 打印或其他流程使用
-- 通过 eval_ruby 与 Ruby cookbook 驱动 SketchUp API 完成更复杂建模
+- 用自然语言提示在 SketchUp 中生成和修改 3D 模型
+- 将扫描图纸或书籍页面交给 Claude Code 逐步建模
+- 导出 STL 供 3D 打印使用
 
 ## 场景标签
 
- · 领域:3D 建模/CAD 工具集成
+ · 领域:3D建模/CAD 工具链
 
 ## 证据(README 行号)
 
-> L9: - **Python MCP server** (`sketchup-mcp2` on PyPI) — exposes typed tools to the LLM via the Model Context Protocol.
 > L5: > Connect Claude (or any MCP-aware AI client) to SketchUp for prompt-driven 3D modeling.
+> L13: - **Python MCP server** (`sketchup-mcp2` on PyPI) gives the AI client typed tools over the Model Context Protocol.
+> L14: - **SketchUp extension** (Ruby) runs a TCP server inside SketchUp and applies those tool calls to the live model.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a55b1b9ccaa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cc84eaf94b36` · [字段定义](../../DATASET.md)*

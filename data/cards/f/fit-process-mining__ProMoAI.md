@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/fit-process-mining/ProMoAI) · [官网](https://promoai.streamlit.app) · 组织维护
 
-**面向流程挖掘的 AI 套件：文本生成流程模型并自主分析事件日志**
+**把自然语言转成流程模型的 AI 流程挖掘套件**
 
-由两模块组成的流程挖掘套件：ProMoAI 将自然语言文本或 XES 事件日志转换为 BPMN/Petri 网流程模型，并支持对话式模型精炼；PMAx 是自主多 agent 框架，通过 Engineer 与 Analyst 两类 agent 查询事件日志并生成数据支撑的报告。隐私机制上仅将列名/类型等元数据发送给 LLM，原始数据留在本地，指标由本地执行的 Python 代码计算。提供 Streamlit 云端访问、本地源码运行与 pip 安装核心组件三种方式，Python 3.9/3.10 测试通过。
+面向流程分析与业务流程管理场景的 AI 套件，包含两个模块：ProMoAI 从自然语言描述、XES 事件日志或 DECLARE 约束生成 BPMN/Petri 网/POWL 流程模型，并支持上传已有模型经聊天修改扩展；PMAx 是多 Agent 框架，充当虚拟流程分析师，通过生成并本地执行 Python 代码计算精确指标，只向 LLM 发送列名等元数据。提供 Streamlit 云端应用、本地运行及 pip 库安装，需 Python 3.11+ 并配置 LLM API。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 文本转 BPMN/PNML 流程模型及对话式模型精炼
-- PMAx 多 agent 框架（Engineer/Analyst）从事件日志生成报告
-- 仅发送元数据至 LLM，原始事件数据留在本地
-- 指标由本地 Python 代码计算以规避 LLM 幻觉
+- 自然语言/事件日志生成 BPMN、PNML、POWL 流程模型
+- PMAx 多 Agent 架构（Engineer/Analyst）自动生成数据报告
+- 本地执行白名单库代码计算精确指标，原始数据不出本地环境
+- 支持上传已有 BPMN/Petri 网模型通过对话修改
 
 ## 适用场景
 
-- 用自然语言描述生成或修改 BPMN 流程模型
-- 让虚拟流程分析师查询事件日志并产出图表化报告
-- 从 XES 事件日志发现初始模型再精炼
+- 用自然语言快速生成 BPMN 流程模型并迭代修改
+- 对 XES 事件日志提问并获得含图表的数据分析报告
+- 基于 DECLARE 约束做规则驱动的流程模型发现
 
 ## 场景标签
 
-`多智能体` `数据分析` · 领域:Agent 开发
+`多智能体` `数据分析` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **ProMoAI** is an AI-powered suite for Process Mining that leverages Large Language Models (LLMs) to bridge the gap 
 > L9: 1. **ProMoAI (Model Generation):** Transforms text or event logs into formal process models (BPMN/Petri nets).
-> L10: 2. **PMAx (Agentic Analytics):** An autonomous multi-agent framework that functions as a virtual process analyst to
+> L23: - **Autonomous Reasoning:** Uses a "divide-and-conquer" architecture with specialized **Engineer** and **Analyst** 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a274c50c594e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ac45a955af5c` · [字段定义](../../DATASET.md)*

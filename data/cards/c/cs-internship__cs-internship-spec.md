@@ -1,10 +1,10 @@
 # cs-internship/cs-internship-spec
 
-⭐ 88 · 推送 2026-11-24 · [GitHub](https://github.com/cs-internship/cs-internship-spec) · 组织维护
+⭐ 88 · 推送 2026-11-24 · [GitHub](https://github.com/cs-internship/cs-internship-spec) · 中文 README
 
-**软件工程实习项目的章程与课程规范文档**
+**面向实习生的 CS 培训项目规范与课程文档库**
 
-Crystalline Society 社区维护的 CS Internship 项目规范仓库：定义项目宗旨、愿景使命、核心原则、四条技术路线（C#、Web/JavaScript、机器学习/Python、全栈 AI 工程师/.NET）、两个阶段（约 9 个月自学 + 6 个月实习）与平行成长路径（技术、业务、服务）。文档还规定导师团队四级晋升结构与参与方式，并声明毕业生达到初级软件工程师水平。仓库本身为文档规范，不提供可安装运行的软件。双语言（英语/波斯语）项目介绍。贡献方式限于文档改进、资源分享与工具提交。
+由志愿者技术社区维护的实习培养计划规范：定义项目宗旨、愿景、使命与核心原则，描述两阶段培养路径（约 9 个月自学 + 6 个月实习），并列出课程体系（全栈 AI 工程师 .NET 为活跃课程，Web/JavaScript 与机器学习课程标注为 inactive，C# 课程标注为 deprecated）。文档还规定导师团队的四个层级与毕业产出目标，并说明参与方式与联系渠道。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Crystalline Society 社区维护的 CS Internship 项目规范仓库：定义项
 
 ## 能力要点
 
-- 定义 4 条技术路线与 2 阶段（约 15 个月）培养结构
-- 规定导师团队 4 级晋升体系与治理方式
-- 以服务换服务、不涉及金钱交换的社区运行原则
+- 定义自学与实习两阶段培养路径及各阶段任务
+- 列出导师团队的四个层级角色
+- 课程体系含全栈 AI 工程师 (.NET) 路线
 
 ## 适用场景
 
-- 了解 CS Internship 项目的结构、原则并申请加入
-- 作为社区成员参与规则改进与课程资源贡献
-- 参考其课程与导师体系设计类似的培训项目
+- 了解该社区实习计划的结构与加入流程
+- 查阅自学阶段的学习条目与任务安排
 
 ## 场景标签
 
- · 领域:教育/开源社区
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L29: ### Tracks
-> L32: - **Machine Learning (Python)**
+> L30: - **Full-Stack AI Engineer (.NET)**: C#, ASP.NET Core, Html, CSS, Blazor, and AI application development
+> L44: ## 📚 Self-Learning Stage
+> L45: - ~10 steps, each with:
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 low · 依据 README sha `252b6bfa5bd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b94866758cb7` · [字段定义](../../DATASET.md)*

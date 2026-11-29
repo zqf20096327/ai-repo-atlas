@@ -2,15 +2,15 @@
 
 ⭐ 74 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sametbrr/llm-wiki-manager) · 个人维护
 
-**Claude Code 技能：让 LLM 持续编写与交叉维护个人知识库 wiki**
+**给 Claude Code/Codex 用的技能插件：让 LLM 维护持久化 markdown wiki**
 
-一个面向 Claude Code 及 agentskills.io 兼容 agent 的技能包，实现 Karpathy 的 LLM Wiki 模式：用户策展 raw/ 目录下的来源文件，LLM 负责读取、撰写摘要与实体/概念页、更新交叉引用、标记矛盾并维护 index.md 与 log.md。提供 8 种操作模式（含多 wiki 路由）、5 个幂等的纯标准库 Python 脚本、8 个页面模板与 11 份参考文档。安装方式为 git clone 到 skills 目录、GitHub CLI 或 .skill 文件解压，需 Python 3.9+。
+一个面向 Claude Code 与 Codex 的 Agent Skill 插件，实现 Karpathy 提出的 LLM Wiki 模式：LLM 负责读取原始来源、撰写摘要页、维护交叉引用与索引日志，用户负责策展来源与提问。包含 9 种操作模式（bootstrap/ingest/query/update/lint 等）、5 个仅用 Python 标准库的幂等脚本、8 个页面模板和 11 篇参考文档。要求 Python 3.9+，无需 pip 安装依赖，支持多 wiki 路由与 Obsidian 格式链接检查。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 8 种操作模式：Bootstrap/Ingest/Query/Update/Lint/Schema-evolve/Multi-wiki/Teach
-- 5 个幂等 Python 脚本（纯标准库，无 pip 依赖）
-- 三层结构：LLM 拥有 wiki/，用户拥有不可变的 raw/，schema 存于 CLAUDE.md
-- 支持多 wiki 路由（项目 wiki 与全局 wiki，兼容 Obsidian 链接格式）
+- 9 种操作模式：bootstrap、ingest、query、update、lint、schema-evolve、multi-wiki、migrate、teach
+- 5 个 Python stdlib 幂等脚本，无第三方依赖，Python 3.9+ 即可
+- 每条论断可溯源到 raw/ 原始来源，矛盾用 warning callout 标记而非覆盖
+- 支持项目 wiki 与全局 wiki 间的四类路由场景，兼容 Obsidian 库
 
 ## 适用场景
 
-- 把研究资料持续编译成可复用的个人知识库
-- 多来源研究中让 LLM 标记矛盾并溯源到具体来源文件
-- 在项目 wiki 与全局第二大脑之间路由与晋升页面
+- 把 PDF/文献持续归档到个人知识库并自动建立交叉引用
+- 对已编译的 wiki 提问并获得带引用的回答
+- 新来源推翻旧论断时在多个页面间传播更新
+- 对知识库做健康检查，检测孤儿页、断链与索引漂移
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: A Claude Code skill for building and maintaining a personal LLM-managed wiki — a persistent, compounding knowledge b
-> L26: Instead of RAG — where the LLM rediscovers answers from raw documents on every query — this pattern has the LLM **c
+> L9: An Agent Skill and plugin for Claude Code and Codex for building and maintaining a personal LLM-managed wiki — a per
+> L43: - Claude Code, OpenAI Codex, or any agentskills.io-compatible agent
+> L29: Instead of RAG — where the LLM rediscovers answers from raw documents on every query — this pattern has the LLM **c
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `4265efca04eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `9f296bc99bd0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 84 · Dart · 推送 2026-11-04 · [GitHub](https://github.com/microblink/blinkid-flutter) · 组织维护
 
-**面向 Flutter 应用开发者的证件扫描识别插件**
+**为 Flutter 跨平台应用提供证件扫描的插件**
 
-Microblink 商业 BlinkID SDK 的 Flutter 封装插件：通过摄像头或静态图片（DirectAPI）扫描各类身份证件，提供四个可配置模块——文档拍摄（检测/裁剪/模糊眩光倾斜检测/人脸提取）、MRZ 解析（护照/签证/身份证）、1D/2D 条码解析（PDF417、QR 等）、VIZ 字段提取与字符校验。初始化需在 Microblink 开发者中心注册获取许可证密钥（可申请免费试用）。原生 SDK 需 iOS 16+、Android API 24+、1080p 摄像头；封装层开源，性能上官方建议使用原生 SDK。
+Microblink 提供的 BlinkID Flutter 插件，封装 Android/iOS 原生 SDK，用于在跨平台应用中捕获与解析身份证件。核心由 BlinkID 模块与带现成界面的 BlinkIDUX 包组成，扫描行为分为 Document Capture、MRZ、Barcode、VIZ 四个独立模块，支持摄像头实时扫描（performScan）与静态图片提取（performDirectApiScan），并提供文档类过滤、脱敏、质量检查等配置。初始化需有效的 license key（可申请免费试用）。README 注明完整功能建议使用原生 SDK。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Microblink 商业 BlinkID SDK 的 Flutter 封装插件：通过摄像头或静�
 
 ## 能力要点
 
-- 四个独立扫描模块（Document Capture / MRZ / Barcode / VIZ）可自由组合启停
-- performScan 摄像头扫描与 performDirectApiScan 静态图片 Base64 提取两种方式
-- 支持按文档类别过滤（classFilter）与结果脱敏（redaction）
-- 图像质量控制：模糊/眩光/倾斜灵敏度分级与坏帧拒绝策略
+- 四个独立扫描模块：Document Capture、MRZ、Barcode、VIZ，可按需组合
+- 摄像头扫描（performScan）与静态图片提取（performDirectApiScan）两种方式
+- 支持文档类过滤、逐文档脱敏规则、模糊/眩光/倾斜质量检查
+- 提供示例应用演示配置与结果获取
 
 ## 适用场景
 
-- 在 Flutter 应用中集成 KYC 实名认证的证件信息采集
-- 扫描护照/身份证提取 MRZ 与可视区字段
-- 从相册静态图片批量提取证件数据
+- 在 Flutter 应用中集成身份证/护照/签证扫描与信息提取
+- KYC 与用户注册流程中的证件采集
+- 从相册静态图片提取证件正反面信息
+- 仅扫描 MRZ 或独立条形码（PDF417/QR）的场景
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: The BlinkID SDK is a comprehensive solution for implementing secure document scanning on the Flutter cross-platform.
-> L197: |Module|Class|Purpose|
-> L199: |**Document Capture**|`DocumentCaptureModuleSettings`|Document detection, cropping, image quality checks (blur, gl
+> L6: It offers powerful capabilities for capturing and analyzing a wide range of identification documents. The Flutter pl
+> L20: A valid license key is required to initialize the BlinkID plugin. A free trial license key can be requested after r
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ffb36e363384` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3ca8bdbe6563` · [字段定义](../../DATASET.md)*

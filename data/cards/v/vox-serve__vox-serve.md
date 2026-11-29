@@ -1,10 +1,10 @@
 # vox-serve/vox-serve
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/vox-serve/vox-serve) · [官网](https://vox-serve.github.io/) · 组织维护 · 中文 README
+⭐ 79 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/vox-serve/vox-serve) · [官网](https://vox-serve.github.io/) · 组织维护
 
-**面向 TTS/STS 语音模型的流式推理服务引擎**
+**为开发者提供 TTS/STS 语音模型的低延迟流式推理服务引擎**
 
-为语音语言模型（SpeechLM）提供低延迟、高吞吐的推理服务系统，覆盖文本转语音（TTS）与语音到语音（STS）两类模型。通过 pip 安装后以命令行启动服务，支持流式输出（demo 显示 H100 上 40ms 首音频延迟）；内置 8 个已支持模型（chatterbox、cosyvoice2、csm、orpheus、qwen3-tts、zonos、glm、step），提供 HTTP 接口、浏览器 Playground 与 LLM 集成的实时语音对话示例。有 arXiv 论文与文档。限制：模型列表仍在扩充中。
+VoxServe 是面向 SpeechLM（TTS/STS 模型）的推理服务系统，以 HTTP 服务形式暴露 /generate 等接口，支持流式音频输出，v2 引入 Rust 运行时与按紧急度空间 GPU 切分。模型以 Python 包形式组织，当前支持 Chatterbox、CosyVoice2/3、Qwen3-TTS、GLM-4-Voice 等 14 个模型；Rust 扩展不可用时回退到 Python 运行时，此时无需 Rust 工具链与 nvcc。附带网页 Playground 用于交互测试与日志查看，并提供 arXiv 论文与文档。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 流式（streaming-native）语音推理服务，支持 TTS/STS
-- 支持 8 个模型：chatterbox/cosyvoice2/csm/orpheus/qwen3-tts/zonos/glm/step
-- Qwen3-TTS 增量文本输入，可与本地 LLM 集成做语音对话
-- 内置 Web Playground：管理服务、生成音频、查看实时日志
+- 支持 14 个 TTS/STS 模型，每个模型为一个可扩展的 Python 包
+- 双运行时：Rust 扩展运行时与回退的 Python 运行时
+- 流式 HTTP 接口输出音频（curl -F streaming=true）
+- 内置网页 Playground 管理服务器与实时查看日志
 
 ## 适用场景
 
-- 把 TTS/STS 模型部署成可流式调用的推理服务
-- 搭建低延迟语音聊天机器人（LLM + 语音合成）
-- 在浏览器 Playground 中交互测试语音模型
+- 为语音聊天机器人部署本地 TTS 推理服务
+- 将 Qwen3-TTS 增量输入接入本地 LLM 实现实时语音对话
+- 通过浏览器 UI 交互测试多个语音模型的合成效果
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L10: VoxServe delivers low-latency, high-throughput inference for Speech Language Models (SpeechLMs), including text-to-
-> L48: VoxServe supports the following TTS and STS models:
+> L36: `vox-serve` serves with a Rust runtime (the `vox_serve._rt` extension) and uses the Python runtime, which
+> L78: Each model is one Python package (`vox_serve/model/<name>/`) that both runtimes serve; see
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b972e79b6fed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `48c142ccfeb4` · [字段定义](../../DATASET.md)*

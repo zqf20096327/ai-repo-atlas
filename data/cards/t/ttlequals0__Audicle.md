@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/ttlequals0/Audicle) · 个人维护
 
-**自托管服务：把收藏文章转成个人播客订阅源**
+**自托管服务：把保存的文章转成个人播客订阅源**
 
-Self-hosted Podcasting 2.0 服务，将粘贴的 URL 或上传的文档（PDF/DOCX/EPUB/Markdown/HTML/图片，含扫描件）转换为播客单集，输出克隆语音朗读、章节、封面、LLM 撰写的内容摘要与 WebVTT 字幕；EPUB/PDF 可按章节拆分。生成标准 RSS 源，可在常规播客客户端订阅。需 Docker 与 docker-compose 部署，启动后经 Settings UI 配置 LLM provider、管理员密码与参考音色；无 GPU 时可在 CPU（含 Apple Silicon）运行，速度较慢。TTS 引擎为 Chatterbox，输出带不可听水印。
+自托管的 Podcasting 2.0 服务：粘贴 URL 或上传文档（PDF 含扫描件、DOCX、EPUB、Markdown、文本、HTML、图片），生成带克隆语音旁白、章节、封面、LLM 撰写的单集简介和 WebVTT 字幕的播客单集；EPUB 和 PDF 书籍可按章拆分为多集。输出为标准 RSS 播客源，可用 Pocket Casts、Overcast 或 Apple Podcasts 订阅。架构为 FastAPI 后端 + SQLite + Chatterbox TTS 容器，支持 CPU 运行（含 Apple Silicon），GPU 仅加速。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Self-hosted Podcasting 2.0 服务，将粘贴的 URL 或上传的文档（PDF/DO
 
 ## 能力要点
 
-- 文档转播客单集：克隆语音朗读、章节、封面、摘要与 WebVTT 字幕
-- 标准 RSS 播客源，可在 Pocket Casts/Overcast/Apple Podcasts 订阅
-- TTS 用 Chatterbox，提供独立 GPU 容器，也支持 CPU-only 部署
-- 提供 REST API 与单集 webhooks，前端为可安装的 PWA
+- 克隆语音旁白 + 章节 + 封面 + LLM 简介的完整单集生成管线
+- 支持多格式输入，EPUB/PDF 按章拆分为多集
+- 输出标准 RSS 播客源，任意 podcatcher 可订阅
+- 无 GPU 可在 CPU（含 Apple Silicon）运行
 
 ## 适用场景
 
-- 把阅读清单变成可在播客客户端收听的音频节目
-- 用自己的声音朗读保存的文章与书籍章节
-- 自托管环境下保持阅读记录隐私，音频归自己掌控
+- 把个人阅读清单转成通勤时听的播客
+- 用自己的声音或有授权的声音生成有声内容
+- 自托管保持阅读记录与音频私有
 
 ## 场景标签
 
-`语音合成` `文档解析` · 领域:内容生成
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b157d188659b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `50848920aae3` · [字段定义](../../DATASET.md)*

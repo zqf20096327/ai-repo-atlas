@@ -2,15 +2,15 @@
 
 ⭐ 84 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/paperswithbacktest/pwb-toolbox) · [官网](https://paperswithbacktest.com/) · 组织维护
 
-**为量化交易开发者提供数据集与策略回测/实盘工具的 Python 库**
+**为量化交易者提供数据集与回测工具的 Python 包**
 
-面向系统化交易策略开发的 Python 工具箱：datasets 模块通过 get_pricing/load_dataset 加载债券、商品、加密货币、ETF、外汇、指数、股票等资产类别数据（需 PWB API key 或 Huggingface Hub 登录）；backtesting 模块提供 Backtrader 回测构建块；execution 模块可连接 Interactive Brokers 与 CCXT 券商实时运行策略；performance 模块分析实盘净值序列；另含 IB 服务器部署脚本（Ubuntu、Miniconda、IB TWS、cron 定时）。需 Python 3.10+。README 未展示机器学习功能的具体实现。
+pwb-toolbox 提供系统性交易策略开发的工具与资源：通过 API key 或 Hugging Face Hub 加载多资产类别（股票、债券、加密货币、外汇等）的历史数据集，含分钟级行情分片与本地多级缓存机制；提供基于 Backtrader（或可选 Tradewind 引擎）的回测模块、实时执行模块（对接 Interactive Brokers 与 CCXT 经纪商）、绩效分析模块，以及 Ubuntu 服务器上的 IB 自动交易部署脚本。安装要求 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多资产类别数据加载（get_pricing / load_dataset，PWB API 或 Huggingface Hub）
-- 基于 Backtrader 的回测构建块与 140+ 策略示例链接
-- 实盘执行支持 Interactive Brokers 与 CCXT（加密货币）
-- 附带 IB 服务器的 Ubuntu 安装脚本与 cron 定时运行方案
+- 多资产数据集加载（股票/债券/商品/加密货币/外汇/指数）与分层本地缓存
+- 内置 Backtrader 或可选 Tradewind 引擎的回测构建模块
+- 实时执行对接 Interactive Brokers 与 CCXT（加密货币）
+- 提供 140+ 策略示例入口与 IB 服务器自动化部署脚本
 
 ## 适用场景
 
-- 加载历史行情数据做策略研究
-- 用 Backtrader 回测交易策略
-- 连接券商将策略投入实盘运行并分析净值表现
+- 下载并缓存多资产历史行情数据用于策略回测
+- 在 Backtrader 上构建和模拟交易策略
+- 通过 Interactive Brokers 或 CCXT 将策略接入实时交易
+- 在 Ubuntu 服务器上定时运行量化策略并监控日志
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: The `pwb-toolbox` package is designed to provide tools and resources for systematic trading strategies. It includes 
-> L41: The `pwb_toolbox.backtesting` module offers simple building blocks for running Backtrader simulations.
+> L4: The `pwb-toolbox` package is designed to provide tools and resources for systematic trading strategies. It includes 
+> L44: The `pwb_toolbox.datasets` module offers to load datasets for different asset classes, such as bonds, commodities, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `87911e4522d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `60fab06d88a4` · [字段定义](../../DATASET.md)*

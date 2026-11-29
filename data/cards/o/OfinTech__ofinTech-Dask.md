@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/OfinTech/ofinTech-Dask) · [官网](https://ofintech.ai/) · 组织维护
 
-**面向财务/会计团队的 AI 工作台，每个数字可溯源**
+**财务会计团队的 AI 工作台：数字溯源到原始凭证**
 
-开源桌面应用（另含可选 Team Server），读取总账、电子表格、文档与收件箱，用代码执行算术，按用户自有 Excel/Word 模板填充内容并为每个数字标注来源。助手以对话形式给出表格与 KPI，含 figure check、人工审批、记忆提案机制。支持多模型接入（云端自备 key 或本地模型）、15 个内置财务技能、35 个 KPI、预测、成本中心与月末结账流程。提供英文、阿拉伯语、西班牙语、法语界面。
+面向财务与会计团队的开源桌面应用（另含可选 Team Server）：读取总账、电子表格、文档与收件箱，在代码中完成算术，将结果填入用户自己的 Excel/Word 文件，每个数字标注来源；发送邮件或变更数据前需人工审批。内置 15 项财务技能、35 个 KPI、月末结账、预测与成本中心功能；模型可自选（云厂商 key 或 Ollama/LM Studio 本地模型），按工作区/会话/工作流步骤切换。提供 Apache-2.0 许可、Docker 一行安装与桌面安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个数字可下钻至账簿分录与来源
-- 自带 OpenAI/Anthropic/Gemini/DeepSeek 等多模型接入与 Ollama/LM Studio 本地模型
-- 内置 OCR 的统一搜索与证据链接工作簿
-- 发送与变更前需人工审批，记忆条目需人确认
+- 回答中每个数字溯源到工具结果、消息或已存记忆，figure check 标出无来源数字
+- 支持 OpenAI、Anthropic、Gemini、DeepSeek 等云厂商及 Ollama/LM Studio 本地模型，可按工作区/会话/步骤选择
+- 填入用户自有 Excel/Word 模板并保留版式与公式，每个新数字匹配来源
+- 发送/变更前强制人工审批，持久记忆需人工批准才保存
 
 ## 适用场景
 
-- 从总账生成经营概览、报表与 35 项财务 KPI
-- 让助手填充公司自有 Excel/Word 模板并保留公式
-- 月末结账与银行对账的人工审批流程
-- 按成本中心跟踪项目预算与现金消耗
+- 让 AI 助手基于自有总账回答经营问题并给出可追溯数字
+- 月末结账、银行对账与差异分析的人工审批流程
+- 将 AI 结果填入公司自有报表模板并保留版本
+- 接入 QuickBooks/Xero/Odoo 等记账系统做只读分析
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  An open-source AI workspace for finance and accounting teams, in which every figure is traced to its source.
-> L42: |**Any model**|Bring your own key: OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, OpenRouter, xAI, Toge
+> L17: OfinTech Desk reads your ledger, spreadsheets, documents and inbox, does the arithmetic in code, fills in your own
+> L44: |**Any model**|Bring your own key: OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, OpenRouter, xAI, Toge
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `8a5a10e1c6d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fad23f4f071d` · [字段定义](../../DATASET.md)*

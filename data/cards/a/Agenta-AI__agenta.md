@@ -2,15 +2,15 @@
 
 ⭐ 4,948 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
 
-**开源的团队 Agent 工作台：对话式构建 AI 同事与自动化**
+**团队协作的 agent 构建工作区：聊天建 agent、共享并在 Slack 等使用**
 
-Agenta 是一个开源（MIT）的 Agent 工作区，用户通过对话描述工作来构建专职 Agent，可连接应用并按反馈迭代；Agent 可通过 Slack、Telegram 或 WhatsApp Business 被团队使用，并支持按计划或事件触发的自动化。机制上：每个 Agent 在独立沙箱会话中运行、支持按 Agent 设置工具权限、每次运行有追踪与成本记录、Agent 具备记忆与自建技能。可通过 Agenta Cloud 使用或自行托管；部署说明通过安装一个自托管技能来引导完成。
+开源的 agent 工作区，用户通过对话描述工作、连接应用并持续反馈来构建专用 agent；agent 可在 Web 应用、Slack、Telegram、WhatsApp Business 中使用，支持按计划或事件触发运行。关键机制包括：每个会话独立沙箱隔离、模型凭据对 agent 不可见、每次运行有追踪与成本记录、每个 agent 有独立浏览器与文件系统、agent 可互相调用组成团队。MIT 许可，可自托管，也可使用托管云版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ Agenta 是一个开源（MIT）的 Agent 工作区，用户通过对话描述工
 
 ## 能力要点
 
-- 对话式构建 Agent，支持 Slack/Telegram/WhatsApp 中的使用
-- 自动化运行：按计划或连接应用的事件触发，可查看每次运行记录
-- 会话级沙箱隔离、工具读写权限控制、运行追踪与成本记录
-- 接入 MCP 与 Composio（1,000+ 应用），支持 Ollama 自托管模型
+- 通过聊天构建 agent，非工程团队成员也可参与
+- Slack/Telegram/WhatsApp 多渠道接入，支持定时与事件触发自动化
+- 会话沙箱隔离、运行追踪与成本记录、按 agent 配置工具权限
+- 支持 Composio 千余应用集成与 MCP 连接
 
 ## 适用场景
 
-- 为 IT 运维、GTM、HR、法务、财务等团队构建共享的自动化 Agent
-- 在 Slack 等团队工具中直接与 Agent 协作
-- 无需代码构建潜客调研与外联回复的自动化流程
-- 自托管并用自己的模型与数据运行 Agent 平台
+- 为团队构建共享的业务 agent（销售线索研究、竞品追踪、客服等）
+- 让 agent 在 Slack/WhatsApp 等现有渠道中与团队协作
+- 自托管并以自有模型运行团队 agent
+- 为重复性工作设置定时或事件触发的自动化
 
 ## 场景标签
 
-`工作流自动化` `聊天机器人` `AI 助手` · 领域:效率与自动化
+`工作流自动化` `LLM 可观测性` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L7:  The open-source workspace for your agents and your team
 > L59: Agenta is an open-source workspace where you build specialized agents that automate and augment your work.
-> L63: You can work with your agents in the web app, or talk to them where you already are: **Slack**, **Telegram** or **W
+> L166: These coding agents provide the execution layer that plans work and uses tools. Agenta adds the shared workspace a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 low · 依据 README sha `dc59a1b1e2ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b62d177dc27f` · [字段定义](../../DATASET.md)*

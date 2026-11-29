@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**面向个人用户的同意优先 IMAP 邮件客户端，AI 筛选可选**
+**基于现有 IMAP 邮箱的 consent-first 邮件客户端，AI 分拣可选**
 
-基于用户已有 IMAP 邮箱运行的邮件与日历客户端：首次来信者需用户逐地址或域名放行，新闻通讯、订单与发票自动归入独立列表；归档为真实 IMAP 移动，规则存于邮箱内的版本化 JSON，可跨桌面/Cloud/自建服务器迁移。桌面版支持接入 Anthropic/OpenAI 密钥或本地 Ollama 模型做可选的建议与草稿，默认关闭自动分类。提供桌面安装包、手机应用与 Docker Compose 自托管服务器，含搜索、快捷键、追踪像素拦截等机制，不发送使用遥测。
+连接用户已有的 Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 邮箱的邮件客户端。核心机制是 Screener：首次来信者需用户按地址或域名批准；另提供新闻组/收据分类、对话式收件箱、即输即搜、键盘快捷键、追踪像素默认拦截、一键退订。所有归档通过真实 IMAP 移动完成，规则存储在邮箱内的 JSON 消息中。AI 建议/草稿为可选项，默认关闭，支持本地模型。AGPL-3.0，桌面端未代码签名需首次手动批准。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Screener 机制：首次来信者需用户决定放行，规则存于邮箱内
-- AI 建议与草稿为可选：桌面端可用 Anthropic/OpenAI/OpenCode 密钥或本地 Ollama 模型
-- 自托管 Docker Compose 部署，邮箱为唯一数据源，无共享数据库
-- 默认拦截已识别的追踪像素，发送无使用遥测
+- Screener 机制：首次来信需按地址或域名批准一次
+- 支持自配 Anthropic、OpenAI、OpenCode Go 密钥或经 Ollama 使用本地模型
+- 归档为真实 IMAP 移动，规则以版本化 JSON 存于邮箱内
+- 追踪像素默认拦截，无使用遥测
 
 ## 适用场景
 
-- 在自有 IMAP 邮箱上实现同意优先的来信筛选
-- 自托管一套可连接 iCloud/CalDAV 的邮件与日历服务
-- 用本地模型做邮件分类与草稿，数据不出本机
+- 在自有 IMAP 邮箱上实现首次来信筛选分拣
+- 自托管服务器运行整套邮件与日历服务
+- 需要本地模型处理邮件、不上传云端的使用场景
 
 ## 场景标签
 
- · 领域:邮件/隐私工具
+ · 领域:效率/邮件工具
 
 ## 证据(README 行号)
 
+> L3:  Consent-first, automated mail. and calendar.
 > L81: - **AI only if you want it.** Standalone Desktop uses your own Anthropic, OpenAI or OpenCode Go key, or a local mod
-> L100: ## Install
-> L156: Read CONTRIBUTING.md first. Every change is a pull request with a DCO sign-off (`git commit -s`) and a `changelog.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d1057842368f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `65e9048b9cea` · [字段定义](../../DATASET.md)*

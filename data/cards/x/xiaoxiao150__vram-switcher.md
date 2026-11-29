@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xiaoxiao150/vram-switcher) · [官网](https://github.com/xiaoxiao150/vram-switcher#readme) · 个人维护 · 中文 README
 
-**给 AstrBot/DSH 本地 AI 陪伴的 GPU 调度插件：12 GB 卡上轮流跑 LLM/TTS/出图**
+**为 AstrBot/DSH 本地 AI 陪伴接入的 GPU 显存调度器**
 
-面向单张 12 GB 显存卡上运行的本地 AI 陪伴场景：通过进程停/起的状态机，让人设对话（本地 LLM）、IndexTTS 语音与 ComfyUI 生图在同一张卡上轮流独占显存，避免显存换页导致的性能下降。以 AstrBot 插件、DSH 原生 Cordis 插件与 MCP stdio 服务三种宿主形式提供，核心包 vram_switcher 可独立使用。不读 nvidia-smi、不换客户端、不加代理，只在事件边界停/起 profile 中列出的进程，并用 tts_busy.flag/tts_ready.flag 文件协议确定合成边界。限制：Windows 优先、NVIDIA 为生产验证路径、TTS 插件需自行实现文件协议。
+面向本地 AI 陪伴场景的进程级显存协调器：在宿主事件边界上停/起用户明确列出的 LLM、IndexTTS、ComfyUI 进程，实现同一张 12 GB 显卡上的轮流独占。通过 tts_busy/tts_ready 文件协议等待合成边界，轮询 ComfyUI /queue 等待出图完成，用 coordinator.lock 实现跨进程串行。不读 nvidia-smi、不加代理、不做 provider 切换。一套核心提供 AstrBot Python 插件、DSH 原生 Cordis 插件与 MCP 服务三种接入方式，所有机器参数集中在一个 JSON profile。Windows 优先，Linux 有基本支持。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 进程级互斥：任务前停服务、任务后恢复，跨进程 coordinator.lock 串行
-- IndexTTS busy/ready 文件协议确定真实合成边界（非 HTTP 边界）
-- configure.py 自动探测运行中的服务并生成 profile
-- 一套核心同时支持 AstrBot 插件、DSH 原生插件与 MCP 入口
+- 事件边界停/起服务进程，12 GB 单卡上轮流独占显存
+- TTS busy/ready 文件协议按合成边界切换，ComfyUI 队列跑空后才恢复
+- AstrBot 插件、DSH 原生 Cordis 插件与 MCP stdio 三种接入
+- configure.py 自动探测运行中的 llama-server/TTS/ComfyUI 生成 profile
 
 ## 适用场景
 
-- 在 12 GB 单卡上让 AI 陪伴同时具备对话、语音与自拍/改图能力
-- 避免 LLM、TTS、ComfyUI 共存导致显存换页、推理与出图变慢
-- 不依赖通用 GPU 租约系统、不改客户端端口的前提下做显存协调
+- 在 12 GB 显卡上同时跑本地 LLM 聊天、IndexTTS 语音和 ComfyUI 自拍
+- AstrBot/DSH 陪伴机器人一个回合内文字、语音、生图安全切换
+- 不换端口不加代理地协调多个本地 AI 服务的显存占用
 
 ## 场景标签
 
- · 领域:本地 AI 基础设施/GPU 调度
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **为本地 AI 情感陪伴（AstrBot / DeepSeek Harness）原生接入的 GPU 调度器 —— 让人设对话、IndexTTS 语音和自拍/改图在同一张 12 GB 卡上轮流用卡。**
-> L20: 它只负责这些「停/起」的**顺序**。不是模型、不是路由、也不是要你重写的启动器：所有机器相关的参数都在一个 JSON profile 里。
 > L45: - **一套核心，两个宿主**：AstrBot（Python 插件）与 DeepSeek Harness（原生 Cordis 插件 + 小 Python daemon）。另带 MCP stdio 服务，可给 Claude Desk
+> L79: 不跑 AstrBot / DSH 也可以：核心包 `vram_switcher` 不依赖宿主，`VramService` 提供 `start / acquire / release / status`，可以直接在你的 AI 陪伴服
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b08063482b35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7824702d9d1b` · [字段定义](../../DATASET.md)*

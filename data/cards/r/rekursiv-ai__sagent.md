@@ -2,9 +2,9 @@
 
 ⭐ 84 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/rekursiv-ai/sagent) · [官网](https://rekursiv.ai) · 组织维护
 
-**多供应商编码 agent CLI 与强类型 Python 库**
+**面向开发者的多提供商 coding-agent CLI 与强类型 Python 库**
 
-提供命令行编码代理与可导入的 Python 库两种形态：支持 Anthropic、OpenAI、Google、Moonshot、DashScope、MiniMax、OpenAI 兼容端点及本地 HuggingFace/llama.cpp 后端；会话中可热切换供应商与模型，代理可递归派生并点对点通信，跨供应商统一美元计费与预算上限。同一 Agent 类驱动 CLI、应用代码与子代理。需 Python 3.12+；自身非沙箱，工具以当前进程权限执行。
+sagent 同时提供命令行工具与可导入的 Python 库，用于构建与运行编码 agent。核心机制包括：异步运行时（长任务自动后台化）、会话中热切换模型/提供商、跨提供商统一成本追踪与预算上限、递归 agent 生成与点对点 AgentSend 消息（协调呈树状）、MCP 工具接入（兼容 Claude Code/Cursor 的配置文件）、自托管 HuggingFace 模型与 llama-server 子进程两种本地路径。需 Python 3.12+，通过 uv 安装运行。
 
 ## 筛选速览
 
@@ -20,24 +20,27 @@
 
 ## 能力要点
 
-- 单一 CLI 接入 Anthropic/OpenAI/Google/Moonshot/DashScope/MiniMax/OpenAI 兼容端点及本地 llama.cpp
-- 会话中热切换供应商、模型与思考强度，无需重启
-- 递归代理派生与点对点 AgentSend 消息
-- 同一 Agent 类驱动 CLI、应用代码与递归子代理
+- 同一 Agent 类同时驱动 CLI、应用代码与递归子 agent
+- 支持 Anthropic/OpenAI/Google/Moonshot/DashScope/MiniMax 及 OpenAI 兼容端点等多提供商
+- 递归 agent 消息：任何 agent 可 spawn 并与任意对等节点通信
+- MCP 工具管理，兼容既有 Claude Code/Cursor 配置
 
 ## 适用场景
 
-- 在终端用自然语言驱动多供应商编码代理完成任务
-- 把强类型 Agent/Tool/Model 对象嵌入自己的 Python 项目
-- 通过 --max-budget-usd 限制多代理任务的 API 总支出
+- 在终端里用统一的 CLI 跨多家模型提供商运行编码 agent
+- 把 agent 作为 Python 库嵌入自己的应用并做单元测试
+- 用多 agent 树状协作拆分并协调长任务
+- 通过 MCP 服务器为 agent 扩展工具能力
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L68: - **One runtime, every surface.** The same `Agent` class powers the CLI, your application code, and recursive sub-a
+> L9: A coding-agent CLI and strongly-typed Python library -- self-mutating, hot-swapping, multi-provider, with async tool
+> L59:  - Anthropic, OpenAI, Google, Moonshot, DashScope, MiniMax, OpenAI-compatible endpoints, self-hosted HuggingFace mo
+> L213: Sagent calls the tools of MCP servers. Manage them with `sagent mcp`, which
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e1a5e736e6b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ba9182ddff0b` · [字段定义](../../DATASET.md)*

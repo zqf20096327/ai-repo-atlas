@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
 
-**A2A 优先的 Python 多智能体框架，构建可插拔自治 agent**
+**以 A2A 通信为核心的 Python 多智能体框架**
 
-以 Agent-to-Agent（A2A）协议为核心原语（AgentCard/Task/Message/Part/Artifact，兼容 A2A 1.0 JSON-RPC 形状）构建多智能体系统的 Python 框架，定位为链式框架（如 LangChain）之外的替代路线。每个 Agent 是独立运行时实体，LLM、RAG 知识、MCP 工具、传输（HTTP/gRPC 等）、注册表、存储、遥测、认证均为可插拔可选模块。声明 LLM 无关且本地优先，通过严格 JSON 回退支持 Ollama、llama.cpp、LM Studio、vLLM 等自托管后端。基础包仅依赖 Pydantic，另提供编码 agent 执行、恢复与策略等运行时控制原语。
+ProtoLink 是一个以 Agent-to-Agent（A2A）协议为核心原语的 Python 框架，用于构建可插拔的单智能体与多智能体系统。每个 Agent 是自包含的运行时实体，具备身份、能力、生命周期、工具与基于任务的直接通信；LLM、RAG 知识、传输、注册中心、存储、遥测等模块均为可选并通过构造器组合。基础包仅依赖 Pydantic，各集成按需安装；提供本地 mock 后端，无需模型或网络即可试用。README 说明本地命令执行在宿主机运行、不是沙箱。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- A2A 协议为架构核心，运行时模型兼容 A2A 1.0 JSON-RPC
-- 模块全可插拔：LLM/知识/工具/传输/存储/遥测/认证均可替换
-- LLM 无关、本地优先，JSON 回退保持同一推理循环
-- 基础包仅一个运行时依赖 Pydantic
+- 原生 A2A 运行时模型（AgentCard/Task/Message/Artifact），兼容 A2A 1.0 JSON-RPC
+- LLM 无关且本地优先，支持 Ollama/llama.cpp/LM Studio/vLLM 等本地后端与 JSON 回退
+- 可插拔模块化设计：基础包仅依赖 Pydantic，传输/存储/遥测/认证按需安装
+- MCP 工具适配器支持 stdio、Streamable HTTP 与 SSE 服务器
 
 ## 适用场景
 
-- 构建通过 A2A 协议互相通信的多智能体系统
-- 本地小模型驱动 agent，无需绑定特定提供商
-- 接入 MCP 服务器工具、RAG 知识库构建应用 agent
-- 构建有执行限制与恢复机制的编码/研究助手类 agent
+- 构建多个智能体通过注册中心互相发现并直接交换任务的系统
+- 用本地小模型运行智能体而无需改写工具与通信层
+- 为编码智能体或研究助手等应用提供任务执行与恢复引擎
+- 为智能体附加私有知识库并返回带引用的检索回答
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: ProtoLink is a lightweight, **A2A**-first Python framework for building **pluggable agents** and multi-agent system
-> L20: ProtoLink is deliberately **LLM-agnostic and local-first**. Provider-native tool calling is used when available; a 
+> L18: The agent is the stable composition surface. Plug in only what that agent needs: an API or local **LLM**, applicati
+> L176: |LLMs|OpenAI, Anthropic, Gemini, Grok, DeepSeek, Hugging Face, Ollama, llama.cpp, LM Studio, vLLM, OpenAI-compatib
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `f86ea33a275d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4b22795d19f4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
 
-**聚合 8 家免费 LLM 提供商的 OpenAI 兼容网关，带自动故障转移**
+**面向开发者的 OpenAI 兼容免费 LLM 网关，聚合 8 家提供商自动切换**
 
-TypeScript 实现的 OpenAI 兼容 API 网关，将 Groq、Gemini、Mistral、Cerebras、NVIDIA NIM、Cloudflare Workers AI、GitHub Models 与 Ollama 八家提供商的路由聚合到单一端点：提供三种元模型策略、多密钥轮换、响应缓存、熔断器与实时仪表盘。支持虚拟子密钥、按用户限流、浏览器短时 HMAC 令牌与隐私路由（按训练政策筛选提供商）。可通过 Docker、Railway/Render 一键部署或源码运行，面向希望在免费额度内调用 LLM 的开发者。
+TypeScript 编写的 API 网关，以 OpenAI 兼容端点聚合 Groq、Gemini、Mistral、Cerebras、NVIDIA NIM、Cloudflare Workers AI、GitHub Models 与本地 Ollama 共 32+ 模型，全部运行于免费额度。核心机制包括自动故障转移、熔断器、多密钥轮换、响应缓存、三个元模型路由策略（free/free-fast/free-smart）、虚拟子密钥与按用户限流、隐私策略路由，并附实时仪表盘。可通过 Docker 或源码运行，支持 Railway/Render 一键部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TypeScript 实现的 OpenAI 兼容 API 网关，将 Groq、Gemini、Mistral、Ce
 
 ## 能力要点
 
-- 8 家提供商统一为 OpenAI 兼容端点，自动故障转移与熔断器
-- 三种元模型策略（free / free-fast / free-smart）按需路由
-- 多密钥轮换叠加免费额度，响应缓存重复提示约 23ms 返回
-- 虚拟子密钥、按标识符限流与浏览器短时 HMAC 令牌支持多租户
+- OpenAI SDK 兼容端点，替换 base URL 即接入
+- 自动故障转移与熔断，多密钥轮换叠加免费 RPM
+- 三个元模型：free/free-fast/free-smart 路由策略
+- 虚拟子密钥、按用户限流与浏览器短时令牌
 
 ## 适用场景
 
-- 在免费额度内做提示词测试与应用原型开发
-- 用任意 OpenAI SDK 换 base URL 即接入，无需改代码
-- 把网关安全暴露给静态站点的终端用户聊天场景
+- 零成本测试和迭代提示词
+- 为个人项目向访客安全开放 LLM 端点
+- 在静态网站嵌入聊天机器人而无需自建鉴权后端
+- 统一多家免费 API 的速率限制与切换逻辑
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `acb5b8e675fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5b6b1ef6f50a` · [字段定义](../../DATASET.md)*

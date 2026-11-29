@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/john-rocky/apple-silicon-llm-bench) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**Apple Silicon 端侧 LLM 运行时性能基准：同模型同测试协议对比多引擎**
+**给 iOS/Mac 开发者在 Apple Silicon 上实测各端侧 LLM 运行时的基准数据集**
 
-在 iPhone 17 Pro、Mac Studio (M4 Max) 等 Apple Silicon 设备上，对 Apple Core AI、MLX、llama.cpp、LiteRT-LM、Core ML 等引擎运行同一模型的可复现基准：使用仓库内置 harness（统一 prompt 与 token 预算）记录 decode tok/s、prefill、TTFT、内存与 GSM8K，每个数字附量化方案与采集会话；另含混合 Mamba-2 模型（Nemotron-3 Nano、Granite-4.0-H、Falcon-H1）的 CLI 测试。明确禁止跨会话比值比较。给选型端侧推理方案的开发者与研究者使用。
+作者为选定可在 iOS 应用中交付的运行时而搭建的端侧 LLM 基准仓库，现已转为测量数据存档：在 iPhone 17 Pro、iPad、M4 Max 等设备上，以同一 harness 和同一模型对比 MLX Swift、llama.cpp、LiteRT-LM、Cactus、Core ML 与 Apple Core AI，记录解码速度、内存、热状态与 GSM8K 分数，每个数字附带量化方案、引擎版本与采集会话。提供 yardstick CLI（需 Xcode 27）与 iOS 测试应用两种采集方式，结果导出为 JSONL 并可通过 PR 贡献新行。2026-08-17 后的新测量转移到 edge-llm-bench 仓库。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一模型与 harness 下对比 Core AI / MLX / llama.cpp / LiteRT-LM / Core ML
-- 每个数字附量化方案与采集会话记录（results/ 与 RESULTS.md）
-- 覆盖 iPhone 17 Pro 与 M4 Max 真实设备约束下的冷/热启动与内存数据
-- 包含 Nemotron-3 Nano、Granite-4.0-H、Falcon-H1 等混合 Mamba-2 模型测试
+- 同一模型与 harness 下对比 6 种端侧运行时（MLX、llama.cpp、LiteRT-LM、Cactus、Core ML、Core AI）
+- 每个数字附带量化方案、引擎哈希与采集会话，结果追溯到 results/ 中的原始文件
+- 含冷/热运行、持续负载降速与 GSM8K 准确率测量
+- hybrid Mamba-2 模型（Nemotron-3 Nano、Granite-4.0-H、Falcon-H1）纳入测试
 
 ## 适用场景
 
-- 为 iOS/macOS 应用选择端侧 LLM 推理引擎时查看实测数据
-- 比较不同量化方案在同一设备上的 tok/s 与内存占用
-- 追踪 Apple Core AI（Core ML 后继）与 MLX 的端侧表现
+- 为 iOS 端上部署 LLM 选择运行时和量化构建
+- 查看各机型（iPhone 17 Pro、M4 Max 等）的实测速度与内存数据
+- 按 CONTRIBUTING 流程贡献新设备/新模型/新运行时的基准行
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L79: **On-device LLM benchmark for Apple Silicon — iPhone · iPad · Mac.**
-> L81: A neutral, reproducible benchmark for running local LLMs (and, in time, ASR / TTS) on Apple Silicon. Compares **MLX
+> L3: A neutral, reproducible benchmark for running local LLMs on Apple Silicon: iPhone, iPad and Mac. I built it to find 
+> L29: Each `run` writes one JSONL file with the speed, memory and thermal numbers. This build includes MLX and LiteRT-LM.
+> L84: 3. **A new runtime.** Add an adapter in `ios/BenchmarkApp/Sources/Runtimes/` following the `LLMRuntime` protocol.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1a0177130f51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eaf1ef518958` · [字段定义](../../DATASET.md)*

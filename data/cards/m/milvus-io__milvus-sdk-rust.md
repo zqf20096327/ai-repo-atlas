@@ -2,9 +2,9 @@
 
 ⭐ 100 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/milvus-io/milvus-sdk-rust) · 组织维护
 
-**给 Rust 开发者的 Milvus 向量数据库官方 SDK**
+**Milvus 向量数据库的官方 Rust 客户端 SDK**
 
-Milvus 官方 Rust SDK，3.x 版本线对应 Milvus 3.x 服务端，MSRV 为 Rust 1.86。提供新版 ClientV2 请求/响应式 API，旧 Client API 保留维护模式。通过 cargo 依赖引入，配合 Tokio 运行时连接 Milvus（默认 localhost:19530，可用 MILVUS_URI/MILVUS_TOKEN 配置），覆盖集合创建、插入、加载、搜索等操作。附 8 个独立 Cargo 教程项目与 V1/V2 示例，支持可选 tracing 诊断特性，默认关闭且不记录凭据与向量数据。Apache 2.0 许可。
+面向 Rust 开发者接入 Milvus 向量数据库的官方 SDK，提供 ClientV2 请求/响应式 API（原 Client API 处于维护模式），覆盖连接、集合创建、Schema、索引、插入/加载、搜索、RBAC 等操作。通过 cargo 添加依赖并配合 Tokio 运行时使用，要求 Rust 1.86+。支持 gRPC zstd 压缩（默认关闭）、MILVUS_URI/MILVUS_TOKEN 环境变量配置，可选 tracing 特性做诊断，不记录凭据与向量数据。仓库附 8 个教程项目与 V1/V2 示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Milvus 官方 Rust SDK，3.x 版本线对应 Milvus 3.x 服务端，MSRV 为 Rus
 
 ## 能力要点
 
-- ClientV2 请求/响应式 API，旧 Client API 保留维护模式
-- 8 个从入门到进阶的独立 Cargo 教程项目（含 RBAC、Database）
-- 可选 tracing 特性用于 SDK 诊断，默认不记录凭据与向量数据
-- 通过 MILVUS_URI / MILVUS_TOKEN 环境变量配置连接与认证
+- ClientV2 当前 API 与处于维护模式的 Client V1 API 并存
+- 支持 gRPC zstd 压缩连接（默认关闭）
+- 可选 tracing 特性诊断，不记录凭据与向量数据
+- 仓库提供 8 个独立 Cargo 教程项目与 V2 示例
 
 ## 适用场景
 
-- 在 Rust 应用中连接并操作 Milvus 向量数据库
-- 按教程路径学习集合、Schema、索引与 DML/DQL 操作
-- 在 Rust 项目里接入向量检索能力（需另行部署 Milvus 服务端）
+- 在 Rust 应用中连接 Milvus 进行向量插入与搜索
+- 通过教程项目从入门到进阶学习 Milvus 操作
+- 对 SDK 交互进行分级日志诊断
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Milvus 官方 Rust SDK，3.x 版本线对应 Milvus 3.x 服务端，MSRV 为 Rus
 
 > L3: The official Rust SDK for Milvus.
 > L16: New applications should use `ClientV2`, which provides the current request/response-style API.
+> L48: This program expects Milvus at `http://localhost:19530` and uses `root:Milvus` by default. For
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `207e347d62d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9d3b944ffb02` · [字段定义](../../DATASET.md)*

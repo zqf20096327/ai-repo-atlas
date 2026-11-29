@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/inaridiy/webforai) · [官网](https://webforai.dev) · 个人维护
 
-**将 HTML 转为 Markdown 的 TypeScript 库/CLI/托管 API，供人与 AI agent 使用**
+**给人类与 AI Agent 用的 HTML 转 Markdown 库/CLI/API**
 
-提供库、CLI（含 Agent Skill）与托管爬取 API 三种形态。Reader 模式提取页面正文（类似 Mozilla Readability），Agent 模式额外附加 Links 区段供 agent 决定下一步访问页面，token 用量约为整页转换的一半。保留代码块语言、GFM 表格，KaTeX/MathJax 转为 LaTeX，可输出 YAML front matter 元数据。库为纯 TypeScript、无 Node 内建依赖，可在 Node.js、Cloudflare Workers 与浏览器运行；浏览器渲染、代理与整站爬取需使用托管 API。
+TypeScript 编写的 HTML→Markdown 转换工具，提供三种使用形式：npm 库、npx CLI（附带 Agent Skill）、托管爬取 API。Reader 模式提取正文用于阅读、摘要、RAG 与嵌入；Agent 模式附加链接区段供 Agent 决定下一步访问，作者给出的基准显示 token 约减半。库本身不发请求，可在 Node.js、Cloudflare Workers 与浏览器运行；需要浏览器渲染或代理时用托管 API（每月 1,000 免费额度）。README 含与 Trafilatura、Defuddle、Readability+Turndown 等转换器的基准对比数据。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Reader/Agent 两种模式，Agent 模式附链接区段供 agent 导航，token 约为整页的一半
-- 库零 Node 内建依赖，运行于 Node.js / Cloudflare Workers / 浏览器
-- CLI 附带 Agent Skill，可装入 Claude Code、Codex、pi 等 coding agent
-- 代码块保留语言、KaTeX/MathJax 转 LaTeX、front matter 元数据输出
+- Reader 模式输出正文 Markdown，Agent 模式追加导航链接区段
+- 可在 Node.js、Cloudflare Workers、浏览器运行，库自身不 fetch
+- CLI 附带 Agent Skill，可通过 Claude Code / Codex / pi 插件安装
+- 代码块保留为代码块、表格保持 GFM、KaTeX/MathJax 转 LaTeX
 
 ## 适用场景
 
-- 把已有 HTML 转成 Markdown 用于阅读、摘要、RAG 与 embedding
-- 让 AI agent 以更少 token 浏览网站并选择下一个页面
-- 通过托管 API 爬取整站生成 Markdown 与 llms.txt
+- 为 RAG 与嵌入流水线把网页正文转成 Markdown
+- 让编码 Agent 用 CLI 读取网页文档内容
+- 托管 API 批量爬取整站并生成 llms.txt
+- 保留代码块与表格的网页归档转写
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `RAG` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  Any HTML to the cleanest Markdown, for humans and AI agents.
-> L63: - **Agent mode** adds the `## Links` section — related, pagination, section and site navigation,
-> L110: |**CLI** — `webforai-cli`|`npx webforai-cli <url>`|The shell, scripts and AI agents (it ships an Agent Skill). CLI
+> L64:  breadcrumbs — so an agent can decide which page to open next.
+> L78: rate-limited demo without a key). Coding agents learn the CLI from its Agent Skill:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cdac79fec546` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2d6780cfb3a2` · [字段定义](../../DATASET.md)*

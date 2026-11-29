@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/sure-scale/doc-haus) · [官网](https://doc.haus) · 组织维护
 
-**本地自托管的法律文档 AI 助手：文档留在本地、红线稿输出为 Word 修订**
+**本地运行的法律文档 AI 工作区：文档不出本机生成修订稿**
 
-基于 OpenCode 分叉的本地法律文档工作区：用户将文档上传到 matter 中，向 AI 提出基于来源引用的问题，生成草稿与红线修订稿（以 Word 跟踪修订形式交付），供律师复核；README 明确声明生成内容需专业人员审查。文档与凭据保存在本地磁盘，引擎、摄取与 Web 服务分别运行在本地端口，仅 Web 端口发布。通过 start.sh 启动器安装依赖，亦提供 docker compose 本地容器方式；容器配置为本地自托管，对外网或团队托管需另行设计部署。
+基于 OpenCode 的本地法律文档工作区：将文档上传到 matter 中，支持基于来源的问答，生成草稿与红线修订（redline），以 Word 跟踪修订形式交付给律师审阅，README 明确生成结果需专业人士复核。安装脚本一键启动，依赖 Bun 与文档工具链（Deno、Python、markitdown、Poppler、Tesseract、LibreOffice Writer），提供 Word 插件做文档回存与写锁，docker compose 可本地容器化运行，声明为本地自托管配置。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 文档留在本地磁盘，红线稿以 Word 跟踪修订形式输出
-- 基于来源引用的问题回答与草稿、红线稿生成
-- start.sh 启动器检测并安装 Bun 及文档工具链（Deno 2、Python、markitdown、Poppler、Tesseract、LibreOffice 等）
-- 提供 docker compose 本地容器配置，仅 Web 端口发布于 host loopback
+- 文档保留在本地磁盘，红线修订以 Word tracked changes 返回
+- 基于 OpenCode fork，可选用本机 Claude Code 作为引擎
+- Word 插件保存回 doc.haus 并带版本检查与写锁
+- docker compose 本地容器运行，web 端口仅发布在 loopback
 
 ## 适用场景
 
-- 律师在本地对案卷文档做基于来源的问答检索
-- 生成合同草稿与红线修订稿供专业人员复核
-- 对文档隐私有要求、需自托管的法律事务所文档处理
+- 在本地管理案件文档并向其提问有出处的答案
+- 生成待律师审阅的红线修订稿
+- 通过 Word 插件在 Word 内编辑并保存回工作区
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`文档问答` `AI 写作` `知识库管理` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9bd055f5d67c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `083719969798` · [字段定义](../../DATASET.md)*

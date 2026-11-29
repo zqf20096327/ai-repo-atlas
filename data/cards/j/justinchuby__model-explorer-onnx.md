@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/justinchuby/model-explorer-onnx) · [官网](http://onnxvis.justinchuby.com/) · 个人维护
 
-**为 Model Explorer 提供 ONNX 模型可视化的适配器**
+**为 ONNX 模型提供 model-explorer 可视化的适配器**
 
-google-ai-edge/model-explorer 的 ONNX 适配器，以 Python 包发布到 PyPI，将 ONNX 模型转换并加载进 Model Explorer 进行图结构可视化；对隐式捕获值（Loop/Scan）与 If 分支做专门的可视化处理以展示全部值依赖。附带一个基于 Pyodide 的纯浏览器静态 Web 应用，可转换并渲染 ONNX 模型，且可安装为 PWA 桌面应用。另支持可视化 PyTorch ONNX 导出器（dynamo=True）的精度校验结果（需 PyTorch 2.7+）。面向需要检视 ONNX 模型结构的开发者。
+google-ai-edge/model-explorer 的 ONNX 适配器，读取 ONNX 模型并生成可视化图，通过 model-explorer 的扩展机制加载（--extensions=model_explorer_onnx）。Python 适配器要求 Python 3.10+，经 PyPI 安装。仓库另含 web/ 目录下的静态 Web 应用，用 Pyodide 在浏览器内完成 ONNX 转换并渲染，可部署到 GitHub Pages、配置为 PWA 安装为桌面应用，并支持离线缓存资源。还支持加载 PyTorch ONNX 导出器的精度验证节点数据文件进行可视化。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ google-ai-edge/model-explorer 的 ONNX 适配器，以 Python 包发布到 PyPI�
 
 ## 能力要点
 
-- 将 ONNX 模型接入 Model Explorer 进行图可视化
-- 浏览器内运行的静态 Web 应用（Pyodide + JS），支持 PWA 安装
-- 可视化 PyTorch ONNX 导出器（dynamo=True）的数值校验结果
-- 对隐式捕获与 If 子图做专门的可视化表示处理
+- model-explorer 的 ONNX 适配器扩展，pip 安装即用
+- Pyodide + 纯 JS 前端的静态 Web 应用，浏览器内完成转换
+- 配置为 PWA，可安装为桌面应用并离线使用
+- 支持加载 PyTorch dynamo 导出精度验证结果可视化
 
 ## 适用场景
 
-- 查看与调试 ONNX 模型的计算图结构
-- 在浏览器中无需本地环境即可可视化 ONNX 模型
-- 对比 PyTorch 导出 ONNX 前后的数值精度并可视化差异
+- 查看和理解 ONNX 模型的计算图结构
+- 在浏览器中无需安装即可检查 ONNX 模型
+- 可视化 PyTorch ONNX 导出器的逐节点精度误差
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:深度学习/开发工具
 
 ## 证据(README 行号)
 
 > L5: ONNX Adapter for google-ai-edge/model-explorer
-> L14: pip install --upgrade model-explorer-onnx
+> L16: pip install --upgrade model-explorer-onnx
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `2f7389d7706b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `705a3e4d41b6` · [字段定义](../../DATASET.md)*

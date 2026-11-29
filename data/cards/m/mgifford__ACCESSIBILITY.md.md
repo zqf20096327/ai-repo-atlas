@@ -2,15 +2,15 @@
 
 ⭐ 86 · CSS · MIT · 推送 2026-11-15 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
 
-**声明项目无障碍状态的开放格式，为人类与 AI agent 提供统一规范**
+**为项目提供可被 AI 编码代理读取的无障碍声明模板与治理框架**
 
-类似 SECURITY.md 的开放格式：以人和机器可读的清单声明项目的 WCAG 符合级别、已知障碍、测试过的辅助技术，并约定 issue 标签、合并门槛、严重度矩阵等治理规则。为 AI 编码代理（Copilot、Cursor、Claude 等）提供明确的系统指令与组件级最佳实践，配套 CI 工作流（axe-core/Lighthouse）、pre-commit 钩子、可信来源注册表和 Copilot 引导工作流。采用方式为复制模板与示例文件。README 声明项目仍为实验性，内容多为 AI 辅助生成、未经充分实际验证。
+一个开放格式的仓库，定义 ACCESSIBILITY.md 文件标准（与 AGENTS.md 对齐）：包含 WCAG 符合度披露、问题分类标签、PR 合入门禁、严重度矩阵等治理条目，以及接入 axe-core/Lighthouse 的 CI 工作流和 pre-commit 示例。提供模板文件、GitHub Actions 样例、组件级最佳实践文档与可信来源 YAML 注册表，供维护者复制到自己的仓库。README 明确声明项目处于实验阶段，内容多由 AI 生成且未经充分验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 人与机器可读的无障碍状态清单格式（对齐 AGENTS.md）
-- 配套 CI/pre-commit 工作流运行 axe-core 与 Lighthouse 检查
-- TRUSTED_SOURCES.yaml 机器可读可信来源注册表，含月度自动维护
-- Copilot coding agent 引导工作流可自动填写模板并开草稿 PR
+- 提供 ACCESSIBILITY-template.md 模板与 AGENTS.md 代理指令，可直接复制采用
+- CI/CD 示例工作流在每次 PR 运行 axe-core 测试并对关键问题使构建失败
+- Copilot 编码代理 bootstrap 工作流：分析仓库生成草稿 PR（需 Copilot 订阅）
+- TRUSTED_SOURCES.yaml 提供带授权/许可/AI 使用字段的机器可读来源注册表
 
 ## 适用场景
 
-- 在我的仓库声明无障碍承诺与当前 WCAG 状态
-- 让 AI 编码助手遵循无障碍规范生成代码
-- 在 CI 中加入无障碍回归检查与合并门槛
-- 为 AI 系统提供经过审校的无障碍参考来源
+- 为开源项目建立无障碍承诺声明与 a11y 问题治理流程
+- 让 Copilot/Cursor 等 AI 编码助手遵循 WCAG 2.2 AA 规范生成代码
+- 在 PR 流程中加入 axe-core 自动化无障碍检查门禁
 
 ## 场景标签
 
- · 领域:Web 无障碍/开发治理
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Just as `SECURITY.md` defines how to handle vulnerabilities, **`ACCESSIBILITY.md`** defines the inclusive state of a
-> L26: 3. **Configure AI agents** → Use AGENTS.md as a guide
-> L59: 3. **For AI Agents:** It provides explicit "System Instructions" for LLMs (like Copilot, Cursor, or GPT-4) to ensur
+> L77: 3. **For AI Agents:** It provides explicit "System Instructions" for LLMs (like Copilot, Cursor, or GPT-4) to ensur
+> L117: This repository provides templates and guidance to help you implement `ACCESSIBILITY.md` in your own projects.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2e406d8071de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e2e27a10386a` · [字段定义](../../DATASET.md)*

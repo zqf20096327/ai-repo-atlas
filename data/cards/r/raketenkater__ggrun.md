@@ -2,9 +2,9 @@
 
 ⭐ 285 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
 
-**为多 GPU 主机精确分配显存运行 llama.cpp 大模型的启动器**
+**跨不均质多 GPU 分层加载大 MoE 模型的 llama.cpp 启动器**
 
-ggrun 是 llama.cpp 与 ik_llama.cpp 的启动器：读取 GGUF 与本机 CPU/RAM/GPU/PCIe 拓扑，为异构多卡环境生成并校验 llama-server 启动命令，启动前用后端自身的内存测量确认可装入。提供模型推荐与下载、按带宽加权的专家层放置、Linux 上的 cgroup v2 内存遏制、按架构选择后端，并通过 OpenAI 兼容 /v1 与 /v1/messages 端点对接 Claude Code 等客户端。Linux+NVIDIA 是已测试路径。
+为 llama.cpp 和 ik_llama.cpp 提供的启动器：读取 GGUF 模型与硬件信息（CPU、RAM、GPU、PCIe 链路），为不均质的多 GPU+RAM 环境计算显存/内存布局，生成 llama-server 启动命令并在启动前用后端自身的内存测量校验可行性。按带宽加权放置专家层，Linux 下通过 systemd cgroup v2 限制后端内存。支持模型推荐与下载、--dry-run、OpenAI 兼容端点，以及为 Claude Code 长会话预配置参数。测试路径为 Linux+NVIDIA，Go 语言编写，Linux 源码构建、Windows 提供 CUDA 预构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ggrun 是 llama.cpp 与 ik_llama.cpp 的启动器：读取 GGUF 与本机 CPU/RA
 
 ## 能力要点
 
-- 跨不匹配 GPU 的带宽加权层放置与启动前准入检查
-- Linux 上每个后端独立 cgroup v2 内存遏制
-- 按模型架构在主线/ik_llama.cpp/fork 间选择后端
-- 在检测到的显存/内存范围内给出可启动的模型推荐
+- 按 GGUF 逐设备核算 KV cache/SWA/compute buffer 的带宽加权分层放置
+- 启动前用 llama-fit-params 或 dry-run 做 admission 检查，不合适则重新规划
+- Linux 下每个后端运行在独立 cgroup v2 scope 中防止内存击穿整机
+- 按模型架构选择已安装后端，无则提供固定 fork 配方或主线 CUDA 构建
 
 ## 适用场景
 
-- 把大 MoE 模型拆到 PCIe 链路不均的多卡主机上运行
-- 为 Claude Code 长会话在本地启动稳定的大上下文后端
-- 安装前先知道哪些模型与量化能装进这台机器
+- 用多个不匹配的旧 GPU 跑大 MoE 模型
+- 为 Claude Code agent 会话搭建本地长上下文推理后端
+- 在一台机器上按当前显存/内存推荐可运行的模型与量化版本
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ ggrun 是 llama.cpp 与 ik_llama.cpp 的启动器：读取 GGUF 与本机 CPU/RA
 
 > L3: A launcher for llama.cpp and ik_llama.cpp. It recommends a model for your machine, places it across mismatched GPUs 
 > L5: ggrun is not an inference engine. It reads the GGUF and the hardware: CPU, RAM, GPUs and PCIe links. From those it b
-> L64: ## What it adds on top of llama-server
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `4ef646adfd7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `dda861339d1a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # XRSPACE-Inc/perxona-connect-kit
 
-⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护
+⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护 · 中文 README
 
-**在 Web 应用中接入会说话的 3D AI 虚拟人的 SDK 示例与工具集**
+**给 Web 应用加可对话 3D AI 头像的 SDK 与示例库**
 
-XRSPACE 开源的 Perxona Connect SDK 配套套件：提供 `<sv-presenter>` Web 组件，开发者选定虚拟形象、场景与语音后即可在网页中呈现带口型同步（lip-sync）与语音合成的说话虚拟人。包含 Express 起步示例、VRM 文件检查上传脚本及集成 FAQ。使用需 Node 22+ 与 Perxona Connect 账号（含 API key），依赖云端计量计费的 Connect API，Free Plan 额度用尽或订阅失效会导致调用失败。面向 Web 开发者。
+提供 Perxona Connect SDK 的示例与工具：核心是 `<sv-presenter>` web component，接入 Perxona 聊天机器人或自选 LLM 后调用 present()，即可让 3D VRM 头像带口型同步、情绪与动作朗读回复；支持 Electron、Chrome 扩展等场景。使用 secret/publishable 双密钥鉴权，连接 Perxona Connect API 做头像解析与语音合成。附带 Express 示例、VRM 上传工具、Studio 配置界面；账号采用免费计划起步的订阅与积分计费。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ XRSPACE 开源的 Perxona Connect SDK 配套套件：提供 `<sv-presenter>` Web
 
 ## 能力要点
 
-- `<sv-presenter>` Web 组件实现说话虚拟人嵌入
-- 口型同步、语音合成与 VRM 虚拟形象支持
-- Express 起步示例与 VRM 上传工具
-- 支持 `[MOTION ...]` 标记在语音中触发动作
+- `<sv-presenter>` web component，一次集成支持浏览器、Electron、Chrome 扩展
+- 口型同步、情绪与动作的语音播报，支持自有 .vrm 头像上传
+- 双密钥架构：secret 留在服务器，publishable 用于浏览器端直接调用 Connect API
+- 可通过 LLM_API_KEY 跳过 Perxona 聊天机器人，接入自有 LLM
 
 ## 适用场景
 
-- 在网站中添加 AI 客服/礼宾虚拟人
-- 为产品构建语音导购或新手引导虚拟人
-- 用自己的 .vrm 文件制作 VTuber 风格角色
+- 给客服或接待型 AI 助手加上会说活的 3D 头像
+- 做面试练习、销售演练、语言学习的对话陪练界面
+- 用自有 .vrm 文件打造 VTuber 式品牌角色
+- 在酒店、诊所、门店部署数字人向导
 
 ## 场景标签
 
-`语音 Agent` `语音合成` · 领域:对话与助手
+`聊天机器人` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **Add a talking 3D AI avatar to your web app.** Samples and tools for the Perxona Connect SDK: drop in the `<sv-pres
-> L9: Needs Node 22+ and a free Perxona Connect account (sign up).
+> L40: A text box is anonymous. A face is a brand. Perxona Connect Kit is the fastest way to put one on your AI: drop the
+> L41: `<sv-presenter>` web component into any page, connect it to a Perxona chatbot or to the LLM you already use, and ca
+> L121: const reply = await yourAgent(userMessage); // OpenAI, Claude, LangChain, your own backend…
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9c88a81ee206` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `88c337057a7f` · [字段定义](../../DATASET.md)*

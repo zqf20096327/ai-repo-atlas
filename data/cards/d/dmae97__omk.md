@@ -2,9 +2,9 @@
 
 ⭐ 153 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dmae97/omk) · 个人维护
 
-**开源终端 AI 编码 agent：跨模型切换并以自定义检查门控完成目标**
+**给开发者的终端 AI 编码代理：以自定检查通过才算完成目标**
 
-OMK（Open Multi-Agent Kit）是 TypeScript 编写、MIT 许可的终端 CLI 编码 agent。核心机制：`/goal verify <命令>` 定义验收命令，每轮稳定后重跑，仅当退出码为 0 才判定目标完成；`/model` 支持同一会话内切换模型，`/resume` 恢复会话。默认只启动单个 agent 循环，subagents、MCP、skills、extensions 均需显式配置；内置 bash 默认在 sandbox-exec/bwrap 下无网络运行并 fail-closed。支持订阅、API key 与本地模型登录，可复用 Claude Code/Codex CLI 凭据。Rust 核心迁移尚未完成，2.0.0 仍是 Node 运行时。
+以 TypeScript 编写、MIT 许可的终端 CLI 编码代理，核心机制是 /goal verify：用户先指定检查命令（如 npm test），代理每轮结束后重新运行该命令，仅当退出码为 0 时目标才标记完成。支持同一会话内用 /model 切换模型、/resume 恢复会话、按需加载 subagents/MCP/技能/扩展；内置 bash 默认在 sandbox-exec 或 bwrap 沙箱中无网络运行。需 Node.js 22.19+，也提供免 Node 的独立二进制。首次运行需订阅登录、API key 或本地模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OMK（Open Multi-Agent Kit）是 TypeScript 编写、MIT 许可的终端 CLI 编
 
 ## 能力要点
 
-- /goal verify 验收门控：检查命令通过才算目标完成
-- 同一会话内用 /model 切换模型，/resume 续接
-- 内置 bash 默认沙箱化（sandbox-exec/bwrap），无网络、fail-closed
-- 支持订阅、API key、本地模型三种登录方式
+- /goal verify 验证门：目标仅在用户指定检查通过后完成
+- 同一会话内 /model 切换模型，/resume 或 omk -c 恢复
+- 内置 bash 默认沙箱化（sandbox-exec/bwrap），无网络、失败即关闭
+- subagents、MCP、技能与扩展均为可选配置，默认单代理循环
 
 ## 适用场景
 
-- 让 agent 修复失败的测试，且断言不可更改、测试通过才算完成
-- 在编码会话中按步骤切换不同模型并保留上下文
-- 在受限沙箱中让 agent 运行命令而不开放网络
+- 让代理修复失败测试，且必须通过回归检查才算完成
+- 在同一会话中对比不同模型对同一代码任务的回答
+- 在沙箱环境中让代理读取、编辑代码并运行命令
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ OMK（Open Multi-Agent Kit）是 TypeScript 编写、MIT 许可的终端 CLI 编
 
 > L116: OMK is a lightweight, MIT-licensed AI coding agent for your terminal, written in
 > L119: can serve as an open-source alternative to a single-provider agent such as
-> L175: OMK is a standalone CLI, not a plugin for Claude Code or OpenCode. It supports
+> L157: An AI saying “done” is not an acceptance check. With `/goal verify`, you choose
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `901bedcc69b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `cfa5f515c4dc` · [字段定义](../../DATASET.md)*

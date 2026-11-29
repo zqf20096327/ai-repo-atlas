@@ -2,9 +2,9 @@
 
 ⭐ 122 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
 
-**为开发者统一管理多个编程 Agent 会话的终端与 Web 控制台**
+**统一管理多个 AI 编码 Agent 的终端/Web 控制台**
 
-Mjolnir 是基于 Rust 的终端仪表盘与后台服务，用于管理 Claude Code、Codex、Kimi Code、Grok Build、Muse Code、OpenCode、DSH 等编程 Agent，兼容 Agent Client Protocol（ACP）。核心机制包括：会话与终端解耦（关闭终端后 Agent 继续运行并可恢复）、跨账号/跨机器的会话迁移与检查点、按 Agent 维护多账号订阅配额、隔离的工作区检出、委托子 Agent 分工并回收报告，以及独立审查者对提交的代码做检查。会话可运行在本地、Docker/Podman 容器、SSH 主机或 EC2。默认会把最近对话文本发送到托管的 Jev 分类器以判断 Agent 状态，可在设置中关闭。提供终端仪表盘、Web 查看器与 HTTP API。
+面向需要同时运行多个编码 Agent 的开发者：提供终端仪表盘与后台服务，管理 Claude Code、Codex、Kimi Code 等 ACP 编码 Agent。关键机制包括会话持久化（关闭终端后继续运行）、会话检查点迁移（跨账号/跨机器移动）、隔离工作区、订阅配额监控、跨 Agent 委派与独立代码审查。默认通过托管分类器 Jev 判断 Agent 状态，可关闭；Linux 需 glibc 2.28+，Windows 需走 WSL2。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Mjolnir 是基于 Rust 的终端仪表盘与后台服务，用于管理 Claude C
 
 ## 能力要点
 
-- 会话脱离终端持久运行，支持检查点与恢复迁移
-- 支持本地、容器、SSH、EC2 等多种运行目标
-- 多账号配额监控，限额后可在重置时自动恢复
-- 通过 mj CLI、HTTP API 或 mj acp（编辑器接入）脚本化驱动会话
+- 会话持久化与检查点迁移：跨账号、跨 Agent、跨机器移动会话
+- 本地/容器/SSH/EC2 多种运行目标，远程主机仅需 SSH
+- 配额视图（mj quota/mj hosts）与限流后自动恢复
+- CLI（mj new/prompt/wait）、HTTP API 与 ACP 编辑器接口
 
 ## 适用场景
 
-- 同时管理多个仓库和多个订阅的编程 Agent 会话
-- 离开电脑后让 Agent 任务继续运行并在回来时恢复现场
-- 在不同账号或不同机器间迁移进行中的会话
-- 推送前由独立审查者检查已提交的代码改动
+- 同时看管多个仓库上的多个编码 Agent 会话
+- 离开电脑后让 Agent 会话继续运行并在完成时收到通知
+- 按账号查看剩余订阅配额并跨账号调度任务
+- 用独立审查 Agent 检查已提交的代码
 
 ## 场景标签
 
@@ -39,7 +39,9 @@ Mjolnir 是基于 Rust 的终端仪表盘与后台服务，用于管理 Claude C
 ## 证据(README 行号)
 
 > L5: Mjolnir (`mj`) is a terminal dashboard and background service for Claude Code,
-> L6: Codex, Kimi Code, Grok Build, Muse Code, OpenCode, and DSH. Each session runs
+> L34: - **Sessions outlive your terminal.** Detach, close the window, or restart the
+> L56: - **Scriptable.** Drive sessions with `mj new`, `mj prompt`, `mj wait`, an HTTP
+> L130: Mjolnir is free and open source, built by the engineers at
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5a2185c0ca30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9a869b46f77d` · [字段定义](../../DATASET.md)*

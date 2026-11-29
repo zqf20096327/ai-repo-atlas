@@ -2,9 +2,9 @@
 
 ⭐ 79 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/flachesis/gemini-rust) · [官网](https://crates.io/crates/gemini-rust) · 个人维护
 
-**Google Gemini API 的 Rust 客户端库**
+**面向 Rust 开发者的 Google Gemini API 客户端库**
 
-面向开发者的 Rust 客户端库，封装 Gemini API 的全部端点：Interactions API（服务端多轮状态、可观测执行步骤、后台执行与 webhook 回调）、托管 Agent（Deep Research、Antigravity）、函数调用与 Google Search/Maps 工具、流式输出、图像与语音生成、批量处理、内容缓存、嵌入与 File Search（RAG）、Gemini 2.5/3 的思考模式与代码执行。基于 tokio 异步运行时，类型含 serde 支持，内置 tracing 日志。通过 Cargo.toml 依赖安装，crates.io 发布版本 2.0.0。旧的 generateContent API 仍可用但标记为 deprecated。
+封装 Google Gemini API 的 Rust 客户端库，发布于 Crates.io，MIT 许可。提供 Interactions API 统一接口（服务端状态管理、后台执行、SSE 流式、Managed Agents）与旧版 generateContent 接口（已声明 deprecated），README 含完整迁移指南与新旧接口对照。功能覆盖函数调用、Google Maps Grounding、批量处理、内容缓存、文本生成、图像生成、语音合成、嵌入、文件搜索 RAG、安全设置等，基于 tokio 异步运行时并内置 tracing 可观测性。面向需要在 Rust 应用中接入 Gemini 模型的开发者。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Interactions API：服务端会话状态、类型化执行步骤、后台执行与 webhook
-- 托管 Agent（Deep Research、Antigravity）与远程沙箱环境
-- 函数调用、Google Search/Maps grounding、OpenAPI schema 支持
-- 覆盖图像生成、多说话人 TTS、批量处理、嵌入、File Search（RAG）
+- Interactions API：服务端多轮状态、后台执行与轮询/webhook 回调
+- 支持函数调用、Google Search、Google Maps Grounding 与 OpenAPI schema
+- 多模态：文本生成图像、多说话人语音合成、图像/视频处理
+- 文件搜索 RAG：自动分块、嵌入索引与来源引用
 
 ## 适用场景
 
-- 在 Rust 项目中接入 Gemini 模型做文本/多模态生成
-- 构建带工具调用与流式输出的对话应用
-- 利用 File Search 做文档语义检索与引用溯源
-- 通过批量处理与内容缓存优化 API 成本
+- 在 Rust 服务中接入 Gemini 做文本生成与流式输出
+- 为文档构建语义检索问答（File Search RAG）
+- 批量生成内容并缓存系统指令以控制成本
+- 构建带 Google Maps 定位信息的地理感知应用
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+`RAG` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `56d1f03eda46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `668aa9f38cc4` · [字段定义](../../DATASET.md)*

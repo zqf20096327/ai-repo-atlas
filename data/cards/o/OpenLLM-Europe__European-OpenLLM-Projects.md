@@ -2,9 +2,9 @@
 
 ⭐ 74 · 推送 2026-11-14 · [GitHub](https://github.com/OpenLLM-Europe/European-OpenLLM-Projects) · [官网](https://openllm-france.fr/) · 组织维护
 
-**欧洲语言开源 LLM 项目的策展目录，含模型/数据集/倡议**
+**欧洲开源 LLM 项目策展目录：按生态角色收录多语言模型与数据集**
 
-OpenLLM Europe 社区维护的欧洲开源 LLM 项目活目录：按生态角色分为四节——活跃的欧洲前沿基础模型（含语音/多模态/agent）、国家级与社区活跃项目（按国家/语言）、历史归档模型（一代 BERT 类）、易主或转向的项目。条目含规模、语言、许可证、最新发布时间与来源国，不活跃项目归档而非删除。提供全宽可搜索的在线目录页，通过表单或 PR 贡献条目。
+OpenLLM Europe 社区维护的欧洲开源 LLM 项目目录，覆盖基金会模型、国家与社区模型、历史存档及已转型/被收购项目四个板块，侧重中型与低资源欧洲语言。条目含模型规模、语言、许可证、最新发布与来源国，按生态角色而非国籍分组，失活条目归档而非删除；提供可搜索网页版目录，收录通过表单或 pull request 提交。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenLLM Europe 社区维护的欧洲开源 LLM 项目活目录：按生态角色
 
 ## 能力要点
 
-- 四节结构：前沿基础模型/国家级活跃项目/历史归档/易主项目
-- 条目记录规模、语言、许可证、最新发布时间与来源国
-- 不活跃项目归档保留而非删除
-- 提供在线可搜索目录页与两分钟表单提交流程
+- 四板块结构：前沿基金会模型、活跃国家/社区模型、历史存档、转型或被收购项目
+- 条目含规模、语言、许可证与 Latest release 信息的表格
+- 提供可搜索的全宽网页目录
+- 两分钟表单收录通道，无需 git
 
 ## 适用场景
 
-- 查找面向特定欧洲语言（含中低资源语言）的开源 LLM
-- 按许可证与最新发布时间筛选欧洲开源模型
-- 了解欧洲各国 LLM 研究团队与社区项目格局
+- 查找特定欧洲语言的开源模型与数据集
+- 了解欧洲主权 LLM 生态的项目分布
+- 将自己的欧洲语言 LLM 项目提交收录
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ OpenLLM Europe 社区维护的欧洲开源 LLM 项目活目录：按生态角色
 
 ## 证据(README 行号)
 
-> L3: We're **OpenLLM Europe** :eu:, an Open Source community committed to empowering LLM projects in all European languag
 > L13: This repository maintains a **curated, living catalogue** of European open-source LLM projects, models, datasets, a
+> L19: The catalogue is organised in **four sections**, from the most strategic to the most historical:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `6279b20619f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `bd10e9d0d4bf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
 
-**面向开发者的 187 个 AI API 中转网关每日实测排行清单**
+**面向 AI API 网关使用者的每日探测排行榜与策展清单**
 
-以 awesome-list 形式收录 187 个 AI API 网关（中转站），由每日定时任务对每个网关探测真实的 OpenAI 兼容 /v1/models 端点，结合可达性、延迟、30 天在线率等生成评分排行；按市场、特色、支付方式分类，提供黑白名单、基准测试脚本（scripts/benchmark.py）与 JSON 原始数据。内容双语（EN/中文），覆盖欧美与中国市场；新增网关通过 PR 提交，评分公式公开在 scripts/generate_leaderboard.py。
+收录 188 个 AI API 网关/中转站的策展清单与排行榜：每日定时探测每个网关的 OpenAI 兼容 `/v1/models` 端点，结合可达性、延迟、30 天在线率与模型数量生成评分，公开评分公式脚本与原始数据，并维护黑名单机制（两次独立举报+运营方响应窗口）。提供双语内容、按市场/支付方式/专长的分类、基准测试脚本与 PR 提交渠道；快选表覆盖全球、国内、自托管与推理等场景。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 每日自动探测全部网关的 /v1/models 真实端点并生成排行
-- 评分公式与基准测试脚本公开，原始数据有 Git 历史记录
-- 按目标市场、特色（低延迟/隐私优先等）与支付方式分类
-- 社区举报驱动的黑名单机制（两次独立报告+14 天响应期）
+- 每日自动探测全部网关的 `/v1/models` 端点真伪
+- 评分公式公开于 `scripts/generate_leaderboard.py`，数据 Git 历史可追溯
+- 黑名单机制：两次独立举报+14 天运营方响应窗口
+- 按市场、专长、支付方式多维分类并附基准测试框架
 
 ## 适用场景
 
-- 在众多 API 中转站中按用例挑选接入网关
-- 查找支持支付宝/微信付款或开发票的 Claude/GPT 接入渠道
-- 提交自建网关进入排行或举报跑路网关
+- 挑选支持微信/支付宝付款的 Claude/GPT/Gemini 中转 API
+- 查询某个网关是否提供真实的 OpenAI 兼容接口
+- 为多个网关对比延迟与在线率指标
+- 举报跑路或有欺诈行为的网关
 
 ## 场景标签
 
-`精选清单` `模型评测` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # awesome-ai-api
 > L18: We don't just list gateways — **we probe every one of them daily** for a real OpenAI-compatible `/v1/models` endpoi
-> L66: **Total: 187 gateways** · 🔌 **90 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS ·
+> L66: **Total: 188 gateways** · 🔌 **91 with confirmed `/v1/models` endpoint** · 🟢 122 Verified · 🟡 4 Probable · 🧰 4 OSS ·
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dbc1337fb23e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e2a0b294e61d` · [字段定义](../../DATASET.md)*

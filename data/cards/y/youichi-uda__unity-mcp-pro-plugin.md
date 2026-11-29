@@ -2,9 +2,9 @@
 
 ⭐ 82 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/youichi-uda/unity-mcp-pro-plugin) · [官网](https://unity-mcp.abyo.net/) · 个人维护
 
-**连接 AI 助手与 Unity 编辑器的 MCP 插件（280+ 工具）**
+**将 AI 助手接入 Unity 编辑器的 MCP 插件（276 工具）**
 
-Unity 编辑器插件，通过 WebSocket 与 Node.js MCP 服务器通信，把场景管理、GameObject、脚本、预制体、物理、动画、地形、构建管线、输入模拟、截图、测试、ECS、Netcode、XR 等 50 个类别的 280+ 工具暴露给 Claude、Cursor、Windsurf、VS Code Copilot 等 MCP 兼容客户端。所有 AI 操作经 Unity Undo 系统可撤销；WebSocket 带心跳、指数退避重连与端口扫描（6605–6609），支持多编辑器实例。要求 Unity 2021.3+ 与 Node.js 18+，MCP 服务器需单独获取并构建。
+Unity 编辑器插件，通过 WebSocket 将 Claude、Cursor、Windsurf、VS Code Copilot 等 MCP 兼容客户端接入 Unity 编辑器，提供 276 个工具、覆盖 52 个类别（lite 模式 79 个），含场景、GameObject、脚本、预制体、物理、光照、动画、材质、地形、粒子、UI、构建管线、输入模拟、截图、测试、ECS、XR 等。所有 AI 操作走 Unity Undo 系统；插件为 Unity 侧组件，需另行获取并构建 Node.js MCP server（npm install && npm run build）。要求 Unity 2021.3+ 与 Node.js 18+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ Unity 编辑器插件，通过 WebSocket 与 Node.js MCP 服务器通信，把�
 
 ## 能力要点
 
-- 280+ 工具、50 个类别覆盖 Unity 开发全流程
-- 所有 AI 操作走 Unity Undo 系统，可 Ctrl+Z 撤销
-- WebSocket 心跳、自动重连与域名重载安全（Domain Reload Safe）
-- 多编辑器实例支持（UNITY_MCP_PORT 指定端口）
+- 276 个工具覆盖 52 个类别，lite 模式 79 个
+- 所有操作经 Unity Undo 系统，支持完整撤销/重做
+- WebSocket 心跳、指数退避自动重连、多编辑器端口 6605–6609
+- 支持 Unity 2022/2023/Unity 6（Built-in/URP/HDRP），内置 Server Setup 窗口
 
 ## 适用场景
 
-- 在 Claude/Cursor 等 AI 助手中直接操作 Unity 编辑器完成场景与脚本工作
-- 让 AI 执行批量操作、截图、性能分析等编辑器任务
-- 多个 Unity 编辑器同时连接不同 AI 助手实例
+- 让 Cursor/Claude 等 AI 客户端直接操作 Unity 场景与 GameObject
+- 通过 AI 批量管理材质、预制体与光照设置
+- 多开 Unity 编辑器时按端口分别接入 AI 客户端
+- AI 辅助执行构建管线与测试流程
 
 ## 场景标签
 
- · 领域:游戏开发/AI 工具集成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Unity editor plugin that connects AI assistants (Claude, Cursor, Windsurf, VS Code Copilot) to the Unity editor via 
+> L71: This plugin is the **Unity-side component** of Unity MCP Pro. To use it with AI assistants, you also need the MCP s
 > L91: AI Assistant  ←—stdio/MCP—→  Node.js MCP Server  ←—WebSocket—→  Unity Editor Plugin (this repo)
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `93a0695b1685` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d4ca18700ba6` · [字段定义](../../DATASET.md)*

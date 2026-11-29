@@ -2,9 +2,9 @@
 
 ⭐ 1,981 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**千行级可读的极简 AI 编码 agent，供学习与 fork**
+**约千行 Python 的极简编码 agent 参考实现，供阅读与 fork**
 
-以约 1,655 行引擎（全包 3,707 行 Python）实现的极简编码 agent，核心是包着大模型的 while 主循环加 8 个工具（bash、文件读写、glob、grep、todo、子 agent）。功能含 plan 模式、hooks、检查点、三级上下文压缩、模型回退链与 token/费用统计；修改磁盘或执行命令前需用户确认。默认走 OpenAI 兼容 API，可选 LiteLLM 后端。定位是可通读、可断点改跑的教学参考，作者明言不与生产级工具竞争用户。
+受 Claude Code 启发的极简 AI 编码 agent，引擎约 1,667 行、全包 26 文件约 3,734 行纯 Python，定位为可运行的源码教材：用 while 循环加八个工具（bash、文件读写编辑、glob、grep、todo、子 agent）实现完整 agent 环路，支持计划模式、hooks、检查点、三级上下文压缩与 token 花费统计。默认说 OpenAI 兼容 API，换 provider 只改两个环境变量，可选 LiteLLM 后端。磁盘变更与命令执行需用户确认。作者明言其用途是理解原理后 fork，而非日常生产工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 整个引擎可在一下午通读，支持任意行断点修改后重跑
-- 8 个工具的完整 agent 循环，含子 agent 与三级上下文压缩
-- 通过两个环境变量切换 OpenAI 兼容提供商，可选 LiteLLM 路由百余个
-- plan 模式、Pre/PostToolUse hooks 与检查点机制
+- 1,667 行引擎 + 3,734 行全包，全部代码一个下午可读完
+- 八个工具构成完整 agent 环路，支持子 agent 与三级上下文压缩
+- 默认 OpenAI 兼容 API，两个环境变量切换 provider，可选 LiteLLM 路由百余个
+- 破坏性操作需用户确认，提供计划模式、hooks 与检查点
 
 ## 适用场景
 
-- 想理解编码 agent 内部原理时逐行阅读源码
-- 以它为基础 fork 出自己的 coding agent
-- 用本地 Ollama 或 DeepSeek 等在终端跑一个最小 agent 循环
+- 想理解编码 agent 内部工作原理时通读源码
+- 基于极简实现 fork 出自己的编码 agent
+- 在本地用任意 OpenAI 兼容模型跑通读写文件、执行命令的完整 agent 环路
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L33: I've always felt coding agents get talked about as if they were arcane. Strip a tool like Claude Code or Cursor all
+> L3: **The nanoGPT of coding agents. A 1.6k-line engine inside 3,734 readable lines of pure Python: understand how a codi
 > L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
 > L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b5edd297aace` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2fc63fd71ea4` · [字段定义](../../DATASET.md)*

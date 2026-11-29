@@ -2,9 +2,9 @@
 
 ⭐ 104 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/chrisrobison/textweb) · [官网](https://textweb.net) · 个人维护
 
-**给 AI agent 的文本网格网页渲染器：以文本代替截图看网页**
+**为 AI agent 渲染网页文本网格的工具，无需截图与视觉模型**
 
-面向 AI agent 的网页浏览工具：用真实 Chromium 执行 JS 与动态内容，将页面元素的位置、大小、文本与可交互性提取后映射为字符网格文本（约 2-5KB），交互元素以 [ref] 编号标注，LLM 可直接阅读网格并发出 click/type 等指令，无需视觉模型。提供 MCP Server（Claude Desktop/Cursor/Windsurf/Cline 等）、OpenAI/Anthropic 函数调用工具定义、LangChain/CrewAI 工具封装、HTTP API 与 Node.js 库。构建稳定 CSS 选择器策略，支持会话隔离与多步流程的等待/断言工具。另含一个早期的 manifest 驱动运行时 shell 原型。npm 全局安装，需 Playwright Chromium。
+TextWeb 将网页渲染为保留空间布局的结构化文本网格，交互元素带 [ref] 编号供 agent 点击/输入，替代截图+视觉模型路径。基于真实 Chromium 渲染（Playwright），支持完整 JS 执行；提供 MCP Server、OpenAI/Anthropic function calling 工具定义、LangChain/CrewAI 集成、HTTP API 与 Node.js 库五种接入方式；支持增量 diff 快照、模态隔离、会话状态持久化与稳定 CSS 选择器生成。MIT 许可，npm 全局安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 真实 Chromium 渲染后输出保留空间布局的文本网格（约 2-5KB），无需视觉模型
-- 交互元素以 [ref] 编号标注，agent 可通过 click/type/select 指令操作
-- 提供 MCP Server、函数调用工具定义、LangChain/CrewAI 工具、HTTP API 与 Node.js 库多种接入方式
-- 稳定 CSS 选择器策略（id/data-testid/aria-label 等优先级）与 session_id 会话隔离、等待/断言工具
+- 将网页渲染为 2-5KB 文本网格，保留空间布局并标注可交互 [ref] 元素
+- 真实 Chromium 渲染，完整 JS/CSS/动态内容支持，无需视觉模型
+- MCP Server、function calling、LangChain/CrewAI、HTTP API、Node.js 库五种接入方式
+- diff 快照下 ref 编号跨快照稳定，模态隔离阻止无效点击
 
 ## 适用场景
 
-- 让 AI agent 浏览网页并执行点击、输入等多步操作，替代截图+视觉模型方案
-- 通过 MCP 给 Claude Desktop/Cursor 等客户端添加网页浏览能力
-- 自动化多步网页流程（如 ATS 招聘系统表单填写）
+- 让 LLM agent 直接读取网页并按 ref 编号执行点击/输入操作
+- 替代截图+视觉模型方案，降低 token 与成本开销
+- 为 Claude Desktop/Cursor 等客户端添加网页浏览能力
+- 多步表单/ATS 申请流程等需要会话保持与异步等待的 agent 工作流
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L3: **A text-grid web renderer for AI agents — see the web without screenshots.**
-> L5: Instead of taking expensive screenshots and piping them through vision models, TextWeb renders web pages as structur
 > L45: TextWeb works with any AI agent framework. Pick your integration:
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `a13cf0a42de4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ecd0ab2be40c` · [字段定义](../../DATASET.md)*

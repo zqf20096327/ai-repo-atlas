@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · BSD-3-Clause · 推送 2026-11-22 · [GitHub](https://github.com/crp4222/PrivAiTe) · [官网](https://crp4222.github.io/PrivAiTe/) · 个人维护
 
-**自托管 PII 脱敏代理：在请求离开本机前清洗 LLM 流量并在回复中还原**
+**本地 PII 脱敏代理：请求出机前清除个人数据与密钥**
 
-面向 LLM API 与 agent CLI（Claude Code、Codex 等 OpenAI 兼容客户端）的本地代理：请求发出前检测并替换姓名、邮箱、卡号与密钥等敏感值（含工具调用参数与多模态文本），回复返回时将占位符还原为真实值（支持流式）；密钥与卡号可按类型设为永久脱敏。检测（Presidio + OpenAI 开源 privacy-filter 模型）全部本地运行，无遥测，检测失败则阻断请求（fail closed）。提供 Docker 镜像与 pip 安装，附 Open WebUI 过滤器与 LiteLLM guardrail 集成。README 明确威胁模型：检测为统计性尽力而为，不覆盖漏检、再识别与被入侵的本地机器；定位是假名化而非匿名化。
+自托管的本地代理，拦截发往 LLM API 与 agent CLI 的请求，对消息文本、工具调用参数与工具结果做本地检测并替换姓名、邮箱、卡号、密钥等实体，响应返回时还原占位符（含流式）。默认用 Presidio 与开源 Privacy Filter 模型，另提供自训练 MiniLM 检测模型的可选预设。检测失败时阻断请求而非转发，无遥测。通过 Docker 或 pip 运行，任何 OpenAI 兼容客户端可接入；网关模式（默认关闭）支持 Claude Code 与 Codex 的原生协议。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 清洗包括工具调用参数、工具结果与多模态文本在内的请求内容
-- 回复流式还原占位符，密钥/卡号可按类型设为永久脱敏
-- 本地检测（Presidio + privacy-filter 模型），零遥测，检测失败 fail closed
-- Gateway 模式适配 Claude Code / Codex 原生协议并透传其自身认证
+- 解析并逐值清洗工具调用 JSON 参数，响应含流式还原占位符
+- 自训练检测模型提供 ultrafast（Apple Neural Engine）与 minilm（CPU）可选预设
+- 网关模式支持 Claude Code 与 Codex 原生协议，含检测缓存
+- 自定义 regex 类型、allow_list、block_entities 与按类型处置策略
 
 ## 适用场景
 
-- 让 Claude Code / Codex 等 agent CLI 的外发流量先经过脱敏
-- 任何 OpenAI 兼容客户端接入本地代理以避免 PII 与密钥到达提供商
-- GDPR/HIPAA 场景下作为假名化与传输最小化手段
+- 让 Claude Code/Codex 等编码 agent 读取本地文件时不泄露密钥与个人信息
+- 企业内为 OpenAI 兼容应用加一层出站数据最小化
+- 面向 GDPR 场景的伪名化传输前处理
 
 ## 场景标签
 
-`模型网关` `网络安全` · 领域:Agent 开发
+ · 领域:LLM 基础设施/安全隐私
 
 ## 证据(README 行号)
 
 > L3: **Your coding agent reads your `.env` files, logs and command output, and everything it reads goes to the LLM provid
-> L57: Gateway mode (opt-in, off by default) speaks the native protocols of agent CLIs. It scrubs each request, tool resul
-> L76: - **It fails closed and stays local.** If detection errors, the request is blocked, not forwarded. Detection (Presi
+> L59: Gateway mode (opt-in, off by default) speaks the native protocols of agent CLIs. It scrubs each request, tool resul
+> L78: - **It fails closed and stays local.** If detection errors, the request is blocked, not forwarded. Detection (Presi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c187e972deb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b9a67ad223da` · [字段定义](../../DATASET.md)*

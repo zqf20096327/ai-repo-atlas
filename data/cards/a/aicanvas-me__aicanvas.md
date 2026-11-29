@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aicanvas-me/aicanvas) · [官网](https://aicanvas.me) · 组织维护
 
-**动效 React 组件注册表：shadcn CLI 或 AI 编辑器经 MCP 安装真实源码**
+**为 AI agent 提供的 React 设计系统与 78 个 MIT 组件库**
 
-面向 React 开发者的动画组件与页面区块注册表（80+ 免费组件），以 shadcn registry（@aicanvas）形式提供，通过 npx shadcn add 命令或 MCP 服务器（npx -y @aicanvas/mcp）让 AI 编辑器搜索并安装；组件以真实 React/TypeScript 源码复制进项目而非依赖包。免费库 MIT 许可，Premium 组件/设计系统/模板为专有许可（open-core）。一键安装需免费账号 token，阅读源码无需账号。要求 Tailwind CSS v4、React 19、Framer Motion，默认目标为 Next.js App Router。
+面向 Claude、Codex、Cursor 等 AI 编码工具的 React 设计系统：包含 78 个 MIT 许可的成品组件（卡片、玻璃拟态、背景、3D 等类别）、免费的 Andromeda Legacy 设计系统（39 组件、4 模板）与 820 个 Line 图标。组件以真实源码复制进用户项目而非作为依赖安装，通过 shadcn CLI 一条命令完成，每个免费组件附一条 remix prompt。同时提供 MCP server 与 /llms.txt 等纯文本入口供 agent 自动检索、读取与安装；Premium 部分单独付费且不开源。依赖 Tailwind CSS v4、React 19 与 Framer Motion。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 80+ 免费组件，shadcn CLI 一条命令安装为真实源码
-- MCP 服务器（只读）供 Claude Code/Codex/Cursor 等 AI 编辑器搜索并安装组件
-- 每组件附平台无关 remix prompt，可在任意 AI 编码工具中重建
-- 免费库 MIT；仓库同时包含网站与组件源码，registry JSON 由构建脚本生成
+- 组件以真实源码安装进项目，非依赖包
+- 提供 MCP server 与 llms.txt 供 AI agent 自主搜索、读取、安装
+- 免费 Andromeda Legacy 设计系统含 tokens、组件与 agent 读取的规则文件 rules.md
+- 每个免费组件附一条平台无关的 remix prompt
 
 ## 适用场景
 
-- 在 Next.js/React 项目中快速引入动画组件与页面区块
-- 让 Claude Code/Cursor 等 AI 编辑器经 MCP 自动搜索安装组件
-- 通过 remix prompt 让 AI 编码工具按自己的方式重建组件
+- 让 AI agent 在项目里按设计系统规则生成整页界面
+- 用一条 shadcn 命令把成品组件源码装进 React 项目
+- 为 AI 编辑器配置 MCP server 自动取用组件目录
 
 ## 场景标签
 
- · 领域:前端/UI 组件
+ · 领域:前端开发/组件库
 
 ## 证据(README 行号)
 
-> L11: A growing collection of animated React components and composed page blocks, installed as real source code in your p
-> L74: - **Built for AI workflows.** Install with the shadcn CLI, connect the MCP so your agent installs for you, or hand 
-> L99: ## Use it with your AI editor (MCP)
+> L8:  A complete React design system for Claude, Codex, Cursor or any AI agent, plus
+> L132: A design system is tokens, components and the rules that hold them together, so
+> L161: claude mcp add aicanvas -- npx -y @aicanvas/mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d4ab909306fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `264127de48e2` · [字段定义](../../DATASET.md)*

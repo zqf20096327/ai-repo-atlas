@@ -1,10 +1,10 @@
 # Tzohar/PassLLM
 
-⭐ 136 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护
+⭐ 136 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Tzohar/PassLLM) · 个人维护 · 中文 README
 
-**基于 LLM 的定向密码猜测框架，用 PII 生成目标候选密码**
+**基于 PII 与 LoRA 微调的定向密码猜测工具**
 
-USENIX Security 2025 论文《Password Guessing Using Large Language Models》的非官方 PyTorch 复现：以姓名、生日、邮箱、旧密码等 PII 为输入，通过 LoRA 微调的 7B/4B LLM（Mistral/Qwen 底座）生成按概率排序的候选密码。提供预训练权重（约 126MB）、WebUI 与 CLI 两种使用方式，推理可在任意 GPU 或 CPU 上运行，训练需 NVIDIA CUDA GPU。仓库声明仅供教育与安全研究用途，项目当前暂时搁置中。
+USENIX 2025 论文 PassLLM 的独立 PyTorch 实现，将 7B/4B 参数 LLM 经 LoRA 在泄露 PII 记录上微调，输入目标姓名、生日、邮箱、历史密码等信息，输出按概率排序的密码候选列表。提供 WebUI（Gradio）与 CLI 两种入口，运行时自动检测硬件后端与精度（BF16/FP16/FP32、4-bit 量化），预训练权重约 126 MB 可下载。README 声明仅供教育与安全研究用途，禁止未经授权使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ USENIX Security 2025 论文《Password Guessing Using Large Language Models》�
 
 ## 能力要点
 
-- LoRA 微调 Mistral/Qwen 7B/4B 模型，降低显存占用
-- 输入目标 PII（姓名/生日/邮箱/旧密码等）生成排序候选密码
-- 提供 WebUI 与 CLI 两种推理方式及预训练权重
-- 支持在自有 PII-密码对数据集上训练
+- LoRA 微调降低 VRAM 占用，可在消费级硬件上运行
+- WebUI 与 CLI 双入口，支持 beam search 深度分级（fast/deep/superdeep）
+- 提供在数百万真实泄露记录上预训练的权重文件
+- Google Colab 可免本地安装直接运行
 
 ## 适用场景
 
-- 安全研究：评估 LLM 驱动的定向密码攻击风险
-- 授权渗透测试中针对特定目标的密码猜测
-- 复现论文结果或在新泄露数据集上训练模型
+- 安全研究中评估 LLM 驱动的定向密码攻击风险
+- 企业评估员工密码策略的抗 PII 猜测强度
+- 复现 USENIX 2025 论文实验结果
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: **PassLLM is the world's most accurate targeted password guessing framework**, outperforming other models by 15% to
 > L12: The model fine-tunes 7B/4B parameter LLMs on millions of leaked PII records using LoRA, enabling a private, high-ac
-> L18: * **State-of-the-Art Accuracy:** Achieves **+45% higher success rates** than leading benchmarks (RankGuess, TarGues
+> L57: You can use the graphical interface (WebUI) or the command line to generate candidates.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `65985ab96fd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ede817c092f9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ZinYY/Online_RLHF
 
-⭐ 96 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ZinYY/Online_RLHF) · [官网](https://arxiv.org/abs/2502.07193) · 个人维护
+⭐ 96 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ZinYY/Online_RLHF) · [官网](https://arxiv.org/abs/2502.07193) · 组织维护
 
-**NeurIPS'25 论文的 Online RLHF 训练流程 PyTorch 实现**
+**论文复现的 Online RLHF 训练管线，面向 LLM 后训练研究者**
 
-论文 "Provably Efficient Online RLHF with One-Pass Reward Modeling" 的官方 PyTorch 实现，fork 自 OpenRLHF 修改而来。以“配方”方式组织 Online RLHF 训练：将 SFT、奖励模型训练（regular/HVP）、PPO/DPO、生成、评估等步骤组合为可编排的训练流水线，支持被动阶段训练与部署时在线自适应两种运行方式。面向需要复现论文或开展 LLM 后训练研究的使用者，依赖 PyTorch、transformers 4.46.3、DeepSpeed 等，需多 GPU 环境。
+对 NeurIPS'25 论文 "Provably Efficient Online RLHF with One-Pass Reward Modeling" 的 PyTorch 复现，由 OpenRLHF 仓库 fork 修改而来。将 RLHF 训练流程拆成可组合的步骤（SFT、RM、PPO、DPO、生成、评估、打分、数据集生成、结果收集），通过 recipe 列表自由编排训练配方；支持 regular 与 HVP 两种奖励模型、四种 rm_strategy、迭代起止控制，含被动阶段与部署时在线适应两阶段流程。README 明示 requirements.txt 不含 DeepSpeed、FlashAttention，单独安装可能不足以复现训练。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- SFT/RM/PPO/DPO/生成/评估等组件可按 recipe 自由编排
-- 支持 regular 与 HVP 两种奖励模型类型
-- 提供被动阶段与部署时在线自适应两套运行流程
-- 多种奖励模型数据选取策略（best_worst/best_second/best_quartile/random）
+- 可组合 recipe 编排 RLHF 训练步骤（SFT/RM/PPO/DPO/generate/evaluate 等）
+- 支持 regular 与 HVP 两种奖励模型及四种 rm_strategy 采样策略
+- 含 HVP 相关 CLI 与数值行为的 CPU 测试
+- 提供 ppo/dpo、迭代次数等命令行配置项
 
 ## 适用场景
 
-- 复现论文中的 Online RLHF 实验流程
-- 研究 LLM 后训练中奖励建模与 PPO/DPO 的组合方式
-- 在自有数据集上编排自定义 RLHF 训练流水线
+- 复现论文中的 one-pass 奖励建模在线 RLHF 实验
+- 组合不同训练步骤搭建自定义 RLHF 配方
+- 在多 GPU 环境下运行 SFT、奖励模型与 PPO/DPO 训练
 
 ## 场景标签
 
-`强化学习` `微调` · 领域:训练与推理
+`模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: A PyTorch implementation of the NeurIPS'25 paper "Provably Efficient Online RLHF with One-Pass Reward Modeling". Thi
 > L5: This repository is forked from OpenRLHF repo, and modified to implement our Online RLHF Pipeline.
+> L92: Note: the training commands above additionally rely on components such as DeepSpeed and FlashAttention. `requiremen
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `3aebdf849bc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `505ff59c92eb` · [字段定义](../../DATASET.md)*

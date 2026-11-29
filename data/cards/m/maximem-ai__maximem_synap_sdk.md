@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/maximem-ai/maximem_synap_sdk) · [官网](https://www.maximem.ai/synap) · 组织维护
 
-**为生产 AI agent 提供跨会话持久记忆的 SDK 与托管服务**
+**给生产级 AI agent 提供跨会话记忆与上下文管理的 SDK**
 
-Synap 是面向生产级 AI agent 的记忆层：开源 Python/JS SDK、24 个框架集成包（LangChain、CrewAI、LlamaIndex、AutoGen 等）及 MCP 服务器（Apache 2.0），记忆引擎（摄取、实体消解、检索、预取）运行在托管的 Synap Cloud，本地无服务器可跑，使用需 API key（含免费档）。机制含预取式检索（内部测量 ~15ms P50）、时间衰减、撤销处理、四层多租户作用域；发布 LongMemEval 92.0%、LoCoMo 93.2% 基准及开源评测工具（含 Mem0/Zep/Supermemory 适配器）。要求 Python 3.11+ 或 Node 20+。
+为 AI agent 提供跨对话、跨会话、跨设备持久记忆的 SDK 层，包含 Python 与 JS 包、24 个框架集成包及 MCP 服务器。机制上提供预取式检索（自称 ~15ms P50）、实体解析、时间衰减与遗忘处理、四级多租户作用域（client/customer/user/conversation）。内存引擎运行在托管的 Synap Cloud，需 API key，本地包仅为客户端；评测数据由其开源 harness 复现。核心 Apache 2.0，部分 SDK 包为 MIT。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Synap 是面向生产级 AI agent 的记忆层：开源 Python/JS SDK、24 个�
 
 ## 能力要点
 
-- 24 个框架集成包（LangChain/LlamaIndex/CrewAI/AutoGen/LiveKit 等）
-- 预取式检索：agent 请求前准备好上下文
-- 四层作用域（client/customer/user/conversation）单次 fetch 合并
-- MCP 服务器将记忆暴露为 4 个工具，供无代码/低代码 agent 使用
+- Python + JS SDK 与 24 个 agent 框架集成包
+- MCP 服务器以四个工具向无代码 agent 暴露记忆能力
+- 开源评测 harness，发布 LongMemEval 全部 500 题的检索与判定结果
+- 四级作用域（client/customer/user/conversation）的并行合并 fetch
 
 ## 适用场景
 
-- 让我的 agent 在跨会话、跨设备间记住用户信息
-- 为语音 AI agent 提供低延迟上下文预取
-- B2B 多租户场景下按公司/用户隔离记忆
+- 给客服或语音 agent 加跨会话长期记忆
+- 通过 MCP 给 n8n 等无代码工作流接记忆
+- B2B 多租户产品中按客户与用户隔离记忆
+- 用开源 harness 复现并横向对比记忆方案评测
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Synap 是面向生产级 AI agent 的记忆层：开源 Python/JS SDK、24 个�
 
 ## 证据(README 行号)
 
-> L20: Synap gives your agents memory that lasts across conversations, sessions and devices. It scores **92.0% on LongMemE
-> L28: |Python + JS SDKs, 24 framework packages, MCP adapter|✅ open source|uses them|
-> L83: The SDK connects to the hosted Synap cloud service, so you'll need an API key. There's no local server to run: memo
+> L19: ## The memory layer for production AI agents
+> L92: The SDK connects to the hosted Synap cloud service, so you'll need an API key. There's no local server to run: memo
+> L222: Give **no-code and low-code agents** (Gumloop, n8n, and any MCP-compatible client) persistent memory with nothing 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6d54ba28d224` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `365e1963d6c6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Balanov/uncut) · [官网](https://balanov.pro/uncut/) · 个人维护
 
-**面向 shell/CI 的无头 coding agent 运行外壳：不截断上下文**
+**给 shell/CI 场景的无界面编码 agent：完整传输上下文与结果**
 
-UNCUT 是一个以 Go 编写的 coding-agent 运行外壳（harness），面向 shell 管道、CI 任务、容器与 agent 实验。它无 TUI、无遥测、无自动重试与上下文压缩：每次模型调用发送完整对话，文件内容与命令输出不被截断，provider 截断时以退出码 3 显式失败而非当作成功。提供四个文件/命令工具、可选 JSONL 会话续跑、NDJSON 事件输出，接入 OpenAI 兼容 Chat Completions 端点（含本地服务器）。单文件静态二进制分发，支持 Linux/macOS/Windows 的 amd64/arm64，MIT 许可。
+UNCUT 是用 Go 编写的单静态二进制（约 7 MB）编码 agent harness，面向 shell 管道、CI 任务、容器与 agent 实验。每次模型调用发送全部对话，文件内容与命令输出不做截断；当 provider 因输出上限切断响应时以退出码 3 显式报错而非呈现部分答案。无 TUI、遥测、自动重试或上下文压缩。通过 OpenAI 兼容 Chat Completions 端点接入模型（含本地服务器），提供 read_file/write_file/replace/run_command 四个工具与追加式 JSONL 会话恢复。不支持图像与非 UTF-8 输入，且非沙箱——模型命令以用户权限执行。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ UNCUT 是一个以 Go 编写的 coding-agent 运行外壳（harness），面向 
 
 ## 能力要点
 
-- 单静态二进制（约 7 MB），837 行实现，无第三方 Go 依赖
-- provider 截断时显式报错（exit 3），不静默截断或压缩上下文
-- append-only JSONL 会话，失败步骤不写入，可完整续跑
-- OpenAI 兼容端点接入，本地端点默认无需 API key
+- 无静默截断：完整传输文件与命令输出，provider 截断时显式报错（exit 3）
+- 单静态 Go 二进制，无运行时与第三方依赖，支持 Linux/macOS/Windows、amd64/arm64
+- 四种工具（读写文件、单处替换、运行命令）与追加式 JSONL 会话恢复
+- --json 输出 NDJSON 事件流，支持 Unix 管道输入与 AGENTS.md 系统提示
 
 ## 适用场景
 
-- 在 CI 或容器里以管道方式运行 coding agent 任务
-- 用本地 Ollama 模型做 agent 行为实验
-- 审查 diff 或日志并让 agent 修复失败的测试
-- 需要完整会话记录可复现的 agent 运行
+- 在 CI 任务或脚本中让 agent 修复失败的测试
+- 把 git diff 或日志通过管道交给模型审查
+- 用本地模型（如 Ollama）在容器里运行无界面编码 agent
+- 需要可复现、可审计的 agent 会话记录与传输验证
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d917f0d02014` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4e67a8b2a6e4` · [字段定义](../../DATASET.md)*

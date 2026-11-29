@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nMaroulis/sibyl) · [官网](https://nmaroulis.github.io/sibyl/) · 个人维护
 
-**本地部署的加密货币交易看板：AI 助手+策略回测+价格预测**
+**本地运行的加密资产工作区：账户、研究、交易与 AI 代理团队**
 
-Sibyl 是一个本地部署的加密货币交易综合应用，基于 Streamlit UI 与 FastAPI 后端。功能包括：连接 Binance/Coinbase 等交易所 API 的资产总览（Wallet）；自定义 Python 交易引擎，支持 Bollinger Bands、RSI 等策略与回测（Broker）；基于 TensorFlow Bi-LSTM、GTU、ARIMA 的价格预测（Chronos）；NLP 新闻抓取、摘要与情绪分析（Reporter）；基于 MCP、RAG、chromaDB 的加密百科聊天机器人（Wiki）；以及可在本地或 API 部署 LLM 的 Oracle 上下文感知助手。API 密钥存储于本地加密 SQLite 数据库。提供虚拟环境安装与 Dockerfile 两种部署方式。
+自托管加密货币工作台，整合多交易所账户、行情、策略回测与订单执行，配有专职 AI 代理团队（Sibyl 协调员及 Accountant/Analyst/Broker/Chronos 等 11 个专家代理），通过 ProtoLink 发现并咨询注册专家、汇总证据作答。前端 React、后端 Python，凭证本地加密，AI 工具只读，交易执行需显式批准。需配置语言模型方可使用 AI 功能，支持 API 模型或本地推理，旧版 Streamlit 应用已迁至 sibyl-streamlit 仓库。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Sibyl 是一个本地部署的加密货币交易综合应用，基于 Streamlit 
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Oracle：上下文感知 LLM 助手，支持本地 Llama-CPP 或 HuggingFace/OpenAI API 部署
-- 自定义交易引擎支持 6 种策略算法与回测（含 sharpe/sortino 等指标）
-- TensorFlow Bi-LSTM、GTU、ARIMA 价格预测模型
-- Wiki 模块：MCP+RAG+chromaDB，混合 cosine/BM25/FAISS 检索
+- 11 个专职 AI 代理，各带专属提示词与类型化工具
+- ProtoLink 协调员发现注册专家并汇总证据回答
+- 支持 API 模型或本地推理，代理可逐个覆盖模型
+- 6 种内置策略算法与走前验证、组合实验室
 
 ## 适用场景
 
-- 在一个本地界面里统一管理多交易所账户与交易策略
-- 在部署策略前用历史数据回测并查看绩效指标
-- 向 AI 助手询问市场情绪、新闻摘要或加密概念
-- 用 ML 模型获取加密资产价格预测
+- 在一个工作区汇总多个交易所持仓与估值历史
+- 回测并走前验证策略后再人工批准执行
+- 保存可复用问题生成带来源的结构化研究报告
+- 配置 Telegram 等渠道接收定时简报与警报
 
 ## 场景标签
 
-`金融量化` `AI 助手` `聊天机器人` · 领域:对话与助手
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: # Sibyl - Your AI-Powered Crypto Trading Hub with a UI
-> L15: Welcome to **Sibyl**! This application is your centralized hub for all things crypto. With Sibyl, you can connect m
-> L22: ### AI Agents & LLMs that power each Sibyl functionality - Oracle Module 🔥
+> L71: Ask Sibyl a question in its dedicated chat. Powered by ProtoLink, Sibyl discovers the registered specialists, choos
+> L75: Each specialist has its own prompt, typed tools and page guidance. The **Ask** button opens a conversation in the p
+> L93: Sibyl requires a configured language model; module specialists also offer factual tool mode. Telegram lets an expli
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d33ce0913ad6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3a8dd94d57fe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/slmonker/ComfyUI-MOSS-Merge-Presets) · 个人维护 · 中文 README
 
-**ComfyUI 节点：可复现预设或逐层合并 MOSS-Image Base 与 SFT**
+**ComfyUI 中合并 MOSS-Image Base+SFT 模型的自定义节点**
 
-面向 ComfyUI 用户的自定义节点，用于合并 MOSS-Image Base 与 SFT 两套扩散模型权重：提供 Base-preserve / Balanced / SFT-detail 三个一键预设，Custom 模式开放全部 51 个合并分量，并可对 42 个 DiT block 逐层调节权重。支持 int8c / convrot 量化模型的合并（保持 Base 的量化布局），输出可通过 ComfyUI 内置 ModelSave 保存。限制：线性合并不等价于正交层控制，构图对 seed 敏感，且不含模型权重。安装方式为克隆到 custom_nodes 目录。
+面向 ComfyUI 的社区自定义节点，用于将 MOSS-Image Base 与 SFT 扩散模型按预设或逐层权重合并。提供 Base-preserve、Balanced、SFT-detail 三个预设、暴露全部 51 个合并组件的 Custom 模式、42 个 DiT block 的逐层控制，以及显示 strength 缩放后有效权重的 merge_info 读数。支持 int8c/convrot 量化模型合并，兼容 ComfyUI 原生 MOSS-Image 加载与采样链路；除 ComfyUI 本身外无额外 Python 依赖。非官方项目，不含模型权重。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个一键预设 + Custom 模式开放 51 个合并分量
-- 对全部 42 个 MOSS-Image DiT block 逐层控制权重
-- 支持 int8c / convrot 量化 Base+SFT 合并，保持量化布局不回退 BF16
-- 除 ComfyUI 本身外无额外 Python 依赖
+- 一键三种预设合并，Custom 模式暴露全部 51 个组件
+- 42 个 DiT block 逐层权重控制与 merge_info 实时读数
+- 支持 int8c/convrot 量化 Base+SFT 合并并保留量化布局
+- 兼容 ComfyUI 原生 MOSS-Image 加载链与 ModelSave/LoRA 节点
 
 ## 适用场景
 
-- 保留 Base 构图同时继承 SFT 的排版与细节能力
-- 逐层实验不同合并权重并保存合并后的模型
-- 在 ComfyUI 原生 MOSS-Image 流水线中直接采样合并模型
+- 在 ComfyUI 中合并 MOSS-Image Base 与 SFT 并直接采样生成图像
+- 按预设或逐层权重微调构图保留与文字/细节表现
+- 保存合并后的扩散模型供后续加载使用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L8: A ComfyUI custom node for merging **MOSS-Image Base** and **SFT** with reproducible presets or full per-layer contro
 > L34: - Per-layer control over all 42 MOSS-Image DiT blocks.
+> L38: - Compatible with the native ComfyUI MOSS-Image loader and sampling chain.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8dec5c8805de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e5e214558502` · [字段定义](../../DATASET.md)*

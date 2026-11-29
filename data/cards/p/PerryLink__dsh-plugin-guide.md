@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
 
-**DeepSeek Harness 插件开发知识库与 CLI 工具链，装为 agent 技能**
+**DSH 插件质量三层指南：解释检查什么并路由判定**
 
-面向 DeepSeek Harness (dsh) 插件作者的知识库与工具链打包：以 DSH bundle 安装后注册为 agent 技能，含 10 章开发指南、官方文档逐字镜像（429 页，EN+ZH）、版本兼容矩阵、迁移指南（19 个可引用断点）、22+11 条源码验证的未修复问题索引、30+ 实战陷阱及 114 个社区仓库档案；附带零依赖 CLI dsh-plugin-dev 提供 new/check/verify/seams 四个子命令做脚手架、16 项静态检查与打包验证。限制：目标宿主 DSH 全部版本为 prerelease，无稳定线；git 渠道安装需 pnpm 构建白名单。
+DSH 插件生态的指南层包：以 ENTRY/FLOW/BOOST 三层问题清单解释插件质量检查什么、为什么重要，但不做判定、打分或认证，检查实际由 dsh-standards 执行，规则文本在 dsh-plugin-spec。安装后向宿主注册一个按需加载的 agent 技能（SKILL.md + docs/），不注册工具或命令，权限仅声明 filesystem:read，不调用模型。支持 npm/git/tarball 三种安装通道，0.3.x 旧线已标记 deprecated。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 章开发指南 + 429 页官方文档逐字镜像（EN+ZH）
-- dsh-plugin-dev CLI：脚手架/静态检查/打包验证/API 断点查询
-- 版本矩阵与迁移指南：19 个可引用断点各带症状与修复
-- 22+11 条源码级未修复问题索引（path:line、workaround）
+- ENTRY/FLOW/BOOST 三层地图：识别安装启动、装配用升级卸载、Cordis 实践
+- 检查路由：判定归 dsh-standards，本包不产生 pass/fail
+- 按需加载的 agent 技能，不占常驻上下文，不调用模型
+- 注册为 Cordis effect，卸载即撤销；权限仅 filesystem:read
 
 ## 适用场景
 
-- 开发 DSH 插件时让 agent 引用确切文档页而非猜测 API
-- 在 prerelease 版本间选择 peerDependencies 范围并处理破坏性变更
-- 用 CLI 脚手架与静态检查验证插件正确性
-- 查阅社区生态与已验证的未修复上游问题
+- 开发 DSH 插件前按三层清单自查该检查什么
+- 让 agent 解读插件质量三层问题并路由到检查工具
+- 为插件质量结论确定证据规则（static≠runtime、not-run≠pass）
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: The DeepSeek Harness plugin-development knowledge base, installed *as an agent skill* — official docs, a version-com
-> L97: `dsh-plugin-guide` is the DSH plugin-development knowledge base plus a CLI toolchain, packaged as one installable b
-> L114: |`SKILL.md`|The `dsh-plugin-guide` agent skill: hard rules + task-based development paths|
+> L33: `dsh-plugin-guide` 是 DSH 插件的**指南层**：它解释要检查什么、为什么重要，以及判定应该由哪个工具负责。安装后它向宿主注册一个按需加载的 agent 技能，技能正文就是 `SKILL.md`，其中的相对引
+> L90: - **按需技能** —— `index.js` 读取 `SKILL.md`、剥掉 YAML frontmatter，以 `source: bundled` 与目录型 `resourceBase` 注册；技能只在被问到时进场，不占
+> L210: |模型|不调用模型：技能文本由宿主注入上下文，无额外模型能力要求|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `927c60ef2190` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aa6efcdcd06b` · [字段定义](../../DATASET.md)*

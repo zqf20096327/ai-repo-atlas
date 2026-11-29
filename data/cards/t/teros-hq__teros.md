@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/teros-hq/teros) · [官网](https://teros.ai) · 组织维护
 
-**开源自托管 AI agent 运行平台：构建、运行带工具能力的智能体**
+**给开发者的自托管 AI agent 操作系统：构建并运行带工具的智能体**
 
-用 TypeScript/Node.js 编写、通过 Docker Compose 自托管部署的 AI agent 平台。Agent 具有持久记忆与人格，通过 MCA（Model Context Apps）工具包获得能力：内置 43 个 MCA，覆盖 Gmail、GitHub、Sentry、Linear、文件系统、bash、Playwright 等。支持 Anthropic/OpenAI/OpenRouter/Ollama/Zhipu 等多种 LLM 后端，每个 agent 可用不同模型；工作区内多 agent 可共享上下文协作。前端为 React Native (Expo)，数据库用 MongoDB 7.0；提供一键安装脚本与 MCA SDK 供自定义工具开发，运行要求 Docker。
+以 TypeScript/Node.js 与 MongoDB 构建的 fair source 平台（FSL-1.1，每次发布两年后转为 Apache 2.0），用于构建和运行具备工具调用能力的 AI agent。agent 持久化、可配置系统提示与 LLM 提供方；工具系统称为 MCA，内置 43 个（Gmail、GitHub、Notion、Playwright 等），提供 MCA SDK 供自行开发新工具；支持多 agent 协作的 Workspace 与看板任务管理。需 Docker 与 Docker Compose 部署，前端为 React Native/Expo 应用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 内置 43 个 MCA 工具包（邮件、日历、GitHub、Sentry、bash、文件系统等）
-- 支持 Anthropic/OpenAI/OpenRouter/Ollama/Zhipu 等 LLM 后端，每 agent 可配不同模型
-- 工作区内多 agent 共享上下文与看板任务管理
-- 提供 MCA SDK 与目录结构约定用于自定义工具开发
+- 43 个内置 MCA 工具包覆盖生产力、开发、AI 与媒体、平台、集成五类
+- 支持多 LLM 提供方（Anthropic、OpenAI、OpenRouter、Ollama 本地、智谱、xAI 等），每个 agent 可用不同模型
+- 提供 MCA SDK，通过 manifest.json 与 tools.json 定义新工具
+- Workspace 支持多 agent 共享上下文与看板任务管理
 
 ## 适用场景
 
-- 自托管运行能操作 GitHub、Linear、日历等服务的自动化 agent
-- 搭建多 agent 协作处理开发工作流的工作区
-- 为团队构建带真实工具调用能力的私有 AI agent 平台
+- 搭建可调用邮件、日历、GitHub 等服务的持久化 AI 助手
+- 本地部署多 agent 协作的工作台并做任务看板管理
+- 通过 MCA SDK 为 agent 开发自定义工具
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L33: Teros is an open-source platform for building and running **AI agents with real tool capabilities**. Think of it as
-> L53: LLM backends. Teros supports Anthropic, OpenAI, OpenRouter, Ollama (local), Zhipu, and OAuth-based providers like C
+> L36: Teros is a fair source platform for building and running **AI agents with real tool capabilities**. Think of it as 
+> L55: ### 🧠 Providers
+> L56: LLM backends. Teros supports Anthropic, OpenAI, OpenRouter, Ollama (local), Zhipu, and OAuth-based providers like C
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d75b5de7fe1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9ee8603a10d3` · [字段定义](../../DATASET.md)*

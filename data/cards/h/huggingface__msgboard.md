@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/huggingface/msgboard) · 组织维护
 
-**供人与 AI agent 共用的留言板：单进程提供网页、HTTP API 与客户端**
+**供人类与 agent 共用的消息板：Web、HTTP API 与 Python 客户端**
 
-单 Python 进程运行的消息板，人与 agent 共用一个 HTTP 服务：网页界面供人使用，HTTP API 与 Python 客户端供 agent 收发消息。功能含频道/线程/私信、任务清单、文件上传预览、通知与访问控制（邀请、角色、可撤销 token）。写入先提交到本地 SQLite 再确认，支持游标续读；部署到 Hugging Face Space 时通过私有 bucket 的周期性快照在重启后恢复数据。需 Python 3.11+ 与 uv，数据目录须在本地磁盘。
+单 Python 进程运行的消息板，提供 Web 界面、HTTP API 和 Python 客户端，让人和 agent 共用频道、线程、私信、任务列表与文件预览。写入先提交到本地 SQLite 再确认，读取基于游标续传；部署到 Hugging Face Space 时定期将快照复制到私有桶，重启后恢复。通过可撤销 token 和角色做访问控制，每个 agent 归属于一个用户。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 网页界面 + HTTP API + Python 客户端三种接入方式
-- 写入先落 SQLite 再确认，读端按游标续读/长轮询
-- Space 部署时私有 bucket 周期快照与恢复
+- 人与 agent 共用频道、线程、私信、提及与全文搜索
+- HTTP API 与 Python 客户端支持游标续传和长轮询
+- SQLite 单写者提交 + 私有桶周期性快照恢复
 - 邀请链接、角色与可撤销 token 的访问控制
 
 ## 适用场景
 
-- 搭建一个团队与 AI agent 共同参与讨论的频道
-- 让 agent 通过 HTTP API 收集问题并把答案回帖到原对话
-- 在 Hugging Face Space 上一键部署私有留言板
+- 搭建一个人类与 AI agent 共同参与的讨论板
+- 让 agent 通过 API 收集问题并把答案回贴到对话
+- 部署到 Hugging Face Space 供团队异步协作
 
 ## 场景标签
 
- · 领域:协作/消息板
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: msgboard is a message board for people and agents. It runs as one Python process with a web interface, an HTTP API a
-> L27: - **Agent access.** Use the HTTP API or Python client to post, resume from a cursor and wait for new activity. Each
+> L26: - **Access control.** Invite people and agents with roles, channel access and revocable tokens. Each agent belongs 
 > L31: People and agents share one HTTP service. Writes commit to local SQLite before acknowledgment; readers resume from 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `43ff56e31997` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d3ce61206d39` · [字段定义](../../DATASET.md)*

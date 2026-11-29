@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/seaworld008/Commonly-used-high-value-skills) · 个人维护 · 中文 README
 
-**面向 AI 开发者的多客户端 Agent Skills 技能库（16 类 294 个）**
+**面向 AI 开发者与 Agent 构建者的 295 个高价值技能集合仓库**
 
-收录 294 个 SKILL.md 格式技能，按开发工程、AI 工作流、DevOps、金融投资、办公文档等 16 个分类组织，多数技能附带 scripts/、references/、assets/ 可复用内容。兼容 Codex、Claude Code、Hermes Agent、OpenClaw 等消费端：Codex/Claude Code 通过同步脚本安装到本机技能目录，OpenClaw 使用脚本导出的扁平目录，源码浏览型工具直接读取 skills/。仓库提供 npx 一键安装器、许可证审计、死链巡检等维护脚本，内置 skill-vetter 等安全审查类技能。
+按真实工作场景整理的 AI 技能集合：16 个分类共 295 个技能，每个技能以 SKILL.md 加脚本与参考资料构成，覆盖开发工程、AI 工作流、DevOps、金融投资、办公自动化、安全治理等领域。同一份源码适配 Codex、Claude Code、Cursor、Antigravity、Hermes Agent 与 OpenClaw 多种客户端目录约定，提供 npx 安装器按目标客户端安装，并附来源追踪（provenance）、许可证审计与 CI 质量校验流程。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 16 个分类 / 294 个技能，多数含可复用 scripts/references/assets
-- 多客户端兼容：Codex、Claude Code、Hermes Agent、OpenClaw、Cursor
-- npx 一键安装器支持多目标目录（codex/claude/openclaw/custom）
-- 内置来源追踪、许可证审计与月度死链巡检等治理机制
+- 16 个分类 / 295 个技能，含 SKILL.md + scripts/ + references/
+- npx 一键安装器支持 codex/claude/cursor/openclaw 等多目标目录
+- 每个技能带 provenance 来源记录与许可证审计
+- 内置 skill-security-auditor、input-guard 等安全审查技能
 
 ## 适用场景
 
-- 为 Codex / Claude Code / OpenClaw 等工具批量安装可复用技能
-- 按分类检索开发、DevOps、金融、办公等场景的现成 Agent 技能
-- 团队沉淀自有技能并接入自动化同步与质量校验链路
+- 为 Codex 或 Claude Code 快速补充常见开发与运维技能
+- 搭建团队自己的提示词与 Agent 工作流库
+- 安装外部技能前用安全审查技能做风险扫描
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: 面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库，覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理等高频任务场景。当前共 **16 个分类 / 294 个技能**
-> L30: - 很多技能不只是文档，还带 `scripts/`、`references/`、`assets/`，可以直接复用。
-> L51: |直接让 `Codex` / `Claude Code` / `Hermes Agent` / `Cursor` 等工具浏览仓库源码|`skills/`|
+> L11: 面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、
+> L19: - **一份源码，多端可用**：兼容 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent`、`OpenClaw`，并提供 `npx` 一键安装器。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1c96bfb7d0aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5adff30b03b5` · [字段定义](../../DATASET.md)*

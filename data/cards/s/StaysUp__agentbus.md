@@ -2,9 +2,9 @@
 
 ⭐ 93 · Go · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**统一管控多家编码 agent 的网关：记录每次模型调用与成本**
+**编码 agent 的跨厂商中间件：统一网关记录每次模型调用与成本**
 
-运行在编码 agent 与模型厂商之间的中间件：启动用户已有的 agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型），跨厂商互相提问、委派任务与互查工作，回答回到同一会话。逐条记录每次模型调用的发送内容、回复与成本，全部数据留在本机。会话支持 Copy（文件夹副本中改动，审阅后 Apply/Discard）与 Direct 两种模式；通过 Connect 统一接管订阅登录，API key 存本机仅注入对应厂商调用。
+以 Go 编写的本地网关，介于既有编码 agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型）与模型厂商之间，记录每轮对话与每次模型调用的内容及成本。支持多 agent 在同一会话中互相问答与复核；Copy 会话在文件夹副本中运行、由用户审阅后 Apply 或 Discard。通过订阅登录或 API key（含 OpenRouter）接入模型，数据保留在本机。需 macOS/Linux 且已安装相应 agent 工具。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨厂商 agent 协作：互相提问、接任务、检查对方工作
-- 逐调用记录：发送内容、回复与成本全部留档
-- Copy 会话在文件夹副本工作，审阅后 Apply 或 Discard
-- OpenRouter key 可让 Claude Code 背后运行任意模型
+- 统一网关记录每次模型调用的完整请求、回复与成本
+- 多厂商 agent 同会话协作：一方提问、另一方复核并回写会话
+- Copy/Direct/Locked 三种会话模式，Copy 模式写入文件夹副本待审阅
+- 订阅或 API key 双通道接入，代理登录不改动 ~/.claude 等原有配置
 
 ## 适用场景
 
-- 在一个界面集中运行和管理 Claude Code 与 Codex 等编码 agent
-- 让另一个厂商的模型 review 当前 agent 的改动
-- 审计每次模型调用的内容与花费
-- 多个会话并行修改同一份代码而不互相干扰
+- 统一查看多个编码 agent 的模型调用与开销
+- 让 Claude Code 跑在 OpenRouter 提供的任意模型上
+- 让 agent 的改动先进副本，审阅后再应用到工作目录
+- 让不同厂商的 agent 互相检查彼此的答案
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` `模型网关` · 领域:Agent 开发
+`多智能体` `LLM 可观测性` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `90b91e0f14d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `80127b7ded5c` · [字段定义](../../DATASET.md)*

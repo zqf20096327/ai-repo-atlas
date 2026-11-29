@@ -2,9 +2,9 @@
 
 ⭐ 76 · Jupyter Notebook · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/somastllc/sep-ds-ml-bootcamp-2025) · [官网](https://www.goobolabs.so) · 组织维护
 
-**一个月期数据科学与机器学习训练营课程资料库**
+**一个月数据科学与机器学习训练营的课程资料仓库**
 
-Goobo Labs 主办的一个月密集型 DS/ML 训练营配套仓库，收录课程讲义、代码示例、作业与最终项目资源，主题覆盖 ML 介绍、数据处理、回归、分类、聚类与模型部署的完整工作流。课程以未公开 YouTube 视频形式发布，学习者可克隆仓库后在 Jupyter Notebook 或 VS Code 中跟随练习；仓库含 Anaconda 与 Jupyter 安装指引资源。内容以 CC BY-NC-SA 4.0 许可，限非商业使用，由个人贡献者维护，Dugsiiye 赞助。
+收录一个月制数据科学与机器学习训练营的全部课程材料，包括课程视频链接、代码示例、作业与资源。内容按 ML 完整流程组织：数据收集、预处理、训练/测试划分、模型选择、训练、评估与部署；课程主题涵盖回归、分类、聚类与部署，配套 Anaconda 安装与 Jupyter Notebook 环境搭建资源。由 Somast 主办、Dugsiiye 赞助，采用 CC BY-NC-SA 4.0 非商业许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ Goobo Labs 主办的一个月密集型 DS/ML 训练营配套仓库，收录课�
 
 ## 能力要点
 
-- 覆盖采集→预处理→训练→评估→部署的完整 ML 工作流课程
-- 含 23 节课程/作业/资源条目及最终项目
-- 提供 Anaconda 安装与 Jupyter Notebook 配置指引
+- 覆盖 ML 全流程 7 步：从数据收集到模型部署
+- 10 节课程与配套作业，含回归、分类、聚类与部署
+- 提供 Anaconda 安装与 Jupyter Notebook 环境搭建资源
+- 配套 Somast YouTube 频道课程视频
 
 ## 适用场景
 
-- 按顺序跟随视频自学数据科学与机器学习入门
-- 获取回归、分类、聚类等主题的作业与练习材料
-- 作为训练营讲师的课程资料分发仓库
+- 跟随视频按顺序自学数据科学与机器学习基础
+- 克隆仓库后在 Jupyter Notebook 中完成作业练习
+- 作为机器学习入门教学的课程大纲参考
 
 ## 场景标签
 
@@ -37,8 +38,7 @@ Goobo Labs 主办的一个月密集型 DS/ML 训练营配套仓库，收录课�
 ## 证据(README 行号)
 
 > L5: This repo contains all the lessons, code examples, assignments, and resources used during our one-month intensive bo
-> L7: The program is designed to take participants from **zero to hands-on projects**, covering the full ML workflow:
-> L24: All lessons and assignments are available as **unlisted videos** on the Goobo Labs YouTube Channel.
+> L29: |1|Lesson One — Introduction to Machine Learning (Zoom Lesson)|▶️ Watch|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ec5746f91b9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d02d27ff473b` · [字段定义](../../DATASET.md)*

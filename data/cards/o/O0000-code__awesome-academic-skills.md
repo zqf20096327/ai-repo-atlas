@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · CC0-1.0 · 推送 2026-11-28 · [GitHub](https://github.com/O0000-code/awesome-academic-skills) · 个人维护 · 中文 README
 
-**学术研究全流程的 Claude/agent 技能双语索引清单**
+**学术研究全周期的 Claude/Agent 技能双语索引清单**
 
-面向学术工作的 agent 技能策展清单（awesome list），按研�生命周期组织条目：发现与收集（文献检索、系统性综述、全文获取）、阅读与理解（精读摘要、有据问答、翻译、学习衍生品）等阶段，每个条目标注作者、许可证与运行方式（网络/hooks）。技能覆盖 CNKI、Google Scholar、OpenAlex、arXiv 等来源，兼容 Claude Code 等 agent 框架。清单本身以 CC0 发布，不提供安装命令。
+一份 CC0 许可的双语索引，收录面向学术工作的 Claude 与 agent 技能，覆盖文献检索、系统综述、全文获取、参考文献管理、深度阅读、问答与论文翻译等研究生命周期环节。每条条目标注许可证、是否需要联网或 hooks 等运行条件，并按技能在研究流程中的位置分类组织，便于研究者按需求查找与选用。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按研究生命周期阶段组织技能条目
-- 每条目标注许可证与运行方式（net/hooks）
-- 覆盖中英文献场景：CNKI、GB/T 7714、arXiv 中译
-- 条目包含检索、综述、精读、引用管理、论文转代码等类别
+- 按研究生命周期分类组织技能条目
+- 每条标注许可证及运行条件（联网、hooks）
+- 双语（中英）索引，CC0 许可
 
 ## 适用场景
 
-- 为文献综述或论文精读挑选合适的 agent 技能
-- 查找中文文献场景（CNKI/国标格式）相关技能
-- 了解学术 agent 技能生态与各条目许可证情况
+- 为学术工作流查找合适的 Claude/agent 技能
+- 按研究环节（检索、阅读、引用）定位工具
+- 评估各技能的许可证与依赖情况
 
 ## 场景标签
 
@@ -37,7 +36,6 @@
 
 ## 证据(README 行号)
 
-> L5: **The research lifecycle, as agent skills.**
 > L7: A bilingual index of Claude and agent skills for academic work, from literature search to peer review.
 > L8: Organized by where skills fit in the research lifecycle; each entry notes its license and what it runs (network, hoo
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `a18d2c1f86d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `eb3c5efbfdd2` · [字段定义](../../DATASET.md)*

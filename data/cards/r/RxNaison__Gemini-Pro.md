@@ -2,15 +2,15 @@
 
 ⭐ 85 · Kotlin · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/RxNaison/Gemini-Pro) · 个人维护
 
-**访问 Google AI Studio 的 Android WebView 客户端，附增强功能**
+**Android WebView 客户端：封装 Google AI Studio 并加增强功能**
 
-基于 WebView 的轻量 Android 应用，用于访问 Google AI Studio，并补充若干工作流功能：自动检测并渲染 Mermaid 图表、HTML 代码预览、复制文本保存为 .txt、长按保存图片与视频下载、防熄屏模式、Google Docs/Flow 快捷入口、手势导航与页面分享。使用前需在 Chrome 中登录 Google 账号并授予 Google Drive 权限（WebView 内无法绕过）。开发环境为 Android Studio + Gradle，提供 Debug/Release 构建变体。
+基于 WebView 的 Android 应用，用于访问 Google AI Studio。在网页之外提供附加功能：自动识别并渲染剪贴文本中的 Mermaid 图、即时预览生成的 HTML 代码片段、文本保存为 .txt 文件、屏幕常亮模式、图片/视频/音频长按下载、快捷入口（Google Docs、Google Flow）、手势导航与自定义菜单位置。使用前需在 Chrome 中完成 Google Drive 权限授予；开发环境使用 Gradle，可导入 Android Studio 构建 Debug/Release 变体。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 自动检测并渲染 Mermaid 图表
-- HTML 代码片段即时预览与交互
-- 图片长按保存与视频选择模式下载
-- 防熄屏（Caffeine Mode）与手势导航
+- 自动检测并渲染复制文本中的 Mermaid 图表
+- HTML 代码片段即时预览，媒体（图/视频/音频）下载
+- 手势导航与可自定义侧边菜单
+- 内置更新通知与安全加固（MediaStore 存储沙盒）
 
 ## 适用场景
 
-- 在 Android 设备上使用 Google AI Studio
-- 查看 AI 生成的图表与 HTML 效果并下载媒体
-- 防止长时间使用中屏幕自动熄灭
+- 在 Android 手机上以应用形式使用 Google AI Studio
+- 将 AI 生成的 Mermaid 图表和 HTML 片段快速可视化
+- 下载对话中生成的图片、视频、音频到本地
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: A lightweight WebView-based application for accessing **Google AI Studio** with a few extra features to enhance your
-> L14: * **Quick Access Tools**: Direct links to **Google Docs** and **Google Flow (Fx)** via the additional menu.
+> L52: **Gemini Pro** uses the Gradle build system and can be imported directly into Android Studio (make sure you are usi
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `da1965c1cfa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `521304138f88` · [字段定义](../../DATASET.md)*

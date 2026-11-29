@@ -2,9 +2,9 @@
 
 ⭐ 83 · Shell · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Edoar-do/HuBERT-ECG) · 组织维护
 
-**ECG 自监督基础模型：在 910 万份心电数据上预训练并微调**
+**为心血管研究提供自监督 ECG 基础模型及训练微调工具**
 
-HuBERT-ECG 是面向心电图的自监督基础模型，基于 4 国 910 万份 12 导联 ECG 预训练，在 21 个独立数据集、1.6k+ 诊断与预后目标上微调评估，提供三种模型规模。以 Python 包形式发布，含 4 个 CLI 入口（预训练/微调/评估/权重转换），模型权重与代码以 CC BY-NC 4.0 在 Hugging Face 开放；支持 Docker 与 memmap 数据集加速 I/O。限制：许可证为非商业（BY-NC）。
+HuBERT-ECG 是自监督预训练的心电（ECG）基础模型：在四国 910 万条 12 导联 ECG 上预训练，覆盖 21 个独立数据集、1.6k+ 诊断与预后目标的微调评估，提供 base/large 等三种规模。模型权重托管在 Hugging Face，可通过 AutoModel API 加载；仓库提供预训练、微调、评估、格式转换四个 CLI 入口，memmap 数据集加速大文件 I/O，附脚本复现训练。许可为 CC BY-NC 4.0（非商业）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HuBERT-ECG 是面向心电图的自监督基础模型，基于 4 国 910 万份 
 
 ## 能力要点
 
-- 910 万份 12 导联 ECG 自监督预训练，三种模型规模
-- 在 21 个数据集、1.6k+ 诊断/预后目标上评估，含单导联场景
-- 通过 AutoModel API 从 Hugging Face 直接加载权重
-- 提供预训练/微调/评估/转换四个 CLI 入口与复现脚本
+- 910 万条 12 导联 ECG 自监督预训练，三种模型规模
+- Hugging Face 托管权重，AutoModel API 一行加载
+- 四个 CLI 入口：pretrain/finetune/evaluate/convert
+- memmap 数据集格式加速大规模训练 I/O
 
 ## 适用场景
 
-- 在自有 ECG 数据集上微调做心律或疾病诊断
-- 加载预训练权重做下游预后预测任务
-- 复现论文中的训练与评估流程
+- 微调基础模型做心电诊断或预后预测任务
+- 复现论文中的预训练与多任务微调实验
+- 在 Colab/T4 等有限算力下运行推理
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ HuBERT-ECG 是面向心电图的自监督基础模型，基于 4 国 910 万份 
 ## 证据(README 行号)
 
 > L10: The electrocardiogram (ECG) is a widely accessible tool for cardiovascular assessment, and thegrowing availability 
-> L16: - [12/2024] Pre-trained models are easily downloadable from Hugging Face 🤗 using `AutoModel` APIs!
+> L66: After installation, you'll have the `hubert_ecg` Python package and four CLI entry points:
+> L7: 📢 SSL Pretrained and Finetuned Models on Hugging Face 🤗
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `11450296f73d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b55cf753ba1a` · [字段定义](../../DATASET.md)*

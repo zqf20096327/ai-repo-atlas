@@ -2,9 +2,9 @@
 
 ⭐ 116 · Zig · MIT · 推送 2026-11-26 · [GitHub](https://github.com/gary23w/nl-veil) · [官网](https://veil.garrettstimpson.ca/) · 个人维护
 
-**本地优先的 AI 编程桌面应用：多 agent 协作并记住项目**
+**给开发者的多 agent 编码桌面应用，带持久项目记忆**
 
-开源桌面应用，用于以 AI 构建软件：给一个任务后由多个专家 agent 在共享工作目录上并行分工构建与互评，汇总为单一结果；内置记忆引擎在会话间累积代码知识与经真实命令验证的修复手册。单一 Zig 二进制包含桌面端、服务器、推理引擎与 CLI，内置模型从下载的 GGUF 进程内服务，可离线在 GPU 上运行 12B 模型，也可改用 Ollama 或任意 OpenAI 兼容端点；支持 Cloudflare 账号登录接入 Workers AI 与 R2 备份。编码工具链依赖 PATH 上的 Python（部分检查用 Node）。
+the Veil 是开源桌面应用，用 AI 团队协作完成编码任务：可将工作拆分给多个专职 agent 并行构建，再合并为单一答案。核心机制是记忆引擎，累积对代码与偏好的认知，保存经实际命令验证的修复 playbook，跨会话延续。单个 Zig 二进制内置桌面端、服务端、推理引擎与记忆引擎，可自动下载 12B GGUF 模型离线运行，也可指向 Ollama 或 OpenAI 兼容端点。工具链依赖 Python（部分检查用 Node），缺失时 agent 可自行安装。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单一 Zig 二进制内置桌面端、推理引擎、记忆引擎与 CLI，离线运行 12B GGUF 模型
-- 多专家 agent 并行分工，共享工作目录带独立版本控制并汇总回单一结果
-- 记忆引擎跨会话累积代码知识与经真实退出码验证的修复手册
-- ~58 个工具：文件、shell、测试、web、深度爬取、记忆、OCR、MCP、工具编写
+- swarm 模式将任务拆给多个专职 agent 并行构建并合并结果
+- 记忆引擎跨会话保存已验证的修复 playbook 与项目认知
+- 单个 Zig 二进制内置推理引擎，可下载 12B GGUF 离线运行
+- 约 58 个工具：文件、shell、测试、网络爬取、OCR、MCP 服务器等
 
 ## 适用场景
 
-- 让一组 AI agent 在我的本地项目上并行完成编码任务
-- 跨会话保留项目知识与验证过的修复经验，避免重复解决问题
-- 无云端账号/API key 的前提下本地跑模型做 agentic 编程
+- 让多个 AI agent 并行协作修改我的项目代码
+- 让编码助手记住我项目的测试命令和上次改动
+- 离线环境下用本地模型做 AI 编码
 
 ## 场景标签
 
@@ -37,9 +37,10 @@
 
 ## 证据(README 行号)
 
-> L7: the Veil (nl-veil) is an open-source desktop app for building software with AI. Give it a task,
-> L9: into your next session. Use the built-in model, Ollama, or an OpenAI-compatible endpoint.
-> L74: **Local inference, with optional cloud connections.** One Zig binary carries the whole thing: the desktop app,
+> L9: the Veil (nl-veil) is an open-source desktop app for building software with AI. Give it a task,
+> L11: into your next session. Use the built-in model, Ollama, or an OpenAI-compatible endpoint.
+> L81: **Local inference, with optional cloud connections.** One Zig binary carries the whole thing: the desktop app,
+> L105: |**The built-in model**|`the-veil-12b` served in-process from a downloaded GGUF — no external runtime, no key, wor
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `a0c6526d97fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5c2ca8916257` · [字段定义](../../DATASET.md)*

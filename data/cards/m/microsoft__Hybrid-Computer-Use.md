@@ -2,9 +2,9 @@
 
 ⭐ 76 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/Hybrid-Computer-Use) · [官网](https://microsoft.github.io/Hybrid-Computer-Use/) · 组织维护
 
-**让通用编码 Agent 操作桌面电脑的 MCP 服务器（AX+GUI 双工具）**
+**为 coding agent 提供桌面操作 MCP 服务器的 Go 实现**
 
-微软研究院等机构开源的 Hybrid Computer Use（HCU）：一个名为 computer-use 的 Model Context Protocol 服务器，供 Codex、Claude Code、Gemini CLI、Grok Build 等编码 Agent 通过无障碍树（AT-SPI2/AXUIElement/UI Automation）、截图与键鼠输入操作 Linux、macOS、Windows 桌面。核心机制为 AX（按短引用读写无障碍树、单次调用批量最多 64 个动作并返回 diff）与 GUI（截图、缩放、批量输入）两个工具，且发送输入前校验实时目标与窗口布局，过期动作被拒绝。用 Go 实现核心，各平台有原生 provider，另提供 CLI 与 Python SDK；构建需 make（Go 1.22+，Windows 构建需 .NET 8）。
+Microsoft Research 等发布的开源 MCP 服务器 computer-use：向 Codex、Claude Code、Gemini CLI、Grok Build 等 coding agent 暴露 AX 与 GUI 两个工具，使 agent 可通过无障碍树、截图和指针/键盘输入操作 Linux、macOS 与 Windows 桌面。发送输入前校验 AX 目标与窗口布局，桌面变化时拒绝过期动作。同一 Go 核心同时提供 CLI 与 Python SDK，共享每桌面一个 daemon。MIT 许可，需用 make 从源码构建，Go 1.22+，macOS 需 Swift 6.2+，Windows 侧为 C# .NET 8。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MCP 服务器提供 AX 与 GUI 两个工具，Agent 可混合代码、无障碍树与像素三类通道
-- AX 单次调用可批量执行最多 64 个动作并带等待，结果返回紧凑 diff
-- 发送输入前校验实时目标与窗口布局，检测到桌面已变化则拒绝执行
-- 支持 Linux(X11)/macOS 14+/Windows 10/11，CLI 与 Python SDK 共享同一 daemon
+- AX 工具读取紧凑无障碍树并在单次调用内批量执行最多 64 个动作并返回 diff
+- GUI 工具提供全桌截图、区域放大与批量指针/键盘输入
+- 输入前校验活动目标与窗口布局，拒绝过期动作
+- 同一 daemon 支持 MCP、CLI 与 Python SDK 三种入口
 
 ## 适用场景
 
-- 让 Codex、Claude Code 等编码 Agent 直接操作我的桌面完成任务
-- 通过 CLI 或 Python SDK 做桌面自动化，无需 MCP 客户端
-- 复现 OSWorld 等基准评测中的 computer-use 实验
+- 让 coding agent 在真实桌面上完成 GUI 自动化任务
+- 复现 OSWorld、Windows Agent Arena 等计算机使用基准评测
+- 脱离 MCP 客户端用 CLI 或 Python SDK 做桌面自动化脚本
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `模型评测` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L20: **Hybrid Computer Use (HCU)** is an open-source Model Context Protocol (MCP)
-> L22: Codex, Claude Code, Gemini CLI, and Grok Build operate Linux, macOS, and
-> L24: Automation), screenshots, and pointer and keyboard input. It adds two tools,
+> L75: One Go core implements the contract once. Coding agents call it over MCP;
+> L204: Any MCP client can use it. The repository ships configurations for Codex,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `a6a4bf7d3297` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f079043d3209` · [字段定义](../../DATASET.md)*

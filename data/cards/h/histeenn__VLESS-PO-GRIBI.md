@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/histeenn/VLESS-PO-GRIBI) · [官网](https://t.me/histeenn) · 个人维护
 
-**每3小时自动收集并验证免费 VPN 服务器订阅清单**
+**每日更新的免费 VPN 服务器订阅集合（VLESS/SS）**
 
-自动从 25 个公开来源收集免费 VPN 服务器配置（VLESS/Shadowsocks 等），通过 GitHub Actions 每 3 小时更新，生成约 4400+ 条可复制的订阅链接（deploy/subscriptions 下 1.txt–25.txt）。README 提供四类客户端的分步使用教程：Android 的 v2rayNG、iOS 的 V2Box、Windows 的 Throne、Linux 的 NekoRay，并附使用建议与来源列表。声明仅供教育与技术学习用途，作者不对使用后果负责。
+自动从 25 个公开来源收集并验证免费 VPN 服务器配置，每 3 小时通过 GitHub Actions 更新一次，总量约 4400+ 个节点。以订阅链接（txt 文件）形式分发，README 提供 Android（v2rayNG）、iOS（V2Box）、Windows（Throne）、Linux（NekoRay）四个平台的导入与更新操作步骤。README 注明 SS 协议可能因被限速而暂不可用，并声明项目仅供教育与技术学习用途。
 
 ## 筛选速览
 
@@ -20,20 +20,18 @@
 
 ## 能力要点
 
-- 每 3 小时通过 GitHub Actions 自动收集并验证服务器
-- 25 个订阅文件，合计约 4400+ 条服务器记录
-- 提供 v2rayNG/V2Box/Throne/NekoRay 四平台客户端配置教程
-- 列出全部 25 个上游来源
+- 25 个公开来源自动收集，每 3 小时经 GitHub Actions 更新
+- 约 4400+ 个服务器配置，按 25 个订阅文件分发
+- 提供 Android/iOS/Windows/Linux 四平台客户端配置教程
 
 ## 适用场景
 
-- 复制订阅链接导入 v2rayNG 等客户端使用免费服务器
-- 定期更新订阅以获取当前可用的配置
-- 了解免费 VPN 配置的公开来源清单
+- 在手机或电脑客户端导入订阅链接使用免费 VPN 节点
+- 定期刷新订阅获取可用的代理服务器列表
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:网络工具/代理
 
 ## 证据(README 行号)
 
@@ -54,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `829c0122b6f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c9aa9df346c6` · [字段定义](../../DATASET.md)*

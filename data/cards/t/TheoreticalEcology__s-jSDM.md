@@ -2,9 +2,9 @@
 
 ⭐ 81 · R · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/TheoreticalEcology/s-jSDM) · [官网](https://cran.r-project.org/web/packages/sjSDM/index.html) · 组织维护
 
-**生态学研究者用的可扩展联合物种分布模型 R 包**
+**面向生态学研究者的可扩展联合物种分布模型 R 包**
 
-sjSDM 是估计联合物种分布模型（jSDM）的 R 包：以 GLMM 建模多物种对环境、空间与协方差项的响应，刻画物种间条件相关性。区别于潜变量近似方案，其在似然中拟合完整协方差矩阵并通过模拟做数值近似，以提升大规模群落数据的计算速度。1.1.0 版起基于 torch（libtorch）重写核心，不再依赖 Python/conda。经 CRAN 分发，支持 GPU 与 Apple silicon MPS。
+sjSDM 是一个用于估计联合物种分布模型（jSDM）的 R 包，jSDM 是一种对多物种响应于环境、空间及物种间条件相关性的 GLMM。核心目标是提升 jSDM 的计算速度与可扩展性：不像其他包采用潜变量近似，它通过数值模拟在似然中拟合完整协方差矩阵。自 1.1.0 起核心代码基于 libtorch 的 torch 实现于 R 中，不再需要 Python/conda/PyTorch 环境。通过 CRAN 分发，GPU 使用随 torch 安装自动决定，支持 device="gpu"/"mps"。方法发表于 Pichler & Hartig (2021)。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ sjSDM 是估计联合物种分布模型（jSDM）的 R 包：以 GLMM 建模多�
 
 ## 能力要点
 
-- 在似然中拟合完整协方差矩阵，通过模拟做数值近似
-- 核心基于 R torch（libtorch），无需 Python/conda/独立 PyTorch 安装
-- 支持 GPU（device="gpu"）与 Apple silicon（device="mps"）
-- 提供 ANOVA 变异分解与集合群内部结构分析（Leibold et al., 2022）
+- 基于 torch (libtorch) 的 R 实现，无需 Python/conda/PyTorch 后端
+- 似然中拟合完整协方差矩阵，数值近似经模拟实现
+- 支持 GPU（CUDA）与 Apple silicon (MPS) 设备选择
+- 提供随机效应、ANOVA 变差分解与集合群落内部结构分析
 
 ## 适用场景
 
-- 对大尺度群落数据拟合联合物种分布模型并推断物种关联
-- 用 ANOVA 分解环境、空间与协方差项的解释变异
-- 分析和可视化集合群内部结构以研究群落构建过程
+- 拟合多物种群落的环境-空间-关联联合分布模型
+- 利用观测物种对位点缺失物种做条件预测
+- 对环境、空间与物种关联项做方差分解与集合群落过程分析
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ sjSDM 是估计联合物种分布模型（jSDM）的 R 包：以 GLMM 建模多�
 
 ## 证据(README 行号)
 
-> L9: The sjSDM package is an R package for estimating joint species distribution models. A jSDM is a GLMM that models a m
-> L13: A big challenge in jSDM implementation is computational speed. The goal of the sjSDM (which stands for "scalable jo
-> L15: Since version 1.1.0 the core code of sjSDM is implemented in R on top of torch (libtorch). Earlier versions wrapped
+> L14: The sjSDM package is an R package for estimating joint species
+> L36: Since version 1.1.0 the core code of sjSDM is implemented in R on top of
+> L70: There is no separate CPU and GPU build any more: whether the GPU can be
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e5affea746f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6f69e868169a` · [字段定义](../../DATASET.md)*

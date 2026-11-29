@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/an2tha/onerep) · [官网](https://www.onerep.life) · 个人维护
 
-**开源自托管健身追踪应用：饮食/训练/日记与 AI 教练一体**
+**自托管可用的个人健身与营养追踪应用，带 AI 教练**
 
-面向个人用户的健身与健康记录应用，覆盖网页、PWA、iOS 与 Android（Capacitor 打包）。功能包括食物/水分/补剂记录、USDA 与 Open Food Facts 食物搜索及条码扫描、力量与耐力训练计划、GPS 路线记录、自定义追踪器与健康指标同步。AI 教练（Coach）可生成简报、餐食与训练调整建议，写入前需人工确认，支持自带 OpenRouter key。后端基于 Convex，提供 REST API 与 MCP 端点，可用 Docker Compose 与 Bun 自托管。许可证为 PolyForm Noncommercial（非商业）。
+OneRep 是开源个人健身应用，覆盖 Web、PWA、iOS 与 Android。核心功能包括每日日志（食物/水/补剂/心情）、营养追踪（USDA 与 Open Food Facts 检索、条码扫描、拍照识别食物）、力量与耐力训练记录、GPS 路线、趋势分析与 Apple Health/Health Connect 同步。AI Coach 提供简报、餐食与训练调整建议，写入前需人工确认；自托管时可配置 OpenRouter API key。架构为 React + Capacitor 前端、Convex 后端。许可为 PolyForm Noncommercial，禁止商用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Snap & Log：从照片检测食物并人工确认后记录
-- AI Coach 生成简报与训练/餐食建议，写入前需审核
-- 支持 Apple Health / Health Connect 指标同步
-- 自托管后端与食物数据源，提供 REST API 与 MCP 端点
+- 拍照识别食物并人工确认后记录（Snap & Log）
+- AI Coach 生成简报与训练/餐食建议，写入操作需确认
+- 自托管支持 Docker Compose，可选 REST API 与 MCP 端点
+- 同步 Apple Health 与 Health Connect 指标
 
 ## 适用场景
 
-- 日常记录饮食、训练、水分与情绪并查看长期趋势
-- 通过 AI 教练获取训练与营养建议并代为写入记录
-- 在自己的服务器上托管健身数据与食物数据库
+- 用一套应用记录训练、饮食、补剂与身体趋势
+- 自托管一个属于自己的健身数据后端
+- 让 AI 教练帮忙调整训练计划与食谱
 
 ## 场景标签
 
- · 领域:健康与健身应用
+ · 领域:健康/健身应用
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f34b2568c914` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ff3fb4401a26` · [字段定义](../../DATASET.md)*

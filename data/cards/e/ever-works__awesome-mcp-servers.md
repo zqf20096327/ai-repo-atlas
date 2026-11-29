@@ -2,9 +2,9 @@
 
 ⭐ 137 · CC-BY-SA-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/ever-works/awesome-mcp-servers) · [官网](https://mcpserver.ever.works) · 组织维护
 
-**MCP 服务器目录清单：收录 4,240 条分类条目供检索**
+**MCP 服务器策展目录：4,241 条按 184 类分类的索引**
 
-以目录网站 mcpserver.ever.works 为主入口的 MCP 服务器编目清单，GitHub 页面按 184 个类别分页组织，覆盖开发工具、云平台、数据库、金融数据、知识管理等条目（合计 4,240 项）。README 由 Ever Works Directory Builder 平台维护，条目附标签与简介；另有 Featured 区块列出 AWS、Azure、Cloudflare、GCP、GitHub 等官方 MCP 服务器。未提供安装说明。
+由 Ever Works Directory Builder 平台维护的 MCP 服务器目录，收录 4,241 个条目并按 184 个类别组织，覆盖云与 DevOps、数据库、开发者工具、浏览器自动化、知识管理、金融行情、健康科学等领域；GitHub 页面仅展示分类索引与精选条目，完整浏览与检索在其配套网站上提供。README 不含本产品安装方式，主要为分类清单与官方/厂商 MCP 服务器的条目描述。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 4,240 条 MCP 服务器条目，184 个分类分页组织
-- 网站端提供浏览与搜索功能
-- Featured 区块收录 AWS/Azure/Cloudflare/GCP/GitHub 等官方 MCP 服务器条目
+- 收录 4,241 个 MCP 服务器条目，按 184 个类别组织
+- 条目按 Cloud、DevOps、数据库、浏览器自动化等领域分类
+- 含 AWS、Azure、Google Cloud、Cloudflare、GitHub 等官方 MCP 服务器条目
+- 完整目录可在 mcpserver.ever.works 浏览与搜索
 
 ## 适用场景
 
-- 为 AI 应用查找特定领域的 MCP 服务器
-- 了解 MCP 服务器生态的覆盖范围与分类
-- 查阅云厂商官方 MCP 服务器的入口信息
+- 为 AI 应用查找特定领域（数据库/DevOps/搜索等）的 MCP 服务器
+- 浏览各云厂商官方 MCP 服务器的收录情况
+- 检索 MCP 服务器目录生态的覆盖范围
 
 ## 场景标签
 
@@ -37,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of the best MCP Servers, featuring top solutions, libraries, tools, and more.
-> L10: > **4,240 items in 184 categories.** The full list is too large for one GitHub page, so each category has its own p
-> L12: ## 📑 Categories
+> L10: > **4,241 items in 184 categories.** The full list is too large for one GitHub page, so each category has its own p
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `48a6844a95ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9a492f397094` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/desy-ml/cheetah) · [官网](https://cheetah-accelerator.readthedocs.io) · 组织维护
 
-**加速器光学的高性能可微分仿真库，服务强化学习与优化**
+**为加速器 ML 应用提供的可微粒子加速器光学仿真库**
 
-Cheetah 是基于 PyTorch 的可微分束流动力学仿真 Python 库，面向粒子加速器的机器学习应用。提供 Segment 表示加速器 lattice，支持从 LatticeJSON/Ocelot 加载，含 ParticleBeam（高保真多宏粒子追踪）与 ParameterBeam（省算力参数追踪）两种束流类，并可读取 openPMD/Astra/Ocelot 束流。可微分性支持基于梯度的磁铁设置优化、系统辨识与贝叶斯优化先验；速度上适合为强化学习快速生成数据。由 DESY、KIT 等多家机构联合开发。
+Cheetah 是一个面向粒子加速器机器学习应用的高速可微束动力学仿真代码：以 Segments 表示晶格并在其中追踪束流，提供 ParticleBeam 与 ParameterBeam 两种束流模型，支持从 LatticeJSON、Ocelot cell、openPMD、Astra 加载晶格与束流。基于 PyTorch 自动微分计算束流位置对元件强度的梯度，可用于基于梯度的磁铁参数优化、系统辨识与贝叶斯优化的物理先验。通过 PyPI 安装，可选 3D 可视化扩展，提供文档、示例 notebook、Binder 在线运行与 Discord 社区。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Cheetah 是基于 PyTorch 的可微分束流动力学仿真 Python 库，面向�
 
 ## 能力要点
 
-- 基于 PyTorch 自动微分的加速器 lattice 仿真，支持梯度优化
-- ParticleBeam/ParameterBeam 两种束流类，兼顾保真与算力
-- 支持 LatticeJSON/Ocelot lattice 与 openPMD/Astra/Ocelot 束流导入
-- 可选 3D 可视化与网格导出（glb）
+- 基于 PyTorch 的可微仿真，支持梯度式磁铁设定优化
+- 高速束流追踪，面向数据需求量大的强化学习场景
+- 支持 LatticeJSON/Ocelot/openPMD/Astra 的晶格与束流加载
+- 可选 3D 晶格可视化扩展并可导出 glb 网格
 
 ## 适用场景
 
-- 为强化学习算法快速生成加速器仿真训练数据
-- 基于梯度优化加速器磁铁设置参数
-- 物理模型与神经网络束流动力学模型的耦合建模
+- 为加速器强化学习算法快速生成训练数据
+- 基于梯度的加速器调谐与磁铁设定优化
+- 将物理束流动力学模型与神经网络模型耦合
+- 贝叶斯优化中的物理信息先验构建
 
 ## 场景标签
 
- · 领域:科学计算/粒子加速器
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `78007c54080f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e6c7e12e4ffa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 144 · PHP · 推送 2026-11-28 · [GitHub](https://github.com/wpgaurav/generateblocks-skills) · [官网](https://gauravtiwari.org/tools/html-to-generateblocks-converter/) · 个人维护
 
-**GenerateBlocks WordPress 插件的 AI 编码助手技能文档包**
+**为 AI 编码助手提供 GenerateBlocks 区块编写的技能文档与转换工具集**
 
-面向使用 Claude Code、Cursor、Codex、Gemini CLI 等 AI 编码助手的 GenerateBlocks 用户：提供 4 个技能（布局构建、HTML 转换、Elementor 迁移、Figma 转换）与 20 余份参考文档，让助手生成符合 GB V2/Pro 规范的区块标记。附带 build_css() 编译器与 preflight.py 校验脚本，在 GenerateBlocks 2.5.0/Pro 2.8.0 实测；通过 install.sh 一键安装到各工具，或经 MCP/REST 推送到线上站点。限制：不读取外部 URL、不生成自定义 JavaScript。
+面向 GenerateBlocks WordPress 插件 V2 与 Pro 版的 agent 技能文档库：提供经验证的区块标记规范、27 个动态标签语法目录、查询循环、ACF 字段、动画与条件显示的参考手册，以及 HTML/Elementor/Figma 转 GenerateBlocks 的转换技能，含 preflight 校验脚本与经 MCP/REST 推送到站点的发布指南。交互式安装器可为 Claude Code、Cursor、Windsurf 等多种 AI 编码助手写入技能或规则文件。在 GenerateBlocks 2.5.0/Pro 2.8.0 的真实编辑器环境中做过验证。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 4 个技能：布局构建、HTML/Elementor/Figma 到 GenerateBlocks 转换
-- 20 余份参考文档：27 个动态标签目录、区块属性 schema、恢复错误修复手册
-- preflight.py 校验与 build_css() 编译器，宣称与原生 2.5 Styles Builder 逐字节一致
-- 支持经 MCP/REST 将区块推送到线上 WordPress 站点
+- 四个技能：布局构建、HTML/Elementor/Figma 转 GenerateBlocks
+- 内置 preflight.py 校验脚本与 27 个动态标签的规范语法目录
+- 交互式 install.sh 为 9 种 AI 编码工具安装技能/规则文件
+- 支持经 MCP 或 REST 将区块推送到线上站点
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等助手直接生成合法的 GenerateBlocks 区块标记
-- 把 Elementor 页面或 HTML/CSS、Figma 设计迁移为 GB 区块
-- 构建带 query loop、ACF 字段、动效与条件的动态页面
+- 让 Claude Code/Cursor 按规范生成可用的 GenerateBlocks 区块标记
+- 把现有 HTML 页面或 Elementor 布局迁移为原生区块
+- 为 GeneratePress/FSE 主题编写整站模板与查询循环
 
 ## 场景标签
 
-`代码生成` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: LLM-optimized skill documentation and development resources for the GenerateBlocks WordPress plugin.
-> L144: |Skill|Purpose|
+> L23: Start with the selected skill, the shared authoring contract, and the router. Familiar static layouts do not requir
+> L145: |Skill|Purpose|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `778fc0b9baab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a8c3aa34ac3a` · [字段定义](../../DATASET.md)*

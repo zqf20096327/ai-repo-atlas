@@ -2,9 +2,9 @@
 
 ⭐ 98 · 推送 2026-10-29 · [GitHub](https://github.com/nantonzhang/Awesome-Crack-Detection) · [官网](https://arxiv.org/abs/2508.10256) · 组织维护
 
-**深度学习裂缝检测论文清单：按学习范式、泛化性与数据集组织**
+**面向科研人员的深度学习裂缝检测论文综述清单**
 
-基于 2025 年 arXiv 综述论文 Deep Learning for Crack Detection: A Review of Learning Paradigms, Generalizability, and Datasets 维护的论文清单，按通用 CV 与领域专用综述等章节组织，覆盖语义分割、半监督/弱监督、域自适应、小样本、基础模型与 PEFT 等主题。条目附论文摘要与链接。作者还发布了配套数据集 3DCrack 与代码库 GT-CrackSeg。面向裂缝检测方向的研究人员，无安装或运行内容。
+基于论文《Deep Learning for Crack Detection: A Review of Learning Paradigms, Generalizability, and Datasets》（arXiv:2508.10256）维护的论文聚合清单，按学习范式、泛化性与数据集组织裂缝检测文献。条目涵盖通用语义分割综述与领域特定（路面/土木结构）裂缝检测综述，每条附论文链接与内容摘要。仓库另关联自建的 3DCrack 数据集（发布于 Zenodo 与 Hugging Face）和 GT-CrackSeg 代码库。无安装与运行环节，纯文献编目。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 2025 年 arXiv 综述论文构建的论文清单
-- 覆盖监督/半监督/无监督、域自适应、小样本、基础模型与 PEFT 等学习范式
-- 配套发布 3DCrack 数据集与 GT-CrackSeg 代码库
+- 配套 arXiv 综述论文（arXiv:2508.10256）的官方论文清单
+- 按学习范式、泛化性与数据集维度组织文献
+- 附带自建 3DCrack 数据集（Zenodo/Hugging Face）与 GT-CrackSeg 代码库
+- 条目含论文链接与摘要
 
 ## 适用场景
 
-- 查找裂缝检测领域按学习范式分类的论文
-- 调研裂缝分割数据集与泛化性研究
-- 跟随综述作者发布的数据集与代码库开展实验
+- 入门裂缝检测领域时系统性查找相关综述与文献
+- 为裂缝分割研究挑选合适的数据集
+- 了解半监督/无监督/小样本等学习范式在该领域的应用脉络
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: This repository is largely based on the following paper:
 > L7: **Deep Learning for Crack Detection: A Review of Learning Paradigms, Generalizability, and Datasets**
-> L25: - [2025-08-14] 📢 Check out our comprehensive review paper Deep Learning for Crack Detection: A Review of Learning P
+> L17:   journal={arXiv preprint arXiv:2508.10256},
+> L33: ## Review Papers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ebe9f6ec8dec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9c3ab96760cd` · [字段定义](../../DATASET.md)*

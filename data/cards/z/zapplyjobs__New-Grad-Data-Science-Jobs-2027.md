@@ -2,9 +2,9 @@
 
 ⭐ 94 · HTML · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) · [官网](https://zapplyjobs.github.io/New-Grad-Data-Science-Jobs-2027/) · 组织维护
 
-**面向应届生的 2027 美国 data science/ML 岗位清单**
+**面向应届生的数据科学/ML 岗位清单，每 10 分钟更新**
 
-聚合美国地区面向应届生与实习生的 data science、analytics、AI/ML、quant 岗位清单，按 Data Scientist 与 Data Analyst 等类别分组，每条记录公司、职位、地点、发布时间与是否提供 visa sponsor。列表每 10 分钟自动更新，仅收录两周内发布的职位。仓库同时推广 Zapply 的职位板网站、Chrome 自动填表扩展、多简历档案与申请追踪功能，并提供 Discord 与 LinkedIn 社区入口。
+汇总美国地区面向新毕业生与实习生的数据科学、数据分析、机器学习、量化等岗位的清单，每 10 分钟自动更新，仅保留两周内发布的职位。条目按 Data Scientist 与 Data Analyst 分类，每条含公司、职位、地点、发布时间、签证赞助信息与申请链接。README 同时推广 Zapply 求职工具，包括自动填写申请表的 Chrome 扩展、职位看板、多简历档案与申请进度追踪，并附 Discord 与 LinkedIn 社区入口。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 职位列表每 10 分钟自动更新，仅保留两周内发布
-- 每条记录标注公司、职位、地点、发布时间与 visa sponsor 信息
-- 按 Data Scientist / Data Analyst 类别分表组织
-- 配套 Chrome 扩展自动填写求职申请
+- 每 10 分钟更新，仅保留两周内发布的职位
+- 职位按 Data Scientist 与 Data Analyst 分类组织
+- 每条职位标注地点、发布时间与签证赞助情况
+- 提供 Chrome 扩展自动填写职位申请表
 
 ## 适用场景
 
-- 查找 2027 届 data science / ML 实习与新毕业生岗位
-- 筛选提供 visa sponsor 的美国入门级职位
-- 用自动填表扩展加速批量投递申请
+- 查找 2027 届数据科学与 ML 应届岗位和实习机会
+- 筛选提供签证赞助的美国地区职位
+- 用 Chrome 扩展自动填写求职申请并追踪进度
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:求职/就业信息聚合
 
 ## 证据(README 行号)
 
 > L5:  🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.
 > L37: Fresh 2027 job listings (under 2 weeks).
-> L41: |Company|Role|Location|Posted|Visa|**Apply**|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6057f4590386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f7e3a6c9655a` · [字段定义](../../DATASET.md)*

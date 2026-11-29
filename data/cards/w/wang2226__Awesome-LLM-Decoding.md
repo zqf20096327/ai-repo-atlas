@@ -2,9 +2,9 @@
 
 ⭐ 77 · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/wang2226/Awesome-LLM-Decoding) · 个人维护
 
-**LLM/LVLM 解码方法研究论文清单（配套已发表论文综述）**
+**面向 NLP 研究者的 LLM/LVLM 解码方法论文清单**
 
-围绕大语言模型与大视觉语言模型解码方法的论文聚合清单，配套综述发表于 ACM SIGKDD Explorations Newsletter（Vol.28 Issue 1）。清单将解码算法按三种范式组织：对比解码（Contrastive）、引导解码（Guided）、并行解码（Parallel），另含综述、QuickStart 学习资源（教程与视频）等板块，条目附作者与 pdf/code 链接。面向从事 LLM 推理与生成控制研究的读者，无代码或安装内容。
+按解码范式（contrastive/guided/parallel）与应用维度分类的论文列表，配套发表于 ACM SIGKDD Explorations 的综述。条目按 Survey 与三大范式组织，附作者与 PDF 链接，部分附代码链接；另有 QuickStart 区收录教程、博客与课程视频等入门资源。收录范围覆盖 LLM 与大型视觉语言模型的解码研究，包括幻觉缓解、受控生成与推理加速方向。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 按三种解码范式（对比/引导/并行）分类组织论文
+- 按三大解码范式（contrastive/guided/parallel）分类组织论文
+- 条目附 PDF 链接，部分附代码链接
+- QuickStart 区收录教程、博客与课程视频
 - 配套综述发表于 ACM SIGKDD Explorations Newsletter
-- QuickStart 板块收录 NeurIPS 教程、Hugging Face 教程与多门课程视频
-- 覆盖 LLM 与 LVLM（多模态）两类模型的解码研究
 
 ## 适用场景
 
-- 查找对比解码、引导解码、投机解码等方向的论文与代码
-- 系统学习 LLM/LVLM 解码方法的研究脉络
-- 为综述写作或选型调研收集解码算法文献
+- 调研 LLM 推理时解码方法的已有研究
+- 为幻觉缓解或加速生成方向查找相关论文与代码
+- 入门学习解码策略时查找教程与课程资料
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4e2b240bc18d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bdb76ddc2200` · [字段定义](../../DATASET.md)*

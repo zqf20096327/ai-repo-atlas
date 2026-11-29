@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lucidrains/h-net-dynamic-chunking) · 个人维护
 
-**H-net 动态分块机制的 PyTorch 实现，供序列建模研究**
+**给研究者提供 H-Net 动态分块的 PyTorch 实现**
 
-lucidrains 对 CMU Hwang 等人 H-net 论文中动态分块机制的独立 PyTorch 实现。提供 DynamicSequenceChunker 模块，支持构建多层层级结构（如 3 层），并有 HNet 包装器供在模型中使用。通过 pip 以 h-net-dynamic-chunking 包安装；附 Enwik8 双层级训练示例（需额外安装 examples 可选依赖并运行 train.py）。属于研究性代码，引用对应论文 Dynamic Chunking for End-to-End Hierarchical Sequence Modeling。
+实现 Hwang 等人（Carnegie Mellon）H-Net 论文中的动态分块机制，以 pip 包形式提供 Python 库。包含 DynamicSequenceChunker（支持 3 层层级结构）、HNet 包装器，以及带向量量化的分词用法；附 Enwik8 数据集上 2 层层级的训练示例脚本。引用列表涵盖动态分块、LeJEPA 自监督、层级潜在动作模型与 Next-Concept Modeling 等相关工作。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@ lucidrains 对 CMU Hwang 等人 H-net 论文中动态分块机制的独立 PyTor
 
 ## 能力要点
 
-- DynamicSequenceChunker 模块的 PyTorch 实现
-- 支持多层层级结构（如 3 层）与 HNet 包装器
-- 提供 Enwik8 数据集 2 层级训练示例
+- 提供 DynamicSequenceChunker，支持多层层级结构配置
+- 提供 HNet 包装器与带向量量化的分词用法
+- 附 Enwik8 训练示例（pip install '.[examples]' 后运行 train.py）
 
 ## 适用场景
 
-- 在层级序列建模任务中试验动态分块机制
-- 复现或扩展 H-net 论文中的分块组件
+- 在序列建模任务中接入学习式分块机制替代固定分词
+- 复现 H-Net 论文相关的层级序列建模实验
+- 基于示例脚本在 Enwik8 上训练层级模型
 
 ## 场景标签
 
@@ -36,7 +37,7 @@ lucidrains 对 CMU Hwang 等人 H-net 论文中动态分块机制的独立 PyTor
 ## 证据(README 行号)
 
 > L5: Implementation of the dynamic chunking mechanism in H-net by Hwang et al. of Carnegie Mellon
-> L16: import torch
+> L17: from h_net_dynamic_chunking import DynamicSequenceChunker
 
 ## 星数曲线
 
@@ -52,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a2362ba92952` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `60903002b76b` · [字段定义](../../DATASET.md)*

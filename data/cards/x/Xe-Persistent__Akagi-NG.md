@@ -1,10 +1,10 @@
 # Xe-Persistent/Akagi-NG
 
-⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 组织维护 · 中文 README
+⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 个人维护
 
-**日本麻将 AI 助手：为雀魂对局提供实时分析与切牌建议**
+**面向日本麻将玩家的实时局势分析与出牌建议助手**
 
-面向日本立直麻将在线游戏（雀魂）的 Electron 桌面 AI 助手，原 Akagi 项目的重写版。内置 4 人/3 人 Akagi 模型，由 Rust 原生推理引擎驱动，提供实时手牌分析、切牌与立直后决策建议，以及吃碰杠行动提示。通过内置浏览器模式（默认）或 MITM 代理模式（含 CA 证书与 127.0.0.1:6789 代理）获取对局数据，支持 Windows/macOS(Apple Silicon)/Linux。README 声明仅供教育研究用途，且不支持自动对局；使用第三方辅助工具可能违反游戏服务条款。
+基于 Electron + React + Rust 推理引擎的立直麻将 AI 助手，通过内置浏览器或 MITM 代理模式截取雀魂对局数据，实时提供手牌分析与 AI 出牌建议，支持四人与三人麻将及修罗之战模式。内置 4p/3p 模型并支持 MJOT 在线推理，HUD 半透明叠加显示于游戏画面。提供 Releases 安装包，也可从源码构建（需 Node.js 24、npm 与 Rust 工具链）。声明仅供教育研究用途，使用第三方辅助工具可能导致账号封禁。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置 Akagi 4p/3p 模型与 Rust 原生推理引擎，无需 libriichi
-- 默认内置浏览器模式零配置，另支持 MITM 代理模式覆盖外部浏览器/客户端/移动设备
-- 半透明 HUD 直接叠加在游戏画面上显示辅助信息
-- 支持标准四人/三人立直与修罗之战模式，四语界面
+- 实时手牌分析与 AI 出牌建议，支持立直后 Lookahead 推荐
+- 内置浏览器与 MITM 外部代理两种工作模式
+- Rust 原生推理引擎经 Node-API 集成
+- HUD 半透明叠加显示，支持中/日/英多语言
 
 ## 适用场景
 
-- 在雀魂对局中获得实时切牌与行动建议
-- 立直后获取最优切牌推荐
-- 查看吃碰杠等行动提示与局势分析
+- 在雀魂对局中获得实时出牌建议辅助练习
+- 研究立直麻将 AI 的决策模型与牌效率
+- 用 mock 模式检查 HUD 推荐展示效果
 
 ## 场景标签
 
- · 领域:游戏辅助工具
+`AI 助手` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L34: It is an AI-powered assistant designed for Japanese Mahjong (Riichi Mahjong), aimed at providing real-time situatio
+> L39: - **Ultimate Inference Performance**: Deeply integrate with the high-speed Rust inference engine, providing full-sp
 > L57:  - Real-time hand analysis and AI discard recommendations
-> L63: - 🤖 **AI Models**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a70a92eb9cf1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0f8314428fc4` · [字段定义](../../DATASET.md)*

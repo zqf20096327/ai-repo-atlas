@@ -2,9 +2,9 @@
 
 ⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 组织维护
 
-**多平台 agentic AI 运行框架：Telegram/WhatsApp/Discord/Teams/终端/桌面运行可插拔后端 agent**
+**多平台 agentic AI 守护进程：接入 Telegram/Discord 等前端与可插拔后端**
 
-Talon 是自托管的 Node.js/TypeScript agentic AI harness，将一个 agent 引擎同时接入 Telegram、WhatsApp、Discord、Microsoft Teams、终端以及 Flutter 桌面/移动伴侣应用；后端可插拔（Claude Agent SDK、Kilo、OpenCode、Codex、Antigravity、OpenAI Agents），通过 MCP 提供工具访问。支持热加载插件、SKILL.md 技能、自编写触发器脚本，以及 Heartbeat/Dream 后台 agent 与多日 Goals 持久目标。安装需 git clone + npm install（Bun 1.3+ 或 Node 24+），也提供 Linux/macOS/Windows 独立二进制与 Homebrew。部分后端需各自 CLI 已安装并认证（如 claude、codex）。
+以 TypeScript 源码发布的 daemon（本仓库不含 GUI 客户端），将消息前端（Telegram、WhatsApp、Discord、Teams、Terminal、Native 桥接）与可插拔 agent 后端（Claude Agent SDK、Kilo、OpenCode、Codex、Antigravity、OpenAI Agents、Kimi）组合运行，前端与后端实现统一能力接口、可同时运行多个。通过 MCP 提供消息、媒体、文件系统、cron 等工具访问，支持热重载插件、SKILL.md 技能、持久后台代理（Heartbeat/Dream）、多日目标（Goals）与虚拟文件系统视图。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Talon 是自托管的 Node.js/TypeScript agentic AI harness，将一个 agent �
 
 ## 能力要点
 
-- 6 种前端 + 6 种可插拔后端，按配置切换或并行运行
-- MCP 全量工具访问与热加载插件系统（npm/git/本地源）
-- Heartbeat/Dream 后台 agent 与多日持久 Goals
-- 独立二进制发布（Linux/macOS x64+arm64、Windows x64）附带 SHA256 校验与构建出处验证
+- 多前端可同时运行，每个 chat id 由所属前端应答
+- 后端可插拔，统一 Backend 能力接口，按进程选择
+- 持久后台代理：Heartbeat 定时推进目标并主动发消息，Dream 做记忆整理
+- 插件（npm/git/本地）与技能（含 Anthropic skills 生态）可安装启用
 
 ## 适用场景
 
-- 把同一个 agent 同时挂到 Telegram、WhatsApp、Discord 等多个聊天平台
-- 自托管一个带后台定时任务和长期目标的私人 AI 助手
-- 在桌面/手机伴侣应用中远程使用本地运行的 agent
-- 切换不同后端（Claude SDK、Codex、Kilo 等）复用同一套前端与工具
+- 在 Telegram/Discord/WhatsApp 等聊天平台运行自己的 agent
+- 让 agent 承接多日目标并定时推进、主动汇报
+- 自托管一个可接多种 CLI 后端的 agent 服务器
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Multi-platform agentic AI harness. Runs on **Telegram**, **WhatsApp**, **Discord**, **Microsoft Teams**, the **Term
-> L20: |**Pluggable backend**|Claude Agent SDK, Kilo, OpenCode, Codex, Antigravity, OpenAI Agents — selectable per-process
-> L95: **Dependency rule:** `core/` imports nothing from `frontend/` or `backend/`. Frontends and backends depend on core 
+> L97: **Dependency rule:** `core/` imports nothing from `frontend/` or `backend/`. Frontends and backends depend on core 
+> L22: |**Pluggable backend**|Claude Agent SDK, Kilo, OpenCode, Codex, Antigravity, OpenAI Agents — selectable per-process
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `3b56c8a11965` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `91a2768424e4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/HichTala/draw2) · [官网](https://hichtala.github.io/draw2/) · 个人维护
 
-**在图像/视频中检测识别 Yu-Gi-Oh! 卡牌的目标检测器**
+**在各类图像（尤其对决画面）中检测识别游戏王卡牌的模型工具**
 
-DRAW 2 是一个用于检测并识别 Yu-Gi-Oh! 卡牌的目标检测模型，支持图像、视频与摄像头输入，面向对战直播等场景；可通过 ydk 卡组文件提高识别效果，并以多语言显示卡名。提供 OBS 第三方插件，使直播者无需技术背景即可在直播中实时展示检测到的卡牌；仓库本身面向有编程基础的用户，通过 git clone 后 pip 安装使用。项目采用 AGPL-3.0 许可，模型识别 13k+ 种卡牌。
+DRAW 2 是针对 Yu-Gi-Oh! 卡牌的目标检测器，支持从图片、视频或网络摄像头输入中定位并识别卡牌，可结合牌组 ydk 文件提升识别效果，输出支持多语言卡名显示。通过 pip 从源码安装，以 python -m draw 命令行运行。另提供第三方 OBS 插件，可将检测结果实时叠加到直播或录屏画面中，使用者无需编程技能即可使用插件。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ DRAW 2 是一个用于检测并识别 Yu-Gi-Oh! 卡牌的目标检测模型，�
 
 ## 能力要点
 
-- 检测并识别图像/视频/摄像头中的 Yu-Gi-Oh! 卡牌
-- 提供 OBS 第三方插件，直播中实时展示检测到的卡牌
-- 支持 ydk 卡组文件提升识别效果，卡名支持 EN/FR/IT/DE/PT 五种语言
+- 支持图片、视频、网络摄像头三种输入源的卡牌检测
+- OBS 插件实时显示检测到的卡牌
+- 支持 ydk 牌组文件辅助识别，卡名支持 EN/FR/IT/DE/PT 五种语言
 
 ## 适用场景
 
-- 直播对战中实时展示我方场上卡牌供观众阅读
-- 从录像或截图中批量识别出现的卡牌
-- 在 OBS 中集成卡牌检测叠加显示
+- 在直播或录像中实时叠加显示对决中打出的卡牌
+- 从线下对决的照片或视频中识别卡牌
+- 结合自己的牌组文件提升卡牌识别效果
 
 ## 场景标签
 
@@ -37,7 +37,8 @@ DRAW 2 是一个用于检测并识别 Yu-Gi-Oh! 卡牌的目标检测模型，�
 ## 证据(README 行号)
 
 > L18: DRAW 2 (which stands for **D**etect and **R**ecognize **A** **W**ide range of cards version 2) is an object detecto
-> L19: trained to detect _Yu-Gi-Oh!_ cards in all types of images, and in particular in dueling images.
+> L22: It now includes a plugin for OBS that lets users seamlessly integrate the
+> L66: ```shell
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `f30dd8710669` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3755d1cf9b35` · [字段定义](../../DATASET.md)*

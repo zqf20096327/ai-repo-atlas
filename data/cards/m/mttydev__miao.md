@@ -2,9 +2,9 @@
 
 ⭐ 128 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
 
-**在终端与你协作的开源 AI 编码代理，自带模型选择与成本可见**
+**终端里的开源 AI 编程代理：自选模型、会话持久、成本可见**
 
-用 Rust 与 TypeScript 实现的终端 AI agent：在所选模型上执行写代码、检索、文件管理与任务自动化，提供多 provider 切换、子 agent 会话、持久化会话历史（列出/重开/fork/导出）、任务中途插话排队、按轮次的用量与费用遥测、上下文压缩与预算控制。支持 MCP 服务器、LSP 诊断、HTTP server 与浏览器界面；可嵌入 mtty 终端获得面板状态通知。当前为 pre-1.0，Windows 二进制未签名，自动续跑循环需显式开启。
+miao 是运行在终端的 AI 代理，用用户自选的模型执行写代码、调研、文件管理与任务自动化。核心工程围绕模型之外的部分：上下文效率（Context Epochs、剪枝与压缩）、持久会话（列出/重开/fork/导出）、子代理协作与会话间消息、逐轮用量与成本遥测。长任务通过 opt-in 自主循环与预算（费用/tokens/轮次/时间）控制。支持本地与远程 MCP、LSP、HTTP server 与浏览器 UI。安装脚本支持 macOS/Linux/Windows；Windows 二进制未签名，终端渲染仍在验证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单界面使用多个 provider，会话内切换模型并可为子 agent 配置独立模型与权限
-- 持久化会话：列出、重开、fork 与导出，事件化历史
-- 按轮次 token 用量、估算费用、首 token 时间与 prompt-cache 遥测
-- 本地/远程 MCP 服务器、自定义命令、skills 与插件接入
+- 多 provider 单接口使用，会话内切换模型并按代理配置专属模型
+- 持久会话：重开、fork、导出，事件驱动的历史记录
+- 逐轮用量、成本估算与 prompt-cache 遥测，Context Epochs 保持缓存前缀可复用
+- Rust 加速组件与公开的性能基准
 
 ## 适用场景
 
-- 在终端里让 agent 定位并修复失败的测试，同时追加 API 兼容约束
-- 比较不同模型在同一工程任务下的表现而不更换工具链
-- 长任务中给运行中的 agent 补充需求而不打断当前工作
-- 通过 MCP 与自定义命令把自有工具接进 agent 工作流
+- 在终端里让 AI 代理定位并修复失败的测试
+- 长任务中途追加约束而不打断当前工作
+- 按费用/轮次/时间预算控制自主长任务
+- 与 mtty 组成集成工作区，按面板查看代理状态
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L9: **miao is an open-source AI agent that works with you in the terminal.** Use the models you choose to write code, re
 > L35: Use multiple providers in one interface, switch models within a session, and configure specialist agents with their
+> L157: miao is pre-1.0. The V1 session runtime and its legacy `/session/*` routes have been removed, so every shipped cli
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `1b7215a325b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c49d25053e4a` · [字段定义](../../DATASET.md)*

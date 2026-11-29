@@ -2,9 +2,9 @@
 
 ⭐ 478 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/songshikang0111/awesome-REA-cases) · 个人维护 · 中文 README
 
-**AI 辅助逆向工程案例聚合清单（2924 条）**
+**AI 辅助逆向工程案例策展清单（2,978 例，每日 6 更）**
 
-面向软件/硬件逆向研究者的策展清单，收录 AI 辅助逆向工程项目、实验与思路共 2924 条，覆盖设备互操作、行为保持式应用重建与游戏保存，包含失败案例与作者更正。条目按游戏保存、硬件互操作、应用客户端、算法恢复四类组织，每日更新六次；内容基于作者与项目报告，未独立复现，证据边界逐条记录于案例页。声明为非官方集合，原始整理部分 MIT 许可。
+面向关注 AI 辅助逆向工程（REA）的读者的案例聚合清单，收录 2,978 个项目、实验与想法，覆盖设备互操作、行为保持式应用重建与游戏保存，含失败尝试与作者更正。按游戏保存、硬件互操作、应用客户端、算法恢复四类组织，每 4 小时自动检索更新，每条案例记录来源日期、证据边界与验证状态，案例内容标注是否经独立复现。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 2924 条案例按四大类别组织，含失败尝试与作者更正
-- 每 4 小时自动更新，关键词与分页搜索每日运行六次
-- 每条案例记录来源日期、证据边界与未复现标注
-- REA 通过 CLI 和 MCP 连接编码 agent 与本地逆向工具
+- 2,978 个案例，按 4 个类别组织
+- 每 4 小时自动检索更新，共 6 次/日
+- 每条记录证据边界与作者报告/独立复现状态
+- 提供英文与简体中文双语言
 
 ## 适用场景
 
-- 为游戏保存项目查找 AI 辅助反编译/重建案例
-- 调研 Linux 驱动或设备互操作的 AI 辅助研究路径
-- 参考字节级匹配重建老编译器与 DOS 程序的做法
-- 了解 AI 编码 agent 在安全审计中的应用案例
+- 查找 AI 辅助逆向工程的参考案例与方法
+- 了解设备互操作与游戏保存领域的 AI 应用进展
+- 为逆向工程项目寻找可检验的实验记录
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3: # Awesome REA Cases
 > L9: A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperabi
-> L68: **Unofficial collection.** Original summaries and public links only; no proprietary software, game assets, keys, or
+> L11: # 2978 cases & projects
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9b7bdfe8061c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f96e1731d720` · [字段定义](../../DATASET.md)*

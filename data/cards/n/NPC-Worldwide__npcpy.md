@@ -2,9 +2,9 @@
 
 ⭐ 1,532 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
-**面向研究开发者的多模态 LLM/Agent/知识图谱 Python 构建库**
+**构建多智能体与知识图谱应用的 Python 开发库**
 
-提供面向多模态语言模型、Agent 与知识图谱研发的基础原语：NPC 人设对象、Agent/ToolAgent/CodingAgent、多智能体团队编排（NPCArray、Team）、基于 .npc/.jinx/team.ctx 文件的可执行团队定义、MCP server 集成，以及带唤醒/睡眠/梦境生命周期的知识图谱构建与检索。支持本地运行时（llama.cpp、LM Studio、ollama、omlx）与云端提供商，并暴露 choice/noul/score/predict 决策模型接口。以 Python 库形式通过 PyPI 安装，另含 Flask 服务化与流式/JSON/Pydantic 结构化输出支持。
+npcpy 提供 NPC（人格）、Agent、ToolAgent、CodingAgent、Team 等原语，用于搭建多智能体应用，配套 NPC Context-Agent-Tool 数据层以文件化方式（.npc/.jinx/team.ctx）定义团队与工具，并通过 MCP 服务器接入外部工具。支持本地推理后端（llama.cpp、LM Studio、ollama、omlx）与云服务商调用，附 LLM 直调、类型化决策输出（choice/noul/score）、流式、JSON/Pydantic 结构化输出、图像音频视频生成、知识图谱休眠/做梦生命周期，及 Flask 服务化。定位为研究与开发用途的库，pip 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多智能体编排：Team、NPCArray 并行执行、多 Agent 辩论与迭代精炼
-- .npc/.jinx/team.ctx 文件定义可直接执行的团队与技能（Skills）
-- 知识图谱带 wake/sleep/dream 生命周期与混合检索
-- 本地（ollama/llama.cpp/LM Studio/omlx）与云提供商统一调用接口
+- NPC/Agent/Team 抽象与 .npc/.jinx/.ctx 文件化团队定义
+- 类型化决策模块返回 choice/noul/score 与概率置信度
+- 支持 llama.cpp、LM Studio、ollama、omlx 本地后端与云服务商
+- MCP 服务器集成与知识图谱 sleep/dream 生命周期
 
 ## 适用场景
 
-- 构建多 Agent 团队处理分析、检索与报告生成任务
-- 用 MCP server 为 NPC 团队接入外部工具
-- 从文本构建可演化的知识图谱并做结构化记忆抽取
-- 快速对接本地 Ollama 模型做 LLM 调用与代码生成实验
+- 搭建多智能体协作团队并编排任务
+- 通过 ollama 本地模型做无 API key 的 LLM 调用与决策判定
+- 为团队挂载自定义工具与 MCP 服务器扩展能力
+- 用 Pydantic/JSON schema 获取结构化模型输出
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `知识图谱` · 领域:Agent 开发
+`多智能体` `知识图谱` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
-> L115: ### Agent with tools
-> L421: Build, evolve, and search knowledge graphs from text. The KG grows through waking (assimilation), sleeping (consol
+> L132: The `Agent` class in `npcpy` comes with a set of default tools (sh, python, edit_file, web_search, etc.)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ba691a3a1f6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `695b4e53210d` · [字段定义](../../DATASET.md)*

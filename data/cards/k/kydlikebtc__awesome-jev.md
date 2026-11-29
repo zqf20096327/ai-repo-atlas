@@ -1,10 +1,10 @@
 # kydlikebtc/awesome-jev
 
-⭐ 605 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
+⭐ 605 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护
 
-**TypeSafe AI 决策模型 Jev 的发布看板与案例目录**
+**Jev 决策模型生态的发布板与案例目录：供开发者发现与发布**
 
-该仓库是一个发布看板叠加公开案例目录：制作者每周提交基于 Jev 决策模型构建的产品，社区在 Discussions 中投票排名；目录（Jev Decision Atlas）按决策模式组织公共 Jev 使用示例，记录调用点引用、来源与免责声明，并提供 JSON 数据与 MCP 工具（launch_board、top_launches）。仓库声明与 TypeSafe AI 无隶属关系，排名是票数统计而非运行或性能背书，运行时与性能不可独立验证。
+面向 TypeSafe AI 决策模型 Jev 的第三方聚合仓库：维护每周发布板，制作者提交基于 Jev 构建的产品并经 Discussions 投票排序；另有按决策模式组织的公开案例索引，每行记录来源、调用点引用与局限说明。计数描述保存的记录而非当前链接可用性；运行时与性能不做独立验证。提供 JSON 数据、MCP 服务器工具与自托管发布板方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 1,357 个基于 Jev 的产品与 1,475 条调用点引用记录
-- 按决策模式组织的 Jev Decision Atlas 目录
-- 每周发布看板：投票计数与调用点阅读证据分列显示
-- 提供 JSON 数据与 MCP 工具 launch_board / top_launches
+- 每周发布板：周四前提交、周一至周日投票、次周一公布排名
+- Jev Decision Atlas：按决策模式组织的公开案例索引，每行附来源与调用点引用
+- 提供 JSON 数据与 MCP 服务器工具（launch_board、top_launches）
+- README 内嵌自动更新的产品徽章
 
 ## 适用场景
 
-- 提交自己基于 Jev 构建的产品参加每周发布
-- 按决策模式查找使用 Jev 的公开示例
-- 为 agent 提供看板 JSON 与 MCP 工具接口
+- 为自己基于 Jev 构建的产品提交每周发布
+- 按决策模式查找 Jev 的公开使用案例与调用点证据
+- 为 agent 获取发布板数据的 JSON/MCP 接口
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3:  awesome-jev — Jev Launches: 1,370 products built on Jev by 1,194 makers, with 1,490 call-site citation records. Cou
 > L170: - **This repo** is a launch board over a catalogue. The board above: products built on Jev, launched by their make
-> L173: > [!NOTE]
-> L3:  awesome-jev — Jev Launches: 1,357 products built on Jev by 1,182 makers, with 1,475 call-site citation records. Cou
+> L174: > Not the product, not an SDK, not affiliated with TypeSafe AI, and not a recommendation. Inclusion is a source re
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a517fa99a816` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fe321ad1139b` · [字段定义](../../DATASET.md)*

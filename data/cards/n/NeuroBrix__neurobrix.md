@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 组织维护
 
-**多模态模型推理引擎：一种容器格式运行语言/语音/图像/视频模型**
+**统一引擎在本地 GPU/CPU 上运行语言、语音、图像、视频模型**
 
-面向希望在自有 GPU/CPU 上运行已发布模型的开发者的开源推理引擎。模型以 .nbx 容器分发（含计算图、权重、拓扑与运行时默认值），同一运行时通过少量通用执行流程（自回归解码、迭代去噪、编码器-解码器等）运行 LLM、视觉语言、语音识别/合成、图像/视频生成与超分模型。提供 PyTorch（ATen/cuDNN/cuBLAS）与自研 Triton 两条计算分支；硬件放置由引擎根据设备与内存自动规划，可多卡、显存流式与主机内存卸载。当前 0.5.4 支持 NVIDIA GPU（Linux/CUDA）与 x86-64 CPU，Apple Silicon 计划 0.5.5，AMD/Windows 未支持。通过 pip 安装，模型从 NeuroBrix Hub 下载。
+本地模型推理引擎与容器格式：模型以 `.nbx` 容器（计算图、权重、连接方式、运行时默认值）从 hub 导入，由同一引擎通过通用执行流运行语言、语音识别、语音合成、图像与视频扩散等 49 个模型。提供两条计算分支：默认 PyTorch（ATen/cuDNN/cuBLAS）与免 PyTorch 的 Triton 引擎（nbxtensor）。引擎根据硬件画像自动规划组件放置（单卡/多卡/流式/主机卸载），放不下的请求报错并给出数字。支持 serve 常驻守护、多轮 chat、KV 会话缓存，以及 OpenAI 兼容 HTTP API。需要 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- 单一 .nbx 容器格式与 CLI 覆盖 10 类模型（LLM/VLM/STT/TTS/图像与视频生成/超分等）
-- PyTorch 与 Triton 两条独立计算分支可互相对照验证
-- 放置由引擎自动规划：多卡、显存流式、主机内存卸载，--explain-plan 可查看计划
-- 请求无法容纳时明确报错给出所需/可用资源数字，而非静默降级
+- 一个引擎和一个 .nbx 容器格式运行 49 个多模态模型
+- 两条独立计算分支：PyTorch 引擎与免 PyTorch 的 Triton 引擎（nbxtensor）
+- 根据硬件画像自动计算放置计划，--explain-plan 可打印
+- serve --http 提供 OpenAI 兼容 API，非回环地址需 --api-key-file
 
 ## 适用场景
 
-- 在自有 NVIDIA GPU 或 CPU 上本地运行 LLM、语音与视频生成等各类模型，免去逐模型管线维护
-- 跨多个模型家族统一用一套命令行工具做推理与服务
-- 通过双计算分支交叉验证推理结果
+- 在没有云 API 的本地 GPU 上运行语言/语音/图像模型
+- 多模态模型统一管理，避免每个模型一套 pipeline
+- 通过 OpenAI 兼容接口把本地模型接入现有应用
+- 在装不下模型的机器上得到明确拒绝并附资源数字而非静默降级
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: NeuroBrix is an open-source inference engine that runs AI models (language models,
-> L6: It is for developers who want to run these models on their own GPUs or CPUs without
-> L33: - **Two independent compute branches over the same container.** The default branch runs
+> L6:  Language, speech, image and video models from one engine and one container format.
+> L69: - **Two independent compute branches over the same container.** The default branch runs
+> L74: - **Placement is computed, not configured.** NeuroBrix reads the machine's devices and
+> L228: `neurobrix serve --http` opens an HTTP server that speaks the OpenAI API on the same daemon: the same loaded model
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `72afef5ce4d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0290ec40e34c` · [字段定义](../../DATASET.md)*

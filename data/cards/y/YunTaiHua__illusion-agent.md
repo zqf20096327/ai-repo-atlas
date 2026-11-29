@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/YunTaiHua/illusion-agent) · [官网](https://github.com/YunTaiHua/illusion-agent/releases/latest) · 个人维护 · 中文 README
 
-**跨终端与浏览器的多模型开源 AI agent 平台**
+**面向终端与浏览器用户的多模型 AI agent 平台**
 
-开源 AI agent 平台，整合多供应商 LLM 网关（Anthropic、OpenAI、Copilot、Codex 及兼容端点）、中英双语 CLI 与 Web UI、插件/技能/MCP/Hooks 扩展生态。内置专用子代理、上下文压缩、cron 定时任务、可驱动的浏览器、权限控制，并可通过飞书/微信/QQ 渠道运行。提供 pip 安装与捆绑运行时的桌面版安装器（Windows/macOS/Linux），源码安装需 Node.js 18+，MIT 许可。
+开源 AI agent 平台，统一多提供商 LLM 网关、中英双语 CLI、浏览器 Web UI 与扩展生态，支持 Windows/macOS/Linux。内置通用/探索/验证等子 agent、MCP 动态工具扩展、双模式上下文压缩、权限控制、可驱动的内置浏览器，以及覆盖飞书、微信、QQ 的定时无人值守任务。支持 pip 安装，另提供捆绑 Python/Node.js 运行时的 Electron 桌面安装包，应用内自动更新。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 多供应商 LLM 网关（Anthropic/OpenAI/Copilot/Codex 及兼容端点）
-- 双语 CLI 与 Web UI 双一等界面，共享同一后端与会话
-- 插件/技能/MCP/Hooks 扩展体系与 cron 定时自动化
+- 多提供商 LLM 网关：Anthropic、OpenAI、Copilot 及任意兼容端点
+- MCP 服务器、插件、hooks、skills 组成的扩展体系
+- 内置可驱动浏览器（桌面实时视图/Web 截图流、ARIA 快照）
 - 桌面版捆绑 Python 3.12 与 Node.js 24，零环境配置
 
 ## 适用场景
 
-- 在终端或浏览器中用同一 agent 处理项目分析与自动化任务
-- 通过飞书/微信/QQ 渠道运行无人值守的定时 agent 任务
-- 按需接入不同 LLM 供应商并管理权限与上下文压缩
+- 在终端或浏览器中与多个模型提供商的 agent 对话协作
+- 通过 cron 调度器在飞书/微信/QQ 渠道无人值守运行任务
+- 让 agent 操作浏览器完成网页交互与信息采集
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `浏览器自动化` · 领域:Agent 开发
+`编码 Agent` `AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: IllusionAgent is an open-source AI agent platform. It unifies a multi-provider
+> L12: LLM gateway, a bilingual (Chinese/English) CLI, a browser-based Web UI, and
 > L27: - 🤖 **Multi AI Provider Support** - Anthropic, OpenAI, Copilot, Codex, and any compatible endpoint
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cfd8d3ed3040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `de2056628816` · [字段定义](../../DATASET.md)*

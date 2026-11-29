@@ -2,9 +2,9 @@
 
 ⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
 
-**自托管持久记忆 MCP 服务器与 AI 编码工作台**
+**本地持久记忆 MCP 服务器与自托管 AI 编码工作区**
 
-开源的本地优先持久记忆层与自托管 AI 工作区：以 MCP 服务器（stdio）形式为 Claude Code、Codex、OpenCode、Cursor 等提供 remember/recall 等记忆工具，数据存于单个本地 SQLite 文件，无账号无云服务。附带本地 Web 界面 Neural Interface（端口 3344），提供 3D 记忆地图、多编码 agent 并排面板、任务模板与定时自动化、浏览器工具及 WhatsApp 接入。语义检索依赖本地运行 embedding 模型，需 Node.js 22.19+；不含模型访问，各编码工具使用用户自己的账号。
+以 npm 包分发的自托管工具：核心是一个 MCP 服务器，将 AI 编码工具的会话记忆存入本地单个 SQLite 文件，支持关键词与语义检索、修订历史、回收站与校验备份；附带 Neural Interface 本地 Web 界面（端口 3344），提供 3D 记忆地图、终端、文件浏览器、任务自动化与浏览器工具。可一键连接 Claude Code、Codex CLI、Gemini CLI、OpenCode，并通过配置片段接入任意 MCP 客户端；SynaBun Assistant 负责规划任务并分发给各编码 agent。不包含模型访问，需用户自备编码工具账号；无登录机制，需自行保护端口。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 服务器提供 remember/recall/reflect/forget 等记忆工具，任意 MCP 客户端可用
-- 记忆存储于本地单个 SQLite 文件，embedding 模型本地运行
-- Neural Interface 提供 3D 记忆地图与 Claude Code/Codex/OpenCode 并排面板
-- SynaBun Assistant 可规划任务并分派给 worker，支持任务模板与定时运行
+- 记忆存于本地单个 SQLite 文件，无账号、无云服务、无 API key
+- MCP 服务器提供 remember/recall/reflect/forget/restore 等记忆工具，任意 MCP 客户端可用
+- Neural Interface 提供 3D 记忆地图与编码 agent 侧边面板
+- 可选嵌入模型下载实现语义检索，未下载时退化为关键词检索
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码工具跨会话、跨项目共享记忆
-- 在本地界面查看、搜索、编辑各 agent 记住了什么
-- 在一个工作台并排运行多个编码 agent 并共用记忆
-- 把重复任务保存为模板按计划自动执行
+- 让 Claude Code/Codex 等编码工具跨会话保留项目上下文
+- 集中查看、编辑、删除 AI 工具记住的内容
+- 用 Assistant 规划任务并分发给多个编码 agent 并行执行
+- 在本地以模板和定时任务自动化重复工作
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **SynaBun is an open-source, self-hosted AI workspace and persistent memory MCP server: SynaBun Assistant coordinat
+> L22: `synabun` starts the app. `synabun mcp` is the MCP server on stdio, for any MCP client:
 > L86: - **An MCP server.** It gives your AI tool the memory tools: `remember`, `recall`, `reflect`, `forget`, `restore` a
-> L33: It connects to Claude Code, Codex CLI, Gemini CLI and OpenCode with one switch each, and to Cursor, Windsurf or any
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7b24f4073523` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aeb0bf26cbc9` · [字段定义](../../DATASET.md)*

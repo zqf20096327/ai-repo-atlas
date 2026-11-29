@@ -2,15 +2,15 @@
 
 ⭐ 76 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
-**面向 AI 编程 agent 的 Java/Web 开发规范与技能集（SKILLS.md/AGENTS.md）**
+**为 Java/Web 项目的编码代理安装开发约定技能包的向导**
 
-由 Adam Bien 维护的 Spec-Driven BCE 规范仓库，提供一套可安装到 Claude、Copilot、Kiro、Goose 等 agent 技能目录的 SKILLS.md 约定，覆盖 Java 25 CLI、MicroProfile 服务端、AWS CDK、无依赖静态 Web 开发及遗留系统迁移。技能按六层（语言/语义/架构/技术/习语/判断）组合，每个技能固定一组决策。安装方式为运行 installSkills 脚本（需 JDK 25 交互式终端）或下载预打包 zip 解压。
+提供面向现代 Java 25（CLI、MicroProfile 服务、AWS CDK IaC）与无依赖静态 Web 开发的开发约定，以 SKILLS.md/AGENTS.md 技能包形式发布。`airails` 向导一次性下载并安装技能包到 claude/vibe/kiro/copilot/codex/goose 等代理的技能目录，支持全局或项目级安装、技能分层组合（语言/语义/架构/技术/惯用/判断六层），并含 sbce 规约驱动工作流与迁移技能。安装需 JDK 25+，无 JDK 时可下载预打包 zip。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 技能分六层组合，每层固定一组开发决策
-- 支持安装到 claude/vibe/kiro/copilot/codex/goose/agents 等技能目录
-- 覆盖 Java 25 CLI、MicroProfile、AWS CDK、静态 Web 与遗留系统迁移
-- 提供预打包 zip，无 JDK/git 也可安装
+- 支持 claude、copilot、codex、goose 等 6 种代理的技能目录安装
+- 技能按六层组合（语言/语义/架构/技术/惯用/判断），低层不与高层冲突
+- 提供 java-server、web、migrations、fullstack 等 bundle 按栈分发
+- 含 python-to-java、java-distiller 等代码迁移与重构技能
 
 ## 适用场景
 
-- 为我的 AI 编程 agent 注入 Java/Web 项目开发规范
-- 按 Spec-Driven BCE 流程将功能拆解为能力规格并收敛代码
-- 将遗留企业 Java/Web 系统迁移到现代技术栈
+- 给团队的开发代理统一安装 Java/Web 编码约定
+- 遗留系统迁移时用 migration 技能恢复领域词汇并重构
+- 用 sbce 规约驱动工作流从能力规约收敛代码
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Home of Spec-Driven BCE (**sbce.space**) — development conventions, SKILLS.md, and AGENTS.md for building modern Jav
-> L23: The installer finds all skills and prompts before copying to each supported agent directory (`~/.claude/skills`, `~
+> L7: The `airails` wizard selects, downloads, and installs released skill bundles in one shot — globally into the home di
+> L18: `-list` lists the released bundles, `-help` the options; values take either form, `-project .` or `-project:.`. The
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `19c59d477977` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `acbc6c2fe6a7` · [字段定义](../../DATASET.md)*

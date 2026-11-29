@@ -2,43 +2,44 @@
 
 ⭐ 79 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/asigatchov/fast-volleyball-tracking-inference) · 个人维护
 
-**CPU 实时排球检测追踪管线，自动生成 9:16 竖屏集锦**
+**排球球体检测与追踪推理管线，CPU 实时输出坐标与集锦视频**
 
-基于 ONNX/OpenVINO 模型的排球球体检测与追踪流水线，在 Intel i5-10400F CPU 上进行推理，提供四个步骤：球体检测输出 ball.csv、轨迹计算与回合提取、回合视频合成/切分、以球轨迹为中心生成竖屏 reels。另含场地感知变体（结合球员检测识别触球与回合）、OpenVINO 运行时与球员+球联合检测脚本，并附模型 F1/Precision/Recall/CPU FPS 基准表（最高 1140 FPS）。通过 git clone 与 uv sync 安装。
+一条排球视频处理管线：ONNX 模型检测球体坐标写入 CSV，随后计算回合轨迹、合成或拆分回合片段，并生成以球轨迹为中心的 9:16 竖屏集锦；另提供带球场感知的变体，结合球员检测识别触球动作并区分回合与发球交接。默认 CPU 运行（OpenVINO/onnxruntime），附 GPU Docker 镜像；提供多个 ONNX 模型及其在 Intel i5-10400F 上的 F1/Precision/Recall/CPU FPS 基准表与复现脚本。安装依赖 uv（git clone + uv sync），MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 许可风险 | `none` | NOASSERTION |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 球体检测输出 CSV 坐标与可选视频可视化
-- 球场感知变体结合球员检测识别触球动作与回合边界
-- OpenVINO 运行时支持 CPU/GPU/AUTO 设备选择与球员+球+头部联合检测
-- 四个模型附带 F1/精确率/召回率与 CPU FPS 基准及复现脚本
+- 四步管线：检测→轨迹计算→片段处理→竖屏集锦生成
+- CPU 上的 ONNX/OpenVINO 推理，附多模型基准表（F1/CPU FPS）
+- 球场感知变体：识别触球技术并区分回合与发球交接
+- 交互式回合复核工具 show_rally 与 GPU Docker Compose 路径
 
 ## 适用场景
 
-- 从比赛录像中提取排球回合并自动生成竖屏集锦视频
-- 获取逐帧球体坐标数据用于运动分析
-- 复现和评测不同检测模型在 CPU 上的速度与精度
+- 从排球比赛视频批量提取球坐标 CSV 做运动分析
+- 自动剪辑以球轨迹为中心的竖屏比赛集锦
+- 计算机视觉研究中的检测/追踪基准复现
 
 ## 场景标签
 
-`目标检测` `图像视频处理` · 领域:感知与多模态
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7: High-speed pipeline for volleyball ball detection, rally extraction, and automatic generation of 9:16 reels.
 > L12: 1. `src/inference_onnx_seq_gray_v2.py` -> detects ball and writes `ball.csv` (and optional `predict.mp4`).
+> L171: - runtime: OpenVINO on CPU (Intel Core i5-10400F, 12 threads)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6345f0490d8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `283108e24e20` · [字段定义](../../DATASET.md)*

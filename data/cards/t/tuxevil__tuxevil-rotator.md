@@ -1,10 +1,10 @@
 # tuxevil/tuxevil-rotator
 
-⭐ 85 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 组织维护
+⭐ 85 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**多提供商多账号的 LLM 代理轮换网关，带配额路由**
+**面向非技术用户的多供应商多账号 LLM 本地代理网关**
 
-OpenAI 兼容的本地 API 网关：聚合 Google Antigravity、Ollama Cloud、OpenAI Codex、OpenCode Zen 等免费层 LLM 提供商，实现多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计，并通过 /dashboard 提供 WebUI 管理。面向开发者和 AI agent 用户，提供 agent 自动安装提示文件。README 多处警告多账号轮换可能触发服务商封号，属非官方工具。
+OpenAI 兼容的本地网关，将 Google Antigravity、Ollama Cloud、OpenAI Codex、OpenCode Zen 等免费额度供应商的多账号凭证统一到单一本地端点，提供多账号负载均衡、按模型配额路由、账号健康评分、Virtual Key 访问控制与成本审计。非技术用户可让 AI agent 依照 docs/agent-install-prompt.md 完成安装、登录、后台服务与接线。README 明确警告多账号轮换可能触发供应商条款执行、导致账号受限或封禁。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 兼容的本地 API 网关：聚合 Google Antigravity、Ollama Cloud、O
 
 ## 能力要点
 
-- 多账号负载均衡与按模型配额路由
-- OpenAI/Anthropic/Gemini 兼容路由层
-- 账号健康评分与 Virtual Keys 访问控制
-- Preact WebUI 仪表盘：路由健康、请求历史、用量分析
+- 多账号负载均衡与按模型配额路由，单账号亦可使用
+- OpenAI/Anthropic Messages 兼容路由，支持 Gemini 图像输出与音频转录
+- Virtual Key 访问控制、请求历史与成本审计仪表盘
+- 提供 agent 自动安装提示文档与旧镜像迁移指南
 
 ## 适用场景
 
-- 把多个免费层 LLM 账号聚合为一个本地端点供 agent 使用
-- 在账号间自动轮换以规避单账号配额上限
-- 对代理流量做成本审计与用量分析
+- 聚合多个免费额度账号供本地编码 agent 调用
+- 按配额与账号健康自动切换模型与账号
+- 通过仪表盘审计 token 用量与成本
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ccf9ba5239e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `59b366af296f` · [字段定义](../../DATASET.md)*

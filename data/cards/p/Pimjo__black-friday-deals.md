@@ -2,9 +2,9 @@
 
 ⭐ 83 · 推送 2026-11-27 · [GitHub](https://github.com/Pimjo/black-friday-deals) · [官网](https://pimjo.com/black-friday-cyber-monday-deal) · 个人维护
 
-**面向开发者与设计师的黑五促销清单：161+ 条工具折扣**
+**面向开发者与设计师的 2026 黑五 AI/SaaS 折扣清单**
 
-由社区与厂商提交、经审核后发布的 Black Friday/Cyber Monday 2026 折扣聚合清单，收录 161+ 条交易，按 AI 工具、UI 套件与模板、开发工具与 SaaS、设计与图标、托管、营销 SEO、效率应用、书籍课程、NoCode 等类别组织。每条包含产品描述、折扣详情、优惠码与有效期；使用者通过产品链接结账时输入优惠码兑换。覆盖对象多为商业 SaaS 与付费产品，非本仓库自身安装的软件。
+一份由社区与厂商提交、经审核后发布的黑色星期五与网络星期一折扣聚合清单，收录 382+ 条优惠，按 AI 工具、UI 套件与模板、开发与 SaaS 工具、设计与图标、托管、营销 SEO、效率应用、书籍课程、NoCode 等分类组织，每条含折扣码、生效日期与结算方式说明。README 以表格形式列出产品描述与优惠详情，属于纯目录型资源，不含可安装代码。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 161+ 条经审核的折扣条目，含优惠码与有效期
-- 按 AI 工具、UI 模板、Dev Tools 等 11+ 类别组织
-- 支持厂商与社区通过提交方式收录新交易
+- 收录 382+ 条提交并经审核的折扣条目
+- 按 AI 工具、UI 套件、开发工具、托管等 11 个类别组织
+- 每条目列出折扣码、折扣幅度与有效期
+- 覆盖 SaaS、桌面应用、API 服务与一次性买断产品
 
 ## 适用场景
 
-- 黑五期间集中查找 AI 工具与 SaaS 的优惠码
-- 比较开发者与设计师资源的折扣力度和有效期
-- 产品厂商提交自己的促销活动获得曝光
+- 黑五期间查找 AI 工具和 SaaS 的折扣码
+- 开发者为设计资源（UI 套件、图标库）找优惠
+- 对比多款同类 AI 产品的折扣力度与有效期
 
 ## 场景标签
 
@@ -36,10 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Best Black Friday Deals 2026 - AI Tools, SaaS, Apps, Developer-Designer Tools and More
+> L3: The ultimate **Black Friday** and **Cyber Monday 2026** deals list for **AI tools, SaaS products, apps, and develope
 > L5: Deals are **submitted by makers and the community and reviewed** before they go live, with the coupon code and dates
-> L7: > **Total Deals Count**: 161+ · Have a deal? Add it here
-> L9: **Jump to:** 🤖 AI Tools · 🎨 UI Kits & Templates · 🛠️ Dev Tools & SaaS · 🖋️ Design & Icons · 🌐 Hosting · 📈 Marketing 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `a467a3a69ba9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `927d709e4432` · [字段定义](../../DATASET.md)*

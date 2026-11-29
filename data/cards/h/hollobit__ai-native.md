@@ -2,9 +2,9 @@
 
 ⭐ 83 · HTML · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/hollobit/ai-native) · 个人维护
 
-**韩文电子书《AI 原生手册 2026》：以电力比喻讲解 AI 原生时代**
+**面向企业与个人读者的韩文 AI 原生时代开放电子书（445 页）**
 
-作者 전종홍（全钟洪）撰写的 415 页韩文书籍，以『电力—智能』类比阐述 AI 原生时代：将基础模型比作发电厂、MCP/A2A 比作输电网、AI 代理比作家电，并讨论企业与国家的应对布局。以 PDF 与 EPUB 格式通过 GitHub Pages 分发，新版本发布后由 GitHub Actions 自动部署，定位为持续修订的活文档。采用 CC BY-NC-ND 4.0 许可，禁止商用与二次创作，商业用途需另行联系作者。
+作者전종홍以电力系统类比阐述 AI 原生时代：把基础模型视为发电厂、MCP/A2A 协议视为电网、AI Agent 视为家电，讨论企业与国家的部署策略。全书 7 部 89 篇，以 PDF（445 页）与 EPUB 格式通过 GitHub Pages 分发，采用 CC BY-NC-ND 4.0 许可（禁止商用与二次创作）。定位为持续更新的 living document，通过 GitHub Release 迭代版本并由 Actions 自动部署，自 v1.0 起已发布 18 个版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 415 页 PDF 与 EPUB 电子书，经 GitHub Pages 分发
-- 以电力系统类比（发电厂/输电网/家电）讲解 AI 技术栈
-- living document 模式，记录版本修订历史
-- CC BY-NC-ND 4.0 许可，含韩英许可条款说明
+- PDF（445 页）与 EPUB 双格式开放下载
+- CC BY-NC-ND 4.0 许可，可自由非商业复制传播
+- 以'智能电网'类比组织全书 7 部 89 篇结构
+- living document 模式持续修订，GitHub Actions 自动部署最新版
 
 ## 适用场景
 
-- 系统性了解 AI 原生时代的组织与国家战略
-- 在电子书设备上离线阅读 AI 主题内容
-- 追踪作者持续修订的最新版本
+- 想系统了解 AI 原生时代企业与国家布局思路的读者
+- 需要一份可离线阅读的韩文 AI 通识电子书
+- 关注 MCP/A2A 协议与 Agent 生态的非技术读者
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # 지능을 전기처럼 쓰는 시대 — AI 네이티브 핸드북 2026
 > L15: 석탄이 증기를, 석유가 전기를 불러왔듯 이제 전기는 지능이 됩니다. 이 책은 파운데이션 모델을 발전소로, MCP·A2A를 송전망으로, AI 에이전트를 가전제품으로 보는 하나의 비유로 AI 네이티브 시대를 풀
-> L21: |PDF (415쪽, 브라우저에서 바로 열림)|hollobit.github.io/ai-native/book.pdf|
+> L27: ## 내려받기
+> L31: |PDF (445쪽, 브라우저에서 바로 열림)|hollobit.github.io/ai-native/book.pdf|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `bd63046f202b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `897f1506c90b` · [字段定义](../../DATASET.md)*

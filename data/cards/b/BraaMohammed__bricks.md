@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
 
-**本地自托管的 Clay.com 替代表格：数据 enrichment 与外联自动化**
+**本地运行的开源 Clay 替代品：表格化线索富集与外联自动化**
 
-以数据表格为核心的本地运行工具，每列可编程为 AI prompt、自主网络搜索 agent、Puppeteer 脚本或 JavaScript 公式。内置双 agent 外联循环（writer 起草、prospect 扮演目标客户审阅直至通过）、邮箱模式生成与多级验证 API 级联、本地 Puppeteer 隐身浏览器池。后端提供 OpenAI 兼容网关 /api/ai/v1，跨 6 个免费档推理服务商做瀑布式 failover。需 Node.js 18+，前端已托管、后端需本地运行，并需修改浏览器本地网络设置。
+自托管的表格式数据富集与外联工具，前端已部署、后端 API 在本机运行：每列可配置自主网页研究 agent、AI 邮箱查找（多验证 API 瀑布）、双 agent 外联迭代写作（writer/prospect 循环审稿）、Puppeteer 隐身抓取或 JavaScript 公式。后端内置 OpenAI 兼容网关，跨 6 个免费档推理服务商自动 failover；支持自带 API key 或经 Ollama 运行本地模型。安装需 Node 18+ 与 npm 克隆启动后端，Chromium 浏览器需手动放行本地网络访问。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 列级可编程：AI prompt、搜索 agent、Puppeteer 脚本、JS 公式
-- writer/prospect 双 agent 循环生成外联文案
-- OpenAI 兼容网关跨 6 个免费档服务商自动 failover
-- Puppeteer 隐身浏览器池与网络层屏蔽 30+ 追踪域名
+- 列级配置：AI 提示、搜索 agent、Puppeteer 脚本、JS 公式
+- OpenAI 兼容网关 /api/ai/v1 跨 6 个免费档服务商瀑布 failover
+- 双 agent 外联系统：writer 写作、prospect 扮演线索角色审稿直至通过
+- 邮箱查找走 Hunter→MillionVerifier→QuickEmailVerification 验证瀑布
 
 ## 适用场景
 
-- 上传 CSV 批量做公司/线索数据 enrichment
-- 无第三方邮件工具时查找并验证线索邮箱
-- 生成经 persona 压测的外联消息
+- 上传 CSV 给公司列批量补全最新融资信息
+- 为销售线索批量查找并验证可送达邮箱
+- 在发送前用扮演式 agent 压测冷外联话术
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` `AI 写作` `模型网关` · 领域:Agent 开发
+`浏览器自动化` `网页抓取` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: > Bricks is the open-source Clay alternative for lead enrichment and outreach automation, running entirely on your o
 > L9: Bricks runs the same workflows — web scraping, AI agents, browser automation, data synthesis — entirely on your own 
 > L16: Bricks spins up a search agent that creates queries, hits the `/api/search` and `/api/reader` backend endpoints, re
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `6e4bfbcbef49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6d5186f7daab` · [字段定义](../../DATASET.md)*

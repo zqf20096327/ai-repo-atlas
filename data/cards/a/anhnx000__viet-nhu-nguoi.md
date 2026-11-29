@@ -1,16 +1,16 @@
 # anhnx000/viet-nhu-nguoi
 
-⭐ 82 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/anhnx000/viet-nhu-nguoi) · [官网](https://github.com/anhnx000/viet-nhu-nguoi#readme) · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/anhnx000/viet-nhu-nguoi) · [官网](https://github.com/anhnx000/viet-nhu-nguoi#readme) · 个人维护
 
-**让 AI 用越南语自然人行文写作的 agent 技能包**
+**让 AI 写出自然越南语文案的 Claude Code/Codex/Cursor 技能**
 
-面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 的 SKILL.md 格式技能：约束 AI 写越南语时去除翻译腔、公文体与套话，保持称谓角色与真实数据，用于邮件、幻灯片、长文与聊天回复。附带基于 Python 标准库的检测脚本 scan.py，对 .md/.txt/.pptx 按 0-100 分清点 AI 文风特征并输出行号；check_facts.py 比对修改前后的数据、日期、链接差异。安装支持助手代装、npx、git clone 与手动复制，不支持 Claude/ChatGPT 网页版。
+一个面向编码代理的越南语人味化（humanizer）技能包，通过 SKILL.md 指令安装在 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 中，让 AI 撰写/改写越南语邮件、消息、长文与 .pptx 幻灯片时去除 AI 腔：调整称谓与语气、保留姓名、数字、日期与否定词，并附带 scan.py 扫描脚本与 76 题的 Vietnamese Humanizer Benchmark，可在本机用 claude -p 或 codex exec 复现评分。MIT 许可，要求副本保留署名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md 技能形式，供 Claude Code/Codex/Cursor 等 agent 框架加载
-- scan.py 按 0-100 分检测 AI 文风特征，支持 .md/.txt/.pptx 与 CI 退出码
-- check_facts.py 比对原稿与改稿的数字、日期、链接增删
-- 脚本仅用 Python 标准库，不联网、不收集数据
+- 改写 AI 腔越南语文本，保留姓名、数字、日期与否定
+- 可直接编辑 .pptx 的标题、要点与演讲备注
+- 附 76 题基准与 scan.py 检测脚本，仅用 Python 标准库
+- 支持 Claude Code 插件市场、git clone、npx skills 多种安装方式
 
 ## 适用场景
 
-- 让 AI 代写的邮件、汇报幻灯片读起来像自己写的
-- 投稿或发文件前检测文本中的 AI 文风痕迹
-- CI/pre-commit 中用分数阈值拦截模板化文案
+- 写或改写要发给领导/客户的越南语邮件，去掉 AI 腔
+- 修改 PPTX 报告标题和要点使其像人写的
+- 用扫描脚本逐行指出文本中的 AI 痕迹
+- 在本机复现基准评测对比有无技能的效果
 
 ## 场景标签
 
-`AI 写作` `提示工程` · 领域:Agent 开发
+`AI 写作` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Skill cho Claude Code, Codex, Cursor: nhờ AI viết tiếng Việt mà đọc lên vẫn ra giọng mình. Bỏ câu sáo, xưng hô đúng 
-> L169: Hai script chỉ dùng thư viện chuẩn của Python. `scan.py` chấm file `.md`, `.txt`, `.pptx`:
+> L144: Repo kèm một bộ đề để đo trợ lý AI viết tiếng Việt theo hai ý: bài viết ra có đọc như người Việt viết không, và tê
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `930fd92fbd52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6dadd334f275` · [字段定义](../../DATASET.md)*

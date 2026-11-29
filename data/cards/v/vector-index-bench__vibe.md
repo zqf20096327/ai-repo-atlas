@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
-**向量索引（ANN 检索）算法的可扩展基准测试框架**
+**面向研究者的嵌入向量 ANN 搜索算法基准框架**
 
-面向近似最近邻搜索（ANN）算法的基准测试套件：在多个现代嵌入数据集（文本、图像、文到图、多向量、注意力向量，覆盖分布内/分布外设定）上对 HNSW、Faiss IVF、ScaNN、DiskANN 等 30 种向量索引算法实现进行评测，支持 8 位整数量化与二进制数据集、GPU 算法、Slurm/NUMA 的 HPC 环境。评测基于 Apptainer/Singularity 容器运行，提供 run.py、绘图与数据集重建脚本；官方结果发布于配套网站。明确声明不评测向量数据库或云服务。
+使用现代嵌入数据集对近似最近邻搜索算法进行基准评测的可扩展框架，覆盖 30 余种算法实现，区分分布内与分布外数据集，支持 8 位整数与二进制量化数据集。评测在单核 CPU 与 NVIDIA GPU 上运行，通过 Apptainer/Singularity 容器构建各算法镜像，支持 Slurm 与 NUMA 的 HPC 环境。结果发布于项目网站，评测方法发表于 DMLR 期刊。明确不评测向量数据库或云服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 30 种向量搜索算法实现进行算法级对比
-- 11 个分布内 + 8 个分布外嵌入数据集，另有 5 个弃用数据集仍可访问
-- 支持 8-bit/二进制量化数据集与 GPU 算法
-- 支持 Slurm/NUMA 的 HPC 环境与 Apptainer 容器化运行
+- 覆盖 30 余种 ANN 算法的统一评测，含 graph/clustering/tree/hashing/quantization 标签过滤
+- 19 个分布内 + 8 个分布外嵌入数据集，含文本、图像、多向量与注意力数据
+- 支持 8-bit 与 binary 量化数据集评测及 GPU 算法
+- 支持 Slurm/NUMA 的 HPC 环境与容器化算法镜像构建
 
 ## 适用场景
 
-- 为向量检索场景选型时对比各 ANN 算法的召回与性能
-- 在 HPC 集群上复现或扩展向量索引基准结果
-- 将自己的 ANN 算法或新数据集加入基准评测
+- 为新增向量索引算法提供标准化评测与对比
+- 在 HPC 集群上批量运行 ANN 基准任务
+- 按 quantization 等标签筛选同类算法绘制对比图
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3:  Vector Index Benchmark for Embeddings (VIBE) is an extensible benchmark for approximate nearest neighbor search met
-> L14: - 🏆 Includes the most comprehensive collection of state-of-the-art vector search algorithms
 > L20: VIBE compares approximate nearest neighbor search algorithms, typically with one representative high-performing imp
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `05b496fcfba9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `736cc97fb07a` · [字段定义](../../DATASET.md)*

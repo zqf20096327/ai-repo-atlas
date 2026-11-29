@@ -2,43 +2,43 @@
 
 ⭐ 71 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/lettidude/LiveActionAOV) · [官网](https://youtu.be/HnosSnK1MKs) · 个人维护
 
-**为实拍 VFX 镜头生成深度/法线/运动/遮罩 AOV 的 AI 工具**
+**给 VFX 合成师从实拍镜头生成 Nuke 可用 AOV 通道的本地工具**
 
-面向 VFX 合成流程的工具：读取 EXR 图像序列，运行深度、法线、运动向量、遮罩、Cryptomatte、世界坐标与 AO 等 pass，输出 Nuke 通道规范的 sidecar EXR，原始 plate 不被修改。模型栈包括 Depth Anything V2、DSINE、RAFT、SAM 3、RVM 等，首次运行从 Hugging Face 下载 1.5–12 GB 权重，SAM 3 需一次性 HF token。提供 GUI 与 CLI，附 Nuke 节点 UtilityRelight。自述处于 alpha 阶段；CPU-only 不受支持，fp16 模型仅限 CUDA。
+读取 EXR 镜头序列，一次运行生成逐物体软遮罩与 Cryptomatte、以米为单位的深度、法线、运动矢量、COLMAP 解算相机、场景的 3D 高斯泼溅背景，并写出已接线的 Nuke 合成脚本；输出为多层 EXR。遮罩基于 SAM 3 跟踪，软边缘默认经用户自有 ComfyUI 调用 LTX-2.5 Alpha，无 ComfyUI 时回退 ViTMatte。需 NVIDIA GPU（16 GB 显存可跑代理分辨率）与 Nuke 11+ 查看结果；SAM 3 为 Hugging Face gated 模型，需先接受条款并登录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 读取 EXR 序列，输出含 Z/N/motion/matte/Cryptomatte/P/AO 通道的 sidecar EXR
-- SAM 3 点击追踪 + BiRefNet 细化生成交互式软边 Cryptomatte 遮罩
-- 附带 Nuke 节点 UtilityRelight（BlinkScript GPU 重光）
-- 每个模型在 GUI 内显示许可徽章，EXR 携带许可元数据供下游审计
+- 一次运行生成遮罩/Cryptomatte/深度/法线/运动矢量/相机/泼溅背景并写出 Nuke 脚本
+- SAM 3.1/SAM 3 按名称查找与跟踪物体，点击或框选添加自定义对象
+- LTX Alpha 经用户自有 ComfyUI 运行，无 ComfyUI 时回退 ViTMatte
+- 相机解算带 GOOD/WEAK/FAILED 判定与旋转-only、深度锚定两类回退
 
 ## 适用场景
 
-- 实拍镜头快速获得深度、法线、运动向量等合成用 AOV
-- 用少量点击生成逐对象 Cryptomatte 与软边 roto 遮罩
-- 在 Nuke 中对实拍主体做 3D 灯光放置
+- 为镜头前期自动生成 roto 级遮罩与 Cryptomatte
+- 实拍镜头的 matchmove 相机解算并导入 Nuke/其他 3D 软件
+- 生成泼溅背景作为补绘（patch）的起点
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: **AI-driven AOV pass generator for VFX plates.** Reads EXR image sequences, runs depth / normals / motion / matte pa
-> L39: > **First run downloads model checkpoints from Hugging Face.** Expect
+> L5: **Live-action plates in, Nuke-ready AOVs out.** Point it at an EXR sequence and you get per-object mattes and a Cryp
+> L19: |**Mattes**|Soft, roto-grade alpha per object, with hair and motion blur|SAM 3.1 (or SAM 3) finds and tracks the ob
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7c54652f87b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `9de38e0e4f6a` · [字段定义](../../DATASET.md)*

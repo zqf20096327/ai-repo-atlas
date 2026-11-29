@@ -1,10 +1,10 @@
 # NightFrost42/dsh-compaction-weave
 
-⭐ 77 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave)
+⭐ 77 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
 
-**DeepSeek Harness 长对话上下文压缩插件：保留要求与进度**
+**DeepSeek Harness 的长对话上下文压缩插件**
 
-为 DeepSeek Harness（DSH）宿主设计的上下文压缩插件，采用两级整理策略：先折叠超大工具输出并归档原文，不足时再调用摘要模型生成检查点，保留当前任务、有效要求、进度与下一步动作。提供 history_list/history_search/history_read 归档回查工具、通道隔离防止外部引用被误当用户指令、结构化进度校验、失败重试与指数退避。摘要模型默认跟随会话，可单独指定；发布于 npm 与 GitHub Releases，支持插件市场、CLI 与离线 tgz 安装，运行需 Node.js 24.9+ 与 DSH 0.2.2-rc.1+。
+面向 DeepSeek Harness（DSH）宿主的插件，当上下文接近阈值、闲置超时或手动触发时执行分层压缩：先以零模型调用折叠大体积工具输出，不足时再调用摘要模型生成保留当前任务、有效用户要求、进度与下一步动作的结构化检查点，原件写入本地 zstd 归档并配套检索工具回查。压缩后进行要求保留审计与脱敏校验，支持中断续传、多分块持久化与缓存前缀延续。通过 npm 或插件市场安装，需 Node.js 24.9+ 与 DSH 0.2.2-rc.1 至 1.0.0 之间版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两级整理：先折叠工具输出，必要时再总结，同路由保持请求前缀以命中服务商缓存
-- 归档回查工具 history_list/search/read 支持按需检索被替换的原始消息
-- 通道隔离区分真实用户指令与外部引用，独立核对数值、条件与 key: value 进度
-- 支持桌面插件市场、dsh plugin CLI 与离线 tgz 三种安装方式
+- 分层压缩：零调用折叠超大工具输出，必要时再生成检查点摘要
+- 被替换原文与图片写入本地 zstd 归档，配套 history_list/search/read 回查工具
+- 要求保留审计拦截极性反转、数值/单位/条件等硬冲突摘要
+- 支持中断续压、SHA-256 基线备份与 billion-context 折叠块兼容迁移
 
 ## 适用场景
 
-- 长对话开发会话中压缩上下文同时保留任务要求与进度
-- 需要回查早期报错、路径或代码细节时检索归档历史
-- 跨多个模型切换的会话中保持压缩稳定性
+- 长会话工具输出累积过多时自动压缩并保留任务上下文
+- 压缩后需回查早期报错、路径或代码细节时检索归档
+- 跨会话或异常中断后从断点继续压缩流程
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: 面向 DeepSeek Harness 的上下文压缩插件，让长对话带着明确的目标、有效约束和下一步继续推进。
-> L35: 支持 **DeepSeek Harness `>=0.2.2-rc.1 <1.0.0-0`**（`0.2.2-rc.1` 起的 `0.2.x–0.x` 系列），原生原子事务已实测 **DSH `0.2.2-rc.1`、`0.2.2
+> L41: 支持 **DeepSeek Harness `>=0.2.2-rc.1 <1.0.0-0`**（已通过多版本真实宿主兼容与桌面端 RPC 校验，需要 **Node.js 24.9+**）。正式版已发布至 **npm（`latest
+> L31: 当上下文接近阈值、闲置超时或收到压缩指令时，插件会先尝试零模型调用的轻量化折叠；若仍需进一步压缩，再选出工具调用配对完整的区间生成结构化检查点，并填入近期用户原话。在通过要求审计与体积缩小检查后，插件先将原件完整写入本地归档，再安
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `fa7479fecf67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5eb614eb0f05` · [字段定义](../../DATASET.md)*

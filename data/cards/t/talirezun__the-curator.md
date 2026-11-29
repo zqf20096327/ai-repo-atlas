@@ -1,16 +1,16 @@
 # talirezun/the-curator
 
-⭐ 108 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
+⭐ 108 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/talirezun/the-curator) · 组织维护
 
-**本地知识引擎：文档变互联 wiki，供你与 agent 共用**
+**本地优先的个人/团队知识库与 agent 记忆库，输出自有 markdown wiki**
 
-本地应用，把用户读过的 PDF、Markdown 与文本整理成互相链接的 Markdown wiki，存于自有 GitHub 仓库，可在 Obsidian 中阅读；同时为编码 agent 提供项目工作状态与基础文档，通过 MCP 桥或 my-curator 命令行供 Claude Desktop、Claude Code、Cursor 等本地 MCP 客户端读写，实现跨会话、模型与机器恢复上下文。提供 Windows/Mac 安装包，Linux 以本地服务器运行；需自备 AI 公司 API key（Gemini 有免费层）。MCP 桥为 stdio 子进程，浏览器端助手无法接入；保存机制为建议性而非强制。
+一个本地应用，把用户读过的资料（PDF、Markdown、文本）转成互相链接的 markdown wiki，页面随新来源更新而非复制累积；再向上叠加两层：可选的团队共享脑，以及面向 coding agent 的项目记忆——项目状态、交接（handoff）与基础文档，通过 MCP 桥或 `my-curator` 命令行在会话、机器、模型间续接。所有内容以纯 markdown 存放在用户自己的 GitHub 私有仓库，可在 Obsidian 中阅读。Windows/Mac 提供安装包，Linux 以本地服务器+浏览器运行；需自备 AI 供应商 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 文档摄取为交叉链接 wiki，新来源更新已有页面而非重复添加
-- 三层上下文：个人 wiki、可选共享脑、agent 工作状态（Memory/Documents）
-- 通过 MCP 桥与 my-curator CLI 向本地 agent 客户端提供上下文
-- 纯 Markdown 存储，无专有数据库，数据留在自有 GitHub 私有仓库
+- 三类上下文管理：累积型 wiki、取代型工作状态、整篇替换的基础文档
+- 通过 MCP 桥与 `my-curator` CLI 供 agent 读写项目记忆
+- 按 token 计的读取预算（0 到 200k 七档）控制 handed 给 agent 的上下文量
+- 纯 markdown 存储，同步到用户自有 GitHub 私有仓库，可在 Obsidian 阅读
 
 ## 适用场景
 
-- 把长期阅读积累成可在 Obsidian 中浏览的个人知识库
-- 让编码 agent 在新会话、新机器上恢复上一个会话的项目状态
-- 团队或研究小组共建共享知识库
+- 把长期阅读积累成可提问的互联个人 wiki
+- 让 coding agent 在跨会话/换模型/换机器后续接项目进度
+- 团队共建共享知识库
+- 把项目架构与约定作为 agent 的必读基础文档
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18:  Build a second brain from what you read, share it with a team, and give it to your agents.
 > L66: A local app that turns what you read into a compounding wiki, shares it with a cohort, and holds
-> L107: before it can start — the state and the canonical documents — arrive in a single MCP call.
+> L118: |work across sessions with agent harnesses|a **project**: foundations → working state → agents over MCP or the `my
+> L132: local MCP client — an AI assistant allowed to launch a small helper program on your machine, like
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7c2bafbe96c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ef44a51746d3` · [字段定义](../../DATASET.md)*

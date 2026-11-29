@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/xiaobaidadada/filecat) · [官网](https://docs.filecat.xiaobaidadada.fun/#/en/) · 个人维护 · 中文 README
 
-**自部署 Web 文件服务器，集成 AI Agent 与服务器运维功能**
+**自部署 Web 文件服务器与轻量级服务器管理工具，带 AI Agent**
 
-FileCat 是一个自部署的 Web 文件服务器与轻量级服务器管理工具，提供文件浏览上传下载、在线预览与 Office 编辑、WebDAV/SMB/SFTP/S3 挂载与对外服务、内网穿透、Web 终端、RDP 远程桌面、CI/CD 工作流、Git 管理、系统监控与多用户权限体系。其中 AI Agent 需自行配置 API 后接入大语言模型辅助运维与文件处理，并可对接 QQ/企业微信/飞书/钉钉机器人。UI 采用 filebrowser 实现，支持 npm/二进制/Docker/源码安装。
+FileCat 是需要自行部署的 Web 文件服务器与轻量级服务器管理工具，以文件管理为核心：浏览/上传/下载、多格式在线预览、Office 在线编辑、Markdown 与代码编辑器、深度搜索。同时提供 SMB/WebDAV/SFTP 文件服务、网盘与协议挂载、内网穿透、Web SSH 终端、Windows 远程桌面、CI/CD 工作流、系统看板、Git 管理与多用户权限。AI Agent 需自行配置 API，可接入 QQ/企业微信/飞书/钉钉机器人。提供 npm、一键脚本、二进制包、Docker、源码五种安装方式。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ FileCat 是一个自部署的 Web 文件服务器与轻量级服务器管理工�
 
 ## 能力要点
 
-- 文件管理与在线预览：图片、视频、Office、Markdown、代码等格式
-- 网盘与协议挂载：百度网盘/SFTP/S3/WebDAV/SMB 挂载为本地目录
+- 文件管理与多格式在线预览，Office 文档在线编辑
+- 网盘/SFTP/S3/WebDAV/SMB 挂载为本地目录，并可反向对外提供文件服务
+- 内网穿透、Web SSH 终端、Windows 远程桌面（RDP）、系统监控与进程管理
 - AI Agent 辅助运维与文件处理（需自行配置 API）
-- 内网穿透、Web 终端、RDP 远程桌面与系统监控
 
 ## 适用场景
 
 - 通过浏览器随时随地管理服务器上的文件
-- 把内网服务暴露到公网或在多内网间通信
-- 搭建文件私有云并对外提供 SMB/WebDAV/SFTP 服务
-- 接入机器人后通过 AI 辅助服务器运维
+- 把内网服务暴露到公网或多机之间互通
+- 在浏览器里跑 Web 终端与远程桌面做运维
+- 接机器人让 AI 辅助处理文件与运维任务
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:运维工具/文件管理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9051530c0ad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `01e0e13073b1` · [字段定义](../../DATASET.md)*

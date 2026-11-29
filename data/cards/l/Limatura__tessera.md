@@ -2,9 +2,9 @@
 
 ⭐ 85 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Limatura/tessera) · [官网](https://tessera-docs-three.vercel.app) · 个人维护 · 中文 README
 
-**自托管临时文件/文本分享服务，到期或达下载上限后自动删除**
+**自托管文件/笔记分享服务：过期与限次下载后自动删除**
 
-单二进制自托管的文件、文件夹、代码片段与链接分享服务：上传后返回短码与 URL，接收方在到期或达到下载数上限前可访问，随后自动删除。支持匿名或账户模式（GitHub/Discord/OpenID Connect），数据存于 SQLite/PostgreSQL/MySQL，文件可放本地磁盘、S3 兼容存储、Azure Blob、GCS 或 WebDAV。提供 Docker 部署、Web 管理面板、OpenAPI 接口与 `tess` 命令行客户端（含客户端加密 `--encrypt`）。限制：公开实例需自行配置存储上限与恶意软件扫描。README 未展示 AI/MCP 相关功能细节。
+单二进制自托管分享服务：上传文件、文件夹、代码片段或链接后返回短码与 URL，接收者在到期或达到下载次数上限前可访问，之后自动删除。支持密码保护、端侧加密、语法高亮预览、匿名或 OpenID Connect 登录、角色与配额管理；后端支持 SQLite/PostgreSQL/MySQL 与本地磁盘、S3 兼容存储、Azure Blob、GCS、WebDAV 混合存储。带管理面板、CLI 客户端（tess）、curl 直传和 OpenAPI 接口。适合个人、公共实例与团队三类部署场景。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 到期时间与下载数上限控制的自动删除分享
-- 单二进制运行，内置 Web 应用，支持 SQLite/PostgreSQL/MySQL 三种数据库
-- 可混用多种存储后端（本地/S3/Azure Blob/GCS/WebDAV），大文件可直传对象存储绕过服务器
-- `tess` CLI 支持端到端加密（密钥保留在链接 # 后，服务器不可见）
+- 分享带过期时间与下载次数上限，条件式数据库更新防止并发超限
+- CLI 的 --encrypt 在本机加密，密钥置于链接 # 之后不经服务器
+- 多种存储后端可混合使用并可从管理面板热插拔
+- 提供 CLI 客户端 tess、curl 直传与 OpenAPI 接口
 
 ## 适用场景
 
-- 在 NAS 或家庭服务器上搭建私人文件中转服务，设备间或与好友传文件
-- 为团队或组织提供带 OIDC 登录、角色与配额的内部文件共享
-- 通过短码限时分享代码片段或一次性大文件
+- 在家庭服务器/NAS 上给自己的设备间传文件
+- 搭建带容量与时效限制的公共分享实例
+- 团队内通过 OpenID 登录按角色配额分享文件
 
 ## 场景标签
 
- · 领域:文件共享/自托管服务
+ · 领域:文件分享/自托管服务
 
 ## 证据(README 行号)
 
 > L3:  Self-hosted file and note sharing that cleans up after itself.
-> L14: Upload a file, a folder, a snippet of code or a link, and get back a short code and a URL. Whoever has them can ope
+> L16: Upload a file, a folder, a snippet of code or a link, and get back a short code and a URL. Whoever has them can ope
+> L137: `--encrypt` seals the content before it leaves your machine; the key is the part of the link after `#`, which the 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 low · 依据 README sha `2007b0a4ccba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `dde102903022` · [字段定义](../../DATASET.md)*

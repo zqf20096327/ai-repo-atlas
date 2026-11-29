@@ -2,34 +2,35 @@
 
 ⭐ 82 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/vayungodara/cliproxy-rs) · 个人维护
 
-**本地 LLM API 代理：让 Codex CLI、Claude Code 用 DeepSeek/GLM/Kimi 等模型**
+**本地代理端点：让 Codex CLI 与 Claude Code 使用 DeepSeek/GLM/Kimi 等 API**
 
-CLIProxyAPI 的 Rust 重写版，兼容目标冻结在 Go v8.0.35，读取相同的 config.yaml 与凭据格式并实现 v8 Management API。提供单一本地端点，把 OpenAI、Anthropic、Gemini 三种 API 互译，使 Codex CLI、Claude Code 等工具可接入 DeepSeek、GLM、Kimi、OpenRouter 等提供商或自有网关；支持多账号凭据轮换、429 冷却故障转移、仪表盘与终端 TUI。对 Go 版对等性未完成：审计 1,951 项中 1,015 覆盖、895 部分、41 缺失。面向单人自有账号自用场景。
+用 Rust 重写的 CLIProxyAPI：在本地启动单一 HTTP 端点，将 Codex CLI 的 Responses 请求与 Claude Code 的 Messages 请求翻译为各提供商的 Chat Completions 等格式，并在多密钥间做 429 冷却与故障转移。读取 CLIProxyAPI 的 config.yaml 与凭据文件，实现 v8.0.35 的部分契约。内置仪表盘展示密钥流量、请求历史与工具设置；单一二进制，含 CLI 与 AI-SETUP.md 供编码 agent 自动安装。对 CLIProxyAPI 的覆盖为部分（1,053/1,951 契约）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI/Anthropic/Gemini 三种 API 协议互译，单端点混用多提供商
-- 多凭据路由（round-robin/weighted 等）与 429 自动切换
-- 内置仪表盘：账号、提供商限额、请求历史与工具配置
-- 与 Go CLIProxyAPI 的配置、凭据与 Management API 兼容
+- Responses/Messages/Chat Completions 三种格式间的 API 请求翻译
+- 多密钥故障转移：429 冷却后切换同别名下的其他密钥或提供商
+- 单一 Rust 二进制内置仪表盘，读取 CLIProxyAPI 的 config.yaml 与凭据
+- 支持 llama.cpp/Ollama/vLLM 等本地模型作为上游
 
 ## 适用场景
 
-- 让 Codex CLI 接入只提供 Chat Completions 的模型端点
-- 把多个提供商和密钥聚合到一个本地端点供 Claude Code 等工具使用
-- 多账号间轮换凭据并在 429 时自动故障转移
+- 在 Codex CLI 中使用 DeepSeek/GLM/Kimi 等 API key
+- 让 Claude Code 通过本地端点调用非 Anthropic 模型
+- 管理多个提供商密钥并在限流时自动切换
+- 把本地 llama.cpp/Ollama/vLLM 模型接入编码 agent
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ CLIProxyAPI 的 Rust 重写版，兼容目标冻结在 Go v8.0.35，读取相同
 
 ## 证据(README 行号)
 
-> L7: One local endpoint so Codex CLI, Claude Code and other tools can use DeepSeek, GLM, Kimi, OpenRouter or your own gat
-> L49: cliproxy-rs is a Rust rewrite of CLIProxyAPI, with the compatibility target frozen at Go v8.0.35. It reads the same
-> L60: The local OpenAI base URL is `http://127.0.0.1:8317/v1`. Claude Code and Gemini clients use `http://127.0.0.1:8317`
+> L23: cliproxy-rs is a Rust rewrite of CLIProxyAPI. It reads the same `config.yaml` and credential formats and implements
+> L25: - **API translation.** Codex CLI sends Responses requests, and the proxy sends Chat Completions to providers that o
+> L119: |Any OpenAI Chat Completions-compatible API: DeepSeek, GLM (Z.ai), Kimi (Moonshot), OpenRouter, OpenCode Go, your 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7e69193fd9ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `49e73e0a32df` · [字段定义](../../DATASET.md)*

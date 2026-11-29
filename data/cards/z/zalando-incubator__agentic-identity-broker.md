@@ -2,9 +2,9 @@
 
 ⭐ 82 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zalando-incubator/agentic-identity-broker) · [官网](https://agenticidentitybroker.dev) · 组织维护
 
-**为 AI agent 提供 OAuth2 委托与同意管理的身份代理**
+**为 AI agent 提供委托授权与同意管理的身份代理**
 
-Zalando 孵化的身份代理服务：管理 Agentic AI 中 on-behalf-of 流程的委托链，桥接不同的 OAuth2 基础设施，提供安全 token 金库与同意管理 UI。通过 Agentgateway 等网关部署在调用路径中，将认证负担从 agent 与 MCP server 开发者处卸载。支持 agent 注册、OAuth2 scope 管理、用户同意、敏感值脱敏、命令注入防护与结构化审计日志，并支持无用户在场的委托链与集中式工具审批。
+管理 Agentic AI 中 on-behalf-of 流程的委托链，桥接不同 OAuth2 基础设施，并提供安全 token 保管库。通过 Agentgateway 等网关部署在调用路径中，为 agent 与 MCP server 开发者卸载认证负担；用户可为 agent 在 Google、GitHub、Databricks、Linear 等服务上授予细粒度可撤销权限。包含同意管理 UI、结构化 JSON 审计日志、fail-closed 设计；MIT 许可，文档含 Quickstart 与架构说明。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Zalando 孵化的身份代理服务：管理 Agentic AI 中 on-behalf-of 流程�
 
 ## 能力要点
 
-- OAuth2 委托链与跨基础设施的 token 转换
-- 内置同意管理 UI 与集中式工具审批
-- 安全 token 金库与 fail-closed 架构
-- 结构化 JSON 审计日志
+- OAuth2 委托与用户同意管理，支持作用域限制与撤销
+- 集中 token exchange 与安全 token vault，经网关在调用路径内执行
+- 内置同意管理 UI 与工具调用审批（central authorization prompts）
+- 结构化 JSON 审计日志，fail-closed 架构与敏感值脱敏
 
 ## 适用场景
 
-- 企业内部统一管理大量 MCP server 的 OAuth2 认证
-- SaaS 为客户 MCP server 附加同意记录与审计
-- 托管 agent 用单一用户 token 访问多个 MCP server
+- 内部 MCP server 部署时集中处理 OAuth2 仪式与 token 管理
+- SaaS 向客户提供 MCP server 时记录 agent 使用与授权审计
+- 托管 agent 场景下用一个用户 token 访问多个 MCP server
+- 通过特权客户端（如 Slack 桥）发起无用户在线的委托链
 
 ## 场景标签
 
- · 领域:AI 基础设施/身份安全
+ · 领域:AI 基础设施/身份认证
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b73cfb80bb62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `96abe77ecb28` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # pytraveler/LlamaServerLauncherAvalonia
 
-⭐ 86 · C# · MIT · 推送 2026-11-05 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护 · 中文 README
+⭐ 86 · C# · MIT · 推送 2026-11-05 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
 
-**跨平台桌面应用：启动并管理 llama.cpp llama-server 实例**
+**给本地 LLM 用户的 llama.cpp 服务器桌面启动与管理工具**
 
-基于 Avalonia UI 与 .NET 8 的跨平台桌面应用（Windows/Linux/macOS），用于配置、启动和管理多个 llama-server 实例：以启动配置文件组织参数（上下文、GPU 层数、采样、投机解码等），支持从应用内下载 llama.cpp 构建与 Hugging Face 模型（.gguf，含分片识别与断点续传），从 GGUF 张量表读取数据做 VRAM 占用预估与“能否放下”判定，并提供基准测试、Prompt 运行记录、硬件监控与 MCP 服务器挂载。限制：MCP 与工具调用依赖支持 --mcp-servers-config 的 llama.cpp 构建及 Jinja 模板。
+基于 Avalonia UI 与 .NET 8 的跨平台桌面应用，用于启动和管理多个 llama.cpp llama-server 实例。功能包括：启动配置档案、从应用内下载 llama.cpp 构建与 HuggingFace 模型（支持 .part 断点续传）、读取 GGUF 元数据与张量表估算 VRAM 占用并在启动前给出判定、多实例管理（健康轮询、每秒 token 统计、崩溃自动重启、系统托盘）、基准测试运行与保存对比、为模型配置 MCP 服务器以在 llama.cpp WebUI 中调用外部工具。Windows、Linux、macOS 可用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 从 GGUF 张量表逐块读取并预估 VRAM 占用，给出“能否放下”三色判定与可点击建议
-- 多实例管理：每实例启停、/health 与 /slots 轮询、推理速率与托盘控制
-- Hugging Face 下载器：搜索、分片合并显示、断点续传、Gated/私有仓库 token
-- 基准测试与对比：捕获 /metrics 与 tokens/s，保存运行并可导出 Markdown 报告
+- 读取 GGUF 元数据与张量表，启动前估算模型是否装入当前可用 VRAM
+- HuggingFace 下载器支持搜索、量化列表、断点续传与 gated 仓库 token
+- 多实例管理：/health 轮询、推理速率统计、崩溃重启、进程树清理
+- 基准测试记录 /metrics 与 token 速率，支持 Markdown 报告对比与导出
 
 ## 适用场景
 
-- 用图形界面配置并运行多个本地 llama.cpp 服务实例
-- 下载 GGUF 模型并事先判断是否放得进当前显存
-- 对不同参数组合跑基准测试并对比结果
-- 为模型挂载 MCP 工具服务器
+- 本地运行多个 llama-server 实例并逐一切换配置档案
+- 下载模型前判断自己的显卡能否装下该量化版本
+- 对不同的启动参数做基准测试并保存对比报告
+- 给本地模型挂 MCP 工具服务器在 WebUI 中调用
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 推理基础设施/本地部署工具
 
 ## 证据(README 行号)
 
 > L14: A cross-platform desktop application for launching and managing llama.cpp server instances with an intuitive graphi
-> L25: - **Executable Path** — Select the `llama-server` binary, or download llama.cpp directly from the app
+> L16: Built with Avalonia UI and .NET 8.
+> L111: ### Multi-Instance Server Management
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0cd002a62d19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a180e31d043c` · [字段定义](../../DATASET.md)*

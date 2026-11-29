@@ -1,10 +1,10 @@
 # sysnet4admin/_Book_Claude-Code
 
-⭐ 83 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/sysnet4admin/_Book_Claude-Code) · [官网](https://product.kyobobook.co.kr/detail/S000217402731) · 组织维护 · 中文 README
+⭐ 83 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/sysnet4admin/_Book_Claude-Code) · [官网](https://product.kyobobook.co.kr/detail/S000217402731) · 个人维护
 
-**韩文《클로드 코드》图书配套代码与练习仓库**
+**面向开发者的 Claude Code 图书配套实代码库**
 
-为韩文书籍《한 걸음 앞선 개발자가 지금 꼭 알아야 할 클로드 코드》提供按周（4 周，周一至周日）组织的 Claude Code 实习代码：涵盖安装、CLAUDE.md、内置命令、MCP 联动、TDD、多 agent 系统、提示词模板等内容。仓库另含图书各版次正误表、购书渠道（教保文库/YES24/阿拉丁）、Gemini CLI 相关补充文章与 Kubernetes 认证折扣码。面向图书读者，随书籍阅读使用。
+韩国技术图书《한 걸음 앞선 개발자가 지금 꼭 알아야 할 클로드 코드》的官方配套仓库，为书中各章节提供实代码。内容按 4 周课程组织：Claude Code 安装与内置命令、CLAUDE.md 配置与 MCP 集成、TDD 与代码审查工作流、LLM 上下文管理与多智能体系统。附各刷次勘误表（Releases）、作者信息与购书链接，另提供 Gemini CLI 相关补充文档。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@
 
 ## 能力要点
 
-- 按 4 周×7 天结构组织的学习练习代码
-- 各印刷版次（1-3쇄）正误表存放于 Releases
-- 附 Gemini CLI 与 VibeOps 补充文章、提示词模板 3 种
+- 按 4 周课程组织的 Claude Code 实代码
+- 覆盖 CLAUDE.md 配置、MCP 集成、TDD、多智能体等主题
+- 提供 1-3 刷勘误表与补充文档链接
 
 ## 适用场景
 
-- 跟着图书逐周练习 Claude Code 操作
-- 查询图书各版次的勘误与补充信息
-- 获取提示词工程模板与 Gemini CLI 使用文章
+- 跟随图书章节练习 Claude Code 的安装与配置
+- 学习用 Claude Code 做 TDD、代码审查与文档化
+- 查阅 MCP 与多智能体的实操示例
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `编码 Agent` `代码审查` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6b26acf4576e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `664e454b002e` · [字段定义](../../DATASET.md)*

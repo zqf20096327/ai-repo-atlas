@@ -1,10 +1,10 @@
 # enwove/flyx
 
-⭐ 131 · C++ · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 个人维护 · 中文 README
+⭐ 131 · C++ · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
-**单文件本地 LLM 推理引擎：跑 GGUF 并提供兼容 API**
+**单文件零依赖的本地 LLM 推理引擎，带网页仪表盘**
 
-FLYX 是一个零依赖的本地 LLM 推理引擎，以约 50 MB 的单文件二进制发布（Windows .exe 与 Linux tarball），运行 GGUF/NVFP4 格式模型并内置 Web 控制台（7 语言）。通过 OpenAI 和 Anthropic 兼容 API 向浏览器、脚本与编码 agent 提供服务；内置投机解码（MTP/DFlash2）、K/V 缓存超出显存时溢出到系统 RAM 的长上下文机制，并按 11 款 NVIDIA GPU 预置内核调优表自动分配显存/内存。仅支持稠密文本模型，不支持 MoE 与视觉模型；要求 NVIDIA 驱动 ≥ 580。
+FLYX 是零依赖的本地 LLM 推理引擎，Windows 为单个约 58 MB 的 .exe（CUDA 与 C++ 运行时已链接），Linux 提供 tarball，仅需 NVIDIA 驱动（≥580）即可运行。读取 GGUF/NVFP4 与 .flyx 格式模型，内置投机解码（MTP/DFlash2/DSpark/prompt lookup），按 GPU 预置内核调优表并依据可用显存/内存自动分配上下文与 K/V 精度。通过浏览器仪表盘（7 种语言）管理模型、聊天与监控吞吐/显存，并以 OpenAI 与 Anthropic 兼容 API 对外提供服务，可从界面一键启动 Claude Code / Codex CLI。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@ FLYX 是一个零依赖的本地 LLM 推理引擎，以约 50 MB 的单文件二
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 硬件要求 | `gpu-8g` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 约 50 MB 零依赖单文件二进制，仅需 NVIDIA 驱动 ≥ 580
-- 内置 Web 控制台：模型管理、对话、吞吐与显存监控
-- 提供 OpenAI 与 Anthropic 兼容 API 及工具调用
-- 内置 MTP/DFlash2 投机解码与每 GPU 内核调优表
+- 内置投机解码（MTP、DFlash2、DSpark、prompt lookup），README 附四块 NVIDIA GPU 的逐 token 验证数据
+- 单文件零依赖分发：CUDA/C++ 运行时已链接，仅需 NVIDIA 驱动 ≥580，无需 Python 或 Docker
+- 内置 7 语言网页仪表盘：模型搜索/下载、图文聊天、吞吐与显存/内存监控、Agent 集成入口
+- 同时提供 OpenAI（Chat Completions/Responses）与 Anthropic Messages 兼容端点，支持图像输入与工具调用
 
 ## 适用场景
 
-- 在消费级 NVIDIA GPU 上本地运行 GGUF 模型
-- 为 Claude Code / Codex CLI 等编码 agent 提供本地 API 后端
-- 通过浏览器控制台管理模型与监控推理状态
-- 长上下文文档对话与检索测试（32K–256K）
+- 在没有安装 Python/CUDA Toolkit 的 Windows 电脑上直接运行 GGUF 模型
+- 给本地编码 Agent（Claude Code、Codex CLI 等）提供 OpenAI/Anthropic 兼容的本地 API 端点
+- 在消费级显卡上运行长上下文会话并实时监控显存与吞吐
+- 通过 Docker 以固定密钥方式部署单卡推理服务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ FLYX 是一个零依赖的本地 LLM 推理引擎，以约 50 MB 的单文件二
 
 ## 证据(README 行号)
 
-> L22: **FLYX** is a zero-dependency local LLM engine in a ~50 MB binary — native long context, tuned per GPU, no setup re
-> L33: - **One-click coding agent integration** — Speaks OpenAI (Chat Completions, Responses) and Anthropic Messages with 
-> L111: |GPUs|RTX 30 / 40 / 50 series, L4, L40S, A100, H100 (`sm_80`–`sm_120`; `sm_100` in Linux release)|Single GPU per p
+> L22: **FLYX** is a zero-dependency local LLM engine that fits in a single ~58 MB Windows `.exe` — fast speculative decod
+> L32: - **No install, no dependencies, ~58 MB** — CUDA and C++ runtimes are linked in; only the NVIDIA driver (≥ 580) is 
+> L34: - **One-click coding agent integration** — Speaks OpenAI (Chat Completions, Responses) and Anthropic Messages with 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `def09d03abde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `13f3a75f290f` · [字段定义](../../DATASET.md)*

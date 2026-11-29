@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@xai-official/sdk) · 组织维护
 
-**xAI 官方 TypeScript SDK：在 Node.js 中调用 Grok API**
+**为 TypeScript 开发者提供的官方 SpaceXSI API SDK**
 
-xAI 官方维护的 TypeScript SDK，封装 SpaceXAI REST API，提供类型化的 ESM 客户端，无运行时依赖。功能覆盖流式输出、结构化输出（JSON Schema 与 Zod/Valibot/ArkType/Effect Schema 校验）、函数工具与工具调用循环、shell 工具、图像输入、图像与视频生成、文件上传、批处理、语音合成与转录、多轮对话（toInput/compact）及用量与 HTTP 元数据访问。要求 Node.js 22.13+、ESM 项目与 API key，默认屏蔽浏览器与 Worker 环境以防 key 泄露。项目自声明处于早期实验阶段，接口在 1.0 前可能变更，建议锁定精确版本。
+基于 SpaceXSI REST API 构建的类型化 ESM 客户端，无运行时依赖。覆盖 Responses API、图像/视频生成、文件上传、批处理、语音合成与转录、多轮对话、tokenization 及用量查询。提供流式事件（文本/推理/工具调用/引用/结构化输出）、JSON Schema 结构化输出与流式部分解析、函数工具循环执行、对话压缩等机制。默认阻止浏览器与 Worker 使用以保护 API key。标注 Experimental，接口在 1.0 前可能变更。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ xAI 官方维护的 TypeScript SDK，封装 SpaceXAI REST API，提供类型化�
 
 ## 能力要点
 
-- 类型化 ESM 客户端，零运行时依赖
-- 流式输出与部分 JSON 解析（parsePartialJson）
+- 流式事件模型：text/reasoning/tool_call/json/citation 等类型化事件
 - 结构化输出支持 Zod/Valibot/ArkType/Effect Schema 校验
-- 函数工具、工具调用循环与 shell 工具（支持沙箱执行）
+- parsePartialJson() 处理流式中途截断的 JSON
+- responses.compact() 将长对话压缩为单个加密项
 
 ## 适用场景
 
-- 在 Node.js 服务端调用 Grok 模型构建对话或生成功能
-- 通过结构化输出获取可校验的 JSON 结果
-- 构建可调用自定义函数与 shell 命令的 agent
+- 在 Node.js 服务端调用 Grok 模型生成文本
+- 构建带流式结构化输出的 LLM 应用界面
+- 实现模型调用外部函数的工具循环
+- 为长对话压缩 token 用量
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发者工具
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
-> L18: Use Grok from TypeScript with a typed, ESM client built on the SpaceXAI REST API. The SDK has no runtime dependenci
-> L20: > **Experimental.** This SDK is in early development. It currently covers the Responses API, image and video genera
+> L5:  The official TypeScript SDK for the SpaceXSI API
+> L18: Use Grok from TypeScript with a typed, ESM client built on the SpaceXSI REST API. The SDK has no runtime dependenci
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `339c7659b41d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `de51ca2caaf6` · [字段定义](../../DATASET.md)*

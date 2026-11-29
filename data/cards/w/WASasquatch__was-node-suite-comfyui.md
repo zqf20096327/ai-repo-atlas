@@ -2,9 +2,9 @@
 
 ⭐ 1,905 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
 
-**为 ComfyUI 提供 777 个图像/文本/逻辑/Llama-Index 节点的扩展包**
+**ComfyUI 的 783 节点套件：图像/视频/3D/语言模型处理**
 
-面向 ComfyUI 的节点套件，自 2023 年维护，提供 777 个节点，覆盖图像处理、滤镜、遮罩、文本与提示词、逻辑与流程、数字、latent 与采样、文件、动画视频及 Three.js 场景。v3 将节点数从 220 扩至 723，默认零依赖安装，多数原有依赖 OpenCV/rembg 等的功能改在 torch 上运行；另含 Llama-Index 节点组，可在画布上接入文档加载器、向量库、检索与 agent，支持 GGUF、Hugging Face 目录与本地服务器（如 Ollama）。需 ComfyUI 0.14.0+ 与 Python 3.10+，通过 git clone 安装，含 28 个被标记为废弃的节点。
+面向 ComfyUI 的节点扩展套件，提供 783 个节点与 145 个示例工作流，覆盖图像生成与采样、编辑、调色与 HDR、蒙版、滤镜图层、视频剪辑与修复、Three.js 3D 场景、提示词文本、语言模型与检索、文件与文档导出、逻辑循环等。通过 git clone 或 Open Manager 安装，直接运行于 ComfyUI 原生模型加载与显存管理，无 Diffusers 包装。语言模型/嵌入/工具节点支持托管 API 与本地服务，密钥从环境变量读取，默认不联网不装包。需 ComfyUI 0.14.0+ 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 777 个节点覆盖 76 个类别，含 425 个 v3 新增节点
-- Llama-Index 节点组：文档、向量库、检索、agent 以节点形式接入画布
-- 默认零 pip 依赖安装，核心功能运行在 ComfyUI 自身设备上的 torch
-- 四个可选功能组（document_export/llm/vector_stores/chroma）按需安装
+- 783 个节点覆盖图像、视频、3D、语言模型与它们之间的管线
+- 145 个示例工作流，加载时自动提示缺失模型的下载地址
+- 节点面板内直接显示前后对比与运行测量信息
+- v2 兼容：220 个 v2 节点 id 中 213 个保持不变
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中做图像滤镜、遮罩与图层合成
-- 在画布上搭建文档问答与检索流程（Llama-Index 节点组）
-- 处理动画、视频帧与 Three.js 场景渲染
-- 迁移并修复 v2 旧工作流中的节点替换
+- 在 ComfyUI 内完成从写提示词到生成、编辑、调色、剪辑、配乐的整条视频管线
+- 搭建本地语言模型问答与文档检索工作流
+- 制作 3D 场景与生成模型结合的动画
+- 批量处理蒙版、滤镜与图像修复任务
 
 ## 场景标签
 
-`图像生成` `图像视频处理` `文档问答` · 领域:内容生成
+`图像生成` `图像视频处理` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L10: The pack contains **777 nodes for ComfyUI**, across images, filters and colour, masking,
-> L14: **Llama-Index in ComfyUI** puts llama-index on the canvas. Models, document loaders, splitters,
-> L39: Requires **ComfyUI 0.14.0 or newer** and **Python 3.10+**.
+> L3: **783 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
+> L141: ## Install
+> L151: Requires **ComfyUI 0.14.0+** and **Python 3.10+**. That is the whole basic default install.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `648d19fd1db0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a2ce6e0135ee` · [字段定义](../../DATASET.md)*

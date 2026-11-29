@@ -1,10 +1,10 @@
 # raphaeltm/simple-agent-manager
 
-⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 个人维护
+⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 组织维护
 
-**在自有云 VM 上并行编排多个编码 agent 的管理系统**
+**自托管云平台上并行管理多个编码 agent 的协调工具**
 
-SAM 是一个自托管（AGPL-3.0）的编码 agent 编排平台：每个任务获得独立的 dev container 工作区，运行在用户自己的云账户 VM 上；主 agent 可通过 dispatch_task、wait_for_subtasks 等工具启动、指挥和回收 helper agent，支持 Claude Code、Codex、Gemini CLI 等多种 agent 混用。控制平面基于 Cloudflare Workers 构建，自部署需 Workers Paid 计划与 GitHub App，VM 可选多家云商，快速任务可走 Cloudflare Containers 免 VM。提供浏览器与手机端监控、定时任务与 GitHub 事件触发。
+SAM 是在自有云 VM 上运行多个编码 agent 的自托管协调平台：每个任务分配独立 dev container（基于仓库 .devcontainer 构建），控制平面运行在 Cloudflare Workers（D1/Durable Objects/KV/R2），VM 运行在用户自己的云账号（Hetzner/Scaleway/GCP 等）。支持 agent 间消息传递、多级派生子任务、依赖工作流、GitHub 事件/Webhook 触发、手机浏览器查看与回复。需 Cloudflare Workers Paid 计划，通过 fork 的 GitHub Actions 部署，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ SAM 是一个自托管（AGPL-3.0）的编码 agent 编排平台：每个任务�
 
 ## 能力要点
 
-- 每个任务独立 dev container 工作区，多 agent 可共享一台 VM
-- agent 可启动/指挥/回收 helper agent，支持带依赖的工作流图
-- Claude Code、Codex、Gemini CLI 等多种编码 agent 并行使用，可存为 profile
-- 控制平面运行于 Cloudflare Workers，支持浏览器与手机端操作
+- 每个任务独立 dev container，含 Docker、git 与独立分支，空闲 VM 自动回收
+- agent 间通信工具集：dispatch_task、wait_for_subtasks、start_workflow_run 等
+- 同一项目并排运行 Claude Code、Codex、Gemini CLI、OpenCode、Amp 等 agent
+- Schedules、GitHub 事件与 webhook 自动触发 agent 任务
 
 ## 适用场景
 
-- 在自有云上并行运行多个编码 agent 处理任务
-- 让主 agent 拆分需求并分派给多个 helper agent 执行
-- 通过手机查看各 agent 状态并回答其提问
-- 定时任务/GitHub 事件自动启动 agent 作业
+- 在自己的云账号上并行跑多个编码 agent 处理不同任务
+- 让 lead agent 拆分工作、分派 helper 并汇总审查结果
+- 夜间依赖升级等定时任务与新 issue 自动处理
+- 通过手机查看和回复正在工作的 agent
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ SAM 是一个自托管（AGPL-3.0）的编码 agent 编排平台：每个任务�
 ## 证据(README 行号)
 
 > L3:  Run a fleet of coding agents on your own cloud.
-> L28: - **The agents you already use.** Claude Code, Codex, Gemini CLI, Mistral Vibe, OpenCode, and Amp, side by side in 
-> L78: |Part|What it does|Built on|
+> L45: - `dispatch_task` starts a helper with a brief, a profile, and a branch.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `575543822b8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8b1e2673d960` · [字段定义](../../DATASET.md)*

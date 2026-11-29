@@ -2,9 +2,9 @@
 
 ⭐ 80 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/kenz1117/dsh-engram) · [官网](https://kenz1117.github.io/dsh-engram/) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的本地跨会话长期记忆插件（记忆宫殿架构）**
+**给 DeepSeek Harness 编码 agent 提供本地跨会话长期记忆的插件**
 
-面向 DeepSeek Harness 编码 agent 的 SQLite 本地长期记忆插件：零外部服务、零 API Key、零 Docker，一条命令安装。提供 23 个窄参数工具覆盖保存、混合检索（FTS5 + 本地向量 RRF 融合）、事实链、时间线、蒸馏、信念巩固与 SM-2 间隔重复复习；以记忆宫殿信息架构组织记忆（房间#桩位坐标、固定巡游路线、门牌评分），双层分库（用户全局库 + 按 git origin 隔离的项目库）。含证据门（search→assess 三条件代码强制）、来源三级审计、提示注入防护与入库脱敏，附中英俄文 Web 管理面板与 Markdown/JSON/Obsidian 镜像导出。默认嵌入模型为 Xenova paraphrase-multilingual-MiniLM（离线运行，失败降级纯关键词）。
+以 SQLite 为存储的 DeepSeek Harness 插件，为编码 agent 提供跨会话长期记忆：23 个窄参数工具覆盖保存、混合检索（FTS5 + 本地向量 RRF）、证据门判定、来源审计、SM-2 间隔重复复习与蒸馏。全部推理与嵌入本地完成，零外部服务、零 API Key，一条 npm/dsh 命令安装即用；配套 Web 管理面板（中/英/俄），数据可导出 Markdown/JSON 及 Obsidian/Logseq 镜像。依赖宿主 DeepSeek Harness 运行。
 
 ## 筛选速览
 
@@ -20,18 +20,16 @@
 
 ## 能力要点
 
-- 23 个窄参数工具覆盖记忆保存/检索/审计/蒸馏/复习全生命周期
-- FTS5 + 本地向量（384 维 q8）RRF 混合检索，嵌入离线运行、失败自动降级
-- 证据门 engram_assess 由代码强制三条件齐备才判检索充足
-- SM-2 间隔重复复习：只给宫殿坐标与门牌线索、不给正文，先回忆后揭示
-- 双层分库：user.db 全局 + project-<hash>.db 按 git origin 隔离
+- 混合检索：FTS5 + 本地向量 RRF 融合，嵌入离线运行、失败降级纯关键词
+- 证据门：代码强制检索充足性判定，判定写入审计日志
+- SM-2 间隔重复复习：只给坐标与门牌线索，先回忆后揭示
+- 零外部服务零 API Key，入库脱敏与提示注入防护
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住我的偏好与项目约定
-- 在多项目工作区中隔离各仓库的项目记忆
-- 把会话历史回填为结构化记忆库并做间隔重复巩固
-- 导出记忆为 Markdown/Obsidian 镜像作为可读知识库
+- 让编码 agent 在新会话记住我的偏好与项目约定
+- 把历史会话回填成结构化记忆库供检索
+- 需要本地部署、不依赖云服务的 agent 记忆方案
 
 ## 场景标签
 
@@ -39,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: dsh-engram · 记忆宫殿 — DeepSeek Harness 跨会话长期记忆插件（位置当索引 · 固定路线定顺序 · 骨架长期复用 · 标记独一无二）
 > L5:  Local-first long-term memory for your coding agent.
-> L27: dsh plugin --profile web add @kenz1117/dsh-engram
-> L129: ## 工具（23 个，窄参数）
+> L6: 纯本地 SQLite 的跨会话长期记忆： 零外部服务 · 零 API Key · 零 Docker ，一条命令装完即用。
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9268817f1f8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `536066ee001a` · [字段定义](../../DATASET.md)*

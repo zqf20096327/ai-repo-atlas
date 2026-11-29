@@ -2,9 +2,9 @@
 
 ⭐ 86 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/NullLabTests/software-periodic-table) · 个人维护
 
-**115 个软件元素本体与组合框架，供 LLM 编码代理选用**
+**供 coding agent 选型拼装的 115 要素软件本体库**
 
-该仓库提供机器可读的 115 元素软件本体（分 Objects/Properties/Actions/Interfaces/Intelligence/Rules 六族），配 JSON Schema 与校验器，附严格 TypeScript 类型化参考实现与行为测试。面向编码代理与 LLM 提供两种使用方式：将本体载入上下文/向量库做检索增强生成，或将组合系统提示注入代理。另含基线对比评估框架；README 声明尚未发布实测结果，早前的 39% token 节省数据已撤回。
+将常见软件要素固化为 115 条、六族（Objects/Properties/Actions/Interfaces/Intelligence/Rules）的机器可读本体，含 JSON Schema 与校验器，配套 strict TypeScript 参考实现与行为测试、组合用 system prompt 与检索式用法说明、以及度量组合保真度的评测 harness。目标消费者是 LLM coding agent 与其开发者：将生成转化为从表中选取并接线。README 明确声明尚未发布任何实证测量，早先的 39% token 节省数字已撤回。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 115 个软件元素的机器可读本体，六族划分，JSON Schema 校验器强制不变量
-- 115/115 元素均提供 TypeScript 类型化参考实现并带行为测试
-- 提供组合系统提示与检索模式两种编码代理接入方式
-- 自带基线对比的评估框架（未发布实跑结果）
+- 115 要素、六族分区、JSON Schema 校验器在 CI 强制执行本体不变量
+- 全部 115 要素有 TypeScript 参考实现，行为测试覆盖六族
+- 支持 RAG 加载本体与直接注入 system prompt 两种 agent 用法
+- 评测 harness 用 OpenAI Responses API 输出严格 JSON，可多次采样报告方差
 
 ## 适用场景
 
-- 让编码代理从本体中检索并组装业务应用功能
-- 避免每次生成重复产出常见的软件构件
-- 对组合式生成方法做可复现的评估实验
+- 给 coding agent 提供可检索的软件构件库以组合生成应用
+- 对本体数据做 schema 与一致性校验
+- 按 ground-truth recall 与验收标准评测组合式 vs 生成的开发方式
 
 ## 场景标签
 
-`代码生成` `RAG` · 领域:编码与开发
+`Agent 框架` `代码生成` `模型评测` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **A finite ontology of recurring software elements — and a composition framework for building applications with LLMs
 > L15: 1. A machine-readable **ontology** of 115 software elements (the Periodic Table), organized into six families, with
-> L145: Coding agents and LLMs are the primary consumers of this library. Two usage patterns are supported:
+> L148: Coding agents and LLMs are the primary consumers of this library. Two usage patterns are supported:
+> L161: 4. **Agent-first.** Retrieval, typing, and prompting are first-class concerns. The library is designed to be consu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `5bd136f91961` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7e3a21f45d4a` · [字段定义](../../DATASET.md)*

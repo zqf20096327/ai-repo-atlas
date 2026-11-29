@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
 
-**给 AI agent 与 ML 管道的声明式数据接入框架**
+**AI/ML 的声明式数据访问层：描述所需，自动解析交付**
 
-以插件为核心的 Python 数据接入层：用户声明需要什么数据，mloda 通过依赖解析自动链接插件并交付结果。三类插件（FeatureGroup 定义转换、ComputeFramework 指定执行后端、Extender 挂载日志/校验/溯源），内置 lineage 可将结果追溯至数据源，同一声明可在 pandas、PyArrow、Polars、Spark 等后端运行。面向 AI agent、ML 管道与数据科学场景，提供 LLM 工具函数、上下文组装、RAG 特征链三种使用模式。限制：不适合单库简单查询、一次性脚本与实时流场景。
+插件化的 Python 数据访问框架，面向 AI agent、ML 流水线与数据科学场景。用户以声明式 API 描述需要什么数据，框架解析依赖、串联插件并交付结果，提供内置 lineage 溯源。三类插件（FeatureGroup/ComputeFramework/Extender）分别定义转换、执行后端与日志校验钩子；同一请求可运行于 pandas、PyArrow、Polars 等后端。README 给出 LLM 工具调用、上下文组装、RAG 特征链三种使用模式，并说明不适用于单库简单查询、一次性脚本与低延迟流式场景。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 声明式 API：agent 只描述 WHAT，mloda 解析依赖并交付数据
-- 内置 lineage，结果可追溯至数据源
-- 多计算框架混合路由（pandas/Polars/Spark 等）
-- 三种 AI 使用模式：LLM 工具函数、上下文窗口组装、RAG 特征链
+- 声明式 API：agent 描述 WHAT，框架解析依赖并解析完整链路
+- 内置 lineage，结果可追溯至源数据
+- ComputeFramework 后端可混用（pandas/PyArrow/Polars），并可扩展
+- 插件模板化结构，README 称可供 AI 生成插件
 
 ## 适用场景
 
-- 让 agent 通过声明式工具函数获取多源数据
-- 为 RAG 管道声明式串联检索、校验、脱敏步骤
-- 跨 notebook 与生产环境复用特征插件
-- 需要审计与调试的数据访问溯源
+- 让 agent 声明式获取多源数据并保留审计溯源
+- 构建多步骤 RAG 流水线（校验/检索/脱敏链式声明）
+- 跨 notebook 与生产环境复用同一套数据转换插件
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `MLOps` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: > **Declarative data access for AI agents. Describe what you need - mloda delivers it.**
 > L48: |Give AI agents data access|Declarative API - agents describe WHAT, not HOW|
-> L78: **mloda is the connection layer** - separating WHAT you compute from HOW you compute it. Plugins define transformat
+> L69: mloda's architecture follows three roles: **providers** (define plugins), **users** (access data), and **stewards**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e9734387a595` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `04cbb88cc884` · [字段定义](../../DATASET.md)*

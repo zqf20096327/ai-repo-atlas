@@ -2,9 +2,9 @@
 
 ⭐ 71 · Jupyter Notebook · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ravixpanchal/prime-batch-apna-college) · [官网](https://tech-wallah.vercel.app) · 个人维护
 
-**Shradha Khapra AI/ML Prime Batch 课程学习笔记与代码仓库**
+**面向学生的 AI/ML 学习笔记与代码仓库**
 
-个人学习者整理的 AI/ML 课程资料仓库：跟随 Shradha Khapra 的 Prime Batch（4 个月课程）进度，按 Python、Pandas、机器学习、深度学习、GenAI、AI 工程与项目划分模块，提供笔记、代码、PDF 与速查表，并附进度追踪表。目前 Pandas 与 SVM 已完成，其余主题（CNN/RNN、LLM、RAG、Flask、Docker 等）标注为进行中或未开始。使用方式为 git clone 后用 Jupyter/Colab 运行 notebook。
+作者记录其跟随 Apna College（Shradha Khapra）AI & ML Prime Batch 学习过程的仓库，收录 Python、Pandas、SVM 等主题的笔记、代码、PDF 与速查表，按 Python/机器学习/深度学习/生成式 AI/工程栈模块组织，并附带进度状态表；仓库内提供 git clone 与 Jupyter notebook 的本地运行方式。同时该 README 大量篇幅用于推广作者的付费学习平台 TECH WALLAH，售卖笔记与项目课程。
 
 ## 筛选速览
 
@@ -16,19 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖 Python→ML→DL→GenAI→AI 工程的课程模块与进度追踪表
-- 提供笔记、代码、PDF 与速查表
-- 每主题配套可运行的 Jupyter notebook
+- 按 Python、ML、DL、GenAI、工程栈组织的课程学习路线与进度状态表
+- 提供笔记、代码练习、notebook 与 PDF 速查表
+- git clone 后以 Jupyter notebook 方式运行示例代码
+- 推荐 Google Colab 或 VS Code + Jupyter 扩展运行
 
 ## 适用场景
 
-- Prime Batch 学员复习与查阅课程笔记代码
-- 自学者按 Python→GenAI 路线寻找结构化参考资料
-- 求职备考者复习 SVM、Pandas 等 AI/ML 基础概念
+- 跟随 Apna College Prime Batch 学习 Python 与机器学习的课程笔记
+- 查阅 Pandas、SVM 等已完成模块的示例 notebook
+- 按 roadmap 规划自己的 AI/ML 学习顺序
 
 ## 场景标签
 
@@ -36,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L18: This repository documents my complete learning journey through **Shradha Khapra's AI & ML Prime Batch** — a 4-month
-> L21: - 🧑‍🎓 **Students** enrolled in the Prime Batch who want a reference hub
-> L26: > 📌 This repository is **continuously updated** as the course progresses — star it to stay notified!
+> L27: This repository started as my learning journey through **Shradha Khapra's AI & ML Prime Batch** (Apna College). Alo
+> L96: Still want the free notes and code from this repo? Everything below stays open-source here. 👇
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1aa2c6e60905` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1bdaa0373ff0` · [字段定义](../../DATASET.md)*

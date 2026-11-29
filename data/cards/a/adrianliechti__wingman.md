@@ -2,9 +2,9 @@
 
 ⭐ 81 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/adrianliechti/wingman) · 个人维护
 
-**统一 LLM 推理网关：多供应商与本地运行时单一 API 接入**
+**开源 LLM 推理中心：统一 API 前置多家模型供应商**
 
-开源推理中心，将各大模型厂商（OpenAI/Azure/Anthropic/Gemini/Bedrock/Mistral/xAI/OpenRouter 等）与本地运行时（Ollama、LLAMA.CPP）聚合在 OpenAI/Anthropic/Gemini 兼容的单一 API 之后，通过 YAML 配置即可启用 RAG、agents、工具调用、MCP（服务端与客户端）、路由、负载均衡、限流、OIDC 认证与 OpenTelemetry。支持文档抽取、分段、检索、图像生成、语音转写与合成等能力，各组件均可通过 gRPC 插件扩展。以 Go 实现，通过 task server 或 go run 运行。
+开源推理中心，将多家模型供应商与本地运行时聚合在单一 OpenAI、Anthropic、Gemini 兼容 API 之后，通过 YAML 配置接入 RAG 文档处理、Agent 链、工具与 function calling、MCP 服务器/客户端、路由与负载均衡、限流、认证及 OpenTelemetry 监控。支持文本、嵌入、图像生成、语音转写、语音合成等多类模型端点，可经 `task server` 或 `go run .` 启动，客户端按 OpenAI 兼容方式调用。README 未给出 Docker 部署方式。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多厂商与本地运行时统一为 OpenAI/Anthropic/Gemini 兼容 API
-- RAG、agents、工具调用与 MCP 服务端/客户端内建
-- 路由、负载均衡、限流、OIDC 认证与 OpenTelemetry 全链路观测
-- 各组件（提取/分段/检索/工具等）支持 gRPC 插件扩展
+- 单一入口兼容 OpenAI、Anthropic、Gemini API 格式
+- MCP 服务器与客户端双向实现，支持 HTTP streaming 与 SSE
+- YAML 配置定义 providers、工具、Agent 与流水线
+- 路由、负载均衡、限流与 OpenTelemetry 可观测性
 
 ## 适用场景
 
-- 企业统一接入多家模型供应商并集中管理凭据与限流
-- 以配置文件搭建带 RAG 与工具调用的 agent 服务
-- 将本地 Ollama/LLAMA.CPP 纳入统一 API 供现有 OpenAI 客户端调用
+- 统一接入多家 LLM 供应商并按配置路由与限流
+- 通过文档提取与检索能力构建 RAG 应用
+- 在企业内部署带负载均衡与故障回退的 LLM 服务
+- 为 Agent 应用聚合工具调用与 MCP 服务器
 
 ## 场景标签
 
-`模型网关` `RAG` · 领域:Agent 开发
+`RAG` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Wingman is an open-source inference hub that simplifies building and deploying large language model (LLM) applicatio
-> L169: Call it with any OpenAI-compatible client — agents appear as regular models:
+> L109: Developers can define providers, models, credentials, document processing pipelines, tools, and advanced AI workfl
+> L168: task server        # or: go run .
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3f9d8eda0ec8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `842a00afeced` · [字段定义](../../DATASET.md)*

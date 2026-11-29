@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
 
-**可在自有数据库上调参与评测的开源 text-to-SQL 引擎**
+**可调优的文本转 SQL 引擎：在自有数据库上问答与评测**
 
-面向需要在自有数据库上回答自然语言问题的场景：模型提出 SQL，确定性裁决层在执行前校验只读、权限、方言编译与 EXPLAIN，不通过则给出带理由的拒绝；答案附带 SQL、所读表与审计 trace。流水线各阶段（模型选择、schema 检索量、语义分层 enrichment、拒绝阈值）均为可读可改的设置。内置评测 harness，按返回数据评分并分别报告正确/拒绝/错误；评分由独立仓库 beacon 承担。支持任意 OpenAI 兼容端点（vLLM/Ollama/llama.cpp 等），Apache-2.0。
+Apache-2.0 的 text-to-SQL 引擎，模型仅提出 SQL，确定性层强制只读、权限、方言编译与 EXPLAIN 校验后决定是否执行，拒绝时说明缺失列而非给出假答案。九阶段流水线（检索、语义增强、生成、decider、执行、验证）以配置项暴露，支持命名 profile 与 mnemiq sweep 自动寻优；内置评测 harness，按返回数据而非 SQL 字符串判分，区分对/拒/错三类结果；快速入门用 uv 管理依赖并生成演示 SQLite 库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型提议 SQL + 确定性裁决层（只读/权限/方言/EXPLAIN 校验，失败即拒绝）
-- 流水线阶段作为可调设置：模型选择、schema 检索、语义 enrichment 分层（Tier 0-2）、拒绝阈值
-- 内置评测 harness：按返回数据评分，正确/拒绝/错误分开报告，支持 BIRD/Spider 基准
-- 评分器 beacon 独立仓库，同一评分器也用于 Snowflake Cortex Analyst 与 Databricks Genie 对比
+- 模型提议、确定性层裁决的执行前校验（只读/权限/EXPLAIN）
+- 流水线各阶段可配置：模型、检索量、语义增强层级、拒绝阈值
+- 内置评测 harness，支持 BIRD/Spider 基准与自建问题集判分
+- 任意 OpenAI 兼容 /v1 端点（vLLM/Ollama/llama.cpp 等）均可接入
 
 ## 适用场景
 
-- 在自有数据库上跑问题集，测出该库上的真实正确率与拒绝率
-- 让分析角色用自然语言查数，且答案可溯源到 SQL 与表
-- 在本地/内网 LLM 端点上运行 NL2SQL 而不出网
+- 让业务同事用自然语言查询数据库并保留 SQL 审计轨迹
+- 在自己仓库上实测 text-to-SQL 准确率并调优配置
+- 通过行/列策略控制模型可见与可查的数据范围
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: An open-source engine that answers natural-language questions over your database, built so that
-> L46: mnemiq separates writing SQL from deciding to run it. A model proposes a query. A deterministic
-> L103: The evaluation harness is part of the engine, not a separate research project. It runs a question
+> L42: mnemiq is the engine and the evaluation harness for doing that.
+> L108: The evaluation harness is part of the engine, not a separate research project. It runs a question
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `5768d227a26a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `5dcf22362678` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yantrikos/yantrikdb-hermes-plugin) · [官网](https://yantrikdb.com) · 个人维护
 
-**为 Hermes Agent 提供自维护记忆的插件：去重、冲突追踪、可解释召回**
+**为 Hermes Agent 提供 YantrikDB 记忆后端的插件**
 
-YantrikDB 作为 Hermes Agent 的记忆 provider，以独立插件形式分发（上游不再合并新 memory provider，作者自行维护版本与 CI）。内嵌模式默认运行，无需服务器、token 或 GPU；提供时间上下文图、生命周期管理（consolidation/forget）、矛盾追踪与 resolve、带 why_retrieved 的可解释召回、recall 基准测试（recall@k/MRR）与自调优排序。另有 owner scoping、知识包挂载、舰队视图、standing rules 文件等面向多用户/多 agent 部署的机制。
+将 YantrikDB 引擎以记忆提供者形式接入 NousResearch/hermes-agent：对记忆做去重规范化、矛盾追踪、自调优排序、主动清理，召回结果附带 why_retrieved 解释。v0.2.0 起默认进程内嵌入运行，pip 安装即可，无需独立服务器、token 或 GPU；亦提供面向 HA 集群的 HTTP 后端。按 Hermes 维护者建议以独立插件分发，用户通过 pip 安装后注册到 Hermes 主目录。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ YantrikDB 作为 Hermes Agent 的记忆 provider，以独立插件形式分发�
 
 ## 能力要点
 
-- 矛盾追踪（conflicts() + resolve_conflict()）与逐结果 why_retrieved 可解释召回
-- 内嵌模式默认，pip 安装即用，无服务器/token/GPU
-- 自导向记忆循环：知识缺口→任务→议程→闭环，默认开启
-- recall@k/MRR/answer-containment 可复现基准，CI 守护
+- 可解释召回：每个结果附带 why_retrieved 评分理由
+- 矛盾追踪 conflicts() 与生命周期管理（consolidation/forget/think 维护环节）
+- on_pre_compress 钩子在上下文压缩前注入高显著度记忆
+- 自导循环：识别知识缺口并生成任务议程（v0.8+，默认开启）
 
 ## 适用场景
 
-- 让长会话 Hermes agent 在压缩后保留早期约束
-- 多平台/多人共用一个 agent 时按用户隔离记忆命名空间
-- 24/7 常驻 agent 按节奏自动整理与清理记忆
-- 通过知识包为 agent 临时挂载领域知识与规则
+- 为 Hermes 长会话 agent 保留早期约束不被压缩丢弃
+- 多人共用一个 bot 时按所有者隔离记忆命名空间
+- 7x24 运行的常驻 agent 按节奏自动做记忆整理
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `bb622c99996f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `751a521687d6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 77 · 推送 2026-11-22 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
 
-**让 AI agent 查询加密市场与链上数据的技能包（83+ 端点）**
+**让 AI agent 查询加密数据的技能包：83+ 接口**
 
-面向支持 skills 协议的 AI 编码 agent（Claude Code、Codex 等）的技能包：通过 npx skills add 安装一个 SKILL.md 指令文件，教会 agent 调用 surf CLI 发现并访问 Surf 数据平台的加密行情、钱包、链上、预测市场等 10 个数据域。底层依赖 Surf CLI，无 API key 可用每日 30 次免费额度，配 key 获完整访问；上游新增端点时经 OpenAPI spec 自动同步，无需改本仓库。
+面向 AI coding agent 的技能包（SKILL.md 指令文件），通过 Surf CLI 接入 Surf 数据平台，覆盖 40+ 区块链、200+ 数据源的加密数据：价格、交易所行情、钱包余额与持仓、代币信息、预测市场（Polymarket/Kalshi）、链上查询等。安装后 agent 按自然语言请求自动发现端点、组织参数、经 CLI 返回结构化 JSON。入门无需 API key，每日 30 次免费额度，完整访问需注册获取 key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单个技能覆盖 10 个数据域、40+ 区块链、200+ 数据源
-- SKILL.md 指令文件教 agent 自主发现端点与参数并返回结构化数据
-- 无需 API key 即可开始（每日 30 次免费额度）
-- 上游新增端点经 OpenAPI spec 自动同步，无需修改仓库
+- 一个技能覆盖 83+ 端点、40+ 区块链、200+ 数据源
+- 自然语言直接查数，agent 自动发现端点与参数
+- 无需 API key 即可开始（每日 30 免费额度）
+- 上游新增端点自动进入 spec 缓存，无需改仓库
 
 ## 适用场景
 
-- 让我的 Claude Code/Codex agent 直接回答 ETH 价格、钱包持仓、TVL 等加密数据问题
-- 查询 Polymarket/Kalshi 预测市场行情
-- 对链上交易做 SQL 查询与钱包情报分析
+- 问 ETH 价格或 BTC 资金费率等行情数据
+- 查看某代币前 10 持仓钱包与链上转账
+- 查询 Polymarket/Kalshi 预测市场赔率与成交
+- 用 SQL 查询链上数据目录中的表
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: npx skills add asksurf-ai/surf-skills --skill surf
-> L13: Works with any agent that supports the skills protocol — Claude Code, Codex, and more.
+> L3: Give your AI coding agent direct access to crypto market data, wallet intelligence, prediction markets, and on-chain
 > L76: The skill (`skills/surf/SKILL.md`) is an instruction file that teaches your AI agent to:
+> L84: No code generation needed — the agent calls the CLI directly and returns the data.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `667d07d2c9c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9c5a87f05676` · [字段定义](../../DATASET.md)*
