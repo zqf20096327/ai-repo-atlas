@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Yuxuan2003/Awesome-GUI-Agent-Security) · 个人维护 · 中文 README
 
-**GUI/Computer-Use/Browser Agent 安全论文策展清单，按攻防轴组织**
+**GUI/Computer-Use/Browser Agent 安全论文清单，按攻防轴组织**
 
-论文清单类仓库：收录以 GUI、computer-use、browser、mobile agent 为主要研究对象且含安全贡献的论文，按攻击面（间接提示注入、视觉层攻击、环境注入、提权、数据外泄、后门投毒、良性指令的意外危害）与防御层（如输入过滤）两级组织，而非按运行环境分类；首页为每篇一行的索引，各章节链接到含 3-5 句中文简介的分页。明确排除仅以 GUI agent 为测试床的一般 LLM 安全工作、面向安全任务的 agent 及纯能力工作。面向安全研究者与 agent 开发者。
+一份策展的论文索引清单，收录主题为 GUI / computer-use / browser / mobile agent 且有安全贡献的论文，按攻击面（间接提示注入、视觉层攻击、环境注入、权限滥用、数据外泄、后门投毒、良性指令误伤）与防御层两条主轴组织，运行环境仅作交叉标签。每条索引链接到含 3–5 句中文简介的详情页，并有中英双语 README。清单明确排除仅把 GUI agent 当测试床的一般 LLM 安全、面向安全工作的 agent 及纯能力工作。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按攻击向量与防御干预点组织，运行环境作为横切标签
-- 首页为单行索引，分页附 3-5 句中文简介
-- 明确收录范围：以 GUI/computer-use/browser/mobile agent 为主体且含安全贡献
-- 覆盖 Surveys/Threat Models、7 类攻击面与防御层章节
+- 按攻击向量与防御干预点组织，而非按运行环境分类
+- 每个章节提供逐篇 3–5 句简介的详情页
+- README 提供英文与简体中文双语版本
+- 收录综述/威胁模型、攻击面、防御层三类内容
 
 ## 适用场景
 
-- 查找 GUI/computer-use agent 特定攻击向量的相关论文
-- 调研 agent 安全的防御层与干预点
-- 跟踪间接提示注入、视觉层攻击等方向的新论文
+- 为 GUI agent 安全研究查找相关论文与综述
+- 按攻击类型快速定位视觉注入或环境注入方向文献
+- 梳理 computer-use agent 防御机制的分类框架
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `网络安全` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > A curated list of papers on GUI / Computer-Use / Browser Agent security — organized by attack surface and defense 
-> L11: > **Scope:** papers whose *primary subject* is a GUI / computer-use / browser / mobile agent, with a security contr
+> L9: > This page is the **index** — one line per paper. Each section links to a page with a 3–5 sentence summary per pape
+> L23: *Surveys, SoKs, and mappings onto threat taxonomies such as OWASP ASI and MITRE ATLAS* · Summaries →
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2004d47e3b65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `393c6dcba0a1` · [字段定义](../../DATASET.md)*

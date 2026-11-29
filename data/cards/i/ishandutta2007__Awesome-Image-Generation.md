@@ -2,9 +2,9 @@
 
 ⭐ 57 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ishandutta2007/Awesome-Image-Generation) · 个人维护
 
-**图像生成 AI 模型与工具的策展清单（awesome list）**
+**面向研究者/开发者/AI 艺术家的图像生成模型与工具策展清单**
 
-由个人维护的图像生成领域策展仓库：汇总云 SaaS 产品（含定价与免费额度）、开源 GitHub 项目、SOTA 模型对比表（年份/权重/论文/许可证）、工具与平台、2024-2026 新闻、社区入口与研究资源，覆盖 Stable Diffusion、FLUX.1、Midjourney、DALL-E 等。面向研究者、开发者与 AI 创作者做选型与追踪参考；条目以表格列举为主，不提供安装运行方式，接受 PR 贡献与捐赠。
+以 awesome-list 形式组织的图像生成领域资源聚合仓库：收录云端 SaaS 产品（含定价与免费额度）、开源 GitHub 项目、SOTA 模型对比表（年份、权重、许可证、论文链接）、工具与平台目录、社区论坛及论文浏览资源，并按时间线整理 2024-2026 年主要模型发布。面向研究者、开发者与 AI 艺术家，用于跟踪 Stable Diffusion、FLUX、Midjourney、DALL-E 等模型的进展。接受 PR 维护，另提供 Discord 社区。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 云 SaaS 产品表含定价、免费额度与公司规模
-- SOTA 模型对比表覆盖年份/权重可用性/论文/许可证（2017-2026）
-- 收录开源仓库、工具平台、社区与论文浏览入口
+- 云端 SaaS 产品对比表含定价、免费额度与公司规模
+- SOTA 模型对比表含预训练权重获取方式与许可证
+- 按年份整理 2024-2026 图像生成模型里程碑
+- 收录 Reddit 社区与论文浏览/学习资源
 
 ## 适用场景
 
-- 选型时对比图像生成模型与 SaaS 产品的定价和许可证
-- 追踪 2024-2026 图像生成领域的发布动态
-- 查找开源图像生成仓库与研究入口
+- 查找可商用的开源图像生成模型与权重下载渠道
+- 对比各家 SaaS 图像生成产品的定价与免费额度
+- 跟踪文生图领域的论文与社区讨论
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: Welcome to the **Image Generation Landscape**—a comprehensive, curated repository of **State-of-the-Art (SOTA) Imag
-> L43: |Model Name|Year|Pretrained Weights|Codebase|Research Paper|Quality|License|
+> L44: |Model Name|Year|Pretrained Weights|Codebase|Research Paper|Quality|License|
+> L100: *Maintained by ishandutta2007. PRs are always welcome!*
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `82413dab8ab7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b36ddddeba95` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # BerryUIKI/CatCup-Tavern
 
-⭐ 64 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/BerryUIKI/CatCup-Tavern) · [官网](https://berryuiki.github.io/CatCup-Tavern/) · 个人维护
+⭐ 64 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/BerryUIKI/CatCup-Tavern) · [官网](https://berryuiki.github.io/CatCup-Tavern/) · 个人维护 · 中文 README
 
-**面向 SillyTavern 用户的 AI 角色扮演 Web/桌面客户端**
+**兼容 SillyTavern 格式的本地优先 AI 角色扮演客户端**
 
-local-first 的 AI 角色扮演客户端，提供 Windows 安装包、浏览器与 LAN 三种形态，共用同一个 Fastify 服务端；服务端负责提示词组装、token 预算、world info 扫描与 provider 调用，客户端渲染 SSE 流。直接读写 SillyTavern 的角色卡（PNG/JSON V2/V3、CharX）、聊天 JSONL、world info 与 OpenAI presets 格式，无需导出即可双向迁移。支持群聊、滚动记忆摘要、语音朗读与图像生成接入。无内置 TLS；无 macOS/Linux 发布版；不支持 STscript、扩展与图片输入。
+本地优先的角色扮演客户端：一个 Fastify 服务器提供浏览器、局域网与 Windows 桌面三种形态，角色卡、聊天记录、世界书与预设均以普通文件（PNG/JSON/JSONL）存储。支持五种请求协议接入 OpenAI/Anthropic/Gemini/Ollama 等端点，实现完整的世界书扫描管线、分组聊天、滚动摘要记忆、SSE 流式输出与上下文检查器。与 SillyTavern 生态的格式互通是硬约束，STscript、扩展、视觉输入等尚未支持，Windows 安装包未签名。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ local-first 的 AI 角色扮演客户端，提供 Windows 安装包、浏览器�
 
 ## 能力要点
 
-- 读写 SillyTavern 原生格式的角色卡、聊天、世界书与预设，免导出迁移
-- 同一 Fastify 服务端支撑 Web/LAN/桌面（Tauri，自带运行时）三种形态
-- 服务端持有生成管线，含 context inspector 展示提示词组装与条目触发原因
-- 支持群聊、滚动摘要记忆、语音与图像生成（Automatic1111/ComfyUI/OpenAI 兼容端点）
+- 数据全部以文件存储，PNG/JSON 卡片、JSONL 聊天可跨客户端免导出迁移
+- 五种请求协议覆盖 OpenAI、Anthropic、Gemini、原生 Ollama 与自定义端点
+- 完整世界书扫描管线与展示装配提示词的上下文检查器
+- 浏览器、局域网与桌面应用共用同一服务器实现
 
 ## 适用场景
 
-- 沿用现有 SillyTavern 角色卡与世界书在新客户端继续角色扮演
-- 在局域网多设备访问同一个自托管角色扮演实例
-- 需要查看提示词组装与 world info 触发细节的调参场景
+- 把现有 SillyTavern 角色卡与聊天记录迁移到新客户端继续使用
+- 在局域网多设备（含手机 Telegram）上与角色对话
+- 通过世界书扫描与上下文检查器调试提示词装配
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ local-first 的 AI 角色扮演客户端，提供 Windows 安装包、浏览器�
 
 ## 证据(README 行号)
 
-> L8: A **local-first AI roleplay client** with a modern interface, a server-owned generation pipeline and a desktop build
-> L79: **Providers.** OpenAI-compatible (including local servers), OpenRouter, Anthropic and Ollama. API keys live in `dat
-> L87: - **Compatibility is a hard constraint.** Field names, JSONL headers and preset semantics follow SillyTavern, and a
+> L8: A **local-first AI roleplay client**: one Fastify server, three shapes — a browser tab, your LAN and a
+> L133: **Providers.** Five request protocols — OpenAI Chat Completions, the OpenAI Responses API, Anthropic
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `c877f44adccd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5e7f3508b3d8` · [字段定义](../../DATASET.md)*

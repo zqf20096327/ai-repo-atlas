@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/StreamIntelligenceLab/Kolibrie) · [官网](https://streamintelligencelab.github.io/Kolibrie-website/) · 组织维护
 
-**Rust 实现的 SPARQL/RDF 数据库与流推理引擎，供知识图谱应用**
+**Rust 实现的 SPARQL 数据库与 RDF 流处理引擎，支持神经符号流推理**
 
-由 KU Leuven Stream Intelligence Lab 开发的 Rust 库：提供 RDF 数据的解析（RDF/XML、Turtle、N3、N-Triples）、存储与 SPARQL 查询执行，支持命名图、UNION、六种 Update 形式、聚合与嵌套查询，并集成基于 Volcano 模型的代价优化器、Rayon 并行与 SIMD 加速。含 Datalog 风格 Reasoner（前向/后向链推理）、时间戳三元组的滑动窗口流处理，以及通过 PyO3 与 Python ML 框架的集成。面向需要语义数据处理的研究与开发者，以 Rust 库形式使用，另带 HTTP WebUI 与 Docker 部署。SPARQL 1.1 Update 的 WITH/USING/LOAD 等形式不在本版本支持范围。
+Kolibrie 是 KU Leuven Stream Intelligence Lab 开发的 Rust SPARQL 查询引擎与 RDF 工具集，提供 RDF/XML、Turtle、N3、N-Triples 解析，SPARQL SELECT/UPDATE 查询，Volcano 代价优化器，知识图谱构建与基于规则的推理（前向/后向链），以及带滑动窗口的 RDF 流处理。通过 PyO3 提供 Python 绑定并可嵌入 Python ML 模型。面向语义数据处理与流推理研究者，需 Rust 1.85+，可用 Docker 或源码构建运行，Web UI 跑在 8080 端口。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- SPARQL 查询与六种 Update 形式，含命名图/UNION/聚合/嵌套查询
-- Volcano 代价优化器 + Rayon 并行 + SIMD 加速
-- Reasoner 支持 ABox/TBox 与前向链、后向链规则推理
-- 时间戳三元组滑动窗口流处理与 PyO3 Python ML 集成
+- 支持 RDF/XML、Turtle、N3、N-Triples 解析与 SPARQL SELECT/INSERT/DELETE 等 6 种 Update 形式
+- 集成 Volcano 代价优化器与字典编码，支持 GRAPH、UNION、递归组模式
+- 提供 ABox/TBox 断言、动态规则推理与后向链的知识图谱 Reasoner
+- 支持时间戳三元组与滑动窗口的 RDF 流处理，并经 PyO3 绑定嵌入 Python ML 框架
 
 ## 适用场景
 
-- 构建并查询大规模 RDF 知识图谱，执行 SPARQL 语义查询
-- 对连续数据流做带滑动窗口的时序三元组分析
-- 在规则推理基础上做符号-数据融合（神经符号）流推理研究
-- 通过 WebUI 或 Docker 部署语义数据服务
+- 构建与查询知识图谱并做基于规则的推理
+- 对带时间戳的三元组流做滑动窗口分析
+- 在 Rust 项目中以库形式解析与查询 RDF 数据
+- 通过 Python 绑定把 ML 模型嵌入查询流程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: **Kolibrie** is developed within the Stream Intelligence Lab at KU Leuven, under the supervision of Prof. Pieter Bo
-> L30: - **Machine Learning Integration**: Seamlessly integrates with Python ML frameworks through PyO3 bindings.
-> L396: The **Reasoner** component allows you to build and manage semantic networks with instance-level (ABox) information
+> L9: **Kolibrie** is a high-performance, concurrent, and feature-rich SPARQL query engine implemented in Rust. Designed f
+> L15: **Kolibrie** is developed within the Stream Intelligence Lab at KU Leuven, under the supervision of Prof. Pieter Bo
+> L28: - **Machine Learning Integration**: Seamlessly integrates with Python ML frameworks through PyO3 bindings.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `804370aa74f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5298fdb84cce` · [字段定义](../../DATASET.md)*

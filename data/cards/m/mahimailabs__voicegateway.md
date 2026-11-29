@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/mahimailabs/voicegateway) · [官网](https://voicegateway.dev) · 组织维护
 
-**LiveKit 语音 Agent 的开源观测与分析面板**
+**LiveKit 语音 Agent 的容量测试与通话画像仪表盘**
 
-面向 LiveKit 语音通话 Agent 的自托管 profiler：从电话线/SIP 到媒体服务器、Agent 与模型，汇聚 webhooks、指标、spans 与会话上传，形成单次通话视图。提供转写检视、延迟分解（应答时间/回合等待/首 token/首音频）、用量可见性与基础设施观测，位于音频链路之外。组件为单个 Go 二进制（web 与 worker）加 Redis、Postgres、ClickHouse、S3，make up 启动六服务栈。当前为 V1 预览：自托管可用，通知与实时后端仍在建设，云端服务未上线。
+面向 LiveKit 语音 Agent 的自托管观测工具：容量测试按 1/2/4 直到上限并发拨打真实电话，测出 Agent 能承载的路数、停止原因与 p95 答应时间，输出 HTML/Markdown/JSON 报告；通话画像把转录、每轮计时、span 及 SIP/媒体服务器/egress/worker 指标聚合成单视图定位瓶颈。测试电话会消耗用户自己的 STT/模型/语音供应商费用。组件为一个 Go 二进制加 Redis、Postgres、ClickHouse 与 S3，共六个服务。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 汇聚 webhooks/指标/spans/会话上传为单一通话视图
-- 延迟分解：应答时间、end-of-turn 等待、模型首 token、语音首音频
-- LiveKit 基础设施视图（房间、参与者、agent worker、SIP、egress/ingress）
-- 单个 Go 二进制运行 web 与 worker，make up 启动六服务栈
+- 容量测试：逐步加压到 --max 并发，产出可分享的报告
+- 通话画像：每轮分阶段计时（STT、模型首 token、语音首音频），不叠加重叠阶段
+- 覆盖 LiveKit 各层：媒体服务器、SIP 中继、egress、agent worker
+- 提供 Python SDK、项目 API key 与面向编码 agent 的 MCP 服务器
 
 ## 适用场景
 
-- 排查 LiveKit 语音 Agent 通话变慢或出错的具体环节
-- 查看通话的转写、逐回合时间与 Agent 活动
-- 自托管观测自己的 LiveKit 生产项目
+- 上线前测出语音 Agent 单机能承载多少并发通话
+- 排查某通电话在哪一层变慢或出错
+- 团队共享的通话质检与问题跟踪视图
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: VoiceGateway profiles **LiveKit voice calls from the phone line to the model**. Inspect the transcript, turn timing
-> L35: **VoiceGateway stays outside the audio path.** The V1 platform joins LiveKit webhooks, server metrics, agent spans 
+> L4:  The open-source capacity test and call profiler for LiveKit voice agents.
+> L45: VoiceGateway profiles **LiveKit voice calls from the phone line to the model**. Every call gets one view: the trans
+> L59: - **For your team and tools:** organisations, roles and invites, Google, GitHub or Auth0 sign-in, project API keys,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1df08f46ee62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c5c350237dea` · [字段定义](../../DATASET.md)*

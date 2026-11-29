@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地优先的开源 AI 交易代理：链上兑换、跨链、定投与止损**
+**本地优先的开源 AI 交易代理：聊天下单、DCA、止损，密钥不出本机**
 
-一个开源、本地优先的 AI 代理，持有自身的 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行兑换、跨链、定投和止盈/止损挂单；私钥存于本机加密保险库，签名在本地完成，网关按每单/每日上限与价格冲击等护栏拦截订单。除交易外它也是通用代理：20+ 模型提供方、50+ 技能与 MCP、本地记忆、沙箱隔离工具运行，桌面应用、Web UI、CLI、Telegram 等多入口共享同一网关。需自备模型 API key；交易涉及真实资金且不可撤销。
+在桌面端/CLI 运行的开源 AI 交易代理：持有本地加密保险库中的 EVM 钱包，在 Base 与 Robinhood Chain 上执行 swap、bridge、DCA 定投、价格触发与止盈止损，经 0x/Uniswap 报价，网关强制执行单笔/每日限额与价格冲击护栏，大额订单需人工审批。内核是通用代理：Pilot Router 分层路由消息，支持 20+ 模型提供商、50+ 技能与 MCP、本地 Markdown 记忆、沙箱隔离与多渠道（Telegram/Slack/CLI 等）。许可 Apache-2.0，交易走 AgentOS DEX 收取 20/5 bps 手续费。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本机加密保险库保管私钥，签名在本地完成，服务端不持有密钥
-- 网关强制执行护栏：100 美元单笔阈值、每日 1,000 美元上限、5% 价格冲击审批
-- Pilot Router 本地分类消息并按成本选择四个层级的模型
-- 支持 20+ 模型提供方与 50+ 技能，可加载 MCP 工具也可作为 MCP 服务
+- 本地加密保险库存钥，签名在本机完成，服务端不持有密钥
+- 网关强制护栏：单笔 100 USD/日 1,000 USD/价格冲击 5% 等审批规则
+- Pilot Router 本地小模型分类路由，支持 20+ 模型提供商与回退
+- DCA、价格触发、止盈止损按计划执行，并记录成本与 PnL 账本
 
 ## 适用场景
 
-- 在 Base 与 Robinhood Chain 上通过对话执行代币兑换与跨链
-- 设置按周定投与止盈/止损条件单，无人值守按计划执行
-- 让代理研究代币并定时把报告发送到 Telegram/Slack/邮件
+- 在 Base 上用自然语言让代理定投与止损代币
+- 跨 Base 与 Robinhood Chain 桥接资产
+- 本地保管私钥进行链上交易
+- 用同一代理做行情研究并定时推送报告
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L3:  AgentOS — The AI agent that trades for you. Your machine, your keys.
 > L24: AgentOS is an open-source AI agent that holds its own EVM wallets and
-> L50: - **The gateway enforces the limits, not the model.** A prompt cannot talk
+> L100: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `eb6e02b432e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b89705d29511` · [字段定义](../../DATASET.md)*

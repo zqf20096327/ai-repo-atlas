@@ -2,9 +2,9 @@
 
 ⭐ 62 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
 
-**本地优先的长期任务编码 agent 控制平面：记忆+编排+验证**
+**为编码 agent 提供跨会话记忆、多 agent 协作与证据校验的本地控制平面**
 
-运行在既有 AI 编码客户端（Codex CLI、Claude Code、Gemini CLI、OpenCode、Hermes、Grok 等 10 种）之上的控制平面层，不替换 agent 本身：提供跨会话项目记忆 ContextDB（pull-based，本地存储，可用 aios memo search 检索）、工作流路由（默认 Rex）、多 agent 并行、可断点续跑的夜间任务，以及每次运行落盘的证据信封（命令、退出码、哈希）。全部本地运行。限制：需 Node.js 24 LTS、Git 与至少一个受支持客户端；各客户端功能深度不一，需用 aios doctor 核验。
+运行在既有编码客户端（Codex CLI、Claude Code、Gemini CLI 等）之上的本地控制层，不替换 agent 本体。提供 ContextDB 跨会话项目记忆（拉取式、存于 .aios/）、工作流策略路由、多 agent 并行团队、可断点续跑的通宵任务，以及以证据信封（命令、退出码、哈希、测试输出）记录的可验证产出。通过脚本安装，aios init 检测并接入已装客户端， Rex 为默认工作流。要求 Node.js 24 LTS、Git 与至少一个受支持的编码客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- ContextDB 跨会话项目记忆，pull-based 本地检索
-- 支持 10 种编码客户端的原生或兼容集成
-- 可断点续跑的夜间任务与多 agent 并行
-- 每次运行产出证据信封（命令/退出码/哈希/测试输出）
+- ContextDB 拉取式跨会话项目记忆，数据全部留在本地
+- 多 agent 团队并行分工与可断点续跑的通宵任务
+- 每次运行生成证据信封（命令、退出码、哈希、测试输出）
+- 接入 codex/claude/gemini/opencode/hermes/grok 等 10 种编码客户端
 
 ## 适用场景
 
-- 让编码 agent 记住上周的重构决策并延续工作
-- 夜间无人值守跑完整任务，中断后可恢复
-- 把 PR 审查与测试更新拆给并行 agent 并收集证据
+- 大型重构等跨多天任务中保留历史决策与上下文
+- 让 agent 通宵完成发布交接并在中断后恢复
+- PR 审查等多步骤工作拆分给并行 agent 并收集验证证据
+- 压缩 agent 输出以节省 token（RTK/Caveman/Headroom）
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L10: > **The local-first control plane for long-horizon coding agents.**
 > L18: **It runs on top of the agent you already use** — Codex CLI, Claude Code, Gemini CLI, OpenCode, Hermes, Grok, WorkB
-> L26: Your AI coding agent is smart — but it forgets everything between sessions, can't coordinate multi-step work on its
-> L129: The project marker points clients at `.aios/context-db/index.json`. ContextDB is **pull-based**: agents search or 
+> L123: `rex-harness` is a required planning runtime for AIOS. Release installers already bundle the pinned submodule, so 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `edb66c5fa6a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `94b7f678cff9` · [字段定义](../../DATASET.md)*

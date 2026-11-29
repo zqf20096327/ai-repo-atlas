@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/axelered/papyrus) · [官网](http://docs.axelered.com/papyrus) · 组织维护
 
-**自托管文档解析 API：将文档与网页转为 LLM 可用的 Markdown/chunks**
+**自托管文档处理 API：读取、转换、渲染文件与网页**
 
-以单个 Docker 服务形式运行的文档解析 API：接收 PDF、Office、HTML、EPUB、图片、ZIP 等输入，输出 Markdown、按嵌入模型尺寸切分的 chunks 或页面图片。文件解析在容器内 worker 进程隔离执行，URL 经 SSRF 防护，图片解码前做像素上限检查。OCR 后端可配置为自建 GPU 上的 Qwen VL 模型（vLLM/Ollama）或 Mistral OCR，auto 模式仅在文本层不可用时调用模型。另提供 Python/TypeScript SDK 与 Kubernetes Helm chart。
+以单一 Docker 服务形式提供的文档引擎：接收 PDF、Office、HTML、EPUB、图片、ZIP 等输入，输出 Markdown 或按 embedding 模型尺寸切分的 chunks，并支持页面渲染、缩略图与无头 Chromium 截图。文档解析在容器内 worker 进程中进行，崩溃或挂起的文件只导致自身请求失败；URL 经 SSRF 防护。OCR 可配置为自建 GPU 上的 Qwen VL 模型（经 vLLM/Ollama 等 OpenAI 兼容服务）或 Mistral OCR，auto 模式仅在文本层不可用时调用模型。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个 Docker 服务覆盖 PDF/Office/HTML/图片等格式到 Markdown 与 chunks 的转换
-- 文档在隔离 worker 中解析，配合 SSRF 防护与像素上限检查
-- OCR 后端可配置：自建 GPU（vLLM/Ollama）或 Mistral，切换仅改配置
-- 提供 Python/TypeScript SDK、Helm chart 与页面渲染/缩略图/截图功能
+- 一个服务覆盖 PDF/Office/HTML/图片等多格式转 Markdown 或 chunks
+- worker 进程隔离读取不可信文件，含 SSRF 防护与像素上限检查
+- OCR 后端可切换：本地 GPU 上的 Qwen VL（vLLM/Ollama/OpenAI 兼容服务）或 Mistral OCR
+- 提供 Python 与 TypeScript SDK 及 Kubernetes Helm chart
 
 ## 适用场景
 
-- 为 RAG 管道批量把文档与网页转成分块 Markdown
-- 让应用不经手不可信文件，解析隔离在独立服务中
-- 扫描件与图片的 OCR，页面不出内网
+- 为 RAG 管道批量转换文档与网页为 Markdown chunks
+- 让应用不必自行集成多种文档解析器与 OCR
+- 安全地解析用户上传的不可信文件
+- 生成文档与网页的缩略图和截图预览
 
 ## 场景标签
 
@@ -37,8 +38,7 @@
 
 ## 证据(README 行号)
 
-> L3: **Papyrus turns documents and web pages into Markdown, chunks and images for your LLM pipeline. It runs as one Docke
-> L16: 📦 **One service instead of a parser stack.** PDF, Word, PowerPoint, Excel, Outlook, HTML, EPUB, ZIP and images go i
+> L3: **Everything your AI does with documents, behind one self-hosted API. Papyrus reads, converts and renders any file o
 > L20: 🔍 **OCR on your own GPUs or through Mistral.** Point Papyrus at a Qwen VL model on vLLM, Ollama or any OpenAI compa
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `560807d8101e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4653088af66b` · [字段定义](../../DATASET.md)*

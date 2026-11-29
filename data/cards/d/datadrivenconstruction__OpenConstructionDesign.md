@@ -2,9 +2,9 @@
 
 ⭐ 71 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**建筑行业用户的 AI 驱动开源 CAD-BIM 编辑器**
+**给建筑师/工程师的 Rust CAD-BIM 编辑器，可用 AI 驱动建模**
 
-用 Rust 编写的 CAD-BIM 编辑器，自带几何内核与文件读取器，提供建模、结构、MEP、图纸、IFC/DWG 读写等完整编辑功能。AI 部分：内置聊天界面通过自然语言描述生成墙体、房间、门窗、管线等草稿，以高亮预览呈现，按 Apply 后才写入模型；支持 MCP 接入外部客户端，JSON brief 可经 ddc CLI 整楼生成，Lua 脚本可参数化造型。模型存储为单个 SQLite 文件，可离线运行；另提供与同团队 OpenConstructionERP 的工程量与估价联动。Windows/Linux 有预编译包，macOS 需从源码构建。
+用 Rust 编写的 CAD-BIM 编辑器，自带几何内核，支持 IFC2X3/4/4.3 导入导出，读取 .dwg/.dxf，导出 glTF/STEP/PDF 等格式。用户可在内置聊天中用自然语言描述、经 MCP 或 JSON brief 驱动建模，AI 提案先以高亮预览呈现，按 Apply 后才写入模型；也可手工编辑、Lua 脚本或 headless CLI 操作。模型存为本机 SQLite 文件，可完全离线运行。云模型需自带 key，本地模型经 Ollama 运行。提供 Windows/Linux 安装包、浏览器版与源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 草稿以预览呈现，按 Apply 才生效，整个方案为一步撤销
-- 内置聊天/ MCP/ JSON brief 三种 AI 驱动方式，支持 Ollama 本地模型免 key 运行
-- IFC 2X3/4/4.3 双向读写，另读 DWG/DXF，导出 glTF/STEP/STL/OBJ/3MF/BCF
-- 24 个 Lua 参数化造型脚本随编辑器分发，ddc CLI 支持无头批处理
+- AI 提案经预览+Apply 确认后才修改模型，含撤销/历史
+- 支持 OpenAI 风格与 Anthropic 风格接口及 MCP，不绑定厂商
+- IFC 全链路导入导出，自研几何内核与 B-rep/CSG/NURBS
+- JSON brief 或 Lua 脚本一键生成整栋建筑，headless ddc CLI
 
 ## 适用场景
 
-- 用自然语言描述让 AI 生成或修改建筑模型草稿
-- 读取/导出 IFC 文件并做碰撞与规则检查
-- 编写 JSON brief 或 Lua 脚本批量生成整楼、体育场等模型
-- 将模型工程量发布到 OpenConstructionERP 生成估价
+- 用自然语言描述改动，预览确认后生成墙体、房间、门窗
+- 从 JSON brief 生成整栋住宅并导出 IFC4
+- 打开与编辑 IFC/DWG/DXF 模型并出图纸
+- 通过 MCP 让外部 AI 客户端驱动编辑器建模
 
 ## 场景标签
 
- · 领域:建筑工程/CAD-BIM
+ · 领域:工程/建筑 CAD-BIM
 
 ## 证据(README 行号)
 
 > L5:  A free, open-source CAD-BIM editor that your AI can drive.
-> L61: readers. You describe a building in the built-in chat, over MCP or as a JSON brief; the editor
-> L63: nothing changes in your model until you press **Apply**. Bring a cloud model with your own key,
+> L61: OpenConstructionDesign is a CAD-BIM editor written in Rust, with its own geometry kernel and file
+> L263: The editor runs no AI service of its own and is not tied to a vendor. It speaks OpenAI-style chat
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `8e2d52a5776a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `89f7241065ff` · [字段定义](../../DATASET.md)*

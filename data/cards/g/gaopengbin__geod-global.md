@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/gaopengbin/geod-global) · [官网](https://geod-global.laogao.xyz) · 个人维护 · 中文 README
 
-**Windows 桌面遥感与地理空间数据聚合下载工具**
+**面向 GIS 用户的遥感与地理空间数据聚合下载桌面工具**
 
-面向 Windows 的地理空间数据工作区：聚合 17 大类、110 个可用数据条目（Sentinel/Landsat 影像、DEM、土地覆盖、气候、人口、矢量与地图服务等），支持按类型选源、区域检索、多选地图预览、下载与本地成果管理（出处、校验和、像元检视）。可自带模型（BYOK）连接为 Agent 模式，用自然语言准备检索与下载任务；本地使用无需 Global 账号。本版本仅覆盖 2D 数据，不含托管 AI、云同步与非 Windows 安装器。
+Windows 桌面工作区，聚合 17 类共 133 条数据源（含光学/SAR 影像、DEM、土地覆盖、气候海洋、人口、矢量与地图服务），按类型选择数据、区域检索、多选地图预览、下载并管理本地成果，附 SHA-256 校验与溯源信息。用户可手动探索，也可在设置中接入自带模型启用 Agent 模式生成检索与下载任务。本地使用无需注册账号，需 WebView2 运行时；仅支持 Windows x64 与 2D 数据。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 17 大类 110 个可用数据条目，含 STAC/COG/WMS/WMTS 等协议与本地格式
-- 选源→检索→多选预览→下载→本地检视的完整链路，输出出处与校验和
-- BYOK Agent：连接自有模型，经任务审核与持久任务执行检索下载
-- 无需 Node/Rust/Python/系统 GDAL，仅要求 WebView2
+- 聚合 17 类 133 条数据源（110 可用），覆盖 Sentinel、Landsat、DEM、矢量、地图服务
+- 区域检索、多选地图预览、持久化下载任务与原始像素/校验和检查
+- BYOK Agent：接入自带模型，通过本地工具准备检索与下载任务
+- 本地使用无需 Global 账号；安装包提供 SHA256SUMS 校验
 
 ## 适用场景
 
-- 按区域检索并下载 Sentinel-2、Landsat 等卫星影像与 DEM
-- 在一个工作区内管理土地覆盖、气候、人口等多源栅格与矢量数据
-- 连接自己的模型，用对话准备数据检索与下载任务
+- 批量下载某区域、某日期、特定云量的 Sentinel-2/Landsat 影像
+- 为 GIS 工作流获取 GLO-30 等高程数据
+- 按数据类型检索土地覆盖、人口、气候海洋等专题产品
+- 接入自己的模型让 Agent 准备检索与下载任务
 
 ## 场景标签
 
- · 领域:遥感/地理空间数据工具
+ · 领域:遥感/GIS 数据工具
 
 ## 证据(README 行号)
 
-> L6: **遥感影像与地理空间数据下载工具**：聚合卫星影像、DEM 高程、土地覆盖、气候海洋、人口、矢量与地图服务；支持区域检索、多选地图预览、下载与本地成果管理。
 > L17: Explore manually or connect your own model to prepare searches and download tasks with the Agent.
-> L68: - **Bring your own model:** scoped native tools, task review and persistent jobs. Home conversations and Explore si
+> L80: - **Bring your own model:** scoped native tools, task review and persistent jobs. Home conversations and Explore si
+> L106: general cross-grid processing and non-Windows installers are not included.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b9efb58c67f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `163f8017b20a` · [字段定义](../../DATASET.md)*

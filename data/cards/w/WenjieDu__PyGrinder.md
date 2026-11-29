@@ -2,15 +2,15 @@
 
 ⭐ 71 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/WenjieDu/PyGrinder) · [官网](https://pypots.com/ecosystem/#PyGrinder) · 个人维护
 
-**给数据科学家的 Python 工具包：按多种缺失机制向数据注入缺失值**
+**向真实数据引入缺失值的 Python 缺失模式模拟工具包**
 
-PyGrinder 是用于破坏数据完整性的 Python 工具包，提供多种缺失模式在给定数据上制造缺失值，包括 MCAR（完全随机）、MAR（随机）、MNAR（非随机）、子序列缺失与块缺失。它是 PyPOTS（部分可观测时间序列数据挖掘工具箱）的组成部分，原名 PyCorruptor，后为将缺失值生成功能与学习算法解耦而独立。适用场景如评估模型重建被破坏数据的能力、测试模型在部分可观测数据上的表现。以 Python 库形式提供，支持 conda、PyPI 与源码安装。
+PyGrinder 是 PyPOTS 生态中的缺失模拟层，独立发布，用于向完整数据引入缺失值以构造部分观测数据。实现 MCAR、MAR、多种 MNAR 统计机制，以及随机丢点、序列缺失、块缺失等时间结构化损坏策略；核心 API 同时接受 NumPy 数组与 PyTorch 张量，以 NaN 表示缺失值，并提供缺失率计算、掩码应用与填充等工具函数。要求 Python 3.10+，面向做模拟研究与时序基准实验的研究者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,26 @@ PyGrinder 是用于破坏数据完整性的 Python 工具包，提供多种缺�
 
 ## 能力要点
 
-- 支持 MCAR/MAR/MNAR 等多种缺失机制
-- 支持子序列缺失与块缺失模式
-- 从 PyPOTS 解耦独立，专司缺失值生成
+- 实现 MCAR/MAR/MNAR 及序列缺失、块缺失等缺失模式（含 mcar_little_test 诊断）
+- 核心 API 同时支持 NumPy 数组与 PyTorch 张量，缺失值用 NaN 表示
+- 提供 calc_missing_rate、fill_and_get_mask 等掩码与填充工具函数
+- 可独立使用，也可与 BenchPOTS、PyPOTS 组合做可复现实验
 
 ## 适用场景
 
-- 评估模型重建被破坏数据的能力
-- 模拟真实世界的部分可观测数据以测试模型表现
-- 为缺失值填补/插值研究构造实验数据
+- 为缺失值插补研究生成带可控缺失机制的测试数据
+- 构造带序列/块缺失的时序数据做基准评测
+- 用 Little 检验评估数据的 MCAR 假设
 
 ## 场景标签
 
- · 领域:数据科学/机器学习工具
+ · 领域:数据挖掘/数据科学工具
 
 ## 证据(README 行号)
 
-> L3: * a Python toolkit for grinding data beans into the incomplete *
-> L55: data. PyGrinder is such a tool to help you corrupt your data, which provides several patterns to create missing val
+> L51: PyGrinder is an open-source Python toolkit for **simulating missing values and manipulating partially observed data
+> L55: PyGrinder implements common statistical missingness mechanisms—including **MCAR**, **MAR**, and several **MNAR**
+> L57: missingness, and block missingness. Core corruption functions support both NumPy arrays and PyTorch tensors.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f8a4754534c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `63ccab74fcae` · [字段定义](../../DATASET.md)*

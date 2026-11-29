@@ -1,10 +1,10 @@
 # airmang/python-hwpx-automation
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护 · 中文 README
+⭐ 70 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
 
-**供 AI agent 读写编辑 HWPX 韩文文档的 Python 层与 MCP 服务器**
+**让 AI agent 读写、编辑与校验本地 HWPX 文档的 MCP 服务器**
 
-构建在 python-hwpx 引擎之上的应用层：提供文档创作、表单填写、试卷排版等 Python API 与 hwpx CLI，MCP 服务器通过 [mcp] extra 可选安装，供 Claude Desktop、VS Code、Gemini CLI、Cursor 等 MCP 客户端的 AI agent 调用。提供读取导航、搜索替换、原子化编辑（dry-run/回滚/幂等键）、表单填写三步事务、邮件合并、PDF 渲染等工具；保存经单一 SavePipeline 校验门，工作区路径限制防 traversal，无需韩文 Office 或 Windows，Python>=3.10。
+在 python-hwpx 引擎之上的应用包：提供 Markdown→HWPX 报告生成、表单按名称标签填充、邮件合并、HTML/PNG 预览、格式规则检查等能力，并附带 `hwpx` CLI、MCP 服务器与 Claude Code·Codex 插件。MCP 工具覆盖读取导航、搜索替换、表格表单填充、公文生成、渲染预览等；保存路径经 SavePipeline 完整性校验，支持 workspace 路径白名单与备份。运行于 Windows/macOS/Linux，无需安装 Hancom Office。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 声明式 create_document_from_plan 与公文规范 lint
-- 表单填写 analyze→apply→verify 的字节保留事务
-- 编辑支持 dry-run、回滚、幂等键与变更追踪
-- MCP 服务器可配 Claude Desktop/VS Code/Gemini CLI/Cursor 等，工作区根目录限制
+- MCP 服务器提供读取、编辑、表单填充、校验等多类 HWPX 工具，含高级模式
+- 为小上下文本地模型提供 minimal 档（仅 6 个粗粒度工具）
+- SavePipeline 保存门校验完整性/XML/OPC，失败不写入；copy first · smallest edit 工作流
+- 不依赖 Hancom Office 即可运行，可选 Hancom 渲染 PDF
 
 ## 适用场景
 
-- 让 Claude 等 AI agent 在本地安全修改 HWPX 文档
-- Python 脚本批量生成与填写 HWPX 表单
-- 将 HWPX/非 HWPX 文档转为 Markdown 供 agent 读取
+- 让 Claude Code / Codex 等 agent 自动编辑本地 HWPX 文档
+- Markdown 原稿批量生成报告格式的韩文公文
+- 按名称标签自动填充表单并做邮件合并
+- 在无 Hancom Office 的环境读取、检查 HWPX 文件
 
 ## 场景标签
 
-`文档解析` `AI 写作` · 领域:内容生成
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L19: 기본 설치는 MCP 없이 Python API와 `hwpx` CLI로 쓰고,
-> L20: 모델 컨텍스트 프로토콜(MCP) 서버는 필요할 때
-> L27: |🔌|`python-hwpx-automation`|저작·양식 채움 워크플로, `hwpx` CLI, 선택형 MCP 서버|
+> L28: |🔌|`python-hwpx-automation`|변환·양식 채움·메일 머지·미리보기·보고서 서식, `hwpx` CLI, MCP 서버, Claude Code·Codex 플러그인 (이 저장소)|
+> L83: ## MCP 서버
+> L140: 기본 모드에서 다수의 HWPX 도구를 제공하며, 고급 모드(`HWPX_AUTOMATION_ADVANCED=1`)에서 점검·검증용 도구가 추가됩니다.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8fe7bcd4c9ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b9585a490bbc` · [字段定义](../../DATASET.md)*

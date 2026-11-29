@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
 
-**本地一站式语言模型训练/微调/部署工作台**
+**一站式本地语言模型训练、微调与 Agent 开发工作室**
 
-从单个本地工作区覆盖语言模型研发全流程：从零训练字节级混合扩散-自回归模型、对本地或 Hugging Face 检查点做 LoRA/全量微调、流式聊天、AML/AMP 代理编排与调度、代理式 IDE 编码、评估，并导出 GGUF/ONNX/safetensors。设备自动按 CUDA→Intel XPU→Apple MPS→CPU 选择，面向小显存消费级 GPU。附带四份白皮书与 runbook，仓库不含预训练检查点，需自行训练或下载。
+面向语言模型研发的本地一体化工作台：从零训练字节级混合扩散-自回归小模型，微调本地或 Hugging Face 检查点，支持流式聊天、AML/AMP Agent 编排与定时调度、Agentic IDE 编码、评估，并导出 GGUF/ONNX/safetensors。设备选择自动在 CUDA→Intel XPU→Apple MPS→CPU 间切换，定位小显存 GPU；仓库不随附检查点，模型需自行下载或训练。随附 Sprint-DRV、SAINT、AXIOM、NCM 等技术的白皮书与 runbook。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 训练/微调/聊天/代理/IDE/评估/导出集中在一个本地 UI
-- 自动设备选择 CUDA→XPU→MPS→CPU，面向 8 GB 消费级 GPU
+- 单一本地 UI 覆盖数据、训练、微调、聊天、Agent、IDE、评估与导出
+- 自动 CUDA→XPU→MPS→CPU 设备选择，支持 8 GB 消费级 GPU 训练
 - 导出 LLaMA 架构 GGUF、Ollama Modelfile、ONNX 与 safetensors
-- 每项技术附白皮书、runbook 与实现代码
+- 内置 OpenAI 兼容本地 API 与 Agent 画布设计器
 
 ## 适用场景
 
-- 在小显存 GPU 上从零训练或微调语言模型
-- 本地编排代理工作流与定时任务
-- 把训练好的模型导出给 llama.cpp/Ollama 等运行时使用
-- 在代理式 IDE 中围绕模型代码开展研发
+- 在消费级小显存 GPU 上从头训练或微调语言模型
+- 本地编排定时运行的 Agent 流程与蜂群
+- 将训练好的模型导出后在 llama.cpp/Ollama 中运行
+- 在一个工作台内完成模型实验到部署的流程
 
 ## 场景标签
 
-`模型训练` `微调` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `微调` `模型训练` `模型量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: Mariana is a **one-stop research and development studio for language models**.
 > L30: - **One workspace** — data, training, fine-tuning, chat, agents, IDE, evaluation
-> L37: - **Portable models** — lossless AR export to GGUF, ONNX and safetensors, ready
+> L87: Device selection is automatic — **CUDA → Intel XPU → Apple MPS → CPU** — with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `c6d7b6d6cdaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `135aa8b9bead` · [字段定义](../../DATASET.md)*

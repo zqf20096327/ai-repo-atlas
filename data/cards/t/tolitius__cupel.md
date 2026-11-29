@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/tolitius/cupel) · [官网](https://cupel.run) · 个人维护
 
-**本地与云端 LLM 评分排行榜工具，带可配置裁判模型**
+**用自定义 prompt 和可配置 judge 给本地/云端 LLM 打分的评测工具**
 
-面向开发者的 LLM 评测工具：用自定义 prompt 对本地与云端模型采集回答，由可配置的裁判模型按 0–3 评分标准打分并给出理由，生成评分与速度（tok/s）的排行榜和各类别雷达图。支持多轮对话与工具调用评测、thinking 模型自动分离 think 块、按已知端口自动发现本地推理服务器（oMLX/Ollama/LM Studio/SGLang/llama.cpp）。提供浏览器 UI 与 CLI，首次启动附带示例数据。
+以 Python 包与安装脚本分发的 LLM 评测工具：用自定义 prompt 集（含多轮对话与工具调用）让被测模型生成回答，由任选的 judge 模型按 0–3 量规打分并给出理由，结果以 JSON 保存并在浏览器仪表盘中呈现排行榜、分数-速度散点与分类雷达图。自动探测常见本地推理服务器端口，支持从预设添加云端 provider 并验证 API key，LLM 可辅助生成 prompt 与量规；还支持将当前榜单发布为只读公开页（发布前扫描剔除敏感内容）。UI 打包在包内，启动后运行于 localhost:8042。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可配置裁判模型，0–3 评分标准含裁判理由
-- 支持本地（oMLX/Ollama/LM Studio/SGLang/llama.cpp）与云端（Anthropic/OpenRouter/OpenAI）模型
-- LLM 辅助起草测试 prompt 与评分标准
-- 自动发现本地推理服务器，结果保存为 JSON 可排序、打标签
+- 本地+云端多 provider 接入，自动探测本地推理服务器已知端口
+- 可配置 judge 模型按 0–3 量规打分并输出推理
+- 多轮对话与工具调用支持，`<think>` 块自动分离
+- LLM 辅助撰写 prompt 与量规；结果保存为 JSON 并可发布公开榜单
 
 ## 适用场景
 
-- 对比多个本地或云端模型在我的自定义任务上的表现
-- 生成评分与速度对比的模型排行榜
-- 为多轮对话和工具调用场景做模型评测
+- 对本地部署的模型跑自定义 prompt 集并按分数比较
+- 在浏览器中浏览各模型按类别的准确率与速度
+- 把自己的评测榜单发布为只读公开页面
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: score local and cloud LLMs with custom prompts and a configurable judge
 > L37: - **local + cloud** — oMLX, Ollama, LM Studio, SGLang, OpenRouter, Anthropic, OpenAI
-> L125: cloud providers can be added from presets (Anthropic, OpenRouter, OpenAI) or as custom endpoints. the settings pag
+> L38: - **configurable judge** — any model can score responses on a 0–3 rubric with reasoning
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `bc6a5952e914` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `070026c40e92` · [字段定义](../../DATASET.md)*

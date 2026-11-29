@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
-**数据集批量推理工具：行输入、任意 OpenAI 兼容端点、可恢复 parquet 输出**
+**把数据集逐行批量跑过任意 OpenAI 兼容端点的推理工具**
 
-Python 库 saturate：把数据集每行（或存储桶每文件）送入任意 OpenAI 兼容端点做 OCR、嵌入、分类、翻译、合成等推理，输出可恢复的 append-only parquet（或逐行文件 sink）。核心机制是拥塞感知的自适应并发窗口，用户不需选择并发数；支持 kill 后重跑、精确续跑、失败行为持久 error row。面向控制自有推理端点（vLLM/SGLang/TEI 等）的开发者。API 处于 0.x 实验期，需锁定版本；不支持 agent 多轮循环与按配额调度。
+saturate 是一个 Python 批量推理工具：将数据集的每一行或 bucket 中的每个文件通过用户指定的 OpenAI 兼容端点（vLLM、SGLang、TEI、Inference Endpoint 等）处理，输出可恢复的 parquet 数据集而非逐条响应。核心机制是拥塞感知的自适应并发窗口（类似 TCP 自动探测端点可持续吞吐），并处理重试、崩溃安全写入与断点续跑；失败行记录为持久 error row，重跑同一命令自动跳过已完成的 id。用途包括 OCR、嵌入、分类、抽取、翻译、合成等批量处理。README 标注为实验性，0.x 版本 API 可能无弃用期变更。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Python 库 saturate：把数据集每行（或存储桶每文件）送入任意 
 
 ## 能力要点
 
-- 拥塞感知自适应并发窗口，无需手动选并发数
-- crash-safe 的 append-only parquet 输出与精确 resume
-- 任意 OpenAI 兼容端点（vLLM/SGLang/TEI/llama.cpp/TGI 等）
-- 可组合的 pump() 四阶段分层与自定 IO sink 契约
+- 拥塞感知自适应并发窗口，无需手动设置并发数
+- 崩溃安全与断点续跑：kill 后重跑同一命令不重复不遗漏
+- 失败行持久记录为 error row，支持 retry_errors 与 healing
+- 输出 append-only parquet，可发布到 hf:// 数据集或 bucket
 
 ## 适用场景
 
-- 把百万级文本批量送入自建推理端点做嵌入或分类
-- 对整库扫描页做 OCR 并输出可发布的数据集
-- 在 HF Jobs 上跑单 GPU 的端到端批量推理脚本
+- 把整批页面扫描做 OCR 并输出为 parquet 数据集
+- 对千万级文本批量生成嵌入向量
+- 用自建 vLLM/SGLang 服务批量做分类、抽取或翻译
+- 在 HF Jobs 上单进程启动模型并灌完整个数据集
 
 ## 场景标签
 
- · 领域:LLM 基础设施/数据处理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L8: You point it at an endpoint you control — a vLLM server you just started, a SGLang Job,
-> L10: request, one that turns a response into output columns. It handles everything between:
-> L41: `pump()` is a plain blocking call. Already have a server running? Skip `Engine` and pass its URL:
+> L6: not a pile of responses. Any OpenAI-compatible endpoint in the middle.
+> L11: how many requests to keep in flight (congestion-aware, like TCP — it finds the endpoint's
+> L185: You never need `Engine`. Any server that speaks the OpenAI HTTP API — vLLM, SGLang,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2feeb808f867` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7d1fcc435d07` · [字段定义](../../DATASET.md)*

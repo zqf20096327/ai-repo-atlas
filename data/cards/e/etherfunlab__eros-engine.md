@@ -2,9 +2,9 @@
 
 ⭐ 79 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
-**Rust 编写的 AI 陪伴角色引擎：持久记忆、关系状态与角色决策**
+**Rust 编写的 AI 伴侣有状态核心引擎：记忆与关系建模**
 
-面向 AI 陪伴类产品的有状态核心引擎，以四个 Rust crate（core/store/llm/server）拆分领域逻辑、模型访问、持久化与 HTTP 服务。提供双层记忆、六维关系模型、生成前的 Persona Decision Engine、结构化用户画像、SSE 流式聊天、可打断的语音回合、可选的模拟世界与群聊（1 用户+3 角色）。默认 OpenRouter 模型路由，可配置 OpenAI 兼容端点；需自备 Postgres 16+ 与 pgvector。官方 Web 客户端闭源，需自带 UI 或嵌入 crate。
+面向构建 AI 伴侣产品的开发者，提供对话、记忆与关系状态的核心引擎：两层记忆、六维亲密度衰减模型、Persona 决策引擎、结构化用户画像、SSE 流式聊天与语音打断通道、群聊与世界模拟。以三个 crates.io 库加 Docker 发布的 HTTP 服务形式提供，需 Postgres 16+（pgvector）、OpenRouter API key 与认证源；官方 Web 客户端闭源，UI 需自备。许可证为 AGPL-3.0，提供商业授权联系方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双层记忆：稳定事实与共同经历、回调、未完话题并存
-- 六维关系模型：分级写入、随时间衰减，影响语气与是否回复
-- Persona Decision Engine 在生成前选择行动与内在状态，可选 LLM judge
-- SSE 流式聊天与支持 barge-in 的低延迟语音回合通道
+- 两层记忆与纪念日回访的关系故事存储
+- 六维亲密度随时间衰减并影响回复决策
+- SSE 流式聊天、语音打断通道与群聊（1 用户+3 persona）
+- OpenRouter 默认，可配置 OpenAI 兼容 providers 与 BYOK/BYOC
 
 ## 适用场景
 
-- 构建长期能记住同一用户、关系可演变的陪伴角色产品
-- 为日记、教练、导师类应用提供有状态的角色对话核心
-- 通过 Docker 部署引擎并以自研 UI 作为前端
+- 为伴侣/角色聊天类产品提供持久记忆与关系状态后端
+- 构建日记、教练、导师类长期陪伴应用
+- 嵌入自有 Rust 服务复用亲密度与画像流水线
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **An open-source Rust engine for AI companions that feel real: persistent memory, an evolving relationship model, an
-> L30: This is not a generic agent framework. It is the stateful core for products where one persona gets to know the same
-> L41: Four crates keep domain logic, model access, persistence, and the HTTP service separate. Run `eros-engine-server` a
+> L31: This is not a generic agent framework. It is the stateful core for products where one persona gets to know the same
+> L42: Four crates keep domain logic, model access, persistence, and the HTTP service separate. Run `eros-engine-server` a
+> L96: You need Rust, Postgres 16+ with `pgvector`, an OpenRouter API key, and one auth source. Voyage powers the default 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f62fc774a21e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `38813b7fae44` · [字段定义](../../DATASET.md)*

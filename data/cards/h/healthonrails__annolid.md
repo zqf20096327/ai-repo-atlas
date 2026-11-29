@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
-**科研动物视频的标注、分割、多目标追踪与行为分析桌面工具**
+**科研视频的动物标注、分割跟踪与行为分析桌面应用**
 
-面向动物行为研究的桌面应用加命令行工具：图像/视频标注（多边形、框、关键点、区域，保存 LabelMe 兼容格式）、基于实例分割的多动物追踪、稀疏身体部位关键点传播（DINOv3、TAPNext ONNX、CoWTracker）、行为事件打分与时间预算/区域指标导出。支持用一个标注种子帧初始化传播，模型经插件由 annolid-run 训练/预测/评估。GUI 内含 Annolid Bot 多模态助手，可接 MCP 外部工具。需 Python 3.10+，提供一键安装脚本，许可证为 CC BY-NC 4.0（禁商用）。
+面向研究视频的桌面应用与配套命令行工具：提供多边形/框/关键点/区域标注（保存 LabelMe 兼容格式），从单帧种子标注驱动实例分割与多动物跟踪，支持 DINOv3、TAPNext ONNX、CoWTracker 等关键点传播流程，并用 Timeline/Flags 记录行为事件、导出时间预算与区域指标。通过 `annolid-run` 插件体系运行训练/预测/评估任务。默认 GUI 精简安装，PyTorch、ONNX Runtime、SAM3 等大型运行时按需安装；GPU 等硬件要求取决于所选模型后端。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一个标注种子帧即可初始化多动物分割追踪
-- 关键点传播支持 DINOv3 / TAPNext ONNX / CoWTracker 工作流
-- annolid-run 模型插件化的训练/预测/评估，带 YAML 配置模板
-- 行为事件 Timeline/Flags 打分并导出时间预算、bout 计数与区域指标
+- 从一帧种子标注进行分割与多动物跟踪，10 分钟即可跑通示例流程
+- 关键点传播支持 DINOv3、TAPNext ONNX、CoWTracker 多种工作流
+- 插件式模型任务：`annolid-run` 统一执行 train/predict/evaluate
+- GUI 内置 Annolid Bot 多模态助手与可选 MCP 工具集成
 
 ## 适用场景
 
-- 给小鼠等实验动物视频做标注并追踪多个体身份
-- 追踪鼻尖、尾根等身体部位关键点
-- 打分并统计挖掘、直立等行为事件的时间预算
-- 训练/评估自己的实例分割模型用于行为学分析
+- 标注小鼠行为实验视频并跟踪多只动物的身份
+- 用时间预算和区域指标量化动物行为
+- 训练自定义分割模型并对新录像批量预测
 
 ## 场景标签
 
-`科研工具` `目标检测` `图像视频处理` · 领域:学习与行业
+`科研工具` `目标检测` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: > Annotate, segment, track, and analyze animals in research videos.
 > L11: Annolid brings image and video annotation, instance segmentation, multi-animal tracking, keypoint tracking, and beh
 > L26: |Track multiple animals|Use labeled seed frames with segmentation and tracking models, then review masks and identi
+> L37: The one-line installer sets up a source checkout and an isolated environment. Its default `gui` profile installs a 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6a5c9a68f4c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bebbe256880c` · [字段定义](../../DATASET.md)*

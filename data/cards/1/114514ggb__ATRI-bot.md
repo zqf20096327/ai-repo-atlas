@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护 · 中文 README
 
-**给 QQ 群聊用户的深度定制 LLM 聊天机器人**
+**对接 QQ 群聊的 LLM 机器人，提供记忆、工具调用与 Web 管理**
 
-基于 NapCat 对接 QQ 的群聊机器人，Python 编写，自主实现 LLM 聊天全链路：Function Calling、MCP 工具调用（内置 18 个工具）、结构化 JSON 决策输出；记忆系统含短期滑动上下文与基于 pgvector 的长期向量记忆（向量+pgroonga 全文双路召回、RRF 融合）。附带 Web 管理面板、插件系统、Docker 代码沙盒（可选）与 GPT-SoVITS 语音合成（可选）。仅支持 PostgreSQL，要求 Python 3.14，提供 Docker Compose 部署；作者自述为萌新私用的学习性质项目。
+基于 Python 的 QQ 群聊机器人，通过 NapCat（OneBot v11）对接 QQ，输出 LLM 生成的聊天回复。实现提示词构建、Function Calling 与 MCP 工具调用、结构化 JSON 决策；两级记忆系统结合 pgvector 长期向量记忆与 pgroonga 混合检索。内置 Web 管理面板支持在线聊天与配置编辑，提供 Docker Compose 与 uv/pip 两种部署路径。要求 Python 3.14，仅支持 PostgreSQL 数据库，沙盒代码执行依赖 Docker。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 完整 LLM 聊天链路：Function Calling、MCP 工具、结构化 JSON 决策
-- 两级记忆：短期滑动上下文 + pgvector 长期向量记忆（混合检索）
-- Web 管理面板：配置编辑、记忆浏览、在线聊天
-- 可选 Docker 代码沙盒与 GPT-SoVITS 语音合成
+- 两级记忆：短期滑动上下文 + pgvector 长期向量记忆，混合检索 RRF 融合
+- 支持 Function Calling、MCP 工具协议与 18 个内置工具
+- Web 管理面板：在线编辑配置、浏览器聊天、多会话与附件上传
+- 多供应商 Key 池轮询与备用模型自动降级切换
 
 ## 适用场景
 
-- 在 QQ 群里部署一个能记忆群友偏好、主动参与话题的聊天机器人
-- 让 Bot 通过工具调用搜索网页、执行代码、定时发言
-- 参考源码学习从零搭建 LLM Bot 的工程实践
+- 给 QQ 群部署一个有长期记忆和用户画像的聊天机器人
+- 学习 LLM Bot 从提示词、工具调用到记忆检索的完整实现
+- 在群里通过命令系统管理机器人权限与功能
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L45: 一个基于 **NapCat** 对接的 QQ Bot，以群聊场景为核心深度定制
-> L51: - **全异步高并发**：回复流程完全异步，支持多供应商 Key 池轮询，多群并发场景下也能稳定运行。
+> L45: 一个基于 **NapCat**（OneBot v11 协议端）对接的 QQ Bot，以群聊场景为核心深度定制
+> L34: - **完整的 LLM 聊天全链路**：从提示词构建、Function Calling、MCP 工具调用，到结构化 JSON 决策解析
+> L49: 完全自主实现的 LLM 聊天全链路，从输入处理到输出决策全部可控：
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `eeac807c0790` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3b4d4e83a30c` · [字段定义](../../DATASET.md)*

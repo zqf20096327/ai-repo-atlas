@@ -2,15 +2,15 @@
 
 ⭐ 64 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/WaveSpeedAI/wavespeed-comfyui) · [官网](https://wavespeed.ai) · 组织维护
 
-**ComfyUI 插件：在节点工作流中调用 WaveSpeed 托管的 600+ 图像/视频模型**
+**ComfyUI 插件节点：在工作流中调用 WaveSpeed 托管的数百个图像/视频生成模型**
 
-WaveSpeed AI 官方的 ComfyUI 自定义节点插件：通过单一 Predictor 节点以 API Key 访问托管的 600+ 生成模型，覆盖文生图、图生图、文/图生视频、文生音频、图生 3D 等 20+ 类别；节点按模型 schema 动态生成参数，输入输出兼容 ComfyUI IMAGE/VIDEO/AUDIO 张量，张量自动上传 CDN，输出为 URL 并可经 Preview 节点转回张量。需先安装 ComfyUI 并注册 WaveSpeed API Key（含免费档），通过 git clone 到 custom_nodes 并安装依赖使用；另支持在 Krita AI Diffusion 插件中复用节点。
+WaveSpeed AI 官方 ComfyUI 自定义节点，通过单一 Predictor 节点接入 600+ 托管模型，覆盖文生图、图生图、文生视频、视频增强、文生音频、图生 3D 等 20+ 类别。参数按模型 schema 自动生成，支持模糊搜索、张量自动上传 CDN、URL 输出经 Preview 节点转回 IMAGE/VIDEO 张量，可与 ComfyUI 原生节点串联多级管线。需已有 ComfyUI 与 WaveSpeed API key（有免费额度），生成在云端托管服务上运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ WaveSpeed AI 官方的 ComfyUI 自定义节点插件：通过单一 Predictor �
 
 ## 能力要点
 
-- 单一 Predictor 节点访问 600+ 托管模型，参数按模型 schema 动态生成
-- 覆盖文生图/视频、图生视频、文生音频、图生 3D 等 20+ 类生成任务
-- 兼容 ComfyUI IMAGE/VIDEO/AUDIO 张量，输入张量自动上传 CDN、输出可转回张量
-- 可通过 Krita AI Diffusion 插件无修改复用节点
+- 单一 Predictor 节点接入 600+ 托管模型，覆盖 20+ 生成类别
+- 按模型 schema 自动生成动态参数，支持数组与尺寸参数处理
+- 张量自动转换上传 CDN，URL 输出可经 Preview 节点转回张量
+- 支持工作流保存/恢复与多级 WaveSpeed 节点串联
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中调用 Seedream、Kling、Wan、Flux 等托管模型
-- 串联多阶段流水线：文生图→图像增强→图生视频
-- 不部署本地模型、依靠 API 免费额度做图像视频生成
+- 在 ComfyUI 工作流里调用 Seedance、Wan 等托管模型生成视频
+- 搭建文生图→图增强→图生视频的多阶段生成管线
+- 在 Krita AI Diffusion 中通过自定义图工作流使用这些模型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ WaveSpeed AI 官方的 ComfyUI 自定义节点插件：通过单一 Predictor �
 
 ## 证据(README 行号)
 
-> L10: Support for **20+ AI generation categories** including:
 > L20: - **Single Predictor Node** - Access 600+ AI models through one node
-> L35: - WaveSpeed AI API Key (free tier available)
+> L34: - ComfyUI installed
+> L78: 1. Get your API key from WaveSpeed AI
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d7a4f3578938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a60f7e07605f` · [字段定义](../../DATASET.md)*

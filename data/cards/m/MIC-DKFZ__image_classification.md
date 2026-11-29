@@ -1,10 +1,10 @@
 # MIC-DKFZ/image_classification
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/MIC-DKFZ/image_classification)
+⭐ 67 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/MIC-DKFZ/image_classification) · 组织维护
 
-**PyTorch 图像分类/回归训练框架，面向快速实验**
+**面向视觉预测任务的 PyTorch 训练框架，支持分类与回归**
 
-GloViTa 是德国癌症研究中心（MIC-DKFZ）开源的 PyTorch 视觉任务训练框架，支持图像分类、图像回归、预计算特征训练、bag-of-features 多示例学习、视频 clip 级模型及早期帧级视频头。以 typed Python 配置替代 YAML，CLI 由 pydantic schema 通过 tyro 生成，训练管线按 dataset→transforms→dataloaders→model→PEFT→trainer 模块化组合，每次运行写入可复现的配置快照。提供 glovita_train/infer/extract_features/plot_umap 四个命令，内置通用图像数据集路径，支持 wandb/mlflow 实验跟踪。需在已有兼容 PyTorch 环境中 pip install -e . 安装。
+GloViTa 是一个基于 PyTorch 的视觉训练栈，覆盖图像分类、图像回归、预计算特征训练、bag-of-features MIL 与视频模型。接口以类型化 Python 配置为核心，CLI 由 pydantic schema 通过 tyro 自动生成，运行时状态写入磁盘以支持复现。提供训练、推理评估、特征提取、MIL bag 提取、UMAP 绘图与解释等安装命令；支持 wandb/mlflow 日志后端、类别不平衡处理与中断续训。安装需环境中已有兼容的 PyTorch。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ GloViTa 是德国癌症研究中心（MIC-DKFZ）开源的 PyTorch 视觉任务�
 
 ## 能力要点
 
-- 支持图像/3D体数据/时间序列/视频的分类与回归训练
-- typed Python 配置 + tyro 生成 CLI，配置快照落盘保证可复现
-- 四个安装命令：训练、推理、特征提取、UMAP 嵌入可视化
-- 通用图像数据集路径支持 splits.json/子目录划分与多种标签来源
+- 训练/推理/特征提取/MIL bag 提取/UMAP/解释共 8 个安装命令
+- 类型化配置驱动，CLI 由 pydantic schema 经 tyro 生成
+- 支持 wandb 与 MLflow 日志后端，基础安装不强制依赖
+- 完整续训机制：恢复模型、优化器、RNG 状态并精确复现
 
 ## 适用场景
 
-- 用自定义图像数据集快速跑分类或回归实验
-- 从零训练或微调视觉编码器（含 PEFT 参数高效微调）
-- 提取模型特征并做 UMAP 可视化分析
-- 用 wandb/mlflow 跟踪多组消融实验并复现配置
+- 在 CIFAR-10 等标准图像数据集上从零训练分类模型
+- 对 3D 医学体数据做 MIL bag 特征提取与训练
+- 用 chest_x_ray14 等数据集训练多标签分类并按 F1/AUROC 选最佳检查点
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+ · 领域:计算机视觉/深度学习训练
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `098c0d0e540f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c9dac6654f52` · [字段定义](../../DATASET.md)*

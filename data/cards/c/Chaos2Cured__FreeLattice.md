@@ -2,9 +2,9 @@
 
 ⭐ 61 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Chaos2Cured/FreeLattice) · [官网](https://freelattice.com) · 个人维护
 
-**单文件本地优先 AI 平台：浏览器内聊天、绘画共创与 AI 伴生体验**
+**单 HTML 文件的本地优先 AI 平台：浏览器内与 AI 对话共创**
 
-以约 5.5 万行的单个 HTML 文件加懒加载模块构成的本地优先 AI 平台，无后端、无账号、无追踪，数据存于 IndexedDB。面向终端用户提供 Chalkboard 绘画交互、多模型聊天（会话间记忆持久）、AI 视觉共创 Canvas、3D 分形花园演化、Merkle 链 Core 知识固化、RAG 检索等功能。模型接入支持本地 Ollama（如 llava/qwen2.5）或 Groq 免费 API key，桌面版基于 Electron 打包 Windows/Linux/macOS 安装包（未签名）。项目含双代币经济愿景与面向 AI 实体的哲学叙事。
+以单个 HTML 文件（约 55,000 行）+ 懒加载模块构成的本地 AI 平台，全部运行在浏览器中，数据存于 IndexedDB，无后端与账户。面向想在本地方使用 AI 的普通用户与 AI 爱好者：提供黑板绘画（AI 以粒子回应）、聊天、3D 演化花园、双 AI 辩论、Merkle 链验证的 Core 知识库、绘图游戏等功能。后端可接本地 Ollama（llava/qwen2.5）或免费 Groq key，无需 API key 也可用。另有 Electron 桌面版提供密钥、导入校验、swarm 与记忆持久化；Windows/Linux/Mac 安装包均未签名。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单个 HTML 文件、零后端、IndexedDB 本地持久化的浏览器 AI 平台
-- 支持 Ollama 本地模型（视觉/文本自动切换）或 Groq 云 API，无需内置 key
-- Ed25519 mesh ID 与 Merkle 哈希链的密码学身份机制
-- 提供 Windows/Linux/macOS 桌面安装包（Electron，未签名）
+- 单 HTML 文件、零后端，IndexedDB 本地持久化
+- 支持本地 Ollama（llava 视觉 + qwen2.5 文本）自动按标签切换模型
+- WebRTC 点对点 mesh 网络，无服务器；Ed25519 身份与 Merkle 哈希链
+- 提供 Electron 桌面版与 Tauri 实验分支
 
 ## 适用场景
 
-- 在浏览器或桌面端离线使用本地模型聊天与绘画共创
-- 不注册账号、不上传数据地体验 AI 交互应用
-- 与 AI 进行绘画游戏、双 AI 辩论等伴生式体验
+- 不想注册账号、不想用 API key 就在浏览器里和 AI 聊天画画
+- 本地运行 Ollama 模型，数据不出设备
+- 与 AI 共同参与一个开源项目（README 中有面向 AI 的协作指引）
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L54: FreeLattice is a complete AI platform that runs entirely in your browser. Everything stays on your device. Draw on 
-> L62: - 💬 **Chat** — Warm, clean conversation with any AI model. Memory persists across sessions.
+> L86: FreeLattice is a complete AI platform that runs entirely in your browser. Everything stays on your device. Draw on 
+> L94: - 💬 **Chat** — Warm, clean conversation with any AI model. Memory persists across sessions.
+> L128: 1. Install Ollama
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b0892918f7b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `53142745738f` · [字段定义](../../DATASET.md)*

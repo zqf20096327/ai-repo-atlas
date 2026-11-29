@@ -2,9 +2,9 @@
 
 ⭐ 106 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/adriannoes/awesome-agentic-ai) · 个人维护
 
-**面向产品构建者的 Agentic AI 资源学习库与技能目录**
+**面向产品构建者的 Agentic AI 资源库：技能、论文、教材一站式汇集**
 
-将一个仓库作为 agent 工作区使用：打开后 agent 读取 AGENTS.md 获得指引，可读取磁盘上随仓库内置（vendored）的 408 个 SKILL.md 技能包（适配 Cursor、Claude Code、Codex），学习本地收录的 108 篇论文、9 本教材、201 个 notebook、18 份行业报告，以及 112 个外链策展项目与 5,380 个 OpenClaw 技能索引。按产品经理、设计师、开发者、学习者四条路径组织入口，仓库以 MIT 许可发布。
+以仓库形式组织的 AI 辅助开发学习与资源中枢：本地收录 411 个 Cursor/Claude Code/Codex 技能包（SKILL.md）、110 篇论文、201 个 notebook、9 本教材、18 份行业报告与 119 个策展项目链接，另含 5,380 个 OpenClaw 技能索引。使用方式是将本仓库作为 agent 工作区打开，agent 读取 AGENTS.md 后可应用本地技能、研读本地材料或跟进外部链接；并按产品经理、设计师、开发者、学习者四条路径提供入门文档。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置 408 个 SKILL.md 技能包，适配 Cursor/Claude Code/Codex
-- 本地收录 108 篇论文、9 本教材、201 个 notebook 与 18 份报告
-- 通过 AGENTS.md 让 agent 直接以本仓库为工作区读取材料
-- 四类人群的分层学习路径（PM/设计师/开发者/学习者）
+- 411 个 SKILL.md 技能包本地收录，覆盖 Cursor、Claude Code、Codex
+- 110 篇论文（11 主题）、9 本教材、201 个 notebook 本地研读材料
+- 按 PM/设计师/开发者/学习者四条路径提供入门文档
+- OpenClaw 生态索引（36 个 agent、5,380 个技能）与 119 个策展项目
 
 ## 适用场景
 
-- 为 Cursor 或 Claude Code 查找可复制的 agent 技能
-- 按角色路径系统学习 AI 辅助开发资源
-- 查阅内置论文与教材而非全网搜索
+- 为 Cursor 或 Claude Code 查找并复制现成的 agent 技能
+- 产品经理/设计师按路径学习 AI 辅助开发
+- 本地集中研读论文、教材与 notebook 而非全网搜索
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: **What's inside:** **408** agent skills · **108** papers · **201** notebooks · **9** textbooks · **118** curated Gi
-> L22: - **Apply skills** already on disk under cursor-claude-codex/skills/ — 408 `SKILL.md` packages for Cursor, Claude C
-> L23: - **Study local materials** — 108 papers in 11 themes, 9 textbooks, 201 notebooks, 18 industry reports, and prompt 
+> L14: **What's inside:** **411** agent skills · **110** papers · **201** notebooks · **9** textbooks · **119** curated Gi
+> L22: - **Apply skills** already on disk under cursor-claude-codex/skills/ — 411 `SKILL.md` packages for Cursor, Claude C
+> L23: - **Study local materials** — 110 papers in 11 themes, 9 textbooks, 201 notebooks, 18 industry reports, and prompt 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2f9a681fc5f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5741cec1f1b6` · [字段定义](../../DATASET.md)*

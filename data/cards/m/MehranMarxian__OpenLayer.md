@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MehranMarxian/OpenLayer) · [官网](https://mehran-ahmadi.com/OpenLayer/) · 个人维护
 
-**面向 Photoshop 的 ComfyUI 插件：本地生成 AI 图层并返回可编辑图层**
+**本地跑 ComfyUI 的 Photoshop 插件：生成/修补/分层结果直接落回图层**
 
-Adobe UXP 面板，嵌入 Photoshop 后连接本地 ComfyUI 服务器，提供 14 种生成工具（文生图、改图、局部重绘、扩图、放大、背景移除、深度/线稿/法线图、拆平图回图层等），生成结果以命名、可编辑的图层写回文档。安装经 Adobe Exchange 或 .ccx 双击，构建源码需 Node.js 18+ 与 UXP Developer Tool。要求 Photoshop 2024+、本地 ComfyUI 与 8GB+ VRAM GPU（目标 12GB）。Setup 卡片可一键下载 FLUX.2 Klein 4B（12.5GB）；Qwen-Image 2.1 预设为可选并标注研究许可。当前为 v0.39.0-alpha 公测版本，macOS 未验证。
+运行于 Photoshop 2024+ 的 UXP 面板插件，通过连接本机 ComfyUI 服务器调用本地模型，提供 16 个工具：文生图、指令编辑、 inpaint/outpaint、4x 放大与 SeedVR2 修复、背景移除、文本选择（SAM 3.1）、深度/线稿/法线贴图读取，以及把扁平图片拆回多图层的实验性 Unflatten。所有结果以真实命名图层写回文档，图像不上传云端。经 Adobe Exchange 或 .ccx 安装，另有 MCP Agent Bridge 可让 Claude/Codex 驱动面板。要求 8 GB+ 显存，目前为 beta，macOS 尚未测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Adobe UXP 面板，嵌入 Photoshop 后连接本地 ComfyUI 服务器，提供 1
 
 ## 能力要点
 
-- 14 种生成工具，结果以命名可编辑图层写回 Photoshop 文档
-- ComfyUI 本地运行，无云端/订阅/账号，数据不离开本机
-- Setup 一键下载 FLUX.2 Klein 4B（Apache-2.0，12.5GB）并校验
-- 通过 MCP（Agent Bridge）可由 Claude 或 Codex 驱动面板工具
+- 16 个工具覆盖生成、编辑、修补、放大、分割图层，结果以真实可编辑图层写回
+- 全程本地运行：模型与 ComfyUI 在用户自己的 GPU 上，无账号/订阅/上传
+- Start here 卡片一键下载 FLUX.2 Klein 4B 并直接出图；支持 Qwen-Image 2.1（opt-in 研究许可）
+- v0.50 支持粘贴自定义 ComfyUI 工作流并校验节点完整性；各工具经 MCP 暴露给 AI 助手
 
 ## 适用场景
 
-- 在 Photoshop 内直接文生图、改图并作为图层编辑
-- 局部重绘、扩图、放大与背景移除的工作流
-- 把一张平面照片拆回多个带透明蒙版的图层
+- 在 Photoshop 里直接文生图/局部重绘，图层不压平
+- 把单张照片拆成多个带透明度的图层便于后期编辑
+- 离线环境用自有 GPU 做 AI 图像工作流
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Adobe UXP 面板，嵌入 Photoshop 后连接本地 ComfyUI 服务器，提供 1
 
 ## 证据(README 行号)
 
-> L30: - **Fourteen generation tools**, from text-to-image and editing by instruction through inpainting and background re
-> L44: **How it fits together:** ComfyUI is a free app that runs AI image models on your own graphics card.
+> L5:  The free, open-source ComfyUI plugin for Photoshop.
+> L62: **How it fits together:** ComfyUI is a free app that runs AI image models on your own graphics card.
+> L77: |**Text to Image**|Generate a new layer from a prompt — or a transparent cut-out|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4b957365ee33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `aa750dec073c` · [字段定义](../../DATASET.md)*

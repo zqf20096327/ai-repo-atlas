@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
 
-**求职者上传 CV 与 JD，多 agent 生成定制简历与面试准备材料**
+**面向求职者的多 Agent 系统：定制简历、公司调研与面试准备**
 
-基于 LangGraph + DeepAgents 的自托管多 agent 职业准备应用：career agent 读取用户 CV 与职位描述（可粘贴 JD URL），分派研究、简历改写、面试教练三个子 agent，产出定制简历 PDF、公司调研、逐轮 STAR 故事、面试日 battlecard 与时间盒学习计划，支持对话式迭代修改。另有 analytics agent 通过只读 ClickHouse 查询回答产品自身使用问题。全栈（前端、后端、Postgres、Redis、对象存储、分析栈）以 Docker Compose 运行；模型可在应用内运行时切换，支持 OpenAI/Anthropic/Google 免费档及 Ollama/LM Studio 本地方案；需配置 OPENAI、TAVILY、LLAMA_CLOUD 等 API key。托管的 next-role.dev 标注即将上线。
+NextRole 是一个求职准备的 GenAI 应用：用户上传简历和目标职位描述（或 JD 链接），多 Agent 系统生成定制简历 PDF（rendercv 渲染）、基于实时网络检索的公司与岗位匹配分析、分轮次的 STAR 面试准备文档和面试当日速查卡。支持多轮对话迭代修改，内置文件工作区，并可通过应用内配置对话框在运行时切换主/子 Agent 模型。全栈（前端、后端、Postgres、Redis、对象存储、ClickHouse/Dagster/Cube/Superset 分析栈）通过 Docker 运行；LLM 调用需用户提供 API key，支持自托管与多用户配额限制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- career agent 分派 3 个专职子 agent 并行生成简历改写与面试教练内容
-- 运行时可切换主/子 agent 模型，支持 Ollama/LM Studio 本地运行
-- analytics agent 只读查询 ClickHouse 仓库并生成持久化图表
-- 分析栈（ClickHouse/dbt/Cube/Superset/Dagster）随同一 compose 文件运行
+- 简历按 JD 与公司调研改写并渲染为可再编辑的 PDF
+- 多轮对话流式迭代修改产物，各文件由对应 Agent 负责
+- 应用内对话框在运行时切换主/子 Agent 模型，支持本地端点
+- 内置分析栈与第二个 Agent，用图表回答产品用量、成本等问题
 
 ## 适用场景
 
-- 针对目标 JD 定制简历并生成面试逐轮准备材料
-- 面试前快速生成公司调研与面试日速查卡
-- 按 1 个月/2 周/3 小时生成时间盒备考计划
-- 自部署后通过数据分析 agent 查看使用与成本指标
+- 投递前把简历按具体 JD 定制改写
+- 面试前生成逐轮次的 STAR 故事与速查卡
+- 内部晋升或跳槽前做公司背景调研
+- 自托管并用量化额度控制团队共享部署
 
 ## 场景标签
 
-`多智能体` `数据分析` `AI 写作` · 领域:Agent 开发
+`多智能体` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **Upload your CV + a job description. Get a tailored resume PDF, a researched interview-prep doc, and a day-of batt
 > L35: Preparing for an interview takes hours of tedious resume tailoring and company research. **NextRole automates the h
+> L43: - 💬 **Iterate by chatting** — "add a 4th round", "add React to my skills" — streaming multi-turn edits, with the ri
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `a12a0882a55b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `082d45fe200a` · [字段定义](../../DATASET.md)*

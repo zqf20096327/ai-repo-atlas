@@ -2,9 +2,9 @@
 
 ⭐ 61 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/zhanglongxiao111/indesign-cli) · [官网](https://github.com/zhanglongxiao111/indesign-cli/releases/latest) · 个人维护 · 中文 README
 
-**让 AI Agent 通过 CLI 直接操作 Adobe InDesign 的工具桥**
+**给 AI Agent 提供 InDesign 自动化能力的命令行工具**
 
-把 Adobe InDesign 的自动化能力包装成 Agent 友好的命令行工具：注册表固定包含 150 个 InDesign 工具（文档、页面、母版、文本、样式、导出、Book、模板槽位、JSX 脚本执行等），叠加 server/session/script.run/export.verify/tool.batch 等原生命令，支持项目级插件接入（如内置 HTML↔InDesign 转换域）。Agent 可通过 tool domains/search/schema 按需加载工具说明以节省 token，输出为结构化 JSON。仅支持 Windows，需本机安装 InDesign 桌面版（推荐 2024-2026），通过 COM 链路连接。提供离线 Setup 安装与源码开发两种方式，非给人类手动排版的工具，也不是独立排版引擎。
+indesign-cli 把 Adobe InDesign 的自动化能力包装为 Agent 友好的 CLI：固定包含 150 个工具，覆盖文档、页面、文本、样式、导出、Book、模板槽位与 JSX 脚本执行等，输出紧凑单行 JSON 并统一错误码。通过 tool domains/search/schema 按需加载工具说明以节省 token 上下文；支持项目级插件（如 html-indesign 域）与导出产物验证。仅支持 Windows，要求本机装有 Adobe InDesign 桌面版并与其在同一用户会话；面向想让 Agent 自动操作 InDesign 的开发者与团队，非人类手动排版工具。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 150 个 InDesign 工具的注册表，覆盖文档/文本/样式/导出/Book/模板槽位/JSX 执行
-- tool domains/search/schema 分域按需加载，减少 Agent 上下文占用
-- export verify 验证 PDF/IDML 等导出物真实生成
-- 项目级插件机制，内置 HTML↔InDesign 转换域（成品安装）
+- 150 个固定工具覆盖文档、样式、导出、Book、模板槽位等域
+- tool domains/search/schema 按需加载工具说明，输出紧凑 JSON 省 token
+- 统一 JSON envelope 错误码与 export verify 导出物验证
+- Windows 离线 Setup 打包 Node/winax/HTML 插件，免装 npm 免编译
 
 ## 适用场景
 
-- 让 AI Agent 自动生成画册、汇报文档、品牌手册等排版产物
-- HTML/JSON/模板到 InDesign 的转换项目
-- Agent 工作流中执行 JSX 脚本并验证真实导出结果
+- 让 AI Agent 自动生成画册、汇报、品牌手册等 InDesign 文档
+- 把 HTML/JSON/模板转换为 InDesign 排版
+- 脚本化验证 PDF/IDML 等真实导出产物
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: 让 AI Agent 直接操作 Adobe InDesign 的命令行工具。
 > L7: `indesign-cli` 把 InDesign 的自动化能力包装成 Agent 友好的 CLI：Agent 可以查询工具、执行 JSX 脚本、调用排版能力、验证导出文件，并按需配合项目级 Skill 使用。
-> L26: 它不是一个给人类手动排版的 CLI，也不是一个新的排版引擎。它更像是 AI 项目和 InDesign 之间的稳定桥梁。
+> L11: 如果你正在做 **AI 生成画册、建筑汇报、品牌手册、版式模板、HTML 转 InDesign** 这类项目，它可以让 Agent 不再靠“猜坐标”和“手搓脚本”工作，而是通过稳定的命令和结构化返回值操作真实 InDesign。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `72a08a072bd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5ef4b88f64df` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4) · 组织维护 · 中文 README
 
-**腾讯混元 770B MoE 开源多模态大模型权重发布**
+**腾讯混元开源的 770B MoE 多模态大模型权重**
 
-腾讯混元团队发布的开源权重模型仓库：提供 Hy4（Instruct）、Hy4-FP8（量化）与 Hy4 base 三个权重的下载入口（Hugging Face/ModelScope/GitCode），并附模型规格表、预训练基准评测、部署方法（vLLM/SGLang 启动 OpenAI 兼容 API）与量化工具链说明。面向需要自行部署或研究该模型架构的开发者与研究人员；README 未提供在线服务，部署需大显存环境。
+腾讯 Hy 团队发布的开源权重模型卡：MoE 架构，总参数 770B、每 token 激活 49B（文本）+1.23B（视觉），支持文本与图像理解，上下文长度 1M，内置 DFly2 投机解码草稿模块与 FP8/GGUF 量化版本。附预训练基准评测表、能力说明（计算机操作、前端与游戏开发、金融办公、科研、个人助理）与已知局限。权重发布在 Hugging Face、ModelScope、AtomGit，部署路径为 vLLM/SGLang 起 OpenAI 兼容 API 服务。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 770B 总参数 / 每 token 49B 激活的 MoE 架构，上下文长度 1M tokens
-- 支持文本、图像、视频理解，附 1.23B ViT 视觉编码器
-- 内置 DFly2 3.3B 投机解码 drafter，复用 KV cache 与稀疏索引
-- 提供 FP8 量化权重及 AngelSlim 压缩工具包
+- 770B 总参/49B 激活的 MoE 架构，上下文长度 1M tokens
+- Gated DSA 稀疏注意力与 DFly2 投机解码（KV cache 共享、常数开销）
+- 提供 Instruct、FP8 量化、base 三种权重及 GGUF 压缩版本
+- 支持 computer-use、多模态理解与 reasoning_effort 推理模式切换
 
 ## 适用场景
 
-- 自建推理服务处理长文本与多模态理解任务
-- 研究 MoE、稀疏注意力与投机解码架构
-- 金融/办公/前端/游戏开发等工作流任务的本地化部署
+- 自建 OpenAI 兼容 API 服务进行长文本与图像理解
+- 前端/游戏开发与金融办公类任务的大模型选型评估
+- 基于开源权重做量化压缩与推理优化实验
 
 ## 场景标签
 
-`多模态` `推理引擎` `模型量化` · 领域:感知与多模态
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L19: **Hy4** is a new-generation Mixture-of-Experts (MoE) flagship model developed by the Tencent Hy Team, supporting te
+> L159: * We open-source **Hy4**, **Hy4-FP8**, and the pre-trained **Hy4 base** model weights on Hugging Face, ModelScope,
 > L173: Deploy Hy4 with vLLM or SGLang first, then call the OpenAI-compatible API:
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `799b86862943` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `91698894017e` · [字段定义](../../DATASET.md)*

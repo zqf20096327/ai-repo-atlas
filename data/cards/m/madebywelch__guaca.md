@@ -2,9 +2,9 @@
 
 ⭐ 60 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/madebywelch/guaca) · [官网](https://guaca.bot/) · 个人维护
 
-**让多个 AI agent 协作工作的自托管桌面工作区**
+**自托管多智能体群组桌面应用，后台代办只推送要事**
 
-基于 Tauri/Rust/React 的桌面应用：将 AI agent 组织为隔离的 group，agent 之间可通信、委派任务、保留各自记忆与工作笔记，并通过 MCP 插件连接外部服务。后端 workspace 运行于容器，可部署在本地或自有 VPS，桌面端作为窗口连接。浏览器能力经 Kernel、虚拟计算机经 E2B（需对应厂商 API key）。消息层设计参考 MCP/ACP/A2A/ANP 四种 agent 互操作协议。目前桌面端仅支持 macOS，需从源码构建（Node.js、pnpm、Rust、Xcode CLI），本地 workspace 需 Docker。AGPL v3 许可。
+在自有 Mac 或服务器上以容器运行一组 AI agent 的桌面应用：用户提问后 agent 之间互相转交并完成任务，需要用户介入或批量产出时通过应用与手机推送通知。每个 agent 以角色形象显示真实状态（工作/等待/卡住/休眠）；按隔离的 group 组织，通过 MCP server 连接器接入外部服务，开箱支持网页搜索、读取页面与计算器，可另接浏览器或云端计算环境。后端为单主机进程 guacad，桌面端目前支持 macOS。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 分组隔离管理，组内含独立 agent、设置与插件
-- 插件为 MCP server，可控制各 agent 的插件与工具权限
-- workspace 容器化，可本地运行或连接 VPS 持续运行
-- 消息层设计参考 MCP/ACP/A2A/ANP 互操作协议
+- agent 间互相转交任务的群组协作，异步通知推送至手机
+- 每个 agent 以形象面部显示真实运行状态
+- 通过 MCP 连接器接入外部服务，支持自选模型提供方，无需账号
+- 签名公证的 macOS universal dmg 安装包，附 SHA-256 校验
 
 ## 适用场景
 
-- 在自己电脑或 VPS 上搭建多个协作 AI agent 的工作区
-- 通过 MCP 插件让 agent 接入外部服务
-- 让 agent 在关闭笔记本后于服务器上继续工作
+- 在自有服务器上挂一组 agent 持续跑任务，合上笔记本也不中断
+- 多个 agent 分工处理问题并互相审核，只需看推送结果
+- 通过连接器让 agent 访问自有服务与工具
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A desktop app for AI agents that work together.**
-> L14: Organize your agents into **groups**: isolated spaces with their own collection
+> L7: Guaca is a group of agents you run yourself. You ask one, and they hand work to
+> L17: Guaca is free and open source under the AGPL. The agents run in one host,
+> L21: the model providers you choose, and no account is needed.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `54edffb53e55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0ad3cfd9eb19` · [字段定义](../../DATASET.md)*

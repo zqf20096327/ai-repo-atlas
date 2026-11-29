@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/dermatologist/pyomop) · [官网](https://nuchange.ca/2025/08/vibe-coding-fhir-to-omop-cdm.html?github) · 个人维护
 
-**管理 OHDSI OMOP 临床数据库的 Python 工具库**
+**OMOP 临床数据模型 Python 管理库，支持自然语言查询与 MCP**
 
-面向研究者和开发者的 OMOP CDM（v5.4/v6）数据库工具库，基于 SQLAlchemy，支持 SQLite/PostgreSQL/MySQL：创建 CDM 表、加载词表、导入 FHIR Bulk NDJSON 并做概念映射、执行 OHDSI QueryLibrary、导出 PyHealth 兼容格式。AI 相关功能以可选组件提供：langchain 驱动的自然语言查询（pip install pyomop[llm]）、MCP 服务器（stdio/HTTP 传输、8 个工具）、Agent 辅助 ETL 与基于 skill 的映射 JSON 生成。
+面向处理 OHDSI OMOP 通用数据模型（CDM v5.4/v6）的 Python 开发者与医疗数据研究者，基于 SQLAlchemy 与 pandas 提供：空 CDM 架构创建、术语查表与层级遍历、FHIR Bulk Export NDJSON 导入并做词汇对齐、Eunomia 样例数据集导入、QueryLibrary 一行执行，以及 PyHealth/PatientLevelPrediction 可用的导出格式。AI 相关能力包括：自然语言生成并执行 SQL（需 pip install pyomop[llm]）、内置 MCP server（stdio/HTTP 两种传输）供 Claude/Copilot 等客户端调用建库、查表、校验与执行 SQL；另提供 Agent 辅助 ETL 与 npx 安装的 mapping 生成技能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- FHIR Bulk NDJSON 导入 OMOP CDM 并做 source_value→concept_id 映射
-- MCP 服务器（stdio/HTTP）暴露 create_cdm、run_sql 等 8 个工具，适配 Claude desktop 等 MCP 客户端
-- 可选 langchain 自然语言查询（pyomop[llm]）
-- Agent 辅助 ETL（beta）：--extract-schema 生成 schema Markdown 供 AI 生成映射 JSON
+- 自然语言提问自动生成并执行 SQL（可选 llm extra）
+- 内置 MCP server，暴露 create_cdm/run_sql/check_sql 等 8 个工具
+- FHIR Bulk Export NDJSON 导入 OMOP CDM 并做词汇对齐
+- 支持 SQLite/PostgreSQL/MySQL，环境变量统一配置连接
 
 ## 适用场景
 
-- 在 SQLite/PostgreSQL/MySQL 上创建并管理 OMOP CDM 数据库
-- 把 FHIR Bulk Export 数据转换入库做临床数据分析
-- 让 Claude 等 MCP 客户端直接对 OMOP 数据库建库、查表、执行 SQL
-- 导出 PyHealth 兼容格式用于医疗机器学习流程
+- 为研究快速创建 OMOP CDM 空库并导入 FHIR 数据
+- 用自然语言查询 OMOP 数据库而不写 SQL
+- 通过 MCP 在 Claude/Copilot 中对话式探索临床数据
+- 导出数据接入 PyHealth 或 R 的机器学习管线
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: **pyomop** is your OMOP Swiss Army Knife 🔧 for working with OHDSI OMOP Common Data Model (CDM) v5.4 or v6 compliant
-> L18: - LLM-based natural language queries via langchain. Usage.
+> L23: pyomop bridges this gap by providing Python-native tools for the OHDSI OMOP Common Data Model (CDM) v5.4/v6. Built 
+> L29: |🤖 **LLM-Powered Queries**|Ask questions in natural language and get SQL queries executed automatically. No SQL kno
+> L131: pyomop includes an MCP (Model Context Protocol) server that exposes tools for interacting with OMOP CDM databases.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `291c24b9fc82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8a9838419d01` · [字段定义](../../DATASET.md)*

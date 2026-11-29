@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/xiaohui5206/let-ai-read-video) · 个人维护 · 中文 README
 
-**本地视频阅读工具：B站/本地视频转为带时间戳的文稿与关键帧**
+**本地视频阅读工具：生成带时间戳文字稿与关键帧**
 
-在本地把B站链接、本地文件或B站客户端缓存处理为带时间戳的文字稿（faster-whisper GPU 转写）与场景感知关键帧（ffmpeg 抽帧），可导出 TXT/SRT/PDF，产物含 t=MM:SS 时间戳与结构化 JSON。提供浏览器 Web UI（127.0.0.1:8765，无需 Agent），同时保留 SKILL.md Agent 工作流与 CLI。限 Windows + Python 3.10+，首次安装需联网下载 ffmpeg/yt-dlp 与模型权重；转写不调用第三方云端音视频 API。
+把 B 站视频（链接/本地文件/客户端缓存）在本机处理成带时间戳的文字稿、关键帧与可导出 PDF。机制上用本地 Whisper 语音转写（tiny/small/medium 三档，首次联网下载权重）与 ffmpeg 抽帧，产物含 TXT/SRT/JSON 与结构化数据。面向不想把音视频数据传出本机的用户：只监听 127.0.0.1，不调用云端音视频 API。仅支持 Windows + Python 3.10+，可通过 setup.py 安装；另保留 SKILL.md Agent 工作流与 watch.py 命令行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- faster-whisper GPU 转写 + ffmpeg 场景感知抽帧，双通道带 t=MM:SS 时间戳
-- 支持视频链接/本地文件/B站缓存三种来源，多P与批量处理
-- 本地 Web UI（仅监听 127.0.0.1），也可作为 AI Agent skill（SKILL.md）与 CLI 使用
-- 产物含 TXT/SRT/关键帧 PDF 及 transcript.json 等结构化数据
+- faster-whisper 本地转写，三档模型，TXT/SRT/JSON 全出
+- ffmpeg 抽帧，带时间戳关键帧、去重与 PDF 自动导出
+- 关键字定位关键帧：回归文字稿命中时刻定向补帧
+- 支持 B 站链接/本地文件/缓存目录三种来源与批量任务
 
 ## 适用场景
 
-- 把B站视频转成带时间戳的文字稿和关键帧便于阅读检索
-- 给 AI Agent 提供可引用时间戳的视频内容输入
-- 离线处理本地视频生成 PDF 关键帧摘录
+- 把 B 站视频离线转成可检索的文字稿
+- 给 AI 工作流提供带 t=MM:SS 时间戳的视频素材
+- 批量生成长视频的关键帧图解 PDF
 
 ## 场景标签
 
-`语音识别` `多模态` · 领域:感知与多模态
+`语音识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L1: # Let AI Read Video!（video-watch）v2.0.0
 > L3: 把 B站视频（链接 / 本地文件 / 客户端缓存）在本机处理成**带时间戳的文字稿 + 关键帧 + 可导出的 PDF**。浏览器里点按钮即可完成，**不需要 AI Agent，数据不出机**。
-> L5: *Give any AI agent the ability to truly watch videos — local media preprocessing, zero external audio/video APIs. On
-> L72: SKILL.md 的 Agent 工作流、`watch.py` 命令行、review/refine 审查补帧协议 全部保留，与 Web UI 共存。
+> L22: - **文字稿**：本地 Whisper 语音转写，带逐句时间戳；转写模型三档可选（快速 tiny / 均衡 small / 精准 medium，仅影响文字稿质量），TXT / SRT / JSON 全出
+> L29: - **本地与隐私**：只监听 127.0.0.1，不调用云端音视频 API，URL 凭据全程脱敏；有 N 卡转写提速 10～50 倍
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `da0038c75d1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9d6d23782706` · [字段定义](../../DATASET.md)*

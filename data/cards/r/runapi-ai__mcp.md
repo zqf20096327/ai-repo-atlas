@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/runapi-ai/mcp) · [官网](https://runapi.ai) · 组织维护
 
-**连接 RunAPI 的 MCP 服务器：模型发现、定价查询与媒体任务创建**
+**让 MCP 编码助手接入 RunAPI 媒体模型目录与任务创建的服务器**
 
-面向 MCP 兼容编码工具的 RunAPI 客户端：提供 9 个工具，涵盖浏览 160+ 模型目录（图像/视频/音频/实用 4 种模态）、查看模型输入约束与运行时定价、提示词搜索、创建媒体任务（需幂等键）、查询任务状态与账户余额。目录类工具无需 API key（使用构建时内嵌合约数据），认证操作通过浏览器登录、RUNAPI_API_KEY 或共享配置完成。本包为纯客户端，不运行本地生成后端；提供本地 stdio 与托管远程 MCP 两种接入方式。
+RunAPI MCP Server 将 MCP 兼容编码工具连接到 RunAPI 平台，提供 8 个工具：浏览 160+ 模型目录（图像/视频/音频/utility 四类模态）、查询运行时价格、搜索提示示例、浏览器登录、创建媒体任务（要求调用方生成幂等键）、查询任务状态与账户余额。发现类工具免 API key，使用构建期内嵌目录；认证类操作需 RunAPI 登录或环境变量密钥。本体为纯客户端，不运行本地生成后端，另提供 https://mcp.runapi.ai/mcp 托管端点。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 9 个工具覆盖模型目录、定价、提示词搜索、任务创建与余额查询
-- 目录/定价/提示词工具无需 API key，基于内嵌合约数据
-- create_task 支持幂等键与等待/非等待两种模式
-- 提供 Claude Code、Cursor、VS Code、Windsurf、Roo Code 配置生成
+- 8 个 MCP 工具覆盖模型发现、价格查询、提示搜索、任务创建与余额检查
+- 160+ 可执行模型覆盖图像、视频、音频与 utility 四种模态
+- create_task 强制幂等键（1-512 字符），支持等待（SSE，最长 300 秒）与立即返回两种模式
+- 托管 MCP 端点无需 Node.js 安装，支持 OAuth 或 bearer 密钥
 
 ## 适用场景
 
-- 在编码助手中按模态查找并比较 RunAPI 生成模型与当前定价
-- 让助手选好模型并直接创建图像/视频/音乐生成任务
-- CI 或无头环境通过 RUNAPI_API_KEY 查询任务状态与余额
+- 在编码助手内用自然语言查找可用的媒体生成模型及当前价格
+- 通过对话式助手生成产品图、视频或音乐任务并跟踪完成状态
+- 团队在仓库中共享同一份 .mcp.json MCP 服务器配置
+- 无头/CI 环境用环境变量密钥调用任务与余额工具
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L20: RunAPI MCP Server connects MCP-compatible coding tools to RunAPI.
 > L26: This package is a pure client.
+> L97: The catalog, pricing, and prompt search tools are designed for funnel-top discovery inside coding tools.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `63f682138d76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bdeecd9015c4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/shenyangs/Guanlan) · [官网](https://Guanlan.xin) · 个人维护 · 中文 README
 
-**给 AI Agent 的中文互联网研究与信源路由 CLI 工具**
+**给 AI Agent 用的中文互联网研究、阅读与信源路由 CLI**
 
-面向 AI Agent 的 CLI 工具，提供中文网页搜索、信源路由（政策/口碑/技术/产业分流）、网页转 Markdown 阅读、热榜观察、股票财经结构化入口与证据包输出；research 命令返回 evidence_bundle_v1，Archive 保留可回查快照，case 支持可暂停恢复的研究任务，watch 固化长期意图。默认只读、明源，不读取 Cookie 等私密数据。Python 3.10+，经 uv/pipx/Homebrew 安装，当前为 Alpha 阶段，部分平台能力为 opt-in/experimental。
+面向 AI Agent 的中文互联网研究 CLI 工具（Alpha 阶段）：提供中文网页搜索与去重排序、按内容类型路由信源（官方/党央媒/社区/垂类媒体/RSS）、网页转 Markdown 阅读（公众号专项抽取）、热榜观察、股票财经结构化入口，并输出可追溯的证据包（evidence_bundle_v1、本地归档快照、段落偏移）。支持 MCP profile 与本地持久化研究任务（暂停/恢复/审计）。默认只读、不读取 Cookie 与登录态，高风险平台能力标记为 opt-in/experimental。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 信源路由：按主题类型分流到官方源、社区、RSS、垂类媒体
-- research --format json 增量返回 evidence_bundle_v1 证据来源链
-- case 可恢复研究任务与 watch 长期意图雷达
-- 默认只读安全边界：不读 Cookie/登录态，不自动互动
+- 信源路由：按政策/口碑/技术/产业分派到对应信源类型
+- 证据包与来源链：research --format json 返回 evidence_bundle_v1，Archive 保留不可变快照
+- 可恢复研究任务：case 持久化状态，支持暂停/恢复/取消/审计
+- 默认只读边界：不读 Cookie/登录态，不自动发帖互动
 
 ## 适用场景
 
-- 让 Agent 做中文互联网研究时获得可追溯的证据上下文
-- 观察中文热榜与 RSS 感知当日热点
-- 长周期课题固化 standing intent 持续发现新线索
+- 让 Agent 研究中文政策、产业、技术话题并拿到带来源的证据
+- 观察中文互联网热榜与 RSS 动态作为研究线索
+- 归档网页并比较不同时点的快照差异
+- 把长时研究固化为可暂停恢复的本地任务
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L5:  临流观势，循源取义。观澜是面向 AI Agent 的中文互联网研究工具：会路由信源、阅读网页、观察热榜、整理证据。
 > L29: 观澜不是“又一个搜索 CLI”，而是给 AI Agent 用的中文互联网研究底座：它会先判断该去哪里找，再把网页、热榜、RSS、官方源、垂类媒体和社区样本整理成可追溯的证据上下文。
-> L43: 2. **信源路由**：政策看官方和党央媒，口碑看社区样本，技术看开发者与 RSS，产业看垂类媒体。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `be123096f5e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fd441d365031` · [字段定义](../../DATASET.md)*

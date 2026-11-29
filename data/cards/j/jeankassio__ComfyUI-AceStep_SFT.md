@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/jeankassio/ComfyUI-AceStep_SFT) · [官网](https://somora.media) · 个人维护
 
-**ComfyUI 节点套件：运行 AceStep 1.5 SFT 音乐生成模型**
+**ComfyUI 节点：运行 AceStep 1.5 SFT 音乐生成模型**
 
-为 ComfyUI 实现音乐生成模型 AceStep 1.5 SFT（监督微调版）的模块化节点套件，从官方 AceStep 工作流出发，扩展条件控制与质量选项：可选参考音频加载器、APG 引导模式（含 apg_denoised / 联合投影）、timbre_cls_token 修正、LM codes 强度、FP32 调度构建、guidance_rescale 与 RMS 上限等实验参数，并对齐官方 Gradio 管线的默认采样设置。附带 ScragVAE 可选解码器对比与两处 ComfyUI 核心修复（更新 ComfyUI 可能被覆盖）。供在 ComfyUI 中运行与调参该模型的用户使用。
+面向 ComfyUI 用户的自定义节点套件，实现 AceStep 1.5 SFT 音乐生成模型。核心节点包括 Cascade Model Loader（将 SFT/Base/Turbo 三个扩散检查点载入共享架构、共用一对 CLIP/VAE）、支持 precompute_conditioning 的生成节点、官方 silence latent、可选参考音频加载器，以及实验性的 Adapt Voice（对录音拟合临时音色向量，60 秒预算，可用本地 Whisper 转写）。提供 APG、LM codes、timbre_cls_token 等质量实验选项。README 明确实验性功能不保证音质提升，需听感对比。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 实现 AceStep 1.5 SFT 全流程：生成、Cover/Remix、Repaint 任务节点
-- APG 引导模式扩展（apg_denoised、联合通道投影、RMS 上限）与 timbre 修正 token
-- 默认采样对齐官方 Gradio 管线（jkass_quality 采样器、ace_step 调度、FP32）
-- 可选参考音频加载与 ScragVAE 解码器对比流程
+- Cascade Model Loader 共享加载 SFT/Base/Turbo 三个检查点，支持独立下游 LoRA
+- precompute_conditioning 使编码器/语义解 token 器每条件分支只运行一次
+- 内置官方 silence_latent.pt（600 秒 @25Hz）替代默认近似
+- Adapt Voice 实验节点：拟合 2,048 维音色向量，不写入模型文件
 
 ## 适用场景
 
-- 在 ComfyUI 中用 AceStep 1.5 SFT 生成或翻唱/重混音乐
-- 固定种子逐参数对比音质实验（引导模式、LM codes 强度、VAE）
-- 用参考音频控制音色进行音乐生成
+- 在 ComfyUI 工作流中用 AceStep SFT 生成歌曲
+- 级联 SFT→Base→Turbo 流程降低检查点切换开销
+- 用参考音频做 Cover/Remix/Repaint 或实验性音色适配
 
 ## 场景标签
 
- · 领域:生成式音频/音乐生成
+ · 领域:音频/音乐生成
 
 ## 证据(README 行号)
 
 > L6: A modular node suite for ComfyUI that implements **AceStep 1.5 SFT** (Supervised Fine-Tuning), a state-of-the-art mu
-> L63: Reference: ACE-Step 1.5 at ca1e85f, checked against both Gradio controls and SFT `generate_audio`.
+> L31: Generate and Generate Advanced now expose `precompute_conditioning=true`. For ordinary single-song generation, the 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `447cb440518d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `8a2bfcb77785` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
 
-**本地运行 LLM 的桌面客户端：GPU 加速、HuggingFace 下载**
+**给合规场景用户的本地模型桌面端：链式签名的调用凭证与验证**
 
-基于 Tauri v2 + React + Rust 的桌面应用，用于管理与本地运行 AI 模型：内置模型库管理、HuggingFace GGUF 模型搜索下载、多会话流式聊天界面。推理使用按需下载的 llama.cpp 二进制（CPU/CUDA/Vulkan/Metal 变体，首启时按硬件检测自动选择）。安装包约 5MB，运行时二进制首次运行时再下载约 100-200MB；模型推荐功能通过 OpenRouter API 实现。目前仅提供 Windows 预编译安装包，macOS/Linux 标注 Coming Soon，可从源码构建。
+基于 Tauri + React + Rust 的桌面应用，面向单一受监管的私有 AI 用例：机密文档送本地模型推理，每次模型调用、工具动作与路由决策生成哈希链式签名凭证，可导出 Compliance Passport 并用自带 Verifier CLI 在未见过设备的机器上重放验证。模型库支持从 HuggingFace 搜索下载 GGUF 模型，聊天支持多会话、流式输出与文档附件（PDF/DOCX 等本地解析），Agent 标签页提供计划审批、diff 审查与 MCP 服务器集成。运行前提是已有加载模型的本地推理运行时（Ollama/llama.cpp/vLLM），安装器不负责安装运行时或模型。许可证为 BUSL 1.1，个人与非商用免费，商用需商业许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 使用 llama.cpp 二进制本地推理，支持 CPU/CUDA/Vulkan/Metal 变体按需下载
-- HuggingFace 集成：搜索并直接下载 GGUF 模型
-- 硬件检测与基于硬件的 AI 模型推荐（OpenRouter API）
-- 断点续传与自动重试的模型下载
+- 哈希链签名凭证与 Compliance Passport 导出，附带独立验证 CLI
+- HuggingFace 集成搜索下载 GGUF 模型，按硬件推荐（经 OpenRouter API）
+- Agent 标签页：计划审批、diff 审查、子任务委派与 MCP 服务器一键安装
+- 多后端运行时配合：llama.cpp 按需下载二进制，兼容 Ollama/vLLM 与云端点
 
 ## 适用场景
 
-- 在本地私密度运行和对话 LLM，不上传数据
-- 从 HuggingFace 搜索下载 GGUF 模型并管理模型库
-- 根据自己的 GPU/内存获得可运行模型的推荐
+- 把机密文档交给本地模型处理并留存可审计的调用证据
+- 在干净机器上验证凭证链与合规护照
+- 本地 GGUF 模型的下载、管理与多会话聊天
+- 给项目配置带审批机制的 Agent 与 MCP 工具
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L26: A beautiful, modern desktop application for managing and interacting with local AI models. Run AI entirely on your 
-> L151: OpenLLM Studio uses llama.cpp binaries for local inference. These are downloaded on-demand based on your hardware.
+> L30: OpenLLM Studio is a desktop app for **one regulated private-AI use case**. A confidential document goes to a local 
+> L126: **Runtime prerequisite:** you need a local inference runtime — Ollama, llama.cpp or vLLM — **already running with 
+> L252: - **AI Runtime**: llama.cpp (on-demand download)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e4ff5b0acd99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c79c1b42a3a7` · [字段定义](../../DATASET.md)*

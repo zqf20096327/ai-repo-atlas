@@ -2,9 +2,9 @@
 
 ⭐ 63 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护 · 中文 README
 
-**CosyVoice3 语音合成的 C++/GGML 本地推理工具链**
+**CosyVoice3 TTS 的 C++/GGML 推理实现，含 CLI 与 API 服务**
 
-由独立开发者维护的社区项目，将 Python 版 CosyVoice 推理流程移植为 C/C++，当前聚焦 CosyVoice3，支持 zero-shot、instruct、跨语言三种 TTS 模式及流式输出。提供核心推理库、CLI 合成工具、OpenAI Speech 兼容 API 服务器（内嵌 WebUI）与 GGUF 量化工具。运行依赖 llama.cpp 发布的 GGML 库，支持 CPU/CUDA/Metal/Vulkan/SYCL 后端。提供预编译产物与源码构建两条路径；README 提示部分后端需在生产使用前查阅测试状态，且预编译 GGML CUDA 后端存在已知噪声问题。
+Python CosyVoice 推理管线的非官方 C++/GGML 移植，当前聚焦 CosyVoice3，支持 zero-shot、instruct、cross-lingual 三种 TTS 模式与流式输出。提供核心推理库、CLI 合成工具、兼容 OpenAI Speech API 的服务器（内嵌 WebUI）与 GGUF 量化工具四个组件。依赖外部 llama.cpp 发布的 GGML 1.x 库，支持 CPU/CUDA/Metal/Vulkan/SYCL 等后端，提供预编译二进制与源码构建两种获取方式。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI Speech 兼容 API 服务器（/v1/audio/speech）与内嵌 WebUI
-- zero-shot / instruct / 跨语言三种 TTS 模式，支持流式低延迟输出
-- GGUF 量化工具（Q2_K–F16），含按张量映射的量化类型配置
-- CPU/CUDA/Metal/Vulkan/SYCL 多后端与自适应 SIMD 分发
+- 兼容 OpenAI Speech API 的服务器端点与内嵌 WebUI
+- 流式 TTS 与 DiT KV Cache、KV 量化等推理优化
+- 内置 quantize 工具生成 Q2_K 至 F16 量化模型
+- CPU/CUDA/Metal/Vulkan/SYCL/OpenCL 多后端
 
 ## 适用场景
 
-- 在本地 CPU 或 GPU 上离线运行 CosyVoice3 语音合成
-- 以 OpenAI Speech 兼容 API 形式对外提供 TTS 服务
-- 将 CosyVoice3 模型量化为更小的 GGUF 格式部署
+- 本地运行 CosyVoice3 做文本转语音合成
+- 给应用提供 OpenAI Speech 兼容的 TTS API
+- 把参考音频编码一次后在多次合成中复用
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L14: C++/GGML port of the Python CosyVoice inference pipeline, currently focused on **CosyVoice3**.
-> L16: Supports **zero-shot**, **instruct**, and **cross-lingual** TTS modes with both synchronous and **streaming** outpu
+> L19: - A core C/C++ inference library (`cosyvoice`)
+> L46: |**Multiple Backends**|CPU, CUDA, Metal, Vulkan, SYCL (see Backend Test Status)|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b2ef264515bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2db5d5e2d862` · [字段定义](../../DATASET.md)*

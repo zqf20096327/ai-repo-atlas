@@ -1,10 +1,10 @@
 # systempromptio/awesome-ai-agent-governance
 
-⭐ 58 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 组织维护
+⭐ 58 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 个人维护
 
-**面向生产环境 AI agent 治理的工具、标准与资源策展清单**
+**生产环境 AI Agent 治理资源清单：策略、审计、合规工具聚合**
 
-策展型 awesome 清单，收录治理 AI agent 所需的国际标准（ISO/IEC 23053/42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业指导（OWASP、MITRE ATLAS）以及开源治理工具包（策略执行、审计链、权限门控、成本控制类项目）。范围限定在运行时治理——策略执行、审计追踪、访问控制与合规工具，明确排除 AI 安全研究、对齐理论与责任 AI 伦理。面向在企业生产环境中部署 agent 的工程与合规团队。
+策展型 awesome 清单，聚焦 AI Agent 运行时治理，范围限定为策略执行、审计追踪、访问控制、成本管理与合规工具，明确排除 AI 安全研究与对齐理论。内容按国际标准（ISO 42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业标准（OWASP、MITRE ATLAS）与开源治理工具包分类组织，收录数十个带许可证与安装方式标注的工具条目。面向在生产环境中部署与治理 AI Agent 的企业团队。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 ISO/IEC、NIST、OWASP、MITRE 等多来源治理标准与威胁模型
-- 覆盖策略执行、审计追踪、最小权限、预算控制的的开源工具包条目
-- 明确划定范围：仅运行时治理，不含安全研究/对齐/伦理
-- 多条目附许可证与安装命令信息
+- 覆盖 ISO/IEC 42001、EU AI Act、NIST AI RMF 等标准与法规条目
+- 收录 OWASP Agentic AI 威胁模型、MITRE ATLAS 等安全参考
+- 开源治理工具包按工具调用授权、审计账本、成本预算等能力编目
+- 条目标注许可证、语言与 pip/npx 安装命令
 
 ## 适用场景
 
-- 为企业 agent 部署寻找权限门控与审计类开源工具
-- 查阅 EU AI Act、ISO 42001、NIST AI RMF 等合规要求
-- 了解 OWASP Agentic AI Top 10 等威胁模型参考
+- 为生产环境 Agent 查找策略执行与审计追踪工具
+- 准备 EU AI Act 或 ISO 42001 合规证据
+- 了解针对 Agent 的威胁模型与攻击模式分类
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > The definitive curated list of tools, frameworks, standards, and resources for governing AI agents in production.
 > L7: **Scope:** Runtime governance of AI agents — policy enforcement, audit trails, access control, cost management, comp
-> L53: ## Open-Source Governance Toolkits
+> L13: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b86a80ee485d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `79129996cc41` · [字段定义](../../DATASET.md)*

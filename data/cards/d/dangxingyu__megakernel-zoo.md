@@ -2,9 +2,9 @@
 
 ⭐ 67 · Cuda · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/dangxingyu/megakernel-zoo) · [官网](https://dangxingyu.github.io/megakernel/) · 个人维护
 
-**为单一模型+GPU 编写的 megakernel LLM 解码引擎集合与服务器**
+**针对特定模型与GPU的 megakernel LLM 解码推理引擎合集**
 
-收录由编码 agent（Claude）在固定评估器下自主优化生成、并经审计的 LLM 推理引擎，每个引擎绑定一个 checkpoint 和一种 GPU 架构；整个 decode 步骤合为单个持久 CUDA 内核运行。仓库提供 OpenAI 兼容的 mkserve 服务器（流式与采样）、基准测试与评估套件（logits 须与 FP64 参考逐位匹配后才计时），以及 autoresearch 工具包用于在其他模型/GPU 上复现同类优化。当前含 8 个模型共 19 个引擎，仅支持 H100/B200，引擎首次使用时从源码编译。
+收集为单一 checkpoint 与单一 GPU 架构构建的 LLM 推理引擎：整个解码步骤以单个持久 CUDA kernel（或设备调度 kernel 循环）运行，编译时固定计算切分、权重布局与内存流量。每个引擎由编码 agent（Claude）在固定评估器下自主优化生成并经审计，仓库内含引擎、OpenAI 兼容服务器 mkserve、评估与基准套件，以及在其他模型/GPU 上复现同类优化的 autoresearch 工具。引擎仅在 logits 与 FP64 参考逐位置匹配后才计时；目前仅支持 H100/B200 上的 9 个模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 引擎由编码 agent 自主优化生成，runs/ 保存每次提交的源码、假设与得分
-- mkserve 通过 OpenAI completions/chat-completions API 提供服务，支持流式与采样
-- 引擎仅在 logits 与 FP64 参考逐位置匹配后计时，评估器与参考构建器随仓库提供
-- 附 autoresearch 工具包，可在其他模型或 GPU 上运行同类优化
+- 每引擎绑定一个 checkpoint 与一种 GPU，解码步骤为单个持久 CUDA kernel
+- mkserve 提供 OpenAI completions/chat-completions 兼容 API，支持流式与采样
+- 评估器要求 logits 匹配 FP64 参考后才计时，runs/ 保留 agent 每次提交的源码、假设与得分
+- 附带 autoresearch kit，可在其他模型或 GPU 上复现同类优化流程
 
 ## 适用场景
 
-- 在 H100/B200 上以单序列稳定解码或在线服务方式运行特定模型
-- 通过 OpenAI 兼容客户端接入本地 megakernel 引擎
-- 用 autoresearch 工具包为新模型/GPU 生成定制推理引擎
-- 对比 megakernel 引擎与通用引擎的同卡基准数据
+- 在 H100/B200 上以 OpenAI 兼容接口部署特定模型的快速解码服务
+- 复现或扩展针对新 checkpoint/GPU 的 megakernel 优化流程
+- 对 vLLM/SGLang 等通用引擎做逐模型解码速度基准对比
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L15: **megakernel-zoo** is a collection of LLM inference engines, each built for exactly one checkpoint on one GPU
 > L23: evaluator, and audited afterwards. The repository contains the engines, an OpenAI-compatible server for them, the
-> L31: - `mkserve` serves any engine through the OpenAI completions and chat-completions API, with streaming and sampling.
+> L34: - `mkserve` serves any engine through the OpenAI completions and chat-completions API, with streaming and sampling.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `387cd69dae00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `acbfa1712fbf` · [字段定义](../../DATASET.md)*

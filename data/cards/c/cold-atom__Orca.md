@@ -2,9 +2,9 @@
 
 ⭐ 59 · GDScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 个人维护
 
-**Godot 编辑器内置的 AI 开发代理：检查项目、审阅后改动**
+**面向 Godot 开发者的 AI 编码 agent 编辑器插件，受控改代码**
 
-以 Godot EditorPlugin 形式运行的 MIT 许可 AI 编码代理：在一个原生编辑器 dock 内提供项目探索、场景/脚本/资源感知、Godot 专属工具、变更审阅与受限运行时工作流。连接方式支持 Orca Cloud 账号、自带 provider API key，或经 Ollama、LM Studio 等 OpenAI 兼容端点使用本地模型。核心机制是 Plan（只读）与 Work 模式分离：每次模型请求的文件改动均以 hash 绑定、diff 呈现，等待显式 Apply/Reject，并可回滚；另有 Foundry/Azure Responses 接入、图片附件与脚本引用。限制：图片上限 4 张、脚本快照 300 行/16 KiB；Linux 云登录需 libsecret。
+以 Godot EditorPlugin 形式内嵌于编辑器的 AI 开发 agent：可检查活动场景、节点、脚本、项目设置与依赖，提出 Godot 感知的修改并在应用前验证。工作流分只读 Plan 模式与默认逐条审阅的 Work 模式，修改前检查过期/未保存文件，可回滚；运行游戏在受限的 Orca 自有进程内完成。接入方式支持 Orca Cloud、自带 API key 或本地 OpenAI 兼容服务器；项目访问限制在 res:// 内，需 Godot 4.7.2。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Plan 只读 / Work 审阅写入分离，改动需显式 Apply/Reject 且 hash 绑定可回滚
-- 感知 Godot 场景层级、未保存脚本、Input Map、资源依赖等编辑器上下文
-- 支持 Ollama / LM Studio 等 OpenAI 兼容本地推理端点
-- 图片附件（≤4 张，PNG/JPEG/WebP）与 GDScript 引用拖入上下文
+- Plan（只读）/Work（审阅后应用）双模式，变更可回滚
+- 支持 Ollama/LM Studio 等本地 OpenAI 兼容服务器，无需 API key
+- 项目访问限定 res://，保护符号链接与自身插件目录
+- 受限的 Orca 自有进程运行场景并捕获诊断
 
 ## 适用场景
 
-- 在 Godot 编辑器内让 AI 检查场景与 GDScript 并提出审阅式修改
-- 用本地模型（Ollama/LM Studio）做 Godot 项目开发辅助
-- 对 AI 提出的 Input Map、主场景、文件改动逐项批准或回滚
+- 在 Godot 编辑器内让 AI 提出并审阅场景/脚本修改
+- 用本地模型在不暴露 API key 的情况下驱动编码 agent
+- 多步骤任务中维护检查清单并回看项目对话历史
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L26: Orca is an MIT-licensed AI agent built directly into the Godot editor. It combines project exploration, editor awar
-> L28: Connect an **Orca Cloud account**, bring your own provider API key, or use a local model through **Ollama**, **LM S
-> L54: - **Work mode** can prepare changes and run supported workflows, but every model-requested project change still wai
+> L40: - **Plan mode** is read-only. **Work mode** defaults to reviewed changes with Apply and Reject decisions.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `ac7f91b87799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `27550adfddb3` · [字段定义](../../DATASET.md)*

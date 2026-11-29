@@ -2,9 +2,9 @@
 
 ⭐ 66 · HCL · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
 
-**在 AWS 上部署 Langfuse 的 Terraform 模块**
+**在 AWS 上以 Terraform 部署 Langfuse 可观测平台的模块**
 
-由 Langfuse 官方维护的 Terraform 模块，将开源 LLM 可观测平台 Langfuse 部署到 AWS，尽量使用托管服务：EKS Fargate、Route53、S3、EFS，含 ClickHouse 与 Keeper。支持复用已有 VPC、容器资源配额配置、基于代码的评估执行器（租户隔离 Lambda）与 AI 功能（Ask AI / 内置 agent，可接 Bedrock/Anthropic/OpenAI，默认关闭）。使用方式为配置 Terraform 模块后 terraform apply，需自备域名与 DNS 委派；首次安装存在已知的调度竞态问题。
+面向在 AWS 上自托管 Langfuse 团队的 Terraform 模块：通过 EKS/Fargate、RDS、ClickHouse、EFS 等 AWS 托管服务部署 LLM 可观测平台 Langfuse，提供 Route53 DNS、复用已有 VPC、容器资源配置、代码评估 Lambda 隔离执行环境与 Agent 沙箱（MicroVM）等可选项。README 给出模块引用、terraform init/apply 部署步骤，以及首次安装的两类调度竞态问题的处理命令。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 在 AWS EKS Fargate 上部署 Langfuse 全栈（含 ClickHouse/Keeper）
-- 可选启用基于代码的评估执行器：租户隔离 Lambda + 无出网隔离 VPC
-- 可选 AI 功能与 Agent 沙箱（Lambda MicroVM，需自行构建镜像）
-- 支持复用已有 VPC 并自动打 Kubernetes 所需子网标签
+- 一个 Terraform 模块完成 Langfuse 全栈 AWS 部署（EKS/Fargate、Route53 DNS、ClickHouse 等）
+- 支持接入已有 VPC 并自动打上 Load Balancer Controller 所需子网标签
+- 可选启用代码评估执行器与 Agent 沙箱 Lambda MicroVM（隔离 VPC、deny-all 安全组）
+- 内置容器资源配置默认值（web/worker 2 CPU、4 GiB 等）
 
 ## 适用场景
 
-- 在自有 AWS 账号中用 Terraform 声明式部署 Langfuse
-- 以生产配置运行 Langfuse 的代码评估与 Agent 功能
-- 在已有 VPC 内复用网络部署 Langfuse
+- 在 AWS 上自托管生产级 Langfuse 可观测平台
+- 把 Langfuse 部署进企业已有 VPC
+- 为 Langfuse 的代码评估与 Agent 沙箱配置隔离执行环境
 
 ## 场景标签
 
- · 领域:LLM 基础设施/云部署
+ · 领域:云基础设施/LLM 可观测性部署
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `fed7813779ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1e0025f11ba9` · [字段定义](../../DATASET.md)*

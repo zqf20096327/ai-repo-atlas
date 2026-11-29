@@ -2,9 +2,9 @@
 
 ⭐ 80 · C · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/hash-anu/snkv) · [官网](https://hash-anu.github.io/snkv/) · 个人维护
 
-**C 编写的嵌入式 ACID 键值存储，可选 HNSW 向量检索**
+**C 语言嵌入式 ACID 键值存储，支持 TTL 与向量检索**
 
-SNKV 是单头文件嵌入式键值存储库，直接调用 SQLite 的 B-tree 存储引擎而跳过 SQL 层（无解析器、查询规划器与 VM）。提供 ACID 事务、WAL 模式、原生 TTL、XChaCha20-Poly1305 加密（Argon2id 派生）、column families、迭代器与线程安全 API；可选构建（make vector，需 g++）集成 usearch 提供 HNSW 向量索引，存于同一 .db 文件。README 附与 SQLite/LMDB/RocksDB 的基准数据。Python 绑定已停止在 master 维护，需切换分支。
+用 C 编写的轻量嵌入式键值存储，直接操作 SQLite 的 B-tree 引擎，跳过 SQL 解析与查询计划层。提供 ACID 事务、WAL 模式、按 key 的 TTL 过期、XChaCha20-Poly1305 加密（Argon2id 派生密钥）、列族与迭代器；可选通过 usearch 构建 HNSW 向量索引存入同一 .db 文件。单头文件集成，配有断电故障注入测试与 SQLite/LMDB/RocksDB 基准数据，Apache 2.0 许可，另有付费商业支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SNKV 是单头文件嵌入式键值存储库，直接调用 SQLite 的 B-tree �
 
 ## 能力要点
 
-- 直接使用 SQLite B-tree 存储引擎、跳过 SQL 层的 KV API
-- ACID 事务、WAL 模式、原生 TTL（惰性过期）
-- XChaCha20-Poly1305 加密与 Argon2id 密钥派生，API 透明
-- 可选 usearch HNSW 向量索引（make vector，需 g++）
+- ACID 事务 + WAL 模式 + 每 key 原生 TTL
+- 按值 XChaCha20-Poly1305 加密（Argon2id 密钥派生）
+- 可选 usearch HNSW 向量索引，存于同一 .db 文件
+- 断电故障注入测试覆盖每次写入与同步点
 
 ## 适用场景
 
-- 在 C 项目中嵌入一个读多写少、支持 TTL 的键值存储
-- 会话、缓存、租约等带过期语义的数据存储
-- 需要在同一数据库文件内做向量检索的嵌入式场景
+- 嵌入式或内存受限设备中的本地数据存储
+- 需要原生 TTL 的会话、缓存与租约管理
+- 在同一存储文件内做点查与向量检索
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ SNKV 是单头文件嵌入式键值存储库，直接调用 SQLite 的 B-tree �
 ## 证据(README 行号)
 
 > L12: **SNKV** is a lightweight, ACID-compliant embedded key-value store written in C. It talks directly to SQLite's B-tr
-> L43: - **Vector search**: HNSW index via usearch (`make vector`), stored in the same `.db` file. See examples/vector.c.
+> L42: - **Vector search**: HNSW index via usearch (`make vector`), stored in the same `.db` file. See examples/vector.c.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `11b75f95aef1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c8aab6dcb1b6` · [字段定义](../../DATASET.md)*

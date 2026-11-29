@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/alexw5702-afk/krea2-anypaint) · [官网](https://huggingface.co/yijunwang2/krea2-anypaint) · 个人维护
 
-**Krea 2 AnyPaint 的 ComfyUI 节点包：任意遮罩重绘与外绘**
+**给 ComfyUI 用户的 Krea 2 AnyPaint 任意蒙版局部重绘/扩图节点**
 
-为 ComfyUI 提供的原生节点包，接入 yijunwang2/krea2-anypaint 适配器，使 Krea 2 Turbo 支持任意遮罩 inpainting、outpainting 与混合图像编辑。含三个节点：Prepare（生成 384px 语义参考、画布与遮罩）、Encode（输出含 noise_mask 的 LATENT）、Model Patch（注册参考注意力并预计算 K/V 缓存）。安装需 git clone 至 custom_nodes，并自备 Krea 2 Turbo 模型、Qwen3-VL 文本编码器、VAE 与 AnyPaint LoRA 等文件；量化运行时输出可能与 BF16 示例存在像素级差异。
+为 ComfyUI 提供的原生节点集，为 Krea 2 Turbo 模型接入 AnyPaint 功能适配器，支持任意蒙版 inpainting、outpainting 及二者混合的图像编辑。包含 Prepare、Encode、Model Patch 三个节点，基于参考注意力与预计算 K/V cache 机制，在去噪每一步保留已知像素，无需自定义采样器或最终合成节点。安装方式为 git clone 到 custom_nodes 目录，另需在 ComfyUI 模型目录放置扩散模型、文本编码器、VAE 与 AnyPaint LoRA 文件。节点代码 MIT 许可，LoRA 权重受 Krea 2 Community License 约束。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 任意遮罩 inpainting/outpainting 可在同一请求中组合，白区生成、黑区保留
-- 三个节点：Prepare/Encode/Model Patch，含参考注意力与 K/V 缓存预计算
-- 经三份 Comfy-Org 模型文件端到端验证，与 Diffusers 参考管线逐步骤匹配
-- 节点代码 MIT 许可，LoRA 受 Krea 2 Community License 约束
+- 三个原生节点：Prepare / Encode / Model Patch，输出标准 ComfyUI LATENT
+- 任意蒙版 inpainting 与 outpainting 可在同一请求中组合
+- 去噪过程中逐时间步保留已知像素，无需额外合成节点
+- 提供打包的 workflow JSON，可直接拖入 ComfyUI 使用
 
 ## 适用场景
 
-- 在 ComfyUI 中对照片做局部重绘或改色
-- 水彩、3D 等风格图像向任意方向外扩绘制
-- 人物边界补全、窗景替换等多区域混合编辑
+- 对照片做局部重绘，如替换窗外景色、增删桌面物件
+- 向任意方向扩展画面完成 outpainting
+- 配合 SAM 等分割节点生成蒙版进行物体移除或重着色
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Native ComfyUI nodes for the
 > L5: functional adapter. AnyPaint adds arbitrary-mask **inpainting**, **outpainting**,
-> L6: and mixed **image editing** to Krea 2 Turbo.
+> L128: ## Install
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `27d0dbe332a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d99e61cd8bff` · [字段定义](../../DATASET.md)*

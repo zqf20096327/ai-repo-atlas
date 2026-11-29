@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
-**成对比较评测工具包：Elo/Bradley-Terry 排名与可靠性计算**
+**给开发者的成对比较统计评估工具包（Python+Rust）**
 
-用于统计分析的评测工具包，核心是基于 Rust 实现并暴露 Python API 的成对比较方法：Counting、Average Win Rate、Bradley-Terry、Elo、Eigenvalue、PageRank、Newman，以及 Krippendorff's alpha 评分者间可靠性度量，支持 bootstrap 置信区间与多种距离度量。输入为三列（Item X/Item Y/Winner）或评分矩阵，兼容 NumPy 数组与 pandas 数据框。另提供 CLI 与内置 Gradio Web 应用。面向需要构建排行榜或评测分析的开发者与科研用户。
+Evalica 是一个评估工具包，提供排名、评分者间信度与不确定性估计的统计实现，Rust 核心配 Python API，兼容 NumPy 数组与 pandas 数据框。实现 Bradley–Terry、Elo、PageRank、Krippendorff's alpha 等多种方法，附 CLI 用于脚本与原型，内置可启动的 Gradio Web 应用。支持 pip/conda 安装，Rust 侧可通过 cargo 添加，附教程 Notebook 与论文引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 种成对比较与可靠性方法，Python 与 Rust 双实现
-- Krippendorff's alpha 支持 nominal/ordinal/interval/ratio 及自定义距离
-- 提供 CLI 与内置 Gradio Web 应用
-- 兼容 NumPy 数组与 pandas 数据框
+- Bradley–Terry、Elo、PageRank、Krippendorff's alpha 等 8 种方法，Python 与 Rust 双实现
+- 完全兼容 NumPy 数组与 pandas 数据框
+- 提供命令行界面，可在 shell 脚本中使用
+- 内置 Gradio Web 应用（pip install evalica[gradio]）
 
 ## 适用场景
 
-- 为 LLM 或其他系统构建成对比较排行榜
-- 计算评分者间一致性（Krippendorff's alpha）
-- 在 shell 脚本或 notebook 中做排名原型分析
+- 对聊天机器人对战结果做成对比较排名并生成排行榜
+- 用 Krippendorff's alpha 计算多位评分者的一致性
+- 在 shell 脚本或原型中快速计算比较得分
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L13: **Evalica** [&#x025b;&#x02c8;&#x028b;alit&#x0361;sa] (eh-vah-lee-tsah) is an evaluation toolkit for statistical ana
-> L100: |**Method**|**In Python**|**In Rust**|
+> L115: - Ustalov, D. Reliable, Reproducible, and Really Fast Leaderboards with Evalica. 2025. Proceedings of the 31st Int
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `715e20cb36c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `763e4c6e620f` · [字段定义](../../DATASET.md)*

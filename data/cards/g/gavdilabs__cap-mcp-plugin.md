@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/gavdilabs/cap-mcp-plugin) · 组织维护
 
-**从 CAP 服务自动生成 MCP server 的 NodeJS 插件**
+**CAP 插件：把 SAP CAP 服务自动转成 MCP server**
 
-面向 SAP CAP（Cloud Application Programming）应用的插件，通过 `@mcp` 系列注解把 CAP OData 服务转换为 Model Context Protocol 服务器：实体暴露为支持 OData v4 查询的 MCP resources，函数/动作转为可执行 MCP tools，另提供 prompt 模板、elicitation 用户确认、`@mcp.omit` 敏感字段过滤与 `@mcp.hint` 字段级描述。遵循 CAP 标准插件架构，npm 安装后自动集成，MCP 端点默认位于 `http://localhost:4004/mcp`。要求 Node.js 18+、SAP CAP 10+、Express 5+。
+面向 CAP (Cloud Application Programming) NodeJS 应用的插件，通过 @mcp 注解将 CAP OData 服务自动生成 MCP server 端点，暴露 resources（支持 OData v4 查询）、tools（函数/动作转换、可选实体包装工具）、prompts 与 elicitation 机制。要求 Node.js 18+、SAP CAP 10+、Express 5+，经 npm 安装后在 package.json 配置即可随 cds serve 启动，供 MCP 兼容 AI 客户端调用企业数据。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- `@mcp` 注解自动生成 MCP resources/tools/prompts 端点
-- 实体包装工具（query/get/create/update）供 LLM 调用
-- `@mcp.omit` 从 MCP 响应中过滤敏感字段
-- `elicit` 机制在工具执行前请求用户确认或输入参数
+- 基于 @mcp 注解自动生成 MCP server 端点
+- CAP 实体暴露为支持 OData v4 查询的 resources 与可执行 tools
+- @mcp.omit 注解从 MCP 响应中过滤敏感字段
+- tool elicitation 支持执行前用户确认与参数收集
 
 ## 适用场景
 
-- 让 Claude 等 MCP 兼容 AI 客户端以自然语言查询我的 SAP CAP 业务数据
-- 把 CAP 函数/动作作为 AI agent 可调用的工具暴露
-- 通过注解控制 AI 可见字段以满足隐私与合规要求
+- 让 Claude 等 MCP 客户端用自然语言查询 CAP 业务数据
+- 把 CAP 函数和动作转换为 AI agent 可调用的工具
+- 通过注解控制敏感字段在 AI 输出中的暴露
 
 ## 场景标签
 
- · 领域:企业应用开发/AI 集成
+ · 领域:企业应用/AI 集成基础设施
 
 ## 证据(README 行号)
 
 > L10: A CAP (Cloud Application Programming) plugin that automatically generates Model Context Protocol (MCP) servers from
+> L11: Transform your CAP OData services into AI-accessible resources, tools, and prompts with minimal configuration.
 > L88: This plugin transforms your annotated CAP services into a fully functional MCP server that can be consumed by any M
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f81c021f3fa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `baafa41e2dcb` · [字段定义](../../DATASET.md)*

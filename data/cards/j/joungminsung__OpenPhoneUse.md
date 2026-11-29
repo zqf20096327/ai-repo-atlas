@@ -1,10 +1,10 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 58 · Kotlin · MIT · 推送 2026-11-24 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 个人维护
+⭐ 58 · Kotlin · MIT · 推送 2026-11-24 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护
 
-**让 AI 代理代你操作安卓手机的开源应用**
+**让 AI agent 替你操作 Android 手机的开源应用**
 
-一个 Android 应用，通过无障碍服务读取屏幕树与截图，由模型下发 tap/type/scroll/open_app 等工具调用，代用户完成设置、闹钟、地图、网页、游戏等任务，全程在手机上运行，无需 PC、root、ADB 或 Shizuku。支持 ChatGPT 计划登录或各家 API key。内置风险分级与确认卡片机制：支付、安全变更、批量删除与发送前必须确认，且从不代输密码；令牌经 Android Keystore 加密。APK 约 70 MB，要求 Android 11 及以上。
+开源 Android 应用，通过无障碍服务读取屏幕树与截图，将压缩后的屏幕信息发送给用户选择的模型，由模型返回 tap、type_text、scroll 等工具调用并在手机上执行，全程无需 PC、root、ADB 或 Shizuku。每次操作前重新校验实时屏幕，带风险标签与确认卡片机制（支付/安全/删除/发送前询问），密码交给用户输入。支持 ChatGPT 账号登录或 OpenAI/Claude/Grok/Gemini API key 及 OpenAI 兼容服务器。要求 Android 11 及以上。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 屏幕读取双通道：AccessibilityService 元素树 + Set-of-Mark 标注截图
-- 风险确认机制：每次操作带模型自判风险标签，RiskGuard 关键词兜底，密码交给用户输入
-- 支持 ChatGPT 计划、OpenAI/Claude/Grok/Gemini API key 及任意 OpenAI 兼容服务
-- 纯 Kotlin 自研代理循环，不依赖 LangChain 等框架
+- 无障碍树 + Set-of-Mark 截图双通道读取屏幕，游戏/地图等绘制内容也可操作
+- RiskGuard 与风险标签强制确认：支付、安全设置、批量删除、发送前询问，密码永不代输
+- 支持 ChatGPT 套餐登录或任意 OpenAI 兼容服务器（OpenRouter、Groq、Ollama 等）
+- delegate 工具可将重复性子任务交给轻量辅助模型，主循环用 Kotlin 自研、不依赖 agent 框架
 
 ## 适用场景
 
-- 用一句话让手机完成夜间模式、勿扰、闹钟等批量设置
-- 在既有应用内跨应用完成任务链（查日落时间并设闹钟）
-- 在浏览器和地图中做比价、路线与行程规划
-- 给长辈设置大字体大显示并代为操作常用应用
+- 用自然语言让 AI 帮长辈调大字体、设置闹钟等日常手机操作
+- 跨多个应用串联任务（查日落时间并提前设闹钟、比价三家商店）
+- 在 Chrome 中填表单、查资料并让 agent 给出带来源的回答
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: **OpenPhoneUse is an open-source Android app that lets an AI agent operate your phone like a person: it reads the sc
-> L29: Ask in plain language, for example *"Get my phone ready for bed: turn on dark mode, set an alarm for 6:30 AM, and t
-> L92: 3. **Check, then act.** Before every action the live screen is read again and the target is found there; if the scr
+> L33: - **Uses your model.** Your ChatGPT plan, an OpenAI API key, Claude, Grok, Gemini, or any OpenAI-compatible server 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f7623a5ea3de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1327bb027192` · [字段定义](../../DATASET.md)*

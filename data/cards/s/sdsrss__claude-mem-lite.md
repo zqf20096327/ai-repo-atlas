@@ -2,9 +2,9 @@
 
 ⭐ 69 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sdsrss/claude-mem-lite) · 个人维护 · 中文 README
 
-**Claude Code 的持久化记忆插件：跨会话捕获决策与修复并检索召回**
+**给 Claude Code 加跨会话持久记忆的 MCP 插件**
 
-面向 Claude Code 的跨会话记忆系统，以 MCP server 加七个 Claude Code hooks 形式运行：自动捕获编码过程中的观察、决策与 bug 修复，按 episode 批量分组后交给 LLM（Haiku 级）编码，写入单一 SQLite 库，无外部服务。检索基于 FTS5 BM25 加查询扩展（伪相关反馈、概念共现、100+ 同义词条含中英映射），另有时间线浏览、错误触发召回、编辑文件时注入相关历史观察等机制。自称 claude-mem 的低成本替代（成本对比为架构估算而非实测）。
+以 MCP 服务器加 Claude Code 钩子运行的持久记忆系统，自动捕获会话中的编码决策、bug 修复与上下文，经 episode 批处理降低 LLM 调用次数，用 FTS5 BM25、同义词扩展、PRF、概念共现与 TF-IDF 融合做检索召回；数据存于单个本地 SQLite，无外部服务。依赖 Node.js（3 个 npm 包），面向 Claude Code 用户，README 自称是 claude-mem 的重构替代。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 七个 Claude Code hook 生命周期事件自动捕获观察，episode 批量将 LLM 调用压缩至每批一次
-- FTS5 BM25 检索加查询扩展、同义词与中英跨语言映射、上下文重排序
-- Bash 出错时自动检索相关历史修复；编辑文件时主动注入该文件的历史观察
-- 密钥/令牌/证书自动脱敏，原子写入与 PID 锁防止损坏
+- 钩子自动捕获七类生命周期事件，无需手动存记忆
+- FTS5 BM25 检索配同义词扩展、PRF 与概念共现
+- episode 批处理将 LLM 调用按 5-10 操作合并
+- 单 SQLite 存储，敏感信息自动脱敏
 
 ## 适用场景
 
-- 让 Claude Code 在跨会话间记住我的决策、bug 修复和上下文
-- 编码报错时自动召回以前解决过类似问题的记录
-- 浏览项目历史观察时间线，回溯某个功能是怎么改的
+- 让 Claude Code 跨会话记住项目决策与修复方案
+- 遇到 Bash 报错时自动召回相关的历史修复
+- 为项目维护可检索的编码经验库
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: `claude-mem-lite` is a **persistent memory** (also called *long-term memory* or *cross-session context*) system for 
+> L74: **When to pick which**: pick `mem0` if you need a memory layer for a non-Claude-Code app (your own agent, multiple 
 > L108: - **Multi-provider LLM mode** -- Provider priority `ANTHROPIC_API_KEY` (direct Anthropic API) → `OPENROUTER_API_KE
-> L78: - **Automatic capture** -- Hooks into the Claude Code lifecycle (SessionStart, PreCompact, PreToolUse, PostToolUse,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2df42a95aedd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a5850c560bed` · [字段定义](../../DATASET.md)*

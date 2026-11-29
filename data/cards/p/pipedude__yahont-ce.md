@@ -1,10 +1,10 @@
 # pipedude/yahont-ce
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护 · 中文 README
+⭐ 59 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护
 
-**自托管团队知识与上下文层：RAG、代理、多源连接器与任意 LLM**
+**俄文本地化自托管企业知识库与 AI 助手平台**
 
-基于 Onyx (MIT) 二次开发的自托管 AI 平台，面向需要将内部知识接入 LLM 的团队。功能包括 Agentic RAG 混合索引检索、深度研究报告、带知识集与指令的代理、网页搜索、MCP 客户端与服务器、隔离沙箱代码执行、图像生成与语音模式。支持 30+ 知识源连接器（Confluence/Jira/Google Drive/IMAP 等）及俄罗斯本土服务，模型可接 OpenAI/Anthropic/OpenRouter 或经 Ollama/vLLM/LiteLLM/LM Studio 使用自有模型。Docker Compose 部署，分标准（11 容器）与精简（5 容器）两种模式。定位俄语区适配：俄语界面、俄文嵌入模型与俄网关。
+基于开源项目 Onyx 派生的社区版（MIT），部署在企业自有服务器上，连接 30 多种数据源（Confluence、Jira、GitLab、Google Drive、S3，以及 Yandex Disk、Mail.ru 等俄罗斯服务）构建混合检索索引，提供带文档引用的问答、Agent、深度研究、网络搜索、代码执行、图像生成与语音模式。支持接入 RouterAI、Polza.ai、OpenRouter、OpenAI、Anthropic 等云服务，或通过 Ollama、vLLM、LiteLLM、LM Studio 使用本地模型。Docker Compose 提供标准版（11 容器）与轻量版（5 容器，无索引/连接器）两种部署方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Agentic RAG：混合索引（关键词+向量）检索，回答附文档来源链接
-- 30+ 知识源连接器（只读），含 Confluence/Jira/Google Drive/S3 及俄罗斯服务
-- 作为 MCP 服务器可被 Claude Desktop 等外部代理当作知识源调用
-- 标准/精简两种 Docker Compose 部署模式，精简模式基础内存占用低于 1 GB
+- Agentic RAG：混合索引（关键词+向量），回答附带来源文档链接
+- 30+ 知识源连接器，含 Yandex Disk、Mail.ru IMAP 等俄罗斯服务适配
+- 面向俄语的嵌入式默认模型与俄文界面/文档
+- 可作为 MCP 服务器供 Claude Desktop 等外部 agent 调用其检索
 
 ## 适用场景
 
-- 团队把 Confluence、网盘、邮箱等内部知识统一接入 AI 问答
-- 为新员工提供基于规章制度的自助问答与入职支持
-- 搭建带知识集和工具指令的客服/销售/IT 支持代理
-- 通过 MCP 将企业文档检索能力提供给外部 AI 代理
+- 团队在新人培训中查询内部规章并获取带出处的答案
+- 为客服、销售等团队配置带专属知识源的 Agent
+- 在俄罗斯网络环境下无需 VPN 使用网络搜索与本地模型网关
+- 企业跨多个系统（维基、邮件、网盘、S3）做统一检索与报告
 
 ## 场景标签
 
-`RAG` `AI 助手` `文档问答` · 领域:对话与助手
+`RAG` `AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L37: # Yahont — единый интерфейс к нейросетям и контекстный слой на базе всех источников данных вашей компании
 > L43: **Yahont** — слой знаний и контекста для вашей команды и ИИ-агентов.
-> L88: - **🔍 Поиск и ответы по документам (Agentic RAG).** Гибридный индекс
+> L84: - **🔍 Поиск и ответы по документам (Agentic RAG).** Гибридный индекс
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fce4dcc3f2cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7a1325a7937c` · [字段定义](../../DATASET.md)*

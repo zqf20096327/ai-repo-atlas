@@ -1,10 +1,10 @@
 # ebibibi/ebi-agent-chat-relay
 
-⭐ 68 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
 
-**多前端统一驾驶舱：并行运行与监督多个编码 agent CLI**
+**统一控制台协调多个编程 agent 的多前端中继**
 
-一个中继进程同时驱动 Claude Code、OpenAI Codex、本地模型（Ollama 等）、pi 与 AG-UI agent，以官方 CLI 子进程方式运行、不接触 API key。前端可选自有 Web 控制台（支持 passkeys/Entra ID/OIDC 登录）、Discord 或 Microsoft Teams。支持管理 agent 委派子 agent、按会话 git worktree 隔离、资源认领与协调通道，另含调度器、REST API 与沙箱执行环境。需 Python 3.12+ 与 uv，从源码运行。
+以子进程方式驱动 Claude Code、OpenAI Codex、本地模型、pi CLI 与 AG-UI agent 的中继程序，提供 Web 控制台、Discord、Microsoft Teams 三种前端并行管理多个 agent 会话；支持会话中途切换 agent 后端、manager/worker 委派（父会话分解任务给子线程）、按订阅配额分摊负载；每个会话在独立 git worktree 运行并通过 AI Lounge 与资源声明避免冲突。需 Python 3.12+、uv 与至少一个已登录的 agent CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以子进程驱动官方 agent CLI，会话间切换后端不丢失对话
-- 管理/子 agent 分层委派，管理器用强模型、子任务用便宜或本地模型
-- 每会话独立 git worktree，配合会话注册表、AI Lounge 与资源认领避免并行冲突
-- Web 控制台默认强制认证：passkeys（WebAuthn）及可选 Entra ID/Google/OIDC
+- 以子进程驱动官方 agent CLI，切换后端时移交对话记录而非重启
+- manager agent 委派子 agent 并展示委派状态面板，成本感知调度
+- git worktree 隔离 + AI Lounge 声明 + 资源抢占防止并行冲突
+- 三种前端（Web 控制台/Discord/Teams）可由单进程同时服务
 
 ## 适用场景
 
-- 在统一界面里同时监督多个并行编码 agent 的进展并决定下一步
-- 通过 Discord 或 Teams 在团队现有沟通渠道中指挥编码 agent
-- 让强模型做规划、把具体任务委派给便宜或本地模型以控制成本
+- 在一个界面同时监督多个编程 agent 线程
+- 用强模型管理、便宜模型干活的分摊订阅成本
+- 团队通过 Teams/Discord 与 agent 协作，控制台用 Entra ID 登录
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: **One cockpit for all your coding agents.** Run Claude Code, OpenAI Codex, local models, pi and
-> L93: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
-> L159: sessions from scripts and CI, and **execution environments** (bubblewrap, containers, SSH) that put
+> L96: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6cecf2ae6f9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `80d5a5fb4ad8` · [字段定义](../../DATASET.md)*

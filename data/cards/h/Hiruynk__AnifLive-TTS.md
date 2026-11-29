@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Hiruynk/AnifLive-TTS) · [官网](http://demo.aniflive-tts-studio.diurnoctra.com) · 个人维护 · 中文 README
 
-**基于 GPT-SoVITS 的低延迟多语言语音克隆 TTS 运行时，粤语优先**
+**自托管低延迟多语言声音克隆 TTS 运行时**
 
-AnifEngine-Voice 的第一方 TTS 运行时，以 GPT-SoVITS 为基础重写推理内核：九个神经阶段全部经 TensorRT 11 execute_async_v3() 执行，配合持久化 TensorRT 上下文、固定 KV 缓冲与采样 CUDA Graph。支持中/粤/英/日/韩五语，打包 GPT/SoVITS 检查点与参考音频为独立音色包（v1 支持 V2ProPlus），提供完整 WAV 与 PCM16 流式两种输出，附 OpenAI 兼容适配器、本地五语 WebUI 与基准脚本。需 NVIDIA GPU（CUDA/TensorRT），基准环境为 RTX 5070 Ti。
+以 GPT-SoVITS 为基础重写推理内部实现的 TTS 运行时：支持 v2ProPlus 与 v5Turbo 两种模型，全部九个神经阶段经 TensorRT 执行（Apple Silicon 用 Rust/MLX/Metal），输出五语言（中/粤/英/日/韩），提供 GPT-SoVITS flat 与 OpenAI 兼容两种适配器，完整 WAV 与 PCM16 流式共享同一运行时。自定义 GPT/SoVITS 检查点与参考音频可打包为独立声音配置。带五语言 WebUI、基准测试脚本与质量门校验；模型与引擎需在启动前准备，serve 热路径完全离线。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AnifEngine-Voice 的第一方 TTS 运行时，以 GPT-SoVITS 为基础重写推�
 
 ## 能力要点
 
-- 九个神经阶段全部经 TensorRT 11 execute_async_v3() 执行，FP16
-- 中/粤/英/日/韩五语，GPT-SoVITS V2ProPlus 音色克隆打包为独立音色包
-- 完整 WAV 与低延迟 PCM16 流式共享同一运行时，提供 OpenAI 兼容适配器
-- 本地五语 WebUI：模型切换、表达选择、流式播放与实时延迟指标
+- v2ProPlus 九个神经阶段使用 TensorRT execute_async_v3()，v5Turbo 另支持 Apple Silicon 原生路径
+- OpenAI 兼容适配器与 GPT-SoVITS flat 适配器，PCM16 流式与完整 WAV 共享一个运行时
+- 一条命令完成 ONNX 导出、FP16 转换、引擎构建与包发布
+- 本地五语言 WebUI 提供模型切换、流式播放与实时延迟指标
 
 ## 适用场景
 
-- 自托管低延迟语音克隆服务，需 NVIDIA GPU 环境
-- 粤语/多语言实时流式 TTS，如虚拟主播或直播语音
-- 通过 OpenAI 兼容 API 接入现有应用的语音合成
+- 自托管低延迟语音合成服务，接入 OpenAI 兼容接口
+- 为虚拟主播/角色配音打包多语言声音克隆配置
+- 复现和对比 TTS 首包延迟与 RTF 基准测试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ AnifEngine-Voice 的第一方 TTS 运行时，以 GPT-SoVITS 为基础重写推�
 
 ## 证据(README 行号)
 
-> L5: **A low-latency, high-quality multilingual voice-cloning TTS runtime with first-class Cantonese support**
-> L25: - All nine neural stages use TensorRT 11 `execute_async_v3()`.
-> L28: - Complete mono PCM16 WAV and low-latency PCM16 streaming share one runtime.
+> L5: **A self-hosted, low-latency, high-quality multilingual voice-cloning TTS runtime**
+> L20: I therefore chose GPT-SoVITS as the foundation, reworked its inference internals, and made **low latency** and **hi
+> L28: - Putonghua/Mandarin (`zh`), Cantonese (`yue`), English (`en`), Japanese (`ja`), and Korean (`ko`), plus GPT-SoVITS
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `bfff9fe28f13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `96da247d4808` · [字段定义](../../DATASET.md)*

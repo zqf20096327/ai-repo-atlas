@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liusida/ica-lens-paper) · [官网](https://liusida.github.io/ica-lens-paper/) · 组织维护 · 中文 README
 
-**用 ICA 解释语言模型激活的可解释性工具库**
+**基于 ICA 的 LLM 激活可解释性分析工具库**
 
-论文配套代码发布的 Python 库：以独立成分分析（ICA）拟合语言模型激活的组件字典，用于 token 级激活分析与可视化，支持基础模型与指令微调模型（含对话格式）。提供交互式 Jupyter 视图与独立 HTML 导出、基于 ICA 分数偏移的生成引导（steering）、组件画像（符号统计/高分样例/Logit Lens tokens），可拟合新 Lens 并发布到 Hugging Face。自带 PyTorch FastICA 实现，不依赖 SciPy 或 scikit-learn。组件标签与符号需针对具体 Lens 实证确定。
+用独立成分分析（ICA）解释语言模型激活值的 Python 库，附带 CLI。支持分析单句与对话（自动应用 chat template），在 Jupyter/Colab 中显示 token 级交互式结果，可导出为独立 HTML；提供 steering 功能（加性偏移与 clamp 干预）与 PyTorch FastICA 实现（不依赖 SciPy/scikit-learn），支持分块拟合以控制内存。可自行拟合 Lens 并将组件画像发布到 Hugging Face。相关论文以 arXiv 预印本形式给出引用信息。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- ICA 组件字典拟合与 token 级激活分析（Jupyter 交互视图、HTML 导出）
-- 基于 ICA 分数偏移/钳位的生成引导（steering）
-- 内置 PyTorch FastICA 实现，不依赖 SciPy/scikit-learn，支持分块拟合控制内存
-- CLI 覆盖 fit/profile/publish 流程，可发布 Lens 到 Hugging Face
+- 用 ICA 拟合 LLM 激活，比 SAE 字典计算开销更低的自我声明
+- token 级交互式分析视图，可保存为独立 HTML
+- steering：加性偏移与 clamp 坐标干预，作用于生成或全 prompt
+- 自带 PyTorch FastICA 实现，分块拟合约束内存；支持发布到 Hugging Face
 
 ## 适用场景
 
-- 研究者对 LLM 内部激活做 ICA 组件级解释与可视化
-- 对指令微调模型的对话过程做激活分析
-- 通过 ICA 分数偏移对生成行为做干预实验
+- 查看语言模型在具体输入上的 token 级激活成分
+- 对指令模型做激活方向层面的 steering 实验
+- 拟合自己的 Lens 并发布为 Hugging Face 模型仓库供他人复用
 
 ## 场景标签
 
- · 领域:LLM 可解释性研究
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: ICA Lens interprets language-model activations with Independent Component
-> L4: Analysis. It is substantially more compute-efficient to fit than an SAE
-> L5: dictionary and supports base and instruction-tuned language models.
+> L105: ICA Lens includes a PyTorch FastICA implementation and does not depend on
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `867585831cca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3e565ef77bca` · [字段定义](../../DATASET.md)*

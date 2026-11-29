@@ -2,15 +2,15 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
 
-**事件驱动的多平台聊天机器人框架，一套代码接入 15+ 平台**
+**多平台机器人框架：一次编写接入 15+ 平台**
 
-基于 Python asyncio 与 OneBot12 标准事件的模块化机器人框架：适配器层将 QQ/Telegram/Kook/云湖/微信公众号/Matrix/邮件/Webhook 等 15+ 平台的原生协议转换为统一事件，业务代码只写一次。提供热重载、模块市场、Dashboard 可视化管理面板、链式发送 DSL（一行完成 @/回复/重试/超时）、多轮对话管理、平台/Bot/会话三维权限控制与事件覆盖机制。安装途径含 pip、Docker、一键脚本、1Panel 应用商店，附 epsdk 脚手架 CLI。AI 能力（自然语言生成模块的 AI Builder）作为生态组件提供。
+基于 OneBot12 标准接口与事件驱动架构的模块化异步机器人框架：适配器层将各平台原生协议转换为统一事件，业务代码无需改动即可运行于 QQ、Telegram、Kook、云湖、微信公众号、邮件等 15+ 平台。提供事件总线与中间件链、五种事件处理器、插件热插拔与热重载、链式发送 DSL、多轮对话管理、三维权限 Scope、TOML 配置、SQLite 存储，并附带 Dashboard 管理面板、模块市场与 epsdk 命令行脚手架。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 适配器层统一 15+ 平台为 OneBot12 标准事件，业务代码不改
-- 热重载与热插拔插件，插件作用域可按平台/Bot/会话控制
-- 链式 SendDSL 一行完成 @/回复/重试/超时/批量发送
-- Dashboard 可视化管理 + Docker 镜像（amd64/arm64）+ 模块市场
+- 基于 OneBot12 统一事件模型，一次编写接入 15+ 平台
+- 插件热插拔与保存即生效的热重载
+- 链式发送 SendDSL：@、回复、重试、超时、批量一行完成
+- Dashboard 管理面板与模块市场、epsdk 脚手架
 
 ## 适用场景
 
-- 一套机器人代码同时部署到 QQ、Telegram、Kook 等多个平台
-- 通过 Dashboard 在线管理插件、日志与配置并热更新框架
-- 用 epsdk 脚手架快速初始化并开发机器人项目
+- 用同一套代码为 QQ、Telegram、Discord 等平台部署机器人
+- 通过模块市场和热重载快速迭代机器人插件
+- 用多轮对话模块收集信息并校验输入
+- 用 Docker 一键部署带 Dashboard 的机器人实例
 
 ## 场景标签
 
- · 领域:聊天机器人/自动化框架
+ · 领域:聊天机器人/开发框架
 
 ## 证据(README 行号)
 
-> L7: **Write once, deploy to QQ / Telegram / Kook / Yunhu / WeChat Official Accounts / OneBot12 / ... multiple platforms.
-> L51: AI Assistance
+> L9: A modular, asynchronous robot framework based on the OneBot12 standard interface and event-driven architecture. Busi
+> L76: - The **Event Bus** executes middleware chains first, then distributes events to five types of handlers based on ev
+> L337: ## Ecosystem
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2fbf34c33bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `61e57e0d2b20` · [字段定义](../../DATASET.md)*

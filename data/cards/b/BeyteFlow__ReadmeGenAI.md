@@ -1,10 +1,10 @@
 # BeyteFlow/ReadmeGenAI
 
-⭐ 148 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BeyteFlow/ReadmeGenAI) · [官网](https://readmegen-ai.vercel.app/) · 组织维护
+⭐ 148 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BeyteFlow/ReadmeGenAI) · [官网](https://readmegen-ai.vercel.app/) · 个人维护
 
-**为 GitHub 仓库用 AI 生成 README.md 的 Web 应用**
+**为开发者从 GitHub 仓库 URL 生成 README 的 Web 工具**
 
-基于 Next.js/TypeScript/Node.js 的开源 Web 应用：用户输入仓库 URL，调用 AI 生成结构化、可定制的 README.md（标准 Markdown 输出）。面向希望减少文档编写时间的开发者。本地运行需 Node.js LTS 与 npm/yarn/pnpm，克隆仓库安装依赖后 npm run dev 启动，可能需在 .env.local 配置 AI API key（README 未指明具体模型服务商）。
+ReadmeGenAI 是一个面向开发者的 Web 应用：粘贴 GitHub 仓库 URL 后，由 AI 生成结构化的 README.md 文件，输出为标准 Markdown。技术栈为 Next.js/TypeScript/Node.js，需 Node.js 与 npm/yarn/pnpm 环境本地运行，通过 .env.local 配置 AI API key。README 未说明所调用的具体模型或服务商，也未提供在线服务入口之外的部署说明。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 输入 GitHub 仓库 URL 生成完整 README.md
-- 输出为标准 Markdown，可按项目需求定制
-- 技术栈：Next.js / TypeScript / Node.js
-- 集成 Coderabbit.ai 代码审查
+- 粘贴仓库 URL 即生成 README，输出标准 Markdown
+- 基于 Next.js/TypeScript 构建
+- 支持本地开发服务器运行（npm run dev）
+- 通过环境变量配置 AI API key
 
 ## 适用场景
 
-- 为自己的 GitHub 仓库快速生成初始 README
-- 统一多项目的 README 结构与风格
+- 为新项目快速生成初始 README 文档
+- 改善已有仓库文档结构不清晰的问题
+- 减少编写样板化 README 的时间
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Instantly generate professional, well-structured README files for your GitHub repositories with AI-powered precisio
+> L18: ReadmeGenAI eliminates this friction by leveraging advanced AI to automatically generate comprehensive, professiona
 > L103: NEXT_PUBLIC_AI_API_KEY=your_ai_api_key_here
 
 ## 星数曲线
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `7535b4050426` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fef8570683bf` · [字段定义](../../DATASET.md)*

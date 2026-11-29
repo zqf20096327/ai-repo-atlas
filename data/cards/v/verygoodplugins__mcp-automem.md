@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
 
-**为 Claude/Cursor 等 AI 工具接入持久图+向量记忆的 MCP 客户端**
+**给 MCP AI 工具接入 AutoMem 图+向量持久记忆的客户端**
 
-连接各类 MCP 兼容 AI 平台与 AutoMem 记忆服务的客户端：通过引导式安装器配置端点与各平台接入，提供 store/recall/update/delete 等记忆工具，支持 11 种关系类型、混合检索与多跳推理（expand_entities 图扩展）。平台侧集成包括 Cursor 项目规则与会话钩子、Claude Code 插件、Copilot 钩子等。需另行运行 AutoMem 后端（本地 make dev、Railway 或 Docker 部署）。
+本仓库是连接 AI 平台与 AutoMem 记忆服务的 MCP 客户端：提供 store/recall/associate/update/delete 等记忆操作，混合向量、关键词、标签与图扩展检索，支持跨会话与跨设备共享记忆。提供 npx 引导安装器、Claude Desktop .mcpb 扩展包与 Cursor/Claude Code/Copilot 等平台的规则和 hook 集成。需另行运行 AutoMem 后端（本地 Docker、Railway 或已有端点）；Windows 平台 hook 依赖 POSIX shell 环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- store/recall/associate 等记忆工具，支持批量（≤500 条）与混合排序检索
-- 11 种可授权记忆关系类型与多跳推理图扩展
-- npx 引导式安装器覆盖 Claude Desktop、Cursor、Claude Code、Codex 等平台
-- 可选 HTTP sidecar 支持远程 MCP（ChatGPT connectors、Claude.ai web 等）
+- MCP 客户端连接 AI 平台与 AutoMem 图+向量记忆后端（FalkorDB+Qdrant）
+- 混合检索：向量、关键词、标签、时间与状态控制及图扩展，支持多跳推理参数
+- npx 引导安装器写配置前展示 review plan 并保留 .bak 备份，支持 --dry-run
+- 多平台集成：Claude Desktop .mcpb、Claude Code 插件、Cursor 规则与 hook
 
 ## 适用场景
 
-- 让 Claude/Cursor 在会话间记住我的决策、偏好与代码风格
-- 多个 AI 工具共享同一份跨设备持久记忆
-- 自托管 AutoMem 后端管理个人/项目记忆库
+- 让 Claude/Cursor 等工具跨会话记住编码风格与项目决策
+- 多设备间同步同一份 AI 记忆
+- 批量导入与按标签清理历史记忆条目
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L187: - MCP client that connects AI platforms to AutoMem
-> L193: - Backend memory service with graph + vector storage
+> L30: AutoMem MCP connects your AI to persistent memory powered by **AutoMem** - a graph-vector memory service.
+> L191: - MCP client that connects AI platforms to AutoMem
+> L197: - Backend memory service with graph + vector storage
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b64bc36100f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3674748b3a28` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 58 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agenticow) · [官网](https://ruv.io) · 个人维护
 
-**Agent 记忆的写时复制向量分支库：廉价分支/检查点/回滚**
+**多智能体记忆的分支版本库：写时复制向量快照**
 
-面向多 Agent 记忆的嵌入式向量数据库，以写时复制（COW）方式对基础向量记忆做分支：创建分支约 0.5 ms / 162 字节，查询时透视为 parent ∪ edits（子分支优先，删除以墓碑处理）。提供 branch/checkpoint/rollback/diff/promote/fork 原语与 CLI，以 npm 包安装，进程内运行于单个 .rvf 文件，无需 DB 服务器。附示例覆盖个性化、隔离回滚、多租户 SaaS、GDPR 式删除等模式，并作为 @metaharness 生态的记忆平面与 jujutsu 代码平面通过 DualStateBridge 配对（可选 peer deps）。README 自陈部分模式为 PoC/roadmap 状态。
+面向多智能体系统的嵌入式向量记忆存储，以写时复制方式实现分支：基于一个共享基础记忆可低成本创建用户/任务分支，查询读取父分支与本地编辑的合并结果，支持 diff/promote/rollback/checkpoint 等类 Git 操作，并提供 CLI 与 Node.js API。适用于 per-user 个性化、不可信数据隔离回滚、危险步骤前的检查点与合规溯源。以 npm 包发布，单 .rvf 文件运行，无需数据库服务器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- COW 分支：~0.5 ms / 162 字节，与基础库大小无关
-- branch/checkpoint/rollback/diff/promote/fork 原语与 CLI
-- 进程内单 .rvf 文件运行，无需服务器与网络
-- lineage 审计与按用户分支的删除（GDPR 式）
+- 写时复制分支：~0.5 ms / 162 bytes 创建分支，与基础规模无关
+- branch/checkpoint/rollback/diff/promote 等类 Git 记忆操作
+- 单 .rvf 文件内嵌运行，无 DB 服务器与网络
+- lineage() 溯源审计与按分支删除实现 GDPR 式擦除
 
 ## 适用场景
 
-- 多 Agent 共享一个基础记忆，各自 fork 私有分支
-- 风险操作前做廉价检查点，失败时毫秒级回滚
-- 为每个用户/租户做隔离的个性化记忆层
-- Agent 记忆的 Git 式分支-评审-合并工作流
+- 为每个用户/租户从共享基础记忆分支出独立个性化层
+- 摄入不可信文档前先在沙箱分支验证，失败即回滚
+- 智能体执行危险步骤前做检查点以便崩溃恢复
+- 多租户 SaaS 中隔离并审计各租户的记忆变更
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L16: Every other vector store makes you **full-copy** the index to snapshot, fork, or checkpoint it. `agenticow` **branc
-> L166: agenticow runs in-process over a single `.rvf` file — no DB server, no network.
+> L3: **Branch a base vector memory in ~0.5 ms / 162 bytes — independent of base size.** Exact read-through queries (paren
+> L14: > **agenticow turns memory from a static database into a branchable runtime primitive for agents.**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `96f54486aa71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e8fe84658599` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 64 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Liu-Bot24/liusheng-subtitles) · [官网](https://blog.liu-qi.cn/tools) · 个人维护 · 中文 README
 
-**为网页视频生成与翻译字幕的 Chrome 扩展（ASR+LLM）**
+**给无字幕/外语流媒体视频生成并翻译字幕的 Chrome 扩展**
 
-流声字幕是一款 Chrome 扩展，面向没有字幕、字幕缺失或需翻译外语内容的流媒体视频、动漫、课程、访谈和直播回放。自动发现网页视频来源，用户选择识别服务与翻译模型后生成原文、译文或双语字幕并叠加到播放器，支持逐条编辑、时间轴校正、SRT/VTT/ASS 导入导出与本地缓存。识别支持 OpenAI Whisper、Groq Whisper、xAI Grok、Fun-ASR 与自定义接口，翻译支持 OpenAI/Anthropic 兼容接口。0.1.6 将长任务迁移到持久化 offscreen 执行链路。部分加密或跨域受限的视频来源可能无法处理。
+流声字幕是一款 Chrome 扩展，在浏览器侧边栏自动发现网页视频来源并处理音频，调用用户配置的 ASR 服务生成原文字幕，再通过 LLM 翻译接口产出译文字幕，支持原文/译文/双语三种显示并叠加到播放器。可编辑译文、校正时间轴、删除错误字幕段，支持导入 SRT/VTT/ASS/JSON 并导出 SRT，字幕缓存保存在本机。长任务迁移到持久化 offscreen 执行链路，后台重启后可恢复。API 密钥与音频只发往用户自行配置的服务。可从 Chrome Web Store 安装或以开发者模式加载源码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动发现网页视频来源，生成原文/译文/双语三种字幕
-- 识别支持 OpenAI Whisper、Groq Whisper、xAI Grok、Fun-ASR 与自定义接口
-- 翻译支持 OpenAI-compatible、Anthropic-compatible 接口
-- 字幕逐条编辑、时间轴校正、SRT/VTT/ASS 导入与本地缓存
+- 自动发现网页视频来源，支持本地视频文件，生成原文/译文/双语字幕
+- 识别支持 OpenAI Whisper、Groq Whisper、xAI Grok、Fun-ASR 和自定义接口
+- 翻译支持 OpenAI-compatible、Anthropic-compatible 等 LLM 接口
+- 字幕编辑、时间轴校正、SRT/VTT/ASS/JSON 导入与 SRT 导出
 
 ## 适用场景
 
-- 给无字幕或字幕缺失的流媒体视频配字幕
-- 把外语课程、访谈或影视翻译成目标语言
-- 生成双语字幕并导出 SRT 文件
+- 给没有字幕的课程或直播回放生成字幕
+- 把外语视频内容翻译成所选语言并双语显示
+- 导出并手动编辑 SRT 字幕文件
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: 流声字幕是一款 Chrome 扩展，用来给网页视频生成字幕并翻译。适合没有字幕、字幕缺失，或需要把外语内容翻译成所选目标语言的流媒体影视、动漫、课程、访谈和直播回放。
-> L11: 打开视频页面后，流声字幕会在侧边栏中显示可处理的视频来源。用户选择识别服务和翻译模型后，就可以生成原文字幕、译文字幕或双语字幕，并把字幕显示到网页播放器上。
+> L34: - 支持 OpenAI Whisper、Groq Whisper、xAI Grok、Fun-ASR 和自定义识别接口。
+> L35: - 支持 OpenAI-compatible、Anthropic-compatible 等 LLM 翻译接口。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d9df27dcc850` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aa36884feace` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/syiibfs-hash/cc-agent-brain) · 个人维护 · 中文 README
 
-**编码 Agent 的本地记忆引擎：SQLite+FTS5 检索，MCP 暴露给各工具**
+**给 Claude Code 等 coding agent 加本地记忆库：捕获会话并供检索**
 
-面向 Claude Code、Cursor、Codex 等编码 Agent 的本地优先记忆引擎：通过 6 个 Hook 自动捕获用户提示、助手回复与工具调用，写入 SQLite+FTS5 只增事件流，并蒸馏为四层（working/episodic/semantic/procedural）带版本的长期记忆，事实变更走取代/失效而非覆盖。仅用 Python 标准库，零第三方依赖，全程离线无遥测；以 MCP server 暴露给任意客户端，同时投影为 Markdown Wiki。以 git clone 加安装脚本方式集成到目标项目，不覆盖已有 .claude/ 目录。
+面向 Claude Code 的本地记忆附加组件：通过 .claude/ 下六个钩子把用户提示、助手正文与工具调用入参写入 SQLite + FTS5 文件，UserPromptSubmit 钩子在后续会话打印关键词命中；长期记忆仅在用户或 skill 执行 memory add 时写入。同一数据库可经 CLI 或 stdio MCP 服务器读取（兼容两个协议版本）。仅依赖 Python 标准库，无网络调用、无需 API key。自动捕获目前仅支持 Claude Code，Cursor/Codex 仅写入 MCP 配置。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Python 标准库 sqlite3+FTS5（BM25）实现，含中文 bigram 分词，零第三方依赖
-- 四层记忆模型，每条记忆带状态、有效期、置信度、来源与取代链
-- 6 Hooks + 6 Skills + 3 Agents 组件，覆盖捕获、召回、蒸馏、审计
-- 捕获时对常见密钥形态脱敏，个人数据 git 忽略
+- SQLite + FTS5 词法多路检索，RRF 融合，支持中文 bigram 分词
+- 六类钩子自动捕获提示、transcript 与工具调用入参
+- 记忆行带 valid_from/valid_to/supersedes 等版本化字段
+- 双版本 stdio MCP 服务器（2024-11-05 与 2026-07-28）与引擎 CLI
 
 ## 适用场景
 
-- 让 Claude Code 等 MCP 客户端跨会话记住工作过程与决策
-- 离线检索中英文的项目记忆与 Wiki 投影
-- 为多个编码工具共享同一份本地记忆库
+- 让 Claude Code 跨会话记住项目决策与部署经验
+- 为 coding agent 建立本地化的第二大脑记忆库
+- 审计记忆库中的重复、失效与悬空 supersede 记录
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: exposed to any tool through **MCP**. Installs as a namespaced add-on and never
-> L38: - **MCP-native, tool-agnostic** — one memory store for every MCP client.
-> L74: Full reference: `docs/memory-engine.md`, MCP setup:
+> L5: A local memory add-on for **Claude Code**. Hooks under `.claude/` append
+> L41: 2. **Retrieval is lexical multi-path FTS.** Active memories and events are
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `44c759f97a7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2fbe74aece20` · [字段定义](../../DATASET.md)*

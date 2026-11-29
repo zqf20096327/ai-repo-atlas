@@ -1,10 +1,10 @@
 # themains/rdomains
 
-⭐ 59 · R · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/themains/rdomains) · [官网](http://themains.github.io/rdomains/) · 个人维护
+⭐ 59 · R · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/themains/rdomains) · [官网](http://themains.github.io/rdomains/) · 组织维护
 
-**R 包：基于内容的域名分类，支持 LLM 与 ML 模型**
+**R 包：抓取网页内容并对域名进行分类与类别查询**
 
-R 语言包，提供多种按内容对域名分类的途径：调用 OpenAI GPT 模型或 Anthropic Claude 模型获取分类、VirusTotal API、基于 Shallalist 数据训练的机器学习模型，以及 DMOZ、Steven Black、大学域名列表等静态数据源。README 明确说明 Shallalist/DMOZ 已停止发布（归档数据），并提醒标签有年代性，域名过期重注册后旧标签可能不再适用，函数会返回 source_last_published 列并告警。通过 CRAN 或 GitHub 安装，MIT 许可。
+以 R 包形式提供域名分类工具集：抓取静态 HTML 后用 piedomains 模型（默认 44 类、基于 mmBERT-base 的 checkpoint）分类当前或存档页面；提供 UT1、Steven Black、Shalla、DMOZ、大学域名等多个域名清单查询与 VirusTotal 厂商标签查询；另可通过 OpenAI/Anthropic 仅凭域名名称推断类别，回复经结构化输出约束到类别词表。统一 18 列结果结构，保留来源与失败原因。模型权重首次使用时从 Hugging Face 下载；面向科研用户做域名内容分类。README 提醒应对标签做独立核验。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ R 语言包，提供多种按内容对域名分类的途径：调用 OpenAI GPT 
 
 ## 能力要点
 
-- 支持 OpenAI GPT 与 Anthropic Claude 模型对域名分类
-- 提供基于 Shallalist 数据训练的机器学习模型
-- 多个静态数据源（DMOZ/Steven Black/大学域名列表）
-- 返回标签的 source_last_published 与状态，提示标签时效性
+- 内容分类基于 44 标签的 piedomains 文本 checkpoint，权重从 Hugging Face 下载并支持离线缓存
+- 多来源域名清单查询（UT1/Steven Black/Shalla/DMOZ/大学名录）保留各自分类体系
+- OpenAI/Anthropic 名称推断经结构化输出约束，支持 batch/parallel/sequential 三种调用模式
+- 所有分类器返回同一 18 列结果结构，保留失败原因与模型标识
 
 ## 适用场景
 
-- 按内容对域名批量分类打标
-- 用 LLM 或 ML 模型判断网站类别
-- 获取带发布时间标注的域名历史类别证据
+- 为一批域名批量获取内容类别标签
+- 查询某域名是否出现在安全或历史分类清单中
+- 获取某日期网页存档的历史类别
+- 用 API 凭域名名称推断类别，不抓取页面
 
 ## 场景标签
 
- · 领域:Web 内容分类/机器学习
+`科研工具` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: ## rdomains: Classify Domains Based on Their Content
-> L6: The package provides several ways to classify domains based on their content. You can get categorizations from Shall
+> L7: `rdomains` collects website content and classifies it with
+> L16: |What does this page contain now?|`collect_content()` then `pie_cat()`|Fetched static HTML|
+> L74: The default model is the pinned 44-label
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0bef5b0642c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6e9d77ba2838` · [字段定义](../../DATASET.md)*

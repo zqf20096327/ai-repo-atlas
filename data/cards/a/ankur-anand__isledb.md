@@ -2,15 +2,15 @@
 
 ⭐ 60 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ankur-anand/isledb) · [官网](https://isledb.com) · 个人维护
 
-**基于对象存储的 Go 键值数据库，供多语言服务读写**
+**给 Go/多语言开发者提供基于对象存储的嵌入式键值数据库**
 
-用 Go 编写的嵌入式/服务化键值数据库，将 S3、Google Cloud Storage、Azure Blob 或任意 S3 兼容存储（如 MinIO）作为持久层；本地文件与内存仅限开发。架构为一个围栏写者加任意数量独立读进程，写者可经 HTTP 服务暴露给任意语言；提供点读、范围扫描、快照、TTL、变更流、独立 compaction 与可选区域共享读缓存。限制：读新鲜度为秒级，不支持多键事务、二级索引与查询语言；1.0 前 API 可能随次版本变化。
+用 Go 编写的键值数据库，以 Amazon S3、Google Cloud Storage、Azure Blob Storage 或任意 S3 兼容存储（如 MinIO）作为持久化与容量层。架构为单写入者（跨进程加 fencing）加任意数量独立读取进程，读取经本地缓存与可选的区域共享缓存回源对象存储；提供点读、范围扫描、迭代器、快照、TTL、删除及 change feed，压缩与清理可在独立进程运行。可作 Go 库使用，也可通过 writer/reader/maintenance/cache 四个 HTTP 服务供任意语言访问。限制：不支持多键事务、二级索引、查询语言及亚 10 毫秒读后写延迟。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 对象存储作为持久层，读进程可独立扩展无需维护副本
-- isledb writer 经 HTTP 向任意语言提供写入通道
-- keys-only 或全值变更流供下游消费
-- compaction/maintenance 可独立进程或定时任务运行
+- 以对象存储为持久层，单写入者加独立读取进程的架构
+- 可选 HTTP 写入/读取/维护/共享缓存四个服务，任意语言可用
+- 支持快照、TTL、change feed 与独立压缩进程
 
 ## 适用场景
 
-- 把云对象存储当数据库用，省去自建存储服务器
-- 读多写少、可批量发布写入的数据服务
-- 跨语言服务通过 HTTP 读写共享键值数据
+- 写入可批量缓冲、读取需无副本水平扩展的场景
+- 以 S3 等对象存储作为数据库持久层的应用
+- 需要秒级新鲜度即可的键值存储场景
 
 ## 场景标签
 
- · 领域:数据库/存储基础设施
+ · 领域:数据库/存储
 
 ## 证据(README 行号)
 
 > L10: **A key-value database for object storage, written in Go.**
+> L30: Use IsleDB as a Go library, or run it as services that any language reaches
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `f9e1327fb583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `526bd95679f2` · [字段定义](../../DATASET.md)*

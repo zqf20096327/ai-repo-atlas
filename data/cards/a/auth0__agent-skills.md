@@ -2,15 +2,15 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/auth0/agent-skills) · 组织维护
 
-**Auth0 官方 AI 编程助手技能包：指导助手正确接入 Auth0 认证**
+**给 AI 编码助手装上 Auth0 认证实现技能包**
 
-Auth0 维护的 Agent Skills 格式技能包，安装到 Claude Code、Cursor、Codex、Gemini CLI、GitHub Copilot 等 40 余种支持该格式的编程助手后，当用户要求添加 Auth0 登录时，技能内的路由器读取项目文件（package.json、requirements.txt 等）检测所用框架，加载对应参考文档，指导助手安装正确 SDK、创建认证路由并配置登录登出。单个 auth0 技能覆盖 Web、移动、桌面与 API 认证共 30 余个框架/SDK 组合，并支持从 Firebase、Cognito、Supabase、Clerk 迁移。旧版按 SDK 拆分的多个技能已合并为单一技能。
+Auth0 官方发布的 Agent Skills 技能包，供 Claude Code、Cursor、Codex、Gemini CLI、GitHub Copilot 等 40+ 兼容 agent 使用。安装后用户用自然语言请求添加 Auth0 登录时，助手中的 router 读取项目文件（package.json、requirements.txt、build.gradle 等）检测框架，加载对应参考文件并按步骤完成 SDK 安装、认证路由、环境变量配置。覆盖 Web、移动、桌面、API 认证及 MFA、从 Firebase/Cognito/Cupertino 等迁移；早期按 SDK 拆分的多个技能已合并为单一 auth0 技能。需要 Auth0 账户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Auth0 维护的 Agent Skills 格式技能包，安装到 Claude Code、Cursor、
 
 ## 能力要点
 
-- 单一 auth0 技能通过路由器自动检测框架并加载对应参考文档
-- 覆盖 30 余个框架/SDK 组合的认证接入指导（React、Next.js、Spring Boot、Flutter、.NET 等）
-- 提供 MFA（TOTP/SMS/WebAuthn 等）与 ACUL 自定义登录页生成指导
-- 支持从 Firebase、Cognito、Supabase、Clerk 或自定义认证迁移
+- router 读取项目文件自动检测框架并加载对应参考指南
+- 覆盖 React/Next.js/Express/Flask/Spring Boot/.NET 等数十种框架
+- 支持 Claude Code、Cursor、Codex、Gemini CLI 等 40+ 兼容 agent
+- 覆盖 MFA（TOTP/SMS/邮件/push/WebAuthn）与迁移场景
 
 ## 适用场景
 
-- 让 AI 编程助手在我的项目中正确接入 Auth0 登录
-- 为 Express/FastAPI 等 API 添加 Auth0 JWT 校验
-- 从 Firebase Auth 或 Cognito 迁移到 Auth0 时获得分步指导
+- 让 AI 编码助手在项目中直接接入 Auth0 登录
+- 通过自然语言指令配置受保护路由与 JWT 校验
+- 从 Firebase、Cognito、Supabase 等迁移到 Auth0
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: AI agent skills that help coding assistants implement Auth0 authentication correctly. Works with Claude Code, Cursor
 > L105: 1. Loads the single `auth0` skill, whose **router** reads your project files (`package.json`, `requirements.txt`, 
-> L106: 2. Detects your framework and loads the matching reference files (e.g., the Next.js reference for a Next.js projec
+> L107: 3. Follows the step-by-step instructions to install the right SDK, create auth routes, configure environment varia
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9a3669b5347f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dda5f6d10122` · [字段定义](../../DATASET.md)*

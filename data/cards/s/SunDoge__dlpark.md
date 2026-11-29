@@ -2,9 +2,9 @@
 
 ⭐ 68 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/SunDoge/dlpark) · [官网](https://crates.io/crates/dlpark) · 个人维护
 
-**纯 Rust 的 DLPack 实现，跨框架零拷贝交换张量**
+**Rust 开发者的 DLPack 零拷贝张量互操作库**
 
-面向 Rust 开发者的张量互操作库：实现 DLPack 的 legacy 与 versioned ABI、C Exchange 1.3 及 Python capsule 协议，使张量在 ndarray、candle、PyTorch/CuPy、MLX、CUDA CudaSlice、safetensors 等容器与框架间零拷贝传递。以 crate 形式发布于 Crates.io，默认不启用任何 feature，按需开启集成；所有权由 managed tensor 的 deleter 管理，导入描述符需 validate 校验。CUDA/Metal 运行时策略由应用自行处理，仓库提供 demos 示例。
+纯 Rust 实现的 DLPack 张量交换协议库，支持旧版与 versioned ABI、Python Array API 协议及 DLPack 1.3 C Exchange。通过 cargo feature 按需启用集成：pyo3（Python capsule）、ndarray、image、half、candle、cudarc、safetensors，均以零拷贝方式移动数据（candle 导入除外）。提供 Managed::validate 校验导入描述符，demos 目录含 CUDA/Metal/CuPy/Torch/MLX 交换示例。核心库要求 Rust 1.88+。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 支持 legacy/versioned ABI、DLPack 1.3 C Exchange 与 Python Array API 协议
-- ndarray/candle/pyo3/cudarc/safetensors/image 等按需启用的零拷贝适配
-- demos 覆盖 CUDA、Metal、Torch、MLX 等交换场景
+- 支持 legacy 与 versioned ABI 及 DLPack 1.3 C Exchange
+- pyo3/ndarray/candle/cudarc/safetensors 等 feature 化零拷贝集成
+- Managed::validate 校验导入张量的元数据
+- 提供 CuPy/Torch/MLX 交换的可运行示例
 
 ## 适用场景
 
-- 在 Rust 与 PyTorch/CuPy 间零拷贝共享 CUDA 缓冲区
-- Rust 张量与 MLX 通过共享 MTLBuffer 交换
-- safetensors 文件的零拷贝导出与序列化视图
+- 在 Rust 与 Python（PyTorch/CuPy/MLX）间零拷贝共享张量
+- 从 Rust 导出 safetensors 文件与 mmap 视图
+- 在 Rust 中读取 CUDA 设备内存切片
 
 ## 场景标签
 
- · 领域:深度学习/张量互操作
+ · 领域:深度学习基础设施/序列化与互操作
 
 ## 证据(README 行号)
 
 > L9: A pure Rust implementation of DLPack for
-> L43: |Feature|Integration|Data movement|
+> L10: zero-copy tensor exchange. It supports the legacy and versioned ABIs, Rust
+> L11: container adapters, the Python Array API protocol, and DLPack 1.3 C Exchange.
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d130cb83fa8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d92b155469cd` · [字段定义](../../DATASET.md)*

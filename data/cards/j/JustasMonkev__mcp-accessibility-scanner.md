@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
 
-**供编码 Agent 调用的网页无障碍审计 MCP 服务器**
+**让编程 agent 对网页执行无障碍审计的 MCP 服务器**
 
-基于 MCP 协议的 stdio 服务器，让 Claude Desktop、Claude Code、VS Code 等编码 Agent 在浏览器中执行 axe-core 无障碍扫描、键盘焦点审计与屏幕阅读器可访问性树检查，保存 JSON 报告与带标注截图。同时提供浏览器自动化工具（点击、输入、截图、网络监控）。限制：自动化检查不证明 WCAG 合规，不使用真实屏幕阅读器；scan_page 不保存 JSON 报告，无 HTML 报告面板。安装需系统 Chrome，npm 全局安装需 --allow-scripts=re2，另有含 Chromium 的 Docker 镜像与交互式 REPL。
+基于 axe-core 的 MCP 服务器，供 Claude Desktop、VS Code、Claude Code 等客户端调用：提供 scan_page、audit_keyboard、audit_screen_reader、audit_text_spacing 等工具，执行 WCAG 2.0/2.1/2.2 检查、键盘焦点测试与可访问性树检查，保存 JSON 报告并可生成标注截图。以 npm 包与预构建 Docker 镜像分发，支持 stdio、HTTP、REPL 与浏览器扩展四种运行方式。README 明确声明自动检查不能证明 WCAG 合规，仍需人工测试；audit_screen_reader 不使用真实读屏软件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- scan_page 运行 axe 检查并生成带违规标注的整页截图
-- audit_keyboard 键盘 Tab 焦点审计与 audit_screen_reader 可访问性树检查
-- 覆盖 WCAG 2.0/2.1/2.2（A/AA/AAA）的自动检查与修复指引链接
-- stdio MCP 服务器模式、交互式 REPL 与浏览器扩展三种运行方式
+- axe-core 自动检查 WCAG 2.0/2.1/2.2 A/AA/AAA 级标准
+- 生成 JSON 审计报告与标注截图，附修复指引
+- 键盘焦点检查与浏览器可访问性树审计
+- 提供 npm、Docker 镜像与源码构建多种安装方式
 
 ## 适用场景
 
-- 在编码 Agent 中对本地开发的页面跑无障碍审计
-- 迭代开发时生成可复查的 JSON 审计报告与标注截图
-- 在终端用 REPL 手动执行扫描工具
+- 在编程 agent 中对本机运行的应用做自动化无障碍检查
+- 生成可复现的无障碍审计报告供团队复查
+- 通过键盘与可访问性树测试页面交互可用性
 
 ## 场景标签
 
-`浏览器自动化` `代码审查` · 领域:效率与自动化
+`编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Accessibility checks inside your coding agent: axe scans, keyboard-focus checks and repeatable reports.
 > L9: This MCP server lets your coding agent inspect a page, run axe checks, exercise keyboard focus and save findings for
-> L153: When launched without a subcommand, the process starts an MCP server that communicates over stdio. This is the mod
+> L11: ## Quickstart: connect your coding agent
+> L156: When launched without a subcommand, the process starts an MCP server that communicates over stdio. This is the mod
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6a4d4b4ae3d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `168a390e334d` · [字段定义](../../DATASET.md)*

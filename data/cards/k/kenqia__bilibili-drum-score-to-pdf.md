@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kenqia/bilibili-drum-score-to-pdf) · [官网](https://drum.kenqia.top) · 个人维护 · 中文 README
 
-**把B站滚动鼓谱视频拼接为可打印A4 PDF的网页工具**
+**给鼓手：把B站滚动鼓谱视频整理成可打印A4 PDF**
 
-面向鼓手的鼓谱整理工具：用户粘贴B站视频链接，网页自动跟踪视频滚动，把逐行滚动的鼓谱拼接成完整页面并排版为A4 PDF，重复段按原样保留，结果保留24小时。网站部分为纯图像处理，README 明确声明不调用 AI 模型、不重新识别音符；仓库另含一个供 Codex 等视觉 Agent 使用的独立 Skill，可由 Agent 逐页查看交付并支持可选重绘。同时提供 Python 命令行工具处理本地视频，需 Python 3.12+ 及 ffmpeg/ffprobe/pdftoppm。
+面向鼓手的网页工具与配套命令行：粘贴B站滚动鼓谱视频链接，自动跟踪滚动画面逐行拼接、去除重叠、按重复段保留结构，排版为A4 PDF供预览和下载。网页版免费、无需注册，任务24小时后删除，不支持需登录或含♥标记的作者拒绝视频。仓库另含独立的AI Agent Skill供Codex等视觉Agent逐页处理。命令行纯图像处理、不调用AI模型，需Python 3.12+及ffmpeg、pdftoppm等依赖，不提供MIDI转换或重新打谱。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动跟踪视频滚动完成整行拼接，重叠部分只保留一次
-- 纯图像处理，不调用 AI 模型、不改动或重新识别音符
-- 仓库含独立 AI Agent Skill（skills/bilibili-drum-score-to-pdf），供视觉 Agent 使用
-- 提供 Python 命令行工具，支持本地视频处理
+- 整行拼接：自动跟随滚动，重叠部分只保留一次
+- 按A4排版，不切行、统一缩放，下载前可逐页预览
+- UP主可在简介放♥符号声明拒绝被整理
+- 另提供独立AI Agent Skill，可由视觉Agent逐页交付并可选重绘
 
 ## 适用场景
 
-- 把B站滚动鼓谱视频变成能打印放上谱架的 A4 PDF
-- 免去手动暂停截图拼谱的流程
-- 鼓手用手机或电脑粘贴链接直接获取可打印谱面
+- 练歌前把B站滚动鼓谱视频一次性转成可打印PDF
+- 把谱子放上谱架或平板分页阅读
+- 用命令行处理本地视频文件
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L83: |Python 命令行与网站|`src/drum_score/`|网站 drum.kenqia.top 的源码。纯图像处理，不调用 AI 模型。支持本地视频。|
-> L84: |AI Agent Skill|`skills/bilibili-drum-score-to-pdf/`|给 Codex 等视觉 Agent 使用，可由 Agent 逐页查看后交付，并支持可选重绘。|
+> L91: |Python 命令行与网站|`src/drum_score/`|网站 drum.kenqia.top 的源码。纯图像处理，不调用 AI 模型。支持本地视频。|
+> L92: |AI Agent Skill|`skills/bilibili-drum-score-to-pdf/`|给 Codex 等视觉 Agent 使用，可由 Agent 逐页查看后交付，并支持可选重绘。|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `f427ed1b3a36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `46f60262fbd2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
 
-**面向 LLM agent 的嵌入式 Cypher 知识图谱引擎（Python/Rust）**
+**给 LLM agent 用的嵌入式 Cypher 知识图谱库**
 
-纯 Rust 实现的嵌入式知识图谱引擎，以 Cypher 查询，无需外部数据库服务，Python wheel 无必需运行时依赖。同一 .kgl 图文件可服务于应用、分析师或 LLM agent。内置 MCP server（kglite-mcp-server）向 Claude Desktop、Cursor 等 MCP 客户端暴露 cypher_query、schema 内省等工具；describe() 按图规模分四档输出适配提示词的 schema；支持 valid-time 历史查询、本体校验、向量/BM25 混合检索。同一引擎提供 Python、Rust、Java、C ABI、CLI、Node.js、Bolt server 七种接入方式，磁盘存储可查询超出内存的图（如 16 GB 笔记本上 1.24 亿节点 Wikidata）。
+以 Python/Rust 为主的嵌入式图数据库，图引擎进程内运行，无需外部数据库服务，Python wheel 无必需运行时依赖。核心面向 LLM agent 场景：内嵌 MCP server 一条命令把图暴露为工具，describe() 输出适配上下文窗口的渐进式 schema，支持向量与 BM25 混合检索、有效时间查询、本体写入校验。另提供 Java/C ABI/CLI/Node.js/Bolt server 七种接入方式，代码图谱构建由独立项目 codingest 承担。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 嵌入式 Cypher 图引擎，进程内运行，无外部数据库服务
-- 内置 MCP server，向 MCP 客户端提供查询工具与技能指导
-- describe() 四档渐进式 schema，面向 LLM 上下文窗口
-- 七种语言/接口接入同一引擎与同一 .kgl 文件
+- MCP server 内嵌于 wheel，一条命令把 .kgl 图暴露给 MCP 客户端
+- describe() 提供四档渐进式 schema，适配 LLM 上下文窗口
+- text_score() 向量相似与 BM25/ score_fuse() 在单条 Cypher 查询内混合检索
+- 本体声明（define_ontology）在构建与每次写入时做 warn/error 级校验
 
 ## 适用场景
 
-- 把法律判例、监管规则等领域数据做成 agent 可查询的图
-- 在单个 Cypher 查询中做向量相似度 + 图遍历的混合检索
-- 多 agent 以一份共享 .kgl 图作为协作契约
-- 解析代码库为函数/类/模块节点做代码分析
+- 把法律判例、监管规则等领域资料建成 agent 可查询的图谱
+- 在文档/实体/关系同一张图上做结构化 RAG 检索
+- 解析代码库为函数/类图供 agent 做代码审查
+- 多个 agent 通过共享 .kgl 文件协作并按角色限制写权限
 
 ## 场景标签
 
-`知识图谱` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: KGLite is an embedded, Cypher-queryable knowledge graph for Python and Rust.
-> L108: ### One command turns any current `.kgl` into an MCP server
-> L111: kglite-mcp-server --graph path/to/graph.kgl
+> L31: Then hand the same file to an agent. The MCP server is bundled in the wheel:
+> L106: ## Serve it to an agent
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `95f719452b61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ca652c0b2e33` · [字段定义](../../DATASET.md)*

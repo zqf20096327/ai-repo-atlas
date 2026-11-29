@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Lowaltitudeflight/local-llm-tuning-guide) · [官网](https://lowaltitudeflight.github.io/local-llm-tuning-guide/) · 个人维护 · 中文 README
 
-**无 NVLink 多 GPU 本地 LLM 部署的决策库，结论均带证据分级**
+**无 NVLink 多卡机器跑本地 LLM 的参数决策指南**
 
-面向在无 NVLink 机器（RTX 4090/5090、RTX PRO 6000、PCIe 版数据中心卡）上自托管 LLM 推理的运维与部署人员：提供并行策略（TP/PP/副本）、通信、量化、投机解码、KV cache 等决策结论，每条标注证据分级（Measured/Derivable/Open）与适用条件。附 planner.py 工具，根据 GPU 型号、数量、模型与上下文长度报告互连上限、显存预算与并行布局建议。项目声明不编造数据，空缺单元格保留待实测填充。
+面向在单机 2–8 张 PCIe 互联 GPU（无 NVLink）上做 LLM 推理部署的运维者，给出 TP/PP/EP/副本、量化、投机解码、KV cache 等配置决策。每条结论带证据分级（Measured/Derivable/Open）并记录可复现条件；提供拓扑检测脚本 detect_topology.py、参数规划器 planner.py 与 bench/run_matrix.py 测量工具；内容英中双语。明确不覆盖多节点 fabric、训练与模型质量排名。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个结论携带证据分级（Measured/Derivable/Open）与适用条件
-- planner.py 按拓扑生成 TP/PP/副本布局建议
-- 六条高置信结论覆盖并行、量化、投机解码决策
-- 明确定位无 NVLink 的 PCIe 互连场景
+- 每条结论附证据分级（实测/可推导/待补）与可复现条件
+- 提供拓扑检测与参数规划脚本（detect_topology.py、planner.py）
+- 包含 9 个失败配置记录与 KV 每 token 实测数值
+- 结论英中双语呈现
 
 ## 适用场景
 
-- 部署新多 GPU 机器时选择张量并行/流水线并行配置
-- 排查推理吞吐低于预期时对照参数差异
-- 为私有化 LLM 部署决策查找带条件约束的依据
+- 在一台 PCIe 互联的多 GPU 机器上为模型选择并行与 KV 配置起点
+- 已有基准数字时判断其能否迁移到自己的机器
+- 部署新机器时按拓扑匹配最近的配置 recipe
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L8: **A decision library for multi-GPU deployments without NVLink.**
-> L10: Not an explanation of theory — a set of decisions, each tagged with its source and the conditions under which it ho
-> L41: Every conclusion carries a basis tag:
+> L9: **Decisions, not theory, for multi-GPU LLM serving on PCIe machines without NVLink.**
+> L37: This project supplies the missing half: **binding each conclusion to the conditions under which it is valid.**
+> L42: - You are choosing TP / PP / EP / replicas, quantization, or KV settings and want a starting point with its evidenc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `62e4cbde3370` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9a364cd2f62d` · [字段定义](../../DATASET.md)*

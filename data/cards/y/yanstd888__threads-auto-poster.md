@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/yanstd888/threads-auto-poster) · [官网](https://threads.aiclub.ai.id/) · 个人维护
 
-**自托管 Threads 发帖调度工作台，含可选 AI 起草与人工审批**
+**自托管的 Threads 排程发布台，带可选 AI 草稿与人工审批**
 
-面向创作者、营销人员、开发者与小团队的自托管 Threads 内容工作台：统一管理来源注册表、内容支柱、草稿、审批、排程与 OAuth 发布，数据存于本地 SQLite。AI 部分为可选的 Hermes Agent CLI 集成，用于来源感知的内容起草与回复代理，空输出或格式错误会被拒绝；仪表盘、调度与 Threads 连接可在不安装 AI 的情况下运行。安全机制包括默认审批模式、kill switch、HTTPS 来源限制与不自动重试 publish_unknown。提供原生 Node.js 与 Docker Compose 两种部署方式。
+面向创作者、营销者、开发者和小团队的 Threads 内容工作台：维护经审批的 HTTPS 来源库，覆盖草稿、审批、排程、发布与审计全流程，默认人工审批并带 kill switch。AI 部分为可选的 Hermes Agent CLI 集成，Provider 与模型由使用者配置，格式异常输出会被拒绝。数据存 SQLite（WAL、备份/恢复脚本），通过 Meta 官方 OAuth 发布，不做抓取或浏览器自动化。核心排程功能不依赖 AI 组件即可运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Approved HTTPS 来源注册表与来源感知内容准备
-- 可选 Hermes Agent CLI 集成做 AI 起草，空/畸形输出被拒绝
-- 默认审批模式与 kill switch，回复代理默认关闭
-- Threads OAuth 连接与加密令牌存储（SQLite）
+- 来源库+内容支柱+排程审批的完整发布工作流
+- 可选 Hermes Agent CLI 生成草稿，provider/model 可配置
+- Threads OAuth 加密令牌存储，Reply Agent 默认关闭且仅审批发布
+- SQLite WAL、备份/恢复脚本、kill switch 与审批默认保护
 
 ## 适用场景
 
-- 在自己的服务器上排程并经人工审批后发布 Threads 帖子
-- 维护经审核的来源库并用 AI 生成带来源引用的草稿
-- 小团队用私有工作台替代第三方 SaaS 管理发布凭证
+- 在自己服务器上统一管理 Threads 排程与发布
+- 让 AI 起草内容但保留人工审批后再发布
+- 小团队按内容支柱和来源库规划日常发帖
 
 ## 场景标签
 
-`AI 写作` `工作流自动化` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L34: - **AI is optional** — the dashboard, scheduling, sources, backups, and Threads connection can run without the cont
-> L98: The content agent is not required for the core product. You can use the source registry, dashboard, scheduling cont
-> L102: Threads Auto Poster currently supports **Hermes Agent** as its CLI content-generation runtime. More integrations s
+> L38: - **AI is optional** — the dashboard, scheduling, sources, backups, and Threads connection can run without the cont
+> L102: The content agent is not required for the core product. You can use the source registry, dashboard, scheduling con
+> L106: Threads Auto Poster currently supports **Hermes Agent** as its CLI content-generation runtime. More integrations s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `58b2ec0f4bee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4d7f0738d9d2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · R · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/mlr-org/mlr3torch) · [官网](https://mlr3torch.mlr-org.com) · 组织维护
 
-**R 语言的深度学习框架，基于 torch 并融入 mlr3 生态**
+**R 用户在 mlr3 生态中构建训练深度学习模型的框架**
 
-面向 mlr3 生态的 R 深度学习框架，构建在 torch 之上。提供现成 Learner（MLP 分类/回归、图像分类），也可用 mlr3pipelines 的 Graph 语言连接 PipeOpTorch 算子自定义网络架构，或直接定义 torch nn_module。支持 lazy_tensor 张量列存储多模态数据、回调定制训练循环、训练检查点与断点恢复，并接入 mlr3 的重采样、基准比较与 mlr3tuning 超参调优。需先安装 torch 运行时。当前生命周期标记为 experimental。
+基于 torch 的 mlr3 生态深度学习框架，提供开箱即用的 Learner（MLP 等）用于表格分类/回归与图像分类，也可通过 mlr3pipelines 的 PipeOpTorch 算子在 Graph 中连接层来自定义网络结构。支持 lazy_tensor 类型实现延迟张量预处理、回调定制训练循环、训练检查点与恢复，并与 mlr3 的重采样、基准测试、并行化及 mlr3tuning 调参集成。通过 CRAN 安装，实验期（experimental）生命周期。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 现成 Learner 覆盖表格分类/回归与图像分类
-- 用 PipeOpTorch 算子与 Graph 语言自定义网络架构
-- lazy_tensor 数据类型支持任意模态含多模态数据集
-- 训练检查点/恢复及通过回调定制训练循环
+- 开箱即用的 mlr3 Learner（表格分类/回归、图像分类）
+- 用 PipeOpTorch 算子以 Graph 语言定义自定义网络架构
+- lazy_tensor 类型支持延迟预处理与多模态数据
+- 训练检查点与恢复，含回调状态
 
 ## 适用场景
 
-- 在 R 中用统一 mlr3 接口训练与评估深度学习模型
-- 用 Graph 语言搭建自定义网络并接入超参调优
-- 在表格特征旁存储张量以处理多模态数据
+- 在 mlr3 工作流中用几行代码训练 MLP 等深度学习模型
+- 通过管道 Graph 搭建自定义神经网络架构
+- 对含张量列的多模态数据做分类/回归
+- 结合 mlr3tuning 对网络超参数进行调优
 
 ## 场景标签
 
- · 领域:机器学习/深度学习框架
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L35: `mlr3torch` is a deep learning framework for the
-> L37: `torch`. It makes it easy to build, train
+> L38: and evaluate deep learning models in a few lines of code, without
+> L158: - **Off-the-shelf learners** are readily available as `mlr3::Learner`s,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b3e5e04419f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ce039425d696` · [字段定义](../../DATASET.md)*

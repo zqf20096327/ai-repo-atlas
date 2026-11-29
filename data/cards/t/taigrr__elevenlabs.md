@@ -2,9 +2,9 @@
 
 ⭐ 69 · Go · 0BSD · 推送 2026-11-28 · [GitHub](https://github.com/taigrr/elevenlabs) · [官网](https://pkg.go.dev/github.com/taigrr/elevenlabs) · 个人维护
 
-**非官方 Go 客户端：调用 ElevenLabs 语音合成/转录 API**
+**ElevenLabs API 的非官方 Go 客户端，提供语音合成等接口**
 
-面向 Go 开发者的非官方 ElevenLabs API 客户端库，覆盖文本转语音（TTS）、语音转文本、音效生成与语音管理接口。使用前提是已有 elevenlabs.io 账号并获取 API key，通过环境变量 XI_API_KEY 认证。提供 go install 安装的 say 测试程序，可直接管道输入文本播放；示例代码演示流式 TTS 与音效生成，支持保存 mp3。声明与 ElevenLabs 无隶属关系，许可为 0BSD。
+为 elevenlabs.io API 提供惯用的 Go 语言接口，参照官方 TypeScript SDK 设计：端点按服务分组（TextToSpeech、Voices、History 等），每次调用接受 context.Context。覆盖文本转语音、语音转文本、音效生成、音乐、配音、翻译、发音词典、会话式 AI（含电话、MCP）、WebSocket 实时流与 Webhook 签名校验；含自动重试与指数退避。非官方库，与 ElevenLabs 无隶属关系，使用前需自有账号与 API key。
 
 ## 筛选速览
 
@@ -16,19 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Go 语言封装 ElevenLabs TTS/STT/音效生成/语音管理 API
-- 提供 say 命令行测试程序，管道输入文本即可合成
-- 流式端点示例与音效生成示例
+- 按服务分组调用官方 TypeScript SDK 同构的 API 端点
+- 支持 WebSocket 实时语音流式输入/输出与实时转写
+- Webhook 签名验证与 408/409/429/5xx 自动指数退避重试
+- 覆盖配音、翻译、音乐、发音词典、会话式 AI 等多类端点
 
 ## 适用场景
 
-- 在 Go 项目中集成 ElevenLabs 文本转语音
-- 用 say 命令快速测试语音合成
-- 程序化生成音效与管理语音库
+- 在 Go 服务中调用 ElevenLabs 生成语音或音效
+- 为语音机器人接入实时流式转写与会话式 AI
+- 构建对接 ElevenLabs 电话外呼的应用
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: Unofficial elevenlabs.io (11.ai) voice synthesis client
-> L18: This go client provides an easy interface to create synthesized voices and
+> L18: This Go client provides an idiomatic interface to the elevenlabs.io API.
+> L19: It is modeled on the official TypeScript SDK: endpoints are grouped into services such as `client.TextToSpeech`, `c
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `76c0daa9895d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2c8720b570d5` · [字段定义](../../DATASET.md)*

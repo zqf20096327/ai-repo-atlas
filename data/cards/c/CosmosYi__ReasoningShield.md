@@ -2,9 +2,9 @@
 
 ⭐ 61 · HTML · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/CosmosYi/ReasoningShield) · [官网](https://cosmosyi.github.io/ReasoningShield/) · 组织维护
 
-**检测大型推理模型思维链安全风险的 1B/3B 模型与 9.2K 数据集**
+**检测大推理模型思维链安全风险的审核模型与数据集**
 
-面向 LRM 安全审核的研究项目：提供 10 类风险、3 级安全级别的分类体系，9.2K 配对数据集（7K 训练 + 2.2K 人工标注测试），以及基于结构化风险分析与对比学习两阶段训练的 1B/3B 审核模型，输入 query 与思维链，输出逐步风险分析与安全判定。论文评估中 3B 模型在开源 LRM 子集平均 F1 为 91.8%。提供 Transformers 与 vLLM 两条推理评测路径，vLLM 路径需 Linux/CUDA 环境。
+针对大推理模型（LRM）中间推理步骤可能含不安全内容的问题，提供基于 10 风险类别、3 安全级别分类体系训练的 1B/3B 审核模型，读取 query 与推理轨迹后输出风险分析（analysis 列）与判定（judgment 列，0/0.5/1），并计算 Accuracy/Precision/Recall/F1。配套 9.2K 对基准数据集（7K 训练 + 2.2K 人工标注测试）。提供 Transformers 与 vLLM 两套推理脚本，面向 AI 安全研究者与内容审核开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10 风险类别 × 3 安全级别的 CoT 审核分类体系
-- 1B/3B 两档模型，1B 版本 GPU 显存占用约 2.3GB
-- 输出逐步风险分析列（_analysis）与安全判定列（_judgment）
-- 7K 训练 + 2.2K 人工标注测试（Fleiss κ=0.75）
+- 提供 1B/3B 两个审核模型（Hugging Face 托管，Apache 2.0）
+- 9.2K 对 CoT 审核数据集：7K 训练（SFT+DPO）+ 2.2K 人工标注测试
+- 10 风险类别、3 安全级别分类体系，含'潜在有害'中间档
+- Transformers 与 vLLM 两种推理路径，输出逐步风险分析
 
 ## 适用场景
 
-- 审核推理模型的中间思维链是否含不安全内容
-- 训练/评测 CoT 安全审核模型
-- 构建 LRM 输出安全评估基准
+- 对大推理模型的思维链轨迹做安全审核与风险分级
+- 在 CoT 审核基准上评测与复现论文结果
+- 构建包含'潜在有害'细粒度标签的审核训练数据
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9:  A 9.2K dataset and lightweight 1B/3B models for detecting safety risks in reasoning traces.
-> L35: Large Reasoning Models (LRMs) may include unsafe content in intermediate reasoning steps even when their final answ
+> L43: Large Reasoning Models (LRMs) may include unsafe content in intermediate reasoning steps even when their final answ
+> L47: - **1B and 3B** moderation models trained with structured risk analysis and contrastive learning.
+> L112: The output CSV retains the input columns and adds `<model_name>_analysis` and `<model_name>_judgment`. The metrics
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `57543e113ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `01c0ba9023a0` · [字段定义](../../DATASET.md)*

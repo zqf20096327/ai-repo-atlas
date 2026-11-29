@@ -2,9 +2,9 @@
 
 ⭐ 71 · Rust · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
-**纯 Rust 编写的 GGUF 推理引擎，提供 OpenAI 兼容服务**
+**纯 Rust 实现的 GGUF 本地推理引擎与 OpenAI 兼容服务器**
 
-用 Rust 从零实现 GGUF 模型加载、量化内核与 MoE 专家路由，不链接 llama.cpp/GGML，单二进制（macOS arm64 约 23 MB）内含补全、API 服务、download/bench/quantize/imatrix/gguf-split/verify 等工具。支持 CPU、Apple Metal、CUDA 后端，量化覆盖 K-quants、IQ 系列、MXFP4、F16/BF16。提供 OpenAI 兼容服务器（连续批处理、分页 KV、投机解码、GBNF 结构化输出、11 种工具调用格式），另含 Frink Studio 网页 UI。CLI 兼容 llama.cpp 的旗标与工具语义，量化输出与 llama-quantize 字节一致。限 macOS arm64 与 Linux x86_64 预编译。
+用 Rust 从零实现的 GGUF 推理引擎：自带加载器、量化内核、注意力与专家路由，不绑定 llama.cpp 或 ggml。支持稠密与 MoE 架构、CPU/Apple Metal/CUDA 后端、投机解码、GBNF/JSON schema 结构化输出、工具调用解析，并提供 OpenAI 兼容 API 服务器与网页版 Studio UI。定位为 llama.cpp 的 drop-in 替代，提供 parity 校验与基准对比；基准页公开落后于 llama.cpp 的数据。通过安装脚本、crates.io 或源码分发，预编译覆盖 macOS arm64 与 Linux x86_64。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 实现的 GGUF 加载器、量化内核与 MoE 路由，不依赖 GGML
-- OpenAI 兼容服务器：连续批处理、分页 KV、无损投机解码、运行时换模
-- 逐 token 强制的结构化输出（GBNF 语法 / 工具 schema）
-- 兼容 llama.cpp 旗标与工具链，quantize 输出与 llama-quantize 字节一致
+- 纯 Rust 实现加载器与量化内核，单一二进制无 Python 依赖
+- 支持 MoE、K-quants/IQ/MXFP4 量化、投机解码与结构化输出
+- OpenAI 兼容服务器，另含 Anthropic 与 Responses API
+- frink parity 命令与 CI 对比 libllama 的 tokens/logits 校验
 
 ## 适用场景
 
-- 在本地 CPU/Metal/CUDA 硬件上运行 GGUF 大模型并提供 OpenAI 兼容 API
-- 以 Rust 库形式把 GGUF 推理嵌入自己的项目
-- 本地运行 BGE/E5/GTE 编码器提供 embeddings 与 rerank 服务
-- 为 agent 应用提供带结构化输出与工具调用的本地推理后端
+- 在本地 CPU 或 Apple Silicon 上加载 GGUF 模型推理
+- 以 OpenAI 兼容接口在本机起一个 LLM 服务
+- 与 llama.cpp 做同机同模型的基准对比与数值校验
+- 作为 Rust 库在项目中嵌入 GGUF 推理能力
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3: **A pure-Rust GGUF inference engine. Dense and MoE, on CPU, Apple Metal, or CUDA.**
 > L25: Frink loads GGUF checkpoints and runs them on the hardware you already
-> L47: - **OpenAI-compatible server.** On Metal, multiple concurrent clients
+> L45: - **An OpenAI-compatible server**, plus the Anthropic and Responses
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d709755910c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `be8225495279` · [字段定义](../../DATASET.md)*

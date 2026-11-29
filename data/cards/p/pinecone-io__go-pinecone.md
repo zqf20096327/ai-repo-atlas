@@ -2,9 +2,9 @@
 
 ⭐ 68 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/pinecone-io/go-pinecone) · [官网](https://pkg.go.dev/github.com/pinecone-io/go-pinecone/v5/pinecone) · 组织维护
 
-**Pinecone 向量数据库的官方 Go 客户端 SDK**
+**Pinecone 向量数据库的 Go 官方客户端 SDK**
 
-Pinecone 官方维护的 Go SDK，覆盖 Pinecone API 2026-07 版本的控制面、数据面、Inference 与 Admin 接口：支持文档全文检索与向量检索、Pinecone 托管模型的集成嵌入（无需自行管理向量）、向量记录的 gRPC 增删改查、索引/备份/集合/命名空间管理、嵌入生成与重排序，以及指数退避的可选自动重试。面向在 Go 项目中接入 Pinecone 数据库的开发者，需 Go 1.25+ 与 Pinecone API key。v7 移除了创建 pod 型索引的能力。
+Pinecone 数据库的官方 Go 客户端，面向使用 Pinecone 云端向量数据库服务的开发者。通过 gRPC 支持向量索引的写入、查询、更新、删除与列举，覆盖控制平面与数据平面 API；提供文档 API（全文检索+向量检索）、托管模型的集成嵌入、Inference API（生成嵌入与重排序）及 Admin API（项目、API key、用户管理）。要求 Go 1.26+ 与 Pinecone API key，目标 API 版本 2026-10；不再支持创建基于 pod 的索引。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Pinecone 官方维护的 Go SDK，覆盖 Pinecone API 2026-07 版本的控制面
 
 ## 能力要点
 
-- Documents API：文档 schema 上的全文检索、查询字符串与向量检索
-- 集成嵌入：由 Pinecone 托管模型嵌入文本，无需自行管理向量
-- Vectors API 经 gRPC 进行记录 upsert/query/fetch/update/delete/list
-- Inference API 生成嵌入与重排序，Admin API 管理项目/组织/API key 等
+- Vectors API 经 gRPC 对向量索引执行 upsert/query/fetch/update/delete/list
+- Inference API 调用 Pinecone 托管模型生成嵌入与重排序
+- 文档 API 支持全文检索、查询字符串与向量检索
+- Admin API 管理项目、组织、API key 与用户
 
 ## 适用场景
 
-- 在 Go 服务中读写 Pinecone 向量索引做相似度检索
-- 通过 SDK 管理索引、备份、集合与命名空间
-- 使用 Pinecone 托管模型实现免管理向量的语义搜索
+- 在 Go 服务中读写 Pinecone 向量索引实现语义检索
+- 用托管嵌入模型简化文档入库与查询流程
+- 通过 Admin API 管理组织的 API key 与用户权限
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: The Pinecone Go SDK is the official Go client for Pinecone Database.
-> L17: The SDK targets Pinecone API version `2026-07`, covering the control plane, data plane, Inference, and Admin APIs. 
+> L10: - **Vectors API**: Upsert, query, fetch, update, delete, and list records in vector indexes over gRPC.
+> L13: - **Inference API**: Generate embeddings and rerank results with models hosted by Pinecone.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5e7d7b3197c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7537ef7ce7a9` · [字段定义](../../DATASET.md)*

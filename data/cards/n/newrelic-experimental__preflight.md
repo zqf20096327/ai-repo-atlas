@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/newrelic-experimental/preflight) · [官网](https://newrelic-experimental.github.io/preflight/) · 组织维护
 
-**AI 编程助手的可观测性工具：成本追踪与效率评分**
+**AI 编码助手的本地可观测工具：追踪成本与效率**
 
-面向使用 Claude Code、Cursor、Copilot 等 AI 编程助手的开发者与团队，捕获每一次工具调用（文件读写、命令、搜索），提供美元成本追踪、按模型与缓存的成本拆分、预算告警与月度消耗预测；以 0–100 效率分与反模式检测（重复读取、盲目编辑、卡死循环）评估 AI 工作方式。本地优先：默认全部数据留在本机，localhost:7777 提供实时面板；可选连接 New Relic 获取团队汇总、告警与跨会话历史（8 个预置仪表盘）。通过 hooks 与 MCP server 接入各编程工具，覆盖深度因平台而异（Zed/Continue.dev/Cline 仅能看到路由到其 MCP 工具的调用）。需 Node.js v22+，npm/Homebrew/源码均可安装。
+以 npm 包与 Homebrew 安装的形式为 AI 编码助手提供可观测能力：通过 hooks 与 MCP server 捕获文件读取、编辑、命令执行等工具调用，统计按会话/日/周的费用与模型级缓存用量，计算 0–100 效率评分并检测重读、盲改、卡循环等反模式。默认本地运行，数据不上传，提供 localhost:7777 实时仪表盘；可选接入 New Relic 账户以获得团队汇总、告警与跨会话历史。要求 Node.js v22+，不支持开发者生产力度量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 捕获 AI 编程助手的每次工具调用并追踪美元成本（按模型与缓存拆分）
-- 0–100 效率评分与反模式检测（重复读取、盲目编辑、卡死循环）
-- 本地优先：默认数据不出本机，localhost:7777 实时面板无需账号
-- 支持 18 种编程工具，可选连接 New Relic 获取团队看板与告警
+- 通过 hooks 与 MCP server 自动捕获 AI 助手的每次工具调用
+- USD 费用追踪、模型/缓存分解、预算告警与月度消耗预测
+- 0–100 效率评分、反模式检测与每周教练报告
+- 本地优先：localhost:7777 离线仪表盘，New Relic 接入可选
 
 ## 适用场景
 
-- 看清我的 AI 编程助手每会话花了多少钱、做了什么
-- 发现 AI 反复卡在循环或重复读文件等低效模式
-- 团队管理者汇总多名开发者的 AI 成本与效率指标
+- 追踪 Claude Code、Cursor 等助手的使用费用与燃烧率
+- 发现 AI 工作流中的重读、盲改与卡循环等反模式
+- 团队层面汇总各成员的 AI 成本与使用情况
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L16: **Preflight is observability for agentic coding** — the actions, cost, and efficiency of your AI coding assistant a
-> L122: Coverage isn't uniform — some platforms capture every built-in tool call, others (Zed, Continue.dev, Cline) only s
+> L18: **Local-first by design.** Preflight runs entirely on your machine and sends your data nowhere by default. A live d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5365b7a984e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9db0673fa1a6` · [字段定义](../../DATASET.md)*

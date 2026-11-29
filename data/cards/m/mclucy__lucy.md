@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 个人维护 · 中文 README
 
-**Minecraft 服务器的包管理器：声明式定义并复现服务端**
+**Minecraft 服务器的声明式包管理器：CLI 安装管理模组与核心**
 
-用 Go 编写的 Minecraft 服务端包管理 CLI：以 lucy.yaml 声明所需组件，lucy-lock.yaml 记录精确制品与哈希，lucy install 可从锁文件复现服务器，--locked 在漂移时报错。支持 Fabric/Forge/NeoForge/MCDReforged/Bukkit 等生态，可从 Modrinth、CurseForge、GitHub 等来源获取元数据与制品，并提供跨五个目录的搜索命令。项目处于 pre-beta 阶段，API 与 schema 在 v0.1.0 前可能变动。README 未提及 AI 相关功能，尽管仓库带有 ai/ai-agents 主题标签。
+面向 Minecraft 服务器管理者的 CLI 包管理器：通过 lucy.yaml 声明服务器配置，用 lockfile 记录满足需求的精确工件，可按锁重建任意复杂度的服务器。支持 Fabric/Quilt/Forge/NeoForge/MCDReforged/Bukkit 系生态及其组合，从 Modrinth、CurseForge 等来源抓取元数据与工件，提供 create/init/add/remove/install/search 等命令。另设 Agent Support 章节，声明 agents 安装后即可直接使用 lucy 而无需配置 MCP。项目处于 pre-beta，API 与 schema 可能变动。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- lucy.yaml + lucy-lock.yaml 双文件实现服务器可复现安装
-- 支持 Fabric/Forge/NeoForge/MCDReforged/Bukkit 生态及其组合
-- 从 Modrinth/CurseForge/GitHub 等多来源获取元数据与制品
-- 跨 Modrinth/CurseForge/Hangar/Spiget/MCDReforged 目录的统一搜索
+- 声明式 lucy.yaml + lucy-lock.yaml，按锁精确重建服务器
+- 支持 6 类模组/插件生态及其组合，搜索聚合 Modrinth、CurseForge、Hangar、Spiget、MCDReforged 目录
+- Agent Support：agents 无需 MCP 配置即可直接调用 CLI
+- 提供 curl 脚本、Homebrew、Nix flake、Docker 镜像、Releases 二进制等多种分发
 
 ## 适用场景
 
-- 用声明式配置管理 Minecraft 服务端的插件与模组依赖
-- 通过提交锁文件让团队成员复现完全一致的服务器环境
-- 在一个工具内搜索多个模组/插件目录
+- 用声明式清单和锁文件管理服务器的模组与插件依赖
+- 按 lockfile 在新机器上重建现有服务器环境
+- 搜索并安装来自 Modrinth 与 CurseForge 的包
 
 ## 场景标签
 
- · 领域:游戏服务器运维/开发工具
+ · 领域:游戏/开发运维工具
 
 ## 证据(README 行号)
 
 > L5: **The package manager for Minecraft servers.**
-> L18: Lucy brings modern package management experience to Minecraft servers. Define and manage your server with simple an
+> L17: Lucy brings modern package management experience to Minecraft servers. Define and manage your server with simple an
+> L81: We treat agents as serious as we treat our human users. Agents can use lucy efficently and smoothly. You don't even
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `e34d423a586f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `368b9827d885` · [字段定义](../../DATASET.md)*

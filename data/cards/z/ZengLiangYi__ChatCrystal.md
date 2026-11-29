@@ -2,9 +2,9 @@
 
 ⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/ZengLiangYi/ChatCrystal) · [官网](https://zengliangyi.github.io/ChatCrystal/) · 个人维护 · 中文 README
 
-**面向开发者的本地优先 AI 编程对话知识管理应用**
+**本地优先的 AI 编程对话知识库：导入沉淀、语义检索、MCP 记忆**
 
-Electron 桌面应用（含 CLI/Web 与 Docker 自托管模式），面向使用 Claude Code、Cursor、Codex CLI、Trae、GitHub Copilot 的开发者：从本地工具数据目录导入 AI 编程对话，借助可配置的 LLM 与 embedding 提供方将对话提炼为含标题、摘要、结论、片段与标签的结构化笔记，支持语义搜索、标签共现知识图谱、Markdown 导出，并通过 MCP server 让 agent 读取与写回经验。要求 Node.js >= 24，需自行配置 LLM 与 embedding 提供方（两者分开配置）。
+面向使用 AI 编程 agent 的开发者的本地优先 PKM 应用：后台自动同步并解析 32 种 agent harness 的会话记录（含 WSL 内会话），将对话蒸馏为带标题、摘要、结论与标签的结构化笔记，提供基于嵌入的语义搜索与标签共现知识图，并通过 CLI 与 MCP 工具让 agent 回读和写回经验。LLM 与嵌入 provider 可分开配置，对话解析缓存为本地 gzip 快照（自清理 512 MB/30 天）。提供 Windows 安装包、npm 全局 CLI 与 Docker Compose 云部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Electron 桌面应用（含 CLI/Web 与 Docker 自托管模式），面向使用
 
 ## 能力要点
 
-- 从 Claude Code/Cursor/Codex/Trae/Copilot 本地目录导入对话
-- LLM 提炼结构化笔记（标题/摘要/结论/片段/标签）
-- embedding 语义搜索与标签共现知识图谱
-- CLI 与 MCP 工具供 agent 读取和写回经验
+- 从 32 种 agent harness 自动同步并解析 AI 编程对话（含 Windows 读取 WSL 会话）
+- 对话蒸馏为结构化笔记，嵌入语义搜索带关系感知扩展
+- 标签共现知识图与 MCP 工具供 agent 回读/写回经验
+- 三种运行形态：Windows 桌面安装包、npm CLI/Web、Docker Compose 自托管
 
 ## 适用场景
 
-- 把散落的 AI 编程对话整理成可检索的知识库
-- 让 coding agent 通过 MCP 复用以往经验记忆
-- 多设备自托管同步 AI 对话知识库
+- 把散落在 Claude Code、Codex、Cursor 等工具里的对话沉淀成可检索笔记
+- 多设备间自托管同步 AI 编程历史
+- 让 agent 通过 MCP 复用过往问题的解决经验
+- 本地语义搜索自己的 AI 编程知识
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Electron 桌面应用（含 CLI/Web 与 Docker 自托管模式），面向使用
 
 ## 证据(README 行号)
 
-> L24: ChatCrystal is a local-first AI PKM app for developers who solve real problems with Claude Code, Cursor, Codex CLI,
-> L26: It turns scattered AI coding conversations into structured notes, semantic search, a tag knowledge graph, Markdown 
-> L55: - **Runs locally** with configurable LLM and embedding providers.
+> L5: **Local-first AI PKM for coding conversations**
+> L27: It turns scattered AI coding conversations into structured notes, semantic search, a tag knowledge graph, Markdown 
+> L58: - **Exposes CLI and MCP tools** so agents can recall and write back reusable experience.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `bc7bb1edc171` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4b90e34b3d88` · [字段定义](../../DATASET.md)*

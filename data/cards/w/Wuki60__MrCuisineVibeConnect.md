@@ -1,10 +1,10 @@
 # Wuki60/MrCuisineVibeConnect
 
-⭐ 94 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 组织维护
+⭐ 94 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Wuki60/MrCuisineVibeConnect) · [官网](https://toqueapp.org) · 个人维护
 
-**Lidl Monsieur Cuisine 料理机器人的第三方替换界面与应用生态**
+**给 Lidl Monsieur Cuisine 料理机器人换装的开源界面**
 
-Toque 替换 Lidl Monsieur Cuisine Connect/Smart 机器人原厂应用，运行在机器人自带平板上，保留官方 Lidl 菜谱（通过 monsieur-cuisine.com 公共 API 下载），并接入社区站 toqueapp.org、自托管 Mealie 服务器与手机伴侣应用。安装方式包括让可操作电脑的 AI agent 按 AGENTS.md 执行安装脚本（Windows/macOS，含备份、root、TWRP、ADB），也提供手动文档。Smart 型号支持处于测试状态，SKMC 1100 需重建 TWRP。
+替换 Monsieur Cuisine Connect/Smart 机器人原厂应用的自定义界面，运行在机器人自带平板上，保留官方 Lidl 菜谱下载，并接入社区站点 toqueapp.org、自建 Mealie 服务器菜谱，提供分步引导烹饪、内置称重、断电续做、购物清单与手机伴侣应用（局域 Wi-Fi 配对）及 Home Assistant 集成。安装需 root/TWRP 刷入流程，README 提供 Windows/macOS/Linux 安装脚本，并支持让 Claude/ChatGPT 等 AI agent 按 AGENTS.md 代为执行安装。Smart 机型处于测试阶段，部分硬件版本尚不支持。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Toque 替换 Lidl Monsieur Cuisine Connect/Smart 机器人原厂应用，运行�
 
 ## 能力要点
 
-- 通过公共 API 下载约 1,700 条官方 Lidl 菜谱，无需账号与服务器
-- AI agent 友好安装：AGENTS.md 加 setup 脚本完成备份/root/刷入
-- 社区菜谱站 toqueapp.org 与手机伴侣 App（仅局域网 Wi-Fi 通信）
-- 支持接入自托管 Mealie 服务器菜谱，只读同步
+- 运行于机器人自带平板，替换原厂应用，保留官方菜谱（每晚或按需从 monsieur-cuisine.com 公共 API 下载）
+- 支持 toqueapp.org 社区菜谱与自建 Mealie 服务器菜谱接入，无需账号即可拉取社区菜谱
+- Android 伴侣应用通过家庭 Wi-Fi 局域网配对控制，命令经与机器人本机相同的安全检查
+- 提供 AI agent 驱动的安装流程（AGENTS.md + setup 脚本），覆盖备份、root、刷入步骤
 
 ## 适用场景
 
-- 替换 Monsieur Cuisine Connect/Smart 的原厂界面
-- 在机器人、社区站与自己的 Mealie 服务器间同步菜谱
-- 用手机或平板通过 Wi-Fi 跟踪和有限控制烹饪过程
-- 让 AI agent 代为执行刷机安装流程
+- 给 Monsieur Cuisine Connect 机器人安装社区自制界面并使用官方菜谱
+- 把自建 Mealie 服务器里的菜谱同步到料理机器人
+- 通过手机或 Home Assistant 在局域网内查看和控制烹饪状态
+- 让 AI agent 代为执行机器人的刷机安装流程
 
 ## 场景标签
 
- · 领域:智能家居/烹饪设备工具
+ · 领域:智能家居/厨房电器
 
 ## 证据(README 行号)
 
 > L5: **Toque** is a fast, modern replacement interface for the Lidl **Monsieur Cuisine** kitchen robots:
-> L87: ## Install with an AI agent (Connect)
-> L89: The easiest way: let an AI agent that can operate your Windows PC or Mac (Claude, ChatGPT,
+> L94: ## Install with an AI agent (Connect)
+> L157: - **Lidl recipes, straight from monsieur-cuisine.com.** Toque downloads the official Monsieur
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d20fab7a2c13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0e05efc0fd00` · [字段定义](../../DATASET.md)*

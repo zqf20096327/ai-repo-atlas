@@ -2,9 +2,9 @@
 
 ⭐ 70 · CSS · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/spring-ai-alibaba/website) · [官网](https://java2ai.com) · 组织维护 · 中文 README
 
-**Spring AI Alibaba 官方文档站源码（Docusaurus）**
+**Spring AI Alibaba 官方文档网站的源码**
 
-Spring AI Alibaba 项目官方文档网站的源码仓库，基于 Docusaurus 构建，提供中文（默认）与英文两种预览与构建方式，通过 make 命令完成安装、预览、构建与服务。仓库还包含提交前的 npm-lint 与 markdown 格式检查流程、Pangu 空格格式化工具及中文文档写作指南链接。面向的是为该项目贡献或改进文档的开发者，而非框架的最终使用文档消费者。
+Spring AI Alibaba 项目的官方文档站点源码，基于 Docusaurus 构建，由 make 命令驱动安装、预览、构建与服务流程。文档按版本目录组织，默认维护 2.1.x 版本，1.x 与 2.0.x 存放在 versioned 目录下；默认中文内容，英文翻译位于 i18n/en 目录。提交前需运行 npm-lint 与 markdown 检查以通过 GitHub CI。面向 Spring AI Alibaba 的使用者与文档贡献者。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Spring AI Alibaba 项目官方文档网站的源码仓库，基于 Docusaurus �
 
 ## 能力要点
 
-- 基于 Docusaurus 的文档站点源码
-- make 命令一键安装、预览、构建（中/英文切换）
-- 提供 CI 格式检查（npm-lint、markdown）与 Pangu 空格格式化
+- 基于 Docusaurus 的多版本文档结构（2.1.x 默认，1.x/2.0.x 归档）
+- 中英双语支持，默认中文，英文翻译在 i18n/en 目录
+- make 命令覆盖安装、预览（中文/英文）、构建、部署与 lint
 
 ## 适用场景
 
-- 为 Spring AI Alibaba 项目贡献或修改文档
-- 本地预览和构建中英文文档站
-- 了解该项目文档的写作与格式规范
+- 为 Spring AI Alibaba 项目查阅或撰写文档
+- 以中文或英文预览文档站点的本地效果
+- 参与该项目文档的贡献与翻译
 
 ## 场景标签
 
- · 领域:AI 框架文档/网站
+ · 领域:AI 框架文档
 
 ## 证据(README 行号)
 
-> L1: # Spring AI Alibaba Documentation Website
 > L3: The official documentation website for the Spring AI Alibaba project, built with Docusaurus.
+> L11: The default `2.1.x` docs are maintained in `docs`, `agents-docs`, `integration`, and `ecosystem`. The `1.x` and `2.
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `87f490b27950` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `02b12dd4001b` · [字段定义](../../DATASET.md)*

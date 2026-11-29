@@ -2,9 +2,9 @@
 
 ⭐ 63 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MauroDruwel/NIMStats) · [官网](https://nimstats.maurodruwel.be) · 个人维护
 
-**GitHub Actions 驱动的 NVIDIA NIM 模型每小时自动化基准与仪表盘**
+**为 NVIDIA NIM 模型提供每小时基准测试与公开仪表盘**
 
-通过 GitHub Actions 每小时对 22 个 NVIDIA NIM 上的模型（覆盖 11 家厂商）运行基准测试，测量响应时间、吞吐量与可用性，结果写入仓库内 SQLite 数据库，由静态站点（sql.js 浏览器端查询）生成交互式仪表盘。部署方式为 fork 仓库、配置 NIM_API_KEY 密钥并连接 Cloudflare Pages/GitHub Pages 等，无需自有服务器。另提供 /top 系列静态 API 端点，按加权评分输出各类别第一名模型，基准提示词、模型列表与调度频率均可自定义。
+NIMStats 通过 GitHub Actions 定时对 NVIDIA NIM 模型运行基准测试，测量响应时间、吞吐与可用性，结果写入 Cloudflare D1，并由 Cloudflare Pages Functions 驱动的仪表盘读取共享历史。部署方式为 fork 仓库、创建 D1 数据库、配置 Actions 密钥后手动或定时触发工作流；仪表盘含总览、排行榜、模型Explorer、时间线与对比等标签页，并提供 JSON/纯文本的排名 API。测试模型清单存于脚本变量，可本地以 Python 运行单次 profile，数据保留最近 720 次运行。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 每小时自动运行，静态站点 + 免费 CI/CD，无服务器依赖
-- 22 个模型 / 11 家厂商的响应时间、吞吐量与可用性基准
-- Overview/Leaderboard/Explorer/Timeline/Compare 五个仪表盘标签页
-- 公开 /top、/top/speed、/top/intelligence JSON 与纯文本 API 端点
+- GitHub Actions 每小时自动对 20+ NIM 模型采集可靠性、延迟与吞吐数据
+- Cloudflare D1 存储共享基准历史，Pages Functions 提供只读 API（/api/health、/api/top 等）
+- 对比标签页基于失败匹配次数给出备份模型建议
+- 支持 code/json/tool 三种本地测试 profile，本地运行不写入共享数据库
 
 ## 适用场景
 
-- 搭建自己的 NIM 模型性能监控仪表盘
-- 按速度或综合评分查询当前表现最好的模型用于脚本集成
-- 对比候选模型的历史响应时间与可靠性趋势
+- 持续跟踪多个 NIM 模型的可用性与响应时间变化
+- 为业务模型选择提供排行榜与对比数据
+- fork 后自建一套模型基准监测仪表盘
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: > **Community-driven benchmarking of 22 NVIDIA NIM models — fully automated, zero infra cost, self-hostable in minu
-> L16: NIMStats automatically benchmarks **22 NVIDIA NIM models** every hour using GitHub Actions and publishes the result
+> L16: NIMStats runs hourly NVIDIA NIM benchmarks through GitHub Actions and stores the results in Cloudflare D1. The dash
+> L55: Select the default branch in **Actions → Benchmark NVIDIA NIM Models → Run workflow**. The preflight job checks the
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cee27d3c943a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c0470c8dbe8f` · [字段定义](../../DATASET.md)*

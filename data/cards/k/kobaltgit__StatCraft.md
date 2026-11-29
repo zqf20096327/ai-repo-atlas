@@ -1,10 +1,10 @@
 # kobaltgit/StatCraft
 
-⭐ 67 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/kobaltgit/StatCraft) · [官网](https://statcraft-mu.vercel.app/) · 个人维护
+⭐ 67 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/kobaltgit/StatCraft) · [官网](https://statcraft-mu.vercel.app/) · 组织维护
 
-**纯 Safe Rust 编写的开源统计分析桌面软件，SPSS 风格并带 MCP 接口**
+**纯 Safe Rust 编写的统计分析软件，供研究者用 MCP 接入 AI**
 
-StatCraft 是用 100% Safe Rust 编写的免费开源统计分析软件包，提供 SPSS 风格的桌面 GUI（数据视图、变量字典、透视表输出查看器）与确定性语法分析引擎，覆盖描述统计、频数、三类 T 检验与单因素 ANOVA。面向心理学研究、临床试验、高校统计教学与企业数据集分析。核心机制包括：原子化 EngineCommand（支持 Undo/Redo 并序列化为 .sps 语法）、内置本地 IPC 桥（127.0.0.1:18493）与 MCP 服务器（--mcp），使 Claude、Ollama 等外部 AI agent 可查询元数据、执行批处理语法并实时取回计算结果；所有计算本地完成。需 Rust 1.80+ 从源码编译运行，无预编译安装包说明。
+用 100% Safe Rust 实现的统计分析软件，提供 SPSS 风格的图形界面：变量元数据字典、描述统计与 t 检验、单因素 ANOVA 等程序，以及带透视表的输出查看器与 SPSS 语法日志。核心机制包括零 panic 契约（禁用 unwrap/unsafe）、列式内存结构与可逆 Undo/Redo 命令、以 SciPy 为黄金基准的自动化验证（Δ<10⁻⁶）。通过 MCP 桥与本地 IPC 端口支持外部 AI 代理以自然语言驱动分析；README 明确声明为开放科学实验，不构成商业替代品。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ StatCraft 是用 100% Safe Rust 编写的免费开源统计分析软件包，提
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- SPSS 风格桌面 GUI 与语法引擎，命令序列化为 .sps 并支持 Undo/Redo
-- 内置 MCP 服务器与本地 IPC 桥（端口 18493），外部 AI agent 可双向控制
-- 100% Safe Rust，零 unsafe/panic，错误以类型化 Result 返回
-- 结果以 TSV 一键导出，可直接粘贴 Excel；EN/RU 双语界面运行时切换
+- 100% Safe Rust 与零 panic 契约，错误经 Result<StatError> 传播
+- SciPy 黄金基准自动测试，差异 <10⁻⁶
+- MCP 桥接（本地 IPC 端口 18493）支持 Claude/ChatGPT/Ollama 等驱动分析
+- SPSS 风格输出查看器与 TSV 剪贴板导出，支持英/俄双语切换
 
 ## 适用场景
 
-- 不熟悉 SPSS 语法的研究者用自然语言让 AI agent 代为执行统计检验
-- 替代付费统计套件完成教学与科研中的描述统计、T 检验和 ANOVA
-- 在本地对医学或企业数据做隐私敏感的统计分析
+- 用自然语言让 AI 代理对已加载数据集执行 t 检验等分析
+- 在无 AI 环境下完成描述统计与方差分析
+- 将 SPSS 风格表格复制进 Excel 做报告
+- 校验既有统计结果并与 SPSS/R/Stata 对比差异
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L18: **StatCraft** is a free, modern, open-source statistical software package built entirely in **100% pure Safe Rust**
-> L30: * **Agent-Ready & MCP Bridge (Code Mode):** Built-in local IPC socket (port 18493) and Model Context Protocol (MCP)
-> L78: ### 4. StatCraft Bridge & AI Agents (Model Context Protocol / Code Mode)
+> L27: **StatCraft** is an experimental alternative for statistical data analysis built in **100% pure Safe Rust**. Develo
+> L92: StatCraft features native **Model Context Protocol (MCP)** integration and a local IPC socket (port 18493) for bidi
+> L110:  Large Language Models frequently hallucinate or approximate numbers when aggregating raw data or estimating test 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `1c9565b98140` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `226f16ce46e5` · [字段定义](../../DATASET.md)*

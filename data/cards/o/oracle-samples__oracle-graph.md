@@ -2,9 +2,9 @@
 
 ⭐ 59 · PLSQL · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/oracle-samples/oracle-graph) · [官网](https://www.oracle.com/database/integrated-graph-database/) · 组织维护
 
-**Oracle Graph 官方示例库：属性图/RDF/知识图与 GraphRAG 演示**
+**Oracle 数据库内图功能的示例、AI 笔记本与算法样例集**
 
-Oracle 官方维护的 Oracle Graph 示例与演示仓库，按 property-graph、knowledge-graph、rdf、shared 四个目录组织：提供 26ai 与 19c 两条入门路径、80+ 内置图算法示例（PageRank、Louvain、Dijkstra 等）、GraphRAG 与知识图演示，以及从非结构化文本自动构建知识图的示例。运行需 Oracle AI Database 26ai 或 Oracle Database 19c 并启用 Oracle Graph 组件，部分示例需 Python/Jupyter。
+Oracle Graph 的官方示例仓库：收录属性图、RDF 图与知识图谱示例，GraphRAG 与向量+图结合的 AI 笔记本，以及 80+ 内置图算法（PageRank、Louvain、Dijkstra、中心性等）样例。内容按 Oracle AI Database 26ai 与 19c 两个版本路径组织，提供学习路径文档、VS Code 图可视化扩展入口与仓库校验脚本。运行示例需要已启用的 Oracle 数据库环境及 SQLcl/SQL Developer/Graph Studio 等 SQL 客户端，笔记本场景需 Python 与 Jupyter。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Oracle 官方维护的 Oracle Graph 示例与演示仓库，按 property-graph�
 
 ## 能力要点
 
-- 80+ 内置图算法示例（PageRank、Louvain、Dijkstra、中心性等）
-- GraphRAG 演示与 VECTOR_DISTANCE 语义搜索结合图模式匹配
-- SQL:2023 属性图语法与 PGQL、SPARQL 1.1/RDF/OWL 支持示例
-- 26ai 与 19c 双版本入门路径及迁移指南
+- 80+ 内置图算法样例（PageRank、Louvain、Dijkstra、betweenness centrality）
+- GraphRAG、向量语义搜索+图匹配、非结构化文本自动构建知识图谱的示例
+- RDF 图支持 SPARQL 1.1 与 RDFS/OWL 本体推理示例
+- 按 26ai 与 19c 双版本组织的学习路径与迁移/兼容文档
 
 ## 适用场景
 
-- 在 Oracle 数据库内上手属性图与 PGQL/SQL 图查询
-- 学习 GraphRAG 与知识图构建的示例
-- 查找图算法与跨域图演示代码
+- 在 Oracle 数据库中上手属性图查询与图算法
+- 为 LLM 应用搭建 GraphRAG 或知识图谱示例
+- 用 SPARQL 探索 RDF 图与本体推理
+- 从 19c 迁移到 26ai 时查阅兼容与迁移指引
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Oracle 官方维护的 Oracle Graph 示例与演示仓库，按 property-graph�
 
 ## 证据(README 行号)
 
-> L3: Property graphs, RDF graphs, Knowledge graphs, AI-ready analytics, and 80+ built-in algorithms - all native inside O
-> L47: |`property-graph/`|Property graph examples, organized by database version plus algorithm samples.|
-> L48: |`knowledge-graph/`|Knowledge graph and GraphRAG examples.|
+> L1: # Oracle Graph
+> L21: |Try knowledge graph or GraphRAG demos|`knowledge-graph/demo/`|AI and knowledge graph examples|
+> L96: - Oracle AI Database 26ai or Oracle Database 19c.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c95da6ad46e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `57bffc388041` · [字段定义](../../DATASET.md)*

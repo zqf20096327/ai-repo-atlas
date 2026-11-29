@@ -2,15 +2,15 @@
 
 ⭐ 57 · Go · PostgreSQL · 推送 2026-11-16 · [GitHub](https://github.com/pgEdge/pgedge-rag-server) · [官网](https://docs.pgedge.com/pgedge-rag-server/) · 组织维护
 
-**基于 PostgreSQL+pgvector 的 RAG API 服务器，服务开发者**
+**基于 PostgreSQL/pgvector 提供 RAG 问答的 API 服务器**
 
-pgEdge 公司用 Go 编写的 RAG API 服务器：从安装了 pgvector 的 PostgreSQL 14+ 数据库读取内容，执行检索增强生成。支持多条可配置 embedding 与 LLM 提供商的 RAG 管道、向量相似度与 BM25 混合检索、SSE 流式响应、token 预算管理与 TLS。使用需先用 make build 从源码编译二进制，再编写 YAML 配置文件并启动，通过 REST API 查询管道。
+一个读取 PostgreSQL 数据库（经 pgvector）内容并执行检索增强生成的 API 服务器：支持多条可配置流水线、向量相似度与 BM25 混合检索，接入 OpenAI/Anthropic/Gemini/Voyage/Ollama 等嵌入与 LLM 提供方，带 token 预算控制、SSE 流式响应与 TLS 支持。需自行从源码构建二进制，编写 YAML 配置文件并准备外部 PostgreSQL 与 API key 后运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | PostgreSQL |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ pgEdge 公司用 Go 编写的 RAG API 服务器：从安装了 pgvector 的 Post
 
 ## 能力要点
 
-- 多条 RAG 管道，embedding 与 LLM 提供商可配置
-- 向量相似度与 BM25 混合检索
-- 支持 OpenAI/Anthropic/Gemini/Voyage/Ollama 及 OpenAI 兼容本地提供商
-- SSE 流式响应与 token 预算管理
+- 混合检索：向量相似度 + BM25 文本匹配
+- 多流水线，嵌入与 LLM 提供方可配置
+- 支持 SSE 流式响应与 token 预算管理
+- -openapi 选项可输出 OpenAPI v3 规范
 
 ## 适用场景
 
-- 为已有 PostgreSQL 数据库快速搭建 RAG 问答 API
-- 通过可配置管道切换不同 LLM/embedding 提供商
-- 在 API 网关或代理后部署 RAG 服务
+- 对存储在 PostgreSQL 中的文档做检索问答
+- 自建带流式输出的 RAG API 服务
+- 通过本地 LLM 提供方在私有环境运行 RAG
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ pgEdge 公司用 Go 编写的 RAG API 服务器：从安装了 pgvector 的 Post
 
 > L22: The pgEdge RAG Server is a simple API server for performing Retrieval-Augmented Generation (RAG) of text based on c
 > L28: - Multiple RAG pipelines with configurable embedding and LLM providers
+> L30: - Support for OpenAI, Anthropic, Google Gemini, Voyage, and Ollama LLM
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b6ee692ecb7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `72e1bbd1e41f` · [字段定义](../../DATASET.md)*

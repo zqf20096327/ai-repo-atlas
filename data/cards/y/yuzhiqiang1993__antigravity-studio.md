@@ -2,9 +2,9 @@
 
 ⭐ 57 · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · 个人维护 · 中文 README
 
-**Antigravity 多账号管理与模型代理桌面客户端**
+**Antigravity 多账号管理与本地模型代理桌面客户端（BYOK）**
 
-面向 Google Antigravity（IDE/桌面端/CLI/VS Code 插件）用户的跨平台桌面客户端：将多个 Google 账号放入本地代理池自动调度，提供故障转移、重置优先、粘性会话、负载均衡等策略，应对 429 限流与配额浪费；同时通过 BYOK 接入 34+ 平台的第三方模型（含思考链解析与自定义上下文长度），并提供跨端会话整理、本地用量统计与调用日志。所有请求本地直连，不经过第三方中转。macOS/Windows 提供安装包。
+跨平台桌面应用，为 Antigravity App/IDE/CLI/VS Code 插件四端提供本地网关代理：集中管理多个 Google 账号并按故障转移、重置优先、粘性会话、负载均衡等策略调度请求；通过 BYOK 预设接入第三方与本地模型服务；提供跨端会话汇总、AI 标题生成、用量统计、调用日志与 Ed25519 签名校验的自动更新。数据全部留在本机，无遥测。安装包未经 macOS 公证与 Windows 代码签名，需手动解除隔离或添加排除项。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多账号池化调度：故障转移/重置优先/粘性会话/负载均衡四种策略
-- BYOK 接入 34+ 平台预设（OpenAI、Anthropic、Gemini、DeepSeek、Ollama、OpenRouter 等）
-- 支持 DeepSeek 思考链流式输出、工具调用与自定义上下文长度
-- 一键接管编辑器代理、跨端历史会话统一管理与 AI 智能起名
+- 账号池四种调度策略与按账号独立出站代理（HTTP/SOCKS5）
+- 内置 30+ 服务商预设，含 Ollama、LM Studio、vLLM 本地服务
+- 四端一键接管代理与直连恢复，运行概览展示路由与在途请求
+- 自动更新强制校验 Ed25519 签名与 SHA-256 摘要
 
 ## 适用场景
 
-- 多个 Google 账号配额轮换，避免单号被限流
-- 在 Antigravity 里直接使用 DeepSeek、Claude 或本地 Ollama 模型
-- 统一查看 IDE、桌面端、CLI 各客户端的历史会话与 Token 用量
+- 多个 Google 账号轮换，避免单号高频调用触发限流
+- 在 Antigravity 里接入自己持有的 DeepSeek、Claude 或本地 Ollama 模型
+- 统一查看四端历史会话与 Token 用量、费用估算
+- 按账号剩余配额自动分流编码代理请求
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: Antigravity Studio 是为 Antigravity（包括 IDE 编辑器、桌面端、终端 CLI 和 VS Code 插件）做的一款多账号管理与大模型代理工具。
-> L12: 平时用 Antigravity 写代码，账号多了换号麻烦，高频调用又容易撞上 429 限流，想用 DeepSeek、Claude 或本地模型也接不进来。这个工具就是为了解决这些日常痛点写的：把多个 Google 账号放到一个池子里
-> L47: - **内置 34+ 平台预设**：OpenAI、Anthropic、Gemini、DeepSeek、Ollama、OpenRouter、Magpie、硅基流动、阿里云百炼、Kimi、智谱等，填上 API Key 就能用。
+> L9: Antigravity Studio 是一款桌面端多账号管理与本地模型代理工具，适配 **Antigravity App、Antigravity IDE、Antigravity CLI 和 VS Code 插件**。平时用 Anti
+> L32: 开启账号池后，本地网关会在后台按所选策略分配请求：
+> L52: - 包括 OpenAI、Anthropic、Gemini、Google Vertex AI（支持 API Key 或服务账号 JSON）、DeepSeek、OpenRouter、硅基流动、阿里云百炼、火山引擎方舟、Kimi、智谱，
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e1c7f9ca00c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dadfd21e0a53` · [字段定义](../../DATASET.md)*

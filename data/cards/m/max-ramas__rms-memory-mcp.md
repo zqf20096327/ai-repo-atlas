@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · MIT · 推送 2026-11-10 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
 
-**给 AI 编码 agent 的本地跨 IDE 持久记忆 MCP 服务器**
+**为 AI 编码 Agent 提供本地持久化跨 IDE 记忆的 MCP 服务器**
 
-Rust 实现的 MCP 记忆服务器：以集中式 Markdown vault 为唯一事实来源，供 Cursor、Zed、Claude Code 等任意 MCP 兼容 IDE 读写。检索采用 LanceDB 向量搜索 + Tantivy 全文搜索的混合方案（fastembed + multilingual-e5-small 默认嵌入，可切换本地 Ollama 模型），支持 Tree-sitter 代码索引、知识图谱、跨项目联邦搜索、会话 checkpoint 与 git 文件历史。本地优先、零云依赖；提供 brew、cargo、预编译二进制与脚本安装。另有付费可选 Tauri GUI 桌面应用（可视化编辑器、Git 同步、AI Wiki 生成），MCP 服务器本身独立免费（MIT）。
+Rust 编写的本地 MCP 服务器，把项目上下文存入集中式 Markdown 库，供 Cursor、Zed、Claude Code 等 MCP 兼容 IDE 读写，避免每次会话重复说明架构。检索层用 LanceDB 向量搜索与 Tantivy 全文检索混合召回，默认嵌入模型为 multilingual-e5-small，可切换本地 Ollama；提供 AST Markdown 分块、知识图谱、会话检查点、凭据拒绝写入、多项目路由等功能。命令行版免费，另有付费 Tauri 桌面 GUI 作为可选配套。提供 macOS/Windows/Linux 安装包与一键安装脚本。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Rust 实现的 MCP 记忆服务器：以集中式 Markdown vault 为唯一事实
 
 ## 能力要点
 
-- Markdown vault 为事实来源，跨 IDE 共享项目上下文
-- LanceDB 向量 + Tantivy 全文的混合检索（RRF 融合）
-- Tree-sitter 语义代码记忆（16+ 语言，脏路径增量重索引）
-- 凭据拒写（识别 AWS/GitHub/OpenAI 等常见 token 格式与 PEM 私钥）
+- Markdown 为事实源 + LanceDB 向量与 Tantivy 全文混合检索
+- 支持本地 Ollama 嵌入模型，数据不出本机
+- MCP 工具覆盖搜索、写入、检查点、知识图谱与会话延续
+- rms-memory install 自动接入支持的 IDE，支持 HTTP 本地传输
 
 ## 适用场景
 
-- 在 Cursor、Zed、Claude Code 之间切换时保留架构决策与偏好
-- 让 agent 对代码库和文档做带出处的语义检索
-- 挂载并索引现有 Obsidian vault（只读）
+- 在多个 IDE/Agent 间切换开发时保留项目架构决策上下文
+- 本地索引 Obsidian 库供 Agent 只读检索
+- 为 LLM 记忆检索设置分数阈值与注入长度上限
+- 检测并拒绝写入包含 API 令牌的笔记
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: **RMS Memory MCP** bridges this gap: a single, isolated, centralized Markdown vault — perfectly structured for LLM 
-> L59: |⚙️ **Dynamic Auto-Installer**|`rms-memory install` scans your system and wires itself into every supported IDE.|
+> L5: **Persistent, local-first memory for your AI coding agents.**
+> L43: You're developing a single project but switching between different agents — Cursor, Zed, Claude Code, OpenCode, Dee
+> L45: **RMS Memory MCP** bridges this gap: a single, isolated, centralized Markdown vault — perfectly structured for LLM 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `455b991bbd91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ce13777bb152` · [字段定义](../../DATASET.md)*

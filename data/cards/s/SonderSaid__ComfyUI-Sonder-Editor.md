@@ -2,15 +2,15 @@
 
 ⭐ 57 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) · 个人维护
 
-**ComfyUI 的时间线视频编辑器自定义节点，支持长视频迭代生成**
+**ComfyUI 时间线视频编辑器：管理场景并迭代生成**
 
-以 ComfyUI 自定义节点形式提供的多轨时间线编辑界面：在项目内导入素材，把视频、音频、提示词、参考帧和 Reference 排布到时间线上，选取区间后交给下游已连接的 ComfyUI 生成工作流，输出回传为项目素材供审阅与回放对比。自带 LTX 2.3、MiniMax H3、Wan、HunyuanVideo、CogVideoX 等模型模板（帧数/FPS/分辨率约束），并提供 Guides、Driver、Reference 等桥接节点。限制：本体不生成内容，能力取决于所连接的扩散模型与工作流。
+以 ComfyUI 自定义节点形式提供的时间线视频编辑工作室：用户在项目/场景/轨道结构中排列视频片段、声音、分段提示词、关键帧与角色/场景/声音参考，选中时间线区间后调用自身接入的 ComfyUI 工作流生成，结果以 take 形式回置时间线供对比与重做。编辑器自身不生成内容，依赖底层工作流与模型（内置 LTX、MiniMax H3、Wan、HunyuanVideo、CogVideoX 等模型模板），并提供渲染队列、批量控制、四窗格预览与时间线导出。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多轨时间线（视频/音频/提示词/参考帧/Reference 轨道）与选区→生成窗口机制
-- Reference Library 管理角色、场景、服装与声音，并按轨道区间与 recipe 打包
-- 内置 8 种模型模板（LTX 2.3、MiniMax H3、Wan 2.1/2.2、HunyuanVideo、CogVideoX 等）约束时间线参数
-- 渲染队列与批量渲染，逐帧合成导出（长度受磁盘而非内存限制）
+- 项目—场景—时间线—轨道结构组织长视频生成，take 支持 A/B 对比与局部重做
+- Workflow Controls/Modes 从编辑器内切换整套工作流设置，四窗格视口含采样器实时预览
+- Reference Library 保持角色、地点、声音一致，图片可作关键帧放置
+- 内置多模型模板约束帧数/FPS/分辨率/音频网格，附五个现成工作流与 Hugging Face 示例项目
 
 ## 适用场景
 
-- 在 ComfyUI 中以时间线方式迭代制作长视频
-- 用同一项目复用角色/场景/声音等 Reference 保持一致性
-- 分镜分块排队渲染并对比多个生成版本
+- 在时间线上迭代生成分场景的长视频项目
+- 用参考库保持多镜头角色与配音一致
+- 对已生成片段局部重做某一段而不丢弃其余部分
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Sonder Editor is a timeline-based video editor for ComfyUI, built for iterative
-> L14: Generation stays in ComfyUI — send the selection through the connected graph, then review or place the result
-> L88: Sonder generates nothing itself, so what a project can do depends on the model
+> L5: Sonder Editor is a timeline-based video editing studio for ComfyUI, built for
+> L11: applies. Then select any range of the timeline and generate it with your own
+> L174: Sonder generates nothing itself, so what a project can do depends on the model
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `fbcfb77107a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7d8d58b22fac` · [字段定义](../../DATASET.md)*

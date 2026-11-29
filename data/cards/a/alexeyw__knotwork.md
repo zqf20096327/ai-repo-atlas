@@ -2,9 +2,9 @@
 
 ⭐ 62 · Kotlin · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/alexeyw/knotwork) · 个人维护
 
-**本地优先的 Android 端侧 AI agent 应用，自建管线**
+**给 Android 用户的可自组装本地 AI agent：模型在手机上运行**
 
-Android 应用，通过 LiteRT-LM 在手机上运行语言模型，典型对话不离开设备。核心形态是可自行组装的管线：14 种节点类型（输入、端侧 LLM、可选云端 LLM、工具调用、路由、评估等），在应用内或单文件浏览器编辑器中编辑。支持 MCP 工具、内置工具与技能，敏感或破坏性调用默认暂停等待用户确认。云端提供商与自有服务器为可选并使用用户自己的 key。要求 Android 14+、约 2 GB 空闲 RAM。
+一个在手机端运行语言模型的 Android 应用：推理默认通过 LiteRT-LM 在设备上完成，用户可在应用内或离线浏览器编辑器中以 14 种节点类型组装 pipeline（输入、本地 LLM、可选云 LLM、工具调用、路由、评估等）。默认对敏感或破坏性工具调用（写文件、调用 MCP 服务器工具）暂停等待用户确认；支持分享目标、启动器快捷方式、时间/充电/Wi-Fi 触发器；数据库用 SQLCipher 加密，运行可按记录的 seed 与模型文件哈希逐字节复现。要求 Android 14+ 与约 2 GB 可用内存；不执行 agent 自写代码，也不操作其他应用的界面。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Android 应用，通过 LiteRT-LM 在手机上运行语言模型，典型对话�
 
 ## 能力要点
 
-- LiteRT-LM 端侧推理，云端（OpenAI/Anthropic/Gemini/DeepSeek 等）与自有服务器为可选
-- 14 种节点类型的管线编辑器，应用内与离线单文件浏览器编辑器均可用
-- MCP 工具调用、技能（指令+工具白名单），敏感调用默认等待确认
-- 运行记录种子与模型 SHA-256，可验证、重跑或导出 trace；SQLCipher 加密数据库
+- on-device 推理（LiteRT-LM），典型对话不出设备
+- 14 种节点的 pipeline 编辑器（应用内 + 离线 HTML 浏览器编辑器）
+- MCP 工具调用与敏感操作默认等待用户确认
+- 运行级可复现验证：记录 seed/采样器/模型 SHA-256，可逐字节比对
 
 ## 适用场景
 
-- 在手机上搭建自己的 agent 工作流，控制每一步对数据的处理
-- 从任意应用分享内容，端侧模型整理为结构化笔记
-- 接入自己的 Ollama/vLLM 服务器作为可选模型来源
-- 通过触发器（时间/充电/Wi-Fi）自动运行管线
+- 把分享的文章或截图在本地转成结构化笔记存入工作区
+- 用时间、充电、Wi-Fi 触发器自动运行指定 pipeline
+- 接入自建 Ollama/vLLM 服务器或云 provider 作为可选 LLM 后端
+- 需要核验每次 agent 运行过程与输出可复现性的场景
 
 ## 场景标签
 
-`工作流自动化` `知识库管理` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L11: > **An AI agent you build, not just prompt.** A local-first Android agent whose
 > L20: Knotwork is an Android app that runs a language model on your phone and lets
 > L22: **on-device** through LiteRT-LM (Google's
-> L26: Every conversation goes through a pipeline — what Tasker, n8n or Zapier would
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `da70e5605b03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `36b7d7c3caaa` · [字段定义](../../DATASET.md)*

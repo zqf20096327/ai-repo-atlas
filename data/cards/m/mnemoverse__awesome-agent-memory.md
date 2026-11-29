@@ -2,9 +2,9 @@
 
 ⭐ 68 · CC0-1.0 · 推送 2026-11-28 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 组织维护
 
-**AI agent 记忆系统与研究的策展清单**
+**AI agent 记忆系统/框架/基准与研究的策展清单**
 
-由 Mnemoverse 维护的 agent 记忆领域 awesome 清单，收录托管记忆 API/服务、开源框架与引擎、MCP 记忆服务器、评测基准与论文五类条目，每个条目附许可协议与机制简述。覆盖知识图谱记忆、本地 Markdown 记忆、用户画像记忆、时序知识图谱等多种记忆实现，并跟踪 LoCoMo、LongMemEval 等基准与 MemGPT、Mem0 等论文。清单本身以 CC0-1.0 发布，条目按字母排序，接受社区贡献。
+面向 AI agent 记忆方向的 awesome 清单，收录记忆托管 API 服务、开源框架与引擎、工作流模板等类别的条目，并覆盖基准与研究。条目按字母序组织于各分节下，声明条目需保持事实性、不带营销语言，每条 PR 只收录一个工具。README 以单行简介加许可/部署方式/SDK 支持的格式描述每个条目，覆盖 MCP 服务器、托管云与自托管等多种交付形态。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 五个分区：托管服务、开源框架、MCP 记忆服务器、基准、论文
-- 每条目标注许可协议与核心机制（如 bi-temporal 知识图谱、BM25 检索）
-- 收录 6 个记忆评测基准（含 LoCoMo、LongMemEval 等）与 8 篇论文
+- 分节收录托管记忆 API、开源框架引擎、工作流模板等类别
+- 条目注明许可证、部署方式（云托管/自托管）与 SDK 语言
+- 收录带 MCP 端点与 MCP 服务器的多条记忆系统
+- 声明条目事实性、无营销语言，每 PR 一个工具
 
 ## 适用场景
 
-- 为 agent 项目选型记忆系统或 MCP 记忆服务器
-- 查找记忆能力评测基准用于对比方案
-- 跟踪 agent 记忆方向的研究论文脉络
+- 为 agent 项目挑选合适的记忆层或记忆框架
+- 了解 agent 记忆领域的托管服务与开源方案概览
+- 按许可证与部署形态筛选可自托管的记忆系统
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`Agent 记忆` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A curated list of memory systems, frameworks, benchmarks, and research for AI agents.
-> L5: Agents forget between sessions and between tools. "Agent memory" is the growing category of systems that decide what
+> L7: Contributions welcome. Please keep entries factual and free of marketing language. One tool per pull request, alphab
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e901f90474d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a8ffb910c3dc` · [字段定义](../../DATASET.md)*

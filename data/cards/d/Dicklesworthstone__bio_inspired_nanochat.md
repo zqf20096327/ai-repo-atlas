@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Dicklesworthstone/bio_inspired_nanochat) · 个人维护
 
-**Nanochat 研究分叉：用生物启发机制替代静态权重的语言模型**
+**面向研究者的仿生结构改造版 Nanochat 训练/生成项目**
 
-Karpathy Nanochat 的研究分支，将静态权重替换为突触蛋白的计算模拟：实现突触前释放（RRP 资源池疲劳）、BDNF 元可塑性、快/慢双权重、CaMKII/PP1 双稳态锁存、带能量代谢与生命周期的结构化 MoE 等 11+ 机制，权重可在推理期间变化。含 CMA-ES 超参优化与统计评估层，提供 Triton GPU 与 Rust CPU 实验内核（默认关闭）。当前所有机制仅在 CPU 玩具规模验证，尚未在 GPU 上训练模型；在线 Hebbian 可塑性因预注册实验未达标改为 opt-in。
+Nanochat 的研究分支，在 Transformer 注意力中引入仿生状态机制：缓存生成时突触前释放与恢复改变对各 key 的注意力偏置；训练侧提供可选 Hebbian 快权重写入与专家 split/merge 生命周期控制器，并包含 BDNF 元可塑性、双快慢权重、CaMKII 双稳态开关等 11+ 机制。各机制默认可关闭，状态图例区分 shipping/partial/aspirational。README 记录了 FineWeb/WikiText-2 基线对比与预注册实验结果，多数字效未达阈值。需 Python 3.14、PyTorch 2.9+，MIT 许可。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ Karpathy Nanochat 的研究分支，将静态权重替换为突触蛋白的计�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 突触前释放/Hebbian 快权重/结构化 MoE 生命周期等 11+ 生物机制，运行于 live path
-- 权重在推理期间生长、疲劳、恢复的实时演化机制
-- CMA-ES 超参优化（Phase 1 接入 10 参数）与配对检验/Bootstrap 统计评估层
-- Triton CUDA 与 Rust CPU 内核（默认关闭，与规范 PyTorch 路径做奇偶校验）
+- 11+ 种仿生机制（Hill 动力学释放、Hebbian 快权重、MoE 生命周期、BDNF 元可塑性等），均带开关
+- 可选 Rust CPU 与 Triton CUDA 融合内核加速 FP32 单查询解码
+- 预注册实验协议与结果登记，含 matched evaluation 与 certificate-policy model card
+- CMA-ES 系统性超参搜索计划（Phase 1 接入 10 个参数）
 
 ## 适用场景
 
-- 研究生物启发机制对语言建模损失的影响（消融矩阵实验）
-- 试验推理期间权重可变的 Transformer 架构
-- 在玩具规模复现并扩展突触可塑性与 MoE 生命周期实验
+- 研究仿生机制对注意力与语言建模损失的影响
+- 在少量 GPU 上做小规模训练与消融实验
+- 复现或扩展带预注册决策规则的机制对照实验
 
 ## 场景标签
 
-`模型训练` `模型评测` · 领域:评测与运维
+`模型评测` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L9: This is a research fork of Nanochat that replaces standard static weights with **computational analogs of synaptic p
-> L11: Standard LLMs are "frozen crystals"—static matrices of `float16` numbers that never change once training is done. *
-> L25: **Evidence status (2026-10-13):** everything marked ✅ below is implemented on the live path and unit-tested at toy 
+> L9: This research fork of Nanochat adds state to Transformer attention. During cached generation, release and recovery c
+> L27: - ✅ **Core Synaptic Mechanisms** — presynaptic release (faithful Hill dynamics), online Hebbian fast-weights (opt-i
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `df4cee3f904f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `12bac8b854ee` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 67 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/Mahanaicoach/ai-site-cloner) · 个人维护
 
-**让编程 Agent 把任意网站克隆为像素级还原的 Next.js 应用的技能与脚本管线**
+**用 AI agent 把任意网站克隆为 Next.js 应用的技能流水线**
 
-面向 Claude Code、Cursor、Copilot 等 12 种编程 Agent 的网站克隆工具：以 /clone-website 命令驱动六阶段流水线——爬取站点、用 Playwright 脚本实测每项计算样式（字体、间距、颜色等，非截图猜测）、生成组件规格并经 lint 门禁、在 git worktree 中派发并行构建 Agent、以 pixelmatch 像素差异评分循环 QA 直至每个区块在三种视口下达到 95%。产物为可维护的 Next.js 组件化代码，另有 /restyle 换品牌。声明用途为自有站点迁移、源码找回与学习，禁止钓鱼与冒充。
+以 Claude Code 等 AI 编码工具技能（skill）形式提供的网站克隆流水线：爬取站点后用 Playwright 脚本测量计算样式与响应式行为，从 JSON 生成可审计的组件规格，在 git worktree 中并行派发 builder agent，再以 pixelmatch 评分的手机/平板/桌面三档像素 diff QA 循环，每节须达到 95% 才通过。产出为可维护的 Next.js 16 + Tailwind v4 组件化代码库，`/restyle` 可换品牌而不动布局。要求 Node 22+，提供 Docker 运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Playwright 脚本实测计算样式与响应式断点，Agent 不自行猜测数值
-- 并行构建 Agent + git worktree，pixelmatch 每区块每视口 95% 门槛
-- 紧凑工件设计控制 Agent token 消耗（如整页提取 889KB 压至 445KB）
-- 技能文件一次编写并同步到 12 种 Agent 工具的原生格式
+- 脚本测量的计算样式提取，AI 不猜测 CSS 值
+- git worktree 并行 builder agent 与 lint 规格门禁
+- pixelmatch 评分 QA（每节每视口 95% 阈值），compare.mjs 定位差异 CSS 属性
+- 技能同步到 Claude Code/Cursor/Copilot/Gemini CLI 等 12 种工具
 
 ## 适用场景
 
-- 把我拥有但丢失源码的网站迁移为可维护的 Next.js 代码
-- 研究生产级网站的构建方式并得到像素级可验证的复刻
-- 克隆模板后用 /restyle 快速换成自己的品牌
+- 把自有网站的旧平台迁移为 Next.js 应用
+- 找回丢失源码的网站的可维护代码库
+- 学习生产级站点如何用组件与样式构建
 
 ## 场景标签
 
-`编码 Agent` `网页抓取` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5: **Point AI at any website. Get a pixel-accurate, working Next.js clone back — measured, not eyeballed.**
 > L7: One command. `/clone-website` turns Claude Code (or Cursor, Copilot, Gemini CLI — 12 tools supported) into a full cl
 > L117: The two skills are written once in `.claude/skills/` and synced to every other tool's native format (`node scripts
-> L119: **Claude Code** (native) · **Cursor** · **Windsurf** · **GitHub Copilot** · **Gemini CLI** · **Amazon Q** · **Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `38a1d3843327` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `30c971b2c668` · [字段定义](../../DATASET.md)*

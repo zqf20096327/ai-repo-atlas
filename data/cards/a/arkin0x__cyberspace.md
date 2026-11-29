@@ -2,43 +2,43 @@
 
 ⭐ 71 · JavaScript · CC-BY-SA-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/arkin0x/cyberspace) · [官网](https://onosendai.tech) · 个人维护
 
-**给开发者的热力学空间协议：用计算工作量给数字系统施加位置性**
+**用数学 impose 局部性的数字空间协议规范**
 
-一个基于 Nostr 的无许可空间协议规范（当前 v2，v1 已废弃归档）：通过计算 Cantor 配对树使移动成本随距离增长，以哈希链记录可验证的移动历史，并支持基于区域的分层加密（只有完成计算工作才能解密内容）。用例包括 AI 具身化与单位置限制、无需信任的按位置数据访问、开放的 AR 覆盖层。README 亦列明不提供物理位置证明、默认隐私、女巫抵抗等限制。参考实现为独立仓库的 cyberspace-cli（Python）。
+Cyberspace 是一个协议规范：通过计算随距离缩放的 Cantor pairing tree 为数字坐标系统强制局部性，使移动消耗不可抵赖的计算工作量。基于 Nostr 发布签名事件构建状态，公钥即出生坐标，hash 链提供时间连续性，支持按位置加密数据与单钥单位置约束。README 明确其是协议而非应用，本身不提供物理位置证明、默认隐私或 Sybil 抵抗。v2 为现行版本，v1 已弃用归档；参考实现为 Python 的 cyberspace-cli，另有 cyberspace-mcp 供 AI agent 获取身体。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | CC-BY-SA-4.0 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `viral` | CC-BY-SA-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 移动需计算 Cantor 配对树，成本随距离扩展
-- 基于区域密钥的分层位置加密（到场才能解密）
-- 构建于 Nostr（NIP-01，事件 kind 3333/33330），无需新网络设施
-- 提供 AI agent 具身化指南（cyberspace-mcp 相关 docs/agents.md）
+- 移动需计算 Cantor pairing tree，成本随距离缩放
+- 基于 Nostr 的无许可参与，无需注册或审批
+- 按位置派生密钥的位置加密（region keys）
+- 提供规范文件、测试向量与参考实现 cyberspace-cli
 
 ## 适用场景
 
-- 为数字实体施加可验证的单位置约束
-- 构建只有完成位置计算工作才能访问的数据
-- 在物理世界上叠加无人拥有的加密 AR 层
+- 为 AI 实体提供可验证的单位置约束
+- 构建无需信任方管理的数据位置门控访问
+- 在物理世界之上搭建开放互操作的增强现实层
 
 ## 场景标签
 
- · 领域:分布式协议/数字空间基础设施
+ · 领域:协议/基础设施
 
 ## 证据(README 行号)
 
-> L17: - Constrain a digital entity to one verifiable location at a time (AI embodiment, single-presence restriction)
-> L82: - `docs/agents.md` is the guide for AI agents that get a body in cyberspace through cyberspace-mcp: the rules with 
+> L22: ## A Protocol, Not a Platform
+> L24: Cyberspace is not an app, not a game, not a company, and not a virtual reality experience. It is a **protocol**. Li
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `f79f89210438` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ba4292637644` · [字段定义](../../DATASET.md)*

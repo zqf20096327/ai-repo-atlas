@@ -1,10 +1,10 @@
 # FMXExpress/PasClaw
 
-⭐ 70 · Pascal · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护 · 中文 README
+⭐ 70 · Pascal · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护
 
-**Object Pascal 编写的超轻量个人 AI agent 框架**
+**面向 Delphi/FPC 开发者的 Object Pascal 原生轻量 AI agent 框架**
 
-以 Delphi/FPC Object Pascal 实现的命令行个人 AI agent，功能包括工具调用、MCP 集成（客户端与服务器两种角色）、HTTP 网关、OpenAI 兼容 API、内嵌 Web UI、定时任务、技能系统与频道集成。提供约 26 个 LLM 提供商目录（含 OpenAI 协议兼容端点）、回退链与离线难度路由。编译为单个 4-5 MB 二进制（运行依赖仅 libsqlite3 与 OpenSSL），也提供 Docker 镜像。面向希望嵌入或本地运行 agent 的开发者。
+用 Object Pascal 编写的个人 AI agent，由 picoclaw 移植，提供命令行助手、工具调用、MCP 客户端与服务端、HTTP 网关、OpenAI 兼容 API、嵌入式 Web UI、定时任务、技能系统与频道集成（Discord/Slack/Teams/LINE/WhatsApp 等）。内置约 26 个 LLM 提供商条目、fallback 链与可选 auto-router，支持文件/搜索/记忆/知识库等约 20 种工具，还可作为 ACP agent 被 Zed、JetBrains 等编辑器驱动。可构建为单个约 4–5 MB 原生二进制，仅依赖 libsqlite3 与 OpenSSL，亦可运行于 DOS 与 Windows XP。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单文件 4-5 MB 原生二进制，运行时依赖仅 libsqlite3 与 OpenSSL
-- 约 26 个 LLM 提供商目录，支持 OpenAI 协议兼容端点
-- MCP 双角色：客户端（Stdio/HTTP）与 MCP 服务器，暴露记忆/知识库检索给其他客户端
-- 内置工具集：沙箱文件系统、shell 执行、BM25+本地向量混合记忆检索、子 agent 分发
+- 约 26 个 LLM 提供商目录，覆盖 Anthropic/OpenAI/Gemini 三种协议族，SSE 流式输出
+- MCP 双向支持：作为客户端接入外部 MCP 服务器，也作为 MCP server 暴露记忆/知识库工具
+- SQLite FTS5 BM25 + 本地 MiniLM 向量混合检索的记忆与会话搜索
+- fallback 链、每模型回退与确定性离线 auto-router 分流
 
 ## 适用场景
 
-- 本地运行带工具调用的命令行 AI 助手
-- 通过 OpenAI 兼容网关为其他客户端（如 Codex CLI）提供模型接入
-- 在 Object Pascal 项目中嵌入 agent 能力
-- 通过内嵌 Web UI 在浏览器中完成配置与对话
+- 在 Delphi/Free Pascal 项目中嵌入 AI agent 能力
+- 通过 HTTP 网关与 Web UI 在浏览器内使用命令行 agent
+- 用 MCP 服务器向 Claude Desktop、Cursor 等客户端暴露记忆与知识库检索
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: PasClaw is an ultra-lightweight personal AI agent written in Delphi Object Pascal. It is a Delphi/FPC port inspired 
-> L32: **LLM providers** — ~26-entry catalog covering Anthropic Messages, OpenAI Chat Completions, Google Gemini `generate
+> L54: **LLM providers** — ~26-entry catalog covering Anthropic Messages, OpenAI Chat Completions, Google Gemini `generate
+> L91: **MCP** — both transports. Stdio MCP via spawned subprocess + JSON-RPC over pipes, and Streamable HTTP MCP (handles
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `46cc1c915623` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2f1298ae0ee0` · [字段定义](../../DATASET.md)*

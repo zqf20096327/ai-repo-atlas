@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/ratschlab/DeepSpotM) · [官网](https://doi.org/10.64898/2026.06.19.26356060 ) · 组织维护
 
-**从 H&E 组织学图像预测全转录组空间基因表达的多模态基础模型**
+**从H&E病理图像预测全转录组空间基因表达的多模态基础模型**
 
-面向计算病理学与生物信息研究者的深度学习模型：将 224x224 H&E 图块经 LoRA 适配的病理基础骨干（Midnight）编码，通过交叉注意力基因解码器与基因路由超网络（融合 DNA/RNA/蛋白/单细胞/文本基础模型的冻结生物嵌入）预测约 19k 基因的空间表达，支持对训练中未见过的基因做零样本预测。以 Python 包（pip）与命令行脚本提供，可读取全切片生成 AnnData（.h5ad）。声明仅供研究使用，非临床/诊断用途；采用 PolyForm NC 分拆许可。
+多模态基础模型，将224x224 H&E病理图像切片映射到空间基因表达。架构上用LoRA适配的病理基础模型做图像编码，通过cross-attention基因解码器与基因路由超网络生成基因特异性输出投影，基因以可查询嵌入表示从而支持零样本预测训练时未见过的基因。以pip包发布，模型与配置托管于HuggingFace，附WSI整片预测脚本、tile预测脚本与TCGA端到端教程。声明仅限研究用途，不得用于临床或诊断；许可为PolyForm NC拆分许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 图块到空间基因表达的全转录组预测（约 19k 基因）
-- 基因以可查询嵌入表示，支持对未见基因的零样本预测
-- 整片 WSI 自动切片、背景过滤并输出 scanpy/squidpy 兼容的 .h5ad
-- 附带 TCGA 28,664 张切片、32 种癌症的虚拟空间转录组图谱数据集
+- 单模型预测约19k基因面板，支持训练未见基因的零样本预测
+- 基因路由超网络基于DNA/RNA/蛋白/单细胞/文本基础模型的冻结嵌入生成投影
+- 提供WSI整片到.h5ad（AnnData）的命令行预测脚本，兼容scanpy/squidpy
+- 附带TCGA 28,664张切片、32种癌症的虚拟空间转录组图谱数据集
 
 ## 适用场景
 
-- 从 H&E 切片生成虚拟空间转录组数据
-- 对指定标志基因（如 BRAF、EPCAM）做空间表达预测
-- 下载并分析已发布的 TCGA 虚拟空间转录组图谱
+- 从H&E切片生成虚拟空间转录组数据供下游生信分析
+- 指定目标基因（如BRAF、CD3D）快速预测其空间表达
+- 在TCGA图谱基础上复现或扩展癌症表达图谱研究
 
 ## 场景标签
 
-`多模态` `科研工具` · 领域:学习与行业
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L22: We introduce DeepSpot-M, a multimodal foundation model that maps a histology image tile to
-> L34: **Fig. DeepSpot-M predicts transcriptome-wide spatial gene expression from histology.**
+> L23: We introduce DeepSpot-M, a multimodal foundation model that maps a histology image tile to
+> L48: pip install deepspotm
+> L43: > ⚠️ **Research use only. Not for clinical or diagnostic use.**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b0a34cd49a99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4253a4f47976` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # sorty-organizer/Sorty
 
-⭐ 62 · Swift · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/sorty-organizer/Sorty) · [官网](https://sorty-organizer.github.io/Sorty/) · 组织维护
+⭐ 62 · Swift · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/sorty-organizer/Sorty) · [官网](https://sorty-organizer.github.io/Sorty/) · 个人维护
 
-**用 AI 自动整理 macOS 文件夹的原生 SwiftUI 应用**
+**macOS 原生 AI 文件夹整理应用，按语义归类文件**
 
-面向 macOS 用户的文件整理工具：读取文件内容与上下文，将文件归类到语义化命名文件夹，支持 OpenAI、Anthropic、Gemini、Groq、OpenRouter、Ollama、OpenAI 兼容端点及 Apple Foundation Models（on-device）等多种 AI 提供方。提供移动前交互预览、重复文件审查、组织历史与回滚、Finder 右键扩展、Watched Folders 后台监控。Learnings Profile 从现有结构和手动修正中被动学习以改进建议。提供预编译 zip（未公证，需手动清除 quarantine）与 Xcode/make 源码构建两种安装方式；构建需 macOS 15.0+ 与 Xcode 16.0+。另可将 Sorty skill 安装到 Codex、Claude Code 等 agent 中脱离应用运行组织工作流。
+SwiftUI 编写的 macOS 应用，读取文件内容与元数据并交给用户配置的 AI 提供方分析，生成语义命名的文件夹整理方案；移动文件前可交互预览与调整，支持历史记录与回滚、重复文件审查、dry-run 与排除规则。内置从既有目录结构与人工修正中学习的 Learnings 档案（AES-256 本地加密存储），提供 Finder 右键扩展、sorty:// deeplink 与菜单栏入口。应用未签名，安装后需移除隔离属性；Auto-Organize 需先配置有效提供方。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 多 AI 提供方支持（OpenAI/Anthropic/Gemini/Groq/OpenRouter/Ollama/Apple Foundation Models）
-- 移动前交互预览、重复文件审查与组织历史回滚
-- Learnings Profile 从现有文件夹结构与手动修正中被动学习
-- Finder 右键扩展、sorty:// deeplinks 与 Watched Folders 后台监控
+- 基于文件内容与上下文的语义化文件夹归类，移动前交互式预览
+- 多 AI 提供方：OpenAI、Anthropic、Gemini、Groq、OpenRouter、Ollama、Apple 端侧模型及自定义 OpenAI 兼容端点
+- Learnings 档案从目录结构、人工修正与取消操作中持续学习
+- Agent 技能导出：Codex/Claude Code/OpenCode 等可在无 app 情况下执行整理、重命名、查重与恢复
 
 ## 适用场景
 
-- 自动把下载或工作目录里的文件归入语义化命名的文件夹
-- 整理前逐条预览并调整文件移动方案
-- 审查并安全清理重复文件
+- 整理开发者/摄影师等不同工作流的本地文件目录
+- 自动监视指定文件夹并后台整理新文件
+- 离线整理：用 Ollama 或 Apple 端侧模型处理隐私敏感目录
+- 让命令行 agent 执行文件整理与重复文件清理
 
 ## 场景标签
 
- · 领域:桌面效率工具/文件管理
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: A native macOS SwiftUI app that uses AI to organize files into relevant, semantically named folders.
-> L21: - **Multiple AI Providers**:
 > L22:  - OpenAI, OpenCode Zen and Go, Anthropic, Gemini, Groq, OpenRouter, Ollama, and custom OpenAI-compatible endpoints
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6e3b25c83662` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `233ff14deb8e` · [字段定义](../../DATASET.md)*

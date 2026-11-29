@@ -1,16 +1,16 @@
 # yohasebe/monadic-chat
 
-⭐ 70 · Ruby · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/yohasebe/monadic-chat) · [官网](https://yohasebe.github.io/monadic-chat/) · 个人维护 · 中文 README
+⭐ 70 · Ruby · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/yohasebe/monadic-chat) · [官网](https://yohasebe.github.io/monadic-chat/) · 个人维护
 
-**本地托管的智能聊天机器人平台，给 LLM 提供 Docker Linux 环境**
+**本地托管的智能聊天机器人创建与应用开发平台**
 
-基于 Ruby/Electron/Docker 的本地托管 Web 应用，供用户创建和使用智能聊天机器人：AI 模型接入真实 Docker 容器以运行代码、安装包、持久化文件。支持多模型服务商（OpenAI/Claude/Gemini/Mistral/Cohere/xAI/DeepSeek/Ollama）、语音交互（含连续语音对话）、图像视频生成分析、基于 Qdrant 与本地嵌入的 PDF 知识库、PII 隐私过滤与网页搜索。同时提供 Monadic DSL 作为构建自定义 AI 应用的框架。以桌面安装包分发，需先配置 API key，对话数据存储在本地。
+一个本地运行的 Web 应用，用于创建和使用聊天机器人，同时是 AI 应用开发框架。核心机制是通过 Docker 给模型提供真实 Linux 环境，使 agent 可执行代码、安装包、持久化文件；支持语音交互、图像/视频处理、基于 Qdrant 与本地嵌入的 PDF 知识库（无需 API key）、基于 Presidio+spaCy 的本地匿名化，以及通过 Monadic DSL 与 Ruby/Python 扩展应用。以 macOS/Windows/Linux 安装包分发，Apache 2.0 开源。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 多服务商接入（OpenAI/Claude/Gemini/Mistral/Cohere/xAI/DeepSeek/Ollama）
-- Docker 容器内真实 Linux 环境执行代码与文件持久化
-- Qdrant + 本地嵌入的 PDF 知识库，无需 API key
-- Monadic DSL 与 MCP Server（JSON-RPC 2.0）扩展自定义应用
+- 通过 Docker 为 AI agent 提供可执行代码的真实 Linux 环境
+- 多 provider 支持：OpenAI、Claude、Gemini、Mistral、Cohere、xAI、DeepSeek、Ollama
+- 本地 PDF 知识库（Qdrant + 设备端嵌入，无需 API key）
+- Monadic DSL 与 Ruby/Python 扩展自定义应用，MCP Server 集成外部工具
 
 ## 适用场景
 
-- 本地运行多模型聊天机器人并保持数据私有
-- 让 AI 在真实 Linux 容器中运行代码、做研究或处理文档
-- 用 DSL 和 Docker 构建自己的 AI 应用
+- 本地运行聊天机器人并让 AI 执行代码和外部工具
+- 构建自己的 AI 应用并接入 Docker 容器
+- 离线环境下用 Ollama 进行对话
+- 对发送给 AI 的文本做本地匿名化处理
 
 ## 场景标签
 
-`聊天机器人` `文档问答` · 领域:对话与助手
+`聊天机器人` `Agent 框架` `图像视频处理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8adeec5e881a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `01af8dbc87c8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护
 
-**宝可梦对战自动记录分析工具：直播/录像识别对战数据**
+**宝可梦冠军对战自动记录与解析工具**
 
-面向 Pokémon Champions 玩家的对战数据工具：通过 OBS 虚拟摄像头读取直播画面实时记录回合、HP 与场上宝可蒙，或从 YouTube URL/本地录像（含手机横屏录像）自动检测对战、识别宝可蒙、解析技能与胜负。支持单打/双打，提供胜率、选出、KO 统计的分析仪表盘，以及调用 Gemini/OpenAI/Anthropic API 的 AI 对局复盘（需自备 API key）。对战数据保存在本地，个人非商用免费，采用专有许可。提供 Windows/macOS/Linux 安装包，安装后自动在浏览器打开 127.0.0.1:8000 使用。
+面向宝可梦冠军（Pokemon Champions）玩家的对战记录工具：Live Scan 通过 OBS 虚拟摄像头实时记录回合、HP 与场上宝可梦；录像解析支持 YouTube URL 或本地视频，执行对战检测、宝可梦识别、招式解析与胜负判定，兼容手机横屏录制。支持单打/双打日志、对手队伍统计、伤害计算、分析仪表盘。AI 复盘功能需调用 Gemini / OpenAI / Anthropic API（需 API key）。本地分发的应用数据保存在本地，COMMA 相关功能需联网连接其服务器。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 直播画面（OBS 虚拟摄像头）与录像（YouTube/本地文件）两种输入的自动识别
-- 单打/双打的对战日志、选出与对方队伍统计
-- 胜率/选出/KO 统计与对局详情的分析仪表盘
-- Gemini/OpenAI/Anthropic API 的 AI 对局复盘对话
+- OBS 虚拟摄像头实时对战扫描与录像解析（含 YouTube URL）
+- 单打/双打对战日志、选出统计与对手队伍分析
+- AI 比赛复盘：结合对战日志与统计与 Gemini / OpenAI / Anthropic 会话
+- 自对战学习 AI「COMMA」提供局面评估与练习模式
 
 ## 适用场景
 
-- 对战直播中实时记录回合与宝可蒙动态
-- 从录像或手机录屏批量解析历史对局并复盘
-- 查看自己的胜率、选出手与常见对手构筑统计
+- 对战中查看对手高概率队伍与历史对战记录
+- 赛后复盘胜率、选出与 KO 统计
+- 让 AI 基于对战日志分析一局的得失
 
 ## 场景标签
 
-`目标检测` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e6daf11efbb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9c4891f208ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 60 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/bluesky-social/diderot) · [官网](https://diderot.dev) · 组织维护
 
-**自托管企业知识问答：跨 Slack、编码会话、文档检索并带引用作答**
+**自托管企业知识搜索问答：接入 Slack 与 agent 会话带引用回答**
 
-单服务器形式部署的组织知识搜索与问答系统：将 Slack、Discord、编码-agent 会话、Notion、Linear、Zendesk 与 Markdown 文件摄入 Postgres 事件日志，向量嵌入到 Qdrant，检索仅用向量近邻（无重排序与关键词索引），agent 调用 retrieve/list/expand 工具并生成带内联引用的回答。回答通过 Slack @提及、DM、HTTP API 或内置 MCP 服务器交付；每个事件携带权限 scope，搜索按调用者权限过滤。管理通过浏览器 /admin 完成。
+Diderot 将 Slack、Discord、coding-agent 会话、Notion、Linear、Zendesk 和 Markdown 文件摄取进 Postgres 事件日志，嵌入到 Qdrant，运行一个带内联引用回答问题的 agent；回答通过 Slack 提及/私信、MCP server 和 HTTP API 提供。检索为纯向量方式，无重排器与关键词索引。每个事件带作用域权限，搜索按调用者权限过滤。通过 Docker Compose 或容器镜像部署，浏览器 /admin 管理。项目处于活跃开发期，版本间兼容性不保证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 摄入 Slack/Discord/编码会话/Notion/Linear/Zendesk/Markdown 多类来源，向量检索并附引用作答
-- 内置 MCP 服务器（retrieve/list/expand/attachment/ask），供自有 agent 调用
-- 基于 scope 的权限模型：私有频道仅成员可见，每次搜索按调用者 scope 过滤
-- 管理 UI 配置任意模型提供方（OpenAI/Anthropic/OpenAI 兼容端点）并按任务分派模型
+- 接入 Slack、Discord、coding-agent 会话、Notion、Linear、Zendesk、Markdown 文件夹等数据源
+- MCP server 提供 retrieve/list/expand/attachment/ask 五个工具供自有 agent 使用
+- 事件级权限作用域，每次搜索按调用者可见范围过滤
+- admin UI 中可配置 OpenAI、Anthropic 或任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 在 Slack 中 @提及即可询问团队决定、历史讨论与文档内容
-- 让自己的编码 agent 通过 MCP 检索组织知识
-- 将 PagerDuty 告警与部署历史等接入调查流程
+- 在 Slack 里 @diderot 提问组织沉淀的知识并获得引用出处
+- 把自己的 coding agent 连到 diderot server 检索团队知识
+- 自托管部署，对 Slack 私有频道等内容做权限可控的检索问答
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Diderot answers questions about what your organization has written down. It
-> L6: searches that corpus and answers with citations: in Slack, and as an MCP
-> L31: - **Ask.** An agent that calls `retrieve`, `list`, and `expand` over the
+> L32: - **Ask.** An agent that calls `retrieve`, `list`, and `expand` over the
+> L34:  channel (each thread is one conversation) or DM it, or use the MCP `ask`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `58d654bed7d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d983521a7548` · [字段定义](../../DATASET.md)*

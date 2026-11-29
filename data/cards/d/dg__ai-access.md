@@ -2,9 +2,9 @@
 
 ⭐ 68 · PHP · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
 
-**PHP 统一 AI 接口库：一套代码接入 OpenAI/Claude/Gemini/DeepSeek/Grok**
+**PHP 库：统一接口接入 OpenAI/Claude/Gemini 等多家 AI 模型**
 
-面向 PHP 开发者的 AI 提供商客户端库，用统一接口封装 OpenAI、Claude、Gemini、DeepSeek、Grok 五家 API，切换提供商只需改一行代码。零依赖（纯 PHP + curl），不使用各厂商 SDK。覆盖多轮对话、流式输出、工具调用（模型出错回传自我修正）、推理力度统一参数、批量处理与嵌入；提供商特有选项以各 Provider 类的类型化命名参数暴露。另有通用客户端可对接 OpenAI 方言端点（Ollama、Mistral、OpenRouter、vLLM、Azure）。要求 PHP 8.3+，通过 Composer 安装。
+面向 PHP 开发者的多模型接入库：以统一接口封装 OpenAI、Claude、Gemini、DeepSeek、Grok 五家服务商，并自带一个面向 OpenAI 兼容方言的通用客户端。能力矩阵覆盖对话、推理力度、工具调用、流式、多模态输入、结构化输出、批处理与嵌入，且逐项标注各服务商差异。零依赖（纯 PHP+curl），要求 PHP 8.3+，通过 Composer 安装；切换服务商只改一行客户端初始化代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一接口封装 5 家提供商，切换只需改一行
-- 零依赖：纯 PHP 与 curl，不依赖厂商 SDK
-- 工具调用全流程封装，模型参数错误回传其自行修正
-- 通用客户端支持 OpenAI 方言端点（Ollama/vLLM/OpenRouter 等）
+- 五家服务商加通用客户端的统一接口，切换只改一行
+- 对话/流式/工具调用/批处理/嵌入等能力矩阵及逐项差异标注
+- 零依赖：纯 PHP 与 curl，无第三方 SDK
+- 服务商专有选项以类型化命名参数暴露，附 IDE 自动补全
 
 ## 适用场景
 
-- PHP 应用中集成多家 LLM 且保持代码可迁移
-- 构建带工具调用与流式输出的对话功能
-- 通过批量接口降低调用成本并跟踪 token 用量
+- 在 PHP 应用中以同一套代码接入多家 LLM 服务商并灵活切换
+- 为 PHP 项目添加聊天、工具调用或流式输出能力
+- 需要批处理降低成本或使用嵌入功能的 PHP 后端
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: **One clean PHP interface for OpenAI, Claude, Gemini, DeepSeek and Grok.** Write your AI integration once, switch pr
-> L57: Ollama, Mistral, OpenRouter, Together, vLLM or Azure. The mark means something
+> L8: **One clean PHP interface for OpenAI, Claude, Gemini, DeepSeek and Grok.** Write your AI integration once, switch pr
+> L63: composer require ai-access/ai-access
+> L66: Requires PHP 8.3 or later.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0e82083f823e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `838334b0632a` · [字段定义](../../DATASET.md)*

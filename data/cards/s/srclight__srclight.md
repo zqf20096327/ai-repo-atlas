@@ -1,10 +1,10 @@
 # srclight/srclight
 
-⭐ 61 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 个人维护
 
-**供 AI 编码代理查询的本地代码索引 MCP 服务器**
+**为 AI 编码代理提供本地代码库索引与查询的 MCP 服务器**
 
-面向 AI 编码代理的 MCP 服务器：用 SQLite FTS5、tree-sitter 与 embeddings 为代码库建立可查询索引，通过 MCP 暴露 42 个工具，覆盖符号搜索、调用关系图、语义搜索、git 变更情报与文档提取等；也可经 CLI 直接调用同一批工具。支持多仓库工作区、混合检索（RRR 融合关键词与语义结果）、19 种语言索引与 10 种文档格式。完全本地运行，无云端依赖；语义搜索需自备 Ollama 与嵌入模型，OCR 与 GPU 向量加速为可选功能。以 Python 包（3.11+）形式从 PyPI 安装。
+Srclight 用 SQLite FTS5、tree-sitter 与嵌入向量构建代码库索引，通过 MCP 协议向 AI 编码代理提供符号搜索、调用图、影响分析、语义搜索、构建系统分析、文档抽取等工具，CLI 亦可直接调用任一工具并以 JSON 输出。索引按内容哈希增量更新，git 钩子自动重建；多仓库工作区支持跨库查询。每条结果带索引新鲜度标记与跳过文件清单。运行需 Python 3.11+ 与 Git，语义搜索为可选功能，需本地 Ollama 提供嵌入模型。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SQLite FTS5 + tree-sitter + embeddings 的本地代码索引，42 个 MCP 工具
-- 4 种搜索模式（符号/源码/文档/语义）+ RRF 混合检索
-- 索引新鲜度与覆盖缺口自报告（index_freshness / index_status）
-- 多仓库工作区，经 SQLite ATTACH+UNION 跨库检索
+- 42 个 MCP 工具：符号搜索、调用图、社区检测、影响分析、git 变更智能等
+- 4 种搜索模式与 RRF 混合检索（关键词+语义）
+- 每条结果携带 index_freshness 新鲜度标记与未索引扩展名统计
+- 19 种语言解析、10 种文档格式抽取、可选 OCR，全本地运行无云端依赖
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等 MCP 客户端以结构化查询代替多轮 grep 定位代码
-- 提交前通过调用图与影响分析查看修改波及范围
-- 在离线/内网环境为编码代理提供代码语义检索
+- 让 Claude Code 或 Cursor 用一次结构化查询替代多轮 grep 搜索
+- 编辑函数前用调用图查看影响范围
+- 离线/隔离环境下做语义代码搜索
+- 多仓库工作区中统一搜索所有项目
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: Srclight builds a rich, searchable index of your codebase that AI coding agents can query instantly — replacing doze
+> L7: **Deep code indexing for AI agents.** SQLite FTS5 + tree-sitter + embeddings + MCP.
 > L35: - **MCP server** — works with Claude Code, Cursor, and any MCP client
+> L146: # Install from PyPI
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `2817c65e5ff1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e8c06e392690` · [字段定义](../../DATASET.md)*

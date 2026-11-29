@@ -1,10 +1,10 @@
 # 1arry1iu/archetype
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/1arry1iu/archetype) · 个人维护 · 中文 README
+⭐ 59 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/1arry1iu/archetype) · 个人维护
 
-**面向领域专家与创作的可复用 LLM 提示词规范库**
+**面向领域专家的可复用 LLM 提示词架构库**
 
-以 Markdown 规格形式组织的 LLM 提示词与知识架构库：包含 21 个 Construct 可复用推理模块（原型、评价、格式、工作流等）与 21 个独立领域专家规范（分析心理学、人类学、法学、研究方法、前后端开发、中/泰语言学等），另有 35 个 ZIP 打包快照（26 个主题包、8 个 GPT 包、1 个 Grok 包）。供使用者自行抽取并适配到目标模型、工具与任务。README 明确说明：ZIP 为手工快照，不含自动重建、完整性校验与平台导入测试。
+Archetype 以 ZIP 压缩包形式收录 LLM 提示词架构、可复用推理模块与专家知识系统：2026 年 11 月 10 日快照共 89 个包，分为 21 个 Construct 通用模块、57 个主题与专业包（覆盖学术申请、圣经学、金融、系统综述等）、10 个 GPT 平台包和 1 个 Grok 包。README 要求导入前核对目标平台的格式要求，并逐条列出已知问题；可编辑 Markdown 源文件已从 main 分支移除，仅存于 Git 历史。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 42 个 Markdown 规格：21 个 Construct 模块 + 21 个独立专家规范
-- 35 个签入 ZIP 快照（GPT/Grok/主题分发）
-- 模块可独立使用或组合使用
-- 提供 `python -m zipfile -t` 做基础 ZIP 完整性检查
+- 89 个 ZIP 包分四组：Construct 模块/主题专业包/GPT 包/Grok 包
+- Package Notes 逐条记录包与 Agent Skills 格式的差距及已知问题
+- 含大量高校申请、金融、神学等领域专用提示词包
+- 历史 Markdown 源文件可通过 Git 历史查阅
 
 ## 适用场景
 
-- 为 LLM 抽取领域知识与推理协议以适配目标任务
-- 组合 Construct 模块构建跨领域提示词架构
-- 导入 GPT/Grok 平台的打包技能快照
+- 为高校申请文书和面试准备调用现成的提示词包
+- 在 GPT 平台上按版本化包名导入领域技能包
+- 按需要挑选推理、评估、分类等通用 Construct 模块组合使用
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Archetype** is an evolving library of LLM prompt architectures, reusable reasoning modules, specialist knowledge s
-> L39: |Reusable foundations|`blocks/Construct/`|21 Markdown modules|Archetypes, knowledge, judgment, modeling, validation
+> L3: **Archetype** is a library of LLM prompt architectures, reusable reasoning modules, specialist knowledge systems, an
+> L5: The **November 10, 2026 inventory** contains **89 ZIP archives** across four groups. It includes **21 Construct modu
+> L147: - **Standalone skill format.** Of the 78 `blocks/` archives, 43 have a `SKILL.md` without YAML frontmatter, Digita
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cf4eb7e3f22a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `894e4723a32e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/lulu930128/open-market-intelligence) · 个人维护 · 中文 README
 
-**本地优先的市场情报与个股研究工作台，以证据为核心**
+**本地优先的台湾股市情报与循证投资研究工作台**
 
-基于 FastAPI 与 Next.js 的本地投资研究工作台：将行情价格、图表、市场宽度、观察清单、技术状态、公司数据与数据源状态聚合在同一界面，数据在到达图表或 AI 前先经后端标准化、校验与来源溯源。以台湾市场为参考市场，美股为一等研究流程，日韩港、期货、商品与加密货币作为辅助情境。含 Decision Dock 基于当前研究情境呈现证据与风险。不自动下单，Windows 打包版自带 Python 与 Node.js 运行时。
+以 FastAPI 与 Next.js 构建的本地研究工作区，将价格、图表、市场结构、观察名单、技术指标、公司数据与数据源状态整合在同一界面。围绕“无来源、时间与局限说明的数字不构成充分证据”的原则组织：数据在后端归一化并附带来源与质量状态，缺失、滞后、部分结果保持标注。Decision Dock 基于当前研究上下文呈现证据、情景、失效条件与反证。Windows 提供含 Python/Node 运行时的打包版本，也可从源码运行；不执行自动交易。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 行情数据经标准化、校验与来源溯源后再供图表/AI 使用
-- 数据状态（延迟/缺失/部分/fallback）保持可见标注
-- Decision Dock 结合当前情境呈现证据、情景、失效条件与反证
-- Windows 打包版自带 Python 与 Node.js 运行时
+- 市场宽度、指数、期货与 Radar 候选聚合的仪表盘
+- 数据附带来源、新鲜度、回退与缺失状态标注
+- 多周期专业图表、成交量分布、指标与画线工具
+- Decision Dock 在当前图表上下文中呈现证据与风险
 
 ## 适用场景
 
-- 在一个本地工作台查看市场宽度与个股证据再做决策
-- 研究台股/美股个股时追踪价格结构、基本面与数据来源限制
-- 记录观察、情景与失效条件，形成可追溯的研究笔记
+- 研究台湾/美股个股时查看带数据质量标注的证据链
+- 维护观察名单并记录情景、确认与失效条件
+- 本地环境查看加密货币、期货等跨市场参考上下文
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L9: Open Market Intelligence (OMI) is a local-first workspace for researching markets and individual companies. It bring
 > L68: The Decision Dock works with the current research context and presents evidence, scenarios, invalidation conditions
+> L140: - OMI is local-first and currently optimized for Windows.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `962ae54d1dfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4d34318de6af` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
-**华为昇腾超节点 Megakernel 开发框架（MoE/路由/混合算子）**
+**面向 Ascend NPU 开发者的 megakernel 编程框架**
 
-面向 Huawei Ascend NPU 的 Megakernel 开发框架，为 MegaMoE（push/pull 专家并行前向反向）、MegaGate（自动求导的文本/视觉专家路由）与 MegaMHC（残差流混合算子）提供 Ascend 多核算子及 PyTorch 运行时，在 AI Core 上实现通信与计算重叠，并管理 SHMEM 通信资源；附带 kernel profiling 与 tensor dump 诊断工具。要求 Linux、Ascend NPU 及兼容的 torch-npu/CANN/驱动环境，通过 wheel 安装（需先激活 native 路径），可从源码构建与运行 CPU/NPU 测试。
+HyperMulticore 是运行在华为 Ascend NPU 上的 megakernel 编程框架，将多个计算与通信操作组织进同一次 kernel 执行，在设备侧管理任务依赖、减少独立 kernel 启动，并为计算与通信重叠提供更细粒度调度。开发者可通过计算图或任务组装描述执行过程，也可经 PyTorch 接口接入已有组件。当前提供 MegaMoE（专家并行分发/计算/汇合，支持前向反向）、MegaGate（文本与视觉 token 专家路由）、MegaMHC 及时间线、张量快照诊断工具。运行需 Linux、Ascend NPU、Python ≥3.10 及 CANN 驱动，以 wheel 形式安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MegaMoE 专家并行前向与反向计算（push/pull 分发）
-- MegaGate 支持自动求导的文本/视觉专家路由
-- AI Core 上通信与计算重叠，管理 SHMEM 通信资源
-- kernel profiling 与 tensor dump 诊断工具
+- 将计算与通信组织到同一次 kernel，设备侧管理任务依赖
+- MegaMoE 支持专家并行的前向与反向计算
+- MegaGate 支持文本与视觉 token 的专家路由
+- 提供任务时间线与张量快照诊断工具
 
 ## 适用场景
 
-- 在 Ascend NPU 上以 Megakernel 方式运行 MoE 训练与推理算子
-- 在昇腾超节点环境开发/调试专家路由与混合算子
-- 通过 profiling 与 tensor dump 定位算子性能与数值问题
+- 在 Ascend NPU 上实现 MoE 模型的专家并行计算
+- 为已有 PyTorch 模型接入 megakernel 组件
+- 排查 kernel 内任务调度与张量取值问题
 
 ## 场景标签
 
- · 领域:AI 基础设施/算子与运行时
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: HyperMulticore 为 MegaMoE、MegaGate 和 MegaMHC 提供 Ascend 多核算子及 PyTorch 运行时，
-> L8: - **MegaMoE**：支持 push/pull 分发的专家并行前向与反向计算。
-> L15: 需要 Linux、Ascend NPU、与制品标签匹配的 Python/CPU 架构，以及彼此兼容的 Torch/torch-npu、CANN 和驱动。
+> L5: HyperMulticore 是面向 Ascend NPU 的 megakernel 编程框架，用于将多个计算与通信操作组织到同一次
+> L8: 开发者可以通过计算图或任务组装描述执行过程，也可以通过 PyTorch 接口将已有组件接入模型。
+> L25: 运行需要 Linux、Ascend NPU、Python ≥3.10，以及配套的 Torch/torch-npu、CANN 和驱动。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `06406df5cb15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9f813aac9bf0` · [字段定义](../../DATASET.md)*

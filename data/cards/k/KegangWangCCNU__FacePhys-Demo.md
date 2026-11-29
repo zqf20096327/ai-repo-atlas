@@ -2,9 +2,9 @@
 
 ⭐ 66 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/KegangWangCCNU/FacePhys-Demo) · [官网](https://kegangwangccnu.github.io/FacePhys-Demo/) · 个人维护
 
-**网页端 rPPG 生理监测演示：摄像头面部视频测心率**
+**浏览器端摄像头 rPPG 实时心率监测 Web 应用**
 
-基于浏览器的远程光电容积描记（rPPG）监测演示应用，通过标准摄像头采集面部视频，使用状态空间模型（SSM）提取心率与心率变异性。推理在本地以 LiteRT 与 WebAssembly 完成，模型约 4MB，延迟约 5ms。视频与生理信号不上传服务器，加载后可离线运行。以 PWA 形式提供，可在桌面与移动端安装为独立应用，界面采用 Windows 95/98 风格。
+FacePhys Demo 是运行于浏览器的远程光电容积描记（rPPG）监测应用，通过普通摄像头读取面部视频，使用状态空间模型（SSM）在本地推理心率与心率变异性。推理基于 LiteRT 与 WebAssembly 在设备端完成，无需上传视频数据，加载后可离线运行；模型约 4MB，延迟约 5ms。以 PWA 形式分发，桌面 Chrome/Edge 与移动端均可安装为独立应用，界面采用 Windows 95/98 风格。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 状态空间模型处理面部视频提取心率与心率变异性
-- LiteRT + WebAssembly 本地推理，模型约 4MB、延迟约 5ms
-- 零数据上传，加载后可离线运行
-- Web Workers 多线程推理与实时注意力热图/3D 状态轨迹可视化
+- 浏览器内本地推理（LiteRT + WebAssembly），视频数据不上传服务器
+- 状态空间模型建模心律动力学，处理不规则采样
+- 多线程 Web Workers 架构维持 UI 响应
+- 实时展示注意力热图、3D 状态轨迹与 BVP/PSD 波形
 
 ## 适用场景
 
-- 在浏览器中用摄像头非接触式测量心率
-- 查看 rPPG 模型的实时可视化演示
-- 离线环境下体验端侧生理信号推理
+- 用普通摄像头在浏览器中实时测量心率与 HRV
+- 需要数据不出设备的本地生理信号监测
+- 移动端以 PWA 方式安装后离线使用
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: FacePhys Demo is a browser-based remote photoplethysmography (rPPG) monitor. It uses State Space Models (SSMs) to e
-> L13: The application runs inference locally using LiteRT and WebAssembly. It is designed for edge environments, offering
+> L15: FacePhys Demo is a browser-based remote photoplethysmography (rPPG) monitor. It uses State Space Models (SSMs) to e
+> L17: The application runs inference locally using LiteRT and WebAssembly. It is designed for edge environments, offering
+> L21: * **Zero Data Upload:** All inference occurs on-device.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f4742c7ac54d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c18ae6cced20` · [字段定义](../../DATASET.md)*

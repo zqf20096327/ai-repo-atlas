@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/haczen/ai-dialog-manage) · 个人维护 · 中文 README
 
-**统一管理 9 种 AI 编程工具聊天记录的桌面工具**
+**统一管理 10 种 AI 编程工具会话的桌面工具**
 
-PyQt6 桌面应用，扫描本机 Claude Code、Codex、OpenCode、Gemini CLI、Qwen Code、Goose、Cline、Roo Code、Kiro 九种来源的会话文件，提供统一浏览、搜索、编辑、批量处理。写入前自动备份、原子写入、外部修改检测。特色机制是「转生」：将会话转换为另一工具的格式并改写工作目录后导入其会话库；另有「意识上传」导出自包含恢复包。支持命令行 transplant、repair、selftest。
+基于 Python/PyQt6 的桌面应用，扫描本机 Claude Code、Codex、OpenCode、Gemini CLI 等 10 种 AI 编程工具的会话存储文件，提供统一浏览、搜索、编辑与一键恢复（执行各工具的 resume 命令）。支持把会话转换格式后迁移到另一种工具并在新目录继续（转生），以及导出无需 Python 的自包含恢复包（意识上传）。写入前自动备份、原子写入、外部修改检测；Windows 提供免安装 exe，源码运行需 uv。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ PyQt6 桌面应用，扫描本机 Claude Code、Codex、OpenCode、Gemini CLI、
 
 ## 能力要点
 
-- 扫描并统一管理 9 种 AI CLI 工具的本地会话存储
-- 会话跨工具转生：格式转换 + 新 id + 工作目录改写
-- 编辑写入前自动备份，外部改动检测拒绝覆盖
-- 意识上传导出自包含文件夹，目标机器无需 Python
+- 统一浏览/搜索/编辑 10 种 AI 编程工具的本地会话记录
+- 会话跨工具转生：转换格式并改写工作目录后继续对话
+- 一键恢复：自动在项目目录执行 claude --resume 等命令
+- 写前备份、原子写入、外部修改检测的数据安全机制
 
 ## 适用场景
 
-- 在一个窗口里浏览和搜索多个 AI 编程工具的历史对话
-- 会话做到一半换工具或换目录，带着上下文继续聊
-- 编辑或修复损坏的 Claude 会话链
-- 把会话打包迁移到未装工具链的机器上
+- 同时使用多个 AI 编程 CLI，想在一个窗口里检索全部历史会话
+- 从一个工具换到另一个工具时带着上下文继续工作
+- 手动修整会话内容或修复 Claude 会话断链
+- 把会话打包到没装相关工具的机器上恢复
 
 ## 场景标签
 
- · 领域:开发者工具/AI CLI 会话管理
+ · 领域:开发工具/AI 编程工具辅助
 
 ## 证据(README 行号)
 
-> L7: 统一浏览 / 搜索 / 编辑 **9 种 AI 工具**的会话,还能把任意一段对话
-> L95: 1. 选目标工具(Claude / Codex / OpenCode / Gemini / Qwen / Goose / Cline / Roo / JSON)
-> L140: |**Claude Code**|`~/.claude/projects/<路径>/<id>.jsonl`|✅|`claude --resume <id>`|
+> L7: **一个窗口,管住所有 AI 编程工具的聊天记录。**
+> L9: 统一浏览 / 搜索 / 编辑 **10 种 AI 工具**的会话,还能把任意一段对话
+> L144: |**Claude Code**|`~/.claude/projects/<路径>/<id>.jsonl`|✅|`claude --resume <id>`|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5e8cedd58846` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c3a8f00e9b65` · [字段定义](../../DATASET.md)*

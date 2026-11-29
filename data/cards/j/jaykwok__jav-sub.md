@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
-**给 Windows + NVIDIA 用户本地一键生成日语视频字幕的工具**
+**给日语视频本地一键生成日文/中文/双语 SRT 字幕的 Windows 工具**
 
-Windows 桌面工具，选定视频后自动完成日语语音识别（Qwen3-ASR）、CTC 字词级时间轴对齐、翻译与 SRT 导出。翻译默认使用内置本地模型（Hy-MT3-7B Q4 经 CUDA llama.cpp 运行，自动下载部署，离线免费），也可切换 OpenAI 兼容 API（默认 OpenRouter，需支持 /responses 接口）。输出仅日文/仅译文/双语三种模式，按 Netflix 字幕规范排版。要求 Windows 10/11 与 ≥8 GB 显存的 NVIDIA 显卡，不回退 CPU。发布包双击运行，首次启动自动安装 Python/PyTorch 依赖并下载模型（共约 12 GB 以上，磁盘需预留约 17 GB），支持在线一键升级与缓存续跑。
+Windows 桌面工具，用户选择视频后自动执行日语语音识别、字词级时间轴对齐、翻译与 SRT 导出。翻译分本地与 API 两种模式：本地默认内置 Hy-MT3-7B Q4 模型配合 CUDA llama.cpp 运行时，自动下载部署、免费离线；API 模式走 OpenAI 兼容 Responses 接口。支持三种字幕输出（仅日文/仅译文/双语）、术语表、Netflix 规范排版、任务缓存续跑与在线一键升级。仅支持 Windows 10/11 且要求 NVIDIA 显卡 ≥8 GB 显存，不回退 CPU。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Windows 桌面工具，选定视频后自动完成日语语音识别（Qwen3-ASR
 
 ## 能力要点
 
-- 本地翻译默认路径：Hy-MT3-7B Q4 经自动部署的 CUDA llama-server 离线运行，无需手动配置
-- Qwen3-ASR 识别与 CTC 字词级时间轴对齐，三种字幕输出共用同一条日文时间轴
-- 支持 OpenAI 兼容 API 翻译（默认 OpenRouter，需 Responses 接口）与自定义术语表
-- 发布包双击启动，依赖与模型自动下载续传，支持在线一键升级
+- 本地翻译默认内置 Hy-MT3-7B Q4 + CUDA llama.cpp，自动下载部署
+- Qwen3-ASR 语音识别与 CTC 字词级时间轴对齐
+- API 翻译走 OpenAI 兼容 Responses 接口，支持术语表与并发调整
+- 识别/翻译缓存自动复用，支持在线一键升级与中断续传
 
 ## 适用场景
 
-- 为本机日语视频批量生成中文或双语 SRT 字幕
-- 离线环境下不依赖 API 完成识别与翻译
-- 需要字词级对齐时间轴或按 Netflix 规范排版字幕
+- 批量给日语视频生成中文字幕，不想手动打轴
+- 离线环境下给日语视频生成日文或双语字幕
+- 需要按 Netflix 规范排版的双语字幕导出
+- 已有 OpenRouter 等 API Key，追求整片上下文与人名消歧的翻译
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Windows 桌面工具，选定视频后自动完成日语语音识别（Qwen3-ASR
 ## 证据(README 行号)
 
 > L3: **为日语视频一键生成日文、中文或双语 SRT 字幕。** 在本机桌面窗口选好视频，自动完成日语识别、时间轴对齐、翻译（本地或 API）与字幕排版导出。
-> L7: > **适用环境**：Windows 10/11 + NVIDIA 显卡（≥ 8 GB 显存）。字幕默认保存到视频所在目录。
+> L49: |**本地翻译（默认 · 推荐新手）**|无（自动下载 CUDA 引擎与模型）|免费 · 离线运行|开箱即用、不想配 API|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `62febe1f58a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d250fd8a056e` · [字段定义](../../DATASET.md)*

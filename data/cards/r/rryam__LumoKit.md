@@ -1,10 +1,10 @@
 # rryam/LumoKit
 
-⭐ 130 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rryam/LumoKit) · 个人维护 · 中文 README
+⭐ 130 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rryam/LumoKit) · 个人维护
 
-**Swift 端上 RAG 管线库：文档解析→分块→向量索引→语义搜索**
+**Swift 端侧 RAG 库：文档解析入库与语义检索**
 
-面向 Apple 平台开发者的 Swift package，用 PicoDocs 解析 PDF/Markdown/HTML/文本，提供句子、段落、语义三种分块策略（可配置重叠与内容类型感知），再经 VecturaKit 完成向量存储与语义搜索，构成端到端 RAG 管线。嵌入器可插拔：内置默认外，支持 NLContextualEmbedder、OpenAI 兼容嵌入器与 MLXEmbedder 示例。基于 Swift 6.2+ 与 Swift 并发异步 API，要求 iOS 18.0+/macOS 15.0+，通过 Swift Package Manager 安装，MIT 许可。
+一个 Swift Package，用于在 iOS/macOS 设备端构建检索增强生成（RAG）工作流：通过 PicoDocs 解析 PDF/Markdown/HTML/文本，支持句子、段落与语义三种分块策略及可配置重叠，再经 VecturaKit 完成向量索引与语义搜索。提供异步 API 与索引重置、分块删除、按需重建等数据库管理能力，嵌入器可替换（NLContextualEmbedder、OpenAICompatibleEmbedder、MLXEmbedder 等）。要求 Swift 6.2+ 与 iOS 18+/macOS 15+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- PicoDocs 解析 PDF/Markdown/HTML/文本 + 三种分块策略（句子/段落/语义）
-- VecturaKit 向量存储与语义搜索，搜索结果带来源元数据
-- 嵌入器可插拔（NLContextual / OpenAI 兼容 / MLX 示例）
-- Swift 并发异步 API，支持按需重置、删除分块与重索引
+- PDF/Markdown/HTML/文本解析（PicoDocs）与向量索引、语义搜索（VecturaKit）端到端流水线
+- 三种分块策略，语义分块按散文/代码/Markdown/混合内容分别处理
+- 可替换嵌入器：NLContextualEmbedder、OpenAI 兼容嵌入器、MLX 嵌入器
+- 搜索结果可携带来源元数据（URL、位置、内容类型）
 
 ## 适用场景
 
-- 在 iOS/macOS 应用内构建本地可搜索知识库
-- 对文件夹内多种格式文档建立索引并语义检索
-- 为问答功能按内容类型选择分块策略保留上下文
+- 在 iOS/macOS 应用中为自有文档建本地知识库并语义搜索
+- 对代码仓库与 Markdown 文档按结构分块后检索
+- 文档删除后同步清理索引分块、维护向量库
 
 ## 场景标签
 
-`文档解析` `RAG` `语义搜索` · 领域:知识与检索
+`RAG` `文档解析` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `dda67e5d6294` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e35855bc9b47` · [字段定义](../../DATASET.md)*

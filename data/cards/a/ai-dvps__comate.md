@@ -2,9 +2,9 @@
 
 ⭐ 69 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/ai-dvps/comate) · [官网](https://ai-dvps.github.io/comate/) · 组织维护 · 中文 README
 
-**把 Claude Code 等 Agent 装进桌面的通用任务工作台**
+**把 Claude Code 等 Agent 装进桌面工作区的任务管理应用**
 
-Electron 桌面应用，将 Agent 会话、本地项目文件、浏览器辅助任务与操作审批组织到文件夹支撑的 Workspace 中：用户给出目标，Agent 执行多步工作并在受限操作前暂停等待审批。Agent 后端支持 Claude Code 与 OpenCode，Codex 为实验性（需环境变量开启）；运行需自带模型凭证或已登录的 Agent 账号，应用本身不含免费推理。内置技能管理器可安装/更新 Claude Code、Codex、OpenCode 的 Skills，支持接入 WeCom、飞书等企业工具。提供 macOS/Windows/Linux 安装包，Gitee 有国内镜像。
+Comate 是一个通用 Agent 任务桌面工作区（Electron 构建），面向研究、分析、写作、运营、项目管理和开发场景。它将 Agent、项目上下文、本地文件、浏览器操作与权限审批整合在文件夹式 Workspace 中，支持流式会话、多 Agent 活动跟踪、内置 skill-manager 通过对话管理 Skills 与 MCP 服务器，以及定时自动化任务。Agent 后端支持 Claude Code 与 OpenCode，Codex 为实验性开关；运行 Agent 需自备模型凭证，应用本身不含免费推理。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Electron 桌面应用，将 Agent 会话、本地项目文件、浏览器辅助�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Claude Code 与 OpenCode 为支持的后端，Codex 实验性可用
-- 文件夹支撑的 Workspace 管理多项目与任务上下文
-- 内置 skill-manager 通过对话安装/更新 Skills，支持 MCP 与定时自动化
-- 受限操作前的可见审批与企业工具（WeCom/飞书）集成
+- 支持 Claude Code 与 OpenCode 作为 Agent 后端（Codex 需实验性环境变量开启）
+- 文件夹式 Workspace 组织任务，内置 skill-manager 通过对话安装/更新 Skills
+- Agent 敏感操作需显式审批，支持 WeCom 与飞书企业集成
+- 提供 macOS/Windows/Linux 三平台安装包与 Gitee 国内镜像
 
 ## 适用场景
 
-- 让 Agent 在本地项目文件上完成研究、写作、开发等多步任务
-- 通过审批机制控制 Agent 的敏感操作与外部动作
-- 在一个桌面应用里管理多个项目的 Agent 会话与技能
+- 在一个桌面应用里管理多个项目的 Agent 任务
+- 让 Agent 生成财务分析报告并在关键步骤人工审批
+- 通过对话为 Claude Code/Codex/OpenCode 安装和管理 Skills
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: It brings your Agents, project context, files, browser work, and approvals into one desktop workspace. You can give 
+> L3: Comate is a general-purpose Agent task workspace for research, analysis, writing, operations, project management, an
 > L21: - **Bring the right Agent to each task.** Use Claude Code or OpenCode as supported backends. Codex support is exper
+> L43: Claude Code and OpenCode are supported Agent backends. Codex is experimental and subject to the production feature 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `dac35912f6cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ec9f0bcb0b0f` · [字段定义](../../DATASET.md)*

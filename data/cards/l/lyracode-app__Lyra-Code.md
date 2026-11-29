@@ -1,10 +1,10 @@
 # lyracode-app/Lyra-Code
 
-⭐ 61 · Kotlin · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 组织维护 · 中文 README
+⭐ 61 · Kotlin · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 个人维护 · 中文 README
 
-**Android 上的 AI 全栈开发环境：PRoot Linux + Termux + 编程 Agent**
+**在 Android 上运行 AI Agent 的全栈开发环境（PRoot/Termux）**
 
-Android 应用，内置 Agent 在应用管理的 PRoot Linux 环境或已有 Termux 中编辑项目、安装工具链、执行命令、构建测试与调试。支持 OpenAI 兼容、Anthropic、Gemini API；通过 Termux RunCommandService 调用外部 Termux。附带代码编辑器、文件管理、MCP 客户端/服务端、设备自动化（Shizuku/Root 可选）、Web 远程访问等。PRoot 非虚拟机、无 root；构建需 JDK 17 与 Android SDK，最低 Android 8.0。
+Lyra Code 将 Android 设备变为 AI 辅助的全栈开发环境：Agent 可在应用自管的 PRoot Linux 环境或既有 Termux 环境中编辑项目、安装工具链、执行命令、构建测试、启动服务与调试。支持 OpenAI 兼容、Anthropic、Gemini API，提供 Sora Editor 代码编辑、MCP 客户端/服务器、Web 访问、GUI 图形转发等配套工具。通过源码构建 APK（需 JDK 17 与 Android SDK），最低支持 Android 8.0。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Android 应用，内置 Agent 在应用管理的 PRoot Linux 环境或已有 Ter
 
 ## 能力要点
 
-- Agent 在 PRoot Linux 或 Termux 内执行编辑、构建、测试与调试
-- 支持 OpenAI 兼容/Anthropic/Gemini API 与 MCP 客户端/服务端
-- Sora 编辑器、双栏文件管理、离线 AI 图表与 SVG 预览
-- 设备自动化（Shizuku/无障碍/图像识别）与 Web 远程访问
+- Agent 通过 proot_command/run_command 在 Linux/Termux 中执行编码循环（搜索、编辑、diff、TODO 计划）
+- 两条本地执行路径：应用内 PRoot Linux 与 Termux RUN_COMMAND 集成
+- 设备交互：浮窗聊天结合 Shizuku Shell 与无障碍控制操作应用
+- 内置 HTTP/HTTPS 迷你服务器预览静态站点并查看请求/JS 错误日志
 
 ## 适用场景
 
-- 在手机上搭建并运行 Linux 全栈开发环境
-- 让 Agent 在本地环境完成代码编辑、构建与调试
-- 通过桌面浏览器远程操作手机上的会话与文件
+- 在手机上让 Agent 搭建工具链并完成构建、测试、调试
+- 复用已有 Termux 包与脚本让 Agent 代为执行命令
+- 在移动端调试带 GUI 的 Linux 项目
+- 通过桌面浏览器远程接入手机上的会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `70ca57843f53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6ec37ffdf338` · [字段定义](../../DATASET.md)*

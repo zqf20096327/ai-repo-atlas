@@ -2,9 +2,9 @@
 
 ⭐ 69 · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/dw-innovation/SPOT) · [官网](https://www.findthatspot.io) · 组织维护
 
-**自然语言检索 OpenStreetMap 地点的开源地理搜索工具**
+**用自然语言搜索 OpenStreetMap 数据的地理定位工具**
 
-SPOT 将用户的自然语言场景描述转换为对 OpenStreetMap 数据的结构化地理空间查询，无需编程或标签知识即可搜索地点并在交互式地图上展示结果。核心机制：微调的开放 LLM（Mistral、LLaMA3）解释场景描述，Elasticsearch 完成 OSM 标签的语义捆绑，再在本地 OSM 数据库上执行空间查询。由多个 Docker 化模块组成（Next.js + Leaflet 前端、NLP API、查询 API、训练脚本等），各模块可独立运行调试。采用 AGPLv3 许可证，由 Deutsche Welle 研究与协作项目维护。
+SPOT 将用户的自然语言地点描述转换为对 OpenStreetMap 数据的结构化地理空间查询，在交互式地图前端展示匹配结果，无需代码或 OSM 标签知识。架构由多个 Docker 模块组成：前端（Next.js + Leaflet）、NLP API（自然语言→YAML→OSM 标签，使用微调的 Mistral/LLaMA3）、基于 Elasticsearch 的标签检索、本地 OSM 数据库空间查询，以及训练数据生成与微调脚本。AGPLv3 许可，由 Deutsche Welle 项目维护。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SPOT 将用户的自然语言场景描述转换为对 OpenStreetMap 数据的结
 
 ## 能力要点
 
-- 自然语言 → 结构化地理空间搜索，无需标签知识
-- 微调开放 LLM（Mistral、LLaMA3）解释场景描述
-- 基于 Elasticsearch 的 OSM 标签语义捆绑
-- 多模块 Docker 化架构，模块可独立运行调试
+- 自然语言到结构化地理空间搜索的转换管线（NL→YAML→OSM 标签）
+- 微调的开源 LLM（Mistral、LLaMA3）解析场景描述
+- Elasticsearch 实现的 OSM 标签语义打包与短语映射
+- Docker Compose 编排的多模块架构，各模块可独立运行
 
 ## 适用场景
 
-- 用一句话描述场景，在地图上找到匹配的地点
-- 地理调查、新闻报道中的地点检索
-- 研究者基于其模块（训练脚本、数据生成器）复现或扩展
+- 用一句描述地点找到对应地图位置，无需懂 OSM 标签体系
+- 地图绘制者检查与补充 OSM 标签包（tag bundles）
+- 记者或研究者按自然语言条件检索地理空间数据
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`微调` `语义搜索` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L6: SPOT is an open-source tool that lets you search the world using natural language. It turns user queries into geospa
 > L14: - 🧠 Fine-tuned open LLMs (Mistral, LLaMA3) interpret scene descriptions
-> L15: - 🏷️ Semantic bundling of OSM tags using Elasticsearch
+> L69: |`central-nlp-api`|Converts NL → YAML → OSM tags|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `050f179984ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fb2447bee05e` · [字段定义](../../DATASET.md)*

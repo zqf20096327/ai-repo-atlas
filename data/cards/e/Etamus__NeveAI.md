@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
 
-**本地隐私优先的 AI 平台：离线运行 LLM 对话、生成图像/音乐/视频**
+**本地优先隐私 AI 生态平台：离线运行 LLM 与文档、语音、图像等工具**
 
-面向终端用户的本地 AI 生态平台：FastAPI 后端 + SvelteKit 5 前端，内嵌 llama.cpp 运行 GGUF 模型，支持 CUDA/Vulkan 硬件加速。功能包括流式聊天、多模态视觉（mmproj 自动检测）、基于 ChromaDB 的 RAG（混合 BM25+语义检索、OCR、本地 embeddings）、本地图像生成（Neve Image 系列）、音乐与视频生成、Pyodide 浏览器内 Python 执行、文档生成及 MCP v1.26 外部工具。通过 instalar.bat 安装（自动检测 GPU 并下载 llama.cpp 二进制），主要支持 Windows，Linux/macOS 需自行适配。
+NeveAI 是一个本地运行的 AI 编排生态，围绕 FastAPI 后端与 SvelteKit 5 界面构建，使用 llama.cpp 引擎运行 GGUF 模型并支持 CUDA/Vulkan 加速。功能覆盖流式对话、RAG 知识库（ChromaDB、BM25+语义检索、OCR）、本地语音模式（NeveDuplex）、本地图像生成与编辑、Python 代码执行（Pyodide）、文档工具输出 DOCX/XLSX/PPTX，以及 MCP 外部工具接入。安装器自动检测 GPU 并下载 llama.cpp 二进制；主要为 Windows 设计，Linux/macOS 需适配；许可证要求保留作者署名。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 内嵌 llama.cpp 运行 GGUF 模型，GPU 自动检测（CUDA/HIP/Vulkan/CPU）
-- RAG：ChromaDB 向量库 + BM25/语义混合检索 + OCR + 本地 embeddings
-- 本地图像/音乐/视频生成（Neve Image、Neve-Step、Neve Video）
-- MCP v1.26 外部工具与 Pyodide 浏览器内 Python 执行
+- llama.cpp 引擎本地运行 GGUF 模型，支持 CUDA/Vulkan 硬件加速
+- RAG 知识库：ChromaDB 向量检索 + BM25 混合搜索 + RapidOCR
+- 本地语音模式 NeveDuplex 与本地图像生成（Neve Image 2/2.8）
+- MCP v1.26 外部工具接入与 Pyodide 浏览器内 Python 执行
 
 ## 适用场景
 
-- 在本地离线与 LLM 对话、处理文档与知识库问答
-- 不依赖外部 API 生成图像、音乐与视频
-- 通过 MCP 接入外部工具扩展 AI 能力
+- 在本地离线与 LLM 对话并处理文档
+- 构建本地知识库做 PDF/扫描件问答
+- 本地生成和编辑图像、音乐与视频
+- 通过 MCP 接入外部工具扩展能力
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `视频生成` `文档问答` · 领域:对话与助手
+`RAG` `文档问答` `图像生成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **NeveAI** é um ecossistema local de orquestração de IA privacy-first, desenvolvido para oferecer uma experiência de
-> L145: - **Geração e edição de imagens local** com Neve Image 1.5 (estilos e resoluções selecionáveis), Neve Image 2 (Com
+> L16: |Inferência local|llama.cpp (binários baixados pelo instalador)|
+> L148: - **Geração e edição de imagens local** com Neve Image 2 (ComfyUI isolado em 8 passos) e Neve Image 2.8 (maior qua
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `09943d205125` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ee061b0f2cc4` · [字段定义](../../DATASET.md)*

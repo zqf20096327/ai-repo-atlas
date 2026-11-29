@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/grymmjack/pixelmon) · 个人维护
 
-**面向游戏开发者的像素画精灵生成 CLI（SDXL + Pixel Art XL）**
+**游戏开发者一条命令生成像素画 sprite 的 CLI**
 
-构建在本地 ComfyUI + SDXL + Pixel Art XL LoRA 之上的命令行工具：输入文本提示生成调色板锁定的像素画精灵，支持 55 种内置调色板、13 种抖动、38 种风格、img2img/ControlNet 编辑、透明抠图（BiRefNet）、Hunyuan3D 2 生成 3D 模型、批处理与多 GPU 渲染农场，另带浏览器 GUI 与 65 个出厂预设。安装脚本自动检测 NVIDIA CUDA / AMD ROCm / Apple MPS / CPU 并配置环境。限制：CPU 路径速度很慢，动画功能为实验性。
+基于本地 ComfyUI 服务器的命令行像素画 sprite 生成工具：输入文本提示词，输出真降采样、调色板锁定的 PNG sprite。内部组合 SDXL 与 Pixel Art XL LoRA，内置 56 个调色板、38 种风格引导、13 种抖动算法，支持透明 sprite、无缝贴图、sprite 动画循环、3D 网格生成与 JPEG 修复放大。安装脚本自动检测 GPU 厂商（NVIDIA/AMD/CPU）并配置对应 PyTorch；另提供浏览器 GUI、批量清单与多 GPU 渲染农场。
 
 ## 筛选速览
 
@@ -14,24 +14,23 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SDXL + Pixel Art XL LoRA 生成真降采样、调色板锁定的像素精灵
-- 55 种调色板（PICO-8/NES/EGA/C64 等）+ 13 种抖动 + 38 种风格
-- img2img / IPAdapter 图像引导 / ControlNet 转像素画 / BiRefNet 抠图
-- 多 GPU 渲染农场与 --server 远程提交渲染
-- 附带浏览器 GUI（pixelmon-gui）与 65 个出厂预设
+- 一条命令从文本提示生成调色板锁定的像素 sprite
+- GPU 厂商自动检测：NVIDIA CUDA / AMD ROCm / CPU
+- 56 个调色板、38 种风格、13 种抖动与 sprite 动画循环
+- 批量清单与多 GPU 渲染农场，另带浏览器 GUI
 
 ## 适用场景
 
-- 为我的游戏批量生成整套像素画精灵/贴图
-- 把已有图片转成像素风并保持参考构图
-- 用特定复古硬件调色板（Game Boy/EGA/C64）生成素材
-- 在多台 GPU 机器上分布式渲染素材清单
+- 为独立游戏批量生成角色 sprite 与动画循环
+- 生成可平铺的 3D 模型材质贴图
+- 把旧游戏 sprite 按原尺寸重制
+- 将普通图片或 JPEG 修复为干净的像素画
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: Generate game-ready pixel-art sprites from a text prompt with **one command**,
-> L112: A thin, friendly CLI (`pixelmon`) over a local **ComfyUI** server, plus a custom
+> L128: A thin, friendly CLI (`pixelmon`) over a local **ComfyUI** server, plus a custom
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `a1132651f7eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aa8940ec0c0f` · [字段定义](../../DATASET.md)*

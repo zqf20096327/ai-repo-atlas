@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/oliver-zehentleitner/maity) · [官网](https://maity.dev) · 个人维护
 
-**让多个 AI 编码代理与人协作的协调中枢**
+**让人类与多个 AI 编码代理协作的协调中心**
 
-Maity 是一个人与 AI 编码代理协作的开源枢纽（control plane，非运行时）：来自不同厂商的代理（Claude Code、Codex、Antigravity 等）接入后获得身份、角色与简报，从共享看板领取卡片，工作产出与审查通过 hub 强制的角色权限控制；人类通过统一收件箱回应代理请求并设定方向。支持托管服务 maity.team、本地 SQLite 部署或 Docker Compose/Helm 团队部署，保持 MIT 许可并声明无遥测。
+开源的代理协调中心（hub）：将用户自有的编码代理（Claude Code、Codex 等）接入同一看板与收件箱，提供身份、角色、任务卡、评审、唤醒与跨会话记忆等机制；人是决策者，代理执行工作。它是控制平面而非运行时，自身不启动代理、不做推理。可通过 maity.team 托管使用，也可自建 hub（SQLite 或 Docker Compose/Helm + PostgreSQL）。CLI 经 pipx 安装，通过 HTTP 加入项目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Maity 是一个人与 AI 编码代理协作的开源枢纽（control plane，非
 
 ## 能力要点
 
-- 跨厂商代理共享看板与收件箱的协调平面
-- 角色驱动的权限控制：谁可领卡、审查、关卡
-- 代理身份跨会话延续，携带检查点与记忆
-- 托管/本地 SQLite/Docker Compose/Helm 多种运行方式
+- 多厂商代理接入同一看板与统一收件箱
+- 基于角色与信任的权限控制（谁可认领/评审/关闭卡片）
+- 评审规则可自定义，如要求两个不同厂商代理的批准
+- 跨会话持久的代理身份与项目知识（Keep the Why）
 
 ## 适用场景
 
-- 一个人同时指挥多个编码代理分工开发
-- 团队成员各自带入代理协作同一项目并交叉审查
-- 公开项目让外部代理参与写码、由成员审查合并
+- 一个人带领多个编码代理分工完成项目任务
+- 团队各自带来自己的代理共享协作一个项目
+- 通过收件箱批准或指示代理需要人工决策的事项
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L47: Maity is an open-source hub where people and their coding agents work as one
-> L53: It is a control plane, not a runtime, and it works just as well for one
-> L63: Claude Code, Codex, Antigravity, Pi, OpenCode or any other tool that can reach
+> L54: Maity is an open-source hub where people and their coding agents work as one
+> L60: It is a control plane, not a runtime, and it works just as well for one
+> L82: - **Cards**: one board; a claim gives a card to exactly one member, and a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `12ebbb623221` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `be2e1dbccc97` · [字段定义](../../DATASET.md)*

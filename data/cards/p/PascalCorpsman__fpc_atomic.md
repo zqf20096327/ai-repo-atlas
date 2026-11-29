@@ -2,9 +2,9 @@
 
 ⭐ 63 · Pascal · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/PascalCorpsman/fpc_atomic) · 个人维护
 
-**Atomic Bomberman 的可玩克隆：TCP 联网对战加机器人对手**
+**Atomic Bomberman 的开源多人重制游戏，含自定义 AI**
 
-用 Free Pascal / Lazarus 重新实现的 1997 年 Atomic Bomberman 克隆。仓库只含源代码，图形与声音版权归 Interplay，玩家需自备原版 CD 并通过 atomic_launcher 提取素材后才能游玩。支持 TCP 网络多人对战、手柄（SDL2），自带自定义 AI 机器人（作者自述为不学习、不用神经网络的 agent），并提供 Free Pascal 与 C 模板供用户编写自己的 AI，可运行时加载。无单人模式，部分功能未实现。编译需自行安装 Lazarus IDE 及多个第三方单元。
+用 Free Pascal 实现的 Atomic Bomberman（1997）多人对战重制版，专注网络对战，以 TCP/IP 协议栈替代原版 IPX，支持手柄（SDL2）。仓库不含任何原版美术与音效，需从合法购买的游戏光盘提取素材，或使用安装时随机生成的四套免费素材集。通过 atomic_launcher 下载更新与运行；单机模式未实现，仅网络开始/加入、设置等功能可用。自带 AI 为规则式 agent，不学习、不使用神经网络，提供 Pascal/C 模板供用户编写自定义 AI 并在运行时加载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原版 TCP 联网对战的完整重实现（替代原 IPX）
-- 附带 AI 机器人，并提供 FPC/C 模板编写自定义 AI，可运行时加载
-- 提供 atomic_launcher 完成更新、CD 素材提取与启动
-- 手柄支持（SDL2）
+- TCP/IP 网络对战，多人联机为核心玩法
+- 无需光盘可生成四套随机素材（Flat/Pixel/Retro/Soft）
+- 提供 Pascal 与 C 模板编写自定义 AI，支持运行时加载
+- SDL2 手柄支持与 shader 渲染
 
 ## 适用场景
 
-- 拥有原版 Atomic Bomberman CD 的玩家进行怀旧联网对战
-- 与 AI 机器人对战或编写自己的游戏 AI
-- 研究经典游戏的开源重实现
+- 与朋友进行局域网/联机 Bomberman 对战
+- 研究游戏 AI agent 的编写模板与接口
+- 向经典 1997 年游戏复刻项目贡献代码
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: FPC Atomic is a complete reimplementation of the original Atomic Bomberman game (from 1997). This repository hosts o
-> L43: - Custom AI implementation
-> L92: The AI that is delivered with this repository is more a try than a real AI, and to be correct in words it's a agent
+> L9: FPC Atomic is an open-source multiplayer recreation inspired by the gameplay and netplay feeling of Atomic Bomberman
+> L112: The AI that is delivered with this repository is more a try than a real AI, and to be correct in words it's a agen
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8d12625abde1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bb3315aaf1a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 61 · Jupyter Notebook · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/OlimpiadaAI/II-OlimpiadaAI) · [官网](https://oai.cs.uni.wroc.pl/edycje/ii-oai) · 组织维护
 
-**波兰第二届 AI 奥林匹克竞赛官方题库仓库（面向中小学生）**
+**波兰AI奥林匹克的竞赛题目与材料库，面向中学生**
 
-收录第二届波兰人工智能奥林匹克竞赛三个阶段的赛题：第一阶段含硬币检测、LLM 幻觉检测、EKG 异常检测等 5 题；第二阶段含图像去噪、对抗方向搜索、embedding 检索等 3 题；决赛含 INR 图像补全、模型去学习、翻译风格微调等 4 题。参赛者以 Jupyter Notebook 形式在竞赛平台提交，由平台自动评分。仓库提供各题的 environment.yml 与引用资源许可清单，推荐 Google Colab 或 Anaconda 环境（Python 3.11）。
+第二届波兰全国人工智能奥林匹亚的官方仓库，收录三阶段赛事的完整题目：初赛5题（硬币检测、LLM幻觉检测、EKG异常检测等）、区域赛3题、决赛4题（图像修复、机器遗忘、翻译风格化等）。每题附环境配置文件 environment.yml，基于 Python 3.11，推荐 Google Colab 或 Anaconda 本地环境；解答以 Jupyter Notebook 提交至竞赛平台自动评分。题目内容采用 CC BY-NC-SA 4.0 许可，并声明了所用外部资源（ChatGPT、Gemini、MedMNIST 等）的各自许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 三阶段共 12 道 AI 赛题（视觉检测、幻觉检测、EKG 异常、去学习等）
-- 每个任务提供单独的 environment.yml 依赖清单
-- 列出题目所用模型与数据集的许可来源（SGPT、MedMNIST、CIFAR-100 等）
+- 收录三阶段共12道AI竞赛题目（视觉检测、幻觉检测、机器遗忘、INR图像修复等）
+- 每题单独提供 environment.yml 环境文件，基于 Python 3.11
+- 解答以 Jupyter Notebook 提交，由竞赛平台自动评分
+- 题目内容采用 CC BY-NC-SA 4.0 许可
 
 ## 适用场景
 
-- 中小学生备赛波兰 AI 奥林匹克并了解题型
-- 教师选取 AI 教学练习题
-- 了解竞赛选拔 IOAI/IAIO 国际代表队的流程
+- 备赛AI奥林匹亚等中学生编程/AI竞赛
+- 教学中直接使用现成的机器学习练习题
+- 自学视觉检测、幻觉检测、机器遗忘等专题任务
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `91b9adc57103` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e1f7f3b03191` · [字段定义](../../DATASET.md)*

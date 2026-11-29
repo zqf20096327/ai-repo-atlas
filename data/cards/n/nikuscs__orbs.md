@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/nikuscs/orbs) · 个人维护
 
-**自托管多机器人 AI 群聊：多模型机器人共用聊天室**
+**在个人 Mac 上运行持久 bot 守护进程，多设备对话**
 
-可自托管的多人多机器人聊天应用：房间内可放置多个机器人，各自绑定不同模型；@提及唤醒指定机器人，未提及时由 Jev（TypeSafe）评分决定谁回复。本机守护进程通过 Pi（pi --mode rpc，不随附）执行每轮对话，机器人可运行读写、bash 等工具。部署支持 Cloudflare（Workers/D1/R2/Durable Objects）或单个本地 Bun 进程（SQLite），自称是 Grok Bot、Muse 和 Dots 的开源替代。需自行准备 Bun 1.4.2 与 Pi 运行时，机器人工具非沙箱执行。
+Orbs 在用户自己的 Mac 上运行守护进程，每个 bot 是一个持久的 Pi agent，拥有独立会话、工具、技能和记忆，关闭应用后继续运行。设备通过配对码经本地网络或 Tailscale 连接，无账号、无中间云服务。功能包括 bot 互相通信（最多三层）、可配置权限模式、API key 加密存储与本地代理替换、定时任务、artifacts 页面与备份命令。提供 macOS 应用（Apple silicon）、iOS 应用（TestFlight/EAS）和 Web 界面；工具以用户身份在本机运行，README 提示非沙箱环境。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 房间内多机器人共存，各自可绑定不同模型（经 Pi 接入）
-- Jev（TypeSafe）在无提及时评分选择回复者
-- Cloudflare（Workers/D1/R2/DO）与本地单 Bun 进程两种托管方式
-- 守护进程在本机以 RPC 模式驱动 Pi，机器人可执行工具
+- 每个 bot 为持久 Pi agent，会话跨重启保留并自动恢复进行中的工作
+- bot 可互相通信，最深三层，并可启动前台/后台子 agent
+- 四种权限模式（read-only/ask/auto/full）与本地代理替换真实 API key 的密钥机制
+- macOS 应用、iOS 应用与 Web 三种客户端，经 QR 配对连接守护进程
 
 ## 适用场景
 
-- 我想自建一个多个 AI 机器人同室群聊的应用
-- 给不同机器人配不同模型，在同一个房间里对比或协作
-- 在本地或 Cloudflare 上自托管，不经第三方托管聊天数据
+- 在自己的 Mac 上运行常驻 AI bot，从手机或浏览器随时对话
+- 让多个 bot 互相传递消息协作完成任务
+- 定时让 bot 自动运行并查看结果
+- 为 bot 配置技能与 MCP 服务器执行本机操作
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > Multi-bot chat you run yourself. Jev picks who answers, and a daemon on your machine runs each turn through Pi.
-> L7: An open-source, self-hosted alternative to Grok Bot, Muse and Dots: an AI group chat where several bots share one ro
+> L3: > Your own bots, on your own Mac. Chat with them from the web, your iPhone or the desktop app.
+> L5: Orbs runs a small daemon on your computer. Each bot is a persistent Pi agent with its own conversation, tools, skill
+> L14: - 🔌 **Any model Pi can reach.** Log in to OpenAI Codex, Claude, Grok and other providers from Settings, or reuse th
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cd342c8dbee3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f2fac358ec00` · [字段定义](../../DATASET.md)*

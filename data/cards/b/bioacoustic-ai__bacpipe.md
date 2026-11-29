@@ -2,9 +2,9 @@
 
 ⭐ 81 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/bioacoustic-ai/bacpipe) · [官网](bacpipe.siriusly.me) · 组织维护
 
-**生物声学深度学习管线：批量生成音频嵌入并评估**
+**给生物声学研究者一键运行深度学习模型生成嵌入与预测**
 
-面向生物声学研究者的 Python 管线：读取音频数据集，调用约 28 个生物声学深度学习模型（BirdNET、BEATs、Perch、BatDetect2 等）批量生成嵌入与分类预测，再用 PCA/UMAP/t-SNE 等降维，并通过 probing 与聚类任务评估结果；附带基于 panel 的交互式 dashboard 可视化。通过 config.yaml 配置，支持 annotations.csv 标注文件，提供 6 个 Jupyter 示例笔记本。支持 Python 3.11/3.12，Windows 上部分 TensorFlow 模型仅限 3.11。
+bacpipe 是一个生物声学深度学习流水线：输入音频数据集，运行 20 余种预训练模型生成 embeddings 与分类器预测，并用 probing、聚类、基准测试进行评估，结果按标准化目录结构保存。内置基于 panel 的交互式仪表盘，可按模型、标注标签或聚类标签着色可视化嵌入，支持 2D/3D 展示与噪声过滤。提供三种使用方式：pip 安装、Python 源码运行，以及免安装 Python 的独立应用包（Windows/macOS/Linux，仅 CPU，约 4 GB，首次使用模型时需联网下载 checkpoint）。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 约 28 个生物声学模型的统一推理与嵌入生成
-- probing/聚类下游评估与标准化结果目录
-- 基于 panel 的 dashboard 交互式嵌入可视化
-- 支持 annotations.csv 标注读取与自定义模型接入
+- 支持 20 余种生物声学模型（AudioMAE、BirdNET、Perch、BEATs、蝙蝠/鲸类/昆虫模型等）并给出采样率与嵌入维度对照表
+- 嵌入生成、降维（PCA/t-SNE/UMAP）、probing 与聚类评估一体化流水线
+- 内置交互式仪表盘，支持按文件元数据、annotations.csv 标注或聚类标签着色
+- 提供免 Python 的独立应用包，解压即可在浏览器中配置运行
 
 ## 适用场景
 
-- 对野外录音批量生成多模型嵌入并比较
-- 用聚类或 probing 评估模型在自定义数据集上的表现
-- 在 dashboard 中按物种/聚类标签探索嵌入分布
+- 用自己的音频数据批量生成多个模型的 embeddings 并对比
+- 已有 annotations.csv 标注时做物种/叫声分类评估与基准测试
+- 通过仪表盘探索录音数据的聚类结构
+- 接入自定义模型与现有模型做对比评估
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L19: **bacpipe** makes using deep learning models for bioacoustics easy!
-> L20: Using **bacpipe** you can generate embeddings and classifier predictions and evaluate them using probing, clusterin
-> L58: **bacpipe** requires a dataset of audio files, runs them through a series of models, and generates embeddings. Thes
+> L21: **bacpipe** makes using deep learning models for bioacoustics easy!
+> L22: Using **bacpipe** you can generate embeddings and classifier predictions and evaluate them using probing, clusterin
+> L81: **bacpipe** requires a dataset of audio files, runs them through a series of models, and generates embeddings. Thes
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c2a3e8ae138a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fec09b376787` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 71 · 推送 2026-10-26 · [GitHub](https://github.com/PokerBotAI/awesome-poker-ai) · 组织维护
 
-**AI 扑克资源策展清单：论文、开源工具、求解器与评测**
+**面向扑克 AI 研究者与开发者的资源清单**
 
-由 PokerBotAI 维护的策展清单，收录 AI 扑克研究论文（DeepStack、Libratus、Pluribus、ReBeL、PokerGPT、SpinGPT 等）、开源框架（OpenSpiel、RLCard、PokerRL 等）、手牌评估器、开源与商业 GTO 求解器、训练平台、AI 机器人、LLM 扑克项目及评测基准，并附 2025-2026 年 LLM 对扑克赛事与能力分析的记述。面向扑克 AI 研究者与开发者检索资源使用，许可为 CC0。
+按类别组织的扑克 AI 资源清单，收录研究论文（DeepStack、Libratus、Pluribus、AlphaHoldem、PokerGPT 等）、开源框架与求解器、手牌评估器、商业求解器与训练平台、AI 扑克机器人、LLM 扑克项目、基准评测及教程，标注更新至 2026 年。以链接列表形式维护，含 LLM 与专业 CFR 类 AI 在扑克上的对比分析；仓库以 CC0 许可发布。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录里程碑论文（DeepStack/Libratus/Pluribus/ReBeL）及 2020 后研究
-- 覆盖开源框架、手牌评估器、开源/商业求解器与训练平台的分类目录
-- 收录 LLM 扑克项目与含模型战绩排行的评测基准（poker-eval）
+- 收录 2017-2025 年扑克 AI 里程碑论文及开源代码链接
+- 整理开源框架（OpenSpiel、RLCard、PokerRL、PokerKit）与手牌评估器
+- 汇总商业求解器、训练平台与 AI 扑克机器人平台信息
+- 提供 LLM 扑克基准与排行榜数据
 
 ## 适用场景
 
-- 查找不完美信息博弈与扑克 AI 的研究论文脉络
-- 对比选型开源扑克引擎、手牌评估器与 GTO 求解器
-- 了解通用 LLM 在扑克任务上的表现与已知局限
+- 查找扑克 AI 研究论文与对应开源实现
+- 为纸牌游戏强化学习研究挑选框架与环境
+- 调研 LLM 在不完全信息博弈中的表现
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: > A curated list of AI poker research, open-source tools, solvers, and educational resources. Updated for 2026.
-> L9: ## Research Papers
+> L7: ## Contents
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `35c655e7e3c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cb50a7f14c1b` · [字段定义](../../DATASET.md)*

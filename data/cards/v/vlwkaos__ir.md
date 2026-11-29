@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vlwkaos/ir) · 个人维护 · 中文 README
 
-**本地 Markdown 知识库语义搜索引擎，支持 CJK 分词**
+**本地 Markdown 知识库跨语言混合搜索引擎，支持 CJK**
 
-用 Rust 编写的本地检索工具：对 Markdown 目录建立 BM25 + 向量 + 重排序三层检索管线，每个 collection 一个 SQLite 文件，常驻 daemon 保持模型常热并缓存全部输出，向量/重排模型首次使用时自动从 HuggingFace 下载。面向个人知识库用户，提供 CLI 与 MCP server（可接入 Claude Desktop/Code），内置 lindera 形态学分词器支持韩/日/中文 BM25。BM25 模式无需模型；LLM 查询扩展默认关闭。0.17 的图扩展与 HNSW 为实验特性标注。
+面向本地 Markdown 知识库的检索工具：BM25、向量检索与 LLM 重排三级流水线，按置信度逐级触发，多数查询不经过 LLM。常驻 daemon 保持模型常驻内存，LLM 输出缓存于每集合一个 SQLite 文件。支持英文提问匹配韩/中/日文档，CJK BM25 通过可选预处理器实现形态学分词。安装经 Homebrew 或 cargo，向量模式首次使用时从 HuggingFace 下载模型。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三层检索管线：BM25+文档图扩展、HNSW 向量+混合融合、0.6B 重排器
-- 纯本地运行，单 SQLite 文件/collection，daemon 常热模型并缓存 LLM 输出
-- CJK 形态学分词（lindera ko/ja/zh），无分词时韩文 BM25 接近 0
-- 提供 MCP server（stdio 与 HTTP 模式）与可复现基准测试工具
+- 三级检索流水线：BM25→混合融合→0.6B 重排，逐级触发
+- 跨语言查询：英文问题命中韩/中/日文档，混合或向量模式
+- CJK 形态学分词预处理器（lindera+jieba，可自定义可执行程序）
+- MCP 接口与源代码辅助证据索引（code domain）
 
 ## 适用场景
 
-- 本地 Markdown 笔记库的混合语义检索
-- 通过 MCP 让 Claude Desktop/Code 检索我的知识库
-- 中韩日文知识库的 BM25/向量检索
+- 本地笔记库（如 Obsidian vault）的全文与语义混合检索
+- 中英/韩英混排知识库的跨语言问答检索
+- 为 agent 或 RAG 流程提供 MCP 检索工具
+- 笔记关联源代码时按代码证据提升相关笔记排名
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: Local semantic search for markdown knowledge bases. BM25 + vector + LLM reranking, entirely on your machine — one S
-> L31:  ir 0.18 three-tier retrieval pipeline: Tier 0 BM25 + doc-graph expansion, Tier 1 HNSW ANN + hybrid fusion, Tier 2 
-> L72: |Qwen3-Reranker 0.6B|reranking (optional)|
+> L10: Local search for markdown knowledge bases, in any mix of languages. BM25 + vector + LLM reranking, entirely on your
+> L40:  Search pipeline: tier 0 BM25, tier 1 BM25 and vector in parallel with per-query fusion, tier 2 rerank
+> L245: MCP: `aux: ["all"]`. Code results have `"kind": "code"`; `-f` filters apply to documents only.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e5ad5eea1213` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `cbd86b2f7fb2` · [字段定义](../../DATASET.md)*

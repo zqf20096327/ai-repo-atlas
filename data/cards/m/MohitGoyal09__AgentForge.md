@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MohitGoyal09/AgentForge) · [官网](https://pypi.org/project/agentforge-harness/) · 个人维护
 
-**面向学习者的终端 AI 编码 agent 框架，研究 agent 循环与安全机制**
+**给 AI harness 工程学习者的终端编码 agent 教学框架**
 
-Python 编写的终端 AI coding-agent harness，定位为学习现代编码 agent 结构的实验场。围绕 agent 循环、schema 优先的工具注册表、MCP 工具接入、子代理委托、上下文压缩、持久化快照与事件日志等核心机制组织代码。安全层面提供密钥脱敏（默认开启）、输出清洗、提示注入边界标记与六种审批模式。支持 OpenRouter、OpenAI、Anthropic 及自定义 OpenAI 兼容模型提供商。通过 PyPI 安装，带 Rich 终端 UI；文档明言脱敏层非沙箱，注入防护非完整策略引擎。
+用 Python 编写的终端编码 agent harness，围绕 agent loop、工具注册、上下文管理、审批与安全、hooks、MCP、子代理、持久化等 harness 核心关注点组织，用于学习现代编码 agent 的结构。提供 Rich 终端 UI、快照/检查点/事件日志、会话导出与恢复、plan/build 模式。v1 重点在打包、文档、工具可靠性与安全基线；Skills v2、确定性回放、本地评测等为后续计划。支持 OpenRouter、OpenAI、Anthropic 及自定义 OpenAI 兼容提供商。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 编写的终端 AI coding-agent harness，定位为学习现代编码 age
 
 ## 能力要点
 
-- Hybrid ReAct/function-calling agent 循环，含流式输出与类型化工具调用
-- 默认开启的集中式密钥脱敏与提示注入边界标记（untrusted_content 包裹）
-- 六种审批模式（on-request/on-failure/auto/auto-edit/never/yolo）
-- 快照、事件日志、检查点、JSON/HTML/markdown 会话导出与 resume/restore
+- 混合 ReAct/function-calling 的 agent loop，带流式输出与类型化工具调用
+- 安全层：secret 脱敏、输出卫生、提示注入边界、6 种审批模式
+- MCP 外部工具接入与只读子代理的有界委托
+- 会话快照、检查点、事件日志与 JSON/HTML/markdown 导出
 
 ## 适用场景
 
-- 学习编码 agent 的 harness 工程结构（循环、工具、上下文、安全）
-- 在终端中运行带审批门与脱敏的 AI 编码助手
-- 通过 MCP 接入外部工具服务器进行实验
-- 用子代理做有边界的只读任务委托
+- 学习编码 agent 的 loop、工具注册与上下文组装机制
+- 为终端编码 agent 配置审批策略与密钥脱敏
+- 通过 MCP 服务器为 agent 扩展外部工具
+- 用 hooks 观察和响应 agent 生命周期事件
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Python 编写的终端 AI coding-agent harness，定位为学习现代编码 age
 
 ## 证据(README 行号)
 
-> L10: AgentForge is a terminal-based AI coding-agent harness built in Python for learning how modern coding agents are st
-> L34: The project currently supports OpenRouter, OpenAI, Anthropic, and custom OpenAI-compatible model providers, plus st
-> L38: This repository is intended as a learning lab for AI harness engineering.
+> L15: AgentForge is a terminal-based AI coding-agent harness built in Python for learning how modern coding agents are st
+> L39: The project currently supports OpenRouter, OpenAI, Anthropic, and custom OpenAI-compatible model providers, plus st
+> L43: This repository is intended as a learning lab for AI harness engineering.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e9e40410a85c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `75964dedf712` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · 推送 2026-11-24 · [GitHub](https://github.com/ankitjha67/JARVIS) · 个人维护
 
-**Windows 个人 AI 桌面助手：语音控制 + 164 工具操作电脑**
+**Windows 桌面个人 AI 助手：语音控制、231 工具、8 家 LLM**
 
-运行在 Windows 本机的全栈个人 AI 助手：将请求路由到本地或云端 LLM，通过 164 个工具执行桌面/文件/浏览器/邮件/智能家居等操作，并以 React 构建的 HUD 展示。安全机制包括四级风险分层（T0-T3）、不可信内容污染追踪、执行后结果校验、可撤销操作栈与一键终止快捷键。快速路径模式匹配让简单指令不经 LLM 直接执行；首次安装有 6 步引导向导，助手名称与唤醒词可自定义。
+全栈个人 AI 助手，运行于本机（Windows 10/11，macOS beta），将请求路由到本地或云端 LLM，通过 231 个经审计的工具（64 个模块）操作电脑，以 React 19 HUD 展示。支持唤醒词、语音识别（faster-whisper 兜底）、隐私模式（仅本地/混合/云端）、模型阶梯自动升级、四级风险审批（T0-T3）与 Kill switch。技术栈 Python 3.12 + React 19 + Kotlin（安卓伴侣应用），MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 164 个工具覆盖桌面控制、文件、浏览器、邮件、智能家居等 46 个模块
-- 8 个 LLM 提供商接入，支持本地（LM Studio/Ollama）与云端，含隐私模式
-- 工具按 T0-T3 风险分级，修改类操作需用户批准，附审计日志与撤销栈
-- 简单指令经 fast-path 模式匹配直接执行，不调用 LLM
+- 231 个工具覆盖桌面控制、文件、浏览器、邮件、智能家居等 64 个模块
+- 8 家 LLM 提供商支持，含 LM Studio/Ollama 本地运行，健康度自动回退
+- 四级风险分层（T0-T3）审批机制与不信任内容污点追踪
+- 简单命令经 fast-path 模式匹配执行，不调用 LLM
 
 ## 适用场景
 
-- 用语音或键盘让助手代为操作 Windows 应用、文件与浏览器
-- 本地 LLM 隐私模式下在个人电脑上运行 AI 助手
-- 让助手批量处理文档格式转换、邮件读取与定时任务
-- 通过 Android 伴侣应用远程向桌面助手发送指令
+- 用语音/对话让 AI 代为操作电脑（开应用、管文件、发邮件）
+- 本地 LLM 隐私模式下做离线桌面助手
+- 通过 Home Assistant 集成控制智能家居设备
+- 安卓手机上通过伴侣应用远程发送指令
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5:  Personal AI Desktop Assistant for Windows
-> L14: JARVIS is a full-stack personal AI assistant that runs entirely on your Windows machine. It routes requests to loca
-> L35: - **8 LLM providers** out of the box: LM Studio, Ollama, NVIDIA NIM, Anthropic, OpenAI, Google Gemini, OpenRouter, 
+> L14: JARVIS is a full-stack personal AI assistant that runs entirely on your own machine: Windows 10/11, and Apple Silic
+> L40: - **8 LLM providers** out of the box: LM Studio, Ollama, NVIDIA NIM, Anthropic, OpenAI, Google Gemini, OpenRouter, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `4de14c6a5906` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e09163a88585` · [字段定义](../../DATASET.md)*

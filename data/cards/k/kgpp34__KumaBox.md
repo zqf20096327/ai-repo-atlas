@@ -2,9 +2,9 @@
 
 ⭐ 65 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
 
-**面向 AI agent 与不可信负载的 KVM microVM 沙箱运行时**
+**面向 AI agent 与不可信负载的 microVM 沙箱运行时**
 
-Go 编写的单机 microVM 沙箱运行时：将摘要固定的 OCI 镜像转为 EROFS 只读层加私有写时复制磁盘，每个沙箱由独立 Cloud Hypervisor 进程承载 KVM 隔离的 guest 内核、独立网络命名空间与 TAP/CNI 网络。提供 vsock exec（无需 SSH）、运行态快照/克隆/迁移、CPU 与内存策略、virtio-fs 共享、端口转发等能力，SQLite 记录状态。供 agent 框架、评测 harness、CI 驱动任意命令运行；需 Linux amd64/arm64、/dev/kvm 与 root，当前处于 0.x 系列，E2B 协议适配器仍为实验性。
+在 Linux KVM 隔离的 microVM 中运行 agent 负载，底层使用 Cloud Hypervisor。通过 CLI 与带认证的 HTTP API 管理镜像（支持 OCI/Docker 归档导入）、沙箱生命周期、guest 命令执行、文件传输、TAP/eBPF 网络、快照克隆与恢复。架构上由常驻守护进程管理 SQLite 元数据与 VMM 进程，每个沙箱有独立内核与 vsock 通信的 guest agent。要求 Linux、/dev/kvm 与 root 权限；README 提供 CLI 与 API 层面的延迟基准数据，注明测试环境与配置。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ Go 编写的单机 microVM 沙箱运行时：将摘要固定的 OCI 镜像转为
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每任务一个 KVM microVM：独立内核、磁盘与网络命名空间
-- OCI 镜像进、microVM 出，一条命令从镜像到运行沙箱
-- 运行态快照为一级对象：保存/恢复/休眠/克隆/导入导出
-- vsock exec 免 SSH 执行、分离进程管理与端口转发
+- microVM 级隔离运行 agent/不可信负载，基于 KVM 与 Cloud Hypervisor
+- CLI + 认证 HTTP API，提供 Python/TypeScript SDK 及实验性 E2B 适配器
+- 快照保存/恢复/克隆与 golden 模板热池（KumaBoxd）
+- 镜像支持 OCI 布局与 Docker 归档导入，eBPF/CNI/网桥多种网络后端
 
 ## 适用场景
 
-- 让编码 agent 在硬件级隔离沙箱中执行代码与安装依赖
-- 评测/强化学习场景预热一次、快照后批量克隆尝试
-- 为不可信自动化任务提供独立内核与网络隔离的执行环境
+- 为 AI agent 提供隔离执行环境
+- 安全地运行不可信代码或自动化任务
+- 通过快照克隆快速批量创建同构沙箱实例
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Go 编写的单机 microVM 沙箱运行时：将摘要固定的 OCI 镜像转为
 
 ## 证据(README 行号)
 
-> L31: KumaBox is a **microVM sandbox runtime for AI agents and untrusted
-> L34: Anything that can run a command can drive it today: a coding agent, an agent framework's tool call,
-> L35: an RL or eval harness fanning out thousands of attempts, a CI job, or you at a
+> L3:  A Linux microVM runtime for AI agents.
+> L9: KumaBox runs agent workloads in KVM-isolated microVMs backed by Cloud Hypervisor.
+> L129: The Python and TypeScript SDKs use the versioned HTTP API.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `51280a2556c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eb2349812331` · [字段定义](../../DATASET.md)*

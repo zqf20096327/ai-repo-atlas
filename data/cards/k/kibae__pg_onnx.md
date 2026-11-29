@@ -2,9 +2,9 @@
 
 ⭐ 63 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kibae/pg_onnx) · 个人维护
 
-**PostgreSQL 扩展：在数据库内用 SQL 运行 ONNX 模型推理**
+**PostgreSQL 扩展：在库内对 ONNX 模型执行 ML 推理**
 
-将 ONNX Runtime 集成进 PostgreSQL 的扩展：提供 SQL 函数导入、管理与执行 ONNX 模型（pg_onnx_import_model / execute_session 等），并支持 onnxruntime-extensions 自定义算子加载。关键机制是以 onnxruntime-server 后台 worker 运行并按 ONNX 文件创建、回收会话，避免每个客户端进程各自跑推理导致内存耗尽。支持 PostgreSQL 13-18（Ubuntu/macOS），从源码编译安装，CUDA GPU 支持为可选项。可用触发器在插入数据时自动写入推理结果。
+将 ONNX Runtime 集成进 PostgreSQL 的扩展：以 SQL 函数导入/管理 ONNX 模型文件、创建与执行推理会话，直接在数据库内用数据完成 ML 推理。架构上以后台 worker 运行 onnxruntime-server，避免每个客户端连接进程各自加载推理引擎导致内存耗尽，每个 ONNX 文件复用会话。支持 Ubuntu/macOS、PostgreSQL 13-18，可选 CUDA 12.x/13.x 与 cuDNN 支持英伟达 GPU，支持 onnxruntime-extensions 自定义算子，并给出配合 BEFORE INSERT 触发器写入推理结果的用法。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SQL 函数体系：模型导入/删除/列举与会话创建/执行/销毁
-- 后台 worker 统一管理 onnxruntime 会话并回收，避免每进程推理的内存问题
-- 支持 onnxruntime-extensions 自定义算子库加载（cuda/extensions/session_options 选项）
-- 支持 BEFORE INSERT 触发器将推理结果写入列
+- SQL 函数导入 ONNX 模型并执行推理（import/session/execute 系列）
+- onnxruntime-server 后台 worker 复用会话，避免多进程内存耗尽
+- 可选 CUDA 12.x/13.x + cuDNN 9.x 的 GPU 支持
+- 支持 onnxruntime-extensions 自定义算子库
 
 ## 适用场景
 
-- 直接在 SQL 查询中对库内数据做 ML 推理，无需导出到外部服务
-- 用触发器在数据写入时自动填充模型输出列
-- 在数据库中运行依赖 onnxruntime-extensions 自定义算子的模型
+- 数据入库时通过触发器自动写入模型推理结果列
+- 在数据库内对表数据直接执行 ML 模型推理
+- 需要 GPU 推理但不想为每个连接进程加载模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L7: - **ONNX Runtime integrated with PostgreSQL. Perform ML inference with data in your database.**
 > L9:  run out of memory. pg_onnx runs **onnxruntime-server** as a background
+> L49: - ONNX Runtime
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6e8ddbc66629` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `12c58c435b9b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 58 · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/AI-Atlaas/AI-Atlaas) · [官网](https://ai-atlas.mosn.me/) · 个人维护
 
-**网络 AI 工具名录：按类别收录免费与付费 AI 工具**
+**网页 AI 工具目录清单，按类别收录免费与付费工具**
 
-一个以 Markdown 清单形式维护的 AI 工具目录，收录互联网上的免费与付费工具，按聊天助手、生产力、文字转语音、音频生成、设计与创意（含图像生成、UI/UX、视频多媒体）等类别组织。每条目给出工具名称与一句介绍，条目混合闭源商业产品（如 ChatGPT、Midjourney）与开源项目（如 ChatTTS、Sherpa Onnx）。本体不含可安装或运行的代码，仅提供浏览与检索信息。
+以 Markdown 清单形式组织的 AI 工具目录，按 Assistance & Chat、Productivity、Text to Speech、Audio Generation、Design & Creativity 等类别收录网页上的 AI 工具，覆盖聊天助手、笔记、语音合成、图像生成、UI 设计等方向；每条为工具名与一句官方风格描述，并标注免费与付费工具。README 未提供安装、运行或 API 接入说明，仅作浏览与检索用途。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按多级类别组织的 AI 工具清单（聊天/生产力/语音/设计等）
+- 按用途分多个类别的工具索引
 - 同时收录免费与付费工具
-- 条目附一句话简介，混合闭源产品与开源项目
+- 每条附工具的一句话描述
 
 ## 适用场景
 
-- 按类别浏览和发现可用的 AI 工具
-- 查找特定场景（TTS、图像生成、UI 设计）下的候选工具
-- 了解当前网络 AI 工具的大致覆盖范围
+- 按类别浏览网页上的 AI 工具
+- 为某类任务（如 TTS、图像生成）寻找候选工具
+- 了解 AI 工具生态的覆盖面
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 ## 证据(README 行号)
 
 > L4: This is an atlas of AI tools that are available on the web. This directory contains both free and paid tools.
-> L10: ## List of Tools
+> L6: ## Category
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3d51ec65af4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1c97c68e5919` · [字段定义](../../DATASET.md)*

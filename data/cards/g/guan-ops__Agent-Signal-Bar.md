@@ -1,10 +1,10 @@
 # guan-ops/Agent-Signal-Bar
 
-⭐ 71 · Swift · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护 · 中文 README
+⭐ 71 · Swift · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护
 
-**macOS 状态栏/桌面悬浮 AI Agent 信号灯，监控 Codex 与 Claude Code**
+**菜单栏与桌面信号灯：显示本机 AI Agent 运行状态**
 
-面向 macOS 14+ 开发者的本地优先菜单栏应用：以红黄绿交通灯形式在菜单栏与可拖拽桌面悬浮窗中显示 AI agent 的 idle/working/permission/blocked 等状态。自动从本地 Codex 会话日志检测 Desktop、CLI/TUI、VS Code、Xcode、IDEA 内的活动；Claude Code、脚本与自定义 agent 通过本地 hooks、内置 CLI 或 JSON 事件上报。另提供 Codex 配额、token 与成本估算视图，支持多账号保存与多币种换算；不依赖后端账号，DMG 安装，ad-hoc 签名未公证。
+macOS 桌面应用（DMG 安装包，另可源码构建），把本地 AI Agent 的活动转为红黄绿信号语言：菜单栏信号与可拖拽的桌面悬浮灯。核心机制是从已知本地 Codex 会话日志无 hook 检测活动，覆盖 Desktop/CLI/VS Code/Xcode/IDEA；可选 hooks、捆绑 CLI 与通用 JSON 适配器接入 Claude Code、脚本与自定义 Agent。权限/失败等状态优先聚合，配额与 token 视图估算成本；本地优先，无需本产品后端账户，可选账户功能直连 OpenAI。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 免 hooks 自动检测 Codex 本地会话日志（Desktop/CLI/VS Code/Xcode/IDEA）
-- Claude Code hooks、通用 JSON 适配器与 agent-signal CLI 扩展点
-- 菜单栏与桌面悬浮信号灯同步，红黄状态优先于普通工作事件
-- Codex 配额/token/成本估算，17 种货币换算，本地优先无后端账号
+- 从本地 Codex 会话日志实现免 hook 的活动监控
+- 红黄绿信号语言，权限/阻塞/失败状态优先于普通事件
+- 本地扩展点：Codex/Claude Code hooks、通用 JSON 适配器、agent-signal CLI
+- 配额、token、成本估算视图，支持 17 种货币换算
 
 ## 适用场景
 
-- 不切回终端即可知道 AI agent 在思考、等待批准还是已完成
-- 用信号灯监控本地脚本与自定义 agent 的运行状态
-- 查看 Codex 配额、token 消耗与成本估算
+- 不切回终端即可知道 Agent 是否在思考、工作或已完成
+- 及时看到 Agent 的权限请求与失败告警
+- 查看 Codex 配额、token 用量与成本估算
+- 用自己的脚本或自定义 Agent 上报状态到信号灯
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L23: Agent Signal Bar turns local AI-agent activity into a simple traffic-light language in your macOS menu bar and an o
-> L27: - **Stay in flow.** See whether an agent is thinking, working, or done without reopening its terminal or editor.
-> L90: - **Local extension points** through Codex hooks, Claude Code hooks, a generic JSON adapter, and the `agent-signal`
+> L114: |Codex Desktop, CLI/TUI, VS Code, Xcode, and IDEA|Known local Codex session logs; optional hooks|Hook-free activit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2314c4896e88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `43fe57109106` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,43 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Lixiaoyiao/DSH-action) · 个人维护 · 中文 README
 
-**在 GitHub Actions 中运行 DeepSeek Harness 的社区 Action：AI 审查、CI 诊断与修复**
+**在 GitHub PR/Issue/CI 中运行 DeepSeek Harness 的社区 Action**
 
-社区维护的 GitHub Action，将 DeepSeek Harness（DSH）接入 PR/Issue/失败 CI 流程，在 GitHub 托管的 Linux runner 上启动凭据隔离的 DSH worker，由受信 Controller 发布评论或经验证的变更。核心能力包括 PR 审查、CI 日志诊断与修复、Issue 转实现为 PR、图片读取与会话恢复。默认 controlled 组合模式保留工具画像与权限边界，实验性 native 模式运行于锁定的 DSH 0.2.1-rc.2 运行时且仅限 Docker。通过 npm create dsh-action 安装器生成 workflow 文件，需配置 DEEPSEEK_API_KEY secret；非官方 DeepSeek 或 GitHub 产品。
+GitHub Action 形式的社区项目，通过 @dsh 提及在 PR、Issue、失败 CI 任务中触发 DeepSeek Harness：自动 PR 审查、CI 诊断与修复建议、Issue 转实现分支与 PR。启动凭据隔离的 DSH worker，采用 Controller 校验结构化结果后发布评论或写入的控制模式（默认），另提供实验性 native 模式绑定 DSH 0.2.1-rc.2。提供 npm create dsh-action 安装器生成工作流，需配置 DEEPSEEK_API_KEY secret；仓库代码保持只读，写操作需显式授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在 GitHub PR/Issue 评论中通过 @dsh 触发 AI 任务（读、分析、修复、Issue→PR）
-- 凭据隔离 worker + 受信 Controller 发布的验证式写入流程
-- controlled 默认与实验性 native（Docker 专属）两种组合模式
-- 自动 PR 审查、CI 失败诊断与修复、Session 断点续跑
+- 通过 @dsh 评论触发对话、PR 审查、CI 诊断与 Issue→PR 流程
+- 凭据隔离 worker + Controller 校验 + 延迟写入的安全控制面
+- 支持 Docker 边界、运行时清单审计、run 级 DeepSeek 凭据代理
+- 显式 Session 保存/恢复与 checkpoint 校验
 
 ## 适用场景
 
-- 让 AI 在 PR 上自动审查新提交并给出内联发现
-- 在 Issue 中 @dsh 提问或将需求实现为验证后的 PR
-- 读取失败的 CI 检查与日志并给出诊断或经授权的修复
+- PR 打开后自动生成审查摘要与高置信度行内发现
+- CI 失败后由 @dsh 读取日志给出诊断和修复建议
+- 把授权的 Issue 请求转化为已验证分支和 PR
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` `编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: Run DeepSeek Harness directly from GitHub pull requests, issues, failed CI jobs, and maintainer-authored automation
-> L14: GitHub PR / Issue / CI  →  DeepSeek Harness  →  Review / Diagnose / Fix / Issue → PR
-> L17: The Action starts a credential-isolated DSH worker, validates its structured result, and lets a trusted Controller 
+> L13: Run DeepSeek Harness directly from GitHub pull requests, issues, failed CI jobs, and maintainer-authored automation
+> L19: The Action starts a credential-isolated DSH worker, validates its structured result, and lets a trusted Controller 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `3aae1fe7c8a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `f97029cd2332` · [字段定义](../../DATASET.md)*

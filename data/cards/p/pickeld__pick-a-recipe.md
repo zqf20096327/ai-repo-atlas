@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · 推送 2026-11-23 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
-**从 TikTok/YouTube/Instagram 视频提取食谱并导入自托管菜谱管理器**
+**自托管用户：从视频提取食谱并导入食谱管理器**
 
-Python/Flask 自托管应用：用 yt-dlp 下载 TikTok、YouTube、Instagram 等平台视频，faster-whisper 转录音频，视觉 LLM 提取画面中的食材与步骤文字，再由用户配置的 AI 供应商（OpenAI、Gemini、Anthropic 或任意 OpenAI 兼容端点）生成结构化食谱，上传至 Tandour 或 Mealie。营养估算基于内置成分表与 Open Food Facts 查询而非模型生成。提供 Web UI、用户认证（本地账户或 OIDC 单点登录）、PWA 与 Android 客户端、Docker 部署。需 Python 3.11+、FFmpeg 与 LLM API key。
+Python/Flask 应用，使用 yt-dlp 下载 TikTok、YouTube、Instagram 等平台的视频，通过 faster-whisper 转录音频，用视觉 LLM 提取画面文字，再由配置的 AI 提供方生成结构化食谱，可选自动导入 Tandoor 或 Mealie。支持营养估算（内置表加 Open Food Facts 查询）、Web UI、用户认证（本地账户或 OIDC 单点登录）、Android 移动端与 PWA。部署推荐 Docker，也可源码运行；需要 FFmpeg 与至少一个 LLM API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python/Flask 自托管应用：用 yt-dlp 下载 TikTok、YouTube、Instagram �
 
 ## 能力要点
 
-- yt-dlp 多平台下载 + faster-whisper 转录 + 视觉 LLM 提取画面文字
-- 支持 OpenAI/Gemini/Anthropic 及任意 OpenAI 兼容端点（OpenRouter/Groq/本地 Ollama）
-- 营养与份量估算基于内置成分表与 Open Food Facts，不由模型猜测
-- 本地账户或任意 OIDC 供应商单点登录，Argon2id 密码存储
+- 视频转录+画面文字提取+LLM 结构化食谱生成的完整流水线
+- 支持 OpenAI、Gemini、Anthropic 及任意 OpenAI 兼容端点（含本地 Ollama）
+- 自动导入 Tandoor/Mealie，营养估算基于 Open Food Facts
+- 本地账户与 OIDC 单点登录两种认证模式，Android 应用与 PWA
 
 ## 适用场景
 
-- 把短视频里的菜谱自动收进我的 Tandoor/Mealie 菜谱库
-- 批量整理收藏的烹饪视频为结构化食谱
-- 自托管部署供家庭多人使用，含移动端 PWA/Android 访问
+- 把社交媒体上的做菜视频转成结构化食谱存档
+- 自动将视频食谱导入自托管的 Tandoor/Mealie
+- 自建家庭食谱服务并支持手机分享直接导入
 
 ## 场景标签
 
- · 领域:生活/自托管应用
+ · 领域:生活工具/自托管应用
 
 ## 证据(README 行号)
 
-> L17: 1. **Downloads videos** from TikTok, YouTube, Instagram, and other platforms using `yt-dlp`
+> L15: Pick-a-Recipe is a Python application that:
 > L20: 4. **Generates structured recipes** using an AI provider you configure (OpenAI, Google Gemini, Anthropic, or any Op
-> L28: - 🤖 AI-powered recipe generation with structured ingredients
+> L40: - An API key for OpenAI, Google Gemini or Anthropic — or any OpenAI-compatible endpoint (OpenRouter, Groq, a local 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d9217273db33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d725541fdb13` · [字段定义](../../DATASET.md)*

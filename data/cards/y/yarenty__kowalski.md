@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yarenty/kowalski) · 个人维护
 
-**Rust 单二进制多智能体框架：本地 Ollama/OpenAI 端点上跑带 MCP 工具的 agent 流水线**
+**本地小模型的任务流水线运行时：让 Ollama 模型自动完成日常整理**
 
-一个 Rust 编写的单二进制多智能体框架，内置 Web UI 与 HTTP API。'horde' 是以 Markdown 定义的分步流水线，支持 cron 定时、文件落地与 webhook 三种触发器；agent 配备 MCP 工具与记忆，模型走本地 Ollama 或任意 OpenAI 兼容端点。内置五个 horde：电子表格分析（经 tableski 把工作簿转 SQL 表）、晨报、文件夹监视、URL 摘要、知识编译。运行状态持久化到 SQLite，确定性步骤（取数、跑 SQL、生成工作簿）由代码完成，小模型只需写查询或段落。安装提供 macOS dmg 与 curl 安装脚本，亦可从源码构建。
+单二进制的 Rust 应用，将小任务组成流水线（horde）：普通代码负责抓取、SQL 和文件写入，模型只负责写查询或段落，使 2B 模型在笔记本 CPU 上即可完成任务。内置晨报、文件夹监视、URL 摘要、知识编译等 horde，支持定时、文件触发和 webhook，输出为 Markdown 文件并可写入 Obsidian 库。接入 Ollama 或任意 OpenAI 兼容端点，支持 MCP 工具，状态持久化到 SQLite。危险步骤需用户批准，无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- horde 为 Markdown 文件夹定义的流水线，支持 cron/watch/webhook 触发并以 .kwf.zip 打包迁移
-- 经 tableski 将 Excel/CSV/Parquet 转为 SQL 表供模型查询
-- 任意 MCP 工具接入，运行状态持久化到 SQLite 且可跨重启存活
-- 确定性步骤交由代码执行，本地小模型即可承担
+- 单二进制约 20 MB，无需 Docker 和数据库服务器
+- 内置晨报/文件夹监视/URL 摘要/知识编译等 horde，支持定时与 webhook 触发
+- 接入 Ollama 或任意 OpenAI 兼容端点，兼容 MCP 工具
+- horde 以 Markdown 文件夹定义，可打包为 .kwf.zip 迁移
 
 ## 适用场景
 
-- 用自然语言向电子表格提问并得到报告工作簿
-- 定时抓取常看网页生成每日晨报
-- 监视文件夹中的文档并产出要点与待办笔记
-- 自建带 MCP 工具与记忆的 agent 流水线并打包分发
+- 让已在 Ollama 上运行的本地模型执行每天的页面整理
+- 把投进 inbox 的文档自动总结成带截止日期的笔记
+- 把文章、仓库和笔记编译成可提问的知识包
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `数据分析` · 领域:Agent 开发
+`知识库管理` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L111: A horde is a folder of Markdown: `horde.md` (the pipeline and its triggers), `agents/*.md` (one
-> L121: One process holds the operator UI, the HTTP API, the horde runner and the agent core. Runs are
+> L5: **You already have a local model. Kowalski gives it jobs.** A horde is a pipeline of small steps:
+> L8: it at Ollama (or any OpenAI-compatible endpoint with your key) and give a horde your
+> L113: One process holds the operator UI, the HTTP API, the horde runner and the agent core. Runs are
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `78d69b34e795` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f9ec7500344e` · [字段定义](../../DATASET.md)*

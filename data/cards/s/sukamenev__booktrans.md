@@ -1,10 +1,10 @@
 # sukamenev/booktrans
 
-⭐ 57 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护
 
-**整本书一键翻译管线：侦察、翻译、编辑、加注、出书**
+**整本书 AI 翻译流水线：侦察、翻译、编辑、脚注一次完成**
 
-命令行工具，输入 epub/fb2/html/pdf/md/txt，输出 fb2/epub/html/md/txt/LaTeX/pdf 成书。流程为：样式普查识别出版商标记、侦察叙述者与术语、分块翻译（共享术语表与滚动剧情摘要）、无原文编辑后对照校验、保留脚注/链接/图片并添加注释脚注。默认 agent 为 Claude Code，支持 Antigravity、Codex、API 与自定义 CLI；支持断点续跑、限流等待、截断回复拒绝与模型切换。系列书可复用既有译名（--like）。需 Python 3.9+ 与已配置的模型后端；拒绝 DRM 加密 EPUB。
+面向整本书翻译的命令行流水线：输入 epub/fb2/html/pdf/md/txt，输出 epub、fb2、html、md、txt、LaTeX 或 pdf。流程包括标记检测与样式普查、预扫描叙述者与术语、分块共享上下文翻译、脱离原文的编辑与对照校验、脚注保留、断点续跑与费用报告。默认通过 Claude Code 等 agent CLI 驱动模型，也支持 API 与自定义 CLI；用户自行选择模型与翻译规则。需 Python 3.9+ 与已配置的模型后端；DRM 加密 EPUB 被拒。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 样式普查让模型判定标记角色，产出可手改的 structure.json
-- 分块翻译共享术语与滚动剧情摘要，编辑后对照原文校验
-- 断点续跑；已完成的翻译重建输出格式不发起模型调用
-- 系列书沿用已接受的译名与人物卡（--like）
+- 共享术语与滚动情节摘要的分块翻译，编辑后对照原文校验
+- 断点续跑：中断后重跑同一命令继续，重建输出不再调用模型
+- 保留诗歌、图片、链接、表格与脚注位置，翻译代码注释不译代码
+- 自动检测源语言；目标语言规则文件可自行扩展
 
 ## 适用场景
 
-- 把一本外文小说完整翻译成 epub/fb2 等电子书格式
-- 翻译同一系列的多本书并保持人名术语一致
-- 生成源文/译文对照的双语学习用书（--bilingual）
+- 把整本外文小说一次运行翻译成目标语言并输出 epub
+- 为语言学习者生成段落对照的双语电子书
+- 系列书籍沿用前册的人名与术语译法
+- 用 --only qa 在正式翻译前快速检查排版解析质量
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:翻译/出版工具
 
 ## 证据(README 行号)
 
 > L5: **Translate a whole book in one run.** Takes epub, fb2, html, pdf, md or txt;
 > L23: book-level workflow, whether you use Antigravity, Claude Code, Codex or an API.
+> L38: The pipeline detects markup, scouts the book, translates, edits, verifies and
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `05c43df00970` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ccada65a2d31` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # AIPMAndy/PPTskill
 
-⭐ 59 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/PPTskill) · [官网](https://github.com/AIPMAndy/PPTskill) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/PPTskill) · [官网](https://github.com/AIPMAndy/PPTskill) · 个人维护
 
-**基于 ppt-master 的 AI 生成原生可编辑 PPTX 技能工具**
+**AI Skill：给开发者在 Claude Code/OpenClaw 中生成可编辑 PPTX**
 
-hugohe3/ppt-master 的分支，通过 AI 编辑器（Claude Code、Cursor、OpenClaw 等）从 PDF/DOCX/URL/Markdown 等输入生成原生 DrawingML 对象的可编辑 PPTX 文件，输出为真实 PowerPoint 形状而非图片嵌入。提供 10+ 专业模板、演讲者备注生成与 SVG 导出，附带 15 个示例项目（229 页）。以 Python 脚本仓库形式提供，需 Python 3.9+（推荐 3.9/3.10），可选安装 Node.js 与 Pandoc，可克隆到 OpenClaw 工作区或复制为 Claude Code Skill 使用。
+基于 hugohe3/ppt-master 二次开发的 AI Skill，将 PDF、DOCX、网页 URL 或 Markdown 输入转换为原生 DrawingML PowerPoint 对象，输出可在 Office 2016+/WPS 中直接编辑每个元素的 .pptx 文件。提供 10+ 模板（咨询风、学术风、科技风等）、15 个示例项目（229 页），可复制到 Claude Code 技能目录或克隆到 OpenClaw 工作区自动检测调用。需要 Python 3.9+；图像生成需配置 GEMINI_API_KEY 或 OPENAI_API_KEY。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ hugohe3/ppt-master 的分支，通过 AI 编辑器（Claude Code、Cursor、Open
 
 ## 能力要点
 
-- 输出原生 DrawingML 形状的可编辑 PPTX，非图片/SVG 嵌入
-- 支持 PDF/DOCX/URL/Markdown 多种输入格式
-- 10+ 专业模板（咨询风、学术风、禅意风等）
-- 支持 OpenClaw 与 Claude Code Skill 两种集成方式
+- 输出原生 DrawingML PowerPoint 对象，元素可直接编辑
+- 支持 PDF/DOCX/URL/Markdown 四种输入格式
+- 10+ 模板与 15 个已验证示例项目（229 页）
+- 可集成到 Claude Code、OpenClaw、Cursor 等工具
 
 ## 适用场景
 
-- 让 AI 编辑器把季度报告或论文生成演示文稿
-- 论文答辩、学术汇报场景套用学术风模板
-- 在 OpenClaw/Claude Code 工作流中直接对话生成 PPT
+- 从季度报告或论文一键生成答辩/汇报 PPT
+- 产品发布演示的初稿生成
+- 把技术文档或博客转成培训课件
 
 ## 场景标签
 
- · 领域:文档生成/办公自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **AI 生成原生可编辑 PPTX — 无需设计技能，一键生成专业演示文稿**
-> L25: **核心差异**：输出的是**真正的 PowerPoint 对象**（DrawingML），不是图片或 SVG 嵌入。点击任何元素都可以直接编辑。
-> L200: 1. 将本仓库克隆到 OpenClaw 工作区
+> L14: > **TL;DR｜一句话**：PPTskill 是一个生成原生可编辑 PPTX 的 AI Skill，基于 ppt-master 二次开发。适合需要快速做汇报、答辩、产品发布演示的人。它把 PDF、DOCX、网页或 Markdo
+> L49: **核心差异**：输出的是**真正的 PowerPoint 对象**（DrawingML），不是图片或 SVG 嵌入。点击任何元素都可以直接编辑。
+> L100: ## 📖 使用场景
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e8ac015cf9ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8e2be65d7f5d` · [字段定义](../../DATASET.md)*

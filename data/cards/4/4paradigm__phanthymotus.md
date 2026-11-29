@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/4paradigm/phanthymotus) · [官网](https://motus.phanthy.com/) · 组织维护 · 中文 README
 
-**给机器人开发者的具身智能 Agent 框架与平台（ROS2 基础）**
+**给具身 AI 智能体提供感知-决策-执行框架的平台**
 
-基于 ROS2 的开源具身 AI Agent 框架与平台，运行 sense→think→act 单循环：硬件驱动以 MCP server 形式接入，感知层提供 ASR/TTS/VLM 描述/人脸识别，Agent Loop 由事件驱动 LLM 多轮工具调用，ActuCore 作为执行模型卡宿主（VLA、导航、抓取，当前不随附模型卡）。提供拖拽式 Web 仪表盘、多机器人 peer 协作（Ed25519 身份、6 位配对码、mTLS，部分能力未实现）、DDS 回环隔离安全机制。一条 curl 命令安装，脚本自动装 Docker 并拉取镜像。驱动在独立仓库 phanthymotus-driver 维护。
+基于 ROS2 的开源具身智能框架，通过驱动以 MCP 服务器形式接入传感器与执行器，运行事件驱动的 sense→think→act Agent 循环，集成 ASR/TTS/VLM 感知模块与 VLA/导航/抓取执行模型。提供 Web 仪表盘进行可视化编排与设备监控，支持多机器人对等协作（mDNS/BLE/云端发现、mTLS 配对）。经一条安装脚本部署，自动安装 Docker 并启动服务；ActuCore 目前不内置执行模型卡片，需按机器人选型。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 硬件驱动即 MCP server，四类工具（sensor/actuator/processor/resource）统一接入
-- 事件驱动的 Agent Loop：LLM 推理 + 多轮工具调用 + 子代理与技能管理
-- 多机器人 peer 协作：mDNS/云端/BLE 发现，Ed25519 身份与 mTLS 传输
-- DDS 总线回环隔离与签名 HTTPS 状态同步的安全设计
+- Web 画布拖拽编排设备、传感器与 AI 模型
+- 事件驱动的 LLM Agent 循环，支持多轮工具调用与中断
+- 统一 MCP 数据总线，每设备一个 MCP 服务器
+- 多机器人对等协作：mDNS/BLE/云端发现与 Ed25519 配对
 
 ## 适用场景
 
-- 把传感器、LLM/VLM 与执行模型编排到同一画布驱动机器人
-- 多台机器人在局域网或跨站点以 peer 身份协作
-- 通过浏览器实时监控设备与 agent 决策流
+- 为机器人硬件接入传感器与执行模型并编排成感知-决策-执行回路
+- 在 Jetson 等设备上本地运行 ASR/TTS 与视觉理解
+- 多台机器人组网协作并共享状态
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Give Embodied AI a Real Soul.** PhanthyMotus is a next-generation, open-source framework and platform for Embodied
-> L40: - **Event-Driven Agent Loop** — LLM-powered reasoning with multi-turn tool calling, driven by real-time sensor even
-> L42: - **Pluggable Perception** — Modular ASR/TTS stack with multi-instance support and local inference (Jetson)
+> L41: - **ROS2 Integration** — Native DDS bridge for seamless ROS2 topic relay and monitoring
+> L58: - **ModelHub (ports 15740 / 15741)** — On-robot serving for the large models the loop itself thinks with, maintaine
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `aa919fb658ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e81d3285a906` · [字段定义](../../DATASET.md)*

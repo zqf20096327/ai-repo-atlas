@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/carlosplanchon/betterhtmlchunking) · 个人维护
 
-**基于 DOM 树分析的 HTML 分块 Python 库**
+**面向 LLM 处理的 HTML DOM 结构化分块 Python 库**
 
-Python 库，读取原始 HTML 构建 DOM 树表示，用 BFS 遍历检测内容密集的兴趣区域，按文本或 HTML 长度限制合并节点生成分块，保留父子层级关系与位置 XPath。输出 HTML 与纯文本两种分块格式，支持自定义标签过滤（如 script/style）。随包附带 Typer 构建的 CLI，可从 stdin 管道读取，输出单块、全部块、纯文本或结构化 JSON。面向 LLM 处理场景下的 HTML 结构化切分，README 说明可与 LangChain 的文本分块组合使用。
+从原始 HTML 构建 DOM 树，通过 BFS 遍历将文档切分为不超过指定长度限制的语义块，同时保留父子层级关系；输出 HTML 与纯文本双格式分块，每个分块带有位置 XPath 标注来源。支持按文本或 HTML 长度计算分块大小、过滤指定标签（如 script/style）、处理转义 HTML 与乱码修复。以 Python 库和基于 Typer 的命令行工具两种形式提供，CLI 支持 stdin 管道输入与 JSON 输出。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 库，读取原始 HTML 构建 DOM 树表示，用 BFS 遍历检测内容
 
 ## 能力要点
 
-- DOM 树 BFS 遍历与兴趣区域检测决定分块边界
-- 可按 HTML 长度或渲染文本长度限制分块大小
-- 输出 HTML/纯文本双格式，分块带位置 XPath
-- 附带 CLI：管道输入、JSON 输出、块列表与详细日志
+- 基于 DOM 树分析的分块，保留文档层级与上下文
+- 双输出格式：HTML 分块与对应纯文本分块，附带位置 XPath
+- 分块大小可按文本长度或 HTML 长度计算，支持标签过滤
+- 内置 CLI：stdin 管道输入、JSON 输出、分块清单与文件导出
 
 ## 适用场景
 
-- 对网页 HTML 做结构感知切分后再送入 LLM 处理
-- 保留标题与嵌套层级关系的语义分块
-- 过滤 script/style 等标签后提取正文内容
-- 在脚本或 nushell 管道中程序化处理分块 JSON 输出
+- 为 LLM 处理流程准备结构化的网页内容分块
+- 需要保留 HTML 层级关系的网页内容抽取
+- 批量将 HTML 文档拆分为大小受限的片段文件
+- 通过管道与 jq 等工具对接做程序化处理
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Python 库，读取原始 HTML 构建 DOM 树表示，用 BFS 遍历检测内容
 ## 证据(README 行号)
 
 > L12: A Python library for intelligently chunking HTML documents into structured, size-limited segments based on DOM tree
-> L111: You can even combine the two techniques if you need both **structured extraction** (via betterhtmlchunking) and **
+> L16: This library processes HTML content to split it into semantically coherent chunks while respecting specified size c
+> L126: You can even combine the two techniques if you need both **structured extraction** (via betterhtmlchunking) and **
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e0f005b19481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d5c132fce631` · [字段定义](../../DATASET.md)*

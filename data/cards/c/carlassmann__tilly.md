@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/carlassmann/tilly) · [官网](https://tilly.social) · 个人维护
 
-**带 AI 助手的关系记录本地优先 PWA 日记应用**
+**离线优先的关系日志 PWA，带 AI 助手记录人际往来**
 
-面向个人用户的关系管理（personal CRM）日记应用：为每个人建立独立记录空间，追踪重要事项并在合适时机提醒联系；Tilly Chat 可把对话整理为记忆与提醒。本体是 React PWA，采用 Jazz 客户端加密、离线优先与实时协作数据库，数据支持 JSON 导入导出。AI 助手基于 AI SDK + Google Gemini，是唯一需联网的功能。需自备 Clerk 认证与 Gemini API key，可用 bun 从源码运行，另有 tilly.social 托管服务（30 天免费试用，Plus $6/月）。
+开源关系日记应用，用于记录与追踪与亲友相关的重要事项并及时跟进。基于 React PWA 构建，数据在浏览器端加密后经 Jazz 分布式同步，支持离线使用与多人实时协作；认证使用 Clerk，推送通知用 VAPID 密钥，部署目标为 Vercel 并提供 Cloudflare 适配器。AI 部分为 Tilly Chat：将对话内容整理为记忆与提醒，是唯一需要联网的功能，需自行提供 Google Gemini API key。提供 tilly.social 托管服务（30 天试用+Plus 订阅），也可自托管；数据支持 JSON 导入导出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Jazz 客户端加密、离线优先、实时协作的本地优先架构
-- Tilly Chat 将对话转化为组织化的记忆与提醒
-- 数据在浏览器端加密后同步，服务端仅用于推送与助手功能
-- 完整 JSON 导入导出，无供应商锁定
+- 客户端加密 + Jazz 离线优先分布式同步，支持实时协作
+- Tilly Chat 将对话转为有组织的记忆与提醒
+- 完整 JSON 导入导出，可迁移到自托管版本
+- 提供 Vercel 与 Cloudflare 两种部署路径
 
 ## 适用场景
 
-- 记录朋友与家人的重要事件并按时跟进
-- 通过对话式 AI 助手快速整理人际记忆与提醒
-- 自托管或使用托管版管理个人关系数据
+- 记录朋友提到的重要事项并定时提醒跟进
+- 在无网络环境下继续记录人际关系笔记
+- 自托管一份属于自己的关系日志服务
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Tilly is an open-source relationship journal that helps you stay connected with the people who matter most. Built as
+> L55: - **AI**: AI SDK with Google
 > L64: **Offline-First**: All data syncs through Jazz and works offline. AI assistant is the only feature requiring an act
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `83b074f200db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f902d8acceeb` · [字段定义](../../DATASET.md)*

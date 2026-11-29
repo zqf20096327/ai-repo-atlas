@@ -2,9 +2,9 @@
 
 ⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
-**把 Claude Code、Codex 等 25+ AI 引擎组队放进一个聊天桌面应用**
+**把 20+ AI agent 引擎作为机器人团队运行在单一聊天应用中**
 
-开源桌面应用（Electron），在单一聊天界面中以机器人群形式运行用户本机已装的 agent 程序（Claude Code、Codex、Gemini、Cursor、Copilot 等 30+ 引擎），复用用户已有的账号与订阅。本地 harness 服务器统一持有 agent 进程，将各引擎协议转换为 SSE 事件流并记录 NDJSON；shell 命令、文件编辑等风险操作以审批卡片交由用户放行。提供 Windows/Linux 安装包、npm 服务器版、Android 配对应用，支持云端桌面/本地 VM/本机三种执行环境，项目处于早期开发阶段。
+开源桌面应用（Windows/Linux/macOS），将本机已安装的 agent 程序（Claude Code、Codex、Gemini 等 30+ 引擎）以机器人形式汇聚到一个聊天界面，复用用户已有的账号与订阅。每个 bot 有独立名称、指令、模型与工作目录，支持群聊、任务移交、审批卡片、定时/事件自动化、MCP 应用连接与 Android 手机配对。架构上由本地 harness 服务器统一管理 agent 进程，也可通过 npm 包或 Docker 镜像部署到服务器自托管。README 声明项目处于早期开发阶段。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 以驱动器方式接入 30+ 引擎（含 ACP 协议程序与 OpenAI 兼容端点），未知驱动不影响其他 bot
-- 权限代理将风险动作转为 Allow/Deny 审批卡片
-- 每 bot 可选引擎与模型，支持对话中途切换；触发器、频道、团队 Markdown 一键安装
-- 提供 MCP server 供 Claude Desktop/Cursor 反向控制，及 headless CLI 用于脚本与 CI
+- 30+ 引擎接入：agent 程序、ACP 协议、API 及任意 OpenAI 兼容端点
+- 审批卡片机制：shell 命令、文件编辑等风险步骤需用户允许或拒绝
+- bot 团队协作：群聊、任务移交、并行分工、SKILL.md 技能文件
+- 多形态分发：Store/安装包/AppImage/Flatpak/npm 服务器/Docker 镜像
 
 ## 适用场景
 
-- 在一个聊天界面统一管理本机多个 AI 编码 agent
-- 给 bot 定时任务（如每天早上总结收件箱）并远程审批操作
-- 自托管在 VPS/家庭服务器，从浏览器或手机访问自己的 agent 团队
-- 通过 Composio 让 bot 操作 Gmail/Slack/GitHub 等外部应用
+- 把已有的 Claude Code、Codex 等 agent 订阅整合到一个界面统一管理
+- 通过审批卡片控制 agent 执行风险命令
+- 在手机上查看 bot 进度并远程批准任务
+- 在自有 VPS 上自托管 agent 团队服务器
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `AI 助手` `GUI 自动化` · 领域:Agent 开发
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Seira is a free, open source desktop app for Windows and Linux. It runs Claude Code, Codex, Gemini, and more than 2
-> L50:  One small harness server on <code>127.0.0.1</code> owns every agent process. Transcripts and keys stay on your com
-> L107: The harness server owns every agent process.
+> L5:  Your own team of AI agents in one chat app.
+> L54:  Bots run on the agent programs on your computer: Claude Code, Codex, Gemini, Cursor, GitHub Copilot, and more.
+> L155: Seira has more than 30 engines. Install an agent program and sign in, or add an API key.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `b7980f411cf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `33111cd486a4` · [字段定义](../../DATASET.md)*

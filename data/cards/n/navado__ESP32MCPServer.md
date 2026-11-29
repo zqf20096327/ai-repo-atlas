@@ -2,9 +2,9 @@
 
 ⭐ 67 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/navado/ESP32MCPServer) · 个人维护
 
-**跑在 ESP32 上的 MCP 服务器，向 AI agent 暴露传感器与总线数据**
+**让 AI 助手经 MCP 读取 ESP32 传感器与总线数据的固件服务**
 
-在 ESP32（及 nRF52840 传感器-only 模式）上运行的 Model Context Protocol 服务器，通过 WebSocket 上的 JSON-RPC 2.0 向 AI 助手与自动化工具暴露硬件数据：自动扫描并读取 BME280/MPU6050 等 I2C 传感器，解析 NMEA 0183 GPS/海洋数据，解码 NMEA 2000 与 OBD-II CAN 帧，并提供环形缓冲的总线历史查询、订阅推送与网页仪表盘。面向需要用 AI agent 直接读取物理硬件的嵌入式开发者；需 PlatformIO 编译烧录，nRF52840 目标无 WiFi 与 MCP 服务。
+运行在 ESP32（及仅传感器模式下的 nRF52840）上的 Model Context Protocol 服务器固件，通过 WebSocket / Streamable HTTP 上的 JSON-RPC 2.0 向 AI 客户端暴露 I2C 传感器（BME280 等 7 种）、NMEA 0183 解析、NMEA 2000/OBD-II CAN 帧解码、总线历史查询、BLE 扫描与 GATT 读取。支持多块开发板、mDNS/UDP 发现、WiFi AP 配网、可选 token 认证与 TLS，默认面向可信局域网，认证默认关闭。用 PlatformIO 构建烧录。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- MCP 协议：WebSocket + JSON-RPC 2.0，支持资源发现与订阅推送
-- 解码 NMEA 0183/2000 与 OBD-II（60+ PID），读取 6 种 I2C 传感器驱动
-- CAN/NMEA/OBD-II 持久化环形缓冲历史，可通过 MCP 查询
-- mDNS + UDP 能力广播自动发现，内置浏览器仪表盘
+- MCP over WebSocket/HTTP，支持资源发现、订阅与 4 并发客户端
+- I2C 传感器自动扫描 + 7 款驱动，NMEA 0183 多语句解析带校验和
+- NMEA 2000 PGN 与 OBD-II 60+ PID 解码，总线历史环形缓冲可经 MCP 查询
+- BLE central 扫描与 GATT 客户端（ESP32-S3），mDNS/UDP 设备发现
 
 ## 适用场景
 
-- 让 AI agent 通过 MCP 读取船载 GPS/深度/风速等 NMEA 数据
-- 用对话式工具查询 OBD-II 车辆诊断数据
-- 远程监控 I2C 传感器的实时读数与历史指标
+- 让 Claude 等 MCP 客户端直接读取船用/车载传感器数据
+- 把 I2C 传感器接入 AI 自动化工具链
+- 用 AI agent 查询和回放 CAN/NMEA 总线历史
+- 通过自然语言助手控制 BLE 设备连接与数据采集
 
 ## 场景标签
 
- · 领域:嵌入式 IoT/AI 硬件接口
+ · 领域:嵌入式/IoT 基础设施
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `82747dc5dad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `51e1e6c81145` · [字段定义](../../DATASET.md)*

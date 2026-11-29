@@ -2,9 +2,9 @@
 
 ⭐ 75 · Shell · 推送 2026-11-26 · [GitHub](https://github.com/ggml-org/convert) · [官网](https://huggingface.co/ggml-org) · 组织维护
 
-**自动将模型转换为 GGUF 格式并上传 HF 的流水线**
+**将模型批量转换为 GGUF 并上传 Hugging Face 的自动化流水线**
 
-ggml-org 维护的模型转换自动化流水线：调用 llama.cpp 的转换工具把模型目录中的模型转为 GGUF 格式，并上传到 Hugging Face 组织。需提供具备目标组织写权限的 HF_TOKEN，通过 bash 脚本运行；仅在源模型有更新时才转换，README 始终更新。ggml-org 下所有模型由 GitHub Actions 工作流每周自动转换一次，转换默认使用 llama.cpp master 分支，可通过 --llama-commit 指定提交。给需要批量维护 GGUF 模型发布的开发者与团队使用。
+ggml-org 维护的模型转换流水线：通过 convert.sh 将配置在 models/ 目录中的模型转换为 GGUF 格式并上传至 Hugging Face，要求具备目标组织写权限的 HF_TOKEN。仅在源模型更新时执行转换，README 文件始终更新；ggml-org 组织内模型由 GitHub Actions 工作流每周自动转换，也可通过 hf-job.sh 手动触发。转换默认使用 llama.cpp 最新 master，可用 --llama-commit 指定版本。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ggml-org 维护的模型转换自动化流水线：调用 llama.cpp 的转换工
 
 ## 能力要点
 
-- 自动批量转换模型为 GGUF 并上传 Hugging Face
-- GitHub Actions 工作流每周自动转换 ggml-org 全部模型
-- 转换默认使用 llama.cpp master，可用 --llama-commit 固定提交
-- 仅在源模型更新时才重新转换
+- 自动化流水线：模型转 GGUF 并上传 Hugging Face
+- 增量转换：仅当至少一个源模型更新时才转换
+- GitHub Actions 每周自动转换，支持手动触发 hf-job.sh
+- 可指定 llama.cpp 的 commit（--llama-commit）
 
 ## 适用场景
 
-- 为自己的 HF 组织批量维护 GGUF 格式模型发布
-- 定时自动跟进上游模型更新并重新转换
-- 指定特定 llama.cpp 版本保证转换一致性
+- 为 ggml-org 组织批量维护 GGUF 格式的模型仓库
+- 源模型更新后自动生成并发布新的 GGUF 版本
+- 通过指定 llama.cpp commit 复现某次转换
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+ · 领域:LLM 基础设施/模型格式转换
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9bc283a60a92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f8164bd250dd` · [字段定义](../../DATASET.md)*

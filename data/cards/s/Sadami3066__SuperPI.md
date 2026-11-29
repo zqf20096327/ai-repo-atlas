@@ -2,9 +2,9 @@
 
 ⭐ 58 · Kotlin · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Sadami3066/SuperPI) · 个人维护 · 中文 README
 
-**本地优先的个人 AI Agent 生态：手机/桌面/自托管中继/插件平台**
+**本地优先的个人 AI Agent 生态：Android 客户端+自托管中继+插件平台**
 
-由四个部分组成的 monorepo：Jetpack Compose 构建的 Android 端本地个人 Agent（长按电源键语音或输入、内置 Alpine/proot 运行 Linux 命令、无线 ADB 屏幕自动化、加载签名 .ddp 插件）；Electron + React 桌面壳通过 JSONL RPC 驱动官方 pi agent；可选的自托管 Node.js 24 中继服务负责跨设备 bot 路由、加密配对与 Memory v2 同步；以及 10 个官方插件与第三方插件模板。默认所有对话、API key 与会话保留在设备上。提供 Android APK 下载、Docker 部署中继、pnpm 构建桌面端。
+由 Android 端个人 Agent、可选自托管 Node.js Relay 与 `.ddp` 插件平台组成的本地优先生态。Android 端基于 Jetpack Compose，可运行 Alpine/proot 内的 Linux 命令、通过无线 ADB 自动化 UI、加载签名插件；Super Mode 将一次对话转为协调器，驱动持久本地/远程 worker；Memory v3 提供分预算的结构化长期记忆与多设备同步。默认数据留在设备上，仅连接用户配置的模型提供商或自托管中继。2.0.3 未发布桌面端产物（Electron 源码重写中）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Android 端内置 Alpine/proot 环境可运行 Linux 命令
-- 42 个内置模型 provider 或自定义端点接入
-- 自托管 Relay 支持加密配对、文件传输与 Memory v2 同步
-- 10 个官方 .ddp 插件与第三方插件开发模板
+- Super Mode：一个对话协调本地与远程设备 worker，流式展示进度
+- Memory v3 结构化长期记忆（个人档案/关系/事件/深度索引）+多设备同步
+- 10 个官方 `.ddp` 插件（飞书/企业微信/邮箱/高德/铁路等）与第三方插件模板
+- 内置 Alpine/proot 环境运行 Linux 命令，支持无线 ADB/Root 屏幕自动化
 
 ## 适用场景
 
-- 在手机上通过语音/文字驱动本地 Agent 执行命令与自动化
-- 自托管中继在多设备间同步记忆与路由 bot
-- 开发签名 .ddp 插件扩展 Agent 能力
+- 在 Android 手机上运行可执行命令和自动化操作的本地个人助理
+- 多台设备间同步机器人和记忆（自托管 Relay）
+- 开发签名 `.ddp` 插件扩展 Agent 能力
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`Agent 记忆` `AI 助手` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Personal AI Agent Ecosystem — Android · Desktop · Self-Hosted Relay · Plugin Platform**
 > L25: **SuperPI** is a local-first personal AI agent ecosystem:
 > L27: - **Android (`apps/android`)**: On-device personal agent built with Jetpack Compose. Long-press the power button to
+> L28: - **Super Mode**: turn one conversation into a coordinator that creates and drives persistent local workers and pai
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `7944902de912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e74202df815b` · [字段定义](../../DATASET.md)*

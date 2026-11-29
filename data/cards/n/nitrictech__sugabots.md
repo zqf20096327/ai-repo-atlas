@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
 
-**人与 AI agent 协同工作的自托管工作区平台**
+**自托管工作区：人与 AI agent 协作完成任务**
 
-由 React Web 应用、Hono API 与 PostgreSQL 组成的自托管工作区：用户创建 AI agent、将其组织进共享 pod，运行可调用内置工具与 MCP 连接的对话。账号、会话、配置与加密的 provider 凭据保存在自有数据库中；模型请求仅发往用户配置的提供商（如 Anthropic、OpenAI 或自网络内 OpenAI/Anthropic 兼容的模型服务）。本地开发需 Node.js 26+、Bun 与 Docker Compose 运行 PostgreSQL；也提供单镜像 Docker 部署方式。
+Sugabots 是自托管的多人与 AI agent 协作工作区：用户创建 bot 并组织进共享 pod，线程内可使用内置工具与 MCP 连接，bot 之间可互相求助且过程留痕。每个 bot 可绑定不同模型（Anthropic、OpenAI、兼容服务或本地模型），支持定时/webhook/GitHub 事件触发任务、工具调用审批、代码沙箱、用量计费统计与角色权限。数据存于用户自有数据库；通过一键脚本或 Docker 部署，需 Docker 与 Docker Compose。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 创建 agent 并组织进共享 pod 进行协作
-- 支持内置工具与 MCP 连接的对话运行
-- 凭据加密存储于自有 PostgreSQL，模型请求仅发往用户配置的 provider
-- 提供单镜像 Docker 部署（Railway/Render 等平台可构建）
+- 共享 pod 中多人可见相同的聊天、结果与审批记录
+- 每个 bot 可配置不同模型，包括本地模型服务器
+- 支持 Linear、Notion、Stripe、Jira、任意 MCP server 与 HTTP API 接入，工具调用可设审批
+- 定时任务/webhook/GitHub 事件触发，bot 可在隔离沙箱运行代码
 
 ## 适用场景
 
-- 在自有服务器上搭建人与 AI agent 协作的工作区
-- 通过 MCP 连接让 agent 使用外部工具
-- 团队以 pod 形式共享管理多个 agent
+- 团队在共享空间里与多个 bot 协作起草回复、核对折扣
+- 给 bot 安排每日定时任务并回看其产出
+- 接入自有 API 与 MCP server，让 bot 在审批下执行工作
+- 自托管并统计各 bot/模型的用量与成本
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Sugabots is a self-hosted workspace where people and AI agents work together.
-> L4: Create agents, organise them into shared pods, and run conversations that can use
-> L5: built-in tools and MCP connections.
+> L9: Everything stays in your own database. Bots use the model providers you choose,
+> L51: Connect Anthropic, OpenAI, any OpenAI- or Anthropic-compatible service, or a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `50cd3a546d57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2ccb153db1a5` · [字段定义](../../DATASET.md)*

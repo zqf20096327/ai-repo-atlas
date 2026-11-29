@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mahatab/synode-council-of-ai-agents) · 个人维护
 
-**让多个 AI 模型组会讨论并由主模型给出结论的桌面应用**
+**桌面应用：多模型委员会辩论，主模型给出裁决**
 
-基于 Tauri v2 + React 19 的 macOS/Windows 桌面应用。将多个模型组成委员会：顺序模式逐个接续发言，独立模式并行互不可见回答，再由指定主模型汇总为最终结论；另提供 Direct Chat 一对一模式、@提及追问、动态提示词生成、会话自动保存、token 用量与费用统计、Telegram bot 接入及四家供应商的联网搜索。云模型需自带各供应商 API key，本地模型经 LM Studio 接入。
+基于 Tauri v2（Rust 后端 + React 19 前端）的 macOS/Windows 桌面应用。核心机制：用户提问后，多个来自不同供应商的模型组成委员会讨论——Sequential 模式逐个接续回答，Independent 模式并行独立回答，再由指定的 master 模型综合出最终结论；裁决后可 @提及任一成员追问。支持 8 家云供应商 API key 加 LM Studio 本地模型、动态模型列表发现、token 用量与美元成本估算、内置 Telegram bot、4 家供应商的联网搜索。提供 Windows/macOS 安装包，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多模型委员会讨论（Sequential/Independent 两种模式）+ 主模型裁决
-- 接入 8 家云供应商并通过 LM Studio 运行本地模型，可混合组会
-- 裁决后 @ 任意成员追问，携带完整讨论上下文
-- 按模型统计 token 用量与估算美元成本
+- Council/两种讨论模式：Sequential 逐层接续或 Independent 并行独立
+- 8 家云供应商 + LM Studio 本地模型，可混合组会
+- 动态模型发现：向各供应商实时查询可用模型列表
+- token 用量与估算成本统计，API key 存于系统凭据库
 
 ## 适用场景
 
-- 让多个模型从不同角度讨论一个问题再取综合结论
-- 本地 LM Studio 模型与云模型混编同一讨论组
-- 通过 Telegram bot 在手机上与模型委员会对话
-- 追踪各供应商 API 调用的 token 消耗与成本
+- 让多个模型对同一问题分别作答再综合裁决，减少单一模型偏差
+- 通过 LM Studio 在本地隐私环境下参与委员会讨论
+- 在 Telegram 上随时向委员会提问
+- 跟踪多模型对话的 token 消耗与成本
 
 ## 场景标签
 
-`多智能体` `聊天机器人` · 领域:Agent 开发
+`多智能体` `聊天机器人` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: Synode is a desktop app for **macOS and Windows** that assembles a **council of AI models** to collaboratively tack
-> L32: - **8 cloud providers + local models** — Anthropic, OpenAI, Google, xAI, DeepSeek, Mistral, Together AI, Cohere, an
-> L90: ### Local Models (LM Studio)
+> L22: Synode is a desktop app for **macOS and Windows** that assembles a **council of AI models** to collaboratively tack
+> L41: - **8 cloud providers + local models** — Anthropic, OpenAI, Google, xAI, DeepSeek, Mistral, Together AI, Cohere, an
+> L94: ### Local Models (LM Studio)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `181b18564b91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3ba9c6d175d0` · [字段定义](../../DATASET.md)*

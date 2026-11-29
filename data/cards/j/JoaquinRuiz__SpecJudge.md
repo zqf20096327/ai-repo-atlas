@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/JoaquinRuiz/SpecJudge) · [官网](https://jokiruiz.com) · 个人维护
 
-**读取规格文档并推荐性价比最合适 AI 模型的本地 CLI**
+**面向开发者的 CLI：依据 SDD 规格推荐性价比合适的 AI 模型**
 
-面向采用 Spec-Driven Development 的开发者：在实现开始前，CLI 读取 spec-kit 工件、AGENTS.md/CLAUDE.md、编辑器规则与决策记录，由本地 Ollama 运行的 judge 模型评估项目各维度的需求强度，再与 models.yaml 目录中各模型声明的能力交叉比对，输出 good/overkill/fair/poor 评级与排名。judge 的评级必须引用规格中的真实片段，无法佐证的维度记为 unsupported 而非猜测。要求 Python 3.11+、uv 和 Ollama 0.5.0+，也支持 OpenAI 兼容端点（llama.cpp、vLLM 等）。
+读取 Spec-Driven Development 产物的本地 CLI：解析 constitution.md/spec.md/plan.md/tasks.md 及 AGENTS.md、CLAUDE.md 等上下文文件，由本地 judge 模型（默认经 Ollama）估算项目需求档位，与 data/models.yaml 模型目录交叉评分，输出按适配度排序的模型清单与预算区间。judge 需引用规格原文作证据，引用不存在则整份评估作废；数据不足时区分 Sufficient/Scarce/Insufficient 三种状态。默认全部在本机运行，规格不上传第三方服务；judge 也可改接 OpenAI 兼容端点。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从规格工件出发按需求强度为 37 个目录模型评级排名（含价格与开源信息）
-- judge 评级须引用规格片段并核验其真实存在，未佐证维度不参与计算
-- 输出预算包络（envelope），区分 single 与 escalating 两种实施模型策略
-- 数据状态显式声明（Sufficient/Scarce/Insufficient），并支持 --json 脚本化输出
+- 本地 judge 评分，要求引用规格原文并校验引用真实存在
+- 支持 single/escalating 两种执行模式输出预算区间
+- judge 可改接 llama.cpp、vLLM、LM Studio 等 OpenAI 兼容端点
+- 读取 spec-kit 产物、AGENTS.md、.cursorrules 等多种上下文来源
 
 ## 适用场景
 
-- 规格写完后、动手实现前选一个够用不浪费的模型
-- 在本地完成评估，避免规格内容或 API 调用费用外泄
-- 决定任务集是用单一模型还是按任务升级模型来实施
+- 完成规格编写后决定用哪个模型实现项目
+- 避免为简单任务购买过强模型或因模型不足返工
+- 在不上传规格的前提下本地完成模型选型
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 选型
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: SpecJudge reads your Spec-Driven Development artifacts and tells you which AI model actually
+> L44: SpecJudge puts that decision at the one moment it's cheapest to make it: the specs exist, but
 > L50: Ollama 0.5.0+ with at least one local model. The version matters:
-> L156: `rating-rules.yaml` cross that demand against each model's declared capability. The best **fit**
+> L155: The judge estimates how demanding your project is across a few dimensions. Declarative rules in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d0669b005481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `35f4f64ec372` · [字段定义](../../DATASET.md)*

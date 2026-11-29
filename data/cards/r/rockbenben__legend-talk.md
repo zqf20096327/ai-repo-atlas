@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rockbenben/legend-talk) · [官网](https://talk.newzone.top/) · 个人维护 · 中文 README
 
-**与161位思想家多轮圆桌辩论的AI对话应用**
+**与161位思想家进行多轮AI圆桌辩论的本地优先网页应用**
 
-面向终端用户的Web应用：将2–10位历史或当代思想家（内置161位预设，可自定义）组织成多轮辩论，每轮各角色以自身思想框架发言，AI主持人归纳分歧并引出下一轮；用户作为chair可中途引导、编辑重生成、分支对话。支持25家API提供商及任意OpenAI兼容本地端点（Ollama、LM Studio等），本地优先存储、18种语言、零CDN。自行部署需npm安装并填入API key；部分提供商默认经公共CORS代理转发（密钥会经过该代理）。
+浏览器端 React 应用：将 2–10 位预设思想家组成多轮辩论，每轮各角色从自身框架发言，AI 主持人归纳分歧并抛出下一轮开放问题。用户可输入话题由 AI 自动组局、手选阵容、随机开局或与单一思想家 1对1 对话；支持中途重定向、编辑重生成、分支、AI 摘要、搜索与分享。local-first 存储于 IndexedDB/localStorage，API key AES 加密，需用户自备 key。MIT 许可，支持 18 种语言界面。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 2–10位思想家多轮辩论+AI主持人归纳分歧与开放问题
-- 内置161位思想家预设，15个领域，支持自定义角色
-- 25家API提供商开箱即用，任意OpenAI兼容地址可接入本地模型
-- 本地优先（IndexedDB双写）、零CDN、18种语言、对话可分享/导出
+- 161 位预设思想家、15 个领域，可即时创建自定义角色
+- AI 主持人逐轮综合分歧并生成下一轮引导问题
+- 开箱接入 24 个 provider，兼容任意 OpenAI-compatible API 与本地服务器
+- local-first：零 CDN、自托管字体，可离线并在受限 WebView（如微信）中运行
 
 ## 适用场景
 
-- 让观点冲突的思想家就一个话题展开多轮辩论
-- 与任意一位思想家进行1对1对话
-- 通过分享链接或Markdown/JSON导出保存和传播圆桌讨论
+- 输入一个话题，让观点冲突的思想家自动组局辩论
+- 手选 thinkers 组圆桌，在辩论中作为主持人引导方向
+- 通过 OpenAI-compatible 地址连接本地模型进行 1对1 对话
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L35: Legend Talk convenes 2–10 historical or contemporary thinkers into a multi-round debate. Each round, every voice ar
-> L65: - **Moderator** — after each round, an AI moderator synthesizes it: groups claims by idea, names an angle the round
+> L117: 24 providers out of the box — international, China-based, and aggregators:
+> L165: Build and host the `dist/` folder on any static host (Vercel, Netlify, GitHub Pages, …):
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9c3d0cdb0ad2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1e56313753a1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 61 · Go · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/weaviate/weaviate-go-client) · 组织维护
 
-**Weaviate 数据库的官方 Go 客户端库**
+**Weaviate 向量数据库的 Go 语言客户端库**
 
-Weaviate 向量数据库的原生 Go 客户端，供开发者在 Go 程序中连接 Weaviate 实例（如 localhost:8080）、获取实例元信息并进行数据操作。通过 go get 安装 v5 版本并在 go.mod 中声明依赖；README 标注 v5.0.0 因 go.mod 文件格式错误无法安装，建议使用 v5.0.1 及以上版本。仓库由 weaviate 组织维护，附文档链接与构建状态。
+为 Weaviate 提供的 Go 语言客户端，声明为惯用（idiomatic）风格。通过 go get 安装后，在项目中导入包并创建 client 实例即可使用；仓库附带使用 Weaviate 核心功能与 API 的示例，并指向官方文档。README 内容极简，未说明版本兼容细节之外的特性、许可或维护状态。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@ Weaviate 向量数据库的原生 Go 客户端，供开发者在 Go 程序中连
 
 ## 能力要点
 
-- Weaviate 的原生 Go 客户端
-- 通过 go get 安装，go.mod 声明依赖
-- README 明确提示 v5.0.0 版本不可安装，需 v5.0.1+
+- 提供惯用 Go 风格的 Weaviate 客户端
+- go get 一行安装，v6 版本
+- 仓库附带 Weaviate 核心功能与 API 的使用示例
 
 ## 适用场景
 
-- 在 Go 项目中接入 Weaviate 向量数据库
-- 连接本地或远程 Weaviate 实例并获取元信息
+- 在 Go 项目中连接和操作 Weaviate
+- 参考示例了解通过 Go 客户端使用 Weaviate 的方式
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:数据库/开发工具
 
 ## 证据(README 行号)
 
-> L3: A native Go client for Weaviate.
-> L7: > :warning: `v5.0.0` cannot be installed due to a malformed `go.mod` file.
+> L4: An idiomatic Go client for Weaviate.
+> L9: go get github.com/weaviate/weaviate-go-client/v6@latest
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d9056238b1e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `896f52ae1a85` · [字段定义](../../DATASET.md)*

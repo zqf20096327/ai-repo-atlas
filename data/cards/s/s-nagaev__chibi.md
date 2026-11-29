@@ -1,10 +1,10 @@
 # s-nagaev/chibi
 
-⭐ 57 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/s-nagaev/chibi) · [官网](https://chibi.bot) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/s-nagaev/chibi) · [官网](https://chibi.bot) · 个人维护
 
-**自托管的 Telegram AI 伴侣机器人，编排多家模型提供商与工具**
+**自托管 Telegram AI 伴侣机器人：编排多家模型执行任务**
 
-自托管、异步运行的 Telegram 机器人，以对话为入口编排多个 AI 提供商、工具与子代理，产出代码修改、研究综合、媒体生成等结果。支持十余家第一方 LLM 提供商、多家推理聚合商及 Ollama/vLLM 等本地端点，具备递归子代理委派、后台异步任务、文件系统与终端访问、MCP 工具集成、持久化记忆与内置技能机制，并可生成图像、视频、音乐与语音。通过 pip 安装为 CLI 后台服务，或用 Docker Compose 部署；各提供商需自备 API key，提供用户/群组白名单与终端执行审核等安全配置。
+Chibi 是一个自托管的异步 Telegram 机器人，将多个 AI 提供商、工具与子代理编排为一个对话界面，产出代码修改、研究综述、图像/视频/音乐生成与运维任务结果。核心机制包括：按任务路由不同模型、可递归派生的并行子代理、后台异步长任务、文件系统与终端工具（带审核）、持久记忆与上下文自动摘要、MCP 扩展（GitHub/浏览器/数据库等）。需为每个提供商配置 API key，支持用户白名单与访问控制。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单一会话内多提供商编排，可按任务路由并中途切换模型
-- 递归子代理委派与后台异步任务执行
-- MCP 工具集成（GitHub、浏览器自动化、Docker、数据库、Blender/Figma 等）
-- 支持图像/视频/音乐/语音生成，及 Ollama/vLLM 等本地 OpenAI 兼容端点
+- 同一对话内多提供商编排，可中途切换模型并按成本/能力/速度选择
+- 递归子代理与后台异步任务执行
+- MCP 集成（GitHub、浏览器、数据库、Docker、Blender/Figma）
+- 图像/视频/音乐/语音多模态生成，支持自定义 skills 目录
 
 ## 适用场景
 
-- 在 Telegram 里让子代理并行跑测试并修复代码
-- 让多个研究代理汇总资料并按期交付综合报告
-- 自托管一个统一入口调用各家模型与创意生成工具
-- 团队用它审查 PR 并通过 MCP 更新文档
+- 在 Telegram 中让子代理并行跑测试、分析失败并给出修复建议
+- 派研究代理汇总资料并定时交付综述报告
+- 生成配图与音乐等多模态内容
+- 通过 MCP 让机器人审查 PR 并更新文档
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L27: **Chibi** is an asynchronous, self-hosted **Telegram-based digital companion** that orchestrates multiple AI provid
-> L33: - **Autonomous execution.** Sub-agents work in parallel; long tasks run asynchronously.
-> L45: - **Alibaba Cloud** (Qwen)
+> L39: Chibi supports multiple providers behind a single conversation. Add one key or many - Chibi can route per task.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `bb44b3a4bd70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `edb58cae4f84` · [字段定义](../../DATASET.md)*

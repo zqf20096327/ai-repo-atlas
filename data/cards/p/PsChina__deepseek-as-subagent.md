@@ -1,10 +1,10 @@
 # PsChina/deepseek-as-subagent
 
-⭐ 61 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/PsChina/deepseek-as-subagent) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/PsChina/deepseek-as-subagent) · 个人维护
 
-**把 DeepSeek 作为子代理运行在 Claude Code/Codex 内的 MCP 服务器**
+**让 DeepSeek 作为子代理在 Claude Code/Codex CLI 内运行的 MCP 服务器**
 
-面向 Claude Code 与 Codex CLI 用户的 MCP 服务器：将 DeepSeek 托管 API 或任意 OpenAI 兼容本地模型封装为拥有独立 agent loop 的子代理，主代理通过 delegate_to_deepseek（编码，含 Bash/文件写入）或 delegate_to_deepseek_readonly（只读分析）委托完整逻辑单元，以节省主模型的端到端 token。提供后台任务（start/send/cancel）、Flash/Pro 双模型档位、工作区路径边界、执行租约与写入变更日志的恢复握手。Bash 运行在受信主机上，非 OS 沙箱；需 Python 3.10–3.12，通过 install.sh 安装并用哈希锁定的依赖。
+以 MCP 服务器形式把 DeepSeek 或本地 OpenAI 兼容模型接入 Claude Code/Codex CLI 作为子代理：被配置模型拥有独立的 7 工具代理循环（Read/Write/Edit/Bash/Glob/Grep/NotebookEdit），文件访问限定在工作区内，Bash 受限且凭证隔离。提供编码委托与只读分析委托两类入口、Flash/Pro 模型路由、可转向后台任务、任务契约（工具权限/读写范围/调用预算）与变更日志恢复机制。需 Python 3.10–3.12，面向已使用 Claude Code 等 MCP 客户端的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 子代理拥有独立 agent loop（工具分发、文件 I/O、可选命令执行、多轮推理）
-- 编码/只读两种能力档位，工具集固定（Read/Write/Edit/Bash/Glob/Grep 等）
-- 后台可转向任务与跨进程执行租约（同一工作区仅一个执行）
-- Write/Edit/NotebookEdit 变更日志与恢复-验证-确认握手
+- 子代理独立 7 工具循环：工具分发、文件 I/O、可选命令执行与多轮推理
+- 编码/只读双通道：只读 API 无 Bash 与 Docker/Podman 依赖
+- 任务契约：委托级工具权限、工作区相对读写范围与调用预算
+- 崩溃安全的变更日志与恢复确认握手
 
 ## 适用场景
 
-- 在 Claude Code/Codex 中把多文件实现、重构、测试生成委托给更便宜的模型
-- 把大文件量只读分析（日志扫描、ETL）交给子代理执行以省 token
-- 用本地 OpenAI 兼容服务替代 DeepSeek 托管 API 跑子代理
+- 把多文件实现、机械重构、测试生成委托给更便宜的模型
+- 静态文件分析交给只读委托通道
+- 用本地 OpenAI 兼容模型替代托管 API 做子代理执行
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: > Run DeepSeek — or your own OpenAI-compatible local model — as a **real sub-agent** inside Claude Code / Codex CLI
-> L77: - **MCP server** (Python, stdio transport)
-> L135: The MCP server itself is client-agnostic. Install `requirements.lock` with
+> L84: This project gives the configured model **its own agent loop**: tool dispatch,
+> L91: - **MCP server** (Python, stdio transport)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `75e69faac85d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1b06ff2989cb` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 60 · Clojure · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
-**自主软件工厂：写需求规格，自动产出通过测试的 PR**
+**自主软件工厂：写一份 spec，自动产出带 PR 的完整开发流程**
 
-面向开发者的自主软件开发系统：用户以英文或 EDN 编写 spec，系统由一组专门化 agent 按 explore→plan→implement→verify→review→release→observe 阶段协作，生成代码、跑测试、自查并开 PR；发布后监控循环可持续 72 小时自动处理评审意见直至合并。四层嵌套控制环加 meta-agent 治理，策略门禁与 token/成本/时间硬预算约束每步转换，所有决策产出证据链。LLM 后端经 OpenCode 接入 Claude Code、Codex CLI 等，容器运行时默认 Podman、支持 Docker。端到端流程目前在 Clojure 项目上可用。
+Miniforge 是一个自主软件开发系统，用户用自然语言或 EDN 写 spec，由多个专用 agent（Planner/Implementer/Tester/Reviewer/Releaser）按探索-计划-实现-验证-评审-发布-观察的流水线协作，生成代码、跑测试并开启 PR。通过四层嵌套控制循环（团队循环、内部循环、观察循环、元循环）治理执行：策略门禁校验每个产物，预算上限（token/成本/时间）作为硬停止，发布后 PR 监视器可自主处理评审意见。基于 Babashka/Clojure 构建，需外部 LLM CLI 后端与容器运行时，全流程目前端到端支持 Clojure 项目。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四层嵌套控制环：团队循环、内循环修复、72 小时 PR 监控、meta-agent 治理
-- 策略门禁（语法/lint/密钥/测试/覆盖率）与 token/成本/时间硬预算
-- 规格可写为 Clojure EDN 或带 YAML frontmatter 的 Markdown
-- DAG 执行器在隔离 worktree 中并行运行任务，每任务独立预算
+- 四层嵌套控制循环：团队协作、阶段内生成-校验-修复、PR 监视、元 agent 治理
+- 策略门禁（语法/lint/无密钥/测试通过/覆盖率）与 token/成本/时间预算硬停止
+- 每个阶段产出 evidence bundle，决策可追溯
+- 发布后监视器最长自主运行 72 小时，处理评审反馈并尝试合并
 
 ## 适用场景
 
-- 写一份 spec 让系统自动实现功能、跑测试并开 PR
-- 小改动走 Quick Fix 工作流快速完成
-- 发布后让监控循环自动回应评审意见并尝试合并
+- 写一份 spec 让 agent 团队完成功能开发并开出 PR
+- 对小型明确改动走 Quick Fix 流程快速修复
+- 需要预算限制与决策留痕的自治开发流程治理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: Miniforge is an autonomous software factory. You describe what you want — in
-> L82: - An LLM backend: OpenCode CLI, Claude Code
-> L23: Miniforge runs four nested control loops — a team of agents does the work,
+> L7: Miniforge is an autonomous software factory. You describe what you want in plain English or structured EDN.
+> L8: Miniforge plans the work, writes the code, runs tests, reviews itself, and opens a PR. No prompt engineering. No
+> L23: A team of agents does the work; a tight inner loop enforces quality at every step.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b12648a75bf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b9b4fc0bc16d` · [字段定义](../../DATASET.md)*

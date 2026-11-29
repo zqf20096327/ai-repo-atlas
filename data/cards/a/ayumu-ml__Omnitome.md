@@ -2,9 +2,9 @@
 
 ⭐ 59 · JavaScript · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayumu-ml/Omnitome) · [官网](https://github.com/ayumu-ml/Omnitome/releases) · 个人维护
 
-**本地优先 AI 阅读应用：有界语义压缩+逐句溯源**
+**本地优先 AI 阅读应用：有损边界语义压缩与可溯源引用**
 
-面向需要大量阅读技术书籍、论文与非虚构文本的用户，Omnitome 以 Tauri 桌面应用形式提供文档阅读系统：摄取 PDF/EPUB/DOCX/Markdown/RTF/网页 URL 后生成约 7:1 压缩比的压缩章节，每句压缩文本携带 [SOURCE] 溯源徽章，可通过 BGE-M3 重排序锚定回原文段落；缺失溯源的句子以弱化样式标记。支持四套阅读主题、同步句级跟踪的 Kokoro-82M 本地语音朗读。本地模式配合 Ollama/LM Studio 全程离线运行；可选配置 OpenRouter/Gemini 云端合成。仅提供 Windows x64 安装包，未签名会触发 SmartScreen 警告。
+基于 Tauri v2 的 Windows 桌面阅读应用，核心机制是「有损边界语义压缩」（约 7:1 压缩比、每章 250–360 词）而非摘要：将 PDF/EPUB/DOCX 等文档切成数学均衡的语义片段，每个合成句子带可点击引用徽章，无法对齐原文的句子以虚线下标标记为缺陷。面向阅读长篇网文与技术书籍的用户。默认零数据外传，本地推理用 Ollama/LM Studio，也可接入 OpenRouter/Gemini/Claude/OpenAI API；本地嵌入/重排/TTS 模型（BGE-M3、BGE Reranker v2、Kokoro-82M）经 FP16 CUDA 运行，要求最低 4GB VRAM。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 约 7:1 有界语义压缩，保留定理、公式与论证
-- 逐句确定性溯源徽章，锚定原文段落
-- Kokoro-82M 设备端语音朗读与句子同步跟踪
-- 本地模式零数据出站；可选云端合成
+- 有损边界语义压缩（~7:1），每章 250–360 词并保留完整上下文
+- 每个合成句子带可点击引用徽章，未验证句子标记为缺陷
+- 100% 本地运行：SQLite 本地存储，支持 Ollama/LM Studio 离线推理
+- 端侧 Kokoro-82M 神经语音朗读，含句子级同步跟踪
 
 ## 适用场景
 
-- 大量阅读技术书籍与论文，读压缩版并随时核对原文
-- 离线/隐私环境下完成文档摄取与语音朗读
-- 拖入 PDF/EPUB 等多格式文档建立可过滤的书库
+- 快速消化上千章网文或千页技术书而不丢关键细节
+- 核验 AI 压缩阅读内容与原文的一致性（点击引用回溯）
+- 离线/隔离环境下私密阅读与文档处理
+- 本地神经网络语音听书
 
 ## 场景标签
 
-`语音合成` `文档解析` · 领域:内容生成
+`文档问答` `文档解析` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7:  A Local-First Neural Reading System with Loss-Bounded Semantic Compression, Deterministic Vector Provenance, and On
-> L171: - **Offline / Local Mode (100% Private):** When paired with a local LLM runner (Ollama or LM Studio), all operatio
-> L172: - **Cloud Synthesis Mode (Optional):** When a user explicitly configures a cloud AI provider (OpenRouter or Google
+> L5:  A Local-First Neural Reading System with Loss-Bounded Semantic Compression, Deterministic Vector Provenance, and On
+> L74: Every single synthesized sentence in an Omni Chapter carries an interactive, clickable citation badge (e.g., `[p12]
+> L83: * **GPU / VRAM:** Minimum **4 GB VRAM** (e.g., NVIDIA GeForce RTX 3050 Laptop GPU or desktop equivalent). Omnitome 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `becd4627fec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0b4a79c29571` · [字段定义](../../DATASET.md)*

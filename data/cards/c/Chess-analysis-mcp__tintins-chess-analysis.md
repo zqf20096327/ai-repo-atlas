@@ -2,15 +2,15 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://chess-analysis-mcp.github.io/tintins-chess-analysis/) · 个人维护
 
-**Stockfish 引擎复盘加 LLM 讲解的国际象棋教练应用**
+**国际象棋复盘教练：Stockfish 引擎分析 + LLM 白话讲解**
 
-单进程 Python 应用：内置 Stockfish 引擎池对整局棋复盘，输出失误清单、胜率图、评估条与着法箭头，可从 Lichess/Chess.com 按用户名拉取或粘贴 PGN 导入棋局。AI 讲解部分通过 headless claude -p（使用 Claude 订阅）或本地模型/OpenAI 兼容提供者运行，把引擎结论转成自然语言；引擎复盘本身无需 AI 即可工作。同时提供 Claude Code 的 MCP 服务器与共享同一引擎会话的 FastAPI 网页棋盘，另有带 Glicko-2 评分的战术题训练模式。
+以 Stockfish 引擎池为核心的复盘工具：扫描整局找出失误（按 win% 下降阈值分级），再用 LLM 生成基于引擎行棋依据的白话解释。MCP 服务器接入 Claude Code 终端使用，FastAPI 网页棋盘与终端共享同一引擎与会话；AI 教练聊天通过 headless claude CLI 使用 Claude 订阅，也可指向本地模型或 OpenAI 兼容供应商。支持 Lichess/Chess.com 按用户名取局与 PGN 粘贴，附带 Glicko-2 评分的战术题训练与错题转题。引擎分析部分无需任何模型即可工作。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Stockfish 全局复盘：失误清单、逐侧准确率、胜率图、多 PV 箭头
-- AI 教练（Snowie）基于引擎事实生成文字讲解与对话
-- MCP 服务器与网页棋盘共享同一引擎与复盘会话
-- 战术题训练（Glicko-2 评分、Storm 计时、自身失误转化为题目）
+- 引擎全盘复盘：失误分级清单、准确率、eval 条与 win graph
+- LLM 白话解释基于预计算的引擎事实，非模型猜测
+- 双入口共享分析：Claude Code MCP 服务器与网页棋盘同一进程
+- Glicko-2 战术题训练，可将自己过往失误转成练习题
 
 ## 适用场景
 
-- 复盘 Lichess/Chess.com 或粘贴 PGN 的对局并看文字解释
-- 在 Claude Code 终端里做棋局分析
-- 针对自己反复出现的失误模式做战术训练
+- 复盘自己在 Lichess/Chess.com 的对局并理解每步失误原因
+- 在 Claude Code 中用自然语言请求分析棋局
+- 按弱点过滤战术题做针对性训练
 
 ## 场景标签
 
- · 领域:游戏/棋类分析工具
+ · 领域:游戏/棋类训练工具
 
 ## 证据(README 行号)
 
 > L9: real **Stockfish** lines instead of guessed. Under the hood it reviews your game with the engine and
-> L34: > engine review itself (mistake list, eval bar, win graph, arrows) works without any of it.
+> L26: > **Requires a Claude subscription** *(or a local model)***.** The AI-coach explanations and chat
+> L75: One Python process holds one Stockfish engine pool and one in-memory review session. The MCP server
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2d7fa458509b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `881391dcd585` · [字段定义](../../DATASET.md)*

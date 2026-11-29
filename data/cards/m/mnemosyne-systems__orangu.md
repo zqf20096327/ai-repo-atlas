@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 组织维护
 
-**全离线的终端 AI 编程环境，含自研 Rust GGUF 推理引擎**
+**面向终端开发者的本地离线 AI 编码环境（CLI）**
 
-纯 Rust 端到端实现的三层本地 AI 编码栈：orangu 终端编码/代码评审环境（交互式双栏 /review、LLM 驱动的带置信度 /auto_review、/create_patch 生成补丁）、orangu-coordinator 按需模型管理与代理、orangu-server 原生 GGUF 推理引擎（不依赖 llama.cpp/Python），支持 CPU/Vulkan/Metal/CUDA/ROCm，服务 17 个模型家族并提供 OpenAI 兼容 API 与文生图。另含 Tree-sitter 知识图谱、语义搜索、Git/构建自动化、MCP 客户端与 Agent 技能机制。面向重视隐私与离线环境的开发者，GPLv3 许可。
+用 Rust 端到端实现的三层本地编码栈：终端编码环境（代码评审、Git 工具、知识图谱、语义搜索）、按需启停模型服务器的协调代理，以及纯 Rust 的 GGUF 推理引擎（不依赖 llama.cpp/ggml/Python）。提供交互式 /review 与带置信度评分的 /auto_review 两种评审流程、/create_patch 生成补丁，各层通过 OpenAI 兼容 API 通信。下载服务器与模型后可完全离线运行，通过 curl 脚本安装或从源码编译。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 纯 Rust 三层栈：终端环境 + 模型协调器 + 原生 GGUF 推理引擎
-- 交互式 /review 与带置信度评分的 LLM 自动评审（/auto_review）
-- CPU/Vulkan/Metal/CUDA/ROCm 硬件加速，多重量化格式支持
-- Tree-sitter 知识图谱、语义搜索、MCP 客户端与 SKILL.md 技能发现
+- 三层 Rust 栈：终端 CLI、模型协调代理、原生 GGUF 推理引擎
+- 双模式代码评审：交互式两栏 diff /review 与 LLM 置信度评分 /auto_review
+- 支持文本/图像/视频/语音生成端点（Qwen-Image、LTX-2.5、Qwen3-TTS）
+- MCP 客户端、SKILL.md 技能发现与 AGENTS.md 跨会话记忆
 
 ## 适用场景
 
-- 在无网络或涉密环境中进行本地 AI 辅助编码与代码评审
-- 把评审发现经 /create_patch 直接生成并应用补丁
-- 用本地 GGUF 模型搭建私有 chat/embedding/文生图推理服务
+- 在无网络环境（air-gapped）中运行 AI 编码助手处理敏感代码
+- 在终端内完成 diff 评审并让模型直接生成补丁
+- 用本地 GGUF 模型做代码补全、语义搜索与知识图谱分析
+- 在单张 GPU 显存约束下自动切换/启停模型服务
 
 ## 场景标签
 
-`代码审查` `推理引擎` `编码 Agent` · 领域:编码与开发
+`代码审查` `知识图谱` `语义搜索` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **orangu** is a local, workspace-aware, tool-driven coding environment for your terminal.
+> L7: **A complete, self-contained AI coding stack:** It ships all three layers, written end-to-end in Rust:
 > L10: 3. **`orangu-server`** - Native, pure-Rust GGUF inference engine (**no llama.cpp, no ggml, no Python**).
-> L108: - **`/review` (Interactive Review)**: Full-screen two-pane reviewer (diff vs. checklist). Mark files approved/reje
-> L121: - **Single-File Bundles**: Package the server and a model into a standalone binary with `orangu-server bundle <mod
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8cb564d80c98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b96adbc208ab` · [字段定义](../../DATASET.md)*

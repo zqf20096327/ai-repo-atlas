@@ -2,9 +2,9 @@
 
 ⭐ 65 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/yanstd888/node2mint) · 个人维护
 
-**自托管 AI 市场与 OpenAI 兼容 API 网关：令牌计费+托管交易**
+**自托管 AI 数字商品市场与 OpenAI 兼容 Go API 网关**
 
-基于 Next.js 15、Go 1.22、PostgreSQL 16、Redis 7 与 Caddy 2 的全栈平台，包含三部分：数字产品市场（托管交易、卖家店铺、退款）、令牌计费引擎（行级锁原子账本、动态令牌计量、Redis 限流）、以及 OpenAI 兼容的 /v1/chat/completions 网关，支持上游供应商（OpenAI、Anthropic、自定义端点）健康检查与熔断故障转移。支付支持 Stripe、DOKU、QRIS/银行转账与 TRC-20 USDT。面向需自建 AI 转售或令牌市场业务的运营者，以 Docker Compose 部署。
+以 Next.js 15 + Go 1.22 + PostgreSQL 16 + Redis 7 构建的自托管全栈平台，整合数字商品市场、代币计费引擎与 OpenAI 兼容 API 网关。网关提供 /v1/chat/completions 端点，上游为 OpenAI、Anthropic 及自定义端点，带健康检查与熔断故障转移；余额增减使用行级锁事务。市场模块含托管结算、订单退款、卖家店铺管理，支付支持 Stripe、DOKU、QRIS、银行转账与可选 TRC-20 USDT。内置推荐返佣系统、50+ 前端模板、英/印尼双语界面与 Telegram 通知。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- PostgreSQL SELECT FOR UPDATE 行级锁的原子余额账本
-- OpenAI 兼容网关，上游多供应商健康检查与熔断故障转移
-- 托管交易（escrow）结算与联盟佣金/推荐引擎
-- Stripe/DOKU/QRIS 银行转账/TRC-20 USDT 多渠道支付
+- OpenAI 兼容 /v1/chat/completions 网关，上游健康检查与熔断故障转移
+- PostgreSQL 行级锁原子账本，防余额负数与重复扣款
+- 市场托管结算与推荐/返佣引擎
+- Stripe、DOKU、QRIS、银行转账及可选 TRC-20 USDT 支付
 
 ## 适用场景
 
-- 自建 AI 模型转售服务并按令牌用量计费
-- 搭建带托管交易与卖家店铺的数字产品市场
-- 为 OpenAI SDK、Cursor、Cline 等客户端提供统一的 API 接入与计费
+- 自托管转售 AI 模型访问并按代币计费
+- 出售提示词、微调模型、数据集等数字商品
+- 面向印尼本地渠道收取代币充值费用
+- 为团队或客户提供统一 API 网关与用量配额
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L9:  Self-hosted AI marketplace, token billing engine, and OpenAI-compatible API gateway with atomic ledger balances, pr
-> L62:  OpenAI-Compatible <code>/v1/chat/completions</code>: Serves upstream models to client apps, SDKs, Cursor, and Clin
+> L40: * 🔄 **Automated Provider Failover:** Outbound AI chat completions automatically route through active upstream provi
 > L172: |`POST`|`/v1/chat/completions`|Bearer API Key|OpenAI-compatible chat completions with failover|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c9d7b3a792d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b10e9e0777c6` · [字段定义](../../DATASET.md)*

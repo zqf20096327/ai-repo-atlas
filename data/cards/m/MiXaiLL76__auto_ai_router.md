@@ -2,9 +2,9 @@
 
 ⭐ 60 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/MiXaiLL76/auto_ai_router) · [官网](https://mixaill76.github.io/auto_ai_router/) · 个人维护
 
-**面向多 LLM API 的高性能代理路由与负载均衡网关**
+**为开发者路由 LLM API 请求的代理网关，提供负载均衡与限流**
 
-用 Go 编写的 LLM API 代理路由器：将请求路由到 OpenAI、Vertex AI、Gemini AI Studio、Anthropic、Comet API 及其他 Auto AI Router 实例。机制包括按模型的多凭据轮询负载均衡、按凭据/模型的 RPM/TPM 速率限制、重复出错自动封禁（fail2ban）、Prometheus 指标、LiteLLM 数据库集成（消费日志与 API key 认证）、全 SSE 流式支持与环境变量凭据管理。以源码构建或 Docker 镜像方式部署，文档托管于 GitHub Pages，Apache 2.0 许可。
+Go 编写的 LLM API 代理路由器：将请求路由到 OpenAI、Vertex AI、Gemini AI Studio、Anthropic、Comet API 等上游及其他 Auto AI Router 实例。关键机制包括按模型多凭证的轮询负载均衡、每凭证/每模型的 RPM/TPM 限流、基于重复错误的自动封禁（fail2ban）、Prometheus 指标、SSE 流式转发，以及与 LiteLLM DB 集成实现消费记录与 API key 认证。此 fork 另含独立的健康检查服务（Kafka/Redis）与 Yandex 搜索透传端点。通过源码构建或 Docker 镜像运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多提供商路由：OpenAI、Vertex AI、Gemini、Anthropic、Comet API、代理链
-- 按凭据轮询负载均衡与 RPM/TPM 速率限制
-- fail2ban 式重复出错自动封禁提供商
-- Prometheus 指标与 LiteLLM DB 消费日志/key 认证集成
+- 多上游路由：OpenAI、Vertex AI、Gemini、Anthropic、Comet API、代理链
+- 每凭证/每模型的 RPM/TPM 限流与轮询负载均衡
+- 重复错误自动封禁上游凭证，支持 Prometheus 指标
+- LiteLLM DB 集成：消费记录与 API key 认证
 
 ## 适用场景
 
-- 为多个 LLM 提供商凭据做统一接入与负载均衡
-- 在凭据额度或故障之间自动切换与封禁
-- 团队统一计量 LLM 消费并按 API key 认证
+- 为团队聚合多个 LLM API 凭证并自动分流请求
+- 按模型和凭证维度限流并监控请求延迟
+- 上游反复报错时自动剔除凭证保持服务可用
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: High-performance proxy router for LLM APIs with automatic load balancing, rate limiting, and fail2ban protection. Ro
 > L12: - **Multi-provider support** — OpenAI, Vertex AI, Gemini, Anthropic, Comet API, Proxy chains
+> L14: - **Rate limiting** — per-credential and per-model RPM/TPM controls
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a59b38ef407b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4cdf0a30a4c6` · [字段定义](../../DATASET.md)*

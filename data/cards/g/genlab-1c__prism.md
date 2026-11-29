@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
 
-**LLM 生成 1С:Предприyme (BSL) 代码的可执行基准测试与排行榜**
+**评测 LLM 生成 1C:Enterprise (BSL) 代码质量的开源基准**
 
-PRISM 是一个开放的可执行基准测试：让各类 LLM（Claude、GPT、Gemini、GigaChat、YandexGPT 等）编写 1С:Предприятие 平台的 BSL 代码，并通过编译器、隐藏测试与 headless-1С 在 Docker 中的实际执行来评分。评分按 SMOP 四轴（语法、语义、最优性、平台）输出向量而非单一分数。面向 1С 开发者与研究者选型；含 35 个任务、174 个测试用例、60 个模型的排行榜。需要 Docker、Python 3.10+、make；平台类任务需自带 1С 教育版发行版与模型 API 密钥。
+PRISM 是一个可执行的 1C:Enterprise (BSL) 代码生成基准，采用 SMOP 方法（Syntax·Meaning·Optimization·Platform）对生成的代码进行四轴评估，并通过编译器、隐藏测试和针对配置的运行来执行代码。任务分为 A 类（纯 BSL 算法，在 OneScript 中运行）和 B 类（针对 headless-1C Docker 容器中的合成数据库运行的平台任务）。每个任务都有一个必须通过其自身隐藏测试的参考解决方案。结果在模型适配器下方的公共排行榜上发布；L2 专家评估目前处于计划阶段。该项目声明它正处于建立任务库的阶段，并正在征集社区贡献。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ PRISM 是一个开放的可执行基准测试：让各类 LLM（Claude、GPT、G
 
 ## 能力要点
 
-- SMOP 四轴评分：实际编译、测试执行与 headless-1С 运行验证
-- 通过 OpenRouter/GigaChat/YandexGPT 及任意 OpenAI 兼容接口（含本地 Ollama/vLLM）生成
-- 成本预估（--dry-run）、预算上限（--max-cost）、断点续跑（--resume）
-- 任务按 1С 技能打标签，可查看模型在各技能上的表现切片
+- SMOP 四轴评估（S/M/O/P 向量），通过执行而非仅通过 pass/fail 进行验证
+- 针对 OpenRouter、GigaChat、YandexGPT 以及任何兼容 OpenAI 的端点（Ollama/vLLM 本地）的模型适配器
+- 通过 --mock 进行离线试运行，通过 --max-cost 和 dated price 表进行成本跟踪
+- 包含 35 个任务 / 174 个测试用例的数据集，发布在 HuggingFace 上；2,275 次生成和 65 个模型在公共排行榜上
 
 ## 适用场景
 
-- 为 1С 项目选型：比较各家 LLM 写 BSL 代码的表现
-- 复现或自行运行基准测试，验证模型在自建任务上的能力
-- 研究域特定平台上 LLM 代码生成的评估方法
+- 我想知道哪些神经网络能更好地为 1C 编写代码，并获得可复现的结果
+- 我想评估 1C 中 vibe coding 的适用性
+- 我想通过标签研究特定技能上的模型性能（strings, dates, queries, metadata）
+- 我想提交自己的任务并运行模型
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Исполняемый бенчмарк генерации кода 1С:Предприятие (BSL) с помощью ИИ.
-> L27: **PRISM** — открытый бенчмарк, который измеряет, **насколько хорошо ИИ пишет код для
-> L30: спектр) и **проверяет код исполнением** — компилятором, тестами и запуском против конфигурации.
+> L47: - **Адаптеры к API моделей** — OpenRouter (Claude, GPT, Gemini, DeepSeek, Qwen, GLM…),
+> L90: |**S** — Syntax (Синтаксис)|компилируется ли модуль|парсер BSL Language Server / компилятор 1С|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `775c4e1b1a3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `20ec45b8fdfb` · [字段定义](../../DATASET.md)*

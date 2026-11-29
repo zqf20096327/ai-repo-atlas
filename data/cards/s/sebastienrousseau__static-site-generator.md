@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
 
-**面向无障碍与安全的 Rust 静态网站生成器，含本地 LLM 内容管线**
+**面向 Rust 开发者的静态站点生成器，内置可访问性校验与本地 LLM 内容流水线**
 
-以 Rust 编写的静态网站生成器：读取 Markdown、YAML frontmatter 与 MiniJinja 模板，生成生产可用的 HTML。内建 32 插件管线，覆盖 SEO、WCAG 2.2 AA 无障碍校验、CSP/SRI 加固、原生 JS/CSS 压缩、28 语言 i18n、RSS/Atom、CycloneDX SBOM 生成。AI 部分（--ai-fix）通过本地 LLM（Ollama）审计内容可读性、诊断失败文件、生成修复并验证，可自动生成 alt 文本与 JSON-LD。支持 10 万+ 页面的受限内存批处理编译与 WebAssembly 边缘运行时目标。安装方式包括 cargo install、预编译二进制脚本与源码构建（Rust 1.89.0+）。
+用 Rust 编写的静态站点生成器：读取 Markdown 内容、YAML frontmatter 与 MiniJinja 模板，经 32 个插件流水线输出含 SEO 元数据、WCAG 2.2 AA 校验、多语言可读性评分与 feed 的静态 HTML。安全机制包括构建期 CSP 提取与 SRI 哈希、零 unsafe 代码、每次构建生成 CycloneDX SBOM。AI 部分为可选的 agentic 流水线：通过本地 LLM（Ollama）审计、诊断并修复内容可读性，自动生成 alt 文本与 JSON-LD。支持 100K+ 页的有界内存批量编译、28 语言 i18n、增量构建与 Cloudflare Workers/Vercel Edge 部署适配。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- WCAG 2.2 AA 校验作为构建阶段执行，输出合规矩阵，STRICT_A11Y 可选失败门控
-- Agentic LLM 管线（--ai-fix）：经 Ollama 本地模型审计、诊断、修复并验证内容可读性
-- CSP 构建期提取与 SRI 哈希生成，zero unsafe-inline
-- 受限内存批处理编译支持 100K+ 页面站点，--max-memory 可配置
+- 构建期 WCAG 2.2 AA 校验与 axe-core CI 门禁，含 15 项审计门
+- 本地 LLM（Ollama）驱动的 --ai-fix 可读性审计/修复流水线
+- CSP/SRI 自动提取、零 unsafe 代码、CycloneDX SBOM 供应链机制
+- 有界内存批量编译支持 100K+ 页面，28 语言 i18n
 
 ## 适用场景
 
-- 生成满足 WCAG 2.2 AA 与 CSP/SRI 安全要求的生产级静态站点
-- 用本地 LLM 自动审计并修复内容可读性、生成 alt 文本与元描述
-- 构建 10 万页以上规模的多语言站点（28 语言 i18n 与 hreflang）
-- 部署到 Cloudflare Workers 或 Vercel Edge 等边缘运行时
+- 用 Markdown 构建对可访问性合规有要求的多语言网站
+- 在本地用 LLM 批量改进站点内容的可读性与元数据
+- 构建十万页级别的大型静态站点并部署到 Edge 运行时
 
 ## 场景标签
 
- · 领域:Web 开发/静态站点工具
+ · 领域:Web 开发/构建工具
 
 ## 证据(README 行号)
 
-> L5:  AI-augmented, accessibility-first static site generator built in Rust.
+> L71: SSG generates static websites from Markdown content, YAML frontmatter, and `MiniJinja` templates. It compiles every
 > L74: - **Agentic AI pipeline** -- audit, diagnose, fix, and verify content readability via local LLM
 > L169: |**AI Pipeline**|Agentic LLM pipeline (`--ai-fix`): audit content readability, diagnose failing files, generate fi
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `55bc23fa9170` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3c871d4b2a81` · [字段定义](../../DATASET.md)*

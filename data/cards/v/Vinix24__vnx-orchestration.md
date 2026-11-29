@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Vinix24/vnx-orchestration) · [官网](https://github.com/Vinix24/vnx-orchestration/blob/main/docs/QUICKSTART.md) · 个人维护
 
-**面向治理的 AI 编码 CLI 编排运行时：并行 worker、审计回执、质量门**
+**多 AI 编码 agent 编排 CLI：并行构建+模型评审门禁+派发回执**
 
-本地控制平面，以子进程方式驱动机器上已安装的编码 CLI（claude、codex、gemini、kimi、本地 ollama），不导入任何厂商 SDK。每个 worker 在独立 git worktree 中运行，经审查门决定合并，每次派发生成 append-only NDJSON 回执，可重构从分配到合并的全过程。订阅型 CLI 走已有订阅计费，GLM/DeepSeek/OpenRouter 走 API credit。需前置安装并认证相应 CLI，默认 lane 要求 GitHub origin 与 gh 认证。以 pip 包提供，另有 checkout 运算符命令需源码安装。
+一个 Python CLI 工具，编排已有的编码 CLI（Claude Code、Codex、Gemini、Kimi）并行构建：编排器将目标拆成小 PR，每个 worker 在独立 git worktree 与分支运行；合并前由第二个模型（默认 Codex 与 DeepSeek）评审 diff 并跑 CI，高风险变更需双方在同一 commit 上通过；每次派发写入只追加回执，记录任务、所用模型与结果。要求 Python 3.11-3.13、git 仓库、gh 登录及已登录的编码 CLI。非 agent SDK，非沙箱，默认人工把关。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每次派发产生 append-only NDJSON 回执，含成本记录与哈希链校验工具（可选）
-- 以子进程驱动 claude/codex/gemini/kimi/ollama，不使用厂商 SDK
-- per-worker git worktree 隔离与不可跳过的审查门（gate 未全读记 partial_review 拒合并）
-- vnx init/migrate/doctor/dispatch-agent 等 CLI 命令集
+- 第二模型默认评审每次变更，高风险需双方在同一 commit 通过
+- 每次派发生成只追加回执（任务、模型、结果）
+- 每个 worker 独立 git worktree 与分支，可多任务并行
+- 按任务一行配置选择模型，支持 OpenRouter 与 OpenAI 兼容端点
 
 ## 适用场景
 
-- 编排多个 AI 编码 CLI 并行执行开发任务并留审计轨迹
-- 对 AI agent 的每次派发做成本与来源治理
-- 用订阅而非按次 API 计费运行编码 agent
+- 同时运行多个 Claude Code/Codex 会话并行开发
+- 合并前让另一家模型检查 AI 写的代码
+- 事后向客户或审计方出示 agent 做了什么、用了哪个模型
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: VNX runs AI coding CLI workers in isolated git worktrees, through review gates, with an append-only NDJSON receipt 
-> L20: It is a local control plane for the AI coding CLIs that already sit on your machine. One orchestrator dispatches wo
-> L106: VNX does not run models itself: it drives existing coding CLIs as subprocesses and governs the
+> L6: Claude Code and Codex build in parallel on the subscriptions you already pay for. A second model reviews each change
+> L17:  Uses the CLIs you already have VNX drives <code>claude</code>, <code>codex</code>, <code>gemini</code> and <code>k
+> L86: |**Not an agent SDK**|You don't write agents in Python. VNX runs the coding CLIs you already use.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `bffb57deec12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `83771f350e8e` · [字段定义](../../DATASET.md)*

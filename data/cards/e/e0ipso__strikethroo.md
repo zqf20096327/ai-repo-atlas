@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/e0ipso/strikethroo) · [官网](https://strikethroo.canpicasoft.com) · 个人维护
 
-**AI 编程助手的规格驱动任务管理框架：计划审批+原子任务+复核门**
+**为 AI 编码助手提供规格驱动任务分解与计划审批的工作流工具**
 
-面向 AI 编程助手（claude code、codex、gemini-cli、opencode 等 Agent Skills 兼容 harness）的规格驱动工作流：把编程请求分解为计划与原子任务，人在计划阶段审批而非审查 diff；执行后可选运行基于第二 harness 的自动代码复核门，输出经 schema 校验的报告。通过 11 个 Markdown hook 点、模板与项目上下文文件做定制，无需插件代码；另提供可视化 Web 界面与 CI 可用的 validate 命令。需 Node.js 22+，npx 安装。
+Strikethroo 以 npm CLI 形式为支持 Agent Skills 格式的 AI 编码助手提供规格驱动开发工作流：将复杂编程请求分解为原子任务并生成依赖映射蓝图，用户在计划阶段审批（/st-create-plan、/st-execute-blueprint 两个命令），执行后可选自动审查门在干净会话中检查累计 diff 并输出经 schema 校验的发现（仅报告不自动修改）。通过十一处 Markdown 钩子、模板与项目上下文文件适配代码库规范，附带 npx serve 启动的本地计划/任务可视化 Web 界面与 validate 工作区一致性检查命令。要求 Node.js 22+，无需 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 计划审批门：人审计划而非 diff，每步干净上下文
-- 可选代码复核门运行于结构上排除的第二个 harness，只报告不修复
-- 11 个 Markdown hook 点与模板注入测试命令、规范、领域规则
-- npx strikethroo serve 本地可视化计划/任务/依赖图；validate 可作 CI 步骤
+- 计划先行审批门：在生成代码前审阅计划，每个步骤使用干净上下文运行
+- 可选自动审查门：干净会话审查累计 diff，输出 schema 校验的报告（不自动应用）
+- 纯 Markdown 自定义：11 个钩子点、计划/任务模板、项目上下文文件
+- npx strikethroo serve 提供本地计划/任务/依赖图可视化面板
 
 ## 适用场景
 
-- 让 AI 编程助手按原子任务分阶段执行并逐阶段提交
-- 在写代码前用一句话纠正计划，减少返工评审轮次
-- 用自动复核门获得 schema 校验的发现报告
-- 在 CI 中校验工作区一致性
+- 让 Claude Code 等 Agent Skills 兼容助手按规格驱动流程完成复杂编程任务
+- 在代码生成前通过计划审批控制 AI 编码产出
+- 在 Web 面板中查看 AI 生成计划的任务与依赖进度
+- 用 validate 命令在 CI 中检查工作区一致性
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`工作流自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: Strikethroo: complex programming requests become atomic, validated tasks through staged, spec-driven refinement
+> L63: ## Quick Start
 > L83: Requires Node.js 22+ and an assistant that supports the Agent Skills format.
-> L67: npx strikethroo init --harnesses claude
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9e487ce712ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `81e408e17da4` · [字段定义](../../DATASET.md)*

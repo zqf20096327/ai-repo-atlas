@@ -1,10 +1,10 @@
 # Supervertaler/Supervertaler-Workbench
 
-⭐ 63 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护
 
-**开源独立 CAT 工具：翻译编辑器加多 LLM 辅助翻译**
+**面向译员的 CAT 工作台：翻译编辑器+多 LLM 翻译+术语库与翻译记忆**
 
-面向译员的桌面翻译工作台（Python 3.10+ / PyQt6），功能包括翻译记忆（TMX 导入导出、模糊匹配）、术语库与禁用术语标记、跨 TM/术语/MT/网络的统一检索 Superlookup，以及 DOCX/PDF/Markdown 等文档与 Okapi 格式保留导出。AI 部分：多 LLM 翻译（GPT-4/5、Claude、Gemini、Mistral、本地 Ollama、OpenRouter 200+ 模型）、系统级浮动 AI 助手 Sidekick、Whisper 语音命令。支持处理 memoQ、Trados、CafeTran 等格式文件。提供 pip、Windows/macOS 独立安装包三种安装方式；macOS Intel 需源码运行并装系统 Java 17。
+开源 CAT 工具，提供翻译编辑、多 LLM AI 翻译（GPT/Claude/Gemini/Mistral/Ollama）、翻译记忆（模糊匹配、TMX 导入导出）、术语库高亮、跨资源检索 SuperLookup、系统级剪贴板管理与离线语音指令。支持 memoQ/Trados/CafeTran/Phrase/Déjà Vu 的 CAT 文件格式集成，通过内置 Okapi Framework 处理 DOCX/PDF/Markdown 等文档的提取与回写。提供 pip 安装、Windows/macOS 独立包及源码运行三种方式，由职业译者 Michael Beijer 维护，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 LLM 翻译：OpenAI/Claude/Gemini/Mistral/本地 Ollama/OpenRouter（200+ 模型）
-- 翻译记忆 TMX 导入导出与模糊匹配，术语库含禁用术语标记
-- CAT 工具文件互操作：memoQ XLIFF、Trados SDLPPX/SDLRPX、CafeTran、Phrase、Déjà Vu X3
-- Ctrl+Alt+A 全局浮动 AI 助手（Sidekick）与 Whisper 语音命令
+- 多 LLM 翻译：GPT-4/5、Claude、Gemini、Mistral、本地 Ollama、OpenRouter 200+ 模型
+- 模糊匹配翻译记忆（TMX 导入导出）与禁用词术语高亮
+- CAT 工具格式集成：memoQ XLIFF、Trados SDLPPX/SDLRPX、CafeTran、Phrase、Déjà Vu
+- 内置 Okapi Framework sidecar，保留格式往返导出；Vosk 离线语音指令
 
 ## 适用场景
 
-- 译员在一个独立工具里完成带 TM 和术语库的翻译项目
-- 用本地或云端 LLM 辅助翻译并处理各家 CAT 工具的文件格式
-- 在任意应用中随时唤起浮动 AI 助手查询与转换文本
+- 在独立 CAT 工具中完成翻译项目并管理翻译记忆与术语库
+- 用本地 Ollama 或多家云 LLM 做翻译初稿
+- 与 memoQ、Trados 等既有 CAT 工作流无缝交换文件
+- 依赖术语一致性的技术/专利翻译场景
 
 ## 场景标签
 
- · 领域:翻译/本地化
+`AI 写作` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: **Professional AI-enhanced translation workbench** with multi-LLM support (GPT-4, Claude, Gemini, Mistral, Ollama), 
-> L37: - **Supervertaler Sidekick** - System-wide floating AI assistant (Ctrl+Alt+A from any app) with chat, text conversi
-> L39: - **Translation Memory** - Fuzzy matching TM with TMX import/export
+> L42: - **CAT Tool Integration** - memoQ XLIFF, Trados SDLPPX/SDLRPX, CafeTran, Phrase, Déjà Vu X3
+> L67: Supervertaler Workbench has an early-stage i18n system (v1.10.208+). The menu bar, Settings tabs, and key group tit
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `421e4eae97d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b42a806194c8` · [字段定义](../../DATASET.md)*

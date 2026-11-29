@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/atomicarchitects/nequix) · [官网](https://arxiv.org/abs/2601.07742) · 组织维护
 
-**材料科学机器学习原子间势基础模型（含声子微调）**
+**面向材料科研的低成本训练原子间势基础模型**
 
-Nequix 提供材料领域基础模型的源码与预训练权重，覆盖 MPtrj、OMat24 等数据集训练的多个模型变体，以及声子微调（PFT）方法。支持 JAX 与 PyTorch 双后端、OpenEquivariance GPU 内核、ASE 计算器接口、解析 Hessian 与声子计算，通过 nequix_train 命令用单个 YAML 配置训练。限制：PFT 训练仅支持 JAX 后端；复现训练需单节点 4×A100，耗时约 60-140 小时。
+Nequix 提供材料科学领域的机器学习原子间势基础模型源码与预训练权重，包含 5 个模型变体（基于 MPtrj、OMat24 等数据集训练）。使用方式包括：通过 ASE calculator 以 JAX 或 torch 后端执行计算（支持解析 Hessian）、用 nequix_train 命令基于 YAML 配置文件训练模型、以及声子微调（PFT）流程。README 给出复现训练所需的数据下载与预处理脚本，训练规模标注为单节点 4 x A100 数十至百余小时。
 
 ## 筛选速览
 
@@ -24,26 +24,26 @@ Nequix 提供材料领域基础模型的源码与预训练权重，覆盖 MPtrj�
 
 ## 能力要点
 
-- 提供 5 个预训练模型权重（MP/OMat/OAM 系列及 PFT 变体）
-- JAX/Torch 双后端，GPU 支持 OpenEquivariance 内核
-- ASE 计算器接口，支持解析 Hessian 与声子计算
-- 声子微调（PFT）训练流程与预处理数据下载脚本
+- 5 个预训练模型权重（nequix-mp-1 / omat-1 / oam-1 及 PFT 变体）
+- ASE calculator 支持 jax 与 torch 双后端，JAX 后端支持解析 Hessian
+- YAML 配置驱动的 nequix_train 训练命令与多 GPU torchrun 支持
+- 声子微调（PFT）流程及预训练权重与预处理数据下载脚本
 
 ## 适用场景
 
-- 用预训练模型在 ASE 中做材料能量/力/Hessian 计算
-- 在自有数据上训练或微调机器学习原子间势
-- 做声子与振动性质计算（有限位移或解析 Hessian）
-- 复现论文中的 Nequix-MP-1 / OMat / OAM 训练
+- 材料性质模拟中用预训练势做 ASE 计算
+- 复现基础模型训练或在自己的数据上训练原子间势
+- 用声子微调模型做声子计算
 
 ## 场景标签
 
-`微调` `模型训练` · 领域:训练与推理
+`科研工具` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Source code and model weights for the Nequix foundation model, and Phonon fine-tuning (PFT).
-> L37: Using `nequix.calculator.NequixCalculator`, you can perform calculations in
+> L35: Using `nequix.calculator.NequixCalculator`, you can perform calculations in
+> L74: Models are trained with the `nequix_train` command using a single `.yml`
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `b3a7d7eb6f96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b1fbc13f8307` · [字段定义](../../DATASET.md)*

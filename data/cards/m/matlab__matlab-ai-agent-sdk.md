@@ -2,9 +2,9 @@
 
 ⭐ 63 · MATLAB · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/matlab/matlab-ai-agent-sdk) · [官网](https://www.mathworks.com/matlabcentral/discussions/ai/) · 组织维护
 
-**MATLAB 中构建与运行 AI agent 的 SDK**
+**在 MATLAB 中构建并运行 AI agent 的 SDK**
 
-MathWorks 官方的 MATLAB 附加工具，用于在 MATLAB 环境中构建和运行 AI agent：通过 aisdk.LLMClient 连接 OpenAI Chat Completions/Responses API、Ollama 或任意 OpenAI 兼容 API，用 aisdk.AIAgent 创建带系统提示与工具调用的 agent。支持将 MATLAB 函数封装为 LLM 工具，可经 agent workspace 在本地处理大规模数值数据以节省 token，并支持 MCP 服务器连接与多子 agent 编排。要求 MATLAB R2023a 或更新版本；官方声明为 Research Preview，API 可能变化，且不合并外部 pull requests。提供 MATLAB Online 与 git clone 两种使用方式。
+MATLAB AI Agent SDK 提供在 MATLAB 环境中创建与运行 AI agent 的函数库：通过 aisdk.LLMClient 连接 OpenAI Chat Completions API、OpenAI Responses API、Ollama 及 OpenAI 兼容 API；用 aisdk.AIAgent 创建带系统提示与消息历史管理的 agent；可将 MATLAB 函数封装为 LLM 工具（aisdk.LLMTool），支持 agent workspace 传递大型数值数据以减少 token 消耗，并支持 MCP 服务器工具。当前为 Research Preview，API 可能变更，不接受外部 PR。要求 MATLAB R2023a 及以上。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MathWorks 官方的 MATLAB 附加工具，用于在 MATLAB 环境中构建和运
 
 ## 能力要点
 
-- 支持 OpenAI Chat Completions/Responses、Ollama 及 OpenAI 兼容 API 作为 LLM 后端
-- 将 MATLAB 函数封装为 LLM 工具（LLMTool/LocalLLMTool/MCPTool）
-- agent workspace 机制：数值数据留在本地工作区，仅传递自然语言观察结果以节省 token
-- 支持 MCP 服务器工具与多子 agent 编排
+- 支持 OpenAI、OpenAI Responses、Ollama 及 OpenAI 兼容 API 四类后端
+- MATLAB 函数可封装为 LLM 工具，工具可在 agent workspace 中处理大型数值数据
+- 支持接入 MCP 服务器提供的工具（MCPTool/aisdk.MCPClient）
+- 通过 MATLAB Online 或 Add-On Explorer 安装
 
 ## 适用场景
 
-- 在 MATLAB 工作流中嵌入 LLM 对话与工具调用
-- 让 agent 调用 MATLAB 数值计算函数（如特征值、多项式拟合）处理数据
-- 通过 MCP 服务器为 agent 扩展外部工具
-- 对文本数据做分类、信息抽取与图像标注
+- 在 MATLAB 中创建与 LLM 的多轮对话并保留消息历史
+- 将 MATLAB 计算函数作为工具供 AI agent 调用
+- 用多个子 agent 编排求解数学或数据拟合任务
+- 从自然语言文本数据集中抽取并整理结构化表格
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ MathWorks 官方的 MATLAB 附加工具，用于在 MATLAB 环境中构建和运
 
 > L5: MATLAB® AI Agent SDK lets you build and run AI agents in MATLAB.
 > L7: - Create agents based on OpenAI® Chat Completions API, OpenAI Responses API, Ollama™, or OpenAI-compatible APIs.
-> L214: |aisdk.LLMClient|Connect to third-party LLM API|
+> L223: |aisdk.LLMClient|Connect to third-party LLM API|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3e8c6d6e01de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1c7c5c772809` · [字段定义](../../DATASET.md)*

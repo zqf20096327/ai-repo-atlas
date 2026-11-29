@@ -2,9 +2,9 @@
 
 ⭐ 65 · 推送 2026-11-15 · [GitHub](https://github.com/OpenDataBox/awesome-agent-memory) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护
 
-**Agent 记忆系统论文分类清单，沿四轴组织**
+**按四条轴线分类整理的 Agent 记忆系统论文清单**
 
-OpenDataBox 维护的 agent 记忆系统论文策展仓库：沿四个轴组织条目——记忆系统架构（从平坦序列上下文到图/树拓扑再到多范式混合容器）、用于对比的参考基线、评测基准、以及综述文章。正文以编号论文列表呈现，每条含作者、发表会议（ICLR/ICML/AAAI/ACL/arXiv 等）与论文/代码链接。支持通过 issue 与 PR 补充条目，并指向配套仓库 MemoryData 作为记忆系统评测平台。仓库本身不含代码或可运行组件。
+以目录形式组织的 agent 记忆系统文献合集，按四个维度分类：记忆系统架构（从扁平序列上下文，到图/树结构拓扑，再到多范式混合容器）、对比参考基线、评测基准和相关综述。每条目包含论文标题、作者、发表会议/期刊与论文链接。仓库提供贡献入口，缺失论文可通过 issue 申请收录或提交 PR；另维护配套仓库 OpenDataBox/MemoryData 作为记忆系统与数据集的评测平台。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ OpenDataBox 维护的 agent 记忆系统论文策展仓库：沿四个轴组织�
 
 ## 能力要点
 
-- 沿四轴组织的 agent 记忆系统分类体系
-- 覆盖 ICLR/ICML/AAAI/ACL/arXiv 2026 论文条目
-- 配套 OpenDataBox/MemoryData 评测平台仓库
-- 开放 issue 与 PR 社区贡献渠道
+- 按架构、基线、基准、综述四条轴线组织条目
+- 记忆系统按序列/结构/混合等子类细分
+- 收录条目含作者、发表场所与论文链接
+- 配套 MemoryData 评测平台仓库
 
 ## 适用场景
 
-- 调研 agent 记忆系统的架构类型与代表论文
-- 寻找记忆系统对比的参考基线与评测基准
-- 跟踪 agent 记忆方向的最新论文进展
+- 调研 agent 记忆系统的研究进展
+- 为记忆系统选型查找对比基线
+- 查找评测 agent 记忆的基准
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Awesome Agent Memory
 > L3: A curated taxonomy of **agent memory systems**, organized along four axes: (1) memory system architectures — from fl
+> L8: arXiv.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8d879c1bf457` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ce8f680519d8` · [字段定义](../../DATASET.md)*

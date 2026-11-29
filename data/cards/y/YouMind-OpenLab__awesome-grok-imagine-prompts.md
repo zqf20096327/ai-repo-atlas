@@ -1,10 +1,10 @@
 # YouMind-OpenLab/awesome-grok-imagine-prompts
 
-⭐ 62 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [官网](https://youmind.com/grok-imagine-prompts) · 组织维护 · 中文 README
+⭐ 62 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [官网](https://youmind.com/grok-imagine-prompts) · 个人维护 · 中文 README
 
-**Grok Imagine 视频生成提示词策展清单（3198 条）**
+**Grok Imagine 视频生成提示词社区合集（3459 条）**
 
-面向 xAI Grok Imagine 文生视频用户的提示词聚合仓库：从社区（多为 Twitter 帖子）收集 3198 条提示词，每条含描述、提示词原文、作者、来源与发布日期，按发布时间排序并设 3 条精选。另在 YouMind 提供网页版画廊，支持视频播放、多字段模糊搜索与 AI 提示词推荐。README 附有 Grok Imagine 功能说明（文生视频、图生视频、视频编辑、自动配音等）。内容以 CC BY 4.0 许可，附版权申诉移除机制。
+收录 xAI Grok Imagine 视频生成提示词的策展清单，共 3459 条，按发布日期倒序排列，附精选示例与作者、来源、发布信息。条目按电影感、动作、动漫、产品、梗图等风格组织，并提供 Prompt 工程技巧、风格指南与创意视频工作流章节。另提供 youmind.com 网页画廊，支持视频播放、多字段搜索与 AI 推荐。内容从社区收集，声明仅用于教育目的。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 3198 条社区收集的 Grok Imagine 视频生成提示词
-- 条目含描述、提示词原文、作者、来源与发布日期
-- 配套 YouMind 网页画廊：视频播放、模糊搜索、AI 推荐
-- README 说明 Grok Imagine 的文生视频/图生视频/视频编辑能力
+- 3459 条社区收集的 Grok Imagine 视频生成提示词
+- 精选提示词附描述、视频链接与作者来源信息
+- 支持文生视频、图生视频、视频编辑、自动配音等场景的提示词类型
+- 多语言版本 README（含中文、日文等 12 种语言）
 
 ## 适用场景
 
-- 为 Grok Imagine 找现成的视频生成提示词
-- 学习电影感、动作、动漫、产品展示等风格的提示词写法
-- 浏览社区产出的视频生成效果并复用其提示词
+- 为 Grok Imagine 寻找特定风格的视频生成提示词
+- 学习视频生成提示词的写法与工作流
+- 浏览社区创作的文生视频/图生视频案例
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`视频生成` `精选清单` `教程课程` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: A curated collection of high-quality video generation prompts for xAI's Grok Imagine
-> L49: |📝 Total Prompts|**3198**|
+> L49: |📝 Total Prompts|**3459**|
+> L29: |🔍 Search|Ctrl+F only|Multi-field fuzzy matching search|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e3cc4bafbcfe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7890262accee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/przeprogramowani/10x-bench-kit) · [官网](https://10xbench.ai) · 组织维护
 
-**为企业构建自有编码 AI Agent 基准的模板工具**
+**给企业团队自建 coding AI Agent 基准测试的模板**
 
-通过 10xCLI 创建基准实例，以三个技能（bench-define/bench-measure/bench-decide）驱动工作流：从合并 PR 挖掘任务并以测试作为隐藏评分器，在隔离容器中让多个模型经 OpenCode、Claude Code、Codex CLI 三种 harness 执行，测量质量、成本与耗时，最后产出一页决策结论。执行与评估本地优先，需 Docker/Podman、Node.js 与提供商 API key。面向需要为公司选型编码模型与工具的团队。
+以模板形式提供的 AI coding Agent 基准测试工具：通过 10xCLI 创建基准实例后，在用户的 AI coding 工具中以技能方式驱动三个流程——从已合并 PR 中挖取并创建任务、在隔离容器中运行各模型尝试、用执行守卫加 API judge 按评分规则评判。测量质量、成本与执行时间，无可靠成本报告时由 runner 定价 token。本地优先，执行发生在本机或 VPS；结果按时代（era）保持可比性，排行榜发布为可选。需要 10xCLI、Docker/Podman、Node.js 与 provider API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PR 挖掘默认生成任务，测试即隐藏评分器
-- 三种预装 harness（OpenCode/Claude Code/Codex CLI）作为模型 id 组成部分
-- 执行与评估分离，保留的 attempts 可在改 rubric 后重新评估
-- 成本预算上限与实际花费报告，无法定价的模型在花钱前被拒绝
+- 从仓库近一季已合并 PR 挖取候选任务，测试即隐藏评分器
+- 三种 agent CLI（OpenCode/Claude Code/Codex CLI）以固定版本预装于镜像，harness 计入模型标识
+- 测量质量、成本与执行时间，无法定价的模型在花钱前拒绝执行
+- 预算上限 max_cost_usd 约束测量运行，提额需用户批准
 
 ## 适用场景
 
-- 对比多个模型在自己的代码仓库任务上的通过率与成本
-- 为不同类别的编程工作分别选定模型与工具
-- 从团队合并 PR 批量生成真实基准任务
+- 为我们团队的 AI coding 工具选定各任务类别适用的模型
+- 把真实 PR 变成基准任务来对比新旧模型
+- 评估不同模型在 bugfix/feature/refactor 上的通过率与成本
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A template for your company's AI agent benchmark. Create an instance
-> L27: The benchmark measures quality, cost, and execution time. Where a CLI
+> L14: Trials run in one of three agent CLIs ("harnesses"), all preinstalled in
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `659e47aa4b24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8602e161848a` · [字段定义](../../DATASET.md)*

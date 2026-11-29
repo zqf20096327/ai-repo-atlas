@@ -2,9 +2,9 @@
 
 ⭐ 66 · Clojure · MIT · 推送 2026-11-27 · [GitHub](https://github.com/BetterThanTomorrow/calva-backseat-driver) · [官网](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva-backseat-driver) · 个人维护
 
-**给 VS Code AI 助手提供 Calva Clojure 工具的扩展**
+**给 VS Code AI 代理提供 Clojure REPL 工具的扩展/MCP 服务器**
 
-VS Code 扩展，将 Calva 的 Clojure 工具暴露给 VS Code AI agent 框架：Copilot 经 VS Code LM Tools 零配置接入，Cursor 经其 add-MCP-server API 接入，其他助手可将其配置为 MCP 服务器（需按项目配置）。工具包括 REPL 代码求值、结构化创建/编辑 Clojure 文件、括号平衡（Parinfer）、文件加载、符号信息与 clojuredocs.org 查询，并以 resources 形式提供技能。求值结果默认限制条目数与嵌套深度以防撑爆上下文。编辑工具无编辑审阅 UI，作者建议借助源代码控制与 Timeline 视图。
+VS Code 扩展，将 Calva 的 Clojure 工具暴露给 AI 代理：Copilot 走 VS Code LM Tools、Cursor 走 add-MCP-server API、ECA 自动写入配置，其余代理经 MCP 接入。提供代码求值、结构化文件编辑、括号平衡（Parinfer）、符号与 clojuredocs.org 查询等工具，并以内置 Skills 提供使用说明；求值结果可按长度与深度限制以控制上下文占用。前提是安装 VS Code、Calva 与任一 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ VS Code 扩展，将 Calva 的 Clojure 工具暴露给 VS Code AI agent 框架�
 
 ## 能力要点
 
-- Copilot 与 Cursor 零配置接入，其他助手经 MCP 使用
-- REPL 求值、结构化编辑、括号平衡等 Clojure 工具集
-- 求值结果按 maxLength/maxDepth 限制以防上下文溢出
-- 以 resources/list 与 resources/read 提供 agent 技能
+- Evaluate Code 工具：AI 可操作 Calva 连接的全部 REPL 会话（含 shadow-cljs 构建）
+- 结构化编辑工具：创建/追加/替换顶层 form，自动括号平衡与格式化
+- 以 MCP 服务器形式供 Claude Code 等任意 MCP 客户端使用
+- 求值结果长度/深度限制防止撑爆代理上下文
 
 ## 适用场景
 
-- 让 Copilot/Cursor 用 REPL 调查并修改 Clojure 代码
-- 通过并行子代理同时用 REPL 探索实现方案
-- 让其他 MCP 兼容助手进行 Clojure 结构化编辑
+- 让 Copilot/Claude Code 直接在 REPL 中调查和求值 Clojure 代码
+- AI 代理对 Clojure 文件做结构化批量编辑
+- 派多个并行子代理在共享 REPL 上协作调查问题
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/AI 编程辅助
 
 ## 证据(README 行号)
 
+> L3: Clojure tools for the AI agents you use with VS Code: Copilot, Cursor, Claude Code, ECA, and any other agent that sp
 > L9: Backseat Driver gives VS Code AI harnesses access to Calva's Clojure tools these ways:
-> L11: 1. **Copilot**: Zero config. (Using **VS Code LM Tools.**).
-> L13: 3. **Other AI harnesses**: MCP (Requiring some configuration per project).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `be4c3f992a2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fd4bf0f891f7` · [字段定义](../../DATASET.md)*

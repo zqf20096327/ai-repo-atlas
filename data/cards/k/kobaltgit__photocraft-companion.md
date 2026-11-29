@@ -1,10 +1,10 @@
 # kobaltgit/photocraft-companion
 
-⭐ 59 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kobaltgit/photocraft-companion) · [官网](https://kobaltgit.github.io/photocraft-companion/) · 个人维护 · 中文 README
+⭐ 59 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kobaltgit/photocraft-companion) · [官网](https://kobaltgit.github.io/photocraft-companion/) · 个人维护
 
-**为 PhotoCraft 图像编辑器提供本地 AI 神经工具与插件生态的桌面伴侣应用**
+**为 PhotoCraft 图像编辑器提供本地 AI 抠图/填充/超分的伴侣插件平台**
 
-Rust + egui 编写的桌面应用，通过本地 JSON-RPC 控制套接字（端口 18492）与 PhotoCraft 图像编辑器通信，在当前画布图层上直接执行 AI 抠图（RMBG-1.4）、生成式填充（LaMa）与 2x 超分（Real-ESRGAN Compact），推理使用 DirectML GPU 加速并支持 CPU 回退。同时提供浮动工具条、声明式 plugin.json 插件引擎、应用内插件市场与 .pcpl 包格式，绕过 PhotoCraft 内置 Wasm 沙箱的 GPU 与存储限制。面向 PhotoCraft 用户，提供 Windows/macOS/Linux 安装包与便携版。
+Rust 编写的 PhotoCraft（开源 Photoshop 重实现）伴侣程序：通过 JSON-RPC 套接字（端口 18492）与系统剪贴板，在打开画布的活动图层上就地执行神经网络工具，绕过内置 Wasm 沙箱无 GPU 的限制。本地 ONNX Runtime + DirectML GPU 推理，内置 RMBG-1.4 背景移除、LaMa 生成填充、Real-ESRGAN 2x 超分；提供 egui 悬浮工具条、声明式 plugin.json 工作流引擎、.pcpl 包格式与应用内插件市场。Windows/macOS/Linux 提供安装包与便携包；DirectML 不支持的算子自动回退 CPU。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Rust + egui 编写的桌面应用，通过本地 JSON-RPC 控制套接字（端�
 
 ## 能力要点
 
-- 本地 DirectML GPU 推理的 AI 抠图/填充/超分，直接作用于画布当前图层
-- 声明式 plugin.json 插件引擎与 .pcpl 包格式，支持热重载
-- 应用内插件市场，一键安装 GitHub Releases 上的社区插件
-- 模型权重自包含于插件目录，带 SHA-256 校验与下载器
+- 本地 DirectML GPU 推理，运行 RMBG-1.4 背景移除、LaMa 对象移除、Real-ESRGAN 超分
+- JSON-RPC 就地画布执行，无需手动保存/重开文件
+- 声明式 plugin.json 工作流：变量插值、条件分支、Rhai 沙箱脚本
+- 应用内插件市场：一键安装 .pcpl 包并热重载，模型权重随插件自包含（SHA-256 校验）
 
 ## 适用场景
 
-- 在 PhotoCraft 中一键去除图片背景或放大画布
-- 浏览和安装社区 AI 插件扩展编辑器功能
-- 通过浮动工具条在画布上方快速调用 AI 工具
+- 在 PhotoCraft 中一键抠出主体或移除不需要的物体
+- 给老照片/低分辨率画布做 2x 放大
+- 编写 JSON 声明式宏把多个滤镜与图层操作串成工作流
+- 从市场安装社区插件扩展编辑器功能
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L29: - **In-Place Canvas Execution:** Neural background removal, color filters, and custom macro actions execute directl
-> L50:  - **AI Remove Background:** Bria AI **RMBG-1.4** (~168 MB) high-precision subject cutout with coordinate preservat
-> L53:  - **Resilient AI Runtime:** Hardware-accelerated **DirectML (DirectX 12 GPU)** with automatic transparent fallback
+> L19: **Extensible plugin ecosystem, local neural tools, and interactive overlay palette for the PhotoCraft graphics edit
+> L30: - **In-Place Canvas Execution:** Neural background removal, color filters, and custom macro actions execute directl
+> L50: - ✂️ **In-Place AI Tools & Neural Computer Vision (Zero-Core Architecture):**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `68732907a9b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f851ee9c50f9` · [字段定义](../../DATASET.md)*

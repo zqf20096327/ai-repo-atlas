@@ -2,9 +2,9 @@
 
 ⭐ 60 · Go · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/D3-vin/Zcode2Api) · [官网](https://t.me/D3_vin) · 个人维护
 
-**将 Z.AI ZCode 账号池转换为 OpenAI/Anthropic 兼容 API 的代理网关**
+**把 Z.AI Zcode 订阅转成 OpenAI/Anthropic 兼容 API 的代理**
 
-用 Go 编写的单二进制代理服务器：把 Z.AI（ZCode Start Plan）账号的 JWT 池转换为 Anthropic Messages（/v1/messages）与 OpenAI Chat Completions（/v1/chat/completions）双协议端点，供 Cursor、Claude Code、OpenCode 等兼容客户端接入。内置账号池轮换、429/负载错误自动故障转移、代理出口粘滞/轮换、阿里云验证码处理（需 Node.js）、SQLite 存储与实时配额仪表盘。模型目录从账号账单同步（当前 GLM-5.3 / GLM-5.3-Flash），声明仅供教育与互操作用途。
+用 Go 编写的单二进制代理服务，面向持有 Z.AI Zcode Start Plan 订阅的用户，将账号额度以 OpenAI Chat 与 Anthropic Messages 两种协议对外提供。核心机制：JWT 账号池轮转与配额耗尽自动切换、429/负载错误时自动换出口 IP 重试、内嵌 Node.js 模块处理阿里云验证码、SQLite 存储且无外部服务依赖。带 Web 仪表盘管理账号配额、代理分组与密钥。运行需 Node.js 在 PATH；上游模型目录从账号计费同步。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Anthropic + OpenAI 双协议端点，OpenAI 格式自动转换为 Anthropic
-- JWT 账号池轮换与 429/3012/3007/3009/3010/529 错误自动故障转移
-- 代理出口粘滞/轮换模式、IP 探测与自动暂停
-- 内置验证码处理（嵌入式 Node.js 模块）与配额实时仪表盘
+- 单二进制同时提供 `/v1/chat/completions` 与 `/v1/messages` 双协议端点
+- JWT 账号池轮转，配额耗尽/429/负载错误自动故障转移
+- 仪表盘管理账号状态、代理 sticky/rotate 分组与实时监控
+- 内嵌 Node.js 模块处理阿里云验证码，SQLite 零外部依赖
 
 ## 适用场景
 
-- 在 Cursor、Claude Code、OpenCode 等客户端中使用 Zcode 账号的模型
-- 多账号 JWT 池化管理，配额耗尽自动切换
-- 通过代理出口轮换应对限流与负载错误
+- 在 Cursor、OpenCode 等兼容 OpenAI 协议的客户端里接入 Z.AI 模型
+- 在 Claude Code 中以 Anthropic 协议调用 Zcode 账号
+- 多账号场景下自动轮转配额并监控使用量
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: OpenAI & Anthropic-compatible proxy for Z.AI (ZCode Start Plan) with JWT account pool, automatic failover, captcha h
 > L20: - 🔓 **Dual Protocol** — Anthropic Messages (`/v1/messages`) + OpenAI Chat (`/v1/chat/completions`)
+> L21: - 🧩 **Account Pool** — JWT rotation with automatic failover on quota exhaustion
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4059015ae00a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c688d2870251` · [字段定义](../../DATASET.md)*

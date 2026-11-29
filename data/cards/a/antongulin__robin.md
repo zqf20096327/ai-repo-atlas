@@ -2,9 +2,9 @@
 
 ⭐ 65 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/antongulin/robin) · [官网](https://www.robinreview.dev) · 个人维护
 
-**自托管 GitHub Action AI 代码审查机器人，自带 API key**
+**以 GitHub Action 形式为 PR 提供免费 AI 代码评审的机器人**
 
-以 GitHub Action 可复用工作流形式运行在用户自己仓库中的 AI PR 审查机器人：PR 打开或评论 /robin 时触发，输出总结、行内评论与一键建议修复；可选 agent 模式让支持工具调用的模型读取全仓上下文（文件、调用方、目录）后再判定问题。密钥与 LLM 端点通过 GitHub Secrets 配置，支持 OpenRouter（含免费模型路由）、OpenAI、Anthropic、Groq、Ollama 等多种提供商；安装经 npx robin-review 或 curl 脚本完成，并可向编辑器编码代理安装伴随技能。无独立服务注册，仅消耗 GitHub Actions 分钟数。
+以可复用 GitHub Workflow 形式运行的代码评审机器人：PR 打开或评论 /robin 时触发，调用用户自备的 LLM API key，在 PR 上发布摘要与行内评论，可附一键修复建议。默认 agent 模式下模型可通过工具读取调用者、类型与测试，快照经 GitHub API 获取、不执行 PR 代码，工具失败时回退到 diff-only。支持 OpenRouter 免费模型及 OpenAI、Groq、Ollama 等 provider，可运行在 GitHub 托管或自托管 runner，输出 LLM 用量报告。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- PR 触发审查：总结、行内评论与一键建议修复
-- agent 模式（agent-mode: auto）支持模型读取全仓上下文的多轮调查，不支持工具时回退 diff-only
-- BYOK 多提供商支持：OpenRouter/OpenAI/Anthropic/Groq/Ollama，OpenRouter 免费模型 $0
-- 一行安装器同时生成工作流并向编码代理（Claude Code/Cursor/Copilot 等）安装伴随技能
+- PR 打开或评论 /robin 触发评审，附行内评论与一键修复建议
+- BYOK 接入任意 OpenAI 兼容端点，OpenRouter free 路由 $0
+- agent 模式读取仓库上下文，工具失败自动回退 diff-only
+- npx robin-review 或 curl 脚本一键安装，幂等可重复运行
 
 ## 适用场景
 
-- 给自己的仓库配一个免订阅费的 AI PR 审查机器人
-- 用 OpenRouter 免费模型实现零成本代码审查
-- 在自托管 runner（Mac mini/家庭服务器/Coolify）上运行审查
-- 让编辑器里的编码代理走审查-修复-回复-复审循环
+- 给开源或私有仓库的每个 PR 自动跑 AI 代码评审
+- 不想为 SaaS 评审机器人按席位付费、自带 API key 自建
+- 在自托管 runner（Mac mini/家庭服务器）上运行评审流程
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: - A review when you open a pull request (or when someone comments `/robin`)
-> L15: - Optional reviews that check the rest of your repo (callers, definitions) when you enable agent mode and your mode
-> L94: Other providers (OpenAI, Groq, Ollama, etc.) work too. See Supported providers or docs/ADVANCED.md.
+> L5: Free AI code reviews for every pull request. You bring an API key; Robin reviews show up like a teammate left commen
+> L31: - Reviews with repository tools by default, so tool-capable models can check callers, types and tests; explicit `ag
+> L36: You are **not** signing up for a separate review bot service. The workflow runs in your repo and calls the AI URL y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `420bc7166e24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `067728d203d4` · [字段定义](../../DATASET.md)*

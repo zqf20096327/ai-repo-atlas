@@ -2,9 +2,9 @@
 
 ⭐ 70 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/glincker/glin-profanity) · [官网](https://www.glincker.com/tools/glin-profanity) · 组织维护
 
-**给开发者的离线内容检测库：脏话/PII/密钥/提示注入过滤**
+**离线运行的脏话/PII/密文检测库，含 MCP server 与多语言词典**
 
-MIT 许可的脏话与内容检测库，提供 npm 与 PyPI 双语言包及 MCP 服务器（24 个工具），供 Claude Desktop、Cursor、Windsurf 等 AI 助手原生调用。核心机制：24 种语言的词典过滤、leetspeak 与 Unicode 同形字混淆检测、可选的 TensorFlow.js ML 毒性模型、提示注入扫描（50 模式）、密钥检测（110 模式+熵值）与 PII 检测/脱敏（含 Vault 可逆替换）。完全离线运行，核心包 12 KB，支持 Edge/浏览器。计划 2026 年发布自有蒸馏毒性模型。
+提供文本内容审核功能的库：默认基于词典与混淆规则检测脏话（分隔符、掩码、拉伸字母、HTML 实体、leetspeak、Unicode 同形字），可选启用 TensorFlow.js 毒性模型；另提供规则式 prompt injection（50 模式）、密钥泄露（110 模式）与 PII 扫描/脱敏。支持 24 种语言词典，提供 npm 与 PyPI 双语言包、React hook、LRU 结果缓存，并通过 24 个 MCP 工具供 Claude Desktop/Cursor/Windsurf 调用。核心包约 12 KB，完全离线运行。README 附带自建基准与已知误报/漏报清单。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ MIT 许可的脏话与内容检测库，提供 npm 与 PyPI 双语言包及 MCP 
 
 ## 能力要点
 
-- 24 种语言词典 + leetspeak 与 Unicode 同形字混淆检测
-- 可选 TensorFlow.js ML 毒性检测（按类别打分）
-- 提示注入/密钥/PII 三类扫描器，PII 支持 Vault 可逆脱敏
-- MCP 服务器提供 24 个工具接入 Claude/Cursor/Windsurf
+- 词典+规则检测 leetspeak、Unicode 同形字、HTML 实体等混淆手法，默认开启 standard 级别
+- 可选 TensorFlow.js 毒性检测模型（opt-in）
+- 24 个 MCP 工具接入 Claude Desktop/Cursor/Windsurf，含 PII 脱敏与密钥扫描
+- npm/PyPI 双语言包，12 KB 核心包，完全离线运行
 
 ## 适用场景
 
-- 聊天平台实时过滤消息脏话与混淆变体
-- AI 管道中拦截 PII 与密钥泄漏、扫描提示注入
-- 为 AI 助手（Claude Desktop/Cursor）接入内容检测工具
+- 聊天平台实时过滤消息中的脏话
+- 游戏玩家名与聊天中检测混淆脏话
+- LLM 管道入日志前扫描 PII 与 API 密钥
+- 让 AI 助手通过 MCP 调用内容审核工具
 
 ## 场景标签
 
- · 领域:内容审核/AI 安全工具
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L22:  Glin Profanity - ML-Powered Profanity Detection
-> L265: |`check_prompt_injection`|Scan text for prompt injection attacks (rule-based, 50 patterns)|
+> L33: |glin-profanity|npm|Core profanity filter for JavaScript/TypeScript|
+> L42: Glin Profanity is the **MIT-licensed, Node-native, MCP-first** answer. It runs entirely offline, ships a 12 KB core
+> L98: |ML toxicity detection|Yes (TensorFlow.js, opt-in)|No|Yes (PyTorch)|Yes (Llama)|Yes (transformers)|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6a23745e57d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `957b850a4102` · [字段定义](../../DATASET.md)*

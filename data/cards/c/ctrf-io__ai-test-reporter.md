@@ -2,15 +2,15 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ctrf-io/ai-test-reporter) · [官网](https://ctrf.io) · 组织维护
 
-**给 CI/测试开发者的 AI 测试失败摘要报告工具**
+**为测试报告生成 AI 失败摘要的开发者 CLI 工具**
 
-基于 CTRF 开放标准的 CLI 工具：读取 CTRF 格式的测试报告 JSON，将失败测试逐条发送给所选 LLM（支持 OpenAI、Anthropic Claude、Azure OpenAI、Grok、DeepSeek、Mistral 等提供商，以及 Ollama/LocalAI 等自定义 OpenAI 兼容服务），把 AI 摘要写回报告，并可合并汇总、输出按 code/timeout/application 分类的结构化 JSON 分析。需自备 API key，费用自担；框架无关，任何测试框架可经 CTRF 或 JUnit 转换接入。
+基于 CTRF 开源测试报告标准的 CLI 工具：读取测试框架产出的 CTRF 报告（或经 junit-to-ctrf 转换的 JUnit 报告），将每个失败测试发送给所选 AI 模型，生成失败原因分析与修复建议，摘要嵌入 CTRF JSON 报告中。支持 OpenAI、Anthropic、Azure、Grok、DeepSeek、Mistral、Gemini、OpenRouter 等 300+ 模型及自定义 OpenAI 兼容服务，使用用户自己的 API key。提供多种采样参数、消息条数限制、汇总概览与结构化 JSON 分类分析选项，可与 GitHub Actions、Slack/Teams 等工作流集成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持 300+ 模型，覆盖 OpenAI/Claude/Azure/Grok/DeepSeek/Mistral 等提供商
-- AI 摘要嵌入 CTRF JSON 报告，可整合进 GitHub Actions、Slack/Teams 流程
-- 可生成按问题类别（code/timeout/application）分类的结构化 JSON 分析
-- 支持 Ollama/LocalAI 等自定义 OpenAI 兼容服务
+- 对每个失败测试生成 AI 摘要并嵌入 CTRF JSON 报告
+- 支持 300+ 模型，含自定义 OpenAI 兼容服务（LocalAI、Ollama 等）
+- 结构化 JSON 分析：按代码、超时、应用类问题分类并给出建议
+- npx/pnpm dlx 免安装运行，需 Node.js 22.12+
 
 ## 适用场景
 
-- CI 流水线中自动为失败测试生成原因分析与修复建议
-- 在 PR 与 Slack/Teams 通知中附带 AI 测试摘要
-- 汇总大量失败测试识别共性根因
+- CI 流水线中为失败测试自动生成原因分析
+- 将 AI 摘要集成到 GitHub Pull Request 或 Slack 通知
+- 汇总测试套件失败模式以定位根因
+- 无 CTRF reporter 时转换 JUnit 报告后使用
 
 ## 场景标签
 
- · 领域:测试/开发者工具
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: AI Test Reporter is a powerful tool that generates intelligent summaries of test results using a wide range of AI mo
-> L22: - 🤖 **Smart Analysis**: Get AI-powered explanations of why tests failed and suggestions for fixes
-> L57: Generate a CTRF report using your testing framework. CTRF reporters are available for most testing frameworks and e
+> L24: - 🛠️ **Custom Services**: Use your own OpenAI-compatible services (in-house solutions, LocalAI, Ollama, etc.)
+> L114: An AI summary for each failed test will be added to your test report.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `69b8b96802e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eeb6d6d5338a` · [字段定义](../../DATASET.md)*

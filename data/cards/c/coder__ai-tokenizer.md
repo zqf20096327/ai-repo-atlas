@@ -1,44 +1,45 @@
 # coder/ai-tokenizer
 
-⭐ 64 · TypeScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/coder/ai-tokenizer) · [官网](https://coder.github.io/ai-tokenizer/) · 组织维护
+⭐ 64 · TypeScript · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/coder/ai-tokenizer) · [官网](https://coder.github.io/ai-tokenizer/) · 个人维护
 
-**为 Vercel AI SDK 设计的快速 token 计数库**
+**JS/TS 令牌计数库：为使用 Vercel AI SDK 的开发者离线估算 token**
 
-npm 包 ai-tokenizer，提供对 AI SDK 工具与消息 schema 的 token 估算，也可按编码（如 o200k_base）直接计数。不使用 WASM，README 声称计数速度为 tiktoken 的 5-7 倍，并给出对 GPT-5、Claude Sonnet、Gemini 等主流模型 ≥97% 的准确率表格（基于与实际 API 响应对比）。每个编码未压缩体积为 2-8MB，需按需导入；README 警告并非所有工具/token 场景均经过准确率验证，存在边界情况。MIT 许可。
+TypeScript 编写的分词器库，无 WASM 依赖，用于在本地估算各模型的 token 数。提供 AI SDK 工具与消息 schema 的计数接口，也可按具体 encoding 手动计数；Claude 系列提供四个 encoding，声称与 Anthropic count_tokens API 在 93 条测试文本上完全一致。README 附带对约 80 个模型的准确率对照表（百分比表示计数误差范围），并标注存在未覆盖的边界情形。安装与运行依赖 bun/Node 生态，以 MIT 协议发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 AI SDK 的工具与消息 schema
-- 无 WASM，README 声称计数速度为 tiktoken 的 5-7 倍
-- 对 GPT-5、Claude Sonnet、Gemini 等模型给出 ≥97% 准确率数据表
-- 可按编码（如 o200k_base）直接计数 token
+- 支持 Vercel AI SDK 工具与消息 schema 的 token 计数
+- 无 WASM，跨平台可移植；四个 Claude encoding 离线计数
+- 附带约 80 个模型在 ~500/~5k/~50k token 下的准确率对照表
+- encoding 按需导入，每个 2-8MB
 
 ## 适用场景
 
-- 在 AI SDK 应用中估算消息与工具调用的 token 消耗
-- 不依赖 WASM 环境下进行 token 计数
-- 批量文本的 token 用量预估
+- 在发送请求前本地估算 prompt 的 token 用量
+- 为 AI SDK 应用实现按 token 计费或截断逻辑
+- 离线统计 Claude/OpenAI 等模型的 token 数
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/开发工具
 
 ## 证据(README 行号)
 
 > L7: A faster than tiktoken tokenizer with first-class support for Vercel's AI SDK.
 > L9: - Supports the AI SDK tool and message schema
+> L55: Anthropic changed its tokenizer at Claude Opus 4.7. Four encodings count Claude tokens offline. Each one is named a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8a564528e80e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `53b3eebebff6` · [字段定义](../../DATASET.md)*

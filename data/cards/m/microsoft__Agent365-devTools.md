@@ -2,9 +2,9 @@
 
 ⭐ 61 · C# · MIT · 推送 2026-11-23 · [GitHub](https://github.com/microsoft/Agent365-devTools) · 组织维护
 
-**微软 Agent 365 应用的开发/部署/管理命令行工具**
+**面向开发者的 Agent 365 应用开发部署管理 CLI**
 
-微软官方提供的 .NET 命令行工具，面向 Microsoft Agent 365 应用开发者：提供 develop/develop-mcp 命令管理 MCP 工具服务器与 Dataverse 环境中的 MCP 服务器，setup 命令创建 Azure 资源、配置权限并注册 agent blueprint，publish 命令打包 manifest 供上传至 Microsoft 365 管理中心并通过 Teams 完成接入。另含日志导出、Entra ID 权限查询与资源清理。前置要求 .NET 8.0+ 与 Entra ID 应用注册（delegated 权限）。项目处于活跃开发阶段。
+微软 Agent 365 DevTools CLI 是一个命令行工具，用于 Microsoft Agent 365 应用的开发、部署与管理流程，提供配置管理、Azure 资源创建、MCP 服务器集成与 agent 部署工作流等命令，包括环境 setup、manifest 打包 publish、诊断日志导出、Entra ID 查询与资源清理。使用前需在租户中创建带委派权限的 Entra ID 应用注册，运行需要 .NET 10.0 及以上运行时，通过 NuGet 以 dotnet global tool 形式安装。README 说明该项目处于活跃开发阶段。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- develop/develop-mcp 管理 MCP 工具服务器与 Dataverse 环境 MCP 服务器
-- setup 创建 Azure 资源并注册 agent blueprint
-- publish 打包 manifest 上传 Microsoft 365 Admin Center
-- 导出脱敏诊断日志、查询 Entra ID agent 权限信息
+- 提供 develop、setup、publish、logs、query-entra、cleanup 等 CLI 命令
+- 支持 Azure 资源创建与 agent blueprint 注册
+- 支持 Dataverse 环境中的 MCP 服务器管理
+- 导出脱敏诊断日志供支持共享
 
 ## 适用场景
 
-- 开发与调试 Agent 365 应用的 MCP 工具服务器
-- 一键配置 Azure 资源并注册 agent blueprint
-- 打包发布 agent 到 Microsoft 365 并通过 Teams 接入
+- 初始化 Agent 365 开发环境并创建 Azure 资源
+- 打包 agent manifest 并上传到 Microsoft 365 Admin Center
+- 查询 agent 的 Entra ID 权限与同意状态
+- 清理开发过程中创建的全部资源
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发者工具/Agent 基础设施
 
 ## 证据(README 行号)
 
 > L13: The **Microsoft Agent 365 DevTools CLI** is a command-line interface tool designed to streamline the development, d
 > L19: - **develop**: Manage MCP tool servers for agent development
-> L21: - **setup**: Set up your Agent 365 environment by creating Azure resources, configuring permissions, and registerin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ba3031cadb1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2c07233b9654` · [字段定义](../../DATASET.md)*

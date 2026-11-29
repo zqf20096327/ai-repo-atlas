@@ -2,9 +2,9 @@
 
 ⭐ 70 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
 
-**把视频/动图抽成帧时间轴与音频转录，供 LLM 查看**
+**把视频/GIF 抽帧加转录喂给 LLM CLI 的工具**
 
-面向 LLM CLI 与编码 agent 的视频预处理工具：用 ffmpeg 将视频或 GIF/APNG/WebP 抽成静态帧时间轴（场景变化检测、dHash 感知去重、自适应密度），并提取音轨、可选转录（默认本地 whisper.cpp base.en，亦可切 openai/groq/deepgram/assemblyai/cloud）。输出 JSON manifest，可经 95 个内置 sink 后端分发到向量库、SQL、聊天、笔记等系统。提供 Claude Code 插件（拖拽即触发 UserPromptSubmit hook）、Cursor/Windsurf/Cline/Codex/Gemini CLI 集成及独立 shell 用法。要求 Node ≥ 22，依赖 ffmpeg；默认发送匿名遥测，可关闭。
+peepshow 是一个 Node CLI，将视频及动图（MP4/MOV/GIF/APNG/WebP）转为带时间轴的静帧序列，并提取音轨与转录文本，供 LLM 以图片形式消费。机制包括：基于 ffmpeg 的镜头切换检测、感知相似度帧去重、按运动信号自适应加密抽帧、默认拼接 contact sheet 以降低 vision token 消耗（--token-budget 上限）。本地转录默认走 PATH 上的 whisper.cpp，也可选云端 API。以 Claude Code 插件形式提供拖拽即用，并自带面向 8+ agent 工具的清单；另有 95 个内置 sink 将 JSON 载荷分发到 SQL、向量库、聊天、wiki 等下游。需 Node ≥22 与 ffmpeg。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 场景变化检测 + dHash 感知去重的抽帧管线
-- 音轨提取与本地 whisper.cpp 转录（无 API key、不出机器）
-- 95 个内置可插拔 sink 后端（SQL/向量库/聊天/笔记/工单等）
-- 8+ 种 agent 工具的原生清单集成与拖拽式 Claude Code 体验
+- 视频/动图转静帧时间轴 + 音轨提取与转录
+- 镜头检测、感知去重与自适应抽帧密度
+- contact sheet 拼接以按图像面积降低 token 消耗
+- 95 个内置 sink 分发 JSON 载荷到多类下游系统
 
 ## 适用场景
 
-- 在 Claude Code 等 agent 中直接拖入视频让其'观看'并回答
-- 把视频抽帧+转录结果归档到向量库或笔记系统供检索
-- 服务端一次抽取、多模型复用，降低上传带宽与 token 成本
+- 在 Claude Code 里拖入视频让 LLM 回答内容
+- 把监控/录屏片段抽帧后交由 agent 分析
+- 将带转录的帧载荷存入向量库或笔记工具
 
 ## 场景标签
 
-`图像视频处理` `语音识别` · 领域:感知与多模态
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: > **video → frames → LLM.** Any LLM CLI. Any storage backend. Zero glue code.
-> L22: Static images (JPG, PNG, static WebP) are already handled natively by most LLMs — drag, drop, done. **`peepshow` on
-> L87: `peepshow` is a CLI first — anything that can spawn a child process can use it. The intended use cases break down l
+> L18: Turn a video — or an animated GIF, APNG, or WebP — into a timeline of still frames plus an extracted audio track an
+> L79: - **Ships native agent manifests for 8+ tools.** Claude Code plugin (`.claude-plugin/`), Cursor (`.cursor/rules/`),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `20343fcaa68e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `26ee9d04bbd6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 66 · 推送 2026-11-24 · [GitHub](https://github.com/Goekdeniz-Guelmez/JOSIE) · [官网](https://goekdeniz-guelmez.github.io/JOSIE/) · 个人维护
 
-**macOS 本地全双工语音/聊天助手：可操作日历提醒等 Apple 应用**
+**macOS 本地实时全双工语音助手，操作提醒日历地图短信**
 
-面向 Mac 用户的本地语音与聊天助手：语音识别、说话人辨认（三条短语声纹注册）与语音合成均在设备端运行，支持打断式全双工对话，可调用八种本地全双工语音引擎（LFM3、Moshi、Haru 等）并可从 Hugging Face 添加自定义模型。可操作 Reminders、Calendar、Maps、Messages，语言模型可选 Ollama、Anthropic Claude、OpenAI 兼容服务或 Apple Intelligence。提供本地 API 服务器与 Library 文档嵌入检索。首个 DMG 安装包尚未发布（计划 2026 年 12 月），需 Apple Silicon（M1+）与 macOS 14+。
+面向 Mac 用户的语音与聊天助手：本地级联管线串联 VAD（Silero）、语音识别（默认 Qwen3-ASR）、声纹识别（WeSpeaker/MLX）、语言模型（默认 Ollama 本地 qwen3.5:0.8b）与语音合成（默认 Qwen3-TTS），另有 9 个实验性语音到语音引擎。可写 Reminders/Calendar/Maps/Messages（发送需用户确认），支持语音克隆、唤醒词、MCP、Agent 模式，提供本地 OpenAI 兼容 API。限制：仅 Apple Silicon M1+ / macOS 14+，且按 L17 声明 2026 年 12 月 1 日前无安装包。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 听觉、声纹识别与语音合成全部在本机运行，无需账号
-- 8 种本地全双工语音引擎，可添加 Hugging Face 自定义微调模型
-- 14 种语音合成引擎、10 种语音识别引擎可选
-- 可操作 Reminders/Calendar/Maps/Messages 并提供本地 /v1/realtime API
+- 级联管线+9 个实验性全双工语音到语音引擎可选
+- 14 个语音合成引擎与 10 个语音识别引擎均在 Mac 本地运行
+- 可操作 Reminders/Calendar/Maps/Messages，每项默认关闭需授权
+- 语音克隆、声纹区分说话人、可选 OpenAI 兼容本地 API
 
 ## 适用场景
 
-- 在 Mac 上用语音对话并让助手写入提醒和日历
-- 通过声纹辨认区分不同说话人
-- 在 iPhone/iPad/Watch 上连接 Mac 作为语音服务端
+- 在 Mac 上用语音添加提醒、查日程、查地点、起草短信
+- 通过本地 Ollama 模型离线使用语音助手
+- 用 iPhone/Watch 连接 Mac 作为通话服务器
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6:  A voice and chat assistant that listens, knows who's speaking, talks back with a natural voice, and takes real acti
-> L7:  Hearing, voice recognition and speech all run on your Mac, so your voice never leaves it.
-> L173: |**Private by design**|Hearing, voice recognition and speech run on your Mac. Your data stays on your Mac. No acco
+> L71: Josie is a native Mac app built with SwiftUI and MLX Swift. Pick a call engine per call: the cascaded pipeline chai
+> L78: - **The brain:** a language model in Ollama on your Mac (`qwen3.5:0.8b` by default), with up to 5 tool rounds per t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `115c657bdf5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `67f31c4c3ee3` · [字段定义](../../DATASET.md)*

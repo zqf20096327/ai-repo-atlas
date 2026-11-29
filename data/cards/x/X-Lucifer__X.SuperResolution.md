@@ -2,9 +2,9 @@
 
 ⭐ 65 · C# · 推送 2026-11-28 · [GitHub](https://github.com/X-Lucifer/X.SuperResolution) · 个人维护 · 中文 README
 
-**本地离线图片超分辨率桌面工具，支持 Waifu2x/Real-ESRGAN/SRMD**
+**本地离线的 AI 图片超分辨率桌面工具（Windows）**
 
-基于 Avalonia 与 NCNN-Vulkan 的 Windows 桌面图片处理工具，在本地完成放大、降噪与细节增强，无需联网。提供 Waifu2x、Real-ESRGAN、SRMD 三种引擎，支持引擎/模型/倍率/降噪参数选择、批量任务队列、PNG/JPG/WEBP 输出、GPU 设备与分块大小等性能配置，界面含亮暗主题与中英文语系。面向 Windows 10/11 x64，需支持 Vulkan 的 GPU；发行分完整包（含 .NET 运行时与模型）与精简包（需另装 .NET 10 与模型），也可用 .NET 10 SDK 从源码构建。声明不得用于商业及违法用途。
+基于 Avalonia 与 NCNN-Vulkan 的 Windows 桌面应用，提供 Waifu2x、Real-ESRGAN、SRMD 三种增强引擎，在本地完成图片放大、降噪与细节增强，无需联网。支持批量任务队列（1–4 条并发）、PNG/JPG/WEBP 输出配置、GPU 设备与分块等性能参数、运行记录与系统托盘。发行版为 GitHub Release 的绿色版（NativeAOT，免装 .NET）和 NSIS 安装包；Full 版含全部内置模型，Thin 版需自备模型；也可用 .NET 10 SDK 从源码构建。目标机器需支持 Vulkan 的 GPU 与 x64 显卡驱动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三种引擎：Waifu2x、Real-ESRGAN、SRMD，可切换模型与降噪参数
-- 批量任务队列，含进度、耗时与运行日志
-- 本地离线处理，图片无需联网
-- 完整包单 exe 合并托管程序集与原生引擎
+- Waifu2x、Real-ESRGAN、SRMD 三种本地增强引擎，处理无需联网
+- 批量任务队列，可同时运行 1–4 条任务并查看进度与耗时
+- 可选 GPU 设备、分块大小、线程配置与 TTA
+- Full/Thin 绿色版与 NSIS 安装包三种发行形式，NativeAOT 免装 .NET
 
 ## 适用场景
 
-- 离线放大和降噪动漫或照片图片
-- 批量处理多张图片并导出 PNG/JPG/WEBP
-- 选择 GPU 设备与分块参数调节处理性能
+- 离线批量放大动漫或照片图片并降噪
+- 多引擎多倍率试验不同超分模型效果
+- 在无网络环境下本地处理图片增强
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7f4afb864139` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b72b8e399e5f` · [字段定义](../../DATASET.md)*

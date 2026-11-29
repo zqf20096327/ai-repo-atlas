@@ -2,15 +2,15 @@
 
 ⭐ 64 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
-**Go 编写的 Airflow 兼容工作流编排器，单二进制控制平面**
+**Go 编写的 Airflow 兼容工作流编排器，支持单机与 Kubernetes 部署**
 
-用 Go 重写的容器原生工作流编排器：复用未经修改的 Apache Airflow 3.3 UI 与 REST API（/api/v2），每个任务以独立 Pod（或进程）执行，DAG 编译为不可变 dag.json 加容器镜像，通过 dexaflow.yaml 声明依赖并由 CLI 自动构建镜像。面向从 Airflow 迁移的数据/ML 工程团队，提供单机 Lite 版（一键安装脚本）与 Kubernetes Pro 版（Helm，需外部 Postgres 13+/Redis 6+）。含面向 ML 的原生 map-reduce 语法（列表推导式扇出）、XCom on Redis、JWT/RBAC 多租户与 Prometheus/OpenTelemetry 观测。自述为 pre-1.0 实验阶段，Pro 版尚未认证生产可用。
+用 Go 重写的容器原生工作流编排器，兼容 Apache Airflow 3.3 UI 与 REST API，提供 Lite（单机单二进制）与 Cluster（Kubernetes Helm）两种版本。核心机制：DAG 编译为不可变产物（dag.json + 容器镜像），GitOps 管理，每任务独立 pod 隔离，依赖 Go 控制平面而非 Python。对 ML/AI 负载提供原生 map-reduce 语法（Python 列表推导式 fan-out + reduce）。当前为 pre-1.0 实验状态，API 与 Helm values 可能在次版本间变化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Go 单二进制控制平面复用原版 Airflow UI 与 /api/v2 REST API
-- pod-per-task 任务隔离，每 DAG 独立容器镜像与依赖
-- ML 场景原生 map-reduce：Python 列表推导式完成扇出与归并
-- Lite 一条命令单机安装（含内嵌 Postgres），Pro 经 Helm 部署到 Kubernetes
+- 兼容未修改的 Apache Airflow 3.3 UI 与 /api/v2 REST API
+- Go 单二进制控制平面，pod-per-task 隔离执行
+- GitOps-first：DAG 编译为 dag.json + 容器镜像，回滚即换 tag
+- 原生 map-reduce 支持超参搜索、交叉验证、集成训练等并行 ML 模式
 
 ## 适用场景
 
-- 团队想沿用 Airflow UI 与 REST API 但换掉 Python 调度层
-- 在 Kubernetes 上以 pod-per-task 隔离运行 ETL/dbt/ML 训练流水线
-- 超参搜索、k-fold 交叉验证等并行 ML 任务的原生 map-reduce 编排
+- 替代/迁移现有 Airflow 数据管道并保留原有 UI 使用习惯
+- 为超参搜索、k-fold 交叉验证等并行 ML 任务做编排
+- 在单机或 Kubernetes 上自托管数据工程流水线
+- 按 DAG 隔离 Python 依赖冲突（每 DAG 独立 venv/镜像）
 
 ## 场景标签
 
-`工作流自动化` `MLOps` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L128: Dexaflow is a **GitOps-first, container-native workflow orchestrator** written in Go. Each phrase carries weight:
-> L162: ## Native map-reduce for ML/AI
-> L164: Hyperparameter search, k-fold cross-validation, ensemble training, batch
+> L5:  A fast, container-native workflow orchestrator — compatible with the Apache Airflow UI &amp; REST API.
+> L132: Dexaflow is a **GitOps-first, container-native workflow orchestrator** written in Go. Each phrase carries weight:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `0c7c295de9cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fe7b2b30adb4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 62 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Mattbusel/tokio-prompt-orchestrator) · [官网](https://mattbusel.github.io/tokio-prompt-orchestrator/) · 个人维护 · 中文 README
 
-**Rust LLM 请求编排器：去重、熔断、重试与死信队列**
+**Rust 编写的 LLM 代理：拦截重复 prompt、控制重试预算**
 
-位于应用与 LLM 提供方（Anthropic、OpenAI、llama.cpp、vLLM）之间的 Tokio 五阶段流水线服务：精确与语义去重把重复 prompt 合并为一次模型调用，附带并发限制、超时、指数退避重试、熔断器（5 次失败开启、60 秒后探测）、花费上限与 1000 条死信队列。以 OpenAI/Anthropic 兼容代理形式接入，现有客户端改 base URL 即可用，无需改代码；也提供 REST、SSE、MCP、TUI 与 Rust 库形式。限制：Linux 仅提供 x86_64 二进制，macOS 需从源码安装；Anthropic 通道拒绝图像与工具块。
+位于 LLM API 与客户端之间的 Rust 代理，提供重复 prompt 去重（5 分钟窗口内相同请求复用缓存，x-orchestrator-fresh 可强制新采样）、以美元计的重试预算控制（--retry-budget，4xx 不重试）、调用前预占支出上限、上游宕机时快速失败等机制。支持 Anthropic、OpenAI 及任意 OpenAI 兼容上游，客户端无需改代码即可接入。限制：只服务单一模型，忽略请求中的 model、temperature、max_tokens 参数。提供 Docker、Helm、cargo 安装方式。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五阶段有界 channel 流水线，重复 prompt 去重为一次模型调用
-- 熔断器、退避重试、花费上限与带原因的死信队列
-- OpenAI/Anthropic 客户端改 base URL 即接入，无需改代码
-- 可选语义去重（本地 fastembed BGE-small）与本地文档问答（tantivy BM25）
+- 重复 prompt 默认只向上游发送一次（含 5 分钟窗口内的采样请求去重）
+- 以美元为单位的重试预算上限（--retry-budget），4xx 响应不重试
+- 调用前预占支出上限，上游宕机快速失败
+- OpenAI 客户端无需改代码即可切换接入
 
 ## 适用场景
 
-- 多 agent 并发调用 LLM 时压缩重复请求、控制 API 开销
-- 提供方故障期间让请求快速失败而非堆积
-- 给现有 OpenAI/Anthropic 客户端加预算上限与熔断保护
+- 为多 agent 工作流在客户端与 LLM API 之间做缓存与支出控制
+- 限制 agent 场景中重复调用造成的 API 花费
+- 以 OpenAI 兼容方式接入 OpenRouter、Groq、vLLM 等上游
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: **A Rust LLM request orchestrator: it sits between your app and an AI model (Anthropic, OpenAI, llama.cpp, vLLM), s
-> L13: For developers who call an LLM API from an app, an agent or a script and want it to stay fast and predictable under
-> L50: Any app that already uses an OpenAI client gets deduplication, the circuit breaker, timeouts, a spend cap and the d
+> L1: # tokio-prompt-orchestrator: the proxy in front of your LLM should not be the slow part
+> L11: - Sends the same prompt once. Since 3.0 that includes sampled requests: an identical request inside the 5-minute wi
+> L15: - Works with Anthropic, OpenAI, llama.cpp, vLLM
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `09a41e82495b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d4bf0eb10804` · [字段定义](../../DATASET.md)*

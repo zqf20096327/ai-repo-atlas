@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
 
-**把 1,103 个 GitLab API 操作接入 AI 助手的 MCP 服务器**
+**让 AI 助手执行 GitLab 操作的 MCP 服务器**
 
-Go 编写的自包含单二进制 MCP 服务器，将 GitLab REST/GraphQL API 的最多 1,103 个操作以 2 个动态发现/执行工具暴露给 MCP 客户端（Claude、Cursor、VS Code、Codex 等），默认启动上下文 11,343 tokens。自动检测 GitLab 版本层级并调整能力目录，支持 stdio/HTTP 传输、OAuth、只读模式、安全模式与破坏性操作确认。面向在 AI 助手中操作 GitLab 的开发者与团队，提供 npm/PyPI/NuGet/brew/winget/Docker 多渠道安装与公共托管实例。
+用 Go 编写的 MCP 服务器，将 GitLab REST 与 GraphQL API 封装为两工具动态查找/执行模式，覆盖 850+（企业版 1,000+）操作，检测 GitLab 版本层级并适配目录。提供 stdio/HTTP 两种传输与 OAuth，支持只读模式、安全模式（写操作先预览）、按名排除工具与破坏性操作确认。默认启动上下文约 11,396 tokens（最小表面 1,994），并发布带签名校验和、SBOM 的二进制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Go 编写的自包含单二进制 MCP 服务器，将 GitLab REST/GraphQL API �
 
 ## 能力要点
 
-- 2 个工具覆盖最多 1,103 个 GitLab 操作，启动上下文 11,343 tokens
-- 自动检测 GitLab 层级（Free 到 Ultimate），目录随层级调整
-- 只读模式、安全模式（写操作预览）、按名称排除工具与破坏性操作确认
-- stdio 与 HTTP 两种传输，产物带签名校验和、SBOM 与构建溯源
+- 2 个动态工具覆盖 850+ GitLab 操作（企业版 1,000+），默认启动上下文 11,396 tokens
+- stdio/HTTP 传输与 OAuth；HTTP 模式下各凭据相互隔离
+- 只读模式、安全模式预览写入、破坏性操作前确认
+- 发布物带签名校验和、SBOM 与构建溯源
 
 ## 适用场景
 
-- 让 Claude/Cursor/VS Code 里的 AI 助手代为审查 MR、排查流水线、管理 issue
-- 在共享部署中通过 HTTP 模式为多用户隔离凭证
-- 对自建 GitLab 实例通过自然语言执行 API 操作
+- 让 Claude/Cursor 等 MCP 客户端用自然语言操作 GitLab 合并请求、流水线与 issue
+- 只读方式让 AI 助手查询项目状态与生成发布说明
+- 自托管 GitLab 实例与 GitLab.com 的接入
 
 ## 场景标签
 
- · 领域:开发工具/AI 接入层
+ · 领域:开发者工具/DevOps 集成
 
 ## 证据(README 行号)
 
-> L23: **All of GitLab for your AI assistant.** Up to 1,103 actions over GitLab's REST and GraphQL APIs, from Free to Ulti
-> L34: - **Three surfaces, two transports.** Two discovery tools by default, one tool per domain or one per action; stdio 
+> L12: **All of GitLab for your AI assistant.** Up to 1,115 actions over GitLab's REST and GraphQL APIs, from Free to Ulti
+> L23: - **Three surfaces, two transports.** Two discovery tools by default, one tool per domain or one per action; stdio 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `093a670454c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5722b8bcbfed` · [字段定义](../../DATASET.md)*

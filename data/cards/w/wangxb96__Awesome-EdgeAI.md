@@ -2,9 +2,9 @@
 
 ⭐ 122 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wangxb96/Awesome-EdgeAI) · 组织维护
 
-**边缘 AI 综述论文配套的资源清单与部署决策指南**
+**边缘 AI 部署的论文与资源精选清单（配套综述）**
 
-该仓库是两篇边缘计算综述论文（arXiv:2501.03265 v1/v2）的配套资源集合，按数据—模型—系统优化框架整理紧凑语言/多模态模型、函数调用 agent 与端侧推理运行时的文献与工具清单。内容按部署决策流程组织：定义任务验收、测量瓶颈、选择控制手段、验证完整执行周期；覆盖模型选型表、生成推理栈对照表、MCU 推理、量化/解码/调度等优化文献条目。面向需要在资源受限设备上部署大模型与 agent 的研究者与工程师。
+配套两篇 arXiv 综述（2501.03265 v1/v2）的资源与文献地图仓库：围绕数据-模型-系统优化与认知边缘计算，整理紧凑语言/多模态模型、工具调用 agent 的模型工件清单、端侧推理运行时表（llama.cpp、MLC LLM、ExecuTorch 等）、MCU 推理框架，以及量化、投机解码、KV 缓存、调度与硬件映射等方向的论文条目，并给出部署决策框架（定义验收、测瓶颈、选控制、验证全流程）。面向研究与工程人员在端侧部署大模型时查阅文献与选型参考。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 配套 arXiv:2501.03265 v1/v2 两版综述论文的资源集合
-- 提供角色匹配的模型工件表与生成推理栈对照表（含核对要点）
-- 按部署决策流程组织：验收定义→瓶颈测量→控制选择→完整验证
-- 覆盖量化、投机解码、KV 缓存、边缘调度等方向的论文条目
+- 配套 arXiv 综述（v1 数据-模型-系统 / v2 认知边缘与 agent）的复现工件库
+- 按角色组织的端侧模型工件表（Qwen3、Llama 3.2、BitNet、TinyAgent 等）
+- 覆盖 CPU/GPU/移动/浏览器/MCU 的推理运行时清单与选型核对项
+- 量化、投机解码、KV 缓存与调度方向的论文集合
 
 ## 适用场景
 
-- 查找端侧 LLM 与多模态模型的压缩、加速与部署文献
-- 为边缘设备选型推理运行时并核对其兼容性要点
-- 撰写边缘 AI 相关综述时用作文献地图
+- 为边缘/端侧部署大模型寻找相关论文与基线
+- 选型端侧推理运行时并对照核对项评估
+- 了解认知边缘计算与端侧 agent 的文献版图
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L17: The current public preprint is Cognitive Edge Computing: A Comprehensive Survey on Optimizing Large Models and AI A
-> L7: **From data–model–system optimization to cognitive edge computing.** A curated guide to compact language and multimo
-> L21: |**v1 · 4 January 2025**|**Xubin Wang and Weijia Jia.** Optimizing Edge AI: A Comprehensive Survey on Data, Model, 
+> L22: |**v2 · 7 November 2025**|**Xubin Wang, Qing Li and Weijia Jia.** Cognitive Edge Computing: A Comprehensive Survey 
+> L41: ### Role-matched model artifacts
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `888141e2bbf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e7d94ef48239` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/OpenADMET/openadmet-models) · [官网](https://docs.openadmet.org/en/latest/) · 组织维护
 
-**面向药物 ADMET 性质预测的机器学习建模库**
+**面向 ADMET 预测任务的机器学习建模工具库**
 
-OpenADMET 项目的模型实现库，提供用于 ADMET（吸收、分布、代谢、排泄、毒性）预测任务的机器学习架构与训练流程，覆盖传统机器学习方法、深度学习模型和主动学习工作流。定位为快速开发、实验与原型验证的一致性框架，明确声明不追求实现全部最新架构，而是提供实用的通用基础。通过 mamba 环境加 pip 源码方式安装，附带文档教程和 Google Colab 演示示例。
+openadmet-models 提供 OpenADMET 项目中机器学习架构与训练流程的实现，目标是给出一致的框架，用于快速开发、实验和原型化 ADMET（吸收、分布、代谢、排泄、毒性）预测模型。库内包含传统机器学习方法、深度学习模型和主动学习工作流。安装支持 pixi、uv、pip、conda 四条路线，区分 CPU 与 CUDA 环境；macOS 上 uv/pip 因 OpenMP 运行时冲突暂不支持，需用 pixi 或 conda。以 Python 库形式提供，附 CLI 与在线 Colab 教程。
 
 ## 筛选速览
 
@@ -14,26 +14,25 @@ OpenADMET 项目的模型实现库，提供用于 ADMET（吸收、分布、代�
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 包含传统机器学习、深度学习与主动学习工作流
-- 面向 ADMET 预测任务的模型开发框架
-- 提供 Google Colab 在线演示与教程
-- GPU 版本依赖环境单独提供 conda 环境文件
+- 包含传统机器学习、深度学习模型与主动学习工作流
+- 支持 pixi/uv/pip/conda 四条安装路线，区分 CPU/CUDA 环境
+- 提供 CLI（openadmet 命令）与 Google Colab 在线示例
 
 ## 适用场景
 
-- 构建药物分子的 ADMET 性质预测模型
-- 快速原型验证新的分子性质建模方法
-- 用主动学习工作流迭代分子数据标注与建模
+- 构建和训练 ADMET 性质预测模型
+- 对候选分子的吸收/代谢/毒性等性质做预测实验
+- 通过 Colab 教程快速上手 ADMET 建模流程
 
 ## 场景标签
 
- · 领域:计算化学/药物研发
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1c997f354bec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `229cd16f303f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # gs-ai/OSINTai
 
-⭐ 57 · Python · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/OSINTai) · 组织维护
+⭐ 57 · Python · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/OSINTai) · 个人维护
 
-**本地优先的 OSINT 网络爬虫：AI 辅助证据分析与关联**
+**本地优先的 OSINT 爬虫：抓取网页并做情报分析与报告**
 
-面向 OSINT 专业人员、网络安全研究者与数字调查人员的本地优先异步爬虫。功能包括：指标挖掘（邮箱、电话、域名、IP、加密货币地址、社交账号）、加权 Simhash 近重复检测、多因子情报评分、跨源实体关联、时间线与假设生成。AI 部分：通过本地 Ollama 运行 LLM 结构化情报提取（osint-tuned-v3）与 bge-m3 语义嵌入，支持多模型交叉验证；Ollama 为可选，可用 --no-ollama 纯确定性模式运行。输出 JSON/JSONL 报告与 ACE-T 兼容图格式。
+面向 OSINT 专业人员、网络安全研究者与数字调查者的异步网页爬虫与分析工具。抓取 HTML/XHTML 页面后提取邮箱、电话、域名、IP、加密货币地址、社交账号等指标，配合 Ollama 本地模型（可选）做结构化情报抽取、风险标记、实体关联、时间线与假设生成；带 Simhash 去重、情报评分排序、代理轮换、断点续爬与 ACE-T 兼容导出。默认不联系 Ollama，分析层可完全离线运行；robots.txt 不被读取，需自行确认授权。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 异步爬取：可配置并发限制、代理健康轮换、检查点恢复
-- Ollama 本地 LLM 情报提取与 bge-m3 嵌入，可选多模型交叉验证保留分歧
-- 证据标注的发现、跨源实体关联、时间线与假设，输出确定性可复现
-- Hunt 模式按关键词定向发现线索；--analyze-only 离线分析不重新抓取
+- 异步多种子爬取，支持限时递归扩展与断点续爬
+- 指标挖掘覆盖邮箱/电话/域名/IP/BTC/ETH/社交账号
+- 可选 Ollama 模型分析（osint-tuned-v3）与 bge-m3 向量嵌入
+- 确定性离线分析：证据标注、实体关联、时间线与 ACE-T 导出
 
 ## 适用场景
 
-- 对授权目标站点做 OSINT 爬取并生成结构化情报报告
-- 挖掘邮箱、电话、加密货币地址等指标并做实体关联
-- 离线复跑已完成爬取的分析、模型重试与训练数据集导出
+- 对授权目标站点做递归抓取并提取情报指标
+- 多来源数据中做实体关联与候选关系发现
+- 生成结构化 JSON/JSONL 与可读情报摘要报告
+- 以图数据导入 Neo4j/GraphXR 做情报可视化
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L12: **OSINTai** is a cutting-edge, AI-enhanced web crawler engineered for **Open Source Intelligence (OSINT)** professi
-> L27: - **AI-Powered Content Analysis** using Ollama LLMs for structured intelligence extraction
+> L46: - **LLM Content Analysis**: Nonblocking structured intelligence extraction using Ollama models (`osint-tuned-v3:lat
+> L105: - **Ollama** (optional; only used when `--ollama` is passed)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0746c1e589f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1fd681724a84` · [字段定义](../../DATASET.md)*

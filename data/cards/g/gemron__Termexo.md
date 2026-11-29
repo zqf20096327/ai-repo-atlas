@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**Windows 工作台：统一运行并远程接管多个 AI 编码代理终端**
+**用 MCP 让一个 AI 操作其他编码 agent 的本地工作台**
 
-基于 Tauri 2 + Angular 的 Windows 桌面应用，把 Claude Code、Codex CLI、OpenCode、Antigravity、Grok Build、Pi Agent 六种代理放进真实 PTY 终端并排运行。通过本地 MCP 服务器让一个已连接的 AI 查找、向另一个代理终端发送提示词并读取回复；提供工作区管理、任务看板、等待输入/审批状态通知、原生会话恢复、Git 会话 diff 视图、模型与账号配置档案。远程访问经自建 relay、可信局域网或 VPN 从手机重连终端，MCP 与远程访问默认关闭。仅限 Windows 桌面端，需 Windows 10 17763+ 与 WebView2；不包含模型订阅。
+基于 Tauri 2 与 Angular 22 的桌面工作台，在真实 PTY 终端中并排运行 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build 与 Antigravity 六种 agent。核心机制是本地 MCP 服务器：连接的 AI 可查找其他 agent 的终端、发送提示、提交并读取实际回复，附等待输入/等待批准/完成/失败状态提示。支持工作区组织、原生会话恢复、交接包，以及通过自建 relay、可信局域网或 VPN 从手机重连。桌面端状态保持本地，远程访问默认关闭；不含模型订阅，需自装 agent CLI 与模型访问。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 MCP 让 AI 查找其他代理终端、发送提示词并读取回复
-- 六个代理类型并排运行于真实 PTY 终端，1-6 行列自定义网格
-- 自建 relay / LAN / VPN 的手机远程访问，AES-256-GCM 会话加密
-- 跨项目搜索并恢复各 CLI 原生会话（claude --resume 等）
+- 本地 MCP 服务器让 AI 查找、驱动并读取其他 agent 终端，六种 agent 支持自动连接
+- 工作区按项目组织终端/布局/配置，原生会话可搜索恢复并支持交接包
+- 自建 HTTPS relay 或可信 LAN/VPN 实现手机重连，会话帧用 AES-256-GCM 加密
+- 任务板支持创建并执行任务（Claude Code、Codex、OpenCode、Pi Agent、Grok Build）
 
 ## 适用场景
 
-- 同时跑多个 AI 编码工具时减少窗口切换、统一查看状态
-- 让一个 AI 通过 MCP 操控其他代理终端执行任务
-- 人离开桌面后从手机回答审批、查看长任务进度
-- 为 Claude Code 切换 DeepSeek/GLM 等不同模型提供方并管理账号档案
+- 同时运行多个 AI 编码工具并统一查看谁在等待批准
+- 让一个 AI 代为向其他 agent 终端发指令并读取回复
+- 离开电脑后从手机继续检查任务进度并处理审批
+- 按项目整理终端、模型配置与会话，恢复昨日对话
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L25: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
-> L43: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
+> L27: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
+> L31: All six agents run in real terminals on your PC. Termexo also organizes projects into workspaces, resumes native se
+> L87: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow term
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `61a3e62e5f6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c0dd0e2629b0` · [字段定义](../../DATASET.md)*

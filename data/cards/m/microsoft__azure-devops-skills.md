@@ -2,9 +2,9 @@
 
 ⭐ 58 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/azure-devops-skills) · 组织维护
 
-**Azure DevOps 的 AI 编程助手技能示例集（7 个技能）**
+**Azure DevOps AI 编码助手可复用技能示例集**
 
-微软维护的可复用技能（SKILL.md）示例仓库，教 GitHub Copilot 等 AI 编程助手通过 Azure DevOps MCP Server 以一致、可重复的方式执行 DevOps 任务。现有技能覆盖看板工作项查询与汇总、积压工作梳理、迭代创建与分配、流水线构建排查、高级安全告警审查。每个技能定义触发时机、可调用的 MCP 工具与工作流边界；另提供新技能模板与贡献指南。需在 VS Code 中配合已配置认证的 Azure DevOps MCP server 使用。
+微软提供的 Azure DevOps 技能示例仓库：每个技能是一个 SKILL.md 指令包，教 AI 编码助手以一致流程执行 Azure DevOps 任务，当前覆盖 7 个技能（backlog 汇总、我的工作、团队活跃项、工作项摘要、流水线构建排查、安全告警审查、迭代管理）。技能通过 Azure DevOps MCP 服务器调用工具，支持 VS Code + GitHub Copilot 与 Claude Code 插件市场两种使用方式，并提供 template/SKILL.md 起步模板供创建新技能。README 自述项目较新、技能数量有限。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 7 个技能覆盖看板、迭代、流水线与安全告警场景
-- 每个技能含 SKILL.md：触发条件、可调 MCP 工具、工作流与边界情况
-- 提供新技能创建模板与贡献规范
-- 自述项目尚新、技能数量有限（L20）
+- 7 个 Azure DevOps 工作项与迭代管理技能
+- 通过 Azure DevOps MCP 服务器调用工具
+- 同时支持 GitHub Copilot (VS Code) 与 Claude Code 插件市场
+- 提供 template/SKILL.md 模板用于创建新技能
 
 ## 适用场景
 
-- 让 Copilot 在 VS Code 中按规范执行 Azure DevOps 查询与操作
-- 作为编写自定义 DevOps agent 技能的参考模板
-- 减少向 AI 助手重复解释组织/项目级约定
+- 在 Copilot 对话中用自然语言查询与汇总 Azure Boards 工作项
+- 排查流水线失败步骤并查看日志与关联变更
+- 审查依赖漏洞、密钥暴露等 Advanced Security 告警
+- 为组织定制一套标准化的 DevOps 工作流技能
 
 ## 场景标签
 
- · 领域:开发运维/agent 技能
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: This repository contains examples of reusable "skills" for working with Azure DevOps from AI coding assistants (for 
-> L39: These skills are intended to be used with GitHub Copilot in VS Code and an Azure DevOps Model Context Protocol (MCP
+> L8: - Provide clear, tool-based workflows using the Azure DevOps MCP server
+> L40: These skills are intended to be used with GitHub Copilot in VS Code and an Azure DevOps Model Context Protocol (MCP
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ee5189a372a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7f4b4c781d3c` · [字段定义](../../DATASET.md)*

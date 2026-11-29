@@ -2,9 +2,9 @@
 
 ⭐ 68 · Rust · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
 
-**实验性 AI agent 框架，含 Matrix 桥接与多 agent 编排**
+**基于 Eidetica 的实验性 AI Agent 编排器**
 
-构建于 eidetica 之上的实验性 AI agent 框架：提供 ReAct 工具调用循环（内置 12 个工具）、多 agent 编排（Agent 与一次性 Worker 模板、深度限制）、扩展框架与事件日志审计。主要桥接为 Matrix bot，可连接任意 OpenAI 兼容的 LLM 提供方，另含本地 TUI；会话状态经 eidetica SQLite 持久化并可跨实例同步。README 明确标注实验性，API 与数据格式可能随时变更，不建议用于重要数据。安装途径包括 Nix、Docker 与 cargo 源码编译。
+Chaz 是构建在 Eidetica 之上的实验性 AI agent 编排器，可从本地终端、脚本或 Matrix/Discord 会话运行同一个 agent；agent 能使用工具、执行定时任务并参与持久化、可共享的会话。本地 YAML 配置指定 Eidetica 连接、执行角色与模型后端，agent 配置存于 Agent DB；启动时不会自动创建 Eidetica store 或登录。README 声明处于实验阶段，API、配置与磁盘状态可能变更。开发流程基于 nix 与 just。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- ReAct 工具调用循环，内置 12 个工具
-- Matrix 桥接 + 本地 TUI 双入口，可连接任意 OpenAI 兼容提供方
-- 基于 eidetica SQLite 的持久会话与跨实例会话同步（ticket 机制）
-- 安全机制：泄漏检测、网络控制、shell 沙箱、工具审批门
+- 同一 agent 支持终端、脚本与 Matrix/Discord 聊天入口
+- 支持工具调用、定时任务与持久化可共享会话
+- 本地 YAML 统一配置 Eidetica 连接、执行角色与模型后端
+- 提供 TUI 会话中心与单条 prompt 命令行模式
 
 ## 适用场景
 
-- 通过 Matrix 聊天室与 LLM agent 交互
-- 在终端 TUI 中测试与调试多 agent 工作流
-- 多台机器协作驱动同一会话（会话同步）
+- 在终端 TUI 中管理多个 agent 会话
+- 将 agent 接入 Matrix 或 Discord 群聊
+- 让 agent 运行定时任务并调用工具
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`聊天机器人` `Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Chaz is an experimental AI agent framework built on eidetica. It features a ReAct tool-calling loop, multi-agent orc
-> L15: - **ReAct tool-calling loop** — agents reason, act, and observe in a loop with 9 built-in tools
+> L3: Chaz is an experimental AI agent orchestrator built on Eidetica. Run an agent from a local terminal, a script, or a 
+> L9: Follow Getting Started to install Chaz, provision a local Eidetica login, and create your first Living Agent. Chaz d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1bb3199192d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `502d7d9ddb47` · [字段定义](../../DATASET.md)*

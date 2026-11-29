@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
 
-**本地优先的终端 Markdown 笔记应用，带 MCP 与可选 RAG 服务**
+**本地 Markdown 笔记应用：桌面+终端双端，带语义搜索与 MCP 接入**
 
-用 Rust 编写的终端（TUI/CLI）笔记应用：笔记以本地 Markdown 文件存储并索引到 SQLite，提供全文、结构化与模糊搜索，支持 [[wikilinks]]、反向链接、多工作区与 Vim 操作。AI 为可选组件：内置 MCP Server 供 Claude Code 等 agent 读取/更新/检索笔记；配套 kimun-server 提供语义搜索与基于自有笔记的 RAG 问答（本地嵌入 + 可选本地或云端 LLM）。安装方式含脚本、Homebrew、Cargo 与 Docker（服务端）。README 自述处于重度开发期，配置与主题可能随更新失效。
+以 Rust 编写的本地优先笔记应用，提供桌面版与 Ratatui 终端版，共用同一文件夹中的纯 Markdown 笔记，可与其他笔记工具共用数据。功能包括快速搜索、wikilinks 与反链、属性字段、日志、多工作区、Vim 模式与 67 个内置主题。可选接入：通过 MCP 服务器让 AI 助手读写笔记（修改前自动备份），或安装本地服务器提供按语义的搜索与 Ask 问答，首次启动下载几百 MB 模型。开发阶段活跃，更新可能破坏配置文件。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Markdown 笔记本地索引到 SQLite，提供全文/结构化/模糊搜索
-- 内置 MCP Server，供 Claude Code 等 agent 查询与更新笔记
-- 可选 kimun-server：本地嵌入的语义搜索与带来源引用的 RAG 问答
-- TUI 与可脚本化的 CLI 双界面，支持 Vim 模拟与嵌入式 Neovim
+- 桌面与终端双端共用本地 Markdown 笔记文件夹
+- 通过 MCP 服务器或 skill 让 AI 助手搜索、读取、编辑笔记
+- 可选本地服务器提供语义搜索与 Ask 问答
+- wikilinks、反链、属性、工作区、67 个内置主题
 
 ## 适用场景
 
-- 在终端中管理本地 Markdown 笔记与日记
-- 让 Claude Code 等 AI agent 通过 MCP 读取和整理我的笔记
-- 基于自己的笔记做语义搜索与引用来源的问答
+- 在终端里快速记笔记和搜索本地知识库
+- 让 Claude Code 等 AI 助手帮我整理和检索笔记
+- 本地保存笔记，无需账号与联网
 
 ## 场景标签
 
-`知识库管理` `语义搜索` `文档问答` · 领域:知识与检索
+`知识库管理` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L14: **Kimün** is a fast, terminal-based, batteries included notes application focused on simplicity and powerful search
-> L64: * **Semantic Search & Ask (optional):** Run the companion Kimün server to search notes by meaning and ask natural-l
-> L66: * **AI & MCP Native:** Equipped with a dedicated **Model Context Protocol (MCP) Server** and LLM tools. Let your lo
+> L14: **Kimün** is a note-taking app with a desktop app and a terminal app. Both use the same notes. Your notes are plain
+> L64: - AI (optional): let an AI assistant read and write your notes through an MCP server or a skill. The optional Kimün
+> L90: claude mcp add kimun -- kimun mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9897d2fdce59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `188d80e01c50` · [字段定义](../../DATASET.md)*

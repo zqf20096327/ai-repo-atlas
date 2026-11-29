@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/netresearch/php-modernization-skill) · 组织维护
 
-**PHP 8.x 现代化的 Agent Skill：类型安全与静态分析工具契约**
+**给 AI 编码代理用的 PHP 8.x 现代化技能包**
 
-面向 Claude Code、Cursor、GitHub Copilot 等 Agent Skills 兼容代理的技能包，提供 PHP 7.x→8.0–8.5 现代化模式（strict types、DTO/Value Object、backed enums、property hooks、pipe 运算符）、PSR/PER-CS 合规与 PHPStan/Rector/PHP-CS-Fixer/PHPat/Infection 静态分析工具栈指引。核心机制是 agent contract：附 Python 验证器、编排器与剖析器，输出 JSON/SARIF/JUnit 结构化报告与机器可读 agent_actions 建议，含 5 条硬性护栏与 4 种项目原型检测。经 Claude Code marketplace、npx、composer 或 git clone 安装。
+遵循 Agent Skills 开放标准的技能包，为支持该标准的 AI 代理提供 PHP 7.x/8.0–8.3 升级到 8.4/8.5 的专家模式与流程知识。随包附带 Python 工具链（introspect 概况分析、verify_php_project 校验、modernize_loop 编排），输出 JSON/SARIF/JUnit 格式的机器可读报告，并内置五条绑定式拒绝守则（如禁对 Doctrine 实体加 readonly、Rector 须先 dry-run）。支持按项目原型（Symfony/TYPO3/monorepo/generic）分支执行，要求目标项目具备 PHPStan、Rector 等静态分析工具。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- PHP 8.0–8.5 特性覆盖，含 8.4/8.5 专门参考
-- Python 验证器输出 JSON/SARIF 2.1.0/JUnit XML 结构化报告与 agent_actions 建议
-- 5 条硬性护栏（如 Rector 必须先 dry-run）
-- 支持 4 种项目原型检测（generic-composer/typo3-extension/symfony-app/monorepo-package）
+- 遵循 Agent Skills 开放标准，兼容 Claude Code、Cursor、GitHub Copilot 等代理
+- 附带 Python 校验器/编排器/分析器，输出 JSON(schema_version 1.1.0)、SARIF 2.1.0、JUnit XML 报告
+- 五条绑定式硬守则与 PHP 8.0–8.5 特性参考
+- 项目原型检测（typo3-extension/symfony-app/monorepo-package/generic-composer）分支执行
 
 ## 适用场景
 
-- 让 AI 代理把旧 PHP 项目升级到 PHP 8.x 并引入严格类型
-- 为 PHP 项目配置 PHPStan/Rector/PHP-CS-Fixer/PHPat 静态分析栈
-- 在 CI 中运行验证器并以 SARIF 上传 GitHub 代码扫描
+- 让 AI 代理按守则安全地把 PHP 项目升级到 8.4/8.5
+- 为项目配置 PHPStan level 9+/Rector/PHPat 静态分析栈
+- 以 dry-run 模式审查自动化重构 diff 后再应用
+- 在 CI 中接入 SARIF 报告与 PR 失败摘要
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: Expert patterns for modernizing PHP applications to PHP 8.x with type safety, PSR / PER-CS compliance, static-analys
 > L7: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-plat
 > L16: Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills spec
+> L20: - **Agent contract**: a Python verifier (`verify_php_project.py`), orchestrator (`modernize_loop.py`), and cheap pr
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `47402e0a69b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c649b589436f` · [字段定义](../../DATASET.md)*

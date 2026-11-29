@@ -1,10 +1,10 @@
 # far3x/lumen
 
-⭐ 70 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/far3x/lumen) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/far3x/lumen) · 个人维护
 
-**Lumen Protocol 官方 CLI：代码转 LLM 提示词并向网络提交**
+**Lumen 协议官方 CLI：代码贡献激励与本地项目提示词生成**
 
-Lumen Protocol 的官方命令行客户端，包含两类命令：网络命令用于设备授权登录、将当前项目经分析与清理后提交到 Lumen 网络、查看最近 10 次贡献记录与登出；本地提示词生成命令不联网，可将当前目录或公开 GitHub 仓库组装为提示词并复制到剪贴板或保存为 .txt 文件，还能列出最消耗 token 的文件排行。通过 pip 从 PyPI 安装，配置存储于 config.json 并提供编辑、重置与单项设置命令。面向参与 Lumen 网络的开发者。
+面向 Python 环境的命令行工具，分两类功能：一是与 Lumen Protocol 后端交互的网络命令，包括设备授权登录、将当前项目分析/清理后提交到 Lumen 网络、查看最近 10 条贡献记录、登出并移除本地令牌；二是纯本地提示词生成命令，将项目组装为提示词复制到剪贴板或保存为 .txt，支持分析公开 GitHub 仓库，并列出最消耗 token 的文件排行。配置通过 config.json 管理，含 use_ai_instructions 等开关。README 未说明网络功能的具体收益机制细节，指向官方文档与白皮书。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Lumen Protocol 的官方命令行客户端，包含两类命令：网络命令�
 
 ## 能力要点
 
-- 将当前目录或 GitHub 公开仓库组装为 LLM 提示词（剪贴板或文件）
-- token 消耗文件排行（默认前 20）
-- contribute 命令将项目经分析与清理后提交至 Lumen 网络
-- 本地生成命令不向网络发送数据
+- 本地模式不发送任何数据，将项目组装为提示词复制或存盘
+- 支持克隆公开 GitHub 仓库进行分析
+- token 消耗文件排行榜（可指定前 N 条）
+- 设备授权/登出流程与贡献历史记录
 
 ## 适用场景
 
-- 把整个代码库快速打包成提示词供 LLM 使用
-- 查看项目中哪些文件最消耗 token
-- 向 Lumen 网络提交代码贡献并追踪记录
+- 把当前代码项目快速整理成可粘贴给 LLM 的提示词
+- 评估项目中哪些文件最消耗 token
+- 向 Lumen 网络提交代码贡献并查看记录
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/提示词生成
 
 ## 证据(README 行号)
 
 > L3:  The official CLI for the Lumen Protocol & Local Prompt Generation.
-> L56: ### Local Prompt Generation
+> L28: These commands interact with the Lumen Protocol backend.
+> L37: Analyzes, sanitizes, and submits the current project to the Lumen network.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `60a20e0b0078` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4c37b972fda6` · [字段定义](../../DATASET.md)*

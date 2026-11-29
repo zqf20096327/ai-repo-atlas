@@ -2,9 +2,9 @@
 
 ⭐ 59 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · 个人维护 · 中文 README
 
-**DSH 插件：把书籍/论文/视频/网页精读成结构化 Markdown 笔记**
+**DSH 精读插件：把书籍论文视频网页转成结构化 Markdown 笔记**
 
-面向 DeepSeek Harness（DSH）用户的精读工作流插件：输入 PDF/EPUB/MOBI 书籍、arXiv 论文、视频链接或网页，长内容分块后由并行子代理精读、合并，输出带 YAML frontmatter 的标准 Markdown 笔记，可直接放入 Obsidian/Logseq/静态站点。关键机制：JSON Schema 约束输出、关键引用标注页码/章节并经独立核验代理复核、无字幕视频用 faster-whisper（CPU 默认）自动转写、解析器可自定义扩展。限制：需 DSH 宿主环境（已验证 DSH 0.2.0-rc.2），DSH 处于 developer preview 接口可能变化；PDF 输入需系统级 poppler；转写/精读结果带非确定性。
+运行在 DeepSeek Harness（DSH）宿主中的第三方插件：获取论文、书籍、视频、博客、代码仓库或网页的全文，分块阅读后合并为带 YAML frontmatter 的结构化笔记，可导入 Obsidian/Notion 等工具。内置质量核验机制：独立核验代理检查分块与逐字引文，输出 sourceStatus、citationVerification 等状态字段；扫描 PDF 不内置 OCR，视频无字幕时可调用本地转写模型。安装需先部署 DSH Desktop 并通过其 CLI 添加插件，运行依赖宿主内配置的模型与权限。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 书籍(PDF/EPUB/MOBI)、论文(arXiv/PDF/HTML)、视频、网页四类输入的插件式解析器
-- 分块 + 并行子代理精读 + 合并 + 质量校验的 MapReduce 工作流
-- 输出标准 Markdown + YAML frontmatter（obsidian/generic/minimal 三档），Obsidian/Logseq/Hugo 可直接用
-- 无字幕视频自动本地转写（faster-whisper small/int8/VAD，默认 CPU，无需 CUDA）
+- 支持书籍（PDF/EPUB/MOBI）、论文（arXiv/PDF/HTML）、视频、博客、仓库、网页六类输入
+- 分块阅读 + 独立核验代理逐字引文核验，输出 qualityPassed 与 citationVerification 状态
+- 无字幕视频可用本地转写模型（可配置 whisper 模型规格、设备与线程）
+- 支持断点续跑、精读块缓存、简洁模式等 17 项配置选项
 
 ## 适用场景
 
-- 把一篇 arXiv 论文或一本书快速变成带出处引用的结构化笔记
-- 给无字幕视频生成完整逐字稿精读笔记
-- 把精读笔记直接沉淀到 Obsidian 或 Jekyll/Hugo 站点
+- 把 arXiv 论文整理成带引文和出处的精读笔记
+- 为视频讲座生成带时间戳的内容拆解
+- 阅读 GitHub 仓库并获得带文件路径与行号的项目笔记
+- 将笔记批量沉淀到 Obsidian/Notion 知识库
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`知识库管理` `语音识别` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: 给 DSH（DeepSeek Harness）写的一个精读工作流：输入一本书、一篇论文、一个视频链接或网页，输出一份结构化的标准 Markdown 笔记（YAML frontmatter，可直接放进 Obsidian / Logs
-> L36: - 书籍（PDF/EPUB/MOBI）、论文（arXiv/PDF/HTML）、视频（**字幕优先，无字幕自动转写**，出品完整逐字稿精读）、网页
-> L230: - **精读 LLM**：用宿主 DSH 的模型，不同上下文/推理模型 → 输出**质量、篇幅、速度**不同。
+> L12: 这是一个运行在 DeepSeek Harness（DSH） 中的第三方精读插件。它尝试获取来源全文，将长内容分块阅读，再合并成带 YAML frontmatter 的结构化笔记。你可以把结果放进 Obsidian、Notion,L
+> L41: 笔记通常包含概述、结构拆解、术语表、关键引用、批判性分析和应用思考。最终内容仍由模型生成，不同输入和配置可能产生不同结果。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `2cecdd2d755e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8cf5ac0b1761` · [字段定义](../../DATASET.md)*

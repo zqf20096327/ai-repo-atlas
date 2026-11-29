@@ -2,9 +2,9 @@
 
 ⭐ 63 · JavaScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/mgifford/accessibility-skills) · 个人维护
 
-**面向 AI agent 的无障碍（a11y）技能集合，覆盖约 30 个主题**
+**面向 AI agent 的无障碍开发技能合集（40+ 主题）**
 
-从 examples/ 目录的最佳实践文档提炼出 agent 可执行的规则技能，覆盖表单、颜色对比、SVG、键盘、ARIA live regions、CI/CD 等无障碍主题，每个技能含必需模式、ARIA 用法与完成定义清单。examples/ 为唯一事实来源，通过 SYNC.md 记录来源与同步 commit，并由 GitHub Actions 检查漂移。安装方式包括 npx skills CLI、Claude Code 全局 .skill 归档、Claude.ai 项目指令、AGENTS.md 及 Cursor/Copilot 配置引用；另含 evals 评估清单与 npm 脚本用于校验模型输出。
+将 examples/ 目录下的无障碍最佳实践指南蒸馏为 agent 可执行的 SKILL.md 技能合集，覆盖表单、键盘、颜色对比、SVG、图表、ARIA live region 等约 30 个主题及通用技能。每个技能目录带 SYNC.md 记录规范来源与同步提交，由 sync-check.sh 引擎与 npm 脚本保持与规范文件同步；另含 evals/ 评估清单，可对模型输出做规则化打分，并含防无依据合规声明等负面护栏。通过 npx skills CLI、Claude Code、claude.ai 项目或 AGENTS.md 引用等方式加载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 约 30 个主题技能均从 examples/ 最佳实践文档提炼
-- SYNC.md + GitHub Actions 维护技能与源文档的同步检查
-- 提供 evals 评估清单及 npm run run:evals 模型输出校验
-- 支持 npx skills CLI、Claude Code、Claude.ai、AGENTS.md、Cursor/Copilot 多种接入方式
+- 约 30 个主题技能由 examples/ 最佳实践文档蒸馏而来，附 SYNC.md 同步溯源
+- npx skills CLI 安装，兼容标准 skills/ 目录布局
+- npm 脚本驱动的同步检查与评估运行器（sync:diff / run:evals 等）
+- 评估清单含负面护栏：拦截无依据的合规声明与残障推断
 
 ## 适用场景
 
-- 给 Claude/Cursor/Copilot 等 AI agent 注入 WCAG 无障碍开发规则
-- 在项目中通过 AGENTS.md 引用表单、配色、SVG 等专项无障碍技能
-- 用 evals 清单评估 AI 输出是否符合无障碍规则
+- 让 AI agent 在写代码时遵循表单、键盘、颜色对比等无障碍规则
+- 通过 AGENTS.md 让任意 agent 在仓库中自动加载无障碍指引
+- 用评估清单检验模型输出是否做出无测试依据的合规声明
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: AI agent skills derived from `examples/` best practice guides.
-> L12: |Skill|Derived from|Install|
+> L4: Each skill distills a full example into agent-actionable rules.
+> L79: Skills are installed into your project's local `skills/` directory so any AI agent can find them.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `36f535dd3b89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c19cdccebd4a` · [字段定义](../../DATASET.md)*

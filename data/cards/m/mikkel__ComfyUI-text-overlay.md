@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · 推送 2026-11-19 · [GitHub](https://github.com/mikkel/ComfyUI-text-overlay) · 个人维护
 
-**ComfyUI 插件：在图像上叠加自定义文字**
+**ComfyUI 图像文字叠加插件：自定义字体/对齐/位置**
 
-面向 ComfyUI 用户的文字叠加节点插件：读取图像并按指定内容渲染文字后输出图像，支持系统字体路径、字号、RGB（hex）颜色、x/y 坐标定位与左/中/右对齐设置，README 提到可与 ControlNet 工作流搭配。安装方式为在 ComfyUI 环境内安装 requirements.txt 并重启，要求 Python 3.11 或更新版本；仓库更改不会更新已运行的 ComfyUI 进程。
+为 ComfyUI 提供文字叠加功能的插件节点：在图像上叠加文本，可指定 x/y 坐标、系统内任意字体路径、字号、相对 x 坐标的左/中/右对齐以及 RGB 颜色。默认使用 Arial，缺失时回退到 Pillow 内置字体。批处理时对每一帧输出叠加结果。需在 ComfyUI 同一环境中安装 requirements.txt 并重启 ComfyUI，要求 Python 3.11 或更新版本。
 
 ## 筛选速览
 
@@ -20,23 +20,26 @@
 
 ## 能力要点
 
-- 通过 x/y 坐标指定文字位置
-- 支持任意系统字体路径与字号调整
-- RGB（hex）自定义文字颜色与左/中/右对齐
+- 支持指定 x/y 坐标定位文字
+- 通过字体路径使用系统内任意字体
+- 支持左/中/右对齐与 RGB 颜色定义
+- 批处理时对每帧应用文字叠加
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中给生成图像加水印或标注文字
-- 与 ControlNet 工作流配合输出带文字的图像
+- 在 ComfyUI 工作流中给生成的图像批量叠加字幕或水印文字
+- 配合 controlnet 在图像指定位置添加文字
+- 按需自定义字体、字号与颜色的图像标注
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:图像生成工具插件
 
 ## 证据(README 行号)
 
 > L1: # ComfyUI - Text Overlay Plugin
 > L6: The ComfyUI Text Overlay Plugin provides functionalities for superimposing text on images. Users can select differen
+> L33: Use Python 3.11 or newer and install `requirements.txt` in the same ComfyUI environment, then restart ComfyUI. Pill
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6312be51ce14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d43a02b3d244` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/nekyialabs/resonant) · [官网](https://liveresonant.com) · 组织维护
 
-**本地自托管的单用户 AI 伴侣应用，带记忆与身份持久化**
+**自托管的持久化 AI 伴侣应用：身份、记忆与主动联系**
 
-基于 Claude Agent SDK 构建的自托管 AI 伴侣 Web 应用：所有对话、记忆与存在状态存储在本地单一 SQLite 文件中；AI 的人格（名字、语气、关系）由用户以纯文本 CLAUDE.md 编写并可热更新。功能包括流式聊天、语义/全文搜索（本地 MiniLM 模型）、主动式编排器（例行问候、提醒、条件触发）、可选的 ElevenLabs/Groq Whisper 语音、Discord/Telegram/Google/MCP 集成与移动 PWA。运行需 Node.js 20-24 与 Claude 凭据（Claude Code 登录或 Anthropic API key），仅支持 Anthropic Claude 模型，非多提供商抽象。通过 git clone 源码安装，npm 构建启动，默认监听 127.0.0.1:3099。
+基于 Claude Agent SDK 构建的本地优先、单用户 AI 伴侣应用，运行于 Node.js，数据存储在本地 SQLite 文件中。核心机制包括：通过用户编写的 CLAUDE.md 文件定义 AI 身份并支持热更新；本地运行的 all-MiniLM-L6-v2 模型提供语义搜索，SQLite FTS5 提供全文搜索；编排层支持定时例程、提醒与条件触发的主动消息。仅支持 Anthropic Claude 模型，需用户提供 Claude Code 登录或 Anthropic API key。语音、集成、Command Center 等功能默认关闭，需手动配置密钥开启。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 记忆与身份存储在本地单一 SQLite 文件，人格文件热更新无需重启
-- 主动式编排器：例行问候、一次性提醒、条件触发器、失联检查阶梯
-- 本地 all-MiniLM-L6-v2 语义搜索 + SQLite FTS5 全文搜索，无外部嵌入服务
-- 可选 MCP 工具服务器与 Discord/Telegram/Google 集成（默认关闭）
+- 本地 SQLite 存储全部记忆与对话，本地模型提供语义搜索
+- CLAUDE.md 纯文本身份文件，编辑后即时生效无需重启
+- 编排层支持例程、定时器与条件触发的主动消息
+- 可选集成 Google/Discord/Telegram/MCP 工具服务器
 
 ## 适用场景
 
-- 在自己机器上托管一个记忆持久、人格可自定的 AI 伴侣
-- 让 AI 主动发起例行问候、提醒与条件触发的关怀行为
-- 通过本地网页与移动 PWA 与 AI 伴侣进行日常对话与日记式记录
+- 自托管一个能记住长期交互历史的 AI 伴侣
+- 编写身份文件定制 AI 的名字、语气与关系设定
+- 让 AI 在约定时间或条件下主动发起消息
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11:  A local-first, single-user AI partner you host yourself — no matter the model. It remembers, keeps a stable identi
-> L13:  Not a chat wrapper. A persistent AI partner built as a natural-language harness on the Claude Agent SDK, with hook
 > L15: > **Runtime scope:** Resonant is built specifically for Anthropic's Claude models via the Agent SDK's in-process `q
+> L46: - **Semantic search** — find messages *by meaning*, not just exact words, using a local ML model (`all-MiniLM-L6-v2
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `00a2b59f457c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b8d99adcc128` · [字段定义](../../DATASET.md)*

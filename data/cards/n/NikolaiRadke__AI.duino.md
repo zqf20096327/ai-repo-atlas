@@ -2,9 +2,9 @@
 
 ⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/NikolaiRadke/AI.duino) · [官网](http://www.monstermaker.de) · 个人维护
 
-**Arduino IDE 的 AI 编程助手插件，接入多家云端与本地模型**
+**给 Arduino IDE 开发者接入多家 AI 的编程助手插件**
 
-面向 Arduino IDE 2.X（也可用于 VS Code）的 AI 助手插件，通过 API 接入 Claude、ChatGPT、Gemini、Mistral、Groq、OpenRouter、Hugging Face 及本地 LM Studio、Ollama 等提供方。功能包括代码优化与解释、自动注释、编译错误分析、AI 对话、内联补全、自定义 Agent，以及 V2.6.0 起的 Agentic Coding（AI 直接读写项目文件并通过编译验证修改）。安装通过 VSIX 包与各平台脚本完成，使用云端模型需自备 API key，本地 HTTP 提供方可自动检测。
+AI.duino 是 Arduino IDE 2.X 的插件，将 Claude、ChatGPT、Gemini、Mistral 等云 API 及 LM Studio、Ollama 等本地后端接入 IDE。功能包括代码优化、代码解释、自动注释、编译错误分析、串口输出调试、AI 聊天、自定义 Agent 与内联补全；V2.6.0 起支持 Agentic Coding，AI 可直接读写项目文件并自主编译验证，但需额外安装对应 CLI 软件。安装提供 Windows/Linux/macOS 安装脚本与手动拷贝方式，VS Code 版可从市场安装；API key 为必需项。V2.8.0 为最后一个功能版本，后续功能转移至 Agentuino。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 代码优化、错误分析、内联补全等 IDE 内 AI 功能
-- V2.6.0 起 Agentic Coding：AI 直接读写项目文件并自主编译修复
-- 支持 35 种界面语言（语言包由 AI 生成，可自行添加）
-- 接入 Claude Code、Codex CLI、Gemini CLI、Ollama 等进程提供方
+- 集成 Claude/ChatGPT/Gemini/Mistral 等云 API 与 LM Studio/Ollama 本地后端
+- Agentic Coding：AI 直接读写项目文件并自主编译修复错误
+- 支持 36 种界面语言（locale 由 Claude Opus 生成），可自定义 xx.json
+- 任意 OpenAI 兼容 API 的本地服务器（llama.cpp、vLLM 等）可自动检测接入
 
 ## 适用场景
 
-- 在 Arduino IDE 内向 AI 解释或优化我的代码
-- 让 AI 分析编译错误和串口监视器输出
-- 通过对话让 AI 直接修改项目文件并自动验证编译
-- 在 VS Code 中使用同一套 Arduino AI 助手
+- 在 Arduino IDE 内直接解释和优化嵌入式代码
+- 让 AI 分析编译错误与串口输出辅助调试
+- 通过本地 Ollama/llama.cpp 服务器离线使用 AI 功能
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`代码生成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L4: AI.duino integrates the API providers **Claude, ChatGPT, Gemini, Mistral, Perplexity and Cohere, Croq**, aggregator 
+> L2: # 🤖 AI.duino - AI assistant for Arduino IDE 2.X
 > L6: Since **V2.6.0**, AI.duino supports full Agentic Coding: Unlike traditional AI chat, Agentic Coding allows the AI to
-> L46: ### AI Chat
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `68e8eb969d48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `54880d33abfd` · [字段定义](../../DATASET.md)*

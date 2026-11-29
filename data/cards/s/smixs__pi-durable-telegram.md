@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
 
-**部署在自己服务器上的常驻 pi agent，通过 Telegram 对话使用**
+**服务器上常驻的 pi 持久化 Agent，经 Telegram 对话**
 
-构建于开源编码 agent pi 及其持久化引擎 pi-durable 之上的 Telegram 网关：在 Linux 服务器上以 systemd 用户服务运行，长轮询 Telegram Bot API，每个获准私聊对应一个持久会话，存于 SQLite。agent 在崩溃或重启后可从断点恢复并完成回答，忙时消息排队按序应答；提供 bash/read/write/edit 等工具与搜索、MCP、提醒等插件。需自备 AI 订阅或 API key，模型支持 pi 所支持的提供商；仅支持私聊，暂不支持群聊。
+在用户自己的 Linux 服务器上运行 pi-durable 守护进程，长轮询 Telegram Bot API，让用户通过私聊向服务器上的 pi 编码 Agent 下发文本、图片、PDF、语音等任务并收回回答。对话、队列与投递检查点存于 SQLite，崩溃或重启后在有界重试策略内恢复，忙时消息排队。提供 curl 一键脚本与 npm 全局安装，内置搜索、MCP、技能、辅助 Agent、定时任务等可选插件；支持多模型登录与团队多人分别私聊。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每一步先落盘，崩溃/重启后从书签处恢复并恰好回答一次
-- 消息队列化按序应答，agent 忙时无需等待
-- 插件机制：网页搜索、MCP、技能、助手拆分、定时任务
-- 仅响应白名单 Telegram 账号，数据留在服务器
+- 崩溃/重启后按有界重试恢复持久任务，会话存于 SQLite
+- Telegram 私聊入口，支持文件回传、按钮交互与 /stop /compact 等命令
+- 插件机制：Web 搜索、MCP、Skills、辅助 Agent、定时提醒（默认关闭）
+- 仅允许白名单 Telegram 账号访问，数据留在自有服务器
 
 ## 适用场景
 
-- 从手机随时让服务器上的 agent 排查故障或处理文件
-- 发送照片/PDF/语音让 agent 读取并回复
-- 让 agent 承担定时任务并主动通知我
+- 在外面用手机让服务器上的 Agent 排查宕机或磁盘问题
+- 发送错误截图或语音让 Agent 读取并处理
+- 长时间任务离开后回来在聊天中取回结果
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **Your own AI agent that lives on your server and answers you in Telegram.**
-> L17: Built on pi, an open-source coding agent, and its new durable engine
-> L168: that long-polls the Telegram Bot API. One durable conversation per allowed private chat, stored in SQLite. Tools:
+> L75: Your message goes to Telegram, the agent on your server picks it up, thinks, uses its tools and types the answer ba
+> L169: that long-polls the Telegram Bot API. One durable conversation per allowed private chat, stored in SQLite. Tools:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `4e3a12717810` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `58189eee7676` · [字段定义](../../DATASET.md)*

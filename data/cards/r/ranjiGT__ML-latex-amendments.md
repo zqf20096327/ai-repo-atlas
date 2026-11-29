@@ -2,9 +2,9 @@
 
 ⭐ 67 · TeX · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/ranjiGT/ML-latex-amendments) · 个人维护
 
-**硕士级机器学习课程作业集，LaTeX 排版，含解答**
+**机器学习硕士课程作业的 LaTeX 习题集（12 组，含解答）**
 
-个人整理的机器学习课程作业合集：12 份作业以 LaTeX 排版，覆盖 LMS、概念学习、决策树、感知机与神经网络、反向传播、朴素贝叶斯、k-NN、聚类、LVQ 与强化学习、关联规则等主题，每题包含数值解答、概念问答与补充讨论。提供编译好的 PDF，也可用 TeX Live 或 MiKTeX 自行编译 .tex 源文件。面向学习机器学习基础的学生与复习者。
+一份以 LaTeX 排版的机器学习硕士课程作业合集，共 12 组作业，主题涵盖 LMS 算法、概念学习、决策树与剪枝、感知机与神经网络、反向传播、朴素贝叶斯、k-NN、聚类、LVQ 与强化学习、关联规则等，每组含数值计算题、概念题与补充讨论。仓库提供已编译 PDF（ML-Wise2021_Nair/ 目录），如需从源码编译则需安装 TeX Live 或 MiKTeX 等 LaTeX 发行版。另附姊妹仓库供代码实践。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 12 份作业覆盖从基础到聚类/强化学习/关联规则的 ML 主题
-- 含数值解答、概念问答与补充讨论
-- 提供预编译 PDF，无需本地编译即可阅读
+- 12 组作业覆盖基础到强化学习、关联规则的 ML 经典主题
+- 每组含数值解答题、概念题与补充讨论
+- 已编译 PDF 直接可用，无需自行编译
+- 附带姊妹仓库提供配套代码实现
 
 ## 适用场景
 
-- 系统复习机器学习课程各主题的理论与数值题
-- 参考 LaTeX 排版组织自己的作业或笔记
-- 配合配套代码仓库做理论与实践对照学习
+- 按主题复习机器学习课程的核心概念与算法
+- 查找具体算法（ID3、Apriori、Value-Iteration 等）的练习题与解答
+- 备考机器学习课程考试时刷题参考
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L9: A collection of coursework assignments from a Master's-level Machine Learning course, typeset in LaTeX. Each assignm
-> L15: ### Assignment 1 — Foundations
+> L11: Compiled PDFs are available in the `ML-Wise2021_Nair/` folder.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `972e04eedfd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `efc054908481` · [字段定义](../../DATASET.md)*

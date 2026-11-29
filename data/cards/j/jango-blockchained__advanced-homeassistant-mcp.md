@@ -2,9 +2,9 @@
 
 ⭐ 58 · JavaScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/jango-blockchained/advanced-homeassistant-mcp) · [官网](https://jango-blockchained.github.io/advanced-homeassistant-mcp/) · 个人维护
 
-**让 AI 助手通过 MCP 控制 Home Assistant 的服务端**
+**把 AI 助手接入 Home Assistant 的 MCP 服务器，提供 50+ 智能家居工具**
 
-一个 Model Context Protocol server，把 Home Assistant 的设备与功能暴露给 AI 助手（Claude、GPT、Cursor、Copilot 等），提供 50+ 工具，覆盖灯光、空调、门锁、扫地机、报警、自动化、通知、历史查询、仪表板管理等类别。支持 STDIO、HTTP+WS、HTTP 三种传输。另含本地语音功能：基于 wyoming-openwakeword 的唤醒词检测与 faster-whisper 的本地语音转文字，经 Docker Compose 启用。需 Home Assistant 实例与长期访问令牌。
+基于 Bun、TypeScript 与 fastmcp 构建的 MCP 服务器，通过 Model Context Protocol 将 Claude、GPT、Cursor、Copilot 等 AI 客户端接入 Home Assistant，暴露 50+ 工具覆盖灯光、温控、媒体、门锁、扫地机、自动化、历史查询、能耗分析等类别；支持 STDIO、HTTP+WS（含 JWT 认证与限流）、HTTP 三种传输方式。可选 Code Mode 以 QuickJS WASM 沙箱执行模型生成的 JavaScript 以减少工具 schema 传输；语音功能经 docker-compose.speech.yml 启用，依赖 wyoming-openwakeword 与 faster-whisper。需要 Home Assistant 实例与长期访问令牌。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 50+ 工具覆盖灯光/空调/门锁/自动化/历史/能源监控等 Home Assistant 类别
-- STDIO、HTTP+WS（含 JWT 认证与限流）、HTTP 三种传输方式
-- 本地语音功能：唤醒词检测 + faster-whisper 本地转写
-- 提供 bunx/npx/Docker/Smithery/npm/源码等多种安装方式
+- 50+ 工具覆盖灯光、气候、媒体、门锁、自动化、能耗等类别
+- 三种传输方式：STDIO、HTTP+WS（JWT 认证/限流）、HTTP
+- 可选 Code Mode：QuickJS WASM 沙箱执行生成的 JavaScript
+- 本地语音功能：wake word 检测与 faster-whisper 语音转文字
 
 ## 适用场景
 
-- 通过对话让 Claude 或 Cursor 控制家里的智能设备
-- 为远程 AI 主机提供带认证的 Home Assistant 接入通道
-- 搭建本地语音控制的智能家居助手
+- 通过 Claude Desktop 或 Cursor 用自然语言控制家中设备
+- 远程 AI 主机经 HTTP+WS 连接 Home Assistant
+- 在本地部署语音唤醒与语音命令控制智能家居
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+ · 领域:智能家居/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L12: > **Talk to your house.** Your AI assistant (Claude, GPT, Cursor, Copilot) — connected to Home Assistant through th
-> L148: ┌──────────────┐     ┌─────────────────────┐     ┌──────────────────┐
-> L150: │ (Claude/GPT)  │     │    MCP Server       │     │  (Home Assistant)│
+> L94: Every command maps to one of **50+ tools** — lights, climate, media, locks, covers, fans, vacuums, alarms, scenes, 
+> L178: Three transports, one codebase. Pick the one that fits your setup — all expose the same 50+ tools.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3fa2e3eebc88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `906a5b0a1822` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**macOS 原生前端：以刘海槽常驻查看和操控 Hermes Agent**
+**macOS 原生客户端：在刘海处管理 Hermes Agent 会话**
 
-Herm 是 Hermes Agent 的非官方原生 macOS 前端，基于 SwiftUI/AppKit 构建。它连接本机已安装的 Hermes 运行时，不执行 agent 本身：通过屏幕边缘刘海槽显示会话活动、Kanban 更新、provider 配额余量与需关注事项，支持快速回复、连续语音对话模式，展开后提供完整工作区（聊天、文件预览与 diff、代码审查、机器人管理、共享浏览器与模拟器面板）。自述为 Hermes 功能子集，各功能仅在已安装 Hermes 版本支持时启用，需 macOS 14+ 与 Swift 6，从源码构建运行。
+面向已在本机安装 Hermes Agent 运行时的 macOS 用户，提供非官方的原生 Swift/SwiftUI 前端：屏幕边缘刘海显示会话状态、provider 配额与待审批请求，支持从刘海快捷回复、连续语音模式对话、通知栏批准/拒绝（可选 Touch ID）、Kanban 看板、Git diff 查看、生成式 UI（表格/图表/表单）等。Agent 执行与会话历史保留在 Hermes 后端，Herm 仅做界面层；功能随已安装 Hermes 版本逐步启用，非官方社区项目。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ Herm 是 Hermes Agent 的非官方原生 macOS 前端，基于 SwiftUI/AppKit �
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 刘海槽常驻显示 agent 会话状态、配额与待审批事项
-- 连续 Voice mode 语音对话，支持打断与字幕
-- 完整工作区：diff 审查、Kanban、共享 Chromium 浏览器与 iOS/Android 模拟器面板
-- 通知栏审批（可选 Touch ID）、Services 菜单与 Shortcuts 集成
+- 刘海常驻显示会话活动、provider 配额与提醒请求
+- 连续语音模式（语音回复、打断、字幕）
+- 通知横幅批准/拒绝操作，可选 Touch ID
+- 真实 Hermes Kanban 看板与 Bot 分组管理
 
 ## 适用场景
 
-- 在编辑器中工作时通过刘海槽查看 agent 进度与配额
-- 不打开主工作区即可回复特定会话或发起快速消息
-- 用语音与 Hermes agent 持续对话并随时打断
-- 在本地审查 agent 产生的文件变更与任务看板
+- 不开终端也能盯住本机 agent 的运行进度与配额
+- 从刘海快速回复或审批 agent 的请求
+- 用看板管理多个 agent 任务
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L38: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
-> L10: **A native macOS companion for Hermes Agent, always within reach.**
+> L40: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
+> L14: Glance at the notch to see what your agents are doing and how much provider allowance remains. Send a quick message
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2e148f4f6618` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d6028bdca68d` · [字段定义](../../DATASET.md)*

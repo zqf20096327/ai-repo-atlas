@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
 
-**TouchDesigner 的 MCP server：用自然语言让 AI 搭建可运行的节点网络**
+**让 Claude/Cursor 等助手用自然语言搭建 TouchDesigner 节点网络的 MCP server**
 
-面向 TouchDesigner 创意编码场景的 Model Context Protocol 服务器：AI 助手（Claude Desktop/Code、Cursor、Codex）根据自然语言描述在 /project1 中创建、连接、检查并预览真实节点网络。机制上分两部分——内嵌 629 个算子、68 个 Python 类等参考知识库，加上运行在 TouchDesigner 进程内的 bridge（create→verify→preview 循环），共 508 个工具。可选 Creative RAG 需本地 Ollama。bridge 会执行任意 Python 并监听 9980 端口，文档提示仅在可信网络使用。
+一个面向 TouchDesigner 的 Model Context Protocol 服务器：用户向 MCP 兼容的 AI 助手（Claude Desktop、Claude Code、Codex、Cursor）描述视觉效果，AI 通过内嵌的 629 个操作符与 68 个 Python 类参考知识库生成节点网络，经 create→verify→preview 循环自检并返回预览图。提供 509 个工具，覆盖音频响应、生成艺术、粒子、3D、反馈等系统，支持 OSC/MIDI/DMX/NDI 外部控制；通过运行在 TouchDesigner 内的 bridge（端口 9980）实际驱动节点创建，bridge 可执行任意 Python，需注意网络安全配置。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 内嵌 629 个 TouchDesigner 算子与 68 个 Python 类的知识库
-- bridge 运行于 TouchDesigner 内，create→verify→preview 循环自查生成的网络
-- 508 个工具，覆盖生成器、控制面板、OSC/MIDI/DMX/NDI 外部 IO 到原子节点 CRUD
-- 可选本地 Creative RAG（需 Ollama，默认关闭）
+- 内嵌 629 个操作符、68 个 Python 类的 TouchDesigner 知识库
+- create→verify→preview 循环，AI 自检并预览生成的网络
+- 509 个工具，含 OSC/MIDI/DMX/NDI 外部 IO 与控制面板生成
+- 可选本地 Creative RAG（Ollama）供 AI 检索灵感素材
 
 ## 适用场景
 
-- 用一句话让 AI 在 TouchDesigner 里搭出音频响应或粒子视觉系统
-- 通过 Claude/Cursor 迭代修改现有节点网络并预览效果
-- 为生成的视觉系统挂控制面板并映射到 MIDI/OSC/DMX 控制器
+- 用自然语言生成音频响应、粒子、反馈隧道等实时视觉网络
+- 艺术家无需手写节点即可快速搭建可玩的可视化系统
+- 开发者通过 CLI 与 REST API 自动化 TouchDesigner 工程
 
 ## 场景标签
 
- · 领域:创意编码/可视化工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: **tdmcp is a Model Context Protocol (MCP) server
 > L60: 2. **The tdmcp server** — a small Node program that gives the AI a set of
-> L61:  TouchDesigner "tools" and the operator knowledge base. You install it once.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e2d7ac96b70f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4e665efb96da` · [字段定义](../../DATASET.md)*

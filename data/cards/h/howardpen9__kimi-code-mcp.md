@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/howardpen9/kimi-code-mcp) · [官网](https://github.com/howardpen9/kimi-code-mcp#readme) · 个人维护 · 中文 README
 
-**让 Claude Code 把大批代码库分析委托给 Kimi 的 MCP server**
+**把 Claude Code 的批量代码阅读委托给 Kimi Code 的 MCP server**
 
-TypeScript 实现的 MCP server，将 Claude Code 与 Kimi Code（k3/kimi-for-coding，256K 上下文）连接：Claude 编排任务，Kimi 通过 kimi_analyze/kimi_resume 等工具读取整个代码库并回传结构化报告，以减少 Claude 侧 token 消耗。提供 8 个工具，分两种后端：kimi_query/kimi_verify 直连 API（仅需 API key），kimi_analyze/kimi_resume 需本地 Kimi CLI 与登录。限制：需有效的 Kimi Code 订阅；节省比例为说明性估算，仅计 Claude 侧 token。
+一个 MCP server，在 Claude Code 与 Kimi Code CLI 之间架桥：Claude 作为编排方，通过 kimi_analyze 等工具把大规模代码库阅读、RFC 摘要、提交交叉核对类任务委托给 Kimi（默认模型 k3），结果以结构化响应返回。提供 8 个工具，分两类后端：kimi_query/kimi_verify 走直连 API（仅需 API key），kimi_analyze/kimi_resume 需本地安装 Kimi CLI 并登录。默认通过 stdio 传输，可按项目或用户级配置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TypeScript 实现的 MCP server，将 Claude Code 与 Kimi Code（k3/kimi-for-co
 
 ## 能力要点
 
-- 8 个 MCP 工具，覆盖代码库分析、会话续接、问答与第三方核验
-- 双后端：API 直连（仅需 API key）与本地 CLI 子进程（可读磁盘代码库）
-- Kimi Code 256K 上下文，一次读取整个代码库
-- npm 全局安装或从源码构建
+- 提供 8 个 MCP 工具，分 API 直连与本地 CLI 两种后端
+- kimi_analyze 从磁盘读取代码库，kimi_resume 可续接有状态会话
+- 默认模型 k3，可用工具参数或 KIMICODE_MODEL/KIMI_MODEL 覆盖
+- kimi_status 分别报告 API 配置与 CLI 安装/登录状态
 
 ## 适用场景
 
-- 让 Claude Code 委托 Kimi 分析大型/陌生代码库，降低 Claude 侧 token 开销
-- 提交前让 Kimi 以第三方身份核验 diff 或代码声明
-- 扫描安全漏洞或梳理依赖后由 Claude 综合处理
-- 跨会话续接保留 256K 上下文的代码分析
+- 让 Claude 分析大型代码库时减少其侧 token 消耗
+- 用另一个模型对 diff/代码做独立交叉核验
+- 续接已有 Kimi CLI 会话深入分析
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L57: │  Claude Code │ ◄──────────► │ kimi-code-mcp│ ────────────► │ Kimi CLI     │
-> L96: MCP server that connects Kimi Code (model `kimi-for-coding`, 256K context, auto-upgraded) with Claude Code — lettin
+> L9: **Delegate codebase analysis from Claude to Kimi Code (default model `k3`, CLI alias `kimi-code/k3`) — cut Claude-si
+> L60: 1. **Claude calls the `kimi_analyze` tool** when a task needs bulk codebase reading.
+> L73: The server reaches Kimi two different ways, and **each tool uses the one that fits its job**. Knowing which is whic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9aa119c8817e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `02e4c24aeb4a` · [字段定义](../../DATASET.md)*

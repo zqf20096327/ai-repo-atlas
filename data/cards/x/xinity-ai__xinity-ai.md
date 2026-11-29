@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/xinity-ai/xinity-ai) · [官网](https://xinity.ai) · 组织维护
 
-**面向企业的本地化 AI 平台：自有硬件上运行模型并统一管理**
+**企业本地化 AI 平台：数据不出内网运行 LLM 并集中管理**
 
-开源的企业级 AI 运营平台，面向受 GDPR、银行保密等法规约束、数据不能出境的组织。提供 OpenAI 兼容 API 网关、带 RBAC/SSO/2FA 的 Web 管理面板、多模型与多 GPU 编排、负载均衡、数据标注导出、审计日志与多节点扩展；底层使用 Ollama 与 vLLM 作为推理引擎，模型不发送到云端。部署途径含 CLI、Docker Compose 与 NixOS Flake，另带 MCP Server 让 Claude/Cursor 等 AI 助手管理基础设施。本地开发需 Bun≥1.3 与 Docker Compose，daemon 需运行在带 GPU 的机器上。
+面向受监管、数据无法出云的企业（GDPR、银行保密、商业机密等场景）的开源 AI 平台，运行在自有基础设施上，声明零数据外流。功能覆盖模型编排、OpenAI 兼容 API 网关、带 RBAC/SSO/2FA 的管理仪表盘、多组织租户隔离、审计追踪、用量追踪，以及数据标注与导出供下游微调。多节点部署时守护进程运行在 GPU 节点上，底层使用 Ollama/vLLM 作为推理引擎。提供 CLI、Docker Compose、NixOS 三种部署路线，TypeScript 编写，Bun 运行时。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 网关，现有 OpenAI SDK 代码改 base URL 即可使用
-- 多模型/多 GPU 编排、负载均衡与多组织租户隔离
-- 带 RBAC、SSO/2FA 的管理面板与审计日志
-- 提供 MCP Server 供 AI 助手以自然语言管理基础设施
+- OpenAI 兼容 API，现有 OpenAI SDK 代码改 base URL 即可接入
+- 管理仪表盘含 RBAC、SSO(OIDC)/passkey/2FA、多组织租户隔离
+- 多模型与多 GPU 编排、负载均衡、金丝雀部署
+- MCP server 支持通过 Claude/Cursor 等助手管理基础设施
 
 ## 适用场景
 
-- 受监管企业在自有硬件上部署 AI 且数据不出境
-- 统一管理多节点 GPU 推理、API 密钥与租户权限
-- 让 Claude/Cursor 等 AI 助手通过 MCP 管理部署
+- 在自有服务器上运行 LLM 且要求零数据外流的合规场景
+- 多团队/多组织共用一套内部 AI 平台并隔离租户
+- 为下游微调收集标注与导出对话数据
+- 通过 MCP 让 AI 助手以自然语言管理推理基础设施
 
 ## 场景标签
 
-`模型网关` `推理引擎` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `09dbc1320447` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `42446a3cb6b4` · [字段定义](../../DATASET.md)*

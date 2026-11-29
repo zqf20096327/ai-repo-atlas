@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/JGalego/awesome-safety-critical-ai) · [官网](https://awesome.critical-ai.dev) · 个人维护
 
-**安全关键 AI 主题的策展清单：面向高风险系统的可靠性资料**
+**面向安全攸关领域从业者的 AI 可靠性资源清单**
 
-面向从业者、研究者与工程师的 awesome 清单，聚焦在医疗、航空、能源、国防等高风险领域构建可靠 AI 系统所需的工程实践。README 包含关键系统定义、应用场景表格、历史软件事故案例（Therac-25、Ariane 5、Knight Capital 等）、AI 已在关键系统中的落地用例，以及模型易错性、概率性行为、数据/概念漂移等风险机制说明，并通过目录组织后续资源条目。清单本身不含可运行代码。
+一个 awesome 类型的策展清单，面向构建安全攸关智能系统的从业者、研究者与工程师，主题覆盖医疗、航空、能源、金融等领域的 AI 应用可靠性。内容从关键系统定义与历史事故案例出发，讨论 AI 模型的错误不可避免性、概率性输出、数据漂移与概念漂移等工程挑战，按目录组织为多个类别的资源条目集合，接收社区 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 整理关键系统应用与失败影响分类表
-- 收录 10 余个历史软件事故案例及根因分析
-- 梳理 AI 在 ICU 预测、自动驾驶、反应堆控制等场景的落地用例
-- 说明模型错误、概率输出、数据漂移等风险机制
+- 整理安全攸关 AI 领域的资源条目并按目录分类
+- 收录医疗、航空、能源、金融等领域的 AI 应用案例与参考资料
+- 整理 Therac-25、Ariane 5 等历史事故案例及其根因分析
+- 讨论数据漂移、概念漂移、模型更新等部署挑战
 
 ## 适用场景
 
-- 查找安全关键 AI 系统的工程与可靠性资料
-- 了解历史软件事故案例用于培训或教学
-- 了解 AI 在高风险行业的落地场景与风险
+- 为自动驾驶或医疗诊断系统寻找 AI 可靠性相关资料
+- 了解安全攸关系统中 AI 的失效模式与工程实践
+- 查找 AI 合规、可解释性、确定性方向的资源
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome Safety-Critical AI
 > L5: **👋 Welcome to Awesome Safety-Critical AI** - a curated space for practitioners, researchers and engineers committed
-> L9: Whether you're working on autonomous vehicles, medical diagnosis, or airbone systems, this collection offers a bluep
+> L17: ## Table of Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c668aa6d7bab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9b3bb589495a` · [字段定义](../../DATASET.md)*

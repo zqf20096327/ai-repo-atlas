@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/100yenadmin/hermes-teammates) · 个人维护
 
-**Hermes Agent 插件：为 Agent 配置固定具名队友与看板评审通道**
+**给 Hermes agent 配固定命名队友团队的多智能体插件**
 
-面向 Hermes Agent（≥0.21.4）的插件：用户在配置中定义一组具名队友（如 scout/writer/reviewer），各带固定指令、工具集与可选模型；模型只能选择队友名字，队友工具集只能收窄不能扩宽。通过 teammate_assign/teammate_check/teammate_chain 等工具以子代理方式运行队友，每条运行记录写入按 profile 的 SQLite 账本（结果上限 256 KB），follow_up 携带先前结果摘要以保持上下文。在 Hermes 看板上增加 teammates 通道，卡片完成后进入 Review 由 Agent 审批。不适用于带门控与扇出的 DAG 工作流。
+Hermes Agent 的插件：用户在配置中定义固定队友名单（如 scout/writer/reviewer），各具独立指令、受限工具集与可选独立模型；主 agent 通过 teammate_assign/teammate_check/teammate_message 等工具派发、等待、中途干预子 agent。每 profile 一份 SQLite 台账跨回合记录各次运行的目标、状态与完整结果，follow_up 携带此前结果摘要。另在 Hermes Kanban 板增加 teammates 泳道，完成的卡片进入 Review 等待批准。依赖 Hermes 0.21.4+，无需额外包与 API key，使用 agent 自身的 provider 凭证。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 具名队友花名册：模型仅选择名字，设置决定其工具与指令
-- 每 profile 的 SQLite 账本记录每次运行的目标、状态与完整结果（上限 256 KB）
-- 看板 teammates 通道：卡片完成进入 Review，插件自身从不完成卡片
-- teammate_assign(source_run_ids) 将先前运行摘要转交下一队友，follow_up 保持上下文
+- 固定队友名单由配置决定，模型只能选名字、不能改权限
+- SQLite 台账跨回合保存每次运行的目标、状态与结果（上限 256 KB）
+- Kanban teammates 泳道：卡片流转 Review，插件永不代为完成卡片
+- teammate_chain 一次调用创建最多 8 张链式卡片，父卡结果自动传递
 
 ## 适用场景
 
-- 让 Agent 始终拥有同一组专家队友而无需每次重写任务书
-- 在看板上以链式卡片组织分工并逐卡评审
-- 在多轮对话中追问队友并携带其先前工作结果
+- 让主 agent 每次都调用同一批专家角色完成研究-写作-审阅流程
+- 在 Kanban 板上以链式卡片跑多步骤任务并保留人工审批环节
+- 跨对话回溯各队友的历史运行记录与结果
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: hermes plugins install 100yenadmin/hermes-teammates --enable
-> L63: ### What it adds to Hermes
+> L5: **Give your Hermes agent a fixed team: named teammates with roles, follow-ups that keep context, and a Kanban review
+> L22: It needs Hermes Agent 0.21.4 or newer (tested on 0.23.0), with
+> L74: - **Background runs with a memory.** Teammates are real Hermes subagents started through the public plugin
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `2d9a0acaa468` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8b70bfc4d027` · [字段定义](../../DATASET.md)*

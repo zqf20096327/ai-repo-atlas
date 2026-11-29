@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/pinecone-io/pinecone-claude-code-plugin) · 组织维护
 
-**Pinecone 官方的 Claude Code 插件：语义搜索与 RAG 工作流**
+**面向 Claude Code 用户的 Pinecone 向量数据库插件**
 
-由 Pinecone 维护的 Claude Code 插件，把 Pinecone 向量数据库能力接入 Claude Code：内嵌完整 Pinecone MCP Server（索引创建/列表/搜索/记录 upsert/重排等 7 个工具）、Pinecone Assistant 文档问答（带引用、增量同步）、以及 /pinecone:query、quickstart、full-text-search 等斜杠命令技能。通过 Claude Code 插件目录或 Pinecone marketplace 安装，需设置 PINECONE_API_KEY；Assistant 命令依赖 uv，MCP Server 经 npx 运行需 Node.js。查询命令仅支持使用 Pinecone 托管嵌入的 integrated 索引。
+将 Pinecone 向量数据库能力接入 Claude Code 的官方插件：通过 Pinecone MCP Server 提供索引创建、列出、搜索、文档写入与重排等工具，包含语义搜索、全文搜索（BM25+稠密/稀疏向量）、Pinecone Assistant 文档问答等斜杠命令技能。安装需 Claude Code 插件命令、PINECONE_API_KEY；Assistant 命令需 uv，MCP server 经 npx 运行需 Node.js；/query 仅支持 Pinecone 托管嵌入的集成索引。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内嵌完整 Pinecone MCP Server（7 个工具：索引管理、记录搜索/写入、重排）
-- Pinecone Assistant 文档问答技能：创建、上传、同步、上下文检索，支持自然语言调用
-- 斜杠命令覆盖 quickstart、语义查询、全文检索预览 API（BM25/稠密/稀疏混合）
-- FTS 技能附带批量 upsert 脚本（分批错误检查与就绪轮询）
+- 内置完整 Pinecone MCP Server，提供 list-indexes、search-records、rerank-documents 等 10 个工具
+- /pinecone:assistant 技能覆盖 Assistant 创建、上传、同步、对话与上下文检索
+- 全文搜索工作流支持 BM25、dense/sparse 向量打分与短语过滤的混合查询
+- 支持用户/项目/本地三种安装作用域
 
 ## 适用场景
 
-- 在 Claude Code 中直接管理 Pinecone 索引并做语义搜索
-- 基于自有文档创建带引用的问答助手
-- 构建混合词法+语义检索的 RAG 工作流
+- 在 Claude Code 中用自然语言查询 Pinecone 向量索引
+- 为文档问答搭建带引用的 Pinecone Assistant
+- 在开发流程中创建索引、写入文档并执行混合检索
 
 ## 场景标签
 
-`文档问答` `RAG` `语义搜索` · 领域:知识与检索
+`文档问答` `语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: A lightweight plugin that integrates Pinecone vector database capabilities directly into Claude Code, enabling seman
 > L8: - **Pinecone MCP Server** – Full integration with the Pinecone Model Context Protocol server for index creation, lis
-> L145: The plugin includes the full Pinecone MCP Server with the following tools:
+> L176: 1. Ensure you have Node.js installed (the MCP server runs via `npx`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e4c5856111e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f10af0fd2253` · [字段定义](../../DATASET.md)*

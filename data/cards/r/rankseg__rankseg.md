@@ -2,9 +2,9 @@
 
 ⭐ 74 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/rankseg/rankseg) · [官网](https://rankseg.readthedocs.io/) · 组织维护 · 中文 README
 
-**免重训的分割后处理库：以 Dice/IoU 为目标的解码替换 argmax**
+**分割模型的后处理库：免重训优化 Dice/IoU 输出**
 
-面向 PyTorch 分割模型的指标感知后处理库：用优化后的解码替换 argmax 或固定阈值，直接作用于冻结模型输出的概率图，支持多类、二值与多标签任务，覆盖自然图像与 3D 医学影像。提供 PyPI 安装与可选 CUDA 加速包，集成文档覆盖 PyTorch、Hugging Face、SAM 系列、MONAI（官方教程）与社区维护的 PaddleSeg 分支。算法发表于 JMLR 2023 与 NeurIPS 2025，README 注明研究用途。
+RankSEG 是一个 Python 后处理库，用度量感知的解码替换分割模型的 argmax 或固定阈值，作用于冻结的 PyTorch 分割模型输出的概率，不重训或微调。支持多类、二类与多标签任务，覆盖自然图像到 3D 医学扫描。提供函数式 API、可选 GPU 加速与省内存筛选选项；提供与 Hugging Face、SAM、MONAI、PaddleSeg 的集成文档与示例。相关研究发表于 JMLR 与 NeurIPS。
 
 ## 筛选速览
 
@@ -15,25 +15,25 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 替换 argmax/阈值解码，直接优化 Dice/IoU，无需重训或微调
-- 支持多类、二值、多标签任务与 3D 医学影像
-- 提供 pip 安装与可选 Linux x86-64 CUDA 加速扩展
-- 与 PyTorch/Hugging Face/SAM/MONAI 集成，算法发表 JMLR 与 NeurIPS
+- 替换 argmax/阈值的后处理解码，无需重训或微调
+- 支持多类、二类、多标签及 3D 医学分割任务
+- 提供 PyTorch、Hugging Face、SAM、MONAI、PaddleSeg 集成
+- DEP 求解器建模像素间空间依赖（CPU/CUDA）
 
 ## 适用场景
 
-- 冻结分割模型上通过后处理提升 Dice/IoU
-- 3D 医学影像分割（如 CT 胰腺）在不重训下改进输出
-- 在 MONAI/PaddleSeg 工作流中替换默认解码步骤
+- 对已训练好的分割模型直接提升 Dice/IoU 指标
+- 3D 医学影像分割的后处理
+- 在 SAM、MONAI 等生态中接入即插即用解码
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+ · 领域:计算机视觉/图像分割
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `646a41650c93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `754c8fc3280f` · [字段定义](../../DATASET.md)*

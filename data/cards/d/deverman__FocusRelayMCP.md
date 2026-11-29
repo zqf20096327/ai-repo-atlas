@@ -2,9 +2,9 @@
 
 ⭐ 60 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/deverman/FocusRelayMCP) · 个人维护
 
-**让 AI 助手读写 OmniFocus 任务的 macOS MCP 服务器与 CLI**
+**给 OmniFocus 用户的 AI 助手桥：安全读写任务与项目**
 
-用 Swift 编写的本地 MCP 服务器和 CLI，供 Claude Code、OpenCode、Codex CLI 等终端型 MCP 客户端通过文档化的 Omni Automation API 读取和修改 OmniFocus 任务与项目：查找/计数、更新字段、完成/移动、审批优先的收件箱工作流，写操作支持预览与保存后核验。架构为 Swift 服务器派发到运行在 OmniFocus 内的桥接插件，无云端服务。当前版本不支持创建或删除条目；桌面版 Claude Desktop 与 ChatGPT 应用暂不支持。经 Homebrew 安装。
+原生 Swift 实现的 MCP 服务器与 CLI，运行于 macOS，让 AI 助手通过 OmniFocus 文档化的 Omni Automation API 读取并安全更新任务与项目。支持查找/计数/筛选任务、更新名称/备注/旗标/日期/标签、完成与移动项目、预览变更并回读验证；当前版本仅支持更新既有条目，不支持创建与删除。通过 Homebrew 安装，本地运行、无云服务，依赖 OmniFocus 4 与 Apple silicon。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 9 个面向模型的 MCP 工具（7 读 + edit_tasks/edit_projects）
-- 写操作支持预览与保存后核验，失败即报告为失败
-- Swift 服务器 + OmniFocus 内桥接插件，本地运行，无托管云服务
-- 同核心提供 CLI，供脚本与 shell 型 agent 使用
+- MCP 服务器 + CLI 双形态，本地运行，不读 OmniFocus 私有数据库
+- 写入走稳定 ID，支持预览、逐项结果与保存后验证
+- bridge 插件运行于 Omni Automation 上下文，使用文档化 API
+- 提供 process_inbox 等引导式工作流，可通过 MCP prompt 或 CLI 获取
 
 ## 适用场景
 
-- 让 AI 助手小批量处理我的 OmniFocus 收件箱
-- 用对话查找、标记、改期任务并核验改动
-- 脚本或 CLI agent 精确查询任务数据
+- 让 AI 助手分批处理 OmniFocus 收件箱
+- 用自然语言查询旗标任务数量与可用任务
+- 通过助手按旗标、日期、项目筛选并更新任务
 
 ## 场景标签
 
- · 领域:效率工具/AI 集成
+ · 领域:个人效率/任务管理工具
 
 ## 证据(README 行号)
 
 > L5: FocusRelay is a fast, native Swift MCP server and CLI that helps AI assistants
-> L184: FocusRelay currently supports terminal-based MCP clients: Claude Code,
-> L191: Configure a local stdio MCP server with:
+> L116: FocusRelay runs locally on your Mac. Its Swift server communicates on-device
+> L266: MCP lets compatible assistants discover FocusRelay and choose the right action.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e6403a237878` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f21e1be791d0` · [字段定义](../../DATASET.md)*

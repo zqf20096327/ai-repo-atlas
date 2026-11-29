@@ -1,10 +1,10 @@
 # executordk/executor-community
 
-⭐ 59 · HTML · 推送 2026-11-23 · [GitHub](https://github.com/executordk/executor-community) · [官网](https://executor.dk) · 个人维护
+⭐ 59 · HTML · 推送 2026-11-23 · [GitHub](https://github.com/executordk/executor-community) · [官网](https://executor.dk) · 组织维护
 
-**Windows 桌面工作流应用的社区资源仓库**
+**Windows 桌面工作流/启动器应用的社区资源仓库**
 
-Executor（Windows 免费桌面工作流/启动器应用）的官方社区资源仓库，集中存放新版与历史发行包、关键词导入文件集、内置浏览器集成资源、图标图片等图形素材、速查表与皮肤。用户浏览仓库目录下载所需文件，按各资源文件夹内的说明使用。问题反馈走 GitHub Issues，讨论走 Discussions，主站 executor.dk 提供下载与视频教程。仓库本身不含程序源码或安装命令。
+该仓库是 Executor（Windows 免费桌面工作流应用）的社区资源集合，存放发布包、关键词导入文件、内嵌浏览器资源、图形素材、速查表、皮肤以及插件开发示例与说明（插件可用 AI 构建，也可不用）。仓库本身不包含应用代码，用户通过浏览文件夹下载资源，应用本体从官网或 GitHub Releases 下载，社区通过 Discussions 和 Issues 交流。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Executor（Windows 免费桌面工作流/启动器应用）的官方社区资源
 
 ## 能力要点
 
-- 集中分发 Executor 发行包与历史版本
-- 提供关键词导入文件集、皮肤、图标等资源
-- 含内置浏览器集成相关素材与使用速查表
+- 汇聚发布包、关键词导入、皮肤、速查表等社区资源
+- 提供插件开发说明与示例（可用 AI 或不用）
+- 支持通过 GitHub Releases 获取新版本与历史版本
 
 ## 适用场景
 
-- 从 GitHub Releases 下载 Executor 安装包
-- 为 Executor 导入现成的关键词集合
-- 更换皮肤或查找使用技巧速查表
+- 下载现成的关键词导入文件快速配置工作流
+- 为 Executor 定制皮肤或内嵌浏览器资源
+- 参考示例开发 Executor 插件
 
 ## 场景标签
 
- · 领域:桌面工具/启动器
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Welcome! Executor is a free desktop workflow application for Windows.
-> L4: This repository is the central place for the Executor community for resources like:
+> L12: * **Plugins:** How to build plugins (with AI or not) and plugin examples. 🔌
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `2a170705e356` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a3cbb12a89e9` · [字段定义](../../DATASET.md)*

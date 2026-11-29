@@ -2,15 +2,15 @@
 
 ⭐ 65 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
 
-**给开发者的单二进制 Supabase 替代后端：YAML 定义全栈**
+**给开发者的单二进制 Supabase 开源自托管替代**
 
-用 Go 编写的自托管后端平台，以单个 YAML 文件声明表、RLS、存储、RPC 与函数，通过 diff 对比活库应用增量变更，兼容 supabase-js 客户端（auth、PostgREST 风格 REST、RPC、存储）。提供嵌入式 Postgres 的本地开发命令、内置 dashboard、可部署到 Docker/Kubernetes/Lambda 或 instancez Cloud。面向 LLM 编程代理设计可端到端阅读的 schema，并附带教代理 YAML 语法与 CLI 的技能文件。实时 websockets 尚不支持，OAuth 内置 Google/GitHub/Apple。
+以单个自包含二进制提供的后端服务：一个 YAML 文件声明 schema（表、RLS、存储、RPC、函数），运行时对 live 数据库做增量迁移，无需手写迁移文件。兼容 @supabase/supabase-js 等客户端，提供 auth（密码/magic link/OAuth/匿名等）、PostgREST 风格 REST、RPC、本地或 S3 存储。本地可用 --embedded-pg 免装 Postgres；支持 Docker、Kubernetes、AWS Lambda 与 instancez Cloud 部署。限制：暂不支持 Realtime/websockets，存储仅支持 JPEG/PNG，OAuth 仅内置 Google/GitHub/Apple，无电话/SMS 登录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单一 YAML 文件声明 schema，自动 diff 应用增量迁移
-- 兼容 @supabase/supabase-js 客户端与 PostgREST 风格 REST API
-- 单二进制运行，支持 Docker/Kubernetes/AWS Lambda 自托管
-- 附带支持 Claude Code/Codex/Cursor 等代理的 SKILL.md 技能文件
+- 一个 YAML 文件即 schema，运行时自动计算并应用增量迁移
+- 兼容 Supabase 客户端（auth、PostgREST 风格 REST、RPC、storage）
+- 单二进制自包含，可运行于本地/Docker/Kubernetes/AWS Lambda
+- 随仓库附带 SKILL.md 格式 agent 技能，可安装到 Claude Code、Codex、Cursor 等编码 agent
 
 ## 适用场景
 
-- 用 supabase-js 的应用切换到自托管单二进制后端
-- 让 LLM 编程代理通过单一 YAML 理解并修改后端 schema
-- 本地一键启动带 auth/RLS/存储的全栈后端原型
+- 用 supabase-js 的现有项目想自托管且不改动客户端代码
+- 用一个 YAML 文件声明和管理后端 schema、RLS 与存储
+- 在 Lambda 或单机 VM 上部署轻量后端
+- 让编码 agent 学习本项目的 YAML 语法与 inz CLI
 
 ## 场景标签
 
- · 领域:后端/数据库基础设施
+ · 领域:Web 开发/后端基础设施
 
 ## 证据(README 行号)
 
 > L5: **An LLM-friendly, single-binary, drop-in replacement to Supabase.**
+> L19: - **Runs anywhere.** One self-contained, portable binary — locally, in Docker, on a VM, or on AWS Lambda.
 > L20: - **LLM-friendly.** A simple, easy-to-understand YAML schema — tables, RLS, storage, RPC, functions — one file an L
-> L88: The repo ships an agent skill that teaches your coding agent the YAML syntax, RLS patterns, and the `inz` CLI. Inst
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `7f98b3a523d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b1225d9e6c98` · [字段定义](../../DATASET.md)*

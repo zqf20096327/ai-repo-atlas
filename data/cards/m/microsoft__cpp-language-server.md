@@ -2,9 +2,9 @@
 
 ⭐ 63 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/cpp-language-server) · 组织维护
 
-**微软 C++ 语言服务器：为 GitHub Copilot CLI 提供 C++ 代码智能**
+**为 GitHub Copilot CLI 提供 C++ 代码智能的语言服务器插件**
 
-将 Visual Studio 与 VS Code 中使用的 C++ 代码智能（符号搜索、语义导航等 LSP 能力）提供给 GitHub Copilot CLI，支持 Windows、macOS 和 Linux。通过 copilot-plugins 市场以插件形式安装，捆绑语言服务器并自动更新；首次需运行 npx 命令接受 EULA 并登录 GitHub，要求有效的 GitHub Copilot 订阅。项目需提供 compile_commands.json（可由 CMake/MSBuild 生成）。README 声明当前处于 preview 阶段，并包含微软数据收集（遥测）条款。
+Microsoft 出品的 C++ 语言服务器，将 Visual Studio 与 VS Code 使用的 C++ 代码智能带入 GitHub Copilot CLI，支持 Windows、macOS 和 Linux。功能包括符号搜索与语义导航，为 agent 提供 LSP 工具以理解 C++ 代码库。通过 copilot-plugins marketplace 安装插件并自动更新，也可用 npx 运行；使用前需 GitHub Copilot 订阅并生成 compile_commands.json。目前处于 preview 阶段，且默认收集遥测数据，可按文档关闭。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 为 GitHub Copilot CLI 提供符号搜索与语义导航等 LSP 功能
-- 以 copilot-plugins 市场插件形式安装并自动更新
-- 跨 Windows、macOS、Linux 三平台
-- 支持通过 CMake/MSBuild 生成 compile_commands.json 配置项目
+- 为 Copilot CLI 提供 LSP 工具（符号搜索、语义导航）
+- 复用 Visual Studio/VS Code 的 C++ 代码智能（WCI）
+- 通过 copilot-plugins marketplace 安装并自动更新
+- 支持 CMake/MSBuild 项目生成 compile_commands.json
 
 ## 适用场景
 
-- 在 GitHub Copilot CLI 中对 C++ 代码库做语义导航与符号搜索
-- 让 Copilot CLI agent 调用 LSP 工具理解 C++ 工程
-- 为已有 CMake/MSBuild C++ 项目接入代码智能
+- 在 Copilot CLI 中让 agent 语义导航大型 C++ 代码库
+- 为 bullet3 等 C++ 项目补齐符号级代码理解能力
+- CMake 或 MSBuild 项目接入 LSP 工具链
 
 ## 场景标签
 
- · 领域:开发工具/代码智能
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **Microsoft C++ Language Server** brings the same C++ code intelligence used in Visual Studio and VS Code to GitHub 
-> L30: 5. Within GitHub Copilot CLI, run `/lsp show`. You should see a "cpp" server running.
+> L19: 1. Install the `cpp-language-server` plugin from the copilot-plugins marketplace. From within GitHub Copilot CLI, r
+> L31: 6. Use GitHub Copilot CLI like normal, now with enhanced C++ capabilities. To nudge the agent to use the tools, try
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ce4a9b93e75e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `691ce8e0d13e` · [字段定义](../../DATASET.md)*

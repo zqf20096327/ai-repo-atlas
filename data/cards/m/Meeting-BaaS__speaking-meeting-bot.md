@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Meeting-BaaS/speaking-meeting-bot) · 组织维护
 
-**可加入 Google Meet/Teams 会议的 AI 语音机器人，基于 Pipecat**
+**基于 MeetingBaas 与 Pipecat 构建可加入线上会议的语音 AI 机器人**
 
-在 Pipecat 语音代理框架之上构建的会议机器人服务：通过 MeetingBaas API 派机器人加入 Google Meet 与 Microsoft Teams，用 Markdown 文件定义人格与知识库，经 WebSocket 实时收发音频。语音链路为 Cartesia TTS、Gladia/Deepgram STT，LLM 可按请求在 OpenAI、Anthropic、Z.ai 间切换；支持为每个机器人挂载外部提示上下文与 MCP 服务器（本地 stdio 不接受，私网目标默认阻断）。以 FastAPI + Poetry 提供，需配置多个 API key。
+扩展 Pipecat 的 Python 语音代理框架，通过 MeetingBaas API 让 AI 会议代理加入 Google Meet 与 Microsoft Teams 会议并进行实时语音对话。架构包含 FastAPI 管理服务、WebSocket 音频通道与 Protobuf 帧转换；人格由 Markdown 文件定义（性格、知识库），支持多实例运行与多语言；集成 Cartesia TTS、Gladia/Deepgram STT，LLM 可按请求在 OpenAI/Anthropic/Z.ai 间选择，并支持外部提示上下文与 MCP 服务器接入。需多个第三方 API key，本地部署依赖 ngrok。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Markdown 定义人格（性格、知识库、语音特征），多语言支持
-- 通过 /run-bots API 派机器人加入会议并支持多实例
-- 按请求选择 LLM：openai/anthropic/zai，凭据仅存服务端环境变量
-- 每机器人可挂 MCP 服务器（mcp_profile 预设、工具白名单、读写分级）
+- 通过 MeetingBaas API 加入 Google Meet/Teams 的实时语音代理
+- Markdown 文件定义人格与知识库的多实例系统
+- 按请求选择 LLM：openai/anthropic/zai
+- 支持 MCP 服务器接入与工具白名单控制
 
 ## 适用场景
 
-- 派带独立人格的语音 AI 参加线上会议
-- 通过 API 批量管理多个会议机器人实例
-- 为会议机器人挂载外部文档上下文和 MCP 工具
+- 让 AI 代理以特定人格加入线上会议参与讨论
+- 为会议机器人配置外部知识库与 MCP 工具
+- 通过 API 批量创建和管理多个会议机器人实例
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: This repository expands upon Pipecat's Python framework for building voice and multimodal conversational agents. Our
-> L29: In this implementation, Pipecat is integrated with Cartesia for speech generation (text-to-speech), Gladia or Deepg
+> L13: - Meeting agents that can join Google Meet or Microsoft Teams through the MeetingBaas API
 > L285: `llm_model`. Supported providers are `openai`, `anthropic`, and `zai`.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6c188f3a2f98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b6b09ebdb1f3` · [字段定义](../../DATASET.md)*

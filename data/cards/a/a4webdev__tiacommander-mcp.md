@@ -2,9 +2,9 @@
 
 ⭐ 70 · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/a4webdev/tiacommander-mcp) · [官网](https://tiacommander.com/) · 组织维护
 
-**连接 MCP AI 助手与西门子 TIA Portal 的 MCP 服务器**
+**通过 MCP 将 AI 助手接入西门子 TIA Portal 的服务器**
 
-基于 .NET Framework 4.8 的 MCP 服务器（stdio 协议），通过西门子 Openness API 将 MCP 兼容的 AI 客户端接入 TIA Portal V17–V20，支持 SCL/LAD/FBD/STL 块的创建导入导出、硬件与网络配置、报警文本 XLSX 导入导出、交叉引用分析、编译与 PLC 下载上传等 19 个工具共 230 个动作，面向使用 S7-1200/1500 的自动化工程师。以便携 zip 与 Claude Desktop 的 .mcpb 扩展包形式分发，需本机已安装并启用 Openness 组件的 TIA Portal。许可证为专有（免费 beta）；仅 V19 经过完整测试。
+以 .NET Framework 4.8 运行的 MCP 服务器，通过 Siemens Openness API 将 MCP 兼容的 AI 客户端连接到 TIA Portal（V17–V20），提供 19 个工具、239 个动作，覆盖 PLC 编程、项目管理、库操作、硬件组态、交叉引用分析与下载部署，全部经自然语言驱动。分发形式为免安装的便携 zip 与 Claude Desktop 的 .mcpb 包；运行前提是本机装有启用 Openness 组件的 TIA Portal，缺失时以降级模式启动。许可为专有（免费 beta）。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 19 个工具、230 个动作覆盖 TIA Portal 项目全生命周期
-- 支持 Claude Desktop/Claude Code/VS Code Copilot/Cursor/Windsurf/Codex CLI/Gemini CLI 客户端
-- 便携 zip 分发，无安装器、无注册表改动；另有 .mcpb 扩展包安装方式
-- 新增 technology_objects 工具：15 个技术对象读写/参数/导入导出动作
+- 19 个工具、239 个动作覆盖 TIA Portal 项目生命周期
+- 支持块（SCL/LAD/FBD/STL）、UDT、标签表、报警文本、监控表的读写与 XLSX/CSV 导入导出
+- 编译校验的 PLC 下载/上传与在线状态、实时值读取
+- 提供 Claude Desktop .mcpb 扩展包与免安装便携包
 
 ## 适用场景
 
-- 通过自然语言让 AI 助手完成 PLC 块编写、编译与部署
-- 在 AI 客户端中做硬件配置、报警文本与交叉引用分析
-- 读取运行中控制器的实时值与 CPU 诊断
+- 用自然语言让 AI 助手创建和编辑 PLC 块与数据类型
+- 对 TIA 项目做交叉引用分析与未使用块清理
+- 向 PLC 编译下载并读取运行中的实时数据与诊断
 
 ## 场景标签
 
- · 领域:工业自动化/PLC 工程
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: TiaCommander is an MCP server that connects AI assistants to Siemens TIA Portal via the Openness API. It enables AI
-> L19: **Tested AI clients:** Claude Desktop, Claude Code, VS Code (Copilot), Cursor, Windsurf, Codex CLI, Gemini CLI.
+> L21: **19 tools, 239 actions** covering the full TIA Portal project lifecycle.
+> L58: > **Prerequisite:** Siemens TIA Portal V17 or later must be installed on your machine with the **Openness** compone
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `344af434c489` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `64d51c76cb25` · [字段定义](../../DATASET.md)*

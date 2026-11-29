@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
 
-**面向 AI agent 的本地记忆基础设施：隔离的分区化知识库**
+**AI agent 的本地记忆基础设施库：按类型组织的 vault 存储**
 
-为 AI agent 提供持久化记忆层的 Python 工具：记忆组织为目录背书的 vault 单元，分为语义型（文档+向量检索）、技能型（自然语言程序）和情景型（带双时态有效期的陈述，支持 supersede 与时间回溯）三类。隔离与访问控制为结构化设计，各 vault 独立索引，可声明 restricted。通过 CLI、REST API（FastAPI）与 MCP server 三种接口暴露同一层，供 Claude Desktop 等客户端直连。本地优先，无云端与遥测；Python 3.10+，PyPI 安装。
+将 agent 记忆组织为目录形式、可声明类型的 vault：语义（文档向量化检索）、技能（markdown 程序）、情景（双时间线事实，支持取代/废止/重开）。隔离与访问控制在基础设施层实现，vault 为磁盘上可直接读写的普通目录。通过 Python 客户端、CLI、HTTP API 与 MCP server 四种接口暴露同一 vault 层，附带浏览器查看器（只读、本地、可导出 HTML）。安装需 Python 3.10+，无云服务与遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三类 vault：语义/技能/情景（双时态、supersede、时间回溯）
-- CLI + REST API + MCP server 三种接口暴露同一 vault 层
-- 结构化隔离与基于 agent 的访问控制（restricted vault）
-- 完全本地，vault 为机器上的普通目录，可人工读取编辑
+- 三种记忆类型 vault：语义、技能、情景，含双时间线事实管理
+- 结构化隔离与按 agent 的 vault 访问控制
+- CLI/HTTP/MCP/Python 四种接口访问同一存储层
+- 本地只读查看器 `ctxvault ui`，支持导出为单文件 HTML
 
 ## 适用场景
 
-- 让 agent 在会话之间保持持久记忆
-- 多 agent 场景下按拓扑隔离知识与技能并控制访问
-- 通过 Claude Desktop 等 MCP 客户端直连本地知识库
-- 人类通过 CLI 监督 agent 写入的记忆并直接投喂文档
+- 为多 agent 系统配置互相隔离的私有/共享知识库
+- 让 MCP 兼容客户端（如 Claude Desktop）跨会话记住上下文
+- 审计 agent 自主写入记忆的内容，并人工补充文档
+- 为 agent 添加程序性技能库（markdown 流程）与带时间有效期的事实库
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L17: CtxVault is built around a different primitive. Memory is organized into **vaults**: self-contained, directory-back
-> L96: **HTTP API**: Programmatic integration. Connect LangChain, LangGraph, or any custom pipeline to vaults via REST. Fu
-> L98: **MCP server**: For autonomous agents. Give any MCP-compatible client direct vault access with no integration code 
+> L19: The result is a memory layer that behaves like real infrastructure: typed, composable, observable, persistent and e
+> L120: **MCP server**: For autonomous agents. Give any MCP-compatible client direct vault access with no integration code
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `355064456ab7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `23a7fcd67a66` · [字段定义](../../DATASET.md)*

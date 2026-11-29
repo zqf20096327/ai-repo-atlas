@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/runpod/serverless-workers) · [官网](https://github.com/runpod-workers) · 组织维护
 
-**RunPod 官方 serverless worker 容器集合：模型端点部署模板**
+**RunPod 官方 Serverless Worker 容器集合（已归档）**
 
-RunPod 官方提供的 serverless endpoint worker 集合，覆盖 Stable Diffusion v1/v2、DreamBooth、Anything v3/v4、Openjourney、Whisper 等模型，以 Docker 容器形式发布于 Docker Hub，可通过 RunPod 平台部署为 API 端点。各 worker 使用 RunPod Python 包实现工作函数，并借助 Cog 打包构建容器。README 声明本仓库将被归档，各 worker 已拆分至 runpod-workers 组织下的独立仓库维护。
+RunPod 提供的官方 Serverless Worker 集合，将 Stable Diffusion v1/v2、DreamBooth、Anything v3/v4、Openjourney、Whisper 等模型打包为 Docker 容器镜像发布于 Docker Hub，作为 RunPod Endpoint 运行。各 Worker 使用 RunPod Python 包实现工作函数，并参考 Cog 包构建容器。重要提示：该仓库将被归档，各 Worker 已拆分至独立仓库 runpod-workers 以便维护与部署。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ RunPod 官方提供的 serverless endpoint worker 集合，覆盖 Stable Diffusi
 
 ## 能力要点
 
-- 收录 Stable Diffusion、DreamBooth、Anything、Openjourney、Whisper 等模型 worker
-- 各 worker 以 Docker 容器发布于 Docker Hub，可部署为 RunPod 端点
-- 使用 RunPod Python 包实现工作函数，Cog 辅助打包
-- 已宣布归档，由 runpod-workers 各独立仓库替代
+- 打包 Stable Diffusion、DreamBooth、Anything、Openjourney、Whisper 等模型为 Serverless 容器
+- Worker 基于 RunPod Python 包实现
+- 容器构建参考 Cog 包
+- 各 Worker 已迁移至独立仓库 runpod-workers
 
 ## 适用场景
 
-- 在 RunPod 上快速部署 Stable Diffusion 或 Whisper 为 serverless API
-- 参考官方 worker 实现编写自定义 RunPod worker
+- 在 RunPod Endpoint 上以 Serverless 方式运行图像生成或语音转录模型
+- 查找 RunPod 官方 Worker 的 Docker Hub 镜像位置
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`图像生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: Serverless | Endpoint Workers
-> L13: All the workers us the RunPod Python Package to implement the work functions.
+> L5: **IMPORTANT UPDATE: This repository will be archived and replaced by runpod-workers. We have split each worker into 
+> L13: All the workers us the Runpod Python Package to implement the work functions.
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e7e55fef58b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b13a99bf4700` · [字段定义](../../DATASET.md)*

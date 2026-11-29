@@ -2,9 +2,9 @@
 
 ⭐ 58 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Jjo37/new-acad) · 个人维护 · 中文 README
 
-**装进 AutoCAD/Civil 3D 的自然语言 AI 工程助手插件**
+**给土木/CAD 工程师的 AutoCAD/Civil 3D 内置 AI 助手**
 
-由 C# 插件（进程内 TCP JSON-RPC）、内嵌面板与 relay、MCP 服务器三部分组成，把自然语言指令转成 AutoCAD/Civil 3D API 调用：绘图、三维建模、曲面/路线/廊道/管网等 C3D 专业操作、位图描摹成 CAD、文件通道与用户知识库。内置 Agent 对模型只暴露 2 个工具，由工程判断层在 423 个方法与 274 个 MCP 工具间路由。默认 LLM 模式填自己的 API Key 即可运行，需 Windows 与 AutoCAD 2025/2026。
+由 C3D 插件（C#）、面板+relay（Node）与 MCP 服务器三部分组成：插件跑在 AutoCAD/Civil 3D 进程内执行绘图与建模 API，面板接收自然语言并由 relay 转成插件调用。Agent 只暴露 2 个工具（调插件、调 MCP），440 个 CAD 方法由中间层路由；提供曲面、路线、廊道、管网、放坡等 274 个 MCP 工具，其他 MCP 客户端也可接入。默认 LLM 模式使用 OpenAI 兼容协议，用户自填 API Key；仅支持 Windows 与 AutoCAD 2025-2027。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 内置 Agent 只暴露 2 个工具，路由至 423 个插件方法与 274 个 MCP 工具
-- 覆盖 Civil 3D 专业域：曲面、路线、廊道、放坡、管网、土方计算
-- 位图→CAD 描摹与图纸尺寸分诊（v1.6.0）
-- 决策链可验证：结构化日志、回放对比、dry-run 工作流记录
+- 274 个 MCP 工具，任何 MCP 客户端可直连（默认 35 个 canonical，别名可开关）
+- 面板↔插件 TCP 常驻通道，含长任务 job 通道与 >500 条数据的文件通道
+- 位图→CAD 描摹与图纸尺寸标注分诊（先列尺寸表再按真实尺寸绘制）
+- 结构化调用日志与 dry-run 回放验证决策链
 
 ## 适用场景
 
-- 用自然语言批量编辑图元、绘制与建模
-- 土木设计中创建廊道、放坡优化与土方平衡计算
-- 把扫描图纸或图片描成 CAD 矢量线条
-- 将规范文档放入知识库供 AI 引用
+- 用自然语言在 Civil 3D 里创建曲面、路线、廊道、管网
+- 把图片或手绘线稿描摹成 CAD 矢量线条
+- 通过文件通道批量读取 docx/xlsx 并写入工作区文件
+- 把自己已有的 MCP 客户端接到同一套 CAD 工具上
 
 ## 场景标签
 
- · 领域:土木工程/CAD 自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: > AutoCAD / Civil 3D 里的**内置 AI 工程助手**：自带大脑、直连 CAD，用户只需要一个自己的模型 Key
 > L9: 不是"给 AI 加一堆 CAD 工具"，而是**把一个懂 C3D 工程实践的 Agent 装进 CAD 里**。
-> L10: 内置 Agent 对模型**只暴露 2 个工具**（调插件、调 MCP）—— **423 个 CAD 方法一个都不直接丢给模型**，由一层工程判断决定"这个任务该走哪条通道"。
+> L29: |**面板 + relay**（Node）|`plugin/AcBridge-v24/src/HankPalette.cs`、`server/`|面板内嵌在 C3D 里（调色板）；relay 是中枢：把你这边的自然语言转给 AI，
+> L36: |`llm`（**默认**）|relay 自带 LLM 代理（OpenAI 兼容协议）。填自己的 API Key 就能跑，**不依赖任何外部平台**。安装向导里可选 DeepSeek / OpenAI / 通义 / Kimi / 
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `f9aecdf41696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8a34260c6dd9` · [字段定义](../../DATASET.md)*

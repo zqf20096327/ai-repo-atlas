@@ -2,9 +2,9 @@
 
 ⭐ 63 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/learn-attention) · [官网](https://lucidrains.github.io/learn-attention/) · 个人维护
 
-**面向学生的 attention 机制可视化讲解教程仓库**
+**面向学生讲解注意力机制的教程仓库**
 
-lucidrains 维护的教学性质仓库（标注 wip），目标是以作者自己的理解方式向学生和 transformer 学习者讲解 attention 机制，试图传达“就这么简单”的直觉。README 目前仅包含描述与三篇论文的 BibTeX 引用：Bahdanau 2014 神经机器翻译对齐、Vaswani 2017《Attention Is All You Need》、Ramsauer 2021 Hopfield Networks。未提供安装、运行或代码使用说明。
+lucidrains 维护的教学性仓库，目的在于向学生和希望理解 transformer 的读者讲解注意力机制（attention），作者称以直观方式呈现注意力在其心中的图景。README 内容极简：一段说明文字加一组相关论文的 BibTeX 引用（涵盖 Bahdanau 注意力、Attention Is All You Need、Hopfield Networks、多头/单头对比、Attention Residuals 等），未给出安装步骤、代码运行说明或使用文档。
 
 ## 筛选速览
 
@@ -16,18 +16,17 @@ lucidrains 维护的教学性质仓库（标注 wip），目标是以作者自�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以直觉方式讲解 attention 机制的教学仓库
-- 引用 Attention Is All You Need 等三篇核心论文
-- 自标注 wip（进行中）
+- 面向学生与 transformer 学习者的注意力机制讲解
+- 提供 6 篇注意力相关论文的 BibTeX 引用（含 Bahdanau 2014、Vaswani 2017、Hopfield Networks 等）
 
 ## 适用场景
 
-- 学习 transformer 中 attention 机制的概念
-- 查阅 attention 相关经典论文引用
+- 学习 transformer 时理解注意力机制的直观原理
+- 查找注意力机制方向的经典与近期论文引用
 
 ## 场景标签
 
@@ -35,8 +34,8 @@ lucidrains 维护的教学性质仓库（标注 wip），目标是以作者自�
 
 ## 证据(README 行号)
 
-> L1: ## Learn Attention (wip)
 > L3: Sharing how attention appears in my mind's eye, for students and those interested in understanding transformers
+> L7: ## Citations
 
 ## 星数曲线
 
@@ -52,4 +51,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `6ffff3430c24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e9784106a488` · [字段定义](../../DATASET.md)*

@@ -1,35 +1,36 @@
 # prasanthsasikumar/openclicky
 
-⭐ 62 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 个人维护
+⭐ 62 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 组织维护
 
-**macOS 语音助手：语音问屏定位答案、离线听写、交接任务给 Codex**
+**macOS 开源语音助手：指向屏幕答案、本地听写、任务交给 Codex**
 
-菜单栏语音助手应用，支持 macOS（原生）、Windows（C#/WPF，新）与 Linux（Python/GTK，早期）。三个通道：按住快捷键口头发问，指针飞至屏幕上的答案处；按 fn 听写，默认用 Apple 端上识别器离线运行，可选 Sarvam（11 种印度语言）或 OpenClicky 后端/OpenAI key；"做工作"通道经 TypeScript CLI 通过 JSON-RPC 驱动 OpenAI Codex CLI。技能分三层（15 内置 agent 技能、17 应用教学技能、用户库）。可用自己的 OpenAI/Anthropic key 免账号直连，或用研究资助支撑的免费账号（限量 100 名）。MIT 许可。
+面向 macOS（并有 Linux/Windows 客户端）的语音助手：按住快捷键询问屏幕上的内容，指针从刘海飞出指向答案；按住 fn 任意位置听写，默认用 Apple 本地识别器离线运行，也可接 Sarvam/OpenAI 等云端引擎；复杂任务可交给 Codex agent 执行。支持自备 API key 或免费账号（限额），带 per-app 风格、词典快捷方式、SQLite 历史与刘海岛信息面板。MIT 许可，macOS 14.2+，Apple Silicon 与 Intel。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 指针定位：语音提问后指针飞至屏幕答案处（Realtime 语音模型带 point_at 工具）
-- 默认离线听写（Apple 端上识别器），可选 Sarvam 支持十一种印度语言
-- 经 agent CLI 驱动 OpenAI Codex 的"做工作"通道
-- 自己的 OpenAI/Anthropic key 免账号直连，不经官方服务器
+- 屏幕问答：指针飞出刘海指向答案，支持 Realtime 语音 point_at 工具
+- 默认离线听写（Apple 本地识别器），可选 Sarvam/OpenAI/Parakeet 引擎
+- Agent 通道：将文件/命令/应用任务交给 OpenAI Codex CLI 执行
+- 三层技能库（内置/应用教学/自定义）同时供给语音模型与 agent
 
 ## 适用场景
 
-- 口头发问让指针指出屏幕上某功能的位置并获得语音步骤指引
-- 在任何文本框用快捷键离线听写，按应用风格自动整理文本
-- 把"make/fix/run"类任务口头交接给 Codex agent 执行
+- 在系统设置里问'电池健康在哪'，让指针直接指给你
+- 任意应用中按住 fn 语音输入并按应用风格自动整理
+- 把'修复/运行'类任务口头交给 Codex agent 处理
+- 无手操作环境下用语音进行逐步操作引导
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Ask your Mac. It shows you where.** Hold ⌃ control + ⌥ option anywhere and ask out loud ("where do I
-> L51: Nothing leaves your Mac until you choose an engine that needs the network (Settings → engine):
-> L124:  fix / run…" requests to a Codex thread.
+> L5: fn and talk, and your words are typed where your cursor is, cleaned up in the style of the app in front:
+> L7: when it is more than a question, hand the task to a Codex agent. MIT licensed.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e71667e78bfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5fa5ef5f7117` · [字段定义](../../DATASET.md)*

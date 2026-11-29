@@ -1,10 +1,10 @@
 # chiphoton/MiniMax-H3-Codex-Drama
 
-⭐ 64 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/MiniMax-H3-Codex-Drama) · 个人维护 · 中文 README
+⭐ 64 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/MiniMax-H3-Codex-Drama) · 个人维护
 
-**在 Codex 内把故事/剧本做成成片的 MiniMax H3 视频生产插件**
+**Codex 插件：从故事到短剧成片的视频制作流程**
 
-面向 Codex 的视频与原生音频生产插件，以 marketplace 安装，含十个技能的生产插件、h3style 官方技能伴包、privacy 本地媒体工具和 canvas 网页工作流引擎四部分。Codex 负责规划生产：从 brief 建立角色/场景事实源、分镜，将每个镜头路由到对应的 MiniMax H3 工作流（T2V/I2V/R2V/纯音频），通过本地 ComfyUI（comfyui-mcp@0.49.3）提交并监控生成，再用 FFmpeg 做剪辑、混音、字幕与 QC，全程可断点续跑。默认启用 H3 Turbo LoRA（6 步），不静默下载模型或安装节点，需自备 Node.js、ComfyUI 与 MiniMax H3 模型。
+一个面向 Codex 的视频与原生音频生产插件，包含十个 skill：从故事/广告简报/参考素材出发，生成角色设定、场景母版、分镜与关键帧，将每个镜头路由到本地 ComfyUI 的 MiniMax H3 工作流（默认 Turbo LoRA 6 步，可切回 20 步），再用 FFmpeg 完成剪辑、混音、字幕、导出与 QC。项目账本记录提示词、输入哈希、workflow 与产物以支持断点续作。依赖 Node.js/npm、本地 ComfyUI（含模型与节点）、FFmpeg/FFprobe。附三个独立伴侣插件：h3style、privacy、canvas。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- brief→角色/场景设定→分镜→关键帧→镜头→成片的完整生产链，含跨镜头一致性追踪
-- 通过本地 ComfyUI 运行 MiniMax H3 官方工作流，支持 T2V/I2V/R2V 与纯音频生成
-- 默认 H3 Turbo LoRA 6 步生成，可用 [turbo=false] 回到 20 步原工作流
-- privacy 插件提供不查看内容的本地压缩/切片/元数据清理工具
+- 十个 skill 覆盖角色/场景设计、分镜、视频生成、剪辑与 QC 全流程
+- 默认启用 MiniMax H3 Turbo LoRA（6 步生成），[turbo=false] 保留原 20 步工作流
+- 项目账本记录提示词、哈希、prompt_id 与产物，支持断点续作
+- 附 privacy 插件：本地 FFmpeg/ExifTool/ImageMagick 的内容盲压缩、切片与元数据清理
 
 ## 适用场景
 
-- 把剧本或品牌 brief 交由 Codex 规划并生成完整多镜头短片
-- 从本地参考视频提炼可复用的风格 profile 用于后续制作
-- 在本地 ComfyUI 上以参考图控制角色身份与镜头运动生成单镜头
-- 对隐私敏感的本地视频做内容盲处理（压缩、切片、去元数据）
+- 把剧本或广告简报制作成多镜头竖屏短剧
+- 从本地参考视频提炼可复用的制作风格 profile
+- 对单个镜头选择工作流、改写提示词并诊断失败结果
+- 对隐私视频做不上传的本地压缩、切片与元数据清理
 
 ## 场景标签
 
-`视频生成` `图像生成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: MiniMax-H3 Drama is a **Codex-first video and native-audio production plugin**, not just a prompt collection. Codex
-> L142: |⚙️|`minimax-h3-comfyui`|Prepare, validate, submit, monitor, and fetch local H3 workflows|
+> L69: Install Node.js and npm: the plugin launches the pinned `comfyui-mcp@0.49.3` package through `npx`, and its first l
+> L134: |🎬|`minimax-h3-drama-producer`|Produce or resume a complete multi-shot video project|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `73ea077987d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7d0946621740` · [字段定义](../../DATASET.md)*

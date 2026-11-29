@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · 推送 2026-10-31 · [GitHub](https://github.com/caru-ini/modal-comfyui) · 个人维护
 
-**在 Modal 云上部署 ComfyUI 的脚手架：自动扩缩容与模型管理**
+**在 Modal 上部署 ComfyUI：自动伸缩与模型管理模板**
 
-将 ComfyUI 部署到 Modal 无服务器 GPU 平台的配置工程：通过 models.py 管理 Hugging Face 与外部（如 civitai）模型，下载至 Modal Volumes 并符号链接到 ComfyUI 模型目录；支持自动扩缩容（闲时缩容到零）、GPU 快照加速启动、基于 comfy-cli 的自定义节点安装，以及从 workflow_api.json 自动安装工作流依赖。面向需要在云端运行图像/视频生成工作流的开发者，使用需 Modal 账号与 Python/uv 环境。
+提供将 ComfyUI 部署到 Modal 无服务器 GPU 平台的配置模板与脚本：通过 models.py 声明从 Hugging Face 或直链下载的模型并存入 Volume 缓存，依据 workflow_api.json 自动安装所需自定义节点，支持 modal serve 开发模式与 modal deploy 持久化部署。适合需要在云端测试 wan2.2 等视频生成模型的 ComfyUI 用户。依赖 Modal 账号、Python 与 uv，按用量伸缩、闲置缩容到零以控制成本。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 自动扩缩容，空闲时缩容到零以节省成本
-- Modal GPU 快照缩短启动时间
-- 通过 models.py 配置 Hugging Face / 外部 URL 模型并缓存到 Volumes
-- comfy-cli 集成安装自定义节点，workflow_api.json 可触发依赖自动安装
+- 自动伸缩，闲置时缩容到零以节省费用
+- Modal GPU Snapshots 加速启动
+- 模型经 Modal Volumes 跨运行缓存，支持 Hugging Face 与直链来源
+- 按 workflow_api.json 自动安装自定义节点，集成 comfy-cli
 
 ## 适用场景
 
-- 不想本地配 GPU，在云端跑 ComfyUI 图像/视频生成工作流
-- 测试 wan2.2 等视频生成模型
-- 按需伸缩地托管生产用 ComfyUI 应用
+- 在云端测试 wan2.2 等视频生成模型
+- 需要按需启停、闲置零成本的 ComfyUI 环境
+- 集中管理 Hugging Face/civitai 模型与自定义节点
 
 ## 场景标签
 
-`图像生成` `视频生成` `推理引擎` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Run ComfyUI on Modal with auto-scaling, GPU snapshots, and easy model management.
-> L60: Run the following command to start ComfyUI in development mode:
-> L75: - **Auto-scaling**: Scales down to zero when not in use to save costs.
+> L76: - **Auto-scaling**: Scales down to zero when not in use to save costs.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e6dae870014c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e562f242232e` · [字段定义](../../DATASET.md)*

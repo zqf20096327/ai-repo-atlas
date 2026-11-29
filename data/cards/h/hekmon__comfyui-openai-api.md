@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hekmon/comfyui-openai-api) · [官网](https://registry.comfy.org/nodes/openai-api) · 个人维护
 
-**ComfyUI 节点：通过 OpenAI API 标准调用 LLM 与 VLM**
+**ComfyUI 节点包：在工作流中调用 OpenAI 兼容 API 的 LLM/VLM**
 
-面向 ComfyUI 的自定义节点集合，仅实现 chat completions 端点（含视觉支持），使 LLM/VLM 可接入 ComfyUI 工作流。默认 base_url 指向官方 OpenAI 端点，可改为任意 OpenAI 兼容服务器（Ollama、vLLM、SGLang 等）。API key 从 OPENAI_API_KEY 环境变量在执行时读取，禁止在工作流内输入以防随图片元数据泄露。支持批量图像输入与 seed/temperature 等请求参数链式定制。仅 1 个外部依赖（openai 库）。
+面向 ComfyUI 用户的自定义节点包，通过任意 OpenAI 兼容 chat completions API 在工作流中调用语言模型与视觉语言模型。提供 Client、Chat Completion、Options、Trim History、Save/Load Memory、Unload Model 等节点：支持文本与图像输入、多轮历史链接、跨队列运行的记忆循环、推理模型思维链保留，以及请求取消与并行发送。仅为客户端，需自备 OpenAI 兼容服务端（本地或云）。通过 ComfyUI Manager 安装。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 仅实现 chat completions 端点（含视觉），1 个外部依赖
-- 通过改 base_url 兼容 Ollama/vLLM/SGLang 等 OpenAI 兼容服务器
-- API key 仅从环境变量读取，避免随 ComfyUI 元数据泄露
-- Extra body 节点可注入任意请求键值对
+- 对接本地服务端（llama.cpp、vLLM、SGLang、Ollama、LM Studio、tabbyAPI）与云端（OpenAI、OpenRouter）
+- 图像批量输入与视觉模型对话，历史在节点间链式传递
+- Save/Load Memory 节点跨队列运行延续对话，构建循环工作流
+- 本地服务端模型卸载以释放 VRAM，提示词缓存用量展示
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中调用 LLM/VLM 处理文本或批量图像
-- 接入本地 Ollama/vLLM 等兼容服务器做推理
-- 用预设节点调整 temperature/max_tokens 等生成参数
+- 在 ComfyUI 图像生成流程前后插入 LLM 提示词改写与 VLM 图像评价
+- 搭建文字聊天跨次运行记忆的循环工作流
+- 用本地 Ollama/LM Studio 服务端免 API key 调用模型
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`图像生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: This repository contains ComfyUI nodes that integrates with the OpenAI API: it allows you to use language models and
-> L15: The default `base_url` parameter value targets the official OpenAI API endpoint by default but by changing it, you 
+> L5: ComfyUI nodes to use language models and vision language models in your workflows, through any OpenAI compatible cha
+> L18: This pack is only the client: you need an OpenAI compatible **server**, either a local one with a model downloaded 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3461ef4e4057` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f8bfcca06355` · [字段定义](../../DATASET.md)*

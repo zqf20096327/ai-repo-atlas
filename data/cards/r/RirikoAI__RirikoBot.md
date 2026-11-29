@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/RirikoAI/RirikoBot) · [官网](https://ririko.ai) · 组织维护
 
-**多功能自托管 Discord 机器人，集成 AI 聊天、音乐与卡牌游戏**
+**自托管的多功能 Discord 机器人，含 AI 聊天与音乐等功能**
 
-Ririko AI 2.0.0 是一个用 TypeScript 全量重写的自托管多用途 Discord 机器人（基于 Discord.js v14）：音乐播放（经 Lavalink 4，支持 YouTube/Spotify/SoundCloud/Deezer）、AI 聊天与图像生成（Gemini、OpenAI 兼容 API、Ollama）、审核与 AutoMod、经济与等级系统、赠品活动、卡牌游戏 Waifu TCG，以及通过浏览器管理设置的 Web 仪表盘。自托管需运行机器人、仪表盘、PostgreSQL 与 Lavalink 四个组件，Docker Compose 一条命令启动；提供 npm 起步器 npx ririko 与源码安装两条路径，要求 Node.js 20+、Docker 23+。
+Ririko 是一个用户自行托管的多功能 Discord 机器人：播放音乐（经 Lavalink 4 支持 YouTube/Spotify/SoundCloud/Deezer）、AI 聊天与图像生成（Gemini、OpenAI 兼容 API、Ollama）、Waifu TCG 卡牌游戏、审核（警告/AutoMod/突袭警报）、经济与等级系统、抽奖小游戏，以及网页仪表盘供管理员在浏览器中管理服务器设置。2.0.0 为 TypeScript 全量重写，保留 1.x 全部命令的 slash 与 prefix 两种形式。自托管需同时运行 bot、dashboard、PostgreSQL 数据库与 Lavalink 音频服务，Docker 一条命令可启动全部四个组件。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Ririko AI 2.0.0 是一个用 TypeScript 全量重写的自托管多用途 Discor
 
 ## 能力要点
 
-- AI 聊天与图像：支持 Gemini、OpenAI 兼容 API 与 Ollama，工具遵守 Discord 权限
-- Web 仪表盘：Discord 登录后从浏览器管理每个服务器设置
-- 一条 Docker Compose 命令启动 bot、仪表盘、PostgreSQL 与 Lavalink 四组件
-- npx ririko 起步器带安装向导，自动写入 .env.production
+- AI 聊天与图像：接入 Gemini、OpenAI 兼容 API 与 Ollama，工具遵循 Discord 权限
+- 音乐播放经 Lavalink 4 支持 YouTube/Spotify/SoundCloud/Deezer，带实时播放器消息
+- 内置 Waifu TCG 卡牌游戏：卡牌掉落、交易、装备、地下城与季节 Boss
+- npx ririko --docker 一条命令启动 bot、dashboard、PostgreSQL 与 Lavalink 四个组件
 
 ## 适用场景
 
-- 在自己的服务器上运行一个带 AI 聊天的多功能 Discord 机器人
-- 通过网页仪表盘管理服务器设置而不用敲命令
-- 搭建含音乐、经济、卡牌游戏的社区 Discord 服务器
+- 在自己服务器上托管一个集音乐、AI 聊天、审核于一体的 Discord 机器人
+- 给 Discord 社区添加经济、等级与卡牌收集玩法
+- 管理员通过网页仪表盘免命令管理各服务器设置
+- 在 Discord 中与 AI 对话并生成图像
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2a4404f9bd6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e56db0f0e752` · [字段定义](../../DATASET.md)*

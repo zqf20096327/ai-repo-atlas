@@ -2,15 +2,15 @@
 
 ⭐ 64 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
 
-**面向计算机视觉的数据探索与 AI 标注开源工具**
+**为计算机视觉数据集提供 AI 辅助探索与标注的 Python 工具**
 
-CEA List 开源的以数据为中心的 AI 工具：通过本地 Web 服务（默认端口 7492）浏览与标注数据集。基于 Lance 存储格式实现快速数据集导航，支持文本、图像、视频多视图数据集及 COCO 等格式导入导出，内置使用 CLIP 的语义搜索与使用 SAM 的智能分割等 AI 功能。提供 pip 与 Docker 安装途径，开发模式可从源码经 uv 运行。README 标注其处于活跃开发、API 可能变更，许可为 CeCILL-C。
+CEA List 开源的计算机视觉数据集探索与标注工具：基于 Lance 存储格式实现快速数据集浏览，支持文本、图像、视频（及计划中的 3D 点云）多视图数据，提供 COCO 格式导入导出；内置 CLIP 语义搜索与 SAM 智能分割等 AI 功能辅助标注。以 pip 包与 Docker 镜像分发，启动本地服务器后通过浏览器使用，Python 版本要求 >=3.10、<3.14。README 声明项目处于活跃开发中，API 可能变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -22,18 +22,18 @@ CEA List 开源的以数据为中心的 AI 工具：通过本地 Web 服务（�
 
 - 基于 Lance 存储格式的快速数据集导航
 - 支持文本/图像/视频多视图数据集与 COCO 导入导出
-- 使用 CLIP 的语义搜索
-- 使用 SAM 的智能分割
+- CLIP 语义搜索与 SAM 智能分割辅助标注
+- 提供 pip 包与官方 Docker 镜像两种部署方式
 
 ## 适用场景
 
-- 浏览和探索我的计算机视觉数据集
-- 在图像/视频数据上做 AI 辅助标注与分割
-- 在 COCO 等格式与本地数据集间转换
+- 为计算机视觉模型训练整理和浏览图像/视频数据集
+- 借助 SAM 智能分割加速图像标注工作
+- 在 COCO 等格式与 Pixano 数据集之间转换数据
 
 ## 场景标签
 
- · 领域:计算机视觉/数据工具
+`语义搜索` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e18491feed59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5375b31120fc` · [字段定义](../../DATASET.md)*

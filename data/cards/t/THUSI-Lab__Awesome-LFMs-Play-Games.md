@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · 推送 2026-11-09 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护 · 中文 README
 
-**基础模型玩游戏综述的论文清单：数据集/模型/框架/基准四类资源**
+**游戏基础模型研究综述论文的资源清单，面向科研者**
 
-清华大学等机构研究者维护的 survey 配套论文清单，主题为大型基础模型作为游戏玩家。收录 210 个去重资源（257 条分类记录），按 Dataset、Model、Harness、Benchmark 四大支柱组织，条目含日期、关键词、论文/项目/代码链接；主要收录 2025 年以后工作，另含 2026 年 10 月新增的 32 条及来源与发布状态记录。配套论文预印本（arXiv 2605.09965）、项目网页与视频概述。清单本身不含可安装或运行的软件。
+随 TMLR 论文《Towards Generalist Game Agents》发布的研究资源集合：收录 210 条唯一资源，按 Dataset、Model、Harness、Benchmark 四个支柱组织，覆盖虚拟世界中的玩家智能体与游戏世界模型研究，以阅读清单和交互式网站形式提供。主收录 2025 年以来的工作，并有按月更新的增量目录（如 2026 年 10 月新增 32 条）。各条目记录日期、来源、发布状态与精度说明。限制：为文献编目，不含可运行代码本体。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 210 个去重资源，按数据集/模型/框架/基准四支柱组织
-- 条目记录日期、关键词、论文/项目/代码链接与发布状态
-- 含 2026 年 10 月新增 32 条的独立目录与溯源记录
-- 配套 survey 论文、项目网页与视频概述
+- 210 条唯一资源，按 Dataset/Model/Harness/Benchmark 四支柱组织
+- 伴随 TMLR 2026 论文发布，含 arXiv 链接与项目页
+- 持续更新的增量目录，记录日期精度与发布状态
+- 涵盖世界模型、VLA、游戏智能体 RL 等方向
 
 ## 适用场景
 
-- 查找游戏智能体与世界模型方向的最新论文和代码
-- 按数据集/模型/框架/基准分类浏览研究资源
-- 了解基础模型玩游戏领域的研究脉络与更新动态
+- 调研游戏智能体与世界模型研究进展
+- 为游戏 AI 论文查找相关工作与引用
+- 跟踪 VLA、世界模型方向的最新发布
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L13:  210 unique resources
+> L5:  [TMLR 2026] Towards Generalist Game Agents
 > L34: How does one player become more capable across a wider range of games? This survey follows the experience it learns
-> L59: **210 unique resources · 257 category records · 32 additions since the April 2026 cutoff**
+> L13:  210 unique resources
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `acce9881dc07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0b2eef0f0e61` · [字段定义](../../DATASET.md)*

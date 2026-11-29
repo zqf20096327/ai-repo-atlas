@@ -1,10 +1,10 @@
 # Allessyer/awesome-kaz-datasets
 
-⭐ 70 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Allessyer/awesome-kaz-datasets) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Allessyer/awesome-kaz-datasets) · 个人维护
 
-**哈萨克语公开数据集策展清单：NLP/语音/视觉数据可核验索引**
+**哈萨克语 NLP/语音/视觉公开数据集核验目录**
 
-面向哈萨克语低资源研究的公开数据集策展目录：按 Text & NLP、Speech、Vision & OCR 等板块组织，每个条目记录发布日期、任务类型、访问条款（Open/Gated）、存储体积与样本量，并对照一手来源核验。未能独立核验的资源放入 Watchlist 而非正式表；主要表格覆盖预训练语料、指令微调、法律/文化基准、机器翻译与情感分析等 50+ 条目，另有姊妹项目 awesome-kaz-models。
+面向哈萨克语研究者的公开数据集编目清单：收录文本 NLP/LLM、语音、视觉与 OCR 等任务的数据集，每条经原始来源核验，记录发布日期、访问条件与许可信息；未可独立核实条目放入 Watchlist。按任务、语言、访问方式、许可与标注来源可检索，提供按时间维度的累计发布统计，并提示许可缺失风险。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 条目记录发布日期、访问条款与许可并对照一手来源核验
-- 未核验资源归入 Watchlist 与正式表区分
-- 覆盖预训练语料、指令微调、QA/RAG/安全基准、翻译与情感分析等类别
-- 提供 CONTRIBUTING 收录政策与 CHANGELOG
+- 每条数据集经原始来源核验并记录发布日期、访问条款与许可
+- 不可核实的条目归入 Watchlist 而非主表
+- 按任务、语言、访问、许可、标注来源检索索引
+- 提示许可缺失情况并给出累计发布统计
 
 ## 适用场景
 
-- 为哈萨克语 LLM 预训练与微调查找可用语料
-- 为低资源 NLP 评测选取哈萨克语基准数据集
-- 了解哈萨克语公开数据集的发布时间线与访问门槛
+- 查找哈萨克语文本、语音或视觉任务的训练与评测数据
+- 确认数据集的许可与访问条件后再复用
+- 跟踪哈萨克语数据集发布动态与 Watchlist 条目
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5:  A curated, verified catalog of public datasets for Kazakh-language NLP, LLM, speech, and vision research.
-> L28: Every entry below is checked against its primary source, with release date, access
+> L34: Search the dataset index by task, language, access, license, or annotation origin. Each row includes its source and
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `fcf3721f894e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2b7d0c77feca` · [字段定义](../../DATASET.md)*

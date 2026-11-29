@@ -2,9 +2,9 @@
 
 ⭐ 60 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/pi-infected/tokenade) · [官网](https://tokenade.net) · 组织维护
 
-**本地拦截 AI 编程代理流量、折叠冗余内容以降低 token 消耗的工具**
+**本地压缩 AI 编程 agent 的 token 消耗，自动折叠冗余输出**
 
-用 Rust 编写的单个二进制程序，部署在编程代理（Claude Code、Codex、Cursor、Copilot CLI 等）与模型之间：在计费前折叠构建日志、整文件读取、冗长 MCP 载荷和重复上下文，所有折叠内容携带哈希、可通过 expand-ref 恢复。另提供代码检索（map/query/semantic）、网页压缩、密钥脱敏与本地节省看板。支持 npm 预编译安装或 cargo 源码构建，语义检索模型首次使用时从 Hugging Face 下载。对 7 个代理提供完整集成，其余代理为部分功能。
+Tokenade 是一个 Rust 单二进制工具，部署在编程 agent（Claude Code、Codex、Cursor、Copilot CLI 等）与模型之间，在计费前剥离构建日志、整文件读取、冗长 MCP 载荷与重复上下文，并保留可按需还原的哈希引用。通过 hooks、插件或本地 LLM 代理通道接入受支持的 agent，提供命令压缩、读取去重、代码智能查询、MCP 包装、文档/媒体转文本、密钥脱敏与本地节省统计仪表盘。npm 提供预编译二进制，也可从源码用 cargo 构建。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 命令输出压缩、读取去重、MCP 载荷压缩与工具清单裁剪
-- 每次折叠携带哈希，tokenade expand-ref 可恢复原始字节
-- map/query/skeleton/semantic 等代码检索，避免整文件读取
-- 账本与看板保留在本机，自动更新经签名校验
+- 命令输出压缩与读取去重，折叠内容带哈希可完整还原
+- 通过 hooks/插件/本地 LLM 代理三种通道接入多种编程 agent
+- 支持 PDF/Office/音视频/图片转文本（whisper、tesseract 可选）
+- 节省账本与仪表盘留在本地，自动更新带签名校验
 
 ## 适用场景
 
-- 降低 Claude Code/Codex/Cursor 等编程代理的长会话 token 费用
-- 让代理读长构建日志时只看到失败与关键行
-- 在不改动工作流的情况下压缩 MCP 响应与重复上下文
+- 降低长时间 agent 编程会话的 token 账单
+- 让 agent 少读整文件、多定位关键代码片段
+- 审计与还原被压缩的 agent 上下文内容
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L20: Tokenade is a single Rust binary that sits between your coding agent (Claude
-> L21: Code, Codex, Cursor, Copilot CLI, OpenCode, Kilo Code, Qwen Code…) and the
+> L113: `tokenade install` detects the agents on your machine and wires each through
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `a8fa98a1c04d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bbd690b355c9` · [字段定义](../../DATASET.md)*

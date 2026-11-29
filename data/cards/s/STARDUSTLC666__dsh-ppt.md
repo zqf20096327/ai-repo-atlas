@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-ppt) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的演示文稿生成与编辑插件**
+**DeepSeek Harness 演示文稿插件：一键生成可编辑 PPTX**
 
-运行于 DeepSeek Harness（DSH）内的 PPT 生成插件：用户提供材料后自动匹配 18 套主题、6 套母版骨架与 24 种可编辑版式，产出离线 HTML 放映、可编辑 PPTX 与完整工程包。工作台支持按页编辑、HTML/PPTX 并排对比与撤销，可解析外部 .pptx 吸收配色与母版骨架。可选 AI 叙事预审、模拟答辩与视觉审查（限 24 页）。通过 DSH 桌面版插件面板或 dsh 命令行安装，宿主要求 >=0.2.2-rc.3。
+面向 DeepSeek Harness（>=0.2.2-rc.3）的演示文稿引擎插件，通过桌面版插件面板或 dsh 命令行安装。从文档、表格、流程图或旧 PPTX 出发，在对话中由 DeepSeek 调用 13 个注册工具生成离线 HTML 放映稿与原生可编辑 PPTX；支持按封面/章节/正文/封底提取公司 .pptx 母版直出 slideMaster、41 种双端同构矢量图谱、三种资料路由模式，落盘前执行 SLOP-01..15 自检修复，默认不触发额外模型调用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 从材料生成离线 HTML、可编辑 PPTX 与工程包三种交付物
-- 18 套主题 / 6 套母版骨架 / 24 种可编辑版式，含甘特图、哈维球矩阵等图示
-- ppt_absorb 与拖拽方式解析外部 .pptx 的色板、字体、Logo 与母版骨架
-- 可选数字推演、AI 视觉审查与模拟答辩（最多 24 页）
+- 1:1 套用公司 .pptx 母版，直出 PowerPoint 母版视图可编辑的原生 slideMaster
+- 41 种原生可编辑图谱，HTML/SVG 与 PowerPoint 形状双端同构
+- Mode A/B/C 三模路由，配合 SLOP-13 信源分级门禁与 SLOP-01..15 自检修复
+- 品牌宪章锁（brand-kit.json）锁定母版、色板、字体与信源黑白名单
 
 ## 适用场景
 
-- 把文档或一句话材料转成可交付的汇报演示文稿
-- 吸收既有企业模板风格生成新 PPT
-- 在浏览器工作台按页精修版式后导出 PPTX
+- 把公司固定模板的项目汇报材料整理成正式 PPT
+- 从论文或 LaTeX 文档生成组会汇报幻灯片
+- 制作含瀑布图、桑基图、甘特图的季度复盘与路演文稿
+- 旧 PPTX 翻新并保留 PowerPoint/WPS 修改稿回导同步
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: **在 DeepSeek Harness 中将材料整理为有审美品味、可直接交付的演示文稿，导出离线 HTML、可编辑 PPTX 与工程包，内置可切换五套明亮风格的工作台界面。**
-> L15: - **零品味负担自动导演**：无需懂排版配色，一句话或文档自动匹配 **18 套大师主题**（12 套明亮投影友好 + 6 套沉浸深色）与 **6 套差异化母版骨架**（麦肯锡直角 / Apple 空间留白 / 杂志社论书脊 /
+> L7: **拒绝截图贴图与“AI 空盒模板感”**：`dsh-ppt` 是专为 DeepSeek Harness（`>=0.2.2-rc.3`）打造的大师级演示文稿引擎与 16:9 实体胶片灯箱工作台。它支持 **1:1 套用公司固定 `.
+> L94: 在 DeepSeek Harness 对话中可以直接说“把 `slides.tex` 按原来的 Beamer 分页转成可编辑 PPT”，或者“把 `paper/main.tex` 整理为五页组会汇报，重点讲方法和结果”。DeepS
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5b7a7ba34c84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `f6b54683c691` · [字段定义](../../DATASET.md)*

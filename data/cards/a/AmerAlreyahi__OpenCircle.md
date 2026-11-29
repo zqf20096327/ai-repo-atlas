@@ -2,9 +2,9 @@
 
 ⭐ 64 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
-**Windows/Linux 屏幕圈选工具：圈选即搜索、就地翻译、问 AI、截图标注**
+**Windows/Linux 圈选搜索与屏幕翻译工具，可接入 AI 提问**
 
-用 Rust 编写的原生桌面程序，把圈选搜索、屏幕文字读取（OCR）、整屏就地翻译、AI 问答与截图标注聚合到快捷键和一条底部工具栏上。翻译默认在本地离线运行（一次性下载模型，51 个直接语言对，含阿拉伯语直连模型），支持每游戏术语表；AI 问答默认免密钥经浏览器走 Google Lens/AI Mode，也可自带 key 在应用内与 OpenRouter、OpenAI、Ollama 等对话。声明无账号、无遥测，MIT 许可。
+一个 Windows 与 Linux 原生程序，将搜索、屏幕文字读取、整屏原地翻译、AI 问答与截图标注集成在几个快捷键之后：圈选后可选打开 Google Lens、复制文字、翻译或问 AI；翻译默认在本机离线运行（需一次性模型下载）；截图工具含标注、长截图拼接、色板与标尺。MIT 许可、无账号、无遥测；搜索与 AI Mode 在用户自己的浏览器中打开，自带聊天需自行填入各家 API key 或使用本地运行时。安装提供 Windows 安装包/便携版与 Linux AppImage/deb/rpm。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 圈选/框选后选择搜索、复制文字、翻译或问 AI，未选择前不上传
-- 整屏就地翻译针对游戏优化：文字按原位重绘、适配按钮大小，默认离线运行
-- AI 问答支持 OpenRouter/OpenAI/Anthropic/Gemini/Groq/Mistral/DeepSeek/xAI/Ollama/LM Studio/自建服务器
-- 截图标注含长截图拼接、Blur 遮蔽、编号步骤等，密钥存于系统 keyring
+- 圈选屏幕内容后可选搜索（Google Lens）、复制文字、原地翻译或问 AI
+- 整屏原地翻译面向游戏场景，默认离线运行（51 个直连模型，一次性下载）
+- 截图标注工具含长截图拼接、模糊遮盖、GIF/MP4 导出
+- Ask AI 支持 OpenRouter/OpenAI/Anthropic/Gemini/Groq/Mistral/DeepSeek/xAI 及本地 Ollama、LM Studio
 
 ## 适用场景
 
-- 玩游戏时把整屏界面就地翻译成我的语言
-- 圈选屏幕上任何内容直接搜索或问 AI
-- 截屏、打码并标注后保存或分享
+- 玩游戏时把外文界面整屏翻译成中文并在原地显示
+- 圈选屏幕上的图片直接在浏览器里以图搜图
+- 截取屏幕区域并标注、遮挡敏感文字后粘贴分享
+- 无需 key 直接在浏览器里用 Google AI Mode 询问圈选内容
 
 ## 场景标签
 
-`OCR` `图像视频处理` · 领域:感知与多模态
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L9: OpenCircle is one small native program for Windows and Linux that puts search,
-> L49: - **Translate in place, built for games.** Press `Alt+Shift+T` to translate the
+> L6:  Circle anything on your screen to search it, read it, translate it in place,
+> L35: - **Circle, then choose.** Press `Ctrl+Shift+Space`, draw a circle or a box
+> L90: - **Ask AI about your selection.** No key needed: the question and the circled picture
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `69cedb13d2f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cf1fd2310e9d` · [字段定义](../../DATASET.md)*

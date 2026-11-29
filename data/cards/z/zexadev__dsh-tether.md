@@ -1,10 +1,10 @@
 # zexadev/dsh-tether
 
-⭐ 106 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 个人维护 · 中文 README
+⭐ 106 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zexadev/dsh-tether) · [官网](https://dsh-tether.zexa.cc/) · 中文 README
 
-**手机远程使用 DeepSeek Harness 的 P2P 客户端（dsh 插件）**
+**手机远程使用电脑上 DSH 编码代理的客户端，Android 可本地运行**
 
-由 dsh 插件与手机 App 组成的社区项目：插件侧在开发机上通过 iroh 打洞建立端到端加密的点对点连接（失败时回落到只见密文的 relay），手机端呈现 DSH 自带的 Web 界面（会话、工具调用、审批、设置），配对一次后跨网络自动连接；也可管理多台已配对机器并推送审批通知。Android 端另有 Local 模式，将 dsh 0.2.1-rc.2 连同 Node 24 运行时打包进 APK 在手机本地运行；iOS 版为未签名 beta，仅 CI 构建未在真机验证。README 明确与 DeepSeek 无隶属关系。
+一个将 DeepSeek Harness（dsh）网页界面传送到手机的移动客户端插件：代理仍运行在开发机上，手机呈现 dsh 原生界面（对话、工具调用、审批、设置），通过 6 位配对码连接；跨网连接经 iroh 打洞实现点对点直连，失败时回退到仅见密文的转发。Android 另提供本地模式，APK 内置 Node 24 与 dsh 运行时，无需 Termux。机器侧通过 dsh 插件安装，手机侧提供 APK 与需自行签名的 iOS beta 包。README 声明此为独立社区项目，与 DeepSeek 无官方关系。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- iroh 打洞直连 + 只见密文的 relay 回落，端到端加密
-- 呈现 DSH 自带完整界面，含审批通知与多机器管理
-- Android Local 模式：APK 内置 Node 24 与 dsh 0.2.1-rc.2，免 Termux 本地运行
-- 6 位 CSPRNG 配对码（10 分钟有效）+ iroh 公钥认证
+- iroh 点对点直连跨网使用，回退转发仅传密文
+- Android 本地模式：内置运行时免 Termux 直接运行 dsh
+- 6 位 CSPRNG 配对码与 iroh TLS 端到端加密
+- 审批请求以系统通知送达手机锁屏
 
 ## 适用场景
 
-- 人不在开发机网络内时，用手机跨网络操作开发机上的 DSH agent
-- 在没有电脑的场合直接在 Android 手机上运行 DeepSeek Harness
-- 随时审批开发机上等待确认的 agent 操作
+- 手机在 4G/5G 下远程操作家里开发机上的编码代理
+- 外出没有电脑时在 Android 手机上直接跑 dsh
+- 代理等待审批时在手机上收通知并批准
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L25: DSH Tether carries the DeepSeek Harness web interface to your phone over a direct peer-to-peer connection. The agen
-> L52: |Machine|—|`dsh plugin --profile web add dsh-plugin-tether`|
-> L53: |Phone|`dsh-tether-<version>-arm64.apk` from the Release|Signed — install it directly; local mode included|
+> L27: DSH Tether carries the DeepSeek Harness web interface to your phone over a direct peer-to-peer connection. The agen
+> L35: Reaching your own dev machine from a phone usually asks for one of two things: both ends on the same LAN, or a rela
+> L84: - **Install and go**: no Termux, no terminal, no commands, no root. Node 24 and the full dependency tree of dsh `0.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `0cca792f26fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `bff0a93b3457` · [字段定义](../../DATASET.md)*

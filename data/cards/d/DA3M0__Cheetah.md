@@ -2,9 +2,9 @@
 
 ⭐ 61 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
-**本地 LLM 推理服务器：运行 Safetensors 模型并提供 OpenAI 兼容 API**
+**本地 LLM 推理引擎：CLI 与 OpenAI 兼容 API 网关，面向 Agent 与边缘场景**
 
-用 Rust 与 C 编写的本地语言模型 CLI 与 OpenAI 兼容 API 网关，运行 Safetensors decoder 模型。核心机制：Ant 分级内存按张量粒度管理 VRAM/RAM/Disk 驻留；CPU 原生后端使用 mmap BF16 权重与 AVX2 SIMD 内核；Vulkan 为可选 GPU 后端，需 --features vulkan 编译并依赖 glslc。提供 /v1/chat/completions 接口（SSE 流式、tool calls、API keys）与交互式 CLI 聊天。不支持 GGUF，需用 cheetah init 将 Hugging Face 模型转换为 prepared 目录。README 仅记录 Linux 构建，Windows 需 WSL2，原生 Windows 构建未验证。
+用 Rust 与 C 编写的本地推理引擎，运行 Safetensors decoder 模型，提供 CLI 聊天与 OpenAI 兼容的 /v1/chat/completions 端点（SSE 流式、tool calls、API keys）。核心机制包括 Ant 分层内存（按页在 VRAM/RAM/Disk 间调度张量常驻）、原生 CPU 后端（mmap BF16 权重、AVX2、int8 KV cache、LRU KV-prefix 缓存）与可选 Vulkan GPU 后端；内置 MCP server 与 client，支持 agentic 循环调用 MCP 工具。不支持 GGUF；需从源码编译，Windows 走 WSL2。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1/chat/completions 接口，支持 SSE 流式、tool calls、API keys
-- Ant 分级内存：按张量控制 VRAM/RAM/Disk 页级驻留
-- CPU 原生后端使用 mmap BF16 权重与 AVX2 SIMD 内核
-- 支持 F32/F16/BF16/Q8 权重精度与 Qwen2/Qwen3/Llama/Gemma/Mistral/Phi/Mixtral 架构
+- Ant 分层内存：按 tensor 页级管理 VRAM/RAM/Disk 常驻
+- OpenAI 兼容 API 与双向 MCP（serve 内置 MCP server，CLI 可作 MCP client）
+- 原生 CPU 后端 + 可选 Vulkan GPU 后端，支持 F32/F16/BF16/Q8/Q4 精度
+- 声明式模型注册表，覆盖 Qwen2/Qwen3/Llama/Gemma/Mistral/Mixtral/Phi
 
 ## 适用场景
 
-- 在本地跑一个小模型做离线聊天
-- 在本地起一个 OpenAI 兼容接口供脚本或客户端调用
-- 用分级内存在小显存 GPU 上加载较大模型
+- 在无网络的本地环境运行小型模型做推理
+- 为本地 Agent 提供 OpenAI 兼容端点或 MCP 服务
+- 在 VRAM 有限的设备上通过分层内存运行较大模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **Cheetah** is a local language-model CLI and OpenAI-compatible API gateway, written in Rust and C. It runs Safetens
 > L10: |🔌 **OpenAI-compatible API**|`/v1/chat/completions` with SSE streaming, tool calls, API keys|
-> L66: Cheetah runs Safetensors decoder models. The native CPU backend (the default) requires a **prepared model directory
+> L11: |🧰 **MCP, both directions**|**Server**: built into `cheetah serve` — the model is exposed at `POST /mcp` for any MC
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `62dc2ece918c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2ad0c55020eb` · [字段定义](../../DATASET.md)*

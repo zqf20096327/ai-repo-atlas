@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
 
-**模块化 Agentic AI 角色扮演游戏框架与可玩工作室**
+**给玩家与创作者的智能体驱动 AI 角色扮演游戏框架与工作室**
 
-Covel 是一个 AI RPG 框架兼可玩工作室，供玩家进行交互式叙事、也供创作者用插件与世界包搭建设定。架构分三层：内核提供原语与编排，插件提供行为（LLM agent、确定性函数、UI、数据契约等），世界包打包设定、资源与默认插件组合。内置骰子检定、任务日志、物品栏、NPC 好感度等 RPG 机制，支持 Stage 视觉小说模式与文本叙事模式。模型槽位支持 OpenAI/Anthropic/DeepSeek/Qwen，本地优先用 SQLite 存储。v0.0.52 为早期访问版本，二进制仅覆盖 macOS Apple Silicon 与 Windows x64 且未签名，API 与数据格式在版本间可能变更。
+Covel 是一个可游玩的 AI RPG 工作室和开源框架：NPC 关系、年鉴设定、任务、背包、剧情记忆、舞台调度等内容逐回合演化。核心机制为内核+插件包+世界包三层架构，插件通过版本化契约声明能力，世界包以 WorldData 协议打包设定。支持 OpenAI/Anthropic/DeepSeek/Qwen 模型槽位，自带骰子检定、任务日志、好感度等可选 RPG 机制插件。当前为早期访问版本（v0.0.55），API 与数据格式可能变更，跨版本升级需按文档备份数据库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Covel 是一个 AI RPG 框架兼可玩工作室，供玩家进行交互式叙事
 
 ## 能力要点
 
-- 内核/插件/世界包三层架构，插件可替换、世界包可移植
-- Stage 视觉小说模式（场景背景、立绘、打字机对话）与文本叙事模式
-- OpenAI/Anthropic/DeepSeek/Qwen 模型槽位，本地优先 SQLite 存储
-- 内置骰子检定、任务日志、物品栏、NPC 好感度等 RPG 机制插件
+- 内核/插件/世界包三层架构，插件通过版本化契约解耦
+- 舞台模式提供视觉小说式界面（背景、立绘、打字机对话）
+- WorldIR 事实投影让任务、背包、好感度等插件复用同一证据
+- 内置 zh-CN/en-US/ru-RU 界面语言与世界包本地化机制
 
 ## 适用场景
 
-- 玩 AI 驱动的交互式叙事/视觉小说 RPG
-- 用插件组合与世界包创作自定义 AI RPG 设定
-- 应用内 AI 世界构建器从创意简报生成完整世界包
+- 用自建世界包进行 AI 驱动的交互式角色扮演
+- 为 AI RPG 编写社区插件或可移植世界设定
+- 在浏览器或桌面端以视觉小说/文本模式游玩 AI 故事
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:游戏/AI 互动叙事
 
 ## 证据(README 行号)
 
-> L16: Covel is an AI RPG framework and playable studio where NPC relationships, lore, quests, inventory, memory, stage di
-> L30: - 🔌 **Bring your own model** — OpenAI / Anthropic / DeepSeek / Qwen model slots. Local-first: SQLite on disk; Web m
+> L16: Covel is both a playable AI RPG studio and an open-source framework where NPC relationships, almanac lore, quests, 
+> L27: - ⚙️ **Composable plugin runtimes** — combine LLM agents, deterministic functions, UI panels, data schemas, events,
+> L34: - 🔌 **Bring your own model** — OpenAI / Anthropic / DeepSeek / Qwen model slots. Local-first: SQLite on disk; Web m
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e9b346f2f6d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5d070963922b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelscope/DiffSynth-WebUI) · 组织维护 · 中文 README
 
-**浏览器中完成扩散模型 LoRA 微调全流程的可视化训练工作台**
+**面向扩散模型训练者的浏览器端 LoRA 微调工作台**
 
-基于 DiffSynth-Studio 的可视化训练工作台，通过浏览器完成扩散模型 LoRA 微调全流程：图像/视频/音频数据集管理与 metadata.jsonl 维护、接入任意 OpenAI 兼容多模态模型批量生成标注、按模型架构选择训练配方并配置 LoRA/分辨率/优化器、训练中的实时日志与 loss 曲线监控、训练后自动采样验证与产物下载。支持 FLUX、Qwen-Image、Stable Diffusion、Wan 等数十个模型族。训练在独立进程运行，关闭浏览器不中断。需 Node.js ≥ 20 构建前端，通过启动脚本运行。
+基于 DiffSynth-Studio 构建的 WebUI，把扩散模型 LoRA 微调全流程搬进浏览器：数据集管理（图像/视频/音频、metadata.jsonl 与自定义字段）、接入 OpenAI 兼容多模态模型批量生成改写标注、按模型架构选择训练配方并可视化配置 LoRA/分辨率/epoch/优化器、训练中以流式日志与 loss 曲线监控、训练结束自动采样验证。配置全程留档可复现；训练在独立进程运行，关闭浏览器不中断。支持 19 个图像、6 个视频与 1 个音频生成模型家族。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 数据集管理 + AI 自动打标（OpenAI 兼容多模态模型批量生成标注）
-- 可视化配置 LoRA 训练任务，覆盖图像/视频/音频生成模型族
-- 实时日志、loss 曲线监控与训练后自动采样
-- 每次运行完整保存配置，结果可复现可重跑
+- 数据集管理 + 接入 OpenAI 兼容多模态模型批量自动标注
+- 按架构选择训练配方，可视化配置 LoRA、分辨率、优化器等参数
+- 训练中流式日志与 loss 曲线监控，训练结束自动生成采样验证
+- 每次运行的配置、命令与产物完整留档，可复现与重跑
 
 ## 适用场景
 
-- 不想写训练脚本和 YAML，在浏览器里微调 LoRA
-- 为图像/视频生成模型准备数据集并批量自动打标
-- 训练中实时查看日志与 loss，结束后直接验证采样效果
+- 不想写训练脚本或 YAML，在网页里完成 LoRA 微调
+- 为图像/视频/音频生成模型批量构建并标注训练数据集
+- 训练过程中实时查看日志和 loss 曲线并管理 checkpoint
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **A Visual Training Workbench for Diffusion Models**
+> L7: Built on DiffSynth-Studio
 > L17: Run the entire diffusion LoRA fine-tuning workflow from your browser: **no training scripts, no YAML to edit, no co
-> L240: Studio provides the model implementations and the training framework, while the WebUI brings the whole training wo
+> L242: Studio provides the model implementations and the training framework, while the WebUI brings the whole training wo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c770eff5a696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d522908e9929` · [字段定义](../../DATASET.md)*

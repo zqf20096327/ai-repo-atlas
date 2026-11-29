@@ -2,9 +2,9 @@
 
 ⭐ 69 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/panguard-ai/panguard-ai) · [官网](https://panguard.ai) · 个人维护 · 中文 README
 
-**给 AI agent 的本地安全防护平台：装前审计 skill、运行时拦截工具调用**
+**给 AI agent 的本地防火墙：安装前扫描 skill 与 MCP，运行时拦截工具调用**
 
-面向安装第三方 skill 与 MCP server 的 AI agent 使用者：一条命令用 747 条开源 ATR 规则扫描已装 skill，部署本地守护进程检查 agent 的每次工具调用（覆盖 Claude Code、Cursor、Codex 等 7 平台）并在恶意行为前拦截，附本地仪表盘与一键隔离。检测以正则/AST 规则引擎在本地完成（<50ms），可选接入自备 LLM（本地 Ollama 或云 API）仅做复核不自动拦截；威胁情报共享默认关闭、需手动开启。MIT 许可，npm 全局安装，另提供 panguard.ai 在线扫描。
+PanGuard 是运行在用户机器上的 AI agent 安全防护工具：pga up 检测已装平台并扫描已安装 skill/MCP server（基于 MIT 许可的开放 ATR 规则，regex+AST 确定性检测，<50ms）；对内置工具调用（Bash/Edit/Write/WebFetch）以 hook 检查并输出 allow/ask/deny，经 MCP proxy 检查对被包裹 server 的调用，并提供本地 dashboard 与一键隔离。检测层 A/B 本地执行并可离线运行，可选 LLM 二审仅标记不自动拦截；SARIF 输出可作 CI 门禁。支持 Claude Code、Cursor、Codex、Gem CLI、Cline、Windsurf 等宿主。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 747 条 ATR 规则的装前扫描与 CI 门禁（SARIF 2.1.0 输出、非零退出码）
-- 本地守护进程拦截 7 个平台 agent 的 MCP 与内置工具调用
-- 确定性检测为主（正则/AST，<50ms，离线可用），可选 LLM 仅复核不拦截
-- 威胁情报共享 opt-in 且经 ed25519 签名验证、fail-closed
+- pga scan 安装前扫描 skill/MCP，发现威胁时以非零码退出供 CI 门禁（SARIF 2.1.0）
+- hook 检查内置工具调用，MCP proxy 检查对 MCP server 的调用，输出 allow/ask/deny
+- 确定性检测（regex/AST+ATR 规则+本机启发式）在设备上运行，<50ms，可离线工作
+- 本地 dashboard 实时状态与一键隔离；规则提案在本机脱敏后经 GitHub issue 提交
 
 ## 适用场景
 
-- 安装来源不明的 skill 或 MCP server 前先做风险审计
-- 在 CI 中用 SARIF 输出拦截恶意 skill 合入
-- 持续监控本机 AI agent 的工具调用并一键隔离威胁
+- 从注册表安装 skill 前先做安全扫描
+- 给团队的 CI 加一道恶意 skill 合并门禁
+- 让本机 agent 调用工具时被防火墙逐一检查
+- 安全工程师需要可执行的 Sigma 式 agent 检测标准
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: PanGuard is that check. One command scans every skill your agents installed against **747 open ATR rules**, drops a
-> L32: - **Runtime guard** — a local daemon inspects every agent tool call — both MCP servers and the agent's _own_ built-
-> L34: - **Deterministic + explainable** — the blocking is regex/AST + ATR rules, on-device, sub-50ms. An optional LLM "se
+> L15: PanGuard is that check. One command scans every skill your agents installed against the open **ATR** rules, puts a 
+> L31: - **Pre-install scan** — `pga scan` audits a skill or MCP server against the ATR rules in seconds, and **exits non-
+> L32: - **Tool-call hook** — before an agent runs one of its _own_ built-in tools (Bash / Edit / Write / WebFetch), a hoo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ac416e6b0750` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9b488c5e8916` · [字段定义](../../DATASET.md)*

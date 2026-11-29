@@ -2,9 +2,9 @@
 
 ⭐ 61 · Shell · MIT · 推送 2026-11-16 · [GitHub](https://github.com/tjdrhs90/flutter-flame-harness) · 个人维护
 
-**Claude Code 插件：把 Flutter/Flame 游戏从创意推进到应用商店上架**
+**让 AI agent 把 Flutter/Flame 游戏从想法推进到上架的流程编排工具**
 
-面向 Claude Code 的插件，编排一条结构化技能流水线：市场调研→规划→设计→生成器与评估器协商完成标准→构建与 QA 门控→人工试玩审核→AdMob 集成、fastlane 构建、商店截图、提交与复盘。生成器按脚手架/API 接线/UI 打磨三个子阶段构建 Flutter/Flame 项目，评估器在每步交接前运行游戏做 QA。支持 --auto-idea/--auto-deploy 全自动跑通，默认在部署前暂停等待人工试玩批准（cd <slug> && flutter run）。凭据不入库，通过环境变量或密钥管理器传入。
+面向 Claude Code、Google Antigravity、OpenAI Codex 三个环境的技能/插件集，将游戏开发拆为结构化流水线：市场研究、PRD 规划、视觉设计、生成器与评估器的契约协商及多轮构建循环、AdMob 集成、发布构建、商店截图与提交、上线复盘。默认在 QA 通过后暂停等人工试玩批准，可通过 --auto-deploy/--auto-idea 跳过人工环节。通过插件市场或软链技能目录安装，以斜杠命令触发各阶段技能。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 生成器↔评估器循环，评估器运行游戏后做 QA 门控
-- Phase B 自动化 AdMob、fastlane 构建、TestFlight/内部轨道提交、商店截图与 ASO 元数据
-- 11 个可单独触发的技能命令（research/plan/design/contract/generator/evaluator/admob/build/screenshot/submit/retro）
-- 默认部署前暂停供人工试玩批准，可 --auto-deploy 跳过
+- generator–evaluator 构建循环：写码前先协商完成标准，评估器逐步门禁交付
+- Phase B 自动化 AdMob 集成、Android+iOS 发布构建、商店截图与提交
+- 支持 Claude Code 原生插件、Antigravity 工作区技能、Codex SKILL.md 注入三种接入方式
+- --resume 支持恢复暂停的运行；凭证通过环境变量注入，密钥文件被 gitignore 排除
 
 ## 适用场景
 
-- 有游戏创意想用 AI 流水线生成并上架 Flutter/Flame 游戏
-- 自动化 App Store / Play Store 的构建、截图与提交流程
-- 在 Claude Code 中分阶段走市场调研→PRD→设计→构建→QA 的游戏开发流程
+- 把一个游戏点子交给 agent 自动完成研究、规划、构建到上架的流程
+- 为已生成的 Flutter/Flame 游戏自动化 AdMob、构建与商店提交流程
+- 在 Claude Code / Antigravity / Codex 间复用同一套游戏开发流水线技能
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A Claude Code plugin that takes a Flutter/Flame game from raw idea all the way to the app stores. The harness orches
-> L55: /plugin marketplace add tjdrhs90/flutter-flame-harness
+> L13: An autonomous game launch harness for **Claude Code, Google Antigravity, and OpenAI Codex** that takes a Flutter/Fl
+> L19: |**Claude Code**|Native plugin (`.claude-plugin`)|`/flame-harness "idea"`|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `808e68c6d68c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b74a3a19950d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 68 · ABAP · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
-**面向 SAP ABAP 开发者的带时间回溯与 AI 助手的调试器脚本**
+**SAP GUI 调试脚本：记录每步变量变化，支持回溯调试**
 
-运行于 SAP GUI New Debugger 的调试器脚本（Project ARIADNA，beta 0.9.600）：以多窗口工作区一次性展示当前程序全部变量、结构、内表与对象实例，记录每一步与每次变量变化，支持向后单步与回到上一个断点/观察点；内表可开多个 ALV 窗口，提供 Mermaid 调用图、控制结构图与执行覆盖高亮。可选 AI 面板由独立项目 ABAP-AI-Code 提供 LLM 客户端，无配置时不显示；standalone 单文件版不含 AI。要求 ABAP 7.40+ 与标准调试授权，可选 abapGit 安装。
+项目 ARIADNA（beta 0.9.600）是一个运行于 SAP GUI New Debugger 的调试脚本，不改被检代码。打开多窗口工作区，一次性展示当前程序的全部变量、结构、内表与对象实例；运行时记录每一步与每次变量变更，可向后回放执行。提供 Mermaid 调用图、控制结构图、各栈层执行覆盖率、双击即建 watchpoint、多内表并排 ALV 等功能。快照以增量存储，每 20 次变更做一次全量快照。AI 面板为可选项，依赖独立的 ABAP-AI-Code 项目，未配置时不显示。仓库已停止开发，项目迁移至 VERTEX。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 记录每步与每次变量变化，支持向后调试（时间机器）
-- 一次展示全部局部/全局/SY/CLASS-DATA/LDB 变量的层级树
-- 内表各开独立 ALV 窗口，带 Select-Options 过滤与覆盖高亮
-- 可选 AI 面板：LLM 分析当前步/栈/变量并提议 bug 原因
+- 记录每步与每次变量变更，支持 Step back 回溯调试
+- 变量层级树一次展示全部 locals/globals/SY/CLASS-DATA/LDB
+- Mermaid 调用图、控制结构图与全栈层代码覆盖率（需 abapMermaid）
+- 粘贴单文件即用，abapGit 安装为可选
 
 ## 适用场景
 
-- ABAP 开发中排查深层结构与多张内表的数据问题
-- 追溯某个变量值的历史来源，避免反复重启事务重跑
-- 调试会话中查看调用流图与已执行代码覆盖
+- 分析深层结构与同时查看多个内表的调试
+- 单步过头后不重启事务，向前回退找变量来源
+- 查看哪些分支实际执行过的代码覆盖分析
 
 ## 场景标签
 
- · 领域:软件开发/调试工具
+ · 领域:开发工具/调试器
 
 ## 证据(README 行号)
 
-> L8: Smart Debugger is a **debugger script** for the SAP GUI New Debugger. It opens its own multi-window
-> L236: The `AI` button opens a panel where an LLM analyses the current step, the stack, the variables and the
-> L242: - Without that configuration the `AI` button is **not displayed** at all.
+> L10: Smart Debugger is a **debugger script** for the SAP GUI New Debugger. It opens its own multi-window
+> L229: ## AI assistant (optional)
+> L235: - Requires the separate **ABAP-AI-Code** project, which supplies the LLM client and the tool factory,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b471f1146fa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8bfd6bc1ed76` · [字段定义](../../DATASET.md)*

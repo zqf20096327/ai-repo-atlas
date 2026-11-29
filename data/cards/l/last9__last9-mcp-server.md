@@ -2,9 +2,9 @@
 
 ⭐ 62 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/last9/last9-mcp-server) · [官网](https://last9.io/mcp) · 组织维护
 
-**把生产可观测数据接入 AI 助手的 MCP 服务器**
+**把 Claude/Cursor 等 AI 助手接入 Last9 可观测性数据的 MCP 服务器**
 
-Last9 出品的 MCP 服务器，将 Claude、Cursor、Windsurf、VS Code 等 MCP 客户端连接到 Last9 生产可观测数据：日志、指标、链路追踪、异常、数据库查询、告警与部署。提供 Hosted HTTP（OAuth）与自托管 STDIO 两种接入方式，后者可经 Homebrew、npm 或 GitHub Releases 二进制安装。暴露大量工具：服务健康、数据库可观测（PostgreSQL/MySQL/MongoDB/Redis 等）、PromQL 查询、日志与追踪查询。支持 --read-only 模式限制写操作，仅管理员可创建 Refresh Token。
+以 MCP 服务器形式提供，将 AI 助手连接到生产环境的日志、指标、追踪、异常、数据库查询、告警与部署数据，提供工作区概览、服务健康、数据库可观测性等工具集，支持按工具集过滤与只读模式（readOnlyHint 注解、可白名单放行写工具）。托管方式经 OAuth 接入；自托管支持 Homebrew、NPM、GitHub Releases 二进制，环境变量覆盖数据源、超时、分块与 OTel 遥测配置。需要管理员创建的 Refresh Token。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Last9 出品的 MCP 服务器，将 Claude、Cursor、Windsurf、VS Code 等 MCP
 
 ## 能力要点
 
-- Hosted HTTP OAuth 与自托管 STDIO 两种接入模式
-- 覆盖服务健康、数据库可观测、PromQL、日志、追踪的工具集
-- --read-only 模式可隐藏全部写工具并按白名单放行
-- Node.js 版本要求带安全说明（eMudhra 中间证书问题）
+- 经 MCP 协议向 AI 助手暴露日志/指标/追踪/告警/数据库等工具集
+- 只读模式：仅提供 readOnlyHint 工具，可按白名单放行指定写工具
+- 托管版通过一个 URL 与 OAuth 接入，自托管支持 brew/npm/二进制
+- 内置 get_workspace_overview、服务性能分解、依赖图、异常查询等工具
 
 ## 适用场景
 
-- 让 AI 编码助手在排查线上问题时直接读取日志、追踪与告警
-- 通过对话查询服务性能回归与慢查询
-- 在只读模式下安全地把生产监控暴露给 agent
+- 让 AI 助手在排查时直接读取生产日志与追踪数据
+- 通过对话查询服务吞吐、错误率与 p95 延迟
+- 以只读模式让 agent 查询告警与仪表盘而不改动规则
 
 ## 场景标签
 
- · 领域:可观测性/AI Agent 基础设施
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: Last9 MCP Server connects Claude, Cursor, Windsurf, and any other MCP-capable AI assistant directly to your producti
-> L199: ## What It Can Do
+> L173: |`LAST9_TOOLSETS`|all tools|Comma-separated toolsets to expose (`logs`, `traces`, `metrics`, `alerts`, `dashboards
+> L215: `--read-only` (or `LAST9_MCP_READ_ONLY=true`) serves only tools annotated `readOnlyHint: true`, so no tool can cre
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ca8e664887a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9ee89d897377` · [字段定义](../../DATASET.md)*

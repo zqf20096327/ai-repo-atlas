@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/framerslab/safeos) · [官网](https://safeos.sh/) · 组织维护
 
-**浏览器端本地运行的宠物/婴儿/老人 AI 监控 PWA**
+**给宠物、婴儿、老人看护用的浏览器端离线监测 PWA**
 
-Progressive Web App，将带摄像头和麦克风的设备变为深度学习监控站：TensorFlow.js COCO-SSD 做运动门控的目标检测，Transformers.js ViT 做次级场景分类，Web Audio FFT 检测哭声/异响，视觉指纹匹配走失宠物或人员；全部模型在设备端运行，首次加载缓存后可完全离线。面向家庭照护与小型安防场景，提供五级严重度告警分级，可选 API 服务器负责邮件（Resend）/短信（Twilio）/Telegram 分发及本地 Ollama 场景推理桥接。本地模式无遥测、无云端上传，数据存 IndexedDB。README 自称实验性补充工具，不能替代人工看护。
+SafeOS Guardian 是一个 Progressive Web App，把带摄像头和麦克风的设备变成监测站：在浏览器内做像素差动检测与响度阈值的声音检测，People/Wildlife 模式在设备端运行 TensorFlow.js COCO-SSD 模型输出检测与分级告警，另提供基于颜色/边缘指纹的 Lost and Found 匹配。可选部署 API 服务器做通知与本地 AI（Ollama）场景分析；纯浏览器模式下帧不离开设备、无账户、离线可用。README 明确其为辅助性实验工具，非医疗设备，不能替代人工看护。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ Progressive Web App，将带摄像头和麦克风的设备变为深度学习监�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- COCO-SSD + ViT 双级检测管线，全部在浏览器本地运行
-- 首次缓存后完全离线，无遥测、无云端上传
-- 严重度分级告警，可经可选 API 服务器分发邮件/SMS/Telegram
-- 32-bin 颜色直方图 + Sobel 边缘的视觉指纹匹配（<1KB/照片）
+- 浏览器端 on-device 推理：TensorFlow.js COCO-SSD + WebGL 后端，纯浏览器模式帧不出设备
+- Service worker 离线缓存页面与模型（Cache Storage 保存 COCO-SSD 权重）
+- 严重度分级告警路由（info–critical），可经 API 服务器 fan-out 到 email/SMS/Telegram
+- 可选 Ollama 本地场景分析 + 多 provider 密钥轮替
 
 ## 适用场景
 
-- 用旧手机或带摄像头的设备做婴儿哭声与动作监测
-- 独居老人跌倒与长时间不活动告警
-- 走失宠物/人员用 1-5 张参考照比对
-- 离网或低配硬件上的后院/农场摄像头监控
+- 看护宠物：监测运动、异响与长时间静止
+- 照看婴儿与老人：不活动与移动告警
+- 后院野生动物/牲畜的动物检测（trail-cam）
+- 小型场所的周界看护与入侵告警
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Progressive Web App，将带摄像头和麦克风的设备变为深度学习监�
 
 ## 证据(README 行号)
 
-> L23: SafeOS Guardian is a Progressive Web App that turns any device with a camera and microphone into a deep-learning mo
-> L105: 1. **First load.** The Next.js app shell loads from any static host (GitHub Pages, Vercel, Netlify, Cloudflare Pag
+> L25: SafeOS Guardian is a Progressive Web App that turns any device with a camera and microphone into a monitoring stati
+> L52: **Local AI with Ollama:** the compose runs an Ollama container and pre-pulls its models on first start, so local sc
+> L110: 2. **Model fetch.** After setup and explicit agreement, TensorFlow.js downloads COCO-SSD `lite_mobilenet_v2` from 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7573525d35be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `907e576d55eb` · [字段定义](../../DATASET.md)*

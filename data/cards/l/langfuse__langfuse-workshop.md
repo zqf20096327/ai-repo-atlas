@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langfuse/langfuse-workshop) · [官网](https://langfuse.com/workshop) · 组织维护
 
-**端到端 Langfuse 工作坊：用 TypeScript 示例应用讲授 AI 工程闭环**
+**面向开发者的 Langfuse 端到端 AI 工程实战教程**
 
-基于一个 TypeScript 示例应用（Dad IT Support Agent，OpenAI tool-calling 循环加两个本地工具）的分步工作坊，覆盖 Langfuse 的追踪、提示管理、监控、数据集、实验与评估全流程。提供自学者课程（docs/learner/）、讲师笔记（docs/instructor/）、准备材料与 9 个 checkpoint 标签，main 分支含完整参考实现。建议使用 Langfuse Cloud 以匹配课程内容，自托管实例可能版本较旧。以仓库形式提供，MIT 许可。
+基于 TypeScript 示例应用（Dad IT Support Agent）的分步工作坊：通过 9 个模块覆盖追踪、提示词管理、监控、评测数据集、实验与评估的完整 AI 工程循环。提供自学者课程与讲师备注两条路径，每模块对应 git checkpoint 标签，可自定进度或用于团队授课，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 9 个模块覆盖 tracing 到 evaluation 的完整 AI 工程闭环
-- OpenAI tool-calling 循环的 TypeScript 参考实现（main 分支）
-- 同时提供自学者课程与讲师授课笔记、准备幻灯
-- 每个模块有独立 checkpoint，可单独学习某一环节
+- 9 个模块对应 checkpoint 标签，可逐步对照参考实现
+- learner/instructor 双路径：自学或用于授课
+- 示例为 OpenAI tool-calling 循环加两个本地工具的 TypeScript Agent
+- 每模块可独立使用，覆盖追踪/提示词/监控/数据集/实验/评估
 
 ## 适用场景
 
-- 自学 LLM 应用的追踪、提示管理与评估工作流
-- 团队内部培训讲授 Langfuse 与 LLMOps 实践
-- 参考完整 TypeScript 示例实现复用代码模式
+- 自学 LLM 应用的追踪与可观测性实践
+- 为团队组织 Langfuse 工作坊教学
+- 为自己的应用搭建评测数据集与实验流程
 
 ## 场景标签
 
-`教程课程` `LLM 可观测性` `模型评测` `提示工程` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: # Langfuse Workshop - the AI engineering loop, end to end
-> L5: This is a step-by-step Langfuse workshop built on a small TypeScript sample application: the **Dad IT Support Agent*
+> L5: This is a step-by-step Langfuse workshop built on a small TypeScript sample application: the Dad IT Support Agent. T
+> L17: Start with the learner lessons in `docs/learner/`. Each lesson tells you which checkpoint to check out, what to cha
+> L27: No instructor is required. The learner lessons are complete enough to run the workshop in self-guided mode.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `157969e84538` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0dbe49836049` · [字段定义](../../DATASET.md)*

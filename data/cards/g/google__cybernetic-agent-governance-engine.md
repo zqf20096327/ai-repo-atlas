@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
-**域无关的 AI agent 运行时治理与对齐评测引擎**
+**AI agent 工具调用的运行时治理控制面：判定放行或拒绝并留痕**
 
-CAGE 是一个不含内置应用的控制中间件与治理基底：在线侧通过控制屏障函数、共识仲裁、因果推理与 FTRA 可达性分析对生产工具调用做不可绕过的管道治理，附带加密证据封存与 Human-in-the-Loop 升级；离线侧以同一套屏障充当过程奖励预言机（PRM），生成反事实 DPO/RLVR 偏好对，并含 GEPA 反思优化与技能认证评测框架（src/eval_harness/）。支持通过 cage.plugins 入口点扩展金融、医疗等域插件，仓库内的金融顾问与医疗 agent 仅为参考应用。面向需要 agent 安全治理与对齐评测的开发者；部署依赖 GKE+Linkerd mTLS 等基础设施组件。
+CAGE 是位于 AI agent 与其可执行动作之间的运行时控制面，每个工具调用、支出与执行动作经过确定性策略管线，输出 ALLOW/DENY/DEFER/REQUIRE_APPROVAL 决定，并写入签名、防篡改的收据。采用分层架构：领域无关的 kernel 拥有强制机制，领域插件（finance 为 production，healthcare 与 physical_ai 为 stub）声明动作与阈值；支持接入 ACS、AAIF、OSCAL、Lula 等既有策略格式。默认全部层级确定性运行、不调用模型，LLM critics 为可选。按 README 声明，非 Google 官方支持产品，市场数据与 broker 执行为模拟，密钥托管与签名部分为真实实现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ CAGE 是一个不含内置应用的控制中间件与治理基底：在线侧通
 
 ## 能力要点
 
-- 运行时治理与离线对齐共用同一套形式化屏障（Dual-Lifecycle Flywheel）
-- 确定性过程奖励预言机与反事实 DPO 偏好对生成
-- 通过 cage.plugins 入口点加载域插件，金融/医疗仅为示例
-- 离线评测框架含 GEPA 反思优化、技能认证与多 rollout 适配器
+- 每个工具调用经过确定性策略管线，输出决定并写入哈希链签名收据
+- 预算与安全屏障在状态存储中原子提交，路径中不含模型调用
+- 支持 ACS、AAIF、OSCAL 1.1.x、Lula 等既有策略格式编译为同一强制工件
+- GOVERNANCE_TRACE 事件流可由独立验证器离线回放校验
 
 ## 适用场景
 
-- 为生产环境 agent 的工具调用施加不可绕过的安全治理管道
-- 离线批量评测 agent 轨迹并合成 DPO/RLVR 偏好对数据
-- 按 US Federal/EU/APAC 等辖区配置合规姿态
+- 为执行敏感动作（交易、执行器控制）的 agent 加运行时强制管控
+- 需要对 agent 决定做防篡改审计留痕的合规场景
+- 用独立工具核验治理声明的可验证性需求
 
 ## 场景标签
 
-`模型评测` `强化学习` `网络安全` · 领域:评测与运维
+`Agent 框架` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: CAGE is an application-agnostic governance and alignment substrate that contains **zero built-in applications**. It 
-> L8: - **Dual-Lifecycle Flywheel (Runtime $\leftrightarrow$ Alignment)** — The identical formal barriers execute online t
-> L68: CAGE enforces a strict **Split-Plane Architecture** between **Online Runtime Enforcement** (`src/gateway/`, $<10\te
+> L3: A runtime control plane that sits between an AI agent and the things it can actually do. Every tool call, spend, and
+> L5: CAGE is domain-agnostic infrastructure. It makes no assumptions about what your agent does, and it does not require 
+> L44: For the full walkthrough, including live OPA policy refusals (`CTRL_OPA_005`) and switching domains, see `docs/QUIC
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d6ff21c3a213` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a944e8742480` · [字段定义](../../DATASET.md)*

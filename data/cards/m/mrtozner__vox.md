@@ -2,9 +2,9 @@
 
 ⭐ 58 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/mrtozner/vox) · 个人维护
 
-**本地优先的 Rust 语音 AI 框架：STT/TTS/说话人分离/语音对话**
+**本地离线语音 AI 运行时：说话人识别+打断式语音对话**
 
-Rust 编写的本地语音 AI 框架，流水线为 VAD(Silero)→STT(Whisper/Sherpa)→说话人识别→TTS(Kokoro/Piper/Qwen3 等)，无 API key、无云端，模型首次运行时自动下载。提供 CLI（vox listen/speak/chat/serve）、内嵌单文件 Web UI（5 个标签页）、REST + 4 条 WebSocket 通道，以及 Python 绑定（maturin 构建）。各组件通过 Rust trait 可插拔替换。说话人分离与 Live Talk（可打断的全双工语音对话，需 Ollama）标注为实验性。支持 macOS/Linux/Windows 与树莓派 4+。
+以 CLI 与 Rust 库形式提供的语音运行时，单二进制运行，内置 VAD、语音转文字、说话人识别、语音合成与全双工语音对话；文本生成默认连接 Ollama，也支持任何实现 OpenAI chat 协议的本地服务。`--offline` 拒绝远程 LLM 主机与模型下载，`/v1/privacy/ledger` 可查看服务进程的出站连接。说话人声纹与长期记忆均需明确同意，可随删除说话人而清除。提供内嵌浏览器 UI、HTTP/WebSocket API 与校验过的发布产物。
 
 ## 筛选速览
 
@@ -12,36 +12,34 @@ Rust 编写的本地语音 AI 框架，流水线为 VAD(Silero)→STT(Whisper/Sh
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- VAD→STT→说话人识别→TTS 全本地流水线，离线可用
-- 多后端可插拔：Whisper/Distil-Whisper/Sherpa STT，Kokoro/Piper/Qwen3/Pocket/Chatterbox TTS
-- HTTP + WebSocket API 与内嵌单文件 Web UI
-- ECAPA-TDNN 说话人分离（实验性），Live Talk 可打断语音对话
+- Live Talk 全双语音对话，任意阶段可打断（barge-in）
+- 说话人识别与按人长期记忆，均基于同意机制，存于本地 SQLite
+- --offline 模式与隐私台账端点 /v1/privacy/ledger
+- OpenAI 兼容的 /v1/audio/* 与 /v1/models 端点，OpenAI SDK 可直接接入
 
 ## 适用场景
 
-- 在本机搭建离线语音转写与语音合成服务
-- 通过 WebSocket 搭配本地 Ollama LLM 做语音对话应用
-- 在树莓派等边缘设备上运行低占用语音流水线
-- 用 Rust trait 或 Python 绑定把语音能力嵌入自己的项目
+- 树莓派或本地机器上运行无云依赖的语音助手
+- 需要说话人识别与跨会话记忆的离线对话设备
+- 给 OpenAI SDK 用户提供本地转写与语音合成服务
 
 ## 场景标签
 
-`语音识别` `语音合成` `语音 Agent` · 领域:对话与助手
+`语音 Agent` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L2:  Local-first voice AI framework. Speech-to-text, text-to-speech, speaker diarization, and voice chat &mdash; all run
-> L11: Mic --> VAD (Silero) --> STT (Whisper/Sherpa) --> Speaker ID --> Your Code --> TTS (Kokoro/Piper/Qwen3) --> Speaker
-> L16: - **Speech-to-Text** &mdash; Whisper, Distil-Whisper (6x faster), Sherpa-ONNX (streaming + multilingual)
-> L17: - **Text-to-Speech** &mdash; Kokoro (57 voices, 9 languages), Piper (multilingual), Qwen3 (state-of-the-art), Pocke
+> L9: Vox is a voice AI runtime available as a CLI and a Rust library. It provides voice activity detection, speech-to-tex
+> L22: - **Local voice runtime.** `vox serve` runs speech models in-process and serves the embedded browser UI. For text g
+> L36: - **Speech-to-Text** &mdash; Whisper (including multilingual and large-v3-turbo models), Distil-Whisper, Sherpa-ONN
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `f2fa0aab392f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `26926ec61e39` · [字段定义](../../DATASET.md)*

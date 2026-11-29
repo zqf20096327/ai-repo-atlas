@@ -1,10 +1,10 @@
 # smartboot/feat
 
-⭐ 67 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 个人维护 · 中文 README
+⭐ 67 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
-**Java Web 服务开发框架，含 Cloud/Core/AI 模块**
+**Java Web 开发框架：注解式构建 Web 服务**
 
-基于 Java AIO（smart-socket）的 Web 服务开发框架，定位与 Vert.x、Spring Boot 类似。提供 Feat Core（网络通信、fastjson2）、Feat Cloud（注解式 Web 应用、mybatis、snakeyaml）与 Feat AI 模块（README 未列出其具体依赖与用法）。通过 Maven 引入依赖，以注解方式编写 Controller 启动应用。文档提及官方文档、示例项目与性能测试报告，Apache License 2.0 开源，并提供 Gitee 反馈渠道与企业许可方案入口。
+一个 Java Web 服务开发框架，自述风格介于 Vert.x 与 Spring Boot 之间。包含 Feat Core（基于 smart-socket 的 AIO 网络通信）、Feat Cloud（注解式 Controller、集成 mybatis 与 YAML 配置）和 Feat AI 模块。通过 Maven 依赖引入，提供 Hello World 示例、官方文档、示例项目与性能测试报告；为 AI 编码代理提供 Claude Code / Codex / Cursor 的规则文件及 llms.txt 机器可读文档入口。采用 Apache License 2.0，另提供企业许可方案。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 基于 Java AIO 的 smart-socket 运行时通信
-- Feat Cloud 支持注解式 Controller 开发
-- 包含 Feat AI 模块（README 未展开依赖细节）
-- Maven 依赖引入，Apache License 2.0
+- 提供 Feat Core / Feat Cloud / Feat AI 三个模块
+- 注解式 Controller 快速构建 Web 应用（Maven 引入）
+- 为 Claude Code / Codex / Cursor 提供 AI 编码代理规则文件
+- 提供 llms.txt 机器可读文档入口
 
 ## 适用场景
 
-- 用 Java 开发 Web 服务与 REST 应用
-- 在 Maven 项目中引入并快速启动注解式应用
-- 关注启动时间与内存占用的服务端场景
+- 用注解方式快速搭建 Java Web 服务
+- 替代传统 Java 框架开发低延迟后端服务
+- 让 AI 编码代理按 Feat 规则生成代码
 
 ## 场景标签
 
- · 领域:Web 开发框架
+ · 领域:软件开发框架
 
 ## 证据(README 行号)
 
+> L3: Somewhat like Vert.x, and somewhat like Spring Boot, Feat is a Java web service development framework.
 > L43:  Feat AI
+> L90: - **For AI coding agents**: Rules for Claude Code / Codex / Cursor, including the Spring habits that break Feat cod
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `15f2a1a391e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a4f575e8e0d8` · [字段定义](../../DATASET.md)*

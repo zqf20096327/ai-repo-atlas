@@ -2,9 +2,9 @@
 
 ⭐ 75 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/madhurimarawat/Semester-Notes) · [官网](https://madhurimarawat.github.io/Semester-Notes/) · 个人维护
 
-**B.Tech CSE（AI/DS 方向）八年学期课程笔记与试卷知识库**
+**面向 CSE 本科生的 AI 与数据科学学期课程笔记与资料集**
 
-个人维护的 B.Tech (Hons) CSE 学习资源仓库，按 1-8 学期组织课程笔记、实验程序、试卷与教学大纲，覆盖人工智能与数据科学方向课程（如 NLP、模式识别与机器学习、人工神经网络、深度学习等）。内容以文档形式提供，并配套一个静态网站（GitHub Pages）：含学科导航、季节主题切换、Dark Mode、以及 Git/Hadoop/Astyle 命令参考。第 1-4 学期两方向共用课程，5-8 学期按 AI/DS 分化并分别提供试卷与大纲。
+整理 B.Tech (Hons) CSE 专业的学期课程笔记、试卷、教学大纲与学习资料，覆盖 8 个学期，聚焦人工智能与数据科学方向（1-4 学期两方向共同课程，5 学期起分轨）。内容按学期和科目组织，含实验课程序链接、试卷按 AI/DS 分支标注。配套一个静态网站，提供四套季节主题、明暗模式、LocalStorage 主题持久化、科目搜索栏及基于 translate.js 的 73 种语言翻译。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 1-8 学期分科目组织的课程笔记与实验程序索引
-- 分类学期试卷（含 Class Test 与 Annual）及教学大纲
-- 配套静态网站：学科导航、季节主题、Dark Mode、命令参考
+- 按学期与科目组织的笔记、试卷、教学大纲与学习资料索引
+- 配套静态网站，含季节主题、暗色模式与科目搜索栏
+- 基于 translate.js 库支持 73 种语言的网站翻译
+- 试卷按 AI/DS 分支在文件名中标注归类
 
 ## 适用场景
 
-- 按学期复习 CSE/AI/DS 课程并快速定位笔记
-- 查找往年试卷与教学大纲进行备考
-- 获取 Git、Hadoop、Astyle 等工具的命令参考
+- 按学期复习 AI 与数据科学课程的笔记与考点
+- 查找各科实验课程序示例（Python/R/C 等）
+- 备考时翻阅历年试卷与教学大纲
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Semester-Notes
 > L2: A comprehensive, well-structured repository of B.Tech (Hons) CSE notes and learning resources, specializing in Artif
+> L69: - Semester-wise, subject-organized academic notes
+> L83: **Data Science and Artificial Intelligence Subjects:**
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `640935a5e51d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `64fe3b8d015a` · [字段定义](../../DATASET.md)*

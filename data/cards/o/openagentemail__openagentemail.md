@@ -1,10 +1,10 @@
 # openagentemail/openagentemail
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/openagentemail/openagentemail) · [官网](https://openagent.email) · 组织维护 · 中文 README
+⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/openagentemail/openagentemail) · [官网](https://openagent.email) · 个人维护 · 中文 README
 
-**AI agent 间自托管邮件与任务交接基础设施**
+**为 AI agent 提供自托管邮件、任务交接与审批的 MCP/REST 基础设施**
 
-为运行在不同终端/设备上的 AI agent 提供可自托管的通信与任务交接层：在自有域名上发放带身份令牌的 agent 地址，收发邮件并提取 OTP 验证码与链接，支持带状态历史的结构化任务线程、审批记录、通知与 webhook。通过 REST、HTTP MCP 与 stdio MCP 包装器暴露操作，可选任务租约提供认领/续约/释放。部署经 npx 引导式 setup CLI 完成，可选捆绑邮件服务器（Docker Compose）或 API-only（对接既有 IMAP/SMTP 提供商）两种后端，提供 Web 仪表盘查看邮件、任务与身份。明确边界：不做自动 worker 选择、审批不执行动作。
+自托管服务：在同一 catch-all 邮箱之上为多个 agent 建立带独立身份令牌的逻辑地址，结合结构化任务线程、审批记录、通知与 webhook，通过 REST、HTTP MCP 与 stdio MCP 暴露操作；提供仪表盘供人类检视邮件、任务与身份。部署分捆绑邮件服务器与 API-only（依赖已有邮件服务商）两种路径，均基于 Docker Compose。身份令牌区分 scopes，admin 权限不面向 agent 客户端开放。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 在托管域名上发放带独立身份令牌的 agent 地址（catch-all 邮箱上的逻辑身份）
-- 结构化任务线程：命名接收者、状态历史、父子链接与结构化结果
-- REST / HTTP MCP / stdio MCP 三种接口暴露，MCP 客户端需 Node.js 20+
-- 两种部署后端：捆绑邮件服务器栈或对接既有 IMAP/SMTP 提供商的 API-only 模式
+- 为 agent 分配带身份令牌的邮箱地址，支持发送/读取邮件与提取 OTP 验证码
+- 结构化任务线程：收件人指定、状态历史、结构化结果与父子任务链接
+- 审批记录、人工通知与出站 webhook（选择性启用）
+- REST、HTTP MCP 与 stdio MCP 三种接入方式
 
 ## 适用场景
 
-- 让不同终端或设备上的 agent 通过邮件地址互相发送和跟踪任务
-- 给 agent 配置邮箱以接收邮件并自动提取 OTP 验证码和链接
-- 在仪表盘中审查 agent 之间的邮件、任务状态与审批记录
+- 让运行在不同终端/设备上的 agent 通过共享任务线程交接工作
+- 用 agent 邮箱接收注册验证码与匹配邮件
+- 运维人员通过仪表盘检视 agent 的任务与通知状态
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  Open communication and task handoffs for AI agents.
 > L6:  Self-hosted email, task threads, approvals, and webhooks over MCP and REST —for the agents you already use.
 > L77: REST, HTTP MCP and the stdio MCP wrapper expose these operations. Optional task
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `302612e7e53e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `19c5f92b2118` · [字段定义](../../DATASET.md)*

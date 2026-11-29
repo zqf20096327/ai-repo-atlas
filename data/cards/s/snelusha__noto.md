@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/snelusha/noto) · [官网](https://noto.snelusha.dev) · 个人维护
 
-**开发者用：基于 Gemini 从暂存改动生成 commit 消息的 CLI 工具**
+**开发者 CLI：根据暂存改动生成 commit message**
 
-npm 全局安装的命令行工具，读取 Git 暂存区改动，调用 Google Generative API（Gemini 模型，默认 gemini-2.5-flash 可配置）生成 commit 消息，默认自动提交，也提供预览、复制到剪贴板、提交前行内编辑等模式。支持从提交历史生成或用自然语言描述生成项目级 commit 规范（.noto/commit-prompt.md），并提供 prev 命令取用上次生成的消息、amend 修改上次提交。使用前需配置 Google Generative API key（环境变量或 noto config key）。
+noto 是一个命令行工具，读取 git 暂存区的改动，调用 Gemini 生成上下文相关的 commit message，默认自动提交，也支持仅预览（--preview）、复制到剪贴板（--copy）以及在提交前交互式编辑。模型通过 Google Generative API key 配置（环境变量或内置 config 命令），可指定模型（--model / NOTO_MODEL / 配置文件）。支持通过 noto init 生成项目级 commit 规范文件，并可结合提交历史或风格描述生成。npm 全局安装，自带 upgrade 命令更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ npm 全局安装的命令行工具，读取 Git 暂存区改动，调用 Google 
 
 ## 能力要点
 
-- 基于暂存改动生成上下文相关的 commit 消息，默认自动提交
-- noto init 从提交历史或自然语言描述生成项目 commit 规范
-- 消息可预览（--preview）、复制（--copy）、提交前行内编辑
-- 模型可经 --model / NOTO_MODEL 环境变量 / 配置文件切换
+- 基于暂存改动生成 commit message 并默认自动提交
+- 支持预览、复制、提交前交互式编辑
+- noto init 可从提交历史或风格描述生成项目级 commit 规范
+- 模型/API key 多级配置：flag > 环境变量 > 配置文件 > 默认
 
 ## 适用场景
 
-- 我在终端一条命令生成并提交 commit 消息
-- 我按团队提交规范用历史记录生成 commit 模板约束生成结果
-- 我用 prev 命令复用或 amend 上次生成的提交消息
+- 不想手写 commit message 时按改动自动生成
+- 团队需要统一 commit 格式（如 ticket 前缀）的项目
+- 复用或修改上一次生成的 commit message（noto prev）
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1e93980c063b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `272657ea32dd` · [字段定义](../../DATASET.md)*

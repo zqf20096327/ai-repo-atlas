@@ -2,9 +2,9 @@
 
 ⭐ 67 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
 
-**自托管的多协议终端工作台，内置 AI 运维助手**
+**可自托管的运维终端工作台，带 AI 助手排查问题**
 
-NexTerm 是可自托管的服务器运维工作台，通过 SSH、WinRM 或设备 agent 连接主机，集成持久终端、SFTP 文件管理、Docker 容器、MySQL/PostgreSQL/Redis 数据库、端口转发与终端分享。AI 助手提供 20+ 工具在用户确认后执行命令与修复操作，兼容任意 OpenAI 接口并内置 DeepSeek、Kimi、GLM、Ollama 预设。桌面端覆盖 Windows/macOS/Linux，服务端通过脚本安装，支持多用户与 TOTP 认证。移动端为预览版，非正式支持平台。
+面向服务器运维的一体化终端工作台：提供持久终端、命令块与历史回放、分屏与布局模板、SFTP 远程文件、Docker、MySQL/PostgreSQL/Redis 管理、端口转发、主机监控、RDP/VNC 连接，以及从 Termius/PuTTY 等迁移导入主机。AI 部分为可选功能：AI 助手读取终端、文件与容器内容辅助排查，写操作需用户确认；用户可自行接入任意 OpenAI 兼容模型或经 Anthropic Messages API 接入 Claude。桌面端提供多平台安装包，服务端可自托管并支持多用户、双因素认证与审计日志。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ NexTerm 是可自托管的服务器运维工作台，通过 SSH、WinRM 或设�
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 20+ 工具的 AI 助手，执行前展示命令或 diff，支持按主机和路径授权
-- 持久终端在断网/重启后可从任意设备接管并补回输出
-- SFTP、Docker、MySQL/PostgreSQL/Redis、SOCKS5 转发与设备 agent 管理
-- 多用户、TOTP 双因素、端到端加密同步与审计日志的自托管服务端
+- AI 助手读取终端、文件和容器排查问题，写操作经用户确认
+- 支持接入任意 OpenAI 兼容模型与 Anthropic Messages API
+- 持久终端：断网或关闭 App 后继续运行并补回输出
+- 从 OpenSSH 配置、Termius、PuTTY、MobaXterm、Xshell、SecureCRT 导入主机
 
 ## 适用场景
 
-- 在一个窗口里管理多台服务器的终端、文件与数据库
-- 让 AI 助手在确认后代为排查和执行运维命令
-- 把终端会话分享给同事协作而不交出密码或私钥
+- 统一管理多台服务器的 SSH/WinRM 终端与凭据
+- 用 AI 助手在终端里辅助定位容器或日志问题
+- 自托管多用户环境，带双因素认证与审计日志
+- 从 Termius/PuTTY 等工具迁移主机配置
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ NexTerm 是可自托管的服务器运维工作台，通过 SSH、WinRM 或设�
 
 ## 证据(README 行号)
 
-> L22: NexTerm 把远程运维放进一个窗口：通过 SSH、WinRM 或设备 agent 连接主机，让 AI 助手在你确认后排查和修复问题，再处理文件、容器、数据库、设备监控和终端分享。图片使用示例数据，可在官网体验在线演示。
-> L26: - **🤖 会动手的 AI**：20+ 工具覆盖命令、文件、Docker 和终端输出；执行前展示命令或 diff，支持计划模式、按主机和路径授权、定时任务和长期记忆；兼容任意 OpenAI 接口，内置 DeepSeek、Kimi、
+> L19: - **AI 助手**：读取终端、文件和容器排查问题，写操作经你确认
+> L54: 3. （可选）在「设置 → 模型」接入任意 OpenAI 兼容模型，或通过 Anthropic Messages API 接入 Claude 模型。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `96fe0cb5258d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2b8952a34691` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # langchain-ai/langchain-litellm
 
-⭐ 62 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/langchain-ai/langchain-litellm) · [官网](https://docs.langchain.com/oss/python/integrations/providers/litellm) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/langchain-ai/langchain-litellm) · [官网](https://docs.langchain.com/oss/python/integrations/providers/litellm) · 个人维护
 
-**LangChain 与 LiteLLM 的模型调用集成包**
+**让 LangChain 通过 LiteLLM 调用多家模型提供商的集成包**
 
-由 langchain-ai 组织维护的 Python 包，将 LiteLLM 封装为 LangChain 的模型接口：LiteLLM 是一个统一调用 Anthropic、Azure、Huggingface、Replicate 等多家模型服务的库，本包使其可作为 LangChain 应用中的 ChatModel 使用。文档指向 LangChain 官方 Docs，遵循其发布与版本策略。README 较简短，未给出使用示例与安装命令细节。
+langchain-litellm 是 LangChain 官方生态中的集成包，为 LiteLLM 提供 LangChain 接口；LiteLLM 本身用于简化调用 Anthropic、Azure、Hugging Face、Replicate 等提供商。包以 PyPI 发行，MIT 许可，Python 实现，使用 uv 作为项目工具。文档（概念指南、教程与示例）指向 LangChain Docs，而非 README 内展开；项目接受功能、基础设施与文档形式的贡献，由 Akshay Dongare 创建并维护。README 未给出本地安装命令细节。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 将 LiteLLM 封装为 LangChain 集成类
-- 经由 LiteLLM 覆盖 Anthropic/Azure/Huggingface/Replicate 等多家服务
-- MIT 许可，发布于 PyPI
+- LangChain 与 LiteLLM 的官方集成包
+- 通过 LiteLLM 简化调用 Anthropic/Azure/Hugging Face/Replicate 等提供商
+- PyPI 发行，MIT 许可
 
 ## 适用场景
 
-- 在 LangChain 应用中通过统一接口调用多家模型服务商
-- 已使用 LiteLLM 的项目接入 LangChain 生态
+- 在 LangChain 应用中通过统一接口调用多家模型提供商
+- 为 LangChain 项目接入 LiteLLM 的多提供商路由
 
 ## 场景标签
 
@@ -51,4 +51,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8065a6bee9db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8688f3c8697b` · [字段定义](../../DATASET.md)*

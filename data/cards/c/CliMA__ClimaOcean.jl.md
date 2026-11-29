@@ -2,9 +2,9 @@
 
 ⭐ 66 · Julia · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/CliMA/ClimaOcean.jl) · [官网](https://clima.github.io/ClimaOceanDocumentation/stable/) · 组织维护
 
-**给气候研究者的区域到全球海洋与海冰耦合模拟框架**
+**面向海洋科研的全球海洋-海冰耦合模拟 Julia 库**
 
-基于 Julia 语言 Oceananigans 与 ClimaSeaIce 构建的海洋及海洋+海冰耦合模拟框架：核心抽象 OceanSeaIceModel 封装海洋模拟、海冰模拟与 prescribed 大气状态并指定三者间的通信方式；ocean_simulation 工具配置 TEOS-10 状态方程、CATKE 涡流闭合与 WENO 平流方案；另提供地形、温盐、海流与大气态数据集的处理工具。README 报告在 Nvidia H100 GPU 上约达每天墙钟时间 8 个模拟年。通用耦合框架正迁往 NumericalEarth.jl，本包将保留为聚焦海洋/海冰模拟的包。
+基于 Oceananigans 构建的 Julia 包，运行 OMIP-2 全球海洋-海冰耦合模拟，使用 NumericalEarth.jl 的海洋、海冰与耦合组件，由 JRA55-do 再分析数据驱动，在 eORCA 网格上支持 1 度、1/4 度与 1/12 度三种分辨率配置。各分辨率共享 CATKE 垂直混合、海冰模型与盐度恢复等设置；模拟输出表面场、三维场与全局积分，支持 checkpoint 续跑。配合 Makie/GeoMakie 提供 32 种与观测数据对比的图表，test 目录含配置与回归测试。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- OceanSeaIceModel 封装海洋、海冰与 prescribed 大气三方耦合
-- ocean_simulation 预配置 TEOS-10、CATKE 涡流闭合与 WENO 平流
-- 地形/温盐/海流/大气态数据集处理工具
-- 支持 GPU 运行，README 报告 H100 上约 8 模拟年/天
+- 三种分辨率（OneDegree/QuarterDegree/TwelfthDegree）的 OMIP-2 生产级配置
+- checkpoint 机制支持 run!(simulation; pickup = true) 断点续跑
+- 32 种模拟-观测对比图表（WOA、ECCO、HadISST、RAPID 等数据集）
+- 所有配置项通过 OMIPConfiguration 关键字参数可调
 
 ## 适用场景
 
-- 运行区域到全球尺度的真实海洋模拟
-- 构建海洋与海冰耦合的气候模拟实验
-- 复用 Oceananigans 特性做海洋模拟脚本开发
+- 运行 OMIP-2 全球海洋-海冰比较模拟实验
+- 将模拟结果与多种观测数据集绘制偏差对比图
+- 在不同分辨率网格上配置并重启长时程海洋模拟
 
 ## 场景标签
 
- · 领域:气候/海洋科学计算
+ · 领域:地球科学/海洋气候模拟
 
 ## 证据(README 行号)
 
-> L3:  🌎 A framework for realistic ocean-only and coupled ocean + sea-ice simulations driven by prescribed atmospheres and
-> L39: Our system for realistic modeling is anchored by `ClimaOcean.OceanSeaIceModel`, which encapsulates the ocean simula
+> L3: ClimaOcean runs the global ocean--sea ice simulations of the Ocean Model Intercomparison Project (OMIP-2) with the
+> L30: The simulation writes surface fields, three-dimensional fields and global integrals, and checkpoints from which
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b48e3b33db24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ab62746d3e82` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ipc-lab/kaira
 
-⭐ 63 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ipc-lab/kaira) · [官网](https://kaira.readthedocs.io/) · 组织维护
+⭐ 63 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/ipc-lab/kaira) · [官网](https://kaira.readthedocs.io/) · 组织维护 · 中文 README
 
-**给通信研究者的 PyTorch 通信系统仿真工具箱**
+**面向工程师与研究者的通信系统仿真 PyTorch 工具库**
 
-基于 PyTorch 的开源通信系统仿真工具箱，面向工程师与研究人员，提供设计、分析与优化通信场景的工具。支持深度学习类方法（如深度联合信源信道编码 DeepJSCC）与经典前向纠错码（LDPC、Polar、代数码）；模块化设计，可集成到既有 PyTorch 项目以加速新通信策略的原型开发。当前处于 beta 阶段，API 可能随反馈与研究需求变化。以 pip 安装，MIT 许可，并要求科研使用者按 BibTeX 格式引用。
+Kaira 是基于 PyTorch 的开源通信系统仿真工具库，面向工程师与研究者，用于设计、分析与优化通信场景。模块化设计可与现有 PyTorch 项目集成，支持快速原型开发。覆盖深度联合信源信道编码（DeepJSCC）等深度学习方法，以及 LDPC、Polar 和代数码等经典前向纠错编码。通过 PyPI 安装，README 声明当前处于 beta 阶段，API 可能随用户反馈与研究需求调整。提供 MIT 许可与引文元数据。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 支持 DeepJSCC 等深度学习通信方法与经典 LDPC/Polar/代数码纠错
-- 模块化设计，可集成到既有 PyTorch 项目
-- pip 安装，附文档（ReadTheDocs）与 CI 测试
+- 支持 DeepJSCC 等深度学习通信方法的快速原型开发
+- 提供 LDPC、Polar 与代数码等经典前向纠错编码实现
+- 模块化设计，可与现有 PyTorch 项目集成
+- 通过 PyPI（pip install pykaira）安装，附文档与引文元数据
 
 ## 适用场景
 
-- 研究与开发深度联合信源信道编码等新型通信技术
-- 对 LDPC、Polar 等纠错码进行仿真与原型验证
-- 在既有 PyTorch 工作流中快速搭建通信系统实验
+- 仿真和测试深度学习通信方案（如 DeepJSCC）
+- 在研究中使用 LDPC/Polar 等标准纠错编码
+- 在现有 PyTorch 项目中集成通信系统模块
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3: # Kaira - A PyTorch-based toolkit for simulating communication systems
 > L9: Kaira is built to accelerate your research. Its user-friendly, modular design allows for easy integration with exist
-> L30: Here's a simple example showing how to use Kaira's Bourtsoulatze2019 DeepJSCC model:
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f4ba722e6383` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2ebd7d6b56f5` · [字段定义](../../DATASET.md)*

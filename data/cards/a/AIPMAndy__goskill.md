@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/goskill) · [官网](https://github.com/AIPMAndy/goskill) · 个人维护 · 中文 README
 
-**面向 agent 长任务的目标驱动执行封装：达标或超时才停**
+**为 Claude Code/Codex 长任务提供目标驱动逐轮验收的执行 Skill**
 
-Python 轻量库，把一次性 Skill 调用封装为围绕目标持续推进的执行循环：开发者定义 goal、成功 criteria、max_hours/max_attempts，库负责执行-校验-重试，直到达标、超时或主动停止。提供 run() 与 run_with_result() 两种返回方式，内建 status 追踪尝试次数、运行时长、终态原因与 criteria 检查结果。定位为单机单进程的原型，不处理分布式调度、多节点编排与企业级队列。
+GoSkill 是一个轻量 Python 库/OpenClaw Skill，把任务从一次性调用改为持续执行循环：先定义 goal 与 criteria，再在 max_hours/max_attempts 约束下反复执行、检查、重试，直到达标、超时或手动停止。提供 run() 返回原始结果、run_with_result() 返回含 success/status/attempts/criteria_report 的结构化对象，并内建状态追踪。README 明确边界为单机单进程，不做分布式调度与持久化恢复，定位为执行模式原型。安装用 pip install -e .，作者为个人开发者并附带付费咨询服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Python 轻量库，把一次性 Skill 调用封装为围绕目标持续推进的
 
 ## 能力要点
 
-- goal + criteria + 超时/尝试上限的执行循环
-- run_with_result() 返回结构化结果（success/status/attempts/criteria_report）
-- 内建 status 状态追踪与终态原因记录
-- 提供装饰器与类两种使用方式及最小示例
+- goal + criteria + max_hours/max_attempts 的目标驱动执行循环
+- run_with_result() 返回结构化验收报告（success/status/attempts/criteria_report）
+- 内建 status 追踪尝试次数、运行时长与终态原因
+- 同时提供 Python 装饰器/类两种用法与 SKILL.md 的 OpenClaw Skill 版本
 
 ## 适用场景
 
-- 大规模重构等需要明确验收标准的自动化任务
-- 长时间分析或迭代型研究任务的持续推进
-- 把执行、校验、重试包装在一起的工作流
+- 让 Claude Code/Codex 跑大规模重构等长任务不中途停下
+- 给自动化流程加上明确的验收标准与重试
+- 包装需要执行+校验+重试循环的分析任务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L24: > **把任务从“一次性函数调用”变成“围绕目标持续推进，直到满足成功标准”。**
-> L159: - **一个面向 OpenClaw / Agent workflow 的实验性封装**
+> L17: **长任务执行 Skill：先定成功标准再逐轮验收，让 Claude Code/Codex 跑完长任务不半途而废｜Goal-driven long-running agent tasks**
+> L46: > **把任务从“一次性函数调用”变成“围绕目标持续推进，直到满足成功标准”。**
+> L181: - **一个面向 OpenClaw / Agent workflow 的实验性封装**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `72940c838073` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fd05df226287` · [字段定义](../../DATASET.md)*

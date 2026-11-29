@@ -2,17 +2,17 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/TseringYuu/anyviz) · [官网](https://anyviz.aiware.store) · 个人维护 · 中文 README
 
-**给 AI 编程工具的数据可视化规范与工作流库（34 种模板）**
+**为编码 agent 提供数据可视化技能与图表选型指导**
 
-以 SKILL.md 为入口的 AI 工作流库与独立美学库：为 AI 助手提供图表选择、色彩/字号分级、多图一致性与无障碍规则，按分析→美学→适配→一致性→无障碍五阶段流水线执行。规范以纯 JSON 定义，可被脚本直接引用；自动检测技术栈，在 Web（D3/ECharts/Mapbox/Three.js）、Python（Plotly/Matplotlib）、R（ggplot2）产出代码。一键安装脚本将 Skill 部署到 Codex、Cursor、Claude Code 等多种 Agent 目录，也可 npm 安装或 git clone 使用。
+AnyViz 以 AI 助手技能（skill）形式分发：用户提供数据、问题与受众，由 agent 判断是否需要图表，并按其指导完成图表类型选择、用项目内已有工具（如 D3/ECharts）绘制及解释选择，用户无需自行编写图表配置。安装方式为把 llms.txt 链接粘贴给助手，或 git clone 仓库后运行 install.sh；无需 Node.js 或 Python，安装后需重启 agent。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 34 种模板（20 图表+3 地图+8 图+3 三维），统一五段式规范结构
-- 五阶段工作流：分析→美学→适配→一致性→无障碍
-- 技术栈自适应：D3/ECharts/Mapbox/Three.js、Plotly/Matplotlib、ggplot2
-- 自然语言指令映射到美学参数（深色模式、学术风格等）
+- 以 llms.txt 链接方式安装到 AI 助手的技能
+- 支持 git clone 后经 install.sh 安装（macOS/Linux，含 Windows PowerShell 说明）
+- 无需 Node.js 或 Python 运行环境
+- 主题标签含 D3、ECharts 与色盲友好设计
 
 ## 适用场景
 
-- 让 AI 编程助手按专业规范生成报告图表或数据大屏
-- 项目内引用统一的美学规范保持多图视觉一致
-- 生成色盲友好的出版级学术图表
+- 让编码 agent 在项目里直接生成数据可视化图表
+- 为不同受众选择合适的图表类型而无需手写配置
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: > **anyviz** 是一个面向 AI 时代的数据可视化规范与工作流库。
-> L27: 把 anyviz 作为 AI 助手的可视化工作流上下文使用。AI 需要优先读取 `SKILL.md`，
-> L33: curl -fsSL https://raw.githubusercontent.com/TseringYuu/anyviz/main/install.sh | sh
+> L7: Give your agent the data, the question and the audience. Leave it to the agent to decide whether a chart would help.
+> L15: Paste this into your AI assistant:
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `22a041d2352d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `29022f9d26a5` · [字段定义](../../DATASET.md)*

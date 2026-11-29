@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/niazoys/PlatonicTransformers) · 组织维护
 
-**ICML 2026 论文代码：给 Transformer 加入柏拉图立体群等变注意力**
+**给科研人员提供具几何等变性的 Transformer 研究实现**
 
-Platonic Transformers 的研究代码：以柏拉图固体旋转群为参考帧，把逐点特征提升到有限旋转-反射群上并行做注意力（共享权重），通过 RoPE 实现平移等变、群上权重共享实现离散旋转等变，近似 SE(2)/E(2)/SE(3)/E(3) 等变；去掉 softmax 可得线性时间的动态群卷积。支持 CIFAR-10、ImageNet、QM9、OMol25、ScanObjectNN 基准，面向几何深度学习研究者。需要 Python 3.12+、PyTorch 2.3+，GPU 支持需 CUDA 12.1+，FlashAttention-2/3 为可选后端。
+ICML 2026 论文的配套研究代码，实现 Platonic Transformer：通过 frame-relative attention 在有限旋转-反射群上并行计算注意力，为标准 Transformer 引入近似 SE(2)/E(2)/SE(3)/E(3) 等变性，且不增加计算开销。支持 CIFAR-10、ImageNet、QM9、OMol25、ScanObjectNN 五类任务的训练，提供统一入口 meta_main.py、YAML 配置与 CLI 覆盖，可选 FlashAttention-2/3 后端，并包含 QM9 流匹配分子生成脚本。安装需 Python 3.12+、PyTorch 2.3+、CUDA 12.1+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Platonic Transformers 的研究代码：以柏拉图固体旋转群为参考帧�
 
 ## 能力要点
 
-- 基于柏拉图固体对称群的等变注意力，不改注意力机制、不增额外计算开销
-- 选择平凡群即退化为标准 Transformer
-- 去掉 softmax 得到线性时间内容感知群卷积
-- 覆盖 CIFAR-10/QM9/OMol25/ScanObjectNN 基准与力场训练（能量/力回归）
+- 基于柏拉图立体对称群的等变注意力（四面体12/八面体24/二十面体60阶）
+- 支持标量/向量特征的统一等变输入输出
+- 去掉 softmax 得到线性时间的动态群卷积变体
+- 可选 FlashAttention-2/3 图模式注意力后端
 
 ## 适用场景
 
-- 复现论文中图像分类、3D 识别与分子性质预测实验
-- 以 pip 包形式将等变注意力模块嵌入自己的 Transformer 代码
-- 做群等变架构对比研究（四面体/八面体/二十面体等群选择）
+- 在 CIFAR-10、ScanObjectNN、QM9、OMol25 上复现论文实验
+- 为分子性质预测和力场训练构建等变 Transformer
+- 在 3D 点云分类中引入旋转等变归纳偏置
+- 用流匹配采样生成 QM9 分子
 
 ## 场景标签
 
- · 领域:几何深度学习/分子建模
+ · 领域:科研/几何深度学习
 
 ## 证据(README 行号)
 
-> L16: **Platonic Transformers** provide a drop-in method to build geometric inductive biases into the standard Transforme
-> L21: - **Cross-domain applicability.** Competitive results across CIFAR-10 (images), ScanObjectNN (3D), QM9 & OMol25 (mo
-> L30: - 🧪 **OMol25 Force-Field Training** — Energy/force regression with element references, charge/spin conditioning, EM
+> L18: **Platonic Transformers** provide a drop-in method to build geometric inductive biases into the standard Transforme
+> L23: - **Cross-domain applicability.** Competitive results across CIFAR-10 (images), ScanObjectNN (3D), QM9 & OMol25 (mo
+> L142: |Dataset|Task|Description|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4423d9f6ffee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bc2ffaae131b` · [字段定义](../../DATASET.md)*

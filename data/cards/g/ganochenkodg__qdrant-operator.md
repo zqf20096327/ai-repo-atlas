@@ -2,9 +2,9 @@
 
 ⭐ 67 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ganochenkodg/qdrant-operator) · 个人维护
 
-**K8s 运维者：声明式部署与运维 Qdrant 向量数据库集群**
+**为开发者提供 Kubernetes 上 Qdrant 向量数据库集群的自动化运维**
 
-一个 Kubernetes operator，通过 QdrantCluster 与 QdrantCollection 两个 CRD 声明式管理 Qdrant 集群与集合：支持单/多节点集群创建与扩缩、读写/只读 API key 认证、客户端与节点间 TLS 加密、副本/分片/索引/量化配置、容斥与拓扑调度，以及即时与定时快照备份到 S3 兼容存储；operator 自身以集群模式运行并做 leader 选举。需 Kubernetes 1.26+，用 kubectl 安装 CRD 与 operator 后即可部署集群。项目声明仍在开发中，可能与新版本不兼容。
+一个管理 Qdrant 向量数据库的 Kubernetes operator，通过 QdrantCluster 和 QdrantCollection 两个 CRD 声明式创建单节点/多节点集群并扩缩容，管理集合的分片、副本、向量索引与量化配置，支持 API key 与 JWT RBAC 认证、TLS 加密、快照备份到 S3 兼容存储，以及基于 Lease 选主的高可用模式。运行要求 Kubernetes 1.26+，通过 kubectl 应用 CRD 与部署清单安装；README 声明项目仍在开发中，可能与 Qdrant 版本相关，且与 Qdrant 官方无隶属关系。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- QdrantCluster/QdrantCollection 两个 CRD 声明式管理集群与集合
-- API key 认证（读-写/只读）、TLS 双向加密、自动生成或自带证书
-- 即时与定时快照备份至任意 S3 兼容存储
-- operator 集群模式 leader 选举保证高可用
+- 通过 CRD 声明式创建、扩缩容单节点/多节点 Qdrant 集群
+- 支持 API key 与 JWT RBAC 认证及 TLS 加密
+- 集合级快照备份到 S3 兼容存储，支持定时快照
+- 基于 Lease 选主的高可用 operator 模式
 
 ## 适用场景
 
-- 在 Kubernetes 上声明式部署并扩缩 Qdrant 向量数据库集群
-- 为 RAG/相似度检索后端配置认证、TLS 与副本分片
-- 将向量库集合快照定时备份到 S3 兼容存储
+- 在 Kubernetes 集群中声明式部署和运维 Qdrant 向量数据库
+- 为 RAG 应用托管向量检索后端并自动管理集合
+- 需要对向量数据库做 TLS 加密、认证与 S3 快照备份的场景
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:云原生/向量数据库基础设施
 
 ## 证据(README 行号)
 
 > L3:  Kubernetes operator for the Qdrant Vector Database.
-> L17: The operator provides the following functionality:
-> L32: The operator includes two custom resources - `QdrantCluster` and `QdrantCollection`. Install the CRDs by running th
+> L19: - Creation of single-node and multi-node Qdrant clusters (tested up to Qdrant `v1.20.2`), cluster scaling.
+> L30: To run the operator you need Kubernetes version 1.26+.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `af6e55b9deca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `65e1fa3b3f8a` · [字段定义](../../DATASET.md)*

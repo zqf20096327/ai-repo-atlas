@@ -2,9 +2,9 @@
 
 ⭐ 85 · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/Venomalia/HDcube) · 个人维护
 
-**面向 GameCube/Wii 贴图的 ESRGAN 超分辨率模型集**
+**面向 GameCube/Wii 纹理放大修复的 ESRGAN 模型**
 
-一组基于 ESRGAN/Real-ESRGAN 架构训练的图像超分与修复模型，共 9 个版本（2x/4x 倍率，迭代 20 万至 60 万次），训练目标是 GameCube 与 Wii 游戏贴图，也可用于同时期 PS2、Xbox、PC 游戏贴图。可处理 Gamecube/Wii 硬件支持的全部图像格式，并能去除 CMPR 块压缩（DXT1/BC1）、调色板错误、8 位色深与 1 位 alpha 深度缩减等典型伪影。README 推荐通过 chaiNNer 图形化节点工具使用，并建议对 alpha 通道单独上采样以获得最佳质量。
+一个专为 GameCube 和 Wii 纹理放大与修复训练的 ESRGAN 模型集合，也可用于同期主机（如 PS2、Xbox）及 PC 游戏纹理。模型支持 GameCube/Wii 硬件支持的图像格式，可去除 CMPR 块压缩伪影、调色板错误、最多 8bit 色深与 1bit alpha 的色彩损失。README 提供多个版本（ESRGAN/Real-ESRGAN/DAT 架构、2x/4x 缩放），通过 Release 下载，推荐在 chaiNNer 图形节点工具中运行，并建议单独放大 alpha 通道以获得更好质量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 9 个 ESRGAN/Real-ESRGAN 系列模型，支持 2x/4x 上采样
-- 针对性去除 CMPR 块压缩、调色板错误、色深缩减等 GameCube/Wii 贴图伪影
-- 可处理 Gamecube/Wii 硬件支持的全部图像格式
-- 建议 alpha 通道单独上采样以获得最佳质量
+- 专门针对 GameCube/Wii 纹理训练的 ESRGAN 模型
+- 可去除 CMPR (DXT1/BC1) 压缩伪影与调色板错误
+- 提供 2x/4x 多版本模型（ESRGAN/Real-ESRGAN/DAT）
+- 推荐 chaiNNer 节点式图形界面运行
 
 ## 适用场景
 
-- 为 GameCube/Wii 游戏制作高清材质包
-- 修复同时期 PS2/Xbox/PC 游戏贴图的压缩伪影
-- 通过 chaiNNer 节点流程批量上采样贴图
+- 将 Dolphin 模拟器中 GameCube/Wii 游戏纹理高清化
+- 修复老游戏纹理的压缩伪影与色彩损失
+- 处理同期 PS2/Xbox/PC 游戏纹理的放大
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L2: This is an ESRGAN model trained specifically for upscaling and restoration of GameCube and Wii textures, but it can 
-> L29: |4|HDcube4Compact|400k|Real-ESRGAN Compact|2023-06-26|
+> L10: I recommend chaiNNer, which offers a graphical user interface and is based on a node system that can be used to sol
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `156b751ad4e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dd4c14cee0ce` · [字段定义](../../DATASET.md)*

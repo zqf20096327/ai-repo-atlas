@@ -2,9 +2,9 @@
 
 ⭐ 72 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/gomlx/onnx-gomlx) · 组织维护
 
-**将 ONNX 模型转换为 GoMLX 以便用 Go 推理与微调的库**
+**将 ONNX 模型转换为 GoMLX 的库，支持 Go 推理与微调**
 
-提供 ONNX 模型到 GoMLX 框架的转换：导入仅推理的 ONNX 模型后，可利用 GoMLX 的自动微分与训练循环进行微调，并将训练后的权重写回 ONNX 文件；也可直接在 Go 中运行 ONNX 模型而无需引入 ONNX Runtime 或 Python，代价是依赖 XLA/PJRT 后端。支持动态形状后端（go、onnx:cpu），XLA PJRT 后端则将输入填充为固定维度。限制：并非所有 ONNX 算子均已转换，README 称已有约 20 个模型可用。
+ONNX-GoMLX 将 .onnx 模型转换为 GoMLX（Go 的加速机器学习框架），主要用途有两类：一是将仅推理的 ONNX 模型导入 GoMLX，利用其自动微分与训练循环做微调，并可导出回 ONNX 格式；二是在 Go 中直接运行 ONNX 文件而无需引入 ONNX Runtime 或 Python。支持通过 GoMLX 扩展模型的前后处理（图像变换、归一化、模型组合、集成等）。README 说明并非所有 ONNX 算子都已转换，遇到缺失算子需提 issue；未来计划包括为 GoMLX 创建 ONNX 后端。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ONNX→GoMLX 转换，支持导入权重并用 GoMLX 训练循环微调
-- 微调后可将变量值写回 ONNX 模型保存（ScopeToONNX）
-- 支持动态形状后端（GOMLX_BACKEND=go / onnx:cpu），可变 batch 与序列长度免重编译图
-- 可在 GoMLX 中扩展模型的前/后处理（图像变换、归一化、组合模型、集成）
+- ONNX 模型与 GoMLX 双向转换：导入推理、微调后可导回 ONNX
+- Go 推理无需 ONNX Runtime 或 Python（后端为 XLA/PJRT）
+- 支持动态形状执行（exec.WithDynamicAxes），后端如 GOMLX_BACKEND=go / onnx:cpu
+- 提供示例模型 all-MiniLM-L6-v2 与开发/演示 notebook
 
 ## 适用场景
 
-- 在纯 Go 环境中运行 ONNX 模型，避免引入 ONNX Runtime 或 Python
-- 导入 ONNX 模型到 GoMLX 做微调并导出回 ONNX 权重
-- 为 ONNX 模型附加自定义前后处理或构建模型集成
+- 在 Go 服务中直接加载并运行 ONNX 模型推理
+- 用 GoMLX 的自动微分对 ONNX 模型做微调
+- 组合或扩展已有 ONNX 模型并加入自定义前后处理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: ONNX-GoMLX converts ONNX models (`.onnx` suffix) to
-> L16: 1. **Fine-tuning**: import an inference-only ONNX model to GoMLX and use its auto-differentiation and training loop
-> L19: 2. **Inference**: use an ONNX file using Go and not having to include ONNX Runtime (or Python)
+> L12: ONNX-GoMLX converts ONNX models (`.onnx` suffix) to
+> L21: 1. **Fine-tuning**: import an inference-only ONNX model to GoMLX and use its auto-differentiation and training loop
+> L24: 2. **Inference**: use an ONNX file using Go and not having to include ONNX Runtime (or Python)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b0c39d569bcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2d49868cb78c` · [字段定义](../../DATASET.md)*

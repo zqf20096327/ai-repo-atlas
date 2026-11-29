@@ -1,10 +1,10 @@
 # Zcode-CE/Zcode-CE
 
-⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Zcode-CE/Zcode-CE) · 组织维护 · 中文 README
+⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Zcode-CE/Zcode-CE) · 中文 README
 
-**AI 编程工作台 ZCode 的开源社区版：桌面/Web/终端三种形态**
+**AI 编程工作台 ZCode 的开源社区版，含桌面/Web/终端 Agent**
 
-基于 zai-org/ZCode（Apache-2.0）构建的社区维护版本，含 Electron 桌面应用、浏览器面板与终端 Agent CLI。与官方版的差异包括：移除遥测、Office 文档与 Computer Use 改用 MIT 开源实现、无头服务器模式（默认仅监听回环、非回环须带令牌）、危险命令精细授权。模型访问与计费仍由 Z.ai/智谱官方服务提供，本项目不代理不转售。已知限制：Linux 桌面自动化实验性、Windows 构建未签名、macOS 无自动更新、CLI/Web 发行包仅支持 Linux-x64（glibc）。
+基于 zai-org/ZCode（Apache-2.0）逐特性移植的社区维护版本，提供 Electron 桌面应用、无头服务器+浏览器面板（含手机窄屏）与终端 Agent CLI 三种入口。与官方发行版差异集中在：移除遥测、Office 文档与 Computer Use 换用 MIT 开源实现、工具权限精细化管控（危险命令授权粒度可控）。支持远程工作区（SSH/Docker/WSL），官方未随源码分发的能力部分已补齐（如 PDF 制作）。CLI/Web 发行包目前支持 Linux-x64（glibc）。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 桌面应用、浏览器面板、终端 Agent 三种使用形态
-- 无遥测，Office 文档与 Computer Use 改为 MIT 开源实现
-- 无头服务器 + 浏览器面板模式，支持手机窄屏操作
-- 危险命令不生成宽泛持久授权，授权范围三种粒度明示
+- 桌面应用、浏览器界面（含手机窄屏）、终端 Agent CLI 三种入口
+- 无遥测设计，工具权限按资源/单个工具精细启停
+- 远程工作区支持 SSH / Docker / WSL，远端需 POSIX shell
+- Office/PDF 文档能力由随包 Node 载荷实现，零外部依赖
 
 ## 适用场景
 
-- 在桌面、浏览器或终端中使用 AI 编程工作台
-- 在无桌面环境的服务器上自托管工作台并用浏览器远程操作
-- 需要无遥测、权限可控的 AI 编程环境
+- 在自托管环境下使用 AI 编程工作台且不想有后台遥测
+- 在无桌面环境的服务器上通过浏览器（含手机）操作工作台
+- 通过 SSH/Docker 远程工作区管理开发任务
+- 参与社区建设并改进官方未开源的部分能力
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: ZCode-CE 是 AI 编程工作台 **ZCode 的开源社区版**，提供桌面应用、浏览器界面和终端 Agent。本仓库包含客户端、后端服务、共享 UI，以及 Agent CLI 与运行时源码。
-> L15: ZCode-CE 基于 zai-org/ZCode（Apache-2.0）构建，面向希望**完全掌控自己开发环境**的用户。**欢迎社区成员参与建设** —— 无论是功能开发、问题反馈还是文档改进。
-> L237: 模型访问、套餐与计费由 Z.ai / 智谱 提供，本项目不代理、不转售。
+> L15: 我们基于 zai-org/ZCode（Apache-2.0）构建，面向希望**完全掌控自己开发环境**的用户，**欢迎社区成员参与建设** —— 功能开发、问题反馈、文档改进都算。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `40518c086720` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ae65c9a2ffc7` · [字段定义](../../DATASET.md)*

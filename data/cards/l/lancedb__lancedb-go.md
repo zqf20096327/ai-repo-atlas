@@ -2,9 +2,9 @@
 
 ⭐ 62 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/lancedb/lancedb-go) · 组织维护
 
-**LanceDB 的 Go SDK：预编译原生库三步接入向量数据库**
+**LanceDB 的纯 Go SDK：让 Go 开发者操作 LanceDB 向量数据库**
 
-为 LanceDB 向量数据库提供的官方 Go 语言绑定，通过预编译的原生二进制库（Rust 编译产物）消除本地构建依赖：用户先用脚本下载平台对应的原生库与 C 头文件，再 go get 模块并设置 CGO 环境变量即可编译使用。支持 macOS/Linux/Windows 多平台。功能覆盖 CRUD、向量与混合检索、IVF/HNSW 等索引管理、批量写入、S3/MinIO/Azure/GCS 存储配置、RRF 重排与优化操作，examples 目录提供 13 组示例。
+LanceDB 的 Go 语言 SDK，运行时加载已发布的 lancedb-c 共享库，消费者无需 Rust 工具链、C 编译器或 CGO 构建。原生库以编译期伴随模块形式分发，首次 Connect 校验并解压到用户缓存，运行期不联网下载，离线可用。提供向量查询、全文检索、merge insert、schema evolution、time travel、索引管理等接口，查询结果以 Apache Arrow Go v17 类型返回，支持 S3/DynamoDB 云存储选项与 SQL 谓词方言。要求 Go 1.21+ 与 glibc 2.35+，不支持 Intel macOS。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 预编译原生二进制，无需安装 Rust 或其他构建工具
-- 支持向量搜索、混合检索（向量+FTS+RRF 融合）
-- 向量索引 IVF-PQ/IVF-Flat/HNSW-PQ/HNSW-SQ 与标量/全文索引
-- 本地、S3、MinIO、Azure Blob、GCS 多种存储后端
+- 运行时加载预编译 lancedb-c 库，无需 Rust 工具链与 CGO
+- 原生库以 Go 模块分发，go get 后可完全离线运行
+- 向量查询、全文检索、merge insert、time travel、schema evolution 等接口
+- 支持 S3 及 s3+ddb 云存储选项与 SQL 谓词方言
 
 ## 适用场景
 
-- Go 项目中接入 LanceDB 做向量相似度检索
-- 构建带元数据过滤与混合检索的检索系统
-- 跨平台分发无需 Rust 工具链的 Go 应用
+- 在 Go 服务中读写 LanceDB 向量数据库
+- 构建向量与全文混合检索应用
+- 通过 S3/DynamoDB 后端管理云端数据集
 
 ## 场景标签
 
@@ -37,8 +37,10 @@
 
 ## 证据(README 行号)
 
-> L3: A Go library for LanceDB with **pre-built native binaries**.
-> L89: 2. **Vector Search** - Vector similarity search
+> L3: Pure Go bindings for LanceDB. The SDK
+> L4: loads the published `lancedb-c` shared library at runtime, so consumers need no
+> L88: `contracts.ITableVectorQuery` provides `VectorQuery`, and
+> L93: See docs/api-guide.md for complete programs covering
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `7cd4e7b0da68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7775386a430a` · [字段定义](../../DATASET.md)*

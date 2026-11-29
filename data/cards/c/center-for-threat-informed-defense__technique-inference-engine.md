@@ -2,9 +2,9 @@
 
 ⭐ 75 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/center-for-threat-informed-defense/technique-inference-engine) · [官网](https://ctid.io/tie) · 组织维护
 
-**由已观测 ATT&CK 技术预测对手后续技术的 ML 模型**
+**从已观测战术预测 ATT&CK 技术的 ML 模型**
 
-MITRE 威胁知情防御中心（CTID）维护的机器学习引擎：从已观测的 MITRE ATT&CK 技术推断对手可能使用的关联技术，帮助防御者预判对手下一步行动。附带同类中规模较大的公开数据集，将 CTI 报告与 ATT&CK 技术关联，含 6,236 份 CTI 报告的 43,899 条技术观测，覆盖 ATT&CK Enterprise v15.0 的 96%。面向网络安全防御人员与机器学习工程师，可通过官网在浏览器中运行，或用官方 Python Notebook 在本地训练自定义模型；亦接受社区贡献 CTI 数据扩充数据集。以 Apache-2.0 许可开源。
+MITRE 中心维护的机器学习模型：输入先前观测到的 ATT&CK 技术序列，预测对手可能关联的后续技术，帮助网络防御者补全对手行为画像。附带 5 万余条技术观测、覆盖 Enterprise v20.1 达 89% 的公开 CTI 数据集，并提供可在浏览器运行的网站、本地运行与训练自定义模型的 Python Notebook。使用需具备机器学习工程背景以自行训练或修改模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MITRE 威胁知情防御中心（CTID）维护的机器学习引擎：从已观�
 
 ## 能力要点
 
-- 从已观测 ATT&CK 技术预测关联技术
-- 43,899 条技术观测 / 6,236 份 CTI 报告的数据集
-- 覆盖 ATT&CK Enterprise v15.0 的 96%
-- 提供浏览器运行入口与可本地训练的 Python Notebook
+- 从已观测技术预测关联 ATT&CK 技术
+- 50,633 条技术观测 / 6,269 份 CTI 报告的数据集
+- 覆盖 ATT&CK Enterprise v20.1 达 89%
+- 提供 Python Notebook 供本地训练自定义模型
 
 ## 适用场景
 
-- 基于已观测的入侵技术预判对手后续行动
-- 用自有 CTI 数据训练自定义推断模型
-- 获取 CTI 报告与 ATT&CK 技术关联的公开数据集
+- 根据已观测的对手战术预测其下一步技术
+- 在自有 CTI 数据上训练定制推理模型
+- 为威胁情报报告补充 ATT&CK 技术标注
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ MITRE 威胁知情防御中心（CTID）维护的机器学习引擎：从已观�
 
 > L5: The Technique Inference Engine (TIE) allows cyber defenders to forecast an adversary's
 > L6: next steps by predicting associated MITRE ATT&CK>)
-> L7: techniques from previously observed techniques. TIE enables defenders to build a
+> L31: |Technique Inference Engine (Python Notebook)|Run TIE locally and modify the code or training data to build custom 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a3f0c0fce815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0d70d53be3df` · [字段定义](../../DATASET.md)*

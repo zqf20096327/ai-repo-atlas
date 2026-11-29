@@ -1,10 +1,10 @@
 # yatuk/multi-model-orchestra
 
-⭐ 63 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yatuk/multi-model-orchestra) · 个人维护
+⭐ 63 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yatuk/multi-model-orchestra) · 个人维护 · 中文 README
 
-**多模型编码任务路由技能：贵模型指挥、廉价模型干活**
+**为 Claude Code 用户提供多模型分工路由的 agent 技能集**
 
-一组面向 Claude Code（或任何读取 SKILL.md 的 agent）的技能集，将编码工作分派给 Claude Opus/Sonnet/Haiku、GPT、Kimi 与 DeepSeek：主 agent 规划、撰写任务简报并复核，其他模型执行。核心机制包括按难度将任务路由到能通过检查的最便宜档位、统一 runner（硬状态码与超时）、仅在 git worktree 中写入、对判断类问题召集盲评 council，以及车道基准测试。依赖 bash、git、timeout 与 Python 3，Windows 需 Git Bash。
+一组以 SKILL.md 形式安装到 Claude Code（或其他读取 SKILL.md 的环境）的技能：由一个主编排模型规划、撰写任务简报并审查，把编码工作分发给 Claude、GPT、Kimi、DeepSeek 等 32 条模型通道（agent CLI 或 API）。核心机制包括按难度与校验结果逐级路由、所有写入仅限 git worktree、硬性状态码与超时、以及盲评 council。安装需 bash、git、timeout 与 Python 3，Windows 用 Git Bash；MIT 许可。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按难度路由：车道只有未通过检查才升档，而非凭直觉
-- 统一 runner mmo-run：每个调用带硬状态码与超时，写入仅限 git worktree
-- 盲评 council 处理判断类问题， conductor 自行跑检查并读完整 diff
-- 附车道基准与 A/B 成本对比（约 40% 成本降低，单次运行）
+- 32 条模型通道，统一 runner（mmo-run）带硬性状态码与超时
+- 写入仅发生在含当前分支的 git worktree，不触碰主 checkout
+- mmo-check 由编排模型读取完整 diff 做检查，盲评 council 处理判断类决策
+- mmo-preflight 不调用模型，仅探测本机可用通道
 
 ## 适用场景
 
-- 让廉价模型执行编码任务并由贵模型复核，控制 API 开销
-- 在合并前请 GPT 对迁移方案给第二意见
-- otomode 模式下数小时无人值守批量执行任务并以测试把关
+- 把修 bug、迁移、批量标注等任务分给更便宜的模型并经校验后采纳
+- 合并前让 GPT 对方案给出第二意见
+- 通过 otomode 在无人值守下连续执行带检查的任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `模型评测` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: Skills for Claude Code (or anything that reads <code>SKILL.md</code> files) that hand work to Claude Opus, Sonnet an
-> L29:  <code>mmo-run</code> is the one runner for every provider, with hard status codes and a timeout on every call. Wri
-> L23:  Each job goes to the cheapest tier that can pass its check, by difficulty. A lane moves up only after it fails the
+> L22: Skills for Claude Code (or anything that reads <code>SKILL.md</code> files) that hand work to Claude Opus, Sonnet a
+> L26:  32 lanes: agent CLIs and APIs
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `3b6f991d0945` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4d6b64e4896a` · [字段定义](../../DATASET.md)*
