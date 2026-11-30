@@ -1,6 +1,6 @@
 # darkbricklayeratrium/ai--manus
 
-⭐ 166 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/darkbricklayeratrium/ai--manus) · 个人维护
+⭐ 40 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/darkbricklayeratrium/ai--manus) · 个人维护
 
 **自主 AI Agent：代用户执行代码与操控浏览器完成任务**
 
@@ -45,12 +45,12 @@ README 描述 Manus 为自主 AI 代理，可在最少监督下编写并执行�
 ```mermaid
 xychart-beta
     title "darkbricklayeratrium/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 63 --> 287
-    line [81, 269, 166, 166]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 18 --> 291
+    line [81, 269, 166, 40]
 ```
 
-2026-11-13 81 → 2026-11-29 166（+85）
+2026-11-13 81 → 2026-11-30 40（-41）
 
 
 ---

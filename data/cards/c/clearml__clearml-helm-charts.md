@@ -46,12 +46,12 @@ ClearML 官方提供的 Helm chart 仓库，用于在 Kubernetes 集群上部署
 ```mermaid
 xychart-beta
     title "clearml/clearml-helm-charts 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-10-26 50 → 2026-11-29 50（+0）
+2026-10-27 50 → 2026-11-30 50（+0）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "cy-Yin/UCBerkeley-CS189-Sp24-Machine-Learning 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    title "cy-Yin/UCBerkeley-CS189-Sp24-Machine-Learning 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-29", "2026-11-30"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43]
+    line [41, 42, 43, 43]
 ```
 
-2026-10-27 41 → 2026-11-29 43（+2）
+2026-10-28 41 → 2026-11-30 43（+2）
 
 
 ---

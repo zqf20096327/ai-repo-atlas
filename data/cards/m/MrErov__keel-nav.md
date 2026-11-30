@@ -41,6 +41,18 @@ keel-nav 是一套以纯 Markdown 交付的软件工程方法论，包含 5 个�
 > L34: Five phases. Each phase is a single meta-skill in pure Markdown. **Human commands, AI executes within bounds.**
 > L72: 2. **Truly agnostic.** Pure Markdown. No SDK, no proprietary YAML, no lock-in.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrErov/keel-nav 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b9f1f520bdc3` · [字段定义](../../DATASET.md)*

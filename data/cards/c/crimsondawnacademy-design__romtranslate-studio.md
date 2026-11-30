@@ -1,6 +1,6 @@
 # crimsondawnacademy-design/romtranslate-studio
 
-⭐ 45 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/crimsondawnacademy-design/romtranslate-studio) · [官网](https://romtranslate-studio.pages.dev) · 个人维护
+⭐ 46 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/crimsondawnacademy-design/romtranslate-studio) · [官网](https://romtranslate-studio.pages.dev) · 个人维护
 
 **本地 AI 翻译复古游戏 ROM 并导出 IPS/BPS 补丁的桌面工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "crimsondawnacademy-design/romtranslate-studio 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 12 --> 48
-    line [16, 17, 18, 15, 41, 43, 44, 45, 45]
+    title "crimsondawnacademy-design/romtranslate-studio 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 12 --> 49
+    line [17, 18, 15, 41, 43, 44, 45, 46]
 ```
 
-2026-10-27 16 → 2026-11-29 45（+29）
+2026-10-28 17 → 2026-11-30 46（+29）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sekolah76/tokenharbor-farmer
 
-⭐ 10 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Sekolah76/tokenharbor-farmer) · [官网](https://github.com/Sekolah76/tokenharbor-farmer) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Sekolah76/tokenharbor-farmer) · [官网](https://github.com/Sekolah76/tokenharbor-farmer) · 个人维护
 
 **批量注册 TokenHarbor 账号生成 API key 并注入 9Router 的 CLI 工具**
 
@@ -40,6 +40,18 @@ Python CLI 工具，自动化完成：通过 Next.js Server Action 批量注册 
 > L5: Tool CLI untuk membuat akun TokenHarbor secara massal/otomatis:
 > L11: 6. **Inject ke 9Router** — conn baru GABUNG ke node existing (tidak hapus key lama)
 > L49: |Python 3.10+|`pip install requests pysocks`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sekolah76/tokenharbor-farmer 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-11-29 10 → 2026-11-30 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pevyhlas/product-kit
 
-⭐ 4 · Shell · MIT · 推送 2026-11-28 · [GitHub](https://github.com/pevyhlas/product-kit) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/pevyhlas/product-kit) · 个人维护
 
 **给开发团队的单一产品规格：让编码 Agent 随代码同步维护**
 
@@ -45,12 +45,12 @@ Product-Kit 是一个以 git 子模块形式安装到仓库中的规格管理工
 ```mermaid
 xychart-beta
     title "pevyhlas/product-kit 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 2 --> 5
     line [4, 3, 4, 4]
 ```
 
-2026-10-27 4 → 2026-11-29 4（+0）
+2026-10-28 4 → 2026-11-30 4（+0）
 
 
 ---

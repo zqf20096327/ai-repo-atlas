@@ -42,6 +42,18 @@
 > L29: |**CutWord · 剪字（本项目）**|直接调用 Apple Silicon 系统内置神经网络语音引擎与硬件编解码，**整个 App 仅 2.2 MB**，双击即用、断网可跑、永久免费开源|
 > L51: > **系统要求**：Apple Silicon Mac（M1 / M2 / M3 / M4 / M5），系统版本 **macOS 14 (Sonoma) / 15 (Sequoia) / 26+ 全兼容**（`macOS 26+
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wang-builds/cutword 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-29 6 → 2026-11-30 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `eaa22e702a24` · [字段定义](../../DATASET.md)*

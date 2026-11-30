@@ -1,6 +1,6 @@
 # rezaulhreza/jarvis
 
-⭐ 28 · Python · 推送 2026-11-28 · [GitHub](https://github.com/rezaulhreza/jarvis) · 个人维护
+⭐ 28 · Python · 推送 2026-11-29 · [GitHub](https://github.com/rezaulhreza/jarvis) · 个人维护
 
 **本地优先的个人 AI 助手，基于 Ollama 运行本地模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rezaulhreza/jarvis 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-22", "2026-11-29"]
+    title "rezaulhreza/jarvis 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-22", "2026-11-29", "2026-11-30"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28]
+    line [26, 27, 28, 28]
 ```
 
-2026-11-02 26 → 2026-11-29 28（+2）
+2026-11-02 26 → 2026-11-30 28（+2）
 
 
 ---

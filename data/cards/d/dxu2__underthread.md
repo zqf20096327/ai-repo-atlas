@@ -40,6 +40,18 @@
 > L17: **What it is.** Underthread is an open-source, local-first AI agent team for Claude Code: a dashboard plus a small 
 > L67: |Claude Code, signed in to a paid Claude plan|Every teammate is a Claude Code subagent, and the work uses your plan
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dxu2/underthread 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a667f6d10ee7` · [字段定义](../../DATASET.md)*

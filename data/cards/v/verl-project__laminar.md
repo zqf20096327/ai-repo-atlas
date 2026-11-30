@@ -1,6 +1,6 @@
 # verl-project/laminar
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/verl-project/laminar) · [官网](https://doi.org/10.1145/3767295.3803580) · 组织维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/verl-project/laminar) · [官网](https://doi.org/10.1145/3767295.3803580) · 组织维护
 
 **面向 LLM 与长程 agent 的可扩展 RL 后训练框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "verl-project/laminar 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 7 --> 80
-    line [13, 51, 64, 72, 74]
+    title "verl-project/laminar 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 81
+    line [13, 51, 64, 72, 74, 75]
 ```
 
-2026-11-25 13 → 2026-11-29 74（+61）
+2026-11-25 13 → 2026-11-30 75（+62）
 
 
 ---

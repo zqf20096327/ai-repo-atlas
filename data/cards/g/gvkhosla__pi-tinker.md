@@ -45,12 +45,12 @@ Pi 编辑器的扩展包（pi-package），封装 Tinker 与 Tinker Cookbook 的
 ```mermaid
 xychart-beta
     title "gvkhosla/pi-tinker 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bsquang/naotab
 
-⭐ 42 · JavaScript · MIT · 推送 2026-04-11 · [GitHub](https://github.com/bsquang/naotab) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · MIT · 推送 2026-04-11 · [GitHub](https://github.com/bsquang/naotab) · 个人维护 · 中文 README
 
 **把浏览器标签页转为本地个人知识库的 Chrome 扩展**
 
@@ -45,13 +45,13 @@ Chrome 扩展（Manifest V3），将标签页保存为带摘要、理由和标�
 
 ```mermaid
 xychart-beta
-    title "bsquang/naotab 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "bsquang/naotab 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 41 --> 44
-    line [43, 42]
+    line [43, 42, 43]
 ```
 
-2026-10-27 43 → 2026-11-29 42（-1）
+2026-10-28 43 → 2026-11-30 43（+0）
 
 
 ---

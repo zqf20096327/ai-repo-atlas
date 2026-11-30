@@ -1,6 +1,6 @@
 # HiveForensics-AI/knolo-core
 
-⭐ 150 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/HiveForensics-AI/knolo-core) · [官网](https://knolo.org) · 组织维护
+⭐ 150 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/HiveForensics-AI/knolo-core) · [官网](https://knolo.org) · 组织维护
 
 **让 AI agent 之间打包、验证并共享知识的框架**
 
@@ -45,13 +45,13 @@ Knolo 提供可移植的 Knowledge Image 容器：将源、分块、声明、元
 
 ```mermaid
 xychart-beta
-    title "HiveForensics-AI/knolo-core 星数(近 10 点)"
-    x-axis ["2026-11-11", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    title "HiveForensics-AI/knolo-core 星数(近 11 点)"
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 37 --> 163
-    line [66, 108, 109, 51, 47, 151, 153, 151, 152, 150]
+    line [66, 108, 109, 51, 47, 151, 153, 151, 152, 150, 150]
 ```
 
-2026-11-11 66 → 2026-11-29 150（+84）
+2026-11-11 66 → 2026-11-30 150（+84）
 
 
 ---

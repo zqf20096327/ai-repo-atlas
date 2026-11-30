@@ -46,12 +46,12 @@ Cogitator 是运行在自有基础设施上的 TypeScript LLM Agent 运行时，
 ```mermaid
 xychart-beta
     title "cogitator-ai/Cogitator-AI 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-28", "2026-11-30"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-10-27 43 → 2026-11-29 44（+1）
+2026-10-28 43 → 2026-11-30 44（+1）
 
 
 ---

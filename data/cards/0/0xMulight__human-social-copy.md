@@ -1,6 +1,6 @@
 # 0xMulight/human-social-copy
 
-⭐ 58 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/0xMulight/human-social-copy) · 个人维护 · 中文 README
+⭐ 59 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/0xMulight/human-social-copy) · 个人维护 · 中文 README
 
 **让 AI Agent 写出真人风格中文社交文案的规则库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xMulight/human-social-copy 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 18 --> 79
-    line [23, 73, 74, 58, 58]
+    line [23, 73, 74, 58, 59]
 ```
 
-2026-10-27 23 → 2026-11-29 58（+35）
+2026-10-28 23 → 2026-11-30 59（+36）
 
 
 ---

@@ -1,6 +1,6 @@
 # Miragon/design-iq
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Miragon/design-iq) · [官网](https://design.miragon.ai) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Miragon/design-iq) · [官网](https://design.miragon.ai) · 组织维护
 
 **给团队提供基于 Git 的实时协作建模工作区，AI 经 MCP 参与编辑**
 
@@ -41,6 +41,18 @@ designIQ 是一个 Git-native 协作建模平台：BPMN、DMN、Wardley Maps、T
 > L7: designIQ is a Git-native workspace where teams model their business and their architecture
 > L13: where engineering already works. AI assistants join through MCP: they read the same live
 > L43: - **AI joins in**: agents read, check and edit the live models of every notation through
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Miragon/design-iq 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
 
 
 ---

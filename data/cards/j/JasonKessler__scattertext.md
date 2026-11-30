@@ -1,6 +1,6 @@
 # JasonKessler/scattertext
 
-⭐ 2,350 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/JasonKessler/scattertext) · 个人维护
+⭐ 2,351 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/JasonKessler/scattertext) · 个人维护
 
 **对比不同类别文档用词差异并生成交互式散点图的 Python NLP 库**
 
@@ -46,13 +46,13 @@ Scattertext 是一个 Python 文本分析库：读取 Pandas 数据框中的文�
 
 ```mermaid
 xychart-beta
-    title "JasonKessler/scattertext 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29"]
+    title "JasonKessler/scattertext 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30"]
     y-axis "stars" 2344 --> 2352
-    line [2345, 2346, 2348, 2345, 2350, 2351, 2350, 2350]
+    line [2346, 2348, 2345, 2350, 2351, 2350, 2351]
 ```
 
-2026-10-27 2,345 → 2026-11-29 2,350（+5）
+2026-10-28 2,346 → 2026-11-30 2,351（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # DDNdles/USTC-Question-Bank
 
-⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/DDNdles/USTC-Question-Bank) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/DDNdles/USTC-Question-Bank) · 个人维护 · 中文 README
 
 **面向 USTC 本科课程的结构化题库：题干、解析、知识点树与可信分级**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DDNdles/USTC-Question-Bank 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 14
     line [3, 12, 13, 13]
 ```
 
-2026-11-25 3 → 2026-11-29 13（+10）
+2026-11-25 3 → 2026-11-30 13（+10）
 
 
 ---

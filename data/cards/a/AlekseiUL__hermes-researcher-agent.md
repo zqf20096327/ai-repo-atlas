@@ -1,6 +1,6 @@
 # AlekseiUL/hermes-researcher-agent
 
-⭐ 72 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AlekseiUL/hermes-researcher-agent) · [官网](https://t.me/Sprut_AI) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AlekseiUL/hermes-researcher-agent) · [官网](https://t.me/Sprut_AI) · 个人维护
 
 **面向研究者的隐私安全 Hermes 研究代理配置：产出证据分级决策简报**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlekseiUL/hermes-researcher-agent 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28", "2026-11-30"]
     y-axis "stars" 62 --> 73
     line [63, 64, 63, 66, 70, 71, 72, 72]
 ```
 
-2026-10-27 63 → 2026-11-29 72（+9）
+2026-10-28 63 → 2026-11-30 72（+9）
 
 
 ---

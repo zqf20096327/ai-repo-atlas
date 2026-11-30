@@ -1,6 +1,6 @@
 # ArisuLoveASMR/ArisuLoveASMR
 
-⭐ 32 · Jupyter Notebook · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/ArisuLoveASMR/ArisuLoveASMR) · 个人维护 · 中文 README
+⭐ 31 · Jupyter Notebook · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/ArisuLoveASMR/ArisuLoveASMR) · 个人维护 · 中文 README
 
 **Colab 笔记本：为 ASMR 音视频自动生成字幕并翻译成任意语言**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArisuLoveASMR/ArisuLoveASMR 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 31 --> 37
-    line [36, 33, 32, 32]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 30 --> 37
+    line [36, 33, 32, 31]
 ```
 
-2026-10-27 36 → 2026-11-29 32（-4）
+2026-10-28 36 → 2026-11-30 31（-5）
 
 
 ---

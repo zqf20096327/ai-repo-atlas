@@ -1,6 +1,6 @@
 # viuuro/qq-agent-xiaoruan
 
-⭐ 9 · JavaScript · 推送 2026-10-21 · [GitHub](https://github.com/viuuro/qq-agent-xiaoruan) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向高校社团的 QQ 群 AI 机器人部署仓库与运维工具集**
 

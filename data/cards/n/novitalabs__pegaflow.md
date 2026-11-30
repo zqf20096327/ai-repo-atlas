@@ -1,6 +1,6 @@
 # novitalabs/pegaflow
 
-⭐ 222 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/novitalabs/pegaflow) · 组织维护
+⭐ 223 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/novitalabs/pegaflow) · 组织维护
 
 **面向 LLM 推理的高性能 KV cache 存储引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "novitalabs/pegaflow 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 216 --> 223
-    line [217, 218, 219, 217, 221, 222, 222]
+    title "novitalabs/pegaflow 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 216 --> 224
+    line [218, 219, 217, 221, 222, 223]
 ```
 
-2026-10-27 217 → 2026-11-29 222（+5）
+2026-10-28 218 → 2026-11-30 223（+5）
 
 
 ---

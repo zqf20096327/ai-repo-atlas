@@ -1,6 +1,6 @@
 # guoxun/AlgoPilot
 
-⭐ 5 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/guoxun/AlgoPilot) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/guoxun/AlgoPilot) · 个人维护 · 中文 README
 
 **搜广推算法自主迭代组织：LLM agent 在固定评测装置中迭代算法代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guoxun/AlgoPilot 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-22", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-18", "2026-11-22", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-18 3 → 2026-11-29 5（+2）
+2026-11-18 3 → 2026-11-30 6（+3）
 
 
 ---

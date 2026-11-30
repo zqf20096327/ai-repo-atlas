@@ -1,6 +1,6 @@
 # secretflow/trustflow
 
-⭐ 41 · C++ · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/secretflow/trustflow) · [官网](https://www.secretflow.org.cn/docs/trustedflow) · 组织维护 · 中文 README
+⭐ 42 · C++ · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/secretflow/trustflow) · [官网](https://www.secretflow.org.cn/docs/trustedflow) · 组织维护 · 中文 README
 
 **基于 TEE 的零信任隐私计算系统，保护敏感数据存储与处理**
 
@@ -45,12 +45,12 @@ TrustFlow 是基于可信执行环境（TEE）的零信任计算系统，由 Sec
 ```mermaid
 xychart-beta
     title "secretflow/trustflow 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 39 --> 43
+    line [40, 41, 42]
 ```
 
-2026-10-27 40 → 2026-11-29 41（+1）
+2026-10-28 40 → 2026-11-30 42（+2）
 
 
 ---

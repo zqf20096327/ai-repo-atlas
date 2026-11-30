@@ -44,12 +44,12 @@ Devinterview.io 维护的数据工程师面试准备资料仓库，以 Markdown 
 ```mermaid
 xychart-beta
     title "Devinterview-io/data-engineer-interview-questions 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
     y-axis "stars" 106 --> 109
     line [107, 108, 108]
 ```
 
-2026-10-27 107 → 2026-11-29 108（+1）
+2026-10-28 107 → 2026-11-30 108（+1）
 
 
 ---

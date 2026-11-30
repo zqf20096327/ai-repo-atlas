@@ -1,6 +1,6 @@
 # samuhs/mad-science
 
-⭐ 3 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/samuhs/mad-science) · [官网](https://skills.sh/samuhs/mad-science) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/samuhs/mad-science) · [官网](https://skills.sh/samuhs/mad-science) · 个人维护
 
 **教编码 agent 以假设驱动方式做数据科学/ML 实验的 14 个技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "samuhs/mad-science 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-16", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-16 3 → 2026-11-29 3（+0）
+2026-11-16 3 → 2026-11-30 4（+1）
 
 
 ---

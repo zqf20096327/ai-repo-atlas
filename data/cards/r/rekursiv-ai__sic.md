@@ -1,6 +1,6 @@
 # rekursiv-ai/sic
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/rekursiv-ai/sic) · [官网](https://rekursiv.ai) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-04-01 · [GitHub](https://github.com/rekursiv-ai/sic) · [官网](https://rekursiv.ai) · 个人维护
 
 **研究论文配套实验代码：时间即置信度训练 TRM 解数独**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rekursiv-ai/sic 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 16（+1）
 
 
 ---

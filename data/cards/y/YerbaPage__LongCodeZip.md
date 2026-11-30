@@ -1,6 +1,6 @@
 # YerbaPage/LongCodeZip
 
-⭐ 169 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/YerbaPage/LongCodeZip) · 组织维护
+⭐ 168 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/YerbaPage/LongCodeZip) · 组织维护
 
 **面向代码 LLM 的两阶段长代码压缩方法（ASE 2025 论文实现）**
 
@@ -44,12 +44,12 @@ ASE 2025 论文 LongCodeZip 的官方实现，提供即插即用的长代码压�
 ```mermaid
 xychart-beta
     title "YerbaPage/LongCodeZip 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 167 --> 170
-    line [169, 168, 169, 169]
+    line [169, 168, 169, 168]
 ```
 
-2026-10-27 169 → 2026-11-29 169（+0）
+2026-10-28 169 → 2026-11-30 168（-1）
 
 
 ---

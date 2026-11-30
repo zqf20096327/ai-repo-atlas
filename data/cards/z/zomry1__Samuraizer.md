@@ -1,6 +1,6 @@
 # zomry1/Samuraizer
 
-⭐ 28 · JavaScript · MIT · 推送 2026-06-15 · [GitHub](https://github.com/zomry1/Samuraizer) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-06-15 · [GitHub](https://github.com/zomry1/Samuraizer) · 个人维护
 
 **面向安全研究者的自托管安全知识库引擎：自动摘要/打标/检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zomry1/Samuraizer 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "zomry1/Samuraizer 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 27 --> 30
-    line [29, 28]
+    line [29, 28, 29]
 ```
 
-2026-10-27 29 → 2026-11-29 28（-1）
+2026-10-28 29 → 2026-11-30 29（+0）
 
 
 ---

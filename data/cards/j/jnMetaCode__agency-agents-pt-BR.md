@@ -1,6 +1,6 @@
 # jnMetaCode/agency-agents-pt-BR
 
-⭐ 42 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-pt-BR) · [官网](https://www.npmjs.com/package/agency-agents-pt-br) · 个人维护
+⭐ 44 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-pt-BR) · [官网](https://www.npmjs.com/package/agency-agents-pt-br) · 个人维护
 
 **巴西葡萄牙语版 AI agent 人格库：187 个即用系统提示词**
 
@@ -44,13 +44,13 @@ agency-agents 的巴西社区版：将上游 184 个 agent 人格完整翻译为
 
 ```mermaid
 xychart-beta
-    title "jnMetaCode/agency-agents-pt-BR 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 34 --> 44
-    line [35, 36, 37, 35, 40, 42, 43, 42, 42]
+    title "jnMetaCode/agency-agents-pt-BR 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 34 --> 45
+    line [36, 37, 35, 40, 42, 43, 42, 44]
 ```
 
-2026-10-27 35 → 2026-11-29 42（+7）
+2026-10-28 36 → 2026-11-30 44（+8）
 
 
 ---

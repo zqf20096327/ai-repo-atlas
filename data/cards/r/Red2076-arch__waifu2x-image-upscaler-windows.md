@@ -1,6 +1,6 @@
 # Red2076-arch/waifu2x-image-upscaler-windows
 
-⭐ 1,116 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 个人维护
+⭐ 1,156 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 个人维护
 
 **给 Windows 用户的本地 AI 图像放大与去噪工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Red2076-arch/waifu2x-image-upscaler-windows 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 283 --> 1191
-    line [358, 1116]
+    title "Red2076-arch/waifu2x-image-upscaler-windows 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 279 --> 1235
+    line [358, 1116, 1156]
 ```
 
-2026-11-28 358 → 2026-11-29 1,116（+758）
+2026-11-28 358 → 2026-11-30 1,156（+798）
 
 
 ---

@@ -42,12 +42,12 @@ README 仅含一行标题，无功能描述、安装步骤或使用说明。根�
 ```mermaid
 xychart-beta
     title "HasanurRahmanKabir/Lung-Cancer-Detection 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 11（+0）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

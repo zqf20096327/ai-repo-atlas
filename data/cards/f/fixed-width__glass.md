@@ -1,6 +1,6 @@
 # fixed-width/glass
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/fixed-width/glass) · [官网](https://fixedwidth.tech/glass) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/fixed-width/glass) · [官网](https://fixedwidth.tech/glass) · 组织维护
 
 **让编码 agent 驱动原生 GUI 应用的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Rust 编写的 MCP 服务器，为 AI 编码 agent 提供对原生 GUI 应用的
 ```mermaid
 xychart-beta
     title "fixed-width/glass 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 19 --> 28
-    line [20, 21, 27, 27]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 19 --> 29
+    line [20, 21, 27, 28]
 ```
 
-2026-10-27 20 → 2026-11-29 27（+7）
+2026-10-28 20 → 2026-11-30 28（+8）
 
 
 ---

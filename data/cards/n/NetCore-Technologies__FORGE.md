@@ -1,6 +1,6 @@
 # NetCore-Technologies/FORGE
 
-⭐ 3 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
+⭐ 3 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
 
 **面向小型团队的本地代码验证与 agent 工具策略 CLI 工作台**
 
@@ -41,6 +41,18 @@ FORGE 是一个本地优先的开发者工作台 CLI，面向小型团队与开�
 > L7: A local-first developer workbench for project verification, automation guardrails, webhook signature validation and 
 > L33: |`forge guard check --tool NAME`|Evaluates a tool name against explicit allow/deny lists; deny takes precedence.|Av
 > L78: The guard command is a policy decision evaluator. It does not yet intercept agent tool calls, sandbox processes or 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NetCore-Technologies/FORGE 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

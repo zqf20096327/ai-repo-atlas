@@ -1,6 +1,6 @@
 # syrin-labs/syrin-harness
 
-⭐ 64 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/syrin-labs/syrin-harness) · [官网](https://docs.syrin.dev/agent-kit) · 组织维护
+⭐ 65 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/syrin-labs/syrin-harness) · [官网](https://docs.syrin.dev/agent-kit) · 组织维护
 
 **Python AI Harness 框架：为 LLM 应用提供预算、内存、沙箱等生产层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "syrin-labs/syrin-harness 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 62, 63, 64, 64]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 61 --> 66
+    line [62, 63, 62, 63, 64, 65]
 ```
 
-2026-10-27 62 → 2026-11-29 64（+2）
+2026-10-28 62 → 2026-11-30 65（+3）
 
 
 ---

@@ -44,13 +44,13 @@ open Platform for Agentic Simulation and Optimization：一个 MCP server，把 
 
 ```mermaid
 xychart-beta
-    title "open-PASO/openPASO 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    title "open-PASO/openPASO 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31]
+    line [29, 30, 31, 31]
 ```
 
-2026-10-27 29 → 2026-11-29 31（+2）
+2026-10-28 29 → 2026-11-30 31（+2）
 
 
 ---

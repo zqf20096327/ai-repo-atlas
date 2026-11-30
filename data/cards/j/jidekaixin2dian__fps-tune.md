@@ -1,6 +1,6 @@
 # jidekaixin2dian/fps-tune
 
-⭐ 17 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/jidekaixin2dian/fps-tune) · 个人维护 · 中文 README
+⭐ 17 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jidekaixin2dian/fps-tune) · 个人维护 · 中文 README
 
 **面向 Windows 玩家的系统层 FPS 调校与 A/B 实测工具**
 
@@ -44,13 +44,13 @@ C# WPF + .NET 10 桌面与 CLI 工具：39 项可选系统调校检测、审阅�
 
 ```mermaid
 xychart-beta
-    title "jidekaixin2dian/fps-tune 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-11-29"]
+    title "jidekaixin2dian/fps-tune 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-26", "2026-11-30"]
     y-axis "stars" 9 --> 18
-    line [11, 12, 10, 14, 15, 16, 17, 17]
+    line [12, 10, 14, 15, 16, 17, 17]
 ```
 
-2026-10-27 11 → 2026-11-29 17（+6）
+2026-10-28 12 → 2026-11-30 17（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # VG-GUI-TASKER/VG-GUI-TASKER
 
-⭐ 20 · Python · 推送 2026-07-18 · [GitHub](https://github.com/VG-GUI-TASKER/VG-GUI-TASKER) · [官网](https://vg-gui-tasker.github.io/) · 组织维护
+⭐ 22 · Python · 推送 2026-07-18 · [GitHub](https://github.com/VG-GUI-TASKER/VG-GUI-TASKER) · [官网](https://vg-gui-tasker.github.io/) · 组织维护
 
 **视频引导 GUI agent 基准与关键帧提取算法 TASKER 的官方代码库**
 
@@ -46,12 +46,12 @@ ECCV 2026 论文的官方仓库，包含两部分：VG-GUI-Bench 是评测 MLLM 
 ```mermaid
 xychart-beta
     title "VG-GUI-TASKER/VG-GUI-TASKER 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 19 --> 23
+    line [20, 22]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # IIIDman/polyglotlite
 
-⭐ 47 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/IIIDman/polyglotlite) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/IIIDman/polyglotlite) · 个人维护
 
 **面向消费级硬件的轻量多语言模型训练与运行工具包**
 
@@ -45,12 +45,12 @@ PolyglotLite 是用于训练和运行 100M-500M 参数多语言语言模型的 P
 ```mermaid
 xychart-beta
     title "IIIDman/polyglotlite 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 46 --> 56
-    line [55, 54, 47, 47]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 45 --> 56
+    line [55, 54, 47, 46]
 ```
 
-2026-10-27 55 → 2026-11-29 47（-8）
+2026-10-28 55 → 2026-11-30 46（-9）
 
 
 ---

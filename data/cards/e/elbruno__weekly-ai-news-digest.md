@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "elbruno/weekly-ai-news-digest 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "elbruno/weekly-ai-news-digest 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-10-27 11 → 2026-11-29 10（-1）
+2026-10-28 11 → 2026-11-30 10（-1）
 
 
 ---

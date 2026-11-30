@@ -1,6 +1,6 @@
 # JC-Gong/STGTP
 
-⭐ 10 · Python · 推送 2025-12-03 · [GitHub](https://github.com/JC-Gong/STGTP) · [官网](https://doi.org/10.1016/j.tre.2025.104315) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **研究人员复现论文的船舶轨迹预测模型代码**
 

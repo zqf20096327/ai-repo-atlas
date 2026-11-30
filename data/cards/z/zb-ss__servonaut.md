@@ -1,6 +1,6 @@
 # zb-ss/servonaut
 
-⭐ 33 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zb-ss/servonaut) · [官网](https://servonaut.dev) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zb-ss/servonaut) · [官网](https://servonaut.dev) · 个人维护
 
 **多云服务器管理 TUI，内置 AI 助手与 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zb-ss/servonaut 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30"]
     y-axis "stars" 29 --> 34
     line [31, 30, 32, 33, 33]
 ```
 
-2026-10-27 31 → 2026-11-29 33（+2）
+2026-10-28 31 → 2026-11-30 33（+2）
 
 
 ---

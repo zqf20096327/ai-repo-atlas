@@ -1,6 +1,6 @@
 # seira-bot/seira
 
-⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
+⭐ 70 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
 **把 20+ AI agent 引擎作为机器人团队运行在单一聊天应用中**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "seira-bot/seira 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 18 --> 68
-    line [22, 24, 31, 36, 40, 47, 64]
+    title "seira-bot/seira 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 18 --> 74
+    line [22, 24, 31, 36, 40, 47, 64, 70]
 ```
 
-2026-11-22 22 → 2026-11-29 64（+42）
+2026-11-22 22 → 2026-11-30 70（+48）
 
 
 ---

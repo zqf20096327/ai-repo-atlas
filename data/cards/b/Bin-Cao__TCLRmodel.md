@@ -45,12 +45,12 @@ TCLR 是一个树结构机器学习算法的 Python 包（pip install TCLR）：
 ```mermaid
 xychart-beta
     title "Bin-Cao/TCLRmodel 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 20（+0）
 
 
 ---

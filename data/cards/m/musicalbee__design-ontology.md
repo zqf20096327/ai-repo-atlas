@@ -1,6 +1,6 @@
 # musicalbee/design-ontology
 
-⭐ 3 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/musicalbee/design-ontology) · [官网](https://musicalbee.github.io/design-ontology/demo/) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/musicalbee/design-ontology) · [官网](https://musicalbee.github.io/design-ontology/demo/) · 个人维护
 
 **面向 coding agent 的设计风格数据集：551 种风格编译为可加载的技能文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "musicalbee/design-ontology 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-11-29 3（+0）
+2026-11-28 3 → 2026-11-30 4（+1）
 
 
 ---

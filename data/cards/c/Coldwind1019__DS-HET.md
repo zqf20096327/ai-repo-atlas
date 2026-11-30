@@ -41,6 +41,18 @@ Android 应用，内置 proot Ubuntu 容器与 Node.js 运行时，在本机运�
 > L11: - 内置 **proot Ubuntu 容器** + Node.js 运行时，手机上直接跑 `dsh web`
 > L13: - 集成 **Shizuku**：让 DSH 里的 agent 获得 shell 权限（截屏、点击、系统命令）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Coldwind1019/DS-HET 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7e25aaf3aabd` · [字段定义](../../DATASET.md)*

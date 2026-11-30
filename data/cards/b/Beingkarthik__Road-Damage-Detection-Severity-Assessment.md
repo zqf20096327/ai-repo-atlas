@@ -45,12 +45,12 @@ RoadLens 是一个基于 YOLO 目标检测模型的道路损伤检测 Web 应用
 ```mermaid
 xychart-beta
     title "Beingkarthik/Road-Damage-Detection-Severity-Assessment 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-10-28 3 → 2026-11-29 5（+2）
+2026-10-28 3 → 2026-11-30 5（+2）
 
 
 ---

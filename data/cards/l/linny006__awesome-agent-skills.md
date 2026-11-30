@@ -1,6 +1,6 @@
 # linny006/awesome-agent-skills
 
-⭐ 46 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/awesome-agent-skills) · 个人维护 · 中文 README
+⭐ 47 · Python · 推送 2026-11-02 · [GitHub](https://github.com/linny006/awesome-agent-skills) · 个人维护 · 中文 README
 
 **自动更新的 AI agent 技能策展清单（GitHub 每15分钟刷新）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linny006/awesome-agent-skills 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 41 --> 47
-    line [44, 45, 44, 42, 45, 46, 46]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 41 --> 48
+    line [44, 45, 44, 42, 45, 46, 47]
 ```
 
-2026-10-27 44 → 2026-11-29 46（+2）
+2026-10-28 44 → 2026-11-30 47（+3）
 
 
 ---

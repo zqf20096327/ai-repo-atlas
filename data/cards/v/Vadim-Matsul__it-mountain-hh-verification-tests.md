@@ -1,6 +1,6 @@
 # Vadim-Matsul/it-mountain-hh-verification-tests
 
-⭐ 124 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Vadim-Matsul/it-mountain-hh-verification-tests) · [官网](https://it-mountain.ru/hh-tests) · 个人维护
+⭐ 125 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Vadim-Matsul/it-mountain-hh-verification-tests) · [官网](https://it-mountain.ru/hh-tests) · 个人维护
 
 **面向 hh.ru 求职者的 21 门技能测试题库答案集（5,881 题库、827 题公开）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vadim-Matsul/it-mountain-hh-verification-tests 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 95 --> 126
-    line [98, 99, 112, 113, 114, 115, 97, 118, 121, 122, 123, 124, 124]
+    title "Vadim-Matsul/it-mountain-hh-verification-tests 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 95 --> 127
+    line [99, 112, 113, 114, 115, 97, 118, 121, 122, 123, 124, 125]
 ```
 
-2026-10-27 98 → 2026-11-29 124（+26）
+2026-10-28 99 → 2026-11-30 125（+26）
 
 
 ---

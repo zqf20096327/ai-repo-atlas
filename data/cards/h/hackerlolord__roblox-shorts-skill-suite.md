@@ -1,6 +1,6 @@
 # hackerlolord/roblox-shorts-skill-suite
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/hackerlolord/roblox-shorts-skill-suite) · [官网](https://youtube.com/@mylisaai?si=u9jj41ZBSL_o_hi7) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/hackerlolord/roblox-shorts-skill-suite) · [官网](https://youtube.com/@mylisaai?si=u9jj41ZBSL_o_hi7) · 个人维护
 
 **给 AI agent 的一句话生成 9:16 Roblox 风格短片的技能包**
 
@@ -40,6 +40,18 @@
 > L17: **Give a free AI agent one sentence. It writes the story, builds the world, animates lip-syncing block characters, 
 > L64: 6. **It adds voice and sound.** Free local Kokoro TTS, Google AI Studio, or your own WAV/MP3. Then music, timed SFX
 > L138: On first run the skill installs Node for your user if missing, then three.js, a browser and ffmpeg (~400 MB). No a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hackerlolord/roblox-shorts-skill-suite 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-11-29 3 → 2026-11-30 5（+2）
 
 
 ---

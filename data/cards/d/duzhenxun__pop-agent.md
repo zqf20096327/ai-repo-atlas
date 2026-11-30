@@ -1,6 +1,6 @@
 # duzhenxun/pop-agent
 
-⭐ 158 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
+⭐ 163 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/duzhenxun/pop-agent) · [官网](https://pop.xs25.cn/) · 个人维护 · 中文 README
 
 **给本地编码 agent 提供可实时观察与中途介入的 Web UI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "duzhenxun/pop-agent 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 150 --> 159
-    line [151, 158]
+    title "duzhenxun/pop-agent 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 150 --> 164
+    line [151, 158, 163]
 ```
 
-2026-11-28 151 → 2026-11-29 158（+7）
+2026-11-28 151 → 2026-11-30 163（+12）
 
 
 ---

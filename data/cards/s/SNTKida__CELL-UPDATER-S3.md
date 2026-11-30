@@ -1,6 +1,6 @@
 # SNTKida/CELL-UPDATER-S3
 
-⭐ 4 · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/SNTKida/CELL-UPDATER-S3) · 个人维护
+⭐ 5 · 推送 2026-11-29 · [GitHub](https://github.com/SNTKida/CELL-UPDATER-S3) · 个人维护
 
 **为 RPCS3 用户提供 AI 驱动的模拟器更新管理与变更摘要**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SNTKida/CELL-UPDATER-S3 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-28", "2026-11-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-28 4 → 2026-11-29 4（+0）
+2026-11-28 4 → 2026-11-30 5（+1）
 
 
 ---

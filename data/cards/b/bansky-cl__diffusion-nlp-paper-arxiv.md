@@ -1,10 +1,10 @@
 # bansky-cl/diffusion-nlp-paper-arxiv
 
-⭐ 319 · Python · 推送 2026-11-28 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
+⭐ 319 · Python · 推送 2026-11-29 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
 
-**自动汇总 arXiv 扩散模型 NLP 论文的月度清单**
+**面向 NLP 研究者的扩散语言模型论文月度自动汇编清单**
 
-该仓库按月自动抓取 arXiv 上与扩散语言模型（diffusion/masked diffusion LM）相关的论文，以表格形式列出日期、标题、arXiv 分类、摘要、PDF 链接与代码链接，并展示月度趋势；每条附 arXiv 编号。README 指向另一仓库 Diffusion-LM-Papers 获取更完整的策展内容。本身不提供模型或代码实现，仅做论文信息的聚合与更新，面向跟踪该研究方向的人员。
+该仓库自动从 arXiv 抓取扩散语言模型（diffusion/masked diffusion LM）方向的论文，按月更新表格，条目包含日期、标题、arXiv 分类标签、摘要、PDF 链接与代码链接（多为 null）。内容覆盖 AR 模型转扩散、并行解码、知识蒸馏、量化、策略接口等子方向，并引导读者前往另一仓库 Diffusion-LM-Papers 查看更完整的精选列表。仓库本体不含可运行代码或模型，定位是文献追踪资源。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 自动按月更新 arXiv 扩散语言模型论文列表
-- 每条包含标题、分类、摘要、PDF 与代码链接
-- 提供 Monthly Trend 趋势展示
+- 自动获取 arXiv 上 diffusion NLP 方向新论文
+- 表格条目含摘要、PDF 链接、分类标签与代码链接
+- 按月更新并展示 Monthly Trend
+- 关联另一精选仓库 Diffusion-LM-Papers
 
 ## 适用场景
 
-- 跟踪扩散语言模型的最新论文进展
-- 查找某篇扩散 LM 论文的 PDF 与代码入口
+- 跟踪扩散语言模型领域的最新论文
+- 科研选题时快速浏览该方向研究动态
+- 查找某篇 dLLM 论文的 PDF 与代码入口
 
 ## 场景标签
 
@@ -35,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L10: Monthly Trend
+> L12: ## diffusion
 > L14: |Date|Title|label|Abstract|PDF|Code|
 
 ## 星数曲线
@@ -43,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "bansky-cl/diffusion-nlp-paper-arxiv 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-22", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-22", "2026-11-30"]
     y-axis "stars" 316 --> 320
     line [317, 318, 319, 319]
 ```
 
-2026-10-27 317 → 2026-11-29 319（+2）
+2026-10-28 317 → 2026-11-30 319（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b8ac40298272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d35bfa08160c` · [字段定义](../../DATASET.md)*

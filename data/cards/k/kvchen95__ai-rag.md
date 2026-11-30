@@ -1,6 +1,6 @@
 # kvchen95/ai-rag
 
-⭐ 3 · Python · 推送 2026-11-28 · [GitHub](https://github.com/kvchen95/ai-rag) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-11-29 · [GitHub](https://github.com/kvchen95/ai-rag) · 个人维护 · 中文 README
 
 **企业私有化 PDF 知识库问答助手，带引用与拒答门控**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kvchen95/ai-rag 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-29 3（+0）
+2026-11-27 3 → 2026-11-30 3（+0）
 
 
 ---

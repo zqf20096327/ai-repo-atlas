@@ -1,6 +1,6 @@
 # fansunqi/AKeyS
 
-⭐ 18 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/fansunqi/AKeyS) · [官网](https://arxiv.org/abs/2503.16032) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/fansunqi/AKeyS) · [官网](https://arxiv.org/abs/2503.16032) · 个人维护
 
 **用语言代理驱动树搜索挑关键帧做视频问答的算法实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fansunqi/AKeyS 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 17 --> 22
+    line [18, 21]
 ```
 
-2026-10-27 18 → 2026-11-29 18（+0）
+2026-10-28 18 → 2026-11-30 21（+3）
 
 
 ---

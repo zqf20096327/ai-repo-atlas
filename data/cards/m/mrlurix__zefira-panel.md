@@ -1,6 +1,6 @@
 # mrlurix/zefira-panel
 
-⭐ 17 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/mrlurix/zefira-panel) · [官网](https://mrlurix.github.io/zefira-panel/) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mrlurix/zefira-panel) · [官网](https://mrlurix.github.io/zefira-panel/) · 个人维护 · 中文 README
 
 **多协议 VPN 账号销售管理面板，附带 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrlurix/zefira-panel 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-27", "2026-11-30"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    line [16, 17, 16]
 ```
 
-2026-10-27 16 → 2026-11-29 17（+1）
+2026-10-28 16 → 2026-11-30 16（+0）
 
 
 ---

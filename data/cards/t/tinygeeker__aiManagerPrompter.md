@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "tinygeeker/aiManagerPrompter 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "tinygeeker/aiManagerPrompter 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 316 --> 319
-    line [318, 317]
+    line [318, 317, 317]
 ```
 
-2026-10-27 318 → 2026-11-29 317（-1）
+2026-10-28 318 → 2026-11-30 317（-1）
 
 
 ---

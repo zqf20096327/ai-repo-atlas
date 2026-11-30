@@ -1,6 +1,6 @@
 # KilledByAPixel/LittleJS-AI
 
-⭐ 90 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KilledByAPixel/LittleJS-AI) · 个人维护
+⭐ 91 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/KilledByAPixel/LittleJS-AI) · 个人维护
 
 **为 AI 编码工具制作 HTML5 游戏的 LittleJS 工具包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KilledByAPixel/LittleJS-AI 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 82 --> 91
-    line [84, 83, 84, 85, 86, 87, 88, 89, 90, 90]
+    title "KilledByAPixel/LittleJS-AI 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 82 --> 92
+    line [83, 84, 85, 86, 87, 88, 89, 90, 91]
 ```
 
-2026-10-27 84 → 2026-11-29 90（+6）
+2026-10-28 83 → 2026-11-30 91（+8）
 
 
 ---

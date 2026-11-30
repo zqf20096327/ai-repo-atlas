@@ -1,6 +1,6 @@
 # Blackwellboy/model-serving-minefield
 
-⭐ 179 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 个人维护
+⭐ 178 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 个人维护
 
 **LLM 推理链路陷阱注册表与症状诊断 CLI，共 168 条**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Blackwellboy/model-serving-minefield 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-30"]
     y-axis "stars" 138 --> 182
-    line [141, 156, 162, 164, 141, 174, 178, 179, 179]
+    line [141, 156, 162, 164, 141, 174, 178, 179, 178]
 ```
 
-2026-10-27 141 → 2026-11-29 179（+38）
+2026-10-28 141 → 2026-11-30 178（+37）
 
 
 ---

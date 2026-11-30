@@ -1,6 +1,6 @@
 # refraction-ray/free-energy-to-llms
 
-⭐ 6 · TeX · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/refraction-ray/free-energy-to-llms) · 个人维护 · 中文 README
+⭐ 6 · TeX · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/refraction-ray/free-energy-to-llms) · 个人维护 · 中文 README
 
 **从变分自由能讲到 LLM 的生成模型中文教材**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "refraction-ray/free-energy-to-llms 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-10-27 6 → 2026-11-29 6（+0）
+2026-10-28 6 → 2026-11-30 6（+0）
 
 
 ---

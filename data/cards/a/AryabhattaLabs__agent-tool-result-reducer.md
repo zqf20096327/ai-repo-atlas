@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AryabhattaLabs/agent-tool-result-reducer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    title "AryabhattaLabs/agent-tool-result-reducer 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 5
-    line [4, 3]
+    line [4, 3, 3]
 ```
 
-2026-11-26 4 → 2026-11-29 3（-1）
+2026-11-26 4 → 2026-11-30 3（-1）
 
 
 ---

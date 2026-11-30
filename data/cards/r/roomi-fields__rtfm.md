@@ -1,6 +1,6 @@
 # roomi-fields/rtfm
 
-⭐ 27 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/roomi-fields/rtfm) · [官网](https://rtfm.roomi-fields.com/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/roomi-fields/rtfm) · [官网](https://rtfm.roomi-fields.com/) · 个人维护
 
 **给 AI 编程 agent 的本地检索层：索引代码/文档/法律/研究资料并经 MCP 提供上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roomi-fields/rtfm 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-27 27 → 2026-11-29 27（+0）
+2026-10-28 27 → 2026-11-30 27（+0）
 
 
 ---

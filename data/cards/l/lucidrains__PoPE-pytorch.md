@@ -1,6 +1,6 @@
 # lucidrains/PoPE-pytorch
 
-⭐ 74 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/lucidrains/PoPE-pytorch) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lucidrains/PoPE-pytorch) · 个人维护
 
 **极坐标位置编码 PoPE 的 PyTorch 高效实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/PoPE-pytorch 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-10-27 74 → 2026-11-29 74（+0）
+2026-10-28 74 → 2026-11-30 74（+0）
 
 
 ---

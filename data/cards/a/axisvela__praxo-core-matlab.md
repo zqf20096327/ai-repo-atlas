@@ -1,6 +1,6 @@
 # axisvela/praxo-core-matlab
 
-⭐ 3 · MATLAB · MIT · 推送 2026-11-28 · [GitHub](https://github.com/axisvela/praxo-core-matlab) · [官网](https://axisvela.github.io/praxo-core/languages/matlab/) · 组织维护
+⭐ 3 · MATLAB · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-matlab) · [官网](https://axisvela.github.io/praxo-core/languages/matlab/) · 组织维护
 
 **面向 MATLAB/Octave 开发者的可嵌入 AI agent 框架**
 
@@ -41,6 +41,18 @@ PRAXO-CORE 的 MATLAB 语言实现，以 MIT 许可发布于 MATLAB File Exchang
 > L3: PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. > **MATLAB runtime compatibility
 > L23: - OpenAI-compatible model: native
 > L57: |Subagent delegation|native (synchronous seam)|`praxo.subagent_run`; no asynchronous manager|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axisvela/praxo-core-matlab 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

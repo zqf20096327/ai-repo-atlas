@@ -41,6 +41,18 @@
 > L2:  11 月 27 日麦肯锡最新报告指出，随着 AI 账单暴涨，企业正全面引入用量上限与自动化熔断机制——聊聊普通团队和开发者怎么用 CoreGold 虚拟卡 的余额与冻结机制搭建零延迟的“物理成本熔断器”。
 > L25: ### 🧭 CoreGold 极简开卡与绑定教程（一看就会）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ivangorbov55-web/coregold-usdt-vcc-mckinsey-ai-spend-controls-circuit-breaker-guide 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-11-29 16 → 2026-11-30 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4e236cac6c34` · [字段定义](../../DATASET.md)*

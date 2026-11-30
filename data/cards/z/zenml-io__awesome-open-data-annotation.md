@@ -1,6 +1,6 @@
 # zenml-io/awesome-open-data-annotation
 
-⭐ 736 · MIT · 推送 2026-07-06 · [GitHub](https://github.com/zenml-io/awesome-open-data-annotation) · 组织维护
+⭐ 737 · MIT · 推送 2026-07-06 · [GitHub](https://github.com/zenml-io/awesome-open-data-annotation) · 组织维护
 
 **开源数据标注与打标工具策展清单（ZenML 维护）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zenml-io/awesome-open-data-annotation 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-21", "2026-11-30"]
     y-axis "stars" 732 --> 738
-    line [734, 733, 734, 736, 737, 736, 736]
+    line [734, 733, 734, 736, 737, 736, 737]
 ```
 
-2026-10-27 734 → 2026-11-29 736（+2）
+2026-10-28 734 → 2026-11-30 737（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # dgahagan/homebox-mcp
 
-⭐ 21 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/dgahagan/homebox-mcp) · [官网](https://pypi.org/project/homebox-mcp/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/dgahagan/homebox-mcp) · [官网](https://pypi.org/project/homebox-mcp/) · 个人维护
 
 **让 Claude 等 MCP 客户端用自然语言管理 Homebox 家庭库存的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dgahagan/homebox-mcp 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 13 --> 22
-    line [16, 14, 17, 18, 19, 21]
+    title "dgahagan/homebox-mcp 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 13 --> 23
+    line [16, 14, 17, 18, 19, 21, 22]
 ```
 
-2026-10-27 16 → 2026-11-29 21（+5）
+2026-10-28 16 → 2026-11-30 22（+6）
 
 
 ---

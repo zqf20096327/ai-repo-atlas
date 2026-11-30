@@ -1,6 +1,6 @@
 # Lab700xOrg/aisbom
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 组织维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 组织维护
 
 **静态扫描 ML 模型文件的恶意载荷并生成 AI-BOM 的安全工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lab700xOrg/aisbom 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-30"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-10-26 83 → 2026-11-29 84（+1）
+2026-10-27 83 → 2026-11-30 84（+1）
 
 
 ---

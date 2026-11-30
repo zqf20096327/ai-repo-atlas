@@ -1,6 +1,6 @@
 # gaudot/SlicerDentalSegmentator
 
-⭐ 205 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/gaudot/SlicerDentalSegmentator) · 组织维护
+⭐ 204 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/gaudot/SlicerDentalSegmentator) · 组织维护
 
 **3D Slicer 扩展：自动分割颅颌面 CT/CBCT 牙科结构**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gaudot/SlicerDentalSegmentator 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29"]
+    title "gaudot/SlicerDentalSegmentator 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 196 --> 206
-    line [197, 198, 197, 199, 200, 201, 202, 203, 204, 205]
+    line [197, 198, 197, 199, 200, 201, 202, 203, 204, 205, 204]
 ```
 
-2026-10-27 197 → 2026-11-29 205（+8）
+2026-10-28 197 → 2026-11-30 204（+7）
 
 
 ---

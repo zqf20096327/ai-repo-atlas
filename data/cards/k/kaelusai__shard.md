@@ -1,6 +1,6 @@
 # kaelusai/shard
 
-⭐ 48 · Kotlin · GPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/kaelusai/shard) · [官网](https://shard.ac) · 组织维护
+⭐ 48 · Kotlin · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/kaelusai/shard) · [官网](https://shard.ac) · 组织维护
 
 **Minecraft 服务器的开源 AI 反作弊插件：检测 killaura 与自瞄**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kaelusai/shard 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-14", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-14", "2026-11-30"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-10-27 47 → 2026-11-29 48（+1）
+2026-10-28 47 → 2026-11-30 48（+1）
 
 
 ---

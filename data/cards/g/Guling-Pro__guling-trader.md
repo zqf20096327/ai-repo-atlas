@@ -1,6 +1,6 @@
 # Guling-Pro/guling-trader
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/Guling-Pro/guling-trader) · [官网](https://guling.pro) · 组织维护 · 中文 README
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/Guling-Pro/guling-trader) · [官网](https://guling.pro) · 组织维护 · 中文 README
 
 **把同花顺接入 AI 助手的 Windows 开源 MCP 交易客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Guling-Pro/guling-trader 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 20 --> 31
-    line [21, 22, 21, 26, 27, 29, 30, 30]
+    title "Guling-Pro/guling-trader 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 20 --> 32
+    line [22, 21, 26, 27, 29, 30, 31]
 ```
 
-2026-10-27 21 → 2026-11-29 30（+9）
+2026-10-28 22 → 2026-11-30 31（+9）
 
 
 ---

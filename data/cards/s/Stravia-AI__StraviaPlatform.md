@@ -1,6 +1,6 @@
 # Stravia-AI/StraviaPlatform
 
-⭐ 85 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Stravia-AI/StraviaPlatform) · [官网](https://www.stravia.cn/) · 组织维护 · 中文 README
+⭐ 90 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Stravia-AI/StraviaPlatform) · [官网](https://www.stravia.cn/) · 组织维护 · 中文 README
 
 **本地自托管的 AI 客户端统一网关：接入、路由、观测一站管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Stravia-AI/StraviaPlatform 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 3 --> 92
-    line [10, 12, 16, 21, 22, 42, 64, 70, 72, 85]
+    title "Stravia-AI/StraviaPlatform 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 98
+    line [10, 12, 16, 21, 22, 42, 64, 70, 72, 85, 90]
 ```
 
-2026-10-31 10 → 2026-11-29 85（+75）
+2026-10-31 10 → 2026-11-30 90（+80）
 
 
 ---

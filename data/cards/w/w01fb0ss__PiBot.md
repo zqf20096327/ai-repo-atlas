@@ -1,6 +1,6 @@
 # w01fb0ss/PiBot
 
-⭐ 713 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护 · 中文 README
+⭐ 741 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护 · 中文 README
 
 **桌面端本地优先的多 Bot 协作 AI agent 团队应用**
 
@@ -45,13 +45,13 @@ Electron 桌面应用：在用户自己的电脑上运行一组命名的 Bot，�
 
 ```mermaid
 xychart-beta
-    title "w01fb0ss/PiBot 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 92 --> 769
-    line [148, 362, 506, 592, 654, 676, 713]
+    title "w01fb0ss/PiBot 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 89 --> 800
+    line [148, 362, 506, 592, 654, 676, 713, 741]
 ```
 
-2026-11-22 148 → 2026-11-29 713（+565）
+2026-11-22 148 → 2026-11-30 741（+593）
 
 
 ---

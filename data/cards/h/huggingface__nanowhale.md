@@ -1,6 +1,6 @@
 # huggingface/nanowhale
 
-⭐ 393 · Python · 推送 2026-05-04 · [GitHub](https://github.com/huggingface/nanowhale) · 组织维护
+⭐ 394 · Python · 推送 2026-05-04 · [GitHub](https://github.com/huggingface/nanowhale) · 组织维护
 
 **用 DeepSeek-V4 架构从零训练的 ~110M 小型语言模型**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的微型语言模型项目：以 DeepSeek-V4 架构（MLA、
 ```mermaid
 xychart-beta
     title "huggingface/nanowhale 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 389 --> 394
-    line [392, 391, 390, 391, 392, 393, 393]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 389 --> 395
+    line [392, 391, 390, 391, 392, 393, 394]
 ```
 
-2026-10-27 392 → 2026-11-29 393（+1）
+2026-10-28 392 → 2026-11-30 394（+2）
 
 
 ---

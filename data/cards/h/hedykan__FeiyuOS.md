@@ -1,6 +1,6 @@
 # hedykan/FeiyuOS
 
-⭐ 7 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/hedykan/FeiyuOS) · 个人维护 · 中文 README
+⭐ 9 · C++ · MIT · 推送 2026-11-14 · [GitHub](https://github.com/hedykan/FeiyuOS) · 个人维护 · 中文 README
 
 **跑在 Cardputer 上的语音控制嵌入式 AI 小操作系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hedykan/FeiyuOS 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-11-08", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 7, 9]
 ```
 
-2026-11-08 3 → 2026-11-29 7（+4）
+2026-11-08 3 → 2026-11-30 9（+6）
 
 
 ---

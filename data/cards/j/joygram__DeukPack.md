@@ -41,6 +41,18 @@
 > L109: - `npm i -g deukpack` registers the DeukPack skill at `~/.claude/skills/deukpack/`
 > L132: - Needs Node.js 18 or later
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joygram/DeukPack 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-11-29 19 → 2026-11-30 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a6e99cc17d51` · [字段定义](../../DATASET.md)*

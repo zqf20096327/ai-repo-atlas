@@ -1,6 +1,6 @@
 # imDarshanGK/AI-dev-assistant
 
-⭐ 83 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
 **开源代码分析工作台：检测 bug、解释代码并给出改进建议**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imDarshanGK/AI-dev-assistant 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 82 --> 85
-    line [83, 84, 83, 83]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 81 --> 85
+    line [83, 84, 83, 82]
 ```
 
-2026-10-27 83 → 2026-11-29 83（+0）
+2026-10-28 83 → 2026-11-30 82（-1）
 
 
 ---

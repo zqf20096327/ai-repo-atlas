@@ -1,6 +1,6 @@
 # ZorQelis-AI/soreqen-code
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/ZorQelis-AI/soreqen-code) · [官网](https://code.soreqen.com) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/ZorQelis-AI/soreqen-code) · [官网](https://code.soreqen.com) · 组织维护
 
 **终端里的自主编码 agent：规划、改码、跑测试并自检汇报**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ZorQelis-AI/soreqen-code 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-20", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-20 3 → 2026-11-29 3（+0）
+2026-11-20 3 → 2026-11-30 4（+1）
 
 
 ---

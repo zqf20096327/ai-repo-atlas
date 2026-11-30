@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Doriandarko/texts-to-transformer 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-27", "2026-11-29"]
+    title "Doriandarko/texts-to-transformer 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 472 --> 476
-    line [473, 474, 475]
+    line [473, 474, 475, 475]
 ```
 
-2026-10-27 473 → 2026-11-29 475（+2）
+2026-10-28 473 → 2026-11-30 475（+2）
 
 
 ---

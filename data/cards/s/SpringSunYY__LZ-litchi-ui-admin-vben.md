@@ -41,6 +41,18 @@ LZ-Litchi（荔枝软件开发平台）的前端仓库，基于 Vben Admin 5.7�
 > L108: - 业务系统（按需）：ERP 系统、CRM 系统、AI 大模型
 > L62: - 以图搜图，集成dino、siglip、clip三大模型与milvus向量数据库实现以图搜图，不需要可以删除，参考教程视频第11集
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SpringSunYY/LZ-litchi-ui-admin-vben 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `04e709cdcb22` · [字段定义](../../DATASET.md)*

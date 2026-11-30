@@ -1,6 +1,6 @@
 # imsai-sh/open-claude-design
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-05-15 · [GitHub](https://github.com/imsai-sh/open-claude-design) · [官网](https://www.imsai.cc/) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-05-15 · [GitHub](https://github.com/imsai-sh/open-claude-design) · [官网](https://www.imsai.cc/) · 个人维护 · 中文 README
 
 **开源复刻 Claude Design：浏览器内对话生成多文件 React 原型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imsai-sh/open-claude-design 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 17 --> 21
-    line [18, 20, 20]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 17 --> 22
+    line [18, 20, 21]
 ```
 
-2026-10-27 18 → 2026-11-29 20（+2）
+2026-10-28 18 → 2026-11-30 21（+3）
 
 
 ---

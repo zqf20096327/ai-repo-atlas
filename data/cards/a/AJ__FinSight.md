@@ -1,6 +1,6 @@
 # AJ/FinSight
 
-⭐ 23 · JavaScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/AJ/FinSight) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/AJ/FinSight) · 个人维护
 
 **本地 AI 分析银行/信用卡账单的个人财务可视化应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AJ/FinSight 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-10-27 23 → 2026-11-29 23（+0）
+2026-10-28 23 → 2026-11-30 24（+1）
 
 
 ---

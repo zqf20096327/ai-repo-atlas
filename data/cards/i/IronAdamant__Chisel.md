@@ -1,6 +1,6 @@
 # IronAdamant/Chisel
 
-⭐ 10 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/IronAdamant/Chisel) · [官网](https://github.com/IronAdamant/Chisel) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/IronAdamant/Chisel) · [官网](https://github.com/IronAdamant/Chisel) · 个人维护
 
 **为 AI 编码 agent 提供测试影响分析与代码情报的 MCP 工具**
 
@@ -39,6 +39,18 @@
 
 > L3: Test impact analysis and code intelligence for AI coding agents. One std-only Rust binary, no crates, MIT licensed.
 > L5: After an edit, an agent asks Chisel **which tests to run**, **which files are risky**, and **who knows this code**. 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IronAdamant/Chisel 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
 
 
 ---

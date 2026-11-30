@@ -1,6 +1,6 @@
 # edgethink00/drifty
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/edgethink00/drifty) · [官网](https://drifty.so) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/edgethink00/drifty) · [官网](https://drifty.so) · 个人维护
 
 **macOS/Windows 的 AI 自动时间追踪应用，免手动计时**
 
@@ -46,13 +46,13 @@ Drifty 自动记录前台应用、窗口和受支持的浏览器标签页，由 
 
 ```mermaid
 xychart-beta
-    title "edgethink00/drifty 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 16
-    line [3, 5, 8, 10, 11, 15]
+    title "edgethink00/drifty 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 18
+    line [3, 5, 8, 10, 11, 15, 17]
 ```
 
-2026-11-21 3 → 2026-11-29 15（+12）
+2026-11-21 3 → 2026-11-30 17（+14）
 
 
 ---

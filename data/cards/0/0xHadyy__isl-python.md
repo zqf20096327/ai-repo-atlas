@@ -1,6 +1,6 @@
 # 0xHadyy/isl-python
 
-⭐ 479 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/0xHadyy/isl-python) · 个人维护
+⭐ 480 · Jupyter Notebook · 推送 2026-02-14 · [GitHub](https://github.com/0xHadyy/isl-python) · 个人维护
 
 **个人学习笔记库：《统计学习导论》Python 实现与进度记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xHadyy/isl-python 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-30"]
     y-axis "stars" 473 --> 481
-    line [474, 479, 480, 479, 479]
+    line [474, 479, 480, 479, 480]
 ```
 
-2026-10-27 474 → 2026-11-29 479（+5）
+2026-10-28 474 → 2026-11-30 480（+6）
 
 
 ---

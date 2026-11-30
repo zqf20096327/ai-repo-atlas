@@ -1,6 +1,6 @@
 # kiycoh/silica-core
 
-⭐ 70 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
 
 **为编码 agent 提供本地文件检索 MCP 工具，无模型参与**
 
@@ -46,12 +46,12 @@ Silica 对一个根目录下的 markdown、代码、PDF 与 office 文件建索�
 ```mermaid
 xychart-beta
     title "kiycoh/silica-core 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-30"]
     y-axis "stars" 68 --> 71
     line [70, 69, 70, 69, 70, 70]
 ```
 
-2026-10-27 70 → 2026-11-29 70（+0）
+2026-10-28 70 → 2026-11-30 70（+0）
 
 
 ---

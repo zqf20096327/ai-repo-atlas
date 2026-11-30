@@ -1,6 +1,6 @@
 # densityadmiralamp/ai--manus
 
-⭐ 161 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/densityadmiralamp/ai--manus) · 个人维护
+⭐ 39 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/densityadmiralamp/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent，代跑代码与操控浏览器**
 
@@ -45,12 +45,12 @@ README 宣称 Manus 是一个自主 AI agent 应用：代替用户编写并执�
 ```mermaid
 xychart-beta
     title "densityadmiralamp/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 62 --> 279
-    line [80, 261, 161, 161]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 17 --> 283
+    line [80, 261, 161, 39]
 ```
 
-2026-11-13 80 → 2026-11-29 161（+81）
+2026-11-13 80 → 2026-11-30 39（-41）
 
 
 ---

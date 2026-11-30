@@ -1,6 +1,6 @@
 # canonical/inference-snaps
 
-⭐ 57 · Go · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/canonical/inference-snaps) · [官网](https://documentation.ubuntu.com/inference-snaps) · 组织维护
+⭐ 58 · Go · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/canonical/inference-snaps) · [官网](https://documentation.ubuntu.com/inference-snaps) · 组织维护
 
 **用 snap 一条命令在本地安装并运行 AI 模型推理**
 
@@ -46,12 +46,12 @@ Canonical 推出的本地模型推理分发方式：将模型权重与优化后�
 ```mermaid
 xychart-beta
     title "canonical/inference-snaps 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 52 --> 58
-    line [53, 54, 55, 56, 57, 57]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 52 --> 59
+    line [53, 54, 55, 56, 57, 58]
 ```
 
-2026-10-27 53 → 2026-11-29 57（+4）
+2026-10-28 53 → 2026-11-30 58（+5）
 
 
 ---

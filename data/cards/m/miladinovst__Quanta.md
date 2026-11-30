@@ -40,6 +40,18 @@
 > L26: **Quanta** is the **"Can You Run It?"** utility for artificial intelligence models. It tells you which AI models yo
 > L31: - **`quanta_core`**: Modular static C17/C++23 library (CPUID/SMBIOS/DXGI/NVML/SetupAPI hardware detection, zero-exe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "miladinovst/Quanta 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-11-29 7 → 2026-11-30 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `88859d1d8d3d` · [字段定义](../../DATASET.md)*

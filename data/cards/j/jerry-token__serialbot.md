@@ -1,6 +1,6 @@
 # jerry-token/serialbot
 
-⭐ 14 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/jerry-token/serialbot) · [官网](http://serialbot.aiany.cc/) · 个人维护 · 中文 README
+⭐ 17 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/jerry-token/serialbot) · [官网](http://serialbot.aiany.cc/) · 个人维护 · 中文 README
 
 **嵌入式开发者的串口调试助手，内置 MCP 让 AI agent 操作串口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jerry-token/serialbot 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 3 --> 15
-    line [4, 5, 7, 12, 14, 14]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 3 --> 18
+    line [4, 5, 7, 12, 14, 17]
 ```
 
-2026-11-19 4 → 2026-11-29 14（+10）
+2026-11-19 4 → 2026-11-30 17（+13）
 
 
 ---

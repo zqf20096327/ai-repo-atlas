@@ -1,6 +1,6 @@
 # VortexHostFeel/Gemini-Config-Checker-
 
-⭐ 451 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/VortexHostFeel/Gemini-Config-Checker-) · 个人维护
+⭐ 253 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/VortexHostFeel/Gemini-Config-Checker-) · 个人维护
 
 **检测哪些代理配置能进入 Google AI Studio 和 Gemini 的扫描工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VortexHostFeel/Gemini-Config-Checker- 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 449 --> 477
-    line [475, 473, 472, 469, 464, 451, 451]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 231 --> 497
+    line [475, 473, 472, 469, 464, 451, 253]
 ```
 
-2026-11-15 475 → 2026-11-29 451（-24）
+2026-11-15 475 → 2026-11-30 253（-222）
 
 
 ---

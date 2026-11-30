@@ -41,6 +41,18 @@
 > L30: 一条知识在这里要走完五步：**参考卡 → 逐图观察 → 多图矩阵 → 提示词 → 证据等级**。每一张参考都带来源、许可、哈希；每一张 L3 都落到画面区域；每一条提示词都标明是 `IMAGE_DERIVED` 还是 `TEMPL
 > L127: ### 1 · 当 Obsidian 仓库读
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YanKaFei/art-aesthetic-vault-2.0 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-11-29 31 → 2026-11-30 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `894440848dc2` · [字段定义](../../DATASET.md)*

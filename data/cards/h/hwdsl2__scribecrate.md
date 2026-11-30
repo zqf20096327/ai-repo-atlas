@@ -1,6 +1,6 @@
 # hwdsl2/scribecrate
 
-⭐ 125 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/hwdsl2/scribecrate) · [官网](https://scribecrate.com) · 组织维护 · 中文 README
+⭐ 125 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/hwdsl2/scribecrate) · [官网](https://scribecrate.com) · 组织维护 · 中文 README
 
 **自托管 Whisper 语音转文字 API 服务器：Docker 一键部署转录与翻译**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hwdsl2/scribecrate 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-26", "2026-11-29"]
+    title "hwdsl2/scribecrate 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-11-26", "2026-11-30"]
     y-axis "stars" 116 --> 126
-    line [117, 119, 118, 117, 122, 123, 124, 125, 125]
+    line [119, 118, 117, 122, 123, 124, 125, 125]
 ```
 
-2026-10-27 117 → 2026-11-29 125（+8）
+2026-10-28 119 → 2026-11-30 125（+6）
 
 
 ---

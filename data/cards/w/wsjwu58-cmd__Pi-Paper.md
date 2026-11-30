@@ -1,6 +1,6 @@
 # wsjwu58-cmd/Pi-Paper
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/wsjwu58-cmd/Pi-Paper) · [官网](https://wsjaly.cn/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wsjwu58-cmd/Pi-Paper) · [官网](https://wsjaly.cn/) · 个人维护 · 中文 README
 
 **单用户本地优先的 AI 桌面画布创作工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wsjwu58-cmd/Pi-Paper 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-27 17 → 2026-11-29 18（+1）
+2026-10-28 17 → 2026-11-30 18（+1）
 
 
 ---

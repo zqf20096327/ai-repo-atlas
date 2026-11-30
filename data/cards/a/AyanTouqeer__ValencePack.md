@@ -1,6 +1,6 @@
 # AyanTouqeer/ValencePack
 
-⭐ 5 · JavaScript · 推送 2026-11-10 · [GitHub](https://github.com/AyanTouqeer/ValencePack) · [官网](https://valencepack-682316977612.asia-south1.run.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向欧盟市场的可持续包装合规决策支持工具**
 

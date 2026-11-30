@@ -1,6 +1,6 @@
 # Jed-Tech/spar-kit
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-05-07 · [GitHub](https://github.com/Jed-Tech/spar-kit) · [官网](https://jed-tech.github.io/spar-kit/) · 个人维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Jed-Tech/spar-kit) · [官网](https://jed-tech.github.io/spar-kit/) · 个人维护
 
 **面向 AI 编程代理的仓库级工作流层：Specify→Plan→Act→Retain**
 
@@ -46,12 +46,12 @@ SPAR-kit 是一个安装到仓库内部的轻量工作流层，为 AI 编程代�
 ```mermaid
 xychart-beta
     title "Jed-Tech/spar-kit 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 17（+0）
 
 
 ---

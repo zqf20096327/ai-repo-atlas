@@ -1,6 +1,6 @@
 # driftverse/hermes-remote-browser
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/driftverse/hermes-remote-browser) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/driftverse/hermes-remote-browser) · 个人维护
 
 **让服务器上的 Hermes Agent 远程使用本地 Chrome 的插件与中继**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "driftverse/hermes-remote-browser 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-01 3 → 2026-11-29 4（+1）
+2026-11-01 3 → 2026-11-30 5（+2）
 
 
 ---

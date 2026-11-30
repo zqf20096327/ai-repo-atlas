@@ -1,6 +1,6 @@
 # WASasquatch/open-manager-comfyui
 
-⭐ 26 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/WASasquatch/open-manager-comfyui) · 个人维护
+⭐ 26 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/WASasquatch/open-manager-comfyui) · 个人维护
 
 **ComfyUI 的替代包管理器：管理节点包、模型与文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WASasquatch/open-manager-comfyui 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 18 --> 27
     line [20, 19, 20, 22, 23, 24, 25, 26, 26]
 ```
 
-2026-10-27 20 → 2026-11-29 26（+6）
+2026-10-28 20 → 2026-11-30 26（+6）
 
 
 ---

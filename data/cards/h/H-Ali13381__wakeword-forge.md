@@ -1,6 +1,6 @@
 # H-Ali13381/wakeword-forge
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/H-Ali13381/wakeword-forge) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/H-Ali13381/wakeword-forge) · 个人维护
 
 **本地训练自定义唤醒词并导出 ONNX 检测模型的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "H-Ali13381/wakeword-forge 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-10-27 24 → 2026-11-29 25（+1）
+2026-10-28 24 → 2026-11-30 25（+1）
 
 
 ---

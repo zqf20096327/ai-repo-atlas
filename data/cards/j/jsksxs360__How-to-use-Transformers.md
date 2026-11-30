@@ -1,6 +1,6 @@
 # jsksxs360/How-to-use-Transformers
 
-⭐ 1,891 · Python · Apache-2.0 · 推送 2026-02-24 · [GitHub](https://github.com/jsksxs360/How-to-use-Transformers) · [官网](https://transformers.run/) · 个人维护 · 中文 README
+⭐ 1,892 · Python · Apache-2.0 · 推送 2026-02-24 · [GitHub](https://github.com/jsksxs360/How-to-use-Transformers) · [官网](https://transformers.run/) · 个人维护 · 中文 README
 
 **《Transformers 库快速入门》教程配套代码仓库**
 
@@ -43,13 +43,13 @@ Hugging Face Transformers 库的中文入门教程代码仓库，按 data 与 sr
 
 ```mermaid
 xychart-beta
-    title "jsksxs360/How-to-use-Transformers 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-29"]
+    title "jsksxs360/How-to-use-Transformers 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-29", "2026-11-30"]
     y-axis "stars" 1890 --> 1897
-    line [1895, 1896, 1895, 1896, 1892, 1893, 1894, 1892, 1891]
+    line [1895, 1896, 1895, 1896, 1892, 1893, 1894, 1892, 1891, 1892]
 ```
 
-2026-10-27 1,895 → 2026-11-29 1,891（-4）
+2026-10-28 1,895 → 2026-11-30 1,892（-3）
 
 
 ---

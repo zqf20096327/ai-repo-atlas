@@ -1,6 +1,6 @@
 # SedefVSR/SedefVSR
 
-⭐ 3 · 推送 2026-11-26 · [GitHub](https://github.com/SedefVSR/SedefVSR) · [官网](https://sedefvsr.nuhyurdu.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 视频超分工具：扩散模型 4x 放大，本地 NVIDIA GPU 运行**
 

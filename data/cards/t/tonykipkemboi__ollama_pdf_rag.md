@@ -1,6 +1,6 @@
 # tonykipkemboi/ollama_pdf_rag
 
-⭐ 551 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/tonykipkemboi/ollama_pdf_rag) · [官网](https://tonykipkemboi.github.io/ollama_pdf_rag/) · 个人维护
+⭐ 552 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/tonykipkemboi/ollama_pdf_rag) · [官网](https://tonykipkemboi.github.io/ollama_pdf_rag/) · 个人维护
 
 **本地 PDF 问答 RAG 全栈演示：用 Ollama 与 LangChain 对话文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonykipkemboi/ollama_pdf_rag 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 548 --> 552
-    line [550, 549, 550, 549, 550, 551, 550, 551, 551]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 548 --> 553
+    line [550, 549, 550, 549, 550, 551, 550, 551, 552]
 ```
 
-2026-10-27 550 → 2026-11-29 551（+1）
+2026-10-28 550 → 2026-11-30 552（+2）
 
 
 ---

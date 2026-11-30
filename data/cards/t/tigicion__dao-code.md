@@ -1,6 +1,6 @@
 # tigicion/dao-code
 
-⭐ 788 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
+⭐ 788 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
 
 **面向 DeepSeek V4 的终端编程 Agent，主打低成本缓存**
 
@@ -46,12 +46,12 @@ Dao Code（命令 dao）是运行在终端里的 TypeScript 编码助手：读�
 ```mermaid
 xychart-beta
     title "tigicion/dao-code 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-10", "2026-11-12", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-10", "2026-11-12", "2026-11-23", "2026-11-30"]
     y-axis "stars" 785 --> 789
     line [788, 786, 787, 786, 787, 788, 788]
 ```
 
-2026-10-27 788 → 2026-11-29 788（+0）
+2026-10-28 788 → 2026-11-30 788（+0）
 
 
 ---

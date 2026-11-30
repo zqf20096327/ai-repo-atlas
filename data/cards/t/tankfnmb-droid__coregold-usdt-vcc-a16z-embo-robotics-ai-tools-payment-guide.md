@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 20 --> 72
-    line [24, 39, 52, 68]
+    line [24, 39, 52, 68, 68]
 ```
 
-2026-11-26 24 → 2026-11-29 68（+44）
+2026-11-26 24 → 2026-11-30 68（+44）
 
 
 ---

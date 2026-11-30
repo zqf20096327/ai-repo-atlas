@@ -1,6 +1,6 @@
 # cognesy/instructor-php
 
-⭐ 328 · PHP · MIT · 推送 2026-11-02 · [GitHub](https://github.com/cognesy/instructor-php) · [官网](https://instructorphp.com) · 组织维护
+⭐ 328 · PHP · MIT · 推送 2026-11-29 · [GitHub](https://github.com/cognesy/instructor-php) · [官网](https://instructorphp.com) · 组织维护
 
 **PHP 的 LLM 结构化输出、统一推理 API 与 Agent SDK 组件库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cognesy/instructor-php 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-21", "2026-11-30"]
     y-axis "stars" 327 --> 330
     line [328, 329, 328, 328]
 ```
 
-2026-10-27 328 → 2026-11-29 328（+0）
+2026-10-28 328 → 2026-11-30 328（+0）
 
 
 ---

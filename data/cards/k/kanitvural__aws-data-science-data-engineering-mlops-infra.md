@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kanitvural/aws-data-science-data-engineering-mlops-infra 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "kanitvural/aws-data-science-data-engineering-mlops-infra 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 57 --> 60
-    line [58, 59, 58, 59, 59]
+    line [59, 58, 59, 59]
 ```
 
-2026-10-26 58 → 2026-11-29 59（+1）
+2026-10-27 59 → 2026-11-30 59（+0）
 
 
 ---

@@ -45,12 +45,12 @@ EPAM 维护的 Global Trusted Data Commons 门户，基于 React、Next.js 与 N
 ```mermaid
 xychart-beta
     title "epam/statgpt-global-trusted-data-commons 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-27 19 → 2026-11-29 19（+0）
+2026-10-28 19 → 2026-11-30 19（+0）
 
 
 ---

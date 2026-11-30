@@ -1,6 +1,6 @@
 # winlin926/dsh-carry
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
 **DSH 手机远程控制插件：扫码续聊、审批工具、预览文件**
 
@@ -40,6 +40,18 @@ DeepSeek Harness（DSH）的远程控制插件，将电脑上运行中的 DSH �
 
 > L14: `dsh-carry` 是 DeepSeek Harness（DSH）的远程控制插件，让你用手机浏览器接入电脑上正在运行的 DSH 实例。扫码配对后即可继续会话、审批工具请求、查看工作区文件或预览 HTML 页面——可用的会话、模
 > L43: 电脑端面板分为两个页签：「**连接与设备**」（首屏扫码主卡、已授权设备、公网与线路摘要、本机指纹与版本更新）与「**网络与公网**」（一键开启公网、固定公网域名与可复制接入命令、自托管中继、底部折叠的电脑代理与局域网 HTTPS
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "winlin926/dsh-carry 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

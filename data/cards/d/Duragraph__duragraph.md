@@ -1,6 +1,6 @@
 # Duragraph/duragraph
 
-⭐ 146 · Go · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Duragraph/duragraph) · [官网](https://duragraph.ai) · 组织维护
+⭐ 144 · Go · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Duragraph/duragraph) · [官网](https://duragraph.ai) · 组织维护
 
 **面向 AI agent 的自托管持久化工作流编排引擎（事件溯源）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Duragraph/duragraph 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 145 --> 163
-    line [161, 162, 161, 148, 146, 146]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 143 --> 163
+    line [161, 162, 161, 148, 146, 144]
 ```
 
-2026-10-27 161 → 2026-11-29 146（-15）
+2026-10-28 161 → 2026-11-30 144（-17）
 
 
 ---

@@ -45,13 +45,13 @@ DFAH-Bench 是一个金融 AI 研究工件与 alpha 阶段 Python 包（dfah-ben
 
 ```mermaid
 xychart-beta
-    title "ibm-client-engineering/output-drift-financial-llms 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "ibm-client-engineering/output-drift-financial-llms 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20, 18, 20, 20]
+    line [19, 20, 18, 20, 20]
 ```
 
-2026-10-27 18 → 2026-11-29 20（+2）
+2026-10-28 19 → 2026-11-30 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Jamessdevops/micracode
 
-⭐ 300 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Jamessdevops/micracode) · [官网](https://www.micracode.com/) · 个人维护
+⭐ 302 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Jamessdevops/micracode) · [官网](https://www.micracode.com/) · 个人维护
 
 **本地运行的 AI 网页应用生成器：自然语言描述生成代码**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jamessdevops/micracode 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 293 --> 302
-    line [295, 294, 295, 296, 297, 298, 299, 300, 301, 300]
+    title "Jamessdevops/micracode 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 293 --> 303
+    line [295, 294, 295, 296, 297, 298, 299, 300, 301, 300, 302]
 ```
 
-2026-10-27 295 → 2026-11-29 300（+5）
+2026-10-28 295 → 2026-11-30 302（+7）
 
 
 ---

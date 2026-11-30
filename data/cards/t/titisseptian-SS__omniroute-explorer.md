@@ -1,6 +1,6 @@
 # titisseptian-SS/omniroute-explorer
 
-⭐ 212 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/titisseptian-SS/omniroute-explorer) · 个人维护
+⭐ 212 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/titisseptian-SS/omniroute-explorer) · 个人维护
 
 **连接多提供商统一端点的 LLM 路由探索工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "titisseptian-SS/omniroute-explorer 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "titisseptian-SS/omniroute-explorer 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 0 --> 231
-    line [13, 212]
+    line [13, 212, 212]
 ```
 
-2026-11-28 13 → 2026-11-29 212（+199）
+2026-11-28 13 → 2026-11-30 212（+199）
 
 
 ---

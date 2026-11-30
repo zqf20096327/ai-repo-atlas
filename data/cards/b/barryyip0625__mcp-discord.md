@@ -1,6 +1,6 @@
 # barryyip0625/mcp-discord
 
-⭐ 114 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/barryyip0625/mcp-discord) · 个人维护
+⭐ 115 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/barryyip0625/mcp-discord) · 个人维护
 
 **让 AI 助手通过 MCP 协议操作 Discord 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "barryyip0625/mcp-discord 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 107 --> 115
-    line [108, 111, 112, 113, 114, 114]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 107 --> 116
+    line [108, 111, 112, 113, 114, 115]
 ```
 
-2026-10-27 108 → 2026-11-29 114（+6）
+2026-10-28 108 → 2026-11-30 115（+7）
 
 
 ---

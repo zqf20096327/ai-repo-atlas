@@ -44,13 +44,13 @@ SwiftUI 编写的 Mac 与 iOS 双端应用，通过 Apple Foundation Models 框�
 
 ```mermaid
 xychart-beta
-    title "Techopolis/AFM-Studio 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-29"]
+    title "Techopolis/AFM-Studio 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-29", "2026-11-30"]
     y-axis "stars" 17 --> 23
-    line [18, 20, 21, 22]
+    line [18, 20, 21, 22, 22]
 ```
 
-2026-10-27 18 → 2026-11-29 22（+4）
+2026-10-28 18 → 2026-11-30 22（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/data-enrichment
 
-⭐ 260 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/langchain-ai/data-enrichment) · 组织维护
+⭐ 261 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/langchain-ai/data-enrichment) · 组织维护
 
 **LangGraph Studio 数据富化 agent 模板：web 研究生成结构化数据**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/data-enrichment 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-12", "2026-11-29"]
+    title "langchain-ai/data-enrichment 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-12", "2026-11-29", "2026-11-30"]
     y-axis "stars" 257 --> 262
-    line [258, 259, 261, 260]
+    line [258, 259, 261, 260, 261]
 ```
 
-2026-10-27 258 → 2026-11-29 260（+2）
+2026-10-28 258 → 2026-11-30 261（+3）
 
 
 ---

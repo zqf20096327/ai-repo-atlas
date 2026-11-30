@@ -46,12 +46,12 @@ Python 库，检测 LLM agent 轨迹中的奖励作弊行为（如调用 sys.exi
 ```mermaid
 xychart-beta
     title "aerosta/rewardhackwatch 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-27 13 → 2026-11-29 13（+0）
+2026-10-28 13 → 2026-11-30 13（+0）
 
 
 ---

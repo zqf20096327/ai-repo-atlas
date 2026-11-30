@@ -1,6 +1,6 @@
 # longxiang-ai/TransNormal
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/longxiang-ai/TransNormal) · [官网](https://longxiang-ai.github.io/TransNormal/) · 组织维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/longxiang-ai/TransNormal) · [官网](https://longxiang-ai.github.io/TransNormal/) · 组织维护
 
 **面向透明物体的单步扩散法向估计模型（ICML 2026 论文官方实现）**
 
@@ -46,12 +46,12 @@ ICML 2026 论文 TransNormal 的官方实现：基于单步扩散模型，从单
 ```mermaid
 xychart-beta
     title "longxiang-ai/TransNormal 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-10-27 23 → 2026-11-29 23（+0）
+2026-10-28 23 → 2026-11-30 24（+1）
 
 
 ---

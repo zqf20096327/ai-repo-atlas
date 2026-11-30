@@ -1,6 +1,6 @@
 # Yanyi-He/ai-engineer-roadmap
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Yanyi-He/ai-engineer-roadmap) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Yanyi-He/ai-engineer-roadmap) · 个人维护 · 中文 README
 
 **基于 367 份真实 JD 的 AI 工程师学习路线图，中英双语**
 
@@ -40,6 +40,18 @@
 > L7: **What to learn to become an AI Engineer, in what order, and how to show you can do the job. Built from 367 real job
 > L11: Each of the 127 units lists what to know, how deep to go (explain, implement, diagnose or design), one free primary
 > L34: 4. Self-check questions: 381 interview-style questions, three per unit, for finding gaps before interviews.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yanyi-He/ai-engineer-roadmap 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-11-29 10 → 2026-11-30 12（+2）
 
 
 ---

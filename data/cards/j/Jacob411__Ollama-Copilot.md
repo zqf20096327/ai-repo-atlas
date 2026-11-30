@@ -1,6 +1,6 @@
 # Jacob411/Ollama-Copilot
 
-⭐ 85 · Python · 推送 2025-12-03 · [GitHub](https://github.com/Jacob411/Ollama-Copilot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Ollama 模型接入 Neovim 的 Copilot 式代码补全插件**
 

@@ -1,6 +1,6 @@
 # luomufanye-cloud/luomu-cad
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/luomufanye-cloud/luomu-cad) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 Agent 装上建筑/机械制图能力的 CAD Skill 与 MCP 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

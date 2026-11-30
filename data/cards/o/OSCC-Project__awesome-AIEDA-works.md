@@ -1,6 +1,6 @@
 # OSCC-Project/awesome-AIEDA-works
 
-⭐ 19 · 推送 2025-12-03 · [GitHub](https://github.com/OSCC-Project/awesome-AIEDA-works) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI for EDA 论文与工具策展清单：覆盖芯片设计自动化研究**
 

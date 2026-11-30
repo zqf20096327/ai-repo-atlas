@@ -45,12 +45,12 @@ MICCAI 2021 论文 Multiple Meta-model Quantifying for Medical Visual Question A
 ```mermaid
 xychart-beta
     title "aioz-ai/MICCAI21_MMQ 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-27 38 → 2026-11-29 38（+0）
+2026-10-28 38 → 2026-11-30 38（+0）
 
 
 ---

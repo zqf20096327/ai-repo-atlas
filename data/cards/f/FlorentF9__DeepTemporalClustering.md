@@ -45,12 +45,12 @@ Keras 实现的 Deep Temporal Clustering (DTC) 模型，对多元时间序列进
 ```mermaid
 xychart-beta
     title "FlorentF9/DeepTemporalClustering 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 239 --> 241
     line [240, 240]
 ```
 
-2026-10-27 240 → 2026-11-29 240（+0）
+2026-10-28 240 → 2026-11-30 240（+0）
 
 
 ---

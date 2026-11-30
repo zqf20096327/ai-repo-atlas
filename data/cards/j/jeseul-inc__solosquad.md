@@ -1,6 +1,6 @@
 # jeseul-inc/solosquad
 
-⭐ 29 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jeseul-inc/solosquad) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jeseul-inc/solosquad) · 组织维护
 
 **单人创始人的 Discord 多 agent 团队系统：1 Chief+14 agent 分工干活**
 
@@ -40,6 +40,18 @@
 > L5: > A 24/7 AI assistant system for solo founders, small teams, and n-jobbers — Discord bot + scheduled crons + team-ba
 > L7: Running a company alone doesn't mean working alone. SoloSquad gives you a virtual team — **1 Chief** (the only user-
 > L28: **Stack:** TypeScript + Node.js 20+ · Claude Code as the AI engine · file-based memory (JSONL)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jeseul-inc/solosquad 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-11-29 29 → 2026-11-30 29（+0）
 
 
 ---

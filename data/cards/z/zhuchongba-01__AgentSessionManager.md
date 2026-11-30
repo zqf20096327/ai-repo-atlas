@@ -1,6 +1,6 @@
 # zhuchongba-01/AgentSessionManager
 
-⭐ 22 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://github.com/zhuchongba-01/AgentSessionManager/releases) · 个人维护 · 中文 README
+⭐ 24 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://github.com/zhuchongba-01/AgentSessionManager/releases) · 个人维护 · 中文 README
 
 **七种本地编码 Agent 的会话管理桌面工具：浏览/清理历史会话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhuchongba-01/AgentSessionManager 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 17, 18, 21, 22]
+    title "zhuchongba-01/AgentSessionManager 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 14 --> 25
+    line [15, 16, 17, 18, 21, 22, 24]
 ```
 
-2026-10-27 15 → 2026-11-29 22（+7）
+2026-10-28 15 → 2026-11-30 24（+9）
 
 
 ---

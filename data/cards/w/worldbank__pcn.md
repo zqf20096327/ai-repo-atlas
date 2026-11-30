@@ -41,6 +41,18 @@ PCN 是一个在渲染层强制数字保真的协议：LLM 输出中的数字以
 > L42: - **TypeScript packages** (`packages/*`) — Published to npm under `@pcn-js/*`
 > L48: - **Python packages** (`python/*`) — Published to PyPI under `pcn-*`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "worldbank/pcn 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c290d3594bf5` · [字段定义](../../DATASET.md)*

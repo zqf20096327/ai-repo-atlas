@@ -1,6 +1,6 @@
 # OpenDCAI/DataMind
 
-⭐ 456 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/OpenDCAI/DataMind) · [官网](https://opendcai.github.io/DataMind-Doc) · 组织维护 · 中文 README
+⭐ 457 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/OpenDCAI/DataMind) · [官网](https://opendcai.github.io/DataMind-Doc) · 组织维护 · 中文 README
 
 **为 Codex agent 提供共享工作区数据层的插件**
 
@@ -46,12 +46,12 @@ DataMind 定位为 Codex 主 agent 的共享数据层：存储数据、执行工
 ```mermaid
 xychart-beta
     title "OpenDCAI/DataMind 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-29"]
-    y-axis "stars" 453 --> 457
-    line [455, 456, 455, 454, 455, 456, 456]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-30"]
+    y-axis "stars" 453 --> 458
+    line [455, 456, 455, 454, 455, 456, 457]
 ```
 
-2026-10-27 455 → 2026-11-29 456（+1）
+2026-10-28 455 → 2026-11-30 457（+2）
 
 
 ---

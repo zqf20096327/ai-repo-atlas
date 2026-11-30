@@ -1,6 +1,6 @@
 # 0xKoda/tracekit
 
-⭐ 14 · Rust · 推送 2026-02-21 · [GitHub](https://github.com/0xKoda/tracekit) · 个人维护
+⭐ 15 · Rust · 推送 2026-02-21 · [GitHub](https://github.com/0xKoda/tracekit) · 个人维护
 
 **Rust CLI：分析 AI 编码 agent 会话记录，定位 token/成本浪费**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xKoda/tracekit 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 15（+1）
 
 
 ---

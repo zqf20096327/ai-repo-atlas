@@ -1,10 +1,10 @@
 # NGT-labs/NGT
 
-⭐ 1,376 · C++ · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/NGT-labs/NGT) · 组织维护
+⭐ 1,376 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/NGT-labs/NGT) · 组织维护
 
-**高维向量近似最近邻搜索的图+树索引库**
+**面向开发者的高维向量近似最近邻检索库与工具**
 
-NGT 提供命令行工具与库，对高维向量数据（数十至数千维）执行近似最近邻搜索。包含三种方法：基础图+树索引 NGT、量化图 QG、可处理数十亿对象的 QBG；支持 L2、Cosine、内积、Jaccard 等多种距离函数与共享内存、大规模数据集构建参数。以源码编译安装为主，macOS 提供 Homebrew 预编译包，Python 可从 PyPI 安装，另有 Python/Ruby/PHP/Rust/Go/C/C++ 等语言绑定及 ngtd、vald 分布式服务。
+NGT 提供命令行工具与库，对高维向量空间（数十至数千维）的大规模数据执行近似最近邻搜索。包含三种方法：图与树混合的 NGT、量化图 QG、量化 Blob 图 QBG（可处理十亿级对象）。支持 L1/L2/Cosine/Angular/Hamming/Jaccard/内积等距离函数，对象可动态增删，提供共享内存选项以处理超出内存规模的索引，绑定 Python/Ruby/PHP/Rust/Go/C/C++ 等语言。QG 与 QBG 依赖 BLAS/LAPACK；Windows 构建仅支持 MinGW-w64，不支持 MSVC。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NGT 提供命令行工具与库，对高维向量数据（数十至数千维）�
 
 ## 能力要点
 
-- 三种索引方法：NGT（图+树）、QG（量化图）、QBG（可处理数十亿对象）
-- 支持 L1/L2/Cosine/Angular/Hamming/Jaccard/Poincare/Lorentz/内积等距离函数
-- 共享内存选项支持超出内存规模的索引与多进程复用
-- 多语言绑定与 ngtd/vald 分布式服务
+- 提供 NGT/QG/QBG 三种索引方法，QBG 可处理十亿级对象
+- 支持 9 种距离函数与 FP16/量化数据类型
+- 共享内存（内存映射文件）选项支持超内存规模索引
+- 绑定 Python/Ruby/PHP/Rust/Go/C/C++，并作为 LlamaIndex 向量存储提供
 
 ## 适用场景
 
-- 为图像搜索或词向量检索构建近似最近邻索引
-- 在数十亿级向量上做量化图检索
-- 通过 Python 包在 LlamaIndex 中作为向量存储使用
+- 为图像检索或嵌入向量搜索构建 ANN 索引
+- 需要动态增删向量对象的检索服务
+- 超出内存规模的大规模向量索引（共享内存/量化方案）
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ NGT 提供命令行工具与库，对高维向量数据（数十至数千维）�
 ## 证据(README 行号)
 
 > L7: **NGT** provides commands and a library for performing high-speed approximate nearest neighbor searches against a la
-> L27: - NGT: Graph and tree-based method
+> L118: - Supported distance functions: L1, L2, Cosine similarity, Angular, Hamming, Jaccard, Poincare, Lorentz, and Inner
+> L120: - Supported languages: Python, Ruby, PHP, Rust, Go, C, and C++
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NGT-labs/NGT 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 1374 --> 1378
     line [1375, 1376, 1377, 1375, 1376, 1376]
 ```
 
-2026-10-26 1,375 → 2026-11-29 1,376（+1）
+2026-10-27 1,375 → 2026-11-30 1,376（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `4ff7a0218df4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0861e64798da` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # BerriAI/inference-stack
 
-⭐ 31 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BerriAI/inference-stack) · [官网](https://inferencestack.io) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BerriAI/inference-stack) · [官网](https://inferencestack.io) · 组织维护
 
 **一键部署的开源推理栈：整合 LiteLLM、llm-d、vLLM 与 Grafana**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BerriAI/inference-stack 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 18 --> 32
-    line [19, 28, 31, 31]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 18 --> 33
+    line [19, 28, 31, 32]
 ```
 
-2026-11-23 19 → 2026-11-29 31（+12）
+2026-11-23 19 → 2026-11-30 32（+13）
 
 
 ---

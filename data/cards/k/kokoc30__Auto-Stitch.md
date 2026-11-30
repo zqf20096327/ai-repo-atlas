@@ -1,6 +1,6 @@
 # kokoc30/Auto-Stitch
 
-⭐ 3 · 推送 2026-11-07 · [GitHub](https://github.com/kokoc30/Auto-Stitch) · [官网](https://autostitch.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向创作者的 AI 剪辑平台：长视频转竖版短视频（产品展示）**
 

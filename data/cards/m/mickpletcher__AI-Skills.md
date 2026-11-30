@@ -1,6 +1,6 @@
 # mickpletcher/AI-Skills
 
-⭐ 24 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mickpletcher/AI-Skills) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mickpletcher/AI-Skills) · 个人维护
 
 **多平台 AI 技能库：为 Claude/ChatGPT/Copilot 等提供可复用技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mickpletcher/AI-Skills 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24, 24]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 19 --> 26
+    line [20, 21, 22, 23, 24, 25]
 ```
 
-2026-10-27 20 → 2026-11-29 24（+4）
+2026-10-28 20 → 2026-11-30 25（+5）
 
 
 ---

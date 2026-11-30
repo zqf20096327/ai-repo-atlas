@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 3 --> 22
-    line [4, 21]
+    line [4, 21, 21]
 ```
 
-2026-11-28 4 → 2026-11-29 21（+17）
+2026-11-28 4 → 2026-11-30 21（+17）
 
 
 ---

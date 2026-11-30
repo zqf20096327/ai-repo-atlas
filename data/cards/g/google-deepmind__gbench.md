@@ -1,6 +1,6 @@
 # google-deepmind/gbench
 
-⭐ 307 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
+⭐ 311 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
 
 **开源 LLM/VLM 性能与能力评测基准套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/gbench 星数(近 9 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 0 --> 336
-    line [12, 13, 14, 15, 105, 285, 298, 305, 307]
+    title "google-deepmind/gbench 星数(近 10 点)"
+    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 0 --> 340
+    line [12, 13, 14, 15, 105, 285, 298, 305, 307, 311]
 ```
 
-2026-11-11 12 → 2026-11-29 307（+295）
+2026-11-11 12 → 2026-11-30 311（+299）
 
 
 ---

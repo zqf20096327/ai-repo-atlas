@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 759 --> 761
     line [760, 760]
 ```
 
-2026-10-27 760 → 2026-11-29 760（+0）
+2026-10-28 760 → 2026-11-30 760（+0）
 
 
 ---

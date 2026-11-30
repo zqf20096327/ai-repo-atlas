@@ -1,6 +1,6 @@
 # songzhiyin/dsh-local-model
 
-⭐ 9 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/songzhiyin/dsh-local-model) · [官网](https://github.com/songzhiyin/dsh-local-model) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/songzhiyin/dsh-local-model) · [官网](https://github.com/songzhiyin/dsh-local-model) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 接入本地模型的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "songzhiyin/dsh-local-model 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 6, 7, 8, 9]
+    title "songzhiyin/dsh-local-model 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 6, 7, 8, 9, 10]
 ```
 
-2026-10-28 3 → 2026-11-29 9（+6）
+2026-10-28 3 → 2026-11-30 10（+7）
 
 
 ---

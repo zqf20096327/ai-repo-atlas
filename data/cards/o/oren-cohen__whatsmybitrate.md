@@ -1,6 +1,6 @@
 # oren-cohen/whatsmybitrate
 
-⭐ 33 · Python · 推送 2026-07-08 · [GitHub](https://github.com/oren-cohen/whatsmybitrate) · [官网](https://whatsmybitrate.com) · 个人维护
+⭐ 35 · Python · 推送 2026-07-08 · [GitHub](https://github.com/oren-cohen/whatsmybitrate) · [官网](https://whatsmybitrate.com) · 个人维护
 
 **批量分析音频文件质量指标并生成频谱图的命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oren-cohen/whatsmybitrate 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 26 --> 34
-    line [27, 29, 27, 31, 32, 33, 33]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 26 --> 36
+    line [27, 29, 27, 31, 32, 33, 35]
 ```
 
-2026-10-27 27 → 2026-11-29 33（+6）
+2026-10-28 27 → 2026-11-30 35（+8）
 
 
 ---

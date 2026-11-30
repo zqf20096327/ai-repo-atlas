@@ -1,6 +1,6 @@
 # lattice-writer/lattice
 
-⭐ 573 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 组织维护 · 中文 README
+⭐ 572 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/lattice-writer/lattice) · [官网](https://lattice-writer.github.io/lattice/) · 组织维护 · 中文 README
 
 **面向 macOS 学术写作者的本地优先 LaTeX 工作区，内置 AI agent**
 
@@ -46,13 +46,13 @@ Lattice 是一个本地优先的 LaTeX 写作应用：项目以普通磁盘文�
 
 ```mermaid
 xychart-beta
-    title "lattice-writer/lattice 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "lattice-writer/lattice 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 546 --> 575
-    line [548, 550, 557, 563, 569, 570, 573]
+    line [548, 550, 557, 563, 569, 570, 573, 572]
 ```
 
-2026-11-22 548 → 2026-11-29 573（+25）
+2026-11-22 548 → 2026-11-30 572（+24）
 
 
 ---

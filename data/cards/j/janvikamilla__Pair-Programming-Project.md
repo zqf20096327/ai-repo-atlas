@@ -1,6 +1,6 @@
 # janvikamilla/Pair-Programming-Project
 
-⭐ 3 · Python · 推送 2026-11-26 · [GitHub](https://github.com/janvikamilla/Pair-Programming-Project) · 个人维护
+⭐ 3 · Python · 推送 2026-11-29 · [GitHub](https://github.com/janvikamilla/Pair-Programming-Project) · 个人维护
 
 **Python 初学者的机器人末日生存文字模拟游戏合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "janvikamilla/Pair-Programming-Project 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-29 3（+0）
+2026-11-27 3 → 2026-11-30 3（+0）
 
 
 ---

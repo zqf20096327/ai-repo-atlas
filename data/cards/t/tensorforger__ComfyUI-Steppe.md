@@ -1,6 +1,6 @@
 # tensorforger/ComfyUI-Steppe
 
-⭐ 45 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护
+⭐ 106 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护
 
 **ComfyUI 潜空间生成式放大节点：图像视频 2×/4× 上采样与 2× 帧率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tensorforger/ComfyUI-Steppe 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 6 --> 48
-    line [9, 19, 29, 43, 45, 45]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 0 --> 115
+    line [9, 19, 29, 43, 45, 106]
 ```
 
-2026-11-23 9 → 2026-11-29 45（+36）
+2026-11-23 9 → 2026-11-30 106（+97）
 
 
 ---

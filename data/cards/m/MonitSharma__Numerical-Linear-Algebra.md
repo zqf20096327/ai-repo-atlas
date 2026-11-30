@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MonitSharma/Numerical-Linear-Algebra 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-10-27 51 → 2026-11-29 51（+0）
+2026-10-28 51 → 2026-11-30 51（+0）
 
 
 ---

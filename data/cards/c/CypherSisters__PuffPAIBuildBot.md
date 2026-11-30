@@ -1,6 +1,6 @@
 # CypherSisters/PuffPAIBuildBot
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/CypherSisters/PuffPAIBuildBot) · [官网](https://www.puffpai.com) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/CypherSisters/PuffPAIBuildBot) · [官网](https://www.puffpai.com) · 组织维护
 
 **本机自建私人 AI 机器人的构建向导：说需求，生成计划并搭建**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CypherSisters/PuffPAIBuildBot 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-29"]
+    title "CypherSisters/PuffPAIBuildBot 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 21
-    line [12, 10, 13, 14, 15, 16, 17, 18, 19, 20]
+    line [12, 10, 13, 14, 15, 16, 17, 18, 19, 20, 20]
 ```
 
-2026-10-27 12 → 2026-11-29 20（+8）
+2026-10-28 12 → 2026-11-30 20（+8）
 
 
 ---

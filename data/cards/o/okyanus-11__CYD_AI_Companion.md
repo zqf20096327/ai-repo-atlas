@@ -1,6 +1,6 @@
 # okyanus-11/CYD_AI_Companion
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/okyanus-11/CYD_AI_Companion) · 个人维护
 
 **ESP32 触摸屏设备上的 Wi-Fi AI 聊天固件，调用 Groq 接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -39,6 +39,18 @@
 
 > L3: Recovered ESP32-2432S028 touchscreen chat firmware using Wi-Fi and the Groq
 > L52: Requires an ESP32-2432S028 CYD, USB data cable, PlatformIO and a Groq API key. Copy the firmware's `config.example.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okyanus-11/CYD_AI_Companion 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-28 3 → 2026-11-30 3（+0）
 
 
 ---

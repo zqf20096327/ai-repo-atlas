@@ -1,6 +1,6 @@
 # FatelessAI/SkyrimNet-GamePlugin
 
-⭐ 391 · Papyrus · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/FatelessAI/SkyrimNet-GamePlugin) · [官网](https://fateless.ai) · 组织维护
+⭐ 392 · Papyrus · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/FatelessAI/SkyrimNet-GamePlugin) · [官网](https://fateless.ai) · 组织维护
 
 **让 Skyrim 全部 NPC 可对话、记忆、行动的 AI 模组**
 
@@ -46,12 +46,12 @@ SkyrimNet 是将 Skyrim 中每个角色变为可交互 AI NPC 的游戏模组：
 ```mermaid
 xychart-beta
     title "FatelessAI/SkyrimNet-GamePlugin 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 389 --> 392
-    line [390, 391, 391]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 389 --> 393
+    line [390, 391, 392]
 ```
 
-2026-11-25 390 → 2026-11-29 391（+1）
+2026-11-25 390 → 2026-11-30 392（+2）
 
 
 ---

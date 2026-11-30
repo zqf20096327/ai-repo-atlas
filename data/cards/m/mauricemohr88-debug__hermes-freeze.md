@@ -41,6 +41,18 @@ Hermes Agent 的插件：让 agent 完成一次任务时通过 hooks 记录每�
 > L60: 4. **Replay.** `hermes freeze run <name>` calls Hermes' own tools through `ctx.dispatch_tool`,
 > L163: - Needs Hermes 0.23.0 or later.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mauricemohr88-debug/hermes-freeze 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `45bbbb2c14eb` · [字段定义](../../DATASET.md)*

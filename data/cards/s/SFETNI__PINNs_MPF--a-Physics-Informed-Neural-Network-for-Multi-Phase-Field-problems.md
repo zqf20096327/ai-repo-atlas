@@ -45,12 +45,12 @@ PINNs-MPF 是随论文（Elfetni & Darvishi Kamachali, EABE 176 (2025) 106200）
 ```mermaid
 xychart-beta
     title "SFETNI/PINNs_MPF--a-Physics-Informed-Neural-Network-for-Multi-Phase-Field-problems 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 24, 25, 25]
 ```
 
-2026-10-27 24 → 2026-11-29 25（+1）
+2026-10-28 24 → 2026-11-30 25（+1）
 
 
 ---

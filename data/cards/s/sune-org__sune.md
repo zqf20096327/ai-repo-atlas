@@ -1,6 +1,6 @@
 # sune-org/sune
 
-⭐ 50 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 组织维护
+⭐ 50 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 组织维护
 
 **OpenRouter 聊天前端，附 Android 应用与 GitHub 同步**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sune-org/sune 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-19", "2026-11-29", "2026-11-30"]
     y-axis "stars" 47 --> 51
-    line [48, 49, 48, 49, 50]
+    line [49, 48, 49, 50, 50]
 ```
 
-2026-10-27 48 → 2026-11-29 50（+2）
+2026-10-28 49 → 2026-11-30 50（+1）
 
 
 ---

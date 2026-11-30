@@ -1,6 +1,6 @@
 # Etamus/NeveAI
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
 
 **本地优先隐私 AI 生态平台：离线运行 LLM 与文档、语音、图像等工具**
 
@@ -47,12 +47,12 @@ NeveAI 是一个本地运行的 AI 编排生态，围绕 FastAPI 后端与 Svelt
 ```mermaid
 xychart-beta
     title "Etamus/NeveAI 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-11-30"]
     y-axis "stars" 64 --> 67
     line [65, 66, 65, 66, 65, 66, 66]
 ```
 
-2026-10-27 65 → 2026-11-29 66（+1）
+2026-10-28 65 → 2026-11-30 66（+1）
 
 
 ---

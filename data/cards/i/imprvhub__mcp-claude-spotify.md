@@ -1,6 +1,6 @@
 # imprvhub/mcp-claude-spotify
 
-⭐ 56 · TypeScript · MPL-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/imprvhub/mcp-claude-spotify) · 个人维护
+⭐ 57 · TypeScript · MPL-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/imprvhub/mcp-claude-spotify) · 个人维护
 
 **让 Claude Desktop 通过 MCP 操作 Spotify 的服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "imprvhub/mcp-claude-spotify 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-16", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56]
+    title "imprvhub/mcp-claude-spotify 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-16", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 52 --> 58
+    line [53, 54, 55, 56, 57]
 ```
 
-2026-10-27 53 → 2026-11-29 56（+3）
+2026-10-28 53 → 2026-11-30 57（+4）
 
 
 ---

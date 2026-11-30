@@ -1,6 +1,6 @@
 # sickpyramid/ReaFuse
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/sickpyramid/ReaFuse) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-10-15 · [GitHub](https://github.com/sickpyramid/ReaFuse) · 个人维护
 
 **基于 REA 的 CLI：拆解两个项目并融合生成一个新项目**
 
@@ -46,12 +46,12 @@ ReaFuse 是构建在 REA（Reverse Engineer Anything）之上的 Node.js CLI 工
 ```mermaid
 xychart-beta
     title "sickpyramid/ReaFuse 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 5 --> 14
-    line [7, 6, 7, 8, 9, 10, 12, 13, 13]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 5 --> 15
+    line [7, 6, 7, 8, 9, 10, 12, 13, 14]
 ```
 
-2026-10-27 7 → 2026-11-29 13（+6）
+2026-10-28 7 → 2026-11-30 14（+7）
 
 
 ---

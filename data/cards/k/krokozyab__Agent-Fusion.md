@@ -1,6 +1,6 @@
 # krokozyab/Agent-Fusion
 
-⭐ 74 · Kotlin · MIT · 推送 2026-06-20 · [GitHub](https://github.com/krokozyab/Agent-Fusion) · 个人维护
+⭐ 75 · Kotlin · MIT · 推送 2026-06-20 · [GitHub](https://github.com/krokozyab/Agent-Fusion) · 个人维护
 
 **本地 RAG 语义搜索 MCP 服务器，供多个 AI 编码助手检索代码与文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "krokozyab/Agent-Fusion 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 73, 74, 74]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 73, 74, 75]
 ```
 
-2026-10-27 73 → 2026-11-29 74（+1）
+2026-10-28 73 → 2026-11-30 75（+2）
 
 
 ---

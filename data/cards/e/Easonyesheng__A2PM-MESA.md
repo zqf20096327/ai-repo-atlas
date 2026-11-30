@@ -1,6 +1,6 @@
 # Easonyesheng/A2PM-MESA
 
-⭐ 172 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/Easonyesheng/A2PM-MESA) · 个人维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Easonyesheng/A2PM-MESA) · 个人维护 · 中文 README
 
 **面向图像特征匹配的 Area to Point Matching 框架实现**
 
@@ -46,12 +46,12 @@ Area to Point Matching（A2PM）框架的用户友好实现，包含 SGAM（PR'2
 ```mermaid
 xychart-beta
     title "Easonyesheng/A2PM-MESA 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-10-27 172 → 2026-11-29 172（+0）
+2026-10-28 172 → 2026-11-30 172（+0）
 
 
 ---

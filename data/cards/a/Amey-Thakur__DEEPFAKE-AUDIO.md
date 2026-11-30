@@ -1,6 +1,6 @@
 # Amey-Thakur/DEEPFAKE-AUDIO
 
-⭐ 77 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Amey-Thakur/DEEPFAKE-AUDIO) · [官网](https://huggingface.co/spaces/ameythakur/Deepfake-Audio) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Amey-Thakur/DEEPFAKE-AUDIO) · [官网](https://huggingface.co/spaces/ameythakur/Deepfake-Audio) · 个人维护
 
 **基于 SV2TTS 的零样本人声克隆语音合成工作室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Amey-Thakur/DEEPFAKE-AUDIO 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-10-28", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 79]
 ```
 
-2026-10-27 76 → 2026-11-29 77（+1）
+2026-10-28 76 → 2026-11-30 79（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # 4ditya-sharma/job-radar
 
-⭐ 9 · Python · 推送 2026-11-28 · [GitHub](https://github.com/4ditya-sharma/job-radar) · [官网](https://4ditya-sharma.github.io/job-radar/) · 个人维护
+⭐ 11 · Python · 推送 2026-11-29 · [GitHub](https://github.com/4ditya-sharma/job-radar) · [官网](https://4ditya-sharma.github.io/job-radar/) · 个人维护
 
 **面向印度/远程应届生的每日技术职位聚合清单**
 
@@ -39,6 +39,18 @@
 
 > L15: - **Every morning** (about 7:45 am India time) a small Python program runs free on GitHub Actions. No server, no lo
 > L30: The labels come from simple rules on the posting's text, tuned for a B.Tech student graduating in 2028. Always read
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "4ditya-sharma/job-radar 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 8 --> 12
+    line [9, 11]
+```
+
+2026-11-29 9 → 2026-11-30 11（+2）
 
 
 ---

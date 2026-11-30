@@ -1,6 +1,6 @@
 # dodo-labs-ai/mem-forge
 
-⭐ 106 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/dodo-labs-ai/mem-forge) · [官网](https://dodolabs.dev/memforge) · 组织维护
+⭐ 106 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dodo-labs-ai/mem-forge) · [官网](https://dodolabs.dev/memforge) · 组织维护
 
 **为编码 agent 构建团队记忆层：把文档/工单/聊天变成可引用的事实库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dodo-labs-ai/mem-forge 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-23", "2026-11-28", "2026-11-30"]
     y-axis "stars" 3 --> 115
     line [12, 17, 26, 89, 104, 103, 104, 105, 106, 106]
 ```
 
-2026-10-31 12 → 2026-11-29 106（+94）
+2026-10-31 12 → 2026-11-30 106（+94）
 
 
 ---

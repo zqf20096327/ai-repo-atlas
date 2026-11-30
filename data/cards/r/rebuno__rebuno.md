@@ -1,6 +1,6 @@
 # rebuno/rebuno
 
-⭐ 10 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/rebuno/rebuno) · [官网](https://rebuno.io) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/rebuno/rebuno) · [官网](https://rebuno.io) · 个人维护
 
 **给生产级 AI agent 的持久化执行运行时与护栏**
 
@@ -46,12 +46,12 @@ Rebuno 是面向生产 agent 的开源执行运行时：把每次工具调用和
 ```mermaid
 xychart-beta
     title "rebuno/rebuno 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-11-29"]
+    x-axis ["2026-10-31", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-31 10 → 2026-11-29 10（+0）
+2026-10-31 10 → 2026-11-30 10（+0）
 
 
 ---

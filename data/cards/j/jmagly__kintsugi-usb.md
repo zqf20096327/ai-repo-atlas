@@ -1,6 +1,6 @@
 # jmagly/kintsugi-usb
 
-⭐ 18 · Shell · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/kintsugi-usb) · 个人维护
+⭐ 19 · Shell · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/kintsugi-usb) · 个人维护
 
 **给家用实验室/小机队运维者的 AI 辅助救援启动 U 盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jmagly/kintsugi-usb 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 14, 18, 18]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 14, 18, 19]
 ```
 
-2026-10-27 14 → 2026-11-29 18（+4）
+2026-10-28 14 → 2026-11-30 19（+5）
 
 
 ---

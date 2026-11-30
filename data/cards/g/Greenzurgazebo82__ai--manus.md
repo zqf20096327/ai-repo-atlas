@@ -1,6 +1,6 @@
 # Greenzurgazebo82/ai--manus
 
-⭐ 91 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Greenzurgazebo82/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Greenzurgazebo82/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 描述 Manus 为一个自主 AI agent，以用户名义编写并执行脚
 ```mermaid
 xychart-beta
     title "Greenzurgazebo82/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 18 --> 176
-    line [31, 163, 91, 91]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 14 --> 176
+    line [31, 163, 91, 27]
 ```
 
-2026-11-13 31 → 2026-11-29 91（+60）
+2026-11-13 31 → 2026-11-30 27（-4）
 
 
 ---

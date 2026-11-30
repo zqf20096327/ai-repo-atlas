@@ -1,6 +1,6 @@
 # darfaz/clawmoat
 
-⭐ 45 · JavaScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/darfaz/clawmoat) · [官网](https://clawmoat.com) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/darfaz/clawmoat) · [官网](https://clawmoat.com) · 个人维护
 
 **开源 agent 防火墙：拦截桌面 AI agent 的注入、泄密与危险工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "darfaz/clawmoat 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-10-27 45 → 2026-11-29 45（+0）
+2026-10-28 45 → 2026-11-30 46（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sami-mag07/ultimate-scraper-agent
 
-⭐ 36 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/sami-mag07/ultimate-scraper-agent) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/sami-mag07/ultimate-scraper-agent) · 个人维护
 
 **给 Claude Code 的研究技能与子代理：多引擎搜索加引用核验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sami-mag07/ultimate-scraper-agent 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 35 --> 42
-    line [41, 36, 36]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 34 --> 42
+    line [41, 36, 35]
 ```
 
-2026-10-27 41 → 2026-11-29 36（-5）
+2026-10-28 41 → 2026-11-30 35（-6）
 
 
 ---

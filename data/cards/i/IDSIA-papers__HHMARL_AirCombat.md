@@ -1,6 +1,6 @@
 # IDSIA-papers/HHMARL_AirCombat
 
-⭐ 26 · Python · 推送 2026-11-09 · [GitHub](https://github.com/IDSIA-papers/HHMARL_AirCombat) · 组织维护
+⭐ 27 · Python · 推送 2026-11-09 · [GitHub](https://github.com/IDSIA-papers/HHMARL_AirCombat) · 组织维护
 
 **空战模拟的异构分层多智能体强化学习官方实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IDSIA-papers/HHMARL_AirCombat 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 25, 26, 26]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 25, 26, 27]
 ```
 
-2026-10-27 25 → 2026-11-29 26（+1）
+2026-10-28 25 → 2026-11-30 27（+2）
 
 
 ---

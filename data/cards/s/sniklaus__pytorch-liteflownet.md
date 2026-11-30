@@ -1,6 +1,6 @@
 # sniklaus/pytorch-liteflownet
 
-⭐ 432 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/sniklaus/pytorch-liteflownet) · 个人维护
+⭐ 432 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/pytorch-liteflownet) · 个人维护
 
 **给开发者用的 LiteFlowNet 光流估计 PyTorch 复现**
 
@@ -44,12 +44,12 @@ LiteFlowNet 光流估计网络的个人 PyTorch 复现，目标与官方 Caffe �
 ```mermaid
 xychart-beta
     title "sniklaus/pytorch-liteflownet 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-11-16", "2026-11-20", "2026-11-30"]
     y-axis "stars" 431 --> 435
     line [434, 432, 432]
 ```
 
-2026-11-16 434 → 2026-11-29 432（-2）
+2026-11-16 434 → 2026-11-30 432（-2）
 
 
 ---

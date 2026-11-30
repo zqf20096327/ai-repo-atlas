@@ -1,6 +1,6 @@
 # Rexoplanets/layout-studio-moss-image-comfy-node
 
-⭐ 5 · HTML · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node) · [官网](https://rexoplanets.github.io/layout-studio-moss-image/Layout_Studio_for_MOSS_Image.html) · 个人维护
+⭐ 6 · HTML · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/Rexoplanets/layout-studio-moss-image-comfy-node) · [官网](https://rexoplanets.github.io/layout-studio-moss-image/Layout_Studio_for_MOSS_Image.html) · 个人维护
 
 **为 MOSS-Image 用户可视化绘制 bbox 布局提示词的 ComfyUI 节点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Rexoplanets/layout-studio-moss-image-comfy-node 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-25", "2026-11-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-25 5 → 2026-11-29 5（+0）
+2026-11-25 5 → 2026-11-30 6（+1）
 
 
 ---

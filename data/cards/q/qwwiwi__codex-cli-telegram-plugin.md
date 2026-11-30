@@ -1,6 +1,6 @@
 # qwwiwi/codex-cli-telegram-plugin
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qwwiwi/codex-cli-telegram-plugin) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/qwwiwi/codex-cli-telegram-plugin) · 个人维护
 
 **把 OpenAI Codex CLI 接入私人 Telegram 聊天的桥接服务**
 
@@ -46,12 +46,12 @@ Bun/TypeScript 编写的 Telegram bot 与 Codex CLI 之间的桥：以子进程�
 ```mermaid
 xychart-beta
     title "qwwiwi/codex-cli-telegram-plugin 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-28", "2026-11-30"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-28 6 → 2026-11-29 6（+0）
+2026-11-28 6 → 2026-11-30 7（+1）
 
 
 ---

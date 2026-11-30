@@ -1,6 +1,6 @@
 # fkxianzhou/ComfyUI-Jimeng-API
 
-⭐ 90 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fkxianzhou/ComfyUI-Jimeng-API) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fkxianzhou/ComfyUI-Jimeng-API) · 个人维护 · 中文 README
 
 **ComfyUI 节点插件：接入火山方舟即梦/豆包模型生成图像与视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fkxianzhou/ComfyUI-Jimeng-API 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-10", "2026-11-11", "2026-11-18", "2026-11-30"]
     y-axis "stars" 88 --> 92
     line [90, 91, 90, 91, 89, 90, 90]
 ```
 
-2026-10-27 90 → 2026-11-29 90（+0）
+2026-10-28 90 → 2026-11-30 90（+0）
 
 
 ---

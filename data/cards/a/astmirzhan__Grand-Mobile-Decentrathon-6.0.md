@@ -1,6 +1,6 @@
 # astmirzhan/Grand-Mobile-Decentrathon-6.0
 
-⭐ 3 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/astmirzhan/Grand-Mobile-Decentrathon-6.0) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/astmirzhan/Grand-Mobile-Decentrathon-6.0) · 组织维护
 
 **面向 Flutter ARB 文件的本地化 QA 工具：代码检查加 LLM 分析**
 
@@ -39,6 +39,18 @@ locqa 对 Flutter ARB 翻译文件做质量检查：与源文件逐键对比，�
 
 > L29: |**Works without keys**|Yes. Code checks run offline with `--no-llm`. The LLM adds meaning checks|
 > L32: stand out. The LLM is used only where code cannot decide (calques, length overflow, wrong meaning).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "astmirzhan/Grand-Mobile-Decentrathon-6.0 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-29 3 → 2026-11-30 4（+1）
 
 
 ---

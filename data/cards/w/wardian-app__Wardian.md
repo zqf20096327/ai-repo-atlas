@@ -1,6 +1,6 @@
 # wardian-app/Wardian
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wardian-app/Wardian) · [官网](https://wardian.org) · 组织维护
 
 **本地桌面端多 CLI Agent 编排与可视化管理工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -39,6 +39,18 @@
 
 > L24: Use it to spawn specialized agents, monitor their progress, hand work between them, collect completed output, and a
 > L95: Wardian supports six provider CLIs today and adapts each runtime into the same agent lifecycle, telemetry, skill, a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wardian-app/Wardian 星数(近 2 点)"
+    x-axis ["2026-11-28", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-28 10 → 2026-11-30 10（+0）
 
 
 ---

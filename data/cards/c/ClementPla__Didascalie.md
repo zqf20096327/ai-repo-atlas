@@ -1,6 +1,6 @@
 # ClementPla/Didascalie
 
-⭐ 10 · TypeScript · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/ClementPla/Didascalie) · [官网](https://didascalie.readthedocs.io/en/latest/) · 个人维护
+⭐ 10 · TypeScript · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/ClementPla/Didascalie) · [官网](https://didascalie.readthedocs.io/en/latest/) · 个人维护
 
 **给临床与科研人员的本地医学图像标注桌面工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ClementPla/Didascalie 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 10（+0）
 
 
 ---

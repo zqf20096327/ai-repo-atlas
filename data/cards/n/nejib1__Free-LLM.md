@@ -1,16 +1,16 @@
 # nejib1/Free-LLM
 
-⭐ 1,165 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
+⭐ 1,176 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
 
-**免费 LLM API 目录与聚合路由器：聚合 79 家免费供应商于单一端点**
+**免费 LLM API 目录与路由器：聚合 75 家免费额度入口**
 
-仓库由两部分组成：一是每晚从 free-llm.com 数据库重建的免费 LLM API 目录，覆盖 79 家供应商、460+ 免费模型，逐条记录速率限制、是否需要信用卡/手机号/邮箱，并跟踪免费层变动日志；二是 Free-LLM Router，将多个免费 key 聚合在一个 OpenAI 与 Anthropic 兼容的本地端点后，请求按可用性自动切换到下一个供应商。通过 npm 全局安装后运行 free-llm 命令，附带 Claude Code、Codex、Cursor、OpenCode 的配置指引。面向想零成本使用 LLM API 的开发者。
+每晚从 free-llm.com 数据库重建的免费 LLM API 聚合清单，覆盖 75 家提供商、450+ 免费模型，标注各家是否需信用卡/手机号/邮箱、速率与每日限额，并提供每日可用性检测（STATUS.md）。附带的 Free-LLM Router 通过 npm 全局安装后在本地运行，把多个免费 key 叠在同一个 OpenAI/Anthropic 兼容端点后，带故障转移；密钥本地加密存储，零依赖、无遥测。另提供 JSON 数据源与 Agent Skill。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 460+ 免费模型目录，标注限额、注册要求与免费层变动日志
-- Router 将多个免费 key 聚合为单一 OpenAI/Anthropic 兼容端点，配额耗尽自动切换
-- key 加密存储于本地、无账号、无遥测、零依赖
-- 提供 Claude Code / Codex / Cursor / OpenCode 一键接入配置
+- 75 家免费提供商、450+ 免费模型的清单，每晚自动重建并每日验证可用性
+- Free-LLM Router：单一 OpenAI/Anthropic 兼容端点聚合多个免费 key，含故障转移
+- 标注各提供商的注册门槛（无卡/邮箱/手机号）与速率限额
+- 提供 15 个框架接入起始模板、JSON 数据源与 Agent Skill
 
 ## 适用场景
 
-- 零预算下查找当前可用的免费 LLM API 及其限额
-- 让编程 agent（Claude Code/Codex/Cursor）跑在免费模型上
-- 多个小额免费计划聚合成一个大配额池自动故障切换
-- 本地运行 Ollama 等自托管方案实现无限私用
+- 为 Claude Code、Codex、Cursor 等编码代理配置免费模型接入
+- 某家免费额度用尽时通过路由器自动切换到其他可用提供商
+- 查找某个开源模型当前在哪些平台有免费入口
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L19: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
 > L24: - 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
-> L88: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
-> L99: - **One address, every free key**: OpenAI, Anthropic Messages, Codex Responses, Ollama and MCP APIs
+> L91: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nejib1/Free-LLM 星数(近 10 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 1048 --> 1175
-    line [1058, 1068, 1073, 1081, 1087, 1099, 1117, 1143, 1155, 1165]
+    title "nejib1/Free-LLM 星数(近 11 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 1047 --> 1187
+    line [1058, 1068, 1073, 1081, 1087, 1099, 1117, 1143, 1155, 1165, 1176]
 ```
 
-2026-11-19 1,058 → 2026-11-29 1,165（+107）
+2026-11-19 1,058 → 2026-11-30 1,176（+118）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3eea0ee33258` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `33b71e381232` · [字段定义](../../DATASET.md)*

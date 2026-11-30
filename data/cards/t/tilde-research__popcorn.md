@@ -1,6 +1,6 @@
 # tilde-research/popcorn
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/tilde-research/popcorn) · [官网](https://tilde-research.github.io/popcorn/) · 个人维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-08-15 · [GitHub](https://github.com/tilde-research/popcorn) · [官网](https://tilde-research.github.io/popcorn/) · 个人维护
 
 **PyTorch 高性能 ML kernel 的开发与自动分发调度库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tilde-research/popcorn 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-10-28", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-10-27 38 → 2026-11-29 39（+1）
+2026-10-28 38 → 2026-11-30 40（+2）
 
 
 ---

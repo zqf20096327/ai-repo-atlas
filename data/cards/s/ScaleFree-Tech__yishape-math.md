@@ -1,6 +1,6 @@
 # ScaleFree-Tech/yishape-math
 
-⭐ 233 · Java · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ScaleFree-Tech/yishape-math) · 组织维护 · 中文 README
+⭐ 234 · Java · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/ScaleFree-Tech/yishape-math) · 组织维护 · 中文 README
 
 **Java 数学计算库：为开发者提供 NumPy 风格运算与 ML**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ScaleFree-Tech/yishape-math 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-26", "2026-11-30"]
     y-axis "stars" 232 --> 253
-    line [252, 235, 236, 235, 233, 233]
+    line [252, 235, 236, 235, 233, 234]
 ```
 
-2026-10-27 252 → 2026-11-29 233（-19）
+2026-10-28 252 → 2026-11-30 234（-18）
 
 
 ---

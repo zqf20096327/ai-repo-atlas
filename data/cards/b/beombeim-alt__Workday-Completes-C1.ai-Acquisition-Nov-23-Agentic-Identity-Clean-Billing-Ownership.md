@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 11 --> 62
-    line [15, 29, 42, 58]
+    line [15, 29, 42, 58, 58]
 ```
 
-2026-11-26 15 → 2026-11-29 58（+43）
+2026-11-26 15 → 2026-11-30 58（+43）
 
 
 ---

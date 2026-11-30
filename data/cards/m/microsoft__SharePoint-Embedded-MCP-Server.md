@@ -46,12 +46,12 @@ Microsoft 维护的 Model Context Protocol 服务器，以 stdio 方式经 npx �
 ```mermaid
 xychart-beta
     title "microsoft/SharePoint-Embedded-MCP-Server 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-23", "2026-11-30"]
     y-axis "stars" 13 --> 16
     line [14, 15, 14, 14]
 ```
 
-2026-10-26 14 → 2026-11-29 14（+0）
+2026-10-27 14 → 2026-11-30 14（+0）
 
 
 ---

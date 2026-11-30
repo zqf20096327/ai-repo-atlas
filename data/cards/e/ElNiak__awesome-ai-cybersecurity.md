@@ -1,6 +1,6 @@
 # ElNiak/awesome-ai-cybersecurity
 
-⭐ 166 · CC0-1.0 · 推送 2026-10-29 · [GitHub](https://github.com/ElNiak/awesome-ai-cybersecurity) · 个人维护
+⭐ 167 · CC0-1.0 · 推送 2026-10-29 · [GitHub](https://github.com/ElNiak/awesome-ai-cybersecurity) · 个人维护
 
 **网络安全领域 AI 资源清单：为从业者与研究者组织学习与研究素材**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ElNiak/awesome-ai-cybersecurity 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 161 --> 167
-    line [162, 163, 164, 162, 164, 166, 166]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 161 --> 168
+    line [162, 163, 164, 162, 164, 166, 167]
 ```
 
-2026-10-27 162 → 2026-11-29 166（+4）
+2026-10-28 162 → 2026-11-30 167（+5）
 
 
 ---

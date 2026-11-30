@@ -1,6 +1,6 @@
 # workflowcad/Workflow-CAD
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/workflowcad/Workflow-CAD) · [官网](https://workflowcad.github.io/) · 组织维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/workflowcad/Workflow-CAD) · [官网](https://workflowcad.github.io/) · 组织维护 · 中文 README
 
 **驱动 SolidWorks 的 agentic CAD 建模系统与 200 任务基准**
 
@@ -41,6 +41,18 @@ Workflow-CAD 是一个闭环 agentic CAD 建模系统的论文官方实现，驱
 > L5: **Workflow-CAD** is a closed-loop agentic CAD modeling system that drives native **SolidWorks**. Its action
 > L11: **Workflow-CAD-Bench** is a 200-task benchmark for agentic CAD modeling:
 > L19: This repository contains everything needed to build the agent on one Windows PC and run the full
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "workflowcad/Workflow-CAD 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-29 4 → 2026-11-30 4（+0）
 
 
 ---

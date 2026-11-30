@@ -45,13 +45,13 @@ markitdown-rs 将 PDF、Word、PowerPoint、Excel、HTML、EPUB、Outlook 消息
 
 ```mermaid
 xychart-beta
-    title "majiayu000/markitdown-rs 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-26", "2026-11-29"]
+    title "majiayu000/markitdown-rs 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5, 4]
+    line [3, 4, 5, 4, 4]
 ```
 
-2026-11-08 3 → 2026-11-29 4（+1）
+2026-11-08 3 → 2026-11-30 4（+1）
 
 
 ---

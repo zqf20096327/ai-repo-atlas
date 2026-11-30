@@ -40,6 +40,18 @@
 > L3: > A curated list of reinforcement learning environments - from classic control to the **LLM-agent training environme
 > L9: ## Contents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NafiGit/awesome-rl-environments 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e5cea5c8e0e3` · [字段定义](../../DATASET.md)*

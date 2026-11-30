@@ -1,6 +1,6 @@
 # better-agent/better-agent
 
-⭐ 118 · TypeScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/better-agent/better-agent) · [官网](https://www.better-agent.com) · 组织维护
+⭐ 119 · TypeScript · MIT · 推送 2026-06-01 · [GitHub](https://github.com/better-agent/better-agent) · [官网](https://www.better-agent.com) · 组织维护
 
 **构建有类型、可持久化 AI Agent 应用的 TypeScript 框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "better-agent/better-agent 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 117 --> 119
-    line [118, 118]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 117 --> 120
+    line [118, 119]
 ```
 
-2026-10-27 118 → 2026-11-29 118（+0）
+2026-10-28 118 → 2026-11-30 119（+1）
 
 
 ---

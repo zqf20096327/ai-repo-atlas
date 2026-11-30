@@ -44,12 +44,12 @@ Devinterview.io 机器学习/数据科学面试题库中的 LightGBM 专题，�
 ```mermaid
 xychart-beta
     title "Devinterview-io/light-gbm-interview-questions 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 10（+0）
 
 
 ---

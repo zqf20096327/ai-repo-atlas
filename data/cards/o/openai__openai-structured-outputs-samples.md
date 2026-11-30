@@ -43,13 +43,13 @@ OpenAI 维护的示例代码仓库，演示 Structured Outputs API 特性：通�
 
 ```mermaid
 xychart-beta
-    title "openai/openai-structured-outputs-samples 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    title "openai/openai-structured-outputs-samples 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
     y-axis "stars" 685 --> 691
-    line [686, 688, 686, 689, 690, 690]
+    line [688, 686, 689, 690, 690]
 ```
 
-2026-10-27 686 → 2026-11-29 690（+4）
+2026-10-28 688 → 2026-11-30 690（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # alberto-rota/UnReflectAnything
 
-⭐ 43 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/alberto-rota/UnReflectAnything) · [官网](https://alberto-rota.github.io/UnReflectAnything/) · 组织维护
 
 **RGB 图像镜面高光去除模型，输出纯漫反射图像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alberto-rota/UnReflectAnything 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-15", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43, 43]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-15", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 39 --> 45
+    line [40, 41, 42, 43, 44]
 ```
 
-2026-10-27 40 → 2026-11-29 43（+3）
+2026-10-28 40 → 2026-11-30 44（+4）
 
 
 ---

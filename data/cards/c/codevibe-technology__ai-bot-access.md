@@ -1,6 +1,6 @@
 # codevibe-technology/ai-bot-access
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/codevibe-technology/ai-bot-access) · [官网](https://codevibe.in/tools/ai-bot-access) · 组织维护
+⭐ 7 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/codevibe-technology/ai-bot-access) · [官网](https://codevibe.in/tools/ai-bot-access) · 组织维护
 
 **网站管理员检测 AI 爬虫能否真实读取站点的 CLI 审计工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "codevibe-technology/ai-bot-access 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-11-12 3 → 2026-11-29 6（+3）
+2026-11-12 3 → 2026-11-30 7（+4）
 
 
 ---

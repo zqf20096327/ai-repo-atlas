@@ -1,6 +1,6 @@
 # ameenmv/software-factory
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ameenmv/software-factory) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ameenmv/software-factory) · 个人维护
 
 **以 Claude 为编排者、廉价模型为实现者的软件开发流水线参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ameenmv/software-factory 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-26 4 → 2026-11-29 4（+0）
+2026-11-26 4 → 2026-11-30 5（+1）
 
 
 ---

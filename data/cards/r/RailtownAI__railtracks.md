@@ -1,6 +1,6 @@
 # RailtownAI/railtracks
 
-⭐ 234 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/RailtownAI/railtracks) · [官网](https://docs.railtracks.org/) · 组织维护
+⭐ 235 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/RailtownAI/railtracks) · [官网](https://docs.railtracks.org/) · 组织维护
 
 **让开发者用纯 Python 组装 agent 框架与 harness 的库**
 
@@ -45,12 +45,12 @@ Railtracks 是一个 Python agent 框架，将 tool-calling 循环、工具面�
 ```mermaid
 xychart-beta
     title "RailtownAI/railtracks 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-30"]
     y-axis "stars" 232 --> 237
-    line [234, 235, 236, 234, 235, 233, 234, 234]
+    line [234, 235, 236, 234, 235, 233, 234, 235]
 ```
 
-2026-10-27 234 → 2026-11-29 234（+0）
+2026-10-28 234 → 2026-11-30 235（+1）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/awesome-monte-carlo-tree-search-papers 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 716 --> 718
     line [717, 717]
 ```
 
-2026-10-27 717 → 2026-11-29 717（+0）
+2026-10-28 717 → 2026-11-30 717（+0）
 
 
 ---

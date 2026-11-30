@@ -1,6 +1,6 @@
 # northgraindata/dsui
 
-⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
 
 **自托管的数据栈统一控制平面，内置跨服务 AI 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "northgraindata/dsui 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-14", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39]
+    title "northgraindata/dsui 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-14", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 35 --> 46
+    line [36, 37, 38, 39, 45]
 ```
 
-2026-11-02 36 → 2026-11-29 39（+3）
+2026-11-02 36 → 2026-11-30 45（+9）
 
 
 ---

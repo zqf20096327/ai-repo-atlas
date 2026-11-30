@@ -45,13 +45,13 @@ OpenSec 在本地对代码仓库运行多个安全审查 agent，各 probe 独�
 
 ```mermaid
 xychart-beta
-    title "Cecuro/open-security 星数(近 3 点)"
-    x-axis ["2026-10-21", "2026-10-26", "2026-11-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    title "Cecuro/open-security 星数(近 2 点)"
+    x-axis ["2026-10-26", "2026-11-30"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-10-21 10 → 2026-11-29 13（+3）
+2026-10-26 13 → 2026-11-30 13（+0）
 
 
 ---

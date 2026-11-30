@@ -1,6 +1,6 @@
 # wandermyz/vhotseat
 
-⭐ 14 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wandermyz/vhotseat) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wandermyz/vhotseat) · 个人维护
 
 **单张 GPU 上让本地 LLM 与 ComfyUI 等负载轮流占卡的工具**
 
@@ -45,13 +45,13 @@ vhotseat 是一个 GPU 仲裁器：多个客户端（agent、脚本、Web UI、c
 
 ```mermaid
 xychart-beta
-    title "wandermyz/vhotseat 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29"]
-    y-axis "stars" 7 --> 15
-    line [9, 10, 8, 12, 13, 14]
+    title "wandermyz/vhotseat 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 16
+    line [9, 10, 8, 12, 13, 14, 15]
 ```
 
-2026-10-27 9 → 2026-11-29 14（+5）
+2026-10-28 9 → 2026-11-30 15（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # loomax-labs/InferrLM
 
-⭐ 115 · TypeScript · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/loomax-labs/InferrLM) · 组织维护 · 中文 README
+⭐ 116 · TypeScript · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/loomax-labs/InferrLM) · 组织维护 · 中文 README
 
 **手机上本地运行 LLM 并充当局域网服务器的 AI 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "loomax-labs/InferrLM 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 111 --> 116
-    line [113, 112, 114, 115, 115]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 111 --> 117
+    line [113, 112, 114, 115, 116]
 ```
 
-2026-10-27 113 → 2026-11-29 115（+2）
+2026-10-28 113 → 2026-11-30 116（+3）
 
 
 ---

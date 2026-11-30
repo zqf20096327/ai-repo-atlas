@@ -1,6 +1,6 @@
 # yoza10635/dsh-argp
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yoza10635/dsh-argp) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yoza10635/dsh-argp) · 个人维护 · 中文 README
 
 **dsh 的第三方上下文压缩引擎插件：LLM 提议、守卫裁决**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（dsh）的上下文压缩插件，替换摘要式压缩：Stag
 ```mermaid
 xychart-beta
     title "yoza10635/dsh-argp 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 13 --> 18
     line [15, 14, 15, 16, 17, 17]
 ```
 
-2026-10-27 15 → 2026-11-29 17（+2）
+2026-10-28 15 → 2026-11-30 17（+2）
 
 
 ---

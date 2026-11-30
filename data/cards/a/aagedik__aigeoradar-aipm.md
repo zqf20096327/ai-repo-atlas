@@ -1,6 +1,6 @@
 # aagedik/aigeoradar-aipm
 
-⭐ 10 · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/aagedik/aigeoradar-aipm) · [官网](https://aigeoradar.com/specifications/aipm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **开放规范：为每个网页定义 .ai.json 元数据供 AI 爬虫读取**
 
@@ -11,7 +11,7 @@ AI Page Manifest (AIPM) 是一个由 AigeoRadar 维护的开放规范（v1.2.0�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

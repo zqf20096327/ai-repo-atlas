@@ -46,12 +46,12 @@ kcover 是部署在 Kubernetes 上的控制器加节点 Agent：通过给 Pytorc
 ```mermaid
 xychart-beta
     title "BaizeAI/kcover 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-10-27 35 → 2026-11-29 35（+0）
+2026-10-28 35 → 2026-11-30 35（+0）
 
 
 ---

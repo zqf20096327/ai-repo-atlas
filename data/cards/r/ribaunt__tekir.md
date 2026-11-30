@@ -1,6 +1,6 @@
 # ribaunt/tekir
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/ribaunt/tekir) · [官网](https://tekir.co) · 个人维护
+⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/ribaunt/tekir) · [官网](https://tekir.co) · 个人维护
 
 **隐私优先的开源网页/图片/新闻搜索引擎，内建 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ribaunt/tekir 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-10-27 45 → 2026-11-29 45（+0）
+2026-10-28 45 → 2026-11-30 44（-1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Lossless Metal 4, KV-cache, and speculative-decoding optimizations for `antirez/ds4` (DwarfStar, based on `5379c1c`)
 > L31: ## What's Inside (19 Commits on `antirez/ds4`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "festim-jetishi/ds4-m5-ultra 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7c0828f34e58` · [字段定义](../../DATASET.md)*

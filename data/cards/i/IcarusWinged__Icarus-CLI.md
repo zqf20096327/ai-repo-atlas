@@ -40,6 +40,18 @@
 > L13: - Chat with Gemini (Google AI), Inception Labs, NVIDIA and OpenRouter models from one terminal app
 > L17: - Optionally let the model run Python code, off by default and only after you approve each run
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IcarusWinged/Icarus-CLI 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6ccf9b5ca506` · [字段定义](../../DATASET.md)*

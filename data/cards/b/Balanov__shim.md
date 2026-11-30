@@ -1,6 +1,6 @@
 # Balanov/shim
 
-⭐ 88 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
+⭐ 85 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
 
 **终端里的本地优先 AI harness：接任意模型、MCP 与技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Balanov/shim 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 78 --> 203
-    line [192, 193, 94, 88, 88]
+    x-axis ["2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 75 --> 203
+    line [192, 193, 94, 88, 85]
 ```
 
-2026-11-14 192 → 2026-11-29 88（-104）
+2026-11-14 192 → 2026-11-30 85（-107）
 
 
 ---

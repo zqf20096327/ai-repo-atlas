@@ -1,6 +1,6 @@
 # NabKh/ML-for-Materials-Science
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-10-17 · [GitHub](https://github.com/NabKh/ML-for-Materials-Science) · [官网](https://sustai-nabil.com/teaching/) · 个人维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-10-17 · [GitHub](https://github.com/NabKh/ML-for-Materials-Science) · [官网](https://sustai-nabil.com/teaching/) · 个人维护
 
 **机器学习应用于材料科学的交互式教程系列（Jupyter）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NabKh/ML-for-Materials-Science 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-10-27 12 → 2026-11-29 15（+3）
+2026-10-28 12 → 2026-11-30 16（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # worldbench/awesome-ai-auto-research
 
-⭐ 585 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/worldbench/awesome-ai-auto-research) · [官网](https://worldbench.github.io/awesome-ai-auto-research) · 组织维护
+⭐ 587 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/worldbench/awesome-ai-auto-research) · [官网](https://worldbench.github.io/awesome-ai-auto-research) · 组织维护
 
 **科研人员：跟踪 AI 自动化科研全流程的论文清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "worldbench/awesome-ai-auto-research 星数(近 15 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 562 --> 587
-    line [565, 568, 570, 571, 564, 574, 576, 577, 578, 580, 581, 582, 584, 585, 585]
+    title "worldbench/awesome-ai-auto-research 星数(近 14 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 562 --> 589
+    line [568, 570, 571, 564, 574, 576, 577, 578, 580, 581, 582, 584, 585, 587]
 ```
 
-2026-10-27 565 → 2026-11-29 585（+20）
+2026-10-28 568 → 2026-11-30 587（+19）
 
 
 ---

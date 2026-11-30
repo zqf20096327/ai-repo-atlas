@@ -1,6 +1,6 @@
 # atharva9167j/preso
 
-⭐ 21 · TypeScript · MIT · 推送 2025-12-17 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
 
 **AI 驱动的演示文稿生成平台：从提示/文本/文档生成幻灯片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atharva9167j/preso 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 18 --> 22
     line [19, 20, 19, 21, 21]
 ```
 
-2026-10-27 19 → 2026-11-29 21（+2）
+2026-10-28 19 → 2026-11-30 21（+2）
 
 
 ---

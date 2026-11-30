@@ -1,6 +1,6 @@
 # mpiton/tauri-pilot
 
-⭐ 89 · Rust · MIT · 推送 2026-11-14 · [GitHub](https://github.com/mpiton/tauri-pilot) · 个人维护
+⭐ 90 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mpiton/tauri-pilot) · 个人维护
 
 **面向 AI 代理的 Tauri v2 应用交互式测试 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mpiton/tauri-pilot 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-29"]
-    y-axis "stars" 86 --> 90
-    line [87, 88, 89, 89]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-30"]
+    y-axis "stars" 86 --> 91
+    line [87, 88, 89, 90]
 ```
 
-2026-10-27 87 → 2026-11-29 89（+2）
+2026-10-28 87 → 2026-11-30 90（+3）
 
 
 ---

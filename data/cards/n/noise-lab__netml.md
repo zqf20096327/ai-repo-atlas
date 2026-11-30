@@ -1,6 +1,6 @@
 # noise-lab/netml
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/noise-lab/netml) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/noise-lab/netml) · 组织维护
 
 **面向网络流量分析的异常检测 Python 工具与库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noise-lab/netml 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 75 --> 79
+    line [76, 77, 78]
 ```
 
-2026-11-22 76 → 2026-11-29 77（+1）
+2026-11-22 76 → 2026-11-30 78（+2）
 
 
 ---

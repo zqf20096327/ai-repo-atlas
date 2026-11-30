@@ -1,6 +1,6 @@
 # drscrewdriver/dsh-browser-cdp
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
 
 **让 Agent 通过 CDP 接入真实 Chrome 的 DSH 插件，附实时观察窗**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的浏览器插件（原 dsh-ego-browser）：内置 eg
 ```mermaid
 xychart-beta
     title "drscrewdriver/dsh-browser-cdp 星数(近 15 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 12 --> 52
-    line [17, 18, 21, 15, 29, 32, 33, 43, 45, 39, 40, 41, 46, 47, 49]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 12 --> 53
+    line [18, 21, 15, 29, 32, 33, 43, 45, 39, 40, 41, 46, 47, 49, 50]
 ```
 
-2026-10-27 17 → 2026-11-29 49（+32）
+2026-10-28 18 → 2026-11-30 50（+32）
 
 
 ---

@@ -45,12 +45,12 @@ Cashfree 官方发布的 TypeScript 工具包，将支付网关订单/退款/支
 ```mermaid
 xychart-beta
     title "cashfree/agent-tools-js 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 17（+0）
 
 
 ---

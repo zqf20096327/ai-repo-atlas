@@ -46,12 +46,12 @@ ACL 2026 论文的官方代码发布：ADG（Answer Divergence-Guided Selection�
 ```mermaid
 xychart-beta
     title "WisdomShell/ADG 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 25（+0）
 
 
 ---

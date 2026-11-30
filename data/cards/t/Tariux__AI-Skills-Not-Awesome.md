@@ -1,6 +1,6 @@
 # Tariux/AI-Skills-Not-Awesome
 
-⭐ 49 · JavaScript · 推送 2026-11-15 · [GitHub](https://github.com/Tariux/AI-Skills-Not-Awesome) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 skills.sh 生态的系统提示词/技能集合（13 个）**
 

@@ -1,6 +1,6 @@
 # qelectrotech/qelectrotech-source-mirror
 
-⭐ 649 · C++ · GPL-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org) · 组织维护
+⭐ 651 · C++ · GPL-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/qelectrotech/qelectrotech-source-mirror) · [官网](https://qelectrotech.org) · 组织维护
 
 **开源电气原理图 CAD 编辑器：绘制电气与技术图纸文档**
 
@@ -40,6 +40,18 @@ QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，专注于原理图�
 
 > L7: Generally speaking, QET is a **CAD/CAE editor focusing on schematics drawing features**.
 > L9: This means that there are no embedded simulating or calculating functionalities and it is not planned to implement t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qelectrotech/qelectrotech-source-mirror 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 648 --> 652
+    line [649, 651]
+```
+
+2026-11-29 649 → 2026-11-30 651（+2）
 
 
 ---

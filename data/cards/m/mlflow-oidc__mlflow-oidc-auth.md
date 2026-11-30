@@ -1,6 +1,6 @@
 # mlflow-oidc/mlflow-oidc-auth
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/mlflow-oidc/mlflow-oidc-auth) · [官网](https://mlflow-oidc.github.io/mlflow-oidc-auth/) · 组织维护
+⭐ 141 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/mlflow-oidc/mlflow-oidc-auth) · [官网](https://mlflow-oidc.github.io/mlflow-oidc-auth/) · 组织维护
 
 **MLflow 追踪服务器的认证与访问控制插件（SSO/SCIM/RBAC）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlflow-oidc/mlflow-oidc-auth 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 132 --> 141
-    line [133, 134, 136, 137, 139, 140, 140]
+    x-axis ["2026-10-28", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 132 --> 142
+    line [133, 134, 136, 137, 139, 140, 141]
 ```
 
-2026-10-27 133 → 2026-11-29 140（+7）
+2026-10-28 133 → 2026-11-30 141（+8）
 
 
 ---

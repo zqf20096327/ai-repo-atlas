@@ -1,6 +1,6 @@
 # LottoLottoLotto/endpointmaxxing
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
 
 **统一 CLI 与网关，一站式启动本地推理引擎并暴露单一端点**
 
@@ -41,6 +41,18 @@ emx 是一个 Go 编写的命令行工具，为多种本地推理引擎（llama.
 > L7: behavior. EndpointMaxxing puts a common layer over them: `emx` launches local
 > L98: - **One endpoint.** `emx serve` provides a single OpenAI- and
 > L130:  `emx mcp` serves the commands as MCP tools
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LottoLottoLotto/endpointmaxxing 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-11-29 12 → 2026-11-30 15（+3）
 
 
 ---

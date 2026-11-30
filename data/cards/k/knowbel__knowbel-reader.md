@@ -1,6 +1,6 @@
 # knowbel/knowbel-reader
 
-⭐ 5 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/knowbel/knowbel-reader) · [官网](https://knowbel.github.io/) · 个人维护
+⭐ 5 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/knowbel/knowbel-reader) · [官网](https://knowbel.github.io/) · 个人维护
 
 **面向学生研读教材与论文的 PDF/EPUB 阅读器，AI 解答绑定原文出处**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "knowbel/knowbel-reader 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 2 --> 6
     line [4, 3, 5, 5]
 ```
 
-2026-10-27 4 → 2026-11-29 5（+1）
+2026-10-28 4 → 2026-11-30 5（+1）
 
 
 ---

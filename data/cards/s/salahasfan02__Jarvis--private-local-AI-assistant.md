@@ -1,6 +1,6 @@
 # salahasfan02/Jarvis--private-local-AI-assistant
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/salahasfan02/Jarvis--private-local-AI-assistant) · [官网](https://buymeacoffee.com/salahasfan) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/salahasfan02/Jarvis--private-local-AI-assistant) · [官网](https://buymeacoffee.com/salahasfan) · 个人维护
 
 **macOS 本地 AI 助手：语音、视觉与自动化，全部本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salahasfan02/Jarvis--private-local-AI-assistant 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-10-27 13 → 2026-11-29 15（+2）
+2026-10-28 13 → 2026-11-30 16（+3）
 
 
 ---

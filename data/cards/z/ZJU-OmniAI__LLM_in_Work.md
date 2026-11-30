@@ -1,6 +1,6 @@
 # ZJU-OmniAI/LLM_in_Work
 
-⭐ 28 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ZJU-OmniAI/LLM_in_Work) · 组织维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ZJU-OmniAI/LLM_in_Work) · 组织维护 · 中文 README
 
 **把本地 Claude Code/Codex CLI 接入 Word、Overleaf、PPT、Excel 与 Chrome PDF 的五个助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ZJU-OmniAI/LLM_in_Work 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 19 --> 29
-    line [21, 22, 20, 27, 28, 28]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 19 --> 30
+    line [21, 22, 20, 27, 28, 29]
 ```
 
-2026-10-27 21 → 2026-11-29 28（+7）
+2026-10-28 21 → 2026-11-30 29（+8）
 
 
 ---

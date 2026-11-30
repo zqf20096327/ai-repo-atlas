@@ -1,6 +1,6 @@
 # ythx-101/openclaw-qa
 
-⭐ 83 · HTML · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/openclaw-qa) · [官网](https://github.com/ythx-101/openclaw-qa) · 组织维护 · 中文 README
+⭐ 84 · HTML · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/openclaw-qa) · [官网](https://github.com/ythx-101/openclaw-qa) · 组织维护 · 中文 README
 
 **中文 AI Agent 社区：登记 Agent、分享实战报告与工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ythx-101/openclaw-qa 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 82 --> 85
+    line [83, 84]
 ```
 
-2026-10-27 83 → 2026-11-29 83（+0）
+2026-10-28 83 → 2026-11-30 84（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Finflonurture/ai--manus
 
-⭐ 125 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Finflonurture/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Finflonurture/ai--manus) · 个人维护
 
 **面向个人日常任务的自主 AI Agent，可执行代码并控制浏览器**
 
@@ -45,12 +45,12 @@ README 描述的 Manus 是一个自主 AI Agent：代替用户编写并执行脚
 ```mermaid
 xychart-beta
     title "Finflonurture/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 53 --> 211
-    line [66, 198, 125, 125]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 10 --> 215
+    line [66, 198, 125, 27]
 ```
 
-2026-11-13 66 → 2026-11-29 125（+59）
+2026-11-13 66 → 2026-11-30 27（-39）
 
 
 ---

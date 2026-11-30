@@ -1,6 +1,6 @@
 # JMINN0/ai-background-screen
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/JMINN0/ai-background-screen) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/JMINN0/ai-background-screen) · 个人维护 · 中文 README
 
 **让 AI agent 在 Android 虚拟屏上后台操作 App 的 MCP 工具**
 
@@ -40,6 +40,18 @@
 > L17: 安卓有一套很少被用到的能力：**创建一块和物理屏幕完全独立的虚拟显示器**
 > L145: ### 用 Claude Desktop / Cursor / Cline（不装 DSH）
 > L415: │ Node 侧（插件 / CLI / MCP，三种入口共用一套工具）              │
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JMINN0/ai-background-screen 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

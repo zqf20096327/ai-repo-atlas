@@ -1,10 +1,10 @@
 # R6410418/Jackrong-llm-finetuning-guide
 
-⭐ 1,760 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/R6410418/Jackrong-llm-finetuning-guide) · [官网](https://r6410418.github.io/Jackrong-llm-finetuning-guide/) · 个人维护 · 中文 README
+⭐ 1,760 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/R6410418/Jackrong-llm-finetuning-guide) · [官网](https://r6410418.github.io/Jackrong-llm-finetuning-guide/) · 个人维护 · 中文 README
 
-**开源语言模型微调教程知识库：SFT/RL/蒸馏/本地部署**
+**开源语言模型微调与蒸馏教程知识库（Colab/Kaggle 配方）**
 
-面向初次尝试微调的学习者的教程合集，以笔记本和脚本形式逐篇走完环境配置、数据准备、训练与导出部署流程。收录 SFT、LoRA/PEFT、GRPO 等奖励式训练及蒸馏配方，覆盖 Qwen、Llama 等模型在 Colab/Kaggle/Python 环境的运行方式，并附模型发布记录、数据集目录与 MTP GGUF 转换工具。Apache-2.0 许可，提供中英韩日多语言文档。
+面向首次做微调的学习者的教程型知识库：按笔记本/脚本逐段讲解数据准备、CoT 蒸馏、SFT、奖励式 RL（GRPO/GSPO 风格）与导出部署，环境覆盖 Google Colab、Kaggle 与本地 Python，技术栈基于 Unsloth、LoRA/PEFT、PyTorch、Hugging Face。附模型发布表、数据集目录与下载工具、MTP GGUF 转换工具链，提供英/中/韩/日多语言文档，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 6 个训练配方覆盖 SFT、LoRA、GRPO、蒸馏方法
-- Colab/Kaggle 一键打开的笔记本与 Python 脚本
-- 附带推理数据集目录与下载工具、MTP GGUF 转换流水线
-- 中/英/韩/日多语言文档
+- 7 条训练配方覆盖 CoT 蒸馏 SFT、LoRA SFT、GSPO 风格 RL、冷启动 SFT+GRPO
+- 训练环境覆盖 Colab、Kaggle 与本地 Python 脚本
+- 数据集目录含推理/代码/对话数据及下载工具
+- 提供英/中/韩/日四语文档与引用条目
 
 ## 适用场景
 
-- 我第一次微调开源 LLM，想照着笔记本逐步跑通
-- 我想在 Colab 或 Kaggle 免费环境里练 LoRA 训练
-- 我需要把推理记录整理成数据集做冷启动训练
+- 第一次做 LoRA/QLoRA 微调时照配方跑通全流程
+- 将教师模型推理能力蒸馏到小型开源模型
+- 查找推理、代码、对话类训练数据集并下载
+- 将微调后模型导出为 GGUF 部署
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L3: A practical guide to distillation, supervised and reward-based training, and local deployment for open language mode
 > L20: Each guide follows the published notebook or script through setup, data, training, and export.
-> L66:   title = {Jackrong LLM Fine-Tuning Guide: An Educational LLM Fine-Tuning Knowledge Base},
+> L67:   title = {Jackrong LLM Fine-Tuning Guide: An Educational LLM Fine-Tuning Knowledge Base},
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "R6410418/Jackrong-llm-finetuning-guide 星数(近 19 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 1714 --> 1766
     line [1719, 1720, 1718, 1730, 1733, 1739, 1743, 1745, 1747, 1748, 1751, 1757, 1758, 1759, 1760, 1761, 1762, 1760, 1760]
 ```
 
-2026-10-27 1,719 → 2026-11-29 1,760（+41）
+2026-10-28 1,719 → 2026-11-30 1,760（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `94f84faee335` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `83856b444a5b` · [字段定义](../../DATASET.md)*

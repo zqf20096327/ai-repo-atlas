@@ -1,6 +1,6 @@
 # hao-ai-lab/rsibox
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/hao-ai-lab/rsibox) · [官网](https://haoailab.com/blogs/rsibox/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/hao-ai-lab/rsibox) · [官网](https://haoailab.com/blogs/rsibox/) · 组织维护
 
 **为 ML 引擎提供热重载沙箱与多 Agent GPU 池的开发工具**
 
@@ -45,13 +45,13 @@ rsibox 为现有 ML 推理、训练与 RL 引擎提供进程内热重载运行�
 
 ```mermaid
 xychart-beta
-    title "hao-ai-lab/rsibox 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    title "hao-ai-lab/rsibox 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-11-29 4（+1）
+2026-11-27 3 → 2026-11-30 4（+1）
 
 
 ---

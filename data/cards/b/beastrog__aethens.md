@@ -1,6 +1,6 @@
 # beastrog/aethens
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/beastrog/aethens) · [官网](https://beastrog.github.io/aethens/) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/beastrog/aethens) · [官网](https://beastrog.github.io/aethens/) · 个人维护
 
 **审计 AI 评测中验证器的 CLI 与 GitHub Action，找出缺陷测试**
 
@@ -40,6 +40,18 @@ Python CLI 与 GitHub Action，在 Docker 沙箱中运行 RL 环境和代码基�
 > L12: An open-source Python CLI and GitHub Action that audits the verifiers of RL environments and code-task benchmarks b
 > L18: Status: first release (`0.1.0`), Python tasks only. Licence: Apache-2.0. No LLMs, no network access for task code, 
 > L84: The CLI loads a task, runs its verifier inside a locked-down Docker container, and writes a report. It does not dec
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beastrog/aethens 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-29 5 → 2026-11-30 6（+1）
 
 
 ---

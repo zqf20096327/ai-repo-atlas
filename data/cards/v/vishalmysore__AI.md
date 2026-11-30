@@ -1,6 +1,6 @@
 # vishalmysore/AI
 
-⭐ 12 · Jupyter Notebook · 推送 2026-06-24 · [GitHub](https://github.com/vishalmysore/AI) · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/vishalmysore/AI) · 个人维护
 
 **AI 实践示例集合：LLM/图像 notebook 教程与集成部署指引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vishalmysore/AI 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-27 12 → 2026-11-29 12（+0）
+2026-10-28 12 → 2026-11-30 12（+0）
 
 
 ---

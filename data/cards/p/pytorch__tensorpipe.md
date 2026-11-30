@@ -1,6 +1,6 @@
 # pytorch/tensorpipe
 
-⭐ 289 · C++ · NOASSERTION · 推送 2025-12-17 · [GitHub](https://github.com/pytorch/tensorpipe) · 组织维护
+⭐ 290 · C++ · NOASSERTION · 推送 2025-12-17 · [GitHub](https://github.com/pytorch/tensorpipe) · 组织维护
 
 **面向张量的进程间点对点通信库，为机器学习传输富对象**
 
@@ -46,12 +46,12 @@ PyTorch 组织下的 C++ 库，提供进程间传输包含张量的结构化消�
 ```mermaid
 xychart-beta
     title "pytorch/tensorpipe 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 285 --> 290
-    line [286, 287, 288, 289, 289]
+    x-axis ["2026-10-28", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 285 --> 291
+    line [286, 287, 288, 289, 290]
 ```
 
-2026-10-27 286 → 2026-11-29 289（+3）
+2026-10-28 286 → 2026-11-30 290（+4）
 
 
 ---

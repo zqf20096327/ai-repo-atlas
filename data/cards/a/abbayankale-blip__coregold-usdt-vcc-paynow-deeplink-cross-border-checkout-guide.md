@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "abbayankale-blip/coregold-usdt-vcc-paynow-deeplink-cross-border-checkout-guide 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "abbayankale-blip/coregold-usdt-vcc-paynow-deeplink-cross-border-checkout-guide 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 4 --> 114
-    line [13, 36, 63, 78, 89, 105]
+    line [13, 36, 63, 78, 89, 105, 105]
 ```
 
-2026-11-21 13 → 2026-11-29 105（+92）
+2026-11-21 13 → 2026-11-30 105（+92）
 
 
 ---

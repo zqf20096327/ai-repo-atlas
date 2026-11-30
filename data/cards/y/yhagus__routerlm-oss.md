@@ -1,6 +1,6 @@
 # yhagus/routerlm-oss
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/yhagus/routerlm-oss) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/yhagus/routerlm-oss) · 个人维护
 
 **自托管 AI 网关：统一多供应商模型端点、故障转移与成本追踪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yhagus/routerlm-oss 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-11-29 3（+0）
+2026-11-28 3 → 2026-11-30 3（+0）
 
 
 ---

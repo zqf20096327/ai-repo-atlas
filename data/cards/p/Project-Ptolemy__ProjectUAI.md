@@ -1,6 +1,6 @@
 # Project-Ptolemy/ProjectUAI
 
-⭐ 41 · Lua · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 组织维护
+⭐ 40 · Lua · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 组织维护
 
 **在 Roblox 客户端内运行的通用 AI agent，Claude Code 式 agent 循环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Project-Ptolemy/ProjectUAI 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30"]
     y-axis "stars" 28 --> 42
-    line [29, 30, 29, 33, 32, 33, 36, 37, 38, 39, 40, 41, 41]
+    line [29, 30, 29, 33, 32, 33, 36, 37, 38, 39, 40, 41, 40]
 ```
 
-2026-10-27 29 → 2026-11-29 41（+12）
+2026-10-28 29 → 2026-11-30 40（+11）
 
 
 ---

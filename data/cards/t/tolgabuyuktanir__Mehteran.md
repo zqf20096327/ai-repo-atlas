@@ -1,6 +1,6 @@
 # tolgabuyuktanir/Mehteran
 
-⭐ 4 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tolgabuyuktanir/Mehteran) · [官网](https://tolgabuyuktanir.github.io/Mehteran/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tolgabuyuktanir/Mehteran) · [官网](https://tolgabuyuktanir.github.io/Mehteran/) · 个人维护
 
 **在本地编排已有 AI 订阅工具执行文档处理工作流的应用**
 
@@ -40,6 +40,18 @@ Mehteran 把重复的 AI 作业固化为可复用的工作流：读取 PDF/Word/
 > L5:  Your AI workflows, on your computer. Read: PDF, Word, web, scans. Ask: Claude, Codex, Gemini, local. Check: a secon
 > L26: **Mehteran runs your AI jobs for you, the same way every time.**
 > L51: |✦|**Ask**|sends that text with an instruction, and gets the answer|an AI model that you choose|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tolgabuyuktanir/Mehteran 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-11-29 4 → 2026-11-30 6（+2）
 
 
 ---

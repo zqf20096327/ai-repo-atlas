@@ -1,6 +1,6 @@
 # IBM/aihwkit-lightning
 
-⭐ 51 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/IBM/aihwkit-lightning) · [官网](https://aihwkit-lightning.readthedocs.io) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/IBM/aihwkit-lightning) · [官网](https://aihwkit-lightning.readthedocs.io) · 组织维护
 
 **面向模拟器的硬件感知训练工具包：在 AIMC 上训练大模型**
 
@@ -45,12 +45,12 @@ IBM Research 开发的工具包，用于在模拟的模拟存内计算（AIMC）
 ```mermaid
 xychart-beta
     title "IBM/aihwkit-lightning 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-20", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-20", "2026-11-28", "2026-11-30"]
     y-axis "stars" 48 --> 52
     line [49, 50, 49, 50, 51, 51]
 ```
 
-2026-10-27 49 → 2026-11-29 51（+2）
+2026-10-28 49 → 2026-11-30 51（+2）
 
 
 ---

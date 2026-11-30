@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "ekramasif/Basic-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "ekramasif/Basic-Machine-Learning 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 79 --> 82
-    line [81, 80]
+    line [81, 80, 80]
 ```
 
-2026-10-27 81 → 2026-11-29 80（-1）
+2026-10-28 81 → 2026-11-30 80（-1）
 
 
 ---

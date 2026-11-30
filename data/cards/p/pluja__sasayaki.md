@@ -1,6 +1,6 @@
 # pluja/sasayaki
 
-⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/pluja/sasayaki) · [官网](https://pluja.github.io/sasayaki/) · 个人维护
+⭐ 14 · Kotlin · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/pluja/sasayaki) · [官网](https://pluja.github.io/sasayaki/) · 个人维护
 
 **安卓语音听写应用：连接自选后端把语音转成文字**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pluja/sasayaki 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 10 --> 14
-    line [12, 11, 13, 13]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 10 --> 15
+    line [12, 11, 13, 14]
 ```
 
-2026-10-27 12 → 2026-11-29 13（+1）
+2026-10-28 12 → 2026-11-30 14（+2）
 
 
 ---

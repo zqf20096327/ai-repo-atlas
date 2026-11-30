@@ -1,6 +1,6 @@
 # igurss/mlx-chronos
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/igurss/mlx-chronos) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/igurss/mlx-chronos) · 个人维护
 
 **Apple Silicon 本地 LLM 推理引擎基准测试套件与社区排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "igurss/mlx-chronos 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 24（-1）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/interaction-cost 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-11-29 3（+0）
+2026-11-28 3 → 2026-11-30 3（+0）
 
 
 ---

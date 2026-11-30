@@ -1,6 +1,6 @@
 # Accenture/AmpliGraph
 
-⭐ 2,245 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/Accenture/AmpliGraph) · 组织维护
+⭐ 2,246 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/Accenture/AmpliGraph) · 组织维护
 
 **面向开发者的知识图谱表示学习与链接预测 Python 库**
 
@@ -46,13 +46,13 @@ Accenture 维护的开源 Python 库，基于 TensorFlow 2，用于知识图谱�
 
 ```mermaid
 xychart-beta
-    title "Accenture/AmpliGraph 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-28", "2026-11-29"]
+    title "Accenture/AmpliGraph 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2241 --> 2247
-    line [2242, 2243, 2242, 2244, 2245, 2246, 2245]
+    line [2242, 2243, 2242, 2244, 2245, 2246, 2245, 2246]
 ```
 
-2026-10-27 2,242 → 2026-11-29 2,245（+3）
+2026-10-28 2,242 → 2026-11-30 2,246（+4）
 
 
 ---

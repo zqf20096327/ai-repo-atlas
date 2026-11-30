@@ -1,6 +1,6 @@
 # PinWright/pinwright-ue
 
-⭐ 15 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PinWright/pinwright-ue) · [官网](https://pinwright.com) · 组织维护
+⭐ 16 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PinWright/pinwright-ue) · [官网](https://pinwright.com) · 组织维护
 
 **Unreal 编辑器内的 MCP 服务器，让 AI 编程代理操作编辑器**
 
@@ -45,12 +45,12 @@ Unreal Engine 编辑器插件，在本地回环端口运行 MCP 服务器，把�
 ```mermaid
 xychart-beta
     title "PinWright/pinwright-ue 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-14", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-14", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-10-27 12 → 2026-11-29 15（+3）
+2026-10-28 12 → 2026-11-30 16（+4）
 
 
 ---

@@ -45,12 +45,12 @@ esupgrade 是一个自动重写 JavaScript/TypeScript 语法的 CLI 工具：基
 ```mermaid
 xychart-beta
     title "codingjoe/esupgrade 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 15（+0）
 
 
 ---

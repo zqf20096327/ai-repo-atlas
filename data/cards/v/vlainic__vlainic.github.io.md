@@ -1,6 +1,6 @@
 # vlainic/vlainic.github.io
 
-⭐ 27 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/vlainic/vlainic.github.io) · [官网](https://vlainic.github.io/) · 个人维护
+⭐ 27 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/vlainic/vlainic.github.io) · [官网](https://vlainic.github.io/) · 个人维护
 
 **数据科学家个人博客：分享七年从业经历与项目**
 
@@ -37,6 +37,18 @@
 
 > L3: I will use this GitHub Pages to write about my 7-year journey so far as a **Data Scientist**. In my initial version 
 > L19: ## Work experience
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vlainic/vlainic.github.io 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-11-29 27 → 2026-11-30 27（+0）
 
 
 ---

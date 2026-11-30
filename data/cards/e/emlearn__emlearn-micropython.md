@@ -1,6 +1,6 @@
 # emlearn/emlearn-micropython
 
-⭐ 170 · C · MIT · 推送 2026-07-30 · [GitHub](https://github.com/emlearn/emlearn-micropython) · [官网](https://emlearn-micropython.readthedocs.io/en/latest/) · 个人维护
+⭐ 170 · C · MIT · 推送 2026-11-29 · [GitHub](https://github.com/emlearn/emlearn-micropython) · [官网](https://emlearn-micropython.readthedocs.io/en/latest/) · 个人维护
 
 **MicroPython 上的 TinyML 与 DSP 模块：微控制器运行 ML 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emlearn/emlearn-micropython 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-30"]
     y-axis "stars" 166 --> 171
     line [167, 168, 167, 168, 169, 170, 170]
 ```
 
-2026-10-27 167 → 2026-11-29 170（+3）
+2026-10-28 167 → 2026-11-30 170（+3）
 
 
 ---

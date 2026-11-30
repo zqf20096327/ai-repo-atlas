@@ -1,6 +1,6 @@
 # xxxbozzz/gitgeo
 
-⭐ 34 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/xxxbozzz/gitgeo) · [官网](https://www.pcbshenya.com/) · 组织维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/xxxbozzz/gitgeo) · [官网](https://www.pcbshenya.com/) · 组织维护 · 中文 README
 
 **一站式 GEO 引擎：从关键词到 AI 可见性探测与自动发布的全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xxxbozzz/gitgeo 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 33, 34, 34]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 33, 34, 35]
 ```
 
-2026-10-27 33 → 2026-11-29 34（+1）
+2026-10-28 33 → 2026-11-30 35（+2）
 
 
 ---

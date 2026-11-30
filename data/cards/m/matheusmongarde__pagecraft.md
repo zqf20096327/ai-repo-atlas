@@ -1,6 +1,6 @@
 # matheusmongarde/pagecraft
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/matheusmongarde/pagecraft) · 个人维护 · 中文 README
 
 **Claude Code/Codex 内的落地页可视化编辑器，鼠标编辑不耗 token**
 
@@ -41,6 +41,18 @@
 > L3:  Editor visual de landing page dentro do Claude Code e do Codex. Editar é de graça; a IA só entra quando você pede.
 > L18: estilo Canva/Figma/Elementor. **Editar não gasta token nenhum.** A IA só entra quando você pede
 > L20: (nunca a sua conversa).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matheusmongarde/pagecraft 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 10 --> 36
+    line [12, 34]
+```
+
+2026-11-29 12 → 2026-11-30 34（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # LLM-X-Factorer/awesome-geo-cn
 
-⭐ 48 · 推送 2026-11-13 · [GitHub](https://github.com/LLM-X-Factorer/awesome-geo-cn) · 组织维护 · 中文 README
+⭐ 48 · 推送 2026-11-29 · [GitHub](https://github.com/LLM-X-Factorer/awesome-geo-cn) · 组织维护 · 中文 README
 
 **中文 GEO（生成式引擎优化）资源清单：论文、生态地图与监管政策**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LLM-X-Factorer/awesome-geo-cn 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-29"]
+    title "LLM-X-Factorer/awesome-geo-cn 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-29", "2026-11-30"]
     y-axis "stars" 42 --> 49
-    line [43, 44, 45, 46, 47, 48]
+    line [43, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-10-27 43 → 2026-11-29 48（+5）
+2026-10-28 43 → 2026-11-30 48（+5）
 
 
 ---

@@ -47,12 +47,12 @@ MSU Denver C3 实验室开发、NSF 与 NAIRR Pilot 资助的开源 LLM 应用�
 ```mermaid
 xychart-beta
     title "msu-denver/bili-core 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 15（+0）
 
 
 ---

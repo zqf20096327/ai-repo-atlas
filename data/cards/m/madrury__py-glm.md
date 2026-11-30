@@ -1,6 +1,6 @@
 # madrury/py-glm
 
-⭐ 132 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/madrury/py-glm) · 个人维护
+⭐ 132 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/madrury/py-glm) · 个人维护
 
 **Python 广义线性模型库：拟合、推断与模拟**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madrury/py-glm 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-12", "2026-11-19", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-12", "2026-11-19", "2026-11-21", "2026-11-30"]
     y-axis "stars" 130 --> 134
     line [131, 132, 133, 132, 132]
 ```
 
-2026-10-27 131 → 2026-11-29 132（+1）
+2026-10-28 131 → 2026-11-30 132（+1）
 
 
 ---

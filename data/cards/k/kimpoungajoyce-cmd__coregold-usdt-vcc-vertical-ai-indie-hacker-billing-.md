@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing- 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing- 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 8 --> 92
-    line [15, 41, 56, 68, 85]
+    line [15, 41, 56, 68, 85, 85]
 ```
 
-2026-11-25 15 → 2026-11-29 85（+70）
+2026-11-25 15 → 2026-11-30 85（+70）
 
 
 ---

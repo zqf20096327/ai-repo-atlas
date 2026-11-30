@@ -41,6 +41,18 @@ PRAXO-CORE 的原生 D 实现是一个 MIT 许可的可嵌入 agent 框架：提
 > L14: - OpenAI-compatible, Anthropic, and Gemini adapters over an injectable
 > L22: - Core is an execution framework, not a model provider, hosted agent service,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axisvela/praxo-core-d 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-29 4 → 2026-11-30 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `84cf954044f9` · [字段定义](../../DATASET.md)*

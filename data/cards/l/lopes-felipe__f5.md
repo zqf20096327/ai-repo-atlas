@@ -1,6 +1,6 @@
 # lopes-felipe/f5
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lopes-felipe/f5) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lopes-felipe/f5) · 个人维护
 
 **桌面/Web 工作台：让编码 agent 多模型并排运行与协作**
 
@@ -40,6 +40,18 @@ F5 提供桌面与 Web 工作区，用于运行 Codex、Claude Code、Cursor、O
 > L5:  A desktop and web workspace for coding agents, where each step of a workflow can run on a different provider and mo
 > L7: F5 runs Codex, Claude Code, Cursor, OpenCode, Grok, Antigravity, Muse Code, Pi and custom ACP agents against your
 > L9: implementation and code review, with every step on the provider and model you pick.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lopes-felipe/f5 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-11-29 11 → 2026-11-30 14（+3）
 
 
 ---

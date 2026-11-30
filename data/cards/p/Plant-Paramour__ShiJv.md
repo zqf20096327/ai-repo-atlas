@@ -1,6 +1,6 @@
 # Plant-Paramour/ShiJv
 
-⭐ 5 · Python · 推送 2026-11-01 · [GitHub](https://github.com/Plant-Paramour/ShiJv) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给古典诗词创作者：本地大模型按格律生成与校验诗词**
 

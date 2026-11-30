@@ -42,6 +42,18 @@ Deminic 是部署在本地硬件上的自托管 agentic AI 应用，分个人（
 > L43: **🧠 Agentic, not just chatty**
 > L134: 1. **One embedding per message** drives everything: tool choice, memory recall and injection detection, all by nea
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DHURJATI-JS/deminic-agentic-ai 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `40bda1adb49c` · [字段定义](../../DATASET.md)*

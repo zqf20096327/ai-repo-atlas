@@ -1,6 +1,6 @@
 # mostwanted7/ygo-agent
 
-⭐ 7 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/mostwanted7/ygo-agent) · [官网](www.rebel7.no) · 个人维护
+⭐ 8 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/mostwanted7/ygo-agent) · [官网](www.rebel7.no) · 个人维护
 
 **连接 LLM 到 EDOPro 的游戏王 AI 对手、教练与测试环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mostwanted7/ygo-agent 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 2 --> 8
-    line [4, 6, 3, 7, 7]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 2 --> 9
+    line [4, 6, 3, 7, 8]
 ```
 
-2026-10-27 4 → 2026-11-29 7（+3）
+2026-10-28 4 → 2026-11-30 8（+4）
 
 
 ---

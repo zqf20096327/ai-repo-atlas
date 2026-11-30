@@ -41,6 +41,18 @@
 > L3: 一个面向 Zotero 7+ 的 PDF/EPUB 划词翻译插件。在阅读器里选中文字，翻译面板会直接出现在选区下方；可以一键高亮/划线，并把译文写入标注评论。**为避开默认使用非官方接口带来的利益冲突，插件默认不调用任何翻译服务，首
 > L83: - **AI 翻译**：支持 OpenAI 兼容接口（OpenAI、通义千问、Kimi、硅基流动、Ollama、LM Studio 等）、DeepSeek 专属接口、Anthropic Claude、Google Gemini。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "all11250/zotero-selection-translator 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e30c9dacc4b6` · [字段定义](../../DATASET.md)*

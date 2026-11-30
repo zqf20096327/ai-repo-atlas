@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yaemikoreal/BilibiliPlayer 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    title "Yaemikoreal/BilibiliPlayer 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-11-27 3 → 2026-11-29 3（+0）
+2026-11-27 3 → 2026-11-30 3（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L16: 4. **Get a first draft.** Written from your brief, answers, voice, rules and sources, with citations.
 > L52: Search everything you have written in one place and get an answer with a citation for each claim. Undocx finds the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "htmujahid/undocx 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-29 11 → 2026-11-30 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `405a5143c7c8` · [字段定义](../../DATASET.md)*

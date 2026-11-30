@@ -1,6 +1,6 @@
 # Reyes196/deepseek-r1-ollama
 
-⭐ 201 · Go · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Reyes196/deepseek-r1-ollama) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 游戏内存修改器与 ImGui 覆盖层工具（README 与仓库名不符）**
 
@@ -11,7 +11,7 @@ README 正文描述的是一款 Windows 10/11 x64 的游戏外部修改器：通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

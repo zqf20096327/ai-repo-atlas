@@ -1,6 +1,6 @@
 # juspay/neurolink
 
-⭐ 167 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/juspay/neurolink) · [官网](https://neurolink.ink) · 组织维护
+⭐ 168 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/juspay/neurolink) · [官网](https://neurolink.ink) · 组织维护
 
 **TypeScript AI 管道层：统一接口接入多提供商与三类推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "juspay/neurolink 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 156 --> 170
-    line [157, 168, 169, 167, 166, 167, 167]
+    line [157, 168, 169, 167, 166, 167, 168]
 ```
 
-2026-10-27 157 → 2026-11-29 167（+10）
+2026-10-28 157 → 2026-11-30 168（+11）
 
 
 ---

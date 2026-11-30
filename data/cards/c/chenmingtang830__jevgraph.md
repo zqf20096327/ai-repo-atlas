@@ -1,6 +1,6 @@
 # chenmingtang830/jevgraph
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/chenmingtang830/jevgraph) · [官网](https://github.com/chenmingtang830/jevgraph) · 个人维护
+⭐ 67 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/chenmingtang830/jevgraph) · [官网](https://github.com/chenmingtang830/jevgraph) · 个人维护
 
 **文档到证据可溯候选知识图谱的 schema 引导构建流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenmingtang830/jevgraph 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 43 --> 68
-    line [46, 45, 64, 65, 64, 65, 66]
+    title "chenmingtang830/jevgraph 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 43 --> 69
+    line [46, 45, 64, 65, 64, 65, 66, 67]
 ```
 
-2026-10-27 46 → 2026-11-29 66（+20）
+2026-10-28 46 → 2026-11-30 67（+21）
 
 
 ---

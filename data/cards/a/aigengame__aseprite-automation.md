@@ -1,6 +1,6 @@
 # aigengame/aseprite-automation
 
-⭐ 27 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/aigengame/aseprite-automation) · 组织维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/aigengame/aseprite-automation) · 组织维护 · 中文 README
 
 **让 AI agent 通过 CLI/Skill/MCP 操作 Aseprite 创建像素美术**
 
@@ -46,12 +46,12 @@ SPA 是一个 Python CLI 工具，以批处理方式驱动独立的 Aseprite 程
 ```mermaid
 xychart-beta
     title "aigengame/aseprite-automation 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29"]
-    y-axis "stars" 22 --> 28
-    line [25, 23, 25, 26, 27, 27]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-30"]
+    y-axis "stars" 22 --> 29
+    line [25, 23, 25, 26, 27, 28]
 ```
 
-2026-10-27 25 → 2026-11-29 27（+2）
+2026-10-28 25 → 2026-11-30 28（+3）
 
 
 ---

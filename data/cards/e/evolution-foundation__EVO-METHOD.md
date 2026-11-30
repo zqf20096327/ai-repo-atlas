@@ -45,12 +45,12 @@ EVO Method 是 BMad Method 的独立 fork，提供一套 AI 驱动的敏捷开�
 ```mermaid
 xychart-beta
     title "evolution-foundation/EVO-METHOD 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-10-27 40 → 2026-11-29 39（-1）
+2026-10-28 40 → 2026-11-30 39（-1）
 
 
 ---

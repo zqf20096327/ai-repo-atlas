@@ -1,6 +1,6 @@
 # Qxy661/UAV-WM-VLA-Learning
 
-⭐ 56 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Qxy661/UAV-WM-VLA-Learning) · [官网](https://qxy661.github.io/UAV-WM-VLA-Learning/) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Qxy661/UAV-WM-VLA-Learning) · [官网](https://qxy661.github.io/UAV-WM-VLA-Learning/) · 个人维护 · 中文 README
 
 **无人机视角的世界模型/VLA/VLM 学习库：59 篇文档+195 篇论文精读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Qxy661/UAV-WM-VLA-Learning 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 50 --> 57
-    line [51, 52, 53, 54, 56, 56]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 50 --> 58
+    line [51, 52, 53, 54, 56, 57]
 ```
 
-2026-10-27 51 → 2026-11-29 56（+5）
+2026-10-28 51 → 2026-11-30 57（+6）
 
 
 ---

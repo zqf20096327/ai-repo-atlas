@@ -1,6 +1,6 @@
 # codelion/adaptive-classifier
 
-⭐ 576 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/codelion/adaptive-classifier) · 个人维护
+⭐ 577 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/codelion/adaptive-classifier) · 个人维护
 
 **支持持续学习与动态加类的自适应文本分类库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "codelion/adaptive-classifier 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29"]
+    title "codelion/adaptive-classifier 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-11-30"]
     y-axis "stars" 574 --> 579
-    line [576, 577, 575, 578, 577, 578, 577, 576]
+    line [576, 577, 575, 578, 577, 578, 577, 576, 577]
 ```
 
-2026-10-27 576 → 2026-11-29 576（+0）
+2026-10-28 576 → 2026-11-30 577（+1）
 
 
 ---

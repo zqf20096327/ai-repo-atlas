@@ -1,6 +1,6 @@
 # umutkeltek/healthsave-observatory
 
-⭐ 107 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/) · 个人维护
+⭐ 108 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/) · 个人维护
 
 **自托管健康数据仪表盘：聚合多设备记录并本地计算发现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "umutkeltek/healthsave-observatory 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 101 --> 108
-    line [102, 103, 104, 105, 106, 107, 106, 107, 107]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 101 --> 109
+    line [102, 103, 104, 105, 106, 107, 106, 107, 108]
 ```
 
-2026-10-27 102 → 2026-11-29 107（+5）
+2026-10-28 102 → 2026-11-30 108（+6）
 
 
 ---

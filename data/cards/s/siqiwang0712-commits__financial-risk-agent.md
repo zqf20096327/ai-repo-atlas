@@ -45,13 +45,13 @@ FinRisk 是从 SEC/XBRL 结构化数据与年报 PDF 中生成金融风险评估
 
 ```mermaid
 xychart-beta
-    title "siqiwang0712-commits/financial-risk-agent 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    title "siqiwang0712-commits/financial-risk-agent 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-29", "2026-11-30"]
     y-axis "stars" 70 --> 77
-    line [76, 75, 71]
+    line [76, 75, 71, 71]
 ```
 
-2026-10-27 76 → 2026-11-29 71（-5）
+2026-10-28 76 → 2026-11-30 71（-5）
 
 
 ---

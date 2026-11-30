@@ -1,6 +1,6 @@
 # antonellof/saetta
 
-⭐ 21 · C · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/antonellof/saetta) · [官网](https://saetta.dev) · 个人维护
+⭐ 23 · C · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/antonellof/saetta) · [官网](https://saetta.dev) · 个人维护
 
 **Mac 本地编码 agent 运行时：单二进制内置推理引擎跑开源编码模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "antonellof/saetta 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 11 --> 22
-    line [12, 17, 20, 21]
+    title "antonellof/saetta 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 11 --> 24
+    line [12, 17, 20, 21, 23]
 ```
 
-2026-11-25 12 → 2026-11-29 21（+9）
+2026-11-25 12 → 2026-11-30 23（+11）
 
 
 ---

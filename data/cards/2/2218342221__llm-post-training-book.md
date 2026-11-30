@@ -1,6 +1,6 @@
 # 2218342221/llm-post-training-book
 
-⭐ 13 · TeX · 推送 2026-08-01 · [GitHub](https://github.com/2218342221/llm-post-training-book) · [官网](https://2218342221.github.io/llm-post-training-book/) · 个人维护 · 中文 README
+⭐ 14 · TeX · 推送 2026-08-01 · [GitHub](https://github.com/2218342221/llm-post-training-book) · [官网](https://2218342221.github.io/llm-post-training-book/) · 个人维护 · 中文 README
 
 **面向研究生的双语 LLM 后训练教材**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2218342221/llm-post-training-book 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 10 --> 15
+    line [11, 13, 14]
 ```
 
-2026-10-27 11 → 2026-11-29 13（+2）
+2026-10-28 11 → 2026-11-30 14（+3）
 
 
 ---

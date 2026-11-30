@@ -1,6 +1,6 @@
 # cohexa-ai/agent-coherence
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/cohexa-ai/agent-coherence) · [官网](https://agent-coherence.dev/) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/cohexa-ai/agent-coherence) · [官网](https://agent-coherence.dev/) · 组织维护
 
 **多智能体共享状态的缓存一致性协调库，防止静默覆盖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cohexa-ai/agent-coherence 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-30"]
     y-axis "stars" 10 --> 16
     line [12, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-10-27 12 → 2026-11-29 15（+3）
+2026-10-28 12 → 2026-11-30 15（+3）
 
 
 ---

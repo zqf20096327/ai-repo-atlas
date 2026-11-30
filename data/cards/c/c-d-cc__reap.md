@@ -1,6 +1,6 @@
 # c-d-cc/reap
 
-⭐ 62 · TypeScript · 推送 2026-09-21 · [GitHub](https://github.com/c-d-cc/reap) · [官网](https://reap.cc/) · 个人维护
+⭐ 63 · TypeScript · 推送 2026-09-21 · [GitHub](https://github.com/c-d-cc/reap) · [官网](https://reap.cc/) · 个人维护
 
 **AI 与人协作的自进化开发流水线，跨代际演进软件项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "c-d-cc/reap 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 58 --> 63
-    line [59, 62, 62]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 58 --> 64
+    line [59, 62, 63]
 ```
 
-2026-10-27 59 → 2026-11-29 62（+3）
+2026-10-28 59 → 2026-11-30 63（+4）
 
 
 ---

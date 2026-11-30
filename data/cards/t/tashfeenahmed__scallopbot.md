@@ -1,6 +1,6 @@
 # tashfeenahmed/scallopbot
 
-⭐ 61 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tashfeenahmed/scallopbot) · [官网](https://scallopbot.com) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tashfeenahmed/scallopbot) · [官网](https://scallopbot.com) · 个人维护
 
 **自托管个人 AI 助手，提供睡眠式记忆整合与 MCP 双向记忆**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tashfeenahmed/scallopbot 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 52 --> 62
-    line [53, 54, 55, 53, 56, 55, 58, 59, 61, 61]
+    title "tashfeenahmed/scallopbot 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 52 --> 63
+    line [54, 55, 53, 56, 55, 58, 59, 61, 62]
 ```
 
-2026-10-27 53 → 2026-11-29 61（+8）
+2026-10-28 54 → 2026-11-30 62（+8）
 
 
 ---

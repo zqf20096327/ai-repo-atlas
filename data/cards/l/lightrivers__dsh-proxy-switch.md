@@ -1,6 +1,6 @@
 # lightrivers/dsh-proxy-switch
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lightrivers/dsh-proxy-switch) · [官网](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lightrivers/dsh-proxy-switch) · [官网](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 的 web_fetch 在代理软件下正常抓网页的插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，解决 Clash/Surge/v2rayN 等代理软件�
 ```mermaid
 xychart-beta
     title "lightrivers/dsh-proxy-switch 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-23", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-23 3 → 2026-11-29 3（+0）
+2026-11-23 3 → 2026-11-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ynymhrb/long-horizon-runtime
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ynymhrb/long-horizon-runtime) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ynymhrb/long-horizon-runtime) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的长任务插件：计划、确认、跟踪并跨会话恢复任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ynymhrb/long-horizon-runtime 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 19 --> 24
-    line [20, 23]
+    title "ynymhrb/long-horizon-runtime 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 19 --> 31
+    line [20, 23, 30]
 ```
 
-2026-11-28 20 → 2026-11-29 23（+3）
+2026-11-28 20 → 2026-11-30 30（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # CodefyUI/CodefyUI
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CodefyUI/CodefyUI) · [官网](http://docs.codefyui.com/) · 组织维护 · 中文 README
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/CodefyUI/CodefyUI) · [官网](http://docs.codefyui.com/) · 组织维护 · 中文 README
 
 **面向教育的可视化深度学习流水线搭建器：拖拽节点构建网络**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CodefyUI/CodefyUI 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30"]
     y-axis "stars" 16 --> 21
     line [17, 18, 17, 18, 20, 20]
 ```
 
-2026-10-27 17 → 2026-11-29 20（+3）
+2026-10-28 17 → 2026-11-30 20（+3）
 
 
 ---

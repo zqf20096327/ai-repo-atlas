@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tamim2vv-creator/coregold-usdt-vcc-amd-world-labs-spatial-ai-payment-guide 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "tamim2vv-creator/coregold-usdt-vcc-amd-world-labs-spatial-ai-payment-guide 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 0 --> 121
-    line [4, 17, 40, 67, 81, 95, 111]
+    line [4, 17, 40, 67, 81, 95, 111, 111]
 ```
 
-2026-11-20 4 → 2026-11-29 111（+107）
+2026-11-20 4 → 2026-11-30 111（+107）
 
 
 ---

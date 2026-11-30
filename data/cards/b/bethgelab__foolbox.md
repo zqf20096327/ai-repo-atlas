@@ -1,6 +1,6 @@
 # bethgelab/foolbox
 
-⭐ 2,984 · Python · MIT · 推送 2025-12-03 · [GitHub](https://github.com/bethgelab/foolbox) · [官网](https://foolbox.jonasrauber.de) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **对深度学习模型构造对抗样本、评测鲁棒性的 Python 库**
 
@@ -11,7 +11,7 @@ Foolbox 是一个 Python 库，用于对 PyTorch、TensorFlow、JAX 深度学习
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

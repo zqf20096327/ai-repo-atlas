@@ -1,6 +1,6 @@
 # talhairfandev/agential-skill
 
-⭐ 10 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/talhairfandev/agential-skill) · [官网](https://agential-skill-webapp.vercel.app/) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/talhairfandev/agential-skill) · [官网](https://agential-skill-webapp.vercel.app/) · 个人维护
 
 **为 AI 编码代理注入编辑部级前端 UI 设计规范的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "talhairfandev/agential-skill 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 10（+0）
 
 
 ---

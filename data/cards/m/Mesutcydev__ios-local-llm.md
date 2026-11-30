@@ -1,6 +1,6 @@
 # Mesutcydev/ios-local-llm
 
-⭐ 24 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Mesutcydev/ios-local-llm) · [官网](https://ondevice.fun/local-ai-studio/) · 个人维护
+⭐ 25 · Swift · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Mesutcydev/ios-local-llm) · [官网](https://ondevice.fun/local-ai-studio/) · 个人维护
 
 **iPhone/Apple silicon 本地运行 LLM 的 SwiftUI 离线工作台**
 
@@ -46,12 +46,12 @@ SwiftUI 编写的本地优先 AI 工作台，在 iPhone 与 Apple silicon Mac（
 ```mermaid
 xychart-beta
     title "Mesutcydev/ios-local-llm 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 12 --> 25
-    line [13, 14, 13, 17, 18, 19, 21, 22, 21, 22, 23, 24, 24]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 12 --> 26
+    line [13, 14, 13, 17, 18, 19, 21, 22, 21, 22, 23, 24, 25]
 ```
 
-2026-10-27 13 → 2026-11-29 24（+11）
+2026-10-28 13 → 2026-11-30 25（+12）
 
 
 ---

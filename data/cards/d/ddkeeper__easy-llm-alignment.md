@@ -1,6 +1,6 @@
 # ddkeeper/easy-llm-alignment
 
-⭐ 3 · Python · 推送 2026-11-08 · [GitHub](https://github.com/ddkeeper/easy-llm-alignment) · 个人维护 · 中文 README
+⭐ 3 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/ddkeeper/easy-llm-alignment) · 个人维护 · 中文 README
 
 **斯坦福 CS336 作业 5 配套的后训练入门代码与讲解**
 
@@ -39,6 +39,18 @@
 
 > L3: 本项目为【跟着斯坦福动手学大模型系列视频】第二期大模型后训练入门的配套代码。
 > L16: 使用 vLLM 作为本项目的推理引擎，vLLM 需要跑在 Linux 或 WSL 上。模型训练与 vLLM 推理共用一套环境。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ddkeeper/easy-llm-alignment 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

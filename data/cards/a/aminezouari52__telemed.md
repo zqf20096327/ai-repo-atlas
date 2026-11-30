@@ -1,6 +1,6 @@
 # aminezouari52/telemed
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/aminezouari52/telemed) · [官网](https://telemed-demo.netlify.app) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aminezouari52/telemed) · [官网](https://telemed-demo.netlify.app) · 个人维护
 
 **开源远程医疗应用模板：视频问诊、预约支付与 AI 健康助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aminezouari52/telemed 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30"]
     y-axis "stars" 15 --> 19
     line [16, 17, 16, 17, 18, 18]
 ```
 
-2026-10-27 16 → 2026-11-29 18（+2）
+2026-10-28 16 → 2026-11-30 18（+2）
 
 
 ---

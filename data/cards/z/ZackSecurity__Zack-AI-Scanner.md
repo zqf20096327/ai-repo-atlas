@@ -1,6 +1,6 @@
 # ZackSecurity/Zack-AI-Scanner
 
-⭐ 113 · Java · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/ZackSecurity/Zack-AI-Scanner) · 个人维护 · 中文 README
+⭐ 114 · Java · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/ZackSecurity/Zack-AI-Scanner) · 个人维护 · 中文 README
 
 **Burp Suite 的 LLM 驱动漏洞扫描扩展：右键即可对请求做智能测试**
 
@@ -45,13 +45,13 @@ Burp Suite Java 扩展：对已捕获的请求（Proxy/Repeater/Target）按 11 
 
 ```mermaid
 xychart-beta
-    title "ZackSecurity/Zack-AI-Scanner 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 102 --> 114
-    line [104, 106, 103, 108, 110, 112, 113, 113]
+    title "ZackSecurity/Zack-AI-Scanner 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 102 --> 115
+    line [106, 103, 108, 110, 112, 113, 114]
 ```
 
-2026-10-27 104 → 2026-11-29 113（+9）
+2026-10-28 106 → 2026-11-30 114（+8）
 
 
 ---

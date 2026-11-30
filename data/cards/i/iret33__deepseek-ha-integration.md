@@ -1,6 +1,6 @@
 # iret33/deepseek-ha-integration
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/iret33/deepseek-ha-integration) · 个人维护
 
 **将 DeepSeek API 接入 Home Assistant 的社区集成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iret33/deepseek-ha-integration 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 14 --> 18
     line [16, 15, 17, 17]
 ```
 
-2026-10-26 16 → 2026-11-28 17（+1）
+2026-10-27 16 → 2026-11-30 17（+1）
 
 
 ---

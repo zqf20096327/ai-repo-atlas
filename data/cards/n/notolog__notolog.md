@@ -1,6 +1,6 @@
 # notolog/notolog
 
-⭐ 31 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/notolog/notolog) · [官网](https://notolog.app) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/notolog/notolog) · [官网](https://notolog.app) · 个人维护
 
 **面向桌面用户的本地优先 Markdown 编辑器，带 AI 助手与 TTS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "notolog/notolog 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-28", "2026-11-30"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-28 31 → 2026-11-29 31（+0）
+2026-11-28 31 → 2026-11-30 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # its-ahoh/codey
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
 
 **给开发者的多编码 agent 编排工作台，统一管理 Claude Code/Codex 等**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "its-ahoh/codey 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-27 17 → 2026-11-29 18（+1）
+2026-10-28 17 → 2026-11-30 18（+1）
 
 
 ---

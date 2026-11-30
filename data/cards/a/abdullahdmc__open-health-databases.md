@@ -1,6 +1,6 @@
 # abdullahdmc/open-health-databases
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/abdullahdmc/open-health-databases) · [官网](https://healthdata.abdullahdmc.com) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/abdullahdmc/open-health-databases) · [官网](https://healthdata.abdullahdmc.com) · 个人维护
 
 **400 个免费健康/临床数据库的可检索编目站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abdullahdmc/open-health-databases 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-25", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-11-29 3（+0）
+2026-11-25 3 → 2026-11-30 3（+0）
 
 
 ---

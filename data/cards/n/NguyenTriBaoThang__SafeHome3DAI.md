@@ -1,6 +1,6 @@
 # NguyenTriBaoThang/SafeHome3DAI
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/NguyenTriBaoThang/SafeHome3DAI) · [官网](https://nguyentribaothang.github.io/SafeHome3DAI/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NguyenTriBaoThang/SafeHome3DAI) · [官网](https://nguyentribaothang.github.io/SafeHome3DAI/) · 个人维护
 
 **面向老年人居家跌倒风险评估的 AI 视觉与 3D 数字孪生平台**
 
@@ -47,12 +47,12 @@ Next.js 15 + Three.js 构建的 Web 应用，将居家跌倒风险管理组织�
 ```mermaid
 xychart-beta
     title "NguyenTriBaoThang/SafeHome3DAI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 3（+0）
 
 
 ---

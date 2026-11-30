@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "caojian1134/mathmodel-agent-resources 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-29"]
+    title "caojian1134/mathmodel-agent-resources 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-11-29", "2026-11-30"]
     y-axis "stars" 7 --> 11
-    line [8, 10]
+    line [8, 10, 10]
 ```
 
-2026-10-18 8 → 2026-11-29 10（+2）
+2026-10-18 8 → 2026-11-30 10（+2）
 
 
 ---

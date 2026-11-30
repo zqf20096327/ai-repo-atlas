@@ -41,6 +41,18 @@
 > L9: Notes, drafts candidate notes, evaluates the drafts against a series of
 > L56:  subprocess with time and memory bounds. For each post it drafts notes with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xai-org/community-writer 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2ca26ea56dd6` · [字段定义](../../DATASET.md)*

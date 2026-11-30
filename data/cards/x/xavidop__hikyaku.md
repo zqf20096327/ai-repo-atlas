@@ -47,12 +47,12 @@ Go 编写的消息中继工具：从 webhook、WebSocket、Kafka、SQS 等端点
 ```mermaid
 xychart-beta
     title "xavidop/hikyaku 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-11-29 3（+0）
+2026-11-28 3 → 2026-11-30 3（+0）
 
 
 ---

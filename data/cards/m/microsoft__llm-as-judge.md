@@ -1,6 +1,6 @@
 # microsoft/llm-as-judge
 
-⭐ 45 · Python · MIT · 推送 2026-02-11 · [GitHub](https://github.com/microsoft/llm-as-judge) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-02-11 · [GitHub](https://github.com/microsoft/llm-as-judge) · 组织维护
 
 **用 LLM 评审 LLM 输出的结构化评测框架（FastAPI+Azure）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/llm-as-judge 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 40 --> 46
-    line [41, 43, 45, 45]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 40 --> 47
+    line [41, 43, 45, 46]
 ```
 
-2026-10-26 41 → 2026-11-29 45（+4）
+2026-10-27 41 → 2026-11-30 46（+5）
 
 
 ---

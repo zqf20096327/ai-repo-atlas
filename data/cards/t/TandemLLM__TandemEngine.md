@@ -1,6 +1,6 @@
 # TandemLLM/TandemEngine
 
-⭐ 87 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
+⭐ 87 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
 **面向 DGX Spark 的本地推理引擎，提供 OpenAI 兼容 API**
 
@@ -45,12 +45,12 @@ TandemEngine 是 TandemLLM 的推理引擎，面向单台 NVIDIA DGX Spark 本�
 ```mermaid
 xychart-beta
     title "TandemLLM/TandemEngine 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-19", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 81 --> 88
     line [82, 84, 85, 86, 87, 87]
 ```
 
-2026-11-19 82 → 2026-11-29 87（+5）
+2026-11-19 82 → 2026-11-30 87（+5）
 
 
 ---

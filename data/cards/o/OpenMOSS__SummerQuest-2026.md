@@ -40,6 +40,18 @@
 > L3: 本仓库用于发布 OpenMOSS 暑期集训公开作业、接收同学的 Pull Request（PR），并维护默认 Codex 飞书机器人可以读取的公开资料索引。课程主体基于 Stanford CS336，实验室会结合内部计算资源、研究方
 > L102: |A1|从零实现 tokenizer、Transformer 与训练流程|已发布|实验室题面 · Stanford 原版|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenMOSS/SummerQuest-2026 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f50f1f75dc9d` · [字段定义](../../DATASET.md)*

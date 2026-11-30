@@ -1,6 +1,6 @@
 # iblai/government-agents
 
-⭐ 11 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/iblai/government-agents) · [官网](https://ibl.ai/solutions/government) · 组织维护
+⭐ 12 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/iblai/government-agents) · [官网](https://ibl.ai/solutions/government) · 组织维护
 
 **面向政府机构的 OpenClaw/NemoClaw 多 agent 配置包**
 
@@ -45,12 +45,12 @@ ibl.ai Government 解决方案段的 agent 配置目录：包含 1 个 Agency As
 ```mermaid
 xychart-beta
     title "iblai/government-agents 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-27 10 → 2026-11-29 11（+1）
+2026-10-28 10 → 2026-11-30 12（+2）
 
 
 ---

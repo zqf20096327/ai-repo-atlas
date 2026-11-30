@@ -46,12 +46,12 @@ FacePlugin 提供的 .NET MAUI 项目：包含 MAUI 应用工程、Android/iOS �
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-25", "2026-11-30"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-25 53 → 2026-11-29 53（+0）
+2026-11-25 53 → 2026-11-30 53（+0）
 
 
 ---

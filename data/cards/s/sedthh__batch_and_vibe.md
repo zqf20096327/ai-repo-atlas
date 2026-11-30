@@ -1,6 +1,6 @@
 # sedthh/batch_and_vibe
 
-⭐ 11 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/sedthh/batch_and_vibe) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/sedthh/batch_and_vibe) · 个人维护
 
 **让 LLM 接管《黑与白》游戏生物对话与行为的模组**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sedthh/batch_and_vibe 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 7, 9, 11, 11]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 7, 9, 11, 12]
 ```
 
-2026-10-27 7 → 2026-11-29 11（+4）
+2026-10-28 7 → 2026-11-30 12（+5）
 
 
 ---

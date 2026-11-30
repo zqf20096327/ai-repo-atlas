@@ -1,6 +1,6 @@
 # ayazelrico/Milyonus-Phone-Control
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/ayazelrico/Milyonus-Phone-Control) · [官网](https://www.milyonus.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 本地与远程控制真实 Android/iPhone 设备的基础设施**
 
@@ -11,7 +11,7 @@ Milyonus agent 的手机控制基础设施：Android 侧提供 adb 与 Companion
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "radicalbit/radicalbit-ai-gateway 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-29"]
+    title "radicalbit/radicalbit-ai-gateway 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-30"]
     y-axis "stars" 70 --> 73
-    line [72, 71, 72, 72]
+    line [71, 72, 72]
 ```
 
-2026-10-27 72 → 2026-11-29 72（+0）
+2026-10-28 71 → 2026-11-30 72（+1）
 
 
 ---

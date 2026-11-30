@@ -46,12 +46,12 @@ Atlassian Labs 发布的 GitHub Action，用于在 GitHub Actions 工作流中�
 ```mermaid
 xychart-beta
     title "atlassian-labs/rovo-dev-action 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-11-29 10（+0）
+2026-11-26 10 → 2026-11-30 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LingyiChen-AI/ModelForge
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/LingyiChen-AI/ModelForge) · 个人维护 · 中文 README
+⭐ 21 · Python · Apache-2.0 · 推送 2026-06-22 · [GitHub](https://github.com/LingyiChen-AI/ModelForge) · 个人维护 · 中文 README
 
 **小团队 NLP 小模型一站式平台：数据·训练·评估·部署·Badcase 闭环**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LingyiChen-AI/ModelForge 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "LingyiChen-AI/ModelForge 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 19 --> 22
-    line [21, 20]
+    line [21, 20, 21]
 ```
 
-2026-10-27 21 → 2026-11-29 20（-1）
+2026-10-28 21 → 2026-11-30 21（+0）
 
 
 ---

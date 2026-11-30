@@ -1,6 +1,6 @@
 # ProtonLumo/lumo-desktop
 
-⭐ 98 · Rust · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/ProtonLumo/lumo-desktop) · [官网](https://proton.me/blog/lumo-desktop-features) · 组织维护
+⭐ 101 · Rust · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/ProtonLumo/lumo-desktop) · [官网](https://proton.me/blog/lumo-desktop-features) · 组织维护
 
 **Proton 隐私优先 AI 助手 Lumo 的桌面客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ProtonLumo/lumo-desktop 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 23 --> 104
-    line [29, 58, 69, 73, 80, 84, 85, 89, 92, 95, 98]
+    title "ProtonLumo/lumo-desktop 星数(近 12 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 22 --> 108
+    line [29, 58, 69, 73, 80, 84, 85, 89, 92, 95, 98, 101]
 ```
 
-2026-11-18 29 → 2026-11-29 98（+69）
+2026-11-18 29 → 2026-11-30 101（+72）
 
 
 ---

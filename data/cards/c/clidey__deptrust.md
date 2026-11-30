@@ -1,6 +1,6 @@
 # clidey/deptrust
 
-⭐ 62 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
+⭐ 62 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/clidey/deptrust) · 组织维护
 
 **检查多生态包版本已知漏洞的 CLI，可作为 MCP 服务器供 agent 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clidey/deptrust 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-10-27 61 → 2026-11-29 62（+1）
+2026-10-28 61 → 2026-11-30 62（+1）
 
 
 ---

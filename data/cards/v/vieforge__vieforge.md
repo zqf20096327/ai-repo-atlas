@@ -1,6 +1,6 @@
 # vieforge/vieforge
 
-⭐ 11 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护
 
 **给 AI 编程 Agent 降低云端 token 消耗的三层混合编排工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vieforge/vieforge 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "vieforge/vieforge 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-11-29 11（+1）
+2026-11-28 10 → 2026-11-30 11（+1）
 
 
 ---

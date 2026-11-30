@@ -1,6 +1,6 @@
 # Pradushkoai/1c-ai-dev-env
 
-⭐ 19 · 1C Enterprise · MIT · 推送 2026-09-01 · [GitHub](https://github.com/Pradushkoai/1c-ai-dev-env) · [官网](https://github.com/Pradushkoai/1c-ai-dev-env/releases/tag/data-package) · 个人维护
+⭐ 20 · 1C Enterprise · MIT · 推送 2026-09-01 · [GitHub](https://github.com/Pradushkoai/1c-ai-dev-env) · [官网](https://github.com/Pradushkoai/1c-ai-dev-env/releases/tag/data-package) · 个人维护
 
 **1С 开发环境：BSL 代码分析、元数据解析与 MCP 服务器供 AI 使用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pradushkoai/1c-ai-dev-env 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 17 --> 20
-    line [18, 19]
+    title "Pradushkoai/1c-ai-dev-env 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-10-27 18 → 2026-11-29 19（+1）
+2026-10-28 18 → 2026-11-30 20（+2）
 
 
 ---

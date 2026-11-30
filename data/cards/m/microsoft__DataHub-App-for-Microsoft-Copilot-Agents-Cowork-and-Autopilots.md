@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29"]
+    title "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 17
-    line [10, 11, 12, 13, 14, 15, 16]
+    line [10, 11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-08 10 → 2026-11-29 16（+6）
+2026-11-08 10 → 2026-11-30 16（+6）
 
 
 ---

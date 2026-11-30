@@ -1,6 +1,6 @@
 # bjarneo/tAI
 
-⭐ 107 · Python · 推送 2026-02-09 · [GitHub](https://github.com/bjarneo/tAI) · 个人维护
+⭐ 108 · Python · 推送 2026-02-09 · [GitHub](https://github.com/bjarneo/tAI) · 个人维护
 
 **终端 AI 助手 CLI：给出 Linux/macOS 命令建议并可执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bjarneo/tAI 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 104 --> 108
-    line [105, 107, 107]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 104 --> 109
+    line [105, 107, 108]
 ```
 
-2026-10-27 105 → 2026-11-29 107（+2）
+2026-10-28 105 → 2026-11-30 108（+3）
 
 
 ---

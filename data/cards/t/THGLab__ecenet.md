@@ -1,6 +1,6 @@
 # THGLab/ecenet
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/THGLab/ecenet) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/THGLab/ecenet) · 组织维护
 
 **面向计算化学/材料研究者的 SO(3)-等变机器学习原子间势**
 
@@ -46,12 +46,12 @@ ECENet 是一个用逐边 SO(2)-等变特征并通过节点传递 SO(3)-等变�
 ```mermaid
 xychart-beta
     title "THGLab/ecenet 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-27 10 → 2026-11-29 11（+1）
+2026-10-28 10 → 2026-11-30 12（+2）
 
 
 ---

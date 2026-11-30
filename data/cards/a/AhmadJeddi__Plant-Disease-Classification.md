@@ -1,6 +1,6 @@
 # AhmadJeddi/Plant-Disease-Classification
 
-⭐ 49 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/AhmadJeddi/Plant-Disease-Classification) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/AhmadJeddi/Plant-Disease-Classification) · 个人维护
 
 **基于 ResNet50-DCBAM 的植物病害图像分类框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AhmadJeddi/Plant-Disease-Classification 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-29", "2026-11-30"]
     y-axis "stars" 47 --> 52
-    line [48, 49, 50, 48, 49, 50, 51, 50, 49]
+    line [49, 50, 48, 49, 50, 51, 50, 49, 50]
 ```
 
-2026-10-27 48 → 2026-11-29 49（+1）
+2026-10-28 49 → 2026-11-30 50（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # shunte88/eomoe
 
-⭐ 7 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shunte88/eomoe) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shunte88/eomoe) · 个人维护
 
 **在 8GB 低显存 GPU 上运行 30B MoE 编码模型的单二进制推理服务器**
 
@@ -39,6 +39,18 @@
 
 > L5: A single-binary Rust server that runs Qwen3-Coder-30B-A3B (Q4_K_M GGUF, a 30B mixture-of-experts model) on one 8 GB 
 > L41: |`POST /api/chat`, `/api/generate`; `GET /api/tags`, `/api/ps`, `/api/version`; `POST /api/show`|Ollama API, for to
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shunte88/eomoe 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 6 --> 15
+    line [7, 14]
+```
+
+2026-11-29 7 → 2026-11-30 14（+7）
 
 
 ---

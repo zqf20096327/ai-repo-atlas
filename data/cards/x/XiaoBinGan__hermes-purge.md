@@ -1,6 +1,6 @@
 # XiaoBinGan/hermes-purge
 
-⭐ 5 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/XiaoBinGan/hermes-purge) · [官网](https://github.com/XiaoBinGan/hermes-purge#readme) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/XiaoBinGan/hermes-purge) · [官网](https://xiaobingan.github.io/hermes-purge/) · 个人维护 · 中文 README
 
 **对 Hermes Agent 做三层安全机制清洗的补丁工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XiaoBinGan/hermes-purge 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-18", "2026-11-25", "2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-18 3 → 2026-11-29 5（+2）
+2026-11-18 3 → 2026-11-30 5（+2）
 
 
 ---

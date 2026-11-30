@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_LFM-2.5-A2B
 
-⭐ 4 · 推送 2026-10-14 · [GitHub](https://github.com/47thtechcorner/RayCodes_LFM-2.5-A2B) · [官网](https://youtu.be/Vly9ZtikKFU) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向本地部署者运行 LFM2.5-24B 模型的教程与测试提示集**
 

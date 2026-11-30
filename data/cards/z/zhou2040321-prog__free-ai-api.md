@@ -1,6 +1,6 @@
 # zhou2040321-prog/free-ai-api
 
-⭐ 10 · 推送 2026-11-28 · [GitHub](https://github.com/zhou2040321-prog/free-ai-api) · [官网](https://apifuli.com) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-11-29 · [GitHub](https://github.com/zhou2040321-prog/free-ai-api) · [官网](https://apifuli.com) · 个人维护 · 中文 README
 
 **面向开发者的免费 AI API 中转站：接入 GPT/Gemini 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhou2040321-prog/free-ai-api 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 5 --> 11
-    line [6, 10]
+    title "zhou2040321-prog/free-ai-api 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 5 --> 19
+    line [6, 10, 18]
 ```
 
-2026-11-28 6 → 2026-11-29 10（+4）
+2026-11-28 6 → 2026-11-30 18（+12）
 
 
 ---

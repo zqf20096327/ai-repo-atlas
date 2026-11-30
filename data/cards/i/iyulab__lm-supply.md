@@ -1,6 +1,6 @@
 # iyulab/lm-supply
 
-⭐ 13 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/iyulab/lm-supply) · 组织维护
+⭐ 13 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/iyulab/lm-supply) · 组织维护
 
 **.NET 本地 AI 推理库：按需下载模型，零内置模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iyulab/lm-supply 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-27 12 → 2026-11-29 13（+1）
+2026-10-28 12 → 2026-11-30 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kieranjwood/trading-momentum-transformer
 
-⭐ 647 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/trading-momentum-transformer) · [官网](https://kieranjwood.github.io/publication/momentum-transformer/) · 组织维护
+⭐ 648 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/kieranjwood/trading-momentum-transformer) · [官网](https://kieranjwood.github.io/publication/momentum-transformer/) · 组织维护
 
 **动量交易 Transformer 论文官方代码：深度学习输出仓位信号**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kieranjwood/trading-momentum-transformer 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-30"]
     y-axis "stars" 641 --> 649
-    line [642, 643, 642, 645, 646, 647, 648, 647, 647]
+    line [642, 643, 642, 645, 646, 647, 648, 647, 648]
 ```
 
-2026-10-27 642 → 2026-11-29 647（+5）
+2026-10-28 642 → 2026-11-30 648（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # boona13/image-extender
 
-⭐ 1,123 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/boona13/image-extender) · [官网](https://github.com/boona13/image-extender) · 个人维护
+⭐ 1,124 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/boona13/image-extender) · [官网](https://github.com/boona13/image-extender) · 个人维护
 
 **AI 图像外扩与 2D 游戏美术生成的开源 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boona13/image-extender 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 1117 --> 1124
-    line [1120, 1118, 1119, 1120, 1121, 1122, 1123, 1123]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 1117 --> 1125
+    line [1120, 1118, 1119, 1120, 1121, 1122, 1123, 1124]
 ```
 
-2026-10-27 1,120 → 2026-11-29 1,123（+3）
+2026-10-28 1,120 → 2026-11-30 1,124（+4）
 
 
 ---

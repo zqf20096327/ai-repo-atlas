@@ -1,6 +1,6 @@
 # anupbagale/python-for-ai-ml
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anupbagale/python-for-ai-ml) · 个人维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anupbagale/python-for-ai-ml) · 个人维护
 
 **面向 AI/ML 初学者的 Python 动手课程：21 模块、Colab 运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anupbagale/python-for-ai-ml 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 10, 11, 12, 13, 13]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 7 --> 15
+    line [8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-11-21 8 → 2026-11-29 13（+5）
+2026-11-21 8 → 2026-11-30 14（+6）
 
 
 ---

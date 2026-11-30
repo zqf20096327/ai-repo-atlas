@@ -40,6 +40,18 @@
 > L5: Quiver is an open-source, self-hosted **agentic developer marketing system** for technical founders and teams buildi
 > L27: The web UI runs Quiver's five AI session modes. MCP clients can work with the same context, campaigns, artifacts, r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "built-for-devs/quiver 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-11-29 35 → 2026-11-30 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `801fcb57fab0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Light5566/claude-lightkeeper
 
-⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Light5566/claude-lightkeeper) · [官网](https://light5566.github.io/claude-lightkeeper/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Light5566/claude-lightkeeper) · [官网](https://light5566.github.io/claude-lightkeeper/) · 个人维护 · 中文 README
 
 **为 AI 编码代理维护代码库活知识地图的插件**
 
@@ -45,12 +45,12 @@ Lightkeeper 是一个 Claude Code 插件，也可作为 Hermes Agent 与 Codex �
 ```mermaid
 xychart-beta
     title "Light5566/claude-lightkeeper 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 7]
 ```
 
-2026-11-27 3 → 2026-11-29 4（+1）
+2026-11-27 3 → 2026-11-30 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # fennaraOfficial/fennara-godot-ai
 
-⭐ 319 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fennaraOfficial/fennara-godot-ai) · [官网](https://www.fennara.io) · 组织维护
+⭐ 320 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fennaraOfficial/fennara-godot-ai) · [官网](https://www.fennara.io) · 组织维护
 
 **给 Godot 开发者的 AI 工具桥：让 AI 助手实时连接 Godot 编辑器**
 
@@ -44,13 +44,13 @@ Godot 编辑器插件加配套 CLI/本地 MCP 服务器与守护进程：通过 
 
 ```mermaid
 xychart-beta
-    title "fennaraOfficial/fennara-godot-ai 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-29"]
+    title "fennaraOfficial/fennara-godot-ai 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 311 --> 322
-    line [314, 315, 312, 318, 319, 320, 321, 320, 321, 319]
+    line [314, 315, 312, 318, 319, 320, 321, 320, 321, 319, 320]
 ```
 
-2026-10-27 314 → 2026-11-29 319（+5）
+2026-10-28 314 → 2026-11-30 320（+6）
 
 
 ---

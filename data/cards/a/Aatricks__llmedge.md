@@ -1,6 +1,6 @@
 # Aatricks/llmedge
 
-⭐ 73 · Kotlin · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/Aatricks/llmedge) · [官网](https://aatricks.github.io/llmedge/) · 个人维护
+⭐ 74 · Kotlin · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/Aatricks/llmedge) · [官网](https://aatricks.github.io/llmedge/) · 个人维护
 
 **Android 端侧多模态推理库：在设备上运行 LLM/STT/TTS/图像视频生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aatricks/llmedge 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 70 --> 74
-    line [72, 73, 71, 73, 73]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 70 --> 75
+    line [72, 73, 71, 73, 74]
 ```
 
-2026-10-27 72 → 2026-11-29 73（+1）
+2026-10-28 72 → 2026-11-30 74（+2）
 
 
 ---

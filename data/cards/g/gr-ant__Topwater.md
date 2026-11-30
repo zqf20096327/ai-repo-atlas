@@ -1,6 +1,6 @@
 # gr-ant/Topwater
 
-⭐ 3 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gr-ant/Topwater) · [官网](https://gr-ant.github.io/Topwater/) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gr-ant/Topwater) · [官网](https://gr-ant.github.io/Topwater/) · 个人维护
 
 **为 LLM agent 提供单个 bash 工具的进程内模拟 Linux 沙箱**
 
@@ -41,6 +41,18 @@ Topwater 在应用程序进程内解释一个 Ubuntu 风格的 shell：内存文
 > L3:  A simulated Linux shell for LLM agents: one <code>bash</code> tool, running inside your application, with no
 > L16: Topwater gives a model the interface it knows best, a bash prompt on Ubuntu, without giving it a computer. The shel
 > L52: - **Framework adapters** for Microsoft.Extensions.AI, Semantic Kernel, LangChain, LlamaIndex, the OpenAI Agents SDK
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gr-ant/Topwater 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

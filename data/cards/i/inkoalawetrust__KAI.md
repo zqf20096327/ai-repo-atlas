@@ -1,6 +1,6 @@
 # inkoalawetrust/KAI
 
-⭐ 15 · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/inkoalawetrust/KAI) · 个人维护
+⭐ 15 · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/inkoalawetrust/KAI) · 个人维护
 
 **给 UZDoom 模组开发者创建智能 Doom NPC 的 ZScript AI 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inkoalawetrust/KAI 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 15（+0）
 
 
 ---

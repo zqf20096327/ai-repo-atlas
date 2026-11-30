@@ -1,6 +1,6 @@
 # sniklaus/pytorch-extension
 
-⭐ 120 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/sniklaus/pytorch-extension) · 个人维护
+⭐ 120 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/pytorch-extension) · 个人维护
 
 **PyTorch 的 CuPy CUDA 扩展示例：计算两个张量的 Hadamard 积**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "sniklaus/pytorch-extension 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-29"]
+    x-axis ["2026-11-16", "2026-11-30"]
     y-axis "stars" 119 --> 121
     line [120, 120]
 ```
 
-2026-11-16 120 → 2026-11-29 120（+0）
+2026-11-16 120 → 2026-11-30 120（+0）
 
 
 ---

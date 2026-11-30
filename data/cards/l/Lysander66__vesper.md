@@ -1,6 +1,6 @@
 # Lysander66/vesper
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/Lysander66/vesper) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Lysander66/vesper) · 个人维护 · 中文 README
 
 **把小说文本转成 AI 短剧/漫剧的本地工作流，可由 agent 驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lysander66/vesper 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-08 3 → 2026-11-29 4（+1）
+2026-11-08 3 → 2026-11-30 4（+1）
 
 
 ---

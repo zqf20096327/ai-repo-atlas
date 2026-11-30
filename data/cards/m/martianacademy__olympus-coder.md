@@ -1,6 +1,6 @@
 # martianacademy/olympus-coder
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/martianacademy/olympus-coder) · [官网](https://olympus.marsnext.in) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/martianacademy/olympus-coder) · [官网](https://olympus.marsnext.in) · 组织维护
 
 **统一桌面工作台：在一个应用里管理所有 ACP 编码 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "martianacademy/olympus-coder 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-23 15 → 2026-11-29 17（+2）
+2026-11-23 15 → 2026-11-30 17（+2）
 
 
 ---

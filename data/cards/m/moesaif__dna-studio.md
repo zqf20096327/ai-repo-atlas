@@ -1,6 +1,6 @@
 # moesaif/dna-studio
 
-⭐ 53 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/moesaif/dna-studio) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/moesaif/dna-studio) · 个人维护
 
 **自托管的 AI 营销平台：从网站 URL 提取品牌画像并生成发布社媒内容**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moesaif/dna-studio 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 47 --> 54
-    line [48, 49, 50, 48, 49, 52, 53, 53]
+    title "moesaif/dna-studio 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 47 --> 55
+    line [49, 50, 48, 49, 52, 53, 54]
 ```
 
-2026-10-27 48 → 2026-11-29 53（+5）
+2026-10-28 49 → 2026-11-30 54（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L42: Add to your Claude Code MCP configuration (`~/.claude/mcp.json`):
 > L66: |`demosmith_start`|Start a new demo recording session|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "G0d2i11a/demosmith-mcp 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ed81245da283` · [字段定义](../../DATASET.md)*

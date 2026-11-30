@@ -1,6 +1,6 @@
 # op7418/ai-desk-card
 
-⭐ 155 · Python · NOASSERTION · 推送 2026-05-22 · [GitHub](https://github.com/op7418/ai-desk-card) · [官网](https://github.com/op7418/ai-desk-card) · 个人维护 · 中文 README
+⭐ 156 · Python · NOASSERTION · 推送 2026-05-22 · [GitHub](https://github.com/op7418/ai-desk-card) · [官网](https://github.com/op7418/ai-desk-card) · 个人维护 · 中文 README
 
 **给 AI Agent 用的墨水屏副屏 Skill：把信息推到 M5Paper**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "op7418/ai-desk-card 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-28", "2026-11-29"]
+    title "op7418/ai-desk-card 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 151 --> 157
-    line [152, 153, 154, 155, 156, 155]
+    line [152, 153, 154, 155, 156, 155, 156]
 ```
 
-2026-10-27 152 → 2026-11-29 155（+3）
+2026-10-28 152 → 2026-11-30 156（+4）
 
 
 ---

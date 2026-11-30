@@ -1,6 +1,6 @@
 # mtshang/make-your-qq-ai-group-member
 
-⭐ 37 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/mtshang/make-your-qq-ai-group-member) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/mtshang/make-your-qq-ai-group-member) · 个人维护 · 中文 README
 
 **一键部署 QQ AI 群友的 Agent Skill 部署编排包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mtshang/make-your-qq-ai-group-member 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "mtshang/make-your-qq-ai-group-member 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 23 --> 38
-    line [28, 29, 32, 33, 35, 36, 24, 37, 37]
+    line [29, 32, 33, 35, 36, 24, 37, 36]
 ```
 
-2026-10-27 28 → 2026-11-29 37（+9）
+2026-10-28 29 → 2026-11-30 36（+7）
 
 
 ---

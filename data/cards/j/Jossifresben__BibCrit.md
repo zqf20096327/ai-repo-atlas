@@ -1,6 +1,6 @@
 # Jossifresben/BibCrit
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/Jossifresben/BibCrit) · [官网](https://bibcrit.app/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Jossifresben/BibCrit) · [官网](https://bibcrit.app/) · 个人维护
 
 **面向圣经文本批评学者的 AI 辅助分析 Web 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Jossifresben/BibCrit 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 11（+0）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # little51/llm-dev
 
-⭐ 239 · JavaScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/little51/llm-dev) · [官网](https://aliendao.cn) · 个人维护 · 中文 README
+⭐ 238 · JavaScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/little51/llm-dev) · [官网](https://aliendao.cn) · 个人维护 · 中文 README
 
 **《大模型项目实战》图书配套源代码与资源仓库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "little51/llm-dev 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-21", "2026-11-29"]
+    title "little51/llm-dev 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-21", "2026-11-30"]
     y-axis "stars" 237 --> 240
-    line [238, 239, 238, 239, 239]
+    line [239, 238, 239, 238]
 ```
 
-2026-10-27 238 → 2026-11-29 239（+1）
+2026-10-28 239 → 2026-11-30 238（-1）
 
 
 ---

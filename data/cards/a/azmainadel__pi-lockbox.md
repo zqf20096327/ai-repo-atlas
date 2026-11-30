@@ -41,6 +41,18 @@ pi 编码代理的扩展包（npm 包），用于向代理提供密码与 API �
 > L7: When pi needs a database URL or an API key, you type it into a locked box instead of the chat. The agent can still u
 > L18: - **Ask instead of paste.** When a task needs a credential, pi asks for it in a masked prompt.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azmainadel/pi-lockbox 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f793da836d2a` · [字段定义](../../DATASET.md)*

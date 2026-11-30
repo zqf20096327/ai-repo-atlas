@@ -1,6 +1,6 @@
 # BlockRunAI/Franklin
 
-⭐ 569 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
+⭐ 570 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
 
 **带 USDC 钱包的自主经济 AI agent，按结果付费执行交易与研究任务**
 
@@ -46,12 +46,12 @@ TypeScript 编写的终端 agent，以 npm 包发布：持有用户自控的 USD
 ```mermaid
 xychart-beta
     title "BlockRunAI/Franklin 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 562 --> 570
-    line [563, 564, 565, 566, 567, 568, 569, 569]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 562 --> 571
+    line [563, 564, 565, 566, 567, 568, 569, 570]
 ```
 
-2026-10-27 563 → 2026-11-29 569（+6）
+2026-10-28 563 → 2026-11-30 570（+7）
 
 
 ---

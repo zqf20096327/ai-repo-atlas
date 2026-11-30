@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_OmniRoute-Explorer
 
-⭐ 80 · Python · 推送 2026-07-03 · [GitHub](https://github.com/47thtechcorner/RayCodes_OmniRoute-Explorer) · [官网](https://youtu.be/If7Xeozh17Q) · 个人维护
+⭐ 81 · Python · 推送 2026-07-03 · [GitHub](https://github.com/47thtechcorner/RayCodes_OmniRoute-Explorer) · [官网](https://youtu.be/If7Xeozh17Q) · 个人维护
 
 **基于 OmniRoute 网关的 Streamlit AI 仪表盘与报告生成工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "47thtechcorner/RayCodes_OmniRoute-Explorer 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 67 --> 81
-    line [70, 68, 71, 73, 74, 76, 77, 78, 80, 80]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 67 --> 82
+    line [70, 68, 71, 73, 74, 76, 77, 78, 80, 81]
 ```
 
-2026-10-27 70 → 2026-11-29 80（+10）
+2026-10-28 70 → 2026-11-30 81（+11）
 
 
 ---

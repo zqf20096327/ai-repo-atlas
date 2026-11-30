@@ -46,12 +46,12 @@ Pinecone 官方的 BYOC（Bring Your Own Cloud）基础设施即代码组件：�
 ```mermaid
 xychart-beta
     title "pinecone-io/pulumi-pinecone-byoc 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-26 15 → 2026-11-29 15（+0）
+2026-10-27 15 → 2026-11-30 15（+0）
 
 
 ---

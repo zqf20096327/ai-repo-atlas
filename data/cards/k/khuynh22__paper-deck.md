@@ -1,6 +1,6 @@
 # khuynh22/paper-deck
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/khuynh22/paper-deck) · [官网](https://www.ppdeck.com/) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/khuynh22/paper-deck) · [官网](https://www.ppdeck.com/) · 个人维护
 
 **聚合 arXiv/HF/Semantic Scholar 论文的多用户阅读应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khuynh22/paper-deck 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 14 --> 18
     line [15, 16, 15, 17, 17]
 ```
 
-2026-10-27 15 → 2026-11-29 17（+2）
+2026-10-28 15 → 2026-11-30 17（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # who0xac/Pinakastra
 
-⭐ 63 · Go · 推送 2025-12-27 · [GitHub](https://github.com/who0xac/Pinakastra) · 个人维护
+⭐ 64 · Go · 推送 2025-12-27 · [GitHub](https://github.com/who0xac/Pinakastra) · 个人维护
 
 **面向渗透测试者的 AI 辅助自动化侦察与漏洞利用框架**
 
@@ -46,12 +46,12 @@ Go 编写的渗透测试框架，整合 subfinder、httpx、dnsx、Katana、GAU�
 ```mermaid
 xychart-beta
     title "who0xac/Pinakastra 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 61 --> 64
-    line [63, 62, 63, 63]
+    x-axis ["2026-10-28", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 61 --> 65
+    line [63, 62, 63, 64]
 ```
 
-2026-10-27 63 → 2026-11-29 63（+0）
+2026-10-28 63 → 2026-11-30 64（+1）
 
 
 ---

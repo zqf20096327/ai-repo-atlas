@@ -1,6 +1,6 @@
 # socrates8300/openrouter_api
 
-⭐ 34 · Rust · MIT · 推送 2026-08-12 · [GitHub](https://github.com/socrates8300/openrouter_api) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/socrates8300/openrouter_api) · 个人维护
 
 **Rust 开发者的 OpenRouter API 客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "socrates8300/openrouter_api 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-10-27 33 → 2026-11-29 34（+1）
+2026-10-28 33 → 2026-11-30 34（+1）
 
 
 ---

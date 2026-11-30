@@ -1,6 +1,6 @@
 # mthines/agent-skills
 
-⭐ 21 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mthines/agent-skills) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mthines/agent-skills) · 个人维护
 
 **个人维护的 AI 编程助手技能集：工作流、评审与调试技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mthines/agent-skills 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-10-28", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-10-27 20 → 2026-11-29 21（+1）
+2026-10-28 20 → 2026-11-30 22（+2）
 
 
 ---

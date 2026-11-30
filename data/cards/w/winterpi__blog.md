@@ -1,6 +1,6 @@
 # winterpi/blog
 
-⭐ 14 · 推送 2026-11-24 · [GitHub](https://github.com/winterpi/blog) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-11-29 · [GitHub](https://github.com/winterpi/blog) · 个人维护 · 中文 README
 
 **个人技术博客：AI、区块链、密码学文章目录与随笔**
 
@@ -46,12 +46,12 @@ winter pi 的个人博客仓库，以文章目录形式组织内容：LLM 与深
 ```mermaid
 xychart-beta
     title "winterpi/blog 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 14（+0）
 
 
 ---

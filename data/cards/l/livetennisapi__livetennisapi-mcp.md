@@ -1,6 +1,6 @@
 # livetennisapi/livetennisapi-mcp
 
-⭐ 125 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
+⭐ 125 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/livetennisapi/livetennisapi-mcp) · [官网](https://docs.livetennisapi.com) · 组织维护
 
 **为 MCP 客户端中的 LLM 代理提供实时网球比分与数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Live Tennis API 的 MCP 服务器，通过 stdio 或托管 HTTP 端点向 Claude
 ```mermaid
 xychart-beta
     title "livetennisapi/livetennisapi-mcp 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-26", "2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30"]
     y-axis "stars" 123 --> 150
     line [147, 148, 136, 134, 135, 129, 126, 125, 125]
 ```
 
-2026-10-26 147 → 2026-11-29 125（-22）
+2026-10-26 147 → 2026-11-30 125（-22）
 
 
 ---

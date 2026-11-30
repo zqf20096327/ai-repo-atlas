@@ -46,12 +46,12 @@ MathWorks 教学团队制作的线性代数课程模块，由多个交互式 MAT
 ```mermaid
 xychart-beta
     title "MathWorks-Teaching-Resources/Applied-Linear-Algebra 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-30"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-10-27 23 → 2026-11-29 24（+1）
+2026-10-28 23 → 2026-11-30 24（+1）
 
 
 ---

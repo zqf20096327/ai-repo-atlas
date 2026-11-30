@@ -1,6 +1,6 @@
 # kennethleungty/claude-music
 
-⭐ 27 · Shell · MIT · 推送 2026-04-12 · [GitHub](https://github.com/kennethleungty/claude-music) · 个人维护
+⭐ 28 · Shell · MIT · 推送 2026-04-12 · [GitHub](https://github.com/kennethleungty/claude-music) · 个人维护
 
 **在 Claude Code 会话中播放背景音乐的插件，含 AI DJ 选曲**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kennethleungty/claude-music 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 24 --> 28
-    line [26, 25, 26, 27, 27]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 24 --> 29
+    line [26, 25, 26, 27, 28]
 ```
 
-2026-10-27 26 → 2026-11-29 27（+1）
+2026-10-28 26 → 2026-11-30 28（+2）
 
 
 ---

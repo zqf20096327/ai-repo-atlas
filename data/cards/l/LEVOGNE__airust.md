@@ -1,6 +1,6 @@
 # LEVOGNE/airust
 
-⭐ 12 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LEVOGNE/airust) · [官网](https://docs.rs/airust) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LEVOGNE/airust) · [官网](https://docs.rs/airust) · 个人维护
 
 **Rust 模块化知识检索库：词法搜索、文本匹配、可选语义检索**
 
@@ -45,12 +45,12 @@ AIRust 是一个 Rust 库，输入带 ID、文本与可选元数据的条目，�
 ```mermaid
 xychart-beta
     title "LEVOGNE/airust 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-11-29 12（+1）
+2026-11-23 11 → 2026-11-30 12（+1）
 
 
 ---

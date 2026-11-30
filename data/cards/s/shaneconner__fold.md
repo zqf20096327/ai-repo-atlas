@@ -1,6 +1,6 @@
 # shaneconner/fold
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
 
 **Pi 编码代理的无损上下文折叠插件：旧上下文换摘要原文留盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shaneconner/fold 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-29"]
-    y-axis "stars" 14 --> 20
-    line [15, 17, 18, 19, 19]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-30"]
+    y-axis "stars" 14 --> 21
+    line [15, 17, 18, 19, 20]
 ```
 
-2026-10-27 15 → 2026-11-29 19（+4）
+2026-10-28 15 → 2026-11-30 20（+5）
 
 
 ---

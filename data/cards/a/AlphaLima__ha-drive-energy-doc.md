@@ -1,6 +1,6 @@
 # AlphaLima/ha-drive-energy-doc
 
-⭐ 6 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AlphaLima/ha-drive-energy-doc) · [官网](https://github.com/AlphaLima/ha-drive-energy-doc) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AlphaLima/ha-drive-energy-doc) · [官网](https://github.com/AlphaLima/ha-drive-energy-doc) · 个人维护
 
 **Home Assistant 车辆加油/充电全自动记录集成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlphaLima/ha-drive-energy-doc 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-11-25 3 → 2026-11-29 6（+3）
+2026-11-25 3 → 2026-11-30 7（+4）
 
 
 ---

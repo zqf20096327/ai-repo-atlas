@@ -1,6 +1,6 @@
 # MacHatter1/ContainerDesk
 
-⭐ 43 · Swift · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
+⭐ 43 · Swift · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MacHatter1/ContainerDesk) · [官网](https://www.containerdesk.dev) · 个人维护
 
 **macOS 原生 GUI，管理 Apple container 运行时并内置本地 MLX 聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MacHatter1/ContainerDesk 星数(近 10 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-25", "2026-11-30"]
     y-axis "stars" 2 --> 46
     line [5, 31, 33, 38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-10-31 5 → 2026-11-29 43（+38）
+2026-10-31 5 → 2026-11-30 43（+38）
 
 
 ---

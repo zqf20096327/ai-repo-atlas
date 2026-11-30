@@ -1,6 +1,6 @@
 # BillLucky/echocut
 
-⭐ 70 · JavaScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/BillLucky/echocut) · [官网](https://github.com/BillLucky/echocut) · 个人维护 · 中文 README
+⭐ 71 · JavaScript · Apache-2.0 · 推送 2026-06-23 · [GitHub](https://github.com/BillLucky/echocut) · [官网](https://github.com/BillLucky/echocut) · 个人维护 · 中文 README
 
 **本地优先的视频 CLI：转录、加字幕、品牌包装、多平台成片**
 
@@ -46,12 +46,12 @@ echocut 是一个在本地机器上运行的命令行视频处理工具：给定
 ```mermaid
 xychart-beta
     title "BillLucky/echocut 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 69, 70, 70]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 69, 70, 71]
 ```
 
-2026-10-27 69 → 2026-11-29 70（+1）
+2026-10-28 69 → 2026-11-30 71（+2）
 
 
 ---

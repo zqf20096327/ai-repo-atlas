@@ -1,6 +1,6 @@
 # iconben/z-image-studio
 
-⭐ 130 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/iconben/z-image-studio) · 个人维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/iconben/z-image-studio) · 个人维护
 
 **本地运行 Z-Image-Turbo 文生图的 CLI/WebUI/MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iconben/z-image-studio 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-18", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 127 --> 131
-    line [128, 129, 130, 130]
+    x-axis ["2026-10-28", "2026-11-18", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 127 --> 132
+    line [128, 129, 130, 131]
 ```
 
-2026-10-27 128 → 2026-11-29 130（+2）
+2026-10-28 128 → 2026-11-30 131（+3）
 
 
 ---

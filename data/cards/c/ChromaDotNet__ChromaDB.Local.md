@@ -1,6 +1,6 @@
 # ChromaDotNet/ChromaDB.Local
 
-⭐ 3 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Local) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ChromaDotNet/ChromaDB.Local) · 个人维护
 
 **.NET 库：在 Windows/Linux/macOS 上免 Docker 启动本地 Chroma 向量库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChromaDotNet/ChromaDB.Local 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-27 3 → 2026-11-29 3（+0）
+2026-10-28 3 → 2026-11-30 3（+0）
 
 
 ---

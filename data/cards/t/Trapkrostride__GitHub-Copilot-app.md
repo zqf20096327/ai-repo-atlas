@@ -1,6 +1,6 @@
 # Trapkrostride/GitHub-Copilot-app
 
-⭐ 361 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Trapkrostride/GitHub-Copilot-app) · 组织维护
+⭐ 213 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Trapkrostride/GitHub-Copilot-app) · 组织维护
 
 **管理 GitHub Copilot agent 软件工作的桌面应用**
 
@@ -45,12 +45,12 @@ GitHub, Inc. 发布的桌面应用，用于跨仓库寻找、运行、引导和�
 ```mermaid
 xychart-beta
     title "Trapkrostride/GitHub-Copilot-app 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 360 --> 376
-    line [375, 374, 373, 370, 367, 361, 361]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 197 --> 391
+    line [375, 374, 373, 370, 367, 361, 213]
 ```
 
-2026-11-15 375 → 2026-11-29 361（-14）
+2026-11-15 375 → 2026-11-30 213（-162）
 
 
 ---

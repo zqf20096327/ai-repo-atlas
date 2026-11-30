@@ -1,6 +1,6 @@
 # arieradle/shekel
 
-⭐ 20 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/arieradle/shekel) · [官网](https://pypi.org/project/shekel/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/arieradle/shekel) · [官网](https://pypi.org/project/shekel/) · 个人维护
 
 **给 AI agent 开发者的 LLM 花费预算控制与成本治理 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arieradle/shekel 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-10-27 19 → 2026-11-29 20（+1）
+2026-10-28 19 → 2026-11-30 20（+1）
 
 
 ---

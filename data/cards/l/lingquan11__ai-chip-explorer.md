@@ -1,6 +1,6 @@
 # lingquan11/ai-chip-explorer
 
-⭐ 108 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lingquan11/ai-chip-explorer) · 个人维护 · 中文 README
+⭐ 108 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lingquan11/ai-chip-explorer) · 个人维护 · 中文 README
 
 **AI 芯片方向初学者的对话式探索与科研构思技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lingquan11/ai-chip-explorer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 107 --> 109
     line [108, 108]
 ```
 
-2026-11-26 108 → 2026-11-29 108（+0）
+2026-11-26 108 → 2026-11-30 108（+0）
 
 
 ---

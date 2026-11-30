@@ -40,6 +40,18 @@
 > L3: **Give your AI coding assistant a map of your Nuxt project instead of the whole repository.**
 > L22: Everything runs locally: no source code leaves your machine.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "V-CodeSmith/nuxt-llm-context 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-29 5 → 2026-11-30 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `211a449385db` · [字段定义](../../DATASET.md)*

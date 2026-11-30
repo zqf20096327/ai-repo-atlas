@@ -1,6 +1,6 @@
 # oss-invisible/playwright_mcp
 
-⭐ 715 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/oss-invisible/playwright_mcp) · [官网](https://github.com/feder-cr/invisible_playwright_mcp/wiki) · 个人维护
+⭐ 688 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/oss-invisible/playwright_mcp) · [官网](https://github.com/feder-cr/invisible_playwright_mcp/wiki) · 个人维护
 
 **给 AI 助手接入反检测隐身 Firefox 的浏览器自动化 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oss-invisible/playwright_mcp 星数(近 13 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 699 --> 891
-    line [864, 865, 868, 869, 867, 868, 870, 872, 875, 819, 813, 801, 715]
+    title "oss-invisible/playwright_mcp 星数(近 14 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 670 --> 893
+    line [864, 865, 868, 869, 867, 868, 870, 872, 875, 819, 813, 801, 715, 688]
 ```
 
-2026-11-13 864 → 2026-11-29 715（-149）
+2026-11-13 864 → 2026-11-30 688（-176）
 
 
 ---

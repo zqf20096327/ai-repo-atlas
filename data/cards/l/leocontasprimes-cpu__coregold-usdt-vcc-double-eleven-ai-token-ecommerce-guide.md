@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "leocontasprimes-cpu/coregold-usdt-vcc-double-eleven-ai-token-ecommerce-guide 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "leocontasprimes-cpu/coregold-usdt-vcc-double-eleven-ai-token-ecommerce-guide 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 6 --> 118
-    line [15, 38, 65, 78, 92, 109]
+    line [15, 38, 65, 78, 92, 109, 109]
 ```
 
-2026-11-21 15 → 2026-11-29 109（+94）
+2026-11-21 15 → 2026-11-30 109（+94）
 
 
 ---

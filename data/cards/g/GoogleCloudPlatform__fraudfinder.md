@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/fraudfinder
 
-⭐ 250 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/GoogleCloudPlatform/fraudfinder) · 组织维护
+⭐ 251 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/GoogleCloudPlatform/fraudfinder) · 组织维护
 
 **Google Cloud 实时欺诈检测端到端实验室教程系列**
 
@@ -44,13 +44,13 @@ Google Cloud 官方的 Data to AI 实验室系列，以实时交易欺诈检测�
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/fraudfinder 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "GoogleCloudPlatform/fraudfinder 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 249 --> 253
-    line [251, 252, 251, 252, 250]
+    line [251, 252, 251, 252, 250, 251]
 ```
 
-2026-10-27 251 → 2026-11-29 250（-1）
+2026-10-28 251 → 2026-11-30 251（+0）
 
 
 ---

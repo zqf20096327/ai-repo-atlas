@@ -1,6 +1,6 @@
 # peteretelej/largefile
 
-⭐ 12 · Python · 推送 2026-04-09 · [GitHub](https://github.com/peteretelej/largefile) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/peteretelej/largefile) · 个人维护
 
 **MCP 服务器：让 AI 读取搜索编辑超出上下文窗口的大文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peteretelej/largefile 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-27 12 → 2026-11-29 12（+0）
+2026-10-28 12 → 2026-11-30 12（+0）
 
 
 ---

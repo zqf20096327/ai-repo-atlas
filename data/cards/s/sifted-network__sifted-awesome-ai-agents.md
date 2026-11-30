@@ -1,6 +1,6 @@
 # sifted-network/sifted-awesome-ai-agents
 
-⭐ 26 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/sifted-network/sifted-awesome-ai-agents) · [官网](https://sifted.network) · 组织维护
+⭐ 26 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/sifted-network/sifted-awesome-ai-agents) · [官网](https://sifted.network) · 组织维护
 
 **按 star 数自动更新的 GitHub AI agent 仓库榜单清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sifted-network/sifted-awesome-ai-agents 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-26", "2026-11-30"]
     y-axis "stars" 24 --> 28
     line [25, 27, 26, 26]
 ```
 
-2026-10-27 25 → 2026-11-29 26（+1）
+2026-10-28 25 → 2026-11-30 26（+1）
 
 
 ---

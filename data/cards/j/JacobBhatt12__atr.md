@@ -41,6 +41,18 @@ ATR 以 MCP 代理形式位于 AI 应用与 MCP 服务器之间：一方面隐�
 > L18: ATR sits between your AI app and your tools:
 > L194: - Online servers that need a sign-in (OAuth) can't go behind ATR yet, so `atr setup` leaves them in your app.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JacobBhatt12/atr 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d49fcf24381c` · [字段定义](../../DATASET.md)*

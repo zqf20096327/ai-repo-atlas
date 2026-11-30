@@ -1,6 +1,6 @@
 # agentscope-ai/PawBench
 
-⭐ 128 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/agentscope-ai/PawBench) · [官网](https://agentscope-ai.github.io/PawBench/) · 组织维护 · 中文 README
+⭐ 129 · Python · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/agentscope-ai/PawBench) · [官网](https://agentscope-ai.github.io/PawBench/) · 组织维护 · 中文 README
 
 **评测 LLM×harness 联合性能的 agent 基准（150 任务×9 模型×3 harness）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentscope-ai/PawBench 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-30"]
     y-axis "stars" 120 --> 130
-    line [122, 123, 124, 121, 127, 128, 129, 128, 128]
+    line [122, 123, 124, 121, 127, 128, 129, 128, 129]
 ```
 
-2026-10-27 122 → 2026-11-29 128（+6）
+2026-10-28 122 → 2026-11-30 129（+7）
 
 
 ---

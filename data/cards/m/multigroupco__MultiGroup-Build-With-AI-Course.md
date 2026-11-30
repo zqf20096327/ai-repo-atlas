@@ -1,6 +1,6 @@
 # multigroupco/MultiGroup-Build-With-AI-Course
 
-⭐ 48 · MIT · 推送 2026-05-13 · [GitHub](https://github.com/multigroupco/MultiGroup-Build-With-AI-Course) · [官网](https://www.youtube.com/playlist?list=PLQvJkakaBRKdFM5xratmxXh65IKc66d1E) · 组织维护
+⭐ 47 · MIT · 推送 2026-05-13 · [GitHub](https://github.com/multigroupco/MultiGroup-Build-With-AI-Course) · [官网](https://www.youtube.com/playlist?list=PLQvJkakaBRKdFM5xratmxXh65IKc66d1E) · 组织维护
 
 **Google Build With AI 系列课程的土耳其语视频化课程仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "multigroupco/MultiGroup-Build-With-AI-Course 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 46 --> 49
+    line [48, 47]
 ```
 
-2026-10-27 48 → 2026-11-29 48（+0）
+2026-10-28 48 → 2026-11-30 47（-1）
 
 
 ---

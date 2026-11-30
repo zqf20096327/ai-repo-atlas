@@ -1,6 +1,6 @@
 # YinsenWANG/feishu-ppt-skill
 
-⭐ 24 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/YinsenWANG/feishu-ppt-skill) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/YinsenWANG/feishu-ppt-skill) · 个人维护 · 中文 README
 
 **AI agent 技能包：通过 51 套 XML 模板生成飞书原生幻灯片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YinsenWANG/feishu-ppt-skill 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-30"]
     y-axis "stars" 23 --> 26
-    line [25, 24, 24]
+    line [25, 24, 25]
 ```
 
-2026-10-27 25 → 2026-11-29 24（-1）
+2026-10-28 25 → 2026-11-30 25（+0）
 
 
 ---

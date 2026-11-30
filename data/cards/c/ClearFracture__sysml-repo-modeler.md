@@ -1,6 +1,6 @@
 # ClearFracture/sysml-repo-modeler
 
-⭐ 12 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/ClearFracture/sysml-repo-modeler) · [官网](https://www.belvederelabs.ai/project-analyzer) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/ClearFracture/sysml-repo-modeler) · [官网](https://www.belvederelabs.ai/project-analyzer) · 组织维护
 
 **自托管 AI 工具：把 GitHub 仓库转为 SysML v2 架构模型与交互图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ClearFracture/sysml-repo-modeler 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 10, 12, 12]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 10, 12, 13]
 ```
 
-2026-10-27 10 → 2026-11-29 12（+2）
+2026-10-28 10 → 2026-11-30 13（+3）
 
 
 ---

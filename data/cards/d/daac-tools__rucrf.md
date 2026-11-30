@@ -40,6 +40,18 @@ rucrf 提供 Rust 语言编写的条件随机场（CRF）训练器与估计器�
 > L8: *rucrf* contains a trainer and an estimator for Conditional Random Fields (CRFs).
 > L12: - [x] L-BFGS and mini-batch stochastic gradient descent (SGD) optimizers, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daac-tools/rucrf 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-11-29 13 → 2026-11-30 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `39b76ec406d1` · [字段定义](../../DATASET.md)*

@@ -1,36 +1,36 @@
 # junforge-dev/voxplane
 
-⭐ 307 · Python · 推送 2026-11-23 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
+⭐ 307 · Python · 推送 2026-11-29 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
 
-**跨平台 DICOM 阅片工作台：为 CT/MR/PET 提供重建、融合与本地 AI 分割**
+**跨平台 CT/MR/PET DICOM 工作台，含本地 AI 分割与结节检测**
 
-面向 CT、MR 与 PET 的桌面 DICOM 工作台，功能覆盖本地与压缩包影像导入、PACS（DICOMweb 与 DIMSE）查询回传、2D 阅片与多序列对比、MPR/CPR/3D/4D 重建、PET/CT 融合、测量标注、阈值分割与 VOI、CT 水模 QA/MTF/FWHM 分析，以及 SEG/SR/NRRD/PDF 等导出。AI 部分为本地调用 TotalSegmentator 做 CT 多器官自动分割，结果可叠加、精修与保存；需另行安装 TotalSegmentator 环境并按 CUDA/Apple MPS/CPU 选择推理后端。提供 macOS（含 Apple Silicon）与 Windows 安装版/便携版，源码可用 uv 运行。
+面向 CT、MR 与 PET 的桌面 DICOM 工作台，功能涵盖二维阅片与序列对比、MPR/CPR 重建、体绘制 3D、CT 4D、PET/CT 融合、测量标注与分割、DICOMweb 与 DIMSE（C-ECHO/C-FIND/C-MOVE）的 PACS 查询导入、QA/MTF 分析及 SEG/SR/NRRD/CSV/PDF 导出。AI 部分全部本地离线推理：TotalSegmentator 多器官与肾囊肿分割、MONAI 肺结节候选检测、PyRadiomics 14 项病灶组学，支持一键安装隔离环境、清华镜像重试与断点续传。提供 macOS（含 Apple Silicon）与 Windows 安装版/便携版，源码可用 uv 运行。自动分割结果声明仅供研究辅助核查，需人工确认精修。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地调用 TotalSegmentator 做 CT 多器官自动分割，结果可叠加与精修
-- 支持 DICOMweb（QIDO-RS/WADO-RS）与传统 DIMSE（C-ECHO/C-FIND/C-MOVE）PACS 接入
-- MPR/CPR、体绘制 3D、CT 多时相 4D 与 PET/CT 融合
-- 测量与分割可导出 DICOM SEG/SR、NRRD、CSV/PDF
+- 本地离线 AI：TotalSegmentator 器官/肾囊肿分割、MONAI 肺结节检测、PyRadiomics 14 项组学
+- DICOMweb（QIDO-RS/WADO-RS）与传统 DIMSE（C-ECHO/C-FIND/C-MOVE）PACS 接入
+- MPR/CPR/3D 体绘制、PET/CT 融合与 CT 4D 多时相
+- 工作区保存/恢复、SEG/SR/NRRD 导出与三语界面
 
 ## 适用场景
 
-- 在本地桌面完成 CT/MR/PET 的阅片与三维重建
-- 连接院内 PACS 查询并下载序列进行阅片与测量
-- 用 TotalSegmentator 自动分割 CT 器官后手动精修并导出 SEG/NRRD
-- 做 CT 水模 QA、点源 MTF 与层厚分析并生成 PDF 报告
+- 本地阅片并做 MPR、3D 与 PET/CT 融合分析
+- 从 PACS 查询下载检查并导入阅片
+- 对 CT 做器官自动分割并精修后导出 SEG/NRRD
+- 提取肺结节候选与病灶影像组学指标
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L9: 面向 CT、MR 与 PET 的跨平台 DICOM 工作台，集阅片、三维重建、影像融合与测量分割于一体。支持 **基于 TotalSegmentator 的本地 AI 自动分割**，结果可直接查看、精修和保存。
-> L40: |本地 AI|TotalSegmentator CT 多器官快速分割；器官搜索与选择、结果叠加、精修、撤销与保存。|
-> L66: - **本机推理**：连接已有 TotalSegmentator 环境，计算当前时相的完整 CT；支持按环境选择 CUDA、Apple MPS 或 CPU。
+> L9: 面向 CT、MR 与 PET 的跨平台 DICOM 工作台，集阅片、三维重建、影像融合与测量分割于一体。支持 **本地 AI 多器官与肾囊肿分割（TotalSegmentator）、肺结节检测（MONAI）与 14 项病灶影像组学（
+> L40: |本地 AI|TotalSegmentator CT 多器官与肾囊肿分割（3 mm 快速模型）、MONAI 肺结节候选检测与 PyRadiomics 14 项 CT 病灶组学；组学独立开关、慢网断点续传与清华镜像重试、底部全局状态
+> L66: - **离线推理与全局取消**：连接已有或应用隔离的 TotalSegmentator 环境，在本地离线计算当前时相的完整 CT，影像数据始终保留在本机；托管环境支持 CPU / Apple MPS（Windows x64、mac
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "junforge-dev/voxplane 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-11", "2026-11-16", "2026-11-20", "2026-11-27", "2026-11-30"]
     y-axis "stars" 305 --> 309
     line [306, 307, 308, 307, 307]
 ```
 
-2026-11-11 306 → 2026-11-29 307（+1）
+2026-11-11 306 → 2026-11-30 307（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f86f8e4fb1c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `bca7d3bf1b04` · [字段定义](../../DATASET.md)*

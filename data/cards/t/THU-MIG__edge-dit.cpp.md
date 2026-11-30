@@ -1,6 +1,6 @@
 # THU-MIG/edge-dit.cpp
 
-⭐ 56 · C++ · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/THU-MIG/edge-dit.cpp) · [官网](https://thu-mig.github.io/edge-dit.cpp/) · 组织维护 · 中文 README
+⭐ 57 · C++ · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/THU-MIG/edge-dit.cpp) · [官网](https://thu-mig.github.io/edge-dit.cpp/) · 组织维护 · 中文 README
 
 **面向本地/边缘设备的 DiT 推理引擎，运行图像与视频生成模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "THU-MIG/edge-dit.cpp 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 52 --> 57
-    line [54, 53, 54, 55, 56]
+    title "THU-MIG/edge-dit.cpp 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 52 --> 58
+    line [54, 53, 54, 55, 56, 57]
 ```
 
-2026-10-27 54 → 2026-11-29 56（+2）
+2026-10-28 54 → 2026-11-30 57（+3）
 
 
 ---

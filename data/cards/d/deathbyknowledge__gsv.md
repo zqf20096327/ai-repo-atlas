@@ -1,6 +1,6 @@
 # deathbyknowledge/gsv
 
-⭐ 134 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/deathbyknowledge/gsv) · [官网](https://ship.space) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/deathbyknowledge/gsv) · [官网](https://ship.space) · 个人维护
 
 **开源个人 AI agent 及其自托管运行时，可接入你的设备代办事**
 
@@ -46,13 +46,13 @@ Ship 是开源个人 AI agent，用户通过 web 应用、Desktop、gsv CLI 或�
 
 ```mermaid
 xychart-beta
-    title "deathbyknowledge/gsv 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-26", "2026-11-29"]
+    title "deathbyknowledge/gsv 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-26", "2026-11-30"]
     y-axis "stars" 124 --> 136
-    line [126, 128, 130, 125, 131, 133, 134, 135, 134, 134]
+    line [128, 130, 125, 131, 133, 134, 135, 134, 135]
 ```
 
-2026-10-27 126 → 2026-11-29 134（+8）
+2026-10-28 128 → 2026-11-30 135（+7）
 
 
 ---

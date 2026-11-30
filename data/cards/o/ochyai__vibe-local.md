@@ -1,6 +1,6 @@
 # ochyai/vibe-local
 
-⭐ 804 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ochyai/vibe-local) · 个人维护
+⭐ 806 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ochyai/vibe-local) · 个人维护
 
 **离线免费的本地 LLM 编程环境（Ollama+OpenCode）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ochyai/vibe-local 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 803 --> 806
-    line [804, 805, 804, 804]
+    x-axis ["2026-11-14", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 803 --> 807
+    line [804, 805, 804, 806]
 ```
 
-2026-11-14 804 → 2026-11-29 804（+0）
+2026-11-14 804 → 2026-11-30 806（+2）
 
 
 ---

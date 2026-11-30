@@ -1,6 +1,6 @@
 # alpine-docker/ollama
 
-⭐ 62 · Dockerfile · MIT · 推送 2026-11-01 · [GitHub](https://github.com/alpine-docker/ollama) · [官网](https://hub.docker.com/repository/docker/alpine/ollama/general) · 个人维护
+⭐ 64 · Dockerfile · MIT · 推送 2026-11-01 · [GitHub](https://github.com/alpine-docker/ollama) · [官网](https://hub.docker.com/repository/docker/alpine/ollama/general) · 个人维护
 
 **70MB 的 CPU-only Ollama 最小化 Docker 镜像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alpine-docker/ollama 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-29"]
-    y-axis "stars" 60 --> 64
-    line [61, 62, 63, 62, 62]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-30"]
+    y-axis "stars" 60 --> 65
+    line [61, 62, 63, 62, 64]
 ```
 
-2026-10-27 61 → 2026-11-29 62（+1）
+2026-10-28 61 → 2026-11-30 64（+3）
 
 
 ---

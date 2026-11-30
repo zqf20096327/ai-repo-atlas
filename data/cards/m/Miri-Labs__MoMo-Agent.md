@@ -1,6 +1,6 @@
 # Miri-Labs/MoMo-Agent
 
-⭐ 28 · Swift · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · 组织维护 · 中文 README
+⭐ 29 · Swift · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · 组织维护 · 中文 README
 
 **面向 Apple 设备的自托管全天候个人 AI 助理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Miri-Labs/MoMo-Agent 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 9 --> 29
-    line [10, 17, 25, 26, 27, 28, 28]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 9 --> 30
+    line [10, 17, 25, 26, 27, 28, 29]
 ```
 
-2026-11-11 10 → 2026-11-29 28（+18）
+2026-11-11 10 → 2026-11-30 29（+19）
 
 
 ---

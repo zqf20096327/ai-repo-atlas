@@ -1,6 +1,6 @@
 # star1872/TokenRun
 
-⭐ 7 · C++ · MIT · 推送 2026-11-07 · [GitHub](https://github.com/star1872/TokenRun) · [官网](https://www.modelscope.cn/models/mymodel3861/TokenRun) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在本地 PC（含旧机型）运行大模型的 Web 应用与推理引擎封装**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |

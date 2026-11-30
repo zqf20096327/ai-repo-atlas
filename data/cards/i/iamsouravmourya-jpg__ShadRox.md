@@ -1,6 +1,6 @@
 # iamsouravmourya-jpg/ShadRox
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/iamsouravmourya-jpg/ShadRox) · [官网](https://www.shadrox.cyou) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Windows 本地 AI 编码工作区：编辑器+BYOK聊天+Agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # smile178998/CyberStrikeAI
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/smile178998/CyberStrikeAI) · 个人维护 · 中文 README
+⭐ 14 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/smile178998/CyberStrikeAI) · 个人维护 · 中文 README
 
 **授权安全测试的 AI Agent 工作台：意图转为受控执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "smile178998/CyberStrikeAI 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 6 --> 14
-    line [7, 13, 13]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 6 --> 15
+    line [7, 13, 14]
 ```
 
-2026-11-27 7 → 2026-11-29 13（+6）
+2026-11-27 7 → 2026-11-30 14（+7）
 
 
 ---

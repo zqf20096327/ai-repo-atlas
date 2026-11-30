@@ -1,6 +1,6 @@
 # yandexdataschool/deep_vision_and_graphics
 
-⭐ 419 · Jupyter Notebook · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yandexdataschool/deep_vision_and_graphics) · 组织维护
+⭐ 418 · Jupyter Notebook · MIT · 推送 2026-11-27 · [GitHub](https://github.com/yandexdataschool/deep_vision_and_graphics) · 组织维护
 
 **YSDA 计算机视觉与图形学深度学习课程资料库**
 
@@ -43,13 +43,13 @@ YSDA 与 Skoltech 合作开设的《Deep Vision and Graphics》课程配套仓�
 
 ```mermaid
 xychart-beta
-    title "yandexdataschool/deep_vision_and_graphics 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-29"]
+    title "yandexdataschool/deep_vision_and_graphics 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 413 --> 420
-    line [414, 415, 417, 418, 419]
+    line [414, 415, 417, 418, 419, 418]
 ```
 
-2026-10-27 414 → 2026-11-29 419（+5）
+2026-10-28 414 → 2026-11-30 418（+4）
 
 
 ---

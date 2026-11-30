@@ -1,6 +1,6 @@
 # thebodytheory01-commits/final-round-ai-desktop
 
-⭐ 211 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/thebodytheory01-commits/final-round-ai-desktop) · 个人维护
+⭐ 211 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/thebodytheory01-commits/final-round-ai-desktop) · 个人维护
 
 **给求职者提供视频面试实时辅导、语音转录与答案建议的桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thebodytheory01-commits/final-round-ai-desktop 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "thebodytheory01-commits/final-round-ai-desktop 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 0 --> 230
-    line [18, 211]
+    line [18, 211, 211]
 ```
 
-2026-11-28 18 → 2026-11-29 211（+193）
+2026-11-28 18 → 2026-11-30 211（+193）
 
 
 ---

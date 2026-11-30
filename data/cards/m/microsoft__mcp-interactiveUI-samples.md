@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/mcp-interactiveUI-samples 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "microsoft/mcp-interactiveUI-samples 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 82 --> 87
-    line [84, 85, 83, 86, 86]
+    line [85, 83, 86, 86]
 ```
 
-2026-10-26 84 → 2026-11-29 86（+2）
+2026-10-27 85 → 2026-11-30 86（+1）
 
 
 ---

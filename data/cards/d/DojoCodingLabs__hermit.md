@@ -1,6 +1,6 @@
 # DojoCodingLabs/hermit
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/DojoCodingLabs/hermit) · [官网](https://joinhermit.com) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/DojoCodingLabs/hermit) · [官网](https://joinhermit.com) · 组织维护
 
 **运行在 Android 手机本地的开源 AI agent，隐私不上传**
 
@@ -46,12 +46,12 @@ Hermit 是一个完全在 Android 手机上运行的开源 AI agent：内置 Bot
 ```mermaid
 xychart-beta
     title "DojoCodingLabs/hermit 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 11 --> 15
-    line [12, 14, 14]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 11 --> 21
+    line [12, 14, 20]
 ```
 
-2026-11-27 12 → 2026-11-29 14（+2）
+2026-11-27 12 → 2026-11-30 20（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # aahl/skills
 
-⭐ 165 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/aahl/skills) · [官网](https://skills.sh/aahl/skills) · 个人维护 · 中文 README
+⭐ 166 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/aahl/skills) · [官网](https://skills.sh/aahl/skills) · 个人维护 · 中文 README
 
 **个人智能体技能集合：智能家居、TTS、搜索、飞书等工具技能**
 
@@ -45,12 +45,12 @@ AAHL 维护的 agent 技能仓库，收录十余个 SKILL 类技能：通过 MCP
 ```mermaid
 xychart-beta
     title "aahl/skills 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-30"]
     y-axis "stars" 163 --> 167
-    line [164, 165, 164, 165, 166, 165, 165]
+    line [164, 165, 164, 165, 166, 165, 166]
 ```
 
-2026-10-27 164 → 2026-11-29 165（+1）
+2026-10-28 164 → 2026-11-30 166（+2）
 
 
 ---

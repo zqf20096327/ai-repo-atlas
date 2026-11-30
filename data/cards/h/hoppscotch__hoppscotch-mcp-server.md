@@ -44,13 +44,13 @@ Hoppscotch 官方维护的 Model Context Protocol 服务器，供 Claude Code、
 
 ```mermaid
 xychart-beta
-    title "hoppscotch/hoppscotch-mcp-server 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-29"]
+    title "hoppscotch/hoppscotch-mcp-server 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-30"]
     y-axis "stars" 10 --> 17
-    line [12, 14, 11, 14, 15, 16, 16]
+    line [14, 11, 14, 15, 16, 16]
 ```
 
-2026-10-27 12 → 2026-11-29 16（+4）
+2026-10-28 14 → 2026-11-30 16（+2）
 
 
 ---

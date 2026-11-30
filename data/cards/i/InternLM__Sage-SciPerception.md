@@ -1,6 +1,6 @@
 # InternLM/Sage-SciPerception
 
-⭐ 14 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://huggingface.co/internlm/Sage-SciPerception) · 组织维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
 
 **通过任务专用投影器把科学数据接入语言模型做分析预测**
 
@@ -11,7 +11,7 @@ Sage Sci Perception 将科学编码器状态、光谱片段与科学读出量映
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Sage Sci Perception 将科学编码器状态、光谱片段与科学读出量映
 ```mermaid
 xychart-beta
     title "InternLM/Sage-SciPerception 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-30"]
     y-axis "stars" 9 --> 15
     line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-11-10 10 → 2026-11-29 14（+4）
+2026-11-10 10 → 2026-11-30 14（+4）
 
 
 ---

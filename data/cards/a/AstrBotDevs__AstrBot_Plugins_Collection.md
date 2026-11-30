@@ -1,6 +1,6 @@
 # AstrBotDevs/AstrBot_Plugins_Collection
 
-⭐ 128 · Python · AGPL-3.0 · 推送 2026-09-14 · [GitHub](https://github.com/AstrBotDevs/AstrBot_Plugins_Collection) · [官网](https://cloud.astrbot.app) · 组织维护 · 中文 README
+⭐ 129 · Python · AGPL-3.0 · 推送 2026-09-14 · [GitHub](https://github.com/AstrBotDevs/AstrBot_Plugins_Collection) · [官网](https://cloud.astrbot.app) · 组织维护 · 中文 README
 
 **AstrBot 插件聚合仓库（已弃用），现迁移至云端平台提交**
 
@@ -42,13 +42,13 @@ AstrBot 机器人框架的插件合集仓库，原用于聚合社区插件。REA
 
 ```mermaid
 xychart-beta
-    title "AstrBotDevs/AstrBot_Plugins_Collection 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 118 --> 129
-    line [119, 120, 121, 123, 119, 124, 125, 126, 127, 128, 128]
+    title "AstrBotDevs/AstrBot_Plugins_Collection 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 118 --> 130
+    line [120, 121, 123, 119, 124, 125, 126, 127, 128, 129]
 ```
 
-2026-10-27 119 → 2026-11-29 128（+9）
+2026-10-28 120 → 2026-11-30 129（+9）
 
 
 ---

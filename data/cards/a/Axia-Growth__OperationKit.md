@@ -1,6 +1,6 @@
 # Axia-Growth/OperationKit
 
-⭐ 107 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Axia-Growth/OperationKit) · [官网](https://operationkit.com) · 组织维护
+⭐ 109 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Axia-Growth/OperationKit) · [官网](https://operationkit.com) · 组织维护
 
 **给企业/顾问的自托管 AI 落地基座：知识库+任务板+MCP 接入**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Axia-Growth/OperationKit 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 35 --> 113
-    line [41, 57, 69, 71, 78, 82, 87, 98, 100, 104, 107]
+    title "Axia-Growth/OperationKit 星数(近 12 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 35 --> 115
+    line [41, 57, 69, 71, 78, 82, 87, 98, 100, 104, 107, 109]
 ```
 
-2026-11-18 41 → 2026-11-29 107（+66）
+2026-11-18 41 → 2026-11-30 109（+68）
 
 
 ---

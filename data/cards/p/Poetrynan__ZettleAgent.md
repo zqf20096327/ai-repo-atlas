@@ -1,6 +1,6 @@
 # Poetrynan/ZettleAgent
 
-⭐ 91 · Rust · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/Poetrynan/ZettleAgent) · [官网](https://poetrynan.github.io/zettelagent.org/) · 个人维护 · 中文 README
+⭐ 91 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Poetrynan/ZettleAgent) · [官网](https://poetrynan.github.io/zettelagent.org/) · 个人维护 · 中文 README
 
 **本地优先的 AI 卡片笔记工作台：检索、图谱、Canvas 一体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Poetrynan/ZettleAgent 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-16", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-16", "2026-11-18", "2026-11-30"]
     y-axis "stars" 88 --> 92
     line [89, 90, 91, 91]
 ```
 
-2026-10-27 89 → 2026-11-29 91（+2）
+2026-10-28 89 → 2026-11-30 91（+2）
 
 
 ---

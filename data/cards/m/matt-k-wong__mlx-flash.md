@@ -1,6 +1,6 @@
 # matt-k-wong/mlx-flash
 
-⭐ 144 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/matt-k-wong/mlx-flash) · [官网](https://github.com/matt-k-wong/mlx-flash) · 个人维护
+⭐ 143 · Python · MIT · 推送 2026-06-13 · [GitHub](https://github.com/matt-k-wong/mlx-flash) · [官网](https://github.com/matt-k-wong/mlx-flash) · 个人维护
 
 **Apple Silicon 上的 MLX 权重流式引擎：跑超过内存的大模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matt-k-wong/mlx-flash 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-30"]
     y-axis "stars" 137 --> 145
-    line [139, 140, 138, 142, 143, 144, 144]
+    line [139, 140, 138, 142, 143, 144, 143]
 ```
 
-2026-10-27 139 → 2026-11-29 144（+5）
+2026-10-28 139 → 2026-11-30 143（+4）
 
 
 ---

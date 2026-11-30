@@ -1,6 +1,6 @@
 # lhz56/bento
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
 
 **Mac 应用：粘贴 GitHub 仓库，用已有 AI 订阅生成可运行课程**
 
@@ -39,6 +39,18 @@
 
 > L43:  How it works: you ask, the AI already signed in on your Mac writes a lesson, Bento runs it in a sandbox. All on yo
 > L67: Any one is enough. Bento drives the official tool already signed in on your Mac, with its tools switched off, so th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lhz56/bento 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 6 --> 12
+    line [7, 11]
+```
+
+2026-11-29 7 → 2026-11-30 11（+4）
 
 
 ---

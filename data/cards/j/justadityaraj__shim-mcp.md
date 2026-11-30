@@ -1,6 +1,6 @@
 # justadityaraj/shim-mcp
 
-⭐ 35 · PHP · GPL-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/justadityaraj/shim-mcp) · [官网](https://adityarajsingh.com/shim-mcp/) · 组织维护
+⭐ 34 · PHP · GPL-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/justadityaraj/shim-mcp) · [官网](https://adityarajsingh.com/shim-mcp/) · 组织维护
 
 **把 WordPress 站点变成 MCP 服务器的插件，供 AI 编码客户端接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "justadityaraj/shim-mcp 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 34 --> 45
-    line [44, 35, 35]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 33 --> 45
+    line [44, 35, 34]
 ```
 
-2026-10-27 44 → 2026-11-29 35（-9）
+2026-10-28 44 → 2026-11-30 34（-10）
 
 
 ---

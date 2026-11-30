@@ -1,6 +1,6 @@
 # ajokhai/computer-use-lite
 
-⭐ 4 · Python · 推送 2026-10-26 · [GitHub](https://github.com/ajokhai/computer-use-lite) · [官网](https://github.com/ajokhai/computer-use-lite/releases/latest) · 个人维护
+⭐ 5 · Python · 推送 2026-10-26 · [GitHub](https://github.com/ajokhai/computer-use-lite) · [官网](https://github.com/ajokhai/computer-use-lite/releases/latest) · 个人维护
 
 **让任意 AI 模型操控整台 Mac 的菜单栏 computer-use 代理**
 
@@ -46,12 +46,12 @@ macOS 原生菜单栏应用，通过内置 Rust 编写的 MCP 服务器（cu-mcp
 ```mermaid
 xychart-beta
     title "ajokhai/computer-use-lite 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-10-26", "2026-10-31", "2026-11-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-10-26 3 → 2026-11-29 4（+1）
+2026-10-26 3 → 2026-11-30 5（+2）
 
 
 ---

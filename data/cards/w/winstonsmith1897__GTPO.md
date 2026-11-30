@@ -44,13 +44,13 @@ GTPO（Group-relative Trajectory-based Policy Optimization）的官方 PyTorch �
 
 ```mermaid
 xychart-beta
-    title "winstonsmith1897/GTPO 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "winstonsmith1897/GTPO 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 40 --> 43
-    line [41, 42, 41, 42, 42]
+    line [42, 41, 42, 42]
 ```
 
-2026-10-27 41 → 2026-11-29 42（+1）
+2026-10-28 42 → 2026-11-30 42（+0）
 
 
 ---

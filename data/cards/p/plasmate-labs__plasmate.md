@@ -1,6 +1,6 @@
 # plasmate-labs/plasmate
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
 
 **面向 AI agent 的浏览器引擎：输入 HTML，输出结构化语义对象模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "plasmate-labs/plasmate 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-29", "2026-11-30"]
     y-axis "stars" 37 --> 43
-    line [38, 39, 38, 39, 40, 41, 42]
+    line [39, 38, 39, 40, 41, 42, 42]
 ```
 
-2026-10-27 38 → 2026-11-29 42（+4）
+2026-10-28 39 → 2026-11-30 42（+3）
 
 
 ---

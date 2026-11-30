@@ -1,6 +1,6 @@
 # jaeyeopme/hermes-plugin-antigravity-subscription
 
-⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jaeyeopme/hermes-plugin-antigravity-subscription) · [官网](https://github.com/jaeyeopme/hermes-plugin-antigravity-subscription#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Google Antigravity 账号在 Hermes 中接入 Gemini/Claude/gpt-oss 模型的插件**
 
@@ -11,7 +11,7 @@ Hermes 的模型提供方插件：通过 Google Antigravity 账号的 OAuth 登�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

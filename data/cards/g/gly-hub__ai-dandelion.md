@@ -1,6 +1,6 @@
 # gly-hub/ai-dandelion
 
-⭐ 79 · Go · MIT · 推送 2026-09-04 · [GitHub](https://github.com/gly-hub/ai-dandelion) · [官网](https://blog.mrgogh.work) · 个人维护 · 中文 README
+⭐ 80 · Go · MIT · 推送 2026-09-04 · [GitHub](https://github.com/gly-hub/ai-dandelion) · [官网](https://blog.mrgogh.work) · 个人维护 · 中文 README
 
 **构建与运行 AI 辅助业务功能的多服务后端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gly-hub/ai-dandelion 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    title "gly-hub/ai-dandelion 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 78 --> 81
-    line [79, 80, 79]
+    line [79, 80, 79, 80]
 ```
 
-2026-10-27 79 → 2026-11-29 79（+0）
+2026-10-28 79 → 2026-11-30 80（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # merlinquantum/reproduced_papers
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/merlinquantum/reproduced_papers) · [官网](https://merlinquantum.ai/reproduced_papers) · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/merlinquantum/reproduced_papers) · [官网](https://merlinquantum.ai/reproduced_papers) · 组织维护
 
 **量子机器学习论文的光子计算复现代码与基准结果集合**
 
@@ -46,12 +46,12 @@ MerLin 项目的研究子仓库，收录 30 余篇量子机器学习论文的复
 ```mermaid
 xychart-beta
     title "merlinquantum/reproduced_papers 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-27 11 → 2026-11-29 11（+0）
+2026-10-28 11 → 2026-11-30 12（+1）
 
 
 ---

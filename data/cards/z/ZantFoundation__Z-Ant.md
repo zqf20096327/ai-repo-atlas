@@ -1,6 +1,6 @@
 # ZantFoundation/Z-Ant
 
-⭐ 389 · Zig · Apache-2.0 · 推送 2026-07-18 · [GitHub](https://github.com/ZantFoundation/Z-Ant) · [官网](https://zantfoundation.github.io/Website/) · 组织维护
+⭐ 390 · Zig · Apache-2.0 · 推送 2026-07-18 · [GitHub](https://github.com/ZantFoundation/Z-Ant) · [官网](https://zantfoundation.github.io/Website/) · 组织维护
 
 **面向 MCU 的神经网络编译与推理框架，ONNX 转静态库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZantFoundation/Z-Ant 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 386 --> 390
-    line [389, 387, 388, 389]
+    title "ZantFoundation/Z-Ant 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 386 --> 391
+    line [389, 387, 388, 389, 390]
 ```
 
-2026-10-27 389 → 2026-11-29 389（+0）
+2026-10-28 389 → 2026-11-30 390（+1）
 
 
 ---

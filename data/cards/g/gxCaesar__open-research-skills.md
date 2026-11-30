@@ -1,6 +1,6 @@
 # gxCaesar/open-research-skills
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/gxCaesar/open-research-skills) · [官网](https://github.com/gxCaesar/open-research-skills#tasks) · 个人维护 · 中文 README
+⭐ 73 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/gxCaesar/open-research-skills) · [官网](https://github.com/gxCaesar/open-research-skills#tasks) · 个人维护 · 中文 README
 
 **科研全流程的十个可独立安装 agent skill 工具箱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gxCaesar/open-research-skills 星数(近 17 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 57 --> 73
-    line [58, 59, 61, 62, 63, 58, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 72]
+    title "gxCaesar/open-research-skills 星数(近 16 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 57 --> 74
+    line [59, 61, 62, 63, 58, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]
 ```
 
-2026-10-27 58 → 2026-11-29 72（+14）
+2026-10-28 59 → 2026-11-30 73（+14）
 
 
 ---

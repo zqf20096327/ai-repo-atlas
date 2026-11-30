@@ -1,6 +1,6 @@
 # Alan-512/AI-vision-studio
 
-⭐ 12 · TypeScript · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Alan-512/AI-vision-studio) · [官网](https://ai-vision-studio.pages.dev) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Alan-512/AI-vision-studio) · [官网](https://ai-vision-studio.pages.dev) · 个人维护 · 中文 README
 
 **浏览器端 AI 图像/视频生成工坊，基于 Gemini 与 Veo**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alan-512/AI-vision-studio 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "Alan-512/AI-vision-studio 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 11 --> 14
-    line [13, 12]
+    line [13, 12, 13]
 ```
 
-2026-10-27 13 → 2026-11-29 12（-1）
+2026-10-28 13 → 2026-11-30 13（+0）
 
 
 ---

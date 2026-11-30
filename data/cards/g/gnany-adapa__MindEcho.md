@@ -46,12 +46,12 @@ FastAPI + Streamlit 构建的人格问答引擎：摄入用户自有语料（演
 ```mermaid
 xychart-beta
     title "gnany-adapa/MindEcho 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-11-29 4（+0）
+2026-11-27 4 → 2026-11-30 4（+0）
 
 
 ---

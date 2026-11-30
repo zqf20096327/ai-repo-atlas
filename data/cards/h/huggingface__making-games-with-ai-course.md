@@ -1,6 +1,6 @@
 # huggingface/making-games-with-ai-course
 
-⭐ 118 · MDX · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/making-games-with-ai-course) · 组织维护
+⭐ 119 · MDX · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/making-games-with-ai-course) · 组织维护
 
 **Hugging Face 的机器学习游戏课程内容仓库（mdx 与 notebooks）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/making-games-with-ai-course 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 116 --> 120
+    line [117, 118, 119]
 ```
 
-2026-10-27 117 → 2026-11-29 118（+1）
+2026-10-28 117 → 2026-11-30 119（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lpaiu-cs/osk-system
 
-⭐ 75 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护
 
 **为 LLM agent 提供本地 Markdown 溯源记忆库的 MCP 运行时**
 
@@ -46,12 +46,12 @@ Python 引擎通过 stdio 暴露 MCP 工具，将 agent 会话按宪法规则提
 ```mermaid
 xychart-beta
     title "lpaiu-cs/osk-system 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
     y-axis "stars" 74 --> 77
     line [76, 75, 75]
 ```
 
-2026-10-27 76 → 2026-11-29 75（-1）
+2026-10-28 76 → 2026-11-30 75（-1）
 
 
 ---

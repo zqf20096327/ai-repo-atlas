@@ -1,6 +1,6 @@
 # ARUNAGIRINATHAN-K/ai-agent-registry
 
-⭐ 358 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry) · [官网](https://openagentregistry.vercel.app/) · 个人维护
+⭐ 359 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ARUNAGIRINATHAN-K/ai-agent-registry) · [官网](https://openagentregistry.vercel.app/) · 个人维护
 
 **开源 AI Agent 发现目录：检索比较 500+ 智能体与框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ARUNAGIRINATHAN-K/ai-agent-registry 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 357 --> 360
-    line [358, 359, 358, 358]
+    line [358, 359, 358, 359]
 ```
 
-2026-11-18 358 → 2026-11-29 358（+0）
+2026-11-18 358 → 2026-11-30 359（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ganon3264/focus
 
-⭐ 10 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ganon3264/focus) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ganon3264/focus) · 个人维护
 
 **面向 LLM 角色扮演的自托管聊天前端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ganon3264/focus 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-12", "2026-11-29"]
+    title "ganon3264/focus 星数(近 4 点)"
+    x-axis ["2026-11-01", "2026-11-12", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10]
+    line [10, 11, 10, 10]
 ```
 
-2026-11-01 10 → 2026-11-29 10（+0）
+2026-11-01 10 → 2026-11-30 10（+0）
 
 
 ---

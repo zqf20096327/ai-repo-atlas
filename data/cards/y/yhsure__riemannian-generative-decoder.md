@@ -45,12 +45,12 @@ TMLR 2026 论文 Riemannian Generative Decoder 的官方代码库。方法：去
 ```mermaid
 xychart-beta
     title "yhsure/riemannian-generative-decoder 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-27 23 → 2026-11-29 23（+0）
+2026-10-28 23 → 2026-11-30 23（+0）
 
 
 ---

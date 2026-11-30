@@ -1,6 +1,6 @@
 # tykimos/agent-native-agent
 
-⭐ 158 · HTML · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/tykimos/agent-native-agent) · [官网](https://github.com/tykimos/ana-starter) · 个人维护 · 中文 README
+⭐ 158 · HTML · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/tykimos/agent-native-agent) · [官网](https://github.com/tykimos/ana-starter) · 个人维护 · 中文 README
 
 **自托管应用：看仪表盘、对话式让编码代理实时构建与演进应用**
 
@@ -46,12 +46,12 @@ ANA 是一个自托管应用运行框架，核心机制是把编码代理（如 
 ```mermaid
 xychart-beta
     title "tykimos/agent-native-agent 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 125 --> 161
     line [128, 130, 147, 150, 151, 157, 158, 158]
 ```
 
-2026-10-27 128 → 2026-11-29 158（+30）
+2026-10-28 128 → 2026-11-30 158（+30）
 
 
 ---

@@ -41,6 +41,18 @@
 > L45: |Model access|Any **OpenAI-compatible** `/chat/completions` endpoint, consumed with native `fetch` + `ReadableStrea
 > L111: CET-AI-Reader 是一个**本地运行、浏览器内使用的四六级真题精读工作台**。它内置历年四六级真题，并在其上叠加一个 OpenAI 兼容的大模型：点击任意单词或句子即可获得结构化解析，完成 5 题连做后还能让 AI 逐
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChenYouXin8/cet-ai-reader 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e00e452346aa` · [字段定义](../../DATASET.md)*

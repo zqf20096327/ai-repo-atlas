@@ -1,6 +1,6 @@
 # PhAlves23/prompt-engineering-skill
 
-⭐ 13 · HTML · MIT · 推送 2026-06-05 · [GitHub](https://github.com/PhAlves23/prompt-engineering-skill) · [官网](https://promptcause.com/) · 个人维护
+⭐ 14 · HTML · MIT · 推送 2026-06-05 · [GitHub](https://github.com/PhAlves23/prompt-engineering-skill) · [官网](https://promptcause.com/) · 个人维护
 
 **把提示词草稿改写为生产级提示词的 AI 技能（SKILL.md）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PhAlves23/prompt-engineering-skill 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 10 --> 14
-    line [12, 13, 11, 13, 13]
+    title "PhAlves23/prompt-engineering-skill 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 10 --> 15
+    line [13, 11, 13, 14]
 ```
 
-2026-10-27 12 → 2026-11-29 13（+1）
+2026-10-28 13 → 2026-11-30 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mengysun/DataParasite
 
-⭐ 102 · JavaScript · BSD-3-Clause · 推送 2026-10-23 · [GitHub](https://github.com/mengysun/DataParasite) · 个人维护
+⭐ 101 · JavaScript · BSD-3-Clause · 推送 2026-10-23 · [GitHub](https://github.com/mengysun/DataParasite) · 个人维护
 
 **基于 coding agent 的可扩展在线数据采集框架**
 
@@ -46,12 +46,12 @@ DataParasite 面向需要为长实体列表采集结构化数据的研究者：�
 ```mermaid
 xychart-beta
     title "mengysun/DataParasite 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 101 --> 103
-    line [102, 102]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 100 --> 103
+    line [102, 101]
 ```
 
-2026-10-27 102 → 2026-11-29 102（+0）
+2026-10-28 102 → 2026-11-30 101（-1）
 
 
 ---

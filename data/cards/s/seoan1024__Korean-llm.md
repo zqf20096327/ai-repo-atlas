@@ -1,6 +1,6 @@
 # seoan1024/Korean-llm
 
-⭐ 114 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/seoan1024/Korean-llm) · 个人维护
+⭐ 115 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/seoan1024/Korean-llm) · 个人维护
 
 **研究者用 PyTorch 从零实现并训练韩语 LLM 的流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seoan1024/Korean-llm 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    title "seoan1024/Korean-llm 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 113 --> 116
-    line [114, 115, 114]
+    line [114, 115, 114, 115]
 ```
 
-2026-10-27 114 → 2026-11-29 114（+0）
+2026-10-28 114 → 2026-11-30 115（+1）
 
 
 ---

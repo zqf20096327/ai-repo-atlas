@@ -1,6 +1,6 @@
 # Ri4dH/ramgod
 
-⭐ 5 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Ri4dH/ramgod) · 个人维护
+⭐ 6 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Ri4dH/ramgod) · 个人维护
 
 **在 Mac 上以 SSD 流式加载跑超内存的 MoE LLM**
 
@@ -40,6 +40,18 @@
 > L6:  built on llama.cpp
 > L38: ramgod hooks llama.cpp's per-layer router output (the `ffn_moe_topk` tensor) and, before each layer's experts run:
 > L83: - **macOS on Apple Silicon only** for now. It relies on the unified buffer cache, `F_RDADVISE` and Metal.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ri4dH/ramgod 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-29 5 → 2026-11-30 6（+1）
 
 
 ---

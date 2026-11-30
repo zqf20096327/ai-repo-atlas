@@ -1,6 +1,6 @@
 # FalkorDB/Auryn
 
-⭐ 402 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
+⭐ 403 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
 **把代码库构建为 FalkorDB 代码图谱供编码代理查询**
 
@@ -46,12 +46,12 @@ Auryn 将代码库解析为存于 FalkorDB 的代码图谱（函数、类型、�
 ```mermaid
 xychart-beta
     title "FalkorDB/Auryn 星数(近 9 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 349 --> 406
-    line [353, 354, 385, 389, 396, 397, 400, 402, 402]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 348 --> 408
+    line [353, 354, 385, 389, 396, 397, 400, 402, 403]
 ```
 
-2026-11-15 353 → 2026-11-29 402（+49）
+2026-11-15 353 → 2026-11-30 403（+50）
 
 
 ---

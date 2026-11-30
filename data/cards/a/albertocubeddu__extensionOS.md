@@ -1,6 +1,6 @@
 # albertocubeddu/extensionOS
 
-⭐ 136 · TypeScript · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/albertocubeddu/extensionOS) · 个人维护
+⭐ 137 · TypeScript · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/albertocubeddu/extensionOS) · 个人维护
 
 **浏览器扩展：右键对选中文本调用各 LLM 执行自定义提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "albertocubeddu/extensionOS 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-12", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 134 --> 137
-    line [136, 135, 136, 136]
+    x-axis ["2026-10-28", "2026-11-12", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 134 --> 138
+    line [136, 135, 136, 137]
 ```
 
-2026-10-27 136 → 2026-11-29 136（+0）
+2026-10-28 136 → 2026-11-30 137（+1）
 
 
 ---

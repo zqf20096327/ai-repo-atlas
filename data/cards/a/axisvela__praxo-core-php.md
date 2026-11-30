@@ -1,6 +1,6 @@
 # axisvela/praxo-core-php
 
-⭐ 3 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/axisvela/praxo-core-php) · [官网](https://axisvela.github.io/praxo-core/languages/php/) · 组织维护 · 中文 README
+⭐ 3 · PHP · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-php) · [官网](https://axisvela.github.io/praxo-core/languages/php/) · 组织维护 · 中文 README
 
 **给 PHP 应用内嵌的 AI agent 框架：策略、工具、事件与检查点**
 
@@ -40,6 +40,18 @@ PRAXO-CORE 的原生 PHP 实现，为已有 PHP 应用提供受治理的模型/�
 > L3: PRAXO-CORE is an embeddable, MIT-licensed agent framework. This package is its
 > L80: The Core implements all eleven vector groups: toolcall, jsonschema, plugin,
 > L120: - `Praxo\Core\Adapters\OpenAICompatible` for OpenAI, DeepSeek, Kimi/Moonshot,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axisvela/praxo-core-php 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

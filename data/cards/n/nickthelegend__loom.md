@@ -1,6 +1,6 @@
 # nickthelegend/loom
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/nickthelegend/loom) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nickthelegend/loom) · 个人维护
 
 **本地优先的编码 agent 控制面：多 CLI 共享记忆与接力协作**
 
@@ -47,12 +47,12 @@ Loom 是一个 TypeScript 编写的本地优先 CLI/应用，作为多个编码 
 ```mermaid
 xychart-beta
     title "nickthelegend/loom 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-27 13 → 2026-11-29 13（+0）
+2026-10-28 13 → 2026-11-30 13（+0）
 
 
 ---

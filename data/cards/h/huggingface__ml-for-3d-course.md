@@ -1,6 +1,6 @@
 # huggingface/ml-for-3d-course
 
-⭐ 186 · MDX · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/ml-for-3d-course) · 组织维护
+⭐ 187 · MDX · 推送 2026-11-17 · [GitHub](https://github.com/huggingface/ml-for-3d-course) · 组织维护
 
 **Hugging Face 官方 3D 机器学习课程文件仓库**
 
@@ -43,12 +43,12 @@ Hugging Face 维护的 Machine Learning for 3D Course 课程文件仓库，作�
 ```mermaid
 xychart-beta
     title "huggingface/ml-for-3d-course 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 185 --> 187
-    line [186, 186]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 185 --> 188
+    line [186, 187]
 ```
 
-2026-10-27 186 → 2026-11-29 186（+0）
+2026-10-28 186 → 2026-11-30 187（+1）
 
 
 ---

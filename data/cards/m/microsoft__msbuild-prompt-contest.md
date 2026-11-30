@@ -43,12 +43,12 @@ Microsoft 在 Build 2025 期间举办的 Best Agent Instructions 比赛专用仓
 ```mermaid
 xychart-beta
     title "microsoft/msbuild-prompt-contest 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-26 11 → 2026-11-29 11（+0）
+2026-10-27 11 → 2026-11-30 11（+0）
 
 
 ---

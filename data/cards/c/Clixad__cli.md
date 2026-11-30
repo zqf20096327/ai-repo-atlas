@@ -41,6 +41,18 @@
 > L51: It reads, searches and edits files and runs shell commands in the directory you start it in, asking
 > L93: The source is at <https://github.com/clixad/cli>. It is the CLI only: the gateway it talks to,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Clixad/cli 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-11-29 7 → 2026-11-30 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `250c8532592a` · [字段定义](../../DATASET.md)*

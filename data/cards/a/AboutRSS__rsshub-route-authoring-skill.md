@@ -1,6 +1,6 @@
 # AboutRSS/rsshub-route-authoring-skill
 
-⭐ 28 · JavaScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/AboutRSS/rsshub-route-authoring-skill) · 组织维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/AboutRSS/rsshub-route-authoring-skill) · 组织维护 · 中文 README
 
 **辅助 agent 编写可通过评审的 RSSHub 路由的技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AboutRSS/rsshub-route-authoring-skill 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
+    title "AboutRSS/rsshub-route-authoring-skill 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 22 --> 30
-    line [24, 26, 27, 23, 28, 29, 28]
+    line [24, 26, 27, 23, 28, 29, 28, 29]
 ```
 
-2026-10-27 24 → 2026-11-29 28（+4）
+2026-10-28 24 → 2026-11-30 29（+5）
 
 
 ---

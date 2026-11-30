@@ -1,6 +1,6 @@
 # ohdearquant/lionagi
 
-⭐ 413 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
+⭐ 413 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
 **Python 多智能体编排框架，提供 CLI、类型化状态与治理机制**
 
@@ -47,12 +47,12 @@ lionagi 定位为受治理的多智能体编排框架：以 Python API（Branch/
 ```mermaid
 xychart-beta
     title "ohdearquant/lionagi 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
     y-axis "stars" 411 --> 414
     line [412, 413, 413]
 ```
 
-2026-10-27 412 → 2026-11-29 413（+1）
+2026-10-28 412 → 2026-11-30 413（+1）
 
 
 ---

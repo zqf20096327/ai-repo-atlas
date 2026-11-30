@@ -1,6 +1,6 @@
 # THUboran/china-law-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/THUboran/china-law-mcp) · [官网](https://pypi.org/project/china-law-mcp/) · 组织维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/THUboran/china-law-mcp) · [官网](https://pypi.org/project/china-law-mcp/) · 组织维护 · 中文 README
 
 **给 AI 提供中国法条检索与引用核验的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "THUboran/china-law-mcp 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 8, 9, 10, 10]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 8, 9, 10, 11]
 ```
 
-2026-10-28 3 → 2026-11-29 10（+7）
+2026-10-28 3 → 2026-11-30 11（+8）
 
 
 ---

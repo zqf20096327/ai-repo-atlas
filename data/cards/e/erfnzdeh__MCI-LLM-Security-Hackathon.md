@@ -1,6 +1,6 @@
 # erfnzdeh/MCI-LLM-Security-Hackathon
 
-⭐ 99 · Jupyter Notebook · 推送 2026-08-08 · [GitHub](https://github.com/erfnzdeh/MCI-LLM-Security-Hackathon) · 个人维护
+⭐ 100 · Jupyter Notebook · 推送 2026-08-08 · [GitHub](https://github.com/erfnzdeh/MCI-LLM-Security-Hackathon) · 个人维护
 
 **MCI LLM 安全黑客松参赛日记：越狱攻击全过程存档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "erfnzdeh/MCI-LLM-Security-Hackathon 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-27", "2026-11-30"]
     y-axis "stars" 98 --> 102
-    line [101, 100, 99, 99]
+    line [101, 100, 99, 100]
 ```
 
-2026-10-27 101 → 2026-11-29 99（-2）
+2026-10-28 101 → 2026-11-30 100（-1）
 
 
 ---

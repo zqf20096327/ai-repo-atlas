@@ -1,6 +1,6 @@
 # infi9itea/repoquest
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/infi9itea/repoquest) · [官网](https://repo-quest-five.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者：把 GitHub 仓库生成三个引导式探索任务**
 
@@ -11,7 +11,7 @@ RepoQuest 将公开 GitHub 仓库转换为三个带调查目标、具体步骤�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

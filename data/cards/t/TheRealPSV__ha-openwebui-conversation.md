@@ -45,12 +45,12 @@ Home Assistant 自定义集成（经 HACS 安装），将 OpenWebUI 实例接入
 ```mermaid
 xychart-beta
     title "TheRealPSV/ha-openwebui-conversation 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 49 --> 52
     line [50, 51, 51]
 ```
 
-2026-10-27 50 → 2026-11-29 51（+1）
+2026-10-28 50 → 2026-11-30 51（+1）
 
 
 ---

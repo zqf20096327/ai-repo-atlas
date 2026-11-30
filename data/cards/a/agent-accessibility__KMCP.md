@@ -44,13 +44,13 @@ KnowledgeMCP 将网站、PDF、Confluence、Notion、S3、GitHub 等文档源摄
 
 ```mermaid
 xychart-beta
-    title "agent-accessibility/KMCP 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
+    title "agent-accessibility/KMCP 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-30"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 12, 13, 14, 14]
+    line [13, 12, 13, 14, 14]
 ```
 
-2026-10-27 12 → 2026-11-29 14（+2）
+2026-10-28 13 → 2026-11-30 14（+1）
 
 
 ---

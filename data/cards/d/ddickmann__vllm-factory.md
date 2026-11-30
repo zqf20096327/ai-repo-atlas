@@ -1,6 +1,6 @@
 # ddickmann/vllm-factory
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/ddickmann/vllm-factory) · 个人维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/ddickmann/vllm-factory) · 个人维护
 
 **以 vLLM 插件形式生产化部署编码器模型（ColBERT/GLiNER/ColPali 等）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ddickmann/vllm-factory 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 86 --> 89
-    line [87, 88, 88]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 86 --> 90
+    line [87, 88, 89]
 ```
 
-2026-10-27 87 → 2026-11-29 88（+1）
+2026-10-28 87 → 2026-11-30 89（+2）
 
 
 ---

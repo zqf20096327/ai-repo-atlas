@@ -1,6 +1,6 @@
 # saurabh-yergattikar/ShieldMCP
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/saurabh-yergattikar/ShieldMCP) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/saurabh-yergattikar/ShieldMCP) · 个人维护
 
 **面向 MCP 的透明安全代理：校验工具元数据、调用与响应**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saurabh-yergattikar/ShieldMCP 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13, 13]
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 13, 14]
 ```
 
-2026-11-10 10 → 2026-11-29 13（+3）
+2026-11-10 10 → 2026-11-30 14（+4）
 
 
 ---

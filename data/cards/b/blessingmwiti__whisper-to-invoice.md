@@ -1,6 +1,6 @@
 # blessingmwiti/whisper-to-invoice
 
-⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/blessingmwiti/whisper-to-invoice) · [官网](https://play.google.com/store/apps/details?id=com.whispertoinvoice.app) · 个人维护
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/blessingmwiti/whisper-to-invoice) · [官网](https://play.google.com/store/apps/details?id=com.whispertoinvoice.app) · 个人维护
 
 **为小微商户提供的离线语音开票 Android 应用**
 
@@ -39,6 +39,18 @@
 
 > L9: Whisper to Invoice is a fully offline Android app for small business owners anywhere in the world. Describe a sale o
 > L36: The app uses **Gemma 4 E2B** (2 billion parameter, instruction-tuned) running fully on-device via Google AI Edge Li
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blessingmwiti/whisper-to-invoice 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
 
 
 ---

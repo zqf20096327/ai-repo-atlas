@@ -1,6 +1,6 @@
 # zhameersheraz/trash-sorter
 
-⭐ 6 · JavaScript · 推送 2026-10-24 · [GitHub](https://github.com/zhameersheraz/trash-sorter) · [官网](https://trash-sorter.enjeanearz.workers.dev/) · 组织维护
+⭐ 6 · JavaScript · 推送 2026-11-29 · [GitHub](https://github.com/zhameersheraz/trash-sorter) · [官网](https://trash-sorter.enjeanearz.workers.dev/) · 组织维护
 
 **浏览器端垃圾分类识别 Web 应用：摄像头对准垃圾即显示对应垃圾桶**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhameersheraz/trash-sorter 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-29"]
+    x-axis ["2026-11-08", "2026-11-30"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-08 6 → 2026-11-29 6（+0）
+2026-11-08 6 → 2026-11-30 6（+0）
 
 
 ---

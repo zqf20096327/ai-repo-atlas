@@ -1,6 +1,6 @@
 # Hyunki6040/shortcut-forge
 
-⭐ 6 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Hyunki6040/shortcut-forge) · [官网](https://github.com/Hyunki6040/shortcut-forge) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 生成 iOS 快捷指令的 MCP server：构建、校验并签名 .shortcut 文件**
 
@@ -11,7 +11,7 @@ MCP server、Claude 插件与 Python 库三形态：将自然语言描述转为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

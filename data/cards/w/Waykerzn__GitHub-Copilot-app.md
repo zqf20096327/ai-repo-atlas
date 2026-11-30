@@ -1,6 +1,6 @@
 # Waykerzn/GitHub-Copilot-app
 
-⭐ 23 · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Waykerzn/GitHub-Copilot-app) · 组织维护
+⭐ 22 · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Waykerzn/GitHub-Copilot-app) · 组织维护
 
 **跨 GitHub 仓库管理 agent 开发工作的桌面应用**
 
@@ -46,12 +46,12 @@ GitHub 官方的 agent-native 桌面应用，为从想法到 pull request 的软
 ```mermaid
 xychart-beta
     title "Waykerzn/GitHub-Copilot-app 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 20 --> 65
-    line [62, 57, 56, 52, 40, 23, 23]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 18 --> 66
+    line [62, 57, 56, 52, 40, 23, 22]
 ```
 
-2026-11-18 62 → 2026-11-29 23（-39）
+2026-11-18 62 → 2026-11-30 22（-40）
 
 
 ---

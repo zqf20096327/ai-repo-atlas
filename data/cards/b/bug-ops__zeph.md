@@ -1,6 +1,6 @@
 # bug-ops/zeph
 
-⭐ 67 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
+⭐ 68 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
 
 **面向长期工作的记忆优先 AI agent，单 Rust 二进制可本地/云端运行**
 
@@ -46,12 +46,12 @@ Zeph 是一个以记忆为核心的 CLI AI agent，单文件 Rust 二进制（�
 ```mermaid
 xychart-beta
     title "bug-ops/zeph 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 64 --> 69
+    line [65, 66, 67, 68]
 ```
 
-2026-10-27 65 → 2026-11-29 67（+2）
+2026-10-28 65 → 2026-11-30 68（+3）
 
 
 ---

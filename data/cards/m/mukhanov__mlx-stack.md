@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mukhanov/mlx-stack 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "mukhanov/mlx-stack 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 10
-    line [3, 9]
+    line [3, 9, 9]
 ```
 
-2026-11-28 3 → 2026-11-29 9（+6）
+2026-11-28 3 → 2026-11-30 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # tanviet12/chat-quality-agent
 
-⭐ 311 · Go · MIT · 推送 2026-09-25 · [GitHub](https://github.com/tanviet12/chat-quality-agent) · [官网](https://tanviet12.github.io/chat-quality-agent/) · 个人维护
+⭐ 314 · Go · MIT · 推送 2026-09-25 · [GitHub](https://github.com/tanviet12/chat-quality-agent) · [官网](https://tanviet12.github.io/chat-quality-agent/) · 个人维护
 
 **用 AI 评估客服聊天质量的系统：同步 Zalo/FB 消息并打分告警**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tanviet12/chat-quality-agent 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-29"]
+    title "tanviet12/chat-quality-agent 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 310 --> 315
-    line [311, 313, 311, 313, 312, 313, 314, 313, 311]
+    line [311, 313, 311, 313, 312, 313, 314, 313, 311, 314]
 ```
 
-2026-10-27 311 → 2026-11-29 311（+0）
+2026-10-28 311 → 2026-11-30 314（+3）
 
 
 ---

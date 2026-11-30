@@ -1,6 +1,6 @@
 # j5ik2o/takt-sdd
 
-⭐ 42 · JavaScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/j5ik2o/takt-sdd) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/j5ik2o/takt-sdd) · 个人维护 · 中文 README
 
 **基于 takt 的规格驱动开发（SDD）工作流定义库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "j5ik2o/takt-sdd 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-27", "2026-11-30"]
     y-axis "stars" 41 --> 44
-    line [43, 42, 42]
+    line [43, 42, 43]
 ```
 
-2026-10-27 43 → 2026-11-29 42（-1）
+2026-10-28 43 → 2026-11-30 43（+0）
 
 
 ---

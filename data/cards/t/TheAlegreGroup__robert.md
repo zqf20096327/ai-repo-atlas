@@ -40,6 +40,18 @@ ROBERT 从描述符或 SMILES 的 CSV 数据出发，自动化运行回归机器
 > L2: ## ROBERT (Refiner and Optimizer of a Bunch of Existing Regression Tools)
 > L16: 1. (Only once) Create new conda environment: `conda create -n robert python=3.10`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheAlegreGroup/robert 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-11-29 58 → 2026-11-30 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `61cd2dea1770` · [字段定义](../../DATASET.md)*

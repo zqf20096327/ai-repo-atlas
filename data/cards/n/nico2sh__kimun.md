@@ -1,6 +1,6 @@
 # nico2sh/kimun
 
-⭐ 67 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
+⭐ 67 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
 
 **本地 Markdown 笔记应用：桌面+终端双端，带语义搜索与 MCP 接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nico2sh/kimun 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-28", "2026-11-29"]
+    title "nico2sh/kimun 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-28", "2026-11-30"]
     y-axis "stars" 62 --> 68
-    line [63, 64, 63, 64, 65, 66, 67, 67]
+    line [64, 63, 64, 65, 66, 67, 67]
 ```
 
-2026-10-27 63 → 2026-11-29 67（+4）
+2026-10-28 64 → 2026-11-30 67（+3）
 
 
 ---

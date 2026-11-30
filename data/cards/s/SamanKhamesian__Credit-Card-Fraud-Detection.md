@@ -1,6 +1,6 @@
 # SamanKhamesian/Credit-Card-Fraud-Detection
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/SamanKhamesian/Credit-Card-Fraud-Detection) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/SamanKhamesian/Credit-Card-Fraud-Detection) · 个人维护
 
 **用隐马尔可夫模型检测信用卡欺诈的 Python 实现**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamanKhamesian/Credit-Card-Fraud-Detection 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "SamanKhamesian/Credit-Card-Fraud-Detection 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 11 --> 15
-    line [14, 12]
+    line [14, 12, 13]
 ```
 
-2026-10-27 14 → 2026-11-29 12（-2）
+2026-10-28 14 → 2026-11-30 13（-1）
 
 
 ---

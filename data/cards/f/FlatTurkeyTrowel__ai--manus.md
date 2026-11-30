@@ -1,6 +1,6 @@
 # FlatTurkeyTrowel/ai--manus
 
-⭐ 125 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/FlatTurkeyTrowel/ai--manus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自主 AI 代理：代用户执行代码并控制浏览器完成任务**
 
@@ -11,7 +11,7 @@ README 介绍一个名为 Manus 的自主 AI 代理，定位为个人助手：�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

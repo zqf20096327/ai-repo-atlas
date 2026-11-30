@@ -1,6 +1,6 @@
 # VectifyAI/ConDB
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/VectifyAI/ConDB) · [官网](https://pageindex.ai) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/VectifyAI/ConDB) · [官网](https://pageindex.ai) · 组织维护
 
 **面向推理检索的 KV-cache 原生上下文数据库**
 
@@ -45,12 +45,12 @@ ConDB 是树结构的上下文数据库，用 LLM 推理式树搜索替代向量
 ```mermaid
 xychart-beta
     title "VectifyAI/ConDB 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 68 --> 72
-    line [69, 70, 71, 71]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 68 --> 73
+    line [69, 70, 71, 72]
 ```
 
-2026-10-27 69 → 2026-11-29 71（+2）
+2026-10-28 69 → 2026-11-30 72（+3）
 
 
 ---

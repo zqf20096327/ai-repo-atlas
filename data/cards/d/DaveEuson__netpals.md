@@ -1,6 +1,6 @@
 # DaveEuson/netpals
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/DaveEuson/netpals) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/DaveEuson/netpals) · 个人维护
 
 **复古风格好友列表桌面应用，AI 人设角色主动给你发 IM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DaveEuson/netpals 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-25", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-11-29 3（+0）
+2026-11-25 3 → 2026-11-30 3（+0）
 
 
 ---

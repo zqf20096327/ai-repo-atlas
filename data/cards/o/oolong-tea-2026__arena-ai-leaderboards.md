@@ -1,6 +1,6 @@
 # oolong-tea-2026/arena-ai-leaderboards
 
-⭐ 43 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/oolong-tea-2026/arena-ai-leaderboards) · [官网](https://arena.ai/leaderboard) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/oolong-tea-2026/arena-ai-leaderboards) · [官网](https://arena.ai/leaderboard) · 个人维护
 
 **Arena AI 各榜单的每日快照数据仓库，结构化 JSON 并带历史追踪**
 
@@ -45,12 +45,12 @@ Arena AI（原 LMSYS Chatbot Arena）不提供公开 API，本仓库通过 GitHu
 ```mermaid
 xychart-beta
     title "oolong-tea-2026/arena-ai-leaderboards 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 38 --> 44
-    line [39, 40, 39, 42, 43, 43]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 38 --> 45
+    line [39, 40, 39, 42, 43, 44]
 ```
 
-2026-10-27 39 → 2026-11-29 43（+4）
+2026-10-28 39 → 2026-11-30 44（+5）
 
 
 ---

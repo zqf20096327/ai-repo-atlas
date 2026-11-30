@@ -1,6 +1,6 @@
 # cognicore-dev/cognicore-env
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
 
 **为 Claude Code/Codex 提供本地会话记忆与续接的 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cognicore-dev/cognicore-env 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 79 --> 88
-    line [80, 81, 82, 83, 84, 85, 86, 87, 87]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 79 --> 89
+    line [80, 81, 82, 83, 84, 85, 86, 87, 88]
 ```
 
-2026-10-27 80 → 2026-11-29 87（+7）
+2026-10-28 80 → 2026-11-30 88（+8）
 
 
 ---

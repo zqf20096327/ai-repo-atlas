@@ -1,6 +1,6 @@
 # gotoailab/trendhub
 
-⭐ 27 · HTML · 推送 2025-12-03 · [GitHub](https://github.com/gotoailab/trendhub) · [官网](https://trendhub.wowwwow.cn) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **热点趋势监控与推送平台：多平台采集、关键词过滤、多渠道推送**
 

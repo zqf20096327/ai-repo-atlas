@@ -1,6 +1,6 @@
 # Mindful-AI-Research/SumBot
 
-⭐ 18 · HTML · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Mindful-AI-Research/SumBot) · [官网](https://github.com/Mindful-AI-Assistants/SumBot) · 个人维护
+⭐ 18 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Mindful-AI-Research/SumBot) · [官网](https://github.com/Mindful-AI-Assistants/SumBot) · 个人维护
 
 **接入 Slack 的 GPT-3.5 Turbo 消息摘要聊天机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mindful-AI-Research/SumBot 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-27 18 → 2026-11-29 18（+0）
+2026-10-28 18 → 2026-11-30 18（+0）
 
 
 ---

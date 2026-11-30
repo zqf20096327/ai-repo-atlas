@@ -1,6 +1,6 @@
 # op7418/guizang-magi2-skill
 
-⭐ 87 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/op7418/guizang-magi2-skill) · 个人维护 · 中文 README
+⭐ 94 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/op7418/guizang-magi2-skill) · 个人维护 · 中文 README
 
 **给 AI 助手装的视频生成工作流 Skill：视频转代码官网与代码控视频**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "op7418/guizang-magi2-skill 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 25 --> 92
-    line [30, 62, 82, 87]
+    title "op7418/guizang-magi2-skill 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 24 --> 100
+    line [30, 62, 82, 87, 94]
 ```
 
-2026-11-26 30 → 2026-11-29 87（+57）
+2026-11-26 30 → 2026-11-30 94（+64）
 
 
 ---

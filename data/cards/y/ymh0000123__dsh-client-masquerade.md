@@ -1,6 +1,6 @@
 # ymh0000123/dsh-client-masquerade
 
-⭐ 14 · JavaScript · MIT · 推送 2026-08-29 · [GitHub](https://github.com/ymh0000123/dsh-client-masquerade) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ymh0000123/dsh-client-masquerade) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：让自定义 provider 伪装成 Claude Code/Codex 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ymh0000123/dsh-client-masquerade 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-10-27 13 → 2026-11-29 14（+1）
+2026-10-28 13 → 2026-11-30 15（+2）
 
 
 ---

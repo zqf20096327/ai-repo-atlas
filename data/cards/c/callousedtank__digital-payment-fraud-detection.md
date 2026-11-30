@@ -1,6 +1,6 @@
 # callousedtank/digital-payment-fraud-detection
 
-⭐ 16 · Python · 推送 2026-09-22 · [GitHub](https://github.com/callousedtank/digital-payment-fraud-detection) · 个人维护
+⭐ 24 · Python · 推送 2026-09-22 · [GitHub](https://github.com/callousedtank/digital-payment-fraud-detection) · 个人维护
 
 **支付欺诈检测的端到端 ML 系统：训练+推理 API+容器化部署**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "callousedtank/digital-payment-fraud-detection 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 9 --> 17
-    line [11, 10, 11, 12, 11, 12, 13, 16]
+    title "callousedtank/digital-payment-fraud-detection 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 25
+    line [11, 10, 11, 12, 11, 12, 13, 16, 24]
 ```
 
-2026-10-27 11 → 2026-11-29 16（+5）
+2026-10-28 11 → 2026-11-30 24（+13）
 
 
 ---

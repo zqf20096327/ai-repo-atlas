@@ -1,6 +1,6 @@
 # goldenversefoundry/ai--manus
 
-⭐ 96 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/goldenversefoundry/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/goldenversefoundry/ai--manus) · 个人维护
 
 **面向个人日常任务的自主 AI Agent：跑代码、控浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "goldenversefoundry/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 23 --> 181
-    line [36, 168, 96, 96]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 13 --> 182
+    line [36, 168, 96, 27]
 ```
 
-2026-11-13 36 → 2026-11-29 96（+60）
+2026-11-13 36 → 2026-11-30 27（-9）
 
 
 ---

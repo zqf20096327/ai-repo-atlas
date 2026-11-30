@@ -1,6 +1,6 @@
 # danilokhury/Synabun
 
-⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
+⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
 
 **本地持久记忆 MCP 服务器与自托管 AI 编码工作区**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "danilokhury/Synabun 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-12", "2026-11-13", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-12", "2026-11-13", "2026-11-28", "2026-11-30"]
     y-axis "stars" 69 --> 77
     line [70, 73, 75, 76, 76]
 ```
 
-2026-10-27 70 → 2026-11-29 76（+6）
+2026-10-28 70 → 2026-11-30 76（+6）
 
 
 ---

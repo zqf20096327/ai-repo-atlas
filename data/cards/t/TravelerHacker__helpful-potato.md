@@ -40,6 +40,18 @@
 > L11: Here's the pitch: an unrooted Android phone pretends to be a keyboard and mouse (over Bluetooth or a USB cable) and
 > L36: So the potato has hands and eyes. A brain would be nice too. `agent.py` runs the loop for you: snap a camera frame,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TravelerHacker/helpful-potato 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `07d2c12e83dd` · [字段定义](../../DATASET.md)*

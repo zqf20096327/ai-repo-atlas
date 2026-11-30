@@ -45,12 +45,12 @@ IEEE TVCG 2024 论文《Accelerating hyperbolic t-SNE》的官方代码仓库，
 ```mermaid
 xychart-beta
     title "msmathcomp/hyperbolic-tsne 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-27 19 → 2026-11-29 19（+0）
+2026-10-28 19 → 2026-11-30 19（+0）
 
 
 ---

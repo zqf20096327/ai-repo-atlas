@@ -1,6 +1,6 @@
 # yijiejiang/kaogong-school
 
-⭐ 182 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yijiejiang/kaogong-school) · 个人维护 · 中文 README
+⭐ 189 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yijiejiang/kaogong-school) · 个人维护 · 中文 README
 
 **考公备考者的本地多智能体 AI 学习系统：解析资料、出卷改卷**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yijiejiang/kaogong-school 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 27 --> 196
-    line [41, 119, 164, 176, 182]
+    title "yijiejiang/kaogong-school 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 27 --> 203
+    line [41, 119, 164, 176, 182, 189]
 ```
 
-2026-11-25 41 → 2026-11-29 182（+141）
+2026-11-25 41 → 2026-11-30 189（+148）
 
 
 ---

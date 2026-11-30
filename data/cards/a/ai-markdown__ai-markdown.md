@@ -1,6 +1,6 @@
 # ai-markdown/ai-markdown
 
-⭐ 170 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 组织维护 · 中文 README
+⭐ 170 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 组织维护 · 中文 README
 
 **面向 AI 应用的流式 Markdown 渲染库（React/Vue）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-markdown/ai-markdown 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 168 --> 171
     line [169, 170, 169, 170, 170]
 ```
 
-2026-10-27 169 → 2026-11-29 170（+1）
+2026-10-28 169 → 2026-11-30 170（+1）
 
 
 ---

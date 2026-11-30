@@ -44,12 +44,12 @@ NeurIPS 2024 论文配套的 Python 库，用自监督学习方法对图像数�
 ```mermaid
 xychart-beta
     title "Digital-Dermatology/SelfClean 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-27 38 → 2026-11-29 38（+0）
+2026-10-28 38 → 2026-11-30 38（+0）
 
 
 ---

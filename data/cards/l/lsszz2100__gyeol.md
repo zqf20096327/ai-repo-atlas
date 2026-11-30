@@ -1,6 +1,6 @@
 # lsszz2100/gyeol
 
-⭐ 12 · CSS · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
+⭐ 21 · CSS · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
 
 **面向韩/英语用户的 AI 演示文稿生成工作室**
 
@@ -40,6 +40,18 @@
 
 > L5: **An AI presentation studio for Korean and English decks.**
 > L151: ai_engine.py        research, prompt composition, generation
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lsszz2100/gyeol 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 11 --> 22
+    line [12, 21]
+```
+
+2026-11-29 12 → 2026-11-30 21（+9）
 
 
 ---

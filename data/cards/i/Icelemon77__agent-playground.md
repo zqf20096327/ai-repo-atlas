@@ -1,6 +1,6 @@
 # Icelemon77/agent-playground
 
-⭐ 3 · Python · 推送 2026-10-25 · [GitHub](https://github.com/Icelemon77/agent-playground) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **开发者可运行可评测的从零手写 AI Agent 系统 playground**
 

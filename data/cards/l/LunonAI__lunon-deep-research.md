@@ -41,6 +41,18 @@
 > L12: Give it a hard question. It works out what you're actually asking, searches the open web, drafts the report section
 > L18: A question moves through four stages — **plan → research → write → edit** — each passing typed state to the next:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LunonAI/lunon-deep-research 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 81 --> 83
+    line [82, 82]
+```
+
+2026-11-29 82 → 2026-11-30 82（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `86f9bb5db086` · [字段定义](../../DATASET.md)*

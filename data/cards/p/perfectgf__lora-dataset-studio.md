@@ -1,10 +1,10 @@
 # perfectgf/lora-dataset-studio
 
-⭐ 401 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 组织维护
+⭐ 406 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 组织维护
 
-**本地 LoRA 训练工作台：从单张照片到数据集、训练与选型**
+**本地图像/视频 AI 工作室：数据集构建与 LoRA 训练**
 
-在本地 PC 上运行的 LoRA 训练工作台：从一张参考照片生成缺失镜头或从大图库整理数据集，写 captions（prose 或 booru tags），通过 ai-toolkit 训练面向 Krea 2、FLUX.1、FLUX.2 Klein、Qwen-Image 2.1、Z-Image、SDXL、Anima 的 LoRA，并在同 seed 下渲染对比 checkpoint，支持投票与人脸相似度排名。核心功能无 GPU 可用；本地训练依赖 NVIDIA GPU（按任务 8–48 GB 不等），也可租用云 GPU。Windows 提供 ZIP 启动包，另支持 Docker、Pinokio 与源码安装。
+以浏览器为界面的本地工作室，底层运行 ComfyUI 但免节点图编排。覆盖 81 个工具：图像生成与编辑、视频片段（最长 15 秒）、放大、去水印/去背景，以及从单张参考照生成数据集、自动写 caption、调用 ai-toolkit 训练 LoRA 并对比 checkpoint。Windows 提供免安装 ZIP，另支持 Docker/Pinokio/RunPod；核心导入与手动标注无需 GPU，本地生成与训练有按任务的显存下限表。免费版与需会员的 member edition 功能分开。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从单张参考照片生成数据集所需镜头（5 种生成引擎）
-- Image Bank：大图库评分、去重、聚类与短名单筛选
-- 封装 ai-toolkit 的免配置训练与 checkpoint 同 seed 对比、投票排名
-- 水印检测与修复、InsightFace 相似度检查等数据清洗工具
+- 从一张参考照片生成 Character/Concept/Style 数据集并自动写 caption
+- 通过 ai-toolkit 免配置训练 LoRA，支持本地与 vast.ai 云端训练
+- Image Bank 对大文件夹做评分、去重、聚类与覆盖度建议
+- 同 seed 渲染各 checkpoint 并按人脸相似度排序对比
 
 ## 适用场景
 
-- 为角色、风格或概念 LoRA 准备并清洗训练数据集
-- 在本地 GPU 上训练 LoRA 并按证据挑选最佳 checkpoint
-- 整理数千张图片的大文件夹并筛选可用训练素材
+- 为自己的角色/画风构建数据集并训练 LoRA
+- 批量整理和筛选本地大图片文件夹中的素材
+- 无节点图地使用本地 ComfyUI 模型生成和编辑图像
+- 在租用 GPU 上并行跑多组训练对比设置
 
 ## 场景标签
 
-`图像生成` `微调` · 领域:内容生成
+`图像生成` `视频生成` `微调` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: LDS builds the dataset for you: it generates the shots your photos are missing, sorts a big image folder, cleans wat
-> L28: Complete **Setup**, then create a dataset or install the plugins you need. Importing, organizing and manually capti
+> L3: **One local studio for AI images and video: create, edit, upscale, animate and train, on your own PC.**
+> L10: - **Train your own models**: LDS builds the dataset from one photo or a big folder, writes the captions, trains the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "perfectgf/lora-dataset-studio 星数(近 20 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 309 --> 409
-    line [317, 318, 319, 324, 325, 326, 329, 317, 342, 350, 351, 352, 355, 357, 359, 362, 365, 382, 384, 401]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 309 --> 414
+    line [318, 319, 324, 325, 326, 329, 317, 342, 350, 351, 352, 355, 357, 359, 362, 365, 382, 384, 401, 406]
 ```
 
-2026-10-27 317 → 2026-11-29 401（+84）
+2026-10-28 318 → 2026-11-30 406（+88）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c1c20d2eee21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d8ad7a3833ab` · [字段定义](../../DATASET.md)*

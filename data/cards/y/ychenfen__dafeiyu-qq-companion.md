@@ -1,6 +1,6 @@
 # ychenfen/dafeiyu-qq-companion
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ychenfen/dafeiyu-qq-companion) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/ychenfen/dafeiyu-qq-companion) · 个人维护 · 中文 README
 
 **在 QQ 里部署 AI 恋人角色扮演机器人的提示词架构与插件工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ychenfen/dafeiyu-qq-companion 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-11-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-11", "2026-11-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-11 4 → 2026-11-29 4（+0）
+2026-11-11 4 → 2026-11-30 5（+1）
 
 
 ---

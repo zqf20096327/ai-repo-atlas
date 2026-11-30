@@ -1,6 +1,6 @@
 # retentioneering/retentioneering-tools
 
-⭐ 949 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/retentioneering/retentioneering-tools) · [官网](https://retentioneering.com/docs/) · 组织维护
+⭐ 949 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/retentioneering/retentioneering-tools) · [官网](https://retentioneering.com/docs/) · 组织维护
 
 **事件日志用户行为分析 Python 库，供数据科学家与 AI agent 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "retentioneering/retentioneering-tools 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 937 --> 951
-    line [940, 942, 943, 938, 944, 946, 947, 948, 949, 950, 949]
+    line [942, 943, 938, 944, 946, 947, 948, 949, 950, 949, 949]
 ```
 
-2026-10-27 940 → 2026-11-29 949（+9）
+2026-10-28 942 → 2026-11-30 949（+7）
 
 
 ---

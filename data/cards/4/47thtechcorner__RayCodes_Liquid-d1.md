@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Liquid-d1
 
-⭐ 5 · Python · 推送 2026-10-15 · [GitHub](https://github.com/47thtechcorner/RayCodes_Liquid-d1) · [官网](https://youtu.be/dS-Q47dI2_M) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向客服理赔的多模态零token分诊引擎，同步评估文本与照片**
 

@@ -1,6 +1,6 @@
 # MiniMax-AI/VTP
 
-⭐ 509 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/MiniMax-AI/VTP) · [官网](https://huggingface.co/collections/MiniMaxAI/vtp) · 组织维护 · 中文 README
+⭐ 508 · Python · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/MiniMax-AI/VTP) · [官网](https://huggingface.co/collections/MiniMaxAI/vtp) · 组织维护 · 中文 README
 
 **面向生成的可扩展视觉分词器预训练框架（VTP）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MiniMax-AI/VTP 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29"]
-    y-axis "stars" 508 --> 511
-    line [509, 510, 509, 510, 509, 509]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-30"]
+    y-axis "stars" 507 --> 511
+    line [509, 510, 509, 510, 509, 508]
 ```
 
-2026-10-27 509 → 2026-11-29 509（+0）
+2026-10-28 509 → 2026-11-30 508（-1）
 
 
 ---

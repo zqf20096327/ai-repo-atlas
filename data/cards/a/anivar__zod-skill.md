@@ -1,6 +1,6 @@
 # anivar/zod-skill
 
-⭐ 24 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anivar/zod-skill) · [官网](https://skills.sh/anivar/zod-skill) · 个人维护
+⭐ 24 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/anivar/zod-skill) · [官网](https://skills.sh/anivar/zod-skill) · 个人维护
 
 **教 AI agent 正确使用 Zod v4 的技能包（27 条规则）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anivar/zod-skill 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 22 --> 25
     line [23, 24, 23, 24, 24]
 ```
 
-2026-10-27 23 → 2026-11-29 24（+1）
+2026-10-28 23 → 2026-11-30 24（+1）
 
 
 ---

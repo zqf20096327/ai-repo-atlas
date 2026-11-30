@@ -40,6 +40,18 @@
 > L3: **A production-grade Nmap MCP (Model Context Protocol) server — not a thin wrapper.**
 > L5: Most Nmap MCP servers pipe `nmap` output straight to an AI as raw text and call it done. NmapMCP parses nmap's XML o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xPratikPatil/NmapMCP 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `24aab680fe7f` · [字段定义](../../DATASET.md)*

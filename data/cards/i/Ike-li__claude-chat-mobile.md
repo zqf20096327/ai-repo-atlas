@@ -1,6 +1,6 @@
 # Ike-li/claude-chat-mobile
 
-⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Ike-li/claude-chat-mobile) · [官网](https://ccm.osolee.cc.cd/) · 个人维护 · 中文 README
+⭐ 57 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Ike-li/claude-chat-mobile) · [官网](https://ccm.osolee.cc.cd/) · 个人维护 · 中文 README
 
 **自托管手机 Web UI：远程驾驶本机的 Claude Code CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ike-li/claude-chat-mobile 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-29"]
-    y-axis "stars" 45 --> 57
-    line [46, 54, 55, 56, 56]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-30"]
+    y-axis "stars" 45 --> 58
+    line [46, 54, 55, 56, 57]
 ```
 
-2026-10-27 46 → 2026-11-29 56（+10）
+2026-10-28 46 → 2026-11-30 57（+11）
 
 
 ---

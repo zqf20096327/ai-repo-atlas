@@ -1,6 +1,6 @@
 # pollinations/search.elixpo
 
-⭐ 24 · Python · CC0-1.0 · 推送 2026-10-27 · [GitHub](https://github.com/pollinations/search.elixpo) · [官网](https://search.elixpo.com) · 组织维护
+⭐ 25 · Python · CC0-1.0 · 推送 2026-10-27 · [GitHub](https://github.com/pollinations/search.elixpo) · [官网](https://search.elixpo.com) · 组织维护
 
 **开源 AI 网页搜索与深度研究引擎，OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@ OreoLook（lixSearch）是可自托管的 agentic 搜索引擎：多搜索代理
 ```mermaid
 xychart-beta
     title "pollinations/search.elixpo 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-10-27 24 → 2026-11-29 24（+0）
+2026-10-28 24 → 2026-11-30 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # balrog-ai/BALROG
 
-⭐ 278 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/balrog-ai/BALROG) · [官网](https://balrogai.com) · 组织维护
+⭐ 279 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/balrog-ai/BALROG) · [官网](https://balrogai.com) · 组织维护
 
 **评测 LLM/VLM 在游戏环境中 agent 推理能力的基准**
 
@@ -45,12 +45,12 @@ BALROG 是一个基于强化学习环境（游戏）的评测基准，衡量 LLM
 ```mermaid
 xychart-beta
     title "balrog-ai/BALROG 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 274 --> 279
-    line [276, 275, 276, 277, 278, 278]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 274 --> 280
+    line [276, 275, 276, 277, 278, 279]
 ```
 
-2026-10-27 276 → 2026-11-29 278（+2）
+2026-10-28 276 → 2026-11-30 279（+3）
 
 
 ---

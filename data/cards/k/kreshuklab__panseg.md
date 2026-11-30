@@ -1,6 +1,6 @@
 # kreshuklab/panseg
 
-⭐ 140 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kreshuklab/panseg) · [官网](https://kreshuklab.github.io/panseg/latest/) · 组织维护
+⭐ 140 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kreshuklab/panseg) · [官网](https://kreshuklab.github.io/panseg/latest/) · 组织维护
 
 **给研究人员做密集 3D 体积图像细胞实例分割的工具**
 
@@ -45,12 +45,12 @@ PanSeg 面向高度密集的 3D 体积显微图像中的细胞实例分割，采
 ```mermaid
 xychart-beta
     title "kreshuklab/panseg 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-30"]
     y-axis "stars" 134 --> 141
     line [135, 136, 135, 138, 139, 140, 140]
 ```
 
-2026-10-27 135 → 2026-11-29 140（+5）
+2026-10-28 135 → 2026-11-30 140（+5）
 
 
 ---

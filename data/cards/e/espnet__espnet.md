@@ -1,10 +1,10 @@
 # espnet/espnet
 
-⭐ 10,026 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/espnet/espnet) · [官网](https://espnet.github.io/espnet/) · 组织维护
+⭐ 10,027 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/espnet/espnet) · [官网](https://espnet.github.io/espnet/) · 组织维护
 
-**面向开发者/科研的端到端语音处理工具包，覆盖识别/合成/翻译等任务**
+**端到端语音处理工具包：识别/合成/翻译等任务一站式**
 
-基于 PyTorch 的端到端语音处理工具包，任务覆盖语音识别、TTS、语音翻译、语音增强、说话人分离、歌声合成、SSL、SpeechLM、神经音频编解码等，并为 200+ 语料提供 Kaldi 风格的可复现 recipe（数据准备到评分一条 run.sh）。提供 pip 安装的 CLI（transcribe/translate/synthesize/enhance 等）、Python API、MCP server 及 CPU/GPU Docker 镜像；数百个预训练模型发布在 Hugging Face。ESPnet1 已不再支持，需使用 ESPnet2/ESPnet3。
+基于 PyTorch 的端到端语音处理工具包，覆盖语音识别、TTS、语音翻译、语音增强、说话人分离、歌声合成、语音语言模型等任务。每个语料库提供 Kaldi 风格的可复现 run.sh 配方，从数据准备到评分统一流程；在 Hugging Face 上发布数百个预训练模型。可通过 pip 安装后用 CLI、Python API、MCP server 或 Docker 镜像调用推理，ESPnet3 配方可将训练模型打包为 Gradio 应用发布。ESPnet1 不再支持。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 10+ 语音任务的统一 recipe 与训练接口（200+ 语料）
-- CLI/Python/MCP server 三种调用方式，同一批模型
-- CPU 与 GPU Docker 镜像可直接运行推理
-- 数百个预训练模型发布于 Hugging Face，可打包为 Gradio Space
+- 覆盖 ASR/TTS/ST/SE/SS/SVS/SLU/SPK/DIAR 等十余类语音任务
+- CLI、Python、MCP server、Docker 四种调用方式，同一批模型
+- Kaldi 风格 run.sh 配方覆盖 200+ 语料库，含训练与评分
+- 数百个预训练模型发布于 Hugging Face，含 OWSM 系列
 
 ## 适用场景
 
-- 用一条命令转录、翻译或增强音频文件
-- 训练语音识别/合成模型并复现论文级基线结果
-- 把语音任务作为工具接入 Claude/Cursor 等 agent
-- 将训练好的模型打包发布为 Hugging Face Space 演示
+- 训练或微调语音识别、语音合成模型
+- 直接调用预训练模型做转录、翻译、增强、对齐
+- 通过 MCP 让 agent 调用语音任务工具
+- 按配方复现论文级基线并发布自己的模型 demo
 
 ## 场景标签
 
-`语音识别` `语音合成` `模型训练` · 领域:内容生成
+`语音识别` `语音合成` `微调` `模型训练` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L20: ESPnet is an end-to-end speech processing toolkit built on PyTorch. It covers speech recognition, text-to-speech, s
-> L73: espnet transcribe audio.wav                # detects the language
-> L75: espnet synthesize "Hello from ESPnet" -o out.wav
+> L97: pip install "espnet[mcp]"
+> L101: An MCP server offering the same six tasks as tools, so Claude, Cursor or another agent calls them itself.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "espnet/espnet 星数(近 21 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 9990 --> 10029
-    line [9995, 9996, 9998, 9997, 9999, 10001, 9993, 10010, 10011, 10013, 10016, 10017, 10019, 10020, 10022, 10020, 10022, 10023, 10024, 10026, 10026]
+    title "espnet/espnet 星数(近 20 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 9990 --> 10030
+    line [9996, 9998, 9997, 9999, 10001, 9993, 10010, 10011, 10013, 10016, 10017, 10019, 10020, 10022, 10020, 10022, 10023, 10024, 10026, 10027]
 ```
 
-2026-10-27 9,995 → 2026-11-29 10,026（+31）
+2026-10-28 9,996 → 2026-11-30 10,027（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `08cb0ee57d5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `18a1863218eb` · [字段定义](../../DATASET.md)*

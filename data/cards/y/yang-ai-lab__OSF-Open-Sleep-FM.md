@@ -1,6 +1,6 @@
 # yang-ai-lab/OSF-Open-Sleep-FM
 
-⭐ 37 · Jupyter Notebook · MIT · 推送 2026-03-12 · [GitHub](https://github.com/yang-ai-lab/OSF-Open-Sleep-FM) · [官网](https://yang-ai-lab.github.io/osf) · 组织维护
+⭐ 38 · Jupyter Notebook · MIT · 推送 2026-03-12 · [GitHub](https://github.com/yang-ai-lab/OSF-Open-Sleep-FM) · [官网](https://yang-ai-lab.github.io/osf) · 组织维护
 
 **睡眠基础模型 OSF：多导睡眠图信号的预训练与下游任务模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yang-ai-lab/OSF-Open-Sleep-FM 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-10-27 34 → 2026-11-29 37（+3）
+2026-10-28 34 → 2026-11-30 38（+4）
 
 
 ---

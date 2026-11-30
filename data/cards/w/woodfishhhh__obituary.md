@@ -1,6 +1,6 @@
 # woodfishhhh/obituary
 
-⭐ 121 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](obituary.woodfish.site) · 个人维护 · 中文 README
+⭐ 124 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/woodfishhhh/obituary) · [官网](obituary.woodfish.site) · 个人维护 · 中文 README
 
 **面向 AI agent 的回收站：文件到期自毁，删除可七天还原**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "woodfishhhh/obituary 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 109 --> 122
-    line [110, 111, 116, 121]
+    title "woodfishhhh/obituary 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 109 --> 125
+    line [110, 111, 116, 121, 124]
 ```
 
-2026-11-26 110 → 2026-11-29 121（+11）
+2026-11-26 110 → 2026-11-30 124（+14）
 
 
 ---

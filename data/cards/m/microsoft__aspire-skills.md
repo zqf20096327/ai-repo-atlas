@@ -1,6 +1,6 @@
 # microsoft/aspire-skills
 
-⭐ 98 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/microsoft/aspire-skills) · [官网](https://aspire.dev/get-started/aspire-skills/) · 组织维护
+⭐ 101 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/microsoft/aspire-skills) · [官网](https://aspire.dev/get-started/aspire-skills/) · 组织维护
 
 **为 AI 编码代理提供 Aspire 分布式应用技能与插件包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/aspire-skills 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 91 --> 99
-    line [92, 93, 92, 93, 94, 95, 96, 97, 98, 98]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 91 --> 102
+    line [92, 93, 92, 93, 94, 95, 96, 97, 98, 101]
 ```
 
-2026-10-27 92 → 2026-11-29 98（+6）
+2026-10-28 92 → 2026-11-30 101（+9）
 
 
 ---

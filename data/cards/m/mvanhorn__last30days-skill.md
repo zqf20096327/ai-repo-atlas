@@ -1,6 +1,6 @@
 # mvanhorn/last30days-skill
 
-⭐ 76,790 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
+⭐ 77,399 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
 **面向个人用户的近30天话题情报 skill：聚合多平台讨论生成摘要**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mvanhorn/last30days-skill 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 73112 --> 77124
-    line [73446, 75051, 75698, 76325, 76790]
+    title "mvanhorn/last30days-skill 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 73051 --> 77794
+    line [73446, 75051, 75698, 76325, 76790, 77399]
 ```
 
-2026-11-25 73,446 → 2026-11-29 76,790（+3,344）
+2026-11-25 73,446 → 2026-11-30 77,399（+3,953）
 
 
 ---

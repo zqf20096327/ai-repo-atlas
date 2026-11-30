@@ -1,6 +1,6 @@
 # yousefebrahimi0/list-ai-extensions-chrome-addons-firefox
 
-⭐ 126 · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/yousefebrahimi0/list-ai-extensions-chrome-addons-firefox) · 个人维护
+⭐ 126 · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/yousefebrahimi0/list-ai-extensions-chrome-addons-firefox) · 个人维护
 
 **为浏览器用户整理的 Chrome/Firefox AI 扩展清单（64 条）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yousefebrahimi0/list-ai-extensions-chrome-addons-firefox 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 125 --> 128
     line [127, 126, 127, 126, 126]
 ```
 
-2026-10-27 127 → 2026-11-29 126（-1）
+2026-10-28 127 → 2026-11-30 126（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mannan-Goyal/omp-sidelight
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Mannan-Goyal/omp-sidelight) · [官网](https://www.npmjs.com/package/omp-sidelight) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Mannan-Goyal/omp-sidelight) · [官网](https://www.npmjs.com/package/omp-sidelight) · 个人维护
 
 **omp 编码 agent 长回答的全屏阅读与侧栏追问插件**
 
@@ -46,12 +46,12 @@ omp（oh-my-pi）的插件，把编码 agent 生成的长回答渲染成全屏�
 ```mermaid
 xychart-beta
     title "Mannan-Goyal/omp-sidelight 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-30"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-08 4 → 2026-11-29 5（+1）
+2026-11-08 4 → 2026-11-30 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OpenLAIR/PremiseCheck
 
-⭐ 6 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/OpenLAIR/PremiseCheck) · [官网](https://openlair.github.io/premisecheck/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为审稿意见做事实核查评分的研究工具**
 
@@ -11,7 +11,7 @@ PremiseCheck 是一个对同行评审意见（人类或 AI 生成）进行事实
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

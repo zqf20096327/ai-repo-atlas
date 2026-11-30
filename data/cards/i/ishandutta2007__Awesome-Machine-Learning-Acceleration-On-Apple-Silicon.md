@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon
 
-⭐ 8 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon) · 个人维护
+⭐ 9 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon) · 个人维护
 
 **Apple Silicon 上机器学习加速开源资源的策展清单**
 
@@ -39,6 +39,18 @@
 > L14:  A comprehensive, SEO-optimized curated catalog of machine learning acceleration frameworks, Apple Silicon (M1/M2/M
 > L41: ## 🛠️ Open-Source Acceleration Frameworks & Tools
 > L43: Free and open-source software (FOSS) Apple Silicon array frameworks, Metal/ANE kernels, MLX inference servers, GGUF
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-11-29 8 → 2026-11-30 9（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SashaMIT/24-7-ai-orchestrator
 
-⭐ 48 · Shell · MIT · 推送 2026-11-28 · [GitHub](https://github.com/SashaMIT/24-7-ai-orchestrator) · 个人维护
+⭐ 71 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/SashaMIT/24-7-ai-orchestrator) · 个人维护
 
 **混合 AI 实验室蓝图：Claude Code 24/7 调度云端与本地模型协作开发**
 
@@ -40,6 +40,18 @@
 > L3: An AI coding assistant that waits for you to type is idle most of the day, and one that checks its own work lets its
 > L57: Every role in the lab is a slot, not a fixed product: each one can be filled by a cloud AI or by a model on your ow
 > L61: |**Orchestrator**|Claude Code: Claude Opus 5.5, high effort||Plans, writes specs, assigns jobs, checks results, mer
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SashaMIT/24-7-ai-orchestrator 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 46 --> 73
+    line [48, 71]
+```
+
+2026-11-29 48 → 2026-11-30 71（+23）
 
 
 ---

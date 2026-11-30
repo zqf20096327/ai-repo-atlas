@@ -1,6 +1,6 @@
 # gigaverse-app/dry-lint
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/gigaverse-app/dry-lint) · [官网](https://dry-lint.readthedocs.io/en/latest/) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/gigaverse-app/dry-lint) · [官网](https://dry-lint.readthedocs.io/en/latest/) · 组织维护
 
 **面向代码仓库的重复逻辑检测器：用 LLM 评审 PR 中的重复实现**
 
@@ -45,13 +45,13 @@ dry-lint 在 Python、TypeScript、Lua/Luau（含 Roblox）和 Lean 4 代码库�
 
 ```mermaid
 xychart-beta
-    title "gigaverse-app/dry-lint 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "gigaverse-app/dry-lint 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-11-29 4（+1）
+2026-11-28 3 → 2026-11-30 4（+1）
 
 
 ---

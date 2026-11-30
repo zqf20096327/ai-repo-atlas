@@ -1,6 +1,6 @@
 # gtxpz2021/LilithBridge
 
-⭐ 6 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gtxpz2021/LilithBridge) · 个人维护 · 中文 README
+⭐ 6 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gtxpz2021/LilithBridge) · 个人维护 · 中文 README
 
 **《不/存在的莉莉丝》桌宠游戏的 LLM 伴侣 MOD，带长期记忆**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gtxpz2021/LilithBridge 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-29"]
+    title "gtxpz2021/LilithBridge 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-11-23 4 → 2026-11-29 6（+2）
+2026-11-23 4 → 2026-11-30 6（+2）
 
 
 ---

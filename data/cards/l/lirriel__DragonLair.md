@@ -1,6 +1,6 @@
 # lirriel/DragonLair
 
-⭐ 3 · Swift · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/lirriel/DragonLair) · 个人维护
+⭐ 4 · Swift · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/lirriel/DragonLair) · 个人维护
 
 **为 iOS 用户把截图转为书籍/影视等书签的应用**
 
@@ -45,12 +45,12 @@ iOS 原生应用，将用户截取的屏幕截图识别为书签条目：调用�
 ```mermaid
 xychart-beta
     title "lirriel/DragonLair 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-11-29 3（+0）
+2026-11-28 3 → 2026-11-30 4（+1）
 
 
 ---

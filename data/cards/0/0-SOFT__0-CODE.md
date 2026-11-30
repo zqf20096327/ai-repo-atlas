@@ -1,6 +1,6 @@
 # 0-SOFT/0-CODE
 
-⭐ 22 · JavaScript · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/0-SOFT/0-CODE) · 组织维护 · 中文 README
+⭐ 23 · JavaScript · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/0-SOFT/0-CODE) · 组织维护 · 中文 README
 
 **为 Claude Code/Codex/OpenCode 添加自主开发循环的集成框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0-SOFT/0-CODE 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-29"]
-    y-axis "stars" 18 --> 23
-    line [20, 21, 19, 21, 22, 22]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-30"]
+    y-axis "stars" 18 --> 24
+    line [20, 21, 19, 21, 22, 23]
 ```
 
-2026-10-27 20 → 2026-11-29 22（+2）
+2026-10-28 20 → 2026-11-30 23（+3）
 
 
 ---

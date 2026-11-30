@@ -1,10 +1,10 @@
 # hyperionaidev/smolmaxxing
 
-⭐ 1,160 · C · MIT · 推送 2026-11-25 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 个人维护
+⭐ 1,168 · C · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hyperionaidev/smolmaxxing) · [官网](https://hyperion-ai.com/products/smolmaxxing) · 个人维护
 
-**给极小硬件（电视盒/旧手机/Kindle）跑大 LLM 的 llama.cpp 补丁与实测**
+**在电视盒、旧手机等极小硬件上运行大模型的 llama.cpp 补丁与实测数据集**
 
-对 llama.cpp 打补丁的项目：为 Cortex-A55、Apple A7 等 CPU 定制 1-bit/2-bit/三元权重内核，砍掉低频词表行降内存，用专家按需换页（MoE）与稠密模型 flash 流式读取，使 1 GB RAM 设备跑 8B/16B、3 GB 余量手机跑 35B/80B 模型。已在 8 台真实设备上测速并附吞吐数据，提供 Hugging Face 模型文件、各设备 setup 文档、离线聊天 App 与基准结果。模型文件需配套补丁版 llama.cpp 加载。
+以 llama.cpp 补丁为核心的项目：通过为特定 CPU（Cortex-A55、Apple A7 等）定制 1-bit/2-bit 内核、裁剪低频词表行、MoE 专家按需从闪存分页读取、稠密模型流式加载等手段，让 260K 到 80B 参数的模型在 1 GB 左右 RAM 的设备上运行。README 记录了 8 台设备（电视盒、越狱 iPad/Kindle、手机等）的实测速度，含 setup 文档、SmolChat 离线 TV 应用、benchmark 结果与 171 次实验笔记，并接受社区提交数据。模型文件从 Hugging Face 下载，多数设备路径需要打过补丁的 llama.cpp。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 1-bit 查表内核只需基础 NEON，无 dotprod 的 A7/A76 也有对应构建
-- MoE 专家换页与稠密模型 flash 流式读取，模型可大于 RAM
-- 8 台设备实测吞吐数据与 171 次实验的完整记录（EXPERIMENT.md）
-- 提供 SmolChat 离线聊天 App，开机自启模型服务
+- 对 llama.cpp 的补丁：1-bit 查表内核、2-bit/ternary 重打包格式（含无 dotprod 的 A7 版本）
+- MoE 专家分页器：常用专家驻留 RAM、其余从闪存按需读取并预取下一层
+- headless 模式停止 launcher 与 Google 服务以释放内存
+- 8 台设备的逐台实测结果与可复现的 setup 文档、benchmark 日志
 
 ## 适用场景
 
-- 在电视盒、旧手机、单板机上离线运行本地 LLM
-- 为低内存 ARM 设备复现或提交实测吞吐数据
-- 查找小内存设备可运行的量化模型文件与重建方法
+- 在电视盒或旧手机上离线跑本地聊天模型
+- 在越狱的旧 iPad/Kindle 上复现极限小内存推理
+- 参照 171 次实验笔记学习低资源推理优化技术
+- 为自己的小设备跑分并提交结果
 
 ## 场景标签
 
-`推理引擎` `模型量化` `聊天机器人` · 领域:对话与助手
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L80: All of it is a patch on llama.cpp. The main ideas:
-> L91: The quickest start is a ready-made model file from Hugging Face. The TV box and iPad files need the patched llama.c
+> L84: - **Experts paged from flash.** A mixture-of-experts model only uses a few experts per token. We keep the popular o
+> L10: **Run the biggest language model you can on the smallest hardware you own.**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hyperionaidev/smolmaxxing 星数(近 15 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 574 --> 1213
-    line [627, 688, 740, 875, 963, 996, 1026, 1059, 1087, 1107, 1123, 1131, 1144, 1154, 1160]
+    title "hyperionaidev/smolmaxxing 星数(近 16 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 573 --> 1222
+    line [627, 688, 740, 875, 963, 996, 1026, 1059, 1087, 1107, 1123, 1131, 1144, 1154, 1160, 1168]
 ```
 
-2026-11-13 627 → 2026-11-29 1,160（+533）
+2026-11-13 627 → 2026-11-30 1,168（+541）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `1f453c328af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b078d1b0d85a` · [字段定义](../../DATASET.md)*

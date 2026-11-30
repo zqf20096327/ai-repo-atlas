@@ -1,6 +1,6 @@
 # denameidina/hanoman
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/denameidina/hanoman) · [官网](https://nafanesia.id/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/denameidina/hanoman) · [官网](https://nafanesia.id/) · 个人维护
 
 **多项目并行运行与监控 coding agent 的编排器+仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "denameidina/hanoman 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 14, 14]
 ```
 
-2026-10-27 13 → 2026-11-29 14（+1）
+2026-10-28 13 → 2026-11-30 14（+1）
 
 
 ---

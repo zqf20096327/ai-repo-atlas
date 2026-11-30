@@ -1,6 +1,6 @@
 # microsoft/interwhen
 
-⭐ 53 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/microsoft/interwhen) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-07-15 · [GitHub](https://github.com/microsoft/interwhen) · 组织维护
 
 **语言模型测试时验证框架：生成过程中核验推理轨迹合规性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/interwhen 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 46 --> 54
-    line [47, 49, 50, 51, 53, 53]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 46 --> 55
+    line [47, 49, 50, 51, 53, 54]
 ```
 
-2026-10-27 47 → 2026-11-29 53（+6）
+2026-10-28 47 → 2026-11-30 54（+7）
 
 
 ---

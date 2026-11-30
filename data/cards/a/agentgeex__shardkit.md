@@ -41,6 +41,18 @@
 > L92: |**Audience**|Developers / teams / agents who need to *find* a reusable UI fragment and *lift* it|
 > L152: - **Offline by design** — no CDN, no runtime network calls; icons are bundled `lucide-react`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agentgeex/shardkit 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-11-29 31 → 2026-11-30 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `90718f362865` · [字段定义](../../DATASET.md)*

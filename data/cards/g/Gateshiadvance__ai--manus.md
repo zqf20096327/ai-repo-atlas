@@ -1,6 +1,6 @@
 # Gateshiadvance/ai--manus
 
-⭐ 105 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Gateshiadvance/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Gateshiadvance/ai--manus) · 个人维护
 
 **面向个人日常任务的自主 AI Agent，可运行代码并控制浏览器**
 
@@ -45,12 +45,12 @@ README 宣称为自主 AI Agent 系统，可在沙箱环境中运行工具与操
 ```mermaid
 xychart-beta
     title "Gateshiadvance/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 32 --> 190
-    line [45, 177, 105, 105]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 12 --> 192
+    line [45, 177, 105, 27]
 ```
 
-2026-11-13 45 → 2026-11-29 105（+60）
+2026-11-13 45 → 2026-11-30 27（-18）
 
 
 ---

@@ -1,6 +1,6 @@
 # Yunado/dsh-qwen38-local-qol
 
-⭐ 26 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Yunado/dsh-qwen38-local-qol) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Yunado/dsh-qwen38-local-qol) · 个人维护 · 中文 README
 
 **本地运行 Qwen3.8 系列的 DeepSeek Harness QoL 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yunado/dsh-qwen38-local-qol 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 19 --> 27
-    line [21, 22, 20, 25, 26, 26]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 19 --> 28
+    line [21, 22, 20, 25, 26, 27]
 ```
 
-2026-10-27 21 → 2026-11-29 26（+5）
+2026-10-28 21 → 2026-11-30 27（+6）
 
 
 ---

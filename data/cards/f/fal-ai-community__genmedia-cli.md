@@ -1,6 +1,6 @@
 # fal-ai-community/genmedia-cli
 
-⭐ 85 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fal-ai-community/genmedia-cli) · [官网](https://genmedia.sh) · 组织维护
+⭐ 86 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fal-ai-community/genmedia-cli) · [官网](https://genmedia.sh) · 组织维护
 
 **面向 fal.ai 模型平台的 agent 优先命令行客户端**
 
@@ -45,13 +45,13 @@ genmedia 是操作 fal.ai 1200+ 生成模型端点的 CLI：搜索模型、查�
 
 ```mermaid
 xychart-beta
-    title "fal-ai-community/genmedia-cli 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-29"]
+    title "fal-ai-community/genmedia-cli 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-30"]
     y-axis "stars" 79 --> 87
-    line [81, 82, 80, 83, 84, 85, 86, 85, 85]
+    line [82, 80, 83, 84, 85, 86, 85, 86]
 ```
 
-2026-10-27 81 → 2026-11-29 85（+4）
+2026-10-28 82 → 2026-11-30 86（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # TysonTranThai/gpu-rental-kit
 
-⭐ 10 · Shell · MIT · 推送 2026-09-23 · [GitHub](https://github.com/TysonTranThai/gpu-rental-kit) · 个人维护
+⭐ 11 · Shell · MIT · 推送 2026-09-23 · [GitHub](https://github.com/TysonTranThai/gpu-rental-kit) · 个人维护
 
 **一键把租用的 NVIDIA GPU 服务器配置为自托管 LLM 推理服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TysonTranThai/gpu-rental-kit 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "TysonTranThai/gpu-rental-kit 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 10（-1）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # inkoalawetrust/Smart-Marines
 
-⭐ 39 · LGPL-2.1 · 推送 2025-12-16 · [GitHub](https://github.com/inkoalawetrust/Smart-Marines) · 个人维护
+⭐ 39 · LGPL-2.1 · 推送 2026-11-29 · [GitHub](https://github.com/inkoalawetrust/Smart-Marines) · 个人维护
 
 **Doom 智能海军陆战队员 NPC 模组资源**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inkoalawetrust/Smart-Marines 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-10-27 39 → 2026-11-29 39（+0）
+2026-10-28 39 → 2026-11-30 39（+0）
 
 
 ---

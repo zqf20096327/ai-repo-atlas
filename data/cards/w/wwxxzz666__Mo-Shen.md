@@ -1,6 +1,6 @@
 # wwxxzz666/Mo-Shen
 
-⭐ 15 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/wwxxzz666/Mo-Shen) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/wwxxzz666/Mo-Shen) · 个人维护 · 中文 README
 
 **面向 Web/微信小程序的多智能体协作小说生成工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wwxxzz666/Mo-Shen 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 16（+1）
 
 
 ---

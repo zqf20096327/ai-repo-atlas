@@ -1,6 +1,6 @@
 # ForwardWarbler67/ai--manus
 
-⭐ 117 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/ForwardWarbler67/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/ForwardWarbler67/ai--manus) · 个人维护
 
 **自主 AI Agent：代替用户执行代码与控制浏览器完成任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ForwardWarbler67/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 44 --> 202
-    line [57, 189, 117, 117]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 11 --> 205
+    line [57, 189, 117, 27]
 ```
 
-2026-11-13 57 → 2026-11-29 117（+60）
+2026-11-13 57 → 2026-11-30 27（-30）
 
 
 ---

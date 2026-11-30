@@ -1,6 +1,6 @@
 # smartboot/feat
 
-⭐ 67 · Java · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
+⭐ 68 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
 **Java Web 开发框架：注解式构建 Web 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smartboot/feat 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-10-27 67 → 2026-11-29 67（+0）
+2026-10-28 67 → 2026-11-30 68（+1）
 
 
 ---

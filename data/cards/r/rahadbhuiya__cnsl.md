@@ -1,6 +1,6 @@
 # rahadbhuiya/cnsl
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-11-21 · [GitHub](https://github.com/rahadbhuiya/cnsl) · [官网](https://pypi.org/project/cnsl) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/rahadbhuiya/cnsl) · [官网](https://pypi.org/project/cnsl) · 个人维护
 
 **面向 Linux 的自托管 SIEM：跨日志关联检测攻击并自动封禁**
 
@@ -46,12 +46,12 @@ CNSL 是一个自托管的 Linux 安全监控与响应系统：同时读取 SSH�
 ```mermaid
 xychart-beta
     title "rahadbhuiya/cnsl 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 14（+0）
 
 
 ---

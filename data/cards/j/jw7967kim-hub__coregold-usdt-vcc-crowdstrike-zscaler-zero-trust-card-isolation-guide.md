@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 16 --> 69
-    line [20, 34, 48, 65]
+    line [20, 34, 48, 65, 65]
 ```
 
-2026-11-26 20 → 2026-11-29 65（+45）
+2026-11-26 20 → 2026-11-30 65（+45）
 
 
 ---

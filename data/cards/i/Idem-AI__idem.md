@@ -1,6 +1,6 @@
 # Idem-AI/idem
 
-⭐ 70 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Idem-AI/idem) · [官网](https://idem.africa) · 组织维护
+⭐ 72 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Idem-AI/idem) · [官网](https://idem.africa) · 组织维护
 
 **泛非 AI 平台：从想法生成品牌、商业计划与应用并部署**
 
@@ -44,13 +44,13 @@ IDEM 是一个面向泛非市场的开源 monorepo（npm workspaces，Node 24）
 
 ```mermaid
 xychart-beta
-    title "Idem-AI/idem 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 61 --> 71
-    line [62, 63, 64, 70]
+    title "Idem-AI/idem 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 61 --> 73
+    line [62, 63, 64, 70, 72]
 ```
 
-2026-10-27 62 → 2026-11-29 70（+8）
+2026-10-28 62 → 2026-11-30 72（+10）
 
 
 ---

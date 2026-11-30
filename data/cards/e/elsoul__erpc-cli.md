@@ -1,6 +1,6 @@
 # elsoul/erpc-cli
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/elsoul/erpc-cli) · [官网](https://erpc.global) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/elsoul/erpc-cli) · [官网](https://erpc.global) · 组织维护
 
 **给开发者和 AI Agent 用的 18 条链多链 RPC 节点管理 CLI**
 
@@ -40,6 +40,18 @@
 > L7: Run RPC nodes across 18 chains, validators on supported networks, and your own
 > L9: them in scripts, or work with ERPC AI in your terminal.
 > L233: ## `erpc ai`: just ask
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elsoul/erpc-cli 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

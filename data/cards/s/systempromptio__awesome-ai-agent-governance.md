@@ -1,6 +1,6 @@
 # systempromptio/awesome-ai-agent-governance
 
-⭐ 58 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 个人维护
+⭐ 58 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 个人维护
 
 **生产环境 AI Agent 治理资源清单：策略、审计、合规工具聚合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "systempromptio/awesome-ai-agent-governance 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30"]
     y-axis "stars" 53 --> 59
     line [54, 55, 54, 56, 58, 58]
 ```
 
-2026-10-27 54 → 2026-11-29 58（+4）
+2026-10-28 54 → 2026-11-30 58（+4）
 
 
 ---

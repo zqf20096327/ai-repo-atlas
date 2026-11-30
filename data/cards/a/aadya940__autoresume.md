@@ -1,10 +1,10 @@
 # aadya940/autoresume
 
-⭐ 246 · JavaScript · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/aadya940/autoresume) · 个人维护
+⭐ 246 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/aadya940/autoresume) · 个人维护
 
-**AI 简历撰写与求职匹配的开源 Web 应用**
+**AI 简历生成与职位匹配的开源求职工具**
 
-面向求职者的全栈 Web 应用：基于 Google Gemini 生成遵循哈佛/哥伦比亚求职指南的简历与求职信，从职位描述中检测缺失的硬技能与关键词做 ATS 优化，并通过 JobSpy 自动匹配符合技能的职位。简历排版采用 LaTeX 生成 ATS 友好格式，提供实时预览与人工最终编辑控制。技术栈为 React + FastAPI + Docker，需用户自行提供 Gemini API key，通过 docker compose 一键启动。
+autoResume 面向求职者，提供 AI 生成简历与求职信（遵循 Harvard/Columbia 职业指南）、从职位描述检测缺失硬技能与关键关键词、自动匹配职位、LaTeX 排版与实时预览。用户可在编辑中手动修改 AI 产出。技术栈为 React + FastAPI + Docker，AI 依赖 Google Gemini（需自备 API key），核心组件含 LaTeX 与 JobSpy，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Gemini 生成简历与求职信，遵循哈佛/哥伦比亚职业指南
-- 对照职位描述检测缺失硬技能与 ATS 关键词
-- JobSpy 自动匹配符合技能经验的职位
-- LaTeX 排版输出 ATS 友好布局，支持实时预览
+- AI 生成简历与求职信，遵循 Harvard & Columbia 职业指南
+- ATS 关键词优化：从职位描述检测缺失硬技能与关键词
+- 自动职位匹配（基于 JobSpy）
+- LaTeX 排版与实时预览，支持手动最终修改
 
 ## 适用场景
 
-- 求职者用 AI 起草并优化简历与求职信
-- 针对具体职位描述补充 ATS 关键词提升通过率
-- 根据简历技能自动发现匹配的工作机会
+- 为职位描述定制一份 ATS 友好的简历
+- 生成配套的求职信
+- 根据自身技能自动查找匹配的职位
+- 在编辑器中实时预览并手动调整 AI 生成内容
 
 ## 场景标签
 
@@ -38,21 +39,20 @@
 ## 证据(README 行号)
 
 > L3: **Build professional resumes with AI and automatically find the jobs that match them.**
-> L21: - AI-Backed, Professional Writing – Generates resumes and cover letters following Harvard & Columbia career guideli
-> L32: - **AI**: Google Gemini
+> L34: - **AI**: Google Gemini
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aadya940/autoresume 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-28", "2026-11-30"]
     y-axis "stars" 244 --> 247
     line [246, 245, 246, 246]
 ```
 
-2026-10-27 246 → 2026-11-29 246（+0）
+2026-10-28 246 → 2026-11-30 246（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `849900a8d7eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `49e6ee4e5d25` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ds-kimi/Auris
 
-⭐ 42 · C++ · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
+⭐ 43 · C++ · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
 
 **Garry's Mod 服务器实时语音转文字模块（whisper.cpp）**
 
@@ -45,12 +45,12 @@ GMod 服务端二进制模块：通过进程内 SV_BroadcastVoiceData detour 捕
 ```mermaid
 xychart-beta
     title "ds-kimi/Auris 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 39 --> 43
-    line [41, 40, 41, 42, 42]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 39 --> 44
+    line [41, 40, 41, 42, 43]
 ```
 
-2026-10-27 41 → 2026-11-29 42（+1）
+2026-10-28 41 → 2026-11-30 43（+2）
 
 
 ---

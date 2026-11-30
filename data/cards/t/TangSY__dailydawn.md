@@ -1,6 +1,6 @@
 # TangSY/dailydawn
 
-⭐ 67 · Python · 推送 2026-11-28 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
+⭐ 67 · Python · 推送 2026-11-29 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
 
 **独立开发者的 AI 趋势双语日报：自动生成每日构建建议**
 
@@ -45,12 +45,12 @@ DailyDawn 是一个自动生成中英双语 AI 趋势日报的项目：每天 UT
 ```mermaid
 xychart-beta
     title "TangSY/dailydawn 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-20", "2026-11-30"]
     y-axis "stars" 66 --> 70
     line [69, 68, 67, 67]
 ```
 
-2026-10-27 69 → 2026-11-29 67（-2）
+2026-10-28 69 → 2026-11-30 67（-2）
 
 
 ---

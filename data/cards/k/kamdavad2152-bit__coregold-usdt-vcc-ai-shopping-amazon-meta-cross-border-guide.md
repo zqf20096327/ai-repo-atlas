@@ -39,6 +39,18 @@
 > L9: ### 🔍 核心干货：跨境电商采购与运营用好 CoreGold 的 5 个实战技巧
 > L28: ### 🧭 CoreGold 极简开卡与绑定教程（一看就会）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-29 15 → 2026-11-30 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `cd8de138bbfd` · [字段定义](../../DATASET.md)*

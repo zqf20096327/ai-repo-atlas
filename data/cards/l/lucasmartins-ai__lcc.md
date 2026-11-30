@@ -1,6 +1,6 @@
 # lucasmartins-ai/lcc
 
-⭐ 20 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lucasmartins-ai/lcc) · [官网](https://lookadev.com/en/lcc) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lucasmartins-ai/lcc) · [官网](https://lookadev.com/en/lcc) · 个人维护
 
 **为编程 agent 精简上下文的本地工具，逐字保留、可回溯**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucasmartins-ai/lcc 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
     y-axis "stars" 14 --> 21
     line [16, 15, 19, 20, 20]
 ```
 
-2026-10-27 16 → 2026-11-29 20（+4）
+2026-10-28 16 → 2026-11-30 20（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # manufosela/karajan-code
 
-⭐ 43 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
+⭐ 43 · JavaScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
 
 **为 AI 编程代理加装治理层的 CLI：TDD 方法、跨 AI 评审与 git 门禁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manufosela/karajan-code 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-18", "2026-11-30"]
     y-axis "stars" 40 --> 44
     line [41, 42, 43, 43]
 ```
 
-2026-10-27 41 → 2026-11-29 43（+2）
+2026-10-28 41 → 2026-11-30 43（+2）
 
 
 ---

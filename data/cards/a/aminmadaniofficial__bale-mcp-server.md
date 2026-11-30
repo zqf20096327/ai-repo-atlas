@@ -1,6 +1,6 @@
 # aminmadaniofficial/bale-mcp-server
 
-⭐ 14 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/aminmadaniofficial/bale-mcp-server) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aminmadaniofficial/bale-mcp-server) · 个人维护
 
 **让 LLM 操作 Bale Messenger 账号的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aminmadaniofficial/bale-mcp-server 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30"]
     y-axis "stars" 8 --> 15
     line [9, 10, 9, 13, 14, 14]
 ```
 
-2026-10-27 9 → 2026-11-29 14（+5）
+2026-10-28 9 → 2026-11-30 14（+5）
 
 
 ---

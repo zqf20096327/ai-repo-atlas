@@ -1,6 +1,6 @@
 # Mariete333/Gemini-Config-Checker-
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Mariete333/Gemini-Config-Checker-) · 个人维护
+⭐ 22 · Go · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Mariete333/Gemini-Config-Checker-) · 个人维护
 
 **代理配置扫描器：逐条检验能否进入 Google AI Studio 与 Gemini**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mariete333/Gemini-Config-Checker- 星数(近 7 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 20 --> 65
-    line [62, 57, 56, 52, 40, 23, 23]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 18 --> 66
+    line [62, 57, 56, 52, 40, 23, 22]
 ```
 
-2026-11-18 62 → 2026-11-29 23（-39）
+2026-11-18 62 → 2026-11-30 22（-40）
 
 
 ---

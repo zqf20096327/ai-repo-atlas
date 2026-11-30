@@ -1,6 +1,6 @@
 # instancez/instancez
 
-⭐ 65 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
+⭐ 68 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
 
 **给开发者的单二进制 Supabase 开源自托管替代**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "instancez/instancez 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 53 --> 66
-    line [54, 58, 60, 61, 54, 62, 63, 65]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 53 --> 69
+    line [58, 60, 61, 54, 62, 63, 65, 68]
 ```
 
-2026-10-27 54 → 2026-11-29 65（+11）
+2026-10-28 58 → 2026-11-30 68（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # rizukirr/no-vibe
 
-⭐ 49 · Shell · MIT · 推送 2026-11-21 · [GitHub](https://github.com/rizukirr/no-vibe) · 个人维护
+⭐ 50 · Shell · MIT · 推送 2026-11-21 · [GitHub](https://github.com/rizukirr/no-vibe) · 个人维护
 
 **把 AI 编程助手变成导师的插件：只教不代写，用户自己敲代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rizukirr/no-vibe 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 43 --> 50
-    line [44, 46, 48, 49, 49]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 43 --> 51
+    line [44, 46, 48, 49, 50]
 ```
 
-2026-10-27 44 → 2026-11-29 49（+5）
+2026-10-28 44 → 2026-11-30 50（+6）
 
 
 ---

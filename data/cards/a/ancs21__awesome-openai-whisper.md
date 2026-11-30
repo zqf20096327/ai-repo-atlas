@@ -1,6 +1,6 @@
 # ancs21/awesome-openai-whisper
 
-⭐ 109 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/ancs21/awesome-openai-whisper) · 个人维护
+⭐ 110 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/ancs21/awesome-openai-whisper) · 个人维护
 
 **OpenAI Whisper 语音识别资源策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ancs21/awesome-openai-whisper 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-29"]
+    title "ancs21/awesome-openai-whisper 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 107 --> 111
-    line [108, 109, 110, 109]
+    line [108, 109, 110, 109, 110]
 ```
 
-2026-10-27 108 → 2026-11-29 109（+1）
+2026-10-28 108 → 2026-11-30 110（+2）
 
 
 ---

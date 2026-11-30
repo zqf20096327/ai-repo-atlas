@@ -1,6 +1,6 @@
 # PavanMudigonda/zero-to-ai
 
-⭐ 164 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/PavanMudigonda/zero-to-ai) · [官网](https://zero-to-ai.dev) · 个人维护
+⭐ 165 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/PavanMudigonda/zero-to-ai) · [官网](https://zero-to-ai.dev) · 个人维护
 
 **免费开源 AI/ML 课程：950+ Jupyter 笔记本覆盖入门到进阶**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PavanMudigonda/zero-to-ai 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 154 --> 165
-    line [155, 157, 158, 155, 160, 161, 162, 163, 164, 164]
+    title "PavanMudigonda/zero-to-ai 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 154 --> 166
+    line [157, 158, 155, 160, 161, 162, 163, 164, 165]
 ```
 
-2026-10-27 155 → 2026-11-29 164（+9）
+2026-10-28 157 → 2026-11-30 165（+8）
 
 
 ---

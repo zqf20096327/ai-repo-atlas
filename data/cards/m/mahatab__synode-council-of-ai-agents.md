@@ -1,6 +1,6 @@
 # mahatab/synode-council-of-ai-agents
 
-⭐ 61 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mahatab/synode-council-of-ai-agents) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mahatab/synode-council-of-ai-agents) · [官网](https://synode-landing.web.app) · 个人维护
 
 **桌面应用：多模型委员会辩论，主模型给出裁决**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahatab/synode-council-of-ai-agents 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    title "mahatab/synode-council-of-ai-agents 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 59 --> 62
-    line [60, 61]
+    line [60, 61, 61]
 ```
 
-2026-11-26 60 → 2026-11-29 61（+1）
+2026-11-26 60 → 2026-11-30 61（+1）
 
 
 ---

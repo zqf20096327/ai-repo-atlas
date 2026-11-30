@@ -1,6 +1,6 @@
 # Sagebati/OxyMcts
 
-⭐ 14 · Rust · MIT · 推送 2026-03-24 · [GitHub](https://github.com/Sagebati/OxyMcts) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Sagebati/OxyMcts) · 个人维护
 
 **Rust 编写的通用蒙特卡洛树搜索库，可自定义各组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sagebati/OxyMcts 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 14（+0）
 
 
 ---

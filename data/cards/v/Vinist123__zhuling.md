@@ -1,6 +1,6 @@
 # Vinist123/zhuling
 
-⭐ 52 · Java · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/Vinist123/zhuling) · [官网](https://blog.csdn.net/vinist/article/details/163280950) · 个人维护 · 中文 README
+⭐ 54 · Java · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/Vinist123/zhuling) · [官网](https://blog.csdn.net/vinist/article/details/163280950) · 个人维护 · 中文 README
 
 **面向 Java 开发者的零配置 AI Agent 开发脚手架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vinist123/zhuling 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-11", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 51, 52, 52]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-11", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 50 --> 55
+    line [51, 52, 51, 52, 54]
 ```
 
-2026-10-27 51 → 2026-11-29 52（+1）
+2026-10-28 51 → 2026-11-30 54（+3）
 
 
 ---

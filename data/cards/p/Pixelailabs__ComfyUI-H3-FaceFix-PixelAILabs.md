@@ -1,6 +1,6 @@
 # Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs
 
-⭐ 112 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs) · [官网](https://pixelailabs.com) · 组织维护
+⭐ 113 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs) · [官网](https://pixelailabs.com) · 组织维护
 
 **ComfyUI 工作流+节点：修复 MiniMax H3 视频中的远景人脸**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 0 --> 122
-    line [7, 34, 74, 98, 104, 107, 109, 112]
+    title "Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs 星数(近 9 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 0 --> 123
+    line [7, 34, 74, 98, 104, 107, 109, 112, 113]
 ```
 
-2026-11-21 7 → 2026-11-29 112（+105）
+2026-11-21 7 → 2026-11-30 113（+106）
 
 
 ---

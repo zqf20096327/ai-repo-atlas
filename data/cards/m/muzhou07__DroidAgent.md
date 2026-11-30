@@ -41,6 +41,18 @@
 > L53: - Plan / Action modes: Plan only analyzes, reads, searches, and plans — write and shell tools are not registered at
 > L223: 4. Describe the task in the composer; the agent calls tools and asks for approval as needed.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muzhou07/DroidAgent 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-29 5 → 2026-11-30 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `71ede9dccd3f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # samuelcardillo/glm-5.3-flash-uncensored-exl3-2x-rtx-pro-6000-blackwell
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/samuelcardillo/glm-5.3-flash-uncensored-exl3-2x-rtx-pro-6000-blackwell) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/samuelcardillo/glm-5.3-flash-uncensored-exl3-2x-rtx-pro-6000-blackwell) · 个人维护
 
 **在双 RTX PRO 6000 Blackwell 上复现部署 GLM-5.3 Flash Uncensored 的配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samuelcardillo/glm-5.3-flash-uncensored-exl3-2x-rtx-pro-6000-blackwell 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-20", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-20 10 → 2026-11-29 10（+0）
+2026-11-20 10 → 2026-11-30 11（+1）
 
 
 ---

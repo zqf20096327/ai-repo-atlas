@@ -1,6 +1,6 @@
 # frieren-123/shopping-agent-ai
 
-⭐ 25 · Python · 推送 2025-12-03 · [GitHub](https://github.com/frieren-123/shopping-agent-ai) · [官网](https://github.com/frieren-123/shopping-agent-ai/blob/main/README.md) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨电商比价购物助手：LLM 分析商品并生成购买报告**
 

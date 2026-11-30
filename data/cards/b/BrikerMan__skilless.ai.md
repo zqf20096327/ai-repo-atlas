@@ -1,6 +1,6 @@
 # BrikerMan/skilless.ai
 
-⭐ 228 · Astro · 推送 2026-07-04 · [GitHub](https://github.com/BrikerMan/skilless.ai) · [官网](https://skilless.ai) · 个人维护 · 中文 README
+⭐ 229 · Astro · 推送 2026-07-04 · [GitHub](https://github.com/BrikerMan/skilless.ai) · [官网](https://skilless.ai) · 个人维护 · 中文 README
 
 **给 AI Agent 装上真实数据能力的技能包安装器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BrikerMan/skilless.ai 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 227 --> 230
-    line [229, 228, 228]
+    line [229, 228, 229]
 ```
 
-2026-10-27 229 → 2026-11-29 228（-1）
+2026-10-28 229 → 2026-11-30 229（+0）
 
 
 ---

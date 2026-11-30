@@ -1,6 +1,6 @@
 # R3DRUN3/reconai
 
-⭐ 14 · Python · Unlicense · 推送 2026-11-27 · [GitHub](https://github.com/R3DRUN3/reconai) · 个人维护
+⭐ 13 · Python · Unlicense · 推送 2026-11-27 · [GitHub](https://github.com/R3DRUN3/reconai) · 个人维护
 
 **给安全团队用 LLM agent 驱动的授权侦察扫描 API 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "R3DRUN3/reconai 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 10 --> 15
-    line [11, 14, 14]
+    line [11, 14, 13]
 ```
 
-2026-11-27 11 → 2026-11-29 14（+3）
+2026-11-27 11 → 2026-11-30 13（+2）
 
 
 ---

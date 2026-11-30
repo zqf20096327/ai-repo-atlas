@@ -1,6 +1,6 @@
 # SquidSec/SquidC5
 
-⭐ 58 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/SquidSec/SquidC5) · [官网](https://squidoffense.com/) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/SquidSec/SquidC5) · [官网](https://squidoffense.com/) · 组织维护
 
 **给红队/渗透测试者的带 AI 操作员的 C5 团队服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SquidSec/SquidC5 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-10-27 57 → 2026-11-29 58（+1）
+2026-10-28 57 → 2026-11-30 59（+2）
 
 
 ---

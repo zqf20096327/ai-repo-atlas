@@ -1,6 +1,6 @@
 # aiandautomations/fusterai
 
-⭐ 23 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
+⭐ 23 · PHP · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
 
 **自托管开源 AI 帮助台与工单系统，供客服团队使用**
 
@@ -41,6 +41,18 @@
 > L3: **FusterAI is a free, open-source helpdesk and ticketing system with AI built in.** Shared inboxes, live chat, Whats
 > L17: - **AI in the core, not a paid add-on.** Every new ticket gets an AI reply draft (using your knowledge base), autom
 > L179: Yes. Leave the API key empty and AI features stay off; the rest of the helpdesk works fully.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aiandautomations/fusterai 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-11-29 23 → 2026-11-30 23（+0）
 
 
 ---

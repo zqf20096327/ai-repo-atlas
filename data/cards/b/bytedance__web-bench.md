@@ -1,6 +1,6 @@
 # bytedance/web-bench
 
-⭐ 299 · JavaScript · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/bytedance/web-bench) · [官网](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard) · 组织维护 · 中文 README
+⭐ 300 · JavaScript · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/bytedance/web-bench) · [官网](https://huggingface.co/spaces/bytedance-research/Web-Bench-Leaderboard) · 组织维护 · 中文 README
 
 **评测 LLM 真实 Web 开发能力的基准：50 项目×20 顺序任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bytedance/web-bench 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-29", "2026-11-30"]
     y-axis "stars" 293 --> 301
-    line [295, 296, 297, 294, 298, 299, 300, 299]
+    line [296, 297, 294, 298, 299, 300, 299, 300]
 ```
 
-2026-10-26 295 → 2026-11-29 299（+4）
+2026-10-27 296 → 2026-11-30 300（+4）
 
 
 ---

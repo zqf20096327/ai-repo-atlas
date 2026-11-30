@@ -1,6 +1,6 @@
 # xianglin226/Benchmarking-Single-Cell-Perturbation
 
-⭐ 134 · HTML · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation) · 个人维护
+⭐ 135 · HTML · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation) · 个人维护
 
 **单细胞扰动响应模型/基准/数据集的策展指南清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xianglin226/Benchmarking-Single-Cell-Perturbation 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 128 --> 135
-    line [130, 129, 132, 133, 134, 134]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 128 --> 136
+    line [130, 129, 132, 133, 134, 135]
 ```
 
-2026-10-27 130 → 2026-11-29 134（+4）
+2026-10-28 130 → 2026-11-30 135（+5）
 
 
 ---

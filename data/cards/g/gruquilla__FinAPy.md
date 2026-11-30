@@ -1,6 +1,6 @@
 # gruquilla/FinAPy
 
-⭐ 30 · Jupyter Notebook · 推送 2026-09-21 · [GitHub](https://github.com/gruquilla/FinAPy) · 个人维护
+⭐ 31 · Jupyter Notebook · 推送 2026-09-21 · [GitHub](https://github.com/gruquilla/FinAPy) · 个人维护
 
 **本地化单只股票基本面与价格分析笔记本（LSTM+Ollama）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gruquilla/FinAPy 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 29 --> 32
-    line [31, 30, 30]
+    line [31, 30, 31]
 ```
 
-2026-10-27 31 → 2026-11-29 30（-1）
+2026-10-28 31 → 2026-11-30 31（+0）
 
 
 ---

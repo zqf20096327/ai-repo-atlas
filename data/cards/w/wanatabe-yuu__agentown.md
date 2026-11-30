@@ -1,6 +1,6 @@
 # wanatabe-yuu/agentown
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/wanatabe-yuu/agentown) · [官网](https://agentown.site) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 3D 办公室多智能体组织平台：让 AI 员工有岗位与权限**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

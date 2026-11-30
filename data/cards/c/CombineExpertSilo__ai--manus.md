@@ -1,6 +1,6 @@
 # CombineExpertSilo/ai--manus
 
-⭐ 169 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/CombineExpertSilo/ai--manus) · 个人维护
+⭐ 41 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/CombineExpertSilo/ai--manus) · 个人维护
 
 **面向个人用户的通用自主 AI Agent：代写并执行代码、控制浏览器**
 
@@ -44,12 +44,12 @@ README 描述的 Manus 是一个自主 AI Agent：用户描述需求后，由 Ag
 ```mermaid
 xychart-beta
     title "CombineExpertSilo/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 63 --> 296
-    line [82, 277, 169, 169]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 18 --> 300
+    line [82, 277, 169, 41]
 ```
 
-2026-11-13 82 → 2026-11-29 169（+87）
+2026-11-13 82 → 2026-11-30 41（-41）
 
 
 ---

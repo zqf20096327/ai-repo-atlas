@@ -44,12 +44,12 @@ EMNLP 2026 Findings 论文的官方实现：在编译期将 .txt/.md/.json/.json
 ```mermaid
 xychart-beta
     title "dukesun99/Corpus2Skill 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-10-27 96 → 2026-11-29 96（+0）
+2026-10-28 96 → 2026-11-30 96（+0）
 
 
 ---

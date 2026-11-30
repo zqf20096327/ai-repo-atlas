@@ -1,6 +1,6 @@
 # luangrezende/neural-network-circuit-game
 
-⭐ 20 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/luangrezende/neural-network-circuit-game) · [官网](https://github.com/luangrezende/neural-network-circuit-game/releases) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/luangrezende/neural-network-circuit-game) · [官网](https://github.com/luangrezende/neural-network-circuit-game/releases) · 个人维护
 
 **神经进化模拟：AI 车辆用遗传算法学习驾驶自定义赛道**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "luangrezende/neural-network-circuit-game 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 21（+1）
 
 
 ---

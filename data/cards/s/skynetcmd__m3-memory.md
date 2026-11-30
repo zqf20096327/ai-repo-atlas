@@ -1,6 +1,6 @@
 # skynetcmd/m3-memory
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/skynetcmd/m3-memory) · [官网](https://github.com/skynetcmd/m3-memory) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/skynetcmd/m3-memory) · [官网](https://github.com/skynetcmd/m3-memory) · 个人维护
 
 **给 AI 助手的本地优先持久记忆层，跨会话跨工具共享**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skynetcmd/m3-memory 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
-    y-axis "stars" 28 --> 32
-    line [30, 29, 30, 31, 31]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-30"]
+    y-axis "stars" 28 --> 33
+    line [30, 29, 30, 31, 32]
 ```
 
-2026-10-27 30 → 2026-11-29 31（+1）
+2026-10-28 30 → 2026-11-30 32（+2）
 
 
 ---

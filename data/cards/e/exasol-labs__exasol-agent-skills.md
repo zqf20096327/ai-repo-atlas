@@ -1,6 +1,6 @@
 # exasol-labs/exasol-agent-skills
 
-⭐ 10 · Shell · MIT · 推送 2026-10-27 · [GitHub](https://github.com/exasol-labs/exasol-agent-skills) · 组织维护
+⭐ 11 · Shell · MIT · 推送 2026-10-27 · [GitHub](https://github.com/exasol-labs/exasol-agent-skills) · 组织维护
 
 **面向 AI agent 的 Exasol 数据库操作技能集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "exasol-labs/exasol-agent-skills 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 11（+1）
 
 
 ---

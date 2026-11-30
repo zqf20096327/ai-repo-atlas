@@ -1,6 +1,6 @@
 # Alex72-py/aria-termux
 
-⭐ 50 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Alex72-py/aria-termux) · [官网](https://dev.to/alex72py/i-built-aria-an-ai-terminal-co-pilot-for-termux-using-gemma-4-be4) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Alex72-py/aria-termux) · [官网](https://dev.to/alex72py/i-built-aria-an-ai-terminal-co-pilot-for-termux-using-gemma-4-be4) · 个人维护
 
 **Termux/Android 终端 AI 助手：问答、报错诊断与自动修复**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alex72-py/aria-termux 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 47 --> 51
-    line [48, 49, 48, 50, 49, 50, 50]
+    title "Alex72-py/aria-termux 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 47 --> 52
+    line [49, 48, 50, 49, 50, 51]
 ```
 
-2026-10-27 48 → 2026-11-29 50（+2）
+2026-10-28 49 → 2026-11-30 51（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Skyzi000/openclaw-open-webui-channels
 
-⭐ 57 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/Skyzi000/openclaw-open-webui-channels) · 个人维护
+⭐ 58 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/Skyzi000/openclaw-open-webui-channels) · 个人维护
 
 **让 OpenClaw 以用户身份接入 Open WebUI 频道的插件**
 
@@ -45,12 +45,12 @@ OpenClaw 的连接插件：通过 REST API 与 Socket.IO 将 OpenClaw 接入 Ope
 ```mermaid
 xychart-beta
     title "Skyzi000/openclaw-open-webui-channels 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-10-27 57 → 2026-11-29 57（+0）
+2026-10-28 57 → 2026-11-30 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yaojingang/yao-open-tools
 
-⭐ 89 · PHP · MIT · 推送 2026-09-21 · [GitHub](https://github.com/yaojingang/yao-open-tools) · 个人维护 · 中文 README
+⭐ 90 · PHP · MIT · 推送 2026-09-21 · [GitHub](https://github.com/yaojingang/yao-open-tools) · 个人维护 · 中文 README
 
 **开发者小工具集合：本地优先的 AI 用量统计、截图、翻译、转写与诊断**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yaojingang/yao-open-tools 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-29"]
+    title "yaojingang/yao-open-tools 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-29", "2026-11-30"]
     y-axis "stars" 88 --> 92
-    line [90, 91, 90, 89]
+    line [90, 91, 90, 89, 90]
 ```
 
-2026-10-27 90 → 2026-11-29 89（-1）
+2026-10-28 90 → 2026-11-30 90（+0）
 
 
 ---

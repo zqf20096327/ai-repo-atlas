@@ -1,6 +1,6 @@
 # Galileo-Agent-Labs/eval-engineer
 
-⭐ 44 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Galileo-Agent-Labs/eval-engineer) · [官网](https://galileo.ai/blog/introducing-eval-engineer-bringing-eval-expertise-to-claude-and-codex) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Galileo-Agent-Labs/eval-engineer) · [官网](https://galileo.ai/blog/introducing-eval-engineer-bringing-eval-expertise-to-claude-and-codex) · 组织维护
 
 **将 Galileo 评测工作流注入 Claude Code 与 Codex 的技能包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Galileo-Agent-Labs/eval-engineer 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-10-28", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-10-27 43 → 2026-11-29 44（+1）
+2026-10-28 43 → 2026-11-30 45（+2）
 
 
 ---

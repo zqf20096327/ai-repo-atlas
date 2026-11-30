@@ -46,12 +46,12 @@ Pinecone 数据库的官方 Go 客户端，面向使用 Pinecone 云端向量数
 ```mermaid
 xychart-beta
     title "pinecone-io/go-pinecone 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-10-27 68 → 2026-11-29 68（+0）
+2026-10-28 68 → 2026-11-30 68（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Remi-Coulom/gogui
 
-⭐ 97 · Java · NOASSERTION · 推送 2025-12-03 · [GitHub](https://github.com/Remi-Coulom/gogui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **围棋等棋类 AI 引擎的图形界面，基于 GTP 协议**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

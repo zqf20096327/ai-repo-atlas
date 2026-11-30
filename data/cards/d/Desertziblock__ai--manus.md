@@ -1,6 +1,6 @@
 # Desertziblock/ai--manus
 
-⭐ 160 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Desertziblock/ai--manus) · 个人维护
+⭐ 38 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Desertziblock/ai--manus) · 个人维护
 
 **面向日常任务的自主 AI 代理：自动执行代码与浏览器操作**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Desertziblock/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 62 --> 278
-    line [80, 260, 160, 160]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 16 --> 282
+    line [80, 260, 160, 38]
 ```
 
-2026-11-13 80 → 2026-11-29 160（+80）
+2026-11-13 80 → 2026-11-30 38（-42）
 
 
 ---

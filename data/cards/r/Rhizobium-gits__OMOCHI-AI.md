@@ -1,6 +1,6 @@
 # Rhizobium-gits/OMOCHI-AI
 
-⭐ 5 · Swift · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Rhizobium-gits/OMOCHI-AI) · 个人维护
+⭐ 5 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Rhizobium-gits/OMOCHI-AI) · [官网](https://auralune.tech/products/omochi/) · 个人维护
 
 **在 Mac 桌面统一管理并组队多个 AI CLI 代理的应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rhizobium-gits/OMOCHI-AI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    title "Rhizobium-gits/OMOCHI-AI 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-11-26 4 → 2026-11-29 5（+1）
+2026-11-26 4 → 2026-11-30 5（+1）
 
 
 ---

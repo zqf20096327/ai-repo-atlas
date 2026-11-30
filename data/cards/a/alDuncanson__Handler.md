@@ -1,6 +1,6 @@
 # alDuncanson/Handler
 
-⭐ 47 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/alDuncanson/Handler) · [官网](https://handler.alduncanson.com) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/alDuncanson/Handler) · [官网](https://handler.alduncanson.com) · 个人维护
 
 **终端里的 A2A 协议客户端，供工程师构建测试 agentic 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alDuncanson/Handler 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-10-27 46 → 2026-11-29 47（+1）
+2026-10-28 46 → 2026-11-30 47（+1）
 
 
 ---

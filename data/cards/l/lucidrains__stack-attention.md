@@ -44,12 +44,12 @@ lucidrains 维护的研究跟进型 PyTorch 库，实现 DuSell 等人在 ETH Zu
 ```mermaid
 xychart-beta
     title "lucidrains/stack-attention 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-27 12 → 2026-11-29 12（+0）
+2026-10-28 12 → 2026-11-30 12（+0）
 
 
 ---

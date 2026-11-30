@@ -1,6 +1,6 @@
 # JerryLiu369/hermes-super-agent
 
-⭐ 11 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/JerryLiu369/hermes-super-agent) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/JerryLiu369/hermes-super-agent) · 个人维护
 
 **Hermes Agent 插件：把聊天助手调度成主 agent 加后台 subagents 团队**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JerryLiu369/hermes-super-agent 星数(近 8 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 2 --> 12
-    line [3, 4, 5, 7, 8, 9, 10, 11]
+    title "JerryLiu369/hermes-super-agent 星数(近 9 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-12 3 → 2026-11-29 11（+8）
+2026-11-12 3 → 2026-11-30 12（+9）
 
 
 ---

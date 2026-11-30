@@ -1,6 +1,6 @@
 # kirill-markin/repo-to-text
 
-⭐ 209 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/kirill-markin/repo-to-text) · [官网](https://pypi.org/project/repo-to-text/) · 个人维护
+⭐ 209 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kirill-markin/repo-to-text) · [官网](https://pypi.org/project/repo-to-text/) · 个人维护
 
 **把代码仓库转成单个文本文件，便于与 LLM 讨论代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kirill-markin/repo-to-text 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-30"]
     y-axis "stars" 208 --> 213
     line [211, 212, 210, 209, 209]
 ```
 
-2026-10-27 211 → 2026-11-29 209（-2）
+2026-10-28 211 → 2026-11-30 209（-2）
 
 
 ---

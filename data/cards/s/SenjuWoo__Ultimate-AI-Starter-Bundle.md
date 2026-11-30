@@ -1,6 +1,6 @@
 # SenjuWoo/Ultimate-AI-Starter-Bundle
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle) · [官网](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle/releases) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle) · [官网](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle/releases) · 个人维护
 
 **一个 Windows 安装器，让六个 AI 编码应用共享同一套技能与工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SenjuWoo/Ultimate-AI-Starter-Bundle 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-11-29 10（+0）
+2026-11-27 10 → 2026-11-30 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kodoque1/sm64-gba
 
-⭐ 19 · C · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/Kodoque1/sm64-gba) · 个人维护
+⭐ 20 · C · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/Kodoque1/sm64-gba) · 个人维护
 
 **SM64 移动与碰撞代码的 GBA 移植，逐位一致，附可玩 demo**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kodoque1/sm64-gba 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 14 --> 20
-    line [18, 15, 18, 19, 19]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 14 --> 21
+    line [18, 15, 18, 19, 20]
 ```
 
-2026-10-27 18 → 2026-11-29 19（+1）
+2026-10-28 18 → 2026-11-30 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # hivepaas/shellwing
 
-⭐ 175 · Rust · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/hivepaas/shellwing) · [官网](https://shellwing.app) · 组织维护
+⭐ 175 · Rust · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hivepaas/shellwing) · [官网](https://shellwing.app) · 组织维护
 
 **面向 SSH 用户的客户端：让 AI 代理安全地操作服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hivepaas/shellwing 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "hivepaas/shellwing 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 173 --> 198
-    line [192, 194, 196, 175]
+    line [192, 194, 196, 175, 175]
 ```
 
-2026-11-26 192 → 2026-11-29 175（-17）
+2026-11-26 192 → 2026-11-30 175（-17）
 
 
 ---

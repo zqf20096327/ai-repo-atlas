@@ -41,6 +41,18 @@ Mikoshi 是开源 Python 运行时，用于研究多个 LLM agent 在共享仓�
 > L19:  addressed comments, edit repository files, and run commands in Docker.
 > L30: Requires **Python 3.12+, Git, Docker, and a provider API key**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skyegunasekaran/mikoshi 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-29 5 → 2026-11-30 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `f503a8d2ba77` · [字段定义](../../DATASET.md)*

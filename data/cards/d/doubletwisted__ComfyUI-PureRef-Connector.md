@@ -1,6 +1,6 @@
 # doubletwisted/ComfyUI-PureRef-Connector
 
-⭐ 3 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/doubletwisted/ComfyUI-PureRef-Connector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 ComfyUI Save Image 输出发送到 PureRef 拼贴板的插件（仅 Windows）**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点插件，把内置 Save Image 节点生成的图片自动
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

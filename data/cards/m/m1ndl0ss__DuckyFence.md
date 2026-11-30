@@ -1,6 +1,6 @@
 # m1ndl0ss/DuckyFence
 
-⭐ 46 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/m1ndl0ss/DuckyFence) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/m1ndl0ss/DuckyFence) · 个人维护
 
 **Windows 上检测 USB 击键注入攻击的行为检测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m1ndl0ss/DuckyFence 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-26 46 → 2026-11-29 46（+0）
+2026-11-26 46 → 2026-11-30 47（+1）
 
 
 ---

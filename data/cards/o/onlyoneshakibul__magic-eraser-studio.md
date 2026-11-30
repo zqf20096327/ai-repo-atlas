@@ -1,6 +1,6 @@
 # onlyoneshakibul/magic-eraser-studio
 
-⭐ 114 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/onlyoneshakibul/magic-eraser-studio) · 组织维护
+⭐ 114 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/onlyoneshakibul/magic-eraser-studio) · 组织维护
 
 **面向创作者的 AI 图像物体移除（inpainting）网页工具**
 
@@ -45,13 +45,13 @@ PhotoWeaver 是一个基于生成式 inpainting 的图像编辑服务：用户�
 
 ```mermaid
 xychart-beta
-    title "onlyoneshakibul/magic-eraser-studio 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "onlyoneshakibul/magic-eraser-studio 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 113 --> 116
-    line [115, 114, 115, 114, 114]
+    line [114, 115, 114, 114]
 ```
 
-2026-10-27 115 → 2026-11-29 114（-1）
+2026-10-28 114 → 2026-11-30 114（+0）
 
 
 ---

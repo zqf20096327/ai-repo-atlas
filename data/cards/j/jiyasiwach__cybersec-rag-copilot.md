@@ -1,6 +1,6 @@
 # jiyasiwach/cybersec-rag-copilot
 
-⭐ 8 · Python · 推送 2026-10-14 · [GitHub](https://github.com/jiyasiwach/cybersec-rag-copilot) · [官网](https://cybersec-rag-copilot-tan.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **仅基于安全知识库回答的 RAG 问答助手，带引用与评测**
 

@@ -1,6 +1,6 @@
 # Build5Nines/SharpVector
 
-⭐ 147 · C# · MIT · 推送 2026-05-30 · [GitHub](https://github.com/Build5Nines/SharpVector) · [官网](https://sharpvector.build5nines.com/) · 个人维护
+⭐ 148 · C# · MIT · 推送 2026-05-30 · [GitHub](https://github.com/Build5Nines/SharpVector) · [官网](https://sharpvector.build5nines.com/) · 个人维护
 
 **面向 .NET 应用的轻量内存文本向量数据库库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Build5Nines/SharpVector 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29"]
-    y-axis "stars" 143 --> 148
-    line [144, 145, 144, 145, 146, 147, 147]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-30"]
+    y-axis "stars" 143 --> 149
+    line [144, 145, 144, 145, 146, 147, 148]
 ```
 
-2026-10-27 144 → 2026-11-29 147（+3）
+2026-10-28 144 → 2026-11-30 148（+4）
 
 
 ---

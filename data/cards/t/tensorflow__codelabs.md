@@ -42,12 +42,12 @@ TensorFlow 官方仓库，收录多个 TensorFlow codelab（实操教程）的�
 ```mermaid
 xychart-beta
     title "tensorflow/codelabs 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-10-27 44 → 2026-11-29 44（+0）
+2026-10-28 44 → 2026-11-30 44（+0）
 
 
 ---

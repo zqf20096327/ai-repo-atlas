@@ -1,6 +1,6 @@
 # janus-sh/Janus
 
-⭐ 6,558 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/janus-sh/Janus) · 个人维护
+⭐ 6,559 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/janus-sh/Janus) · 个人维护
 
 **终端里用免费模型的编码 agent：读码、改文件、跑命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "janus-sh/Janus 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 6555 --> 6559
-    line [6556, 6558, 6558]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 6555 --> 6560
+    line [6556, 6558, 6559]
 ```
 
-2026-11-27 6,556 → 2026-11-29 6,558（+2）
+2026-11-27 6,556 → 2026-11-30 6,559（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nimbus318/dsh-niuma-broker
 
-⭐ 78 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Nimbus318/dsh-niuma-broker) · [官网](https://niumabroker.nimbus-nimo.com/) · 个人维护 · 中文 README
+⭐ 80 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Nimbus318/dsh-niuma-broker) · [官网](https://niumabroker.nimbus-nimo.com/) · 个人维护 · 中文 README
 
 **求职者的职业经纪人插件：寻岗匹配、市场洞察与简历管理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nimbus318/dsh-niuma-broker 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 30 --> 82
-    line [34, 72, 75, 77, 78]
+    title "Nimbus318/dsh-niuma-broker 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 30 --> 84
+    line [34, 72, 75, 77, 78, 80]
 ```
 
-2026-11-25 34 → 2026-11-29 78（+44）
+2026-11-25 34 → 2026-11-30 80（+46）
 
 
 ---

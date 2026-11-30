@@ -1,6 +1,6 @@
 # Michael-A-Kuykendall/shimmytok
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmytok) · [官网](https://docs.rs/shimmytok) · 个人维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmytok) · [官网](https://docs.rs/shimmytok) · 个人维护
 
 **纯 Rust 的 GGUF 分词器库：直接从模型文件读取并运行 tokenizer**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Michael-A-Kuykendall/shimmytok 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 25, 26, 26]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 25, 26, 27]
 ```
 
-2026-10-27 25 → 2026-11-29 26（+1）
+2026-10-28 25 → 2026-11-30 27（+2）
 
 
 ---

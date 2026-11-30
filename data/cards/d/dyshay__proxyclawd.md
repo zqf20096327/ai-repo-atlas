@@ -1,6 +1,6 @@
 # dyshay/proxyclawd
 
-⭐ 15 · Rust · 推送 2026-03-08 · [GitHub](https://github.com/dyshay/proxyclawd) · 个人维护
+⭐ 15 · Rust · 推送 2026-11-29 · [GitHub](https://github.com/dyshay/proxyclawd) · 个人维护
 
 **面向 Claude Code 的 MITM 代理：拦截、检视并发送 Anthropic API 请求**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dyshay/proxyclawd 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 15（+0）
 
 
 ---

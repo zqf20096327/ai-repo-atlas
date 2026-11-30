@@ -46,12 +46,12 @@ Python 编写的 LLM 与 AI agent 评测框架，以 agent 运行行为（工具
 ```mermaid
 xychart-beta
     title "Kareem-Rashed/rubric-eval 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 14（+0）
 
 
 ---

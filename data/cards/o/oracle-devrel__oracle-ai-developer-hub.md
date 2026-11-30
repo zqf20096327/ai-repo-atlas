@@ -1,10 +1,10 @@
 # oracle-devrel/oracle-ai-developer-hub
 
-⭐ 4,499 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub) · [官网](https://oracle-devrel.github.io/oracle-ai-developer-hub/) · 组织维护
+⭐ 4,499 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub) · [官网](https://oracle-devrel.github.io/oracle-ai-developer-hub/) · 组织维护
 
-**面向 AI 开发者的 Oracle AI 数据库与 OCI 资源集**
+**为 AI 开发者提供 Oracle AI Database 上的 RAG/Agent 示例与教程集**
 
-Oracle DevRel 维护的技术资源仓库，按三类组织：/apps 收录十余个完整示例应用（源码、部署配置、文档），/notebooks 提供 Jupyter 教程，/guides 收录会议演讲与参考资料。主题围绕以 Oracle AI Database 26ai 作为 AI 应用的统一底座：向量检索、混合搜索、agent 记忆、RAG、MCP 服务器等，配合 OCI 服务与 LangChain/LangGraph/OpenAI Agents SDK 等框架。内容以示例与教程为主，覆盖数据库内嵌 ONNX 嵌入、DBMS_VECTOR_CHAIN、oracleagentmemory 包等特性的用法演示。
+Oracle DevRel 维护的技术资源仓库，收录三部分内容：可运行的参考应用（含源码、部署配置与文档）、Jupyter notebook 教程、以及会议演讲形式的指南文档。主题覆盖 RAG、向量与混合检索、多智能体架构、Agent 记忆系统，均基于 Oracle AI Database 与 OCI Generative AI，并提供 LangChain/LangGraph、OpenAI Agents SDK、Claude Agent SDK 等框架的示例。另含 Oracle AI Agent Memory 包（oracleagentmemory）的专门 notebook 集合，展示以数据库作为统一记忆核的用法。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Oracle DevRel 维护的技术资源仓库，按三类组织：/apps 收录十余
 
 ## 能力要点
 
-- /apps 含 12 个端到端示例应用，含源码与部署配置
-- /notebooks 提供 RAG、agent 记忆、迁移等教程笔记本
-- /guides 收录 agent 架构与记忆工程会议材料
-- oracleagentmemory 包以 Oracle AI Database 作 agent 统一记忆核
+- 14 个参考应用，含源码、部署配置与文档
+- notebook 覆盖 RAG、混合检索、Agent 记忆、11 种认知架构演示
+- Oracle AI Agent Memory 包的专项 notebook（含基准对比与三框架示例）
+- 多份来自 DevWeek SF、Oracle AI World 等会议的指南文档
 
 ## 适用场景
 
-- 学习用 Oracle AI Database 构建 RAG 与多 agent 应用
-- 参考示例把 agent 记忆落到单一数据库
-- 了解 Oracle AI Database 与各 agent 框架的集成方式
+- 学习在 Oracle AI Database 上构建 RAG 与混合检索应用
+- 用 LangGraph/OpenAI Agents SDK 搭建带持久记忆的 Agent
+- 参考现有示例将 RAG 语料从 MongoDB 迁移到 Oracle AI Database
+- 了解 Agent 记忆工程的架构模式与最佳实践
 
 ## 场景标签
 
@@ -38,20 +39,21 @@ Oracle DevRel 维护的技术资源仓库，按三类组织：/apps 收录十余
 ## 证据(README 行号)
 
 > L3: This repository contains technical resources to help AI Developers and Engineers build AI applications, agents, and 
-> L11: Applications and reference implementations demonstrating how to build AI-powered solutions with Oracle technologies
+> L31: Jupyter notebooks and interactive tutorials covering:
+> L69: Notebooks focused on the **Oracle AI Agent Memory** package (`oracleagentmemory`) — the AI-Agent Memory Package bui
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oracle-devrel/oracle-ai-developer-hub 星数(近 21 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 4442 --> 4504
-    line [4448, 4452, 4456, 4461, 4462, 4463, 4447, 4480, 4481, 4483, 4484, 4486, 4487, 4490, 4491, 4494, 4493, 4494, 4495, 4496, 4499]
+    line [4452, 4456, 4461, 4462, 4463, 4447, 4480, 4481, 4483, 4484, 4486, 4487, 4490, 4491, 4494, 4493, 4494, 4495, 4496, 4499, 4499]
 ```
 
-2026-10-27 4,448 → 2026-11-29 4,499（+51）
+2026-10-28 4,452 → 2026-11-30 4,499（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `5de6758bb6cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `caa59309663b` · [字段定义](../../DATASET.md)*

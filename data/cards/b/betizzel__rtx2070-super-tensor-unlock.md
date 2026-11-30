@@ -1,6 +1,6 @@
 # betizzel/rtx2070-super-tensor-unlock
 
-⭐ 3 · Shell · MIT · 推送 2026-10-25 · [GitHub](https://github.com/betizzel/rtx2070-super-tensor-unlock) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-10-25 · [GitHub](https://github.com/betizzel/rtx2070-super-tensor-unlock) · 个人维护
 
 **RTX 2070 SUPER 解锁满速 Tensor Core 的实测报告与脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "betizzel/rtx2070-super-tensor-unlock 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-08", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-08 3 → 2026-11-29 3（+0）
+2026-11-08 3 → 2026-11-30 4（+1）
 
 
 ---

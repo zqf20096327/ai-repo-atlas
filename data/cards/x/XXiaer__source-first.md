@@ -1,6 +1,6 @@
 # XXiaer/source-first
 
-⭐ 21 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/XXiaer/source-first) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/XXiaer/source-first) · 个人维护 · 中文 README
 
 **面向学生与研究者的文献检索与选题查重 Agent 技能**
 
@@ -40,6 +40,18 @@
 > L3: **动手之前先找依据。** 写内容前查真实文献，写代码前查现成实现；每条引用都可点击核验，每个推荐都贴合你的约束，拒绝凭记忆编造。
 > L16: |**文献线**|文献综述、研究现状、开题报告、课程笔记整理、上传 PDF/课件提炼、参考文献核伪|**引用闸门**：所有参考文献必须来自真实接口检索、期刊官网核实或上传材料；按 GB/T 7714-2015 / APA 第 7 
 > L69: 2. 将 `source-first/` 文件夹放入你的 AI Agent 技能目录：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XXiaer/source-first 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 18 --> 57
+    line [21, 54]
+```
+
+2026-11-29 21 → 2026-11-30 54（+33）
 
 
 ---

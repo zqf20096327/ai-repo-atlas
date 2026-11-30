@@ -1,6 +1,6 @@
 # Wadera/clawboard
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/Wadera/clawboard) · 个人维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/Wadera/clawboard) · 个人维护
 
 **自托管 AI agent 看板：任务、项目、会话与实时监控一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wadera/clawboard 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-10-27 22 → 2026-11-29 24（+2）
+2026-10-28 22 → 2026-11-30 25（+3）
 
 
 ---

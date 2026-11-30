@@ -1,6 +1,6 @@
 # vercel-labs/marketing-team-eve-template
 
-⭐ 463 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vercel-labs/marketing-team-eve-template) · [官网](https://vercel.com/templates/eve/eve-marketing-team) · 组织维护
+⭐ 464 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vercel-labs/marketing-team-eve-template) · [官网](https://vercel.com/templates/eve/eve-marketing-team) · 组织维护
 
 **基于 eve 框架的营销 agent 团队模板，经 Slack/终端交付**
 
@@ -47,12 +47,12 @@ Vercel Labs 发布的模板仓库：在 eve agent 框架之上搭建一个营销
 ```mermaid
 xychart-beta
     title "vercel-labs/marketing-team-eve-template 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 453 --> 464
-    line [457, 458, 459, 455, 454, 455, 456, 457, 459, 460, 463, 463]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 453 --> 465
+    line [457, 458, 459, 455, 454, 455, 456, 457, 459, 460, 463, 464]
 ```
 
-2026-10-27 457 → 2026-11-29 463（+6）
+2026-10-28 457 → 2026-11-30 464（+7）
 
 
 ---

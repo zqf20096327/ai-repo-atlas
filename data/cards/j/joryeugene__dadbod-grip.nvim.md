@@ -1,6 +1,6 @@
 # joryeugene/dadbod-grip.nvim
 
-⭐ 186 · Lua · MIT · 推送 2026-11-03 · [GitHub](https://github.com/joryeugene/dadbod-grip.nvim) · [官网](https://jorypestorious.com/dadbod-grip-web/) · 个人维护
+⭐ 187 · Lua · MIT · 推送 2026-11-03 · [GitHub](https://github.com/joryeugene/dadbod-grip.nvim) · [官网](https://jorypestorious.com/dadbod-grip-web/) · 个人维护
 
 **Neovim 数据库编辑插件：表即缓冲区、分阶段变更、生成 SQL**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "joryeugene/dadbod-grip.nvim 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 176 --> 187
-    line [177, 179, 180, 181, 177, 183, 182, 184, 186, 186]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 176 --> 188
+    line [177, 179, 180, 181, 177, 183, 182, 184, 186, 187]
 ```
 
-2026-10-27 177 → 2026-11-29 186（+9）
+2026-10-28 177 → 2026-11-30 187（+10）
 
 
 ---

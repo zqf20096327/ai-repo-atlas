@@ -1,6 +1,6 @@
 # jax-ml/bonsai
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/jax-ml/bonsai) · 组织维护
+⭐ 247 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/jax-ml/bonsai) · 组织维护
 
 **流行模型的极简 JAX 实现，降低 JAX 上手门槛**
 
@@ -44,12 +44,12 @@ Google JAX 团队维护的模型实现库，以简洁、可改写的代码在 JA
 ```mermaid
 xychart-beta
     title "jax-ml/bonsai 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-26", "2026-11-30"]
     y-axis "stars" 245 --> 249
-    line [246, 247, 248, 248]
+    line [246, 247, 248, 247]
 ```
 
-2026-10-27 246 → 2026-11-29 248（+2）
+2026-10-28 246 → 2026-11-30 247（+1）
 
 
 ---

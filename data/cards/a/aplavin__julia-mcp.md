@@ -1,6 +1,6 @@
 # aplavin/julia-mcp
 
-⭐ 97 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/aplavin/julia-mcp) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/aplavin/julia-mcp) · 个人维护
 
 **MCP server：为 AI 助手提供持久会话的 Julia 代码执行**
 
@@ -45,12 +45,12 @@ MCP 服务器，通过保持 Julia 会话存活跨调用复用，避免 Julia �
 ```mermaid
 xychart-beta
     title "aplavin/julia-mcp 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30"]
     y-axis "stars" 93 --> 98
-    line [94, 95, 94, 96, 97, 97]
+    line [94, 95, 94, 96, 97, 96]
 ```
 
-2026-10-27 94 → 2026-11-29 97（+3）
+2026-10-28 94 → 2026-11-30 96（+2）
 
 
 ---

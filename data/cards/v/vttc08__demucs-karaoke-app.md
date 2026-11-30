@@ -1,6 +1,6 @@
 # vttc08/demucs-karaoke-app
 
-⭐ 33 · Python · 推送 2026-11-27 · [GitHub](https://github.com/vttc08/demucs-karaoke-app) · [官网](https://vttc08.github.io/demucs-karaoke-app) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-11-29 · [GitHub](https://github.com/vttc08/demucs-karaoke-app) · [官网](https://vttc08.github.io/demucs-karaoke-app) · 个人维护 · 中文 README
 
 **本地运行的家庭卡拉 OK 网页应用：AI 分离人声并生成逐字歌词**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vttc08/demucs-karaoke-app 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "vttc08/demucs-karaoke-app 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 21 --> 34
-    line [25, 26, 30, 31, 22, 33, 33]
+    line [26, 30, 31, 22, 33, 33]
 ```
 
-2026-10-27 25 → 2026-11-29 33（+8）
+2026-10-28 26 → 2026-11-30 33（+7）
 
 
 ---

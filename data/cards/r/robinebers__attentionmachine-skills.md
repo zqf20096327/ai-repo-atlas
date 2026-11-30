@@ -1,6 +1,6 @@
 # robinebers/attentionmachine-skills
 
-⭐ 88 · JavaScript · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/robinebers/attentionmachine-skills) · [官网](https://www.attentionmachine.ai) · 个人维护
+⭐ 88 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/robinebers/attentionmachine-skills) · [官网](https://www.attentionmachine.ai) · 个人维护
 
 **让 Claude Code/Codex 把口播录像自动剪成 Reels 的技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "robinebers/attentionmachine-skills 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-29"]
+    title "robinebers/attentionmachine-skills 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-30"]
     y-axis "stars" 47 --> 91
-    line [56, 57, 62, 65, 50, 68, 70, 71, 78, 82, 85, 88, 88]
+    line [57, 62, 65, 50, 68, 70, 71, 78, 82, 85, 88, 88]
 ```
 
-2026-10-27 56 → 2026-11-29 88（+32）
+2026-10-28 57 → 2026-11-30 88（+31）
 
 
 ---

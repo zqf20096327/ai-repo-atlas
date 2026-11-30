@@ -40,6 +40,18 @@
 > L10: importlens-mcp is a tiny MCP server that reads your Python project's *import graph* and hands your agent only the s
 > L32: For any MCP client, point it at the `importlens-mcp` command (stdio transport). It indexes the current working dire
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Matheos13/importlens-mcp 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `16ea1fd1b679` · [字段定义](../../DATASET.md)*

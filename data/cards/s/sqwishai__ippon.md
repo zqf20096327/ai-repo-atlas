@@ -1,6 +1,6 @@
 # sqwishai/ippon
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/sqwishai/ippon) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/sqwishai/ippon) · 组织维护
 
 **在 Mac 上本地运行决策模型的推理运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sqwishai/ippon 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 58 --> 61
-    line [59, 60]
+    title "sqwishai/ippon 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 58 --> 64
+    line [59, 60, 63]
 ```
 
-2026-11-28 59 → 2026-11-29 60（+1）
+2026-11-28 59 → 2026-11-30 63（+4）
 
 
 ---

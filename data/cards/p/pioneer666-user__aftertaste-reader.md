@@ -1,6 +1,6 @@
 # pioneer666-user/aftertaste-reader
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/pioneer666-user/aftertaste-reader) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/pioneer666-user/aftertaste-reader) · 个人维护 · 中文 README
 
 **面向读源码的开发者：把 AI 讲解与固定提交源码对照阅读**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pioneer666-user/aftertaste-reader 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 9 --> 14
     line [10, 13, 13]
 ```
 
-2026-11-27 10 → 2026-11-29 13（+3）
+2026-11-27 10 → 2026-11-30 13（+3）
 
 
 ---

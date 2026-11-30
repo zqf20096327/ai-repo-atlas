@@ -1,6 +1,6 @@
 # abhimanyu-jain/PRML_Solutions
 
-⭐ 13 · 推送 2026-11-28 · [GitHub](https://github.com/abhimanyu-jain/PRML_Solutions) · 个人维护
+⭐ 13 · 推送 2026-11-29 · [GitHub](https://github.com/abhimanyu-jain/PRML_Solutions) · 个人维护
 
 **PRML 教材全部习题的个人解答仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "abhimanyu-jain/PRML_Solutions 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-10-27 13 → 2026-11-29 13（+0）
+2026-10-28 13 → 2026-11-30 13（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Neo4j 官方提供的 graphdatascience Python 客户端，让用户以纯 Python
 ```mermaid
 xychart-beta
     title "neo4j/graph-data-science-client 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 247 --> 249
     line [248, 248]
 ```
 
-2026-10-27 248 → 2026-11-29 248（+0）
+2026-10-28 248 → 2026-11-30 248（+0）
 
 
 ---

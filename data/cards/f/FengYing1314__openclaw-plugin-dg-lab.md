@@ -1,6 +1,6 @@
 # FengYing1314/openclaw-plugin-dg-lab
 
-⭐ 10 · TypeScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/FengYing1314/openclaw-plugin-dg-lab) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-03-27 · [GitHub](https://github.com/FengYing1314/openclaw-plugin-dg-lab) · 个人维护 · 中文 README
 
 **OpenClaw 插件：通过 WebSocket 控制郊狼 DG-Lab V3 电刺激设备**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FengYing1314/openclaw-plugin-dg-lab 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    title "FengYing1314/openclaw-plugin-dg-lab 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 13
-    line [11, 12, 10]
+    line [11, 12, 10, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 10（-1）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

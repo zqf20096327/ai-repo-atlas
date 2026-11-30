@@ -41,6 +41,18 @@ SIGGRAPH Asia 2026 论文的官方实现，基于 FLUX.2-Klein 与 Qwen-Image-2.
 > L15: This repository contains the code for two backbones, FLUX.2-Klein (`flux2_klein`) and Qwen-Image-2.1 (`qwen_image21
 > L76: ## Inference
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alimohammadiamirhossein/selective-image-analogy 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cbb59905349a` · [字段定义](../../DATASET.md)*

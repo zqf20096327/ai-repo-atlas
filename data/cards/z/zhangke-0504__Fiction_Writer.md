@@ -1,6 +1,6 @@
 # zhangke-0504/Fiction_Writer
 
-⭐ 3 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/zhangke-0504/Fiction_Writer) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/zhangke-0504/Fiction_Writer) · 个人维护 · 中文 README
 
 **本地小说写作 Markdown 编辑器，可选 AI 助手**
 
@@ -39,6 +39,18 @@
 
 > L5: Fiction Writer is a local Markdown editor for writing novels on Windows. You can write offline without setting up an
 > L11: - **Optional AI writing assistant (Harness):** Discuss plot ideas, organize story details, or draft chapters and en
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhangke-0504/Fiction_Writer 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

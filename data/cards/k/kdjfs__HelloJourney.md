@@ -45,13 +45,13 @@ HelloJourney 是一个全栈 AI 旅行规划平台，将目的地、预算和偏
 
 ```mermaid
 xychart-beta
-    title "kdjfs/HelloJourney 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "kdjfs/HelloJourney 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 25 --> 42
-    line [26, 41]
+    line [26, 41, 41]
 ```
 
-2026-11-28 26 → 2026-11-29 41（+15）
+2026-11-28 26 → 2026-11-30 41（+15）
 
 
 ---

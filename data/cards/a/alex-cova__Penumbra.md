@@ -1,6 +1,6 @@
 # alex-cova/Penumbra
 
-⭐ 10 · C · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/alex-cova/Penumbra) · [官网](https://umbraeditor.com) · 个人维护
+⭐ 12 · C · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/alex-cova/Penumbra) · [官网](https://umbraeditor.com) · 个人维护
 
 **Mac 原生代码编辑器 Umbra 与底层文本引擎库 Penumbra**
 
@@ -39,6 +39,18 @@
 
 > L5: **Umbra** is a fast macOS code editor with a built-in coding agent. **Penumbra** is the AppKit text engine and IDE-i
 > L40: Dock the chat beside the editor or expand it full-width. The agent is AgentKit, wired to your real workspace, inclu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alex-cova/Penumbra 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-11-29 10 → 2026-11-30 12（+2）
 
 
 ---

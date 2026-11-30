@@ -1,6 +1,6 @@
 # viveknaskar/everything-ai-ml
 
-⭐ 510 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](https://viveknaskar.github.io/everything-ai-ml/) · 个人维护
+⭐ 521 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](https://viveknaskar.github.io/everything-ai-ml/) · 个人维护
 
 **面向 AI/ML 学习者的生成式 AI 与机器学习资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "viveknaskar/everything-ai-ml 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 486 --> 512
-    line [490, 491, 492, 488, 497, 498, 499, 500, 501, 500, 510]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 485 --> 524
+    line [491, 492, 488, 497, 498, 499, 500, 501, 500, 510, 521]
 ```
 
-2026-10-27 490 → 2026-11-29 510（+20）
+2026-10-28 491 → 2026-11-30 521（+30）
 
 
 ---

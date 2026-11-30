@@ -1,6 +1,6 @@
 # uwejan/tokio-actors
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/uwejan/tokio-actors) · [官网](https://docs.rs/tokio-actors) · 个人维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/uwejan/tokio-actors) · [官网](https://docs.rs/tokio-actors) · 个人维护
 
 **Rust 的 Erlang/OTP 语义 actor 运行时，提供监督与崩溃处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uwejan/tokio-actors 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 29, 29]
+    line [29, 30, 29, 30]
 ```
 
-2026-10-27 29 → 2026-11-29 29（+0）
+2026-10-28 29 → 2026-11-30 30（+1）
 
 
 ---

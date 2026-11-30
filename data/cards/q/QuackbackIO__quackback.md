@@ -1,6 +1,6 @@
 # QuackbackIO/quackback
 
-⭐ 374 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
+⭐ 375 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
 
 **开源自托管客服与用户反馈平台，含 AI 回答与草稿**
 
@@ -40,6 +40,18 @@
 > L7:  Open-source customer support and feedback.
 > L35: - **AI built in.** Quackback AI answers customers and drafts replies for your team, and an MCP server lets your own
 > L46: - **Quackback AI.** Answers customers from your help center and hands over to a person when it should. Copilot draf
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "QuackbackIO/quackback 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 373 --> 376
+    line [374, 375]
+```
+
+2026-11-29 374 → 2026-11-30 375（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # friday-platform/friday-studio
 
-⭐ 101 · TypeScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/friday-platform/friday-studio) · [官网](https://docs.hellofriday.ai) · 组织维护
+⭐ 102 · TypeScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/friday-platform/friday-studio) · [官网](https://docs.hellofriday.ai) · 组织维护
 
 **自托管 agent 工作流平台：对话生成可版本化的自动化工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "friday-platform/friday-studio 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-29"]
+    title "friday-platform/friday-studio 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-29", "2026-11-30"]
     y-axis "stars" 100 --> 105
-    line [102, 103, 104, 103, 101]
+    line [102, 103, 104, 103, 101, 102]
 ```
 
-2026-10-27 102 → 2026-11-29 101（-1）
+2026-10-28 102 → 2026-11-30 102（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Root0ne/Malspark
 
-⭐ 31 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Root0ne/Malspark) · [官网](https://malspark.com) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Root0ne/Malspark) · [官网](https://malspark.com) · 个人维护
 
 **自托管多智能体恶意软件分析平台：AI 分析师团队出具带证据的报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Root0ne/Malspark 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 8 --> 33
-    line [10, 12, 18, 20, 21, 22, 31]
+    title "Root0ne/Malspark 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 47
+    line [10, 12, 18, 20, 21, 22, 31, 44]
 ```
 
-2026-11-08 10 → 2026-11-29 31（+21）
+2026-11-08 10 → 2026-11-30 44（+34）
 
 
 ---

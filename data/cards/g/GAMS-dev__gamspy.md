@@ -1,6 +1,6 @@
 # GAMS-dev/gamspy
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/GAMS-dev/gamspy) · [官网](https://gamspy.readthedocs.io) · 组织维护
+⭐ 137 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/GAMS-dev/gamspy) · [官网](https://gamspy.readthedocs.io) · 组织维护
 
 **用 Python 书写数学优化模型的建模库**
 
@@ -46,12 +46,12 @@ GAMSPy 是 Python 数学优化建模库，以接近数学表达的方式声明�
 ```mermaid
 xychart-beta
     title "GAMS-dev/gamspy 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-28", "2026-11-30"]
     y-axis "stars" 135 --> 138
     line [136, 137, 137]
 ```
 
-2026-10-27 136 → 2026-11-29 137（+1）
+2026-10-28 136 → 2026-11-30 137（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hanlulong/econ-auto-research
 
-⭐ 43 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-auto-research) · [官网](https://openecon.ai) · 个人维护
+⭐ 45 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-auto-research) · [官网](https://openecon.ai) · 个人维护
 
 **经济学自主研究系统的愿景仓库：从问题到工作论文的规划**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hanlulong/econ-auto-research 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 36 --> 44
-    line [37, 38, 37, 39, 41, 42, 43, 43]
+    title "hanlulong/econ-auto-research 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 36 --> 46
+    line [38, 37, 39, 41, 42, 43, 45]
 ```
 
-2026-10-27 37 → 2026-11-29 43（+6）
+2026-10-28 38 → 2026-11-30 45（+7）
 
 
 ---

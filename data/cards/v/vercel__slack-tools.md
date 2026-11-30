@@ -1,6 +1,6 @@
 # vercel/slack-tools
 
-⭐ 11 · TypeScript · MIT · 推送 2026-04-24 · [GitHub](https://github.com/vercel/slack-tools) · [官网](https://www.npmjs.com/package/slack-tools) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-04-24 · [GitHub](https://github.com/vercel/slack-tools) · [官网](https://www.npmjs.com/package/slack-tools) · 组织维护
 
 **为 Vercel AI SDK 提供 Slack 读写工具的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vercel/slack-tools 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-11", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-11 10 → 2026-11-29 11（+1）
+2026-11-11 10 → 2026-11-30 12（+2）
 
 
 ---

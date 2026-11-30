@@ -1,10 +1,10 @@
 # OnePunchMonk/AgentQuant
 
-⭐ 237 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OnePunchMonk/AgentQuant) · 个人维护
+⭐ 243 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/OnePunchMonk/AgentQuant) · 个人维护
 
-**量化研究 agent 的实验测试台架：记录失败证据并检验改进**
+**量化研究 AI agent 的可复现评测框架：验证是否真在改进**
 
-AgentQuant 是面向研究型 agent 的实验测试框架：生成候选量化策略、回测评估，并将成功与失败的尝试连同出处存入带时点可见性规则的记忆库，供后续实验选择与策略比较。提供 CLI 与演示脚本，可离线在合成价格上运行，无需 API key；可选 llm/data/backtest/regime 扩展接入模型提供方。README 明确指出基于证据的自适应改进尚未被对照实验证实，演示结果为诊断性、非交易绩效基准。
+面向量化金融研究场景的 agent 评测 harness：由 AI 提出实验假设，可信代码负责测试、记忆与决策，治理规则置于 agent 之外，包含受限研究循环、记忆层、advisory sidecar 与晋升门控（promotion gate）。支持将模型激活的自然语言叙述存为记忆，sidecar 只返回证据或选项，不可评分策略或触碰密封的 holdout 数据集。
 
 ## 筛选速览
 
@@ -12,46 +12,45 @@ AgentQuant 是面向研究型 agent 的实验测试框架：生成候选量化�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 记录失败与成功尝试的试验台账与时点记忆检索
-- 冻结/随机/网格/记忆/变异五种搜索策略基线与时间序切分
-- 运行清单、trace、episode 包与研究备忘录的导出回放
-- 演示离线运行于合成价格，无需 API key
+- 治理规则位于 agent 外部的 bounded 研究循环设计
+- sidecar 层级结构：只提供证据/选项，不做评分与晋升
+- 基于模型内部激活（NLA）的记忆存储机制
+- self-improvement 的 promotion gate 门控
 
 ## 适用场景
 
-- 检验 agent 选实验的能力是否随证据积累而改进
-- 对量化策略生成流程做可复现的回测与失败复盘
-- 比较不同搜索策略在候选实验上的表现
+- 验证量化研究 agent 是否产生真实改进而非盲目尝试
+- 为金融 AI agent 构建带治理约束的实验流程
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`模型评测` `金融量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: AgentQuant is a research harness for agents that propose experiments, test them, and use recorded evidence to choose
-> L43: Optional extras include `llm` for model providers and web research, plus `data`, `backtest`, and `regime`; see pypr
+> L3: **A trustworthy way to find out whether an AI research agent is actually improving, or just trying more things.**
+> L9: The AI proposes. Trusted code tests, remembers, and decides. Helper tools can advise, and the rules that guard the f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "OnePunchMonk/AgentQuant 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 215 --> 239
-    line [217, 218, 220, 221, 222, 224, 228, 237]
+    title "OnePunchMonk/AgentQuant 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 215 --> 245
+    line [217, 218, 220, 221, 222, 224, 228, 237, 243]
 ```
 
-2026-10-27 217 → 2026-11-29 237（+20）
+2026-10-28 217 → 2026-11-30 243（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d74459ad6519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `cd945e0a42a9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # battysh/batty
 
-⭐ 63 · Rust · MIT · 推送 2026-08-18 · [GitHub](https://github.com/battysh/batty) · [官网](https://batty.sh) · 个人维护
+⭐ 64 · Rust · MIT · 推送 2026-08-18 · [GitHub](https://github.com/battysh/batty) · [官网](https://batty.sh) · 个人维护
 
 **软件团队的分层编码 Agent 监督执行控制平面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "battysh/batty 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 59 --> 64
-    line [60, 61, 63]
+    title "battysh/batty 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 59 --> 65
+    line [60, 61, 63, 64]
 ```
 
-2026-10-27 60 → 2026-11-29 63（+3）
+2026-10-28 60 → 2026-11-30 64（+4）
 
 
 ---

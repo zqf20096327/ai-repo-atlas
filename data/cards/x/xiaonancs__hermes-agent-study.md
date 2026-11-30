@@ -1,6 +1,6 @@
 # xiaonancs/hermes-agent-study
 
-⭐ 44 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/hermes-agent-study) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/hermes-agent-study) · 个人维护 · 中文 README
 
 **Hermes Agent 源码深度研究文集（39 篇/97 图/5 项目对比）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaonancs/hermes-agent-study 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 42, 44, 44]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 42, 44, 45]
 ```
 
-2026-10-27 42 → 2026-11-29 44（+2）
+2026-10-28 42 → 2026-11-30 45（+3）
 
 
 ---

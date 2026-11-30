@@ -1,6 +1,6 @@
 # rlshaw-ml/BlastLoop
 
-⭐ 32 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/rlshaw-ml/BlastLoop) · 个人维护
+⭐ 32 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/rlshaw-ml/BlastLoop) · 个人维护
 
 **给 AI 编码 agent 的结构优先编码与测试流程框架**
 
@@ -45,12 +45,12 @@ BlastLoop 是 Ross Shaw 提出的 AI 编码 agent 工作流程框架：将编码
 ```mermaid
 xychart-beta
     title "rlshaw-ml/BlastLoop 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-27 32 → 2026-11-29 32（+0）
+2026-10-28 32 → 2026-11-30 32（+0）
 
 
 ---

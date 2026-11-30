@@ -1,6 +1,6 @@
 # Farama-Foundation/Stable-Retro
 
-⭐ 1,051 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
+⭐ 1,047 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
 
 **为强化学习研究者将复古游戏转为 Gymnasium 环境的库**
 
@@ -45,13 +45,13 @@ gym-retro 的维护分支，将经典电子游戏封装为 Gymnasium 强化学�
 
 ```mermaid
 xychart-beta
-    title "Farama-Foundation/Stable-Retro 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 1045 --> 1106
-    line [1100, 1101, 1099, 1100, 1101, 1067, 1057, 1053, 1052, 1050, 1051]
+    title "Farama-Foundation/Stable-Retro 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 1042 --> 1106
+    line [1100, 1101, 1099, 1100, 1101, 1067, 1057, 1053, 1052, 1050, 1051, 1047]
 ```
 
-2026-10-27 1,100 → 2026-11-29 1,051（-49）
+2026-10-28 1,100 → 2026-11-30 1,047（-53）
 
 
 ---

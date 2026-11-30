@@ -1,6 +1,6 @@
 # hrishikeshdkakkad/fluidbox
 
-⭐ 12 · Rust · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hrishikeshdkakkad/fluidbox) · [官网](https://fluidbox-cloud-dashboard.vercel.app) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hrishikeshdkakkad/fluidbox) · [官网](https://fluidbox-cloud-dashboard.vercel.app) · 个人维护
 
 **在治理化一次性沙箱中运行 AI agent 的企业控制平面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hrishikeshdkakkad/fluidbox 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-25", "2026-11-30"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-27 11 → 2026-11-29 12（+1）
+2026-10-28 11 → 2026-11-30 12（+1）
 
 
 ---

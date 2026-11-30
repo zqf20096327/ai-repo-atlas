@@ -1,6 +1,6 @@
 # online-ml/deep-river
 
-⭐ 178 · Python · BSD-3-Clause · 推送 2026-11-15 · [GitHub](https://github.com/online-ml/deep-river) · [官网](https://online-ml.github.io/deep-river/) · 组织维护
+⭐ 178 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/online-ml/deep-river) · [官网](https://online-ml.github.io/deep-river/) · 组织维护
 
 **给流式数据的在线深度学习库：神经网络增量训练与预测**
 
@@ -45,12 +45,12 @@ Python 库，将 river 的在线机器学习 API 与 PyTorch 的神经网络构�
 ```mermaid
 xychart-beta
     title "online-ml/deep-river 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-30"]
     y-axis "stars" 176 --> 179
     line [177, 178, 178]
 ```
 
-2026-10-27 177 → 2026-11-29 178（+1）
+2026-10-28 177 → 2026-11-30 178（+1）
 
 
 ---

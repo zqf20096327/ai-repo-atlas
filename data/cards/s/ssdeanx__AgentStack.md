@@ -1,6 +1,6 @@
 # ssdeanx/AgentStack
 
-⭐ 45 · TypeScript · 推送 2026-04-21 · [GitHub](https://github.com/ssdeanx/AgentStack) · 个人维护
+⭐ 46 · TypeScript · 推送 2026-04-21 · [GitHub](https://github.com/ssdeanx/AgentStack) · 个人维护
 
 **基于 Mastra 的企业级多 Agent 框架：工具、Agent、工作流与编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssdeanx/AgentStack 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 43 --> 46
-    line [45, 44, 45, 45]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 43 --> 47
+    line [45, 44, 45, 46]
 ```
 
-2026-10-27 45 → 2026-11-29 45（+0）
+2026-10-28 45 → 2026-11-30 46（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nekyialabs/resonant
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/nekyialabs/resonant) · [官网](https://liveresonant.com) · 组织维护
+⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nekyialabs/resonant) · [官网](https://liveresonant.com) · 组织维护
 
 **自托管的持久化 AI 伴侣应用：身份、记忆与主动联系**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nekyialabs/resonant 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-25", "2026-11-30"]
     y-axis "stars" 59 --> 66
     line [60, 61, 60, 62, 63, 64, 65, 65]
 ```
 
-2026-10-27 60 → 2026-11-29 65（+5）
+2026-10-28 60 → 2026-11-30 65（+5）
 
 
 ---

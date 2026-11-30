@@ -1,6 +1,6 @@
 # w00000dy/ai-object-detection
 
-⭐ 111 · JavaScript · 推送 2026-03-08 · [GitHub](https://github.com/w00000dy/ai-object-detection) · [官网](https://object-detection.ai.woody.pizza/) · 个人维护
+⭐ 112 · JavaScript · 推送 2026-03-08 · [GitHub](https://github.com/w00000dy/ai-object-detection) · [官网](https://object-detection.ai.woody.pizza/) · 个人维护
 
 **浏览器内运行的网页 AI 物体检测应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "w00000dy/ai-object-detection 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-30"]
     y-axis "stars" 110 --> 113
-    line [112, 111, 112, 111, 111]
+    line [112, 111, 112, 111, 112]
 ```
 
-2026-10-27 112 → 2026-11-29 111（-1）
+2026-10-28 112 → 2026-11-30 112（+0）
 
 
 ---

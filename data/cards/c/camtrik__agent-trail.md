@@ -1,6 +1,6 @@
 # camtrik/agent-trail
 
-⭐ 46 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/camtrik/agent-trail) · [官网](https://camtrik.github.io/agent-trail/) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/camtrik/agent-trail) · [官网](https://camtrik.github.io/agent-trail/) · 个人维护 · 中文 README
 
 **本地 AI 编码 agent 会话观测面板：token/成本/回放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "camtrik/agent-trail 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 39 --> 47
-    line [40, 42, 44, 45, 46, 46]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 39 --> 50
+    line [40, 42, 44, 45, 46, 49]
 ```
 
-2026-10-27 40 → 2026-11-29 46（+6）
+2026-10-28 40 → 2026-11-30 49（+9）
 
 
 ---

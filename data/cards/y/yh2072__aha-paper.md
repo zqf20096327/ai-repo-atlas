@@ -1,6 +1,6 @@
 # yh2072/aha-paper
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/yh2072/aha-paper) · [官网](https://aha-paper.vercel.app) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/yh2072/aha-paper) · [官网](https://aha-paper.vercel.app) · 个人维护 · 中文 README
 
 **把论文 PDF 变成带原文定位标注的自动讲解导览**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yh2072/aha-paper 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-11-29 3（+0）
+2026-11-27 3 → 2026-11-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MingyiSecLab/Atlas
 
-⭐ 45 · TypeScript · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/MingyiSecLab/Atlas) · 组织维护 · 中文 README
+⭐ 46 · TypeScript · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/MingyiSecLab/Atlas) · 组织维护 · 中文 README
 
 **本地 AI 安全评估智能体桌面应用，带可视化渗透测试工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MingyiSecLab/Atlas 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 39 --> 46
-    line [40, 41, 40, 41, 43, 44, 45, 45]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 39 --> 47
+    line [40, 41, 40, 41, 43, 44, 45, 46]
 ```
 
-2026-10-27 40 → 2026-11-29 45（+5）
+2026-10-28 40 → 2026-11-30 46（+6）
 
 
 ---

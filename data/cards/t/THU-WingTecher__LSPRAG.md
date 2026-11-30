@@ -1,6 +1,6 @@
 # THU-WingTecher/LSPRAG
 
-⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/THU-WingTecher/LSPRAG) · 组织维护
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/THU-WingTecher/LSPRAG) · 组织维护
 
 **基于 LSP 与 LLM 的多语言单元测试生成 VS Code 扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "THU-WingTecher/LSPRAG 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-10-27 43 → 2026-11-29 43（+0）
+2026-10-28 43 → 2026-11-30 44（+1）
 
 
 ---

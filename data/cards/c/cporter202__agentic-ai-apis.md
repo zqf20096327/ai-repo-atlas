@@ -1,10 +1,10 @@
 # cporter202/agentic-ai-apis
 
-⭐ 848 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
+⭐ 848 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
 
-**自主 AI agent 构建 API 目录：聚合 Agents、AI Models 与 MCP Servers 三类条目**
+**自主 AI Agent 构建 API 的分类目录（Agents/模型/MCP 三类）**
 
-一个面向构建自主 AI 系统的开发者 API 聚合目录，按 Agents（执行与编排）、AI Models（推理与生成服务层）、MCP Servers（通过 MCP 连接工具与数据）三个类别组织条目。README 提供按层选型的工作流程说明，条目指向各服务商页面获取实现细节、定价与文档。数据由 GitHub Actions 工作流每日同步 Apify 目录，仅在上游变更时提交；API 链接保留上游的联盟跟踪。注意：README 中 API 计数字段显示为 0，实际条目数量无法从本页核实。
+一个面向构建自主 AI 系统的 API 目录仓库，按 Agents（执行/编排/自主任务）、AI Models（推理/生成/抽取）、MCP Servers（工具集成）三个类别组织条目。README 提供按层浏览与短名单筛选的使用流程，数据由 GitHub Actions 每日从 Apify 目录同步并按变更自动提交。注意：README 表格中 API 数量统计为 0，且 API 链接保留上游来源的联盟跟踪参数；仓库范围声明仅保留上述三类条目。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Agents / AI Models / MCP Servers 三类组织的 API 目录
-- GitHub Actions 每日同步 Apify 目录，仅在上游数据变更时提交
-- 条目链接指向服务商页面，含实现细节、定价与文档
+- 按 Agents、AI Models、MCP Servers 三类组织 API 条目
+- GitHub Actions 每日同步 Apify 目录，数据变更时自动提交
+- 提供按层浏览、扫描名称描述、跳转 provider 页的四步使用流程
 
 ## 适用场景
 
-- 为 agent 项目寻找可接入的工具与模型 API
-- 查找 MCP 服务器以连接外部系统与数据
-- 快速建立选型候选清单而不是逐个检索服务商
+- 为自主 Agent 项目挑选执行与编排类 API
+- 查找可接入助手的 MCP 工具集成
+- 为 LLM 应用选型推理与内容生成类 API 服务
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 ## 证据(README 行号)
 
 > L20: > The ultimate collection of APIs for building autonomous AI agents - **0 production-ready APIs** across **Agents**
+> L27: |Categories|3|
 > L111: - **Agents** for execution, orchestration, planning, and autonomous workflows
-> L121: - A GitHub Actions workflow now syncs the Apify catalog daily and commits only when upstream data actually changes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cporter202/agentic-ai-apis 星数(近 23 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
+    title "cporter202/agentic-ai-apis 星数(近 22 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30"]
     y-axis "stars" 642 --> 866
-    line [663, 665, 667, 670, 697, 731, 753, 660, 780, 782, 783, 798, 813, 824, 827, 829, 830, 831, 833, 832, 847, 848, 848]
+    line [665, 667, 670, 697, 731, 753, 660, 780, 782, 783, 798, 813, 824, 827, 829, 830, 831, 833, 832, 847, 848, 848]
 ```
 
-2026-10-27 663 → 2026-11-29 848（+185）
+2026-10-28 665 → 2026-11-30 848（+183）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3c97625f0679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `55647c67e120` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # fiveoutofnine/whatcanirun
 
-⭐ 249 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/fiveoutofnine/whatcanirun) · [官网](https://whatcani.run) · 个人维护
+⭐ 250 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/fiveoutofnine/whatcanirun) · [官网](https://whatcani.run) · 个人维护
 
 **查找可本地运行的 AI 模型并在本机跑基准测试的网站与 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fiveoutofnine/whatcanirun 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 247 --> 250
-    line [248, 249]
+    title "fiveoutofnine/whatcanirun 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 247 --> 251
+    line [248, 249, 250]
 ```
 
-2026-10-27 248 → 2026-11-29 249（+1）
+2026-10-28 248 → 2026-11-30 250（+2）
 
 
 ---

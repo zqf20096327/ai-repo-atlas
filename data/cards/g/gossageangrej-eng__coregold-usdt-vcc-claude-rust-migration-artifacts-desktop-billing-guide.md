@@ -39,6 +39,18 @@
 > L2: 11 月 26 日 Anthropic 披露内部用 Claude 智能体把核心 Messages API 从 Python 重写成 Rust，CPU 占用暴降 70%，同时推出 Claude Artifacts 一键打包 Windo
 > L28: ### 🧭 CoreGold 极简开卡与绑定教程（一看就会）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-11-29 18 → 2026-11-30 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a376dec467f5` · [字段定义](../../DATASET.md)*

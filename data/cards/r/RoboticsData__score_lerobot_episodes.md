@@ -1,6 +1,6 @@
 # RoboticsData/score_lerobot_episodes
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/RoboticsData/score_lerobot_episodes) · 组织维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/RoboticsData/score_lerobot_episodes) · 组织维护
 
 **给机器人学习研究者的 LeRobot 数据集质量评分与过滤工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RoboticsData/score_lerobot_episodes 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 77 --> 80
-    line [78, 79, 78, 79, 79]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 77 --> 81
+    line [78, 79, 78, 79, 80]
 ```
 
-2026-10-27 78 → 2026-11-29 79（+1）
+2026-10-28 78 → 2026-11-30 80（+2）
 
 
 ---

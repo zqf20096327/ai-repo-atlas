@@ -1,6 +1,6 @@
 # levante-hub/levante
 
-⭐ 41 · TypeScript · NOASSERTION · 推送 2026-04-28 · [GitHub](https://github.com/levante-hub/levante) · [官网](https://www.levanteapp.com) · 组织维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-04-28 · [GitHub](https://github.com/levante-hub/levante) · [官网](https://www.levanteapp.com) · 组织维护
 
 **跨平台桌面 MCP 客户端：多源接入 AI，本地存储对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "levante-hub/levante 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-10-27 41 → 2026-11-29 41（+0）
+2026-10-28 41 → 2026-11-30 42（+1）
 
 
 ---

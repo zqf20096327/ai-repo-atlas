@@ -47,12 +47,12 @@ Termdock 是一款 macOS/Windows 桌面应用，将终端模拟器、AI agent �
 ```mermaid
 xychart-beta
     title "termdock/termdock-issues 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 159 --> 161
     line [160, 160]
 ```
 
-2026-10-27 160 → 2026-11-29 160（+0）
+2026-10-28 160 → 2026-11-30 160（+0）
 
 
 ---

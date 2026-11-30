@@ -45,12 +45,12 @@ Arm Education 出品的 Mixture of Experts（MoE）动手课程，由 UT Austin 
 ```mermaid
 xychart-beta
     title "arm-education/Advanced-AI-Mixture-of-Experts 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-27 12 → 2026-11-29 13（+1）
+2026-10-28 12 → 2026-11-30 13（+1）
 
 
 ---

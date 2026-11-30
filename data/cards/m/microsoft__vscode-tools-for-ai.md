@@ -45,12 +45,12 @@ Azure Machine Learning for Visual Studio Code 扩展（早期名称 Visual Studi
 ```mermaid
 xychart-beta
     title "microsoft/vscode-tools-for-ai 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-20", "2026-11-30"]
     y-axis "stars" 338 --> 342
     line [340, 341, 339, 339]
 ```
 
-2026-10-26 340 → 2026-11-29 339（-1）
+2026-10-27 340 → 2026-11-30 339（-1）
 
 
 ---

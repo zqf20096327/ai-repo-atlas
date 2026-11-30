@@ -1,6 +1,6 @@
 # ntucllab/libact
 
-⭐ 795 · Python · BSD-2-Clause · 推送 2026-10-12 · [GitHub](https://github.com/ntucllab/libact) · [官网](http://libact.readthedocs.org/) · 组织维护
+⭐ 794 · Python · BSD-2-Clause · 推送 2026-10-12 · [GitHub](https://github.com/ntucllab/libact) · [官网](http://libact.readthedocs.org/) · 组织维护
 
 **Python 池式主动学习库：多种查询策略与自动策略选择**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ntucllab/libact 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 790 --> 796
-    line [791, 792, 791, 793, 794, 793, 794, 795]
+    line [792, 791, 793, 794, 793, 794, 795, 794]
 ```
 
-2026-10-27 791 → 2026-11-29 795（+4）
+2026-10-28 792 → 2026-11-30 794（+2）
 
 
 ---

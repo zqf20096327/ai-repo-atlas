@@ -1,6 +1,6 @@
 # Ludeme/Ludii
 
-⭐ 172 · Java · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Ludeme/Ludii) · [官网](https://ludii.games/) · 组织维护
+⭐ 173 · Java · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Ludeme/Ludii) · [官网](https://ludii.games/) · 组织维护
 
 **通用博弈游戏系统：用博弈描述语言定义并运行上千种棋类游戏供 AI 研究**
 
@@ -46,12 +46,12 @@ ERC 资助的 Digital Ludeme 项目开发的通用博弈（General Game Playing�
 ```mermaid
 xychart-beta
     title "Ludeme/Ludii 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-14", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 169 --> 173
-    line [170, 171, 172, 172]
+    x-axis ["2026-10-28", "2026-11-14", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 169 --> 174
+    line [170, 171, 172, 173]
 ```
 
-2026-10-27 170 → 2026-11-29 172（+2）
+2026-10-28 170 → 2026-11-30 173（+3）
 
 
 ---

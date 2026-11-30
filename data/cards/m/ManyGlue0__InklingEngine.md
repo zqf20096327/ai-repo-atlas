@@ -1,6 +1,6 @@
 # ManyGlue0/InklingEngine
 
-⭐ 3 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ManyGlue0/InklingEngine) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ManyGlue0/InklingEngine) · 个人维护
 
 **为 Inkling 2 Mini 单模型打造的 Rust+CUDA 推理引擎**
 
@@ -41,6 +41,18 @@
 > L3: A from-scratch inference engine for **Inkling 2 Mini** (Thinking Machines Lab) on NVIDIA GPUs: a Rust host, hand-wri
 > L5: to AD-IQ1_M (6.8 GiB), with every quantization format decoded natively. It serves an OpenAI-compatible API with reas
 > L9: It is built for this one model. That focus is why it is fast: the looped 48-pass schedule, the depth attention,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ManyGlue0/InklingEngine 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-29 3 → 2026-11-30 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mhdijas-2001/torch-hydra-forge
 
-⭐ 53 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/mhdijas-2001/torch-hydra-forge) · 个人维护
+⭐ 53 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/mhdijas-2001/torch-hydra-forge) · 个人维护
 
 **基于 Hydra 的 PyTorch 深度学习实验编排框架模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mhdijas-2001/torch-hydra-forge 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-10-27 53 → 2026-11-29 53（+0）
+2026-10-28 53 → 2026-11-30 53（+0）
 
 
 ---

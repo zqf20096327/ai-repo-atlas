@@ -1,6 +1,6 @@
 # HazelnutParadise/insyra
 
-⭐ 58 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/HazelnutParadise/insyra) · [官网](https://insyra.hazelnut-paradise.com) · 组织维护 · 中文 README
+⭐ 58 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HazelnutParadise/insyra) · [官网](https://insyra.hazelnut-paradise.com) · 组织维护 · 中文 README
 
 **Go 的一体化数据分析库：DataFrame、统计、ML/DL 与 GPU 加速**
 
@@ -33,7 +33,7 @@
 
 ## 场景标签
 
- · 领域:数据科学/机器学习库
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HazelnutParadise/insyra 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-26", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-30"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 58, 58]
 ```
 
-2026-10-26 57 → 2026-11-29 58（+1）
+2026-10-26 57 → 2026-11-30 58（+1）
 
 
 ---

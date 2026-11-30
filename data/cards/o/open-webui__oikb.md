@@ -1,10 +1,10 @@
 # open-webui/oikb
 
-⭐ 433 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/open-webui/oikb) · 组织维护
+⭐ 433 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/open-webui/oikb) · 组织维护
 
-**同步 47 类外部源内容到 Open WebUI 知识库的 CLI 工具**
+**将多源文档增量同步到 Open WebUI 知识库的 CLI 工具**
 
-面向 Open WebUI（需 0.9.6+）用户的知识库同步工具：以 pip 安装的 CLI，从本地目录、GitHub/Gitea 仓库、Confluence、S3、Zotero 等 47 种来源读取文件，通过源校验和增量比对，仅上传新增和修改的文件。支持交互式生成 .oikb.yaml 配置、watch 监听、定时守护进程（含 HTTP API、Webhook、Prometheus 指标）、include/exclude 过滤与同步历史。Docker 与 GitHub Actions 部署均有给出，MIT 许可。
+oikb 是 Open WebUI 官方生态中的知识库同步命令行工具：把本地目录、代码仓库、Wiki、云存储、工单系统、Zotero 等 48 类来源的内容同步到 Open WebUI Knowledge Bases，基于源端校验和做增量差异对比，仅上传新增与修改的文件。提供单次同步、目录监听、定时调度 daemon（含 HTTP API、Webhook、健康检查、Prometheus 指标、失败通知）等运行模式，并可作为 OpenAPI Tool Server 供 Open WebUI 中的 LLM 触发同步。要求 Open WebUI 0.9.6+。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 47 种连接器（代码仓库、云存储、Wiki、工单、IM、CRM 等）
-- 基于校验和的增量同步，仅上传新增/修改文件
-- 守护进程模式：定时/Cron 调度、Webhook 触发、Prometheus 指标与失败通知
-- 可作为 Open WebUI 的 OpenAPI Tool Server，由 LLM 触发同步与查询历史
+- 48 类数据源连接器（GitHub/Confluence/S3/Zotero/Jira/Slack 等）
+- 基于校验和差异的增量同步，仅上传新增与修改文件
+- daemon 模式：定时调度、Webhook、健康检查、Prometheus 指标
+- 作为 OpenAPI Tool Server 供 Open WebUI 内 LLM 触发同步与查询状态
 
 ## 适用场景
 
-- 把 GitHub 仓库或 Confluence 文档持续同步进 Open WebUI 知识库
-- 定时或通过 Webhook 自动更新 RAG 知识库内容
-- 把 Zotero 文献库整理同步为可检索的知识库
+- 让本地文档目录与 Open WebUI 知识库保持实时同步
+- 定时把 Confluence/GitHub Wiki 等企业知识源同步进 RAG 知识库
+- 通过 Webhook 在源变更时自动触发知识库更新
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Keep your Open WebUI Knowledge Bases in sync. Point it at a local directory, a GitHub or Gitea repo, a Confluence sp
-> L212: 1. Scan source, compute checksums
-> L214: 3. Delete stale files, create missing directories
+> L55: - **OpenAPI tool server** — add `http://oikb:8080` as a Tool Server in Open WebUI (Settings → Connections) and let 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "open-webui/oikb 星数(近 19 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "open-webui/oikb 星数(近 20 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 388 --> 437
-    line [394, 395, 396, 397, 398, 399, 392, 413, 417, 418, 419, 420, 422, 423, 424, 429, 430, 432, 433]
+    line [394, 395, 396, 397, 398, 399, 392, 413, 417, 418, 419, 420, 422, 423, 424, 429, 430, 432, 433, 433]
 ```
 
-2026-10-27 394 → 2026-11-29 433（+39）
+2026-10-28 394 → 2026-11-30 433（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `1c00d022bac6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b9c204f72d21` · [字段定义](../../DATASET.md)*

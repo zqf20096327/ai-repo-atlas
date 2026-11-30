@@ -1,6 +1,6 @@
 # wink-wink-wink555/WordNest
 
-⭐ 97 · HTML · MIT · 推送 2026-05-26 · [GitHub](https://github.com/wink-wink-wink555/WordNest) · 个人维护 · 中文 README
+⭐ 98 · HTML · MIT · 推送 2026-05-26 · [GitHub](https://github.com/wink-wink-wink555/WordNest) · 个人维护 · 中文 README
 
 **基于 Flask 的个人生词本 Web 应用，配 AI 例句与词汇知识图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wink-wink-wink555/WordNest 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 93 --> 98
-    line [94, 95, 96, 97, 97]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 93 --> 99
+    line [94, 95, 96, 97, 98]
 ```
 
-2026-10-27 94 → 2026-11-29 97（+3）
+2026-10-28 94 → 2026-11-30 98（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # alesha-pro/atlas
 
-⭐ 80 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/alesha-pro/atlas) · [官网](https://atlas.alesha.pro) · 个人维护
+⭐ 82 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/alesha-pro/atlas) · [官网](https://atlas.alesha.pro) · 个人维护
 
 **逐张量解剖 LLM 检查点的交互式可视化画布**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alesha-pro/atlas 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 73 --> 81
-    line [75, 74, 75, 76, 77, 79, 80]
+    title "alesha-pro/atlas 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 73 --> 83
+    line [75, 74, 75, 76, 77, 79, 80, 82]
 ```
 
-2026-10-27 75 → 2026-11-29 80（+5）
+2026-10-28 75 → 2026-11-30 82（+7）
 
 
 ---

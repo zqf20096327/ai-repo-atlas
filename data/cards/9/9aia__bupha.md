@@ -1,6 +1,6 @@
 # 9aia/bupha
 
-⭐ 3 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/9aia/bupha) · [官网](https://9aia.com/bupha) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 agent 仓库提供 push-to-verdict CI 流水线的 tamias 集成组件**
 
@@ -11,7 +11,7 @@ bupha 不是独立产品，而是 tamias 的 CI 集成（type: bupha），以 ta
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

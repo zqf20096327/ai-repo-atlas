@@ -1,6 +1,6 @@
 # xiaonancs/openclaw-study
 
-⭐ 23 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/openclaw-study) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/openclaw-study) · 个人维护 · 中文 README
 
 **OpenClaw 源码深度研究：27 章技术分析与生态调研文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaonancs/openclaw-study 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 22, 23, 23]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 22, 23, 24]
 ```
 
-2026-10-27 22 → 2026-11-29 23（+1）
+2026-10-28 22 → 2026-11-30 24（+2）
 
 
 ---

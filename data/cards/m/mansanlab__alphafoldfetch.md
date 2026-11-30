@@ -45,12 +45,12 @@ Python 命令行工具 affetch，从 UniProt 登录号、含登录号的字符�
 ```mermaid
 xychart-beta
     title "mansanlab/alphafoldfetch 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-27 12 → 2026-11-29 12（+0）
+2026-10-28 12 → 2026-11-30 12（+0）
 
 
 ---

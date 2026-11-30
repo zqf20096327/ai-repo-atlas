@@ -1,6 +1,6 @@
 # stuttlepress/ComfyUI-Wan-VACE-Video-Joiner
 
-⭐ 110 · MIT · 推送 2026-04-11 · [GitHub](https://github.com/stuttlepress/ComfyUI-Wan-VACE-Video-Joiner) · 个人维护
+⭐ 109 · MIT · 推送 2026-04-11 · [GitHub](https://github.com/stuttlepress/ComfyUI-Wan-VACE-Video-Joiner) · 个人维护
 
 **用 Wan VACE 生成转场帧、自动拼接视频片段的 ComfyUI 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stuttlepress/ComfyUI-Wan-VACE-Video-Joiner 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-30"]
     y-axis "stars" 106 --> 111
-    line [109, 107, 109, 110, 110]
+    line [109, 107, 109, 110, 109]
 ```
 
-2026-10-27 109 → 2026-11-29 110（+1）
+2026-10-28 109 → 2026-11-30 109（+0）
 
 
 ---

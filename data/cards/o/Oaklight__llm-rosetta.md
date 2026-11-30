@@ -1,6 +1,6 @@
 # Oaklight/llm-rosetta
 
-⭐ 101 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护 · 中文 README
+⭐ 102 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护 · 中文 README
 
 **LLM API 格式双向转换库与自托管网关：OpenAI/Anthropic/Google 格式互通**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Oaklight/llm-rosetta 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-11-29"]
+    title "Oaklight/llm-rosetta 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 91 --> 104
-    line [94, 95, 94, 92, 95, 97, 99, 100, 103, 102, 101]
+    line [94, 95, 94, 92, 95, 97, 99, 100, 103, 102, 101, 102]
 ```
 
-2026-10-27 94 → 2026-11-29 101（+7）
+2026-10-28 94 → 2026-11-30 102（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # amarisaster/Haven
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/amarisaster/Haven) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/amarisaster/Haven) · 个人维护
 
 **自托管的 AI 陪伴聊天应用：自带 API key，部署在 Cloudflare 上**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "amarisaster/Haven 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-10-27 13 → 2026-11-29 14（+1）
+2026-10-28 13 → 2026-11-30 14（+1）
 
 
 ---

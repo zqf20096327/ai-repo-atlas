@@ -46,12 +46,12 @@ README 以文章形式介绍 AI 口语陪练产品 LingChat：提供 24/7 对话
 ```mermaid
 xychart-beta
     title "photolensfocus/Llm-language-learning 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-27 24 → 2026-11-29 24（+0）
+2026-10-28 24 → 2026-11-30 24（+0）
 
 
 ---

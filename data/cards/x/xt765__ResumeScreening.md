@@ -1,6 +1,6 @@
 # xt765/ResumeScreening
 
-⭐ 20 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/xt765/ResumeScreening) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/xt765/ResumeScreening) · 个人维护 · 中文 README
 
 **面向 HR 的简历智能筛选系统，LLM 解析+筛选+RAG 问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xt765/ResumeScreening 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 19, 20, 20]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 19, 20, 21]
 ```
 
-2026-10-27 19 → 2026-11-29 20（+1）
+2026-10-28 19 → 2026-11-30 21（+2）
 
 
 ---

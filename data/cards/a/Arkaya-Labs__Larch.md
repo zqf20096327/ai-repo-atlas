@@ -1,6 +1,6 @@
 # Arkaya-Labs/Larch
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Arkaya-Labs/Larch) · [官网](www.larch-engine.com/) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Arkaya-Labs/Larch) · [官网](www.larch-engine.com/) · 组织维护
 
 **本地 GPU 上的多并发 LLM 推理引擎，带桌面应用与 OpenAI 兼容 API**
 
@@ -41,6 +41,18 @@
 > L4: Larch runs GGUF language models on your own computer. It serves many chats from one graphics card,
 > L5: reads long documents and answers with quotes it has checked, and comes with a desktop app and an
 > L6: agent. The model runs on your machine. Larch only goes online when you download a model or use a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Arkaya-Labs/Larch 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

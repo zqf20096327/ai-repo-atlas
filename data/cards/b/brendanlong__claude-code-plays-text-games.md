@@ -1,6 +1,6 @@
 # brendanlong/claude-code-plays-text-games
 
-⭐ 16 · JavaScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/brendanlong/claude-code-plays-text-games) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/brendanlong/claude-code-plays-text-games) · 个人维护
 
 **让 Claude 通过 tmux 游玩终端文字游戏的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brendanlong/claude-code-plays-text-games 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-27 16 → 2026-11-29 16（+0）
+2026-10-28 16 → 2026-11-30 17（+1）
 
 
 ---

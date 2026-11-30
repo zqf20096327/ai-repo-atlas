@@ -1,6 +1,6 @@
 # benmaster82/Pith_OS
 
-⭐ 7 · Assembly · MIT · 推送 2026-11-27 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
+⭐ 8 · Assembly · MIT · 推送 2026-11-27 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
 
 **在 Linux 与裸机 x86-64 汇编上运行 LiquidAI LFM 模型的推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "benmaster82/Pith_OS 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 8
-    line [3, 7]
+    title "benmaster82/Pith_OS 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 9
+    line [3, 7, 8]
 ```
 
-2026-11-28 3 → 2026-11-29 7（+4）
+2026-11-28 3 → 2026-11-30 8（+5）
 
 
 ---

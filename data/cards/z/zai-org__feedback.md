@@ -1,6 +1,6 @@
 # zai-org/feedback
 
-⭐ 41 · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/zai-org/feedback) · 组织维护 · 中文 README
+⭐ 42 · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/zai-org/feedback) · 组织维护 · 中文 README
 
 **ZCode 官方用户反馈收集仓库，处理状态全程公开**
 
@@ -45,12 +45,12 @@ Z.ai 官方维护的 ZCode 反馈中心：通过 GitHub Issues 与 Discussions �
 ```mermaid
 xychart-beta
     title "zai-org/feedback 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-11-30"]
     y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 41, 41]
+    line [39, 40, 41, 42, 41, 42]
 ```
 
-2026-10-27 39 → 2026-11-29 41（+2）
+2026-10-28 39 → 2026-11-30 42（+3）
 
 
 ---

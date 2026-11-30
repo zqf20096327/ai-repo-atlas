@@ -44,13 +44,13 @@ Rust 编写的 CLI 工具，面向使用 Codex CLI、Claude Code、OpenCode 和 
 
 ```mermaid
 xychart-beta
-    title "vinzify/Agent-Session-Hub 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-29"]
+    title "vinzify/Agent-Session-Hub 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-08 11 → 2026-11-29 12（+1）
+2026-11-08 11 → 2026-11-30 12（+1）
 
 
 ---

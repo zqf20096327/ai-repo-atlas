@@ -1,6 +1,6 @@
 # zhaoweiyu-github/ChromBERT
 
-⭐ 23 · Python · 推送 2026-03-24 · [GitHub](https://github.com/zhaoweiyu-github/ChromBERT) · [官网](https://chrombert.readthedocs.io/) · 组织维护
+⭐ 24 · Python · 推送 2026-03-24 · [GitHub](https://github.com/zhaoweiyu-github/ChromBERT) · [官网](https://chrombert.readthedocs.io/) · 组织维护
 
 **面向转录调控网络解读的基因组预训练基础模型**
 
@@ -45,12 +45,12 @@ ChromBERT 是一个在约一千个转录调控因子的全基因组共关联数�
 ```mermaid
 xychart-beta
     title "zhaoweiyu-github/ChromBERT 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-10-27 22 → 2026-11-29 23（+1）
+2026-10-28 22 → 2026-11-30 24（+2）
 
 
 ---

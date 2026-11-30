@@ -1,6 +1,6 @@
 # datamllab/LoopTitan
 
-⭐ 103 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/datamllab/LoopTitan) · [官网](https://datamllab.github.io/LoopTitan/) · 组织维护
+⭐ 121 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/datamllab/LoopTitan) · [官网](https://datamllab.github.io/LoopTitan/) · 组织维护
 
 **面向研究者的循环 MoE 语言模型开源 PyTorch 基础设施**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "datamllab/LoopTitan 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 29 --> 109
-    line [35, 76, 103]
+    title "datamllab/LoopTitan 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 27 --> 129
+    line [35, 76, 103, 121]
 ```
 
-2026-11-27 35 → 2026-11-29 103（+68）
+2026-11-27 35 → 2026-11-30 121（+86）
 
 
 ---

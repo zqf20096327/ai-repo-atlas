@@ -1,6 +1,6 @@
 # AQ-Labs/cybergraph
 
-⭐ 25 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/AQ-Labs/cybergraph) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/AQ-Labs/cybergraph) · 组织维护
 
 **离线安全验证器：为代码变更出具带证据的 ACCEPT/REVIEW 裁决**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AQ-Labs/cybergraph 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-29"]
+    title "AQ-Labs/cybergraph 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-29", "2026-11-30"]
     y-axis "stars" 24 --> 28
-    line [27, 26, 25]
+    line [27, 26, 25, 26]
 ```
 
-2026-10-27 27 → 2026-11-29 25（-2）
+2026-10-28 27 → 2026-11-30 26（-1）
 
 
 ---

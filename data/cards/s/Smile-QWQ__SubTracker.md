@@ -1,6 +1,6 @@
 # Smile-QWQ/SubTracker
 
-⭐ 138 · TypeScript · GPL-3.0 · 推送 2026-10-04 · [GitHub](https://github.com/Smile-QWQ/SubTracker) · 个人维护 · 中文 README
+⭐ 139 · TypeScript · GPL-3.0 · 推送 2026-10-04 · [GitHub](https://github.com/Smile-QWQ/SubTracker) · 个人维护 · 中文 README
 
 **自托管订阅管理器：订阅、提醒、预算统计与 AI 辅助录入**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Smile-QWQ/SubTracker 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "Smile-QWQ/SubTracker 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 134 --> 140
-    line [137, 135, 139, 138]
+    line [137, 135, 139, 138, 139]
 ```
 
-2026-10-27 137 → 2026-11-29 138（+1）
+2026-10-28 137 → 2026-11-30 139（+2）
 
 
 ---

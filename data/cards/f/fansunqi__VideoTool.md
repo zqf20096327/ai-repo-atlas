@@ -1,6 +1,6 @@
 # fansunqi/VideoTool
 
-⭐ 23 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/fansunqi/VideoTool) · [官网](https://arxiv.org/abs/2512.10359) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/fansunqi/VideoTool) · [官网](https://arxiv.org/abs/2512.10359) · 个人维护
 
 **NeurIPS'25 论文官方实现：工具增强的视频问答时空推理框架**
 
@@ -45,12 +45,12 @@ NeurIPS 2025 论文 Tool-Augmented Spatiotemporal Reasoning 的官方代码库�
 ```mermaid
 xychart-beta
     title "fansunqi/VideoTool 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 22 --> 27
+    line [23, 26]
 ```
 
-2026-10-27 23 → 2026-11-29 23（+0）
+2026-10-28 23 → 2026-11-30 26（+3）
 
 
 ---

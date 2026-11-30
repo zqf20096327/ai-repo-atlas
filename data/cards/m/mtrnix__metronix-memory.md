@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mtrnix/metronix-memory 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-29"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    title "mtrnix/metronix-memory 星数(近 2 点)"
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 106 --> 108
+    line [107, 107]
 ```
 
-2026-10-27 106 → 2026-11-29 107（+1）
+2026-10-28 107 → 2026-11-30 107（+0）
 
 
 ---

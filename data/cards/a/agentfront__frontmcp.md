@@ -1,6 +1,6 @@
 # agentfront/frontmcp
 
-⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
+⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
 
 **给开发者的 TypeScript MCP 服务器构建框架**
 
@@ -45,12 +45,12 @@ FrontMCP 是一个用 TypeScript 构建 MCP 服务器的框架：开发者以类
 ```mermaid
 xychart-beta
     title "agentfront/frontmcp 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-27", "2026-11-30"]
     y-axis "stars" 147 --> 155
     line [148, 151, 152, 153, 154, 154]
 ```
 
-2026-10-27 148 → 2026-11-29 154（+6）
+2026-10-28 148 → 2026-11-30 154（+6）
 
 
 ---

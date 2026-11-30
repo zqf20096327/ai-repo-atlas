@@ -1,6 +1,6 @@
 # FuseShield51/ai--manus
 
-⭐ 114 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/FuseShield51/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/FuseShield51/ai--manus) · 个人维护
 
 **自主 AI Agent 系统：代用户执行代码与控制浏览器完成任务**
 
@@ -44,12 +44,12 @@ Manus 是面向家庭、学习与轻量办公场景的自主 AI Agent：用户�
 ```mermaid
 xychart-beta
     title "FuseShield51/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 41 --> 199
-    line [54, 186, 114, 114]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 12 --> 201
+    line [54, 186, 114, 27]
 ```
 
-2026-11-13 54 → 2026-11-29 114（+60）
+2026-11-13 54 → 2026-11-30 27（-27）
 
 
 ---

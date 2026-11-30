@@ -1,6 +1,6 @@
 # sipeed/MaixCDK
 
-⭐ 144 · C · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/sipeed/MaixCDK) · [官网](https://wiki.sipeed.com/maixcdk/) · 组织维护 · 中文 README
+⭐ 143 · C · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/sipeed/MaixCDK) · [官网](https://wiki.sipeed.com/maixcdk/) · 组织维护 · 中文 README
 
 **嵌入式 C/C++ 开发套件：在 Maix 板上快速构建 AI 视觉/听觉应用**
 
@@ -46,12 +46,12 @@ Sipeed 维护的 C/C++ 开发套件，MaixPy 的 C/C++ 版本，面向在 Sipeed
 ```mermaid
 xychart-beta
     title "sipeed/MaixCDK 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-14", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-14", "2026-11-30"]
     y-axis "stars" 142 --> 145
-    line [143, 144, 144]
+    line [143, 144, 143]
 ```
 
-2026-10-27 143 → 2026-11-29 144（+1）
+2026-10-28 143 → 2026-11-30 143（+0）
 
 
 ---

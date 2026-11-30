@@ -40,6 +40,18 @@
 > L5: 2026 年 11 月 26 日，最新网络安全周报（ThreatsDay）发出紧急预警：云端与开发者生态正遭遇新一轮多向量攻击，包括 **LLMjacking（专门窃取云端与大模型 API 凭证进行高并发算力劫持盗刷）** 以及超过
 > L28: ### 🧭 CoreGold 极简开卡与绑定教程（一看就会）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-llmjacking-malicious-extensions-anti-fraud-guide 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-11-29 16 → 2026-11-30 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `f9a54a70ec9e` · [字段定义](../../DATASET.md)*

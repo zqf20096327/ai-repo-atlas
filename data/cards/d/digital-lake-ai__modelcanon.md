@@ -1,6 +1,6 @@
 # digital-lake-ai/modelcanon
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/digital-lake-ai/modelcanon) · [官网](https://github.com/digital-lake-ai/modelcanon#readme) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/digital-lake-ai/modelcanon) · [官网](https://github.com/digital-lake-ai/modelcanon#readme) · 组织维护
 
 **给编码 agent 提供模型生命周期/弃用追踪的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 > L3:  Deterministic AI Model Lifecycle, Deprecation &amp; Live API Specification Engine for Coding Agents
 > L29: AI coding agents and automated pipelines routinely fail due to **model lifecycle drift**: LLM training cutoffs caus
 > L31: **ModelCanon provides a deterministic, citation-backed source of truth via the Model Context Protocol (MCP).** It i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "digital-lake-ai/modelcanon 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PRITHIVSAKTHIUR/idol-imagine-fast
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/PRITHIVSAKTHIUR/idol-imagine-fast) · [官网](https://huggingface.co/spaces/prithivMLmods/idol-imagine-fast) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/PRITHIVSAKTHIUR/idol-imagine-fast) · [官网](https://huggingface.co/spaces/prithivMLmods/idol-imagine-fast) · 个人维护
 
 **从文本或单图生成高密度 3D 高斯泼溅的 Gradio 工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PRITHIVSAKTHIUR/idol-imagine-fast 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-13 3 → 2026-11-29 4（+1）
+2026-11-13 3 → 2026-11-30 5（+2）
 
 
 ---

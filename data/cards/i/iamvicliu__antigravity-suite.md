@@ -1,6 +1,6 @@
 # iamvicliu/antigravity-suite
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/iamvicliu/antigravity-suite) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/iamvicliu/antigravity-suite) · 个人维护 · 中文 README
 
 **Google Antigravity macOS 桌面端免改包增强与手机遥控套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamvicliu/antigravity-suite 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 3 --> 17
-    line [4, 6, 9, 12, 14, 16]
+    title "iamvicliu/antigravity-suite 星数(近 7 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 18
+    line [4, 6, 9, 12, 14, 16, 17]
 ```
 
-2026-11-16 4 → 2026-11-29 16（+12）
+2026-11-16 4 → 2026-11-30 17（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # baal-org/baal
 
-⭐ 939 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/baal-org/baal) · [官网](https://baal.readthedocs.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给研究与工业界的贝叶斯主动学习 PyTorch 库**
 
@@ -11,7 +11,7 @@ Python 主动学习库，面向科研与工业场景。支持 Monte-Carlo Dropou
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

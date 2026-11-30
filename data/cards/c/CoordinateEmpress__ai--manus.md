@@ -1,6 +1,6 @@
 # CoordinateEmpress/ai--manus
 
-⭐ 169 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/CoordinateEmpress/ai--manus) · 个人维护
+⭐ 41 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/CoordinateEmpress/ai--manus) · 个人维护
 
 **自主运行代码与控制浏览器的通用 AI Agent 助手**
 
@@ -45,12 +45,12 @@ Manus 是面向个人用户的自主 AI Agent：接收自然语言指令后代�
 ```mermaid
 xychart-beta
     title "CoordinateEmpress/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 63 --> 296
-    line [82, 277, 169, 169]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 18 --> 300
+    line [82, 277, 169, 41]
 ```
 
-2026-11-13 82 → 2026-11-29 169（+87）
+2026-11-13 82 → 2026-11-30 41（-41）
 
 
 ---

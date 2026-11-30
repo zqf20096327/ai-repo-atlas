@@ -1,6 +1,6 @@
 # jeremylongshore/excel-analyst-pro-skill-md
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/jeremylongshore/excel-analyst-pro-skill-md) · [官网](https://claudecodeplugins.io) · 组织维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/jeremylongshore/excel-analyst-pro-skill-md) · [官网](https://claudecodeplugins.io) · 组织维护
 
 **给 Claude Code 的金融建模技能包：自然语言生成 DCF/LBO/方差分析 Excel**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jeremylongshore/excel-analyst-pro-skill-md 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 58 --> 66
-    line [59, 60, 61, 63, 64, 65, 65]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 58 --> 67
+    line [59, 60, 61, 63, 64, 65, 66]
 ```
 
-2026-10-27 59 → 2026-11-29 65（+6）
+2026-10-28 59 → 2026-11-30 66（+7）
 
 
 ---

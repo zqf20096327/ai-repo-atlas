@@ -1,6 +1,6 @@
 # ZicongCheung/CodeNexus
 
-⭐ 3 · Go · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ZicongCheung/CodeNexus) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 WorkBuddy/CodeBuddy 与 Trae CN 账号池聚合成 OpenAI 兼容 API 的本机网关**
 
@@ -11,7 +11,7 @@ Go 编写的单二进制本地网关：将个人 WorkBuddy/CodeBuddy 与 Trae CN
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

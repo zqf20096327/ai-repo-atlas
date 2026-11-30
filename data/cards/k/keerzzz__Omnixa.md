@@ -1,6 +1,6 @@
 # keerzzz/Omnixa
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/keerzzz/Omnixa) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/keerzzz/Omnixa) · 个人维护 · 中文 README
 
 **面向开发者的开源多智能体 AI 编码与工作流工作台**
 
@@ -40,6 +40,18 @@ Omnixa 是一个本地优先的多智能体 AI 工作台，覆盖编码、结构
 > L6:  An open-source multi-agent AI workbench for coding, structured workflows, and custom agent orchestration across Des
 > L36:  - Native **Desktop App** (Electron for macOS Apple Silicon & Intel, Windows x64 & ARM64, Linux AppImage / `.deb` /
 > L40:  - Connect **Anthropic, OpenAI, Google Gemini, DeepSeek, OpenRouter, Ollama**, or any OpenAI-compatible provider wi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "keerzzz/Omnixa 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-11-29 14 → 2026-11-30 14（+0）
 
 
 ---

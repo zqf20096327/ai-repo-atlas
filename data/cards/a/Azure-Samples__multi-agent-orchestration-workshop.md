@@ -1,6 +1,6 @@
 # Azure-Samples/multi-agent-orchestration-workshop
 
-⭐ 18 · Shell · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) · [官网](https://aka.ms/agentframework/workshop/multiagent) · 组织维护 · 中文 README
+⭐ 19 · Shell · MIT · 推送 2026-07-22 · [GitHub](https://github.com/Azure-Samples/multi-agent-orchestration-workshop) · [官网](https://aka.ms/agentframework/workshop/multiagent) · 组织维护 · 中文 README
 
 **.NET 多智能体编排模式的实操工作坊教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/multi-agent-orchestration-workshop 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-10-27 16 → 2026-11-29 18（+2）
+2026-10-28 16 → 2026-11-30 19（+3）
 
 
 ---

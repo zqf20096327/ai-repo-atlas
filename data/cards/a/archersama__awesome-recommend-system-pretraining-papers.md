@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "archersama/awesome-recommend-system-pretraining-papers 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 352 --> 354
     line [353, 353]
 ```
 
-2026-10-27 353 → 2026-11-29 353（+0）
+2026-10-28 353 → 2026-11-30 353（+0）
 
 
 ---

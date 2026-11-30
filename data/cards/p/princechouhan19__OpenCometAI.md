@@ -41,6 +41,18 @@ Chrome MV3 扩展形式的自主浏览器 agent，从任务描述驱动浏览器
 > L35: It runs with three interchangeable backends: a local multimodal model, any
 > L41: - **Requirements:** Chrome 116+ (WebGPU recommended), Node 20+ for development
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "princechouhan19/OpenCometAI 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-11-29 35 → 2026-11-30 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `22af076e8b83` · [字段定义](../../DATASET.md)*

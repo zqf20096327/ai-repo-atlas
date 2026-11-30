@@ -1,6 +1,6 @@
 # Vvkmnn/awesome-ai-eval
 
-⭐ 128 · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/Vvkmnn/awesome-ai-eval) · 个人维护
+⭐ 129 · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/Vvkmnn/awesome-ai-eval) · 个人维护
 
 **面向工程师的 LLM/RAG/Agent 评测基准与平台策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vvkmnn/awesome-ai-eval 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 123 --> 129
-    line [124, 126, 127, 124, 127, 128, 128]
+    title "Vvkmnn/awesome-ai-eval 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 123 --> 130
+    line [126, 127, 124, 127, 128, 129]
 ```
 
-2026-10-27 124 → 2026-11-29 128（+4）
+2026-10-28 126 → 2026-11-30 129（+3）
 
 
 ---

@@ -41,6 +41,18 @@
 > L44: ### Let agents run commands that need secrets
 > L98: Bypass Web is a KeePass password manager in a single HTML file that can be downloaded locally and opened in any mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yaroshevych/bypass 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-11-29 24 → 2026-11-30 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9846ac186624` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ytjz2005-ctrl/AsiaPilot_ws
 
-⭐ 18 · Python · 推送 2026-05-12 · [GitHub](https://github.com/ytjz2005-ctrl/AsiaPilot_ws) · 个人维护
+⭐ 19 · Python · 推送 2026-05-12 · [GitHub](https://github.com/ytjz2005-ctrl/AsiaPilot_ws) · 个人维护
 
 **可微分物理无人机避障框架：MAVROS 桥接神经网络规划器与 PX4**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ytjz2005-ctrl/AsiaPilot_ws 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 14 --> 19
-    line [16, 15, 18, 18]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 14 --> 20
+    line [16, 15, 18, 19]
 ```
 
-2026-10-27 16 → 2026-11-29 18（+2）
+2026-10-28 16 → 2026-11-30 19（+3）
 
 
 ---

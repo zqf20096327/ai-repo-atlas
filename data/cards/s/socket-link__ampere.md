@@ -1,6 +1,6 @@
 # socket-link/ampere
 
-⭐ 40 · Kotlin · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/socket-link/ampere) · 组织维护
+⭐ 40 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/socket-link/ampere) · 组织维护
 
 **Kotlin 多平台 AI agent 框架：每个决策发出可查询事件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "socket-link/ampere 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-10-27 40 → 2026-11-29 40（+0）
+2026-10-28 40 → 2026-11-30 40（+0）
 
 
 ---

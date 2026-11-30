@@ -1,6 +1,6 @@
 # robbinpanda/TeacherDB
 
-⭐ 22 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/robbinpanda/TeacherDB) · [官网](https://teacherdb.cn) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/robbinpanda/TeacherDB) · [官网](https://teacherdb.cn) · 个人维护 · 中文 README
 
 **给中小学教师的本地优先 AI 题库与智能组卷工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "robbinpanda/TeacherDB 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-27", "2026-11-30"]
+    y-axis "stars" 21 --> 26
+    line [22, 25]
 ```
 
-2026-11-27 22 → 2026-11-29 22（+0）
+2026-11-27 22 → 2026-11-30 25（+3）
 
 
 ---

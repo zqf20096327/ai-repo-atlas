@@ -1,6 +1,6 @@
 # automataIA/graphrag-rs
 
-⭐ 540 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/automataIA/graphrag-rs) · [官网](https://automataia.github.io/graphrag-rs/) · 个人维护
+⭐ 542 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/automataIA/graphrag-rs) · [官网](https://automataia.github.io/graphrag-rs/) · 个人维护
 
 **给开发者的 Rust 版 GraphRAG 库：文档建知识图谱并做自然语言检索**
 
@@ -45,12 +45,12 @@ GraphRAG-rs 是 Rust 编写的库与命令行工具，将 UTF-8 文本转为可�
 ```mermaid
 xychart-beta
     title "automataIA/graphrag-rs 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 533 --> 542
-    line [535, 534, 537, 539, 540, 541, 540, 540]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 533 --> 543
+    line [535, 534, 537, 539, 540, 541, 540, 542]
 ```
 
-2026-10-27 535 → 2026-11-29 540（+5）
+2026-10-28 535 → 2026-11-30 542（+7）
 
 
 ---

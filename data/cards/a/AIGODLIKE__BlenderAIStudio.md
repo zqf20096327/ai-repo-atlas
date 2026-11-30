@@ -1,6 +1,6 @@
 # AIGODLIKE/BlenderAIStudio
 
-⭐ 146 · Python · GPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/AIGODLIKE/BlenderAIStudio) · 组织维护
+⭐ 148 · Python · GPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/AIGODLIKE/BlenderAIStudio) · 组织维护
 
 **Blender 插件：调用 AI 模型将 3D 场景渲染图生成海报/概念图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AIGODLIKE/BlenderAIStudio 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 141 --> 147
-    line [142, 143, 144, 145, 146, 146]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 141 --> 149
+    line [142, 143, 144, 145, 146, 148]
 ```
 
-2026-10-27 142 → 2026-11-29 146（+4）
+2026-10-28 142 → 2026-11-30 148（+6）
 
 
 ---

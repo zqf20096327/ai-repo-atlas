@@ -1,6 +1,6 @@
 # architectds/collabosm
 
-⭐ 105 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/architectds/collabosm) · 个人维护 · 中文 README
+⭐ 106 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/architectds/collabosm) · 个人维护 · 中文 README
 
 **租用自己 Colab 账号 GPU 运行 Qwen3.8 的本地聊天与 API 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "architectds/collabosm 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-28", "2026-11-29"]
+    title "architectds/collabosm 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 99 --> 107
-    line [102, 103, 100, 103, 104, 105, 106, 105]
+    line [102, 103, 100, 103, 104, 105, 106, 105, 106]
 ```
 
-2026-10-27 102 → 2026-11-29 105（+3）
+2026-10-28 102 → 2026-11-30 106（+4）
 
 
 ---

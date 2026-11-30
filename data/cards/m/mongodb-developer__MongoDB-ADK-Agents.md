@@ -1,6 +1,6 @@
 # mongodb-developer/MongoDB-ADK-Agents
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/mongodb-developer/MongoDB-ADK-Agents) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/mongodb-developer/MongoDB-ADK-Agents) · 组织维护
 
 **用 Google ADK 和 MongoDB 向量搜索搭建的 AI 购物 agent 示例**
 
@@ -45,12 +45,12 @@ MongoDB 官方开发者组织发布的示例项目：基于 Google ADK 构建食
 ```mermaid
 xychart-beta
     title "mongodb-developer/MongoDB-ADK-Agents 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30"]
     y-axis "stars" 46 --> 50
     line [47, 48, 47, 48, 49, 49]
 ```
 
-2026-10-27 47 → 2026-11-29 49（+2）
+2026-10-28 47 → 2026-11-30 49（+2）
 
 
 ---

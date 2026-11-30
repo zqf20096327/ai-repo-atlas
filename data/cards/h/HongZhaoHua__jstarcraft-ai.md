@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HongZhaoHua/jstarcraft-ai 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    title "HongZhaoHua/jstarcraft-ai 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 231 --> 234
-    line [233, 232]
+    line [233, 232, 232]
 ```
 
-2026-11-27 233 → 2026-11-29 232（-1）
+2026-11-27 233 → 2026-11-30 232（-1）
 
 
 ---

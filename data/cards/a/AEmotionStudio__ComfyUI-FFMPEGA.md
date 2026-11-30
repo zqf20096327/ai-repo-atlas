@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEmotionStudio/ComfyUI-FFMPEGA 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-29"]
+    title "AEmotionStudio/ComfyUI-FFMPEGA 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-29", "2026-11-30"]
     y-axis "stars" 17 --> 20
-    line [19, 18, 19]
+    line [19, 18, 19, 19]
 ```
 
-2026-10-27 19 → 2026-11-29 19（+0）
+2026-10-28 19 → 2026-11-30 19（+0）
 
 
 ---

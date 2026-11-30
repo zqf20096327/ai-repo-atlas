@@ -1,6 +1,6 @@
 # VersusControl/devops-vn-blog
 
-⭐ 81 · HCL · 推送 2026-11-28 · [GitHub](https://github.com/VersusControl/devops-vn-blog) · [官网](https://devopsvn.tech) · 组织维护
+⭐ 81 · HCL · 推送 2026-11-29 · [GitHub](https://github.com/VersusControl/devops-vn-blog) · [官网](https://devopsvn.tech) · 组织维护
 
 **分享 DevOps 与云计算知识的博客网站（Jekyll）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VersusControl/devops-vn-blog 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
     y-axis "stars" 65 --> 82
     line [72, 73, 74, 66, 74, 75, 79, 81, 81]
 ```
 
-2026-10-27 72 → 2026-11-29 81（+9）
+2026-10-28 72 → 2026-11-30 81（+9）
 
 
 ---

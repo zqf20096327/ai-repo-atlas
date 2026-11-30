@@ -1,6 +1,6 @@
 # afsharid/turkactuary-mcp
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/afsharid/turkactuary-mcp) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/afsharid/turkactuary-mcp) · 个人维护
 
 **面向土耳其保险/精算从业者的 MCP 服务器：法规检索与精算计算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "afsharid/turkactuary-mcp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 3（+0）
 
 
 ---

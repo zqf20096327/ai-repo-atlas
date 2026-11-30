@@ -1,6 +1,6 @@
 # moudrkat/brainscope
 
-⭐ 56 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/moudrkat/brainscope) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/moudrkat/brainscope) · 个人维护
 
 **OpenAI 兼容推理服务器：实时观测与操控 HF 模型内部激活**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "moudrkat/brainscope 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 53 --> 58
+    line [54, 55, 56, 57]
 ```
 
-2026-10-27 54 → 2026-11-29 56（+2）
+2026-10-28 54 → 2026-11-30 57（+3）
 
 
 ---

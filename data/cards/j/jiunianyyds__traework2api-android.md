@@ -1,6 +1,6 @@
 # jiunianyyds/traework2api-android
 
-⭐ 17 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jiunianyyds/traework2api-android) · 个人维护 · 中文 README
+⭐ 19 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jiunianyyds/traework2api-android) · 个人维护 · 中文 README
 
 **Android 本地 API 网关：把 Trae 账号额度转为 OpenAI 兼容 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jiunianyyds/traework2api-android 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 8 --> 18
-    line [11, 12, 13, 9, 13, 14, 15, 16, 17]
+    title "jiunianyyds/traework2api-android 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 8 --> 20
+    line [11, 12, 13, 9, 13, 14, 15, 16, 17, 19]
 ```
 
-2026-10-27 11 → 2026-11-29 17（+6）
+2026-10-28 11 → 2026-11-30 19（+8）
 
 
 ---

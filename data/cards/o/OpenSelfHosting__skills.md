@@ -1,6 +1,6 @@
 # OpenSelfHosting/skills
 
-⭐ 4 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/OpenSelfHosting/skills) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/OpenSelfHosting/skills) · 组织维护
 
 **面向 AI 编码代理的可复用 Agent Skills 集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenSelfHosting/skills 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-02", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-02 3 → 2026-11-29 4（+1）
+2026-11-02 3 → 2026-11-30 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # spring-ai-alibaba/website
 
-⭐ 70 · CSS · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/spring-ai-alibaba/website) · [官网](https://java2ai.com) · 组织维护 · 中文 README
+⭐ 70 · CSS · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/spring-ai-alibaba/website) · [官网](https://java2ai.com) · 组织维护 · 中文 README
 
 **Spring AI Alibaba 官方文档网站的源码**
 
@@ -44,12 +44,12 @@ Spring AI Alibaba 项目的官方文档站点源码，基于 Docusaurus 构建�
 ```mermaid
 xychart-beta
     title "spring-ai-alibaba/website 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-16", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-16", "2026-11-30"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-10-27 69 → 2026-11-29 70（+1）
+2026-10-28 69 → 2026-11-30 70（+1）
 
 
 ---

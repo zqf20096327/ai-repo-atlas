@@ -1,6 +1,6 @@
 # Students-of-Local/hildegard
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Students-of-Local/hildegard) · [官网](https://dbaney.com/hildegard/) · 组织维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Students-of-Local/hildegard) · [官网](https://dbaney.com/hildegard/) · 组织维护
 
 **自有 GPU 上的本地 AI 创作工作室：视频、语音、角色、3D**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Students-of-Local/hildegard 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
+    title "Students-of-Local/hildegard 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-11-29 5（+2）
+2026-11-26 3 → 2026-11-30 5（+2）
 
 
 ---

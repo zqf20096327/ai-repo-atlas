@@ -1,6 +1,6 @@
 # HediFKIH/ThermoVisSR
 
-⭐ 11 · Python · CC0-1.0 · 推送 2025-12-03 · [GitHub](https://github.com/HediFKIH/ThermoVisSR) · [官网](https://hedifkih.github.io/ThermoVisSR/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研者的可见光/热红外无人机图像双流超分辨率模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

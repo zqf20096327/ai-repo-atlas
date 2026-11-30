@@ -45,13 +45,13 @@ VUDA 是一个基于 Playwright 的 Model Context Protocol (MCP) 服务器，通
 
 ```mermaid
 xychart-beta
-    title "samihalawa/visual-ui-debug-agent-mcp 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    title "samihalawa/visual-ui-debug-agent-mcp 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
     y-axis "stars" 82 --> 86
-    line [83, 84, 83, 84, 85, 85]
+    line [84, 83, 84, 85, 85]
 ```
 
-2026-10-27 83 → 2026-11-29 85（+2）
+2026-10-28 84 → 2026-11-30 85（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # 111aligiant/toc-memex
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/111aligiant/toc-memex) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/111aligiant/toc-memex) · 个人维护 · 中文 README
 
 **把本地文档汇编成可供 Agent 经 MCP 检索的图书馆藏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "111aligiant/toc-memex 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 3（+0）
 
 
 ---

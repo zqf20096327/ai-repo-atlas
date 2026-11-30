@@ -1,6 +1,6 @@
 # apache/flink-agents
 
-⭐ 496 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/apache/flink-agents) · [官网](https://nightlies.apache.org/flink/flink-agents-docs-main/) · 组织维护
+⭐ 497 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/apache/flink-agents) · [官网](https://nightlies.apache.org/flink/flink-agents-docs-main/) · 组织维护
 
 **基于 Apache Flink 的 Agentic AI 框架，供分布式场景构建多 agent**
 
@@ -43,12 +43,12 @@ Apache 基金会孵化项目，在 Apache Flink 之上提供构建 Agentic AI �
 ```mermaid
 xychart-beta
     title "apache/flink-agents 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 474 --> 498
-    line [476, 478, 481, 482, 476, 489, 490, 491, 492, 494, 496, 496]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 474 --> 499
+    line [476, 478, 481, 482, 476, 489, 490, 491, 492, 494, 496, 497]
 ```
 
-2026-10-27 476 → 2026-11-29 496（+20）
+2026-10-28 476 → 2026-11-30 497（+21）
 
 
 ---

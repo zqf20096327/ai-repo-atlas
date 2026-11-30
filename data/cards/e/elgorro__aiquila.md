@@ -1,6 +1,6 @@
 # elgorro/aiquila
 
-⭐ 41 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
+⭐ 41 · PHP · MIT · 推送 2026-11-29 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
 
 **自托管 Nextcloud 的私有 AI 套件：MCP 服务、原生应用与一键部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elgorro/aiquila 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-15", "2026-11-30"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-10-27 39 → 2026-11-29 41（+2）
+2026-10-28 39 → 2026-11-30 41（+2）
 
 
 ---

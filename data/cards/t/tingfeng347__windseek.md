@@ -1,6 +1,6 @@
 # tingfeng347/windseek
 
-⭐ 27 · Python · 推送 2026-11-28 · [GitHub](https://github.com/tingfeng347/windseek) · 个人维护 · 中文 README
+⭐ 27 · Python · 推送 2026-11-29 · [GitHub](https://github.com/tingfeng347/windseek) · 个人维护 · 中文 README
 
 **团队与个人的多知识库 RAG 问答平台**
 
@@ -41,6 +41,18 @@
 > L5: windseek 是基于 **FastAPI + Vue 3** 的知识与问答平台，集成多知识库、混合检索 RAG、流式聊天、附件分析和可配置 MCP 服务。可以用于内部资料问答、产品知识助手和个人知识管理；知识内容可按自己的业务替
 > L20: |混合检索 RAG|Chroma 向量召回与 BM25 并行检索，RRF 融合、异步 Reranker 重排序；BM25 索引缓存与变更失效|
 > L88: |Agent|LangChain、LangGraph、LangChain MCP Adapters|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tingfeng347/windseek 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-11-29 27 → 2026-11-30 27（+0）
 
 
 ---

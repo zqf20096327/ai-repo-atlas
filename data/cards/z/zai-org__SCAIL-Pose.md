@@ -1,6 +1,6 @@
 # zai-org/SCAIL-Pose
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/zai-org/SCAIL-Pose) · 组织维护 · 中文 README
+⭐ 232 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/zai-org/SCAIL-Pose) · 组织维护 · 中文 README
 
 **SCAIL 角色动画框架的驱动视频姿态提取与渲染代码**
 
@@ -43,13 +43,13 @@ zai-org/SCAIL 系列的官方周边仓库，为主仓库提供驱动视频的前
 
 ```mermaid
 xychart-beta
-    title "zai-org/SCAIL-Pose 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29"]
+    title "zai-org/SCAIL-Pose 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29", "2026-11-30"]
     y-axis "stars" 228 --> 233
-    line [230, 231, 229, 231, 232, 231]
+    line [230, 231, 229, 231, 232, 231, 232]
 ```
 
-2026-10-27 230 → 2026-11-29 231（+1）
+2026-10-28 230 → 2026-11-30 232（+2）
 
 
 ---

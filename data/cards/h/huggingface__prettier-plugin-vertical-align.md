@@ -1,6 +1,6 @@
 # huggingface/prettier-plugin-vertical-align
 
-⭐ 17 · TypeScript · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/prettier-plugin-vertical-align) · 组织维护
+⭐ 18 · TypeScript · 推送 2026-09-24 · [GitHub](https://github.com/huggingface/prettier-plugin-vertical-align) · 组织维护
 
 **给 JS/TS 开发者：将对象属性与接口成员的冒号垂直对齐的 Prettier 插件**
 
@@ -43,12 +43,12 @@ Hugging Face 维护的 Prettier 插件，用于 JavaScript/TypeScript 代码格�
 ```mermaid
 xychart-beta
     title "huggingface/prettier-plugin-vertical-align 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 18（+1）
 
 
 ---

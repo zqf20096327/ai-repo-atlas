@@ -1,6 +1,6 @@
 # Konata9/chinese-lottery-predict-skills
 
-⭐ 36 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/Konata9/chinese-lottery-predict-skills) · 个人维护 · 中文 README
+⭐ 37 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/Konata9/chinese-lottery-predict-skills) · 个人维护 · 中文 README
 
 **给 Agent 用户的双色球/大乐透号码推荐 Skill**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Konata9/chinese-lottery-predict-skills 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 33 --> 37
-    line [35, 34, 36, 35, 36, 36]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 33 --> 38
+    line [35, 34, 36, 35, 36, 37]
 ```
 
-2026-10-27 35 → 2026-11-29 36（+1）
+2026-10-28 35 → 2026-11-30 37（+2）
 
 
 ---

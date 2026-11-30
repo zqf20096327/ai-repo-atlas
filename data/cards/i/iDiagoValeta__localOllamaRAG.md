@@ -1,6 +1,6 @@
 # iDiagoValeta/localOllamaRAG
 
-⭐ 16 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/iDiagoValeta/localOllamaRAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地多模态 RAG 应用：用自有模型对 PDF 提问并获得有据回答**
 
@@ -11,7 +11,7 @@ MonkeyGrab 是一个本地优先的多语言 RAG 系统：MinerU 解析 PDF 结�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

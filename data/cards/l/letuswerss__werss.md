@@ -1,6 +1,6 @@
 # letuswerss/werss
 
-⭐ 93 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/letuswerss/werss) · [官网](https://letuswerss.github.io/werss/) · 组织维护 · 中文 README
+⭐ 94 · TypeScript · MIT · 推送 2026-04-28 · [GitHub](https://github.com/letuswerss/werss) · [官网](https://letuswerss.github.io/werss/) · 组织维护 · 中文 README
 
 **自托管微信公众号聚合与 AI 分析系统，输出 RSS 与热点**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "letuswerss/werss 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 74 --> 94
-    line [78, 75, 81, 82, 84, 85, 88, 89, 91, 93]
+    title "letuswerss/werss 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 74 --> 95
+    line [78, 75, 81, 82, 84, 85, 88, 89, 91, 93, 94]
 ```
 
-2026-10-27 78 → 2026-11-29 93（+15）
+2026-10-28 78 → 2026-11-30 94（+16）
 
 
 ---

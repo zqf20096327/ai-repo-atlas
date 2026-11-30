@@ -1,6 +1,6 @@
 # ziuus/goroute
 
-⭐ 8 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ziuus/goroute) · [官网](https://goroute-website.vercel.app/) · 个人维护
+⭐ 9 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ziuus/goroute) · [官网](https://goroute-website.vercel.app/) · 个人维护
 
 **面向编码代理的单二进制 LLM 网关与多账户路由器**
 
@@ -46,12 +46,12 @@ Go 编写的单二进制 LLM 网关，部署在开发工具/编码代理与上�
 ```mermaid
 xychart-beta
     title "ziuus/goroute 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-30"]
     y-axis "stars" 6 --> 10
-    line [7, 8, 9, 8, 8]
+    line [7, 8, 9, 8, 9]
 ```
 
-2026-10-27 7 → 2026-11-29 8（+1）
+2026-10-28 7 → 2026-11-30 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # manuelgscom/inside-llm
 
-⭐ 124 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/inside-llm) · [官网](https://manuelgs.com/en/inside-llm/) · 个人维护
+⭐ 125 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/manuelgscom/inside-llm) · [官网](https://manuelgs.com/en/inside-llm/) · 个人维护
 
 **浏览器中逐 token 观察两个 GGUF 量化模型分歧的可视化工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "manuelgscom/inside-llm 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 82 --> 127
-    line [85, 96, 105, 107, 109, 117, 119, 120, 123, 124]
+    title "manuelgscom/inside-llm 星数(近 11 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 81 --> 129
+    line [85, 96, 105, 107, 109, 117, 119, 120, 123, 124, 125]
 ```
 
-2026-11-16 85 → 2026-11-29 124（+39）
+2026-11-16 85 → 2026-11-30 125（+40）
 
 
 ---

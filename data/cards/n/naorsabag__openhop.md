@@ -1,6 +1,6 @@
 # naorsabag/openhop
 
-⭐ 51 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/naorsabag/openhop) · [官网](https://naorsabag.github.io/openhop/) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/naorsabag/openhop) · [官网](https://naorsabag.github.io/openhop/) · 个人维护
 
 **让 AI agent 生成交互式数据流图的技能与本地渲染工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "naorsabag/openhop 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-18", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 51, 51]
+    x-axis ["2026-10-28", "2026-11-18", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 47 --> 53
+    line [48, 49, 51, 52]
 ```
 
-2026-10-27 48 → 2026-11-29 51（+3）
+2026-10-28 48 → 2026-11-30 52（+4）
 
 
 ---

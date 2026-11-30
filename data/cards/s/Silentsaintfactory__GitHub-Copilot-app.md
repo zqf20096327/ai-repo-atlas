@@ -1,6 +1,6 @@
 # Silentsaintfactory/GitHub-Copilot-app
 
-⭐ 71 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Silentsaintfactory/GitHub-Copilot-app) · 组织维护
+⭐ 21 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Silentsaintfactory/GitHub-Copilot-app) · 组织维护
 
 **管理 GitHub 仓库软件工作的 agent 桌面客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Silentsaintfactory/GitHub-Copilot-app 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 69 --> 96
-    line [94, 72, 71, 71]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 14 --> 101
+    line [94, 72, 71, 21]
 ```
 
-2026-11-14 94 → 2026-11-29 71（-23）
+2026-11-14 94 → 2026-11-30 21（-73）
 
 
 ---

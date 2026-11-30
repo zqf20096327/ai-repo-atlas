@@ -1,6 +1,6 @@
 # agentscope-ai-java/agentscope-java
 
-⭐ 51 · Java · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/agentscope-ai-java/agentscope-java) · [官网](https://java.agentscope.io/) · 组织维护 · 中文 README
+⭐ 49 · Java · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/agentscope-ai-java/agentscope-java) · [官网](https://java.agentscope.io/) · 组织维护 · 中文 README
 
 **构建分布式、生产级、长时运行 AI agent 的 Java 框架**
 
@@ -45,12 +45,12 @@ AgentScope Java 2.0 是面向企业的 agent 构建框架，提供 HarnessAgent 
 ```mermaid
 xychart-beta
     title "agentscope-ai-java/agentscope-java 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 48 --> 87
-    line [83, 84, 83, 82, 83, 53, 51, 51]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 46 --> 87
+    line [83, 84, 83, 82, 83, 53, 51, 49]
 ```
 
-2026-10-27 83 → 2026-11-29 51（-32）
+2026-10-28 83 → 2026-11-30 49（-34）
 
 
 ---

@@ -41,6 +41,18 @@ Specter 将任意网页转为受监控的结构化数据源：用户给出 URL �
 > L17: - **Code-Gen Once, Deterministic Execution**: AI is only invoked during setup or recovery. Routine scheduled checks
 > L45: 2. **Deterministic Polling**: Scheduled background workers periodically execute the compiled plan using headless Ch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pedroaugusto04/Specter 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `49dcc6f13135` · [字段定义](../../DATASET.md)*

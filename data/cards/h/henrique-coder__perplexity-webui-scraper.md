@@ -1,6 +1,6 @@
 # henrique-coder/perplexity-webui-scraper
 
-⭐ 145 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/henrique-coder/perplexity-webui-scraper) · [官网](https://perplexity-webui-scraper.readthedocs.io) · 个人维护
+⭐ 145 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/henrique-coder/perplexity-webui-scraper) · [官网](https://perplexity-webui-scraper.readthedocs.io) · 个人维护
 
 **Perplexity WebUI 的非官方 Python 客户端、CLI、MCP 服务器与 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "henrique-coder/perplexity-webui-scraper 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 136 --> 146
     line [138, 139, 140, 137, 142, 143, 144, 145, 144, 145, 145]
 ```
 
-2026-10-27 138 → 2026-11-29 145（+7）
+2026-10-28 138 → 2026-11-30 145（+7）
 
 
 ---

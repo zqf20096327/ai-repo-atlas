@@ -1,6 +1,6 @@
 # AntigmaLabs/ante
 
-⭐ 2,055 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
+⭐ 2,055 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
 **终端内自包含的编码 agent，支持本地离线模型运行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AntigmaLabs/ante 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "AntigmaLabs/ante 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2050 --> 2056
-    line [2051, 2052, 2053, 2055]
+    line [2051, 2052, 2053, 2055, 2055]
 ```
 
-2026-11-26 2,051 → 2026-11-29 2,055（+4）
+2026-11-26 2,051 → 2026-11-30 2,055（+4）
 
 
 ---

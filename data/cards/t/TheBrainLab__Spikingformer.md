@@ -1,6 +1,6 @@
 # TheBrainLab/Spikingformer
 
-⭐ 156 · Python · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/TheBrainLab/Spikingformer) · 组织维护
+⭐ 157 · Python · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/TheBrainLab/Spikingformer) · 组织维护
 
 **纯事件驱动 Transformer 脉冲神经网络模型及训练代码（AAAI 2026）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheBrainLab/Spikingformer 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 152 --> 157
-    line [154, 153, 154, 155, 156, 156]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 152 --> 158
+    line [154, 153, 154, 155, 156, 157]
 ```
 
-2026-10-27 154 → 2026-11-29 156（+2）
+2026-10-28 154 → 2026-11-30 157（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mein-Augenstern/MUYI
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Mein-Augenstern/MUYI) · [官网](https://mein-augenstern.github.io/MUYI/) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Mein-Augenstern/MUYI) · [官网](https://mein-augenstern.github.io/MUYI/) · 个人维护 · 中文 README
 
 **面向后端工程师的生产级知识库：394 篇可验证文章**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mein-Augenstern/MUYI 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 11（+0）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # EduardoRocha234/kastor-dbeaver-ai-chat
 
-⭐ 4 · Java · MIT · 推送 2026-10-14 · [GitHub](https://github.com/EduardoRocha234/kastor-dbeaver-ai-chat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DBeaver 内嵌 AI 聊天插件：用自然语言查询和管理数据库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

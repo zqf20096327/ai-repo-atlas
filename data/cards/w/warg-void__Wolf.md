@@ -1,6 +1,6 @@
 # warg-void/Wolf
 
-⭐ 10 · C++ · 推送 2025-12-03 · [GitHub](https://github.com/warg-void/Wolf) · [官网](https://warg-void.github.io/wolf-docs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CPU 上训练全连接网络的 C++23 神经网络库**
 

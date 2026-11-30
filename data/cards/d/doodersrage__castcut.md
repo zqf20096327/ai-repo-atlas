@@ -1,6 +1,6 @@
 # doodersrage/castcut
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
 
 **本地 AI 角色短片创作工具：用 ComfyUI 生成一致角色的图像与影片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "doodersrage/castcut 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-30"]
     y-axis "stars" 12 --> 19
     line [15, 16, 13, 15, 16, 17, 18, 18]
 ```
 
-2026-10-27 15 → 2026-11-29 18（+3）
+2026-10-28 15 → 2026-11-30 18（+3）
 
 
 ---

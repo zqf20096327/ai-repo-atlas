@@ -1,6 +1,6 @@
 # oracle-devrel/ai-solutions
 
-⭐ 25 · Python · UPL-1.0 · 推送 2026-10-05 · [GitHub](https://github.com/oracle-devrel/ai-solutions) · 组织维护
+⭐ 25 · Python · UPL-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/oracle-devrel/ai-solutions) · 组织维护
 
 **Oracle 技术构建的 AI 解决方案合集：应用、工作坊与工具**
 
@@ -46,12 +46,12 @@ Oracle DevRel 团队维护的 AI 解决方案集合，收录可部署应用、�
 ```mermaid
 xychart-beta
     title "oracle-devrel/ai-solutions 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 25（+0）
 
 
 ---

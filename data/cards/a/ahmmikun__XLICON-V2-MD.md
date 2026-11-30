@@ -1,6 +1,6 @@
 # ahmmikun/XLICON-V2-MD
 
-⭐ 412 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ahmmikun/XLICON-V2-MD) · [官网](https://xlicon-v2-web.vercel.app/) · 组织维护
+⭐ 413 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ahmmikun/XLICON-V2-MD) · [官网](https://xlicon-v2-web.vercel.app/) · 组织维护
 
 **多设备 WhatsApp 机器人，提供多样功能**
 
@@ -44,12 +44,12 @@ XLICON-V2 是一个基于 Baileys 库构建的多设备 WhatsApp 机器人，由
 ```mermaid
 xychart-beta
     title "ahmmikun/XLICON-V2-MD 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 409 --> 413
-    line [410, 411, 410, 411, 412, 411, 412, 412]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 409 --> 414
+    line [410, 411, 410, 411, 412, 411, 412, 413]
 ```
 
-2026-10-27 410 → 2026-11-29 412（+2）
+2026-10-28 410 → 2026-11-30 413（+3）
 
 
 ---

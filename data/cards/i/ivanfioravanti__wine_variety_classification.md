@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ivanfioravanti/wine_variety_classification 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-10-27 129 → 2026-11-29 129（+0）
+2026-10-28 129 → 2026-11-30 129（+0）
 
 
 ---

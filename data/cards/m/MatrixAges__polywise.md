@@ -1,6 +1,6 @@
 # MatrixAges/polywise
 
-⭐ 652 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/MatrixAges/polywise) · [官网](https://polywise.io) · 组织维护 · 中文 README
+⭐ 653 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/MatrixAges/polywise) · [官网](https://polywise.io) · 组织维护 · 中文 README
 
 **开源 agentic 内容系统：对话、知识保存与检索、可复用 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MatrixAges/polywise 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-29"]
+    title "MatrixAges/polywise 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 651 --> 660
-    line [659, 658, 659, 654, 655, 654, 653, 652]
+    line [659, 658, 659, 654, 655, 654, 653, 652, 653]
 ```
 
-2026-10-27 659 → 2026-11-29 652（-7）
+2026-10-28 659 → 2026-11-30 653（-6）
 
 
 ---

@@ -1,6 +1,6 @@
 # chenx5452321/ysm-ai-engine
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/chenx5452321/ysm-ai-engine) · 个人维护 · 中文 README
+⭐ 56 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/chenx5452321/ysm-ai-engine) · 个人维护 · 中文 README
 
 **为 AI Agent 提供的 Minecraft YSM 模型程序化建模与校验引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenx5452321/ysm-ai-engine 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 5 --> 57
-    line [9, 14, 23, 35, 44, 45, 50, 53]
+    title "chenx5452321/ysm-ai-engine 星数(近 9 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 5 --> 60
+    line [9, 14, 23, 35, 44, 45, 50, 53, 56]
 ```
 
-2026-11-21 9 → 2026-11-29 53（+44）
+2026-11-21 9 → 2026-11-30 56（+47）
 
 
 ---

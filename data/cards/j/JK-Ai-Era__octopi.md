@@ -1,6 +1,6 @@
 # JK-Ai-Era/octopi
 
-⭐ 107 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/JK-Ai-Era/octopi) · 个人维护 · 中文 README
+⭐ 116 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/JK-Ai-Era/octopi) · 个人维护 · 中文 README
 
 **可嵌入的 Agent 引擎：为产品提供会话运行时与治理**
 
@@ -44,13 +44,13 @@ Octopi 定位为可嵌入的 agent 引擎：宿主产品保留身份与权限边
 
 ```mermaid
 xychart-beta
-    title "JK-Ai-Era/octopi 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 96 --> 108
-    line [97, 107]
+    title "JK-Ai-Era/octopi 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 96 --> 117
+    line [97, 107, 116]
 ```
 
-2026-11-28 97 → 2026-11-29 107（+10）
+2026-11-28 97 → 2026-11-30 116（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # ACiDekCZ/strom-research
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/ACiDekCZ/strom-research) · [官网](https://stromapp.info) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ACiDekCZ/strom-research) · [官网](https://stromapp.info) · 个人维护 · 中文 README
 
 **把 AI agent 变成家谱研究员：查教区档案、留证据、生成 GEDCOM**
 
@@ -45,13 +45,13 @@ strom 是一个 CLI 工具，把用户已有的编程 agent（Claude Code、Open
 
 ```mermaid
 xychart-beta
-    title "ACiDekCZ/strom-research 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-29"]
+    title "ACiDekCZ/strom-research 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-29", "2026-11-30"]
     y-axis "stars" 5 --> 24
-    line [6, 7, 6, 19, 21, 22, 23]
+    line [6, 7, 6, 19, 21, 22, 23, 23]
 ```
 
-2026-10-27 6 → 2026-11-29 23（+17）
+2026-10-28 6 → 2026-11-30 23（+17）
 
 
 ---

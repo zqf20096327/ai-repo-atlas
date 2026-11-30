@@ -41,6 +41,18 @@
 > L9: 不用安装 Python、PyTorch，也不用折腾 ComfyUI。算力可以用 Kaggle / Colab 的免费 GPU，也可以按秒租卡、接商业 API，甚至直接调用本机 AMD / Intel 核显。
 > L155: - **图片编辑**：支持局部重绘（Inpaint）、整图重绘、2 倍高清放大、扩图（Outpaint）和多图参考。高清放大优先在本机用 Real-ESRGAN ONNX 分块执行；ModelScope 的 FLUX.2 Kle
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nanxfu/aigc-studio 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-11-29 25 → 2026-11-30 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5e277289811f` · [字段定义](../../DATASET.md)*

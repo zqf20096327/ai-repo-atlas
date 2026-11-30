@@ -1,6 +1,6 @@
 # sonpiaz/haynoi
 
-⭐ 18 · Swift · MIT · 推送 2026-10-08 · [GitHub](https://github.com/sonpiaz/haynoi) · [官网](https://haynoi.com) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-10-08 · [GitHub](https://github.com/sonpiaz/haynoi) · [官网](https://haynoi.com) · 个人维护
 
 **macOS 越南语/英语混合听写工具，按键说话文字直达焦点应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sonpiaz/haynoi 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "sonpiaz/haynoi 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 19]
 ```
 
-2026-10-27 19 → 2026-11-29 18（-1）
+2026-10-28 19 → 2026-11-30 19（+0）
 
 
 ---

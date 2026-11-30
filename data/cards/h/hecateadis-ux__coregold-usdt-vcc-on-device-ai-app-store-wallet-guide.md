@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "hecateadis-ux/coregold-usdt-vcc-on-device-ai-app-store-wallet-guide 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 16 --> 101
-    line [23, 48, 63, 77, 94]
+    line [23, 48, 63, 77, 94, 94]
 ```
 
-2026-11-25 23 → 2026-11-29 94（+71）
+2026-11-25 23 → 2026-11-30 94（+71）
 
 
 ---

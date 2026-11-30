@@ -1,6 +1,6 @@
 # daobataotie/mssql-mcp
 
-⭐ 39 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/daobataotie/mssql-mcp) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/daobataotie/mssql-mcp) · 个人维护 · 中文 README
 
 **连接 LLM 与 SQL Server 的 MCP 服务器：查询、写入与业务洞察**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daobataotie/mssql-mcp 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-10-27 39 → 2026-11-29 39（+0）
+2026-10-28 39 → 2026-11-30 40（+1）
 
 
 ---

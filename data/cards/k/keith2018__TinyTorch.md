@@ -1,6 +1,6 @@
 # keith2018/TinyTorch
 
-⭐ 237 · C++ · MIT · 推送 2026-06-23 · [GitHub](https://github.com/keith2018/TinyTorch) · 个人维护
+⭐ 238 · C++ · MIT · 推送 2026-06-23 · [GitHub](https://github.com/keith2018/TinyTorch) · 个人维护
 
 **纯 C++ 从零实现的轻量深度学习训练框架，PyTorch 风格 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "keith2018/TinyTorch 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 233 --> 238
-    line [234, 235, 236, 237]
+    title "keith2018/TinyTorch 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-22", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 233 --> 239
+    line [234, 235, 236, 237, 238]
 ```
 
-2026-10-27 234 → 2026-11-29 237（+3）
+2026-10-28 234 → 2026-11-30 238（+4）
 
 
 ---

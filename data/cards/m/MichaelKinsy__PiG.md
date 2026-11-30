@@ -1,16 +1,16 @@
 # MichaelKinsy/PiG
 
-⭐ 907 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MichaelKinsy/PiG) · [官网](https://pi-in-go.dev) · 个人维护
+⭐ 909 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MichaelKinsy/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
-**终端编程 Agent Pi 的 Go 原生单二进制移植版**
+**面向开发者的终端编码 agent Pi 的 Go 单二进制移植版**
 
-PiG 将上游 TypeScript 实现的 Pi 终端编程 Agent 以行为对齐方式移植为 Go 原生二进制，运行不依赖 Node.js（TypeScript 扩展除外）；以固定锚定的 Pi 1.7.0 为行为基准，用配对场景检验移植一致性，并以 parity 文档记录差异。扩展可用 Go/Rust/Python/Common Lisp 编写，可将扩展、技能与提示打包为 Piglet 成独立可执行 Agent。当前为 0.x 预稳定版，Windows 支持为预览，且不提供模型输出沙箱。
+PiG 将终端编码 agent Pi（TypeScript 代码库）按行为契约移植为 Go 原生单二进制，无需 Node.js 运行本体；上游 Pi 1.7.0 为行为基准，配对一致性场景逐项核验。支持通过兼容运行时模块运行 Pi 的 TypeScript 扩展，并可用 Go/Rust/Python/Common Lisp 编写扩展；可将扩展、技能与提示打包为 Piglet 组成可分享或可独立构建的命名 agent。提供脚本、npm、go install、Nix、源码多种安装途径；预稳定 0.x 版本，Windows 支持为预览，无安全沙箱。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ PiG 将上游 TypeScript 实现的 Pi 终端编程 Agent 以行为对齐方式�
 
 ## 能力要点
 
-- 单文件原生二进制，运行无需 Node.js
-- 以 Pi 1.7.0 为行为基准的配对 parity 验证
-- 多语言扩展 SDK 与 Piglet 可分享 Agent 组合
-- RPC 模式可在 Unix socket 上服务多会话
+- 按上游 Pi 1.7.0 行为契约移植，带一致性测试与移植边界文档
+- 单原生二进制，本体不需 Node.js；TypeScript 扩展经兼容运行时运行
+- 多语言扩展 SDK（Go/Rust/Python/Common Lisp）与 Piglet 命名 agent 打包
+- RPC 模式可经 Unix socket 提供多会话服务
 
 ## 适用场景
 
-- 在终端运行编程 Agent 而不安装 Node.js 环境
-- 基于 Go SDK 编写或嵌入自定义 Agent 扩展
-- 打包专属工具集为可分发的独立 Agent 可执行文件
-- 通过 RPC socket 同时服务多个 Agent 会话
+- 在终端中运行与上游 Pi 行为一致的编码 agent
+- 在无 Node.js 的环境中部署 Go 原生二进制 agent
+- 用 Go/Rust/Python 编写扩展并打包可分享的 Piglet agent
+- 通过 RPC socket 在多会话/自动化场景中驱动 agent
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ PiG 将上游 TypeScript 实现的 Pi 终端编程 Agent 以行为对齐方式�
 
 > L19: PiG is Pi, the minimal and extensible coding agent for the terminal, rebuilt in Go as one native binary. The binary
 > L116: PiG's current package scope covers Pi's agent, AI, coding-agent, and TUI
-> L181: PiG runs with the permissions of the user who starts it. PiG does not provide a security sandbox for model output,
+> L140: |`coding/`|Public coding-agent SDK, extension contracts, Package support, and Piglet support.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MichaelKinsy/PiG 星数(近 26 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 722 --> 923
-    line [751, 763, 770, 775, 783, 787, 789, 738, 826, 837, 847, 853, 858, 865, 867, 874, 879, 883, 886, 888, 892, 893, 898, 899, 903, 907]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 721 --> 926
+    line [763, 770, 775, 783, 787, 789, 738, 826, 837, 847, 853, 858, 865, 867, 874, 879, 883, 886, 888, 892, 893, 898, 899, 903, 907, 909]
 ```
 
-2026-10-27 751 → 2026-11-29 907（+156）
+2026-10-28 763 → 2026-11-30 909（+146）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `03380d460c89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7f728443edbc` · [字段定义](../../DATASET.md)*

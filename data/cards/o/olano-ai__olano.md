@@ -1,6 +1,6 @@
 # olano-ai/olano
 
-⭐ 4 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护 · 中文 README
 
 **自托管 AI agent 团队运行时：记忆、工具、通道、调度与仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "olano-ai/olano 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-11-29 4（+1）
+2026-11-27 3 → 2026-11-30 4（+1）
 
 
 ---

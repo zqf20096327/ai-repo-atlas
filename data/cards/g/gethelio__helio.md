@@ -1,6 +1,6 @@
 # gethelio/helio
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/gethelio/helio) · [官网](https://helio.so) · 组织维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/gethelio/helio) · [官网](https://helio.so) · 组织维护
 
 **MCP 代理治理层：拦截审批 AI 工具调用并管控预算与审计**
 
@@ -46,12 +46,12 @@ Helio 是部署在 AI agent 与 MCP 工具服务器之间的代理：每个工�
 ```mermaid
 xychart-beta
     title "gethelio/helio 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-10-27 14 → 2026-11-29 15（+1）
+2026-10-28 14 → 2026-11-30 16（+2）
 
 
 ---

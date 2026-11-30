@@ -1,6 +1,6 @@
 # dhowe/rita
 
-⭐ 76 · Python · 推送 2026-11-04 · [GitHub](https://github.com/dhowe/rita) · [官网](https://rednoise.org/rita) · 组织维护
+⭐ 77 · Python · 推送 2026-11-04 · [GitHub](https://github.com/dhowe/rita) · [官网](https://rednoise.org/rita) · 组织维护
 
 **给开发者的生成式自然语言工具库，含 JS/Java/Python 三实现**
 
@@ -47,12 +47,12 @@ RiTa 提供生成式自然语言的工具集，以 JavaScript、Java、Python �
 ```mermaid
 xychart-beta
     title "dhowe/rita 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 71 --> 77
-    line [73, 72, 73, 74, 75, 76, 76]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 71 --> 78
+    line [73, 72, 73, 74, 75, 76, 77]
 ```
 
-2026-10-27 73 → 2026-11-29 76（+3）
+2026-10-28 73 → 2026-11-30 77（+4）
 
 
 ---

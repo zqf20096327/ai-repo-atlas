@@ -1,6 +1,6 @@
 # simoneiacomino/xenolith
 
-⭐ 41 · C · MIT · 推送 2026-11-20 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
+⭐ 43 · C · MIT · 推送 2026-11-20 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
 
 **面向 Intel Xe 核显的纯 C 本地推理引擎（单一目标模型 Gemma 4 26B-A4B QAT）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "simoneiacomino/xenolith 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 33 --> 42
-    line [34, 35, 36, 37, 38, 40, 41, 41]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 33 --> 44
+    line [34, 35, 36, 37, 38, 40, 41, 43]
 ```
 
-2026-10-27 34 → 2026-11-29 41（+7）
+2026-10-28 34 → 2026-11-30 43（+9）
 
 
 ---

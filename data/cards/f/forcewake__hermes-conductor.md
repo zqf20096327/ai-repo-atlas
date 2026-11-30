@@ -1,6 +1,6 @@
 # forcewake/hermes-conductor
 
-⭐ 84 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/forcewake/hermes-conductor) · 个人维护
+⭐ 83 · MIT · 推送 2026-08-25 · [GitHub](https://github.com/forcewake/hermes-conductor) · 个人维护
 
 **用 Hermes kanban 控制器编排外部编码 CLI 的生产模式集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "forcewake/hermes-conductor 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-30"]
     y-axis "stars" 80 --> 85
-    line [81, 82, 81, 82, 83, 84, 84]
+    line [81, 82, 81, 82, 83, 84, 83]
 ```
 
-2026-10-27 81 → 2026-11-29 84（+3）
+2026-10-28 81 → 2026-11-30 83（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # dusk-futile/mubsir
 
-⭐ 79 · C# · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/dusk-futile/mubsir) · 个人维护
+⭐ 80 · C# · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/dusk-futile/mubsir) · 个人维护
 
 **面向盲人与低视力者的 Windows 语音代理：按住一键用阿/英文操控整台电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dusk-futile/mubsir 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 70 --> 80
-    line [71, 73, 74, 77, 79, 79]
+    x-axis ["2026-11-08", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 70 --> 81
+    line [71, 73, 74, 77, 79, 80]
 ```
 
-2026-11-08 71 → 2026-11-29 79（+8）
+2026-11-08 71 → 2026-11-30 80（+9）
 
 
 ---

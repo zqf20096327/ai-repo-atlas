@@ -1,6 +1,6 @@
 # adam93sadler-ux/fuel-gauge-for-orca
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/adam93sadler-ux/fuel-gauge-for-orca) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/adam93sadler-ux/fuel-gauge-for-orca) · 个人维护
 
 **为 Orca 用户跨 45 个 agent 提供商跟踪用量并路由任务的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adam93sadler-ux/fuel-gauge-for-orca 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 4 --> 9
+    line [5, 7, 8]
 ```
 
-2026-11-27 5 → 2026-11-29 7（+2）
+2026-11-27 5 → 2026-11-30 8（+3）
 
 
 ---

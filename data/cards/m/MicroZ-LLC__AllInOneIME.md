@@ -1,6 +1,6 @@
 # MicroZ-LLC/AllInOneIME
 
-⭐ 51 · Swift · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
+⭐ 52 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
 
 **带 AI 命令的 macOS 输入法：任意输入框内改写/翻译/提问**
 
@@ -45,13 +45,13 @@ macOS 原生输入法（Swift，基于 Rime/rime-ice 的拼音），本体是多
 
 ```mermaid
 xychart-beta
-    title "MicroZ-LLC/AllInOneIME 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 7 --> 55
-    line [11, 13, 14, 15, 16, 17, 19, 20, 40, 51]
+    title "MicroZ-LLC/AllInOneIME 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 56
+    line [11, 13, 14, 15, 16, 17, 19, 20, 40, 51, 52]
 ```
 
-2026-10-27 11 → 2026-11-29 51（+40）
+2026-10-28 11 → 2026-11-30 52（+41）
 
 
 ---

@@ -1,6 +1,6 @@
 # terragon-labs/terragon-oss
 
-⭐ 262 · TypeScript · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/terragon-labs/terragon-oss) · [官网](https://www.terragonlabs.com/) · 组织维护
+⭐ 263 · TypeScript · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/terragon-labs/terragon-oss) · [官网](https://www.terragonlabs.com/) · 组织维护
 
 **云端编码代理编排器：在云端沙箱运行 Claude Code 等编码 CLI**
 
@@ -45,12 +45,12 @@ Terragon 的开源停服快照：将开发任务委派给云端编码代理（Cl
 ```mermaid
 xychart-beta
     title "terragon-labs/terragon-oss 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 259 --> 263
-    line [261, 260, 261, 262, 262]
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 259 --> 264
+    line [261, 260, 261, 262, 263]
 ```
 
-2026-10-27 261 → 2026-11-29 262（+1）
+2026-10-28 261 → 2026-11-30 263（+2）
 
 
 ---

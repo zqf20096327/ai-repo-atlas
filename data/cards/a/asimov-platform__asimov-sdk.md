@@ -1,6 +1,6 @@
 # asimov-platform/asimov-sdk
 
-⭐ 32 · Rust · Unlicense · 推送 2026-11-16 · [GitHub](https://github.com/asimov-platform/asimov-sdk) · [官网](https://crates.io/keywords/asimov) · 组织维护
+⭐ 33 · Rust · Unlicense · 推送 2026-11-29 · [GitHub](https://github.com/asimov-platform/asimov-sdk) · [官网](https://crates.io/keywords/asimov) · 组织维护
 
 **构建可信神经符号智能的多语言开发平台 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asimov-platform/asimov-sdk 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-20", "2026-11-30"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 32, 32]
+    line [32, 33, 32, 33]
 ```
 
-2026-10-27 32 → 2026-11-29 32（+0）
+2026-10-28 32 → 2026-11-30 33（+1）
 
 
 ---

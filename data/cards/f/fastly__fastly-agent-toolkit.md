@@ -47,12 +47,12 @@ Fastly 官方维护的 Agent Plugin：以 SKILL.md 加 references 目录的形�
 ```mermaid
 xychart-beta
     title "fastly/fastly-agent-toolkit 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-30"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-10-27 36 → 2026-11-29 37（+1）
+2026-10-28 36 → 2026-11-30 37（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # upstash/radio-hackernews
 
-⭐ 24 · TypeScript · 推送 2025-12-12 · [GitHub](https://github.com/upstash/radio-hackernews) · [官网](https://radio-hackernews-web.vercel.app/) · 组织维护
+⭐ 23 · TypeScript · 推送 2025-12-12 · [GitHub](https://github.com/upstash/radio-hackernews) · [官网](https://radio-hackernews-web.vercel.app/) · 组织维护
 
 **读取 Hacker News 头条并生成 AI 摘要音频播报的应用示例**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "upstash/radio-hackernews 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-10-27 24 → 2026-11-29 24（+0）
+2026-10-28 24 → 2026-11-30 23（-1）
 
 
 ---

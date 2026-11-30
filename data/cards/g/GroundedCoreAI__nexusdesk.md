@@ -1,6 +1,6 @@
 # GroundedCoreAI/nexusdesk
 
-⭐ 199 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/GroundedCoreAI/nexusdesk) · [官网](https://groundedcoreai.github.io/nexusdesk/) · 组织维护 · 中文 README
+⭐ 199 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/GroundedCoreAI/nexusdesk) · [官网](https://groundedcoreai.github.io/nexusdesk/) · 组织维护 · 中文 README
 
 **企业自托管 AI 员工运营平台，首个应用为 AI 客服**
 
@@ -45,13 +45,13 @@ NexusDesk 是开源、可自托管的企业 AI 运营平台，以"AI 员工"为�
 
 ```mermaid
 xychart-beta
-    title "GroundedCoreAI/nexusdesk 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-11-29"]
+    title "GroundedCoreAI/nexusdesk 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-11-30"]
     y-axis "stars" 87 --> 210
-    line [108, 112, 122, 127, 135, 145, 154, 97, 197, 198, 200, 199, 199]
+    line [112, 122, 127, 135, 145, 154, 97, 197, 198, 200, 199, 199]
 ```
 
-2026-10-27 108 → 2026-11-29 199（+91）
+2026-10-28 112 → 2026-11-30 199（+87）
 
 
 ---

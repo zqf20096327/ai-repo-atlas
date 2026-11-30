@@ -1,6 +1,6 @@
 # open-chinese/poetry-collection
 
-⭐ 56 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/open-chinese/poetry-collection) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/open-chinese/poetry-collection) · 个人维护 · 中文 README
 
 **37 万首中文诗词曲赋的统一建模数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "open-chinese/poetry-collection 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-30"]
     y-axis "stars" 53 --> 58
-    line [54, 55, 56, 54, 57, 56, 56]
+    line [54, 55, 56, 54, 57, 56, 55]
 ```
 
-2026-10-27 54 → 2026-11-29 56（+2）
+2026-10-28 54 → 2026-11-30 55（+1）
 
 
 ---

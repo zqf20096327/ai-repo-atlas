@@ -1,6 +1,6 @@
 # oliverhees/paibot
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/oliverhees/paibot) · [官网](https://paibot.de) · 个人维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/oliverhees/paibot) · [官网](https://paibot.de) · 个人维护
 
 **自托管个人 KI-Agent 团队：本地/EU 模型+数据脱敏闸门**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oliverhees/paibot 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 6 --> 22
-    line [7, 10, 12, 13, 14, 15, 17, 18, 21]
+    title "oliverhees/paibot 星数(近 10 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 6 --> 23
+    line [7, 10, 12, 13, 14, 15, 17, 18, 21, 22]
 ```
 
-2026-11-10 7 → 2026-11-29 21（+14）
+2026-11-10 7 → 2026-11-30 22（+15）
 
 
 ---

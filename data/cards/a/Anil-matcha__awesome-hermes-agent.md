@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-hermes-agent
 
-⭐ 11 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Anil-matcha/awesome-hermes-agent) · 个人维护
+⭐ 12 · MIT · 推送 2026-10-04 · [GitHub](https://github.com/Anil-matcha/awesome-hermes-agent) · 个人维护
 
 **Hermes Agent 的技能、插件与集成资源策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-hermes-agent 星数(近 7 点)"
-    x-axis ["2026-10-22", "2026-10-31", "2026-11-06", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-23", "2026-10-31", "2026-11-06", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-30"]
     y-axis "stars" 4 --> 13
-    line [5, 7, 5, 10, 12, 11, 11]
+    line [5, 7, 5, 10, 12, 11, 12]
 ```
 
-2026-10-22 5 → 2026-11-29 11（+6）
+2026-10-23 5 → 2026-11-30 12（+7）
 
 
 ---

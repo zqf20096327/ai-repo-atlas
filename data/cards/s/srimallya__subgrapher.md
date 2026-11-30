@@ -1,6 +1,6 @@
 # srimallya/subgrapher
 
-⭐ 25 · JavaScript · AGPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/srimallya/subgrapher) · [官网](https://thetrustcommons.com/apps) · 个人维护
+⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/srimallya/subgrapher) · [官网](https://thetrustcommons.com/apps) · 个人维护
 
 **本地优先的语义化知识浏览工作台，集成 AI 代理与混合 RAG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "srimallya/subgrapher 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 26（+1）
 
 
 ---

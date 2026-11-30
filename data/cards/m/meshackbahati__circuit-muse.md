@@ -1,6 +1,6 @@
 # meshackbahati/circuit-muse
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/meshackbahati/circuit-muse) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/meshackbahati/circuit-muse) · 个人维护
 
 **桌面单片机电路搭建与仿真工具，内置可操作电路的 AI 助手**
 
@@ -40,6 +40,18 @@ CircuitMuse 是一款桌面应用，用于搭建单片机电路：画布、代�
 
 > L9: CircuitMuse is a desktop application for building microcontroller circuits. The workspace holds a canvas with electr
 > L96: The assistant works in stages: inspect, build and wire, write code, verify electrically, compile, run, observe, deb
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "meshackbahati/circuit-muse 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
 
 
 ---

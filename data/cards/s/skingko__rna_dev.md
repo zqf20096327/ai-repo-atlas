@@ -1,6 +1,6 @@
 # skingko/rna_dev
 
-⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/skingko/rna_dev) · [官网](https://www.rna.dev) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/skingko/rna_dev) · [官网](https://www.rna.dev) · 个人维护 · 中文 README
 
 **本地优先的 AI agent 工作台：面向长期项目的后台代理**
 
@@ -44,13 +44,13 @@ Rna Agent 是桌面应用加命令行，用于在超出单次对话周期的项�
 
 ```mermaid
 xychart-beta
-    title "skingko/rna_dev 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "skingko/rna_dev 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 40 --> 57
-    line [54, 56, 55, 54, 55, 54, 41]
+    line [54, 56, 55, 54, 55, 54, 41, 42]
 ```
 
-2026-11-08 54 → 2026-11-29 41（-13）
+2026-11-08 54 → 2026-11-30 42（-12）
 
 
 ---

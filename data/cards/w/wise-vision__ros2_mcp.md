@@ -1,6 +1,6 @@
 # wise-vision/ros2_mcp
 
-⭐ 99 · Python · MPL-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/wise-vision/ros2_mcp) · [官网](https://wisevision.tech) · 组织维护
+⭐ 100 · Python · MPL-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/wise-vision/ros2_mcp) · [官网](https://wisevision.tech) · 组织维护
 
 **让 AI agent 直接操作 ROS 2 机器人的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wise-vision/ros2_mcp 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 94 --> 100
-    line [96, 97, 98, 95, 99, 99]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 94 --> 101
+    line [96, 97, 98, 95, 99, 100]
 ```
 
-2026-10-27 96 → 2026-11-29 99（+3）
+2026-10-28 96 → 2026-11-30 100（+4）
 
 
 ---

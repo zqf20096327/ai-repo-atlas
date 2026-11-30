@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Fake-News-Detector
 
-⭐ 109 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/AmirhosseinHonardoust/Fake-News-Detector) · 个人维护
+⭐ 110 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/AmirhosseinHonardoust/Fake-News-Detector) · 个人维护
 
 **教育用新闻文本风格风险分类器（TF-IDF+逻辑回归）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Fake-News-Detector 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 108 --> 128
-    line [127, 126, 113, 112, 110, 109, 109]
+    line [127, 126, 113, 112, 110, 109, 110]
 ```
 
-2026-10-27 127 → 2026-11-29 109（-18）
+2026-10-28 127 → 2026-11-30 110（-17）
 
 
 ---

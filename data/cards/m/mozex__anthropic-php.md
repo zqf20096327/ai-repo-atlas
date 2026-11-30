@@ -1,6 +1,6 @@
 # mozex/anthropic-php
 
-⭐ 48 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/mozex/anthropic-php) · [官网](https://mozex.dev/docs/anthropic-php) · 个人维护
+⭐ 49 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/mozex/anthropic-php) · [官网](https://mozex.dev/docs/anthropic-php) · 个人维护
 
 **PHP 开发者的 Anthropic API SDK：发消息、流式、工具调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mozex/anthropic-php 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-29"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-30"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-10-27 47 → 2026-11-29 48（+1）
+2026-10-28 47 → 2026-11-30 49（+2）
 
 
 ---

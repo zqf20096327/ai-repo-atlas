@@ -1,6 +1,6 @@
 # fastagent-sh/fastagent
 
-⭐ 67 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fastagent-sh/fastagent) · 组织维护 · 中文 README
+⭐ 68 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/fastagent-sh/fastagent) · 组织维护 · 中文 README
 
 **TypeScript 生产级 AI agent 运行时：Markdown+TS 编写、npm 打包部署**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fastagent-sh/fastagent 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-14", "2026-11-29"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-14", "2026-11-30"]
+    y-axis "stars" 64 --> 69
+    line [65, 66, 67, 68]
 ```
 
-2026-10-27 65 → 2026-11-29 67（+2）
+2026-10-28 65 → 2026-11-30 68（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # wakataw/pyproc
 
-⭐ 44 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/wakataw/pyproc) · [官网](https://wakataw.github.io/pyproc/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/wakataw/pyproc) · [官网](https://wakataw.github.io/pyproc/) · 个人维护
 
 **把印尼政府采购数据(SPSE/Inaproc)封装为 MCP 工具供 LLM 客户端调用**
 
@@ -45,12 +45,12 @@ PyProc MCP 读取印尼政府 SPSE/Inaproc 公开采购数据，将其封装为 
 ```mermaid
 xychart-beta
     title "wakataw/pyproc 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-10-27 44 → 2026-11-29 44（+0）
+2026-10-28 44 → 2026-11-30 45（+1）
 
 
 ---

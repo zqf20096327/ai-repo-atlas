@@ -1,6 +1,6 @@
 # flowork-os/flowork-os
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/flowork-os/flowork-os) · [官网](https://floworkos.com) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/flowork-os/flowork-os) · [官网](https://floworkos.com) · 个人维护
 
 **面向桌面用户的自主 AI 代理操作系统，内置 Android/Wine 与 USB 启动**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "flowork-os/flowork-os 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-21", "2026-11-30"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-13 3 → 2026-11-29 5（+2）
+2026-11-13 3 → 2026-11-30 5（+2）
 
 
 ---

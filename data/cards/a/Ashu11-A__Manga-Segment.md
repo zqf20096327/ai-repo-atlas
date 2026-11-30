@@ -1,6 +1,6 @@
 # Ashu11-A/Manga-Segment
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-06-20 · [GitHub](https://github.com/Ashu11-A/Manga-Segment) · [官网](https://ashu11-a.github.io/Manga-Segment/) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-06-20 · [GitHub](https://github.com/Ashu11-A/Manga-Segment) · [官网](https://ashu11-a.github.io/Manga-Segment/) · 个人维护
 
 **面向漫画页分析的分割模型训练与推理工具**
 
@@ -45,12 +45,12 @@ Python 计算机视觉项目，用于漫画和漫画页分析：训练并运行 
 ```mermaid
 xychart-beta
     title "Ashu11-A/Manga-Segment 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12, 12]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 9 --> 14
+    line [11, 10, 11, 12, 13]
 ```
 
-2026-10-27 11 → 2026-11-29 12（+1）
+2026-10-28 11 → 2026-11-30 13（+2）
 
 
 ---

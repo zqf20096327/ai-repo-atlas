@@ -1,6 +1,6 @@
 # sniklaus/pytorch-spynet
 
-⭐ 340 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/sniklaus/pytorch-spynet) · 个人维护
+⭐ 340 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/pytorch-spynet) · 个人维护
 
 **SPyNet 光流估计的 PyTorch 复现实现**
 
@@ -39,6 +39,18 @@
 > L2: This is a personal reimplementation of SPyNet [1] using PyTorch. Should you be making use of this work, please cite 
 > L11: To run it on your own pair of images, use the following command. You can choose between various models, please make
 > L14: python run.py --model sintel-final --one ./images/one.png --two ./images/two.png --out ./out.flo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sniklaus/pytorch-spynet 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 339 --> 341
+    line [340, 340]
+```
+
+2026-11-29 340 → 2026-11-30 340（+0）
 
 
 ---

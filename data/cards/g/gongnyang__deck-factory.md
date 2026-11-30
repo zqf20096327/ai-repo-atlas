@@ -1,6 +1,6 @@
 # gongnyang/deck-factory
 
-⭐ 82 · CSS · MIT · 推送 2026-07-15 · [GitHub](https://github.com/gongnyang/deck-factory) · [官网](https://github.com/kimsh-1/deck-factory) · 个人维护 · 中文 README
+⭐ 83 · CSS · MIT · 推送 2026-07-15 · [GitHub](https://github.com/gongnyang/deck-factory) · [官网](https://github.com/kimsh-1/deck-factory) · 个人维护 · 中文 README
 
 **Claude Code 技能：一句话生成编辑风格 HTML 演示文稿**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gongnyang/deck-factory 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29"]
+    title "gongnyang/deck-factory 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30"]
     y-axis "stars" 77 --> 84
-    line [78, 79, 80, 83, 82]
+    line [78, 79, 80, 83, 82, 83]
 ```
 
-2026-10-27 78 → 2026-11-29 82（+4）
+2026-10-28 78 → 2026-11-30 83（+5）
 
 
 ---

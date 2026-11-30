@@ -1,6 +1,6 @@
 # noway/diy-llm-bot
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/noway/diy-llm-bot) · [官网](https://diy-llm-bot.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/noway/diy-llm-bot) · [官网](https://diy-llm-bot.com) · 个人维护
 
 **对比 GPT-3 通用聊天机器人与 ChatGPT 回答的网页应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "noway/diy-llm-bot 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-27 16 → 2026-11-29 16（+0）
+2026-10-28 16 → 2026-11-30 16（+0）
 
 
 ---

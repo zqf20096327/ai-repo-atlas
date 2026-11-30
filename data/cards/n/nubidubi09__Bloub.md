@@ -1,6 +1,6 @@
 # nubidubi09/Bloub
 
-⭐ 9 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nubidubi09/Bloub) · [官网](https://nubidubi09.github.io/Bloub/) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/nubidubi09/Bloub) · [官网](https://nubidubi09.github.io/Bloub/) · 个人维护
 
 **驻留 Mac 刘海区的主动式 AI 助手，含浏览器与 agent 模式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nubidubi09/Bloub 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "nubidubi09/Bloub 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 11
+    line [5, 9, 10]
 ```
 
-2026-11-28 5 → 2026-11-29 9（+4）
+2026-11-28 5 → 2026-11-30 10（+5）
 
 
 ---

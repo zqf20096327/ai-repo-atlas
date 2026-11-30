@@ -1,6 +1,6 @@
 # stackplus577/luminar-neo-ai
 
-⭐ 6 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/stackplus577/luminar-neo-ai) · [官网](https://stackplus577.github.io/luminar-neo-ai/) · 组织维护
+⭐ 73 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/stackplus577/luminar-neo-ai) · [官网](https://stackplus577.github.io/luminar-neo-ai/) · 组织维护
 
 **面向摄影爱好者的 Windows AI 照片编辑器参考文档**
 
@@ -41,6 +41,18 @@ Windows 平台的非破坏性照片编辑器参考页，围绕目录加图层栈
 > L19: Luminar Neo AI is a non-destructive photo editor that runs AI models locally or through cloud-assisted services dep
 > L23: The editor exposes discrete AI modules: Sky AI replaces or blends skies with matched lighting, Eraser AI removes ob
 > L168: Sky AI, Eraser AI, Portrait AI, and Upscale AI run on-device once their model weights are downloaded. Generative F
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stackplus577/luminar-neo-ai 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 0 --> 79
+    line [6, 73]
+```
+
+2026-11-29 6 → 2026-11-30 73（+67）
 
 
 ---

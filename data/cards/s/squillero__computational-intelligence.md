@@ -42,13 +42,13 @@ Giovanni Squillero 在都灵理工大学讲授《计算智能》(01URROV) 课程
 
 ```mermaid
 xychart-beta
-    title "squillero/computational-intelligence 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "squillero/computational-intelligence 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 69 --> 72
-    line [71, 70, 71, 70, 70]
+    line [70, 71, 70, 70]
 ```
 
-2026-10-27 71 → 2026-11-29 70（-1）
+2026-10-28 70 → 2026-11-30 70（+0）
 
 
 ---

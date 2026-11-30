@@ -46,12 +46,12 @@ Deep Learning 2022 课程最终项目，含两阶段管线：先用 YOLOv5（WID
 ```mermaid
 xychart-beta
     title "Sklyvan/AgeGenderPrediction 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-27 30 → 2026-11-29 30（+0）
+2026-10-28 30 → 2026-11-30 30（+0）
 
 
 ---

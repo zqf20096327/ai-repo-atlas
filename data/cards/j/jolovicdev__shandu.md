@@ -1,6 +1,6 @@
 # jolovicdev/shandu
 
-⭐ 22 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://pypi.org/project/shandu/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://pypi.org/project/shandu/) · 个人维护
 
 **开源深度研究 agent：LLM 多智能体搜索网络并写出带引用报告**
 
@@ -45,13 +45,13 @@ Shandu 是 Python 编写的深度研究代理：主 orchestrator 规划迭代研
 
 ```mermaid
 xychart-beta
-    title "jolovicdev/shandu 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-21", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 10 --> 23
-    line [11, 12, 13, 15, 22]
+    title "jolovicdev/shandu 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 10 --> 27
+    line [11, 12, 13, 15, 22, 26]
 ```
 
-2026-10-27 11 → 2026-11-29 22（+11）
+2026-10-28 11 → 2026-11-30 26（+15）
 
 
 ---

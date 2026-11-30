@@ -1,6 +1,6 @@
 # harikrishna8121999/antigravity-workflows
 
-⭐ 198 · JavaScript · NOASSERTION · 推送 2026-03-19 · [GitHub](https://github.com/harikrishna8121999/antigravity-workflows) · [官网](https://www.npmjs.com/package/antigravity-workflows) · 个人维护
+⭐ 199 · JavaScript · NOASSERTION · 推送 2026-03-19 · [GitHub](https://github.com/harikrishna8121999/antigravity-workflows) · [官网](https://www.npmjs.com/package/antigravity-workflows) · 个人维护
 
 **面向 Antigravity AI 编码助手的技术栈无关工作流集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harikrishna8121999/antigravity-workflows 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 189 --> 199
-    line [191, 190, 193, 195, 196, 197, 198, 198]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 189 --> 200
+    line [191, 190, 193, 195, 196, 197, 198, 199]
 ```
 
-2026-10-27 191 → 2026-11-29 198（+7）
+2026-10-28 191 → 2026-11-30 199（+8）
 
 
 ---

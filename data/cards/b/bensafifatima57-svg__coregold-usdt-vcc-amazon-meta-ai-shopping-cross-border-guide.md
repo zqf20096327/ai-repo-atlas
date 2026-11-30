@@ -40,6 +40,18 @@
 > L14: CoreGold provides **US-issued card BINs** categorized specifically for overseas e-commerce, ads, and cloud services
 > L33: Visit https://app.coregold.io/signup?invite_code=ADvlj9b, register using your regular email address, and log in to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-29 6 → 2026-11-30 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7275000e3c75` · [字段定义](../../DATASET.md)*

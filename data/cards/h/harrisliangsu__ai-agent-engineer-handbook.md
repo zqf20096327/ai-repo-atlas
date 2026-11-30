@@ -1,6 +1,6 @@
 # harrisliangsu/ai-agent-engineer-handbook
 
-⭐ 84 · HTML · MIT · 推送 2026-10-29 · [GitHub](https://github.com/harrisliangsu/ai-agent-engineer-handbook) · [官网](https://harrisliangsu.github.io/ai-agent-engineer-handbook/) · 个人维护 · 中文 README
+⭐ 85 · HTML · MIT · 推送 2026-10-29 · [GitHub](https://github.com/harrisliangsu/ai-agent-engineer-handbook) · [官网](https://harrisliangsu.github.io/ai-agent-engineer-handbook/) · 个人维护 · 中文 README
 
 **面向 AI Agent/LLM 应用工程师的中文面试与学习手册**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "harrisliangsu/ai-agent-engineer-handbook 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 67 --> 85
-    line [69, 70, 72, 68, 75, 77, 80, 81, 80, 82, 84, 84]
+    title "harrisliangsu/ai-agent-engineer-handbook 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-23", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 67 --> 86
+    line [70, 72, 68, 75, 77, 80, 81, 80, 82, 84, 85]
 ```
 
-2026-10-27 69 → 2026-11-29 84（+15）
+2026-10-28 70 → 2026-11-30 85（+15）
 
 
 ---

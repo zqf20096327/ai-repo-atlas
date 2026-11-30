@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 0 --> 119
-    line [8, 22, 44, 69, 84, 97, 109]
+    line [8, 22, 44, 69, 84, 97, 109, 109]
 ```
 
-2026-11-20 8 → 2026-11-29 109（+101）
+2026-11-20 8 → 2026-11-30 109（+101）
 
 
 ---

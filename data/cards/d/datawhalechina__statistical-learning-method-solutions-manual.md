@@ -1,6 +1,6 @@
 # datawhalechina/statistical-learning-method-solutions-manual
 
-⭐ 2,090 · Jupyter Notebook · NOASSERTION · 推送 2026-05-08 · [GitHub](https://github.com/datawhalechina/statistical-learning-method-solutions-manual) · [官网](https://datawhalechina.github.io/statistical-learning-method-solutions-manual) · 组织维护 · 中文 README
+⭐ 2,089 · Jupyter Notebook · NOASSERTION · 推送 2026-05-08 · [GitHub](https://github.com/datawhalechina/statistical-learning-method-solutions-manual) · [官网](https://datawhalechina.github.io/statistical-learning-method-solutions-manual) · 组织维护 · 中文 README
 
 **李航《机器学习方法》全书习题解答与 Python 实现教程**
 
@@ -46,12 +46,12 @@ Datawhale 组织维护的习题解答开源教程：针对李航《机器学习�
 ```mermaid
 xychart-beta
     title "datawhalechina/statistical-learning-method-solutions-manual 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-28", "2026-11-30"]
     y-axis "stars" 2088 --> 2095
-    line [2094, 2093, 2091, 2090, 2094, 2091, 2090, 2091, 2089, 2090, 2090]
+    line [2094, 2093, 2091, 2090, 2094, 2091, 2090, 2091, 2089, 2090, 2089]
 ```
 
-2026-10-27 2,094 → 2026-11-29 2,090（-4）
+2026-10-28 2,094 → 2026-11-30 2,089（-5）
 
 
 ---

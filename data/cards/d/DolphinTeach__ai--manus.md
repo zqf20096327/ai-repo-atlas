@@ -1,6 +1,6 @@
 # DolphinTeach/ai--manus
 
-⭐ 150 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DolphinTeach/ai--manus) · 组织维护
+⭐ 35 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DolphinTeach/ai--manus) · 组织维护
 
 **面向日常任务的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 描述 Manus 为可在沙盒环境中运行工具与操作的通用 AI Ag
 ```mermaid
 xychart-beta
     title "DolphinTeach/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 64 --> 250
-    line [79, 235, 150, 150]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 15 --> 255
+    line [79, 235, 150, 35]
 ```
 
-2026-11-13 79 → 2026-11-29 150（+71）
+2026-11-13 79 → 2026-11-30 35（-44）
 
 
 ---

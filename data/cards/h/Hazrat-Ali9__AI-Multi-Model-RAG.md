@@ -1,6 +1,6 @@
 # Hazrat-Ali9/AI-Multi-Model-RAG
 
-⭐ 44 · 推送 2026-03-13 · [GitHub](https://github.com/Hazrat-Ali9/AI-Multi-Model-RAG) · [官网](https://github.com/Hazrat-Ali9/AI-Multi-Model-RAG) · 个人维护
+⭐ 45 · 推送 2026-03-13 · [GitHub](https://github.com/Hazrat-Ali9/AI-Multi-Model-RAG) · [官网](https://github.com/Hazrat-Ali9/AI-Multi-Model-RAG) · 个人维护
 
 **多模型 RAG 系统：结合文档检索与多 LLM 生成回答**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/AI-Multi-Model-RAG 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 21 --> 46
-    line [23, 24, 23, 29, 33, 35, 37, 38, 42, 43, 44]
+    title "Hazrat-Ali9/AI-Multi-Model-RAG 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 21 --> 47
+    line [23, 24, 23, 29, 33, 35, 37, 38, 42, 43, 44, 45]
 ```
 
-2026-10-27 23 → 2026-11-29 44（+21）
+2026-10-28 23 → 2026-11-30 45（+22）
 
 
 ---

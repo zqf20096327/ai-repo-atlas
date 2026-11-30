@@ -1,10 +1,10 @@
 # DamRsn/NeuralNote
 
-⭐ 3,553 · C++ · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/DamRsn/NeuralNote) · [官网](https://neuralnote.co/) · 个人维护
+⭐ 3,558 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/DamRsn/NeuralNote) · [官网](https://neuralnote.co/) · 个人维护
 
-**音乐人/制作人的 DAW 内音频转 MIDI 插件**
+**音频转 MIDI 的 DAW 插件：录音或拖入音频即可转录**
 
-运行于 DAW 内的 AudioFX 插件（VST3/AU/Standalone），使用 MuScriptor 模型（103M–1.4B 参数 transformer）将音频转录为多乐器 MIDI，音符按乐器分组并内置合成器回放。转录完全本地运行，GPU 经 Metal/Vulkan、CPU 亦可。支持现场录音或拖入音频文件、后台转录可暂停续跑、拖放 MIDI 到音轨。模型以 GGUF 形式从 Hugging Face 下载（约 210 MB–2.7 GB），首次启动需在应用内下载模型。
+NeuralNote 是一个音频转 MIDI 的转写插件，提供 VST3/AU/Standalone 三种形态，加载在音轨上使用。工作流程：录制实时音频或拖入音频文件（.wav/.aiff/.flac/.mp3/.ogg/.m4a），选择要转写的乐器或让模型自动检测，点击转写后 MIDI 填入钢琴卷帘，可中途暂停恢复，最后将 MIDI 拖放到 MIDI 轨或保存为文件。v2 转用 Kyutai/Mirelo 的 MuScriptor 模型（103M–1.4B 参数），支持多乐器转写与内置多乐器合成试听；转写完全本地运行（GPU 走 Metal/Vulkan，CPU 可用），仅联网下载模型和检查更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多乐器音频转录，音符按乐器分组，内置多乐器合成器
-- 完全本地推理，支持 Metal/Vulkan GPU 与 CPU
-- 转录后台运行、可暂停恢复，结果可拖放导出 MIDI
-- 提供 small/medium/large 三档模型，按速度与质量取舍
+- 多乐器转写：可转写整轨混音，音符按乐器分组
+- 内置多乐器合成器，支持每乐器增益/静音/独奏试听
+- 转写后台运行、可暂停恢复，跨插件/DAW 会话续跑
+- 通过 Metal/Vulkan 支持 GPU，CPU 亦可运行
 
 ## 适用场景
 
-- 把录音或音频文件转成 MIDI 在 DAW 里编辑
-- 对整轨混音做分乐器的 MIDI 抄谱
-- DAW 内实时录制演奏并即时转录为 MIDI
+- 在 DAW 中把演奏录音或音频文件转成可编辑的 MIDI
+- 对整轨混音做多乐器转写并分乐器导出
+- 音乐制作中从音频快速获取 MIDI 轨
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L3: NeuralNote is the audio plugin that brings **state-of-the-art audio-to-MIDI transcription** into your favorite Digit
-> L14: - **A new, much more capable transcription model.** v2 replaces Spotify's Basic Pitch with
-> L24: - **Still fully local.** Transcription runs on your machine, on the GPU or the CPU, and your audio never leaves it.
+> L49: NeuralNote is a simple AudioFX plugin (VST®3/AU/Standalone app) that you apply to the track you want to transcribe.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DamRsn/NeuralNote 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 3254 --> 3580
-    line [3309, 3318, 3326, 3332, 3341, 3348, 3357, 3281, 3427, 3447, 3457, 3464, 3470, 3473, 3476, 3481, 3488, 3497, 3507, 3512, 3515, 3521, 3531, 3538, 3544, 3550, 3553]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 3254 --> 3585
+    line [3318, 3326, 3332, 3341, 3348, 3357, 3281, 3427, 3447, 3457, 3464, 3470, 3473, 3476, 3481, 3488, 3497, 3507, 3512, 3515, 3521, 3531, 3538, 3544, 3550, 3553, 3558]
 ```
 
-2026-10-27 3,309 → 2026-11-29 3,553（+244）
+2026-10-28 3,318 → 2026-11-30 3,558（+240）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `429dd08244c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3d14d9d943ba` · [字段定义](../../DATASET.md)*

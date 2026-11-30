@@ -1,6 +1,6 @@
 # filippostanghellini/DocFinder
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/filippostanghellini/DocFinder) · [官网](https://filippostanghellini.github.io/DocFinder/) · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/filippostanghellini/DocFinder) · [官网](https://filippostanghellini.github.io/DocFinder/) · 个人维护
 
 **本地优先的文档语义搜索与问答桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "filippostanghellini/DocFinder 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 34 --> 41
+    line [35, 36, 37, 40]
 ```
 
-2026-10-27 35 → 2026-11-29 37（+2）
+2026-10-28 35 → 2026-11-30 40（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # joutvhu/mapigate
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/joutvhu/mapigate) · [官网](https://www.npmjs.com/package/mapigate) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/joutvhu/mapigate) · [官网](https://www.npmjs.com/package/mapigate) · 个人维护
 
 **面向 AI 编程助手的本地模型网关与 Token 优化器**
 
@@ -41,6 +41,18 @@
 > L3: ### Local-first AI model gateway and token optimizer for coding assistants
 > L18: Mapigate is a local API gateway that runs on your machine (Node.js, single port `20128`). Coding tools send request
 > L25: |**Providers**|152+ built in: 32 runtime (OAuth / custom auth: Claude, OpenAI, Gemini, Copilot, Codex, Kiro, Cursor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joutvhu/mapigate 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-29 4 → 2026-11-30 4（+0）
 
 
 ---

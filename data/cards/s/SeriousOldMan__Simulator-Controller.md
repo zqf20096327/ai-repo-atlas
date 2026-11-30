@@ -1,6 +1,6 @@
 # SeriousOldMan/Simulator-Controller
 
-⭐ 465 · AutoHotkey · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
+⭐ 465 · AutoHotkey · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
 
 **模拟赛车玩家的 AI 赛车助手与自动化控制套件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SeriousOldMan/Simulator-Controller 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29"]
+    title "SeriousOldMan/Simulator-Controller 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 451 --> 466
-    line [453, 454, 452, 456, 457, 458, 459, 461, 463, 465]
+    line [453, 454, 452, 456, 457, 458, 459, 461, 463, 465, 465]
 ```
 
-2026-10-27 453 → 2026-11-29 465（+12）
+2026-10-28 453 → 2026-11-30 465（+12）
 
 
 ---

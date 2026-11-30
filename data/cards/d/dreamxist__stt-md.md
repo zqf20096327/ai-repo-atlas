@@ -1,6 +1,6 @@
 # dreamxist/stt-md
 
-⭐ 12 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dreamxist/stt-md) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dreamxist/stt-md) · 个人维护
 
 **本地录音转写并生成 Markdown 会议笔记的 macOS 菜单栏应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dreamxist/stt-md 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "dreamxist/stt-md 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 10, 11, 12]
+    line [10, 11, 10, 11, 12, 12]
 ```
 
-2026-10-27 10 → 2026-11-29 12（+2）
+2026-10-28 10 → 2026-11-30 12（+2）
 
 
 ---

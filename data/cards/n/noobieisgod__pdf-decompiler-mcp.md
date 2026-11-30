@@ -1,6 +1,6 @@
 # noobieisgod/pdf-decompiler-mcp
 
-⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/noobieisgod/pdf-decompiler-mcp) · 个人维护
+⭐ 17 · JavaScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/noobieisgod/pdf-decompiler-mcp) · 个人维护
 
 **本地安全优先的 PDF 解析 MCP 服务器：给 AI agent 提供可溯源证据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noobieisgod/pdf-decompiler-mcp 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 17（+0）
 
 
 ---

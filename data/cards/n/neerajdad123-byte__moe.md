@@ -1,6 +1,6 @@
 # neerajdad123-byte/moe
 
-⭐ 11 · Cuda · MIT · 推送 2026-11-01 · [GitHub](https://github.com/neerajdad123-byte/moe) · 个人维护
+⭐ 12 · Cuda · MIT · 推送 2026-11-01 · [GitHub](https://github.com/neerajdad123-byte/moe) · 个人维护
 
 **在 6GB 笔记本 GPU 上以约 68 tok/s 运行 Qwen3.6-35B MoE 的本地推理运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "neerajdad123-byte/moe 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-18", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-18 10 → 2026-11-29 11（+1）
+2026-11-18 10 → 2026-11-30 12（+2）
 
 
 ---

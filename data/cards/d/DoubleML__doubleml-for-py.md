@@ -1,6 +1,6 @@
 # DoubleML/doubleml-for-py
 
-⭐ 805 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/DoubleML/doubleml-for-py) · [官网](https://docs.doubleml.org) · 组织维护
+⭐ 806 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/DoubleML/doubleml-for-py) · [官网](https://docs.doubleml.org) · 组织维护
 
 **Python 双重/去偏机器学习因果推断库：估计处理效应并做统计推断**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DoubleML/doubleml-for-py 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 794 --> 806
-    line [795, 798, 799, 800, 802, 801, 803, 804, 805]
+    title "DoubleML/doubleml-for-py 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 794 --> 807
+    line [795, 798, 799, 800, 802, 801, 803, 804, 805, 806]
 ```
 
-2026-10-27 795 → 2026-11-29 805（+10）
+2026-10-28 795 → 2026-11-30 806（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # DenCentipede/ai--manus
 
-⭐ 162 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DenCentipede/ai--manus) · 个人维护
+⭐ 39 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DenCentipede/ai--manus) · 个人维护
 
 **面向日常任务的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 宣称的自主 AI Agent 系统，定位为在沙箱环境中运行工具
 ```mermaid
 xychart-beta
     title "DenCentipede/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 62 --> 281
-    line [80, 263, 162, 162]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 17 --> 285
+    line [80, 263, 162, 39]
 ```
 
-2026-11-13 80 → 2026-11-29 162（+82）
+2026-11-13 80 → 2026-11-30 39（-41）
 
 
 ---

@@ -1,6 +1,6 @@
 # deepsleep520/DSHHarness
 
-⭐ 21 · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/deepsleep520/DSHHarness) · [官网](https://github.com/deepsleep520/DSHHarness/releases/latest) · 个人维护 · 中文 README
+⭐ 20 · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/deepsleep520/DSHHarness) · [官网](https://github.com/deepsleep520/DSHHarness/releases/latest) · 个人维护 · 中文 README
 
 **安卓 App：PRoot 沙箱内跑 Alpine Linux 与 AI 编程助手 dsh**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepsleep520/DSHHarness 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-29"]
+    title "deepsleep520/DSHHarness 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-29", "2026-11-30"]
     y-axis "stars" 15 --> 22
-    line [16, 18, 16, 19, 20, 21]
+    line [16, 18, 16, 19, 20, 21, 20]
 ```
 
-2026-10-27 16 → 2026-11-29 21（+5）
+2026-10-28 16 → 2026-11-30 20（+4）
 
 
 ---

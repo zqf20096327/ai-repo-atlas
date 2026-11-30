@@ -1,6 +1,6 @@
 # kbhujbal/LungGuardianAI-pneumonia_detection_from_chest_xrays_with_transfer_learning
 
-⭐ 25 · Python · MIT · 推送 2025-12-03 · [GitHub](https://github.com/kbhujbal/LungGuardianAI-pneumonia_detection_from_chest_xrays_with_transfer_learning) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **胸片肺炎病灶目标检测项目：EfficientNetV2+Faster R-CNN 定位阴影**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

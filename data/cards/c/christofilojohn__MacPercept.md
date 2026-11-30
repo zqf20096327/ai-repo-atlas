@@ -1,6 +1,6 @@
 # christofilojohn/MacPercept
 
-⭐ 13 · Swift · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/christofilojohn/MacPercept) · [官网](https://macvisiontools.pages.dev/) · 个人维护
+⭐ 13 · Swift · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/christofilojohn/MacPercept) · [官网](https://perceptapp.pages.dev/) · 个人维护
 
 **macOS 菜单栏应用，在本地实时运行计算机视觉模型**
 
@@ -46,12 +46,12 @@ Percept 是一个常驻 macOS 菜单栏的本地推理应用，支持四种模�
 ```mermaid
 xychart-beta
     title "christofilojohn/MacPercept 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-11-29"]
+    x-axis ["2026-11-20", "2026-11-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-20 13 → 2026-11-29 13（+0）
+2026-11-20 13 → 2026-11-30 13（+0）
 
 
 ---

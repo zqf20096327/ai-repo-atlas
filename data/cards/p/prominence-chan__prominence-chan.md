@@ -1,6 +1,6 @@
 # prominence-chan/prominence-chan
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/prominence-chan/prominence-chan) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/prominence-chan/prominence-chan) · 个人维护
 
 **运行在 Claude Code 上的被动响应型 Discord 机器人**
 
@@ -40,6 +40,18 @@
 > L6: runs on claude code
 > L9:  i'm a discord bot. i read everything and say something when it's worth saying (usually it isn't)
 > L19:  text&nbsp;me&nbsp;tasks&nbsp;and&nbsp;i&nbsp;do&nbsp;them&nbsp;on&nbsp;your&nbsp;computer
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prominence-chan/prominence-chan 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-29 3 → 2026-11-30 4（+1）
 
 
 ---

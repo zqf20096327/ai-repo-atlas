@@ -1,10 +1,10 @@
 # JosssphZhou/poki
 
-⭐ 2,217 · Swift · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护 · 中文 README
+⭐ 2,303 · Swift · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护
 
-**在 iPhone 上直接运行、代用户操作手机应用的 GUI agent 应用**
+**运行在 iPhone 上的开源手机操作 agent，替你点按、输入、滑动**
 
-Poki 是一个安装并运行在 iPhone 上的开源 agent 应用：读取屏幕，在真实应用内执行点按、输入、滑动等操作，用户通过自有模型账号（ChatGPT Plus/Pro 登录或 API key）驱动。支付、删除、Wallet 等操作强制弹出确认；支持聊天指令、Action Button 长按或 Siri 触发，可保存常用技能，安装后无需连接电脑独立运行。需 iOS 18+ 的 iPhone，初次安装需经 Mac 或 Windows PC 完成，免费 Apple 账号签名为 7 天需续期。
+开源 iOS agent 应用，直接安装在 iPhone 上运行：读取屏幕内容，在真实应用内执行点按、输入、滚动等操作。安装需从 Mac 或 Windows 通过编码 agent 或安装包完成一次部署，之后脱离电脑独立运行；用户接入自己的模型账号（ChatGPT 订阅登录或多家 API key）。提供权限确认机制：支付、删除、钱包操作会暂停等待用户批准；支持保存技能重复调用、Dynamic Island 显示状态、锁屏时暂停。许可证 AGPL-3.0-only，要求 iOS 18 及以上设备。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Poki 是一个安装并运行在 iPhone 上的开源 agent 应用：读取屏幕
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取屏幕并在真实应用内执行点按/输入/滑动
-- 使用用户自有模型账号：ChatGPT 登录或多家 API key
-- 支付、删除、Wallet 操作强制确认
-- 安装后独立于电脑运行，支持保存技能与语音对话
+- 在真实应用内读取屏幕并执行点按/输入/滚动操作
+- 支付、删除、Wallet 操作强制等待用户确认
+- 安装后脱离电脑独立运行，支持保存技能一键/语音调用
+- 接入自有模型账号：ChatGPT 订阅或多家 API key
 
 ## 适用场景
 
-- 让 agent 在 iPhone 上代为完成查天气、建备忘录等日常操作
-- 把重复步骤保存为技能一键或语音启动
-- 跨两个应用并行执行任务（iPhone 分屏）
+- 让 agent 代办日常琐事：查天气、记笔记、点外卖
+- 把重复操作保存为技能，从主屏或语音一键触发
+- 在手机上无人值守完成多步骤任务，敏感操作仍需人工批准
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ Poki 是一个安装并运行在 iPhone 上的开源 agent 应用：读取屏幕
 ## 证据(README 行号)
 
 > L23: Poki is an open-source iPhone agent that operates your entire iPhone for you. The Poki app runs directly on your iP
-> L48: 2. **Connect and add your model account.** Accept **Trust**, turn on Developer Mode and Automation Mode when iOS as
+> L41: 1. **Install once from a Mac or Windows PC.** Connect and unlock your iPhone over USB (a free Apple Account works),
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "JosssphZhou/poki 星数(近 9 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 1590 --> 2274
-    line [1647, 1696, 1741, 1830, 1889, 2075, 2141, 2197, 2217]
+    title "JosssphZhou/poki 星数(近 10 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 1582 --> 2368
+    line [1647, 1696, 1741, 1830, 1889, 2075, 2141, 2197, 2217, 2303]
 ```
 
-2026-11-20 1,647 → 2026-11-29 2,217（+570）
+2026-11-20 1,647 → 2026-11-30 2,303（+656）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `a4261487a04d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6a44a78197cf` · [字段定义](../../DATASET.md)*

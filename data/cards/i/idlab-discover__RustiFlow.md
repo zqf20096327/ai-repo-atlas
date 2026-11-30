@@ -1,6 +1,6 @@
 # idlab-discover/RustiFlow
 
-⭐ 28 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/idlab-discover/RustiFlow) · [官网](https://idlab-discover.github.io/RustiFlow) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/idlab-discover/RustiFlow) · [官网](https://idlab-discover.github.io/RustiFlow) · 组织维护
 
 **Rust+eBPF 的网络流量特征提取工具，面向入侵检测等场景**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "idlab-discover/RustiFlow 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-10-27 28 → 2026-11-29 28（+0）
+2026-10-28 28 → 2026-11-30 28（+0）
 
 
 ---

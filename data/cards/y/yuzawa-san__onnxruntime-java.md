@@ -1,6 +1,6 @@
 # yuzawa-san/onnxruntime-java
 
-⭐ 37 · Java · MIT · 推送 2026-11-23 · [GitHub](https://github.com/yuzawa-san/onnxruntime-java) · 个人维护
+⭐ 37 · Java · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yuzawa-san/onnxruntime-java) · 个人维护
 
 **Java 版 ONNX Runtime 绑定：基于 FFI API 运行 ONNX 模型推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuzawa-san/onnxruntime-java 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-10-27 36 → 2026-11-29 37（+1）
+2026-10-28 36 → 2026-11-30 37（+1）
 
 
 ---

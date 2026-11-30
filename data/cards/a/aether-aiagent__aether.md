@@ -1,6 +1,6 @@
 # aether-aiagent/aether
 
-⭐ 42 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aether-aiagent/aether) · [官网](https://aether-aiagent.github.io/aether/) · 个人维护
+⭐ 43 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aether-aiagent/aether) · [官网](https://aether-aiagent.github.io/aether/) · 个人维护
 
 **Android 本地 AI Agent 应用：手机上运行带工具与本地 Linux 环境的 LLM 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aether-aiagent/aether 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 37 --> 43
-    line [38, 41, 40, 41, 42, 42]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 37 --> 44
+    line [38, 41, 40, 41, 42, 43]
 ```
 
-2026-11-21 38 → 2026-11-29 42（+4）
+2026-11-21 38 → 2026-11-30 43（+5）
 
 
 ---

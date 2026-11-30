@@ -1,6 +1,6 @@
 # explosion/spacy-transformers
 
-⭐ 1,411 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/explosion/spacy-transformers) · [官网](https://spacy.io/usage/embeddings-transformers) · 组织维护
+⭐ 1,412 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/explosion/spacy-transformers) · [官网](https://spacy.io/usage/embeddings-transformers) · 组织维护
 
 **让 spaCy 管线直接使用 Hugging Face 预训练 transformer 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "explosion/spacy-transformers 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-30"]
     y-axis "stars" 1410 --> 1413
-    line [1412, 1411, 1412, 1411, 1412, 1411, 1411]
+    line [1412, 1411, 1412, 1411, 1412, 1411, 1412]
 ```
 
-2026-10-27 1,412 → 2026-11-29 1,411（-1）
+2026-10-28 1,412 → 2026-11-30 1,412（+0）
 
 
 ---

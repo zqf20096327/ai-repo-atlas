@@ -1,6 +1,6 @@
 # 1837620622/cto-new-openai-proxy
 
-⭐ 46 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/1837620622/cto-new-openai-proxy) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-04-18 · [GitHub](https://github.com/1837620622/cto-new-openai-proxy) · 个人维护 · 中文 README
 
 **把 cto.new 免费模型反代成 OpenAI/Anthropic 兼容 API 的账号池代理**
 
@@ -45,12 +45,12 @@ Go 编写的反向代理：批量注册 cto.new（Engine Labs）免费账号，�
 ```mermaid
 xychart-beta
     title "1837620622/cto-new-openai-proxy 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-30"]
     y-axis "stars" 44 --> 48
-    line [45, 46, 47, 46, 46]
+    line [45, 46, 47, 46, 45]
 ```
 
-2026-10-27 45 → 2026-11-29 46（+1）
+2026-10-28 45 → 2026-11-30 45（+0）
 
 
 ---

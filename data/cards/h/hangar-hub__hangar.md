@@ -1,6 +1,6 @@
 # hangar-hub/hangar
 
-⭐ 4 · Go · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/hangar-hub/hangar) · [官网](https://hangar.page) · 组织维护
+⭐ 5 · Go · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/hangar-hub/hangar) · [官网](https://hangar.page) · 组织维护
 
 **自托管模型与数据集仓库：私有 Hugging Face Hub 替代与镜像**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hangar-hub/hangar 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-29"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "hangar-hub/hangar 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-23 3 → 2026-11-29 4（+1）
+2026-11-23 3 → 2026-11-30 5（+2）
 
 
 ---

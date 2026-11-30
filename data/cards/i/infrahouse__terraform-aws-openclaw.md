@@ -1,6 +1,6 @@
 # infrahouse/terraform-aws-openclaw
 
-⭐ 20 · HCL · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/infrahouse/terraform-aws-openclaw) · [官网](https://infrahouse.github.io/terraform-aws-openclaw) · 组织维护
+⭐ 20 · HCL · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/infrahouse/terraform-aws-openclaw) · [官网](https://infrahouse.github.io/terraform-aws-openclaw) · 组织维护
 
 **在 AWS 上一键部署 OpenClaw AI agent 网关的 Terraform 模块**
 
@@ -46,12 +46,12 @@ Terraform 模块，在 AWS 上部署 OpenClaw AI agent 网关：EC2 后端挂 AL
 ```mermaid
 xychart-beta
     title "infrahouse/terraform-aws-openclaw 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CursedPrograms/AetherCanvas-AI
 
-⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CursedPrograms/AetherCanvas-AI) · [官网](https://cursedprograms.github.io/AetherCanvas-AI/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CursedPrograms/AetherCanvas-AI) · [官网](https://cursedprograms.github.io/AetherCanvas-AI/) · 个人维护
 
 **本地 GPU 视觉生成 Web 应用：文生图、改图、修补、扩图与视频**
 
@@ -41,6 +41,18 @@
 > L13: **One local web app for visual AI.** A **Flask server** — web UI and JSON API — for text-to-image
 > L78: itself — it drives a **ComfyUI** backend over HTTP, patching the API-format workflow in this repo
 > L125: - **GPU:** NVIDIA with 6 GB VRAM or more (tested on an RTX 2060 6 GB).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CursedPrograms/AetherCanvas-AI 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 12 --> 25
+    line [13, 24]
+```
+
+2026-11-29 13 → 2026-11-30 24（+11）
 
 
 ---

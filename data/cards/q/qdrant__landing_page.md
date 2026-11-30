@@ -1,6 +1,6 @@
 # qdrant/landing_page
 
-⭐ 63 · SCSS · 推送 2026-11-28 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
+⭐ 63 · SCSS · 推送 2026-11-29 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
 
 **Qdrant 官网 qdrant.tech 的 Hugo 源码仓库，供贡献者维护站点内容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/landing_page 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 61 --> 64
     line [62, 63, 62, 63, 63]
 ```
 
-2026-10-27 62 → 2026-11-29 63（+1）
+2026-10-28 62 → 2026-11-30 63（+1）
 
 
 ---

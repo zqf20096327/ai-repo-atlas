@@ -46,12 +46,12 @@ ACM Computing Surveys 2025 论文 "Continual Learning of Large Language Models: 
 ```mermaid
 xychart-beta
     title "Wang-ML-Lab/llm-continual-learning-survey 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-26", "2026-11-30"]
     y-axis "stars" 566 --> 570
     line [567, 568, 569, 569]
 ```
 
-2026-10-27 567 → 2026-11-29 569（+2）
+2026-10-28 567 → 2026-11-30 569（+2）
 
 
 ---

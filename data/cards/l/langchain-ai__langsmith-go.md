@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-go
 
-⭐ 34 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/langchain-ai/langsmith-go) · 组织维护
+⭐ 34 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/langchain-ai/langsmith-go) · 组织维护
 
 **LangSmith 官方 Go SDK：在 Go 应用中访问其 REST API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-go 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 32 --> 35
     line [34, 33, 34, 34]
 ```
 
-2026-10-27 34 → 2026-11-29 34（+0）
+2026-10-28 34 → 2026-11-30 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # karamage/cc-harness-studio
 
-⭐ 3 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/karamage/cc-harness-studio) · [官网](https://karamage.github.io/cc-harness-studio/) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/karamage/cc-harness-studio) · [官网](https://karamage.github.io/cc-harness-studio/) · 个人维护 · 中文 README
 
 **为 Claude Code 用户提供可视化设计、仿真与验证 AI harness 的桌面工作室**
 
@@ -39,6 +39,18 @@
 
 > L11:  It parses your repository's Markdown, JSON, and scripts into a single Unified Harness Graph IR so you can visually
 > L44: **CC Harness Studio** reads all of those scattered repository assets into a single **Unified Harness Graph IR** (`h
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "karamage/cc-harness-studio 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-11-29 3 → 2026-11-30 11（+8）
 
 
 ---

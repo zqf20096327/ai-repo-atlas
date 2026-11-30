@@ -1,6 +1,6 @@
 # Sallyn0225/gemini-rss-app
 
-⭐ 86 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/Sallyn0225/gemini-rss-app) · [官网](https://nsyc.sallyn.top/) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-03-03 · [GitHub](https://github.com/Sallyn0225/gemini-rss-app) · [官网](https://nsyc.sallyn.top/) · 个人维护 · 中文 README
 
 **面向多媒体企划/声优情报的 RSS 聚合 + AI 翻译总结阅读器**
 
@@ -47,12 +47,12 @@ Web 应用，聚合多个 RSS 源（官方账号、企划情报、活动信息�
 ```mermaid
 xychart-beta
     title "Sallyn0225/gemini-rss-app 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 85 --> 87
-    line [86, 86]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 84 --> 87
+    line [86, 85]
 ```
 
-2026-10-27 86 → 2026-11-29 86（+0）
+2026-10-28 86 → 2026-11-30 85（-1）
 
 
 ---

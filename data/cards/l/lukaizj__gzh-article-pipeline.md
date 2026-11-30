@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lukaizj/gzh-article-pipeline 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
+    title "lukaizj/gzh-article-pipeline 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 20 --> 30
-    line [21, 27, 29]
+    line [21, 27, 29, 29]
 ```
 
-2026-11-26 21 → 2026-11-29 29（+8）
+2026-11-26 21 → 2026-11-30 29（+8）
 
 
 ---

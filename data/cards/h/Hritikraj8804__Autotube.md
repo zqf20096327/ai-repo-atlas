@@ -1,6 +1,6 @@
 # Hritikraj8804/Autotube
 
-⭐ 84 · Python · MIT · 推送 2025-12-16 · [GitHub](https://github.com/Hritikraj8804/Autotube) · 个人维护
+⭐ 83 · Python · MIT · 推送 2025-12-16 · [GitHub](https://github.com/Hritikraj8804/Autotube) · 个人维护
 
 **自动化 YouTube Shorts 生产流水线：主题到成片发布一站完成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hritikraj8804/Autotube 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-27", "2026-11-29"]
+    title "Hritikraj8804/Autotube 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 80 --> 85
-    line [81, 82, 83, 84]
+    line [81, 82, 83, 84, 83]
 ```
 
-2026-10-27 81 → 2026-11-29 84（+3）
+2026-10-28 81 → 2026-11-30 83（+2）
 
 
 ---

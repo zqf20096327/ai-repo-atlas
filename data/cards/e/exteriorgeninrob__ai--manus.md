@@ -1,6 +1,6 @@
 # exteriorgeninrob/ai--manus
 
-⭐ 129 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/exteriorgeninrob/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/exteriorgeninrob/ai--manus) · 个人维护
 
 **面向日常小任务的自主 AI Agent：代写并运行代码、控制浏览器**
 
@@ -45,12 +45,12 @@ README 描述的自主 AI Agent 系统，声称可在沙箱环境运行工具与
 ```mermaid
 xychart-beta
     title "exteriorgeninrob/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 57 --> 215
-    line [70, 202, 129, 129]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 10 --> 219
+    line [70, 202, 129, 27]
 ```
 
-2026-11-13 70 → 2026-11-29 129（+59）
+2026-11-13 70 → 2026-11-30 27（-43）
 
 
 ---

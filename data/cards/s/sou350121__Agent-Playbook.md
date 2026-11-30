@@ -1,6 +1,6 @@
 # sou350121/Agent-Playbook
 
-⭐ 15 · PowerShell · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/sou350121/Agent-Playbook) · 个人维护 · 中文 README
+⭐ 15 · PowerShell · CC-BY-4.0 · 推送 2026-11-29 · [GitHub](https://github.com/sou350121/Agent-Playbook) · 个人维护 · 中文 README
 
 **AI Agent 工程情报库：每日过滤评级资讯并沉淀理论/速查/预测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sou350121/Agent-Playbook 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
     y-axis "stars" 12 --> 16
     line [14, 13, 14, 15, 15]
 ```
 
-2026-10-27 14 → 2026-11-29 15（+1）
+2026-10-28 14 → 2026-11-30 15（+1）
 
 
 ---

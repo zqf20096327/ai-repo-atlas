@@ -1,6 +1,6 @@
 # matrixsmaster/ligguf
 
-⭐ 10 · C++ · 推送 2026-04-04 · [GitHub](https://github.com/matrixsmaster/ligguf) · 个人维护
+⭐ 11 · C++ · 推送 2026-04-04 · [GitHub](https://github.com/matrixsmaster/ligguf) · 个人维护
 
 **给开发者的无依赖微型 GGUF 本地推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matrixsmaster/ligguf 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 11（+1）
 
 
 ---

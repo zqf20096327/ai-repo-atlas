@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "William-Robert-Robertson/WildCamera 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "William-Robert-Robertson/WildCamera 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 23 --> 26
-    line [24, 25, 24, 25, 25]
+    line [25, 24, 25, 25]
 ```
 
-2026-10-27 24 → 2026-11-29 25（+1）
+2026-10-28 25 → 2026-11-30 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hermes-Deck/hermes-deck
 
-⭐ 49 · JavaScript · 推送 2026-11-26 · [GitHub](https://github.com/Hermes-Deck/hermes-deck) · 组织维护
+⭐ 49 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/Hermes-Deck/hermes-deck) · 组织维护
 
 **管理 Hermes agent 的桌面客户端：聊天、监控与控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hermes-Deck/hermes-deck 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-30"]
     y-axis "stars" 48 --> 53
     line [52, 51, 50, 49, 50, 49, 49]
 ```
 
-2026-10-27 52 → 2026-11-29 49（-3）
+2026-10-28 52 → 2026-11-30 49（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # kylepelham/Drift
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kylepelham/Drift) · [官网](https://driftagent.dev) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kylepelham/Drift) · [官网](https://driftagent.dev) · 个人维护
 
 **Windows 桌面 AI 编码代理：Rust 引擎管理多模型编码会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kylepelham/Drift 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-30"]
     y-axis "stars" 15 --> 20
     line [16, 17, 16, 18, 17, 18, 19, 19]
 ```
 
-2026-10-27 16 → 2026-11-29 19（+3）
+2026-10-28 16 → 2026-11-30 19（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # smitroy4/GST-Sutra
 
-⭐ 3 · JavaScript · 推送 2026-11-20 · [GitHub](https://github.com/smitroy4/GST-Sutra) · [官网](https://gst-sutra.smitroy.com) · 个人维护
+⭐ 3 · JavaScript · 推送 2026-11-29 · [GitHub](https://github.com/smitroy4/GST-Sutra) · [官网](https://gst-sutra.smitroy.com) · 个人维护
 
 **面向印度小商户的 GST 税务问答 RAG 机器人，答案附出处**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smitroy4/GST-Sutra 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 3（+0）
 
 
 ---

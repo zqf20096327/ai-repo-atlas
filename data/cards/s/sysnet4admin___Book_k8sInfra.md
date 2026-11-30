@@ -1,6 +1,6 @@
 # sysnet4admin/_Book_k8sInfra
 
-⭐ 504 · Shell · 推送 2026-11-26 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 组织维护
+⭐ 504 · Shell · 推送 2026-11-29 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 组织维护
 
 **韩国 Kubernetes/Docker 图书配套的动手实验代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sysnet4admin/_Book_k8sInfra 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-21", "2026-11-28", "2026-11-30"]
     y-axis "stars" 501 --> 505
     line [502, 504, 504]
 ```
 
-2026-11-21 502 → 2026-11-29 504（+2）
+2026-11-21 502 → 2026-11-30 504（+2）
 
 
 ---

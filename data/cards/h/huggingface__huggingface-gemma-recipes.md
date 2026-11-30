@@ -44,13 +44,13 @@ Hugging Face 维护的 Gemma 模型食谱仓库：提供最小化上手示例，
 
 ```mermaid
 xychart-beta
-    title "huggingface/huggingface-gemma-recipes 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
+    title "huggingface/huggingface-gemma-recipes 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-29", "2026-11-30"]
     y-axis "stars" 303 --> 306
-    line [304, 305, 304]
+    line [304, 305, 304, 304]
 ```
 
-2026-10-27 304 → 2026-11-29 304（+0）
+2026-10-28 304 → 2026-11-30 304（+0）
 
 
 ---

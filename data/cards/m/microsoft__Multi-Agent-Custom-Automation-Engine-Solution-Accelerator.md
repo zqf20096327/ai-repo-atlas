@@ -1,6 +1,6 @@
 # microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator
 
-⭐ 900 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator) · 组织维护
+⭐ 901 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator) · 组织维护
 
 **面向企业的多 AI Agent 任务自动化参考应用（Azure 部署模板）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator 星数(近 8 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 891 --> 901
-    line [892, 895, 897, 898, 897, 898, 900, 900]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 891 --> 902
+    line [892, 895, 897, 898, 897, 898, 900, 901]
 ```
 
-2026-10-26 892 → 2026-11-29 900（+8）
+2026-10-27 892 → 2026-11-30 901（+9）
 
 
 ---

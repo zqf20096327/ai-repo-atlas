@@ -1,6 +1,6 @@
 # voltyx01/singularity
 
-⭐ 4 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/voltyx01/singularity) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **协调 Claude Code 与 Antigravity CLI 多代理并行开发的桥接工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

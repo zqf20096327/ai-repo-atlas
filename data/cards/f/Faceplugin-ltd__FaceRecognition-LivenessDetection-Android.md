@@ -45,13 +45,13 @@ FacePlugin 的 Android SDK 仓库，包含引擎二进制（facerecognitionsdk.a
 
 ```mermaid
 xychart-beta
-    title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Android 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29"]
+    title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Android 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 473 --> 477
-    line [475, 476, 474]
+    line [475, 476, 474, 474]
 ```
 
-2026-11-25 475 → 2026-11-29 474（-1）
+2026-11-25 475 → 2026-11-30 474（-1）
 
 
 ---

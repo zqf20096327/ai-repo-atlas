@@ -1,6 +1,6 @@
 # kzw-ai/word-learning-system
 
-⭐ 25 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/kzw-ai/word-learning-system) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kzw-ai/word-learning-system) · 个人维护 · 中文 README
 
 **面向中级汉语学习者的自适应词汇学习系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kzw-ai/word-learning-system 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-14", "2026-11-29"]
+    title "kzw-ai/word-learning-system 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-14", "2026-11-29", "2026-11-30"]
     y-axis "stars" 24 --> 27
-    line [26, 25, 26, 25]
+    line [26, 25, 26, 25, 25]
 ```
 
-2026-10-27 26 → 2026-11-29 25（-1）
+2026-10-28 26 → 2026-11-30 25（-1）
 
 
 ---

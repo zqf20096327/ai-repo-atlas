@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lightunicon/ai-retail-operations-showcase 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    title "lightunicon/ai-retail-operations-showcase 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-11-26 8 → 2026-11-29 9（+1）
+2026-11-26 8 → 2026-11-30 9（+1）
 
 
 ---

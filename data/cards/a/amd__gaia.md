@@ -1,10 +1,10 @@
 # amd/gaia
 
-⭐ 1,633 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
+⭐ 1,639 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
 
-**AMD 面向开发者在 Ryzen AI PC 上本地构建 AI agent 的框架**
+**为开发者提供在 AMD Ryzen AI 上本地运行 AI agent 的 SDK 与工具**
 
-GAIA 是 AMD 开源的 agent 构建框架与运行环境：通过 SKILL.md 技能、评测基准和 gaia eval agent --fix 自修复循环构建 agent harness，默认在 AMD Ryzen AI 硬件上本地推理。提供桌面应用与终端 UI 两类入口，底层有 Python（gaiapy）与 C++（gaiacpp）两个可切换 harness，附 Agent SDK 基类、50+ 文件格式的 RAG 索引检索、Whisper/Kokoro 语音与 Qwen3-VL 视觉能力。需 AMD Ryzen AI 300 系列以上处理器，最低 16GB 内存。
+GAIA 是 AMD 开源的 agent 工厂，提供 Python/C++ 两套 agent harness（gaiapy/gaiacpp）、SDK 基类、技能系统（SKILL.md）、评测与自动修复循环（gaia eval agent --fix）。内置旗舰 GAIA agent 覆盖对话、文档、数据、网页、记忆与技能，配套桌面应用与终端 UI，支持 RAG 文档索引、Whisper/Kokoro 语音、Qwen3-VL 视觉抽取与 MCP 外接工具。默认本地推理，依赖 Lemonade Server，可选 Fireworks AI/AMD LLM Gateway 云端聊天；硬件要求 AMD Ryzen AI 处理器（macOS 为 Apple Silicon）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ GAIA 是 AMD 开源的 agent 构建框架与运行环境：通过 SKILL.md 技�
 
 ## 能力要点
 
-- Skills + eval 基准 + --fix 自修复循环的 Agent Factory
-- Python 与 C++ 两个可互换 harness，C++ 版无 Python 依赖
+- Agent SDK 与 C++17 移植框架，支持嵌入原生应用
+- gaia eval agent --fix 自动修补失败评测场景
 - RAG 支持 50+ 文件格式的索引与语义检索
-- 可选 Fireworks AI / AMD LLM Gateway 云端 chat 及 local_ai_only 网络策略
+- SKILL.md 无代码扩展 agent 能力
 
 ## 适用场景
 
-- 在 Ryzen AI PC 上离线/气隙环境运行本地 agent
-- 用 SDK 构建带工具编排的自定义 agent harness
-- 对本地文档做索引与语义问答
-- 通过 SKILL.md 无代码扩展 agent 能力
+- 在 Ryzen AI PC 上离线部署本地 agent
+- 为医疗、金融等场景构建隐私优先的 agent 应用
+- 用 SDK 快速组合技能与工具开发自定义 harness
 
 ## 场景标签
 
@@ -39,21 +38,20 @@ GAIA 是 AMD 开源的 agent 构建框架与运行环境：通过 SKILL.md 技�
 ## 证据(README 行号)
 
 > L14: **GAIA** is AMD's open-source agent factory. It uses coding-agent skills, evals and an auto-fix loop to improve and
-> L48: The SDK is the base layer under the GAIA agent. A minimal harness is a class with a prompt and tools:
-> L61: - **Agent Factory** — Skills, an eval benchmark, and `gaia eval agent --fix`, which patches failing scenarios and r
+> L62: - **Agent SDK** — Base class with tool orchestration, state management, and error recovery
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "amd/gaia 星数(近 19 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 1594 --> 1636
-    line [1597, 1599, 1600, 1601, 1604, 1597, 1617, 1620, 1621, 1623, 1624, 1625, 1626, 1628, 1632, 1633, 1632, 1633, 1633]
+    title "amd/gaia 星数(近 18 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 1593 --> 1643
+    line [1599, 1600, 1601, 1604, 1597, 1617, 1620, 1621, 1623, 1624, 1625, 1626, 1628, 1632, 1633, 1632, 1633, 1639]
 ```
 
-2026-10-27 1,597 → 2026-11-29 1,633（+36）
+2026-10-28 1,599 → 2026-11-30 1,639（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `ac5bfcc3711f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a889ed68e046` · [字段定义](../../DATASET.md)*

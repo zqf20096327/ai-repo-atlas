@@ -1,6 +1,6 @@
 # piomin/spring-ai-showcase
 
-⭐ 72 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/piomin/spring-ai-showcase) · [官网](https://piotrminkowski.com) · 个人维护
+⭐ 73 · Java · MIT · 推送 2026-11-19 · [GitHub](https://github.com/piomin/spring-ai-showcase) · [官网](https://piotrminkowski.com) · 个人维护
 
 **Spring AI 框架示例应用：演示聊天、RAG、多模态等集成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "piomin/spring-ai-showcase 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-26", "2026-11-29"]
+    title "piomin/spring-ai-showcase 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 70 --> 74
-    line [71, 72, 73, 72]
+    line [71, 72, 73, 72, 73]
 ```
 
-2026-10-27 71 → 2026-11-29 72（+1）
+2026-10-28 71 → 2026-11-30 73（+2）
 
 
 ---

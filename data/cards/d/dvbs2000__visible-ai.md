@@ -1,6 +1,6 @@
 # dvbs2000/visible-ai
 
-⭐ 50 · HTML · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/dvbs2000/visible-ai) · [官网](https://dvbs2000.github.io/visible-ai/) · 个人维护 · 中文 README
+⭐ 51 · HTML · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/dvbs2000/visible-ai) · [官网](https://dvbs2000.github.io/visible-ai/) · 个人维护 · 中文 README
 
 **零基础 AI 通识图解电子书：30 章带普通人从神经元学到搭应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dvbs2000/visible-ai 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-29"]
+    title "dvbs2000/visible-ai 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-29", "2026-11-30"]
     y-axis "stars" 47 --> 52
-    line [49, 48, 49, 50, 51, 50]
+    line [49, 48, 49, 50, 51, 50, 51]
 ```
 
-2026-10-27 49 → 2026-11-29 50（+1）
+2026-10-28 49 → 2026-11-30 51（+2）
 
 
 ---

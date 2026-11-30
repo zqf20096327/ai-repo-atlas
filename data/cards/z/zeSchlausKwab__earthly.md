@@ -46,12 +46,12 @@ Earthly.city 是运行于 Web 与 Android 的协作式地图编辑器：支持�
 ```mermaid
 xychart-beta
     title "zeSchlausKwab/earthly 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-26 15 → 2026-11-29 15（+0）
+2026-10-27 15 → 2026-11-30 15（+0）
 
 
 ---

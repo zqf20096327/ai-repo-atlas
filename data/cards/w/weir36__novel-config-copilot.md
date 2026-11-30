@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weir36/novel-config-copilot 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-11-29"]
+    title "weir36/novel-config-copilot 星数(近 3 点)"
+    x-axis ["2026-11-02", "2026-11-29", "2026-11-30"]
     y-axis "stars" 18 --> 28
-    line [27, 19]
+    line [27, 19, 19]
 ```
 
-2026-11-02 27 → 2026-11-29 19（-8）
+2026-11-02 27 → 2026-11-30 19（-8）
 
 
 ---

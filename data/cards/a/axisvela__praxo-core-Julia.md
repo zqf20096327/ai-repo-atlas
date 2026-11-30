@@ -1,6 +1,6 @@
 # axisvela/praxo-core-Julia
 
-⭐ 3 · Julia · MIT · 推送 2026-11-27 · [GitHub](https://github.com/axisvela/praxo-core-Julia) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护
+⭐ 3 · Julia · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-Julia) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护
 
 **PRAXO-CORE AI 代理框架契约的 Julia 实现**
 
@@ -40,6 +40,18 @@ PRAXO-CORE AI 代理框架契约（SPEC 0.2.0）的 Julia 语言实现，实现�
 > L3: Julia implementation of the PRAXO-CORE AI agent framework contract.
 > L22: `0.8.0` implements all eleven conformance vector groups: tool-call parsing, JSON
 > L135: `AgentOptions` accepts `interrupt_on`, `on_interrupt_decision`, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axisvela/praxo-core-Julia 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

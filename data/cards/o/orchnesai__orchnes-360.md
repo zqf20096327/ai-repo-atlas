@@ -1,6 +1,6 @@
 # orchnesai/orchnes-360
 
-⭐ 3 · Shell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/orchnesai/orchnes-360) · [官网](https://orchnes.com) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/orchnesai/orchnes-360) · [官网](https://orchnes.com) · 个人维护
 
 **面向 AI agent 的端到端业务技能包（26 个 SKILL.md）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "orchnesai/orchnes-360 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aigengame/godot-agent
 
-⭐ 59 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/aigengame/godot-agent) · [官网](https://aigengame.xyz/) · 组织维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/aigengame/godot-agent) · [官网](https://aigengame.xyz/) · 组织维护 · 中文 README
 
 **让 AI 编码代理构建并验证 Godot 项目的自动化 CLI/MCP 工具**
 
@@ -46,12 +46,12 @@ gda 为 AI 编码代理、shell 脚本和 CI 提供 Godot 项目自动化：Head
 ```mermaid
 xychart-beta
     title "aigengame/godot-agent 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 53 --> 60
-    line [55, 54, 57, 58, 59, 59]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 53 --> 61
+    line [55, 54, 57, 58, 59, 60]
 ```
 
-2026-10-27 55 → 2026-11-29 59（+4）
+2026-10-28 55 → 2026-11-30 60（+5）
 
 
 ---

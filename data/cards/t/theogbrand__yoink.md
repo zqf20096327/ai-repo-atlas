@@ -46,12 +46,12 @@ YOINK 是一个 Claude Code 插件，以 AI agent 形式将第三方 Python 依�
 ```mermaid
 xychart-beta
     title "theogbrand/yoink 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-27 38 → 2026-11-29 38（+0）
+2026-10-28 38 → 2026-11-30 38（+0）
 
 
 ---

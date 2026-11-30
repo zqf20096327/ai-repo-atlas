@@ -44,13 +44,13 @@ Library-First Engineering（LFE）是一个面向 AI 辅助软件开发的流程
 
 ```mermaid
 xychart-beta
-    title "StChiotis/Library-First-Engineering 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
+    title "StChiotis/Library-First-Engineering 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
     y-axis "stars" 43 --> 47
-    line [46, 45, 46, 45, 44, 44]
+    line [45, 46, 45, 44, 44]
 ```
 
-2026-10-27 46 → 2026-11-29 44（-2）
+2026-10-28 45 → 2026-11-30 44（-1）
 
 
 ---

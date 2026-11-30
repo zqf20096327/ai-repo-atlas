@@ -1,6 +1,6 @@
 # LucasColas/Poker-AI
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/LucasColas/Poker-AI) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/LucasColas/Poker-AI) · 个人维护
 
 **多种策略打德州扑克的 AI agent 集合及玩家类型聚类**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "LucasColas/Poker-AI 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 14, 15, 15]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 14, 15, 16]
 ```
 
-2026-10-27 14 → 2026-11-29 15（+1）
+2026-10-28 14 → 2026-11-30 16（+2）
 
 
 ---

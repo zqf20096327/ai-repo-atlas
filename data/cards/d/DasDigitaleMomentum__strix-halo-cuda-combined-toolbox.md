@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DasDigitaleMomentum/strix-halo-cuda-combined-toolbox 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29"]
+    title "DasDigitaleMomentum/strix-halo-cuda-combined-toolbox 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-29", "2026-11-30"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 20, 22, 21, 22]
+    line [20, 21, 20, 22, 21, 22, 22]
 ```
 
-2026-10-27 20 → 2026-11-29 22（+2）
+2026-10-28 20 → 2026-11-30 22（+2）
 
 
 ---

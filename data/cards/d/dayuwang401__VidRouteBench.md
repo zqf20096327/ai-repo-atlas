@@ -1,6 +1,6 @@
 # dayuwang401/VidRouteBench
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dayuwang401/VidRouteBench) · [官网](https://arxiv.org/abs/2611.28099) · 个人维护
+⭐ 133 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dayuwang401/VidRouteBench) · [官网](https://arxiv.org/abs/2611.28099) · 个人维护
 
 **预算约束下文生图视频模型路由的评测基准（16 条 arm）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dayuwang401/VidRouteBench 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 12 --> 109
-    line [20, 64, 101]
+    title "dayuwang401/VidRouteBench 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 144
+    line [20, 64, 101, 133]
 ```
 
-2026-11-27 20 → 2026-11-29 101（+81）
+2026-11-27 20 → 2026-11-30 133（+113）
 
 
 ---

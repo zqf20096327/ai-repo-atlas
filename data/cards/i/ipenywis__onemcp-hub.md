@@ -44,12 +44,12 @@ OneMCP Hub 是 OneMCP 桌面应用（AI/MCP 相关主题）的社区中心仓库
 ```mermaid
 xychart-beta
     title "ipenywis/onemcp-hub 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-10-27 80 → 2026-11-29 80（+0）
+2026-10-28 80 → 2026-11-30 80（+0）
 
 
 ---

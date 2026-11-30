@@ -1,6 +1,6 @@
 # dongzhang84/trend-monitor
 
-⭐ 11 · Python · 推送 2026-11-27 · [GitHub](https://github.com/dongzhang84/trend-monitor) · 个人维护
+⭐ 11 · Python · 推送 2026-11-28 · [GitHub](https://github.com/dongzhang84/trend-monitor) · 个人维护
 
 **聚合 6 个来源的每日/每周 AI 技术趋势监控工具**
 
@@ -46,12 +46,12 @@ Python 编写的趋势监控工具：每日从 Product Hunt、Toolify.ai、There
 ```mermaid
 xychart-beta
     title "dongzhang84/trend-monitor 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-27 10 → 2026-11-29 11（+1）
+2026-10-28 10 → 2026-11-30 11（+1）
 
 
 ---

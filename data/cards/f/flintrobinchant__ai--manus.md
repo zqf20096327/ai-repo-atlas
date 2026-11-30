@@ -1,6 +1,6 @@
 # flintrobinchant/ai--manus
 
-⭐ 124 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/flintrobinchant/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/flintrobinchant/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：代为执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 描述的自主 AI 代理系统，定位为个人助手：自行编写并
 ```mermaid
 xychart-beta
     title "flintrobinchant/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 52 --> 210
-    line [65, 197, 124, 124]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 10 --> 214
+    line [65, 197, 124, 27]
 ```
 
-2026-11-13 65 → 2026-11-29 124（+59）
+2026-11-13 65 → 2026-11-30 27（-38）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/torchax
 
-⭐ 253 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google/torchax) · [官网](https://google.github.io/torchax/) · 组织维护
+⭐ 252 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google/torchax) · [官网](https://google.github.io/torchax/) · 组织维护
 
 **让 PyTorch 代码经 JAX 后端运行于 TPU 的互操作库**
 
@@ -47,12 +47,12 @@ torchax 是 PyTorch 的一个后端，使 PyTorch 程序能够在 Google Cloud T
 ```mermaid
 xychart-beta
     title "google/torchax 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-23", "2026-11-30"]
     y-axis "stars" 247 --> 254
-    line [248, 249, 248, 251, 252, 253, 253]
+    line [248, 249, 248, 251, 252, 253, 252]
 ```
 
-2026-10-27 248 → 2026-11-29 253（+5）
+2026-10-28 248 → 2026-11-30 252（+4）
 
 
 ---

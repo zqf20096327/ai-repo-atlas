@@ -1,6 +1,6 @@
 # harryopo/tdsf-terminal-agent
 
-⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 个人维护 · 中文 README
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/harryopo/tdsf-terminal-agent) · [官网](https://harryopo.github.io/tdsf-terminal-agent/) · 个人维护 · 中文 README
 
 **面向 Linux 运维的桌面 AI 终端工作台，Agent 在真实 shell 中可审计执行**
 
@@ -47,12 +47,12 @@ Tauri 桌面应用，集成本地 PTY、WSL、SSH/SFTP 会话、编辑器与文�
 ```mermaid
 xychart-beta
     title "harryopo/tdsf-terminal-agent 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-27", "2026-11-30"]
     y-axis "stars" 90 --> 93
     line [91, 92, 91, 91]
 ```
 
-2026-10-27 91 → 2026-11-29 91（+0）
+2026-10-28 91 → 2026-11-30 91（+0）
 
 
 ---

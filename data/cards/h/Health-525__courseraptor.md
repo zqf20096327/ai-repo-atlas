@@ -1,6 +1,6 @@
 # Health-525/courseraptor
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Health-525/courseraptor) · [官网](https://courseraptor.com) · 个人维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Health-525/courseraptor) · [官网](https://courseraptor.com) · 个人维护 · 中文 README
 
 **面向大学生的本地优先 AI 学习工作台：课表、待办与知识库一处管理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Health-525/courseraptor 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 37 --> 50
-    line [43, 44, 43, 38, 47, 48, 49, 49]
+    title "Health-525/courseraptor 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 37 --> 51
+    line [44, 43, 38, 47, 48, 49, 50]
 ```
 
-2026-10-27 43 → 2026-11-29 49（+6）
+2026-10-28 44 → 2026-11-30 50（+6）
 
 
 ---

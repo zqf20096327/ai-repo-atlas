@@ -1,6 +1,6 @@
 # PAIN-hub/Loly_Companion
 
-⭐ 4 · JavaScript · 推送 2026-11-05 · [GitHub](https://github.com/PAIN-hub/Loly_Companion) · [官网](https://pain-hub.github.io/Loly_Companion/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **监控 AI 编码 agent 的桌面悬浮屏岛伴侣**
 

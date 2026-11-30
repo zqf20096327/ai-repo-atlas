@@ -1,6 +1,6 @@
 # jnamaya/SAFi
 
-⭐ 67 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护
+⭐ 69 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护
 
 **给 AI Agent 提供策略执行与审计的治理网关**
 
@@ -46,13 +46,13 @@ SAFi 是面向 AI Agent 的开源治理网关，采用客户端-服务器架构�
 
 ```mermaid
 xychart-beta
-    title "jnamaya/SAFi 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 61 --> 68
-    line [63, 62, 63, 62, 65, 67]
+    title "jnamaya/SAFi 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 61 --> 70
+    line [63, 62, 63, 62, 65, 67, 69]
 ```
 
-2026-10-27 63 → 2026-11-29 67（+4）
+2026-10-28 63 → 2026-11-30 69（+6）
 
 
 ---

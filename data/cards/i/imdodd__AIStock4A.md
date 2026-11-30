@@ -41,6 +41,18 @@
 > L41: 它只是个A股数据分析软件。更确切地说，它是温斯坦四阶段 + 利弗莫尔关键点的**盘后批处理管道 + 只读查询看板**。
 > L135: |AI 解读 / 跟踪分析（OpenAI 兼容）|`LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`|DeepSeek、通义等均可；无 Key 时 AI 解读自动退到规则版|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "imdodd/AIStock4A 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `901c5c54d75e` · [字段定义](../../DATASET.md)*

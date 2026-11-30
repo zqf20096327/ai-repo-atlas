@@ -1,6 +1,6 @@
 # IsaacThoman/pulpo
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/IsaacThoman/pulpo) · [官网](https://pulpo.baby) · 个人维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/IsaacThoman/pulpo) · [官网](https://pulpo.baby) · 个人维护
 
 **自托管多端同步的 AI 聊天平台，覆盖 iOS/Android/Web**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IsaacThoman/pulpo 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-26 14 → 2026-11-29 14（+0）
+2026-11-26 14 → 2026-11-30 13（-1）
 
 
 ---

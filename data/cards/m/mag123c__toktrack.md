@@ -1,6 +1,6 @@
 # mag123c/toktrack
 
-⭐ 196 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
+⭐ 195 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
 
 **聚合多款 AI 编程 CLI 的 token 用量与成本追踪工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mag123c/toktrack 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 195 --> 197
-    line [196, 196]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 194 --> 197
+    line [196, 195]
 ```
 
-2026-10-27 196 → 2026-11-29 196（+0）
+2026-10-28 196 → 2026-11-30 195（-1）
 
 
 ---

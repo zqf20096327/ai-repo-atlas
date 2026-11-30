@@ -1,6 +1,6 @@
 # qwegnai/qwegn
 
-⭐ 9 · Swift · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qwegnai/qwegn) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/qwegnai/qwegn) · 个人维护
 
 **Apple Silicon 本地 LLM/VLM 推理引擎，Swift+Metal 实现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qwegnai/qwegn 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 7, 8, 9]
+    title "qwegnai/qwegn 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 7, 8, 9, 10]
 ```
 
-2026-11-21 3 → 2026-11-29 9（+6）
+2026-11-21 3 → 2026-11-30 10（+7）
 
 
 ---

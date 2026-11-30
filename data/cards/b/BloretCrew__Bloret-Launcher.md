@@ -1,6 +1,6 @@
 # BloretCrew/Bloret-Launcher
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/BloretCrew/Bloret-Launcher) · [官网](https://launcher.bloret.net) · 组织维护 · 中文 README
+⭐ 15 · Python · GPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/BloretCrew/Bloret-Launcher) · [官网](https://launcher.bloret.net) · 组织维护 · 中文 README
 
 **开源 AI Minecraft 启动器：版本下载、多账号、模组与联机管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BloretCrew/Bloret-Launcher 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 15（+1）
 
 
 ---

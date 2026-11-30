@@ -1,6 +1,6 @@
 # google-deepmind/formal-quantum-computation
 
-⭐ 118 · Lean · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/google-deepmind/formal-quantum-computation) · 组织维护
+⭐ 121 · Lean · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/google-deepmind/formal-quantum-computation) · 组织维护
 
 **量子程序形式化规范与验证的 Lean 4 库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/formal-quantum-computation 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 32 --> 125
-    line [39, 100, 113, 115, 118]
+    title "google-deepmind/formal-quantum-computation 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 31 --> 129
+    line [39, 100, 113, 115, 118, 121]
 ```
 
-2026-11-25 39 → 2026-11-29 118（+79）
+2026-11-25 39 → 2026-11-30 121（+82）
 
 
 ---

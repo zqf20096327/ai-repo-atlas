@@ -1,6 +1,6 @@
 # BraaMohammed/bricks
 
-⭐ 76 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
+⭐ 80 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
 
 **本地运行的开源 Clay 替代品：表格化线索富集与外联自动化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BraaMohammed/bricks 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 72 --> 77
-    line [73, 74, 75, 76]
+    title "BraaMohammed/bricks 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 72 --> 81
+    line [73, 74, 75, 76, 80]
 ```
 
-2026-11-21 73 → 2026-11-29 76（+3）
+2026-11-21 73 → 2026-11-30 80（+7）
 
 
 ---

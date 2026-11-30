@@ -1,6 +1,6 @@
 # ryanymt/podserve
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/ryanymt/podserve) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ryanymt/podserve) · 个人维护
 
 **一条命令在 GKE 上用 vLLM 部署 Hugging Face 模型的工具**
 
@@ -46,12 +46,12 @@ podserve 是一个开源部署工具，面向需要在自有 GCP 项目中部署
 ```mermaid
 xychart-beta
     title "ryanymt/podserve 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-27 11 → 2026-11-29 11（+0）
+2026-11-27 11 → 2026-11-30 11（+0）
 
 
 ---

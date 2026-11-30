@@ -1,6 +1,6 @@
 # pfekin/LARA
 
-⭐ 10 · Jupyter Notebook · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/pfekin/LARA) · 个人维护
+⭐ 11 · Jupyter Notebook · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/pfekin/LARA) · 个人维护
 
 **给冻结 LLM 做轻量残差流适配训练的 Python 库**
 
@@ -47,12 +47,12 @@ LARA 是针对冻结语言模型的后训练适配库：在残差流上读取隐
 ```mermaid
 xychart-beta
     title "pfekin/LARA 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-16", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-11-29 10（+0）
+2026-11-16 10 → 2026-11-30 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # libxsmm/libxsmm
 
-⭐ 984 · C · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/libxsmm/libxsmm) · [官网](https://libxsmm.readthedocs.io/) · 组织维护
+⭐ 983 · C · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/libxsmm/libxsmm) · [官网](https://libxsmm.readthedocs.io/) · 组织维护
 
 **小规模稠密/稀疏矩阵运算与深度学习原语的高性能库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "libxsmm/libxsmm 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-30"]
     y-axis "stars" 980 --> 985
-    line [981, 983, 984, 983, 984, 984]
+    line [981, 983, 984, 983, 984, 983]
 ```
 
-2026-10-27 981 → 2026-11-29 984（+3）
+2026-10-28 981 → 2026-11-30 983（+2）
 
 
 ---

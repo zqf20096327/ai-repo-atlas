@@ -1,6 +1,6 @@
 # louisfb01/start-machine-learning
 
-⭐ 5,309 · MIT · 推送 2026-01-23 · [GitHub](https://github.com/louisfb01/start-machine-learning) · [官网](https://www.louisbouchard.ai/learnai/) · 个人维护
+⭐ 5,310 · MIT · 推送 2026-01-23 · [GitHub](https://github.com/louisfb01/start-machine-learning) · [官网](https://www.louisbouchard.ai/learnai/) · 个人维护
 
 **面向零基础者的机器学习/AI 自学资源导航清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "louisfb01/start-machine-learning 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 5304 --> 5310
-    line [5309, 5308, 5309, 5305, 5306, 5305, 5306, 5307, 5308, 5309]
+    title "louisfb01/start-machine-learning 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 5304 --> 5311
+    line [5309, 5308, 5309, 5305, 5306, 5305, 5306, 5307, 5308, 5309, 5310]
 ```
 
-2026-10-27 5,309 → 2026-11-29 5,309（+0）
+2026-10-28 5,309 → 2026-11-30 5,310（+1）
 
 
 ---

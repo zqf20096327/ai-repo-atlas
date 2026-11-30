@@ -1,6 +1,6 @@
 # microsoft/ACESEvals
 
-⭐ 21 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/ACESEvals) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/ACESEvals) · 组织维护
 
 **微软的 AI 安全 agent 基准评测库：评测网络安全智能体**
 
@@ -44,13 +44,13 @@ ACESEvals（内部代号 SABER）是基于 inspect_ai 框架的轻量 Python 评
 
 ```mermaid
 xychart-beta
-    title "microsoft/ACESEvals 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-29"]
+    title "microsoft/ACESEvals 星数(近 6 点)"
+    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-30"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 19, 21, 22, 21, 21]
+    line [20, 19, 21, 22, 21, 22]
 ```
 
-2026-10-26 19 → 2026-11-29 21（+2）
+2026-10-27 20 → 2026-11-30 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lawrencewzen/pi-vlm-proxy
 
-⭐ 30 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/lawrencewzen/pi-vlm-proxy) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-08-03 · [GitHub](https://github.com/lawrencewzen/pi-vlm-proxy) · 个人维护 · 中文 README
 
 **pi 编程助手的视觉代理扩展：让纯文本模型委托多模态模型识图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lawrencewzen/pi-vlm-proxy 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-14", "2026-11-29"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-10-28", "2026-11-14", "2026-11-30"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-10-27 29 → 2026-11-29 30（+1）
+2026-10-28 29 → 2026-11-30 31（+2）
 
 
 ---

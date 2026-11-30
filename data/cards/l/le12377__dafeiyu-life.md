@@ -1,6 +1,6 @@
 # le12377/dafeiyu-life
 
-⭐ 5 · Python · 推送 2026-11-11 · [GitHub](https://github.com/le12377/dafeiyu-life) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-11-29 · [GitHub](https://github.com/le12377/dafeiyu-life) · 个人维护 · 中文 README
 
 **个人 QQ AI 陪伴机器人的完整配置档案与安装记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "le12377/dafeiyu-life 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-25", "2026-11-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-25 5 → 2026-11-29 5（+0）
+2026-11-25 5 → 2026-11-30 5（+0）
 
 
 ---

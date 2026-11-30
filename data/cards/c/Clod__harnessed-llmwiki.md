@@ -42,6 +42,18 @@
 > L48: You give the application your documents. A large language model (LLM) reads each document and writes a wiki: a set 
 > L74: |**Model evaluation**|**Switching models is a setting, not a code change**: the Settings tab sets the chat, ingesti
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Clod/harnessed-llmwiki 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-11-29 24 → 2026-11-30 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `fdd22a21ff82` · [字段定义](../../DATASET.md)*

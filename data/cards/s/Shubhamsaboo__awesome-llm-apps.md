@@ -1,10 +1,10 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 146,035 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://www.theunwindai.com) · 个人维护
+⭐ 146,156 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://www.theunwindai.com) · 个人维护
 
 **面向开发者的 100+ 开源 AI Agent 与 RAG 应用模板合集**
 
-收录 100+ 开源 AI agent、agent 技能与 RAG 应用模板，Apache-2.0 许可，按 Agent Skills、Standalone Apps、Starter Agents、Advanced Agents、Multi-agent Teams、Voice、MCP、RAG 等类别组织。每个模板附源码，入门类为单文件、仅需 API key 即可运行；Agent Skills 通过 npx 一条命令安装到 Claude Code、Codex、Cursor 等编码 agent，并通过安全与 eval CI 检查。
+以目录形式组织的开源 AI Agent 模板合集，按 Agent Skills、入门级单文件 Agent、多 Agent 团队、语音 Agent、MCP Agent、RAG 等十余类组织，每条附用途说明与代码位置。使用方式包括通过 npx 安装单个技能、git clone 仓库后 pip 安装依赖并以 streamlit 运行示例。README 声明与多家模型配合使用，模板依赖 API key 运行，部分模板标注支持本地模型。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- 100+ 模板按技能/入门/进阶/多智能体/语音/MCP/RAG 等类别组织
-- Agent Skills 支持 npx 一条命令安装到 Claude Code、Codex、Cursor 等编码 agent
-- 入门 agent 为单文件、仅需一个 API key 即可运行
-- Apache-2.0 许可，允许克隆与商用
+- 100+ 个按类别组织的 Agent 与 RAG 应用模板
+- Agent Skills 可通过 npx 单命令安装
+- 入门级 Agent 为单文件、仅需 API key 即可运行
+- 技能带安全与评测 CI 门禁（README 声明）
 
 ## 适用场景
 
-- 为学习或原型开发挑选可运行的 agent 模板
-- 给编码 agent 安装现成技能提升工作流
-- 基于模板快速搭建 RAG 或多智能体应用
+- 找可克隆修改的 Agent 模板作为项目起点
+- 给编码 Agent 安装新技能
+- 学习多 Agent 团队与 RAG 的实现方式
 
 ## 场景标签
 
-`多智能体` `RAG` `精选清单` · 领域:Agent 开发
+`精选清单` `教程课程` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # Awesome LLM Apps
-> L56: ### 🧩 Agent Skills
 > L3: **100+ open-source AI agents, agent skills, and RAG apps. Hand-built, tested end-to-end, Apache-2.0.**
+> L56: ### 🧩 Agent Skills
+> L58: *Give your coding agent new abilities. One command to install, plain English to use. Every skill ships real code an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Shubhamsaboo/awesome-llm-apps 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 142614 --> 146346
-    line [143151, 143227, 143337, 143430, 143507, 143581, 143661, 142925, 144187, 144367, 144432, 144511, 144578, 144630, 144718, 144877, 144962, 145027, 145088, 145211, 145305, 145416, 145529, 145702, 145840, 145958, 146035]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 142602 --> 146479
+    line [143227, 143337, 143430, 143507, 143581, 143661, 142925, 144187, 144367, 144432, 144511, 144578, 144630, 144718, 144877, 144962, 145027, 145088, 145211, 145305, 145416, 145529, 145702, 145840, 145958, 146035, 146156]
 ```
 
-2026-10-27 143,151 → 2026-11-29 146,035（+2,884）
+2026-10-28 143,227 → 2026-11-30 146,156（+2,929）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `daa931912b72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fcacd3b51d7c` · [字段定义](../../DATASET.md)*

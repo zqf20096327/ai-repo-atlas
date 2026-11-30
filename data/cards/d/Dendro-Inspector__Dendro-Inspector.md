@@ -1,6 +1,6 @@
 # Dendro-Inspector/Dendro-Inspector
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Dendro-Inspector/Dendro-Inspector) · [官网](https://dendroinspector.ai/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Dendro-Inspector/Dendro-Inspector) · [官网](https://dendroinspector.ai/) · 个人维护
 
 **面向照片树木识别的多模态 agent 参考实现，核心是证据处理与评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dendro-Inspector/Dendro-Inspector 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-30"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-10-27 17 → 2026-11-29 20（+3）
+2026-10-28 17 → 2026-11-30 20（+3）
 
 
 ---

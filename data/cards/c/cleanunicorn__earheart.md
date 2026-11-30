@@ -1,6 +1,6 @@
 # cleanunicorn/earheart
 
-⭐ 34 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/cleanunicorn/earheart) · [官网](https://github.com/cleanunicorn/earheart/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线语音听写工具：一键热键把语音转文字贴进编码代理**
 
@@ -11,7 +11,7 @@ Electron 桌面听写应用：按全局热键说话，语音在设备端经 NVID
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

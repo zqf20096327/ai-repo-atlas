@@ -1,6 +1,6 @@
 # AbdulrahmanMasoud/comprende
 
-⭐ 65 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AbdulrahmanMasoud/comprende) · [官网](https://abdulrahmanmasoud.github.io/comprende/) · 个人维护
+⭐ 66 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AbdulrahmanMasoud/comprende) · [官网](https://abdulrahmanmasoud.github.io/comprende/) · 个人维护
 
 **让 AI 生成代码附带讲解并在合并前检验开发者理解度的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AbdulrahmanMasoud/comprende 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-26", "2026-10-28", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-30"]
     y-axis "stars" 0 --> 72
-    line [4, 5, 44, 63, 64, 65, 66, 65, 65]
+    line [4, 5, 44, 63, 64, 65, 66, 65, 66]
 ```
 
-2026-10-26 4 → 2026-11-29 65（+61）
+2026-10-26 4 → 2026-11-30 66（+62）
 
 
 ---

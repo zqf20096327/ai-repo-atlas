@@ -1,6 +1,6 @@
 # danger-dream/Parrot
 
-⭐ 25 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/danger-dream/Parrot) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/danger-dream/Parrot) · 个人维护 · 中文 README
 
 **多渠道 AI 协议代理网关，TG Bot 图形化管理上游账号**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "danger-dream/Parrot 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-30"]
     y-axis "stars" 21 --> 26
     line [22, 23, 24, 25, 25]
 ```
 
-2026-10-27 22 → 2026-11-29 25（+3）
+2026-10-28 22 → 2026-11-30 25（+3）
 
 
 ---

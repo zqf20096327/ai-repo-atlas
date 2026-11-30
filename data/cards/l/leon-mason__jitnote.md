@@ -1,6 +1,6 @@
 # leon-mason/jitnote
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/leon-mason/jitnote) · 个人维护 · 中文 README
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/leon-mason/jitnote) · 个人维护 · 中文 README
 
 **把笔记存到自己 GitHub/Gitee 仓库的多端 Markdown 笔记应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leon-mason/jitnote 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-30"]
     y-axis "stars" 4 --> 11
     line [5, 6, 7, 8, 9, 10, 10]
 ```
 
-2026-11-08 5 → 2026-11-29 10（+5）
+2026-11-08 5 → 2026-11-30 10（+5）
 
 
 ---

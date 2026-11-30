@@ -1,6 +1,6 @@
 # nevermore-glimpse/pkmn_translator
 
-⭐ 17 · Ruby · MIT · 推送 2026-11-22 · [GitHub](https://github.com/nevermore-glimpse/pkmn_translator) · 个人维护 · 中文 README
+⭐ 18 · Ruby · MIT · 推送 2026-11-22 · [GitHub](https://github.com/nevermore-glimpse/pkmn_translator) · 个人维护 · 中文 README
 
 **面向玩家的宝可梦同人游戏批量汉化工具，本地/云端 LLM 驱动**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nevermore-glimpse/pkmn_translator 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 10 --> 18
-    line [12, 11, 12, 13, 14, 16, 17, 17]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 10 --> 19
+    line [12, 11, 12, 13, 14, 16, 17, 18]
 ```
 
-2026-10-27 12 → 2026-11-29 17（+5）
+2026-10-28 12 → 2026-11-30 18（+6）
 
 
 ---

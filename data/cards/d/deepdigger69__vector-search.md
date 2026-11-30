@@ -1,6 +1,6 @@
 # deepdigger69/vector-search
 
-⭐ 13 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/deepdigger69/vector-search) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/deepdigger69/vector-search) · 个人维护
 
 **Go 编写的向量数据库：对数时间相似向量检索**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "deepdigger69/vector-search 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 4 --> 14
-    line [5, 13, 13]
+    x-axis ["2026-10-26", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 4 --> 15
+    line [5, 13, 14]
 ```
 
-2026-10-26 5 → 2026-11-29 13（+8）
+2026-10-26 5 → 2026-11-30 14（+9）
 
 
 ---

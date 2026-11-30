@@ -1,6 +1,6 @@
 # kuhung/ask-jev
 
-⭐ 14 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/kuhung/ask-jev) · [官网](https://askjev.kuhung.me) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · 推送 2026-11-28 · [GitHub](https://github.com/kuhung/ask-jev) · [官网](https://askjev.kuhung.me) · 个人维护 · 中文 README
 
 **为日常小抉择提供即时判定的复古风决策小工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kuhung/ask-jev 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-27", "2026-11-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-27 14 → 2026-11-29 14（+0）
+2026-11-27 14 → 2026-11-30 15（+1）
 
 
 ---

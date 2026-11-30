@@ -1,6 +1,6 @@
 # OneOFF-ive/saplink
 
-⭐ 4 · TypeScript · 推送 2026-11-11 · [GitHub](https://github.com/OneOFF-ive/saplink) · [官网](https://saplink.cloud) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 AI Agent 的本地 SAP ABAP 连接工具（CLI/MCP）**
 

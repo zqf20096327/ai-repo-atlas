@@ -1,6 +1,6 @@
 # deoliveirajoshua/torchtangents
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/deoliveirajoshua/torchtangents) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/deoliveirajoshua/torchtangents) · 个人维护
 
 **PyTorch 版无限宽神经网络库：闭式计算 NNGP 与 NTK**
 
@@ -46,12 +46,12 @@ Google JAX 库 Neural Tangents 的 PyTorch 移植：在标准 PyTorch 中构建�
 ```mermaid
 xychart-beta
     title "deoliveirajoshua/torchtangents 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-29"]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-30"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-08 16 → 2026-11-29 17（+1）
+2026-11-08 16 → 2026-11-30 17（+1）
 
 
 ---

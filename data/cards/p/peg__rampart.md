@@ -1,6 +1,6 @@
 # peg/rampart
 
-⭐ 93 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
+⭐ 93 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
 
 **为本地模型 AI 编码代理提供策略与审批控制的守门层**
 
@@ -46,12 +46,12 @@ Go 编写的策略与审批控制层，部署在 Claude Code、Codex、Cursor �
 ```mermaid
 xychart-beta
     title "peg/rampart 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-22", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-22", "2026-11-30"]
     y-axis "stars" 90 --> 94
     line [91, 92, 93, 93]
 ```
 
-2026-10-27 91 → 2026-11-29 93（+2）
+2026-10-28 91 → 2026-11-30 93（+2）
 
 
 ---

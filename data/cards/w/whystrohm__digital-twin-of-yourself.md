@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "whystrohm/digital-twin-of-yourself 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-22", "2026-11-29"]
+    title "whystrohm/digital-twin-of-yourself 星数(近 4 点)"
+    x-axis ["2026-11-14", "2026-11-22", "2026-11-29", "2026-11-30"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23]
+    line [23, 24, 23, 23]
 ```
 
-2026-11-14 23 → 2026-11-29 23（+0）
+2026-11-14 23 → 2026-11-30 23（+0）
 
 
 ---

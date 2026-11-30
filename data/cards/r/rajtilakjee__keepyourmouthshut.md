@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rajtilakjee/keepyourmouthshut 星数(近 2 点)"
-    x-axis ["2026-10-25", "2026-11-29"]
+    x-axis ["2026-10-26", "2026-11-30"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-10-25 75 → 2026-11-29 75（+0）
+2026-10-26 75 → 2026-11-30 75（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Consciousnessuegraph/ai--manus
 
-⭐ 169 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Consciousnessuegraph/ai--manus) · 个人维护
+⭐ 41 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Consciousnessuegraph/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：代为执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 描述 Manus 为自主 AI 代理，可代替用户编写并执行脚本�
 ```mermaid
 xychart-beta
     title "Consciousnessuegraph/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 63 --> 294
-    line [82, 275, 169, 169]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 18 --> 298
+    line [82, 275, 169, 41]
 ```
 
-2026-11-13 82 → 2026-11-29 169（+87）
+2026-11-13 82 → 2026-11-30 41（-41）
 
 
 ---

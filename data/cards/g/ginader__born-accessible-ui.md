@@ -45,13 +45,13 @@ a11yTO Conf 2026 演讲的配套工具包：以 Agent Skill（SKILL.md）形式�
 
 ```mermaid
 xychart-beta
-    title "ginader/born-accessible-ui 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "ginader/born-accessible-ui 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 4 --> 15
-    line [11, 12, 5, 14, 14]
+    line [12, 5, 14, 14]
 ```
 
-2026-10-27 11 → 2026-11-29 14（+3）
+2026-10-28 12 → 2026-11-30 14（+2）
 
 
 ---

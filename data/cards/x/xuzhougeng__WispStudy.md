@@ -1,6 +1,6 @@
 # xuzhougeng/WispStudy
 
-⭐ 37 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/xuzhougeng/WispStudy) · [官网](https://xuzhougeng.github.io/WispStudy/) · 个人维护 · 中文 README
+⭐ 41 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/xuzhougeng/WispStudy) · [官网](https://xuzhougeng.github.io/WispStudy/) · 个人维护 · 中文 README
 
 **本地优先的文献管理与阅读工具，支持向文献库提问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xuzhougeng/WispStudy 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 31 --> 38
-    line [32, 35, 37, 37]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 31 --> 42
+    line [32, 35, 37, 41]
 ```
 
-2026-11-26 32 → 2026-11-29 37（+5）
+2026-11-26 32 → 2026-11-30 41（+9）
 
 
 ---

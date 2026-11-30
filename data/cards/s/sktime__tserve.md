@@ -1,6 +1,6 @@
 # sktime/tserve
 
-⭐ 22 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/sktime/tserve) · [官网](https://tserve.readthedocs.io/) · 组织维护
+⭐ 23 · Python · BSD-3-Clause · 推送 2026-11-20 · [GitHub](https://github.com/sktime/tserve) · [官网](https://tserve.readthedocs.io/) · 组织维护
 
 **时序基础模型本地推理服务器：加载一次、HTTP 应答预测请求**
 
@@ -46,12 +46,12 @@ TServe 是运行在自有硬件上的本地推理服务器，面向时序预测�
 ```mermaid
 xychart-beta
     title "sktime/tserve 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 18 --> 23
-    line [19, 21, 22, 22]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 18 --> 24
+    line [19, 21, 22, 23]
 ```
 
-2026-10-27 19 → 2026-11-29 22（+3）
+2026-10-28 19 → 2026-11-30 23（+4）
 
 
 ---

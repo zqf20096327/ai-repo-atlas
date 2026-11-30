@@ -1,6 +1,6 @@
 # ChenYu1991ppak/deepseek-harness-anatomy
 
-⭐ 12 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ChenYu1991ppak/deepseek-harness-anatomy) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ChenYu1991ppak/deepseek-harness-anatomy) · 个人维护 · 中文 README
 
 **DeepSeek Harness (dsh) 源码研读教程：18 章逐机制拆解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChenYu1991ppak/deepseek-harness-anatomy 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-25 10 → 2026-11-29 12（+2）
+2026-11-25 10 → 2026-11-30 13（+3）
 
 
 ---

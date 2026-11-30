@@ -1,6 +1,6 @@
 # DelivererColumn/ai--manus
 
-⭐ 164 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DelivererColumn/ai--manus) · 个人维护
+⭐ 40 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DelivererColumn/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：代跑代码与操控浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DelivererColumn/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 62 --> 284
-    line [80, 266, 164, 164]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 18 --> 288
+    line [80, 266, 164, 40]
 ```
 
-2026-11-13 80 → 2026-11-29 164（+84）
+2026-11-13 80 → 2026-11-30 40（-40）
 
 
 ---

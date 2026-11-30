@@ -1,6 +1,6 @@
 # yxwang1215/SRP-SFT
 
-⭐ 5 · Python · 推送 2026-10-15 · [GitHub](https://github.com/yxwang1215/SRP-SFT) · [官网](https://yxwang1215.top/papers/srp-sft/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SFT 训练方法研究库：保序 logit margin 的微调实现**
 

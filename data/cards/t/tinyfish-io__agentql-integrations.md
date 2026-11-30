@@ -1,6 +1,6 @@
 # tinyfish-io/agentql-integrations
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tinyfish-io/agentql-integrations) · [官网](https://docs.agentql.com/integrations) · 组织维护
+⭐ 33 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tinyfish-io/agentql-integrations) · [官网](https://docs.agentql.com/integrations) · 组织维护
 
 **AgentQL 与自动化工作流和 AI agent 框架的集成集合**
 
@@ -44,12 +44,12 @@ AgentQL 官方维护的集成仓库：AgentQL 通过 AgentQL 查询或自然语�
 ```mermaid
 xychart-beta
     title "tinyfish-io/agentql-integrations 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-10-27 29 → 2026-11-29 32（+3）
+2026-10-28 29 → 2026-11-30 33（+4）
 
 
 ---

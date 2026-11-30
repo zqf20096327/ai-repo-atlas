@@ -1,6 +1,6 @@
 # HaoyunT/Embodied-daily
 
-⭐ 14 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HaoyunT/Embodied-daily) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HaoyunT/Embodied-daily) · 个人维护
 
 **每日精选具身智能 arXiv 论文的 AI 日报工具**
 
@@ -40,6 +40,18 @@
 > L19: Every morning at 09:30, embodied-daily pulls the newest **Embodied AI** papers from arXiv (VLA, robot manipulation,
 > L26: |🧠 **AI curation**|Claude ranks the candidates by importance (biased towards your `interests`) and writes for each 
 > L58: 2. **AI ranking (by importance + relevance).** Titles and abstracts are sent to Claude, which selects the `top_n` (
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HaoyunT/Embodied-daily 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 13 --> 22
+    line [14, 21]
+```
+
+2026-11-29 14 → 2026-11-30 21（+7）
 
 
 ---

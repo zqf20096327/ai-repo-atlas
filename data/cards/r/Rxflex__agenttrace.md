@@ -1,6 +1,6 @@
 # Rxflex/agenttrace
 
-⭐ 13 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Rxflex/agenttrace) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/Rxflex/agenttrace) · 个人维护
 
 **本地优先的 AI agent 步骤级调试器：SDK 追踪 + Web UI 检查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rxflex/agenttrace 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-27 13 → 2026-11-29 13（+0）
+2026-10-28 13 → 2026-11-30 14（+1）
 
 
 ---

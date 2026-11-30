@@ -1,6 +1,6 @@
 # KKingZero/Zypheron-CLI
 
-⭐ 175 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/KKingZero/Zypheron-CLI) · [官网](https://zypheron.net/cli) · 个人维护
+⭐ 174 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/KKingZero/Zypheron-CLI) · [官网](https://zypheron.net/cli) · 个人维护
 
 **面向授权测试的本地优先安全 CLI，集成 AI 辅助侦察与扫描**
 
@@ -45,13 +45,13 @@ Go 编写的命令行安全测试工具（v2.0.0 OSS RC），覆盖 scan/recon/o
 
 ```mermaid
 xychart-beta
-    title "KKingZero/Zypheron-CLI 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29"]
+    title "KKingZero/Zypheron-CLI 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-30"]
     y-axis "stars" 173 --> 177
-    line [176, 175, 176, 175, 174, 175, 175]
+    line [175, 176, 175, 174, 175, 174]
 ```
 
-2026-10-27 176 → 2026-11-29 175（-1）
+2026-10-28 175 → 2026-11-30 174（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dronefreak/dji-tello-collision-avoidance-pydnet
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/dronefreak/dji-tello-collision-avoidance-pydnet) · 个人维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-08-26 · [GitHub](https://github.com/dronefreak/dji-tello-collision-avoidance-pydnet) · 个人维护
 
 **无人机/摄像头实时单目深度估计避障工具（PyDNet）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dronefreak/dji-tello-collision-avoidance-pydnet 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-10-27 55 → 2026-11-29 55（+0）
+2026-10-28 55 → 2026-11-30 56（+1）
 
 
 ---

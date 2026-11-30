@@ -1,6 +1,6 @@
 # openensemble/openensemble
 
-⭐ 14 · JavaScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/openensemble/openensemble) · [官网](https://openensemble.github.io/openensemble/) · 组织维护
+⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/openensemble/openensemble) · [官网](https://openensemble.github.io/openensemble/) · 组织维护
 
 **自托管多用户 AI 助手：本地/云模型、Agent、仪表盘与语音设备**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openensemble/openensemble 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 11, 14, 14]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 11, 14, 15]
 ```
 
-2026-10-27 11 → 2026-11-29 14（+3）
+2026-10-28 11 → 2026-11-30 15（+4）
 
 
 ---

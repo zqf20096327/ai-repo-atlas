@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "eragritchiegg15-beep/coregold-usdt-vcc-multi-tool-ai-stack-management-guide 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 0 --> 108
-    line [4, 27, 53, 68, 82, 99]
+    line [4, 27, 53, 68, 82, 99, 99]
 ```
 
-2026-11-21 4 → 2026-11-29 99（+95）
+2026-11-21 4 → 2026-11-30 99（+95）
 
 
 ---

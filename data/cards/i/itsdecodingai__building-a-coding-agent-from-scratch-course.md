@@ -1,6 +1,6 @@
 # itsdecodingai/building-a-coding-agent-from-scratch-course
 
-⭐ 1,301 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) · 组织维护
+⭐ 1,313 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) · 组织维护
 
 **从零构建编码代理的免费开源课程（8篇文章+6视频）**
 
@@ -45,13 +45,13 @@ Decoding AI 与 Modal、Opik、Kitaru 合作的开源课程，共 8 篇文章与
 
 ```mermaid
 xychart-beta
-    title "itsdecodingai/building-a-coding-agent-from-scratch-course 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 1219 --> 1308
-    line [1226, 1227, 1238, 1246, 1250, 1254, 1263, 1301]
+    title "itsdecodingai/building-a-coding-agent-from-scratch-course 星数(近 9 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 1218 --> 1321
+    line [1226, 1227, 1238, 1246, 1250, 1254, 1263, 1301, 1313]
 ```
 
-2026-11-21 1,226 → 2026-11-29 1,301（+75）
+2026-11-21 1,226 → 2026-11-30 1,313（+87）
 
 
 ---

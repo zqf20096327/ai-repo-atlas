@@ -1,6 +1,6 @@
 # EmmaStoneX/NetPulse
 
-⭐ 63 · TypeScript · MIT · 推送 2026-03-21 · [GitHub](https://github.com/EmmaStoneX/NetPulse) · [官网](https://netpulse.zxvmax.com) · 个人维护 · 中文 README
+⭐ 62 · TypeScript · MIT · 推送 2026-03-21 · [GitHub](https://github.com/EmmaStoneX/NetPulse) · [官网](https://netpulse.zxvmax.com) · 个人维护 · 中文 README
 
 **面向用户的互联网事件分析应用：搜索增强生成事件洞察**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EmmaStoneX/NetPulse 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 62 --> 65
-    line [64, 63, 63]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 61 --> 65
+    line [64, 63, 62]
 ```
 
-2026-10-27 64 → 2026-11-29 63（-1）
+2026-10-28 64 → 2026-11-30 62（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # vericontext/vibeframe
 
-⭐ 185 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 组织维护
+⭐ 186 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 组织维护
 
 **给编码 agent 用的视频生成 CLI/MCP：自备厂商 key，硬性花费上限**
 
@@ -46,13 +46,13 @@ VibeFrame 是面向 Claude Code、Codex、Cursor 等 bash 型 agent 的 CLI 与 
 
 ```mermaid
 xychart-beta
-    title "vericontext/vibeframe 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29"]
+    title "vericontext/vibeframe 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29", "2026-11-30"]
     y-axis "stars" 181 --> 187
-    line [182, 183, 184, 182, 185, 186, 185]
+    line [182, 183, 184, 182, 185, 186, 185, 186]
 ```
 
-2026-10-27 182 → 2026-11-29 185（+3）
+2026-10-28 182 → 2026-11-30 186（+4）
 
 
 ---

@@ -1,10 +1,10 @@
 # AleksNeStu/ai-real-estate-assistant
 
-⭐ 327 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://realty.kittray.com) · 个人维护 · 中文 README
+⭐ 327 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://realty.kittray.com) · 个人维护
 
-**自托管房产问答助手：自然语言检索自有房源并给金融分析**
+**房产搜索与市场分析的开源 AI 对话助手（RAG）**
 
-开源对话式房产助手，覆盖房源检索、金融分析与市场洞察：对自有房源目录做语义索引，支持自然语言查询（如“克拉科夫 50 万以下两居室”）。聊天后台带工具集（房贷计算、租买对比、ROI、TCO、估值与多年价格预测），检索采用 ChromaDB 混合语义+关键词与 MMR 重排，含查询复杂度分类器路由。提供 17 个 LLM 供应商接入与自动回退链、9 种语言、FastAPI 后端与 Next.js 前端，支持托管平台一键部署、VPS compose、CI 部署或直接拉取 GHCR 多架构镜像。Quick start 无需 API key 即可用内置演示模型。
+面向房产场景的对话式助手：用户以自然语言查询房源，系统在自建目录上构建语义索引，提供混合语义+关键词检索（ChromaDB + MMR 重排）、按查询复杂度路由到 RAG / 增强 RAG / 带工具 Agent。聊天背后附带贷款计算、租买对比、ROI、TCO、估值与多年价格预测等工具，支持 9 种语言、交互式地图、城市市场分析与文档上传问答。提供 Docker Compose、GitHub Container Registry 镜像、Render 一键部署与 CI 自托管工作流，支持无 API key 的内置演示模型。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 17 个 LLM 供应商路由与自动回退链，按请求切换模型
-- 混合 RAG + 向量检索（ChromaDB + MMR 重排）
-- 聊天内置工具集：房贷、租买对比、ROI、TCO、CMA、估值预测
-- 多种部署路径：Render 一键、VPS compose、CI 自动部署、GHCR 多架构镜像
+- 17 个 LLM 提供商的多路路由与自动 fallback 链
+- 混合语义+关键词检索：ChromaDB + MMR 重排
+- 聊天内财务工具：贷款、租买对比、ROI、TCO、估值与多年预测
+- 多路径部署：Docker Compose / GHCR 多架构镜像 / Render / CI 自托管
 
 ## 适用场景
 
-- 在自己的服务器上为自有房源目录搭建自然语言搜索
-- 给房产网站加聊天助手与房贷/ROI 等金融计算工具
-- 用示例 Excel/CSV 样表试跑房源导入与分析链路
+- 在自己的房源目录上搭建自然语言搜索与问答
+- 为购房者提供贷款、ROI、租买对比等计算工具
+- 生成城市与街区的市场分析报告
+- 上传自己的文档并就内容向助手提问
 
 ## 场景标签
 
-`聊天机器人` `RAG` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: An open-source conversational assistant for property search, financial analysis
 > L190: |**Conversational search**|Natural-language queries with automatic filter extraction; hybrid semantic + keyword re
-> L202: 2. **Hybrid RAG + vector search** — a query-complexity classifier routes
+> L199: 1. **Multi-provider LLM routing** — `17` providers with an automatic fallback
+> L217: |LLM providers|OpenAI, Anthropic, Google, Grok, DeepSeek, MiniMax, OpenRouter, Together AI, Fireworks AI, HuggingF
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AleksNeStu/ai-real-estate-assistant 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 319 --> 328
     line [320, 321, 322, 323, 325, 326, 325, 326, 327, 327]
 ```
 
-2026-10-27 320 → 2026-11-29 327（+7）
+2026-10-28 320 → 2026-11-30 327（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2f8e0c094e53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `317fedfc2166` · [字段定义](../../DATASET.md)*

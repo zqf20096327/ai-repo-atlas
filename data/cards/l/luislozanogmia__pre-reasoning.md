@@ -1,6 +1,6 @@
 # luislozanogmia/pre-reasoning
 
-⭐ 19 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/luislozanogmia/pre-reasoning) · [官网](https://mia-labs.com) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/luislozanogmia/pre-reasoning) · [官网](https://mia-labs.com) · 个人维护
 
 **给 LLM/agent 提供 1M 参数前置推理引擎，先结构化问题再作答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luislozanogmia/pre-reasoning 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-27 19 → 2026-11-29 19（+0）
+2026-10-28 19 → 2026-11-30 20（+1）
 
 
 ---

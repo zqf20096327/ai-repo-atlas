@@ -1,6 +1,6 @@
 # BAMresearch/automatic-sem-image-segmentation
 
-⭐ 83 · Jupyter Notebook · NOASSERTION · 推送 2026-02-16 · [GitHub](https://github.com/BAMresearch/automatic-sem-image-segmentation) · 组织维护
+⭐ 83 · Jupyter Notebook · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BAMresearch/automatic-sem-image-segmentation) · 组织维护
 
 **电镜颗粒图像自动语义分割工作流（CycleGAN+UNet）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BAMresearch/automatic-sem-image-segmentation 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-10-27 82 → 2026-11-29 83（+1）
+2026-10-28 82 → 2026-11-30 83（+1）
 
 
 ---

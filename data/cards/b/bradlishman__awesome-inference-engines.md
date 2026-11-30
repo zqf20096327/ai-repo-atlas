@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "bradlishman/awesome-inference-engines 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-25", "2026-11-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-25 4 → 2026-11-29 4（+0）
+2026-11-25 4 → 2026-11-30 4（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # HenryNdubuaku/jacobi
 
-⭐ 305 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/HenryNdubuaku/jacobi) · [官网](https://henryndubuaku.github.io/jacobi/) · 个人维护
+⭐ 304 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/HenryNdubuaku/jacobi) · [官网](https://henryndubuaku.github.io/jacobi/) · 个人维护
 
-**Rust 机器学习框架：类 PyTorch 体验，经 XLA/PJRT 编译到 CPU/GPU/TPU**
+**面向 Rust 开发者的 ML 框架：PyTorch 风格 API，经 XLA/PJRT 编译**
 
-由个人开发者维护的 Rust 机器学习框架，前身为 JAX 框架 Nanodl，后逐步将 Python 接口替换为直接对接 XLA 的 Rust 接口。提供 #[module] 宏定义模型结构、纯 Rust 的 pmap/shard_map 分布式并行，集成 Hugging Face、ONNX、Safetensors、NumPy、Candle。通过 cargo 安装，附带 mlp/cnn/vit 等示例、notebooks 与 benchmark.sh 复现脚本。README 含基准测试数据，标注部分后端在特定硬件上不支持。
+以 Rust 编写的机器学习框架，经 XLA/PJRT 编译以在 CPU、GPU（CUDA、ROCm）、TPU 上运行，并在 Apple Silicon 上提供 AMX/SME2 与 Metal 加速。前身是 2023 年的 JAX 框架 Nanodl，后逐步将 Python 接口替换为 Rust 直接对接 XLA。提供 `#[module]` 宏等 PyTorch 风格接口，与 Hugging Face、ONNX、Safetensors、NumPy、Candle 等生态集成，README 附基准测试脚本与引用条目，并提供 llms.txt 供 AI 编码助手读取。
 
 ## 筛选速览
 
@@ -20,26 +20,38 @@
 
 ## 能力要点
 
-- #[module] 宏定义模型，配置字段自动透传
-- 纯 Rust pmap/shard_map 分布式并行，无 Python 开销
-- 经 XLA/PJRT 编译到 CPU、GPU（CUDA/Metal/ROCm）与 TPU
+- Rust 编写，API 风格对齐 PyTorch，编译路径为 XLA/PJRT
+- 支持 CPU、GPU（CUDA、ROCm）、TPU，Apple Silicon 上有 AMX/SME2 与 Metal 加速
 - 与 Hugging Face、ONNX、Safetensors、NumPy、Candle 集成
+- 提供 benchmark.sh 复现与 JAX/PyTorch/Burn/dfdx/MLX 的基准对照
 
 ## 适用场景
 
-- 在 Rust 项目中定义与训练神经网络模型
-- 在多 GPU 集群上做数据/专家并行训练与推理
-- 复现 README 提供的基准测试流程
+- 在 Rust 项目中训练与推理 Transformer 模型
+- 在多类硬件（CUDA/ROCm/TPU/Apple Silicon）上运行同一份模型代码
+- 加载 Hugging Face 生态的模型权重与格式
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L9: A machine learning framework for Rust compiled via XLA/PJRT to CPUs, GPUs (CUDA, Metal, ROCm), and TPUs.
-> L10: Jacobi feels like PyTorch, compiles like JAX, and integrates with the ML ecosystem (Hugging Face, ONNX, Safetensors
+> L15: A machine learning framework for Rust compiled via XLA/PJRT to CPUs, GPUs (CUDA, ROCm), and TPUs, with native AMX/S
+> L16: Jacobi feels like PyTorch, compiles like JAX, and integrates with the ML ecosystem (Hugging Face, ONNX, Safetensors
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HenryNdubuaku/jacobi 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 303 --> 306
+    line [305, 304]
+```
+
+2026-11-29 305 → 2026-11-30 304（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6630258cbb78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2795a8403a36` · [字段定义](../../DATASET.md)*

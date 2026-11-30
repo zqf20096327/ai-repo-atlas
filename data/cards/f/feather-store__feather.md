@@ -1,6 +1,6 @@
 # feather-store/feather
 
-⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/feather-store/feather) · [官网](https://featherdb.si/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/feather-store/feather) · [官网](https://featherdb.si/) · 组织维护
 
 **嵌入在 Agent 内部的单文件向量记忆库与上下文引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "feather-store/feather 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-11-29"]
+    x-axis ["2026-11-22", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-11-29 11（+0）
+2026-11-22 11 → 2026-11-30 11（+0）
 
 
 ---

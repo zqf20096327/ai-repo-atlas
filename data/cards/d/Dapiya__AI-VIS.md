@@ -1,6 +1,6 @@
 # Dapiya/AI-VIS
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/Dapiya/AI-VIS) · [官网](https://ai-vis.dapiya.top/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-01-15 · [GitHub](https://github.com/Dapiya/AI-VIS) · [官网](https://ai-vis.dapiya.top/) · 组织维护
 
 **夜间红外通道生成可见光卫星图像的 CGAN 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dapiya/AI-VIS 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-15", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-15 10 → 2026-11-29 10（+0）
+2026-11-15 10 → 2026-11-30 11（+1）
 
 
 ---

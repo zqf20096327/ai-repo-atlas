@@ -1,6 +1,6 @@
 # heyman333/agent-notion-template-docs
 
-⭐ 105 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/heyman333/agent-notion-template-docs) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/heyman333/agent-notion-template-docs) · 个人维护
 
 **让 AI agent 生成 Notion 视觉风格 HTML 文档的技能插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "heyman333/agent-notion-template-docs 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-22", "2026-11-29"]
+    title "heyman333/agent-notion-template-docs 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-22", "2026-11-29", "2026-11-30"]
     y-axis "stars" 104 --> 110
-    line [107, 108, 109, 107, 109, 108, 107, 106, 105]
+    line [107, 108, 109, 107, 109, 108, 107, 106, 105, 106]
 ```
 
-2026-10-27 107 → 2026-11-29 105（-2）
+2026-10-28 107 → 2026-11-30 106（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # tmoroney/auto-subs
 
-⭐ 4,628 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/tmoroney/auto-subs) · [官网](https://tom-moroney.com/auto-subs/) · 个人维护
+⭐ 4,634 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tmoroney/auto-subs) · [官网](https://tom-moroney.com/auto-subs/) · 个人维护
 
-**本地离线语音转字幕工具，对接 Resolve/Premiere/AE**
+**给视频剪辑者的本地离线字幕生成工具，直连剪辑软件**
 
-本地运行的语音转字幕应用：读取音频或视频文件，用 Whisper、Moonshine、Parakeet、SenseVoice、Canary、Cohere、GigaAM、Omni-ASR 等模型系列在设备端生成带时间戳的字幕，支持说话人分离、词级时间戳与翻译。可作为独立应用使用，也可通过 DaVinci Resolve 脚本入口与 Adobe CEP 扩展把字幕写回 Premiere Pro 字幕轨或 After Effects 文本图层。模型按需从应用内 Model Manager 下载，代码 MIT 许可，可选 MMS 对齐权重为 CC BY-NC 4.0。
+本地运行的语音转字幕应用：将音频/视频转录为带时间戳的字幕，支持说话人分离标注、翻译、1000+ 语言，全部在本机推理，数据不上云。提供独立应用、CLI 两种使用方式，并通过脚本或 CEP 扩展与 DaVinci Resolve、Premiere Pro、After Effects 直接交互（字幕回传时间线/字幕轨/文本图层）。内置多套本地转录模型家族（Whisper、Moonshine、Parakeet、SenseVoice、Canary、Cohere Transcribe、GigaAM、Omni-ASR 等），由应用内 Model Manager 按需下载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个本地转录模型家族，覆盖 1600+ 语言（Omni-ASR 兜底）
-- 说话人分离（diarization）与 Silero VAD，可选 MMS 词级时间戳
-- DaVinci Resolve 脚本集成与 Adobe CEP 扩展，字幕直接写回时间线
-- 全流程离线，模型按需下载
+- 多套本地转录模型家族可选，含准确率/内存对照表
+- 自动说话人分离与 VAD，支持按人设置字幕样式
+- 直连 DaVinci Resolve 与 Adobe Premiere Pro/After Effects（CEP 扩展）
+- 跨平台安装包：Windows/macOS/Linux，可 Homebrew 安装
 
 ## 适用场景
 
-- 视频剪辑时直接在 Resolve/Premiere 里生成并导入字幕
-- 无需云端服务为本机媒体文件批量转写 SRT
-- 多说话人访谈转写并自动标注说话人
+- 给本地视频文件快速生成 SRT 字幕导出
+- 在 DaVinci Resolve / Premiere / After Effects 剪辑流程内直接生成并回传带样式字幕
+- 需要离线处理、数据不出本机的转录场景
 
 ## 场景标签
 
@@ -37,22 +37,23 @@
 
 ## 证据(README 行号)
 
+> L3: Local-first AI subtitles. No cloud, no subscription, no data leaving your machine.
 > L7: - 🎙️ **Speech to Subtitles:** Turns audio or video into accurate, timestamped subtitles. Pick from several AI models
 > L91: AutoSubs ships with several local transcription model families. All run fully on-device — nothing is sent to the cl
-> L184: AutoSubs can run as a standalone subtitle generator, connect directly to DaVinci Resolve, or communicate with Adob
+> L187: AutoSubs can run as a standalone subtitle generator, connect directly to DaVinci Resolve, or communicate with Adob
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tmoroney/auto-subs 星数(近 26 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 4421 --> 4646
-    line [4453, 4465, 4470, 4479, 4484, 4490, 4493, 4439, 4521, 4535, 4544, 4557, 4563, 4567, 4569, 4573, 4576, 4585, 4592, 4599, 4602, 4608, 4617, 4623, 4626, 4628]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 4420 --> 4653
+    line [4465, 4470, 4479, 4484, 4490, 4493, 4439, 4521, 4535, 4544, 4557, 4563, 4567, 4569, 4573, 4576, 4585, 4592, 4599, 4602, 4608, 4617, 4623, 4626, 4628, 4634]
 ```
 
-2026-10-27 4,453 → 2026-11-29 4,628（+175）
+2026-10-28 4,465 → 2026-11-30 4,634（+169）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `49caec824b74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8b65b64953c5` · [字段定义](../../DATASET.md)*

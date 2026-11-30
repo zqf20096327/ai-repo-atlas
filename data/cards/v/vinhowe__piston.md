@@ -1,6 +1,6 @@
 # vinhowe/piston
 
-⭐ 37 · Rust · MIT · 推送 2025-12-03 · [GitHub](https://github.com/vinhowe/piston) · [官网](https://sequence.toys) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器内训练序列模型：WebGPU 自动微分库与网页试验场**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # tinyfish-io/tinyfish-mcp-server
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tinyfish-io/tinyfish-mcp-server) · [官网](https://tinyfish.ai) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/tinyfish-io/tinyfish-mcp-server) · [官网](https://tinyfish.ai) · 组织维护
 
 **TinyFish MCP 服务器的本地反向代理，接入搜索/浏览器自动化工具**
 
@@ -45,12 +45,12 @@ npm 包形式的透明反向代理：在本机 127.0.0.1:3711 暴露 Streamable-
 ```mermaid
 xychart-beta
     title "tinyfish-io/tinyfish-mcp-server 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 13 --> 19
-    line [14, 16, 17, 18, 18]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 13 --> 20
+    line [14, 16, 17, 18, 19]
 ```
 
-2026-10-27 14 → 2026-11-29 18（+4）
+2026-10-28 14 → 2026-11-30 19（+5）
 
 
 ---

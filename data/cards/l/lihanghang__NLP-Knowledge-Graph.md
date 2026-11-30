@@ -1,6 +1,6 @@
 # lihanghang/NLP-Knowledge-Graph
 
-⭐ 1,778 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lihanghang/NLP-Knowledge-Graph) · [官网](kg.lihanghang.top) · 个人维护 · 中文 README
+⭐ 1,779 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lihanghang/NLP-Knowledge-Graph) · [官网](kg.lihanghang.top) · 个人维护 · 中文 README
 
 **知识图谱与 NLP/LLM 领域的个人研究整理与资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lihanghang/NLP-Knowledge-Graph 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 1773 --> 1779
-    line [1774, 1776, 1777, 1778, 1778]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 1773 --> 1780
+    line [1774, 1776, 1777, 1778, 1779]
 ```
 
-2026-10-27 1,774 → 2026-11-29 1,778（+4）
+2026-10-28 1,774 → 2026-11-30 1,779（+5）
 
 
 ---

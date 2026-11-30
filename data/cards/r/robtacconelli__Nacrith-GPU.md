@@ -1,6 +1,6 @@
 # robtacconelli/Nacrith-GPU
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/robtacconelli/Nacrith-GPU) · [官网](https://www.nacrith.com/) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-03-21 · [GitHub](https://github.com/robtacconelli/Nacrith-GPU) · [官网](https://www.nacrith.com/) · 个人维护
 
 **基于 LLM 神经算术编码的无损文本压缩器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robtacconelli/Nacrith-GPU 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-10-27 23 → 2026-11-29 24（+1）
+2026-10-28 23 → 2026-11-30 25（+2）
 
 
 ---

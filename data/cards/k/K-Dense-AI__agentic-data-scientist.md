@@ -1,6 +1,6 @@
 # K-Dense-AI/agentic-data-scientist
 
-⭐ 847 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/K-Dense-AI/agentic-data-scientist) · [官网](https://k-dense.ai) · 组织维护
+⭐ 848 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/K-Dense-AI/agentic-data-scientist) · [官网](https://k-dense.ai) · 组织维护
 
 **面向数据科学家的端到端多智能体分析框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "K-Dense-AI/agentic-data-scientist 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 834 --> 848
-    line [835, 837, 839, 835, 842, 843, 844, 845, 846, 847]
+    title "K-Dense-AI/agentic-data-scientist 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 834 --> 849
+    line [835, 837, 839, 835, 842, 843, 844, 845, 846, 847, 848]
 ```
 
-2026-10-27 835 → 2026-11-29 847（+12）
+2026-10-28 835 → 2026-11-30 848（+13）
 
 
 ---

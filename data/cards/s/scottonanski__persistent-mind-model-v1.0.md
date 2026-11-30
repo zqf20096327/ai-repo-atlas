@@ -45,12 +45,12 @@ Persistent Mind Model 是一个事件溯源运行时，将语言模型系统的�
 ```mermaid
 xychart-beta
     title "scottonanski/persistent-mind-model-v1.0 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-25", "2026-11-30"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-10-27 46 → 2026-11-29 47（+1）
+2026-10-28 46 → 2026-11-30 47（+1）
 
 
 ---

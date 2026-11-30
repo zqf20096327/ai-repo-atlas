@@ -41,6 +41,18 @@
 > L23: Most Minecraft bot projects are libraries: you write the bot yourself. **Cubit is the finished bot.** Install it, o
 > L47: - **Plain-language orders** through a free **local AI (Ollama)**: "mine 20 iron and bring it to me". It's optional,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bl4tcz/cubit 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-29 4 → 2026-11-30 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `234be4180d5e` · [字段定义](../../DATASET.md)*

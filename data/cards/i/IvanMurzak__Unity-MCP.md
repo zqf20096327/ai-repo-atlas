@@ -1,10 +1,10 @@
 # IvanMurzak/Unity-MCP
 
-⭐ 4,716 · C# · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/IvanMurzak/Unity-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
+⭐ 4,725 · C# · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/IvanMurzak/Unity-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
 
-**把 AI agent 连接到 Unity 编辑器和游戏的 MCP 工具与 CLI**
+**把 AI agent 接入 Unity 编辑器与运行中游戏的 MCP 工具与 CLI**
 
-提供 Unity 包（com.ivanmurzak.unity.mcp）、CLI（unity-mcp-cli）与 MCP 服务器三层组件，让 Claude Code、Cursor、Copilot、Gemini 等 MCP 客户端读取和修改场景、prefab、资源与 C# 代码，运行 EditMode/PlayMode 测试并截图。核心机制：插件把工具注册到 MCP 服务器（本地 127.0.0.1 或 ai-game.dev 云），任意 C# 方法加 [AiTool] 特性即可成为工具，RQL 查询语言合并读写操作。要求 Unity 2022.3+，支持 Windows/macOS/Linux。
+Unity-MCP 通过 MCP 协议将 AI agent 连接到 Unity 编辑器和已构建的游戏：agent 可读写场景、prefab、资源与 C# 代码，运行 EditMode/PlayMode 测试并截图。提供 Unity 插件包、unity-mcp-cli 命令行工具与可选扩展包；任意 C# 方法可用 [AiTool] 特性注册为工具。服务器可走本地 127.0.0.1（免账号）或默认的 ai-game.dev 云端中继。要求 Unity 2022.3+，支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 任意 C# 方法加 [AiTool] 特性即可注册为 agent 工具
-- RQL 单一查询语言读写场景、对象、资产与设置
-- CLI 支持安装插件、打开项目、编译、测试与 CI 集成
-- 本地（无账户）与云（默认）两种 MCP 服务器部署模式
+- RQL 查询语言：一次调用读写场景、对象、资产与设置
+- 任意 C# 方法通过 [AiTool] 特性一行代码注册为工具
+- 本地（Custom，免账号）与云端（ai-game.dev）两种 MCP 服务器部署
+- CLI 支持 install/open/query/compile/test，可用于终端与 CI
 
 ## 适用场景
 
-- 用自然语言让 agent 修改 Unity 场景和 prefab
-- 让 agent 运行测试并修复失败的用例
-- 在构建出的游戏内调用工具做实时调试
-- 在终端或 CI 中无头编译与测试 Unity 项目
+- 让 agent 自动操作 Unity 编辑器：建场景、改材质、修 prefab
+- 在终端或 CI 中编译、运行测试并查询场景对象
+- 为游戏内 NPC 逻辑与实时调试注册自定义运行时工具
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L21: **AI Game Developer** (Unity-MCP) connects your AI agent to Unity. Claude Code, Codex, Cursor, GitHub Copilot, Gemi
 > L27:  An AI agent or unity-mcp-cli talks MCP to a server, ai-game.dev Cloud by default or a local gamedev-mcp-server, wh
-> L47: ✅ **Any agent** — Claude Code, Codex, Cursor, Copilot, Gemini and other MCP clients\
+> L29: The plugin registers its tools with an MCP server; your agent calls them through that server. Instead of MCP tools,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "IvanMurzak/Unity-MCP 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 4504 --> 4735
-    line [4534, 4536, 4545, 4551, 4555, 4562, 4565, 4523, 4603, 4615, 4626, 4630, 4636, 4637, 4638, 4646, 4657, 4663, 4668, 4673, 4679, 4683, 4690, 4698, 4704, 4710, 4716]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 4503 --> 4745
+    line [4536, 4545, 4551, 4555, 4562, 4565, 4523, 4603, 4615, 4626, 4630, 4636, 4637, 4638, 4646, 4657, 4663, 4668, 4673, 4679, 4683, 4690, 4698, 4704, 4710, 4716, 4725]
 ```
 
-2026-10-27 4,534 → 2026-11-29 4,716（+182）
+2026-10-28 4,536 → 2026-11-30 4,725（+189）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2b1e716e16e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2eacbd279fb8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # protorikis/rikis
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/protorikis/rikis) · [官网](https://www.protorikis.com) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/protorikis/rikis) · [官网](https://www.protorikis.com) · 个人维护
 
 **本地 LLM 运行时的基准测试代理：拉取并执行 Bench 任务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "protorikis/rikis 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 14 --> 17
     line [16, 15, 16, 15, 15]
 ```
 
-2026-10-27 16 → 2026-11-29 15（-1）
+2026-10-28 16 → 2026-11-30 15（-1）
 
 
 ---

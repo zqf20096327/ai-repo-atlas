@@ -1,6 +1,6 @@
 # pierridotite/explore-compile-replay
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · 个人维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/pierridotite/explore-compile-replay) · 个人维护
 
 **AI agent 探索一次、编译为标准测试、在 CI 无模型回放的工具**
 
@@ -45,13 +45,13 @@ ECR 是一个确定性的 agent 测试模式与开放契约：agent 按角色探
 
 ```mermaid
 xychart-beta
-    title "pierridotite/explore-compile-replay 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29"]
+    title "pierridotite/explore-compile-replay 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 3 --> 9
-    line [4, 7, 8]
+    line [4, 7, 8, 8]
 ```
 
-2026-11-26 4 → 2026-11-29 8（+4）
+2026-11-26 4 → 2026-11-30 8（+4）
 
 
 ---

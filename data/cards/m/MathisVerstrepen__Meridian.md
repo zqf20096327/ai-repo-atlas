@@ -1,6 +1,6 @@
 # MathisVerstrepen/Meridian
 
-⭐ 21 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/MathisVerstrepen/Meridian) · [官网](https://app.meridianchat.com) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MathisVerstrepen/Meridian) · [官网](https://app.meridianchat.com) · 个人维护
 
 **图结构可视化构建与运行 AI 对话工作流的开源平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MathisVerstrepen/Meridian 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-27 21 → 2026-11-29 21（+0）
+2026-10-28 21 → 2026-11-30 21（+0）
 
 
 ---

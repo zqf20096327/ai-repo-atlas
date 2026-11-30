@@ -1,6 +1,6 @@
 # BrendownFerreira/transcriber
 
-⭐ 159 · Python · 推送 2026-03-18 · [GitHub](https://github.com/BrendownFerreira/transcriber) · [官网](https://noktech.com.br/softwares/transcriber) · 个人维护
+⭐ 160 · Python · 推送 2026-03-18 · [GitHub](https://github.com/BrendownFerreira/transcriber) · [官网](https://noktech.com.br/softwares/transcriber) · 个人维护
 
 **自托管 Whisper 语音转文字 Web 应用，本地转录音视频与 YouTube**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrendownFerreira/transcriber 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 146 --> 160
-    line [150, 151, 153, 154, 147, 157, 158, 157, 158, 157, 158, 159, 159]
+    title "BrendownFerreira/transcriber 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 146 --> 161
+    line [151, 153, 154, 147, 157, 158, 157, 158, 157, 158, 159, 160]
 ```
 
-2026-10-27 150 → 2026-11-29 159（+9）
+2026-10-28 151 → 2026-11-30 160（+9）
 
 
 ---

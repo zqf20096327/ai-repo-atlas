@@ -1,6 +1,6 @@
 # FgForrest/mcp-jdwp-java
 
-⭐ 35 · Java · MIT · 推送 2026-11-25 · [GitHub](https://github.com/FgForrest/mcp-jdwp-java) · 个人维护
+⭐ 36 · Java · MIT · 推送 2026-11-25 · [GitHub](https://github.com/FgForrest/mcp-jdwp-java) · 个人维护
 
 **让 AI agent 通过 JDWP 远程调试运行中 Java 程序的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FgForrest/mcp-jdwp-java 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 32, 34, 35, 35]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 32, 34, 35, 36]
 ```
 
-2026-10-27 32 → 2026-11-29 35（+3）
+2026-10-28 32 → 2026-11-30 36（+4）
 
 
 ---

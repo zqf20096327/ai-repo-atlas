@@ -1,6 +1,6 @@
 # AlignTrue/aligntrue
 
-⭐ 26 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/AlignTrue/aligntrue) · [官网](https://aligntrue.ai) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AlignTrue/aligntrue) · [官网](https://aligntrue.ai) · 组织维护
 
 **面向 AI agent 的记录与审计平台：留存证据、支持回放**
 
@@ -46,12 +46,12 @@ AlignTrue 定位为 AI 的 system of record，面向在生产环境运行 agent 
 ```mermaid
 xychart-beta
     title "AlignTrue/aligntrue 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-30"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 27, 26, 26]
 ```
 
-2026-10-27 26 → 2026-11-29 26（+0）
+2026-10-28 26 → 2026-11-30 26（+0）
 
 
 ---

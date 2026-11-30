@@ -1,6 +1,6 @@
 # 0xdexblood/DpxJS
 
-⭐ 4 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/0xdexblood/DpxJS) · 个人维护
+⭐ 5 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/0xdexblood/DpxJS) · 个人维护
 
 **Firefox 浏览器端 JS 安全分析扩展：验证 XSS 流与泄露密钥**
 
@@ -46,12 +46,12 @@ DPXJS 是 Firefox 扩展（Manifest V3），收集页面加载的所有脚本，
 ```mermaid
 xychart-beta
     title "0xdexblood/DpxJS 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-25", "2026-11-30"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-25 4 → 2026-11-29 4（+0）
+2026-11-25 4 → 2026-11-30 5（+1）
 
 
 ---

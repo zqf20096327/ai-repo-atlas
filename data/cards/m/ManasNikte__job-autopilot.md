@@ -1,6 +1,6 @@
 # ManasNikte/job-autopilot
 
-⭐ 5 · Python · 推送 2026-11-11 · [GitHub](https://github.com/ManasNikte/job-autopilot) · [官网](https://manasnikte.github.io/job-autopilot/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为在美留学生本地运行 AI 求职申请流水线**
 

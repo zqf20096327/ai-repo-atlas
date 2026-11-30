@@ -1,6 +1,6 @@
 # Doorbatenhance/ai--manus
 
-⭐ 148 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Doorbatenhance/ai--manus) · 个人维护
+⭐ 35 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Doorbatenhance/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent，代为执行代码与浏览器操作**
 
@@ -46,12 +46,12 @@ README 描述的自主 AI 代理：用户以自然语言下达指令，代理自
 ```mermaid
 xychart-beta
     title "Doorbatenhance/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 64 --> 248
-    line [79, 233, 148, 148]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 16 --> 252
+    line [79, 233, 148, 35]
 ```
 
-2026-11-13 79 → 2026-11-29 148（+69）
+2026-11-13 79 → 2026-11-30 35（-44）
 
 
 ---

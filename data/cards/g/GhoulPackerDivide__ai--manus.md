@@ -1,6 +1,6 @@
 # GhoulPackerDivide/ai--manus
 
-⭐ 107 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/GhoulPackerDivide/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/GhoulPackerDivide/ai--manus) · 个人维护
 
 **面向日常任务的自主 AI Agent：代写并运行代码、控制浏览器**
 
@@ -45,12 +45,12 @@ Manus 是一个自主 AI agent，按用户指令自行编写并执行脚本、�
 ```mermaid
 xychart-beta
     title "GhoulPackerDivide/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 34 --> 192
-    line [47, 179, 107, 107]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 12 --> 194
+    line [47, 179, 107, 27]
 ```
 
-2026-11-13 47 → 2026-11-29 107（+60）
+2026-11-13 47 → 2026-11-30 27（-20）
 
 
 ---

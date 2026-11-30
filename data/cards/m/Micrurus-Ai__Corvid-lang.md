@@ -1,6 +1,6 @@
 # Micrurus-Ai/Corvid-lang
 
-⭐ 258 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · 组织维护
+⭐ 258 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · 组织维护
 
 **面向 AI 应用开发的通用编程语言：类型化模型调用与编译期安全检查**
 
@@ -45,13 +45,13 @@ Corvid 是一门处于 pre-1.0 阶段的通用编程语言，目标是让界面�
 
 ```mermaid
 xychart-beta
-    title "Micrurus-Ai/Corvid-lang 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-27", "2026-11-29"]
+    title "Micrurus-Ai/Corvid-lang 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 256 --> 259
-    line [258, 257, 258]
+    line [258, 257, 258, 258]
 ```
 
-2026-10-27 258 → 2026-11-29 258（+0）
+2026-10-28 258 → 2026-11-30 258（+0）
 
 
 ---

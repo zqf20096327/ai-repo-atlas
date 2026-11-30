@@ -1,6 +1,6 @@
 # Hejunlong27/AIAuditOx
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Hejunlong27/AIAuditOx) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Hejunlong27/AIAuditOx) · [官网](https://aiauditox.l.cd/) · 个人维护 · 中文 README
 
 **面向审计项目组的本地 AI 审计工作台与技能包**
 
@@ -40,6 +40,18 @@
 > L9: 审小牛 AIAuditOx HARNESS 是一套面向审计项目组的本地 AI Audit Harness。它把审计程序逻辑、确定性执行工具、项目数据库、证据链和复核留痕组织在同一个工作区中，既能作为审计人员的工作台，也能作为其他 A
 > L36: - 引导审计：报表与账套资料 → 审计计划 → 重要性 → 审计程序 → 穿行与控制测试 → 实质性底稿 → 资料缺口 → 复核包。
 > L89: 默认入口：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hejunlong27/AIAuditOx 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-29 5 → 2026-11-30 6（+1）
 
 
 ---

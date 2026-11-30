@@ -1,6 +1,6 @@
 # pisze-programy/openWhisper
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/pisze-programy/openWhisper) · 个人维护
+⭐ 12 · Swift · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/pisze-programy/openWhisper) · 个人维护
 
 **macOS/iOS 端本地语音转文字应用，免隐私顾虑的听写与翻译工具**
 
@@ -46,12 +46,12 @@ macOS 菜单栏应用（iOS 端开发中），按住全局快捷键即可在任�
 ```mermaid
 xychart-beta
     title "pisze-programy/openWhisper 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-11-26 10 → 2026-11-29 10（+0）
+2026-11-26 10 → 2026-11-30 12（+2）
 
 
 ---

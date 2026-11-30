@@ -1,6 +1,6 @@
 # skillberry-ai/cap-evolve
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/skillberry-ai/cap-evolve) · [官网](https://skillberry-ai.github.io/cap-evolve/) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/skillberry-ai/cap-evolve) · [官网](https://skillberry-ai.github.io/cap-evolve/) · 组织维护
 
 **基于自有评测集优化 AI agent 提示词、工具与技能的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skillberry-ai/cap-evolve 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-30"]
     y-axis "stars" 65 --> 72
     line [66, 67, 66, 69, 70, 71, 71]
 ```
 
-2026-10-27 66 → 2026-11-29 71（+5）
+2026-10-28 66 → 2026-11-30 71（+5）
 
 
 ---

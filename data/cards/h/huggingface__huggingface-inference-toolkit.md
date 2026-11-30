@@ -46,12 +46,12 @@ Hugging Face 维护的推理服务工具包：为 Transformers、Diffusers、Sen
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-inference-toolkit 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
     y-axis "stars" 96 --> 100
     line [98, 97, 98, 99, 99]
 ```
 
-2026-10-27 98 → 2026-11-29 99（+1）
+2026-10-28 98 → 2026-11-30 99（+1）
 
 
 ---

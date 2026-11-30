@@ -1,6 +1,6 @@
 # evepupil/CloudMind
 
-⭐ 17 · TypeScript · 推送 2026-08-14 · [GitHub](https://github.com/evepupil/CloudMind) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · 推送 2026-08-14 · [GitHub](https://github.com/evepupil/CloudMind) · 个人维护 · 中文 README
 
 **运行在用户自有 Cloudflare 账号中的 BYOC 个人 AI 记忆层**
 
@@ -45,13 +45,13 @@ CloudMind 是部署在用户自己 Cloudflare 账号里的 AI 记忆层：采集
 
 ```mermaid
 xychart-beta
-    title "evepupil/CloudMind 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "evepupil/CloudMind 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 16 --> 19
-    line [18, 17]
+    line [18, 17, 18]
 ```
 
-2026-10-27 18 → 2026-11-29 17（-1）
+2026-10-28 18 → 2026-11-30 18（+0）
 
 
 ---

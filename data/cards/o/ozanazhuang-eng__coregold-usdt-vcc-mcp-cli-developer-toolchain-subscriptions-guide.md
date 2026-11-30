@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 5 --> 23
-    line [6, 22]
+    line [6, 22, 22]
 ```
 
-2026-11-28 6 → 2026-11-29 22（+16）
+2026-11-28 6 → 2026-11-30 22（+16）
 
 
 ---

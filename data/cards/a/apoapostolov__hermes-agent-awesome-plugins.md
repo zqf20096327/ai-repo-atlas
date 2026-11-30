@@ -1,6 +1,6 @@
 # apoapostolov/hermes-agent-awesome-plugins
 
-⭐ 59 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
+⭐ 60 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
 **为 Hermes Agent 提供配额、会话、记忆等 26 个插件包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "apoapostolov/hermes-agent-awesome-plugins 星数(近 16 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 34 --> 61
-    line [37, 38, 39, 40, 42, 36, 50, 51, 52, 53, 54, 56, 57, 58, 59, 59]
+    title "apoapostolov/hermes-agent-awesome-plugins 星数(近 15 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 34 --> 62
+    line [38, 39, 40, 42, 36, 50, 51, 52, 53, 54, 56, 57, 58, 59, 60]
 ```
 
-2026-10-27 37 → 2026-11-29 59（+22）
+2026-10-28 38 → 2026-11-30 60（+22）
 
 
 ---

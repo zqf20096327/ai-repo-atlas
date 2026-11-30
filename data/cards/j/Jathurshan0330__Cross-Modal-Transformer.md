@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Jathurshan0330/Cross-Modal-Transformer 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-10-27 77 → 2026-11-29 77（+0）
+2026-10-28 77 → 2026-11-30 77（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wanmol/goal-flow
 
-⭐ 136 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/wanmol/goal-flow) · 个人维护 · 中文 README
+⭐ 137 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/wanmol/goal-flow) · 个人维护 · 中文 README
 
 **基于 LangGraph 的图编排 Agent 循环框架，可转译 Dify DSL**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wanmol/goal-flow 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-23", "2026-11-29"]
+    title "wanmol/goal-flow 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-23", "2026-11-29", "2026-11-30"]
     y-axis "stars" 134 --> 139
-    line [135, 136, 137, 136, 137, 138, 136]
+    line [135, 136, 137, 136, 137, 138, 136, 137]
 ```
 
-2026-10-27 135 → 2026-11-29 136（+1）
+2026-10-28 135 → 2026-11-30 137（+2）
 
 
 ---

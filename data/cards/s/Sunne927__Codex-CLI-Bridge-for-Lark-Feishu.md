@@ -1,6 +1,6 @@
 # Sunne927/Codex-CLI-Bridge-for-Lark-Feishu
 
-⭐ 31 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/Sunne927/Codex-CLI-Bridge-for-Lark-Feishu) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在飞书（Lark）中远程操控 Codex CLI 任务的桥接器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

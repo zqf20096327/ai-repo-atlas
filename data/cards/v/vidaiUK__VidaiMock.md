@@ -40,6 +40,18 @@
 > L8: **Batteries-included mock server for LLM APIs and agents** — works instantly with OpenAI, Anthropic, Gemini, Bedrock
 > L105: Agent frameworks wrap an LLM in a tool-calling loop: **model → tool_call → tool executes → tool_result → model → …
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vidaiUK/VidaiMock 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-11-29 46 → 2026-11-30 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a22f4909769f` · [字段定义](../../DATASET.md)*

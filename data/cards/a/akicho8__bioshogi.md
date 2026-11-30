@@ -1,6 +1,6 @@
 # akicho8/bioshogi
 
-⭐ 17 · HTML · AGPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/akicho8/bioshogi) · [官网](https://www.shogi-extend.com) · 个人维护
+⭐ 18 · HTML · AGPL-3.0 · 推送 2026-04-06 · [GitHub](https://github.com/akicho8/bioshogi) · [官网](https://www.shogi-extend.com) · 个人维护
 
 **将棋棋谱库：格式互转、棋谱解析与随机走子 AI**
 
@@ -46,12 +46,12 @@ Ruby 编写的将棋库，提供 KIF/KI2/BOD/CSA/SFEN 等棋谱格式的读取�
 ```mermaid
 xychart-beta
     title "akicho8/bioshogi 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 18（+1）
 
 
 ---

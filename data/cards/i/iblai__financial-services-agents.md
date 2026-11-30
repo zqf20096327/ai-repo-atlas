@@ -1,6 +1,6 @@
 # iblai/financial-services-agents
 
-⭐ 15 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/iblai/financial-services-agents) · [官网](https://ibl.ai/solutions/financial-services) · 组织维护
+⭐ 16 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/iblai/financial-services-agents) · [官网](https://ibl.ai/solutions/financial-services) · 组织维护
 
 **面向金融服务公司的 OpenClaw/NemoClaw 多智能体配置包**
 
@@ -46,12 +46,12 @@ ibl.ai 发布的即插即用 agent 配置：一个 Advisory Assistant 编排器�
 ```mermaid
 xychart-beta
     title "iblai/financial-services-agents 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-27 15 → 2026-11-29 15（+0）
+2026-10-28 15 → 2026-11-30 16（+1）
 
 
 ---

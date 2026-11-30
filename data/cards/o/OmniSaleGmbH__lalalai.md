@@ -1,6 +1,6 @@
 # OmniSaleGmbH/lalalai
 
-⭐ 200 · Python · 推送 2026-09-29 · [GitHub](https://github.com/OmniSaleGmbH/lalalai) · [官网](https://www.lalal.ai/) · 组织维护
+⭐ 201 · Python · 推送 2026-09-29 · [GitHub](https://github.com/OmniSaleGmbH/lalalai) · [官网](https://www.lalal.ai/) · 组织维护
 
 **LALAL.AI 官方 API 示例库：音轨分离与人声处理服务接入**
 
@@ -46,12 +46,12 @@ OmniSale GmbH 维护的 LALAL.AI API 官方 Python 示例仓库，覆盖 stem �
 ```mermaid
 xychart-beta
     title "OmniSaleGmbH/lalalai 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-30"]
     y-axis "stars" 198 --> 202
-    line [200, 199, 200, 201, 200, 200]
+    line [200, 199, 200, 201, 200, 201]
 ```
 
-2026-10-27 200 → 2026-11-29 200（+0）
+2026-10-28 200 → 2026-11-30 201（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ConcordDev/concord-cognitive-engine
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/ConcordDev/concord-cognitive-engine) · [官网](https://concord-os.org) · 个人维护
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ConcordDev/concord-cognitive-engine) · [官网](https://concord-os.org) · 个人维护
 
 **给工程师的可验证计算引擎：AI 问答附求解器凭据与手算校核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ConcordDev/concord-cognitive-engine 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-30"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-10-27 13 → 2026-11-29 13（+0）
+2026-10-28 13 → 2026-11-30 13（+0）
 
 
 ---

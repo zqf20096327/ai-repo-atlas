@@ -1,6 +1,6 @@
 # lj1270998580-crypto/Agnes-help-skill
 
-⭐ 317 · HTML · 推送 2026-11-26 · [GitHub](https://github.com/lj1270998580-crypto/Agnes-help-skill) · [官网](https://ailabing.cn/tools/agnes-creative-space/) · 个人维护 · 中文 README
+⭐ 319 · HTML · 推送 2026-11-26 · [GitHub](https://github.com/lj1270998580-crypto/Agnes-help-skill) · [官网](https://ailabing.cn/tools/agnes-creative-space/) · 个人维护 · 中文 README
 
 **Agnes AI 全模态 API 的非官方文档与 Agent 支持 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lj1270998580-crypto/Agnes-help-skill 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 311 --> 318
-    line [312, 313, 312, 314, 315, 317, 316, 317, 317]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 311 --> 320
+    line [312, 313, 312, 314, 315, 317, 316, 317, 319]
 ```
 
-2026-10-27 312 → 2026-11-29 317（+5）
+2026-10-28 312 → 2026-11-30 319（+7）
 
 
 ---

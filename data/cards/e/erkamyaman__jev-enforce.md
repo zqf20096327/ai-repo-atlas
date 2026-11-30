@@ -1,6 +1,6 @@
 # erkamyaman/jev-enforce
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/erkamyaman/jev-enforce) · [官网](https://www.npmjs.com/package/jev-enforce) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/erkamyaman/jev-enforce) · [官网](https://www.npmjs.com/package/jev-enforce) · 个人维护
 
 **校验 Claude Code 回复与编辑是否遵守 CLAUDE.md 规则的插件**
 
@@ -45,12 +45,12 @@ Claude Code 插件，通过 TypeSafe 的 Jev API 以类型化是非题方式逐�
 ```mermaid
 xychart-beta
     title "erkamyaman/jev-enforce 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 10 --> 20
-    line [12, 11, 12, 13, 15, 16, 18, 19, 19]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 10 --> 21
+    line [12, 11, 12, 13, 15, 16, 18, 19, 20]
 ```
 
-2026-10-27 12 → 2026-11-29 19（+7）
+2026-10-28 12 → 2026-11-30 20（+8）
 
 
 ---

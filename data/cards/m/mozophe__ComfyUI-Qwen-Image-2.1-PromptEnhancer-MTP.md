@@ -1,6 +1,6 @@
 # mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP
 
-⭐ 30 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP) · 个人维护
 
 **在 ComfyUI 中运行 Qwen-Image 2.1 官方提示词增强器的节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mozophe/ComfyUI-Qwen-Image-2.1-PromptEnhancer-MTP 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-08", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 27 --> 31
-    line [29, 28, 29, 30, 30]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 27 --> 32
+    line [29, 28, 29, 30, 31]
 ```
 
-2026-10-27 29 → 2026-11-29 30（+1）
+2026-10-28 29 → 2026-11-30 31（+2）
 
 
 ---

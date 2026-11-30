@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YahboomTechnology/dofbot-jetson_nano 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-12", "2026-11-29"]
+    title "YahboomTechnology/dofbot-jetson_nano 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-12", "2026-11-29", "2026-11-30"]
     y-axis "stars" 89 --> 93
-    line [90, 91, 92]
+    line [90, 91, 92, 92]
 ```
 
-2026-10-27 90 → 2026-11-29 92（+2）
+2026-10-28 90 → 2026-11-30 92（+2）
 
 
 ---

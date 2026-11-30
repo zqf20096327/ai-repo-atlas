@@ -1,6 +1,6 @@
 # limi124/Geo-ML
 
-⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/limi124/Geo-ML) · 个人维护 · 中文 README
+⭐ 35 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/limi124/Geo-ML) · 个人维护 · 中文 README
 
 **面向地理/GIS/遥感方向读者的中文机器学习实战教程（8 章 Notebook）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "limi124/Geo-ML 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 7 --> 32
-    line [9, 19, 23, 24, 30]
+    title "limi124/Geo-ML 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 37
+    line [9, 19, 23, 24, 30, 35]
 ```
 
-2026-11-25 9 → 2026-11-29 30（+21）
+2026-11-25 9 → 2026-11-30 35（+26）
 
 
 ---

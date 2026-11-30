@@ -1,6 +1,6 @@
 # sanyam47/unleash-agent
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
 
 **本地优先的自主编码 Agent，让 1.5B–14B 本地模型执行 OS 任务**
 
@@ -39,6 +39,18 @@
 
 > L22: **Unleash-Agent Studio** is a **local-first Autonomous AI Operating System and Training Platform**. It gives lightw
 > L34: * **Parameter-Adaptive Architecture (`adaptive_tier.py`):** Automatically detects the active model size (`COMPACT ≤
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sanyam47/unleash-agent 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 28 --> 32
+    line [29, 31]
+```
+
+2026-11-29 29 → 2026-11-30 31（+2）
 
 
 ---

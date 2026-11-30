@@ -1,6 +1,6 @@
 # julymetodiev/post-cortex
 
-⭐ 23 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/julymetodiev/post-cortex) · [官网](https://pcx.is) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/julymetodiev/post-cortex) · [官网](https://pcx.is) · 个人维护
 
 **给 AI 助手提供持久长期记忆的 Rust MCP 服务器**
 
@@ -45,12 +45,12 @@ Post-Cortex 是一个用 Rust 编写的 MCP 服务器，为 AI 助手（如 Clau
 ```mermaid
 xychart-beta
     title "julymetodiev/post-cortex 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-30"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-10-27 20 → 2026-11-29 23（+3）
+2026-10-28 20 → 2026-11-30 23（+3）
 
 
 ---

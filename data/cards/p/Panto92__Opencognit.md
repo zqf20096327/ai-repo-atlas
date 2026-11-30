@@ -1,6 +1,6 @@
 # Panto92/Opencognit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 55 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Panto92/Opencognit) · [官网](https://opencognit.com) · 组织维护
 
 **桌面应用：在同一窗口并行编排多个编程 CLI agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Panto92/Opencognit 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-22"]
-    y-axis "stars" 46 --> 52
-    line [47, 49, 50, 51, 51]
+    x-axis ["2026-10-18", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-30"]
+    y-axis "stars" 46 --> 56
+    line [47, 49, 50, 51, 55]
 ```
 
-2026-10-18 47 → 2026-11-22 51（+4）
+2026-10-18 47 → 2026-11-30 55（+8）
 
 
 ---

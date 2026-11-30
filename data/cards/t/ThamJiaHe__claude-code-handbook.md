@@ -1,6 +1,6 @@
 # ThamJiaHe/claude-code-handbook
 
-⭐ 211 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/ThamJiaHe/claude-code-handbook) · 个人维护 · 中文 README
+⭐ 210 · Python · MIT · 推送 2026-04-19 · [GitHub](https://github.com/ThamJiaHe/claude-code-handbook) · 个人维护 · 中文 README
 
 **Claude 提示工程与 Claude Code 使用指南合集（含100+技能目录）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThamJiaHe/claude-code-handbook 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-30"]
     y-axis "stars" 206 --> 212
-    line [207, 208, 207, 208, 207, 208, 209, 211, 211]
+    line [207, 208, 207, 208, 207, 208, 209, 211, 210]
 ```
 
-2026-10-27 207 → 2026-11-29 211（+4）
+2026-10-28 207 → 2026-11-30 210（+3）
 
 
 ---

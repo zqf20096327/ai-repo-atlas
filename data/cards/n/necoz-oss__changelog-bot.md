@@ -1,6 +1,6 @@
 # necoz-oss/changelog-bot
 
-⭐ 40 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/necoz-oss/changelog-bot) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/necoz-oss/changelog-bot) · 个人维护
 
 **AI 生成变更日志的 CLI 与 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "necoz-oss/changelog-bot 星数(近 9 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 31 --> 41
     line [32, 33, 34, 35, 37, 38, 39, 40, 40]
 ```
 
-2026-11-02 32 → 2026-11-29 40（+8）
+2026-11-02 32 → 2026-11-30 40（+8）
 
 
 ---

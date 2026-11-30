@@ -1,6 +1,6 @@
 # travisjneuman/.claude
 
-⭐ 115 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/travisjneuman/.claude) · [官网](https://claude.travisjneuman.com) · 个人维护
+⭐ 115 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/travisjneuman/.claude) · [官网](https://claude.travisjneuman.com) · 个人维护
 
 **给 Claude Code 用户的即插即用技能配置包：183 技能自动路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "travisjneuman/.claude 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-30"]
     y-axis "stars" 105 --> 116
     line [106, 107, 108, 109, 111, 112, 113, 114, 115, 115]
 ```
 
-2026-10-27 106 → 2026-11-29 115（+9）
+2026-10-28 106 → 2026-11-30 115（+9）
 
 
 ---

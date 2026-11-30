@@ -45,12 +45,12 @@ MacPaw 出品的 GLiNER2 统一模式信息抽取框架的 Swift/MLX 实现，�
 ```mermaid
 xychart-beta
     title "MacPaw/Gliner2Swift 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-27 43 → 2026-11-29 43（+0）
+2026-10-28 43 → 2026-11-30 43（+0）
 
 
 ---

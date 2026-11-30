@@ -1,6 +1,6 @@
 # pierridotite/mobile-agent-testers
 
-⭐ 2,700 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · 个人维护
+⭐ 2,808 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · 个人维护
 
 **20 个 Claude Code 代理在模拟器上并行探索移动应用找 bug**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pierridotite/mobile-agent-testers 星数(近 9 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 0 --> 2965
-    line [45, 48, 52, 377, 1472, 2290, 2501, 2604, 2700]
+    title "pierridotite/mobile-agent-testers 星数(近 10 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 0 --> 3084
+    line [45, 48, 52, 377, 1472, 2290, 2501, 2604, 2700, 2808]
 ```
 
-2026-11-20 45 → 2026-11-29 2,700（+2,655）
+2026-11-20 45 → 2026-11-30 2,808（+2,763）
 
 
 ---

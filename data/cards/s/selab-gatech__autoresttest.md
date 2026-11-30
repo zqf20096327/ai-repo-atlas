@@ -1,6 +1,6 @@
 # selab-gatech/autoresttest
 
-⭐ 57 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/selab-gatech/autoresttest) · 组织维护
+⭐ 58 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/selab-gatech/autoresttest) · 组织维护
 
 **面向测试人员的自动化 REST API 黑盒测试工具**
 
@@ -47,12 +47,12 @@ AutoRestTest 解析 OpenAPI 3.0 规范，结合图论、LLM 与多智能体强�
 ```mermaid
 xychart-beta
     title "selab-gatech/autoresttest 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 53 --> 58
-    line [54, 55, 56, 57, 57]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 53 --> 59
+    line [54, 55, 56, 57, 58]
 ```
 
-2026-10-27 54 → 2026-11-29 57（+3）
+2026-10-28 54 → 2026-11-30 58（+4）
 
 
 ---

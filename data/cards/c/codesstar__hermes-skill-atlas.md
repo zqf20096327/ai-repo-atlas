@@ -1,6 +1,6 @@
 # codesstar/hermes-skill-atlas
 
-⭐ 98 · HTML · MIT · 推送 2026-04-25 · [GitHub](https://github.com/codesstar/hermes-skill-atlas) · [官网](https://codesstar.github.io/hermes-skill-atlas/) · 个人维护 · 中文 README
+⭐ 100 · HTML · MIT · 推送 2026-04-25 · [GitHub](https://github.com/codesstar/hermes-skill-atlas) · [官网](https://codesstar.github.io/hermes-skill-atlas/) · 个人维护 · 中文 README
 
 **Hermes Agent 技能目录：单文件 HTML 浏览 70+ 精选 Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codesstar/hermes-skill-atlas 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 96 --> 100
-    line [98, 97, 98, 99, 98, 98]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 96 --> 101
+    line [98, 97, 98, 99, 98, 100]
 ```
 
-2026-10-27 98 → 2026-11-29 98（+0）
+2026-10-28 98 → 2026-11-30 100（+2）
 
 
 ---

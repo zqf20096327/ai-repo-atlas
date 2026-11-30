@@ -1,6 +1,6 @@
 # dsh-plugin-lab/dsh-plugin-debugging
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/dsh-plugin-lab/dsh-plugin-debugging) · [官网](https://zl-vertex.feishu.cn/wiki/Qj80wE0AriasrNklQrUc43VNnQb) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dsh-plugin-lab/dsh-plugin-debugging) · [官网](https://zl-vertex.feishu.cn/wiki/Qj80wE0AriasrNklQrUc43VNnQb) · 组织维护 · 中文 README
 
 **DSH 插件排障工具箱：让 Agent 自检自修运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dsh-plugin-lab/dsh-plugin-debugging 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-19", "2026-11-30"]
     y-axis "stars" 6 --> 11
     line [7, 9, 10, 10]
 ```
 
-2026-10-27 7 → 2026-11-29 10（+3）
+2026-10-28 7 → 2026-11-30 10（+3）
 
 
 ---

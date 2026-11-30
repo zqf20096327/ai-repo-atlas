@@ -1,6 +1,6 @@
 # hyeonsang010716/OpenDocKit
 
-⭐ 54 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
 **把多格式文档转为 LLM 可用 Markdown 的转换库**
 
@@ -47,12 +47,12 @@ Python 库，将 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与�
 ```mermaid
 xychart-beta
     title "hyeonsang010716/OpenDocKit 星数(近 10 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 8 --> 58
-    line [12, 16, 17, 37, 42, 43, 47, 49, 54, 54]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 8 --> 59
+    line [12, 16, 17, 37, 42, 43, 47, 49, 54, 55]
 ```
 
-2026-11-15 12 → 2026-11-29 54（+42）
+2026-11-15 12 → 2026-11-30 55（+43）
 
 
 ---

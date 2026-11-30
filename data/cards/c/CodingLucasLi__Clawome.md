@@ -1,6 +1,6 @@
 # CodingLucasLi/Clawome
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-03-14 · [GitHub](https://github.com/CodingLucasLi/Clawome) · [官网](https://clawome.com/) · 个人维护 · 中文 README
+⭐ 97 · Python · Apache-2.0 · 推送 2026-03-14 · [GitHub](https://github.com/CodingLucasLi/Clawome) · [官网](https://clawome.com/) · 个人维护 · 中文 README
 
 **开源 AI 浏览器代理：用自然语言指派任务，自动浏览网页并返回结果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CodingLucasLi/Clawome 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 95 --> 97
-    line [96, 96]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 95 --> 98
+    line [96, 97]
 ```
 
-2026-10-27 96 → 2026-11-29 96（+0）
+2026-10-28 96 → 2026-11-30 97（+1）
 
 
 ---

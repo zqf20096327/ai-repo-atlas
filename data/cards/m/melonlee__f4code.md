@@ -1,6 +1,6 @@
 # melonlee/f4code
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/melonlee/f4code) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/melonlee/f4code) · 个人维护
 
 **本地模型优先的编程 agent GUI，一处服务器多端接入**
 
@@ -46,12 +46,12 @@ F4code 是面向编程 agent 的图形界面，通过 Node WebSocket 服务器�
 ```mermaid
 xychart-beta
     title "melonlee/f4code 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-27 4 → 2026-11-29 5（+1）
+2026-11-27 4 → 2026-11-30 5（+1）
 
 
 ---

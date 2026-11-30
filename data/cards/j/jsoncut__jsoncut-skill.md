@@ -1,6 +1,6 @@
 # jsoncut/jsoncut-skill
 
-⭐ 66 · 推送 2026-04-10 · [GitHub](https://github.com/jsoncut/jsoncut-skill) · 组织维护
+⭐ 67 · 推送 2026-04-10 · [GitHub](https://github.com/jsoncut/jsoncut-skill) · 组织维护
 
 **教 AI agent 调用 JsonCut API 生成图片和视频的技能文档包**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jsoncut/jsoncut-skill 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-15", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 62 --> 67
-    line [63, 64, 65, 66, 66]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-15", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 65, 66, 67]
 ```
 
-2026-10-27 63 → 2026-11-29 66（+3）
+2026-10-28 63 → 2026-11-30 67（+4）
 
 
 ---

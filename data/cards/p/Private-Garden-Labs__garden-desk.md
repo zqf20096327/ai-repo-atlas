@@ -1,10 +1,10 @@
 # Private-Garden-Labs/garden-desk
 
-⭐ 245 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Private-Garden-Labs/garden-desk) · [官网](https://gardendesk.ai) · 组织维护
+⭐ 245 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Private-Garden-Labs/garden-desk) · [官网](https://gardendesk.ai) · 组织维护
 
-**处理本地文件的私有桌面 AI agent，全程本地运行**
+**本地运行的桌面 AI agent：处理本地文件且不上云**
 
-面向需要在本地处理工作文件的用户：选择文件夹或附加文件、描述所需结果、审查产出。桌面端基于 Tauri 与 React，核心为 TypeScript/Node.js；模型（Bonsai 2 27B）提出操作，Core 在无网络设备的 microVM 中运行文件工具与代码，所选文件夹只读，结果保存位置由用户决定。无账号、无遥测、无云服务。提供 Apple silicon macOS 与 Windows 11 x64 签名安装包，均需 16 GB 内存；Windows 需 12 GB VRAM GPU 且启用 Hyper-V。部分国家数据包为付费项。
+面向处理本地私有文件的桌面 agent 应用：选择文件夹或附加文件、描述所需结果、审核产出。运行在本机，无需账号、遥测或云服务。架构上由 Tauri/React 桌面层、TypeScript/Node.js Core 与无网络 microVM 组成：模型提出工作，Core 在 microVM 中运行文件工具与代码，所选文件夹只读，结果保存位置由用户决定。内置 Bonsai 2.5 27B 本地模型。提供 Apple silicon macOS 与 Windows 11 x64 签名构建包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地运行，无账号、遥测或云服务
+- 本机运行，无账号、遥测或云服务依赖
 - 无网络 microVM 隔离执行文件工具与代码，源文件夹只读
-- Core 提供访问控制、审批、审计与恢复机制
-- 提供 macOS 与 Windows 签名安装包，可从源码构建
+- 内置 Bonsai 2.5 27B 本地模型（Ternary 模型）
+- Core 提供文件夹访问控制、审批、审计与恢复机制
 
 ## 适用场景
 
-- 在本地文件夹上让 agent 完成文档处理等任务
-- 处理不可上传到云端的私有工作数据
-- 在无网络隔离环境中运行文件与代码工具
+- 在不上传云端的前提下让 AI 整理、加工本地文件夹中的文件
+- 对隐私敏感的工作文档做本地化 agent 处理
+- 需要审批与审计机制的本地 agent 文件操作
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: Garden Desk is a free desktop agent for work with local files. Choose a folder or attach files, describe the result 
-> L16:        ├─ Supervised local model (Ternary Bonsai 2 27B)
-> L17:        └─ No-network microVM (virtual machine with no network device)
+> L16:        ├─ Supervised local model (Ternary Bonsai 2.5 27B)
+> L26: Download signed builds for Apple silicon macOS or Windows 11 x64. Both need 16 GB of memory. Windows also needs an 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Private-Garden-Labs/garden-desk 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29"]
+    title "Private-Garden-Labs/garden-desk 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 244 --> 250
-    line [248, 247, 248, 249, 246, 245]
+    line [248, 247, 248, 249, 246, 245, 245]
 ```
 
-2026-10-27 248 → 2026-11-29 245（-3）
+2026-10-28 248 → 2026-11-30 245（-3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `cf8ac3266312` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `dfe597983080` · [字段定义](../../DATASET.md)*

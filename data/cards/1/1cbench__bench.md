@@ -1,6 +1,6 @@
 # 1cbench/bench
 
-⭐ 16 · Python · 推送 2026-06-12 · [GitHub](https://github.com/1cbench/bench) · [官网](https://1cbench.github.io) · 个人维护
+⭐ 17 · Python · 推送 2026-06-12 · [GitHub](https://github.com/1cbench/bench) · [官网](https://1cbench.github.io) · 个人维护
 
 **评测 LLM 编写 1С 代码能力的基准工具（147 题）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1cbench/bench 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-27 16 → 2026-11-29 16（+0）
+2026-10-28 16 → 2026-11-30 17（+1）
 
 
 ---

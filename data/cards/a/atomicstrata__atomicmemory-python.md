@@ -46,12 +46,12 @@ AtomicMemory 记忆与 artifact 存储的 Python 客户端 SDK，是 TypeScript 
 ```mermaid
 xychart-beta
     title "atomicstrata/atomicmemory-python 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 11（+0）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

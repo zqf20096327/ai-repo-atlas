@@ -1,6 +1,6 @@
 # brycewang-stanford/lit-review-agent-tools
 
-⭐ 61 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/brycewang-stanford/lit-review-agent-tools) · [官网](https://brycewang-stanford.github.io/lit-review-agent-tools/) · 个人维护 · 中文 README
+⭐ 62 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/brycewang-stanford/lit-review-agent-tools) · [官网](https://brycewang-stanford.github.io/lit-review-agent-tools/) · 个人维护 · 中文 README
 
 **面向文献综述的开源 AI agent 工具策展清单（70+ 工具、11 类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brycewang-stanford/lit-review-agent-tools 星数(近 17 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 37 --> 63
-    line [40, 41, 42, 39, 46, 48, 50, 51, 52, 53, 54, 55, 57, 58, 60, 61, 61]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 37 --> 64
+    line [40, 41, 42, 39, 46, 48, 50, 51, 52, 53, 54, 55, 57, 58, 60, 61, 62]
 ```
 
-2026-10-27 40 → 2026-11-29 61（+21）
+2026-10-28 40 → 2026-11-30 62（+22）
 
 
 ---

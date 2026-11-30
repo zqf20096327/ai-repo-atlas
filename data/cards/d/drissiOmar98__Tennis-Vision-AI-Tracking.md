@@ -1,6 +1,6 @@
 # drissiOmar98/Tennis-Vision-AI-Tracking
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-17 · [GitHub](https://github.com/drissiOmar98/Tennis-Vision-AI-Tracking) · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-01-17 · [GitHub](https://github.com/drissiOmar98/Tennis-Vision-AI-Tracking) · 个人维护
 
 **网球视频分析系统：检测追踪球员与球并输出指标**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "drissiOmar98/Tennis-Vision-AI-Tracking 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 11（+1）
 
 
 ---

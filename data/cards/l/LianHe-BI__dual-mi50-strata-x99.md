@@ -1,6 +1,6 @@
 # LianHe-BI/dual-mi50-strata-x99
 
-⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LianHe-BI/dual-mi50-strata-x99) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LianHe-BI/dual-mi50-strata-x99) · 个人维护 · 中文 README
 
 **双路 MI50 + X99 约¥2800 本地推理整机复现包与部署指南**
 
@@ -40,6 +40,18 @@
 > L10: 基于上游开源推理引擎 **Niko1221/Strata**（锁定稳定版 `v0.2.18` / commit `6e38f588a`），面向**全新安装的 Ubuntu 24.04 LTS 双路 AMD Instinct MI5
 > L68: |`install-fresh-ubuntu.sh`|分阶段安装器（`--preflight` / `--host` / `--container` / `--build` / `--services` / `--dry-run`
 > L70: |`strata/`|基于 `Niko1221/Strata` `v0.2.18`（`6e38f588a`）的 18 提交全量补丁 `x99-p12-full-v1.0.patch`、196 行 rocBLAS 调优表、`expe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LianHe-BI/dual-mi50-strata-x99 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-11-29 5 → 2026-11-30 6（+1）
 
 
 ---

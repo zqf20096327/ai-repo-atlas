@@ -1,6 +1,6 @@
 # LEX310Dex/walid-slimani-ai-portfolio
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/LEX310Dex/walid-slimani-ai-portfolio) · [官网](https://walid-slimani.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI/ML 工程师的交互式个人作品集网站**
 
@@ -11,7 +11,7 @@ Walid Slimani（ELTE 布达佩斯 AI 方向博士生）的个人作品集源码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

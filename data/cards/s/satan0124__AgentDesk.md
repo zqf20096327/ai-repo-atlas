@@ -1,6 +1,6 @@
 # satan0124/AgentDesk
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/satan0124/AgentDesk) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/satan0124/AgentDesk) · 个人维护 · 中文 README
 
 **Windows 桌面应用：在统一聊天中管理多个 CLI 编码 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "satan0124/AgentDesk 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-20", "2026-11-25", "2026-11-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-20 3 → 2026-11-29 4（+1）
+2026-11-20 3 → 2026-11-30 4（+1）
 
 
 ---

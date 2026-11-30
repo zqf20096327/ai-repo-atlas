@@ -1,6 +1,6 @@
 # w1ccc/sap-data-mcp
 
-⭐ 191 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/w1ccc/sap-data-mcp) · 个人维护 · 中文 README
+⭐ 198 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/w1ccc/sap-data-mcp) · 个人维护 · 中文 README
 
 **让 Claude 等 AI 助手只读查询 SAP S/4HANA 的 MCP 服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "w1ccc/sap-data-mcp 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 8 --> 207
-    line [24, 92, 151, 174, 185, 191]
+    title "w1ccc/sap-data-mcp 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 215
+    line [24, 92, 151, 174, 185, 191, 198]
 ```
 
-2026-11-23 24 → 2026-11-29 191（+167）
+2026-11-23 24 → 2026-11-30 198（+174）
 
 
 ---

@@ -44,12 +44,12 @@ Haidra 社区组织维护的 Python 库，为 AI Horde 志愿者运行的服务�
 ```mermaid
 xychart-beta
     title "Haidra-Org/horde-sdk 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-10-27 44 → 2026-11-29 44（+0）
+2026-10-28 44 → 2026-11-30 44（+0）
 
 
 ---

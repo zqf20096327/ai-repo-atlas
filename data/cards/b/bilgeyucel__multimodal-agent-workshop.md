@@ -1,6 +1,6 @@
 # bilgeyucel/multimodal-agent-workshop
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/bilgeyucel/multimodal-agent-workshop) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-05-15 · [GitHub](https://github.com/bilgeyucel/multimodal-agent-workshop) · 个人维护
 
 **动手教程：用 Haystack 与 GPT-4o 构建多模态 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bilgeyucel/multimodal-agent-workshop 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 18（+1）
 
 
 ---

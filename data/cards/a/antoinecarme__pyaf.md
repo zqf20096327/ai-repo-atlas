@@ -1,6 +1,6 @@
 # antoinecarme/pyaf
 
-⭐ 461 · Python · BSD-3-Clause · 推送 2026-10-04 · [GitHub](https://github.com/antoinecarme/pyaf) · 个人维护
+⭐ 462 · Python · BSD-3-Clause · 推送 2026-10-04 · [GitHub](https://github.com/antoinecarme/pyaf) · 个人维护
 
 **面向开发者的 Python 自动时间序列预测库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antoinecarme/pyaf 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
     y-axis "stars" 460 --> 463
-    line [462, 461, 461]
+    line [462, 461, 462]
 ```
 
-2026-10-27 462 → 2026-11-29 461（-1）
+2026-10-28 462 → 2026-11-30 462（+0）
 
 
 ---

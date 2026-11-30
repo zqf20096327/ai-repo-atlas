@@ -1,6 +1,6 @@
 # daydreamsai/daydreams
 
-⭐ 626 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/daydreamsai/daydreams) · [官网](https://docs.daydreams.systems/) · 组织维护
+⭐ 627 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/daydreamsai/daydreams) · [官网](https://docs.daydreams.systems/) · 组织维护
 
 **构建可组合上下文 AI agent 的 TypeScript 框架（已转向 Agentic Commerce）**
 
@@ -46,13 +46,13 @@ TypeScript 优先的 agent 框架，核心机制是可组合上下文架构：�
 
 ```mermaid
 xychart-beta
-    title "daydreamsai/daydreams 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29"]
+    title "daydreamsai/daydreams 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 621 --> 629
-    line [624, 623, 624, 622, 624, 626, 627, 628, 627, 626]
+    line [624, 623, 624, 622, 624, 626, 627, 628, 627, 626, 627]
 ```
 
-2026-10-27 624 → 2026-11-29 626（+2）
+2026-10-28 624 → 2026-11-30 627（+3）
 
 
 ---

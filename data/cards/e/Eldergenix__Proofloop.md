@@ -1,6 +1,6 @@
 # Eldergenix/Proofloop
 
-⭐ 36 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/Eldergenix/Proofloop) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-05-26 · [GitHub](https://github.com/Eldergenix/Proofloop) · 个人维护
 
 **驱动 Claude/Codex 结对运行的证明式 agent 循环 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Eldergenix/Proofloop 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 35 --> 41
-    line [40, 39, 36, 36]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 34 --> 41
+    line [40, 39, 36, 35]
 ```
 
-2026-10-27 40 → 2026-11-29 36（-4）
+2026-10-28 40 → 2026-11-30 35（-5）
 
 
 ---

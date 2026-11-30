@@ -45,12 +45,12 @@ Devinterview.io 维护的代价函数主题面试问答集，收录 43 道机器
 ```mermaid
 xychart-beta
     title "Devinterview-io/cost-function-interview-questions 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-27 12 → 2026-11-29 12（+0）
+2026-10-28 12 → 2026-11-30 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tornikegomareli/pi-remote-ios
 
-⭐ 14 · Swift · MIT · 推送 2026-08-06 · [GitHub](https://github.com/tornikegomareli/pi-remote-ios) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2026-08-06 · [GitHub](https://github.com/tornikegomareli/pi-remote-ios) · 个人维护
 
 **用 iPhone 远程控制 Pi coding-agent 会话的原生 iOS 应用与扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tornikegomareli/pi-remote-ios 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 13, 14, 14]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 13, 14, 15]
 ```
 
-2026-10-27 13 → 2026-11-29 14（+1）
+2026-10-28 13 → 2026-11-30 15（+2）
 
 
 ---

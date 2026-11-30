@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY-Embodied
 
-⭐ 882 · Python · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/Tencent-Hunyuan/HY-Embodied) · 组织维护 · 中文 README
+⭐ 883 · Python · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/Tencent-Hunyuan/HY-Embodied) · 组织维护 · 中文 README
 
 **面向物理世界具身智能体的视觉-语言基础模型及推理代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HY-Embodied 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 876 --> 883
-    line [877, 881, 882, 882]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 876 --> 884
+    line [877, 881, 882, 883]
 ```
 
-2026-10-27 877 → 2026-11-29 882（+5）
+2026-10-28 877 → 2026-11-30 883（+6）
 
 
 ---

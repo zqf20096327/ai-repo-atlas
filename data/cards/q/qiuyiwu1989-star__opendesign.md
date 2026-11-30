@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qiuyiwu1989-star/opendesign 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "qiuyiwu1989-star/opendesign 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 73 --> 76
-    line [74, 75]
+    line [74, 75, 75]
 ```
 
-2026-10-27 74 → 2026-11-29 75（+1）
+2026-10-28 74 → 2026-11-30 75（+1）
 
 
 ---

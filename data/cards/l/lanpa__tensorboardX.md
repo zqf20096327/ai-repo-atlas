@@ -1,6 +1,6 @@
 # lanpa/tensorboardX
 
-⭐ 8,001 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
+⭐ 8,000 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/lanpa/tensorboardX) · [官网](https://tensorboardx.readthedocs.io/en/latest/tensorboard.html) · 个人维护
 
 **为 PyTorch 等框架写入 TensorBoard 事件的可视化日志库**
 
@@ -45,12 +45,12 @@ tensorboardX 让 PyTorch、Chainer、MXNet、NumPy 等框架通过简单函数�
 ```mermaid
 xychart-beta
     title "lanpa/tensorboardX 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-21", "2026-11-30"]
     y-axis "stars" 7999 --> 8003
-    line [8001, 8000, 8001, 8002, 8001, 8002, 8001, 8000, 8001, 8001]
+    line [8001, 8000, 8001, 8002, 8001, 8002, 8001, 8000, 8001, 8000]
 ```
 
-2026-10-27 8,001 → 2026-11-29 8,001（+0）
+2026-10-28 8,001 → 2026-11-30 8,000（-1）
 
 
 ---

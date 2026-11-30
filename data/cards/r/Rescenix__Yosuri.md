@@ -1,6 +1,6 @@
 # Rescenix/Yosuri
 
-⭐ 89 · Go · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/Rescenix/Yosuri) · [官网](https://www.yosuri.com) · 个人维护 · 中文 README
+⭐ 90 · Go · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/Rescenix/Yosuri) · [官网](https://www.yosuri.com) · 个人维护 · 中文 README
 
 **本地优先的自进化 AI agent 工作台，聚合免费模型为统一 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rescenix/Yosuri 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-26", "2026-11-30"]
     y-axis "stars" 87 --> 91
-    line [88, 89, 90, 89, 88, 89, 89]
+    line [88, 89, 90, 89, 88, 89, 90]
 ```
 
-2026-10-27 88 → 2026-11-29 89（+1）
+2026-10-28 88 → 2026-11-30 90（+2）
 
 
 ---

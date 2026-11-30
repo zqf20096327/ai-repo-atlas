@@ -1,6 +1,6 @@
 # Deep-CodeAI/Agents.KT
 
-⭐ 17 · Kotlin · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Deep-CodeAI/Agents.KT) · [官网](https://deep-code.ai) · 组织维护
+⭐ 17 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Deep-CodeAI/Agents.KT) · [官网](https://deep-code.ai) · 组织维护
 
 **面向 JVM 的强类型 Kotlin AI agent 框架：编译期边界与审计**
 
@@ -45,12 +45,12 @@ Typed Kotlin DSL 的 JVM agent 运行时：每个 agent 为 Agent<IN, OUT> 类�
 ```mermaid
 xychart-beta
     title "Deep-CodeAI/Agents.KT 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-23", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-23", "2026-11-30"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-27 16 → 2026-11-29 17（+1）
+2026-10-28 16 → 2026-11-30 17（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # samueldobbie/markup
 
-⭐ 271 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
 
-**面向 NLP/ML 从业者的 AI 辅助网页文档标注工具**
+**面向 NLP/ML 工作者的 AI 辅助文档标注工具**
 
-Markup 是一个网页端文档标注工具，将非结构化文档转换为 NLP/ML 任务所需的结构化格式，如命名实体识别。它在用户标注过程中用机器学习预测并建议复杂标注，并提供 UMLS、SNOMED-CT、ICD-10 等常用本体及自定义本体的接入与预测性概念映射。AI 建议通过工作区指向用户自己的 OpenAI Chat Completions 兼容 HTTP API（含本地端点），本产品不托管模型。本地运行需克隆仓库用 pnpm 安装并启动 Supabase，支持以 Docker 服务部署到 Render。
+Web 端标注工具，把非结构化文档转换为 NLP/ML 任务所需的结构化数据，面向做命名实体识别等任务的数据标注者。标注过程中调用模型给出实体、属性与文档级标注建议，支持接受或驳回；内置 UMLS、SNOMED-CT、ICD-10 等本体访问并可上传自定义本体做概念映射。安装需克隆仓库、pnpm 安装依赖并启动 Supabase 后端；AI 建议通过配置指向 OpenAI Chat Completions 兼容的 HTTP API 使用，服务端由用户提供。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ Markup 是一个网页端文档标注工具，将非结构化文档转换为 NLP
 
 ## 能力要点
 
-- 预测性标注：标注过程中实时建议实体与属性
-- 集成 UMLS/SNOMED-CT/ICD-10 等本体并支持自定义上传
-- AI 端点完全由用户自配，兼容 OpenAI Chat Completions 协议（含 Ollama 本地端点）
-- Docker 部署：API 与前端构建产物同进程服务
+- 机器学习驱动的预测性标注，边标注边给出实体与属性建议
+- 集成 UMLS、SNOMED-CT、ICD-10 等本体并支持上传自定义本体
+- 自定义 AI 端点：任何 OpenAI Chat Completions 协议的 HTTP API（含本地服务）均可接入
+- 模型列表从供应商端点实时拉取，无需更新工具即可使用新模型
 
 ## 适用场景
 
-- 为 NER 等任务标注文本数据集
-- 把医学文档映射到 UMLS/SNOMED-CT 等标准术语
-- 接入本地模型对文档级标注给出建议供人工确认
+- 为命名实体识别任务标注非结构化文本
+- 借助模型建议提升标注效率并做本体概念映射
+- 接入本地 OpenAI 兼容服务做私有化标注
 
 ## 场景标签
 
- · 领域:数据标注/机器学习工具
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Markup is an online annotation tool that can be used to transform unstructured documents into structured formats for
-> L31: Markup does not call a Markup-hosted model. Each workspace points at **your** HTTP API. That API must speak the Ope
+> L27: To use AI suggestions, open a workspace, click **Configure AI**, and pick Claude or OpenAI (or **Custom** for a loc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "samueldobbie/markup 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 269 --> 272
     line [270, 271, 270, 271, 271]
 ```
 
-2026-10-27 270 → 2026-11-29 271（+1）
+2026-10-28 270 → 2026-11-30 271（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `26bf631fee26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `a2c6ab4360c6` · [字段定义](../../DATASET.md)*

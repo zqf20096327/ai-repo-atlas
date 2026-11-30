@@ -1,6 +1,6 @@
 # Luna-AI-Infra/ComfyUI-H3-2080Ti-TP
 
-⭐ 3 · Cuda · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Luna-AI-Infra/ComfyUI-H3-2080Ti-TP) · 个人维护
+⭐ 4 · Cuda · GPL-3.0 · 推送 2026-11-07 · [GitHub](https://github.com/Luna-AI-Infra/ComfyUI-H3-2080Ti-TP) · 个人维护
 
 **让双卡 2080 Ti 在 ComfyUI 中以张量并行跑 MiniMax H3 视频生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Luna-AI-Infra/ComfyUI-H3-2080Ti-TP 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 4（+1）
 
 
 ---

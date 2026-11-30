@@ -46,12 +46,12 @@ Mori 是一个自托管、agent 中立的 MCP server，为 Claude Code、Codex�
 ```mermaid
 xychart-beta
     title "fjwood69/mori 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-27 32 → 2026-11-29 32（+0）
+2026-10-28 32 → 2026-11-30 32（+0）
 
 
 ---

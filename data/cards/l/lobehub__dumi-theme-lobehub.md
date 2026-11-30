@@ -1,6 +1,6 @@
 # lobehub/dumi-theme-lobehub
 
-⭐ 66 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lobehub/dumi-theme-lobehub) · [官网](https://dumi-theme.lobehub.com) · 组织维护 · 中文 README
+⭐ 67 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/lobehub/dumi-theme-lobehub) · [官网](https://dumi-theme.lobehub.com) · 组织维护 · 中文 README
 
 **面向 Dumi 2 的文档站点主题包，供开发者构建文档站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lobehub/dumi-theme-lobehub 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-10-27 66 → 2026-11-29 66（+0）
+2026-10-28 66 → 2026-11-30 67（+1）
 
 
 ---

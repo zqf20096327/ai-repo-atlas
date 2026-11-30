@@ -1,6 +1,6 @@
 # Emmi-AI/noether
 
-⭐ 256 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/Emmi-AI/noether) · [官网](https://emmi.ai/noether-framework) · 组织维护
+⭐ 257 · Python · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/Emmi-AI/noether) · [官网](https://emmi.ai/noether-framework) · 组织维护
 
 **面向工程仿真的 Transformer 深度学习框架：构建、训练与运行工业仿真模型**
 
@@ -46,12 +46,12 @@ Emmi AI 开源的 PyTorch 框架，基于面向物理系统优化的 Transformer
 ```mermaid
 xychart-beta
     title "Emmi-AI/noether 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-29"]
-    y-axis "stars" 249 --> 257
-    line [250, 252, 250, 255, 256, 256]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-30"]
+    y-axis "stars" 249 --> 258
+    line [250, 252, 250, 255, 256, 257]
 ```
 
-2026-10-27 250 → 2026-11-29 256（+6）
+2026-10-28 250 → 2026-11-30 257（+7）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jabir-A-H/antigravity-move-chat-to-projects 星数(近 5 点)"
-    x-axis ["2026-10-23", "2026-10-26", "2026-11-15", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12, 12]
+    title "Jabir-A-H/antigravity-move-chat-to-projects 星数(近 4 点)"
+    x-axis ["2026-10-26", "2026-11-15", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-10-23 9 → 2026-11-29 12（+3）
+2026-10-26 10 → 2026-11-30 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ndarrr07/pro-llm-api-hub
 
-⭐ 211 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/Ndarrr07/pro-llm-api-hub) · 个人维护
+⭐ 211 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/Ndarrr07/pro-llm-api-hub) · 个人维护
 
 **给研究者的免费 LLM API 结构化数据集：可溯源、可复验**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ndarrr07/pro-llm-api-hub 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "Ndarrr07/pro-llm-api-hub 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 0 --> 230
-    line [13, 211]
+    line [13, 211, 211]
 ```
 
-2026-11-28 13 → 2026-11-29 211（+198）
+2026-11-28 13 → 2026-11-30 211（+198）
 
 
 ---

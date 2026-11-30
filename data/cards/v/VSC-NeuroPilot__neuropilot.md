@@ -41,13 +41,13 @@ VS Code 扩展 NeuroPilot 的主仓库，允许通过 Neuro API 对 VS Code 进�
 
 ```mermaid
 xychart-beta
-    title "VSC-NeuroPilot/neuropilot 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "VSC-NeuroPilot/neuropilot 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-10-27 42 → 2026-11-29 43（+1）
+2026-10-28 42 → 2026-11-30 43（+1）
 
 
 ---

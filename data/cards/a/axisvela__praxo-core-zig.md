@@ -1,6 +1,6 @@
 # axisvela/praxo-core-zig
 
-⭐ 3 · Zig · MIT · 推送 2026-11-28 · [GitHub](https://github.com/axisvela/praxo-core-zig) · [官网](https://axisvela.github.io/praxo-core/languages/zig/) · 组织维护
+⭐ 3 · Zig · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-zig) · [官网](https://axisvela.github.io/praxo-core/languages/zig/) · 组织维护
 
 **给开发者的可嵌入 Zig agent 框架：策略、工具、事件与检查点**
 
@@ -41,6 +41,18 @@ PRAXO-CORE AI agent 框架契约的 Zig 0.17 实现，MIT 许可，规范契约�
 > L3: PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. Zig 0.17 implementation of the P
 > L23: - OpenAI-compatible model: native
 > L101: PRAXO-CORE is not a hosted model, workflow engine, identity provider, or safety controller. Do not infer exactly-o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axisvela/praxo-core-zig 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

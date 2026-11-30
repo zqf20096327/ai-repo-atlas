@@ -1,6 +1,6 @@
 # taishi-i/awesome-japanese-nlp-resources
 
-⭐ 1,034 · CC0-1.0 · 推送 2026-11-25 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
+⭐ 1,036 · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
 
 **日语 NLP 资源策展清单：902 个 GitHub 仓库与 513 个 Hugging Face 条目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taishi-i/awesome-japanese-nlp-resources 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 1022 --> 1035
-    line [1025, 1023, 1028, 1029, 1031, 1030, 1031, 1032, 1033, 1034]
+    title "taishi-i/awesome-japanese-nlp-resources 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 1022 --> 1037
+    line [1025, 1023, 1028, 1029, 1031, 1030, 1031, 1032, 1033, 1034, 1036]
 ```
 
-2026-10-27 1,025 → 2026-11-29 1,034（+9）
+2026-10-28 1,025 → 2026-11-30 1,036（+11）
 
 
 ---

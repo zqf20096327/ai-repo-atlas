@@ -1,6 +1,6 @@
 # DivitMittal/Zesta-Car-App
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/DivitMittal/Zesta-Car-App) · [官网](https://deepwiki.com/DivitMittal/Zesta-Car-App) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-11-04 · [GitHub](https://github.com/DivitMittal/Zesta-Car-App) · [官网](https://deepwiki.com/DivitMittal/Zesta-Car-App) · 个人维护
 
 **跨平台车牌识别应用：拍照即得车辆相关信息**
 
@@ -43,12 +43,12 @@ Zesta 是一个跨平台（iOS/Android/Web）移动应用：用手机摄像头�
 ```mermaid
 xychart-beta
     title "DivitMittal/Zesta-Car-App 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 21（+1）
 
 
 ---

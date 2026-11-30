@@ -42,6 +42,18 @@ DeepSeek Harness（DSH）的 Bilibili 账号运营插件：绑定 B 站账号后
 > L33: 这是一个 DeepSeek Harness（DSH）插件，适用于你自己的 AI 角色，不绑定“大肥鱼”的名字或人设。给角色绑定一个 B 站账号，她就可以围绕感兴趣的话题逛视频、回评论、发弹幕，把遇到的人和事记下来，还能把一段经历写
 > L89: 已在 Windows 的 DSH `web` profile 验证。以下命令使用 PowerShell，环境为 DeepSeek Harness 0.2.1-rc.5、Node.js 22.19+。基础工作台需要 Python 3
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XiaoZheBrother/dsh-bilibili-dafeiyu 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `393cd86ac8b0` · [字段定义](../../DATASET.md)*

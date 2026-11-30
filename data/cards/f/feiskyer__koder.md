@@ -1,6 +1,6 @@
 # feiskyer/koder
 
-⭐ 95 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
 
 **终端 AI 编程助手：TUI 会话、多模型接入与本地状态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "feiskyer/koder 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-30"]
     y-axis "stars" 93 --> 96
     line [94, 95, 95]
 ```
 
-2026-10-27 94 → 2026-11-29 95（+1）
+2026-10-28 94 → 2026-11-30 95（+1）
 
 
 ---

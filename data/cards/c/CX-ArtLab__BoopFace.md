@@ -1,40 +1,39 @@
 # CX-ArtLab/BoopFace
 
-⭐ 231 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 个人维护 · 中文 README
+⭐ 231 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 组织维护 · 中文 README
 
-**给 AI 机器人与 Agent 显示表情状态的机器人头像 Web 组件**
+**给 AI 机器人与 agent 应用提供表情机器人头像组件**
 
-以 SVG 和原生 JavaScript 构建的 Web Component，零运行时依赖，可在任意框架（React/Vue 等）中使用。组件为 AI 助手与 Agent 提供面部与状态反馈：30+ 表情对应思考、等待、完成、失败等状态，支持 3D 头部与 188 个皮肤。通过 connectAgent() 接入 AG-UI、OpenAI、Anthropic、Vercel AI SDK 等流式事件自动切换表情，语音对话提供听/想/说三态接口。另提供 BoopFace Embedded 将表情运行于 ESP32、STM32、Raspberry Pi Pico 开发板屏幕。MIT 许可。
+BoopFace（前身 Agent Robot Avatar）是一个基于 SVG 与原生 JavaScript 的 Web Component 机器人头像组件，零运行时依赖，用于为 AI 助手、agent 与聊天应用提供表情与状态反馈。30+ 表达覆盖思考、等待、成功、失败、语音监听/说话等状态；支持平面或 3D 头部、188 款皮肤、指针跟随与拖拽等交互。通过 connectAgent() 接入 AG-UI、OpenAI、Anthropic、Vercel AI SDK 等事件流自动切换表情，并支持语音对话的听/想/说表达序列。另有 BoopFace Embedded 可在 ESP32、STM32、Raspberry Pi Pico 板载屏幕运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 30+ 表情覆盖 Agent 全部状态，AI 流事件可直接驱动表情
-- connectAgent() 支持 AG-UI、OpenAI、Anthropic Messages、Vercel AI SDK
-- 188 个皮肤、3D 头部、眼睛跟随指针等交互
-- BoopFace Embedded 在 ESP32/STM32/Raspberry Pi Pico 屏幕运行
+- 原生 Web Component + SVG + vanilla JavaScript，零运行时依赖，lite 版约 92 KB
+- 30+ 表达，AI 流事件（AG-UI/OpenAI/Anthropic/Vercel AI SDK）直接驱动表情
+- 语音对话表达序列（listening/waiting/speaking），音量驱动眼睛动画
+- BoopFace Embedded 支持 ESP32/STM32/Raspberry Pi Pico 板载屏幕
 
 ## 适用场景
 
-- 给聊天机器人或 Agent 加一个显示思考/等待/完成状态的头像
-- 语音助手按听/想/说流程切换表情
-- 在开发板屏幕上给嵌入式 AI 设备做表情界面
-- 桌面伴侣、虚拟宠物或数字吉祥物的形象
+- 给聊天机器人或 agent 界面加上会表达情绪的头像
+- 语音助手按听/想/说切换表情反馈
+- 在嵌入式开发板的小屏幕上显示机器人表情
 
 ## 场景标签
 
- · 领域:前端 UI 组件/机器人形象
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "CX-ArtLab/BoopFace 星数(近 18 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29"]
+    title "CX-ArtLab/BoopFace 星数(近 19 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 62 --> 246
-    line [77, 83, 87, 88, 154, 162, 168, 178, 188, 199, 205, 208, 209, 210, 214, 223, 227, 231]
+    line [77, 83, 87, 88, 154, 162, 168, 178, 188, 199, 205, 208, 209, 210, 214, 223, 227, 231, 231]
 ```
 
-2026-11-08 77 → 2026-11-29 231（+154）
+2026-11-08 77 → 2026-11-30 231（+154）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `dd4afdc032da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `826da4558996` · [字段定义](../../DATASET.md)*

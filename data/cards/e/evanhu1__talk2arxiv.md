@@ -1,6 +1,6 @@
 # evanhu1/talk2arxiv
 
-⭐ 531 · TypeScript · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/evanhu1/talk2arxiv) · [官网](https://talk2arxiv.org) · 个人维护
+⭐ 531 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/evanhu1/talk2arxiv) · [官网](https://talk2arxiv.org) · 个人维护
 
 **把 arXiv/bioRxiv 论文链接变成可对话阅读器的 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "evanhu1/talk2arxiv 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-21", "2026-11-30"]
     y-axis "stars" 530 --> 533
     line [531, 532, 531, 531]
 ```
 
-2026-10-27 531 → 2026-11-29 531（+0）
+2026-10-28 531 → 2026-11-30 531（+0）
 
 
 ---

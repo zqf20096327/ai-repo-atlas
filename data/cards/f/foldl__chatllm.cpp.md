@@ -1,10 +1,10 @@
 # foldl/chatllm.cpp
 
-⭐ 944 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/foldl/chatllm.cpp) · 个人维护 · 中文 README
+⭐ 944 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/foldl/chatllm.cpp) · 个人维护 · 中文 README
 
-**纯 C++ 的本地 LLM 推理与实时对话框架（CPU/GPU）**
+**纯 C++ 本地大模型推理引擎，CPU/GPU 实时对话**
 
-基于 ggml 的纯 C++ 实现，在本地 CPU/GPU 上运行 1B 至 300B 以上多种模型的推理，支持多模态对话、RAG、LoRA、工具调用、语音（Qwen2-Audio/Orpheus-TTS）、视觉与图像生成等能力。提供 int4/int8 量化、KV cache 优化、流式生成、长对话上下文扩展、分布式推理与 GPU 加速，并有 Python/JavaScript/C/Nim 绑定与 OpenAI API。从源码克隆后用 CMake 构建，convert.py 将 HF 格式模型转为自有的 GGML 格式（与 llama.cpp 的 GGUF 不兼容）。作者声明为学习性质的爱好的项目，不接收功能 PR。
+基于 ggml 的纯 C++ 大模型推理实现，支持 1B 到 300B 以上模型的本地实时多模态对话，含 int4/int8 量化、KV cache 优化、流式生成、RAG、LoRA、工具调用、分布式推理与 GPU（Vulkan）加速。提供 Python/JavaScript/C/Nim 绑定与 web demo，支持 OpenAI API，通过 convert.py 将 HF 模型转换为 GGML 量化格式。README 注明为学习性质项目，不接受功能性 PR，仅接受 bug 修复。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 支持 1B~300B+ 多模型的 CPU/GPU 本地推理
-- int4/int8 量化、KV cache 优化、分布式推理与 GPU 加速
-- RAG、LoRA、工具调用、多模态（视觉/语音/TTS）与 OpenAI API
-- Python/JavaScript/C/Nim 绑定与按 tensor 定制量化
+- int4/int8 量化与 CPU/GPU（Vulkan）加速推理
+- 支持 RAG、LoRA、工具调用与分布式推理
+- 提供 Python/JavaScript/C/Nim 绑定与 web demo
+- convert.py 将 HF 格式模型转换为量化 GGML 格式
 
 ## 适用场景
 
-- 在本机离线与多种开源大模型对话
-- 对模型做细粒度量化并本地部署
-- 通过绑定语言在自己的程序中嵌入推理能力
+- 在没有 GPU 服务器的前提下用 CPU 本地运行量化大模型对话
+- 为多种应用通过 Python/C 绑定嵌入本地推理能力
+- 对本地模型做 int4/int8 量化实验
 
 ## 场景标签
 
-`推理引擎` `模型量化` `聊天机器人` · 领域:对话与助手
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: Inference of a bunch of models from less than 1B to more than 300B, for real-time multimodal chat with RAG on your c
-> L62: * [x] Accelerated memory-efficient CPU/GPU inference with int4/int8 quantization, optimized KV cache and parallel c
+> L63: * [x] Accelerated memory-efficient CPU/GPU inference with int4/int8 quantization, optimized KV cache and parallel c
+> L73: * [x] Python/JavaScript/C/Nim Bindings, web demo, and more possibilities.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "foldl/chatllm.cpp 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-29"]
+    title "foldl/chatllm.cpp 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-29", "2026-11-30"]
     y-axis "stars" 934 --> 945
-    line [935, 937, 938, 935, 941, 942, 943, 942, 943, 944]
+    line [935, 937, 938, 935, 941, 942, 943, 942, 943, 944, 944]
 ```
 
-2026-10-27 935 → 2026-11-29 944（+9）
+2026-10-28 935 → 2026-11-30 944（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `ec21da1d8ced` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `2dccbccf4073` · [字段定义](../../DATASET.md)*

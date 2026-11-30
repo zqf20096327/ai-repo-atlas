@@ -1,6 +1,6 @@
 # lianluo-esign/ferrogate
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/lianluo-esign/ferrogate) · [官网](https://token4ai.cloud) · 组织维护 · 中文 README
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/lianluo-esign/ferrogate) · [官网](https://token4ai.cloud) · 组织维护 · 中文 README
 
 **运行在 Cloudflare Workers 上的开源 AI 网关，做多供应商路由与租户管控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lianluo-esign/ferrogate 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-30"]
     y-axis "stars" 28 --> 33
-    line [29, 31, 32, 31, 31]
+    line [29, 31, 32, 31, 32]
 ```
 
-2026-10-27 29 → 2026-11-29 31（+2）
+2026-10-28 29 → 2026-11-30 32（+3）
 
 
 ---

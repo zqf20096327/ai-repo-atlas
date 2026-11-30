@@ -1,6 +1,6 @@
 # CursedPrograms/ConfederateAI
 
-⭐ 25 · C# · 推送 2026-11-08 · [GitHub](https://github.com/CursedPrograms/ConfederateAI) · [官网](https://cursedprograms.github.io/ConfederateAI/) · 个人维护
+⭐ 36 · C# · 推送 2026-11-08 · [GitHub](https://github.com/CursedPrograms/ConfederateAI) · [官网](https://cursedprograms.github.io/ConfederateAI/) · 个人维护
 
 **给 Unity 游戏提供巡逻/战斗/同伴等 NPC 行为的 C# 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CursedPrograms/ConfederateAI 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 13 --> 26
-    line [15, 14, 15, 25]
+    title "CursedPrograms/ConfederateAI 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-22", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 12 --> 38
+    line [15, 14, 15, 25, 36]
 ```
 
-2026-11-10 15 → 2026-11-29 25（+10）
+2026-11-10 15 → 2026-11-30 36（+21）
 
 
 ---

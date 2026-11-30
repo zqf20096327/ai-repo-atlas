@@ -1,6 +1,6 @@
 # xiaoming6680/xm-video-engine
 
-⭐ 30 · TypeScript · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/xiaoming6680/xm-video-engine) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/xiaoming6680/xm-video-engine) · 个人维护 · 中文 README
 
 **给 AI Agent 用的音乐视频制作底座引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaoming6680/xm-video-engine 星数(近 7 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29"]
+    title "xiaoming6680/xm-video-engine 星数(近 8 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-11-30"]
     y-axis "stars" 25 --> 32
-    line [26, 27, 28, 29, 30, 31, 30]
+    line [26, 27, 28, 29, 30, 31, 30, 31]
 ```
 
-2026-11-11 26 → 2026-11-29 30（+4）
+2026-11-11 26 → 2026-11-30 31（+5）
 
 
 ---

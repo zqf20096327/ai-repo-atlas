@@ -1,6 +1,6 @@
 # amonzoda-m/chinese-intent-bench
 
-⭐ 8 · Python · 推送 2026-11-28 · [GitHub](https://github.com/amonzoda-m/chinese-intent-bench) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-11-28 · [GitHub](https://github.com/amonzoda-m/chinese-intent-bench) · 个人维护 · 中文 README
 
 **中文语音助手意图分类基准：SVM 对比零样本 Qwen3**
 
@@ -40,6 +40,18 @@
 > L3: Train and evaluate a lightweight classifier for Simplified Chinese voice-assistant commands. A phrase such as `帮我叫一辆
 > L7: The experiment asks whether short character sequences help a linear classifier recognize intent. A second experiment
 > L46: python compare_qwen.py
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amonzoda-m/chinese-intent-bench 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 17
+    line [8, 16]
+```
+
+2026-11-29 8 → 2026-11-30 16（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # kyegomez/LFM
 
-⭐ 233 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/LFM) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
+⭐ 235 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/LFM) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
 
 **Liquid AI 液态基础模型（LFM）的开源 PyTorch 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/LFM 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 230 --> 234
-    line [231, 232, 231, 232, 233, 233]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 230 --> 236
+    line [231, 232, 231, 232, 233, 235]
 ```
 
-2026-10-27 231 → 2026-11-29 233（+2）
+2026-10-28 231 → 2026-11-30 235（+4）
 
 
 ---

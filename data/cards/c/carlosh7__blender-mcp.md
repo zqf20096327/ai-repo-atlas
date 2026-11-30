@@ -1,6 +1,6 @@
 # carlosh7/blender-mcp
 
-⭐ 23 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/carlosh7/blender-mcp) · [官网](https://github.com/carlosh7/blender-mcp/releases/latest) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/carlosh7/blender-mcp) · [官网](https://github.com/carlosh7/blender-mcp/releases/latest) · 个人维护
 
 **让 AI agent 用自然语言操控 Blender 建模渲染的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "carlosh7/blender-mcp 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 14 --> 24
-    line [15, 16, 17, 15, 18, 19, 20, 19, 20, 21, 22, 23, 23]
+    title "carlosh7/blender-mcp 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-19", "2026-11-25", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 14 --> 25
+    line [16, 17, 15, 18, 19, 20, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-10-27 15 → 2026-11-29 23（+8）
+2026-10-28 16 → 2026-11-30 24（+8）
 
 
 ---

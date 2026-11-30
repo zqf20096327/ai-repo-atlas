@@ -1,6 +1,6 @@
 # bystery/LoveBrain
 
-⭐ 17 · Kotlin · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/bystery/LoveBrain) · 个人维护 · 中文 README
+⭐ 18 · Kotlin · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/bystery/LoveBrain) · 个人维护 · 中文 README
 
 **Android 悬浮窗 AI 聊天助手：帮你想回复，不代聊不代发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bystery/LoveBrain 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-11", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-10-28", "2026-11-11", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-10-27 15 → 2026-11-29 17（+2）
+2026-10-28 15 → 2026-11-30 18（+3）
 
 
 ---

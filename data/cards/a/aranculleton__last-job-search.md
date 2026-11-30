@@ -1,6 +1,6 @@
 # aranculleton/last-job-search
 
-⭐ 6 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/aranculleton/last-job-search) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **运行在 Claude Code 上的求职代理系统：找岗位、定制简历、跟进提醒**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

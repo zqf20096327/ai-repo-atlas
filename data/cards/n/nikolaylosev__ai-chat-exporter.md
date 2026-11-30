@@ -1,6 +1,6 @@
 # nikolaylosev/ai-chat-exporter
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
 
 **把 Claude/Gemini/Grok/ChatGPT/DeepSeek 对话导出为 Markdown 的浏览器扩展**
 
@@ -45,12 +45,12 @@ Chrome 扩展，通过各平台网页版自身的内部接口读取会话，将�
 ```mermaid
 xychart-beta
     title "nikolaylosev/ai-chat-exporter 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-29 3（+0）
+2026-11-27 3 → 2026-11-30 3（+0）
 
 
 ---

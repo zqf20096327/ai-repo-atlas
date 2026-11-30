@@ -1,6 +1,6 @@
 # huangwb8/skills
 
-⭐ 50 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/huangwb8/skills) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/huangwb8/skills) · 个人维护 · 中文 README
 
 **Agent Skill 集合与开发流水线：创建、安装、检查、追踪 Skill 执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huangwb8/skills 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-29"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "huangwb8/skills 星数(近 2 点)"
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-10-27 49 → 2026-11-29 50（+1）
+2026-10-28 50 → 2026-11-30 51（+1）
 
 
 ---

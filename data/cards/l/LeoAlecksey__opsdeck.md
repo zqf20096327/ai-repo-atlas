@@ -1,10 +1,10 @@
 # LeoAlecksey/opsdeck
 
-⭐ 223 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
+⭐ 225 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
 
-**单窗口 DevOps 工作台：终端+本地 AI+K8s+SSH+数据库+IDE**
+**DevOps 工程师一体化工作台：终端、K8s、SSH、AI 集于一个应用**
 
-基于 Rust + Tauri 2 的桌面应用，把 DevOps 工程师的日常工具集成到一个窗口：Warp 风格终端、Kubernetes 管理、SSH 主机、数据库客户端、带 git 的编辑器、Grafana/ArgoCD/GitLab 标签页、告警、笔记任务、KeePass/Passbolt 密码访问。AI 部分：内置 llama.cpp 本地模型（默认 Qwen2.5-Coder 1.5B，离线可用）、右侧 AI 面板运行 Claude Code/Codex 等 CLI 工具，以及带主机访问级别与命令黑名单的受限 AI agent。提供 Linux/Windows/macOS 安装包。
+面向 Linux/Windows/macOS 的 DevOps 工作台应用，将多类运维工具整合在单一窗口：带 AI 的终端、Kubernetes 管理、SSH 连接、带 git 的 IDE、数据库、Web 面板、告警、笔记、任务与密码库（KeePass）。通过 ⊞ 按钮按需启用分区，支持在应用内更新，提供命令面板（Ctrl+Shift+P）。安装方式为从 Releases 下载对应操作系统的安装包，详细安装与配置文档在 Wiki 中。
 
 ## 筛选速览
 
@@ -12,25 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 llama.cpp 本地 AI，离线运行，Settings 内选择模型并按内存/GPU 提示可运行性
-- AI agent 逐主机访问级别控制（只读/变更需确认）并禁止解释器与不可逆命令
-- Kubernetes 管理：问题检测表、聚合 pod 日志、生产上下文只读模式
-- SSH 主机监控、双窗格文件传输、Yandex Cloud 与 MikroTik 集成
+- 终端、Kubernetes、SSH、IDE、数据库、告警、笔记、KeePass 单窗口集成
+- 终端内置本地 AI
+- 分区按钮按需启用功能模块，应用内更新
+- 跨 Linux/Windows/macOS 三平台分发安装包
 
 ## 适用场景
 
-- 在一个窗口完成终端、SSH、K8s、数据库的日常运维操作
-- 离线环境下用本地模型把自然语言转成命令
-- 让 AI agent 在受限权限下排查服务器问题
-- 生产环境用只读模式查看集群与数据库
+- 在一个窗口里完成 SSH 连接与 Kubernetes 集群操作
+- 通过带 AI 的终端辅助命令编写与问题排查
+- 集中管理数据库连接、告警与密码库
 
 ## 场景标签
 
@@ -38,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L10: **A DevOps engineer's workspace in one window**: a terminal with an AI panel and a local model, an AI agent that in
-> L34: - Runs on llama.cpp, installed from Settings if you want it, works offline: the light Qwen2.5-Coder 1.5B (≈1.1 GB) 
-> L41: - **Access level per host**: stay away / read only / change with permission / change freely. On a read-only host a 
+> L8: **Рабочее место DevOps-инженера для Linux, Windows и macOS.** Терминал с AI, Kubernetes, SSH, IDE с git, базы данных
+> L14: Скачайте пакет для своей ОС из Releases. Требования, инструкции установки и сборки — в руководстве. Обновление из п
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LeoAlecksey/opsdeck 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 199 --> 225
-    line [202, 204, 206, 213, 201, 218, 220, 221, 222, 223, 223]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-30"]
+    y-axis "stars" 199 --> 227
+    line [202, 204, 206, 213, 201, 218, 220, 221, 222, 223, 225]
 ```
 
-2026-10-27 202 → 2026-11-29 223（+21）
+2026-10-28 202 → 2026-11-30 225（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `9e0215fbd14a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `3fce2aa0957a` · [字段定义](../../DATASET.md)*

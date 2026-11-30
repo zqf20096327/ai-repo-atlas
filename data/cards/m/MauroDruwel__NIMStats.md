@@ -1,6 +1,6 @@
 # MauroDruwel/NIMStats
 
-⭐ 63 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/MauroDruwel/NIMStats) · [官网](https://nimstats.maurodruwel.be) · 个人维护
+⭐ 63 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MauroDruwel/NIMStats) · [官网](https://nimstats.maurodruwel.be) · 个人维护
 
 **为 NVIDIA NIM 模型提供每小时基准测试与公开仪表盘**
 
@@ -45,12 +45,12 @@ NIMStats 通过 GitHub Actions 定时对 NVIDIA NIM 模型运行基准测试，�
 ```mermaid
 xychart-beta
     title "MauroDruwel/NIMStats 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 56 --> 64
     line [57, 58, 57, 58, 57, 58, 60, 61, 63, 63]
 ```
 
-2026-10-27 57 → 2026-11-29 63（+6）
+2026-10-28 57 → 2026-11-30 63（+6）
 
 
 ---

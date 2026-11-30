@@ -1,10 +1,10 @@
 # Dicklesworthstone/fast_vector_similarity
 
-⭐ 430 · Rust · 推送 2026-11-26 · [GitHub](https://github.com/Dicklesworthstone/fast_vector_similarity) · [官网](https://pypi.org/project/fast-vector-similarity/) · 个人维护
+⭐ 431 · Rust · 推送 2026-11-29 · [GitHub](https://github.com/Dicklesworthstone/fast_vector_similarity) · [官网](https://pypi.org/project/fast-vector-similarity/) · 个人维护
 
-**Rust 向量相似度计算库，含 Python 绑定与 bootstrap 区间**
+**给需要比较向量嵌入的开发者提供多指标相似度计算与搜索的 Rust 库**
 
-以 Rust 实现的向量相似度度量库，提供 Spearman、Kendall Tau（tau-b）、近似距离相关、Jensen-Shannon、Hoeffding's D、归一化互信息等度量，并用 bootstrap 重采样估计度量的均值与标准差。通过 rayon 并行与 merge sort 反演计数做性能优化，含基准测试套件验证数值正确性。提供 Python 绑定（PyPI 包），函数返回 JSON 结果；文档给出 LLM 文本嵌入向量的分析工作流，并详细规定了非有限值、常量向量、样本量不足等未定义情形的处理。适用于需在 Rust 或 Python 中计算向量相似度的开发者与数据/ML 工程场景。
+以 Rust 实现并附带 Python 绑定的向量相似度计算库：支持 Spearman、Kendall Tau、距离相关性、Jensen-Shannon、Hoeffding's D、互信息、余弦相似度等指标，并提供自助法（bootstrap）置信区间估计。通过 rayon 并行与向量化运算提升性能，附带基准测试与数值正确性验证套件。面向需要比较文本嵌入或统计向量的数据分析与机器学习场景，可直接处理 4096 维 LLM 嵌入，提供批量打分、top-k 搜索与可复用索引类。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 实现 6 种相似度/相关性度量，含 tau-b 与并列值修正
-- bootstrap 重采样输出均值与标准差，截尾规则明确
-- rayon 并行与 O(n log n) 反演计数优化
-- Python 绑定经 PyPI 安装，返回 JSON 并对无效输入抛 ValueError
+- 8 种相似度/依赖度量指标与自助法置信区间
+- rayon 并行计算与 ndarray 向量化优化
+- Python 绑定提供批量打分、top-k 搜索与 CosineIndex/SimilarityIndex 可复用索引
+- 附带基准测试套件验证数值正确性
 
 ## 适用场景
 
-- 对 LLM 生成的文本嵌入向量做相似度排序分析
-- 数据分析中计算变量间非线性和秩相关性
-- 需要带 bootstrap 置信信息的相似度统计时调用
+- 对 LLM 生成的文本嵌入做相似度排序与 top-k 检索
+- 统计分析中计算向量间多种依赖度量与置信区间
+- 在 Rust 项目中复用同一语料库反复执行嵌入搜索
 
 ## 场景标签
 
-`语义搜索` `数据分析` · 领域:效率与自动化
+`数据分析` `语义搜索` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: The Fast Vector Similarity Library is a high-performance Rust-based tool for efficiently computing similarity measur
-> L67: This library is highly compatible with modern language models like Llama2, enabling easy analysis of text embedding
+> L48: - `py_compute_vector_similarity_stats`: For computing various vector similarity measures.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/fast_vector_similarity 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 428 --> 431
-    line [429, 430, 429, 430, 430]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 428 --> 432
+    line [429, 430, 429, 430, 431]
 ```
 
-2026-10-27 429 → 2026-11-29 430（+1）
+2026-10-28 429 → 2026-11-30 431（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `7278d4d52938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0632ba82ddb5` · [字段定义](../../DATASET.md)*

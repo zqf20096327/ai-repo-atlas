@@ -1,6 +1,6 @@
 # parham1998/Facial-Privacy-Protection
 
-⭐ 16 · Python · 推送 2025-12-03 · [GitHub](https://github.com/parham1998/Facial-Privacy-Protection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **CVPR 2025 论文官方实现：扩散模型生成对抗人脸图像防人脸识别**
 

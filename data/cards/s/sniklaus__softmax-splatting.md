@@ -1,10 +1,10 @@
 # sniklaus/softmax-splatting
 
-⭐ 513 · Python · 推送 2026-11-28 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
+⭐ 513 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
 
-**研究者：PyTorch 可微前向扭曲算子 softmax splatting 参考实现**
+**给视觉研究者提供可微前向形变算子的 PyTorch 参考实现**
 
-论文 Softmax Splatting for Video Frame Interpolation（CVPR 2020）中 softmax splatting 算子的参考实现，基于 PyTorch 构建，用于可微前向扭曲，通过平移不变重要性度量消解多源像素映射到同一目标像素的冲突。提供 run.py 对帧对与视频执行插值，附 Middlebury 光流基准脚本与复现论文图的扭曲对比脚本。许可证声明仅限学术用途，商用需联系作者。
+softmax splatting 算子的参考实现，出自 CVPR 2020 论文《Softmax Splatting for Video Frame Interpolation》，基于 PyTorch 并依赖 CUDA/CuPy。用途是对两帧图像或视频执行帧插值：run.py 支持以图像对或视频为输入生成输出；benchmark_middlebury.py 用 Middlebury 光流基准验证实现是否符合预期；另提供脚本复现论文第三图，对比 summation/average/linear/softmax splatting。许可证限定仅限学术用途，商用需联系作者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- softmax splatting 算子的 PyTorch 参考实现（CUDA/CuPy）
-- 支持对帧对图像与视频直接运行插值（run.py）
+- softmax splatting 算子的参考实现，支持可微前向形变
+- run.py 支持图像对与视频两种输入的帧插值
 - 提供 Middlebury 光流基准脚本验证实现正确性
-- 提供复现论文第三图（多种 splatting 方式对比）的脚本
+- 可复现论文中多种 splatting 方式的对比
 
 ## 适用场景
 
-- 视频帧插值研究中使用可微前向扭曲算子
-- 复现论文中 Middlebury/Xiph 基准指标
-- 在自己的光流模型中集成 softmax splatting 模块
+- 给视频帧插值模型提供可微的 forward warping 模块
+- 用 Middlebury/Xiph 基准复现论文指标
+- 比较不同 splatting 策略对插值结果的影响
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L2: This is a reference implementation of the softmax splatting operator, which has been proposed in Softmax Splatting f
-> L21: For a quick benchmark using examples from the Middlebury benchmark for optical flow, run `python benchmark_middlebu
+> L12: python run.py --model lf --one ./images/one.png --two ./images/two.png --out ./out.png
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sniklaus/softmax-splatting 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-30"]
     y-axis "stars" 511 --> 515
     line [514, 513, 512, 513, 513]
 ```
 
-2026-11-16 514 → 2026-11-29 513（-1）
+2026-11-16 514 → 2026-11-30 513（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `50b0a81d5f53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `9d76704ebc94` · [字段定义](../../DATASET.md)*

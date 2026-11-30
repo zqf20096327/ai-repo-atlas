@@ -1,6 +1,6 @@
 # tokenprice-cc/ai-coding-prices
 
-⭐ 3 · JavaScript · 推送 2026-11-28 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · 推送 2026-11-29 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 组织维护 · 中文 README
 
 **API 中转站每日比价榜：帮 AI 编程用户找低价通道**
 
@@ -38,6 +38,18 @@
 
 > L3: > 哪家 API 中转站最便宜？Claude、GPT（Codex）、Gemini、DeepSeek 等 8 个模型系列的中转站按实际倍率排名，附每百万词元（token）官方价与中转价。数据来自 TokenPrice（API 中转站比
 > L86: 数据来自 TokenPrice 的公开页面，转载请注明来源并附链接。价格仅供参考，充值和售后都在各中转站完成，请先小额测试。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tokenprice-cc/ai-coding-prices 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

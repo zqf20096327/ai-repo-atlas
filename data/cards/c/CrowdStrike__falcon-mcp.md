@@ -1,6 +1,6 @@
 # CrowdStrike/falcon-mcp
 
-⭐ 291 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/CrowdStrike/falcon-mcp) · [官网](https://developer.crowdstrike.com/falcon-mcp/overview/) · 组织维护
+⭐ 291 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CrowdStrike/falcon-mcp) · [官网](https://developer.crowdstrike.com/falcon-mcp/overview/) · 组织维护
 
 **将 AI agent 接入 CrowdStrike Falcon 平台做安全分析的 MCP 服务器**
 
@@ -46,12 +46,12 @@ falcon-mcp 是一个 Model Context Protocol 服务器，向 AI agent 提供对 C
 ```mermaid
 xychart-beta
     title "CrowdStrike/falcon-mcp 星数(近 14 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30"]
     y-axis "stars" 272 --> 292
     line [273, 274, 273, 277, 279, 281, 282, 284, 287, 288, 289, 290, 291, 291]
 ```
 
-2026-10-27 273 → 2026-11-29 291（+18）
+2026-10-28 273 → 2026-11-30 291（+18）
 
 
 ---

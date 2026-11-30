@@ -1,6 +1,6 @@
 # Eternaltrubreak14/ai--manus
 
-⭐ 131 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Eternaltrubreak14/ai--manus) · 个人维护
+⭐ 28 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Eternaltrubreak14/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：代跑代码与操作浏览器**
 
@@ -45,12 +45,12 @@ README 以功能介绍为主描述一个名为 Manus 的自主 AI Agent：接受
 ```mermaid
 xychart-beta
     title "Eternaltrubreak14/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 58 --> 217
-    line [71, 204, 131, 131]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 11 --> 221
+    line [71, 204, 131, 28]
 ```
 
-2026-11-13 71 → 2026-11-29 131（+60）
+2026-11-13 71 → 2026-11-30 28（-43）
 
 
 ---

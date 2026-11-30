@@ -1,6 +1,6 @@
 # metarhia/metaskills
 
-⭐ 60 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/metarhia/metaskills) · [官网](https://metarhia.com) · 组织维护
+⭐ 61 · JavaScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/metarhia/metaskills) · [官网](https://metarhia.com) · 组织维护
 
 **为 AI 编码助手与 IDE 提供的 Metarhia 技术栈技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metarhia/metaskills 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 58 --> 62
-    line [59, 60, 61, 59, 60, 60]
+    line [59, 60, 61, 59, 60, 61]
 ```
 
-2026-10-27 59 → 2026-11-29 60（+1）
+2026-10-28 59 → 2026-11-30 61（+2）
 
 
 ---

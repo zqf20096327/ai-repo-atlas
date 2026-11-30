@@ -1,6 +1,6 @@
 # duriantaco/ravage
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/duriantaco/ravage) · 个人维护
 
 **面向授权目标的证据优先 AI Web 安全测试 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duriantaco/ravage 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 55 --> 60
-    line [56, 58, 59, 59]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 55 --> 61
+    line [56, 58, 59, 60]
 ```
 
-2026-10-27 56 → 2026-11-29 59（+3）
+2026-10-28 56 → 2026-11-30 60（+4）
 
 
 ---

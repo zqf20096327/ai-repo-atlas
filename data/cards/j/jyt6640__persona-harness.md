@@ -1,6 +1,6 @@
 # jyt6640/persona-harness
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/jyt6640/persona-harness) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/jyt6640/persona-harness) · 个人维护 · 中文 README
 
 **约束 AI 编程代理完成度的证据门控 CLI 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jyt6640/persona-harness 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-10-27 23 → 2026-11-29 23（+0）
+2026-10-28 23 → 2026-11-30 22（-1）
 
 
 ---

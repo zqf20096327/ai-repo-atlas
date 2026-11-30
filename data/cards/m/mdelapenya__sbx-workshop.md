@@ -41,6 +41,18 @@
 > L18: leave knowing how to build anything with an agent — safely, and fast.
 > L104: |1|Install and Log In|Install `sbx`, isolate the workshop's daemon with `--app-name`, log in, pick Balanced, get a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mdelapenya/sbx-workshop 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-11-29 12 → 2026-11-30 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d002ef59d9ac` · [字段定义](../../DATASET.md)*

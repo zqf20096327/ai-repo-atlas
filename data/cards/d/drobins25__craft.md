@@ -1,6 +1,6 @@
 # drobins25/craft
 
-⭐ 74 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
+⭐ 74 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
 **Claude Code 插件：以问答驱动功能的规划、构建与测试**
 
@@ -46,12 +46,12 @@ Craft 以 Claude Code 插件形式运行，通过 /craft:annotate、/craft:mocku
 ```mermaid
 xychart-beta
     title "drobins25/craft 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30"]
     y-axis "stars" 68 --> 75
     line [69, 70, 69, 73, 74, 74]
 ```
 
-2026-10-27 69 → 2026-11-29 74（+5）
+2026-10-28 69 → 2026-11-30 74（+5）
 
 
 ---

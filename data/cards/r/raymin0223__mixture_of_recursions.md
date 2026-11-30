@@ -1,6 +1,6 @@
 # raymin0223/mixture_of_recursions
 
-⭐ 652 · Python · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/raymin0223/mixture_of_recursions) · [官网](https://arxiv.org/abs/2507.10524) · 组织维护
+⭐ 653 · Python · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/raymin0223/mixture_of_recursions) · [官网](https://arxiv.org/abs/2507.10524) · 组织维护
 
 **NeurIPS 2025 论文 MoR 官方代码：为 LLM 学习逐 token 的动态递归深度**
 
@@ -46,12 +46,12 @@ Mixture-of-Recursions 的研究代码，出自 KAIST、Mila 与 Google 系机构
 ```mermaid
 xychart-beta
     title "raymin0223/mixture_of_recursions 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 642 --> 653
-    line [647, 648, 643, 650, 651, 652, 651, 652, 652]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 642 --> 654
+    line [647, 648, 643, 650, 651, 652, 651, 652, 653]
 ```
 
-2026-10-27 647 → 2026-11-29 652（+5）
+2026-10-28 647 → 2026-11-30 653（+6）
 
 
 ---

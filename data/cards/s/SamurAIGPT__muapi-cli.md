@@ -1,6 +1,6 @@
 # SamurAIGPT/muapi-cli
 
-⭐ 19 · Python · 推送 2026-11-20 · [GitHub](https://github.com/SamurAIGPT/muapi-cli) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-cli) · 组织维护
+⭐ 20 · Python · 推送 2026-11-20 · [GitHub](https://github.com/SamurAIGPT/muapi-cli) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-cli) · 组织维护
 
 **muapi.ai 官方 CLI：终端生成图像/视频/音频并充当 MCP 服务器**
 
@@ -45,13 +45,13 @@ muapi.ai 的官方命令行客户端：通过账号认证与 API key，在终端
 
 ```mermaid
 xychart-beta
-    title "SamurAIGPT/muapi-cli 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-29"]
-    y-axis "stars" 12 --> 20
-    line [13, 14, 15, 13, 16, 17, 18, 19, 19]
+    title "SamurAIGPT/muapi-cli 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-30"]
+    y-axis "stars" 12 --> 21
+    line [14, 15, 13, 16, 17, 18, 19, 20]
 ```
 
-2026-10-27 13 → 2026-11-29 19（+6）
+2026-10-28 14 → 2026-11-30 20（+6）
 
 
 ---

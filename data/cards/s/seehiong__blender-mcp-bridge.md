@@ -1,6 +1,6 @@
 # seehiong/blender-mcp-bridge
 
-⭐ 122 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/seehiong/blender-mcp-bridge) · [官网](https://seehiong.github.io/blender-mcp-bridge/) · 个人维护
+⭐ 139 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/seehiong/blender-mcp-bridge) · [官网](https://seehiong.github.io/blender-mcp-bridge/) · 个人维护
 
 **让 AI agent 通过 MCP 远程操控 Blender 建模的桥接服务器与插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/blender-mcp-bridge 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 75 --> 126
-    line [80, 81, 83, 79, 84, 86, 87, 88, 89, 90, 107, 122]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 73 --> 145
+    line [81, 83, 79, 84, 86, 87, 88, 89, 90, 107, 122, 139]
 ```
 
-2026-10-27 80 → 2026-11-29 122（+42）
+2026-10-28 81 → 2026-11-30 139（+58）
 
 
 ---

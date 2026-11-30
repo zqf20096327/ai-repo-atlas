@@ -41,6 +41,18 @@ Tauri v2 插件与配套 Rust crate（device-ai），把操作系统内置的 AI
 > L29: * **One API:** the same TypeScript functions and the same error shape on every platform.
 > L156: Use the `device-ai` crate for direct Rust access on desktop, without Tauri. It has
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hypothesi/tauri-plugin-device-ai-apis 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-29 15 → 2026-11-30 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `de0bc4065b3e` · [字段定义](../../DATASET.md)*

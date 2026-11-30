@@ -1,6 +1,6 @@
 # mrsladoje/sweet-search
 
-⭐ 121 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/mrsladoje/sweet-search) · [官网](https://www.npmjs.com/package/sweet-search) · 个人维护
+⭐ 121 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/mrsladoje/sweet-search) · [官网](https://www.npmjs.com/package/sweet-search) · 个人维护
 
 **为 Claude Code/Codex 等编码 agent 提供本地代码搜索的 CLI**
 
@@ -46,12 +46,12 @@ sweet-search 是一组面向 AI 编码 agent 的本地代码搜索工具（npm C
 ```mermaid
 xychart-beta
     title "mrsladoje/sweet-search 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-30"]
     y-axis "stars" 39 --> 128
     line [50, 52, 53, 46, 114, 116, 119, 120, 121, 121]
 ```
 
-2026-10-27 50 → 2026-11-29 121（+71）
+2026-10-28 50 → 2026-11-30 121（+71）
 
 
 ---

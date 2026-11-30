@@ -1,6 +1,6 @@
 # MiniMax-AI/Research
 
-⭐ 103 · TeX · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/MiniMax-AI/Research) · 组织维护
+⭐ 106 · TeX · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/MiniMax-AI/Research) · 组织维护
 
 **MiniMax 发布内部模型产出的研究成果与论文**
 
@@ -44,13 +44,13 @@ MiniMax 用于发布其内部模型所产生研究成果的仓库，首个栏目
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/Research 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 3 --> 112
-    line [12, 52, 77, 95, 99, 101, 103]
+    title "MiniMax-AI/Research 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 115
+    line [12, 52, 77, 95, 99, 101, 103, 106]
 ```
 
-2026-11-22 12 → 2026-11-29 103（+91）
+2026-11-22 12 → 2026-11-30 106（+94）
 
 
 ---

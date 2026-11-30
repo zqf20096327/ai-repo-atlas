@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "bansalkanav/GenAI-AgenticAI-From-Zero-to-Production 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "bansalkanav/GenAI-AgenticAI-From-Zero-to-Production 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 116 --> 120
-    line [117, 118, 117, 118, 119]
+    line [117, 118, 117, 118, 119, 119]
 ```
 
-2026-10-27 117 → 2026-11-29 119（+2）
+2026-10-28 117 → 2026-11-30 119（+2）
 
 
 ---

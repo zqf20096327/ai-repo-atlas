@@ -1,6 +1,6 @@
 # cauafsantosdev/lexos
 
-⭐ 10 · Go · MIT · 推送 2026-08-18 · [GitHub](https://github.com/cauafsantosdev/lexos) · [官网](https://lexos.cauafsantos.dev) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-08-18 · [GitHub](https://github.com/cauafsantosdev/lexos) · [官网](https://lexos.cauafsantos.dev) · 个人维护
 
 **自托管 AI 文档处理引擎：摘要、RAG 问答与语音转录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cauafsantosdev/lexos 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-11-29"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-31", "2026-11-30"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-31 10 → 2026-11-29 10（+0）
+2026-10-31 10 → 2026-11-30 11（+1）
 
 
 ---

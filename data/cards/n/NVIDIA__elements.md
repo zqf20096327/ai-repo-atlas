@@ -1,6 +1,6 @@
 # NVIDIA/elements
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
+⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
 
 **面向 AI 工厂/机器人/自动驾驶的 NVIDIA 设计系统与 UI Agent 工具集**
 
@@ -45,13 +45,13 @@ NVIDIA 维护的设计系统仓库：包含核心 UI 组件库（Web Components�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/elements 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-26", "2026-11-29"]
+    title "NVIDIA/elements 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 105 --> 123
-    line [106, 107, 106, 115, 116, 118, 119, 120, 121, 122]
+    line [106, 107, 106, 115, 116, 118, 119, 120, 121, 122, 122]
 ```
 
-2026-10-27 106 → 2026-11-29 122（+16）
+2026-10-28 106 → 2026-11-30 122（+16）
 
 
 ---

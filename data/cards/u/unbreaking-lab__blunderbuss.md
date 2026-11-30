@@ -45,13 +45,13 @@ Rust 编写的 LLM 编码 harness：用户在 blunderbuss.local.md 中以 markdo
 
 ```mermaid
 xychart-beta
-    title "unbreaking-lab/blunderbuss 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "unbreaking-lab/blunderbuss 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-11-28 5 → 2026-11-29 6（+1）
+2026-11-28 5 → 2026-11-30 6（+1）
 
 
 ---

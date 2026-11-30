@@ -1,6 +1,6 @@
 # Endrx2008/skorpion_os
 
-⭐ 16 · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Endrx2008/skorpion_os) · [官网](https://skossite.pages.dev) · 个人维护
+⭐ 16 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Endrx2008/skorpion_os) · [官网](https://skossite.pages.dev) · 个人维护
 
 **内置本地 AI 助手的轻量级 Linux 发行版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Endrx2008/skorpion_os 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-30"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-02 15 → 2026-11-29 16（+1）
+2026-11-02 15 → 2026-11-30 16（+1）
 
 
 ---

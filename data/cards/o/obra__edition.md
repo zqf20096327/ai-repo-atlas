@@ -1,6 +1,6 @@
 # obra/edition
 
-⭐ 4 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/obra/edition) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/obra/edition) · 个人维护
 
 **自托管 RSS/Atom 阅读器：AI 聚类新闻故事并生成中立简报**
 
@@ -39,6 +39,18 @@
 
 > L3: Edition is a fast, self-hosted, single-user RSS and Atom feed reader designed as an attention firewall. It groups co
 > L47: - **AI pipeline:** Uses LunaRoute (`https://gw.lunaroute.com/v1`) for embeddings (`/v1/embeddings`), fast calibrate
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "obra/edition 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-11-29 4 → 2026-11-30 6（+2）
 
 
 ---

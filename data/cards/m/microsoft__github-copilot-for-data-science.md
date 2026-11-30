@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/github-copilot-for-data-science 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 275 --> 277
     line [276, 276]
 ```
 
-2026-10-26 276 → 2026-11-29 276（+0）
+2026-10-27 276 → 2026-11-30 276（+0）
 
 
 ---

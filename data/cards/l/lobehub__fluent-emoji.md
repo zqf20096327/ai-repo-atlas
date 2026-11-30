@@ -44,13 +44,13 @@ LobeHub 维护的 React 组件库：以单一组件渲染 Microsoft Fluent Emoji
 
 ```mermaid
 xychart-beta
-    title "lobehub/fluent-emoji 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "lobehub/fluent-emoji 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30"]
     y-axis "stars" 83 --> 88
-    line [85, 84, 86, 87]
+    line [85, 84, 86, 87, 87]
 ```
 
-2026-10-27 85 → 2026-11-29 87（+2）
+2026-10-28 85 → 2026-11-30 87（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ganador1/FenixAI_tradingBot
 
-⭐ 162 · Python · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/Ganador1/FenixAI_tradingBot) · [官网](https://ko-fi.com/ganador) · 个人维护
+⭐ 163 · Python · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/Ganador1/FenixAI_tradingBot) · [官网](https://ko-fi.com/ganador) · 个人维护
 
 **面向 Binance 合约的多 agent 加密货币自动交易机器人**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ganador1/FenixAI_tradingBot 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 153 --> 163
-    line [154, 156, 158, 159, 161, 162]
+    title "Ganador1/FenixAI_tradingBot 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 153 --> 164
+    line [154, 156, 158, 159, 161, 162, 163]
 ```
 
-2026-10-27 154 → 2026-11-29 162（+8）
+2026-10-28 154 → 2026-11-30 163（+9）
 
 
 ---

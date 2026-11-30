@@ -1,6 +1,6 @@
 # HITsz-TMG/Lychee-Reranker
 
-⭐ 5 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/HITsz-TMG/Lychee-Reranker) · [官网](https://huggingface.co/collections/KaLM-Embedding/lychee-kalm-reranker-and-jev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 RAG 的压缩文档重排模型的训练、推理与评测代码库**
 
@@ -11,7 +11,7 @@ Lychee-Reranker（前称 KaLM-Reranker-V1）的训练、推理与评测代码，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

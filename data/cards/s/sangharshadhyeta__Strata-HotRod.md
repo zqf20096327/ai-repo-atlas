@@ -1,6 +1,6 @@
 # sangharshadhyeta/Strata-HotRod
 
-⭐ 97 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
+⭐ 97 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sangharshadhyeta/Strata-HotRod) · [官网](https://sangharshadhyeta.github.io/Strata-HotRod/) · 个人维护
 
 **让 125B MoE 模型在 RTX 3060 12GB/30GB 内存本地运行的推理引擎分叉**
 
@@ -45,13 +45,13 @@ Strata 推理引擎的分叉（MIT），面向在自己硬件上搭建本地 LLM
 
 ```mermaid
 xychart-beta
-    title "sangharshadhyeta/Strata-HotRod 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "sangharshadhyeta/Strata-HotRod 星数(近 12 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 5 --> 105
-    line [13, 14, 38, 61, 68, 74, 83, 87, 91, 96, 97]
+    line [13, 14, 38, 61, 68, 74, 83, 87, 91, 96, 97, 97]
 ```
 
-2026-11-08 13 → 2026-11-29 97（+84）
+2026-11-08 13 → 2026-11-30 97（+84）
 
 
 ---

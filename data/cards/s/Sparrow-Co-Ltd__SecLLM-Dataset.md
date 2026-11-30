@@ -1,6 +1,6 @@
 # Sparrow-Co-Ltd/SecLLM-Dataset
 
-⭐ 74 · Python · CC-BY-4.0 · 推送 2026-11-23 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
+⭐ 74 · Python · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
 
 **面向 LLM 训练的安全漏洞检测/修复静态分析数据集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sparrow-Co-Ltd/SecLLM-Dataset 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-29"]
+    title "Sparrow-Co-Ltd/SecLLM-Dataset 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 26 --> 78
-    line [31, 33, 34, 30, 34, 38, 49, 52, 73, 74, 74]
+    line [33, 34, 30, 34, 38, 49, 52, 73, 74, 74]
 ```
 
-2026-10-27 31 → 2026-11-29 74（+43）
+2026-10-28 33 → 2026-11-30 74（+41）
 
 
 ---

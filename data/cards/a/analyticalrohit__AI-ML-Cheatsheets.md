@@ -1,6 +1,6 @@
 # analyticalrohit/AI-ML-Cheatsheets
 
-⭐ 1,018 · MIT · 推送 2026-01-06 · [GitHub](https://github.com/analyticalrohit/AI-ML-Cheatsheets) · [官网](https://awesomeneuron.substack.com) · 个人维护
+⭐ 1,019 · MIT · 推送 2026-01-06 · [GitHub](https://github.com/analyticalrohit/AI-ML-Cheatsheets) · [官网](https://awesomeneuron.substack.com) · 个人维护
 
 **斯坦福 AI/ML 速查表合集：学生与开发者快速查阅概念公式**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "analyticalrohit/AI-ML-Cheatsheets 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 1008 --> 1019
-    line [1010, 1011, 1009, 1014, 1016, 1017, 1018, 1018]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 1008 --> 1020
+    line [1010, 1011, 1009, 1014, 1016, 1017, 1018, 1019]
 ```
 
-2026-10-27 1,010 → 2026-11-29 1,018（+8）
+2026-10-28 1,010 → 2026-11-30 1,019（+9）
 
 
 ---

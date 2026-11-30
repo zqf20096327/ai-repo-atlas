@@ -1,6 +1,6 @@
 # lobehub/lobe-cli-toolbox
 
-⭐ 420 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lobehub/lobe-cli-toolbox) · 组织维护 · 中文 README
+⭐ 421 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lobehub/lobe-cli-toolbox) · 组织维护 · 中文 README
 
 **AI CLI 工具集：生成 Gitmoji 提交信息与自动化 i18n 翻译流程**
 
@@ -45,12 +45,12 @@ LobeHub 维护的 CLI 工具合集，包含五个子工具：Lobe Commit 借助 
 ```mermaid
 xychart-beta
     title "lobehub/lobe-cli-toolbox 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-30"]
     y-axis "stars" 417 --> 422
-    line [418, 419, 420, 421, 420, 420]
+    line [418, 419, 420, 421, 420, 421]
 ```
 
-2026-10-27 418 → 2026-11-29 420（+2）
+2026-10-28 418 → 2026-11-30 421（+3）
 
 
 ---

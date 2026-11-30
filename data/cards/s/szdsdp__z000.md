@@ -1,6 +1,6 @@
 # szdsdp/z000
 
-⭐ 53 · Java · 推送 2026-11-25 · [GitHub](https://github.com/szdsdp/z000) · [官网](https://www.szdsoft.cn) · 组织维护 · 中文 README
+⭐ 64 · Java · 推送 2026-11-25 · [GitHub](https://github.com/szdsdp/z000) · [官网](https://www.szdsoft.cn) · 组织维护 · 中文 README
 
 **给企业的低代码AI平台：拖拽搭建费控、报销、财务共享等应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "szdsdp/z000 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 20 --> 56
-    line [23, 33, 37, 53]
+    title "szdsdp/z000 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 19 --> 68
+    line [23, 33, 37, 53, 64]
 ```
 
-2026-11-26 23 → 2026-11-29 53（+30）
+2026-11-26 23 → 2026-11-30 64（+41）
 
 
 ---

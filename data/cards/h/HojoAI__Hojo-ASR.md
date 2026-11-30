@@ -1,10 +1,10 @@
 # HojoAI/Hojo-ASR
 
-⭐ 469 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护 · 中文 README
+⭐ 469 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护
 
-**面向工业部署的 LLM 解码器语音识别模型，支持中英粤川**
+**面向工业部署的对话语音识别模型，支持中英粤语川话**
 
-Hojo-ASR-V1.5 采用 Encoder-Adapter-LLM 架构，以 Qwen3 解码器驱动的对话语音识别模型，经多阶段模块化训练与强化学习优化，面向噪声环境、口语化表达与中英混说等复杂场景。支持普通话、英语、粤语、四川话识别，提供公开英文基准的 WER 评测表与 Python 推理包。要求 Linux 与 NVIDIA Ampere/Ada/Hopper GPU，Flash Attention 需本地编译。官方提供商业支持与企业许可渠道。
+Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的语音识别模型，采用 Encoder-Adapter-LLM 框架，经多阶段模块化训练与强化学习优化，针对嘈杂环境、非正式发音、口语纠错与中英混说等复杂场景。支持普通话、英语、粤语和四川话识别，附公开英文基准的 WER 数据。以 PyPI 包 hojo_asr_fa 提供，需 Linux、NVIDIA Ampere/Ada/Hopper GPU 及 FFmpeg；另有商业支持（集成协助、定制语音开发、企业许可）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hojo-ASR-V1.5 采用 Encoder-Adapter-LLM 架构，以 Qwen3 解码器驱动的�
 
 ## 能力要点
 
-- Encoder-Adapter-LLM 架构，基于 Qwen3 解码器
-- 支持普通话、英语、粤语、四川话及中英混说识别
-- 提供 9 个公开英文数据集的 WER 评测结果
-- PyPI 包 pip install 即装，附 Python 推理示例
+- 基于 Qwen3 LLM 解码器的 Encoder-Adapter-LLM 框架
+- 支持普通话、英语、粤语、四川话及中英混说
+- 经强化学习优化的推理速度，面向工业部署
+- PyPI 包安装，提供 Python 用法示例与公开基准 WER
 
 ## 适用场景
 
-- 工业部署场景中的中英混合语音转写
-- 噪声环境与口语化语音的识别处理
-- 接入商业产品的语音识别集成（官方提供支持）
+- 对话语音转录（含嘈杂环境与口语化表达）
+- 中英混说场景的语音识别集成
+- 需要方言识别的语音输入应用
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ Hojo-ASR-V1.5 采用 Encoder-Adapter-LLM 架构，以 Qwen3 解码器驱动的�
 ```mermaid
 xychart-beta
     title "HojoAI/Hojo-ASR 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-27", "2026-11-30"]
     y-axis "stars" 455 --> 475
     line [474, 473, 456, 470, 471, 470, 469, 469]
 ```
 
-2026-10-27 474 → 2026-11-29 469（-5）
+2026-10-28 474 → 2026-11-30 469（-5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0128b7083092` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `206dbe823580` · [字段定义](../../DATASET.md)*

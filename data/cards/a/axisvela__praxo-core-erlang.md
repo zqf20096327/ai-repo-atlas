@@ -1,6 +1,6 @@
 # axisvela/praxo-core-erlang
 
-⭐ 4 · Erlang · MIT · 推送 2026-11-28 · [GitHub](https://github.com/axisvela/praxo-core-erlang) · [官网](https://axisvela.github.io/praxo-core/languages/erlang/) · 组织维护
+⭐ 4 · Erlang · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-erlang) · [官网](https://axisvela.github.io/praxo-core/languages/erlang/) · 组织维护
 
 **面向开发者的可嵌入 Erlang AI agent 框架**
 
@@ -40,6 +40,18 @@ PRAXO-CORE 的 Erlang 实现，以 Hex 包发布的可嵌入 agent 框架（MIT 
 > L3: PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. PRAXO-CORE is an embeddable, MIT
 > L47: |OpenAI-compatible model|native|`praxo_openai_compatible`; `streaming_model/1` and `generate_stream/3` reassemble S
 > L66: |hitl|This example demonstrates a write tool that requires human approval:|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axisvela/praxo-core-erlang 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-29 4 → 2026-11-30 4（+0）
 
 
 ---

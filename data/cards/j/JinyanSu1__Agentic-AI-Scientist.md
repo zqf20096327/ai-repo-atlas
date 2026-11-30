@@ -1,6 +1,6 @@
 # JinyanSu1/Agentic-AI-Scientist
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-08-08 · [GitHub](https://github.com/JinyanSu1/Agentic-AI-Scientist) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/JinyanSu1/Agentic-AI-Scientist) · 个人维护
 
 **端到端无人值守的 agent 自动科研循环：出点子、跑实验、写论文**
 
@@ -46,12 +46,12 @@ SakanaAI AI-Scientist-v2 的重构分支：把原来的树搜索管线替换为�
 ```mermaid
 xychart-beta
     title "JinyanSu1/Agentic-AI-Scientist 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-11-29"]
+    x-axis ["2026-11-16", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-16 10 → 2026-11-29 10（+0）
+2026-11-16 10 → 2026-11-30 10（+0）
 
 
 ---

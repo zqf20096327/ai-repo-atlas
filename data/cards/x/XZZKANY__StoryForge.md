@@ -1,6 +1,6 @@
 # XZZKANY/StoryForge
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/XZZKANY/StoryForge) · [官网](https://github.com/XZZKANY/StoryForge/releases/latest) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/XZZKANY/StoryForge) · [官网](https://github.com/XZZKANY/StoryForge/releases/latest) · 个人维护 · 中文 README
 
 **长篇小说作者的 AI 写作 IDE：对话审稿、逐字 diff 确认落盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "XZZKANY/StoryForge 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 21 --> 31
-    line [22, 23, 24, 26, 22, 27, 28, 29, 30, 30]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 21 --> 32
+    line [22, 23, 24, 26, 22, 27, 28, 29, 30, 31]
 ```
 
-2026-10-27 22 → 2026-11-29 30（+8）
+2026-10-28 22 → 2026-11-30 31（+9）
 
 
 ---

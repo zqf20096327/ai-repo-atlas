@@ -1,6 +1,6 @@
 # byte5ai/omadia
 
-⭐ 32 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/byte5ai/omadia) · [官网](https://omadia.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管多智能体 OS：构建、运行与审计 AI agent 团队**
 
@@ -11,7 +11,7 @@ TypeScript 编写的自托管 agentic OS，供团队在自有基础设施上运�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

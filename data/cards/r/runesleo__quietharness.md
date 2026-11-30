@@ -1,6 +1,6 @@
 # runesleo/quietharness
 
-⭐ 713 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
+⭐ 713 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/runesleo/quietharness) · [官网](https://leolabs.me) · 个人维护 · 中文 README
 
 **AI 一人公司的开源工作系统与 Agent 工作边界工具**
 
@@ -47,12 +47,12 @@ QuietHarness 面向借助 AI 独立经营研究、内容、产品与商业化的
 ```mermaid
 xychart-beta
     title "runesleo/quietharness 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 710 --> 714
     line [711, 713, 713]
 ```
 
-2026-11-27 711 → 2026-11-29 713（+2）
+2026-11-27 711 → 2026-11-30 713（+2）
 
 
 ---

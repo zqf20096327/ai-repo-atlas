@@ -42,6 +42,18 @@
 > L66: - **保真守卫**：CLIP embedding + 颜色/通透度校验，确保变体里产品外观、品牌元素、核心卖点与 Master 一致。
 > L168: |`economy`|`google/veo-3.1-lite`|4s|720p|无|**$0.12/条**|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vfvincentwong2026/video-batch-id 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b83e24432947` · [字段定义](../../DATASET.md)*

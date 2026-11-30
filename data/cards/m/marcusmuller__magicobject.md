@@ -40,6 +40,18 @@ Windows x64 桌面应用，用于把 3D 模型整理为建筑库可用的对象�
 > L19: - Usar um modelo local no Ollama para sugerir melhorias de simbologia, nomes e mapeamento, com revisão antes de apl
 > L47: O núcleo roda em Windows x64 e importa FBX, GLB/glTF, OBJ, STL e DAE sem instalar outros editores 3D. GSM/LCF usam 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcusmuller/magicobject 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `db3407b5b6d8` · [字段定义](../../DATASET.md)*

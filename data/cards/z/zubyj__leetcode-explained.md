@@ -44,13 +44,13 @@ Chrome/Firefox 浏览器扩展，在 LeetCode 题目页注入功能：Python/Jav
 
 ```mermaid
 xychart-beta
-    title "zubyj/leetcode-explained 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "zubyj/leetcode-explained 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 113 --> 116
-    line [114, 115]
+    line [114, 115, 115]
 ```
 
-2026-10-27 114 → 2026-11-29 115（+1）
+2026-10-28 114 → 2026-11-30 115（+1）
 
 
 ---

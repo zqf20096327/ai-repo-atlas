@@ -1,6 +1,6 @@
 # amonzoda-m/Chinese-document-qa
 
-⭐ 8 · Python · 推送 2026-11-27 · [GitHub](https://github.com/amonzoda-m/Chinese-document-qa) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-11-27 · [GitHub](https://github.com/amonzoda-m/Chinese-document-qa) · 个人维护 · 中文 README
 
 **本地 Qwen 中文文档问答管道：检索、引用校验与评估**
 
@@ -39,6 +39,18 @@
 
 > L3: A small, local retrieval-augmented question-answering project for Chinese Python learning materials. It retrieves la
 > L12: - Sends the top passage and the original question to a local Qwen model through Ollama.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amonzoda-m/Chinese-document-qa 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 18
+    line [8, 17]
+```
+
+2026-11-29 8 → 2026-11-30 17（+9）
 
 
 ---

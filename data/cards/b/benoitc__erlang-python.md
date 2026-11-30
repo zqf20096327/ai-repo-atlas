@@ -1,6 +1,6 @@
 # benoitc/erlang-python
 
-⭐ 110 · Erlang · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/benoitc/erlang-python) · 个人维护
+⭐ 110 · Erlang · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/benoitc/erlang-python) · 个人维护
 
 **让 Erlang/Elixir 调用 Python 与其 ML 生态的嵌入式互操作库**
 
@@ -46,12 +46,12 @@ erlang_python 将 Python 嵌入 BEAM 虚拟机，通过 dirty NIF 在 dirty sche
 ```mermaid
 xychart-beta
     title "benoitc/erlang-python 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-10-27 110 → 2026-11-29 110（+0）
+2026-10-28 110 → 2026-11-30 110（+0）
 
 
 ---

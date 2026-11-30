@@ -1,6 +1,6 @@
 # GloryHelmsman/ai--manus
 
-⭐ 100 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/GloryHelmsman/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/GloryHelmsman/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GloryHelmsman/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 27 --> 185
-    line [40, 172, 100, 100]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 13 --> 186
+    line [40, 172, 100, 27]
 ```
 
-2026-11-13 40 → 2026-11-29 100（+60）
+2026-11-13 40 → 2026-11-30 27（-13）
 
 
 ---

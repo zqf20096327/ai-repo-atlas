@@ -1,6 +1,6 @@
 # BlockRunAI/franklin-canvas
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/BlockRunAI/franklin-canvas) · 组织维护
+⭐ 21 · TypeScript · NOASSERTION · 推送 2026-09-05 · [GitHub](https://github.com/BlockRunAI/franklin-canvas) · 组织维护
 
 **节点式 AI 媒体工作室：无限画布生成图像/视频/音乐**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BlockRunAI/franklin-canvas 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 14 --> 21
-    line [16, 17, 18, 15, 20, 20]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 14 --> 22
+    line [16, 17, 18, 15, 20, 21]
 ```
 
-2026-10-27 16 → 2026-11-29 20（+4）
+2026-10-28 16 → 2026-11-30 21（+5）
 
 
 ---

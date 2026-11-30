@@ -1,6 +1,6 @@
 # Wanying-He/awesome-llm-social-simulation
 
-⭐ 14 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/Wanying-He/awesome-llm-social-simulation) · 个人维护
+⭐ 15 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/Wanying-He/awesome-llm-social-simulation) · 个人维护
 
 **LLM 社会模拟研究的注释性论文阅读清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wanying-He/awesome-llm-social-simulation 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-10-27 12 → 2026-11-29 14（+2）
+2026-10-28 12 → 2026-11-30 15（+3）
 
 
 ---

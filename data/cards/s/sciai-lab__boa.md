@@ -44,13 +44,13 @@ ICLR 论文 A Function-Centric Graph Neural Network Approach For Predicting Elec
 
 ```mermaid
 xychart-beta
-    title "sciai-lab/boa 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "sciai-lab/boa 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10, 11, 11]
+    line [11, 10, 11, 11]
 ```
 
-2026-10-27 10 → 2026-11-29 11（+1）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

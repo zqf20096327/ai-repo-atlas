@@ -1,6 +1,6 @@
 # Azure-Samples/azure-finops-agent
 
-⭐ 39 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Azure-Samples/azure-finops-agent) · [官网](https://azure-finops-agent.com/) · 组织维护
+⭐ 39 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Azure-Samples/azure-finops-agent) · [官网](https://azure-finops-agent.com/) · 组织维护
 
 **面向 Azure 的 FinOps/InfraOps AI agent：用对话完成成本评估与治理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/azure-finops-agent 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "Azure-Samples/azure-finops-agent 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39, 36, 39, 39]
+    line [37, 38, 39, 36, 39, 39]
 ```
 
-2026-10-27 36 → 2026-11-29 39（+3）
+2026-10-28 37 → 2026-11-30 39（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # blueberrycongee/Lumina-Note
 
-⭐ 914 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/blueberrycongee/Lumina-Note) · 个人维护 · 中文 README
+⭐ 915 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/blueberrycongee/Lumina-Note) · 个人维护 · 中文 README
 
 **带 AI agent 的本地优先 Markdown 笔记应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blueberrycongee/Lumina-Note 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-26", "2026-11-30"]
     y-axis "stars" 911 --> 919
-    line [916, 917, 916, 918, 912, 913, 914, 914]
+    line [916, 917, 916, 918, 912, 913, 914, 915]
 ```
 
-2026-10-27 916 → 2026-11-29 914（-2）
+2026-10-28 916 → 2026-11-30 915（-1）
 
 
 ---

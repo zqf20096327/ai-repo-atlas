@@ -1,6 +1,6 @@
 # j9t/html-minifier
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/j9t/html-minifier) · [官网](https://htmlminifier.org/) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/j9t/html-minifier) · [官网](https://htmlminifier.org/) · 个人维护
 
 **给前端开发者的可配置 HTML/CSS/JS/SVG 页面压缩工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "j9t/html-minifier 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-28", "2026-11-30"]
     y-axis "stars" 7 --> 12
     line [8, 9, 10, 11, 11]
 ```
 
-2026-11-16 8 → 2026-11-29 11（+3）
+2026-11-16 8 → 2026-11-30 11（+3）
 
 
 ---

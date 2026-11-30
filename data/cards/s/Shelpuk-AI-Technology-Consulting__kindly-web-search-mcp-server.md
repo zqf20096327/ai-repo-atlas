@@ -1,6 +1,6 @@
 # Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server
 
-⭐ 405 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) · [官网](https://www.shelpuk.com) · 组织维护 · 中文 README
+⭐ 406 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) · [官网](https://www.shelpuk.com) · 组织维护 · 中文 README
 
 **给 AI 编码工具的网页搜索+内容抓取 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-22", "2026-11-26", "2026-11-29"]
+    title "Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 400 --> 408
-    line [401, 402, 403, 401, 402, 404, 405, 406, 407, 405]
+    line [401, 402, 403, 401, 402, 404, 405, 406, 407, 405, 406]
 ```
 
-2026-10-27 401 → 2026-11-29 405（+4）
+2026-10-28 401 → 2026-11-30 406（+5）
 
 
 ---

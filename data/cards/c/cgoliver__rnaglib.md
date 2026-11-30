@@ -44,13 +44,13 @@ Python 包 rnaglib 用于研究 RNA 2.5D 与 3D 结构：提供带注释的 RNA 
 
 ```mermaid
 xychart-beta
-    title "cgoliver/rnaglib 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "cgoliver/rnaglib 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 45 --> 48
-    line [46, 47]
+    line [46, 47, 47]
 ```
 
-2026-10-27 46 → 2026-11-29 47（+1）
+2026-10-28 46 → 2026-11-30 47（+1）
 
 
 ---

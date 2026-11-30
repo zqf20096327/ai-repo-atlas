@@ -1,6 +1,6 @@
 # Shuailong/joblander
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/Shuailong/joblander) · [官网](https://ailayoff.me) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Shuailong/joblander) · [官网](https://ailayoff.me) · 个人维护 · 中文 README
 
 **给求职者的多 Agent 引擎：搜索、跟进与简历定制带人工审批**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shuailong/joblander 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-27 11 → 2026-11-29 11（+0）
+2026-10-28 11 → 2026-11-30 11（+0）
 
 
 ---

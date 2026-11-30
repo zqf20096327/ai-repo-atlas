@@ -1,6 +1,6 @@
 # iblai/enterprise-agents
 
-⭐ 13 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/iblai/enterprise-agents) · [官网](https://ibl.ai/solutions/enterprise) · 组织维护
+⭐ 14 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/iblai/enterprise-agents) · [官网](https://ibl.ai/solutions/enterprise) · 组织维护
 
 **ibl.ai 企业场景的 OpenClaw/NemoClaw 多 agent 配置包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iblai/enterprise-agents 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-27 13 → 2026-11-29 13（+0）
+2026-10-28 13 → 2026-11-30 14（+1）
 
 
 ---

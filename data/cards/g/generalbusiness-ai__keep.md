@@ -1,6 +1,6 @@
 # generalbusiness-ai/keep
 
-⭐ 40 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/generalbusiness-ai/keep) · [官网](https://docs.keepnotes.ai/guides/quickstart/) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/generalbusiness-ai/keep) · [官网](https://docs.keepnotes.ai/guides/quickstart/) · 组织维护
 
 **给 AI agent 的反思式记忆系统：语义存储与检索基础设施**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "generalbusiness-ai/keep 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "generalbusiness-ai/keep 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 39 --> 42
-    line [41, 40]
+    line [41, 40, 41]
 ```
 
-2026-10-27 41 → 2026-11-29 40（-1）
+2026-10-28 41 → 2026-11-30 41（+0）
 
 
 ---

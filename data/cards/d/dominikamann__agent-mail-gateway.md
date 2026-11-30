@@ -1,6 +1,6 @@
 # dominikamann/agent-mail-gateway
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dominikamann/agent-mail-gateway) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dominikamann/agent-mail-gateway) · 个人维护
 
 **给 AI agent 分配独立受控邮箱的自托管 MCP/REST 网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dominikamann/agent-mail-gateway 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 12, 14, 15, 16, 17]
+    title "dominikamann/agent-mail-gateway 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 11 --> 19
+    line [12, 13, 12, 14, 15, 16, 17, 18]
 ```
 
-2026-10-27 12 → 2026-11-29 17（+5）
+2026-10-28 12 → 2026-11-30 18（+6）
 
 
 ---

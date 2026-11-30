@@ -1,6 +1,6 @@
 # lifeiteng/Flash-SoftDTW
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/lifeiteng/Flash-SoftDTW) · [官网](https://pypi.org/project/flash-softdtw-torch/) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/lifeiteng/Flash-SoftDTW) · [官网](https://pypi.org/project/flash-softdtw-torch/) · 个人维护 · 中文 README
 
 **PyTorch 的 soft-DTW 可微损失库：批量快速计算值与梯度**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lifeiteng/Flash-SoftDTW 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 6 --> 12
-    line [7, 9, 10, 11, 11]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 6 --> 13
+    line [7, 9, 10, 11, 12]
 ```
 
-2026-11-23 7 → 2026-11-29 11（+4）
+2026-11-23 7 → 2026-11-30 12（+5）
 
 
 ---

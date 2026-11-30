@@ -1,6 +1,6 @@
 # dotcoreai/dotcore
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/dotcoreai/dotcore) · [官网](https://dotcore.ai) · 组织维护
+⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/dotcoreai/dotcore) · [官网](https://dotcore.ai) · 组织维护
 
 **本地 AI 部署运行时：加载模型并提供统一端点**
 
@@ -46,12 +46,12 @@ Dotcore 在自有硬件上运行 AI 模型：加载模型并适配到本机硬�
 ```mermaid
 xychart-beta
     title "dotcoreai/dotcore 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 6 --> 24
     line [7, 11, 23, 23]
 ```
 
-2026-11-26 7 → 2026-11-29 23（+16）
+2026-11-26 7 → 2026-11-30 23（+16）
 
 
 ---

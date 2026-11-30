@@ -1,6 +1,6 @@
 # zepdb/zeppelin
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/zepdb/zeppelin) · 组织维护
+⭐ 50 · Rust · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/zepdb/zeppelin) · 组织维护
 
 **S3 原生的向量与全文混合检索引擎，节点无状态、可自托管**
 
@@ -45,12 +45,12 @@ Rust 编写的自托管检索引擎：向量（IVF-Flat 分区 + 2-bit Extended-
 ```mermaid
 xychart-beta
     title "zepdb/zeppelin 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-10-27", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-10-26 48 → 2026-11-29 49（+1）
+2026-10-27 48 → 2026-11-30 50（+2）
 
 
 ---

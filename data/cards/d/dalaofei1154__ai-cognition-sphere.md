@@ -1,6 +1,6 @@
 # dalaofei1154/ai-cognition-sphere
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-08-11 · [GitHub](https://github.com/dalaofei1154/ai-cognition-sphere) · [官网](https://ai-cognition-sphere.ai-cognition-sphere.workers.dev/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dalaofei1154/ai-cognition-sphere) · [官网](https://ai-cognition-sphere.ai-cognition-sphere.workers.dev/) · 个人维护 · 中文 README
 
 **可交互的 AI 认知结构图谱：从生成式 AI 到物理 AI 的概念导航**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dalaofei1154/ai-cognition-sphere 星数(近 3 点)"
-    x-axis ["2026-10-22", "2026-10-26", "2026-11-29"]
-    y-axis "stars" 25 --> 30
-    line [26, 29, 29]
+    title "dalaofei1154/ai-cognition-sphere 星数(近 2 点)"
+    x-axis ["2026-10-26", "2026-11-30"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-10-22 26 → 2026-11-29 29（+3）
+2026-10-26 29 → 2026-11-30 30（+1）
 
 
 ---

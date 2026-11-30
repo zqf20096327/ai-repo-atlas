@@ -1,6 +1,6 @@
 # tao12345666333/ankacloud
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护 · 中文 README
 
 **自托管编码 agent 控制平面：沙箱可弃、记忆与人格跨任务保留**
 
@@ -40,6 +40,18 @@
 > L19: A self-hosted control plane for coding agents that run in disposable cloud sandboxes — where the
 > L23: One FastAPI process, one SQLite file, no queue, no Redis — single-user by design: one operator,
 > L40: - **The agent is barely modified.** The control plane only commands: thread registry, sandbox
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tao12345666333/ankacloud 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-11-29 14 → 2026-11-30 16（+2）
 
 
 ---

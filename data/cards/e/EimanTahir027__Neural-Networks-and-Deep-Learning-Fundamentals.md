@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EimanTahir027/Neural-Networks-and-Deep-Learning-Fundamentals 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "EimanTahir027/Neural-Networks-and-Deep-Learning-Fundamentals 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 6 --> 12
-    line [8, 9, 11, 7, 10, 10]
+    line [9, 11, 7, 10, 10]
 ```
 
-2026-10-27 8 → 2026-11-29 10（+2）
+2026-10-28 9 → 2026-11-30 10（+1）
 
 
 ---

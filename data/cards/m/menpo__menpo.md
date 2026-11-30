@@ -1,16 +1,16 @@
 # menpo/menpo
 
-⭐ 328 · Python · BSD-3-Clause · 推送 2026-11-25 · [GitHub](https://github.com/menpo/menpo) · [官网](http://www.menpo.org) · 组织维护
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/menpo/menpo) · [官网](http://www.menpo.org) · 组织维护
 
-**给 CV/ML 研究者处理标注图像与网格数据的 Python 工具库**
+**面向 ML/CV 研究者的标注图像与网格数据处理工具库**
 
-Menpo 项目核心库，面向机器学习与计算机视觉领域常见的标注数据：导入、操作与可视化图像和网格数据，所有核心类型均可携带 landmarks（标注点），支持基于标注点的图像掩膜、裁剪与对齐。定位为在 ML/CV 领域实现算法的基础库，配套 menpofit（可变形模型）、menpo3d（3D 网格）、menpodetect（目标检测封装）等派生库；安装推荐 conda，也支持 pip；Python 3.10+；部分功能依赖可选包（menpo3d、cyvlfeat、opencv）。
+Menpo 是 Menpo Project 的核心 Python 包，用于导入、操作与可视化图像和网格数据，聚焦机器学习与计算机视觉中常见的标注数据；所有核心类型均为 Landmarkable，地标是一等公民，使图像掩膜、裁剪与对齐等任务操作直接。库本身依赖较复杂的第三方库，官方推荐 conda 安装（无需编译），也支持 pip。Python 3.10+；部分功能（3D 查看、DSIFT 特征、部分 warping 测试）依赖可选包 menpo3d、cyvlfeat、opencv。配套 Notebook 教程另库提供。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ Menpo 项目核心库，面向机器学习与计算机视觉领域常见的标�
 
 ## 能力要点
 
-- 所有核心类型均为 Landmarkable，标注点为一等公民
-- 基于标注点的图像掩膜、裁剪与图像对齐操作
-- conda-forge 安装无需编译，兼容 pip
-- 配套 menpofit/menpo3d/menpodetect 派生库
+- 标注数据为核心设计：所有核心类型 Landmarkable，地标可视化与对齐操作简单
+- 支持图像与网格（mesh）数据的导入、操作与可视化
+- 提供 pip 与 conda-forge 两种安装途径
+- 配套 Jupyter Notebook 教程库 menpo-notebooks
 
 ## 适用场景
 
-- 导入并可视化带标注点的图像与网格数据
-- 按标注点做图像裁剪、掩膜和对齐预处理
-- 作为基础库实现自己的 ML/CV 算法
-- 通过 Jupyter 笔记本学习各项功能
+- 处理带地标标注的图像数据集（掩膜、裁剪、对齐）
+- 作为核心库实现机器学习与计算机视觉算法
+- 通过 Notebook 交互式学习图像与网格数据处理
 
 ## 场景标签
 
@@ -38,7 +37,6 @@ Menpo 项目核心库，面向机器学习与计算机视觉领域常见的标�
 
 ## 证据(README 行号)
 
-> L8: Menpo. The Menpo Project Python package for handling annotated data.
 > L13: we focus on **annotated** data which is common within the fields of Machine
 > L72: Menpo is designed to be a core library for implementing algorithms within
 
@@ -47,13 +45,13 @@ Menpo 项目核心库，面向机器学习与计算机视觉领域常见的标�
 ```mermaid
 xychart-beta
     title "menpo/menpo 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-11-18", "2026-11-20", "2026-11-30"]
     y-axis "stars" 327 --> 330
     line [329, 328, 328]
 ```
 
-2026-11-18 329 → 2026-11-29 328（-1）
+2026-11-18 329 → 2026-11-30 328（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `134b0f377ead` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `21945b9b1c82` · [字段定义](../../DATASET.md)*

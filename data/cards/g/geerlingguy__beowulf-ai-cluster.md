@@ -1,6 +1,6 @@
 # geerlingguy/beowulf-ai-cluster
 
-⭐ 384 · Jinja · GPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/geerlingguy/beowulf-ai-cluster) · 个人维护
+⭐ 385 · Jinja · GPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/geerlingguy/beowulf-ai-cluster) · 个人维护
 
 **用 Ansible 在异构机器上部署并基准测试分布式 AI 集群**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geerlingguy/beowulf-ai-cluster 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 379 --> 385
-    line [380, 381, 382, 384, 384]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 379 --> 386
+    line [380, 381, 382, 384, 385]
 ```
 
-2026-10-27 380 → 2026-11-29 384（+4）
+2026-10-28 380 → 2026-11-30 385（+5）
 
 
 ---

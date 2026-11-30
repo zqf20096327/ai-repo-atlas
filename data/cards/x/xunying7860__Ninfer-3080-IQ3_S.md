@@ -1,6 +1,6 @@
 # xunying7860/Ninfer-3080-IQ3_S
 
-⭐ 3 · C++ · 推送 2026-10-29 · [GitHub](https://github.com/xunying7860/Ninfer-3080-IQ3_S) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Qwen3.8-27B IQ3_S 在 RTX 3080 20GB 单卡 Linux 上的部署与运维工具集**
 

@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb-hermes-plugin
 
-⭐ 98 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yantrikos/yantrikdb-hermes-plugin) · [官网](https://yantrikdb.com) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yantrikos/yantrikdb-hermes-plugin) · [官网](https://yantrikdb.com) · 个人维护
 
 **为 Hermes Agent 提供 YantrikDB 记忆后端的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yantrikos/yantrikdb-hermes-plugin 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29"]
+    title "yantrikos/yantrikdb-hermes-plugin 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29", "2026-11-30"]
     y-axis "stars" 94 --> 99
-    line [95, 96, 95, 96, 97, 98]
+    line [95, 96, 95, 96, 97, 98, 98]
 ```
 
-2026-10-27 95 → 2026-11-29 98（+3）
+2026-10-28 95 → 2026-11-30 98（+3）
 
 
 ---

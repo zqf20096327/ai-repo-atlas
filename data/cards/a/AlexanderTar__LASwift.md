@@ -1,6 +1,6 @@
 # AlexanderTar/LASwift
 
-⭐ 147 · Swift · BSD-3-Clause · 推送 2026-11-19 · [GitHub](https://github.com/AlexanderTar/LASwift) · [官网](https://alexandertar.github.io/LASwift/documentation/laswift/) · 个人维护
+⭐ 148 · Swift · BSD-3-Clause · 推送 2026-11-19 · [GitHub](https://github.com/AlexanderTar/LASwift) · [官网](https://alexandertar.github.io/LASwift/documentation/laswift/) · 个人维护
 
 **Swift 数值计算线性代数库，服务于 Apple 平台开发者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlexanderTar/LASwift 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-11-29"]
-    y-axis "stars" 146 --> 148
-    line [147, 147]
+    x-axis ["2026-11-20", "2026-11-30"]
+    y-axis "stars" 146 --> 149
+    line [147, 148]
 ```
 
-2026-11-20 147 → 2026-11-29 147（+0）
+2026-11-20 147 → 2026-11-30 148（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # qiuchengcai/QSerial
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/qiuchengcai/QSerial) · [官网](https://qserial.echomcp.cn) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/qiuchengcai/QSerial) · [官网](https://qserial.echomcp.cn) · 个人维护 · 中文 README
 
 **带内置 MCP 服务器的跨平台串口/SSH/Telnet 终端工具，供 AI agent 操控设备**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qiuchengcai/QSerial 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21, 21]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 19, 20, 21, 22]
 ```
 
-2026-10-27 16 → 2026-11-29 21（+5）
+2026-10-28 16 → 2026-11-30 22（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # kasturibuilds/generative-loaders
 
-⭐ 237 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kasturibuilds/generative-loaders) · [官网](https://generativeloaders.com) · 个人维护
+⭐ 239 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/kasturibuilds/generative-loaders) · [官网](https://generativeloaders.com) · 个人维护
 
 **React 加载态组件库：面向生成式界面的流式文本/占位动画**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kasturibuilds/generative-loaders 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 210 --> 239
-    line [212, 213, 212, 214, 215, 216, 217, 219, 220, 226, 237]
+    title "kasturibuilds/generative-loaders 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 210 --> 241
+    line [212, 213, 212, 214, 215, 216, 217, 219, 220, 226, 237, 239]
 ```
 
-2026-10-27 212 → 2026-11-29 237（+25）
+2026-10-28 212 → 2026-11-30 239（+27）
 
 
 ---

@@ -1,6 +1,6 @@
 # princepal9120/ai-learning
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 28 · Jupyter Notebook · 推送 2026-04-29 · [GitHub](https://github.com/princepal9120/ai-learning) · 个人维护 · 中文 README
 
 **AI/ML/GenAI/Agentic AI 学习路线资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "princepal9120/ai-learning 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-28"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-10-26 28 → 2026-11-28 28（+0）
+2026-10-27 28 → 2026-11-30 28（+0）
 
 
 ---

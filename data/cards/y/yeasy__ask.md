@@ -1,6 +1,6 @@
 # yeasy/ask
 
-⭐ 28 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yeasy/ask) · 个人维护 · 中文 README
+⭐ 28 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yeasy/ask) · 个人维护 · 中文 README
 
 **跨 19 种 Agent 的技能包管理 CLI：搜索、安装、同步、安全扫描**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yeasy/ask 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-28", "2026-11-30"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-10-27 26 → 2026-11-29 28（+2）
+2026-10-28 26 → 2026-11-30 28（+2）
 
 
 ---

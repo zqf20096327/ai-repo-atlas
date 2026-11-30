@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-ingest
 
-⭐ 113 · HTML · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/Unstructured-IO/unstructured-ingest) · 组织维护
+⭐ 113 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Unstructured-IO/unstructured-ingest) · 组织维护
 
 **文档摄取工具：将多种来源数据转入 Unstructured 处理管线**
 
@@ -41,13 +41,13 @@ Unstructured-IO 维护的摄取（ingest）工具，用于从各类数据源读�
 
 ```mermaid
 xychart-beta
-    title "Unstructured-IO/unstructured-ingest 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-11-29"]
+    title "Unstructured-IO/unstructured-ingest 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 108 --> 114
-    line [109, 110, 109, 110, 111, 112, 113]
+    line [109, 110, 109, 110, 111, 112, 113, 113]
 ```
 
-2026-10-27 109 → 2026-11-29 113（+4）
+2026-10-28 109 → 2026-11-30 113（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # gtanczyk/genaicode
 
-⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/gtanczyk/genaicode) · [官网](https://grzegorz.tanczyk.pl/genaicode/) · 个人维护
+⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/gtanczyk/genaicode) · [官网](https://grzegorz.tanczyk.pl/genaicode/) · 个人维护
 
 **统一运行多个编码 Agent 的桌面应用/CLI/TS 库**
 
@@ -46,12 +46,12 @@ GenAIcode 在用户已有的 Agent 登录（Claude Code、Codex、Antigravity、
 ```mermaid
 xychart-beta
     title "gtanczyk/genaicode 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
     y-axis "stars" 46 --> 67
     line [52, 47, 65, 66, 66]
 ```
 
-2026-10-27 52 → 2026-11-29 66（+14）
+2026-10-28 52 → 2026-11-30 66（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # syntheticminds-lab/Astral-Inference-Server
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/syntheticminds-lab/Astral-Inference-Server) · [官网](https://www.syntheticmindslab.com/astral) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/syntheticminds-lab/Astral-Inference-Server) · [官网](https://www.syntheticmindslab.com/astral) · 组织维护
 
 **面向开发者的 NVIDIA GPU 上 LLM 推理服务器，OpenAI 兼容**
 
@@ -40,6 +40,18 @@
 > L26: Astral Inference Server is an inference engine and OpenAI-compatible server for large language models. The host sid
 > L41: - An OpenAI-compatible API server: `/v1/completions`, `/v1/chat/completions`, streaming, stop strings, reasoning ou
 > L49: - Inkling 2 Mini, with or without its DSpark draft
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syntheticminds-lab/Astral-Inference-Server 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-11-29 3 → 2026-11-30 4（+1）
 
 
 ---

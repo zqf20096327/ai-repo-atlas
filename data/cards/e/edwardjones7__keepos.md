@@ -1,6 +1,6 @@
 # edwardjones7/keepos
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/edwardjones7/keepos) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/edwardjones7/keepos) · 个人维护
 
 **在 Obsidian 库内常驻运行的个人 Telegram AI agent**
 
@@ -39,6 +39,18 @@
 
 > L7: KeepOS runs Claude Code headless inside an Obsidian vault, on your own machine, and you talk to it from Telegram. Th
 > L75: **Claude Code is the runtime.** There's no agent framework here. `claude -p --output-format stream-json` already ha
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "edwardjones7/keepos 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

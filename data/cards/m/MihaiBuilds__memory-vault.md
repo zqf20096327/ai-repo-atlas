@@ -1,6 +1,6 @@
 # MihaiBuilds/memory-vault
 
-⭐ 67 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
 **给 AI 应用的自托管记忆库：混合检索+知识图谱+MCP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MihaiBuilds/memory-vault 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 64 --> 68
-    line [65, 67, 67]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 64 --> 69
+    line [65, 67, 68]
 ```
 
-2026-10-27 65 → 2026-11-29 67（+2）
+2026-10-28 65 → 2026-11-30 68（+3）
 
 
 ---

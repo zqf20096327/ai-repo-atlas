@@ -1,6 +1,6 @@
 # charent/Phi2-mini-Chinese
 
-⭐ 589 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/Phi2-mini-Chinese) · 个人维护 · 中文 README
+⭐ 588 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/charent/Phi2-mini-Chinese) · 个人维护 · 中文 README
 
 **从零预训练 0.2B 中文小模型并支持 RAG 的实验项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "charent/Phi2-mini-Chinese 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-29"]
-    y-axis "stars" 588 --> 590
-    line [589, 589]
+    x-axis ["2026-11-23", "2026-11-30"]
+    y-axis "stars" 587 --> 590
+    line [589, 588]
 ```
 
-2026-11-23 589 → 2026-11-29 589（+0）
+2026-11-23 589 → 2026-11-30 588（-1）
 
 
 ---

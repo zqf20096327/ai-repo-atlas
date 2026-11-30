@@ -1,6 +1,6 @@
 # mfmezger/conversational-agent-langchain
 
-⭐ 256 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/mfmezger/conversational-agent-langchain) · 个人维护
+⭐ 256 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mfmezger/conversational-agent-langchain) · 个人维护
 
 **对话式 RAG Agent 的 FastAPI 后端：文档嵌入、语义检索与问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mfmezger/conversational-agent-langchain 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30"]
     y-axis "stars" 255 --> 258
     line [257, 256, 257, 256, 256]
 ```
 
-2026-10-27 257 → 2026-11-29 256（-1）
+2026-10-28 257 → 2026-11-30 256（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # eequaled/GLMproxy
 
-⭐ 37 · JavaScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/eequaled/GLMproxy) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/eequaled/GLMproxy) · 个人维护 · 中文 README
 
 **本地代理：把 AutoClaw 内的智谱 GLM 模型暴露为 OpenAI/Anthropic API**
 
@@ -45,12 +45,12 @@ Node.js 编写的本地 API 代理，连接 AutoClaw 后端与 OpenAI/Anthropic 
 ```mermaid
 xychart-beta
     title "eequaled/GLMproxy 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-16", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 36 --> 41
-    line [39, 40, 39, 38, 37, 37]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-16", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 35 --> 41
+    line [39, 40, 39, 38, 37, 36]
 ```
 
-2026-10-27 39 → 2026-11-29 37（-2）
+2026-10-28 39 → 2026-11-30 36（-3）
 
 
 ---

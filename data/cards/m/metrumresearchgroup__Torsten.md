@@ -1,6 +1,6 @@
 # metrumresearchgroup/Torsten
 
-⭐ 67 · C++ · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/metrumresearchgroup/Torsten) · 组织维护
+⭐ 67 · C++ · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/metrumresearchgroup/Torsten) · 组织维护
 
 **药代动力学数据分析的 Stan 函数库**
 
@@ -42,12 +42,12 @@ Torsten 是由 Metrum Research Group 维护的 C++/Stan 函数集合，用于支
 ```mermaid
 xychart-beta
     title "metrumresearchgroup/Torsten 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-10-27 66 → 2026-11-29 67（+1）
+2026-10-28 66 → 2026-11-30 67（+1）
 
 
 ---

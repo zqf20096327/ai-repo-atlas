@@ -1,10 +1,10 @@
 # siva-sub/NekoSpeak
 
-⭐ 208 · Kotlin · MIT · 推送 2026-05-19 · [GitHub](https://github.com/siva-sub/NekoSpeak) · 个人维护
+⭐ 211 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/siva-sub/NekoSpeak) · 个人维护
 
-**安卓离线 AI 文字转语音应用，多 TTS 引擎本地运行**
+**Android 离线本地 TTS 引擎：接入系统朗读服务生成语音**
 
-面向 Android 用户的设备端 TTS 引擎，通过 ONNX Runtime 在 CPU 上运行 Piper、Kokoro、Kitten TTS 与 Pocket-TTS 四种模型，100% 离线、无云端数据传输。功能包括零样本语音克隆、名人语音包下载、百余个 Piper 社区语音、以及接入系统级 Android TTS API 供任意应用调用。自适应流式引擎按设备实测生成速度调节缓冲。限制：仅 CPU 推理（NNAPI/QNN 因算子不支持未采用），慢设备上长句仍可能卡顿；发布形式为 GitHub Release APK，源码需 Android Studio 编译。
+一款 Android 文本转语音应用，注册为系统 TTS 引擎后可在任意朗读场景使用；语音在设备端通过 ONNX Runtime 生成，起步语音离线可用，扩展模型与语音需一次性下载，无需账号或云端合成。支持 Pocket-TTS、Reverb、Phonon 等模型，提供录音克隆语音（Pocket/Reverb）、预设/导入语音（Phonon）与多语言朗读。提供三种架构 APK（ARM64/ARMv7/Universal），源码可按 tag 构建。升级时卸载重装会丢失已下载模型。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种 TTS 引擎（Pocket-TTS/Piper/Kokoro/KittenTTS），全部设备端离线运行
-- 语音克隆（录音或上传音频创建自定义音色）与名人语音包
-- 接入系统 Android TTS API，可被任意支持 TTS 的应用调用
-- 自调优并行流式引擎，按设备性能动态调整缓冲
+- 注册为 Android 系统 TTS 引擎，语音全程在设备端生成
+- 离线优先：起步语音离线可用，朗读与录音不上传数据
+- 支持多种模型（Kokoro/KittenTTS/Pocket/Piper/Reverb/Phonon）与多语言语音库
+- 提供录音克隆语音与 Gradium 语音文件导入
 
 ## 适用场景
 
-- 在 MoonReader 等阅读应用中离线听书且不发数据到云端
-- 为需要语音辅助的用户提供自定义语音的离线 TTS
-- 在低端手机上用小体积模型实现本地语音合成
+- 在无网络环境下让手机朗读书籍和文档
+- 为言语障碍者提供可定制的设备端语音输出
+- 在 MoonReader 等阅读应用中替换云端 TTS
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L12: **NekoSpeak** is a high-performance, on-device Text-to-Speech (TTS) engine for Android, capable of running **100% o
-> L33: * **Privacy First**: All processing happens 100% on-device. No data is ever sent to the cloud.
+> L9: Read a selection, a book or a document aloud through Android’s text-to-speech service. Speech is generated on the de
+> L35: 1. In Android’s **Text-to-speech output** settings, select **NekoSpeak** as the preferred engine.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "siva-sub/NekoSpeak 星数(近 16 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 184 --> 211
-    line [189, 191, 192, 186, 197, 198, 199, 200, 202, 203, 204, 206, 207, 208, 209, 208]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 184 --> 213
+    line [191, 192, 186, 197, 198, 199, 200, 202, 203, 204, 206, 207, 208, 209, 208, 211]
 ```
 
-2026-10-27 189 → 2026-11-29 208（+19）
+2026-10-28 191 → 2026-11-30 211（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `3c951083eb72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f81c1b5cac01` · [字段定义](../../DATASET.md)*

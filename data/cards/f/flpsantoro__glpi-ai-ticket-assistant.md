@@ -1,6 +1,6 @@
 # flpsantoro/glpi-ai-ticket-assistant
 
-⭐ 5 · PHP · GPL-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/flpsantoro/glpi-ai-ticket-assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 GLPI 技术员的 AI 工单助手插件：读取工单并生成回复草稿**
 
@@ -11,7 +11,7 @@ GLPI 10/11/12 的 GPL v2+ 社区插件，为 ITSM 技术员提供工单分析：
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

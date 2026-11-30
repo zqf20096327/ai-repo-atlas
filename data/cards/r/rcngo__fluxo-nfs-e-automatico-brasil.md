@@ -1,6 +1,6 @@
 # rcngo/fluxo-nfs-e-automatico-brasil
 
-⭐ 3 · JavaScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/rcngo/fluxo-nfs-e-automatico-brasil) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **巴西会计事务所的自动开具 NFS-e 服务发票系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

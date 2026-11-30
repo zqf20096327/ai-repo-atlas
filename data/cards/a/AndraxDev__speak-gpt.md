@@ -1,6 +1,6 @@
 # AndraxDev/speak-gpt
 
-⭐ 448 · Kotlin · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/AndraxDev/speak-gpt) · [官网](https://play.google.com/store/apps/details?id=org.teslasoft.assistant) · 个人维护
+⭐ 449 · Kotlin · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/AndraxDev/speak-gpt) · [官网](https://play.google.com/store/apps/details?id=org.teslasoft.assistant) · 个人维护
 
 **安卓上的开源语音 AI 助手客户端，接入多厂商 LLM API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndraxDev/speak-gpt 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 445 --> 449
-    line [446, 447, 446, 447, 448, 448]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-30"]
+    y-axis "stars" 445 --> 450
+    line [446, 447, 446, 447, 448, 449]
 ```
 
-2026-10-27 446 → 2026-11-29 448（+2）
+2026-10-28 446 → 2026-11-30 449（+3）
 
 
 ---

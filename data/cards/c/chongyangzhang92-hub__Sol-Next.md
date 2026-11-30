@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/Sol-Next
 
-⭐ 64 · Kotlin · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next) · [官网](https://chongyangzhang92-hub.github.io/Sol-Next/) · 个人维护 · 中文 README
+⭐ 86 · Kotlin · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/chongyangzhang92-hub/Sol-Next) · [官网](https://chongyangzhang92-hub.github.io/Sol-Next/) · 个人维护 · 中文 README
 
 **安卓 10–16 端云协同 AI 手机助理：后台虚拟屏自动执行任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chongyangzhang92-hub/Sol-Next 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 9 --> 69
-    line [14, 20, 33, 43, 53, 64]
+    title "chongyangzhang92-hub/Sol-Next 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 7 --> 93
+    line [14, 20, 33, 43, 53, 64, 86]
 ```
 
-2026-11-23 14 → 2026-11-29 64（+50）
+2026-11-23 14 → 2026-11-30 86（+72）
 
 
 ---

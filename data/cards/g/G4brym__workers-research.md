@@ -1,6 +1,6 @@
 # G4brym/workers-research
 
-⭐ 108 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/G4brym/workers-research) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-03-15 · [GitHub](https://github.com/G4brym/workers-research) · 个人维护
 
 **部署在 Cloudflare Workers 上的深度研究 agent，生成研究报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "G4brym/workers-research 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-26", "2026-11-29"]
+    title "G4brym/workers-research 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 107 --> 110
-    line [109, 108, 109, 108]
+    line [109, 108, 109, 108, 109]
 ```
 
-2026-10-27 109 → 2026-11-29 108（-1）
+2026-10-28 109 → 2026-11-30 109（+0）
 
 
 ---

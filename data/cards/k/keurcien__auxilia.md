@@ -1,6 +1,6 @@
 # keurcien/auxilia
 
-⭐ 25 · HTML · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/keurcien/auxilia) · 个人维护
+⭐ 26 · HTML · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/keurcien/auxilia) · 个人维护
 
 **面向团队的自托管 Web 端 MCP AI 助手运行平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "keurcien/auxilia 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 22, 24, 25, 25]
+    title "keurcien/auxilia 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 21 --> 27
+    line [23, 22, 24, 25, 26]
 ```
 
-2026-10-27 22 → 2026-11-29 25（+3）
+2026-10-28 23 → 2026-11-30 26（+3）
 
 
 ---

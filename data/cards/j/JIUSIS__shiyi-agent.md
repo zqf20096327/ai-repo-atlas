@@ -1,6 +1,6 @@
 # JIUSIS/shiyi-agent
 
-⭐ 45 · Dart · GPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/JIUSIS/shiyi-agent) · [官网](https://github.com/JIUSIS/shiyi-agent/releases) · 个人维护 · 中文 README
+⭐ 46 · Dart · GPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/JIUSIS/shiyi-agent) · [官网](https://github.com/JIUSIS/shiyi-agent/releases) · 个人维护 · 中文 README
 
 **Android/Windows 个人 AI 工作台：读写文件、跑命令、多 Agent 协作**
 
@@ -46,13 +46,13 @@ Flutter 编写的跨平台（Android/Windows）个人 AI 工作台，把 LLM 对
 
 ```mermaid
 xychart-beta
-    title "JIUSIS/shiyi-agent 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29"]
+    title "JIUSIS/shiyi-agent 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 42 --> 47
-    line [44, 43, 45, 46, 45]
+    line [44, 43, 45, 46, 45, 46]
 ```
 
-2026-10-27 44 → 2026-11-29 45（+1）
+2026-10-28 44 → 2026-11-30 46（+2）
 
 
 ---

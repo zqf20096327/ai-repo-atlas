@@ -1,6 +1,6 @@
 # ghy196830-del/agent-watch-approve
 
-⭐ 125 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/ghy196830-del/agent-watch-approve) · 个人维护 · 中文 README
+⭐ 126 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/ghy196830-del/agent-watch-approve) · 个人维护 · 中文 README
 
 **在 Apple Watch/手机上远程审批 Claude Code/Codex 危险操作并接收完成提醒**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ghy196830-del/agent-watch-approve 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 121 --> 126
-    line [122, 123, 124, 122, 124, 125, 125]
+    title "ghy196830-del/agent-watch-approve 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 121 --> 127
+    line [123, 124, 122, 124, 125, 126]
 ```
 
-2026-10-27 122 → 2026-11-29 125（+3）
+2026-10-28 123 → 2026-11-30 126（+3）
 
 
 ---

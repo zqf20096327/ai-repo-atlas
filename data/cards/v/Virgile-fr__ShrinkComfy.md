@@ -1,6 +1,6 @@
 # Virgile-fr/ShrinkComfy
 
-⭐ 20 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Virgile-fr/ShrinkComfy) · 个人维护
+⭐ 21 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Virgile-fr/ShrinkComfy) · 个人维护
 
 **Windows 小工具：把 ComfyUI PNG 压缩为 WEBP/JPG 并保留工作流元数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Virgile-fr/ShrinkComfy 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 19, 20, 20]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 19, 20, 21]
 ```
 
-2026-10-27 19 → 2026-11-29 20（+1）
+2026-10-28 19 → 2026-11-30 21（+2）
 
 
 ---

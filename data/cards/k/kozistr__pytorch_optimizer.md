@@ -1,6 +1,6 @@
 # kozistr/pytorch_optimizer
 
-⭐ 436 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/kozistr/pytorch_optimizer) · [官网](https://pytorch-optimizers.readthedocs.io/en/latest/) · 个人维护
+⭐ 437 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/kozistr/pytorch_optimizer) · [官网](https://pytorch-optimizers.readthedocs.io/en/latest/) · 个人维护
 
 **为 PyTorch 开发者提供 100+ 优化器与调度器的统一库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kozistr/pytorch_optimizer 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 431 --> 437
-    line [432, 433, 434, 432, 435, 436, 436]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 431 --> 438
+    line [432, 433, 434, 432, 435, 436, 437]
 ```
 
-2026-10-27 432 → 2026-11-29 436（+4）
+2026-10-28 432 → 2026-11-30 437（+5）
 
 
 ---

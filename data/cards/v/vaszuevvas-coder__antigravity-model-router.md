@@ -1,6 +1,6 @@
 # vaszuevvas-coder/antigravity-model-router
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/vaszuevvas-coder/antigravity-model-router) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/vaszuevvas-coder/antigravity-model-router) · 个人维护
 
 **为 Google Antigravity 提供模型路由、MCP 与守护栏的插件**
 
@@ -40,6 +40,18 @@
 > L10: # The Tunnel `v4.10.0` — 3D AI Autopilot & Model Router
 > L12: > **Zero-dependency (`Node.js >=22` ESM) engineering cockpit for Google Antigravity:** 3D model routing (`Breadth ×
 > L53: ### 3D Routing (`Breadth × Depth × Risk`) + Gemini 4 Smart-Synergy
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vaszuevvas-coder/antigravity-model-router 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

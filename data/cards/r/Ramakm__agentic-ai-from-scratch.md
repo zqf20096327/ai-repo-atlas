@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ramakm/agentic-ai-from-scratch 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
+    title "Ramakm/agentic-ai-from-scratch 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 16 --> 45
-    line [18, 32, 43]
+    line [18, 32, 43, 43]
 ```
 
-2026-11-27 18 → 2026-11-29 43（+25）
+2026-11-27 18 → 2026-11-30 43（+25）
 
 
 ---

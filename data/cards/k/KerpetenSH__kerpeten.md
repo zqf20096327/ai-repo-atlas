@@ -1,6 +1,6 @@
 # KerpetenSH/kerpeten
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/KerpetenSH/kerpeten) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/KerpetenSH/kerpeten) · 组织维护
 
 **终端里的 AI 代码审查 CLI：双模型互相质证减少误报**
 
@@ -40,6 +40,18 @@ Kerpeten 是命令行代码审查工具：读取当前分支相对基线的 diff
 > L10: Kerpeten reads the change on your branch and lets a reviewer model look for defects in it. Then a judge model takes
 > L14: - **Your models.** Anthropic, OpenAI, OpenRouter, or your ChatGPT plan instead of an API key. The reviewer and the 
 > L18: > **Status:** Kerpeten is at an early stage. Today it reviews on your machine and prints the findings. It does not 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KerpetenSH/kerpeten 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

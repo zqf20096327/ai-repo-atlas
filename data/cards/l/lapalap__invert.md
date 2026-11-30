@@ -1,6 +1,6 @@
 # lapalap/invert
 
-⭐ 10 · Jupyter Notebook · 推送 2025-12-03 · [GitHub](https://github.com/lapalap/invert) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究者的 DNN 表征可解释标注方法库（NeurIPS 2023）**
 

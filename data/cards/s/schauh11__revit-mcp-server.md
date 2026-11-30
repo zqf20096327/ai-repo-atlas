@@ -1,6 +1,6 @@
 # schauh11/revit-mcp-server
 
-⭐ 27 · C# · MIT · 推送 2026-02-05 · [GitHub](https://github.com/schauh11/revit-mcp-server) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-02-05 · [GitHub](https://github.com/schauh11/revit-mcp-server) · 个人维护
 
 **内嵌于 Revit 的自然语言 AI 助手插件（MCP，53+ 工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "schauh11/revit-mcp-server 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-29"]
-    y-axis "stars" 24 --> 28
-    line [26, 25, 26, 27, 27]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-30"]
+    y-axis "stars" 24 --> 29
+    line [26, 25, 26, 27, 28]
 ```
 
-2026-10-27 26 → 2026-11-29 27（+1）
+2026-10-28 26 → 2026-11-30 28（+2）
 
 
 ---

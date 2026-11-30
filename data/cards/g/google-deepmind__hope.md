@@ -1,6 +1,6 @@
 # google-deepmind/hope
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/hope) · [官网](https://arxiv.org/abs/2607.21366) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/google-deepmind/hope) · [官网](https://arxiv.org/abs/2607.21366) · 组织维护
 
 **深度网络数据免依赖渐进压缩与迁移微调的参考实现（HOPE/DEFT）**
 
@@ -45,12 +45,12 @@ DeepMind 发布的研究参考实现，含两部分：HOPE 将 ImageNet 预训�
 ```mermaid
 xychart-beta
     title "google-deepmind/hope 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-08", "2026-11-14", "2026-11-29"]
-    y-axis "stars" 21 --> 30
-    line [22, 26, 28, 29, 29]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-08", "2026-11-14", "2026-11-30"]
+    y-axis "stars" 21 --> 31
+    line [22, 26, 28, 29, 30]
 ```
 
-2026-10-29 22 → 2026-11-29 29（+7）
+2026-10-29 22 → 2026-11-30 30（+8）
 
 
 ---

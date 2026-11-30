@@ -1,6 +1,6 @@
 # rubenmarcus/ralph-starter
 
-⭐ 107 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/rubenmarcus/ralph-starter) · [官网](https://ralphstarter.ai) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/rubenmarcus/ralph-starter) · [官网](https://ralphstarter.ai) · 个人维护
 
 **编排自主 AI 编程循环的 CLI：从 GitHub/Linear/Notion/Figma 拉取需求驱动编码 agent**
 
@@ -45,12 +45,12 @@ Ralph Wiggum 循环模式的生产化实现：从 GitHub issues、Linear 工单�
 ```mermaid
 xychart-beta
     title "rubenmarcus/ralph-starter 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 106 --> 110
+    line [107, 109]
 ```
 
-2026-10-27 107 → 2026-11-29 107（+0）
+2026-10-28 107 → 2026-11-30 109（+2）
 
 
 ---

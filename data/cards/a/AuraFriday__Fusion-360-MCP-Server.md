@@ -1,6 +1,6 @@
 # AuraFriday/Fusion-360-MCP-Server
 
-⭐ 129 · Python · NOASSERTION · 推送 2026-01-28 · [GitHub](https://github.com/AuraFriday/Fusion-360-MCP-Server) · [官网](https://aurafriday.com/) · 组织维护
+⭐ 130 · Python · NOASSERTION · 推送 2026-01-28 · [GitHub](https://github.com/AuraFriday/Fusion-360-MCP-Server) · [官网](https://aurafriday.com/) · 组织维护
 
 **让 AI 通过 MCP 控制 Autodesk Fusion 的插件**
 
@@ -47,12 +47,12 @@ Autodesk Fusion 插件，通过连接 Aura Friday MCP-Link 服务器将 Fusion �
 ```mermaid
 xychart-beta
     title "AuraFriday/Fusion-360-MCP-Server 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 126 --> 130
-    line [127, 128, 129, 129]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 126 --> 131
+    line [127, 128, 129, 130]
 ```
 
-2026-10-27 127 → 2026-11-29 129（+2）
+2026-10-28 127 → 2026-11-30 130（+3）
 
 
 ---

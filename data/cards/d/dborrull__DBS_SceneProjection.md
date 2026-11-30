@@ -1,6 +1,6 @@
 # dborrull/DBS_SceneProjection
 
-⭐ 12 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dborrull/DBS_SceneProjection) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dborrull/DBS_SceneProjection) · 个人维护
 
 **给 VFX 合成师从单帧建立 Nuke 相机投影场景的 gizmo**
 
@@ -45,13 +45,13 @@ Nuke gizmo：从 plate 的单帧出发，通过 ComfyUI 调用 MoGe 2 获取深�
 
 ```mermaid
 xychart-beta
-    title "dborrull/DBS_SceneProjection 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    title "dborrull/DBS_SceneProjection 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-11-29 12（+2）
+2026-11-26 10 → 2026-11-30 13（+3）
 
 
 ---

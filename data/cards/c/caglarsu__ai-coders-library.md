@@ -1,6 +1,6 @@
 # caglarsu/ai-coders-library
 
-⭐ 46 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
+⭐ 58 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
 
 **AI 辅助开发者的技能/工具/agent 编目清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "caglarsu/ai-coders-library 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 37 --> 47
-    line [38, 46]
+    title "caglarsu/ai-coders-library 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 36 --> 60
+    line [38, 46, 58]
 ```
 
-2026-11-28 38 → 2026-11-29 46（+8）
+2026-11-28 38 → 2026-11-30 58（+20）
 
 
 ---

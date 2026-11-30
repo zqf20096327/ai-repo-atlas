@@ -1,6 +1,6 @@
 # Moe-Sakura/frontend
 
-⭐ 28 · Vue · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
+⭐ 29 · Vue · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
 
 **面向 Galgame 玩家的资源聚合搜索前端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Moe-Sakura/frontend 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-10-28", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-10-27 27 → 2026-11-29 28（+1）
+2026-10-28 27 → 2026-11-30 29（+2）
 
 
 ---

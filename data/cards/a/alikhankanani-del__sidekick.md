@@ -42,6 +42,18 @@
 > L19: - **Talk to your screen.** Hold **⌃⌥** (Control + Option) and ask "what does this error mean?" or "where do I turn 
 > L26: - **Runs free.** Use free API tiers (Gemini, Groq), a fully local model (Ollama), or the Claude / ChatGPT plan you 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alikhankanani-del/sidekick 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ec26a51aae18` · [字段定义](../../DATASET.md)*

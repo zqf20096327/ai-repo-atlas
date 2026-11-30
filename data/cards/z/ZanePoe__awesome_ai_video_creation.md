@@ -1,6 +1,6 @@
 # ZanePoe/awesome_ai_video_creation
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护
 
 **AI 视频创作开源项目目录：按流水线环节分类收录**
 
@@ -40,6 +40,18 @@
 > L5: **Curated open-source AI video generation, editing, agentic production, code-to-video, digital presenters, ComfyUI w
 > L7: This directory covers the full pipeline: licensed media acquisition, script and shot planning, image/video generatio
 > L26: **113 projects, of which 22 are user-reference projects and 91 were added in this round.** Feature verification: 20
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZanePoe/awesome_ai_video_creation 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**面向云原生与 Kubernetes 工程师的 AI 策展参考归档**
+**面向工程师的 Kubernetes 与云原生 AI 策展参考档案**
 
-自 2018 年维护的 Kubernetes 与云原生参考清单，收录 20,000+ 条链接，按 Kubernetes 生态、开发者生态、公有/私有云等主题组织为 185 个 Markdown 页面。采用双版本结构：V1 全量归档与 V2 AI 精选门户（带评分与成熟度徽章）。策展管线由 GitHub Actions 调度，使用 Python 3.11 与 Google Gemini 模型进行资源评估、评分与分类，并通过 MCP 做实时网络核验，最终以 MkDocs Material 生成静态站点发布。
+自 2018 年起持续收集的 Kubernetes、云原生与 Agentic AI 参考链接档案，分双版本组织：V1 存档含 18,600+ 链接、162 个类目；V2 门户为 AI 打分（Impact ≥ 3.5）、去重并带成熟度徽章的精选指南。维护依托 GitHub Actions 调度的自动化流水线，用 Google Gemini 做资源评估与分类，配合 MCP 实时网络校验、许可证监控与链接健康检查，MkDocs Material 生成静态站点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20,996+ 条技术资源链接，185 个分类页面（截至 README 声明的统计）
-- V1 全量归档与 V2 AI 策展门户双版本结构
-- 基于 Google Gemini 多模型与 MCP 的自动化策展引擎（Python 3.11+）
-- 许可证监控、社区声誉过滤、链接抢救等自动化维护机制
+- V1 存档 18,600+ 链接、162 个专门类目
+- V2 门户由 AI 打分与去重（Impact ≥ 3.5）
+- GitHub Actions + Google Gemini + MCP 的自动化策展引擎
+- YouTube 技术短视频系列与多语言字幕
 
 ## 适用场景
 
-- 查找 Kubernetes 及云原生领域的分类参考资源
-- 了解某工具/项目的社区声誉与维护状态后再选型
-- 按 O'Reilly 式学习路径观看配套视频短片
+- 查找 Kubernetes 及云原生领域的参考资料
+- 按 AI 评分快速筛选高影响力云原生工具
+- 通过学习路径系统了解云原生主题
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
+> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|18,600+ links across 162 specialized ca
 > L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
-> L199: |**Intelligence**|Google Gemini (Multi-model)|Resource evaluation, scoring, and classification.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nubenetes/awesome-kubernetes 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 673 --> 678
     line [675, 676, 675, 676, 675, 674, 675, 676, 675, 676, 677, 677]
 ```
 
-2026-10-27 675 → 2026-11-29 677（+2）
+2026-10-28 675 → 2026-11-30 677（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0985e3bd6688` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0123e10f35ab` · [字段定义](../../DATASET.md)*

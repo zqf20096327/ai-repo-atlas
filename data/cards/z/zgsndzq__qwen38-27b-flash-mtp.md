@@ -1,6 +1,6 @@
 # zgsndzq/qwen38-27b-flash-mtp
 
-⭐ 14 · C++ · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/zgsndzq/qwen38-27b-flash-mtp) · [官网](https://huggingface.co/SuperLogic/Qwen3.8-27B-Flash-MTP-GGUF) · 个人维护 · 中文 README
+⭐ 14 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/zgsndzq/qwen38-27b-flash-mtp) · [官网](https://huggingface.co/SuperLogic/Qwen3.8-27B-Flash-MTP-GGUF) · 个人维护 · 中文 README
 
 **在 8 GB 显存笔记本 GPU 上本地运行 27B 三值量化代码模型的运行包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zgsndzq/qwen38-27b-flash-mtp 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 3 --> 15
     line [4, 5, 6, 4, 9, 8, 9, 10, 12, 14, 14]
 ```
 
-2026-10-27 4 → 2026-11-29 14（+10）
+2026-10-28 4 → 2026-11-30 14（+10）
 
 
 ---

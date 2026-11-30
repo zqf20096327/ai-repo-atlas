@@ -40,6 +40,18 @@
 > L5: Photographic realism nodes for **MiniMax H3 Image** in ComfyUI (V3 API, zero dependencies beyond ComfyUI):
 > L7: - **H3 Realism KSampler** — drop-in KSampler with **Frequency-Split Spectral Re-Noising** (6-step fast mode and 8-st
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "igorls/comfyui-h3-sampler 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8ad79688e2b2` · [字段定义](../../DATASET.md)*

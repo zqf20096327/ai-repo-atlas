@@ -46,12 +46,12 @@ Go 编写的高性能后端，提供 REST API 与 WebSocket 流式接口，用�
 ```mermaid
 xychart-beta
     title "turboline-ai/turbostream 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-27 18 → 2026-11-29 18（+0）
+2026-10-28 18 → 2026-11-30 18（+0）
 
 
 ---

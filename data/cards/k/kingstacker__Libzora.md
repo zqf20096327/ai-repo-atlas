@@ -1,6 +1,6 @@
 # kingstacker/Libzora
 
-⭐ 98 · C# · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/kingstacker/Libzora) · [官网](https://libzora.stacker.beauty/) · 个人维护 · 中文 README
+⭐ 98 · C# · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/kingstacker/Libzora) · [官网](https://libzora.stacker.beauty/) · 个人维护 · 中文 README
 
 **跨平台墨水屏/Kindle 书籍管理与阅读桌面软件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kingstacker/Libzora 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29"]
+    title "kingstacker/Libzora 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 89 --> 100
-    line [90, 94, 95, 96, 99, 98]
+    line [90, 94, 95, 96, 99, 98, 98]
 ```
 
-2026-11-13 90 → 2026-11-29 98（+8）
+2026-11-13 90 → 2026-11-30 98（+8）
 
 
 ---

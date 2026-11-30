@@ -1,6 +1,6 @@
 # XTOGENY/ComfyUI-NovelAI-GENYTOOLS
 
-⭐ 20 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/XTOGENY/ComfyUI-NovelAI-GENYTOOLS) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/XTOGENY/ComfyUI-NovelAI-GENYTOOLS) · 个人维护 · 中文 README
 
 **ComfyUI 的 NovelAI 图像生成节点包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "XTOGENY/ComfyUI-NovelAI-GENYTOOLS 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 20, 19, 20, 20]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 18 --> 22
+    line [20, 19, 20, 19, 20, 21]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 21（+1）
 
 
 ---

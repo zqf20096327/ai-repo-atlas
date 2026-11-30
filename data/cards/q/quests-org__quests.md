@@ -1,6 +1,6 @@
 # quests-org/quests
 
-⭐ 469 · TypeScript · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/quests-org/quests) · [官网](https://quests.dev) · 组织维护
+⭐ 470 · TypeScript · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/quests-org/quests) · [官网](https://quests.dev) · 组织维护
 
 **开源桌面应用构建器：用任意 LLM 在本地生成并运行应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "quests-org/quests 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 463 --> 470
-    line [464, 466, 465, 464, 467, 468, 469, 469]
+    title "quests-org/quests 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 463 --> 471
+    line [466, 465, 464, 467, 468, 469, 470]
 ```
 
-2026-10-27 464 → 2026-11-29 469（+5）
+2026-10-28 466 → 2026-11-30 470（+4）
 
 
 ---

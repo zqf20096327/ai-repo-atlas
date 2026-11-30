@@ -1,6 +1,6 @@
 # phuhao00/bony-agent
 
-⭐ 20 · Python · 推送 2026-11-27 · [GitHub](https://github.com/phuhao00/bony-agent) · [官网](https://github.com/phuhao00/bony-agent) · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-11-27 · [GitHub](https://github.com/phuhao00/bony-agent) · [官网](https://github.com/phuhao00/bony-agent) · 个人维护 · 中文 README
 
 **个人运营者的全链路 AI 内容生产与多平台自动分发平台**
 
@@ -47,12 +47,12 @@ FastAPI + Next.js + LangGraph 构建的内容自动化平台：覆盖 AI 对话�
 ```mermaid
 xychart-beta
     title "phuhao00/bony-agent 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 17, 19, 20, 20]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 17, 19, 20, 21]
 ```
 
-2026-10-27 17 → 2026-11-29 20（+3）
+2026-10-28 17 → 2026-11-30 21（+4）
 
 
 ---

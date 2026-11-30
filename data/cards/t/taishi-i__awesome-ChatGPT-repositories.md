@@ -1,10 +1,10 @@
 # taishi-i/awesome-ChatGPT-repositories
 
-⭐ 3,402 · Python · CC0-1.0 · 推送 2026-11-22 · [GitHub](https://github.com/taishi-i/awesome-ChatGPT-repositories) · [官网](https://huggingface.co/spaces/taishi-i/awesome-ChatGPT-repositories-search) · 个人维护
+⭐ 3,404 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/taishi-i/awesome-ChatGPT-repositories) · [官网](https://huggingface.co/spaces/taishi-i/awesome-ChatGPT-repositories-search) · 个人维护 · 中文 README
 
-**ChatGPT 相关开源仓库策展清单，可通过 Claude Code/Codex 技能检索**
+**ChatGPT 相关开源仓库清单，可经 Claude Code/Codex 技能检索**
 
-收录与 ChatGPT、OpenAI API、Codex 相关的开源 GitHub 仓库的策展清单，共 2,755 条，按 Chatbots、Browser-extensions、CLIs、NLP、Others 等类别组织，并以 Awesome-lists 等分节维护。除网页浏览外，提供 Claude Code 与 Codex 插件形式的检索技能，支持按类别、编程语言过滤与多语言查询，结果按相关性、star 数与项目质量排序；其他 agent 可通过 npx skills 安装。另有 Hugging Face Spaces 上的检索工具。
+收录与 ChatGPT、OpenAI API、Codex 相关的开源 GitHub 仓库的策展清单，截至更新日共列 2,762 个仓库，按 Prompts、Chatbots、Browser-extensions、CLIs、NLP、Langchain、Others 等类别组织，并持续更新最新收录条目。提供 Claude Code 插件与 Codex 插件两种技能安装方式，也支持经 npx skills CLI 供 Cursor、Gemini CLI、GitHub Copilot 等 agent 使用；查询支持按类别、编程语言过滤及多语言搜索，结果按相关性、star 数与项目质量排序。另有 Hugging Face Spaces 上的网页检索工具。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 2,755 个 ChatGPT/OpenAI API/Codex 相关开源仓库并按类别组织
-- 提供 Claude Code/Codex 插件技能，从 agent 内直接检索，无需浏览器
-- 支持按类别（如 CLIs、NLP）、编程语言过滤与日/中/韩等多语言查询
-- 结果按相关性、star 数与项目质量排序，并持续更新
+- 收录 2,762 个 ChatGPT/OpenAI API/Codex 相关开源仓库并按类别组织
+- 提供 Claude Code 与 Codex 插件技能，无需浏览器即可检索清单
+- npx skills CLI 兼容 Cursor、Gemini CLI、GitHub Copilot 等 agent
+- 查询支持按类别/语言过滤，结果按相关性、star 数与项目质量排序
 
 ## 适用场景
 
-- 为项目查找 RAG 框架、agent 库、chatbot UI、CLI 工具等仓库
-- 在 Claude Code/Codex 中用自然语言检索相关开源项目
-- 按类别或语言筛选特定领域的 LLM 工具清单
+- 在 Claude Code 里按主题搜索 RAG 框架、agent 库、聊天界面等开源工具
+- 查找某一编程语言或类别下的 ChatGPT 相关仓库
+- 了解 GPT/LLM 生态各类 awesome 清单的收录情况
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "taishi-i/awesome-ChatGPT-repositories 星数(近 22 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 3318 --> 3410
-    line [3331, 3333, 3334, 3336, 3339, 3325, 3359, 3366, 3369, 3370, 3375, 3379, 3381, 3384, 3383, 3385, 3387, 3389, 3395, 3400, 3403, 3402]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 3318 --> 3411
+    line [3333, 3334, 3336, 3339, 3325, 3359, 3366, 3369, 3370, 3375, 3379, 3381, 3384, 3383, 3385, 3387, 3389, 3395, 3400, 3403, 3402, 3404]
 ```
 
-2026-10-27 3,331 → 2026-11-29 3,402（+71）
+2026-10-28 3,333 → 2026-11-30 3,404（+71）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `b9e871e30d10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5e186e0edf95` · [字段定义](../../DATASET.md)*

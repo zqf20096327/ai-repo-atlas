@@ -43,12 +43,12 @@ Hugging Face Optimum 的硬件后端扩展：将 Transformers 模型加载到 Fu
 ```mermaid
 xychart-beta
     title "huggingface/optimum-furiosa 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-27 27 → 2026-11-29 27（+0）
+2026-10-28 27 → 2026-11-30 27（+0）
 
 
 ---

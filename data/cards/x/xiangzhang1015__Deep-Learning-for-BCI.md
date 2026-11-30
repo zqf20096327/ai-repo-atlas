@@ -1,6 +1,6 @@
 # xiangzhang1015/Deep-Learning-for-BCI
 
-⭐ 304 · Jupyter Notebook · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/xiangzhang1015/Deep-Learning-for-BCI) · 组织维护
+⭐ 305 · Jupyter Notebook · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/xiangzhang1015/Deep-Learning-for-BCI) · 组织维护
 
 **BCI 教科书配套资源库：脑信号深度学习代码与数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiangzhang1015/Deep-Learning-for-BCI 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 302 --> 305
-    line [304, 303, 304, 304]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 302 --> 306
+    line [304, 303, 304, 305]
 ```
 
-2026-10-27 304 → 2026-11-29 304（+0）
+2026-10-28 304 → 2026-11-30 305（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 42,860 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 43,214 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
 
-**为多 agent 汇集已购订阅与 API 的本地网关**
+**把已付费的多个模型订阅池化，供任意 agent 使用的本地网关**
 
-本地运行的网关型应用：把用户已付费的订阅（Claude、ChatGPT、Copilot 等）与按量付费 key、本地模型汇入统一池，在 127.0.0.1:3425 提供 OpenAI、Anthropic、Gemini 协议并互相翻译（含流式、工具调用、推理）。面向同时使用多个 agent 与多个服务商的用户，核心机制包括账号故障转移、五种模式的路由分组、意图路由，以及默认关闭的本地隐私脱敏。提供 macOS/Windows/Linux 桌面、TUI、Web UI、CLI、Docker 与 Termux 形态，卸载脚本可还原 agent 原配置。
+本地运行的代理网关应用（127.0.0.1:3425）：读取用户已登录的订阅账号（Claude Code、Codex 文件与 Keychain）与各类 API key，统一暴露为 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议并互相转译，含流式、工具调用与推理内容。核心机制是路由组（smart/order/rotate/usage/pace 五种模式）在多账号多模型间故障转移，以及可选的本机隐私脱敏（默认关闭，正则加本地模型识别密钥、邮箱等并以占位符替换）。提供菜单栏应用、窗口、TUI、Web UI 与 CLI，支持 macOS/Windows/Linux/Docker/Termux。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 本地网关翻译 OpenAI/Anthropic/Gemini 协议，含流式、工具调用与推理
-- 路由分组支持 smart/order/rotate/usage/pace 五种配额调度模式
-- 本地隐私脱敏：密钥、密码、邮箱在请求发出前替换为占位符并回填
-- 支持订阅账号发现、多账号故障转移与每日预热
+- 本地网关转译 OpenAI/Anthropic/Gemini 协议，含流式与工具调用
+- 路由组五种模式在多账号/多模型间自动接管配额
+- 订阅账号自动发现与多账号故障转移，含每日预热
+- 本机隐私脱敏：密钥/邮箱替换为占位符并在回复中还原
 
 ## 适用场景
 
-- 一个订阅的配额用完后自动切换到下一个账号或服务商
-- 在 Claude Code 里使用 ChatGPT 订阅的模型，或在 Codex 里使用 Claude 模型
-- 把提示词中的密钥和密码在本地脱敏后再发给厂商
-- 按意图把测试请求路由到强模型、简单问题路由到便宜模型
+- 在 Claude Code 上使用 ChatGPT Pro 订阅（或在 Codex 上用 Claude Max）
+- 一个订阅配额耗尽时自动切到下一个账号或模型
+- 多个 agent 统一从一个模型列表里切换模型
+- 让发往厂商的请求先在本机脱敏密钥与个人信息
 
 ## 场景标签
 
@@ -44,21 +44,22 @@
 
 ## 证据(README 行号)
 
-> L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
+> L132: A **routing group** is several models an agent picks as one, such as `group/daily-coding`. The gateway spreads req
+> L30: - **Pool every plan you pay for**: the Claude, ChatGPT, Copilot, Gemini or Grok plan you're signed in to, a coding 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yetone/magpie 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 18469 --> 45077
-    line [22527, 23537, 24534, 25336, 26200, 26878, 27524, 20686, 32220, 33845, 34669, 35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 18434 --> 45466
+    line [23537, 24534, 25336, 26200, 26878, 27524, 20686, 32220, 33845, 34669, 35387, 36082, 36512, 36907, 37542, 38079, 38600, 39040, 39507, 39767, 40014, 40485, 41464, 42006, 42510, 42860, 43214]
 ```
 
-2026-10-27 22,527 → 2026-11-29 42,860（+20,333）
+2026-10-28 23,537 → 2026-11-30 43,214（+19,677）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2af39ff8d577` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `deceef9afa8c` · [字段定义](../../DATASET.md)*

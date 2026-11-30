@@ -1,10 +1,10 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 336 · Kotlin · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
+⭐ 339 · Kotlin · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 组织维护
 
-**安卓端 ComfyUI 式节点图应用：本地 NPU 跑图像/视频扩散模型**
+**安卓手机上离线运行的节点式扩散模型图像/视频生成应用**
 
-面向 Android 的离线图像与视频生成应用：以触控友好的节点图组织扩散模型推理，支持 SD1.5、SDXL、FLUX、Z-Image、Qwen Image、Wan 2.2 视频等数十个模型，可在高通 Hexagon NPU 上运行。提供 inpaint/outpaint、ControlNet、LoRA、IP-Adapter 等编辑功能，直接导入 .safetensors/GGUF 微调模型，内置 CivitAI/Hugging Face 下载。引擎基于 Local Dream 分支与 stable-diffusion.cpp，附 85 个补丁。需 Android 12+ 与骁龙 Hexagon NPU；无骁龙芯片时仅支持部分 CPU/GPU 模型。
+面向 Android 的本地扩散模型生成应用，以类 ComfyUI 的节点图组织图像与视频生成流程，支持文生图、图生图、局部重绘、外扩、ControlNet、LoRA、IP-Adapter 等，主要在骁龙 Hexagon NPU 上运行 20 余个模型（SD1.5、SDXL、FLUX、Wan 2.2 视频等），模型不经 APK 打包而按需下载。完全离线，无服务器与账号；构建需 JDK 17、Android SDK 35，NPU 后端为仓库外原生二进制，许可证为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 触控节点图界面，含一步 Default 视图与结果还原为流程图
-- Wan 2.2 14B 双专家从存储流式加载，可在 12 GB 手机运行
-- NPU 诊断功能：逐部件回退 CPU 定位芯片错误来源
-- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img，可作其他应用的后端
+- 类 ComfyUI 触屏节点图，结果可重新展开为生成流程
+- Wan 2.2 14B 通过从存储流式加载双专家运行于 12 GB 内存手机
+- CivitAI/Hugging Face 的 .safetensors/GGUF 微调可直接导入无需转换
+- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
 
 ## 适用场景
 
-- 在手机上完全离线生成图像和短视频
-- 用节点图编排多模型与 LoRA、ControlNet 的生成流程
-- 把手机作为本地图像生成 API 供其他应用调用
+- 在安卓手机上完全离线生成图像与短视频
+- 触屏编排节点式扩散模型工作流
+- 直接运行自己的 CivitAI 微调模型与 LoRA
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
+> L5: touch. No server, no account, no cloud.
 > L23: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
 
 ## 星数曲线
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "AbrahamPaulJ/nightmare-mobile 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 93 --> 358
-    line [126, 134, 140, 145, 150, 164, 168, 115, 204, 214, 217, 224, 229, 233, 237, 241, 248, 263, 277, 282, 293, 302, 311, 319, 323, 328, 336]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 93 --> 361
+    line [134, 140, 145, 150, 164, 168, 115, 204, 214, 217, 224, 229, 233, 237, 241, 248, 263, 277, 282, 293, 302, 311, 319, 323, 328, 336, 339]
 ```
 
-2026-10-27 126 → 2026-11-29 336（+210）
+2026-10-28 134 → 2026-11-30 339（+205）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `9d71593f07b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `645e0180b018` · [字段定义](../../DATASET.md)*

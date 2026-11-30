@@ -1,10 +1,10 @@
 # crabtalk/cydonia
 
-⭐ 237 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/crabtalk/cydonia) · [官网](https://cydonia.sh) · 个人维护
+⭐ 309 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/crabtalk/cydonia) · [官网](https://cydonia.sh) · 个人维护
 
-**本地优先的 Agent 控制面板：让多个 ACP agent 共享工作区**
+**给编码 agent 用的本地原生知识库，存储与 MCP 读写条目**
 
-基于 Rust 与 GPUI 构建的桌面工作区应用，用户在自己的磁盘上与 ACP 协议的 agent（如 Claude Code、Codex、OpenCode、Pi 等）协作；项目以 articles 与 boards 组织 agent 会话与产出，agent 目录可从 ACP registry 安装或使用自定义 agent。配置与缓存位于 ~/.config/cydonia，项目数据写入 <project>/.cydonia 并自带 .gitignore，与项目源码隔离。提供 shell 安装脚本、Windows PowerShell 安装脚本及 cargo install 源码安装方式。
+用 Rust 基于 GPUI 与 Bezel 编写的开源知识库，面向编码 agent。条目（文章、看板、表格、画布、会话、设计稿）存放在项目目录 .cydonia/ 下，带编号引用机制（#12、#12:5-7），Claude Code、Codex 及任意 ACP agent 通过 MCP 读取和写入这些条目。支持安装 ACP registry 中的 agent 或自定义 agent，数据 local-first，MIT 许可。macOS/Linux 用 curl 脚本安装，Windows 有 PowerShell 脚本，也可 cargo install 从源码构建。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 支持任意 ACP 协议 agent 共存于同一本地工作区
-- 以 articles 与 boards 组织 agent 的会话与产出
-- 从 ACP registry 安装 agent 或使用自定义 agent
-- 本地优先：数据保存在用户磁盘，项目数据与源码隔离
+- 条目统一编号，agent 可引用 #12 或 #12:5-7 行范围
+- 六类条目：文章/看板/表格/画布/会话/设计稿，落盘于项目目录
+- 任意 ACP agent 经 MCP 读写，支持从 ACP registry 安装 agent
 
 ## 适用场景
 
-- 在桌面环境中同时管理多个编码 agent
-- 集中查看与组织 agent 产生的会话和内容
-- 按项目隔离 agent 的数据与配置
+- 让 Claude Code/Codex 等 agent 读写项目内结构化知识文档
+- 团队以看板、表格形式把任务交给 agent 分批处理
+- 在本地保存与项目同源的设计稿和画布供 agent 引用
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 基础设施
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: A workspace you share with your agents, on your own disk. Any
-> L8: ACP agent works in it beside you.
-> L34: - Installing agents: from the ACP
+> L7: An open-source, native knowledge base for coding agents, written in Rust on
+> L10: canvases and designs live in your project directory, where Claude Code, Codex
+> L11: and any ACP agent read and write them over
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "crabtalk/cydonia 星数(近 18 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 136 --> 246
-    line [145, 146, 147, 148, 145, 150, 151, 162, 197, 199, 201, 207, 208, 207, 208, 210, 211, 237]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 129 --> 325
+    line [146, 147, 148, 145, 150, 151, 162, 197, 199, 201, 207, 208, 207, 208, 210, 211, 237, 309]
 ```
 
-2026-10-27 145 → 2026-11-29 237（+92）
+2026-10-28 146 → 2026-11-30 309（+163）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `dd15024b9d49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fe0648054572` · [字段定义](../../DATASET.md)*

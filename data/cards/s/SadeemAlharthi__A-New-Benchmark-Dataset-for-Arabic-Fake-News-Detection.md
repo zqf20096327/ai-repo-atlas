@@ -40,6 +40,18 @@
 > L16: - The AFNT_Dataset.csv file contains the 5,165 labeled tweets used in the experiments.
 > L49: This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public L
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SadeemAlharthi/A-New-Benchmark-Dataset-for-Arabic-Fake-News-Detection 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-29 11 → 2026-11-30 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8e3908057b79` · [字段定义](../../DATASET.md)*

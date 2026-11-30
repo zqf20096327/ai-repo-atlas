@@ -1,6 +1,6 @@
 # automaticdai/rpi-object-detection
 
-⭐ 316 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/automaticdai/rpi-object-detection) · 个人维护
+⭐ 318 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/automaticdai/rpi-object-detection) · 个人维护
 
 **给树莓派开发者的实时目标检测与跟踪示例集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "automaticdai/rpi-object-detection 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 314 --> 318
-    line [315, 316, 317, 316, 316]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 314 --> 319
+    line [315, 316, 317, 316, 318]
 ```
 
-2026-10-27 315 → 2026-11-29 316（+1）
+2026-10-28 315 → 2026-11-30 318（+3）
 
 
 ---

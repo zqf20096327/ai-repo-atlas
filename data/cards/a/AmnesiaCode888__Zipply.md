@@ -1,6 +1,6 @@
 # AmnesiaCode888/Zipply
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AmnesiaCode888/Zipply) · [官网](https://t.me/zipplyai) · 个人维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AmnesiaCode888/Zipply) · [官网](https://t.me/zipplyai) · 个人维护
 
 **桌面 AI 编码工作区：多子代理协作完成代码编辑与验证**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AmnesiaCode888/Zipply 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 4 --> 18
-    line [5, 16, 17]
+    title "AmnesiaCode888/Zipply 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 19
+    line [5, 16, 17, 18]
 ```
 
-2026-10-18 5 → 2026-11-29 17（+12）
+2026-10-18 5 → 2026-11-30 18（+13）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "soohyunme/oci-service-starter 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-28", "2026-11-30"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-11-28 9 → 2026-11-29 9（+0）
+2026-11-28 9 → 2026-11-30 9（+0）
 
 
 ---

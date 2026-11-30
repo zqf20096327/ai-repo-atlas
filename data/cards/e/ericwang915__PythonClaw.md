@@ -1,6 +1,6 @@
 # ericwang915/PythonClaw
 
-⭐ 48 · Python · MIT · 推送 2026-10-06 · [GitHub](https://github.com/ericwang915/PythonClaw) · [官网](https://pypi.org/project/pythonclaw/) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ericwang915/PythonClaw) · [官网](https://pypi.org/project/pythonclaw/) · 个人维护 · 中文 README
 
 **纯 Python 个人 AI agent：终端/网页/聊天平台对话与定时任务**
 
@@ -46,12 +46,12 @@ OpenClaw 的 Python 重实现：无 Node.js/Rust/C 扩展，pip 安装后以 CLI
 ```mermaid
 xychart-beta
     title "ericwang915/PythonClaw 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30"]
     y-axis "stars" 45 --> 49
     line [47, 46, 47, 48, 48]
 ```
 
-2026-10-27 47 → 2026-11-29 48（+1）
+2026-10-28 47 → 2026-11-30 48（+1）
 
 
 ---

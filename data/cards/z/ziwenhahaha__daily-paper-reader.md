@@ -1,6 +1,6 @@
 # ziwenhahaha/daily-paper-reader
 
-⭐ 992 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ziwenhahaha/daily-paper-reader) · [官网](https://ziwenhahaha.github.io/daily-paper-reader/) · 个人维护 · 中文 README
+⭐ 994 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ziwenhahaha/daily-paper-reader) · [官网](https://ziwenhahaha.github.io/daily-paper-reader/) · 个人维护 · 中文 README
 
 **个人/实验室的每日 arXiv 论文推荐与 AI 阅读问答平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ziwenhahaha/daily-paper-reader 星数(近 14 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 963 --> 994
-    line [967, 968, 969, 968, 965, 977, 979, 981, 982, 983, 985, 987, 990, 992]
+    title "ziwenhahaha/daily-paper-reader 星数(近 15 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 963 --> 996
+    line [967, 968, 969, 968, 965, 977, 979, 981, 982, 983, 985, 987, 990, 992, 994]
 ```
 
-2026-10-27 967 → 2026-11-29 992（+25）
+2026-10-28 967 → 2026-11-30 994（+27）
 
 
 ---

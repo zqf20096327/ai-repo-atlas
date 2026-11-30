@@ -1,6 +1,6 @@
 # tang-vu/ContribAI
 
-⭐ 241 · Rust · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/tang-vu/ContribAI) · [官网](https://contribai-topaz.vercel.app/) · 个人维护
+⭐ 243 · Rust · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/tang-vu/ContribAI) · [官网](https://contribai-topaz.vercel.app/) · 个人维护
 
 **面向维护者治理的 AI 开源贡献提案工具：证据与准入层**
 
@@ -44,13 +44,13 @@ Rust 实现的 CLI/TUI/MCP 工具，用于分析代码仓库并生成小规模�
 
 ```mermaid
 xychart-beta
-    title "tang-vu/ContribAI 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29"]
+    title "tang-vu/ContribAI 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 240 --> 247
-    line [246, 245, 246, 244, 243, 241]
+    line [246, 245, 246, 244, 243, 241, 243]
 ```
 
-2026-10-27 246 → 2026-11-29 241（-5）
+2026-10-28 246 → 2026-11-30 243（-3）
 
 
 ---

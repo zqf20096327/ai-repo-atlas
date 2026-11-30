@@ -1,6 +1,6 @@
 # Rea1Felix/H3-colab-studio
 
-⭐ 25 · Shell · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Rea1Felix/H3-colab-studio) · 个人维护 · 中文 README
+⭐ 27 · Shell · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Rea1Felix/H3-colab-studio) · 个人维护 · 中文 README
 
 **让 agent 在 Colab G4 上搭建并运行 MiniMax H3 多镜头视频工作台的技能/插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rea1Felix/H3-colab-studio 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29"]
-    y-axis "stars" 21 --> 26
-    line [22, 24, 25, 25]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-30"]
+    y-axis "stars" 21 --> 28
+    line [22, 24, 25, 27]
 ```
 
-2026-11-08 22 → 2026-11-29 25（+3）
+2026-11-08 22 → 2026-11-30 27（+5）
 
 
 ---

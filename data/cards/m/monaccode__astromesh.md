@@ -1,6 +1,6 @@
 # monaccode/astromesh
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/monaccode/astromesh) · [官网](https://monaccode.github.io/astromesh/) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/monaccode/astromesh) · [官网](https://monaccode.github.io/astromesh/) · 组织维护
 
 **多模型 AI agent 运行时：YAML 定义 agent 并按 API 部署**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "monaccode/astromesh 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-29"]
+    title "monaccode/astromesh 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 36 --> 42
-    line [37, 38, 37, 39, 40, 41, 41]
+    line [38, 37, 39, 40, 41, 41]
 ```
 
-2026-10-27 37 → 2026-11-29 41（+4）
+2026-10-28 38 → 2026-11-30 41（+3）
 
 
 ---

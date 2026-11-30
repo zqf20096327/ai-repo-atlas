@@ -1,10 +1,10 @@
 # spiceai/spiceai
 
-⭐ 3,133 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/spiceai/spiceai) · [官网](https://docs.spiceai.org) · 组织维护
+⭐ 3,135 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/spiceai/spiceai) · [官网](https://docs.spiceai.org) · 组织维护
 
-**为数据应用与 Agent 提供加速 SQL 查询、搜索与 LLM 推理的运行时**
+**为数据与 AI 应用提供加速 SQL 查询、搜索与 LLM 推理的运行时引擎**
 
-Rust 编写的单二进制数据与 AI 引擎，基于 Apache DataFusion/Arrow/Ballista 构建。通过 spicepod.yaml 声明 30+ 数据源（PostgreSQL、S3、Iceberg 等），支持 CDC 实时复制到本地加速副本、内存/磁盘加速（Cayenne 引擎）、向量/全文/混合搜索，并通过 OpenAI 兼容 API 与 MCP 提供托管 LLM 网关和本地模型推理（CUDA/Metal 加速）。可以 sidecar、独立服务或多节点集群方式运行，提供 HTTP、Arrow Flight SQL、JDBC、ODBC、ADBC 接口。
+Rust 编写的单二进制数据与 AI 引擎：通过 spicepod.yaml 声明 30+ 数据源连接，可对数据集做内存/磁盘加速与 CDC 实时刷新；提供 SQL 查询（HTTP/Arrow Flight/JDBC/ODBC）、向量与全文混合搜索，以及 OpenAI 兼容的 LLM 推理接口与 MCP server/gateway。面向构建数据驱动 AI 应用与 agent 的开发者，可作 sidecar、独立服务或分布式集群运行。本仓库包含 Apache-2.0 运行时 spiced 与 CLI；Spice.ai Cloud 与 Enterprise 为其上的可选托管/企业发行版。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@ Rust 编写的单二进制数据与 AI 引擎，基于 Apache DataFusion/Arrow/B
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 30+ 数据连接器与 CDC 实时复制（PostgreSQL WAL/MySQL binlog/MongoDB change streams）
-- OpenAI 兼容 LLM 网关（OpenAI/Anthropic/xAI/Bedrock/Vertex AI/Databricks）与本地模型推理（CUDA/Metal）
-- MCP server 与 gateway 双角色，Streamable HTTP 传输
-- NSQL 自然语言转 SQL，与联邦 schema 对齐
+- 30+ 数据连接器，支持本地加速与 PostgreSQL/MySQL/MongoDB 原生 CDC 复制
+- 同一引擎提供 SQL 查询、向量/全文/混合搜索与 LLM 推理
+- OpenAI 兼容 API、MCP server + gateway、NSQL 文本到 SQL
+- 支持 sidecar、独立服务与 Apache Ballista 分布式集群部署
 
 ## 适用场景
 
-- 给运营数据库加一个实时分析副本，不影响生产负载
-- 为 AI 应用和 Agent 提供低延迟 SQL 查询与混合搜索
-- 通过统一网关接入多家 LLM 提供商并提供工具调用
-- 以 sidecar 形式在应用旁提供本地数据平面
+- 为运营数据库添加实时分析副本而不增加生产负载
+- 为 AI 应用和 agent 提供统一的数据查询与推理接口
+- 对数据湖、数仓做联邦查询与本地加速
 
 ## 场景标签
 
-`数据分析` `模型网关` `语义搜索` · 领域:Agent 开发
+`数据分析` `语义搜索` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -47,13 +46,13 @@ Rust 编写的单二进制数据与 AI 引擎，基于 Apache DataFusion/Arrow/B
 ```mermaid
 xychart-beta
     title "spiceai/spiceai 星数(近 22 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 3100 --> 3166
-    line [3108, 3110, 3113, 3116, 3120, 3122, 3105, 3130, 3143, 3148, 3149, 3150, 3151, 3153, 3155, 3156, 3160, 3161, 3150, 3132, 3130, 3133]
+    line [3110, 3113, 3116, 3120, 3122, 3105, 3130, 3143, 3148, 3149, 3150, 3151, 3153, 3155, 3156, 3160, 3161, 3150, 3132, 3130, 3133, 3135]
 ```
 
-2026-10-27 3,108 → 2026-11-29 3,133（+25）
+2026-10-28 3,110 → 2026-11-30 3,135（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `9e1d0682cc2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5a4c2e04d9cd` · [字段定义](../../DATASET.md)*

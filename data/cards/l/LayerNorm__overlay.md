@@ -1,6 +1,6 @@
 # LayerNorm/overlay
 
-⭐ 202 · HTML · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/LayerNorm/overlay) · [官网](https://overlay.works/) · 组织维护
+⭐ 202 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/LayerNorm/overlay) · [官网](https://overlay.works/) · 组织维护
 
 **人机协作工作区：与 AI agent 共享上下文并委派任务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LayerNorm/overlay 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "LayerNorm/overlay 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 200 --> 203
-    line [201, 202]
+    line [201, 202, 202]
 ```
 
-2026-11-28 201 → 2026-11-29 202（+1）
+2026-11-28 201 → 2026-11-30 202（+1）
 
 
 ---

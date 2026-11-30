@@ -1,6 +1,6 @@
 # DCBIA-OrthoLab/SlicerAutomatedDentalTools
 
-⭐ 189 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/DCBIA-OrthoLab/SlicerAutomatedDentalTools) · 组织维护
+⭐ 188 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/DCBIA-OrthoLab/SlicerAutomatedDentalTools) · 组织维护
 
 **面向正畸/颅面研究的 3D Slicer 自动化牙科分析扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DCBIA-OrthoLab/SlicerAutomatedDentalTools 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-11-25", "2026-11-30"]
     y-axis "stars" 181 --> 190
-    line [182, 184, 185, 186, 188, 189, 189]
+    line [182, 184, 185, 186, 188, 189, 188]
 ```
 
-2026-10-27 182 → 2026-11-29 189（+7）
+2026-10-28 182 → 2026-11-30 188（+6）
 
 
 ---

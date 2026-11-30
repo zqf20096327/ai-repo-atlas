@@ -1,6 +1,6 @@
 # WhiteBite/tg-agent
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/WhiteBite/tg-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 Telegram 群组索引到本地 SQLite 并以 MCP 工具供 agent 只读查询**
 
@@ -11,7 +11,7 @@ Read-only 数据管道：Telethon 拉取用户自己账号的 Telegram 会话，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

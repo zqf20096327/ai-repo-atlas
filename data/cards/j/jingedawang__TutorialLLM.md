@@ -1,6 +1,6 @@
 # jingedawang/TutorialLLM
 
-⭐ 92 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/jingedawang/TutorialLLM) · [官网](https://jingedawang.gitbook.io/tutorialllm) · 个人维护 · 中文 README
+⭐ 91 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/jingedawang/TutorialLLM) · [官网](https://jingedawang.gitbook.io/tutorialllm) · 个人维护 · 中文 README
 
 **从零训练 LLM 的中文教程：教材文本与可运行代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jingedawang/TutorialLLM 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-22", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-22", "2026-11-27", "2026-11-30"]
     y-axis "stars" 89 --> 93
-    line [90, 91, 92, 92]
+    line [90, 91, 92, 91]
 ```
 
-2026-10-27 90 → 2026-11-29 92（+2）
+2026-10-28 90 → 2026-11-30 91（+1）
 
 
 ---

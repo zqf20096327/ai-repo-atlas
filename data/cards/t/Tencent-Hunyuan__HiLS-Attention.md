@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HiLS-Attention
 
-⭐ 154 · Python · 推送 2026-08-13 · [GitHub](https://github.com/Tencent-Hunyuan/HiLS-Attention) · 组织维护 · 中文 README
+⭐ 155 · Python · 推送 2026-08-13 · [GitHub](https://github.com/Tencent-Hunyuan/HiLS-Attention) · 组织维护 · 中文 README
 
 **论文官方代码：可端到端学习的层级稀疏注意力机制**
 
@@ -45,12 +45,12 @@ Tencent Hunyuan 团队发布的论文《Hierarchical Sparse Attention Done Right
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HiLS-Attention 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 151 --> 155
-    line [152, 153, 152, 153, 154, 154]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 151 --> 156
+    line [152, 153, 152, 153, 154, 155]
 ```
 
-2026-10-27 152 → 2026-11-29 154（+2）
+2026-10-28 152 → 2026-11-30 155（+3）
 
 
 ---

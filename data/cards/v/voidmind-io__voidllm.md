@@ -1,6 +1,6 @@
 # voidmind-io/voidllm
 
-⭐ 150 · Go · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
+⭐ 150 · Go · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
 **给自托管 LLM 团队提供零日志的代理网关与密钥管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "voidmind-io/voidllm 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-11-29"]
+    title "voidmind-io/voidllm 星数(近 7 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-11-30"]
     y-axis "stars" 143 --> 151
-    line [144, 145, 144, 147, 148, 149, 150, 150]
+    line [145, 144, 147, 148, 149, 150, 150]
 ```
 
-2026-10-27 144 → 2026-11-29 150（+6）
+2026-10-28 145 → 2026-11-30 150（+5）
 
 
 ---

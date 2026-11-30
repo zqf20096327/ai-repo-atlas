@@ -1,6 +1,6 @@
 # toppatronweave/GitHub-Copilot-app
 
-⭐ 367 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/toppatronweave/GitHub-Copilot-app) · 组织维护
+⭐ 220 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/toppatronweave/GitHub-Copilot-app) · 组织维护
 
 **面向 GitHub 仓库的 agent 驱动软件开发桌面应用**
 
@@ -45,12 +45,12 @@ GitHub 官方仓库发布的桌面应用，用于查找、运行、引导和落�
 ```mermaid
 xychart-beta
     title "toppatronweave/GitHub-Copilot-app 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 366 --> 382
-    line [381, 380, 379, 376, 373, 367, 367]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 204 --> 397
+    line [381, 380, 379, 376, 373, 367, 220]
 ```
 
-2026-11-15 381 → 2026-11-29 367（-14）
+2026-11-15 381 → 2026-11-30 220（-161）
 
 
 ---

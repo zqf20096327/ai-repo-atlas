@@ -1,6 +1,6 @@
 # sergenes/runandread-audiobook
 
-⭐ 68 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/sergenes/runandread-audiobook) · [官网](https://answersolutions.net) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/sergenes/runandread-audiobook) · [官网](https://answersolutions.net) · 个人维护
 
 **在家用开源/云端 TTS 模型生成有声书的开源流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sergenes/runandread-audiobook 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68, 68]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 64 --> 70
+    line [65, 66, 67, 68, 69]
 ```
 
-2026-10-27 65 → 2026-11-29 68（+3）
+2026-10-28 65 → 2026-11-30 69（+4）
 
 
 ---

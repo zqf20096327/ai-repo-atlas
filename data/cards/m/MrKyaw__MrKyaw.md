@@ -1,6 +1,6 @@
 # MrKyaw/MrKyaw
 
-⭐ 5 · 推送 2026-11-21 · [GitHub](https://github.com/MrKyaw/MrKyaw) · [官网](https://mrkyaw.github.io/kyawkyawoo) · 个人维护
+⭐ 5 · 推送 2026-11-29 · [GitHub](https://github.com/MrKyaw/MrKyaw) · [官网](https://mrkyaw.github.io/kyawkyawoo) · 个人维护
 
 **AI 架构师 Kyaw Kyaw Oo 的个人简历主页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrKyaw/MrKyaw 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-29"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-30"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-10-30 4 → 2026-11-29 5（+1）
+2026-10-30 4 → 2026-11-30 5（+1）
 
 
 ---

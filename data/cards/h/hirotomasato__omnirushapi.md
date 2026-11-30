@@ -1,6 +1,6 @@
 # hirotomasato/omnirushapi
 
-⭐ 4 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/hirotomasato/omnirushapi) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/hirotomasato/omnirushapi) · 个人维护
 
 **自托管 LLM 网关：多上游账号聚合为单一端点，轮询故障转移**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hirotomasato/omnirushapi 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-20", "2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3, 4, 3, 4, 4]
+    line [3, 4, 3, 4, 3, 4, 3]
 ```
 
-2026-10-28 3 → 2026-11-29 4（+1）
+2026-10-28 3 → 2026-11-30 3（+0）
 
 
 ---

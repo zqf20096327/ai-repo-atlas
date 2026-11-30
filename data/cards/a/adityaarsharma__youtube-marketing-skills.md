@@ -1,6 +1,6 @@
 # adityaarsharma/youtube-marketing-skills
 
-⭐ 90 · JavaScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/adityaarsharma/youtube-marketing-skills) · [官网](https://adityaarsharma.com) · 个人维护
+⭐ 93 · JavaScript · MIT · 推送 2026-10-10 · [GitHub](https://github.com/adityaarsharma/youtube-marketing-skills) · [官网](https://adityaarsharma.com) · 个人维护
 
 **连接 AI agent 与真实 YouTube 频道的技能套件 + MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adityaarsharma/youtube-marketing-skills 星数(近 14 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 66 --> 92
-    line [72, 71, 72, 76, 77, 68, 80, 82, 83, 85, 88, 89, 90, 90]
+    title "adityaarsharma/youtube-marketing-skills 星数(近 13 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 66 --> 95
+    line [71, 72, 76, 77, 68, 80, 82, 83, 85, 88, 89, 90, 93]
 ```
 
-2026-10-27 72 → 2026-11-29 90（+18）
+2026-10-28 71 → 2026-11-30 93（+22）
 
 
 ---

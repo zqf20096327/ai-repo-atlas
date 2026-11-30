@@ -1,10 +1,10 @@
 # veyliss/ai-localbase
 
-⭐ 391 · Go · MIT · 推送 2026-09-17 · [GitHub](https://github.com/veyliss/ai-localbase) · 个人维护 · 中文 README
+⭐ 391 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/veyliss/ai-localbase) · 个人维护 · 中文 README
 
-**本地优先的 RAG 知识库问答系统，供个人与小团队自托管**
+**本地优先的 RAG 知识库系统：把本地文档接入向量检索与大模型对话**
 
-面向个人或小团队自托管的知识库问答应用：Go+Gin 后端、React 前端、Qdrant 向量库，支持 TXT/Markdown/PDF/xlsx/csv 上传解析、向量检索增强问答、聊天记录 SQLite 持久化。模型接入支持 Ollama 或 OpenAI 兼容接口；检索侧提供混合检索、重排、查询改写、语义缓存等可选项，并可生成 RAG 评估数据集。内置 MCP Server 供外部 Agent 接入。Docker Compose 一键部署；限制：应用层按单实例设计，不支持多后端副本共享写入，默认单文件上传上限 25 MiB。
+以 Go+Gin 为后端、React 为前端的本地优先知识库问答系统：上传 TXT/Markdown/PDF/xlsx/csv 文档后自动切分、嵌入并写入 Qdrant，检索时做动态召回、关键词覆盖重排、MMR 去冗余与低置信度二次扩召回，命中内容注入对话上下文。聊天记录存 SQLite，配置存本地 JSON，通过 Ollama 或 OpenAI 兼容接口接入模型。提供 Docker Compose 一键部署、Web 登录与 API Key 鉴权、限流，并内置 MCP Server 供外部 Agent 经 HTTP/JSON-RPC 接入；按单实例设计，不支持多后端副本共享写入。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地文档（TXT/MD/PDF/xlsx/csv）上传、解析与向量检索增强问答
-- 模型接入支持 Ollama 与 OpenAI 兼容接口（Chat 与 Embedding 分别配置）
-- 内置 MCP Server，含工具权限分级、限流与审计，供外部 Agent 调用
-- 检索能力含 Hybrid Search、Reranker、Query Rewrite、MMR 与评估数据集生成
+- 支持 TXT/Markdown/PDF/xlsx/csv 文档上传、解析与异步索引 Job（可查进度、可取消）
+- 检索策略组合：动态召回、关键词覆盖重排、MMR 去冗余、二次扩召回、可选 Hybrid Search/Semantic Reranker/Query Rewrite/Context Compression
+- 内置 MCP Server，提供工具发现、权限分级、限流、审计日志与 Agent 组合工具
+- 可从现有知识库文档生成 RAG 评估数据集，用于小样本效果验证
 
 ## 适用场景
 
-- 把本地个人或团队文档搭建成可问答的知识库
-- 自托管环境验证 RAG 检索策略并做小样本评估
-- 通过 MCP 让 Cherry Studio / Claude Desktop 等 Agent 调用本地知识库
+- 在本地或自托管环境搭建个人知识库问答
+- 团队内部文档的检索增强问答
+- 验证 RAG 检索策略与生成评估数据集
+- 作为 MCP 能力后端供外部 Agent 调用
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L3: 一个本地优先的 AI 知识库系统（RAG），用于将本地文档接入向量检索与大模型对话流程。项目提供 Web UI，支持知识库管理、文档上传、检索增强问答、聊天记录持久化，以及基于 Ollama 或 OpenAI 兼容接口的模型接入。
 > L22: - 检索增强问答：基于 Qdrant 做向量检索并把命中内容注入对话上下文
-> L192: 项目内置基础 MCP Server 能力，作为后端内嵌工具服务运行，可供外部 Agent、脚本或工具系统通过 HTTP / JSON-RPC 接入。
+> L16: - 扩展能力：内置 MCP Server，可供外部 Agent / 工具系统接入
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "veyliss/ai-localbase 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-28", "2026-11-30"]
     y-axis "stars" 382 --> 392
     line [383, 386, 387, 386, 388, 389, 391, 391]
 ```
 
-2026-10-27 383 → 2026-11-29 391（+8）
+2026-10-28 383 → 2026-11-30 391（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b2d5f5998301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0a4a2082d57d` · [字段定义](../../DATASET.md)*

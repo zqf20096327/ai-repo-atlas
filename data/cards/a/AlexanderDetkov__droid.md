@@ -1,6 +1,6 @@
 # AlexanderDetkov/droid
 
-⭐ 69 · Kotlin · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://alexanderdetkov.github.io/droid/) · 个人维护
+⭐ 82 · Kotlin · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://alexanderdetkov.github.io/droid/) · 个人维护
 
 **在 Android 手机上替你操作应用的 AI agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlexanderDetkov/droid 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 9 --> 74
-    line [14, 56, 69]
+    title "AlexanderDetkov/droid 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 8 --> 88
+    line [14, 56, 69, 82]
 ```
 
-2026-11-27 14 → 2026-11-29 69（+55）
+2026-11-27 14 → 2026-11-30 82（+68）
 
 
 ---

@@ -1,6 +1,6 @@
 # DestroyerSpanner/ai--manus
 
-⭐ 158 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DestroyerSpanner/ai--manus) · 个人维护
+⭐ 37 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/DestroyerSpanner/ai--manus) · 个人维护
 
 **面向日常任务的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 描述一个自主执行任务的 AI Agent：可自行编写并运行脚�
 ```mermaid
 xychart-beta
     title "DestroyerSpanner/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 63 --> 273
-    line [80, 256, 158, 158]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 16 --> 277
+    line [80, 256, 158, 37]
 ```
 
-2026-11-13 80 → 2026-11-29 158（+78）
+2026-11-13 80 → 2026-11-30 37（-43）
 
 
 ---

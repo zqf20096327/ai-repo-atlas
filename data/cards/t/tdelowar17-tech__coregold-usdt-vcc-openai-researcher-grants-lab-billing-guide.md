@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
+    title "tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 4 --> 91
-    line [11, 38, 54, 67, 84]
+    line [11, 38, 54, 67, 84, 84]
 ```
 
-2026-11-25 11 → 2026-11-29 84（+73）
+2026-11-25 11 → 2026-11-30 84（+73）
 
 
 ---

@@ -1,6 +1,6 @@
 # akanthed/SecureAI-Scan
 
-⭐ 25 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/akanthed/SecureAI-Scan) · [官网](https://www.npmjs.com/package/secureai-scan) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/akanthed/SecureAI-Scan) · [官网](https://www.npmjs.com/package/secureai-scan) · 个人维护
 
 **离线扫描 LLM/MCP/RAG 代码安全漏洞的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "akanthed/SecureAI-Scan 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 23 --> 26
     line [24, 25, 24, 25, 25]
 ```
 
-2026-10-27 24 → 2026-11-29 25（+1）
+2026-10-28 24 → 2026-11-30 25（+1）
 
 
 ---

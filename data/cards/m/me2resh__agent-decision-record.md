@@ -1,6 +1,6 @@
 # me2resh/agent-decision-record
 
-⭐ 55 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/me2resh/agent-decision-record) · [官网](https://agdr.dev) · 个人维护
+⭐ 56 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/me2resh/agent-decision-record) · [官网](https://agdr.dev) · 个人维护
 
 **记录 AI 编码代理技术决策的开放标准（AgDR）**
 
@@ -45,12 +45,12 @@ Agent Decision Record（AgDR）是面向 AI 辅助开发的决策记录开放标
 ```mermaid
 xychart-beta
     title "me2resh/agent-decision-record 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 51 --> 56
-    line [52, 53, 52, 53, 54, 55, 55]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 51 --> 57
+    line [52, 53, 52, 53, 54, 55, 56]
 ```
 
-2026-10-27 52 → 2026-11-29 55（+3）
+2026-10-28 52 → 2026-11-30 56（+4）
 
 
 ---

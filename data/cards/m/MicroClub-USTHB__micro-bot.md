@@ -1,6 +1,6 @@
 # MicroClub-USTHB/micro-bot
 
-⭐ 4 · Python · 推送 2026-11-01 · [GitHub](https://github.com/MicroClub-USTHB/micro-bot) · [官网](https://micro-bot.microclub.info) · 组织维护
+⭐ 4 · Python · 推送 2026-11-29 · [GitHub](https://github.com/MicroClub-USTHB/micro-bot) · [官网](https://micro-bot.microclub.info) · 组织维护
 
 **Micro Club 社团的文档问答 RAG 助手：带来源引用**
 
@@ -46,12 +46,12 @@ USTHB Micro Club 学生社团的 AI 问答助手：管理员上传社团文档�
 ```mermaid
 xychart-beta
     title "MicroClub-USTHB/micro-bot 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-10-27 4 → 2026-11-29 4（+0）
+2026-10-28 4 → 2026-11-30 4（+0）
 
 
 ---

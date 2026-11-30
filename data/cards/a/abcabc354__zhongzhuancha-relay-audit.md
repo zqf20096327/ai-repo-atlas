@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abcabc354/zhongzhuancha-relay-audit 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-11-29"]
+    x-axis ["2026-11-11", "2026-11-30"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-11 13 → 2026-11-29 13（+0）
+2026-11-11 13 → 2026-11-30 13（+0）
 
 
 ---

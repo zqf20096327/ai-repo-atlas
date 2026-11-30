@@ -1,6 +1,6 @@
 # evanielyforquilhinha-hub/course2md-learning
 
-⭐ 3 · Rust · MIT · 推送 2026-10-28 · [GitHub](https://github.com/evanielyforquilhinha-hub/course2md-learning) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-10-28 · [GitHub](https://github.com/evanielyforquilhinha-hub/course2md-learning) · 个人维护 · 中文 README
 
 **面向网课学习者的视频转笔记工具：生成截图、字幕与 AI 学习讲义**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "evanielyforquilhinha-hub/course2md-learning 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-25 3 → 2026-11-29 3（+0）
+2026-11-25 3 → 2026-11-30 4（+1）
 
 
 ---

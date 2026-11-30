@@ -1,6 +1,6 @@
 # Wolfe-Jam/grok-faf-mcp
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Wolfe-Jam/grok-faf-mcp) · [官网](https://faf.one) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Wolfe-Jam/grok-faf-mcp) · [官网](https://faf.one) · 个人维护
 
 **面向 xAI Grok 的持久项目上下文 MCP 服务器（.faf 格式）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Wolfe-Jam/grok-faf-mcp 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-27 19 → 2026-11-29 19（+0）
+2026-10-28 19 → 2026-11-30 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aiproxer/aiproxer
 
-⭐ 24 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aiproxer/aiproxer) · [官网](https://github.com/aiproxer/aiproxer) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aiproxer/aiproxer) · [官网](https://github.com/aiproxer/aiproxer) · 个人维护
 
 **本地 LLM 代理：把各类 AI 客户端接入多种推理后端并统一路由**
 
@@ -46,12 +46,12 @@ LLM Interactive Proxy 是一个通用翻译、路由与控制层：将 OpenAI、
 ```mermaid
 xychart-beta
     title "aiproxer/aiproxer 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-30"]
     y-axis "stars" 19 --> 25
     line [20, 22, 23, 24, 24]
 ```
 
-2026-10-27 20 → 2026-11-29 24（+4）
+2026-10-28 20 → 2026-11-30 24（+4）
 
 
 ---

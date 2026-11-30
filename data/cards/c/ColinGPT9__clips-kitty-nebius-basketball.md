@@ -1,6 +1,6 @@
 # ColinGPT9/clips-kitty-nebius-basketball
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/ColinGPT9/clips-kitty-nebius-basketball) · 个人维护
 
 **把篮球比赛录像转成竖版集锦片段的开源视频剪辑工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ColinGPT9/clips-kitty-nebius-basketball 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-28"]
+    x-axis ["2026-11-23", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-11-28 3（+0）
+2026-11-23 3 → 2026-11-30 3（+0）
 
 
 ---

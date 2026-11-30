@@ -1,6 +1,6 @@
 # felipeluissalgueiro/hive
 
-⭐ 22 · HTML · MIT · 推送 2026-06-03 · [GitHub](https://github.com/felipeluissalgueiro/hive) · [官网](https://hive.cadencia.ia.br) · 个人维护
+⭐ 23 · HTML · MIT · 推送 2026-06-03 · [GitHub](https://github.com/felipeluissalgueiro/hive) · [官网](https://hive.cadencia.ia.br) · 个人维护
 
 **在 Claude Code 内以 11 个专业 AI 小队运营公司的开源脚手架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "felipeluissalgueiro/hive 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-16", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 22, 22]
+    x-axis ["2026-10-28", "2026-11-16", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 20 --> 24
+    line [22, 21, 22, 23]
 ```
 
-2026-10-27 22 → 2026-11-29 22（+0）
+2026-10-28 22 → 2026-11-30 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # INFOKOM-KI/Wazuh-MCP-Server
 
-⭐ 109 · Python · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 个人维护
+⭐ 109 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 个人维护
 
 **为 MCP 客户端接入 Wazuh SIEM 的蓝队自动化服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "INFOKOM-KI/Wazuh-MCP-Server 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 92 --> 110
     line [93, 100, 102, 105, 106, 107, 108, 109, 109]
 ```
 
-2026-10-27 93 → 2026-11-29 109（+16）
+2026-10-28 93 → 2026-11-30 109（+16）
 
 
 ---

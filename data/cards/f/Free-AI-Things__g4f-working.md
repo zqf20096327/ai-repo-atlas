@@ -1,6 +1,6 @@
 # Free-AI-Things/g4f-working
 
-⭐ 154 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Free-AI-Things/g4f-working) · 个人维护
+⭐ 155 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Free-AI-Things/g4f-working) · 个人维护
 
 **GPT4Free 免鉴权可用模型与提供商的每日测试清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Free-AI-Things/g4f-working 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 143 --> 155
-    line [145, 146, 147, 151, 152, 144, 153, 154, 154]
+    title "Free-AI-Things/g4f-working 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 143 --> 156
+    line [146, 147, 151, 152, 144, 153, 154, 155]
 ```
 
-2026-10-27 145 → 2026-11-29 154（+9）
+2026-10-28 146 → 2026-11-30 155（+9）
 
 
 ---

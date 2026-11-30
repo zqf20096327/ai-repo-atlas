@@ -41,6 +41,18 @@
 > L85: 1. At least one LLM provider API key (e.g., OpenAI, Anthropic, etc.)
 > L119: ## Flows
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aorwall/moatless-tools 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 644 --> 646
+    line [645, 645]
+```
+
+2026-11-29 645 → 2026-11-30 645（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `be8dca40638c` · [字段定义](../../DATASET.md)*

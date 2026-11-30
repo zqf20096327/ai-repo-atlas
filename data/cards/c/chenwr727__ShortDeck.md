@@ -1,6 +1,6 @@
 # chenwr727/ShortDeck
 
-⭐ 258 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/chenwr727/ShortDeck) · 个人维护 · 中文 README
+⭐ 259 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/chenwr727/ShortDeck) · 个人维护 · 中文 README
 
 **把文章链接转成可发布竖屏短视频的桌面工具**
 
@@ -40,6 +40,18 @@
 > L7:  抓正文 → AI 写稿 → 分句配音 → 匹配素材 → 版式卡 → 烧字幕成片 全流程自动，只在关键节点停下等你点头
 > L37: 「AI 一键成片」的坑从来不在生成，而在**生成完才发现不对**：腔调跑偏、素材不搭，整条片子只能重跑一遍。所以这条流水线在**最贵的节点**插入人工确认——**剧本**（标题与每句台词可直接改，确认后才配音）、**素材与版式**
 > L61: |大模型|**必填**|任何 OpenAI 兼容接口：Key + 域名 + 模型名|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chenwr727/ShortDeck 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 257 --> 260
+    line [258, 259]
+```
+
+2026-11-29 258 → 2026-11-30 259（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohdibrahimaiml/epi-recorder
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/mohdibrahimaiml/epi-recorder) · [官网](https://epilabs.org/) · 组织维护
+⭐ 29 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/mohdibrahimaiml/epi-recorder) · [官网](https://epilabs.org/) · 组织维护
 
 **把 AI agent 决策封存为可离线验证的审计文件**
 
@@ -40,6 +40,18 @@
 > L3: # Decision records for AI agents
 > L7: Record what an AI agent saw, decided, and why — inputs, tool calls, model version (OpenAI, Anthropic, LangChain, MCP
 > L197: ## Open core: what is free, what is paid
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohdibrahimaiml/epi-recorder 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-11-29 29 → 2026-11-30 29（+0）
 
 
 ---

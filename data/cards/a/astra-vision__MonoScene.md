@@ -1,6 +1,6 @@
 # astra-vision/MonoScene
 
-⭐ 824 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/astra-vision/MonoScene) · [官网](https://astra-vision.github.io/MonoScene/) · 组织维护
+⭐ 823 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/astra-vision/MonoScene) · [官网](https://astra-vision.github.io/MonoScene/) · 组织维护
 
 **CVPR 2022 单目图像 3D 语义占据预测研究代码**
 
@@ -45,12 +45,12 @@ MonoScene 是 CVPR 2022 论文的官方 PyTorch 实现，从单张 RGB 图像预
 ```mermaid
 xychart-beta
     title "astra-vision/MonoScene 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-14", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-14", "2026-11-25", "2026-11-30"]
     y-axis "stars" 821 --> 825
-    line [822, 823, 824, 824]
+    line [822, 823, 824, 823]
 ```
 
-2026-10-27 822 → 2026-11-29 824（+2）
+2026-10-28 822 → 2026-11-30 823（+1）
 
 
 ---

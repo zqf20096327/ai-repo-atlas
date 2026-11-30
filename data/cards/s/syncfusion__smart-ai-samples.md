@@ -1,6 +1,6 @@
 # syncfusion/smart-ai-samples
 
-⭐ 25 · TypeScript · 推送 2026-07-27 · [GitHub](https://github.com/syncfusion/smart-ai-samples) · 组织维护
+⭐ 24 · TypeScript · 推送 2026-07-27 · [GitHub](https://github.com/syncfusion/smart-ai-samples) · 组织维护
 
 **Syncfusion 的 AI 增强 UI 组件与示例集合（Preview）**
 
@@ -46,12 +46,12 @@ Syncfusion 维护的智能组件与示例仓库：Smart Paste Button 从剪贴�
 ```mermaid
 xychart-beta
     title "syncfusion/smart-ai-samples 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 24（-1）
 
 
 ---

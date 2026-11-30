@@ -1,6 +1,6 @@
 # tomiholtz/s3-files-ai-sdk
 
-⭐ 23 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/tomiholtz/s3-files-ai-sdk) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/tomiholtz/s3-files-ai-sdk) · 个人维护
 
 **端侧模型推理基准评测工具：跨 delegate 汇总延迟/内存/温度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tomiholtz/s3-files-ai-sdk 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 22 --> 27
-    line [26, 25, 24, 23, 23]
+    x-axis ["2026-10-28", "2026-11-13", "2026-11-23", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 20 --> 27
+    line [26, 25, 24, 23, 21]
 ```
 
-2026-10-27 26 → 2026-11-29 23（-3）
+2026-10-28 26 → 2026-11-30 21（-5）
 
 
 ---

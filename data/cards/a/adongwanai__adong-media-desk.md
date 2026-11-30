@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "adongwanai/adong-media-desk 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "adongwanai/adong-media-desk 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 8 --> 14
-    line [9, 13]
+    line [9, 13, 13]
 ```
 
-2026-11-28 9 → 2026-11-29 13（+4）
+2026-11-28 9 → 2026-11-30 13（+4）
 
 
 ---

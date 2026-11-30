@@ -1,6 +1,6 @@
 # ikeWangXL/comfy-suishen
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/ikeWangXL/comfy-suishen) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/ikeWangXL/comfy-suishen) · 个人维护 · 中文 README
 
 **用鸿蒙 App 或浏览器远程提交 ComfyUI 出图任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ikeWangXL/comfy-suishen 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-11-29 3（+0）
+2026-11-26 3 → 2026-11-30 4（+1）
 
 
 ---

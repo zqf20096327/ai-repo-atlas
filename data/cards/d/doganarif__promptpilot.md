@@ -45,12 +45,12 @@ Python 库与 CLI 工具，面向使用 LLM API 的开发者：以 YAML 文件�
 ```mermaid
 xychart-beta
     title "doganarif/promptpilot 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-10-27 78 → 2026-11-29 78（+0）
+2026-10-28 78 → 2026-11-30 78（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # danielrosehill/System-Prompt-Generation-Configurations
 
-⭐ 26 · Python · 推送 2026-11-03 · [GitHub](https://github.com/danielrosehill/System-Prompt-Generation-Configurations) · [官网](https://blog.danielrosehill.com/posts/ai-prompt-libraries-which-one-to-use-tngfmp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用于生成与改进系统提示词的系统提示词集合（21 个）**
 

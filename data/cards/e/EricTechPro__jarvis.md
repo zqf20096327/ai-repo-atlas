@@ -1,6 +1,6 @@
 # EricTechPro/jarvis
 
-⭐ 92 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
+⭐ 180 · JavaScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
 
 **语音驱动的桌面 AI 助手：看屏、指点、画图、点击并调用工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EricTechPro/jarvis 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
-    y-axis "stars" 22 --> 98
-    line [28, 92]
+    title "EricTechPro/jarvis 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 13 --> 195
+    line [28, 92, 180]
 ```
 
-2026-11-28 28 → 2026-11-29 92（+64）
+2026-11-28 28 → 2026-11-30 180（+152）
 
 
 ---

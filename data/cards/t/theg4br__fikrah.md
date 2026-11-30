@@ -41,6 +41,18 @@ FIKRAH 个人知识移动应用的后端与 LLM 能力仓库：支持保存书�
 > L50: Retrieval-augmented generation (RAG) combines relevant notes with conversation
 > L80: The backend runs on **Microsoft Azure** as Docker containers orchestrated with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "theg4br/fikrah 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7acb5e506e31` · [字段定义](../../DATASET.md)*

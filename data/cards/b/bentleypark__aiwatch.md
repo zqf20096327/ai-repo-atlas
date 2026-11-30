@@ -1,6 +1,6 @@
 # bentleypark/aiwatch
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/bentleypark/aiwatch) · [官网](https://ai-watch.dev/) · 个人维护
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/bentleypark/aiwatch) · [官网](https://ai-watch.dev/) · 个人维护
 
 **48 个 AI 服务的实时状态监控面板与可靠性排行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bentleypark/aiwatch 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-27 32 → 2026-11-29 32（+0）
+2026-10-28 32 → 2026-11-30 32（+0）
 
 
 ---

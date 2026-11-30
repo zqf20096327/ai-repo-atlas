@@ -1,10 +1,10 @@
 # grf-labs/grf
 
-⭐ 1,122 · C++ · GPL-3.0 · 推送 2026-04-30 · [GitHub](https://github.com/grf-labs/grf) · [官网](https://grf-labs.github.io/grf/) · 组织维护
+⭐ 1,123 · C++ · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/grf-labs/grf) · [官网](https://grf-labs.github.io/grf/) · 组织维护
 
-**R 包：森林方法做异质处理效应估计与统计推断**
+**为统计/计量研究者提供基于森林的异质性处理效应估计**
 
-基于森林的统计估计与推断 R 包（GRF），提供异质处理效应的非参数估计，支持右删失结局、多处理组、工具变量，以及最小二乘回归、分位数回归与生存回归，均支持协变量缺失。支持 honest 估计（一部分数据选分裂、另一部分填充叶子），并为最小二乘回归与处理效应估计提供置信区间。同时提供创建定制森林的框架，供开发新统计任务。经 CRAN 与 conda-forge 安装，源码安装需 C++17 编译器。由 NIH、NSF 等机构资助。
+GRF 是一个 R 统计包，提供基于森林的非参数估计与推断方法：异质性处理效应估计（支持右删失结局、多处理臂、工具变量）、最小二乘回归、分位数回归与生存回归，支持缺失协变量。机制上采用 honest 估计（拆分与叶填充使用不同数据子集），并为回归与处理效应估计提供置信区间。通过 CRAN/conda 安装，源码安装需 C++17 编译器，Windows 需 RTools。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 异质处理效应估计，支持删失结局、多处理组与工具变量
-- 最小二乘/分位数/生存回归，支持协变量缺失
-- honest 估计与置信区间
-- 可扩展框架：为新统计任务定制森林
+- 异质性处理效应估计，支持工具变量、多处理臂与右删失结局
+- honest 估计机制与置信区间
+- 分位数回归、生存回归与缺失协变量支持
+- 提供构建新统计任务森林的框架与开发指南
 
 ## 适用场景
 
-- 用因果森林估计异质处理效应并做统计推断
-- 在含缺失协变量或删失结局的数据上做回归分析
-- 开发定制化的森林统计方法
+- 估计观测数据中的异质性处理效应
+- 使用工具变量进行因果推断
+- 含删失数据的生存分析建模
+- 为新的统计任务定制森林算法
 
 ## 场景标签
 
- · 领域:统计学/因果推断
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: A package for forest-based statistical estimation and inference. GRF provides non-parametric methods for heterogeneo
-> L55: In addition to providing out-of-the-box forests for quantile regression and causal effect estimation, GRF provides 
+> L9: In addition, GRF supports 'honest' estimation (where one subset of the data is used for choosing splits, and another
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "grf-labs/grf 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 1117 --> 1123
-    line [1118, 1119, 1120, 1121, 1120, 1121, 1122, 1122]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 1117 --> 1124
+    line [1118, 1119, 1120, 1121, 1120, 1121, 1122, 1123]
 ```
 
-2026-10-27 1,118 → 2026-11-29 1,122（+4）
+2026-10-28 1,118 → 2026-11-30 1,123（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `367ba36a370e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3bb3efb22b0d` · [字段定义](../../DATASET.md)*

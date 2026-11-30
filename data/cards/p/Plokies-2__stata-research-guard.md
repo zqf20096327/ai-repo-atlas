@@ -1,6 +1,6 @@
 # Plokies-2/stata-research-guard
 
-⭐ 4 · Stata · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Plokies-2/stata-research-guard) · 个人维护
+⭐ 4 · Stata · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Plokies-2/stata-research-guard) · 个人维护
 
 **为经济学研究者的 AI 辅助 Stata 编码提供指导与工具的 Codex 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Plokies-2/stata-research-guard 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-10-27 4 → 2026-11-29 4（+0）
+2026-10-28 4 → 2026-11-30 4（+0）
 
 
 ---

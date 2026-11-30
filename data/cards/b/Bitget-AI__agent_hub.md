@@ -1,6 +1,6 @@
 # Bitget-AI/agent_hub
 
-⭐ 235 · JavaScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/Bitget-AI/agent_hub) · 组织维护
+⭐ 237 · JavaScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/Bitget-AI/agent_hub) · 组织维护
 
 **连接 AI 代理与 Bitget 交易所的官方开源工具集**
 
@@ -46,13 +46,13 @@ Bitget 官方 AI Agent 工具生态的中央入口仓库，由 5 个 MIT 许可�
 
 ```mermaid
 xychart-beta
-    title "Bitget-AI/agent_hub 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 232 --> 237
-    line [233, 234, 233, 234, 235, 236, 235]
+    title "Bitget-AI/agent_hub 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 232 --> 238
+    line [233, 234, 233, 234, 235, 236, 235, 237]
 ```
 
-2026-10-27 233 → 2026-11-29 235（+2）
+2026-10-28 233 → 2026-11-30 237（+4）
 
 
 ---

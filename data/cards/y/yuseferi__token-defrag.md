@@ -1,6 +1,6 @@
 # yuseferi/token-defrag
 
-⭐ 9 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
+⭐ 9 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
 **为 Claude Code/OpenCode 会话估算并压缩重复上下文 token 的 CLI 工具**
 
@@ -40,6 +40,18 @@
 > L13: **Claude Code:** opt-in live rewriting · **OpenCode:** offline estimates and shadow measurements, including Bedrock
 > L164: |How TokenDefrag sees requests|A loopback proxy via `ANTHROPIC_BASE_URL`, started by `tokendefrag claude`|A plugin
 > L165: |Providers|Anthropic API, Pro/Max logins, an existing gateway|Every OpenCode provider, including Bedrock, which a 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuseferi/token-defrag 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-11-29 9 → 2026-11-30 9（+0）
 
 
 ---

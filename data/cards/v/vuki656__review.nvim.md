@@ -1,6 +1,6 @@
 # vuki656/review.nvim
 
-⭐ 61 · Lua · MIT · 推送 2026-09-23 · [GitHub](https://github.com/vuki656/review.nvim) · 个人维护
+⭐ 61 · Lua · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vuki656/review.nvim) · 个人维护
 
 **Neovim 插件：浏览 git diff、逐行批注并导出给 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vuki656/review.nvim 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-10-27 61 → 2026-11-29 61（+0）
+2026-10-28 61 → 2026-11-30 61（+0）
 
 
 ---

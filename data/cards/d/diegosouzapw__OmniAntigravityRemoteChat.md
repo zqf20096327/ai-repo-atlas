@@ -1,6 +1,6 @@
 # diegosouzapw/OmniAntigravityRemoteChat
 
-⭐ 245 · HTML · NOASSERTION · 推送 2026-05-23 · [GitHub](https://github.com/diegosouzapw/OmniAntigravityRemoteChat) · [官网](https://www.npmjs.com/package/omni-antigravity-remote-chat) · 个人维护
+⭐ 246 · HTML · NOASSERTION · 推送 2026-05-23 · [GitHub](https://github.com/diegosouzapw/OmniAntigravityRemoteChat) · [官网](https://www.npmjs.com/package/omni-antigravity-remote-chat) · 个人维护
 
 **手机浏览器远程镜像与操控 Antigravity AI 编程会话的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diegosouzapw/OmniAntigravityRemoteChat 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 240 --> 246
-    line [241, 242, 243, 241, 245, 245]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 240 --> 247
+    line [241, 242, 243, 241, 245, 246]
 ```
 
-2026-10-27 241 → 2026-11-29 245（+4）
+2026-10-28 241 → 2026-11-30 246（+5）
 
 
 ---

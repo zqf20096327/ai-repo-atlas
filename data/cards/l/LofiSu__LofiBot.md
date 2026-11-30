@@ -1,6 +1,6 @@
 # LofiSu/LofiBot
 
-⭐ 162 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
+⭐ 166 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
 
 **本地 TypeScript AI agent：把消息与定时事件转为任务**
 
@@ -40,6 +40,18 @@ LofiBot 是本地运行的 TypeScript agent：Router 维持对话进程，Worker
 > L7: LofiBot is a local TypeScript agent that turns messages and scheduled events into tasks. Its Router keeps the conver
 > L11: Requires Node.js 22+, pnpm, and an OpenAI-compatible model. Replace the example values with your model settings.
 > L24: ## Architecture
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LofiSu/LofiBot 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 161 --> 167
+    line [162, 166]
+```
+
+2026-11-29 162 → 2026-11-30 166（+4）
 
 
 ---

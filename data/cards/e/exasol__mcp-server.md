@@ -45,12 +45,12 @@ Exasol 官方维护的 Model Context Protocol 服务器，为 MCP 客户端（�
 ```mermaid
 xychart-beta
     title "exasol/mcp-server 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-27 18 → 2026-11-29 18（+0）
+2026-10-28 18 → 2026-11-30 18（+0）
 
 
 ---

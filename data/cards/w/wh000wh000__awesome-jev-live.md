@@ -1,10 +1,10 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 379 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
+⭐ 380 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
 
-**Jev System One 模型生态的证据分级索引清单，每 2 小时自动重建**
+**面向开发者的 Jev/System One 生态条目索引，2 小时自动重建**
 
-围绕 TypeSafe 的 System One 模型 Jev 维护的策展索引：收录 788 条条目，覆盖官方 SDK、社区客户端、MCP 工具、agent 与应用，按 official/observed/inferred/unverified 四级证据等级标注每条目的验证程度，并明示模型已知的九类缺陷（计数不可靠、多级间接弱等）。流水线每两小时自动重建，提供 20 种语言界面与配套站点。面向需要选型 Jev 生态工具的开发者。
+由仓库内流水线自动收集、过滤与复核的 Jev（TypeSafe System One 模型）生态索引：每 2 小时重建一次，收录 796 个条目，覆盖官方 SDK、社区客户端、MCP 工具、agent、应用与开源模型，条目按 official/observed/inferred/unverified 四级证据分级并附星数与推送时间。支持 20 种语言界面；README 同时说明 Jev 的接口形态（Choice/Score/Noul 原语、已知九类缺陷）与分级标准，定位是发现与核对生态项目，而非运行工具本身。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 official/observed/inferred/unverified 四级标注每条目的证据强度
-- 每 2 小时自动重建，788 条条目、26 种实现语言
-- 官方页面明示 Jev 模型的九类已知缺陷与校准提示
-- 20 种语言界面并收录中文社区精选列表
+- 每 2 小时自动重建，条目数据（星数、时间戳）来自上游源
+- 按 official/observed/inferred/unverified 四级证据分级，可据此过滤
+- 收录 796 条、覆盖 26 种实现语言，附分类精选区
+- 提供 20 种语言界面（含简体/繁体中文）
 
 ## 适用场景
 
-- 为 Jev API 选型官方或社区 SDK 与客户端
-- 按证据等级过滤，优先查看已核实源码的项目
-- 接入前了解 System One 模型的已知局限与适用任务类型
+- 为接入 TypeSafe System One API 挑选合适语言的官方 SDK 与客户端
+- 按证据等级核对某条目是否为真实存在的 Jev 相关项目
+- 浏览 Jev 生态中的应用、agent 工具与开源模型复现
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
-> L20:  Every entry below was collected, filtered and re-checked by the pipeline in this repository. Numbers and timestamp
-> L82: |Grade|What it means|
+> L80: Most lists in this space assert inclusion. This one says how much it actually verified, then lets you filter accord
+> L85: |`observed`|A public artifact that can be opened and read — real source, real configuration, or an explicit TypeSaf
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wh000wh000/awesome-jev-live 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-27", "2026-11-30"]
     y-axis "stars" 375 --> 381
-    line [376, 377, 378, 376, 378, 379, 380, 379, 379]
+    line [376, 377, 378, 376, 378, 379, 380, 379, 380]
 ```
 
-2026-10-27 376 → 2026-11-29 379（+3）
+2026-10-28 376 → 2026-11-30 380（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `315fd2b56039` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `1d45e68d9dde` · [字段定义](../../DATASET.md)*

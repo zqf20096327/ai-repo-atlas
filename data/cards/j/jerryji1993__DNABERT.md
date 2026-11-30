@@ -1,6 +1,6 @@
 # jerryji1993/DNABERT
 
-⭐ 784 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/jerryji1993/DNABERT) · [官网](https://doi.org/10.1093/bioinformatics/btab083) · 组织维护
+⭐ 783 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/jerryji1993/DNABERT) · [官网](https://doi.org/10.1093/bioinformatics/btab083) · 组织维护
 
 **基因组 DNA 语言预训练 BERT 模型：预训练、微调与预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jerryji1993/DNABERT 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-21", "2026-11-30"]
     y-axis "stars" 782 --> 785
-    line [783, 784, 784]
+    line [783, 784, 783]
 ```
 
-2026-10-27 783 → 2026-11-29 784（+1）
+2026-10-28 783 → 2026-11-30 783（+0）
 
 
 ---

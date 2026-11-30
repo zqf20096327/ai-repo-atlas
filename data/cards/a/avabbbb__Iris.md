@@ -1,6 +1,6 @@
 # avabbbb/Iris
 
-⭐ 147 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/avabbbb/Iris) · [官网](https://iris.avabbbb.com) · 个人维护 · 中文 README
+⭐ 148 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/avabbbb/Iris) · [官网](https://iris.avabbbb.com) · 个人维护 · 中文 README
 
 **人与 Agent 共同创作的开源无限画布 AIGC 工作台**
 
@@ -46,13 +46,13 @@ AgentOS 定位的创作工作区，由三个模块组成：Canvas 无限画布�
 
 ```mermaid
 xychart-beta
-    title "avabbbb/Iris 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 144 --> 148
-    line [146, 145, 146, 147]
+    title "avabbbb/Iris 星数(近 5 点)"
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 144 --> 149
+    line [146, 145, 146, 147, 148]
 ```
 
-2026-11-20 146 → 2026-11-29 147（+1）
+2026-11-20 146 → 2026-11-30 148（+2）
 
 
 ---

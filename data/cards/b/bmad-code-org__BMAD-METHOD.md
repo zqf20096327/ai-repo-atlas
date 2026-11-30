@@ -1,10 +1,10 @@
 # bmad-code-org/BMAD-METHOD
 
-⭐ 55,859 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
+⭐ 55,890 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
 
-**为开发者提供 AI 驱动的敏捷软件开发方法论与工作流**
+**给开发者的敏捷 AI 驱动开发方法：把想法变成可交付软件**
 
-BMad Method 是一套开源的敏捷 AI 驱动开发（AiDD）方法，覆盖从需求澄清、规划到构建与验证的完整交付循环，通过 agents 和结构化工作流把关键决策显式化并作为上下文延续，避免每个会话重复解释。以 npm 安装器分发到用户的 AI 编码工具中，作为 skills 模块运行；需要 Node.js 20.12+、Python 3.10+ 与 uv。当前稳定版 v6.12，v7 处于 preview alpha，存在破坏性变更。
+一套基于 Agent Skills 开放格式的敏捷 AI 驱动开发（AiDD）方法与技能模块集合：BMad Agent 作为总协调入口，配合专职 agent（澄清、规划、架构、构建、验证）与工作流，把决策显式化并在会话间保留上下文。通过 npx 交互式安装器装入支持 skills 的 AI 编码工具（Claude Code、Codex、Cursor 等），提供 Fast Lane（小改动直达构建）与 Full Depth（规格/UX/架构/工单）两种路径，模块可自定义且随更新保留。要求 Node.js 22+、uv、Git。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ BMad Method 是一套开源的敏捷 AI 驱动开发（AiDD）方法，覆盖从
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -26,16 +26,16 @@ BMad Method 是一套开源的敏捷 AI 驱动开发（AiDD）方法，覆盖从
 
 ## 能力要点
 
-- 通过 npx 安装 skills 模块到支持的 AI 编码工具
-- 提供 bmad-build、bmad-help、bmad setup 等核心技能与命令
-- 可选模块扩展：Founder 创业顾问、Test Architect、Game Dev Studio 等
-- 按变更规模自适应流程深度：小改动直达构建，复杂工作深度规划
+- BMad Agent 作为统一入口协调安装、更新与工作流调度
+- 基于开放 Agent Skills 格式，可与第三方技能并存
+- 官方可选模块：Toolsmith、Founder、Creative、TEA、BMad Loop、Game Dev Studio
+- 通过 _bmad/custom/ 实现跨更新的项目级自定义
 
 ## 适用场景
 
-- 在 AI 编码工具中按敏捷流程管理需求澄清与规划
-- 在既有代码库上建立持久化上下文继续开发
-- 为游戏项目提供跨 Unity/Unreal/Godot 等框架的构建流程
+- 在支持 skills 的 AI 编码工具中按敏捷流程交付软件
+- 为现有代码库引入规格与架构规划流程
+- 团队在会话间共享产品决策与工单上下文
 
 ## 场景标签
 
@@ -43,22 +43,22 @@ BMad Method 是一套开源的敏捷 AI 驱动开发（AiDD）方法，覆盖从
 
 ## 证据(README 行号)
 
-> L7: **Agile Ai Driven Development — turn an idea or change request into working software without giving up the thinking.
-> L9: Ai Driven Development (AiDD) covers the whole effort, not only the code: what to build, how it holds together, and h
-> L31: Expect breaking changes between updates. You need an AI coding tool that supports skills.
+> L15: - **One front door, unlimited power** — The **BMad Agent (`bmad`)** is your Chief of Staff: ask it anything, let it
+> L34: You need an AI coding tool that supports skills (such as Claude Code, Codex, or Cursor), uv for BMad setup and Pyth
+> L45: `npx bmad-method` wraps the Skills CLI (`install`, `update`, `status`), lets you pick modules and coding tools once
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bmad-code-org/BMAD-METHOD 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 54366 --> 55994
-    line [54583, 54638, 54684, 54744, 54782, 54817, 54858, 54501, 55126, 55225, 55269, 55305, 55346, 55367, 55398, 55432, 55480, 55519, 55550, 55578, 55601, 55627, 55670, 55744, 55794, 55842, 55859]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 54363 --> 56028
+    line [54638, 54684, 54744, 54782, 54817, 54858, 54501, 55126, 55225, 55269, 55305, 55346, 55367, 55398, 55432, 55480, 55519, 55550, 55578, 55601, 55627, 55670, 55744, 55794, 55842, 55859, 55890]
 ```
 
-2026-10-27 54,583 → 2026-11-29 55,859（+1,276）
+2026-10-28 54,638 → 2026-11-30 55,890（+1,252）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `6c29fff57dda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ac8a7564eab5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # oxmumu3/dsh-project-companion
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/oxmumu3/dsh-project-companion) · [官网](https://github.com/oxmumu3/dsh-project-companion/releases/tag/v0.12.0-preview.3) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/oxmumu3/dsh-project-companion) · [官网](https://github.com/oxmumu3/dsh-project-companion/releases/tag/v0.12.0-preview.3) · 个人维护 · 中文 README
 
 **给个人用户的长在微信里的项目助理，跨会话记忆与跟进交办**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oxmumu3/dsh-project-companion 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-29"]
+    title "oxmumu3/dsh-project-companion 星数(近 4 点)"
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-29", "2026-11-30"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    line [3, 4, 6, 6]
 ```
 
-2026-11-11 3 → 2026-11-29 6（+3）
+2026-11-11 3 → 2026-11-30 6（+3）
 
 
 ---

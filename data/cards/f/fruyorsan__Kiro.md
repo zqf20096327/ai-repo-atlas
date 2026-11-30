@@ -46,13 +46,13 @@ Kiro 用带弹簧动画的灵动岛刘海和 Dock 替换 Windows 10/11 及 Linux
 
 ```mermaid
 xychart-beta
-    title "fruyorsan/Kiro 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    title "fruyorsan/Kiro 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-11-29 11（+1）
+2026-11-28 10 → 2026-11-30 11（+1）
 
 
 ---

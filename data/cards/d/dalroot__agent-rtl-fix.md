@@ -41,6 +41,18 @@
 > L23: **Agent RTL Fix** completely solves this using a lightweight, native BiDi wrapper architecture with zero token bloa
 > L55: |AI Coding Agent|Configuration Location|Rule File in this Repo|Setup Action|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dalroot/agent-rtl-fix 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2d13acef2531` · [字段定义](../../DATASET.md)*

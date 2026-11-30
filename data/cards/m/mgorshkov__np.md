@@ -1,6 +1,6 @@
 # mgorshkov/np
 
-⭐ 21 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mgorshkov/np) · [官网](https://mgorshkov.github.io/np) · 个人维护
+⭐ 22 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mgorshkov/np) · [官网](https://mgorshkov.github.io/np) · 个人维护
 
 **C++ 版 NumPy 风格 N 维数组库，支持 CUDA GPU 与 SIMD 加速**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mgorshkov/np 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 9 --> 22
-    line [10, 15, 20, 21, 21]
+    x-axis ["2026-10-28", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 9 --> 23
+    line [10, 15, 20, 21, 22]
 ```
 
-2026-10-27 10 → 2026-11-29 21（+11）
+2026-10-28 10 → 2026-11-30 22（+12）
 
 
 ---

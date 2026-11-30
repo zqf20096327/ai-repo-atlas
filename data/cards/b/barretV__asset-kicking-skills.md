@@ -1,6 +1,6 @@
 # barretV/asset-kicking-skills
 
-⭐ 3 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/barretV/asset-kicking-skills) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/barretV/asset-kicking-skills) · 个人维护
 
 **给编码 agent 用的本地游戏美术技能集：2D/像素/3D/音效生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "barretV/asset-kicking-skills 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-29 3（+0）
+2026-11-27 3 → 2026-11-30 3（+0）
 
 
 ---

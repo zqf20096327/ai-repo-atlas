@@ -1,6 +1,6 @@
 # RightNow-AI/AutoMegaKernel
 
-⭐ 167 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/RightNow-AI/AutoMegaKernel) · [官网](https://runinfra.ai/) · 组织维护
+⭐ 168 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/RightNow-AI/AutoMegaKernel) · [官网](https://runinfra.ai/) · 组织维护
 
 **把模型编译为单次启动 CUDA megakernel 并自动调优的 agent harness**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RightNow-AI/AutoMegaKernel 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 156 --> 168
-    line [157, 159, 157, 163, 166, 167, 167]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 156 --> 169
+    line [157, 159, 157, 163, 166, 167, 168]
 ```
 
-2026-10-27 157 → 2026-11-29 167（+10）
+2026-10-28 157 → 2026-11-30 168（+11）
 
 
 ---

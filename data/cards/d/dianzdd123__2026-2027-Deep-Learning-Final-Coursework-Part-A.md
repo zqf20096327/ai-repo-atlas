@@ -41,6 +41,18 @@
 > L6: Build and compare models for **ten-class shape classification** and **3D force estimation** from tactile images.
 > L13: 2. Download Tactile_DL_2027.zip (37.44 MB). The images are in this archive, not **Code → Download ZIP**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `905b2b255c87` · [字段定义](../../DATASET.md)*

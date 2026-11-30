@@ -1,6 +1,6 @@
 # IT-Shelter-Labs/research-first-builder
 
-⭐ 17 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/IT-Shelter-Labs/research-first-builder) · [官网](https://t.me/+ihTcvubt-_BhZTQ6) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/IT-Shelter-Labs/research-first-builder) · [官网](https://t.me/+ihTcvubt-_BhZTQ6) · 组织维护
 
 **让编码 agent 基于真实来源论证架构后再构建的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IT-Shelter-Labs/research-first-builder 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-27 17 → 2026-11-29 17（+0）
+2026-10-28 17 → 2026-11-30 18（+1）
 
 
 ---

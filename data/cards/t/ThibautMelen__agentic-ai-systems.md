@@ -1,6 +1,6 @@
 # ThibautMelen/agentic-ai-systems
 
-⭐ 333 · MIT · 推送 2026-07-11 · [GitHub](https://github.com/ThibautMelen/agentic-ai-systems) · 个人维护
+⭐ 333 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ThibautMelen/agentic-ai-systems) · 个人维护
 
 **以小鸡比喻讲解 AI agent 模式的教程仓库，模式可运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThibautMelen/agentic-ai-systems 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-29"]
+    title "ThibautMelen/agentic-ai-systems 星数(近 9 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-30"]
     y-axis "stars" 322 --> 334
-    line [324, 326, 323, 326, 328, 329, 330, 332, 333, 333]
+    line [326, 323, 326, 328, 329, 330, 332, 333, 333]
 ```
 
-2026-10-27 324 → 2026-11-29 333（+9）
+2026-10-28 326 → 2026-11-30 333（+7）
 
 
 ---

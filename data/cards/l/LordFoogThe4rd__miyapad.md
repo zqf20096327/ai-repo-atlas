@@ -1,6 +1,6 @@
 # LordFoogThe4rd/miyapad
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/LordFoogThe4rd/miyapad) · [官网](https://miyapad.yukarin.top/) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/LordFoogThe4rd/miyapad) · [官网](https://miyapad.yukarin.top/) · 个人维护
 
 **浏览器端 LLM 协作写作界面，支持多后端生成文本**
 
@@ -45,12 +45,12 @@ mikupad 的分支重构版：基于浏览器的语言模型交互界面，面向
 ```mermaid
 xychart-beta
     title "LordFoogThe4rd/miyapad 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-27 14 → 2026-11-29 14（+0）
+2026-10-28 14 → 2026-11-30 15（+1）
 
 
 ---

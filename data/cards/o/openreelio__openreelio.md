@@ -1,6 +1,6 @@
 # openreelio/openreelio
 
-⭐ 94 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/openreelio/openreelio) · [官网](https://openreelio.com) · 组织维护
+⭐ 95 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/openreelio/openreelio) · [官网](https://openreelio.com) · 组织维护
 
 **面向内容创作者的 AI 桌面视频剪辑器，支持自然语言剪辑指令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openreelio/openreelio 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-29"]
-    y-axis "stars" 86 --> 95
-    line [88, 90, 91, 87, 92, 93, 94, 94]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-30"]
+    y-axis "stars" 86 --> 96
+    line [88, 90, 91, 87, 92, 93, 94, 95]
 ```
 
-2026-10-27 88 → 2026-11-29 94（+6）
+2026-10-28 88 → 2026-11-30 95（+7）
 
 
 ---

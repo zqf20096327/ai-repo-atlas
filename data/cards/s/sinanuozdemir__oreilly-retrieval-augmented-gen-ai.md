@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-retrieval-augmented-gen-ai
 
-⭐ 170 · Jupyter Notebook · 推送 2026-02-17 · [GitHub](https://github.com/sinanuozdemir/oreilly-retrieval-augmented-gen-ai) · [官网](https://learning.oreilly.com/live-events/retrieval-augmented-generation-rag-and-agents-using-llms/0642572007797) · 个人维护
+⭐ 169 · Jupyter Notebook · 推送 2026-02-17 · [GitHub](https://github.com/sinanuozdemir/oreilly-retrieval-augmented-gen-ai) · [官网](https://learning.oreilly.com/live-events/retrieval-augmented-generation-rag-and-agents-using-llms/0642572007797) · 个人维护
 
 **RAG 与 Agent 的教学代码仓库（O'Reilly 视频配套）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sinanuozdemir/oreilly-retrieval-augmented-gen-ai 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    title "sinanuozdemir/oreilly-retrieval-augmented-gen-ai 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-29", "2026-11-30"]
     y-axis "stars" 167 --> 171
-    line [168, 169, 170]
+    line [168, 169, 170, 169]
 ```
 
-2026-10-27 168 → 2026-11-29 170（+2）
+2026-10-28 168 → 2026-11-30 169（+1）
 
 
 ---

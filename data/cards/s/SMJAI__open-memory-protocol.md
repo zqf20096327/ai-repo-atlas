@@ -1,6 +1,6 @@
 # SMJAI/open-memory-protocol
 
-⭐ 87 · TypeScript · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/SMJAI/open-memory-protocol) · 个人维护
+⭐ 88 · TypeScript · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/SMJAI/open-memory-protocol) · 个人维护
 
 **跨工具共享 AI 记忆的开放协议与参考服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SMJAI/open-memory-protocol 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 87]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 88]
 ```
 
-2026-10-27 86 → 2026-11-29 87（+1）
+2026-10-28 86 → 2026-11-30 88（+2）
 
 
 ---

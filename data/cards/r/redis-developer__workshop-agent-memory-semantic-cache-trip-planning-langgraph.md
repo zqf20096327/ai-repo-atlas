@@ -40,6 +40,18 @@ Redis 官方的动手教程仓库：围绕一个行程规划 Agent，通过 7 �
 > L9: You will give a trip-planning agent two kinds of memory: what was said in this conversation, and what it should reme
 > L134: You spend your time on the memory code. The rest of the app is already written. The app you start with has no memo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "redis-developer/workshop-agent-memory-semantic-cache-trip-planning-langgraph 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `11b553873567` · [字段定义](../../DATASET.md)*

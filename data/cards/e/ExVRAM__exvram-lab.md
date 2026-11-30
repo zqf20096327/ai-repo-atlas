@@ -1,6 +1,6 @@
 # ExVRAM/exvram-lab
 
-⭐ 34 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/ExVRAM/exvram-lab) · [官网](https://exvram.pro) · 组织维护
+⭐ 35 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/ExVRAM/exvram-lab) · [官网](https://exvram.pro) · 组织维护
 
 **在 8GB 消费级 GPU 上运行 ~27B 大模型的研究实验框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ExVRAM/exvram-lab 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
     y-axis "stars" 33 --> 36
-    line [35, 34, 34]
+    line [35, 34, 35]
 ```
 
-2026-10-27 35 → 2026-11-29 34（-1）
+2026-10-28 35 → 2026-11-30 35（+0）
 
 
 ---

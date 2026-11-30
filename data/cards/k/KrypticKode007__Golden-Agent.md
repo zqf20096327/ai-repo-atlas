@@ -39,6 +39,18 @@ README 标题页仅提供三行信息：定位为轻量级自主多智能体 DAG
 
 > L2: Lightweight Autonomous Multi-Agent DAG Orchestrator, Polyglot AST RAG Engine & Self-Healing Runtime.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KrypticKode007/Golden-Agent 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `705531da4bfc` · [字段定义](../../DATASET.md)*

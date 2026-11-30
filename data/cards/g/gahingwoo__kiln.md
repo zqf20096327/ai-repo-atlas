@@ -1,6 +1,6 @@
 # gahingwoo/kiln
 
-⭐ 12 · Shell · GPL-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/gahingwoo/kiln) · [官网](https://docs.radxa.com/en/rock4/rock4d/application-dev/npu/kiln) · 个人维护 · 中文 README
+⭐ 13 · Shell · GPL-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/gahingwoo/kiln) · [官网](https://docs.radxa.com/en/rock4/rock4d/application-dev/npu/kiln) · 个人维护 · 中文 README
 
 **在 RK3576 NPU 主线内核上运行本地 LLM 与视觉推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gahingwoo/kiln 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-26", "2026-11-30"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-26 12 → 2026-11-29 12（+0）
+2026-11-26 12 → 2026-11-30 13（+1）
 
 
 ---

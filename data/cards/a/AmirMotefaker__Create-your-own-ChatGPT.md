@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AmirMotefaker/Create-your-own-ChatGPT 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-29"]
+    title "AmirMotefaker/Create-your-own-ChatGPT 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-30"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 22, 22]
+    line [23, 22, 22]
 ```
 
-2026-10-27 22 → 2026-11-29 22（+0）
+2026-10-28 23 → 2026-11-30 22（-1）
 
 
 ---

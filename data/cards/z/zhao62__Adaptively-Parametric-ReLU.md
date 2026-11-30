@@ -41,6 +41,18 @@ IEEE TIE 2021 论文的官方实现仓库：APReLU 是一种动态激活函数�
 > L22: * `ResNet_APReLU_Keras_Cifar10.py`: TensorFlow / Keras implementation of ResNet-APReLU applied to image classificat
 > L31: In deep learning-based **Prognostics and Health Management (PHM)**, vibration signals collected under the same heal
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhao62/Adaptively-Parametric-ReLU 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-11-29 16 → 2026-11-30 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5c23cbb125fa` · [字段定义](../../DATASET.md)*

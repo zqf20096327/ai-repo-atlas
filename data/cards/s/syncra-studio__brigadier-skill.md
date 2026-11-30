@@ -1,6 +1,6 @@
 # syncra-studio/brigadier-skill
 
-⭐ 3 · Shell · MIT · 推送 2026-11-27 · [GitHub](https://github.com/syncra-studio/brigadier-skill) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Claude Code 排班多 worker 夜间自动干活的编排技能**
 
@@ -11,7 +11,7 @@ Brigadier 是一个 Claude Code skill：用户给定目标后，它在 cmux/tmux
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dcc123456/browser-copilot
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
 
 **Chrome 侧栏 AI 助手：读取当前页面并代你点击、填表、执行流程**
 
@@ -47,12 +47,12 @@ Chrome（Manifest V3）侧边栏扩展，接入任意 OpenAI 兼容端点（Deep
 ```mermaid
 xychart-beta
     title "dcc123456/browser-copilot 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 35 --> 54
     line [37, 36, 45, 47, 48, 49, 51, 52, 51, 53, 53]
 ```
 
-2026-10-27 37 → 2026-11-29 53（+16）
+2026-10-28 37 → 2026-11-30 53（+16）
 
 
 ---

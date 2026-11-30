@@ -41,6 +41,18 @@
 > L51: Each headline is scored rather than keyword-matched:
 > L62: An item is announced at a score of **3 or higher**, or **2 or higher** for versioned announcements. The classifier 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amiriguesss/new-ai-checker 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-11-29 13 → 2026-11-30 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7e7de5f04500` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # MaloneTalk/DataAgent
 
-⭐ 80 · Java · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 个人维护 · 中文 README
+⭐ 80 · Java · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 个人维护 · 中文 README
 
 **面向业务人员的自然语言数据分析智能体（Text-to-SQL）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaloneTalk/DataAgent 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-28", "2026-11-30"]
     y-axis "stars" 76 --> 81
     line [77, 78, 79, 80, 80]
 ```
 
-2026-11-08 77 → 2026-11-29 80（+3）
+2026-11-08 77 → 2026-11-30 80（+3）
 
 
 ---

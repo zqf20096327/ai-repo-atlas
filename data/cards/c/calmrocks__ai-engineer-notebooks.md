@@ -1,10 +1,10 @@
 # calmrocks/ai-engineer-notebooks
 
-⭐ 763 · Jupyter Notebook · MIT · 推送 2026-11-07 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/) · 个人维护
+⭐ 764 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/) · 个人维护
 
-**面向 AI 工程师的免框架 Colab 实战教程笔记本集**
+**AI 工程师/FDE 技能的免框架 Colab 实操教程集**
 
-一组可在 Colab 直接运行的 Jupyter 笔记本，按学习顺序覆盖模型 API、结构化输出、工具调用、RAG、评测、Agent（含 MCP 与 Skills）、LoRA 微调、提示注入安全、LLMOps 与推理服务设计，共 12 个章节加 4 个案例研究与毕业项目。全程使用原始 API 而非框架编写代码，默认运行在免费 Groq API 上，OpenAI 兼容格式可迁移；GPU 相关主题（LoRA、自托管服务）以概念讲解为主并附可选 Colab GPU 附录。面向转型 AI 工程师/FDE 的后端或全栈工程师，每个笔记本自带依赖安装、Colab secrets 读密钥并以练习收尾。
+面向转型 AI Engineer/FDE 角色的后端与全栈工程师的可运行 Colab notebook 教程：从模型 API、结构化输出、工具调用、RAG、评测（LLM-as-judge、回归评测）、agent 循环与护栏、LoRA 微调、提示注入安全、LLMOps 到推理服务，全部用原始 API 而非框架实现。默认运行在免费 Groq API 上；GPU 相关主题（LoRA、自托管服务）采用概念讲解加可选 Colab-GPU 附录的模式，每个 notebook 自包含并附练习。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 免框架教学：agent loop、RAG、评测均用原始 API 编写
-- 全程基于免费 Groq API，OpenAI 兼容格式可迁移
-- 以评测为主线（golden sets、LLM as judge、回归评测）
-- 4 个端到端案例研究与 1 个求职毕业项目
+- 免框架实现：agent 循环、RAG、评测均用原始 API 调用编写
+- 评测贯穿全程（golden sets、LLM as judge、回归评测作为 CI）
+- 免费 Groq API 端到端运行，无需信用卡
+- 四个端到端案例研究：客服助手调试、pipeline-vs-agent 成本对比、红队基准、deepfake 合规测试
 
 ## 适用场景
 
-- 系统学习应用层 LLM 工程技能（RAG、Agent、评测）
-- 准备 AI Engineer / FDE 岗位面试
-- 免费 API 环境下动手练写 agent loop 与 RAG
-- 为简历构建带评测报告的部署项目
+- 后端工程师转型 AI Engineer/FDE 岗位前系统学习应用层 LLM 技能
+- 在接触 LangChain 等框架之前先理解底层 API 模式
+- 准备 AI 工程岗位面试中的系统设计与评测问题
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: Runnable Colab notebooks for the **AI Engineer / Forward Deployed Engineer (FDE)**
-> L17: - **Framework-free, on purpose.** You write the agent loop, RAG, and evals from
 > L49: Work top to bottom. Each notebook is self-contained (installs its own
+> L167: - **Raw model APIs, no frameworks.** Patterns are durable; wrappers churn.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "calmrocks/ai-engineer-notebooks 星数(近 25 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 704 --> 768
-    line [712, 714, 716, 718, 720, 721, 709, 741, 743, 745, 746, 747, 748, 749, 750, 751, 754, 755, 756, 757, 758, 759, 761, 763, 763]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    y-axis "stars" 704 --> 769
+    line [712, 714, 716, 718, 720, 721, 709, 741, 743, 745, 746, 747, 748, 749, 750, 751, 754, 755, 756, 757, 758, 759, 761, 763, 764]
 ```
 
-2026-10-27 712 → 2026-11-29 763（+51）
+2026-10-28 712 → 2026-11-30 764（+52）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9418ccde8391` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ed85a582bdbd` · [字段定义](../../DATASET.md)*

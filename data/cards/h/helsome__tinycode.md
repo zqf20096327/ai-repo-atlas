@@ -1,6 +1,6 @@
 # helsome/tinycode
 
-⭐ 13 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/helsome/tinycode) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/helsome/tinycode) · 个人维护
 
 **约6千行的可通读 Coding Agent 教学框架，基于 Pi 运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "helsome/tinycode 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-27 11 → 2026-11-29 13（+2）
+2026-10-28 11 → 2026-11-30 14（+3）
 
 
 ---

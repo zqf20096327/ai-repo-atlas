@@ -1,6 +1,6 @@
 # JeiKeiLim/tenet
 
-⭐ 93 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/JeiKeiLim/tenet) · 个人维护
+⭐ 95 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/JeiKeiLim/tenet) · 个人维护
 
 **面向长时自主开发周期的 AI 编码 agent 编排框架**
 
@@ -46,12 +46,12 @@ Tenet 是一个运行在 Claude Code、OpenCode、Codex 等编码 agent 之上�
 ```mermaid
 xychart-beta
     title "JeiKeiLim/tenet 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-11", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-11", "2026-11-20", "2026-11-30"]
     y-axis "stars" 92 --> 96
-    line [94, 93, 94, 95, 93, 93]
+    line [94, 93, 94, 95, 93, 95]
 ```
 
-2026-10-27 94 → 2026-11-29 93（-1）
+2026-10-28 94 → 2026-11-30 95（+1）
 
 
 ---

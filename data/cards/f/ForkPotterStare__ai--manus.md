@@ -1,6 +1,6 @@
 # ForkPotterStare/ai--manus
 
-⭐ 118 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/ForkPotterStare/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/ForkPotterStare/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：代跑代码与操作浏览器**
 
@@ -45,12 +45,12 @@ README 描述的 Manus 是一个自主 AI Agent，用户以自然语言下达指
 ```mermaid
 xychart-beta
     title "ForkPotterStare/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 45 --> 203
-    line [58, 190, 118, 118]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 11 --> 206
+    line [58, 190, 118, 27]
 ```
 
-2026-11-13 58 → 2026-11-29 118（+60）
+2026-11-13 58 → 2026-11-30 27（-31）
 
 
 ---

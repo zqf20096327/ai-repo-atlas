@@ -1,6 +1,6 @@
 # google-deepmind/robotics-antigravity-plugin
 
-⭐ 423 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
+⭐ 441 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin) · [官网](https://deepmind.google/models/gemini-robotics/) · 组织维护
 
 **Google Antigravity 机器人插件：让 agent 编写控制并在仿真与真机上运行**
 
@@ -45,13 +45,13 @@ Google DeepMind 维护的 Google Antigravity 机器人技能插件：agent 可�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/robotics-antigravity-plugin 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 0 --> 463
-    line [18, 65, 131, 170, 194, 215, 244, 287, 380, 416, 423]
+    title "google-deepmind/robotics-antigravity-plugin 星数(近 12 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 0 --> 483
+    line [18, 65, 131, 170, 194, 215, 244, 287, 380, 416, 423, 441]
 ```
 
-2026-11-18 18 → 2026-11-29 423（+405）
+2026-11-18 18 → 2026-11-30 441（+423）
 
 
 ---

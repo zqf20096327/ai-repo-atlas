@@ -1,6 +1,6 @@
 # Sightsaintconverter/GitHub-Copilot-app
 
-⭐ 86 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Sightsaintconverter/GitHub-Copilot-app) · 组织维护
+⭐ 35 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Sightsaintconverter/GitHub-Copilot-app) · 组织维护
 
 **管理 GitHub 软件工作的 agent 桌面客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sightsaintconverter/GitHub-Copilot-app 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 85 --> 106
-    line [105, 87, 86, 86]
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 28 --> 112
+    line [105, 87, 86, 35]
 ```
 
-2026-11-14 105 → 2026-11-29 86（-19）
+2026-11-14 105 → 2026-11-30 35（-70）
 
 
 ---

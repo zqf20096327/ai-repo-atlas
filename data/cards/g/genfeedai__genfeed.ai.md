@@ -1,6 +1,6 @@
 # genfeedai/genfeed.ai
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/genfeedai/genfeed.ai) · [官网](https://genfeed.ai/self-hosted) · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/genfeedai/genfeed.ai) · [官网](https://genfeed.ai/self-hosted) · 组织维护
 
 **自托管内容代理：生成视频/图像/帖文并审核发布**
 
@@ -40,6 +40,18 @@
 > L5: Create on-brand videos, images and posts, then review and publish to your
 > L124: The standard MCP preset is approval-first: an agent can generate, draft, and schedule, but
 > L146: - Generate images, video, text, voice, and audio with local or bring-your-own-key
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "genfeedai/genfeed.ai 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-29 10 → 2026-11-30 10（+0）
 
 
 ---

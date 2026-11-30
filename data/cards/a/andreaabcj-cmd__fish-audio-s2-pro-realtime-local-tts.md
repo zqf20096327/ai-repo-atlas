@@ -1,6 +1,6 @@
 # andreaabcj-cmd/fish-audio-s2-pro-realtime-local-tts
 
-⭐ 3 · HTML · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/andreaabcj-cmd/fish-audio-s2-pro-realtime-local-tts) · [官网](https://andreaabcj-cmd.github.io/fish-audio-s2-pro-realtime-local-tts/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **16 GB 消费级 GPU 上实时本地运行 Fish S2 Pro TTS 的实测笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

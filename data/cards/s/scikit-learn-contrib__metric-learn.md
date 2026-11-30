@@ -44,12 +44,12 @@ scikit-learn-contrib 下的 Python 库，提供 LMNN、ITML、NCA、LFDA 等十�
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/metric-learn 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
     y-axis "stars" 1428 --> 1431
     line [1430, 1429, 1429]
 ```
 
-2026-10-27 1,430 → 2026-11-29 1,429（-1）
+2026-10-28 1,430 → 2026-11-30 1,429（-1）
 
 
 ---

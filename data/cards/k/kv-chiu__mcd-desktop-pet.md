@@ -1,6 +1,6 @@
 # kv-chiu/mcd-desktop-pet
 
-⭐ 52 · Go · MIT · 推送 2026-10-24 · [GitHub](https://github.com/kv-chiu/mcd-desktop-pet) · [官网](https://www.bilibili.com/video/BV1DuJR6WE17) · 个人维护 · 中文 README
+⭐ 51 · Go · MIT · 推送 2026-10-24 · [GitHub](https://github.com/kv-chiu/mcd-desktop-pet) · [官网](https://www.bilibili.com/video/BV1DuJR6WE17) · 个人维护 · 中文 README
 
 **麦当劳 MCP 桌面宠物「薯条小宝」：领券、营养查询与午休提醒**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kv-chiu/mcd-desktop-pet 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-29"]
-    y-axis "stars" 43 --> 153
-    line [144, 73, 91, 56, 52, 52]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-30"]
+    y-axis "stars" 42 --> 153
+    line [144, 73, 91, 56, 52, 51]
 ```
 
-2026-10-27 144 → 2026-11-29 52（-92）
+2026-10-28 144 → 2026-11-30 51（-93）
 
 
 ---

@@ -1,6 +1,6 @@
 # ajwadpxgamer-dotcom/cs-aim-forge
 
-⭐ 57 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/ajwadpxgamer-dotcom/cs-aim-forge) · 个人维护
+⭐ 57 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/ajwadpxgamer-dotcom/cs-aim-forge) · 个人维护
 
 **浏览器端瞄准与反应训练套件，面向 FPS 玩家与研究者**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ajwadpxgamer-dotcom/cs-aim-forge 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    title "ajwadpxgamer-dotcom/cs-aim-forge 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
     y-axis "stars" 55 --> 58
-    line [56, 57]
+    line [56, 57, 57]
 ```
 
-2026-10-27 56 → 2026-11-29 57（+1）
+2026-10-28 56 → 2026-11-30 57（+1）
 
 
 ---

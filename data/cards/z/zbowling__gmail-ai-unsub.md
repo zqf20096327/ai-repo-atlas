@@ -1,6 +1,6 @@
 # zbowling/gmail-ai-unsub
 
-⭐ 13 · Python · MIT · 推送 2025-12-03 · [GitHub](https://github.com/zbowling/gmail-ai-unsub) · [官网](https://zacbowling.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 LLM 识别并自动退订 Gmail 营销邮件的 CLI 工具**
 
@@ -11,7 +11,7 @@ Python 3.12+ 的命令行工具：通过 Gmail API（用户自建 OAuth 应用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

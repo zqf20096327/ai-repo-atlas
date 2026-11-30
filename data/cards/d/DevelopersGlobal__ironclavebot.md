@@ -46,12 +46,12 @@ Go 编写的自托管 AI Agent 工作区：将 Agent 的终端与文件系统操
 ```mermaid
 xychart-beta
     title "DevelopersGlobal/ironclavebot 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-10-27 5 → 2026-11-29 5（+0）
+2026-10-28 5 → 2026-11-30 5（+0）
 
 
 ---

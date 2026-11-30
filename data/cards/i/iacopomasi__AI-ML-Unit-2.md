@@ -45,12 +45,12 @@ Sapienza 大学计算机系 Applied Computer Science and Artificial Intelligence
 ```mermaid
 xychart-beta
     title "iacopomasi/AI-ML-Unit-2 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-10-27 50 → 2026-11-29 50（+0）
+2026-10-28 50 → 2026-11-30 50（+0）
 
 
 ---

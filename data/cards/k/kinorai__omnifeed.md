@@ -1,6 +1,6 @@
 # kinorai/omnifeed
 
-⭐ 12 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kinorai/omnifeed) · [官网](https://kinorai.github.io/omnifeed/) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kinorai/omnifeed) · [官网](https://kinorai.github.io/omnifeed/) · 个人维护
 
 **自托管 web 搜索+抓取 MCP 服务，含专用 Reddit 引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kinorai/omnifeed 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29"]
+    title "kinorai/omnifeed 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 10, 11, 12, 12]
+    line [11, 10, 11, 12, 12]
 ```
 
-2026-10-27 10 → 2026-11-29 12（+2）
+2026-10-28 11 → 2026-11-30 12（+1）
 
 
 ---

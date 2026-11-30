@@ -1,6 +1,6 @@
 # mantou132/AgentDeck
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
 
 **在手机上远程控制与审批电脑端编码 Agent 的应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mantou132/AgentDeck 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-29"]
+    x-axis ["2026-11-27", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-11-29 10（+0）
+2026-11-27 10 → 2026-11-30 10（+0）
 
 
 ---

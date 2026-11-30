@@ -1,6 +1,6 @@
 # KristianMSchmidt/semantic-art-search
 
-⭐ 23 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/KristianMSchmidt/semantic-art-search) · [官网](https://semantic-art-search.com/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/KristianMSchmidt/semantic-art-search) · [官网](https://semantic-art-search.com/) · 个人维护
 
 **面向公众的语义艺术品搜索引擎，支持自然语言与图像语义检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KristianMSchmidt/semantic-art-search 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-27 23 → 2026-11-29 23（+0）
+2026-10-28 23 → 2026-11-30 23（+0）
 
 
 ---

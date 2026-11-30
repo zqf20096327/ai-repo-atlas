@@ -40,6 +40,18 @@ hero-quant 是面向量化研究者的 Agent 服务：输入一句自然语言�
 > L16: hero-quant 是一个单机可部署的量化投研 Agent。输入一句自然语言，例如「600519.SH 近一月等权回测」，系统会自动获取行情、做时点（PIT）校验、执行回测，并产出 `positions.csv` / `fill
 > L30: |投研闭环|一句话完成「取行情 → PIT 校验 → 回测 → 产出报告 + 证据账本」|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Romzhou/hero_quant 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-11-29 20 → 2026-11-30 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `32f9f8fab5c5` · [字段定义](../../DATASET.md)*

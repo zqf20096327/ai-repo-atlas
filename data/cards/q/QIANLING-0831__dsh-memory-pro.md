@@ -1,6 +1,6 @@
 # QIANLING-0831/dsh-memory-pro
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/QIANLING-0831/dsh-memory-pro) · [官网](https://github.com/QIANLING-0831/dsh-memory-plus) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/QIANLING-0831/dsh-memory-pro) · [官网](https://github.com/QIANLING-0831/dsh-memory-plus) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的社区记忆插件集：跨会话找回旧讨论与中文检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QIANLING-0831/dsh-memory-pro 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-25", "2026-11-29"]
+    x-axis ["2026-11-14", "2026-11-25", "2026-11-30"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    line [19, 20, 19]
 ```
 
-2026-11-14 19 → 2026-11-29 20（+1）
+2026-11-14 19 → 2026-11-30 19（+0）
 
 
 ---

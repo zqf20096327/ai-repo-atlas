@@ -1,6 +1,6 @@
 # fxai666/fxai-toolkit
 
-⭐ 48 · Python · 推送 2026-11-27 · [GitHub](https://github.com/fxai666/fxai-toolkit) · [官网](http://www.fxai.site) · 个人维护 · 中文 README
+⭐ 48 · Python · 推送 2026-11-29 · [GitHub](https://github.com/fxai666/fxai-toolkit) · [官网](http://www.fxai.site) · 个人维护 · 中文 README
 
 **面向低配设备的 ComfyUI AI 长视频全流程节点包**
 
@@ -46,12 +46,12 @@ ComfyUI 生态的自研节点合集，核心通过长视频分段拆解、循环
 ```mermaid
 xychart-beta
     title "fxai666/fxai-toolkit 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-26", "2026-11-30"]
     y-axis "stars" 43 --> 49
     line [45, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-10-27 45 → 2026-11-29 48（+3）
+2026-10-28 45 → 2026-11-30 48（+3）
 
 
 ---

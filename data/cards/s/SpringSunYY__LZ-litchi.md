@@ -1,6 +1,6 @@
 # SpringSunYY/LZ-litchi
 
-⭐ 206 · Java · MIT · 推送 2026-10-25 · [GitHub](https://github.com/SpringSunYY/LZ-litchi) · [官网](https://www.litchi.work) · 个人维护 · 中文 README
+⭐ 205 · Java · MIT · 推送 2026-10-25 · [GitHub](https://github.com/SpringSunYY/LZ-litchi) · [官网](https://www.litchi.work) · 个人维护 · 中文 README
 
 **基于 JDK21+SpringBoot3+Vue3 的企业级快速开发平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SpringSunYY/LZ-litchi 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-27", "2026-11-30"]
     y-axis "stars" 194 --> 207
-    line [204, 205, 195, 203, 204, 205, 206, 206]
+    line [204, 205, 195, 203, 204, 205, 206, 205]
 ```
 
-2026-10-27 204 → 2026-11-29 206（+2）
+2026-10-28 204 → 2026-11-30 205（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bennybuoy/hermes-herald
 
-⭐ 16 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/bennybuoy/hermes-herald) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/bennybuoy/hermes-herald) · 个人维护
 
 **Hermes Agent 的多智能体派发与模型路由插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bennybuoy/hermes-herald 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-29"]
+    title "bennybuoy/hermes-herald 星数(近 4 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 14, 16, 16]
+    line [15, 14, 16, 16]
 ```
 
-2026-10-27 14 → 2026-11-29 16（+2）
+2026-10-28 15 → 2026-11-30 16（+1）
 
 
 ---

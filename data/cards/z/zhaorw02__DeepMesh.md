@@ -1,6 +1,6 @@
 # zhaorw02/DeepMesh
 
-⭐ 739 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/zhaorw02/DeepMesh) · [官网](https://zhaorw02.github.io/DeepMesh/) · 组织维护
+⭐ 740 · Python · Apache-2.0 · 推送 2025-12-17 · [GitHub](https://github.com/zhaorw02/DeepMesh) · [官网](https://zhaorw02.github.io/DeepMesh/) · 组织维护
 
 **点云条件下的自回归网格生成模型（ICCV 2025）**
 
@@ -45,12 +45,12 @@ ICCV 2025 论文 DeepMesh 的官方代码：基于自回归 transformer 与强�
 ```mermaid
 xychart-beta
     title "zhaorw02/DeepMesh 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 734 --> 740
-    line [735, 736, 735, 738, 737, 739, 739]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 734 --> 741
+    line [735, 736, 735, 738, 737, 739, 740]
 ```
 
-2026-10-27 735 → 2026-11-29 739（+4）
+2026-10-28 735 → 2026-11-30 740（+5）
 
 
 ---

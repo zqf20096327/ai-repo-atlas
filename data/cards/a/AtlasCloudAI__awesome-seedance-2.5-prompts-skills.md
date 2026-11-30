@@ -1,10 +1,10 @@
 # AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 
-⭐ 277 · TypeScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护 · 中文 README
+⭐ 277 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**Seedance 视频提示词库 + 可安装 Agent Skill 生成视频**
+**Seedance 2.5 视频提示词库与可安装的 Agent Skill**
 
-由 Atlas Cloud 维护的仓库，包含两部分：一是 150 条按 33 个类别组织的 Seedance 视频提示词策展库，每条保留来源、作者与预览视频（50 个）；二是可安装的 Agent Skill，按 7 段结构改进提示词、在需要时用 Seedream 5.0 Pro 生成并审查分镜，通过 Atlas Cloud 通道提交视频生成并轮询任务。可执行视频默认使用 Seedance 2.0，仅在所选提供商实际暴露 Seedance 2.5 时切换；另提供模型无关的 Universal Video Prompt Skill 用于跨模型工作。
+包含两部分：一是收录 150 条 Seedance 视频生成提示词的策展清单，按 33 个类别组织，附 50 个真实预览视频与来源标注（类别、作者、平台）；二是可安装的 Seedance 2.5 Agent Skill，通过 npx 安装后可优化提示词、按需用 Seedream 5.0 Pro 生成分镜并自动审查、经 Atlas Cloud 通道提交视频生成任务并轮询结果。Skill 分为工作流层与执行适配层，模型默认执行 Seedance 2.0，仅在所选服务商暴露 Seedance 2.5 时切换。限制：Seedance 2.5 尚未发布，能力属官方公告而非普遍 API 参数。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 150 条提示词、33 类别、50 个真实预览视频，含来源与作者溯源
-- 可安装 Agent Skill：改进提示词、生成并自动审查分镜、提交并轮询视频生成任务
-- Universal Video Prompt Skill：模型无关的提示词规范，跨模型降级并报告每次降级
-- 14 种语言 README 与中文工作流参考文档
+- 150 条提示词按 33 类组织，附 50 个预览视频与来源溯源记录
+- npx 可安装的 Agent Skill：提示词优化、分镜规划与自动审查、视频生成执行
+- Universal Video Prompt Skill 支持一套提示词规格跨视频模型编译
+- 工作流层与执行适配层分离，异步任务按同一 prediction ID 每 2 秒轮询
 
 ## 适用场景
 
-- 查找可复用的 Seedance 视频生成提示词并直接复制
-- 把创意简报改写为生产可用的视频提示词并生成分镜
-- 同一简报在多个视频模型之间切换或对比时保持提示词可移植
+- 查找和复用带真实预览的 Seedance 视频提示词
+- 让 Agent Skill 把创意简报改写为生产级视频提示词
+- 需要多镜头规划时自动生成分镜并审查质量
+- 在多个视频生成模型间保持同一份简报可迁移
 
 ## 场景标签
 
-`视频生成` `精选清单` · 领域:内容生成
+`视频生成` `精选清单` `提示工程` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
 > L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
-> L51: npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill seedance-2-5-skill
+> L58: - **Improve prompts:** turn an idea, an existing prompt, or reference assets into a clearer production-ready Seedan
+> L138: |Total Prompts|**150**|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/awesome-seedance-2.5-prompts-skills 星数(近 20 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30"]
     y-axis "stars" 244 --> 280
     line [248, 249, 250, 252, 254, 247, 262, 264, 266, 267, 268, 269, 271, 272, 273, 274, 275, 276, 277, 277]
 ```
 
-2026-10-27 248 → 2026-11-29 277（+29）
+2026-10-28 248 → 2026-11-30 277（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `02358ee89af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `4a363a036262` · [字段定义](../../DATASET.md)*

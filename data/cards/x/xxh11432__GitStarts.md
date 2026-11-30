@@ -1,6 +1,6 @@
 # xxh11432/GitStarts
 
-⭐ 3 · Python · 推送 2026-11-15 · [GitHub](https://github.com/xxh11432/GitStarts) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-11-29 · [GitHub](https://github.com/xxh11432/GitStarts) · 个人维护 · 中文 README
 
 **用自然语言匹配与对比 GitHub 开源项目的选型平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xxh11432/GitStarts 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-11-29"]
+    x-axis ["2026-10-29", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-29 3 → 2026-11-29 3（+0）
+2026-10-29 3 → 2026-11-30 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # YinkaiYu/chat-in-dsh
 
-⭐ 49 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YinkaiYu/chat-in-dsh) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/YinkaiYu/chat-in-dsh) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 里复刻 DeepSeek 网页版聊天的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YinkaiYu/chat-in-dsh 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 29 --> 50
-    line [30, 33, 37, 42, 44, 46, 48, 49]
+    title "YinkaiYu/chat-in-dsh 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 28 --> 52
+    line [30, 33, 37, 42, 44, 46, 48, 49, 50]
 ```
 
-2026-11-20 30 → 2026-11-29 49（+19）
+2026-11-20 30 → 2026-11-30 50（+20）
 
 
 ---

@@ -1,6 +1,6 @@
 # LichAmnesia/openseek
 
-⭐ 208 · TypeScript · MIT · 推送 2026-08-04 · [GitHub](https://github.com/LichAmnesia/openseek) · [官网](https://openseek.dev/) · 个人维护 · 中文 README
+⭐ 209 · TypeScript · MIT · 推送 2026-08-04 · [GitHub](https://github.com/LichAmnesia/openseek) · [官网](https://openseek.dev/) · 个人维护 · 中文 README
 
 **开源 TUI 编程 agent：多提供商路由、MCP/LSP、三种自治模式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LichAmnesia/openseek 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
     y-axis "stars" 207 --> 210
-    line [209, 208, 208]
+    line [209, 208, 209]
 ```
 
-2026-10-27 209 → 2026-11-29 208（-1）
+2026-10-28 209 → 2026-11-30 209（+0）
 
 
 ---

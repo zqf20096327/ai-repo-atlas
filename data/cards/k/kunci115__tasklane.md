@@ -41,6 +41,18 @@
 > L26: It is the orchestration layer around an agent, not another agent: a durable job queue, deterministic risk rules, ap
 > L119: |Agent engine|Claude through the Claude Code CLI (API key or subscription token), or **any command-line coding age
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kunci115/tasklane 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-29 3 → 2026-11-30 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `307e8c2bceeb` · [字段定义](../../DATASET.md)*

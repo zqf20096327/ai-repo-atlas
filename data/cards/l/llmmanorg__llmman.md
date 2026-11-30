@@ -1,10 +1,10 @@
 # llmmanorg/llmman
 
-⭐ 608 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 组织维护
+⭐ 609 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 个人维护
 
-**把任意 agent 指向任意模型：模型以 OCI 镜像存储与分发**
+**一条命令让任意 agent 跑在本地或托管模型上，模型以 OCI 镜像存储**
 
-用 Rust 编写的 CLI/守护进程工具：将模型打包为标准 OCI 工件存入任意容器镜像仓库，一条命令拉起本地推理服务（默认上游 llama.cpp，也支持 vllm/sglang/mlx-lm）并在其上启动 Claude Code、Codex、OpenCode 等 agent；提供 Ollama/OpenAI/Anthropic 兼容端点、跨仓库一键 transfer、cosign 格式签名校验、多机 serve 聚合、Kubernetes CSI 挂载、桌面应用与 Web UI。支持 hosted provider 与本地模型混用。源码构建需 Go 与 Rust。
+以 CLI/守护进程形式提供的模型运行与分发工具：把模型打包为标准 OCI 镜像存入任意容器镜像仓库（Docker Hub/GHCR/quay/Harbor/自托管），从 Hugging Face 等源直接 transfer 到自有 registry，支持 cosign 签名与 pull 时校验。启动本地推理（llama.cpp/vllm/sglang/mlx-lm）后以一个端点同时提供 Ollama/OpenAI/Anthropic 兼容 API，供 Claude Code、Codex 等客户端指向本地或托管模型。多个 serve 守护进程可组成聚合池。Linux/macOS/Windows/Android 提供 CLI、桌面托盘应用与容器镜像。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 模型以 OCI Image Layout 存储，可 push 到 Docker Hub/GHCR/quay/Harbor/自建仓库
-- 一条命令拉起本地推理服务并启动 agent（llmman launch claude --model ...）
-- 提供 Ollama、OpenAI、Anthropic 三种兼容 API 端点
-- cosign 签名与 pull 时信任策略；llmman-csi 将模型以只读卷挂进 Pod
+- 模型以标准 OCI 镜像存储，可在任意容器 registry 间 transfer 与签名验证
+- llmman serve 提供 Ollama、OpenAI、Anthropic 三种兼容 API 端点
+- 本地后端使用上游 llama.cpp / vllm / sglang / mlx-lm，支持 GGUF 与 safetensors
+- 多台机器的 serve 守护进程聚合为单一端点；另有 llmman-csi 可将模型挂载进 Kubernetes Pod
 
 ## 适用场景
 
-- 在本地模型上运行 Claude Code/Codex 等 agent 而不改客户端配置
-- 把 Hugging Face 模型直接转入自有镜像仓库用于离线/合规环境
-- 用容器镜像仓库已有的镜像、签名与访问控制体系管理模型
-- 把多台机器的 serve 守护进程聚合为一个推理端点
+- 让 Claude Code 等编码 agent 指向本地运行的模型
+- 把模型从 Hugging Face 直转到自有 registry，用于内网/合规环境
+- 在多台机器间池化 GPU，对外呈现一个推理端点
+- 用现有容器镜像基础设施管理模型的分发与签名
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Run any agent on any model.
-> L34: - **Registry agnostic.** `llmman run qwen3.8` pulls straight from Docker
-> L273: One endpoint on `127.0.0.1:17434` that speaks Ollama, OpenAI and Anthropic:
+> L40:  `llama-server` already on your `PATH`), `vllm`, `sglang` and `mlx-lm` as-is, serving
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "llmmanorg/llmman 星数(近 21 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 566 --> 611
-    line [571, 572, 573, 575, 577, 569, 584, 588, 589, 590, 591, 592, 595, 597, 598, 599, 600, 603, 605, 607, 608]
+    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 565 --> 613
+    line [572, 573, 575, 577, 569, 584, 588, 589, 590, 591, 592, 595, 597, 598, 599, 600, 603, 605, 607, 608, 609]
 ```
 
-2026-10-27 571 → 2026-11-29 608（+37）
+2026-10-28 572 → 2026-11-30 609（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `97c6bb5b7361` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d8d7e7838f1e` · [字段定义](../../DATASET.md)*

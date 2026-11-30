@@ -1,6 +1,6 @@
 # lishuihan123/ComfyUI-Xinbao-Node-Group
 
-⭐ 11 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/lishuihan123/ComfyUI-Xinbao-Node-Group) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/lishuihan123/ComfyUI-Xinbao-Node-Group) · 个人维护 · 中文 README
 
 **为 ComfyUI 用户提供图片标准化、构图与提示词组合的节点集合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lishuihan123/ComfyUI-Xinbao-Node-Group 星数(近 5 点)"
-    x-axis ["2026-10-20", "2026-10-22", "2026-11-16", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    x-axis ["2026-10-21", "2026-10-22", "2026-11-16", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 7 --> 14
+    line [8, 9, 10, 11, 13]
 ```
 
-2026-10-20 8 → 2026-11-29 11（+3）
+2026-10-21 8 → 2026-11-30 13（+5）
 
 
 ---

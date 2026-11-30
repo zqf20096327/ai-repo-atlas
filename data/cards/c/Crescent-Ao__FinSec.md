@@ -1,6 +1,6 @@
 # Crescent-Ao/FinSec
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Crescent-Ao/FinSec) · [官网](https://modelscope.cn/models/aiops11/Qwen3.5-9B-FinSec) · 个人维护 · 中文 README
+⭐ 30 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Crescent-Ao/FinSec) · [官网](https://modelscope.cn/models/aiops11/Qwen3.5-9B-FinSec) · 个人维护 · 中文 README
 
 **面向金融模型的多阶段后训练与安全/隐私/审计评测框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Crescent-Ao/FinSec 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-29"]
-    y-axis "stars" 1 --> 25
-    line [3, 22, 23, 23]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-11-30"]
+    y-axis "stars" 1 --> 32
+    line [3, 22, 23, 30]
 ```
 
-2026-11-12 3 → 2026-11-29 23（+20）
+2026-11-12 3 → 2026-11-30 30（+27）
 
 
 ---

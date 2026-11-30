@@ -1,10 +1,10 @@
 # pingcap/autoflow
 
-⭐ 2,987 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
+⭐ 2,987 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
 
-**基于 Graph RAG 的对话式知识库工具，可嵌入网站**
+**基于 GraphRAG 与 TiDB 向量存储的对话式知识库工具**
 
-PingCAP 开源的 Graph RAG 知识库工具，基于 TiDB Serverless 向量存储，RAG 框架采用 LlamaIndex 与 DSPy。提供 Perplexity 风格的对话搜索页面，内置网站爬虫（通过 sitemap 抓取官方与文档站点），并支持以 JavaScript 代码片段形式将对话搜索窗口嵌入第三方网站。部署方式为 Docker Compose，处于早期开发阶段，计划后续打包为 Python 包。
+AutoFlow 是构建在 TiDB Vector、LlamaIndex 与 DSPy 之上的开源知识图谱 RAG 工具：内置网站爬虫可抓取官方文档站点并通过 sitemap 抓取建立索引，提供 Perplexity 风格的对话式搜索页面，用户可直接获得基于知识库的回答；另提供可嵌入网站的 JavaScript 代码片段，在站点角落以对话窗口形式响应产品相关问题。通过 Docker Compose 部署（要求 4 CPU 核与 8GB 内存），README 声明项目仍处早期开发阶段，后续计划发布为 Python 包并以 pip 安装。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ PingCAP 开源的 Graph RAG 知识库工具，基于 TiDB Serverless 向量存�
 
 ## 能力要点
 
-- Graph RAG（知识图谱 + RAG）构建知识库
-- 内置网站爬虫，通过 sitemap 抓取文档站点
+- 基于知识图谱的 GraphRAG，底层使用 TiDB Vector 存储
+- 内置网站爬虫，支持通过 sitemap URL 抓取文档站点
 - 可嵌入网站的 JavaScript 对话搜索组件
-- 基于 TiDB 向量存储与 LlamaIndex/DSPy
+- 技术栈含 LlamaIndex（RAG 框架）与 DSPy
 
 ## 适用场景
 
-- 为产品文档站搭建对话式搜索
-- 将 AI 问答窗口嵌入自己的网站
-- 抓取并检索官方文档站点内容
+- 为官方文档站点搭建对话式搜索问答
+- 在自家网站右下角嵌入产品问答窗口
+- 基于自有知识库构建 GraphRAG 问答系统
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` `网页抓取` · 领域:效率与自动化
+`聊天机器人` `RAG` `知识图谱` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@ PingCAP 开源的 Graph RAG 知识库工具，基于 TiDB Serverless 向量存�
 
 ```mermaid
 xychart-beta
-    title "pingcap/autoflow 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29"]
+    title "pingcap/autoflow 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-30"]
     y-axis "stars" 2976 --> 2988
-    line [2977, 2978, 2977, 2982, 2983, 2984, 2985, 2987, 2987]
+    line [2978, 2977, 2982, 2983, 2984, 2985, 2987, 2987]
 ```
 
-2026-10-27 2,977 → 2026-11-29 2,987（+10）
+2026-10-28 2,978 → 2026-11-30 2,987（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `4695a2a23464` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `3247ca575a65` · [字段定义](../../DATASET.md)*

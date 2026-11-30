@@ -1,10 +1,10 @@
 # taylorwilsdon/google_workspace_mcp
 
-⭐ 3,598 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
+⭐ 3,601 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
 
-**让 AI 助手通过 MCP 操作 Google Workspace 全套服务的服务器**
+**连接 AI 助手与 Google Workspace 十二项服务的 MCP 服务器与 CLI**
 
-MCP 服务器与 CLI 工具，通过 120+ 工具连接 AI 助手到 12 个 Google Workspace 服务（Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script）。机制包括 OAuth 2.1 多用户认证、三级渐进工具分层（core/extended/complete）、只读模式、无状态容器部署、stdio 与 streamable HTTP 双传输。需要用户自建 Google Cloud OAuth 凭据；MIT 许可，支持商业使用。
+实现 Google Workspace MCP 服务器，将 Gmail、Drive、Calendar、Docs、Sheets、Slides、Forms、Tasks、Contacts、Chat、Custom Search、Apps Script 共 120+ 工具暴露给 MCP 客户端。支持 OAuth 2.1 多用户认证、PKCE、三级工具分层（core/extended/complete）、只读模式、无状态容器部署、外部认证服务器与网关透传认证；提供 CLI（workspace-cli）供脚本调用，本地 stdio 或远程 streamable HTTP 两种传输方式。需自备 Google Cloud OAuth 客户端凭据。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ MCP 服务器与 CLI 工具，通过 120+ 工具连接 AI 助手到 12 个 Googl
 
 ## 能力要点
 
-- 120+ 工具覆盖 12 个 Google Workspace 服务
-- OAuth 2.1 多用户认证与 PKCE 模式，支持组织级集中部署
-- 三级工具分层与 --tools/--read-only/--disabled-tools 上下文控制
-- 附带 workspace-cli 命令行工具与加密磁盘缓存的 OAuth 令牌
+- 覆盖 12 项 Google Workspace 服务，单服务器提供 120+ 工具
+- OAuth 2.1 多用户认证与 PKCE，支持无状态容器部署
+- 三级工具分层与只读模式控制上下文大小
+- 附带 workspace-cli 命令行工具与磁盘加密令牌缓存
 
 ## 适用场景
 
-- 让 Claude Desktop / ChatGPT 等客户端读写 Gmail、Calendar、Drive
-- 为团队提供集中部署的多用户 Google Workspace AI 接入
+- 让 Claude Desktop/ChatGPT 等 MCP 客户端读写 Gmail、日历与文档
+- 企业自托管多用户 Workspace 访问，凭据留在自有环境
 - 通过 CLI 脚本化调用 Workspace 工具
-- 只读模式下安全地让 AI 检索企业文档
+- 容器化部署并接入自有反向代理与认证网关
 
 ## 场景标签
 
- · 领域:AI 生态/MCP 工具服务
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ MCP 服务器与 CLI 工具，通过 120+ 工具连接 AI 助手到 12 个 Googl
 ```mermaid
 xychart-beta
     title "taylorwilsdon/google_workspace_mcp 星数(近 27 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 3388 --> 3617
-    line [3417, 3423, 3430, 3437, 3444, 3451, 3456, 3407, 3485, 3502, 3506, 3508, 3513, 3518, 3523, 3530, 3538, 3544, 3549, 3556, 3560, 3564, 3573, 3585, 3594, 3597, 3598]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 3388 --> 3620
+    line [3423, 3430, 3437, 3444, 3451, 3456, 3407, 3485, 3502, 3506, 3508, 3513, 3518, 3523, 3530, 3538, 3544, 3549, 3556, 3560, 3564, 3573, 3585, 3594, 3597, 3598, 3601]
 ```
 
-2026-10-27 3,417 → 2026-11-29 3,598（+181）
+2026-10-28 3,423 → 2026-11-30 3,601（+178）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `a9a303bd7d35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `8c509ec7ff8a` · [字段定义](../../DATASET.md)*

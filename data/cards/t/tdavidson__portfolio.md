@@ -1,6 +1,6 @@
 # tdavidson/portfolio
 
-⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/tdavidson/portfolio) · [官网](https://hemrock.com/portfolio) · 个人维护
+⭐ 78 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/tdavidson/portfolio) · [官网](https://hemrock.com/portfolio) · 个人维护
 
 **为小型风投基金提供自托管的投资组合监控与基金运营平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tdavidson/portfolio 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
     y-axis "stars" 72 --> 79
     line [73, 74, 73, 74, 75, 76, 77, 78, 78]
 ```
 
-2026-10-27 73 → 2026-11-29 78（+5）
+2026-10-28 73 → 2026-11-30 78（+5）
 
 
 ---

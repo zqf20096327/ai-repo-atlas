@@ -41,6 +41,18 @@
 > L52: Your app calls Stigmer, and Stigmer runs the agent on your model provider. Each
 > L82: Stigmer also ships its own MCP server, which exposes Stigmer's resources to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stigmer/stigmer 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-11-29 44 → 2026-11-30 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `680d6c77fa73` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Model Context Protocol 服务器，让 AI agent 通过自然语言驱动 LINE �
 ```mermaid
 xychart-beta
     title "wasintoh/line-oa-mcp-ultimate 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-10-27 102 → 2026-11-29 102（+0）
+2026-10-28 102 → 2026-11-30 102（+0）
 
 
 ---

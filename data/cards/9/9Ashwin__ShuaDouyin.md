@@ -1,6 +1,6 @@
 # 9Ashwin/ShuaDouyin
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/9Ashwin/ShuaDouyin) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/9Ashwin/ShuaDouyin) · 个人维护 · 中文 README
 
 **让 AI Agent 带人格和记忆操作抖音的本地 CLI**
 
@@ -46,12 +46,12 @@ ShuaDouyin（命令 dy）是一个本地命令行工具，交给能执行 shell 
 ```mermaid
 xychart-beta
     title "9Ashwin/ShuaDouyin 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-29"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-08", "2026-11-30"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-08 3 → 2026-11-29 3（+0）
+2026-11-08 3 → 2026-11-30 4（+1）
 
 
 ---

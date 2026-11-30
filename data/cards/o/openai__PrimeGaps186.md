@@ -1,6 +1,6 @@
 # openai/PrimeGaps186
 
-⭐ 171 · Lean · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/openai/PrimeGaps186) · 组织维护
+⭐ 172 · Lean · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/openai/PrimeGaps186) · 组织维护
 
 **Lean 4 形式化素数间隙 ≤186 的条件性证明及数值证书**
 
@@ -46,12 +46,12 @@ OpenAI 名下仓库，包含素数间隙上界 liminf(p_{n+1}-p_n)≤186 的 Lea
 ```mermaid
 xychart-beta
     title "openai/PrimeGaps186 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 168 --> 172
-    line [169, 170, 171, 171]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-27", "2026-11-30"]
+    y-axis "stars" 168 --> 173
+    line [169, 170, 171, 172]
 ```
 
-2026-10-27 169 → 2026-11-29 171（+2）
+2026-10-28 169 → 2026-11-30 172（+3）
 
 
 ---

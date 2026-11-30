@@ -1,6 +1,6 @@
 # openai/openai-live-esp32
 
-⭐ 35 · C · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
+⭐ 36 · C · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
 
 **在 ESP32-S3 开发板上通过 OpenAI Live API 构建语音助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/openai-live-esp32 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 12 --> 37
-    line [14, 23, 27, 28, 31, 33, 35]
+    title "openai/openai-live-esp32 星数(近 8 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 12 --> 38
+    line [14, 23, 27, 28, 31, 33, 35, 36]
 ```
 
-2026-11-20 14 → 2026-11-29 35（+21）
+2026-11-20 14 → 2026-11-30 36（+22）
 
 
 ---

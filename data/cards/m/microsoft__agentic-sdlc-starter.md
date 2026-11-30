@@ -1,6 +1,6 @@
 # microsoft/agentic-sdlc-starter
 
-⭐ 24 · Shell · 推送 2026-04-08 · [GitHub](https://github.com/microsoft/agentic-sdlc-starter) · 组织维护
+⭐ 25 · Shell · 推送 2026-04-08 · [GitHub](https://github.com/microsoft/agentic-sdlc-starter) · 组织维护
 
 **规范驱动的 AI 辅助软件开发参考架构（5 步流水线）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agentic-sdlc-starter 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-26", "2026-11-29"]
-    y-axis "stars" 19 --> 25
-    line [20, 23, 24, 24]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-26", "2026-11-30"]
+    y-axis "stars" 19 --> 26
+    line [20, 23, 24, 25]
 ```
 
-2026-10-26 20 → 2026-11-29 24（+4）
+2026-10-27 20 → 2026-11-30 25（+5）
 
 
 ---

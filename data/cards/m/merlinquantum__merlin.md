@@ -1,6 +1,6 @@
 # merlinquantum/merlin
 
-⭐ 39 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/merlinquantum/merlin) · [官网](https://merlinquantum.ai/) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/merlinquantum/merlin) · [官网](https://merlinquantum.ai/) · 组织维护
 
 **面向 AI 从业者的光子量子机器学习 PyTorch 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "merlinquantum/merlin 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-29"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-30"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-10-27 37 → 2026-11-29 39（+2）
+2026-10-28 37 → 2026-11-30 40（+3）
 
 
 ---

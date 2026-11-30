@@ -46,12 +46,12 @@ Helix 是 Claude Code CLI 的前端封装：AI 调用经 Claude Code 路由，�
 ```mermaid
 xychart-beta
     title "kingbee-helix/helix-agent 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-10-27 48 → 2026-11-29 48（+0）
+2026-10-28 48 → 2026-11-30 48（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # asterisk-labs/geozl
 
-⭐ 10 · C · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/asterisk-labs/geozl) · [官网](http://asterisk.coop/geozl/) · 组织维护
+⭐ 10 · C · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/asterisk-labs/geozl) · [官网](http://asterisk.coop/geozl/) · 组织维护
 
 **面向地球观测数据的 OpenZL 地理空间编解码扩展**
 
@@ -11,7 +11,7 @@ GeoZL 在 OpenZL 基础上为地球观测数据添加空间预测、NoData 处�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@ GeoZL 在 OpenZL 基础上为地球观测数据添加空间预测、NoData 处�
 
 ```mermaid
 xychart-beta
-    title "asterisk-labs/geozl 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-29"]
+    title "asterisk-labs/geozl 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-26 11 → 2026-11-29 10（-1）
+2026-11-26 11 → 2026-11-30 10（-1）
 
 
 ---

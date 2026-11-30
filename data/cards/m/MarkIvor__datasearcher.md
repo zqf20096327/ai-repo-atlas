@@ -1,6 +1,6 @@
 # MarkIvor/datasearcher
 
-⭐ 13 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/MarkIvor/datasearcher) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/MarkIvor/datasearcher) · 个人维护
 
 **对话式数据分析平台：自然语言问数据，产出图表与公开仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarkIvor/datasearcher 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 12 --> 31
-    line [30, 23, 13, 13]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 11 --> 31
+    line [30, 23, 13, 12]
 ```
 
-2026-11-02 30 → 2026-11-29 13（-17）
+2026-11-02 30 → 2026-11-30 12（-18）
 
 
 ---

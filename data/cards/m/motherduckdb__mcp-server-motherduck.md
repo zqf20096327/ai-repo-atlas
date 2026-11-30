@@ -1,6 +1,6 @@
 # motherduckdb/mcp-server-motherduck
 
-⭐ 544 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · 组织维护
+⭐ 545 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · 组织维护
 
 **面向 AI 助手的 DuckDB/MotherDuck 本地 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "motherduckdb/mcp-server-motherduck 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 533 --> 545
-    line [535, 536, 534, 540, 542, 543, 544, 544]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 533 --> 546
+    line [535, 536, 534, 540, 542, 543, 544, 545]
 ```
 
-2026-10-27 535 → 2026-11-29 544（+9）
+2026-10-28 535 → 2026-11-30 545（+10）
 
 
 ---

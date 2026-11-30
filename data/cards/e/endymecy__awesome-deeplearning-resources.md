@@ -1,6 +1,6 @@
 # endymecy/awesome-deeplearning-resources
 
-⭐ 3,039 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/endymecy/awesome-deeplearning-resources) · 个人维护 · 中文 README
+⭐ 3,038 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/endymecy/awesome-deeplearning-resources) · 个人维护 · 中文 README
 
 **深度学习与强化学习论文及资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "endymecy/awesome-deeplearning-resources 星数(近 10 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29"]
+    title "endymecy/awesome-deeplearning-resources 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30"]
     y-axis "stars" 3028 --> 3041
-    line [3029, 3030, 3031, 3030, 3037, 3039, 3038, 3039, 3040, 3039]
+    line [3029, 3030, 3031, 3030, 3037, 3039, 3038, 3039, 3040, 3039, 3038]
 ```
 
-2026-10-27 3,029 → 2026-11-29 3,039（+10）
+2026-10-28 3,029 → 2026-11-30 3,038（+9）
 
 
 ---

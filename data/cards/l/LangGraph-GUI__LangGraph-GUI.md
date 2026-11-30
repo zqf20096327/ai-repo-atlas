@@ -1,6 +1,6 @@
 # LangGraph-GUI/LangGraph-GUI
 
-⭐ 273 · TypeScript · MIT · 推送 2026-01-24 · [GitHub](https://github.com/LangGraph-GUI/LangGraph-GUI) · [官网](https://langgraph-gui.github.io/) · 组织维护
+⭐ 274 · TypeScript · MIT · 推送 2026-01-24 · [GitHub](https://github.com/LangGraph-GUI/LangGraph-GUI) · [官网](https://langgraph-gui.github.io/) · 组织维护
 
 **LangGraph 可视化节点图编辑器，可接本地或在线 LLM 运行**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "LangGraph-GUI/LangGraph-GUI 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29"]
-    y-axis "stars" 270 --> 274
-    line [271, 272, 271, 272, 273, 273]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30"]
+    y-axis "stars" 270 --> 275
+    line [271, 272, 271, 272, 273, 274]
 ```
 
-2026-10-27 271 → 2026-11-29 273（+2）
+2026-10-28 271 → 2026-11-30 274（+3）
 
 
 ---

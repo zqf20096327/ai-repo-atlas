@@ -1,6 +1,6 @@
 # FabledSteersmanShack/ai--manus
 
-⭐ 130 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/FabledSteersmanShack/ai--manus) · 个人维护
+⭐ 27 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/FabledSteersmanShack/ai--manus) · 个人维护
 
 **自主执行代码与浏览器操作的通用 AI Agent 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FabledSteersmanShack/ai--manus 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 58 --> 216
-    line [71, 203, 130, 130]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-30"]
+    y-axis "stars" 10 --> 220
+    line [71, 203, 130, 27]
 ```
 
-2026-11-13 71 → 2026-11-29 130（+59）
+2026-11-13 71 → 2026-11-30 27（-44）
 
 
 ---

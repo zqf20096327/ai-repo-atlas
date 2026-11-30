@@ -1,6 +1,6 @@
 # flyingdoog/awesome-graph-explainability-papers
 
-⭐ 821 · 推送 2026-11-12 · [GitHub](https://github.com/flyingdoog/awesome-graph-explainability-papers) · 个人维护
+⭐ 822 · 推送 2026-11-12 · [GitHub](https://github.com/flyingdoog/awesome-graph-explainability-papers) · 个人维护
 
 **GNN 可解释性研究论文策展清单（987 篇）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flyingdoog/awesome-graph-explainability-papers 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-15", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 817 --> 822
-    line [818, 819, 820, 821, 821]
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-15", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 817 --> 823
+    line [818, 819, 820, 821, 822]
 ```
 
-2026-10-27 818 → 2026-11-29 821（+3）
+2026-10-28 818 → 2026-11-30 822（+4）
 
 
 ---

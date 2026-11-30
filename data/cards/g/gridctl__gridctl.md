@@ -1,6 +1,6 @@
 # gridctl/gridctl
 
-⭐ 47 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
+⭐ 47 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/gridctl/gridctl) · 组织维护
 
 **MCP 网关与技能库：把 agent 环境声明进版本控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gridctl/gridctl 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-15", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-15", "2026-11-30"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-10-27 45 → 2026-11-29 47（+2）
+2026-10-28 45 → 2026-11-30 47（+2）
 
 
 ---

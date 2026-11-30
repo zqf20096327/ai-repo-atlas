@@ -1,6 +1,6 @@
 # teng-lin/open-foresight
 
-⭐ 4 · Dart · MIT · 推送 2026-11-22 · [GitHub](https://github.com/teng-lin/open-foresight) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Linux/macOS 本地离线会议转写与带引用问答的知识库应用**
 
@@ -11,7 +11,7 @@ Flutter 桌面应用，记录并转写麦克风与系统音频，将简短笔记
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

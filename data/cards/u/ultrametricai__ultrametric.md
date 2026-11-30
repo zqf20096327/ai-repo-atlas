@@ -1,6 +1,6 @@
 # ultrametricai/ultrametric
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ultrametricai/ultrametric) · [官网](https://ultrametric.ai) · 组织维护
+⭐ 92 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ultrametricai/ultrametric) · [官网](https://ultrametric.ai) · 组织维护
 
 **面向创始人的 agentic 时代创业全流程开放知识库与 Vendor 排名**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ultrametricai/ultrametric 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
+    title "ultrametricai/ultrametric 星数(近 12 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
     y-axis "stars" 51 --> 96
-    line [63, 66, 54, 84, 86, 87, 88, 89, 90, 91, 92, 93, 93]
+    line [66, 54, 84, 86, 87, 88, 89, 90, 91, 92, 93, 92]
 ```
 
-2026-10-27 63 → 2026-11-29 93（+30）
+2026-10-28 66 → 2026-11-30 92（+26）
 
 
 ---

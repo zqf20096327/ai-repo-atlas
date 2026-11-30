@@ -1,6 +1,6 @@
 # Godcreatebugs/raytrace-cli
 
-⭐ 122 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Godcreatebugs/raytrace-cli) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
+⭐ 123 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Godcreatebugs/raytrace-cli) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
 
 **为 coding agent 提供本地沙箱隔离与运行证据审计的 CLI**
 
@@ -46,13 +46,13 @@ raytrace-cli 将 Claude Code 或 Codex 运行在隔离环境中：每个本地�
 
 ```mermaid
 xychart-beta
-    title "Godcreatebugs/raytrace-cli 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 15 --> 131
-    line [25, 24, 25, 111, 113, 122]
+    title "Godcreatebugs/raytrace-cli 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 15 --> 132
+    line [25, 24, 25, 111, 113, 122, 123]
 ```
 
-2026-11-20 25 → 2026-11-29 122（+97）
+2026-11-20 25 → 2026-11-30 123（+98）
 
 
 ---

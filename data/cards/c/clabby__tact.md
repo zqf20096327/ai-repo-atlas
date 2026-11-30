@@ -1,6 +1,6 @@
 # clabby/tact
 
-⭐ 106 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/clabby/tact) · 个人维护
+⭐ 107 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/clabby/tact) · 个人维护
 
 **终端里的编码 agent TUI：在命令行与浏览器中驱动模型改代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clabby/tact 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 103 --> 107
-    line [104, 106, 106]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 103 --> 108
+    line [104, 106, 107]
 ```
 
-2026-10-27 104 → 2026-11-29 106（+2）
+2026-10-28 104 → 2026-11-30 107（+3）
 
 
 ---

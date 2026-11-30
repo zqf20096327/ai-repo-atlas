@@ -1,6 +1,6 @@
 # esrrhs/divvy
 
-⭐ 62 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
 
 **让小参数廉价 LLM 自动完成编程任务的命令行 Agent**
 
@@ -34,7 +34,7 @@
 
 ## 场景标签
 
- · 领域:开发者工具/自动化编程
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "esrrhs/divvy 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-26", "2026-11-30"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-10-26 62 → 2026-11-29 62（+0）
+2026-10-26 62 → 2026-11-30 62（+0）
 
 
 ---

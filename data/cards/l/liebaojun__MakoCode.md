@@ -1,6 +1,6 @@
 # liebaojun/MakoCode
 
-⭐ 157 · HTML · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/liebaojun/MakoCode) · 个人维护 · 中文 README
+⭐ 156 · HTML · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/liebaojun/MakoCode) · 个人维护 · 中文 README
 
 **Galgame 风格桌面 AI Agent：以视觉小说界面封装 Claude Code CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liebaojun/MakoCode 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-20", "2026-11-29"]
-    y-axis "stars" 156 --> 159
-    line [158, 157, 157]
+    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    y-axis "stars" 155 --> 159
+    line [158, 157, 156]
 ```
 
-2026-10-27 158 → 2026-11-29 157（-1）
+2026-10-28 158 → 2026-11-30 156（-2）
 
 
 ---

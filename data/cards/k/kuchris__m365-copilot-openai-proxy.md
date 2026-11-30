@@ -1,6 +1,6 @@
 # kuchris/m365-copilot-openai-proxy
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/kuchris/m365-copilot-openai-proxy) · 个人维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/kuchris/m365-copilot-openai-proxy) · 个人维护
 
 **本地代理：把 M365 Copilot 封装为 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kuchris/m365-copilot-openai-proxy 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-29"]
-    y-axis "stars" 62 --> 69
-    line [64, 63, 64, 66, 67, 68, 68]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-30"]
+    y-axis "stars" 62 --> 70
+    line [64, 63, 64, 66, 67, 68, 69]
 ```
 
-2026-10-27 64 → 2026-11-29 68（+4）
+2026-10-28 64 → 2026-11-30 69（+5）
 
 
 ---

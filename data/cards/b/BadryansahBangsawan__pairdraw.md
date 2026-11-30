@@ -1,6 +1,6 @@
 # BadryansahBangsawan/pairdraw
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BadryansahBangsawan/pairdraw) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/BadryansahBangsawan/pairdraw) · 个人维护
 
 **开源设计编辑器：读写 .fig 文件并内置 AI 与编程代理集成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BadryansahBangsawan/pairdraw 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-16", "2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-16 3 → 2026-11-29 4（+1）
+2026-11-16 3 → 2026-11-30 4（+1）
 
 
 ---

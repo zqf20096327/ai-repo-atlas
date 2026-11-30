@@ -1,6 +1,6 @@
 # instadeepai/flashbax
 
-⭐ 282 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/instadeepai/flashbax) · [官网](https://instadeepai.github.io/flashbax/) · 组织维护
+⭐ 283 · Python · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/instadeepai/flashbax) · [官网](https://instadeepai.github.io/flashbax/) · 组织维护
 
 **面向 JAX 强化学习的加速经验回放缓冲区库**
 
@@ -45,12 +45,12 @@ InstaDeep 维护的 Python 库，为强化学习提供可在 jax.jit/jax.pmap �
 ```mermaid
 xychart-beta
     title "instadeepai/flashbax 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-29"]
-    y-axis "stars" 280 --> 283
-    line [281, 282, 281, 282, 281, 282, 282]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-30"]
+    y-axis "stars" 280 --> 284
+    line [281, 282, 281, 282, 281, 282, 283]
 ```
 
-2026-10-27 281 → 2026-11-29 282（+1）
+2026-10-28 281 → 2026-11-30 283（+2）
 
 
 ---

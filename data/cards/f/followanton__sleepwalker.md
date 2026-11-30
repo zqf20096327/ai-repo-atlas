@@ -46,12 +46,12 @@ Sleepwalker 提供两大工作流：AI Visibility（在 ChatGPT、Perplexity、G
 ```mermaid
 xychart-beta
     title "followanton/sleepwalker 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-15", "2026-11-26", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-15", "2026-11-26", "2026-11-30"]
     y-axis "stars" 23 --> 26
     line [25, 24, 25, 25]
 ```
 
-2026-10-27 25 → 2026-11-29 25（+0）
+2026-10-28 25 → 2026-11-30 25（+0）
 
 
 ---

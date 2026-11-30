@@ -45,12 +45,12 @@ RapidLoad AI 是收费（premium）的 WordPress 性能优化插件，处理 CSS
 ```mermaid
 xychart-beta
     title "shakee93/rapidload 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-27 20 → 2026-11-29 20（+0）
+2026-10-28 20 → 2026-11-30 20（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # wannabespace/tamery
 
-⭐ 1,473 · TypeScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/wannabespace/tamery) · [官网](https://tamery.app) · 组织维护
+⭐ 1,473 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/wannabespace/tamery) · [官网](https://tamery.app) · 组织维护
 
-**给开发者和 AI agent 用的桌面/网页数据库客户端**
+**面向开发者与 AI Agent 的数据库客户端及 MCP 服务器**
 
-Tamery 是一个数据库客户端与 MCP 服务器，支持 PostgreSQL、MySQL、MariaDB、SQL Server、Oracle、ClickHouse、MongoDB、SQLite、DuckDB 等多种数据库。提供表浏览、带自动补全的查询编辑器、模式可视化、SSH 隧道与加密连接同步等功能。AI 部分包括可编写、解释和修复 SQL 的 AI 助手（Pro 功能），以及允许 Claude Code、Cursor 等 agent 通过 MCP 查询数据库的 MCP 服务器，写操作需用户确认。桌面端可用 Homebrew/AUR 安装，Web 端可自托管运行。
+Tamery 是一款桌面与 Web 数据库客户端，支持 PostgreSQL、MySQL、MariaDB、SQL Server、ClickHouse、SQLite、MongoDB、DuckDB 等多种数据库的连接、表浏览与查询编辑。核心机制包括：粘贴连接字符串/.env/JDBC URL 自动识别连接、带 schema 感知补全的查询编辑器、表内直接编辑、SSH 隧道与 SSL、跨设备连接同步（连接串加密）。AI 能力体现为写/解释/修复 SQL 的助手，以及内置 MCP 服务器供 Claude Code、Cursor 等 agent 查询数据库，所有写操作需用户点击确认。日常功能免费，Pro 解锁完整 AI 助手；不接受 pull request，仅通过 issue 收集反馈。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Tamery 是一个数据库客户端与 MCP 服务器，支持 PostgreSQL、MySQL�
 
 ## 能力要点
 
-- MCP server 让 Claude Code、Cursor 等 agent 查询数据库，写操作需用户点击确认
-- AI 助手可编写、解释和修复 SQL（Pro 功能）
-- 支持 PostgreSQL、MySQL、ClickHouse、SQLite 等 10 余种数据库连接
-- 连接字符串加密，Metadata only 模式下不出本机
+- 支持 PostgreSQL/MySQL/MSSQL/ClickHouse/SQLite/MongoDB/DuckDB 等多数据库连接
+- 内置 MCP 服务器，Claude Code、Cursor 等 agent 可查询数据库，写操作需确认
+- AI 助手生成、解释与修复 SQL，改动数据前先询问
+- 连接串加密，Metadata only 模式下不离开本机
 
 ## 适用场景
 
-- 在图形界面中浏览、编辑和查询多种数据库
-- 让 AI agent 通过 MCP 安全地查询业务数据库
-- 用 AI 助手生成和修复 SQL 语句
-- 跨设备同步数据库连接配置
+- 用一个客户端管理多种数据库连接并浏览、编辑表数据
+- 让 Claude Code/Cursor 等 agent 通过 MCP 安全查询我的数据库
+- 在离线环境使用，恢复联网后自动同步连接配置
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:开发者工具/数据库
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@ Tamery 是一个数据库客户端与 MCP 服务器，支持 PostgreSQL、MySQL�
 
 ```mermaid
 xychart-beta
-    title "wannabespace/tamery 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-29"]
+    title "wannabespace/tamery 星数(近 11 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-30"]
     y-axis "stars" 1457 --> 1474
-    line [1458, 1460, 1461, 1463, 1458, 1469, 1468, 1469, 1470, 1471, 1473, 1473]
+    line [1460, 1461, 1463, 1458, 1469, 1468, 1469, 1470, 1471, 1473, 1473]
 ```
 
-2026-10-27 1,458 → 2026-11-29 1,473（+15）
+2026-10-28 1,460 → 2026-11-30 1,473（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `01ac2eeb1cf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `f0033f53851f` · [字段定义](../../DATASET.md)*

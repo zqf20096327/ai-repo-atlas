@@ -46,12 +46,12 @@ contracts-first 的 Python agent 框架：核心约 30 个锁定 ABC 定义 agen
 ```mermaid
 xychart-beta
     title "Scaffoldic/agentforge-py 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-30"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-27 10 → 2026-11-29 10（+0）
+2026-10-28 10 → 2026-11-30 10（+0）
 
 
 ---

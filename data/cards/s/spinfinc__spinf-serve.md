@@ -1,6 +1,6 @@
 # spinfinc/spinf-serve
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/spinfinc/spinf-serve) · [官网](https://spinf.com) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/spinfinc/spinf-serve) · [官网](https://spinf.com) · 组织维护
 
 **单 GPU 批量分类与决策推理服务：内容读一次，多问题同批打分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spinfinc/spinf-serve 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 4 --> 22
-    line [5, 20, 21, 21]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 4 --> 23
+    line [5, 20, 21, 22]
 ```
 
-2026-10-31 5 → 2026-11-29 21（+16）
+2026-10-31 5 → 2026-11-30 22（+17）
 
 
 ---

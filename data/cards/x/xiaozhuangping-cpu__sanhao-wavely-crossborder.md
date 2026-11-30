@@ -41,6 +41,18 @@
 > L37: - **✦ AI 运营助手**：问销售数据、找补货商品、写多语言 Listing、批量发货。只读工具在服务端以访客身份执行（遵守 RLS），写操作只生成「提案」，用户点确认后才执行
 > L91: |自带模型|访客可切换 DeepSeek、通义千问、Kimi、智谱、豆包、硅基流动、OpenRouter、OpenAI、Claude、Gemini 或自定义接口；**自带 Key 不占演示额度**，Key 只存在浏览器、经服务端转
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaozhuangping-cpu/sanhao-wavely-crossborder 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-29 5 → 2026-11-30 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5d22247af6e3` · [字段定义](../../DATASET.md)*

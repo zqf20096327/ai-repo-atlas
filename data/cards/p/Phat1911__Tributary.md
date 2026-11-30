@@ -1,6 +1,6 @@
 # Phat1911/Tributary
 
-⭐ 8 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Phat1911/Tributary) · [官网](https://tributary-landing-woad.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **团队共享 AI 额度的自托管密钥治理网关**
 
@@ -11,7 +11,7 @@ Rust 编写的单容器自托管 AI token 池网关：组织将 provider 密钥�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

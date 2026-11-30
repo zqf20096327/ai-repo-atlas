@@ -1,6 +1,6 @@
 # BrickMosquito/ai--manus
 
-⭐ 187 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/BrickMosquito/ai--manus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向日常任务的自主 AI Agent：代跑代码并操控浏览器**
 
@@ -11,7 +11,7 @@ Manus 是一个自主 AI Agent 系统，描述称其可在沙箱环境中运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

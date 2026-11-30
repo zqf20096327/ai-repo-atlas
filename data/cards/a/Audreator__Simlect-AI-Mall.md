@@ -1,6 +1,6 @@
 # Audreator/Simlect-AI-Mall
 
-⭐ 66 · Java · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Audreator/Simlect-AI-Mall) · [官网](https://www.simlect.com) · 个人维护 · 中文 README
+⭐ 67 · Java · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Audreator/Simlect-AI-Mall) · [官网](https://www.simlect.com) · 个人维护 · 中文 README
 
 **带对话导购与智能客服的 B2C 电商全栈平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Audreator/Simlect-AI-Mall 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-29"]
-    y-axis "stars" 35 --> 68
-    line [38, 37, 61, 62, 64, 65, 66]
+    title "Audreator/Simlect-AI-Mall 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 34 --> 70
+    line [38, 37, 61, 62, 64, 65, 66, 67]
 ```
 
-2026-10-27 38 → 2026-11-29 66（+28）
+2026-10-28 38 → 2026-11-30 67（+29）
 
 
 ---

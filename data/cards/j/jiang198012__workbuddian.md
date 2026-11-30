@@ -1,6 +1,6 @@
 # jiang198012/workbuddian
 
-⭐ 79 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jiang198012/workbuddian) · [官网](https://obsidian.md/plugins?id=workbuddian) · 个人维护 · 中文 README
+⭐ 80 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/jiang198012/workbuddian) · [官网](https://obsidian.md/plugins?id=workbuddian) · 个人维护 · 中文 README
 
 **Obsidian 插件：把本机 CodeBuddy/Hermes agent 接入 Vault 对话**
 
@@ -45,13 +45,13 @@ Obsidian 社区插件，将本机运行的 AI agent（CodeBuddy CLI、WorkBuddy 
 
 ```mermaid
 xychart-beta
-    title "jiang198012/workbuddian 星数(近 12 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29"]
-    y-axis "stars" 65 --> 80
-    line [66, 68, 69, 66, 71, 72, 73, 74, 75, 76, 77, 79]
+    title "jiang198012/workbuddian 星数(近 13 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 65 --> 81
+    line [66, 68, 69, 66, 71, 72, 73, 74, 75, 76, 77, 79, 80]
 ```
 
-2026-10-27 66 → 2026-11-29 79（+13）
+2026-10-28 66 → 2026-11-30 80（+14）
 
 
 ---

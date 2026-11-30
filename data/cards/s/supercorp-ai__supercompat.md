@@ -1,6 +1,6 @@
 # supercorp-ai/supercompat
 
-⭐ 100 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/supercorp-ai/supercompat) · [官网](https://supercompat.com) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/supercorp-ai/supercompat) · [官网](https://supercompat.com) · 组织维护
 
 **TypeScript 库：用 OpenAI/Anthropic SDK 调用任意 LLM 供应商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "supercorp-ai/supercompat 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 99 --> 101
-    line [100, 100]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 98 --> 101
+    line [100, 99]
 ```
 
-2026-10-27 100 → 2026-11-29 100（+0）
+2026-10-28 100 → 2026-11-30 99（-1）
 
 
 ---

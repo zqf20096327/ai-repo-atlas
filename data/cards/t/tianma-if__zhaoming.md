@@ -1,6 +1,6 @@
 # tianma-if/zhaoming
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/tianma-if/zhaoming) · [官网](https://zhaoming.app) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/tianma-if/zhaoming) · [官网](https://zhaoming.app) · 个人维护 · 中文 README
 
 **面向命理爱好者的 AI 排盘与流式解盘工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tianma-if/zhaoming 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-30"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 12, 12]
+    line [10, 11, 12, 13, 12, 13]
 ```
 
-2026-10-27 10 → 2026-11-29 12（+2）
+2026-10-28 10 → 2026-11-30 13（+3）
 
 
 ---

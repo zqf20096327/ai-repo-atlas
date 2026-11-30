@@ -1,6 +1,6 @@
 # byQuexo/ferrobot
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/byQuexo/ferrobot) · [官网](https://github.com/byQuexo/ferrobot/wiki) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/byQuexo/ferrobot) · [官网](https://github.com/byQuexo/ferrobot/wiki) · 个人维护
 
 **自托管多 Agent 团队平台：每个 Agent 有独立沙箱电脑、邮箱与记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "byQuexo/ferrobot 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-29"]
+    x-axis ["2026-11-28", "2026-11-30"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-11-29 3（+0）
+2026-11-28 3 → 2026-11-30 3（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "geroldmeisinger/ComfyUI-outputlists-combiner 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-27", "2026-11-29"]
+    title "geroldmeisinger/ComfyUI-outputlists-combiner 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-27", "2026-11-29", "2026-11-30"]
     y-axis "stars" 208 --> 213
-    line [209, 210, 211, 212]
+    line [209, 210, 211, 212, 212]
 ```
 
-2026-10-27 209 → 2026-11-29 212（+3）
+2026-10-28 209 → 2026-11-30 212（+3）
 
 
 ---

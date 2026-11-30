@@ -1,6 +1,6 @@
 # Visual-Studio-Coder/Recap
 
-⭐ 38 · Swift · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/Visual-Studio-Coder/Recap) · [官网](https://www.youtube.com/watch?v=HSrOVvkOAQ0) · 个人维护
+⭐ 39 · Swift · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/Visual-Studio-Coder/Recap) · [官网](https://www.youtube.com/watch?v=HSrOVvkOAQ0) · 个人维护
 
 **学生用的移动端 AI 测验生成应用（iOS/Android）**
 
@@ -46,12 +46,12 @@ Recap 是面向学生的 iOS/Android 应用：用户输入笔记、图片、URL�
 ```mermaid
 xychart-beta
     title "Visual-Studio-Coder/Recap 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-29"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-10-28", "2026-11-30"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-10-27 38 → 2026-11-29 38（+0）
+2026-10-28 38 → 2026-11-30 39（+1）
 
 
 ---

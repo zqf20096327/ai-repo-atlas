@@ -1,6 +1,6 @@
 # skainguyen1412/social-media-research-skill
 
-⭐ 65 · TypeScript · MIT · 推送 2026-02-23 · [GitHub](https://github.com/skainguyen1412/social-media-research-skill) · [官网](https://skainguyen1412.github.io/social-media-research-skill/) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-02-23 · [GitHub](https://github.com/skainguyen1412/social-media-research-skill) · [官网](https://skainguyen1412.github.io/social-media-research-skill/) · 个人维护
 
 **面向 AI 助手的社媒舆情分析技能：实时抓取 Reddit/X 讨论**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "skainguyen1412/social-media-research-skill 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-15", "2026-11-29"]
-    y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65]
+    title "skainguyen1412/social-media-research-skill 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-15", "2026-11-29", "2026-11-30"]
+    y-axis "stars" 61 --> 67
+    line [62, 63, 64, 65, 66]
 ```
 
-2026-10-27 62 → 2026-11-29 65（+3）
+2026-10-28 62 → 2026-11-30 66（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/entrabot
 
-⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/microsoft/entrabot) · [官网](https://microsoft.github.io/entrabot/) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/entrabot) · [官网](https://microsoft.github.io/entrabot/) · 组织维护
 
 **给设备本地 AI agent 分配 Microsoft Entra 身份的 MCP 服务器参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/entrabot 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-29"]
+    x-axis ["2026-10-27", "2026-11-30"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-26 12 → 2026-11-29 12（+0）
+2026-10-27 12 → 2026-11-30 12（+0）
 
 
 ---

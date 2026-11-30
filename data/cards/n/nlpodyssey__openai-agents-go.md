@@ -1,6 +1,6 @@
 # nlpodyssey/openai-agents-go
 
-⭐ 278 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nlpodyssey/openai-agents-go) · 个人维护
+⭐ 279 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/nlpodyssey/openai-agents-go) · 个人维护
 
 **Go 版多 Agent 工作流框架，供 Go 开发者构建 LLM 智能体应用**
 
@@ -46,12 +46,12 @@ OpenAI Agents Python SDK 的 Go 语言移植，目标是在行为与 API 上尽�
 ```mermaid
 xychart-beta
     title "nlpodyssey/openai-agents-go 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-27", "2026-11-29"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-27", "2026-11-30"]
     y-axis "stars" 272 --> 280
-    line [273, 274, 273, 277, 278, 279, 278, 278]
+    line [273, 274, 273, 277, 278, 279, 278, 279]
 ```
 
-2026-10-27 273 → 2026-11-29 278（+5）
+2026-10-28 273 → 2026-11-30 279（+6）
 
 
 ---

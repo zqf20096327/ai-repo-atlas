@@ -1,6 +1,6 @@
 # itstxl/arcangel
 
-⭐ 16 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/itstxl/arcangel) · 个人维护
+⭐ 19 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/itstxl/arcangel) · 个人维护
 
 **Intel Arc GPU 上本地推理 Inkling 2 Mini 的引擎**
 
@@ -40,6 +40,18 @@
 > L3: **A fast local coding model for Intel Arc GPUs.** ArcAngel is an inference engine written for one model,
 > L6: OpenAI-compatible API, so opencode and other coding agents can use it directly.
 > L15: - **One-command install.** `./install.sh` detects the card, picks the right model, and sets up the server and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itstxl/arcangel 星数(近 2 点)"
+    x-axis ["2026-11-29", "2026-11-30"]
+    y-axis "stars" 15 --> 20
+    line [16, 19]
+```
+
+2026-11-29 16 → 2026-11-30 19（+3）
 
 
 ---

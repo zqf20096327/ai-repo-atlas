@@ -1,6 +1,6 @@
 # xirui-li/ClawEnvKit
 
-⭐ 65 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/xirui-li/ClawEnvKit) · [官网](https://huggingface.co/papers/2604.18543) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/xirui-li/ClawEnvKit) · [官网](https://huggingface.co/papers/2604.18543) · 组织维护
 
 **为 claw 类 agent 自动生成训练/评测环境的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xirui-li/ClawEnvKit 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-29"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-10-27 64 → 2026-11-29 65（+1）
+2026-10-28 64 → 2026-11-30 66（+2）
 
 
 ---
