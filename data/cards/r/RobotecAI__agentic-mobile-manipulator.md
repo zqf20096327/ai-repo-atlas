@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
 
-**仓库自主移动操作机器人的端到端演示（ROS 2 仿真）**
+**ROS 2 仿真中的移动操作机器人端侧 AI 演示**
 
-Robotec AI 维护的具身智能演示：在 ROS 2 + O3DE 仿真的小型仓库场景中，Robotnik Kairos 移动操作机器人根据人类自然语言指令执行任务，检测泄漏、路径阻塞等异常并响应。多智能体系统在 AMD Ryzen AI 处理器上全本地运行：LFM2-VL 视觉语言模型、gpt-oss-20b 本地 LLM 做规划与对话，推理分布在 CPU、GPU（llama.cpp/Vulkan）与 NPU（FastFlowLM），硬件在环仿真对应真实部署。提供 Docker Compose 快速启动方式。
+面向仓库机器人场景的端到端演示：自主移动操作机器人在 ROS 2 + O3DE 仿真环境中完成感知、推理、自然语言指令理解、异常检测（洒漏/路径阻挡）与任务执行。全部推理在 AMD Ryzen AI 计算平台上本地完成：LFM2-VL 视觉语言模型负责感知与安全检查（NPU 上运行 FastFlowLM），gpt-oss-20b 本地 LLM 负责规划、指令解析与对话（llama.cpp/Vulkan）。Agent 系统调度既有机器人操控与导航栈。提供 Docker Compose 快速启动，也可将推理卸载到云端；Robotec.ai 资产 gems 采用 CC BY-NC 40 许可。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ Robotec AI 维护的具身智能演示：在 ROS 2 + O3DE 仿真的小型仓库�
 
 ## 能力要点
 
-- 自然语言指令驱动的自主仓库操作（感知/推理/对话）
-- CPU/GPU/NPU 三路本地推理（llama.cpp/Vulkan、FastFlowLM NPU）
-- LFM2-VL + gpt-oss-20b 本地模型栈，全端侧运行
-- 硬件在环仿真，面向仿真到实机的迁移
+- CPU/GPU/NPU 分工的端侧本地推理：安全 VLM 跑 NPU（FastFlowLM），LLM 与感知 VLM 跑 GPU（llama.cpp/Vulkan）
+- Agent 编排传统机器人操控与导航栈，使用现成通用模型加仿真微调
+- 硬件在环仿真镜像真实部署，支持仿真到硬件迁移
+- 支持本地运行或云端卸载两种推理方式
 
 ## 适用场景
 
-- 在仿真环境中演示仓库机器人的自然语言任务执行
-- 验证 AMD Ryzen AI 平台上端侧具身智能的部署方式
-- 参考多智能体编排机器人导航与操作栈的架构
+- 在仿真中验证自然语言控制的仓库机器人任务
+- 评估端侧 VLM/LLM 在机器人平台上的部署
+- 构建感知-推理-操控一体化的具身智能原型
 
 ## 场景标签
 
-`多智能体` `多模态` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L17:  End-to-end local inference for embodied agentic AI in a ROS 2 simulation environment.
 > L26: The demonstration features a fully autonomous warehouse robot capable of perception, reasoning, and natural languag
 > L43: - Local inference across **CPU, GPU (llama.cpp / Vulkan) and the AMD Ryzen™ AI NPU (FastFlowLM)** — the safety VLM 
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `dc01ce7436ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c8cdfc4c4a08` · [字段定义](../../DATASET.md)*

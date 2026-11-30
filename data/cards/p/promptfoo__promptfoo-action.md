@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/promptfoo/promptfoo-action) · 组织维护
 
-**在 CI 中对 LLM 提示/Agent/RAG 做评测的 GitHub Action**
+**在 CI 中对提示、Agent、RAG 做评测的 GitHub Action**
 
-Promptfoo 官方 GitHub Action：当受监控的 prompt 相关文件变更时，在 pull request、push、手动触发等事件中运行 Promptfoo 评测，并在 PR 上发布通过/失败计数评论或写入 workflow summary。通过声明式 YAML 配置，提供变更文件筛选（含 file:// 自定义 provider 依赖检测）、磁盘缓存与 actions/cache 配合、repeat 多次运行缓解非确定性输出、pass 阈值门禁等机制。运行依赖 npx 拉取 promptfoo。
+基于 Promptfoo 的 GitHub Action：当受监控的提示或依赖文件变更时，在 pull_request/push/workflow_dispatch 事件中运行评测，PR 上发布含通过/失败计数的评论并可分享网页查看器。支持通过 globs 匹配变更提示文件、磁盘缓存与 actions/cache 持久化、repeat/repeat-min-pass 应对非确定性输出、fail-on-threshold 套件级门槛，以及 file:// 自定义 provider 依赖检测。运行需通过 npx 获取 promptfoo，API key 经 action 输入或环境变量传入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Promptfoo 官方 GitHub Action：当受监控的 prompt 相关文件变更时，
 
 ## 能力要点
 
-- PR/push/workflow_dispatch 三类事件触发的提示评测
-- 变更文件与 file:// 自定义 provider 依赖检测决定是否跳过评测
-- repeat/repeat-min-pass 处理非确定性 LLM 评测结果
-- 磁盘缓存配置并支持 actions/cache 持久化
+- PR/push/workflow_dispatch 三类事件触发，PR 评论输出通过/失败计数
+- 12 种模型服务 API key 的 action 输入与 .env 文件加载，日志中掩码凭证
+- repeat 与 repeat-min-pass 处理非确定性评测，配合 fail-on-threshold 套件门槛
+- file:// 自定义 provider 与通配符依赖检测，决定是否跳过评测
 
 ## 适用场景
 
-- PR 中变更 prompt 后自动跑评测并留评论
-- 在 CI 中按 pass 阈值阻断质量回退的合并
-- 手动触发对指定文件集或与 base 分支的对比评测
+- 提示或 RAG 配置变更时在 PR 中自动跑评测并评论结果
+- 用 repeat + 阈值在 CI 中做回归门禁
+- 缓存评测结果降低重复 API 调用成本
 
 ## 场景标签
 
@@ -37,7 +37,9 @@ Promptfoo 官方 GitHub Action：当受监控的 prompt 相关文件变更时，
 
 ## 证据(README 行号)
 
+> L1: # GitHub Action for LLM Prompt Evaluation
 > L3: This GitHub Action uses Promptfoo to evaluate
+> L45: |`promptfoo-version`|Version or dist-tag used by `npx promptfoo@<version>`. Defaults to `latest`.|No|
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dc1393d20e30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `54dd1188ab89` · [字段定义](../../DATASET.md)*

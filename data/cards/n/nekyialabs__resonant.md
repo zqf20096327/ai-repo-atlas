@@ -1,16 +1,16 @@
 # nekyialabs/resonant
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nekyialabs/resonant) · [官网](https://liveresonant.com) · 组织维护
+⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nekyialabs/resonant) · [官网](https://liveresonant.com) · 个人维护
 
-**自托管的持久化 AI 伴侣应用：身份、记忆与主动联系**
+**自托管的常驻 Web UI：在浏览器/手机上继续 Claude Code 会话**
 
-基于 Claude Agent SDK 构建的本地优先、单用户 AI 伴侣应用，运行于 Node.js，数据存储在本地 SQLite 文件中。核心机制包括：通过用户编写的 CLAUDE.md 文件定义 AI 身份并支持热更新；本地运行的 all-MiniLM-L6-v2 模型提供语义搜索，SQLite FTS5 提供全文搜索；编排层支持定时例程、提醒与条件触发的主动消息。仅支持 Anthropic Claude 模型，需用户提供 Claude Code 登录或 Anthropic API key。语音、集成、Command Center 等功能默认关闭，需手动配置密钥开启。
+一个 Node 进程内运行 Claude Agent SDK 的 Web 界面，复用 claude CLI 的同一引擎、系统提示与 CLAUDE.md。自动发现本机 ~/.claude/projects 下的会话并在浏览器或手机上恢复（resume），支持分叉（fork）避免并发覆盖、工具调用逐条审批、文件检查点回退编辑、上下文窗口用量展示与压缩标记、Markdown/HTML 导出；围绕聊天提供 Home 页、Routines、Keep，以及 Diff/Terminal/Files/Preview/Agents 等工作台面板。仅面向 Claude Code 生态，无该生态时不可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地 SQLite 存储全部记忆与对话，本地模型提供语义搜索
-- CLAUDE.md 纯文本身份文件，编辑后即时生效无需重启
-- 编排层支持例程、定时器与条件触发的主动消息
-- 可选集成 Google/Discord/Telegram/MCP 工具服务器
+- 发现并恢复本机 Claude Code 会话，支持浏览器与手机接入
+- 基于文件检查点的消息回退编辑，可保留或回滚文件改动
+- 上下文窗口用量可视化与压缩标记，/context 级明细
+- 工作台面板：Diff 评论回传、终端、子代理监控、开发服务器预览
 
 ## 适用场景
 
-- 自托管一个能记住长期交互历史的 AI 伴侣
-- 编写身份文件定制 AI 的名字、语气与关系设定
-- 让 AI 在约定时间或条件下主动发起消息
+- 在手机或另一台电脑上接着电脑上未完成的 Claude Code 会话
+- 查看并审计 Claude 的每条工具调用、文件 diff 与子代理执行
+- 通过 Tailscale 在外网访问家里机器上的编码会话
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11:  A local-first, single-user AI partner you host yourself — no matter the model. It remembers, keeps a stable identi
-> L15: > **Runtime scope:** Resonant is built specifically for Anthropic's Claude models via the Agent SDK's in-process `q
-> L46: - **Semantic search** — find messages *by meaning*, not just exact words, using a local ML model (`all-MiniLM-L6-v2
+> L3: A self-hosted home for you and Claude. Resonant is an always-on web UI that drives Claude Code: it finds the Claude 
+> L28: - **One Node process** runs the Claude Agent SDK in-process, the same engine as the `claude` CLI, with the same sys
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b8d99adcc128` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ba64e9e7e18b` · [字段定义](../../DATASET.md)*

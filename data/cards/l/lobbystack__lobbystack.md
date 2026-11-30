@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lobbystack/lobbystack) · [官网](https://lobbystack.com) · 组织维护
 
-**面向小企业的开源 AI 电话前台：接电话、订日程**
+**自托管的 AI 电话/聊天前台：接听、预约、留言、转接**
 
-面向诊所、美容、汽修、餐饮等本地服务企业的开源 AI 接待平台（MIT，TypeScript monorepo）。功能覆盖：自然语音接听来电（OpenAI GPT-Live over SIP/WebRTC + Twilio 号码）、基于业务知识库的问答、经 Google Calendar 的预约/改期/取消、人工转接、短信收件箱（短信由人工回复）与统一仪表盘。提供托管云服务，也可自托管并自带 Twilio/OpenAI 兼容 API key；本地开发用 pnpm + Docker Compose，默认带 mock provider。当前仅集成 Google Calendar，不连接其他日历或 CRM。
+MIT 许可的 TypeScript 单体仓库，为商家接听来电与网站聊天、预约、留言并转接人工。含合作伙伴控制台（白标转售、Stripe Connect 计费）、电话号码管理（Twilio/Telnyx）与日历同步（Google Calendar/Cal.com/Calendly）。语音依赖 OpenAI GPT-Live 且暂不支持其他语音模型，智能体可用任意 OpenAI 兼容端点；仅处理呼入电话，不同步 CRM。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 语音 agent 接听来电并处理打断、实时转接
-- 经 Google Calendar 完成预约、改期、取消与提醒短信
-- 业务知识库（文档、FAQ、导入网页）支撑回答
-- 可自托管并自带 Twilio/OpenAI 兼容等 provider 凭证
+- 一个 agent 核心同时服务电话与聊天渠道，工具跨渠道生效
+- 白标合作伙伴控制台，通过自有 Stripe 账户向客户计费
+- REST API、CLI 与 MCP 服务器，支持 Zapier 连接
+- Docker Compose/Railway/自有服务器自托管
 
 ## 适用场景
 
-- 无人接听电话时由 AI 前台代接并预约
-- 把来电、短信、转写、录音和预约集中在一个仪表盘管理
-- 在自己基础设施上自托管并使用自己的 API key
+- 为诊所等商家自动接听来电并完成预约
+- 代理商以自有品牌转售 AI 前台服务给多个客户商家
+- 在浏览器测试通话中验证 agent 配置
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: LobbyStack is an open-source AI receptionist platform for small businesses. It answers phone calls, books appointmen
-> L78: |Voice reception|Inbound phone and browser calls answered by OpenAI GPT-Live, with Twilio phone numbers.|
-> L95: |Voice|OpenAI GPT-Live over SIP and WebRTC, Twilio Elastic SIP Trunking|
+> L5: ### The open-source AI receptionist you can self-host, white-label and resell
+> L7: LobbyStack answers phone calls and website chats for businesses, books appointments, takes messages and transfers ca
+> L55: OpenAI GPT-Live answers inbound calls in 15 languages, on Twilio or Telnyx numbers. It transfers callers to the bus
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e085f60958eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `73472449f5ce` · [字段定义](../../DATASET.md)*

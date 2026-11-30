@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/knecht-works/knecht-cloud) · [官网](https://knecht.works) · 组织维护
 
-**自托管平台：让 AI agent 在隔离沙箱中复现并修复 DDEV 项目 bug**
+**自托管平台：AI 代理在沙箱中复现、修复并验证 DDEV 项目 bug**
 
-面向 DDEV 项目的自托管自动化平台：报告 bug 后，系统在隔离容器中启动项目沙箱，派 AI agent 进入其中复现故障、修改代码修复并自行验证，结果以 pull request 与预览环境返回。每次运行独立容器、网络与数据库；通过 GitHub App 集成交付，配 Nuxt UI 仪表盘与可配置 workflow。自托管于专属 Linux 主机（Ubuntu 24.04，至少 4GB RAM/40GB 磁盘），一键脚本安装，macOS 需经 Lima VM 运行；许可为 Functional Source License 1.1（ALv2 变体）。
+面向开发团队的 bug 自动修复平台：接收 bug 报告后，在隔离容器中启动 DDEV 项目沙箱，AI 代理进入沙箱复现故障、修改代码并自行验证修复结果，最终以 pull request 和预览环境的形式交付。以 GitHub App 形式集成，提供可配置的 workflow 流水线与 Nuxt 构建的 dashboard。要求专用 Linux 主机（Mac 需经 Lima VM），通过 shell 安装脚本部署，数据自托管于用户服务器。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- AI agent 在隔离 ddev 沙箱中复现、修复并自验证 bug
-- 每次运行独立容器、网络与数据库
-- GitHub App 集成，修复以 pull request 加预览环境交付
-- Nuxt UI 仪表盘统一管理项目、运行与 workflow
+- AI 代理自主完成复现→修复→验证的闭环流程
+- 每次运行启动独立容器、网络与数据库的隔离沙箱
+- GitHub App 集成，修复以 pull request 交付并附带预览环境 URL
+- 通过安装脚本一键部署，含 Caddy TLS 与 docker compose
 
 ## 适用场景
 
-- 报告 bug 后让 AI agent 自动复现并提交修复 PR
-- 在隔离环境中验证修复而不影响本地环境
-- 通过预览 URL 检查每次修复运行的结果
+- 让代理自动复现并修复仓库中的 bug 报告
+- 团队自托管维护自有代码数据的自动化修复流水线
+- 通过预览环境检查代理产出的修复结果
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `23f71bd95193` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `df8e873f3f56` · [字段定义](../../DATASET.md)*

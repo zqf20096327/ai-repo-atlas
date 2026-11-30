@@ -2,9 +2,9 @@
 
 ⭐ 771 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 用户提供会话与模型的成本、token 与额度追踪插件**
+**DeepSeek Harness 的成本追踪插件：会话/模型费用与配额**
 
-作为 DSH（DeepSeek Harness）的插件运行，按会话、模型与调用记录成本和 token 用量，并汇总各服务商账户余额、订阅额度与预算。机制上提供多服务商定价同步（DeepSeek 官方价与 OpenRouter 目录）、峰谷时段计费与提醒、父/子 agent 成本归属、缓存命中率与 token 热力图统计、数据导出与本地保留控制。界面支持中英双语与深色主题。安装要求 Node.js ≥ 20、DSH 0.2.0+ 与 pnpm，桌面端另有 PowerShell 安装器。
+面向 DeepSeek Harness（DSH）的插件，按会话、模型与调用追踪成本与 token 用量，聚合账户余额、订阅配额与预算，区分 API 费用与 Plan 等价费用，支持多提供商定价、峰谷提醒、中英双语界面与深色主题。安装要求 Node.js ≥20、DSH ≥0.2.0 与 pnpm；提供 dsh plugin 命令安装、固定 Git 标签安装与 Windows PowerShell 安装器；桌面端使用自带 CLI 与 desktop profile。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按会话/模型/调用维度追踪成本与 token，含父/子 agent 成本归属
-- 峰谷计费时段提醒与日/月/累计预算控制
-- 同步 DeepSeek 官方价格与 OpenRouter 目录，支持自定义费率与倍率
-- 中英双语 UI，统计图表与数据导出
+- 按会话/模型/调用追踪成本与 token，含父子 agent 成本归属
+- 聚合 Codex/ChatGPT、Claude、GLM、Kimi 等订阅配额与多账户余额
+- 峰谷计价提醒、日/月/累计预算与系统通知
+- 中英双语 UI、深色主题与移动端布局
 
 ## 适用场景
 
-- 在使用 DeepSeek Harness 时按会话监控 API 花费与 token 用量
-- 为多个订阅计划（Codex/ChatGPT、Claude、GLM、Kimi 等）统一查看额度与余额
-- 设置预算上限并在峰谷计费切换前收到提醒
-- 导出会话成本数据做趋势与排名分析
+- 追踪 DeepSeek Harness 各会话和模型的花费与 token 用量
+- 为 API 用量设置每日/每月预算并在峰谷切换前收到提醒
+- 集中查看多个模型订阅计划的配额与账户余额
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `52223b0e59c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `45ad434ca274` · [字段定义](../../DATASET.md)*

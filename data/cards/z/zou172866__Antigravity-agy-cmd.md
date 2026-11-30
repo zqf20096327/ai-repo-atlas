@@ -2,9 +2,9 @@
 
 ⭐ 75 · JavaScript · 推送 2026-11-29 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**给 Google Antigravity 桌面/IDE 加护栏与自动路由的插件**
+**Google Antigravity 插件：任务路由与守护规则，防止 agent 提前停止**
 
-面向 Google Antigravity Desktop / IDE 的插件，为内置编码 agent 提供护栏机制：按任务规模路由（小改动直过、大改动先出计划）、Stop-hook 自动重试直到测试通过或达到上限、连续失败时切换只读根因诊断或派发 Boost 子代理、阻止绕过计划审批的硬护栏，以及免费账户配额保护与付费命令默认关闭。附带右侧 Sidecar 面板调整重试上限、测试门与账户档位，支持 SHA-256 校验的自更新，可通过终端 CLI 查询与配置。依赖 Google Antigravity Desktop、Node.js 20+ 与 Python 3.8+。
+为 Google Antigravity Desktop/IDE 提供守护规则与自动路由的插件。按任务规模分流处理（小改动直通、大改动先出计划待批准），通过 Stop-hook 在测试或构建失败时阻止 agent 提前停止并自动重试，重试次数耗尽后转入只读排查；针对免费账户限制付费命令默认关闭、顺序执行以保护配额。提供右侧 Sidecar 面板调节重试上限、测试门禁与账户档位，支持 SHA-256 校验自更新，并提供 CLI 查询与配置命令。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 范围感知路由：小改动直过、3+ 文件改动先出计划等待批准
-- Stop-hook 自动重试与可选交付测试门（支持单轮 skip tests 覆盖）
-- 卡壳熔断：连续失败转入只读诊断，付费档可自动派发 Boost 子代理
-- 右侧 Sidecar 面板实时调整配置，SHA-256 校验自更新与失败回滚
+- Stop-hook 自动重试：测试失败时阻止提前停止，直至通过或到达重试上限
+- 按任务规模自动路由：小改动直通、3+ 文件改动先出计划待批准
+- 免费档保护：付费命令默认关闭，顺序运行主会话以保护周配额
+- Sidecar 面板实时调整重试上限/测试门禁/账户档位，SHA-256 校验自更新
 
 ## 适用场景
 
-- 测试未通过时阻止 agent 提前宣告完成并持续修复
-- 免费账户避免误触付费命令与配额耗尽
-- 多模块大改动强制先出计划并审批后再执行
-- 通过面板调整重试上限、测试门与账户档位
+- 让 Antigravity agent 修改代码时不在测试失败状态下提前收工
+- 免费账户避免误触付费 slash 命令导致任务中途崩溃
+- 批量/多模块改动按模板编排 /swarm 多智能体执行
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **Guardrail & auto-router plugin for Google Antigravity Desktop / IDE: never stop on failing tests · fresh-perspecti
 > L20: **`agy-cmd` puts guardrails around Google Antigravity Desktop / IDE.** Install once and let it watch silently in th
-> L32: Requires **Google Antigravity Desktop**, **Node.js 20+**, and **Python 3.8+**.
+> L22: - **Scope-aware routing**: small edits run straight through, bigger changes ask for a plan first, and batch or mult
+> L110: - **Plan and quota**: Google restricts `/boost` and `/teamwork` to paid tiers, while `/swarm` and `/run-workflow` 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b85e8869a5a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e1272ea4ead8` · [字段定义](../../DATASET.md)*

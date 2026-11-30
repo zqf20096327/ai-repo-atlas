@@ -2,9 +2,9 @@
 
 ⭐ 135 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/moonlight-lupin/agent-skills) · [官网](https://hermes-agent.nousresearch.com) · 个人维护
 
-**为 Hermes Agent 提供按领域组织的 AI agent 技能与插件集**
+**面向 Hermes Agent 的跨领域 agent 技能与插件集合**
 
-面向 Hermes Agent 的技能与插件仓库，按 creative、research、mlops、productivity、agent-ops、devops 等领域目录组织，每个技能独立成文件夹、自选安装。技能以 SKILL.md 格式编写，覆盖深度研究、语义检索、多模型对比评测、文件整理、票据报销 PDF 生成等；插件部分提供基于 BM25 的技能检索（top-K 注入控制 token 开销）、会话历史转 markdown wiki 的维护工具，以及带创建门控的开发流水线。技能的工作流与脚本可被其他平台 agent 改编使用。
+按领域组织的 AI agent 技能库：研究（deep-research、实体调查、RAG 检索）、创意（fal.ai 图像/视频流水线）、生产力（文档转换、决策日志、收据整理）、agent-ops（日志分析、token 开销审计、技能治理）等 30 余个技能，每个技能自包含于独立文件夹、可按需选取安装。另附 Hermes Agent 插件：BM25 技能检索、对话历史转 markdown wiki（lumen）、技能创建管控（assay）。技能编写基于 Hermes 的 SKILL.md 格式与工具架构，但工作流可映射到其他 agent 平台。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 33 个自包含技能按领域目录组织，逐个文件夹安装
-- skill-retrieval 插件用 BM25 从技能目录中检索 top-K 注入提示词
-- deep-research 技能含四标签证据纪律与确定性校验门
-- lumen 插件把会话历史维护为带来源归属的 markdown wiki
+- 30+ 自包含技能，按 research/creative/productivity/devops/agent-ops 等领域组织
+- skill-retrieval 插件以 BM25 检索替代全量技能列表注入，降低输入 token 开销
+- lumen 插件将对话历史与记忆维护为带来源归属的 markdown wiki
+- 技能可移植：映射工具名后可适配 Claude Code、Codex、LangGraph 等平台
 
 ## 适用场景
 
-- 给 Hermes Agent 添加研究、评测、自动化等现成技能
-- 技能目录过大时用检索插件控制每轮 token 开销
-- 把 agent 会话历史整理成可持续维护的 wiki
+- 为 Hermes Agent 补充研究与生产力类工作流技能
+- 技能库变大后用 BM25 检索按轮次注入最相关技能
+- 把 agent 对话历史整理成带引用的 wiki 知识库
+- 将现有技能工作流迁移到其他 agent 平台
 
 ## 场景标签
 
-`工作流自动化` `模型评测` · 领域:效率与自动化
+`RAG` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: A collection of AI agent skills built for Hermes Agent, organised by domain. Each skill is self-contained in its own
-> L67: A Hermes plugin that scales skill usage to large libraries. As a skill catalog grows past a few dozen entries, the 
+> L9: > **Portability:** These skills are written for Hermes's tool architecture (`web_search`, `web_extract`, `terminal`,
+> L63: Beyond skills, the repo ships installable Hermes Agent plugins under `plugins/`.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8a419944edfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `c78323802222` · [字段定义](../../DATASET.md)*

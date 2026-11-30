@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/haabe/mycelium) · [官网](https://github.com/haabe/mycelium/blob/main/docs/get-started.md) · 个人维护
 
-**Claude Code 插件：用四问门槛约束 AI 编程代理先验证再动工**
+**给 AI 编码代理加发现流程门禁的 Claude Code 插件**
 
-构建于 Claude Code 的插件，文件与技能可移植到 opencode、Codex、Cursor。机制为钩子式门槛：代理在目的/spec 未写入仓库前无法创建新源码文件；交付需打开写明理由的 delivery diamond；面向真人发布需记录触达对象。通过 /mycelium:start 回答四个问题（问题、对象、假设、证伪信号）生成 spec，答案以 YAML 留存于仓库，git 中可回溯。限制：每个仓库只问一次、schema 随小版本变动、pre-1.0，多画布协同未实现；约每会话消耗六千 token。卸载为 /plugin uninstall。
+Claude Code 插件，在编码代理写第一行源码前强制回答四个发现问题（问题是什么、谁有、假设什么、什么能证伪），答案以 YAML 规格写入仓库；此后代理创建新文件需交付菱形及理由记录，密钥文件阻止提交推送。依赖 Claude Code 登录运行，文件与技能可移植到 opencode、Codex、Cursor。常驻约六千 token/会话。仍处 pre-1.0，schema 与技能名在次版本间变动。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 创建新源码文件前强制完成四问 spec，答案留存仓库
-- 交付/发布/新 diamond 各有带理由的钩子门槛，可显式跳过且需用户同意
-- 文件与技能可移植到 opencode、Codex、Cursor
-- 卸载后画布保留为普通 YAML 可读
+- 首文件门禁：未回答四个发现问题前代理无法新建源文件
+- 交付菱形机制：建产品前须写下理由，支持 prototype 声明豁免
+- 阻止代理提交写入文件中的密钥，且无关闭开关
+- 六层结构图（Purpose 到 Market 反馈），画布以纯 YAML 留存
 
 ## 适用场景
 
-- 我想让 AI 编程代理在动手前先写清问题和假设
-- 我想把产品决策的理由留在 git 里供日后回看
-- 我想在周末项目里用轻量门槛避免构建错误的东西
+- 周末 vibe coding 前强制写下假设，避免做出没人要的东西
+- 让 AI 编码代理在写代码前先记录构建理由到 git
+- 团队在代理工作流中引入 discovery 与 DORA 度量
 
 ## 场景标签
 
- · 领域:开发工具/AI 编程代理流程治理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: Built on Claude Code, where the gates are structural. The files and skills port to opencode, Codex and Cursor.
-> L44: It puts the questions where your agent works, and it makes the agent earn its first source file.
-> L87: Some hooks hold work back, and here is what each kind holds. Before anything is written down, the agent cannot crea
+> L48: Nothing is held in a repo until Mycelium is set up in it. `/mycelium:start` does that, and a repo you clone may alr
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5696c364bc60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `63b5468aea58` · [字段定义](../../DATASET.md)*

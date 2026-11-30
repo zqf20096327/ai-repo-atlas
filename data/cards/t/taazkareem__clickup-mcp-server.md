@@ -2,9 +2,9 @@
 
 ⭐ 55 · Dockerfile · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/taazkareem/clickup-mcp-server) · 个人维护
 
-**连接 ClickUp 与 AI Agent 的 MCP 服务器**
+**把 ClickUp 项目管理接入 AI agent 的 MCP 服务器**
 
-基于 Model Context Protocol 的 ClickUp 集成服务器，让 AI Agent 通过自然语言管理任务、清单、冲刺、评论、标签、空间、列表、文件夹、文件、文档、聊天与时间追踪。提供 MCP 规范 OAuth 2.1 与 API Key 混合认证、多账户/多工作区支持、任务与文档的全 CRUD、模糊搜索自动解析实体等功能。覆盖 Cursor、VS Code、Claude、Claude Code、n8n、Codex 等多种 MCP 宿主。限制：该项目已从开源转为付费模式，需 License Key（月付 $9/年付 $59/买断 $89）。
+一个 Model Context Protocol (MCP) 服务器，将 ClickUp 工作空间暴露给 AI agent：提供任务 CRUD、清单、sprint、评论、标签、空间/列表/文件夹、文档、聊天频道、时间跟踪、目标与 OKR、视图和任务模板等工具，支持自然语言日期与全局模糊搜索自动解析实体。支持多账户工作空间与 OAuth 2.1/API Key 混合认证，提供远程 HTTPS 端点与本地 stdio 两种接入方式。该项目已从开源转向付费授权模式，需购买许可证密钥后使用。README 按宿主（Grok Bot、Meta Muse、ChatGPT Dots、Claude Duet 等）分别给出配置步骤。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- MCP 规范 OAuth 2.1 与 API Key/Team ID 混合认证，多账户单会话管理
-- 任务全 CRUD、批量操作、嵌套子任务、清单、冲刺、自然语言日期
-- 跨任务/列表/文件夹/空间的分层全局模糊搜索，自动解析无需 ID
-- 支持 Cursor、VS Code、Claude、Claude Code、n8n、Codex、Docker 自托管等多种接入方式
+- 覆盖任务、文档、聊天、时间跟踪、目标 OKR、视图与模板的 MCP 工具集
+- 多账户支持：单会话内管理多个已授权工作空间
+- OAuth 2.1 与 API Key/Team ID 混合认证，会话隔离缓存
+- 提供远程 Streamable HTTP 端点与 npx 本地 stdio 两种运行方式
 
 ## 适用场景
 
-- 在 IDE 的 AI Agent 中直接创建和管理 ClickUp 任务
-- 通过对话式 Agent 追踪工时、评论和冲刺进度
-- 在 n8n 等自动化工作流中接入 ClickUp 操作
+- 让 AI agent 通过对话创建、更新、检索 ClickUp 任务
+- 在每日晨报或工作流中整合 ClickUp 任务状态
+- 在 ChatGPT/Claude 等 agent 中配置自定义 MCP 连接器管理项目
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:项目管理/LLM 基础设施
 
 ## 证据(README 行号)
 
+> L12: **Properly Connect ClickUp to AI Agents and Agentic Workflows**
 > L14: _A high-performance Model Context Protocol (MCP) server for managing tasks, checklists, sprints, comments, tags, sp
-> L23: |•&nbsp;Features •&nbsp;Premium&nbsp;Access •&nbsp;Available&nbsp;Tools •&nbsp;Adv.&nbsp;Config •&nbsp;FAQ •&nbsp;D
+> L63: This project transitioned from open-source to a paid model for sustainable full-time development and priority suppo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `86d92a491f10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `5673bd504438` · [字段定义](../../DATASET.md)*

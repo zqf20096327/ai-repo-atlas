@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/jgouviergmail/LIA-Assistant) · [官网](https://lia.jeyswork.com/) · 个人维护
 
-**自托管个人 AI 助手：整合邮件/笔记并准备下一步行动**
+**自托管的个人/家庭多 agent 对话助手，整理邮件与会议记忆**
 
-LIA 是一个自托管的多 agent 对话助手，用 LangGraph 编排，带 Human-in-the-Loop 审批流程。它聚合邮件、会议笔记与未完成承诺，生成会话简报、邮件草稿供用户审阅后发送；提供长期记忆提取、个人文档库（pgvector+BM25 混合检索、OCR）、20+ 格式文档索引与会议记录。以引导式 install.sh 安装，需 Docker Compose，支持 LAN 或生产部署（含 Raspberry Pi ARM64 多架构镜像）。AGPL v3 许可，安装时需 Anthropic 与 DeepSeek 密钥。
+自托管的个人 AI 助手平台：将邮件、会议记录、待办与文档汇入关系视图，提供长期记忆、个人日志、知识空间（混合检索）、多 agent 编排与人审批准（Human-in-the-Loop）机制，覆盖 6 种语言。通过引导式安装脚本部署在用户自己的服务器上，要求 Linux 主机与 Docker Compose、Git、Python；安装过程请求 Anthropic 与 DeepSeek 密钥，Gemini 密钥为可选。许可证为 AGPL v3，软件免费但托管与连接的服务可能产生费用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LIA 是一个自托管的多 agent 对话助手，用 LangGraph 编排，带 Hum
 
 ## 能力要点
 
-- LangGraph 编排的多 agent 助手，邮件草稿等操作需人工审批
-- 长期记忆提取、个人画像与多层个人日志（ADR 文档驱动）
-- 个人知识空间：20+ 格式文档、pgvector+BM25 混合检索、OCR
-- 引导式安装器支持 LAN/反向代理/Caddy 托管 HTTPS 三种暴露方式
+- LangGraph 多 agent 编排与 Human-in-the-Loop 审批机制
+- 长期记忆自动抽取、可编辑导出（CSV/JSON），个人日志分层生成用户画像
+- 知识空间支持 20+ 文档格式、pgvector+BM25 混合检索、OCR 扫描件、云盘同步
+- 引导式 install.sh 部署，支持 LAN/反向代理/Caddy HTTPS，多架构镜像含 Raspberry Pi ARM64
 
 ## 适用场景
 
-- 把邮件、会议记录和待办聚合起来，为下一次谈话准备简报
-- 自托管一个数据不出自己服务器的家庭 AI 助手平台
-- 用带审批流程的助手起草并审核邮件与回复
+- 会面前汇总与某人的往来邮件、会议纪要和待办承诺
+- 自建服务器上托管家庭/个人的 AI 助手并管理记忆与文档
+- 邮件草稿先审阅批准再发送，AI 操作全程可控
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `RAG` `OCR` · 领域:对话与助手
+`AI 助手` `多智能体` `Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4: This free, open-source, self-hosted AI assistant brings your emails, meeting notes and open commitments into view, t
-> L10: LIA brings these two worlds together and creates her own category: a personal, family and sovereign AI platform fro
 > L159: |Act, under your control|Orchestration, approvals, calls, creation, browser work and tickets|
+> L183: - Personal document bases in 20+ formats with hybrid search (pgvector cosine + BM25), Google Drive and OneDrive fo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6207602f4806` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `06e238eeeb6d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/zi-yue-1129/ai-discord-bot-PigPig) · [官网](https://zi-yue-1129.github.io/ai-discord-bot-PigPig/) · 个人维护 · 中文 README
 
-**基于多模态 LLM 的 Discord 对话机器人：自然语言交互与社区功能**
+**多模态 LLM Discord 机器人：自然语言交互与多媒体功能**
 
-以 Python 编写的 Discord 机器人，接入 LLM 提供自然语言对话，支持视觉问答（VQA）、AI 图像生成、频道对话摘要等 AI 能力；同时提供 YouTube 音乐播放、提醒、日程管理、餐厅推荐、GIF 搜索等社区功能。具备长期记忆系统（语义检索历史对话，可选用 Qdrant 向量库）、三级继承的系统提示词管理与自动更新机制。模型来源支持本地多模态模型及可选的 Anthropic/OpenAI/Gemini API key。安装需 Python 3.11+ 与 FFmpeg，通过 git clone 源码运行。
+基于 Python 的 Discord 机器人，通过 LLM 提供自然语言对话，支持视觉问答与 AI 图像生成。核心机制包括：基于语义检索的长期对话记忆（可搭配 Qdrant 向量数据库）、多 Agent 协作叙事、按服务器/频道分层的系统提示词管理。同时提供音乐播放、餐厅推荐、提醒、日程管理等工具模块。需自备 Discord bot token 与模型 API key，通过 git clone 源码部署，MIT 许可。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- LLM 自然语言对话，支持 VQA 与 AI 图像生成
-- 长期记忆系统：语义检索历史对话，可选 Qdrant 向量库
-- 三级继承的每服务器/频道系统提示词定制
-- 音乐播放、提醒、日程、餐厅推荐、摘要等社区功能模块
+- 多模态能力：视觉问答（VQA）与文本生成/编辑图像
+- 长期记忆系统：语义检索对话历史提供上下文
+- 支持 Anthropic Claude、OpenAI GPT、Google Gemini 及本地多模态模型
+- 音乐播放支持 YouTube/SoundCloud/Spotify 链接与音效、歌词
 
 ## 适用场景
 
-- 为 Discord 社区添加可对话、能看图和生成图片的 AI 机器人
-- 让机器人记住并检索频道历史对话以提供上下文
-- 在服务器内听 YouTube 音乐、设提醒和管理日程
+- 给 Discord 社区添加可自然语言对话的 AI 机器人
+- 在群聊中生成和编辑图片、总结频道讨论
+- 服务器内播放音乐并管理歌单与点歌频道
+- 用自然语言设置提醒、维护服务器日程
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `Agent 记忆` `多智能体` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L11: PigPig is a powerful, multi-modal Discord bot powered by Large Language Models (LLMs). It's designed to interact wi
 > L25: * 🧠 **AI-Powered Conversations**: Utilizes advanced LLMs for natural language understanding and generation.
 > L26: * 🖼️ **Multi-modal Capabilities**: Supports visual question answering (VQA) and AI image generation.
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f18f80568bed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b02cf177b23b` · [字段定义](../../DATASET.md)*

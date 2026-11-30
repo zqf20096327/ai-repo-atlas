@@ -1,10 +1,10 @@
 # tensorforger/ComfyUI-Steppe
 
-⭐ 106 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护
+⭐ 106 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 个人维护
 
-**ComfyUI 潜空间生成式放大节点：图像视频 2×/4× 上采样与 2× 帧率**
+**ComfyUI 潜空间生成式放大节点：图像视频 2×/4× 放大与帧率翻倍**
 
-面向 ComfyUI 用户提供的一组自定义节点，在 Wan 2.1 / Qwen-Image VAE 潜空间直接运行生成式上采样模型：单步生成放大后的 latent，由 VAE 直接解码，无需对基础模型做第二次去噪采样。支持图像与视频的 2× 分辨率、链式 4×、以及 latent 帧插值 2× 帧率；通过 hff 参数控制锐度，提供 200M 1-step、200M base、20M lite 三个模型，首次使用时自动从 Hugging Face 下载。附纯 PyTorch 的 steppe Python 包可脱离 ComfyUI 使用。不支持 Wan 2.2 5B VAE 及 FLUX/SD3/SDXL latent。
+面向 ComfyUI 用户的潜空间放大器：在 Wan 2.1 / FLUX.2 / Qwen-Image 等模型的 VAE 潜空间上直接运行小型生成模型，输出放大后的 latent 并由 VAE 直接解码，无需二次采样或 hires fix。支持图像/视频 2x 分辨率、视频 2x 帧率（潜空间插帧）、单步约 45ms、hff 锐度控制、链式放大到 4x。安装走 ComfyUI-Manager、comfy CLI 或手动 git clone；另提供不依赖 ComfyUI 的纯 PyTorch Python 包。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单步生成式 latent 上采样，VAE 直接解码，无需二次采样
-- 支持 2× 分辨率、链式 4×，以及 2× 帧率的 latent 帧插值
-- hff 高频特征参数控制细节与锐度
-- 提供独立于 ComfyUI 的纯 PyTorch steppe 包
+- 单步放大并直接由 VAE 解码，无需第二次采样
+- 支持 Wan 2.1 VAE 与 FLUX.2 VAE 两族模型（含 Qwen-Image、Krea 2、MOSS-Image 等）
+- 视频 2x 分辨率与 2x 帧率单次完成
+- 节点首次使用时自动从 Hugging Face 下载模型
 
 ## 适用场景
 
-- 放大 Wan 2.1 / Qwen-Image 生成的图像到更高分辨率
-- 将 Wan 2.1 视频同时放大分辨率并提升帧率
-- 在 ComfyUI 工作流中替代 hires fix 的二次采样流程
+- 给 Wan 2.1 生成的视频做 2x 分辨率和 2x 帧率放大
+- 把 ComfyUI 出图链式放大到 3840x5120
+- 在不装 ComfyUI 的 Python 项目里调用放大模型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Steppe** is a family of *generative latent upscalers*: small generative models trained only for upscaling, which
-> L17: - **One step**: about 45 ms for a 1024 px image with the default model. Most of the time goes to the VAE decode.
-> L121: resolution. Steppe is a generative model itself: a window transformer on the full resolution latent grid generates
+> L73: |**Steppe Upscale Latent**|Upscales a `LATENT`: `spatial` 2x resolution, `temporal` 2x frame rate (Wan 2.1), `hff`,
+> L77: Basic graph: `KSampler → Steppe Upscale Latent → VAE Decode`. Images and videos use the same node.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `e96ae70cd1ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `16cb10d13566` · [字段定义](../../DATASET.md)*

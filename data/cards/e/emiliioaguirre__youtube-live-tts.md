@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/emiliioaguirre/youtube-live-tts) · 个人维护
 
-**YouTube 直播弹幕实时转语音工具，调用 ElevenLabs 语音**
+**把 YouTube 直播聊天实时朗读出来的 TTS 工具**
 
-面向主播的直播工具：实时监听 YouTube 直播聊天消息，经消息队列防重叠后调用 ElevenLabs API 将弹幕转换为语音播放，支持自定义 "{author} says: {message}" 模板、每用户冷却与长度限制的反刷屏、Web 仪表盘配置监控、英文/西语界面与 Windows/macOS/Linux 运行。技术栈为 FastAPI 后端 + Next.js 前端，需自备 ElevenLabs API key，依赖 Python 3.12 与 Bun 安装运行。
+面向主播的直播工具：监控 YouTube 直播聊天消息，调用 ElevenLabs API 将消息合成为语音并从默认音频设备实时播放，支持自定义朗读模板、消息队列防重叠、按用户冷却与长度限制的防刷屏机制。提供 Web 仪表盘配置与监控，支持英/西双语界面与深浅色主题。前后端分离架构（FastAPI + Next.js），跨 Windows/macOS/Linux 运行，需用户自备 ElevenLabs API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实时监听 YouTube 直播聊天并转为语音
-- 消息队列防止音频重叠，支持每用户冷却与长度限制
-- Web 仪表盘配置与监控，英文/西语双语界面
-- 自定义 "{author} says: {message}" 播报模板
+- 实时监控 YouTube 直播聊天并经 ElevenLabs API 合成语音朗读
+- 消息队列防音频重叠，按用户冷却与长度限制的防刷屏机制
+- 浏览器仪表盘配置监控，自定义 "{author} says: {message}" 模板
+- 跨平台（Windows/macOS/Linux），支持英语与西班牙语界面
 
 ## 适用场景
 
-- 直播时让弹幕内容自动读出来
-- 通过 Web 界面配置播报模板与防刷屏规则
-- 跨 Windows/macOS/Linux 在本地运行直播语音工具
+- 直播时不想手动读弹幕，让 AI 语音代读观众消息
+- 外语直播中用西语/英语语音朗读聊天
+- 为主播设置个性化的朗读模板与防刷屏规则
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Let your chat speak for itself. Real-time text-to-speech for YouTube live streams, powered by ElevenLabs.
-> L10: - **AI-powered voices:** High-quality TTS with ElevenLabs API
+> L5:  Let your chat speak for itself. Real-time text-to-speech for YouTube live streams, powered by ElevenLabs.
+> L19: - **AI-powered voices:** High-quality TTS with ElevenLabs API
+> L82: 4. Press **Start**. Chat messages are read aloud through your default audio device.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b66aba5d2a40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `eacc984ed0f3` · [字段定义](../../DATASET.md)*

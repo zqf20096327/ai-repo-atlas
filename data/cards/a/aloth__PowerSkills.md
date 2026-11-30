@@ -2,9 +2,9 @@
 
 ⭐ 53 · PowerShell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/aloth/PowerSkills) · [官网](https://github.com/aloth/PowerSkills#readme) · 个人维护
 
-**给 AI agent 的 Windows PowerShell 技能工具箱：输出结构化 JSON**
+**给 Windows 上的 AI agent 提供 PowerShell 结构化技能工具箱**
 
-面向 AI agent 的 Windows 能力工具集，以 PowerShell 技能形式提供 Outlook 邮件/日历（COM）、Microsoft 365（Work IQ CLI）、Edge 浏览器自动化（CDP）、桌面操作（截图/窗口/按键）与系统控制（shell/进程）五大技能，所有命令返回统一 JSON 信封（status/exit_code/data/timestamp）。每个技能含 SKILL.md 供 agent 自主发现，支持 npx skills add 安装或 git clone 后经 powerskills.ps1 调度，也可单独调用各技能脚本。要求 Windows 10/11 与 PowerShell 5.1+，无其他依赖；outlook/browser 技能分别需 Outlook 与开启调试端口的 Edge。
+面向构建 AI agent 的开发者的 Windows 能力工具集：将 Outlook 邮件日历（COM）、Microsoft 365（Work IQ CLI，覆盖邮件/日历/Teams/SharePoint/OneDrive）、Edge 浏览器（CDP 协议）、桌面（截图/窗口/按键）与系统（shell/进程）封装为独立 PowerShell 技能，每项技能带 SKILL.md 供 agent 自发现，所有命令输出统一 JSON 结构。要求 Windows 10/11 与 PowerShell 5.1+，无额外依赖；browser 技能需 Edge 开启远程调试端口。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 五大技能：outlook/workiq/browser/desktop/system，全部返回统一 JSON 信封
-- 每个技能含 SKILL.md，供 agent 结构化能力自发现
-- 支持 powerskills.ps1 统一调度或各技能脚本独立调用
-- 声明无依赖，仅需 Windows 10/11 与 PowerShell 5.1+
+- 5 个技能（outlook/workiq/browser/desktop/system）各自独立可调用
+- 所有命令返回统一信封的 JSON 输出
+- 每个技能附 SKILL.md，支持 agent 结构化能力发现
+- 支持 npx skills add 或 git clone 两种安装方式
 
 ## 适用场景
 
-- 让 AI agent 读写 Outlook 邮件与日历
-- 让 agent 通过 CDP 自动化 Edge 浏览器（标签页等操作）
-- 为 agent 提供截图、窗口管理与 shell 命令执行能力
+- 让 agent 代收发 Outlook 邮件与管理日历
+- 通过 CDP 自动化 Edge 浏览器操作
+- 为 agent 提供截图、窗口与按键等桌面控制能力
+- 在 agent 流程中执行 shell 命令并获取系统信息
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L12: Windows capabilities for AI agents — Outlook, Edge browser, desktop automation, and shell commands as structured JS
-> L116: Each skill has a `SKILL.md` with action documentation. Point your agent to `skills/<name>/SKILL.md` for structured
-> L126:     description: Windows automation via PowerShell (Outlook, Edge, desktop)
+> L13: Windows capabilities for AI agents — Outlook, Edge browser, desktop automation, and shell commands as structured JS
+> L119: Each skill has a `SKILL.md` with action documentation. Point your agent to `skills/<name>/SKILL.md` for structured
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `66dd164eb781` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d7a0dfbf7c4e` · [字段定义](../../DATASET.md)*

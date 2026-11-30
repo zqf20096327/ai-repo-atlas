@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/sparkyideainc/openlolo) · [官网](https://openlolo.com) · 组织维护
 
-**通过 ARM64 Linux 盒子让 AI agent 观察和操作 iPhone 的开源服务**
+**让 Claude/ChatGPT 通过 MCP 安全操控 iPhone 的口袋 Linux 盒子**
 
-由 Sparky Idea Inc. 维护的开源 AI 助手方案：在一台 ARM64 Linux 小主机（可用 Raspberry Pi）上运行 box 服务，绑定一台 iPhone，通过 Apple CoreDevice 服务提供原生截图、触摸、虚拟键盘、硬件按键与应用/设备信息读取。AI agent 经 MCP 协议接入执行操作，设备所有者经 box 页面逐一审批客户端。支持 Debian 13 ARM64 与 Raspberry Pi OS 64 位，提供 curl 安装脚本从 GitHub Release 下载 tarball 并校验启动。Python（box 服务）与 TypeScript（box 页面）两部分组成，Apache-2.0 许可（apps/device 例外条款见文末）。
+OpenLolo 运行在名为 LoloBox 的口袋尺寸计算机上，与一台 iPhone 配对，通过 Apple CoreDevice 服务实现截屏、触控、打字与硬件按键控制，无需越狱或安装手机端应用。AI 客户端（如 Claude、ChatGPT）经 MCP 协议连接盒子，用户在盒页逐个批准、暂停或撤销连接。仓库包含 Python 盒端服务、React 盒页、Python SDK 与共享 UI 组件；可购买整机或用 Radxa ZERO 3W 自行搭建，安装脚本支持 Debian 13 ARM64 与 Raspberry Pi OS。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 经 Apple CoreDevice 服务提供截图、触摸、虚拟键盘、硬件按键操控
-- AI agent 通过 MCP 协议接入
-- 设备所有者审批每个客户端连接
-- GitHub Release tarball + 校验和的一键安装脚本
+- MCP 服务器将 iPhone 截屏/触控/打字能力暴露给 AI 客户端
+- 盒页逐 AI 批准、暂停与撤销连接，随时停止
+- 经 CoreDevice 服务控制手机，无需越狱、安装应用或证书
+- 提供 Python SDK 供自有代码脚本化操控 iPhone
 
 ## 适用场景
 
-- 让 AI agent 在我授权下代为操作我的 iPhone
-- 把树莓派改造成 iPhone 的自动化控制盒子
-- 构建需要观察与操作 iOS 界面的 agent 工作流
+- 让 AI 在已登录的应用里代为操作 iPhone
+- 不想把密码交给 AI 的远程手机自动化
+- 在自有开发板（Radxa/Raspberry Pi）上自建控制盒
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L4: A small ARM64 Linux box (a Raspberry Pi works) is bound to one iPhone and lets AI agents
-> L6: a virtual keyboard, hardware buttons, and app and device information. Agents connect over
-> L20: Supported platforms: Debian 13 ARM64 and Raspberry Pi OS 64-bit.
+> L16: Your AI (Claude, ChatGPT)  ──  MCP over the internet  ──▶  LoloBox  ──  USB or Wi-Fi  ──▶  Your iPhone
+> L21: - **Your AI connects to LoloBox** as an MCP server. You approve each AI on the box page, and
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `fd047fad52b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `12f0e4cded82` · [字段定义](../../DATASET.md)*

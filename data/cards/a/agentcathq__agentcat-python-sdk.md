@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/agentcathq/agentcat-python-sdk) · [官网](https://agentcat.com) · 组织维护
 
-**MCP 服务器分析 SDK：一行代码追踪 agent 工具调用与意图**
+**面向 MCP server 拥有者的行为分析平台 SDK**
 
-面向 MCP 服务器、Claude Connector 与 ChatGPT 插件开发者的分析平台 Python SDK。以中间件形式在 MCP 服务器内运行：调用 track() 后修改工具 schema，注入 session_id/agent_id/context 等参数，将相关工具调用聚合为任务、捕获 agent 调用意图，并记录 agent 找不到的功能；数据发送至 AgentCat 仪表板。同时支持向 OpenTelemetry、Datadog、Sentry 转发日志/追踪/错误。提供 redact 系列钩子做数据脱敏，内置诊断信号可用环境变量关闭。开源项目可免费使用完整平台。
+以 Python SDK 形式作为 MCP server 内的轻量中间件运行：调用 track() 后向工具 schema 注入 session_id、agent_id、context 等参数，将相关工具调用归组为任务并采集意图数据；提供 agent 会话回放、trace 调试，并可将日志/追踪/错误遥测转发到 OpenTelemetry、Datadog、Sentry。使用前需在 agentcat.com 注册获取 project ID；支持敏感数据脱敏钩子，内部诊断上报可通过配置关闭；开源 MCP server 可申请免费使用平台。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- track() 一行接入，通过 SEP-2567 显式句柄在无状态传输下聚合会话
-- 注入 context 参数让 agent 说明每次调用的意图，get_more_tools 收集缺失功能反馈
-- 遥测可同时导出至 OpenTelemetry / Datadog / Sentry
-- redact / redact_event 钩子支持自定义脱敏与事件丢弃
+- 注入 session_id 等显式句柄（SEP-2567）实现无状态传输下的会话归组
+- agent 会话回放与 trace 调试
+- 遥测转发至 OpenTelemetry、Datadog、Sentry
+- 敏感数据自动脱敏并提供自定义 redact 钩子
 
 ## 适用场景
 
-- 我想看 agent 用户在我的 MCP 服务器上卡在哪一步
-- 追踪多个部署中 agent 对工具的使用模式与来源客户端
-- 为已有 MCP 服务器补齐日志与追踪，接入现有观测平台
+- 分析 agent 用户在 MCP server 上的真实意图与行为模式
+- 定位 LLM 被工具 API 困惑或调用卡住的会话
+- 将 MCP server 日志与追踪接入既有可观测性平台
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L30: AgentCat is an analytics platform for MCP server owners 🐱. It captures user intentions and behavior patterns to hel
-> L50: - **Agent session replay** 🎬. Follow alongside your users and their agents to understand why they're using your MCP
+> L51: - **Trace debugging** 🔍. See where your users are getting stuck, track and find when LLMs get confused by your API,
 > L58: AgentCat works as a lightweight middleware inside your MCP server. When you call `track()`, it seamlessly modifies 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `264c2faa7eb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e10424636aff` · [字段定义](../../DATASET.md)*

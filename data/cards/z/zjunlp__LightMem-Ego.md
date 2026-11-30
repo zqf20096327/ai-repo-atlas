@@ -2,9 +2,9 @@
 
 ⭐ 133 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zjunlp/LightMem-Ego) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
 
-**面向智能眼镜与手机的自我中心多模态 AI 记忆系统**
+**为智能眼镜与手机用户提供可自托管的日常多模态记忆系统**
 
-开源、可自托管的多模态记忆系统：从 Rokid AI 眼镜或手机持续采集第一视角视频帧与音频，按对齐时间线组织为三层记忆（当前场景 M_cur、短期微事件 M_st、长期事件记忆 M_lt），长期层由 EM²Mem 引擎（EMNLP 2026 Findings）以事件为检索单元构建情景与语义图。用户可在眼镜 HUD 或网页同一会话中提问，回答附带时间戳的视觉与转录证据。标准部署为 docker compose 自托管，需外部 OpenAI 兼容 LLM 端点与讯飞 ASR 凭证；视觉检索与本地 Qwen（vLLM）为可选附加，需 GPU。评测基于 27 个查询的小规模原型数据集，测量结果而非公开榜单。
+面向智能眼镜/手机的自托管多模态记忆系统：持续采集第一人称摄像头帧与麦克风音频，按当前、短期微事件、长期片段三层组织记忆，所有模态共享同一条会话时间线，回答附带带时间戳的视觉与转录证据。后端为 FastAPI 流水线，前端为 React 19 记忆工作台（浏览/编辑记忆、版本回滚、JSON/TXT 导入导出、视频上传问答），支持中英文界面；长时记忆层 M_lt 由 EM²Mem 驱动，属 ZJUNLP LightMem 项目家族，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 眼镜/手机第一视角流式采集与统一会话时间线（帧、音频、ASR 转录）
-- 三层记忆架构：M_cur / M_st / M_lt，长期层由 EM²Mem 事件中心记忆引擎驱动
-- 回答附带时间戳视觉与转录证据（memory-grounded answers）
-- docker compose 一键自托管全栈，眼镜端提供 APK
+- 三层记忆（current/short-term/long-term）与统一会话时间线
+- 每个回答附带时间戳视觉与转录证据
+- Web 记忆工作台支持编辑、回滚、导入导出与视频上传问答
+- docker compose 一键启动完整 Web UI 与后端流水线
 
 ## 适用场景
 
-- 戴着眼镜问『我的工牌放哪了』，找回看过位置的带证据回答
-- 回溯当天对话与行程，生成生活摘要
-- 长期积累后询问习惯性日常与偏好
-- 无眼镜时用手机浏览器摄像头/麦克风体验完整流程
+- 戴眼镜日常记录，随时口头提问回忆经历
+- 从网页端对同一实时会话输入文字提问
+- 上传一段视频离线构建记忆后回放提问
+- 浏览并修正系统存储的事件记忆
 
 ## 场景标签
 
-`Agent 记忆` `多模态` · 领域:Agent 开发
+`Agent 记忆` `多模态` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L68: - 🎥 **Always-on egocentric capture** — streams first-person camera frames and microphone audio from Rokid AI Glasse
-> L71: - 🔍 **Memory-grounded answers** — every answer ships with the timestamped visual and transcript evidence behind it.
-> L207:                   ├─► Stream API ─► M_cur ─► M_st ─► M_lt ─► Retrieval ─► Answer + Evidence
+> L3:  An open-source, self-hostable multimodal memory system for smart glasses and phones.
+> L71: - 🎥 **Always-on egocentric capture** — streams first-person camera frames and microphone audio from Rokid AI Glasse
+> L72: - 🧠 **Three-tier memory** — a rolling *current* memory, *short-term* micro-events, and consolidated *long-term* epi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `beb3155315b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b453d72339c4` · [字段定义](../../DATASET.md)*

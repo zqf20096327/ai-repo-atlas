@@ -1,10 +1,10 @@
 # JK-Ai-Era/octopi
 
-⭐ 116 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/JK-Ai-Era/octopi) · 个人维护 · 中文 README
+⭐ 116 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/JK-Ai-Era/octopi) · 组织维护 · 中文 README
 
-**可嵌入的 Agent 引擎：为产品提供会话运行时与治理**
+**面向开发者嵌入产品的 agent 运行时引擎**
 
-Octopi 定位为可嵌入的 agent 引擎：宿主产品保留身份与权限边界（Principal/Intent/IAM），引擎提供会话持久化、记忆基底（Memory/Cognition/Wisdom 存于 SQLite）、上下文管线、工具治理与监督运行。Agent 以目录形式定义（Markdown 人设与技能），CLI 提供初始化向导、TUI 聊天与网关服务，Web 控制台支持浏览器配置。要求 Node.js ≥ 24，以 npm 包分发，支持 personal/organization/multi-organization 部署模式。
+Octopi 定位为可嵌入的 agent 引擎：宿主产品持有身份与 IAM，引擎提供会话、运行、记忆/认知/智慧基座（SQLite 存储）、上下文管线、工具治理与监督等运行时能力。安装方式为 npm 全局安装 octopi-agent，需 Node.js ≥24；通过 CLI/Web 向导完成初始化，支持 personal/organization/multi-organization 三种部署模式；代理以 Markdown 目录定义人格与技能，并支持宿主注册工具与 MCP 服务器接入。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Octopi 定位为可嵌入的 agent 引擎：宿主产品保留身份与权限边
 
 ## 能力要点
 
-- 会话连续性与记忆基底作为一等对象，SQLite 存储
-- 宪法式本体与不变量（I1-I6）约束引擎实现
-- 工具来源支持内置、宿主注册与 MCP 服务器，命名空间防冲突
-- CLI/Web 双向导与非交互式 --yes 模式适配 CI/脚本安装
+- 会话连续性与学习基座（Memory/Cognition/Wisdom）作为一等对象，存储于每代理 SQLite
+- 结构化 Intent 与 Principal 边界：引擎不做权限 NLU，宿主持有 IAM
+- 六条可执行不变量（I1-I6）构成宪法式治理，附失效测试
+- 工具来源三类：内置 harness 工具、宿主注册、MCP 服务器（名称空间 {serverId}__{toolName}）
 
 ## 适用场景
 
-- 在自己的产品中嵌入带持久会话与记忆的 agent 运行时
-- 搭建需要多组织隔离与访问密钥的 agent 部署
-- 通过 MCP 与自定义工具扩展 agent 能力边界
+- 在自有产品中嵌入带会话与记忆的 agent 运行时
+- 搭建需要多组织隔离与共享知识库的部署
+- 为 agent 定义 Markdown 人格与技能并通过 MCP 扩展工具
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cf368e926521` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7fb63d204143` · [字段定义](../../DATASET.md)*

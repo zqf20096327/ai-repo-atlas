@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Lethe044/agentskill-kit) · [官网](https://lethe044.github.io/agentskill-kit/) · 个人维护
 
-**给开发者：编码代理 SKILL.md 技能的检查、生成与跨代理导出 CLI 工具包**
+**给 agent 技能做 lint/安全扫描/测试与跨工具导出的 CLI**
 
-面向使用 Claude Code、Cursor、Codex 等编码代理的开发者的命令行工具包：对 SKILL.md 技能做 lint、安全扫描（提示注入/隐藏 unicode/密钥/危险命令）、隔离运行自带测试并打分；支持用本地或免费模型（Ollama、LM Studio、Groq、Gemini 免费层、OpenRouter 免费模型）从任务描述生成技能并自动验证迭代，还可挖掘 shell 历史生成技能草稿、导出到 7 种代理格式、通过校验和验证的注册表安装技能。无运行时依赖，Python 3.9+，提供 GitHub Action 与 pre-commit 集成。限制：扫描器为启发式过滤器，askit test 非沙箱，不可信技能需容器运行。
+命令行工具包，面向 SKILL.md 格式的 agent 技能：提供 lint（结构检查）、安全扫描（提示注入、隐藏 unicode、密钥、危险命令）、隔离运行技能自带测试、评分门禁、从任务描述生成新技能（forge）、从 shell 历史挖掘技能、导出到多个编码 agent，以及带校验和的静态注册表。forge 循环由代码控制而非依赖工具调用，可用本地免费模型；无运行时依赖，需 Python 3.9+。扫描器为启发式过滤，测试环境非沙箱。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- lint/scan/test/score 组成技能质量门禁，离线可用
-- forge 用免费或本地模型生成技能，由 lint/scan/test 决定是否通过
-- 一键导出到 Claude Code、Cursor、Windsurf、Copilot、Codex、Gemini CLI、Hermes
-- 注册表下载带校验和验证，安装前先 lint 和扫描
+- lint/scan/test/score 四类质量门禁，score 由真实检查而非模型判断决定
+- forge 由代码控制循环，支持 Ollama/LM Studio 本地模型与 Groq/Gemini/OpenRouter 免费额度
+- 一键导出到 Claude Code、Cursor、Codex、Gemini CLI 等 9 个目标，managed block 可重复替换
+- 自带 27 个通过全部检查的入门技能，注册表下载经校验和验证
 
 ## 适用场景
 
-- 在信任或安装技能前做安全扫描和测试
-- 为多个编码代理维护同一份技能并分别导出
-- 在 CI 中对技能目录执行质量门禁
-- 从 shell 历史中发现可沉淀为技能的重复工作流
+- 安装社区技能前先做安全扫描和测试
+- 用本地免费模型从任务描述批量生成技能
+- 同一份技能同步维护到多个编码 agent
+- 在 CI 中对技能仓库跑 lint 和扫描门禁
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L8: **agentskill-kit** is a command line toolkit for agent skills, the `SKILL.md` folders that coding agents such as
-> L17: - **Export** one skill to Claude Code, Cursor, Windsurf, Copilot, Codex and Gemini CLI.
+> L83: |`askit forge`|Generate a skill with a model, verify it and refine it until it passes|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `b4c7ab3519c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `0781ccb0d04f` · [字段定义](../../DATASET.md)*

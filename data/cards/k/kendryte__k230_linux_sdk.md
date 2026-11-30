@@ -2,15 +2,15 @@
 
 ⭐ 68 · C · BSD-2-Clause · 推送 2026-11-27 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
 
-**K230 RISC-V 芯片的 Linux SDK：构建系统镜像与运行 AI Demo**
+**为 K230 RISC-V 芯片构建 Linux 系统镜像的 SDK**
 
-Canaan Kendryte 官方维护的 K230/K230D Linux 开发套件。基于 Buildroot 组织构建流程：安装 GCC 工具链与依赖后，通过 make 选择 defconfig、下载源码并编译，产出 sysimage-sdcard.img.gz 镜像烧写 TF 卡启动；另支持生成 Debian/Ubuntu 发行版镜像。内核、U-Boot、SDK 配置均可通过 make 目标修改重建。内置 AI Demo 包（默认启用 face_detection，含 .kmodel 模型与 ISP/图像脚本，经 menuconfig 启用更多），AI 部分依赖 KPU/nncase。已在 Ubuntu 22.04/24.04 验证，也可跳过编译下载每日构建镜像。
+基于 Buildroot 的 K230（Canaan/Kendryte）Linux SDK：通过 defconfig 选择配置，按 make source→make 三步构建生成可烧录 TF 卡的系统镜像，支持生成 Debian/Ubuntu 发行版镜像，并提供 U-Boot、内核、SDK 配置的重建与清理命令。附带 AI Demo 目录（默认启用 face_detection，可经 menuconfig 启用更多），demo 以 .kmodel 形式在设备 /root/app/ 下运行。首次构建耗时较长，可下载官方 daily build 镜像跳过编译。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | BSD-2-Clause |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ Canaan Kendryte 官方维护的 K230/K230D Linux 开发套件。基于 Buildroot
 
 ## 能力要点
 
-- Buildroot 构建流程产出 TF 卡系统镜像
-- 支持生成 Debian/Ubuntu 发行版镜像
-- 内置 AI Demo 包（face_detection 等，kmodel 模型）
-- 提供 U-Boot/内核/SDK 配置的 make 修改与重建目标
+- 一键生成可烧录 TF 卡的 Linux 系统镜像
+- 支持生成 Debian 与 Ubuntu 发行版镜像
+- U-Boot、Linux 内核、SDK 配置均可单独重建/清理
+- 内置 AI Demo（如 face_detection），基于 .kmodel 在设备端运行
 
 ## 适用场景
 
-- 为 K230/K230D 开发板构建定制 Linux 系统镜像
-- 在设备上运行人脸检测等 AI Demo
-- 调整内核或 U-Boot 配置进行板级开发
+- 为 K230/K230d 开发板定制并构建 Linux 系统镜像
+- 在 K230 设备上部署运行人脸检测等 AI demo
+- 修改内核或 U-Boot 配置后快速重建
+- 生成 Debian/Ubuntu 环境用于应用开发
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ Canaan Kendryte 官方维护的 K230/K230D Linux 开发套件。基于 Buildroot
 
 ## 证据(README 行号)
 
-> L101: - **Source directory**: `buildroot-overlay/package/ai_demo/`
-> L129:   # face_detect_image.sh       face_detection_320.kmodel
+> L1: # K230 Linux SDK
+> L99: ## AI Demo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `00c6547aed26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9c512d2b9c03` · [字段定义](../../DATASET.md)*

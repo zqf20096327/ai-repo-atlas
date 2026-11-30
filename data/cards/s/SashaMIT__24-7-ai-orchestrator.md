@@ -2,15 +2,15 @@
 
 ⭐ 71 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/SashaMIT/24-7-ai-orchestrator) · 个人维护
 
-**混合 AI 实验室蓝图：Claude Code 24/7 调度云端与本地模型协作开发**
+**用 Claude Code 全天候调度云端与本地模型的混合 AI 实验室蓝图**
 
-一份可复现的部署蓝图（PDF 指南 + docs + 脚本模板），描述由一个常驻 Claude Code 会话担任「首席工程师」的混合实验室：任务以槽位分配给云端 AI 或本地机器上的模型，构建、双评审、全量测试分别可由不同 AI 家族或本地硬件（DGX Spark、Mac Studio、Linux 主机）承担，心跳每 15 分钟与告警日志唤醒编排器，未经双评审与本地测试通过不合入。给出三档预算配置从一台 Mac 起步；需持有相应云服务的订阅与本地硬件。
+一套以文档、模板与脚本组成的蓝图，指导用户搭建一个由 Claude Code 会话作为全天生成的编排者、将任务槽位分配给云端 AI 或自有硬件上本地模型的混合实验室。每个角色（构建、双重评审、测试）都是可由云端或本地模型填充的槽位；合并前需通过两个不同模型家族的评审与本地完整测试。提供三档预算方案（从单台 Mac 到 DGX Spark + Mac Studio 阵容）、心跳唤醒机制与 15 分钟报告流程。内容以 PDF 指南与 docs/ 目录文档交付，属于模式与规格说明而非可安装软件包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 槽位化角色设计：构建/评审/测试均可替换为云端或本地模型
-- 跨 AI 家族双评审规则与本地全量测试门禁
-- 15 分钟心跳 + 告警日志驱动的 24/7 编排
-- 三档预算配置，从单台 Mac 起步扩展
+- 任务槽位化：构建/评审/测试可任选云端或本地模型填充
+- 双评审规则：评审者须来自与构建者不同的 AI 家族
+- 心跳每 15 分钟唤醒编排者并处理告警日志
+- 三档预算方案从单台 Mac 起步，本地机器承担全部完整测试
 
 ## 适用场景
 
-- 用本地硬件降低云端 AI 编码的 token 消耗
-- 搭建多模型互相评审的自动化开发流水线
-- 在家庭实验室里长期运行自动化构建与测试
+- 从零搭建一个 24/7 自动化 AI 编码实验室
+- 把部分编码/评审/测试任务迁移到自有硬件上的本地模型
+- 通过手机远程审批实验室的关键决策
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: An AI coding assistant that waits for you to type is idle most of the day, and one that checks its own work lets its
-> L57: Every role in the lab is a slot, not a fixed product: each one can be filled by a cloud AI or by a model on your ow
-> L61: |**Orchestrator**|Claude Code: Claude Opus 5.5, high effort||Plans, writes specs, assigns jobs, checks results, mer
+> L12: Two PDF guides sit beside the docs:
+> L14: - **simple-guide.pdf**: the 7-page overview, for anyone.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4fa56f26e903` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `0d3c0e4bfb53` · [字段定义](../../DATASET.md)*

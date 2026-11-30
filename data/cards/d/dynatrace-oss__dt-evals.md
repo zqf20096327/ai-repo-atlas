@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/dynatrace-oss/dt-evals) · 组织维护
 
-**面向 Dynatrace 用户的 LLM 评测 CLI 与工具集**
+**为 Dynatrace AI Observability 用户评估 LLM 应用与 Agent 的 CLI**
 
-Dynatrace 开源的 LLM 端到端评测工具集，含 CLI（dt-evals）、TypeScript 库（dt-eval-lib）、部署资源（dt-eval-deploy）与 Python 摄取库（dt-ai-ingest）。核心机制：从 Dynatrace 环境拉取生产 gen_ai.* spans，在内存中脱敏，用 LLM judge（OpenAI/Anthropic/Vertex/Bedrock/Azure OpenAI）按 15 个内置评估器打分，结果以业务事件写回 Dynatrace，与 trace/指标/告警/仪表盘同处一处。限制：需 Node.js≥20、Dynatrace 环境与平台 token；项目自述处于早期开发阶段。
+面向 Dynatrace 环境的端到端 LLM 评估工具：CLI 从环境中拉取 gen_ai.* span，在内存中脱敏，用 LLM judge 对真实生产交互打分，并将结构化评估结果写回 Dynatrace 作为业务事件，使评估与 trace、指标、告警、看板同处一处。提供 15 个内置 judge 评估器加统计漂移检测，支持 cron 定时与部署到 AWS/GCP/Azure 无服务运行，GitHub Actions 示例支持 CI 阈值门禁。仓库已宣布弃用，仅发布安全更新，评估功能将迁移至 Arize。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Dynatrace 开源的 LLM 端到端评测工具集，含 CLI（dt-evals）、TypeS
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 拉取生产 GenAI spans 并以 LLM judge 评分，结果写回 Dynatrace 业务事件
-- 15 个内置评估器（faithfulness、hallucination、pii-leakage 等）+ 漂移检测
-- 支持 OpenAI/Anthropic/Vertex Gemini/Bedrock/Azure OpenAI 五类 judge 提供商
-- 支持 CI 门禁（--ci）、定时调度与 AWS/GCP/Azure 无服务器部署
+- 15 个内置 LLM judge 评估器（toxicity、faithfulness、hallucination 等）加 7 天基线漂移检测
+- 评估结果写回 Dynatrace 业务事件，可经 DQL 查询并与原始 trace 关联
+- 支持 GitHub Actions CI 阈值门禁与部署到 AWS Lambda / Google Cloud Run / Azure Functions
+- doctor 命令端到端诊断依赖、权限、凭证与推理探针
 
 ## 适用场景
 
-- 在生产 GenAI 流量上运行忠实度、幻觉、PII 泄露等评测
-- 在 CI（GitHub Actions）中对评测指标设阈值门禁
-- 将第三方 LLM span 与评测结果摄取进 Dynatrace 统一观测
+- 对生产环境 LLM 应用与 Agent 的真实交互做持续评估
+- 在 CI 中用评估结果作为合并/发布门禁
+- 按 cron 定时抽样评估并监控评分漂移
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L10: End-to-end LLM evaluation toolkit for Dynatrace AI Observability.
-> L12: `dt-evals` is the main interface. It pulls live `gen_ai.*` spans from your Dynatrace environment, masks sensitive d
-> L25: |`dt-evals`|CLI — configure, run, schedule, inspect, and deploy evals|
+> L26: End-to-end LLM evaluation toolkit for Dynatrace AI Observability.
+> L28: `dt-evals` is the main interface. It pulls live `gen_ai.*` spans from your Dynatrace environment, masks sensitive d
+> L43: |`dt-eval-deploy`|Deployment resources — Docker image and serverless runners|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `464048aee083` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d40edfff3f3d` · [字段定义](../../DATASET.md)*

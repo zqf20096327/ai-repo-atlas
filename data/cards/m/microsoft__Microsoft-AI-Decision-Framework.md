@@ -2,9 +2,9 @@
 
 ⭐ 107 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/microsoft/Microsoft-AI-Decision-Framework) · 组织维护
 
-**帮架构师与企业决策者在 Microsoft AI 产品矩阵中做选型决策的指南**
+**帮企业决策者在 Microsoft AI 产品组合中做选型的决策框架**
 
-一套以决策方法为核心的指南型文档站，面向需要在设计评审中为技术选型辩护的架构师、技术决策者与工程团队。框架按「三桶对话→四扇价值之门→九问准入门控」推进，覆盖 M365 Copilot、Copilot Studio、Microsoft Foundry、Agent Service 等平台的定位对比、场景模式、评估准则与实施模式，并给出明确「不需要 AI/不需要 agent」的退出判断。内容以学习路径组织，共 8 个模块，附可视化参考、术语表与快速索引。
+以 Jekyll Pages 站点形式发布的指南型仓库，针对在 Microsoft 365 Copilot、Copilot Studio、Microsoft Foundry、Agent Service 等产品间选型的问题，提供可复用的推理方法：先按三类对话（AI for You / AI as Product / AI for Codebase）分类，再按四个业务价值象限论证资金，配套八步渐进学习路径（能力模型、决策方法论、十个场景模式、评估标准、实施模式、深度对比矩阵），并引用 Microsoft Cloud Adoption Framework。面向架构师、技术决策者与工程团队。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三类 AI 需求分桶模型（员工提效/产品功能/代码库）决定治理与预算路径
-- 包含「不需要 agent」的退出判定准则（结构化任务归普通代码，静态检索归经典 RAG）
-- 8 步渐进学习路径：能力模型、选型方法、11 种场景模式、评估准则与对比矩阵
-- 整理 Microsoft 官方文档间不一致的 agent 分类口径与权限归属问题
+- 三类 AI 需求分类（AI for You / as Product / for Codebase）与四价值象限
+- 八步渐进学习路径，各步骤标注阅读时长
+- 覆盖 M365 Copilot、Copilot Studio、Foundry、Agent Service 等产品组合的选型决策
+- 包含'何时不需要 agent'的判定准则与九个关键问题清单
 
 ## 适用场景
 
-- 上线 Copilot 试点前评估该选 M365 Copilot 还是 Copilot Studio 还是 Foundry
-- 在设计评审中为 AI 平台选型准备可辩护的权衡论证
-- 企业制定 AI 采用战略时界定治理、预算与责任归属
+- 为企业 AI 项目选定 Microsoft 平台并在设计评审中论证取舍
+- 识别组织该进入哪类 AI 对话与治理模式
+- 对照十个需求模式找到推荐技术栈与失败模式
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L4: description: "Comprehensive guide to navigating Microsoft's AI technology portfolio and making informed technology d
 > L25: Microsoft's portfolio is broad and moving weekly: Microsoft 365 Copilot, Copilot Studio, Microsoft Foundry, Agent S
 > L83: It's written for people who have to defend a choice: **architects, technical decision makers, engineering teams, an
-> L104: |1)|Capability Model|**Foundation** - Name the conversation you're in, see where the three meet, verify you need a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9d26c1d694a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f04f5bd471ba` · [字段定义](../../DATASET.md)*

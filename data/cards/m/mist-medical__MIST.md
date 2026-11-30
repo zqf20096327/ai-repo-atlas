@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/mist-medical/MIST) · 组织维护
 
-**面向医学影像研究者的 3D 医学图像分割端到端框架**
+**给医学影像研究者用的 3D 分割端到端训练与推理框架**
 
-MIST 是覆盖原始 NIfTI 文件到训练模型与预测评估全流程的 3D 医学图像分割框架：通过数据集 JSON 描述数据，一条 mist_run_all 命令完成 analyze→preprocess→train→evaluate。分析步骤自动确定目标间距、patch 尺寸与归一化策略；默认五折交叉验证，支持 PyTorch DDP 多 GPU（CUDA/ROCm）与 CPU 训练，训练时可选用 NVIDIA DALI 加速数据加载。内置 nnU-Net、MedNeXt、Swin UNETR 等 7 类架构和多种 Dice/边界损失。pip 安装，提供 Docker 镜像与 Colab 演示。
+MIST 覆盖从原始 NIfTI 文件到训练完成模型与评估预测的完整流程，提供 analyze→preprocess→train→evaluate→predict→postprocess→rank 等命令式流水线。默认参数开箱即用，同时可通过配置文件控制细节；内置自动配置（间距/归一化/crop/patch size）、五折交叉验证、PyTorch DDP 多卡训练、滑动窗口推理、测试时增强与多模型集成。支持 nnU-Net、MedNeXt、SwinUNETR-V2 等 8 类架构与多种复合损失函数。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MIST 是覆盖原始 NIfTI 文件到训练模型与预测评估全流程的 3D �
 
 ## 能力要点
 
-- analyze→preprocess→train→evaluate→predict 端到端流水线，默认五折交叉验证
-- 自动配置：从数据推断目标间距、patch 尺寸、归一化与前景裁剪
-- 支持 CUDA/ROCm 多 GPU DDP 训练与 CPU 全流程运行
-- 7 类架构（nnU-Net/MedNeXt/Swin UNETR 等）与多种复合损失函数
+- 端到端流水线：从 NIfTI 原始数据到训练、推理、评估、后处理与排名
+- 自动配置：从数据推断 spacing/归一化/cropping，训练时自选 patch/batch/精度
+- 8 类架构（nnU-Net/ResEnc/MedNeXt/SwinUNETR-V2/Primus 等）与 8 种损失函数
+- 多 GPU 训练（CUDA/ROCm）且完整流水线可在纯 CPU 运行
 
 ## 适用场景
 
-- 在 BraTS 等医学影像数据集上训练并评估分割模型
-- 将 Medical Segmentation Decathlon 数据集转换为训练格式
-- 对新病例批量执行推理与后处理并生成评估结果
+- 用 CT/MRI 数据训练 3D 医学图像分割模型
+- 对新病例批量运行分割推理并集成多模型预测
+- 按 BraTS 风格对不同模型的评估结果做排名比较
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ MIST 是覆盖原始 NIfTI 文件到训练模型与预测评估全流程的 3D �
 ## 证据(README 行号)
 
 > L8: MIST is a simple, scalable, end-to-end framework for 3D medical image
-> L97: - **Automatic configuration** — analysis step determines target spacing, patch
+> L16: > runs the whole pipeline — analyze → preprocess → train → evaluate → predict →
+> L66: - **Five-fold cross-validation** by default, with custom fold assignment support
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1a5d6b3cc36b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8be759bf7ff7` · [字段定义](../../DATASET.md)*

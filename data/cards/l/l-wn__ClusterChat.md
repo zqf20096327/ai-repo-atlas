@@ -2,15 +2,15 @@
 
 ⭐ 57 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/l-wn/ClusterChat) · [官网](https://clusterchat.io) · 个人维护
 
-**浏览器内多人拼 GPU 分布式运行 27B 大模型的群聊应用**
+**让小群体把各自 GPU 拼起来在浏览器里跑一个 27B 模型**
 
-纯浏览器运行的分布式 LLM 聊天应用：将模型按位置切成片段，多台设备的浏览器通过 WebRTC 手写 WebGPU 内核共同运行 Qwen3.8-27B（q8，约 27 GiB），无主机、成员可随时离开且回复不中断，单集群最多 64 人并发各自独立对话。支持投机解码、邀请码链接分片私密握手、IndexedDB 本地保存对话。限制：每集群单模型、仅聊天无 API/工具调用、对等端被信任、无硬件诚实性校验。自建需 Node.js/Python/Caddy 与 WebGPU 浏览器，公开使用则零安装。
+ClusterChat 将一个 27B 模型（Qwen3.8-27B q8）按层拆分到群组成员的多台机器上，通过 WebGPU 在浏览器标签页中各借出部分显存，WebRTC 点对点互联组成集群，无中心主机，成员中途退出可由其他持有者接续。使用者打开邀请链接即可在浏览器聊天，或通过 npx 安装的 CLI 从终端借出 GPU，并以本地 Anthropic/OpenAI 兼容 API 供 opencode、Claude Code 等编码 agent 使用。采用推测解码加速跨机传输，邀请码存于链接 fragment 不经过服务器；聊天为分片处理而非端到端加密，公开 demo 不宜发送私人内容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型按位置切片由多浏览器经 WebRTC 共同运行，成员离开后回复可恢复
-- 单集群支持最多 64 人，各自独立对话与分页 KV 缓存，可并发多个回复
-- 邀请码存于 URL fragment 不经过服务器，WebRTC 握手签名，默认仅经中继隐藏 IP
-- 投机解码每次环游最多校验 7 个 token，输出与关闭时逐位一致
+- 模型分片到多个浏览器/终端节点，单机装不下的 27B 模型可集体运行
+- 提供本地 Anthropic 与 OpenAI 兼容 API（127.0.0.1:4747）供编码 agent 接入
+- 推测解码（prompt lookup + 多 token 预测头）每趟最多校验 7 个 token
+- 浏览器零安装使用，终端节点经 Dawn 运行同一套内核，输出逐 token 一致
 
 ## 适用场景
 
-- 朋友、实验室或社团把多台机器的显存拼起来共同运行一个 27B 模型
-- 跨地域多机（如法国+西班牙）通过浏览器组集群共同聊天
-- 零安装：任何现代浏览器打开邀请链接即可加入聊天或出借 GPU
+- 朋友/实验室/社团成员合凑 GPU 共用一个本地大模型聊天
+- 小团队用自己的闲置 GPU 给多个编码 agent 提供推理服务
+- 无浏览器服务器通过一条命令借出 GPU 参与集群
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4: Cluster the graphics cards you already have to run a 27B model in the browser.
-> L29: ClusterChat turns those machines into one model that the whole group uses at
-> L83: |**ClusterChat**|browser tab (WebGPU)|yes, over WebRTC through a relay|none, open a link|yes, each person has their
+> L34: ClusterChat splits a 27B model across the machines of everyone in a group, so
+> L38: coding agents** on it through local Anthropic and OpenAI APIs. Many people and
+> L83: the same time. It works like a torrent, except people share the work of
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `99c8e5adca21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d496b5be0916` · [字段定义](../../DATASET.md)*

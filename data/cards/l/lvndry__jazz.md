@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
 
-**TypeScript agent harness：用 JSON 定义 agent 并在终端/脚本/聊天平台运行**
+**Agent 运行框架：把模型配置成可无人值守运行的助手**
 
-Jazz 是用 Effect/TypeScript 编写的 agent harness，提供运行循环、护栏与多种交付面（surfaces）。用户在一个 JSON 文件中定义主模型、伴随模型、人格、工具与权限，即可在终端 REPL、脚本、定时任务、GitHub Action、Telegram/Discord/iMessage/WhatsApp 机器人等环境运行同一 agent，共享同一记忆。开箱支持文件、git、web 操作，可连接收件箱、Obsidian 库、搜索服务，其余通过 MCP 接入。支持 23 个 provider，含 ollama/llama.cpp/vllm/sglang 自托管后端；提供自包含二进制与 npm 两种安装方式。
+Jazz 是一个 agent harness：通过单个 JSON 文件定义主模型与伴生模型、persona、工具与权限，将模型驱动为可无人值守运行的 agent。开箱支持文件、git 与网页操作，可接入收件箱、Obsidian 库或搜索提供商。同一 agent 可在终端 REPL、脚本一次性命令、定时工作流、GitHub Action 以及 Telegram/Discord/iMessage/WhatsApp 等自有渠道运行，需要授权时通过聊天或通知目标征询用户。支持 25 个提供商，其余通过 MCP 接入；按模型能力组合分工，并报告已知的调用费用估算。安装为单个自包含二进制，无需 Node/npm。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Jazz 是用 Effect/TypeScript 编写的 agent harness，提供运行循环、护
 
 ## 能力要点
 
-- 一个 JSON 文件定义 agent（模型、人格、工具、权限）
-- 同一 agent 可运行于终端、脚本、定时任务、GitHub Action 与多种聊天机器人
-- 支持 23 个 provider，含 ollama/llama.cpp/vllm/sglang 自托管模型
-- 按能力组合多模型：不同媒介（图像/音频/视频）绑定不同伴随模型
+- 一个 JSON 文件定义主模型、伴生模型、persona、工具与权限
+- 25 个提供商，含 ollama/llama.cpp/vllm/sglang 自托管模型，其余经 MCP 接入
+- 多 surface 运行：终端、脚本、定时工作流、GitHub Action、Telegram/Discord 等机器人
+- 按模型能力组合分工：推理、图像/音频/视频理解或生成分别绑定不同模型
 
 ## 适用场景
 
-- 在终端里跑一个能操作文件、git 和 web 的无人值守 agent
-- 让机器人定时执行工作流或在 GitHub PR 上做审查
-- 通过 Telegram/Discord 与自有 agent 对话并在聊天中审批权限请求
+- 在终端或脚本中运行处理文件、git、网页任务的 agent
+- 通过自有服务器上的 Telegram/Discord 机器人日常对话使用 agent
+- 用定时工作流执行每日例行任务（如晨间天气提醒）
+- 用 GitHub Action 自动审查 PR
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Jazz 是用 Effect/TypeScript 编写的 agent harness，提供运行循环、护
 ## 证据(README 行号)
 
 > L9: Jazz is an agent harness: the loop, guardrails, and surfaces that turn a model into an
-> L24: OpenRouter, plus `ollama`, `llama.cpp`, `vllm`, and `sglang` for self-hosted models with no API key unless the serv
+> L11: permissions in one JSON file, and Jazz runs it in your terminal, from scripts, on a
+> L23: 25 providers are supported, including OpenAI (with an API key or a ChatGPT Plus/Pro plan), Anthropic (with an API k
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `0e203ba629c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `e69a7d587eff` · [字段定义](../../DATASET.md)*

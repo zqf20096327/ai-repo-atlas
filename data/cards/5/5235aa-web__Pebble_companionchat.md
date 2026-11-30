@@ -2,9 +2,9 @@
 
 ⭐ 105 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/5235aa-web/Pebble_companionchat) · 个人维护 · 中文 README
 
-**本地优先的多模态 AI 角色扮演伴侣聊天桌面应用**
+**本地优先的 AI 角色扮演/陪伴聊天桌面应用**
 
-基于 FastAPI + SQLite + Vue 3 + Tauri 2 的桌面与 Web 应用，面向 AI 伴侣/角色扮演聊天用户。核心机制：本地 GGUF 或云端 LLM 的流式对话、最多 3 名角色的群聊舞台、ASR→LLM→TTS 级联流式语音通话（Silero VAD 打断）、BM25 免向量库的长期记忆提取、Live2D 交互立绘与集成的画图工作室。支持导入 SillyTavern PNG/JSON/CHARX/.risum 角色卡。Windows 提供免 Python/Node 的安装包，其余平台可源码运行；本地 llama-server 不随安装包附带，需自行下载。
+基于 FastAPI + Vue 3 + Tauri 2 的桌面与 Web AI 伴侣工作台，支持导入 SillyTavern PNG/JSON/CHARX/.risum 角色卡，提供分支式角色扮演、最多 3 角色群聊舞台、级联流式语音通话（ASR→LLM→TTS，Silero VAD 打断）、BM25 无向量库长期记忆、Live2D 立绘、ComfyUI/云端画图。数据本地持久化。Windows 提供免安装包，macOS/Linux 从源码运行。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- ASR→LLM→TTS 级联流式语音通话，支持本地 audio.cpp 与云端语音服务
-- BM25 免嵌入的长期记忆提取，无需向量库或额外模型
-- 导入 SillyTavern PNG/JSON、CHARX、RisuAI .risum 角色卡并支持世界书翻译
-- 最多 3 名角色的群聊舞台与 Relay 多轮自主对话
+- 级联流式语音通话（ASR→LLM→TTS，Silero VAD 打断），本地 audio.cpp 与云服务可换
+- 多角色群聊舞台：最多 3 名角色，@发言、Relay 自主多轮、独立房间记忆
+- 长期记忆用 embedding-free BM25 检索，无需向量库或额外模型
+- 兼容 SillyTavern PNG/JSON/CHARX/.risum 角色卡与 JSONL 日志导入导出
 
 ## 适用场景
 
-- 导入现有 SillyTavern 角色卡和 JSONL 对话记录继续聊天
-- 在本地 GPU/CPU 上跑 GGUF 模型与角色进行语音通话
-- 给静态立绘加 Live2D 呼吸、视线追踪与 TTS 口型同步
-- 多角色群聊场景编排与分支剧情创作
+- 在本地运行 GGUF 模型与角色卡进行沉浸式角色扮演
+- 多人角色同台的群聊剧情创作与导演模式
+- 与 AI 伴侣进行语音通话并生成立绘插图
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ffb6df41a1b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `dec184fe9760` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 51 · Java · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/smclab/openk9) · [官网](https://www.openk9.io) · 组织维护
 
-**面向企业的开源认知搜索引擎，用 ML 增强非结构化数据检索**
+**企业级认知搜索引擎：用机器学习富化非结构化数据供检索**
 
-OpenK9 是一个开源认知搜索引擎，采用可扩展微服务架构，用机器学习增强非结构化数据以构建搜索体验。核心栈含 PostgreSQL、OpenSearch、RabbitMQ、API Gateway、Ingestion、Searcher 与前端；可选 profile 增加文件处理（Tika/Docling/SeaweedFS）、生成式 AI（RAG 模块、Embedding 模块、Talk-To 对话搜索）与 Keycloak OAuth2。通过 docker compose 一条命令运行，开发者可用 k9.sh 脚本（封装 Maven/Docker/Compose）从源码构建，生产环境建议以 Helm Chart 部署到 Kubernetes/OpenShift。
+OpenK9 是一个开源的认知搜索引擎，采用可扩展架构，通过机器学习对非结构化数据进行富化（enrich），用于构建企业搜索体验。通过 Docker Compose 一键启动核心栈（PostgreSQL、OpenSearch、RabbitMQ、API 网关、后端服务、前端、Caddy），提供 Admin UI、Tenant UI 与搜索界面；可选 profile 增加 Tika/Docling/S3 连接器的文件处理、RAG/Embedding/Talk-To 对话搜索、Keycloak OAuth2 身份认证。生产部署建议使用 Kubernetes/OpenShift 上的 Helm Charts，源码构建经 k9.sh 脚本封装 Maven/Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ OpenK9 是一个开源认知搜索引擎，采用可扩展微服务架构，用�
 
 ## 能力要点
 
-- docker compose up -d 一条命令启动核心栈
-- gen-ai profile 提供 RAG、Embedding 与 Talk-To 对话搜索
-- k9.sh 开发脚本封装 Maven/Docker/Compose 并含 doctor 前置检查
-- 生产部署提供 Kubernetes/OpenShift 的 Helm Chart 指南
+- Docker Compose 一键启动核心栈，含 Admin/Tenant/Search 三个界面
+- 可选 gen-ai profile 提供 RAG 模块、Embedding 模块与 Talk-To 对话搜索
+- 可选 file-handling profile 提供 Tika、Docling Processor、S3 Connector
+- k9.sh 脚本封装 Maven/Docker 源码构建并提供环境检查
 
 ## 适用场景
 
-- 企业内构建对非结构化文档的认知搜索
-- 为搜索体验添加 RAG 对话式问答
-- 在 Kubernetes/OpenShift 上部署生产级搜索服务
+- 企业内部搭建非结构化数据的搜索服务
+- 在搜索之上增加对话式（RAG）检索能力
+- 需要多租户管理与 OAuth2 认证的企业搜索部署
 
 ## 场景标签
 
-`语义搜索` `RAG` · 领域:知识与检索
+`RAG` `语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: OpenK9 is a new Cognitive Search Engine that allows you to build next generation search experiences. It employs a sc
 > L40: |`gen-ai`|`compose-with-gen-ai.yaml`|RAG module, Embedding module, Talk-To chat|
+> L94: |`core` (default)|PostgreSQL, OpenSearch, RabbitMQ, API Gateway, Datasource, Tenant Manager, Ingestion, Searcher, f
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `02b89740e25b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c22e95a6c6e7` · [字段定义](../../DATASET.md)*

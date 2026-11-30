@@ -2,9 +2,9 @@
 
 ⭐ 161 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
-**单文件零依赖的本地 LLM 推理引擎，带网页仪表盘**
+**零依赖单文件本地 LLM 推理引擎，提供 OpenAI/Anthropic 兼容 API**
 
-FLYX 是零依赖的本地 LLM 推理引擎，Windows 为单个约 58 MB 的 .exe（CUDA 与 C++ 运行时已链接），Linux 提供 tarball，仅需 NVIDIA 驱动（≥580）即可运行。读取 GGUF/NVFP4 与 .flyx 格式模型，内置投机解码（MTP/DFlash2/DSpark/prompt lookup），按 GPU 预置内核调优表并依据可用显存/内存自动分配上下文与 K/V 精度。通过浏览器仪表盘（7 种语言）管理模型、聊天与监控吞吐/显存，并以 OpenAI 与 Anthropic 兼容 API 对外提供服务，可从界面一键启动 Claude Code / Codex CLI。
+FLYX 是一个零依赖的本地 LLM 推理引擎，打包为约 58 MB 的 Windows 单文件可执行程序或 Linux tarball，直接运行 GGUF 模型并通过 OpenAI 与 Anthropic 兼容 API 提供服务。内置推测解码（MTP/DFlash2/DSpark/prompt lookup）、按 GPU 预调优的内核表、原生长上下文与自动显存/内存分配；自带 7 语言 Web 仪表盘用于模型管理、对话与遥测监控。仅要求 NVIDIA 驱动 ≥580，无需 CUDA Toolkit、Python 或 Docker；支持 Qwen3、Inkling-2-Mini、Llama 等指定架构。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FLYX 是零依赖的本地 LLM 推理引擎，Windows 为单个约 58 MB 的 .ex
 
 ## 能力要点
 
-- 内置投机解码（MTP、DFlash2、DSpark、prompt lookup），README 附四块 NVIDIA GPU 的逐 token 验证数据
-- 单文件零依赖分发：CUDA/C++ 运行时已链接，仅需 NVIDIA 驱动 ≥580，无需 Python 或 Docker
-- 内置 7 语言网页仪表盘：模型搜索/下载、图文聊天、吞吐与显存/内存监控、Agent 集成入口
-- 同时提供 OpenAI（Chat Completions/Responses）与 Anthropic Messages 兼容端点，支持图像输入与工具调用
+- 零依赖单文件（约 58 MB），仅要求 NVIDIA 驱动 ≥580
+- 内置推测解码（MTP、DFlash2、DSpark、prompt lookup）
+- OpenAI 与 Anthropic 兼容 API，含工具调用与图像/PDF/Office 文档输入
+- 内置 Web 仪表盘：模型管理、对话、吞吐与显存监控
 
 ## 适用场景
 
-- 在没有安装 Python/CUDA Toolkit 的 Windows 电脑上直接运行 GGUF 模型
-- 给本地编码 Agent（Claude Code、Codex CLI 等）提供 OpenAI/Anthropic 兼容的本地 API 端点
-- 在消费级显卡上运行长上下文会话并实时监控显存与吞吐
-- 通过 Docker 以固定密钥方式部署单卡推理服务
+- 在消费级 NVIDIA GPU 上本地运行 GGUF 模型
+- 为 Claude Code、Codex CLI 等编码 agent 提供本地 API 后端
+- 通过浏览器仪表盘管理、下载模型并查看吞吐与显存占用
+- 以 Docker 容器方式做固定端口部署（每卡一容器）
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ FLYX 是零依赖的本地 LLM 推理引擎，Windows 为单个约 58 MB 的 .ex
 
 > L22: **FLYX** is a zero-dependency local LLM engine that fits in a single ~58 MB Windows `.exe` — fast speculative decod
 > L32: - **No install, no dependencies, ~58 MB** — CUDA and C++ runtimes are linked in; only the NVIDIA driver (≥ 580) is 
-> L34: - **One-click coding agent integration** — Speaks OpenAI (Chat Completions, Responses) and Anthropic Messages with 
+> L100: |OpenAI SDKs (Chat Completions, Responses, Completions)|`http://127.0.0.1:8080/v1`|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `13f3a75f290f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9fe45e7963a3` · [字段定义](../../DATASET.md)*

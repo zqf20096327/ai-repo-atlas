@@ -2,9 +2,9 @@
 
 ⭐ 59 · Go · MIT · 推送 2026-11-12 · [GitHub](https://github.com/lancekrogers/claude-code-go) · 个人维护
 
-**非官方 Go SDK：在 Go 程序中封装调用 Claude Code CLI**
+**Go 开发者用 SDK：以编程方式接入 Claude Code CLI 构建智能体**
 
-用 Go 库封装 Claude Code CLI 的非交互 `-p/--print` 工作流，供开发者在 Go 应用中构建 AI 编码助手、自动化工作流与 agent。提供流式输出、多轮会话（resume/fork）、MCP 集成、细粒度工具权限、插件系统、预算跟踪、子 agent 编排与重试策略。运行前置条件为已安装 Claude Code CLI 并具备 Claude 订阅或 Anthropic API key；交互式会话与 auth/mcp/plugins 等管理子命令不在覆盖范围内。
+面向 Go 开发者的非官方 SDK，封装 Claude Code CLI 的非交互式 `-p/--print` 接口，覆盖 text/json/stream-json 输出格式，提供流式响应、会话（resume/fork）、MCP 集成、子代理编排、插件系统、预算追踪、指数退避重试与工具权限控制。运行前提是本机安装 Claude Code CLI 并配置 Claude 订阅（Pro/Max）或 Anthropic API key；交互式会话与 auth/mcp 等管理子命令不在封装范围内。以 go get 安装，附 9 个交互式演示与测试。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 封装 claude -p 的完整 flag 面（text/json/stream-json 输出）
-- 流式响应、会话管理（自定义 ID、fork、持久化）
+- 封装 `claude -p` 非交互接口，支持 text/json/stream-json 输出与流式响应
+- 会话管理：自定义 ID、resume/fork、持久化控制
 - MCP 集成与细粒度工具权限（allowlist/blocklist/模式）
-- 插件系统、预算跟踪、子 agent 编排与可配置重试
+- 预算追踪、重试策略与子代理编排等生产化机制
 
 ## 适用场景
 
-- 在 Go 服务中集成 Claude Code 完成编码任务
-- 构建带预算控制与权限管理的自动化 agent 工作流
-- 通过流式接口实时展示 Claude Code 输出
+- 在 Go 应用中构建基于 Claude Code 的编程助手
+- 用子代理编排安全审查、代码评审、测试等任务
+- 通过预算追踪与重试策略控制自动化工作流成本
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: A comprehensive Go library for programmatically integrating the Claude Code CLI into Go applications. Build AI-power
-> L13: This SDK intentionally wraps the prompt-oriented `claude -p` workflow. Interactive sessions and management subcomma
-> L64: - **Claude Code CLI**: Installed and accessible in PATH
+> L10: A comprehensive Go library for programmatically integrating the Claude Code CLI into Go applications. Build AI-powe
+> L14: This SDK intentionally wraps the prompt-oriented `claude -p` workflow. Interactive sessions and management subcomma
+> L65: - **Claude Code CLI**: Installed and accessible in PATH
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `04892d97de18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `61aec0b71397` · [字段定义](../../DATASET.md)*

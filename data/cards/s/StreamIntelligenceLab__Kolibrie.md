@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/StreamIntelligenceLab/Kolibrie) · [官网](https://streamintelligencelab.github.io/Kolibrie-website/) · 组织维护
 
-**Rust 实现的 SPARQL 数据库与 RDF 流处理引擎，支持神经符号流推理**
+**面向开发者/研究者的 Rust SPARQL 引擎与 RDF 流处理工具包**
 
-Kolibrie 是 KU Leuven Stream Intelligence Lab 开发的 Rust SPARQL 查询引擎与 RDF 工具集，提供 RDF/XML、Turtle、N3、N-Triples 解析，SPARQL SELECT/UPDATE 查询，Volcano 代价优化器，知识图谱构建与基于规则的推理（前向/后向链），以及带滑动窗口的 RDF 流处理。通过 PyO3 提供 Python 绑定并可嵌入 Python ML 模型。面向语义数据处理与流推理研究者，需 Rust 1.85+，可用 Docker 或源码构建运行，Web UI 跑在 8080 端口。
+Rust 实现的 SPARQL 查询引擎与 RDF 流处理（RSP）工具包，提供 RDF/XML、Turtle、N3、N-Triples 解析，SPARQL SELECT/Update 查询、查询构建器 API、Volcano 代价优化器、滑动窗口流操作，以及带 ABox/TBox 断言、规则推理与 backward chaining 的知识图谱推理器。通过 PyO3 与 Python ML 框架集成，提供 Python 绑定与 Web UI（HTTP 服务器）。由 KU Leuven Stream Intelligence Lab 开发，面向语义数据处理与流推理研究场景。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Kolibrie 是 KU Leuven Stream Intelligence Lab 开发的 Rust SPARQL 查询引�
 
 ## 能力要点
 
-- 支持 RDF/XML、Turtle、N3、N-Triples 解析与 SPARQL SELECT/INSERT/DELETE 等 6 种 Update 形式
-- 集成 Volcano 代价优化器与字典编码，支持 GRAPH、UNION、递归组模式
-- 提供 ABox/TBox 断言、动态规则推理与后向链的知识图谱 Reasoner
-- 支持时间戳三元组与滑动窗口的 RDF 流处理，并经 PyO3 绑定嵌入 Python ML 框架
+- SPARQL 查询与六种 Update 形式，Volcano 代价优化器选执行计划
+- 知识图谱推理：ABox/TBox 断言、动态规则推理、backward chaining
+- RDF 流处理：时间戳三元组与滑动窗口操作
+- PyO3 Python 绑定与 ml feature 运行 Python 模型
 
 ## 适用场景
 
-- 构建与查询知识图谱并做基于规则的推理
+- 解析、存储并查询大规模 RDF 数据集
 - 对带时间戳的三元组流做滑动窗口分析
-- 在 Rust 项目中以库形式解析与查询 RDF 数据
-- 通过 Python 绑定把 ML 模型嵌入查询流程
+- 构建知识图谱并做基于规则的推理
+- 从 Python 调用查询 API 与推理功能
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Kolibrie 是 KU Leuven Stream Intelligence Lab 开发的 Rust SPARQL 查询引�
 
 > L9: **Kolibrie** is a high-performance, concurrent, and feature-rich SPARQL query engine implemented in Rust. Designed f
 > L15: **Kolibrie** is developed within the Stream Intelligence Lab at KU Leuven, under the supervision of Prof. Pieter Bo
-> L28: - **Machine Learning Integration**: Seamlessly integrates with Python ML frameworks through PyO3 bindings.
+> L26: - **Reasoner**: Provides robust support for building and querying knowledge graphs, including ABox (instance-level)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `5298fdb84cce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d0fcc14114c7` · [字段定义](../../DATASET.md)*

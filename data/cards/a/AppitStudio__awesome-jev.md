@@ -2,9 +2,9 @@
 
 ⭐ 116 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 组织维护 · 中文 README
 
-**Jev 决策模型应用与开发者资源的策展清单**
+**Jev 类型化决策模型的资源目录与可运行示例清单**
 
-由 TypeSafe 的 Jev（System One 决策模型）社区维护的独立资源目录：收录使用 Jev 的应用列表、官方 SDK 与工具入口（JavaScript/Python SDK、HTTP API 参考、Agent skill）、开发者入门文档与可本地运行的示例工作流。配套 awesome-jev-guide 技能，通过 npx 安装到编码 agent 中，用自然语言引导用户选择示例、适配项目或搭建入门工程；离线示例可在无账号、无 API key、无安装包的情况下运行。
+由 AppitStudio 维护的社区目录，收录使用 TypeSafe System One（Jev）模型的应用与开发者资源。Jev 接口为：输入状态与带类型的问题，返回选项、分数与概率。目录提供 Awesome Jev Guide 技能（npx 安装，供编码代理引导选例、改造项目、搭建 starter）、官方 SDK 列表（JavaScript/Python）、HTTP API 参考与按字母排列的社区项目条目；每条含开源状态、许可、BYOK 标注及验证范围说明，并声明 mock 测试不代表模型质量。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 Jev 驱动应用的项目目录，含用例、设置、限制与验证说明
-- awesome-jev-guide 技能：在编码 agent 中用自然语言选择/适配示例
-- 官方 SDK 入口：JavaScript、Python 客户端与 HTTP API 参考
-- 离线示例可用合成 mock 响应本地运行，无需账号与 API key
+- npx skills add 安装的 Awesome Jev Guide 编码代理引导技能
+- 离线示例可用合成 mock 响应运行，无需账号或 API key
+- 收录官方 JavaScript/Python SDK 与 HTTP API 参考链接
+- 社区项目条目带验证范围与 reviewed 版本绑定说明
 
 ## 适用场景
 
-- 想为 Jev 决策接口找一个可参考的入门示例
-- 用编码 agent 引导我了解 Jev 并搭建 starter 项目
-- 浏览社区里基于 Jev 的应用并查看其验证范围
+- 查找已接入 Jev 决策模型的应用与工具
+- 通过编码代理引导搭建一个 Jev 决策 starter
+- 在无账号条件下本地运行示例学习 Jev 接口
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome Jev Awesome
-> L3: > Discover Jev-powered apps, developer resources, and runnable decision examples.
 > L5: Jev is TypeSafe AI's System One model: give it state and typed questions, then use the returned choices, scores, and
+> L79: The community knowledge base turns credited articles into original implementation guides with source links, project
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c2c79cced54f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fd6f5962fe5a` · [字段定义](../../DATASET.md)*

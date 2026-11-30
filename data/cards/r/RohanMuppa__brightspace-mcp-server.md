@@ -2,9 +2,9 @@
 
 ⭐ 70 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
 
-**让 AI 读取 Brightspace 课程数据的 MCP 服务器**
+**面向学生的 Brightspace MCP 服务器：让 AI 助手读取课程、成绩与作业**
 
-面向学生的 MCP 服务器，接入学校 D2L Brightspace，使 Claude Desktop、Cursor 等 MCP 客户端能查询成绩、截止日期、作业、公告、课程文件并转录课程视频；提供整课同步到本地文件夹的 CLI，按 Brightspace 文件 ID 增量下载。仅读取，不提交或修改任何内容；密码存入系统凭据存储，登录走学校原有的双因素流程。要求 Node ≥ 22，仅覆盖使用 D2L Brightspace 的学校。
+实现 D2L Brightspace 的 MCP 服务器，通过 npx 安装并运行 setup 命令完成学校地址、账号与双因素配置，密码存入系统凭据存储。注册约 30 个只读工具，覆盖课程、成绩、作业与评分标准、公告、讨论、课程内容与文件下载、Kaltura/YouTube 视频字幕、日历与人员名单等；另提供整课文件同步 CLI（增量下载、清单与锁机制、300 文件/5 GB 上限、目录保护规则）。支持 9 所学校的一键登录参数，其他 D2L 学校可手动粘贴地址。仅读取数据，不提交、编辑或删除任何内容。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 注册 30+ 个只读工具：成绩、作业、公告、讨论、课表、花名册等
-- 整课下载 CLI sync，增量更新并生成含成绩反馈的 feedback.md
-- 支持 Kaltura/YouTube 课程视频的字幕获取
-- npx setup 引导式配置，可自动写入 Claude Desktop/Cursor 等的 MCP 设置
+- 注册约 30 个只读 MCP 工具，覆盖成绩、作业、公告、课程内容、视频字幕等
+- npx setup 命令自动连接 Claude Desktop/Cursor/Codex 等客户端，密码存入系统凭据存储
+- 整课文件同步 CLI：增量下载、每日定时、macOS 通知与目录安全规则
+- 内置 Purdue、SUNY、McGill 等 9 所学校的自动登录支持
 
 ## 适用场景
 
-- 用自然语言问本周截止事项和各科成绩
-- 让 AI 生成学习计划或整学期课程摘要
-- 把整门课的课件和附件同步到本地文件夹
+- 问 AI 助手本周到期作业与成绩情况
+- 让助手把整门课程的课件与 PDF 下载到本地文件夹
+- 从课堂录像字幕里查询教授讲过的内容
+- 生成每周学习计划与一周概要简报
 
 ## 场景标签
 
- · 领域:教育/LMS 数据接入
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L15: Works with Claude Desktop, Claude Code, Cursor, ChatGPT Desktop, Windsurf, and any other app that supports MCP. It 
 > L24:    npx -y brightspace-mcp-server@latest setup
+> L114: - **Courses and grades:** `get_my_courses`, `get_my_grades`, `get_upcoming_due_dates`, `get_calendar_events`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c4e749adea4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `89156a312976` · [字段定义](../../DATASET.md)*

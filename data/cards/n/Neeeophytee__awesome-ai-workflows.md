@@ -1,10 +1,10 @@
 # Neeeophytee/awesome-ai-workflows
 
-⭐ 55 · Shell · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · 个人维护
+⭐ 55 · Shell · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · 组织维护
 
-**CI 验证的 AI 工作流配方清单（134 条，含编码与 Agent 编排）**
+**开发者可复用的 AI 工作流配方策展清单**
 
-由 FlowStacks 提供支持的策展式 AI 工作流配方索引，覆盖编码与代码评审、Agent 编排、RAG 管道、本地推理与自动化等类别。每条配方链接到一个展示其当前是否可运行的页面，其中 134 条的确定性部分接入 CI，在每次变更时自动验证；某步骤失效时徽章自动降级。配方式涵盖 Claude Code、Codex、OpenCode、Aider、OpenHands 等工具的用法，许可为 CC0-1.0。
+以 awesome 清单形式组织的 AI 工作流索引，覆盖 agent harness、本地推理、RAG 管道、编码 agent 与自动化等类别；每条配方链接到展示其当前可用状态的页面，其中 136 条由 CI 在变更时自动验证，验证失败时徽章自动移除。清单以 CC0-1.0 许可发布，由 FlowStacks 支持，并关联 WebAfterAI newsletter。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 134 条配方接入 CI 在每次变更时自动验证
-- 覆盖编码代理、Agent 编排、本地推理、RAG 等类别
-- 每条配方附带 CI 验证或 author-tested 状态标识
-- 配方失效时验证徽章自动降级
+- 136 条配方由 CI 自动验证可用性，失败则徽章自动移除
+- 覆盖编码 agent、agent 编排、RAG、本地推理等类别
+- 配方以 Stack 标注所用工具链
+- 清单本身以 CC0-1.0 许可发布
 
 ## 适用场景
 
-- 查找仍可运行的编码代理与 Agent 编排工作流
-- 为 CI 中的代码评审或测试自愈环节参考现成配方
-- 按工具（Claude Code/Codex/OpenCode 等）浏览用法示例
+- 查找经过可用性验证的编码 agent 配置配方
+- 为团队搭建 agent 编排与记忆方案时找参考实现
+- 了解 RAG 管道与本地推理的实践配方
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `16904ad0b26a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `78e7c78365e6` · [字段定义](../../DATASET.md)*

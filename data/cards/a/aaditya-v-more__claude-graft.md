@@ -2,9 +2,9 @@
 
 ⭐ 116 · Swift · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aaditya-v-more/claude-graft) · [官网](https://graft.aadityamore.com/) · 个人维护
 
-**在 Mac/Windows 同时运行多个 Claude Desktop 账户并共享额度**
+**多开 Claude Desktop 账号的菜单栏工具，额度用尽自动接力**
 
-桌面工具：为每个 Claude 账户开一个独立的 Claude Desktop 实例，各自保持登录，通过菜单栏/任务栏查看各账户的五小时与每周用量。核心机制是共享用量：当一个账户触达限额，Claude Code 在同一对话中续用下一个账户，对话与文件保持在原位。另提供账户自动轮换启动计划、跨账户汇聚的 artifacts/projects/chats 视图，以及在任意 Mac 应用中调用 Claude 自带听写。需先安装 Claude Desktop；共享用量功能要求 macOS 15，Auto-start 与听写目前仅限 Mac。
+面向 Mac 和 Windows 的桌面工具：为每个 Claude 账号启动一个独立的 Claude Desktop 实例并保持登录，按用户设定的顺序共享额度——某账号到达五小时或周限额时，同一会话由下一账号继续回答。还提供菜单栏用量显示、五小时窗口自动衔接、Claude Code CLI 复用同一批账号、系统级听写入口及各账号 artifacts/projects/chats 的聚合列表。安装依赖已有 Claude Desktop；共享额度功能要求 macOS 15，自动衔接、听写与 CLI 功能目前仅限 Mac。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多账户并行的 Claude Desktop 实例，各自持久登录
-- 账户触达五小时/周限额时 Claude Code 在同一对话续用下一账户
-- 菜单栏/任务栏展示各账户用量与当前应答账户
-- 按时间计划自动轮换账户启动，并把 Claude 听写扩展到任意 Mac 应用
+- 每个账号独立 Claude Desktop 实例，一次登录长期保持
+- 额度接力：同一会话在账号限额时切换到下一账号，聊天与文件位置不变
+- Claude Code CLI 可复用同一批账号，菜单栏列出近期会话及所用账号
+- 菜单栏/任务栏显示各账号五小时与周用量，支持定时自动衔接
 
 ## 适用场景
 
-- 同时管理多个 Claude 账户的日常使用
-- 一个账户限额后让 Claude Code 无缝切换继续对话
-- 在菜单栏一览各账户用量
+- 同时管理多个 Claude 账号并排使用 Claude Desktop
+- 长会话中某账号限额后不中断地继续对话
+- 在终端或编辑器里让 Claude Code 轮流使用多个账号的额度
 
 ## 场景标签
 
- · 领域:开发者工具/桌面工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21: Every Claude account gets its own Claude Desktop, all open at once and each
 > L48: **Shared usage.** As an account nears its limit, Claude Code carries on with the
+> L77: Graft borrows each Claude's login rather than copying it, and its tokens go to
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ee2c30056540` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `eec69cb3a075` · [字段定义](../../DATASET.md)*

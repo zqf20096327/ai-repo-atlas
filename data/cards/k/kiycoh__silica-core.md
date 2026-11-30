@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kiycoh/silica-core) · 个人维护
 
-**为编码 agent 提供本地文件检索 MCP 工具，无模型参与**
+**给 coding agent 提供本地检索 MCP 工具，不在回路中调用模型**
 
-Silica 对一个根目录下的 markdown、代码、PDF 与 office 文件建索引，向 Claude Code、Cursor、Codex 等客户端以 MCP 工具或 shell 命令形式提供 files/search/read/code_pack/write_note 五个工具，返回路径、章节、行号与评分字段（coverage/terms_absent/matched_terms）。检索走 BM25 词法路径，可选加装 model2vec 静态嵌入做混合检索，无需 torch 与 GPU，不上传数据、无需 API key。通过 uv/pipx 安装，或作为 Claude Code 插件一键安装；0.10 起命令由 silica 更名为 silica-core。
+对会话所在目录下的 markdown、代码、PDF 与 office 文件建立索引，提供 files/search/read/code_pack/write_note 五个工具，以 MCP 服务或 shell 命令两种形态输出带路径、章节、行号与质量信号（coverage/terms_absent）的检索结果；默认 BM25 词法检索，可选 model2vec 静态向量组成混合检索，无需 torch 与 GPU、无需 API key 与网络。通过 setup 命令向 20 余个客户端注册，本体不含模型，回路由 harness 控制。0.10.0 起命令由 silica 改名 silica-core。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Silica 对一个根目录下的 markdown、代码、PDF 与 office 文件建索�
 
 ## 能力要点
 
-- 五个检索/写入工具经 MCP 或 shell 提供，命中带路径、页码、行号与评分
-- BM25 词法检索为默认路径，可选 model2vec 静态嵌入混合检索（无 GPU）
-- silica-core setup 支持注册 20+ 客户端配置
-- code_pack 按 AST 在字符预算内打包源文件上下文
+- 五个 silica_* 工具：文件清单、段落检索、按行/标题读取、AST 上下文包、原子化写笔记
+- 检索结果带 coverage、terms_absent、matched_terms 等质量信号供 harness 判停
+- BM25 + 可选 model2vec 混合检索，本地运行，无 API key、无网络、无 GPU
+- silica-core setup 支持向 claude/codex/cursor 等 20 余个客户端写入注册配置
 
 ## 适用场景
 
-- 让编码 agent 在会话目录里检索代码符号与文档段落
-- 对本地 arXiv 论文集提问并引用到页与行
-- 为 PDF 转换笔记提供过期检测与溯源
+- 让 coding agent 在代码库里先检索符号与实现再回答
+- 对本地论文 PDF 库提问并要求给出页码与原文出处
+- 为 Claude Code 等客户端配置一套本地知识检索 MCP 服务
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L10: Silica indexes the markdown, code, PDFs and office files under one root and
 > L11: serves them to Claude Code, Cursor, Hermes, Codex, OpenCode and every other popular harness, as MCP tools or as she
 > L13: to judge it by. The harness owns the loop.
+> L79: TOOLS.md. Nothing needs an API key or a network.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8422db7902c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `44a4f5c20a8b` · [字段定义](../../DATASET.md)*

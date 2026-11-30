@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
-**多方共治的智能体记忆开放协议倡议：让记忆跨系统迁移共享**
+**AI agent 记忆跨系统传输与共享的开放协议规范**
 
-Open Memory Protocol Initiative（OMPI）由 AI Disclosures Project 主办、IBM 与 Mozilla 联合发起，目标是制定智能体记忆（agent memory）的开放协议，使记忆可在不同智能体系统间迁移与共享。仓库汇集规范草案（Letta v0.2、IBM v0.1、Cognee、me.md 等提案）、治理文档与 Python 原型（加载器/校验器、MCP 记忆服务器）。首个落地方向为编码智能体的记忆迁移（Claude Code、Codex、goose、Letta Code）。当前状态 pre-1.0，尚无参考实现，规范仍在公开评审中。
+AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议制定工作，目标是定义 AI 系统间传输与转换记忆的通用格式。仓库内容为工作规范（v0.6 编辑草案）、各方提案（Letta、IBM、Cognee 等 7 份）、原型代码与治理文档。规范聚焦记忆对象、交换语义、生命周期操作与来源追溯，存储后端与内部架构留给实现方。目前处于 1.0 之前阶段，尚无参考实现，首个目标场景为 coding-agent harness。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Open Memory Protocol Initiative（OMPI）由 AI Disclosures Project 主办、IBM
 
 ## 能力要点
 
-- 统一记忆对象、交换格式与运行时表示的草案规范（v0.2 公开评审中）
-- 汇集多家提案：Letta、IBM、Cognee/COGX、me.md 等
-- 含 Python 加载器/校验器原型与覆盖 12 种编码智能体的会话索引原型
-- 仿 W3C/IETF 的成员共治治理模式（Mozilla、IBM、Letta 占席）
+- 规范定义记忆对象的交换形式、CRUD 生命周期与选择检索语义
+- 收录 Letta、IBM、Cognee、Sapience Labs 等 7 份提案及先例调研
+- 提供 Python loader/validator、Cloudflare 网关、多系统同步等多个原型
+- TSG 治理：懒惰共识 + 多数投票，规范文档采用 CC BY 4.0
 
 ## 适用场景
 
-- 让编码智能体（Claude Code/Codex/goose 等）之间迁移记忆
-- 企业更换记忆供应商时保留累积的智能体上下文
-- 跟踪智能体记忆互操作协议的规范进展并参与提案评审
+- 为 coding-agent harness 之间迁移有状态 agent 的记忆
+- 企业更换记忆提供商时避免重新摄取派生记忆对象
+- 为记忆项目提供统一的对象模型与来源追溯格式
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Open Memory Protocol Initiative（OMPI）由 AI Disclosures Project 主办、IBM
 
 ## 证据(README 行号)
 
-> L37: The **Open Memory Protocol Initiative (OMPI)** is the multi-stakeholder, vendor-neutral open-source ecosystem with 
-> L59: The fragmentation has real engineering and security costs. Developers write bespoke adapters. Users and enterprises
+> L22: The Open Memory Protocol Initiative (OMPI) is building an open protocol to *transport* and *convert* memory between
+> L26: Pre-1.0, no reference implementation yet. First target: coding-agent harnesses.
+> L38: The coding-agent harnesses surveyed (Claude Code, Codex, goose, OpenClaw, Letta Code, and others) all implement mem
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `ea0a31c4d16a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `bb27f4b7714e` · [字段定义](../../DATASET.md)*

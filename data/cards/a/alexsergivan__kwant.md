@@ -2,9 +2,9 @@
 
 ⭐ 702 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管二进制内的多 bot 协作团队：分工、互检与例行任务**
+**自托管的 AI 机器人团队：机器人互相检查并完成工作**
 
-单二进制自托管应用（Rust + Tokio/Axum/SQLite，内嵌 React 前端），提供多个 AI bot 组成的团队空间：消息按适配 bot 路由、@mention 交接任务、Mission 看板追踪工作，任务需 kwant 自身运行检查后才标记 Verified。支持审批流、双模型二次检查、浏览器页面元素指认、PR 行内批注回传、每 bot 月度 token/费用预算、Telegram 审批与例程调度。依赖用户已有的 Claude/Codex/Grok CLI 或自有 API key。macOS/Linux 提供安装包，服务器用二进制或 Docker。
+kwant 是一个自托管的开源应用，打包为单个二进制，内嵌 Rust（Tokio/Axum/SQLite）后端与 React 前端。它提供一组共享聊天的 AI 机器人，机器人之间通过 @mention 交接工作，可定时或独立完成任务；任务只有在 kwant 自身运行检查后才标记为 Verified。支持区分工作与家庭的独立空间、Mission 看板、Inbox 审批与回滚、每月预算限制，可运行在 macOS/Linux/Windows 桌面或服务器。机器人依托用户已有的 Claude、Codex 或 Grok CLI 或自有 API key 运行。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- bot 团队 @mention 交接与 Mission 看板，任务需 kwant 自跑检查才 Verified
-- 另一模型在干净副本上做二次检查，支持 Approve/Send back/Roll back
-- 每 bot 月度预算（token 或美元），80% 提醒、100% 暂停
-- 集成 Composio 应用、MCP 服务器与 Telegram，支持例程定时任务
+- 机器人团队共享聊天，@mention 交接工作并互相检查
+- 任务仅由 kwant 自身运行检查后标记 Verified，支持审批、回滚与 Flight School 分级
+- 支持多空间隔离、Mission 看板、Inbox 审阅与例程
+- 单二进制自托管，支持桌面应用、Docker、手机主屏访问
 
 ## 适用场景
 
-- 自托管一套多 bot 团队处理研究与写作任务
-- 给 bot 生成的代码/工作加人工审批与自动复核环节
-- 为不同生活/工作场景建立隔离的 bot 空间与账户
-- 定时例程让 bot 在你离开时持续执行任务
+- 让一组机器人分工协作完成开发、设计、调研类任务
+- 通过审批与二次检查控制机器人产出的可靠性
+- 自托管环境中为不同场景建立独立的机器人空间
+- 用例程在固定时间自动执行重复工作
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `聊天机器人` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d165152fe82e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `fad2fd8a3f85` · [字段定义](../../DATASET.md)*

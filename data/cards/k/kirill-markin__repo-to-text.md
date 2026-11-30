@@ -2,9 +2,9 @@
 
 ⭐ 209 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kirill-markin/repo-to-text) · [官网](https://pypi.org/project/repo-to-text/) · 个人维护
 
-**把代码仓库转成单个文本文件，便于与 LLM 讨论代码**
+**把代码仓库结构转成单个文本文件，便于与 LLM 讨论**
 
-一个 Python 命令行工具，将目录结构与文件内容转换为单一文本文件：包含目录树和以 XML 标签组织的文件内容，结果自动复制到剪贴板。支持通过 YAML 配置文件按 gitignore 规则自定义忽略项（含通配符与排除规则）、按最大词数拆分输出文件、stdout 重定向、指定输出目录，以及 Docker Compose 方式运行。面向需要把代码库内容交给 LLM 进行开发与调试的开发者，依赖 Python 与 git。
+repo-to-text 是一个 Python 命令行工具，将目录结构与文件内容转换为带 XML 标签的单个文本文件，输出包含目录树与 markdown 代码块形式的文件内容，结果自动复制到剪贴板。支持通过 .repo-to-text-settings.yaml 以 gitignore 规则配置忽略项、通配符包含、按词数拆分输出，支持 --stdout 管道用法。README 开头警告不建议将整仓扁平化后粘贴给 AI，建议让 coding agent 自行访问仓库。提供 PyPI 安装与 Docker 运行方式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- repo-to-text/flatten 命令一键生成含目录树与文件内容的文本，并复制到剪贴板
-- YAML 设置文件支持 gitignore 规则、通配符与分段忽略配置
-- 支持按最大词数拆分为多个输出文件
-- 提供 Docker Compose 运行方式与 --stdout 管道输出
+- 将目录树与文件内容生成单个 XML 标签结构的文本文件
+- gitignore 规则驱动的忽略配置与通配符包含
+- 输出自动复制到剪贴板，支持 --stdout 管道
+- 按最大词数拆分输出文件
 
 ## 适用场景
 
-- 把整个代码库打包成文本发给 LLM 进行开发与调试
-- 自定义忽略规则后生成项目文档文本
-- 通过管道将仓库文本输出传递给其他命令
+- 把项目代码转成文本发给 LLM 讨论开发与调试问题
+- 按 ignore 规则裁剪仓库快照后分享
+- 用管道将仓库文本接入其他命令行流程
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 辅助开发
+ · 领域:开发者工具/LLM 辅助编码
 
 ## 证据(README 行号)
 
-> L3: `repo-to-text` converts a directory's structure and contents into a single text file. Run it from the terminal to ge
-> L46: This will create a file named `repo-to-text_YYYY-MM-DD-HH-MM-SS-UTC.txt` in the current directory with the text rep
+> L10: `repo-to-text` converts a directory's structure and contents into a single text file. Run it from the terminal to g
+> L4: > **Please don’t use `repo-to-text` to flatten your entire repo and paste it into an AI chat or coding agent as one 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `08b5457b58db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9551b8861922` · [字段定义](../../DATASET.md)*

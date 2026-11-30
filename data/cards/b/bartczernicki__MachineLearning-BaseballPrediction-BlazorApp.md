@@ -2,9 +2,9 @@
 
 ⭐ 56 · C# · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bartczernicki/MachineLearning-BaseballPrediction-BlazorApp) · [官网](https://baseballaiworkbench-dybyfmbvg8hdctds.b02.azurefd.net/) · 个人维护
 
-**棒球名人堂分析的决策智能演示 Web 应用（Blazor+ML.NET+AI Agent）**
+**面向棒球名人堂预测分析探索的分布式 Web 应用**
 
-分布式 Web 应用，通过四个递进场景演示决策智能：规则阈值判定、单一 ML.NET 概率模型、两阶段多层级概率、以及三个 AI Agent（统计学家/ML专家/百科检索）加 Agent Q 综合的多 Agent 检索分析。用户可搜索球员、调整假设职业生涯长度并对比实际与假想数据。技术栈为服务端 Blazor、SignalR、Aspire 编排、ML.NET 推理、Microsoft Agent Framework 与 Web IQ 检索，模型托管于 Microsoft AI Foundry 与 Azure OpenAI。提供 Docker 本地运行与 Azure 部署集成，以及线上演示站（空闲时缩容至零，启动有延迟）。
+以棒球名人堂入选分析为例展示 Decision Intelligence 的分布式 Blazor Web 应用：内置四个递进场景——规则判定（生涯 HR≥500）、单个 ML.NET 模型概率估计、双阶段多模型概率、以及三个 AI 代理（统计学家、机器学习专家、百科全书）加 Agent Q 综合的多代理检索。数据涵盖至 2025 赛季的历史打击数据，应用代码负责计算与敏感度区间，代理文案生成失败时结果仍可显示。支持 Docker 本地运行与 Azure 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四个决策智能场景：规则→概率→多层级概率→多 Agent 检索综合
-- 三个独立 AI Agent 分析加 Agent Q 定量综合，展示 Agent 分歧与敏感性区间
-- ML.NET 内存内快速预测，覆盖 2025 赛季结束前的历史击球数据
+- 四个递进场景：规则、单模型概率、双阶段概率、多代理检索
+- 三个独立代理加 Agent Q 定量综合，代理间不互看答案
+- 内存中 ML.NET 模型快速预测，假想生涯长度滑块对比
 - Docker 本地运行与 Azure Container Apps 部署集成
 
 ## 适用场景
 
-- 交互式探索棒球名人堂入选概率与假设职业生涯对比
-- 演示决策智能概念：阈值、概率、多 Agent 证据综合
-- 学习 .NET/Blazor/Aspire/ML.NET/AI Agent 组合的参考应用架构
+- 通过棒球名人堂案例理解决策阈值与概率评估
+- 查看多代理检索如何从不同证据来源独立分析
+- 探索改变假设（生涯长度）如何影响预测结论
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L34: The fourth scenario brings together three AI agents with distinct evidence inputs. Run any agent individually, or s
-> L59: - AI agent research and quantitative synthesis using Microsoft Agent Framework and Web IQ.
-> L81: - **Model hosting:** Microsoft AI Foundry and Azure OpenAI.
+> L3: Baseball AI Workbench is a distributed web application for exploring Decision Intelligence through baseball Hall of 
+> L32: ### 4. Multi-Agent Retrieval
+> L81: - **Model Hosting:** Microsoft AI Foundry and Azure OpenAI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `825b4bf38f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9904dc2d7a4c` · [字段定义](../../DATASET.md)*

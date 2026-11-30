@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/AMRITO-KUNDU/llmscribe) · [官网](https://llmscribe.vercel.app) · 个人维护
 
-**给 AI 编码 agent 提供统一文件系统操作的 MCP 服务器/CLI/库**
+**为 AI 编码代理提供跨平台结构化文件系统操作的 MCP 服务器**
 
-LLMScribe 为 AI 编码 agent 提供替代 shell 命令的结构化文件系统接口：14 个操作覆盖项目树映射、字面量搜索、按行读取、批量读取、依赖追踪、Git diff 与文件写入/编辑/移动/删除，输出确定性 JSON，跨 Linux/macOS/Windows 一致。以 MCP 服务器、命令行工具和 Python 库三种形态从同一核心提供，支持 pip 安装、Windows EXE 与桌面 GUI。无网络访问、无遥测；写入有路径防护，默认掩蔽密钥；diff 功能需要 Git。
+LLMScribe 将代理访问代码库的 shell 命令替换为 14 个结构化操作：项目树映射、字面搜索、按行读文件、批量读取、依赖追踪、Git diff、原子写入与精确替换编辑，全部以 JSON 输出并保证跨操作系统一致。同一核心提供 MCP 服务器、CLI 与 Python 库三种形态，含路径防护、密钥脱敏、上下文窗口控制（--depth/--max-tokens/--compress）与 .gitignore 语义。仅 diff 功能需要 Git。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ LLMScribe 为 AI 编码 agent 提供替代 shell 命令的结构化文件系统�
 
 ## 能力要点
 
-- 14 个结构化操作在 MCP/CLI/Python 三形态下行为一致
-- 读写一体，写入经路径防护且原子执行，编辑为精确字符串替换
-- 依赖图支持 Python/JS/TS/Java/Go/Rust/C/C++ 导入与反向依赖
-- 本地运行：无网络访问、无账号、无遥测，默认掩蔽密钥
+- 14 个操作在 MCP 服务器、CLI 与 Python 库间保持一致
+- 读写共用路径防护：禁绝对路径、`..`、符号链接与项目外访问，写入原子化
+- Python/JS/Java/Go/Rust/C++ 的导入与反向依赖追踪
+- 默认脱敏 API 密钥与连接串凭据；本地运行，无网络访问与遥测
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端以结构化方式探索和修改代码库
-- 在大仓库中用 map→search→read 流程控制上下文窗口占用
-- 在脚本或 Python 程序中做跨平台的代码搜索与依赖分析
+- 让 Claude Code/Cursor 等代理以结构化方式浏览和修改代码库
+- 控制大仓库进入上下文窗口的内容量
+- 为自研代理工具提供确定性的文件读写接口
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 基础设施
+ · 领域:AI 编码工具/开发者工具
 
 ## 证据(README 行号)
 
 > L16: **The filesystem layer for AI agents.**
 > L18: An agent uses LLMScribe to read a project, search it, trace its dependencies and change it — with the same operatio
-> L20: No AI, no embeddings, no ranking, no network access, no account. Apache-2.0.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ebefbed296d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `29cc725b11a6` · [字段定义](../../DATASET.md)*

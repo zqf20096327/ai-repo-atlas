@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/moment-timeseries-foundation-model/TimeSeriesGym) · 组织维护
 
-**面向时间序列 ML 工程 Agent 的评测基准（33 项挑战）**
+**评测 AI agent 时序 ML 工程能力的基准框架**
 
-评测 AI agent 在时间序列机器学习工程任务上表现的基准框架：收录 33 项挑战，来自 23 个数据源、8 类时间序列问题、覆盖 15+ 领域，任务包括数据预处理、模型选型调参、研究代码利用、框架间代码迁移与特征工程。提供 CLI 完成数据集准备（prepare）与多维度评分（grade/grade-code/LLM-as-a-judge 的 evaluate-reasonableness），并附 Docker 环境用于可复现的 agent 执行与评测。支持 AIDE、ResearchAgent、OpenHands 等 agent 框架接入，基于 MLE-Bench 代码构建。Kaggle 数据需接受比赛规则，使用固定版本 kaggle==1.6.17。有配套论文，出自高校研究团队。
+面向时间序列机器学习工程挑战的 AI agent 评测框架：包含来自 23 个数据源的 33 个挑战，覆盖 8 类时序问题与 15 个以上领域。提供 CLI 完成数据集准备、提交评分、超参搜索与特征增强评测、LLM-as-a-judge 代码合理性检查；支持 AIDE、ResearchAgent、OpenHands 等多种 agent 脚手架，提供 Docker 可复现评测环境。按 Kaggle 奖牌规则评分；运行需 Python 3.11+、8GB 内存与数据集下载的网络访问，Kaggle 挑战需接受竞赛规则并使用指定版本的 Kaggle API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 33 项挑战、23 个数据源、8 类时间序列问题、15+ 领域
-- CLI 覆盖数据准备、提交评分、超参搜索评估与代码评分
-- LLM-as-a-judge 检测代码是否为真实建模尝试（需 OPENAI_API_KEY）
-- Docker 环境支持可复现的 agent 执行与评测，含精简版 Lite 挑战集
+- 33 个挑战、23 个数据源、8 类时序问题的基准集
+- CLI 支持 prepare/grade/judge 等评测命令
+- LLM-as-a-judge 检测代码是否为真实建模尝试
+- 提供 Docker 环境与 TimeSeriesGym-Lite 子集
 
 ## 适用场景
 
-- 评测时间序列 ML 工程 agent 的端到端能力
-- 用 Lite 子集做低成本快速评估
-- 在统一环境中对比不同 agent 框架的表现
+- 评测 agent 在时序 ML 工程任务上的能力
+- 按 Kaggle 奖牌阈值对比 agent 提交结果
+- 为扩展基准添加新的挑战任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8: TimeSeriesGym is a comprehensive benchmarking framework for evaluating AI agents on time series machine learning eng
-> L216: ## Agent Integration
-> L238: We would like to thank the authors of MLE-Bench for providing an excellent code repository that we could build on.
+> L90: |`judge`|Run LLM-as-a-judge evaluation on artifacts|
+> L213: The `evaluate-reasonableness` command uses an LLM-as-a-judge and simple rule-based heuristics to determine whether
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4db763e5137d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8a57c964bf41` · [字段定义](../../DATASET.md)*

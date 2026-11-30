@@ -2,9 +2,9 @@
 
 ⭐ 56 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/langchain-ai/langsmith-agent-lifecycle-workshop) · 组织维护
 
-**讲授 AI 工程生命周期的工作坊课程仓库**
+**面向工程师的 LangSmith 平台 AI 生命周期教学工作坊**
 
-LangChain 官方维护的企业工作坊系列：围绕虚构电商 TechHub 的客服 agent，用 LangChain、LangGraph 和 LangSmith 讲授从 agent 开发（多 agent、supervisor、HITL）、评估驱动开发到 LangSmith 生产部署与数据飞轮的完整流程。仓库提供 Jupyter 笔记本、SQLite 合成数据集、CI/CD 评估回归门控脚本，需 Python 3.10+ 与 LangSmith/Anthropic 或 OpenAI API key。属于教程/课程类内容，面向参加培训的开发者。
+由 LangChain 团队提供的企业工作坊系列，以虚构电商 TechHub 的客服 Agent 为案例，讲授 LangChain、LangGraph 与 LangSmith 的完整工程生命周期。内容覆盖多智能体架构（Supervisor 协调）、人在环路验证、离线评估驱动的开发、部署与在线评估、CI/CD 回归评估门禁。含 6 个模块的两条学习路径与合成数据集（SQLite 库与 RAG 文档），以 Jupyter notebook 形式交付，需 Python 3.10+ 与 LangSmith/API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LangChain 官方维护的企业工作坊系列：围绕虚构电商 TechHub 的�
 
 ## 能力要点
 
-- 三个模块：agent 开发、评估驱动改进、生产部署与数据飞轮
-- TechHub 合成数据集：50 客户、250 订单、30 篇 RAG 文档
-- PR 触发的 GitHub Actions 评估回归门控
-- 默认 HuggingFace 本地嵌入，可选 OpenAI 嵌入与 LLM Gateway
+- 6 个模块两条路径：supervisor 多智能体与 deep agent 各一套开发—评估—部署流程
+- PR 触发的自动评估回归门禁接入 GitHub Actions
+- 模型接入支持直连 provider key 或 LangSmith LLM Gateway 两种路径
+- 自带 TechHub 合成数据集：50 客户、25 产品、250 订单、30 篇 RAG 文档
 
 ## 适用场景
 
-- 跟随课程系统学习基于 LangGraph 的多 agent 构建与人工介入
-- 学习评估驱动的 agent 开发与 CI/CD 回归测试
-- 了解 LangSmith 平台的部署与在线评估流程
+- 系统学习 LangChain/LangGraph/LangSmith 的 Agent 工程流程
+- 在企业内部组织 Agent 开发与评估培训
+- 参考其 CI/CD 评估门禁搭建 Agent 回归测试
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Enterprise workshop series teaching the complete AI engineering lifecycle using LangChain, LangGraph, and LangSmith—
-> L62: ## Workshop Outline
-> L128: Free courses from LangChain Academy:
+> L90: This workshop consists of three modules that take you from manual tool calling to production deployment:
+> L118: ├── workshop_modules/        # Interactive Jupyter notebooks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `45a931ce2949` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b097add7f64d` · [字段定义](../../DATASET.md)*

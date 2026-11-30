@@ -1,17 +1,17 @@
 # theopenbee/openbee
 
-⭐ 57 · Go · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/theopenbee/openbee) · [官网](https://www.theopenbee.com/) · 组织维护 · 中文 README
+⭐ 57 · Go · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/theopenbee/openbee) · [官网](https://www.theopenbee.com/) · 个人维护 · 中文 README
 
-**自托管服务：把 Claude Code/Codex/Pi 等 AI agent 接入聊天平台使用**
+**把 agent CLI 编排为常驻多智能体团队的自托管协调器**
 
-OpenBee 是一个自托管（self-hosted）的数字员工服务：将 Claude Code、Codex、Pi 等 AI agent 接入 Lark/飞书、钉钉、企业微信、微信、Telegram、Linear 及浏览器 Web 控制台，实现 7×24 小时随时调用。通过向导式配置（openbee config）指定 agent 可执行文件路径与各平台凭据，生成 config.yaml 后以 openbee server 启动服务，Web 控制台默认在 localhost:8080 管理 Worker 并查看任务状态。支持 Linux/macOS/Windows（amd64 与 arm64），提供 npm、一键脚本、brew、scoop 与手动二进制多种安装方式。
+OpenBee 将已安装的 agent CLI（Claude Code、Codex、pi、OpenCode）编排为一组常驻 worker，由协调者 Bee 分发任务；支持桌面应用、浏览器与聊天渠道（Lark、钉钉、企微、微信、Telegram、Discord、Linear）访问，任务可即时、延时或按 cron 调度执行，每个 worker 拥有独立引擎、工作目录与规则。自身不带模型，需预装并登录至少一个 agent CLI。提供桌面安装包与 npm 全局安装的服务器/CLI 两种形态，数据存于 ~/.openbee。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,25 @@ OpenBee 是一个自托管（self-hosted）的数字员工服务：将 Claude Co
 
 ## 能力要点
 
-- 把 Claude Code / Codex / Pi 等 agent 接入 6 个聊天平台与浏览器
-- 向导式生成 config.yaml 配置各平台凭据与 agent 可执行路径
-- Web 控制台管理 Worker 并查看任务状态
-- 支持 Linux/macOS/Windows（amd64 & arm64）多种安装途径
+- 将 Claude Code、Codex、pi、OpenCode 编排为多 worker 常驻团队
+- 桌面/浏览器/多聊天渠道入口，任务可在同一聊天中返回结果
+- 支持即时、延时与 cron 定时任务调度
+- 插件市场安装引擎与聊天通道，可自托管
 
 ## 适用场景
 
-- 在钉钉/飞书/微信/Telegram 里直接调用我的 Claude Code agent
-- 自托管一个 7×24 在线的 AI 数字员工服务
-- 通过 Web 控制台集中管理多个 agent Worker 与任务
+- 通过聊天把编码任务分派给多个并行 agent worker
+- 在 Lark、钉钉或 Telegram 里远程向机器上的 agent 派活
+- 用 cron 定时让 agent 在服务器上执行例行工作
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **OpenBee** is an around-the-clock digital worker solution, dedicated to making AI Agents your 7×24 always-on assist
-> L64: - Platform(s) to enable (Lark / DingTalk / WeCom / WeChat / Telegram / Linear) and their credentials
-> L81: - Open the Web Console (default http://localhost:8080) to manage Workers and view task status
+> L5: OpenBee turns the agent CLIs you already use — **Claude Code**, **Codex**, **pi** or **OpenCode** — into a team of a
+> L28: **You need** one agent CLI — Claude Code, Codex, pi or OpenCode — installed and signed in. OpenBee drives it and sh
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f002c38bfde8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7a926487b950` · [字段定义](../../DATASET.md)*

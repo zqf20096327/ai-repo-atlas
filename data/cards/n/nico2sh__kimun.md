@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nico2sh/kimun) · [官网](https://nico2sh.github.io/kimun/) · 个人维护
 
-**本地 Markdown 笔记应用：桌面+终端双端，带语义搜索与 MCP 接入**
+**本地 Markdown 笔记应用，带搜索与可选 AI 集成**
 
-以 Rust 编写的本地优先笔记应用，提供桌面版与 Ratatui 终端版，共用同一文件夹中的纯 Markdown 笔记，可与其他笔记工具共用数据。功能包括快速搜索、wikilinks 与反链、属性字段、日志、多工作区、Vim 模式与 67 个内置主题。可选接入：通过 MCP 服务器让 AI 助手读写笔记（修改前自动备份），或安装本地服务器提供按语义的搜索与 Ask 问答，首次启动下载几百 MB 模型。开发阶段活跃，更新可能破坏配置文件。
+Kimün 是同时提供桌面端与终端应用的笔记软件，笔记为本地文件夹中的纯 Markdown 文件，无账户无追踪。核心功能包括按词、标签、链接、属性搜索，wikilinks 与反链，属性元数据，日志，多工作区，Vim 模式与 67 个主题。可选 AI 部分：通过 MCP server 或 skill 让 AI 助手读写笔记（改动前自动备份），内置 Karpathy wiki 方法框架；可选的 Kimün server 提供语义搜索与 Ask 问答，可完全本地运行。处于重度开发阶段，更新可能破坏配置文件。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 桌面与终端双端共用本地 Markdown 笔记文件夹
-- 通过 MCP 服务器或 skill 让 AI 助手搜索、读取、编辑笔记
-- 可选本地服务器提供语义搜索与 Ask 问答
-- wikilinks、反链、属性、工作区、67 个内置主题
+- 桌面与终端双端共用同一套本地 Markdown 笔记
+- 通过 MCP server 或 skill 让 AI 助手搜索、读取、编辑笔记
+- 内置 Karpathy wiki 方法：AI 写页面，Kimün 负责保存、保护与检查
+- 可选本地 server 提供语义搜索与 Ask 问答
 
 ## 适用场景
 
-- 在终端里快速记笔记和搜索本地知识库
-- 让 Claude Code 等 AI 助手帮我整理和检索笔记
-- 本地保存笔记，无需账号与联网
+- 用本地 Markdown 管理个人或工作笔记
+- 让 Claude Code 等 AI 助手代为整理和查询笔记
+- 用 AI 从网页等原始材料维护一个可问答的知识 wiki
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: **Kimün** is a note-taking app with a desktop app and a terminal app. Both use the same notes. Your notes are plain
-> L64: - AI (optional): let an AI assistant read and write your notes through an MCP server or a skill. The optional Kimün
-> L90: claude mcp add kimun -- kimun mcp
+> L65: - AI (optional): let an AI assistant read and write your notes through an MCP server or a skill. The optional Kimün
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `188d80e01c50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `1819b133e64d` · [字段定义](../../DATASET.md)*

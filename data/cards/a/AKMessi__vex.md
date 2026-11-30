@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AKMessi/vex) · 个人维护
 
-**浏览器或终端里的自然语言 AI 视频生成与剪辑工具**
+**开发者用自然语言在终端/浏览器生成与剪辑视频**
 
-Vex 是一个 source-available、非商用的 AI 视频工作室：可用英文描述从零生成视频，或导入素材后用自然语言提出剪辑要求。基于 Python 3.11 与 FFmpeg，提供终端 CLI 和 Studio 网页两种入口。功能覆盖剪辑、调色、字幕、音频、转录（本地 Whisper）、竖版 shorts 流水线，以及由 LLM 规划的自动视觉素材生成（HyperFrames/Manim/Remotion/Blender 渲染器）。原始素材不被改动，编辑作用于项目副本并保留时间线历史。默认使用 Gemini，可配置其他提供商。
+Vex 是一个 source-available（非商业许可）的 AI 视频 studio，以 Python CLI 和 Web Studio 两种形态运行（vex / vex web --open）。用户用英文描述从零生成视频，或导入素材后要求剪辑。核心机制：LLM 解析指令生成 FFmpeg/Remotion/HyperFrames/Manim 等渲染计划，带项目状态管理（undo/redo、时间线历史）、转写驱动的自动 short/visual/调色工作流，以及本地 VideoUnderstandingGraph 评分与质量门禁。默认模型为 Gemini，可配置 Claude、Groq Qwen 或本地 OpenAI 兼容 provider；本地转写用 Whisper；依赖 FFmpeg。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Vex 是一个 source-available、非商用的 AI 视频工作室：可用英文�
 
 ## 能力要点
 
-- 自然语言驱动剪辑：静音清理、自动调色、字幕感知缩放等以可复放项目状态执行
-- 本地 Whisper 转录并生成 transcript.txt/.srt，支持字幕烧录与高光切片
-- Shorts Director 自动生成竖版短视频：高光选择、竖版重构、排名与元数据
-- Auto Visuals：从转录内容规划并生成定制视觉素材，经质量门槛验证后合成
+- 自然语言驱动剪辑与生成，原始素材不动，编辑工作副本
+- 支持 Whisper 本地转写、字幕烧录、静音清除、自动调色、竖版 shorts 工作流
+- 可编排 Hyperframes/Manim/Remotion 生成解释性视觉并合成回主片
+- 多 provider：默认 Gemini，可选 Claude、Groq Qwen、本地 OpenAI 兼容后端
 
 ## 适用场景
 
-- 用自然语言完成去静音、调色、加字幕等常规剪辑
-- 把长播客自动切成带字幕的竖版短视频
-- 为讲解类视频自动生成与旁白对齐的配图动画
-- 转换与压缩视频格式（如 MOV 转 MP4）
+- 把播客长视频自动切成分条 shorts 并加字幕与钩子
+- 用口述指令完成 trim、调色、压缩转码等日常剪辑
+- 为解说视频自动生成配图动画与 B-roll
+- 为讲解内容从提示词生成全新动画短片
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ Vex 是一个 source-available、非商用的 AI 视频工作室：可用英文�
 
 ## 证据(README 行号)
 
-> L3:  AI video generation and editing from your browser or terminal.
 > L10: Vex is a source-available, non-commercial AI video studio. Describe a video to
 > L79: - Multi-provider ready: Gemini by default, Claude, Groq Qwen native vision, or local OpenAI-compatible providers wh
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `81da6481317d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fc6601221770` · [字段定义](../../DATASET.md)*

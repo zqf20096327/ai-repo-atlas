@@ -2,9 +2,9 @@
 
 ⭐ 150 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/guruvaidev/avaloka) · [官网](https://www.avaloka.ai) · 组织维护
 
-**面向数据科学工作的多智能体平台：从原始数据到已部署模型**
+**数据科学多智能体平台：从原始数据到模型训练与部署**
 
-Avaloka 由规划、画像、编码、验证、执行、训练、可视化等角色组成的智能体团队，对数据集进行分析、ETL、模型训练与部署。关键机制包括三层代码验证、模型须通过基线对比、以及不依赖 LLM 的确定性 Claim Verifier。快速启动仅需 Python 3.11/3.12，本地无模型无 key 即可运行；完整平台通过 Helm 部署在 Kubernetes 或 Ray 集群，分析结果带血缘记录与可复现代码。
+由 planner、profiler、coder、validator、executor、trainer、visualizer 等十二个角色组成的 AI 智能体团队：用户以自然语言提问，系统采样数据、生成并验证 Python 代码、执行分析、训练模型并输出报告与溯源文件。CLI 可在本地无模型无 API key 离线运行；完整平台提供 web UI、API、Ray（KubeRay）与 Kubernetes 部署。模型可自选多家提供商或本地运行，结果需通过基线校验与声明核验后方可呈现。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Avaloka 由规划、画像、编码、验证、执行、训练、可视化等角
 
 ## 能力要点
 
-- 多个专职智能体分工：规划、采样画像、写码、验证、执行、训练、可视化
-- 证据层三重检查：防数据泄漏、基线置信区间评估、确定性 Claim Verifier
-- 支持多模型多 provider 混用与自动 fallback（OpenRouter/Bedrock/本地 vLLM/Ollama）
-- 分析产物含血缘图谱、可复现脚本与 HTML 报告
+- 十二角色智能体团队：规划、剖析、编码、验证、执行、训练、可视化
+- Integrity/Evaluation/Claim Verifier 三层证据核验，Claim Verifier 无 LLM 参与
+- CLI 本地离线运行，无需 API key；支持 CSV/Parquet/Excel/JSON/XML/ORC/Avro 等格式
+- 规划/编码/可视化可各自使用不同提供商并自动回退
 
 ## 适用场景
 
-- 上传数据集后让智能体完成画像、分析与报告
-- 训练分类模型并自动校验其击败基线后才交付
-- 在自有 Kubernetes/Ray 环境中调度大规模数据分析任务
-- 完全离线在笔记本上运行统计分析
+- 用自然语言对 CSV 数据集提问并获得可复现的分析报告
+- 训练分类模型并要求其胜过平凡基线后才输出
+- 在自有 Kubernetes/Ray 集群上运行分析与模型训练
+- 连接 PostgreSQL/MySQL/S3 等既有数据源做跨源分析
 
 ## 场景标签
 
-`多智能体` `数据分析` `模型训练` · 领域:Agent 开发
+`多智能体` `模型训练` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: **A team of specialist AI agents that takes a dataset from raw rows to a served
-> L22: trainer, visualizer — samples the data, plans the analysis, writes and validates
-> L82: avaloka analyze app/sample_data/healthcare_dataset.csv \
+> L21: language. A team of agents — planner, profiler, coder, validator, executor,
+> L63: - **A laptop is enough.** The CLI runs a statistics-grounded analysis on your
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `22a315cd71f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `07bec9654408` · [字段定义](../../DATASET.md)*

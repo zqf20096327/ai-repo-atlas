@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ysraell/random-forest-mc) · 个人维护
 
-**蒙特卡洛动态树选择的多分类随机森林 Python 库**
+**给数据科学工作者用的动态选树蒙特卡洛随机森林多分类库**
 
-基于随机森林方法做多分类的 Python 机器学习库：通过蒙特卡洛模拟间接优化进行树的动态选择，支持类别不平衡与缺失数据（训练和预测阶段）下的训练，支持并行训练与模型合并（简单或优化合并，新旧森林可混合）。v1.5.0 起提供双引擎：C++17/nanobind 引擎与纯 Python/NumPy 引擎，两者 API 与序列化完全互通，模型可跨引擎加载。另提供缺失值预测（predictMissingValues）与特征计数/重要性功能，通过 pip 安装。
+实现 RF-TSMC 变体的 Python 库：通过蒙特卡洛模拟做间接优化的动态树选择，用于多分类任务，支持不平衡类别与缺失数据（训练与预测阶段）。v1.5.0 起提供 C++17/nanobind 与纯 Python 双引擎，API 与序列化格式互通，模型可经 model2dict/dict2model 互换；支持已训练模型合并以缓解新数据偏置，并提供特征重要性、决策阈值调优等方法。经 pip 安装或从源码编译 C++ 扩展安装。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 蒙特卡洛模拟间接优化进行树的动态选择
-- 支持类别不平衡与缺失数据（训练与预测）
-- v1.5.0 起双引擎：C++17 与纯 Python，模型序列化跨引擎互通
-- 支持多个已训练森林的简单或优化合并
+- 基于蒙特卡洛模拟的动态树选择随机森林（RF-TSMC）
+- C++17 与纯 Python 双引擎，API 与序列化 100% 互通
+- 支持类别不平衡与缺失数据的训练/预测
+- 模型合并（merge）与特征重要性、阈值调优等方法
 
 ## 适用场景
 
-- 我在不平衡数据集上做多分类（如流失预测）
-- 我的数据存在缺失值，仍需训练与预测
-- 我希望合并新旧模型以减少新数据偏差
+- 做类不平衡数据集的多分类建模
+- 对含缺失值的数据进行训练与预测补全
+- 将新旧训练的森林模型合并以纳入新数据
+- 阅读纯 Python 代码学习模型实现细节
 
 ## 场景标签
 
- · 领域:机器学习/数据科学
+ · 领域:数据科学/机器学习
 
 ## 证据(README 行号)
 
 > L6: This project is about use Random Forest approach for *multiclass classification* using a dynamic tree selection Mont
 > L10: This version of Random Forest makes the selection of trees based on indirect optimization via Monte Carlo simulatio
+> L18: Starting in **v1.5.0**, `random-forest-mc` provides two full implementations with 100% API and serialization parity
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `88a1c908baaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `929f6ad0c19d` · [字段定义](../../DATASET.md)*

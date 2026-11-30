@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/leminhnguyen/ai-speech-engineer-roadmap) · 个人维护
 
-**语音 AI 工程师学习路线图：课程、论文与动手教程合集**
+**AI 语音工程师学习路线：从基础到前沿的学习清单与教程**
 
-面向想成为 AI 语音工程师的学习者的策展路线图与教程库：按四个阶段（基础、工具框架、核心语音技术、研究趋势）组织课程、必读论文、工具与越南语语音资源；教程部分用 NumPy 从零实现音频概念（采样、DFT、STFT、MFCC 等），每课配单元测试与可执行 notebook，经 CI 验证，并与生产库对比。需 Python 3.11+，通过 git clone 获取，用 make 运行测试与图形生成。包含越南语低资源语言专门资源。
+作者按自身经验整理的 AI 语音工程学习路线，包含三个部分：Roadmap 规定学习顺序与时长建议；Tutorials 提供从零实现教程（NumPy 实现→测试验证→与生产库对比），音频信号处理与 LiveKit AI 联络中心模块已发布；SOTA Tracker 跟踪语音领域最新研究条目。面向语音领域新手、希望理解底层原理者及从业者，MIT 许可，附引用格式与贡献指南。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四阶段学习路径：基础→工具→ASR/TTS/说话人技术→研究趋势
-- 教程先用 NumPy 从零实现核心音频概念，再与生产库对比
-- 每课配单元测试、确定性图形与可执行 notebook，CI 验证
-- 越南语低资源语音专门资源与 VLSP 报告
+- 三支柱结构：Roadmap 学习顺序 + 教程 + SOTA 追踪
+- 从零实现教程：NumPy 实现→测试→与生产库对比
+- SOTA Tracker 按日期跟踪语音领域研究进展
+- 针对电话语音 agent 与越南语场景的专门路线
 
 ## 适用场景
 
-- 按系统路径自学成为语音 AI 工程师
-- 用 NumPy 实现理解音频处理底层原理
-- 查找越南语等低资源语言的语音研究材料
+- 按路线图系统学习 AI 语音工程基础知识
+- 通过从零实现教程理解音频信号处理原理
+- 跟踪语音领域的 SOTA 研究动态
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L25: Speech AI sits at the intersection of signal processing, deep learning, and linguistics, and the good material is s
-> L31: |🗺️|**Curated roadmap**|Courses, must-read papers (⭐ marked), tools, and Vietnamese speech resources for every stag
+> L1: AI Speech Engineer Roadmap: learn the foundations, build them from scratch, keep up with the frontier
+> L9: Roadmap: what to learn, and in what order
+> L25: ## 🗺️ The Roadmap
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `81e4b07e1fdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2be22232e002` · [字段定义](../../DATASET.md)*

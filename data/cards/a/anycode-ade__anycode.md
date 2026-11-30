@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/anycode-ade/anycode) · [官网](https://anycode-ade.github.io/anycode/) · 组织维护
 
-**人与 AI agent 协同编程的 Web 代码编辑器平台**
+**多设备协作的 Web 编辑器平台，供人与 AI agent 共同开发**
 
-可在本地或远程运行、通过浏览器从桌面/笔记本/手机/VR 访问的代码编辑平台，本体为基于 tree-sitter 与 web-tree-sitter 的自研编辑器，提供 LSP 补全诊断、Git 变更面板与提交历史、WebSocket 文件系统集成、集成终端、搜索、Markdown/Mermaid 预览。AI 部分通过 Agent Client Protocol (ACP) 接入 Codex、Claude Code、OpenCode 及本地模型等 agent，支持工具调用流式输出、会话恢复、权限模式控制等。架构含 React 前端与 Rust 后端，提供 macOS/Linux/Windows 安装脚本，Apache-2.0 许可。
+一个本地或远程运行的 Web 平台，提供基于 tree-sitter 的代码编辑器、LSP 支持、文件系统与终端集成、Git 操作和 Markdown/Mermaid 预览；通过 Agent Client Protocol（ACP）接入 AI agent，支持工具调用流式展示、历史回退、会话恢复与权限控制。提供 Tauri 桌面应用（macOS/Windows/Linux 安装包）与 CLI/服务器部署方式，可通过访问令牌保护远程访问。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 tree-sitter/web-tree-sitter 的自研虚拟渲染编辑器
-- ACP 协议接入 Codex/Claude Code/OpenCode 及本地模型等 agent，支持工具调用流式与历史回退撤销
-- WebSocket 文件系统访问、Git 变更/历史、集成终端
-- token 访问保护与远程托管模式
+- 基于 tree-sitter/web-tree-sitter 的编辑器内核与 LSP 集成
+- ACP 协议接入多种 AI agent，含工具调用流、撤销与权限模式
+- WebSocket 后端支持远程文件编辑与集成终端
+- 提供桌面安装包与 shell 脚本安装的 CLI/服务器形态
 
 ## 适用场景
 
-- 在浏览器中从任意设备编辑本地或远程项目的代码
-- 让 Codex/Claude Code 等 agent 在同一编辑器内协同修改代码
-- 自托管一个带访问令牌保护的远程开发环境
+- 在桌面/移动/VR 等多设备上访问同一开发环境
+- 让 Codex、Claude Code 等 agent 与人协作改代码
+- 在远程服务器上部署带令牌保护的编码工作区
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/编辑器
 
 ## 证据(README 行号)
 
-> L5: **anycode** is a web platform where people and agents build together. Run it locally or remotely and work from any d
-> L23: - **ACP integration**: Agent Client Protocol (ACP) support for seamless integration with AI agents, including tool-
+> L8: **anycode** is a web platform where people and agents build together. Run it locally or remotely and work from any d
+> L16: - **LSP integration**: LSP support for intelligent code completion, go-to-definition, hover information and real-ti
+> L24: - **ACP integration**: Agent Client Protocol (ACP) support for seamless integration with AI agents, including tool-
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `69be5a0efbc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `a49c06ea0a5e` · [字段定义](../../DATASET.md)*

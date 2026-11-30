@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/Saluana/streamdown-vue) · 个人维护
 
-**Vue 3/Nuxt 3 的流式 Markdown 渲染组件，供 LLM 输出逐块展示**
+**Vue 3/Nuxt 3 的流式 Markdown 渲染组件，适配 LLM 逐 token 输出**
 
-提供 `<StreamMarkdown>` Vue 组件，将到达中的 Markdown 文本（token/块级）增量渲染，并附带 `parseIncompleteMarkdown`、`parseBlocks` 等工具修复流式传输中的不完整标记。功能含 GFM 表格、KaTeX 数学、Shiki 双主题高亮（带复制/下载按钮）、Mermaid 图、链接/图片前缀白名单安全加固、组件覆盖层与 `data-streamdown` 属性便于样式与测试；支持 SSR 与快速水合。面向在 Vue/Nuxt 中构建 LLM 流式聊天界面的开发者。限制：不暴露内容插槽（AST 驱动管线），流式修复需在组件外用工具函数完成。
+提供 `<StreamMarkdown>` 组件，将到达中的 Markdown 增量渲染（逐 token/逐 chunk），内置不完整 Markdown 修复（parseIncompleteMarkdown）与分块解析（parseBlocks），支持 GFM 表格、KaTeX 数学（按需加载）、Shiki 语法高亮、Mermaid 图、链接/图片 URL 白名单加固、组件覆盖层与 data-streamdown 样式钩子。面向 Vue 3 / Nuxt 3 开发者，配套 SSE 流式示例教程。需自行安装 peer 依赖 vue；KaTeX 不再捆绑，含数学内容时需 preloadMath() 预加载。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 流式增量渲染 + 不完整 Markdown 标记修复工具
-- Shiki 双主题高亮与可扩展代码块操作栏
-- 链接/图片 URL 前缀白名单安全模型
-- 全元素 `data-streamdown` 属性支持自定义样式与测试
+- 流式过程中的不完整 Markdown 修复，保持中间渲染稳定
+- GFM/KaTeX/Shiki/Mermaid 渲染支持，KaTeX 按需加载
+- 链接与图片 URL 的 allow-list 安全加固（拦截 javascript: 等）
+- data-streamdown 属性标记与组件覆盖层，便于定制样式与测试
 
 ## 适用场景
 
-- 在 Vue/Nuxt 聊天界面中实时渲染 LLM 流式回复
-- 对 AI 输出做带数学公式、图表、代码高亮的展示
-- 通过组件覆盖层嵌入自定义 Vue 组件定制渲染
+- 为 AI 聊天界面渲染逐 token 到达的 LLM Markdown 回复
+- SSE 流式接口输出的实时 Markdown 展示
+- 需要数学公式、代码高亮、Mermaid 图的流式内容页面
 
 ## 场景标签
 
- · 领域:LLM 前端/组件库
+ · 领域:前端组件/AI 应用 UI
 
 ## 证据(README 行号)
 
 > L3: `streamdown-vue` brings Streamdown-style streaming Markdown to Vue 3 & Nuxt 3. It ships a `<StreamMarkdown>` compone
-> L155: ## 5. Deep Dive Tutorial – Live Streaming (AI / SSE)
+> L178: ## 5. Deep Dive Tutorial – Live Streaming (AI / SSE)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f3bde082b11f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `08a33532ff24` · [字段定义](../../DATASET.md)*

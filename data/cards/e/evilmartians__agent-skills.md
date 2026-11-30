@@ -2,9 +2,9 @@
 
 ⭐ 69 · Shell · MIT · 推送 2026-11-13 · [GitHub](https://github.com/evilmartians/agent-skills) · [官网](https://evilmartians.com/agent-skills) · 组织维护
 
-**Evil Martians 出品的 AI 编程 agent 技能集合（6 个 SKILL.md）**
+**给 AI 编码代理安装的技能合集：六个 SKILL.md 专长包**
 
-由 Evil Martians 团队构建并自用的 Agent Skills 仓库：每个技能是一个含 SKILL.md 的文件夹（名称、触发描述、执行指令），格式跨 agent 通用，可安装到 Claude Code、Codex、Cursor、Gemini CLI 与 GitHub Copilot。当前收录 6 个技能，覆盖 README 撰写、网站对 LLM 可见性、npm 安全发布流程、技能目录发布、Tailwind CSS 最佳实践与 Web 视频编码（内置 ffmpeg 脚本）。提供 npx、Claude 插件市场、gh skill 及手动复制四种安装途径；仓库自行策展不接受外部贡献，MIT 许可。
+Evil Martians 维护的 agent skills 仓库，收录 6 个技能：开源 README 撰写、站点对 LLM 可见性优化、npm 安全发布流程、技能目录发布、Tailwind 最佳实践、Web 视频压缩（内置 ffmpeg 脚本）。每个技能是一个含 SKILL.md 的文件夹，格式跨代理通用。通过 npx skills add 逐个安装，支持 Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot，也可用 Claude 插件市场、gh skill 或手动复制文件夹安装。MIT 许可，不接受外部贡献。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 6 个技能，SKILL.md 格式跨 5 种 AI 编程 agent 通用
-- 四条安装途径：npx skills / Claude 插件市场 / gh skill / 手动复制
-- 技能可随附脚本与参考资料，整目录分发
-- 不接受外部贡献，MIT 许可可自行 fork
+- 6 个 SKILL.md 格式技能，跨 Claude Code/Codex/Cursor/Gemini CLI/Copilot 通用
+- npx skills add 一条命令安装到指定代理，支持全局或项目级安装
+- Claude Code 可通过插件市场安装；也支持 gh skill 与手动复制
+- skills-visibility 技能提供 .well-known 发现索引与完整性摘要发布机制
 
 ## 适用场景
 
-- 给 Claude Code / Codex 等 AI 编程 agent 安装专家级技能
-- 让 agent 撰写或改进开源项目 README
-- 为网站配置 LLM 可见性与 llms.txt 等机制
-- 搭建安全的 npm 发布流程或编码 Web 视频
+- 让编码代理按团队最佳实践撰写或审计 README 与 Tailwind CSS
+- 把网站改造为对 LLM 和 AI 代理可见友好的形态
+- 为 npm 包建立防供应链攻击的安全发布流程
+- 压缩并嵌入网页用视频、录屏或 GIF
 
 ## 场景标签
 
- · 领域:AI 编程工具/技能分发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `77bc2b9256dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c3aec966ff73` · [字段定义](../../DATASET.md)*

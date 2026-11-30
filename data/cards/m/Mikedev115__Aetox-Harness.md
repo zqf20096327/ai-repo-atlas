@@ -2,9 +2,9 @@
 
 ⭐ 142 · Go · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护 · 中文 README
 
-**让 AI agent 在本机真实终端/浏览器/项目中完成任务的桌面环境**
+**让 AI 在本机真实终端/浏览器/项目中执行并自查工作的桌面代理环境**
 
-Aetox harness 是一个桌面 agent 环境：连接模型后，用户交给它任务，它在真实终端、浏览器与项目文件中分步执行——读取项目、制定计划、编辑文件、运行测试、自检结果后交付文档或代码。上下文架构将记忆与技能按节点索引，仅在任务使用时加载完整内容；本地数据留在用户机器上。安装渠道包括 Microsoft Store、Windows 安装包与 Scoop/Linux；模型自选，支持 ChatGPT、GitHub Copilot、OpenRouter 登录或接入 LM Studio/Ollama 本地运行。
+Aetox harness 是一个运行在本机的代理环境：读取项目文件后制定计划，操作真实终端、浏览器与 git，生成 .docx/.xlsx/.pptx 文档并在宣布完成前运行测试自查。上下文按节点与索引拆分，工具与技能仅保留名称，按需加载细节以降低 token 消耗。数据保存在本机，模型自备（可连接在线账号或本地模型）。通过 Microsoft Store、Windows 安装包、Scoop、portable zip 及 Linux 发行，附 CLI。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Aetox harness 是一个桌面 agent 环境：连接模型后，用户交给它�
 
 ## 能力要点
 
-- 真实终端与浏览器执行，运行项目自身测试后再报告完成
-- 上下文按节点索引，工具与技能以名称占用上下文，专用工具仅在调用时加载
-- 49 个技能与 37 个 /commands，152 个 MCP 服务器可扩展
-- 按语言页面标准（TH Sarabun New、GB/T 9704-2012 等）生成并打印校验文档
+- 读取-计划-执行-自查的五步任务流程，支持中途停止与查看每步
+- 上下文架构：记忆拆节点建索引，工具按需加载，token 成本最多降 10×
+- 支持 SKILL.md 自定义技能、prompts/ 自定义命令、打包分发技能/agents/MCP 服务器
+- 按语言页面标准（TH/GB-T 9704-2012 等）生成并打印校验文档
 
 ## 适用场景
 
-- 让 agent 读取项目并完成带测试验证的编码任务
-- 会议录音转录并生成带时间戳的纪要文件
-- 按各国公文标准生成报价单/函件/报告并打印
-- 在已有 Excel 工作簿上做公式与格式的增量修改
+- 让代理读取项目并完成修复 bug、跑测试、写迁移等开发任务
+- 把会议录音转成带时间戳的纪要与行动项文件
+- 生成符合 Thai/中文/English 页面标准的报价单、函件与报告
+- 驱动浏览器跨页面调研并输出对比表格
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `编码 Agent` `OCR` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Aetox harness is the environment that lets AI actually work on your computer — it reads the project, plans, then wor
 > L43: **The system makes the model write better code** — that is the only thing we sell for code, not the model's own
-> L77: 2. **Connect a model.** Open **Settings › Models** and sign in with ChatGPT, GitHub Copilot or OpenRouter, or paste
+> L61:  Windows 10+ · Linux (Ubuntu 22.04+, Debian 12+) · x64 · Free to use · Bring your own model, or run one locally for
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `65391601e648` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `bdea01d72165` · [字段定义](../../DATASET.md)*

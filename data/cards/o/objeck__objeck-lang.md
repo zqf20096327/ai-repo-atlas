@@ -1,16 +1,16 @@
 # objeck/objeck-lang
 
-⭐ 167 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 167 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 组织维护
 
-**内置 Agent、MCP 与本地模型支持的编程语言及运行时**
+**内置 Agent/MCP 工具与本地模型接入的编程语言及 JIT 运行时**
 
-Objeck 是面向对象与函数式编程语言，配备 JIT 编译 VM（AMD64/ARM64）、标准库与 REPL。v2026.11.4 起提供 Agent 工具链：函数经 `@tool` 文档注释声明为 MCP 工具，`obr --mcp` 直接对外提供服务，内置 `API.Agent` 工具调用循环、预算/取消/审批机制，以及经 Ollama 使用本地模型的路径。语言自带 ML、NLP、计算机视觉与 LLM 客户端库。通过 .deb/.msi/.pkg 等安装包分发，无需额外依赖。
+Objeck 是一门面向对象与函数式编程语言，配套 JIT 编译的虚拟机，支持 AMD64 与 ARM64。v2026.11.4 起内置 agent 工具链：函数可用 `@tool` 等注释声明为 MCP 工具，`obr --mcp` 直接提供 MCP 服务端与类型化客户端，`API.Agent` 提供带预算、取消与审批的工具调用循环，并通过 Ollama 运行本地模型（无需 API key），另有 ONNX、OpenCV、机器学习库与 LSP/DAP 开发工具。平台提供 .deb/.msi/.pkg/.tgz 安装包，Linux 依赖 glibc 2.28+，musl 发行版不受支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ Objeck 是面向对象与函数式编程语言，配备 JIT 编译 VM（AMD64/AR
 
 ## 能力要点
 
-- 函数通过 @tool/@resource/@prompt 声明即可作为 MCP 服务器提供
-- API.Agent 提供供应商中立的工具调用循环，支持预算、取消与审批
-- OllamaBackend 支持无 API key 的本地模型运行 agent
-- 内置 ONNX GPU 推理、梯度提升与时间序列库
+- `@tool`/`@prompt` 注释声明函数即 MCP 工具，编译器生成 JSON Schema
+- API.Agent 提供 provider-neutral 工具循环，支持预算、取消与审批
+- OllamaBackend 无需 API key 运行本地模型的 agent 循环
+- REPL、LSP（VSCode/Sublime/Kate）、DAP 调试器与在线 Playground
 
 ## 适用场景
 
-- 用一门语言同时编写 Web 服务、ML 原型与 AI agent
-- 把现有函数快速发布为 MCP 服务器供 Claude 等客户端调用
-- 在本地通过 Ollama 运行 agent 而不外发数据
+- 把已有 Objeck 程序暴露为 MCP 服务端供 Claude Code 调用
+- 通过 Ollama 在本机无 key 运行 agent 与工具调用
+- 用内置库做计算机视觉、Web 服务与机器学习原型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Objeck 是面向对象与函数式编程语言，配备 JIT 编译 VM（AMD64/AR
 
 ## 证据(README 行号)
 
-> L1: An agentic language and runtime
-> L42: **Built for agents, and for modern development:**
-> L44: - 🏠 **Local or hosted models**: Ollama (no key), Anthropic, OpenAI, Gemini, ONNX, OpenCV — no third-party packages
+> L21: A function is a tool, a program is an MCP server, and an agent is a loop with limits. A doc comment with `@tool` is
+> L38: Serve it to Claude Code, Claude Desktop or any MCP client with `obr --mcp tool.obe`. Then call servers through type
+> L242:  * **A toolkit for AI agents** &mdash; `API.Agent` is a provider-neutral tool-use loop for Claude, OpenAI, Gemini 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c6bf48593717` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f4f0ce5efb47` · [字段定义](../../DATASET.md)*

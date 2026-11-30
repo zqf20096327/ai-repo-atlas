@@ -1,10 +1,10 @@
 # KeWang0622/agent-zero-to-hero
 
-⭐ 56 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/KeWang0622/agent-zero-to-hero) · [官网](https://github.com/KeWang0622/agent-zero-to-hero) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/KeWang0622/agent-zero-to-hero) · [官网](https://github.com/KeWang0622/agent-zero-to-hero) · 个人维护 · 中文 README
 
-**7 周 20 章课程：用纯 Python 从零实现 Claude Code 式 agent 框架**
+**从零构建 agent harness 的 Python 教学课程（20+3 课）**
 
-面向会基础 Python、用过编码 agent 并想理解其内部机制的开发者的教学仓库。20 章（每章一个 .py + 配套 .md）覆盖 Messages API、agent 循环、工具协议、并行调用、system prompt、prompt caching、会话持久化、compaction、子 agent、skills、MCP、流式输出与多 provider（Anthropic/OpenAI/Gemini），全程不使用框架。终点是约 850 行的 agent.py CLI 与 microsite 毕业项目。42 个测试无需 API key 即可通过，speedrun 约 $0.50 API 花费。MIT 许可，附 SYLLABUS.md 供教学采用。
+一个源码优先的 Python 课程：20 节基础课加 3 节可靠性设计课，逐步演示从单次模型调用到可用编码 harness 的机制（工具循环、流式、MCP、上下文压缩、权限边界等）。不依赖 agent 框架；78 个离线测试基于 mock 与本地 MCP 子进程，无需 API key。课程提供可选的在线演示章节（Anthropic/OpenAI key），以及一个教学用编码 CLI `agent.py` 与 capstone 项目。作者声明在线调用产生费用，且测试通过不代表真实模型质量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20 章覆盖 agent 循环、工具协议、MCP、流式与多 provider，全程零框架
-- 42 个测试基于 mock LLM 运行，无需 API key 即可验证安装
-- 毕业作品：约 850 行的 Claude-Code 形态 CLI 与一键生成网站的 microsite
-- 提供 7 周课程表、作业与 SYLLABUS.md，支持课堂采用
+- 21 个可运行 Python 课节，不依赖 agent 框架
+- 78 个离线测试基于 mock 与本地 MCP 子进程，无需 API key
+- 3 节可靠性设计课：评估、权限、持久化执行
+- 教学用编码 CLI `agent.py`（仅 Anthropic，含确认门与用量估算）
 
 ## 适用场景
 
-- 理解 Claude Code / Cursor 等编码 agent 的内部工作原理
-- 系统学习 agent loop、工具调用、MCP、上下文压缩等机制
-- 教师采用为 7 周 agent 开发课程教材
+- 系统学习 agent 工具循环、流式与 MCP 协议的底层机制
+- 为自建 agent 产品设计评估、权限与崩溃恢复方案
+- 教学中按 SYLLABUS 组织七周课程
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: > 20 chapters · the entire agent loop in 6 lines · 3 providers · 42 tests pass without an API key · `$0.50` speedrun
-> L69: ## 📑 The 20 chapters
-> L71: Each chapter is one Python file + a matching learning page (`chapters/chNN_topic.py` + `.md`). Read the `.md`, run 
+> L5: **Build an agent harness from scratch. Learn how to tell whether it works.**
+> L7: A source-first Python course: 20 foundation lessons, a new Responses API lab, and three reliability design lessons. 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f27f206766b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6f8d89f1ec6d` · [字段定义](../../DATASET.md)*

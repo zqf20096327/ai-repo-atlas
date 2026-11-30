@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
 
-**31 章中文 Agent 手册 + 给 Agent 项目打分的 CLI**
+**中文 AI Agent 31 章教程手册 + 项目体检 CLI**
 
-以 31 章中文教程为主体，覆盖五支柱方法论（任务边界/上下文/状态/恢复/权限）、token 成本、SKILL.md 规范与框架选型；同时提供 PyPI 发布的 agent-handbook CLI，可静态扫描项目并输出 0–10 分体检报告、全文检索章节、生成五支柱骨架，并支持 GitHub Actions 中按分数拦截 PR。手册 MIT 许可，章节随包离线分发；示例运行需填入模型 API Key。
+包含两部分：31 章中文 Agent 教程手册，覆盖入门、框架选型、上下文工程、生产化五支柱（任务边界/上下文/状态/恢复/权限）等主题；以及一个配套 CLI（agent-handbook doctor），静态扫描用户项目并给出五支柱评分与补齐建议，支持全文检索章节与生成 Agent 骨架，可接入 GitHub Actions 在 CI 中按分数拦截。零依赖、纯标准库、离线可用，MIT 许可，由在校学生课余维护。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- doctor 子命令静态扫描项目并输出五支柱评分与补齐建议
-- 31 章全文检索、骨架生成与章节定位等子命令
-- GitHub Action 可在 CI 中按 min-score 拦截不合格 PR
-- 零依赖纯标准库，章节数据随包安装、离线可用
+- doctor 命令对 Agent 项目做五支柱静态扫描与 0-10 分评级
+- 31 章全文检索（handbook search）并定位章节行号
+- 生成自带五支柱的 Agent 项目骨架（handbook new）
+- GitHub Action 集成，分数低于阈值使 PR 失败
 
 ## 适用场景
 
-- 上线前检查自己的 Agent 项目缺哪项工程能力
-- 在 CI 中守住 Agent 代码的架构评分
-- 按阅读路径系统学习 Agent 开发与生产化
-- 用骨架命令快速起一个带五支柱的 Agent 项目
+- Agent 项目上生产前检查任务边界与状态管理等是否齐备
+- 团队想系统学习 Agent 工程方法而不是某个框架用法
+- 在 CI 中约束每次改动不降低 Agent 项目体检分数
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **31 章中文教程 + 一个能给你项目打分的命令行工具。**
-> L24: `doctor` 静态扫描你的代码，告诉你缺哪根、该读手册的哪一节——把方法论变成可核对的清单。
-> L30: |`handbook search 上下文压缩`|31 章全文检索，给出章节 + 行号 + 片段|
+> L6: 不是教你"会用"某个框架，而是让你看清一个 Agent 项目缺哪根柱子。
+> L26: `doctor` 静态扫描你的代码，告诉你缺哪根、该读手册的哪一节——把方法论变成可核对的清单。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `865aefb71490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `26a4718df5c2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/darkroomengineering/cc-settings) · 组织维护
 
-**给 Claude Code/Codex 装团队工程规范的工作流配置包**
+**为 Claude Code 与 Codex 安装团队规范、工作流与安全检查的配置包**
 
-Darkroom Engineering 团队维护的 Claude Code 与 Codex 配置集合：通过 npx/curl/PowerShell 一键安装 agents、25 个技能工作流、hooks 与编码规范（AGENTS.md/CLAUDE-FULL.md、12 条主题规则、6 套技术栈规范、9 个角色 agent），使新机器获得统一的标准、安全检查与发布前证明门（真实 typecheck/测试/lint）。不覆盖个人已有配置，支持 rollback、--light 精简层与自动更新。需先自行安装并认证 Claude Code 或 Codex，Node 18+ 或用免 Node 脚本。
+一个配置分发工具：通过安装器（npx/curl/PowerShell/git clone）将 Darkroom Engineering 团队的 agents、skills、hooks 与设置写入 Claude Code 与 Codex 的用户级配置，覆盖调试、审查、构建、验证、合入等任务工作流与破坏性命令拦截等安全规则。不安装订阅或账户，不替换未纳管的个人配置，提供 --light 精简层、--status 健康检查与 --rollback 回滚。维护者文档要求新增 skill 附带 eval 用例。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Darkroom Engineering 团队维护的 Claude Code 与 Codex 配置集合：通过
 
 ## 能力要点
 
-- 25 个技能工作流（fix/build/review/ship/handoff 等）+ 9 个角色 agent
-- hooks 阻止破坏性命令、发布前跑真实构建与测试的证明门
-- 一键安装不覆盖个人配置，支持 rollback 与 --light 精简层
-- 团队知识共享：/share-learning 沉淀到共享仓库供全队复用
+- 一键安装器将配置写入 Claude Code/Codex 用户级配置，并保留非纳管的个人配置
+- 任务工作流技能：/fix、/build、/dr-review、/proof-of-work、/land、/handoff
+- 后台聚焦 agents（explore/implement/test/review/security）分担跨文件与安全敏感任务
+- 权限规则与 hooks 阻止 git push --force、rm -rf 等破坏性命令执行
 
 ## 适用场景
 
-- 让团队的 Claude Code/Codex 在每台机器上遵循统一工程规范
-- 用固定工作流替代口头约定：修复先复现、评审只读、发布先过测试
-- 新成员 5 分钟完成开发环境配置对齐
+- 新机器一键获得与团队一致的 Claude Code/Codex 配置
+- 让代码审查与合入流程经过统一的检查清单与构建/测试验证
+- 将可复用的工作会话沉淀为团队共享的 skill 与规则
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: cc-settings gives Claude Code and Codex the Darkroom engineering team's standards, task workflows,
-> L226: - **25 skills.** Named workflows selected from ordinary language or pinned with `/name` in Claude
-> L229: - **9 role agents.** Planner, explorer, implementer, tester, reviewer, security reviewer,
+> L20: Codex CLI, or both. cc-settings configures those
+> L209: - Settings live in `config/` as fragments that the installer merges into
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `af4a14f8250b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8a24658a4bce` · [字段定义](../../DATASET.md)*

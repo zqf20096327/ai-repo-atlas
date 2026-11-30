@@ -1,10 +1,10 @@
 # EvotecIT/OfficeIMO
 
-⭐ 750 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 个人维护
+⭐ 750 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
-**无需 MS Office 的 .NET Office/PDF 文档读写转换库**
+**给 .NET 开发者的免 COM/免 Office 文档读写转换库**
 
-以托管代码实现 Word、Excel、PowerPoint、PDF 等 95 种格式的创建、读取、编辑、转换，共 342 条转换路由，转换结果附带丢失内容报告。不需要 Microsoft Office 或 COM，无原生依赖，可在 Windows/macOS/Linux、容器与构建代理运行，支持 NativeAOT 与 WebAssembly。使用方式包括 NuGet 分格式包、PowerShell 模块、officeimo CLI、MCP 服务器、桌面应用与浏览器工具；文档可读入带来源位置的文本块供检索或 AI 管线使用，并提供隐藏数据移除与签名功能。
+一组 MIT 许可的 .NET 托管代码库，用于创建、读取、编辑、转换 Word/Excel/PowerPoint/PDF 等 96 种格式、349 条转换路线，不依赖 Microsoft Office 与 COM，可在 Windows/macOS/Linux 的应用、容器、CI 中运行。提供按格式拆分的 NuGet 包、PowerShell 模块、CLI 工具、MCP server（供 AI agent 调用）与桌面应用 Studio；转换返回损失报告（可设 FailOnLoss），读取器可输出带来源位置的文本/表格/分块用于索引或 AI 管线，OCR 为可选 provider。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 95 种格式、342 条转换路由，转换返回丢失内容报告
-- 无需 Microsoft Office 与 COM，支持 NativeAOT 和 WebAssembly
-- MCP 服务器模式供 AI agent 调用读取、搜索与转换
-- 读取器输出带来源位置的文本/表格/元数据分块
+- 96 种格式、349 条转换路线，转换返回损失报告并支持 FailOnLoss
+- 无需 Microsoft Office 与 COM，支持 NativeAOT 与 WebAssembly（浏览器工具）
+- 以 MCP server 形式向 AI agent 暴露读取、搜索与转换能力
+- 读取器输出带来源位置的 chunk，供搜索与 AI 管线索引
 
 ## 适用场景
 
-- 在 .NET 应用中生成和编辑 Word/Excel/PPT 文档
-- 批量把 Office 文档转换为 PDF 等格式并审计丢失内容
-- 为检索或 AI 管线抽取文档文本与分块
-- 在终端或 CI 任务中用 CLI 处理文档转换
+- .NET 应用中生成带主题样式的 Word/Excel/PPT 报告
+- 批量转换文档文件夹并获得逐路由的兼容性报告
+- 为文档建立搜索索引或接入 AI 文档处理管线
+- 在 PowerShell 脚本或 CI 中自动化 Office 文件操作
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L9: OfficeIMO creates, edits, reads and converts Word, Excel, PowerPoint and PDF files, plus Visio, Project, Access, Ope
+> L18: |An AI agent|The same tool as an MCP server, with the Document Tools plugin for Claude Code, Codex, VS Code and Cur
 > L78: `OfficeDocumentReader` from OfficeIMO.Reader.All reads any supported format into text, tables, metadata and chunks 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `77e2058dda54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0e5eebfdd992` · [字段定义](../../DATASET.md)*

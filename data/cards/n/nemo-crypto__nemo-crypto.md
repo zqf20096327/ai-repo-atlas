@@ -2,15 +2,15 @@
 
 ⭐ 65 · 推送 2026-11-29 · [GitHub](https://github.com/nemo-crypto/nemo-crypto) · 个人维护 · 中文 README
 
-**全栈/Web3 开发者的 GitHub 个人主页与项目入口**
+**全栈开发者的 GitHub 个人主页与项目入口**
 
-个人开发者 portfolio 仓库：以 README 形式展示作者在全栈 Web、跨平台/迷你应用、链上数据与行情系统、Web3 预测市场方向的实践，列出 monorepo、Express API、QA 自动化等项目与技术栈（TypeScript、Go、Rust、React/Next.js、Flutter 等）。另设 AI Agents 与自动化板块，提及使用 LangChain/LangGraph、Mastra、n8n 构建代理工作流的探索方向。仓库本身为展示型主页，不提供可安装运行的产品。
+这是一个 GitHub 个人资料仓库，用作开发者个人主页：介绍其在全栈 Web 应用、跨平台应用与小程序、链上数据采集与分析、行情与交易系统、Web3 与预测市场方面的工程实践，并列出可学习的示例项目（monorepo、Express API、测试自动化）。技术栈覆盖 TypeScript、React/Next.js、Flutter、Go、Rust 等。AI 部分仅为个人在 LangChain/LangGraph、Mastra、n8n 上的探索性工作流介绍。仓库本身无安装与运行说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,22 +20,24 @@
 
 ## 能力要点
 
-- 展示全栈/移动/链上数据/行情系统五个方向的工程实践
-- 技术栈覆盖 TypeScript、Go、Rust、React/Next.js、Flutter、React Native
-- AI 板块提及 LangChain/LangGraph、Mastra、n8n 代理工作流探索
+- 覆盖全栈 Web、移动端/小程序、链上数据、行情系统、Web3 五类工程实践
+- 列出 monorepo、Express、QA 自动化三个可学习项目
+- 介绍 LangChain/LangGraph、Mastra、n8n 的 agent 工作流探索
 
 ## 适用场景
 
-- 了解该开发者的技能方向与项目入口
-- 作为 GitHub 个人主页模板参考
+- 了解该开发者的技术栈与项目方向
+- 参考其链上数据采集与行情系统实践
+- 查看其测试自动化与 agent 工作流探索
 
 ## 场景标签
 
- · 领域:开发者展示/个人品牌
+ · 领域:开发者主页/项目展示
 
 ## 证据(README 行号)
 
-> L12:  Full-Stack Developer · Web3 Builder · Professional Debugger 🐛
+> L14: ## 👋 About Me
+> L40: ## 📚 Projects to Explore
 > L87: ## 🤖 AI Agents & Automation
 
 ## 星数曲线
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `ce61ed13415a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `81ef9cc31cb9` · [字段定义](../../DATASET.md)*

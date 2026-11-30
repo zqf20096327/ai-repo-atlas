@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Engine-Room-Games/after-effects-mcp) · [官网](https://www.npmjs.com/package/@engine-room/after-effects-mcp) · 组织维护
 
-**用 AI 控制Adobe After Effects的 MCP 服务器**
+**通过 MCP 让 AI 助手操作 After Effects 生成动画**
 
-面向动效制作者的 MCP 服务器：将 After Effects 暴露给 Claude、Cursor、VS Code 等 MCP 客户端，用户以自然语言描述想要的动画，AI 通过 76 个工具在项目中创建图层、关键frame、缓动、效果、表达式与文本，产物均为普通可编辑的 AE 工程。需 After Effects 2026（macOS/Windows）并安装配套 AE 面板；支持从已有 comp 读取风格生成 house-style.md，后续构建遵循该风格。提供 .mcpb 一键安装、npx、独立可执行文件与 Claude Code 插件四种接入方式。
+一个 MCP 服务器，连接本机运行的 After Effects 与支持 MCP 的 AI 应用：用户以自然语言描述动画，工具读取合成、创建图层、关键帧、缓动、效果、表达式和文本，且生成的都是普通 AE 元素，可继续手工编辑。安装方式包括 Claude Desktop 的 .mcpb、Claude Code 插件、各应用 MCP 配置或独立可执行文件；工具侧需 Node 22 或以上（npx 方式）。含 89 个工具，支持风格指南学习、Premiere 模板导出、后台渲染，面板仅监听 127.0.0.1 且需密钥验证，提供只读模式和禁用脚本开关。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 76 个工具覆盖合成、图层、关键frame、效果、表达式、遮罩、音频等
-- run_batch 最多 500 步操作合并为一次撤销
-- 从已有 comp 提取 house-style.md 风格指南并持久遵循
-- run_jsx 可执行任意 ExtendScript 以覆盖其余工具未涉及的操作
+- 89 个工具覆盖图层、关键帧、效果、表达式与渲染
+- 从现有合成读取颜色、字体与节奏生成 house-style.md 风格指南
+- 支持只读模式与关闭 run_jsx 脚本执行的安全开关
+- 面板仅监听 127.0.0.1 并要求每次启动新生成的密钥
 
 ## 适用场景
 
-- 用自然语言生成下三分之一字幕、logo 动画、数据图等动效
-- 让 AI 按团队既有视觉风格批量产出季度报告类动画序列
-- 通过截图工具让 AI 自查所生成动画的效果
+- 用自然语言让 AI 帮我做 lower third、KPI 动画等动效
+- 把团队既有合成提炼成风格指南，后续动画统一风格
+- 导出 Motion Graphics 模板给 Premiere 使用
+- 批量渲染合成到 renders 文件夹
 
 ## 场景标签
 
- · 领域:创意软件/动效制作自动化
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L16: Works with **Claude**, **Cursor**, **VS Code**, **Codex**, **Windsurf** and any other MCP client.
-> L104: > Set up After Effects.
-> L162: |Comps (10)|`list_comps`, `get_comp`, `get_comp_tree`, `create_comp`, `set_comp`, `delete_comp`, `set_active_comp`
+> L3: # After Effects MCP
+> L53: - **An AI app that runs tools on your own computer.** The tools talk to After Effects directly on your machine, so 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fc10083e6d2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6af3f5c68ff6` · [字段定义](../../DATASET.md)*

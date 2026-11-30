@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 59 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 59 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
-**用 MCP 让一个 AI 操作其他编码 agent 的本地工作台**
+**让一个 AI 操作其他编码 agent 的本地工作台**
 
-基于 Tauri 2 与 Angular 22 的桌面工作台，在真实 PTY 终端中并排运行 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build 与 Antigravity 六种 agent。核心机制是本地 MCP 服务器：连接的 AI 可查找其他 agent 的终端、发送提示、提交并读取实际回复，附等待输入/等待批准/完成/失败状态提示。支持工作区组织、原生会话恢复、交接包，以及通过自建 relay、可信局域网或 VPN 从手机重连。桌面端状态保持本地，远程访问默认关闭；不含模型订阅，需自装 agent CLI 与模型访问。
+基于 Tauri 2 与 Angular 22 的桌面工作台，将 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity 六个编码 agent 运行在真实 PTY 终端中，按 workspace 组织项目。通过本地 MCP 服务器让已连接的 AI 查找终端、发送 prompt、提交并读取回复；提供浮动 HUD 显示运行状态与 token 用量、任务板、原生会话恢复、交接包，以及经自建 relay/局域网/VPN 的手机远程接入。MIT 许可，不含模型订阅。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 MCP 服务器让 AI 查找、驱动并读取其他 agent 终端，六种 agent 支持自动连接
-- 工作区按项目组织终端/布局/配置，原生会话可搜索恢复并支持交接包
-- 自建 HTTPS relay 或可信 LAN/VPN 实现手机重连，会话帧用 AES-256-GCM 加密
-- 任务板支持创建并执行任务（Claude Code、Codex、OpenCode、Pi Agent、Grok Build）
+- 本地 MCP 服务器让 AI 操作六个编码 agent 的终端（查找/发送/提交/读取回复）
+- 浮动 HUD 显示各终端运行状态、token 用量与待审批提醒
+- 支持恢复原生会话、handoff 交接包与 1–6 网格终端布局
+- 自建 HTTPS relay 或信任局域网/VPN 实现手机重连，会话帧使用 AES-256-GCM
 
 ## 适用场景
 
-- 同时运行多个 AI 编码工具并统一查看谁在等待批准
-- 让一个 AI 代为向其他 agent 终端发指令并读取回复
-- 离开电脑后从手机继续检查任务进度并处理审批
-- 按项目整理终端、模型配置与会话，恢复昨日对话
+- 多个编码 agent 并行跑任务时统一查看状态、处理审批
+- 让一个 AI 自动查找并向另一个 agent 终端发送指令并读取实际回复
+- 离开工位后用手机查看长任务进度并回复审批
+- 用 workspace 按项目分组管理终端、布局与模型配置
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L27: **Use MCP to let AI operate Claude Code, Codex, OpenCode, Pi Agent, Grok Build, and Antigravity terminals.**
-> L31: All six agents run in real terminals on your PC. Termexo also organizes projects into workspaces, resumes native se
-> L87: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow term
+> L53: With several AI coding tools running, you spend time sending requests, checking progress, and copying replies betwe
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c0dd0e2629b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5dda3116acfc` · [字段定义](../../DATASET.md)*

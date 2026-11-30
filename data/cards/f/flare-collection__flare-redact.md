@@ -1,18 +1,18 @@
 # flare-collection/flare-redact
 
-⭐ 56 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 个人维护
 
-**零依赖 TypeScript 密钥与 PII 脱敏库，覆盖日志与 LLM 提示词**
+**面向 Node 开发者的日志/LLM 提示词敏感值脱敏库**
 
-通过读取文本内容（而非仅字段名）检测并掩码密钥、令牌、卡号、邮箱等敏感信息，支持 24 种语言、82 个检测器。提供 LLM 客户端包装（OpenAI/Anthropic）：提示词中敏感值替换为不透明占位符，回复时还原，模型不接触原始值。另含通用中间件（包裹任意 SDK/函数边界）、Docker 反向代理网关（无需改代码）与 GitHub Actions 密钥扫描；Python/Go/Rust 引擎执行同一 FRS-1 检测器规范并共享一致性测试集。运行时零依赖，Node 20+/浏览器/edge 可用。
+以读取值而非字段名的方式检测并掩码密钥与个人数据，内置 154 个检测器、24 种语言的密钥词汇与证件格式，校验和验证。可通过 register 标志拦截全部 console 输出、包装 OpenAI/Anthropic 客户端、为 Vercel AI SDK 加中间件，并集成 pino、winston、Sentry、Express 等；另提供 pre-commit 钩子、CI 扫描（SARIF）、GitHub Action 以及 Python/Go/Rust/Java/.NET 引擎。零依赖，需 Node 20+。FAQ 明示检测为尽力而为，不能保证捕获一切。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内容级检测：从文本内容识别 AWS 密钥、JWT、卡号等并掩码
-- LLM 客户端包装：提示词脱敏、回复还原，模型不接触原始值
-- 四语言引擎（JS/Python/Go/Rust）执行同一 FRS-1 规范，同一策略输出一致
-- Docker sidecar 网关：改 base URL 即完成集成，支持流式还原与 Prometheus 指标
+- 154 个检测器，按值检测并对含校验和的格式做校验，覆盖 24 种语言
+- node --import register 方式无需改代码即可拦截全部 console.* 输出
+- 包装 OpenAI/Anthropic 客户端或 Vercel AI SDK 中间件，模型只见占位符、应用拿回真实值
+- pre-commit 钩子仅扫描新增行，CI 扫描输出 SARIF
 
 ## 适用场景
 
-- 在日志进入聚合器/错误追踪器之前掩码其中的密钥与 PII
-- 防止用户数据（邮箱、卡号、API key）随提示词离开系统
-- 为异构技术栈（Python/PHP/Node 共用同一供应商）提供免改码的统一脱敏入口
-- 在 Pull Request 中扫描源码与配置文件里的密钥与 PII
+- 防止日志和错误追踪中泄露会话令牌、密钥、卡号
+- 调用 OpenAI/Claude API 前把客户敏感数据替换为占位符
+- 在提交与 CI 阶段拦截新引入的密钥
+- 清洗随代码提交的测试快照、HAR 文件与录像
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:数据安全/隐私保护
 
 ## 证据(README 行号)
 
-> L42: > **The same problem now has a new address: your LLM calls.** Wrap your OpenAI or
-> L271: ## Redact prompts before they reach an LLM
-> L286: ```
+> L5:  Keep secrets and personal data out of your logs, Sentry, LLM prompts and commits.
+> L44: - 🤖 **Private LLM calls.** Wrap the OpenAI or Anthropic client, or add one
+> L260: MIT © Umud Hasanli
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `807f180e0d65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `eb784bf80633` · [字段定义](../../DATASET.md)*

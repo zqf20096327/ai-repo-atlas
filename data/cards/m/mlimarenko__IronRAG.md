@@ -1,10 +1,10 @@
 # mlimarenko/IronRAG
 
-⭐ 52 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护
+⭐ 52 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mlimarenko/IronRAG) · 个人维护 · 中文 README
 
-**自托管文档检索与带引用落地回答系统，供团队与 AI agent 使用**
+**自托管文档知识库：为团队和 AI agent 提供有出处的问答**
 
-面向团队和 AI agent 的自托管知识系统：通过 Docker Compose（PostgreSQL+pgvector、Redis、后端、worker、前端）或 Kubernetes Helm 部署，数据留在本地服务器。能力包括类型化知识图谱与向量/词法/图/技术事实四路混合检索、带 chunk 级引用的落地回答、23 个工具的内置 MCP 服务器、多租户 IAM 与审计日志、连接器（Confluence/BookStack/YouTrack/Git 等）。模型层厂商无关：OpenAI、DeepSeek、Qwen/DashScope、Ollama、LiteLLM 等均可用，八个绑定用途按阶段切换模型。安装经 install.sh 向导或源码运行，首次启动必须配置凭据主密钥。
+自托管的文档检索与接地问答系统：摄入文件、网页、API/MCP 及连接器数据，构建含实体与类型关系的知识图谱，通过向量、词法、图谱与事实四路混合检索生成带引用的回答。运行时为 Docker Compose（PostgreSQL+pgvector、Redis、后端、worker、前端）或 Kubernetes Helm；提供原生 MCP server（32 个工具），兼容 Claude Desktop、Cursor 等客户端；模型按八种用途绑定，支持多家 LLM 提供商。面向需要内部知识库与 agent 记忆的团队。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 向量/词法/图/技术事实四路混合检索与 chunk 级引用落地回答
-- 内置 MCP 服务器（23 个工具），兼容 Claude Desktop、Cursor、Zed 等客户端
-- 厂商无关模型绑定（OpenAI/DeepSeek/Qwen/Ollama/LiteLLM 等），八种绑定用途
-- 多租户 IAM、scoped token、审计日志与 tar.zst 备份恢复
+- 原生 MCP server 提供 32 个工具，兼容多种 MCP 客户端
+- 四路混合检索（向量/词法/图谱/事实）与 chunk 级引用
+- 按八种用途绑定模型，支持 OpenAI/DeepSeek/Ollama/LiteLLM 等提供商
+- 多租户 IAM、作用域令牌与审计日志
 
 ## 适用场景
 
-- 团队私有部署文档知识库并获得带引用的回答
-- 为 Claude Desktop、Cursor 等 MCP 客户端提供文档检索与落地回答工具
-- 接入 Confluence/BookStack/Git 仓库等内部数据源构建知识图谱
+- 团队内部文档的检索与带出处问答
+- 为 AI agent 提供可查询的知识与记忆服务
+- 接入 Confluence/BookStack 等已有知识源做统一摄取
 
 ## 场景标签
 
-`RAG` `文档问答` `知识图谱` · 领域:知识与检索
+`RAG` `知识图谱` `Agent 记忆` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4:  Self-hosted document search and grounded answers for teams and AI agents.
+> L43: - **Native MCP server** — 32 tools for documents, graph, web and connector ingest, IAM, and grounded `grounded_answ
 > L44: - **Provider-agnostic AI** — OpenAI, DeepSeek, Qwen / DashScope, GPTunnel, OpenRouter, RouterAI, MiniMax, Ollama, L
-> L67: 3. **Query** — hybrid retrieval (vector, lexical, graph, facts) → grounded answer with citations
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `bb9157581db5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `88cf35c85d37` · [字段定义](../../DATASET.md)*

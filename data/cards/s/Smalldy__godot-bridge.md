@@ -2,9 +2,9 @@
 
 ⭐ 63 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护 · 中文 README
 
-**DSH 插件：让 DeepSeek agent 原生驱动 Godot 4.x 游戏开发**
+**让 AI agent 通过 TCP 驱动 Godot 游戏开发的 DSH 插件**
 
-DeepSeek Harness (DSH) 的宿主插件，通过游戏内置的 TCP 交互服务器（127.0.0.1:9090，换行分隔 JSON 协议）启动并操控运行中的 Godot 4.x 游戏，以 17 个 godot_* 原生工具替代 godot-mcp MCP 服务器：项目启动/停止、headless 场景读写（16 种静态操作）、GDScript 校验、输入映射/导出预设/自动加载管理等，并含带调试器追踪的诊断模式。给在 DSH 环境中做 Godot 游戏开发自动化的开发者与 agent 使用；需 node 与 Godot 可执行文件，游戏侧需 McpInteractionServer 自动加载（可自动安装）。
+GodotBridge 是 DeepSeek Harness (DSH) 的原生插件，含两个组件：GodotBridge 通过 Godot 4.x 游戏内置的 TCP 交互服务器（127.0.0.1:9090，换行分隔 JSON）让 agent 检查当前帧、操作游戏、验证改动，并提供脚本/场景/资源创建编辑与 headless 导出等约 20 个工具；Task Center 基于 DSH Agent Teams，把请求拆为需求对齐、实现、独立评审、测试、合并的任务流水线，每张卡运行在独立 git worktree，支持依赖排序与文件锁并行。要求 DSH Desktop/Web、node 在 PATH、已注册 McpInteractionServer 的 Godot 4.x 项目。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ DeepSeek Harness (DSH) 的宿主插件，通过游戏内置的 TCP 交互服务�
 
 ## 能力要点
 
-- 17 个 godot_* 原生工具替代 godot-mcp MCP 服务器，无 MCP 协议与 Python 服务器
-- 游戏侧协议与 godot-mcp 一致，已有工作流保持兼容
-- headless 静态操作 16 种（读写场景/资源/脚本），无需运行游戏
-- 诊断模式按退出码诚实分类崩溃/正常退出，返回 debuggerTrace
+- 通过游戏内 TCP 服务器原生驱动 Godot 4.x，无需 MCP 协议、Python 服务器或编辑器插件
+- 提供 godot_run_project、godot_command、godot_export_project 等 20 个 agent 工具，含 16 种 headless 静态操作
+- Task Center 将请求转为含独立评审与测试的任务流水线，git worktree 隔离与文件锁支持并行
+- godot_run_project 可在缺失时自动安装 McpInteractionServer autoload
 
 ## 适用场景
 
-- 在 DSH 会话中让 agent 启动并操控 Godot 游戏进行自动化测试
-- agent 对 Godot 项目做 headless 场景编辑与脚本校验
-- 替代 godot-mcp 获得 DSH 内的原生工具调用
+- 在 DSH 中让 agent 检查运行中的 Godot 游戏画面并操作验证改动
+- 通过任务卡流水线自动完成 Godot 功能开发、评审、测试与合并
+- 用 headless 工具批量做 GDScript 编译检查、场景编辑与导出
 
 ## 场景标签
 
- · 领域:游戏开发/AI agent 工具
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: Native **DeepSeek Harness (DSH)** plugin that launches and drives a running **Godot 4.x** game through its in-game T
-> L63: dsh plugin --profile web add github:Smalldy/godot-bridge
+> L10: GodotBridge is a native **DeepSeek Harness (DSH)** plugin for AI-assisted game development. It ships as two compone
+> L27: Native **DeepSeek Harness (DSH)** plugin that launches and drives a running **Godot 4.x** game through its in-game 
+> L97: - **DSH 0.2.2-rc.2 or newer** on Desktop or Web (the named-subagent / AgentTeam refactor is the minimum); CLI-only 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `044dce34f551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5f1b4a9cbd07` · [字段定义](../../DATASET.md)*

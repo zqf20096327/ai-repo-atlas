@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
-**给编码 agent 用的推理引擎构建与优化工具包**
+**供开发者用编码 agent 构建并优化定制 LLM 推理引擎的工具包**
 
-面向被编码 agent（如 Claude Code、Codex）驱动的工具包：提供引擎运行时基础（Core，含请求调度、KV cache、CUDA backend 等）、以插件形式组织的推理加速策略（Inference）、在本机针对用户 GPU 调优的自有 GPU kernel（Kernels），以及基于硬件物理上限的评测工具 crit-eval。agent 以候选引擎迭代方式构建，每步记录、消融、测量；crit serve 以 OpenAI 兼容等 API 提供服务。限制：kernel 需本机构建调优，无预编译下载。
+crit 为编码 agent 提供构建推理引擎所需的运行时基础、可复用优化策略、可调优 GPU kernel 与物理基准评测：核心提供请求调度、内存、采样、模型文件读取等引擎基础能力；推理策略以插件形式沉淀为条目，kernel 以模板形式在用户机器上按 GPU 和模型调优；crit-eval 测量硬件极限并对比引擎表现。使用方式是向编码 agent（如 Claude Code、Codex）给出提示词，由 agent 组装候选引擎并逐轮评测选择。README 未提供直接安装命令，入口为文档站与 Hugging Face 页面。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Core 运行时：调度、KV cache、CUDA graph、结构化输出等基础组件
-- 推理策略以插件形式提供，附消融测量各插件贡献
-- 自有 GPU kernel 在本机针对目标 GPU 与模型 sweep 调优并以 FP64 校验
-- crit-eval 基于硬件带宽/矩阵乘上限做物理评测，质量为一等 KPI
+- 将成熟推理引擎的加速策略蒸馏为带测试的可复用插件条目
+- 自带 GPU kernel 模板，在用户机器上按模型 shape 调优并对照 FP64 参考校验
+- 物理极限评测：测量 GPU 带宽与矩阵乘速率给出引擎剩余性能空间
+- 每个候选引擎经质量冒烟检查与消融实验，步骤经 CLI 记录并按 hash 冻结源码
 
 ## 适用场景
 
-- 让我的编码 agent 为特定 GPU 和模型构建优化推理引擎
-- 对比多个自建推理引擎候选的速度与质量
-- 测量引擎距硬件物理上限还有多少性能空间
+- 为特定 GPU 和目标 LLM 构建一个定制推理引擎
+- 在已有自研推理引擎上定位瓶颈并叠加优化策略
+- 用统一基准对比多个自研推理引擎的速度与质量
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L17: **Your coding agent builds the engine; `crit` gives it the runtime, the techniques, the kernels and the measurement
-> L30: Give one of these prompts to your coding agent and specify your target LLM or target engine:
-> L195: `crit-eval` is a speed and quality measurement tool to compare inference engines honestly.
+> L4: ### Agentic toolkit for building and optimizing high-performance inference engines tailored to your GPU and desired 
+> L14: **Your coding agent builds the engine; `crit` gives it the runtime, the techniques, the kernels and the measurement
+> L79: **Inference is the engine itself: a core every engine runs on, and a curated collection of high-performance
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `91c379153d55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `44c9267058df` · [字段定义](../../DATASET.md)*

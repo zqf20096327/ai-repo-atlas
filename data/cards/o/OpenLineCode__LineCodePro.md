@@ -2,9 +2,9 @@
 
 ⭐ 119 · Java · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/OpenLineCode/LineCodePro) · 个人维护 · 中文 README
 
-**Android 端的 AI 编程工作台，手机上对话改代码、执行命令**
+**装进口袋的 Android AI 编程工作台**
 
-用 Java 11 手写的 Android AI 编程工作区：模型无关的流式对话（OpenAI 兼容、Anthropic Messages、Codex Responses，及可选本地 GGUF/llama.cpp），模型可通过工具循环读写项目文件、执行审批后的 shell 命令、搜索网页、处理图像、委派给自定义 Agent，并支持 SKILL.md 技能包与 HTTP MCP 服务器。工作区可选应用内项目、SSH 主机、Termux 或 AIDL 终端；文件操作产生可回滚的 diff 记录，完整执行时间线可审阅。默认 slim 构建不含本地模型；GitHub Releases 提供预构建 APK，也可用 Gradle 从源码构建。项目自述处于活跃开发中。
+以手写 Java 11 构建的 Android AI 编程工作台，将流式对话、项目感知工具、多 Agent 工作流、远程执行、扩展与本地数据管理集成在一个便携界面。模型可检查工作区、提出或应用文件变更、执行获批命令、联网搜索、处理图像，并跨多步工具调用持续工作，完整执行时间线可查看与回审；文件操作生成带回滚的 diff 记录，数据本地存储于 SQLite。默认构建为不含 llama.cpp 原生库的 slim APK，本地 GGUF 模型需通过构建参数另行编译。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 模型无关流式对话：OpenAI 兼容 / Anthropic / Codex / 可选本地 GGUF（llama.cpp JNI）
-- 完整工具循环 + 多 Agent 委派 + SKILL.md 技能包 + HTTP MCP 服务器
-- 工作区支持 SSH / Termux / AIDL 终端，文件改动带 diff 与回滚
-- 数据本地 SQLite 存储，工具执行支持自动/确认/只读策略
+- 统一流式接口支持 OpenAI Chat Completions、Responses、Anthropic Messages 与本地 GGUF 模型
+- 完整工具循环：文件读写编辑、shell 命令、网页搜索、图像理解与生成、无障碍服务操作手机
+- 自定义 Agent 委派、SKILL.md 技能包、SkillHub 社区技能与 HTTP MCP 服务器连接
+- 文件操作产生带回滚的 diff 记录，工具执行支持自动/确认/只读三种策略
 
 ## 适用场景
 
-- 在手机上让 AI 模型检视并修改项目文件、执行命令
-- 通过 SSH 或 Termux 在远程/本地终端环境上让 agent 工作
-- 安装社区技能包并连接 MCP 服务器扩展 agent 能力
+- 在 Android 手机上通过 SSH 或 Termux 操作远程工作区编写代码
+- 用多个 Agent 分步骤完成项目级编码任务并全程回审变更
+- 在无云端服务的场景加载本地 GGUF 模型进行对话与代码工作
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` `推理引擎` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **LineCode Pro is an Android AI coding workspace built in hand-written Java 11.** It combines streaming conversatio
+> L14: It is not just a chat client. A model can inspect a selected workspace, propose or apply file changes, run approved
 > L26: - **Model-independent conversations** — OpenAI-compatible Chat Completions, OpenAI/Codex Responses, Anthropic Messa
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `3369de0443fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `23920ed9b6fa` · [字段定义](../../DATASET.md)*

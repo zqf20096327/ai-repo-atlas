@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tara-vision/taracode) · [官网](https://code.tara.vision) · 组织维护
 
-**本地运行的 DevOps/云基础设施 AI 助手 CLI**
+**本地运行的 DevOps 与云 SI 助手 CLI，提供隐私优先的基础设施问答与操作**
 
-面向 Kubernetes、Terraform、Docker 与多云场景的终端 AI 助手，运行在本地 taraengine 推理引擎上，数据不出本机。双模式设计：investigate 模式默认只读且从不弹窗；operate 模式下所有变更经保护目标、拒绝模式与必需 dry-run 的策略门控，15 个工具按参数分类读/写，工具输出先做密钥脱敏并记录审计日志。附本地模型 DevOps 能力公开积分榜。安装可选 curl 脚本、Homebrew、go install 或发布页二进制；Intel Mac 可用 --host 指向其他 OpenAI 兼容服务（vLLM/llama.cpp）。
+Go 编写的命令行 DevOps/云 SI 助手，依赖同厂 taraengine 本地推理引擎运行，宣称数据不出本机。默认 investigate 只读模式，operate 模式下所有变更操作经策略门控：受保护目标硬拒绝、deny 模式、强制 dry run，工具按参数分类 read/mutate，输出做密钥脱敏并记录审计日志。自带公开 scoreboard，在 RTX 5090 与 Apple M4 Max 上以 33 个离线任务测量本地模型的 DevOps 任务通过率与速度内存。支持 llama.cpp 构建与 OpenAI 兼容服务路径。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 默认 investigate 只读模式与策略门控的 operate 模式（保护目标/拒绝模式/dry-run）
-- 15 个工具按参数而非名称分类读/写，密钥脱敏与变更审计日志
-- 本地模型 DevOps 任务通过率积分榜（RTX 5090 与 M4 Max 实测）
-- 发布二进制附带 checksums、cosign 签名与 SLSA provenance
+- investigate/operate 双模式，变更经 protected targets、deny patterns 与强制 dry run 策略门控
+- 工具按参数分类 read/mutate，密钥脱敏与审计日志
+- 公开 scoreboard：本地模型 DevOps 任务通过率、速度与内存测量
+- shell 命令的受保护路径与 kube context 级细粒度解析检查
 
 ## 适用场景
 
-- 运维/SRE 在终端查询与排查 Kubernetes、Terraform 等基础设施
-- 在策略门控下让 AI 执行基础设施变更操作
-- 隐私敏感环境下用本地模型完成 DevOps 问答与操作
+- 本地私密环境下向 AI 助手询问 Kubernetes/Terraform 基础设施问题
+- 以只读模式排查集群与云部署问题
+- 在策略门控下执行受控的基础设施变更操作
+- 参考 scoreboard 选择适合本机内存的本地模型
 
 ## 场景标签
 
- · 领域:DevOps/云基础设施
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  DevOps & Cloud SI Assistant
+> L5:  Runs locally on taraengine for complete privacy.
 > L35: - **Privacy-first** - Runs fully local on taraengine, your data never leaves your machine
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `697c4e6af886` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `abf257bd0b94` · [字段定义](../../DATASET.md)*

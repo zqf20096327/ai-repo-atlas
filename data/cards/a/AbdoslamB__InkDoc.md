@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/AbdoslamB/InkDoc) · [官网](https://abdoslamb.github.io/InkDoc) · 个人维护
 
-**本地多引擎文档转 Markdown 的跨平台桌面应用**
+**本地把各类文档转成 AI 可用 Markdown 的桌面应用**
 
-面向需要将各类文档转为 Markdown 的用户的桌面工作台，同时内嵌本地 REST API。聚合四个转换引擎：MarkItDown（内置，日常 Office/HTML/媒体）、Docling（可选引擎包，深度版面分析与表格重建）、Markit（内置多格式提取器，覆盖 EPUB/YAML/Notebook）与 GLM-OCR（可选下载约 1.45GB，经 llama.cpp 本地运行的 0.9B 视觉 OCR 模型），支持 Auto 按文件自动分派。转换异步完成并自动保存，带防冲突命名。Windows/macOS(Apple Silicon)/Linux 提供预构建桌面包，无需 Python。限制：macOS 仅原生支持 Apple Silicon，构建未签名。
+统一的桌面工作台与本地 REST API，把 Microsoft MarkItDown、Docling、自研 Markit 引擎和 GLM-OCR 四条转换路线整合为一个流水线：支持拖入文件、目录或 URL，按文件自动分派引擎，转换结果带防冲突命名自动保存。提供 macOS/Linux/Windows 安装包，无需 Python；内置 FastAPI 后端与无头服务器模式；更新流程带 Ed25519 签名校验、SHA-256 校验与构建来源证明。Docling 与 GLM-OCR 为应用内可选下载的引擎。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 四引擎转换管线（MarkItDown/Docling/Markit/GLM-OCR）+ Auto 自动分派
-- PDF 缺文本检测：静默不完整转换会提示并支持一键修复
-- 内嵌 FastAPI 本地 REST API，支持流式上传、URL 转换与 headless 服务器模式
-- Ed25519 离线签名验证的更新流程与 SHA-256 校验
+- 四引擎转换流水线：MarkItDown、Docling、Markit、GLM-OCR，Auto 按文件自动分派
+- 本地 REST API（FastAPI）：流式上传、URL 转换、Swagger 文档与无头服务器模式
+- PDF 缺文本检测：转换不完整时告警并一键修复
+- 带 Ed25519 签名与 SHA-256 校验的更新验证流程
 
 ## 适用场景
 
-- 把 Word/Excel/PPT/HTML 等文档批量转成 Markdown 供 LLM 使用
-- 扫描件与照片通过本地 OCR 引擎提取文字和表格
-- 在 CI/CD 或程序化管线中通过本地 REST API 调用转换
+- 批量把 Word/PPT/HTML 等文档转成 Markdown 供 LLM 使用
+- 扫描版 PDF 和图片用 GLM-OCR 引擎做识别转换
+- 通过本地 API 在 CI/CD 管道中做无头文档转换
 
 ## 场景标签
 
-`文档解析` `OCR` · 领域:知识与检索
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L116:  Intelligently dispatches between Microsoft MarkItDown (fast everyday documents), Docling (deep layout analysis an
-> L151: > MarkItDown and InkDoc's Markit extractors are pre-bundled in all InkDoc distributions. Docling is packaged as an
-> L158: GLM-OCR (zai-org, 0.9B parameters, MIT license) is a small vision-language model built for OCR. InkDoc runs it loc
+> L7: A unified desktop workbench and local REST API that bridges **Microsoft MarkItDown**, **Docling**, a broad-format **
+> L137:  Intelligently dispatches between Microsoft MarkItDown (fast everyday documents), Docling (deep layout analysis an
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `cdf10c1e5558` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `13b71f5ff39a` · [字段定义](../../DATASET.md)*

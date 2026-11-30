@@ -2,9 +2,9 @@
 
 ⭐ 121 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/mrsladoje/sweet-search) · [官网](https://www.npmjs.com/package/sweet-search) · 个人维护
 
-**为 Claude Code/Codex 等编码 agent 提供本地代码搜索的 CLI**
+**为 AI 编码代理提供本地代码搜索的 CLI 工具**
 
-sweet-search 是一组面向 AI 编码 agent 的本地代码搜索工具（npm CLI + 可选 MCP 服务器），提供 search、grep、find、semantic、trace、read 六个工具，以及 PageRank 排序的 repo-map。索引用 candle 与 cAST 分块构建，daemon 随工作树增量更新。init 会向 Claude Code、Codex、opencode 写入 agent 配置与系统提示词，也可生成 AGENTS.md/GEMINI.md/Cursor 规则。模型在本机运行，无 API key、无云服务；支持约 50 种编程语言及配置/构建/文档文件。要求 Node.js 22+，原生 Windows 暂不支持，需用 WSL2。
+面向 Claude Code、Codex、opencode 等编码代理的本地代码检索工具，提供 search/grep/find/semantic/trace/read 六个工具，并可通过 npm 全局安装后写入各代理的配置目录（.claude/.codex/.opencode）与规则文件。索引一次后由守护进程随编辑增量更新，嵌入模型本地运行（Metal/CUDA/CoreML 或 WASM/JS 回退），README 声明无 API key、无云依赖。支持可选 MCP 服务器（8 个工具）、repo-map 子代理简报与 50+ 编程语言。Windows 需 WSL2，无原生版本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ sweet-search 是一组面向 AI 编码 agent 的本地代码搜索工具（npm C
 
 ## 能力要点
 
-- 六个搜索工具外加 8 工具 MCP 服务器（read-only、idempotent）
-- 一次索引后由 daemon 随编辑自动增量更新，含未提交改动
-- 100% 本地运行：无 API key、无云、无 Docker
-- init 按所选 agent（Claude Code/Codex/opencode 等）写入对应配置与提示词
+- 六工具：search、grep、find、semantic、trace、read，另有 8 工具 MCP 服务器
+- 一次索引后守护进程增量更新，含未提交改动
+- 模型全部本地运行，无 API key、无云依赖
+- init 支持 Claude Code/Codex/opencode 专属配置写入与 AGENTS.md/GEMINI.md/Cursor 规则生成
 
 ## 适用场景
 
-- 让 Claude Code/Codex 会话用本地索引替代逐次 grep+Read 检索
-- 在 MCP 客户端中注册只读代码搜索工具集
-- 为子 agent 生成符合 token 预算的仓库符号概览
+- 让 Claude Code/Codex 会话使用本地索引检索大型仓库代码
+- 不希望代码离开本机的代理编码环境
+- 为子代理生成按 token 预算裁剪的 repo-map
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: sweet-search — local code search for AI coding agents
 > L5: Six fast, purpose-built tools made for *Claude Code*, *Codex* & friends 👀
-> L100: - **Footprint** — models live in `~/.cache/sweet-search/models/` and run on-device only:
-> L194:  💻&nbsp;Platforms ✅ First-class: macOS (Apple Silicon, Intel) · Linux x64/arm64 (glibc) · Windows via WSL2 ☑️ Supp
+> L126: The CLI is the default contact surface. To also register the MCP server, run
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `418c27dd4301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `12118f17858d` · [字段定义](../../DATASET.md)*

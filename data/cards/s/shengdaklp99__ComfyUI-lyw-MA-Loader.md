@@ -4,7 +4,7 @@
 
 **ComfyUI 的可视化 LoRA 加载节点：分组、预设与元数据管理**
 
-ComfyUI 自定义节点，以可视化列表管理 LoRA：每个 LoRA 显示缩略图、权重滑条、备注与触发词按钮；支持文件夹分组、分组忽略、多选批量操作、预设与收藏拖拽插入。通过 SHA256 对 Civitai 解析触发词与预览图并保存为模型旁的 sidecar 文件；可选与 Lora Manager 复用同一数据格式与下载端点，未安装时回退自身爬取。支持节点链式连接，仅末端加载器对模型打补丁。
+面向 ComfyUI 的独立自定义节点，将 LoRA 组织为分组与预设，提供缩略图列表、权重滑块、触发词按钮与启用开关；通过 SHA256 或文件名匹配从 Civitai 拉取预览图与触发词，结果保存为模型文件旁的 txt/json sidecar；可选与 Lora Manager 双向同步。支持拖拽排序、多选批量操作、按 (path,weight) 缓存 LoRA 张量。需已有 ComfyUI 环境，通过 git clone 到 custom_nodes 安装，界面随系统语言显示中英文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ComfyUI 自定义节点，以可视化列表管理 LoRA：每个 LoRA 显示缩�
 
 ## 能力要点
 
-- 可视化 LoRA 列表：缩略图、权重滑条、备注、触发词与启用开关
-- Civitai 元数据按 SHA256 解析，批量填充并在限流时自动暂停
-- 预设/收藏快照与多选批量操作（替换、复制、分组、取色）
-- 可选集成 Lora Manager，无安装时独立运行
+- 分组/预设/收藏夹管理与拖拽排序
+- Civitai 元数据批量抓取（SHA256 优先、文件名匹配回退）
+- 可选 Lora Manager 集成，sidecar 数据双向同步
+- LoRA 张量按 (path,weight) 缓存并在运行后释放
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中管理大量 LoRA 的启用与权重
-- 为 LoRA 批量获取 Civitai 触发词和预览图
-- 通过预设与收藏快速切换多 LoRA 组合
+- 在 ComfyUI 工作流中管理大量 LoRA 的加载与权重
+- 批量补齐本地 LoRA 的 Civitai 预览与触发词
+- 用预设快照在不同画布间复用 LoRA 组合
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ ComfyUI 自定义节点，以可视化列表管理 LoRA：每个 LoRA 显示缩�
 ## 证据(README 行号)
 
 > L3: A standalone, visual LoRA loader node for ComfyUI — organize LoRAs into groups, manage presets and favorites, fetch 
-> L27: lyw-MA Loader node
-> L111: Restart ComfyUI. The node appears under **✨ Magic Assistant → lyw-MA Loader**.
+> L203: ```bash
+> L210: Requirements: ComfyUI with its bundled `torch`, `numpy` and `Pillow`. `opencv-python` is optional and only used to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7d82476ae0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e7d1489f104c` · [字段定义](../../DATASET.md)*

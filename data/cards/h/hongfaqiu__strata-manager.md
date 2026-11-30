@@ -1,10 +1,10 @@
 # hongfaqiu/strata-manager
 
-⭐ 71 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hongfaqiu/strata-manager) · [官网](https://strata-manager.cosfoc.com) · 个人维护 · 中文 README
+⭐ 71 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hongfaqiu/strata-manager) · [官网](https://strata-manager.cosfoc.com) · 组织维护 · 中文 README
 
-**本地 LLM 引擎 Strata 的桌面管理工作区：安装、模型管理与监控**
+**为本地推理引擎 Strata 提供模型与服务的桌面管理工作台**
 
-面向本地 LLM 推理引擎 Niko1221/Strata 的开源桌面管理应用（Tauri 2，Windows/Linux x64，macOS Apple Silicon 为实验性）。提供引导式首次安装（含引擎包一键安装、失败自动回滚、缺失 Python 一键补装）、模型下载与配置管理、服务控制、聊天界面、API/MCP 连接在线验证、用量统计、监控、调优与基准测试（可选匿名公开排行榜）。管理本机已安装的 Strata 运行时，模型权重独立安装；另支持 Linux 实验性 headless 服务端。
+面向 Niko1221/Strata 本地 LLM 推理引擎的开源桌面管理应用（Tauri 2 构建，MIT 许可）。功能覆盖：一键安装与更新带签名的引擎包（Windows/Linux x86_64，失败自动回滚）、模型发现与下载（含 GGUF 复用、量化适配内存判断）、服务启停与多 GPU 监控、流式聊天与 API/MCP 连接验证、API 用量统计、调优与基准测试（可选匿名分享排行榜）。支持 10 种界面语言，含简体中文；Linux 另提供实验性无头服务器模式。运行时引擎与模型权重需另行安装。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Strata 0.2.0 引擎签名包一键安装与失败自动回滚
-- 模型目录含 GGUF 元数据、显存适配提示与已有 GGUF 复用（--gguf-dir）
-- API 连接逐步在线验证与 MCP 配置
-- 基准测试七场景/并发阶梯，结果可匿名分享至公开排行榜
+- 一键安装/更新签名引擎包，新引擎先测试启动、失败自动回滚
+- 模型目录含 Qwen3.8-Flash-Next、Swift 1.5 等，可复用已有 GGUF 并按显存判断适配
+- API 用量统计、调优建议与基准测试（TTFT/预填充解码速率等指标）
+- 支持 Windows 任务栏监视器、AMD ADLX/Linux amdgpu 传感器读取
 
 ## 适用场景
 
-- 在本机一站式安装并管理 Strata 推理引擎与本地模型
-- 监控本地 API 用量、硬件负载与生成速度
-- 对本机模型做调优与基准测试并对比配置版本
-- 在 Linux 服务器上以 headless 模式浏览器访问同一界面
+- 在同一工作台完成 Strata 引擎安装、模型下载与服务启动
+- 监控本地 API 的请求量、成功率与生成速度趋势
+- 对同一模型不同量化做并发基准测试并导出 JSON/CSV 报告
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L19: **Strata Manager is an open-source desktop management app for Niko1221/Strata, a local large language model inferen
-> L34: |**Strata Manager**|Prepare and inspect the runtime, manage local models and configurations across Strata versions,
 > L29: Strata is an open-source local LLM inference engine. It coordinates GPU memory, RAM and CPU resources to run suppor
+> L34: |**Strata Manager**|Prepare and inspect the runtime, manage local models and configurations across Strata versions,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `0cf6e95dfbe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `5d7629ad9a2a` · [字段定义](../../DATASET.md)*

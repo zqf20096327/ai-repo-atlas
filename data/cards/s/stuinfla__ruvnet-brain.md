@@ -2,15 +2,15 @@
 
 ⭐ 87 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/stuinfla/ruvnet-brain) · [官网](https://isovision.ai/ruvnet-brain/) · 个人维护
 
-**给 Claude Code/Codex 接入 rUv 生态源码检索的本地知识包**
+**为 Claude Code/Codex 提供 RuvNet 生态源码溯源检索的知识库插件**
 
-基于 RuvNet（RuVector/RVF、Ruflo、AgentDB 等）公开源码与文档构建的本地知识包，通过 `search_ruvnet` MCP 工具向 Claude Code/Codex 提供带仓库与文件路径标注的源码证据检索，配合技能、hooks 与本地控制台（RNBC）检查安装环境与更新。检索结合词法与向量通道及重排，本地检索不依赖外部嵌入 API。安装需 Node.js 18+，支持 macOS/Linux/Windows。
+基于 rUv 的 RuvNet 生态（RuVector/RVF、Ruflo、AgentDB、RuLake、SPARC 等）公开源码与文档构建的本地知识包，通过 search_ruvnet MCP 工具向 Claude Code/Codex 供检索结果，返回带仓库与文件路径的源码证据，并区分设计文档与实现代码。附带本地控制台（RNBC）检查安装环境与更新。安装需 Node.js 18+，本地检索不依赖外部 embedding API；hook 交付与可选执行器取决于宿主环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一 MCP 工具 `search_ruvnet` 返回带仓库/路径标签的源码证据
-- 本地 RVF 知识库，检索无需外部嵌入 API 或其 key
-- npx 一行安装与 `--mcp`/`--ask` 临时运行模式
+- search_ruvnet MCP 工具返回带仓库/文件路径的源码证据
+- 本地 RVF 知识存储 + BM25 与向量检索 + cross-encoder 重排
+- 本地检索无需外部 embedding API 或 API key
 - RNBC 控制台检查环境、管理协调更新（每日 03:30 计划任务）
 
 ## 适用场景
 
-- 在 Claude Code 中按需求描述查找 RuvNet 生态合适的构建块
-- 让助手引用真实源码解释 Ruflo/RVF/AgentDB 的实现机制
-- 查看本地安装组件状态并执行协调更新
+- 在 Claude Code 中查找 RuvNet 生态合适组件及其实现位置
+- 让编码助手基于真实源码而非记忆的 API 工作
+- 检索 RVF 向量存储等机制的具体实现并要求引用出处
+- 通过 /brain-build 以结构化契约执行有边界的构建任务
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L44: - **A local knowledge bundle** built from public RuvNet source and documentation, with
-> L46: - **A coding companion** delivered through native Claude Code and Codex plugins: the
-> L141: Public source is indexed into local RVF stores. At query time, the reader combines routing
+> L47:  `search_ruvnet` MCP tool, skills and lifecycle hooks that encourage source-grounded work.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7791efc5fede` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5ce299c0d013` · [字段定义](../../DATASET.md)*

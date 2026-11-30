@@ -2,9 +2,9 @@
 
 ⭐ 163 · HTML · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
-**AI 网关选型决策清单：240+ 网关按成本/合规对比**
+**为工程师提供 240+ AI 网关的选型决策树与成本基准**
 
-一个 awesome 类 AI 网关策展清单，收录 240+ 个网关（托管与自托管开源），提供决策树按路由、成本、可观测性、合规、缓存、K8s、MCP/agent 等需求选取型入口。配套 8 章手册讲解网关工作机制与失效模式，附可复现成本基准脚本与逐条带日期的证据链接，并跟踪 2026 年行业整合事件（归档、收购）。声明无厂商赞助、无联盟链接，采用 CC0 许可，提供英文与简体中文双语版本。
+一份 AI 网关（AI Gateway）选型清单，覆盖 240+ 个托管与自托管开源网关（LiteLLM、OpenRouter、Portkey、Kong、Higress、new-api、Bifrost 等）。按路由、成本、可观测性、合规、缓存、K8s、MCP/agents 等需求组织决策树，附五轴评分、可复现成本基准（单元测试脚本计算、CI 每日刷新 stars）、8 章工作原理手册（兼容性、路由、可观测性、故障转移、缓存经济学、计量、MCP），并追踪 2026 年该领域的整合动态。CC0 许可、双语、声明无厂商赞助；标注部分数据集的复核已逾期。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 240+ 网关的决策树与五轴评分
-- 可复现成本基准，脚本开源且经单元测试
-- 8 章手册讲解网关工作与失效机制
-- 每日 CI 刷新 stars 数据，证据带日期
+- 240+ 网关的需求导向决策树，按成本/合规/自托管等分支推荐
+- 可复现成本基准：同一 100K-token 报告在不同模型间存在 106 倍价差
+- 8 章手册讲解网关工作原理与失效模式，每条结论附日期化证据
+- 2026 年行业整合追踪（归档、收购事件表）与独立延迟实测数据
 
 ## 适用场景
 
-- 为零运维访问多模型挑一个托管网关
-- 自托管场景下对比 LiteLLM/Bifrost 等开源网关
-- 了解各家网关对提示词的留存与训练政策
-- 学习网关的路由、缓存与计量机制
+- 我要自托管一个多模型接入网关，需要按功能与开销挑选
+- 我想降低 Claude Code / Cursor 的账单，需要知道哪些路由方案兼容
+- 我关心提示词数据的留存与训练政策，需要对照数据保留矩阵选网关
+- 我需要了解 AI 网关领域 2026 年的归档与收购动态
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Gateway Awesome
 > L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 240+ gateways, 
-> L22:  How this list works, in four steps: pick by requirement (routing, cost, observability, compliance, supply-chain, c
 > L61: > **Why this matters:** the same task can cost **100× more** depending on the model behind your gateway. An **AI ga
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `a331996db963` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `38ac17a12b05` · [字段定义](../../DATASET.md)*

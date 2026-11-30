@@ -2,9 +2,9 @@
 
 ⭐ 339 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/squirrelscan/squirrelscan) · [官网](https://squirrelscan.com) · 组织维护
 
-**为编码 agent 提供网站 QA 审计的 CLI 工具**
+**给编程 Agent 用的网站 QA 审计 CLI，覆盖 SEO/性能/安全/可访问性**
 
-开源 CLI 工具，对网站执行 SEO、性能、安全、无障碍与 agent 体验（AX）审计，覆盖 360+ 条规则、22 个类别，输出健康评分、问题排序与可直接粘贴给编码 agent 的修复提示。可通过 CLI、MCP 服务器（托管/本地）、skills 或 API 运行，支持 Claude Code、Cursor、Codex、opencode 等编码 agent 的接入；提供 JSON/HTML/Markdown/LLM 等多种输出格式，并有云端定时审计、链接监控与浏览器渲染等付费功能。
+开源 CLI 工具，对网站执行 370+ 条规则、22 类别的审计，覆盖 SEO、性能、安全、可访问性与面向 AI Agent 的可读性（llms.txt、AGENTS.md、Markdown 响应等），输出 LLM 优化格式的修复说明供编程 Agent 直接应用。可通过 CLI、云端、托管/本地 MCP 服务器或 API 运行，为 Claude Code、Cursor、Codex、opencode 提供技能与插件；支持多种输出格式（JSON/HTML/Markdown/LLM 等）、增量爬取、断点续爬与云端浏览器渲染（登录后），并区分免费与 Pro/Team 功能。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 360+ 条审计规则覆盖 22 个类别（SEO/安全/无障碍/性能等）
-- Agent Experience 类别审计 llms.txt、AGENTS.md、AI 爬虫内容一致性
-- 以 MCP 服务器、skills 和插件形式接入多种编码 agent
-- 单二进制、零依赖 CLI，支持 JSON/HTML/Markdown/LLM 等输出格式
+- 370+ 规则、22 类别审计（SEO/性能/安全/可访问性/Agent Experience）
+- MCP 服务器（托管与本地）+ Claude Code/Cursor 技能与插件
+- LLM 优化输出格式与可复制修复 prompt
+- 单二进制 CLI，零依赖，多输出格式，增量可恢复爬取
 
 ## 适用场景
 
-- 让编码 agent 自动完成网站审计、修复与复审循环
-- 上线前检查网站的 SEO、安全头与无障碍合规问题
-- 评估网站对 AI 爬虫与 agent 的可读性
+- 让编程 Agent 审计网站并按修复建议自动改代码后复检
+- 上线前检查网站 SEO、性能与安全头部
+- 审计网站对 AI 爬虫与 Agent 的可读性（llms.txt/AGENTS.md）
+- CI 中定期监控链接失效与站点回归
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4ab382984b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c01a14e10f2e` · [字段定义](../../DATASET.md)*

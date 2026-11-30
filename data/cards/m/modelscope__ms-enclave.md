@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/modelscope/ms-enclave) · 组织维护 · 中文 README
 
-**Agent 沙箱运行时：为代码执行提供 Docker 隔离环境**
+**为 Agent 提供基于 Docker 的安全沙箱代码执行运行时**
 
-基于 Docker 容器的模块化沙箱运行时库，为应用提供隔离执行环境：内置 DOCKER 与 DOCKER_NOTEBOOK 两类沙箱，支持 python/shell/文件操作及多语言代码执行等工具（OpenAI 风格 schema，可交给模型触发调用）。提供 SandboxFactory、本地/HTTP 两种管理器、预热沙箱池三种用法，支持内存/CPU 限额、卷挂载、端口映射等配置，内置 FastAPI 服务支持跨机远程管理。工具须在 tools_config 显式声明才会注册。面向需要安全执行不可信代码的 AI 应用开发者。
+ms-enclave 是一个模块化的沙箱运行环境，通过 Docker 容器实现隔离执行，支持内存/CPU 限制、卷挂载、网络开关与端口映射等容器配置。提供 SandboxFactory（进程内临时沙箱）、LocalSandboxManager（本地多沙箱生命周期编排）与 HttpSandboxManager（基于内置 FastAPI 服务的远程管理）三种使用模式，并支持固定大小的沙箱池以摊薄容器启动开销。沙箱工具以 OpenAI Tools 格式的 schema 暴露给模型触发执行；支持 Python/Shell/文件操作、多语言执行器与 Jupyter 内核沙箱类型。面向需要让 LLM Agent 安全执行代码的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Docker 容器隔离执行，可配置内存/CPU 限额、卷挂载、网络开关
-- 沙箱工具以 OpenAI Tools 格式暴露，可由模型 tool_calls 触发执行
-- 本地/HTTP 双管理器与预热沙箱池（FIFO 借还、超时排队）
-- multi_code_executor 支持 20+ 种语言，需指定镜像
+- 基于 Docker 的隔离执行，支持内存/CPU 限制、网络开关、卷挂载与端口映射
+- 沙箱工具以 OpenAI Tools 格式 schema 暴露，供模型 tool_calls 触发
+- 本地/HTTP 两种管理器及自动选择机制，支持跨机分布式部署
+- 沙箱池预热与 FIFO 借还机制，摊薄容器启动开销
 
 ## 适用场景
 
-- 让 Agent 在隔离容器中安全执行 Python/Shell 代码
-- 跨机器部署集中管理的代码执行服务
-- 通过沙箱池摊平容器启动开销，支撑高并发执行任务
+- 让 LLM Agent 在隔离环境中执行模型生成的代码
+- 搭建跨机器共享的远程沙箱服务集群
+- 脚本或微服务中临时安全运行一段代码
+- 为多语言代码执行（python/go/java/rust 等 25 种）提供沙箱后端
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12: ms-enclave is a modular and stable sandbox runtime environment that provides a secure isolated execution environmen
-> L57: ## Agent Model Tool Calling (OpenAI Tools)
-> L59: Expose sandbox tools to the Agent in OpenAI Tools format, allowing the model to trigger tools and execute them secu
+> L62: Expose sandbox tools to the Agent in OpenAI Tools format, allowing the model to trigger tools and execute them secu
+> L18: - 🔧 Tool System: Standardized tools enabled by sandbox type (OpenAI-style schema)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `20c209f42720` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9d6f08f26160` · [字段定义](../../DATASET.md)*

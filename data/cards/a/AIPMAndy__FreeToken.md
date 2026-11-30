@@ -2,9 +2,9 @@
 
 ⭐ 203 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AIPMAndy/FreeToken) · [官网](https://aipmandy.github.io/FreeToken/) · 个人维护 · 中文 README
 
-**面向中文开发者的免费 AI API 额度申请指南清单**
+**中文开发者的免费 AI API 额度导航与核验清单**
 
-以清单形式整理各平台 AI API 免费层与试用额度：条目含免费资格、申请入口、官方来源、限制与核验日期，并区分官方免费层、试用赠金与待核验状态。定期复核并撤回无现行证据的额度说法（如注册赠送类传言），明确不分发共享 API Key。配套 llms.txt、结构化 JSON 台账、verify.py 一致性检查脚本与零追踪静态搜索网站。MIT 许可，内容免费使用。
+以清单形式整理 Gemini、OpenRouter、Groq、硅基流动等平台的免费 API 层与试用额度，每条附官方来源、限制说明和核验日期，并区分官方免费层/试用/待核验等状态；免费网页聊天与免费 API 被明确区分，失效条目撤回并标注。另含 AI 视频生成免费额度专题、会员附赠福利台账、结构化 JSON 数据与自动一致性检查脚本。以静态网站与 Markdown 清单形式提供，MIT 许可，不分发共享 API Key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条额度附官方来源、核验日期与证据级别（官方文档/媒体转述/账号待核）
-- data/providers.json 结构化台账 + scripts/verify.py 自动一致性检查
-- 设常见误解章节，撤回无现行官方证据的赠额说法
-- 提供 llms.txt 机器可读摘要与可搜索静态网站
+- 免费 API 资源总表按官方免费层/试用/待核验分级并附核验日期
+- 独立收录 11 项 AI 视频生成免费额度资源
+- data/providers.json 结构化台账与 scripts/verify.py 自动一致性检查
+- 撤回已失效条目并整理常见免费额度误解
 
 ## 适用场景
 
-- 想低成本调用大模型的开发者查找各平台免费额度入口
-- 选型时核对免费层的限速、计量单位与有效期限
-- 了解限时免费 Token 活动及其截止时间
+- 想低成本调用大模型的开发者查找免费额度入口
+- 核对某平台免费层现行限额与地区限制
+- 为项目选型时比较各平台免费层计量方式
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: **免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026**
 > L27: 收集 **Gemini、OpenRouter、Groq、Cloudflare Workers AI、Hugging Face、Cohere、DeepSeek、Qwen、智谱 GLM、NVIDIA、硅基流动** 等平台的 AI AP
-> L104: > 数据解释：**官方免费层**＝官方公布的指定 API / 模型免费层；**试用**＝限额体验金或测试密钥；**按模型区分**＝有免费模型也有付费模型；**待复核**＝不能在缺乏现行公开证据时声称免费。详细的领取步骤、限制和搜
+> L33: > **TL;DR｜一句话**：FreeToken 是 AI 酋长 Andy 维护的免费 AI API 额度导航。适合想低成本调用大模型的中文开发者。它整理 Gemini、OpenRouter、Groq、Cloudflare Wo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `42353a0e7c11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `42518aa9f965` · [字段定义](../../DATASET.md)*

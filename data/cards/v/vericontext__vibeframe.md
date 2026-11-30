@@ -2,15 +2,15 @@
 
 ⭐ 186 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 组织维护
 
-**给编码 agent 用的视频生成 CLI/MCP：自备厂商 key，硬性花费上限**
+**让编程 Agent 以自有 API Key 生成视频的 CLI/MCP 工具，带硬性花费上限**
 
-VibeFrame 是面向 Claude Code、Codex、Cursor 等 bash 型 agent 的 CLI 与 MCP 服务器，把文字简报转成 storyboard 计划，调用 Seedance、Grok、Runway、Kling、Gemini Omni 等模型生成图像与视频并渲染 MP4。关键机制包括：--dry-run 预估价、--max-cost 硬性花费上限（超限拒绝启动并在运行中持续约束）、每次生成记录为 take（prompt、文件哈希、费用）、失败时返回 JSON 恢复动作。无 provider key 时以本地 Kokoro 旁白+HTML 场景+FFmpeg 零成本运行；生成路径需各厂商 API key。
+面向 Claude Code、Codex、Cursor 等能执行 bash 的编程 Agent 的 CLI 与 MCP 服务器：将文字简报转为分镜计划，调用 Seedance、Grok、Runway、Kling、Gemini Omni 等生成图像与视频，并渲染为 MP4。关键机制：--dry-run 预估成本、--max-cost 硬性花费上限（超出即拒绝启动并返回可执行的恢复动作）、每次付费生成记录为 take（提示词、参数、文件哈希、费用）、draft/final 两级出稿策略、角色表保持跨镜头角色一致。无 Key 时可用 Kokoro 旁白与本地 FFmpeg 路径零成本运行；生成路径需各服务商 Key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,26 @@ VibeFrame 是面向 Claude Code、Codex、Cursor 等 bash 型 agent 的 CLI 与 
 
 ## 能力要点
 
-- --dry-run 预估全流程费用，--max-cost 硬性花费上限，超限输出 JSON 拒绝并给出更便宜的替代命令
-- 每次生成保存为 take：prompt、输入输出文件哈希、provider 作业与费用来源
-- 角色表机制：角色表一次生成，各场景关键帧从同一角色表编辑，保持跨场景人物一致
-- draft/final 两档视频质量分级，草稿便宜出片、保留镜头再以 final 档生成
+- 付费前 --dry-run 定价，--max-cost 上限在运行中持续生效
+- 每次生成保存为 take：提示词、输入输出哈希、服务商账单与费用来源
+- draft/final 双级出稿：草稿廉价批量生成，保留镜头再以 final 档生成
+- 角色表机制：角色表生成一次，各场景关键帧从其编辑以保持一致
 
 ## 适用场景
 
-- 让编码 agent 从简报生成带费用上限的宣传视频/短片
-- 多人格跨场景短片，保持角色形象一致
-- 零成本先本地预览工作流，再决定是否接入付费生成
-- 以 YAML pipeline 跑可复用、可断点续跑的多步资产生成
+- 让编程 Agent 在预算上限内生成宣传片或演示视频
+- 长片分镜工作流：先廉价草稿、逐镜评审、再按 beat 精修
+- 用自有 API Key 追踪每次视频生成的费用与产物溯源
 
 ## 场景标签
 
-`视频生成` `语音合成` `图像生成` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: **Let your coding agent generate real video, on your own provider keys, under a spend ceiling it cannot cross.**
 > L5: VibeFrame is a CLI and MCP server for Claude Code, Codex, Cursor, or any bash-capable agent.
-> L6: It turns a written brief into a plan, generates the assets with frontier models (Seedance, Grok, Runway, Kling, Gemi
-> L108: Without a provider key the pipeline still runs locally for $0, using Kokoro narration, HTML/CSS scenes your agent 
+> L108: Use VibeFrame when the job includes paid generation: frontier image and video models, one character across many sc
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ec114d7025f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `e8e9ca732ae2` · [字段定义](../../DATASET.md)*

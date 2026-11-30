@@ -2,9 +2,9 @@
 
 ⭐ 56 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/PyModel/designer-skill) · [官网](https://niblet.pymodel.com/) · 组织维护
 
-**给编码 agent 加 UI 设计能力的 MCP 技能服务器**
+**给编码 Agent 提供 UI 设计能力的即插即用 MCP 服务**
 
-面向 Claude Code、Codex、Cursor 等 MCP 客户端的 UI 设计技能与工具服务器：以 SKILL.md 形式提供 24 个设计参考与 26 个 UX 参考，工具覆盖意图路由（dispatch_intent 将口语化请求映射为设计动词与参考）、参考加载、44 条规则的确定性静态检测与 review_and_gate 静态门（只输出 FAIL 或 NOT_VERIFIED，不宣称渲染就绪）。可选对接 Niblet 平台获取真实屏幕参考与素材。经 npm 分发，需 Node 22+，支持 stdio 与 HTTP 两种运行模式。
+以 MCP 服务器与 Agent skill 形式分发的前端设计工具集：提供 25 个设计参考文档与 26 个 UX 参考、意图路由（如把 "make it pop" 映射到设计动词）、WCAG 2.2 对比度检查、设计令牌转换（DTCG→CSS/Tailwind）、44 条规则的静态审查门（review_and_gate）以及基于项目自身 Playwright/axe-core 的渲染页面检查。核心功能无 key 可用；可选的 Niblet 目录（真实界面参考、授权字体图标、React 组件源码）需 NIBLET_TOKEN。支持 Claude Code、Codex、Cursor、VS Code 等多种客户端接入，需 Node 22+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SKILL.md 技能 + MCP 工具：意图路由、参考加载、设计动词命令
-- 44 条规则的确定性静态检测器与 review_and_gate 静态门
-- 24 个设计参考与 26 个 ux/* 参考，按需加载
-- 一键安装到 Claude Code / Codex / Cursor / VS Code 等客户端
+- 一条粘贴命令或各客户端插件市场安装，支持 Claude Code/Codex/Cursor/VS Code 等 MCP 客户端
+- 44 条规则的确定性静态审查门，状态只有 FAIL 或 NOT_VERIFIED
+- verify_rendered 复用项目自身 Playwright 与 axe-core 检查渲染页面
+- 核心无 key 无账户可用，Niblet 目录为可选增强
 
 ## 适用场景
 
-- 给编码 agent 添加 UI 设计指导与静态审查能力
-- 重构或重设计页面时获得意图路由与参考文档
-- 在提交前对设计改动跑确定性静态检查
+- 让编码 Agent 按设计规范重做定价页而不破坏功能
+- 在设计与实现流程中给 Agent 加载按需的设计参考资料
+- 对生成的 UI 做对比度、反模式与渲染可访问性检查
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Plug-and-play MCP. UI superpowers for your agent.**
-> L23: **Paste into your agent** (Claude Code, Codex, Cursor, any MCP client). It installs the skill, wires the MCP and ve
-> L47: { "mcpServers": { "designer-skill": { "command": "npx", "args": ["-y", "@pymodel/designer-skill-mcp@latest"] } } }
+> L41: |🔵 **MCP only, any client**|`claude mcp add -s user designer-skill -- npx -y @pymodel/designer-skill-mcp` (same arg
+> L50: `@latest` tracks npm; teams pin `@pymodel/designer-skill-mcp@0.27.0`. Plugin skill content updates separately (`/pl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1c7a7b77767e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `51a7cdb32672` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # a2sys-ai/jevfetch
 
-⭐ 57 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/a2sys-ai/jevfetch) · 组织维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/a2sys-ai/jevfetch) · 组织维护
 
-**给编码代理的网页读取工具：按问题逐字返回页面相关片段**
+**给编码 agent 的网页读取工具：返回与问题相关的原文段落**
 
-面向 Claude Code、Codex 等编码代理的网页读取工具：将页面切分为带标题路径的块，调用 TypeSafe 的 Jev 模型判断每块是否回答问题，把判定命中的块连同首块逐字返回给代理，以减少上下文占用并保留可引用原文。支持 skills CLI 一键安装到多种代理，也提供命令行（uv tool install）与 Python API。局限：需 TypeSafe API key（页面文本与问题会发送到 TypeSafe API）；不适于摘要、翻译与整页场景；PDF 等二进制文件仅保存不选段。
+jevfetch 面向 Claude Code、Codex 等编码 agent，解决整页抓取占用上下文的问题：抓取网页后分块，用 TypeSafe 的 Jev 判断模型逐块判定是否回答问题，返回命中的原文块并附标题路径。README 提供 Claude Code 上的对比基准数据（用时、成本、事实核验数），并说明安装与权限配置。限制：不处理 PDF 等二进制文件的段落选取，不做整页摘要；需要 TypeSafe API key，页面文本与问题会发送至 TypeSafe API。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 页面分块并用 Jev 模型判定哪些块回答问题，逐字引用返回
-- 输出附带标题路径，短页（≤2,000 token）整页直通
-- 通过 skills CLI 安装到 Claude Code、Codex 等代理，或以 CLI/Python API 单独使用
-- 静态 HTML 文本不足时回退 headless Chrome 渲染 JavaScript 页面
+- 分块+Jev 判定模型过滤，返回逐字原文与标题路径
+- 以 skills CLI 安装进 Claude Code、Codex 等多种编码 agent
+- 四种状态输出（filtered/passthrough/no_match/empty）与退出码
+- 可选 Chrome/Chromium 渲染 JavaScript 加载的页面
 
 ## 适用场景
 
-- 让编码代理在长文档页中查找特定事实并引用原文
-- 减少代理读取网页时的上下文 token 消耗
-- 替代代理默认的 WebFetch 阅读方式（可配置禁用 WebFetch）
+- 在长文档页上让 agent 查找具体事实
+- 减少 agent 读取网页的上下文消耗
+- 替代整页抓取，直接获得可引用的原文段落
 
 ## 场景标签
 
-`网页抓取` `语义搜索` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **A web-page reader for coding agents such as Claude Code and Codex: it returns the parts of a page relevant to the 
 > L24: jevfetch splits the page into blocks and asks TypeSafe's judgment model Jev whether each block answers the question
+> L72: The jevfetch skill installs into Claude Code, Codex, and many other coding agents with the skills CLI. These steps 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a41bba60d3b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `09098a260f8d` · [字段定义](../../DATASET.md)*

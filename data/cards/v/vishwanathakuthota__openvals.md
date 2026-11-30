@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
 
-**企业级 LLM 评测与信任度量平台：多模型基准与幻觉检测**
+**面向企业的 LLM 评测与信任基准框架**
 
-面向企业的 AI 评测与信任平台，以 pip 安装的 Python CLI 提供：多维度评测（准确率、语义相似度、可靠性、一致性、延迟等）、事实性引擎（语义对齐、数值一致性、矛盾检测）、幻觉概率指数（HPI）、数据集校验 CLI（模式/质量/重复/缺失检测与数据集健康分），并综合为部署导向的 Decision Reliability Score（DRS）。支持 Ollama、vLLM 等私有化部署模型的并行多模型对比，内置金融、医疗、网络安全等基准数据集。许可证为 Dr.Pinnacle Community Edition License（DPCL-CE），云端版标注 coming soon。
+OpenVals 是一个以 Python 包（pip install openvals）安装、CLI 驱动的 LLM 评测与基准框架，面向需要在生产部署前验证 AI 系统的企业。除准确率与延迟外，提供多维评测引擎（可靠性、一致性、安全、事实性）、Decision Reliability Score（DRS）部署信任指标、Factuality Engine、Hallucination Probability Index（HPI），以及含 schema/重复/缺失字段校验与 Dataset Health Score 的数据集验证 CLI，支持并行执行与多模型对比报告。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多维度评测引擎与 Decision Reliability Score（DRS）部署信任分
-- 事实性引擎与幻觉概率指数（HPI，四级风险）
-- 数据集校验 CLI 与 Dataset Health Score
-- 并行多模型基准执行（--parallel --max-workers）
+- 多维评测引擎与部署导向的 Decision Reliability Score（DRS）
+- Hallucination Probability Index（HPI）幻觉概率分级输出
+- 数据集验证 CLI：schema/质量/重复/缺失校验与 DHS 评分
+- 支持并行模型执行与标准化排名报告
 
 ## 适用场景
 
-- 在部署前对比 GPT、Claude、Llama、Mistral 及私有模型
-- 验证 Ollama/vLLM 自托管企业 AI 的可信度
-- 评测前先校验基准数据集的质量
-- 生成面向管理层的 AI 信任与就绪报告
+- 部署前对比多个 LLM 在金融/医疗/法律等领域的表现
+- 采购决策前对厂商 AI 方案做基准测试
+- 评估企业私有化部署模型（如 Ollama/vLLM）的可靠性
+- 上线前检测模型幻觉风险与事实性问题
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L7: OpenVals is an enterprise-grade AI evaluation and trust platform designed to help organizations measure, compare, va
-> L23: OpenVals is an AI Trust Intelligence Platform that helps enterprises evaluate, validate, benchmark, and govern AI s
+> L169: pip install openvals
+> L260: Supported:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `16649b33d252` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `caf008c9f195` · [字段定义](../../DATASET.md)*

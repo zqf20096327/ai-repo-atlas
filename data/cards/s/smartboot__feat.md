@@ -2,9 +2,9 @@
 
 ⭐ 68 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
-**Java Web 开发框架：注解式构建 Web 服务**
+**面向 Java Web 开发者的服务开发框架，含 AI 模块**
 
-一个 Java Web 服务开发框架，自述风格介于 Vert.x 与 Spring Boot 之间。包含 Feat Core（基于 smart-socket 的 AIO 网络通信）、Feat Cloud（注解式 Controller、集成 mybatis 与 YAML 配置）和 Feat AI 模块。通过 Maven 依赖引入，提供 Hello World 示例、官方文档、示例项目与性能测试报告；为 AI 编码代理提供 Claude Code / Codex / Cursor 的规则文件及 llms.txt 机器可读文档入口。采用 Apache License 2.0，另提供企业许可方案。
+Feat 是一个 Java Web 服务开发框架，定位类似 Vert.x 与 Spring Boot，核心模块基于 smart-socket（Java AIO 网络通信）与 fastjson2 构建，支持注解式 Controller 与响应式/异步风格的服务开发。框架分为 Feat Core、Feat Cloud、Feat AI 三个模块，Feat Cloud 额外依赖 mybatis 与 snakeyaml。README 提供基于 Maven 依赖的快速上手示例，给出与 Spring Boot、Vert.x 的启动时间、内存、吞吐、延迟对比表，并为 AI 编码代理提供 Claude Code/Codex/Cursor 规则文件与 llms.txt 机器可读文档入口。许可上，Core 与 AI 采用 Apache 2.0，Cloud 采用赞助授权模式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供 Feat Core / Feat Cloud / Feat AI 三个模块
-- 注解式 Controller 快速构建 Web 应用（Maven 引入）
-- 为 Claude Code / Codex / Cursor 提供 AI 编码代理规则文件
-- 提供 llms.txt 机器可读文档入口
+- 基于 smart-socket（Java AIO）的异步 Web 服务框架，分 Core/Cloud/AI 三模块
+- 提供 Claude Code / Codex / Cursor 规则文件与 llms.txt 机器可读文档入口
+- 注解式 Controller 快速上手（Feat Cloud + Maven 依赖）
+- README 附与 Spring Boot、Vert.x 的性能指标对比表
 
 ## 适用场景
 
 - 用注解方式快速搭建 Java Web 服务
-- 替代传统 Java 框架开发低延迟后端服务
-- 让 AI 编码代理按 Feat 规则生成代码
+- 在异步/响应式风格下开发后端接口
+- 为 AI 编码代理配置项目规则以生成符合框架约定的代码
 
 ## 场景标签
 
- · 领域:软件开发框架
+ · 领域:软件开发框架/Java Web
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a4f575e8e0d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e56449b1e7a1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # baiibayu/srouter
 
-⭐ 64 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/baiibayu/srouter) · [官网](https://github.com/baiibayu/srouter) · 个人维护 · 中文 README
+⭐ 64 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/baiibayu/srouter) · [官网](https://github.com/baiibayu/srouter) · 个人维护
 
-**自托管 AI 网关：统一 OpenAI 兼容端点聚合 60+ 提供商**
+**自托管 AI 网关：60+ 提供商、1200+ 模型统一一个 OpenAI 兼容端点**
 
-面向使用 AI 编程工具的开发者的自托管 LLM 路由与网关：将约 60 个提供商、约 1,200+ 模型端点聚合到单一 OpenAI 兼容端点，支持 Anthropic Messages、Gemini、Ollama 仿真等原生协议。机制包括三级自动回退（订阅→预算→免密钥免费层）、提示压缩、每日两次自动同步签名模型目录、本地 AES-256-GCM 加密存储密钥。提供 npm/npx、Docker Compose、桌面安装包与源码四种运行方式，并为 25+ 编程工具提供自动配置生成命令。
+本地运行的 LLM 路由/网关，把 Claude Code、Cursor、Codex 等 AI 编码工具接入单一 OpenAI 兼容端点。核心机制：三层自动回退（订阅→预算→免费无密钥）、429/5xx 触发的 fallback 链重试、prompt 压缩节省 token、模型目录每日两次经 Ed25519 签名 feed 自动同步到本地 SQLite，API 密钥以 AES-256-GCM 本地加密存储。支持 Anthropic Messages、Gemini、Ollama 原生协议模拟，提供 60 语言 Web 仪表盘，可通过 npm/Docker/桌面安装包/源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 OpenAI 兼容端点聚合 ~60 提供商与 ~1,200+ 模型
-- 三级自动回退链：订阅 → 预算 → 100% 免密钥免费层
-- 提示压缩（结构感知过滤工具输出）
-- Ed25519 签名模型目录每日两次自动同步，密钥本地加密存储
+- 单一 /v1 OpenAI 兼容端点，聚合 ~60 提供商与 ~1,200+ 模型
+- 3 层自动回退与 429/5xx 触发的 fallback 链即时重试
+- prompt 压缩过滤工具输出，声明通常节省 20-40% token
+- 为 20+ 编码工具提供 setup-* 自动配置生成器
 
 ## 适用场景
 
-- 编程 agent 撞到限流时自动切换到备用模型继续工作
-- 把 Claude Code、Cursor 等多个工具接到同一个本地端点统一管理
-- 聚合各家免费额度与本地 Ollama 模型供日常编码使用
+- 将多个 AI 编码工具统一接入一个本地端点管理配额
+- 在免费/低配额提供商之间自动轮换避免 429 中断
+- 自托管场景下避免把 API 密钥交给云代理
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Never hit rate limits again. Save tokens with prompt compression + auto-fallback to ~60 free AI providers and ~1,2
-> L7: **Connect all AI coding tools (Claude Code, Cursor, Windsurf, Cline, Codex, Copilot, Aider, OpenCode...) behind a si
 > L55: |**SDK & API Fragmentation:** Juggling 50+ incompatible SDKs, auth formats, and endpoint URLs.|**One Universal `/v1
+> L207: SRouter aggregates **~60 providers** and **~1,200+ endpoints** behind one `/v1` endpoint.
+> L265: Connect local models from **Ollama**, **LM Studio**, **vLLM**, or **llama.cpp** directly via the Keys page in the 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `e1b8ca5b397f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ebbe4be2ddfe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
 
-**面向 AI agent 的浏览器自动化库：快照+ref 定位元素**
+**面向 agent 开发者的浏览器自动化库：快照加编号引用定位网页元素**
 
-源自 OpenClaw 的 TypeScript/Node 库，内嵌到用户自有的 agent 循环中：调用 snapshot() 生成带编号 ref 的可读文本树，模型返回 ref ID 后由库经 Playwright locator 解析并执行点击、填写等操作，定位为确定性映射，库内不调用 LLM、不做决策。支持启动独立浏览器或 connect() 到远程调试浏览器，提供反检测、反爬挑战检测、隔离 profile 等能力。需系统已装 Chromium 系浏览器，可运行于服务器、CI 或容器。
+TypeScript/Node 库，源自 OpenClaw，基于 Playwright 构建，可嵌入任意 agent 循环。核心机制为 snapshot() 生成带编号引用的 AI 可读文本树，模型读文本返回引用 ID，库经 Playwright 定位器解析为唯一元素并执行动作。库内不做任何 LLM 调用、不含 agent 循环，推理由调用方代码持有。引用跨快照保持稳定，元素消失时抛出 StaleRefError 即刻失败。支持反检测启动选项、Cloudflare/CAPTCHA 拦截页检测、按运行隔离的 profile；npm 安装，需系统装有 Chromium 系浏览器。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- snapshot() 生成带编号 ref 的 AI 可读文本树，ref 经 Playwright locator 确定性解析
-- 库内不调用 LLM、不决策，agent 循环由调用方持有
-- 反检测启动参数与 stealth 注入；Cloudflare/CAPTCHA 挑战检测与等待
-- 隔离 profile、私有网络地址默认阻断、StaleRefError 即时失败
+- snapshot() 输出带编号 ref 的 AI 可读文本树，经 Playwright 定位器确定性解析元素
+- 库内无 LLM 调用、无 agent 循环，文本快照替代截图以减少 token 消耗
+- ref 跨快照稳定且不复用，元素消失时立即抛 StaleRefError（含 removed/expired 等原因）
+- 检测 Cloudflare 与 hCaptcha/reCAPTCHA/Turnstile 拦截页，提供 stealth 反检测启动选项
 
 ## 适用场景
 
-- 让自有 agent 循环驱动浏览器完成网页操作
-- 在 CI 或容器中以 headless 方式跑浏览器自动化
-- 检测页面是否处于 Cloudflare/CAPTCHA 挑战页并作出反应
-- 在编码 agent（Claude Code 等）中以技能/插件形式控制浏览器
+- 在自有的 agent 循环中调用浏览器操作原语，由你的代码决定每次动作
+- 让 Claude Code/Codex/Cursor 等编码 agent 通过 skill 或插件驱动浏览器完成网页任务
+- 在服务器、CI 或容器中无头运行浏览器自动化，配合挑战检测与隔离 profile
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L11: The AI-native browser automation library — born from OpenClaw, built on Playwright, embeddable in any TS/Node agent
 > L41: browserclaw never calls an LLM or decides anything; you do. The whole integration is snapshot in, ref out, act — he
-> L50: Swap Anthropic for any model — the snapshot is plain text in, a ref is plain text out. **Layered, not bundled:** th
+> L67: |browserclaw|JS/TS library; caller owns the loop|Snapshot refs → Playwright locators; no model calls inside the lib
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c131a7781f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ec30afa0bcdb` · [字段定义](../../DATASET.md)*

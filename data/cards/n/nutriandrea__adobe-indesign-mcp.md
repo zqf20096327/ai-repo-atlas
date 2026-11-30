@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nutriandrea/adobe-indesign-mcp) · [官网](https://github.com/nutriandrea/adobe-indesign-mcp) · 个人维护
 
-**让 AI agent 通过自然语言驱动 Adobe InDesign 排版的 MCP 服务器**
+**让 AI agent 通过 MCP 控制 Adobe InDesign 排版文档**
 
-面向使用 MCP 协议 AI agent 的 Node.js 服务器，提供 197 个工具、34 个处理器，覆盖 InDesign 文本排版、图形、表格、样式、导出、XML/数据合并等 DOM 能力；架构上经 STDIO 与 agent 通信，再通过 WebSocket（端口 8120）连接本机 InDesign——macOS 可走 UXP 插件或 JXA 代理桥，Windows 用进程内 COM 桥。另附 10 个自动加载的 AI 技能（如 Word 导入、导出校验、模板管理）。需本机安装 Adobe InDesign。
+Node.js 编写的 MCP 服务器，将 InDesign 操作封装为 199 个工具、35 个 handler，覆盖文本排版、图形、表格、样式、主页、导出、查找替换、XML 与数据合并等 DOM 能力，另附 10 个触发关键词自动加载的 AI 技能。连接方式分两段：服务器走 stdio，到 InDesign 的最后一跳按平台选择 UXP 插件、macOS JXA 代理或 Windows 进程内 COM。服务端经 npm 发布，一行 npx 启动；InDesign 仍在本机运行，请求不离开本机。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 197 个工具、34 个处理器，覆盖文本、表格、样式、导出、XML/数据合并等 InDesign DOM 能力
-- macOS 双路径：UXP 插件面板或无插件的 JXA 代理桥；Windows 通过进程内 COM 桥
-- 内置 10 个触发词自动加载的 AI 技能（Word 导入、图像优化、样式提取等）
-- 提供 mcp://tools/inventory 等 MCP 资源供 agent 自发现，工具数由 CI 测试钉住
+- 199 个工具、35 个 handler，工具数由 CI 测试钉死防漂移
+- macOS UXP 插件/JXA 代理与 Windows COM 两种桥接路径
+- 提供 mcp://tools/inventory 等资源供 agent 自发现工具
+- 附带审美偏好建档、导出校验循环、Word 导入等 10 个技能
 
 ## 适用场景
 
-- 用自然语言让 AI agent 创建和排版 InDesign 文档
-- 从 CSV/Word 批量生成目录、书籍或模板变体并导出 PDF
-- 出版生产中检查缺失字体、断链并执行印前预检
+- 从 CSV 批量生成上百页产品目录并导出 PDF
+- 导入 Word 文稿并按样式映射排版出版
+- 批量检查缺失字体与失效链接后导出 PDF/X
+- 从模板与表格数据生成多版本设计稿
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L119: │  Any AI Agent       │ ◄────────────────► │  indesign-nutria-mcp │ ◄───────────────► │  Adobe InDesign   │
-> L126: The MCP protocol always speaks stdio. Only the last hop differs, and you pick
-> L254: Both hosts start the same published package — nothing to clone, nothing to
+> L28: Automating Adobe InDesign has traditionally required ExtendScript, CEP panels, or UXP scripting. This project expos
+> L118: │  Any AI Agent       │ ◄────────────────► │  indesign-nutria-mcp │ ◄───────────────► │  Adobe InDesign   │
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b37ac65f59e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `70abcbe1a958` · [字段定义](../../DATASET.md)*

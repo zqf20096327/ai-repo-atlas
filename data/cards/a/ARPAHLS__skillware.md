@@ -2,9 +2,9 @@
 
 ⭐ 195 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ARPAHLS/skillware) · [官网](http://skillware.site) · 组织维护
 
-**为 AI agent 安装模块化技能的 Python 框架与注册表**
+**为 AI agent 提供模块化技能打包与注册的 Python 框架**
 
-Skillware 将 agent 能力打包为自包含 Skill（代码、契约、宿主指令、离线测试），加载后适配到 Gemini/Claude/OpenAI/Ollama 等 OpenAI 兼容宿主的工具格式，应用自身运行 agent 循环。通过 SkillContext 的渐进式披露在运行时按需挂载技能说明，并内置凭据隔离、AST 审计等安全机制。以 Python 库形式发布到 PyPI，附 CLI、文档与各分类技能的 pip extras。
+Skillware 是一个开源框架与技能注册库，将 agent 能力封装为自包含的 Skill 包（契约、可执行 Python 效果、指令、离线测试与工具 schema），并通过加载器适配到不同宿主（Gemini、Claude、OpenAI、Ollama 及 OpenAI 兼容端点）。运行时采用渐进式披露（SkillContext 挂载一行式简介、分发时解锁完整 playbook）以减少 token 用量；安全机制包括隔离凭证提供者、AST 审计禁止运行时代码合成。面向企业工作流与 agent 开发者，要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Skillware 将 agent 能力打包为自包含 Skill（代码、契约、宿主指
 
 ## 能力要点
 
-- Skill 含契约/Effect 代码/指令/保障测试/接口五部分，版本化软件模块形式
-- 适配 Gemini、Claude、OpenAI、Ollama 及 OpenAI 兼容宿主
-- JIT 渐进式披露按需挂载技能说明以减少提示词冗余
-- CLI 提供 list/paths/config/doctor 等命令，技能按分类以 pip extras 安装
+- Skill 包含契约/效果/指令/保证/接口五部分，随附 card.json 元数据
+- 加载器将技能适配到 Gemini、Claude、OpenAI、Ollama 等宿主的工具格式
+- SkillContext 渐进式披露，按需解锁完整 playbook
+- 每个技能有独立 pip extra，SkillLoader 校验 manifest 并提示缺失依赖
 
 ## 适用场景
 
-- 为自建 agent 应用接入可复用的领域技能包
-- 在多个模型宿主间复用同一套工具能力定义
-- 需要确定性、可审计工具执行的企业工作流
+- 为 agent 应用安装经过测试的领域技能而非临时生成工具代码
+- 在多宿主（Gemini/Claude/Ollama）间复用同一套技能包
+- 需要确定性执行路径的金融合规、遥测归一化等工作流
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Skillware 将 agent 能力打包为自包含 Skill（代码、契约、宿主指
 
 > L24: **Skillware** is an open-source framework and registry for modular, actionable Agent capabilities. It installs know
 > L30: Every new agent stack tends to reinvent tool schemas, system prompts, and safety rules. **Skillware** packages each
-> L50:     Registry[Registry] -->|Load| Loader[Loader]
+> L54: Install the registry once. Skillware loads a bundle, adapts it to your host's tool format, and your app runs the ag
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ba1fbff60b2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `939327ea553d` · [字段定义](../../DATASET.md)*

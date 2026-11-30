@@ -2,9 +2,9 @@
 
 ⭐ 52 · C# · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
 
-**Visual Studio 扩展：右键调用 AI 完成生成、重构、注释与单元测试**
+**给 VS2022 开发者的右键 AI 编码助手扩展**
 
-面向 Visual Studio 2022/2026 的 VSIX 扩展，通过编辑器右键菜单提供 8 个 AI 命令：Code It 生成实现、加注释、生成 XML 摘要、重构、解释、安全检查、生成单元测试（支持 xUnit/NUnit/MSTest 定制）与新对话。支持 OpenAI、Azure AI、Anthropic Claude 与 Ollama（本地或云端）四个内置 provider，也可指向任意 OpenAI 兼容端点；回复先在 Chat 窗口预览，经 diff 确认后才写回文件。从 Marketplace 安装或源码构建 VSIX。
+Visual Studio 2022/2026 的 VSIX 扩展，通过右键上下文菜单在 IDE 内提供代码生成、重构、注释与 XML 文档、单元测试生成、解释、安全审查与性能分析命令。支持 OpenAI、Azure AI、Anthropic 与 Ollama（本地或云）四种提供商，可在选项页切换；自研的有界源码收集器为 C# 项目收集依赖与调用方上下文，配合预算上限（声明数、字符数、时限）。响应先在 Chat 窗口展示，编辑操作经 diff 预览后由用户手动应用。要求 VS 2022 17.10+ 与 Roslyn 4.10+ 工作区。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 右键菜单 8 个 AI 命令：生成代码/注释/摘要/重构/解释/安全检查/单元测试/新对话
-- 内置 OpenAI、Azure AI、Anthropic、Ollama 四个 provider，可切换
-- 支持任意 OpenAI 兼容自托管端点
-- 单元测试生成可配置测试框架、命名规则与 mock 偏好
+- 右键触发代码生成/重构/注释/测试/安全/性能 8 类命令
+- 支持 OpenAI、Azure AI、Anthropic、Ollama（本地或云）四种提供商
+- C# 项目内有界源码收集：依赖与调用方上下文带预算上限
+- 响应经 Chat 预览与 diff，由用户确认后才应用
 
 ## 适用场景
 
-- 在 Visual Studio 内右键为方法生成单元测试或 XML 文档注释
-- 让 AI 重构选中代码并经 diff 预览后应用
-- 用本地 Ollama 模型在 IDE 内做代码解释与安全检查
+- 在 Visual Studio 里右键为选中代码补全实现或生成单元测试
+- 对选中的 C# 代码做安全与性能的 AI 辅助静态审查
+- 通过本地 Ollama 在内网环境使用 AI 编码命令
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6962f43df799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6e47a3d6e4af` · [字段定义](../../DATASET.md)*

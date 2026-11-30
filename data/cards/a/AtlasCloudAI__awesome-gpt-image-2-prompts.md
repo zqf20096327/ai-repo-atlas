@@ -1,10 +1,10 @@
 # AtlasCloudAI/awesome-gpt-image-2-prompts
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护 · 中文 README
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护
 
-**面向 OpenAI GPT Image 2 的创意提示词策展清单（1,145 条）**
+**为 GPT Image 2 用户提供 1145 条社区文生图提示词合集**
 
-由 AtlasCloudAI 维护的 GPT Image 2 提示词集合：收录 1,145 条社区提示词（含 6 条精选），部分附实际生成预览图，按用途（头像/电商主图/游戏素材等）、风格（摄影/动漫/像素等）与主题组织。条目标注来源作者、发布日期与语言，部分提示词采用 Raycast Snippets 语法的动态参数，可在 Raycast 中替换参数快速迭代。同时提供 Atlas Cloud 网页画廊、Web/Skill/CLI 三种生成入口（依赖第三方模型托管服务），并列举其支持的模型矩阵。提示词声明为社区收集、仅供教育用途，采用 CC BY 4.0 许可。
+面向 OpenAI GPT Image 2 图像模型的提示词清单，收录 1145 条社区提示词，按用途（头像、社交媒体、信息图、电商主图等）、风格（摄影、动漫、水彩等 16 类）与题材三维度分类，部分条目附生成预览图与作者来源。部分提示词支持 Raycast Snippets 动态参数语法。README 提供 Atlas Cloud 网页画廊浏览入口、Claude Code/Codex/Gemini CLI 技能安装方式与 CLI 工具，可在 Atlas Cloud 平台运行提示词；内容声明仅用于教育目的。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 收录 1,145 条 GPT Image 2 提示词，附来源作者与语言标注
-- 按用途/风格/主题三维分类浏览
-- 部分提示词支持 Raycast Snippets 动态参数
-- 精选条目附生成效果预览图与原文出处
+- 收录 1145 条社区提示词，附生成图预览与作者来源
+- 按用途/风格/题材三个维度分类浏览
+- 支持 Raycast Snippets 动态参数语法的提示词标注
+- 提供网页画廊、Claude Code 技能与 CLI 三种使用路径
 
 ## 适用场景
 
-- 找现成提示词生成社交媒体图、贴纸包、海报等
-- 参考精选提示词的结构化 JSON 写法学习提示词工程
-- 在 Raycast 中用动态参数快速复用和改写提示词
+- 查找特定风格或用途的 GPT Image 2 提示词
+- 为社交帖、贴纸、海报等场景获取图像生成提示
+- 通过画廊页一键生成预览图像效果
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`图像生成` `精选清单` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: > 🎨 A curated collection of creative prompts for OpenAI's GPT Image 2 — with **real previews generated via Atlas Clo
 > L126: |📝 Total Prompts|**1145**|
+> L46: ### 🏷️ Browse by Category
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `361a3c755e35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5bc788391b2d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # h9-tec/arabic-ai-atlas
 
-⭐ 52 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
 
-**阿拉伯语 AI 生态地图与清单，可装成 agent 技能**
+**阿拉伯语 AI 生态目录：地图+清单+可安装的 agent 技能**
 
-覆盖阿拉伯语 LLM、ASR、TTS、OCR、嵌入、数据集、基准等条目的策展图谱：以交互地图、按国家/类型的 README 表格和可下载的 dist/atlas.json、llms.txt 三种形式发布。数据源为手工维护的 YAML，CI 校验 PR，夜间任务拉取 Hugging Face 下载数并重建地图。仓库本身打包为 Claude Code 插件（5 个技能 + 一个离线读取图谱的 MCP 服务器），提供 recommend、lineage 等 MCP 工具；也可作为通用 MCP server 接入任意客户端，需 uv 在 PATH。
+以 YAML 数据为唯一人工编辑源，收录阿拉伯语 AI 生态条目并按国家（18 国/国际）与类型（LLM、ASR、TTS、OCR、嵌入、数据集、工具、基准、论文、组织）组织；CI 校验每个 PR，夜间任务拉取 Hugging Face 下载数并重生成地图、README 与 dist 产物。仓库本身打包为 Claude Code 插件：5 个技能加一个离线读取目录的 MCP 服务器，供 agent 通过 recommend/lineage 等工具查询；也支持任意 MCP 客户端配置接入。需 uv 在 PATH 上。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按国家/类型组织的阿拉伯语 AI 条目清单（LLM/ASR/TTS/OCR/嵌入/数据集等）
-- 夜间任务拉取 Hugging Face 下载量并自动重建地图与 README
-- 以 Claude Code 插件形式提供 5 个技能 + 离线 MCP 服务器（recommend/lineage 工具）
-- 数据以 YAML 为唯一手工源，CI 按 schema 校验
+- 按国家×类型组织的阿拉伯语 AI 条目目录（LLM 393、ASR 174、TTS 85、OCR 51、嵌入 66、数据集 1163 等）
+- 打包为 Claude Code 插件：5 个技能 + 离线读取目录的 MCP 服务器（recommend/lineage 工具）
+- 夜间任务自动拉取 HF 下载数并重生成地图与 dist/atlas.json、llms.txt
+- YAML + schema.json 的 CI 校验贡献流程，含 wanted.yaml 缺口清单
 
 ## 适用场景
 
-- 查找特定阿拉伯国家或方言的开源 ASR/TTS/LLM 模型
-- 让 Claude 等 agent 通过 MCP 工具离线查询并推荐阿拉伯语 AI 模型
-- 了解阿拉伯语 AI 生态各类型条目的分布与下载热度
+- 向 Claude 提问'哪些开源阿拉伯语 TTS 能在手机上运行'并得到目录依据的回答
+- 检索某国/某方言/某许可证下的阿拉伯语模型、数据集与工具
+- 以 MCP 客户端离线接入该目录做推荐查询
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: Map of the Arabic AI ecosystem: entries per Arab country, with one bubble per entry type sized by downloads
 > L7: **The Arabic AI ecosystem as a map, a list, and a skill your agent can install.**
 > L40: - The repo is itself a Claude Code plugin: 5 skills + an MCP server that reads the atlas offline.
+> L44: |Country|Entries|LLM|ASR|TTS|OCR|Embedding|Datasets|Tools|Benchmarks|Papers|Orgs|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b1ee0ada1fc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cb9edcbc031e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 103 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/runkora/kora) · [官网](https://runkora.io) · 组织维护
 
-**在自有 Kubernetes 集群上运行与治理 agent 工厂的控制平面**
+**在自有 Kubernetes 集群上运行和治理 agent 工厂的控制面**
 
-kora 是一个开源控制平面，用于在生产环境的 Kubernetes 集群上运行 agent 工厂。它不实现 agent 框架或模型路由，而是托管用户已有的 agent 运行环境（如 Claude Code、Codex、OpenCode）并对其行为进行治理：为每个 agent 提供身份、策略、凭证注入、触发器、沙箱和预算。agent 在独立沙箱中的持久化运行内工作，可由 webhook、队列、定时、API 或人工触发；出站调用被拦截并注入按需的限定范围凭证。附带 Autofix、SRE、Feature 三类工厂示例，本地可用 make up 在 k3d 集群安装体验。
+kora 是一个开源控制面，用于在生产环境的 Kubernetes 集群上运行 agent 工厂。针对笔记本上 agent 以开发者凭据运行且缺乏审计记录的问题，kora 为每个 agent 提供身份、策略、凭据、触发器、沙箱与预算：agent 在各自沙箱中持久运行，行为逐条经策略评估，出站调用由 kora 拦截并注入限时限定范围的凭据。它运行用户已有的 agent harness（如 Claude Code），自身不构成 agent 框架或模型路由器。本地可用 k3d 集群快速试用。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ kora 是一个开源控制平面，用于在生产环境的 Kubernetes 集群上
 
 ## 能力要点
 
-- 为每个 agent 提供独立身份与权限边界，委托型 agent 不超出启动者的权限
-- 拦截出站调用并注入按需凭证，agent 本身不接触凭证
-- 所有人与 agent 的动作先经策略评估再执行
-- 提供 Autofix、SRE、Feature 等 agent 工厂示例编排
+- 每个 agent 独立身份，委托模式不超过发起者的权限
+- 出站调用拦截并注入 just-in-time 凭据，agent 不直接持有凭据
+- 支持 webhook、队列、定时、API 与人工触发，带人工审批门
+- 提供 agent 数量、运行状态、token 用量与按 agent 花费的 console
 
 ## 适用场景
 
-- 在自有集群上规模化运行工程 agent 并保留审计记录
-- 让 Autofix/SRE/Feature 等多角色 agent 组成流水线协作
-- 统一管理多个 agent 的凭证、预算与沙箱环境
+- 在自有集群上规模化运行多个自治编码 agent
+- Autofix：查找 bug 并以 PR 形式修复
+- SRE：分诊告警、提议修复、清理集群成本
+- Feature：将需求转为规格并拆分任务逐个实现
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `142b3a3d45c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b35e1e9dd874` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 7,937 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Osmantic/ODS) · [官网](https://discord.gg/qGVygYada3) · 组织维护
 
-**一键把 PC/Mac/Linux 变成私有 AI 服务器的本地部署栈**
+**把 PC/Mac/Linux 变成私有 AI 服务器的一键部署栈**
 
-面向想在自有硬件上运行私有 AI 的家庭/实验室/工作站用户，ODS 是一个本地 AI 服务器部署系统：通过一条命令的 Linux/macOS 安装脚本或 Windows PowerShell 引导（WSL2/Docker Desktop），自动安装并串联本地推理（Ollama/llama.cpp 类服务）、Open WebUI 聊天界面、控制面板、语音、agents、n8n 工作流、RAG 检索、ComfyUI 图像生成及隐私与运维工具，全程无云、无遥测；云/混合 API 模式（OpenAI/Anthropic/Together）为可选项。当前处于 V3 pre-release 阶段，安装的是未签名的 main 分支，平台支持覆盖 Linux/Windows/macOS Apple Silicon，AMD Strix Halo 与 Intel Arc 各有专门路径或实验层级。
+ODS 通过安装脚本把本地 AI 运行所需的多个服务组合装好：本地模型推理、Open WebUI 聊天界面、控制仪表盘、语音/agent/工作流（n8n）、RAG 与搜索、图像生成（ComfyUI）及隐私运维工具。默认本地推理、不收集遥测，云端/混合 API 模式可选。Linux/macOS 用 curl 脚本安装（需 Docker），Windows 走 PowerShell 引导的 Ubuntu/WSL2 流程，磁盘需求 40 GB。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条命令安装并串联本地推理、聊天 UI、面板、语音、工作流、RAG 与图像生成全栈
-- 默认纯本地运行、无遥测，云/混合 API 模式可选
-- Windows PowerShell 引导式 WSL2+Docker 安装，按硬件自动选模型
-- 支持 NVIDIA、AMD（Strix Halo/Vulkan llama-server）与 macOS Metal
+- 一键安装器组合 Ollama/llama.cpp、Open WebUI、n8n、ComfyUI 等服务
+- 控制仪表盘管理模型、服务、GPU 状态与扩展
+- 支持本地推理与可选云端 API 模式（--cloud）
+- 数据与推理留在本机，不收集遥测
 
 ## 适用场景
 
-- 在家里的工作站上搭建不联网的私有 AI 服务器
-- 不想手工组装 Ollama/Open WebUI/n8n/ComfyUI 等十几个服务
-- 需要带 RAG、语音和 agent 工作流的完整本地 AI 环境企业内部使用
+- 在家用/实验室/工作站搭建私有 AI 服务器
+- 不联网使用本地模型聊天、语音和工作流自动化
+- 本地文档 RAG 检索与本地图像生成
+- 统一管理本地 AI 服务的端口、密钥与可观测性
 
 ## 场景标签
 
-`推理引擎` `RAG` `图像生成` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `RAG` `图像生成` `语音合成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L23: ODS installs and wires together everything you need to run AI locally, so you do not have to assemble Ollama, Open 
-> L137: |**What is it?**|A local AI server stack for your own hardware, with a one-command Linux/macOS installer and a Pow
-> L139: |**What do I get?**|Local inference, Open WebUI chat, a control dashboard, voice, agents, workflows, RAG, search, 
+> L21: ODS installs and wires together everything you need to run AI locally, so you do not have to assemble Ollama, Open 
+> L135: |**What is it?**|A local AI server stack for your own hardware, with a one-command Linux/macOS installer and a Pow
+> L143: |**Ollama / llama.cpp**|The surrounding server stack: chat, dashboard, voice, RAG, workflows, agents, privacy, and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `2ffa891ef291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f8c4a8e32874` · [字段定义](../../DATASET.md)*

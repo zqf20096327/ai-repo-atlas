@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/M507/AI-SOC-Agent) · 个人维护
 
-**面向 SOC 团队的 AI 安全调查与事件响应平台（MCP server）**
+**面向 SOC 团队的安全调查 AI 平台，经 MCP 暴露工具**
 
-Blackhat 2025 议题配套项目 SamiGPT：以 MCP server 形式将安全调查与响应能力（告警分诊、案件管理、SIEM 检索、EDR 隔离、CTI 富化、NetBox 资产查询）暴露为工具，供 AI agent、LLM 工具与自动化工作流调用；集成 TheHive/IRIS、Elastic、OpenCTI 等平台，采用厂商中立通用接口。内置 SOC1/SOC2 分层 agent 角色与 runbook，提供 Web 控制台、配置向导、审计视图与报告视图。安装支持 Docker Compose（onboarding 栈）与 systemd 生产服务两种方式，官方推荐经 Open WebUI 接入任意 LLM 提供方。项目自述处于活跃开发中，接口与文档可能变更。
+SamiGPT 是一个安全调查与事件响应平台，作为 MCP 服务器将案件管理、SIEM 检索、EDR 响应、威胁情报富化、NetBox 资产查询等能力封装为工具，供 AI agent 与 LLM 工具调用。内置按 SOC 分层（SOC1 分诊、SOC2 深度调查）组织的 agent 档案与 runbook 工作流，并对接 TheHive/IRIS、Elastic、OpenCTI 等平台。提供 Docker Compose 引导式部署与 systemd 生产服务两种运行方式；官方使用路径为接入 Open WebUI，LLM 提供方可自行配置。项目自述处于活跃开发期。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Blackhat 2025 议题配套项目 SamiGPT：以 MCP server 形式将安全调查�
 
 ## 能力要点
 
-- MCP server 将安全调查/响应工具暴露给 AI agent 与 LLM 工具调用
-- 集成 TheHive/IRIS、Elastic SIEM、EDR、OpenCTI、NetBox，厂商中立通用接口
-- SOC1（分诊）/SOC2（深入调查）分层 agent 角色与 runbook
-- Docker Compose 引导栈与 systemd 生产服务双安装路径，浏览器配置向导
+- MCP 服务器形式暴露安全调查/响应工具（health/tools/JSON-RPC 端点）
+- SOC1 分诊与 SOC2 调查的分层 agent 档案与结构化工作流
+- 厂商中立 API 层：可替换对接案件管理、SIEM、EDR、威胁情报、DCIM/IPAM
+- Detection as Code：在控制台起草并同步 Elastic/Kibana 检测规则
 
 ## 适用场景
 
-- 安全运营团队自动化告警分诊与误报识别
-- SOC2 深度调查中跨 SIEM/EDR/CTI 的关联分析
-- 通过 Open WebUI 等客户端驱动安全事件响应工作流
-- 将安全工具接入 AI agent 生态作为 MCP 工具集
+- 对安全告警做自动分诊、富化并判定误报
+- SOC2 分析师开展关联调查与案件分析
+- 将自家 LLM 工具通过 MCP 接入安全运营流程
+- 从控制台起草、评审并下发检测规则
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ Blackhat 2025 议题配套项目 SamiGPT：以 MCP server 形式将安全调查�
 
 ## 证据(README 行号)
 
-> L3: **SamiGPT** is an AI-powered security investigation and incident response platform that provides security operations
-> L162: The **official, supported way** to use SamiGPT's tools is to connect them to
+> L97: SamiGPT acts as an MCP server that exposes security investigation and response capabilities as tools that can be us
+> L105: The platform enables automated triage, investigation, correlation, and response workflows through intelligent agen
+> L164: The **official, supported way** to use SamiGPT's tools is to connect them to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ec8f29860f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `8e70a6388e5f` · [字段定义](../../DATASET.md)*

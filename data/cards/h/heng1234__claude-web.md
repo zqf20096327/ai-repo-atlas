@@ -2,9 +2,9 @@
 
 ⭐ 96 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heng1234/claude-web) · 个人维护 · 中文 README
 
-**给 Claude Code CLI 提供本地 Web 界面的开发者工作台**
+**为 Claude Code CLI 提供本地 Web 可视化界面的工作台**
 
-CCW Desk（原 Claude Code Web）为 Claude Code CLI 提供本地 Web 界面，前端经 SSE 展示回答流、工具执行、思考状态与文件改动。Code 模式通过 Claude Agent SDK 与常驻 Node bridge 持有原生持久会话，沿用 Session ID、Hooks、MCP 与自动 compact；普通聊天走 `claude` CLI 路径。支持 Git checkpoint 回滚、断线续跑、MCP 连接器一键目录、局域网/公网访问码认证与 Chrome MV3 插件。需 Python 3.9+ 与 Node.js 18+，依赖本机 Claude Code 登录凭据，无容器沙盒。
+CCW Desk（原 Claude Code Web）为 Claude Code 提供本地 Web 界面：Code 模式通过 Claude Agent SDK 常驻 Node bridge 持有原生持久会话，普通聊天沿用本机 `claude` CLI 路径，前端经 SSE 展示回答流、工具执行、思考状态与文件改动 diff。功能覆盖多会话管理、Git checkpoint 回滚、Token 上下文计量与原生 /compact、MCP 连接器目录、扩展（Skills/Agents/Hooks）安装管理、Chrome MV3 插件与手机端访问码/TOTP 认证。数据默认留在本机，需自备 Claude Code 登录凭据。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ CCW Desk（原 Claude Code Web）为 Claude Code CLI 提供本地 Web 界面，�
 
 ## 能力要点
 
-- Code 模式经 Claude Agent SDK 原生持久会话，支持分叉、checkpoint 回退与断线续跑
-- Bash/Read/Write/Edit 等工具执行可视化与文件改动 diff 查看
-- 内置 MCP 连接器目录（GitHub/Notion/Postgres 等）与密钥本机加密保存
-- 手机端访问码/Authenticator 设备认证与 Chrome MV3 Side Panel 插件
+- Code 模式经 Claude Agent SDK 原生会话运行，支持断线续跑与会话分叉
+- Git checkpoint 事务式回滚与文件改动 diff 可视化
+- 内置 MCP 连接器目录，支持 stdio 与 http/sse 传输及密钥本机加密
+- Chrome MV3 Side Panel 插件与局域网/公网认证访问
 
 ## 适用场景
 
-- 在浏览器里管理多个 Claude Code 会话并查看工具执行过程
-- 需要回滚 AI 文件改动时用 Git checkpoint 做事务式恢复
-- 在手机上通过局域网访问本机 Claude Code 会话
-- 为 Claude Code 安装与启停 Skills、Agents、MCP 等扩展
+- 在浏览器中可视化管理 Claude Code 会话与工具执行过程
+- 多设备（手机/插件）远程访问本机 Claude Code 会话
+- 为团队集中管理 Claude Code 的 Skills、MCP 与 Hooks 扩展
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ CCW Desk（原 Claude Code Web）为 Claude Code CLI 提供本地 Web 界面，�
 
 ## 证据(README 行号)
 
-> L8: **Claude Code 的本地可视化工作台。**
 > L10: CCW Desk（原 Claude Code Web）是 Claude Code 的本地 Web 界面。Code 模式使用 Claude Agent SDK 原生持久会话，普通聊天保留 `claude` CLI 路径；两种 run
+> L59: - **Agent SDK 原生会话**：Code 模式由一个常驻 Node bridge 持有 Claude Query；每轮只发送本轮消息，沿用原生 Session ID、工具、Hooks、Skills、MCP、自动 comp
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8f2e2aa08ee5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `55d781f32c19` · [字段定义](../../DATASET.md)*

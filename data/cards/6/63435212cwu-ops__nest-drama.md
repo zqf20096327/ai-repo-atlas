@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · AGPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/63435212cwu-ops/nest-drama) · [官网](https://github.com/63435212cwu-ops/nest-drama/releases/latest) · 个人维护 · 中文 README
 
-**本地运行的单元剧创作引擎：独立角色模拟体驱动剧情**
+**给小说作者的单元故事引擎：独立角色模拟体驱动剧情**
 
-面向中长篇小说与短篇创作者的单元剧生成引擎：导入世界观、人物小传、大纲等材料后构建世界，运行时每个角色是隔离的 agent，只知道该知道的信息并按自身性格行动；舞台监督每轮指定驱动者，监督者判定行为合理性，零 token linter 与数字台账抑制 AI 痕迹；剧情节点通过世界内因果达成。纯 Python 标准库实现，零第三方依赖，材料与密钥本地存储，通过 OpenAI 兼容端点接入任意 LLM。附带太阳系式 3D 星图可视化。
+单元故事创作引擎：作者导入世界观、人物设定、大纲等材料，引擎提取情节脊柱（必达/弹性节拍）与每角色三张卡（核心/语气/心理），随后每轮由舞台经理选取驱动者与目标，各角色作为隔离 agent 只见其应见的信息并按性格行动；supervisor 判断行为合理性，零 token linter 消除机械 AI 痕迹，数值账本保持数字一致，节拍通过世界内因果汇聚。纯 Python 标准库零第三方依赖，数据与密钥留在本机，需用户自备 OpenAI 兼容端点的连接信息。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每个角色为隔离 agent，仅见其应知信息并按自身性格言行
-- 剧情节点通过世界内因果达成，支持注入/采访/暂停/续写/导出
-- 零 token linter、监督者、数字台账三层抑制 AI 痕迹
-- 纯 Python 标准库，零第三方依赖，数据与密钥留在本机
+- 每个角色是隔离 agent，只见应见信息、按自身人格行动
+- 三层反 AI 痕迹机制：零 token linter、定点补丁、supervisor
+- 太阳系式 3D 星系图随剧情生长，双击进入单角色星系
+- 材料导入支持 txt/md/docx/epub 等多种格式
 
 ## 适用场景
 
-- 为长中篇小说生成单元故事、单元情节与卷情节
-- 构建角色驱动而非轨道式的剧情世界并导出草稿
-- 导入既有章节与大纲续写或推演剧情
+- 为长篇/中篇小说生成单元故事与分卷情节
+- 导入已有章节在世界中继续推进创作
+- 随时暂停、访谈角色或注入事件干预剧情
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: A unit-story creation engine: build a world for your work, then let independent characters act inside it and drive t
-> L38: 1. **Build** — distil the worldview, the plot spine (must-hit / flexible beats) and three cards per character (core
-> L39: 2. **Run** — each round a stage manager picks a driver and a target; every character is an isolated agent that sees
+> L11: A unit-story creation engine: build a world for your work, then let independent characters act inside it and drive 
+> L41: 2. **Run** — each round a stage manager picks a driver and a target; every character is an isolated agent that sees
+> L32: 1. In the console, enter your LLM connection (any OpenAI-compatible endpoint: URL / model / key)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `97dbb0e9136e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ba14922d1cb8` · [字段定义](../../DATASET.md)*

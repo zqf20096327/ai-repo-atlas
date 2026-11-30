@@ -2,9 +2,9 @@
 
 ⭐ 52 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
 
-**带 AI 命令的 macOS 输入法：任意输入框内改写/翻译/提问**
+**macOS 输入法：任意输入框内用 @ 命令调用 AI 改写/翻译/问答**
 
-macOS 原生输入法（Swift，基于 Rime/rime-ice 的拼音），本体是多语言文字输入（中文拼音、法语、韩文、印地文）。AI 功能以 `@` 命令嵌入任意文本框：@improve 润色改写、@translate 翻译、@question 问答（最多 5 轮对话）、@reply 生成回复、@agent 移交本机编码代理（Claude Code/Gemini CLI/Kiro CLI）、@open 查找打开文件。使用用户自备的 AI provider 与密钥。要求 macOS 14+，Apple 公证，Apple silicon 与 Intel 均可，从 GitHub Releases 下载安装。另支持自定义脚本命令与剪贴板历史。
+一款 macOS 系统输入法（要求 macOS 14+，Apple silicon 与 Intel 均可），在任意应用的文本框内以 @ 前缀触发命令：@improve 润色、@translate 翻译、@question 问答（最多 5 轮对话）、@agent 交给 Claude Code 等编码代理、@open 查找文件；用户使用自己的 AI provider 与 API key。同时是完整的拼音输入法（基于 Rime 与 rime-ice），另支持法语、韩语、印地文输入、剪贴板历史、自定义脚本命令，可通过 Extensions 扩展。许可为 FSL-1.1-ALv2，经 Apple 公证，从 GitHub Releases 下载。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ macOS 原生输入法（Swift，基于 Rime/rime-ice 的拼音），本体是多
 
 ## 能力要点
 
-- 任意应用文本框内通过 @improve/@translate/@question/@reply 调用 AI
-- @agent 可将任务移交本机 Claude Code、Gemini CLI、Kiro CLI 等编码代理
-- 完整拼音输入法（基于 Rime 与 rime-ice），兼法语/韩文/印地文输入
-- 魔法键可改（@/#/% 等），剪贴板历史（⌃V）与自定义脚本命令
+- 任意文本框内 @ 命令调用 AI：润色、翻译、问答、回复、交给编码代理
+- 内置基于 Rime 与 rime-ice 的完整拼音输入法，另支持法/韩/印地文
+- 魔法键可改为 #、% 等符号，支持自定义脚本作为命令
+- 经 Apple Developer ID 签名与公证
 
 ## 适用场景
 
-- 在邮件、聊天等任意输入框里直接润色或翻译刚写的句子
-- 不切换应用就地提问并获得候选面板中的答案
-- 用 @reply 依据对方消息生成三种语气回复
-- 日常作为拼音等多语言输入法使用
+- 写邮件或消息时直接在输入框内润色与翻译
+- 不切换应用就向 AI 提问并把答案插入文本
+- 用拼音输入法的同时获得 AI 命令能力
 
 ## 场景标签
 
-`AI 写作` `AI 助手` · 领域:对话与助手
+`AI 助手` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L31: A macOS input method with AI commands in every text field. Start a sentence with `@` and press ⏎ when done:
+> L35: and the list says what can be done with it, the likeliest first (One @). Without `@`, your keys go to the app as us
 > L36: (pinyin, built on Rime and rime-ice), French, Korean (Hangul) and Hindi (Devanagari from Latin letters), and runs
-> L48: Without `@`, it stays out of the way: in English, letters are typed directly and ⏎ is Return; nothing goes online.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5a6b6761827d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `60f500f89e70` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 81 · Fortran · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BerkeleyLab/fiats) · 组织维护
 
-**Fortran 2023 编写的科学计算神经网络代理模型训练与推断库**
+**面向高性能计算的 Fortran 深度学习库**
 
-面向计算科学的高性能计算场景，用现代 Fortran（2023）编写神经网络代理模型（surrogate）训练与推断库。支持前馈网络与残差网络（仅推断），提供 SGD/Adam 优化器及 Sigmoid/RELU/GELU/Swish 等激活函数；通过 do concurrent 与多镜像（SMPD）机制暴露并行化机会，JSON 文件读写超参数与网络配置，可经 nexport 导入 PyTorch 模型做推断。需 fpm 与 LLVM flang-new 19+/NAG nagfor 7.2+ 等编译器从源码构建；GNU 与 Intel 编译器仅部分版本可用，GPU 卸载为实验特性。
+用现代 Fortran（2023 标准）实现的神经网络训练与推理库，面向计算科学中的代理模型（surrogate）研究。训练过程通过 `do concurrent` 与多镜像执行暴露并行化机会，并与编译器自动并行化研究联动；支持前馈与残差网络、SGD 与 Adam 优化器、五种激活函数；网络与超参数以 JSON 文件导入导出，可通过 nexport 读取 PyTorch 导出的模型。依赖 fpm 构建，演示应用额外需要 NetCDF/HDF5。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Fortran 2023 实现的神经网络训练与推断库，服务计算科学代理模型
-- 基于 do concurrent 与多镜像执行暴露编译器自动并行化机会（CPU 并行批推断已可用）
-- JSON 格式导入导出超参数与网络；经 nexport 转换 PyTorch 模型做推断
-- 提供 ICAR 云微物理代理训练、E3SM 气溶胶推断等科学应用示例
+- 用 Fortran 2023 `do concurrent` 与 SMPD 并行实现训练与批量推理
+- 支持前馈/残差网络、SGD 与 Adam 优化器、Sigmoid/RELU/GELU/Swish/Step 激活函数
+- JSON 格式导入导出网络配置与超参数，可经 nexport 转换 PyTorch 模型
+- 附带 ICAR 云微物理与 E3SM 气溶胶代理模型的演示应用
 
 ## 适用场景
 
-- 为大气/地球系统等科学计算模块训练神经网络代理模型
-- 在 Fortran HPC 代码中原生嵌入神经网络推断
-- 评估 Fortran 编译器对 do concurrent 等并行特性的支持
+- 在 HPC 环境中训练计算科学任务的神经网络代理模型
+- 用 Fortran 代码对已训练网络执行推理
+- 探索 Fortran 2023 原生并行特性在深度学习中的表现
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L15: Fiats supports research on the training and deployment of neural-network surrogate models for computational science
-> L16: Fiats also provides a platform for exploring and advancing the native parallel programming features of Fortran 2023
+> L17: The design of Fiats centers around functional programming patterns that facilitate concurrency, including loop-leve
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c1b52186f930` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c90b3557084c` · [字段定义](../../DATASET.md)*

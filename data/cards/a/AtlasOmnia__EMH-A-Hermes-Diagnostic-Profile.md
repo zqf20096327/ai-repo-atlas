@@ -1,10 +1,10 @@
 # AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile
 
-⭐ 52 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile) · [官网](https://hermesagenttools.com/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile) · [官网](https://hermesagenttools.com/) · 组织维护
 
-**Hermes Agent 的诊断型配置档：诊断并安全修复 Agent 故障**
+**面向 Hermes Agent 的非官方诊断 profile 分发**
 
-非官方的 Hermes Agent 配置档（profile）分发，包含 18 个诊断类技能，覆盖内存、Kanban、插件、网关、provider、会话、CLI/TUI/Desktop、更新与恢复等子系统的故障诊断、分诊、修复与文档化。采用只读优先的调查方式：变更配置、安装组件或外发数据前需用户逐项同意；证据分级标注（Observed/Reproduced/Hypothesis 等），安装版本与官方文档版本对比后才应用文档结论。通过 hermes profile install 命令以 git clone 的仓库目录安装，不捆绑任何 provider、模型或凭据。
+为 Hermes Agent 用户提供一个以临床诊断口吻运行的 profile 分发：诊断、分诊、安全修复、验证并记录 Hermes 在 profile、记忆、Kanban、插件、gateway、providers、skills 等层面的故障。机制上默认只读调查，修改配置、安装组件或发送数据前需逐项显式同意；证据按 Observed/Reproduced/Hypothesis 等标签分级。包含六个 emh-* skill、检查脚本与日志扫描器，以 git clone + hermes profile install 方式分发，MIT 许可，非官方且未捆绑任何凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 18 个技能覆盖 Hermes Agent 各子系统的诊断与分诊
-- 只读优先调查，任何变更/外发操作需逐项明确同意
-- 证据分级标签与安装版本文档适用性校验
-- 不捆绑 provider、模型、凭据或配置文件
+- 默认只读调查，破坏性操作需显式同意并先备份
+- 六项证据标签分级（Observed/Reproduced/Hypothesis 等）
+- emh_check/logscan/nightly 脚本提供离线只读检查与快照对比
+- 六个 emh-* skill 覆盖运行时、gateway、扩展、救援等域
 
 ## 适用场景
 
-- Hermes Agent 出现内存、网关、插件等故障时进行诊断定位
-- 对 Agent 安装版本与官方发布做只读对比分析
-- 在一次性测试环境中安全试用诊断配置档
+- Hermes Agent 行为异常时生成只读诊断报告
+- 排查跨 profile 配置漂移、cron 与 MCP 命令解析问题
+- 以 cron 方式夜间对比新旧发现并只报告变化项
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L5: EMH is an unofficial, fan-inspired Hermes Agent profile distribution with a clinical diagnostic voice. It is not aff
 > L11: Its purpose is to diagnose, triage, safely repair, verify, and document Hermes Agent failures across profiles, memo
-> L107: The distribution contains exactly eighteen class-level skills. Two untouched v0.1 skills remain at `0.1.0`; sixtee
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `baa0ffb6144a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `20f14be8f96e` · [字段定义](../../DATASET.md)*

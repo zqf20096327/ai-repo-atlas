@@ -2,15 +2,15 @@
 
 ⭐ 95 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/tensorcircuit/tensorcircuit-ng) · [官网](https://tensorcircuit-ng.readthedocs.io/en/latest/platform/index.html) · 组织维护 · 中文 README
 
-**给量子研究者的张量网络量子电路模拟与AI工作流框架**
+**AI 原生张量网络量子计算框架，面向量子研究**
 
-基于张量网络引擎的开源量子软件框架，是 TensorCircuit 的技术后继版本。构建于 Jax、TensorFlow、PyTorch 之上，支持自动微分、JIT 编译、GPU 加速、向量化并行与多机多卡分布式训练，可模拟理想、噪声、Clifford、qudit、MPS 近似、模拟及费米子等八类电路，并支持 QPU 硬件接入与 CPU/GPU/QPU 混合部署。面向科研用户，提供 200+ 示例脚本与 40+ 教程，内置面向 AI 编码代理的 AGENTS.md 规则与多个 agentic skills。以纯 Python 包形式经 pip 安装。
+基于张量网络引擎的量子软件框架，构建于 Jax/TensorFlow/PyTorch 之上，支持自动微分、JIT 编译、向量化并行、多机多 GPU 分布式模拟与 GPU/QPU 混合部署。覆盖理想、噪声（密度矩阵）、Clifford、qudit、MPS 近似、模拟-数字混合（脉冲）、U(1) 对称与费米子高斯态等电路模拟，并提供量子硬件访问与误差缓解方法。提供 pip 安装、200+ 示例与 40+ 教程，内置 AGENTS.md 规则与 .agents/skills 技能目录，供 Claude Code 等 AI 编码智能体直接在仓库中开展量子研究工作流。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 张量网络引擎支持八类电路模拟（理想/噪声/Clifford/qudit/MPS/模拟/对称/费米子）
-- 基于 Jax/TensorFlow/PyTorch，支持自动微分、JIT、GPU 加速与分布式模拟
-- 内置 AGENTS.md 与 8 个 agentic skills，支持 AI 编码代理的量子研究工作流
-- 支持 QPU 硬件接入、CPU/GPU/QPU 混合部署与多种量子误差缓解方法
+- 张量网络引擎模拟，兼容 Jax/PyTorch/TensorFlow 后端
+- 支持多 GPU 多主机分布式模拟与 CPU/GPU/QPU 混合部署
+- 内置 AGENTS.md 规则与 8 个 agentic skills（arxiv-reproduce、meta-explorer 等）
+- 支持理想/噪声/Clifford/qudit/MPS/模拟/对称/费米子多种电路模拟
 
 ## 适用场景
 
-- 运行变分量子算法与量子-经典混合范式的数值实验
-- 用 AI 编码代理把研究问题转化为可执行验证的量子实验代码
-- 多 GPU/多主机上做大规模量子电路模拟
+- 变分量子算法（VQE/QAOA/QML）的大规模经典模拟
+- 通过 AI 编码智能体用自然语言编写量子研究脚本
+- 噪声模拟与量子误差缓解流水线实验
+- 将论文方法复现为可验证的研究工件
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L31: TensorCircuit-NG is the next-generation open-source high-performance quantum software framework and an AI-native qu
-> L33: TensorCircuit-NG is built upon tensornetwork engines, supporting for automatic differentiation, just-in-time compil
-> L35: TensorCircuit-NG is built on top of modern machine learning frameworks: Jax, TensorFlow, and PyTorch. It is specifi
+> L49: ### Agentic Quantum Research (Recommended)
 > L249:  - Fully **AI-native ecosystem** with built-in agentic skills and standardized development rules for AI assistants
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `b93f9a28f520` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cf18bc7d72cc` · [字段定义](../../DATASET.md)*

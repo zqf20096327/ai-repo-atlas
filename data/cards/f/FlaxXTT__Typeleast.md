@@ -2,9 +2,9 @@
 
 ⭐ 124 · Swift · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/FlaxXTT/Typeleast) · [官网](https://typeleast.promptking.workers.dev) · 个人维护 · 中文 README
 
-**桌面语音听写工具：快捷键说话，本地识别后写入光标处**
+**给 Mac/Win 用户的按键听写工具：本地语音识别+AI 整理入光标**
 
-TypeLeast 是面向 macOS（Apple 芯片）与 Windows 11 的桌面听写工具：按一下 Fn 开始说话，说完再按即结束，语音经识别并由大模型整理后直接写入光标位置。语音识别可使用本地模型，也可接入用户自己的 API；提供 Fn+Shift 选中文字翻译、Fn+空格打开 Harness EQ 选择 Skill 或 MCP 后写入。附听写统计与使用热力图，GPL-3.0 许可，提供安装包与源码构建说明。
+TypeLeast 是一款免费开源的听写桌面应用，自称 Typeless 的平替：按 Fn 说话再按一次，语音经本地 SenseVoice（sherpa-onnx）识别，可用自带 API Key 的大模型整理成通顺文字写入光标处，支持全局翻译与 Skill/MCP 管理（Harness EQ 转盘）。本地识别配合本机 Ollama 可完全免费，无注册订阅。提供 macOS（Apple 芯片，14+）与 Windows 11 安装包，GPL-3.0 许可，可从源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ TypeLeast 是面向 macOS（Apple 芯片）与 Windows 11 的桌面听写工具�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 快捷键触发，识别文本直接写入光标处
-- 语音识别支持本地模型（SenseVoice，经 sherpa-onnx）或用户自有 API
-- 选中文字翻译（Fn+Shift）与 Harness EQ Skill/MCP 选择（Fn+空格）
-- 听写统计与使用热力图
+- 按一下 Fn 完成听写，整理后文字直接写入光标处
+- 本地语音识别（SenseVoice）配合本机 Ollama 可零 API 费用
+- Fn+Shift 选中文本全局翻译
+- Harness EQ 支持导入 Skill 或 MCP 归档调用
 
 ## 适用场景
 
-- 在任意输入框用快捷键口述并自动写入通顺文字
-- 选中文字直接翻译
-- 按需调用 Skill 或 MCP 完成写入前的处理
+- 长段口述整理成分点文字，免去打字
+- 中英文语音输入与选中翻译
+- 不想订阅付费听写服务的 Mac/Win 用户
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ TypeLeast 是面向 macOS（Apple 芯片）与 Windows 11 的桌面听写工具�
 
 ## 证据(README 行号)
 
-> L5:  按一下 Fn，说完再按一下。整理好的文字直接写到光标处。
-> L30: 语音识别可用本地模型，也可接自己的 API。启用云端识别、整理或翻译时，相应内容会发送给你选的服务商。安装与配置 · 数据与隐私
+> L7:  按一下 Fn，说完再按一下。整理好的文字直接写到光标处。
+> L19:  TypeLeast 技术架构。Swift 客户端录音并选择本地 MLX 或云端豆包识别，Node.js 按需整理转写文字，最后由 Swift 粘贴到光标处。图中也列出了翻译和 Harness EQ 的两个快捷入口。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0934afa83524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `42d60877e6af` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ZHYsfl/ai-whys) · 个人维护 · 中文 README
 
-**面向 AI 学习者的深度学习/强化学习/Agent 系统学习路线**
+**面向 AI 学习者的深度学习/强化学习/Agents 系统学习仓库**
 
-由个人维护的系统性学习仓库，包含 43 个实验与 27 章笔记，分深度学习、强化学习、AI Agents 三条独立主线，另含音频/语音方向延伸。每个实验提供数学推导笔记、Excalidraw 原创插图与可运行代码，代码多为从零手写与 PyTorch API 版成对出现，附中文注释。运行环境以 uv 管理依赖，AI Agents 实验含 Go 与 Python 双实现。深度学习与强化学习代码分别改写自《动手学深度学习》与《动手学强化学习》。
+由个人作者维护的系统性学习仓库，含 43 个实验与 27 章笔记，分深度学习、强化学习、AI Agents 三条可独立学习的主线。每个实验提供数学推导笔记、Excalidraw 插图和从零实现加 PyTorch API 实现两版代码，部分子项目（codec/ASR/Moshi）为独立 uv 项目，Agent 实验提供 Go 与 Python 双实现。面向想系统学 AI 的本科生与入学前自查的研究生，建议配合 AI coding agent 使用。代码部分改写自《动手学深度学习》等已有教材，并非全部原创。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 43 个实验对应笔记、插图、代码三类材料，持续更新
-- 每个算法提供从零手写与 PyTorch API 两版实现
-- AI Agents 实验含 Agent Loop、并行工具调用、记忆机制，Go/Python 双实现
-- 建议搭配 AI coding agent 学习并给出使用方式
+- 43 个实验 × 三样配套：笔记、40 张 Excalidraw 插图、可运行代码
+- 每算法两版实现：*_low_level 从零手写 + *_high_level PyTorch API
+- 音频/语音延伸：Neural Audio Codec、Conformer-CTC ASR、全双工 Moshi 复现
+- AI Agents 实验：Agent Loop + 并行工具调用 + 滑动窗口/压缩记忆，Go/Python 双实现
 
 ## 适用场景
 
-- 本科生想系统性学习深度学习、强化学习基础
-- 研究生入学前按实验清单自查基础掌握情况
-- 复现音频 codec、ASR、全双工对话等实验代码
+- 本科生想系统入门深度学习、强化学习或 AI Agents
+- 研究生入学前按实验清单自查基础漏洞
+- 跟着笔记从零复现 Transformer、BERT、PPO、Moshi 等模型
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`强化学习` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: > 一个覆盖**深度学习、强化学习与 AI Agents**的系统性学习仓库：**43 个实验、27 章笔记**。从线性回归到 BERT，从 Q-Learning 到 PPO，从 Neural Audio Codec 到现代 ASR
 > L22: 共 **43 个实验**，编号与四份笔记中的实验声明一一对应（dl.md 实验 1–34，rl.md 实验 35–39，audio-dl.md 实验 40–42，ai_agents.md 实验 43）。每个实验都有三样东西：**笔
-> L97: - **笔记与推导**（dl.md / rl.md / audio-dl.md / ai_agents.md）——从原理、公式与系统数据流入手，先弄清"为什么"再谈"怎么用"
+> L88: ## 这个项目适合谁
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `e848d517f8e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `3385e6249075` · [字段定义](../../DATASET.md)*

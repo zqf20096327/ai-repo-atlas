@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/AsfandyarKhan72/PINNStudio) · [官网](https://asfandyarkhan72.github.io/PINNStudio/) · 个人维护
 
-**无代码的物理信息神经网络科学计算环境：求解正/逆问题**
+**科研与工程用户的 PINN 图形化求解桌面应用**
 
-面向科研与工程研究者的桌面应用（PyQt6），通过图形界面定义方程、计算域、边界/初始条件与训练设置，训练物理信息神经网络（PINN）求解 1D–3D 的 ODE/PDE 正问题与逆问题。训练支持多阶段（Adam→L-BFGS）、残差自适应加点、时间推进等自适应方法，输出误差分析、图表动画、可导出的解数据及可复现的独立 Python 脚本。内置 65 个示例（含 Navier–Stokes 与 DeepXDE 基准），基于 DeepXDE/PyTorch 后端，GPU 可选。
+开源桌面应用（PySide6），通过图形界面配置、训练与评估物理信息神经网络（PINN），支持 1D-3D 的常微分/偏微分方程正问题与反问题，包括耦合系统。用户无需编写问题专用 Python 脚本即可定义方程、几何、边界条件、网络结构与训练策略；底层基于 DeepXDE 与 PyTorch，可生成可独立运行的训练脚本，并提供实时训练监控、解可视化、误差分析与模型恢复。需 Python 3.11+；GPU 可选。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无代码定义方程/计算域/条件并训练 PINN，求解正逆问题
-- 多阶段训练与自适应方法（RAR、时间推进、RBA/SA-PINN 加权、因果训练）
-- 65 个内置示例，63 个带精确解或参考数据可对比
-- 每个问题生成可独立复现的 Python 脚本；参数扫描与运行历史对比
+- 图形化配置 PINN 正/反问题，覆盖 ODE 与 1D-3D PDE 耦合系统
+- 内置 64 个示例（含 DeepXDE 文档示例与论文基准模板）
+- 每个问题可导出 DeepXDE/PyTorch 独立脚本，且官方核对了导出脚本与内置求解结果的一致性
+- 参数扫描与贝叶斯搜索，多轮结果在同一图上比较
 
 ## 适用场景
 
-- 不写脚本即可用 PINN 求解自己的微分方程问题
-- 从测量数据反演未知系数或未知场（逆问题）
-- 对比多种训练策略与参数设置下的解误差
-- 教学场景中演示 PINN 求解过程与结果
+- 不写 Python 脚本求解 Burgers、Navier-Stokes 等方程的正问题
+- 从实验数据反演 Lorenz 系统等模型的未知系数或未知场
+- 对网络、采样、训练策略做参数扫描并比较精度
+- 导出训练脚本供独立复现与检查
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L37: **PINNStudio** is a scientific computing environment for solving differential equations with physics-informed neura
-> L39: Setting up a PINN by hand means writing a new script for every problem: the residual of the equations through autom
+> L17: PINNStudio is an open-source desktop application for configuring, training, and evaluating physics-informed
+> L23: Built on DeepXDE and PyTorch, PINNStudio generates executable training scripts and provides live training
+> L110: A GPU is optional. On the test PC (RTX 4090) the GPU trained four of the five timed problems 3 to 19 times faster 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4a0f06ab7e32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f9d4c4c761a3` · [字段定义](../../DATASET.md)*

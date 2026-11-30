@@ -2,15 +2,15 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/hackerlibs/code-hacker) · 个人维护
 
-**AI 编程 Agent 工具链：6 个 MCP 服务器 + 三种前端**
+**为开发者提供 6 个 MCP 服务器与 62+ 工具的 AI 编程工具链**
 
-将 Claude Code 式自主编程能力拆分为 6 个 MCP 服务器（文件操作、Git、代码分析、记忆、代码评审、多项目工作区），共 62+ 工具。三种前端共享同一后端：VS Code Copilot Chat 自定义 Agent、基于 deepagents 的 Web 应用（含 4 个专用子代理）、终端 TUI（TUI 需 OPENROUTER_API_KEY）。特色机制包括 AST 级结构化 diff（ydiff）、代码质量评分、跨仓库工作区、AI 改动两阶段提交（机械变更与逻辑变更分离）；各服务器有独立安全沙箱（路径检查、命令黑名单、文件白名单）。不支��图像/PDF/Notebook。
+将 AI 编程能力拆分为 6 个 MCP 服务器（文件/命令、Git、代码分析、记忆、代码评审、多项目），聚合为 62+ 工具，提供三种使用方式：VS Code Copilot Chat 自定义 Agent、DeepAgent Web 应用、Claude Code 风格终端 TUI，三者共享同一套 MCP 后端。机制上包含 4 个子 Agent、跨会话持久记忆、任务规划、AST 级结构化 diff（ydiff）与两阶段提交（机械变更与逻辑变更分离）。安装器要求 Python 3.11+、uv/pip 与 Git，LLM 调用经 OpenRouter API key 接入。README 以与 Claude Code 的逐项对比作为主要说明方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 6 个 MCP 服务器提供 62+ 工具，三前端共享同一后端
-- AST 级结构化 diff 与代码质量评审工具
-- 多项目工作区：跨仓库搜索、编辑与协同提交
-- AI 改动两阶段提交，机械变更标记 #not-need-review
+- 6 个 MCP 服务器提供 62+ 工具，三种前端共享同一后端
+- AST 级代码评审、health_score 评分与 ydiff 结构化 diff
+- 多项目工作区：跨仓库搜索、编辑与协调提交
+- 两阶段提交：AI 变更拆分为 #not-need-review 与逻辑提交
 
 ## 适用场景
 
-- 在 VS Code 内以自定义 Agent 方式做 AI 编程
-- 通过 Web 应用进行多项目自主 AI 编程与协调
-- 在 SSH/无界面服务器上用终端 TUI 进行 AI 编程
+- 在 VS Code、终端或网页中运行自主编程 Agent
+- 对项目代码质量做量化评审与结构化 diff 审查
+- 跨多个仓库进行协调搜索、编辑与 Git 提交
+- 让 AI 修改代码后按两阶段提交便于人工审查
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **6 MCP Servers** powering **62+ tools** for a complete AI programming toolchain. Three ways to use:
-> L72: The web app (and TUI) is a **complete AI programming tool** built on deepagents (`create_deep_agent`):
-> L111: Code Hacker's design goal: **Replicate and surpass this closed-loop capability** — usable both within VS Code Copi
+> L11: All three modes share the same 6 MCP servers — start once, use anywhere.
+> L132: 1. **Separation of Concerns** — Split Claude Code's capabilities into 6 independent MCP Servers, each doing one th
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b3543c05ecf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `7b775513470d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
 
-**手机浏览器集中查看与进入 OMP 终端会话的私有网关**
+**从手机浏览器列出并操控终端 OMP 编码代理会话的私有网关**
 
-面向 Oh My Pi（OMP）终端编码代理用户的会话网关：在主机上运行回环守护进程，每 10 秒自动发现所有启用协作的 omp 进程，在手机 PWA 的 Sessions 目录中列出；当会话等待输入时按 FIFO 推送最旧请求，一键打开 OMP 自带的加密 View/Control 客户端，无需二维码或复制链接。隐私设计上仅通过 Tailscale Serve（TUN 模式）暴露，链接按需取用不存储，无遥测与脚本加载。安装依赖 Bun 1.4.0、OMP 18.1.20+ 与 Tailscale，仅支持单用户工作站。
+面向在终端使用 Oh My Pi（OMP）编码代理的开发者：网关自动发现主机上启用协作的 omp 会话进程（10 秒轮询），在私有 Web 目录中列出会话，将等待输入的最旧请求置顶提示，点击后打开 OMP 自带的加密 View/Control 客户端。依赖 Bun 1.4.5+、OMP 18.1.20+ 与 Tailscale TUN 模式的 tailnet HTTPS 访问，仅限单用户工作站，经发布压缩包安装并提供 doctor 自检。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每 10 秒自动发现全部协作启用的 omp 会话，无逐会话配置
-- Needs you 按最旧请求优先排序，一键打开 OMP 加密 View/Control 客户端
-- 回环守护进程 + Tailscale Serve 精确登录白名单，禁用 Funnel
-- View/Control 链接仅点击时取用、不落盘，会话失效则拒绝打开
+- 自动发现主机上的协作会话，无需逐会话扫码或复制链接
+- Needs you 视图将最旧等待请求置顶，一键打开加密 View/Control 客户端
+- 仅绑定 loopback，经 Tailscale Serve 与登录白名单提供访问，不存储链接或转录
+- 支持多主机（最多 8 台）会话列表与后台提醒，可从 Tern 发起新会话
 
 ## 适用场景
 
-- 在手机上随时查看终端里多个 OMP 会话的状态
-- 会话等待输入时收到提醒并远程批准或查看记录
-- 在私有 tailnet 内不依赖公网服务管理编码代理
+- 离开工位时在手机上查看并回应 OMP 会话的输入请求
+- 同时跟踪多台主机上的多个编码代理会话
+- 在私有网络内远程审阅会话进度（只读 View）
 
 ## 场景标签
 
- · 领域:开发者工具/编码代理会话管理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Keep using Oh My Pi in your terminal. OMP Session Gateway lists your collaboration-enabled sessions, shows which nee
-> L27: 1. **Discover automatically** — Every collaboration-enabled `omp` process appears in **OMP Sessions** on the next 1
-> L156: - **Keep work in running `omp` terminals** — **OMP Session Gateway** lists live terminal sessions and opens OMP's 
+> L27: 1. **Discover automatically.** Every collaboration-enabled `omp` process on the host appears in **OMP Sessions**, t
+> L98: - **New sessions** — Where an administrator has enabled it, start a new `omp` session in Tern from approved project
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b471cb469d30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d86bd0e7cf3c` · [字段定义](../../DATASET.md)*

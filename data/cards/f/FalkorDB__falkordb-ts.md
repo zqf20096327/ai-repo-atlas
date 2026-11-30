@@ -4,7 +4,7 @@
 
 **FalkorDB 图数据库的 Node.js/TypeScript 客户端库**
 
-npm 发布的 falkordb 包，为 Node.js 提供 FalkorDB 图数据库的连接与操作接口：支持 host/port、连接 URL 与基于 node-redis 的 socket 选项（TLS、超时、keep-alive），执行 Cypher 查询；另含 .stubs() 查询已卸载到磁盘的图（依赖 FalkorDB Enterprise 图卸载模块，集群下合并各主节点回复）、.close() 立即断连等接口。面向在 TypeScript/Node.js 项目中接入 FalkorDB 的开发者，MIT 许可。
+falkordb-ts 提供 Node.js 环境下连接 FalkorDB 图数据库的 TypeScript 客户端。开发者可通过它执行 Cypher 查询、查询参数绑定、读取精确 bigint 整数、获取执行统计（stats），客户端内置 schema 缓存机制（SCHEMA_HASH）以解码紧凑回复，支持 TCP/URL/TLS 连接配置、图卸载（stubs）查询与集群部署。README 给出 docker 启动服务端与 npm 安装客户端两种方式，v7 版本存在破坏性变更并提供迁移指南。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ npm 发布的 falkordb 包，为 Node.js 提供 FalkorDB 图数据库的连接�
 
 ## 能力要点
 
-- TypeScript API 连接 FalkorDB 并执行 Cypher 查询
-- 多级连接配置：host/port、URL 与底层 node-redis socket 选项（TLS/超时/keep-alive）
-- .stubs() 列出卸载到磁盘的图（需 Enterprise 图卸载模块）
-- 集群模式下合并各主节点回复，部分失败返回部分结果
+- 支持 Cypher 查询与参数绑定（含 Float32Array 向量、对象、bigint）
+- SCHEMA_HASH 模式缓存机制解码紧凑回复，兼容旧版服务器
+- integers:'bigint' 选项精确读取超出 Number.MAX_SAFE_INTEGER 的整数
+- 支持集群部署、TLS/socket 配置与图卸载 stubs 查询
 
 ## 适用场景
 
-- 在 Node.js 服务中连接并查询 FalkorDB 图数据库
-- 管理图数据的连接配置（TLS、超时等）
-- 检查集群中已卸载与在内存中的图
+- 在 Node.js/TypeScript 应用中连接并查询 FalkorDB 图数据库
+- 需要精确处理大整数结果的图数据读写
+- 在集群或图卸载部署环境下管理图数据访问
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+ · 领域:数据库工具/SDK
 
 ## 证据(README 行号)
 
 > L11: `falkordb` is a FalkorDB client for Node.js.
+> L96: `graph.query`, `graph.roQuery` and the methods built on them (such as `graph.callProcedure`) send `SCHEMA_HASH` wit
+> L137: `GRAPH.STUBS` is provided by the FalkorDB Enterprise graph-offloading module, so on deployments
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `ed13457e309e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `aa7b2322f0c3` · [字段定义](../../DATASET.md)*

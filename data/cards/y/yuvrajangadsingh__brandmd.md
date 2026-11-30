@@ -2,9 +2,9 @@
 
 ⭐ 74 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yuvrajangadsingh/brandmd) · [官网](https://www.npmjs.com/package/brandmd) · 个人维护
 
-**从任意网站提取设计系统生成 DESIGN.md 供 AI 编码代理使用**
+**CLI 工具：为 AI 编码代理提取网站设计系统生成 DESIGN.md**
 
-面向使用 Claude Code、Cursor、Gemini CLI 等 AI 编码代理的开发者的 CLI 工具：访问指定 URL，提取颜色、字体、间距、阴影、组件模式与布局规则，生成通过 @google/design.md 官方 lint 的 DESIGN.md（YAML frontmatter 加散文段落），放入项目根目录为代理提供品牌上下文。默认本地提取无需 API key；--vision 需 Gemini API key。支持多 URL 合并、输出 CSS/Tailwind/JSON/HTML 格式，提供 brandmd check 在 CI 中按角色比对颜色做设计漂移检测，遇封锁页/登录墙拒绝并写原子文件。
+从终端运行的 npm 工具：抓取任意网站页面，提取颜色、字体、间距、阴影、组件模式与布局规则，生成通过官方 @google/design.md linter 校验的 DESIGN.md，供 Claude Code、Cursor、Gemini CLI 等 AI 编码代理读取品牌上下文。支持多 URL 合并、CSS/Tailwind/JSON/HTML 输出、--agent 自动写入 agent 技能目录、MCP 服务器模式，以及 check 子命令做设计漂移检测。默认本地提取无需 API key；--vision 需 Gemini API key。反爬页面与登录墙按 fail-closed 规则拒绝输出。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 生成通过 @google/design.md lint 的规范 DESIGN.md，默认本地运行无需 API key
-- 多格式输出：CSS 自定义属性、Tailwind v4 @theme、JSON、HTML 品牌指南
-- --agent 同时写入 Cursor 规则与 Claude Code/SKILL.md 技能文件
-- brandmd check 在 CI 中按颜色角色（而非十六进制集合）检测设计漂移
+- 提取网站设计系统并生成通过 @google/design.md lint 的 DESIGN.md
+- 多种输出格式：CSS 变量、Tailwind v4 @theme、JSON、HTML 品牌指南
+- MCP 服务器模式供 Claude Code/Cursor 在任务中调用
+- check 子命令按颜色角色做设计漂移检测并接入 CI
 
 ## 适用场景
 
-- 让 AI 编码代理在写 UI 前获得我的品牌配色与字体规范
-- 把现有网站的设计系统提取为可版本化的 DESIGN.md
-- 在 CI 中检测线上页面与设计规范之间的漂移
+- 让 AI 编码代理生成符合品牌规范的 UI
+- CI 中检测线上页面与设计规范的漂移
+- 把网站品牌 tokens 转成 Tailwind v4 或 CSS 变量
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:开发者工具/前端工程
 
 ## 证据(README 行号)
 
 > L5: Stop Claude Code, Cursor, and Gemini CLI from guessing your UI. brandmd extracts any website's design system into a 
-> L7: AI coding agents generate generic screens when they don't know your colors, fonts, spacing, components, and layout r
-> L35: Works as brand context for Claude Code, Cursor rules, Gemini CLI, Codex, Google Stitch, MCP servers, and any coding
+> L53: The tool takes one or more pages of a site (`urls`) and an optional `dark` flag, and refuses block pages and login 
+> L122: DESIGN.md is an open spec (Apache 2.0) for encoding a design system in a format LLMs can read: YAML frontmatter wi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cf89e8f4bd36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9e223d03833e` · [字段定义](../../DATASET.md)*

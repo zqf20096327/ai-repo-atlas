@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/OfinTech/ofinTech-Dask) · [官网](https://ofintech.ai/) · 组织维护
 
-**财务会计团队的 AI 工作台：数字溯源到原始凭证**
+**财务与会计团队的 AI 工作台：每个数字都溯源**
 
-面向财务与会计团队的开源桌面应用（另含可选 Team Server）：读取总账、电子表格、文档与收件箱，在代码中完成算术，将结果填入用户自己的 Excel/Word 文件，每个数字标注来源；发送邮件或变更数据前需人工审批。内置 15 项财务技能、35 个 KPI、月末结账、预测与成本中心功能；模型可自选（云厂商 key 或 Ollama/LM Studio 本地模型），按工作区/会话/工作流步骤切换。提供 Apache-2.0 许可、Docker 一行安装与桌面安装包。
+面向财务/会计团队的桌面应用与可选 Team Server：读取总账、电子表格、文档与收件箱，用代码执行算术，填充用户自己的 Excel/Word 模板并为每个数字标注来源；发送邮件或变更数据前须经人工审批。支持自带模型密钥（多家云供应商或本地模型），内置 OCR 检索、15 个财务技能、35 项 KPI、预测与月末结账流程。单行 Docker 脚本安装，亦提供桌面安装包；多用户部署需自行配置域名与证书。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 回答中每个数字溯源到工具结果、消息或已存记忆，figure check 标出无来源数字
-- 支持 OpenAI、Anthropic、Gemini、DeepSeek 等云厂商及 Ollama/LM Studio 本地模型，可按工作区/会话/步骤选择
-- 填入用户自有 Excel/Word 模板并保留版式与公式，每个新数字匹配来源
-- 发送/变更前强制人工审批，持久记忆需人工批准才保存
+- 数字级溯源：每个数值标注实际/未核验/预算/预测/AI 估算并下钻到分录
+- Assistant 回答前经 figure check 核对数字是否来自工具结果、消息或记忆
+- 连接 QuickBooks Online、Zoho Books、Xero、Odoo，其他账套走 Open Accounting Connector
+- 内置英文、阿拉伯语、西班牙语、法语界面
 
 ## 适用场景
 
-- 让 AI 助手基于自有总账回答经营问题并给出可追溯数字
-- 月末结账、银行对账与差异分析的人工审批流程
-- 将 AI 结果填入公司自有报表模板并保留版本
-- 接入 QuickBooks/Xero/Odoo 等记账系统做只读分析
+- 连接公司账套生成高管概览、报表与 KPI 并逐级下钻到分录
+- 让助手填充公司自有 Excel/Word 模板并保留每格来源
+- 月末结账：对账、差异解释与待审批分录生成
+- 通过审批工作流控制邮件、消息与 MCP 工具的对外动作
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An open-source AI workspace for finance and accounting teams, in which every figure is traced to its source.
-> L17: OfinTech Desk reads your ledger, spreadsheets, documents and inbox, does the arithmetic in code, fills in your own
 > L44: |**Any model**|Bring your own key: OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, OpenRouter, xAI, Toge
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fad23f4f071d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `75d10d097255` · [字段定义](../../DATASET.md)*

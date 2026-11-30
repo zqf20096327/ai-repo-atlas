@@ -2,9 +2,9 @@
 
 ⭐ 201 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**自托管编排多个 AI 编码代理后台运行并管控花费的工具**
+**让开发者把 AI 编码代理批量后台运行与管理的调度器**
 
-pi-dispatch 在用户自己的电脑或服务器上后台运行 pi 编码代理，把代理从旁操作扩展为成群运行。每个任务在一次性密封容器中执行，花费达到用户设定上限即停止；GitHub/GitLab 项目默认在拟议变更处停下，由人决定是否合并。工作模式分三档：伴随监督、需要时询问、完全后台（第二代理复核）。本地网页控制台实时汇总所有任务状态。安装需 Docker 与 Node.js 22.19+，经 npm 分发。
+pi-dispatch 在用户自己的电脑或服务器上后台运行 pi 编码代理，把每类工作从陪同操作推进到定时/事件触发的后台执行：任务在一次性容器中运行，启动前检查花费上限，网页控制台集中展示所有任务状态。支持 GitHub/GitLab 项目上变更默认停在提案阶段由人决定。安装依赖 Node.js 22.19+ 与 Docker 或 Podman，通过 npm 分发，浏览器完成配置清单。Windows 上部分控制台步骤受限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi-dispatch 在用户自己的电脑或服务器上后台运行 pi 编码代理�
 
 ## 能力要点
 
-- 每个任务在密封的一次性容器中运行，结束后销毁
-- 任务启动前检查花费上限，超限即拒绝
-- in loop / near loop / out of loop 三档参与模式逐类工作选择
-- 本地控制台页面实时展示全部任务与零人工率统计
+- 每个任务在一次性密封容器（Docker/Podman）中运行
+- 启动任务前先检查花费上限，超限拒绝
+- 三种参与程度：陪同监督、按需应答、完全后台并由第二个代理复核
+- 自托管网页控制台统一查看任务与花费
 
 ## 适用场景
 
-- 给 issue 打标签后自动触发修复任务
-- 夜间定时跑整理类代码任务
-- 多项目让代理群后台处理，人只审核最终变更
+- 夜间定时或打标签触发自动修复 issue
+- 让多个编码代理并行处理不同任务并由 AI 复核变更
+- 查看各项目需要人工介入的比例再决定放权程度
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ pi-dispatch 在用户自己的电脑或服务器上后台运行 pi 编码代理�
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
 > L19: a sealed box that is thrown away afterwards, stops at the spending limit you set, and shows up live on one web page
-> L24: It is free and open source. You pay your AI provider for what the agent uses, or use a subscription you already hav
+> L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c4034c54cc03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `2b3d201c092e` · [字段定义](../../DATASET.md)*

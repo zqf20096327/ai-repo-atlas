@@ -2,9 +2,9 @@
 
 ⭐ 198 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sivaprasadreddy/sivalabs-agent-skills) · 个人维护
 
-**面向 AI 编码代理的 Spring Boot 技能/规范集合**
+**给 AI 编程 agent 用的应用工程与 Spring Boot 技能合集**
 
-由 SivaLabs 维护的 agent 技能（skills/guidelines）集合，包含 Spring Boot、Spring Modulith Verifier、jSpecify、Java Code Review、Renovate PR 处理等 6 项技能，用于指导 AI 编码代理构建应用。通过 npx skills add 或 install.sh 脚本安装，支持复制到 Claude Code、Codex、Gemini、Cursor 等代理的项目级或用户级 skills 目录。
+面向 AI coding agents 的技能（skills/guidelines）合集，分四部分：与具体技术无关的应用工程技能（架构、安全、数据库、API 设计、测试、可观测性、部署等 12 项）、Java/Spring Boot 开发技能（项目脚手架、Spring Boot 4.x 实践、Spring Modulith 结构校验、JSpecify 空值检查、代码评审）、规格驱动开发技能（需求澄清与规格撰写）和维护技能（应用 Renovate 依赖更新 PR）。通过 npx skills add 安装到 agent，可按 skill 名称单独安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 6 项技能：Progen、Spring Boot、Spring Modulith Verifier、jSpecify、Java Code Review、Renovate PR
-- npx skills add 支持整库或指定技能安装
-- install.sh 一键为所有支持的代理安装到项目级
-- 兼容 Claude Code / Codex / Gemini / Cursor 的 skills 目录约定
+- 12 项技术无关的应用工程技能（架构/安全/测试/可观测性/部署等）
+- Spring Boot 4.x、Spring Modulith 校验等 Java 开发技能
+- spec-writer 技能先访谈澄清需求再产出验收标准
+- npx skills add 支持整仓安装或按 skill 单独安装
 
 ## 适用场景
 
-- 让 AI 编码代理遵循 Spring Boot 编码规范
-- 为代理添加 Java 代码审查与 jSpecify 空值注解检查能力
-- 自动应用 Renovate 依赖更新 PR
+- 给 Claude Code 等 agent 配置 Spring Boot 项目开发规范
+- 让 agent 按 skill 脚手架新的 Spring Boot 工程并校验 Modulith 结构
+- 让 agent 按规格驱动流程先写需求与验收标准再实现
+- 让 agent 批量应用并验证 Renovate 依赖升级 PR
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A collection of skills/guidelines for building applications using AI Agents.
-> L6: - Progen
+> L55: ```shell
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `54d05459f8d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4aa62ff3874e` · [字段定义](../../DATASET.md)*

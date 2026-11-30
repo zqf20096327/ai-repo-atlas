@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
 
-**开源自托管的 LinkedIn 外联销售工作台（HeyReach 替代）**
+**自托管 LinkedIn 销售触达工作区：找线索、写话术、跑营销活动**
 
-Next.js 构建的 LinkedIn 潜在客户寻找、上下文外联草稿（Gemini/Vertex）、拟人节奏外联活动与回复处理工作台，托管版与自托管共用同一代码库（RUN_LOCALLY=TRUE 切换）。自托管需自带 Firebase/Firestore、Unipile 与 Gemini API key 或 Vertex AI 项目，非离线运行。支持 Docker Compose（amd64/arm64）或 Bun 部署，提供 MCP 端点供 Claude/ChatGPT/Grok/Cursor 等 agent 接入，含本地密码登录、会话签名、Webhook 密钥等安全机制，自动化默认 dry-run。
+开源的 LinkedIn 触达与自动化工具，定位为 HeyReach 与 Gojiberry 的替代品：发现合格 LinkedIn 线索、生成上下文化触达文案、按人类节奏运行营销活动并处理回复。通过 MCP 端点与 REST API 供 Claude、ChatGPT、Grok、Cursor 等 AI 应用接入。云托管与自托管共用同一代码库，RUN_LOCALLY=TRUE 关闭托管专属功能。自托管需外部服务：Firebase/Firestore、Gemini 或 Vertex AI、Typesafe API、生产环境下的住宅代理，非离线运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Next.js 构建的 LinkedIn 潜在客户寻找、上下文外联草稿（Gemini/V
 
 ## 能力要点
 
-- 托管云与自托管共用一套代码，RUN_LOCALLY=TRUE 关闭托管专用功能
-- MCP 端点与 REST Agent API 供 Claude/ChatGPT/Grok/Cursor 等 agent 调用
-- Docker Compose 为受支持的自托管路径（amd64/arm64），默认仅绑定 127.0.0.1
-- 依赖外部托管服务：Firebase/Firestore、Unipile（付费）、Gemini API 或 Vertex AI
+- 提供 MCP 端点与 Agent REST API，供外部 AI 应用调用工具
+- 云托管与自托管共用同一代码库，RUN_LOCALLY=TRUE 切换模式
+- 自带 LinkedIn 客户端，不再依赖 Unipile 等第三方 API 服务商
+- 内置访问控制：密码登录、暴力破解限速、来源校验、安全 Cookie
 
 ## 适用场景
 
-- 在我自己的基础设施上跑 LinkedIn 潜客寻找与外联活动，不交出代码与数据
-- 从 Claude/ChatGPT/Cursor 等聊天 agent 中直接创建 lead finder 或 Steal Customers agent
-- 替代 HeyReach/Gojiberry 等付费外联工具自托管使用
+- 自托管管理 LinkedIn 线索挖掘与触达营销活动
+- 从 Claude/ChatGPT/Cursor 等 AI 应用控制销售工作区
+- 运行 Steal Customers 类竞品客户挖掘 agent
 
 ## 场景标签
 
-`工作流自动化` `AI 写作` · 领域:效率与自动化
+`AI 写作` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5: Omentir is an open-source alternative to LinkedIn outreach and automation tools like HeyReach and Gojiberry.
 > L7: It's an AI sales workspace for finding qualified LinkedIn prospects, drafting contextual outreach, running human-pac
-> L9: Use the managed product at omentir.com, or self-host the same application code with your own Firebase, Gemini, and U
+> L9: Use the managed product at omentir.com, or self-host the same application code with your own Firebase, Gemini, and T
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3167bbf2bcb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d5e82b89ed43` · [字段定义](../../DATASET.md)*

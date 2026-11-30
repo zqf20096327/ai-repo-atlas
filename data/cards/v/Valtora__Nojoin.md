@@ -2,15 +2,15 @@
 
 ⭐ 89 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Valtora/Nojoin) · [官网](https://www.nojoin.co.uk) · 组织维护
 
-**自托管会议记录服务：浏览器录制、本地转写、MCP 接入助手**
+**自托管会议记录工具：浏览器录制转写，无会议机器人**
 
-自托管的会议笔记服务：从浏览器录制 Meet、Teams、Zoom 会议并在自有硬件上转写，无 bot 加入通话。内置 MCP 服务器向 Claude、ChatGPT 等客户端提供 32 个工具（19 个为写入），支持跨会议声纹识别说话人、通话中实时提示、音频统计（发言时长、轮次、重叠语音）、日历同步与 PDF/Word/纯文本导出。依赖 Docker Compose 部署，推荐 NVIDIA GPU；另提供开发者托管运维服务（每人每月 £24.99）。
+Nojoin 是自托管的会议笔记服务：从浏览器捕获 Meet、Teams、Zoom 通话音频，在用户自己的硬件上转写，无机器人加入会议。内置 MCP 服务器向 Claude、ChatGPT 等客户端提供 32 个工具（19 个可写入），支持跨会议说话人声纹识别、运行中的 Meeting Edge 提示、基于音频的发言时长分析，以及日历同步、全文搜索、任务管理与 PDF/Word 导出。需 Docker Compose 运行，另有开发者管理的付费实例服务（£24.99/人/月）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器，向 Claude/ChatGPT 客户端提供 32 个工具（19 个写入）
-- 声纹跨会议识别说话人，可修正并重建说话人库
-- 本地转写，无 bot 加入通话，音频留在本地
-- 通话中的 Meeting Edge：提示问题、标记遗漏、解释术语
+- 浏览器端录制 Meet/Teams/Zoom，无机器人入会，音频留在本地
+- 内置 MCP 服务器提供 32 个工具供 Claude/ChatGPT 读写会议库
+- 声纹跨会议识别说话人，可人工校正后重建
+- 支持 API 提供商、Claude/ChatGPT 订阅或本机 Ollama 完全本地处理
 
 ## 适用场景
 
-- 自托管录制并转写线上会议，规避会议 bot
-- 让 Claude/ChatGPT 通过 MCP 检索和编辑会议笔记库
-- 分析会议发言时长与对话轮次
-- 与 Google/Outlook 日历同步并导出会议纪要
+- 自托管记录线上会议并生成转写与笔记
+- 让 Claude/ChatGPT 通过 MCP 检索和编辑全部会议记录
+- 在无会议机器人加入的前提下保留会议音频与说话人信息
 
 ## 场景标签
 
-`知识库管理` `语音识别` · 领域:知识与检索
+`语音识别` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L8: Nojoin records your Meet, Teams and Zoom calls from the browser and transcribes them on your own hardware, so no bot
+> L1: Nojoin: open-source meeting notes on a server you own. Records Meet, Teams and Zoom from your browser, with no bot i
 > L12: - **Your assistant works on your meetings.** A built-in MCP server gives Claude, ChatGPT and other clients 32 tools
-> L14: - **Notes from the model you choose:** an API provider, your existing Claude or ChatGPT subscription, or Ollama on 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ffa66455e1dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `78312d5b3757` · [字段定义](../../DATASET.md)*

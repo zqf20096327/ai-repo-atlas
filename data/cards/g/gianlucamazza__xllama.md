@@ -4,13 +4,13 @@
 
 **在 Xbox Series X|S 开发者模式上本地运行 LLM 的应用**
 
-MIT 许可的独立项目（非微软官方），通过侧载 UWP 应用在 Xbox Series S/X 开发者模式上运行本地语言模型：聊天界面、局域网 OpenAI 兼容 API（默认关闭、无鉴权）、SD-Turbo 图像生成，以及实验性的设备端微调。C++17 核心按模型在 llama.cpp（GGUF）与 ONNX Runtime GenAI（DirectML）两个后端间调度，进程内仅驻留一个会话。安装走 Releases 侧载 MSIX 或从源码构建，模型从第三方单独下载。
+MIT 许可的独立项目：在 Xbox Series X|S 开发者模式下通过侧载 UWP 应用实现控制台上的本地推理，共享 C++17 内核带两个前端（UWP 应用与 Linux CLI），按模型在 llama.cpp（GGUF）与 ONNX Runtime GenAI（DirectML）间分派后端。功能包括多轮对话、默认关闭且无鉴权的 OpenAI 兼容局域网 API、SD-Turbo 图像生成、基准测试与实验性的端侧微调。模型从 Hugging Face 目录单独下载，首启需联网；需自有 Partner Center 账号激活开发者模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@ MIT 许可的独立项目（非微软官方），通过侧载 UWP 应用在 Xbox
 
 ## 能力要点
 
-- GGUF 走 llama.cpp、其余走 ONNX Runtime GenAI + DirectML 的双后端运行时调度
-- 局域网 OpenAI 兼容 API 及原生 Ollama 聊天端点，默认关闭
-- SD-Turbo 在主机上生成图像
-- 实验性设备端 last-block 微调与合并 GGUF 服务
+- 局域网 OpenAI 兼容 API 与原生 Ollama /api/chat、/api/generate 端点（默认关闭）
+- GGUF/llama.cpp 与 ONNX Runtime GenAI/DirectML 双后端按模型运行时分派
+- SD-Turbo 端侧图像生成与实验性 on-device last-block 微调
+- Series S/X 的 tok/s 基准数据，附 Zenodo 存档研究报告
 
 ## 适用场景
 
-- 把 Xbox Series S/X 开发者模式当本地 LLM 推理设备
-- 在局域网内提供 OpenAI 兼容的推理端点
-- 在主机上做图像生成与基准测试
+- 把闲置的 Xbox Series X|S 作为本地 LLM 推理设备
+- 在局域网内通过 OpenAI 兼容端点调用控制台上的模型
+- 在游戏主机上做 SD-Turbo 图像生成实验
 
 ## 场景标签
 
-`推理引擎` `图像生成` `微调` · 领域:内容生成
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: xllama is a free, MIT-licensed open-source project for running local language models on Xbox Series X|S in Developer
+> L57: - **LAN API** — OpenAI-compatible and native Ollama chat (`/api/chat`, `/api/generate`, `/api/ps`) on your local ne
 > L113: Two backends, dispatched per model at runtime: GGUF through llama.cpp, everything else through ONNX Runtime GenAI 
-> L56: - **Chat** — multi-turn pad UI with the default LFM2.5-350M model, plus other catalogue models you download.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `02848a192fdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `147059c4b220` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gujord/OpenAPI-MCP) · [官网](https://github.com/gujord/OpenAPI-MCP) · 个人维护
 
-**把 OpenAPI 规范动态转成 MCP 工具的代理服务器，供 AI agent 调外部 API**
+**把 OpenAPI 规格转成 MCP 工具的代理，供 AI agent 调用外部 API**
 
-基于 FastMCP 构建的 MCP 代理服务器：读取远程 URL 或本地 JSON/YAML 格式的 OpenAPI 规范，把其中的 API 操作注册为可调用的 MCP 工具，并把组件模式转为资源、按操作生成提示词，使 AI agent 无需自写 API 包装即可访问外部服务。支持 stdio、MCP HTTP（streamable）与 SSE（已标记弃用）三种传输，提供 OAuth2、用户名/密码及自定义请求头三类认证方式，通过环境变量配置，可同时运行多个 API 服务端。面向接入 Claude Desktop、Cursor、Windsurf 等 MCP 客户端的开发者。
+运行在 MCP 客户端与上游 API 之间的代理服务器：读取 OpenAPI 文档（本地 JSON/YAML 或 HTTP URL），把允许的操作暴露为 MCP 工具，并生成 schema 资源、用法提示与 dry_run 请求预览。基于 FastMCP 实现 stdio/HTTP/SSE 传输；默认不暴露任何操作，需通过白名单显式放行；支持静态头、OAuth 客户端凭据、用户名密码三种上游认证。限制：不支持 form/multipart/XML 请求体与外部 schema 引用，暂无按用户授权层。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 将 OpenAPI 操作自动注册为 MCP 工具，名称/摘要/模式从规范自动派生
-- 支持 stdio、MCP HTTP 流式传输与 SSE（SSE 已标记弃用）
-- OAuth2 Client Credentials、用户名/密码与自定义认证头三种认证，带令牌缓存
-- 支持加载本地 JSON/YAML 规范与多 API 服务并行运行
+- 把 OpenAPI 操作动态映射为 MCP 工具，无需为每个 API 写封装
+- 默认零暴露，需 MCP_ALLOWED_OPERATIONS 白名单显式放行
+- dry_run 参数返回未执行的请求预览
+- 支持 stdio/HTTP/SSE 传输与静态头、OAuth、账号密码三种上游认证
 
 ## 适用场景
 
-- 让 Claude Desktop 等 MCP 客户端直接调用某个 REST API 而不用写包装代码
-- 为需要 API key 或 OAuth2 的外部服务快速暴露 MCP 工具
-- 同时代理多个 OpenAPI 服务并以工具名前缀区分
+- 让支持 MCP 的客户端（如 Claude Desktop）调用已有 REST API
+- 按白名单安全地暴露内部 API 的部分只读操作
+- 接入带 API Key 或 OAuth 凭据的上游服务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/MCP 工具集成
 
 ## 证据(README 行号)
 
-> L10: **The OpenAPI-MCP proxy translates OpenAPI specs into MCP tools, enabling AI agents to access external APIs without
-> L16: The OpenAPI to Model Context Protocol (MCP) proxy server bridges the gap between AI agents and external APIs by **d
-> L18: Built with **FastMCP** following official MCP patterns and best practices, the server provides:
+> L7: OpenAPI-MCP exposes operations from an OpenAPI document as MCP tools. It also
+> L9: FastMCP for MCP transport and tool registration.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `4a655d727c25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `50b5425ccf57` · [字段定义](../../DATASET.md)*

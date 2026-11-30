@@ -2,9 +2,9 @@
 
 ⭐ 176 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/Malitha123/awesome-video-self-supervised-learning) · 组织维护
 
-**视频自监督学习论文清单：按年份整理方法与综述资源**
+**视频自监督学习方法论文策展清单（源自综述论文）**
 
-源自作者综述论文《Unifying Video Self-Supervised Learning across Families of Tasks: A Survey》的文献清单仓库：按发表年份组织视频自监督学习（VideoSSL）方法条目，另设 Surveys 与 Benchmarking 板块，覆盖动作识别、视频检索等下游任务相关论文。每条含作者、出处与论文/代码链接，并提供可搜索网站版本，支持通过 pull request 协作补充。无安装运行步骤，以浏览查阅为主。
+源自作者综述论文《Unifying Video Self-Supervised Learning across Families of Tasks: A Survey》的论文清单，按发表年份组织视频自监督学习（Video SSL）方法，覆盖动作识别、视频检索等下游任务相关研究，并单独列出 Surveys 与 Benchmarking 两个板块；条目附论文链接与部分代码仓库链接，同时提供可搜索的在线网站版本，作者声明持续更新并接受社区 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按发表年份组织 VideoSSL 方法条目（含 2026 年 CVPR/ICLR/ECCV 论文）
-- 设 Surveys 与 Benchmarking 两个独立板块
-- 多数条目附论文、代码或项目页链接
-- 提供带搜索与统计功能的配套网站
+- 条目按发表年份组织，附论文与代码仓库链接
+- 含 Surveys 与 Benchmarking 独立分类板块
+- 提供带搜索与统计功能的在线网站版本
+- 配套综述论文给出方法分类与评估
 
 ## 适用场景
 
-- 入门视频自监督学习时按年份查阅方法脉络
-- 调研 VideoSSL 综述与基准评测论文
-- 查找某篇 SSL 方法的论文与代码入口
+- 入门视频自监督学习领域时查找代表性论文
+- 科研中调研 Video SSL 方法的分类与最新进展
+- 寻找方法对应的开源代码实现
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: # `Awesome Video Self-Supervised Learning (Video SSL / VideoSSL)`
+> L3: Our Paper
 > L17: This repository contains a collection of state-of-the-art self-supervised learning in video approaches for various 
-> L37: ### Contents
+> L31: In this repository, we have gathered some of the most promising self-supervised learning approaches for video analy
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e2707f05aa8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4e205d5cc8de` · [字段定义](../../DATASET.md)*

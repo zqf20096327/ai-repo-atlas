@@ -2,15 +2,15 @@
 
 ⭐ 53 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/fadelabs/phantom) · [官网](https://fadelab.net?utm_source=github&utm_medium=repo) · 组织维护
 
-**给 AI 助手的音频混音/母带测量工具集（CLI/库/MCP）**
+**给混音/母带工作流的音频测量工具，为 AI 助手提供证据**
 
-面向音频工程的分析工具链：测量混音或分轨文件的响度、频谱平衡、立体声与相位、频率掩蔽，与参考文件或 9 种流派目标对比，检测削波、直流偏移、电源哼声等问题；可选 extras 提供 Pedalboard 修正处理、Matchering 参考匹配与 Demucs 分离。形态包括命令行、Python 库和暴露 20 个工具的 MCP 服务器，并附带 Claude Code 插件（5 个技能）及 Reaper/Ableton Live 的 MCP 桥接安装命令。仅支持 macOS/Linux（Python 3.10–3.13，Essentia 依赖无 Windows wheel），分析在本地运行。
+Phantom 是一个音频测量工具：通过 CLI、Python 库或 MCP 服务器运行，测量响度、频谱平衡、立体声、相位与频率掩蔽，并可对比参考曲目。核心分析不依赖 AI 助手；通过 MCP 服务器暴露 20 个工具供 Claude Code 等 MCP 客户端调用，附带的五个 Claude Code 技能用于解读测量结果与规划混音；另有 Reaper 和 Ableton Live 的独立 MCP 集成可在 DAW 内操作。支持 macOS/Linux 与 Python 3.11–3.13，Windows 不支持；分析在本地运行，输出目录受限制，并提供 40 个 PHANTOM_* 环境变量做配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- MCP 服务器暴露 20 个音频分析/处理工具
-- 与参考文件或 9 种内置流派 profile 对比
-- Claude Code 插件提供 5 个混音/母带技能
-- phantom setup-reaper / setup-ableton 安装 DAW 桥接
+- MCP 服务器暴露 20 个测量/对比/处理工具（stdio）
+- Claude Code 插件提供 5 个混音/母带相关技能
+- 9 个内置流派参考档位，支持参考曲目对比与掩蔽排查
+- 可选 processing/matching/separation extra（Pedalboard、Matchering、Demucs）
 
 ## 适用场景
 
-- 混音前批量诊断分轨的削波、噪声与极性问题
-- 让 AI 助手基于测量证据提出混音/母带方案
-- 在 Reaper/Ableton 工作流中导出—测量—修改—复测
+- 混音前检查录音的削波、直流偏移、极性等问题
+- 将混音与参考曲目做响度和频带平衡对比
+- 批量分析多轨 stems 找出频率冲突并排查掩蔽
+- 通过 MCP 让 AI 助手在 Reaper/Ableton 会话中读取测量并驱动操作
 
 ## 场景标签
 
- · 领域:音频工程/音乐制作
+ · 领域:音频工程/音乐制作工具
 
 ## 证据(README 行号)
 
+> L3: Phantom measures audio and gives an AI assistant evidence to work with. Analyze a mix or a folder of stems, compare 
 > L5: Use it as a command-line tool, a Python library, or an MCP server. The Claude Code plugin adds five skills for inter
 > L39: The MCP server exposes 20 tools over stdio:
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c26481ab4a3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `c3f902114991` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 521 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](https://viveknaskar.github.io/everything-ai-ml/) · 个人维护
 
-**面向 AI/ML 学习者的生成式 AI 与机器学习资源清单**
+**面向 AI 学习者的生成式 AI 与机器学习资源清单**
 
-按主题与学习路线组织的 AI/ML 学习资源集合：覆盖机器学习基础概念、数学与 Python 基础、分阶段学习路线图（从 Python 到 MLOps 与论文阅读）、生成式 AI、提示工程、RAG、微调，以及 LangChain/LangGraph/CrewAI/Google ADK 等框架的课程与文档链接。以交互式 cheatsheet 网站形式提供浏览，本身不包含可运行代码。
+以清单形式组织的 AI/ML 学习资源集合，覆盖核心概念、数学基础、学习路线图（Python→数学→ML 基础→实战→专精→MLOps→论文阅读）、生成式 AI、提示工程、RAG、微调与 Agent 框架等主题，条目为外部课程、文档、教程、书籍与可视化工具的链接。另提供 GitHub Pages 托管的交互式 cheatsheet 入口。仓库本体不含代码或安装步骤，内容为静态编目。
 
 ## 筛选速览
 
@@ -15,30 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7 个阶段的 AI/ML 学习路线图（Python→数学→ML→实践→专精→MLOps→论文）
-- 按主题分类的课程/文档/可视化资源链接（RAG、微调、提示工程、Agent 框架）
-- 提供 GitHub Pages 交互式 cheatsheet 浏览
+- 按七步学习路线图组织资源（Python/数学/ML/实战/专精/MLOps/论文）
+- 覆盖提示工程、RAG、微调、LangChain/LangGraph/CrewAI/ADK 等框架的资源条目
+- 收录 CNN/Transformer 等交互式可视化解释工具
+- 提供 GitHub Pages 在线浏览版 cheatsheet
 
 ## 适用场景
 
-- 按路线图系统学习机器学习与生成式 AI
-- 查找 RAG、微调、Agent 框架相关的课程与官方文档
-- 为团队培训挑选 AI/ML 学习材料
+- 想系统入门机器学习时按路线图找课程
+- 查找 LangChain、RAG、微调等专题的学习资料
+- 找 Transformer 等概念的交互式可视化讲解
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: A curated collection of learning resources for Generative AI, Machine Learning, Agentic AI, and related topics.
-> L49: ## AI/ML Roadmap
-> L164: ## Frameworks
+> L7: > **Browse the interactive cheatsheet:** viveknaskar.github.io/everything-ai-ml
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `68a4ac1720a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `10f2445e71e7` · [字段定义](../../DATASET.md)*

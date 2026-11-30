@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/OrderLab/TrainCheck) · [官网](http://orderlab.io/TrainCheck/) · 组织维护
 
-**AI 训练可观测性框架：学习健康运行的不变量并检测静默错误**
+**AI 训练的观测框架：学习健康运行的不变量以捕获静默训练错误**
 
-面向 PyTorch 训练脚本的可观测性工具，通过追踪 PyTorch API 调用与模型状态变化，从已知正常的参考运行中推断不变量（invariants），再据此检查新训练运行是否违反这些不变量，从而在损失曲线或最终指标显示异常之前发现训练行为问题。工作流分四步：采集参考轨迹、推断不变量、采集目标轨迹、在线或离线检查，结果输出失败日志与 report.html 摘要。以 pip 包提供，支持 CUDA/conda/源码安装（详见安装指南）。项目处于活跃开发阶段，有 OSDI 2025 论文。
+TrainCheck 通过追踪 PyTorch API 调用与模型状态变化，先从一次可信的参考运行中学习不变量，再用这些不变量检查新的训练运行，从而在损失曲线或最终指标显现异常之前发现静默训练错误。使用方式为记录参考运行（traincheck-collect）→ 推断不变量（traincheck-infer）→ 检查目标运行并生成 HTML 报告。要求 Python 3.10+，从 PyPI 安装；使用 SGD momentum 的模型追踪需暂时从 main 分支源码安装。项目由密歇根大学团队维护，论文发表于 OSDI 2025，通过 OSDI Artifact Evaluation。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从参考运行自动推断训练不变量
+- 学习健康运行的不变量并对新运行做检查，捕获静默训练错误
 - 追踪 PyTorch API 调用与模型状态变化
-- 支持 traincheck-onlinecheck 在线检查与离线检查
-- 输出失败日志与 report.html 结果摘要
+- 三步 CLI 工作流：collect → infer → check，输出 HTML 报告
+- 支持实时检查与步采样
 
 ## 适用场景
 
-- 训练前先用正常脚本学习不变量，再检测新运行中的静默错误
-- 在损失曲线显示异常前检查训练行为
-- 为深度学习训练流程添加可观测性检查
+- 在长训练任务前用短运行验证训练代码的正确性
+- 排查损失曲线显现之前的静默训练 bug
+- 对比同一脚本不同设置下的两次运行行为是否一致
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3:  TrainCheck: Invariant Checking for AI Training
 > L8: TrainCheck catches silent training bugs by learning what a healthy run does, then checking a new run against those l
-> L100: @inproceedings{TrainCheckOSDI2025,
+> L58: TrainCheck is under active development. Please join our Discord server, file a GitHub issue, or email traincheck@um
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `94992f7551e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `53f6f286b5ff` · [字段定义](../../DATASET.md)*

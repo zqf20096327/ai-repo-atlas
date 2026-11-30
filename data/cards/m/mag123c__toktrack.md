@@ -2,9 +2,9 @@
 
 ⭐ 195 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
 
-**聚合多款 AI 编程 CLI 的 token 用量与成本追踪工具**
+**为使用 AI 编码 CLI 的开发者统一追踪 token 用量与成本**
 
-用 Rust 编写的 CLI 工具，读取本机各 AI 编程 CLI（Claude Code、Codex CLI、Gemini CLI、Copilot CLI 等 9 种）的会话文件，汇总 token 用量与成本，提供 TUI 仪表盘、daily/weekly/monthly 命令、JSON 输出与 SVG 报告。核心机制是持久化缓存：按日汇总写入 ~/.toktrack 缓存且历史日期不可变，使用量记录在源 CLI 删除会话文件后仍可查询；支持 SSH 远程同步 Codex 日志、自定义价格表、shell 提示符显示当日花费。
+用 Rust 编写的 CLI/TUI 工具，聚合 Claude Code、Copilot CLI、Codex CLI、Gemini CLI、Qwen Code 等多个 AI 编码 CLI 的会话日志，读取本地 JSONL/db 文件后计算 token 与费用，提供五标签 TUI 面板、daily/weekly/monthly/stats 命令、JSON 输出、SVG 用量报告与 shell prompt 集成。核心机制是持久化缓存：每日汇总写入 ~/.toktrack 且不可变，故在源 CLI（如 Claude Code 默认 30 天清理）删除原始会话文件后历史仍可查；成本对无自带价格的来源按 LiteLLM 牌价估算并以 ~ 标记，支持定价自定义与远程 Codex 日志的 ssh/rsync 同步。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 读取 9 种 AI 编程 CLI 的会话文件并统一汇总
-- 持久化缓存按日冻结，源 CLI 删除会话文件后历史仍可查
-- simd-json + rayon 并行解析，缓存查询约 0.04s
-- toktrack audit 按来源/日期标注 live / cache-only / missing
+- 持久化缓存使成本历史在 CLI 删除会话文件后仍保留，audit 命令可逐日核对数据状态
+- 一个面板聚合 10 种 AI 编码 CLI 的 token 与费用数据
+- simd-json + rayon 并行解析，冷启动约 1 秒、缓存查询约 0.04 秒
+- 支持远程 Codex 日志经 ssh/rsync 同步与自定义定价文件
 
 ## 适用场景
 
-- 统计我在多个 AI 编程 CLI 上的总 token 花费
-- Claude Code 30 天自动删除会话后仍想查历史成本
-- 按项目维度查看每天、每个模型的用量明细
-- 把远程服务器上的 Codex 会话日志同步进来一起统计
+- 查证几个月前在 Claude Code 上的总花费（原始日志已被清理）
+- 把多个 AI 编码 CLI 的支出汇总到一个仪表盘按项目查看
+- 在 shell 提示符里实时显示当日 AI 花费
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 用量监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L11: **The token & cost tracker that never loses your history.** Most tools re-read your CLI's session files on every ru
 > L13: Track usage across **all your AI coding CLIs** — Claude Code, GitHub Copilot CLI, Codex CLI, Gemini CLI, Qwen Code,
+> L171: |CLI|Status|Data Location|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `7aa4c6e2bc19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5288730e6d21` · [字段定义](../../DATASET.md)*

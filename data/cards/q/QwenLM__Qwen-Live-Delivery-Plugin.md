@@ -2,9 +2,9 @@
 
 ⭐ 52 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/QwenLM/Qwen-Live-Delivery-Plugin) · 组织维护 · 中文 README
 
-**Codex CLI 长任务持续交付与人机协同插件**
+**面向 Codex 等 agent 的边交付边纠偏任务插件**
 
-由 Qwen 团队维护的轻量级插件，面向 Codex CLI 的长时任务场景：引导 Agent 先交付最小可用版本、逐版本迭代并保留完整版本快照。由三部分组成——$ld:go 技能引导迭代规划、MCP 工具（ld_begin/ld_publish/ld_status/ld_done）管理交付状态与预算、生命周期 Hook 在会话恢复与工具调用后注入用户反馈。附本地浏览器工作台，支持预览下载版本、追加需求、调整预算或停止任务。安装不包含模型与 API key，使用 Codex 自身的模型与认证；仅支持 Linux/macOS、Node.js 22+，版本 0.1.0，测试于 Codex 0.166.0/0.167.1。
+面向长时任务的轻量插件，让 agent 在执行过程中持续交付可用版本，用户可随时追加需求并调整方向（human-in-the-loop）。由三个模块组成：引导 agent 做最小可用版本的 Live Delivery Skill（$ld:go）、用 ld_begin/ld_publish/ld_status/ld_done 管理交付计划与版本快照的 MCP、以及在续轮或工具调用后把用户反馈注入上下文并阻止过早结束的 Lifecycle Hooks。附带本地浏览器工作台，用于查看进度、预览下载版本、发送需求与调整预算。首发支持 Codex CLI（Linux/macOS，Node.js 22+），Qwen Code 与 Claude Code 仅支持 CLI 启动任务；不附带模型或 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三模块：Live Delivery Skill + MCP 交付工具 + 生命周期 Hooks
-- 本地浏览器工作台：预览/下载版本、追加需求、调预算、停止任务
-- 版本快照保留与时间预算控制（最长 7 天）
-- 安装复用 Codex 的模型与认证，不内置模型/API key
+- 三模块机制：Skill 引导 + MCP 交付状态管理 + Hooks 反馈注入
+- 保留完整版本快照与预览条目，预算耗尽或停止后已交付版本仍可用
+- 本地浏览器工作台：预览/下载版本、发送需求、调整时间预算（最长 7 天）
+- 同一 Codex 线程可中断续传以接收新消息
 
 ## 适用场景
 
-- 让 Codex 长时间开发项目的同时逐版本验收成果
-- 任务中途随时补充需求并让 Agent 纳入后续版本
-- 在浏览器工作台预览、下载与回溯历史交付版本
+- 让 agent 长时间跑任务时随时插手改方向
+- 逐步迭代网站/工具类项目，每个版本都能试用后再提需求
+- 给 agent 设时间预算，到点自动收尾
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Available at launch: Codex CLI** · **Supported platforms: Linux · macOS** · Node.js 22+
 > L11: As long-horizon AI agents become increasingly mainstream, a very real concern remains: have you ever felt uneasy ha
+> L13: 1. **Live Delivery Skill** (`$ld:go`): Guides the Agent to choose a minimal usable first version, plan each next ve
+> L75: Run `claude plugin marketplace add QwenLM/Qwen-Live-Delivery-Plugin` and `claude plugin install ld@qwen-live-delive
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `fad95f1a8f68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `422f49ea071c` · [字段定义](../../DATASET.md)*

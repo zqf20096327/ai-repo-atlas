@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/dcc123456/browser-copilot) · [官网](https://dcc123456.github.io/browser-copilot/) · 个人维护 · 中文 README
 
-**Chrome 侧栏 AI 助手：读取当前页面并代你点击、填表、执行流程**
+**读页面并代为操作的 Chrome/Firefox AI 侧边栏浏览器自动化扩展**
 
-Chrome（Manifest V3）侧边栏扩展，接入任意 OpenAI 兼容端点（DeepSeek、火山方舟、OpenRouter、本地 Ollama/LM Studio 等，自带 key）。读取当前页内容后代用户执行操作：点击、输入、填表、切标签页、走完多步流程；提供四种自主级别（纯聊天到全自动），半自动下每个动作需用户确认。支持可复用 Skills、可视化录制工作流（56 种块类型）、定时任务、Feishu/Lark 远程指令、通过本地适配器向 Claude Code/Codex 等 MCP 客户端提供浏览器工具箱。本地存储、无遥测。安装方式为下载 release zip 解压加载，或 Node 20+ 从源码构建；需模型支持 function calling 才能自主操作。
+以浏览器扩展形式运行的 AI 自动化助手：侧边栏读取当前页面并按用户授权执行点击、填表、切换标签等操作；含 56 种块类型的工作流编辑器、定时任务（cron）、工作流市场、飞书/Lark 集成及本地 MCP 服务器供 Claude Code 等编码代理驱动真实浏览器。模型侧支持任意 OpenAI 兼容端点（预设 DeepSeek/Ollama 等），要求模型支持 function calling。四档自主级别从纯对话到全自动，风险操作默认需确认。Chrome 需 116+，Firefox 需 128+ 未签名构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Chrome（Manifest V3）侧边栏扩展，接入任意 OpenAI 兼容端点（Deep
 
 ## 能力要点
 
-- 四种自主级别：纯聊天/只读/半自动审批/全自动
-- 工作流可视化录制（56 种块类型）+ 定时/快捷键/匹配页面触发
-- 通过本地适配器向 Claude Code/Codex/Trae 等 MCP 客户端提供浏览器工具箱
-- 任意 OpenAI 兼容端点多供应商接入，数据本地文件存储、无遥测
+- 自然语言代理读取页面并执行点击/填表/切换标签等操作
+- 56 种块类型的工作流编辑器，支持录制、AI 生成与定时 cron 触发
+- 本地 MCP 服务器使 Claude Code 等编码代理可驱动真实浏览器
+- 四档自主级别；密码经 get_secret 本地填充，模型不可见
 
 ## 适用场景
 
-- 让 AI 代填表单、走完下单或设置流程，逐步审批每个点击
-- 把重复性标准（评审清单、风格指南）做成一键 Skill 应用到页面
-- 录制成工作流并定时/触发式自动执行
-- 在飞书群里远程下达指令，让浏览器里的任务执行并回报结果
+- 按已保存资料自动填写网页表单
+- 把重复操作录制或生成为一键工作流并定时执行
+- 让编码代理通过 MCP 操控本机真实浏览器会话
+- 结合已登录会话走完整个下单或配置流程
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: Your AI assistant that actually _uses_ the web for you. Open the side panel,
-> L15: - 🧠 **Works with the model you already use.** Any OpenAI-compatible endpoint:
-> L42: - 🤝 **Your coding agent can drive it too.** Claude Code, Codex, Trae — any
+> L10: **Browser Copilot is an AI browser-automation extension for Chrome and Firefox.**
+> L13: your existing tabs and login sessions, supports any OpenAI-compatible model,
+> L33: |Integration|MCP local access|Let coding agents such as Claude Code drive your real Chrome|Settings → Local agent a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `acf62bb06fcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `afb71ad2963b` · [字段定义](../../DATASET.md)*

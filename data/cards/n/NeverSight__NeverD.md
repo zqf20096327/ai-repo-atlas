@@ -1,36 +1,36 @@
 # NeverSight/NeverD
 
-⭐ 117 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
+⭐ 117 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/NeverSight/NeverD) · 组织维护 · 中文 README
 
-**给逆向工程师与 AI agent 用的二进制分析与反编译引擎**
+**面向 AI agent 的二进制分析与反编译引擎，基于 LLVM 一对一提升**
 
-基于 LLVM 的原生程序与智能合约分析/反编译引擎，围绕 1:1 指令级提升构建，加载 PE/ELF/Mach-O、EVM 字节码与 Solana SBF ELF，手写语义 lifter，严格模式下未支持的指令抛错而非猜测。输出 LLVM IR、C、Rust、Solidity 面向的重构或改写后的二进制；单条流水线提供 lift、decompile、patch 多出口。CLI、集成方与 AI agent 通过纯 C API 使用同一引擎 libneverd。标注 WIP，改写与移动端恢复等路径为实验性。
+NeverD 是围绕指令级 1:1 提升构建的原生程序与智能合约分析/反编译引擎，读取 PE/ELF/Mach-O、EVM 字节码与 Solana SBF ELF，解码后经 Low/Med/High IR 输出 LLVM IR、C、Rust、Solidity 或重写二进制，默认严格模式下未支持的指令抛出异常而非猜测。CLI、集成方与 AI agent 通过纯 C API 使用同一引擎库 libneverd，另提供 C 与 Python SDK。构建需 CMake/Ninja/C++20 编译器，LLVM fork 需本地编译（约 30–60 分钟）或使用预编译包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1:1 指令级提升，手写语义 lifter，严格模式默认开启
-- 一条流水线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→改写二进制
-- 纯 C API 供 CLI、集成方与 AI agent 共用，输出结构化 JSON 分析
-- 覆盖 x86-64/i386/AArch64/ARM32/EVM/SBF，含 RISC-V、PowerPC、MIPS 档位
+- 1:1 指令级提升，手写语义，严格模式默认开启
+- 一条流水线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
+- 纯 C API 供 CLI、集成方与 AI agent 共用，输出结构化 C/IR/JSON
+- 实验性移动端源码恢复：Android APK/DEX→Java，iOS IPA→C/Objective-C/Swift
 
 ## 适用场景
 
-- 对原生二进制做反编译并恢复为 C/LLVM IR
-- 分析历史 EVM 合约字节码并输出 Solidity 面向代码
-- 为 Android/iOS 应用做实验性源码恢复
-- 给 AI agent 提供确定性的二进制分析接口
+- 对 PE/ELF/Mach-O 二进制做反编译与控制流恢复
+- 反编译 EVM 智能合约字节码与 Solana SBF 程序
+- 让 AI agent 通过 C API 读取结构化分析结果
+- Android/iOS 应用做实验性源码恢复
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L22: NeverD is a native and smart-contract analysis/decompilation engine built around **1:1 instruction-level lifting**.
 > L26: CLI tools, integrators, and AI agents use one engine — **`libneverd`** — through a **pure C API**. They do not link
 > L33: - **LLM-friendly** — structured C, LLVM IR, and JSON analysis through a pure C API with deterministic errors
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `c19880bb3c7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `9514ab007004` · [字段定义](../../DATASET.md)*

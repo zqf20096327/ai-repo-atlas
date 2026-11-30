@@ -1,10 +1,10 @@
 # jdaln/dgx-spark-inference-stack
 
-⭐ 52 · JavaScript · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/jdaln/dgx-spark-inference-stack) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/jdaln/dgx-spark-inference-stack) · 个人维护
 
-**单台 DGX Spark 上的 LLM 推理服务栈：OpenAI 兼容 API 按需启停模型**
+**DGX Spark 单机 LLM 推理栈：按需启动模型并提供 API**
 
-面向单台 NVIDIA DGX Spark（GB10）的自托管推理栈：nginx 网关接收请求，校验 API key 后由 waker 服务按需启动对应的 vLLM 模型容器，模型独占 GPU、闲置 20 分钟后停止，另可常驻一个小型工具模型。GPU 被占用时返回 HTTP 429 并附释放信息。通过 docker compose 部署，需本地构建模型镜像、预先下载权重（每个 2-80GB），支持 Qwen、Gemma、GPT-OSS 等 10 个模型。限单机，双节点未测试，属爱好项目。
+面向单台 NVIDIA DGX Spark（GB10，128GB 内存）的本地 LLM 服务栈：nginx 网关暴露 OpenAI 兼容 API，请求校验 API key 后由 waker 服务按需启动对应模型容器，模型独占 GPU、闲置 20 分钟后停止，可另驻留一个小型工具模型处理会话标题等轻任务。GPU 被占用时返回 429 并附带释放时间。含 11 个模型的目录、下载权重脚本、测试与基准脚本及安全加固文档。项目自述为业余项目，仅支持单机，双机未测试。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 请求驱动的模型启停：首次请求启动模型，闲置 20 分钟后停止
-- nginx 网关 + 校验器 + waker 架构，GPU 被占时返回 HTTP 429 附释放信息
-- 10 个模型基于 vLLM 运行，含常驻工具模型与多语言/图像模型
-- 模型容器无网络访问，含 seccomp 与容器加固文档
+- OpenAI 兼容 API 网关，API key 校验与请求规范化
+- 模型按需启动，闲置 20 分钟自动停止，GPU 独占
+- 被占用时返回 HTTP 429 并附带占用模型与释放时间
+- 支持 chat、streaming 与 tool calls 的测试脚本
 
 ## 适用场景
 
-- 在家用 DGX Spark 上自托管 OpenAI 兼容的 LLM API
-- 按需启停模型以在单卡上轮流服务多个模型
-- 与 ComfyUI 共享 GPU 的本地推理环境
+- 在桌面 DGX Spark 上给局域网内应用提供 LLM 服务
+- 多个模型按需切换、控制显存占用
+- 通过 SSH 端口转发从远程机器访问本地推理网关
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: Serves LLMs from one NVIDIA DGX Spark over an OpenAI-compatible API. A model starts on the
+> L10: This is a hobby project for a single DGX Spark. Two-node setups are untested.
 > L14: An nginx gateway on port `8009` takes every request. A request validator checks the API
-> L61: docker build -t vllm-node-mxfp4 -f custom-docker-containers/vllm-node-mxfp4/Dockerfile .
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f99643ef2440` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c59baf0d9cce` · [字段定义](../../DATASET.md)*

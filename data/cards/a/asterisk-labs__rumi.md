@@ -2,16 +2,16 @@
 
 ⭐ 56 · C · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
-**面向 AI4EO 的无状态栅格存储格式，按帧切分影像与数据立方**
+**AI4EO 遥感栅格的无状态存储库：按帧切片读取**
 
-面向 AI 遥感（AI4EO）的栅格存储库：把影像 (B, Y, X) 或带时间的立方 (T, B, Y, X) 切成独立压缩的帧，索引保存在小型外置头文件中，读取时只取所需帧。支持 einops 记法的存储布局、GeoZL 编码（唯一支持编解码器，帧级可变压缩图）、read_many 并发读取多文件窗口、多线程解码与零拷贝数组（NumPy/PyTorch/JAX/TensorFlow，DLPack）。通过 Karu 可从本地、HTTP、S3、GCS、Azure、Hugging Face 等位置读取，并提供 C API。README 声明 1.0 前格式可能变化。
+面向 AI 对地观测（AI4EO）场景的栅格存储库：将 Image (B,Y,X) 或 Cube (T,B,Y,X) 切成独立压缩的 GeoZL 帧，索引保存在小型外部头中，读取时只取所需帧。支持 einops 记法描述重排模式、read_many 并发批量读取、多线程解码，以及经 CUDA/Metal 直接写入 GPU 显存，通过 DLPack 向 PyTorch、JAX、CuPy、NumPy、TensorFlow 提供零拷贝数组。提供 Python/R/Julia/JS 绑定与 C API，可从本地、HTTP、S3 等来源读取。格式在 1.0 前可能变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | BSD-3-Clause |
+| 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按帧独立压缩 + 外置头索引，读取仅取所需帧
-- einops 记法定义瓦片存储布局
-- read_many 并发读取多文件窗口，适配训练数据加载
-- DLPack 零拷贝支持 NumPy/PyTorch/JAX/TensorFlow，21 种 dtype
+- GeoZL 帧切片 + 外部头索引，读取只取所需帧
+- 经 DLPack 向 PyTorch/JAX/TensorFlow/NumPy 提供零拷贝数组，含 21 种 dtype
+- read_many 一次并发读取多文件窗口，适配训练数据加载器
+- Linux 经 CUDA、macOS 经 Metal 直接 GPU 读取
 
 ## 适用场景
 
-- 为深度学习训练提供高效读取的遥感影像存储
-- 管理带时间维度的影像立方数据
-- 从 S3/GCS/Azure/Hugging Face 等远程位置直接读取栅格
+- 为遥感深度学习训练构建按需读取的数据加载器
+- 在云存储（S3/GCS/Azure/Hugging Face）上存取 GeoTIFF 类栅格数据
+- 在 GPU 训练管线中避免 CPU 中转拷贝
+- 从 Python/R/Julia/JavaScript 读写同一栅格格式
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L10: Rumi is stateless raster storage for AI4EO. It cuts an Image or a Cube into independently
-> L25: - **Minibatches in one call**, with `read_many` fetching windows from many files
-> L26:  concurrently, ideal for training data loaders.
+> L10: Rumi is stateless raster storage for AI4EO. It cuts an Image or a Cube into
+> L24: - **Minibatches in one call**, with `read_many` fetching windows from many files
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `1ce43d2f326e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c057bd97c373` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 52 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/DiffoHQ/diffo) · [官网](https://diffo.io) · 组织维护
 
-**本地运行的代码审查工具：阅读 agent 代码并让 agent 在行内回应**
+**本地分层阅读 agent 代码并在线提问的代码评审工具**
 
-面向使用 AI 编码 agent 的开发者的本地代码审查工具：以分层顺序呈现 diff，允许在任何一行提问，由已接入的 agent（通过 diffo CLI 保持连接）在行内回答、解释并直接修复；也可签出 GitHub PR 到独立 worktree，读完将审查意见提交回 GitHub。单进程绑定 loopback 运行，无账号、无云端、无模型 API，自己不生成 agent。通过 npx skills 安装，需 Node>=24 与 git；PR 审查需 GitHub CLI 登录。核心 Apache-2.0，计划推出付费托管团队版。
+Diffo 是一个本地运行的代码评审工具：把 agent 写出的变更整理为分层阅读计划（可按 Importance 只保留关键路径），评审者在任意行提问，原 agent 在线程中作答并直接修改，diff 随阅读实时更新。支持在提交前评审未提交代码、review 分支差异，或将 GitHub PR 检出到独立 worktree 并把评审回传 GitHub；可加入多个评审 agent 作为子代理。运行需 Node ≥24 与 git，本机进程绑定 loopback，不调用模型 API；PR 评审需 GitHub CLI 登录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- diff 按阅读顺序分层展示，每层含标题、摘要与文件
-- 行内提问由写代码的 agent 回答并直接落修复到当前 diff
-- GitHub PR 独立 worktree 签出，审查完成后提交回 GitHub
-- 本地单进程、绑定 loopback，不调用模型 API，遥测可一条命令关闭
+- 变更按阅读顺序分层，可按 Importance 只评审关键路径
+- 行内提问由写代码的 agent 在线程中回答并修改，区分 Question 与 Change
+- 可添加多个专项评审 agent（Security、Blast radius 等）作为子代理
+- PR 检出到独立 worktree，评审草稿回传 GitHub，私有提问不出本机
 
 ## 适用场景
 
-- 审查 AI agent 刚写的代码并在行内继续对话让它修
-- 以分层阅读顺序审查多文件改动
-- 在本地审查他人 PR，私下问 agent、正式评论发 GitHub
+- 在 agent 写完代码、提交前进行人工评审
+- 阅读上万行的大型 PR 时只读关键路径
+- 评审 GitHub PR 时就地向 agent 追问并运行测试取证
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: read, and **the agent on the other end of every comment**: it answers on the line and fixes
-> L110: One process on your machine, bound to loopback: no account, no cloud, and no model API.
-> L113: of its own; the one you're already talking to stays attached through the `diffo` CLI, so
+> L7: Ask your agent for a review. You get the change in **layers**, in the order it should be
+> L120: Diffo isn't an AI reviewer. It doesn't grade your diff or leave generated nitpicks: you
+> L134: One process on your machine, bound to loopback: no account, no cloud, and no model API.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4242747caaac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `27ed44437129` · [字段定义](../../DATASET.md)*

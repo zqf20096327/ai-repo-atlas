@@ -1,10 +1,10 @@
 # maragudk/gai
 
-⭐ 55 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/maragudk/gai) · [官网](https://gai.maragu.dev) · 个人维护
+⭐ 55 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/maragudk/gai) · [官网](https://gai.maragu.dev) · 组织维护
 
-**Go 语言 AI 库：统一接口调用各家 LLM 并做模型评测**
+**帮助 Go 开发者接入和使用 LLM 与其他 AI 模型的库**
 
-面向 Go 开发者的 AI 库，提供 OpenAI、Google、Anthropic 三种客户端实现，支持工具（tool）调用与自定义工具的对话流程。内置评测（evals）机制：通过 go test 运行样例，使用词法相似度与语义相似度打分器评分，结果输出到 evals.jsonl，并支持多模态图像描述评测。文档给出 GAI 概念与各厂商 SDK 术语的映射表。README 声明库处于开发中，已有功能可用但可能变更。
+一个正在开发中的 Go 语言库，为使用基础模型、大语言模型及其他 AI 模型提供统一接口。提供 OpenAI、Google、Anthropic 三家客户端实现，支持工具调用（含自定义工具），并内置 Evals 评测机制：通过 go test 运行评测，用词法相似度与语义相似度评分器对模型输出打分，支持多模态评测。README 中的术语表将 GAI 概念映射到三家供应商 SDK 的对应类型。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- OpenAI/Google/Anthropic 客户端实现
-- 工具调用与自定义工具示例
-- 评测框架：词法与语义相似度打分，输出 evals.jsonl
-- 多模态图像描述评测
-- GAI 概念与各家 SDK 的术语映射表
+- 提供 OpenAI、Google、Anthropic 三家客户端实现
+- 支持工具调用（Tools 与自定义 Tools）并附示例
+- 内置 Evals 评测框架，含词法/语义相似度评分器与多模态评测
+- 提供 GAI 概念到各家供应商 SDK 的术语映射表
 
 ## 适用场景
 
-- 在 Go 项目中以统一接口调用不同厂商的 LLM
-- 为模型构建带工具调用的对话程序
-- 用 go test 跑模型评测并记录结果
+- 在 Go 项目中统一接入多家 LLM 供应商
+- 为模型输出构建自动化评测（evals）并输出 jsonl 结果
+- 实现带工具调用的 LLM 应用
 
 ## 场景标签
 
-`模型评测` `模型网关` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L8: Go Artificial Intelligence (GAI) helps you work with foundational models, large language models, and other AI models
-> L66: Evals will only run with `go test -run TestEval ./...` and otherwise be skipped.
+> L26: These client implementations are available:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cfd7f590bce2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `46bf281821bb` · [字段定义](../../DATASET.md)*

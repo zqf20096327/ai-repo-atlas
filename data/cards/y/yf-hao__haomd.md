@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · 推送 2026-11-15 · [GitHub](https://github.com/yf-hao/haomd) · 个人维护 · 中文 README
 
-**带 AI 助手的跨平台 Markdown 桌面编辑器**
+**面向写作者的跨平台 AI Markdown 编辑器**
 
-基于 Tauri 2 + React + TypeScript 的 Markdown 编辑器，功能包括 CodeMirror 6 大文件编辑、多标签页、实时预览、自动保存、KaTeX 公式、Mermaid 图表、思维导图、内置 PDF 阅读器、媒体嵌入与导出 PDF/HTML/Word。AI 部分：可配置 Dify、OpenAI 兼容 API 等提供商，提供文档对话、选区问答、图片分析与全局记忆，需用户自配 API Key。开发环境要求 Node.js 18+ 与 Rust stable，从源码构建运行。
+基于 Tauri 2 + React + TypeScript 构建的跨平台 Markdown 编辑器，核心为 CodeMirror 6 编辑器，支持大文件编辑、多标签页、实时预览、自动保存与大纲导航。AI 部分作为可选功能：支持 Dify 与 OpenAI 兼容 API 提供商，提供文档对话、选区问答、图片视觉理解、全局记忆与对话压缩，需在设置中配置 API Key。另支持 KaTeX/Mermaid/思维导图渲染、音视频嵌入、浏览器版工作区，可导出 PDF/HTML/Word。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多提供商 AI 助手（Dify、OpenAI 兼容 API），支持文档对话、选区问答、图片分析
-- 基于 CodeMirror 6，支持大文件（>10MB）编辑
-- KaTeX/Mermaid/思维导图可视化，导出 PDF/HTML/Word
-- 多标签页、大纲导航、基于目录的会话管理与全局记忆
+- 基于 CodeMirror 6，支持大文件（>10MB）编辑与多标签页
+- AI 助手支持 Dify（默认）与 OpenAI 兼容 API，含文档对话、选区问答、视觉理解、全局记忆
+- KaTeX、Mermaid、思维导图渲染及 PDF/HTML/Word 导出
+- 音频、视频、图片可直接嵌入 Markdown 播放/显示
 
 ## 适用场景
 
-- 日常写作与 Markdown 文档编辑，配合 AI 问答润色
-- 在编辑器内让 AI 分析文档内容或选中文本
-- 撰写包含公式、图表和思维导图的技术文档并导出
+- 需要 AI 辅助问答和摘要的 Markdown 文档写作
+- 撰写含数学公式、流程图、思维导图的技术文档
+- 在编辑器内直接阅读 PDF 并做选词翻译
+- 导出为 PDF/HTML/Word 分享文档
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4: 高性能、跨平台的 Markdown 编辑器，基于 Tauri 2 + React + TypeScript 构建。具备实时预览、AI 助手集成、可视化图表、多标签页编辑和离线优先体验。
-> L27: ### AI 助手
-> L132: > **注意**：使用 AI 功能需要在 设置 > AI 设置 中配置相应的 API Key。
+> L118: HaoMD 支持多种 AI 提供商，可在应用内配置：
+> L134: > **注意**：使用 AI 功能需要在 设置 > AI 设置 中配置相应的 API Key。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3192165ad2d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `bbc18131cf2a` · [字段定义](../../DATASET.md)*

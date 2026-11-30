@@ -2,42 +2,42 @@
 
 ⭐ 144 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
 
-**把 Hyprland 壁纸变成监控本机 AI agent 运行的仪表盘**
+**把 Linux 壁纸变成显示本机 AI agent 会话的信息面板**
 
-一个 Omarchy（Arch/Hyprland）桌面插件，基于 Quickshell 用 bun 运行，把当前壁纸渲染成信息面板：从 /proc 检测正在运行的 AI agent（Claude Code、Codex、Grok、Ollama、Cursor、aider 等），逐个显示会话卡片，附带 7 天热力图、用量限额、最近任务与机器资源统计。无需 agent 侧挂钩；点击卡片可跳转到对应终端或窗口，支持 STALE 会话识别、静默会话分组、tmux/Herdr/Boomux 多路复用器跳转。主题驱动，SUPER+I 可隐藏面板。
+Omarchy（Hyprland/Quickshell）插件，将桌面壁纸变为信息面板：从 /proc 检测本机运行的 AI agent（Claude Code、Codex、Cursor、Grok、Ollama 等），每 agent 一张卡片，显示项目、时长、pid、当前话题摘要；另有 7 天使用热力图、用量限额、近期任务与机器统计。无需 agent 侧 hook，主题跟随当前桌面；点击卡片可聚焦对应终端或复用器窗口，支持 STALE 会话的停止/结束操作。技术栈为 bun + Quickshell，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 从 /proc 直接检测 13 种以上 AI agent 会话，无需配置
-- 本地 Ollama 模型可选优化会话主题摘要，且不阻塞刷新
-- STALE 标记与右键停止/终止进程（二次确认）
-- tmux/Herdr/Boomux 会话可见并支持点击跳转
+- 从 /proc 检测 13 种 AI agent 会话，无需 agent 侧配置
+- 卡片显示项目、目录、运行时长、pid 与会话话题摘要
+- 支持 Claude Code 后台会话的 stop/attach 与 tmux/Herdr/Boomux 内跳转
+- 7 天热力图、用量限额、近期任务与机器统计卡片
 
 ## 适用场景
 
-- 同时开多个终端跑 Claude Code/Codex 时一眼掌握各会话状态
-- 盯住每周用量限额，避免额度悄悄耗尽
-- 发现并清理后台遗留的僵死 agent 会话
+- 在一台机器上并行跑多个 AI 编码 agent，想一眼看到谁在干活
+- 监控本周用量限额是否接近上限
+- 发现并清理长时间闲置的后台 agent 会话
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:桌面工具/开发效率
 
 ## 证据(README 行号)
 
-> L4:  Every AI agent running on your machine, what it's doing, what it cost you, and how the box is holding up —
+> L7:  Omarchy plugin
 > L31: One card per running agent — **Claude Code, Codex, Cursor, Grok, Grok Bot, Gemini, Hermes, opencode, Pi, Oh My Pi, 
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `181153cee671` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e14d93730a18` · [字段定义](../../DATASET.md)*

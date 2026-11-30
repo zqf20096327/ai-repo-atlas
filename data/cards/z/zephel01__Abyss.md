@@ -2,9 +2,9 @@
 
 ⭐ 55 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**单张消费级 GPU 上运行超大 MoE 模型的推理引擎**
+**单张消费级 GPU 运行 50-280 GB MoE 大模型的本地推理引擎**
 
-Project Maya 的分支，面向单台 PC 的大型混合专家（MoE）模型推理：将最常用专家留在 VRAM、次常用放 pinned RAM、其余放 NVMe SSD，按对话需要动态搬运，使超出显存的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用。附一条命令安装脚本（含模型下载、校验、按 GPU 编译引擎、校准 CPU lane/PCIe 分配），并有性能监控仪表板。支持 CUDA 与 ROCm（AMD 实验性），无编译器时可下载预编译引擎。
+在单台 PC 上运行大型 MoE 模型的推理引擎：将常用专家保留在 VRAM、次常用放在锁定内存、其余放在 NVMe SSD，并随对话按需搬运，使超过显存容量的模型以可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用，全部本地运行。Windows 与 Linux 可用，支持 NVIDIA CUDA、AMD ROCm/HIP 与 DGX Spark；无编译器时可下载预编译引擎（RTX 30/40/50）。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Project Maya 的分支，面向单台 PC 的大型混合专家（MoE）模型推
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家按热度分层于 VRAM / pinned RAM / NVMe SSD，支持 50-280 GB MoE 模型
-- OpenAI 与 Anthropic 兼容 API 及浏览器聊天界面，支持思考与工具调用
-- setup 脚本自动检测 PC 规格、下载模型、按 GPU 编译并校准（约 +12% 于 RTX 4090）
-- 支持 NVIDIA CUDA、AMD HIP（实验性）与 DGX Spark（ARM64，beta）
+- 专家分层存储于 VRAM/内存/NVMe SSD 并按需调度
+- 提供 OpenAI 与 Anthropic 兼容 API 及浏览器聊天
+- 按 GPU 显存+内存组合提供预量化 GGUF 文件与一键 setup 脚本
+- 支持 CUDA、ROCm/HIP 与 DGX Spark (aarch64/sm_121)
 
 ## 适用场景
 
-- 在 12-32 GB 显存的家用 PC 上跑 DeepSeek/GLM/Qwen 等超大 MoE 模型
-- 本地部署带 OpenAI/Anthropic 兼容 API 的服务供其他应用接入
-- 通过仪表板观察解码速度与各层专家命中情况
+- 在没有大显存显卡的个人电脑上本地运行大型 MoE 模型
+- 本地起服务后用 OpenAI 兼容接口接入自己的应用
+- 在 DGX Spark 上运行 Qwen/GLM/DeepSeek 模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Project Maya 的分支，面向单台 PC 的大型混合专家（MoE）模型推
 
 > L19: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
 > L21: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
+> L137: |OS|Linux (tested on Ubuntu); Windows 11, run by users (`setup-deepseek.bat`; RTX 4090 with DeepSeek V4 Flash 0731
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `111ab7f20b22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `111363528193` · [字段定义](../../DATASET.md)*

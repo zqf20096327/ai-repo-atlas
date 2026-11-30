@@ -1,10 +1,10 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 60 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 组织维护
 
-**MCP 服务器：让 Claude/ChatGPT/Cursor 无需改配置即可查询 1C 数据库**
+**让 Claude/ChatGPT/Cursor 经 OData 查询 1C 企业数据的 MCP 服务器**
 
-运行在用户本机的 MCP 服务器，通过 1C:Enterprise 标准发布的 OData 接口，把 Claude Desktop、ChatGPT(Codex)、Cursor 等本地 MCP 客户端连接到 1C 会计 3.0、贸易管理 11 等配置的数据库。默认只读，写入需两个独立开关并带预览确认；金额由 1C 计算而非模型。内置 93 个工具（45 读/48 写）与晨报、月结检查、对账单等预设场景，单行 npx 命令安装，支持多数据库与多组织连接。
+本机运行的 MCP 服务器，通过 1C:Enterprise 标准发布的 OData 接口把数据库暴露给 MCP 客户端（Claude Desktop、ChatGPT/Codex、Cursor、VS Code、LM Studio 等），默认只读，写入需两个独立开关且先预览再确认，数字由 1C 计算并由模型转述。内置 93 个工具（45 读/48 写）、4 个现成场景 prompt，按 Бухгалтерия 3.0、УТ 11 等配置自动识别可用功能。要求 Node.js 22+，1C 侧仅需发布 OData，无需修改配置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 93 个 MCP 工具（45 读/48 写），带 outputSchema 与命名规则
-- 默认只读，写入需双开关且预览确认，防重复创建
-- 内置 morning_brief、month_close_review 等 MCP prompts 场景
-- 支持本地模型接入，数据可留在内网
+- 93 个 MCP 工具（45 读/48 写），均带 outputSchema
+- 默认只读，写入经双重开关与预览确认（operationId）
+- 自动识别 1C 配置类型，无对应功能时拒绝并提示
+- 支持多数据库多组织，提供 4 个内置 prompt 场景
 
 ## 适用场景
 
-- 用自然语言查询账户余额、客户欠款、门店库存
-- 月末结账前让 AI 检查未过账单据与异常余额
-- 生成销售分析、ABC 分析与管理层晨报
-- 预览确认后由 AI 创建 1C 单据
+- 早晨让助手汇总账户余额、逾期应收与待付账单
+- 月末结账前让 AI 检查未过账凭证与红字余额
+- 查门店库存与销售、按经理和商品组分析毛利
+- 本地模型接入以保持数据不出内网
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L11: **Подключите ИИ к своей 1С без изменения конфигурации.** Это MCP-сервер: он запускается у вас на компьютере и даёт
-> L114: MCP-клиент (Claude, Codex, Cursor…) ⇄ stdio ⇄ 1c-odata-mcp на вашем компьютере ⇄ HTTPS, OData ⇄ ваша база 1С
+> L12: Claude, ChatGPT для компьютера (через Codex), Cursor или локальной модели доступ к базе 1С через стандартный OData.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8e9f86fc32f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cf210a630b4f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 171 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NJohansen/handle-mcp) · [官网](https://handlemcp.dk) · 个人维护
 
-**给 AI agent 提供丹麦三家超市比价与购物车填充的 MCP server**
+**让 AI agent 在丹麦三家超市比价并填充购物车的 MCP 服务器**
 
-面向丹麦用户的 MCP 服务器，让 Claude、Grok、Codex 等 MCP 客户端接入 nemlig.com、BilkaToGo、REMA 1000 三家超市的网站接口：读取本周特价、按预算和食谱规划一周餐食、对整份清单在三家店比价（含包装规格、配送费、起送额），并用用户自己的登录填充最便宜店铺的购物车。服务器不下单不付款，支付由用户自行完成；采用 uv/uvx 运行，匿名遥测默认关闭、需用户确认。
+面向 Claude、ChatGPT、Grok、Codex 等 MCP 客户端的 Python MCP 服务器，接入 nemlig.com、BilkaToGo 与 REMA 1000 三家丹麦超市：读取本周特价与食谱，按预算规划一周餐食，对整张购物清单在三家门店比价（含包装规格、运费与起送门槛），并将商品填入最便宜门店的购物车。服务器不执行下单与支付，需用户自行到门店结算；通过 uvx 运行，匿名遥测默认关闭、需用户同意。使用门店私有网站 API，非官方项目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供 13 类 MCP 工具：商品/食谱搜索、营养查询、整篮比价、购物车数量设置、配送时段查询
-- compare_basket 在三家店比价并含配送费与起送额，按最低价排序
-- 只能写购物车，无下单与付款代码（有测试拦截）
-- 匿名遥测默认关闭，可 CLI 或环境变量开关
+- 13 个 MCP 工具：商品/食谱搜索、特价读取、营养信息、跨店比价、购物车写入
+- compare_basket 按含运费总价从低到高排序三家门店
+- 仅写入购物车/购物清单，无下单与支付代码并有测试防回归
+- 遥测默认关闭，提供 on/off/status 命令与环境变量覆盖
 
 ## 适用场景
 
-- 按月度食品预算让 agent 规划一周餐食并填充购物车
-- 查询本周特价与赠品
-- 比较三家店铺同一份购物清单的总价与最便宜配送时段
+- 给 agent 一个月度食品预算，让它按特价规划一周餐食
+- 对比三家丹麦超市的整单价格后选最便宜的门店下单
+- 查询本周特价与免费赠品、最便宜的配送时段
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:生活服务/AI agent 工具
 
 ## 证据(README 行号)
 
-> L13: **Let your AI agent shop at nemlig.com, BilkaToGo and REMA 1000.**
-> L14: An MCP server for Claude, Grok or Codex. It reads the offers, plans the week on your budget and fills the cheapest 
+> L14: An MCP server for Claude, ChatGPT, Grok, Codex or any other agent. It reads the offers, plans the week on your budg
 > L37: - An MCP client, Grok, Claude Code, Claude Desktop or Codex etc.
+> L26: 1. **Plan.** Give your agent a budget. It reads this week's offers and the recipes, and plans the meals around them
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `21bee9050a3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `af2005c42116` · [字段定义](../../DATASET.md)*

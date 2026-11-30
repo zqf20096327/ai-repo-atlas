@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Megum1/CO-SPY) · [官网](https://www.cs.purdue.edu/homes/cheng535/) · 组织维护
 
-**CVPR'25 论文官方实现：结合语义与像素特征检测 AI 生成图像**
+**AI 生成图像检测模型实现：组合语义与像素特征判别合成图**
 
-CO-SPY 是 CVPR 2025 论文的官方 PyTorch 实现，通过融合语义分支与伪影（artifact）分支及校准步骤检测 AI 合成图像。提供预训练权重（基于 CNNDet 与 DRCT-2M 训练）、单图推理命令行、端到端与分支分开训练两种流程，并发布 CO-SPY-Bench 基准（覆盖 22 种生成模型、五个真实数据集的提示词）。README 要求 Python 3.8、PyTorch 2.4.1、CUDA 12.1，需自行下载训练/测试数据集与权重；部分 in-the-wild 样本因版权原因未发布。
+CVPR 2025 论文 CO-SPY 的官方实现，将语义特征与像素级伪影特征融合用于检测 AI 生成的图像。仓库提供训练与评估代码、在 CNNDet 与 DRCT-2M 训练集上训练的预训练权重、单张图像推理入口，以及发布在 Hugging Face 的 CO-SPY-Bench 基准（22 个生成模型、5 个真实数据集来源的标注）。面向研究者，需自备数据集与预训练权重，CUDA 环境下以命令行运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CO-SPY 是 CVPR 2025 论文的官方 PyTorch 实现，通过融合语义分支�
 
 ## 能力要点
 
-- 语义与伪影分支分别训练后校准融合的检测架构
-- CO-SPY-Bench 基准：22 种生成模型、五种真实来源提示词
-- 支持单图推理（输出合成概率与判定）与两种训练流程
-- 提供 CNNDet/DRCT-2M 训练的预训练权重
+- 提供预训练检测权重（progan 与 sd-v1_4 两种训练集）及下载脚本
+- 单张图像推理入口，输出合成概率与判定
+- 发布 CO-SPY-Bench 基准（22 个生成模型、5 个真实数据集来源）
+- 支持端到端训练与分分支训练后校准融合两种流程
 
 ## 适用场景
 
-- 对单张图片判断是否为 AI 生成
-- 在学术研究中复现论文实验或训练检测器
-- 用 CO-SPY-Bench 评测合成图像检测方法
+- 检测单张图片是否为 AI 生成
+- 在 CO-SPY-Bench 或 AIGCDetectionBenchMark 上复现论文评估结果
+- 基于自有数据重新训练或微调检测器
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ CO-SPY 是 CVPR 2025 论文的官方 PyTorch 实现，通过融合语义分支�
 ## 证据(README 行号)
 
 > L13: - This is the official implementation for CVPR 2025 paper "CO-SPY: Combining Semantic and Pixel Features to Detect 
-> L87: We provide the source code for training and evaluating the CO-SPY detector.
+> L193: ### Inference on a Single Image
+> L201: # "CO-SPY Prediction: 0.854 - AI-Generated"
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1d8d525cf204` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `749eead1de78` · [字段定义](../../DATASET.md)*

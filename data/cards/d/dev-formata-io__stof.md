@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 组织维护
 
-**在应用内沙箱运行 AI 生成逻辑的文档格式与运行时库**
+**给需要运行外部逻辑的团队：带函数的 JSON 沙箱文档**
 
-Stof 是一种把数据与函数放在同一文档的格式（JSON 超集），提供 Rust、JavaScript/TypeScript、Python 三种进程内运行时库。定位是让模型生成的小段逻辑（规则、过滤、转换、打分）在沙箱中安全执行：文档默认无文件系统、网络、环境访问，宿主通过注册函数与 allow_http/allow_system 显式授权，每次调用带时间限制。文档可像数据一样合并、diff、序列化为紧凑二进制传输，跨 Rust/Node/浏览器/Python 结果一致。支持 JSON/YAML/TOML 导入导出，内含类型、schema、单位与文档内测试。限制：不适合应用自身逻辑、计算密集或长驻服务。以 npm、crate、pip 及 CLI 提供，Apache 2.0 许可。
+Stof 是一种带函数的 JSON 数据格式及其多语言运行时：逻辑与数据放在同一文档中，应用以 Rust、JavaScript/TypeScript、Python SDK 调用文档中的函数，在进程内沙箱执行。默认无文件系统、网络、环境访问，网络可按主机白名单放行，每次调用有时间与内存限制，支持 seal 与 untrusted 解析隔离不可信代码。文档间可带 sha256 校验的固定版本依赖，并可与 JSON/YAML/TOML 互导入导出。适合运行模型或客户编写的规则、过滤与 agent 工具；重计算与常驻服务仍需在宿主语言实现。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Stof 是一种把数据与函数放在同一文档的格式（JSON 超集），�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@ Stof 是一种把数据与函数放在同一文档的格式（JSON 超集），�
 
 ## 能力要点
 
-- 数据与逻辑合一的文档格式，沙箱内进程运行，小文档解析运行低于 1 毫秒
-- 默认无文件系统/网络/环境访问，宿主按函数与主机白名单显式授权，调用带时间限制
-- Rust、Node.js、浏览器、Python 跨端运行结果一致，支持合并/diff/二进制序列化传输
-- 内含类型与 schema、单位运算、文档内测试（#[test]），支持 JSON/YAML/TOML 导入导出
+- JSON 语法文档内嵌函数，Rust/JS/Python 三语言 SDK 进程内调用
+- 沙箱默认无文件系统/网络/环境访问，网络可按主机白名单开放
+- 每次调用带默认 2 分钟时间与 256 MB 内存限制，支持 seal 与 untrusted 解析
+- 提供单位、类型校验、文档内测试及 JSON/YAML/TOML 互转
 
 ## 适用场景
 
-- 把模型输出的路由规则、校验、数据转换安全地在应用内执行
-- 同一逻辑需要在浏览器、服务端、worker 多处运行且结果一致
-- 不自己发明配置格式或规则引擎，直接用可运行文档承载产品规则
-- 团队策略、模型规则与 API 数据合并为一个文档统一执行
+- 让模型或客户提交的定价规则、过滤器、评分逻辑在沙箱里每次请求时运行
+- 每个客户一份文档存规则与状态，无需部署即可按客户改变行为
+- 配置文件自带校验与计算，仍可导出纯 JSON/YAML/TOML
+- 把含逻辑的文档发给浏览器、服务器或 worker 得到相同结果
 
 ## 场景标签
 
- · 领域:开发工具/运行时库
+ · 领域:编程语言/数据格式与运行时
 
 ## 证据(README 行号)
 
-> L7:  Run AI-generated logic safely, inside your app.
-> L124: Load data from anywhere, add logic, run it, and keep the document or throw it away. The runtime is a library (npm,
+> L81: - **Logic someone else writes.** A model, a user, or a customer gives you rules, filters, transforms, scoring, or
+> L82:  agent tools. Check them, test them, and run them in-process on every request.
+> L148: **Is it safe to run a document a model wrote?**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `adbbe8901f38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7098e64e76ad` · [字段定义](../../DATASET.md)*

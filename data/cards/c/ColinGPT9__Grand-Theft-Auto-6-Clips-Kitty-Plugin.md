@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin) · 个人维护
 
-**GTA 直播流高光片段检测的 Clips Kitty 插件**
+**GTA 直播录像的 AI 精彩片段检测插件**
 
-面向 Clips Kitty 主程序的 Python SDK 插件，从 GTA V/GTA 风格直播转录文本中检测追逐、撞击、特技、战斗、任务结局等事件线索，结合音频/画面测量与观众提名，输出可解释的剪辑建议，支持 find/understand/rate/edit 四个阶段。规则未命中时可调用已安装的本地模型给出对话式建议。依赖宿主提供转录证据；不识别未转录事件，GTA VI 玩法准确度未经验证。
+Clips Kitty 桌面应用的 GTA V/VI 亮点检测插件：读取直播 VOD 及其转录文本，结合画面与声音变化，识别追逐、任务胜利、角色扮演场景、搞笑对话等时刻并生成竖版片段。通过 Clips Kitty Marketplace 或手动从 GitHub 安装，运行依赖宿主应用 2.1.0 以上；复用宿主内已有的 Ollama 本地模型复核与建议台词，无网络访问，渲染与发布由宿主完成。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从转录文本检测追逐、撞击、特技、战斗、任务结局等 8 类事件线索
-- 输出分数构成、观测模态、去重原因与审查警告的可解释建议
-- 规则未命中时用已安装本地模型生成有出处的对话式建议
-- 251 项本地测试通过，附演示复现脚本
+- 基于转录文本与画面/声音变化检测精彩时刻，带前因与反应保留
+- 复用 Clips Kitty 内置的 Ollama 本地模型复核与建议搞笑台词，无新下载
+- 无网络访问，仅读取视频与转录，渲染发布由宿主应用负责
+- 提供 min_score、max_highlights 等流水线设置与每次选取的报告
 
 ## 适用场景
 
-- 为 GTA V/GTA RP 直播流自动生成可审查的高光剪辑建议
-- 发布到 Twitch/YouTube Shorts/TikTok/Reels 前筛选精彩片段
-- 按类别与阈值配置只保留特定事件类型
+- 把 GTA 直播 VOD 自动切出可发布的竖版短视频
+- 分发到 Twitch、YouTube Shorts、TikTok 和 Instagram Reels 的片段工作流
+- 在 Clips Kitty 中替换内置 Gaming 检测器以贴合 GTA 内容
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L4: targeting **GTA V (GTA 5)** gameplay and **GTA VI (GTA 6)** support. It finds explicit
-> L33: - Supports **find**, **understand**, **rate**, and opt-in **edit** suggestions.
-> L48: GTA VI is a development target; GTA VI gameplay accuracy has not been tested.
+> L3: **Finds the best moments in your GTA 6 (and GTA 5) streams and turns them into
+> L53: - **AI model:** nothing extra. The plugin uses the local AI model you already
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `ca4965658f1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f312a2d854df` · [字段定义](../../DATASET.md)*

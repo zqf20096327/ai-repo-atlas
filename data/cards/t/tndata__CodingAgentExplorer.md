@@ -1,10 +1,10 @@
 # tndata/CodingAgentExplorer
 
-⭐ 55 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 个人维护
+⭐ 55 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
 
-**给开发者的 .NET 实时代理与仪表盘，检视 Claude Code API 调用**
+**供开发者实时检查 Claude Code API 调用的代理与仪表板**
 
-基于 ASP.NET Core 与 YARP 反向代理的本地观测工具：设置 ANTHROPIC_BASE_URL 指向 8888 端口代理，实时捕获并展示 Claude Code 与 Anthropic API 之间的请求/响应、SSE 流事件、token 用量与首 token 时间；MCP Observer 在 9999 端口代理任意 HTTP MCP 服务器流量，配套 HookAgent CLI 将 15 种 Claude Code hook 事件推送到仪表盘。API key 自动脱敏，数据仅存内存（上限 1000 条），代理只监听 localhost。运行需 .NET 10 SDK，从源码构建。
+用 .NET 实现的反向代理加 Web 仪表板，拦截 Claude Code 与 Anthropic API 之间的全部请求与响应，提供 HTTP Inspector、Conversation View、MCP Observer 三个视图，展示请求头、响应体、SSE 事件、token 用量与首字延迟；另可作为 MCP HTTP 服务的透明代理捕获工具调用，并随附 HookAgent CLI 把 Claude Code hook 事件桥接到仪表板。启动后开放 8888（代理）、9999（MCP 代理）、5000/5001（仪表板）四个端口。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 反向代理捕获 Claude Code 与 Anthropic API 的全部请求/响应与 SSE 流
-- MCP Observer 代理并检视任意 HTTP MCP 服务器流量（JSON-RPC 方法级展示）
-- HookAgent 桥接 15 种 Claude Code hook 事件到对话时间线
-- API key 自动脱敏、仅监听 localhost、数据仅存内存不持久化
+- 实时捕获并展示请求头、响应体、SSE 流事件与 token 用量
+- MCP Observer 以透明代理方式检查 HTTP 传输的 MCP 服务器流量
+- HookAgent CLI 将 hook 事件实时桥接到仪表板
+- 上游可配置为任何兼容 Anthropic Messages API 的服务器（如 LM Studio 本地模型）
 
 ## 适用场景
 
-- 调试或学习 AI 编程 agent 的 API 交互与工具调用细节
-- 分析 token 用量、模型选择与首 token 延迟
-- 检视 Claude Code 与 MCP 服务器之间的 JSON-RPC 流量
-- 作为演示编码 agent 内部机制的教具
+- 调试时查看 Claude Code 发出的每个 API 请求与响应
+- 分析 agent 会话中的 MCP 工具调用内容
+- 在技术分享/演示中可视化展示 coding agent 的网络行为
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A real-time .NET proxy and dashboard for inspecting Claude Code API calls. Intercept, visualize, and analyze every r
-> L297: - ASP.NET Core with YARP reverse proxy
-> L313: - API keys (`x-api-key` and `Authorization` headers) are automatically redacted from stored request data
+> L37: The dashboard offers three views for inspecting your coding agent's activity: HTTP Inspector, Conversation View, an
+> L84: - **Port 8888** - The reverse proxy (HTTP, point your coding agent here)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-02 · 置信度 high · 依据 README sha `490ec6e061e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2a73ed556254` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ikhsan3adi/gemini-web2api
 
-⭐ 67 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护 · 中文 README
+⭐ 67 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
 
-**将 Gemini 网页版转为 OpenAI 兼容 API 的 Go 代理**
+**将 Gemini 网页版转为 OpenAI/Anthropic 兼容 API 的 Go 代理**
 
-原 Python 版 gemini-web2api 的 Go 重写版，把 Google Gemini 网页界面封装为 OpenAI 兼容的 HTTP API（/v1/chat/completions、/v1/models、/v1/responses），也支持 Gemini CLI 的原生端点。以单一静态二进制分发，零运行时依赖，支持多模态图像上传、函数调用、流式 SSE、TLS 指纹模拟绕过 WAF。匿名访问可用 Flash 模型，Pro/Argon 模型需付费账号 Cookie；限制包括单轮对话模拟多轮、Google 可能限流。给需要在各类 OpenAI 客户端中调用 Gemini 的开发者使用。
+Go 编写的代理服务，把 Google Gemini 网页接口转换为 OpenAI、Anthropic Messages 及 Google 原生三种 API 格式，供现有客户端直接接入。依赖浏览器 Cookie 做认证，支持 SSE 流式、图像上传（Scotty 协议）、函数调用、多轮会话保持与上下文压缩。单静态二进制、零运行时依赖，提供 TLS 指纹伪装以绕过数据中心 IP 被拒的场景。模型按账户名单在启动时自动注册，非订阅账户请求高层模型会回退到可用槽位。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 /v1/chat/completions、/v1/models、/v1/responses（Codex CLI）
-- 多模态图像上传（image_url/base64，经 Scotty Resumable Upload）
-- TLS Impersonation 模拟 Chrome/Edge 指纹以绕过 Cloudflare/WAF
-- 纯 Go 单一静态二进制，零运行时依赖
+- OpenAI/Anthropic/Google 原生三套 API 端点兼容，支持 Claude Code 与 Codex CLI 接入
+- 图像 base64/URL 上传、函数调用、`@think=N` 思考深度调节
+- 动态模型发现：启动时从账户名单自动注册新模型
+- TLS 指纹伪装（chrome/edge/safari）绕过 WAF 拦截
 
 ## 适用场景
 
-- 在 Cherry Studio/ChatBox 等 OpenAI 客户端中接入 Gemini
-- 为 Codex CLI 或 Gemini CLI 提供自定义后端
-- 以零成本方式在脚本/SDK 中调用 Gemini 模型
+- 让 Claude Code / Codex CLI 等工具通过本地代理调用 Gemini 账号
+- 在 Cherry Studio、ChatBox 等 OpenAI 客户端中接入 Gemini 网页版
+- 自托管一个无运行时依赖的 Gemini API 网关
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: High-performance Go proxy converting Google Gemini's web interface into an OpenAI-compatible API. Zero cost, cross-p
-> L14: - **OpenAI Compatible**: Drop-in replacement for `/v1/chat/completions`, `/v1/models`, and `/v1/responses` (Codex C
+> L9: High-performance Go proxy converting Google Gemini's web interface into OpenAI-compatible and Anthropic Messages API
+> L16: - **OpenAI Compatible**: Drop-in replacement for `/v1/chat/completions`, `/v1/models`, and `/v1/responses` (Codex C
+> L17: - **Anthropic Compatible**: `/v1/messages` and `/v1/messages/count_tokens` with SSE streaming for Claude Code 🔥.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5dd3f3d71ca3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5e7b74b3e12c` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # flohoeller/affectui
 
-⭐ 1,001 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 个人维护
+⭐ 1,001 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
 
-**为开发者提供 AI agent 运行状态展示的 React 组件库**
+**面向 AI Agent 界面的 React 组件库，每个组件单文件**
 
-affectUI 是一组 React 组件库，用于渲染 agent 的运行、工具调用、追踪、交接、审批与上下文窗口等状态，同时提供输入框、菜单、图表等通用 UI 组件。每个组件为单个 .tsx 文件、样式内联，无 Tailwind 与动画库依赖；通过 shadcn CLI 安装，或经 MCP 服务器由 Claude Code、Cursor、Codex 自动添加。React 19 环境运行。仓库内组件免费，部分标 Pro 的组件不在本仓库内。
+affectUI 提供用于渲染 Agent 行为的 React 组件：Agent 树、工具调用卡片、Trace 瀑布图、Handoff、审批收件箱、上下文窗口可视化，以及聊天输入、流式回答、引用等通用 UI；另有按钮、表单、菜单等常规组件。每个组件为单个 .tsx 文件、样式内联，不依赖 Tailwind 或动画库；需 React 19，通过 shadcn CLI 从 registry 安装，或由 Claude Code、Cursor、Codex 经 MCP 服务器添加；部分条目标注 Pro，不在本仓库内。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ affectUI 是一组 React 组件库，用于渲染 agent 的运行、工具调用
 
 ## 能力要点
 
-- 每个组件为单个 .tsx 文件，样式内联，无需 CSS 框架
-- 提供 MCP 服务器与 llms.txt，支持 AI 编码工具搜索并安装组件
-- 内置暗色模式、容器查询响应式与 prefers-reduced-motion 支持
-- 组件覆盖 agent 树、工具调用卡片、追踪瀑布图、审批收件箱等
+- 组件覆盖 Agent 运行状态：runs、tool calls、traces、handoffs、approvals、context window
+- 每个组件为单个 .tsx 文件、样式内联，无需 Tailwind 或 CSS 配置
+- 提供 MCP 服务器与 llms.txt，供 Claude Code、Cursor、Codex、v0 查找并安装组件
+- 内建暗色模式、键盘支持、container queries 与 prefers-reduced-motion 支持
 
 ## 适用场景
 
-- 为 agent 应用搭建任务进度、运行追踪与审批界面
-- 在 React 应用中展示 LLM 调用与工具调用的耗时和成本
-- 通过 AI 编码助手自动查找并安装 UI 组件
+- 为 Agent 应用构建运行进度、任务计划与审批界面
+- 展示 Agent 的工具调用过程、耗时与每步成本
+- 实现人在环中的动作审核界面
+- 为通过 MCP 接入的工具构建展示界面
 
 ## 场景标签
 
- · 领域:前端开发/AI 应用基础设施
+ · 领域:AI 应用开发/前端组件库
 
 ## 证据(README 行号)
 
 > L23: **UI for AI agents.** affectUI is a library of React components for what agents do – runs, tool calls, traces, hand
-> L92: - **Agent-ready.** An MCP server and `llms.txt` let Claude Code, Cursor, Codex or v0 find and add items for you.
+> L91: - **Made for agents.** Components for what agents actually do: trees of sub-agents, tool calls, traces with cost pe
 > L101: affectUI is the presentation layer of an AI product. Your application supplies runtime data, connects tools and en
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4ed4fd6bc4a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2d0e7c24f809` · [字段定义](../../DATASET.md)*

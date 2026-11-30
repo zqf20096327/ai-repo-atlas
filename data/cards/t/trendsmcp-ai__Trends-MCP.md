@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/trendsmcp-ai/Trends-MCP) · [官网](https://trendsmcp.ai/) · 组织维护
 
-**为 AI agent 提供实时趋势数据的 MCP server（30+ 来源）**
+**为 AI agent 提供 27 个平台趋势数据的 MCP 服务器**
 
-托管在 trendsmcp.ai 的 MCP 服务，向 AI agent 暴露三个工具：get_time_series（关键词历史序列）、get_growth（7天-5年多窗口百分比变化）、get_top_trends（各平台实时榜单）。数据来源覆盖 Google/YouTube/TikTok/Reddit/Amazon/Wikipedia/新闻情绪/npm/Steam 等 30 余个，索引归一化到 0–100。默认为托管 HTTP 接入，仓库另含 stdio 适配器可本地 pip 安装运行；需账号 API key（免费档每月 100 次请求），同一 key 可用于 REST API 与 Python 客户端。
+以 MCP 协议对外提供 53 个数据集：来自 Google、TikTok、YouTube、Amazon、Reddit 等 27 个平台的搜索热度、增长、实时榜单与相关内容。提供 6 个工具（时间序列、增长、实时榜单、上下文、热门帖子、用量查询），数据归一化为 0–100 指数。默认为托管 HTTP 服务（单一 Bearer API key），仓库内另有 stdio 适配器（pip 安装，仅暴露 3 个工具）。按月请求量分 Free/Starter/Pro/Business 计费，并有按量付费积分包。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三个工具覆盖时序、增长率与实时榜单查询
-- 30+ 数据源，单一 API key、无需各平台单独密钥
-- 支持 Claude/Cursor/VS Code/ChatGPT/Windsurf/Cline 等 MCP 客户端接入
-- 仓库提供 stdio 适配器与 REST API、Python 客户端
+- 53 个数据集覆盖 27 个平台，单一 MCP 连接与单一 API key
+- 6 个 MCP 工具：历史时间序列、点对点增长、实时榜单、上下文、热门帖子、用量查询
+- 同一工具名称在 MCP 与 REST API（POST + Bearer key）下均可调用
+- 托管 HTTP 为默认路径，仓库提供仅含 3 个工具的本地 stdio 适配器
 
 ## 适用场景
 
-- 让 AI agent 跨平台对比某个关键词的趋势增长
-- 在 Cursor/Claude 等 MCP 客户端中查询实时热搜榜单
-- 通过 REST 或 Python 客户端在自有脚本中获取趋势数据
+- 让 agent 对比一个关键词在多个平台近 6 个月的增长
+- 在对话中查询当前 Google/TikTok/YouTube 的实时热门榜单
+- 获取某关键词在社媒/新闻/预测市场的当前相关帖子和讨论
+- 以 REST API 在非 MCP 环境中按请求调用趋势数据
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L5: Live trend data for AI agents. Google, TikTok, YouTube, Amazon, Reddit, and 30+ other sources. One MCP connection, o
+> L5: Live trend data for AI agents: 53 data sets from 27 platforms, including Google, TikTok, YouTube, Amazon, Reddit, Pi
 > L48: Hosted MCP at `https://api.trendsmcp.ai/mcp`. Same Bearer key for `POST https://api.trendsmcp.ai/api`. This repo al
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4903315f6faa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `67f9626c0114` · [字段定义](../../DATASET.md)*

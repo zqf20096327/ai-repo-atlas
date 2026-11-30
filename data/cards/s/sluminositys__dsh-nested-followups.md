@@ -1,10 +1,10 @@
 # sluminositys/dsh-nested-followups
 
-⭐ 53 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/sluminositys/dsh-nested-followups) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/sluminositys/dsh-nested-followups) · 个人维护
 
-**DeepSeek Harness 插件：任意回答处递归分叉追问且不污染主任务**
+**给 DeepSeek Harness 加对话任意回答递归分支追问的插件**
 
-面向 DeepSeek Harness（DSH）0.1.x 的 Web profile 插件：在 Tree View 中从任意已完成的助手回答发起隔离追问分支，每个分支是真实的 DSH 会话，继承且仅继承其祖先路径，可无限递归分叉，主任务历史不受影响。分支执行时工具按只读策略检查，写入与未知工具默认拒绝；请求前缀与父会话字节一致以复用提供商前缀缓存。提供树状视图、搜索、折叠与级联删除。要求 Node.js 22.19+ 与 pnpm。
+一个 DeepSeek Harness 插件，从会话中任意已完成回答创建隔离的追问分支，且分支内任意回答可再次成为分支点，无插件定义的深度限制；每级分支仅继承祖先路径，主任务历史保持线性不被写入。分支工具运行时强制只读（允许 read/grep/glob 等读取类工具，写入与未知工具默认拒绝），并保持请求前缀字节一致以支持提供商前缀缓存。提供 Tree View 界面与渐进折叠、搜索、小地图等，npm 包安装或源码构建，兼容 DSH 多个版本线。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 任意深度递归分叉，每层为真实隔离的 DSH 会话
-- 分支仅继承祖先路径，主任务历史不含分支消息
-- 分支工具执行时强制只读，写操作与未知工具默认拒绝
-- 请求前缀与父会话字节兼容以复用提供商前缀缓存
+- 任意层级的回答均可递归成为隔离分支点，无插件深度限制
+- 分支为真实 DSH 会话，消息不回流主任务或兄弟分支
+- 分支工具运行时只读执行，保护共享工作目录
+- 请求前缀与父分支字节一致，支持提供商前缀缓存复用
 
 ## 适用场景
 
-- 在主线任务中随时岔出侧问而不污染主对话
-- 对某个回答连续多层追问并保持上下文隔离
-- 在大树中搜索、折叠并级联删除分支
+- 在长任务对话中对某个回答单独追问而不污染主对话
+- 对追问结果继续嵌套追问形成树状探索
+- 需要分支历史跨重启保留并可视化管理的会话
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: A DeepSeek Harness plugin
-> L30: - **Keep the main task clean.** Nothing asked or answered in a branch flows back
-> L98: - Every branch, including a branch created inside another branch, is a real
+> L12: while the main task stays linear and untouched.
+> L125: |**dsh-nested-followups**|**Exact ancestor path**|**Yes**|**Yes—recursively, with no fixed depth**|**Yes**|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e03704ac56d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d742c503e53c` · [字段定义](../../DATASET.md)*

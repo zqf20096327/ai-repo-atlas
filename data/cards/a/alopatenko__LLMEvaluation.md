@@ -2,9 +2,9 @@
 
 ⭐ 210 · HTML · 推送 2026-11-28 · [GitHub](https://github.com/alopatenko/LLMEvaluation) · [官网](https://alopatenko.github.io/LLMEvaluation/) · 个人维护
 
-**面向研究者与从业者的 LLM 评测方法论文献汇编清单**
+**面向学术界与业界从业者整理的 LLM 评测方法资源汇编**
 
-一个以文献目录形式组织的 LLM 评测方法汇总（awesome list），收录综述论文、排行榜、基准数据集与评测软件的链接，按基础文献、基准与元评测、核心能力评测、信任与安全、Agentic AI、任务专项、RAG/对话系统、医疗/法律/金融垂直领域等类别组织条目。作者声明计划定期更新。仓库本身不提供可运行的代码或工具，仅提供链接与分类导航，帮助学术与行业人员查找适合其任务的评测方法。
+以 Awesome 清单形式组织的大语言模型评测方法汇编，按基础文献、排行榜、基准与元评测、核心能力评测、安全与对齐、Agentic AI、任务专项、RAG 等系统评测、垂直领域等目录层级组织条目，条目类型涵盖综述论文、arXiv 预印本、排行榜链接与评测框架（如 EleutherAI Evaluation Harness、RAGAS、DeepEval 等）。面向需要为特定任务构建评测套件的学术与工业用户，作者声明计划定期更新。仓库本体不含可运行代码，仅为链接与分类目录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按主题分类收录 LLM 评测综述、基准与排行榜链接
-- 设 Evaluation Software 一节列举评测框架与工具
-- 覆盖 Agent 评测、RAG 评测、多语言、安全红队等专项条目
-- 含垂直领域（医疗/法律/科学/金融）评测资源
+- 按目录层级组织的 LLM 评测资源分类（基准/排行榜/软件/垂直领域等）
+- 收录评测软件与框架条目（Evaluation Harness、RAGAS、DeepEval 等）
+- 覆盖 Agentic AI、安全对齐、多语言、垂直行业等评测专题
+- 作者声明计划定期更新收录新方法
 
 ## 适用场景
 
-- 为自己的 LLM 应用挑选合适的评测基准
-- 查阅某领域（如医疗问答、代码生成）已有评测文献
-- 了解排行榜与 LLM-as-Judge 等评测方法的研究现状
+- 为特定业务任务查找合适的 LLM 评测基准与方法
+- 调研 Agentic 系统或 RAG 系统的评测文献
+- 寻找可用的评测框架与排行榜资源
 
 ## 场景标签
 
-`精选清单` `模型评测` `科研工具` · 领域:评测与运维
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Awesome LLM Evaluation
-> L3: ## Compendium of LLM Evaluation methods
 > L5: The aim of this compendium is to assist academics and industry professionals in creating effective evaluation suites
+> L17: - Reviews and Surveys — survey papers on LLM evaluation methods
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c695aeb4e795` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `94bd6be9dea5` · [字段定义](../../DATASET.md)*

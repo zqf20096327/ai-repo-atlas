@@ -2,9 +2,9 @@
 
 ⭐ 52 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
 
-**Mac/Windows 本地 AI 桌面应用：私有文档问答带引用**
+**本地运行的桌面 AI，问答本地文档并给出文件引用**
 
-基于 Tauri（Rust+Svelte）的桌面应用，在用户机器上运行本地 AI，通过 Shelf 关联文件夹后对文档提问；回答本地生成并附引用可回溯原文。首次启动按机器内存推荐并下载模型，模型常驻磁盘；支持图片问答、可复用提示（Recipe）与全局指令（House rules）。文档不上传，联网仅用于下载模型（Hugging Face/Ollama）与更新检查，网页查询默认关闭。Mac/Windows 提供安装包，不支持 Linux 与手机。
+面向 Mac、Windows 与 Linux 的桌面应用（Tauri/Rust/Svelte 构建），在本机运行本地 AI 模型回答文档相关问题。核心机制：通过 Shelf 将本地文件夹接入对话，读取 PDF/Office/OpenDocument/邮件/EPUB 等格式，答案在本地生成并附文件引用与原文段落；支持 Recipe 复用提示词、House rules 常驻指令、可开关的联网查询、本地图片问答与生成 Word/Markdown/文本保存到 Shelf。MIT 许可，无需账号，文档不上传。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地运行 AI 对 Shelf 文件夹文档做问答，回答附引用并可打开来源段落
-- 首次启动按机器内存推荐模型并下载，本地生成回答，无需账号
-- Recipe 保存复用提示，House rules 设置全局指令
-- 文档不上传，联网仅限模型下载与更新检查
+- 本地生成答案并对每条回答附文件引用与原文段落
+- Shelf 文件夹接入支持 PDF/Office/邮件/EPUB/网页存档等格式
+- Recipe 复用提示词与 House rules 常驻指令
+- 多平台安装包覆盖 Apple 芯片/Intel/ARM64 与 deb/rpm/AppImage
 
 ## 适用场景
 
-- 在不上传文档的前提下对本机文件提问并获得带引用的回答
-- 小团队各自安装并指向共享文件夹，无中间服务器
-- 把每周重复的请求保存为 Recipe 反复使用
+- 在本机问答和检索 PDF、Word 等本地文档
+- 团队各自安装并指向共享文件夹做无服务器协作
+- 离线环境下做私密文档摘要与报告生成
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: Rebost is a desktop application for Mac and Windows. It runs an AI on the machine where it is installed and answers 
-> L11: The first launch offers an AI sized for the machine's memory and downloads it. That file stays on disk, and every l
+> L7: Rebost is a desktop application for Mac, Windows, and Linux. It runs an AI on the machine where it is installed and 
+> L9: Documents reach the AI through a Shelf, a folder on the same machine that a conversation can be pointed at. Chat sea
+> L64: Chat is the main window. The installed AI answers each question there without the question leaving the machine. A f
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5bc5b6ae7635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `7e3408a5b02e` · [字段定义](../../DATASET.md)*

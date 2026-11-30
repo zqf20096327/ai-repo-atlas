@@ -2,9 +2,9 @@
 
 ⭐ 126 · PHP · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
-**自托管企业 IP PBX 管理门户，内置 AI 语音代理与统一通信**
+**自托管企业 IP PBX 管理门户与统一通信平台，内置 AI 语音代理**
 
-基于 Asterisk 22 与 PHP 8 的开源 PBX 管理门户，覆盖分机、中继、IVR、队列、传真、WebRTC 软电话、团队聊天与 Android/iOS 应用。AI 部分包括 Cascade 与 Realtime 语音代理（ARI/AudioSocket 媒体通道）、兼容 OpenAI 格式的云端 LLM、知识库 RAG、语音信箱摘要与通话评分，以及 ElevenLabs 生成等待音乐。安装脚本一键部署于 Ubuntu/Debian，最低 2 GB 内存、10 GB 磁盘。
+基于 Asterisk 22 的自托管电话系统管理门户：提供分机、中继、IVR、队列、传真等 PBX 管理，附浏览器 WebRTC 软电话、团队聊天、呼叫中心报表及 Android/iOS 应用。AI 部分包括 Cascade/Realtime 语音代理（ARI 或 AudioSocket 媒体通道）、知识库 RAG、语音留言摘要与通话评分，可对接云端 LLM 或任意 OpenAI 兼容服务器。通过 bash 脚本在 Ubuntu/Debian 一键安装，MIT 许可，支持 23 种界面语言。
 
 ## 筛选速览
 
@@ -21,19 +21,19 @@
 ## 能力要点
 
 - 原生 Asterisk 22 + PJSIP：分机、中继、IVR、队列与传真管理
-- AI 语音代理与知识库 RAG，支持任意 OpenAI 兼容 LLM 服务器
-- WebRTC 软电话、Go 团队聊天与原生 Android/iOS 应用
-- Zero-Touch 话机配置，支持 Yealink/Fanvil/Grandstream 等多厂商
+- AI 语音代理与知识库 RAG、留言摘要、通话评分
+- 浏览器 WebRTC 软电话、视频会议与原生 Android/iOS 应用
+- 支持 OIDC/SAML/LDAP 等企业认证与 REST API、webhooks
 
 ## 适用场景
 
-- 企业自托管电话系统，管理分机、中继与呼叫中心队列
-- 为来电配置 AI 语音代理与知识库应答
-- 通过浏览器或手机应用接听、转接与查看通话记录
+- 企业自托管电话系统并管理分机与呼叫队列
+- 搭建带 AI 语音代理的呼叫中心
+- 统一管理桌面话机、浏览器与移动端通话端点
 
 ## 场景标签
 
-`RAG` `语音 Agent` · 领域:对话与助手
+`语音 Agent` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ebce90f1c0d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4feb940a7585` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # afjcjsbx/picoclaw
 
-⭐ 68 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/afjcjsbx/picoclaw) · [官网](https://afjcjsbx.github.io/picoclaw/) · 个人维护 · 中文 README
+⭐ 68 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/afjcjsbx/picoclaw) · [官网](https://afjcjsbx.github.io/picoclaw/) · 组织维护 · 中文 README
 
-**超轻量自托管个人 AI 助手，可在 RISC-V/开发板/嵌入式运行**
+**面向嵌入式/SBC 的超轻量自托管个人 AI 助手**
 
-由 Sipeed 发起、用 Go 从零实现的个人 AI 助手（本仓库为其活跃维护分支），核心构建内存占用 10–20 MB，可在 $10 级硬件、RISC-V/ARM/MIPS/x86 及 Android 上以单一二进制运行。功能包括 MCP 协议支持、Agent 插件、多模态视觉输入、基于规则的模型路由、SQLite/FTS5 会话记忆（Seahorse）、30+ LLM provider 接入及 Telegram/Matrix/微信等多渠道。提供 WebUI 配置界面、安装脚本、预编译二进制与 Docker Compose 部署。README 声明项目处于 v1.0 前的早期快速开发阶段，不建议生产部署。
+用 Go 编写的自托管个人 AI 助手，编译为单个静态二进制，宣称在 10–20 MB 内存、$10 级硬件上运行，秒级启动；支持 RISC-V/ARM/MIPS/x86-64/LoongArch。通过 model_list 配置接入 30+ LLM 提供商（含 Ollama/vLLM 本地部署），提供 19+ 聊天通道、MCP 服务器接入、插件系统、A2A 协议、基于规则的模型路由与 SQLite 会话记忆（Seahorse），带 Web UI 启动器。本仓库为 sipeed/picoclaw 的社区维护分支。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 Go 二进制跨 RISC-V/ARM/MIPS/x86，核心构建 10–20 MB 内存
-- 原生 MCP 协议支持与 Agent Plugins 打包安装
-- Seahorse 记忆系统：本地 SQLite + FTS5 索引的会话历史与上下文压缩
-- 30+ LLM provider 通过 model_list 配置接入，支持多渠道聊天
+- 单静态二进制，覆盖 RISC-V/ARM/MIPS/x86-64/LoongArch
+- 19+ 聊天通道（Telegram/Discord/Slack/WhatsApp/Matrix/微信等）
+- MCP 原生接入与 Agent 插件 1.0.0 打包机制
+- Seahorse 本地 SQLite+FTS5 会话记忆，可用 no_seahorse 构建标签裁剪
 
 ## 适用场景
 
-- 在低成本开发板（如 LicheeRV、树莓派、NanoKVM）上跑个人 AI 助手
-- 通过 Telegram/Matrix/微信等渠道与自托管 agent 对话
-- 在嵌入式或边缘设备上部署带记忆与工具能力的 AI 助手
+- 在树莓派或 RISC-V 开发板上自托管个人 AI 助手
+- 通过 Telegram/微信等聊天软件与本地配置的 LLM 对话
+- 用 MCP 服务器为 agent 扩展浏览器自动化等工具能力
+- 按规则将简单问题路由到更便宜的模型以降低成本
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L26: **PicoClaw** is an ultra-lightweight personal AI assistant inspired by NanoBot. It was rebuilt from the ground up i
-> L238: Open the WebUI, then: **1)** Configure a Provider (add your LLM API key) -> **2)** Configure a Channel (e.g., Tele
+> L28: **PicoClaw** is an ultra-lightweight personal AI assistant written entirely in **Go** — not a fork of OpenClaw, Nan
+> L55: |💬 **19+ chat channels** Telegram, Discord, Slack, WhatsApp, Matrix, WeChat, and many more.|🔗 **30+ providers** Ope
+> L171: **Getting started:** open the Web UI, then **1)** configure a provider (add your LLM API key) → **2)** configure a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `adb48544cfbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0126dbe220f5` · [字段定义](../../DATASET.md)*

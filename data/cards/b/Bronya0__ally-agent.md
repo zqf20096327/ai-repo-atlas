@@ -2,9 +2,9 @@
 
 ⭐ 154 · Go · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
 
-**面向本地项目的桌面 AI 编程助手，对话式改码与远程开发**
+**轻量原生桌面 AI 编程助手：对话理解与修改本地项目代码**
 
-用 Go 与 MyGo 构建的原生桌面 AI 编程助手，跨 Windows/macOS/Linux。通过对话读写文件、搜索工作区、运行命令、并行子代理拆解任务，并支持授权 SSH 节点做远程开发与文件传输。接入 OpenAI/Anthropic 兼容服务或 ChatGPT 登录，支持多 API Key 故障转移、MCP 工具、Skills 自动发现、JS/TS 插件系统、无头运行与本地 HTTP API。安装包从 Releases 下载，macOS 未公证需手动放行。
+使用 Go 与 MyGo 构建的原生桌面 AI 编程助手，跨 Windows、macOS、Linux。通过对话读取/搜索/编辑项目文件、运行命令，支持多工作区、并行子代理、SSH 远程开发授权、分阶段工具调用编排。模型接入走 OpenAI/Anthropic 协议及兼容服务或 ChatGPT 登录，支持多 API Key 故障转移与 prompt 缓存。带 MCP、Skills、JS/TS 插件系统与本地 HTTP API，支持无头运行。安装从 Releases 下载安装包；配置与数据存于 ~/.ally_agent。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多工作区并行开发与带段号的分阶段并发工具调用
-- SSH 远程节点读写、命令执行与文件传输
-- MCP（stdio/SSE/Streamable HTTP）、Skills 自动发现与 JS/TS 插件系统
-- prompt 缓存前缀复用、多 API Key 故障转移与 Token 用量仪表盘
+- SSH 远程开发：读写远程文件、执行命令、批量传输文件
+- 分阶段（stage）工具调用：同段并发、段间顺序、失败即停
+- MCP（stdio/SSE/Streamable HTTP）、Skills 与 JS/TS 插件系统
+- 本地 HTTP API 与 --headless 无头运行，可被脚本与自动化调用
 
 ## 适用场景
 
-- 在本地项目里通过对话理解代码、批量修改文件
-- 通过 SSH 把编码任务交给远程主机执行
-- 用插件和 MCP 扩展侧栏工具页面
-- 服务器上以无头模式运行并通过 HTTP API 调用
+- 在桌面端通过对话理解并修改本地项目代码
+- 授权 SSH 节点后把编码任务交给远程主机
+- 用并行子代理拆分并执行复杂开发任务
+- 通过本地 HTTP API 把编程助手集成进自动化流程
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `8a9bc460f9b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `484e489881f7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 110 · Erlang · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/benoitc/erlang-python) · 个人维护
 
-**让 Erlang/Elixir 调用 Python 与其 ML 生态的嵌入式互操作库**
+**在 Erlang/Elixir 中嵌入运行 Python 代码的 BEAM 互操作库**
 
-erlang_python 将 Python 嵌入 BEAM 虚拟机，通过 dirty NIF 在 dirty scheduler 上执行 Python，不阻塞 Erlang 调度器；提供函数调用、表达式求值、生成器流式迭代、async/await、双向回调与消息传递，并支持三种并行模式（worker、OWN_GIL 子解释器、BEAM 进程扇出）。面向 Erlang/Elixir 开发者，README 给出嵌入向量、语义搜索、RAG 与 LLM 示例。要求 OTP 28+、Python 3.12+ 与 C 编译器，用 rebar3 编译。
+将 CPython 嵌入 BEAM VM 的 NIF 库，支持从 Erlang/Elixir 调用 Python 函数、求值表达式、迭代生成器，Python 侧可回调注册的 Erlang 函数并经 erlang.send() 向进程发消息。提供 worker/owngil/isolated 三种执行模式、异步调用、进程绑定环境、venv 隔离、日志与分布式追踪集成。要求 Erlang/OTP 28+、CPython 3.12+ 及 CMake/C 编译器，通过 rebar3 构建，提供 embeddings、语义搜索、RAG 等 AI 示例。
 
 ## 筛选速览
 
@@ -15,29 +15,28 @@ erlang_python 将 Python 嵌入 BEAM 虚拟机，通过 dirty NIF 在 dirty sche
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- dirty NIF 执行，Python 不阻塞 BEAM 调度器
-- 三种并行模式：worker 线程、OWN_GIL 子解释器（Python 3.14+）、BEAM 进程
-- 支持 venv 激活、Python→Erlang 日志转发与分布式追踪
-- 进程级隔离的 Python 环境与 ETS 共享状态 API
+- Dirty NIF 执行，Python 调用不阻塞 BEAM 调度器
+- worker/owngil/isolated 三种执行模式，支持 free-threaded Python 真并行
+- 双向调用与消息传递，Python 代码可调用 Erlang/Elixir 函数
+- 提供语义搜索、RAG、AI 聊天等可运行示例
 
 ## 适用场景
 
-- 在 Erlang/Elixir 应用中调用 Python 的 ML/嵌入模型
-- 构建 Erlang 与 Python 混合的 RAG 或语义搜索服务
-- 用 OTP 监督模式管理带状态的 Python actor
+- 在 Erlang/Elixir 系统中调用 Python 的 ML 库做嵌入与语义搜索
+- 在 BEAM 应用中接入 LLM 构建 RAG 流程
+- 用 OTP 进程监督模式管理有状态的 Python actor
 
 ## 场景标签
 
- · 领域:编程语言互操作/ML 基础设施
+ · 领域:编程语言互操作/基础设施
 
 ## 证据(README 行号)
 
-> L7: **Combine Python's ML/AI ecosystem with Erlang's concurrency.**
 > L14: erlang_python embeds Python into the BEAM VM, letting you call Python functions,
 > L33: - **AI/ML ready** - Examples for embeddings, semantic search, RAG, and LLMs
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ee3a312679bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `350c466fbc7a` · [字段定义](../../DATASET.md)*

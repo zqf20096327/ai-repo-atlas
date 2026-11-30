@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Harmeet10000/AgentNexus-LangChain-FastAPI) · 个人维护
 
-**面向印度合同的人工审核法律智能平台（FastAPI 服务）**
+**面向法律合同的租户隔离、人在回路的 AI 分析服务**
 
-Agent Saul 是基于 FastAPI、LangGraph、LangChain 与 Google Gemini 构建的有状态法律推理系统，针对印度合同场景做条款标注、风险标记、模板比对、印花税与管辖检查等高重复工作，人工审核后方可持久化。架构上采用主规划-工人-反思循环的可恢复编排，检索用 TigerData/Postgres（pgvector/pgvectorscale/pg_textsearch），图记忆用 Neo4j + Graphiti，后台任务用 Celery/Redis。PostgreSQL 为必需依赖（缺失时拒绝启动），Redis/MongoDB/Neo4j 可选降级；需 Google Gemini API key，通过 git clone 源码与 uv 安装运行。
+基于 LangGraph 的多租户法律合同分析服务：合同文档经 Celery 队列做受限摄取，切分为带索引、页码与版本号的规范块；检索采用 BM25/pg_trgm 与 pgvector 混合融合，并受服务端授权范围约束。风险、合规与深度研究子代理在 ≤7 工具投影内运行，输出须经证据句柄与蕴含校验的接地门控，计划审批与报告评审以 LangGraph 中断实现人在回路。运行依赖 Postgres/Timescale、RabbitMQ、Redis、Neo4j、MongoDB、R2 等基础设施，可用云托管替代。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Agent Saul 是基于 FastAPI、LangGraph、LangChain 与 Google Gemini 构建的
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Agent Saul 是基于 FastAPI、LangGraph、LangChain 与 Google Gemini 构建的
 
 ## 能力要点
 
-- LangGraph 主规划-工人-反思循环的可恢复、有状态工作流
-- 人工审核闸门：审批风险、修正条款、留存审计数据后才持久化
-- TigerData/Postgres 向量与文本检索 + Neo4j/Graphiti 图记忆
-- Docling 解析、Crawl4AI/Tavily 检索工具、Celery 后台执行
+- 证据句柄机制：服务端签发的 TTL 限定句柄，每次读取重新授权
+- 强制接地门控：句柄成员校验→引文子串检查→蕴含校验
+- 105 案例、23 类别、双人标注的评估语料，CI 中运行校验门控
+- 计划审批与报告评审为 LangGraph 中断，恢复时重新解析授权
 
 ## 适用场景
 
-- 对印度合同做条款标注、风险标记与截止日期跟踪
-- 中小企业和个人在缺乏法律团队时辅助理解合同条款
-- 跨保险、医疗、遗嘱土地等场景做合同合规辅助分析
+- 初创公司审查供应商合同中的单边条款与无限责任条款
+- 跟踪合同截止日期与印花税、管辖权一致性检查
+- 搭建需要授权隔离与可回放状态管理的 agent 服务
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Graph-backed, human-verified legal intelligence for Indian contracts.
-> L141: - Indian contract analysis with human verification before trusted persistence
-> L172: - LLM layer: LangChain + Google Gemini
+> L3: Tenant-aware, human-in-the-loop legal contract analysis on LangGraph. Saul ingests
+> L52: - **Grounded specialist analysis** — risk, compliance and deep-research sub-agents
+> L55: - **Human-in-the-loop by construction** — plan approval and report review are
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `92ab082e040d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `6f7c4367bb99` · [字段定义](../../DATASET.md)*

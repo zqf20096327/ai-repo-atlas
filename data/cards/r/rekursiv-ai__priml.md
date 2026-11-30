@@ -1,10 +1,10 @@
 # rekursiv-ai/priml
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 个人维护
 
-**强类型可配置 ML 训练实验构建块库，支持 A/B 测试**
+**为 ML 研究者提供强类型可配置的训练实验构建块**
 
-面向 ML 研究实验的 Python 库：提供可组合的模型定义、优化器、损失函数、指标、训练循环与数据管线模块，通过层级化 keyword bus 传递开放关键字参数；内置 nanochat、sudoku 等基线实验配置可直接打印与运行。特色是理论计算成本分析：按算子解析 FLOPs 与字节量，对照设备（如 H100）的 roofline 拐点估算利用率，README 明确该分析基于解析模型而非实测硬件利用率。需 Python 3.12+，Apache-2.0 许可。
+面向 A/B 测试式 ML 研究的 Python 库（要求 Python 3.12+，Apache-2.0），按模块划分提供模型定义、优化器、损失函数、评估指标、训练循环与实验脚手架、数据管线及推理工具。所有模块通过关键字参数总线向下传递配置；内置理论计算成本分析，可按设备 roofline 输出 FLOPs/字节/利用率表；附 nanochat、sudoku 等基线实验示例。通过 uv 或 pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- model/optimizers/loss/metrics/train/data/inference 七类可组合模块
-- 基于 keyword bus 的开放关键字参数向下传递机制
-- 理论 FLOPs/字节成本分析与设备 roofline 利用率估算
-- 内置 nanochat、sudoku 等基线实验配置
+- 模型/优化器/损失/指标/训练循环/数据管线等模块化构建块
+- 关键字参数总线在模块树中传递配置
+- 理论计算成本分析：按设备 roofline 输出强度与利用率（如 H100 BF16）
+- 内置基线实验（nanochat、sudoku）可直接加载配置
 
 ## 适用场景
 
-- 以强类型配置组织 ML 训练实验并做 A/B 对比
-- 在运行前估算模型各算子的理论计算量与利用率
-- 快速复用现成基线实验配置开展研究
+- 搭建可对比的训练实验做 A/B 测试
+- 训练前估算模型的 FLOPs 与内存占用
+- 复用类型化的训练循环与数据管线搭建新模型
 
 ## 场景标签
 
-`模型训练` `MLOps` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L9: ML building blocks for training experiments.
-> L22: - **model** -- composable model definitions and building blocks.
-> L27: - **train** -- the training loop and experiment scaffolding.
+> L22: - **optimizers** -- optimizer implementations for training.
+> L26: - **train** -- the training loop and experiment scaffolding.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4f10eee48b59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `465792635d33` · [字段定义](../../DATASET.md)*

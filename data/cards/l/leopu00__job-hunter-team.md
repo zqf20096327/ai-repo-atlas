@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/leopu00/job-hunter-team) · [官网](https://jobhunterteam.ai) · 个人维护
 
-**自托管的 AI agent 团队，自动执行求职全流程**
+**自托管的 AI agent 求职团队：从职位发现到定制 CV 全流程**
 
-多 agent 求职自动化系统：Captain 编排常驻角色（Sentinel 预算看护、Assistant、Mentor）与可伸缩的工作池（Scout 找职位、Analyst 验证、Scorer 按用户画像 0-100 打分、Writer 生成定制 CV 与求职信、Critic 三轮盲审）。各 agent 是运行在支持 CLI（Claude Code、Codex、Kimi）上的自主 AI 会话，SQLite 同步状态，整体运行在本地容器中。软件免费（MIT），但需约€40-200/月的专用 LLM 订阅；本地模型目前只能替代 Scorer。提供桌面安装包与 CLI 安装脚本两种安装方式。
+由多个分工 agent 组成的自托管求职自动化系统：Scout 找职位、Analyst 验证、Scorer 按用户画像 0–100 打分排序、Writer 生成定制简历与求职信、Critic 盲审三轮，Captain 编排并可按预算独立节流/扩缩各角色。每个 agent 是支持 CLI 上的自主会话，共享 SQLite 保持状态。运行在 Podman 容器内，依赖专用 LLM 订阅而非 API key；本地模型目前仅能替 Scorer，0.4 版仅支持 Apple silicon Mac，Linux 实验性，不支持 Windows。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多角色 agent 团队：发现、验证、打分、写作、盲审分工协作
-- 容器化本地运行，共享 SQLite 同步状态，Captain 独立伸缩各角色
-- 跨三平台提供桌面安装包（macOS 版已签名公证）与 CLI 安装脚本
-- jht CLI 可由 Claude Code、OpenClaw、Codex、Cursor 等 AI 助手驱动
+- 5 类工作 agent + Captain/Sentinel/Assistant/Mentor 常驻核心的多角色编排
+- 容器内自托管，凭 provider 订阅运行，无需 API key 的订阅路径
+- 共享 SQLite 状态同步与事件驱动的每周预算看护
+- Tauri 2 桌面端 + CLI（可由 Claude Code/Codex 等驱动）+ 云面板 + Telegram 四种界面
 
 ## 适用场景
 
-- 让 agent 团队全天候扫描招聘板并筛选匹配职位
-- 自动生成针对具体职位定制的 CV 与求职信
-- 只人工复核通过质量门槛的申请材料
+- 让 agent 团队全天候扫描职位板并筛选强匹配职位
+- 批量生成针对各职位的定制简历与求职信并经盲审质检
+- 在固定订阅预算内管理长周期无人值守求职运行
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5:  Your AI agent team that hunts jobs for you.
 > L23: Job hunting is a second job on top of your job: scanning boards daily, qualifying listings, tailoring every applica
-> L58: Each agent is an autonomous AI session on one of the supported CLIs (Claude Code, Codex, Kimi); a shared SQLite dat
-> L25: Everything runs **locally in a container** — your machine or your VPS, your profile, your data, your provider accou
+> L25: Everything runs **in your container** — on your Mac (Apple silicon) or on your VPS, with your profile, your data an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `932ee964607b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0caa3d2ad4c8` · [字段定义](../../DATASET.md)*

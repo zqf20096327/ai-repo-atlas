@@ -2,9 +2,9 @@
 
 ⭐ 147 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Arthur742Ramos/repo-bootcamp) · 个人维护
 
-**为开发者把任意仓库自动生成 14+ 份入职文档**
+**为开发者把任意仓库生成一套 Day 1 入职文档套件**
 
-基于 GitHub Copilot SDK 的 CLI 工具，分析 GitHub/GitLab/Bitbucket 仓库并生成 14+ 份互联的 Markdown 入职文档（概览、架构图、代码地图、入门任务、依赖分析、安全发现等）。Agent 通过工具调用自主读取与检索文件，支持多语言仓库、交互式问答、文档漂移检测、健康/指标评分、缓存管理与 Web UI。要求 Node.js >= 24，通过 npm 发布。
+基于 GitHub Copilot SDK 的 CLI 工具，输入 GitHub/GitLab/Bitbucket 仓库 URL，由 agent 自主浏览代码库后生成 14+ 份互链 markdown 文档（概览、架构、代码地图、入门任务、依赖、安全等）。机制上使用多轮对话与工具调用（读文件、搜索、元数据）、模型自动回退、Zod schema 校验与失败重试、流式输出；另含交互式问答、缓存、健康/指标评分与 Web UI。需 Node.js ≥24，通过 npm 安装发布版本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 生成 14+ 份互联 Markdown 入职文档（BOOTCAMP/ARCHITECTURE/FIRST_TASKS 等）
-- 基于 Copilot SDK 的 agentic 工具调用：选择性读取文件而非整库入上下文
-- 22 个 CLI 命令：问答、健康/指标评分、耦合图、循环依赖检测、任务发现
-- Zod schema 校验 LLM 输出并自动重试，模型自动回退选择
+- agent 工具调用：Claude 自主读文件、搜索并追踪引用，而非整库塞入上下文
+- 生成 14+ 份互链 markdown 文档，含 Mermaid 架构图
+- Zod schema 校验 LLM 输出并自动重试
+- 22 个 CLI 命令：交互问答、健康/指标/安全评分、耦合图、缓存管理等
 
 ## 适用场景
 
-- 新成员加入项目时快速获得架构与上手指南
-- 为开源仓库生成贡献者入门材料
-- 检测文档与代码的漂移并自动修复
-- 回答关于代码库的自然语言问题
+- 新人加入项目时快速生成环境搭建与架构入门材料
+- 为大型陌生仓库生成导航与起步任务清单
+- 检测仓库文档与代码的漂移并自动修复
+- 对外开源项目为贡献者补充 onboarding 文档
 
 ## 场景标签
 
- · 领域:开发者工具/文档生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L50: **Repo Bootcamp** uses agentic AI to analyze repositories from GitHub, GitLab, or Bitbucket and generate comprehens
-> L160: - **Complete Documentation Suite** - Generates 14+ interconnected markdown files
 > L86: 1. **Powered by GitHub Copilot SDK** - Leverages the official SDK for agentic AI with tool-calling
+> L117: The SDK enables Claude to autonomously explore repositories using custom tools:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `52d975250c6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3cde03b9934e` · [字段定义](../../DATASET.md)*

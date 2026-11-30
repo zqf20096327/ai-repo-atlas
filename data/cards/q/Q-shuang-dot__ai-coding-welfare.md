@@ -2,15 +2,15 @@
 
 ⭐ 97 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Q-shuang-dot/ai-coding-welfare) · [官网](https://q-shuang-dot.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
-**AI Coding 免费额度站点导航：聚合 Claude Code/Codex 可用的中转与公益站**
+**Claude Code/Codex 免费额度站点导航与自动巡检清单**
 
-收录 Claude Code / Codex / Cursor 可接入的第三方中转站与公益站清单，按站点列出注册赠额、签到额度、兼容协议与邀请码。站点在线状态、额度与公告由脚本抓取各站公开接口自动巡检生成，标注最后更新时间，声明本仓库只做信息聚合。提供 quickstart 脚本写入环境变量，并给出每站的 Claude Code / Codex CLI / OpenAI SDK 接入配置与连通性自测命令，另附额度口径与付费风险提示。
+聚合收录提供免费注册额度的 AI Coding 中转站与公益站，列出各站兼容协议、注册赠送额度、签到机制与邀请码，并提供快速接入指引。可用性、签到额度、接口延迟等数据由脚本定时抓取站点公开接口自动生成，每 6 小时更新；过期站点标记为快照。README 逐站给出 Claude Code/Codex CLI/通用客户端的环境变量配置示例与风险提示，声明本仓库只做信息聚合，收录站点均为第三方。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 12 个站点，含首日可得额度、兼容协议与邀请码对照表
-- 脚本自动抓取站点公开接口，巡检在线状态与签到额度并同步公告
-- 提供 macOS/Linux/Windows 一键脚本写入 Claude Code 环境变量
-- 每站给出 Claude Code、Codex CLI、OpenAI SDK 三套接入配置
+- 收录 12+ 个免费额度中转/公益站的注册入口与邀请码
+- 脚本自动抓取站点公开接口，巡检在线状态、签到与额度，每 6 小时更新
+- 提供 quickstart.sh/quickstart.ps1 一键写入 Claude Code 环境变量
+- 逐站给出 Claude Code / Codex CLI / OpenAI SDK 接入配置与连通性自测命令
 
 ## 适用场景
 
-- 想用免费额度跑 Claude Code 或 Codex CLI 的开发者
-- 比较各中转站赠额、倍率与签到机制后选择注册
-- 配置 Base URL 与 API Key 接入兼容 Anthropic/OpenAI 协议的站点
+- 想用免费额度接入 Claude Code 或 Codex CLI 的开发者
+- 比较多个中转站的赠送额度、签到机制与兼容协议
+- 查询某中转站当前的可用状态与镜像备用入口
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L33: ## 🚀 一分钟上车（福利站）
-> L53: > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-11-28 20:01 UTC`。
-> L71: bash scripts/quickstart.sh
+> L35: > 下表都是第三方站点，本仓库只做信息聚合。
+> L53: > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-11-29 20:30 UTC`。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `4e2858be2ec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `bbab6b0959fb` · [字段定义](../../DATASET.md)*

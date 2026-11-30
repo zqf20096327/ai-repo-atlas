@@ -2,9 +2,9 @@
 
 ⭐ 125 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/hwdsl2/scribecrate) · [官网](https://scribecrate.com) · 组织维护 · 中文 README
 
-**自托管 Whisper 语音转文字 API 服务器：Docker 一键部署转录与翻译**
+**自托管的 Whisper 语音转写 API 服务器，Docker 部署**
 
-基于 faster-whisper 的自托管语音转文字服务，提供 OpenAI 兼容的转录与英译端点，兼容支持 OpenAI Whisper API 的客户端。输出 JSON/纯文本/SRT/VTT，支持 SSE 流式返回解码片段、可选的说话人分离（sherpa-onnx 扩展）、多种 Whisper 模型与 int8/float16 量化。模型可预缓存后离线运行，API key 自动生成。CPU 镜像支持 amd64/arm64，GPU 镜像仅 amd64；另提供实时流式的 ScribeCrate Live 变体。
+基于 faster-whisper 构建的自托管语音转文本服务，提供 OpenAI 兼容的转写与英文翻译端点，输出 JSON/纯文本/SRT/VTT 等格式，支持 SSE 流式返回解码片段与可选的说话人分离（sherpa-onnx 扩展）。默认以 Docker 镜像发布，CPU（amd64/arm64）与 NVIDIA GPU（:cuda 镜像，仅 amd64）均可运行；模型首次启动时下载并缓存，可配合 WHISPER_LOCAL_ONLY 离线/气隙运行。鉴权用自动生成的 Bearer token，面向公网部署建议加反向代理 HTTPS。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容的 /v1/audio/transcriptions 与 /v1/audio/translations 端点
-- SSE 流式返回转录片段；支持说话人分离（sherpa-onnx + pyannote ONNX）
-- WHISPER_LOCAL_ONLY 离线/气隙部署，模型预缓存
-- 输出 JSON/SRT/VTT 等格式，支持词级时间戳与重复 n-gram 控制
+- OpenAI Whisper API 兼容端点（/v1/audio/transcriptions 与 translations）
+- SSE 流式返回解码片段，无需等待整文件处理完成
+- 说话人分离扩展基于 sherpa-onnx 与 pyannote segmentation-3.0 ONNX 模型
+- 预缓存模型 + WHISPER_LOCAL_ONLY 支持离线运行
 
 ## 适用场景
 
-- 自托管替代方案处理会议录音并生成字幕
-- 对接兼容 OpenAI Whisper API 的现有客户端做本地转录
-- 气隙环境用预缓存模型离线转写音频
+- 在自己服务器上私有转写录音并生成字幕
+- 为支持 OpenAI Whisper API 的客户端提供本地转写后端
+- 无外网的隔离环境中运行语音转文字服务
+- 通过 RTSP/浏览器实时音频做直播字幕（配套的 ScribeCrate Live）
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a730e0ce0f90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `58ed8db3e4f3` · [字段定义](../../DATASET.md)*

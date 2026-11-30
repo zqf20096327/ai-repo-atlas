@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 106 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 组织维护
+⭐ 106 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护
 
-**自托管 AI 同事机器人：读取频道消息并自主行动**
+**自托管的开源 AI 同事机器人：读全渠道消息并自主行动**
 
-基于 pi-durable 构建的开源 AI 同事（bot），接入 Slack、Discord、Telegram、Microsoft Teams（预览）等渠道。它读取被邀请频道内的全部消息、邮件与事件，存入本地 SQLite 日志；通过三种唤醒方式（被 @、自行判断、定时巡查）决定是否回应与行动，并可在自己的机器上用 shell、浏览器等工具写代码、执行任务，崩溃后可从中断处恢复。模型可任选：订阅登录、40+ providers 的 API key、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）。MIT 许可，npm 安装，需 Node 24+。
+基于 pi-durable 与 Chat SDK 构建的自托管 agent 机器人：读取用户接入的频道消息、邮件与日程，通过三类唤醒机制（被 @、judge 分类器判定、定时巡检）自主决定是否行动，在本机用自己的 shell/浏览器/文件完成研究、报表、监控、填表等任务，并将所有消息存入本地 SQLite 日志供 SQL 查询。模型可用订阅登录、40+ 提供商 API、OpenAI 兼容端点或 Ollama 等本地模型。MIT 许可，支持 Slack、Discord、Telegram 与 Teams（预览）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取未 @ 它的消息并自行判断是否回应，可配置 judge 分类器预筛
-- code mode：少量通用工具（read/write/edit/bash/screen 等）+ 自写脚本完成任务
-- 本地 SQLite 消息日志与跨频道的长期记忆，任务中断后可恢复
-- 支持订阅登录、40+ providers、OpenAI 兼容端点与本地模型，密钥在工具输出中掩码
+- 三类唤醒机制：@提及、judge 分类器预筛、自主定时巡检
+- code mode：read/write/bash/screen 等通用工具，自己写脚本完成任务
+- 崩溃后从断点恢复，不重复发送消息
+- 本地 SQLite 日志保存全部消息，支持多 bot 各自人设与记忆
 
 ## 适用场景
 
-- 在 Slack/Discord 里部署一个能自主值守并主动汇报的团队机器人
-- 让 bot 定时检查网页价格、跟进事项并自行设置提醒
-- 在本地模型下运行一个数据不出机器的私有 AI 同事
+- 在 Slack 里让 bot 自动回答定价类问题并附对比页面
+- 让 bot 自己定时检查客户报价并跟进提醒
+- 自托管环境下用本地模型处理团队频道事务，数据不出机器
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: **The open-source Grok Bot alternative: an AI coworker that acts on its own.**
 > L44: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
-> L67: Every message in every place you invite it to lands in one inbox: channel messages that never mention it, edits, de
+> L83: It has a real machine with a shell, files, the internet, and a screen it uses like a person: the browser and the ap
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9543901eaefc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3165fa065574` · [字段定义](../../DATASET.md)*

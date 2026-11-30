@@ -2,9 +2,9 @@
 
 ⭐ 192 · Go · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/paolobietolini/gtm-mcp-server) · 个人维护
 
-**让 LLM 客户端经 MCP 以自然语言管理 Google Tag Manager**
+**将 LLM/MCP 客户端接入 Google Tag Manager API 的管理服务器**
 
-一个连接 MCP 客户端与 Google Tag Manager API 的服务器：可检查容器、创建和更新工作区实体、创建版本并在显式确认后发布，覆盖 Google 106 个 GTM v2 方法中的 101 个（故意排除 user_permissions 相关 5 个敏感方法）。支持 stdio 与 HTTP 两种传输，认证采用浏览器 OAuth 或服务账号；附带 gtm-cli 命令行工具，供 shell、脚本与 agent 无服务器直接访问 GTM。原托管端点已关闭，需自行部署。
+通过 MCP 协议把客户端连接到 Google Tag Manager API，可检查容器、创建和更新工作区实体、创建版本，并在显式确认后发布版本；默认提供 64 个工具（全部开启为 94 个），覆盖 GTM v2 106 个方法中的 101 个，有意排除账户用户权限相关方法。支持 stdio 与 HTTP 两种传输，认证方式包括浏览器 Google OAuth 和服务账户。另附带 gtm-cli 命令行工具，提供 delete/publish 确认、--dry-run 等防护机制。项目处于维护模式，仅合并安全修复。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 GTM v2 API 101/106 个方法，默认 64 个工具、全部 94 个
-- stdio / HTTP + OAuth / HTTP + 服务账号等多种部署模式
-- 附带 gtm-cli 命令行工具，无需服务器即可访问 GTM
-- 写入命令支持 --dry-run，delete/publish 需 --confirm
+- 实现 GTM v2 API 106 个方法中的 101 个，默认 64 个工具
+- 支持 stdio、HTTP+OAuth、HTTP+服务账户等多种部署模式
+- 附带 gtm-cli 命令行工具，无需服务器托管
+- 写入命令需 --confirm，支持 --dry-run 预览
 
 ## 适用场景
 
-- 通过 Claude Code、Cursor 等 MCP 客户端用自然语言管理 GTM 标签、触发器与变量
-- 在 CI 或自动化流程中以服务账号批量操作 GTM 工作区与版本发布
-- 用 gtm-cli 在脚本与 shell 中做 GTM 只读审计
+- 通过自然语言管理 GTM 容器、标签、触发器和变量
+- 团队或代理机构以各自 Google 身份协作管理 GTM
+- 用脚本或 CI 以服务账户自动化 GTM 操作
+- 在版本发布前审查工作区变更与合并冲突
 
 ## 场景标签
 
- · 领域:开发者工具/营销基础设施
+ · 领域:开发者工具/营销基础设施接入
 
 ## 证据(README 行号)
 
-> L18: GTM MCP Server connects MCP clients to the Google Tag Manager API. It can
-> L36: |Transport|MCP Streamable HTTP, or stdio for local service-account use|
-> L51: agents such as Claude Code, Codex and Cursor. There is no server, MCP client
+> L25: GTM MCP Server connects MCP clients to the Google Tag Manager API. It can
+> L29: The repository also ships `gtm-cli`, a command-line tool
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `c688bc0f2ad2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `16fe9ef62b09` · [字段定义](../../DATASET.md)*

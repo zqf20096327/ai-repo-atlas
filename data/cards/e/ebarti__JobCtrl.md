@@ -2,34 +2,34 @@
 
 ⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ebarti/JobCtrl) · [官网](https://jobctrl.dev) · 个人维护
 
-**本地优先的求职自动化应用，每次投递需用户审批**
+**本地优先的求职自动化应用：评分、改简历、审批后投递**
 
-本地运行的求职管理工具：按配置的来源搜索职位、基于保存的证据生成 1–10 匹配评分、从用户批准的措辞组合定制简历，并在审批门槛后准备投递。数据存于本地 ~/.jobctrl/，无账号无托管后端；LLM 由用户自行连接的 provider 账号提供。发现与准备流程基于 Temporal 工作流引擎保持持久身份。自动投递默认关闭；每日 LLM 预算默认 $25；签名版本目前仅支持 Apple-silicon Mac、macOS 15+。
+本地运行的求职流程工具：搜索职位、基于保存的证据给出 1–10 匹配分、从已批准的措辞组装简历、生成申请包并等待用户审批后投递。数据存于 ~/.jobctrl/，无账号无托管后端；发现与准备流程基于 DBOS 持久化工作流引擎。默认不自动投递，浏览器表单由用户自行填写提交，唯一自动投递的是经批准的 Gmail 邮件；设有每日 LLM 预算（默认 $25）。发布版仅支持 Apple 芯片 Mac（macOS 15+）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 证据绑定的匹配评估与 1–10 评分，事实支持与措辞覆盖分开呈现
-- 简历在 Plate 编辑器中编辑，投递前审查精确渲染文档
-- Temporal 工作流引擎保证流程可从中断恢复
-- 默认关闭自动投递；每日 LLM 预算上限（默认 $25）
+- 基于证据的 1–10 匹配评分，事实支持与措辞覆盖分开呈现
+- 从已批准措辞生成简历，Plate 编辑器内修改后人工审核
+- 审批门控投递：浏览器表单用户自填，自动邮件需事先批准
+- DBOS 持久化工作流，中断后保留任务身份；每日 LLM 预算上限
 
 ## 适用场景
 
-- 私密地在本地追踪职位发现与申请状态
-- 基于证据获得职位匹配评分与定制简历
-- 保留人工审批的投递流程（human-in-the-loop）
+- 集中跟踪多个职位来源的搜索与申请状态
+- 让 AI 基于自己的证据评估岗位匹配度并定制简历
+- 希望每份申请都经人工审批后投递
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L17: JobCtrl finds job postings, explains fit against your saved evidence, composes a
 > L41: app. Create your profile, then connect an LLM provider (Codex, Claude, or
-> L87: - Auto-apply is off by default. When on, it sends the email applications you
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b643ca785508` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6d5c94257e5c` · [字段定义](../../DATASET.md)*

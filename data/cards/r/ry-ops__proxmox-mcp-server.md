@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ry-ops/proxmox-mcp-server) · 个人维护
 
-**让 Claude 等 MCP 客户端用自然语言管理 Proxmox 虚拟化集群**
+**给 Proxmox 集群管理员的 MCP 服务器：用自然语言管理虚拟机**
 
-一个 Model Context Protocol 服务器，把 Proxmox VE 的 REST API 封装为 371 个工具，覆盖 VM、LXC 容器、存储、集群/HA、Ceph、SDN、防火墙等 14 个领域，供 Claude Desktop/Code 等 MCP 客户端通过 stdio 或 HTTP 调用。通过 API token 认证，提供只读模式、禁删模式、受保护 VMID、审计日志等安全开关，并支持按 toolset 裁剪工具数量。额外接入 Proxmox Datacenter Manager 可跨集群管理。基于 Python 3.10+ 与 MCP SDK 2.x，MIT 许可，可用 uv 或 ghcr.io 镜像运行。
+基于 Python 与 MCP SDK 2 的 Model Context Protocol 服务器，把 Proxmox VE REST API 暴露为 371 个工具，覆盖节点、QEMU 虚拟机、LXC 容器、存储、集群与 HA、Ceph、防火墙、SDN 等 14 个领域；接入 Proxmox Datacenter Manager 可增加 89 个跨集群工具。通过 stdio 或 HTTP 与 MCP 客户端通信，支持只读模式、破坏性工具隐藏、受保护 VMID、审计日志、角色（read/operator/admin）与任务等待；按询问部署 Ubuntu/Kali/Windows 11 等虚拟机，附带 5 个 MCP prompts 与集群状态资源。需 Python 3.10+，可经 uv 源码或 ghcr.io Docker 镜像运行。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 371 个工具覆盖 Proxmox VE API 的 14 个领域
-- 只读/禁破坏性写入/受保护 VMID 等服务器端安全开关
-- 内置 5 个 MCP prompts（集群健康检查、容量报告等）与集群状态 resources
-- 支持 stdio 与 streamable HTTP 两种接入方式
+- 371 个工具覆盖 14 个 API 领域（VM、容器、存储、Ceph、SDN 等）
+- 只读开关、破坏性工具隐藏、受保护 VMID 与逐条写操作审计日志
+- 接入 Datacenter Manager 获得 89 个跨集群工具，含跨集群迁移
+- deploy_kali_vm 等按询问部署：官方镜像、校验、无人值守安装
 
 ## 适用场景
 
-- 通过对话完成 VM 创建、克隆、迁移、快照等运维操作
-- 运维前用只读模式盘点集群资源与容量
-- 批量部署 Ubuntu/Kali/Windows 11 等 VM 并准备 K3s 集群环境
-- 排查失败任务并按严重级别生成集群健康报告
+- 在 Claude Desktop/Code 中用对话查询、克隆、迁移、快照 Proxmox 虚拟机
+- 一条连接管理 Datacenter Manager 下的多个集群与备份服务器
+- 以只读模式把集群监控交给 MCP 客户端而不授予写权限
+- 为 K3s 集群批量准备带静态 IP 的 Ubuntu 虚拟机
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:基础设施运维/虚拟化管理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `7856c524f8cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6f573ed51401` · [字段定义](../../DATASET.md)*

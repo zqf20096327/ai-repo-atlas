@@ -2,9 +2,9 @@
 
 ⭐ 58 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
 
-**面向生产环境的策略治理型 AI agent 运行时（Rust）**
+**面向团队的策略治理型 agent 运行时：受控执行可审计**
 
-Rust 编写的 AI agent 与工具执行运行时，核心是把 agent 意图与执行权限分离：内建 DSL 与 Cedar 策略门控、SchemaPin 验证 MCP 工具签名、ToolClad 声明式工具契约、AgentPin ES256 agent 身份、可选 Docker/gVisor/Firecracker 沙箱、Ed25519 签名的哈希链审计日志与人工审批门。它是 Open Agent Trust Stack (OATS) 规范的参考实现。提供 CLI 安装、crates.io 安装、Docker 镜像与源码构建四种途径，支持 OpenAI 兼容接口对接 Ollama 等本地模型；README 注明跨入口点的完全隔离尚未建立。
+Rust 编写的 agent 运行时，在策略、身份与审计控制下执行 AI agent 与工具调用。机制包括：Cedar 策略引擎（fail-closed）判定每次工具调用、SchemaPin 验证 MCP 工具、AgentPin ES256 agent 身份、Docker/gVisor/Firecracker/Landlock 沙箱隔离、哈希链 Ed25519 签名的防篡改审计日志、敏感操作的人工审批门。作为 OATS 规范的参考实现。提供 CLI（symbi）与 Docker 镜像；策略评估与工具契约校验可离线运行，无需 API key；项目标注仍在开发中，部分路径尚未完成迁移。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Rust 编写的 AI agent 与工具执行运行时，核心是把 agent 意图与�
 
 ## 能力要点
 
-- Cedar 策略门控在编译期不可跳过，默认 fail-closed
-- SchemaPin 加密验证 MCP 工具 + AgentPin 域锚定 ES256 身份
-- 哈希链 + Ed25519 签名的防篡改审计日志与人工审批门
-- OATS 开放规范的参考实现，支持本地模型运行（无需云 API key）
+- Cedar 策略门对每次工具调用做 fail-closed 判定
+- SchemaPin 加密验证 MCP 工具、AgentPin ES256 agent 身份
+- Docker/gVisor/Firecracker/Landlock 多种沙箱隔离
+- 哈希链 Ed25519 签名的防篡改审计日志
 
 ## 适用场景
 
-- 让 agent 在生产环境执行工具调用时受策略与审批约束
-- 对敏感操作留痕审计，满足合规要求
-- 在 Docker/gVisor/Firecracker 沙箱中运行高风险 agent 工作负载
-- 用本地模型（如 Ollama）离线运行受治理的 agent
+- 在合规要求下运行有权限调用工具的 agent
+- 对 agent 的每次决策保留可验证的审计记录
+- 用本地模型离线演示策略拒绝行为
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Rust 编写的 AI agent 与工具执行运行时，核心是把 agent 意图与�
 
 ## 证据(README 行号)
 
-> L23: Symbiont is a Rust-native runtime for executing AI agents and tools under explicit policy, identity, and audit cont
-> L30: Most agent frameworks focus on orchestration. Symbiont focuses on what happens when agents need to run in real envi
-> L57: Symbiont is the **reference implementation of the Open Agent Trust Stack (OATS)** — an open specification (CC BY 4.
+> L18: **Policy-governed agent runtime for production.**
+> L25: Symbiont is a Rust-native runtime for executing AI agents and tools under explicit policy, identity, and audit cont
+> L38: Most agent frameworks focus on orchestration. Symbiont focuses on what happens when agents need to run in real envi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `04336ead2d41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7808811f462e` · [字段定义](../../DATASET.md)*

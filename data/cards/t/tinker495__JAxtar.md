@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
 
-**给科研者的纯 JAX GPU 批量并行 A*/Q* 启发式搜索求解器**
+**面向神经启发式搜索研究的 GPU 批量并行 A*/Q* JAX 求解器**
 
-面向神经启发式搜索研究的纯 JAX 实现，提供 A*、双向 A*、迭代加深 A*、Beam Search 及结合学习型 Q 值的 Q*、Bi-Q*、Q-Beam 等 10 种图搜索算法，全部 JIT 编译并批量化以在 GPU 上运行，消除 CPU-GPU 通信开销。含 JAX 原生哈希表与优先队列（Xtructure 库）、独立的谜题环境库 PuXle（魔方、推箱子、迷宫、TSP 等），支持神经网络启发式与世界模型潜在空间搜索。通过 uv 从 GitHub 安装，控制台命令仅在 checkout 内可用。ID-Q* 标注为实验性。
+以纯 JAX 实现的可并行化 A* 与 Q* 求解库，面向使用神经启发式（heuristic/Q 函数）做图搜索的研究者。提供 10 种搜索算法变体（A*、双向 A*、ID-A*、Beam、Q*、Q-Beam 等），全部可 JIT 编译并批量并行运行在 GPU 上，自研 JAX 兼容的优先队列与哈希表组件（Xtructure），谜题实现独立为 PuXle 库。安装采用 git clone + uv sync，Linux 默认包含 jax[cuda] 与 wandb/aim 等训练日志后端，提供 CLI 与 Colab 示例。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 种批量化、JIT 编译的 A*/Q* 图搜索算法变体
-- JAX 原生哈希表与优先队列支撑无限状态空间
-- 支持神经网络启发式与 PuXle 世界模型潜在空间搜索
-- 谜题无关（puzzle-agnostic）实现，覆盖魔方/推箱子/TSP 等
+- 10 种搜索算法变体：A*/Bi-A*/ID-A*/Beam/Q*/Bi-Q*/ID-Q*/Q-Beam 等
+- 纯 JAX 实现，含 JIT 可编译的优先队列与哈希表（Xtructure）
+- 谜题无关（puzzle-agnostic）设计，内置 Rubiks Cube/Slidepuzzle/Sokoban/TSP 等 10+ 谜题
+- 注册 PuXle 世界模型，可在学习到的隐空间执行 A* 与 Q* 搜索
 
 ## 适用场景
 
-- 用神经网络启发式在 GPU 上批量求解魔方、推箱子等谜题
-- 研究可微分/JIT 编译的 A* 与 Q* 图搜索算法
-- 在学习到的世界模型潜在空间中执行启发式搜索
+- 在 GPU 上批量并行运行带神经启发式的 A*/Q* 搜索
+- 为谜题求解（魔方、华容道、推箱子等）训练与评估神经启发式模型
+- 在隐空间世界模型中做启发式搜索实验
+- 复现/扩展 DeepcubeA 类神经启发式搜索研究
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L3: # JA xtar : GPU-accelerated Batched parallel A\* & Q\* solver in pure JAX!
 > L5: JA xtar is a project with a JAX-native implementation of parallelizable a A\* & Q\* solver for neural heuristic sear
-> L15: - **Q\***: Q* Search (A* with learned Q-values)
-> L54: - Network heuristics and Q-functions designed for JIT-compilable integration with A\* & Q\* algorithm
+> L55: - a fully JIT-compiled A\* & Q\* algorithm for puzzles
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c2e4d9835a86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3f408984f5ba` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · 推送 2026-11-29 · [GitHub](https://github.com/aviaryan/awesome-ai-games) · 个人维护
 
-**AI 制作的浏览器可玩游戏策展清单**
+**浏览器可玩的 AI 制作游戏清单（复刻与原创）**
 
-由个人维护的 awesome 类清单，收录以 AI（Claude、GPT-6、Codex 等）制作或重制、可直接在浏览器游玩的游戏条目。内容分重制/致敬与原创两大板块，按竞速、FPS、模拟、其他等类型组织；每个条目给出玩法简介、所用技术（Three.js、WebAssembly、Xash3D 等）、估计发布日期与来源推文链接。清单本身不提供游戏运行环境，仅含条目索引，另有贡献规范。
+一个 awesome 式策展清单，收录用 AI 工具制作或重制的经典风格游戏，全部可在浏览器运行。条目按复刻（inspired-by）与原创两类组织，下设赛车、FPS、飞行模拟等子类；每条附玩法链接、灵感来源、技术栈（如 Three.js/WebGL）与基于最早公开推文的估计发布日期。清单不包含安装或运行指南，仅提供条目索引与来源推文链接，另有贡献指南与相关清单。
 
 ## 筛选速览
 
@@ -15,20 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按重制/致敬与原创两类组织，覆盖竞速、FPS、模拟等类型
-- 每条记录玩法、技术栈、估计发布日期与来源推文
-- 条目多为 Three.js/WebGL 浏览器实现
+- 按复刻/原创两类及赛车、FPS、飞行模拟等子类组织条目
+- 每条记录灵感来源、技术栈与估计发布日期
+- 标注部分条目为开源（MIT 等）
+- 附贡献指南与相关清单链接
 
 ## 适用场景
 
-- 查找可直接在浏览器试玩的 AI 制作游戏
-- 了解 AI 生成游戏的类型与实现方式分布
-- 发现可游玩的开源游戏项目
+- 浏览和挑选可在浏览器直接玩的 AI 制作游戏
+- 查找某个经典游戏的 AI 重制版本
+- 了解各游戏使用的 AI 工具与技术栈
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: This is a list of AI-made games you can play in the browser — remakes of familiar titles as well as original games.
-> L5: Possible launch dates (`~YYYY-MM-DD`) are estimates from the earliest public tweet found that announces or shares th
+> L11: ## 🦄 Remakes / inspired-by
+> L127: ## 🥳 Originals
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b7e18557a03d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `09675bfb2442` · [字段定义](../../DATASET.md)*

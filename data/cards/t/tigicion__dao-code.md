@@ -2,9 +2,9 @@
 
 ⭐ 788 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tigicion/dao-code) · [官网](https://www.npmjs.com/package/dao-code) · 个人维护 · 中文 README
 
-**面向 DeepSeek V4 的终端编程 Agent，主打低成本缓存**
+**面向 DeepSeek 用户的终端 AI 编程代理（命令 dao）**
 
-Dao Code（命令 dao）是运行在终端里的 TypeScript 编码助手：读取代码、修改代码、执行命令、修复 bug，输出经审批门控。围绕 DeepSeek V4（1M 上下文）设计，通过字节稳定的前缀与复用缓存的 fork 运行记忆和反思层以提升缓存命中率；提供跨会话自校验记忆、失败自审、自动压缩、shadow-git 检查点、子 Agent 等机制。MIT 协议，README 称对中国大陆网络环境可直接使用 DeepSeek API。
+终端内的 TypeScript 编程助手：读取/编写代码、运行命令、修复 bug，流式输出推理与工具调用，并通过审批门控制高危操作。围绕 DeepSeek 前缀缓存做工程：会话内保持系统前缀字节稳定、反思层运行在复用缓存的 fork 上，以降低跨会话记忆与自我纠错的 token 成本。提供跨会话 Markdown 文件记忆、自动压缩、shadow-git 检查点、24 个工具、MCP/Skills/Hooks 扩展等机制。面向使用 DeepSeek API 的开发者，中文优先。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Dao Code（命令 dao）是运行在终端里的 TypeScript 编码助手：读�
 
 ## 能力要点
 
-- 字节稳定前缀 + 缓存复用 fork 的缓存工程，附 /cost 命中率统计
-- 跨会话记忆在每次启动时对照当前代码做确定性校验
-- Challenger/Refocuser 反思层、自动压缩、shadow-git 检查点与崩溃恢复
-- 提供 npm、安装脚本、Release 二进制与源码构建四种获取方式
+- 字节稳定前缀 + 缓存复用 fork，评测中聚合缓存命中率 95.8%
+- 跨会话记忆以可编辑的 Markdown 文件存储于 ~/.dao/projects/
+- 反射层（Challenger/Refocuser/Reply-challenger）在缓存复用 fork 上运行
+- 24 个工具、MCP（stdio+HTTP/SSE）、Skills、Hooks、后台子代理
 
 ## 适用场景
 
-- 在终端内让 AI 读取/修改代码并执行命令完成开发任务
-- 长时间自主任务中控制成本并防止目标漂移
-- 在 DeepSeek API 可直接访问的环境下使用编码 Agent
+- 在终端中完成读代码、改代码、跑测试、修 bug 的编程任务
+- 长时间自主任务中借助压缩与重聚焦控制目标漂移
+- 以可编辑文件管理 AI 助手的偏好与项目上下文
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Dao Code（命令 dao）是运行在终端里的 TypeScript 编码助手：读�
 
 ## 证据(README 行号)
 
+> L10: > **A terminal coding agent built around cost, experience, and availability** — squeezing the most capability and t
 > L14: Dao Code (command `dao`) is a terminal-native AI coding assistant: it reads code, writes code, runs commands, and f
-> L84: ## 📦 Install
-> L124:    dao --api-key sk-xxx --provider deepseek "tell me a joke"
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `23b247a3724e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `24995c5e18fe` · [字段定义](../../DATASET.md)*

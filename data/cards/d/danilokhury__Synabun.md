@@ -2,9 +2,9 @@
 
 ⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
 
-**本地持久记忆 MCP 服务器与自托管 AI 编码工作区**
+**自托管的 AI 编码工具持久记忆 MCP 服务器与工作区**
 
-以 npm 包分发的自托管工具：核心是一个 MCP 服务器，将 AI 编码工具的会话记忆存入本地单个 SQLite 文件，支持关键词与语义检索、修订历史、回收站与校验备份；附带 Neural Interface 本地 Web 界面（端口 3344），提供 3D 记忆地图、终端、文件浏览器、任务自动化与浏览器工具。可一键连接 Claude Code、Codex CLI、Gemini CLI、OpenCode，并通过配置片段接入任意 MCP 客户端；SynaBun Assistant 负责规划任务并分发给各编码 agent。不包含模型访问，需用户自备编码工具账号；无登录机制，需自行保护端口。
+SynaBun 是一个开源、自托管的持久记忆 MCP 服务器加本地 AI 工作区，面向使用 Claude Code、Codex CLI、OpenCode 等编码 agent 的开发者：跨会话、跨项目保存并召回工作上下文，数据存于本机单个 SQLite 文件，无需账号、云服务或 API key。核心机制包括关键词与语义混合检索（本地嵌入模型，可选）、MCP 工具（remember/recall/reflect/forget 等）、规则与 hooks 自动注入记忆，以及 Neural Interface 本地 web 界面（记忆 3D 地图、终端、文件浏览器、Assistant 协调多 agent）。限制：不含模型访问，需用户自备编码工具账号；界面无登录且监听全网卡，文档要求勿暴露端口。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 记忆存于本地单个 SQLite 文件，无账号、无云服务、无 API key
-- MCP 服务器提供 remember/recall/reflect/forget/restore 等记忆工具，任意 MCP 客户端可用
-- Neural Interface 提供 3D 记忆地图与编码 agent 侧边面板
-- 可选嵌入模型下载实现语义检索，未下载时退化为关键词检索
+- 跨会话持久记忆存于本机单个 SQLite 文件，无账号无云服务
+- MCP 服务器提供 remember/recall/reflect/forget 等记忆工具，任意 MCP 客户端可用
+- 一键接入 Claude Code/Codex CLI/Gemini CLI/OpenCode，hooks 自动召回与保存
+- Neural Interface 提供 3D 记忆地图、多 agent 侧面板、任务模板与定时自动化
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编码工具跨会话保留项目上下文
-- 集中查看、编辑、删除 AI 工具记住的内容
-- 用 Assistant 规划任务并分发给多个编码 agent 并行执行
-- 在本地以模板和定时任务自动化重复工作
+- 让编码 agent 在新会话中记得上次会话的决定和修复
+- 在本地界面中浏览、编辑、删除 AI 工具记住的内容
+- 把一个任务委派给多个编码 agent 并行执行并共享同一份记忆
+- 把常用任务存为模板按计划循环运行
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **SynaBun is an open-source, self-hosted AI workspace and persistent memory MCP server: SynaBun Assistant coordinat
-> L22: `synabun` starts the app. `synabun mcp` is the MCP server on stdio, for any MCP client:
 > L86: - **An MCP server.** It gives your AI tool the memory tools: `remember`, `recall`, `reflect`, `forget`, `restore` a
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `aeb0bf26cbc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `625a66f41d68` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
 
-**Linux 编码 agent 环境：基于 Codex CLI 的上下文可控 TUI**
+**Linux 编码 agent 的管理工具：控制每个 agent 能看到什么**
 
-构建于 OpenAI Codex CLI 之上的 Linux 编码 agent 环境，保留其终端执行基础，增加 Context Ledger（控制被纳入的工作区指令、选定文件与记忆）、跨会话的持久知识与工作区检查点、Smart Prune（实验性，默认关闭）与本地 dashboard。多 agent 层级可查看，支持实验性 work graph。本地网关支持 Anthropic、Gemini、OpenRouter 与 OpenAI 提供方。仅提供 Linux x86_64 二进制与 Debian 包，macOS/Windows 不含；不捆绑模型权重、检索或语音引擎。
+基于 OpenAI Codex 的 Linux agent harness，提供终端与桌面（Electron）两个应用，共享一个引擎。核心机制：Context Ledger 逐项列出 agent 收到的指令文件与记忆及 token 成本，可逐条取舍；Workflows 由 Mother agent 设计多 agent 团队，按 Kahn 算法分波执行，每个写入者后接检查者；Observability 页记录请求、工具调用与 token 时间线。通过 ChatGPT/Claude 登录或 API key 接入多个模型。目前为 Alpha v0.5.4，仅支持 Linux x86_64，不含模型权重。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Context Ledger 控制并展示被纳入的指令、文件与记忆
-- 代理通过受保护本地工具显式保存持久知识与工作区检查点
-- 本地网关支持 Anthropic、Gemini、OpenRouter 与 OpenAI 多提供方
-- 多 agent 层级视图与实验性 work graph（默认关闭）
+- Context Ledger 按 token 成本逐项控制 agent 可见的文件与记忆
+- Workflows 支持顺序、并行、Kahn 图分波、递归与投票五种模式，写入后由检查者复审
+- 每次请求、工具调用、token 与缓存命中的时间线可观测
+- 桌面与终端两应用共享会话与状态，可切换模型不丢上下文
 
 ## 适用场景
 
-- 在 Linux 终端运行编码 agent 并审计其上下文来源
-- 跨会话保留工作区检查点与持久记忆
-- 在同一环境中切换不同模型提供方
+- 给编码 agent 配置最小可见上下文以控制 token 消耗
+- 组织多 agent 团队分工写代码并互相检查
+- 在一条会话中切换不同模型供应商而不中断任务
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`多智能体` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Elpis is a Linux coding-agent environment built on OpenAI's Codex CLI. It keeps the execution and terminal foundatio
-> L39: - `/model` and `--provider` select providers; the local gateway supports Anthropic, Gemini and OpenRouter paths alo
+> L6:  A coding agent should see only what you chose to show it, and a team of agents should touch only what each was give
+> L71: The desktop app is Electron with a Node bridge, which drives each agent over the Agent Client Protocol. No model we
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `af756d999273` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `23da1d35d019` · [字段定义](../../DATASET.md)*

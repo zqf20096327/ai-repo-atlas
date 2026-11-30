@@ -2,9 +2,9 @@
 
 ⭐ 52 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rohansx/cloakpipe) · [官网](https://cloakpipe.co) · 个人维护
 
-**面向生产 AI agent 的可验证控制平面：评测、认证、执行与取证**
+**AI agent 工具调用的自托管策略执行网关与审计层**
 
-开源 Rust 工具包（Cargo workspace，约 16 个 crate），围绕 Evaluate→Certify→Enforce→Prove 四环节运作：将 JUnit XML、Braintrust、Langfuse 评测结果绑定到 release 哈希，用确定性策略引擎生成 Ed25519 签名的 in-toto 认证；运行时提供 OpenAI/Anthropic 兼容的隐私代理（PII 检测、token 置换、AES-256-GCM 加密 vault）、MCP 工具门控（仅放行认证 release 声明的工具、参数契约校验、签批回执、副作用操作追踪），所有决策记入可外部锚定（RFC 3161、Sigstore Rekor）且离线可验证的无 PII 证据账本。通过 cargo install 或 Docker 镜像安装；agent-release 相关命令尚未进入 tagged release，本地模式为未实现的占位 crate。
+以单个 Rust 二进制运行的 MCP 代理，置于 agent 与 MCP 工具服务器之间，依据用户预先声明的 manifest（可配 Cedar 策略文件）检查每个 tools/call：默认关闭、未声明即拒绝，支持参数绑定任务上下文、人工审批流、副作用去重与幂等键。每个决策写入签名哈希链账本，可离线导出验证。支持 stdio 与 Streamable HTTP 两种传输，可同时前置多个上游服务器，状态存于本地 SQLite，无需账号或网络服务，另提供 PII 假名化选项。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- release manifest 以 RFC 8785 规范哈希钉住代码/提示词/模型/工具等全部行为组件
-- PII 隐私代理支持流式响应的置换与还原，附带 AES-256-GCM 加密 vault
-- MCP 工具门控：工具契约、签批回执、副作用操作去重与对账
-- 哈希链签名证据账本可锚定 RFC 3161 TSA / Sigstore Rekor 并离线验证
+- manifest 声明式契约：未声明的工具/参数默认拒绝
+- Cedar 策略文件支持速率限制等按参数契约无法表达的规则
+- 签名哈希链账本，cloakpipe verify 离线审计
+- shadow 模式采集实际调用自动推断 manifest 草稿
 
 ## 适用场景
 
-- 生产环境 agent 发布前做评测导入与签名认证，CI 中阻断不合格 release
-- 防止模型提供商接触 PII，同时保持多轮会话一致性
-- 限制 agent 只能调用认证 release 声明的 MCP 工具并留存审计证据
-- 向审计方交付单一签名审计包并离线验证
+- 为生产环境的 AI agent 工具调用加策略门禁
+- 对高风险操作（如退款）要求人工签收审批
+- 为合规审计导出并离线核验 agent 决策记录
+- CI 中用 infer --diff 检查新流量是否符合契约
 
 ## 场景标签
 
-`模型评测` `模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 治理
 
 ## 证据(README 行号)
 
-> L30: - At runtime, a **privacy proxy** keeps PII away from model providers and an
-> L31:  **MCP tool gate** refuses tool calls that the certified release does not allow.
-> L42: |**Evaluate**|Import evaluation results as native, release-bound `EvaluationRun`s: **JUnit XML** (pytest, Jest, Go,
+> L5: A self-hosted policy-enforcement gate for AI agent tool calls.
+> L15: decision. CloakPipe sits between the agent and its MCP tool servers and
+> L28: It is one Rust binary that wraps any MCP server (stdio or Streamable HTTP,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `c87fa38ad087` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `dbdb43dc6412` · [字段定义](../../DATASET.md)*

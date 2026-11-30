@@ -2,9 +2,9 @@
 
 ⭐ 53 · C# · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-DotNet-MAUI) · [官网](https://faceplugin.com/) · 组织维护
 
-**面向 .NET MAUI 开发者的端侧人脸识别与活体检测 SDK 演示应用**
+**给 .NET MAUI 开发者的设备端人脸识别与活体检测 SDK**
 
-FacePlugin 提供的 .NET MAUI 项目：包含 MAUI 应用工程、Android/iOS 原生绑定（FaceSdk）与演示 UI，在设备端离线运行人脸检测、被动活体（反欺诈）、模板提取、1:1 相似度与实时 1:N 识别，数据不发送到服务器。引擎二进制需从 GitHub Release 页另行下载（AAR/四个 iOS framework）；许可为离线 license，绑定应用 id，向维护方索取。无 NuGet 包，通过克隆仓库集成。
+FacePlugin 的 .NET MAUI（C#）SDK 与演示应用：在设备本地运行人脸识别、1:1 验证、1:N 识别与被动活体检测，数据不上传服务器。功能覆盖人脸检测（边界框、关键点、姿态、表情、年龄性别属性）、模板提取与相似度比对、注册裁剪、许可证激活与状态查询。仓库含 MAUI 应用工程、Android/iOS 原生绑定（FaceSdk）与五标签演示 UI；原生二进制需从 Release 页下载，无 NuGet 包，自建应用需联系获取绑定应用 id 的离线许可证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FacePlugin 提供的 .NET MAUI 项目：包含 MAUI 应用工程、Android/iOS �
 
 ## 能力要点
 
-- 设备端离线运行：人脸检测、被动活体、模板提取、1:1/1:N 识别
-- 同一引擎二进制在 Android 与 iOS 输出一致分数
-- 演示应用含五个标签页：身份识别、人员登记、属性分析、活体检测、阈值设置
-- 通过 FaceSdk C# API 暴露 DetectAsync/SimilarityAsync/StartVideoWorkerAsync 等接口
+- 1:N 识别：注册后对相机帧返回排序候选列表，模板保留在设备端
+- 被动活体（反欺骗）检测，支持相机帧与照片
+- 人脸检测输出关键点、姿态、表情、年龄、性别与质量
+- 许可证离线激活，绑定 application id / bundle id
 
 ## 适用场景
 
-- 为银行或门禁类应用集成端侧人脸识别与活体检测
-- 在 .NET MAUI 应用中实现登记、1:N 识别与反欺诈校验
-- 需要隐私优先、数据不出设备的身份验证场景
+- 在银行类 App 中做设备端人脸验证与身份核验
+- 门禁/考勤场景下离线 1:N 人脸识别
+- 隐私优先应用中不上传人脸数据完成活体检测
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ FacePlugin 提供的 .NET MAUI 项目：包含 MAUI 应用工程、Android/iOS �
 
 ## 证据(README 行号)
 
-> L22: FacePlugin **Face Recognition + Liveness Detection for .NET MAUI** runs face recognition and passive liveness entir
-> L32: |Face detection (bounding box, landmarks, pose, attributes)|`FaceSdk.DetectAsync`|
-> L36: |**1:N identification** on a live camera feed|`StartVideoWorkerAsync` · `SyncDatabaseAsync` · `AddFrameAsync` · `Po
+> L25: FacePlugin **Face Recognition + Liveness Detection for .NET MAUI** runs face recognition and passive liveness entir
+> L35: |**1:N identification** on a live camera feed|`StartVideoWorkerAsync` · `SyncDatabaseAsync` · `AddFrameAsync` · `Po
+> L37: |Passive liveness (anti-spoofing)|`FaceSdk.DetectAsync` with the liveness flag, live worker events|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `2021aad6d406` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `82c23f88aa47` · [字段定义](../../DATASET.md)*

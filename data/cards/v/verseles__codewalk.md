@@ -2,9 +2,9 @@
 
 ⭐ 191 · Dart · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
-**面向 OpenCode 服务器的跨平台原生客户端，桌面与移动端连接 AI 编码服务**
+**面向 OpenCode 服务器的跨平台原生 AI 客户端**
 
-CodeWalk 是 OpenCode 服务器的原生跨平台客户端，基于 Flutter 构建，支持 Android、Linux、Windows 和 macOS（Apple Silicon）。提供流式 AI 聊天、活动时间线、子任务追踪、多服务器配置、QR 配对、语音听写和 14 种语言界面。通过 QR 码或手动输入连接 OpenCode 2 服务器，可切换模型、代理与权限设置。v1 用户可通过渠道变量保留旧版本，桌面端提供安装脚本，源码构建需 Flutter SDK 及平台工具链。
+用 Flutter 构建的 OpenCode 服务器客户端，覆盖 Android、Linux、Windows、macOS 与浏览器 Web 端，通过 QR 配对或手动输入连接 OpenCode 2 服务器。提供流式 AI 聊天、子代理与 shell 任务追踪、项目分组会话、多服务器配置、14 种语言界面、语音听写、Markdown/Mermaid/LaTeX 渲染及附件支持。AI 能力来自所连接的 OpenCode 服务器，客户端本身不直接运行模型；从 OpenMode 分叉而来，需 Flutter SDK 才能从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ CodeWalk 是 OpenCode 服务器的原生跨平台客户端，基于 Flutter 构�
 
 ## 能力要点
 
-- 连接 OpenCode 2 服务器的原生客户端，覆盖 Android/Linux/Windows/macOS (Apple Silicon)
-- 多服务器配置与 QR 码快速配对
-- 流式聊天、子代理与 shell 任务追踪、Markdown/Mermaid/LaTeX 渲染
-- 内置语音听写与 14 种语言支持
+- 连接 OpenCode 2 服务器的流式聊天、权限应答与自动批准开关
+- 子代理与 shell 任务的浮动胶囊追踪与实时输出查看
+- QR 配对、多服务器配置与浏览器 Web 端接入
+- 14 种语言界面与 Android/macOS 语音听写
 
 ## 适用场景
 
-- 在移动设备上远程操控 OpenCode 编码服务器
-- 多服务器环境下切换管理不同 AI 编码会话
-- 桌面端实时查看 AI 代理的工具调用与执行输出
+- 在手机上远程操控自己 OpenCode 服务器上的编码 agent
+- 多设备切换管理多个 OpenCode 服务器会话
+- 从浏览器直接连接本地或远程 OpenCode 服务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: A fast, native cross-platform client for OpenCode servers — built for mobile and desktop.
-> L10: > **CodeWalk 2.0** connects directly to **OpenCode 2** servers on Android, Linux, Windows, and macOS (Apple Silicon
+> L19: - 🧠 **Models, agents & permissions** — switch providers, models, variants, and agents, save favorites, answer permi
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d78a5e227f23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `98bf7b1670e4` · [字段定义](../../DATASET.md)*

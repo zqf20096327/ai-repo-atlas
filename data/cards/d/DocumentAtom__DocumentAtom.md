@@ -2,15 +2,15 @@
 
 ⭐ 54 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/DocumentAtom/DocumentAtom) · 组织维护
 
-**将多格式文档解析为原子并分块的 C# 库/服务器，服务 RAG**
+**面向文本处理与 AI 管道的文档解析分块 .NET 库**
 
-DocumentAtom 是一套 .NET 库与服务器：把 CSV、JSON、XML、HTML、Markdown、Word、Excel、PowerPoint、PDF 及图片等输入解析为原子（atoms）及其层级子结构（quarks），并通过 Tesseract OCR 处理文档内嵌图片。v3 起采用 JSON envelope API，支持按请求配置解析参数与 11 种分块策略（含 3 种重叠模式），输出可直接用于嵌入与检索的 chunks。提供 C#/TypeScript/Python SDK、REST 与 MCP 服务器，DataIngestion 包集成 Microsoft.Extensions.AI 用于 RAG。运行要求宿主机安装 Tesseract v5.0。
+将输入文档拆解为组成单元（atoms）的 .NET 库，按 NuGet 元包组织为核心、文本处理器（CSV/JSON/XML/HTML/Markdown）与文档处理器（Word/Excel/PowerPoint/PDF/Image/OCR），另提供 Microsoft.Extensions.AI 集成包用于 RAG。服务端支持 11 种分块策略与 3 种重叠策略，按请求通过 JSON envelope 配置解析参数；内嵌图片 OCR 依赖宿主机安装 Tesseract v5。提供 REST 服务器、MCP server、仪表盘及 C#/TypeScript/Python SDK，并内置 OpenTelemetry 诊断。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,28 @@ DocumentAtom 是一套 .NET 库与服务器：把 CSV、JSON、XML、HTML、Mark
 
 ## 能力要点
 
-- 支持十余种文档格式的原子化解析与层级结构（quarks）提取
-- 11 种服务器端分块策略与 3 种重叠策略，按请求 JSON envelope 配置
-- Tesseract OCR 处理文档内嵌图片
-- 提供 C#/TypeScript/Python SDK、REST/MCP 服务器与 OpenTelemetry 诊断
+- 11 种服务端分块策略（FixedTokenCount/SentenceBased/RowWithHeaders 等）与 3 种重叠策略
+- JSON envelope 支持按请求配置解析、OCR 与分块参数，无需服务端改动
+- 提供 REST 服务器、MCP server 与 C#/TypeScript/Python 多语言 SDK
+- 内置 .NET ActivitySource/Meter 诊断，兼容 OpenTelemetry 与 Prometheus 导出
 
 ## 适用场景
 
-- RAG 管线中将 PDF、Office、HTML 等文档解析并分块后送入嵌入与向量存储
-- 通过 MCP 服务器让 LLM 客户端调用文档解析工具
-- 表格、列表等结构化数据的分块与抽取
+- 为 RAG 管道将 PDF、Word 等文档解析并分块为可嵌入片段
+- 批量提取 CSV/JSON/HTML 等结构化文本中的层级内容
+- 将文档处理能力通过 MCP server 接入 agent 客户端
+- 需要表格行、键值对等结构化分块输出的向量存储前处理
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: DocumentAtom provides a light, fast library for breaking input documents into constituent parts (atoms), useful for 
-> L15: |`DocumentAtom.DataIngestion`|Microsoft.Extensions.AI integration for RAG|NuGet Version|
-> L71: - **Enable and configure chunking on the fly.** Choose from 11 chunking strategies, set token budgets, pick an over
+> L5: DocumentAtom requires that Tesseract v5.0 be installed on the host. This is required as certain document types can h
+> L104: |`ExtractAtomsFromImages`|`bool`|Enable OCR on embedded images (requires Tesseract on host)|
+> L138: v3.0 introduces server-side chunking with 11 strategies. When enabled, each `Atom` in the response includes a `Chu
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `6113eafb3c2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `6d35a67a012a` · [字段定义](../../DATASET.md)*

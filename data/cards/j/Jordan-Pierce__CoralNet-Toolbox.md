@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/Jordan-Pierce/CoralNet-Toolbox) · [官网](https://pypi.org/project/coralnet-toolbox/) · 组织维护
 
-**珊瑚礁底栖影像的人机协同标注与模型开发工具箱**
+**底栖图像人工校对标注与模型训练的桌面工具箱**
 
-面向海洋生态研究者的桌面工具箱（非官方），围绕 CoralNet 工作流提供 Patch/矩形/多边形标注、图像分类、目标检测、实例分割、SAM 分割等 AI 分析能力，并含裁剪、合并、简化等处理工具，将手工标注、数据管理与模型训练整合为单一流程。通过 PyPI（uv/pip）安装，conda 环境 + Python 3.12 推荐；NVIDIA GPU 可选 CUDA 加速，支持 CPU 单卡/多卡与 Apple Silicon；macOS 1.0.0+ 需改用 Docker 安装。由 NOAA 相关研究人员开发，属美国政府作品。
+面向海洋生态研究的 CoralNet 配套桌面工具（PyQt），将点/矩形/多边形标注、图像分类、目标检测、实例分割与 SAM 辅助分割整合在同一工作流中，支持在标注基础上训练自己的分类模型，界面显示 CPU/单 GPU/多 GPU/Apple Metal 设备状态。通过 conda+uv/pip 安装，macOS 因 PyQtADS 依赖需用 Docker。定位为非官方工具箱，扩展 CoralNet 平台的标注与建模流程。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 人机协同标注：Patch/矩形/多边形标注工具
-- AI 分析：图像分类、目标检测、实例分割、SAM
-- 标注、数据管理与模型训练整合为单一流程
-- GPU 状态指示（CPU/单卡/多卡/Apple Silicon）
+- 提供 Patch/Rectangle/Multi-Polygon 三类标注工具
+- 支持图像分类、目标检测、实例分割模型训练
+- 集成 Segment Anything (SAM) 辅助分割
+- GPU 状态指示器覆盖 CPU/单 GPU/多 GPU/Apple Silicon
 
 ## 适用场景
 
-- 给珊瑚礁照片做物种标注并训练分类模型
-- 在本地对底栖影像跑目标检测与实例分割
-- 配合 CoralNet 平台加速影像分析工作流
+- 为珊瑚礁底栖照片做逐点与多边形物种标注
+- 在人工校对的标注数据上训练自己的分类模型
+- 在 CoralNet 工作流中统一管理标注、数据处理与建模
 
 ## 场景标签
 
-`目标检测` `图像视频处理` · 领域:感知与多模态
+`目标检测` `模型训练` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L4:  AI-Powered Annotation for Coral Reef Analysis . An unofficial toolkit to supercharge your CoralNet workflows.
+> L124: ### 🤖 **AI-Powered Analysis**
 > L126: |Classification **🧠 Image Classification**|Object Detection **🎯 Object Detection**|Instance Segmentation **🎭 Insta
-> L131: |SAM **🪸 Segment Anything (SAM)**|Polygon Classification **🔍 Polygon Classification**|Work Areas **📍 Region-based 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `18a17859c71f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `711f0761b327` · [字段定义](../../DATASET.md)*

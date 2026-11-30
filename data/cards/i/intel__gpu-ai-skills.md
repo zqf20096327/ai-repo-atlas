@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/intel/gpu-ai-skills) · 组织维护
 
-**Intel GPU 上运行/评测/剖析 HF 模型的 Agent Skills 集合**
+**在 Intel GPU 上运行/基准/剖析 HF 模型的 Agent 技能集**
 
-Intel 维护的 Agent Skills 集合，覆盖在 Intel GPU（Arc、Arc Pro、Battlemage）上部署任意 Hugging Face safetensors/GGUF 模型的全流程：主机初始化（xpu-smi、Level Zero、Docker）、VRAM 估算与部署配置推荐、四种运行栈（PyTorch+Transformers、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL）、基准测试、性能剖析与监控，以及 CUDA→XPU 迁移。技能遵循 Agent Skills 规范，可安装到 Claude Code、Cursor、Gemini CLI、OpenAI Codex 等多种 agent。
+Intel 维护的一组 Agent Skills，遵循 Agent Skills 规范，面向 Intel Arc/Battlemage（XPU）GPU，覆盖主机准备、VRAM 容量估算、部署配置推荐、模型运行（PyTorch+Transformers、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL）、基准测试、性能剖析及 CUDA 到 XPU 的代码迁移。技能不直接翻译 CUDA C++ 内核到 SYCL。通过 git clone 脚本、Claude Code 插件市场或 Gemini CLI 扩展安装到各类支持该规范的 agent。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Intel 维护的 Agent Skills 集合，覆盖在 Intel GPU（Arc、Arc Pro、Batt
 
 ## 能力要点
 
-- 四种运行栈：PyTorch+Transformers、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL
-- setup/plan/run/benchmark/profile/migrate 六类共 20+ 个技能
-- cuda-to-xpu-migration 与 xpu-port 支持 CUDA 项目迁移
-- 安装脚本可批量装入检测到的所有 agent 技能目录
+- 覆盖 24+ 技能：setup/plan/run/benchmark/profile/migrate 五阶段
+- 支持 PyTorch-XPU、vLLM-XPU、SGLang-XPU、llama.cpp-SYCL 四条运行栈
+- 提供 CUDA 到 XPU 的代码评估与 PyTorch 移植技能
+- 兼容 Claude Code、Cursor、Gemini CLI、OpenAI Codex 等多种 agent
 
 ## 适用场景
 
-- 在 Intel Arc GPU 主机上部署并服务 HF/GGUF 模型
-- 对 PyTorch/vLLM/SGLang 推理做基准测试与性能剖析
-- 把现有 CUDA 训练或推理代码迁移到 Intel XPU
+- 在 Intel Arc/Battlemage GPU 上部署和启动 Hugging Face 模型服务
+- 对运行中的 vLLM/SGLang 服务做吞吐与延迟基准测试
+- 用 VTune/unitrace 定位 GPU 推理慢的原因
+- 把现有 CUDA PyTorch 项目评估并移植到 Intel GPU
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L17: A collection of Agent Skills for setting up, running, benchmarking, and profiling arbitrary Hugging Face safetensor
 > L19: Format follows the Agent Skills specification.
+> L86: ## Installing
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `f60d293668c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d23ad1bd863b` · [字段定义](../../DATASET.md)*

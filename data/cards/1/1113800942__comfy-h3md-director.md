@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/1113800942/comfy-h3md-director) · [官网](https://registry.comfy.org/nodes/comfyui-h3md-director) · 个人维护 · 中文 README
 
-**ComfyUI 节点集：生成 2 分钟以上 1080p MiniMax H3 长视频**
+**给 ComfyUI 用户的 MiniMax H3 长视频生成节点包**
 
-为 ComfyUI 提供的 MiniMax H3 视频生成节点包：通过可视化 Director 规划分镜，以 Chained Context Windows（CCW）把续接镜头在同一时间线上渲染成无接缝长视频，单次运行可产出 2 分钟以上 1080p 内容。支持局部重绘（只重渲染出错几秒）、运动复制（参考视频驱动运动、照片决定外观）、多人替换、实时预览与 VRAM 自适应切分。安装方式为 git clone 到 custom_nodes 或 comfy-cli/ComfyUI-Manager。
+一组 ComfyUI 自定义节点，围绕 MiniMax H3 模型组织多镜头长视频生成：用可视 Director 规划分镜，CCW（链式上下文窗口）把接续镜头在同一时间线上渲染为无接缝长片，单次运行可产出 2 分钟以上 1080p 视频。支持运动复制（depth+SAM3+Fun ControlNet）、局部重绘几秒片段、lowres_anchor 防长片色彩漂移、按显存自动分块与磁盘缓存续跑。不含模型权重，需自行获取；README 以英文撰写并附中文版链接。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CCW 链式上下文窗口实现无接缝长视频，硬切处保持干净
-- 局部重绘：只重新渲染指定几秒，其余帧保持不变
-- 运动复制：参考视频经 depth+SAM3+Fun ControlNet 驱动运动
-- 按 VRAM 自动切分、磁盘缓存与断点续跑，可选 4B 文本编码器节省 10+ GB
+- CCW 链式上下文窗口：接续镜头同一时间线渲染，无接缝、无漂移
+- 局部重绘：只重渲染出错秒段，其余帧保持不变
+- 运动复制：参考视频驱动运动（depth + SAM3 + Fun ControlNet）
+- 按显存自动分块、条带平铺、磁盘缓存与断点续跑
 
 ## 适用场景
 
-- 在 ComfyUI 里生成 2 分钟以上的 1080p 多镜头长视频
-- 用真人视频的运动和口型替换为自己角色（多人换人）
-- 对生成好的长视频只修复出错几秒而不整体重渲染
-- 配合 Claude Code/Cursor 等 agent 用提示词技能撰写分镜 prompt
+- 在 ComfyUI 里一次生成 2 分钟以上的 1080p 长视频
+- 用照片替换实拍视频中的 1-5 个人物并保留动作与口型
+- 制作与锁定歌曲对口的音乐视频
+- 对成品视频的某几秒修改提示词后局部重绘
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Long, multi-shot MiniMax H3 video in ComfyUI — **2+ minutes at 1080p in one run**. Plan shots in a visual Director;
-> L9: > H3MD does **not** include any MiniMax H3 weights; the model has its own license (see NOTICE.md).
-> L27: - **Seamless long video (0.4.0, CCW)**: tick one switch on the Director and continued shots are rendered together o
+> L29: - **Long video in one run**: 2–3 minutes at 1080p (measured: a 2 min 20 s music video at 1920×1088 in 2 h 18 min on
+> L45: > git clone https://github.com/1113800942/comfy-h3md-director ComfyUI-H3MD-Director
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3608af4c8a5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d98339eb6b9c` · [字段定义](../../DATASET.md)*

@@ -1,46 +1,46 @@
 # pipedude/yahont-ce
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护 · 中文 README
 
-**俄文本地化自托管企业知识库与 AI 助手平台**
+**自托管企业知识平台：连接公司数据源，为团队与AI代理提供带出处的RAG检索与代理能力**
 
-基于开源项目 Onyx 派生的社区版（MIT），部署在企业自有服务器上，连接 30 多种数据源（Confluence、Jira、GitLab、Google Drive、S3，以及 Yandex Disk、Mail.ru 等俄罗斯服务）构建混合检索索引，提供带文档引用的问答、Agent、深度研究、网络搜索、代码执行、图像生成与语音模式。支持接入 RouterAI、Polza.ai、OpenRouter、OpenAI、Anthropic 等云服务，或通过 Ollama、vLLM、LiteLLM、LM Studio 使用本地模型。Docker Compose 提供标准版（11 容器）与轻量版（5 容器，无索引/连接器）两种部署方式。
+Yahont CE 是基于开源项目 Onyx（MIT）派生的自托管平台，定位为团队知识/上下文层：通过 30+ 连接器抓取公司数据源文档，分块、计算嵌入并写入混合索引（关键词+向量），回答附文档链接。提供 Agentic RAG 搜索、深度研究、带知识与指令的代理、网页搜索、MCP 服务器与客户端、代码沙盒执行、图像生成与语音模式。面向需要统一检索企业知识的团队，针对俄罗斯市场做了本地化（俄语界面/文档、本地模型网关与数据源连接器）。以 Docker Compose 部署，分标准（11 容器）与轻量（5 容器）两种模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agentic RAG：混合索引（关键词+向量），回答附带来源文档链接
-- 30+ 知识源连接器，含 Yandex Disk、Mail.ru IMAP 等俄罗斯服务适配
-- 面向俄语的嵌入式默认模型与俄文界面/文档
-- 可作为 MCP 服务器供 Claude Desktop 等外部 agent 调用其检索
+- 30+ 数据源连接器（Confluence/Jira/GitHub/Google Drive/IMAP/Yandex Disk 等），只读不改源数据
+- 混合索引（关键词+向量）Agentic RAG，回答含来源链接
+- 接入任意 LLM：RouterAI/Polza.ai/OpenRouter/OpenAI/Anthropic，本地走 Ollama/vLLM/LiteLLM/LM Studio
+- MCP 双向支持：代理可连 MCP 服务器执行外部动作，也可作为知识源接入 Claude Desktop 等外部代理
 
 ## 适用场景
 
-- 团队在新人培训中查询内部规章并获取带出处的答案
-- 为客服、销售等团队配置带专属知识源的 Agent
-- 在俄罗斯网络环境下无需 VPN 使用网络搜索与本地模型网关
-- 企业跨多个系统（维基、邮件、网盘、S3）做统一检索与报告
+- 新员工对规章与流程文档提问，直接获得带出处答案
+- 为客服、销售、IT 团队配置带专属知识与指令的代理
+- 跨多个内部系统做统一搜索与交叉报表
+- 团队只需 AI 聊天时用轻量模式快速试用
 
 ## 场景标签
 
-`RAG` `AI 助手` `知识库管理` · 领域:对话与助手
+`RAG` `AI 助手` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L37: # Yahont — единый интерфейс к нейросетям и контекстный слой на базе всех источников данных вашей компании
-> L43: **Yahont** — слой знаний и контекста для вашей команды и ИИ-агентов.
-> L84: - **🔍 Поиск и ответы по документам (Agentic RAG).** Гибридный индекс
+> L54: Yahont основан на открытом исходном коде проекта Onyx.
+> L226: Yahont запускается в Docker Compose в двух режимах: стандартном и лайт. Режим
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7a1325a7937c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1e7317703526` · [字段定义](../../DATASET.md)*

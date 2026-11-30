@@ -2,9 +2,9 @@
 
 ⭐ 56 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/lockwo/awesome-jax) · [官网](https://lockwo.github.io/awesome-jax/) · 个人维护
 
-**JAX 生态资源策展清单：收录库、模型与教程**
+**面向 ML 研究者的 JAX 库与资源清单**
 
-基于两个不再维护的 awesome-jax 仓库整理的 JAX 资源清单，收录约 130 个条目，按神经网络、强化学习、NLP、计算机视觉、概率编程与科学计算等类别组织，另设 Up and Coming 与 Inactive 分区，并列出模型实现（如 whisper-jax、esm2quinox）与教程博文。面向使用 JAX 做机器学习研究与科学计算的读者，提供实验性交互式网页版本，接受社区贡献。
+策展型资源清单：收录 JAX 生态下的库、项目与教程，按神经网络、强化学习、NLP、概率推断、科学计算、CV 等类别组织，并区分活跃、新兴与不再维护的库。基于两个已停止维护的旧版 awesome-jax 清单延续，接受社区贡献，另有实验性网页版本。清单本身不包含安装命令或代码，仅以条目+一句描述的形式给出仓库指向。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按约 10 个类别组织 130+ 个 JAX 库与项目条目
-- 标注 Inactive 库与 Up and Coming 新兴库分区
+- 按领域分类收录 JAX 生态库（神经网络/RL/NLP/概率/科学计算等）
+- 区分活跃、新兴与不再维护三类库
 - 提供实验性交互式网页版本
+- 基于并延续两个已停止维护的前代 awesome-jax 清单
 
 ## 适用场景
 
-- 为 JAX 项目选型时查找特定领域的库（RL/概率编程/PDE 等）
-- 了解 JAX 生态中不再活跃的库以避免选用
-- 查找 JAX 学习教程与博文
+- 用 JAX 做机器学习研究时查找对应领域的库
+- 为强化学习或科学计算项目挑选 JAX 实现
+- 了解 JAX 生态各方向的覆盖情况
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: This is a curated list of awesome JAX libraries, projects, and other resources. Contributions are welcome!
-> L11: ## Contents
+> L9: Why do we need another "awesome-jax" list? Existing ones are inactive, and this is directly based on the no longer a
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `b61ad1bf7c98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `dd044112e915` · [字段定义](../../DATASET.md)*

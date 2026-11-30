@@ -2,9 +2,9 @@
 
 ⭐ 54 · C · MIT · 推送 2026-11-29 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
 
-**无依赖 C11 本地推理引擎，运行 Liquid AI LFM 系列模型**
+**无依赖 C 语言本地 LLM 推理引擎，面向 Liquid AI LFM2 系列模型**
 
-用 C11 从零编写、构建期零外部依赖的本地推理引擎，读取 GGUF 格式的 LFM2 / LFM2.5 / LFM3 与 Qwen3.6（实验性）模型。单可执行文件内含终端聊天、OpenAI 兼容 HTTP 服务器、网页聊天 Agent（Pandora）与终端 Agent，另支持 LFM3-Audio-2B 的语音转录/翻译/合成。CPU 用 AVX2/AVX/NEON 整数内核，GPU 可选 OpenCL / Direct3D 12 / Vulkan 加速，可在 Xbox One 开发者模式运行。提供 Windows/Linux 预编译二进制，或用脚本从源码构建；部分模型与音频功能标注为实验性。
+用 C11 从零实现、无任何外部库依赖的本地推理引擎，运行 GGUF 格式的 Liquid AI LFM2/LFM2-MoE/LFM3 架构模型，另实验性支持 Qwen3.6、Inkling 2 Mini 与 d1-2B。单可执行文件内含终端聊天、OpenAI 兼容 HTTP 服务器、Web agent（Pandora）、终端 agent 与语音（LFM3-Audio 转录/翻译/合成）。支持 AVX2/AVX/NEON CPU 内核与可选 OpenCL/D3D12/Vulkan GPU 加速，提供 Windows/Linux/macOS 预编译二进制，也可从源码构建，MIT 许可。
 
 ## 筛选速览
 
@@ -14,31 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- C11 编写、构建期零外部依赖，仅依赖操作系统 API（Win32/POSIX）
-- 单可执行文件包含终端聊天、OpenAI 兼容服务器、网页 Agent（Pandora）与终端 Agent
-- 可选 OpenCL / Direct3D 12 / Vulkan GPU 加速，`--gpu` 一项选择后端
-- 支持大于空闲内存的模型（异步预读、专家预测，从磁盘流式加载）
+- 无依赖 C11 实现，仅调用操作系统 API，单可执行文件
+- OpenAI 兼容 API 覆盖 chat 与 audio（转录/翻译/语音合成）
+- 可选 OpenCL/D3D12/Vulkan GPU 后端，--gpu 一项选择并可自动测速
+- 内置 Web agent 与终端 agent，支持 MCP 服务器与 shell 工具
 
 ## 适用场景
 
-- 在普通笔记本上本地运行 LFM2.5-24B-A2B 等 GGUF 模型做对话
-- 给局域网内设备提供 OpenAI 兼容的聊天与音频 API 服务器
-- 用网页 Agent 或终端 Agent 执行 shell 命令、修代码、联网搜索
+- 在笔记本或树莓派上本地运行 LFM2/LFM2.5/LFM3 模型聊天
+- 通过 OpenAI 兼容 API 把本地模型接入现有工具链
+- 让终端 agent 自动修 bug、跑测试，或用语音模式对话
+- 在 Xbox One 开发者模式上跑家庭网络推理服务器
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` `语音识别` `语音合成` · 领域:对话与助手
+`推理引擎` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L34: Pithos is an inference engine written from scratch in C11 with **no dependencies**: no external
-> L60: - OpenAI-compatible HTTP server with prompt reuse across turns, also after a restart.
+> L37: Pithos is an inference engine written from scratch in C11 with **no dependencies**: no external
+> L68: - OpenAI-compatible HTTP server with prompt reuse across turns, also after a restart.
+> L121: build\pithos.exe --server                  OpenAI-compatible API + web interface
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `5add5eb08053` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `e9e8ea2ebaad` · [字段定义](../../DATASET.md)*

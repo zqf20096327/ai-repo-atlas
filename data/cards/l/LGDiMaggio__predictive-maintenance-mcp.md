@@ -2,45 +2,44 @@
 
 ⭐ 121 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LGDiMaggio/predictive-maintenance-mcp) · [官网](https://lgdimaggio.github.io/predictive-maintenance-mcp/) · 个人维护
 
-**给可靠性工程师提供振动诊断能力的 MCP 服务器**
+**给可靠性工程师的振动诊断 MCP 服务器：让 AI 给出有证据的故障诊断**
 
-面向可靠性/维护工程师的 MCP 服务器，将振动信号分析接入 AI 助手：提供 48 个本地运行的 MCP 端点（44 工具+4 提示词），覆盖包络谱故障频率匹配、ISO 20816-3 严重度分级、异常检测模型训练与资产健康台账。核心设计为「不猜测」——故障判定须有谱证据支撑，报告措辞由服务器而非模型生成。支持 Claude Desktop/Claude Code 插件（9 技能），生成 HTML/Word 报告，原始数据不出本地。需 Python 3.11+、uv 与 MCP 客户端。
+以 MCP 服务器形式运行的开源项目，将振动信号分析能力接入 LLM 客户端（如 Claude Desktop）：提供 48 个本地端点（44 工具+4 提示），覆盖包络谱故障频率匹配、ISO 20816-3 严重度分区、HTML/Word 诊断报告、异常检测训练与资产健康台账。设计上服务器拒绝猜测——故障指示须有频谱证据，评价性措辞由服务器而非模型生成，最终判断留给工程师。数据本地处理，不离开用户基础设施。另提供含 9 个技能的 Claude Code 插件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 48 个本地 MCP 端点，信号以 signal_id 句柄从加载贯通到报告
-- 故障判定要求谱证据匹配，严重度引用 ISO 20816-3，措辞由服务器撰写
-- 附带可复现的 CWRU 轴承基准测试（CI 守护、盲测协议）
-- 提供 Claude Code 插件，含 9 个自动激活的诊断技能
+- 48 个本地 MCP 端点（44 工具 + 4 提示），signal_id 贯穿加载到报告
+- 严重度结论引用 ISO 20816-3，报告措辞由服务器生成而非模型即兴
+- 在 CWRU 公开数据集上提供可复现的盲测基准，CI 守护结果一致性
+- 本地追加式资产健康台账，对比健康基线报告指标变化
 
 ## 适用场景
 
-- 用自然语言对轴承振动信号做故障检测与严重度评估
-- 在健康基线数据上训练异常检测模型并标记离群信号
-- 生成含频谱图表与 ISO 分级的交互式诊断报告
-- 跟踪设备自基线以来各指标的变化
+- 用自然语言让 AI 检查轴承振动信号并生成诊断报告
+- 在健康基线数据上训练异常检测器并标记新信号异常
+- 从设备手册 PDF 提取轴承参数并核对特征故障频率
+- 按资产维度追踪机器状态相对参考基线的变化
 
 ## 场景标签
 
- · 领域:工业物联网/预测性维护
+ · 领域:工业设备/预测性维护
 
 ## 证据(README 行号)
 
 > L14: An open-source MCP server that turns LLMs into condition monitoring assistants for reliability engineers. Its core 
 > L36: The AI doesn't guess: it calls **48 specialized MCP endpoints** (44 tools + 4 prompts) running locally on your mach
-> L174: - **LLM-agnostic** — works with Claude, ChatGPT, Microsoft Copilot Studio, or any MCP-compatible client. Use Ollam
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e8ae5b53bf5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `efc729b92343` · [字段定义](../../DATASET.md)*

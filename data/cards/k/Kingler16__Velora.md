@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Kingler16/Velora) · [官网](https://kingler16.github.io/Velora/) · 个人维护
 
-**个人财富顾问应用：AI 投资简报与组合监控，经 Telegram/Web 交付**
+**个人投资者的 AI 财富顾问：自动生成组合简报**
 
-面向个人投资者的自托管财富管理应用：定期采集 yfinance/FRED/ECB/新闻等数据，通过 Claude Code CLI（--print 模式，使用 Claude Max/Pro 订阅而非 API key）生成双周简报、月度报告与个股深度分析，交付到 Telegram 机器人与 FastAPI 网页仪表盘（7 页面、de/en 双语）。支持多账户多币种组合追踪、BUY/SELL/WATCH 建议跟踪与自然语言记账。部署面向树莓派等低功耗常开设备（约 90MB 内存），声明仅供参考、非投资建议。
+自托管的个人财富顾问工具：每周两次收集组合市场数据、宏观指标与新闻，通过 Claude Code CLI（--print 模式，使用已有 Max/Pro 订阅，不直接调 API）生成投资简报，展示在 FastAPI+HTMX 的暗色仪表盘上；可选 Telegram 机器人与自建 SwiftUI iOS 应用作为通知与交互通道。支持多账户多币种组合跟踪、税务亏损收割、买卖建议追踪与命中率统计，可部署在树莓派（约 90MB 内存）。README 声明仅供教育参考，非投资建议。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 通过 Claude Code CLI 的 --print 模式调用 Claude Opus，使用 Max/Pro 订阅、无 API 费用
-- 7 页面自托管 Web 仪表盘 + Telegram 机器人（简报/记账/个股分析/自由对话）
-- 多账户多币种组合追踪、税损收割、基准对比、建议命中率统计
-- 可在树莓派等约 90MB 内存低功耗设备上运行，cron + systemd 自动化
+- 通过 Claude Code CLI 使用订阅额度，无单独 API 费用
+- 双周简报、月度报告与按需个股深度分析
+- 多账户多币种组合跟踪与税务亏损收割
+- Web/Telegram/iOS 多通道通知，setup wizard 引导配置
 
 ## 适用场景
 
-- 每周自动收到覆盖我持仓的 AI 市场简报
-- 通过 Telegram 用自然语言记录交易并查询组合状态
-- 在低功耗家用服务器上长期运行个人投资仪表盘
+- 每周自动收到组合的市场简报与宏观分析
+- 在 Telegram 用自然语言记录交易并触发个股分析
+- 追踪 AI 买卖建议的结果与命中率
 
 ## 场景标签
 
-`金融量化` `聊天机器人` · 领域:对话与助手
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: Twice a week, Velora collects market data for your entire portfolio, pulls macroeconomic indicators, searches for r
-> L98: Velora does **not** call the Claude API directly. It shells out to Claude Code CLI in `--print` mode — no API key n
+> L118: Velora does **not** call the Claude API directly. It shells out to Claude Code CLI in `--print` mode — no API key 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `800a12dd1a07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `817075a79a1c` · [字段定义](../../DATASET.md)*

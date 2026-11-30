@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地优先的开源 AI 交易代理：聊天下单、DCA、止损，密钥不出本机**
+**本地优先的加密货币交易 AI 代理：链上 swap、跨链、DCA 与止损**
 
-在桌面端/CLI 运行的开源 AI 交易代理：持有本地加密保险库中的 EVM 钱包，在 Base 与 Robinhood Chain 上执行 swap、bridge、DCA 定投、价格触发与止盈止损，经 0x/Uniswap 报价，网关强制执行单笔/每日限额与价格冲击护栏，大额订单需人工审批。内核是通用代理：Pilot Router 分层路由消息，支持 20+ 模型提供商、50+ 技能与 MCP、本地 Markdown 记忆、沙箱隔离与多渠道（Telegram/Slack/CLI 等）。许可 Apache-2.0，交易走 AgentOS DEX 收取 20/5 bps 手续费。
+开源的 agentic 交易工具：内置 EVM 钱包，私钥以密码加密保存在本地磁盘，签名在本地完成，服务端不持有密钥。支持 Base 与 Robinhood Chain 上的 swap、跨链桥、定时 DCA、价格触发与止盈止损，附带成本与盈亏账本；交易经 AgentOS DEX 执行并收取 20/5 bps 手续费。网关强制执行订单护栏（单笔 100 USD、日上限 1000 USD、5% 价格冲击需审批）。同一助手具备通用 agent 能力：Pilot Router 分层路由、20+ 模型供应商、50+ 技能与 MCP、本地记忆与沙箱。提供 macOS dmg、Windows 便携包、uv 安装与源码构建，需 Python 3.12+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 本地加密保险库存钥，签名在本机完成，服务端不持有密钥
-- 网关强制护栏：单笔 100 USD/日 1,000 USD/价格冲击 5% 等审批规则
-- Pilot Router 本地小模型分类路由，支持 20+ 模型提供商与回退
-- DCA、价格触发、止盈止损按计划执行，并记录成本与 PnL 账本
+- 私钥本地加密保管，签名在本地完成，网关强制订单护栏
+- 支持 Base/Robinhood Chain 的 swap、跨链、DCA 与止盈止损及 Uniswap V4 流动性管理
+- Pilot Router 默认用本地小模型分类消息，按消息难度选模型层级
+- 提供桌面 App、Web UI、CLI、Telegram/Slack/Discord/Email 多入口
 
 ## 适用场景
 
-- 在 Base 上用自然语言让代理定投与止损代币
-- 跨 Base 与 Robinhood Chain 桥接资产
-- 本地保管私钥进行链上交易
-- 用同一代理做行情研究并定时推送报告
+- 在本地保管私钥的前提下让 AI 代理执行链上交易
+- 设置定投与止盈止损策略自动执行
+- 通过 Telegram/Slack 等渠道远程下达并审批交易指令
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  AgentOS — The AI agent that trades for you. Your machine, your keys.
-> L24: AgentOS is an open-source AI agent that holds its own EVM wallets and
-> L100: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
+> L25: AgentOS is an open-source AI agent that holds its own EVM wallets and
+> L95: Trading runs on a general-purpose agent, so the same assistant can research
+> L101: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b89705d29511` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e3509d58f5f3` · [字段定义](../../DATASET.md)*

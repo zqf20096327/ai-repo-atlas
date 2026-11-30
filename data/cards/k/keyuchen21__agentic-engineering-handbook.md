@@ -2,9 +2,9 @@
 
 ⭐ 601 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/keyuchen21/agentic-engineering-handbook) · 个人维护
 
-**面向 Agent 工程师的结构化学习路线图：整合 231 份资源**
+**面向 AI 工程师的 Agent 工程学习路线图（233 条资源）**
 
-将散落在 OpenAI 博客、Anthropic 工程文章、SDK 文档、cookbook 与研究论文中的 Agent 工程知识，整合为带阶段划分的学习路线图，收录 231 条策展资源。按 Phase 0-7 组织，从零实现 Agent 循环（含 5 个 Python 代码文件）、Agent 基础、MCP 工具生态，到评测与生产实践，每阶段附 Read First/Then Read 阅读清单与 Build Exercise 练习，并按不同起点的学习者给出路径建议。
+将分散在 OpenAI、Anthropic、Google 博客、SDK 文档、cookbook 与论文中的 233 条资源整理为结构化学习路线图，按 Phase 0–7 组织：从零实现 Agent 循环（基于 mini-claude-code 教程，附 Python 代码文件）、Agent 基础概念、MCP 与工具生态、到评估与生产实践，并提供按起点选择路径的使用指南与 Build Exercise 练习。面向想成为 Agentic Engineer 的开发者，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 收录 231 条策展资源，按阶段组织为结构化路线图
-- Phase 0 提供从零实现 Agent 循环的代码实验（v0-v4 五个版本，含子代理与技能机制）
-- 每阶段附阅读清单与 Build Exercise 练习
-- 按学习者起点（新手/已有 LLM 应用经验/项目实践/查参考）给出路径建议
+- 整理 233 条策展资源为分阶段学习路线图
+- Phase 0 提供从零实现 Agent 循环的 Python 代码文件（v0–v4）
+- 按新手/已有 LLM 应用经验/项目实践/查参考四种起点给出使用路径
+- 含 Skills Map、决策清单与 Build Exercise 练习
 
 ## 适用场景
 
-- 系统学习 Agent、工具调用、MCP 与评测的工程师
-- 已有 LLM 应用经验者补齐生产工程知识
-- 按 Build Exercise 练习构建 Agent 项目
+- 系统学习 Agent 开发所需的知识体系
+- 已有 LLM 应用经验者补齐工具调用、评估与生产工程知识
+- 按阶段练习构建客服分流等 Agent 项目
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L14: This repository consolidates **231 curated resources** into one structured learning roadmap.
-> L22: - **New to agents:** follow the Learning Roadmap through the core Phases 0–6, then continue to Phase 7 for advanced
-> L46: ## Learning Roadmap
+> L12: The AI industry has entered the **Agentic Era**. Building production-grade AI systems now requires mastering agents
+> L14: This repository consolidates **233 curated resources** into one structured learning roadmap.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b9873782ad78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ae5ecbac7fa6` · [字段定义](../../DATASET.md)*

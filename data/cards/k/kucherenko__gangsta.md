@@ -2,9 +2,9 @@
 
 ⭐ 89 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kucherenko/gangsta) · [官网](https://gangsta.page) · 个人维护
 
-**面向开发者的规格驱动 AI agent 技能框架**
+**面向开发者的规范驱动 AI Agent 技能框架**
 
-以黑帮组织模型构建的 spec-driven 开发技能框架：会话启动时引导 Don 编排器，将开发任务组织为侦察、对抗辩论、规格起草、任务分解、并行执行、交付验证的 6 阶段 Heist 流程，每阶段门需用户批准；配合角色层级（Consigliere/Underboss/Crew Lead/Worker）、跨任务经验账本（Ledger）与五条治理法则。通过 skills CLI 或各 agent 的插件机制安装到 Cursor、Claude Code、GitHub Copilot、OpenCode、Codex、Gemini CLI 等环境，不提供独立模型或服务。
+以类组织层级结构组织 AI agent 的规范驱动开发框架：会话启动时引导 Don 编排者分析意图并路由到技能；构建功能时进入 6 阶段 Heist 流程（侦察、对抗性头脑风暴、规格起草、任务分解、TDD 并行执行、交付验证），每个阶段闸门需用户批准。框架维护 Family Ledger 跨会话记录洞察、失败与已完成任务，并通过 Omerta 五条治理规则约束 agent 行为。支持安装到 Cursor、Claude Code、GitHub Copilot、OpenCode、Codex、Gemini CLI 等多种 agent 环境。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 6 阶段 Heist 流程：侦察→辩论→规格→分解→执行→交付，每阶段门需用户批准
-- 角色层级与子 agent：含安全审计、任务分解、TDD 强制的 Worker
-- Family Ledger 跨任务记录洞察、失败与约束
-- 支持 skills CLI 一次性安装到多个已检测到的 agent
+- 6 阶段 Heist 流程：侦察→辩论→规格→分解→执行→交付，每阶段闸门需用户批准
+- Family Ledger 跨会话维护洞察、失败记录与规则（Constitution）
+- 多角色层级：Don/Consigliere/Underboss/Crew Lead/Worker/Associate
+- TDD 强制执行与 Spec is Law 治理规则
 
 ## 适用场景
 
-- 在 Claude Code 等 agent 环境中按规格驱动流程开发新功能
-- 用对抗辩论（Multi-Agent Debate）打磨设计想法后再写规格
-- 要求 agent 执行 TDD 与代码审查等开发纪律
+- 用规范驱动的多 agent 流程替代开放式迭代开发
+- 在编码 agent 中强制执行 TDD 与规格一致性检查
+- 为团队建立跨会话的开发知识沉淀机制
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: An AI agentic skills framework for spec-driven development, built on the organizational model of mafia.
-> L83: ## Installation
+> L17: When you start a session, the framework bootstraps The Don — an orchestrator that analyzes your intent and routes t
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `aa858949c9a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `00ffaecce3a7` · [字段定义](../../DATASET.md)*

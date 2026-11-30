@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/marimo-team/codemirror-ai) · [官网](https://marimo-team.github.io/codemirror-ai/) · 组织维护
 
-**给编辑器开发者的 CodeMirror AI 编辑扩展库**
+**为 CodeMirror 编辑器添加 AI 内联编辑与补全的扩展**
 
-由 marimo 团队维护的 CodeMirror 扩展，为基于 CodeMirror 的编辑器提供 AI 辅助内联代码编辑能力：选中代码后通过键盘快捷键获取 AI 编辑建议，支持接受/拒绝建议界面与自定义快捷键；另提供 next edit prediction（下一处编辑预测）与 prompt history（提示历史）模块。以 npm 包形式分发，开发者引入 aiExtension 等扩展并在模板中构造提示词接入模型。Apache 2.0 许可。
+一个 CodeMirror 扩展库，为编辑器接入 AI 辅助代码编辑能力：选中代码后通过快捷键请求 AI 修改建议，以可接受/拒绝的界面呈现；提供 nextEditPrediction 模块做下一编辑预测补全，promptHistory 模块记录提示历史。以 npm 包发布，开发者在自己构建的编辑器中引入并自行配置提示模板与补全触发方式，示例代码给出 aiExtension、nextEditPrediction、promptHistory 三个入口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AI 辅助编辑：选中代码通过快捷键获取编辑建议，含接受/拒绝界面
-- next edit prediction 内联补全模块
-- prompt history 提示历史模块
-- 自定义键盘快捷键
+- 内联 AI 编辑建议及接受/拒绝交互界面
+- nextEditPrediction 下一编辑预测补全模块
+- promptHistory 提示历史模块
+- 可自定义键盘快捷键
 
 ## 适用场景
 
-- 在自研 CodeMirror 编辑器中加入 AI 内联编辑功能
-- 为编辑器添加下一处编辑预测补全
-- 复用提示历史管理用户与 AI 的交互记录
+- 在自建的 CodeMirror 编辑器中加入 AI 改写建议功能
+- 为编辑器实现类似光标处的下一步代码补全
+- 记录并复用编辑器内的 AI 提示历史
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ac45a137d52d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c64d450313ad` · [字段定义](../../DATASET.md)*

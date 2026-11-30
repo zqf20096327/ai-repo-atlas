@@ -2,9 +2,9 @@
 
 ⭐ 106 · TeX · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://salamlang.github.io/Salam/) · 组织维护
 
-**面向波斯语开发者的通用/系统级编程语言与编译器**
+**面向新手与波斯语用户的通用/系统编程语言及编译器**
 
-Salam 是一门静态类型的通用与系统编程语言，内置面向页面 UI 的 DSL（page: 块编译为 HTML/CSS/JS）。编译器支持五种后端：LLVM、C、原生机器码、JavaScript 与带垃圾回收的字节码解释器，且编译器与标准库均用 Salam 自身实现（自举）。支持英/波斯双语关键字，面向初学者与波斯语使用者，提供 Linux/macOS/Windows 安装脚本、官方 CDN 镜像、VS Code 等 11 个编辑器集成及 WebAssembly Playground。构建程序在 Linux/macOS 需系统 C 工具链（解释器模式除外）。
+Salam 是一门静态类型、可编译的通用与系统编程语言，支持英文与波斯文关键字，定位为对初学者与波斯语使用者友好。提供自举编译器（LLVM/C/Native/JS/解释器五种生成后端）、内嵌 page: DSL 编译到 HTML/CSS/JS、项目脚手架（salam new/init）、版本升级命令及自建 CDN 镜像以服务受限网络环境。提供 shell 安装脚本、VS Code 及 11 种编辑器集成，并有官方 Web Playground。README 未涉及 AI 能力。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Salam 是一门静态类型的通用与系统编程语言，内置面向页面 U
 
 ## 能力要点
 
-- 五种生成后端：LLVM/C/原生/JavaScript/字节码解释器
-- 内置 page: DSL，一次构建可产出 web/android/ios/linux/macos/windows 目标
-- 编译器、标准库与工具链全部用 Salam 自身编写（三阶段自举）
-- 安装器自动尝试 cdn.salamlang.ir 镜像并回退 GitHub，附 sha256 校验
+- 静态类型编译语言，含 LLVM/C/Native/JS/字节码 VM 五种执行后端
+- 内置 page: DSL，同一程序编译到 web/android/ios/linux/macos/windows
+- 英文与波斯文双语关键字包，编辑器词表由编译器表生成
+- 自建发布镜像 CDN，sha256 校验，支持 SALAM_CDN 配置
 
 ## 适用场景
 
-- 波斯语母语者用母语关键字学习编程
-- 用一套 page: 代码同时产出网页与桌面/移动应用
-- 在受限网络环境下通过项目自带 CDN 镜像安装升级
+- 波斯语母语者用母语关键字编写代码
+- 编写跨 web 与桌面平台的应用
+- 作为系统编程语言构建原生可执行文件
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Salam 是一门静态类型的通用与系统编程语言，内置面向页面 U
 ## 证据(README 行号)
 
 > L5: Salam is a general-purpose and systems programming language designed for efficient software development, featuring a
-> L175: Salam is statically typed and compiled. It has **five generators**, each one
+> L172: Salam is statically typed and compiled. It has **five generators**, each one
+> L42: - 🌍 **Localized for Persian Speakers**: Write and read code in your native language.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 low · 依据 README sha `bef0ce48de58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9ad67fa53f36` · [字段定义](../../DATASET.md)*

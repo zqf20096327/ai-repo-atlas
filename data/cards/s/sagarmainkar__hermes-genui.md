@@ -2,15 +2,15 @@
 
 ⭐ 142 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sagarmainkar/hermes-genui) · 个人维护
 
-**为 Hermes Agent 聊天回复绘制图表、表格、计算器等生成式 UI 的插件**
+**Hermes Agent 的生成式 UI 插件：聊天中直接绘出图表/表格/计算器**
 
-面向 Hermes Agent（0.22.5+）的插件，让 agent 在 Hermes Desktop 与 Webapp 的聊天回复中输出交互式 UI 块：图表、表格、逐日计划、照片条、带实时图表的计算器、表单、可记住勾选状态的清单与分步讲解。模型决定展示什么，插件统一渲染样式，跟随明暗主题与本地数字格式。0.3 版新增由一句话配置的个人助理维护的 Today 页、基于自身数据（MCP 服务器）的可保留侧边栏仪表盘。Telegram 与 CLI 等后端场景降级为文本输出。
+面向 Hermes Agent 的插件，在 Hermes Desktop 与 Webapp 的聊天回复中渲染交互式 UI 面板：图表、表格、日程计划、带实时图表的计算器、表单、可记住勾选状态的清单和分步讲解图。模型决定展示什么内容，插件决定呈现样式，支持浅色/深色主题与本地化数字格式。0.4 版引入可持续编辑的画板、全屏与 PNG/CSV/Markdown 导出、追问建议，并通过精简模型指南降低 token 消耗。需 Hermes Agent 0.22.5+，通过 hermes plugins install 安装；Telegram/CLI 场景自动回退为文本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 模型决定内容、插件决定渲染的生成式 UI 机制，统一可访问样式
-- Today 个人助理每 30 分钟检查邮件与日历，跟踪账单、续订、订单与待回复
-- 从 MCP 服务器与工具返回的数据绘制仪表盘，可保留为侧边栏页并刷新
-- 照片来源无需 API key（Wikimedia Commons/Openverse），可选接入 Unsplash/Pexels/Tavily
+- 聊天回复内渲染图表、表格、计划、计算器、表单等交互式 UI 块
+- 画板可就地更新，保留勾选/滑块等状态，支持全屏与 PNG/CSV/Markdown 导出
+- 精简版指南使小模型与本地模型渲染成功率提升（评估集 17→28/34）
+- 照片块默认无 key 可用（Wikimedia/Openverse），可选接 Unsplash/Pexels/Tavily
 
 ## 适用场景
 
-- 在聊天中直接获得股票对比图表而非一段文字
-- 生成旅行逐日计划并配照片与要点卡片
-- 用自己的数据（邮件、日历、MCP 工具）生成可保留刷新的仪表盘
-- 让 agent 以交互式计算器回答理财类问题
+- 让 Hermes Agent 用图表和仪表盘回答行情、账单等数据问题
+- 在聊天中生成可交互的旅行计划、清单并持续修改
+- 把解释类问题（如 transformer 原理）呈现为分步图解
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: **Ask "How's the market?" and get a chart, not a paragraph.** Hermes GenUI lets your Hermes agent answer with
-> L34: The model decides **what** to show. The plugin decides **how** it looks, so every answer comes out in one
-> L60: You need Hermes Agent 0.22.5 or later with Hermes Desktop or the
+> L35: The model decides **what** to show. The plugin decides **how** it looks, so every answer comes out in one
+> L71: hermes plugins install sagarmainkar/hermes-genui --enable   # add -p <profile> for a profile other than default
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ab726d340939` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `716fba01d574` · [字段定义](../../DATASET.md)*

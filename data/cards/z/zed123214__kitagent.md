@@ -4,13 +4,13 @@
 
 **面向算子开发与性能优化的 Coding Agent**
 
-以 LangGraph 状态机编排算子开发工作流：修改算子实现、运行精度测试、与基线配对测速，并按结果迭代候选或保留基线。提供 Web 工作台、CLI 与 TUI 三种入口，支持工具调用人工审批、会话恢复、Skills/MCP/Subagents 扩展，可选 Kubernetes 沙箱按会话创建 Pod。通过 Anthropic 或 OpenAI 兼容接口接入模型，README 给出 Equal 与 SparseFlashAttentionGrad 在 Ascend 910B3 上的案例与工程验收数据。
+以 LangGraph 状态机编排算子开发、验证与迭代，在同一会话中修改算子、校验精度并与基线配对测速。提供 Web 工作台、CLI、TUI 三种入口，共用 Core 运行时；支持工具调用人工审批、检查点持久化与跨重启恢复、Skills/MCP/Subagents 扩展，以及按会话创建 Pod 的 Kubernetes 沙箱。要求 Python 3.12 与 uv，Web 前端需 Node.js 22.12+ 构建，模型 API key 由用户在 .env 中自行配置。附 Ascend C 两个算子的完整优化案例。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- LangGraph 状态机实现精度检查、性能对比、条件路由与人工审批工作流
-- 配对实测筛选候选：基线与候选交替采样，输出 JSON 运行报告
-- Web/CLI/TUI 共用 Core 运行时，支持事件回放与会话恢复
-- 可选 Kubernetes 沙箱，按会话创建 Pod 并支持资源限制与空闲回收
+- Web/CLI/TUI 三种交互入口共用 Core 运行时协议
+- Graph + SQLite 支持检查点持久化、审批中断与 Core 重启后续接任务
+- 按会话创建 Pod 的 Kubernetes 沙箱，支持资源限制、空闲回收
+- 附 Ascend C 算子（Equal / SparseFlashAttentionGrad）实测案例与四步优化方法
 
 ## 适用场景
 
-- 在 Ascend 等平台上迭代优化算子实现并验证精度与性能
-- 需要人工审批工具调用的开发自动化任务
-- 为算子优化沉淀可复用的 Skills 工作流程
-- 在 Kubernetes 中为多会话提供隔离的执行工作区
+- 让 Agent 在会话中迭代修改算子并自动做精度校验与配对测速
+- 需要人工审批工具调用、可审计执行过程的开发任务
+- Core 崩溃或重启后从检查点续跑未完成的任务
+- 为每个会话提供隔离的 Kubernetes 容器工作区
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  面向算子开发的开源 Coding Agent Harness 在一次会话里修改算子、校验精度，并与基线配对测速。
-> L178: 默认的 Loop 引擎负责模型与工具调用。需要显式编排时，可选用基于 LangGraph 的 Graph 引擎。启用 **Graph + SQLite + Local** 后，可保存执行检查点与审批中断，在 Core 重启后续接
-> L198: |**模型接入**|Core 支持 Anthropic Messages 和 OpenAI Chat Completions，可在服务端配置模型与密钥。|
+> L204: **任务路径：** 提交目标 → Core 创建任务 → 执行引擎调用模型 → 工具审批与执行 → 事件推送 → 会话结果。
+> L212: |**模型接入**|Core 支持 Anthropic Messages 和 OpenAI Chat Completions，可在服务端配置模型与密钥。|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `570415b95d1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `114d79f1c250` · [字段定义](../../DATASET.md)*

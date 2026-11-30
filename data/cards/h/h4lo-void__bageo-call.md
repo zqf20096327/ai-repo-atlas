@@ -2,9 +2,9 @@
 
 ⭐ 64 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
 
-**自托管的 AI 电话助理：用备用 root 安卓机接打你的号码**
+**用备用安卓机以真实号码接听/代打电话的 AI 电话助手**
 
-Gemini Live 驱动的电话助理：用户将 SIM 插入一部经 Magisk/KernelSU root 的备用安卓机（已测试 Pixel 7/7a/8/9），来电经 USB/Wi-Fi 传给电脑上的 Bageo 程序，AI 在一声铃后接听并对话。功能包括识别并拖延推销/诈骗电话（最长 30 分钟）、录音/文字记录/摘要、按一句话指令代打电话（不确定时先询问）、9 种语言应答、32 个通知渠道。需自备 Gemini API key，按 Google 计费；实时语音不可离线，摘要可选 Ollama 本地模型。AGPL-3.0 双许可（另有商业许可）。
+自托管开源的 AI 电话助理：一张备用 SIM 装入已 root 的安卓机，电脑端程序通过 USB/Wi-Fi 传输通话音频并连接 Gemini Live，在响铃期间接入，实测中位首字延迟约 0.43 秒。功能包括接听来电、对推销/诈骗电话拖慢周旋最长 30 分钟、按一句指令代打电话（超出授权需向用户确认）、通话录音/转写/摘要、79 种语言与 74 个地区口音、32 通道通知。另有免电脑的纯手机版（Magisk/KernelSU 模块）。需 root 安卓 10+、常开电脑与 Gemini API key。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@ Gemini Live 驱动的电话助理：用户将 SIM 插入一部经 Magisk/KernelS
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一声铃后接听，接通后约 0.43 秒出声（实测中位数）
-- 诈骗/推销电话拖延模式（最长 30 分钟），输出录音、记录与摘要
-- 一句话指令代打电话，超出指令范围时先询问用户
-- 支持 9 种语言，双卡各 SIM 可配置不同语言
+- 以自有 SIM 号码接听与外呼，来电响铃期间接入
+- Stall Mode 将推销/诈骗电话拖慢周旋至 30 分钟
+- 通话转写、摘要与 32 通道通知（Telegram/Discord/Slack/LINE 等）
+- 纯手机版模块可脱离电脑独立运行，配 Google AI Studio 免费 key
 
 ## 适用场景
 
-- 让 AI 替我接听真实手机号的来电并留下摘要
-- 用拖延模式消耗诈骗和推销电话的时间
-- 让 AI 代为订餐位、询问库存等日常电话事务
-- 海外来电时用对应语言应答
+- 用真实手机号自动接听快递/外卖等来电并汇总内容
+- 让 AI 拖住诈骗与推销电话并留录音转写
+- 一句话让 AI 代为订位、问库存、改约
+- 接听国外来电时按对方语言自动切换应答
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  AI phone assistant for your real phone number: Gemini Live answers and makes your calls.
-> L101:  How Bageo works: the caller reaches your spare rooted phone over the mobile network; the phone passes the call au
-> L103: The phone only carries the call; everything else runs on your own computer. The AI connects while the phone is sti
+> L116:  How Bageo works: the caller reaches your spare rooted phone over the mobile network; the phone passes the call au
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `f4aa2423355b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c09c25a42ab6` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 53 · Go · 推送 2026-11-28 · [GitHub](https://github.com/2722039978-source/Noosphere) · [官网](https://github.com/2722039978-source/Noosphere/releases/latest) · 个人维护 · 中文 README
 
-**面向个人用户的本地 AI 桌面工作台：对话、代码检索、记忆与运维 Agent**
+**面向 Windows/Linux 的本地 AI 项目工作台：读代码、跑任务、存记忆**
 
-Windows 优先的本地优先桌面应用：前端 React/TypeScript/Vite，桌面壳 Tauri 2，Go 后端统一管理多 Provider LLM 网关（OpenAI/DeepSeek/Claude/Gemini/Ollama，支持流式 SSE、重试与 Token 统计）、Nebula 记忆引擎（LSM-Tree + HNSW 向量索引 + BM25 + RRF 混合检索）、DevOps 运维 Agent 和 Python CodeLens 代码索引（Tree-sitter AST）。提供项目内只读 Agent 搜索与诊断，文件修改等操作需用户逐项审批并留恢复记录。仓库仅提供源码，首次使用需本地完整构建（Node/Go/Rust/Python 等多工具链），生成 release/Noosphere.exe 便携程序或 NSIS 安装包。
+打开一个本地目录后，用户可在同一工作区用模型读代码、查附件、推进任务：项目索引支持搜索定义与查看静态关系，附件保留文件名/页码/行号出处；对话可转为任务，Agent 在独立工作副本中读取、修改、验证并交付差异，支持审阅模式与改动撤销；项目记忆按工作区保存约定。本地模型经 Ollama/LM Studio/llama.cpp 引擎运行，云端接入多家 API；限制包括附件数量/大小上限、PDF 提取页数限制、模型需支持工具调用才能执行任务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@ Windows 优先的本地优先桌面应用：前端 React/TypeScript/Vite，桌�
 
 ## 能力要点
 
-- 多 Provider LLM 网关：OpenAI/DeepSeek/Claude/Gemini/Ollama，流式 SSE、重试、Token 统计
-- Nebula 记忆引擎：LSM-Tree + HNSW 向量索引 + BM25 + RRF 混合检索
-- 只读 Agent 项目内搜索诊断，文件修改/测试/服务操作需逐项审批并留恢复记录
-- CodeLens 用 Tree-sitter 做多语言代码 AST 索引
+- 对话转任务：Agent 在工作副本中修改代码，交付统一差异与验证结果
+- 项目索引与静态关系查看，引用保留文件名、页码或行号
+- 项目记忆按工作区保存、可编辑、暂停或删除
+- 开放本地模型库：导入 GGUF、启动/验证 llama-server、发送图像
 
 ## 适用场景
 
-- 在本地统一工作区进行 AI 对话、代码检索与记忆检索
-- 让只读 Agent 在项目范围内检查系统状态并保留证据
-- 在审批控制下让 AI 提议文件修改、测试与服务启停
+- 接手陌生项目时用对话定位代码入口和配置加载位置
+- 把测试失败的原因排查与修复交给 Agent 执行并生成报告
+- 对比两版需求文档，逐条核对验收条件变化及出处
+- 为长期项目保存构建命令与提交检查等约定
 
 ## 场景标签
 
-`RAG` `AI 助手` `Agent 记忆` · 领域:Agent 开发
+`RAG` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: 本地 AI 桌面工作台，Windows 优先。前端使用 React、TypeScript 和 Vite，桌面壳使用 Tauri 2，Go 后端统一管理 AI Gateway、Nebula、DevOps 和 Python CodeLe
-> L52: |AI Gateway|Go|多 Provider LLM 网关（OpenAI / DeepSeek / Claude / Gemini / Ollama），流式 SSE、重试、Token 统计、调用日志|
-> L53: |Nebula|Go|记忆引擎：LSM-Tree + HNSW 向量索引 + BM25 + RRF 混合检索|
+> L5: Noosphere 是本地 AI 项目工作台。打开一个目录，就能在同一工作区里用模型读代码、查资料、推进任务。重新打开项目，可以沿着原来的会话、任务记录和项目记忆继续做。
+> L7: 本地模型和云端 API 共用对话右下角的模型菜单。已经安装的本地引擎可以在应用里发现、启动和验证。配置好云端 API 后，也可以在当前会话中切过去。
+> L23: 打开项目目录，从输入框的「+」选择「转为任务」，点「授权此工作区」。选择支持工具调用的模型后，可以直接说「查出这个测试失败的原因，修复后重跑，把结果写成报告」。Agent 在单独的工作副本中读取、修改和验证，交付时将本轮改动写回项
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `533d418f48eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `40f0ee156b13` · [字段定义](../../DATASET.md)*

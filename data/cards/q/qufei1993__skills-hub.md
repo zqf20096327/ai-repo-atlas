@@ -2,9 +2,9 @@
 
 ⭐ 1,897 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/qufei1993/skills-hub) · [官网](https://aiskillshub.link) · 个人维护 · 中文 README
 
-**跨平台桌面应用：统一管理 Agent Skills 并同步到多个 AI 编码工具**
+**跨平台桌面应用，统一管理并同步 Agent Skills 到多个 AI 编码工具**
 
-基于 Tauri（Rust+React）的桌面应用，将 Agent Skills 集中在统一库中管理，再同步到用户指定的 AI 编码工具的全局或项目级 skills 目录，口号为 "Install once, sync everywhere"。支持浏览任务导向的技能集合、从 Git 或本地文件夹导入、按标签批量启停与更新，并可通过 GitHub/GitLab/Gitee 仓库跨设备同步。还提供独立 CLI，并支持让编码 agent 通过同一技能库安装与整理技能。提供 macOS/Windows/Linux 安装包。
+Skills Hub 是一个跨平台桌面应用（macOS/Windows/Linux），将 Agent Skills 集中安装到一个库，再同步到多个 AI 编码工具的全局或项目级技能目录。支持从应用内集合、Git、本地文件夹导入技能，批量管理标签、启用/禁用与更新；可通过 GitHub/GitLab/Gitee 仓库跨设备同步；也可让编码 Agent 通过同一库执行安装、更新和组织操作，无需 Node.js 或 npm。另提供独立 CLI，采用 MIT 许可证。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 48 个 AI 编码工具的 skills 目录同步（含 Claude Code、Codex、Cursor、OpenCode）
-- 支持从 Git 和本地文件夹导入技能，提供集合浏览与搜索
-- 标签批量管理与保留设置的批量更新
-- 支持让编码 agent 直接管理技能库，无需 Node.js 或 npm
+- 支持同步到 66 个 AI 编码工具（含 Claude Code、Codex、Cursor、OpenCode），并支持自定义工具目录
+- 支持 Git 与本地文件夹导入，GitHub/GitLab/Gitee 仓库跨设备同步
+- AI 管理功能一键启用，无需 Node.js 或 npm；提供独立 CLI
+- 批量管理标签、启用/禁用与更新，保留已保存设置
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Cursor 等多个工具间统一安装同一套 Agent Skills
-- 通过 Git 仓库在多台设备间同步技能文件与标签
-- 批量启停和更新已安装的技能
+- 一次安装技能后同步到多个 AI 编码工具
+- 通过 GitHub/GitLab/Gitee 仓库在多台设备间共享技能
+- 让编码 Agent 代替安装、更新和组织技能
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/Agent 技能管理
 
 ## 证据(README 行号)
 
 > L5: One place for your AI Agent Skills. Install them once, then sync them to the coding tools and projects you use.
-> L20: - **Sync to your tools**: Choose target tools and global or supported project scope, or add a custom directory.
-> L27: Skills Hub supports **48 AI coding tools**, including Claude Code, Codex, Cursor, and OpenCode. Custom tool directo
+> L27: Skills Hub supports **66 AI coding tools**, including Claude Code, Codex, Cursor, and OpenCode. Custom tool directo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `b76b855bee06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `b9e6881457cb` · [字段定义](../../DATASET.md)*

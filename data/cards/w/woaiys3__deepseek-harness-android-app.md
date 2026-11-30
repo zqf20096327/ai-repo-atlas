@@ -2,9 +2,9 @@
 
 ⭐ 724 · Java · MIT · 推送 2026-11-29 · [GitHub](https://github.com/woaiys3/deepseek-harness-android-app) · [官网](https://dshaa.xin) · 个人维护 · 中文 README
 
-**把 DeepSeek Harness 打包成 APK，让 AI 免 Root 操作安卓手机**
+**让 AI 免 Root 操作 Android 手机的 DeepSeek Harness APK 打包**
 
-将 DeepSeek Harness（DSH）内核打包为可直接安装的 Android 应用：AI 通过特权（root/Shizuku）、无障碍、虚拟屏、AI 浏览器四条通道操作手机——装应用、点屏幕、改系统设置、截图、模拟输入、读屏与自动化网页操作。文件读写仅需「所有文件访问」权限即可使用；App 内置 Python 3.14 与 npm、支持插件生态与 RPC API，提供控制台、会话管理、内核自检与数据备份还原。提供正式版、Lite 共存版与内嵌 GeckoView 的兼容版三个 APK。API Key 仅存本机。
+把上游 DeepSeek Harness（DSH）内核打包成可直接安装的 Android APK，省去 Termux 与命令行，安装即用。核心机制是通过五个插件给 AI 提供手机操作通道：Shizuku/root 特权 shell（装应用、改设置、模拟输入）、无障碍读屏与交互、独立虚拟屏（H.264 实时预览，移植自 Operit）、DOM 语义快照驱动的 AI 浏览器。内置 Python/npm、前台保活与 AI 通知；控制台提供内核自检、会话回收站、主题自定义与备份导出。API Key 本机填写，卸载不丢运行时数据。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 免 Root：Shizuku/root 可选，文件操作仅需「所有文件访问」权限
-- 五个自研插件：特权 shell、结构化系统操作、无障碍读屏、虚拟屏 vscreen、AI 浏览器（DOM 快照+稳定 ref）
-- 内置完整 DSH 内核（插件生态+RPC API）、Python 3.14 与 npm/npx
-- 控制台提供内核自检、会话回收站、备份导出/还原与主题自定义
+- 免 Root 系统操作：Shizuku/root 特权通道 + 无障碍通道互补（读屏、点击、输入、滚动）
+- 虚拟屏 vscreen：AI 在独立屏内操作 App，主屏照常用，悬浮窗实时视频预览
+- AI 浏览器：DOM 语义快照 + 稳定 ref + 真差分，独立进程、多页签
+- 控制台自愈能力：内核自检账本、混装树一键重解压、安全模式与数据备份导出
 
 ## 适用场景
 
-- 让 AI 代我装应用、点屏幕、改系统设置、模拟输入
-- AI 在独立虚拟屏里跑自动化任务，主屏照常用
-- 不装 Termux、不敲命令，手机上直接跑 DSH Agent 与插件
+- 让 AI 在手机上自动完成装应用、改系统设置等系统级操作
+- 在虚拟屏里让 AI 跑自动化任务，不打扰主屏使用
+- 用 AI 浏览器代为打开网页、定位元素、点击并读取正文
+- 老设备或不想刷机的场景下给手机接入 AI Agent 能力
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L30: - 🔓 **免 Root 系统特权**：通过 Shizuku 打通系统 shell —— AI 能**装应用、点屏幕、改系统设置、截图、模拟输入**，这是"手机上的 AI Agent"，不只是聊天窗口
-> L79: > 通过这五个插件，AI 不再只是"聊聊天"，而是能**真正控制你的手机**——特权通道（root/Shizuku）负责系统级操作，无障碍通道（无需授权）负责读屏与交互，虚拟屏通道让 AI 在**不打扰主屏**的前提下跑自动化任务
+> L3: > 把 DeepSeek Harness（DSH）打包成**可直接安装的 Android APK** —— 装上就能用，还能让 AI **免 Root 真正操作手机**。
+> L54: - 🔓 **免 Root 系统特权**：通过 Shizuku 打通系统 shell —— AI 能**装应用、点屏幕、改系统设置、截图、模拟输入**，这是"手机上的 AI Agent"，不只是聊天窗口
+> L103: > 通过这五个插件，AI 不再只是"聊聊天"，而是能**真正控制你的手机**——特权通道（root/Shizuku）负责系统级操作，无障碍通道（无需授权）负责读屏与交互，虚拟屏通道让 AI 在**不打扰主屏**的前提下跑自动化任
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `294e6a9a66db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `9554cdb7f803` · [字段定义](../../DATASET.md)*

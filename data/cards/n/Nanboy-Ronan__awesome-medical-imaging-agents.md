@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
 
-**医学影像 Agent 研究论文与基准的策展清单**
+**医学影像 Agent 研究策展清单：论文/基准/数据集**
 
-面向医学影像领域的 agentic AI 系统清单，收录放射科、病理、超声、手术影像、分割与医学 VLM 方向的论文、基准、数据集、工具与开源系统。以四轴分类法（应用/临床任务/Agent 机制/评估）组织条目，提供可检索的论文目录、20 篇对比与证据台账，并维护姊妹清单 Awesome Medical AI Papers。
+面向医学影像分析的 Agentic AI 系统清单，收录放射、病理、超声、内镜、眼科等领域的论文、基准、数据集与开源系统。按四个独立轴组织条目：应用与输入、临床任务、Agent 机制、评估与资源，并提供可检索的论文目录、20 篇对比的证据台账与分类投稿指南。内容以研究与教学资源为主，覆盖工具调用、多 Agent 协作、报告生成与安全性评估等主题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按四轴独立分类：应用与输入、临床任务、Agent 机制、评估与资源
-- 覆盖 CT/MRI/X 光/超声/病理/内镜/眼科/PET 等多种成像模态
-- 提供可按领域、年份、模态、任务筛选的可检索论文目录
-- 含 20 篇对比研究与证据台账（机制、训练、评估、代码可得性）
+- 按应用/临床任务/Agent 机制/评估四轴交叉组织的分类体系
+- 收录基准、数据集、可复现代码与综述的入口索引
+- 提供可按领域、年份、模态、任务筛选的论文目录
+- 含 20 篇研究的对比与证据台账
 
 ## 适用场景
 
-- 为医学影像 Agent 研究选题寻找相关论文与基准
-- 了解各成像专科的 Agent 系统与机制分类
-- 查找可复现代码与数据集以开展实验
+- 为医学影像 Agent 研究选题查找相关论文与基准
+- 按模态或临床任务浏览已有系统与评估方法
+- 准备综述或投稿时核对领域覆盖与代码可用性
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: This repository curates research papers, agent benchmarks, and open-source systems for medical imaging agents. It fo
-> L9: Browse the searchable paper catalog to filter by domain, year, modality, task, and theme.
-> L28: The main list gives each paper a primary home; the themes index provides overlapping views. Section counts describe
+> L52: - Research resources including peer-reviewed papers, arXiv preprints, agent benchmarks, reproducible code, and rela
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b4f73005dc0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `20b5863cb237` · [字段定义](../../DATASET.md)*

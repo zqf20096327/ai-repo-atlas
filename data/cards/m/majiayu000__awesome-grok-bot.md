@@ -2,9 +2,9 @@
 
 ⭐ 209 · JavaScript · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
-**Grok Bot 公开分享页的可检索目录：8316 条按工种分类**
+**Grok Bot 公开分享页的可搜索双语编目（8341 条）**
 
-非官方、社区维护的 Grok Bot 分享页目录，索引 x.ai/bot 上的公开 live share（截至快照列出 8316 条、0 条已验证），按 Coding、Inbox、Research、Content 等九个工种分类，附 featured 起步清单、真实使用案例与双语指南。share 是配方式模板，复制名称、技能与流程记忆但不复制文件、密钥与自定义 MCP；使用方式是在 x.ai 打开链接后点 Add。目录含可检索站点与 catalog.json，明确声明与 xAI 无隶属关系。
+由社区维护的非官方 Grok Bot 分享页编目，索引 x.ai/bot 上的公开 live share（8341 条，含 HTTP 可达性抽检记录），按 Coding、Inbox、Research、Content 等 9 个工作类别组织，并提供 featured/solid 等 shelf 编辑导航与可过滤的在线站点。收录内容为分享页而非提示词；分享只复制名称、技能、例程等，不含凭据与个人记忆。含真实使用案例与多机器人协作 roster 写up。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 索引 8316 条公开 Grok Bot live share 并按九个工种分组
-- 按账号要求与首个任务对比 10 个起步 share
-- 收录第三方真实使用案例与多 bot 编队 roster 写作
-- 提供可检索站点与 catalog.json 过滤（category + shelf）
+- 索引 8341 条公开 Grok Bot live share，按 9 个工作类别分组
+- 可搜索在线站点支持按类别与 shelf 过滤
+- 收录真实使用案例与多 Bot 协作 roster 写up
+- 含 HTTP 200 可达性抽检记录与 verified 维护者标记
 
 ## 适用场景
 
-- 想直接添加现成 Grok Bot 模板而不是从零写提示
-- 参考他人多 bot 编队案例来组织自己的 agent 团队
-- 按工种（收件箱、研究、内容等）寻找特定用途的 bot
+- 按工作类别查找可一键 Add 的 Grok Bot 分享页
+- 参考他人的多机器人协作 roster 组织自己的 Bot 团队
+- 了解 Grok Bot 在邮件、研究、内容等场景的实际用法
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: > Public `x.ai/bot` shares to preview and add, with field cases from people who use them.
 > L19: Grok Bot is an always-on AI teammate on a shared cloud computer. This bilingual catalog indexes public **live share
-> L21: > Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.
+> L15: Catalog snapshot · 2026-11-29 · **0 verified / 8341 listed**
+> L88: On 27 Oct 2026, 6649 of 6688 share pages returned HTTP 200 (39 older shares now 404); on 2 Nov 2026, 711 of 726 new
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a7bb3fab1cee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `38a82b6fca7d` · [字段定义](../../DATASET.md)*

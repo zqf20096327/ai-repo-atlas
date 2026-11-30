@@ -2,9 +2,9 @@
 
 ⭐ 147 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jianshuo/claude-skills) · 个人维护 · 中文 README
 
-**作者日常在 Claude Code 使用的视频创作与公众号写作 skills 合集**
+**作者个人在 Claude Code 中使用的视频制作与公众号发布 skill 合集**
 
-作者（王建硕）将其 Claude Code skills 目录自动镜像到 GitHub：每个 skill 是带 frontmatter 的 SKILL.md 加脚本，按触发词被 Claude 自动加载执行。围绕「视频创作 + 公众号写作」流水线组织，涵盖音频转写、字幕翻译、TTS 配音、多机位同步剪辑、长视频切片、横竖屏转换、公众号文章生成与上传、文章转短视频、文字转有声书、X/Bluesky 等平台分发。安装方式为把 skill 目录复制到 Claude Code 的 skills 目录，或经 ClawHub 安装；兼容遵循 SKILL.md 格式的其他 CLI。
+王建硕个人日常使用的 Claude Code skills 仓库，通过 PostToolUse hook 自动从本地 skills 目录镜像到 GitHub。技能围绕「视频创作 + 公众号写作」工作流组织：从拍摄素材、多机位对齐剪辑、音视频转写、字幕翻译配音，到文章转短视频、有声书合成、微信公众号排版上传，以及 X/Bluesky 等平台分发，共 40 余个以动冠词命名的 SKILL.md 技能。技能复制到 Claude Code 的 skills 目录即可用，也可通过 ClawHub 单独安装，兼容 OpenAI Codex CLI。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- SKILL.md 格式 skill 合集，触发词自动加载或斜杠命令显式调用
-- 覆盖视频本地化流水线：转写→翻译→配音→烧字幕→上传
-- 支持微信公众号写作与草稿上传、文章转竖屏解说短视频
-- 自动镜像：PostToolUse hook 将本地 skills 目录 rsync 推送到 GitHub
+- 40 余个 SKILL.md 技能覆盖视频转写、翻译、配音、多机位剪辑到公众号/X 分发全流程
+- 支持 ClawHub 单个安装或 cp 复制到 ~/.claude/skills/，即时生效无需重启
+- SKILL.md 格式兼容 Claude Code、OpenAI Codex CLI、Cursor、Gemini CLI
+- 通过 PostToolUse hook 自动 rsync 镜像本地 skills 到 GitHub
 
 ## 适用场景
 
-- 把拍摄素材整理成多机位剪辑和带字幕的成片
-- 将视频字幕挖掘成多篇公众号文章并上传草稿
-- 把公众号文章做成竖屏解说短视频发布
-- 给视频做多语言字幕与配音本地化
+- 把音视频素材转写、翻译、配音并烧录字幕成可上传的成片
+- 从视频字幕或语音备忘挖掘成微信公众号文章草稿并排版上传
+- 把公众号文章转成竖屏解说短视频或多章节 YouTube 书籍视频
 
 ## 场景标签
 
-`语音合成` `语音识别` `AI 写作` · 领域:内容生成
+`工作流自动化` `语音识别` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L34: `SKILL.md` 是 Anthropic 公开的 skill 格式标准（2025 年 10 月发布，2025 年 12 月被 OpenAI Codex 采纳），所以这套 skill 同样适用于:
+> L3: 我（王建硕）日常在 Claude Code 里用的 skills。
 > L44: Claude Code skill 是一个带 frontmatter 的 `SKILL.md` 文件 + 一组脚本。当用户的请求匹配 skill 描述里的触发词（"翻译字幕"、"做封面"、"上传 YouTube"……）时，Clau
 > L46: 这套 skill 大致围绕 **「视频创作 + 公众号写作」** 工作流：从原始拍摄素材 → 多机位对齐 → 自动剪辑 → 翻译配音 → 后期合成 → 平台分发。每个 skill 都做一件事，可以单独调用，也可以串成完整流水线。
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `b2225ca515ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `7f70e94328a2` · [字段定义](../../DATASET.md)*

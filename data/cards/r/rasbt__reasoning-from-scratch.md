@@ -2,9 +2,9 @@
 
 ⭐ 6,039 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/rasbt/reasoning-from-scratch) · [官网](https://mng.bz/lZ5B) · 个人维护
 
-**书籍配套代码：从零用 PyTorch 逐步实现推理 LLM**
+**书籍配套代码：从零用 PyTorch 实现推理 LLM**
 
-这是《Build a Reasoning Model (From Scratch)》一书的官方代码仓库，面向学习推理大模型原理的读者。以预训练 Qwen3 基座模型为起点，分章节用代码实现推理时扩展、强化学习（GRPO）、蒸馏等推理能力，附每章练习解答 notebook、MATH-500 评测脚本、训练检查点下载与聊天界面等附加材料。主章节代码设计为可在消费级硬件运行，第 5-6 章复现结果建议用 GPU。接受反馈但不接受扩展主章节代码的贡献，以保持与纸质书一致。
+《Build A Reasoning Model (From Scratch)》一书的官方代码仓库：以预训练基座模型（Qwen3）为起点，按章节逐步用 PyTorch 实现推理时扩展、基于可验证奖励的强化学习（GRPO）与蒸馏等推理方法，含各章练习解答的 Jupyter notebook、MATH-500 评测脚本、训练检查点下载脚本与聊天界面附录。面向希望动手理解推理模型原理的学习者，主线代码面向消费级硬件设计，第 5-6 章建议使用 GPU 复现结果；因对应纸质书，不接受扩展主章节代码的贡献。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 章 + 附录结构，覆盖 CoT、自洽性、自我精修、GRPO、蒸馏等推理方法
-- 第 7 章含 DeepSeek-V3.2-/Olmo3-/GDPO 风格的进阶 GRPO 脚本
-- 提供第 6-8 章训练检查点的下载与 transformers 加载方法
-- 主章节代码可在消费级 CPU/GPU 上运行，自动检测 GPU
+- 8 章主线代码覆盖文本生成、验证器构建、推理时扩展、GRPO 与蒸馏
+- 各章练习解答以 notebook 形式收录在对应章节目录
+- 第 8 章提供教师输出生成（经 Ollama 或 OpenRouter）与蒸馏训练脚本
+- 主线代码面向消费级硬件，GPU 可用时自动使用
 
 ## 适用场景
 
-- 想从代码层面理解 DeepSeek R1 类推理模型如何被训练出来
-- 按章节练习实现推理时扩展与强化学习训练
-- 在本地消费级硬件上跑通小型推理模型的训练流程
+- 跟随书籍章节逐步实现并理解推理模型的训练方法
+- 在消费级硬件上复现小规模 GRPO 与蒸馏实验
+- 学习 MATH-500、MMLU 等 LLM 评测方法
 
 ## 场景标签
 
-`模型评测` `模型训练` `强化学习` `教程课程` · 领域:评测与运维
+`模型评测` `强化学习` `教程课程` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: This repository contains the code for developing an LLM reasoning model and is the official code repository for the 
 > L9: Reasoning is one of the most exciting and important recent advances in improving LLMs, but it’s also one of the easi
-> L31: Please note that *Build A Reasoning Model (From Scratch)* is a standalone book focused on methods to improve LLM re
+> L33: In this book, we work with a pre-trained open-source base LLM (Qwen3) on top of which we code apply reasoning metho
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8f71c057b88e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `81c67c707ffa` · [字段定义](../../DATASET.md)*

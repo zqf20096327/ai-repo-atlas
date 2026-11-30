@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
 
-**把多格式文档转为 LLM 可用 Markdown 的转换库**
+**为开发者把各类文档转成 LLM-ready Markdown 的解析库**
 
-Python 库，将 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片转为 Markdown，保留合并单元格、多栏阅读顺序、无框表格、脚注、公式转 LaTeX 等结构。内置从零实现的 HWP 5.x 解析器与 CP949 检测；按内容而非扩展名识别文件；对不可信上传做 zip bomb 等资源限制，IsolatedConverter 在独立 worker 进程中运行并设内存与时间限额。无 ML 模型、无需 GPU，扫描件与图片需接入视觉模型（可选 OpenAI describer）才能描述。提供 CLI、MCP server 及 LangChain/LlamaIndex/Dify/Open WebUI/Hermes/Claude Code 集成。限制：需 Python 3.12+，Windows 尚不支持 HTML/邮件/EPUB；旧 .doc/.ppt 需另装 LibreOffice。
+Python 库与 CLI，将 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、email、图片等格式转换为带结构的 Markdown（表格合并单元格、公式转 LaTeX、图表转数据表）。默认离线确定性运行，无需 GPU 与模型调用；可选接入视觉模型描述图片。内置 IsolatedConverter 以独立 worker 进程限制内存与时间处理不可信上传。提供 LangChain/LlamaIndex loader、MCP server 及 Hermes/Claude Code/Dify/Open WebUI 插件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 库，将 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与�
 
 ## 能力要点
 
-- 支持 26 种以上格式含 HWP/HWPX，保留合并单元格、无框表格、脚注、图表转数据表等结构
-- 按内容检测文件类型，扩展名错误时给出警告
-- IsolatedConverter 独立 worker 进程 + 内存/时间/字符数预算，处理不可信上传
-- 无 ML 模型、无 GPU，pip 安装即用；提供 MCP server 与多平台集成
+- 从零编写的 HWP 5.x 解析器与 CP949 检测，支持韩式表格文档
+- 默认离线确定性转换，无 ML 模型与 GPU，依赖均为 MIT/BSD/Apache 类许可
+- IsolatedConverter 以 worker 进程隔离，限制内存/时间应对 zip 炸弹等风险
+- 提供 LangChain/LlamaIndex 集成、MCP server 与 Dify/Hermes/Claude Code/Open WebUI 插件
 
 ## 适用场景
 
-- RAG 管线中把用户上传的 PDF/Office/韩文文档转为 Markdown 再切分索引
-- 为 Claude/Cursor 等 agent 提供读取本地多格式文档的 MCP 服务
-- 文件上传服务安全转换不可信文档并限制资源消耗
-- 配合 Open WebUI/Dify 做每页一份文档的外部内容抽取
+- 把 HWP/老 Office 等格式文档转成 Markdown 供 RAG 系统索引
+- 在服务端安全解析用户上传的不可信文档
+- 通过 MCP server 让 Claude/Cursor 等 agent 读取本地文档
+- 在 Dify 工作流中为 LLM 节点准备文件内容
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Python 库，将 PDF、Office、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与�
 
 ## 证据(README 行号)
 
-> L113: from opendockit.integrations.langchain import OpenDocKitLoader
-> L121: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
-> L243: |Integrations|LangChain, LlamaIndex, the MCP server, Hermes Agent, Claude Code, Dify and Open WebUI|
+> L3:  Turn any document into clean, LLM-ready Markdown.
+> L122: ### LangChain, LlamaIndex and MCP
+> L133: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `4706a9c8b9b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `188ff5504601` · [字段定义](../../DATASET.md)*

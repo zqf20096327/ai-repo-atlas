@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
-**科研视频的动物标注、分割跟踪与行为分析桌面应用**
+**给动物行为研究者：视频标注、分割追踪与行为分析桌面工具**
 
-面向研究视频的桌面应用与配套命令行工具：提供多边形/框/关键点/区域标注（保存 LabelMe 兼容格式），从单帧种子标注驱动实例分割与多动物跟踪，支持 DINOv3、TAPNext ONNX、CoWTracker 等关键点传播流程，并用 Timeline/Flags 记录行为事件、导出时间预算与区域指标。通过 `annolid-run` 插件体系运行训练/预测/评估任务。默认 GUI 精简安装，PyTorch、ONNX Runtime、SAM3 等大型运行时按需安装；GPU 等硬件要求取决于所选模型后端。
+面向研究视频的动物标注与分析桌面应用，附带命令行工具。功能覆盖多边形/关键点/区域标注（LabelMe 兼容格式）、基于种子帧的实例分割与多动物追踪、DINOv3/TAPNext/CoWTracker 关键点传播、行为事件记录与时间预算导出，以及通过 annolid-run 训练/预测/评估的模型插件机制。安装采用一行式脚本，GUI 默认轻量配置，PyTorch、SAM3、YOLO 等大型运行时按需安装，并支持离线 wheelhouse 供实验室隔离机器使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从一帧种子标注进行分割与多动物跟踪，10 分钟即可跑通示例流程
-- 关键点传播支持 DINOv3、TAPNext ONNX、CoWTracker 多种工作流
-- 插件式模型任务：`annolid-run` 统一执行 train/predict/evaluate
-- GUI 内置 Annolid Bot 多模态助手与可选 MCP 工具集成
+- 标注、分割、多动物追踪、行为分析一体化桌面应用
+- 模型插件经 annolid-run 统一执行训练/预测/评估
+- 可选运行时按需安装，支持离线 wheelhouse 导出
+- GUI 内置 Annolid Bot 提供多模态辅助与工具集成
 
 ## 适用场景
 
-- 标注小鼠行为实验视频并跟踪多只动物的身份
-- 用时间预算和区域指标量化动物行为
-- 训练自定义分割模型并对新录像批量预测
+- 给小鼠交互视频标注一帧并追踪多个个体
+- 记录行为事件并导出时间预算与区域指标
+- 用预训练模型针对特定行为范式做少样本微调
 
 ## 场景标签
 
-`科研工具` `目标检测` · 领域:学习与行业
+`目标检测` `微调` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: Annolid brings image and video annotation, instance segmentation, multi-animal tracking, keypoint tracking, and beh
 > L26: |Track multiple animals|Use labeled seed frames with segmentation and tracking models, then review masks and identi
-> L37: The one-line installer sets up a source checkout and an isolated environment. Its default `gui` profile installs a 
+> L29: |Run reproducible model jobs|Train, predict, and evaluate through model plugins with `annolid-run`.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bebbe256880c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c5cfe5f102bd` · [字段定义](../../DATASET.md)*

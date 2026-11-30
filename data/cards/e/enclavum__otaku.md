@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/enclavum/otaku) · [官网](https://otaku.sh) · 组织维护
 
-**本地优先的角色扮演与创意写作 LLM 前端**
+**本地运行的角色扮演与创意写作 LLM 前端**
 
-在个人电脑上运行的 LLM 前端，面向角色扮演与创意写作，提供终端与浏览器两种界面。核心机制围绕长故事上下文管理：首 20 与末 150 条消息原文保留，中间内容自动按场景生成摘要替换；支持钉选消息、章节切分、自动角色识别与角色日志。支持导入 SillyTavern 聊天与 PNG/JSON/CHARX 角色卡，模型工具包括问答选项、私人笔记、网页搜索与本地系统信息，支持语音输入与 D&D 骰子命令。需 Python 3.11+ 或 Docker，并需要本地模型后端或云 API key。
+开源 LLM 前端，面向角色扮演场景，在本机运行并连接本地后端与云端提供商。提供网页（针对移动端优化）与终端两套界面；内置短期/长期记忆系统（场景拆分与两级摘要）、上下文管理与 token 分段统计、角色卡导入（含 SillyTavern）、故事模式、后台 Agent（supervisor/extractor/warm-up）。单命令安装且自动发现本地后端与模型；数据存于本地 SQLite，支持静态加密与每日备份。要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 首 20/末 150 条原文保留 + 中段自动场景摘要的上下文压缩机制
-- 自动角色识别，每个角色维护独立经历日志
-- 支持 SillyTavern 聊天与 PNG/JSON/CHARX 角色卡导入
-- 终端与 Web 界面共享同一套斜杠命令功能
+- 网页与终端双界面，故事与功能共享
+- 短期/长期记忆与两级摘要，角色视角摘要
+- 上下文分段 token 统计与自定义上下文上限
+- 后台 Agent：状态跟踪、摘要抽取、本地后端预热
 
 ## 适用场景
 
-- 在本地电脑上进行长篇角色扮演故事，不受上下文膨胀困扰
-- 把 SillyTavern 聊天和角色卡迁移过来继续玩
-- 用 story 模式直接在记录里写小说并让模型续写
-- D&D 跑团时用 /roll 掷骰并让模型担任 DM
+- 连接本地 LLM 后端玩角色扮演故事
+- 长篇互动小说写作，让 LLM 续写剧情
+- 从 SillyTavern 导入角色卡开展对话
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # otaku — an LLM frontend for roleplay and creative writing
-> L165: On first start, you choose a provider and a model. Otaku automatically detects local LLM
+> L1: # otaku — AI roleplay app
+> L10: Otaku is a free open source LLM frontend for roleplay. It runs on your machine and connects to
+> L11: your local LLM backends and cloud providers. Otaku offers two interfaces — web (optimized for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fe9c24a0053c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c3a6d5092648` · [字段定义](../../DATASET.md)*

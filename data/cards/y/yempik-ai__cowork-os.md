@@ -2,9 +2,9 @@
 
 ⭐ 55 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/yempik-ai/cowork-os) · [官网](https://www.yempik.com/cowork-os) · 组织维护
 
-**面向 Claude Cowork 的 Markdown 团队工作区结构：决策、上下文与例行任务**
+**为 Claude Cowork 搭建可治理的 Markdown 公司大脑工作区**
 
-cowork-os 是一个开源（MIT）的工作区/流程模板层，供 Claude Cowork 及其他可读取文件的 AI agent 加载使用：以纯 Markdown 维护决策、待定问题、项目状态、下一步行动与循环例程，配合 Project Instructions 约束 agent 行为（核查来源、区分事实与假设、任务结束回写状态）。附 Knowledge Transfer 访谈、Decision Radar、LinkedIn Growth OS、Pipeline 等 14 个定时任务模板。非独立应用、无依赖、无运行时，通过插件安装、复制文件夹或手动填充三种方式部署。
+由 Yempik 维护的开源 Markdown 工作区/流程层，供团队在 Claude Cowork 等读取文件的 AI agent 中运行业务工作。核心由目录约定、Project Instructions（系统提示：核查来源、区分事实与假设、结束任务时做工作状态更新）、知识转移访谈、结果导向任务工作流与 14 个定时任务模板组成，另含 Decision Radar、LinkedIn Growth OS、Pipeline 等模块。无独立运行时与后端，不是应用、自主 agent 平台或记忆引擎，所有状态以可读可编辑的 Markdown 落盘，对外操作仅生成草稿不自动执行。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ cowork-os 是一个开源（MIT）的工作区/流程模板层，供 Claude Cowo
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Markdown 操作上下文 + 工作状态回写协议，agent 行动前读取、结束回写
-- Knowledge Transfer 访谈将成员隐性知识写入工作区
-- 14 个定时任务模板（每日简报、信号扫描、决策雷达等）
-- 插件一条命令安装并由 Claude 访谈式生成预配置工作区
+- 以纯 Markdown 组织决策、待解问题、项目状态、下一步行动与周期性例程
+- Project Instructions 强制核查来源、区分事实/假设/建议并更新工作状态
+- 14 个定时任务模板（如每日信号扫描、决策雷达、创始人日报）
+- 知识转移访谈将个人隐性经验写入流程、规则与术语表
 
 ## 适用场景
 
-- 团队用文件承载 AI 工作所需决策与上下文，可读可改可治理
-- 把例行运营（营销巡检、决策追踪）交给 agent 定时执行
-- 通过访谈沉淀离职风险中的隐性流程知识
+- 团队用 Claude Cowork 承接营销、销售、网站等真实业务工作并保留可审计状态
+- 通过访谈把老员工未成文的工作方法沉淀为公司知识库
+- 用定时任务让每日/每周例行检查自动运行
 
 ## 场景标签
 
-`知识库管理` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `da9940001a01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ba1f7c87681c` · [字段定义](../../DATASET.md)*

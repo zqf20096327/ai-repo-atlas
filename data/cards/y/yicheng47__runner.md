@@ -2,9 +2,9 @@
 
 ⭐ 586 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yicheng47/runner) · [官网](https://runnersh.dev/) · 个人维护 · 中文 README
 
-**让多个终端编码 Agent 在同一任务中协作的桌面编排器**
+**在真实终端中协作运行多个 CLI 编码 agent 的桌面工具**
 
-macOS/Windows 桌面应用（Linux beta），把 Claude Code、Codex、Antigravity CLI、pi 等 CLI 编码 Agent 组成可复用的 crew，在同一 mission 下各自保留真实 PTY 终端并通过共享 feed 协调；支持按槽位覆盖模型、`.crew.toml`/`.role.toml` 离线导入导出、任务向关联聊天回报、后台服务 runnerd 在应用关闭后保持会话、iPhone 远程查看（中继私有测试）。附 `runner` CLI 可启动聊天、crew 与跟随任务，支持 `--json`。会话与历史保存在本机。
+桌面应用（macOS Apple Silicon/Intel、Windows x64，Linux beta），把多个 CLI 编码 agent 组成可复用的 crew，在同一任务（mission）中协作：每个 agent 保留自己的 PTY 终端与 TUI，共享任务 feed，可 @ 交接、单独停启某个 slot。提供 runner CLI（支持 --json）、后台服务 runnerd 保持会话、iOS 配对远程控制（中继私有测试）、MCP/技能统一管理、桌面通知与项目目录绑定。本地存储会话与历史。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ macOS/Windows 桌面应用（Linux beta），把 Claude Code、Codex、Antigravi
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 crew/mission 组织多个 CLI 编码 Agent，每个 Agent 保留真实 PTY 终端
-- `.crew.toml` 与 `.role.toml` 离线导入导出，支持 `--dry-run` 预检
-- runnerd 后台服务使会话在应用关闭或崩溃后恢复
-- 四款一级 Agent 官方维护适配，另有五款社区支持适配
+- 一等支持的四个 agent 运行时：Claude Code、Codex、Antigravity CLI、pi
+- crew 以 .crew.toml/.role.toml 离线导入导出，examples/ 提供多套模板
+- runnerd 后台服务使 agent 会话在应用关闭后继续存在
+- runner CLI 支持启动 chat/crew 并跟踪 mission，含 --json 输出
 
 ## 适用场景
 
-- 让 coder 与 reviewer 两个 Agent 在一个任务里接力完成编码与审查
-- 在同一窗口集中管理 Claude Code/Codex 等多个编码 Agent 的会话
-- 通过 iPhone 远程查看电脑上正在运行的 Agent 终端
-- 用 CLI/脚本启动 crew 任务并让 Agent 驱动 Runner
+- 让一个 agent 写代码、另一个 agent 审查 diff 的结对流程
+- 在桌面与 iPhone 之间跟随并响应正在运行的编码任务
+- 统一管理各 agent 的 MCP 服务器与技能开关
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ macOS/Windows 桌面应用（Linux beta），把 Claude Code、Codex、Antigravi
 
 > L17:  Claude Code, Codex, Antigravity CLI and pi on the same task, in one mission. Each agent keeps its own TUI in a rea
 > L43: Runner brings CLI coding agents together in reusable crews, with real terminals and a shared mission feed. Your ses
-> L92: **First-tier:** Claude Code, Codex, Antigravity CLI and pi. These four runtimes are Runner's first-class citizens —
+> L74: - **The `runner` CLI** — Your agents, scripts and terminal can start chats, launch crews and follow missions with t
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `44b87eff9a58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3e1518d31198` · [字段定义](../../DATASET.md)*

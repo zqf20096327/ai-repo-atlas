@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Bria-AI/Fibo-Edit) · [官网](https://bria.ai) · 组织维护
 
-**面向专业生产的结构化 JSON 控制图像编辑模型**
+**面向专业用户的结构化 JSON 控制图像编辑模型**
 
-Bria AI 开发的 8B 参数图像编辑模型（含 base 与蒸馏到 4 步的 turbo 版本），以结构化 JSON（VGL 范式）替代自然语言提示词，配合源图与可选掩码执行确定性编辑，支持多参考图合成、掩码局部编辑与 LoRA 微调。结构化提示词生成有两种模式：默认经 Gemini API，或用本地 VLM 模型在自有 GPU 上运行（不支持掩码与多参考）。模型权重以非商业许可开源，商用需另行获取许可；训练数据为获得完全授权的数据。
+Bria AI 开发的 8B 参数图像编辑模型，基于 VGL 范式以结构化 JSON 描述光照、构图、风格等编辑参数，配合源图与可选 mask 生成编辑结果。提供 base 与蒸馏至 4 步的 turbo 两个 checkpoint，支持多参考图编辑、LoRA 微调与自定义领域模型。以开源权重（非商业许可）+ ComfyUI 节点 + API 端点三种形式提供，结构化提示生成支持 Gemini API 或本地 VLM 两种模式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Bria AI 开发的 8B 参数图像编辑模型（含 base 与蒸馏到 4 步的 t
 
 ## 能力要点
 
-- JSON 结构化控制编辑（光照/构图/风格等显式参数）
-- 原生掩码编辑与多参考图合成
-- turbo 版本蒸馏至 4 步推理
-- LoRA 微调支持（base 版本）与 Diffusers 集成
+- 结构化 JSON 输入控制编辑参数（光照/构图/风格/相机）
+- 原生 mask 编辑与多参考图编辑（多参考需 API 模式）
+- 支持 LoRA 微调以适配特定编辑领域
+- 训练数据全部为已授权数据（面向商业合规）
 
 ## 适用场景
 
-- 商业图像生产管线中做精确可控的图像编辑
-- 研究人员针对特定领域微调专属编辑模型
-- 通过 Hugging Face Demo 或 API 端点快速试用
+- 按明确参数对产品图进行改色、重打光、换风格等编辑
+- 用 mask 精确只改图片指定区域
+- 用成对图片数据集微调出领域专用编辑模型
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L42:  FIBO-Edit brings the power of structured prompt generation to image editing.
-> L67:  Production-Ready Architecture : At 8B parameters, the model balances high-fidelity output with the speed and effic
+> L46:  Most image editing models rely on loose, ambiguous text prompts, but not FIBO-Edit. FIBO-Edit introduces a new par
+> L53:  FIBO-Edit is natively built on Visual GenAI Language (VGL). VGL standardizes image generation by replacing vague n
+> L121: from diffusers import BriaFiboEditPipeline
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `88e787f6be8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `442b49a71706` · [字段定义](../../DATASET.md)*

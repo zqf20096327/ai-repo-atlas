@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tiptreesystems/lacuna-research-mcp) · [官网](https://lacuna.tiptreesystems.com) · 组织维护
 
-**面向机器学习研究者的 MCP 服务器：检索 Lacuna 科研知识图谱**
+**给编码 agent 提供 ML 研究知识图谱检索的 MCP 服务器**
 
-由 Tiptree Systems 维护的 MCP 服务器，把 Lacuna 机器学习科研知识图谱（超 229 万论文、2.8 万研究方向、2.5 万生成式研究提案）接入 AI 研究者的编码代理。提供 search_lacuna、get_paper、get_direction、get_hypothesis 等工具，可检索论文、作者、机构、场所及与论文关联的代码库/数据集/模型，并追踪从派生对象到原始论文与页码的来源链。支持 Cursor/VS Code/Claude/Codex 等客户端，提供托管端点、PyPI 安装的本地 stdio/HTTP 服务器及可选研究技能包。生成式提案仅为待验证的研究想法，语料不覆盖非科研网络内容。
+Tiptree Systems 开发的 MCP 服务器，把 Lacuna（机器学习研究图谱）暴露给编码 agent：可检索研究方向、论文、作者、机构、会议及 AI 生成的研究提案，每条派生对象带回到原始论文页码的来源链。图谱来自 OpenAlex、OpenReview、DBLP、arXiv 的对齐管道，覆盖 229 万+论文、21.5 万+作者档案、2.8 万+研究方向与 2.5 万+提案。支持托管 HTTP 连接或经 uvx/PyPI 本地运行，兼容 Cursor、VS Code、Claude、Codex、Antigravity 等客户端；语料仅覆盖 ML/AI 研究内容。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 暴露 search_lacuna / get_paper / get_direction / get_hypothesis 等 MCP 工具
-- 来源链可从派生对象回溯到具体论文与页码
-- 支持托管端点（免本地安装）与 uvx 本地运行（stdio / Streamable HTTP）
-- 覆盖超 229 万论文、21.5 万作者画像、2.8 万研究方向、5300+ 场所
+- 暴露 search_lacuna/get_resource/get_paper 等工具，支持方向/论文/作者/会议/提案/资源六类检索
+- 研究提案由 The Alien Space of Science 生成，并注明非已发表结论
+- 每个派生对象带回到论文具体页码的来源轨迹
+- 提供两个可选 research skills（查先行工作、代码溯源到论文）
 
 ## 适用场景
 
-- 在编码代理中查证某仓库实现的原始论文与来源
-- 实现新方法前检索相近已有工作与基线
-- 浏览研究方向聚类的论文、作者与生成式研究提案
-- 对比会议、机构与高产研究者的发表情况
+- 实现某方法前让 agent 检索最接近的先行工作与基线
+- 追溯某个 GitHub 仓库对应的原始论文及其记录关系
+- 查找代码库、数据集、模型等与论文关联的研究资源
+- 生成某研究方向的候选提案作为调研起点
 
 ## 场景标签
 
-`科研工具` `知识图谱` · 领域:知识与检索
+`知识图谱` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L4:  MCP server
 > L9: Lacuna, built by Tiptree Systems, is a research map of machine learning: a heterogeneous knowledge graph linking pap
-> L278: Lacuna's pipeline reconciles scholarly records from OpenAlex, OpenReview, DBLP, and arXiv; extracts concept elemen
+> L302: Lacuna's pipeline reconciles scholarly records from OpenAlex, OpenReview, DBLP, and arXiv; extracts concept elemen
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `66cd62776c08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `8799f7fc4a5e` · [字段定义](../../DATASET.md)*

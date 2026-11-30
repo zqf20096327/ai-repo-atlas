@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · 推送 2026-11-29 · [GitHub](https://github.com/TangSY/dailydawn) · [官网](https://dailydawn.dev) · 个人维护 · 中文 README
 
-**独立开发者的 AI 趋势双语日报：自动生成每日构建建议**
+**给独立开发者的 AI 生成中英双语趋势日报**
 
-DailyDawn 是一个自动生成中英双语 AI 趋势日报的项目：每天 UTC 00:00 由 GitHub Actions 从 Hacker News、GitHub Trending、Product Hunt、Reddit、HuggingFace、V2EX、Google Trends 七个信号源抓取 150+ 条原始信号，去重后分入五个维度，每个维度由一个 agent 深挖，再合成约 5000 中文字的日报，含 20 个动态生成的深度小节与三级构建建议。约 18 次 LLM 调用走 OpenAI 兼容网关，零数据库，Python 全异步实现。订阅与邮件分发在另一私有仓库，本地可通过 git clone 与 pip 安装运行。
+DailyDawn 通过 GitHub Actions 每天定时抓取 7 个信号源（Hacker News、GitHub Trending、Product Hunt、Reddit、HuggingFace、V2EX、Google Trends）共 150+ 条原始信号，去重后分入 5 个维度，每个维度由一个 agent 深挖、主笔合成约 5000 中文字/5500 英文词的双语日报，含 20 个动态生成的深度小节与三级构建建议。分发形式为网站、邮件订阅与 RSS/JSON Feed；仓库提供源码供本地运行，Web 订阅层位于另一私有仓库。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DailyDawn 是一个自动生成中英双语 AI 趋势日报的项目：每天 UT
 
 ## 能力要点
 
-- 每天从 7 个信号源抓取 150+ 条信号，跨源去重分入 5 个维度
-- 每维度一个 agent 深挖，主笔合成 20 个动态深度小节的中英双语日报
-- GitHub Actions 定时调度，任一数据源失败自动跳过
-- OpenAI SDK 兼容任意 LLM 网关，约 1500 行 Python，零数据库
+- 每天 UTC 00:00 自动抓取 7 个信号源 150+ 条信号，跨源去重
+- 5 维度各派一个 agent 深挖，合成约 18 次 LLM 调用的双语日报
+- 问题小节基于当日信号动态生成，含三级构建建议与关键词涨幅
+- 支持网站、邮件订阅、RSS/JSON Feed 多渠道分发
 
 ## 适用场景
 
-- 每天快速了解 AI 领域值得构建的机会与竞争情报
-- 获取本周独立开发者可执行的构建建议分级清单
-- 通过 RSS/JSON Feed 或邮件订阅追踪开源生态动向
+- 每天快速了解独立开发相关的新机会与竞争动态
+- 替代人工在 HN/Product Hunt/GitHub 等多个站点间逐个翻看
+- 按中英文订阅双语开发者趋势内容
 
 ## 场景标签
 
-`AI 写作` `多智能体` `网页抓取` · 领域:Agent 开发
+`AI 写作` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3:  DailyDawn · 独立开发者的 AI 趋势日报
 > L28: DailyDawn 替你把这件事干完：每天 UTC 00:00 自动从 7 个信号源抓 150+ 条原始信号，跨源去重后分进 5 个维度（**发现机会 / 技术选型 / 竞争情报 / 需求雷达 / 趋势判断**），每个维度派一个 
-> L79: 每天约 18 次 LLM 调用，走任意 OpenAI 兼容网关（DeepSeek / OpenAI / Doubao 等都行）。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `1406a5fa334f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `7ffe9a34e3e0` · [字段定义](../../DATASET.md)*

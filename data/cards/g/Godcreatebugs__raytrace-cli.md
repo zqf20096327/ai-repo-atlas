@@ -2,9 +2,9 @@
 
 ⭐ 123 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Godcreatebugs/raytrace-cli) · [官网](https://www.raytracer.si/) · 组织维护 · 中文 README
 
-**为 coding agent 提供本地沙箱隔离与运行证据审计的 CLI**
+**为编码 Agent 提供本地沙箱隔离与全程行为取证**
 
-raytrace-cli 将 Claude Code 或 Codex 运行在隔离环境中：每个本地沙箱是 Lima 创建的 Linux VM 内、gVisor 下的 Docker 容器，并运行项目的副本。沙箱外的采集器记录每个命令的真实退出码、文件读写与网络连接，与 agent 自报的 tool calls 在仪表盘中分层对照。仪表盘提供 Changes（逐提示 diff 与补丁）、Playground（从任意步骤分叉重跑）、链路追溯与搜索。本地沙箱 MIT 许可且不上传数据，云沙箱为可选的团队共享仪表盘。
+RayTrace 将 Claude Code 或 Codex 运行在隔离沙箱中：每个沙箱是 Lima Linux VM 内 gVisor 下的 Docker 容器，与宿主机文件和私有网络隔离。沙箱外的收集器记录每条命令的真实退出码、文件读写与网络连接，仪表盘分两层对照——Agent 报告的 Tool calls 与机器实际记录的 Sandbox evidence，支持按步骤重放 fork、下载变更 patch、生成 PR 报告。本地沙箱免费且 MIT 许可，不上传数据；云沙箱为可选团队服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ raytrace-cli 将 Claude Code 或 Codex 运行在隔离环境中：每个本地�
 
 ## 能力要点
 
-- 沙箱外采集器记录命令、文件与网络，agent 无法关闭或篡改
-- Tool calls（agent 自报）与 Sandbox evidence（机器所见）双层对照
-- Playground 从任意步骤分叉重跑并可用 npm test 等检查评分
-- Initial scan 按 1-5 评分文件修改风险并可限制文件被 agent 修改
+- gVisor + Docker + Lima VM 三层隔离，Agent 无法关闭或篡改外部收集器
+- Tool calls 与 Sandbox evidence 双层对照，暴露报告与实际行为的差异
+- Playground 从任意步骤分叉重放，可换模型/消息/文件并用 npm test 等检查评分
+- 文件风险评级与 restrict 机制，阻止 Agent 修改受限文件
 
 ## 适用场景
 
-- 审查 coding agent 实际执行的命令与网络连接
-- 在隔离副本中运行 agent，保护本机文件与私网
-- 对比不同模型或提示在同一项目上的运行结果
-- 在 PR 评论中生成带退出码与成本的运行报告
+- 让编码 Agent 在隔离副本中工作，不触碰本机密钥与私有网络
+- 核验 Agent 声称的测试通过与真实退出码是否一致
+- 检测 Agent 是否访问任务外文件或发起意外网络连接
+- 对比不同模型/提示在同一步骤上的重放结果
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`编码 Agent` `LLM 可观测性` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L53: RayTrace runs Claude Code or Codex in that isolated copy, records what actually
 > L56: Each local sandbox is a Docker container under gVisor,
-> L63: The dashboard has two layers. **Tool calls** are what the agent reported.
+> L144: - **Recording:** a collector outside the sandbox, which the agent can't turn
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `79250795a23b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `23604f011feb` · [字段定义](../../DATASET.md)*

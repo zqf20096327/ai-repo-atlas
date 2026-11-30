@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tyxak/remotepower) · [官网](https://remotepower.tvipper.com) · 个人维护
 
-**自托管 Linux/Windows/macOS 服务器与服务器群监控运维平台**
+**自托管服务器机队监控与远程管理的一体化平台**
 
-单服务器加每主机一个小型 Python agent 的自托管运维套件：监控告警、资产 CMDB、CVE 扫描（OSV.dev，CISA KEV/EPSS 排序）、补丁与自动修补、OpenSCAP 合规扫描、工单 helpdesk、远程 shell/SSH 终端、Proxmox/VMware/OpenShift 生命周期管理及 MCP server。Agent 仅出站轮询，受管主机不开入站端口；6 位 PIN 注册。AI 为可选层：自带本地或云端模型，可对告警做只读调查并给出带证据的结论，也可完全关闭。Docker compose 或 install-server.sh 一条命令部署。
+面向 Linux/Windows/macOS 主机的自托管监控与远程管理平台：单服务端加每主机一个小型 Python agent（仅出站 HTTPS 轮询），Web UI 覆盖监控告警、资产 CMDB、CVE 扫描（OSV.dev 数据源）、补丁管理、合规报告、帮助台与远程访问。AI 为可选层，可配置本地或云端模型，用于告警的有界只读排查与结论输出，也可整体关闭。服务端为 nginx + Python (gunicorn/Flask)，通过 install-server.sh 或 docker compose 一键部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Agent 仅出站 HTTPS 轮询，受管主机无入站端口，6 位 PIN 注册
-- 监控+CMDB+CVE 扫描+补丁+合规+工单+远程访问合一的自托管 Web UI
-- AI 为可选层，可对告警做有界只读调查并输出带证据的结论
-- 提供 48 个连接器、Prometheus/Grafana 端点与 MCP server
+- 每主机小型 agent 仅出站轮询，托管主机不开放入站端口
+- CVE 扫描基于 OSV.dev，经 CISA KEV 与 EPSS 优先级排序，支持 CycloneDX/SPDX SBOM 导出
+- 53 个集成连接器、Prometheus/Grafana 端点、本地 MCP 服务器
+- OpenSCAP CIS/STIG/PCI 合规扫描与 PCI DSS/HIPAA/SOC 2 控制映射
 
 ## 适用场景
 
-- 统一替代分散的监控、CMDB、漏洞扫描、工单与跳板机服务
-- 给 homelab 或服务器群做 CVE 扫描与合规报告
-- 通过浏览器 SSH 终端和自动化修补策略远程运维主机
+- 在单台机器上自托管整套服务器监控与补丁管理
+- 扫描自有主机的 CVE 并导出 SBOM 与合规报告
+- 通过浏览器 SSH 终端远程管理 Linux/Windows/macOS 主机
+- 为 homelab 或企业机队建 CMDB 与告警体系
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L66: out, and remote management. AI is an optional layer — bring your own local or
-> L67: cloud model, or leave it switched off. With a model configured, it can also
-> L68: triage an alert through a bounded read-only investigation and write a verdict
+> L68: out, and remote management. AI is an optional layer — bring your own local or
+> L82: Node.js, no Redis, no Kubernetes. `install-server.sh` or `docker compose up`
+> L105: default, or Let's Encrypt if you give it a public domain. There is no nginx
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1489fd55db15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9f90b6f9140a` · [字段定义](../../DATASET.md)*

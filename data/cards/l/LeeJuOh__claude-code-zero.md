@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/LeeJuOh/claude-code-zero) · 个人维护
 
-**Claude Code 插件市场：9 个插件扩展 agent 技能与工作流**
+**Claude Code 插件市场：提供 agents/skills/hooks/MCP 等插件**
 
-面向 Claude Code 用户的插件市场，收录 9 个插件：codex-advisor 将代码与计划发给 Codex 做跨模型复核并对结果做事实核查、vision-powers 生成交互式 HTML/Markdown 分析报告、skill-creator-pro 提供技能起草-测试-优化循环与基准查看器、worktree-plus 改进 git worktree 的文件同步与安全移除，另有 NotebookLM 查询、终端分屏编排、密钥提取等工具。通过 Claude Code 插件市场命令或 npx skills CLI 安装，后者不含 hooks/agents/MCP servers，部分插件功能受限。
+作者在使用 Claude Code 过程中构建的插件市场仓库，收录多个插件：codex-advisor（二次代码评审）、one-minute-pr（缩短 PR 描述）、worktree-plus（worktree 环境文件管理）、vision-powers（diff 追踪与文档转图表报告）、skill-creator-pro（技能效果对比测试）、toolbox、notebooklm-connector 等，另有 4 个实验性插件。安装走 Claude Code 官方 plugin marketplace 机制或 npx skills CLI（仅装 skills），支持插件启停、更新与卸载管理。MIT 许可，README 有英文与韩文版本。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- codex-advisor 跨模型二次意见并对返回结果按 Agreed/Disputed/Nuanced 等分级核查
-- vision-powers 将分析渲染为交互式 HTML 报告并在交付前回读图像检查布局
-- skill-creator-pro 提供技能描述-触发优化与自动爬山优化
-- 9 个插件经插件市场命令或 npx skills CLI 安装
+- 提供 Claude Code 插件市场安装（/plugin marketplace add）与 npx skills 两种安装途径
+- 插件形式覆盖 skills、hooks、agents、MCP servers、脚本
+- 包含 codex-advisor 二次评审、PR 精简、worktree 管理、diff 追踪等开发工作流插件
+- 提供插件 enable/disable/update/uninstall 管理命令
 
 ## 适用场景
 
-- 为 Claude Code 增加跨模型代码复核与报告生成能力
-- 改进 Claude Code 的 worktree 工作流与本地文件同步
-- 在 Claude Code 内直接查询 NotebookLM 笔记本
+- 给 Claude Code 增加代码二次评审与验证流程
+- 让 agent 生成的 PR 描述更精简可审阅
+- 在多 worktree 开发中自动复制 .env 与共享缓存
+- 在编码会话中查询 NotebookLM 笔记本并带回引用
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: > A plugin marketplace I built from what I needed while using Claude Code.
+> L8: Claude Code Plugin Marketplace
 > L16: Full install: skills, hooks, agents, MCP servers, scripts — everything the plugin ships.
-> L23: /plugin install <plugin-name>@claude-code-zero
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `5d2273dba153` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8578283425f1` · [字段定义](../../DATASET.md)*

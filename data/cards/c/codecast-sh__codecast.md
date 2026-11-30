@@ -2,9 +2,9 @@
 
 ⭐ 52 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/codecast-sh/codecast) · [官网](https://codecast.sh) · 组织维护
 
-**把人与编码 agent 聚在一个工作区的协作平台**
+**团队与编码 agent 共用的协作工作区：会话、任务、决策统一管理**
 
-面向运行多个编码 agent 的团队：后台守护进程读取本地或云主机上 Claude Code、Codex、Cursor、Gemini、OpenCode、pi、Grok 等 agent 写入的历史文件并实时同步会话，无需重新配置。工作区提供按下一步行动者排序的收件箱、决策队列、任务/计划/文档、PR 关联会话、跨会话搜索与 cast blame 溯源、聊天与带说话人转写的通话、自动化工作流及发布页面。安装脚本附带预编译二进制，无需运行时；支持 macOS/Linux/Windows。
+Codecast 以后台守护进程监视本机或云主机上已有编码 agent 写入的历史文件，将 Claude Code、Codex、Cursor、Gemini、OpenCode 等的会话实时同步进一个工作区。功能包括按待办对象排序的收件箱、跨会话检索与行级溯源（cast blame）、人机共用的聊天频道与语音转录、以 agent 为负责人的任务看板、人工决策队列、带审批门的自动化工作流、发布页面，以及 Linear/GitHub 双向同步。安装为预编译二进制，支持 macOS/Linux/Windows 与自托管。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 守护进程监听多种 agent 的历史文件，实时同步会话
-- cast blame 将每行代码归属到写它的会话
-- 决策队列集中处理需要人来做的选择
-- 跨会话搜索与 cast ask 带行级引用的问答
+- 守护进程监视 agent 历史文件，无需改配置即可同步会话
+- cast search/ask/blame 支持跨会话检索、问答与逐行会话溯源
+- 决策队列集中收集需人工裁决的选项并回传给会话
+- 自动化触发器、工作流与人工审批门
 
 ## 适用场景
 
-- 一个人同时监督几十个编码 agent 的进展
-- 把任意代码行追溯到产生它的 agent 会话
-- 用任务、计划和审批门编排多 agent 自动化工作流
+- 一人并行运行数十个编码 agent 并统一分派与审阅
+- 把代码每一行追溯到写出它的 agent 会话
+- 团队频道中让 agent 汇报进展并响应 @ 提及
+- 夜间定时/事件触发 agent 工作流并人工把关
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L17: Codecast is the workspace where a team works alongside its coding agents. Chat, calls, tasks, docs, pull requests a
 > L19: It works with the agents you already run. A background daemon watches the history files they write, on your laptop 
-> L21: One person can run dozens of agents and still be in command of them. An inbox sorts every session by who acts next.
-> L64: - **Every agent.** Claude Code, Codex, Cursor, Gemini, OpenCode, pi, Grok and Muse Spark, plus cloud agents from Cu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `9329b5894041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `0c298ea5fb49` · [字段定义](../../DATASET.md)*

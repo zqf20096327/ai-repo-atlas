@@ -2,9 +2,9 @@
 
 ⭐ 4,716 · Go · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
-**面向非调度团队的自托管 YAML 工作流编排引擎**
+**自托管工作流编排引擎：用 YAML 管理脚本与定时任务**
 
-本地优先的自托管工作流引擎：以声明式 YAML 定义 DAG，原样运行现有 shell 命令、Docker 容器、Kubernetes Job 与 SSH 远程命令，提供调度（cron/时区/补跑）、重试、并发控制、子 DAG、运行历史与内置 Web UI；单二进制、无需外部数据库或消息代理，状态存于本地文件，支持单机、临时 worker、分布式 worker 三种拓扑。面向主业不是编排的运维与内部自动化团队；商业化部分为 Self-host 许可（SSO/RBAC/审计）与 Dagu Console 监控付费层。
+本地优先的开源工作流引擎，面向非编排专业团队：单个二进制文件，内置 Web UI，无需外部数据库或消息中间件，支持 Linux/macOS/Windows。用声明式 YAML 定义 DAG，原生执行 shell 命令、Docker 容器、Kubernetes Job 与 SSH 远程命令，提供 cron 调度、重试、依赖图、运行历史、人工任务与通知。内置 MCP 服务器可检查和控制工作流。商业许可版增加 SSO、RBAC 与审计日志。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单二进制安装，无外部 DBMS 与消息代理，状态存本地文件
-- YAML 声明 DAG，支持 shell/Docker/K8s Job/SSH 步骤与子 DAG 复用
-- cron 调度、重试、队列并发控制、webhook 触发与人工任务节点
-- 内置 MCP server 用于检查与控制工作流，可选 Dagu Console 集中监控
+- 单二进制安装，无需外部数据库或消息中间件
+- 声明式 YAML 定义 DAG，与业务脚本解耦
+- 原生支持 shell、Docker、Kubernetes Job、SSH 远程命令
+- 内置 MCP 服务器用于检查与控制工作流
 
 ## 适用场景
 
-- 把散落的脚本和 cron 任务改成带依赖、重试和日志的 DAG
-- 用 SSH 或容器步骤做服务器与基础设施自动化
-- 私有环境里按 GitHub 事件触发内部运维工作流
-- 非工程团队自助运行诊断和常规操作流程
+- 把散落的 cron 定时脚本改造成有重试和日志的 DAG
+- 把 ETL 和 dbt 命令串成可观测的数据管道
+- 通过 SSH 在内网/隔离环境批量执行运维命令
+- 非工程团队自助运行诊断与例行操作流程
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L15: Dagu is a local-first workflow engine for operations and internal automation. It is open source and self-hostable: 
 > L29: - Built-in MCP server for inspecting workflows and runs, maintaining Wiki pages, applying changes, and controlling 
+> L51: - **Airflow** orchestrates, but you operate a platform for it (scheduler, metadata database, workers, a Python envi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `351c1199f1fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f9f4472c16b5` · [字段定义](../../DATASET.md)*

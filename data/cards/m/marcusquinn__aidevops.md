@@ -2,9 +2,9 @@
 
 ⭐ 476 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
-**给开发者的 OpenCode AI DevOps 框架：从意图到验证交付**
+**OpenCode 的 AI DevOps 框架插件：从意图到验证交付的 Agent 自动化**
 
-aidevops.sh 是一个 OpenCode 插件与 AI DevOps 框架，将意图推进到已验证的交付结果。它组合 17 个主 agent、2,250+ 子 agent/skill/workflow、2,210+ 辅助脚本与 110+ 斜杠命令，提供按需加载的上下文、模型路由、Git 安全工作流、Pulse 定时调度与无人值守 worker、证据留存与会话交接。通过 brew/npm 安装，部署到 ~/.aidevops/ 并安装配置 OpenCode，支持 Claude Code 与 Codex CLI 作为交互运行时。
+aidevops.sh 是 OpenCode 插件形式的 AI DevOps 框架，提供 17 个主 Agent、2,250+ 子 Agent、2,210+ 辅助脚本与 110+ 斜杠命令，覆盖软件交付、运维自动化、安全审计、基础设施、业务与内容生产等场景。关键机制包括按需加载上下文、模型路由分级、Pulse 定时无人值守 worker 调度、Git 安全工作流与证据留存，密钥与私有状态不进入聊天与 Git。通过 brew/npm 安装，面向开发者与团队。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ aidevops.sh 是一个 OpenCode 插件与 AI DevOps 框架，将意图推进到�
 
 ## 能力要点
 
-- 17 个主 agent、2,250+ 可寻址子 agent 与 111 个斜杠命令的分层结构
-- Pulse 每 2 分钟调度无人值守 worker，处理标记 auto-dispatch 的 issue
-- provider-neutral 的 simple/standard/thinking 工作负载路由分层
-- 密钥管理、提示注入防御、操作验证与审计轨迹等安全机制
+- 17 主 Agent + 2,250+ 子 Agent + 110+ 斜杠命令的模块化编排
+- Pulse 每 2 分钟调度 headless worker 实现无人值守自动交付
+- provider-neutral 模型路由（simple/standard/thinking 分级）
+- 密钥管理、提示注入防御与操作验证的安全门控
 
 ## 适用场景
 
-- 用 AI agent 自主推进项目从需求到 PR 合并的全流程
-- 为多个仓库配置定时例程与无人值守任务调度
-- 在 OpenCode/Claude Code 运行时中统一管理团队 AI 开发工作流
+- 用自然语言描述目标，让 Agent 全流程完成实现、验证与 PR
+- 为仓库开启 Pulse worker 自动处理带 auto-dispatch 标签的 issue
+- 在团队协作中统一 AI 开发约定与 Git 安全工作流
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` `模型网关` · 领域:Agent 开发
+`编码 Agent` `代码审查` `工作流自动化` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **aidevops.sh** is an OpenCode
-> L167: - **Recommended runtime:** OpenCode; Claude Code and Codex CLI are supported interactive runtimes
+> L8: workflows, model routing, operational automation, and service integrations for
 > L170: - **Routing:** provider-neutral `simple`, `standard`, and `thinking` workload tiers
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `713e16c5b812` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `de944ad7e93b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
 
-**面向开发者的免信用卡免费 LLM API 供应商清单**
+**面向开发者的免信用卡免费 LLM API 清单**
 
-以 BYOK（自带密钥）方式收录提供可自动补充免费额度的文本生成 LLM API 供应商。每个条目列出免费额度、Base URL、上下文长度、时延与工具调用等能力核对表，并标注验证日期；数据来自供应商文档及 scripts/verify.py 的 API 实测。收录范围明确排除图像生成、试用后付费、逆向访问等情形，并设有移除策略。清单面向开发者，提示需自行核实各供应商配额与服务条款。
+收录提供可自动补充免费额度的文本生成 LLM API 提供商，按额度、上下文长度、延迟列表格化信息，并为每个提供商标注工具调用、schema、错误处理等能力与验证日期。收录范围排除图像生成、试用后付费、需信用卡或严格身份验证的服务，并声明移除策略。数据来自提供商文档及仓库内 scripts/verify.py 的实测定期核验。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按配额、上下文、时延表格化展示 40 家可补充免费额度的供应商
-- 每个供应商附 Base URL、免费额度、能力核对表与验证日期
-- 配额与时延数据经 scripts/verify.py API 实测并标注验证日期
-- 明确收录范围与移除策略（付费墙、停止补充、强制验证即移除）
+- 39 个可补充免费额度的 API 提供商条目
+- 每条含配额、Base URL、模型上下文与延迟数据
+- 标注各提供商的工具调用/schema/错误处理能力与验证日期
+- 提供 scripts/verify.py 进行实额核验
 
 ## 适用场景
 
-- 为编程工具或自定义项目寻找免绑卡的免费 LLM API
-- 某家免费额度用尽时从清单中切换备用供应商
-- 选型时对比各供应商的配额、上下文长度与时延
+- 为编码工具或自建项目寻找免信用卡的免费 LLM API
+- 某个免费额度耗尽时从清单中切换备用提供商
+- 比较各提供商的配额、上下文与延迟后做选型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: Text‑generation LLM API models that are currently available as free and self‑replenishing from their API providers, 
 > L19: **Scope:** Text-generation LLM API models with a *currently available, self-replenishing free tier* -- without requ
-> L31: Providers offering the strongest verified free tiers across different trade-offs, tabulated based on quota, context
+> L25: **Use responsibly.** This list is for developers -- not for scraping, reselling, or bulk harvesting. Respect each p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d37173ecd56f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9f523729830e` · [字段定义](../../DATASET.md)*

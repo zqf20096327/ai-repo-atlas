@@ -2,9 +2,9 @@
 
 ⭐ 52 · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/NVIDIA/nurec-skills) · 组织维护
 
-**教 AI agent 驱动 NVIDIA 神经重建流水线的技能文件仓库**
+**NVIDIA 的神经重建 agent 技能仓库（已弃用，迁移至产品仓库）**
 
-NVIDIA 维护的 agent 技能（skills）仓库：6 个 SKILL.md 格式的薄协调层技能，教支持 agentskills.io 规范的 agent（Cursor、Claude Code、Codex 等）如何驱动 NuRec 神经重建全流程——传感器数据转 NCore 格式、3DGUT/3DGRT 高斯重建与渲染、3D 资产提取、渲染后处理，以及 PhysicalAI 数据集目录。技能不重新分发 NVIDIA 源码，只指向 NGC 容器、GitHub 仓库和 HuggingFace 工件，上游版本记录在 frontmatter 中。运行被驱动的工作流需要 Linux x86_64、CUDA 12.x、Ampere 及以上 GPU 与 Docker。
+NVIDIA Omniverse NuRec 的 agent 技能集合，用于自动驾驶与机器人仿真中的神经重建，端到端运行重建与渲染工作流。仓库已宣布弃用，将于 2027 年 2 月 15 日后移除；各技能已迁移至其描述的产品仓库（NVIDIA/skills、NVIDIA/NuRec、NVIDIA/ncore 等），README 提供新旧位置对照表，使用问题指向 NVIDIA 开发者论坛。
 
 ## 筛选速览
 
@@ -12,35 +12,31 @@ NVIDIA 维护的 agent 技能（skills）仓库：6 个 SKILL.md 格式的薄协
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 个技能覆盖 NuRec 重建渲染全流程，含 nurec-index 路由技能
-- 遵循 agentskills.io 规范，可被 Cursor / Claude Code / Codex 按名称解析
-- 技能不重分发源码，仅驱动 NGC 容器、GitHub 仓库与 HuggingFace 工件
-- 上游版本（NRE 容器 tag 等）记录在 SKILL.md frontmatter 便于随版本更新
+- 7 个 agent 技能迁移后的新位置对照表
+- 弃用截止日期为 2027 年 2 月 15 日
+- 技能覆盖索引路由、数据转换、资产采集等环节
 
 ## 适用场景
 
-- 让代码 agent 按自然语言指令完成 NuRec 神经重建与渲染任务
-- 把 ROS 2 bag 等传感器记录转换为 NCore V4 格式
-- 从自动驾驶片段提取 3D 高斯溅射资产并做渲染后处理
-- 查找 NVIDIA PhysicalAI 系列数据集
+- 查找 NuRec 相关技能迁移后的新仓库位置
+- 评估是否继续依赖该仓库
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:自动驾驶/机器人仿真
 
 ## 证据(README 行号)
 
-> L11: A **skill** is a single Markdown file (plus a few companion files)
-> L20: These skills are **thin coordination layers**. They don't redistribute
-> L21: NVIDIA source; instead, they teach an agent how to drive the public
+> L3: **This repository is deprecated and will be removed after February 15, 2027. Please use the new skills listed below.
+> L5: The skills moved into the product repositories they describe.
 
 ## 星数曲线
 
@@ -56,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `0ca6df5094aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ddf7ceedf2bb` · [字段定义](../../DATASET.md)*

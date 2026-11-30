@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) · 个人维护
 
-**AI 安全领域策展清单：AI 助攻安全与 AI 系统安全双线资源**
+**面向安全从业者的 AI 安全资源策展清单**
 
-面向安全从业者、AI 工程师、研究者和授权红队的证据导向型资源清单，沿“AI for security”与“security for AI systems”两条路径组织条目：涵盖 LLM/RAG/Agent 安全、MCP 安全、AI 红队与评测、对抗鲁棒性、应用安全与漏洞研究等。每个条目标注类型与适用说明，并附授权使用约束（仅支持经授权、合规的安全测试，不提供未授权访问或恶意用途内容）。资源以表格化目录形式呈现，无安装或运行组件。
+以清单形式组织「AI for security」与「security for AI」两条主线的资源导航：覆盖 LLM/RAG/Agent 安全、MCP 安全、AI 红队与评测、模型适配与数据集、基准与实践环境等类别，每个条目附类型与用途说明。目标读者为安全从业者、AI 工程师、研究者与授权红队。强调授权测试与负责任使用，声明不提供未授权访问、恶意软件部署等操作指引，并提供学习路径与导航表格。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按 AI for security 与 security for AI 双路径组织资源目录
-- 覆盖 LLM/RAG/Agent 安全、MCP 安全、AI 红队评测等主题
-- 条目标注类型、用途与成熟度提示，附证据引用
-- 明确授权使用边界，指向实验室/基准环境进行测试
+- 按 LLM/RAG/Agent 安全、MCP 安全、红队评测等类别组织的资源目录
+- 每条资源附类型、用途与证据说明
+- 收录 OWASP/NIST/MITRE ATLAS 等治理框架与威胁知识库
+- 明确限定于授权测试与防御研究场景
 
 ## 适用场景
 
-- 为 LLM/RAG/Agent 应用选型安全评测与扫描工具
-- 查找 MCP 安全规范、检查清单与扫描器
-- 系统学习 AI 红队与对抗鲁棒性评测框架
-- 按读者目标（防护/评测/模型适配）导航学习路径
+- 为 LLM 应用选型安全评测工具（扫描器、红队框架、基准）
+- 搭建 MCP 工作流前查阅安全检查项与最佳实践
+- 系统学习 AI 安全知识，按学习路径入门
+- 为授权红队演练寻找靶场与 CTF 资源
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L11: > A curated, evidence-led guide to **AI for security** and **security for AI systems**. It brings together authoriz
-> L13: This repository is for security practitioners, AI engineers, researchers, educators, and authorized red teams. It i
+> L23: ## Contents
+> L27: The collection follows two complementary paths. **AI for security** concerns how AI can improve code review, vulner
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ba0a7e8322cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fc728f2c42ab` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 389 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
-**给实证研究者用 Python 完成因果推断与计量工作流的库**
+**给实证研究者的 Python 因果推断/计量经济学库，Agent 可直接调用**
 
-面向习惯在 Stata、R 与 Python 之间切换的实证研究者，将常见计量与因果推断流程统一到单一 Python API：数据加载、模型估计、诊断、表格导出，并可把结果交给 agent 或 notebook。提供 Stata/R 风格入口（regress、ivregress、csdid、rdrobust 等）、Stata vce 语法、14 个离线数据集，以及 1,692 个注册函数的机器可读 schema 与 statspai-mcp 服务器。每个函数带 validation_status 标注数值对齐证据等级；部分薄封装已弃用。
+面向原本在 Stata、R、Python 之间切换的实证研究者，将常见计量与因果推断流程（OLS、IV、高维固定效应、交错 DiD、RD、合成控制、匹配、DML 等）收拢到统一 Python API。每个公开函数注册机器可读 schema，并提供 statspai-mcp 服务器供 MCP 客户端调用；结果对象支持 .tidy()、.to_latex()、.to_agent_summary() 等输出。README 声明并非所有估计量都与 Stata/R 数值对齐，函数带有 validation_status 区分证据等级。安装仅支持 Linux/macOS 的 Python 3.10–3.13。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 OLS/IV/DiD/RD/合成控制/匹配/双重机器学习等方法的统一 API
-- 每个公开函数注册机器可读 schema，附带 statspai-mcp 服务器供 MCP 客户端调用
-- 内置 14 个可离线加载的已发表数据集，示例结果由测试锁定
-- R/Stata 数值对齐验证，函数带 validation_status 标注
+- 每个公开函数提供机器可读 schema，附 statspai-mcp 服务器供 MCP 客户端访问
+- 兼容 Stata 命令惯例（vce=、test/lincom/margins）与 sp.stata() 直接运行 Stata 命令行
+- 内置 14 个离线数据集，1,692 个注册函数分布于 92 个子模块
+- 函数带 validation_status 标注数值对齐证据等级
 
 ## 适用场景
 
-- 用 Python 复现原 Stata/R 的回归与因果推断流程
-- 让 agent 通过 MCP 调用计量估计器做实证分析
-- 教学或研究中使用内置经典数据集练习 IV、DiD、RD 等方法
+- 用 Python 完成 Stata/R 风格的回归、IV、DiD、RD 等实证分析
+- 让 Agent 通过 MCP 直接调用计量估计器并读取结构化结果
+- 将现有 Stata .do 代码翻译为 Python 并交叉核对结果
+- 需要导出 LaTeX/DOCX 出版表格的论文工作流
 
 ## 场景标签
 
-`数据分析` `科研工具` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L24: StatsPAI is for empirical researchers who would normally jump between Stata, R,
-> L43: - Agent-native access: every public function is registered with a
 > L45:  `sp.function_schema()`), and the bundled `statspai-mcp` server exposes the
+> L46:  estimators to MCP clients such as Claude Code, Claude Desktop, and Cursor.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `a3033ac6683a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `47d1296dc725` · [字段定义](../../DATASET.md)*

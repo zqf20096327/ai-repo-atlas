@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/geer1895/rfauto) · 个人维护 · 中文 README
 
-**RF/微波设计自动化框架，AI agent 经 MCP 驱动全部流程**
+**给 RF/微波工程师的可复现设计自动化流程，AI 经 MCP 驱动**
 
-面向 RF/微波工程师的自动化设计循环：以 YAML 配方描述器件，从闭式物理推导初猜尺寸，经统一适配层调用 16 个 EM/EDA 求解引擎（HFSS、ADS、openEMS、COMSOL 等），结果过六类质量门（端口语义、网格伪影、物理不变量等），再做 TPE/CMA-ES/NSGA-II 优化。内置 fake 通道可无许可跑通全流程。157 个 MCP 工具让 Claude Desktop/Cursor 等 agent 驱动全部功能，但规定每个物理数字必须来自确定性内核或求解器，不由语言模型生成。附本地 Web 工作台（24 视图）与 87 个校准锚点。
+将射频/微波设计流程组织为可复现的自动化循环：由闭式物理公式生成器件初版尺寸，通过适配层驱动 16 种仿真通道（HFSS、ADS、openEMS、COMSOL、Meep、Q3D、ngspice 等），经质量门检查数值伪影后做尺寸优化，输出带来源标注的报告。核心机制包括 76 个参数化器件模板、340 个确定性计算器、87 个校准锚点及四态工件新鲜度校验。AI 部分通过 MCP 提供 208 个工具，由 Claude Desktop、Cursor 等外部客户端驱动；声明约束为物理数值只来自确定性内核与求解器。核心路径无需商业许可即可运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 16 个求解引擎统一适配层，内置 fake 通道无需商业许可即可运行全流程
-- 157 个 MCP 工具供 AI agent 驱动，物理数字仅由确定性内核或求解器产出
-- 75 个参数化器件模板 + 340 个确定性计算器 + 87 个校准锚点
-- 六类质量门拦截求解器静默失败（端口语义/网格伪影/物理不变量等）
+- 16 个仿真通道统一适配层，商业引擎为可选扩展，核心用内置 fake 通道免许可
+- 六类质量门（端口语义/网格伪影/物理不变量/跨引擎仲裁等）显式判定 FAIL
+- 87 个校准锚点分层标注证据强度，18 个含双引擎对比
+- MCP 暴露 208 个工具与 17 个资源，Agent 修改须经验证门
 
 ## 适用场景
 
-- 用一份 YAML 配方完成微波器件的合成、仿真、质检与优化闭环
-- 让 Claude Desktop/Cursor 中的 agent 经 MCP 自动驱动整个设计流程
-- 多引擎交叉仲裁与校准锚点核验仿真结果可信度
+- 免许可快速跑通射频器件仿真与调参流程
+- 对 HFSS/openEMS 等引擎结果做质量门与跨引擎校验
+- 让 AI 助手经 MCP 自动驱动仿真、调优与报告生成
+- 无人值守的批量优化与远程计算服务器调度
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:EDA/射频工程自动化
 
 ## 证据(README 行号)
 
 > L12: **rfauto turns RF/microwave design from "draw, wait for the solver, copy
-> L155: **157 MCP tools** and 10 resources: Claude Desktop, Cursor or your own agent can
-> L157: validation gates before touching the workspace; the agent emits typed tool calls
+> L155: **208 MCP tools** and 17 resources: Claude Desktop, Cursor or your own agent can
+> L182: **Requirements**: Python 3.10–3.12 (`python --version`). No commercial tool is
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `4183b01a2076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `97e4d022395c` · [字段定义](../../DATASET.md)*

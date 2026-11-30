@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/lucidrains/torch-einops-utils) · 个人维护
 
-**简化模型 forward 返回多个输出的辅助装饰器工具**
+**面向 ML/AI 开发者的 PyTorch/einops 实用函数集**
 
-由 lucidrains 个人维护的 PyTorch 辅助工具库，核心提供 maybe_return 装饰器：默认仅返回主输出，按请求的布尔参数额外返回 memories、hiddens 等附加张量；primary 可为名称元组或接收调用参数的可调用对象，用于主输出形状依赖调用模式的情形。面向使用 PyTorch 编写模型（如 Transformer 变体）的开发者，减少 forward 函数中多头返回值的样板代码。README 仅展示用法示例，未给出安装命令与依赖说明。
+作者为加速 ML/AI 开发工作而写的 PyTorch 工具函数集合，以 Python 包形式提供。包含四组功能：maybe_return 装饰器控制模型 forward 输出的主/附加字段返回；log_table 生成对齐的训练指标日志表格；selectors 选择器语法配合 resolve_parameters/resolve_modules 定位模型参数与模块；freeze/unfreeze/grad_scope 按选择器冻结或控制网络各部分的梯度。README 以代码示例为主，未包含安装命令与依赖说明。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- maybe_return 装饰器按请求返回主输出与附加输出
-- 支持任意数量的附加输出，可单独或全部返回
-- primary 支持名称元组或基于调用参数的可调用对象
+- maybe_return 装饰器按需返回主输出或附加字段（memories/hiddens 等）
+- log_table 生成对齐的训练指标日志表，支持自定义格式化
+- 统一选择器语法配合 freeze/unfreeze/grad_scope 控制梯度
 
 ## 适用场景
 
-- 让模型 forward 默认只返回 logits，按需返回 memories/hiddens
-- 主输出形状依赖调用模式时动态指定返回字段
-- 减少多输出模型中返回值分支的样板代码
+- 训练模型时灵活控制 forward 返回字段
+- 记录强化学习或训练过程的指标日志
+- 按名称模式批量冻结或恢复网络模块的梯度
 
 ## 场景标签
 
- · 领域:深度学习/开发工具
+ · 领域:深度学习开发工具
 
 ## 证据(README 行号)
 
 > L3: Some utility functions to help myself (and perhaps others) go faster with ML/AI work
-> L7: return just the primary output by default, extras only on request
+> L55: `freeze` and `grad_scope` share one selector syntax, also available directly
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `cf80216e6a48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cbef136021f8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AIAnytime/Awesome-MCP-Servers) · [官网](https://mcp.aianytime.net) · 组织维护
 
-**MCP 服务器目录与可运行的 Python 参考实现教学仓库**
+**MCP 服务器目录加 Python 参考实现的教学仓库**
 
-该仓库包含两部分：一是社区构建的 MCP 服务器分类目录，每晚对托管服务器发送真实 MCP 握手检测，站点展示响应状态、认证需求、工具数量及上下文成本；二是教学仓库，提供多个自包含的 Python 服务器实现（weather、pubmed、wiki 等）可克隆运行和复制。由 AI Anytime 维护，社区贡献条目，MIT 许可。目录声明条目列表不构成安全审查。
+仓库包含两部分：一是按类别组织的社区 MCP 服务器目录，托管服务器每晚接收真实 MCP 握手检测，站点展示存活状态、是否需要认证、工具数量及其 token 上下文开销，并提供复制粘贴的安装命令与上下文预算计算器；二是多个可本地运行的 Python 参考实现（weather、pubmed、wiki、HTTP/SSE 模板、Streamlit host 等），供克隆、运行与复制学习。目录声明清单本身不是安全审查，提示用户自行阅读源码与权限。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每晚对所有托管服务器发送真实 MCP 握手检测存活状态
-- 提供 7 个可本地运行的 Python 参考实现（stdio/SSE）
-- directory-mcp 支持在 MCP 客户端内按关键词/类别/状态搜索目录
-- streamlit MCP Host 示例连接 SSE 服务器并用本地模型汇总
+- 托管服务器每晚 MCP 握手检测，输出存活状态与 uptime 历史
+- 展示每个服务器的工具列表、输入 schema 与上下文 token 开销
+- 提供上下文预算计算器与免账号零配置服务器清单
+- 7 个自包含的 Python 参考实现可本地运行
 
 ## 适用场景
 
-- 为 AI 助手查找特定类别的 MCP 服务器
-- 克隆 weather 等最小示例学习 MCP 服务器开发
-- 用参考实现搭建远程 MCP 服务器（HTTP/SSE）
+- 为 MCP 客户端挑选当前可用的服务器并查看工具开销
+- 克隆示例工程学习编写 stdio 与 HTTP/SSE MCP 服务器
+- 接入前核验某个 MCP 服务器是否在线及需要何种认证
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome MCP Servers
-> L19: 1. **A directory** — a categorized list of MCP servers the community has built and shipped. Every hosted server is 
-> L20: 2. **A teaching repo** — small, readable server implementations in Python you can clone, run, and copy from.
+> L3: **A directory of Model Context Protocol servers that checks every hosted server nightly — plus runnable reference im
+> L24: 1. **A directory** — a categorized list of MCP servers the community has built and shipped. Every hosted server is 
+> L25: 2. **A teaching repo** — small, readable server implementations in Python you can clone, run, and copy from.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `1580ffdb0007` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `26f272b5ea8f` · [字段定义](../../DATASET.md)*

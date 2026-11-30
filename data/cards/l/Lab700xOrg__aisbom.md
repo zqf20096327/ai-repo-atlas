@@ -1,16 +1,16 @@
 # Lab700xOrg/aisbom
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 组织维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Lab700xOrg/aisbom) · [官网](https://www.aisbom.io/) · 个人维护
 
-**静态扫描 ML 模型文件的恶意载荷并生成 AI-BOM 的安全工具**
+**给 ML 模型文件做静态安全扫描并生成 AI-BOM 的 CLI**
 
-面向 AI 供应链安全的命令行扫描器：纯静态反汇编 Pickle 字节码、检查 Keras Lambda 层、解析 GGUF 模板与 ONNX 图，检测 RCE 类载荷与许可风险，全程不加载模型、不执行载荷。扫描输出风险表与 CycloneDX/SPDX 格式的 AIBOM，含 SHA256 哈希与模型卡信息。支持 hf:// 远程扫描（HTTP Range 只读头部）、CI 退出码门禁、私有模型 token 认证与扫描 diff。提供 pipx/pip 安装与免依赖独立二进制。
+AIsbom 是 Python CLI 安全扫描器：对 Pickle 字节码、Keras Lambda 层、GGUF Jinja 聊天模板、ONNX 图与 SafeTensors 头做纯静态分析，检测可执行载荷与限制性许可证，全程不加载模型、不执行载荷。输出 CycloneDX v1.7（可降级）与 SPDX 2.3/3.0 格式的 AI-BOM，含 SHA256 哈希与许可证数据，定位为 EU AI Act、CRA、FDA §524B 的证据材料。支持 hf:// 远程头部扫描、HF_TOKEN 私有模型认证、扫描间 diff 漂移检测与退出码 CI 门禁，另有 GitHub Action 与浏览器端查看器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 反汇编 Pickle 字节码检测危险全局与间接执行 gadget
-- 生成 CycloneDX v1.7/SPDX 2.3/3.0（含 AI Profile）合规 AIBOM
-- HTTP Range 远程扫描 Hugging Face 模型头部，零磁盘占用
-- aisbom diff 检测两次扫描间的风险漂移与哈希完整性
+- 纯静态分析：反汇编 Pickle 字节码、检查 Keras Lambda 层与 GGUF 模板，不加载模型不执行载荷
+- 生成 CycloneDX/SPDX 格式 AI-BOM，含 SHA256 与许可证，可作 EU AI Act/CRA/FDA §524B 证据
+- hf:// 扫描用 HTTP Range 只读头部，零磁盘占用，支持 HF_TOKEN 私有模型
+- diff 命令检测风险升级与哈希漂移，退出码适配 CI
 
 ## 适用场景
 
-- 加载模型文件前静态排查 pickle 炸弹与 Keras Lambda RCE
-- CI 流水线中按退出码拦截含 CRITICAL 风险的模型资产
-- 为 EU AI Act / CRA 合规准备 CycloneDX/SPDX AIBOM 证据
-- 审计离线/气隙系统中的模型文件供应链风险
+- 加载 Hugging Face 模型前扫描是否存在 pickle 炸弹或 RCE 载荷
+- 为合规审计生成 CycloneDX/SPDX 的 AI-BOM 文档
+- 在 CI 中对模型文件做安全门禁与版本间漂移检测
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1d2c787d0e06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d7babac8bbad` · [字段定义](../../DATASET.md)*

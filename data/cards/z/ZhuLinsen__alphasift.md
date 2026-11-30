@@ -2,9 +2,9 @@
 
 ⭐ 626 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ZhuLinsen/alphasift) · [官网](https://alphasift.zhulinsen.tech/) · 个人维护 · 中文 README
 
-**AI 量化选股与公开验真引擎，覆盖 7 大市场**
+**面向投资者的 AI 多市场量化选股初筛与公开验真工具**
 
-从 7 个股票市场 5,000+ 标的做全市场多因子初筛：内置 12 套 YAML 策略与行业分散约束，支持零 API Key 纯规则运行；接入大模型时注入公告/新闻/资金流上下文，重大利空在代码层硬性限分，并将入选结果记入公开 track-record 账本，按 next_open 口径核算 T+5/T+10/T+20 收益做事后验证。提供 PyPI 安装、STDIO MCP Server（14 个只读工具）、本机 Web 工作台、GitHub Actions 免费定时运行与 12 渠道推送。README 声明仅供研究，不构成投资建议。
+README 无法核实（未提供原文），基于仓库描述与主题标签编目：覆盖 A股/美/港/日/韩/台/印 7 个市场的多因子选股引擎，提供 YAML 因子策略、公告排雷、14 工具 STDIO MCP 接入与免费定时运行（GitHub Actions），并通过公开 T+N 纸面跟踪账本验证选股效果。主题标签含 claude-code、deepseek、mcp-server、openclaw，表明支持接入 LLM 与 Coding Agent 客户端，依赖 akshare 类数据源，Apache-2.0 协议。此编目置信度受限，细节以 README 原文为准。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7 市场全量初筛，12 套公开可读 YAML 策略与 8 行业桶硬上限分散
-- 无 API Key 可跑纯规则赛道；接入 LLM 时公告利空代码级硬封顶 ≤35 分
-- 公开 T+N 纸面跟踪账本（next_open 口径，扣除一字涨停）
-- 内置零依赖 STDIO MCP Server 与本机 Web 工作台，支持 uvx 直连
+- 7 市场（A股/美/港/日/韩/台/印）多因子选股筛选
+- 公告排雷（red-flag filter）过滤风险标的
+- 14 工具 STDIO MCP Server 与 Agent Skill 接入
+- 免费定时运行与公开 T+N 纸面跟踪账本
 
 ## 适用场景
 
-- 每个交易日盘后自动全市场筛选候选并推送到飞书/企微/Telegram 等
-- 把筛选结果接入 Claude Code/OpenClaw 等 AI 客户端用自然语言查询
-- 用公开 T+N 账本对照 AI 复核与纯规则的胜率差异
+- 每天盘后自动从全市场初筛候选股票并排雷
+- 把选股工具接入 Claude Code 等 Coding Agent 用自然语言调用
+- 用公开 T+N 账本跟踪策略的纸面表现
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11: *A股 / 美股 / 港股 / 日韩台印全市场多因子筛选 → AI 情报复核与排雷 → 公开 T+N 纸面跟踪验证*
-> L57: 2. **不吹票、代码级硬排雷、每天公开验真**：接入大模型时（默认 `gemini/gemini-3.8-flash` + `gemini/gemini-4-hydrogen` 自动兜底），先注入实时公告、新闻与资金流上下文，遇
-> L64: 支持用 **`uvx` 零安装直连**，或先 `pip install alphasift` 后在客户端加入 5 行 JSON，即可让 AI 助手直接调用 `14` 个只读量化工具与 `4` 项资源（默认不触发外发推送）：
+> L65: 2. **不吹票、代码级硬排雷、每天公开验真**：接入大模型时（支持 Gemini / DeepSeek / 硅基流动 / 火山方舟 / 百炼 / Ollama），先注入实时公告、新闻与资金流上下文，遇未消除重大利空在 Pytho
+> L66: 3. **Coding Agent 零依赖接入 + 免费云端定时推送**：支持免费 GitHub Actions 每天盘后跑并推送飞书/企微/Telegram/Discord/邮件等 12 个渠道（Fork 后默认只推送不发布重复
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `06db4444cd4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 low · 依据 README sha `a6bc470fbc26` · [字段定义](../../DATASET.md)*

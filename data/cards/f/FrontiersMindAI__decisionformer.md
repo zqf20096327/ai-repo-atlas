@@ -1,10 +1,10 @@
 # FrontiersMindAI/decisionformer
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/FrontiersMindAI/decisionformer) · 组织维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/FrontiersMindAI/decisionformer) · 个人维护
 
-**在任意 Hugging Face 模型上微调与服务校准决策模型的库**
+**在任意 Hugging Face 模型上微调并部署决策模型**
 
-Python 库与 CLI：将 Hugging Face transformers 的各类骨干（解码器、MoE、混合线性注意力、编码器）转换为决策模型——输入 state 与类型化问题，单次前向返回各选项的校准概率，不生成文本。提供三行推理 API、一条命令微调（全量/LoRA/QLoRA，YAML 配方可覆盖）、一条命令起 FastAPI 服务（/v1/systemone，可选 vLLM 后端）。支持 CPU/MPS/CUDA 自动选设备，笔记本电脑可全量微调 135M 模型。限制：不支持 trust_remote_code 模型；超长请求拒绝而非截断；Qwen3.5 答案码微调尚不可靠。
+一个 Python 库与 CLI：给定 state 和带类型的问题（choice/noul/score），单次前向传播输出每个选项的校准概率，不进行文本生成。支持在 Hugging Face transformers 内置的解码器/编码器骨干上做全量、LoRA、QLoRA 微调，支持导出为原生分类器布局，并可经 FastAPI 服务器或 vLLM 后端以 API 形式提供推理。Python 3.10+、PyTorch 2.6+、transformers 5.20+；不支持需 trust_remote_code 的 Hub 模型；超过训练长度的请求被拒绝而非截断。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 库与 CLI：将 Hugging Face transformers 的各类骨干（解码器、
 
 ## 能力要点
 
-- 单次前向输出各选项校准概率，无文本生成
-- 覆盖解码器/MoE/混合线性注意力/编码器多类骨干，含 6 种决策头
-- pip 安装，CLI 一条命令微调与服务，YAML 配方全可覆盖
-- 设备自动选择 CUDA/MPS/CPU，笔记本可全量微调小模型
+- 单次前向传播输出全部选项的校准概率与置信度（归一化熵），无文本生成
+- 支持全量/LoRA/QLoRA 微调，可断点续训，输出标准 HF 布局 checkpoint
+- 内置 FastAPI 服务器（/v1/systemone）与 vLLM 后端两种服务方式
+- 可将 Qwen3 checkpoint 导出为 Qwen3ForSequenceClassification 原生分类器
 
 ## 适用场景
 
-- 把现有 LLM 微调成给出校准概率的决策/分类模型
-- 以 /v1/systemone API 部署决策模型供下游系统调用
-- 在笔记本电脑上用 LoRA/QLoRA 小成本微调决策模型
+- 为客服工单等状态做多选项概率判定并部署为 API
+- 在自己的 HF 模型上微调校准决策模型
+- 把训练好的因果 LM 导出为原生序列分类器
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: The simplest way to fine-tune and serve decision models on any Hugging Face model. Give it a *state* and typed
-> L64: decisionformer serve vllm-sr/d3-edge --port 8000
-> L104: Backbones are the architectures built into Hugging Face transformers, loaded with its `Auto` classes and saved wit
+> L125: Backbones are the architectures built into Hugging Face transformers, loaded with its `Auto` classes and saved wit
+> L137: decisionformer train deciformer15k_qwen3                  # Qwen3-0.6B + LoRA, one epoch
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e5d977d9aeab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8f6611c47dab` · [字段定义](../../DATASET.md)*

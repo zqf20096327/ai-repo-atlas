@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · 个人维护
 
-**模拟赛车遥测与单圈分析桌面应用（含可选 AI 教练）**
+**模拟赛车遥测与圈速分析桌面应用，附AI驾驶教练**
 
-面向模拟赛车玩家的 Windows 伴侣应用：通过 UDP 或 Windows 原生共享内存从 Forza、F1 25、ACC、AC Evo、iRacing、LMU 等游戏读取遥测数据，提供实时仪表盘、单圈录制（SQLite 本地存储）、圈速对比、3D 回放、调校目录与社区调校分析，数据全部留在本机。AI 部分为可选功能：驾车技术反馈与分析，支持配置多家 API key 或按指南跑本地模型，README 自述为 Alpha 阶段。
+运行于 Windows 的模拟赛车伴生应用：从赛车游戏捕获 UDP/共享内存遥测数据，提供实时仪表盘、逐圈记录到本地 SQLite 数据库、圈速对比与弯角分析、3D 可视化、车辆调校目录与直播推流组件。可选 AI 教练功能分析驾驶技术与调校，需自行填入 API key，数据直连供应商 API；亦支持本地 AI 运行。全部数据留在本机，无需云端账户。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- UDP/共享内存读取多款模拟赛车遥测并实时展示
-- 单圈录制、对比分析、3D 回放与赛道指南
-- 车辆与调校目录，含社区调校范围分析
-- AI 教练可选，支持多 provider 或本地模型
+- 实时遥测仪表盘：速度、输入、轮胎、悬挂、G力、ERS/DRS 与 3D 车辆可视化
+- 圈速记录、对比与弯角检测分析，数据存于本地 SQLite
+- 可选 AI 教练：驾驶技巧与调校反馈，支持多供应商 API key 或本地 AI
+- 支持 MoTeC 日志导入与 OBS/Streamlabs 直播组件
 
 ## 适用场景
 
-- 查看实时遥测并复盘每圈的时间得失
-- 对比自己的圈速或社区快车调校
-- 获得 AI 驾驶技术反馈与改进建议
+- 对比两圈遥测找出过弯损失的时间
+- 浏览社区调校数据选择车辆设置
+- 为直播叠加实时驾驶数据组件
+- 用 AI 教练获得长期驾驶改进建议
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L21: It captures telemetry from your racing games, provides a live dashboard, records every lap to a local database, and
-> L31: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
-> L109: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
+> L22: It captures telemetry from your racing games, provides a live dashboard, records every lap to a local database, and
+> L32: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
+> L113: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9e28a50e2d05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8bd3e5a7e687` · [字段定义](../../DATASET.md)*

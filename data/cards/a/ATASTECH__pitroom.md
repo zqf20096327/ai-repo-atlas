@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ATASTECH/pitroom) · [官网](https://www.npmjs.com/package/pitroom) · 组织维护
 
-**给编码 agent 配的并行低成本工作小组：省 token、带审计**
+**为编码 agent 分派廉价并行 worker 的开发工作流工具**
 
-面向使用 Claude Code、Codex 等编码 agent 的开发者：让主 agent 决策，把读代码、修复、测试、评审交给多个可并行的廉价 worker CLI（OpenCode/Codex/Claude Code/Gemini CLI/Qwen Code/Kilo Code/Antigravity，可混合与跨级回退），只回传答案、diff 与凭证。不硬编码模型，可用免费档、本地 MLX/Ollama 或付费模型。逐条校验 worker 引用的 path:line，内置 git guard 与隔离模式防止提交/推送/批量删除，并提供 CLI、14 个 Agent Skills、Claude Code/Codex 插件与本地仪表盘。TypeScript CLI 约 6,500 行、零运行时依赖。
+Pitroom 以 CLI 形式运行：主 agent 保留决策权，把阅读、修复、测试、审查等任务分派给多个廉价 worker CLI 并行执行，worker 只回传答案、精确 diff 和收据（tokens、压缩比、成本估算）。worker 引用的 path:line 会在磁盘上核验；内置 git guard 禁止 commit/push/reset 等操作，支持 isolate 模式私有副本运行后以补丁交付。提供 fallback worker 链、dashboard 历史与统计页、14 个 Agent Skills 及 Claude Code/Codex 插件，模型不硬编码，使用 worker CLI 默认模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 worker CLI 并行执行（默认至多 20 个，可混合与跨 CLI 回退链）
-- 校验 worker 引用的 path:line，输出 token 凭证与节省统计
-- git guard、隔离模式与权限下限（无提交/推送/sudo/密钥读取）
-- 提供 CLI、14 个 Agent Skills、Claude Code/Codex 插件与本地仪表盘
+- 多 worker 并行（默认最多 20 个）与跨 CLI 混合、fallback 链自动降级
+- worker 引用的 path:line 在磁盘核验后才被主 agent 采信
+- git guard 与权限地板：禁止改历史、sudo、发布、读密钥文件
+- 仪表盘展示运行、历史、统计，零运行时依赖的 TypeScript CLI
 
 ## 适用场景
 
-- 让编码 agent 把读码、评审等开销任务委派给廉价模型并行处理
-- 压缩主 agent 上下文与 premium token 消耗
-- 在脏工作树上获得仅属于该 worker 的精确 diff 与可撤销补丁
+- 让主编码 agent 把大量代码阅读和审查外包给免费/廉价模型并行完成
+- 混合使用多个 worker CLI 并为限速模型配置 fallback 链
+- 在后台跑隔离补丁任务，事后审查并精确 apply/revert
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L40: > **Your agent stays in the driver's seat. A pit crew of cheap workers does the legwork in parallel, while your age
-> L46: Pitroom uses your worker CLI's default model: a free tier, a local MLX/Ollama model or a cheap paid one. Switch the
-> L50: OpenCode, Codex CLI, Claude Code, Gemini CLI, Qwen Code, Kilo Code and Antigravity CLI (beta on Linux and Windows).
+> L50: OpenCode, Codex CLI, Claude Code, Gemini CLI, Qwen Code, Kilo Code, Antigravity CLI and Cursor CLI (the last two be
+> L79: - **Works with any agent.** Fourteen Agent Skills: the superpowers development workflow run by workers, plus delega
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `edde43d4a888` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8c603fae6c12` · [字段定义](../../DATASET.md)*

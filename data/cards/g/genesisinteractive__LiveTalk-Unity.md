@@ -2,9 +2,9 @@
 
 ⭐ 56 · C# · MIT · 推送 2026-10-25 · [GitHub](https://github.com/genesisinteractive/LiveTalk-Unity) · 组织维护
 
-**Unity 端侧数字人库：输入肖像与文本生成本地语音与口型视频**
+**Unity 开发者的端侧数字人库：照片+文本生成语音口型视频**
 
-面向 Unity 开发者的说话头像生成包，组合 LivePortrait、MuseTalk 与 Qwen3-TTS 三个模型：LivePortrait 为静态肖像生成表情与头部动作，MuseTalk 实时唇形对齐，Qwen3-TTS 支持按描述设计声音或从录音克隆声音。PyTorch 模型已导出为 ONNX 并针对 CoreML 优化，通过 ONNX Runtime 在本地推理，macOS 用 CoreML，Windows 可用 CUDA/WebGPU，否则 CPU。模型权重需自行下载（Qwen3 检查点各约 8GB）。以 Unity Package 形式经 git URL 或 OpenUPM 安装。
+面向 Unity 的端侧 talking head 生成系统，将 LivePortrait（表情/头部驱动）、MuseTalk（实时唇形同步）与 Qwen3-TTS（语音设计/克隆）整合为单一 C# API。PyTorch 模型导出为 ONNX 并针对 CoreML 调优，通过 ONNX Runtime 在设备本地推理。以 Avatar/Voice/Character 三个实体管理资产，按内容哈希去重构建，支持语音与帧缓存、四种内存加载策略。要求 Unity 6000.0.46f1+，权重需另行下载。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三模型统一 API：LivePortrait 表情驱动 + MuseTalk 实时唇形同步 + Qwen3-TTS 设计/克隆声音
-- 全部本地推理：ONNX 导出并针对 CoreML 优化，Windows 支持 CUDA/WebGPU 回退 CPU
-- Avatar/Voice/Character 三实体独立生命周期，基于内容哈希的 get-or-create 与缓存
-- 语音按 voice+text、口型帧按 voice+text+avatar+expression 缓存
+- LivePortrait + MuseTalk + Qwen3-TTS 三模型统一 API，端侧本地推理
+- 模型导出 ONNX 并针对 CoreML 调优，Windows/Linux 走 CUDA/WebGPU/CPU
+- Avatar/Voice/Character 三实体分离，内容哈希去重与语音/帧缓存
+- 语音设计与录音克隆两种声线来源，支持 7 种表情驱动
 
 ## 适用场景
 
-- 在 Unity 游戏或应用中生成可对话的本地数字人角色
-- 从一张肖像和一行文本直接产出带语音的口型视频流
-- 用文本描述设计新声音或从 4 秒以上录音克隆声音
+- 在 Unity 游戏/应用中加入会说话的数字人角色
+- 用一张肖像照生成唇形同步的表情视频流
+- 从文字描述或录音片段创建可复用的自定义语音
 
 ## 场景标签
 
-`语音合成` `视频生成` · 领域:内容生成
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: On-device talking-head characters for Unity. Give it a portrait and a line of
-> L15: The PyTorch models of the first two were exported to ONNX and tuned for CoreML;
-> L100: Download the pre-exported ONNX models from
+> L7: LiveTalk combines three models behind one API:
+> L13: |**Qwen3-TTS**|Designs a speaker from a description, or clones one from a recording, and speaks|Qwen3-TTS-Unity|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `cb6b25108f60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f63d1a9bf654` · [字段定义](../../DATASET.md)*

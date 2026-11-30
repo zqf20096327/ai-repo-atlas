@@ -2,9 +2,9 @@
 
 ⭐ 53 · Swift · MIT · 推送 2026-11-22 · [GitHub](https://github.com/nikiomori/Pretype) · [官网](https://pretype.app) · 个人维护
 
-**macOS 全系统本地 AI 自动补全：任意文本框中获得 Copilot 式建议**
+**macOS 全系统本地离线 AI 输入自动补全工具**
 
-面向 macOS（Apple Silicon）用户的系统级输入增强应用：在所有文本框（原生、Electron、网页）光标处显示本地模型生成的补全建议，Tab 逐词接受、Shift-Tab 全部接受；另提供拼写修正、基于本地模型的重写与回复草稿、macOS 语音模型转录的听写（可选 Parakeet）。默认本地运行，文本不上传；可选用 OpenAI、Anthropic、Ollama 等 API 提供方。默认模型下载约 1.5–5.3 GB，需 macOS 26+ 与 8 GB 以上内存，需授予辅助功能权限。
+运行于菜单栏的 macOS 应用，在任何文本框的光标处给出本地模型生成的补全建议，Tab 逐词接受、⇧Tab 全部接受；另提供拼写修正、整行改写、按屏幕对话生成回复草稿、按键式听写与语音指令。默认文本留在本机，不需账号或 API key；可选接入托管 API 提供商。要求 macOS 26+ 与 Apple Silicon（M1 起），8GB 内存可用，默认模型下载约 1.5–5.3 GB。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地模型在任意文本框生成补全建议（17–81 ms）
-- 重写与回复草稿：本地模型修语法、按屏幕对话起草下一条消息
-- macOS 语音模型本地听写，含语音指令与标点整理
-- 可选接入 OpenAI/Anthropic/Gemini/Ollama 等托管模型，密钥存钥匙串
+- 系统级全文本框补全，本地模型生成，建议延迟 17–81 ms
+- 拼写修正药丸、整行改写（词级 diff 预览）、回复草稿生成
+- 按键与免持听写，使用 macOS 语音模型或 Parakeet（约 610 MB）
+- 可按应用/网站关闭，支持按内存档位自动选模型与 Words 纯词典模式
 
 ## 适用场景
 
-- 在邮件、聊天、编辑器等各类文本框中获得离线补全
-- 听写口述并由本地模型整理标点与大小写
-- 按应用/网站配置个人文风并共享文风文件
+- 邮件、聊天、笔记等所有文本框获得自动补全
+- 本地离线修正拼写与改写句子
+- 按屏幕对话生成下一封回复草稿
+- 离线听写并自动加标点与人名术语还原
 
 ## 场景标签
 
-`AI 写作` `语音识别` `AI 助手` · 领域:对话与助手
+`AI 写作` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: **System-wide AI autocomplete for macOS.**
-> L67: |**Rewrites** ( ⌥Tab )|The local model fixes grammar, typos, and phrasing. It keeps your tone. The best model fixes
-> L74: |**Hosted models** *(optional, off)*|OpenAI, Anthropic, Google Gemini, Groq, Mistral, OpenRouter, DeepSeek, or a lo
+> L6: Pretype shows a suggestion at the caret in each text field. A local model makes it. Your text stays on your Mac, unl
+> L75: |**Hosted models** *(optional, off)*|OpenAI, Anthropic, Google Gemini, Groq, Mistral, OpenRouter, DeepSeek, or a lo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `796ea5d2d1bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d19a5f2360a8` · [字段定义](../../DATASET.md)*

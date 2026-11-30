@@ -2,9 +2,9 @@
 
 ⭐ 52 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Aimee51819/FileFlipper) · [官网](https://fileflipper.app) · 个人维护 · 中文 README
 
-**Mac/Windows 菜单栏文件转换工具：拖拽转格式与 Markdown**
+**在 Finder/资源管理器中 Shift 拖拽即可转换文件格式的桌面工具**
 
-驻留菜单栏（Mac）与通知区域（Windows）的免费开源文件转换工具：在 Finder/文件资源管理器中按住 Shift 拖动文件，弹出格式气泡即可转换图片、PDF、Office 文档、音视频等；Option/Ctrl+Shift 提供裁剪、压缩、合并、去元数据等工具。支持将 Word/PDF/PPT/Excel 一键转为 Markdown，扫描件通过系统自带 OCR（苹果/微软）识别中英文，抠图功能使用系统 AI 主体识别。全部处理在本地完成，不联网不上传；Mac 需 macOS 14+，Windows 需 Win10/11 64 位。
+常驻 Mac 菜单栏与 Windows 通知区的免费开源文件转换工具：在 Finder 或文件资源管理器中按住 Shift 拖动文件即弹出格式气泡，松手后在原文件旁生成新文件；文档（Word/PDF/PPT/Excel 等）可一键转 Markdown，供粘贴给 AI 使用并占用更少 token，扫描 PDF 自动调用系统自带 OCR 识别中英文。另提供裁剪、压缩、抠图去背景、合并/拆分 PDF、提取音频等工具（Option/Ctrl+Shift）。全程本机离线处理，不联网上传；不支持 ZIP、Keynote 等格式，旧版 .ppt/.xls 需先另存。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Word/PDF/PPT/Excel 一键转 Markdown，保留标题、列表与表格结构
-- 扫描 PDF 经系统自带离线 OCR 识别文字（中英文）
-- 抠图去背景：纯色背景直接去除，普通照片用系统 AI 识别主体
-- 100% 本地处理，文件不上传、无需联网
+- Shift 拖拽弹出格式气泡，转换结果保存在原文件旁且不覆盖已有文件
+- Word/PDF/PPT/Excel 一键转 Markdown，保留标题、列表、表格结构
+- 扫描 PDF 调用系统自带 OCR（Mac 用苹果、Windows 用微软），支持中英文
+- 图片/视频/音频/PDF 工具集：裁剪、压缩、抠图、合并拆分、提取音频
 
 ## 适用场景
 
-- 把文档转成 Markdown 再粘贴给 AI，减少 token 消耗
-- 不打开任何软件在 Finder/资源管理器里快速转换文件格式
-- 对图片/PDF/视频做压缩、裁剪、合并、去隐私等轻量处理
-- 离线处理敏感文档，不经过在线转换网站
+- 把 Word、PDF、PPT、Excel 快速转成 Markdown 粘贴给 AI 对话
+- 在访达里直接给照片转换格式、压缩、抠图去背景
+- 把多个 PDF 合并成一个或把长 PDF 拆分成单页
+- 离线处理含敏感内容的文档，不上传转换网站
 
 ## 场景标签
 
@@ -38,9 +38,10 @@
 
 ## 证据(README 行号)
 
-> L26: FileFlipper 是一个免费、开源的文件转换小工具，**Mac 和 Windows 都能用**。装好之后，你**不需要打开它的窗口**，它安安静静待在屏幕角落：Mac 上在右上角的菜单栏，Windows 上在右下角的通知区域
-> L153: ||抠图（Cutout）|自动抠图，去掉背景，保存为透明 PNG。纯色背景（白底图标、Logo、截图、白底商品图）会被干净地去掉，不留白边；普通照片用苹果系统自带的 AI 识别主体|
-> L159: ||文字（Text）|提取文字，存成 TXT。扫描件、拍照转成的 PDF 也可以：会自动用苹果自带的文字识别（OCR），支持中文和英文|
+> L27: FileFlipper 是一个免费、开源的文件转换小工具，**Mac 和 Windows 都能用**。装好之后，你**不需要打开它的窗口**，它安安静静待在屏幕角落：Mac 上在右上角的菜单栏，Windows 上在右下角的通知区域
+> L33: - ⭐ **所有文档一键转 Markdown**（喂给 AI 更省 token）；PPT、Excel 转 PDF
+> L154: ||抠图（Cutout）|自动抠图，去掉背景，保存为透明 PNG。纯色背景（白底图标、Logo、截图、白底商品图）会被干净地去掉，不留白边；普通照片用苹果系统自带的 AI 识别主体|
+> L219: 不会。FileFlipper 完全不联网，所有转换都用的是 Mac 系统自带的功能，在你电脑上完成。代码全部公开在这里，任何人都可以检查。隐私政策见 PRIVACY.md。
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `12b91d08c931` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a1108f362d14` · [字段定义](../../DATASET.md)*

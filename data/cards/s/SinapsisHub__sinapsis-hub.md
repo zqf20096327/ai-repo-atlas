@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/SinapsisHub/sinapsis-hub) · [官网](https://sinapsis.tech/) · 组织维护
 
-**统一契约组装 AI 系统的开源框架：模板组合模型与框架**
+**用统一契约组合模型、API 与代码构建 AI 系统的框架**
 
-Sinapsis 是一个用统一计算契约组装 AI 系统的 Python 框架：能力封装为 Template（运行模型、调用 API、训练、处理图像、查数据库等），Template 组合成 Agent，开发与执行分离，支持本地、多进程、远程或分布式执行。生态含 100+ 独立包（anthropic、doctr、ultralytics、langchain 等），按需安装、各自维护依赖。同一 Agent 模型可通过 Python、CLI、UI、VS Code 与 API 使用。Sinapsis UI 标注 coming soon，另有商业化的 Sinapsis Cloud 托管能力。需 Python 3.10+。
+Sinapsis 提供以 Templates 与 Agents 为核心组件的 AI 系统构建框架：模型、框架、API、数据处理与自定义 Python 代码通过统一契约组合，各组件可保留各自的依赖栈与执行环境。以 monorepo 组织 100+ 独立发布的包，按需以 pip/uv 安装；Agent 定义与运行环境分离，支持本地、多进程与分布式执行。需要 Python 3.13+，同一步骤可通过 Python、CLI、VS Code、UI 与 API 使用。UI 尚未发布；商业化部分为 Sinapsis Cloud 托管平台。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Sinapsis 是一个用统一计算契约组装 AI 系统的 Python 框架：能�
 
 ## 能力要点
 
-- Template→Agent 的可复用组件组合模型
-- 计算与执行分离：本地/并发/远程/分布式同一套定义
-- 100+ 独立安装的生态包，依赖栈互不强制统一
-- 同一 Agent 模型经 Python、CLI、UI、VS Code、API 访问
+- Templates/Agents 统一契约，组合不同依赖栈的组件而不强制同一 runtime
+- 生态含 100+ 独立发布的包，按需安装所需能力
+- 同一 Agent 模型可通过 Python、CLI、UI、VS Code 与 API 访问
+- 计算与执行分离，支持并发、多进程、远程与分布式策略
 
 ## 适用场景
 
-- 把模型、API 与自定义代码组合成生产级 AI 应用而不绑定单一运行时
-- 复用已建能力跨项目组装更大系统
-- 本地开发后切换到分布式或云端托管执行
+- 把 OCR、目标检测、LLM 调用等能力组合成一条处理管线
+- 在不统一各组件依赖的前提下构建多模型 AI 应用
+- 从本地原型扩展到分布式或多机执行
+- 以 CLI 快速浏览与运行生态中的可用 Templates
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Sinapsis 是一个用统一计算契约组装 AI 系统的 Python 框架：能�
 ## 证据(README 行号)
 
 > L14: Compose and build AI systems from reusable components. Combine models, frameworks, APIs, data, and custom code thro
-> L95: Sinapsis brings different technologies together through a common computational contract, reducing the need to repea
-> L126: Templates compose into **Agents** — computational systems that combine different technologies through a common int
+> L185: Package capabilities as reusable **Templates**. Combine them into **Agents**, reuse them across applications, and 
+> L231: Each package can have its own dependencies, optional features, version, and release lifecycle.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b23b551a60e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `01d1a6b6e618` · [字段定义](../../DATASET.md)*

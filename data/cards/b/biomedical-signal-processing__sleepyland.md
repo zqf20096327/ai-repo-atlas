@@ -2,9 +2,9 @@
 
 ⭐ 54 · AMPL · MIT · 推送 2026-11-25 · [GitHub](https://github.com/biomedical-signal-processing/sleepyland) · [官网](https://youtube.com/playlist?list=PLl7J6NiydmVKJ2SAh7fTKaSK-JoPTgvG-&si=Tw0bxR_4i7JQwbzw) · 组织维护
 
-**睡眠数据分析与自动睡眠分期工具箱，面向研究者与临床医生**
+**给研究人员/临床医生做睡眠分期自动分析的评测工具箱**
 
-基于 Python 的 Web 应用，对大规模睡眠数据（PSG/EDF）做自动化睡眠分期：内置 YASA、U-Sleep、DeepResNet、SleepTransformer 四种模型，支持单通道（EEG 或 EOG）与多通道配置，可在 NSRR 标准数据集上评测对比模型，也可上传自有 EDF 文件做预测。模型在 NSRR 等公开数据集上经一致流程训练验证。全部分析本地运行（仅 CPU，无 GPU 支持），通过 Docker 部署，浏览器访问 localhost:8887 操作。
+基于 Python 的 Web 应用，对大规模睡眠数据集执行自动化 FAIR 睡眠分期分析：内置 YASA、U-Sleep、DeepResNet、SleepTransformer 四个分期模型，支持单通道（EEG 或 EOG）与多通道（EEG+EOG）配置，在 NSRR 数据集上做模型训练/验证/测试并在开放数据集上评估泛化性。全部处理在本地 CPU 上运行，通过 Docker Compose 部署，浏览器访问 GUI；另提供轻量版 SLEEPYLAND-PLUS 用于分期用户自己的 EDF 记录。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 内置 4 种睡眠分期模型（YASA/U-Sleep/DeepResNet/SleepTransformer）
-- 涵盖 17 个 NSRR 训练数据集与 6 个开放测试数据集的公平评测
-- 支持上传自有 EDF 文件本地分析，数据不离开本机
-- 提供 UI 交互可视化与 Jupyter Notebook 两种结果探索方式
+- 内置 YASA、U-Sleep、DeepResNet、SleepTransformer 四个睡眠分期模型
+- 覆盖 16 个 NSRR 数据集的训练/验证/测试与多个开放数据集的域外测试
+- 全部分析在本地 CPU 运行，数据不离开本机
+- 支持用户自备 EDF 文件的分析与标注导出（SOMNOmedics/Compumedics）
 
 ## 适用场景
 
-- 我需要对睡眠脑电记录做自动睡眠分期
-- 我想在标准 NSRR 数据集上公平对比多个分期模型
-- 我有自己的 EDF 数据，想在不外传数据的前提下预测睡眠阶段
+- 在标准化 NSRR 数据集上对不同睡眠分期模型做基准评测与对比
+- 将自己的 PSG 记录（EDF）交给模型自动分期
+- 睡眠研究论文中需要可复现模型评估流程时使用
 
 ## 场景标签
 
-`数据分析` `模型评测` · 领域:效率与自动化
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: **SLEEPYLAND** is a Python-based web application developed for the automated FAIR sleep staging analysis of large sl
-> L80: > All the exposed sleep staging models run locally on your CPU (GPU support is not available). As a result, some mo
+> L90: > All the exposed sleep staging models run locally on your CPU (GPU support is not available). As a result, some mo
+> L98: |**YASA**|A lightweight, open-source package for sleep staging, offering rapid sleep analysis using EEG/EOG/EMG sig
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `38a7510eab73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8ee81c6c7982` · [字段定义](../../DATASET.md)*

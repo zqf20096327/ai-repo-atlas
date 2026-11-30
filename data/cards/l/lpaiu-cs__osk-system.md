@@ -1,10 +1,10 @@
 # lpaiu-cs/osk-system
 
-⭐ 75 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
-**为 LLM agent 提供本地 Markdown 溯源记忆库的 MCP 运行时**
+**面向 LLM agent 的本地 Markdown 记忆运行时与 Obsidian 仓库模板**
 
-Python 引擎通过 stdio 暴露 MCP 工具，将 agent 会话按宪法规则提炼为带出处引用的 Markdown 知识节点，存于本地 vault，检索用 BM25；节点记录 derived-from 溯源到具体对话轮次，按 Scope/Domain/Person 三个空间组织，保护区域的编辑以 approved snapshot 与 changeset 形式可审可回滚。捕获与周期回顾依赖 Claude Code、Codex、Kiro、Antigravity 的 hooks 适配器；当前为 developer public beta，macOS 日常使用未经充分验证，详细治理文档为韩文。
+以 Python 引擎通过 stdio 暴露 MCP 工具，将 agent 会话按规则沉淀为带来源引用的 Markdown 知识节点，检索用 BM25，仓库兼容 Obsidian 图谱浏览，同步用 Git。会话钩子适配 Claude Code、Codex、Kiro、Antigravity 四个宿主，在固定回合触发回顾与提炼。节点分 Scope/Domain/Person 三个空间，支持受保护区域与变更集审批。状态为开发者公开 beta，macOS 日常使用未验证，治理文档目前为韩文。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ Python 引擎通过 stdio 暴露 MCP 工具，将 agent 会话按宪法规则提
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- MCP over stdio 提供 agent 记忆读写工具，存储为本地 Markdown
-- 节点引用对话轮次（derived-from），证据变更沿引用传播触发 recheck
-- 保护区域编辑以 approved snapshot 与 changeset 记录，可批准或回滚
-- BM25 检索；Obsidian 图谱与 Git 同步为可选功能
+- 节点带 derived-from 引用，可从知识回溯到具体对话轮次
+- 同一主张更新既有节点而非复制， hub 随主题增长分裂分支
+- 受保护区域的编辑以 approved snapshot 与 changeset 形式可审可回退
+- 多设备记录按因果 DAG 而非时间戳判定
 
 ## 适用场景
 
-- 让编码 agent 在下个会话自动带上项目积累的决策记忆
-- 要求 agent 结论能溯源到原始对话证据的团队
-- 在 Obsidian 中浏览 agent 生成的知识图谱并人工维护
+- 让 coding agent 在会话间保留项目决策与来源依据
+- 在 Obsidian 中浏览和编辑 agent 沉淀的知识图谱
+- 对 agent 记忆做来源可追溯的审计与复核
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L142: A Python engine exposes MCP tools over stdio, stores knowledge in Markdown,
 > L145: support **Codex, Claude Code, Kiro and Antigravity**. See the
-> L9:  Model Context Protocol
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `953c7fb0c9d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `819660dbcaa9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # dekrezz/FreeDeepseekAPI
 
-⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dekrezz/FreeDeepseekAPI) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dekrezz/FreeDeepseekAPI) · 个人维护
 
-**把 DeepSeek 网页版账号封装成本地 OpenAI 兼容 API 的代理**
+**把免费 DeepSeek 网页账号转成本地 OpenAI 兼容 API 的代理工具**
 
-在本地运行的 API 代理服务器：用户用自己的 chat.deepseek.com 免费账号，通过 Chrome 登录保存会话（deepseek-auth.json），代理在 127.0.0.1:9655 提供 OpenAI 兼容接口（/v1/chat/completions），并带 Anthropic Messages 与 OpenAI Responses shim，可接入 Open WebUI、Cursor、Claude Code、Codex 等客户端。支持流式 SSE、DeepThink 推理内容、DeepSeek 原生 Web 搜索、工具调用与按 agent 会话复用。零 npm 依赖，需 Node.js 18+ 与 Chrome；README 自述为实验性代理，依赖 DeepSeek 私有 Web API，可能随其变更失效。提供 npm 脚本与 Rootless Podman 容器两种运行方式。
+在本地运行的代理服务：通过 Chrome 登录免费的 chat.deepseek.com 账号，将其转为本地 API 端点（127.0.0.1:9655/v1），OpenAI/Anthropic 兼容格式。提供 dashboard 网页界面、多账号管理、网页搜索开关与 thinking 模式两个模型变体；一键为 Claude Code、Codex、Cursor 等编码代理添加接入配置。依赖 Node.js 18+、Git 与 Chrome，无 npm 依赖。README 明确非官方项目，且账号存在被封禁风险，登录凭据存储于本地文件。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 /v1/chat/completions，另有 Anthropic Messages 与 OpenAI Responses shim
-- 复用登录后的 DeepSeek Web 会话，无需付费 API key
-- 按 agent/user 的会话复用、空回复重试与超长提示截断（默认 80,000 字符）
-- 零 npm 依赖（Node.js 18+），提供 Rootless Podman 容器方案
+- 免费 DeepSeek 网页账号转为本地 OpenAI 兼容 API
+- 一键为 Claude Code、Codex、Cursor 等编码代理添加配置
+- 多账号管理与单登录串行排队降低封禁风险
+- 提供 dashboard 界面与 doctor 诊断命令
 
 ## 适用场景
 
-- 把免费 DeepSeek 网页账号接到 Open WebUI、Cursor 等本地客户端当 API 用
-- 让 Claude Code、Codex 等编码 agent 通过一条命令切换到 DeepSeek 后端
-- 在 VPS 上无头部署该代理并通过 /readyz 与 doctor 做诊断
+- 在不购买 API key 的情况下让编码工具接入 DeepSeek
+- 给 Open WebUI 等本地应用添加 DeepSeek 模型
+- 管理多个 DeepSeek 账号轮流使用
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5:  Local OpenAI-compatible API proxy for DeepSeek Web Chat
-> L68: FreeDeepseekAPI runs a local API server in front of **DeepSeek Web Chat** (chat.deepseek.com). Point Open WebUI, Li
-> L70: The project uses your normal logged-in DeepSeek account. The local server accepts API requests, then continues that
+> L16: FreeDeepseekAPI runs on your computer and turns your free chat.deepseek.com account into a local API. Any app that 
+> L38: |Base URL|`http://127.0.0.1:9655/v1`|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `350c6256492d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8eb1619635d5` · [字段定义](../../DATASET.md)*

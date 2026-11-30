@@ -2,9 +2,9 @@
 
 ⭐ 184 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**给终端用的开源编码 agent：读写代码、跑命令、可接本地模型**
+**面向开发者的终端 AI 编码 agent，可读写代码并执行命令**
 
-Rust 编写的终端 AI agent，灵感来自 Claude Code 与 Codex CLI，在项目目录内读取文件、做编辑、运行命令并检查结果。支持订阅/API/本地模型多种接入方式，提供四档权限模式、审批提示、检查点回滚、子 agent、SKILL.md 技能、MCP 服务器与 headless 单次执行模式。单二进制、小内存占用，Linux/macOS 可用，支持 Docker/Kali 容器运行。
+用 Rust 编写的开源终端编码 agent，灵感来自 Claude Code 与 Codex CLI。它直接在项目目录中工作：读取文件、编辑代码、运行命令并检查结果，同时可用于安全研究、技术调查与日常自动化。通过 /login 接入订阅、API 或本地模型服务，支持四种权限模式（manual/edit/auto/master）、审批提示、检查点回滚、子 agent、技能、生命周期钩子与 MCP 服务器，也提供无界面单次回答模式供脚本和 CI 使用。安装方式为 shell 脚本、npm 或源码编译。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rust 编写的终端 AI agent，灵感来自 Claude Code 与 Codex CLI，在项�
 
 ## 能力要点
 
-- 四档权限模式与审批提示，可审查 diff 与命令后再执行
-- 支持 Ollama/LM Studio 本地模型及任意 OpenAI 兼容 provider 配置
-- 子 agent、SKILL.md 技能、hooks 与 MCP 服务器扩展
-- headless 模式输出 stdout/JSON 与退出码，可嵌入脚本与 CI
+- 单一 Rust 二进制，低内存占用，支持持久会话、内联图片与键盘操作
+- 支持订阅、API key 及 Ollama/LM Studio 本地模型，并可添加任意 OpenAI 兼容 provider
+- 四种权限模式与审批提示、检查点回滚、凭据占位符机制
+- 支持子 agent、可复用技能、生命周期钩子与 MCP 服务器扩展
 
 ## 适用场景
 
-- 让 agent 定位并修复失败的测试
-- 审查仓库中的安全漏洞并追溯到代码
-- 用脚本或 cron 对单条 prompt 做 headless 调用
-- 在 Kali 容器里做安全研究任务
+- 让 agent 定位测试失败原因、修复并运行相关测试
+- 审查代码仓库中的安全漏洞并给出修复建议
+- 追踪并解释项目中的认证与访问控制实现
+- 编写汇总日志并标记重复错误的自动化脚本
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: ### Give your terminal a coding agent.
 > L37: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L43: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
+> L189: - **Four permission modes.** `manual` asks before file changes and commands; `edit` allows file changes; `auto`, t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `864cb4a787fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `290d169a72d7` · [字段定义](../../DATASET.md)*
