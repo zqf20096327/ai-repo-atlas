@@ -41,6 +41,18 @@
 > L34: DIGM is an eviction layer for vLLM. It drops the least important cached tokens of a request, only when memory runs 
 > L40: DIGM runs inside a stock vLLM engine, with no kernel changes.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bhupalamjathin-svg/DIGM 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7187050cf1a5` · [字段定义](../../DATASET.md)*

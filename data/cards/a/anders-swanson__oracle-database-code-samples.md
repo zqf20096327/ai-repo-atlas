@@ -2,9 +2,9 @@
 
 ⭐ 43 · Java · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/anders-swanson/oracle-database-code-samples) · [官网](https://anders-swanson.github.io/oracle-database-code-samples/#/) · 个人维护
 
-**Oracle AI Database 官方风格代码示例集：Java 为主，覆盖向量检索等多数据库特性**
+**Oracle AI Database 的多语言示例代码集**
 
-面向 Oracle AI Database 使用者的代码示例仓库：每个模块对应一个独立示例，主体为 Java（JDBC/Spring Boot），另含 Python（python-oracledb）、Go（godror）、TypeScript/NodeJS 与 PL/SQL 示例。主题覆盖 AI Vector Search、混合检索、LangChain4j agent 记忆与 MCP agent、JSON Relational Duality Views、TxEventQ 事件流、Property Graph、Spatial、可观测性与 Testcontainers 测试等，并配套一个可浏览全部示例的静态站点。测试基于容器化的 Oracle AI Database Free 实例。
+面向 Oracle AI Database 开发者的示例代码仓库，主体为 Java 模块，另含 Python、Go、TypeScript/NodeJS 与 PL/SQL 样例。内容覆盖 AI Vector Search、混合检索、JSON Duality Views、TxEventQ 事件流、属性图、空间查询、JDBC 追踪与 Spring Boot 集成等场景，多个示例使用容器化的 Oracle AI Database Free 配合 Testcontainers 运行。测试通过浏览器站点或按目录浏览各模块 README 查找示例。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 30+ 个 Java 示例模块，聚焦融合数据库架构
-- 另提供 Python/Go/TypeScript/PL/SQL 语言示例
-- 包含 AI Vector Search、LangChain4j agent 记忆与 MCP agent 示例
-- 提供 Testcontainers 方式的 Oracle AI Database Free 本地测试示例
+- Java 为主的示例集，含 Python/Go/TypeScript/PL/SQL 样例
+- AI Vector Search 与 JDBC 混合检索（向量+关系过滤+JSON 元数据）参考实现
+- TxEventQ 事务事件队列：Kafka 迁移、JMS、多库传播等示例
+- Oracle AI Database Free + Testcontainers 的本地测试容器方案
 
 ## 适用场景
 
-- 学习用 JDBC/Spring Boot 接入 Oracle AI Database 的向量检索与混合查询
-- 参考将 Oracle AI Database 用作 agent 持久记忆或 MCP 数据库接口的写法
-- 搭建 Oracle AI Database Free 的容器化测试环境
+- 学习 Oracle AI Database 向量检索与语义搜索的 JDBC 写法
+- 参考将 Kafka 应用迁移到 TxEventQ 的做法
+- 搭建 Spring Boot 与 Oracle 数据库集成（JPA/UCP/可观测性）的样例工程
+- 本地用 Testcontainers 跑一次性数据库容器做测试
 
 ## 场景标签
 
-`向量数据库` `教程课程` · 领域:知识与检索
+`语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "anders-swanson/oracle-database-code-samples 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-28 43 → 2026-11-30 43（+0）
+2026-10-29 43 → 2026-12-01 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `1aed28d0d308` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `b8a04d20ccd9` · [字段定义](../../DATASET.md)*

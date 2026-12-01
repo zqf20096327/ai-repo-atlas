@@ -41,6 +41,18 @@ Go 编写的命令行工具，用自然语言提示生成搜索引擎 dork，在
 > L125: For AI prompt-based dork generation, Banshee can use `gemini-cli`.
 > L134: - You can use Banshee without every feature enabled.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vulnpire/Banshee-AI 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `863a66b571c1` · [字段定义](../../DATASET.md)*

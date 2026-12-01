@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "MigoXLab/awesome-data-quality 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "MigoXLab/awesome-data-quality 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 30 --> 33
-    line [32, 31]
+    line [32, 31, 31]
 ```
 
-2026-10-28 32 → 2026-11-30 31（-1）
+2026-10-29 32 → 2026-12-01 31（-1）
 
 
 ---

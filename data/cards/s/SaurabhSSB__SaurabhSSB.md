@@ -43,12 +43,12 @@ Saurabh Singh Bhandari 的 GitHub 个人档案 README，而非软件项目：介
 ```mermaid
 xychart-beta
     title "SaurabhSSB/SaurabhSSB 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-28 23 → 2026-11-30 23（+0）
+2026-10-29 23 → 2026-12-01 23（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L29: |**An agent CLI** *(optional)*|Needed only for the AI features; the editor works without one. Install at least one 
 > L36: cosprite runs these CLIs with your own sign-in; it never asks for or stores API keys.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gracelungu/cosprite 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-11-30 25 → 2026-12-01 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `05b62b3a3308` · [字段定义](../../DATASET.md)*

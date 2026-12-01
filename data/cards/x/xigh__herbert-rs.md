@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/xigh/herbert-rs) · [官网](https://philippe-anel.fr/en/blog/2026/03/15/herbert-comprendre-avant-optimiser/) · 个人维护
 
-**Rust 从零实现的本地 LLM 推理引擎，含 CPU/GPU 内核与 CLI/服务器**
+**本地 LLM 推理引擎：为交互使用优化解码速度**
 
-用 Rust 从零编写的本地大模型推理引擎，不依赖 GGML 或 llama.cpp：矩阵乘、注意力与量化例程均为直接实现。CPU 侧提供手写 AVX-512 汇编内核（BF16/INT8 VNNI/Q4），GPU 侧提供 Metal（macOS，92 个计算着色器）与 Vulkan（Linux，31 个 GLSL 着色器）后端。支持 Qwen3 系列文本/视觉语言/MoE 与 Mistral3 系列模型，量化格式为 BF16/INT8/Q4（可混合精度），KV 缓存支持 INT8 量化。以 herbert-cli（交互与单次推理）、herbert-server（Anthropic Messages 兼容 HTTP API）与 herbert-desktop（Tauri 2 + Vue 3 桌面应用）三种形态提供，通过 cargo 从源码构建。设计上以解码阶段的内存带宽为优化目标，长上下文解码吞吐相对较高，稠密模型 prefill 目前落后于 llama.cpp。
+用 Rust 从零实现的本地 LLM 推理引擎，矩阵乘、attention kernel 与量化例程均自行实现（无 GGML/llama.cpp 依赖），含手写 x86-64 汇编 AVX-512 内核、92 个 Metal compute shader 与 31 个 Vulkan GLSL shader。支持 Qwen3 系（dense/MoE/VL）、Mistral/Ministral 系模型的 BF16/INT8/Q4 量化与混合精度。提供 CLI、Anthropic Messages API 兼容 HTTP server 与 Tauri 桌面应用三种形态。README 顶部声明本仓库已停止维护，作者转向按后端拆分的新仓库重写。
 
 ## 筛选速览
 
@@ -15,44 +15,44 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CPU：手写 x86-64 汇编内核（BF16 AVX-512、INT8 VNNI、Q4 预交错），GPU：Metal 与 Vulkan 计算着色器
-- BF16/INT8/Q4 量化，支持同模型混合精度与 INT8 KV 缓存量化
-- 支持 Qwen3 文本/VL/MoE 与 Mistral3 系列模型，含多图视觉语言输入
-- 提供 CLI、Anthropic Messages 兼容 HTTP 服务器与 Tauri 桌面应用三种形态
+- 从零实现全部推理内核：手写 AVX-512 汇编与 Metal/Vulkan compute shader
+- BF16/INT8/Q4 量化与同模型混合精度，INT8 KV cache 降低解码带宽
+- 支持 dense/MoE/VL 三类架构与多图输入
+- 提供 CLI、Anthropic 兼容 HTTP API 与 Tauri 桌面应用
 
 ## 适用场景
 
-- 在本地 CPU 或 GPU 上运行 Qwen3/Mistral3 系列模型进行对话推理
-- 通过 Anthropic Messages 兼容 API 将本地模型接入现有客户端
-- 在长上下文场景下以 INT8 KV 缓存降低内存带宽开销
+- 在本机 CPU 或 GPU 上运行 Qwen3/Mistral 系开源模型对话
+- 通过 Anthropic Messages API 兼容接口接入本地推理服务
+- 长上下文交互场景下复现其基准测试方法学
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: A local LLM inference engine written from scratch in Rust, with hand-written SIMD kernels and GPU compute shaders. N
-> L123: ### `herbert-server` — HTTP API
-> L225: cargo build --release
+> L17: A local LLM inference engine written from scratch in Rust, with hand-written SIMD kernels and GPU compute shaders. 
+> L137: ### `herbert-server` — HTTP API
+> L152: ### `herbert-desktop` — Desktop App
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xigh/herbert-rs 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-01"]
     y-axis "stars" 42 --> 48
     line [44, 43, 45, 47, 47]
 ```
 
-2026-10-28 44 → 2026-11-30 47（+3）
+2026-10-29 44 → 2026-12-01 47（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d562a7ea2f95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `be1ebb1f3637` · [字段定义](../../DATASET.md)*

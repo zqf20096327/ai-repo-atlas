@@ -2,9 +2,9 @@
 
 ⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/Kallamo/Kallamo) · [官网](https://kallamo.com) · 组织维护
 
-**BYOK 桌面平台：构建 AI 人设、知识库与多步工作流**
+**本地优先的角色扮演与长篇写作桌面应用**
 
-基于 Electron/React/SQLite 的本地优先桌面应用：用户自带 API 密钥接入多家 LLM 提供商，创建自定义 AI 人设，为其挂接本地混合 RAG 知识库（multilingual-e5-small 嵌入 + FTS5 BM25），将多个角色链成顺序工作流，并自动归档向量化旧对话以保持记忆。内置长文写作台、实体世界索引与可移植的配置包导出。面向非编程用户（写作者、游戏主持人、项目经理等），提供 Windows/macOS/Linux 安装包，AGPL v3 许可。
+Kallamo 是一个本地优先的 Electron 桌面应用，面向角色扮演和长篇写作用户。核心机制是 Narrative State：每轮回复后自动记录场景、时间、人物关系与各角色的知识/信念，下轮回复基于该记录生成。包含角色扮演聊天、Writing Desk 章节编辑、Worldbuild 世界设定（.klwb 文件）与记忆/知识库四部分；嵌入、搜索和打标在本地离线运行，数据存于本机 SQLite，用户自带模型 key。提供三平台安装包，可从源码构建。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 多提供商 BYOK API 引擎（OpenAI/Anthropic/Google/Vertex/Bedrock/OpenRouter/Ollama/LM Studio），密钥本地加密存储
-- 本地混合 RAG：密集向量 + BM25 稀疏检索，支持 Agentic 检索规划模式
-- 多角色顺序工作流链，每步独立提示词、模型与知识库
-- 对话超阈值自动归档为可语义检索的记忆块
+- Narrative State 在每轮回复后记录场景、时间、库存与各角色知识信念
+- 本地嵌入与混合搜索（multilingual-e5-small），数据存于本机 SQLite
+- Writing Desk 只对选定段落给出建议，由作者接受或拒绝
+- 支持接入多家云模型服务或本地模型服务器
 
 ## 适用场景
 
-- 为写作、跑团、项目管理等场景构建带个人知识库的 AI 人设
-- 把多个 AI 角色串成研究→分析→起草→审阅的多步流程
-- 长文档写作时选段让 AI 改写并以 diff 方式审阅
+- 带有持续世界观与角色记忆的 AI 角色扮演
+- 在章节写作中按段落获取 AI 修改建议
+- 把人物、地点、派系等设定整理为可导出的世界文件
 
 ## 场景标签
 
-`工作流自动化` `RAG` `AI 写作` · 领域:效率与自动化
+`聊天机器人` `AI 写作` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: A **bring-your-own-key** desktop platform that puts you in full control of AI — build custom personas, feed them you
-> L80: Kallamo doesn't sell AI access — you connect your own API keys. Support for **OpenAI**, **Anthropic**, **Google AI*
+> L16: Kallamo is a local-first studio for roleplay and long-form writing. After every reply it writes down what happened,
+> L71: Connect OpenAI, Anthropic, Google AI, Vertex AI, AWS Bedrock, OpenRouter, Ollama, LM Studio or any compatible serve
+> L186: |**Runtime**|Electron 31|Desktop shell, native OS integration|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Kallamo/Kallamo 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 19 --> 48
     line [21, 27, 34, 21, 39, 40, 41, 43, 46, 46]
 ```
 
-2026-10-28 21 → 2026-11-30 46（+25）
+2026-10-29 21 → 2026-12-01 46（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `80e1026b3a0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5b3a18b0e144` · [字段定义](../../DATASET.md)*

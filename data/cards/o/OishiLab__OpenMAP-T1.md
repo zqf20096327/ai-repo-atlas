@@ -1,10 +1,10 @@
 # OishiLab/OpenMAP-T1
 
-⭐ 50 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护
+⭐ 50 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护 · 中文 README
 
-**全脑 T1 MRI 深度学习分割工具：分块 280 个解剖区域**
+**深度学习工具：对 3D T1 脑 MRI 做 280 区域全脑分割**
 
-面向神经影像研究者与临床影像分析人员的深度学习全脑分区工具：对 3D T1 加权脑 MRI 执行六阶段流程（预处理、裁剪、去颅骨、分区、半球分割、合并），基于 JHU-atlas 输出 280 个解剖结构标签，单个处理时间低于 90 秒。同一仓库包含 OpenMAP-T1（侧重白质）与 OpenMAP-T1c（侧重脑沟脑脊液）两个模型，需申请下载预训练模型；提供 uv/pip 源码安装、Docker 与 CPU/GPU 推理，论文发表于 Human Brain Mapping。
+基于卷积神经网络的全脑分区方法，按预处理、裁剪、颅骨剥离、分区、半球分割、合并六阶段处理 T1 加权 MRI，输出覆盖全脑 280 个解剖结构的 JHU-atlas 分区图，另含面向脑沟 CSF 的 OpenMAP-T1c 变体。面向神经科学与临床研究者，命令行运行，支持 CPU 与 GPU，提供 uv/pip/Docker 安装与 HuggingFace 在线应用、Colab 入口；预训练模型需另行申请下载，单例处理耗时在 50-90 秒量级。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六阶段 CNN 流程将 T1 MRI 分区为 280 个解剖结构
-- 同仓库含 OpenMAP-T1 与 OpenMAP-T1c 两种变体
-- 支持 CPU 与 GPU 推理，提供 uv/pip/Docker 三种安装路径
-- 输出 NIfTI 分区图与 CSV 区域体积（1mm 网格）
+- 六阶段 CNN 流水线将 T1 MRI 分区为 280 个解剖区域
+- 提供 OpenMAP-T1 与 OpenMAP-T1c 两个模型变体，可 --mode auto 自动识别
+- uv / pip / Docker 三种安装路径，支持 CPU 与 GPU 推理
+- 输出 NIfTI，可选 native/conform/both 体素网格与 .nii/.nii.gz 后缀
 
 ## 适用场景
 
-- 科研中批量做全脑分区并计算区域体积
-- 临床 T1 影像的快速脑组织分区
-- 替代耗时的多图谱标签融合流程做脑分区
+- 对科研或临床 T1 脑 MRI 批量做全脑 280 区域分区
+- 在无法运行多小时传统方法的临床图像上做快速分区
+- 通过 HuggingFace Space 或 Colab 在云端试跑分割
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L19: **OpenMAP-T1: A Rapid Deep-Learning Approach to Parcellate 280 Anatomical Regions to Cover the Whole Brain**
-> L26: **Abstract**: *This study introduces OpenMAP-T1, a deep learning-based method for rapid and accurate whole brain pa
-> L33: OpenMAP is a family of deep-learning models that parcellate the whole brain into 280 anatomical regions.
+> L21: **OpenMAP-T1: A Rapid Deep-Learning Approach to Parcellate 280 Anatomical Regions to Cover the Whole Brain**
+> L28: **Abstract**: *This study introduces OpenMAP-T1, a deep learning-based method for rapid and accurate whole brain pa
+> L167: Using OpenMAP-T1 is straightforward. You can use it in a terminal on Linux, macOS, or Windows. We provide CPU as w
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OishiLab/OpenMAP-T1 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 48 --> 51
     line [50, 49, 50, 50]
 ```
 
-2026-10-28 50 → 2026-11-30 50（+0）
+2026-10-29 50 → 2026-12-01 50（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3f61610d82bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `05a7bc07f470` · [字段定义](../../DATASET.md)*

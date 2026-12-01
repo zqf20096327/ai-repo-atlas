@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Sandesh13fr/TCalc) · [官网](https://tcalc.younix.xyz/) · 个人维护
 
-**本地工作区 token 计算与模型推荐工具，面向编码 agent**
+**为 coding agent 本地估算工作区 token 并推荐模型**
 
-扫描本地代码库，按文件/文件夹/语言估算 token，输出最省、均衡与高置信三档模型推荐（含上下文适配与成本估计），并生成预算内的 repo map、目标感知的 agent 规则文件与 MCP 配置。提供 VS Code 扩展（Marketplace/Open VSX/VSIX）、CLI、JetBrains 插件 MVP 与本地 stdio MCP 服务器（实验性）。全程本地运行，无遥测、无云端调用、不上传源码。模型目录保持厂商中立。
+TCalc 扫描本地代码工作区，按文件、目录与语言估算 token，在预算内生成 repo map、目标感知的 agent 规则与报告，并针对实际上下文与任务目标给出最便宜够用、均衡、高置信三类模型推荐。全部计算本地运行，无遥测与源码上传；提供 local-first 与 cloud-ok 两种隐私模式控制推荐范围。以 CLI、VS Code 扩展、JetBrains 插件 MVP 及 stdio MCP 服务器形式提供，模型目录保持 provider 中立。
 
 ## 筛选速览
 
@@ -16,43 +16,42 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 工作区 token 估算与三档模型推荐（上下文适配+成本估计）
-- 预算内 repo map 与目标感知的 AGENTS.md 规则生成
-- stdio MCP 服务器（实验性 MVP）与多种编码 agent 客户端集成
-- 本地优先：无遥测、无云调用、不上传源码
+- 一次扫描回答三个问题：上下文去向、哪个模型够用、agent 应先读什么
+- 支持 local-first 隐私模式，无合格本地模型时明确报告而非回退云端
+- 生成预算内 repo map、AGENTS.md/.cursorrules 等 agent 规则与 MCP 配置
+- stdio MCP 服务器为实验性 MVP，仅支持 stdio 传输
 
 ## 适用场景
 
-- 扫描代码库确认上下文被哪些文件占用
-- 为当前任务挑选够用的模型并估算成本
-- 为 Cursor/Claude Code 等编码 agent 生成上下文与规则配置
+- 接入 coding agent 前评估工作区 token 规模与上下文预算
+- 根据任务目标对比模型的上下文适配度与预估成本
+- 为 Cursor、Claude Code 等工具生成仓库级 agent 规则与 MCP 配置
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 生态
+ · 领域:开发者工具/LLM 辅助编程
 
 ## 证据(README 行号)
 
-> L1: TCalc measures local workspace tokens and turns them into model recommendations and agent-ready context
-> L35: |**03**|**What should the agent read?**|Budgeted repo maps, goal-aware agent rules, reports, and ready-to-use MCP c
-> L70: TCalc can expose the same scan, recommendation, repo-map, rules, and report capabilities over stdio MCP. It also ge
+> L37: The scanner, recommender, report generator, and integrations share the same local-first core. Model catalogs stay p
+> L106: TCalc can expose the same scan, recommendation, repo-map, rules, and report capabilities over stdio MCP. It also g
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Sandesh13fr/TCalc 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-29", "2026-11-30"]
+    title "Sandesh13fr/TCalc 星数(近 11 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 29 --> 47
-    line [30, 31, 34, 41, 30, 44, 45, 46, 45, 46]
+    line [30, 31, 34, 41, 30, 44, 45, 46, 45, 46, 46]
 ```
 
-2026-10-28 30 → 2026-11-30 46（+16）
+2026-10-29 30 → 2026-12-01 46（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `727c53f0217c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e479b8f12322` · [字段定义](../../DATASET.md)*

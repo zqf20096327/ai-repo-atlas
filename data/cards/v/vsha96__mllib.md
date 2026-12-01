@@ -39,6 +39,18 @@
 > L3: The collection of machine learning algorithms that allows developers to stay within the Haskell language.
 > L20: The models are divided by tasks or by structure (see src/Mllib). There are also support modules.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vsha96/mllib 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-11-30 27 → 2026-12-01 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c9029e9ffca6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/jaurakunal/isitsecure) · [官网](https://jaurakunal.github.io/isitsecure/) · 个人维护
 
-**面向非安全专家的 Web 应用安全扫描器：SAST+DAST+LLM 审查一条命令**
+**给非安全背景开发者的 Web 应用安全扫描器：一条命令跑 SAST+DAST+AI 审查**
 
-单命令运行的 Web 应用安全扫描工具：默认 42 个（deep 模式 45 个）规则型扫描器覆盖 SAST（18 个，含 Semgrep 污点分析、git 密钥、路由鉴权）与 DAST（16+8 个，含 XSS、注入、IDOR、JWT、SSRF 等），SAST 发现会自动生成针对性 DAST 验证。AI 部分为可选组件（需 [llm] extra 与 API key）：LLM 代码审查、误报裁决、分级与生成 unified diff 修复补丁；无 API key 时全部规则扫描器仍可用。支持 Anthropic 与 Google 两个 LLM 提供商，语言覆盖 TS/JS、Python、Java/Kotlin、Go。Python 3.11+ 与 git 为前置要求，不在 PyPI 发布，经安装脚本或 git clone 安装。
+面向发布 Web 应用的开发者与 vibe coders 的命令行安全扫描工具，单条命令运行 42 个规则扫描器（deep 深度 45 个），覆盖 SAST 静态分析、DAST 动态测试（19 个 DAST + 8 个特殊 DAST）与 18 个 SAST 扫描器。LLM 代码审查与 AI 修复生成为可选功能，需 API key；无 key 时全部规则扫描器可用。SAST 发现可自动生成针对性 DAST 测试，LSP 用于校验/压制误报。需 Python 3.11+ 与 git，通过安装脚本或 git clone 安装，未发布 PyPI。
 
 ## 筛选速览
 
@@ -20,39 +20,41 @@
 
 ## 能力要点
 
-- 默认 42 个规则型扫描器，无 API key 即可运行 SAST+DAST
-- SAST 发现自动生成针对性 DAST 测试并交叉引用验证可利用性
-- LLM 可选层：业务逻辑审查、误报裁决、triage 与 diff 修复生成
-- 支持登录态扫描（IDOR/BOLA/RLS/提权）与 --probe-writes 变异面测试
+- 42 个规则扫描器（deep 达 45 个），SAST+DAST 单命令运行
+- SAST 发现自动生成针对性 DAST 测试做交叉验证
+- AI 修复生成输出 unified diff 的 Markdown 修复计划
+- 五种扫描模式含带凭据的认证扫描（IDOR/BOLA/越权）
 
 ## 适用场景
 
-- 上线前用一条命令检查我的 Web 应用有没有常见漏洞
-- 不懂安全的开发者拿到分级报告与可粘贴到 Cursor/Claude Code 的修复计划
-- 对自家应用做登录墙后的越权（IDOR/BOLA）与注入测试
+- 上线前对 Web 应用做一条命令的安全检查
+- 扫描源码找出缺失鉴权的路由与泄露的密钥
+- 对已登录后的受保护接口做 IDOR/越权测试
+- 让 AI 生成修复补丁粘贴到编辑器应用
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: AI-powered security scanner for modern web apps. SAST + DAST + LLM code review in a single scan.
-> L98: isitsecure is free and open source. The only cost is LLM API tokens for the AI-powered features:
-> L104: |**Code-only + LLM review**|Yes|~$5–8|
+> L10: AI-powered security scanner for modern web apps. SAST + DAST + LLM code review in a single scan.
+> L28: isitsecure runs **42 rule-based scanners by default** — up to **45 with `--depth deep`** — (plus optional AI code r
+> L32: - **LLM Code Review** — uses AI to find business logic flaws that pattern matchers can't detect
+> L84: |`pip install -e ".[llm]"`|Adds LLM code review, triage, and AI fixes (requires an API key)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jaurakunal/isitsecure 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-12", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-12", "2026-12-01"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-10-28 43 → 2026-11-30 44（+1）
+2026-10-29 43 → 2026-12-01 44（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `66c8f25e9a67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `626251ff8f5e` · [字段定义](../../DATASET.md)*

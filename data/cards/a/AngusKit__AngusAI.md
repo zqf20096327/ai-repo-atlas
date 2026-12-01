@@ -46,12 +46,12 @@ AngusAI 是 AngusKit 的 Agent 开发产品，提供可视化拖拽构建器，�
 ```mermaid
 xychart-beta
     title "AngusKit/AngusAI 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-10-28 91 → 2026-11-30 91（+0）
+2026-10-29 91 → 2026-12-01 91（+0）
 
 
 ---

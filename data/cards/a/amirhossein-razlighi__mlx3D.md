@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/amirhossein-razlighi/mlx3D) · [官网](https://amirhossein-razlighi.github.io/mlx3D/) · 个人维护
 
-**面向 Apple Silicon 的可微 3D 视觉库：网格、NeRF、3D 高斯泼溅**
+**Apple Silicon 上的可微 3D 视觉库：NeRF 与 3DGS**
 
-基于 MLX 构建的 Python 3D 计算机视觉库，将 PyTorch3D 风格的工作流带到 Mac 上：批量网格/点云结构、相机模型、可微渲染、NeRF 与带自定义 Metal 内核的 3D Gaussian Splatting，原生运行于 Apple GPU。提供 mlx3d-capture 一条命令从照片或手机视频训练 splat（含 COLMAP-free SfM）、交互式浏览器查看器、快速前向光栅化路径及 OBJ/PLY 读写。通过 pip 安装，要求 Apple Silicon Mac 与 Python ≥ 3.10。
+基于 MLX 构建、运行于 Apple GPU 的 3D 计算机视觉库，将 PyTorch3D 式工作流带到 Mac 上：提供批量 Meshes/Pointclouds 数据结构、OpenCV/COLMAP 约定相机、可微渲染、NeRF 与采用自定义 Metal 内核的 3D Gaussian Splatting。附带 mlx3d-capture 命令把照片或手机视频经 SfM 与训练生成 splat，mlx3d-view 提供浏览器交互查看，并集成 Depth Anything 3 做前馈深度与位姿预测。要求 Apple Silicon Mac 与 Python ≥ 3.11。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 3DGS CUDA 光栅器的 Metal 移植（tile-based 前向/反向内核）
-- mlx3d-capture 从照片/视频到训练 splat 的一条命令流水线（内置 COLMAP-free SfM）
-- 批量 Meshes/Pointclouds、相机变换、chamfer/SSIM 等可微算子与损失
-- FastGaussianRenderer 前向快速光栅化路径与浏览器交互查看器
+- 3DGS 参考实现翻译为 Metal 内核，720p/100k Gaussians 前向约 30 FPS
+- mlx3d-capture 一条命令从照片/视频到可断点续训的 splat（含 COLMAP-free SfM）
+- Depth Anything 3 前馈输出逐视图深度、置信度、内参与位姿
+- 批量 Meshes/Pointclouds、可微光栅化、chamfer 距离等网格损失
 
 ## 适用场景
 
-- 在 Mac 上从照片或手机视频重建 3D 高斯 splat
-- 训练 NeRF / 3DGS 并交互查看与渲染导出
-- 做可微网格渲染、点云拟合等几何优化研究
+- 在 Mac 上训练和渲染 3D Gaussian Splatting 场景
+- 从照片或手机视频重建三维 splat
+- 做可微渲染与网格优化的研究实验
+- 对一组照片做前馈深度与相机位姿预测
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "amirhossein-razlighi/mlx3D 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "amirhossein-razlighi/mlx3D 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 42 --> 46
-    line [43, 45]
+    line [43, 45, 45]
 ```
 
-2026-10-28 43 → 2026-11-30 45（+2）
+2026-10-29 43 → 2026-12-01 45（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `24fba043a064` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9532e213e8c7` · [字段定义](../../DATASET.md)*

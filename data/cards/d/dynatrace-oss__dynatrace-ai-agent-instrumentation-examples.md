@@ -47,12 +47,12 @@ Dynatrace 开源示例仓库，演示如何用 OpenTelemetry 或 OneAgent 为 AI
 ```mermaid
 xychart-beta
     title "dynatrace-oss/dynatrace-ai-agent-instrumentation-examples 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-22", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-22", "2026-12-01"]
     y-axis "stars" 90 --> 93
     line [91, 92, 92]
 ```
 
-2026-10-28 91 → 2026-11-30 92（+1）
+2026-10-29 91 → 2026-12-01 92（+1）
 
 
 ---

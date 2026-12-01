@@ -41,6 +41,18 @@ OneClip 是在本地运行的 AI 视频剪辑工具：输入长视频或播客�
 > L5: - **Local first.** Transcription, cutting, captions and rendering all run on your machine. What leaves it: clip text
 > L22:   B --> C[Transcribe locally<br/>faster-whisper or ONNX Whisper]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "janmm97/oneclip 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `53caafeb033b` · [字段定义](../../DATASET.md)*

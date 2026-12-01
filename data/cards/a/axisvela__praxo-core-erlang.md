@@ -46,12 +46,12 @@ PRAXO-CORE 的 Erlang 实现，以 Hex 包发布的可嵌入 agent 框架（MIT 
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-erlang 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-29", "2026-12-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-11-30 4（+0）
+2026-11-29 4 → 2026-12-01 4（+0）
 
 
 ---

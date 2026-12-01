@@ -47,12 +47,12 @@ PRAXO-CORE 的 MATLAB 语言实现，以 MIT 许可发布于 MATLAB File Exchang
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-matlab 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-29", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-11-30 3（+0）
+2026-11-29 3 → 2026-12-01 3（+0）
 
 
 ---

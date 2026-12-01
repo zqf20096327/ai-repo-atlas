@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/qufei1993/ai-agent-guide) · [官网](https://qufei1993.github.io/ai-agent-guide/) · 个人维护 · 中文 README
 
-**面向工程师的 LLM/Agent/RAG 开源交互式双语教程**
+**面向开发者的 LLM/Agent/RAG 双语交互式工程教程**
 
-一个零构建、开源的交互式工程指南，覆盖 LLM、Agent 与 RAG 共 19 章，含英文与中文双语版本。每章将工程心智模型与浏览器实验配对，可调节参数、查看实时 payload、测试失败边界，并配有仓库内可运行的参考代码（TypeScript 示例，Node.js ≥22）。路线图分为概览、LLM 基础、Agent 核心机制、RAG 检索与溯源三个模块，部分章节标注为 Planned 未完成；明确排除 SFT/RL 后训练与复杂多 Agent 编排。站点通过 GitHub Pages 提供在线访问，本地可用 npm 脚本预览。
+零构建、中英双语的交互式工程指南站点，托管于 GitHub Pages，覆盖 LLM 控制、Agent 执行机制与 RAG 检索管线，共 19 章（10 章已双语文备）。每章配套浏览器内实验，可调参数、查看实时 payload、测试失败边界，并附带可运行的 TypeScript 参考示例（需 Node.js >= 22.0.0）。范围刻意排除 SFT/RL 后训练与复杂多智能体编排，模块 2 的 9 章尚处于 Planned 状态。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 19 章双语课程（10 章双语就绪），含 mermaid 学习路线图
-- 浏览器交互实验：调参、查看实时 payload、测试失败边界
-- 仓库内可运行的 TypeScript 参考示例（Node.js ≥22）
-- 零构建静态站点，无需安装即可本地预览
+- 浏览器内交互实验：上下文槽注意力衰减、BM25 vs 向量混合检索、6 层 Agent 任务流模拟器
+- 零构建静态站点，本地预览无需安装
+- 配套可运行 TypeScript 示例，模式适用于 Python/Go/Java 等任意技术栈
+- 19 章课程，10 章已提供中英双语版本
 
 ## 适用场景
 
-- 系统学习 LLM 应用工程的提示词、结构化输出与上下文工程
-- 按路线图掌握 Agent 工具调用、记忆与评估机制
-- 学习 RAG 检索、混合搜索、引用溯源与评估方法
-- 阅读失败边界实验来理解工程实践细节
+- 学习 LLM/Agent/RAG 的工程化机制与失败边界
+- 在浏览器中交互式调试上下文工程与检索策略
+- 参考仓库中的 TypeScript 示例搭建最小可用 Agent
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L8: An open-source, zero-build **interactive engineering guide** to LLMs, Agents, and RAG. Every chapter pairs concise e
-> L13: ## Learning Roadmap
-> L26: ## Curriculum (19 Chapters · 10 Bilingual Ready)
+> L17: ## ✨ Featured Interactive Labs
+> L38: ## Curriculum (19 Chapters · 10 Bilingual Ready)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "qufei1993/ai-agent-guide 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 25 --> 46
     line [26, 34, 43, 44, 45, 45]
 ```
 
-2026-11-23 26 → 2026-11-30 45（+19）
+2026-11-23 26 → 2026-12-01 45（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `edc7463f1191` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a8205f669e81` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MAZHARMIK/python-ai-agent-ollama) · [官网](https://www.youtube.com/watch?v=f0HBW-47wwU&list=PLGSKQmIKK2zQ) · 个人维护
 
-**从零实现的本地 Python AI agent：Ollama 对话+多步工具调用**
+**从零用 Python 写的本地 AI agent 教学项目，配合 Ollama 运行**
 
-不依赖框架、用纯 Python 从零实现的本地命令行 AI agent：通过 OpenAI 兼容 API 调用 Ollama 上的模型（如 qwen3:4b），无需付费 API key。功能包括对话记忆（每次调用回传全部历史）、系统提示、JSON Schema 描述的多步链式工具调用（MAX_STEPS=5 限制循环）、工具失败安全回传与调试跟踪。内置时间、天气（wttr.in）、用户城市三个演示工具，用户可在 tools.py 中按三步注册自己的工具。内存中的记忆退出即丢失，为 codestorywithMIK 视频系列的教学项目，声明仍在早期并将持续演进。
+配套 YouTube「Advanced AI」系列逐步构建的教学项目：通过 OpenAI 兼容 API 连接本地 Ollama 模型，不依赖框架、无需付费 key。实现对话记忆（每次调用发送完整历史）、聊天以 JSON 文件持久化并可恢复、系统提示词、流式输出、JSON schema 描述的多步工具调用（步数上限 MAX_STEPS=5），以及代理式 RAG：模型决定何时检索，由 Python 代码做向量匹配并返回带来源引用的答案。README 标注为进行中项目。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 无框架、无付费 key，经 OpenAI 兼容 API 调用 Ollama 本地模型
-- 对话记忆 + 系统提示 + JSON Schema 工具描述的多步链式调用（MAX_STEPS=5）
-- 内置 3 个演示工具，三步即可在 tools.py 注册自定义工具
-- DEBUG 开关输出逐步灰色的 agent 思考调试跟踪
+- 多步工具调用循环：模型只发起工具请求，代码执行后回传结果
+- Agentic RAG：本地知识库检索带来源引用的回答，向量存 JSON 文件
+- 聊天按回合持久化为 JSON，可跨会话恢复
+- 流式输出与 Ctrl+C 中断保留部分回复
 
 ## 适用场景
 
-- 学习 AI agent 的工具调用与对话循环的底层实现
-- 跟随视频系列逐步理解 tokens/embeddings/RAG 等 AI 基础
-- 在本地无 API key 环境下实验小型 agent 并扩展自己的工具
+- 跟视频教程一步步理解 agent、RAG 与工具调用原理
+- 在本地无付费 API key 的环境下运行一个带记忆与工具的对话代理
+- 参考其 RAG 实现接入自己的 .txt 文档知识库
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L11: |YouTube **AI Fundamentals**|Tokens, embeddings, vector databases and RAG. Watch this first if the basics are new t
+> L12: |YouTube **Advanced AI**|This project, built step by step|
 > L16: A **local AI agent built from scratch in Python**. It talks to a model running on Ollama through the OpenAI-compati
-> L18: It remembers the conversation, follows a system prompt, and can use tools **in several steps**. For example, it fir
-> L39: |🔧|**Tool calling**|Tools are described with JSON schema and run by our own code|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MAZHARMIK/python-ai-agent-ollama 星数(近 14 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-30"]
+    title "MAZHARMIK/python-ai-agent-ollama 星数(近 13 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-12-01"]
     y-axis "stars" 27 --> 51
-    line [32, 34, 36, 37, 29, 40, 41, 42, 43, 45, 46, 47, 49, 49]
+    line [34, 36, 37, 29, 40, 41, 42, 43, 45, 46, 47, 49, 49]
 ```
 
-2026-10-28 32 → 2026-11-30 49（+17）
+2026-10-29 34 → 2026-12-01 49（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `3ff4a7777649` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `ea57ba231713` · [字段定义](../../DATASET.md)*

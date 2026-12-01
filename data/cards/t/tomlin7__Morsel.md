@@ -40,6 +40,18 @@ Morsel（前称 Biscuit）是一个以 monorepo 形式组织的代码编辑器�
 > L30: |`tauri/`|Primary desktop code editor|Tauri 2 (Rust) + React 19 + Monaco|
 > L41: |**Windows**|`.exe` / `.msi`|64-bit standalone installer and MSI package|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tomlin7/Morsel 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 264 --> 266
+    line [265, 265]
+```
+
+2026-11-30 265 → 2026-12-01 265（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d798bf6dafd6` · [字段定义](../../DATASET.md)*

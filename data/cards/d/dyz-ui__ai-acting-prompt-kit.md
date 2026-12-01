@@ -41,6 +41,18 @@
 > L18: 2. **把结构编译成提示词**（`build`）—— 一份可直接粘贴给小云雀 / Seedance 2.5 的文本
 > L133: |视频生成|云端（小云雀 / Seedance 2.5）|2 GB 显存连权重都放不下|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dyz-ui/ai-acting-prompt-kit 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `5b1b973eb8a6` · [字段定义](../../DATASET.md)*

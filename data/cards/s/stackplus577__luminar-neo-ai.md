@@ -46,13 +46,13 @@ Windows 平台的非破坏性照片编辑器参考页，围绕目录加图层栈
 
 ```mermaid
 xychart-beta
-    title "stackplus577/luminar-neo-ai 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "stackplus577/luminar-neo-ai 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 0 --> 79
-    line [6, 73]
+    line [6, 73, 73]
 ```
 
-2026-11-29 6 → 2026-11-30 73（+67）
+2026-11-29 6 → 2026-12-01 73（+67）
 
 
 ---

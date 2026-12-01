@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nirvanasangsara-AI/phosphor-hud 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    title "nirvanasangsara-AI/phosphor-hud 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 11 --> 19
-    line [12, 17, 18]
+    line [12, 17, 18, 18]
 ```
 
-2026-11-28 12 → 2026-11-30 18（+6）
+2026-11-28 12 → 2026-12-01 18（+6）
 
 
 ---

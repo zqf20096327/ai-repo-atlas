@@ -45,13 +45,13 @@ city96/ComfyUI-GGUF 的 fork，为 ComfyUI 提供 GGUF 加载节点：在 torch 
 
 ```mermaid
 xychart-beta
-    title "Zrn59/ComfyUI-GGUF-Next 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    title "Zrn59/ComfyUI-GGUF-Next 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 4 --> 11
-    line [5, 7, 8, 10]
+    line [5, 7, 8, 10, 10]
 ```
 
-2026-11-26 5 → 2026-11-30 10（+5）
+2026-11-26 5 → 2026-12-01 10（+5）
 
 
 ---

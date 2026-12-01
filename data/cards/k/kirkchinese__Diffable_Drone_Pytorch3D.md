@@ -41,6 +41,18 @@
 > L35: **DiffDrone-PyTorch3D** 训练一个神经网络，让无人机仅凭前视深度相机在障碍物密集的环境中自主飞行。整个仿真器——3D 渲染、气动力学、碰撞检测——都是可微分的，策略网络直接通过梯度下降从任务目标中学习。
 > L39: **与 DiffPhysDrone 的关系。** 核心算法——GDecay 梯度衰减、Verlet 积分动力学、端到端训练循环——源自 DiffPhysDrone (Zhang et al., 2025)。本项目使用纯 PyTor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kirkchinese/Diffable_Drone_Pytorch3D 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a6a2bebdce99` · [字段定义](../../DATASET.md)*

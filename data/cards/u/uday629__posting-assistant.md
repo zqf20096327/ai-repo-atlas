@@ -42,6 +42,18 @@
 > L50:  It is built with Electron. The AI parts run on a model that you choose, and by default that is a local model on yo
 > L67:  Posting through Buffer Posts through the Buffer website in the app's own browser, not the API. One upload can go t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uday629/posting-assistant 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9544ffec4b3a` · [字段定义](../../DATASET.md)*

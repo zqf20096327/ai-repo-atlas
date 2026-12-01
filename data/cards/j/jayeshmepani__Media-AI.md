@@ -2,9 +2,9 @@
 
 ⭐ 42 · CC0-1.0 · 推送 2026-10-31 · [GitHub](https://github.com/jayeshmepani/Media-AI) · 个人维护
 
-**AI 媒体生成工具策展清单：198+ 条图像/视频/音频/3D 平台条目**
+**AI 媒体生成工具目录：198+ 条目追踪图像/视频/音频/3D 平台状态**
 
-覆盖图像、视频、音频、语音、3D、增强与多模态平台的 AI 生成工具编目清单，共 198+ 条条目与引用。编者声明对快照内容按第一方来源（官方发布说明、模型页、变更日志）做过核验，标注 GA/Preview/Announced/Legacy/Unverified 状态标签，并移除或降级缺乏第一方支持的声明。条目按图像生成与编辑等类别组织，含商业平台与开权重模型（Stable Diffusion、FLUX.2、Ideogram 4.0），面向需要选型参考的创作与开发读者。
+面向开发者与创作者的生成式 AI 媒体工具清单，覆盖图像、视频、音频、语音、3D 与多模态平台共 198+ 条目。按领域分节编目各平台的当前模型版本、GA/Preview/Deprecated/Shut down 等生命周期状态标签，并基于一手来源持续核验产品停服、API 退役与迁移目标，提供开发者迁移清单。README 明确说明长尾工具的定价与可用性未全部独立复核。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 198+ 条目录条目覆盖图像/视频/音频/3D/多模态生成平台
-- GA/Preview/Announced/Legacy/Unverified 五级状态标签体系
-- 按第一方来源核验，移除无佐证的排名、'最佳'声明与固定定价
+- 198+ 条目覆盖图像/视频/音频/语音/3D/多模态平台
+- GA/Preview/Deprecated/Shut down 等状态标签体系
+- 基于一手来源核验停服与 API 退役信息
+- 提供面向开发者的迁移清单
 
 ## 适用场景
 
-- 为图像/视频/音频创作项目筛选生成工具
-- 查找开权重、可本地部署的生成模型（Stable Diffusion、FLUX.2 等）
-- 跟踪各平台当前模型版本与弃用状态
+- 为项目选型图像或视频生成 API 前查证当前可用版本
+- 确认某工具或 API 是否已停服并寻找迁移目标
+- 了解生成式 AI 媒体工具生态的整体格局
 
 ## 场景标签
 
-`精选清单` `图像生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `精选清单` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L1: # 🎨 Ultimate AI Media Generation Tools Master List (2025-2026)
 > L5: **Coverage:** 198+ catalogue entries/references across image, video, audio, voice, 3D, enhancement, and multimodal p
-> L9: > **Status labels:** **GA** = generally available; **Preview/Beta** = subject to change; **Announced** = not necessa
-> L62: ## 🖼️ IMAGE GENERATION & EDITING
+> L7: > **October 2026 scope:** Preserves the comprehensive June inventory, while re-verifying critical shutdowns, next-ge
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jayeshmepani/Media-AI 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-28 42 → 2026-11-30 42（+0）
+2026-10-29 42 → 2026-12-01 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `2a854689f4fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `940e72a4a0f1` · [字段定义](../../DATASET.md)*

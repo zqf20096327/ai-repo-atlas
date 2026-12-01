@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/cgoliver/rnaglib) · [官网](https://rnaglib.org) · 组织维护
 
-**面向 RNA 2.5D/3D 结构的深度学习工具包与注释数据库**
+**面向研究者的 RNA 结构深度学习 Python 工具包**
 
-Python 包 rnaglib 用于研究 RNA 2.5D 与 3D 结构：提供带注释的 RNA 结构数据集（含二级结构、3D 坐标、Leontis-Westhof 碱基对分类、蛋白/小分子结合等标注，源自 x3dna-dssr），支持按 PDB ID 获取、从 Zenodo 下载全库、用 fr3d-python fork 注释自有结构。面向七个生物学任务的 ML 基准，基于 Task/Representation/模型三要素训练评估，并提供 2.5D 图可视化与图编辑距离比较。安装步骤见 INSTALL.md。限制：fr3d 注释暂不支持非标准残基。
+用于研究 RNA 2.5D 和 3D 结构的 Python 包，功能覆盖数据自动加载、分析、可视化、ML 模型构建与基准测试。托管带二级结构、碱基对几何分类、蛋白/小分子结合等注释的 RNA 图数据，提供七个生物学相关任务的现成基准数据集，用户可通过 Task/Representation/Model 三组件训练和评估自定义模型，数据集可从 Zenodo 下载或由命令行工具获取。README 注明非标准残基的注释暂不支持。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Python 包 rnaglib 用于研究 RNA 2.5D 与 3D 结构：提供带注释的 RNA 
 
 ## 能力要点
 
-- 7 个生物学任务的 RNA 3D 结构 ML 基准数据集与任务创建工具
-- 全库注释结构可经命令行从 Zenodo 下载（最新版含 8441 条 RNA）
-- Leontis-Westhof 相互作用提取，3D 结构转 2.5D 图（fr3d-python fork）
-- 2.5D 图可视化与图编辑距离比较
+- 提供七个生物学任务的现成 ML 基准数据集
+- Task/Representation/Model 三组件构成训练评估流程，内置 PyG 基础模型
+- 按 PDB ID 获取带 networkx 图属性的 RNA 注释数据
+- 提供 2.5D 图可视化与图编辑距离比较功能
 
 ## 适用场景
 
-- 在 RNA 结构数据上训练与基准评测深度学习模型
-- 按 PDB ID 获取带多层注释的 RNA 结构图数据
-- 将自有 3D 结构转换为 2.5D 图并提取碱基对几何分类
+- 在 RNA 3D 结构任务上训练和基准测试 ML 模型
+- 按 PDB ID 获取带注释的 RNA 结构图进行分析
+- 将自有 PDB 结构转换为 2.5D 图做注释与比较
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ Python 包 rnaglib 用于研究 RNA 2.5D 与 3D 结构：提供带注释的 RNA 
 ```mermaid
 xychart-beta
     title "cgoliver/rnaglib 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-10-28 46 → 2026-11-30 47（+1）
+2026-10-29 46 → 2026-12-01 47（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `dbc0558f7372` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `f6f9840ac1c4` · [字段定义](../../DATASET.md)*

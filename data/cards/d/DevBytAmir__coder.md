@@ -46,12 +46,12 @@ Rust 编写的 CLI，在 rootless podman 容器内启动 AI 编码 agent（aider
 ```mermaid
 xychart-beta
     title "DevBytAmir/coder 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-30"]
+    x-axis ["2026-11-27", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-30 3（+0）
+2026-11-27 3 → 2026-12-01 3（+0）
 
 
 ---

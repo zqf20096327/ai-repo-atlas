@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "steverhysjenks/HA-multilayered-LLM-Voice-Assistant-intent-local-cloud- 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 18 --> 21
     line [20, 19, 20, 20]
 ```
 
-2026-10-28 20 → 2026-11-30 20（+0）
+2026-10-29 20 → 2026-12-01 20（+0）
 
 
 ---

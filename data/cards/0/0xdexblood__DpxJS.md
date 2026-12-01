@@ -45,13 +45,13 @@ DPXJS 是 Firefox 扩展（Manifest V3），收集页面加载的所有脚本，
 
 ```mermaid
 xychart-beta
-    title "0xdexblood/DpxJS 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-30"]
+    title "0xdexblood/DpxJS 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-01"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-11-25 4 → 2026-11-30 5（+1）
+2026-11-25 4 → 2026-12-01 5（+1）
 
 
 ---

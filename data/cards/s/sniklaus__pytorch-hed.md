@@ -38,6 +38,18 @@
 > L2: This is a personal reimplementation of Holistically-Nested Edge Detection [1] using PyTorch. Should you be making us
 > L14: python run.py --model bsds500 --in ./images/sample.png --out ./out.png
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sniklaus/pytorch-hed 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 523 --> 525
+    line [524, 524]
+```
+
+2026-11-30 524 → 2026-12-01 524（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `42ff78a93f15` · [字段定义](../../DATASET.md)*

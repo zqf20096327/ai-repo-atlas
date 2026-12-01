@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "allswebtech/trouteai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-30"]
+    title "allswebtech/trouteai 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 28 --> 37
-    line [36, 29]
+    line [36, 29, 29]
 ```
 
-2026-11-26 36 → 2026-11-30 29（-7）
+2026-11-26 36 → 2026-12-01 29（-7）
 
 
 ---

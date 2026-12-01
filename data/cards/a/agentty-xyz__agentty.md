@@ -1,10 +1,10 @@
 # agentty-xyz/agentty
 
-⭐ 46 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 个人维护
 
-**终端中的 Agentic 开发环境：统一驱动多款 CLI 编码 agent**
+**终端里的智能体开发环境：统一编排多个 CLI 编码智能体**
 
-以 Rust 与 Ratatui 构建的终端 TUI 应用，为 AI 辅助软件开发提供统一工作流：在一个界面中运行并监控 Codex、Claude、Antigravity、Gemini 会话，展示工具调用状态、命令预览与失败输出；通过各 provider 官方非交互 CLI 或 app-server 接口（如 claude -p、codex app-server）调用，自身不实现 OAuth 流程。含 /plan 计划-实施双 agent 工作流、实验性 Harness 会话（可接 Muse/Kimi/Qwen）与 OTLP 会话追踪。处于 0.y.z 活跃开发阶段，默认开启 PostHog 遥测。
+用 Rust 与 Ratatui 构建的终端 ADE（Agentic Development Environment），将智能体会话、代码评审与迭代整合到一个终端工作流中。支持 Codex、Claude、Antigravity 三种官方 CLI 智能体，提供执行图（可检查/修改/批准的节点流程）、ag-harness 内置智能体循环、macOS Seatbelt/Linux Bubblewrap 沙箱、OTLP 会话追踪与 PostHog 遥测（可关闭），并有远程控制预览功能。当前 0.y.z 版本可能引入破坏性变更。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 单界面运行并监控 Codex/Claude/Antigravity/Gemini 四种 CLI agent 会话
-- /plan 工作流：只读 Planner 提案 + Implementer 执行的两阶段对话
-- 通过 provider 官方非交互接口调用，不实现 OAuth、不读取 OAuth token
-- OTLP 端点的会话追踪（步骤耗时、工具身份、退出码），凭据标记自动脱敏
+- 支持 Codex/Claude/Antigravity 官方 CLI 智能体的统一编排
+- 执行图提案机制：节点运行前可检查、修改、批准
+- 内置 ag-harness 智能体循环，沙箱命令执行（Seatbelt/Bubblewrap）
+- OTLP 会话追踪与手机/浏览器远程控制会话（预览）
 
 ## 适用场景
 
-- 在终端统一管理多个 AI 编码 agent 的会话与工具调用状态
-- 以计划-实施两阶段方式驱动 agent 完成代码任务
-- 对 agent 会话步骤做可观测性追踪
+- 在终端中同时管理多个 AI 编码智能体会话
+- 用执行图审阅并批准智能体的每步操作
+- 通过手机或浏览器远程跟进仓库中的智能体任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: Agentty is an **ADE (Agentic Development Environment) for structured, controllable
-> L83: Agentty currently supports Codex, Claude, Antigravity, and Gemini. Install and
-> L140: Agentty uses each provider's official non-interactive CLI or app-server surface
+> L14: AI-assisted software development**. Built with Rust and Ratatui,
+> L95: Agentty currently supports Codex, Claude, and Antigravity. Install and authenticate at
+> L171: - **Harness**: `/model` lists `ag-harness`, Agentty's built-in agent loop, with local
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agentty-xyz/agentty 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 39 --> 47
     line [41, 40, 41, 42, 44, 45, 46, 46]
 ```
 
-2026-10-28 41 → 2026-11-30 46（+5）
+2026-10-29 41 → 2026-12-01 46（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `bf33e9bda0f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7e98d6b20740` · [字段定义](../../DATASET.md)*

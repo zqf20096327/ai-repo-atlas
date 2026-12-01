@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "isakskogstad/Riksdag-Regering-MCP 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    title "isakskogstad/Riksdag-Regering-MCP 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-10", "2026-11-30", "2026-12-01"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 31]
+    line [31, 32, 31, 31]
 ```
 
-2026-10-28 31 → 2026-11-30 31（+0）
+2026-10-29 31 → 2026-12-01 31（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shahrukhalid/stark-ai 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-11-30"]
+    title "Shahrukhalid/stark-ai 星数(近 3 点)"
+    x-axis ["2026-11-12", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-12 3 → 2026-11-30 4（+1）
+2026-11-12 3 → 2026-12-01 4（+1）
 
 
 ---

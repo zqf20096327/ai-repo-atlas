@@ -2,9 +2,9 @@
 
 ⭐ 51 · 推送 2026-11-15 · [GitHub](https://github.com/omarabid/cli-llm-coding) · [官网](https://codeinput.com) · 个人维护
 
-**CLI 编码 agent 工具策展清单：收录类 Claude Code 的终端工具**
+**面向开发者的类 Claude Code CLI 编码工具清单**
 
-维护一份 CLI agentic 编码工具的对比清单：收录 Claude Code、Gemini CLI、Goose、Aider、Codex-CLI 等 14 个终端优先/纯终端的编码 agent 工具，按表格列出项目链接、模型后端（如 Anthropic、OpenAI、Ollama、Open-AI-compat）、许可证与实现语言。部分条目标注 archived 状态。面向寻找 Claude Code 替代方案的开发者，纯清单形式，无可安装本体。
+以表格形式收录终端 CLI 编码工具（类 Claude Code 形态）的清单仓库，仅收录 Terminal-only 或终端优先的工具。每条记录项目链接、支持的模型后端、许可证与实现语言，共列出约 16 个项目，包括 maki、Claude Code、Gemini CLI、Goose CLI、Aider、Codex-CLI 等，其中一条标注为 archived 状态。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录 14 个终端优先/纯终端的 CLI 编码 agent 工具
-- 表格对比模型后端、许可证与实现语言
-- 筛选标准限定为类 Claude Code 的 CLI 工具
-- 标注已归档条目（如 opencode-ai/opencode）
+- 表格化收录 CLI 编码工具的链接、模型后端、许可证与语言
+- 限定 Terminal-only 或终端优先的工具
+- 标注项目的 archived 状态
 
 ## 适用场景
 
-- 寻找 Claude Code 的 CLI 替代工具
-- 对比各编码 agent 支持的模型后端与许可证
-- 了解 CLI 编码 agent 生态的工具分布
+- 挑选适合终端工作流的 AI 编码 CLI 工具
+- 按许可证或实现语言筛选候选工具
+- 了解各工具支持的模型后端
 
 ## 场景标签
 
@@ -45,13 +44,13 @@
 ```mermaid
 xychart-beta
     title "omarabid/cli-llm-coding 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 49 --> 52
     line [50, 51, 51]
 ```
 
-2026-10-28 50 → 2026-11-30 51（+1）
+2026-10-29 50 → 2026-12-01 51（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ed312e70d4e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `b5f0b192c8ff` · [字段定义](../../DATASET.md)*

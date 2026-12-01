@@ -1,10 +1,10 @@
 # user1303836/kumi
 
-⭐ 43 · Rust · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/user1303836/kumi) · 个人维护 · 中文 README
+⭐ 43 · Rust · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/user1303836/kumi) · 个人维护
 
-**在 DAW 内协作的通用 AI agent：自然语言改工程**
+**在 DAW 中用自然语言帮你改工程的通用 AI agent**
 
-面向 Ableton Live、REAPER、Renoise 三款 DAW 的终端聊天式 AI agent：读取工程、修改混音与编曲、本地分析音频、学习用户音色与习惯；每步变更记录在历史中并可撤销，大改动前自动备份已保存版本。可粘贴 YouTube 教程链接生成音色、匹配参考曲目、构建 Max for Live 设备、对采样库做相似度映射与调色板管理。需要代码时自行编写并运行（Live 用 Python，REAPER/Renoise 用 Lua）。模型可选 ChatGPT 账号登录、API key（Anthropic/OpenAI/Gemini/OpenRouter 等 20 余家）或本地 Ollama/LM Studio/llama.cpp/vLLM，本地路径需能跑约 57k 上下文的工具调用模型。Rust 运行时，macOS/Windows 提供脚本安装。
+Kumi 是运行于终端的通用 AI agent，接入 Ableton Live 12、REAPER 7、Renoise 3.5 三个 DAW：读取工程、修改参数、监听音频结果，并把每步变更记入历史，多数附带撤销。用户以自然语言对话驱动，任务包括修混音、对齐参考曲目、音频转 MIDI、生成 VST3 预设、编写 Max for Live 设备、整理采样库与批量杂务（路由/冻结/导出）。模型可选 ChatGPT 账号、20 余家 API 或本地运行时，音频分析在本地执行。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一支持 Ableton Live 12 / REAPER 7 / Renoise 3.5 三款 DAW
-- 变更历史与撤销机制，大改动前备份已保存版本
-- 音频本地分析，模型只接收测量数据
-- 采样/歌曲相似度映射与调色板选取
-- 支持本地模型（Ollama/LM Studio/OpenAI 兼容服务器）
+- 支持 Ableton Live 12、REAPER 7、Renoise 3.5，三个 DAW 能力一致
+- 每次变更列入历史并附撤销，大改动前备份 Live Set
+- 模型可选账号登录、20+ API 供应商或本地 Ollama/LM Studio/llama.cpp/vLLM
+- 音频分析与音色库索引在本地运行
 
 ## 适用场景
 
-- 用对话让 AI 修混音、找出频率冲突并迭代验证
-- 粘贴教程视频链接复刻音色或构建 Max for Live 设备
-- 整理采样库：相似度分组、调色板管理与调用
-- 处理改名、路由、侧链、冻结、导出等杂务
+- 粘贴 YouTube 教程链接，让 Kumi 在新轨上复现其中的音色搭建
+- 用一句话检查并修复低音浑浊等混音问题
+- 把参考曲目交给 Kumi 对比打分并迭代打磨自己的版本
+- 重命名、配色、路由、冻结、导出等工程杂务自动化
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:音乐制作/桌面工具
 
 ## 证据(README 行号)
 
-> L13: **Kumi is a general-purpose AI agent that works alongside you in your DAW.** Kumi currently supports Ableton Live, 
-> L42: - **Build a sound from a tutorial.** Paste a YouTube link: Kumi watches it and builds what it shows on a new track.
+> L14: **Kumi is a general-purpose AI agent that works alongside you in your DAW.** Kumi currently supports Ableton Live, 
+> L79: Kumi is free and open source (MIT). You choose the model:
+> L83: - **Local:** Ollama, LM Studio or any OpenAI-compatible server such as llama.cpp or vLLM, on hardware that can run 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "user1303836/kumi 星数(近 13 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 19 --> 45
-    line [22, 23, 24, 21, 25, 27, 30, 34, 35, 38, 39, 41, 43]
+    line [23, 24, 21, 25, 27, 30, 34, 35, 38, 39, 41, 43, 43]
 ```
 
-2026-10-28 22 → 2026-11-30 43（+21）
+2026-10-29 23 → 2026-12-01 43（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `8ed0c8f3bd42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9c0040a7eabe` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Asctrl 是面向 AI agent 的 computer-use 框架，由 Windows 驱动（读取 
 > L17: - **Works with any agent.** Claude Code, any other MCP client, a hosted agent over Streamable HTTP (access keys or 
 > L37: |Controller|`src/console/`|Exposes the five tools over MCP stdio, JSON lines, or Streamable HTTP with access keys a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yalosaws/Asctrl 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `328eb6e2da42` · [字段定义](../../DATASET.md)*

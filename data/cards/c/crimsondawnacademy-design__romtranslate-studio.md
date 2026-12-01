@@ -1,10 +1,10 @@
 # crimsondawnacademy-design/romtranslate-studio
 
-⭐ 46 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/crimsondawnacademy-design/romtranslate-studio) · [官网](https://romtranslate-studio.pages.dev) · 个人维护
+⭐ 46 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/crimsondawnacademy-design/romtranslate-studio) · [官网](https://romtranslate-studio.pages.dev) · 个人维护 · 中文 README
 
-**本地 AI 翻译复古游戏 ROM 并导出 IPS/BPS 补丁的桌面工具**
+**本地运行的复古游戏 AI 翻译工具：提取、翻译、回写并导出补丁**
 
-面向 ROM 民间翻译者的桌面应用（Tauri 2 / Rust）：自动检测平台、提取文本、调用用户选择的 AI（Ollama 本地、ChatGPT 订阅 via Codex CLI、Claude API 或任意 OpenAI 兼容端点）批量翻译，逐行校验占位符/控制码/字符集/长度，不合规行自动重发 AI，随后回写副本并导出 IPS/BPS 补丁。覆盖 GBA、NDS、NES、SNES、PS1/PS2、PSP 等约 20 个平台，均标注实验性；ROM 不离开本机。自述为 alpha 软件，仅一款商业 GBA 游戏跑通全流程，日文回写仍是瓶颈。
+桌面应用，读取用户持有的 ROM 文件后按流水线工作：检测平台（支持 GBA、NDS、NES、SNES、PS1、PS2、PSP、GameCube 等格式）、提取文本、按行长度约束调用所选 AI 翻译、逐行校验占位符/控制码/字符表/长度并将不合格行自动重问、原位回写副本、导出 IPS/BPS 补丁。游戏文件不离开本机，非本地 AI 需用户明确授权。README 声明为 alpha 软件，仅一款商业 GBA 游戏经过完整流程验证，带重音字形与文本区域仍需手动设置。提供 macOS/Windows/Linux 安装包、浏览器 Demo、Rust CLI 与源码构建。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 11 种格式平台检测 + 文本提取、翻译、校验、回写、IPS/BPS 补丁导出全流程
-- 逐行校验占位符/控制码/可用字符/长度，不合规格自动重发 AI
-- 本地优先：ROM 不上传，支持 Ollama 等本地或 OpenAI 兼容端点
-- AI 编码助手辅助生成无法自动读取的游戏文本档案（perfil.toml）
+- 六步流水线：检测→提取→翻译→逐行校验（不合格自动重问）→回写→导出 IPS/BPS 补丁
+- 支持 Ollama 本地模型、Codex CLI、Anthropic API 及任意 OpenAI 兼容端点
+- 支持 20 余种平台格式的提取与原位回写，含 LZ77 压缩文本处理（GBA）
+- 相对搜索推断自定义字符表、X-ray 可视化不可读区域、全流程 CLI 可用
 
 ## 适用场景
 
-- 给 GBA/NDS/SFC 等复古游戏做民间翻译并分享补丁
-- 用本地 LLM 翻译 ROM 且不让游戏文件离开电脑
-- 对工具无法自动解析的游戏用 AI 助手找字表和指针
+- 为自有的老游戏 ROM 生成可分享的翻译补丁
+- 用本地 Ollama 模型离线翻译，文件不出本机
+- romhacker 用相对搜索和 X-ray 分析自定义字库与文本区
+- 借助 AI 编码助手编写游戏 profile 处理自动提取失败的游戏
 
 ## 场景标签
 
- · 领域:游戏本地化/翻译工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L24: 3. **Translates** with the AI you choose, several batches at a time, telling the model how much room each line has.
 > L68: |**Ollama**|free, runs locally|Nothing leaves your computer. Small models struggle to keep lines short.|
+> L133: - **Local first.** The game file stays on your computer.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "crimsondawnacademy-design/romtranslate-studio 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-30"]
+    title "crimsondawnacademy-design/romtranslate-studio 星数(近 9 点)"
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 12 --> 49
-    line [17, 18, 15, 41, 43, 44, 45, 46]
+    line [17, 18, 15, 41, 43, 44, 45, 46, 46]
 ```
 
-2026-10-28 17 → 2026-11-30 46（+29）
+2026-10-29 17 → 2026-12-01 46（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `91a403c29d2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `ee16aea60170` · [字段定义](../../DATASET.md)*

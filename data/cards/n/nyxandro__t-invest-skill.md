@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/nyxandro/t-invest-skill) · 个人维护
 
-**让 AI 代理通过 T-Invest API 操作俄券商经纪账户的技能包与 CLI**
+**让 AI 代理经 T-Invest API 查询与操作券商账户的技能**
 
-面向 Claude Code 等能读取 SKILL.md 并执行 shell 命令的 AI 代理的技能包：内嵌单文件 CLI，通过 T-Invest API 提供经纪账户的组合持仓、XIRR 收益率、市场行情、技术指标、筛选器与下单功能。设三档令牌模式（sandbox/readonly/full），真实交易需环境标志加逐笔 --confirm 确认，readonly 模式在代码层面禁止变更，含流动性守卫、幂等键与审计日志。声明不构成投资咨询，无法出金转账。安装支持插件市场、curl 一键脚本或手动解压。
+面向 Claude Code、Codex、OpenCode、Cursor 等支持 Agent Skills 的代理的分发格式技能（.skill 包）。用户以自然语言提问，代理调用内置 CLI 经 T-Invest API 读取真实账户数据并执行交易，覆盖持仓与 XIRR 收益、行情与技术指标、债券/股票筛选、资讯以及限价单与止损单。默认 readonly 模式，实盘交易需环境变量开关与逐笔确认，含流动性检查、幂等键与交易日志。需 Node.js 20+，单文件 CLI，token 配置于 ~/.config/tinvest/.env。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单文件 CLI，唯一外部依赖 Node.js ≥ 20，无需 npm 包
-- 三档令牌模式 + 交易门控：full 模式需环境标志与逐笔确认
-- YTM、久期、XIRR 由 CLI 自行计算，T-Invest API 不提供现成值
-- 所有变更写入审计日志 trades.log
+- 支持 sandbox/readonly/full 三种令牌模式，默认 readonly
+- 实盘每笔交易需确认并含流动性检查、幂等键与交易日志
+- CLI 本地计算 XIRR、债券 YTM 与久期
+- 支持 Claude Code 插件、npx skills、install.sh 与 .skill 包四种安装方式
 
 ## 适用场景
 
-- 用自然语言查询自己的投资组合持仓与真实收益率
-- 让代理在沙盒账户中执行和测试交易策略
-- 筛选债券与股票并查看分析师预测数据
+- 用自然语言查询持仓、收益与分红日历
+- 按 YTM 与期限筛选债券
+- 经代理提交买卖订单并逐笔确认
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L46: Нужно: **Node.js ≥ 20** (единственная внешняя зависимость — весь код вшит в один
-> L16: реальным данным счёта, а не по памяти. Вручную запускать CLI не нужно.
+> L15: Скилл для Claude Code, Codex, OpenCode, Cursor и других агентов, которые понимают Agent Skills и
+> L17: отвечает по реальным данным счёта через T-Invest API, а
+> L46: |Claude Code, Codex, OpenCode, Cursor и другие|`npx skills add nyxandro/t-invest-skill`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nyxandro/t-invest-skill 星数(近 9 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-26", "2026-12-01"]
     y-axis "stars" 45 --> 51
     line [46, 47, 48, 46, 47, 48, 49, 50, 50]
 ```
 
-2026-10-28 46 → 2026-11-30 50（+4）
+2026-10-29 46 → 2026-12-01 50（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `af7bcf175358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8036c3f9e722` · [字段定义](../../DATASET.md)*

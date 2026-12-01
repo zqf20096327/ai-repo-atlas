@@ -2,9 +2,9 @@
 
 ⭐ 83 · Jupyter Notebook · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/BAMresearch/automatic-sem-image-segmentation) · 组织维护
 
-**电镜颗粒图像自动语义分割工作流（CycleGAN+UNet）**
+**训练神经网络自动分割电子显微镜图像的科研工作流**
 
-随 Scientific Reports 论文发布的电镜（SEM/TSEM/TEM）图像分割工作流：通过模拟掩码训练 CycleGAN 生成合成电镜图像，再用 MultiRes UNet 训练分割网络，并含基于手动标注类别训练的分类网络；仓库同时提供论文所用数据集（亦存于 Zenodo）、训练好的模型、示例脚本及可在推理模式调用这些模型的 ImageJ 插件（beta）。1.2.0 版迁移至 Keras v3，可用 tensorflow 或 pytorch 后端运行。用户按 Releases 下载脚本、pip 安装依赖、运行 StartProcess.py 完成训练；需匹配 python/CUDA/cuDNN 版本，GPU 训练、CPU 推理为默认配置。
+伴随 2020 年 Scientific Reports 论文发布的完整工作流：先用 WGAN 与 CycleGAN 基于模拟掩码生成训练图像，再训练 UNet 对 SEM/TSEM 图像做语义分割与分类；仓库同时提供已训练模型、人工标注数据集（Zenodo 托管）、ImageJ 插件（beta）以及度量计算脚本。用户将图像放入 Input_Images、轮廓掩码放入 Input_Masks 后运行 StartProcess.py 完成训练与推理，支持按粒子类型分子目录分别训练。Keras v3 后端可在 tensorflow 与 pytorch 间切换；多 GPU 训练不受支持。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- CycleGAN 模拟图像 + MultiRes UNet 分割的完整训练工作流
-- 提供论文所用数据集与已训练模型，数据另存 Zenodo
-- ImageJ 插件可在推理模式直接调用训练好的网络
-- 1.2.0 基于 Keras v3，支持 tensorflow/pytorch 双后端
+- 提供论文所用已训练的分割与分类神经网络模型
+- WGAN+CycleGAN 生成合成图像对，UNet 完成语义分割
+- 支持 tensorflow/pytorch 双后端（Keras v3）与多粒子类型分目录训练
+- 附带 ImageJ 插件（beta）可直接推理
 
 ## 适用场景
 
-- 对团聚非球形颗粒的电镜图像做自动分割与分类
-- 用自己的电镜图像与轮廓标注训练定制分割网络
-- 在 ImageJ 中直接使用预训练模型进行推理
+- 对颗粒团聚体 SEM 图像批量做自动分割与粒径统计
+- 为特定材料/成像条件的粒子训练专属分割网络
+- 在 ImageJ 中直接调用已训练模型处理显微图像
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`科研工具` `目标检测` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L4: B. Ruehle, J. F. Krumrey, V.-D. Hodoroaba, Scientific Reports, _Workflow towards Automated Segmentation of Agglomera
 > L14: 	- **Trained Neural Network Models:** Contains the fully trained neural networks for SEM image segmentation trained
+> L18:  * **ImageJ Plugin:** Contains an ImageJ Plugin (beta version) that allows to use the fully trained neural networks
+> L29:  *Several particle types (version 1.3.0 and later):* If your images show particle types that look very different (e
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BAMresearch/automatic-sem-image-segmentation 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-10-28 82 → 2026-11-30 83（+1）
+2026-10-29 82 → 2026-12-01 83（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a560c5a00c3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e8e7da77db69` · [字段定义](../../DATASET.md)*

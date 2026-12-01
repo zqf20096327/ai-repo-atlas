@@ -43,12 +43,12 @@ OpenACI 是实验性的 Agent Computer Interface：接收自然语言指令后�
 ```mermaid
 xychart-beta
     title "simular-ai/OpenACI 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-10-28 100 → 2026-11-30 100（+0）
+2026-10-29 100 → 2026-12-01 100（+0）
 
 
 ---

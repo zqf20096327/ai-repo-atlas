@@ -42,6 +42,18 @@ Chrome/Edge MV3 扩展形式的新标签页与侧边栏工作台，基于 pi Age
 > L29: - **不只是搜索，而是把专业网站变成 AI 生产力能力**：直接让 AI 驱动 **Photopea** 脚本修图、**iLoveIMG** 去背景 / 人脸打码 / 图像放大、**QuickChart** 画 2x 高清统计图
 > L44: - **主流模型任选**：开箱支持 DeepSeek、Kimi、智谱、Claude、OpenAI 以及任意自定义 OpenAI 兼容端点（含本地模型 / 中转服务）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tokeny-ai/TokenyTab 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6d2f28ed8bb7` · [字段定义](../../DATASET.md)*

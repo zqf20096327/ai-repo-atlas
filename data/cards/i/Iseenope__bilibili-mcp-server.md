@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Iseenope/bilibili-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-15", "2026-11-30"]
+    title "Iseenope/bilibili-mcp-server 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-15", "2026-11-30", "2026-12-01"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 12]
+    line [12, 11, 12, 12]
 ```
 
-2026-11-08 12 → 2026-11-30 12（+0）
+2026-11-08 12 → 2026-12-01 12（+0）
 
 
 ---

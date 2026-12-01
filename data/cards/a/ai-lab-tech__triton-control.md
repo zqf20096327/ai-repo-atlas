@@ -46,12 +46,12 @@ Triton Control 是面向 NVIDIA Triton Inference Server 的开源控制面 Web U
 ```mermaid
 xychart-beta
     title "ai-lab-tech/triton-control 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-28 10 → 2026-11-30 10（+0）
+2026-10-29 10 → 2026-12-01 10（+0）
 
 
 ---

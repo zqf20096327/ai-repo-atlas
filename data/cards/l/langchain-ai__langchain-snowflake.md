@@ -44,13 +44,13 @@ langchain-ai 维护的官方集成包，提供 langchain-snowflake 一个 Python
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-snowflake 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "langchain-ai/langchain-snowflake 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 44 --> 47
-    line [46, 45, 46, 45, 45]
+    line [45, 46, 45, 45]
 ```
 
-2026-10-28 46 → 2026-11-30 45（-1）
+2026-10-29 45 → 2026-12-01 45（+0）
 
 
 ---

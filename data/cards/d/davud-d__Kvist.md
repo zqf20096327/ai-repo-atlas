@@ -46,13 +46,13 @@ Kvist 是运行于终端并集成 VS Code、JetBrains、Zed 等编辑器的编�
 
 ```mermaid
 xychart-beta
-    title "davud-d/Kvist 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-30", "2026-11-30"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "davud-d/Kvist 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-10-30", "2026-12-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-10-26 4 → 2026-11-30 6（+2）
+2026-10-27 5 → 2026-12-01 6（+1）
 
 
 ---

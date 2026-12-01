@@ -2,57 +2,56 @@
 
 ⭐ 45 · Jai · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abhiramasonny/jaithon) · 个人维护
 
-**Java/Python 风格的垃圾回收语言，字节码 VM + JIT，附 Metal GPU 科学计算库**
+**带字节码 VM 与 JIT 的垃圾回收语言，含 Metal GPU 数值模块**
 
-用 C 实现的动态执行、垃圾回收语言，架构借鉴 Java，语法受 Python/Rust 影响，含字节码 VM 与 JIT。标准库外附多个 GPU 包：OpenCV 风格计算机视觉（jaicv）、pandas 风格数据帧（jaiframe）、numpy 风格张量（jainum）、scipy 风格科学计算（jaisci），以及 Metal 常驻张量、autograd 与 Keras 风格 Sequential 训练库（jaitensor）。从源码构建需 C11 编译器与 make；macOS 上 Metal/Cocoa 框架启用 GUI 与 GPU 模块。README 声明约 80% 代码由 Claude Code 等 agentic 工具辅助生成。
+Jaithon 是一门动态执行、带垃圾回收的编程语言，采用字节码 VM，架构参考 Java，语法融合 Rust 与 Python 的元素。语言本体除核心原语外均用 Jaithon 自身编写，支持类型检查、类、trait、enum、match、闭包、defer、模块系统等，并提供 REPL 与 VS Code 扩展。附带 Metal GPU 模块（std.gpu）、@trace JIT 编译装饰器，以及 numpy/pandas/OpenCV 的 Metal GPU 移植和 PyTorch 风格训练库。构建需 C11 编译器与 make；macOS 上 Metal/Cocoa 框架启用 GUI 与 GPU 模块，其余功能可不依赖它们运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 字节码 VM + JIT 解释器，C11 实现，make 构建
-- Metal GPU 移植的 numpy/pandas/OpenCV/scipy 风格库
-- jaitensor：Metal 张量、autograd、Keras 风格 Sequential 训练库
-- 七百余条 jaicv 用例与真实 OpenCV 录制结果回放校验
+- 字节码 VM + JIT（@trace 装饰器 8 次调用后编译热点函数）
+- Tensor 类型支持形状级编译期类型检查
+- Metal GPU 模块 std.gpu，每个操作均有 CPU 回退路径
+- 提供 REPL、VS Code 扩展与编号式编译错误诊断
 
 ## 适用场景
 
-- 在 Apple Silicon GPU 上运行 OpenCV/pandas/numpy 风格的科学计算
-- 用 Keras 风格 API 在 Metal 上训练 MNIST 等分类模型
-- 学习字节码 VM、JIT 与垃圾回收的语言实现
+- 在 Apple Silicon 上用 Metal GPU 运行数值计算与张量运算
+- 作为可扩展的语言项目学习解释器/编译器实现
+- 用 PyTorch 风格库进行模型训练
 
 ## 场景标签
 
- · 领域:编程语言/科学计算
+ · 领域:编程语言/编译器
 
 ## 证据(README 行号)
 
-> L11: Jaithon is a dynamically executed and garbage collected language with a
-> L110: `jaitensor` is GPU-first training: Metal-resident tensors, autograd, and a
-> L146: source --> lexer --> parser --> resolver --> type checker --> codegen --> VM
+> L9: Jaithon is a dynamically executed and garbage collected language with a
+> L36: present. On macOS the Metal and Cocoa frameworks enable the GUI and GPU
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "abhiramasonny/jaithon 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-30"]
+    x-axis ["2026-11-26", "2026-12-01"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-26 45 → 2026-11-30 45（+0）
+2026-11-26 45 → 2026-12-01 45（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `81fe99519503` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `66417680ed57` · [字段定义](../../DATASET.md)*

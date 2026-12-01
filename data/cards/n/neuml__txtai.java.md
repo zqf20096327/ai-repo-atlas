@@ -1,10 +1,10 @@
 # neuml/txtai.java
 
-⭐ 42 · Java · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.java) · 个人维护
+⭐ 42 · Java · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.java) · 组织维护
 
-**txtai 的 Java 客户端：通过 API 接入语义搜索与 LLM 编排**
+**txtai 语义搜索/LLM 工作流框架的 Java 客户端绑定**
 
-txtai.java 是 txtai 框架的 Java 绑定，通过连接 txtai API 实例，使 Java 程序调用 txtai 提供的语义搜索、LLM 编排与语言模型工作流能力。安装方式为 JitPack（Gradle 依赖）或从源码用 Gradle 构建 JAR。仓库附带示例目录，覆盖功能概览、抽取式问答、零样本分类标签、流水线与工作流四类示例，用 Gradle 命令运行。
+为 txtai 提供的 Java 绑定库。txtai 是覆盖语义搜索、LLM 编排与语言模型工作流的框架，本仓库通过 JitPack 以 Gradle 依赖方式集成到 Java 项目，也支持从 GitHub 源码手动构建 JAR。客户端需连接到运行中的 txtai API 实例，examples 目录提供抽取式问答、零样本文本标注、管道与工作流等示例，可用 gradlew 任务运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ txtai.java 是 txtai 框架的 Java 绑定，通过连接 txtai API 实例，使
 
 ## 能力要点
 
-- 提供 txtai API 的 Java 绑定
-- JitPack 集成（Gradle 依赖）
-- 示例目录含抽取式问答、零样本分类、流水线等四类示例
-- 支持从源码用 Gradle 构建 JAR
+- 通过 JitPack 以 Gradle 依赖集成到 Java 项目
+- 支持 git clone + gradlew 源码构建 JAR
+- 提供抽取式问答、零样本分类标注、管道/工作流示例
+- 连接 txtai API 实例进行调用
 
 ## 适用场景
 
 - 在 Java 项目中调用 txtai 的语义搜索能力
-- 用 Java 构建抽取式问答或零样本分类功能
-- 通过 API 实例在 Java 侧运行语言模型流水线
+- 用 Java 运行 txtai 的抽取式问答示例
+- 在 Java 中使用零样本分类做文本标注
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ txtai.java 是 txtai 框架的 Java 绑定，通过连接 txtai API 实例，使
 
 > L16: txtai is an all-in-one AI framework for semantic search, LLM orchestration and language model workflows.
 > L18: This repository contains Java bindings for the txtai API.
+> L50: txtai.java connects to a txtai api instance. See this link for details on how to start a new api instance.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "neuml/txtai.java 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-28 42 → 2026-11-30 42（+0）
+2026-10-29 42 → 2026-12-01 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `197a3b1e08aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `94492ccd60ec` · [字段定义](../../DATASET.md)*

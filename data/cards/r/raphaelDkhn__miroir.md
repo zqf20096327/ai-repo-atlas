@@ -2,9 +2,9 @@
 
 ⭐ 43 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/raphaelDkhn/miroir) · [官网](miroir.mintlify.site) · 个人维护
 
-**把真实产品打包成 Agent 强化学习环境的工具**
+**把产品 Docker 镜像封装成 agent RL 环境的工具**
 
-通过在产品的 Docker 镜像中添加 manifest 与任务，将真实应用封装为可用于训练和评估 agent 的环境。Miroir 负责数据播种、回合间状态重置、通过 OpenEnv 和 MCP 将 API 暴露为工具，并对 agent 的实际变更（数据库行、邮件、HTTP 请求）进行评分。以 Docker 镜像运行环境服务，提供 Python 客户端（miroir 包）操作回合。附 Acme CRM 示例与 Gitea 示例（144 个任务）。
+Miroir 将产品的 Docker 镜像转换为 Harbor RL 环境：通过 bake 在构建时向镜像植入种子数据，每个 Harbor trial 启动产品容器与 agent 容器，agent 通过产品自身 API 操作；结束后 collect 记录变化的数据库行、发出的邮件与 HTTP 调用，grade 在独立 verifier 中按任务的 SQL 检查与允许变更范围打分，范围外变更计为 harm。提供 check 验证 grader、draft 生成初始评分规范，附 Gitea 封装示例（120 个任务）与 Claude Code 插件。需 Docker（buildx）与 uv。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 将产品 Docker 镜像封装为 RL 环境（manifest + 任务）
-- 通过 OpenEnv 与 MCP 将 API 暴露为 agent 工具
-- 对数据库行、邮件、HTTP 请求等实际变更进行评分
-- 提供 Miroir skill 供编码类 agent 构建环境与训练
+- 从产品镜像生成带种子数据的 Harbor RL 环境
+- grader 读取 API 之下的真实变更（数据库行、邮件、HTTP 调用）
+- 范围外变更计为 harm，与 reward 并列报告
+- 提供 Claude Code 插件供编码 agent 使用
 
 ## 适用场景
 
-- 把我维护的产品封装成环境来训练和评估 agent
-- 在 Harbor 中用 Claude Code、Codex 等 agent 跑环境任务
-- 用评分机制对 agent 的真实操作结果做回归验证
+- 把自有产品封装成 agent RL 训练与评估环境
+- 验证 grader 能否区分参考解与错误解（probe 检测）
+- 对 agent 在产品上的操作范围做边界检查
 
 ## 场景标签
 
-`强化学习` `模型评测` · 领域:评测与运维
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **Turn a product into an agentic RL environment.**
-> L5: Miroir packages real applications into environments for training and evaluating agents.
+> L3: **Turn a product into an agentic RL environment**
+> L10: Harbor already runs agents, sandboxes and jobs. Miroir adds the two pieces it lacks: a product
+> L43: 4. `miroir grade` scores that record in Harbor's separate verifier, using the SQL checks and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "raphaelDkhn/miroir 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-30"]
+    title "raphaelDkhn/miroir 星数(近 6 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-01"]
     y-axis "stars" 36 --> 44
-    line [37, 40, 41, 42, 43]
+    line [37, 40, 41, 42, 43, 43]
 ```
 
-2026-11-16 37 → 2026-11-30 43（+6）
+2026-11-16 37 → 2026-12-01 43（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `a242075adb4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `b8e56da84b08` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L99: - **AI 引擎**：调用 DeepSeek Harness CLI（headless 模式）完成题目求解、主观题撰写、文档生成；使用私有 DSH_HOME 隔离，并关闭会话日志上传与遥测。
 > L49: - **客观题（单选/多选/判断/填空）**：联网检索后自动填写并提交；大批量（如 252 题）自动分批求解。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3462974075-jpg/chaoxing-homework-assistant 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-11-30 17 → 2026-12-01 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a1baa18749e1` · [字段定义](../../DATASET.md)*

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "pyxelr/recommendations-for-engineers 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "pyxelr/recommendations-for-engineers 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 162 --> 165
-    line [163, 164]
+    line [163, 164, 164]
 ```
 
-2026-10-28 163 → 2026-11-30 164（+1）
+2026-10-29 163 → 2026-12-01 164（+1）
 
 
 ---

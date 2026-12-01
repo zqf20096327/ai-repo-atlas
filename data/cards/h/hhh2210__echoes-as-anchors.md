@@ -2,15 +2,15 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/hhh2210/echoes-as-anchors) · [官网](https://hhh2210.github.io/projects/echoes-as-anchors/) · 个人维护
 
-**ICLR 2026 论文代码：研究 LLM 推理中 Echo of Prompt 的作用机制**
+**ICLR 2026 论文代码：研究推理模型复述问题的机制**
 
-论文 'Echoes as Anchors' 的官方代码仓库，研究大型推理模型在思维链中复述用户问题（Echo of Prompt, EOP）的行为。提供三个组件的实现：Echo-Distilled SFT（ED-SFT）数据准备脚本、免训练的 Echoic Prompting（EP）推理策略，以及用 MLP 探针、概率与注意力分析测量 EOP 与推理表现的关系。概率与注意力分析仅基于 DeepSeek-R1-Distill-Llama-8B 在 GSM8K 的 1,319 条轨迹。提供打包评测器（pip 安装，支持 HF 与 vLLM 后端）、conda 环境配置与三个复现工作流。
+论文《Echoes as Anchors》的源码仓库，研究大型推理模型在链式思考中重复/改述用户问题的 Echo of Prompt 行为。提供三个组件：echo-distilled 监督微调（ED-SFT）数据准备脚本、免训练的推理时 echoic prompting 两阶段生成策略、以及 MLP probe 与注意力/概率分析工具。面向 LLM 推理研究方向的研究者，基于 GSM8K、MATH、AIME24 等基准复现论文结果。分析部分仅覆盖单一模型（DeepSeek-R1-Distill-Llama-8B）与单一基准，探测器存在约 9% 的判定误差。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- ED-SFT 数据准备：用教师模型生成含 EOP 的 CoT 蒸馏数据
-- Echoic Prompting：两阶段生成的免训练推理策略
-- MLP 探针检测推理过程中的复述模式（测试准确率 0.912）
-- echoes-lm-eval 命令行评测器，支持 Transformers 与 vLLM 后端，写出 run_manifest.json
+- ED-SFT 数据准备：借助教师模型生成以复述开头的 CoT 蒸馏数据
+- Echoic Prompting：免训练的推理时干预，将问题重新注入思考轨迹
+- MLP probe 检测思考过程中的重复模式（测试准确率 0.912）
+- Echo Likelihood Gap 计算与注意力模式分析工具链
 
 ## 适用场景
 
-- 复现论文中 ED-SFT、MLP 探针与 EP 评测的实验结果
-- 研究生成含 Echo of Prompt 的微调数据
-- 用概率与注意力工具分析推理轨迹中的复述行为
+- 复现论文中关于问题复述行为的因果干预实验
+- 在自有推理模型上探测 echo 行为与推理正确性的关联
+- 为 SFT 训练准备带 echo-then-reason 开头的推理数据
 
 ## 场景标签
 
-`模型评测` `微调` · 领域:评测与运维
+`微调` `模型评测` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: This repository contains the source code for the ICLR 2026 paper **"Echoes as Anchors: Probabilistic Costs and Atten
 > L24: The repository provides code for three linked components: **echo-distilled supervised fine-tuning (ED-SFT)**, **ech
-> L43: The codebase includes implementations for:
+> L51: The codebase includes implementations for:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hhh2210/echoes-as-anchors 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-10-28 45 → 2026-11-30 44（-1）
+2026-10-29 45 → 2026-12-01 44（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8164f0c6055e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8e34887db15f` · [字段定义](../../DATASET.md)*

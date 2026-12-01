@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "karamage/cc-harness-studio 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "karamage/cc-harness-studio 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 12
-    line [3, 11]
+    line [3, 11, 11]
 ```
 
-2026-11-29 3 → 2026-11-30 11（+8）
+2026-11-29 3 → 2026-12-01 11（+8）
 
 
 ---

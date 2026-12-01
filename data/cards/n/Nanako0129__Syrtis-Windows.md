@@ -2,9 +2,9 @@
 
 ⭐ 46 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · 个人维护 · 中文 README
 
-**Windows 托盘监控器：追踪 AI 编程 agent 的 token 用量、费用与配额**
+**给 AI 编码助手用户监控 token 用量、费用与订阅额度的托盘工具**
 
-TokenBar 的 Windows 移植版：Rust 解析核心（tokscale-core）加 WinUI 3 外壳。读取 Claude、Codex、GitHub Copilot、Grok、Kiro、Antigravity 等 agent CLI 已登录的本地凭据，展示用量、费用与订阅配额，含八个面板（总览/配额/模型/月/日/时/统计/Agent）、七种托盘图标显示模式、D3D11 渲染的 3D 贡献图与应用内更新。安装提供 x64/ARM64 安装包与 Scoop 渠道。已知限制：尚缺 macOS 版的部分功能（Discord Rich Presence、简体中文、多账号 Claude 等）。
+TokenBar 的 Windows 移植版，采用相同的 Rust 解析核心（tokscale-core，Git 子模块）加 WinUI 3 原生外壳。托盘常驻，读取七个 agent CLI 已写入本地的登录凭据来展示配额，不做代理请求；凭据只发送到对应厂商端点。提供八种视图（总览/额度/模型/月/日/小时/统计/Agents）、七种托盘图标显示模式、D3D11 渲染的 3D 贡献图、Velopack 驱动的应用内更新，界面支持繁体中文与英文。安装走四个发布渠道（x64/arm64 的 Full/Lite，Lite 版安装时获取 .NET 10），另支持 Scoop；也给出从源码构建的完整流程（Rust 1.96.1 + .NET SDK 10.0.301）。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ TokenBar 的 Windows 移植版：Rust 解析核心（tokscale-core）加 WinUI 3
 
 ## 能力要点
 
-- 读取 7 种 agent CLI 的本地登录凭据追踪配额
-- 八面板托盘监控（配额热图、逐客户端历史、Agent 限额视图）
-- Rust 核心 + WinUI 3 外壳，x64/ARM64 安装包与 Scoop 分发
-- D3D11 实时 3D 贡献图与 Velopack 应用内更新
+- 读取七个 agent CLI 的本地凭据展示配额，含 WSL 内 Claude Code 转录目录扫描支持
+- 托盘图标七种显示模式（今日/累计 token、费用、token/分钟、剩余额度）
+- 额度视图含热力图、按客户端窗口归属与用量归因子系统
+- Full 渠道捆绑 .NET 运行时；Scoop 官方 bucket 安装与更新
 
 ## 适用场景
 
-- 我在用多个 AI 编程 CLI，想在一个托盘里看 token 用量和剩余配额
-- 按月/日/小时查看 AI 编程花费趋势
-- 接近订阅限额时通过托盘图标余量提醒控制节奏
+- 使用多个 AI 编码 CLI 时在托盘统一查看 token 用量与花费
+- 监控各厂商订阅额度窗口与剩余配额
+- WSL 里跑 Claude Code 但 Windows 端显示 0 token 时配置跨目录扫描
 
 ## 场景标签
 
- · 领域:开发者工具/AI 用量监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: Windows port of TokenBar — the
 > L72: The app reads quota for seven agent CLIs, using credentials already written to disk by a login
-> L25: - **Tray icon**, seven display modes (today/total tokens, today/total cost, tokens-per-minute,
+> L122: |Rust core|`crates/tb_core_ffi` + `vendor/tokscale-core`|Public shared engine pinned as a Git submodule; consumer 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Nanako0129/Syrtis-Windows 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-26", "2026-11-30"]
+    title "Nanako0129/Syrtis-Windows 星数(近 8 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 39 --> 47
-    line [40, 42, 40, 42, 43, 44, 46]
+    line [40, 42, 40, 42, 43, 44, 46, 46]
 ```
 
-2026-10-28 40 → 2026-11-30 46（+6）
+2026-10-29 40 → 2026-12-01 46（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1def511a3f5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2f03d4d16d80` · [字段定义](../../DATASET.md)*

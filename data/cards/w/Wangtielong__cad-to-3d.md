@@ -41,6 +41,18 @@
 > L26: - **建筑类型硬防呆（Typology Gate）**：原生区分 `flat`（板楼/高层平层）、`duplex`（复式/跃层）与 `villa`（独栋别墅），自动校验并杜绝给板楼平层瞎加别墅草坪/围墙/大园林；
 > L42: > 同样兼容 **Cursor / Antigravity / Codex / OpenCode** 等支持 `SKILL.md` 的 AI 编程工具。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wangtielong/cad-to-3d 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-11-30 7 → 2026-12-01 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `174a3882d5ed` · [字段定义](../../DATASET.md)*

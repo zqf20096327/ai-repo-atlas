@@ -2,15 +2,15 @@
 
 ⭐ 42 · JavaScript · 推送 2026-11-29 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
 
-**面向 PDF 文献的 AI 翻译、阅读与讨论工作台（桌面/网页）**
+**给研究者的 PDF 工作区：AI 翻译、阅读、批注与对话**
 
-EasyPaper 是一个 Web 与桌面端 PDF 工作区，支持双语对照翻译（句级对齐）、AI 对话、预读摘要、词汇辅助、标注与浮动便签、参考文献/图表/公式覆盖层，以及研究图谱、阅读统计与推荐。提供研究模式与通用文档模式两种阅读方式。可接入本地 Ollama、Gemini、Claude、OpenAI，或检测到的 agy/claude/codex CLI 提供方。桌面端为 Tauri 应用（含后端 sidecar，无需另装 Python/Node.js），也可从源码运行或 Docker 自部署；桌面构建未签名，首次启动会触发系统安全提示。
+面向论文与文档阅读的网页·桌面工作区，支持句子级原文/译文对照、文档上下文聊天、阅读前简报、摘要、高亮批注与含批注的 PDF 导出。分研究模式与一般文档模式，两类均以 PDF 为输入。Lab Mode 提供共享服务器、成员账号、共享模型与 SSH 推理服务器连接；桌面端可切换本地使用与远程服务器并双向同步。提供 Windows/macOS/Linux 安装包、源码运行与 Docker 部署，默认初始账号 admin。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ EasyPaper 是一个 Web 与桌面端 PDF 工作区，支持双语对照翻译（
 
 ## 能力要点
 
-- 原文与 AI 翻译并排显示，句级对齐
-- 研究模式提供文献结构、研究图谱、阅读分析与推荐
-- 标注/高亮/浮动便签与批注 PDF 导出
-- 支持本地 Ollama 与多家 API 提供方及 CLI 提供方
+- 原文与 AI 译文并排的句子级对齐阅读
+- 文档上下文 AI 聊天、阅读前简报、摘要与词汇支持
+- 研究 PDF 的引用、图、表、公式引用叠加层
+- 支持本地 Ollama、API 提供商及 agy/claude/codex CLI 检测
 
 ## 适用场景
 
-- 阅读英文论文时做双语对照翻译与 AI 问答
-- 整理文献库并追踪阅读记录与研究图谱
-- 团队或个人自部署一个 PDF 阅读/标注工作区
+- AI 辅助翻译并精读英文论文
+- 建立个人文献库并做笔记与批注导出
+- 实验室共享文档库与模型的团队部署
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ EasyPaper 是一个 Web 与桌面端 PDF 工作区，支持双语对照翻译（
 
 ## 证据(README 行号)
 
-> L11: EasyPaper is a web and desktop workspace for translating, reading, annotating, and discussing PDFs with AI. Use loc
-> L42: - Side-by-side source and AI translation with sentence-level alignment
-> L44: - Research workspace with library, AI Chats, research graph, reading analytics, and recommendations
+> L11: EasyPaper는 PDF를 AI로 번역하고, 읽고, 주석을 남기고, 문서 내용을 바탕으로 대화할 수 있는 웹·데스크톱 워크스페이스입니다. 로컬 Ollama, Gemini, Claude, OpenAI와 An
+> L39: - Windows, macOS, Linux용 네이티브 데스크톱 앱 및 자체 호스팅 웹 앱
+> L77: Python 3.8+, Node.js 16+, npm이 필요합니다. Ollama는 선택 사항입니다.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "orion-gz/EasyPaper 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-25", "2026-12-01"]
     y-axis "stars" 38 --> 44
     line [40, 39, 41, 42, 43, 42, 42]
 ```
 
-2026-10-28 40 → 2026-11-30 42（+2）
+2026-10-29 40 → 2026-12-01 42（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `8228d74000fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `32c56adf97fb` · [字段定义](../../DATASET.md)*

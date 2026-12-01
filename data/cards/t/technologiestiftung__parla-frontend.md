@@ -45,12 +45,12 @@ Parla 项目的前端，基于 Next.js 构建并部署于 Vercel。Parla 整体�
 ```mermaid
 xychart-beta
     title "technologiestiftung/parla-frontend 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-27", "2026-12-01"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-28 16 → 2026-11-30 17（+1）
+2026-10-29 16 → 2026-12-01 17（+1）
 
 
 ---

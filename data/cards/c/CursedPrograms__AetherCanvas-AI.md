@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CursedPrograms/AetherCanvas-AI 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "CursedPrograms/AetherCanvas-AI 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 12 --> 25
-    line [13, 24]
+    line [13, 24, 24]
 ```
 
-2026-11-29 13 → 2026-11-30 24（+11）
+2026-11-29 13 → 2026-12-01 24（+11）
 
 
 ---

@@ -42,6 +42,18 @@
 > L96: Capture: links, YouTube, podcasts, files, the extension, imports, the API, CLI and MCP. Understand: readable text, 
 > L106: - **Bring your own model.** Chat and summaries use any OpenAI-compatible endpoint, such as OpenAI, DeepSeek or Ope
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Akshaysanthosh/absolute-memory 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cc2445586bc8` · [字段定义](../../DATASET.md)*

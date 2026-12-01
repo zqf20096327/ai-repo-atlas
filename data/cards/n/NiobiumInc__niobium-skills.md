@@ -46,12 +46,12 @@ Niobium 维护的 Agent Skills 集合：以 SKILL.md 便携包形式，为支持
 ```mermaid
 xychart-beta
     title "NiobiumInc/niobium-skills 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-28 14 → 2026-11-30 14（+0）
+2026-10-29 14 → 2026-12-01 14（+0）
 
 
 ---

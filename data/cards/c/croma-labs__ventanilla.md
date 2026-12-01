@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "croma-labs/ventanilla 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "croma-labs/ventanilla 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-10-28 29 → 2026-11-30 30（+1）
+2026-10-29 29 → 2026-12-01 30（+1）
 
 
 ---

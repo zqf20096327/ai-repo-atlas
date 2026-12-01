@@ -44,12 +44,12 @@ Nearest Neighbor Descent（NNDescent）算法的 Julia 实现包，提供近似 
 ```mermaid
 xychart-beta
     title "dillondaudert/NearestNeighborDescent.jl 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-15", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-15", "2026-12-01"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-10-28 49 → 2026-11-30 50（+1）
+2026-10-29 49 → 2026-12-01 50（+1）
 
 
 ---

@@ -46,12 +46,12 @@ Inpactor2 接收基因组组装的 FASTA 文件，使用多个神经网络（Inp
 ```mermaid
 xychart-beta
     title "simonorozcoarias/Inpactor2 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-30"]
+    x-axis ["2026-11-28", "2026-12-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-28 30 → 2026-11-30 30（+0）
+2026-11-28 30 → 2026-12-01 30（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Zemberek-NLP（Java 土耳其语 NLP 工具库）的 C#/.NET 移植，已演化�
 ```mermaid
 xychart-beta
     title "JnRMnT/ZemberekDotNet 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-28 19 → 2026-11-30 19（+0）
+2026-10-29 19 → 2026-12-01 19（+0）
 
 
 ---

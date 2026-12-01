@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AgentsKit-io/agentskit) · [官网](https://www.agentskit.io/) · 个人维护
 
-**给 JS 开发者的 AI agent 构建工具包：24 个可组合包，从聊天 UI 到自主 agent**
+**给 JavaScript 开发者的模块化 AI agent 构建工具包**
 
-JavaScript/TypeScript 的 AI agent 工具集，由 24 个独立可用的 npm 包组成：零依赖的 10KB 核心、25 个原生 provider 适配器（OpenAI/Anthropic/Gemini/Ollama/DeepSeek/Grok 等）、自主运行时（ReAct 循环、多 agent 委派）、工具、技能、记忆、RAG、评测与可观测层，并提供 React/Vue/Svelte/Solid/Angular/React Native/终端 UI 绑定。六个 ADR 形式化契约定死各接口，provider 一行切换。仅 core 包为 v1 稳定版，其余包处于独立 beta 轨道。快速开始无需 API key 即可运行。
+由 24 个包组成的 JavaScript agent 构建工具集：核心包零运行时依赖并有 10 KB gzip 预算约束，通过六个 ADR 合同（adapter/tool/memory/retriever/skill/runtime）保证各组件可替换。提供自主 agent 运行时（ReAct 循环、委托）、工具注册、记忆后端、RAG 检索、React/Ink 等多框架 UI 绑定、评测与可观测性扩展，以及可暴露为 MCP 服务器的工具层。核心包为 stable（v1.12.8），其余包均为 beta 独立演进；面向 Python 场景不适用。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ JavaScript/TypeScript 的 AI agent 工具集，由 24 个独立可用的 npm 包
 
 ## 能力要点
 
-- 24 个独立可组合的包，核心零依赖且 CI 强制 10KB gzip 预算
-- 六个 ADR 形式化契约使 adapter/tool/skill/memory/runtime 可替换
-- 7 个框架绑定（React/Vue/Svelte/Solid/Angular/RN/Ink 终端）
-- Quick start 无需账号、API key 或网络请求即可运行
+- 六个版本化 ADR 合同约束 adapter、tool、memory、retriever、skill、runtime 可替换
+- 24 个包按需组合：runtime/tools/memory/rag/UI 绑定/observability/eval/mcp 等
+- 适配器一行切换 provider，含本地 Ollama 无 key 运行路径
+- 面向 AI agent 的文档接口：完整公开 API 声称在 2000 token 内
 
 ## 适用场景
 
-- 用 React 或终端快速搭一个带工具调用的流式聊天界面
-- 构建无 UI 的自主 agent 并做多 agent 委派
-- 用一套代码在 OpenAI/Anthropic/Ollama 等 provider 间一行切换
-- 通过 MCP 包把自建工具暴露给 Claude Desktop/Cursor
+- 在 React/Vue/终端等多端构建流式对话与工具调用
+- 搭建无 UI 的自主 agent（ReAct、工具、技能、多 agent 委托）
+- 对自有文档做 RAG 检索与重排
+- 通过 MCP 把自有工具接入 Claude Desktop / Cursor
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L60: |**AgentsKit**|**This repo**|The agent building blocks: adapters, runtime, tools, memory, RAG, UI, evals, observabi
-> L155: |`@agentskit/adapters`|Provider adapters (OpenAI, Anthropic, Gemini, Ollama, DeepSeek, Grok, …)|beta|
+> L67: |**AgentsKit**|**This repo**|The agent building blocks: adapters, runtime, tools, memory, RAG, UI, evals, observabi
+> L137: |**Agent runtime**|First-class (ReAct, tools, skills, delegation, memory, RAG)|None|Yes, but heavy|None|
+> L163: |`@agentskit/runtime`|Autonomous agent runtime (ReAct loop, delegation)|beta|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AgentsKit-io/agentskit 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-12-01"]
     y-axis "stars" 36 --> 43
     line [37, 38, 37, 39, 40, 41, 42, 42]
 ```
 
-2026-10-28 37 → 2026-11-30 42（+5）
+2026-10-29 37 → 2026-12-01 42（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `211c2fbdcbf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0cb650be873a` · [字段定义](../../DATASET.md)*

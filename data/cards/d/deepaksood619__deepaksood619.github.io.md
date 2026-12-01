@@ -2,9 +2,9 @@
 
 ⭐ 41 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/deepaksood619/deepaksood619.github.io) · [官网](https://deepaksood619.github.io/) · 个人维护
 
-**个人维基/第二大脑：2400+ 篇 CS 与 AI 笔记的公开站点**
+**个人知识 wiki：以数字花园形式公开的 2400+ 条笔记**
 
-个人知识库网站，公开部署于 GitHub Pages：以 Markdown 文件维护 2400+ 篇笔记、约 28 万行内容，用 Obsidian 与 Zettelkasten 方法管理，通过 GitHub Actions 与 Docusaurus 定期构建发布。内容覆盖计算机科学（AI/ML/LLM/CV/NLP、算法、数据库、云与 DevOps）、数学、经济、管理、心理学、书籍摘要与心智模型等。站点本身不提供安装使用方式，读者直接浏览网页内容。
+作者将个人第二大脑以在线 wiki 形式公开，包含 2400+ 条笔记（28 万余行 Markdown），内容覆盖计算机科学（AI/ML/LLM/数据库等）、数学、书籍摘要、心理学等。笔记采用 Zettelkasten 方法撰写，用 Obsidian 管理；每次提交后由 GitHub Actions 与 Docusaurus 自动构建并发布到 GitHub Pages。提供目录大纲与推荐阅读页，可离线在仓库中直接阅读 Markdown 源文件。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 2400+ 篇笔记、约 280,000 行 Markdown 内容
-- Obsidian + Zettelkasten 方法管理笔记及其链接关系
-- GitHub Actions + Docusaurus 自动构建发布到 GitHub Pages
-- 内容覆盖 AI/ML、算法、数据库、云、心智模型等多领域
+- 2400+ 条笔记、280,000+ 行 Markdown 的个人 wiki
+- Zettelkasten 方法组织，Obsidian 图谱可视化笔记关系
+- Markdown 提交后经 GitHub Actions + Docusaurus 自动构建发布
+- 覆盖 CS（AI/LLM/数据库/DevOps）、数学、书籍摘要等类别
 
 ## 适用场景
 
-- 浏览计算机科学与 AI 各主题的个人整理笔记
-- 查找心智模型、书籍摘要等跨领域知识条目
-- 参考数字花园/第二大脑的构建与发布方式
+- 查阅计算机科学与 AI/ML 主题的学习笔记
+- 参考 Zettelkasten 数字花园的组织方式
+- 按大纲系统浏览跨领域知识与心智模型
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:知识管理/个人 wiki
 
 ## 证据(README 行号)
 
 > L5: This is my personal wiki where I share everything I know about this world in form of an online wiki.
-> L37:  - AI
+> L72: I update the notes daily in my github repo, and build it few times in a month using Github Actions and Docusaurus.
+> L78: I use Zettlekasten Method for note taking and obsidian tool to manage and structure my notes. I have previously use
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "deepaksood619/deepaksood619.github.io 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-28 41 → 2026-11-30 41（+0）
+2026-10-29 41 → 2026-12-01 41（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `b037f87b5b1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `4e42f82d72a9` · [字段定义](../../DATASET.md)*

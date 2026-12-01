@@ -2,9 +2,9 @@
 
 ⭐ 45 · Dart · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ninocss/UntisPlus) · [官网](https://nino161er.tech) · 个人维护
 
-**隐私优先的 WebUntis 客户端：课表、考试、空闲教室与本地 AI 助手**
+**WebUntis 学生端 Flutter 客户端：课表、考试与 AI 助手**
 
-面向学生与教师的 Flutter 移动应用（Android/iOS），连接 WebUntis 平台管理学校课表、考试与通知、作业与课程笔记、缺勤与变更时间线，提供空闲教室查找、主屏幕小组件、后台更新与多账户支持。数据默认保存在本地设备。AI 部分为设备端助手功能，不向云端发送数据；测试可通过脚本以 fllama 替身运行。Android 从 Releases 下载 APK 安装，iOS 经 AltStore 或 TrollStore（已停止积极维护）侧载。
+面向日常校园生活的开源 WebUntis 第三方客户端，基于 Flutter 构建，覆盖 Android 与 iOS。功能包括每日/每周课表视图、代课与调课跟踪、作业/考试/成绩/公告管理、空闲教室与教师查询、多账户隔离、Material You 个性化及主屏小组件与后台更新。数据默认本地存储；AI 助手可选：支持在设备上运行 GGUF 本地模型，或接入用户自选的远程供应商。MIT 许可，与 WebUntis 官方无关联。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 课表、考试、作业、缺勤与变更的离线优先管理
-- 设备端本地 AI 助手，数据不出设备
-- 空闲教室查找与主屏幕小组件
-- Android APK 与 iOS AltStore/TrollStore 侧载安装
+- 课表、代课/调课、作业、考试、公告一体化管理
+- AI 助手支持本地 GGUF 模型或自选远程供应商
+- 空闲教室与教师按课时检索
+- Android/iOS 主屏小组件与后台更新、实时活动
 
 ## 适用场景
 
-- 查看每日/每周课表与考试安排
-- 跟踪学校通知、代课与教室变更
-- 在设备本地使用 AI 助手管理流程而不上传数据
+- 学生一站式查看课表、作业、成绩与考试安排
+- 及时获知代课、调课、教室变更等变动
+- 在设备上本地运行 AI 模型辅助校园事务
+- 同时管理学生与教师等多个账户
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L14: UntisPlus is a modern, secure, and intuitive Flutter client for students and teachers to manage school schedules, t
-> L30: * **Local Intelligence** — On-device assistive AI features that manage workflows privately, without sending data to
+> L23: UntisPlus is an open-source Flutter client for WebUntis. It brings timetables, substitutions, homework, exams, anno
+> L40: - **Use AI on your terms** — run supported local GGUF models on-device or connect a provider you choose, including 
+> L25: The app is **private by default**: credentials, schedules, and local caches are stored on your device. Optional rem
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ninocss/UntisPlus 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-11", "2026-11-18", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-11", "2026-11-18", "2026-12-01"]
     y-axis "stars" 44 --> 47
     line [45, 46, 45, 46, 45, 45]
 ```
 
-2026-10-28 45 → 2026-11-30 45（+0）
+2026-10-29 45 → 2026-12-01 45（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b957ac30226b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d3c502800484` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Electron 桌面应用，按全局热键后语音输入，在设备本地用 NVID
 > L46: backtracking), and **pasted straight into whatever app has focus** — the
 > L207:  telemetry, cloud requirement, or network hop.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "earheart-hq/earheart 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-11-30 34 → 2026-12-01 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ed16ec23da2c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/aradlein/hass-agent-llm) · 个人维护
 
-**Home Assistant 对话 AI 组件：接入 OpenAI 兼容 LLM 控制智能家居**
+**用任意 OpenAI 兼容 LLM 控制和查询 Home Assistant 智能家居**
 
-Home Assistant 自定义组件，扩展原生对话平台：通过任意 OpenAI 兼容端点（OpenAI/Azure/Ollama/LocalAI 等）实现自然语言家居控制与查询。机制包括自动实体状态上下文注入、基于 ChromaDB 的语义实体检索、自动记忆抽取与召回、持久化多轮对话（按用户/设备独立会话）、流式响应支持语音助手，以及内置 ha_control/ha_query 工具与自定义 REST/服务工具。面向 Home Assistant 用户，经 HACS 或手动复制安装，要求 HA 2026.3.1+（Python 3.14）。
+一个 Home Assistant 自定义集成组件，扩展其原生 conversation 平台：接入任意 OpenAI 兼容端点（云端或本地），自动注入实体状态上下文，提供 ha_control/ha_query 内置工具与自定义 REST/服务工具，支持 ChromaDB 向量实体检索、自动记忆提取与召回、多轮语音会话持久化和流式输出。通过 HACS 或手动复制安装，要求 HA 2026.3.1+；ChromaDB、嵌入模型、Wyoming TTS 为可选依赖。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Home Assistant 自定义组件，扩展原生对话平台：通过任意 OpenAI 
 
 ## 能力要点
 
-- 兼容任意 OpenAI 兼容端点，支持本地 Ollama/LocalAI/LM Studio
-- ChromaDB 向量实体检索与自动记忆抽取召回
-- 内置 ha_control/ha_query 工具，可配置 REST 与 HA 服务自定义工具
-- 按用户/设备的持久多轮对话与低延迟流式响应
+- 支持 OpenAI/Azure OpenAI/Ollama/LocalAI/LM Studio 及任意 OpenAI 兼容端点
+- ChromaDB 向量库实现实体语义搜索与上下文注入
+- 自动提取与召回长期记忆（按会话语言）
+- 按设备独立的语音多轮会话持久化与流式响应
 
 ## 适用场景
 
-- 用自然语言或语音控制灯光、温控等智能家居设备
-- 让家居助手记住偏好并跨对话保持上下文
-- 为 Home Assistant 接入本地或云端 LLM 作为对话代理
+- 用自然语言控制家里的灯光、门锁、温控等设备
+- 为 Home Assistant 语音助手接入本地或云端大模型
+- 让智能助手记住家庭成员的偏好并跨对话召回
+- 通过自定义工具把自有 REST API 暴露给语音/对话流程
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: A highly customizable Home Assistant custom component that provides intelligent conversational AI capabilities with 
-> L26: Home Agent extends Home Assistant's native conversation platform to enable natural language control and monitoring 
-> L40: - **LLM Integration** - Works with OpenAI, Azure OpenAI, Ollama, LocalAI, LM Studio, or any OpenAI-compatible endpo
+> L33: Home Agent extends Home Assistant's native conversation platform to enable natural language control and monitoring 
+> L36: - Natural language home control through any OpenAI-compatible LLM
+> L47: - **LLM Integration** - Works with OpenAI, Azure OpenAI, Ollama, LocalAI, LM Studio, or any OpenAI-compatible endpo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aradlein/hass-agent-llm 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-10-28 48 → 2026-11-30 49（+1）
+2026-10-29 48 → 2026-12-01 49（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c4975823a4b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6e113f88faa9` · [字段定义](../../DATASET.md)*

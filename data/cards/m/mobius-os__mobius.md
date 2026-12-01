@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mobius-os/mobius) · [官网](https://www.mobius.you) · 组织维护
 
-**自托管个人 AI agent 工作区：对话式 agent 代办任务并构建应用**
+**自托管的个人 AI agent 工作区，对话即可构建应用**
 
-Möbius 是一个 MIT 许可的自托管平台，作为 AI agent 的运行环境与界面：在网页、手机或自有服务器上承载 agent、应用、记忆、技能、文件与源码。用户以对话方式下达目标、定时任务，agent 可调用 Claude Code 或 Codex 作为编码代理构建 mini-app 并安装到手机；具备记忆图谱、夜间反思、技能积累、App Store 应用分发与团队共享 agent 池等机制。自托管需 Docker、域名与 Claude Code 或 ChatGPT 账号，通过 git clone 与 docker compose 部署，Caddy 配置 HTTPS；另有 mobius.you 托管部署选项。
+Möbius 是一个自托管工作区，将应用、agent、记忆、技能、文件与源码整合在同一界面，可在网页、手机与自有服务器上运行。核心机制包括：跨会话的记忆系统、夜间 Reflection 自动复盘、可浏览安装的 Skills，以及 /goal 跨轮持续推进、定时任务、子 agent 委派（Claude/Codex）与排队消息。通过自然语言对话即时构建 mini-app 并可发布到 App Store。自托管需 Docker、域名及 Claude Code 或 Codex 账户，采用 git clone 部署，Caddy 配置 HTTPS。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Möbius 是一个 MIT 许可的自托管平台，作为 AI agent 的运行环境
 
 ## 能力要点
 
-- 对话中构建 mini-app，可安装为手机独立应用并发布到 App Store
-- 目标/定时任务/子代理工作流，委托 Claude Code 与 Codex 运行
-- 记忆图谱、夜间反思与可安装技能，使用越久越个性化
-- API key 经安全输入且模型不可见，支持本地语音模型
+- 自然语言描述即构建 mini-app，并以 PWA 形式装到手机主屏
+- Memory/Reflection/Skills 机制：跨会话记忆、夜间复盘、技能沉淀
+- /goal 目标拆解、定时任务、Subagents 委派与消息队列
+- 接入 Notion、Linear、GitLab、Stripe、Supabase 与远程 MCP 服务
 
 ## 适用场景
 
-- 让 agent 按目标持续代办工作并只把关键决策交给我
-- 用自然语言让 agent 为我构建并迭代小应用
-- 在自己服务器上运行并掌控个人 AI agent 的全部数据
+- 在自己服务器上运行一个随使用逐渐了解我的个人 AI agent
+- 对话描述需求，让 agent 直接构建并持续迭代小型应用
+- 与团队共享 agent 池协作，仅将需要决策的事项上报
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`AI 助手` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Your portal to the world of AI agents. A chatbot answers; an agent does the work. Möbius is the home for yours: on 
 > L20: Möbius is the harness and the interface for working with AI agents: a self-hosted workspace where apps, agents, mem
-> L63: Say what you need in your own words: “Build a News app for the topics I follow.” “Build a simple habits app.” The a
+> L89: **On your own server.** You need Docker, a domain name, and a Claude Code or ChatGPT (Codex) account:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mobius-os/mobius 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-14", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-14", "2026-12-01"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-10-28 42 → 2026-11-30 43（+1）
+2026-10-29 42 → 2026-12-01 43（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `88b6da8861b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2266b3c7cecf` · [字段定义](../../DATASET.md)*

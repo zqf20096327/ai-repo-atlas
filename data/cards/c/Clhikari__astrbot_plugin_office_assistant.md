@@ -50,12 +50,12 @@
 ```mermaid
 xychart-beta
     title "Clhikari/astrbot_plugin_office_assistant 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-28 41 → 2026-11-30 41（+0）
+2026-10-29 41 → 2026-12-01 41（+0）
 
 
 ---

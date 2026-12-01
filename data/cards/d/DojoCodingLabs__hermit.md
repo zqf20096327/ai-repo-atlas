@@ -45,13 +45,13 @@ Hermit 是一个完全在 Android 手机上运行的开源 AI agent：内置 Bot
 
 ```mermaid
 xychart-beta
-    title "DojoCodingLabs/hermit 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    title "DojoCodingLabs/hermit 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 11 --> 21
-    line [12, 14, 20]
+    line [12, 14, 20, 20]
 ```
 
-2026-11-27 12 → 2026-11-30 20（+8）
+2026-11-27 12 → 2026-12-01 20（+8）
 
 
 ---

@@ -1,10 +1,10 @@
 # speckdavid/symk
 
-⭐ 49 · C · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/speckdavid/symk) · 个人维护
+⭐ 49 · C · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/speckdavid/symk) · 组织维护
 
-**经典最优与 top-k 规划器：基于符号搜索求解 PDDL 任务**
+**面向规划研究者的经典最优与 top-k 符号搜索规划器**
 
-扩展 Fast Downward 的经典规划器，采用符号搜索（双向/前向/后向），可输出单个最优计划或成本最低的 k 个不同计划（top-k/top-q），支持条件效果、带公理的派生谓词等 PDDL 特性，并可生成无环计划。提供可扩展的计划选择框架（如按动作多重集去重的 unordered selector）。安装途径包括 pip（作为 unified-planning 的 up-symk 包）、从源码编译及 Apptainer 容器镜像。主要在 Linux 开发测试，macOS 支持有限。
+基于符号搜索并扩展 Fast Downward 的经典规划器，用于求解给定 PDDL 规划任务的单个最优计划或代价最低的 k 个不同计划；支持 top-k/top-q 配置、无环（loopless）规划、自定义计划选择器框架，以及用 A# 统计最优或成本受限计划数。原生支持条件效果、带公理的派生谓词等较少被其他规划器支持的 PDDL 特性。可通过 unified-planning 的 pip 包使用，也可在 Linux/macOS 上从源码编译，另提供 Apptainer 容器镜像。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 符号搜索输出最优计划或 top-k/top-q 多计划
-- 原生支持条件效果与带公理的派生谓词
-- 可定制的计划选择器框架与无环计划生成
-- 作为 up-symk 包集成进 unified-planning，pip 可装
+- 基于符号搜索，支持单个最优计划与 top-k/top-q 多计划枚举
+- A# 计划计数：统计最优计划或成本上限内计划数（可选 GMP 支持任意精度）
+- 原生支持条件效果与带公理的派生谓词等 PDDL 特性
+- 提供 unified-planning pip 集成、源码编译与 Apptainer 镜像三种使用途径
 
 ## 适用场景
 
-- 求解 PDDL 领域/问题文件并获取最优行动计划
-- 枚举同一任务的多个低成本计划做对比分析
-- 在 unified-planning 框架中以 Python 调用规划器
+- 为 PDDL 规划任务求解最优计划
+- 枚举规划任务的 k 个最优计划或按质量边界筛选
+- 统计某规划任务最优或成本受限的计划数量
+- 为需要条件效果/公理支持的任务做符号搜索规划
 
 ## 场景标签
 
- · 领域:人工智能规划（经典规划）
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: SymK is a state-of-the-art classical *optimal* and *top-k* planner based on symbolic search that extends [Fast
 > L7: With SymK, it is possible to find a *single optimal plan* or a *set of k different best plans* with the lowest cost 
+> L8: In addition, SymK natively supports a variety of PDDL features that are rarely supported by other planners, such as 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "speckdavid/symk 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-28 49 → 2026-11-30 49（+0）
+2026-10-29 49 → 2026-12-01 49（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9fffd3c04724` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `4e2b81dc269d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ndif-team/ndif) · 组织维护
 
-**面向可解释性研究的远程模型推理服务端，运行 nnsight 干预实验**
+**nnsight 的远程深度推理服务端：研究者在大模型上运行干预实验**
 
-NDIF（National Deep Inference Fabric）是 nnsight 客户端的服务器后端：接收用户提交的干预代码（hooks、捕获、编辑、生成），在共享 GPU 集群上对大模型执行，供本机硬件放不下模型的研究者远程运行实验。由 API（队列与结果流）、Ray actor（加载模型并执行 trace 块）、Redis/RustFS/Postgres 及遥测组件构成；提供单一 Docker 镜像、compose 开发栈与 PyPI 安装三条途径。默认无鉴权且未指定 tags 的请求被信任、代码在模型进程内执行；沙箱 actor 提供进程隔离但非安全边界，配置全部经 NDIF_* 环境变量。
+NDIF 是 nnsight 客户端的服务端后端：接收用户提交的干预代码（hook、捕获、编辑、生成），在共享 GPU 集群的大模型上执行，供研究者在自有硬件装不下的大模型上做实验。提供三种部署路径（单容器镜像、Docker Compose 开发栈、PyPI 源码），组件含 API、Ray、Redis、RustFS、Postgres 与遥测栈。默认无认证、未标注请求按可信处理，README 明确说明进程隔离不构成安全边界；torch 需按 CUDA 驱动先自行安装。MIT 许可，由 Northeastern University 维护。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ NDIF（National Deep Inference Fabric）是 nnsight 客户端的服务器后端�
 
 ## 能力要点
 
-- 在共享 GPU 集群上远程执行 nnsight 的干预/追踪代码
-- 三种部署方式：单镜像 docker run、compose 开发栈（带 Grafana/Prometheus 遥测）、pip 安装 CLI
-- 默认无鉴权部署，未指定 tags 的请求代码在模型进程内执行（有沙箱 actor 选项）
-- 全部配置经 NDIF_* 环境变量，无配置文件
+- 执行用户提交的干预代码：hooks、捕获、编辑、生成
+- 三种部署路径：docker run、Docker Compose、pip 安装
+- API/Ray/Redis/RustFS/Postgres 的服务化架构与仪表盘
+- 提供 LLM agent 接入方式：Claude Code skills 与 Context7 MCP
 
 ## 适用场景
 
-- 研究者在本地放不下的大模型上做干预与内部机制实验
-- 自建一套 nnsight 远程推理服务端供实验室共享 GPU 使用
-- 通过 dashboard 查看 deploy/evict/status 与请求监控
+- 在本地硬件装不下的大模型上运行 nnsight 干预实验
+- 自托管一套远程深度推理服务端
+- 为团队维护共享 GPU 集群上的多模型部署
 
 ## 场景标签
 
-`推理引擎` `科研工具` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: **NDIF** is the server backend for **nnsight**. It runs
 > L9: large models on a shared GPU cluster. Researchers point nnsight at an NDIF
-> L125: |`api`|`localhost:8001`|Accepts nnsight requests, queues them, streams results back.|
+> L126: |`ray`|GPU node|Loads models and runs the traced blocks (plain detached Ray actors — NDIF does not use Ray Serve).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ndif-team/ndif 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-10-28 51 → 2026-11-30 51（+0）
+2026-10-29 51 → 2026-12-01 51（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9ed0eb61a3dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e45c8768b6a8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/NVIDIA/AI-Factory-Operations-Agent) · [官网](https://nvidia.github.io/AI-Factory-Operations-Agent/) · 组织维护
 
-**部署 AI agent 排查集群问题的 NVIDIA 运维蓝图**
+**面向 AI 工厂运维的集群问题调查 agent 部署蓝图**
 
-NVIDIA 出品的 AI 工厂运维蓝图：基于 NemoClaw 构建可扩展的 agent 运维框架，专用 agent 在集群系统中收集并关联证据，生成根因摘要与下一步建议，工作流受治理且可审计。支持只读 Kubernetes 巡检、Prometheus/VictoriaMetrics 查询与 Grafana 看板创建、Slurm 作业根因分析、沙箱化命令执行。面向集群运维团队，通过浏览器 UI、HTTP API、CLI 与 MCP 桥四种接口调用。当前为实验性早期访问版本，需申请 NGC 私有仓库邀请方可拉取镜像。
+NVIDIA 官方 blueprint，基于 NemoClaw 构建可扩展的运维 agent 框架，通过 Helm 部署到 Kubernetes。各专项 agent 跨集群系统收集并关联证据，生成根因摘要并推荐下一步操作，工作流受治理且可审计。支持只读 Kubernetes 检查、Prometheus/VictoriaMetrics 查询与 Grafana 面板、Slurm 作业根因分析及沙箱命令执行。提供 Browser UI、HTTP API、mosaic CLI 与 MCP 桥四种接口；早期访问阶段镜像需申请 NGC 私有仓库邀请。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 出品的 AI 工厂运维蓝图：基于 NemoClaw 构建可扩展的 agen
 
 ## 能力要点
 
-- 跨集群系统收集证据并生成根因摘要的专用 agent
-- 只读 Kubernetes 巡检、Prometheus/VictoriaMetrics 查询、Slurm RCA 等工作流
-- 沙箱化命令执行与可审计的 agent 工作流
-- 浏览器 UI / HTTP API / CLI / MCP 四种调用接口
+- 多模块工具集：Kubernetes、可观测性、Slurm、Base Command Manager
+- 浏览器与 MCP 客户端不接触集群凭证，凭证按模块显式配置
+- 提供 HTTP API、CLI 与 MCP 桥，可被编码 agent 调用
+- 沙箱命令执行与可审计的 agent 工作流
 
 ## 适用场景
 
-- 集群运维团队用 AI agent 排查 Kubernetes 与 Slurm 作业问题
-- 通过对话或脚本触发根因分析并获取下一步建议
-- 把 agent 接入 Claude Code、Codex 等 MCP 客户端做自动化运维
+- 收到 NCCL 性能告警后自动调查并验证恢复
+- 从调度器与日志证据分析 Slurm 作业根因
+- 通过 API/CLI 在运维自动化脚本中发起运维问答
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ NVIDIA 出品的 AI 工厂运维蓝图：基于 NemoClaw 构建可扩展的 agen
 
 ## 证据(README 行号)
 
-> L10: AI Factory Operations Agent is an NVIDIA blueprint for deploying an extensible agentic operations framework built w
-> L62: |HTTP API|Services and scripts|`POST /api/headless/chat` with `prompt` and `sessionKey`; returns the completed assi
+> L5: Deploy specialized AI agents to investigate cluster issues and streamline governed AI factory operations.
+> L12: AI Factory Operations Agent is an NVIDIA blueprint for deploying an extensible agentic operations framework built w
+> L63: |Browser UI|Cluster operators|Interactive chat, dashboards, and enabled operational workflows.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/AI-Factory-Operations-Agent 星数(近 13 点)"
-    x-axis ["2026-10-27", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 26 --> 51
     line [28, 29, 28, 37, 38, 41, 43, 45, 46, 47, 48, 49, 49]
 ```
 
-2026-10-27 28 → 2026-11-30 49（+21）
+2026-10-28 28 → 2026-12-01 49（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fc3222e9432c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a28933279ea7` · [字段定义](../../DATASET.md)*

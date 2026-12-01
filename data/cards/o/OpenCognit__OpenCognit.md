@@ -41,6 +41,18 @@ Electron 桌面应用，把 Claude Code、Codex、Gemini CLI、Kimi、Hermes 等
 > L7: Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side — locally, with the subscriptions you already have.
 > L26: Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenCognit/OpenCognit 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cab0b992675c` · [字段定义](../../DATASET.md)*

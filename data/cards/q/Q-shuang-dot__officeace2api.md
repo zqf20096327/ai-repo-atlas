@@ -2,9 +2,9 @@
 
 ⭐ 44 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Q-shuang-dot/officeace2api) · 个人维护 · 中文 README
 
-**把模型网关反代成 OpenAI 兼容 API 的零依赖 Node 网关**
+**把华为云 OfficeAce 模型网关反代成 OpenAI 兼容 API 的服务**
 
-用 Node.js 内置模块实现（无 npm 依赖）的反向代理网关：将模型网关（默认华为云 OfficeAce）转换为标准 OpenAI 兼容 API（/v1/chat/completions 流式/非流式、Function Calling、reasoning_content、usage 统计），自带中文 Web 控制台管理多账号池、用量、积分与模型清单。账号通过 PKCE + 华为云回调 + DPoP 自助授权添加，或自动发现本机 OfficeAce 桌面端已登录账号；支持凭据导出迁移、自动续期、批量注册与 Windows 开机自启。面向 Windows 用户为主（启动脚本为批处理），也支持配置为通用 OpenAI 兼容上游反代。
+面向想用标准 OpenAI 兼容接口调用华为云 OfficeAce 模型网关的用户：项目提供 /v1/chat/completions（流式/非流式）、/v1/models、Function Calling 透传与 token 统计，并自带中文 Web 控制台管理多账号池、凭据续期、每日签到、用量统计与失败诊断。调度层含会话黏性、限流退避、熔断与模型兜底。零 npm 依赖，仅需 Node.js ≥20；账号可通过面板 PKCE 自助登录获取，不强制安装 OfficeAce 桌面端。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 零 npm 依赖，仅用 Node.js 内置模块
-- 多账号池：轮询、限流冷却、积分熔断、凭据自动续期
-- 自带中文控制台：账号池/用量/积分/模型/日志/配置管理
-- 支持任意可填 Base URL 的 OpenAI 兼容客户端接入
+- 提供标准 OpenAI 兼容 API（/v1/chat/completions 流式 SSE + 非流式）
+- 多账号号池：会话黏性、限流指数退避、连续失败熔断、积分熔断
+- 自带中文 Web 控制台：账号池、用量统计、模型可用性矩阵、实时日志
+- 零 npm 依赖，仅用 Node.js 内置模块运行
 
 ## 适用场景
 
-- 把模型网关接入 Cherry Studio、Cline、Dify 等 OpenAI 兼容客户端
-- 多账号统一管理与积分监控，余额耗尽自动跳过
-- 换电脑时一键导出/导入全部账号凭证
+- 让 Cherry Studio、LobeChat、Cline 等客户端接入 OfficeAce 网关的模型
+- 管理多个华为云账号的凭据、积分与签到
+- 在 429/5xx 时自动切换备用模型保证调用连续
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: 把一个模型网关反代成一整套标准 **OpenAI 兼容 API**，并自带一个中文控制台。
-> L29: 任何能填 Base URL 的客户端都能接：Cherry Studio、NextChat、LobeChat、Cline、Roo Code、
-> L30: Continue、Cursor、Dify、沉浸式翻译、OpenAI SDK……
+> L10: 把一个模型网关反代成一整套标准 **OpenAI 兼容 API**，并自带一个中文控制台。
+> L81: - **多账号号池**：首包延迟 + 在途数调度、会话黏性（长上下文尽量命中上游缓存）、满员短队列、限流指数退避、连续失败熔断、积分熔断（余额见底的号自动跳过）；冷却/熔断/黏性会落盘，重启不重置
+> L93: - **Windows**（启动脚本是批处理；核心是纯 Node，非 Windows 可以 `node src/index.mjs` 直接起，但桌面端自动发现和 DPAPI 解密是 Windows 专属）
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Q-shuang-dot/officeace2api 星数(近 11 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 27 --> 46
-    line [28, 33, 34, 28, 42, 43, 42, 43, 44, 45, 44]
+    line [33, 34, 28, 42, 43, 42, 43, 44, 45, 44, 44]
 ```
 
-2026-10-28 28 → 2026-11-30 44（+16）
+2026-10-29 33 → 2026-12-01 44（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `11445b20df9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `b1d1551d8606` · [字段定义](../../DATASET.md)*

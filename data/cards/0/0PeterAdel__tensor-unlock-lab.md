@@ -41,6 +41,18 @@
 > L26: Tensor Unlock Lab separates hardware acceleration, numerical correctness and application-level throughput. It docum
 > L38: |Real AI|Measured BF16 training and quantized LLM inference; negative results included|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0PeterAdel/tensor-unlock-lab 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `dedb756a4434` · [字段定义](../../DATASET.md)*

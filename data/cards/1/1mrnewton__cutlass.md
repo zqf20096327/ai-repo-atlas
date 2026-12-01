@@ -40,6 +40,18 @@ Cutlass 是一个时间线视频编辑器，支持轨道剪辑、速度曲线、
 > L22: Cutlass is a timeline video editor. Bring in footage, sound and pictures, cut them on tracks, add text, effects and
 > L66: - **It runs on your machine.** The assistant talks to a model runner on your own computer, such as Ollama, the llam
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1mrnewton/cutlass 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
+```
+
+2026-11-30 86 → 2026-12-01 86（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `68597610e2ce` · [字段定义](../../DATASET.md)*

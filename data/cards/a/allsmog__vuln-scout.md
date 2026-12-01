@@ -42,6 +42,18 @@
 > L12: VulnScout's stable promise is an offline quick scan, shared `findings.json` with stable keys and hotspot-aware find
 > L79: |Joern, CodeQL, Slither, Trivy, Checkov deep analyzers|Beta when installed|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "allsmog/vuln-scout 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-11-30 26 → 2026-12-01 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `5a2d22015139` · [字段定义](../../DATASET.md)*

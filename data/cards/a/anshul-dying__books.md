@@ -40,6 +40,18 @@
 > L5: **139 books across 15 categories** — last organized November 2026.
 > L11: |ai-ml|10|ML systems, deep learning, AI, statistics|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anshul-dying/books 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `91e17ec53066` · [字段定义](../../DATASET.md)*

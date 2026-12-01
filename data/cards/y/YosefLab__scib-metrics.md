@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "YosefLab/scib-metrics 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "YosefLab/scib-metrics 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 97 --> 100
-    line [98, 99]
+    line [98, 99, 99]
 ```
 
-2026-10-28 98 → 2026-11-30 99（+1）
+2026-10-29 98 → 2026-12-01 99（+1）
 
 
 ---

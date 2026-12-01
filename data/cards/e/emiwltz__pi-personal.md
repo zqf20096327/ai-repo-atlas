@@ -41,6 +41,18 @@
 > L49:  Telegram, your terminal or a script write a message as a file into the port; your agent, pi in Herdr Core, takes o
 > L53: - **pi** is the agent, with its tools, extensions, skills and MCP servers.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emiwltz/pi-personal 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3a4cfb3a47c0` · [字段定义](../../DATASET.md)*

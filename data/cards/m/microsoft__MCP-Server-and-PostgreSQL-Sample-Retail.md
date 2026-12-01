@@ -44,13 +44,13 @@ Microsoft 维护的示例项目，演示如何构建并部署一个 Model Contex
 
 ```mermaid
 xychart-beta
-    title "microsoft/MCP-Server-and-PostgreSQL-Sample-Retail 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-30"]
+    title "microsoft/MCP-Server-and-PostgreSQL-Sample-Retail 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
     y-axis "stars" 19 --> 24
-    line [21, 22, 20, 23, 22, 22]
+    line [22, 20, 23, 22, 22]
 ```
 
-2026-10-27 21 → 2026-11-30 22（+1）
+2026-10-28 22 → 2026-12-01 22（+0）
 
 
 ---

@@ -41,6 +41,18 @@ google-antigravity/antigravity-cli 的 fork，提供针对 AGY.EXE 的二进制�
 > L44: |Layer|Description|Patches|
 > L53: |Instruction Modes|17 runtime mode strings (SINGLE, STRICT, CAUTIOUS, etc.)|~25 instances|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ana-joker/antigravity-uncensored 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `85f8835c6d5c` · [字段定义](../../DATASET.md)*

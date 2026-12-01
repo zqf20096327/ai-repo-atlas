@@ -40,6 +40,18 @@ cu2rec 是一个基于 CUDA 的矩阵分解库，通过实现并行随机梯度�
 > L3: cu2rec is a Matrix Factorization library designed to accelerate training Recommender Systems models using GPUs in CU
 > L27: The makefile compiles for compute capability 5.2. If you have a GPU that does not support that, please change it to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nickgreenquist/cu2rec 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-30 15 → 2026-12-01 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `31cdea5b74b3` · [字段定义](../../DATASET.md)*

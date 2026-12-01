@@ -41,6 +41,18 @@
 > L17: - **官方 API 合规导入**：通过 Antigravity 官方 `ConversationService` 倒序创建对话，保证你最近活跃的对话排在侧边栏最上方，点开即可接着聊。
 > L131: - **纯本地运行**：所有解析与归档完全在本机完成，不向任何第三方上传数据。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kuangre123/antigravity-chat-importer 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ae5615eb6d72` · [字段定义](../../DATASET.md)*

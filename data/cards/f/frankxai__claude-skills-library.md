@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankxai/claude-skills-library) · [官网](https://frankx.ai/products/agentic-creator-os?utm_source=github&utm_medium=repo&utm_campaign=claude-skills-library) · 个人维护
 
-**面向 Claude Code 等 6 种运行时的 114 条 Agent 技能库与 7 个强制包**
+**给 Claude Code 及支持 skills 的运行时提供 117 个 Agent 技能与 8 个执行包**
 
-由 FrankX 维护的 Agent Skills 公共库：收录 114 个自包含 SKILL.md 技能文件夹，覆盖 AI 编排、MCP、前端、代码评审、创作生产等 11 类，可在 Claude Code、OpenCode、Codex CLI、Gemini CLI 等 6 种技能感知运行时使用；另有 7 个强制包，通过 hooks、CI 脚本等方式把技能约束变成默认门槛。README 自述局限：尚无 evals 证据，且 Anthropic 参考技能未附 commit pin。安装方式为 Claude Code 插件市场、npx skills 命令或 git clone 复制。
+收录 117 个自包含 SKILL.md 技能（按 11 类组织）和 8 个可安装的 enforcement pack 的技能库：技能按描述触发，为 agent 注入 MCP 架构设计、代码评审、Next.js、创意制作等领域指引；pack 则以 hooks、CI 脚本、漂移检查等方式把建议变成强制门禁，如 UI 变更需审计、PR 按风险分类、例行任务须产出持久化结果。第三方技能固定到上游 commit 并可再同步，README 计数由 CI 校验。面向使用 Claude Code 或兼容 skills 运行时的开发者与团队。28 个技能带 eval suite，但均未发布运行结果。
 
 ## 筛选速览
 
@@ -16,43 +16,42 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 114 个 SKILL.md 技能，frontmatter 经 CI 校验，11 类目录
-- 7 个强制包：hooks 拦截、CI 漂移检查、fail-closed 分类器
-- 第三方技能 pin 到上游 commit，README 计数在 CI 中与目录树核对
-- 提供 6 种运行时（Claude Code/OpenCode/Codex CLI/Gemini CLI 等）适配指南
+- 117 个自包含 SKILL.md 技能，按 11 个类别组织并由 CI 校验计数
+- 8 个 enforcement pack，以 hooks/CI 脚本/漂移检查强制执行门禁
+- 第三方技能固定到上游 commit 并附带许可，可再同步
+- 提供 Claude Code plugin、skills.sh（npx）与 git clone 三种安装方式
 
 ## 适用场景
 
-- 为 Claude Code 等 coding agent 按需安装领域技能
-- 在 CI 中用强制包拦截缺少审计证据的完成声明
-- 给 agent 增加 MCP 架构设计、代码评审等专家知识
+- 为 Claude Code 安装 MCP、代码评审、前端等领域技能
+- 给团队的仓库装上门禁，阻止无证据的"已完成"交付
+- 为定时运行的 agent 接入必须写盘的 digest 原语
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: ### 114 Agent Skills for every skills-aware runtime, and 7 enforcement packs for Claude Code
-> L66: |**Skills**|114 self-contained `SKILL.md` folders. Spec-validated frontmatter, trigger-rich descriptions, deep guid
-> L183: ## Works with six runtimes
+> L89: |**Skills**|117 self-contained `SKILL.md` folders. Spec-validated frontmatter, trigger-rich descriptions, deep guid
+> L152: `scripts/generate_catalog.py`. **117 skills** across 11 categories.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "frankxai/claude-skills-library 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-23", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-23", "2026-11-28", "2026-12-01"]
     y-axis "stars" 45 --> 52
     line [47, 46, 47, 48, 49, 51, 51]
 ```
 
-2026-10-28 47 → 2026-11-30 51（+4）
+2026-10-29 47 → 2026-12-01 51（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `866e6fe32ae2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `f20c7549e7c9` · [字段定义](../../DATASET.md)*

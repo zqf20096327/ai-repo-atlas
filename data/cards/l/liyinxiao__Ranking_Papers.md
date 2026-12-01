@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · 推送 2026-11-29 · [GitHub](https://github.com/liyinxiao/Ranking_Papers) · 个人维护
 
-**搜索排序/推荐系统论文与演讲的个人收藏清单**
+**给搜索/推荐排序从业者提供的论文与演讲集合**
 
-个人维护的论文和演讲聚合清单，主题为搜索排序与推荐系统：收录 Amazon Music、YouTube、Airbnb、Netflix、Instagram 等案例的公开演讲链接，并附作者对 Deep Neural Networks for YouTube Recommendations、Airbnb Search、FAISS、Pointer Networks、加权 Logistic Regression（期望观看时长建模）、HSTU、DCN v1/v2 等论文的个人笔记与推导。清单标注为持续更新，无代码或安装方式，面向研究者与算法工程师阅读。
+作者个人维护的论文与演讲链接清单，聚焦搜索排序与推荐系统领域：收录 Amazon Music、YouTube、Airbnb、Netflix、Instagram 等工业界的分享链接，并附作者对 DLRM、FAISS、Pointer Networks、加权 LR 预测观看时长、HSTU、DCN v1/v2、GloRank 等论文的个人笔记与推导。内容持续更新，纯文档形式，无代码与安装步骤。
 
 ## 筛选速览
 
@@ -20,37 +20,37 @@
 
 ## 能力要点
 
-- 收录多家公司搜索/推荐主题的公开演讲链接
-- 附论文个人笔记，含公式推导（如加权 LR 期望观看时长）
-- 覆盖 FAISS、DLRM、HSTU、DCN 等经典模型
+- 工业界搜索排序/推荐系统演讲链接合集（YouTube/Airbnb/Airbnb/Netflix 等）
+- 附作者对多篇经典论文的个人笔记与数学推导
+- 覆盖观看时长建模、FAISS 加速、DCN 交叉网络、HSTU 等主题
 
 ## 适用场景
 
-- 系统梳理搜索排序与推荐系统方向的经典论文
-- 查阅工业界案例（YouTube/Airbnb/Netflix 等）的实践经验
-- 参考作者对论文要点的笔记与推导
+- 查找工业界搜索排序与推荐系统的实践分享
+- 结合笔记理解排序模型的训练与推理细节
+- 准备推荐系统方向的面试或学习路径
 
 ## 场景标签
 
-`推荐系统` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: Search Ranking Papers
 > L3: Collection of papers that I have personally found helpful for search ranking / recommendation systems (updating).
-> L30: ## My personal notes / ideas on papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "liyinxiao/Ranking_Papers 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-10-28 52 → 2026-11-30 52（+0）
+2026-10-29 52 → 2026-12-01 52（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3e9cf80f5ce6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `244529f34940` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L18: Eidoloom Studio is an AI agent harness with a code editor around it, in your browser. The harness is everything tha
 > L68:  Your browser talks to studio.py over HTTPS. Inside studio.py is the harness: the agent loop, tools, approvals, und
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tzivaeris/eidoloom-studio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d664490f005f` · [字段定义](../../DATASET.md)*

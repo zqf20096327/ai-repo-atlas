@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "upstash/radio-hackernews 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "upstash/radio-hackernews 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 22 --> 25
-    line [24, 23]
+    line [24, 23, 23]
 ```
 
-2026-10-28 24 → 2026-11-30 23（-1）
+2026-10-29 24 → 2026-12-01 23（-1）
 
 
 ---

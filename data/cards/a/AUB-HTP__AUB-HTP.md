@@ -41,6 +41,18 @@
 > L16: - **Scikit-learn compatible** `AlphaStableLinearRegressor` Linear regressor for Alpha Stable distributed data
 > L131: `AlphaStableLinearRegressor` is built for data with alpha stable noise, where ordinary least squares would get thr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AUB-HTP/AUB-HTP 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `44b4102dc435` · [字段定义](../../DATASET.md)*

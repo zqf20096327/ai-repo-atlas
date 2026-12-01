@@ -42,6 +42,18 @@ KumoKG 将任意语料转换为带逐字引文出处的双时态知识图谱：�
 > L5: KumoKG turns any corpus into a provenance-grounded, bi-temporal knowledge graph, puts a human in the loop
 > L152: |`query`|GraphRAG: `local` (BM25 neighbourhood), `ppr` (ontology-constrained multi-hop), `lazy-global` (communitie
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HimanshuMohanty-Git24/kumokg 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `98c17e83943a` · [字段定义](../../DATASET.md)*

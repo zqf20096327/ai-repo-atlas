@@ -42,6 +42,18 @@
 > L34: - 🖼️ **Image → 3D** — single photo to watertight mesh (GLB / OBJ / STL / PLY)
 > L42: - 🤖 **MCP server** — connect AI agents (Claude Desktop, Cline, Cursor) to generate 3D models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yaromir-Anokhin/MeshForge3D 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `183c3443662f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/mongodb-developer/MongoDB-ADK-Agents) · 组织维护
 
-**用 Google ADK 和 MongoDB 向量搜索搭建的 AI 购物 agent 示例**
+**基于 Google ADK 与 MongoDB 的示例购物 Agent**
 
-MongoDB 官方开发者组织发布的示例项目：基于 Google ADK 构建食品杂货购物 agent，用 Gemini 嵌入与 MongoDB Atlas Vector Search 做商品语义检索，支持按品类预过滤，并通过 MongoDB 管理购物车与数量。附 27,555 条商品数据集、嵌入生成与向量索引脚本，另有讲师引导的 workshop 目录。限制：需要 Gemini API key 与 Atlas 集群，免费 M0 层需裁剪数据子集；购物车 username 以普通参数传递，生产环境需改从会话读取身份。
+一个用 Google ADK 与 MongoDB Vector Search 构建的杂货购物 Agent 示例项目：以语义方式查找商品、回答商品相关问题并管理购物车（含数量）。使用 Gemini 生成嵌入与驱动 Agent，配套 27,555 条商品数据集、嵌入生成脚本、向量搜索索引创建脚本，以及 `adk web` 启动方式。README 同时面向教程场景提供 workshop 起始与解答文件。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ MongoDB 官方开发者组织发布的示例项目：基于 Google ADK 构建食
 
 ## 能力要点
 
-- MongoDB Vector Search + Gemini 嵌入的商品语义搜索
-- 品类预过滤可将搜索限定到单一店铺分区
-- 提供嵌入生成与向量索引脚本（可断点重跑）
-- 附 27,555 条商品数据集与 workshop 实验材料
+- 基于 Google ADK 与 MongoDB Vector Search 的商品语义搜索
+- 按类别预过滤缩小搜索范围
+- 嵌入脚本可断点重跑，已有向量的文档自动跳过
+- 附带 instructor-led workshop 的起始与解答文件
 
 ## 适用场景
 
-- 学习如何用 ADK + MongoDB 向量搜索构建 agent
-- 参考 RAG/语义检索与购物车工具的组合实现
-- 作为讲师引导的动手实验教材
+- 学习 Google ADK 构建购物类 Agent
+- 演示 MongoDB Vector Search 与 Gemini 嵌入的组合用法
+- 在免费 Atlas 集群上跑通语义搜索示例
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `教程课程` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@ MongoDB 官方开发者组织发布的示例项目：基于 Google ADK 构建食
 ```mermaid
 xychart-beta
     title "mongodb-developer/MongoDB-ADK-Agents 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
     y-axis "stars" 46 --> 50
     line [47, 48, 47, 48, 49, 49]
 ```
 
-2026-10-28 47 → 2026-11-30 49（+2）
+2026-10-29 47 → 2026-12-01 49（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `7a2012a53590` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `64a1fb970dcd` · [字段定义](../../DATASET.md)*

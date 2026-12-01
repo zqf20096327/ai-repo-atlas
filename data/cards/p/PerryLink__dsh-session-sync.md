@@ -1,10 +1,10 @@
 # PerryLink/dsh-session-sync
 
-⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
+⭐ 46 · JavaScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 组织维护 · 中文 README
 
-**DSH 会话的跨设备 git 同步插件：冲突时双方保留**
+**给 DeepSeek Harness 用户的跨设备会话同步插件**
 
-DeepSeek Harness（DSH）插件，将会话存储镜像到用户自控的专用 git 仓库实现跨设备同步：提供 /sync 命令与 sync_* 工具（status/diff/log/pull/push），变更操作经确认门控。核心机制是仅追加的三方合并——出现分歧时本地保留、远端保存为 fork 文件，从不静默覆盖，git 不 force-push/rebase。支持启动拉取、回合结束推送等自动模式，可选 age 加密后端加密远端镜像内容。需 DSH 环境与 git。
+面向 DeepSeek Harness 的主机端插件：把 $DSH_HOME/sessions 按不透明字节镜像进专用 git 工作树并推送到用户自己的远端；拉取时逐文件做 append-only 三方合并，分歧时两边都保留（远端版本存为 fork 文件），绝不强推或静默覆盖。提供 /sync 命令与 sync_status/sync_pull/sync_push 工具，写操作经确认门，可选 age 加密后端。需要 git 可执行文件与 subprocess 服务，无云服务。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ DeepSeek Harness（DSH）插件，将会话存储镜像到用户自控的专用 
 
 ## 能力要点
 
-- /sync 命令与 sync_pull/sync_push 工具，读写分离且写操作经确认门控
-- 仅追加冲突解决：分歧双方都保留（fork 文件），从不静默覆盖
-- 同步到用户自控的 git 远端，无云服务、不存凭证，输出脱敏
-- 可选 age 加密后端保护远端镜像内容
+- append-only 三方合并：分歧两边都留，fork 文件永不被删除或覆盖
+- /sync 命令与 sync_* 工具两套同步入口，写操作走确认门
+- 可选 backend: encrypted 的 age 加密，缺失时显式告警并降级明文
+- cwdMap 路径投影支持 Windows↔Linux 跨平台会话恢复
 
 ## 适用场景
 
-- 在多台设备间同步我的 DSH 会话记录
-- 冲突时不想丢任何一边的对话回合
-- 把会话镜像到私有 git 仓库且内容加密
+- 在两台设备之间同步 DeepSeek Harness 会话记录
+- 用自己控制的私有 git 仓库存放会话，不经第三方云服务
+- 需要对会话远端副本做加密同步的场景
 
 ## 场景标签
 
- · 领域:AI Agent 基础设施/同步工具
+ · 领域:开发者工具/AI Agent 会话管理
 
 ## 证据(README 行号)
 
-> L7: **Cross-device session sync for DeepSeek Harness — a dedicated git mirror of your session store.**
-> L65: `dsh-session-sync` mirrors your DSH session store into a dedicated git worktree and syncs it to a remote **you** co
-> L68: - **`sync_status` / `sync_pull` / `sync_push` tools** — the same surface for the model, inside a turn.
+> L9: 面向 DeepSeek Harness 的纯主机端同步插件：会话文件按不透明字节复制，append-only 三方合并，远端由你选（默认明文 git，可选 age 加密），无云服务、无第三方存储。
+> L40: `dsh-session-sync` 把 DSH 会话存储（`$DSH_HOME/sessions`）镜像到一个专用 git 工作树，再同步到**你自己**控制的远端：没有云服务，没有第三方存储。会话文件按不透明字节复制，插件从不
+> L87: - **`/sync` 命令** —— `status`（分支、脱敏后的远端、领先/落后、未提交文件、fork 文件）、`diff`、`log`、`pull`、`push`、`help`。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-session-sync 星数(近 19 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 19 --> 48
-    line [24, 25, 26, 21, 28, 29, 30, 32, 33, 34, 35, 37, 39, 40, 41, 42, 43, 45, 46]
+    line [25, 26, 21, 28, 29, 30, 32, 33, 34, 35, 37, 39, 40, 41, 42, 43, 45, 46, 46]
 ```
 
-2026-10-28 24 → 2026-11-30 46（+22）
+2026-10-29 25 → 2026-12-01 46（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `672977faa919` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9b10bb550635` · [字段定义](../../DATASET.md)*

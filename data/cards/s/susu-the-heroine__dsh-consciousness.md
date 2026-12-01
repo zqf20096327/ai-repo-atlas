@@ -41,6 +41,18 @@
 > L55: 自带自研向量模型（102.2M 参数、512 维，int8 98.9 MB），语义比对全在本机算，一个字都不出你这台电脑。
 > L205: 二、只在 DeepSeek Harness 的桌面 Web 端验过，Windows 上。别的宿主、别的平台、别的版本，没验。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "susu-the-heroine/dsh-consciousness 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4034e9ad3967` · [字段定义](../../DATASET.md)*

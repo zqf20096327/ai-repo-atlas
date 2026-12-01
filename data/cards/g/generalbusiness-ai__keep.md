@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/generalbusiness-ai/keep) · [官网](https://docs.keepnotes.ai/guides/quickstart/) · 组织维护
 
-**给 AI agent 的反思式记忆系统：语义存储与检索基础设施**
+**为 AI agent 提供反思式语义记忆存储与检索的工具**
 
-面向 AI agent 的记忆工具：将笔记、文件、URL、PDF、音视频等内容摄取后自动摘要、嵌入、打标签，支持语义相似度、BM25 全文与图遍历三种检索；带 `_inverse` 声明的标签可转为图的边（如 speaker/author/cites），形成可导航的知识图。以 CLI 与 MCP 接口提供，含引导 agent 反思实践（行动前中后检查意图、记录学习）的技能指令。可完全本地运行（MLX/Ollama）或使用 API 供应商，另有托管服务。
+keep 是一个面向 AI agent 的记忆系统：将笔记、文件、URL、音视频等内容在写入时做摘要、嵌入与打标，支持语义相似、BM25 全文与图遍历三种检索方式；标签可声明逆关系成为可导航的边，检索时自动触发常驻查询。通过 CLI 与 MCP 接口对外提供，附带教 agent 反思实践的技能指令。可完全本地运行（MLX/Ollama），也可配置模型 API 或使用托管服务。首次运行向导自动检测已有 API key、本地 Ollama 与 agent 工具并安装钩子。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 摄取时自动摘要、嵌入、打标签，支持文本/PDF/Office/音频/图像等多格式
-- 边标签机制：标签可转为带反向链接的图关系，支持图遍历深搜
-- CLI 与 MCP 接口，集成 Claude Code/Copilot/LangChain/OpenClaw 等十余种 agent 工具
-- 完全本地可运行（Ollama/MLX），无需 API key
+- 写入时自动摘要、嵌入、打标，支持文本/PDF/HTML/Office/音频/图像
+- 边标签机制：标签声明逆关系成为可导航图边（speaker、references 等）
+- 语义、BM25、图遍历三种检索，git 提交可被索引为笔记
+- 提供 MCP 服务器与多种编码工具集成（Claude Code、VS Code Copilot、LangChain 等）
 
 ## 适用场景
 
-- 为我的 coding agent 配置跨会话记忆与反思实践
-- 把项目文档、笔记、git 提交建成可语义检索的知识库
-- 通过 MCP 让任意 agent 客户端接入统一记忆存储
+- 让 agent 跨会话记住承诺、学习与项目上下文
+- 按语义与关系图检索个人或项目笔记、文件与 URL
+- 为编码 agent 安装记忆插件与 MCP 服务
+- 无 API key 的本地化记忆存储（Ollama/MLX）
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: It includes skill instructions for reflective practice, and a powerful semantic memory system with command-line and 
 > L40: keep is designed as a skill for AI agents — a practice, not just a tool. The skill instructions teach agents to ref
 > L61: |**Any MCP client**|Stdio server with 3 tools (`keep_flow`, `keep_prompt`, `keep_help`)|
+> L78: The first run launches an interactive wizard: it picks up any API keys you have in the environment, detects Ollama 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "generalbusiness-ai/keep 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    title "generalbusiness-ai/keep 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 39 --> 42
-    line [41, 40, 41]
+    line [41, 40, 41, 41]
 ```
 
-2026-10-28 41 → 2026-11-30 41（+0）
+2026-10-29 41 → 2026-12-01 41（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `146adbe31ef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `37da58550ae1` · [字段定义](../../DATASET.md)*

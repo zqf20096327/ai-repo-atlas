@@ -45,13 +45,13 @@ DataParasite 面向需要为长实体列表采集结构化数据的研究者：�
 
 ```mermaid
 xychart-beta
-    title "mengysun/DataParasite 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "mengysun/DataParasite 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 100 --> 103
-    line [102, 101]
+    line [102, 101, 101]
 ```
 
-2026-10-28 102 → 2026-11-30 101（-1）
+2026-10-29 102 → 2026-12-01 101（-1）
 
 
 ---

@@ -44,13 +44,13 @@ Supadata 官方的 MCP 服务器，供 Claude、ChatGPT、Cursor 等 AI 客户�
 
 ```mermaid
 xychart-beta
-    title "supadata-ai/mcp 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-21", "2026-11-30"]
+    title "supadata-ai/mcp 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-21", "2026-11-30", "2026-12-01"]
     y-axis "stars" 62 --> 66
-    line [63, 64, 65]
+    line [63, 64, 65, 65]
 ```
 
-2026-10-28 63 → 2026-11-30 65（+2）
+2026-10-29 63 → 2026-12-01 65（+2）
 
 
 ---

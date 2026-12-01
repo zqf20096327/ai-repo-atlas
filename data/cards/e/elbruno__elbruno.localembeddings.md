@@ -2,9 +2,9 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/elbruno.localembeddings) · 个人维护
 
-**.NET 本地文本嵌入生成库，基于 ONNX Runtime 离线运行**
+**给 .NET 开发者的本地 ONNX 文本嵌入生成库**
 
-面向 .NET 开发者的本地嵌入生成库：通过 ONNX Runtime 在本机运行推理生成文本与图像嵌入，无需外部 API 调用。实现 Microsoft.Extensions.AI 的 IEmbeddingGenerator 接口，支持 HuggingFace sentence-transformer 模型、Microsoft Harrier-OSS-v1、Google EmbeddingGemma 2（仅文本）及 CLIP 图像嵌入，模型自动下载缓存。提供 Kernel Memory、VectorData、Blazor 组件等伴随包及 NPU 加速包（DirectML/OpenVINO/QNN）。要求 .NET 8.0 或 10.0 SDK。
+基于 ONNX Runtime 与 Microsoft.Extensions.AI 抽象的 .NET 库，在本机生成文本嵌入，无需外部 API 调用。以 NuGet 包分发（核心包及 Harrier、EmbeddingGemma、Kernel Memory、VectorData、Blazor 组件、NPU 等配套包），实现 IEmbeddingGenerator 接口，支持 HuggingFace sentence-transformer 模型下载与本地缓存、DI 集成、余弦相似度与语义搜索辅助方法，提供批量与线程安全生成。限制：.NET Framework 需 64 位进程，Windows 需 VC++ 运行库。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- ONNX Runtime 本机推理，实现 IEmbeddingGenerator 接口
-- 支持 HuggingFace、Harrier、EmbeddingGemma 2、CLIP 等多种模型
-- 内置内存向量存储与余弦相似度/语义搜索辅助 API
-- 提供 Kernel Memory / VectorData / Blazor 组件及 NPU 加速伴随包
+- 本地 ONNX 推理生成文本嵌入，无需外部 API 调用
+- 实现 Microsoft.Extensions.AI 的 IEmbeddingGenerator 接口，支持 DI
+- 支持 Harrier、EmbeddingGemma 2 及 HuggingFace sentence-transformer 模型
+- 提供 Kernel Memory/VectorData 适配与 9 个 Blazor 组件
 
 ## 适用场景
 
-- 在 .NET 应用中离线生成文本嵌入构建 RAG
-- 本地语义搜索与相似度比较
-- 为 Kernel Memory 或 VectorData 管道提供本地嵌入后端
+- 在 .NET 应用中离线生成文本嵌入
+- 不依赖云服务的 RAG 语义搜索
+- 接入 Kernel Memory 或 Microsoft.Extensions.VectorData 构建检索管线
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: A .NET library for generating text embeddings locally using ONNX Runtime and Microsoft.Extensions.AI abstractions —
 > L22: - **Local Embedding Generation** — Run inference entirely on your machine using ONNX Runtime
+> L24: - **Microsoft.Extensions.AI Integration** — Implements `IEmbeddingGenerator<string, Embedding<float>>`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "elbruno/elbruno.localembeddings 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-12-01"]
     y-axis "stars" 41 --> 48
     line [43, 42, 44, 45, 46, 47, 47]
 ```
 
-2026-10-28 43 → 2026-11-30 47（+4）
+2026-10-29 43 → 2026-12-01 47（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0df073162068` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6667400b797e` · [字段定义](../../DATASET.md)*

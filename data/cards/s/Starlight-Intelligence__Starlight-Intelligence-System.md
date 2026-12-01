@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Starlight-Intelligence/Starlight-Intelligence-System 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-30"]
+    title "Starlight-Intelligence/Starlight-Intelligence-System 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-30", "2026-12-01"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-10 10 → 2026-11-30 12（+2）
+2026-11-10 10 → 2026-12-01 12（+2）
 
 
 ---

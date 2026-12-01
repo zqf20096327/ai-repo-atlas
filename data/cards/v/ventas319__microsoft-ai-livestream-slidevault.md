@@ -47,12 +47,12 @@ AI Tidepool 是围绕 AI LiveStream Series 的社区策展仓库：将每场直�
 ```mermaid
 xychart-beta
     title "ventas319/microsoft-ai-livestream-slidevault 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-10-28 56 → 2026-11-30 56（+0）
+2026-10-29 56 → 2026-12-01 56（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "btcgallon/life-guide 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-11-30"]
+    title "btcgallon/life-guide 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-15 3 → 2026-11-30 4（+1）
+2026-11-15 3 → 2026-12-01 4（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # haplollc/Gepetto
 
-⭐ 44 · Swift · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/Gepetto) · 组织维护
+⭐ 44 · Swift · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haplollc/Gepetto) · 个人维护
 
-**SwiftUI 库：可人工接管的人机协作浏览器 Agent（iOS/macOS）**
+**iOS/macOS 浏览器 agent 库：小模型驱动真实 WKWebView，人可随时接管**
 
-面向开发者的 Swift 包：提供驱动真实 WKWebView 的浏览器 Agent，模型按步骤读取页面可交互元素列表、以 JSON 输出动作，代理执行并反馈变化。内置人工接管机制（暂停/接管/交还）、敏感操作审批（购买/发送/删除先询问）、隐私防护（密码与支付字段不进入模型）。模型侧通过 GepettoAIEngine 协议接入，支持 llama.cpp、MLX、Apple Foundation Models 或任意 HTTP API；小模型友好的单步压缩提示与宽容 JSON 解析。需 iOS 16+/macOS 13+、Swift 5.9。
+Swift Package 形式的浏览器自动化 agent 库，面向 iOS/macOS 开发者。由符合 GepettoAIEngine 协议的模型（llama.cpp、MLX、Apple Foundation Models 或任意 HTTP API）逐步读取页面元素、输出 JSON 动作并驱动真实 WKWebView。提供 SwiftUI 面板展示光标、时间线与暂停/接管/停止控件；密码、卡号等敏感字段不进入模型，购买/发送/删除类动作默认先经人批准，验证码与支付表单自动移交用户。需 Swift 5.9、Xcode 15+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 驱动真实 WKWebView，逐步读取页面并以 JSON 动作执行
-- 人工随时接管/交还机制，验证码与支付表单自动交还给人
-- 敏感操作（购买/发送/删除）默认先审批，账户变更默认阻止
-- GepettoAIEngine 协议兼容 llama.cpp/MLX/Apple Foundation Models/HTTP API
+- 模型逐步读取页面元素并以 JSON 选择动作，驱动真实 WKWebView
+- 人可随时暂停或接管页面，接管摘要只按标签报告字段、不含输入值
+- 敏感动作（购买/发送/删除）默认需人批准，账户变更默认阻断
+- 支持 Apple Foundation Models 及 llama.cpp/MLX/HTTP API 等自定义引擎
 
 ## 适用场景
 
-- 在 iOS/macOS 应用中嵌入可用自然语言驱动的浏览器自动化
-- 需要人工介入登录、验证码、支付环节的代理任务
-- 用 Apple 端侧模型做不出设备的本地浏览代理
+- 在 iOS/macOS 应用中嵌入能自动浏览网页的 agent
+- 让 agent 填表、跨站调研并在登录/支付时交接给用户
+- 基于小模型在设备端运行浏览器任务，数据不出设备
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L58: `model` is anything that conforms to `GepettoAIEngine`, one streaming function. It works with llama.cpp, MLX, Apple
-> L54: let agent = BrowserAgent()
-> L18: Gepetto drives a real `WKWebView` from one sentence. Each step the model reads the page as a short numbered list of
+> L2: A browser agent for iOS and macOS that a person can take over at any time, driving a real WKWebView with small on-de
+> L37: Gepetto drives a real `WKWebView` from one sentence. Each step the model reads the page as a short numbered list of
+> L77: `model` is anything that conforms to `GepettoAIEngine`, one streaming function. It works with llama.cpp, MLX, Apple
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "haplollc/Gepetto 星数(近 5 点)"
-    x-axis ["2026-10-26", "2026-10-30", "2026-11-08", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-27", "2026-10-30", "2026-11-08", "2026-11-28", "2026-12-01"]
     y-axis "stars" 39 --> 45
     line [40, 41, 43, 44, 44]
 ```
 
-2026-10-26 40 → 2026-11-30 44（+4）
+2026-10-27 40 → 2026-12-01 44（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f365b4734de7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6771acb63325` · [字段定义](../../DATASET.md)*

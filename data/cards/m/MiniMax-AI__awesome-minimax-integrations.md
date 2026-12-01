@@ -43,13 +43,13 @@ MiniMax 维护的第三方应用集成清单：罗列接入 MiniMax 多模态 AP
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/awesome-minimax-integrations 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
+    title "MiniMax-AI/awesome-minimax-integrations 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
     y-axis "stars" 79 --> 83
-    line [80, 81, 80, 81, 82, 82]
+    line [81, 80, 81, 82, 82]
 ```
 
-2026-10-28 80 → 2026-11-30 82（+2）
+2026-10-29 81 → 2026-12-01 82（+1）
 
 
 ---

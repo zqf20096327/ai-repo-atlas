@@ -41,6 +41,18 @@ Helios Collective 是一个构建在 Model Context Protocol 上的知识合成�
 > L14: Ask a question about a place, for example "When is the rainy season in Khon Kaen?". Helios plans research questions
 > L30: - **MCP gateway.** It handles server discovery, descriptor pinning, signed per-run grants, JSON-Schema validation a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rasidi3112/helios 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-30 6 → 2026-12-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a6119f3bebc2` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ OctoBot 的量化框架：用 Python 编写交易策略脚本，加载任意技�
 ```mermaid
 xychart-beta
     title "Drakkar-Software/OctoBot-Script 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-10-28 50 → 2026-11-30 50（+0）
+2026-10-29 50 → 2026-12-01 50（+0）
 
 
 ---

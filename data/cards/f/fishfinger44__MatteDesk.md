@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
 
-**浏览器中的 VFX 抠像工具：AI 生成多对象 alpha matte 并导出**
+**给 VFX 抠像师的浏览器端交互抠像/roto 工具，批量生成 alpha matte**
 
-面向 VFX 合成的交互式抠像/roto 工具，在浏览器中运行：先检测并修复损坏的 plate 帧，再通过 SAM3.1、CoTracker3、MatAnyone2、VideoMaMa、ViTMatte/BiRefNet、LTX-2.5 等模型（经 ComfyUI）为多个对象生成整镜头 alpha matte，艺术家仅修正问题帧；提供逐帧 QA、边缘带控制、手动 Final Touch 与 Nuke/After Effects 导出。含 REST API 与 CLI 供 AI agent 与脚本调用，全部本地运行无需云与 LLM。提供 Windows 安装包，要求 Windows 10/11 与 NVIDIA GPU。
+面向影视特效合成的交互式抠像工具：先检测并修复损坏的底片帧（曝光跳变、坏帧、重复帧），再用 SAM3.1 按文本或点选提示在整段镜头中传播对象核心掩码，经 CoTracker3 笔刷修正、MatAnyone2/VideoMaMa 边缘细化、可选 LTX-2.5 生成式 alpha 等阶段，导出 EXR/PNG alpha 及 Nuke (.nk) 与 After Effects 数据。0.60 版新增视频 cleanup（对象移除/替换）。提供 Windows 安装包、REST API 与 CLI 供 AI agent 与管线脚本调用，全部本地运行，无需云端与 LLM。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- plate 检测与修复（缺失/曝光跳变/位移/重复帧，四种修复方法）
-- 多模型流水线生成整镜头多对象 alpha matte（SAM3.1/CoTracker3/MatAnyone2/VideoMaMa/BiRefNet/ViTMatte/LTX-2.5）
-- 导出 EXR/PNG alpha、Nuke .nk 与 multichannel EXR、outputs.json 数据契约
-- 本地 REST API 与 CLI 供 AI agent（如 Claude Code）调用，100% 本地无云
+- SAM3.1 文本/点选提示生成整镜头掩码，仅人工修正坏帧即前后重算
+- 底片检测修复：曝光跳变、位移、重复帧，支持 EXR/PNG/TIFF/DPX/MP4/MOV
+- 导出 Nuke 多通道 EXR 与 .nk 节点、After Effects 数据、outputs.json 数据契约
+- 本地 REST API + CLI（tools/md.py），AI coding agent 可开镜头、跑阶段、读进度、导出
 
 ## 适用场景
 
-- VFX 合成中替代逐帧手绘 roto，快速获得整镜头抠像
-- 修复损坏 plate 帧后在 Nuke/After Effects 中直接使用
-- 让 AI agent 或流水线脚本通过 API 批量跑抠像任务
+- 替代逐帧手动 roto，为合成生成多对象 alpha matte
+- 修复损坏底片序列并统一用于下游流程
+- 0.60 的 Cleanup 按掩码移除或替换视频中对象
+- AI agent 通过 REST API 在夜间队列中批量跑抠像阶段
 
 ## 场景标签
 
@@ -38,21 +39,21 @@
 ## 证据(README 行号)
 
 > L5: **An interactive tool for cutting objects out of shots – alpha, matte, roto – right in the browser.**
-> L9: `SAM3.1` · `CoTracker3` · `MatAnyone2` · `VideoMaMa` · `BiRefNet / ViTMatte` · `Sapiens2` · `LTX 2.5 Alpha Gen` · `C
-> L99: - **SAM3.1** finds the object from points or a text prompt in keyframes and propagates the core through the shot; c
+> L160: ### 🤖 API for AI agents and scripts
+> L67: The tool is **generic**: any project, any resolution, EXR / PNG / TIFF / DPX sequences or MP4 / MOV video.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fishfinger44/MatteDesk 星数(近 16 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-30"]
+    title "fishfinger44/MatteDesk 星数(近 15 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-01"]
     y-axis "stars" 27 --> 53
-    line [32, 34, 36, 37, 38, 29, 41, 42, 43, 44, 46, 47, 48, 50, 51, 51]
+    line [34, 36, 37, 38, 29, 41, 42, 43, 44, 46, 47, 48, 50, 51, 51]
 ```
 
-2026-10-28 32 → 2026-11-30 51（+19）
+2026-10-29 34 → 2026-12-01 51（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `54a742cfd2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a363f6bc2a98` · [字段定义](../../DATASET.md)*

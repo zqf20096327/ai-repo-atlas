@@ -2,15 +2,15 @@
 
 ⭐ 51 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/TheRealPSV/ha-openwebui-conversation) · 个人维护
 
-**Home Assistant 接入 OpenWebUI 的对话代理集成，支持联网搜索**
+**Home Assistant 的 OpenWebUI 对话代理集成，支持网络搜索**
 
-Home Assistant 自定义集成（经 HACS 安装），将 OpenWebUI 实例接入为对话代理：通过 Base URL 与 API Key 连接已有 OpenWebUI 服务，模型列表自动从 OpenWebUI 工作区同步，可选剥离 Markdown 以适配 HA 展示与 TTS。该代理不能控制家庭设备，仅可用于自动化对话。若 OpenWebUI 配置了 Web Search，可通过自定义句子触发联网搜索并让模型总结结果，搜索触发句需含 {query} 占位符。支持自定义 HTTP 请求头以穿过身份认证代理（如 Cloudflare Access）。代码基于 hass-ollama-conversation 仓库。
+面向 Home Assistant 用户的社区集成：将 OpenWebUI 服务接入为对话代理（Conversation Agent），可用于自动化流程；并提供 AI Task 实体生成自由文本或结构化数据（如自动化命名建议），支持视觉模型的图像附件。通过 OpenWebUI 的 Web Search 能力与可配置的触发语句执行网络搜索并汇总结果。限制：不能控制家居设备、不能作为句子触发器；不支持图像生成与 evaluate 实体；建议使用 OpenWebUI 中克隆的模型而非基础模型。通过 HACS 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Home Assistant 自定义集成（经 HACS 安装），将 OpenWebUI 实例接入
 
 ## 能力要点
 
-- 通过 Base URL/API Key 连接 OpenWebUI 服务，模型列表自动同步
-- 基于句子触发的联网搜索并由模型总结结果
-- Additional Headers 支持身份认证代理（如 Cloudflare Access）场景
-- Strip Markdown 选项适配 Home Assistant 展示与 TTS
+- 将 OpenWebUI 接入 Home Assistant 作为对话代理与 AI Task 实体
+- 基于可配置触发语句的网络搜索并模型汇总
+- 支持通过认证代理所需的附加 HTTP 头
+- 模型列表自动从 OpenWebUI 克隆模型中读取
 
 ## 适用场景
 
-- 在 Home Assistant 助手中使用 OpenWebUI 后端模型对话
-- 通过对话让助手搜索互联网并总结结果
-- 在自动化流程中调用 OpenWebUI 对话能力
+- 在 Home Assistant 自动化中调用 LLM 生成文本或结构化数据
+- 让语音助手按触发语句搜索网络并播报摘要
+- 为保存自动化时生成名称与描述建议
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ Home Assistant 自定义集成（经 HACS 安装），将 OpenWebUI 实例接入
 ## 证据(README 行号)
 
 > L9: The OpenWebUI integration adds a conversation agent powered by [OpenWebUI][openwebui] in Home Assistant.
-> L95: Options related to performing a web search with OpenWebUI. The agent will perform a web search through OpenWebUI an
+> L19: This integration also creates an **AI Task** entity that can generate free text or structured data through OpenWebU
+> L107: Options related to performing a web search with OpenWebUI. The agent will perform a web search through OpenWebUI a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TheRealPSV/ha-openwebui-conversation 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 49 --> 52
     line [50, 51, 51]
 ```
 
-2026-10-28 50 → 2026-11-30 51（+1）
+2026-10-29 50 → 2026-12-01 51（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `33b4a303ba89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e44efc022239` · [字段定义](../../DATASET.md)*

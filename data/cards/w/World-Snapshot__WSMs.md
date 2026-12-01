@@ -44,13 +44,13 @@ WSMs 是 World Snapshot Models（WSM v1，代号 Augustus）的官方实现：�
 
 ```mermaid
 xychart-beta
-    title "World-Snapshot/WSMs 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-30"]
+    title "World-Snapshot/WSMs 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-01"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-27 25 → 2026-11-30 26（+1）
+2026-11-27 25 → 2026-12-01 26（+1）
 
 
 ---

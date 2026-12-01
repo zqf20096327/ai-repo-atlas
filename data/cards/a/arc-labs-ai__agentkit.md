@@ -45,12 +45,12 @@ agentkit 是面向 Python 3.12+ 的 AI Agent 构建框架，核心是单一执�
 ```mermaid
 xychart-beta
     title "arc-labs-ai/agentkit 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-28 10 → 2026-11-30 10（+0）
+2026-10-29 10 → 2026-12-01 10（+0）
 
 
 ---

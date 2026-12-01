@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/BetaBots-LLC/callimachus) · [官网](https://callimachus.app) · 组织维护
 
-**本地索引并检索 11 种 AI 编码代理的对话历史**
+**为开发者本地索引并检索 13 种 AI 编码代理的会话历史**
 
-基于 Tauri 2 (Rust) + React 19 的桌面应用：将 Claude Code、Codex、Cursor、Gemini CLI、Qwen Code 等 11 种 AI 编码代理的对话线程统一索引到本地 SQLite，支持 BM25 关键词与 sqlite-vec 端侧语义向量混合检索；提供 CLI（cal）、MCP 服务器（21 个读写工具）与 VS Code / Cursor 扩展，多入口读取同一 index.db。另含多供应商应用内聊天、RAG 历史问答、TODO/决策蒸馏、线程-提交关联与项目记忆（写入 AGENTS.md/CLAUDE.md）。数据全部保留在本机，API 密钥存于系统钥匙串。macOS 的"Open in CLI"/"Resume"功能在其他平台暂不支持；Cline/Roo/Kilo 仅索引不可恢复。
+基于 Tauri 2（Rust/React）的本地应用，将 Claude Code、Codex、Cursor、Gemini CLI 等 13 种编码代理的会话索引到本地 SQLite 库，提供关键词（FTS5/BM25）与端侧语义（sqlite-vec）混合检索、文件路径检索、TODO 提取、需用户同意的 LLM 蒸馏记忆、按仓库的 AGENTS.md/钩子注入，并内置 MCP server、CLI 与 VS Code/Cursor 扩展。历史数据保留在本机；Ask 模式的 RAG 问答与蒸馏需配置 LLM 引擎。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 11 种 AI 编码代理历史统一进本地 SQLite，FTS5+BM25 与 sqlite-vec 端侧语义混合排序
-- 同一索引可经 CLI、MCP 服务器（21 个工具）、VS Code/Cursor 扩展访问
-- 多供应商聊天（Anthropic/OpenAI/Gemini/OpenRouter/Ollama/CLI 订阅），支持无 key 的本地 Ollama 与已登录 CLI
-- 项目记忆写入 AGENTS.md/CLAUDE.md 并可注入 Claude Code hook
+- 13 种编码代理会话统一索引到本地 SQLite，local-first
+- 关键词（BM25）+ 端侧语义相似度混合检索，支持 file:path 代码感知搜索
+- 记忆注入：AGENTS.md/CLAUDE.md 托管块与各代理的 session-start 钩子
+- 内置 provider-agnostic 聊天、MCP server、独立 CLI 二进制与 VS Code/Cursor 扩展
 
 ## 适用场景
 
-- 跨多个 AI 编码工具找回过去的对话、决策与解决方案
-- 让 agent 在会话中通过 MCP 检索自己的历史工作
-- 按项目沉淀决策、gotcha 与 TODO 形成可复用记忆
-- 统计各线程的 token 用量与费用估算
+- 跨工具检索自己过去与编码代理的对话记录
+- 把项目决策/坑点沉淀为记忆并注入各代理会话
+- 对历史会话做 RAG 问答并带引用溯源
+- 团队成员通过仓库内 JSONL 文件共享项目记忆
 
 ## 场景标签
 
-`RAG` `语义搜索` `Agent 记忆` · 领域:Agent 开发
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L10: > **Local index & search for your AI coding-agent threads** — across **11 tools** (Claude Code, Codex, Cursor, Gemi
-> L20: - **Indexes** every conversation from 11 coding agents into one local SQLite store — Claude Code, Codex, Cursor, Ge
-> L37: - **Surfaces to your agents** — a bundled MCP server (`callimachus-mcp`) exposes the index as tools any agent can c
+> L10: > **Local index & search for your AI coding-agent threads** across **13 tools** (Claude Code, Codex, Cursor, Gemini
+> L28: - **Indexes** every conversation from 13 coding agents into one local SQLite store: Claude Code, Codex, Cursor (the
+> L29: - **Searches** them with hybrid ranking: keyword (SQLite FTS5 / BM25) fused with on-device semantic similarity (sql
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BetaBots-LLC/callimachus 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-01"]
     y-axis "stars" 45 --> 51
     line [46, 47, 48, 49, 50, 49, 49]
 ```
 
-2026-10-28 46 → 2026-11-30 49（+3）
+2026-10-29 46 → 2026-12-01 49（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f19bd5ad873f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `a6f28b2b0d45` · [字段定义](../../DATASET.md)*

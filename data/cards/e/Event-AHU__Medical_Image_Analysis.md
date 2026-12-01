@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Event-AHU/Medical_Image_Analysis 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "Event-AHU/Medical_Image_Analysis 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 242 --> 245
-    line [243, 244]
+    line [243, 244, 244]
 ```
 
-2026-10-28 243 → 2026-11-30 244（+1）
+2026-10-29 243 → 2026-12-01 244（+1）
 
 
 ---

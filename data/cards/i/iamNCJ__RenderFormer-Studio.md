@@ -44,13 +44,13 @@ RenderFormer（SIGGRAPH 2025）与 RenderFormer-V2（ECCV 2026）的官方代码
 
 ```mermaid
 xychart-beta
-    title "iamNCJ/RenderFormer-Studio 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "iamNCJ/RenderFormer-Studio 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-01"]
     y-axis "stars" 38 --> 47
-    line [42, 43, 39, 45, 46]
+    line [42, 43, 39, 45, 46, 46]
 ```
 
-2026-10-28 42 → 2026-11-30 46（+4）
+2026-10-29 42 → 2026-12-01 46（+4）
 
 
 ---

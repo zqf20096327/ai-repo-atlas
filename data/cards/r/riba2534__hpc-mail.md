@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/riba2534/hpc-mail) · [官网](https://hpc.email) · 个人维护 · 中文 README
 
-**跑在 Cloudflare Workers 上的多域名多用户邮箱系统，AI Agent 可直接收发邮件**
+**给需要多域名接码的个人/团队：跑在 Cloudflare 上的无服务器邮箱系统**
 
-完全运行在 Cloudflare 上的邮箱系统：Email Routing 做 catch-all 收件（任意前缀地址即收即用、无需预建），Workers 处理，D1/KV/R2 存储，无传统 SMTP 服务器与 VPS。支持多域名多用户、地址认领制、回复/转发/附件、站内互投；外发任意外部地址需 Workers Paid 计划。验证码用正则同步提取，可选接入 OpenAI 兼容接口（如 DeepSeek）做兜底识别与邮件翻译。全套能力通过网页与开放 REST API 提供，站点根路径带 /skill.md 与 OpenAPI 3.1 描述，供 Claude/GPT 等 Agent 凭账号自行收发邮件、读验证码。面向希望零服务器自建邮箱并让 AI 代收邮件的个人开发者。限制：本地开发宿主机需 glibc ≥ 2.32；R2 开通需绑定支付方式。
+基于 Cloudflare Workers + Email Routing + D1/KV/R2 的多域名多用户邮箱系统，无 SMTP 服务器与 VPS。核心机制：任意域名 catch-all 即收即用，用户认领地址后收发；验证码用正则同步提取、可选大模型兜底，邮件详情可一键翻译中文；提供 /v1 REST API 与 /skill.md Agent 操作指南，配 OpenAPI 3.1 描述。限制：外发到外部地址需 Workers Paid 计划，日常收件基本落在免费额度内。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 多域名 catch-all 收件，任意前缀地址即收即用，无需预建
-- 验证码正则同步提取 + 可选 OpenAI 兼容大模型（如 DeepSeek）兜底识别
-- /skill.md 与 /v1/openapi.json 供 AI Agent 凭账号自行完成收发与读验证码全流程
-- 开放 REST API：API Key 支持 scope、限流、IP 白名单、调用审计
+- 多域名 catch-all，任意前缀地址即收即用，验证码自动提取并经 API 返回 verificationCode 字段
+- 站点提供 /skill.md Agent 操作说明与 OpenAPI 3.1 描述，AI Agent 拿账号即可收发邮件
+- 转发到外部邮箱（含中转降级）、飞书卡片、通用 Webhook 通知，push 到 main 自动部署
+- 开放 API 支持 Key scope、限流、IP 白名单与调用审计；账户支持 TOTP 两步验证
 
 ## 适用场景
 
-- 注册网站时现编临时邮箱地址接验证码，不需要预建邮箱
-- 让 Claude/GPT 等 Agent 拿到账号后替我收发邮件、读验证码
-- 零服务器自建多域名邮箱，日常用量落在 Cloudflare 免费额度内
+- 注册网站时现编一个地址接收验证码
+- 让 AI Agent 通过 API 自己收信、读验证码、回复邮件
+- 用多个自有域名搭建统一管理的多用户邮箱
+- 把收到的邮件转发/推送到常用通知渠道
 
 ## 场景标签
 
- · 领域:邮箱/Serverless 应用
+ · 领域:邮箱/自托管服务
 
 ## 证据(README 行号)
 
 > L28: HPC Mail 是一个完全跑在 Cloudflare 上的邮箱系统。它用 **Email Routing（收件）+ Workers（处理）+ D1 / KV / R2（存储）** 组合出，可选接入一个 OpenAI 兼容大模型（
-> L30: 把任意多个域名的 catch-all 指向它，**任何前缀的地址都即收即用**：`abc@your-domain.com`、`x123@another.com` 不需要预先创建，来信全部落库。用户「认领」一个地址后即可用它收发；系
 > L63: 这是 HPC Mail 与传统 webmail 最大的差异点：它把「让 AI 替你收发邮件」当成一等公民。
+> L65: - **`/skill.md`** — 部署后站点根路径直接提供一份按 Agent Skill 标准写的 API 操作指南，AI 拿到用户名密码即可照着完成登录、认领地址、收信、读验证码、发信、回复全流程
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "riba2534/hpc-mail 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30"]
+    title "riba2534/hpc-mail 星数(近 11 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-01"]
     y-axis "stars" 30 --> 43
-    line [31, 33, 34, 35, 31, 36, 37, 38, 40, 41, 42, 42]
+    line [33, 34, 35, 31, 36, 37, 38, 40, 41, 42, 42]
 ```
 
-2026-10-28 31 → 2026-11-30 42（+11）
+2026-10-29 33 → 2026-12-01 42（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `028396f0fbb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `7cc0b05938e0` · [字段定义](../../DATASET.md)*

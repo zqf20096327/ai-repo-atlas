@@ -41,6 +41,18 @@
 > L29: 这个 skill 教 Muse 去克隆上游仓库、按上游 `AGENTS.md` 部署，并补上 2026-11-26 至 2026-11-28 一次真实部署里验证过的生产经验。
 > L37: Muse 会按 `SKILL.md` 自己完成部署，你只需要在扫码那一步拿出微信扫一下，之后在 10 分钟内给机器人发第一条消息完成主人绑定。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samirlindskog538-web/muse-wechat-ilink-skill 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `dd1bbbf650bc` · [字段定义](../../DATASET.md)*

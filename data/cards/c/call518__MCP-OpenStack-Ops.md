@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/call518/MCP-OpenStack-Ops) · [官网](https://deepwiki.com/call518/MCP-OpenStack-Ops) · 个人维护
 
-**面向 AI agent 的 OpenStack 运维 MCP 服务器（90+ 只读优先工具）**
+**让 AI 助手用自然语言管理 OpenStack 项目的 MCP 服务器**
 
-基于 FastMCP 与 OpenStack SDK 构建的 MCP (Model Context Protocol) 服务器，向 Claude、Open WebUI 等 MCP 客户端暴露 90+ 个 OpenStack 项目管理与监控工具，覆盖 Nova 计算、Neutron 网络、存储、镜像、身份、Heat 与 Octavia 负载均衡。关键安全机制：默认锁定单项目作用域（每个工具校验 OS_PROJECT_NAME 资源归属），修改类 set_* 工具仅在 ALLOW_MODIFY_OPERATIONS=true 时注册，默认部署只读。官方测试目标为 OpenStack Epoxy (2025.1) 与 Dalmatian (2024.2)，旧版本需自行调整 openstacksdk 版本并重建 Docker 镜像。提供 stdio 与 streamable-http 两种传输。
+基于 FastMCP 的 MCP 服务器，将自然语言请求转换为 OpenStack API 调用并返回结果，覆盖 Nova、Neutron、Cinder、Glance、Keystone、Heat、Octavia、Barbican 与 Gnocchi/Aodh 共 128 个工具（72 只读、56 管理）。默认只读、单项目作用域，修改类工具须通过 ALLOW_MODIFY_OPERATIONS 显式启用；Barbican 工具不接收/返回密钥明文。提供 Claude Desktop 扩展包（.mcpb）、Docker Compose（含 OpenWebUI 与 MCPO）、uvx 与源码等多种接入方式，发布于 PyPI 与 Docker Hub。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 90+ 个项目作用域工具，覆盖计算/网络/存储/镜像/身份/Heat/Octavia
-- 默认只读：set_* 工具仅在 ALLOW_MODIFY_OPERATIONS=true 时注册
-- 批量与过滤式操作（实例/卷/网络/镜像/快照/密钥对）
-- stdio 与 streamable-http 双传输，支持 Docker 部署与代理/堡垒机场景
+- 128 个 OpenStack 工具，覆盖计算、网络、存储、身份、Heat、Octavia、Barbican、遥测
+- 默认只读且单项目作用域，写操作需显式启用并受 OpenStack policy 约束
+- 支持 stdio 与 streamable-http 两种传输，Bearer 认证与 HTTPS 暴露选项
+- README 给出纯自然语言创建 Heat 自动伸缩栈的完整示例流程
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端直接查询和运维我的 OpenStack 项目
-- 通过 AI agent 批量启停实例、管理卷与网络（需显式开启写权限）
-- 监控 OpenStack 服务状态、资源利用率与配额
+- 用自然语言查询项目内实例、网络、存储与配额状态
+- 通过 AI 助手创建和管理 Heat 栈、Octavia 负载均衡器
+- 用 Gnocchi 查询资源遥测时间序列并生成报告
+- 让非管理员团队通过只读视图巡检云资源
 
 ## 场景标签
 
- · 领域:云计算/DevOps 工具
+ · 领域:云计算/基础设施运维
 
 ## 证据(README 行号)
 
-> L3: > **MCP OpenStack Operations Server**: A comprehensive MCP (Model Context Protocol) server providing OpenStack proje
-> L22: - ✅ **Project-Scoped Operations**: Every tool enforces the configured `OS_PROJECT_NAME`, validating resource owners
-> L24: - ✅ **90+ Purpose-Built Tools**: Broad coverage across compute, networking, storage, images, identity, Heat, and Oc
+> L5: > **MCP OpenStack Operations Server**: A comprehensive MCP (Model Context Protocol) server providing OpenStack proje
+> L29: - **Broad coverage**: 128 tools (72 read-only, 56 management) for Nova,
+> L116: Requirements: Git, Docker with the Compose plugin, and a model provider for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "call518/MCP-OpenStack-Ops 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-12-01"]
     y-axis "stars" 44 --> 52
     line [45, 47, 48, 45, 49, 50, 51, 51]
 ```
 
-2026-10-28 45 → 2026-11-30 51（+6）
+2026-10-29 45 → 2026-12-01 51（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `80739839f4c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1de59d0aca37` · [字段定义](../../DATASET.md)*

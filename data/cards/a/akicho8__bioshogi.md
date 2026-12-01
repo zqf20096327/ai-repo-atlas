@@ -45,13 +45,13 @@ Ruby 编写的将棋库，提供 KIF/KI2/BOD/CSA/SFEN 等棋谱格式的读取�
 
 ```mermaid
 xychart-beta
-    title "akicho8/bioshogi 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "akicho8/bioshogi 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-10-28 17 → 2026-11-30 18（+1）
+2026-10-29 17 → 2026-12-01 18（+1）
 
 
 ---

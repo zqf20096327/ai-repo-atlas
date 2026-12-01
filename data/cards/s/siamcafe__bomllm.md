@@ -2,15 +2,15 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/siamcafe/bomllm) · [官网](https://huggingface.co/bomllm/turbo-thai-config) · 个人维护
 
-**Apple Silicon 自托管 AI 平台：Mac Mini 跑推理/泰语优化**
+**个人自托管泰语 AI 基础设施：8 机集群的配置、规则与运维文档**
 
-以 Mac Mini M4 Pro 48GB 为核心的自托管多模态 AI 生产栈：通过 MLX 运行 Fable 732（27B nvfp4，约 21 tok/s，MTP 推测加速 2-3 倍）与本地编码模型 MiMo-V2.6 Q4（37 tok/s），云端 GLM-5.3 处理生产编码；另由 i9 + 2× RTX 5060 Ti 运行 ComfyUI/FLUX 图像生成、SiangTTS 泰语语音与 YuE2/ACE-Step 音乐生成。网络经 Tailscale 组网、Cloudflare Tunnel 提供 HTTPS，通过 git clone 加 bootstrap 脚本部署。README 面向泰语场景，含成本对比与编码基准表。
+作者公开的自托管 AI 集群仓库：以 Mac Mini M4 Pro 本地运行 27B MLX 模型（约 18.5 tok/s），配合 Open WebUI、LiteLLM、Ollama 组成 8 机、Tailscale 互联的机群，用于推理、代码、图像、语音与音乐生成，替代云端 LLM 账单。仓库主体是版本更新日志、锁定的生成参数配置（GOD CONFIG）、机群蓝图文档（BLUEPRINT/HOW-TO）与 57 条 IRON 安全运维规则，附 docker-compose 生产版本固定。README 未提供面向第三方的安装或部署入口。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- Fable 732（Qwen3.8-27B base，nvfp4 MLX）约 21 tok/s，MTP 推测 2-3×
-- 本地 MiMo-V2.6 Q4 37 tok/s 草稿 + 云端 GLM-5.3 复审的编码分工流程
-- 图像/泰语语音/音乐生成（ComfyUI+FLUX、SiangTTS、YuE2+ACE-Step）
-- 5 个生产通道 + LINE 机器人，含直播弹幕视觉分析与图表实时解说
+- 8 机机群：RAM 1,200+ GB、8 GPU、Tailscale 互联、Cloudflare Tunnel 暴露
+- Mac Mini M4 Pro 48GB 运行 27B nvfp4 MLX 模型，实测 17–20 tok/s
+- GOD CONFIG 锁定生成参数（keep_alive 24h 策略）与 IRON 57+ 安全运维规则
+- docker-compose 固定生产版本：Open WebUI、LiteLLM、Qdrant
 
 ## 适用场景
 
-- 用一台 Mac Mini 自托管替代云 LLM API 日常用量
-- 搭建泰语优化的多模态内容生产管线（文本/图像/语音/音乐）
-- 直播场景做实时弹幕问答与图表 AI 解说
+- 参考他人的本地 LLM 机群架构与运维经验
+- 自建 Open WebUI + LiteLLM + Ollama 生产栈时对照配置
+- 制定自托管集群的安全规则与事件处置流程
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` · 领域:内容生成
+ · 领域:AI 基础设施/自托管运维
 
 ## 证据(README 行号)
 
-> L8: It now does **inference, coding, image generation, voice synthesis, music, and live streaming** — all self-hosted.
-> L10: One **Mac Mini M4 Pro 48GB** runs Fable 732 (27B nvfp4 MLX) at **~21 tok/s** with MTP 2-3× speculation.
+> L1: # BOM LLM — Self-Hosted Thai AI Infrastructure
+> L33: ## Architecture
+> L35: Full fleet architecture and policies live in BLUEPRINT.md (GOD BLUEPRINT v8.0 — full fleet survey, priority matrix,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "siamcafe/bomllm 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-30"]
+    title "siamcafe/bomllm 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-01"]
     y-axis "stars" 41 --> 49
-    line [42, 43, 42, 43, 48, 48]
+    line [43, 42, 43, 48, 48]
 ```
 
-2026-10-28 42 → 2026-11-30 48（+6）
+2026-10-29 43 → 2026-12-01 48（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0438bbd83896` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1429db21e74b` · [字段定义](../../DATASET.md)*

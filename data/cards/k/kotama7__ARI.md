@@ -42,6 +42,18 @@ ARI 是一个端到端自主科研自动化系统：用户以 Markdown 描述研
 > L145: 3. **Deterministic tools, reasoning LLM.** MCP skills are pure functions. The LLM reasons; skills act.
 > L31: |**LLM**|Local Ollama (qwen3:8b)|Commercial API (GPT-5, Claude)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kotama7/ARI 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `5af8d298e028` · [字段定义](../../DATASET.md)*

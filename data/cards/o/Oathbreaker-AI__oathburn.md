@@ -41,6 +41,18 @@ Oathburn 是 Heretic 的维护分支，通过 ARA/abliteration 修改模型参�
 > L213: Oathburn combines a pluggable modifier (interface in
 > L215: by Optuna. The optimizer searches for the modifier
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Oathbreaker-AI/oathburn 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
+```
+
+2026-11-30 85 → 2026-12-01 85（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d8dd966a758e` · [字段定义](../../DATASET.md)*

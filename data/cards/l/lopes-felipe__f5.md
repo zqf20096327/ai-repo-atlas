@@ -45,13 +45,13 @@ F5 提供桌面与 Web 工作区，用于运行 Codex、Claude Code、Cursor、O
 
 ```mermaid
 xychart-beta
-    title "lopes-felipe/f5 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "lopes-felipe/f5 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 10 --> 15
-    line [11, 14]
+    line [11, 14, 14]
 ```
 
-2026-11-29 11 → 2026-11-30 14（+3）
+2026-11-29 11 → 2026-12-01 14（+3）
 
 
 ---

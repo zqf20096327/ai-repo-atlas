@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openkursar-flynn/build-ai-agent-platform 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "openkursar-flynn/build-ai-agent-platform 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 93 --> 96
-    line [94, 95, 94, 95, 95]
+    line [95, 94, 95, 95]
 ```
 
-2026-10-28 94 → 2026-11-30 95（+1）
+2026-10-29 95 → 2026-12-01 95（+0）
 
 
 ---

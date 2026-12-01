@@ -41,6 +41,18 @@
 > L82:     subgraph agent["VisionEnhancedAgent — 继承 browser_use.Agent（零侵入）"]
 > L148: 在截图上为交互元素叠加编号标签，让 LLM 在决策时有视觉参照索引。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Raidriar7170/browser-use-vision 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `27bf683b6b1a` · [字段定义](../../DATASET.md)*

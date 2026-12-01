@@ -45,12 +45,12 @@ Python 自动化框架，结合 ADB 控制与 YOLOv10 图像检测，在 Android
 ```mermaid
 xychart-beta
     title "TranDangKhoaAutomation/FaceAutoVN 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-28 19 → 2026-11-30 19（+0）
+2026-10-29 19 → 2026-12-01 19（+0）
 
 
 ---

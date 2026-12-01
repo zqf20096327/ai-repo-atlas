@@ -45,13 +45,13 @@ Google DeepMind 发布的 LOFT 长上下文基准，配套论文《Can Long-Cont
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/loft 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    title "google-deepmind/loft 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-20", "2026-11-30", "2026-12-01"]
     y-axis "stars" 235 --> 240
-    line [239, 237, 236]
+    line [239, 237, 236, 236]
 ```
 
-2026-10-28 239 → 2026-11-30 236（-3）
+2026-10-29 239 → 2026-12-01 236（-3）
 
 
 ---

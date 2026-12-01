@@ -40,6 +40,18 @@ Russell 与 Norvig 所著《人工智能：一种现代方法》书中算法的 
 > L3: C# code for the book *Artificial Intelligence: A Modern Approach*. You can use this in conjunction with a course on 
 > L7: Here is a table of algorithms, the figure, name of the code in the book, and the file where they are implemented in 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-csharp 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 188 --> 190
+    line [189, 189]
+```
+
+2026-11-30 189 → 2026-12-01 189（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `afcd2e74a817` · [字段定义](../../DATASET.md)*

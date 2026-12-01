@@ -2,9 +2,9 @@
 
 ⭐ 44 · Go · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/home-operations/kritika) · [官网](https://kritika.home-operations.com/) · 组织维护
 
-**面向 GitHub/Forgejo/GitLab/Gitea 的仓库感知 AI 代码评审机器人**
+**面向多代码托管平台的仓库感知 AI PR 审查机器人**
 
-kritika 是自托管在 Kubernetes 上的 AI 评审服务：对 GitHub、Forgejo、GitLab、Gitea 的拉取请求发起评审，读取变更周边代码与仓库评审规则，发布摘要、行内发现与建议修复，push 后更新评审，并支持在评论中 @ 机器人提问或请求重审。提供 Web 仪表盘查看评审、用量与成本，可选置信度分数与自动批准，并向编码 agent 开放只读 MCP 端点。运行需 Kubernetes+Helm、带 VectorChord 的 Postgres 及 forge 侧账号与模型凭证；项目处于活跃开发期，配置与 API 可能在版本间变化。
+kritika 在 GitHub、Forgejo、GitLab 和 Gitea 上审查拉取请求，读取变更周边的仓库上下文与用户审查规则，发布更新摘要、行内发现与修复建议；支持在 PR 评论中 @ 机器人提问或请求复审，推送后自动更新审查结果。提供可选置信度评分与自动批准，附带 Web 面板展示审查、用量与成本，并通过只读 MCP 端点让编码代理读取审查结果。部署依赖 Kubernetes/Helm 与带 VectorChord 的 Postgres，项目处于活跃开发期，配置与 API 可能在版本间变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ kritika 是自托管在 Kubernetes 上的 AI 评审服务：对 GitHub、Forgejo
 
 ## 能力要点
 
-- 评审 PR 并在 push 后更新评审，输出摘要、行内发现与建议修复
-- 读取仓库上下文与自定义评审规则，无需仓库配置文件
-- Web 仪表盘展示评审、用量与成本
-- 供编码 agent 读取评审与发现的只读 MCP 端点
+- 支持 GitHub、Forgejo、GitLab、Gitea 四个托管平台的 PR 审查
+- 读取仓库上下文与自定义审查规则生成审查意见
+- 提供 Web 面板展示审查记录、用量与成本
+- 只读 MCP 端点供编码代理读取审查与发现
 
 ## 适用场景
 
-- 在我的开源仓库上自动评审 PR 并给出建议修复
-- 在 PR 评论里向机器人追问某条发现的细节
-- 自托管代码评审服务并统一查看团队评审成本
+- 为团队的拉取请求自动生成审查意见与修复建议
+- 在 PR 评论中向机器人追问或请求复审
+- 统计团队 AI 审查的用量与成本
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ kritika 是自托管在 Kubernetes 上的 AI 评审服务：对 GitHub、Forgejo
 ## 证据(README 行号)
 
 > L9: kritika reviews pull requests on GitHub, Forgejo, GitLab and Gitea using the code around the change. It posts
-> L21: - Reviews new pull requests and updates its review after a push.
+> L23: - Reads repository context and your review rules.
+> L31: - Kubernetes and Helm.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "home-operations/kritika 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-01"]
     y-axis "stars" 31 --> 45
     line [34, 35, 32, 35, 37, 38, 39, 40, 41, 43, 44, 44]
 ```
 
-2026-10-28 34 → 2026-11-30 44（+10）
+2026-10-29 34 → 2026-12-01 44（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `71f62e63b927` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7e0de9382bca` · [字段定义](../../DATASET.md)*

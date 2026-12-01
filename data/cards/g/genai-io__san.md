@@ -1,10 +1,10 @@
 # genai-io/san
 
-⭐ 132 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 个人维护 · 中文 README
+⭐ 132 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
 
-**面向终端用户的单二进制终端 AI agent 运行时**
+**单 Go 二进制的终端 agent 运行时，多模型接入**
 
-用 Go 编写的终端 agent 运行时，单个原生二进制、无需 Node.js/Python。提供 model-agnostic 的 harness：通过系统提示、personas、skills 和工具塑造 agent 行为，支持子代理、跨会话消息与 Flow 协作蓝图，可配置执行权限并检查模型上下文与工具调用。交互式 TUI、one-shot 与 print 模式，支持会话续接与自动更新。README 含与 Claude Code 的基准测试数据，Apache-2.0 许可。
+用 Go 编写的终端 agent 运行时，以单个原生二进制分发，无需 Node.js 或 Python。提供系统提示、personas、skills、tools 等接口配置 agent 行为，支持 subagents、跨会话消息与 Flow 协作蓝图，可配置执行权限并查看模型上下文与工具调用。运行 san 后选择模型并添加 API key 即可使用，支持交互、one-shot、print 管道模式与会话恢复，自带自动更新机制。README 附与 Claude Code 的资源占用对比基准。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 单个原生 Go 二进制，无需 Node.js 或 Python
-- model-agnostic harness：system prompts、personas、skills、tools
-- 多代理协调：Subagents、跨会话消息、Flow 协作蓝图
-- 执行权限配置与模型上下文/工具调用检查
+- 单个原生 Go 二进制，无 Node.js/Python 依赖
+- model-agnostic 运行时，通过 system prompts/personas/skills/tools 塑造 agent 行为
+- subagents、跨会话消息与 Flow 协作蓝图的多 agent 协调
+- 交互/one-shot/print 三种运行模式，支持会话恢复与自动更新
 
 ## 适用场景
 
-- 在终端用自然语言完成编码任务
-- 搭建自定义 agent 行为（提示、技能、工具）
-- 多子代理协作与跨会话消息传递
+- 在终端里接入不同模型运行 coding agent
+- 通过权限配置与上下文检查控制 agent 执行行为
+- 用 subagents 与跨会话消息组织多 agent 协作
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L23: - **Small and fast** — A single native Go binary with minimal context overhead. No Node.js or Python required.
 > L24: - **A less opinionated harness** — A model-agnostic runtime with a consistent interface for shaping agent behavior 
-> L30:  *The name — **San**, written **三** ("three") and drawn **☰**. From the Dao De Jing, 三生万物 — "three begets the ten-t
+> L87: Run `san`, then choose a model and add its API key when prompted.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "genai-io/san 星数(近 14 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30"]
+    title "genai-io/san 星数(近 15 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 58 --> 157
-    line [146, 145, 66, 147, 148, 149, 147, 146, 141, 120, 124, 129, 130, 132]
+    line [146, 145, 66, 147, 148, 149, 147, 146, 141, 120, 124, 129, 130, 132, 132]
 ```
 
-2026-10-28 146 → 2026-11-30 132（-14）
+2026-10-29 146 → 2026-12-01 132（-14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `68bd375953bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5b828019574b` · [字段定义](../../DATASET.md)*

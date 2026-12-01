@@ -2,15 +2,15 @@
 
 ⭐ 51 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/LlmKira/novelai-python) · [官网](https://novelai.net) · 个人维护
 
-**访问 NovelAI API 的异步 Python SDK（图像/文本/语音）**
+**访问 NovelAI API 的 Python SDK：生成图片/文本**
 
-基于 Pydantic 构造合法请求、访问 NovelAI API 服务的第三方 Python SDK，要求 Python ≥ 3.12。覆盖 Diffusion V4.5/V5 图像生成（含流式中间预览、角色参考、透明背景、放大）、OpenAI 兼容文本 API、订阅与 Anlas 额度查询、持久令牌创建等。依赖 pydantic、curl_cffi、kitoken 等库，请求模拟 Chrome 浏览器指纹；提供可选的本地图像限额、请求间隔控制（RequestPacer）与 Prometheus/VictoriaMetrics 指标扩展。作者声明与 NovelAI 无关，项目处于非活跃维护状态，问题通过 issue 提出。
+基于 Pydantic 构建的 NovelAI API 客户端 SDK，目标是通过合法请求封装访问 NovelAI 服务。支持 NovelAI Diffusion V5/V4.5 系列图像生成（含参考图、透明背景、Upscale、流式生成）、OpenAI 兼容文本 API、token 编解码、Anlas/订阅用量监控；可选 Prometheus/VictoriaMetrics 指标与本地图片额度限制器。要求 Python>=3.12，通过 PyPI 安装。作者声明与 NovelAI 无关联，且项目处于非活跃维护状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Pydantic 构造请求，支持 Diffusion V5 全系模型与流式生成预览
-- 可选 Prometheus/VictoriaMetrics 指标扩展（请求计数、Anlas/Opus 用量仪表）
-- 本地图像限额与 RequestPacer 请求间隔控制
-- OpenAI 兼容文本 API（/oa/v1）与持久 API 令牌创建
+- 支持 NovelAI Diffusion V5/V4.5 图像生成模型与流式输出
+- 支持 OpenAI 兼容文本 API（/oa/v1）与 Llama3/CLIP/T5 token 编解码
+- 可选 Prometheus/VictoriaMetrics 指标与本地每日图片额度限制
+- 从图片元数据重建请求（GenerateImageInfer.from_metadata）
 
 ## 适用场景
 
-- 在 Python 项目中调用 NovelAI 的图像/文本生成 API
-- 监控 NovelAI 账户的 Anlas 与 Opus 用量
-- 为批量生成任务做限额与请求节奏控制
+- 在 Python 程序中调用 NovelAI API 生成动漫风格图片
+- 监控 Anlas 余额、Opus 用量与每日图片额度
+- 为图像生成请求接入 Prometheus 指标采集
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L17: ✨ NovelAI api python sdk with Pydantic, modern and user-friendly.
 > L19: The goal of this repository is to use Pydantic to build legitimate requests to access
-> L20: the NovelAI API service.
+> L30: - **NovelAI Diffusion V5** family: `nai-diffusion-5-full`, `-full-medium` (fast, 14 steps), `-curated` and their
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LlmKira/novelai-python 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-28", "2026-12-01"]
     y-axis "stars" 48 --> 52
     line [49, 50, 51, 51]
 ```
 
-2026-10-28 49 → 2026-11-30 51（+2）
+2026-10-29 49 → 2026-12-01 51（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e7a7621625f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2d4aeb6a1e16` · [字段定义](../../DATASET.md)*

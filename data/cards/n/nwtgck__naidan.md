@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
 
-**浏览器内本地优先 AI 应用：隐私对话与端上模型运行**
+**浏览器内即开即用的本地 AI 聊天/生成应用，支持 file:// 离线运行**
 
-隐私优先、本地优先的 Web AI 应用：可直接在浏览器内运行文本、图像、语音生成模型（GGUF 等），也可连接 OpenAI 兼容 API 与 Ollama 使用自有推理服务。提供四种运行方式：file:// 打开的 standalone HTML 包、自托管静态文件、独立服务器二进制、在线版。数据存于浏览器（OPFS/LocalStorage），支持对话分支树、跨标签页同步、URL 参数自动化与浏览器沙箱内的 Agent Shell。声明大部分代码由 GPT/Gemini/Claude 生成、人工审查较少。
+Naidan 是一个本地优先的浏览器端 AI 应用：无需安装服务进程，可直接以 file:// 打开 HTML 运行，在浏览器内通过 WebGPU 加载 GGUF 模型生成文本、图像与语音，并提供语音克隆 TTS；也可连接 OpenAI 兼容 API 或 Ollama。数据存于浏览器（OPFS/LocalStorage），通过 CSP allowlist 控制外部连接，提供 standalone zip、静态托管、便携二进制与在线版四种运行方式。README 声明代码大部分由 GPT/Gemini/Claude 生成、人工审查较少。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器内端上运行文本/图像/语音生成模型，无需推理服务器
-- 支持连接 OpenAI 兼容 API（vLLM/LM Studio/llama-server）与 Ollama
-- file:// 直接运行，数据存浏览器，提供 CSP 收紧的 local-only 与 curated 托管版
-- 对话分支树、跨标签页同步（Web Locks + BroadcastChannel）、URL 参数自动化
+- 浏览器内直接运行 GGUF 模型（含 100GB+ 模型），无需推理服务器
+- 支持文本、图像、语音生成及参考音频语音克隆
+- 四种运行方式：file:// 独立包、静态托管、便携二进制、在线版
+- 面向 AI Agent 的浏览器沙箱 Shell，可执行类 Unix 命令与 Git
 
 ## 适用场景
 
-- 不装桌面应用、不跑后端服务就在浏览器里用本地模型聊天
-- 连接自己的 Ollama 或 OpenAI 兼容推理服务作为前端界面
-- 通过书签/快捷方式用 URL 参数快速发起指定模型和提示词的对话
+- 在不安装任何后台进程的前提下在本地使用 LLM
+- 离线环境下进行文本/图像/语音生成
+- 连接本地 Ollama 或 OpenAI 兼容推理服务器作为统一聊天前端
+- 为 AI Agent 提供浏览器内的沙箱命令行环境
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: A privacy-focused, local-first AI app. Run models on your device, directly in your browser, or connect to OpenAI-com
-> L113: - **On-Device AI**: Generate text, images, and speech on your device, directly in your browser. No inference serve
-> L114: - **Broad Compatibility**: Connect to **OpenAI-compatible APIs** (such as vLLM, LM Studio, or llama-server) and **
+> L119: - **On-Device AI**: Generate text, images, and speech on your device, directly in your browser. No inference serve
+> L120: - **Broad Compatibility**: Connect to **OpenAI-compatible APIs** (such as vLLM, LM Studio, or llama-server) and **
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nwtgck/naidan 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-21", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-11-28", "2026-12-01"]
     y-axis "stars" 41 --> 47
     line [42, 43, 45, 46, 46]
 ```
 
-2026-10-28 42 → 2026-11-30 46（+4）
+2026-10-29 42 → 2026-12-01 46（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `567b0da8b28a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `b3e7b5d54d85` · [字段定义](../../DATASET.md)*

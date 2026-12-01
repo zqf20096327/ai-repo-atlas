@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hasanimer/karar-derlemeleri 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    title "hasanimer/karar-derlemeleri 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 3 --> 11
-    line [4, 10, 7]
+    line [4, 10, 7, 7]
 ```
 
-2026-11-28 4 → 2026-11-30 7（+3）
+2026-11-28 4 → 2026-12-01 7（+3）
 
 
 ---

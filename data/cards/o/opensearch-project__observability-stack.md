@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/opensearch-project/observability-stack) · [官网](https://observability.opensearch.org/) · 组织维护
 
-**面向微服务与 AI agent 的 OpenSearch 可观测性全家桶**
+**为微服务与 AI agents 提供预配置可观测性栈**
 
-基于 OpenTelemetry、OpenSearch、Prometheus（Cortex 引擎）构建的开源可观测性集成栈：OTel Collector 接收 OTLP 数据，Data Prepper 转换后存入 OpenSearch，Prometheus/Cortex 存指标，Alertmanager 路由告警，Dashboards 提供统一 Web UI 与 PPL 查询。对 AI agent 遥测遵循 OpenTelemetry Gen-AI 语义约定，内置多 agent 示例服务，支持 eBPF 无侵入追踪。提供交互式安装脚本、Docker Compose、Helm 与 AWS 托管服务四条部署路径，安装约需 8-15 分钟。
+基于 OpenTelemetry、OpenSearch 与 Prometheus 组合的开源可观测性栈，组件包括 OTel Collector、Data Prepper、OpenSearch、Prometheus（Cortex 引擎）、Alertmanager 与 OpenSearch Dashboards，接收 OTLP 数据用于存储、索引、检索日志与追踪并支持指标告警。针对 AI agents 遵循 OpenTelemetry Gen-AI 语义约定，提供 OTLP gRPC/HTTP 双端点，附 OpenTelemetry 手动埋点与 Strands SDK 埋点示例、eBPF 无代码改动的追踪方式，以及多 agent 示例服务（含可选 LLM judge 评测）。部署方式覆盖 Docker Compose、交互式安装脚本、Helm 与 AWS 托管服务（CLI 安装器/CDK）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 遵循 OpenTelemetry Gen-AI 语义约定的 agent 遥测支持
-- eBPF（OBI）无代码修改追踪 HTTP/gRPC/数据库调用
-- 四条部署路径：install.sh、Docker Compose、Helm、AWS 托管服务（CLI/CDK）
-- Cortex + Alertmanager + 统一 Alert Manager UI 的告警链路
+- 组件化架构：OTel Collector、Data Prepper、OpenSearch、Prometheus(Cortex)、Alertmanager、Dashboards
+- 遵循 OpenTelemetry Gen-AI 语义约定的 agent 可观测性，OTLP 4317(gRPC)/4318(HTTP) 双端点
+- 四种部署路径：一键安装脚本、Docker Compose、Kubernetes Helm、AWS 托管服务(CLI/CDK)
+- eBPF（OBI）无代码改动追踪 HTTP/gRPC/数据库调用；内置 agent 示例与评测 canary
 
 ## 适用场景
 
-- 为微服务与 AI agent 应用统一收集日志、指标与链路
-- 无侵入地为无 OTel SDK 的服务补齐追踪
-- 部署到 Kubernetes 或 AWS 托管服务做可观测性基建
+- 集中收集与检索微服务的日志、追踪与指标并配置告警
+- 按 Gen-AI 语义约定采集 AI agent 的 traces、sessions 与应用日志
+- 无需修改代码，通过 eBPF 追踪多语言服务的跨服务调用
+- 在 AWS 托管服务上部署同构的监控栈
 
 ## 场景标签
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "opensearch-project/observability-stack 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-01"]
     y-axis "stars" 42 --> 46
     line [43, 44, 43, 44, 45, 45]
 ```
 
-2026-10-28 43 → 2026-11-30 45（+2）
+2026-10-29 43 → 2026-12-01 45（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `731c64781ea6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a8eda16cd962` · [字段定义](../../DATASET.md)*

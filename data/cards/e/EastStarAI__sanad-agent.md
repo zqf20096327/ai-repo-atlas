@@ -1,10 +1,10 @@
 # EastStarAI/sanad-agent
 
-⭐ 47 · Dart · MIT · 推送 2026-11-27 · [GitHub](https://github.com/EastStarAI/sanad-agent) · [官网](https://sanad.eaststarai.com) · 组织维护 · 中文 README
+⭐ 47 · Dart · MIT · 推送 2026-11-27 · [GitHub](https://github.com/EastStarAI/sanad-agent) · [官网](https://sanad.eaststarai.com) · 个人维护 · 中文 README
 
-**本地优先的跨平台 AI agent，客户端统一管理多台电脑与服务器**
+**本地优先的跨平台 AI agent 客户端，统一管理多台电脑与服务器**
 
-由 EastStar AI 开发的本地优先 AI agent：原生 Dart agent 运行在 macOS/Windows/Linux 上，通过 Flutter 桌面/移动/Web 客户端统一管理本机与远程配对设备的工作区与对话。支持 Ollama、LM Studio、llama.cpp 离线运行，可配置多 provider 多账户、运行中转向（steer）、并行隔离工作区、SOUL.md/MEMORY.md 记忆文件与 MCP 技能扩展，另含终端 REPL 与一次性任务 CLI。用户经安装包或 curl 脚本安装，开发者按 AGENTS.md 契约从源码构建；Windows 构建当前未签名。
+由原生 Dart agent 与 Flutter 客户端组成的 AI agent 系统：agent 靠近文件与工具运行，客户端覆盖桌面、移动与 Web，可配对桌面机和无头服务器并从同一界面管理各自的工作区与会话。支持通过 Ollama、LM Studio、llama.cpp 离线运行，可配置多个 provider 账户与自定义端点，工作区级隔离上下文、权限与 MCP 服务器，提供 REPL、一次性任务、中途转向（steering）与 CLI 工作区管理。Windows 当前版本未签名。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 原生 Dart agent + Flutter 客户端管理多台电脑与无头服务器
-- 配合 Ollama/LM Studio/llama.cpp 可离线运行对话与工具
-- 运行中转向、排队任务、断连后可恢复的并行对话
-- SOUL.md/USER.md/MEMORY.md 文件化记忆与 MCP/技能扩展
+- 一套 Flutter 客户端连接桌面、移动与 Web，统一管理本地与远程 agent
+- 配合 Ollama/LM Studio/llama.cpp 可完全离线运行
+- 运行中转向、并行会话、断线后状态恢复（运行/排队/失败/完成）
+- REPL 与 CLI：/steer、/compact、工作区管理与环境诊断（sanad doctor）
 
 ## 适用场景
 
-- 在本机离线跑 AI agent 处理文件与工具操作
-- 从手机或 Web 客户端管理多台远程电脑和服务器上的 agent
-- 按工作区隔离上下文、权限与 provider 配置
+- 在本机和多台远程服务器之间统一管理 agent 开发工作流
+- 离线或内网环境下用本地模型运行 agent 会话与工具
+- 为不同项目维护隔离的工作区、权限与 provider 配置
+- 在终端以 REPL 或管道方式执行一次性 agent 任务
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: Sanad Agent runs a native Dart agent close to your files and tools. Use it
-> L242: Flutter Client
-> L255: - `agent/` — native Dart CLI and background service that owns
+> L34: |**Local-first, including offline use**|Connect the desktop client directly to the native Dart agent. With Ollama, 
+> L37: |**Bring your providers and accounts**|Configure different providers, multiple accounts for the same provider, loca
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EastStarAI/sanad-agent 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-12-01"]
     y-axis "stars" 46 --> 49
     line [48, 47, 47]
 ```
 
-2026-10-28 48 → 2026-11-30 47（-1）
+2026-10-29 48 → 2026-12-01 47（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8875973bc03a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d629e3c5e68b` · [字段定义](../../DATASET.md)*

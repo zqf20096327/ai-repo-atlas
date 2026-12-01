@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
-**面向工程团队的自托管 TypeScript LLM Agent 运行时**
+**自托管 TypeScript 运行时：构建可运行于自有基础设施的 LLM agent**
 
-Cogitator 是运行在自有基础设施上的 TypeScript LLM Agent 运行时，核心包含 Agent、Zod 类型化工具与 12 个 LLM 提供商后端（含 Ollama 本地模型）。能力覆盖 7 种 swarm 策略、基于 Redis/Postgres 检查点的持久化 DAG 工作流、带审批的工具调用、6 种存储后端的记忆与 RAG、Docker/WASM 沙箱执行，以及 MCP 客户端/服务端与 Google A2A 协议双向支持。附带 Cogitator Studio 本地调试界面展示 trace、成本与审批，按 npm 分包发布，MIT 许可。README 含与 Mastra、LangChain.js、Vercel AI SDK、OpenAI Agents SDK 的功能对比表。
+Cogitator 是一个 TypeScript 编写的 LLM agent 运行时，跑在用户自己的基础设施上。核心抽象为 Agent、tool() 与 Cogitator，从单 agent 与若干工具起步，可扩展到多 agent swarm、durable workflow 以及经 HTTP/MCP/A2A 暴露的 agent 服务。支持 12 个 provider（含本地模型），@cogitator-ai/core 依赖数为 7。工具以 Zod 定义类型，提供权限引擎、Docker/WASM 沙箱、基于 Redis/Postgres 的检查点与断点恢复、记忆与混合检索、Studio 调试界面（trace/成本/审批）。以 npm 包与项目脚手架分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Cogitator 是运行在自有基础设施上的 TypeScript LLM Agent 运行时，
 
 ## 能力要点
 
-- 12 个内置 LLM 提供商（OpenAI/Anthropic/Google/Ollama 等），改模型字符串即可切换
-- 持久化 DAG 工作流：检查点、审批、定时器存于 Redis/Postgres，重启后可恢复
-- Docker 与 WASM 沙箱执行不可信代码，含 18 个预构建 WASM 工具
-- MCP 客户端/服务端与 A2A 协议双向支持，OpenAI 兼容 API
+- 支持 12 个 LLM provider，改模型字符串即可切换
+- 8 种 swarm 策略与带人工审批的 DAG workflow
+- Redis/Postgres 检查点支持崩溃后从上一步恢复运行
+- MCP 客户端/服务端与 A2A 双向支持，兼容 Claude Code 规则/插件/钩子格式
 
 ## 适用场景
 
-- 搭建带记忆与 RAG 的多 Agent 协作（swarm）系统
-- 构建跨重启可恢复、含人工审批节点的数据处理工作流
-- 通过 MCP/A2A/REST 等协议把 Agent 暴露为服务供多用户调用
-- 自托管运行接入 Telegram、Discord、Slack 等渠道的个人 AI 助手
+- 在自有服务器上构建带记忆与工具调用的对话 agent
+- 搭建多 agent 协作的内容流水线或任务看板团队
+- 构建需要断点恢复和审批的长期运行工作流
+- 将 agent 挂载为 REST API 或 MCP/A2A 服务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: Cogitator is a TypeScript runtime for LLM agents that runs on your own infrastructure. Start with one agent and a c
 > L24: It works with 12 providers, from OpenAI, Anthropic and Google to local models through Ollama, and `@cogitator-ai/co
+> L78: - **Speaks the protocols.** MCP as client and server (2026-07-28 with multi round-trip requests, tasks, OAuth and M
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cogitator-ai/Cogitator-AI 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-28", "2026-12-01"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-10-28 43 → 2026-11-30 44（+1）
+2026-10-29 43 → 2026-12-01 44（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `8365a7c50ca4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `e239d00e492c` · [字段定义](../../DATASET.md)*

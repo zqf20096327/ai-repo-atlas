@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vdev-ctrl/Adaptive-Learnable-Hierarchical-Routing- 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-30"]
+    title "vdev-ctrl/Adaptive-Learnable-Hierarchical-Routing- 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-01"]
     y-axis "stars" 40 --> 45
-    line [41, 42, 41, 43, 44, 44]
+    line [42, 41, 43, 44, 44]
 ```
 
-2026-10-28 41 → 2026-11-30 44（+3）
+2026-10-29 42 → 2026-12-01 44（+2）
 
 
 ---

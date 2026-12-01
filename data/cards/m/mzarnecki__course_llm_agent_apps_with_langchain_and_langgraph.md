@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "mzarnecki/course_llm_agent_apps_with_langchain_and_langgraph 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-10-28 11 → 2026-11-30 12（+1）
+2026-10-29 11 → 2026-12-01 12（+1）
 
 
 ---

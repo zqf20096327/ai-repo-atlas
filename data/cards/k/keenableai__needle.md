@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
 
-**面向搜索引擎的实时检索评测基准套件（5 个基准）**
+**面向搜索与检索引擎的实时评测基准 CLI（新闻/金融/学术/法律）**
 
-由 Keenable.ai 维护的搜索与检索评测基准：每个基准由查询集加评分方法构成，统一提供 generate/run 两个子命令。包含 news（实时 RSS+Google Trends 查询、LLM 判分 nDCG@5）、finance（公司财务事实、确定性 answer-recall）、scholar（按 title/body/clue/tot 四桶的论文已知项检索）、legal（判例与 eCFR 检索）、agentic_rare（罕见词查询）五个基准，黄金数据从公共源按需生成，仓库不提交。支持 keenable、exa、brave、tavily 等约 20 个引擎逐一评测，LLM 工作统一经 OpenRouter。安装使用 uv。
+Keenable.ai 发布的搜索与检索基准工具集，包含 news、finance、scholar、legal、agentic_rare 五个基准模块，每个模块提供 generate 与 run 两个子命令：前者从 RSS、Google Trends、SEC 文件、arXiv、Europe PMC、CourtListener 等公共来源按需生成查询与 gold 数据，后者对多个搜索引擎的返回结果评分（nDCG@5、recall@K、MRR@K），评分由确定性匹配器与可选 LLM 相关性裁判组成。安装依赖 uv，LLM 与各引擎需配置对应 API key；仓库本身不提交任何 gold 数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 个基准（news/finance/scholar/legal/agentic_rare），查询集+评分方法模块化
-- 黄金数据按需从 RSS、SEC XBRL、CourtListener 等公共源生成
-- 支持约 20 个搜索引擎逐一请求，延迟可横向比较
-- finance/scholar/legal 评分以确定性匹配为主，LLM 仅作后备或判分
+- 五个基准模块统一 generate/run 双子命令接口，输出 JSONL 查询与 JSON 评测报告
+- gold 数据按需从 RSS、Google Trends、SEC XBRL、arXiv、Europe PMC、CourtListener 等公共来源生成，仓库不提交 gold
+- 评分结合确定性匹配器（精确/容差匹配）与 LLM 相关性裁判（Google Needs Met 0–4）
+- 支持 20 余个搜索引擎作为被测引擎，按厂商限速节流并带 429 退避重试
 
 ## 适用场景
 
-- 横向评测多个搜索/检索 API 的排序质量
-- 构建持续运行的实时检索回归基准
-- 研究关键词 vs 自然语言 vs 语义检索的能力差异
+- 横向评测多个网页搜索 API 在时事新闻查询上的排序质量
+- 评估检索系统对 SEC 财报事实与论文全文细节的召回能力
+- 测量各引擎在法律判例与法规检索中的延迟与命中表现
 
 ## 场景标签
 
@@ -38,20 +38,22 @@
 ## 证据(README 行号)
 
 > L6: Search and retrieval benchmarks from Keenable.ai. A
+> L7: benchmark is a query set plus a scoring method. Each one is a module under
+> L11: needle <benchmark> generate ... --out queries.jsonl   # produce query rows (JSONL)
 > L12: needle <benchmark> run --queries queries.jsonl ...    # evaluate engines on them (JSON report)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "keenableai/needle 星数(近 11 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    title "keenableai/needle 星数(近 12 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 38 --> 51
-    line [40, 39, 40, 41, 43, 46, 48, 49, 50, 49, 50]
+    line [40, 39, 40, 41, 43, 46, 48, 49, 50, 49, 50, 50]
 ```
 
-2026-10-28 40 → 2026-11-30 50（+10）
+2026-10-29 40 → 2026-12-01 50（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c35ed959aa5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3fcf1f9bcd55` · [字段定义](../../DATASET.md)*

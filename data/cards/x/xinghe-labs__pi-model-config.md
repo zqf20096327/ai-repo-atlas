@@ -40,6 +40,18 @@ Pi 编码代理的扩展包：从 URL 与 API key 添加第三方、自托管或
 > L11: A Pi extension for adding a third-party, self-hosted or proxied model endpoint to
 > L90: Nothing validates any of it. `/model-config add` asks for the URL, the API type,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xinghe-labs/pi-model-config 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `30ae0c071258` · [字段定义](../../DATASET.md)*

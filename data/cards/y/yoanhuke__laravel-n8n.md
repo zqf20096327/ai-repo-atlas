@@ -44,12 +44,12 @@ PHP Composer 包，为 Laravel 提供访问 n8n 公开 REST API 的 Fluent 门�
 ```mermaid
 xychart-beta
     title "yoanhuke/laravel-n8n 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-28 11 → 2026-11-30 11（+0）
+2026-10-29 11 → 2026-12-01 11（+0）
 
 
 ---

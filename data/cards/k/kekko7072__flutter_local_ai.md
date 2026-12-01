@@ -2,9 +2,9 @@
 
 ⭐ 52 · Dart · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kekko7072/flutter_local_ai) · [官网](https://pub.dev/packages/flutter_local_ai) · 个人维护
 
-**Flutter 插件：统一 API 调用 iOS/Android/Windows/Chrome 系统内置端侧 AI 模型**
+**Flutter 插件：统一调用各 OS 内置 AI 模型做本地推理**
 
-Flutter/Dart 包，通过各操作系统原生 API 做本地 AI 推理：Apple 平台用 Foundation Models（iOS/macOS 26+）、Android 用 ML Kit GenAI（Gemini Nano）、Windows 用 Windows AI APIs、Web 用 Chrome Prompt API。不打包模型权重，由 OS/浏览器管理下载。支持文本生成、流式、JSON Schema 结构化输出、工具调用与 generative UI。提供两层 API（一次性 facade 与多会话 session 层），各平台能力差异通过 LocalAi.capabilities() 运行时探测；Windows 端在真机上尚未验证，Android 不支持工具调用与结构化输出。
+一个 Flutter package，通过原生系统 API 在端侧进行 AI 推理：iOS/macOS 走 Apple FoundationModels，Android 走 ML Kit GenAI（Gemini Nano），Windows 走 Windows AI APIs，Web 走 Chrome Prompt API。应用不打包模型权重，模型由操作系统/浏览器管理。提供的能力包括文本生成（阻塞或流式）、JSON Schema 约束的结构化输出、工具调用，以及生成由 genui 运行时渲染的类型化 UI 模块。限制：各平台能力差异大（Android 无工具调用，Windows 端未在设备上验证），运行依赖设备满足各厂商硬件与系统版本要求。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Flutter/Dart 包，通过各操作系统原生 API 做本地 AI 推理：Apple �
 
 ## 能力要点
 
-- 零模型打包：直接使用 OS 管理的内置模型（Foundation Models/Gemini Nano/Windows AI/Chrome Prompt API）
-- 文本生成、流式输出、JSON Schema 结构化输出、原生工具调用、generative UI
-- LocalAi.capabilities()/availability() 运行时探测各平台能力与可用性
-- 两层 API：FlutterLocalAi 一次性接口与 LocalAiModel/LocalAiSession 多并发会话接口
+- 统一 API 调用四端系统自带模型，应用不捆绑模型权重
+- 支持 JSON Schema 约束的结构化输出与原生工具调用
+- 端侧生成 genui UI 模块规格并可在生成后经工具调用操作
+- 提供 capabilities/availability 探测接口，按设备实际能力回退
 
 ## 适用场景
 
-- 在 Flutter 应用中加入端侧文本生成，无需下载或打包模型
-- 用 JSON Schema 约束生成结构化数据供应用解析
-- 跨 iOS/Android/Windows/Web 用同一套 API 访问系统 AI 能力
-- 通过 OS 内置模型实现自然语言驱动的 generative UI
+- 在 Flutter 应用中接入 iOS/Android/Windows 系统自带 AI 模型做离线文本生成
+- 在端侧生成结构化 JSON 数据
+- 为应用生成并渲染小型的 AI 驱动 UI 模块
+- 按设备能力探测结果决定是否回退到服务器或自带模型
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ Flutter/Dart 包，通过各操作系统原生 API 做本地 AI 推理：Apple �
 ## 证据(README 行号)
 
 > L5: A Flutter package that provides a unified API for local AI inference on Android with *ML Kit GenAI*, on Apple Platfo
-> L15: **This package uses OS-managed models through native APIs, with no app-bundled model checkpoint.**
-> L85: adapts this package to flutter_edge_ai's `InferenceEngineProvider`, so an OS
+> L7: Text generation (blocking or streamed), structured JSON outputs, tool calling, and **generative UI**: the on-device 
+> L104: flutter pub add flutter_local_ai
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kekko7072/flutter_local_ai 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-12", "2026-11-16", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-12", "2026-11-16", "2026-11-25", "2026-12-01"]
     y-axis "stars" 48 --> 53
     line [49, 50, 51, 52, 52]
 ```
 
-2026-10-28 49 → 2026-11-30 52（+3）
+2026-10-29 49 → 2026-12-01 52（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c2c5c2b5d040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0b265fcc37a4` · [字段定义](../../DATASET.md)*

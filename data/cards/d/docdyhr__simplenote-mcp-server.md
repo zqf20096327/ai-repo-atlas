@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "docdyhr/simplenote-mcp-server 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    title "docdyhr/simplenote-mcp-server 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 19 --> 22
-    line [21, 20, 21]
+    line [21, 20, 21, 21]
 ```
 
-2026-10-28 21 → 2026-11-30 21（+0）
+2026-10-29 21 → 2026-12-01 21（+0）
 
 
 ---

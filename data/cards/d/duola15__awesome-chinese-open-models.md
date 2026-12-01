@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "duola15/awesome-chinese-open-models 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    title "duola15/awesome-chinese-open-models 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-01"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-10-28 22 → 2026-11-30 24（+2）
+2026-10-29 22 → 2026-12-01 24（+2）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/a-und-b/ComfyUI_IC-Light-v2_fal) · 个人维护
 
-**ComfyUI 节点：经 fal.ai API 调用 IC-Light V2 做图像重打光换背景**
+**ComfyUI 节点：通过 fal.ai API 调用 IC-Light V2 重打光**
 
-面向 ComfyUI 用户的自定义节点，通过 fal.ai API 调用 lllyasviel 的 IC-Light V2 模型，实现按文字描述对照片重新打光并替换背景。支持原生 ComfyUI 蒙版输入、可调生成参数（seed、光照方向、高低分辨率降噪强度、CFG 等）、单次请求生成多张图。需预装 ComfyUI 并配置 fal.ai API key，可经 ComfyUI Manager 安装或手动 git clone 到 custom_nodes 目录。
+面向 ComfyUI 用户的自定义节点，将 lllyasviel 的 IC-Light V2 模型经 fal.ai API 集成进工作流：上传图片（及可选 mask），按 prompt 生成匹配场景光照的主体图像并返回预览。支持光源方向（initial_latent）、局部重打光（mask）、高分辨率二次处理（hr_fix）、单次 1–4 张输出。模型在 fal.ai 云端运行，无需本地 GPU，但每次请求按图计费。依赖 fal-client、requests、pillow。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 基于文字描述的重打光与背景替换
-- 支持 ComfyUI 原生蒙版定位目标区域
-- 可调光照方向（左/右/上/下）与高分辨率修复参数
-- 单次请求生成多张变体图
+- 文本描述光照与背景，对主体图重打光
+- 可选 mask 限定重打光区域，initial_latent 指定光源方向
+- enable_hr_fix 高分辨率二次处理与 num_images 1–4 张批量输出
+- 云端推理：无需本地 GPU，仅需 fal.ai API key
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中给照片换光照和背景
-- 结合蒙版只对指定区域重打光
-- 批量生成多张光照变体用于选图
+- 把抠出的主体合成到新背景并匹配光照
+- 按描述给产品图或人像更换光照氛围
+- 无本地大显存时在 ComfyUI 中使用 IC-Light V2
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: Custom node for ComfyUI that integrates lllyasviel's IC-Light V2 model into your workflows using the fal.ai API.
-> L16: * ComfyUI installed and set up
-> L17: * fal.ai account and API key
+> L15: A cut-out subject pasted onto a new background never looks right: the light on the subject comes from somewhere els
+> L21: Running IC-Light V2 locally needs a large GPU and its own model setup. Here it is one node and a fal.ai key. The no
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "a-und-b/ComfyUI_IC-Light-v2_fal 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-12-01"]
     y-axis "stars" 43 --> 46
     line [44, 45, 44, 44]
 ```
 
-2026-10-28 44 → 2026-11-30 44（+0）
+2026-10-29 44 → 2026-12-01 44（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `f1c790c7e8b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `dd946dc31b7c` · [字段定义](../../DATASET.md)*

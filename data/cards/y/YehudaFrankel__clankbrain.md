@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YehudaFrankel/clankbrain 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "YehudaFrankel/clankbrain 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 14 --> 17
-    line [16, 15]
+    line [16, 15, 15]
 ```
 
-2026-10-28 16 → 2026-11-30 15（-1）
+2026-10-29 16 → 2026-12-01 15（-1）
 
 
 ---

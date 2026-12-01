@@ -37,6 +37,18 @@
 > L3: This project provides a glossary of all 1,703 terms defined in *Artificial Intelligence: A Modern Approach*, 4th edi
 > L5: ## Other aimacode projects
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-glossary 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
+```
+
+2026-11-30 102 → 2026-12-01 102（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e22aa860f43e` · [字段定义](../../DATASET.md)*

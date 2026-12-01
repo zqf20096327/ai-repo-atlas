@@ -41,6 +41,18 @@ llav 是一套以概率判定为核心的决策模型与检索系统：llav 4B�
 > L7: the evidence found so far. llav 4B is the judge inside **llavRAG**, our open retrieval engine.
 > L35: **With llavRAG (recommended).** llavRAG indexes a folder of documents (PDF, DOCX, Markdown, HTML, text). It runs a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "llavlab/llav 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5db1ccb37f21` · [字段定义](../../DATASET.md)*

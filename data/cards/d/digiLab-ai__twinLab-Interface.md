@@ -45,12 +45,12 @@ digiLab 的 twinLab Python 接口：连接云端概率机器学习服务，用�
 ```mermaid
 xychart-beta
     title "digiLab-ai/twinLab-Interface 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-28 10 → 2026-11-30 10（+0）
+2026-10-29 10 → 2026-12-01 10（+0）
 
 
 ---

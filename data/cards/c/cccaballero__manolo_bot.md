@@ -42,6 +42,18 @@ manolo-bot 是一个可自托管的 Telegram AI agent，同时是可复用的 Py
 > L14: - **Bring your own model** — OpenAI, Google Gemini, Ollama, or any OpenAI-compatible endpoint.
 > L17: - **Library-first** — import `LLMAgent` or `LLMDeepAgent` and build your own assistant.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cccaballero/manolo_bot 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-11-30 12 → 2026-12-01 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `eaf9dc71db42` · [字段定义](../../DATASET.md)*

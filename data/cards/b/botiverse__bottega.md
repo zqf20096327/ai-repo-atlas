@@ -41,6 +41,18 @@
 > L58: npm install -g @botiverse/bottega
 > L106: `bottega serve` runs one session that a program drives over stdin and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "botiverse/bottega 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-11-30 21 → 2026-12-01 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `efda5b1cf45d` · [字段定义](../../DATASET.md)*

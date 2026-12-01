@@ -2,15 +2,15 @@
 
 ⭐ 43 · C++ · MIT · 推送 2026-10-30 · [GitHub](https://github.com/entity12208/EditorAI) · [官网](https://editorai.pages.dev) · 个人维护
 
-**让 AI 按自然语言描述在 Geometry Dash 编辑器中自动搭建关卡**
+**让 AI 按自然语言描述生成 Geometry Dash 关卡的 Geode 模组**
 
-基于 Geode 的 Geometry Dash 模组：用户用自然语言描述关卡，EditorAI 调用所选 AI 生成内容并自动放置到编辑器的独立预览层，用户可接受、编辑或拒绝结果。支持多种提供方：免费社区运行的 Platinum、本地 Ollama，以及 OpenRouter、Claude、OpenAI、DeepSeek 等托管服务，兼容 LM Studio、llama.cpp 等任意 OpenAI 兼容端点。支持歌曲分析同步、跨生成的记忆与任务清单机制，可基于 EditorAI 数据集微调模型。不在 Geode 索引分发，需手动安装 .geode 文件。
+Geometry Dash 的 Geode 模组：在游戏内按 E 键或点击浮动气泡打开面板，用自然语言描述关卡并设置难度/风格/长度，AI 生成结果放置在编辑器独立预览图层，用户可接受、编辑或拒绝；支持实时方块放置、生成过程会话日志、按 BPM+波形分析关卡音乐以同步玩法、跨生成的 scratch 记忆与任务清单，以及评分反馈让模型学习用户偏好。因 Geode 索引规范不允许 AI 放置对象，该模组仅经 GitHub 发布 .geode 文件，桌面与移动端均可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 自然语言生成关卡并实时放置到编辑器独立预览层，可接受/编辑/拒绝
-- 支持 Platinum 免费社区推理、本地 Ollama 与多家托管 API
-- 分析歌曲 BPM 与波形以同步玩法
-- 跨生成保持 scratch memory 并以任务清单驱动生成，可评分反馈偏好
+- 自然语言描述生成关卡，结果落在独立编辑器图层可接受/编辑/拒绝
+- 支持 Ollama 本地运行（6+ GB VRAM）与多种托管 provider
+- 分析关卡音乐 BPM+波形以同步玩法
+- 评分机制随使用学习用户口味
 
 ## 适用场景
 
-- 用自然语言描述快速生成 Geometry Dash 关卡草稿
-- 本地或免费社区算力下离线生成关卡
-- 逐步对话迭代调整关卡设计
+- 用文字描述快速生成 Geometry Dash 关卡草稿
+- 本地离线运行模型生成关卡，数据不出本机
+- 在编辑器中边看 AI 实时放置方块边修改
 
 ## 场景标签
 
- · 领域:游戏/关卡生成
+ · 领域:游戏/模组工具
 
 ## 证据(README 行号)
 
 > L3: Describe a Geometry Dash level in plain words and watch it get built for you. EditorAI talks to the AI of your choic
-> L17: Press **E** anywhere in the game (desktop), or tap the floating **AI** bubble (mobile). Everything lives in that pa
+> L45: 3. Describe what you want, set difficulty/style/length (or type your own), press **Generate**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "entity12208/EditorAI 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-14", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-14", "2026-11-28", "2026-12-01"]
     y-axis "stars" 42 --> 45
     line [43, 44, 43, 43]
 ```
 
-2026-10-28 43 → 2026-11-30 43（+0）
+2026-10-29 43 → 2026-12-01 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c5524722d6ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `078242b5e445` · [字段定义](../../DATASET.md)*

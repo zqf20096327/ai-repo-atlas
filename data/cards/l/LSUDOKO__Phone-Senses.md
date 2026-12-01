@@ -42,6 +42,18 @@
 > L157: Laptop: Hermes + Phone Senses plugin  ──HMAC-signed HTTP (Wi-Fi or Tailscale)──►  Android phone: Termux
 > L182: - Hermes Agent `0.23.0` or newer, on macOS, Linux or Windows/WSL.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LSUDOKO/Phone-Senses 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-11-30 18 → 2026-12-01 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5864fe999d33` · [字段定义](../../DATASET.md)*

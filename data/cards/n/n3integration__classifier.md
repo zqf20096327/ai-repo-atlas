@@ -2,9 +2,9 @@
 
 ⭐ 43 · Go · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/n3integration/classifier) · 个人维护
 
-**Go 通用文本分类库（naïve bayes、kNN）**
+**给 Go 开发者提供通用文本分类库**
 
-Go 语言通用文本分类库，提供 naïve bayes 与 k-nearest neighbors 两种算法。支持两种输入方式：对字符串使用 TrainString/ClassifyString，对较大数据源使用接受 io.Reader 的 Train/Classify。通过 go get 安装，以库形式嵌入 Go 程序使用，需用户自行提供训练数据，README 未提供预训练模型。
+以 Go 库形式提供的通用文本分类器，实现朴素贝叶斯与 k 近邻两种算法。支持从 io.Reader 或 string 读取输入进行训练与分类，接受 context.Context 以支持取消操作。k-NN 路径将文档编码为稀疏词权重向量（Binary/BagOfWords/TermFrequency/LogNorm 四种权重方案），以 CSR 风格矩阵存储，内存随文档长度而非词表规模扩展。README 附基准测试与留一交叉验证的准确率数据，并声明样本量小、仅作 sanity check。
 
 ## 筛选速览
 
@@ -20,18 +20,20 @@ Go 语言通用文本分类库，提供 naïve bayes 与 k-nearest neighbors 两
 
 ## 能力要点
 
-- 支持 naïve bayes 与 k-nearest neighbors 两种分类算法
-- 提供 string 与 io.Reader 两套训练/分类接口
-- 以 Go 包形式通过 go get 安装
+- 朴素贝叶斯与 k-NN 两种分类算法
+- k-NN 文档编码为稀疏词权重向量（CSR 风格矩阵存储）
+- 支持 io.Reader 与 string 两种输入方式及 context 取消
+- 内置基准测试与留一交叉验证评估流程
 
 ## 适用场景
 
-- 在 Go 程序中集成文本分类功能
-- 对文档或数据流按自定义类别做自动分类
+- 在 Go 项目中训练并分类文本数据
+- 对新闻文章等短文本做业务/体育类别的自动归类
+- 需要可控内存占用的稀疏文本向量编码
 
 ## 场景标签
 
- · 领域:机器学习/NLP
+ · 领域:机器学习/自然语言处理
 
 ## 证据(README 行号)
 
@@ -43,13 +45,13 @@ Go 语言通用文本分类库，提供 naïve bayes 与 k-nearest neighbors 两
 ```mermaid
 xychart-beta
     title "n3integration/classifier 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-28 43 → 2026-11-30 43（+0）
+2026-10-29 43 → 2026-12-01 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0cabf1ca8c4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6f73819de776` · [字段定义](../../DATASET.md)*

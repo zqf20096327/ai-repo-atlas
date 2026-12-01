@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "alkhatibdev/dpolens 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-11-30"]
+    title "alkhatibdev/dpolens 星数(近 3 点)"
+    x-axis ["2026-10-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-26 3 → 2026-11-30 10（+7）
+2026-10-26 3 → 2026-12-01 10（+7）
 
 
 ---

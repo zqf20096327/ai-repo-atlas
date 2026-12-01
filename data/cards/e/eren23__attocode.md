@@ -45,12 +45,12 @@ attocode-code-intel 是为 Codex、Claude Code、Cursor 等 MCP 客户端提供�
 ```mermaid
 xychart-beta
     title "eren23/attocode 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-28 17 → 2026-11-30 17（+0）
+2026-10-29 17 → 2026-12-01 17（+0）
 
 
 ---

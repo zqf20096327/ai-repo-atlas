@@ -40,6 +40,18 @@
 > L14:  Turn YouTube, Bilibili, Douyin, and local videos into a searchable agent knowledge base — run as a standard MCP se
 > L112: - **11 focused MCP tools**: `video_ingest`, `video_digest`, `video_read`, `video_search`, `video_evidence`, `video
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harm0ny-AI/Video2Agent 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-11-30 9 → 2026-12-01 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a899f64f4766` · [字段定义](../../DATASET.md)*

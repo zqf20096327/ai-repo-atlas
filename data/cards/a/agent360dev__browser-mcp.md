@@ -41,6 +41,18 @@
 > L35: Agent360 Browser MCP gives Claude Code (and MCP clients that run local servers, such as Cursor and VS Code agent mo
 > L39: 41 tools. Auto-clicks the reCAPTCHA v2 checkbox, with a human fallback for the rest. Multi-session color-coded tab 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agent360dev/browser-mcp 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
+```
+
+2026-11-30 68 → 2026-12-01 68（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5866a6cd8a55` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HenryNdubuaku/cognition-compendium 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "HenryNdubuaku/cognition-compendium 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 7749 --> 7774
-    line [7751, 7772]
+    line [7751, 7772, 7772]
 ```
 
-2026-11-29 7,751 → 2026-11-30 7,772（+21）
+2026-11-29 7,751 → 2026-12-01 7,772（+21）
 
 
 ---

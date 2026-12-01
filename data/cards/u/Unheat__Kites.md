@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Unheat/Kites) · [官网](https://kites-translator.pages.dev/) · 个人维护
 
-**浏览器内本地 AI 漫画翻译扩展：OCR、修复与排版**
+**浏览器内漫画翻译 Chrome 扩展：本地 WebGPU 全流程翻译**
 
-Chrome MV3 扩展，面向漫画读者，在浏览器内完成端到端翻译：PaddleOCR v3-v6 做文字检测识别，LaMa Manga/AOT-GAN 等算法做背景修复，YOLO/启发式做气泡适配与自动排版；翻译可选 WebLLM（WebGPU 本地运行 Qwen/Gemma/Llama 等）、Google Translate、共享云端池或自定义 OpenAI/Claude/Gemini API。全部处理在本地设备进行，图片不上传。支持悬停翻译、整章批量翻译与 ZIP 导出，内置 Kites Studio 编辑器。通过 Chrome 应用商店、Release zip 或源码构建安装。
+一个 Chrome MV3 扩展，在浏览器内通过 WebGPU 本地运行 OCR、背景修复（inpainting）与排版，实现漫画/条漫的即时翻译，图像不上传云端。翻译引擎可选本地 WebLLM、Google Translate、共享云池或自定义 API（OpenAI/Claude/Gemini）。支持悬停即译、批量章节翻译、ZIP 导出，以及内置 Studio 编辑器修正译文与排版。安装方式包括 Chrome 商店一键安装、Release zip 手动加载和源码构建；无需 Python、终端或 CUDA 依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Chrome MV3 扩展，面向漫画读者，在浏览器内完成端到端翻译：
 
 ## 能力要点
 
-- WebGPU 本地运行 OCR、修复与 LLM 翻译，图片不离开浏览器
-- PaddleOCR v3-v6 多语言文字检测识别
-- LaMa Manga/AOT-GAN/Telea 等多种修复算法
-- 整章批量翻译、ZIP 离线导出与内置 Studio 编辑器
+- WebGPU 本地运行 OCR（PaddleOCR v3-v6）、inpainting 与排版，图像不出浏览器
+- 翻译引擎可选：本地 WebLLM（Qwen/Gemma/Llama 3.2）、Google Translate、云共享池或自定义 API key
+- 支持超长条漫（>14,000px）1D canvas 分块全分辨率翻译
+- 内置 Studio 编辑器：气泡编辑、inpaint 笔刷、并排校对、原图分辨率导出
 
 ## 适用场景
 
-- 浏览 Twitter/X、Pixiv、漫画站时悬停即时翻译漫画对白
-- 整章或长条 webtoon 一键批量翻译并离线保存
-- 不装 Python 环境在浏览器里完成私有化漫画翻译
+- 在 Twitter/X、Pixiv、MangaDex 等网站悬停翻译漫画对话
+- 整章批量翻译条漫并导出 ZIP 离线阅读
+- 本地化漫画翻译后用 Studio 修正译文与排版
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Chrome MV3 扩展，面向漫画读者，在浏览器内完成端到端翻译：
 
 ## 证据(README 行号)
 
-> L6: **Zero Python • Zero Servers • 100% Private In-Browser Extension AI Translation**
 > L28: **Kites changes that.** It is a lightweight Chrome extension that runs state-of-the-art vision and language models 
-> L31: - 🔒 **100% Local & Private:** Optical character recognition (OCR) and background cleaning happen on your device. Yo
+> L130: |**Translation**|**WebLLM** *(Local WebGPU)* **Cloud Shared Pool** *(100/day free)* **Google Translate** *(Unlimit
+> L140: The official and easiest way to install Kites. Includes automatic background updates and Google Web Store security
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Unheat/Kites 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
     y-axis "stars" 36 --> 49
     line [39, 40, 37, 42, 43, 47, 48, 48]
 ```
 
-2026-10-28 39 → 2026-11-30 48（+9）
+2026-10-29 39 → 2026-12-01 48（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f3e00216bb95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `56393c77bf29` · [字段定义](../../DATASET.md)*

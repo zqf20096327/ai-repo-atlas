@@ -45,12 +45,12 @@ PRAXO-CORE 的 C#/.NET 实现，以 NuGet 包 Praxo.Core 发布：提供 agent �
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-csharp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-23 3 → 2026-11-30 4（+1）
+2026-11-23 3 → 2026-12-01 4（+1）
 
 
 ---

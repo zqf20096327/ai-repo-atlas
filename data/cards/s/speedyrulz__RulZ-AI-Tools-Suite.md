@@ -46,12 +46,12 @@ Electron 桌面启动器，集中管理 13 个 RulZ 应用（LoRA 训练器、�
 ```mermaid
 xychart-beta
     title "speedyrulz/RulZ-AI-Tools-Suite 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-30"]
+    x-axis ["2026-11-26", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-30 3（+0）
+2026-11-26 3 → 2026-12-01 3（+0）
 
 
 ---

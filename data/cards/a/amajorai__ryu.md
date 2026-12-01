@@ -2,9 +2,9 @@
 
 ⭐ 47 · HTML · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/amajorai/ryu) · [官网](https://ryuhq.com) · 组织维护
 
-**自托管 agent 运行时与编排基础设施，可接入现成 agent**
+**AI agent 的部署运行与管控平台：托管运行、接入工具并监控**
 
-开源 core 的 agentic 基础设施：仓库含 Core、Gateway、CLI、Desktop、Island 与自托管文件，支持接入 Claude Code、Codex、OpenClaw 等现有 agent 或 harness，BYO 模型与 provider。提供插件/技能/集成目录、多 agent 协调、持久化工作流、审批与审计、沙箱执行、后台调度，可将 agent 发布为 app 或通过 CLI/渠道交付。可本地或自有服务器运行，无需 Ryu 账户。许可混合：Core/SDK Apache-2.0，Gateway AGPL-3.0，Desktop 等 source-available 商业许可；项目声明 pre-1.0。
+面向已拥有或正在构建 agent 的开发者，提供 agent 生产化运行所需的集成层：托管运行环境（Ryu Cloud）、可自托管的 Core 与 Gateway、CLI 与桌面端。用户可带入现有 agent 或 harness 及自选模型，通过 Gateway 控制路由、预算、审批与审计，经插件、SDK、MCP 服务器连接工具与工作流，并监控每次运行。采用 open core 分层许可，pre-1.0 阶段接口可能变动。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 接入现有 agent/harness（Claude Code、Codex、OpenClaw 等）而非从零构建
-- 含 Core、Gateway、CLI、Desktop 与自托管文件，可自有基础设施运行
-- 多 agent 协调、持久化工作流、审批/审计、沙箱执行、插件与 MCP 支持
-- 以对照表形式与 DeepSeek Harness、LangChain、Grok Bot 等产品比较产品能力面
+- Core/Gateway 可自托管，无需 Ryu 账号或控制面服务
+- Gateway 提供路由、预算、审批与审计控制
+- 支持接入自有 agent、模型、工具、MCP 服务器与插件
+- 提供 Desktop、Web、CLI、mobile 多端访问
 
 ## 适用场景
 
-- 在自有服务器上运行和编排多个现成 coding agent
-- 通过插件扩展 agent 能力并把 agent 打包成应用
-- 对 agent 运行做监控、审批与访问控制
+- 把已有 agent 部署到生产环境并做权限与预算管控
+- 自托管运行 agent，不依赖托管控制面
+- 通过插件和 SDK 给 agent 扩展工具能力
+- 集中监控每次 agent 运行
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: Build with SDKs, Core, Gateway, apps, plugins, and APIs. Run Ryu locally, on your own server, or in
-> L28: This repository contains Core, Gateway, CLI, Desktop, Island, shared runtime packages, and
+> L9:  A managed AI deployment platform: we deploy and run your AI agents in the cloud, so you don't have to maintain anyt
+> L29: - **Stay in control**: routing, budgets, approvals, and audit through the Gateway.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amajorai/ryu 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-28", "2026-12-01"]
     y-axis "stars" 41 --> 48
     line [43, 44, 42, 44, 45, 47, 47]
 ```
 
-2026-10-28 43 → 2026-11-30 47（+4）
+2026-10-29 43 → 2026-12-01 47（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8c44adebe3be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `38243a44afc4` · [字段定义](../../DATASET.md)*

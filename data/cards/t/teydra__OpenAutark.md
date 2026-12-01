@@ -42,6 +42,18 @@ Electron 桌面应用，本地运行一个由管理者与专家 agent 组成的�
 > L15: work through the AI plans you already have (Claude Code, Codex and others), API keys or local model servers. Everyt
 > L178: Autark adds no sandbox of its own (in Secure mode, Codex runs in its write sandbox). Secure mode closes capabiliti
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "teydra/OpenAutark 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-11-30 42 → 2026-12-01 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `a619f52a81cc` · [字段定义](../../DATASET.md)*

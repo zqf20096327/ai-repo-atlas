@@ -45,12 +45,12 @@ Ollama 是在 macOS、Windows、Linux 与 Docker 上本地运行大语言模型�
 ```mermaid
 xychart-beta
     title "loong64/ollama 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-28 12 → 2026-11-30 12（+0）
+2026-10-29 12 → 2026-12-01 12（+0）
 
 
 ---

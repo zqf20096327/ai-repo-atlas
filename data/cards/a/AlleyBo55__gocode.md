@@ -2,15 +2,15 @@
 
 ⭐ 48 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AlleyBo55/gocode) · 个人维护
 
-**Go 编写的开源终端 AI 编码 agent 运行时，单二进制支持任意模型**
+**Go 编写的开源终端 AI 编码 agent：单二进制、任意模型**
 
-用 Go 从零实现的终端 AI 编码 agent：单 12MB 二进制、无运行时依赖，通过 `go install` 安装。提供多 agent 编排（最多 5 个并发后台 agent、4 种内置子 agent 角色）、跨会话记忆与自动整理的 dream 系统、LSP 与 AST-grep 工具、MCP server/client、WebSocket IDE 桥接（VS Code/Cursor/Kiro/Antigravity）、cron 调度、Git checkpoint、16 个内置技能等。支持 11 个 provider、200+ 模型，含 OpenRouter 单 key 访问与 Ollama/LM Studio 本地推理。限制：以 CLI/TUI 交互为主，需自备模型或 API key（本地路径除外）。
+以单个约 8 MB Go 二进制分发的终端 AI 编码 agent，无 Python/Node 运行时依赖。提供 REPL/TUI 聊天、HTTP API server、MCP server（可接入 Cursor/VS Code/Kiro/Claude Desktop）及 REA 逆向工程模式。内置多 agent 编排（最多 5 个并发子 agent）、跨会话记忆与 idle 期整理的 dream 系统、LSP 与 AST-grep 工具、/plan 只读规划模式、--max-cost 花费上限与按模型成本账本。支持 4 个原生 provider、7 个代理服务与本地推理，共 200+ 模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 单 12MB Go 二进制，无 Python/Node 依赖，支持 11 个 provider、200+ 模型
-- 多 agent 编排：最多 5 个并发后台 agent 与 agent 间消息通信
-- MCP 协议兼容（server/client），WebSocket 桥接 VS Code/Cursor/Kiro/Antigravity
-- `--max-cost` 花费上限与 `/cost` 分模型成本账本，`gocode doctor` 探测模型能力
+- 单二进制、零运行时依赖，go install 即可安装
+- 11 个 provider 接入 200+ 模型，OpenRouter 单 key 可达全部
+- 多 agent 编排：5 个并发子 agent、agent 间消息与模型路由/回退
+- MCP server 模式可插入 Cursor/VS Code/Kiro/Claude Desktop
 
 ## 适用场景
 
-- 在终端用任意模型（含 Ollama 本地模型）做 AI 辅助编码
-- 通过 MCP server 模式接入 Cursor/VS Code/Kiro 等 IDE
-- 设置花费上限后无人值守运行编码任务
+- 终端里用本地模型（Ollama）跑编码 agent，无需账号和 API key
+- 一个 OpenRouter key 在多个托管模型间切换做代码任务
+- 把 agent 作为 MCP server 挂到现有 IDE 工作流中
+- 对二进制/固件/APK 做授权范围内的逆向分析流水线
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13:  gocode — The Open-Source Claude Code Alternative. Built in Go. Works With Any Model.
-> L63: The result: a single 12MB binary that starts in under 10 milliseconds, works with 200+ models across 11 providers, 
-> L127: |**MCP Server Mode**|Plug into Cursor, Kiro, VS Code, Antigravity, or Claude Desktop.|`gocode mcp-serve`|
+> L1: gocode, the open-source AI coding agent. One binary. Any model.
+> L61: So gocode is an independent implementation in Go, inspired by the best ideas in terminal AI agents and written with
+> L63: The result is a single binary of roughly 8 MB that starts in milliseconds, works with 200+ models across 11 provide
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AlleyBo55/gocode 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-28", "2026-12-01"]
     y-axis "stars" 45 --> 50
     line [46, 48, 49, 48, 48]
 ```
 
-2026-10-28 46 → 2026-11-30 48（+2）
+2026-10-29 46 → 2026-12-01 48（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `2265b5561e14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `119bc5cc2b4b` · [字段定义](../../DATASET.md)*

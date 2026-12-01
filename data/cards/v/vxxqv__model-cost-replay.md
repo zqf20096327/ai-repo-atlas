@@ -40,6 +40,18 @@
 > L5: **Did the new run get more expensive because it used more tokens, or because rates changed?** Model Cost Replay answ
 > L9: - Set a budget or maximum increase. Export case-level results to JSON with input file hashes.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vxxqv/model-cost-replay 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e454f6bdbe66` · [字段定义](../../DATASET.md)*

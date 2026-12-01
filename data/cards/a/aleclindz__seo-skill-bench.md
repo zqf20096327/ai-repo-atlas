@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/aleclindz/seo-skill-bench) · [官网](https://seoagent.com/seo-skill-benchmark) · 组织维护
 
-**SEO 技能评测基准：在含预埋缺陷的固定站点上实测打分**
+**对 Claude Code SEO 技能做真实运行评测的开放基准**
 
-面向 Claude Code（及其他编码 agent）SEO 技能的开放基准：将被测技能安装进真实 headless agent 会话（claude -p），针对含预埋缺陷与陷阱的固定站点运行，以答案键确定性计分（缺陷检出 40%、陷阱规避 25%），残余主观部分由匿名盲评 LLM 评委打分；评分权重在 RUBRIC.md 中预注册并版本化。另测量每个技能的上下文占用（常驻 token 等）。维护方 SEOAgent 自身技能也是参赛者，README 列出结构性缓解措施。运行需 Node≥20 与 claude CLI。
+用带植入缺陷答案键的 fixture 网站，让参赛技能在真实 headless agent 会话（claude -p）中运行，再按预注册评分表打分：缺陷检测与陷阱规避为确定性计分，策略质量部分由匿名盲评的 LLM 评委组评分，另测量技能的 token 上下文占用。无 npm 依赖、仅需 Node ≥ 20 与 claude CLI。维护者 SEOAgent 自己的技能也是参赛者，README 声明了利益冲突并给出结构性缓解措施。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 真实 headless 执行（claude -p）而非模拟，被测技能实际安装运行
-- 答案键确定性计分 + 预注册版本化评分权重（RUBRIC.md）
-- 上下文占用测量：resident/activation/bundle tokens 与 footprint 分级
-- 任何人可通过 skills.json 注册参赛并复跑，附完整记录
+- 植入缺陷答案键使多数计分为确定性，陷阱命中即幻觉事件客观计分
+- 预注册评分表（RUBRIC.md，按版本冻结），跨版本结果不可比
+- 测量每技能的驻留 token / 激活 token 等上下文占用并纳入榜单
+- harness 开放无依赖，任何人可复跑或经 PR 提交技能
 
 ## 适用场景
 
-- 为 Claude Code 选型 SEO 技能时比较实测得分
-- 技能作者验证自家技能相对 vanilla 基线的表现
-- 研究技能描述对 agent 上下文的 token 占用
+- 提交自己的 Claude Code SEO 技能获取公开实测分数
+- 复现榜单结果或审计计分模式
+- 比较各技能安装后的上下文 token 开销
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L5: An open benchmark for comparing **SEO skills for Claude Code** (and other coding agents).
-> L33: **seo-skill-bench scores skills by running them for real against fixture sites with
+> L44: **seo-skill-bench scores skills by running them for real against fixture sites with
+> L87: |Judgment|25%|Blind LLM judge panel (3 lenses, anonymized entrants, anchored 0–10) on pre-registered questions — `h
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aleclindz/seo-skill-bench 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 42 --> 49
     line [48, 43, 43]
 ```
 
-2026-10-28 48 → 2026-11-30 43（-5）
+2026-10-29 48 → 2026-12-01 43（-5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `446dfc3088c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1280fca2f047` · [字段定义](../../DATASET.md)*

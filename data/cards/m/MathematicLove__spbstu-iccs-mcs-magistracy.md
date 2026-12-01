@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "MathematicLove/spbstu-iccs-mcs-magistracy 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-19", "2026-11-20", "2026-11-30"]
+    title "MathematicLove/spbstu-iccs-mcs-magistracy 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-01"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20]
+    line [17, 18, 19, 20, 20]
 ```
 
-2026-10-28 17 → 2026-11-30 20（+3）
+2026-10-29 17 → 2026-12-01 20（+3）
 
 
 ---

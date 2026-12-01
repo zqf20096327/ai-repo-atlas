@@ -46,12 +46,12 @@ OPRN Studio 是内置 AI 助手的瓦片式 JRPG 制作工具：用 16px 像素�
 ```mermaid
 xychart-beta
     title "MovieHolic-Plex/OpenRPGMaker 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-29", "2026-12-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-29 10 → 2026-11-30 10（+0）
+2026-11-29 10 → 2026-12-01 10（+0）
 
 
 ---

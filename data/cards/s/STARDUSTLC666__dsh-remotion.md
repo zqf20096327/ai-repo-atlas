@@ -2,15 +2,15 @@
 
 ⭐ 44 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的 Remotion 视频创作插件：React 工程导出 MP4**
+**DeepSeek Harness 中的 React 视频创作插件工作台**
 
-DeepSeek Harness（DSH）的插件，把 React 工程制作并导出为视频：提供官方 Remotion 技能与工作台模板，管理工程、素材顺序与 Studio 预览，导出本机 MP4 并保留可编辑工程备份，工程库支持搜索与归档。适配 DSH >=0.2.2-rc.3，含五套明亮主题切换。通过 DSH 桌面版插件面板或命令行安装，首次使用需在插件内准备官方渲染环境。
+以 DSH 插件形式提供的 Remotion 视频创作工具：将 React 工程渲染为 MP4 视频。提供 OP-DSH 虚拟导演台界面（实时监看屏、24-LED 矩阵、三轨可擦洗时间轴）、13 个官方 Remotion 技能（固定 4.0.545）、多场景模板库、素材上传排序、Studio 预览与本地高清导出。安装依赖 DSH 桌面版/网页版插件面板或命令行，宿主版本要求 >=0.2.2-rc.3；首次使用需显式准备官方渲染环境，修改工程后需重新渲染。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@ DeepSeek Harness（DSH）的插件，把 React 工程制作并导出为视频：
 
 ## 能力要点
 
-- 使用官方 Remotion 技能与工作台模板
-- Studio 预览后导出本机 MP4，保留可编辑工程备份
-- 素材管理与工程库搜索归档
-- 五套明亮工作台主题切换，适配 DSH >=0.2.2-rc.3
+- OP-DSH 导演台：监看屏、LED 矩阵与三轨时间轴，1 键切回表单视图
+- 内置 13 个官方 Remotion 技能与多场景模板，版本固定 4.0.545
+- Remotion Studio 预览核对动效，本地导出高清 MP4 并保留可编辑源码备份
+- 13 套明亮风格主题与 8 套中英双层字体，跨插件实时同步
 
 ## 适用场景
 
-- 在 DeepSeek Harness 里用 React 制作程序化视频
-- 上传图片音频素材并预览后导出 MP4
-- 管理多个视频工程并归档整理
+- 在 DeepSeek Harness 中通过对话创建并导出 React 动效视频
+- 逐行编辑分镜字幕并拖动多轨时间轴实时预演
+- 上传图片/音频素材生成带背景音的视频成片
 
 ## 场景标签
 
@@ -37,21 +37,22 @@ DeepSeek Harness（DSH）的插件，把 React 工程制作并导出为视频：
 
 ## 证据(README 行号)
 
-> L5: **在 DeepSeek Harness 中把 React 工程制作并导出为视频，内置可切换五套明亮风格的工作台界面。**
-> L15: - 使用官方技能与工作台模板。
+> L5: > **在 DeepSeek Harness 中用 React 创作、预演并导出高清 MP4 视频。**
+> L32: 在 DSH 桌面版「插件」面板安装 `dsh-remotion`，或使用命令行：
+> L35: dsh plugin --profile desktop add dsh-remotion
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-remotion 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
     y-axis "stars" 37 --> 46
     line [38, 39, 40, 41, 42, 43, 45, 44, 44]
 ```
 
-2026-11-18 38 → 2026-11-30 44（+6）
+2026-11-18 38 → 2026-12-01 44（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `bab4dd1543f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9288b138c5e5` · [字段定义](../../DATASET.md)*

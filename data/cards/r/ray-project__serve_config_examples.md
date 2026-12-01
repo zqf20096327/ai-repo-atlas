@@ -44,12 +44,12 @@ ray-project 维护的 Ray Serve 示例代码集合，涵盖 StableDiffusion 文�
 ```mermaid
 xychart-beta
     title "ray-project/serve_config_examples 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-28 12 → 2026-11-30 12（+0）
+2026-10-29 12 → 2026-12-01 12（+0）
 
 
 ---

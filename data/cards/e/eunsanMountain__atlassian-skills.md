@@ -44,13 +44,13 @@ Python 实现的 CLI（命令 atls），对 Jira、Confluence、Bitbucket Server
 
 ```mermaid
 xychart-beta
-    title "eunsanMountain/atlassian-skills 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-30"]
+    title "eunsanMountain/atlassian-skills 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
     y-axis "stars" 24 --> 28
-    line [25, 26, 25, 26, 27, 27]
+    line [26, 25, 26, 27, 27]
 ```
 
-2026-10-28 25 → 2026-11-30 27（+2）
+2026-10-29 26 → 2026-12-01 27（+1）
 
 
 ---

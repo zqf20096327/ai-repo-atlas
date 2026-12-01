@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Renumics/lexio) · 组织维护
 
-**构建 RAG 对话界面的 React 组件库，供开发者快速搭建**
+**给开发者的 RAG 界面 React 组件库**
 
-面向前端开发者的 React 组件库，用于搭建检索增强生成（RAG）的交互界面：提供 ChatWindow、SourcesDisplay、ContentDisplay 等预置组件，通过 LexioProvider 上下文与开发者自定义的 onAction 处理器对接后端，框架无关，可配合任意 RAG 后端实现。支持流式响应、来源高亮、状态管理与错误处理；核心依赖精简，表格查看与解释模块需自行安装额外 npm 包。安装方式为 npm install lexio。
+Lexio 是一个用于构建检索增强生成（RAG）界面的 React 库，支持 PDF、HTML、Markdown、文本等多种文档类型，提供流式响应、来源高亮与状态管理。开发者可使用现成组件（ChatWindow、SourcesDisplay、ContentDisplay 等）或通过 React hooks 与 action handler 模式构建自定义组件。核心依赖精简，部分高级组件（表格查看、解释模块）需另行安装对应包。后端无关，可配合任意 RAG 后端。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 预置 ChatWindow/SourcesDisplay/ContentDisplay 等 RAG 界面组件
-- LexioProvider + onAction 处理器模式对接任意后端 RAG 实现
-- 支持流式响应、来源高亮与集成状态管理
-- 提供 React Hooks（useSources/useMessages/useStatus）供自定义组件使用
+- 提供 ChatWindow、SourcesDisplay、ContentDisplay 等现成 RAG UI 组件
+- React hooks 与 action handler 模式支持自定义组件
+- 支持流式响应与来源高亮
+- 后端无关，可接入任意 RAG 实现
 
 ## 适用场景
 
-- 为我的 RAG 应用快速搭建带来源展示的对话界面
-- 在现有 React 应用中嵌入可定制的文档问答 UI
-- 自定义组件与状态管理以满足特定交互需求
+- 为已有 RAG 后端快速搭建聊天界面
+- 在成熟 Web 应用中集成文档问答 UI
+- 构建带来源引用与高亮的检索结果展示
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L8: Lexio is a powerful React library for building Retrieval-Augmented Generation (RAG) interfaces, handling complex wor
 > L12: Developers can use ready-made components or easily build custom ones using React hooks and the flexible action hand
-> L109:  Works with any backend RAG implementation
+> L114:  🔌 Framework Agnostic
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Renumics/lexio 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-10-28 44 → 2026-11-30 44（+0）
+2026-10-29 44 → 2026-12-01 44（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `529989a0eea6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `502ceb8bf23f` · [字段定义](../../DATASET.md)*

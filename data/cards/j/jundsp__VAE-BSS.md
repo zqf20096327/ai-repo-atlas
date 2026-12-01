@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/jundsp/VAE-BSS) · 个人维护
 
-**PyTorch VAE 实现的图像无监督盲源分离**
+**面向图像与音频混合信号的无监督 VAE 盲源分离库**
 
-基于 PyTorch 的变分自编码器盲源分离模型实现，附带训练与评估程序，对应 EUSIPCO 2021 论文。提供预训练模型（约 75 MB），可分离混合 MNIST 手写数字图像，支持 K=2/3/4 假设源数，含普通自编码器、VAE 及带掩码 VAE 的对比。评估脚本直接使用预训练模型，训练脚本仅用混合数据以无监督方式从头训练，含隐空间维度、先验概率、批大小等超参数设置，自动下载并准备 MNIST 数据。
+PyTorch 实现的变分自编码器盲源分离模型，配套训练与评估程序（train.py/evaluate.py），对应论文 EUSIPCO 2021。支持分离 MNIST 手写数字混合图像与两音符混合音频（从频谱图分离），提供约 75 MB 预训练图像模型；音频版本无预训练模型，需在合成音符数据（可自建 44.1 kHz 单声道 wav）上自行训练。训练支持断点续训、超参数配置，评估输出 SI-SDR/SIR/SAR 指标；89 M 参数模型，建议使用 GPU（可用 Apple-silicon MPS）。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 提供预训练模型（约 75 MB），evaluate.py 可直接运行分离混合 MNIST 图像
-- 无监督训练：仅需混合数据，无需真实源图像标签
-- 包含普通 AE、VAE、带掩码 VAE 三种模型对比
-- train.py 支持隐空间维度、先验概率等超参数调整
+- 无监督盲源分离：训练与评估程序不接触真实源图/源音频
+- 提供 MNIST 预训练模型（K=2/3/4 源）与 VAE/VAEM/VAEW 多模型对比
+- 支持断点续训（保存优化器与随机状态）与可配置超参数
+- 评估输出 SI-SDR、SIR、SAR 指标与频谱图
 
 ## 适用场景
 
-- 复现论文中的 VAE 盲源分离实验
-- 在混合 MNIST 图像上运行预训练模型做源分离
-- 调整超参数从头训练自己的 VAE 分离模型
+- 复现论文中 VAE 盲源分离实验结果
+- 在自定义音符数据上训练音频分离模型
+- 对比 VAE、掩码 VAE 与理想掩码上限的分离质量
 
 ## 场景标签
 
- · 领域:信号处理/深度学习
+ · 领域:机器学习/信号处理研究
 
 ## 证据(README 行号)
 
-> L3: A PyTorch model of the variational auto-encoder for unsupervised blind source separation, with training and evaluati
-> L28: **`evaluate.py`** uses models that we pre-trained in an unsupervised way to separate mixed MNIST handwritten digit 
+> L5: A PyTorch model of the variational auto-encoder for unsupervised blind source separation, with training and evaluati
+> L30: **`evaluate.py`** uses models that we pre-trained in an unsupervised way to separate mixed MNIST handwritten digit 
+> L48: The audio version separates mixtures of two musical notes from their spectrograms, as in the paper's MUMS experimen
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jundsp/VAE-BSS 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-28", "2026-12-01"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-10-28 48 → 2026-11-30 48（+0）
+2026-10-28 48 → 2026-12-01 48（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `7c1475f1e607` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2c442ffaa40f` · [字段定义](../../DATASET.md)*

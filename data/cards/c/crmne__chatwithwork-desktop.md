@@ -45,13 +45,13 @@ Chat with Work 的桌面客户端，覆盖 Mac/Windows/Linux：授权云端的�
 
 ```mermaid
 xychart-beta
-    title "crmne/chatwithwork-desktop 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-11-30"]
+    title "crmne/chatwithwork-desktop 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-30", "2026-12-01"]
     y-axis "stars" 5 --> 11
-    line [6, 10]
+    line [6, 10, 10]
 ```
 
-2026-11-08 6 → 2026-11-30 10（+4）
+2026-11-08 6 → 2026-12-01 10（+4）
 
 
 ---

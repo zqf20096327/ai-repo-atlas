@@ -41,6 +41,18 @@ Filewise 是一款 Mac 文件管理器：读取 PDF、Office 文档、文本及�
 > L17: - 也是一个日常能用的文件管理器：标签页、双栏、搜索、预览；在设置里开启内容索引后，还能按文件里的词搜。
 > L99: 默认模型是 Qwen3.5-4B（Q4_K_M，约 2.7 GB），许可是 Apache-2.0，来自 Alibaba Cloud 的 Qwen 团队，GGUF 转换版来自 unsloth/Qwen3.5-4B-GGUF。仓库里没
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "depthsky2016/filewise 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-30 11 → 2026-12-01 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c3ff65f5e37b` · [字段定义](../../DATASET.md)*

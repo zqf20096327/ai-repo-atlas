@@ -47,12 +47,12 @@ PRAXO-CORE 的原生 Elixir 实现（镜像仓库），以 Hex 包 `praxo_core` 
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-elixir 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-30"]
+    x-axis ["2026-11-28", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-11-30 3（+0）
+2026-11-28 3 → 2026-12-01 3（+0）
 
 
 ---

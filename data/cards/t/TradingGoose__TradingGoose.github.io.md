@@ -45,13 +45,13 @@ TradingGoose 是开源的 AI 交易工作流平台：多个专业 Agent（宏观
 
 ```mermaid
 xychart-beta
-    title "TradingGoose/TradingGoose.github.io 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-11-21", "2026-11-30"]
+    title "TradingGoose/TradingGoose.github.io 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-01"]
     y-axis "stars" 80 --> 85
-    line [81, 82, 83, 84]
+    line [81, 82, 83, 84, 84]
 ```
 
-2026-10-28 81 → 2026-11-30 84（+3）
+2026-10-29 81 → 2026-12-01 84（+3）
 
 
 ---

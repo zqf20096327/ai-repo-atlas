@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/RolnickLab/antenna) · [官网](https://insectai.org) · 组织维护
 
-**昆虫相机陷阱图像的数据管理与 ML 流水线编排平台**
+**昆虫相机陷阱数据的处理与ML流水线管理平台**
 
-面向自动化昆虫监测站产生的图像，提供多部署项目协作、元数据管理与机器学习流水线编排的在线平台。后端基于 Django + Celery + PostgreSQL + NATS，前端为独立 Web UI，通过 Docker Compose 一键运行全部服务；ML 后端以 FastAPI 包装的 processing services 形式接入，example 应用演示如何添加新流水线、算法与模型。图像数据存储在项目自有的外部 S3 兼容对象存储（本地可用 Minio 模拟）。主要面向科研与保护领域的多部署图像数据项目。
+面向自动化昆虫监测站图像的处理与审查平台：支持多部署项目协作、元数据维护，并编排多条机器学习流水线用于数据分析。面向科研与保护项目团队，README 提供独立的安装指南（含快速上手）与开发指南，代码采用 Black 代码风格管理。README 内容较短，更多功能细节需查阅其文档。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
+- 处理与审查自动化昆虫监测站采集的图像
 - 多部署项目协作与元数据维护
-- 可插拔的 ML processing services（FastAPI 响应 schema 包装检测结果）
-- S3 兼容外部对象存储索引与处理（本地 Minio）
-- Docker Compose 一键运行全栈（Web UI/API/数据库/消息队列）
+- 编排多条机器学习分析流水线
+- 提供安装指南与开发指南文档
 
 ## 适用场景
 
-- 昆虫相机陷阱监测项目集中管理图像与元数据
-- 编排多个机器学习流水线处理采集图像
-- 科研团队协作维护跨部署的数据与检测结果
+- 科研团队管理昆虫相机陷阱监测项目的图像数据
+- 维护多部署项目的元数据
+- 运行机器学习流水线分析昆虫监测数据
 
 ## 场景标签
 
-`科研工具` `MLOps` `目标检测` · 领域:学习与行业
+`数据分析` `科研工具` `图像视频处理` `MLOps` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Platform for processing and reviewing images from automated insect monitoring stations. Intended for collaborating o
-> L44: 4) Optionally, run additional ML processing services: `processing_services` defines ML backends which wrap detectio
+> L1: # Automated Monitoring of Insects ML Platform
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RolnickLab/antenna 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-16", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-16", "2026-11-26", "2026-12-01"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-10-28 45 → 2026-11-30 47（+2）
+2026-10-29 45 → 2026-12-01 47（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `949a419d3d91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `a1493541aee0` · [字段定义](../../DATASET.md)*

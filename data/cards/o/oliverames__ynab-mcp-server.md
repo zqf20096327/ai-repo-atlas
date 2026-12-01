@@ -2,9 +2,9 @@
 
 ⭐ 53 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/oliverames/ynab-mcp-server) · [官网](https://www.npmjs.com/package/@oliverames/mcp-server-for-ynab) · 个人维护
 
-**YNAB 的本地 MCP 服务器：让 AI 助手安全读写预算数据**
+**让 AI 助手安全读写 YNAB 预算的本地 MCP 服务器**
 
-面向 YNAB 用户的 stdio MCP 服务器，将自然语言预算问题转为 YNAB API 操作：提供 67 个工具与 4 个发现辅助、6 个引导提示，默认只注册 45 个只读操作；写操作需显式开启（YNAB_ALLOW_WRITES=1），每次写入需 preview_write_tool 预览、单次 previewToken 与 confirmed 确认，并记录 undo journal。金额自动在美元与 YNAB milliunits 间转换。支持 Claude Code、Codex、Hermes、Antigravity 等 stdio MCP 宿主，另有托管 OAuth 连接器。部分操作仍需在 YNAB 中手动恢复。
+以 stdio MCP 服务器形式为 YNAB 提供本地接口，将自然语言预算请求转换为结构化 API 调用，覆盖预算、交易、分类、账户与报表。默认仅注册 45 个只读工具，写操作需设置 YNAB_ALLOW_WRITES=1，并要求 preview_write_tool 预览、单次 previewToken 与 confirmed:true 人工确认；undo journal 记录受支持的变更，金额在美元与 YNAB milliunit 间自动转换。另有经 OAuth 登录的远程托管连接器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 67 个工具 + 4 个发现辅助，默认 45 个只读操作
-- 写入需预览令牌 + 人工确认三重校验，并记录 undo journal
-- 美元与 YNAB milliunits 金额自动转换
-- 支持 Claude Code / Codex / Hermes / Antigravity 等宿主及托管 OAuth 连接器
+- 67 个工具 + 4 个发现助手 + 6 个引导提示
+- 默认只读（45 个只读操作），写操作需显式启用并逐次确认
+- undo journal 记录变更，执行时重读状态拒绝不一致的 ID/数值
+- 自动完成美元与 YNAB milliunits 的金额换算
 
 ## 适用场景
 
-- 用自然语言查询本月某类支出、未审批交易
-- 批量整理和归类历史交易
-- 在受控确认流程下记账、设定期交易、调整预算分配
+- 用自然语言查询本月某分类支出
+- 让 AI 助手批量整理待审交易
+- 在显式授权后记录转账与消费交易
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L27: Run YNAB through Claude Code, Codex, Hermes, Antigravity, or any stdio MCP host. For clients that need a remote URL
 > L33: This server gives your AI assistant a local interface to YNAB's API, turning natural language into structured budge
+> L39: Requires Node.js 20 or later for local use. Add this to an MCP client that supports stdio servers:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "oliverames/ynab-mcp-server 星数(近 9 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-21", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-21", "2026-12-01"]
     y-axis "stars" 39 --> 54
     line [40, 41, 42, 40, 46, 49, 52, 53, 53]
 ```
 
-2026-10-28 40 → 2026-11-30 53（+13）
+2026-10-29 40 → 2026-12-01 53（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `efa8f0825d71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1a40d2aee1d7` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L13: No extra process: the adapter is a DSH plugin that mounts straight onto your `dsh web` profile. Session state stays
 > L31: - The dsh CLI, running a web profile. Match the dsh and adapter channels — see Versions.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "addozhang/dsh-discord 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0b5d1464298c` · [字段定义](../../DATASET.md)*

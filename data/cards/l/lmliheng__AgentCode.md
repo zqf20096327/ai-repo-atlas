@@ -45,12 +45,12 @@ TypeScript pnpm 多包结构的 Agent 学习与实战仓库：packages/ 下拆�
 ```mermaid
 xychart-beta
     title "lmliheng/AgentCode 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-10-28 54 → 2026-11-30 54（+0）
+2026-10-29 54 → 2026-12-01 54（+0）
 
 
 ---

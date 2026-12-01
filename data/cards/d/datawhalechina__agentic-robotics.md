@@ -45,13 +45,13 @@ Datawhale 出品的开源教程，讲解大模型驱动的机器人智能体：�
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/agentic-robotics 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30"]
+    title "datawhalechina/agentic-robotics 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-11-30 5（+2）
+2026-11-26 3 → 2026-12-01 5（+2）
 
 
 ---

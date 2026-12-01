@@ -1,16 +1,16 @@
 # Docker-Hunterpedia/Helpdock
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
+⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 个人维护
 
-**自托管多品牌客服平台：工单、帮助中心、在线聊天与知识库接地 AI**
+**自托管客服平台：工单、帮助中心、聊天挂件与知识库问答**
 
-开源客服支持平台，单次 Docker Compose 部署服务多个品牌：工单与 SLA、部门与工作流规则、帮助中心（每品牌独立域名）、嵌入式聊天挂件，渠道覆盖邮件、Telegram、WhatsApp/Messenger/Instagram、Web 表单与 REST API。AI 部分为接地助手：仅依据品牌知识库（文章、PDF/DOCX、抓取网站、Notion/Google Drive）回答并引用来源，无法回答时转人工；支持 pi-ai 所列提供商或任意 OpenAI 兼容服务器（如 Ollama、vLLM）。另有座席辅助、AI 分诊、语音转写、PII 脱敏与预算控制。管理员界面、帮助中心与挂件均提供英文和阿拉伯文（含从右到左布局），品牌隔离由 Postgres 行级安全策略强制实施。提供 Zendesk/Freshdesk/Zoho Desk 导入器。AGPL-3.0 许可。
+基于 NestJS + PostgreSQL(pgvector) 的开源客服平台，单个 Docker Compose 部署支持多品牌（多租户，Postgres 行级安全隔离）。功能涵盖工单与 SLA、IMAP/Meta API/REST API 多渠道接入、每品牌独立知识库帮助中心（英/阿双语 RTL）、AI 助手仅基于品牌知识库作答并引用来源，无法回答时转人工。各 AI 模式默认关闭，由管理员逐品牌开启，调用前执行 PII 脱敏与提示注入过滤，并有预算与成本记录。AGPL-3.0 许可，要求 2 vCPU / 4 GB 内存及 S3 兼容存储。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单部署多品牌，Postgres 行级安全强制品牌隔离
-- 接地 AI 仅依据品牌知识库回答、引用来源并在无答案时转人工
-- 邮件/Telegram/Meta 渠道/聊天挂件/Web 表单/REST API 汇入同一工单队列
-- 英阿双语界面，含从右到左布局；提供 Zendesk/Freshdesk/Zoho Desk 迁移导入器
+- AI 仅从品牌知识库作答、引用来源、低置信度转人工
+- 八种渠道（Email/Telegram/WhatsApp/Messenger/Instagram/挂件/表单/REST API）汇入同一工单台
+- 多品牌租户隔离由 Postgres 行级安全强制执行
+- 提供 Zendesk/Freshdesk/Zoho Desk 导入器与双语迁移向导
 
 ## 适用场景
 
-- 在自己服务器上搭建多品牌客服工单与帮助中心系统
-- 让 AI 仅基于自家知识库回答客户提问并在无法回答时转人工
-- 从 Zendesk、Freshdesk 或 Zoho Desk 迁移历史数据
-- 为不同品牌配置独立域名、挂件主题与 AI 知识库
+- 自托管替代商业客服平台并迁移历史工单
+- 一套部署服务多个品牌站点，各配独立帮助中心与挂件
+- 让客服 AI 仅基于自有文档回答并附引用
+- 面向英语与阿拉伯语双语客户的客服运营
 
 ## 场景标签
 
-`知识库管理` `文档问答` `聊天机器人` · 领域:对话与助手
+`AI 助手` `文档问答` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **Self-hosted customer support: ticketing, a help center, a live chat widget and grounded AI, in one deploy that ser
-> L32: - **AI that stays inside your knowledge.** The assistant answers only from the brand's knowledge base, cites its so
 > L72: - **Answers only from your knowledge**: help center articles, uploaded PDF and DOCX files, crawled websites, Notion
+> L120: You need a Linux server with Docker Engine and the Compose v2 plugin, 2 vCPU and 4 GB of memory, two DNS names poi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Docker-Hunterpedia/Helpdock 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 19 --> 46
     line [32, 34, 36, 21, 38, 39, 41, 43, 44, 44]
 ```
 
-2026-10-28 32 → 2026-11-30 44（+12）
+2026-10-29 32 → 2026-12-01 44（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `4dff2ea555b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `ffb6d26bbefc` · [字段定义](../../DATASET.md)*

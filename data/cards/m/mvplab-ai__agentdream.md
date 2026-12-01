@@ -46,13 +46,13 @@ agentdream 读取 agent 已有的记忆存储（markdown 文件夹、JSON/JSONL�
 
 ```mermaid
 xychart-beta
-    title "mvplab-ai/agentdream 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    title "mvplab-ai/agentdream 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 18 --> 25
-    line [19, 21, 24]
+    line [19, 21, 24, 24]
 ```
 
-2026-11-28 19 → 2026-11-30 24（+5）
+2026-11-28 19 → 2026-12-01 24（+5）
 
 
 ---

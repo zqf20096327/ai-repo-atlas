@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shoko-official/Claude-Science-System-Prompts 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-30"]
+    title "Shoko-official/Claude-Science-System-Prompts 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11, 10, 11, 11]
+    line [10, 11, 10, 11, 11]
 ```
 
-2026-10-28 11 → 2026-11-30 11（+0）
+2026-10-29 10 → 2026-12-01 11（+1）
 
 
 ---

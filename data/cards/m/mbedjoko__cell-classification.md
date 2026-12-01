@@ -41,6 +41,18 @@
 > L4: The objective is to classify different cell types from image data using **machine learning / deep learning technique
 > L59:  * Definition of a classification model (e.g. CNN)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mbedjoko/cell-classification 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-11-30 13 → 2026-12-01 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b12706435753` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 50 · Dart · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Shangjin-Xiao/ThoughtEcho) · [官网](https://note.shangjinyun.cn) · 个人维护 · 中文 README
 
-**本地优先的跨平台 AI 灵感笔记与摘录应用**
+**给记录灵感和摘录的用户：AI 整理的本地优先跨平台笔记应用**
 
-基于 Flutter/Dart 的跨平台（Windows/Android/iOS）灵感笔记与阅读摘录应用，数据以 SQLite 与 MMKV 本地存储，支持生物识别保护隐藏笔记。AI 功能以 OpenAI 兼容协议接入多提供商（OpenAI、DeepSeek、Ollama、Gemini、Claude、OpenRouter、SiliconFlow 等），提供 Thoughter agent（含跨会话长期记忆）、周期性洞察报告、AI 卡片生成。同步走 LocalSend 局域网直传与 WebDAV 云备份。Windows 经 Microsoft Store 分发，Android 从 GitHub Releases 下载 APK。
+Flutter 开发的跨平台灵感笔记与摘录应用，支持 Windows/Android/iOS，数据本地存储于 SQLite。核心 AI 功能包括带跨会话长期记忆的 Thoughter agent（工具调用）、AI 问答、周期性洞察与年度报告、AI 分享卡片生成；AI 架构基于 OpenAI 兼容协议，可配置 OpenAI、DeepSeek、Ollama、Gemini、Claude 等预设。非 AI 功能覆盖富文本编辑、多媒体附件、LocalSend 局域网同步与 WebDAV 备份、生物识别隐私保护、多语言界面。AI 服务为可选项，需自行填入 API Key。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- OpenAI 兼容多 AI 提供商架构（Ollama/OpenAI/DeepSeek/Gemini/Claude 等）
-- Thoughter agent 含跨会话长期记忆数据库
-- 本地优先：SQLite+MMKV 存储，生物识别保护隐藏笔记
-- LocalSend 局域网同步 + WebDAV 云备份
+- Thoughter AI agent 具备跨会话长期记忆数据库与工具调用
+- OpenAI 兼容多提供商架构，预设 Ollama/OpenAI/DeepSeek/Gemini/Claude/OpenRouter/SiliconFlow
+- LocalSend 局域网直传同步 + WebDAV 云备份
+- 本地 SQLite 存储，API Key 经 flutter_secure_storage 加密，支持生物识别隐藏笔记
 
 ## 适用场景
 
-- 随手记录灵感并摘录阅读内容，交给 AI 整理
-- 生成周报/月报复盘与可分享的 AI 摘录卡片
-- 在多设备间局域网同步笔记并本地掌控数据
+- 随手记录灵感并让 AI 自动整理生成周期性回顾报告
+- 网页阅读摘录并一键生成可分享的引用卡片
+- 在多设备间通过局域网或 WebDAV 同步笔记数据
 
 ## 场景标签
 
-`知识库管理` `AI 助手` · 领域:对话与助手
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L48: > **ThoughtEcho（心迹）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。
-> L54: - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider AI architecture (OpenAI, DeepSeek, Ollama, Gemini, Cl
-> L63:  ✨ Thoughter AI Agent Agent tool calling, dedicated long-term memory database, interactive creative assistant
+> L49: > **ThoughtEcho（心迹）** 是一款优雅、本地优先、AI 赋能的跨平台灵感笔记与知识摘录应用。
+> L55: - 💡 **Thoughter AI Agent & Long-Term Memory**: Multi-provider AI architecture (OpenAI, DeepSeek, Ollama, Gemini, Cl
+> L125:  OpenAI-compatible protocol architecture (Presets: Ollama, OpenAI, DeepSeek, Gemini, Claude, OpenRouter, SiliconFl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Shangjin-Xiao/ThoughtEcho 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-29", "2026-12-01"]
     y-axis "stars" 48 --> 52
     line [49, 51, 50, 50]
 ```
 
-2026-10-28 49 → 2026-11-30 50（+1）
+2026-10-29 49 → 2026-12-01 50（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9aaa485416b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `aef954cacadc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/moocj/yt-remove-ai-chapters) · 个人维护
 
-**移除 YouTube AI 自动生成章节的浏览器用户脚本**
+**移除 YouTube AI 生成视频章节的浏览器用户脚本**
 
-一段浏览器用户脚本（userscript），用于移除 YouTube 为无章节视频自动添加的 AI 生成章节；由创作者手动添加的章节不受影响。安装方式包括从 Greasyfork 直接安装、Firefox 扩展形式安装，或经 Tampermonkey/Violentmonkey/Greasemonkey/Userscripts 等脚本管理器手动安装，安装后刷新 YouTube 生效。脚本本身不运行 AI 模型，仅对页面上的 AI 生成内容做移除处理。
+一个用户脚本（userscript），通过脚本管理器（Tampermonkey/Violentmonkey/Greasemonkey/Userscripts 等）在浏览器中运行，移除 YouTube 自动添加的 AI 生成视频章节，保留视频创作者自行添加的章节。动机是这类自动章节信息量不足、可能剧透并影响拖动进度条。提供 greasyfork 直接安装、Firefox 扩展安装及手动安装三种途径。
 
 ## 筛选速览
 
@@ -20,37 +20,37 @@
 
 ## 能力要点
 
-- 移除 YouTube AI 自动生成的视频章节
-- 保留创作者手动添加的章节
-- 支持 Greasyfork、Firefox 扩展及主流脚本管理器多种安装方式
+- 仅移除 AI 生成的章节，保留创作者添加的章节
+- 支持 greasyfork 安装与 Firefox 扩展安装
+- 支持 Safari/Chrome/Firefox/Edge 多浏览器
 
 ## 适用场景
 
-- 观看视频时去掉误导性或不准确的 AI 章节
-- 恢复更顺畅的视频进度条拖动体验
-- 仅保留创作者自己标注的章节
+- 我不想让 YouTube 自动生成的章节干扰看视频
+- 我习惯自己拖进度条，希望去掉自动章节
 
 ## 场景标签
 
- · 领域:浏览器用户脚本/视频平台工具
+ · 领域:浏览器工具/用户体验修复
 
 ## 证据(README 行号)
 
 > L3: Removes YouTube's AI-generated video chapters. Chapters added by the creator are not changed.
 > L9: YouTube now add AI-generated chapters to videos that did not have any. These chapters are not only not very informat
+> L11: This script removes these chapters, so only videos where the chapters are created by the original video creator are
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "moocj/yt-remove-ai-chapters 星数(近 13 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-01"]
     y-axis "stars" 27 --> 44
     line [31, 32, 33, 32, 28, 37, 38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-10-28 31 → 2026-11-30 43（+12）
+2026-10-29 31 → 2026-12-01 43（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `22949fe98da4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `829d7f9a24b1` · [字段定义](../../DATASET.md)*

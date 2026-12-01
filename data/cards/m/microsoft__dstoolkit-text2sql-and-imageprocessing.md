@@ -46,12 +46,12 @@ Microsoft 维护的示例代码仓库，面向构建 RAG 应用（新建或已�
 ```mermaid
 xychart-beta
     title "microsoft/dstoolkit-text2sql-and-imageprocessing 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 105 --> 108
     line [106, 107, 107]
 ```
 
-2026-10-28 106 → 2026-11-30 107（+1）
+2026-10-29 106 → 2026-12-01 107（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: A curated collection of high‑precision system prompts for LLM‑powered assistants, packaged for the **skills.sh** eco
 > L16: ◇  Found 16 skills
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-Omid/AI-Skills-Not-Awesome 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-11-30 49 → 2026-12-01 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a7764852e931` · [字段定义](../../DATASET.md)*

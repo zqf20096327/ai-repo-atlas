@@ -42,6 +42,18 @@
 > L30: - **Android (`apps/android`)**: Native Jetpack Compose assistant (`io.github.sadami3066.sora`). Summon the fluid **
 > L31: - **Desktop & Web (`apps/desktop` + `apps/web` + `apps/host`)**: Cross-platform Electron workbench powered by the l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sadami3066/Sora 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-11-30 58 → 2026-12-01 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a89050783a31` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 52 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/AR6420/Hail_Hydra) · [官网](https://www.npmjs.com/package/hail-hydra-cc) · 个人维护
 
-**面向 AI 编程 CLI 的多 agent 分派工具包：10 个专职 agent 降本提速**
+**为 AI 编码 CLI 提供多头投机执行的 10 智能体工具包**
 
-Hydra 是部署到 Claude Code、Gemini CLI、Codex CLI、GitHub Copilot CLI 四种宿主 CLI 的多 agent 工具包：通过 npx 安装器写入各宿主的 agents/commands/hooks 配置，提供 10 个按成本分层固定模型的专职 agent（如 Haiku 层的 scout/guard、Sonnet 层的 coder/architect）、11 个 slash 命令、持久 agent 记忆、代码库依赖图、编辑后验证触点与基于真实会话日志的 token 统计（/hydra:stats，示例节省 51.5%）。README 声明典型单任务成本降低约 50%；Copilot 端为 opt-in 技能，hooks 因上游 bug 暂缓。
+面向 Claude Code、Gemini CLI、Codex CLI 与 GitHub Copilot CLI 的多智能体工具包：由一个规范源为各宿主生成原生载荷，给编码 CLI 配置 10 个分工智能体（7 个低价层、3 个中价层），主模型作为编排者负责规划与验证，子任务并行分发到低价层模型执行。机制包括任务级投机执行、哨兵验证扫描、持久化代码库依赖图与基于 CLI 会话日志的真实用量统计。通过 npm 一条命令安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ Hydra 是部署到 Claude Code、Gemini CLI、Codex CLI、GitHub Copilot CLI 四
 
 ## 能力要点
 
-- 10 个按 cheap/mid 分层固定模型的专职 agent，配合 fallback 模型链
-- 单一 content/ 源生成四种宿主 CLI 的原生配置（/hydra:*、$hydra-*、/hail-hydra）
-- /hydra:stats 解析宿主 CLI 会话日志给出真实 token 节省（示例 51.5%）
-- 代码库依赖图与 blast-radius 查询（/hydra:map）
+- 10 个智能体按低价/中价两层分工，任务路由到低成本模型
+- 哨兵验证：快扫升级深查，主模型对结果复核
+- 代码库持久依赖图支持爆炸半径查询
+- /hydra:stats 读取 CLI 会话日志报告实际开销与节省
 
 ## 适用场景
 
-- 在 Claude Code 中把探索、安全扫描等任务分派给低成本模型 agent
-- 大改动后自动触发集成验证与代码/安全审查
-- 跨多种 AI 编程 CLI 统一使用同一套 agent 角色
+- 在大规模代码库探索中把文件搜索交给低价层智能体
+- 多文件并行修改时按低价/中价层分发子任务
+- 新项目构建前做环境与依赖兼容性预检
+- 统计编码会话的真实 token 花费与节省
 
 ## 场景标签
 
@@ -37,22 +38,21 @@ Hydra 是部署到 Claude Code、Gemini CLI、Codex CLI、GitHub Copilot CLI 四
 
 ## 证据(README 行号)
 
-> L32: **Hydra** is a curated multi-agent toolkit for AI coding CLIs — **Claude Code**, **Gemini CLI**, **Codex CLI**, and
-> L73: npx hail-hydra-cc@latest
-> L210: |`/hydra:stats`|Show real token usage, delegation rate, and actual savings (parses the host CLI's own session logs
+> L19: **Hail Hydra is a free multi-agent toolkit for Claude Code, Gemini CLI, Codex CLI and GitHub Copilot CLI.** It give
+> L23: - **Ten heads, two tiers.** Seven cheap-tier heads (Haiku, Flash-Lite, GPT-6 Luna) for search, tests, docs, git and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AR6420/Hail_Hydra 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-01"]
     y-axis "stars" 48 --> 53
     line [49, 50, 49, 51, 52, 52]
 ```
 
-2026-10-28 49 → 2026-11-30 52（+3）
+2026-10-29 49 → 2026-12-01 52（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d62d63dd4d20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2a9e8871621a` · [字段定义](../../DATASET.md)*

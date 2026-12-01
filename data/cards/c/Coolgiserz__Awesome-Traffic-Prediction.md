@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Coolgiserz/Awesome-Traffic-Prediction 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 166 --> 168
     line [167, 167]
 ```
 
-2026-10-28 167 → 2026-11-30 167（+0）
+2026-10-29 167 → 2026-12-01 167（+0）
 
 
 ---

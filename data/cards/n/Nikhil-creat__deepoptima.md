@@ -46,12 +46,12 @@ DeepOptima Studio 是面向表格数据的 AutoML 平台：用户注册后上传
 ```mermaid
 xychart-beta
     title "Nikhil-creat/deepoptima 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-28 3 → 2026-11-30 3（+0）
+2026-10-29 3 → 2026-12-01 3（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L3: Ask LLM directly from your terminal, and let the AI answer your terminal's output without leaving the terminal. Or g
 > L20: - All OpenAI Compatible LLMs API
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tbxark/ask.sh 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-11-30 34 → 2026-12-01 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `55462fa1c80f` · [字段定义](../../DATASET.md)*

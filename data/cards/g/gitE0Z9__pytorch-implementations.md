@@ -2,9 +2,9 @@
 
 ⭐ 52 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/gitE0Z9/pytorch-implementations) · 个人维护 · 中文 README
 
-**多领域深度学习模型的 PyTorch 实现合集，供学习复现**
+**用 PyTorch 复现多种深度学习模型的学习型仓库**
 
-以 torchlake 为包名的 PyTorch 模型实现合集，覆盖图像分类、目标检测、语义分割、OCR、姿态估计、图像生成、风格迁移、序列模型、语言模型、文本分类、少样本学习、超分辨率、图神经网络与强化学习等领域，多数模型附 medium 文章与 notebook。作者声明此项目定位为学习实作而非 production-ready 库。每个领域按 adapter/configs/controller/models/datasets 等结构组织，提供 trainer/evaluator/predictor 三种控制器，配置用 pydantic 控制。安装走 uv 或 pip，支持 CPU 与 CUDA 12.6，开发环境为 Python 3.11。
+作者多年学习深度学习模型的 PyTorch 实现合集，按一般方法、图像分类、目标检测、语义分割、OCR、姿态检测、图像生成、风格迁移、序列数据、语言模型、图神经网络、强化学习等约 20 个领域组织为多个套件，每个模型配 notebook 与 Medium 文章。作者声明其定位是学习实现而非特定领域的 production-ready 库。通过 uv 或 pip 安装，依赖以 extras 分组（ocr/text/notebook/graph/3d/dev），提供 cpu 与 cuda 12.6 两种安装变体，安装后构建为 torchlake 包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 14+ 应用领域的模型实现（ResNet 系列、YOLO 系列、DeepLab 系列、GAN 系列、GCN 等）
-- 多数模型附 medium 文章链接与展示用 notebook
-- 每领域含 trainer/evaluator/predictor 控制器与 pydantic 配置
-- 提供 CPU 与 CUDA 12.6 两种依赖组及 OCR/text/graph 等额外依赖组
+- 按约 20 个应用领域组织为 torchlake 套件
+- 每个模型提供 notebook 与 Medium 文章对照学习
+- uv/pip 双安装路径，extras 按领域分组依赖
+- controller 分 trainer/evaluator/predictor，config 用 pydantic 控制
 
 ## 适用场景
 
-- 按文章与 notebook 对照学习各深度学习模型的实现
-- 复现特定论文模型（如 BiLSTM-CRF、Prototypical Network）的代码
-- 参考 trainer/evaluator/predictor 的训练与评估代码结构
+- 对照论文和文章学习各深度学习模型的 PyTorch 实现
+- 以 torchlake 套件作为模型代码参考
+- 运行 notebook 复现训练、评估、预测流程
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L7: 此專案初衷是實作多年來學習的深度學習模型，並提供 notebook 跟 medium 文章學習，而非一個專注於特定領域的 production-ready 庫
-> L337: `torchlake`: 由不同應用領域組成的深度學習包.
+> L28: |ResNet50, ResNet-B, ResNet-C, ResNet-D|medium|``resnet``|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gitE0Z9/pytorch-implementations 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-10-28 52 → 2026-11-30 52（+0）
+2026-10-29 52 → 2026-12-01 52（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ef1ab7a9307d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0a5e49b04c89` · [字段定义](../../DATASET.md)*

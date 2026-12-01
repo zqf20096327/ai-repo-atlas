@@ -46,12 +46,12 @@ Insect Detect 项目的文档仓库：存放基于 Material for MkDocs 的文档
 ```mermaid
 xychart-beta
     title "maxsitt/insect-detect-docs 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-10-28 31 → 2026-11-30 32（+1）
+2026-10-29 31 → 2026-12-01 32（+1）
 
 
 ---

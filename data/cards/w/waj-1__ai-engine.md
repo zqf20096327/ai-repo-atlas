@@ -41,6 +41,18 @@
 > L51: An agent here is a row of configuration: instructions, a model, tools from the
 > L57: - **Admin MCP server.** Your AI assistant builds and tests agents at `/mcp`, with the same steps as the portal. Con
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "waj-1/ai-engine 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9bf7e1718e9b` · [字段定义](../../DATASET.md)*

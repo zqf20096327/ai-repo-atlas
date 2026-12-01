@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Well-Made/ComfyUI-SHARP-Gaussian-Stereo 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    title "Well-Made/ComfyUI-SHARP-Gaussian-Stereo 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 13 --> 20
-    line [14, 18, 19]
+    line [14, 18, 19, 19]
 ```
 
-2026-11-28 14 → 2026-11-30 19（+5）
+2026-11-28 14 → 2026-12-01 19（+5）
 
 
 ---

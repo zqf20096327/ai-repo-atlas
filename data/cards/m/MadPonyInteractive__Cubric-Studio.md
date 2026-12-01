@@ -42,6 +42,18 @@ Cubric Studio 是在自家电脑上生成图像、视频与声音的桌面工作
 > L34: own machine. It runs ComfyUI as its engine, with curated models and tuned
 > L61: - **An agent inside the app**: ask for what you want in plain words and it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MadPonyInteractive/Cubric-Studio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-11-30 16 → 2026-12-01 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cdd0d46bf7cc` · [字段定义](../../DATASET.md)*

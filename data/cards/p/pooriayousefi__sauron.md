@@ -41,6 +41,18 @@ SAURON 是一个 C++20 编写的单智能体运行时：启动时选择一个 pe
 > L10: SAURON discovers the enabled tools, makes them available to the model, dispatches
 > L26: start or manage it. When a tool call is made, SAURON dispatches it to the MCP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pooriayousefi/sauron 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8b427f3d8a03` · [字段定义](../../DATASET.md)*

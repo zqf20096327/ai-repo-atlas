@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Ramakm/agentic-ai-from-scratch) · [官网](https://agentic-ai-from-scratch.vercel.app) · 个人维护
 
-**从零手写 AI Agent 的教程课程：16 阶段 163 课**
+**手写代码学习 AI Agent 开发的免费课程（16 阶段 163 课）**
 
-一门从原始 while 循环与 HTTP 调用开始构建 AI Agent 的课程，覆盖工具调度、记忆、规划、MCP、多智能体、评测与安全，16 个阶段共 163 课，每课含文档、可离线运行的代码、单元测试与测验。前 8 阶段全部用纯 Python 手写实现，第 9 阶段再引入 LangGraph、各类 Agent SDK 等框架对照。课程以 skill 包形式安装到 Claude Code、Codex、Cursor 等编码代理中作导师使用，也可在网站或本地学习。需具备 Python 基础，课程代码默认离线运行。
+一个从零构建 AI Agent 的开源课程：在不引入框架前，用纯 Python 手写工具分发器、ReAct 循环、向量存储、MCP 服务器、多 Agent 编排器、评测工具与注入防御等模式，再对照 LangGraph、CrewAI、LlamaIndex 等生产框架阅读。共 16 个阶段 163 课，每课含文档、可离线运行的代码、单元测试与测验，另提供 50 道 Agent 工程面试题和可装入编码 Agent 的导师技能。要求 Python 3.10+，默认离线运行，无需 API key 或 GPU。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 16 阶段 163 课，每课含可运行代码、单元测试与前后测验
-- 工具调度、ReAct 循环、向量库、MCP 服务器均以纯 Python 手写实现
-- 默认使用脚本化模型离线运行，可通过环境变量接入 OpenAI 兼容服务器
-- 提供 5 个 skill 将编码代理转为课程导师（定位、规划、授课、测验、调试）
+- 163 课全部默认离线运行，基于脚本化模型，输出确定性
+- 手写实现 ReAct 循环、向量存储、MCP 服务器等核心模式后再对照框架
+- 提供 50 道 Agent 工程面试题（8 个主题，含标准答案与追问）
+- 提供 5 个 SKILL.md 导师技能，可安装到 Claude Code/Codex/Cursor
 
 ## 适用场景
 
-- 想理解 Agent 框架底层原理的开发者从零手写实现
-- 已有 LLM 应用经验、想补齐工具 schema 与 ReAct 等基础
-- 用编码代理作导师按个人计划逐节学习并检查代码
-- 构建多智能体系统前学习编排器与 worker 模式
+- 想理解 Agent 框架底层原理的开发者从手写实现学起
+- 准备 Agent 工程岗位面试
+- 让编码 Agent 作为导师逐步教学并批改代码
+- 离线环境下无成本学习 Agent 开发
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L7:  Build AI agents from a raw while-loop and an HTTP call, before a single framework gets imported.
-> L22:  163 lessons
-> L36: Most agent material is framework tutorials. You can wire a crew of five agents but can't say why the third one loop
+> L19:  163 lessons
+> L27: This course goes the other way. Every pattern is built by hand first, in plain Python you can read in one sitting:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Ramakm/agentic-ai-from-scratch 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 16 --> 45
     line [18, 32, 43, 43]
 ```
 
-2026-11-27 18 → 2026-11-30 43（+25）
+2026-11-27 18 → 2026-12-01 43（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `0be6e02d72b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `4ccb3f35209c` · [字段定义](../../DATASET.md)*

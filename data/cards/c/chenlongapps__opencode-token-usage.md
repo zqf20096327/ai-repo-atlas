@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenlongapps/opencode-token-usage 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-11-30"]
+    title "chenlongapps/opencode-token-usage 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-29 3 → 2026-11-30 10（+7）
+2026-10-29 3 → 2026-12-01 10（+7）
 
 
 ---

@@ -41,6 +41,18 @@ vexdom 提供一个 Rust 单二进制，充当浏览器扩展的 Bridge、命令
 > L10: an MCP server. The extension acts on your tabs and hosts the side panel. Everything binds to
 > L16:     mcp(["Any MCP client"]) -- stdio --> mcpcmd["vexdom mcp"]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bitbytelabio/vexdom 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b3d34b76b4e2` · [字段定义](../../DATASET.md)*

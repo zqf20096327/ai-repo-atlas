@@ -45,13 +45,13 @@ DataVyn Labs 开发的 Streamlit Web 聊天应用，通过 Ollama 云端 API（o
 
 ```mermaid
 xychart-beta
-    title "anshk1234/DataVyn-Labs-X-Ollama-agents 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "anshk1234/DataVyn-Labs-X-Ollama-agents 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 20 --> 23
-    line [21, 22, 21, 22, 22]
+    line [22, 21, 22, 22]
 ```
 
-2026-10-28 21 → 2026-11-30 22（+1）
+2026-10-29 22 → 2026-12-01 22（+0）
 
 
 ---

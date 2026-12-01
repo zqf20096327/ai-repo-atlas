@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/bardiakhosravi/tenets) · [官网](https://www.npmjs.com/package/tenets) · 个人维护
 
-**给 AI 编码代理注入 DDD/六边形架构规范的 CLI 工具**
+**为 AI 编码代理安装 DDD/六边形架构护栏规则的工具**
 
-面向使用 Claude Code、Cursor、Augment、GitHub Copilot 等 AI 编码代理构建后端服务的团队：通过 npx tenets init 检测仓库并在各代理的规则/指令文件中安装版本化、仓库本地的架构守则，同一套规则贯穿代码生成、架构审查（/tenets-review-architecture，输出文件、严重级、稳定规则 ID 与整改建议）与解释（tenets explain 离线查询）。提供 core/pragmatic/strict 三档配置档，知识库当前聚焦 Python 后端；确定性源码分析与 CI 强制属于规划中的功能。默认安全策略含 dry-run、所有权标记与卸载隔离。
+Tenets 将版本化的架构规则安装到仓库本地，供 Claude Code、Cursor、Augment、GitHub Copilot 等 AI 编码代理在生成、架构评审与修复时读取同一套规则。通过 `npx tenets init` 检测仓库的代理、语言、框架并推荐集成，提供 scaffold、review-architecture、explain 等工作流命令；规则带稳定 ID，支持 core/pragmatic/strict 三档 profile。当前知识库面向 Python 后端服务，确定性源码分析与 CI 强制执行仍在计划中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 向 5 种编码代理及通用 AGENTS.md 安装统一版本化架构规则
-- 架构审查输出文件、严重级、稳定规则 ID 与整改建议
-- tenets explain 离线返回规则的依据、正误示例与整改方案
-- dry-run、所有权标记、uninstall 隔离等安全默认机制
+- 一次编写规则，编译为 Claude Code/Cursor/Augment/Copilot 等各代理的专属视图
+- 架构评审输出文件、严重度、规则 ID 与修复建议，可离线 `tenets explain` 查询
+- core/pragmatic/strict 三档 profile 控制交付知识与评审可强制规则
+- ownership 标记、--dry-run、diff 与 uninstall 仅移除自有文件
 
 ## 适用场景
 
-- 让 AI 代理按 DDD/六边形架构边界生成后端代码
-- 对已有服务做边界违规审查并获取带规则 ID 的整改建议
-- 团队以 core/pragmatic/strict 档位统一架构标准
+- 让 AI 代理生成符合 DDD 边界与依赖方向的 Python 后端代码
+- 对仓库某个限界上下文做架构评审并定位违规文件
+- 企业内标准化多团队 AI 生成代码的架构基线
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: **Architecture guardrails for AI coding agents building backend services with
 > L6: Tenets installs versioned, repository-local guidance for Claude Code, Cursor,
+> L121: |Generate|Context-aware rules teach the agent how this repository expects domains, use cases, ports, adapters, tra
+> L126: The current product enforces architecture through agent context and review
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bardiakhosravi/tenets 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 46 --> 49
     line [47, 48, 47, 48, 48]
 ```
 
-2026-10-28 47 → 2026-11-30 48（+1）
+2026-10-29 47 → 2026-12-01 48（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d45e2c512898` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5df796c6aac0` · [字段定义](../../DATASET.md)*

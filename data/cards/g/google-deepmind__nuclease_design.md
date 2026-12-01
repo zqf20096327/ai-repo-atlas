@@ -45,12 +45,12 @@ DeepMind 论文 Engineering highly active and diverse nuclease enzymes 的配套
 ```mermaid
 xychart-beta
     title "google-deepmind/nuclease_design 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-10-28 86 → 2026-11-30 86（+0）
+2026-10-29 86 → 2026-12-01 86（+0）
 
 
 ---

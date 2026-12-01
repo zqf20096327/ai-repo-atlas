@@ -44,12 +44,12 @@ PyTorch 编写的极简去噪扩散概率模型（DDPM/DDIM）实现：包含 DD
 ```mermaid
 xychart-beta
     title "filipbasara0/simple-diffusion 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 136 --> 138
     line [137, 137]
 ```
 
-2026-10-28 137 → 2026-11-30 137（+0）
+2026-10-29 137 → 2026-12-01 137（+0）
 
 
 ---

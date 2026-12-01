@@ -2,9 +2,9 @@
 
 ⭐ 42 · Dart · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Flutter) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
-**接入 Xmax 实时交互式视频生成云服务的 Flutter SDK**
+**Flutter 开发者的实时交互式 AI 视频生成 SDK**
 
-Xmax 官方提供的 Flutter SDK，供开发者将 Xmax 云端实时视频生成模型集成到 iOS/Android 应用。SDK 封装端到端流程：采集摄像头画面、经低延迟通道推流至云端推理服务、对返回视频做设备端增强并渲染，支持角色替换、虚拟试穿、视频风格化、AI 伴侣等场景。通过 Dart API 与 Flutter 组件暴露生成控制、前后摄切换、状态/网络质量/性能监听与资源清理；需 Xmax API key，默认中国环境可切换全球环境，Android 构建需 Java 17。
+面向 Flutter 开发者的 SDK，接入 Xmax 模型实现实时交互式视频生成：管线覆盖媒体采集、视频流传输、逐帧生成与端侧渲染，提供角色替换、虚拟试衣、视频风格重绘、AI 伴侣等场景能力。前置条件包括 Flutter 3.35+、iOS 15/Android API 26、Java 17 及 Xmax API key，通过 CocoaPods/SPM 与 Gradle 完成宿主配置，需声明相机与麦克风权限。依赖 Agora RTC SDK 与腾讯云 COS SDK。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Xmax 官方提供的 Flutter SDK，供开发者将 Xmax 云端实时视频生成
 
 ## 能力要点
 
-- 封装采集→推流→云端生成→端上渲染的端到端流程
-- 支持角色替换、虚拟试穿、风格化、AI 伴侣四类实时场景
-- 提供状态机、网络质量与性能告警监听器
-- china/global 双环境切换，MIT 许可
+- 端到端管线：媒体采集→流传输→逐帧生成→端侧渲染
+- 支持角色替换、虚拟试衣、视频重绘、AI 伴侣等实时场景
+- 提供完整 iOS/Android 示例工程（X-Lab）
+- 依赖 Agora RTC 与腾讯云 COS 实现低延迟通信与对象存储
 
 ## 适用场景
 
-- 在移动应用中接入实时角色替换或虚拟试穿
-- 构建与虚拟角色手势互动的摄像头应用
-- 为现有 Flutter 应用添加实时视频风格化功能
+- 在直播或摄像头画面中实时把人物替换为指定角色
+- 用参考图对视频人物进行虚拟试衣
+- 按参考图风格对视频做实时重绘
+- 在应用中召唤虚拟角色并用手势互动
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: A Flutter SDK, providing access to Xmax's real-time, interactive video generation
-> L24: XmaxSDK offers a complete workflow that covers media acquisition, low-latency video
-> L26: live camera feeds, it streams media to our cloud inference service, applies
+> L10: We introduce XmaxSDK, a Flutter SDK designed for real-time interactive video generation via Xmax models. XmaxSDK im
+> L92: - Flutter 3.35 or later
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-Flutter 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-01"]
     y-axis "stars" 39 --> 43
     line [40, 42, 40, 41, 42, 42]
 ```
 
-2026-10-28 40 → 2026-11-30 42（+2）
+2026-10-29 40 → 2026-12-01 42（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6d099749fc12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `89537fe52158` · [字段定义](../../DATASET.md)*

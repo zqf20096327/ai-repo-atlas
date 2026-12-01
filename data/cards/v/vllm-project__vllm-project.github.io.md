@@ -44,12 +44,12 @@ vLLM 项目的 GitHub Pages 博客源码仓库，基于 Jekyll 与 Minima 主题
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-project.github.io 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
     y-axis "stars" 75 --> 79
     line [76, 78, 78]
 ```
 
-2026-10-28 76 → 2026-11-30 78（+2）
+2026-10-29 76 → 2026-12-01 78（+2）
 
 
 ---

@@ -46,12 +46,12 @@ KnoxChat 平台的桌面客户端，通过统一界面访问 OpenAI、Anthropic�
 ```mermaid
 xychart-beta
     title "knoxchat/desktop 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-28 13 → 2026-11-30 13（+0）
+2026-10-29 13 → 2026-12-01 13（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eugene-kamenev/Infernix-dgx-spark-gb10 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    title "eugene-kamenev/Infernix-dgx-spark-gb10 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 21 --> 29
-    line [22, 26, 28]
+    line [22, 26, 28, 28]
 ```
 
-2026-11-28 22 → 2026-11-30 28（+6）
+2026-11-28 22 → 2026-12-01 28（+6）
 
 
 ---

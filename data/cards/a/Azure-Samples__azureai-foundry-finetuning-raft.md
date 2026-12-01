@@ -45,12 +45,12 @@ Azure 官方示例仓库，提供一套 RAFT（Retrieval Augmented Fine-Tuning�
 ```mermaid
 xychart-beta
     title "Azure-Samples/azureai-foundry-finetuning-raft 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-21", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-21", "2026-12-01"]
     y-axis "stars" 79 --> 82
     line [81, 80, 80]
 ```
 
-2026-10-28 81 → 2026-11-30 80（-1）
+2026-10-29 81 → 2026-12-01 80（-1）
 
 
 ---

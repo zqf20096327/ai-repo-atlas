@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/phasespace-labs/palinode) · [官网](https://phasespace.co) · 个人维护
 
-**AI 代理项目记忆底座：Git 版本化 Markdown 记忆与 MCP 检索**
+**给 coding agent 提供可审计、可更正的项目记忆服务**
 
-面向开发者与 AI 代理的跨会话项目记忆系统：以带 YAML frontmatter 的 Markdown 文件为唯一事实源，Git 版本化，文件监听建立 SQLite-vec 向量 + FTS5 关键词索引，提供 BM25+向量混合检索（RRF 融合）。通过 MCP 服务器、REST API、CLI 与 OpenClaw 插件四类接口访问，支持 Claude Code、Cursor、Codex 等 IDE/客户端接入；提供 git blame/diff/rollback 审计与 LLM 驱动的周期性记忆压缩（每次压缩为一个可回滚 commit）。嵌入需 Ollama bge-m3 或其他端点，v0.21 起可选纯词法模式。scope 标签不提供加密或鉴权，需自行保护存储。
+Palinode 是一个本地运行的 AI agent 记忆服务：以 Markdown 文件为源头、Git 版本管理，通过 SQLite-vec 向量与 FTS5 关键词做混合检索，以 MCP server 形式供 Claude Code、Cursor、Codex 等编程代理保存与查询项目决策及其理由。提供 Web 检查器、REST API、CLI 与归档/回滚/审计工具；归档保留 Git 历史可恢复。依赖 Python 3.11+、Git 与 Ollama（bge-m3）或显式词法模式；private/restricted 标签不提供加密或认证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Markdown 文件 + Git 历史作为记忆源，SQLite-vec + FTS5 混合索引
-- MCP/REST/CLI/插件四种接口共享同一后端
-- 每周 LLM 记忆压缩，每次压缩为可 review 与回滚的 git commit
-- palinode blame/diff/rollback 提供记忆审计追踪
+- Markdown + Git 版本的记忆存储，支持 blame/diff/rollback 审计
+- BM25 + 向量混合检索，Reciprocal Rank Fusion 合并
+- 以 MCP server 接入 Claude Code、Cursor、Codex 等多种客户端
+- 本地 Web 检查器可浏览记忆来源与替换历史
 
 ## 适用场景
 
-- 跨会话保存并召回团队决策及其理由，避免重复旧方案
-- 让 Claude Code/Cursor 等编辑器代理自动注入和捕获项目记忆
-- 对记忆条目做溯源审计与错误更正
+- 让编程 agent 跨会话记住项目决策及其原因
+- 发现记忆错误时追溯来源并更正或归档
+- 多 IDE 共享同一份项目记忆服务
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L17: Palinode keeps project memory in Markdown files and Git history under your local
-> L81: |**MCP Server**|Streamable HTTP or stdio|Claude Code, Claude Desktop, Cursor, Windsurf, Zed, VS Code (Continue/Clin
-> L153: Palinode speaks MCP. Follow the connection step in the
+> L9: **Inspectable, correctable project memory for coding agents.**
+> L21: Palinode runs as a local service on your machine, and your coding agent connects
+> L22: to it as an MCP server. By default the agent saves and searches only by calling
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "phasespace-labs/palinode 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-10-28 46 → 2026-11-30 46（+0）
+2026-10-29 46 → 2026-12-01 46（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c9080abc21bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `036725d29b71` · [字段定义](../../DATASET.md)*

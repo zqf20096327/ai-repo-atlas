@@ -44,13 +44,13 @@ TypeScript 编写的 CLI（命令 lazycommit / lzc）：读取 Git 暂存区的 
 
 ```mermaid
 xychart-beta
-    title "KartikLabhshetwar/lazycommit 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-16", "2026-11-29", "2026-11-30"]
+    title "KartikLabhshetwar/lazycommit 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-16", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 233 --> 237
-    line [236, 235, 234, 235]
+    line [236, 235, 234, 235, 235]
 ```
 
-2026-10-28 236 → 2026-11-30 235（-1）
+2026-10-29 236 → 2026-12-01 235（-1）
 
 
 ---

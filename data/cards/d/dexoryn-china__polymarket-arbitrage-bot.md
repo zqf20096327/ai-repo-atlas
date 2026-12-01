@@ -1,10 +1,10 @@
 # dexoryn-china/polymarket-arbitrage-bot
 
-⭐ 41 · Python · 推送 2026-11-19 · [GitHub](https://github.com/dexoryn-china/polymarket-arbitrage-bot) · 个人维护 · 中文 README
+⭐ 41 · Python · 推送 2026-11-19 · [GitHub](https://github.com/dexoryn-china/polymarket-arbitrage-bot) · 组织维护 · 中文 README
 
-**Polymarket 预测市场自主 AI 交易代理：发现、研究、预测、风控、执行**
+**面向 Polymarket 预测市场的自主 AI 交易代理**
 
-面向 Polymarket 预测市场的自主交易代理，运行完整闭环：通过 Gamma API 扫描市场并按正则分类，按类别做站点限定搜索与 HTML 提取搜集证据，用 GPT-4o/Claude/Gemini 三模型加权集成预测概率（Platt 缩放与 Brier 分数校准），经 15+ 项风控检查（Kelly 仓位、回撤热度、流动性/价差过滤、巨鲸信号 Edge 调整）后执行交易。默认模拟交易，实盘需三道独立解锁。提供 Flask 仪表盘（端口 2345）、SQLite 审计链、Telegram/Discord/Slack 告警。需 OpenAI 与 SerpAPI 密钥，支持 Docker 运行。
+针对 Polymarket 预测市场的 Python 交易代理，运行发现→研究→预测→风控→执行的完整闭环：通过 Gamma API 扫描市场，用 SerpAPI/Bing/Tavily 搜索并提取网页证据，GPT-4o/Claude/Gemini 三模型加权估算概率并按 Brier 分数自适应重训。风控含 15+ 项交易前检查与四级回撤热度；默认模拟交易，实盘需订单标志、配置、环境变量三道门同时解锁。提供 Flask 仪表盘（端口 2345）、SQLite 存储、SHA-256 审计链与 Telegram/Discord/Slack 告警。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三模型 LLM 集成预测概率，含 Platt 缩放与结算后自动重训校准
-- 15+ 项交易前风控检查与三重模拟门（默认 Paper Trading）
-- 巨鲸钱包扫描与 Edge 加成/惩罚集成
-- 9 标签页实时仪表盘与 SHA-256 决策审计链
+- 三模型 LLM 集成预测，按类别自适应权重
+- 15+ 项交易前风控检查与四级回撤热度
+- 默认模拟交易，实盘需三重解锁门
+- 9 标签页 Flask 仪表盘与 SHA-256 审计链
 
 ## 适用场景
 
-- 在 Polymarket 上跑自动化的研究—预测—下单闭环
-- 模拟模式下先验证预测与风控策略再切实盘
-- 追踪聪明钱钱包并对照模型预测调整仓位
+- 在 Polymarket 上以模拟盘验证 AI 预测交易策略
+- 自动扫描并筛选预测市场中可研究的机会
+- 通过仪表盘监督交易代理的持仓与回撤
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "dexoryn-china/polymarket-arbitrage-bot 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-16", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-16", "2026-12-01"]
     y-axis "stars" 40 --> 43
     line [42, 41, 41]
 ```
 
-2026-10-28 42 → 2026-11-30 41（-1）
+2026-10-29 42 → 2026-12-01 41（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `25e080e17db1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `18dda2d0d01e` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZJU-OmniAI/Scene-Designer 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-30"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    title "ZJU-OmniAI/Scene-Designer 星数(近 2 点)"
+    x-axis ["2026-10-29", "2026-12-01"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-10-28 26 → 2026-11-30 27（+1）
+2026-10-29 27 → 2026-12-01 27（+0）
 
 
 ---

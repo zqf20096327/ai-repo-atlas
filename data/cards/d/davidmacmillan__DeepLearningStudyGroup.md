@@ -2,9 +2,9 @@
 
 ⭐ 43 · 推送 2026-11-25 · [GitHub](https://github.com/davidmacmillan/DeepLearningStudyGroup) · 个人维护
 
-**深度学习研读会的每周论文清单与讨论资料归档**
+**深度学习论文研读小组的论文与资料聚合仓库**
 
-一个每周举行、已持续十年以上的深度学习研读小组的官方 GitHub 仓库：README 按日期列出每周讨论的深度学习论文（已超 500 篇），附 arXiv 链接、博客、代码仓库、视频与补充背景材料。论文由参会者提议并投票选出；会议每周二在 Zoom 举行，入口见 Meetup 页面。仓库同时存放部分自制材料，如 DeepSeek-V4 讨论幻灯片与改造后可在消费级 GPU 上运行的 autoresearch 代码分支。
+自 2016 年起每周聚会两次、累计研读 500 余篇论文的深度学习小组的官方仓库：按日期倒序列出每期研讨的论文、博客及配套代码、视频、背景材料链接，内容覆盖 LLM 架构、可解释性、RL、多智能体等方向。每周二加州时间 6:30pm 通过 Zoom 进行 2 小时讨论，Meetup 页面提供会议与 Discord 链接，与会者投票选出下周论文。仓库还包含成员自行修改的代码分叉（如适配消费级 GPU 的 autoresearch 补丁）。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按周归档的论文清单与配套链接（arXiv/博客/代码/视频）
-- 已持续十年以上、覆盖超过 500 篇论文
-- 含自制补充材料：讨论幻灯片与适配消费级 GPU 的 autoresearch 分支
+- 按日期组织的历年研讨论文清单（2025-2026 段可见）
+- 每期附论文链接及博客、代码、视频等补充材料
+- 每周二 Zoom 例会，Meetup/Discord 链接在 meetup 页面
+- 包含成员维护的代码分叉（autoresearch 消费级 GPU 补丁）
 
 ## 适用场景
 
-- 查找近年深度学习重要论文及配套解读材料
-- 跟随小组议程研读特定论文
-- 了解研读社区的论文选题与投票机制
+- 查找近期值得精读的深度学习论文及配套资料
+- 了解每周 LLM/可解释性前沿论文的研读安排
+- 加入线上小组参与论文讨论
 
 ## 场景标签
 
@@ -36,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L2: Official github of papers, code, etc. for our Deep Learning Study Group.
 > L4: Every week we do a 2 hour deep dive into a recent deep learning paper.
 > L5: We have been meeting weekly for over 10 years and done over 500 papers (listed below).
-> L18: ### Paper for October 27, 2026:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "davidmacmillan/DeepLearningStudyGroup 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 40 --> 44
     line [42, 43, 41, 43, 43]
 ```
 
-2026-10-28 42 → 2026-11-30 43（+1）
+2026-10-29 42 → 2026-12-01 43（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c8225c18e8eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a78d98df272b` · [字段定义](../../DATASET.md)*

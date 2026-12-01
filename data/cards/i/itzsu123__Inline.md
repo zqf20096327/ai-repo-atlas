@@ -42,6 +42,18 @@
 > L43: - Your API key lives in `localStorage` too. Requests go straight from the browser to the API; there is no server in
 > L58: **Any service exposing an OpenAI-compatible `/chat/completions` endpoint works.** For example:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itzsu123/Inline 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b1f2b23e4c55` · [字段定义](../../DATASET.md)*

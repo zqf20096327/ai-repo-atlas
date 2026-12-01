@@ -45,12 +45,12 @@ DeepMind 发布的多物体表示学习数据集合集，含 Multi-dSprites、Ob
 ```mermaid
 xychart-beta
     title "google-deepmind/multi_object_datasets 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 288 --> 291
     line [290, 289, 289]
 ```
 
-2026-10-28 290 → 2026-11-30 289（-1）
+2026-10-29 290 → 2026-12-01 289（-1）
 
 
 ---

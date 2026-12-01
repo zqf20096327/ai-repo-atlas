@@ -41,6 +41,18 @@ Object Scope 是一个纯浏览器端运行的物体检测平台，使用 Tensor
 > L16: The project uses TensorFlow.js and COCO-SSD to detect objects directly in the browser, without requiring additional
 > L39: - Browser-based object detection
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fouad-salehi/object-scope 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-30 15 → 2026-12-01 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fc5014ad1c73` · [字段定义](../../DATASET.md)*

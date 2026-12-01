@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/google-marketing-solutions/scene-machine) · 组织维护
 
-**面向广告创意团队的 Google Cloud 故事板驱动 AI 视频广告生成工作台**
+**广告与创意团队：把产品图片变成生成式 AI 视频广告**
 
-构建在 Google Cloud 上的开源工作台：用户上传产品图片与业务背景，由 Gemini 自动生成结构化提示词故事板，后端向 Veo 模型并行发送文生视频/图生视频请求，用户可逐场景迭代提示词，再在合成阶段添加转场、音频与品牌贴图，最终渲染并导出 MP4。面向广告主、开发者与创意团队。部署依赖 GCP 计费项目、Cloud Run（app/worker）、Firestore、IAP 登录门禁等一整套 Google Cloud API；项目与生成媒体在获准用户间共享，无按用户隔离的所有权；另有无需登录的本地开发模式。
+基于 Google Cloud 的开源工作台，通过分镜驱动流程生成视频广告：Gemini 根据上传图片与业务上下文生成分镜脚本，Veo 并行执行文生视频/图生视频，用户逐场景迭代提示词，再进行转场、音轨与品牌贴片合成，最后渲染导出 MP4 并保留历史版本。部署依赖启用计费的 GCP 项目，通过 IAP 限制访问，项目数据在所有准入用户间共享，无按用户隔离。提供本地开发模式，无需登录即可在本地运行 UI 与后端。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Gemini 自动生成结构化提示词故事板，支持 Creative Templates 与空白故事板
-- Veo 模型并行图生视频/文生视频，逐场景非破坏式迭代
-- 合成阶段支持转场、背景音乐/配音与像素级品牌贴图
-- 渲染历史保留多个创意版本，支持 MP4 下载
+- Gemini 生成分镜 + Veo 并行图生视频的完整工作流
+- 四阶段流程：分镜生成、逐场景迭代、合成、渲染导出
+- 非破坏性时间线编辑与多版本历史面板
+- IAP 访问控制与麦克风听写输入
 
 ## 适用场景
 
-- 把商品或服务图片快速转成视频广告
-- 创意团队快速原型化并迭代多个广告创意版本
-- 零售、外卖、旅行等行业的视频素材生产
+- 把零售/外卖/旅行的产品图快速转成视频广告
+- 作为视频原型平台分享并迭代创意
+- 团队协作批量并行生成视频场景
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L6: Scene Machine is a Google Cloud-based, open-source workbench that leverages
-> L18: - **Key Technology:** Harnesses
-> L21:  high-fidelity, parallel image-to-video generation. The entire workflow is
+> L19:  Gemini for intelligent prompt
+> L130: - Agent Platform API ( aiplatform.googleapis.com ): Used for accessing Gemini
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/scene-machine 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-01"]
     y-axis "stars" 41 --> 48
     line [42, 45, 46, 47, 47]
 ```
 
-2026-10-28 42 → 2026-11-30 47（+5）
+2026-10-29 42 → 2026-12-01 47（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d7fae031bee3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e3231ca1769e` · [字段定义](../../DATASET.md)*

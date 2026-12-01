@@ -44,13 +44,13 @@ Lightkeeper 是一个 Claude Code 插件，也可作为 Hermes Agent 与 Codex �
 
 ```mermaid
 xychart-beta
-    title "Light5566/claude-lightkeeper 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30"]
+    title "Light5566/claude-lightkeeper 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 7]
+    line [3, 4, 7, 7]
 ```
 
-2026-11-27 3 → 2026-11-30 7（+4）
+2026-11-27 3 → 2026-12-01 7（+4）
 
 
 ---

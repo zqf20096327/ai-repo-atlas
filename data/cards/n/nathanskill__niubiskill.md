@@ -44,13 +44,13 @@ NIUBI Skill 是一个用于 Claude Code 的 agent 技能（SKILL 格式），由
 
 ```mermaid
 xychart-beta
-    title "nathanskill/niubiskill 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "nathanskill/niubiskill 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 42 --> 45
-    line [43, 44]
+    line [43, 44, 44]
 ```
 
-2026-10-28 43 → 2026-11-30 44（+1）
+2026-10-29 43 → 2026-12-01 44（+1）
 
 
 ---

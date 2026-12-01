@@ -41,6 +41,18 @@
 > L32: |`paseka-engine`|own agent loop: tools, sessions; models only through the qb gateway|
 > L46: Python in `hive-py/` until the Rust hive of step P6 replaces it
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pasekahq/paseka 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3816a6c71498` · [字段定义](../../DATASET.md)*

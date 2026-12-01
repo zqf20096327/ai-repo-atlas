@@ -1,10 +1,10 @@
 # markhuangai/dense-mem
 
-⭐ 41 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护 · 中文 README
+⭐ 41 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护
 
-**自托管的 MCP 记忆服务器：为 AI agent 提供持久证据与受控召回**
+**自托管 MCP 记忆服务器：为 AI 客户端保存带出处的长期记忆**
 
-独立运行的 HTTP MCP 记忆服务器（Streamable HTTP），为 AI agent 提供证据暂存、类型化声明、冲突检测、嵌入检索与图状关系召回。PostgreSQL+pgvector 为唯一持久权威，多实例部署需 Redis 协调；提供 OpenAI 兼容端点的嵌入与校验模型配置，含 Ollama 全本地方案。区分私有与团队共享记忆空间，校验模型输出仅为提案，由确定性服务端策略决定持久状态。以 Docker 镜像（GHCR）与 Compose 方式部署，提供在线演示站点。
+用 Go 编写的独立 HTTP MCP 记忆服务器（Streamable HTTP）：AI 客户端提交 Evidence，服务器保留其来源与生命周期，跨会话检索授权记忆，提供 Recall 与 Trace 等操作。以 PostgreSQL+pgvector 为持久存储，多实例部署需 Redis 做协调；单实例可用进程内存。通过 Docker Compose 部署，提供控制门户与用户门户创建团队和凭证，嵌入模型默认用 OpenAI，可换其他 provider。附托管演示站点与预印论文。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 证据追加式存储，生命周期操作不删除溯源
-- Provider 输出仅为提案，闭模式校验与确定性服务端策略决定持久状态
-- 私有/团队共享双记忆空间与所有者变更授权分离
-- 任意 OpenAI 兼容端点可提供嵌入与校验，含 Ollama 全本地配置
+- Evidence 保留出现位置、来源版本与 append-only 生命周期
+- 私有与团队共享记忆有显式目标，共享可见不等于可修改
+- Recall 返回合格 Evidence，Trace 解释其来源与谱系
+- Docker Compose 一键部署，镜像发布于 GHCR
 
 ## 适用场景
 
-- 为 MCP 客户端的 AI agent 提供带溯源的长期记忆
-- 团队内共享受权限管控的知识记忆库
-- 在本地用 Ollama 搭建不依赖外部 API 的 agent 记忆服务
+- 为接入 MCP 的 AI 客户端提供跨会话记忆
+- 团队内共享有权限控制的记忆库
+- 需要记忆带来源与修正谱系的合规场景
+- 先试用托管演示再决定自托管
 
 ## 场景标签
 
@@ -37,22 +38,21 @@
 
 ## 证据(README 行号)
 
-> L17: Dense-Mem is a standalone HTTP MCP memory server using Streamable HTTP. It
-> L27: The external memory automation contract is MCP at `/mcp`; browser routes are
-> L30: Dense-Mem is part of the research preprint
+> L21: Dense-Mem is a standalone HTTP MCP memory server using Streamable HTTP. AI
+> L25: PostgreSQL with pgvector is the durable authority. Redis is coordination only:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "markhuangai/dense-mem 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
+    title "markhuangai/dense-mem 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-19", "2026-11-30", "2026-12-01"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-10-28 39 → 2026-11-30 41（+2）
+2026-10-29 39 → 2026-12-01 41（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `4a8b4d679bc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5870180ae828` · [字段定义](../../DATASET.md)*

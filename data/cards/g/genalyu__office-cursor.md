@@ -40,6 +40,18 @@
 > L11: **Office Cursor 是用于 Microsoft Word 和 PowerPoint 的开源 macOS 编辑助手。** 留在文稿中查看左下角预览，按 Tab 采纳；需要提出具体要求时再打开控制窗口。
 > L90: 2. 在「模型连接…」选择 Codex CLI、OpenAI 或阿里云百炼。API 密钥保存在 macOS 钥匙串；Codex CLI 需先登录。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "genalyu/office-cursor 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
+```
+
+2026-11-30 63 → 2026-12-01 63（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9e89ed00b1fb` · [字段定义](../../DATASET.md)*

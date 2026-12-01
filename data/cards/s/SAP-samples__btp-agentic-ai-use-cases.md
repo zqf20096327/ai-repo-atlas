@@ -43,13 +43,13 @@ SAP 官方 samples 组织维护的示例仓库：收录 Reimagine 网络研讨�
 
 ```mermaid
 xychart-beta
-    title "SAP-samples/btp-agentic-ai-use-cases 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "SAP-samples/btp-agentic-ai-use-cases 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 17, 18, 18]
+    line [18, 17, 18, 18]
 ```
 
-2026-10-28 17 → 2026-11-30 18（+1）
+2026-10-29 18 → 2026-12-01 18（+0）
 
 
 ---

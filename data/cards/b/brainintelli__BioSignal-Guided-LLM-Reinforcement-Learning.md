@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 131 --> 303
-    line [145, 165, 198, 233, 289]
+    line [145, 165, 198, 233, 289, 289]
 ```
 
-2026-11-26 145 → 2026-11-30 289（+144）
+2026-11-26 145 → 2026-12-01 289（+144）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Stellenbosch-Technologies/rhebok 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30"]
+    title "Stellenbosch-Technologies/rhebok 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 3 --> 14
-    line [4, 8, 12, 13]
+    line [4, 8, 12, 13, 13]
 ```
 
-2026-11-26 4 → 2026-11-30 13（+9）
+2026-11-26 4 → 2026-12-01 13（+9）
 
 
 ---

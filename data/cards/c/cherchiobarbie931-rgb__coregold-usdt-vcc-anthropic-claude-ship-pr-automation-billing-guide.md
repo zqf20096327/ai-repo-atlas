@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cherchiobarbie931-rgb/coregold-usdt-vcc-anthropic-claude-ship-pr-automation-billing-guide 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 4 --> 57
     line [8, 23, 37, 53, 53]
 ```
 
-2026-11-26 8 → 2026-11-30 53（+45）
+2026-11-26 8 → 2026-12-01 53（+45）
 
 
 ---

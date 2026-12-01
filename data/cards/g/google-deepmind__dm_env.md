@@ -45,12 +45,12 @@ DeepMind 发布的 Python 强化学习环境接口包：定义 Environment 抽�
 ```mermaid
 xychart-beta
     title "google-deepmind/dm_env 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-30"]
+    x-axis ["2026-11-26", "2026-12-01"]
     y-axis "stars" 410 --> 412
     line [411, 411]
 ```
 
-2026-11-26 411 → 2026-11-30 411（+0）
+2026-11-26 411 → 2026-12-01 411（+0）
 
 
 ---

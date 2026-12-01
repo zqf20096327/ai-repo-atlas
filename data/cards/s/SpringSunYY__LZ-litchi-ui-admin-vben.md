@@ -46,12 +46,12 @@ LZ-Litchi（荔枝软件开发平台）的前端仓库，基于 Vben Admin 5.7�
 ```mermaid
 xychart-beta
     title "SpringSunYY/LZ-litchi-ui-admin-vben 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-29", "2026-12-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-29 10 → 2026-11-30 10（+0）
+2026-11-29 10 → 2026-12-01 10（+0）
 
 
 ---

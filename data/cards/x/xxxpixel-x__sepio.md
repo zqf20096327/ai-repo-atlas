@@ -41,6 +41,18 @@
 > L50: |Connection Type|Supported Engines & Models|How It Connects|
 > L52: |**Local CLI Tools**|**Claude Code**, **Codex**, **DeepSeek Harness** (`dsh`), **Gemini CLI**|Uses your existing CL
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xxxpixel-x/sepio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-11-30 7 → 2026-12-01 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `2794666abc54` · [字段定义](../../DATASET.md)*

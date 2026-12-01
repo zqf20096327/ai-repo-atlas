@@ -45,13 +45,13 @@ QElectroTech 是一款自由开源的桌面 CAD/CAE 应用，专注于原理图�
 
 ```mermaid
 xychart-beta
-    title "qelectrotech/qelectrotech-source-mirror 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "qelectrotech/qelectrotech-source-mirror 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 648 --> 652
-    line [649, 651]
+    line [649, 651, 651]
 ```
 
-2026-11-29 649 → 2026-11-30 651（+2）
+2026-11-29 649 → 2026-12-01 651（+2）
 
 
 ---

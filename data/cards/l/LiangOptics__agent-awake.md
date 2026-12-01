@@ -41,6 +41,18 @@ Rust 编写的 Windows 原生工具，通过多种信号检测 OpenAI Codex 与 
 > L14: **Agent Awake** is a lightweight, native Rust utility for Windows that accurately tracks active tasks in **OpenAI C
 > L63: ## Supported AI Agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LiangOptics/agent-awake 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6521468344ed` · [字段定义](../../DATASET.md)*

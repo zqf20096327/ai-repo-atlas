@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Fr0zenWatter/latex-in-ai-sidebar) · 个人维护 · 中文 README
 
-**在 Codex/DeepSeek 侧边栏中编辑 LaTeX 论文并审阅 AI 修改**
+**AI 应用侧栏内的 LaTeX 工作区：写作、改稿与审阅**
 
-面向 AI 应用（OpenAI Codex 与 DeepSeek Harness）的侧边栏 LaTeX/Markdown 工作区：用户在侧边栏撰写 LaTeX、框选 PDF 中的公式与段落添加批注、发起 AI 编辑并审阅源文件与 PDF 上的红绿差异，可保留或撤销每次修改；支持论文引用跳转、嵌套侧边对话、本地历史版本对比与恢复、Vim/Emacs 模式、多语言界面，并可用本地 TeX 引擎将 Markdown 编译为 PDF。编辑自动保存，版本更新通过 GitHub Releases 发布。
+嵌入 AI 应用侧栏的 LaTeX/Markdown 写作环境，通过 Codex 或 DeepSeek Harness 调用（如 latex-codex、latex-deepseek）。核心机制：选中文本或 PDF 框选添加注释并发送到主聊天；AI 编辑以红/绿差异在源码与 PDF 中呈现，可逐条保留或撤销；支持内部注释不进入主聊天、可点击的论文引用定位原文、嵌套侧对话分支、本地源码与 PDF 历史对比恢复，以及基于本地 TeX 引擎的 Markdown 转 PDF。编辑器提供 Vim/Emacs 模式、语法高亮与命令补全。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 在源文件与 PDF 中以红绿差异审阅 AI 编辑，可逐条保留或撤销
-- 框选 PDF 定位来源并添加批注，可与主聊天分离
-- 本地历史版本对比与恢复
-- 本地 TeX 引擎编译 Markdown（表格/公式/TikZ）
+- AI 编辑以红/绿差异呈现，可逐条 Keep 或 Undo
+- PDF 框选定位源文并添加内部注释，与主聊天隔离
+- 可点击论文引用，跳转源码与 PDF 原文位置
+- 本地源码与 PDF 历史对比与版本恢复
 
 ## 适用场景
 
-- 在 Codex 或 DeepSeek Harness 侧边栏里写论文并让 AI 修改 LaTeX
-- 对照 PDF 审阅并接受/回退 AI 的每一处编辑
-- 给合作者标注待修改的段落与公式
+- 在 AI 应用侧栏中撰写和修改 LaTeX 论文
+- 让 AI 修改稿件并逐条审查改动
+- 阅读论文时围绕段落开侧对话并引用定位原文
+- 将 Markdown 笔记用本地 TeX 引擎编译为 PDF
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **Your LaTeX workspace inside your AI app.**
 > L7: Bring the final step of research into your AI app's sidebar: write LaTeX and Markdown, discuss passages and formulas
-> L27: **AI editing and Proofread.** Enter your request and click **Send**, then review the red/green changes in source an
+> L51: - **Editor features:** Standard editing by default, with optional Vim and Emacs modes, syntax highlighting, command
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Fr0zenWatter/latex-in-ai-sidebar 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-30"]
+    title "Fr0zenWatter/latex-in-ai-sidebar 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-12-01"]
     y-axis "stars" 34 --> 44
-    line [37, 40, 35, 41, 42, 43, 43]
+    line [40, 35, 41, 42, 43, 43]
 ```
 
-2026-10-28 37 → 2026-11-30 43（+6）
+2026-10-29 40 → 2026-12-01 43（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `97562577c320` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7ddd4362e10d` · [字段定义](../../DATASET.md)*

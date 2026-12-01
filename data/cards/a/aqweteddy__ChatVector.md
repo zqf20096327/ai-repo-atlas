@@ -42,6 +42,18 @@ ACL 2024 论文 Chat Vector 的官方代码实现：从对话版模型中提取�
 > L31: python extract_chat_vector.py $BASE_MODEL_PATH $CHAT_MODEL_PATH $CHAT_VECTOR_PATH
 > L42: python add_chat_vector.py $CP_MODEL_PATH "['$CHAT_VECTOR_PATH']" $OUTPUT_PATH \
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aqweteddy/ChatVector 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 60 --> 62
+    line [61, 61]
+```
+
+2026-11-30 61 → 2026-12-01 61（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1bf89e5cd9c8` · [字段定义](../../DATASET.md)*

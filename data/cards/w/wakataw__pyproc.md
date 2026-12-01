@@ -44,13 +44,13 @@ PyProc MCP 读取印尼政府 SPSE/Inaproc 公开采购数据，将其封装为 
 
 ```mermaid
 xychart-beta
-    title "wakataw/pyproc 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "wakataw/pyproc 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-10-28 44 → 2026-11-30 45（+1）
+2026-10-29 44 → 2026-12-01 45（+1）
 
 
 ---

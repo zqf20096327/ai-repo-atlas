@@ -41,6 +41,18 @@
 > L67: - **One-step diffusion upscaling** with SeedVR2: ×1 (restore only), ×1.5, ×2, ×3, ×4, ×6, ×8, or a target short sid
 > L126: - **NVIDIA GPU for AI upscaling** (RTX 20-series or newer recommended, 6 GB VRAM minimum) with an up-to-date drive
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aaronstanley78/Revela-Studio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-11-30 9 → 2026-12-01 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8a3ddc3f28dc` · [字段定义](../../DATASET.md)*

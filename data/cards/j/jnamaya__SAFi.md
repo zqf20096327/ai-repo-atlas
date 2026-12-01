@@ -1,10 +1,10 @@
 # jnamaya/SAFi
 
-⭐ 69 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 个人维护
+⭐ 69 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/jnamaya/SAFi) · [官网](https://selfalignmentframework.com/) · 组织维护 · 中文 README
 
-**给 AI Agent 提供策略执行与审计的治理网关**
+**AI agent 治理网关：执行策略、管控工具调用并留审计记录**
 
-SAFi 是面向 AI Agent 的开源治理网关，采用客户端-服务器架构：终端内以瘦客户端方式运行沙箱化 Agent，服务器集中持有账号、分组与策略并对每次工具调用做实时策略门控与风险分级，决策记录进哈希链式审计日志。内置软件工程、安全、系统管理三个 Agent，支持通过 Web 面板自建 Agent 和通过 /evaluate 网关纳管外部 Agent。可通过安装脚本装 CLI，服务器用 Docker 自托管（需 Python 3 与 Docker），另有付费硬件一体机形态。
+面向运行 AI agent 的组织提供运行时治理网关：中心化服务器持有账户、组、RBAC 与不可覆盖的策略，agent 以瘦客户端在终端运行并通过 Linux bubblewrap / macOS sandbox-exec 沙箱执行，每个动作先过策略与审批门（R0–R4）再执行，全部决策写入哈希链审计日志。内置软件工程、安全、系统管理三个 agent，支持 /evaluate 外部 agent 接入网关与敏感标识符（信用卡/IBAN/ABA/SSN）确定性拦截。提供 CLI 脚本安装与 Docker 自托管，另有付费硬件一体机形态。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ SAFi 是面向 AI Agent 的开源治理网关，采用客户端-服务器架构�
 
 ## 能力要点
 
-- 对每次 Agent 工具调用做实时策略门控与哈希链审计日志
-- 内置 Coding/Security/Sysadmin 三个绑定策略的 Agent，支持 Linux bubblewrap 沙箱
-- 确定性敏感数据拦截（Luhn、IBAN、ABA、SSN 校验），默认关闭可按需启用
-- 提供 /evaluate 外部 Agent 网关与四角色权限体系（admin/editor/auditor/member）
+- 策略门 + 沙箱执行：agent 只能提议动作，通过策略审批后才执行
+- 哈希链、防篡改的统一审计日志与 Audit Hub / 监督复核队列
+- /evaluate 外部 agent 网关，无需重构既有编排即可接入治理
+- 敏感数据确定性检测（Luhn/mod-97 等校验）默认关闭、按组织启用
 
 ## 适用场景
 
-- 企业部署 AI Agent 时按自有策略限制其可执行操作
-- 为合规审计留存 Agent 每次决策的防篡改证据链
-- 在处理敏感数据的流程中拦截卡号/SSN 等标识符外发
-- 对已有 Agent 系统统一接入策略审计而不重构编排
+- 企业内部部署编码/运维/安全 agent 时统一执行组织策略
+- 为 agent 行为保留可审计的决策记录以配合合规流程
+- 隔离环境下用本地模型运行受治理的 agent
+- 将已有 agent 栈的输出路由到治理网关做策略审查与留痕
 
 ## 场景标签
 
@@ -38,22 +38,22 @@ SAFi 是面向 AI Agent 的开源治理网关，采用客户端-服务器架构�
 
 ## 证据(README 行号)
 
-> L8: > SAFi is an open source governance gateway for AI agents. It lets you enforce your policies in real time, govern to
-> L26:  • Zero LLM API keys on laptop         • Deterministic policy & risk gates (R0–R4) + audit scoring
+> L8: > Enforce written policies in real time, govern every tool call, and keep a tamper-evident audit trail of what your 
+> L20: If you are an IT professional, think of SAFi as a **domain controller** for AI agents: a central server that holds 
 > L93: - **External Agent Gateway (`/evaluate`):** Already have an agent stack? Route its drafts through SAFi's `/evaluate
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jnamaya/SAFi 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "jnamaya/SAFi 星数(近 8 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 61 --> 70
-    line [63, 62, 63, 62, 65, 67, 69]
+    line [63, 62, 63, 62, 65, 67, 69, 69]
 ```
 
-2026-10-28 63 → 2026-11-30 69（+6）
+2026-10-29 63 → 2026-12-01 69（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cbae40e9a852` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `47e8a58dc1c6` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vincenzo-afk/DEVNEXUS 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "vincenzo-afk/DEVNEXUS 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-10-28 40 → 2026-11-30 41（+1）
+2026-10-29 40 → 2026-12-01 41（+1）
 
 
 ---

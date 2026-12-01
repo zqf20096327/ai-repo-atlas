@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 18 --> 21
-    line [19, 20, 19, 20, 20]
+    line [20, 19, 20, 20]
 ```
 
-2026-10-28 19 → 2026-11-30 20（+1）
+2026-10-29 20 → 2026-12-01 20（+0）
 
 
 ---

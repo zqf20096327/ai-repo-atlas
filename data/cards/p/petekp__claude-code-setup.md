@@ -2,9 +2,9 @@
 
 ⭐ 50 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/petekp/claude-code-setup) · 个人维护
 
-**可 fork 的 Claude Code/Codex 配置集：技能与脚本一键链接同步**
+**个人 Claude Code / Codex 配置模板：技能链接与设置同步**
 
-个人维护的 Claude Code 与 OpenAI Codex 配置仓库，包含技能（skills）、hook 脚本、Claude Code mods 与 setup.sh 安装脚本。setup.sh 在两个工具的技能目录间创建符号链接，支持 --undo 回滚与 skill-doctor.sh 健康检查；settings-snapshot.sh 复制或对比设置快照，用于跨机器同步。无构建步骤，仅含 shell 脚本、Markdown 与 TypeScript。设计为 fork 后替换为用户自己的技能与设置。
+作者公开的 Claude Code 与 OpenAI Codex 个人配置仓库，供 fork 后自用：skills/ 内的 Markdown 技能通过 setup.sh 以符号链接接入 Claude Code、Codex、Gemini CLI 与 Antigravity 的技能目录；mods/ 内是带 TypeScript hooks 的 Claude Code 插件（如收集会话待办事项的 inbox mod）；另附 link-skills、skill-doctor、validate、设置快照/差异、技能用量统计、状态栏等 shell 脚本。纯 shell/Markdown/TypeScript，无构建步骤，需 PyYAML 运行 validate.sh。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- setup.sh 将技能链接到 ~/.claude/skills 与 ~/.codex/skills，支持 --undo
-- skill-doctor.sh 报告断链、缺 SKILL.md 的技能与设置差异
-- settings-snapshot.sh 复制/对比设置快照，新机器可自动恢复
-- inbox mod 收集会话中 agent 提问、问题与 PR 检查状态
+- setup.sh 一键把 skills 链接进 Claude Code、Codex、Gemini CLI 技能目录
+- settings-snapshot.sh 将 Claude Code settings.json 快照到私有仓库并在新机器恢复
+- skill-usage.sh 从会话日志统计各技能使用频次
+- mods/ 提供运行在 Claude Code 内的 TypeScript hooks 插件（含 inbox mod）
 
 ## 适用场景
 
-- 我 fork 后维护自己的 Claude Code/Codex 技能集并跨机器同步
-- 我需要检查 agent 技能链接与设置的健康状态
-- 我想统计各技能在会话中的使用频率
+- fork 后维护自己在多个 AI 编码 CLI 间共享的技能库
+- 换机器时同步恢复 Claude Code 设置
+- 审计技能链接健康度与使用统计
 
 ## 场景标签
 
- · 领域:AI 编程助手配置/开发工具
+ · 领域:开发者工具/AI 编码工作流
 
 ## 证据(README 行号)
 
 > L3: My configuration for Claude Code and OpenAI Codex: skills, hook scripts, Claude
-> L42: `mods/` holds Claude Code mods: plugins whose TypeScript hooks run inside
+> L15: `setup.sh` creates these links:
+> L44: `mods/` holds Claude Code mods: plugins whose TypeScript hooks run inside
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "petekp/claude-code-setup 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-29", "2026-12-01"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-10-28 48 → 2026-11-30 50（+2）
+2026-10-29 48 → 2026-12-01 50（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `de83144cc1f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `d7beef4a6f58` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/AIStarterKit/ai-saas-starter-kit-nextjs) · [官网](https://nextjstemplates.com/templates/ai-starter-kit) · 组织维护
 
-**构建 AI SaaS 的 Next.js 全栈启动模板（免费开源版）**
+**面向开发者的 Next.js AI SaaS 应用启动模板**
 
-基于 Next.js 与 Tailwind CSS 的全栈 AI SaaS 应用启动模板，包含认证、Stripe 支付、数据库管理、仪表盘等页面与集成，以及 AI API 接入层和文本、图像、代码等生成示例。面向希望快速搭建 AI SaaS 产品的开发者。免费版组件与集成有限（AI 功能仅演示），Pro 付费版包含完整集成与全部示例；支持一键部署到 Vercel 等平台。
+基于 Next.js App Router 与 Tailwind CSS v4 的全栈模板，预置认证（NextAuth）、Stripe 支付、Drizzle ORM 数据库、仪表盘、定价、博客等页面，并内置 AI API 接入层与文本、图像、代码、视频、邮件生成示例。通过 npm 安装依赖、配置 .env 后即可在本地运行，支持一键部署到 Vercel 等 PaaS。免费版与 Pro 版在集成、AI 功能示例范围上有所区别。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 预置认证、Stripe 支付、数据库管理等 SaaS 集成与页面
-- AI API 即插即用，附文本/图像/代码/视频/邮件生成示例
-- 基于 Vercel AI SDK 统一接口，默认支持 OpenAI 及其他模型提供商
-- 一键部署到 Vercel、Netlify 等 PaaS 平台
+- 预置 NextAuth 认证、Stripe 支付、Drizzle ORM 数据库管理集成
+- 内置 AI API 接入系统与文本/图像/代码/视频/邮件生成示例
+- 包含仪表盘、认证、定价、错误页、博客等预构建 SaaS 页面
+- 支持 Vercel、Netlify 等 PaaS 一键部署
 
 ## 适用场景
 
-- 快速搭建带认证和支付功能的 AI SaaS 应用
-- 基于 AI SDK 接入多个模型提供商做生成功能
-- 复用预置的定价页、仪表盘、博客页等 SaaS 页面
+- 快速启动一个 AI SaaS 产品的开发
+- 基于模板搭建带付费订阅的 AI 应用
+- 复用现成的认证、支付与仪表盘页面
 
 ## 场景标签
 
- · 领域:Web 开发/SaaS 模板
+`聊天机器人` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: This is free and open source version of **AI Starter Kit** by Next.js Templates - A full-stack starter template kit 
 > L7: **AIStarterKit** includes ready-to-use core functionalities and integrations such as authentication, Stripe payment 
-> L19: - **AI Integration:** Plug-and-play access to GPT, Midjourney, and other APIs to build AI features like text, code,
+> L77: - AI SDK
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AIStarterKit/ai-saas-starter-kit-nextjs 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 43 --> 47
     line [44, 45, 44, 46, 46]
 ```
 
-2026-10-28 44 → 2026-11-30 46（+2）
+2026-10-29 44 → 2026-12-01 46（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cf05c5765cee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `20a311d43b62` · [字段定义](../../DATASET.md)*

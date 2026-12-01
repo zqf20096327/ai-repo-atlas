@@ -45,12 +45,12 @@ ICLR 2024 论文 STREAM 的官方实现，Python/PyTorch 库，以 pip 包 v-str
 ```mermaid
 xychart-beta
     title "pro2nit/STREAM 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-10-28 28 → 2026-11-30 28（+0）
+2026-10-29 28 → 2026-12-01 28（+0）
 
 
 ---

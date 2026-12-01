@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "eclexdex/home-care-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-30"]
+    title "eclexdex/home-care-agent 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-26 30 → 2026-11-30 31（+1）
+2026-11-26 30 → 2026-12-01 31（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 48 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tevfik/gleann) · 个人维护
 
-**Go 编写的本地代码智能与 RAG 工作区，供 AI 编码代理接入**
+**为 AI 编码代理与终端用户提供本地 RAG 工作区与跨会话记忆**
 
-以单一 Go 二进制（约 34MB）分发的本地 AI/RAG 工作区：用 Tree-sitter 做语法级分块并配合 KùzuDB 构建 AST 调用图，提供语义搜索、终端 RAG 问答（gleann ask/chat）、上游影响面分析，以及跨会话的分层长期记忆（短/中/长三级）。面向 AI 编码代理与终端用户，通过 `gleann install` 向 Claude Code、Cursor、Windsurf 等 17+ 平台自动注册 MCP 服务器；还提供表格感知文档分块、进程内 Docling BitNet VLM 处理扫描 PDF。零 Python 环境、零 Docker，全部本地运行。
+用 Go 实现的本地 AI 工作区，提供代码库索引（含 AST 调用图）、语义搜索、终端 RAG 问答、PDF/表格文档抽取以及分层长期记忆（短期/中期/长期），通过 stdio MCP 服务器与 REST API 供 AI 编辑器与代理调用。单一 Go 二进制（约 34MB），无需 Python 虚拟环境与 Docker，全部本地运行。提供 lite/eif/full 三种构建变体，多模态与 A2A 协议标注为实验性。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AST 调用图（KùzuDB）+ 向量检索的代码智能与 blast radius 分析
-- 短/中/长三级跨会话持久记忆，自动注入提示词
-- 一条命令向 17+ AI 平台注册 MCP 服务器配置
-- 单一 Go 二进制（约 34MB），无需 Python 环境与 Docker
+- 单一 Go 二进制（~34MB），零 Python 虚拟环境、零 Docker，本地运行
+- 向量搜索结合 AST 代码图，支持调用方/被调方与影响面分析
+- 分层长期记忆自动注入提示词，跨终端会话保留
+- gleann install 一条命令为 17+ AI 平台注册 MCP 服务器
 
 ## 适用场景
 
-- 给我的 AI 编码助手接上代码库语义检索与调用图上下文
-- 在终端直接对代码库或文档做 RAG 问答
-- 让编码代理拥有跨会话的长期记忆（约定、架构决策）
-- 改代码前分析某个符号的上游影响面
+- 让 AI 编辑器/代理通过 MCP 检索代码库与文档
+- 在终端直接对代码库做语义搜索与 RAG 问答
+- 为编码助手建立跨会话的架构决策记忆
+- 索引 PDF/Markdown 技术文档并保留表格结构
 
 ## 场景标签
 
-`RAG` `语义搜索` `Agent 记忆` · 领域:Agent 开发
+`RAG` `Agent 记忆` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: **High-performance local AI workspace, codebase intelligence, and persistent cross-session memory for AI coding agen
-> L67: - **1-Click Setup**: Run `gleann install` to automatically register the Model Context Protocol (MCP) server across 
+> L9: **High-performance local AI workspace, codebase intelligence, and persistent cross-session memory for AI coding agen
+> L71: ### 🤖 1. Supercharge Your AI Agent / Editor (MCP & A2A)
+> L73: - **1-Click Setup**: Run `gleann install` to automatically register the Model Context Protocol (MCP) server across 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tevfik/gleann 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-01"]
     y-axis "stars" 40 --> 49
     line [41, 42, 43, 46, 47, 48, 48]
 ```
 
-2026-10-28 41 → 2026-11-30 48（+7）
+2026-10-29 41 → 2026-12-01 48（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `9af5c8310aeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `5f5b871dce53` · [字段定义](../../DATASET.md)*

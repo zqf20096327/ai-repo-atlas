@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lewiswigmore/open-wire) · [官网](https://marketplace.visualstudio.com/items?itemName=lewiswigmore.open-wire) · 个人维护
 
-**把 VS Code 内可见的语言模型暴露为 OpenAI 兼容 REST API 的扩展**
+**把 VS Code 已注册的语言模型以 OpenAI 兼容 REST API 暴露给本机调用者**
 
-VS Code 扩展，在本机 127.0.0.1:3030 启动一个 OpenAI 兼容的 HTTP 服务：自动发现所有注册到 VS Code Language Model API 的模型（Claude、GPT、Gemini、经扩展注册的 Ollama 等），以 /v1/chat/completions、/v1/models 等端点对外提供，支持 SSE 流式输出、工具调用转发、图像输入与服务器端强制 JSON 模式（含 schema 校验与修复重试）。请求参数分四个桶处理：执行、转发、拒绝或报告，不静默忽略。默认启用 Bearer token 认证、限速与仅回环的 CORS。面向希望通过标准 OpenAI API 调用这些模型的开发者与 agent 工具链，可注册为 OpenClaw 的自定义 provider。
+VS Code 扩展，基于官方 Language Model API（vscode.lm.selectChatModels）启动本地 HTTP 服务器，将 VS Code 中已注册的全部语言模型自动发现并通过 /v1/chat/completions、/v1/models 等 OpenAI 兼容端点提供，支持 SSE 流式、工具调用转发、服务端强制 JSON 模式（含恢复与修复重试）、图像输入与采样参数转发。默认开启 Bearer 认证、回环 CORS、限速；不可支持的参数按桶分类拒绝或报告而非静默忽略。图像输入需 VS Code 1.125+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ VS Code 扩展，在本机 127.0.0.1:3030 启动一个 OpenAI 兼容的 HTTP 服
 
 ## 能力要点
 
-- 自动发现并暴露所有 VS Code Language Model API 注册的模型
-- /v1/chat/completions 与 /v1/models，支持 SSE 流式、工具调用转发与图像输入
-- 服务器端强制 JSON 模式：严格指令、JSON 恢复、schema 校验与一次修复重试
-- 参数四桶处理（执行/转发/拒绝/报告），GET /v1/capabilities 声明支持范围
+- 自动发现 VS Code Language Model API 注册的全部模型，无需配置
+- 服务端强制 JSON mode：prose 恢复、schema 校验、有限修复重试，失败返回 502
+- OpenAI 格式工具调用转发，含 XML <function_calls> 回退解析
+- 参数分桶处理（honoured/forwarded/reported/rejected），经 /v1/capabilities 报告
 
 ## 适用场景
 
-- 用标准 OpenAI 客户端调用 VS Code 内已登录的 Copilot 模型
-- 为 OpenClaw 等 agent 框架注册一个本地 OpenAI 兼容 provider
-- 在本地脚本中统一访问 Claude/GPT/Gemini 等多家模型
+- 让本地 agent 通过 OpenAI 兼容接口调用 VS Code 中已登录的各提供商模型
+- 为需要严格 JSON 输出的工作流提供 schema 校验与修复重试
+- 作为 OpenClaw 等本地 agent 框架的自定义模型提供方
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ VS Code 扩展，在本机 127.0.0.1:3030 启动一个 OpenAI 兼容的 HTTP 服
 ## 证据(README 行号)
 
 > L3: Expose VS Code language models as an **OpenAI-compatible REST API** on localhost.
-> L19: - **OpenAI-compatible.** `/v1/chat/completions` and `/v1/models`, with SSE streaming.
+> L34: OpenWire is a thin adapter over VS Code's official Language Model API
+> L171: Install from the VS Code Marketplace, or load the `.vsix` yourself. The server starts on `http://127.0.0.1:3030` a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lewiswigmore/open-wire 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-28 42 → 2026-11-30 42（+0）
+2026-10-29 42 → 2026-12-01 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1f2703afe5a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `fc1cd3314181` · [字段定义](../../DATASET.md)*

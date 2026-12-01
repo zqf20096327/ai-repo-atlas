@@ -45,12 +45,12 @@ CrestApps.OrchardCore 是扩展 Orchard Core CMS 框架的模块与扩展集合�
 ```mermaid
 xychart-beta
     title "CrestApps/CrestApps.OrchardCore 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 32]
 ```
 
-2026-10-28 32 → 2026-11-30 32（+0）
+2026-10-29 32 → 2026-12-01 32（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Kubernetes operator 形式的 GPU 容量控制平面：通过 NodePool/NodeClaim
 ```mermaid
 xychart-beta
     title "InftyAI/Nebula 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-28 13 → 2026-11-30 13（+0）
+2026-10-29 13 → 2026-12-01 13（+0）
 
 
 ---

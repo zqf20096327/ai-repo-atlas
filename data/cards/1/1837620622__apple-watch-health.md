@@ -42,6 +42,18 @@
 > L22: |**AI 助手联动**|只能全程手动排查|原生 **AI Agent Skill**，装进 Claude Code / Codex / Cursor / Antigravity 说人话自动干活|
 > L98: ### 2.4 懒人玩法：装给 AI 助手全自动操作（可选）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "1837620622/apple-watch-health 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `67269b2f57f4` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: Everything runs on your own computer: speech recognition, the language models and the voice. No account, no API key,
 > L47: |Big model: chat, tools, vision|Qwen3.5 4B (Ollama `qwen3.5:4b`)|NVIDIA|Gemma 4 E4B|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itsDigvijaysing/AI_Linux_Assistant 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-30 15 → 2026-12-01 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `2c53f2c6ca19` · [字段定义](../../DATASET.md)*

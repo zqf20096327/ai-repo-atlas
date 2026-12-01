@@ -41,6 +41,18 @@
 > L22: Alan is a programmable personal computing environment. The repository is in
 > L27: - an Agent Execution Engine that runs the AI Turing-machine loop and projects
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thinksmart-systems/alan 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8d70cb365e8e` · [字段定义](../../DATASET.md)*

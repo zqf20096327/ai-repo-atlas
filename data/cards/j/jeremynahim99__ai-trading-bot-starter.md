@@ -41,6 +41,18 @@
 > L25: 1. **Write your rules.** Open `BOT_SPEC_TEMPLATE.md` and fill in sections 1–5 for one idea. Apply the *stranger tes
 > L36: |`PROMPTS.md`|4 copy-paste prompts: idea splitter, spec reviewer, the code-writing formula, spec-vs-code check|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jeremynahim99/ai-trading-bot-starter 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `15f642dc4007` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Datalayer 维护的 Jupyter 平台管理界面：以可视化方式替代 shell 
 ```mermaid
 xychart-beta
     title "datalayer/jupyter-manager 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-28 17 → 2026-11-30 17（+0）
+2026-10-29 17 → 2026-12-01 17（+0）
 
 
 ---

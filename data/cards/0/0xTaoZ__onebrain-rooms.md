@@ -41,6 +41,18 @@ macOS（Apple Silicon）桌面应用，将本机已装的编码 CLI（Claude Cod
 > L49: |**Needs**|A Mac with Apple Silicon (M1 or later) and at least one coding CLI you are signed in to: Claude Code, Co
 > L123: |Incremental prompts|The runner records a read cursor for each agent session. It checks the stable prefix and find
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xTaoZ/onebrain-rooms 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-11-30 38 → 2026-12-01 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `06459b02ca23` · [字段定义](../../DATASET.md)*

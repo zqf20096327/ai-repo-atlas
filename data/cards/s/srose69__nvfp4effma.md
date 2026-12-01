@@ -41,6 +41,18 @@ CUDA 计算库，在 sm_50–sm_90 的 NVIDIA GPU 上提供 NVFP4（E2M1）格�
 > L13: Blackwell-class GPUs (sm_100+). **NVFP4EffMA** brings the same data format to the GPUs most people still
 > L94: - **PyTorch bindings**: functional API (`quantize`, `quantize_int8`, `dequantize`, `linear` with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srose69/nvfp4effma 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5cd4ff59479c` · [字段定义](../../DATASET.md)*

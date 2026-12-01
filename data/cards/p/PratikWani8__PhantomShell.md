@@ -41,6 +41,18 @@
 > L24: PhantomShell observes explicitly enabled operating-system activity (process appearances, filesystem modifications i
 > L30: - **No Hallucinations as Evidence**: Detection rules and risk scores are 100% mathematical and explainable. The LLM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PratikWani8/PhantomShell 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f37b0e05cb8a` · [字段定义](../../DATASET.md)*

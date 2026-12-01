@@ -45,12 +45,12 @@ Network Optix 开源的 Meta Platform 组件仓库，包含用于构建 Powered-
 ```mermaid
 xychart-beta
     title "networkoptix/nx_open 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-13", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-13", "2026-12-01"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-10-28 83 → 2026-11-30 84（+1）
+2026-10-29 83 → 2026-12-01 84（+1）
 
 
 ---

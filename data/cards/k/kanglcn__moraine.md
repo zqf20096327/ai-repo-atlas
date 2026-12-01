@@ -1,17 +1,17 @@
 # kanglcn/moraine
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/kanglcn/moraine) · [官网](https://kanglcn.github.io/moraine/) · 个人维护
+⭐ 44 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/kanglcn/moraine) · [官网](https://kanglcn.github.io/moraine/) · 个人维护 · 中文 README
 
-**GPU 加速的 InSAR 后处理函数库，面向熟练用户**
+**给 InSAR 研究者的大数据相位后处理工具链**
 
-Python 库，提供 SAR 影像配准与地理编码之后的 InSAR 后处理功能：PS/DS 识别、相干矩阵估计、相位链接、深度学习滤波（n2f 系列）与解缠等。不做固定工作流，以函数集合形式提供，数据为 NumPy/CuPy/Zarr 数组，多函数以 GPU 或 OpenMP 实现，可分块处理超出内存的数据并支持多 GPU。强依赖 CuPy 与 CUDA，仅能在 NVIDIA GPU 设备上运行；API 处于密集开发期，可能随时变更。提供 CLI 与 TOML 流水线（断点续跑），并附 AGENTS.md 供编码 agent 驱动。
+从配准 SAR 影像（GAMMA 结果）计算形变时间序列：选择 PS/DS、相位链接、深度学习滤波、相位解缠并计算视线位移。以函数集合而非固定流程提供，数据为 numpy/cupy 数组与 zarr 磁盘数组，分块处理超内存数据，支持 CPU 与 GPU。处理链为 TOML 流水线文件，重跑时跳过未变更步骤。命令行自文档化并输出 JSON，供脚本与编码代理驱动。面向熟悉 InSAR 的科研用户；处于 alpha 阶段，API 可能在版本间变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,39 +20,40 @@ Python 库，提供 SAR 影像配准与地理编码之后的 InSAR 后处理功�
 
 ## 能力要点
 
-- PS/DS 识别、相干矩阵估计、相位链接等 InSAR 后处理函数集合
-- GPU/OpenMP 实现，Zarr 分块处理，数据可大于内存并支持多 GPU
-- CLI 与 TOML 流水线，按参数与输入变化跳过已完成步骤
-- 深度学习滤波（n2f/n2fs3d/n2ft），需另装 PyTorch 并下载训练模型
+- PS/DS 选择与 EMI 相位链接、EMCF 相位解缠
+- Noise2Fringe 及其 Transformer 深度学习滤波，PyTorch 运行
+- zarr 分块处理超内存数据，支持 CPU 与多 GPU（numba.cuda）
+- AGENTS.md 支持编码代理驱动处理链并核验结果
 
 ## 适用场景
 
-- 对 GAMMA 等输出的时序 SAR 数据做 PS/DS 处理与解缠
-- 按需组合函数构建自己的 InSAR 处理流程
-- 通过自然语言让 Claude Code 等 AI agent 驱动整条处理链
+- Sentinel-1 影像堆栈的形变时间序列计算
+- 超内存规模 SAR 数据的 GPU 分块处理
+- 用 AI 编码代理代为运行并核验 InSAR 流水线
+- 按科研需求自行组合 PS/DS/解缠步骤
 
 ## 场景标签
 
- · 领域:遥感/地学数据处理
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L6: This package provide functions for InSAR post-processing which refers as
-> L8: include PS/DS identification, coherence matrix estimation, phase linking
-> L48: advanced PS/DS identification, phase linking and deep-learning-based
+> L31: moraine takes co-registered SAR images (GAMMA results) to deformation time series: it selects persistent and
+> L33: displacements. It is a collection of functions rather than a fixed workflow, made for data larger than memory and f
+> L56: - 🤖 **Agent ready**: AGENTS.md tells coding agents how to
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kanglcn/moraine 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-10-28 44 → 2026-11-30 44（+0）
+2026-10-29 44 → 2026-12-01 44（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8a88d0315bab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `b9f15b6121e2` · [字段定义](../../DATASET.md)*

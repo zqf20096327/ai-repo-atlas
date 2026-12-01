@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "upb-lea/reinforcement_learning_course_materials 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-18", "2026-11-20", "2026-11-30"]
+    title "upb-lea/reinforcement_learning_course_materials 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-18", "2026-11-20", "2026-11-30", "2026-12-01"]
     y-axis "stars" 1198 --> 1202
-    line [1200, 1201, 1200, 1199]
+    line [1200, 1201, 1200, 1199, 1199]
 ```
 
-2026-10-28 1,200 → 2026-11-30 1,199（-1）
+2026-10-29 1,200 → 2026-12-01 1,199（-1）
 
 
 ---

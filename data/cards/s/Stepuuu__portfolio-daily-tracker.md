@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Stepuuu/portfolio-daily-tracker) · 个人维护 · 中文 README
 
-**自托管投资组合记录与 Agent 股票研究工作台**
+**个人自托管投资组合账本：确认式记账、实时行情与 AI 助手研究**
 
-面向个人投资者的自托管工具：多市场（A股/港股/美股）多币种组合追踪、带确认机制的交易账本、CSV 导入与回滚；提供策略回测引擎与手动/Agent 自动股票研究，Agent 在次数与时间预算内规划实验并产出可复现记录。支持 GPT/Claude/DeepSeek 对话，可通过 API 或 Codex/Claude Code 官方登录接入。消息推送依赖 OpenClaw 可选启用；本地 JSON/CSV 存储，导出不自动脱敏。不含期权回测或实盘下单。
+面向同时操作多个券商账户的个人投资者，将持仓记录在仅经确认预览后才变更的本地账本中，用公共行情源（东方财富、腾讯、Yahoo 依次回退）估值并标注每个价格来源与时效。围绕账本提供价格提醒、交易计划、盘前盘后简报、券商交割单导入与多币种折算；AI 部分包括可读取数据但只能提出变更建议的助手、可复现的研究工作台与回测。通过 Docker 或源码在本地运行，无登录与多用户支持。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 需确认的交易账本：费用、碎股、变更预览、CSV 去重导入与备份
-- 策略回测：时序分割、标签边界清除、成本与可复现记录
-- Agent 自动研究：预算内规划实验、冻结候选并评估最终测试结果
-- CLI/HTTP/MCP/Python 注册的扩展接口与持久化任务（取消/重试/调度）
+- 预览-确认式账本：任何变更需确认入账，支持冲销与余额对账
+- 行情源级联回退（东方财富→腾讯→Yahoo），每个价格标注来源与延迟状态
+- 券商交割单导入（CSV/TXT/XLS/XLSX，UTF-8/GBK），同花顺/东方财富/通达信预设
+- AI 助手只读数据、只提建议，回测声明自身局限
 
 ## 适用场景
 
-- 记录每日持仓与交易并自动生成风险指标日报
-- 用合成数据学习动量、均值回归等股票日线研究方法
-- 让 Agent 在预算内自动跑实验并复盘验证证据
+- 把 A股/港股/美股持仓统一折算成人民币记账查看
+- 设置止损、目标价等提醒规则并在交易时段监控
+- 导入券商交割单批量补录交易流水
+- 对单只证券做回测并与持有/大盘对比
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3: **Self-hosted portfolio journaling and agent-driven stock research**
-> L35: |🤖|AI chat with GPT / Claude / DeepSeek|AI 对话助手|
-> L104: Portfolio tracking, the dashboard and stock research run without OpenClaw.
+> L15: price alerts, trade plans, pre- and post-market briefs, an assistant that can
+> L163: and AI 助手 (optional chat model and key). Every step can be skipped and reopened
+> L29: - **a broker connection.** It never logs in to a broker and places no orders.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Stepuuu/portfolio-daily-tracker 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-10-28 47 → 2026-11-30 48（+1）
+2026-10-29 47 → 2026-12-01 48（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `895d474e8ffc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `ccdca5ee10ae` · [字段定义](../../DATASET.md)*

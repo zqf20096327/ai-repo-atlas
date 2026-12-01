@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "4ditya-sharma/job-radar 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "4ditya-sharma/job-radar 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 8 --> 12
-    line [9, 11]
+    line [9, 11, 11]
 ```
 
-2026-11-29 9 → 2026-11-30 11（+2）
+2026-11-29 9 → 2026-12-01 11（+2）
 
 
 ---

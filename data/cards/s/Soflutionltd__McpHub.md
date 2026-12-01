@@ -41,6 +41,18 @@
 > L14:  Your agents see 3 tools instead of hundreds , every call goes through the same security guards ,
 > L33:  0 runtime dependencies a single signed Rust binary
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Soflutionltd/McpHub 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `56842ccc13c1` · [字段定义](../../DATASET.md)*

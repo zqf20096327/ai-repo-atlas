@@ -2,9 +2,9 @@
 
 ⭐ 44 · Rust · MIT · 推送 2026-11-27 · [GitHub](https://github.com/NguyenQuocDat06-AI/kaggle-shell-mcp) · 个人维护
 
-**让 AI Agent 通过 MCP 把 Kaggle 免费 GPU 用作远程终端**
+**MCP 服务器：把 Kaggle 免费 GPU 变成 AI Agent 的远程终端**
 
-一个 MCP 服务器兼 CLI 工具（kgsh），将 Kaggle 免费 GPU 会话封装为可编程的远程终端与后台作业运行器：提供 12 个 MCP 工具，覆盖启动/查询/停止并行会话、持久 PTY 执行命令、脱离式后台作业管理、文件同步、离线竞赛模式的 wheelhouse 打包与日志流式读取。凭据仅需 Kaggle API token，无需 ngrok 或 VPN；内置 11h35m SIGTERM 安全排水与 12h 会话链式续跑机制。面向 AI Agent 与开发者，MIT 许可，Python 3.11+。
+通过 MCP 协议将 Kaggle 免费的 12 小时 GPU 会话封装为远程终端与后台任务运行器，供 Claude Desktop、Cursor 等 AI Agent 客户端调用。提供 13 个 MCP 工具（执行 shell、后台作业管理、文件同步、离线竞赛批处理、配额查询），并附带 Rust 编写的 60-FPS TUI，可实时查看 shell、GPU 遥测与双面板文件管理。依赖 Kaggle 账号与每周 30h GPU 配额，会话受 12h 上限看门狗约束。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 12 个 MCP 工具：会话管理、PTY 执行、后台作业、文件同步、离线批量运行
-- 支持最多 2 个并行 Kaggle GPU 会话，按 gpu_ids 固定任务（4×T4=60GB VRAM）
-- 离线竞赛模式：打包 Linux wheels 并经 Host SSE 流式读取日志
-- 11h35m 安全排水信号与 chain_previous_output 会话链式续跑
+- 13 个 MCP 工具：PTY 执行、后台作业 spawn/logs/kill、文件 push/pull、离线批处理
+- 最多并行 2 个 GPU VM（4×T4=60GB VRAM），支持 T4/L4/H100/TPU 等加速器选项
+- 11h40m 安全看门狗：提前 SIGTERM 刷新 checkpoint，保证 /kaggle/working 快照持久化
+- Rust TUI 提供实时 shell、GPU/VRAM/温度遥测与双面板文件管理
 
 ## 适用场景
 
-- 让 AI Agent 在 Kaggle 免费 GPU 上远程执行训练脚本
-- 在 Kaggle 高端硬件（L4x4/RTX Pro 6000）上离线跑竞赛任务并实时看日志
-- 链式运行超过 12 小时的训练作业
+- 让 AI Agent 在 Kaggle 免费 GPU 上远程执行训练脚本与调试命令
+- 提交 Kaggle 竞赛的离线批处理并自动收集 submission.csv
+- 在 TUI 中实时监控 GPU 遥测、编辑远程文件与查看训练日志
 
 ## 场景标签
 
- · 领域:开发工具/计算资源接入
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: **`kaggle-shell-mcp`** (CLI: **`kgsh`**) gives AI Agents and developers a unified compute bridge:
-> L71: ## MCP Tools Reference (12 Tools)
+> L3: **Turn free 12h Kaggle GPUs into multi-slot live remote terminals, dual-panel file workbenches, and offline competit
+> L42: - **Zero-Setup Prebuilt Binary Auto-Download (`x86_64` & `ARM64`)**: Running `kgsh ui` after `pip install kaggle-sh
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NguyenQuocDat06-AI/kaggle-shell-mcp 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "NguyenQuocDat06-AI/kaggle-shell-mcp 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 35 --> 45
-    line [36, 40, 41, 43, 44]
+    line [36, 40, 41, 43, 44, 44]
 ```
 
-2026-11-26 36 → 2026-11-30 44（+8）
+2026-11-26 36 → 2026-12-01 44（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `4177b6badf1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3c86d1b61e09` · [字段定义](../../DATASET.md)*

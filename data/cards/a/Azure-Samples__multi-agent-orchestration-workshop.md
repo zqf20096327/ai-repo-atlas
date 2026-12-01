@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/multi-agent-orchestration-workshop 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-23", "2026-11-30"]
+    title "Azure-Samples/multi-agent-orchestration-workshop 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-23", "2026-11-30", "2026-12-01"]
     y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19]
+    line [16, 17, 18, 19, 19]
 ```
 
-2026-10-28 16 → 2026-11-30 19（+3）
+2026-10-29 16 → 2026-12-01 19（+3）
 
 
 ---

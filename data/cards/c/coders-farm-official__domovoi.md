@@ -42,6 +42,18 @@
 > L46: off or on later; with them off, voice commands for music, timers and the rest
 > L152: - **Optional AI:** a chat that reads documents and photographed letters,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "coders-farm-official/domovoi 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-30 11 → 2026-12-01 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1c7825624cde` · [字段定义](../../DATASET.md)*

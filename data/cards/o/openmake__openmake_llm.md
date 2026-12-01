@@ -1,16 +1,16 @@
 # openmake/openmake_llm
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护 · 中文 README
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
-**自托管 AI 工作台：编排多模型、agent 与 MCP 工具完成通用任务**
+**自托管 AI 工作台：协调多模型、agent 与 MCP 工具执行任务**
 
-面向自托管用户的开源 AI 工作台与 agent 运行时：通过 LiteLLM 网关接入 vLLM、Ollama 或任意 OpenAI 兼容端点，BYOK 密钥 AES-256-GCM 加密存储。Planner 将请求拆分为搜索、推理、图像生成等任务，由按角色/能力分配的模型并行执行；agent 可在 Docker 沙箱执行代码、浏览器容器内抓取网页，支持审批策略、MCP 目录、23 个内置工具与 Deep Research 生成带引用报告。一键脚本安装，Linux/macOS 原生、Windows 需 WSL2。
+OpenMake 是一个自托管的 AI 工作区与 agent 运行时：Planner 将用户请求拆分为搜索、推理、图像生成等任务，路由到按角色/能力分配的模型，经 LiteLLM 网关访问 vLLM、Ollama 或任意 OpenAI 兼容端点，并支持 BYOK（AES-256-GCM 加密密钥）。agent 任务在 Docker 沙箱中执行代码与浏览，带审批策略与检查点持久化；提供 Deep Research 引用报告、23 个内置工具、MCP 目录、导出 PDF/DOCX，以及 OpenAI 兼容 API 与 Discord bot。单机架构：应用跑在 PM2，PostgreSQL/Redis/沙箱跑在 Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Planner 拆分任务到按角色/能力分配的模型并行执行
-- agent 运行时：Docker 沙箱代码执行、子 agent、审批策略、任务持久化与恢复
-- MCP 目录与 23 个内置工具，兼容 Claude Code 插件/技能约定
-- Deep Research 生成带引用报告，可导出 HTML/PDF/DOCX
+- Planner 将单请求拆分为多模型任务并汇总答案
+- 模型按角色（agent/judge/planner 等）与能力（视觉/语音/图像）分配
+- agent 沙箱执行代码，带审批策略与可恢复任务状态
+- MCP 目录、Claude Code 式插件适配与 Deep Research 引用报告
 
 ## 适用场景
 
-- 在我自己的服务器上用本地模型做研究、聊天和图像等多模态任务
-- 让 agent 在沙箱里规划并执行多步骤工作，关键步骤需我审批
-- 自建一个多模型编排、带审计日志的团队 AI 工作台
+- 在自有基础设施上用本地开源模型搭建多模型工作台
+- 给 agent 下达多步目标，自动浏览、写代码并产出文件
+- 跨多个搜索源生成带引用的深度研究报告
+- 通过 OpenAI 兼容 API 或 Discord bot 接入自托管模型服务
 
 ## 场景标签
 
-`模型网关` `多智能体` `AI 助手` `多模态` · 领域:Agent 开发
+`模型网关` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "openmake/openmake_llm 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-11-30"]
+    title "openmake/openmake_llm 星数(近 9 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-12-01"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 43, 44, 43, 44, 45, 44, 45, 45]
+    line [44, 43, 44, 43, 44, 45, 44, 45, 45]
 ```
 
-2026-10-28 43 → 2026-11-30 45（+2）
+2026-10-29 44 → 2026-12-01 45（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `5e2cb84528f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `345b854e204c` · [字段定义](../../DATASET.md)*

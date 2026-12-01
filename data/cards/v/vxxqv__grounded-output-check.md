@@ -40,6 +40,18 @@
 > L5: Find broken citations in AI answers before a prompt, model, or retrieval change ships. The checker looks for sources
 > L35: `audit` checks every case. `compare` checks the same fixtures against two runs and reports regressions and fixes by
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vxxqv/grounded-output-check 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `46caae828044` · [字段定义](../../DATASET.md)*

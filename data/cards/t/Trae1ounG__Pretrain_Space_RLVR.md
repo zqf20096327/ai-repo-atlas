@@ -44,13 +44,13 @@ NeurIPS 2026 Pre-to-Post 投稿论文《From P(y|x) to P(y)》的官方实现：
 
 ```mermaid
 xychart-beta
-    title "Trae1ounG/Pretrain_Space_RLVR 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "Trae1ounG/Pretrain_Space_RLVR 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-10-28 20 → 2026-11-30 21（+1）
+2026-10-29 20 → 2026-12-01 21（+1）
 
 
 ---

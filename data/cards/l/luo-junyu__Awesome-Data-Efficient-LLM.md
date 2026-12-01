@@ -39,6 +39,18 @@
 > L2: A list of data-efficient and data-centric LLM (Large Language Model) papers
 > L6: ## ❖ Paper List
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luo-junyu/Awesome-Data-Efficient-LLM 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
+```
+
+2026-11-30 64 → 2026-12-01 64（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fa5ab5b680a2` · [字段定义](../../DATASET.md)*

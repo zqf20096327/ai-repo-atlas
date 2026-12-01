@@ -41,6 +41,18 @@ Vellis 是一个面向 AI agent 的上下文图谱引擎：以类型化图（RTG
 > L25: - **Use Vellis**: run the RTG Knowledge Graph application through MCP (Model Context Protocol)
 > L146:  Vellis façade through local MCP transports for human/agent knowledge-system workflows.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "volantlabs/vellis 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c71f7f609d84` · [字段定义](../../DATASET.md)*

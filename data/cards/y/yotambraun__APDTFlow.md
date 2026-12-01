@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/yotambraun/APDTFlow) · [官网](https://github.com/yotambraun/APDTFlow) · 个人维护
 
-**连续时间概率时序预测库：Neural ODE 回答何时越限**
+**基于 Neural ODE 的时间序列预测库：回答指标何时越限**
 
-PyTorch 时序预测框架，用 Neural ODE（可选 Transformer/TCN/Ensemble）把时间建模为连续过程，单一训练模型支持三类 API：predict 输出未来 k 步值、predict_at 在任意实值时间点查询、predict_when 给出跨越阈值的时间并附带共形校准时间窗与 act_by 调度边。提供车队级 predict_when_fleet 生成按 act-by 排序的维护计划，以及多变量传感器融合、回流测试、TorchScript 导出、FastAPI 服务示例等工程功能。面向研究者和运维/预测性维护从业者。限制：序列需约 500 点以上，零样本能力不提供，1.0 前 API 可能变动，≤0.3.x 检查点全部失效。
+PyTorch 时间序列预测框架，将时间建模为连续量，提供四个核心 API：常规多步预测、任意实数时刻取值、带校准时间窗的越限时刻预测、按 act-by 日期排序的机队维护排程。内置 Neural ODE（默认）、Transformer、TCN 三种架构，用保形预测校准数值与时间区间，支持多变量传感融合、滚动回测、MASE/CRPS 等指标、TorchScript 导出与 FastAPI 服务示例。面向运维与可靠性团队及研究人员，README 同时给出基准表、适用与不适用场景及实验复现脚本。
 
 ## 筛选速览
 
@@ -15,45 +15,45 @@ PyTorch 时序预测框架，用 Neural ODE（可选 Transformer/TCN/Ensemble）
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- predict_at 支持在任意实值时间戳（含训练视野外）查询预测
-- predict_when 输出带共形校准时间窗的越限时刻，含 act_by 调度字段
-- predict_when_fleet 车队级 API 生成按 act-by 排序的维护计划并导出 CSV
-- 支持 Neural ODE/Transformer/TCN/Ensemble 四种架构与自适应共形预测
+- predict_when/threshold 输出越限时刻及其校准时间窗与 act_by 日期
+- predict_at 支持在任意实数时刻（含训练范围外）查询同一模型
+- Neural ODE / Transformer / TCN 三种架构与 conformal 校准
+- predict_when_fleet 输出按 act-by 排序的机队维护排程 CSV
 
 ## 适用场景
 
-- 预测设备退化并安排按 act-by 排序的维护计划（电池寿命、涡扇发动机）
-- 在任意时间点（如 14:37、3.6 天后）查询序列值而非固定步长
-- 回答何时跨越某阈值的业务问题并附带校准不确定性
+- 预测设备指标何时越过阈值以安排维护
+- 为机队资产生成按紧急度排序的巡检排程
+- 在任意时刻点（含训练范围外）查询序列取值
+- 对退化/损耗数据做越限时刻基准审计
 
 ## 场景标签
 
- · 领域:时序预测/预测性维护
+ · 领域:数据科学/时间序列预测
 
 ## 证据(README 行号)
 
-> L24: Forecasting tools tell you *what the value will be*. APDTFlow models time as **continuous**
-> L32: |What are the next k values?|`model.predict()`|
-> L33: |What is the value at **any** moment (14:37, in 3.6 days, beyond the trained horizon)?|`model.predict_at(timestamps
-> L34: |**When** will the value cross a threshold, with uncertainty on the time itself?|`model.predict_when(threshold)`|
+> L23: models time as continuous (Neural ODEs), so one trained model answers that question
+> L29: |What are the next k values?|`model.predict()`|
+> L43: pip install apdtflow
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yotambraun/APDTFlow 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-10-28 44 → 2026-11-30 45（+1）
+2026-10-29 44 → 2026-12-01 45（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b19100357f8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `db51525e48d4` · [字段定义](../../DATASET.md)*

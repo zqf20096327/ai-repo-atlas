@@ -46,12 +46,12 @@ Hush 是 Claude Code 的附加插件，通过 plugin marketplace 安装，控制
 ```mermaid
 xychart-beta
     title "V-Songbird/hush 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-10-28 54 → 2026-11-30 54（+0）
+2026-10-29 54 → 2026-12-01 54（+0）
 
 
 ---

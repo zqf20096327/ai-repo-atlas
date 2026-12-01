@@ -40,6 +40,18 @@
 > L9: imece turns the agents you already use (Claude Code, Cursor, Codex, or any MCP client) into a small team.
 > L26: - **Use the agents you have.** imece does not run a model. It gives your agent a set of MCP tools and commands.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "c1982/imece 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-30 6 → 2026-12-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d29efb75c6e5` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Rust 编写的双 crate 工具：odw 负责编排，运行 agent()/parallel()/pi
 ```mermaid
 xychart-beta
     title "ChaosRealmsAI/open-dynamic-workflow 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-10-28 16 → 2026-11-30 15（-1）
+2026-10-29 16 → 2026-12-01 15（-1）
 
 
 ---

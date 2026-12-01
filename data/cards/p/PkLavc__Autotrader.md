@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/PkLavc/Autotrader) · [官网](https://pklavc.com/Autotrader) · 个人维护
 
-**基于 Kronos 金融模型的全自动市场预测与模拟盘交易系统**
+**基于 Kronos 模型的每日自动预测与模拟炒股系统**
 
-以 Kronos 金融基础模型（默认 NeoQuasar/Kronos-base）驱动的自主交易研究平台：每日美股收盘后由 GitHub Actions 工作流下载固定版本模型、生成预测信号、按波动率调整评分排序后写入独立的研究账本，并可通过 Alpaca 纸面模式执行受门控的经纪商订单。内置多项安全与正确性约束：拒绝 16:15 前的不完整 K 线、拒绝超出合理区间的预测、多级 opt-in 才能开启实盘。默认为纸面交易，经纪商执行需显式配置凭证与安全门。
+以 Kronos 金融基础模型为预测核心的自动化研究/模拟交易平台：每日下载美股数据、生成信号、按风控约束构建组合，并通过 GitHub Actions 在收盘后自动运行模拟账本。机制上强调账本与券商账户分离、防前视偏差（同一会话至多处理一次、当日 K 线延迟至 16:15 后采用）、种子化预测采样与多重仓位/现金上限。默认仅模拟交易，实盘需显式配置多项安全门；监控范围为 49 只美股/ETF，CPU 运行时下每次至多 28 个标的进入预测。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- GitHub Actions 每日自动运行：下载固定版本 Kronos、生成信号、审计状态并提交纸面账本
-- 研究与经纪账户分离，会话至多处理一次、同日 K 线延迟至 16:15 ET 后接受
-- Alpaca 纸面模式下的长仓、限额、幂等经纪计划执行，实盘需多重独立 opt-in
-- 支持点位回放（walk-forward）重放历史预测且避免同 bar 成交
+- Kronos 基础模型生成市场预测，GitHub Actions 每日自动执行
+- 防前视与可复现机制：会话去重、当日 K 线延迟、按标的与日期播种采样
+- 多账户私有 fleet（Cloudflare D1 注册、隔离队列、账户间隔离）
+- Alpaca 券商 paper 模式接入与多重安全门控
 
 ## 适用场景
 
-- 我想每天自动跑 Kronos 模型生成美股预测并记录纸面交易账本
-- 我想回放历史点位数据验证策略而不引入同 bar 成交偏差
-- 我想在多账户上以受控安全门执行同一验证过的信号
+- 用模拟盘自动跟踪一套基于模型预测的交易策略
+- 研究金融预测信号在每日会话流程中的工程化落地
+- 对比 SPY 等基线回放历史预测做 walk-forward 验证
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L7: Autonomous daily-market research and guarded broker-execution platform powered by the
-> L47: |Model|`NeoQuasar/Kronos-base`|
-> L67: `.github/workflows/paper-trade.yml` runs after the US regular session, downloads the pinned
+> L100: predicted by Kronos. Asset history is not reset and no broker live gate changes.
+> L223: Kronos produces raw forecasts, not guaranteed alpha. The present fixed universe can carry
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "PkLavc/Autotrader 星数(近 16 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    title "PkLavc/Autotrader 星数(近 17 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 31 --> 50
-    line [33, 34, 35, 32, 34, 37, 36, 37, 39, 40, 42, 43, 45, 47, 48, 49]
+    line [33, 34, 35, 32, 34, 37, 36, 37, 39, 40, 42, 43, 45, 47, 48, 49, 49]
 ```
 
-2026-10-28 33 → 2026-11-30 49（+16）
+2026-10-29 33 → 2026-12-01 49（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `bc2205e5be14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8514f6756ec0` · [字段定义](../../DATASET.md)*

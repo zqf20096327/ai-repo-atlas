@@ -45,12 +45,12 @@ K8ssandra Operator 是管理 Apache Cassandra 与 DataStax Enterprise（DSE）�
 ```mermaid
 xychart-beta
     title "k8ssandra/k8ssandra-operator 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-16", "2026-11-27", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-16", "2026-11-27", "2026-11-29", "2026-12-01"]
     y-axis "stars" 242 --> 245
     line [243, 244, 243, 244, 244]
 ```
 
-2026-10-28 243 → 2026-11-30 244（+1）
+2026-10-29 243 → 2026-12-01 244（+1）
 
 
 ---

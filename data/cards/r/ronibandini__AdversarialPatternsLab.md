@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ronibandini/AdversarialPatternsLab 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-11-30"]
+    x-axis ["2026-11-10", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-11-30 3（+0）
+2026-11-10 3 → 2026-12-01 3（+0）
 
 
 ---

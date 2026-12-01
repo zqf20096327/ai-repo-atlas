@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/A3Boy/dsh-web-tools) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的多源网页搜索与抓取插件（8 搜索源+小红书/X）**
+**给 DSH 与 MCP 客户端提供多源网页搜索与抓取**
 
-面向 DeepSeek Harness（DSH）Agent 的 web_search / web_fetch 工具插件：将 Exa、Tavily、Firecrawl、Parallel、Brave、You.com、Jina、SearXNG 八个搜索源接入统一工具接口，通过 SearchHints 用确定性代码把统一搜索意图编译为各提供方原生参数（类目、时间、地域、域名约束），不做额外 LLM 调用。含多 Key 池、401/429 故障切换与路由策略；另通过本地浏览器专属 Profile（CDP 控制 Edge/Chrome）实现小红书与 Twitter/X 登录态原生搜索、详情与评论抓取。支持自定义搜索提供方与声明式 JSON 映射，内置 SSRF 防护；对图片为主的笔记不做 OCR。
+面向 DeepSeek Harness（DSH）与 MCP 客户端的网页搜索与页面读取工具集，提供 web_search、web_fetch、web_read 三个模型工具。内置 10 个搜索服务商并支持自定义 JSON 端点，实现多密钥轮换、失败冷却与自动降级；web_read 用本地 BM25 在字符预算内排序返回相关段落与章节大纲，不调用额外 LLM。既可作为 DSH 原生插件安装，也可作为 stdio MCP 服务器独立运行；支持本地小红书与 X 会话检索，并附带账号风控警告。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 个搜索提供方的原生参数适配（SearchHints 确定性编译，无额外 LLM 延迟）
-- 小红书与 Twitter/X 登录态原生搜索、详情与评论抓取（专属浏览器 Profile + CDP）
-- 多 Key 池、429 冷却、401 故障切换与 Ordered/Round-Robin/Random 路由
-- 自定义搜索提供方声明式映射与 SSRF/DNS 出站防护
+- 10 个内置搜索服务商 + 自定义 REST JSON 端点与一键预设
+- 多密钥轮换、失败冷却与自动 failover，三种并发路由模式（Single/Hedged/Fused）
+- web_read 本地 BM25 段落排序，按字符预算控制上下文消耗，无需额外 LLM 调用
+- 通过 CDP 复用本地 Chrome/Edge 读取小红书笔记与 X 会话线程
 
 ## 适用场景
 
-- 为 DSH Agent 提供多搜索源冗余的 web_search/web_fetch 能力
-- 让 Agent 检索小红书和 Twitter/X 的原生内容与评论
-- 接入自建 SearXNG 或自定义内部搜索接口作为搜索后端
+- 让 AI agent 搜索网页时在多个来源间自动切换与降级
+- 在 MCP 客户端（Cursor/Claude Code 等）中接入网页搜索工具
+- 用 web_read 控制长文档页面的 token 消耗
+- 检索小红书笔记评论与 X 推文回复树
 
 ## 场景标签
 
@@ -37,22 +38,21 @@
 
 ## 证据(README 行号)
 
-> L26: dsh-web-tools connects Exa, Tavily, Firecrawl, Parallel, Brave, You.com, Jina, SearXNG, Xiaohongshu, and Twitter / 
-> L36: - **Native DSH Tool Integration**: Plugs directly into standard `web_search` / `web_fetch` without requiring new to
-> L5: Empower DeepSeek Harness with unified search and deep content extraction across the open web and social platforms.
+> L5: **Reliable multi-provider web search and page reading for DeepSeek Harness (DSH) and MCP clients**
+> L38: - **Works inside DSH or standalone via MCP**: Ships both as a native DSH Web plugin and as a standard stdio MCP ser
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "A3Boy/dsh-web-tools 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-01"]
     y-axis "stars" 40 --> 47
     line [41, 43, 44, 45, 46, 46]
 ```
 
-2026-10-28 41 → 2026-11-30 46（+5）
+2026-10-29 41 → 2026-12-01 46（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6552c8dc132b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7c1f2852e488` · [字段定义](../../DATASET.md)*

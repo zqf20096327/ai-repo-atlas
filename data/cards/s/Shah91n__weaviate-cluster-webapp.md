@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Shah91n/weaviate-cluster-webapp) · 个人维护
 
-**面向开发者的 Weaviate 集群可视化管理 Streamlit 应用**
+**给开发者的 Weaviate 集群可视化管理面板**
 
-基于 Streamlit 的轻量 Web 应用，供开发者在不写查询语句的情况下管理与查看 Weaviate 集群：数据查询、集合浏览、分片与 Raft 状态、schema 健康诊断、RBAC 检查、多租户浏览、对象增删改查（含混合 BM25+向量搜索与分页浏览）、通过 Weaviate Agents API 的自然语言问答，以及云存储备份列表。支持本地/自定义/云三种连接模式，可选 OpenAI 向量化密钥注入。面向开发、测试与预发环境，社区项目，明确声明非生产用途。提供源码运行与 Docker 两种方式。
+基于 Streamlit 的 Weaviate 向量数据库管理 Web 应用：连接本地、自建或云端集群后，提供数据浏览、集合配置查看、schema 健康诊断（压缩/副本因子/分片一致性）、RAFT 共识状态、RBAC 权限报告、多租户浏览与混合检索（BM25+向量）测试，另含备份列表与基于 Weaviate Agents API 的自然语言问答。作者明确限定用于开发、预发与测试环境，非生产规模使用；对象读取上限 1,000 条，社区项目而非 Weaviate 官方产品。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 集合/分片/Raft/RBAC/多租户的可视化管理与诊断
-- 对象 CRUD：分页浏览上限 1,000 对象，混合 BM25+向量搜索
-- 经 Weaviate Agents API 提供集合上的自然语言问答
-- 自动识别 S3/GCS/Azure 备份后端并列出最近 10 次备份
+- 三种连接模式（本地/自定义主机/Weaviate Cloud）与 URL 参数自动连接
+- 集群诊断：分片状态、RAFT 统计、schema 健康检查、RBAC 报告
+- 混合/关键词/近向量检索测试，支持多命名向量与 alpha 调参
+- 基于 Weaviate Agents API 的集合自然语言问答
 
 ## 适用场景
 
-- 开发/测试环境快速查看和排查 Weaviate 集群状态
-- 不写查询语句浏览集合数据与 schema 配置
-- 检查 RBAC 权限与多租户配置
+- 开发阶段快速查看和调试 Weaviate 集合与对象数据
+- 诊断 schema 配置、副本与压缩问题
+- 检查 RBAC 用户角色权限与多租户状态
+- 不写查询语句即可完成集合的增删改查
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:数据库/开发者工具
 
 ## 证据(README 行号)
 
-> L8: A lightweight Streamlit web app built for developers who need a quick, visual way to manage and understand their Wea
-> L10: Use it to look up data, browse collections, diagnose schema health, inspect cluster state, and understand how your 
+> L7: A lightweight Streamlit web app built for developers who need a quick, visual way to manage and understand their Wea
+> L47: Natural language Q&A over collections via the Weaviate Agents API.
+> L99: - All cluster operations use the Weaviate Python client.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Shah91n/weaviate-cluster-webapp 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-10-27 46 → 2026-11-30 46（+0）
+2026-10-29 46 → 2026-12-01 46（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `905639221eff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `eeb8d267fa6d` · [字段定义](../../DATASET.md)*

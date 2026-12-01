@@ -46,12 +46,12 @@ Seeed Studio 维护的跨平台声学与振动分析框架，运行于 ESP32 等
 ```mermaid
 xychart-beta
     title "Seeed-Studio/AcousticsLab 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-28 24 → 2026-11-30 24（+0）
+2026-10-29 24 → 2026-12-01 24（+0）
 
 
 ---

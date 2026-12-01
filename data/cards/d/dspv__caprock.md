@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
 
-**本地桌面应用：并排运行多个编码 agent 并追踪成本**
+**编码 agent 会话的本地桌面管理与成本追踪应用**
 
-macOS/Windows/Linux 桌面应用，底层为本地 daemon 并内嵌浏览器 dashboard。可在终端标签页中并排运行 Claude Code、Codex、OpenCode、Gemini CLI 与 Hermes Agent 会话，按项目与 git worktree 组织；Pipeline 视图展示 PR 到发布的检查、耗时与 agent 花费，支持从通知、菜单栏或手机远程批准权限提示；按 API 牌价估算每个仓库成本并显示套餐限额，历史记录存于本地 SQLite。无账户、无遥测，Apache-2.0 开源。
+开源（Apache-2.0）桌面应用，在 macOS/Windows/Linux 上将 Claude Code、Codex、OpenCode、Gemini CLI 等编码 agent 会话集中到标签页与分屏中运行和追踪：按仓库统计 API 列价估算的花费、显示订阅计划用量余量、保存可搜索的历史会话、捕获权限请求通知、对重复工具调用发出循环告警。附带 `caprock mcp` 只读 MCP 服务器与 Claude Code 插件，支持手机配对远程审批；数据存于本地 SQLite，无账号无遥测。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@ macOS/Windows/Linux 桌面应用，底层为本地 daemon 并内嵌浏览器 das
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多编码 agent（Claude Code/Codex/OpenCode/Gemini CLI 等）并排运行与会话管理
-- 按 API 牌价估算每仓库/每服务成本，显示套餐限额与预警
-- 权限提示可从通知、菜单栏或配对手机远程批准
-- 本地 SQLite 存储、caprock mcp 只读接口与 caprock report 报告输出
+- 多 agent 会话并排运行：标签页、分屏、按项目与 git worktree 组织
+- 按仓库/服务以 API 列价估算成本并显示 Claude/Codex 计划限额预警
+- 权限请求可在应用卡片、通知、菜单栏或手机上批准
+- `caprock mcp` 让 MCP 客户端只读访问会话、成本与 CI 数据
 
 ## 适用场景
 
-- 同时运行多个编码 agent 并在一个窗口管理会话
-- 追踪各仓库的 agent token 成本与订阅限额
-- 从 PR 到发布跟进 CI 检查并让 agent 修复冲突
-- 保留并搜索超出 Claude Code 30 天清理期限的会话历史
+- 同时开多个 Claude Code/Codex 会话并统一管理审批
+- 按仓库追踪 agent 花费与订阅计划限额余量
+- 保留超过 Claude Code 30 天清理期限的会话历史
+- 通过手机远程批准或继续 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L70: Claude Code, Codex, OpenCode and Gemini CLI in tabs and split panes, per
-> L115: Caprock is a desktop app; under it runs a local daemon that also serves a
+> L5: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks every
+> L105: - **Your agents can ask it.** `caprock mcp` lets Claude Code, Codex or any MCP
+> L120: Caprock is a desktop app; under it runs a local daemon that also serves a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dspv/caprock 星数(近 16 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01"]
     y-axis "stars" 31 --> 59
-    line [35, 36, 39, 40, 41, 33, 41, 42, 44, 47, 49, 50, 51, 53, 54, 57]
+    line [36, 39, 40, 41, 33, 41, 42, 44, 47, 49, 50, 51, 53, 54, 57, 57]
 ```
 
-2026-10-28 35 → 2026-11-30 57（+22）
+2026-10-29 36 → 2026-12-01 57（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `f9f1f9161458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `8138262c3a18` · [字段定义](../../DATASET.md)*

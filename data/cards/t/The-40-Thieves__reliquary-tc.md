@@ -42,6 +42,18 @@ reliquary-tc 是一个面向 Obsidian vault 的 Model Context Protocol 服务器
 > L21: filesystem access to years of notes, every tool call runs through one pipeline — auth, folder
 > L23: adds fused retrieval (full-text, vector, graph) and a memory tier — episodes, decay, forgetting —
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-40-Thieves/reliquary-tc 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-30 15 → 2026-12-01 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d3ab6adf8e41` · [字段定义](../../DATASET.md)*

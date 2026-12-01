@@ -39,6 +39,18 @@ Russell 与 Norvig《人工智能：一种现代方法》书中伪代码算法�
 > L3: Julia code for the book *Artificial Intelligence: A Modern Approach*; it runs on Julia 1.10 (LTS) and later.
 > L11: When complete, this project will have Julia implementations for all the pseudocode algorithms in the book, as well 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-julia 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 128 --> 130
+    line [129, 129]
+```
+
+2026-11-30 129 → 2026-12-01 129（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `54befa4f7396` · [字段定义](../../DATASET.md)*

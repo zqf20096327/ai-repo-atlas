@@ -41,6 +41,18 @@
 > L24: |Figure|Page|Name (in 3 rd edition)|Code
 > L124: ### Index of implemented notebooks
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-java 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 1620 --> 1622
+    line [1621, 1621]
+```
+
+2026-11-30 1,621 → 2026-12-01 1,621（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f2bf2b613ed3` · [字段定义](../../DATASET.md)*

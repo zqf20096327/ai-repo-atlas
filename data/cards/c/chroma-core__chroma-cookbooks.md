@@ -43,12 +43,12 @@ chroma-core 维护的示例代码库，提供基于 Chroma（向量数据库）�
 ```mermaid
 xychart-beta
     title "chroma-core/chroma-cookbooks 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-10-28 96 → 2026-11-30 96（+0）
+2026-10-29 96 → 2026-12-01 96（+0）
 
 
 ---

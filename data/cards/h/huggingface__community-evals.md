@@ -46,12 +46,12 @@ Hugging Face 社区评测工具仓库：从模型卡 README 表格或 Artificial
 ```mermaid
 xychart-beta
     title "huggingface/community-evals 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-28 14 → 2026-11-30 14（+0）
+2026-10-29 14 → 2026-12-01 14（+0）
 
 
 ---

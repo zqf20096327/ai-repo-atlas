@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hueyexe/opencode-auto-permissions) · 个人维护
 
-**OpenCode 插件：用模型自动审查权限请求，无人值守时代理不停摆**
+**OpenCode 插件：模型自动审查 agent 权限请求**
 
-面向 OpenCode 编码代理的权限审查插件：将配置为 ask 的权限请求交给一个隔离的单步审查模型判定，结合确定性安全规则（明确禁止、灾难性删除直接拒绝）与上下文风险评估（sudo、删除、force push、部署、凭证访问等）。审查会话无工具、无权限、用后即删；支持会话内模式化复批、专用审查模型与 fallback、shadow 观察模式和 JSONL 诊断日志。通过 opencode plugin add 安装，兼容 stable 与 V2 协议，从不授予永久 always 权限。
+面向 OpenCode 编码 agent 的权限审查插件，对接 stable 与 V2 两套权限协议，仅处理配置为 ask 的请求。机制上结合确定性安全规则与隔离的单步审查模型：明确禁止项与灾难性删除直接拒绝，sudo、强推、部署、凭证访问等上下文风险交由模型判断；审查会话无工具执行权，失败时回退会话模型一次，仍失败则拒绝请求并告知 agent 改用更安全方案。支持会话级审批、shadow 观察模式与 JSONL 诊断记录。通过 OpenCode 内置插件安装器安装，需重启生效。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- ask 权限请求由隔离的单步审查模型判定，明确禁止与灾难性删除不经模型直接拒绝
-- 审查会话无工具、无权限，判定后即删除，仅发送少量近期用户上下文
-- allow_session 模式化复批带代码侧防护，高危操作强制一次性判定
-- shadow 模式可先观察判定行为再启用自动回复，debug 输出隐私最小化的 JSONL 诊断
+- 确定性规则 + 单步审查模型的权限决策，审查会话无工具执行权
+- 审查失败自动回退会话模型一次，最终失败则拒绝并给出理由
+- 会话级 allow_session 审批，宽泛/危险操作自动降级为一次性批准
+- shadow 模式与隐私最小化的 JSONL 诊断记录
 
 ## 适用场景
 
-- 无人值守时让编码代理自主运行而风险操作仍受审查
-- 按风险配置 bash/文件等权限规则，仅对上下文敏感操作触发模型审查
-- 在启用自动回复前用 shadow 模式评估插件行为
+- 无人值守运行编码 agent 时自动处理权限请求
+- 对部署、发布、凭证访问等操作做上下文审查
+- 用 shadow 模式先观察再启用自动审批
 
 ## 场景标签
 
- · 领域:开发者工具/AI Agent 安全
+ · 领域:开发者工具/Agent 权限管理
 
 ## 证据(README 行号)
 
 > L10: Automatic, context-aware permission review for OpenCode. Let routine work run normally, send riskier actions to a r
-> L65: For each supported permission request, Auto Permissions combines deterministic safety rules with an isolated, one-s
+> L19: opencode plugin add opencode-auto-permissions
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hueyexe/opencode-auto-permissions 星数(近 14 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "hueyexe/opencode-auto-permissions 星数(近 13 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 34 --> 48
-    line [37, 38, 35, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 47]
+    line [38, 35, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 47]
 ```
 
-2026-10-28 37 → 2026-11-30 47（+10）
+2026-10-29 38 → 2026-12-01 47（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `65e365fe46db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `995733cbce1d` · [字段定义](../../DATASET.md)*

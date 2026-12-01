@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/emmtrix/emx-onnx-cgen) · [官网](https://www.emmtrix.com/wiki/emmtrix_ONNX-to-C_Code_Generator) · 组织维护
 
-**把 ONNX 模型编译为可审计 C 代码的嵌入式 AI 编译器**
+**面向嵌入式与安全关键系统的 ONNX 转 C 编译器**
 
-面向深度嵌入式与安全关键系统的 ONNX-to-C 编译器（PyPI 包 + CLI）：读取 ONNX 模型，经 import→normalize→optimize→lower→emit 流程生成静态、确定性的 C 代码，支持完整 ONNX opset 26 与 >99% 算子覆盖率，数据类型覆盖 float16/8bit/4bit/整型等。生成代码可无 OS 依赖运行，可选完全免动态分配（权重嵌入源码或外置 .bin 加载），并与 ONNX Runtime 做端到端验证比对。限制：不做激进性能优化（交由 emmtrix Edge AI Compiler）、不支持训练和需动态 shape 的模型。
+将 ONNX 模型编译为可移植、确定性的 C 代码，生成的代码不依赖操作系统服务或外部运行时，可通过静态存储类选项实现完全免动态分配，适用于裸机、RTOS 及需认证的资源受限目标。提供 CLI（compile/verify 两个子命令）、ONNX backend 接口两种使用方式，可与 ONNX Runtime 做端到端数值验证；作为 emmtrix Edge AI Compiler 的正确性优先前端，后者再做目标优化。模型需静态形状导出。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 ONNX opset 26（基于 ONNX 1.21.0），算子覆盖率 >99%
-- 静态编译期内存布局，可选完全免 malloc/free 分配
-- 生成代码无 OS 依赖、单线程、逐位稳定的可复现代码生成
-- CLI compile/verify 子命令 + 可作为导入式 ONNX backend
+- 编译生成无 OS 依赖、仅用标准 C 头文件的静态 C 代码
+- 支持 ONNX opset 26 标准算子集，覆盖率 >99%，列入官方 ONNX Backend Scoreboard
+- 位稳定代码生成，输出适合认证与代码审查
+- GitHub release 附独立二进制包与 CycloneDX 1.6 SBOM
 
 ## 适用场景
 
-- 把 ONNX 模型编进裸机/RTOS 固件，权重以 static const 存于 flash
-- 资源受限且需认证审计的安全关键固件中运行模型
-- 用 ONNX Runtime 比对验证生成 C 代码的输出正确性
-- 作为 emmtrix Edge AI Compiler 的正确性优先前端
+- 把深度学习模型部署到微控制器裸机固件
+- 为需要认证的安全关键系统生成可审计的推理代码
+- 在 flash 受限的嵌入式场景将大权重外置为 .bin 文件加载
 
 ## 场景标签
 
- · 领域:嵌入式/边缘 AI 工具链
+ · 领域:AI 编译器/边缘部署
 
 ## 证据(README 行号)
 
 > L7: **emmtrix ONNX-to-C Code Generator (emx-onnx-cgen)** compiles ONNX models to portable, deterministic C code for deep
-> L38: - Clean, pass-based compiler architecture (import → normalize → optimize → lower → emit).
+> L40: - Serve as the correctness-first ONNX front end for the emmtrix Edge AI Compiler, which takes this C code and optim
 > L50: - CLI for ONNX-to-C compilation and verification.
 
 ## 星数曲线
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "emmtrix/emx-onnx-cgen 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-22", "2026-12-01"]
     y-axis "stars" 39 --> 46
     line [40, 42, 43, 44, 45, 45]
 ```
 
-2026-10-28 40 → 2026-11-30 45（+5）
+2026-10-29 40 → 2026-12-01 45（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `659ac4bbae43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d638a9dfecd0` · [字段定义](../../DATASET.md)*

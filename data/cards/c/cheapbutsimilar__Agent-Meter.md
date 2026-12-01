@@ -44,13 +44,13 @@ Rust + Tauri 2 编写的 Windows 任务栏/macOS 菜单栏小组件，读取本�
 
 ```mermaid
 xychart-beta
-    title "cheapbutsimilar/Agent-Meter 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "cheapbutsimilar/Agent-Meter 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 4 --> 11
-    line [5, 9, 10, 9]
+    line [5, 9, 10, 9, 9]
 ```
 
-2026-11-27 5 → 2026-11-30 9（+4）
+2026-11-27 5 → 2026-12-01 9（+4）
 
 
 ---

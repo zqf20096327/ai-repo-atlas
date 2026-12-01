@@ -2,9 +2,9 @@
 
 ⭐ 46 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
 
-**纯 Rust 的 Apple Silicon 本地 LLM/嵌入推理引擎与 macOS 工作台**
+**面向 Apple Silicon 的纯 Rust 本地 Transformer 推理引擎与 macOS 应用**
 
-以纯 Rust 实现完整 transformer 推理计算图的引擎：权重加载、分词、前向传播、量化、LoRA 训练均在 Rust 内完成，无 ONNX/Python/CUDA/外部 ML 运行时；用 Metal MSL shader 在 Apple Silicon 上加速，CPU 路径走 AVX2/NEON SIMD，并有 WGPU 跨平台回退。仓库含十个 crate（嵌入、生成、量化、LoRA 微调、最优传输等），`lattice` 二进制提供交互式聊天与 OpenAI 兼容 HTTP 服务；另含 Lattice Studio 原生 macOS 应用（需按文档自行构建）。支持 Qwen3.5/Qwen3.6 生成模型与 BGE/E5/MiniLM/Qwen3-Embedding 等 9 个嵌入模型，覆盖 Q8/Q4/QuaRot 量化、推测解码、语法约束解码与 KV 缓存。限制：跨引擎解码基准表因报告脚本算术错误已撤回，蒸馏的在线教师通道尚未接通。
+仓库包含两部分：一个由多个 crate 组成的 Rust 推理工作区，覆盖嵌入、文本生成、量化（Q8/Q4/QuaRot）、LoRA 微调与最优传输，不依赖 ONNX、Python 或 CUDA，计算图全部以 Rust 实现；以及 Lattice Studio——一个通过 CLI 子进程驱动该引擎的 SwiftUI 原生 macOS 应用，提供 LoRA 训练损失曲线、量化前后对比、多轮对话与模型库管理。提供 cargo install 安装、OpenAI 兼容 HTTP 服务与交互式 CLI。基准数据以单机快照为主，部分跨引擎对比表已声明撤回。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 纯 Rust 实现 tokenization/前向/量化/LoRA 全链路，无 Python/ONNX/CUDA 依赖
-- Metal GPU 后端 + AVX2/NEON SIMD + WGPU 跨平台回退
-- OpenAI 兼容 /v1/chat/completions HTTP 服务与交互式 CLI
-- QuaRot 旋转式 4-bit 量化与 Q4+LoRA 推理、语法约束解码
+- 纯 Rust 实现完整计算图：权重加载、分词、前向、量化与 LoRA 训练，无 Python/ONNX/CUDA
+- Metal 手写着色器加速 Apple Silicon，SIMD 内核（AVX2/NEON）覆盖 CPU 路径
+- OpenAI 兼容 /v1/chat/completions HTTP 服务与交互式聊天 CLI
+- 10 个本地嵌入模型与 QuaRot 旋转式 4-bit 量化、Q4+LoRA 推理
 
 ## 适用场景
 
-- 在 Mac 上本地运行 Qwen 系列生成模型与嵌入模型
-- 以库形式在 Rust 项目中集成嵌入/推理能力
-- 通过 LoRA 微调与量化在 Apple Silicon 上管理自有模型
+- 在 Apple Silicon 上本地运行 Qwen 系列生成与嵌入模型
+- 通过 OpenAI 兼容 API 把本地模型接入现有应用
+- 对模型做 Q4 量化并用 LoRA 适配器进行推理
+- 在 macOS 原生应用中训练和对比 LoRA 适配器
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L20: **A Rust inference library.** Ten crates covering embeddings, generation, quantization,
-> L41: |HTTP API|OpenAI-compatible `/v1/chat/completions` via `lattice serve`.|
+> L24: **A Rust inference library.** A workspace of focused crates covering embeddings,
+> L28: OpenAI-compatible HTTP server.
+> L154: |`lattice-serve`|HTTP server and the `lattice` CLI: OpenAI-compatible routes, model workers, LoRA serving; install
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ohdearquant/lattice 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-10-28 46 → 2026-11-30 46（+0）
+2026-10-29 46 → 2026-12-01 46（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e25a3a23ef55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `d7fde9dacf66` · [字段定义](../../DATASET.md)*

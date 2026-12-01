@@ -42,6 +42,18 @@
 > L116: Trek drives each vendor's own CLI, so your subscriptions work as they do in the terminal. Trek never reads or stor
 > L152:  API and local models get Trek's own tools (read, edit, write, run) behind the same approval gates.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dokyit/Trek 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-11-30 19 → 2026-12-01 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7c5d12a96207` · [字段定义](../../DATASET.md)*

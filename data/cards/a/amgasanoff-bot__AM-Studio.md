@@ -40,6 +40,18 @@
 > L5: **AM-Studio** is a lightweight native Linux desktop GUI (Debian / Ubuntu / Kubuntu) for local image generation and p
 > L7: The `.deb` package bundles a pre-compiled `stable-diffusion.cpp` Vulkan binary (`sd-cli`) with full support for AMD 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amgasanoff-bot/AM-Studio 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b9807d353a5a` · [字段定义](../../DATASET.md)*

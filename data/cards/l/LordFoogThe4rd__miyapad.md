@@ -44,13 +44,13 @@ mikupad 的分支重构版：基于浏览器的语言模型交互界面，面向
 
 ```mermaid
 xychart-beta
-    title "LordFoogThe4rd/miyapad 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "LordFoogThe4rd/miyapad 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-10-28 14 → 2026-11-30 15（+1）
+2026-10-29 14 → 2026-12-01 15（+1）
 
 
 ---

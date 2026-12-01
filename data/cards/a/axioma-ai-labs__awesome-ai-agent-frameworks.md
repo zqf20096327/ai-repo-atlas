@@ -41,6 +41,18 @@
 > L10: This repository lists AI agent frameworks we've battle-tested or reviewed while building production systems for 40+
 > L204: This part of the list is community-driven. These frameworks aren't ranked or reviewed in depth here, but they come
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "axioma-ai-labs/awesome-ai-agent-frameworks 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-11-30 37 → 2026-12-01 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `553a1682953d` · [字段定义](../../DATASET.md)*

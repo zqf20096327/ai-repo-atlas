@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jie-jw-wu/Survey-CodeLLM4LowResource-DSL 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-28 20 → 2026-11-30 20（+0）
+2026-10-29 20 → 2026-12-01 20（+0）
 
 
 ---

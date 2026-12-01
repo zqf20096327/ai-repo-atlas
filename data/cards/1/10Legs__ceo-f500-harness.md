@@ -41,6 +41,18 @@
 > L9: It implements a **corporate governance layer** on top of Claude. Agents don't just answer questions — they operate w
 > L26: 1. **Agents** (`.claude/agents/`) — 17 executive personas with subagent frontmatter, each with explicit authority l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "10Legs/ceo-f500-harness 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `522f872ae3b4` · [字段定义](../../DATASET.md)*

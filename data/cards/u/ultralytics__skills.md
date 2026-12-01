@@ -1,10 +1,10 @@
 # ultralytics/skills
 
-⭐ 42 · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://www.ultralytics.com) · 组织维护 · 中文 README
+⭐ 42 · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ultralytics/skills) · [官网](https://www.ultralytics.com) · 组织维护
 
-**教 AI 编程代理使用 Ultralytics YOLO 的技能文件集**
+**教 AI 编码代理使用 Ultralytics YOLO 全流程的技能集**
 
-Ultralytics 官方维护的 Agent Skills 仓库：以 8 个 SKILL.md（yolo、models、datasets、training、tuning、inference、export、platform-cli）覆盖计算机视觉全生命周期——数据标注、训练调参、推理跟踪、导出部署，面向 Claude Code、Codex、Cursor 等支持 Agent Skills 格式的编码代理。技能内容基于 ultralytics v8.4.174 与平台文档，运行时以已安装版本为准；插件本身只含指令，加载时不执行任何代码。提供 Claude/Codex 插件市场与 npx 安装方式。
+为 Ultralytics Platform、ultralytics Python 包和 yolo CLI 编写的 Agent Skills 集合：以 8 个 SKILL.md 形式向 Claude Code、Codex、Cursor 等读取 Agent Skills 格式的编码代理传授计算机视觉全生命周期知识，覆盖数据/标注、训练、调参、推理/跟踪、导出/部署，并含权重名、参数表等版本易变目录的伴随文件。插件仅含指令文本，加载时不执行任何代码；事实基于 ultralytics v8.4.218 与现行 Platform 文档，运行时以已装版本输出为准。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ Ultralytics 官方维护的 Agent Skills 仓库：以 8 个 SKILL.md（yolo、mo
 
 ## 能力要点
 
-- 8 个按生命周期划分的技能（模型/数据集/训练/调优/推理/导出/平台 CLI）
-- 内容基于 ultralytics v8.4.174，运行时以 yolo checks/cfg 实际版本为准
-- 支持 Claude Code 插件市场、Codex 插件、npx skills 三种安装途径
-- 插件仅含指令文本，加载时不执行代码
+- 8 个按生命周期阶段划分的技能：模型选择、数据集、训练、调参、推理、导出、Platform CLI
+- 覆盖 YOLO26/11/v8、YOLO-World、YOLOE、SAM、RT-DETR 等模型系列与 ONNX/TensorRT/CoreML/OpenVINO 等导出格式
+- 支持 Claude Code、Codex 插件市场安装，其他代理可复制 skills 目录使用
+- 插件仅含指令，加载时不运行任何代码
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Cursor 等代理正确调用 yolo CLI 与 Python API
-- 训练和导出 YOLO 模型时代理给出准确的参数与权重名
-- 用 ul cloud 脚本化操作 Ultralytics Platform 资源
+- 在 Claude Code/Codex 里用自然语言驱动 YOLO 训练与导出流程
+- 查询准确的模型权重名称与 CLI/Python 语法
+- 通过 Platform CLI 脚本化管理数据集、云端训练与部署
 
 ## 场景标签
 
-`目标检测` `模型训练` · 领域:感知与多模态
+`目标检测` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L5: # 🧠 Ultralytics Agent Skills
 > L7: Agent skills for Ultralytics Platform, the `ultralytics` Python package, and the `yolo` CLI. They teach AI coding ag
 > L26: Each skill is a `SKILL.md` of procedures, decision tables, and gotchas, with Codex and ChatGPT presentation metadat
 
@@ -45,13 +46,13 @@ Ultralytics 官方维护的 Agent Skills 仓库：以 8 个 SKILL.md（yolo、mo
 ```mermaid
 xychart-beta
     title "ultralytics/skills 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-01"]
     y-axis "stars" 31 --> 43
     line [33, 32, 38, 40, 41, 42, 42]
 ```
 
-2026-10-28 33 → 2026-11-30 42（+9）
+2026-10-29 33 → 2026-12-01 42（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `2eb3c5c0eda0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `d52564352a8e` · [字段定义](../../DATASET.md)*

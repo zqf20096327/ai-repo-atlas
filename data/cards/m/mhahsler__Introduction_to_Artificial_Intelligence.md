@@ -44,12 +44,12 @@ SMU 计算机 CS 5/7320 人工智能课程配套仓库，由 Michael Hahsler 维
 ```mermaid
 xychart-beta
     title "mhahsler/Introduction_to_Artificial_Intelligence 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 104 --> 107
     line [105, 106, 106]
 ```
 
-2026-10-28 105 → 2026-11-30 106（+1）
+2026-10-29 105 → 2026-12-01 106（+1）
 
 
 ---

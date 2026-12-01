@@ -46,12 +46,12 @@ SAS 维护的 Python 库，实现差分隐私边际模型（PrivBayes+PGM、MST�
 ```mermaid
 xychart-beta
     title "sassoftware/dpmm 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-28 17 → 2026-11-30 17（+0）
+2026-10-29 17 → 2026-12-01 17（+0）
 
 
 ---

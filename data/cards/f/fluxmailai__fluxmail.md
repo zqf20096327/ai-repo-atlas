@@ -40,6 +40,18 @@ Fluxmail 以 MCP server、REST API 与 CLI 三种形态提供邮箱操作：连�
 > L5: Fluxmail is a self-hosted email MCP server with a versioned REST API and CLI, supporting Gmail, Google Workspace, Mi
 > L10: - 🤖 Give agents MCP tools to list, search, read, draft, reply, forward, send, schedule, and organize email.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fluxmailai/fluxmail 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `19efa20869f8` · [字段定义](../../DATASET.md)*

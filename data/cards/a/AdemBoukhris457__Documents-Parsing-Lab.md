@@ -44,12 +44,12 @@ Jupyter notebook 集合，用于实验和基准测试 OCR、文档解析、表�
 ```mermaid
 xychart-beta
     title "AdemBoukhris457/Documents-Parsing-Lab 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-10-28 82 → 2026-11-30 82（+0）
+2026-10-29 82 → 2026-12-01 82（+0）
 
 
 ---

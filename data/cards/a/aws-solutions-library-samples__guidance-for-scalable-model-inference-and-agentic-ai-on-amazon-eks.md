@@ -44,13 +44,13 @@ AWS Solutions Library 的部署指南（Guidance），在 Amazon EKS 上构建�
 
 ```mermaid
 xychart-beta
-    title "aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "aws-solutions-library-samples/guidance-for-scalable-model-inference-and-agentic-ai-on-amazon-eks 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 17 --> 21
-    line [19, 20, 18, 20, 20]
+    line [20, 18, 20, 20]
 ```
 
-2026-10-28 19 → 2026-11-30 20（+1）
+2026-10-29 20 → 2026-12-01 20（+0）
 
 
 ---

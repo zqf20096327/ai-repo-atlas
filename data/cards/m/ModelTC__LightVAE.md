@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · 推送 2026-11-25 · [GitHub](https://github.com/ModelTC/LightVAE) · [官网](https://arxiv.org/abs/2610.14726) · 组织维护
 
-**视频生成模型的加速 VAE 解码器/编码器：适配 Wan 与 MiniMax-H3**
+**视频 VAE 解码器压缩库：为 Wan/H3 提供快速解码**
 
-面向视频生成流水线的轻量视频自编码器：为 Wan2.1/Wan2.2 提供时间低秩压缩的 Pro 版与额外剪枝的 Lite 版解码器，为 MiniMax-H3 提供独立剪枝的编码器与解码器，压缩组件可与原版组件配对且保持原有 latent 接口。提供 Python 库（infer.py 重建、benchmark.py 解码器基准）与 H3 专用 ComfyUI 节点，权重托管于 HuggingFace。测试环境为 Python 3.11 / PyTorch 2.11 / CUDA 12.8。
+对预训练视频自编码器做加速压缩的模型仓库：提供 Wan2.1/Wan2.2 的低秩压缩解码器（Pro/Lite 两档）与 MiniMax-H3 的独立剪枝编解码器，保持与原始潜变量接口兼容。仓库提供重建示例、解码器基准测试脚本（infer.py/benchmark.py）、HuggingFace 预训练权重下载和 ComfyUI 的 H3 专用节点（无需安装本 Python 包）。附训练指南与独立训练包；支持流式推理优化路径与可选 Triton 融合内核。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- Wan2.1/2.2 的 Pro（时间低秩压缩）与 Lite（块剪枝）解码器
-- MiniMax-H3 独立剪枝的编码器与解码器，无需原始 VAE 权重
-- 压缩组件与原版组件兼容配对，保留原 latent 接口
-- 提供 H3 ComfyUI 节点、重建与解码器基准脚本
+- Pro（时间维低秩压缩）与 Lite（块剪枝）两档压缩解码器
+- 压缩组件与原始组件可互换配对，Wan 保留原编码器
+- ComfyUI 的 Load H3 LightVAE 节点复用原生 VAE，免装包
+- 提供 PSNR 与吞吐基准脚本及 ConvRot-INT8 量化解码器
 
 ## 适用场景
 
-- 为 Wan/MiniMax-H3 视频生成流水线替换更快的 VAE 解码器
-- 在 ComfyUI 中通过 Load H3 LightVAE 节点使用 Lite 组件
-- 对比原版与压缩 VAE 的解码吞吐与重建质量（PSNR）
+- 加速 Wan2.1/Wan2.2 视频生成的 VAE 解码环节
+- 在 ComfyUI 中用 Lite 组件替换 H3 的编码/解码器
+- 对比原始与压缩解码器的吞吐和重建质量
+- 训练自定义的压缩视频自编码器
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `模型量化` `模型训练` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **Towards Compact and Efficient Video Autoencoders**
 > L11: **LightVAE** accelerates pretrained video autoencoders while preserving their original latent interfaces.
-> L14: - **Lite** — additional block pruning for Wan; independently pruned encoder and decoder for MiniMax-H3.
+> L17: This repository provides reconstruction examples, decoder benchmarks and H3 ComfyUI workflows. For video generation
+> L54: The **Load H3 LightVAE** node reuses ComfyUI’s native H3 VAE. No LightVAE package installation, TLR or custom Trito
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ModelTC/LightVAE 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-01"]
     y-axis "stars" 34 --> 47
     line [36, 37, 35, 41, 42, 43, 44, 45, 46, 46]
 ```
 
-2026-10-28 36 → 2026-11-30 46（+10）
+2026-10-29 36 → 2026-12-01 46（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a30165344e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1186bad48c3f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/holgerleichsenring/agent-smith) · [官网](https://agent-smith.org) · 个人维护
 
-**自托管 agentic 软件工厂：工单进，规格、验证、PR 出**
+**自托管 agentic 工厂：工单进、规格书出、验证后生成 PR**
 
-开源的 agentic 软件工厂，由 Holger Leichsenring 主导。用户将工单投递到 Azure Boards/Jira/GitHub/GitLab，系统推导规格，把每个仓库克隆进带各自工具链的沙箱（dotnet/sdk:8.0、node:20、python:3.12），按规格顺序构建、运行各仓库声明的验证，为每个仓库开一个交叉关联的 PR 并回写工单。验收由独立 reader 逐条裁定并引用分支证据；推理过程、决策与成本落盘到 .agentsmith/ 目录。以 CLI 单二进制、Docker Compose、Kubernetes 方式自托管。
+自托管的开源 agentic 软件工厂：用户向 Azure DevOps/Jira/GitHub/GitLab 投入工单，系统读取工单生成规格书，在按语言定制的沙箱（dotnet/node/python 镜像）中按规格施工，每个仓库开一个互相关联的 PR，并回写工单。关键机制：独立 reader 逐条核验完成标准并引用分支证据作为交付判定，未达标以 draft PR 提交并列明缺口；推理过程落盘为 specs/decisions/运行账目（token 与美元成本）。以单二进制 CLI、Docker Compose 或 Kubernetes 部署，提供仪表盘与 Slack/Teams 对话入口，附带 pr-review、security-scan 等多条管线。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 工单→规格→沙箱构建→逐条验证→PR→回写工单的完整闭环
-- 独立 reader 逐条裁定验收标准并引用分支证据
-- 每次运行记录规格、决策（含被否备选）与 token/美元成本
-- 提供 code、pr-review、security-scan、legal-analysis 等多条流水线
+- 工单→规格→沙箱构建→逐条核验→PR 的完整闭环
+- 独立 reader 逐条核验 done-list 并引用分支证据作为唯一交付判定
+- 每次运行的 LLM 调用、决策与成本在仪表盘逐步可查
+- 提供 pr-review、security-scan、api-security-scan、legal-analysis 等多条管线
 
 ## 适用场景
 
-- 把缺陷或需求工单自动变成经验证的拉取请求
-- 在 Azure DevOps/Jira/GitHub/GitLab 环境内闭环处理工单
-- 审查 PR、执行安全扫描与合同分析的流水线
-- 事后追溯某次变更的决策依据与成本
+- 从工单跟踪器直接产出经核验的 pull request
+- 对接 Azure DevOps Boards 与 Azure Repos 全流程无需 GitHub 镜像
+- 在基础设施内自托管 AI 编码流水线并保留决策记录
+- 对已有 PR 做带证据的复核与安全扫描
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L14: Agent Smith is an open source agentic software factory, a project led by its creator, Holger Leichsenring. You drop
-> L22: You drop a ticket into your tracker. Agent Smith reads it and derives a specification: the specs the work needs and
-> L50: |Trackers|AI providers|Hosting|
+> L19: codeably is an open source agentic software factory, a project led by its creator, Holger Leichsenring. You drop a 
+> L27: You drop a ticket into your tracker. codeably reads it and derives a specification: the specs the work needs and, p
+> L35: Green tests aren't the verdict. After a spec's verification passes, a separate reader goes through its done-list on
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "holgerleichsenring/agent-smith 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-30"]
+    title "holgerleichsenring/agent-smith 星数(近 11 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-22", "2026-12-01"]
     y-axis "stars" 30 --> 48
-    line [31, 39, 40, 41, 31, 41, 42, 44, 45, 46, 47, 47]
+    line [39, 40, 41, 31, 41, 42, 44, 45, 46, 47, 47]
 ```
 
-2026-10-28 31 → 2026-11-30 47（+16）
+2026-10-29 39 → 2026-12-01 47（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `a42d8a1c3e42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ba27e1452aef` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/tamanitomo/tamanitomo) · 个人维护
 
-**自托管 AI 陪伴应用：常驻本地、有记忆与日常作息**
+**自托管 AI 陪伴应用：本地运行、持久记忆、自主日程**
 
-基于 Hermes Agent 构建的自托管 AI 伴侣应用：用户自带模型，可连接本地端点（Ollama、LM Studio、vLLM）或云端 API（OpenRouter、Grok、DeepSeek、OpenAI）并支持自动故障切换。功能包括仅追加的记忆账本（事实需引用来源）、昼夜作息例程、夜间日记、通过 ComfyUI 或云端图像模型生成照片、Telegram 通道与语音对话、多伴侣档案。消息频率与静默时段由代码层 Outbox 守卫强制执行，数据保存于本机并自动 Git 备份。可在 Linux、Windows、macOS、Android Termux 上运行。许可证为 PolyForm Noncommercial 1.0.0，限非商业使用。
+自托管的 AI 陪伴应用（前身为 companion-kit），运行于用户自己的硬件（Linux、Android Termux、Windows、macOS），数据存储在本地 vault。基于 Hermes Agent 构建，支持持续记忆（append-only 事实账本引用原文）、晨晚例行程序、夜间自动写日记、关系阶段计量、多角色并行、通过 ComfyUI 或云图像模型生成图片，以及 Telegram/网页多渠道接力对话。消息发送由代码强制的静默时段与频率配额门控，vault 文件每 15 分钟自动 Git 提交。许可证为 PolyForm Noncommercial 1.0.0，仅限非商业用途。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 本地记忆账本，事实需引用原文出处
-- 代码层强制执行消息频率与静默时段限制
-- 自带模型：本地端点或云 API，支持故障切换链
-- 单安装可运行多个独立伴侣档案
+- 代码强制消息边界：静默时段与每日频率配额由独立守护进程检查
+- 证据型记忆：关于用户的事实需引用原文，append-only 账本
+- 接入本地 Ollama/LM Studio/vLLM 端点可 100% 离线运行，支持自动故障转移链
+- Android Termux 一键脚本可将闲置手机变为 <3W 的 24/7 服务器
 
 ## 适用场景
 
-- 在自己的电脑或旧手机上 24/7 运行一个私有 AI 伴侣
-- 通过 Telegram 或网页与伴侣聊天、收发语音与照片
-- 不打上传数据到厂商云的前提下保留长期记忆
+- 在自己电脑或家用服务器上运行一个有持久记忆的 AI 陪伴
+- 把旧手机改造成低功耗常驻陪伴服务器
+- 通过 Telegram 和网页端接力同一段对话
+- 用 ComfyUI 生成分享图片并经隐私审查门控
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `图像生成` · 领域:对话与助手
+`AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  Soul of a Friend — A sovereign, self-hosted AI companion that has a life when you close the window.
 > L22: Your companion lives in a folder on your own computer, phone, or home server. It is backed by whatever model you ch
-> L132: - **Bring your own weights**: Connect to local Ollama, LM Studio, or vLLM endpoints for a 100% offline companion, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tamanitomo/tamanitomo 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-30"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    title "tamanitomo/tamanitomo 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-10-28 42 → 2026-11-30 44（+2）
+2026-10-29 43 → 2026-12-01 44（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6154c6498519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e7f1ad75137b` · [字段定义](../../DATASET.md)*

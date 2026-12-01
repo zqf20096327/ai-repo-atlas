@@ -41,6 +41,18 @@
 > L14: **idaria is a self-hostable, multiplayer agentic OS that makes AI dependable
 > L36: - 🔌 **30 plugins in the hub**: Connect Microsoft 365, Google Workspace, Odoo, Confluence, GitHub, Dynamics CRM and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byte5ai/idaria 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-11-30 32 → 2026-12-01 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `06d385a14adf` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L5: Anti-Slop UI is a portable Agent Skill written as Markdown, with two small Python helpers. It gives an agent a worki
 > L109: The repository ships a standard `SKILL.md` with YAML frontmatter and no agent-specific hooks. Claude Code is the o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Surajmaurya1/anti-slop-ui 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fee46e38b8cf` · [字段定义](../../DATASET.md)*

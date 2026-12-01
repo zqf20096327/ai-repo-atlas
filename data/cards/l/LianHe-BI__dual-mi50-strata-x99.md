@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LianHe-BI/dual-mi50-strata-x99 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "LianHe-BI/dual-mi50-strata-x99 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-11-29 5 → 2026-11-30 6（+1）
+2026-11-29 5 → 2026-12-01 6（+1）
 
 
 ---

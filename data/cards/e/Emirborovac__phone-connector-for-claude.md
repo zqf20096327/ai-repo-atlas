@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Emirborovac/phone-connector-for-claude 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    title "Emirborovac/phone-connector-for-claude 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 88 --> 95
-    line [94, 92, 89]
+    line [94, 92, 89, 89]
 ```
 
-2026-11-28 94 → 2026-11-30 89（-5）
+2026-11-28 94 → 2026-12-01 89（-5）
 
 
 ---

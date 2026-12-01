@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
 
-**火山引擎 skill 市场：让 AI coding agent 管理云资源**
+**给 AI coding agent 安装火山引擎云资源管理 skill 的市场**
 
-火山引擎团队维护的 skill/plugin 市场，面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等 AI coding agent。默认仅安装核心插件（CLI 管理、排障、文档检索、技能发现、反馈等 6 个 skill），其余按产品域（存储、数据库、安全、身份、服务支持等）拆分为可选 skill，由 volcengine-find-skills 统一发现并按需安装。Agent 通过 ve CLI（要求 ve >= 1.1.9）转发产品命令并注入调用方标识。MIT 许可。
+火山引擎团队维护的 skill marketplace，面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等 AI coding agent。默认只安装核心插件（账单、ve CLI、排障、文档检索、skill 发现、反馈），其他 skill 按火山引擎产品域（方舟、存储、数据库、容器等）拆分为可选插件，由 volcengine-find-skills 按 catalog 按需精确安装。内置远程 MCP 服务提供 API 检索调用与沙箱脚本，支持 tiny/read/confirm/full 四档调用策略，调用需注入调用方标识环境变量。安装脚本支持 GitHub 与 CDN 双下载源，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 按产品域拆分的 22 个 skill，默认只装核心插件
-- volcengine-find-skills 统一发现 catalog 并按需精确安装单个 skill
-- 通过 ve CLI 转发 tosutil/arkcli 等产品命令，注入 Agent 调用方标识
-- 支持 Codex/Claude Code/Gemini CLI/OpenCode/Cursor 五种宿主安装路径
+- 核心插件默认安装，产品域 skill 由 finder 按 catalog 按需安装并校验
+- 内置远程 MCP 服务，提供 API 调用、沙箱脚本与文档检索工具，带四档调用策略
+- 安装脚本自动探测 GitHub，不通时走 CDN 并校验 SHA-256
+- 支持 9 类宿主（Claude Code/Codex/Gemini CLI/Cursor/豆包工作模式等）
 
 ## 适用场景
 
-- 在 AI coding agent 对话中直接管理火山引擎云资源
-- 让 Agent 检索火山引擎官方文档全文
-- 分析云费用归因、诊断资源错误与配额问题
-- 用 Terraform 或部署 skill 将代码仓库部署到火山引擎
+- 让 AI coding agent 直接管理火山引擎的账单、存储、日志和数据库资源
+- 在 Agent 对话中检索火山引擎官方文档与 API 规格并调用接口
+- 把本地目录或 Git 仓库部署到火山引擎并排障
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:云计算/Agent 工具链
 
 ## 证据(README 行号)
 
 > L9: 火山引擎团队维护的 skill marketplace，面向 Claude Code / Codex / OpenCode / Cursor / Gemini CLI
 > L10: 等 AI coding agent。仓库默认只安装核心插件；其他技能按火山引擎产品域拆分为可选插件，由
-> L76: 4. finder 对所有宿主都通过 skills CLI 直接安装选中的 skill，不安装整个 plugin。
+> L11: `volcengine-find-skills` 统一发现和安装。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "volcengine/volcengine-agent-toolkit 星数(近 15 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-01"]
     y-axis "stars" 22 --> 42
     line [24, 25, 23, 27, 28, 30, 31, 34, 36, 37, 38, 39, 40, 41, 41]
 ```
 
-2026-10-28 24 → 2026-11-30 41（+17）
+2026-10-29 24 → 2026-12-01 41（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `6e5db2334965` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `63ed09e8c21c` · [字段定义](../../DATASET.md)*

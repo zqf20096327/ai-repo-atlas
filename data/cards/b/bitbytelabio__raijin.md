@@ -41,6 +41,18 @@
 > L5: An MCP server that runs inside Burp Suite, merged with the **Turbo** scripting engine
 > L88: Agents connect to `raijin mcp`, the CLI's stdio MCP server. The extension serves no MCP endpoint of its own: the CL
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bitbytelabio/raijin 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `384d146a2d71` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/p10node/docflare-ai) · 个人维护
 
-**文档站一键嵌入的开源 AI 问答与站内搜索挂件**
+**文档站一行脚本嵌入的 RAG 问答挂件，Cloudflare 全家桶免费运行**
 
-面向文档站所有者的自托管 RAG 聊天挂件：在页面加一个 <script> 标签即获得带来源引用的流式问答。100% 运行在 Cloudflare 免费层上（Workers + Workers AI + Vectorize + D1），无需 OpenAI key 或外部向量库。机制上：sitemap 爬取与 boilerplate 剥离、按标题的 350 token 分块、两阶段检索（向量召回 20 条后经 bge-reranker-base 重排）、Llama 3.1-8b 生成 SSE 流式回答并记录于 D1。内置 /admin 管理页，支持多站点/多租户，需自行部署到 Cloudflare。
+部署到 Cloudflare Workers 的开源 RAG 问答组件：爬取 sitemap、按标题分块、bge-m3 生成嵌入存入 Vectorize，检索经 bge-reranker-base 两阶段重排后由 llama-3.1-8b 生成带来源的流式回答。一个部署支持多站点/多租户，聊天记录存 D1，内置 /admin 管理页注册站点、查看索引进度与用户提问。依赖 Cloudflare 免费额度（如 10k neurons/day），通过 bun 与 wrangler 部署。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 一个 <script> 标签嵌入，Shadow DOM 挂件 < 10 KB 零依赖
-- 两阶段检索：向量召回 + bge-reranker-base 交叉编码器重排
-- 100% Cloudflare 原生（Workers AI/Vectorize/D1），面向免费层设计
-- 内置 /admin 管理 UI 与多站点/多租户隔离
+- 单 <script> 标签嵌入，Shadow DOM 隔离，<10 KB 无依赖
+- bge-m3 嵌入 + bge-reranker-base 重排的两阶段检索，覆盖 100+ 语言
+- 多站点隔离：每站点独立 Vectorize namespace 并锁定域名
+- 免费额度友好：分批可恢复索引、无相关内容时跳过 LLM
 
 ## 适用场景
 
-- 给我的开源项目文档站加一个带来源的 AI 问答挂件
-- 不用付费 SaaS，在 Cloudflare 免费层自托管 docs 问答
-- 通过 D1 中的提问记录发现文档覆盖缺口
+- 给自己的文档站加一个可回答内容问题的 AI 搜索框
+- 用免费额度替代按月收费的托管问答挂件
+- 通过聊天记录查看用户在文档里搜什么、缺什么
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
+`RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Drop one `<script>` tag on your docs site and get a streaming RAG chatbot that answers from *your* content, with sou
-> L28: |Embeddings + LLM|**Workers AI** (`bge-small-en-v1.5`, `bge-reranker-base`, `llama-3.1-8b-instruct-fp8`)|10k neuron
+> L28: |Embeddings + LLM|**Workers AI** (`bge-m3`, `bge-reranker-base`, `llama-3.1-8b-instruct-fp8`)|10k neurons/day|
+> L62: **Chat**: the widget sends the question; the Worker embeds it, pulls the 20 closest chunks from the site's namespac
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "p10node/docflare-ai 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-30"]
+    title "p10node/docflare-ai 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-01"]
     y-axis "stars" 41 --> 45
-    line [42, 43, 44, 42, 44, 43, 43]
+    line [43, 44, 42, 44, 43, 43]
 ```
 
-2026-10-28 42 → 2026-11-30 43（+1）
+2026-10-29 43 → 2026-12-01 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f72e1db45ab3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1a3f7d7eba8f` · [字段定义](../../DATASET.md)*

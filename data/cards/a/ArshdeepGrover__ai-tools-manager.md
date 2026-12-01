@@ -2,9 +2,9 @@
 
 ⭐ 42 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ArshdeepGrover/ai-tools-manager) · [官网](https://ai-tool-collection.vercel.app/) · 个人维护
 
-**社区维护的免费 AI 工具导航目录网站（100+ 工具，10 类）**
+**社区维护的免费 AI 工具目录网站，按分类收录检索**
 
-一个开源的静态网站项目，收录 100+ 个免费或免费试用的 AI 工具链接，按写作、设计图像、编程、音视频、本地模型等 10 个类别组织，提供搜索过滤与响应式页面，支持 PWA。数据存放在 data/links.json，通过 Pull Request 社区共建；附带 npm 校验脚本检查重复条目、链接可访问性与数据结构。本地开发需克隆仓库，可选 npm install，直接用浏览器打开 index.html 即可运行。
+一个由社区维护的开源 AI 工具目录静态网站（HTML/CSS/JS），收录 200+ 免费/免费增值类 AI 工具，按写作、设计、编程、本地模型等 10 个分类组织，提供站内搜索、筛选与 Google Analytics 统计，支持 PWA。贡献者通过编辑 data/links.json 添加条目，仓库内置 npm 校验脚本做链接可达性、重复检测与 JSON 结构验证。项目定位是帮助开发者、设计师与创作者发现 AI 工具，鼓励全球开发者以 Hacktoberfest 方式贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 100+ 免费 AI 工具，按 10 个类别组织
-- 内置搜索与过滤功能，支持 PWA
-- 自动化校验脚本：重复检测、链接可访问性、JSON 结构验证
-- 通过 PR 与 contributors.json 记录社区贡献者
+- 收录 200+ AI 工具，按 10 个分类组织，含 AI Local Models 分类
+- 实时搜索与筛选，PWA 支持
+- 自动校验：链接可达性检查、重复检测、JSON 结构验证
+- data/links.json + contributors.json 驱动，贡献流程文档化
 
 ## 适用场景
 
-- 按类别浏览和发现免费的 AI 写作、设计、编程等工具
-- 开发者向目录提交自己制作的 AI 工具
-- 了解当前社区收录的 AI 工具覆盖范围
+- 想按分类浏览和检索免费 AI 工具
+- 想通过 PR 向目录贡献新的 AI 工具条目
+- 需要一个开源 AI 工具导航站点做参考实现
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L21: A curated collection of powerful AI tools, maintained by the community. This project welcomes contributions from de
-> L44: - **100+** Free AI Tools
+> L194: - **AI Writing & Content** ✍️: Writing, editing, content creation tools
+> L203: - **AI Local Models** 🖥️: Tools for running AI models locally
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ArshdeepGrover/ai-tools-manager 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
     y-axis "stars" 41 --> 44
     line [43, 42, 42]
 ```
 
-2026-10-28 43 → 2026-11-30 42（-1）
+2026-10-29 43 → 2026-12-01 42（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e7f7bb9cd54d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `05d6dc368fbf` · [字段定义](../../DATASET.md)*

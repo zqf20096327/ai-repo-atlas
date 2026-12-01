@@ -46,12 +46,12 @@ Whaat 是一个本地优先的 AI Identity Runtime：为基于 CLI 的 AI agent 
 ```mermaid
 xychart-beta
     title "chekiboy/ownpast 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-30"]
+    x-axis ["2026-11-28", "2026-12-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-28 4 → 2026-11-30 4（+0）
+2026-11-28 4 → 2026-12-01 4（+0）
 
 
 ---

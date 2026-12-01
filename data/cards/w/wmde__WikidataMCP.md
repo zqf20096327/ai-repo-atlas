@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wmde/WikidataMCP 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-30"]
-    y-axis "stars" 34 --> 37
-    line [36, 35, 35]
+    title "wmde/WikidataMCP 星数(近 2 点)"
+    x-axis ["2026-10-29", "2026-12-01"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-10-28 36 → 2026-11-30 35（-1）
+2026-10-29 35 → 2026-12-01 35（+0）
 
 
 ---

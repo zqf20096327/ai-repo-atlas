@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aruvaro-Chulvi/OFFLINED 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-30"]
+    title "Aruvaro-Chulvi/OFFLINED 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-01"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-11-23 54 → 2026-11-30 55（+1）
+2026-11-23 54 → 2026-12-01 55（+1）
 
 
 ---

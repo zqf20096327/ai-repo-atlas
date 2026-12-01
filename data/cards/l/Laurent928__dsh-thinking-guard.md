@@ -41,6 +41,18 @@
 > L124: 分两层。**第一层是主路，只要开着「整理」就始终生效**：
 > L341: npm run analyze                    # 扫 $DSH_HOME/sessions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Laurent928/dsh-thinking-guard 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `0a7ded2251e1` · [字段定义](../../DATASET.md)*

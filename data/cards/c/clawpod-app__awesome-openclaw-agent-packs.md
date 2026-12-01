@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "clawpod-app/awesome-openclaw-agent-packs 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "clawpod-app/awesome-openclaw-agent-packs 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 46 --> 49
-    line [48, 47]
+    line [48, 47, 47]
 ```
 
-2026-10-28 48 → 2026-11-30 47（-1）
+2026-10-29 48 → 2026-12-01 47（-1）
 
 
 ---

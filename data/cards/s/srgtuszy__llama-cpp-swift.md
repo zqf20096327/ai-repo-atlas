@@ -40,6 +40,18 @@
 > L3: Swift bindings for llama.cpp thanks to which you'll be able to run compatible LLM models directly on your device.
 > L9: - Supports streaming via structured concurrency
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srgtuszy/llama-cpp-swift 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
+```
+
+2026-11-30 70 → 2026-12-01 70（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `cf0a1dfbce5a` · [字段定义](../../DATASET.md)*

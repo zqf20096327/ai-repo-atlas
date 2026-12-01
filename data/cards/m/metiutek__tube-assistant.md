@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/metiutek/tube-assistant) · [官网](https://metiu.xyz/projects/tube-assistant/) · 个人维护
 
-**全自动运营 YouTube 频道的 AI agent，Telegram 操控**
+**全自动 YouTube 内容 agent：写稿、配音、剪辑、上传无人值守**
 
-面向内容创作者的开源自动化 agent：每日按设定时间读取频道分析数据、用 LLM 生成脚本、Edge TTS 合成配音、从 Pexels 下载素材（或经 Replicate/fal.ai/Luma 生成片段）、FFmpeg 剪辑、AI 生成缩略图并上传 YouTube，全程通过 Telegram 命令或自然语言控制。支持 15 个 LLM 提供商（OpenRouter/Ollama 等默认免费），提供 pip/uv 安装与 CLI/TUI，需 Python 3.11+、FFmpeg、Google/Telegram/Pexels API key。
+面向 YouTube 创作者的自动化 agent：每日定时读取频道分析数据，用 LLM 生成脚本，经 Edge TTS 合成旁白，从 Pexels 下载素材或可选 AI 生成片段，以 FFmpeg 剪辑并叠加 AI 缩略图，最终上传并排期发布。通过 Telegram 机器人控制（状态、强制执行、话题队列、发布时间等命令），支持流水线断点恢复。提供 TUI 与 CLI，支持 15 个 LLM 服务商切换；AI 视频生成与 vedit 编辑器为可选付费功能。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 从选题到发布全流程自动化，含分析数据驱动的选题
-- 支持 15 个 AI 提供商，含本地 Ollama 与免费档 OpenRouter/Groq/Gemini
-- Telegram 实时控制：命令队列、立即发布、查看统计
-- 管线断点恢复，视频生成可选混合模式并设支出上限
+- 全流程流水线：选题→脚本→TTS→素材→剪辑→缩略图→上传
+- 支持 15 个 LLM 服务商，含 OpenRouter 免费层与本地 Ollama
+- Telegram 命令与自然语言控制，流水线检查点断点恢复
+- 可选 AI 视频生成（Replicate/fal.ai/Luma）带单视频支出上限
 
 ## 适用场景
 
-- 让 AI 每天自动产出并发布无真人出镜视频
-- 通过 Telegram 远程控制频道内容排期与选题
-- 零成本起步运营 YouTube 频道（免费 API 组合）
+- 无人值守自动化运营无出镜 YouTube 频道
+- 通过 Telegram 消息远程控制视频排期与选题
+- 在免费 API 层级上零成本运行内容流水线
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`语音合成` `视频生成` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: **TubeAssistant** is an open-source AI agent that automates your entire YouTube workflow. It generates scripts with
-> L69: Analytics → Strategy → AI Script → TTS Voice → Stock Clips → Montage → AI Thumbnail → Upload
-> L76: 3. **Writes a full script** using an LLM (OpenRouter, Ollama Cloud, or local)
+> L40: - **Full pipeline automation** — from topic idea to published video, zero human input
+> L136: 15 providers supported. Set `AI_SERVICE` in `.env` to switch at any time.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "metiutek/tube-assistant 星数(近 9 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-01"]
     y-axis "stars" 32 --> 43
     line [34, 35, 33, 37, 39, 40, 41, 42, 42]
 ```
 
-2026-10-28 34 → 2026-11-30 42（+8）
+2026-10-29 34 → 2026-12-01 42（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `55521300f99f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `940ff27b3a41` · [字段定义](../../DATASET.md)*

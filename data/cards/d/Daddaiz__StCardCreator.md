@@ -46,13 +46,13 @@ Electron/HTML 双形态的角色卡制作工具：在单页填写 SillyTavern �
 
 ```mermaid
 xychart-beta
-    title "Daddaiz/StCardCreator 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-11-30"]
+    title "Daddaiz/StCardCreator 星数(近 5 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-19", "2026-11-30", "2026-12-01"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-11-02 4 → 2026-11-30 7（+3）
+2026-11-02 4 → 2026-12-01 7（+3）
 
 
 ---

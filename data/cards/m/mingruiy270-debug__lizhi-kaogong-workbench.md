@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingruiy270-debug/lizhi-kaogong-workbench 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-30"]
+    title "mingruiy270-debug/lizhi-kaogong-workbench 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-30", "2026-12-01"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13]
+    line [13, 12, 13, 13]
 ```
 
-2026-10-28 13 → 2026-11-30 13（+0）
+2026-10-29 13 → 2026-12-01 13（+0）
 
 
 ---

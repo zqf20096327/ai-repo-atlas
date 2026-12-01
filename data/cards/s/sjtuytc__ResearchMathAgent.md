@@ -46,12 +46,12 @@ COLM 2026 Workshop 论文 RMA 的官方代码发布：以 Initializer/Proposer/V
 ```mermaid
 xychart-beta
     title "sjtuytc/ResearchMathAgent 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-10-28 37 → 2026-11-30 38（+1）
+2026-10-29 37 → 2026-12-01 38（+1）
 
 
 ---

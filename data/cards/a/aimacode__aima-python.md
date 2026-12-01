@@ -41,6 +41,18 @@ Russell 与 Norvig《人工智能：一种现代方法》第 4 版配套的 Pyth
 > L3: Python code for the book *Artificial Intelligence: A Modern Approach.* You can use this in conjunction with a course
 > L22: - **`aima/`** — the importable Python package: one module per major topic (e.g. `aima/search.py`) with the implemen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-python 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 8892 --> 8894
+    line [8893, 8893]
+```
+
+2026-11-30 8,893 → 2026-12-01 8,893（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `008672e51dc5` · [字段定义](../../DATASET.md)*

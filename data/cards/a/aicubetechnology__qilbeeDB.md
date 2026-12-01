@@ -45,12 +45,12 @@ QilbeeDB 是用 Rust 编写的图数据库，为 AI agent 提供持久记忆、�
 ```mermaid
 xychart-beta
     title "aicubetechnology/qilbeeDB 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-27 22 → 2026-11-30 22（+0）
+2026-10-29 22 → 2026-12-01 22（+0）
 
 
 ---

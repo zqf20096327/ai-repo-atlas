@@ -41,6 +41,18 @@
 > L62: |🤖 **模型接入**|OpenAI Chat Completions 兼容端点：OpenCode Go / Go Plus、DeepSeek、Moonshot、GLM、通义、SiliconFlow、Ollama、LM Studi
 > L63: |🛠️ **编程智能体**|读 / 写 / 改文件、代码搜索、符号索引、命令执行、测试、Git 提交 / 回滚、补丁逐段审阅、项目长期记忆、内置技能包（9 个随 exe 分发）、MCP、子代理、并发任务。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MC5lan/WIN7Harness 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7c927f37d60c` · [字段定义](../../DATASET.md)*

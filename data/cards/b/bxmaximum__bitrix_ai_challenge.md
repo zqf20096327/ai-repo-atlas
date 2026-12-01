@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bxmaximum/bitrix_ai_challenge 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-30"]
+    title "bxmaximum/bitrix_ai_challenge 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-12-01"]
     y-axis "stars" 36 --> 39
-    line [37, 38, 37, 37]
+    line [38, 37, 37]
 ```
 
-2026-10-28 37 → 2026-11-30 37（+0）
+2026-10-29 38 → 2026-12-01 37（-1）
 
 
 ---

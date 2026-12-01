@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
 
-**面向 53 个 agent 平台的 AI 技能安装器：装前安全扫描+评测**
+**AI 技能的包管理器：扫描安全后再安装到多 agent 平台**
 
-AI 技能（SKILL.md）的包管理器与本地开发环境：通过 npx 运行，支持将技能安装到 Claude Code、Cursor、Copilot、Ollama 等 53 个 agent 平台。每次安装执行三级扫描（58 种模式+隐藏内容检查→黑名单→LLM 意图分析），不可跳过；Skill Studio 提供 localhost 工作台，支持 AI 辅助编写技能、A/B 评测（盲评 LLM 裁判）与跨模型基准测试；另有 WebMCP 工具审计与 GitHub Device Flow 认证。提供 macOS/Windows/Linux 桌面应用（Tauri 2）。
+vskill 以 npm 包形式提供 AI 技能（SKILL.md）的安装、评测与发布流程：每次安装强制执行三层扫描（58 种模式 + 隐藏内容检查 → blocklist → LLM 意图分析），并支持版本锁定与 outdated 检查。Skill Studio 是本地工作台，提供技能编写、A/B 评测（盲评 LLM 评委）、跨模型对比与一键发布。此外提供 macOS/Windows/Linux 桌面应用（Tauri 2 封装），以及针对站点 WebMCP 工具的无交互审计命令。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ AI 技能（SKILL.md）的包管理器与本地开发环境：通过 npx 运行�
 
 ## 能力要点
 
-- 每次安装执行三级安全扫描（模式匹配→黑名单→LLM 意图），不可跳过
-- Skill Studio 本地工作台：编写、A/B 盲评、跨模型基准（含 Ollama/LM Studio）
-- 一个技能覆盖 53 个 agent 平台（Claude Code、Cursor、Copilot、Codex 等）
-- WebMCP 站点工具审计（headless Chromium，9 条规则，SARIF/JSONL 输出）
+- 安装前强制三层安全扫描（58 模式 + blocklist + LLM 意图），无 --skip-scan 选项
+- Skill Studio 支持 A/B 评测与跨模型 sweep（含 Anthropic Batch API）
+- 一个技能可安装到 53 个 agent 平台（Claude Code、Cursor、Copilot 等）
+- vskill audit-webmcp 用 headless Chromium 枚举并评分页面注册的 WebMCP 工具
 
 ## 适用场景
 
-- 为我的 Claude Code/Cursor 等 agent 安全地安装社区技能
-- 编写技能并用 A/B 评测验证它是否真的提升模型表现
-- 审计网站暴露的 WebMCP 工具的安全风险
+- 安装第三方 AI 技能前先做安全扫描
+- 验证一个技能是否真正提升模型表现（A/B 盲评）
+- 把同一技能发布/安装到多个 agent 平台
+- 审计网站注册的 WebMCP 工具是否存在注入类风险
 
 ## 场景标签
 
@@ -38,21 +39,21 @@ AI 技能（SKILL.md）的包管理器与本地开发环境：通过 npx 运行�
 ## 证据(README 行号)
 
 > L3:  The package manager for AI skills.
-> L46: - **Trust** — every install runs a 3-tier scan (58 patterns + hidden-content checks → blocklist → LLM intent). No `
 > L48: - **Reach** — one skill, 53 agents (Claude Code, Cursor, Copilot, Codex, Windsurf, Zed, Gemini CLI, Ollama, …).
+> L63: - **Find skills** from the verified-skill.com registry with a `⌘⇧K` palette, install with consent + provenance.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anton-abyzov/vskill 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 46 --> 49
     line [48, 47, 47]
 ```
 
-2026-10-28 48 → 2026-11-30 47（-1）
+2026-10-29 48 → 2026-12-01 47（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f84d14e56869` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a55d1e1af829` · [字段定义](../../DATASET.md)*

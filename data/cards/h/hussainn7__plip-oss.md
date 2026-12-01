@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/hussainn7/plip-oss) · 个人维护
 
-**驻留 MacBook 刘海区的语音 AI 屏幕助手，指位与代操作**
+**给 Mac 用户的刘海屏 AI 桌面助理：看屏指点并代做操作**
 
-macOS 上的常驻语音助手：按住快捷键口述提问，读取屏幕截图与控件文本地图，以动效指出点击位置、执行整理桌面/查找文件/系统设置等操作，操作前确认并支持 undo。AI 后端由用户自带（Claude/ChatGPT/Cursor/Gemini 或 Google 免费 key），Plip 本身以只读沙箱方式运行模型、由自己执行动作。本地保存记忆与历史，Analytics 默认开启可用环境变量关闭。以签名 dmg 或源码脚本安装。
+住在 MacBook 刘海中的桌面助理：按住快捷键提问后截取屏幕、列出并指向每一步点击，能在任意应用内代为点击与输入。功能覆盖屏幕指引、文件整理规划、全系统听写、技能录制（做一遍即成为可调用技能）、刘海内定时器与音乐、通话笔记与 "Hey Plip" 唤醒。AI 部分复用用户已有的 Claude/ChatGPT/Cursor/Gemini 订阅或本地 Ollama/LM Studio；购买、发送、删除等动作先展示计划并等待确认。提供 macOS 安装包（13+，Apple Silicon）与源码安装脚本。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@ macOS 上的常驻语音助手：按住快捷键口述提问，读取屏幕截�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自带 AI 计划（Claude/ChatGPT/Cursor/Gemini）即可使用，含 Google 免费通道
-- 屏幕地图列出真实控件位置，模型指向存在的元素，纯文本后端也可指位
-- 动作由 Plip 自行执行（open/Spotlight/AppleScript/Shortcuts/Accessibility），带超时与 undo 历史
-- 本地记忆面板支持从 Contacts/浏览器自动填充/邮件导入
+- 屏幕指引：列出真实控件并逐点击指示，适用于任意应用
+- 动作安全机制：高风险操作先出计划等待确认，带撤销与本地日志
+- 接入已有 AI 订阅（Claude/ChatGPT/Cursor/Gemini）或本地模型
+- 技能录制：示范一次即可通过语音复用
 
 ## 适用场景
 
-- 口述提问让 AI 指出某功能在屏幕上点哪里
-- 让助手代为整理桌面、找文件、设置提醒等杂务
-- 用已付费的 AI 订阅在 Mac 上获得带屏幕感知的助手
+- 让助理代为完成桌面上的文件整理与应用操作
+- 边工作边语音听写输入到任意应用
+- 把重复流程录制成技能，之后一句话复用
+- 敏感内容用本地模型保持全程不出本机
 
 ## 场景标签
 
@@ -37,21 +38,22 @@ macOS 上的常驻语音助手：按住快捷键口述提问，读取屏幕截�
 
 ## 证据(README 行号)
 
-> L6:  Hold control + option and ask out loud. Plip looks at your screen,
-> L74: |**Screen Recording**|Takes screenshots when you let go of the keys, so your AI sees what you see. Plip's own windo
+> L6:  Hold control option and ask. Plip sees your screen, shows you where to click,
+> L110: **What Plip won't do on its own:** your AI can only answer in words. Plip runs it in an empty, throwaway folder wi
+> L135: - **Screen map.** Plip lists the real controls of the app in front, so your AI points at things that exist and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hussainn7/plip-oss 星数(近 9 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-01"]
     y-axis "stars" 36 --> 47
     line [39, 37, 39, 40, 42, 44, 45, 46, 46]
 ```
 
-2026-10-28 39 → 2026-11-30 46（+7）
+2026-10-29 39 → 2026-12-01 46（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `1d49ee95e561` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8e19ffd5f47c` · [字段定义](../../DATASET.md)*

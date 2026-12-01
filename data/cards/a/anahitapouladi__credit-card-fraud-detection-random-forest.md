@@ -40,6 +40,18 @@
 > L3: **A learning project about what happens when fraud is rare — and why accuracy alone is misleading.**
 > L7: > **Scope:** Educational portfolio analysis of historical, anonymized transactions. This is **not** a production fra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anahitapouladi/credit-card-fraud-detection-random-forest 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5c51f71dbf3d` · [字段定义](../../DATASET.md)*

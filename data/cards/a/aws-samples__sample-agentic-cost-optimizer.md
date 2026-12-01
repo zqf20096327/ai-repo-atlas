@@ -45,12 +45,12 @@ AWS 官方 samples 组织的示例项目：基于 Strands Agents 与 Amazon Bedr
 ```mermaid
 xychart-beta
     title "aws-samples/sample-agentic-cost-optimizer 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 15 --> 18
     line [17, 16, 17, 17]
 ```
 
-2026-10-28 17 → 2026-11-30 17（+0）
+2026-10-29 17 → 2026-12-01 17（+0）
 
 
 ---

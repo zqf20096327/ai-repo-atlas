@@ -41,6 +41,18 @@ TAP（Text Action Protocol）定义一种纯文本工具调用协议：模型回
 > L128: Both libraries also include an observation formatter, a tool catalog renderer, a ready-made briefing for the model
 > L134: |`SPEC.md`|The protocol: reply format, execution rules, observations, lenient parsing, error feedback, the tool ca
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "heurica-labs/tap 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `97625cffc897` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Avenkin 是面向个人的隐私型 AI 助手 iOS 应用，覆盖 iPhone、AirPo
 ```mermaid
 xychart-beta
     title "straff2002/OpenGlasses 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-30"]
+    x-axis ["2026-11-28", "2026-12-01"]
     y-axis "stars" 141 --> 143
     line [142, 142]
 ```
 
-2026-11-28 142 → 2026-11-30 142（+0）
+2026-11-28 142 → 2026-12-01 142（+0）
 
 
 ---

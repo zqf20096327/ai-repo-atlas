@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SashaMIT/24-7-ai-orchestrator 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "SashaMIT/24-7-ai-orchestrator 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 46 --> 73
-    line [48, 71]
+    line [48, 71, 71]
 ```
 
-2026-11-29 48 → 2026-11-30 71（+23）
+2026-11-29 48 → 2026-12-01 71（+23）
 
 
 ---

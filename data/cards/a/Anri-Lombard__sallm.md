@@ -2,57 +2,56 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Anri-Lombard/sallm) · 个人维护
 
-**面向南非11种官方语言的LLM训练与评测框架**
+**南非 11 种官方语言的 LLM 训练与评测框架**
 
-配套 LREC 2026 论文 MzansiText/MzansiLM 的开源仓库，提供预训练、全参数微调与下游评测流程。核心机制：在同一语料上以相同 token 流训练五种约125M decoder 架构（Transformer/Mamba-2/xLSTM/GDN/混合型），用 bits-per-byte 做分语言验证；基于 uv 管理环境，Hydra 管理配置，支持 SLURM 集群启动脚本；语料清洗、去重与 BPE tokenizer 训练脚本包含在仓库内，通过 tag 与冻结分支复现论文结果。
+为南非 11 种官方书面语言提供开放语料、预训练模型及训练/评测代码库，包含 LREC 2026 论文（MzansiText/MzansiLM）的复现代码。SALLM 框架在同一 65,536-token 词表语料上对五种约 125M 的 decoder 架构（Llama 风格 Transformer、Mamba-2、xLSTM、Gated DeltaNet、混合架构）做受控预训练、全参数微调与评测，支持 Hydra 配置组合、W&B 记录、SLURM 集群脚本与 lm-eval 任务包评测。预训练需 Linux + CUDA GPU，测试与小型评测可在 CPU 上运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 五种 decoder 架构在同一语料上的等预算预训练
-- 可组合配置的架构×数据集微调与命名 recipe
-- lm-eval task packs 与生成式评测流程
-- SLURM 启动脚本与论文复现 tag/分支
+- 五种 ~125M decoder 架构在同一语料上的受控对比训练
+- 覆盖南非 11 种官方语言的 3.8B token 开放语料
+- 提供预训练/微调/评测/SLURM 集群运行的完整流水线
+- 冻结快照与 lockfile 支持精确复现论文结果
 
 ## 适用场景
 
-- 为南非语言训练和复现预训练语言模型
-- 在相同条件下比较多种 decoder 架构表现
-- 对南非语言下游任务做分类与生成评测
+- 为南非语言预训练或微调 125M 级 decoder 模型
+- 在相同设置下对比 Transformer/Mamba/xLSTM/GDN 架构
+- 复现 LREC 2026 论文的语料、模型与评测结果
 
 ## 场景标签
 
-`模型训练` `微调` `模型评测` · 领域:评测与运维
+`模型评测` `微调` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: **An open corpus, pretrained language models, and training/evaluation framework for all eleven official South Africa
-> L9: This repository accompanies **"MzansiText and MzansiLM: An Open Corpus and Decoder-Only Language Model for South Afr
-> L33: Matched multi-architecture pretraining runs through `sallm.pretrain` with identical packed `uint16` token streams (
+> L9: This repository contains the code behind **MzansiText and MzansiLM: An Open Corpus and Decoder-Only Language Model f
+> L44: SALLM supports controlled pretraining, full fine-tuning, and evaluation across five decoder architectures sized to 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Anri-Lombard/sallm 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-11-30"]
+    x-axis ["2026-11-22", "2026-12-01"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-22 43 → 2026-11-30 43（+0）
+2026-11-22 43 → 2026-12-01 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `c5b23f93c71d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `65f07ef36872` · [字段定义](../../DATASET.md)*

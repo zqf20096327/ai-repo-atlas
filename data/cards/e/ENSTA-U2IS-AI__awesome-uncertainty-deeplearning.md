@@ -2,9 +2,9 @@
 
 ⭐ 829 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ENSTA-U2IS-AI/awesome-uncertainty-deeplearning) · 组织维护
 
-**深度学习不确定性估计的论文/代码/数据集策展清单**
+**深度学习不确定性估计的论文与代码资源清单**
 
-以 Awesome 清单形式收录深度学习模型预测不确定性估计相关的综述、论文、代码、书籍与博客，按 Surveys、Theory、Bayesian-Methods 等章节组织，条目标注发表会议/期刊/年份并附 arXiv 与 GitHub 链接，部分条目提供 PyTorch/TensorFlow 实现。面向研究该方向的研究者与工程师做文献检索入口，接受社区通过 pull request 与 GitHub discussion 补充条目。仓库本身不提供可运行的软件，无安装或运行说明。
+按 Surveys、Theory、Bayesian-Methods 等章节组织的文献聚合仓库，收录深度学习模型预测不确定性估计方向的综述、会议/期刊论文、arXiv 预印本及配套代码链接（PyTorch/TensorFlow 实现等），部分条目附 GitHub 仓库链接。面向该领域的研究者，用于文献检索与代码查找；仓库接受通过 pull request 或 GitHub discussion 提交补充条目，采用 MIT License。本体不包含可运行的产品代码，仅为资源目录。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 按综述、理论、贝叶斯方法等章节分类组织论文条目
-- 部分条目附 PyTorch/TensorFlow 代码仓库链接
-- 标注会议/期刊与年份，附 arXiv 链接
-- 接受社区 PR 与 discussion 补充条目
+- 按综述/理论/贝叶斯方法等章节分类组织论文条目
+- 部分论文附带 PyTorch/TensorFlow 官方代码链接
+- 接受 PR 与 GitHub discussion 投稿补充文献
+- MIT License
 
 ## 适用场景
 
-- 查找不确定性估计方向的综述与经典论文
-- 按方法类别检索配套开源实现
-- 调研贝叶斯深度学习研究脉络
+- 查找不确定性估计方向的综述与论文
+- 检索论文对应的开源实现代码
+- 跟进贝叶斯深度学习领域的会议成果
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ENSTA-U2IS-AI/awesome-uncertainty-deeplearning 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-01"]
     y-axis "stars" 826 --> 831
     line [829, 827, 829, 830, 829, 829]
 ```
 
-2026-10-28 829 → 2026-11-30 829（+0）
+2026-10-29 829 → 2026-12-01 829（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `8d8cd795fbe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6e515a5d118f` · [字段定义](../../DATASET.md)*

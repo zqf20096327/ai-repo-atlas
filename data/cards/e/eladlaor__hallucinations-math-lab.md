@@ -41,6 +41,18 @@
 > L9: Entropy** turns this concept into a continuous measurement, and this repo evaluates how well
 > L10: that number can catch hallucinations in open-weight models (compared to other types of detectors).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eladlaor/hallucinations-math-lab 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-11-30 21 → 2026-12-01 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6411f147508b` · [字段定义](../../DATASET.md)*

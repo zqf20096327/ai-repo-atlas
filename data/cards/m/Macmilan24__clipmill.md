@@ -41,6 +41,18 @@ ClipMill 是一个本地优先的桌面视频剪辑工具，将长录音转为�
 > L10: Qwen model proposes and reviews moments: through MLX on Apple silicon, and
 > L101: The desktop application uses Tauri and React, a Rust daemon owns project state
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Macmilan24/clipmill 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `edd760d62492` · [字段定义](../../DATASET.md)*

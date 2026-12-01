@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "analyticalrohit/ai-blog-generator 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-10-28 78 → 2026-11-30 78（+0）
+2026-10-29 78 → 2026-12-01 78（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # rahatarch/brud
 
-⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/rahatarch/brud) · 组织维护
+⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
-**面向自主 agent 的可嵌入式零信任微内核运行时**
+**在 Node.js 中嵌入的参与者权限内核，用于构建 Agent 运行时**
 
-Brud OS 是一个以 npm 包 @brud/os 分发的 TypeScript 嵌入式运行时，为自主 agent 软件提供零信任控制面：核心引擎自身不含文件 I/O、终端执行或状态等能力，功能以可拆卸服务形式存在；第三方工具运行于无宿主系统访问权的 WebAssembly 沙箱，参与者身份由字节码哈希派生的内核令牌验证，子代理权限被约束为父级能力子集。面向在自有应用中嵌入安全 agent 能力的开发者，需 Node.js >= 20，当前处于 Developer Preview，v1.0 前可能出现破坏性变更。
+BrudOS 是一个可嵌入 Node.js 程序的内核：软件被拆分为独立的参与者（participant），内核为每个参与者提供不可伪造的身份，由 API 提供方决定谁可调用并逐次强制执行；非官方参与者在 WebAssembly 沙箱中运行，无操作系统访问权。内核自身不读写文件、不联网、不执行命令，核心服务无运行时依赖。提供 kernel/sdk/cli/daemon/protocol 五个包，daemon 以本地后台进程向编辑器、脚本与 AI Agent 提供分级调用权限。状态为 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Brud OS 是一个以 npm 包 @brud/os 分发的 TypeScript 嵌入式运行时，
 
 ## 能力要点
 
-- 零内置能力的微内核：功能以可拆卸模块服务形式提供
-- WebAssembly 虚拟指令沙箱隔离第三方工具，无宿主环境权限
-- 基于字节码哈希的密码学身份验证与令牌机制
-- 能力衰减：子代理权限严格限定为父级能力子集
+- 参与者的不可伪造身份与 API 逐调用权限强制
+- 非官方参与者在 WebAssembly 沙箱中运行
+- daemon 支持 UI 与 AI Agent 的分级调用权限
+- 内核无运行时依赖，提供 npm 包矩阵
 
 ## 适用场景
 
-- 在自己的应用中嵌入带安全边界的自主 agent 能力
-- 隔离运行不可信第三方 agent 工具与插件
-- 需要轻量沙箱方案、不依赖重型容器或虚拟机的场景
+- 构建插件系统并控制各插件可调用的 API 范围
+- 作为 AI Agent 运行时的权限基座
+- 托管不受信任代码并限制其系统访问
 
 ## 场景标签
 
@@ -37,21 +37,21 @@ Brud OS 是一个以 npm 包 @brud/os 分发的 TypeScript 嵌入式运行时，
 
 ## 证据(README 行号)
 
-> L7: **The embedded microkernel runtime for autonomous agent software.**
-> L13: Brud OS provides an embeddable, zero-trust microkernel substrate. The core engine holds zero built-in capabilities:
+> L10: BrudOS is a kernel you embed in a Node.js program. You build your software as independent pieces called **participa
+> L12: The kernel has no abilities of its own: it does not read files, use the network or run commands. Everything useful 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rahatarch/brud 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-10", "2026-11-26", "2026-11-29", "2026-12-01"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 46]
 ```
 
-2026-11-10 44 → 2026-11-30 46（+2）
+2026-11-10 44 → 2026-12-01 46（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `84c0c4d2032d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ef18271e10ff` · [字段定义](../../DATASET.md)*

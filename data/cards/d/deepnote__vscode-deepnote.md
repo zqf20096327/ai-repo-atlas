@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/deepnote/vscode-deepnote) · [官网](https://marketplace.visualstudio.com/items?itemName=Deepnote.vscode-deepnote) · 组织维护
 
-**在 VS Code 等编辑器中运行 Deepnote AI 笔记本的扩展**
+**在 VS Code/Cursor/Windsurf 中运行 Deepnote 数据笔记本的扩展**
 
-由 Deepnote 维护的 VS Code/Cursor/Windsurf/Antigravity 扩展，将 Deepnote 笔记本能力带入编辑器：支持 Python、Markdown、可视化、表格等富块类型，内置 SQL 块与原生数据库连接（Snowflake、BigQuery、Postgres 等 60+ 来源，凭据存于 VS Code 加密 SecretStorage），提供 Init notebooks 自动执行设置代码、自动生成 requirements.txt、兼容 .ipynb 的 Deepnote kernel、快照模式与 Deepnote Cloud 协同。要求 VS Code 1.95.0+ 与 Python 3.10+，经扩展市场安装。
+将 Deepnote 笔记本能力带入 VS Code、Cursor、Windsurf 等 IDE 的扩展：支持 Python/Markdown/可视化等多种块类型、开箱即用的 SQL 块、通过 VS Code SecretStorage 加密连接 Snowflake/BigQuery/Postgres 等 60+ 数据源、init 笔记本自动执行环境初始化、自动生成 requirements.txt，以及与 Deepnote Cloud 的双向同步和 data app 发布/预览。要求 VS Code ≥1.95.0 与 Python ≥3.10。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- SQL 块开箱即用，支持 60+ 数据库来源原生连接
-- 自动生成 requirements.txt 与 Init notebooks 预执行
-- 兼容 .ipynb 的 Deepnote kernel
-- 快照模式将执行输出与源码分离，便于 Git 协作
+- SQL 块开箱即用，无需额外扩展
+- 通过 SecretStorage 安全连接 60+ 数据源
+- 与 Deepnote Cloud 双向同步笔记本与项目
+- 发布并本地预览 Deepnote data app
 
 ## 适用场景
 
-- 在熟悉的编辑器中直接使用 Deepnote 笔记本做数据工作
-- 在笔记本内直接查询 PostgreSQL/BigQuery 等数据库
-- 本地与 Deepnote Cloud 之间切换并与团队实时协同
+- 在本地 IDE 中编写和运行 Deepnote 笔记本
+- 团队在本地与 Deepnote Cloud 之间同步协作
+- 将数据分析构建结果发布为 Deepnote 数据应用
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:数据科学/开发工具
 
 ## 证据(README 行号)
 
 > L11: A powerful Visual Studio Code, Cursor, Windsurf, and Antigravity extension that brings Deepnote notebook capabiliti
-> L9: # Deepnote in VS Code, Cursor, Windsurf, and Antigravity
+> L19: - **Native database connections:** Securely connect to Snowflake, BigQuery, Postgres, and 60+ other sources via VS 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "deepnote/vscode-deepnote 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-10-28 47 → 2026-11-30 47（+0）
+2026-10-29 47 → 2026-12-01 47（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a16d87b5c89a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `934e173f5057` · [字段定义](../../DATASET.md)*

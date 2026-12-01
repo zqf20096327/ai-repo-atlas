@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shen-shanshan/vllm-dev-skills 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-11-30"]
+    title "shen-shanshan/vllm-dev-skills 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 32 --> 37
-    line [33, 35, 36]
+    line [33, 35, 36, 36]
 ```
 
-2026-11-16 33 → 2026-11-30 36（+3）
+2026-11-16 33 → 2026-12-01 36（+3）
 
 
 ---

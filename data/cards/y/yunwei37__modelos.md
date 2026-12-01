@@ -41,6 +41,18 @@
 > L10: unchanged from production binaries (cuBLAS, Strata, SGLang), and answers
 > L122: - **Inference** serves complete HTTP/SSE requests for every model above, one
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yunwei37/modelos 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
+```
+
+2026-11-30 60 → 2026-12-01 60（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c38ebb56fff7` · [字段定义](../../DATASET.md)*

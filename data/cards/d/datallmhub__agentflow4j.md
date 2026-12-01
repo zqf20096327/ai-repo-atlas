@@ -2,9 +2,9 @@
 
 ⭐ 51 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/datallmhub/agentflow4j) · [官网](https://datallmhub.github.io/agentflow4j/) · 组织维护
 
-**JVM 上的治理型多智能体框架与运行时**
+**JVM 上的受治理多智能体框架与运行时**
 
-面向 JVM/Spring 生态的框架与运行时，用于构建有状态的多智能体系统。关键机制包括：ToolPolicy/StatePolicy 控制工具与状态写入、BudgetPolicy 限制支出、ApprovalGate 在敏感节点暂停等待人工批准、JDBC/Redis 检查点存储支持故障与重启后恢复执行。提供 Squad 与 Graph 两级 API，1.0 起核心模块 API 稳定。运行需 Java 17+，通过 Maven Central 发布，另有可本地运行的样例与食谱。
+面向 Java 团队的多智能体框架与运行时，基于 Spring AI 构建，要求 Java 17+。提供 AgentGraph/CoordinatorAgent/ParallelAgent 编排、ToolPolicy/StatePolicy/BudgetPolicy/ApprovalGate 治理组件、JDBC/Redis 检查点的持久化执行、失败分类与重试路由，以及 Micrometer 观测。提供 Squad 与 Graph 两级 API，1.0 起核心模块 API 冻结至 2.0。Maven Central 发布，Apache 2.0 许可，非官方 Spring 项目。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 治理机制：ToolPolicy、StatePolicy、BudgetPolicy、ApprovalGate
-- 持久化执行：JDBC/Redis 检查点，重启后从上个检查点恢复
-- 两级 API：Squad API 动态路由、Graph API 显式流程与循环
-- 支持 MCP 工具治理与 Micrometer 可观测性
+- 治理机制：工具策略、状态策略、预算上限、人工审批门
+- JDBC/Redis 检查点存储，崩溃后可从检查点恢复运行
+- MCP 工具纳入 ToolPolicy 治理并保留审计轨迹
+- Squad（动态路由）与 Graph（显式流程）两级 API
 
 ## 适用场景
 
-- 构建需要人工审批关键操作的多智能体工作流
-- 跨故障与重启保持智能体执行状态
-- 按预算控制 LLM 调用支出并路由到可用模型
-- 对 MCP 服务器暴露的工具施加策略与审计
+- 需要人工审批敏感操作的多智能体业务流程
+- 跨重启仍可恢复执行的长时间 agent 工作流
+- 为 agent 的工具调用和 LLM 支出设置上限与审计
 
 ## 场景标签
 
@@ -39,21 +38,20 @@
 ## 证据(README 行号)
 
 > L5: AF4J is a framework and runtime for governed, stateful multi-agent systems on the JVM.
-> L7: Human approvals · Checkpoints · Budget controls · Tool policies · Durable execution
-> L15: - Run natively on the JVM and Spring ecosystem
+> L69: Two API levels: **Squad API** for dynamic routing with minimal setup, **Graph API** for explicit flows, loops and f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "datallmhub/agentflow4j 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-01"]
     y-axis "stars" 49 --> 52
     line [50, 51, 51]
 ```
 
-2026-11-22 50 → 2026-11-30 51（+1）
+2026-11-22 50 → 2026-12-01 51（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `3f97517741be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `eb9c84f928e9` · [字段定义](../../DATASET.md)*

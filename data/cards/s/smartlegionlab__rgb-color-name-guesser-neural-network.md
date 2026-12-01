@@ -40,6 +40,18 @@
 > L17: An interactive **RGB Color Name Guesser** - a from-scratch multilayer perceptron in pure JavaScript that learns to 
 > L27: This standalone application implements the full training pipeline by hand - forward pass, error backpropagation, we
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smartlegionlab/rgb-color-name-guesser-neural-network 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `11057d30bed4` · [字段定义](../../DATASET.md)*

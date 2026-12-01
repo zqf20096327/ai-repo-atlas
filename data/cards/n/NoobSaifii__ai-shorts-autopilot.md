@@ -41,6 +41,18 @@ Python 编写的短视频自动化流水线：Gemini 生成脚本、Kokoro 神�
 > L65: |🧠 **AI script writer**|Gemini (free) with automatic key rotation, plus optional Claude / OpenAI-compatible fallbac
 > L72: |📤 **Multi-platform upload**|YouTube Shorts (official API), Instagram Reels & Facebook Reels (Graph API), TikTok (o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoobSaifii/ai-shorts-autopilot 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ead436139bc7` · [字段定义](../../DATASET.md)*

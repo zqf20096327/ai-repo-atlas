@@ -46,12 +46,12 @@ TypeScript SDK 与 CLI，用于构建自动加入、监听并参与 X/Twitter Sp
 ```mermaid
 xychart-beta
     title "nirholas/xspace-AI 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-28 25 → 2026-11-30 25（+0）
+2026-10-29 25 → 2026-12-01 25（+0）
 
 
 ---

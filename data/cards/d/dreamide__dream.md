@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dreamide/dream) · [官网](https://dreamide.dev) · 组织维护
 
-**桌面 IDE，用于同时管理多个 AI 编码 agent**
+**管理多个 AI 编码 agent 的桌面 IDE**
 
-Electron 桌面 IDE，面向使用 AI 编码 agent 的开发者：支持 Codex、Claude Code、OpenCode、Cursor Agent 等 agent CLI，可在多项目工作区中同时查看多个对话，内置 Git 工作流（分支/提交/推送/PR）、文件浏览与 diff 渲染、集成终端和浏览器预览面板。提供 Agent Skills 机制，按各 CLI 的发现方式加载技能文件夹，并可在设置中浏览、开关、脚手架生成技能。运行要求至少安装一个受支持的 agent CLI；提供 macOS/Windows/Linux 安装包，自动从 GitHub Releases 更新。
+Dream 是一个 Electron 桌面 IDE，用于同时使用多个 AI 编码 agent CLI：提供多项目工作区、并排多聊天视图、Git 工作流、文件浏览与 diff 渲染、集成终端、浏览器预览面板，以及 SSH 远程主机与 dream-host 后台运行支持。通过 composer 中输入 $ 发现并加载各 CLI 的 Agent Skills（按各家 CLI 自身的发现方式读取 Claude Code/Codex/OpenCode/Cursor 技能目录）。运行前提是至少安装一个受支持的 agent CLI；源码用 pnpm 开发构建，另提供各平台安装包与自动更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron 桌面 IDE，面向使用 AI 编码 agent 的开发者：支持 Codex�
 
 ## 能力要点
 
-- 多项目工作区与多对话同屏查看
-- 支持 Codex / Claude Code / OpenCode / Cursor Agent 四种 agent CLI
-- Git 分支、提交、推送与 PR 工作流
-- Agent Skills：按各 CLI 原生方式发现技能文件夹，支持浏览与脚手架生成
+- 多项目工作区与多聊天同时查看
+- Agent Skills 发现、切换与脚手架管理（Settings > Skills）
+- SSH/配对主机与 dream-host 使 agent 在无桌面应用时持续运行
+- macOS/Windows/Linux 安装包，electron-updater 自动更新
 
 ## 适用场景
 
-- 在一个桌面应用中并行使用多个 AI 编码 agent 处理不同项目
-- 在 IDE 内完成 Git 提交、推送与 PR 流程
-- 统一管理各 agent 的技能（Skills）
+- 在多个 AI 编码 agent 间切换协作开发
+- 同时在多个项目上运行 AI 编码会话
+- 通过远程主机让 agent 长时间运行任务
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ Electron 桌面 IDE，面向使用 AI 编码 agent 的开发者：支持 Codex�
 ## 证据(README 行号)
 
 > L3: Dream is a desktop IDE for working with multiple AI coding agents.
-> L20: At least one supported agent CLI:
+> L22: At least one supported agent CLI:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dreamide/dream 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-01"]
     y-axis "stars" 45 --> 50
     line [47, 46, 47, 48, 49, 49]
 ```
 
-2026-10-28 47 → 2026-11-30 49（+2）
+2026-10-29 47 → 2026-12-01 49（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `724aa07bb370` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7d369aff3c46` · [字段定义](../../DATASET.md)*

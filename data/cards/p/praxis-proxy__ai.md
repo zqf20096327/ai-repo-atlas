@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/praxis-proxy/ai) · 组织维护
 
-**面向开发者的 AI 网关：路由、协议转换与策略代理**
+**面向 AI 代理流量的策略网关：协议转换、路由与治理**
 
-基于 Praxis 代理运行时构建的 AI 网关：对 OpenAI Responses、Chat Completions、Anthropic Messages、MCP 与 A2A 流量进行分类、转换与路由，按 API 格式、模型或 MCP 工具名选择后端；可将流量适配到 Azure OpenAI、AWS Bedrock Converse、Vertex AI Gemini 等托管云格式。提供 OpenAI Responses 状态持久化（PostgreSQL/SQLite）、令牌限流与计量、外部 guardrails 调用，并支持用 Rust 自定义过滤器扩展。以 cargo 构建或 GHCR 容器镜像分发。当前为 alpha 软件，v1.0.0 前 API 与配置可能变动。
+基于 Praxis 代理运行时构建的 AI 网关，将感知服务商的路由、协议转换、有状态 OpenAI API 与代理流量收进可配置代理。客户端保持原有 API 形态，网关负责按请求内容（API 格式、模型、MCP 工具名）选择后端并施加策略，包括凭据注入、提示词增强、外部 guardrails、令牌限额与计量。以 Rust 编写，提供 ghcr 容器镜像与源码构建两种方式；README 标注当前为 alpha 软件，v1.0.0 前接口与配置可能变动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按请求内容（API 格式/模型/MCP 工具名）路由与选择后端
-- OpenAI/Anthropic/托管云（Azure、Bedrock、Vertex）协议翻译，含流式响应
-- Responses 状态持久化与 Conversations 端点（PostgreSQL/SQLite）
-- 令牌限流、计量、外部 guardrails 与自定义 Rust 过滤器扩展
+- 按 API 格式、模型或 MCP 工具名对流量分类路由
+- 在 Chat Completions 后端上代答 Anthropic Messages 与 OpenAI Responses 客户端（含流式）
+- 适配 Azure OpenAI、AWS Bedrock Converse、Google Vertex AI Gemini 等托管云端模型
+- 通过 PostgreSQL 或 SQLite 持久化并恢复 OpenAI Responses 状态
 
 ## 适用场景
 
-- 统一代理多家 LLM 提供商流量并按内容选择后端
-- 让 Codex、Claude Code 等编码客户端接入 vLLM 等 Chat Completions 后端
-- 对 AI 流量施加令牌限额、计量与外部 guardrails 策略
+- 在不改客户端代码的情况下切换或混合多个模型后端
+- 为 Codex、Claude Code 等编码客户端统一接入网关
+- 对代理与 MCP/A2A 流量执行令牌限额、guardrails 与计量策略
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L9: **Praxis AI is an AI gateway built on
-> L63: Clients keep their provider-native protocols while Praxis AI classifies,
+> L87: Clients keep their provider-native protocols while Praxis AI classifies,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "praxis-proxy/ai 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-30"]
+    title "praxis-proxy/ai 星数(近 11 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-01"]
     y-axis "stars" 33 --> 50
-    line [36, 37, 38, 39, 40, 34, 42, 44, 45, 46, 49, 49]
+    line [37, 38, 39, 40, 34, 42, 44, 45, 46, 49, 49]
 ```
 
-2026-10-28 36 → 2026-11-30 49（+13）
+2026-10-29 37 → 2026-12-01 49（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `71d468874fa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `264531dd2b0a` · [字段定义](../../DATASET.md)*

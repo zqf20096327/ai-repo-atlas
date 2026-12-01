@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
 
-**面向 AI agent 的浏览器引擎：输入 HTML，输出结构化语义对象模型**
+**面向 agent 的浏览器引擎：HTML 转结构化 SOM 供 LLM 使用**
 
-用 Rust 编写的浏览器引擎，将 HTML 编译为结构化的 Semantic Object Model（SOM）JSON，去除展示与运行时标记，供 LLM 直接推理。内嵌 V8 运行 JavaScript，实现受支持的 CDP 子集以兼容 Puppeteer 工作流。原生提供 MCP 工具服务器（约 25 个工具，含抓取、抽取、截图、有状态页面交互、cookie、动作追踪与回放校验）与 AWP v0.1 协议（7 个线方法及网络拦截、代理池等扩展），另有带确认审批的有状态工作流执行与 RFC 9309 robots.txt 爬取策略评估。页面 JavaScript 默认关闭，渲染运行于沙箱。限制：SOM 输出尺寸随页面/配置/分词器变化；不做视觉模型图像理解。
+Plasmate 用 Rust 实现一个面向 agent 的浏览器引擎，将 HTML 编译为 Semantic Object Model（SOM）结构化 JSON，供 LLM 直接推理；通过内嵌 V8 运行 JavaScript，并实现一个有文档的 CDP 子集以支持 Puppeteer 工作流。提供原生 CLI（fetch/serve/agent-run/mcp 子命令）、原生 MCP 与 AWP 协议服务器，以及 npm/PyPI 客户端 SDK（不捆绑原生引擎）。带逐步确认的工作流执行机制与 robots.txt 策略评估工具。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- HTML 编译为结构化 SOM JSON，去除展示与运行时标记
-- 原生 MCP 与 AWP 协议，实现文档化 CDP 子集兼容 Puppeteer
-- 内嵌 V8 运行 JavaScript，页面 JS 默认关闭且渲染沙箱化
-- 有状态工作流需逐步 --confirm-step 审批，动作追踪仅内存留存、可验证回放
+- HTML 编译为 SOM JSON，去除展示与运行时标记
+- 原生 MCP 工具服务器：页面抓取、交互、cookie、trace、截图等约 25 个工具
+- 实现有文档的 CDP 子集，可被 Puppeteer 连接（puppeteer-core）
+- 带版本与边界约束的 agent 工作流：变更步骤需 --confirm-step 审批
 
 ## 适用场景
 
-- 为 LLM/agent 管线提供网页的结构化输入，替代原始 HTML
-- 通过 MCP 接入 Claude Desktop/Cursor 等客户端做网页抓取与交互
-- 用 Puppeteer 脚本连接 CDP 服务器运行既有自动化工作流
-- 爬取前评估 RFC 9309 robots.txt 爬取策略
+- 为 LLM agent 提供结构化的网页内容与可交互元素
+- 通过 MCP 接入 Claude Desktop/Cursor 等 client 做网页读取与操作
+- 用 Puppeteer 兼容接口驱动无头浏览器流程
+- 以审批制工作流执行有状态的多步网页任务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L5:  The browser engine for agents.
 > L24: Plasmate compiles HTML into a **Semantic Object Model (SOM)**, a structured
 > L105: ### Run as an MCP tool server (Model Context Protocol)
-> L166: Plasmate is purpose-built for AI agent pipelines. Several ways to wire it in:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "plasmate-labs/plasmate 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-29", "2026-12-01"]
     y-axis "stars" 37 --> 43
     line [39, 38, 39, 40, 41, 42, 42]
 ```
 
-2026-10-28 39 → 2026-11-30 42（+3）
+2026-10-29 39 → 2026-12-01 42（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `f5c7dcfe2b33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `32acbefff9c6` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3: **Run your company from your phone.** Tell Hive what you want for the business, in plain words, on Telegram. It work
 > L75: Hive started as a research question: *can a swarm of AI coding agents that never message each other build real soft
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suryanshranjan/hive 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `ce60749bd9d4` · [字段定义](../../DATASET.md)*

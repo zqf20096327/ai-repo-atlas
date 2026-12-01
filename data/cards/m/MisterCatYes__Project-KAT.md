@@ -40,6 +40,18 @@
 > L3: A discord BOT that runs off an API you can chat to and Mess with
 > L7: 1. First you must get a gemini API key ( DO NOT SHARE THIS ) https://aistudio.google.com/docs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MisterCatYes/Project-KAT 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d2cd267f6a17` · [字段定义](../../DATASET.md)*

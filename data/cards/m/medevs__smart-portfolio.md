@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/medevs/smart-portfolio) · [官网](https://medevsmaker.vercel.app) · 个人维护
 
-**带 AI 聊天机器人的终端风格个人作品集网站模板**
+**可漫游 3D 农场作品集网站，附带可选知识库问答 API**
 
-基于 Next.js 15 与 TypeScript 的个人作品集网站：终端风格 UI、bento 网格布局、明暗主题、Markdown 博客系统，所有内容（项目/技能/经历/教育）通过 TypeScript 配置文件管理。AI 功能为悬浮聊天组件，使用 LangChain 与 OpenAI 实现 RAG 问答，向量检索依托 Supabase pgvector（余弦相似度匹配）。需配置 Supabase 项目与 OpenAI API key，通过 npm 安装并运行迁移脚本后生成向量嵌入。
+基于 Next.js/React Three Fiber 的个人作品集网站，主体是一个可漫游的中阿特拉斯农场 3D 场景，含物品目录、日志博客、赞助目录等页面，这些页面无需 API key 即可运行。AI 部分为可选知识服务：/api/chat 提供有边界的纯文本问答端点，依赖 OPENAI_API_KEY 与 Supabase 知识库，需单独运行 npm run generate 建立索引，会产生 provider 费用且非事务性。部署目标为 Vercel，CI 在 Node 22 上运行检查与构建。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- RAG 聊天机器人：LangChain + OpenAI + Supabase pgvector 余弦相似度检索
-- 终端风格 UI、bento 网格布局与明暗主题
-- Markdown 博客系统（阅读时长估算、语法高亮、目录）
-- 全部作品集内容由 src/config/ 下 TypeScript 配置文件管理
+- Three.js/Rapier 实现的可漫游 3D 农场与游戏规则（进度、背包、存档校验）
+- /api/chat 有界纯文本问答端点，含请求字节限制、超时、取消与背压处理
+- Supabase 知识库索引流程：旧 ID 快照、新块写入验证后再清理
+- Markdown 博客系统：frontmatter、slug 校验、分类链接、标题 ID 生成
 
 ## 适用场景
 
-- 搭建可由访客对话式浏览的个人作品集网站
-- 展示项目、技能、经历并附带 AI 问答入口
-- 开发者个人品牌站点与博客发布
+- 作为个人作品集展示项目与博客
+- 在作品集站点上提供关于站主的问答聊天服务
+- 以游戏化方式引导访客浏览项目内容
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: A modern, terminal-inspired portfolio website built with Next.js 15, featuring an AI-powered chatbot with RAG (Retri
-> L7: - **AI-powered Chatbot**: Interactive portfolio exploration using LangChain and OpenAI, with vector search capabilit
+> L16: The farm, catalog, journal, blog and reference pages work without API keys.
+> L87: `/api/chat` remains a bounded plain-text API. It is independent of the farm's
+> L94: |`OPENAI_API_KEY`|Model and embedding provider access|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "medevs/smart-portfolio 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-10-28 45 → 2026-11-30 46（+1）
+2026-10-29 45 → 2026-12-01 46（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `78bf8dd16592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0074096f72e5` · [字段定义](../../DATASET.md)*

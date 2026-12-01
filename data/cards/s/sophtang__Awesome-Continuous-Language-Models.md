@@ -2,9 +2,9 @@
 
 ⭐ 41 · 推送 2026-11-20 · [GitHub](https://github.com/sophtang/Awesome-Continuous-Language-Models) · [官网](https://continuous-lm.github.io/) · 组织维护
 
-**连续扩散与流语言模型论文策展清单（配合综述维护）**
+**面向研究者的连续扩散/流语言模型论文策展清单**
 
-配合综述论文《A Survey on Continuous Diffusion and Flow Language Models》维护的论文合集：收录连续语言模型（将噪声变换为 token 连续表示再解码的生成方式）相关论文，按词表嵌入、上下文/潜在空间、单纯形与球面等模型家族组织，提供代表模型总表（含表示方式、公式、损失、少步生成等字段）与 114 篇补充论文列表，并提供交互式论文地图演示。由宾夕法尼亚大学、KAIST、阿姆斯特丹大学研究者维护，收录论文含 alphaXiv/arXiv/代码链接。
+配套综述《A Survey on Continuous Diffusion and Flow Language Models》的论文集合仓库，由宾夕法尼亚大学、KAIST、阿姆斯特丹大学的研究者维护。内容按表示形式（词表嵌入、压缩潜空间、单纯形/球面、流映射、混合模型）组织论文表格，含 24 个代表模型条目与 116 篇其余论文，提供可交互论文地图 Demo、alphaXiv 与 Code 链接，并跟踪综述文献截止日期后新增的论文，接受社区贡献。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 代表模型总表含表示方式、公式、主损失、少步生成与关键特性字段
-- 114 篇补充论文按模型家族分组、按时间倒序排列
-- 提供交互式论文地图演示与综述论文入口
-- 跟踪文献截止日期（2026-11-02）后新增论文
+- 代表模型表格按表示/公式/损失/少步生成等维度组织
+- 116 篇论文按模型家族分组，按时间倒序排列
+- 提供连续语言模型交互式论文地图 Demo
+- 记录综述文献截止日期后的新增论文（Recently added）
 
 ## 适用场景
 
-- 查找连续扩散/流语言模型方向的论文与代码
-- 按表示方式或模型家族比较各方法
-- 跟进该领域最新发表的论文
+- 调研连续扩散与流语言模型研究脉络
+- 为课题查找某一表示形式下的相关论文与代码
+- 跟踪该领域综述截止后新发表的论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Awesome Continuous Language Models
 > L3: **The paper collection for our survey, *A Survey on Continuous Diffusion and Flow Language Models*.**
-> L29: > Continuous language models generate text by transforming noise into continuous representations of tokens, then de
+> L41: These are the representative models from the model table in our survey. The table lists embedding and latent models
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sophtang/Awesome-Continuous-Language-Models 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-01"]
     y-axis "stars" 24 --> 42
     line [25, 28, 32, 34, 35, 36, 37, 39, 41, 41]
 ```
 
-2026-11-10 25 → 2026-11-30 41（+16）
+2026-11-10 25 → 2026-12-01 41（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `9d5da17db0d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a51b732da900` · [字段定义](../../DATASET.md)*

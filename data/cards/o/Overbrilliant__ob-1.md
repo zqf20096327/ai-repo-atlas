@@ -1,10 +1,10 @@
 # Overbrilliant/ob-1
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Overbrilliant/ob-1) · [官网](https://overbrilliant.com) · 个人维护
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Overbrilliant/ob-1) · [官网](https://overbrilliant.com) · 组织维护
 
-**免账号免 API key 的终端编码 agent，并行子代理与自我纠错**
+**免账号免 API key 的终端编程 agent CLI**
 
-面向开发者的开源 CLI 编码 agent（Apache-2.0）：在仓库中运行后读取代码库、构建仓库地图、编辑文件、运行检查并维护可检视的持久项目记忆（SQLite+图）。机制上把独立子任务分发给隔离的只读子代理，困难变更升级到 Fusion 生成 N 个候选并按用户真实检查选择，默认最多三轮自我纠错且自修复循环禁止编辑测试文件。默认路径通过内嵌的免费模型路由器免账号免 key 启动，也可接入自有 provider key 或本地模型；提供 macOS/Linux 原生包、Homebrew、npm（需 Bun 运行时）与源码安装。自述为早期公开软件，1.0 前接口可能变化。
+OB-1 是终端里运行的 CLI 编程 agent：读取代码库构建仓库地图，把独立子任务分发给隔离的只读子代理，对困难变更用 Fusion 在项目副本中生成 N 个候选并按真实检查筛选，默认最多三轮自我修正，检查不通过时上报而非假报成功。内置免费模型路由器，首条消息无需账号、API key 或银行卡；项目记忆存于 SQLite，可用 /memory 查看。通过 Homebrew、npm、原生安装包分发，Apache-2.0 许可。2026 年 11 月起进入维护模式，不再增加新功能。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内嵌免费模型路由器：无账号、无卡、无 API key 即可启动
-- 并行只读子代理 + Fusion best-of-N 候选生成与检查选择
-- 持久项目记忆（事实、关系、图）可在会话间检视
-- 自修复循环拒绝编辑测试文件（test pattern 路径拒绝并记录）
+- 内置免费模型路由器，无需账号/API key 即可开始
+- 并行只读子代理与 Fusion best-of-N 候选生成机制
+- 自我修正循环禁止修改测试文件（test edit guard）
+- SQLite 项目记忆与关系图可视化（/memory）
 
 ## 适用场景
 
-- 在终端让 agent 读仓库、改代码并跑到检查通过
-- 不注册账号、不配 API key 直接试用免费模型的编码 agent
-- 接入自有 OpenAI 兼容端点或 Ollama/vLLM 本地模型做编码任务
+- 在本地仓库中让 agent 自动完成编辑并通过项目检查
+- 无 API key 环境下快速体验终端编程 agent
+- 通过 MCP 服务器扩展 agent 可用工具
+- 查看并管理 agent 在项目中积累的记忆图谱
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L33: OB-1 is a free, open-source CLI coding agent built around parallel work: it fans independent
-> L41: The default path is free out of the box: OB-1 has an embedded free-models router built into the CLI
+> L40: OB-1 is a free, open-source CLI coding agent built around parallel work: it fans independent
+> L48: The default path is free out of the box: OB-1 has an embedded free-models router built into the CLI
+> L69:  Groq, Ollama, LM Studio, llama.cpp, vLLM, or a LAN GPU box.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Overbrilliant/ob-1 星数(近 19 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
-    y-axis "stars" 23 --> 53
-    line [25, 27, 28, 26, 29, 30, 31, 33, 36, 38, 39, 40, 43, 44, 45, 49, 50, 51, 51]
+    title "Overbrilliant/ob-1 星数(近 18 点)"
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
+    y-axis "stars" 24 --> 53
+    line [27, 28, 26, 29, 30, 31, 33, 36, 38, 39, 40, 43, 44, 45, 49, 50, 51, 51]
 ```
 
-2026-10-28 25 → 2026-11-30 51（+26）
+2026-10-29 27 → 2026-12-01 51（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f2f55e44d66b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `194cbee853d5` · [字段定义](../../DATASET.md)*

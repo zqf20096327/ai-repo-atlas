@@ -2,9 +2,9 @@
 
 ⭐ 49 · Jupyter Notebook · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gerritnowald/budget_book) · [官网](https://gerritnowald.wordpress.com/2023/02/23/managing-spending-with-python-pandas/) · 个人维护
 
-**银行流水记账分析工具：自动下载并用机器学习分类交易**
+**个人银行交易下载、ML 自动分类与支出分析脚本**
 
-本地 CSV 数据库形式管理银行流水的 Python 脚本集：transaction_importer 通过德国 comdirect 银行 API（或 CSV 导入）下载新交易并入数据库，基于描述文本用 sklearn 训练的模型自动分类（两层类别结构）；transaction_editor 提供控制台界面修正分类与拆分交易；分析在 Jupyter notebook 中完成（plotly 旭日图等）。需自行在 config.ini 配置并训练自己的分类模型，作者声明其非易用产品、需编程知识，原则上适用于所有可导出 CSV 流水的银行。
+两个 Python 脚本管理银行交易：transaction_importer 通过 comdirect API 下载新交易并写入本地 CSV 数据库，基于描述文本用机器学习自动分类；transaction_editor 提供命令行界面修正分类、拆分交易。分析在 Jupyter notebook 中按时间范围生成支出报告（含 sunburst 图）。作者起因是 comdirect 下线其 Finanzmanager 预算工具，也可解析 Norisbank 月度 PDF 账单，或导入任意银行的 CSV 导出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- comdirect API 自动下载新交易并入 CSV 数据库
-- 基于描述文本的 sklearn 机器学习自动分类（两层类别）
-- 控制台界面修正分类与拆分交易
-- Jupyter notebook 生成分期消费报告
+- comdirect API 自动下载交易并增量合并去重
+- 基于交易描述文本的机器学习自动分类（sklearn）
+- Norisbank 月度 PDF 账单解析导入
+- Jupyter notebook 生成多时间范围支出报告
 
 ## 适用场景
 
-- 替代已停用的 comdirect Finanzmanager 管理个人流水
-- 自动分类消费记录并按时间段分析支出
-- 从任意可导出 CSV 的银行流水建立本地记账数据库
+- 替代银行自带的预算管理工具，本地管理交易数据
+- 自动为银行交易打上支出类别标签
+- 按年/月生成个人支出分析报告并导出留存
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L6: - `transaction_importer` downloads new transactions using the *comdirect bank* API and appends them to the database.
-> L50: Use `categorizer_training.ipynb` to train a machine learning model on your transactions with your categories, see a
-> L118: - sklearn (for ML categorization)
+> L136: I started this personal project as the German *comdirect bank* abolished their online budget planer *Finanzmanager
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gerritnowald/budget_book 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-28 49 → 2026-11-30 49（+0）
+2026-10-29 49 → 2026-12-01 49（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `11c8e9c6a58d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d4ae1d504ee5` · [字段定义](../../DATASET.md)*

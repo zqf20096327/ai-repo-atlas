@@ -41,6 +41,18 @@
 > L34: The ESP32 uses `CBL2`, `TICL`, and `TIVar` to behave like another calculator. The launcher sends a command ID and a
 > L73: The backend requires Node.js 18 or later, an OpenAI-compatible API, and S3-compatible object storage for chat and f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChinesePrince07/TI-84-GPT-HACK 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f5aa309c8fcb` · [字段定义](../../DATASET.md)*

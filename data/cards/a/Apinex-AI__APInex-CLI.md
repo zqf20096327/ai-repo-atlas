@@ -41,6 +41,18 @@
 > L17: Works on macOS, Linux, and Windows. Requires **Node.js 20+, internet access, and an APInex account** with access to
 > L50: |`apinex` in an interactive terminal|Multi-step coding tasks|The agent can read/search/write/edit files, run shell 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Apinex-AI/APInex-CLI 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-11-30 42 → 2026-12-01 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7c7109e81995` · [字段定义](../../DATASET.md)*

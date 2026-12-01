@@ -41,6 +41,18 @@ Russell 与 Norvig《人工智能：一种现代方法》配套习题的在线�
 > L69: 4th Edition of Artificial Intelligence: A Modern Approach will not have exercises. In fact, the exercises will be a
 > L73: |1-Introduction|`intro-exercises.tex`|Implemented|`intro-exercises.md`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-exercises 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 1111 --> 1113
+    line [1112, 1112]
+```
+
+2026-11-30 1,112 → 2026-12-01 1,112（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `916b83754d7f` · [字段定义](../../DATASET.md)*

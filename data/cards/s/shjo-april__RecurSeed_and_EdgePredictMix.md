@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · 推送 2026-11-24 · [GitHub](https://github.com/shjo-april/RecurSeed_and_EdgePredictMix) · 组织维护
 
-**弱监督语义分割论文官方实现：RecurSeed 与 EdgePredictMix 方法**
+**弱监督语义分割论文 RecurSeed/EPM 的官方实现**
 
-论文《RecurSeed and EdgePredictMix: Single-stage learning is sufficient for Weakly-Supervised Semantic Segmentation》（arXiv 2204.06754）的官方 PyTorch 实现。面向使用图像级标签做弱监督语义分割（WSSS-IL）的研究者：RecurSeed 通过递归迭代交替减少漏检与误检，EdgePredictMix 是利用相邻像素概率差的对象边缘增强数据增广。提供训练、推理与评测完整流程，含 AffinityNet 随机游走多阶段方案与 DeepLabv2/v3+ 实现，在 PASCAL VOC 2012 与 MS COCO 2014 上训练（单卡 RTX A6000 约 24 小时），并放出权重与伪标签。代码在 Ubuntu 20.04 + NVIDIA GPU/CUDA 环境测试。
+论文《RecurSeed and EdgePredictMix: Single-stage learning is sufficient for Weakly-Supervised Semantic Segmentation》的官方实现仓库，面向研究者复现弱监督语义分割（仅图像级标签）方法。提供训练、推理与评估脚本，含单阶段（RS+EPM）与多阶段（随机walk+DeepLabv2/v3+）两条流程，发布预训练权重、伪标签与 VOC/COCO 数据整理版。代码在 Ubuntu 20.04 + NVIDIA GPU + CUDA 环境测试，单卡训练约需 24 小时。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- RecurSeed 递归迭代减少类激活图的漏检与误检
-- EdgePredictMix 数据增广利用相邻像素概率差表达对象边缘
-- 提供单阶段与多阶段（随机游走 + DeepLabv2/v3+）完整训练推理流程
-- 公开预训练权重、预测掩码与 VOC 伪标签
+- 提供单阶段 RS+EPM 训练与推理完整实现
+- 附带多阶段流程：随机 walk 伪掩码优化 + DeepLabv2/DeepLabv3+ 分割模型
+- 发布 ResNet-50/ResNet-101 预训练权重与 VOC 伪标签
+- 提供 Jupyter notebook 可视化工具
 
 ## 适用场景
 
-- 复现 WSSS 论文实验结果或评测权重
-- 在 VOC/COCO 上训练图像级标签的弱监督分割模型
-- 获取或改进 WSSS 伪标签质量
-- 在其代码基础上开展后续研究（如 MARS）
+- 复现论文中 VOC/COCO 上的弱监督语义分割结果
+- 在只有图像级标签的数据上训练语义分割模型
+- 下载官方权重直接生成预测掩码做评估
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`目标检测` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L6: This repository is the official implementation of "RecurSeed and EdgePredictMix: Single-stage learning is sufficient
-> L22: Although weakly-supervised semantic segmentation using only image-level labels (WSSS-IL) is potentially useful, its
+> L24: Although weakly-supervised semantic segmentation using only image-level labels (WSSS-IL) is potentially useful, its
+> L75: ### 1. RecurSeed and EdgePredictMix (single-stage)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "shjo-april/RecurSeed_and_EdgePredictMix 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-10-28 44 → 2026-11-30 44（+0）
+2026-10-29 44 → 2026-12-01 44（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `90494cb7ef49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `1395d2c40e86` · [字段定义](../../DATASET.md)*

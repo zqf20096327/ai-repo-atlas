@@ -40,6 +40,18 @@
 > L15: A txt2img gallery restoration extension for AUTOMATIC1111 Stable Diffusion WebUI.
 > L27: Restore loads saved PNG images and their embedded generation information directly into the existing txt2img output 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flynbird-cyber/Restore 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3514f98157bf` · [字段定义](../../DATASET.md)*

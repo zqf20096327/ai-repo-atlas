@@ -40,6 +40,18 @@
 > L1: # GSoC Ideas List: `aimacode`
 > L17:  Project Ideas
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-gsoc 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 122 --> 124
+    line [123, 123]
+```
+
+2026-11-30 123 → 2026-12-01 123（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1918b68f564b` · [字段定义](../../DATASET.md)*

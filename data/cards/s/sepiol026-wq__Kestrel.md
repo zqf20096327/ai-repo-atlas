@@ -42,6 +42,18 @@
 > L34: Every path runs through the same loop: the agent reads real output, not
 > L40: ### Autonomous execution loop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sepiol026-wq/Kestrel 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-11-30 28 → 2026-12-01 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4ae2fcc9914c` · [字段定义](../../DATASET.md)*

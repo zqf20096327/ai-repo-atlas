@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · 推送 2026-11-25 · [GitHub](https://github.com/dwnmf/KOMPAS-3D-MCP-bin) · 个人维护
 
-**把 КОМПАС-3D 接入 MCP 客户端的 Windows 工具**
+**通过 MCP 将 KOMPAS-3D 接入 AI 客户端的 Windows 工具**
 
-面向 КОМПАС-3D 用户的 Windows 可执行 MCP 服务器：让 Codex、Claude Desktop、Roo Code、Cline 等 MCP 客户端通过对话创建 2D 图纸、构建 3D 零件、检查模型、截图、导出 DXF 并辅助诊断。AI 不直接访问 COM API，命令经代理的安全层与严格 schema 传递；附带供 Codex 使用的 skill 目录。需要本机已安装 КОМПАС-3D，并通过官网获取 config.json 激活（含邀请码机制）。
+预编译的 Windows MCP 代理（kompas-mcp.exe），在本机将 КОМПАС-3D CAD 软件接入 Codex、Claude Desktop、Roo Code、Cline 等 MCP 客户端。AI 客户端可生成 2D 图纸、创建/修改 3D 零件、检查模型结构、截图并导出 DXF/JSON。AI 不直接访问 COM API，命令经过安全代理层；提供 runtime memory 存放大型结果以压缩回复。使用前需在 kompasmcp.ru 获取 config.json 激活，且要求本机已安装 КОМПАС-3D。随附 Codex skill 改善工作流理解。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 通过 MCP 让 AI 客户端操作 КОМПАС-3D 的 2D/3D 建模与制图
-- AI 不直接访问 COM API，命令经安全代理层与严格 schema 传递
-- 支持 CAD-as-Code（execute_tdcad_script）、几何脚本、scenario_runner 与截图/导出 DXF
-- 附带 kompas-mcp-operator skill 提升 Codex 使用效果
+- 预编译 Windows exe，无需自行构建
+- 2D 图纸与 3D 零件建模（草图/拉伸/旋转/sweep/loft/阵列等）
+- 模型检查、截图验证与 DXF/JSON 导出
+- AI 命令经安全代理层，不直接暴露 COM API
 
 ## 适用场景
 
-- 用自然语言让 AI 生成 3D 零件并截图验证
-- 自动绘制 2D 图纸、标注尺寸并导出 DXF
-- 让 AI 诊断模型构建树与几何问题
+- 用自然语言让 AI 客户端生成 2D 工程图
+- 对话式创建和修改 3D 零件并截图验证
+- 通过 CAD-as-Code 脚本自动化重复建模流程
 
 ## 场景标签
 
- · 领域:CAD/工程软件自动化
+ · 领域:工程/CAD 自动化
 
 ## 证据(README 行号)
 
 > L3: KOMPAS-3D MCP подключает КОМПАС-3D к AI-клиентам через MCP. Можно просить Codex, Claude, Roo Code, Cline и другие MC
-> L120: - MCP работает через публичные инструменты и строгие схемы. AI не получает прямой сырой доступ к COM API — команды
+> L24: - MCP-клиент: Codex, Claude Desktop, Roo Code, Cline или другой клиент с поддержкой запуска локальной команды.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dwnmf/KOMPAS-3D-MCP-bin 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-28", "2026-12-01"]
     y-axis "stars" 38 --> 51
     line [39, 40, 39, 42, 44, 46, 47, 48, 50, 50]
 ```
 
-2026-10-28 39 → 2026-11-30 50（+11）
+2026-10-29 39 → 2026-12-01 50（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6734208adcf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8e42673d251d` · [字段定义](../../DATASET.md)*

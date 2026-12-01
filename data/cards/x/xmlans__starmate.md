@@ -41,6 +41,18 @@
 > L13: - **聊天**：支持 OpenAI 兼容接口（OpenAI、DeepSeek、MiniMax、硅基流动、OpenRouter、Gemini 等）和 Anthropic 原生接口。
 > L86: |`core/engine`|对话引擎、提示词组装、工具调用|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xmlans/starmate 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a5d551acb019` · [字段定义](../../DATASET.md)*

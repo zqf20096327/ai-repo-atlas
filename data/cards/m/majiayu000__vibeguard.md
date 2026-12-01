@@ -2,9 +2,9 @@
 
 ⭐ 43 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
 
-**Rust CLI：为编码 agent 提供规则库与 Bash/Git 防护钩子**
+**为 Claude Code/Codex 等 agent 安装 Bash/Git 钩子与诊断的 CLI**
 
-面向 Claude Code、Codex CLI 与 Grok 等编码 agent 的 Rust 运行时工具：内嵌 75 个按范围组织的评审规则（common/rust/python/golang/typescript），安装不向宿主 prompt 注入指令；通过原生 Bash 钩子拦截部分破坏性命令拼写并记录最近一次观测结果，可选 Git pre-push 钩子检查提交祖先关系拒绝远端删引用/改标签。提供安装诊断、status/uninstall 管理与只读 v1 遗留清单。DeepSeek Harness 可经适配器调用。macOS/Linux/WSL 支持，Windows 为实验性（仅 Claude Code+Git Bash）。
+Rust 编写的 CLI，为 Claude Code、Codex、Grok 等编码 agent 宿主注册原生钩子：拦截少量破坏性 Bash 命令拼写、记录最近一次命令结果、通过 Git pre-push/pre-commit 钩子校验提交祖先关系并执行源文件 800 行上限规则。提供 release 归档一键安装（校验 SHA256SUMS）、源码构建、安装状态检查与卸载，宿主自身的权限、沙箱与 agent 循环仍由宿主管理。Windows 原生安装（Claude Code + Git Bash）为实验性，且仅覆盖 Bash 工具。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内嵌 75 个范围化评审规则，支持搜索与 JSON 导出，安装不注入 prompt
-- Bash PreToolUse 钩子识别批量 checkout/restore、强制 clean 与递归强删
-- Git pre-push 拒绝远端 ref 删除与 tag 替换，要求 fast-forward/祖先关系
-- 一条 curl 命令安装预编译产物并校验 SHA256，无需 Rust 工具链
+- Bash PreToolUse 钩子拦截批量 git checkout/restore、强制 git clean、根/主目录递归删除等拼写
+- Git pre-push 拒绝远程 ref 删除、既有 tag 替换，分支要求 fast-forward 与直接 commit 目标
+- 800 行源文件上限在编辑前、Bash 调用后、提交时三个环节应用
+- install --dry-run 预览文件变更与钩子命令，status/uninstall 管理集成
 
 ## 适用场景
 
-- 给 Claude Code/Codex/Grok 加装破坏性命令拦截钩子
-- 防止 git push 误删远端分支或覆盖标签
-- 以 CLI 按需查阅语言相关的编码评审规则
+- 给团队所有 Git 仓库统一加源文件 800 行上限的提交检查
+- 防止编码 agent 执行批量回滚或递归强删等破坏性命令
+- 检查并清理 Claude Code v1 遗留钩子的升级迁移
 
 ## 场景标签
 
- · 领域:开发者工具/编码 agent 基础设施
+ · 领域:开发者工具/agent 工程化
 
 ## 证据(README 行号)
 
-> L3: A Rust CLI for coding-agent rules, native hooks, and installation diagnostics.
-> L9: Native Bash hooks reject a small set of destructive command spellings and record the latest observed outcome. An opt
+> L3: A Rust CLI for native coding-agent hooks and installation diagnostics.
+> L9: VibeGuard does two jobs. Native Bash hooks reject a small set of destructive command spellings and record the latest
+> L11: DeepSeek Harness users can load the DSH Bash adapter. It calls this Rust runtime, routes policy blocks through DSH'
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "majiayu000/vibeguard 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-12-01"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-10-28 44 → 2026-11-30 43（-1）
+2026-10-29 44 → 2026-12-01 43（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `013a999af2ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6b691d0c1eb4` · [字段定义](../../DATASET.md)*

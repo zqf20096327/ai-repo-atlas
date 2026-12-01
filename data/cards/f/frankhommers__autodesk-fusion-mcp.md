@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankhommers/autodesk-fusion-mcp) · 个人维护
 
-**让 AI agent 通过 MCP 驱动 Autodesk Fusion CAD 会话的插件服务器**
+**在 Fusion 内运行的 MCP 服务器，让 AI agent 操作 CAD 会话**
 
-以 Autodesk Fusion 插件形式运行的独立 MCP 服务器，AI agent 通过 Streamable HTTP（127.0.0.1:8765/mcp）连接并操控 CAD 会话。仅依赖 Python 标准库与 Fusion SDK，通过 Custom Event / 工作队列将 HTTP 请求转发到 Fusion 主线程。提供 14 个 MCP 工具，包括通用 Fusion API 调用、在活动会话内执行 Python、视口捕获与相机控制、选择标注的认领/完成/释放工作流，以及脚本保存加载。支持 Windows 与 macOS，安装方式为发布 zip 解压或从源码克隆到 Fusion 插件目录。
+以 Autodesk Fusion 加载项形式运行的 MCP 服务器，AI 客户端通过 Streamable HTTP 连接本机 8765 端口驱动 CAD 会话。提供 14 个 MCP 工具：通用 Fusion API 调用、会话内执行 Python、视口读取/设置与截图、选中对象读取、脚本存取、API 文档检索等；另含选择标注系统，支持 claim/complete/release 的工作流与几何变更跟踪。仅用 Python 标准库与 Fusion SDK，无外部依赖。提供 Community Store、release zip、源码克隆三种安装方式，支持 Windows 与 macOS。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 原生实现 MCP Streamable HTTP 传输，保留多个旧协议版本客户端兼容
-- 14 个 MCP 工具：通用 API 调用、会话内执行 Python、视口捕获与控制
-- 选择标注工作流：claim/complete/release 原子认领、几何变更状态跟踪与 marker 机制
+- 14 个 MCP 工具覆盖 API 调用、Python 执行、视口控制与脚本管理
+- 原生实现 MCP Streamable HTTP，兼容多个协议版本客户端
+- 选择标注系统支持 agent 认领工作流与几何变更状态跟踪
 - 零外部依赖，仅用 Python 标准库与 Fusion SDK
 
 ## 适用场景
 
-- 让 Claude Desktop、Cursor 等 MCP 客户端直接操控我的 Fusion 建模会话
-- 通过自然语言让 agent 在 Fusion 中执行 Python 脚本完成自动化建模
-- 用选择标注给 agent 派发 CAD 编辑任务并跟踪完成情况
+- 让 Claude Desktop 或 Cursor 等 MCP 客户端自动化操作 Fusion 建模
+- 在 live CAD 会话中执行 AI 生成的 Python 脚本
+- 用标注系统把选中几何体交给 agent 处理并跟踪后续编辑
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:CAD/工程自动化
 
 ## 证据(README 行号)
 
 > L3: Standalone MCP server that runs inside Autodesk Fusion (formerly Autodesk
-> L4: Fusion 360) as an add-in. AI agents connect over **Streamable HTTP** -- the
 > L19: - **14 dedicated MCP tools** -- each with a clean, focused schema for better
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "frankhommers/autodesk-fusion-mcp 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-22", "2026-11-28", "2026-11-30"]
+    title "frankhommers/autodesk-fusion-mcp 星数(近 11 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-22", "2026-11-28", "2026-12-01"]
     y-axis "stars" 28 --> 44
-    line [32, 33, 35, 36, 37, 29, 39, 40, 41, 42, 43, 43]
+    line [33, 35, 36, 37, 29, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-10-28 32 → 2026-11-30 43（+11）
+2026-10-29 33 → 2026-12-01 43（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `44bad43e3858` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `7c2de2375c09` · [字段定义](../../DATASET.md)*

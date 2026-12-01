@@ -45,12 +45,12 @@ macOS menubar 应用，通过 Claude Code hooks 跟踪会话状态：当会话�
 ```mermaid
 xychart-beta
     title "msllrs/jattends 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-28 11 → 2026-11-30 11（+0）
+2026-10-29 11 → 2026-12-01 11（+0）
 
 
 ---

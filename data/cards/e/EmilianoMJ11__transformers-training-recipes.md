@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EmilianoMJ11/transformers-training-recipes 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-10-28 53 → 2026-11-30 53（+0）
+2026-10-29 53 → 2026-12-01 53（+0）
 
 
 ---

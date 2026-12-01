@@ -42,13 +42,13 @@ README 内容极简：声称提供一款追踪轮盘走势、分析统计数据�
 
 ```mermaid
 xychart-beta
-    title "IvoStellarander90361/Robrun-Roulette-AI-Analyzer-Statistics-Predictor-Tool-work 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30"]
+    title "IvoStellarander90361/Robrun-Roulette-AI-Analyzer-Statistics-Predictor-Tool-work 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 27 --> 63
-    line [30, 32, 60]
+    line [30, 32, 60, 60]
 ```
 
-2026-11-26 30 → 2026-11-30 60（+30）
+2026-11-26 30 → 2026-12-01 60（+30）
 
 
 ---

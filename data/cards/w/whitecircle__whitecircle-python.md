@@ -42,6 +42,18 @@
 > L6: and images against your Policies, and manage Policies and Conditions. Sync and async clients, typed responses.
 > L19: Requires Python 3.11+.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whitecircle/whitecircle-python 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-11-30 13 → 2026-12-01 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `23ecc24efa0a` · [字段定义](../../DATASET.md)*

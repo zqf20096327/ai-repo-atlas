@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheDesignFounder/DreamLayer-Eval 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-15", "2026-11-30"]
+    title "TheDesignFounder/DreamLayer-Eval 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-15", "2026-11-30", "2026-12-01"]
     y-axis "stars" 411 --> 414
-    line [412, 413, 412]
+    line [412, 413, 412, 412]
 ```
 
-2026-10-28 412 → 2026-11-30 412（+0）
+2026-10-29 412 → 2026-12-01 412（+0）
 
 
 ---

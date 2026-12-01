@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "matheusmongarde/pagecraft 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "matheusmongarde/pagecraft 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 10 --> 36
-    line [12, 34]
+    line [12, 34, 34]
 ```
 
-2026-11-29 12 → 2026-11-30 34（+22）
+2026-11-29 12 → 2026-12-01 34（+22）
 
 
 ---

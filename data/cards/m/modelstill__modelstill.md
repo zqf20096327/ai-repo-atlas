@@ -42,6 +42,18 @@
 > L24: |Run regression checks on every prompt and model update|`modelstill report gate` compares the candidate with the ac
 > L95: - **Eval tools** such as promptfoo, DeepEval and Inspect score outputs. ModelStill records their
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "modelstill/modelstill 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `7306ce34c025` · [字段定义](../../DATASET.md)*

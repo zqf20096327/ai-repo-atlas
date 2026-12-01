@@ -41,6 +41,18 @@ Apixo 是一个 LLM API 聚合服务：通过单一 key 提供兼容 OpenAI（/v
 > L87: - 🧾 **Both API formats** — `/v1/chat/completions`, `/v1/responses` and `/v1/messages`. Streaming, tool calling, ima
 > L136:  This repository contains documentation and examples only. It is not the source code of the service. ⭐ Star it to 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "medali047/uncensored-ai-api 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-30 6 → 2026-12-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ffdd4c205e99` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MahdiKordian/DigitVision 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-30"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "MahdiKordian/DigitVision 星数(近 2 点)"
+    x-axis ["2026-10-27", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-10-26 3 → 2026-11-30 4（+1）
+2026-10-27 4 → 2026-12-01 4（+0）
 
 
 ---

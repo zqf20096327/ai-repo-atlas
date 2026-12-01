@@ -2,9 +2,9 @@
 
 ⭐ 48 · C# · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Avazbek22/DevProjex) · [官网](https://github.com/Avazbek22/DevProjex) · 个人维护
 
-**把文件夹/Git 仓库变成脱敏、省 token 的 AI 上下文的桌面/TUI/CLI/MCP 工具**
+**为 Claude Code 等 coding agent 提供低 token、脱敏代码上下文的 MCP 服务器**
 
-面向使用 AI 编码代理（Claude Code、Codex、Cursor 等）的开发者：将任意本地目录或 Git 仓库转为可勾选、可预览（含 token 估算）的上下文，导出为 ASCII/Markdown/JSON/XML 或文件夹/ZIP 项目副本，也可通过只读 MCP 服务器（8 个工具、Live Context 跟随勾选）供代理读取。内置 Smart Ignore、秘密/隐私数据掩码（MCP 侧不可关闭）、代码压缩、Git 范围限定与代理会话日志。桌面应用跨三平台发布，CLI/TUI/MCP 可经 npm 或 NuGet 直接运行，本地优先、无遥测。
+DevProjex 由本地 MCP 服务器、桌面应用（Avalonia）、Terminal Workspace 与 CLI 组成，将代码库转为 token 高效的上下文供 AI agent 读取。默认提供 6 个只读工具（全量 9 个），包括代码搜索、基于真实 import 的依赖图、Git diff、大文件大纲分读、pack_context 按 max_tokens 打包；自动掩蔽 secrets 与可选 PII，Live Context 用勾选文件控制 agent 焦点，agent journal 记录会话读取内容。README 自报基准数据对比 Repomix 与 Claude Code 内置工具。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 桌面应用、Terminal Workspace、CLI 与只读 MCP 服务器共用同一引擎与掩码管线
-- Live Context：桌面端勾选文件即成为代理下一次调用的焦点
-- 秘密/PII 掩码、Smart Ignore、代码压缩与 20 语言包注释清理
-- 代理会话日志记录每次调用的路径、token 与被掩码值
+- 本地 MCP 服务器提供 6-9 个只读工具（搜索/依赖图/diff/打包），不改文件
+- Secrets 与 PII 在所有导出与 MCP 响应中原位掩蔽
+- Live Context：桌面应用勾选文件即时成为 agent 焦点
+- 代码压缩保留签名、清空函数体，约 3× 缩小
 
 ## 适用场景
 
-- 给 ChatGPT/Claude 对话粘贴干净、脱敏的项目上下文
-- 让 Claude Code/Codex/Cursor 通过只读 MCP 服务器按勾选范围读代码
-- CI 中当秘密即将泄漏进打包上下文时使构建失败
-- 从大型代码库只抽取单个模块供 AI 使用
+- 让 Claude Code/Codex/Cursor 通过 MCP 高效读取大型代码库
+- CI 中检测 secrets 是否会泄漏进打包上下文
+- 为 ChatGPT 等聊天模型准备脱敏的 code-to-prompt 输入
+- 受限环境中替代远程索引/IDE 插件获取干净上下文
 
 ## 场景标签
 
- · 领域:开发者工具/AI 上下文工程
+ · 领域:开发者工具/AI 编码基础设施
 
 ## 证据(README 行号)
 
-> L9: DevProjex turns any folder or Git repository into clean context for AI. Paste it into ChatGPT or Claude, or let Clau
-> L109: DevProjex ships a built-in **secure Model Context Protocol server**, on the official C# MCP SDK, that turns any lo
-> L83: * **Read-only MCP server:** eight tools for any MCP client, on the same engine as the desktop app.
+> L17: DevProjex is a local MCP server, desktop app, and CLI. It gives your coding agent code search, a dependency graph, 
+> L84: * **MCP server:** six tools by default and all nine with `--tool-set full`, for any MCP client.
+> L120: DevProjex ships a built-in **secure Model Context Protocol server**, on the official C# MCP SDK. It turns any loca
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Avazbek22/DevProjex 星数(近 11 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-01"]
     y-axis "stars" 36 --> 49
     line [38, 39, 37, 40, 41, 43, 45, 46, 47, 48, 48]
 ```
 
-2026-10-28 38 → 2026-11-30 48（+10）
+2026-10-29 38 → 2026-12-01 48（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e1d556399a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `f298ba2ddf31` · [字段定义](../../DATASET.md)*

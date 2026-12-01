@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/UoA-CARES/cares_reinforcement_learning) · 组织维护
 
-**面向研究与机器人的模块化强化学习训练评测框架**
+**面向机器人研究的模块化强化学习训练与评估框架**
 
-由奥克兰大学 CARES 团队维护的强化学习框架，提供跨价值型、策略型与多智能体算法的统一接口，用于在同一代码库中训练、评测与比较 RL 算法。包装 DeepMind Control Suite、Gymnasium、Game Boy 模拟器、无人机、F1Tenth、SMAC、MPE2 等环境，通过 cares-rl CLI 进行训练、多种子并行、迁移学习、断点恢复、测试与绘图，并提供统计分析管线生成论文级表格与 PDF 报告。面向研究与真实机器人应用设计，定位为团队内部工具但开放贡献。安装采用 git clone 源码加 pip/uv 方式；resume 功能标注为实验性且不能完整恢复训练状态。
+模块化 RL 框架，提供 value-based、policy-based 与 multi-agent 方法的统一接口，支持在单一代码库内对比不同算法。通过 cares-rl CLI 完成 train/test/resume/transfer/evaluate，附带 cares-rl-plot 绘图与 cares-rl-stats 统计分析管线（含出版物表格与 PDF 报告）。封装 DeepMind Control Suite、Gymnasium、SMACv2、MPE2、无人机与 F1Tenth 等环境；训练数据按可配置模板落盘。由奥克兰大学 CARES 团队开发，MIT 许可，文档分用户/开发者/概念三部分。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 统一抽象下支持价值型、策略型与多智能体 RL 算法
-- 包装 DMCS/Gymnasium/GameBoy/Drone/F1Tenth/SMAC/MPE2 等多种环境
-- cares-rl CLI 覆盖训练、多种子并行、迁移、恢复、测试与绘图
-- cares-rl-stats 统计分析管线生成发表用表格与 PDF 报告
+- 统一接口覆盖 value-based、policy-based 与 multi-agent 算法
+- cares-rl CLI 支持 train/test/resume/transfer/evaluate 及多 seed 并行
+- cares-rl-stats 输出任务级汇总、出版物表格与 PDF 报告
+- 封装 DM Control、Gymnasium、SMACv2、MPE2、无人机与 F1Tenth 等环境
 
 ## 适用场景
 
-- 在统一接口下训练和比较多种 RL 算法
-- 对无人机、F1Tenth 赛车等机器人任务做强化学习实验
-- 复现实验结果并生成论文级统计表格与图表
+- 在 Gymnasium/DM Control 中训练并评估 RL 算法
+- 用统一接口横向对比不同 RL 方法
+- 训练 CrazyFly 无人机导航或 F1Tenth 自动驾驶赛车策略
+- 从既有 checkpoint 做迁移训练并统计实验结果
 
 ## 场景标签
 
-`强化学习` `模型评测` · 领域:评测与运维
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "UoA-CARES/cares_reinforcement_learning 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-10-28 42 → 2026-11-30 43（+1）
+2026-10-29 42 → 2026-12-01 43（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5eecaf0b99e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a4bed5801501` · [字段定义](../../DATASET.md)*

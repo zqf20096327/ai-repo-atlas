@@ -2,9 +2,9 @@
 
 ⭐ 47 · PHP · MIT · 推送 2026-11-22 · [GitHub](https://github.com/symfony/ai-mate) · [官网](https://symfony.com/packages/ai-mate) · 组织维护
 
-**Symfony 项目的 CLI 开发助手：为编码 agent 暴露项目感知工具**
+**给 Symfony 项目的编码 Agent 暴露项目感知开发工具的 CLI**
 
-Symfony 官方 Mate 组件，提供命令行工具 vendor/bin/mate，将项目感知的开发工具（profiler 资源读取、调试、技能安装等）暴露给编码 agent（Claude Code、Codex、Cursor 等）与开发者。Agent 直接执行 mate 命令，工具 schema 通过 --help/tools:inspect 按需读取而非预加载；支持 --format=json 机器可读输出。附带 composer 插件，在 composer install/update 后自动刷新扩展发现。README 声明这是开发工具，不用于生产环境。通过 composer require --dev 安装。
+Mate 是 Symfony AI 的组件之一，提供命令行工具 vendor/bin/mate，向编码 Agent（Claude Code、Codex、Cursor 等）和开发者暴露项目感知的开发工具与资源。Agent 按需通过 --help/tools:inspect 读取工具 schema，支持工具列表/调用、资源读取、技能安装与校验，并可用 --format=json 输出机器可读结果。随包附带 Composer 插件，在 composer install/update 后自动刷新扩展发现。定位为开发工具，不用于生产，向后兼容承诺仅覆盖 CLI 接口、工具/资源定义与扩展点。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Symfony 官方 Mate 组件，提供命令行工具 vendor/bin/mate，将项目�
 
 ## 能力要点
 
-- CLI 工具暴露 Symfony profiler 读取、调试与技能管理等开发工具
-- 工具 schema 按需读取（--help / tools:inspect），非预加载
-- --format=json 机器可读输出，面向编码 agent 集成
-- 附带 composer 插件，install/update 后自动刷新扩展发现
+- 向编码 Agent 暴露项目感知的工具与资源，支持按需读取 schema
+- tools/resources/debug/skills 命令支持 --format=json 机器可读输出
+- 附带 ai-mate-composer-plugin 自动刷新扩展发现
+- 提供 #[MateTool]/#[MateResource] 等扩展点供自定义
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等编码 agent 直接调用 Symfony 项目调试与 profiler 工具
-- 开发者通过 CLI 查询与调用 Symfony 项目感知的开发工具
-- 为编码 agent 生成集成指令文件（AGENT_INSTRUCTIONS.md）
+- 让 Claude Code/Cursor 等编码 Agent 调用 Symfony 项目专有开发工具
+- 在 CLI 中查看与读取 Symfony profiler 数据资源
+- 安装与校验社区扩展的 Mate 技能
 
 ## 场景标签
 
- · 领域:开发工具/PHP 生态
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ Symfony 官方 Mate 组件，提供命令行工具 vendor/bin/mate，将项目�
 ```mermaid
 xychart-beta
     title "symfony/ai-mate 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-01"]
     y-axis "stars" 41 --> 48
     line [42, 43, 42, 44, 46, 47, 47]
 ```
 
-2026-10-28 42 → 2026-11-30 47（+5）
+2026-10-29 42 → 2026-12-01 47（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `580024a57917` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `682df9b9d8a1` · [字段定义](../../DATASET.md)*

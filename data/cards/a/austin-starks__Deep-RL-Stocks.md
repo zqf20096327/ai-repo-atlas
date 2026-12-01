@@ -40,6 +40,18 @@
 > L5: This repository intends to leverage the power of Deep Reinforcement Learning for the Stock Market. The algorithm is 
 > L20: python main.py
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "austin-starks/Deep-RL-Stocks 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 177 --> 179
+    line [178, 178]
+```
+
+2026-11-30 178 → 2026-12-01 178（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ddd2f7980834` · [字段定义](../../DATASET.md)*

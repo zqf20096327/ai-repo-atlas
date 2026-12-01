@@ -42,6 +42,18 @@ ModCrafting 为 Claude Code、Codex、Cursor 等 26 个具名 AI 编码 Agent �
 > L153: - **MCP 后端** — 一个自包含的 `dist/mcp-server.js`（只用 Node 内置模块），通过 stdio 通信，同时承载 43 个 MCP 工具和工作台。
 > L95: 安装器支持 **26 个具名宿主 + generic**，每个宿主都按它官方文档确认过的方式写入，不会瞎猜路径。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newstarbar/ModCrafting 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-11-30 22 → 2026-12-01 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5ab54f084f60` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 6 --> 26
     line [7, 25, 25]
 ```
 
-2026-11-28 7 → 2026-11-30 25（+18）
+2026-11-28 7 → 2026-12-01 25（+18）
 
 
 ---

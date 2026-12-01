@@ -1,1 +1,81 @@
-{"fn": "chenx5452321/ysm-ai-engine", "sha": "7d05d91ac4e3", "source": "readme", "identity": {"one_liner": "供 AI Agent 用纯 Python 代码程序化生成 Minecraft YSM 模型的引擎", "review": "面向 AI 编程助手（Antigravity、Claude Code、Cursor、Codex 等）的开源 Minecraft Yes Steve Model (YSM) 研发框架，让 AI 无需打开 Blockbench 图形界面即可完成建模全流程：三视图定量分析、程序化体素建模与 UV 自动装箱、零 GPU 的 SSAO 离线软渲染与 50/50 叠图自检、WebGL2 浏览器实时预览、YSM 2.6.0 合规校验，并一键打包 .zip 与 .bbmodel。内置 prompts/AGENT_GUIDE.md 与 SKILL.md 供 Agent 读取，README 另给出驱动该工作流的 LLM 选型实测参考。", "highlights": ["从三视图分析到校验打包的端到端程序化建模流水线（6 个 CLI 命令）", "纯 NumPy + PIL 的零 GPU SSAO 软渲染器与 50/50 叠图对齐自检", "零第三方 JS 库的 WebGL2 浏览器 3D 预览台，支持 .zip/.bbmodel 拖拽", "内置 Agent 协作规范 prompts/AGENT_GUIDE.md 与 SKILL.md"], "use_cases": ["让 AI 编程助手根据角色三视图直接生成可导入 Minecraft 的 YSM 模型", "不开 Blockbench，用 Python 脚本批量建模并做合规校验", "浏览器实时预览并逐骨骼调整 YSM 模型姿态与动画"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "none", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["Minecraft建模", "程序化生成", "AI Agent协作", "3D渲染", "游戏模组"], "domain": "游戏/内容创作工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["全中文 README", "面向 Minecraft YSM 模组中文社区生态"]}, "trust": {"confidence": "mid", "evidence": ["L16: **YSM AI Engine** 是一套面向 AI 编程助手（Antigravity、Claude Code、Cursor、Codex 等）及程序化建模工作流的开源 **Minecraft Yes Steve Model (YSM)** ", "L57: |**🤖 AI Agent 协作规范** `prompts/`|内置 `prompts/AGENT_GUIDE.md` 与 `prompts/SKILL.md`，让 AI 直接掌握 Bedrock 旋转正负号、独立眼部图层、分层片状发丝与 ", "L61: 环境要求：**Python 3.9+**（仅需轻量依赖 `numpy` 与 `pillow`）。"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-11-30", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "chenx5452321/ysm-ai-engine",
+ "sha": "7d05d91ac4e3",
+ "source": "readme",
+ "identity": {
+  "one_liner": "供 AI Agent 用纯 Python 代码程序化生成 Minecraft YSM 模型的引擎",
+  "review": "面向 AI 编程助手（Antigravity、Claude Code、Cursor、Codex 等）的开源 Minecraft Yes Steve Model (YSM) 研发框架，让 AI 无需打开 Blockbench 图形界面即可完成建模全流程：三视图定量分析、程序化体素建模与 UV 自动装箱、零 GPU 的 SSAO 离线软渲染与 50/50 叠图自检、WebGL2 浏览器实时预览、YSM 2.6.0 合规校验，并一键打包 .zip 与 .bbmodel。内置 prompts/AGENT_GUIDE.md 与 SKILL.md 供 Agent 读取，README 另给出驱动该工作流的 LLM 选型实测参考。",
+  "highlights": [
+   "从三视图分析到校验打包的端到端程序化建模流水线（6 个 CLI 命令）",
+   "纯 NumPy + PIL 的零 GPU SSAO 软渲染器与 50/50 叠图对齐自检",
+   "零第三方 JS 库的 WebGL2 浏览器 3D 预览台，支持 .zip/.bbmodel 拖拽",
+   "内置 Agent 协作规范 prompts/AGENT_GUIDE.md 与 SKILL.md"
+  ],
+  "use_cases": [
+   "让 AI 编程助手根据角色三视图直接生成可导入 Minecraft 的 YSM 模型",
+   "不开 Blockbench，用 Python 脚本批量建模并做合规校验",
+   "浏览器实时预览并逐骨骼调整 YSM 模型姿态与动画"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "none",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "Minecraft建模",
+   "程序化生成",
+   "AI Agent协作",
+   "3D渲染",
+   "游戏模组"
+  ],
+  "domain": "编码与开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "code-generation"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "面向 Minecraft YSM 模组中文社区生态"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L16: **YSM AI Engine** 是一套面向 AI 编程助手（Antigravity、Claude Code、Cursor、Codex 等）及程序化建模工作流的开源 **Minecraft Yes Steve Model (YSM)** ",
+   "L57: |**🤖 AI Agent 协作规范** `prompts/`|内置 `prompts/AGENT_GUIDE.md` 与 `prompts/SKILL.md`，让 AI 直接掌握 Bedrock 旋转正负号、独立眼部图层、分层片状发丝与 ",
+   "L61: 环境要求：**Python 3.9+**（仅需轻量依赖 `numpy` 与 `pillow`）。"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-11-30",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

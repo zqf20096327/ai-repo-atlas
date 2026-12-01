@@ -46,12 +46,12 @@ Draive 是由 Miquido 开发的 Python 框架，面向开发者构建 LLM agent 
 ```mermaid
 xychart-beta
     title "miquido/draive 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-10-28 111 → 2026-11-30 111（+0）
+2026-10-29 111 → 2026-12-01 111（+0）
 
 
 ---

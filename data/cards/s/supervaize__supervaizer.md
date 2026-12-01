@@ -45,12 +45,12 @@ Python 控制器 SDK，实现 A2A 协议的发现、Agent Card、JSON-RPC 控制
 ```mermaid
 xychart-beta
     title "supervaize/supervaizer 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-28 15 → 2026-11-30 15（+0）
+2026-10-29 15 → 2026-12-01 15（+0）
 
 
 ---

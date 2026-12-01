@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhijiewong/openharness 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "zhijiewong/openharness 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 99 --> 102
-    line [100, 101]
+    line [100, 101, 101]
 ```
 
-2026-10-28 100 → 2026-11-30 101（+1）
+2026-10-29 100 → 2026-12-01 101（+1）
 
 
 ---

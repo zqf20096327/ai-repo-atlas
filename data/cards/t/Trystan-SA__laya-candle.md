@@ -47,12 +47,12 @@ Laya 的纯 Rust 移植版，基于 candle 加载 Hugging Face Hub 上的检查�
 ```mermaid
 xychart-beta
     title "Trystan-SA/laya-candle 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-28 10 → 2026-11-30 11（+1）
+2026-10-29 10 → 2026-12-01 11（+1）
 
 
 ---

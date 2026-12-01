@@ -43,12 +43,12 @@ Gautam N Chipkar（SGBIT 在读 AI & Data Science 学生）的个人 GitHub Prof
 ```mermaid
 xychart-beta
     title "gee-46/gee-46 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-28 12 → 2026-11-30 13（+1）
+2026-10-29 12 → 2026-12-01 13（+1）
 
 
 ---

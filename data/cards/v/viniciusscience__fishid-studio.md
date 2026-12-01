@@ -1,10 +1,10 @@
 # viniciusscience/fishid-studio
 
-⭐ 41 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/viniciusscience/fishid-studio) · [官网](https://fishid.tech) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/viniciusscience/fishid-studio) · [官网](https://fishid.tech) · 个人维护
 
-**面向科研与渔业的海水鱼种自动识别与视频生物测量平台**
+**面向渔业与科研的海洋鱼类识别、跟踪与体长测量平台**
 
-源自 UNIVALI 应用计算硕士研究的开源计算机视觉平台：基于 Keras ConvNeXt-Tiny 模型识别 10 种大型洄游海水鱼（6,200+ 图像训练），输出俗名、学名与 Top-3 概率；通过 YOLO-World+SAM 2.1 自动分割、ByteTrack 多目标追踪实现电子监控（EM）场景下的个体计数、体长测量（px↔cm 标定）与误差估计；前端为 Streamlit+PixiJS v8 的 WebGL 水族馆界面，后端 FastAPI，经 .env 配置本地/S3/GCS 存储后端，Docker 部署。模型结果定位为科研决策辅助，不替代官方分类报告。
+源自 UNIVALI 应用计算硕士研究的开源计算机视觉平台，通过照片、手机摄像头和视频自动识别 10 种大型洄游海洋鱼类（Top-3 概率排序、学名与分类信息）。核心机制：Keras ConvNeXt-Tiny 分类、YOLO-World + SAM 2.1 自动分割、ByteTrack 多目标跟踪、Grad-CAM 可解释性；电子监测（EM）模块对渔船甲板视频做个体计数、px↔cm 校准的体长测量与误差估计。通过 Docker Compose 部署，前端为 Streamlit + PixiJS WebGL，后端 FastAPI，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- ConvNeXt-Tiny 分类 10 种洄游鱼类，含 Top-3 概率与 Grad-CAM 可解释性
-- EM 管线：ByteTrack 计数、SAM 2.1 脊柱曲线体长测量与 ±% 误差估计
-- Streamlit+PixiJS v8 WebGL 水族馆界面，支持手机相机拍摄上传
-- 可持续学习模块按清晰度/亮度/对比度过滤并区分人工复核照片
+- 10 种中上层鱼类识别，训练集 6,200+ 图像
+- 电子监测管线：计数、体长测量（±% 误差）、px↔cm 交互校准
+- YOLO-World + SAM 2.1 自动分割与 ByteTrack 视频跟踪
+- 提供训练、分割、跟踪、基准实验的可复现脚本套件
 
 ## 适用场景
 
-- 对渔船甲板视频做电子监控审核与个体计数
-- 野外用手机拍照快速识别大型洄游鱼种
-- 科研场景下标注追踪轨迹并生成 YOLO 自动标签
+- 渔船电子监测（EM）视频的物种识别与卸货审计
+- 海洋科研中的鱼类体长生物测量
+- 手机拍照快速识别中上层鱼类物种
+- 用自有物种数据在 Colab 上训练定制模型
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L24: **FishID Studio** é uma plataforma aberta de visão computacional voltada à **identificação automatizada de grandes 
-> L28: Identificação inteligente de **10 grandes espécies pelágicas migratórias** (atuns, agulhões, espadarte e dourado-do
-> L83: - **📊 Monitoramento Eletrônico (EM) — Contagem & Biometria:** aba dedicada no FishID Studio para auditar vídeos lon
+> L33: **FishID Studio** é uma plataforma aberta de visão computacional voltada à **identificação automatizada de grandes 
+> L37: Identificação inteligente de **10 grandes espécies pelágicas migratórias** (atuns, agulhões, espadarte e dourado-do
+> L92: - **📊 Monitoramento Eletrônico (EM) — Contagem & Biometria:** aba dedicada no FishID Studio para auditar vídeos lon
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "viniciusscience/fishid-studio 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "viniciusscience/fishid-studio 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 18 --> 43
-    line [20, 26, 33, 34, 38, 41]
+    line [20, 26, 33, 34, 38, 41, 41]
 ```
 
-2026-11-25 20 → 2026-11-30 41（+21）
+2026-11-25 20 → 2026-12-01 41（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `c68d2912f9f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `04e37c901164` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L74: A Bot is a T3 thread, so it runs on whatever T3 Code runs: Claude, Codex, Cursor, Grok Build, OpenCode, Antigravity
 > L104: The browser app talks only to a small Node gateway, and the gateway talks to T3 Code. There is no database: a Bot 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swk-tools/threebot 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
+```
+
+2026-11-30 63 → 2026-12-01 63（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2852963b0bbe` · [字段定义](../../DATASET.md)*

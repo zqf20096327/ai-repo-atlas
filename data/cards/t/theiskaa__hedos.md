@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/theiskaa/hedos) · [官网](https://hedos.ai) · 个人维护
 
-**本地模型的统一发现、安装与无头服务引擎（单二进制+HTTP 网关）**
+**本地模型的 headless 运行与 HTTP 网关：扫描、安装并统一供服**
 
-hedos 是一个 Rust 编写的单二进制引擎，扫描本机已有的模型存储（Ollama store、Hugging Face 缓存、LM Studio 库、散落的 GGUF/safetensors 文件）并集中列管，为每个模型匹配合适的运行时（llama-server、Ollama、OpenAI 兼容端点、Python sidecar、Apple Intelligence 等）。内置绑定回环地址的 OpenAI/Ollama/Anthropic 兼容 HTTP 网关，编辑器、脚本或 agent 可直接接入；支持拉取新模型（写入各平台原生存储）、TUI 界面、启动 Claude Code/Aider 等 coding harness。限制：网关不要求 token 且仅限 loopback；部分运行时需自装 uv/llama-server/Ollama；Apple Intelligence 桥接库仅源码构建可得。面向在本地管理多来源模型的开发者。
+面向本地已有模型的无界面引擎：扫描机器上的 Ollama 存储、Hugging Face 缓存、LM Studio 库与散落的 GGUF/safetensors 文件并统一编目，不移动物理文件；按模型解析到 llama-server、Ollama、OpenAI 兼容端点或 Python sidecar（mlx-lm、diffusers、whisper 等）运行。单二进制加本地 HTTP 网关，兼容 OpenAI/Ollama/Anthropic API 格式，另提供终端 shelf 界面与 coding harness 一键启动。网关绑定 loopback 且不要求 token，README 提示保持本机使用。
 
 ## 筛选速览
 
@@ -15,44 +15,45 @@ hedos 是一个 Rust 编写的单二进制引擎，扫描本机已有的模型�
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 扫描多来源模型存储并统一列管，不移动权重文件
-- 单二进制内嵌 OpenAI/Ollama/Anthropic 兼容的本地 HTTP 网关（127.0.0.1:43367）
-- 按模型自动匹配运行时并展示上下文长度、chat 模板、工具调用能力
-- hedos launch 免配置对接 Claude Code、OpenCode、Aider、Goose、Crush
+- 扫描多来源本地模型并统一编目，不移文件、不建自有权重目录
+- 按模型解析运行时：llama.cpp 内置、Ollama 可选、Python sidecar 经 uv 构建环境
+- 本地网关兼容 OpenAI、Ollama、Anthropic 三种 API 格式
+- hedos launch 一键启动 Claude Code/OpenCode/Aider/Goose/Crush 等编码 harness
 
 ## 适用场景
 
-- 把散落在 Ollama/HF 缓存/LM Studio 的本地模型集中到一个入口管理
-- 让本机任意编辑器或脚本通过统一网关访问本地模型
-- 为本地模型一键拉起 coding harness 做代码工作
+- 把散落在各存储里的本地模型汇总到一个列表统一调用
+- 给编辑器、脚本或本机 agent 提供 OpenAI 兼容的本地模型端点
+- 用一条命令让编码 harness 接上本地模型
+- 转写音频、看图问答、测试模型在本机的内存适配度与速度
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` `模型网关` `语音识别` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: hedos is a headless engine for the local models already on your machine. It finds them wherever they live, installs
 > L15: Each model is resolved to the runtime that serves it: llama-server, Ollama, an OpenAI-compatible endpoint, or a man
-> L113: ## The gateway
+> L116: `hedos serve` binds an OpenAI-, Ollama-, and Anthropic-compatible HTTP server to loopback (`127.0.0.1:43367` by de
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "theiskaa/hedos 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-10-28 56 → 2026-11-30 57（+1）
+2026-10-29 56 → 2026-12-01 57（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `85a5e698060d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `753e64e00182` · [字段定义](../../DATASET.md)*

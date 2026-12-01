@@ -40,6 +40,18 @@
 > L14: **A production-ready, 100% self-hosted AI Sales, Marketing Automation & Lead Engine.**
 > L24: * 🔒 **100% On-Device & Private:** Powered locally by **Ollama** (`qwen2.5:3b`, `llama3`, etc.) running on Apple Sil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fsferdows/OpenJarvis-Marketing-AI 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8b37c829ce8c` · [字段定义](../../DATASET.md)*

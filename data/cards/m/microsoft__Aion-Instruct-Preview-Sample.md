@@ -2,9 +2,9 @@
 
 ⭐ 48 · PowerShell · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/microsoft/Aion-Instruct-Preview-Sample) · 组织维护
 
-**在 Copilot+ PC 上运行 Aion Instruct 端侧模型的 WinUI 3 示例聊天应用**
+**Windows Copilot+ PC 上运行 Aion Instruct 端侧模型的示例聊天应用**
 
-微软提供的 WinUI 3 桌面示例应用，用于开发者验证 Aion Instruct Preview 端侧语言模型栈：在 ARM64 Snapdragon 与 x64 Intel Lunar Lake Copilot+ PC 上运行设备端推理，包含 Chat、图像描述、文本智能（摘要/改写/转表格，用内置任务适配器）与 LoRA 验证四个独立标签页。Bootstrap.ps1 脚本安装 Windows App Runtime、模型框架与 SDK NuGet 并构建启动。包仅供开发者验证，不得分发给最终用户；无 CPU 回退，性能为预览测量值。
+WinUI 3 桌面示例应用，在 ARM64 Snapdragon、x64 Intel Lunar Lake 与 x64 AMD Ryzen AI Copilot+ PC 上运行 AionInstructPreview 端侧语言模型，提供聊天、图片描述、文本智能与 LoRA 验证四个标签页；流式输出并显示首响应延迟与更新速率。仅面向开发者验证，明确禁止交付给终端用户；要求 NPU 执行提供程序（QNN/OpenVINO/VitisAI），无 CPU 回退；输出含符合 EU AI Act 的隐形水印。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 端侧 LLM 推理：文本流式输出并显示首字延迟与每秒更新数
-- 四个标签页：Chat / 图像描述 / 文本智能（内置任务适配器）/ LoRA 验证
-- 可加载开发者训练的 LoRA 适配器进行基础模型与适配模型对比
-- Bootstrap.ps1 一键检查运行时、下载框架与 SDK 并构建启动
+- 四个独立功能：聊天、图片描述、文本智能、LoRA 验证
+- 文本智能内置摘要/改写/转表格等任务适配器
+- 加载本地 safetensors LoRA 并做基础模型与 LoRA 对比
+- Bootstrap.ps1 一键安装运行时、构建并启动应用
 
 ## 适用场景
 
-- 在 Copilot+ PC 上验证 Aion Instruct 模型栈的设备端推理
-- 验证自训 LoRA 适配器与 Aion Instruct 的结构兼容性并对比输出
-- 测试文本智能内置技能（摘要、改写、转表格）的效果
+- 在 Copilot+ PC 上验证 Aion Instruct 模型栈的行为与流式表现
+- 加载自己训练的 LoRA 适配器与基础模型对比生成结果
+- 为自有应用接入 Aion Instruct Preview 做前期开发验证
 
 ## 场景标签
 
-`聊天机器人` `多模态` `AI 写作` · 领域:对话与助手
+ · 领域:端侧 AI 推理/开发者示例
 
 ## 证据(README 行号)
 
 > L3: A WinUI 3 desktop chat app that runs against the **AionInstructPreview** on-device language model on
+> L4: ARM64 Snapdragon, x64 Intel Lunar Lake, and x64 AMD Ryzen AI Copilot+ PCs. Text chunks stream into the bubble as
 > L8: Four independent tabs: **Chat**, **Describe image**, **Text intelligence**, and **LoRA validation**.
-> L30: > This package is exclusively for developer validation of the new Aion Instruct model stack. It
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/Aion-Instruct-Preview-Sample 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-30"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-01"]
     y-axis "stars" 36 --> 49
     line [37, 38, 37, 39, 40, 41, 42, 44, 45, 48, 48]
 ```
 
-2026-10-27 37 → 2026-11-30 48（+11）
+2026-10-28 37 → 2026-12-01 48（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cc6fae2740c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e798d66ac3a0` · [字段定义](../../DATASET.md)*

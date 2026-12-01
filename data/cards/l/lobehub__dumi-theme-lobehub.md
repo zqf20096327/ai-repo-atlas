@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lobehub/dumi-theme-lobehub 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "lobehub/dumi-theme-lobehub 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 65 --> 68
-    line [66, 67]
+    line [66, 67, 67]
 ```
 
-2026-10-28 66 → 2026-11-30 67（+1）
+2026-10-29 66 → 2026-12-01 67（+1）
 
 
 ---

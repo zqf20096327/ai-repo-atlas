@@ -44,12 +44,12 @@ Polyaxon 官方配套的教程代码仓库，提供在 Polyaxon 集群内调度�
 ```mermaid
 xychart-beta
     title "polyaxon/polyaxon-examples 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-10-28 67 → 2026-11-30 67（+0）
+2026-10-29 67 → 2026-12-01 67（+0）
 
 
 ---

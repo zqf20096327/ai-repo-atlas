@@ -1,10 +1,10 @@
 # justin13601/ACES
 
-⭐ 51 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/justin13601/ACES) · [官网](https://eventstreamaces.readthedocs.io/en/latest/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/justin13601/ACES) · [官网](https://eventstreamaces.readthedocs.io/en/latest/) · 组织维护
 
-**从事件流 EHR 数据中按 YAML 配置提取任务队列的 Python 库**
+**为医疗研究者从事件流 EHR 数据自动提取任务队列的 Python 库**
 
-ACES 是一个 Python 库，面向研究人员与开发者，用于从事件流格式的时间序列数据（如电子健康记录 EHR）中提取任务特定队列。用户通过 YAML 任务配置文件定义谓词（plain/derived/特殊谓词）与时间或事件界定的窗口及触发事件，无需复杂数据框查询即可筛选满足条件的受试者并输出窗口边界与谓词计数。直接支持 MEDS 与 ESGPT 两种数据标准，也支持任意 schema 的自制谓词数据框；提供 aces-cli 命令行与 Python API 两种执行方式，附 6 个常见任务的示例配置。
+ACES（Automatic Cohort Extraction System）是一个 Python 库，用于从事件流格式的时间序列数据集（如电子健康记录 EHR）中提取任务特定的研究队列。用户以 YAML 配置文件定义谓词、触发事件与时间窗口约束，库据此查询数据集，输出满足条件的受试者数据框及各窗口起止时间戳与谓词计数。支持 MEDS 与 ESGPT 两种数据标准，也支持任意自定义事件流 schema。提供 CLI（aces-cli）与 Python API 两种使用方式，附 6 个常见任务的示例配置。面向为模型训练准备数据的研究者与开发者和做回顾性分析的临床人员。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ACES 是一个 Python 库，面向研究人员与开发者，用于从事件流�
 
 ## 能力要点
 
-- YAML 配置定义谓词、触发事件与窗口，输出满足条件的受试者队列
-- 直接支持 MEDS 与 ESGPT 数据标准，并兼容任意 schema 的谓词数据框
-- 提供 plain/derived/特殊谓词（_ANY_EVENT/_RECORD_START/_RECORD_END）表达语言
-- 提供 aces-cli 与 Python API 两种执行方式及 6 个示例任务配置
+- YAML 配置语言定义谓词与窗口，无需复杂 dataframe 查询技能
+- 原生支持 MEDS 与 ESGPT 数据标准及任意自定义事件流 schema
+- 提供 aces-cli 命令行与 Python API 两种调用方式
+- 支持正则、多列/多值约束、派生谓词与静态变量约束
 
 ## 适用场景
 
-- 从 EHR 数据集中提取特定病种或人群的回顾性研究队列
-- 为基础模型训练定义 EHR 数据子集
-- 按任务（而非数据）构建基准测试队列（MEDS-DEV）
+- 为医疗基础模型训练定义并提取 EHR 数据子集
+- 临床回顾性研究按病种或人群提取定制队列
+- 基于任务而非数据的基准构建（配合 MEDS-DEV）
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ ACES 是一个 Python 库，面向研究人员与开发者，用于从事件流�
 ## 证据(README 行号)
 
 > L28: Automatic Cohort Extraction System (ACES) is a library that streamlines the extraction of task-specific cohorts fro
-> L30: There are diverse applications in healthcare and beyond. For instance, researchers can effortlessly define subsets 
+> L32: Currently, two data standards are directly supported: the Medical Event Data Standard (MEDS) standard and the Event
+> L41: pip install es-aces
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "justin13601/ACES 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-15", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-15", "2026-12-01"]
     y-axis "stars" 49 --> 52
     line [50, 51, 51]
 ```
 
-2026-10-28 50 → 2026-11-30 51（+1）
+2026-10-29 50 → 2026-12-01 51（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `8be813f2c003` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `c1279cdab983` · [字段定义](../../DATASET.md)*

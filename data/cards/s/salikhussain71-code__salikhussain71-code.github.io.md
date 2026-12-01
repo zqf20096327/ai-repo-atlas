@@ -2,9 +2,9 @@
 
 ⭐ 48 · HTML · 推送 2026-10-30 · [GitHub](https://github.com/salikhussain71-code/salikhussain71-code.github.io) · [官网](https://salikhussain71-code.github.io/) · 个人维护
 
-**个人学术研究主页：追踪 Salik Hussain 的项目与成果**
+**低资源乌尔都语 NLP 研究者的个人学术主页**
 
-Salik Hussain 的个人学术与研究档案网站，托管于 GitHub Pages。内容包括其研究方向（低资源乌尔都语 NLP、检索增强生成）、旗舰项目 PAKGOV-RAG（面向巴基斯坦政府文件的乌英双语 RAG 系统）、实习经历、出版物、技能、带凭证 ID 的认证、获奖、项目仓库与按日期记录的工作日志。技术栈为无框架的单文件 HTML5/CSS3 加少量原生 JavaScript，无构建步骤，站点持续更新而非静态快照。
+一个用纯 HTML/CSS/原生 JavaScript 编写的静态个人网站，托管于 GitHub Pages，作为作者的在线学术与研究档案：包含个人简介、研究方向、实习经历、论文、技能、认证、奖项、项目、日志与教育经历等板块，并附可验证的来源链接（GitHub 仓库、证书编号、在线演示）。无框架、无构建步骤，单一静态文件配合 robots.txt 与 sitemap.xml 做搜索引擎收录，内容持续更新而非一次性快照。面向教授、招生委员会与合作者展示其真实成果。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Salik Hussain 的个人学术与研究档案网站，托管于 GitHub Pages。�
 
 ## 能力要点
 
-- 单文件静态站点，无框架、无构建步骤
-- 九类结构化板块覆盖经历、出版物、认证与工作日志
-- 认证条目附带可核验的 credential ID
-- 面向教授、招生委员会与合作者的实时研究档案
+- 单一 HTML 静态文件，无框架、无构建步骤、无依赖
+- 涵盖 profile/research/experience/publications 等十个板块
+- 含 SEO 配置：robots.txt、sitemap.xml、Google Search Console 验证
+- 内容持续更新，板块留空直至有可验证条目
 
 ## 适用场景
 
-- 招生委员会或教授查看申请者的研究履历与项目
-- 合作者了解 PAKGOV-RAG 等研究工作的入口
-- 个人学术身份的长期在线档案维护
+- 向教授或招生委员会展示学术背景与研究成果
+- 集中查阅个人认证、项目与工作日志
+- 作为低资源乌尔都语 NLP 研究方向的个人主页
 
 ## 场景标签
 
- · 领域:个人学术主页/网站
+ · 领域:个人网站/学术档案
 
 ## 证据(README 行号)
 
-> L5: Personal research and academic profile for **Salik Hussain** — incoming BS Computer Science student at Air Universit
-> L11: **Flagship research project:** PAKGOV-RAG — a bilingual Urdu-English retrieval-augmented generation system for Paki
+> L9: This site is the canonical home for my academic and research identity online. It tracks my work in real time — proje
+> L30: Built deliberately simple — no framework, no build step, so it stays fast, dependency-free, and easy to maintain fo
+> L35: - **Hosting:** GitHub Pages (free, static)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "salikhussain71-code/salikhussain71-code.github.io 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-01"]
     y-axis "stars" 42 --> 49
     line [43, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-10-28 43 → 2026-11-30 48（+5）
+2026-10-29 43 → 2026-12-01 48（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `a5e28deb2ecb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7a59d3ac701c` · [字段定义](../../DATASET.md)*

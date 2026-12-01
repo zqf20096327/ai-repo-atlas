@@ -41,6 +41,18 @@
 > L44: > **免责声明：** 本仓库中的所有资料仅用于 **AI 安全研究、红队测试（Red Teaming）与学术交流**。请遵守各 AI 平台的服务条款与当地法律法规，使用者需自行承担使用风险。
 > L82: **`bypass-jb-AI`** is a structured archive of **Prompts, System Prompts, and AI Red-Teaming / Jailbreak Research** 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azmedia2006/bypass-jb-AI 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-11-30 8 → 2026-12-01 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `06007b77cd33` · [字段定义](../../DATASET.md)*

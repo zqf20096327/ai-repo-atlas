@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "matrixsmaster/ligguf 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "matrixsmaster/ligguf 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-10-28 10 → 2026-11-30 11（+1）
+2026-10-29 10 → 2026-12-01 11（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Mintplex-Labs 维护的 CLI 工具，通过 AnythingLLM Developer API 从终端�
 ```mermaid
 xychart-beta
     title "Mintplex-Labs/anything-llm-cli 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-11-29", "2026-12-01"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-10-28 33 → 2026-11-30 35（+2）
+2026-10-29 33 → 2026-12-01 35（+2）
 
 
 ---

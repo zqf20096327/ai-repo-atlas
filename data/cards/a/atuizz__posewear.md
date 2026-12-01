@@ -42,6 +42,18 @@
 > L85: ## 三种生图方式
 > L89: |**云端 API Key**|开箱即用，支持最新多图编辑模型|支持 OpenAI（`gpt-image-2.5` / `1`）、Gemini（`gemini-nano-banana-2.1` / `3.1`）、豆包 Seedre
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atuizz/posewear 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2376 --> 2378
+    line [2377, 2377]
+```
+
+2026-11-30 2,377 → 2026-12-01 2,377（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0cb24377334c` · [字段定义](../../DATASET.md)*

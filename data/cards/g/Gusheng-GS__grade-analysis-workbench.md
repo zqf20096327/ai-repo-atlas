@@ -41,6 +41,18 @@
 > L142: |什么情况下会联网|只有你点"问 AI"的时候，直连 `api.deepseek.com`|
 > L158: - **AI 分析**：把选中的内容交给模型，产出补弱清单、共性错因、复习建议；可以追问、可以接着上次聊
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gusheng-GS/grade-analysis-workbench 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `bbf54cc95f6e` · [字段定义](../../DATASET.md)*

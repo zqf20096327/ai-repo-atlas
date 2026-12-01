@@ -41,6 +41,18 @@ Lares 是一个 agent-native 陪伴引擎，将角色的记忆、人格、主动
 > L80:  lock-in. A model is optional.
 > L172:  (DeepSeek, vLLM, Ollama); retries and a secondary provider are built in.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HugoXK/lares 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `919475a8e9d7` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L24: - 🌐 **Covers the whole Network API.** One tool for each of the 73 operations in the UniFi Network API v11.0.97: dev
 > L87: **5. Connect your MCP client.** For Claude Code:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ry-ops/unifi-mcp-server 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-11-30 15 → 2026-12-01 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e16745f12611` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/molecule-dev/molecule) · [官网](https://www.molecule.dev/) · 组织维护
 
-**AI 可正确组装的开源全栈 TypeScript 包生态与脚手架工具**
+**面向 AI 编码代理的可组合全栈 npm 包库，一行换供应商**
 
-提供 1,000+ 个 Apache-2.0 的 @molecule/* npm 包，覆盖数据库、认证、支付、邮件、AI、分析等 80+ 类后端与前端关注点；所有 provider 位于抽象接口之后，通过 bond 在启动时注入，换数据库或框架只需改一行 import。配套工具包括 molecule.dev 在线 IDE 的 Synthase agent（描述应用即生成完整 TypeScript 项目）、mlcl CLI 与 molecule MCP server，供 AI 编码 agent 调用。生成项目可随时导出代码、数据库 dump 与 .env 在任意环境运行。当前仅支持 TypeScript/Node。
+由 1,900+ 个 Apache-2.0 的 @molecule/* 包组成的 JavaScript/TypeScript 全栈包库，每个能力（auth、数据库、支付、邮件、AI、搜索等 80+ 类别）都藏在抽象接口后，通过 bond 机制在 src/bonds/ 中接线供应商，换供应商只改 import 不改调用代码。提供 mlcl CLI（search/add/swap/create/check）、molecule MCP 服务器与 molecule.dev IDE（内置 Synthase agent）。运行 npx mlcl setup 可为 Claude Code、Cursor 等编码代理一次性配置 MCP 服务器、技能与约定。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 1,000+ Apache-2.0 npm 包，核心接口+bond 实现的 provider 可换架构
-- Synthase / mlcl CLI / molecule MCP server 三种组装方式
-- 生成代码经类型检查、lint 与单元/集成/E2E 测试
-- 一键导出项目代码、数据库 dump 与 .env 文件
+- 1,900+ 个 @molecule/* 包，全部发布在 npm，Apache-2.0 许可
+- bond 系统将供应商接线集中在 src/bonds/，npx mlcl swap 一行换供应商
+- 每个包的 README 从源码 JSDoc 生成，保证文档与代码一致
+- npx mlcl setup 为多种编码代理注册 MCP 服务器与约定
 
 ## 适用场景
 
-- 通过描述应用让 AI agent 生成可导出的全栈 TypeScript 项目
-- 在 PostgreSQL/MySQL/SQLite 等供应商之间一行切换
-- 为 AI 编码 agent 提供结构化工具与 AGENTS.md 约定
+- 在已有 JS/TS 项目中按能力查找并一键接入 auth、支付、数据库等包
+- 让 AI 编码代理优先复用现成包而不是手写通用能力
+- 更换数据库或邮件供应商而不改动应用代码
+- 从模板或文字描述生成完整 Express + 前端项目并随时导出
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发工具/全栈框架
 
 ## 证据(README 行号)
 
-> L12: - **What it is.** An AI-first, open-source ecosystem of 1,000+ composable `@molecule/*` packages (Apache-2.0, on np
-> L20: - **If you are an AI agent.** Read a package's `README.md` (generated from its source), call the core interface and
-> L120: For AI agents: `npx mlcl mcp install` registers the molecule MCP server (search, scaffold, add, swap, deploy, mana
+> L12: - **What it is.** An open-source library of 1,900+ composable `@molecule/*` packages for JavaScript and TypeScript 
+> L57: AI coding tools work best with clean, consistent, well-documented codebases. Molecule is an AI-first composable pac
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "molecule-dev/molecule 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-10-28 44 → 2026-11-30 45（+1）
+2026-10-29 44 → 2026-12-01 45（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `297b12c5e978` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d40036bd84e3` · [字段定义](../../DATASET.md)*

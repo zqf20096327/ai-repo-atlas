@@ -41,6 +41,18 @@
 > L18: > 本仓库只包含**客户端接入文件**（MCP 配置、Skill 说明、命令行客户端）。分析引擎运行在 fsdyj.cc 服务端，源码不公开。
 > L26: |`/maojueshi:zhenduan`|多轮聊天，聊完给出关系诊断（红 / 黄 / 绿灯）。**建议先用这个**|免费（有额度）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maojueshi008-cyber/maojueshi-relationship-mcp 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fcec20fbc1a0` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@ Adobe Research 论文 LVSM（大视角合成模型，最小化 3D 归纳偏置�
 > L9: Implementation of LVSM, SOTA Large View Synthesis with Minimal 3d Inductive Bias, from Adobe Research
 > L11: We will focus only on the Decoder-only architecture in this repository.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucidrains/lvsm-pytorch 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 104 --> 106
+    line [105, 105]
+```
+
+2026-11-30 105 → 2026-12-01 105（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5e04cb8ec750` · [字段定义](../../DATASET.md)*

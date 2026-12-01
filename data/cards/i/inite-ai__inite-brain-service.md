@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护
 
-**给 AI agent 的双时态知识图谱长期记忆服务**
+**为 AI agent 提供长期记忆的双时态知识图谱服务**
 
-开源的 agent 记忆服务：以双时态（有效时间+知识时间）知识图谱存储结构化事实与关系，保留来源对话、文档、证据片段；冲突写入会取代旧事实或标记为 COMPETING 而非静默覆盖；提供混合检索、图检索、多跳查询与带引用校验、可弃答的 synthesize；每租户独立数据库、分级 key、PII 控制与 GDPR forget_entity。通过 REST 与原生 MCP（含 Claude Code、Cursor、VS Code 等 MCP 客户端）接入，支持 Docker 镜像自托管或托管服务，NestJS + SurrealDB 实现；Domain Packs 以 JSON 清单方式适配行业词汇与生命周期。默认模型配置需 OpenAI API key，首次启动下载本地 ONNX 模型。
+以 REST 与 MCP 为接口的记忆服务：用双时态知识图谱（valid time + knowledge time）存储结构化事实、来源片段（episodes）、场景与信念，支持混合检索、图检索与多跳检索，合成答案附带事实指针并可在证据不足时拒答；冲突写入会被取代或标记为 COMPETING 而非静默覆盖。多租户隔离、按读写划分的 API key、PII 控制与 GDPR forget_entity（留墓碑）。提供 Docker 快速启动、源码运行与托管服务，附 6 个行业 Domain Pack 与内置代码记忆包。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 双时态事实存储：冲突标记 COMPETING、retraction 保留历史、GDPR forget_entity 留墓碑
-- 混合检索 + 图扩展 + 多跳查询，synthesize 逐条引用事实 id 并校验，支持不足时弃答
-- REST + 原生 MCP（Streamable HTTP / stdio shim），兼容 Claude Code、Cursor、VS Code 等客户端
-- Domain Packs（real_estate/fintech/medical/legal/insurance/hr）按租户安装，可签名、校验和锁定发布
+- 双时态事实存储，冲突写入被取代或标记 COMPETING，不静默覆盖
+- 答案合成附带事实引用，严格模式证据不足时拒答
+- GDPR forget_entity 遗忘并保留墓碑，多租户独立数据库与分级 API key
+- Domain Pack 机制：6 个行业包 + 内置 code_memory 包，可自建并发布到 registry
 
 ## 适用场景
 
-- 让我的 agent 在多次对话间记住事实、事件与决策及其来源
-- 合规场景下按租户隔离记忆并执行 GDPR 删除
-- 用行业 Domain Pack 把记忆结构对准自己的业务词汇与状态机
-- 团队工程记忆：record_decision/why 保留代码决策与理由
+- 为跨会话的 AI agent 提供带出处的长期记忆
+- 需要审计记忆变更历史与来源的知识管理系统
+- 需满足 GDPR 遗忘要求的多租户 agent 记忆后端
+- 沉淀工程决策与代码演进原因的团队代码记忆
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Open-source memory for AI agents: a bitemporal knowledge graph with provenance, over MCP and REST.
-> L88: Brain gives an agent memory between conversations: what was said, what changed,
 > L45: or point an MCP client at `http://localhost:3030/mcp` with
+> L149: **Separate serving and background work.** The NestJS service uses a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "inite-ai/inite-brain-service 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 41 --> 44
     line [43, 42, 43, 43]
 ```
 
-2026-10-28 43 → 2026-11-30 43（+0）
+2026-10-29 43 → 2026-12-01 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d262f17d4edd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `1905083d0e65` · [字段定义](../../DATASET.md)*

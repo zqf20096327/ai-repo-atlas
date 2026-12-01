@@ -45,12 +45,12 @@ TypeScript 向量数据库框架，基于 LLamaIndexTS 分叉，聚焦向量数�
 ```mermaid
 xychart-beta
     title "marcusschiesser/vectorstores 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-28 18 → 2026-11-30 18（+0）
+2026-10-29 18 → 2026-12-01 18（+0）
 
 
 ---

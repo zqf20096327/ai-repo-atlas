@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NoahOksuz/DentalXrayAI 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-30"]
+    title "NoahOksuz/DentalXrayAI 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 48 --> 51
-    line [50, 49]
+    line [50, 49, 49]
 ```
 
-2026-11-28 50 → 2026-11-30 49（-1）
+2026-11-28 50 → 2026-12-01 49（-1）
 
 
 ---

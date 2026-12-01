@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的社区插件，通过订阅 API Key 或设备登录�
 
 ```mermaid
 xychart-beta
-    title "BaronCyrus/dsh-kimi-subscription 星数(近 4 点)"
-    x-axis ["2026-11-11", "2026-11-22", "2026-11-27", "2026-11-30"]
+    title "BaronCyrus/dsh-kimi-subscription 星数(近 5 点)"
+    x-axis ["2026-11-11", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-01"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12, 11]
+    line [10, 11, 12, 11, 11]
 ```
 
-2026-11-11 10 → 2026-11-30 11（+1）
+2026-11-11 10 → 2026-12-01 11（+1）
 
 
 ---

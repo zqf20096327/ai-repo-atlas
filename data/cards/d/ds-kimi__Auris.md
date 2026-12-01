@@ -2,9 +2,9 @@
 
 ⭐ 43 · C++ · MIT · 推送 2026-11-20 · [GitHub](https://github.com/ds-kimi/Auris) · [官网](https://discord.gg/tnYU8DnkCe) · 个人维护
 
-**Garry's Mod 服务器实时语音转文字模块（whisper.cpp）**
+**为 Garry's Mod 服务器提供实时语音转文字的平台模块**
 
-GMod 服务端二进制模块：通过进程内 SV_BroadcastVoiceData detour 捕获玩家语音，解码 Opus 音频后用 whisper.cpp 实时转录。默认本地后端离线运行需下载 ggml 模型文件；也可配置 OpenAI API key 切换远程转录后端。转录结果通过 Auris_Transcription 钩子（含玩家、SteamID64、文本、PCM 音频）分发给子模块插件，本体不决定用途。Windows 下用 premake5 生成 VS 工程编译构建。
+通过进程内 SV_BroadcastVoiceData detour 捕获玩家语音，解码 Opus 音频后用 whisper.cpp（或 sherpa-onnx/远程 OpenAI 后端）实时转写，经 Silero VAD 与 worker pool 控制延迟与 CPU 占用。平台默认不执行任何动作，仅通过 Auris_Transcription hook 向子模块提供转写结果，由子模块决定用途。面向 GMod 服务器运营者；需自行编译 Windows 模块并下载模型文件。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ GMod 服务端二进制模块：通过进程内 SV_BroadcastVoiceData detour 捕
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SV_BroadcastVoiceData detour 捕获并解码 Opus 语音
-- 本地 whisper.cpp 与远程 OpenAI 双转录后端，钩子接口一致
-- Auris_Transcription 钩子 API 向任意插件分发转录结果
-- ConVar 运行时覆盖配置（语言/线程数等）
+- 捕获 Opus 语音并实时转写，结果通过 hook API 提供给子模块
+- 本地 whisper.cpp（ACFT 模型）与 sherpa-onnx Zipformer/Moonshine/Parakeet 后端，另有远程 OpenAI 后端
+- Silero VAD 跳过无语音片段，worker pool 与队列丢弃策略控制延迟
+- 自带 auris-logger/auris-discord/auris-subtitles 三个社区子模块
 
 ## 适用场景
 
-- 为 GMod 服务器接入实时语音转文字能力
-- 配合子模块做聊天字幕、Discord 转发或控制台日志
-- 离线私有部署语音转录，不依赖外部 API
+- 在 GMod 服务器上把玩家语音实时转成文字
+- 开发子模块实现字幕、日志或转发到 Discord
+- 128 人满员服务器上保持可用的转写延迟
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ GMod 服务端二进制模块：通过进程内 SV_BroadcastVoiceData detour 捕
 ## 证据(README 行号)
 
 > L14: Captures player voice chat via an in-process `SV_BroadcastVoiceData` detour, decodes Opus audio, and transcribes it
-> L74: |**Local (whisper.cpp)**|`openai_api_key = ""` (default)|Private, offline, no per-clip cost; uses server CPU/GPU an
+> L153: Auris has two transcription backends. Both fire the same `Auris_Transcription` hook with identical arguments, so s
+> L171: Auris exposes a hook that any addon can listen to:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ds-kimi/Auris 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30"]
+    title "ds-kimi/Auris 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-01"]
     y-axis "stars" 39 --> 44
-    line [41, 40, 41, 42, 43]
+    line [41, 40, 41, 42, 43, 43]
 ```
 
-2026-10-28 41 → 2026-11-30 43（+2）
+2026-10-29 41 → 2026-12-01 43（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `f96cc7fb4ba8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ba0e83537bcb` · [字段定义](../../DATASET.md)*

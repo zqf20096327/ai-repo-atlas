@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "brendanlong/claude-code-plays-text-games 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "brendanlong/claude-code-plays-text-games 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-10-28 16 → 2026-11-30 17（+1）
+2026-10-29 16 → 2026-12-01 17（+1）
 
 
 ---

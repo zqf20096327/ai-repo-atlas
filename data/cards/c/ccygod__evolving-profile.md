@@ -42,6 +42,18 @@
 > L71: ### 3. One Local Brain Across 6+ AI Hosts
 > L103: - **Live-Reloading MCP Server**: Stdio MCP adapter fingerprints its own source and reloads in place via `exec` wit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ccygod/evolving-profile 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-11-30 49 → 2026-12-01 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5e6c31c9f60e` · [字段定义](../../DATASET.md)*

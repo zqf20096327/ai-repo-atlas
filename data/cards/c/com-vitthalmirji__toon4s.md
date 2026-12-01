@@ -48,12 +48,12 @@ Token-Oriented Object Notation（TOON）的 Scala 实现库，用于在 JSON 与
 ```mermaid
 xychart-beta
     title "com-vitthalmirji/toon4s 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-28 32 → 2026-11-30 32（+0）
+2026-10-29 32 → 2026-12-01 32（+0）
 
 
 ---

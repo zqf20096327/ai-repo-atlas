@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/dengxianghua888-ops/preference-lab) · 个人维护 · 中文 README
 
-**把内容审核策略转成可溯源偏好数据集的工具，供 ML/数据团队使用**
+**把内容审核规则转成可溯源偏好数据的工具，供 ML/数据团队用**
 
-面向构建内容审核数据集的 ML 与数据团队：用户以声明式 PolicyPack 定义审核规则（语言、标签、证据要求、决策表），工具据此生成边界案例，比较候选回答，经证据与规则门控后导出 chosen/rejected 偏好对，可输出 TRL 或 ShareGPT 格式并附带原文、Unicode 证据位置与策略哈希。支持 SQLite 断点续跑、预算上限与价格快照，live 模式调用用户配置的模型提供商并可能产生费用；录制 demo 不调用外部模型、无需 API key。当前为 Alpha 阶段，未发布到 PyPI，仅源码或 GitHub Releases wheel 安装；数据集许可未指明。
+面向构建内容审核数据集的 ML 与数据团队：用户以声明式 PolicyPack 定义审核规则（标签、证据要求、决策表），工具生成边界案例，经证据与规则门控比较候选结果，导出带原文、证据位置、规则快照与请求谱系的 DPO 偏好对（TRL/ShareGPT 格式）。支持 SQLite 断点续跑、预算上限与价格快照控制、Streamlit 运行看板。演示模式无外部模型调用；live 模式需自配模型凭证。0.3.0a1 版本已撤回；PyPI 未发布，需源码或 wheel 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 声明式 PolicyPack（固定词表、不可执行代码）驱动案例生成与门控
-- 导出 TRL 标准/对话格式与 LLaMA-Factory ShareGPT 格式，附带溯源信息
-- SQLite 检查点支持断点续跑，未知远程请求需显式决策
-- live 模式强制预算上限与模型价格快照，用量与预留可见
+- 声明式 PolicyPack：固定词汇表、不可执行代码
+- 导出带证据溯源（Unicode 证据位置、policy hash、请求谱系）的偏好对
+- SQLite 检查点支持断点续跑，未知请求需显式决策
+- 预算上限与模型价格快照，逐次调用可审计
 
 ## 适用场景
 
-- 为新审核策略生成边界案例并检查分歧与弃权
-- 将误判或漏判决策回溯到原文与证据片段
-- 导出带溯源的候选 DPO 训练数据供后续人工审核
+- 为新审核策略生成边界案例并检视分歧与弃权
+- 追踪误判回溯到原文与证据区间
+- 准备待人工复审的 DPO 候选训练数据
 
 ## 场景标签
 
- · 领域:LLM 训练数据/内容审核
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L3: **Turn moderation policies into traceable preference data.**
 > L5: For ML and data teams building content moderation datasets: define your rules, generate boundary cases, and export c
 > L19: |Prepare candidate DPO data|Export chosen/rejected responses in TRL or ShareGPT format, with provenance for later r
-> L70: - **Account for every attempt.** Live runs require a budget cap and model price snapshot. Retries, usage estimates 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dengxianghua888-ops/preference-lab 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-10-28 50 → 2026-11-30 50（+0）
+2026-10-29 50 → 2026-12-01 50（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1fce1a80f114` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `e308a3babc7f` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3: Pseudocode of the algorithms in the book *Artificial Intelligence: A Modern Approach*.
 > L8: The files listed below give the same algorithms, but in markdown format: the 4th edition versions follow the figures
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-pseudocode 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 921 --> 923
+    line [922, 922]
+```
+
+2026-11-30 922 → 2026-12-01 922（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7fa837135f8c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
-**Obsidian 多模型 AI 助手插件：聊天、工作流与语义搜索**
+**Obsidian 插件：在笔记库内提供 AI 聊天、工作流自动化与语义搜索**
 
-开源 Obsidian 插件，为笔记用户接入多家 LLM（Gemini、OpenAI、Anthropic、OpenRouter、Grok、OpenCode Zen/Go、本地 Ollama/LM Studio/vLLM 及 Claude Code 等 CLI 后端），提供 AI 聊天、可视化节点工作流自动化（25 种节点）、本地向量语义搜索（RAG）、AI 读写笔记库（函数调用）、带引用的 Web 搜索与图像生成。限制：Ollama 与 CLI 后端不支持 vault 工具（走 marker 模式），Web 搜索仅限官方 API 端点。
+开源免费的 Obsidian 插件，在笔记库内提供三类功能：多提供商 LLM 聊天（支持 Gemini、OpenAI、Anthropic、OpenRouter、Grok、本地模型与 CLI 后端，可同时配置多提供商并随时切换）、可视化节点编辑器构建的多步工作流（25 种节点类型）、基于本地向量检索的语义搜索（RAG）。附加能力包括 Gemini/OpenAI 的实时语音对话、通过 function calling 让 AI 读写搜索笔记、图像生成、网络搜索、AI 修改历史 diff 追踪，以及聊天记录加密。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 多 provider 同时配置，聊天中自由切换模型
-- AI 通过函数调用读取、写入、搜索与编辑笔记
-- 可视化工作流构建器（25 种节点类型）
-- 本地向量语义搜索（RAG）与带引用的 Web 搜索
+- 多提供商聊天：API、本地模型（Ollama/vLLM/LM Studio）与 CLI 后端可同时配置切换
+- 可视化节点编辑器构建多步工作流自动化（25 种节点类型）
+- 本地向量语义搜索（RAG）含专属搜索标签页与 PDF 预览
+- Gemini/OpenAI 实时语音对话，可独立选择 Live 模型
 
 ## 适用场景
 
-- 在 Obsidian 内与多家模型对话并让 AI 直接编辑笔记
-- 用可视化工作流自动化多步笔记处理任务
-- 对自己的笔记库做本地语义搜索
+- 在 Obsidian 笔记库内与 AI 对话并让它读写我的笔记
+- 把常用多步任务（如整理、总结笔记）做成可视化工作流
+- 在全部笔记中做语义搜索并把结果直接送入聊天
+- 无需 API key，通过 Claude Code/Codex 等 CLI 使用模型
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` `RAG` `图像生成` · 领域:效率与自动化
+`聊天机器人` `工作流自动化` `RAG` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **Semantic Search (RA
-> L7: > **Use any LLM provider:** Gemini, OpenAI, Anthropic, OpenRouter, Grok, OpenCode Zen / Go, local LLMs (Ollama, LM S
+> L11: - **Multi-Provider LLM Chat** - Use Gemini, OpenAI, Anthropic, OpenRouter, Grok, OpenCode Zen/Go, local LLMs, or CL
+> L16: - **Semantic Search (RAG)** - Local vector search with dedicated search tab, PDF preview, and result-to-chat flow
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "takeshy/obsidian-llm-hub 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-01"]
     y-axis "stars" 36 --> 45
     line [38, 37, 40, 41, 43, 44, 44]
 ```
 
-2026-10-28 38 → 2026-11-30 44（+6）
+2026-10-29 38 → 2026-12-01 44（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `a404137a4ee6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `2a916738ab24` · [字段定义](../../DATASET.md)*

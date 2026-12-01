@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/GBeurier/nirs4all) · 组织维护
 
-**近红外光谱机器学习分析库：数据加载到建模部署一站式**
+**近红外光谱数据建模与预测的 Python 库**
 
-面向近红外光谱（NIRS）研究者的 Python 库，覆盖数据加载、光谱预处理、模型训练与评估。提供 30 余种光谱变换（SNV/MSC/Savitzky-Golay 等）、15 余种 PLS 变体及 Kennard-Stone/SPXY 等划分方法，支持 scikit-learn、TensorFlow、PyTorch、JAX 多后端。采用声明式管道语法，集成 Optuna 调参、joblib 并行与 SHAP 解释，可导出 .n4a 模型包。另有桌面版 nirs4all Studio（独立仓库）。基于 Pinard 包重建，v0.9.0 起公共 API 稳定。
+面向近红外光谱（NIRS）数据的机器学习分析库，覆盖数据加载、预处理、模型训练与评估全流程。内置 30+ 光谱变换（SNV、MSC、Savitzky-Golay、Norris-Williams 等）、15+ PLS 变体模型及 Kennard-Stone/SPXY 等划分方法；通过声明式管道语法组合工作流，支持 scikit-learn、TensorFlow、PyTorch、JAX 多后端、Optuna 调参、joblib 并行与 `.n4a` 部署导出。另提供独立桌面应用 nirs4all Studio（单独仓库）。已用于已发表研究。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 30+ 光谱预处理变换与 15+ PLS 变体（含自动算子选择）
-- 多后端支持：scikit-learn / TensorFlow / PyTorch / JAX
-- 声明式管道语法，joblib 并行执行与 Optuna 调参
-- 导出 .n4a 可移植模型包，提供 sklearn 兼容封装
+- 30+ NIRS 专用预处理变换与 15+ PLS 变体模型
+- 声明式管道语法，多后端集成 scikit-learn/TensorFlow/PyTorch/JAX
+- Optuna 超参调优与 joblib 多核并行执行
+- 训练管道可导出为便携 .n4a 部署包，sklearn 兼容支持 SHAP
 
 ## 适用场景
 
-- 对近红外光谱数据做回归/分类建模与交叉验证
-- 批量试验预处理组合并自动选择最优管道
-- 训练完成后导出模型包用于部署预测
-- 用 SHAP 解释光谱模型的特征贡献
+- 用近红外光谱建立成分含量回归/分类预测模型
+- 批量比较多种光谱预处理组合与模型变体
+- 对训练好的光谱预测管道做导出与部署
+- 用 SHAP 解释光谱模型的预测依据
 
 ## 场景标签
 
- · 领域:科学计算/化学计量学
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: **A comprehensive Python library for Near-Infrared Spectroscopy data analysis**
 > L38: NIRS4ALL bridges the gap between spectroscopic data and machine learning by providing a unified framework for **dat
+> L46: - **Multi-Backend ML** — Seamless integration with scikit-learn, TensorFlow, PyTorch, and JAX
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "GBeurier/nirs4all 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-28 42 → 2026-11-30 42（+0）
+2026-10-29 42 → 2026-12-01 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ebac9e587b3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `383c6dd6ed33` · [字段定义](../../DATASET.md)*

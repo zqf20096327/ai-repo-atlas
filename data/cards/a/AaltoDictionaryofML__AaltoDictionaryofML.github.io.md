@@ -45,12 +45,12 @@ Aalto 大学机器学习组维护的开放获取机器学习/AI 术语表，含 
 ```mermaid
 xychart-beta
     title "AaltoDictionaryofML/AaltoDictionaryofML.github.io 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-23", "2026-12-01"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-10-28 57 → 2026-11-30 58（+1）
+2026-10-29 57 → 2026-12-01 58（+1）
 
 
 ---

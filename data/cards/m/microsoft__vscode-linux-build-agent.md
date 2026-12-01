@@ -2,9 +2,9 @@
 
 ⭐ 47 · Shell · MIT · 推送 2026-11-27 · [GitHub](https://github.com/microsoft/vscode-linux-build-agent) · 组织维护
 
-**VS Code 的 Linux 构建代理工具**
+**VS Code 项目使用的 Linux CI 构建代理配置仓库**
 
-微软维护的 VS Code Linux Build Agent 仓库，用于 VS Code 在 Linux 上的构建流程。README 极简，仅包含构建状态徽章与开发说明：向 main 分支推送即触发开发流程，另含贡献指南章节。README 中未提供安装命令、依赖说明或功能细节描述，无 AI 相关内容。
+微软 VS Code 项目用于 Linux 构建流程的代理仓库：README 说明开发方式为推送 main 分支，并提供容器镜像构建说明，使用官方 Alpine 3.22.8 基础镜像（经 vscodehub.azurecr.io 缓存规则），需先部署 acr-cache.bicep 模板并配置 Docker Hub 凭据，创建 linux-build-docker-alpine 认证缓存规则；还给出在退役旧缓存规则前需重建并验证两种 Alpine 架构的操作注意事项。README 未描述面向终端用户的功能，属内部构建基础设施。
 
 ## 筛选速览
 
@@ -20,35 +20,36 @@
 
 ## 能力要点
 
-- 用于 VS Code 的 Linux 构建流程
-- 向 main 分支推送即触发开发构建
+- 提供 Alpine 构建与一致性测试容器镜像
+- 通过 acr-cache.bicep 模板创建 ACR 认证缓存规则
+- 构建流程通过推送 main 分支触发
 
 ## 适用场景
 
-- 参与 VS Code Linux 构建相关基础设施的开发
-- 查看该构建代理的构建状态
+- 为 VS Code 项目的 Linux 构建提供容器镜像
+- 维护 ACR 缓存规则以加速镜像拉取
 
 ## 场景标签
 
- · 领域:开发工具/构建基础设施
+ · 领域:开发工具/持续集成
 
 ## 证据(README 行号)
 
 > L1: # VS Code Linux Build Agent
-> L5: ## Develop
+> L11: Alpine build and sanity-test images use the official Alpine 3.22.8 image via `vscodehub.azurecr.io/cache/docker/lib
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "microsoft/vscode-linux-build-agent 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-28", "2026-11-26", "2026-12-01"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-10-27 46 → 2026-11-30 47（+1）
+2026-10-28 46 → 2026-12-01 47（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `5a50fed35e3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 low · 依据 README sha `f8a308626930` · [字段定义](../../DATASET.md)*

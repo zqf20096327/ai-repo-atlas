@@ -1,10 +1,10 @@
 # waifuai/waifu-companion
 
-⭐ 43 · JavaScript · MIT-0 · 推送 2026-11-19 · [GitHub](https://github.com/waifuai/waifu-companion) · [官网](https://waifuai.com) · 组织维护
+⭐ 43 · JavaScript · MIT-0 · 推送 2026-11-19 · [GitHub](https://github.com/waifuai/waifu-companion) · [官网](https://waifuai.com) · 个人维护
 
-**浏览器端 Live2D 桌面 AI 伴侣：语音聊天与长期记忆**
+**浏览器端 Live2D AI 伴侣：语音对话、长期记忆、可自定义人格**
 
-纯客户端 Web 应用，用 Live2D Cubism 模型渲染 50+ 内置角色（支持自定义加载与多角色同屏），配合 LLM 对话形成桌面伴侣体验。LLM 接入 OpenRouter 与 Groq，支持流式输出、自动模型回退及离线本地启发式引擎；对话记忆带可配置深度与自动摘要。语音侧提供 Kokoro 本地 ONNX TTS（WebGPU/WASM）、TikTok TTS、浏览器合成回退及 Web Speech API 语音输入。通过 git clone 后以任意静态服务器运行，MIT-0 许可。
+纯客户端 Web 应用，通过本地静态服务器运行，加载 Live2D Cubism 角色模型（50+ 内置模型，支持自定义 model3.json）。LLM 侧支持 Groq 与 OpenRouter，带流式输出、模型故障自动回退及离线本地启发式引擎。语音链路含 Kokoro 本地 ONNX TTS、TikTok TTS、浏览器 SpeechSynthesis 回退与 Web Speech API 语音输入。记忆机制支持跨会话保存事实、自动摘要与可配置记忆深度，可在设置中关闭或清除。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- OpenRouter/Groq 双供应商接入，含自动回退与离线本地引擎
-- Live2D 50+ 内置模型、自定义加载与多角色同屏
-- Kokoro 本地 ONNX TTS、TikTok TTS 与 Web Speech STT
-- 对话记忆深度可配置，自动摘要保留长会话上下文
+- Groq 与 OpenRouter 双 provider 接入，含流式输出与优先级回退
+- Kokoro 本地 ONNX TTS（WebGPU/WASM）与 Web Speech API 语音输入
+- Live2D 模型画廊、多角色同屏与情绪驱动表情动作
+- 跨会话长期记忆、自动摘要与可编辑/清除的保存事实
 
 ## 适用场景
 
-- 在浏览器里养一个可自定义性格的 Live2D 角色伴侣
-- 用语音与角色对话并获得口型同步的语音回复
-- 离线时也能与本地回退引擎继续基础交互
+- 在浏览器里与 Live2D 角色进行语音对话
+- 自定义角色人格与背景作为桌面陪伴
+- 离线环境下用本地回退引擎测试交互
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: **Waifu Companion** is a fully customizable, browser-based intelligent assistant that brings your favorite character
-> L12: - **OpenRouter Support**: Use custom LLM models via OpenRouter API with up to 2 fallback models
+> L116: |Provider|Setup|Streaming|Free Models|
+> L29: - **Contextual Memory**: The AI remembers previous interactions with configurable memory depth. Remember me between
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "waifuai/waifu-companion 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-01"]
     y-axis "stars" 37 --> 44
     line [38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-10-28 38 → 2026-11-30 43（+5）
+2026-10-29 38 → 2026-12-01 43（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d9a8bb8a3c14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `91fd6f066825` · [字段定义](../../DATASET.md)*

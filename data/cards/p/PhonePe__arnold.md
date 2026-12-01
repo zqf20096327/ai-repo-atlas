@@ -2,9 +2,9 @@
 
 ⭐ 49 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/PhonePe/arnold) · [官网](https://phonepe.github.io/arnold/) · 组织维护
 
-**自托管代码评审平台，为 GitLab/GitHub 提供 AI 评审工作流**
+**自托管代码评审平台：为 GitLab/GitHub MR/PR 提供 AI 评审**
 
-面向 GitLab 与 GitHub 的自托管代码评审平台：提供包含 diff、讨论、草稿评审、个人合并队列与评审统计的评审工作区，并运行 AI 评审工作流，将行内发现回帖到对应的 MR/PR。使用 JDK 17 + Maven 构建，通过 Docker Compose 启动；正式部署使用 GitHub Container Registry 发布的签名镜像，配置项覆盖认证、GitLab OAuth、GitHub App、runner 模式与存储（Aerospike，Elasticsearch 可选）。
+PhonePe 开源的自托管平台，部署在 GitLab 与 GitHub 之上：为评审者提供合并请求工作区（diff、讨论、草稿评审、个人合并队列、评审统计），并运行 AI 评审工作流，将行内建议回帖到 MR/PR。模型由用户自带，使用任意 OpenAI 兼容接口。部署依赖 Docker/Podman 与 Compose，后端使用 Aerospike 存储状态，Elasticsearch 为可选的分析组件，认证需配置 GitLab OAuth 或 GitHub App。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 diff、讨论、草稿评审、合并队列与评审统计的完整评审工作区
-- AI 评审工作流将行内建议回帖到 MR/PR
-- 支持 LOCAL/GITLAB/GITHUB 三种 runner 模式
-- 发布签名镜像到 GitHub Container Registry
+- 评审工作区：diff、讨论、草稿评审、个人合并队列与评审统计
+- AI 评审工作流将行内发现回帖至 MR/PR
+- 支持任意 OpenAI 兼容模型（用户自带）
+- 提供 server/ui/runner 三个签名镜像的容器化部署
 
 ## 适用场景
 
-- 团队自托管统一管理 GitLab MR 与 GitHub PR 的评审流程
-- 用 AI 工作流在合并请求中生成行内评审建议
-- 为评审者维护个人优先级合并队列与评审统计
+- 团队在 GitLab/GitHub 上建立自托管的 AI 辅助代码评审流程
+- 用个人合并队列管理待评审的合并请求
+- 接入自有 OpenAI 兼容模型生成行内评审建议
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L3: AI-assisted code review for GitLab and GitHub. Arnold gives reviewers a merge-request workspace (diffs, discussions,
 > L4: draft reviews, a personal merge queue, review stats) and runs AI review workflows that post inline suggestions back 
-> L11: Requires JDK 17, Maven 3.9 and Docker (or Podman) with Compose.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "PhonePe/arnold 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    title "PhonePe/arnold 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 0 --> 53
-    line [3, 14, 40, 45, 46, 49]
+    line [3, 14, 40, 45, 46, 49, 49]
 ```
 
-2026-11-22 3 → 2026-11-30 49（+46）
+2026-11-22 3 → 2026-12-01 49（+46）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `ab962f0fba42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6c58148a71d1` · [字段定义](../../DATASET.md)*

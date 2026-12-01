@@ -41,6 +41,18 @@
 > L19: 面向 **Claude Code、Codex、OpenCode、Cursor、CodeBuddy、Gemini CLI** 等 Agent 宿主的通用工程制图 Skill 与本地 stdio MCP 工具集：把 **离线 DXF 
 > L23: - **独立审查门禁**：每一份图纸交付前都要交由 `luomu-cad-reviewer` 基于哈希锁定原件与实测读回独立取证，**工具调用成功不算数**。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luomufanye-cloud/draftseal 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-11-30 19 → 2026-12-01 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `4506f3052930` · [字段定义](../../DATASET.md)*

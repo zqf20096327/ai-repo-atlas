@@ -2,9 +2,9 @@
 
 ⭐ 44 · TeX · MIT · 推送 2026-11-03 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
 
-**用神经网络计算 2D 闭合多边形中曲线的研究项目**
+**用神经网络求解2D闭合多边形中曲线的研究项目**
 
-面向 CAD 几何简化的研究项目：输入简单闭合多边形（点集/线段），输出其中曲线（折线，可开放或分叉）。采用三种平行方法：图像编码-解码（7 种变体，含 Simple/Dense/CNN/Denoising AE 与 UNet）、图几何方法（DGL 图卷积编码-解码，已休眠）、LLM 文本方法（Ludwig/Hugging Face 微调 Nemotron-Mini-4B）。README 声明 2026 年 8 月起活跃开发暂停、寻求协作者，Phase III 作为 MS/PhD 研究课题开放；并披露所有准确率数字存在训练/测试泄漏问题。供科研人员与研究生使用，需 conda 环境运行。
+研究型项目，针对2D闭合多边形的中曲线（midcurve）计算问题，提供三条并行技术路线：图像（UNet/pix2pix等编码-解码网络）、图（set/graph transformer、Voronoi等）与文本/LLM（few-shot、QLoRA微调Qwen/Nemotron、CodeT5、Ludwig）。README 公开披露历史指标存在训练/测试泄漏，旧数据需以新划分重测；图路线已作为 MS/PhD 研究课题开放。运行依赖 conda 环境，需逐条轨道执行 run.py。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种平行方法：图像、图几何、LLM 文本
-- Phase I 提供 7 种编码-解码变体（AE/CNN AE/UNet 等）
-- Nemotron-Mini-4B 管线（HF SFTTrainer、Unsloth、few-shot）
-- viXra/CAD 会议/IEEE 等多项论文与报告记录
+- 图像、图、文本/LLM 三条独立技术路线，各有 run.py 与结果文件
+- 文本路线支持 few-shot 提示、QLoRA 微调、CodeT5、Ludwig 等多种方法
+- 公开说明旧指标存在数据泄漏，新划分采用 leave-one-shape-out
+- 图路线作为 MS/PhD 研究课题开放招募学生与共同指导者
 
 ## 适用场景
 
-- 研究 2D 形状中曲线（几何降维）的神经网络求解
-- 作为 MS/PhD 研究课题接续 Phase III 图几何方向
-- 参考编码-解码与 LLM 处理几何表示的实验设计
+- 复现或扩展多边形中曲线的神经网络学习方法
+- 比较图像、图、文本三种几何表示方式在同一几何问题上的表现
+- 作为几何深度学习方向的研究生课题基础
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:科研/计算几何与深度学习
 
 ## 证据(README 行号)
 
 > L7: MidcurveNN is a project aimed at solving the challenging problem of finding the midcurve of a 2D closed shape using 
-> L111: 	- Phase I: Image to Image transformation learning
-> L120: 	- Phase II: Using Large Language Models (LLMs)
+> L17: > **Status (November 2026): work has resumed as three independent tracks, each with its own `run.py`.**
+> L21: > | Image | `src/image_based/` | New code, dataset and tests done; experiments partial | RESULTS_image.md |
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yogeshhk/MidcurveNN 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 42 --> 45
     line [44, 43, 44, 44]
 ```
 
-2026-10-28 44 → 2026-11-30 44（+0）
+2026-10-29 44 → 2026-12-01 44（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5fbe1f8ccd1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d469add7bfe5` · [字段定义](../../DATASET.md)*

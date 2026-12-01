@@ -40,6 +40,18 @@ Ashfox 提供一种 `.ashfox` 源文件格式与配套 CLI，覆盖模型、建�
 > L5: *One deterministic compiler. Five game-asset domains. Built for developers and coding agents.*
 > L17: Author models, buildings, sprites, VFX, and stereo sound effects in unified `ashfox 1` `.ashfox` source files, vers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sigee-min/ashfox 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-11-30 35 → 2026-12-01 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6c85ecf9d87f` · [字段定义](../../DATASET.md)*

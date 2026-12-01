@@ -42,6 +42,18 @@
 > L28: 2. **LLM Processing** – The LLM generates a FreeCAD Python script.
 > L29: 3. **Model Creation** – The script runs in **FreeCAD** (via CADomatic) to create a 3D model and render an image.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yas1nsyed/CADomatic 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-11-30 35 → 2026-12-01 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `407224e2f5ea` · [字段定义](../../DATASET.md)*

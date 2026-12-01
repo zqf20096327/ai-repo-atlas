@@ -2,9 +2,9 @@
 
 ⭐ 47 · Jupyter Notebook · 推送 2026-11-01 · [GitHub](https://github.com/cmpmech/deep-learning-in-computational-mechanics) · [官网](https://doi.org/10.1007/978-3-031-89529-6) · 组织维护
 
-**深度学习计算力学教材配套练习、演示与课件**
+**《计算力学中的深度学习》教材配套习题、演示与讲义**
 
-Springer 2025 出版教材《Deep Learning in Computational Mechanics: An Introductory Course》（第二版）的配套材料库，由作者团队维护。内容分三部分：以 Jupyter notebook 与 Python 文件编写的练习（exercises）、书内短演示 notebook（demos）、PowerPoint 与 pdf 格式的讲义幻灯片（slides）。安装方式为 git clone 或下载 ZIP 后用 conda environment.yml 创建名为 aicome 的环境，通过 JupyterLab 运行，环境中含 torch 等依赖。
+教材《Deep Learning in Computational Mechanics: An Introductory Course》（第二版，Springer 2025）的补充材料仓库，提供三类内容：书中描述的练习（Jupyter notebooks 与 Python 文件）、短演示（Jupyter notebooks）、讲义幻灯片（PowerPoint 与 pdf）。通过 conda 创建 aicome 环境运行，快速验证方式为启动 jupyter lab 并运行导入 torch 的演示 notebook。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Springer 2025 出版教材《Deep Learning in Computational Mechanics: An Introd
 
 ## 能力要点
 
-- 教材配套的 Jupyter notebook 练习与演示
-- 提供 PowerPoint 与 pdf 讲义幻灯片
-- conda 环境文件一键搭建含 torch 的运行环境
+- 练习（Jupyter notebooks 与 Python 文件）、演示、讲义三类补充材料
+- conda environment.yml 一键创建 aicome 运行环境
+- 演示基于 torch，可在 Jupyter Lab 中运行
 
 ## 适用场景
 
-- 按教材章节动手做计算力学深度学习练习
-- 课程教学直接使用配套幻灯片与演示
-- 学习有限元/差分与逆问题中的神经网络方法
+- 配合该教材完成深度学习与计算力学练习
+- 运行书中的演示 notebook 学习相关方法
+- 使用讲义开展教学或自学
 
 ## 场景标签
 
@@ -36,7 +36,7 @@ Springer 2025 出版教材《Deep Learning in Computational Mechanics: An Introd
 
 ## 证据(README 行号)
 
-> L1: # Deep Learning in Computational Mechanics: An Introductory Course (supplementary material)
+> L2: This repository contains the supplementary material of the textbook:
 > L9: The material consists of exercises (as Jupyter notebooks and Python files) described in the book (**exercises**), sh
 
 ## 星数曲线
@@ -44,13 +44,13 @@ Springer 2025 出版教材《Deep Learning in Computational Mechanics: An Introd
 ```mermaid
 xychart-beta
     title "cmpmech/deep-learning-in-computational-mechanics 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-10-28 46 → 2026-11-30 47（+1）
+2026-10-29 46 → 2026-12-01 47（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `2ba450c3d254` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ac77985ac651` · [字段定义](../../DATASET.md)*

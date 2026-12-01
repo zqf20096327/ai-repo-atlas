@@ -44,13 +44,13 @@ Node.js/TypeScript 编写的编码代理，CLI 与 Electron 双窗口桌面应�
 
 ```mermaid
 xychart-beta
-    title "HanSyngha/Local-CLI 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "HanSyngha/Local-CLI 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-10-28 30 → 2026-11-30 31（+1）
+2026-10-29 30 → 2026-12-01 31（+1）
 
 
 ---

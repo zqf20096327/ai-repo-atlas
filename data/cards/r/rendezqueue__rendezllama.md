@@ -45,12 +45,12 @@ Rendezllama 是一个运行于 llama.cpp 之上的文本界面命令行工具，
 ```mermaid
 xychart-beta
     title "rendezqueue/rendezllama 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-28 12 → 2026-11-30 12（+0）
+2026-10-29 12 → 2026-12-01 12（+0）
 
 
 ---

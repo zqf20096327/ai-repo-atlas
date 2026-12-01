@@ -42,6 +42,18 @@
 > L143: Each track is analyzed for tempo, beats and key, split into stems when drums or bass are in the way, and cut into
 > L145: are kept. CLAP embeddings power search, the taste model and "goes well with"; everything runs locally.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaredhuling/DigitalCrate 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `aa33122b158d` · [字段定义](../../DATASET.md)*

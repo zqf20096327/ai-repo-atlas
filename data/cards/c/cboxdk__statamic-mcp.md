@@ -2,9 +2,9 @@
 
 ⭐ 41 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cboxdk/statamic-mcp) · [官网](https://cbox.dk/packages/statamic-mcp) · 个人维护
 
-**给 AI 助手接入 Statamic CMS 的 MCP 服务器**
+**让 AI 助手结构化操作 Statamic CMS 内容的 MCP 服务器**
 
-面向 Statamic CMS v6 的 Model Context Protocol 服务器，通过 11 个领域路由器（蓝图、条目、术语、全局集、结构、资产、用户、系统等）向 AI 助手暴露结构化的内容管理操作，包括创建/更新/发布条目、生成 TypeScript/PHP 类型、内容审计等。提供 Web MCP 端点、作用域 API 令牌（21 种权限）、OAuth 2.1、审计日志与 CP 控制面板。要求 PHP 8.3+、Laravel 12+、Statamic 6.6+，通过 Composer 安装；支持其他包注册自定义工具路由器。
+面向 Statamic CMS v6 的 MCP 服务器，通过 11 个领域路由器（蓝图、条目、术语、全局、表单、结构、资产、用户、系统等）以 action 路由方式向 AI 客户端暴露约 140+ 项操作，工具发现机制将 JSON schema 延迟加载以节省上下文窗口。安装后默认启用 Web MCP 端点，支持作用域 API token（21 项权限）、OAuth 2.1、速率限制与审计日志，并在 Statamic CP 内提供 Vue 3 管理面板。依赖 PHP 8.3+、Laravel 12+ 与 Statamic 6.6+，经 Composer 安装。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 11 个领域路由器以 action-based routing 组织 Statamic 能力
-- 作用域令牌（21 种权限）+ OAuth 2.1 + 审计日志的安全机制
-- 工具目录按需发现（search_tools/execute_tools）以减少上下文占用
-- CP 内 Vue 3 仪表盘管理令牌、审计与设置
+- 11 个领域路由器覆盖蓝图/条目/资产/用户/系统等 CMS 操作
+- 工具按需发现，避免每次连接加载全部 schema
+- 作用域 token、OAuth 2.1、速率限制与审计日志
+- CP 内置管理面板：token 管理、调用审计、端点配置
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 AI 客户端直接读写 Statamic 站点内容
-- 通过对话创建条目、管理蓝图与资产
-- 为 Statamic 站点做内容审计与类型生成
+- 用自然语言让 AI 助手创建和发布 Statamic 条目
+- 让 AI 生成蓝图字段定义的 TypeScript 类型
+- 通过 AI 客户端批量审计和校验站点内容
 
 ## 场景标签
 
- · 领域:CMS/开发工具
+ · 领域:CMS/AI 工具集成
 
 ## 证据(README 行号)
 
 > L3: A comprehensive MCP (Model Context Protocol) server for Statamic CMS v6 that provides AI assistants with structured 
-> L49: See Getting Started for detailed setup or AI Client Setup for client-specific instructions (Claude, Cursor, ChatGPT
+> L53: The MCP server organizes Statamic's capabilities into domain routers with action-based routing:
+> L131: - **11 domain routers** instead of 140+ individual tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cboxdk/statamic-mcp 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    title "cboxdk/statamic-mcp 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-01"]
     y-axis "stars" 37 --> 42
-    line [38, 40, 41]
+    line [38, 40, 41, 41]
 ```
 
-2026-10-28 38 → 2026-11-30 41（+3）
+2026-10-29 38 → 2026-12-01 41（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e44fb7d4ca93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0cda6d8d573c` · [字段定义](../../DATASET.md)*

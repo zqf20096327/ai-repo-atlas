@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lightningfaucet/lightning-wallet-mcp 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "lightningfaucet/lightning-wallet-mcp 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-01"]
     y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12]
+    line [11, 10, 11, 12, 12]
 ```
 
-2026-10-28 11 → 2026-11-30 12（+1）
+2026-10-29 11 → 2026-12-01 12（+1）
 
 
 ---

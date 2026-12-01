@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/timoncool/VibeVoice_ASR_portable_ru) · [官网](https://github.com/timoncool/speech-studio) · 个人维护
 
-**Windows 便携离线语音识别工具：微软 VibeVoice 模型音频转文字**
+**Windows 离线语音识别便携包：一键运行 VibeVoice ASR**
 
-面向 Windows 用户的便携语音识别（ASR）应用，基于微软 VibeVoice-ASR 模型，将音频/视频文件或麦克风录音转为文字，支持说话人分离、逐段时间戳、4-bit 量化模型（约 4GB VRAM）以降低显存占用。安装通过 install.bat 一键完成，自动下载便携 Python、CUDA 版 PyTorch、FFmpeg 与依赖；运行 run.bat 后在浏览器中打开俄语界面（Gradio），全程离线，所有文件隔离在单文件夹内。需 NVIDIA GPU（推荐 8GB+ VRAM）或 CPU 运行。
+面向 Windows 用户的便携式语音识别（ASR）打包项目，基于 Microsoft VibeVoice ASR 模型，将音频转为带时间戳的文本并支持说话人分离；界面完整俄语本地化，含深色主题。提供一键安装脚本（自动下载便携版 Python 3.12.8、CUDA 版 PyTorch、FFmpeg、Flash Attention 2 等）与源码安装两种方式，通过浏览器界面（Gradio）加载模型并识别麦克风或文件音频。官方 README 声明项目已停止开发，功能迁移至 Speech Studio。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 Microsoft VibeVoice-ASR 的语音转文字，支持说话人分离与时间戳
-- 4-bit 量化模型（约 4GB VRAM）与全量模型（约 8GB VRAM）两种选择
-- install.bat 一键安装便携 Python、CUDA PyTorch、FFmpeg 等依赖
-- 通过 FFmpeg 支持 MP3/WAV/MP4/MKV 等多种音视频格式
+- 音频转文字，带逐段时间戳与说话人分离
+- 100% 离线运行，全部文件集中于单文件夹
+- 提供完整模型与 4-bit 量化模型两种选择
+- 安装脚本自动配置 Python/PyTorch/FFmpeg/Flash Attention 2
 
 ## 适用场景
 
-- 离线转录会议录音或访谈并区分说话人
-- 为视频文件提取语音文字与时间戳
-- 显存有限的 NVIDIA 显卡上用 4-bit 模型做本地语音识别
+- 在 Windows 本地离线转录俄语音频与视频
+- 区分多人对话中谁在说话并生成时间戳
+- 低显存显卡上用 4-bit 模型运行语音识别
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L12: VibeVoice ASR — современная модель распознавания речи от Microsoft, которая преобразует аудио в текст с высокой точ
-> L16: - Распознавание речи в текст с высокой точностью
+> L6: **Портативное распознавание речи для Windows — Microsoft VibeVoice, установка в один клик, 100% офлайн.**
+> L15: VibeVoice ASR — современная модель распознавания речи от Microsoft, которая преобразует аудио в текст с высокой точ
+> L2: > **Проект больше не развивается.** Распознавание речи с разделением по говорящим и субтитры теперь в **Speech Studi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "timoncool/VibeVoice_ASR_portable_ru 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-28 41 → 2026-11-30 41（+0）
+2026-10-29 41 → 2026-12-01 41（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `617ae214b107` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3bbf1599a8c6` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Rails 8 + SQLite 的 Web 应用，为 GitHub 个人资料生成 AI 辅助的交�
 ```mermaid
 xychart-beta
     title "TecHub-life/techub 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-28 23 → 2026-11-30 23（+0）
+2026-10-29 23 → 2026-12-01 23（+0）
 
 
 ---

@@ -46,12 +46,12 @@ D-Wave 官方示例仓库：基于 Stride 混合求解器或 CQM 求解器，通
 ```mermaid
 xychart-beta
     title "dwave-examples/feature-selection 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-28 18 → 2026-11-30 18（+0）
+2026-10-29 18 → 2026-12-01 18（+0）
 
 
 ---

@@ -45,12 +45,12 @@ TypeScript 编写的 OpenClaw 渠道插件，把 OpenClaw 代理接入 SeaTalk �
 ```mermaid
 xychart-beta
     title "lf4096/openclaw-seatalk 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-10-28 14 → 2026-11-30 15（+1）
+2026-10-29 14 → 2026-12-01 15（+1）
 
 
 ---

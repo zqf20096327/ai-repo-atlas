@@ -2,15 +2,15 @@
 
 ⭐ 42 · C# · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/NYBaywatch/AgrusScanner) · [官网](https://github.com/NYBaywatch/AgrusScanner/releases/latest) · 个人维护
 
-**Windows 网络扫描器：发现内网中的 AI/ML 服务与 MCP 服务器（影子 AI 探测）**
+**扫描局域网发现未登记 AI 服务与 MCP 服务器的 Windows 工具**
 
-C#/.NET WPF 编写的 Windows 网络侦察工具，面向安全团队、IT 管理员与研究者：提供 ping 扫描、端口扫描与主机名解析，并通过 116 个探测定义识别 70+ 种 AI/ML 服务（LLM 推理、图像/语音生成、RAG、向量库、MCP 服务器等），主动调用服务 API 提取模型名、GPU 与容器信息。检测签名经签名后自动更新，可关闭。应用自身可运行于 MCP 服务器模式供 Claude Code、OpenClaw 等 agent 调用，另有跨平台 Docker/stdio 控制台版本。仅支持 Windows 10/11 桌面版。
+面向安全团队、IT 管理员与研究者的 Windows 网络侦察工具：内置 ping 扫描、TCP 端口扫描与主机名解析，并通过 135 条探测定义识别 100+ AI/ML 服务与 MCP 服务器（本地推理引擎、图像/语音生成、RAG 平台、向量库、GPU 导出器等），主动调用服务 API 提取模型名、版本、GPU 与容器信息。检测签名经签名 feed 自动更新，可离线使用内置基线。另可作 MCP 服务器运行，供 AI agent 调用扫描工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ C#/.NET WPF 编写的 Windows 网络侦察工具，面向安全团队、IT 管�
 
 ## 能力要点
 
-- 116 个探测定义识别 70+ 种 AI/ML 服务与 MCP 服务器
-- 签名与引擎分离，签名经 CI 签名自动滚动更新（可关闭、可离线）
-- 桌面版可 --mcp-only 运行为 Streamable HTTP MCP 服务器，供 agent 调用
-- 提供跨平台 Docker/stdio MCP 服务器构建（无 UI，非回环监听需 MCP_TOKEN）
+- 135 条探测定义识别 100+ AI/ML 服务与 MCP 服务器，含模型名/GPU/容器信息提取
+- 签名与应用分离，经签名 feed 每周自动更新，支持自动/通知/关闭三种模式
+- 提供 WPF GUI 与无头 MCP Server（stdio/Streamable HTTP）两种运行形态
+- 扫描结果可导出为 CSV/TXT/JSON
 
 ## 适用场景
 
-- 安全团队盘点内网中未经批准的影子 AI 与 LLM 部署
-- IT 管理员发现内网 GPU 基础设施与 AI 容器
-- 让 Claude Code 等 AI agent 把扫描作为工具自主执行网络探测
+- 排查公司内网中未报备的 LLM 部署与自托管 AI 服务
+- 发现家庭实验室/工作站的 GPU 基础设施与推理端点
+- 让 Claude Code 等 agent 通过 MCP 自动执行网络扫描
+- 作为常规网络扫描器做 ping 扫描与端口探测
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ C#/.NET WPF 编写的 Windows 网络侦察工具，面向安全团队、IT 管�
 
 ## 证据(README 行号)
 
-> L19: It also runs as an MCP server, so AI agents like Claude Code and OpenClaw can use it as a tool — scan networks, pro
-> L58: - **AI Service Detection** - 116 probe definitions identifying 70+ AI/ML services and MCP servers
+> L10: Network reconnaissance tool with deep AI/ML service detection. Scans your network to discover hosts, open ports, an
+> L18: It also works as a straightforward network scanner — ping sweeps, port scanning, and hostname resolution are all bu
 > L64: - **MCP Server** - Expose scanning tools to AI agents via Model Context Protocol
 
 ## 星数曲线
@@ -46,13 +47,13 @@ C#/.NET WPF 编写的 Windows 网络侦察工具，面向安全团队、IT 管�
 ```mermaid
 xychart-beta
     title "NYBaywatch/AgrusScanner 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-29", "2026-12-01"]
     y-axis "stars" 38 --> 43
     line [39, 40, 41, 42, 42]
 ```
 
-2026-10-28 39 → 2026-11-30 42（+3）
+2026-10-29 39 → 2026-12-01 42（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `2151187e9390` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `6d780456e505` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L6: RV-SDTM brings range-view context and voxel geometry together for LiDAR 3D
 > L133: Clone the repository, create the environment, and compile the required CUDA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-11-30 11 → 2026-12-01 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2fc2a4dd7952` · [字段定义](../../DATASET.md)*

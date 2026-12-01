@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Artificial-Sweetener/WhiteRabbit 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-30"]
-    y-axis "stars" 86 --> 90
-    line [89, 88, 87, 87]
+    title "Artificial-Sweetener/WhiteRabbit 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-12-01"]
+    y-axis "stars" 86 --> 89
+    line [88, 87, 87]
 ```
 
-2026-10-28 89 → 2026-11-30 87（-2）
+2026-10-29 88 → 2026-12-01 87（-1）
 
 
 ---

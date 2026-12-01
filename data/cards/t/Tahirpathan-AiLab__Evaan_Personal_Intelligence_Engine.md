@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tahirpathan-AiLab/Evaan_Personal_Intelligence_Engine 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-30"]
+    title "Tahirpathan-AiLab/Evaan_Personal_Intelligence_Engine 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 23, 24, 25, 25]
+    line [24, 23, 24, 25, 25]
 ```
 
-2026-10-28 23 → 2026-11-30 25（+2）
+2026-10-29 24 → 2026-12-01 25（+1）
 
 
 ---

@@ -40,6 +40,18 @@ ANNA（激活最近邻对齐）是一种正则化器：每层对激活做 batch 
 > L5: ANNA organises a network's internal representations without an external model. In each layer it:
 > L16: loss  = task + λ · mean over layers l, anchors a, b ∈ kNN_l(a) of ‖ẑ_a − ẑ_b‖²
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-puzzler/ANNA 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
+```
+
+2026-11-30 40 → 2026-12-01 40（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3da2fa9d5cb4` · [字段定义](../../DATASET.md)*

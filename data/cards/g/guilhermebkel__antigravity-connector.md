@@ -41,6 +41,18 @@
 > L14: `antigravity-connector` does the one thing that keeps traffic coming from the official client: it runs the `agy` bi
 > L26: An OpenAI-compatible API under `/v1` (chat with and without streaming, models, images) and an MCP server under `/mc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guilhermebkel/antigravity-connector 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `73c5cdc725ed` · [字段定义](../../DATASET.md)*

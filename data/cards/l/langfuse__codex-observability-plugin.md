@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/langfuse/codex-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/codex) · 组织维护
 
-**将 OpenAI Codex CLI 会话遥测发送到 Langfuse 的插件**
+**将 Codex CLI 会话遥测发送到 Langfuse 的观测插件**
 
-Codex CLI 插件：追踪 agent 轮次、模型生成、推理摘要、系统提示、工具调用、图像、子 agent 线程、技能调用与 token 用量，并上传到 Langfuse（云端或 3.95.0 及以上自托管版）。需 Codex 0.143+、Node.js 22+ 及 npm CLI。凭据经 langfuse.json 或环境变量配置，默认关闭需显式开启；安装后须在 Codex 中信任 Stop hook 才会上传，插件更新后可能需重新审查。上传内容包括提示与工具输入输出。
+面向使用 OpenAI Codex CLI 的开发者的追踪插件：通过 Codex hooks 机制将 agent 回合、模型生成、推理摘要、系统提示词、工具调用、图片、子代理线程、技能与 token 用量上传到 Langfuse。通过插件市场一条命令安装，在 config.toml 中启用，需手动信任 hook 后才上传；凭据支持 JSON 文件（全局/项目级）与环境变量，支持云、美国、日本、HIPAA 区域及自托管 Langfuse 3.95.0+。默认关闭追踪，显式开启后所有提示词与工具输入输出均会被上传。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Codex CLI 插件：追踪 agent 轮次、模型生成、推理摘要、系统提
 
 ## 能力要点
 
-- 追踪 agent 轮次、工具调用、子 agent 线程与 token 用量
-- 支持 Langfuse Cloud 多区域（EU/US/JP/HIPAA）及自托管
-- 凭据支持 langfuse.json 与环境变量，环境变量优先且可用 LANGFUSE_CODEX_* 限定作用域
-- trace_seed 可派生确定性 trace id，便于 headless 调用方预知
+- 追踪 agent 回合、工具调用、子代理线程与 token 用量
+- JSON 文件与环境变量双层凭据配置，环境变量优先
+- 支持 trace_seed 派生确定性 trace id，供 headless 调用方预知 id
+- 默认关闭追踪，需显式启用并信任 hook
 
 ## 适用场景
 
-- 在 Langfuse 中观察我的 Codex CLI 编码会话与 agent 行为
-- 按环境/用户/标签归档并检索 Codex 会话追踪
-- 为自动化 Codex 运行预知 trace id 以便关联
+- 观测 Codex CLI 编码会话的模型调用与工具使用明细
+- 统计编码会话的 token 消耗
+- 自托管 Langfuse 收集团队 Codex 使用遥测
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ Codex CLI 插件：追踪 agent 轮次、模型生成、推理摘要、系统提
 ## 证据(README 行号)
 
 > L3: Codex plugin that sends OpenAI Codex session telemetry to Langfuse. It traces agent turns, model generations, reason
-> L29: - Codex `0.143` and newer
+> L12: codex plugin marketplace add langfuse/codex-observability-plugin
+> L30: - Node.js `22` and newer
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langfuse/codex-observability-plugin 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-01"]
     y-axis "stars" 36 --> 44
     line [39, 40, 37, 41, 43, 43]
 ```
 
-2026-10-28 39 → 2026-11-30 43（+4）
+2026-10-29 39 → 2026-12-01 43（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4e7a40455be6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `182c4607d209` · [字段定义](../../DATASET.md)*

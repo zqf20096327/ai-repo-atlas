@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "HinePo/Trilha-de-Estudos-de-Data-Science 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-22", "2026-11-29", "2026-11-30"]
+    title "HinePo/Trilha-de-Estudos-de-Data-Science 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 72 --> 77
-    line [75, 76, 73, 74]
+    line [75, 76, 73, 74, 74]
 ```
 
-2026-10-28 75 → 2026-11-30 74（-1）
+2026-10-29 75 → 2026-12-01 74（-1）
 
 
 ---

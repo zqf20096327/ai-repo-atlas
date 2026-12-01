@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/goldmar/openclaw-code-agent) · [官网](https://www.npmjs.com/package/openclaw-code-agent) · 个人维护
 
-**OpenClaw 插件：把 Claude Code/Codex/OpenCode 变成聊天可控的编码 agent 会话**
+**OpenClaw 聊天插件：托管编排 Claude Code/Codex/OpenCode 编码代理**
 
-openclaw-code-agent（OCA）是 OpenClaw 的有状态编码 agent 插件：将 Claude Code、Codex、OpenCode 作为托管后台会话运行，各后端走各自原生协议（Claude Agent SDK、Codex App Server、OpenCode server API），共享同一套工具与路由。提供计划审批、会话生命周期（挂起/恢复/分叉/中断）、隔离 git worktree、合并与 PR 后续处理、目标循环与成本统计。用户可从 Telegram/Discord 等 OpenClaw 频道发起任务并用按钮审批。需 OpenClaw 2026.10.1 与 Node >=24.16.0 <25 || >=26.1.0；Codex 会话要求 Codex CLI 0.156.1 以上。
+面向 OpenClaw 用户的编码代理编排插件：将 Claude Code、Codex、OpenCode 作为受管后台会话运行，补充裸 CLI 缺少的能力——计划审批、会话生命周期（挂起/恢复/分叉/中断/跨 Gateway 重启恢复）、隔离 git worktree、合并与 PR 后续跟进、验证器驱动的目标循环。支持从 Telegram、Discord 等 OpenClaw 渠道发起任务并通过按钮审批，结果回传同一会话线程。要求 OpenClaw 2026.10.1 与 Node >=24.16.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ openclaw-code-agent（OCA）是 OpenClaw 的有状态编码 agent 插件：将 C
 
 ## 能力要点
 
-- 统一编排 Claude Code、Codex、OpenCode 三种编码 agent 后端
-- 隔离 git worktree 的完整生命周期与合并/PR/Discard 决策按钮
-- 计划审批默认 delegate，实现被阻塞直至批准
-- 会话级成本、时长与上下文占用统计（agent_sessions/agent_output/agent_stats）
+- 计划→审批→执行的默认评审流程，三种 harness 共用同一审批 UX
+- 委托式 worktree 隔离与合并/开 PR/丢弃决策按钮
+- 持久化会话生命周期与 `agent_sessions`/`agent_stats` 状态与成本查看
+- 每个后端运行在各自原生协议：Claude Agent SDK、Codex App Server、OpenCode server API
 
 ## 适用场景
 
-- 在 Telegram/Discord 聊天中启动并审批编码 agent 任务
-- 让 agent 在隔离 worktree 完成改动后由我决定合并或开 PR
-- 跨 Gateway 重启恢复编码会话并查看成本与输出
+- 从聊天渠道发起编码任务并在同一线程拿到合并结果或 PR
+- 团队需要人工审批代理执行计划后再实施
+- 用隔离 worktree 让代理改动不触碰主检出目录
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ openclaw-code-agent（OCA）是 OpenClaw 的有状态编码 agent 插件：将 C
 
 > L7: `openclaw-code-agent` (OCA) turns your OpenClaw chat into a control room for real coding agents. Claude Code, Codex,
 > L21: - **Multiple harnesses, one control plane**. Claude Code, Codex, and OpenCode share the same tools, routing, notifi
+> L96: openclaw plugins install openclaw-code-agent
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "goldmar/openclaw-code-agent 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-01"]
     y-axis "stars" 45 --> 51
     line [49, 46, 49, 50, 50]
 ```
 
-2026-10-28 49 → 2026-11-30 50（+1）
+2026-10-29 49 → 2026-12-01 50（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `3bbbcd6feb3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a4ee2d33fe96` · [字段定义](../../DATASET.md)*

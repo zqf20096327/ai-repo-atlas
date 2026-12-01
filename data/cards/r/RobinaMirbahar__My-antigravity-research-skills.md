@@ -42,6 +42,18 @@
 > L20: This repository packages my **8-skill `agy-research-kit` plugin**, a **zero-setup PEP 723 Stdio MCP Server** for ex
 > L61: ## Quick Install in Google Antigravity
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RobinaMirbahar/My-antigravity-research-skills 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b47d3cefb485` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/alphastorm/omp-ninfer) · [官网](https://alphastorm.github.io/omp-ninfer/) · 个人维护
 
-**把 Oh My Pi 编码代理接入本地 Qwen3.8 27B 的可复现推理套件**
+**让编码 agent 会话在 GPU 上跨重启存续的本地推理套件**
 
-面向持有 RTX 3090/4090/5090 的 Windows 11 单机用户的本地推理交付层：将编码代理 Oh My Pi 与 NInfer（C++/CUDA 推理引擎）及一个哈希锁定的 Qwen3.8 27B 模型绑定，通过有状态 OpenAI Responses 接口提供重启后可恢复的会话延续，检查点在服务器重启后还原。双端点仅绑定环回、请求带 bearer 认证、模型回退关闭（GPU 不可达即失败）。发布以 manifest 绑定模型 SHA-256、容器摘要/SBOM 与各通道验收回执，可用脚本校验克隆即合格发布。限制：单一模型、单一本机所有者、通道各有吞吐与并发限制，检查点仅在相同运行时/模型/配置下还原。
+为 Oh My Pi 编码 agent 提供 NInfer 推理引擎加 Qwen3.8 27B 模型的限定发行版：通过 OpenAI Responses 的 previous_response_id 将会话续接状态常驻 GPU 并检查点到本地磁盘，服务器重启后恢复会话，无检查点时回退为完整转写重放。运行时监听仅绑定回环、bearer 认证、关闭云模型回退。提供 RTX 5090/4090/3090 三条 Docker 或原生安装通道，各附资格验收回执与基准数据，用清单绑定模型 SHA、容器摘要与验收记录。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 有状态 OpenAI Responses（previous_response_id）延续 + 重启后检查点还原
-- 环回绑定、bearer 认证、fail-closed 无云端回退
-- manifest 绑定模型 SHA-256/容器摘要/SBOM 与验收回执，可脚本校验
-- 三条 GPU 通道（RTX 3090/4090/5090）各带实测吞吐与检索数据
+- 通过 previous_response_id 与检查点实现跨重启的会话续接状态恢复
+- 仅绑定回环、bearer 认证、GPU 不可达时回合失败而非调用云模型
+- 清单绑定模型 SHA-256、容器摘要/SBOM、包校验和与验收回执，提供 verify_release.py 校验脚本
+- 131,072 token 上下文、DFlash2 投机解码与 JSON-schema 输出
 
 ## 适用场景
 
-- 在自有 GPU 上私密运行 Oh My Pi 长编码会话，不把代码发往云端
-- 服务器重启后继续之前的编码会话而不丢失状态
-- 按已验收的硬件/软件组合获得可复现的本地推理部署
+- 在单张 RTX 3090/4090/5090 上长时间私密运行 Qwen3.8 27B 编码会话
+- 编码 agent 服务器重启后恢复原会话而不重发全部转写
+- 需要可验证模型/运行时身份链的本地推理部署
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L87: Oh My Pi (coding-agent client) → OMP NInfer (qualified appliance and release layer) → NInfer
-> L92: - **NInfer owns inference and retained state.** The C++/CUDA engine from
-> L29: - **Explicit and durable.** Oh My Pi drives NInfer through stateful OpenAI Responses
+> L3: Oh My Pi is the coding agent. NInfer
+> L93: How OMP NInfer works. Oh My Pi, the coding-agent client, owns the truth: transcript, tools, branches, and replay, w
+> L95: Oh My Pi (coding-agent client) → OMP NInfer (qualified appliance and release layer) → NInfer
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "alphastorm/omp-ninfer 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-30"]
+    title "alphastorm/omp-ninfer 星数(近 7 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-12-01"]
     y-axis "stars" 45 --> 52
-    line [46, 47, 46, 48, 49, 50, 51, 51]
+    line [47, 46, 48, 49, 50, 51, 51]
 ```
 
-2026-10-28 46 → 2026-11-30 51（+5）
+2026-10-29 47 → 2026-12-01 51（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `bd6174a610d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `6c63e0d22234` · [字段定义](../../DATASET.md)*

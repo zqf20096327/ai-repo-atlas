@@ -38,6 +38,18 @@ aimacode 旗下的 JavaScript 子项目，为 Russell 与 Norvig 教材《Artifi
 > L3: Visualizations of concepts from the book *Artificial Intelligence: A Modern Approach*, and JavaScript code for its a
 > L5: - View the visualizations
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-javascript 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 577 --> 579
+    line [578, 578]
+```
+
+2026-11-30 578 → 2026-12-01 578（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `100e38e44e98` · [字段定义](../../DATASET.md)*

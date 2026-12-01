@@ -41,6 +41,18 @@
 > L4: and run them live on a GPU with a Rust + TensorRT + CUDA engine.
 > L9: > **Primary research direction: the asset-signature model** (`train_neural_texture_geometry_signature.py`, section 6
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "parth-satija/Project-Unrasterize 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `a9b8df6ad2ee` · [字段定义](../../DATASET.md)*

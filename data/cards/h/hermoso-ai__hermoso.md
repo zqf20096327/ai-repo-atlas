@@ -47,12 +47,12 @@ Hermoso 将自身暴露为 MCP server、CLI 与 Claude 技能包，供 Claude Co
 ```mermaid
 xychart-beta
     title "hermoso-ai/hermoso 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-30"]
+    x-axis ["2026-11-26", "2026-12-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-11-30 10（+0）
+2026-11-26 10 → 2026-12-01 10（+0）
 
 
 ---

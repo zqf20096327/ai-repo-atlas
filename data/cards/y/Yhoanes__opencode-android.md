@@ -41,6 +41,18 @@
 > L42: |**Pure Bionic `v2.4.2` Engine**|Native ARM64 single-binary server (`opencode serve --service`), supporting **75+ A
 > L69: Connect **OpenAI**, **OpenCode Console / Go**, **Anthropic (Claude)**, **GitHub Copilot**, **Google Gemini**, **Ope
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yhoanes/opencode-android 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8870a555b020` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-solutions-library-samples/global-capacity-orchestrator-on-aws 星数(近 8 点)"
-    x-axis ["2026-10-27", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-11-30"]
+    title "aws-solutions-library-samples/global-capacity-orchestrator-on-aws 星数(近 7 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-01"]
     y-axis "stars" 51 --> 58
-    line [52, 53, 52, 53, 55, 56, 57, 57]
+    line [53, 52, 53, 55, 56, 57, 57]
 ```
 
-2026-10-27 52 → 2026-11-30 57（+5）
+2026-10-29 53 → 2026-12-01 57（+4）
 
 
 ---

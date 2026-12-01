@@ -41,6 +41,18 @@
 > L31: - **写作 & 翻译（离线范文 + 可选 AI 批改）**：默认展示 **2026年06月最新整理题套**，顶部下拉键按时间倒序一键换题；开始输入自动启动倒计时并本地存草稿；配好任意 OpenAI 兼容 API（DeepSeek
 > L84: - **不自建应用后端 & AI 数据流向（BYOK）**：在线版采用 GitHub Pages 静态托管，无作者自建应用后端。学习进度、错词本、草稿与 API Key 明文保存在用户浏览器 `localStorage` 中（源码
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zliu3250-arch/CET4-Prep1 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b1a5d1ee36af` · [字段定义](../../DATASET.md)*

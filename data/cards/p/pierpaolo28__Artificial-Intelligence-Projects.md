@@ -38,6 +38,18 @@
 > L7: # Artificial-Intelligence-Projects
 > L9: Collection of Artificial Intelligence projects realised by me. Some of these topics have been covered in my personal
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pierpaolo28/Artificial-Intelligence-Projects 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 386 --> 388
+    line [387, 387]
+```
+
+2026-11-30 387 → 2026-12-01 387（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `31a4e5e41961` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sinanuozdemir/oreilly-retrieval-augmented-gen-ai 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-20", "2026-11-29", "2026-11-30"]
+    title "sinanuozdemir/oreilly-retrieval-augmented-gen-ai 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 167 --> 171
-    line [168, 169, 170, 169]
+    line [168, 169, 170, 169, 169]
 ```
 
-2026-10-28 168 → 2026-11-30 169（+1）
+2026-10-29 168 → 2026-12-01 169（+1）
 
 
 ---

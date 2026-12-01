@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/aka-kika/the-librarian) · 个人维护
 
-**本地优先的 MCP 技能图书管理员：按意图检索技能并按使用结果策展**
+**MCP 技能图书馆员：让 agent 按需索取技能，避免全量技能占用上下文**
 
-一个用 Python 编写的本地 MCP 服务器，架在编码 agent 与大规模技能集合（SKILL.md 格式）之间：技能集合以原始 markdown 留在磁盘，agent 用自然语言描述意图，librarian 通过 Ollama 嵌入（nomic-embed-text）+ 余弦相似度 + MMR 多样性 + 近期衰减给出短名单，可选接入 Apple Intelligence 端侧模型做重排与软过滤；agent 只读推荐、仅追加式回报结果（librarian_report），librarian_stats 输出从未浮现/低成功率技能供人工策展。索引与存储（Ollama/SQLite）均在本地，需 Python 3.12+，可对接任意 stdio MCP 客户端。限制：嵌入依赖 Ollama 节点；AFM 重排需自行 swiftc 编译且为 macOS 可选件。
+本地运行的 MCP 服务器，位于 coding agent 与技能集合之间：技能以 markdown 留在磁盘上不进入 agent 上下文，agent 用自然语言描述任务，librarian 通过 Ollama 嵌入做语义检索，经 MMR 多样性选择与近期推荐衰减排序，可选接入 Apple 设备端基础模型重排。agent 只提交使用结果报告，统计工具汇总热门、从未命中与低成功率技能供人做删改决策。Python 3.12+，SQLite 存储，git clone 安装。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 语义检索（Ollama nomic-embed-text 嵌入 + 余弦匹配）替代关键词猜测
-- MMR 多样性 + 近期推荐衰减 + 头脑风暴随机外卡，避免重复推荐同一批技能
-- agent 只写追加式结果日志，策展决策留给人类（librarian_stats 摘要）
-- 可选 Apple Intelligence 端侧重排（含理由说明与防注入清洗），失败回退纯嵌入排序
+- 基于 Ollama 嵌入的技能语义检索（nomic-embed-text）
+- MMR 多样性选择 + 近期推荐衰减 + brainstorm 随机 wildcard 抗重复推荐
+- librarian_report 结果回报形成自策展闭环（find/report 均记入 append-only 日志）
+- 可选 Apple Intelligence 设备端模型重排短名单（swiftc 编译可选二进制）
 
 ## 适用场景
 
-- 技能集合过大时避免全部装入 agent 上下文的 token 开销与触发歧义
-- 通过使用数据策展技能库：找出从未被选中或低成功率的技能
-- 在任意 MCP 客户端（Claude Code、Cursor、Goose 等）中按任务意图获取合适技能
+- 技能集合过大导致 agent 上下文浪费或误触发时按需检索
+- 根据使用数据清理从未命中或低成功率的技能
+- 通过 MCP 让 Claude Code 等客户端接入本地技能库
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L3: **A skill librarian MCP server — your agents stop carrying the whole skill collection in context and start asking fo
 > L31: A local-first MCP server that acts as a **librarian** between coding agents and a large skill collection. The colle
-> L155: An MCP server that sits between AI agents and a skill collection: agents describe a task in plain language, the li
+> L35: Every stage is local and free: Ollama embeddings, SQLite, and (optionally) Apple Intelligence.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aka-kika/the-librarian 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-12-01"]
     y-axis "stars" 41 --> 46
     line [42, 43, 44, 45, 44, 44]
 ```
 
-2026-10-28 42 → 2026-11-30 44（+2）
+2026-10-29 42 → 2026-12-01 44（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `aa02e4fe631d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `cff3554b0e9b` · [字段定义](../../DATASET.md)*

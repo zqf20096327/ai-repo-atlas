@@ -2,9 +2,9 @@
 
 ⭐ 44 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
 
-**DevOps/SRE/平台工程领域 AI 工具策展清单（479 个工具，20 类）**
+**面向 DevOps/SRE/平台工程师的 AI 工具与 MCP 资源清单**
 
-收录 DevOps、SRE 与平台工程交叉领域 AI 工具的 awesome 清单：共 479 个工具，按 20 个类别组织，覆盖基础设施编码代理、AI 驱动的 Kubernetes 管理、AI 监控、日志分析、安全、CI/CD 等方向。每个条目给出名称与一句话功能说明，并提供按角色推荐、每周工具、最热项目（按 GitHub 星标）等栏目。条目内容为外部开源仓库与产品的索引，README 未提供本清单自身的安装方式。
+收录 DevOps、SRE、平台工程领域 AI 工具的精选清单，按 20 个类别组织，覆盖 AI 编码代理、Kubernetes 运维、监控、日志分析、安全、CI/CD、GitOps 等，含按角色推荐的快速入门指南与每周工具推荐栏目。内容为目录型条目：每条为工具名加一句功能描述，不提供本产品安装或运行方式。README 中工具数量表述不一致：标题描述写 474，正文 L9 写 541。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 479 个工具按 20 个类别组织，标注更新时间
-- 覆盖基础设施编码代理、AI Kubernetes、监控、安全等方向
-- 附每周工具推荐与按 GitHub 星标排序的最热项目表
+- 按 20 个类别组织 AI DevOps 工具条目
+- 提供 Quick Start Guide 按角色推荐工具
+- Tool of the Week 每周推荐与 Most Starred 排名
+- 收录 agent 框架、编码代理、K8s 运维、监控等多类工具
 
 ## 适用场景
 
-- 为 DevOps/SRE 团队选型时查找 AI 工具
-- 了解 AI 在基础设施运维领域的工具分布
-- 按角色获取工具推荐入口
+- 为 DevOps/SRE 工作流查找 AI 工具
+- 了解 AI 编码代理在基础设施领域的生态全景
+- 按角色快速定位适合的 DevOps AI 工具
 
 ## 场景标签
 
@@ -37,20 +38,20 @@
 ## 证据(README 行号)
 
 > L3: > AI tools, agents, and MCP servers for DevOps, SRE, and Platform Engineering.
-> L9: **479 tools** across **20 categories** — updated September 2026. See the Quick Start Guide for role-based recommenda
+> L9: **541 tools** across **20 categories** — updated November 2026. See the Quick Start Guide for role-based recommendat
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hammadhaqqani/awesome-devops-ai 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-01"]
     y-axis "stars" 41 --> 45
     line [42, 43, 42, 43, 44, 44]
 ```
 
-2026-10-28 42 → 2026-11-30 44（+2）
+2026-10-29 42 → 2026-12-01 44（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `10b34cfd8d80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `4510709f6e02` · [字段定义](../../DATASET.md)*

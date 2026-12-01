@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ndcorder/outputguard) · [官网](https://github.com/ndcorder/outputguard) · 个人维护
 
-**校验、修复并重试 LLM 结构化输出的 Python 库与 CLI**
+**给开发者的 LLM 结构化输出校验、修复与重试库**
 
-面向开发者的 LLM 输出治理工具：对模型返回的 JSON/YAML/TOML/Python 字面量等做 JSON Schema 校验，应用 15 种修复策略处理常见格式破损（markdown 围栏、尾逗号、引号错误等），校验失败时生成针对性的重试提示词回传 LLM；guarded_generate() 封装完整校验-修复-重试循环。支持批量处理、RepairReport 可观测性报告与置信度评分。以 pip 包与 CLI 形式提供，与任意 LLM 提供方搭配使用，本身不调用模型。
+面向 AI 应用开发者的 Python 库：对 LLM 返回的结构化输出做 JSON Schema 校验、自动修复与重试提示生成。内置 15 种修复策略，处理 markdown 围栏、尾逗号、截断对象、注释、NaN 等常见 JSON 畸形；支持 JSON、YAML、TOML、Python 字面量及 forced-json-off 自动检测格式；提供 guarded_generate() 重试循环、批量校验、修复报告（置信度/diff）与 CLI。安装时引入 QuickJS-NG 用于 ECMAScript schema 正则。另提供 TypeScript/JavaScript 支持。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 15 种修复策略处理常见结构化输出破损
-- JSON Schema 校验与生成针对性重试提示词的重试循环
-- 支持 JSON/YAML/TOML/Python 字面量/自动检测格式
-- 提供 CLI（validate/repair/batch/retry-prompt）与 RepairReport 可观测性报告
+- 15 种修复策略处理围栏、尾逗号、截断、注释等畸形输出
+- JSON Schema 校验与带错误路径的详细错误报告
+- retry_prompt/guarded_generate 带反馈重试循环，返回全部尝试记录
+- 支持 JSON/YAML/TOML/Python 字面量/auto/forced-json-off 输入格式与 CLI
 
 ## 适用场景
 
-- LLM 应用中自动修复破损的 JSON 输出再入库
-- 为结构化输出流程加上校验失败后的自动重试
-- 批量校验与修复模型输出并统计结果
+- 解析 LLM 返回的不合规 JSON 并自动修复
+- 在 agent 流水线中对模型输出做 schema 校验与重试
+- 批量审计生产环境中的模型结构化输出质量
 
 ## 场景标签
 
- · 领域:LLM 基础设施/输出校验
+ · 领域:LLM 基础设施/开发工具
 
 ## 证据(README 行号)
 
-> L23: result = outputguard.validate_and_repair(llm_output, schema)
-> L121: `guarded_generate()` validates each generation, repairs when possible, feeds targeted retry prompts back to the ge
+> L3: **Stop wrestling with broken LLM structured output.** Validate, repair, and retry — automatically.
+> L101: The retry prompt tells the LLM exactly what went wrong — which fields are missing, which types are incorrect, and 
+> L234: ```
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ndcorder/outputguard 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 47 --> 50
     line [49, 48, 48]
 ```
 
-2026-10-28 49 → 2026-11-30 48（-1）
+2026-10-29 49 → 2026-12-01 48（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `28a747aa4471` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `8bd16008869e` · [字段定义](../../DATASET.md)*

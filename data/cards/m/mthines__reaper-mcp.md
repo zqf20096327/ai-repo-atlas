@@ -2,15 +2,15 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
 
-**REAPER 内的 MCP 服务器：用对话让 AI 执行混音与母带**
+**REAPER 用户的 MCP 服务器：用自然语言让 AI 完成混音母带**
 
-面向 REAPER 用户的 MCP 服务器：在 Claude Code 中用自然语言下达混音、路由、母带指令，服务器读取轨道的 LUFS、真峰值、频谱、立体声宽度等测量数据后，通过用户已安装的插件在打开的会话中实时做出调整，并在每次变更前后保存快照、重新测量验证。记忆层 LoreKit（可选）按插件记录经验与教训；无 LoreKit 时功能仍可用但每次会话从零开始。依赖 REAPER 6+、Claude Code 与 Node.js 20+，支持 macOS/Windows/Linux。
+面向 REAPER DAW 用户的 MCP 服务器：在 Claude Code 中用英文描述听感，由 AI 测量轨道（LUFS、频谱、立体声宽度、动态）后使用用户已安装的插件直接在会话中做出调整，并在前后保存快照与生成 REAPER 撤销步骤。记忆层 LoreKit 记录插件使用经验与用户纠正（可选，不接也能用）。依赖 REAPER 6+、Claude Code、Node.js 20+，提供安装脚本与 ReaPack 安装途径，含 /mixer、/mastering、/critique 等 9 个技能命令。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 先测量后动手：基于 LUFS/频谱/立体声相关度等数据决策并复核
-- 使用用户已安装的插件（如 FabFilter Pro-Q 3 或回退 ReaEQ），自动研究未知插件
-- LoreKit 记忆层保存插件记录与纠错教训，且用户层优先于内置知识
-- 9 个技能命令：/mixer、/critique、/mastering、/learn-plugin、/make-plugin 等
+- 修改前测量轨道指标、修改后复测验证（LUFS/频谱/立体声/动态）
+- 使用用户已安装的插件执行调整，支持 FabFilter Pro-Q 3 / ReaEQ 等
+- LoreKit 记忆层保存插件记录与纠正教训，跨项目跟随
+- 每次修改保存前后快照，单步 REAPER 撤销
 
 ## 适用场景
 
 - 用对话完成增益分级、人声链、鼓组总线等混音操作
-- 按 Spotify 等平台的响度目标做母带处理
-- 让 AI 只输出测量报告而不改动工程（/critique）
-- 为自己拥有的插件建立可复用的知识记录
+- 对母带按目标平台响度做处理（如 Spotify）
+- 让 AI 只出分析报告不改工程（/critique）
+- 教学场景下逐步学习 REAPER 概念（/teach）
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:音乐制作/音频工具
 
 ## 证据(README 行号)
 
-> L5: reaper-mcp — Mix by asking. Type what you hear and an AI mix engineer inside your REAPER session does it.
-> L12: REAPER 6+
-> L13: Claude Code
+> L8: **Type what you hear. It measures, decides and makes the change live in your REAPER session.**
+> L77: You describe what you hear, Claude measures and decides, REAPER changes live. Every change: snapshot, measure, deci
+> L121: 1. Get REAPER, Claude Code and Node.js. 2. Paste one command. 3. Click Run on mcp_bridge.lua in REAPER.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mthines/reaper-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-11-30"]
+    title "mthines/reaper-mcp 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-01"]
     y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42]
+    line [39, 40, 41, 42, 42]
 ```
 
-2026-11-21 39 → 2026-11-30 42（+3）
+2026-11-21 39 → 2026-12-01 42（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `1d241e57d0b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ceac349bca29` · [字段定义](../../DATASET.md)*

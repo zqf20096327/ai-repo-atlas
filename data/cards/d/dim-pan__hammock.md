@@ -40,6 +40,18 @@
 > L14: Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their 
 > L49: - **Everything else you'd expect.** A computer and browser for every agent, memory, schedules, approvals, integrati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dim-pan/hammock 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2df6d4796d07` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DCS-Premium-Freight-SRL/claude-for-freight 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-30"]
+    title "DCS-Premium-Freight-SRL/claude-for-freight 星数(近 5 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-01"]
     y-axis "stars" 9 --> 15
-    line [10, 12, 13, 14]
+    line [10, 12, 13, 14, 14]
 ```
 
-2026-10-28 10 → 2026-11-30 14（+4）
+2026-10-29 10 → 2026-12-01 14（+4）
 
 
 ---

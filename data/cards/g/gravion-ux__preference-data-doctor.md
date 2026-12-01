@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gravion-ux/preference-data-doctor 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-11-30"]
+    x-axis ["2026-11-23", "2026-12-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-23 4 → 2026-11-30 4（+0）
+2026-11-23 4 → 2026-12-01 4（+0）
 
 
 ---

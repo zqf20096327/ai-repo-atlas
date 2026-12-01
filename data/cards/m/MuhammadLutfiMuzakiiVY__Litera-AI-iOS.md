@@ -47,12 +47,12 @@ LITERA-AI 单体仓库，包含 Flutter 移动客户端、FastAPI 异步后端�
 ```mermaid
 xychart-beta
     title "MuhammadLutfiMuzakiiVY/Litera-AI-iOS 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-28 16 → 2026-11-30 16（+0）
+2026-10-29 16 → 2026-12-01 16（+0）
 
 
 ---

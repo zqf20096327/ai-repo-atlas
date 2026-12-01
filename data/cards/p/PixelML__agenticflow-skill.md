@@ -45,13 +45,13 @@ AgenticFlow 官方工具包，以 Claude skill/插件形式为 Claude Code、Cur
 
 ```mermaid
 xychart-beta
-    title "PixelML/agenticflow-skill 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    title "PixelML/agenticflow-skill 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 12]
+    line [12, 11, 12, 12]
 ```
 
-2026-10-28 12 → 2026-11-30 12（+0）
+2026-10-29 12 → 2026-12-01 12（+0）
 
 
 ---

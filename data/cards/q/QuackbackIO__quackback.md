@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuackbackIO/quackback 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "QuackbackIO/quackback 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 373 --> 376
-    line [374, 375]
+    line [374, 375, 375]
 ```
 
-2026-11-29 374 → 2026-11-30 375（+1）
+2026-11-29 374 → 2026-12-01 375（+1）
 
 
 ---

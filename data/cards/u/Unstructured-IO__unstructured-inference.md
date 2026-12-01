@@ -43,13 +43,13 @@ unstructured 生态的托管模型推理库，为 unstructured 包的 partitioni
 
 ```mermaid
 xychart-beta
-    title "Unstructured-IO/unstructured-inference 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-12", "2026-11-30"]
+    title "Unstructured-IO/unstructured-inference 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-12", "2026-12-01"]
     y-axis "stars" 209 --> 212
-    line [210, 211, 210, 211, 211]
+    line [211, 210, 211, 211]
 ```
 
-2026-10-28 210 → 2026-11-30 211（+1）
+2026-10-29 211 → 2026-12-01 211（+0）
 
 
 ---

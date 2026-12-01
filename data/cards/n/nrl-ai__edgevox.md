@@ -44,13 +44,13 @@ EdgeVox 提供本地运行的语音 agent 框架：用 Python 编写 @tool/@skil
 
 ```mermaid
 xychart-beta
-    title "nrl-ai/edgevox 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "nrl-ai/edgevox 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-10-28 18 → 2026-11-30 19（+1）
+2026-10-29 18 → 2026-12-01 19（+1）
 
 
 ---

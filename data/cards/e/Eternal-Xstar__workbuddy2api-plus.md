@@ -47,12 +47,12 @@ Go 编写的自托管反向代理网关，通过 OAuth 设备授权获取腾讯 
 ```mermaid
 xychart-beta
     title "Eternal-Xstar/workbuddy2api-plus 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-11-30"]
+    x-axis ["2026-11-27", "2026-12-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-11-30 3（+0）
+2026-11-27 3 → 2026-12-01 3（+0）
 
 
 ---

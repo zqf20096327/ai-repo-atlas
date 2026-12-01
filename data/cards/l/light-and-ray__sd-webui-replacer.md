@@ -45,12 +45,12 @@ AUTOMATIC1111/stable-diffusion-webui 的扩展标签页，也兼容 reForge 与 
 ```mermaid
 xychart-beta
     title "light-and-ray/sd-webui-replacer 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
     y-axis "stars" 240 --> 243
     line [242, 241, 241]
 ```
 
-2026-10-28 242 → 2026-11-30 241（-1）
+2026-10-29 242 → 2026-12-01 241（-1）
 
 
 ---

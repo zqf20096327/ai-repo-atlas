@@ -2,9 +2,9 @@
 
 ⭐ 43 · C · MIT · 推送 2026-11-20 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
 
-**面向 Intel Xe 核显的纯 C 本地推理引擎（单一目标模型 Gemma 4 26B-A4B QAT）**
+**面向 Intel 集成显卡的纯 C 本地 LLM 推理引擎**
 
-用纯 C 编写的本地 LLM 推理引擎，针对 Intel Xe-LP 集成显卡（11–13 代移动平台）、32 GB RAM、Linux 与单一目标模型 Gemma 4 26B-A4B QAT GGUF 设计和调优。核心机制：prefill 阶段利用 GPU 并行、decode 阶段用 CPU 利用带宽，以获得更均衡的表现；通过 Level Zero（intel-compute-runtime）访问 GPU，按设备 ID 跟踪兼容性（大量未测试）。提供有状态会话协议、C API、实验性图像输入。需 make 源码编译并安装 Level Zero 与 Intel GPU 运行时，无内部 agent/harness。
+Xenolith 是运行于 Linux 的纯 C 推理引擎，针对 Intel Xe 架构集成显卡与 Gemma 4 26B-A4B QAT 模型，面向单机单用户本地推理场景。核心机制是按计算阶段分离设备：prefill 阶段在 GPU 上并行执行，decode 阶段交给 CPU，以利用共享内存带宽。通过 GPU device ID 管理兼容性，区分已测试与未测试设备；不内置 agent，而是提供有状态的会话协议供外部 harness 接入，需 fork 或编写适配器。源码构建，目前不支持独显。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- prefill 用 GPU / decode 用 CPU 的分阶段执行策略
-- 纯 C 实现，经 Level Zero 运行于 Intel Xe 系核显
-- 有状态会话协议与 C API 供客户端接入
-- 实验性图像输入（PNG/JPEG，mmproj 投影）
+- prefill 用 GPU、decode 用 CPU 的分阶段推理设计
+- 通过 Level Zero / intel-compute-runtime 支持 Xe 系集成显卡，按 device ID 启用
+- 有状态会话协议，可向 harness 暴露 prefill 进度等信息
+- 提供 Xenopi 适配器与 CodeXe fork 作为接入示例
 
 ## 适用场景
 
-- 在 Intel 核显轻薄本上运行 Gemma 4 26B-A4B QAT 模型
-- 通过有状态协议把自有 harness/客户端接入本地推理
-- 对单张图片做多轮问答
+- 在带 Intel 集成显卡的笔记本上本地运行 Gemma 4 26B-A4B QAT
+- 为本地 agent harness 接入一个单机推理后端
+- 在 CPU/GPU 共享内存的低带宽设备上做本地推理
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L1: # What is Xenolith
-> L2: Xenolith is a pure C inference engine designed and optimized for Intel Xe-LP iGPUs (11th–13th gen mobile), 32 GB RAM
+> L13: Xenolith is a pure C inference engine for Intel integrated GPUs on Linux, currently focused on Gemma 4 26B-A4B QAT.
+> L94: So now we need a way to connect your harness to Xenolith. The standard way is a stateless chat/completions HTTP ser
+> L95: I thought that, in this context, it would be better to create a stateful protocol so that the harness could talk to
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "simoneiacomino/xenolith 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-30"]
+    title "simoneiacomino/xenolith 星数(近 9 点)"
+    x-axis ["2026-10-29", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-30", "2026-12-01"]
     y-axis "stars" 33 --> 44
-    line [34, 35, 36, 37, 38, 40, 41, 43]
+    line [34, 35, 36, 37, 38, 40, 41, 43, 43]
 ```
 
-2026-10-28 34 → 2026-11-30 43（+9）
+2026-10-29 34 → 2026-12-01 43（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `34058ac84821` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `7ae80c2b560f` · [字段定义](../../DATASET.md)*

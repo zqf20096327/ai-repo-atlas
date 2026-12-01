@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dumbpabloo/BlackEclipse-V1.0 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-11-30"]
+    title "dumbpabloo/BlackEclipse-V1.0 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-01"]
     y-axis "stars" 6 --> 11
-    line [7, 10]
+    line [7, 10, 10]
 ```
 
-2026-11-28 7 → 2026-11-30 10（+3）
+2026-11-28 7 → 2026-12-01 10（+3）
 
 
 ---

@@ -45,12 +45,12 @@ Julia 包，为 MLJ 框架中训练的有监督模型提供共形预测（Confor
 ```mermaid
 xychart-beta
     title "JuliaTrustworthyAI/ConformalPrediction.jl 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-10-28 148 → 2026-11-30 148（+0）
+2026-10-29 148 → 2026-12-01 148（+0）
 
 
 ---

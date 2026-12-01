@@ -44,13 +44,13 @@ Ralph Wiggum 循环模式的生产化实现：从 GitHub issues、Linear 工单�
 
 ```mermaid
 xychart-beta
-    title "rubenmarcus/ralph-starter 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "rubenmarcus/ralph-starter 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 106 --> 110
-    line [107, 109]
+    line [107, 109, 109]
 ```
 
-2026-10-28 107 → 2026-11-30 109（+2）
+2026-10-29 107 → 2026-12-01 109（+2）
 
 
 ---

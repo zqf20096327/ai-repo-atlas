@@ -41,6 +41,18 @@
 > L52: |ERROR|Anything that breaks the Agent Skills spec: a `name` that is not lowercase letters, numbers and single hyphe
 > L73: The README includes install steps for 21 agents. Zips keep script permissions, hold only paths inside one top-level
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Albatany/ship-skill 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-11-30 6 → 2026-12-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `85517873c9e7` · [字段定义](../../DATASET.md)*

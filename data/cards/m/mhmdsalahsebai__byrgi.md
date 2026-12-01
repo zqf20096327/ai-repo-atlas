@@ -40,6 +40,18 @@ Byrgi 是一套自托管 AI 基础设施：在自有服务器上用 vLLM 部署�
 > L3: **Self-hosted AI infrastructure on servers you own.** Deploy open models with vLLM, put an OpenAI-compatible gateway
 > L9: - **Gateway**: LiteLLM with per-project API keys, rate limits, budgets, usage tracking and model management
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mhmdsalahsebai/byrgi 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-11-30 7 → 2026-12-01 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `60d21749888b` · [字段定义](../../DATASET.md)*

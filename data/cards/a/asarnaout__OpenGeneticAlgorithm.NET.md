@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "asarnaout/OpenGeneticAlgorithm.NET 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30"]
+    title "asarnaout/OpenGeneticAlgorithm.NET 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 52 --> 55
-    line [53, 54, 53, 54, 54]
+    line [54, 53, 54, 54]
 ```
 
-2026-10-28 53 → 2026-11-30 54（+1）
+2026-10-29 54 → 2026-12-01 54（+0）
 
 
 ---

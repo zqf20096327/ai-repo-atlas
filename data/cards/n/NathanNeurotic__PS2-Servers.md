@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · AFL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
 
-**为 PS2 自制软件提供 SMB/HTTP/UDPBD/UDPFS 局域网游戏服务器**
+**为 PS2 家庭brew提供局域网游戏/文件服务器的桌面工具**
 
-面向 PlayStation 2 自制软件（homebrew）用户的游戏与文件服务器套件：Desktop 版提供 Tkinter 图形启动器，Core 版以 Python 从终端运行同一套服务器，Edge 版为 Go 编写的独立服务器，面向路由器、NAS、树莓派与无头设备。支持 UDPFS、SMBv1、SMBv2/3、实验性 HTTP 游戏串流与 UDPBD 块设备服务，兼容 OPL、POPStarter、NHDDL、MODULO 等加载器。Desktop 附带 SQLite 游戏目录、封面转换与 RetroAchievements 相关功能；UDPBD 支持原始磁盘/分区暴露与 VMC 存档写入。README 标注其为 AI 辅助开发（AI-Assisted-Software-Development），产品本身不提供 AI 功能。
+为支持网络加载的 PS2 家庭brew程序运行游戏与文件服务器，提供 UDPFS、SMBv1、SMBv2/3、HTTP、NFS、UDPBD 等协议模式，配套 RetroAchievements 控制台模式与 SQLite 游戏库编目（扫描镜像、读取盘 ID、转换封面 PNG）。发行形态包括 Windows/Linux/macOS 桌面包、Android APK、面向路由器/NAS 的 Go 版 Edge 以及终端 Core 版。默认端口与加载器配置均需用户自行核对，游戏元数据目录不包含游戏文件本体。
 
 ## 筛选速览
 
@@ -16,42 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Desktop（GUI）、Core（终端）、Edge（Go，路由器/NAS/树莓派）三种形态共享同一套服务器实现
-- UDPFS/SMBv1/SMBv2-3/HTTP/UDPBD 五种协议服务，兼容 OPL、POPStarter、NHDDL 等加载器
-- Desktop 含 SQLite 游戏目录、ISO/CSO/ZSO/CHD 导入与 8-bit PNG 封面转换
-- UDPBD 原始磁盘/分区服务，支持独占访问与 VMC 存档写入（2 TiB 以上设备被拒）
+- 支持 UDPFS/SMBv1/SMBv2/3/HTTP/NFS/UDPBD 多协议服务器模式
+- 提供 Desktop（Tkinter GUI）、Core（终端）、Edge（Go，路由器/NAS）与 Android 四种运行形态
+- SQLite 游戏库：镜像扫描、盘 ID 读取、封面转 8-bit PNG、JSON 元数据导入导出
+- 内置更新检查并校验 SHA-256 后安装
 
 ## 适用场景
 
-- 在局域网内通过 OPL/NHDDL 等加载器从 PC 玩 PS2 游戏
-- 在路由器或树莓派上部署无头游戏服务器
-- 用原始磁盘或虚拟 exFAT 文件夹通过 UDPBD 提供块设备
+- 在局域网内为 OPL/RiptOPL 等 PS2 加载器提供游戏文件服务
+- 在路由器、NAS 或树莓派上以 Edge 版无头运行服务器
+- 用 Android 手机通过 USB 网络共享让 PS2 联网
+- 批量整理 PS2 镜像的标题、盘 ID 与封面图
 
 ## 场景标签
 
- · 领域:游戏工具/复古主机网络服务
+ · 领域:游戏/网络服务工具
 
 ## 证据(README 行号)
 
-> L2:  AI-Assisted-Software-Development
-> L11: PS2 Servers runs game and file servers for network-capable PlayStation 2
+> L13: PS2 Servers runs game and file servers for network-capable PlayStation 2
+> L14: homebrew. **Desktop** provides a Tkinter launcher; **Core** runs the same Python
+> L15: servers from a terminal; **Edge** is a separate Go server for routers, NAS,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NathanNeurotic/PS2-Servers 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-01"]
     y-axis "stars" 27 --> 44
     line [29, 30, 28, 34, 36, 37, 38, 39, 41, 42, 43, 43]
 ```
 
-2026-10-28 29 → 2026-11-30 43（+14）
+2026-10-29 29 → 2026-12-01 43（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 low · 依据 README sha `cab93223acad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `bddb1965542a` · [字段定义](../../DATASET.md)*

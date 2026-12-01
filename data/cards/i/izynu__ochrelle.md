@@ -47,12 +47,12 @@ Ochrelle 以 Agent Skills 格式（SKILL.md + references/）打包的界面设�
 ```mermaid
 xychart-beta
     title "izynu/ochrelle 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-10-28 6 → 2026-11-30 6（+0）
+2026-10-29 6 → 2026-12-01 6（+0）
 
 
 ---

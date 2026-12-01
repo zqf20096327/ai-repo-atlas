@@ -40,6 +40,18 @@
 > L5: A measured, working configuration for running the **NVFP4** Basalt pack of Qwen3.8-Flash-Next (122 GiB file, 63.3 Gi
 > L7: Shared as a reference. Your numbers will differ with other hardware, engine commits and workloads.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KimDaeHwan99/basalt-nvfp4-2x5060ti 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f90278d31bb1` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Overseek Socials 是基于 Next.js/React/Prisma/PostgreSQL 的社交媒体运营
 
 ```mermaid
 xychart-beta
-    title "MerlinStacks/socaliseit 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    title "MerlinStacks/socaliseit 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-01"]
     y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    line [31, 32, 33, 33]
 ```
 
-2026-10-28 31 → 2026-11-30 33（+2）
+2026-10-29 31 → 2026-12-01 33（+2）
 
 
 ---

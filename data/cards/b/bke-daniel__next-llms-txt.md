@@ -44,12 +44,12 @@ next-llms-txt 生态的 monorepo，主包为发布到 npm 的 Next.js 插件（�
 ```mermaid
 xychart-beta
     title "bke-daniel/next-llms-txt 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-28 15 → 2026-11-30 15（+0）
+2026-10-29 15 → 2026-12-01 15（+0）
 
 
 ---

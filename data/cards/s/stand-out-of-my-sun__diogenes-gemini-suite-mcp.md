@@ -41,6 +41,18 @@
 > L9: **Diogenes Gemini Suite & AI Agents MCP** is a focused, zero-bloat Model Context Protocol (`streamable-http`) packag
 > L11: Instead of loading all 108 gateway endpoints into your LLM's context window, installing this package exposes **only
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stand-out-of-my-sun/diogenes-gemini-suite-mcp 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `a90daf3f9752` · [字段定义](../../DATASET.md)*

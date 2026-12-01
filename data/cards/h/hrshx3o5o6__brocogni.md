@@ -42,6 +42,18 @@
 > L62: The agent calls MCP tools in a loop: navigate to a URL, observe the page as structured semantic nodes, find targets
 > L166: **Which agents does it work with?** Any MCP-compatible agent: Claude Code, Claude Desktop, Cursor, OpenCode, and o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hrshx3o5o6/brocogni 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `923943b45aff` · [字段定义](../../DATASET.md)*

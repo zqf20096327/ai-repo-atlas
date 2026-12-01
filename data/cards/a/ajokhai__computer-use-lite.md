@@ -45,13 +45,13 @@ macOS 原生菜单栏应用，通过内置 Rust 编写的 MCP 服务器（cu-mcp
 
 ```mermaid
 xychart-beta
-    title "ajokhai/computer-use-lite 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-10-31", "2026-11-30"]
+    title "ajokhai/computer-use-lite 星数(近 4 点)"
+    x-axis ["2026-10-27", "2026-10-31", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-10-26 3 → 2026-11-30 5（+2）
+2026-10-27 3 → 2026-12-01 5（+2）
 
 
 ---

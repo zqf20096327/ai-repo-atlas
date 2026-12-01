@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/morriszdweck/liquid-agent) · 个人维护
 
-**macOS/Linux 本地私有 AI 代理：LFM3 双模型加语音与浏览器操作**
+**macOS/Linux 本地运行的隐私 AI 代理，模型完全离线执行**
 
-面向终端用户的本地运行 AI 代理：LFM3 1.7B 处理日常文本与推理，LFM3 Omni 2B 统一处理语音对话、听写、图片与屏幕视觉，Auto 200M INT4 分类器承担安全审批（三种安全模式）。可通过 Betterwright 浏览器助手点击网页，并执行命令、读写文件、定时任务与记忆。一条 curl 脚本安装，模型经 llama.cpp 引擎运行，支持 Vulkan/CPU/CUDA，可从 Hugging Face 加载自定义 GGUF。限制：Linux 上浏览器助手需 x86_64，自定义模型未经工具测试时 Full Auto 降级运行。
+在用户电脑上全本地运行 LFM3 1.7B 与 LFM3 Omni 2B 的代理应用，通过浏览器界面提供 Markdown 聊天、命令执行、文件读写、网页搜索、提醒、剪贴板与 Betterwright 网页操作；Omni 2B 同时承担语音对话、听写、图像与屏幕理解，内置 Auto 150M 分类器提供三种审批安全模式。项目文件夹沙箱（macOS sandbox-exec / Linux bubblewrap）限制工具访问范围，支持手机端端到端加密的远程控制。本地引擎为 llama.cpp，可选用 Vulkan/CUDA 后端。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- LFM3 1.7B 文本推理 + LFM3 Omni 2B 语音/视觉双模型分工
-- Auto 200M INT4 安全分类器实现 Approve for Me 自动审批
-- Betterwright 浏览器操作与命令/文件/剪贴板等本机工具
-- 可从 Hugging Face 加载自定义 GGUF 模型（含 gated 仓库 HF_TOKEN 支持）
+- LFM3 Omni 2B 单模型承载语音、视觉与文本，支持打断式语音对话
+- Auto 150M 分类器实现分级审批（Ask/Approve for Me/Full Auto）
+- 项目文件夹沙箱限制文件工具与 shell 命令可访问路径
+- 可从 Hugging Face 导入自定义 GGUF 模型并自动选择合适量化
 
 ## 适用场景
 
-- 在本机与 AI 进行可打断的语音对话和视觉问答
-- 让 AI 代理在本机执行命令、操作文件和自动操作网页
-- 保持数据不出本机的日常 AI 助手替代方案
+- 在无网络的本地环境使用代理执行文件与命令操作
+- 通过语音与摄像头和本地模型实时对话
+- 用手机远程查看和操控家中电脑上的代理
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `语音 Agent` `推理引擎` `模型量化` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: A private AI agent for your Mac or Linux computer that runs **LFM3 1.7B** and **LFM3 Omni 2B** entirely on your comp
-> L7: - **Voice chat** with LFM3 Omni 2B: it listens, thinks and talks back in one model. Talk over it to interrupt. Turn 
-> L8: - **Omni where it matters**: dictation, reading answers aloud, pictures, audio and your screen all go through LFM3 O
+> L10: - **Three safety modes**: *Ask for Approval*, *Approve for Me* and *Full Auto*. Approve for Me needs the Auto 150M 
+> L70: |AI engine|llama.cpp server, latest release|~30 MB|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "morriszdweck/liquid-agent 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-23", "2026-12-01"]
     y-axis "stars" 4 --> 46
     line [7, 16, 20, 28, 39, 41, 42, 43, 43]
 ```
 
-2026-10-30 7 → 2026-11-30 43（+36）
+2026-10-30 7 → 2026-12-01 43（+36）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `23d33229a418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `fb4600f5e151` · [字段定义](../../DATASET.md)*

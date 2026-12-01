@@ -42,6 +42,18 @@
 > L22: - Finds candidate moments from several signals: chat spikes (Twitch, YouTube and Kick chat), loudness, laughter, sc
 > L23: - Sends each candidate window to Claude, which decides whether it is worth posting, picks the exact start and end, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "theoperatorlogs/operator-clipper 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `26e2d108ad50` · [字段定义](../../DATASET.md)*

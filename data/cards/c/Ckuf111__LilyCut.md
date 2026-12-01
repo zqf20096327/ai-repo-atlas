@@ -40,6 +40,18 @@
 > L3: **Local music-video studio for ComfyUI + MiniMax H3.** Give it your characters, their instruments, a scene and a son
 > L31: - **ComfyUI** with **MiniMax H3** (open weights) and a GPU that can run it. Lily Cut does not include any models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ckuf111/LilyCut 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `29b4c5144f21` · [字段定义](../../DATASET.md)*

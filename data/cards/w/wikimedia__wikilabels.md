@@ -45,12 +45,12 @@ Wikimedia 维护的通用标注服务，包含两个组件：部署在 MediaWiki
 ```mermaid
 xychart-beta
     title "wikimedia/wikilabels 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-28 30 → 2026-11-30 30（+0）
+2026-10-29 30 → 2026-12-01 30（+0）
 
 
 ---

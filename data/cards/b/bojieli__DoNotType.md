@@ -2,9 +2,9 @@
 
 ⭐ 56 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bojieli/DoNotType) · 个人维护
 
-**开源语音听写工具：结合屏幕上下文正确拼写专有名词**
+**结合屏幕上下文的语音听写工具，多平台**
 
-面向 macOS/Windows/Android/iOS 用户的语音听写应用：默认保留原话，用聚焦应用的屏幕文本（辅助功能树/UI Automation/截图）纠正项目名、缩写与术语拼写，录音内容为权威。提供 Dictate/Rewrite/Translate 三种模式、个人词典、文件转录与 CLI。自带 API key，无账号无中间服务器；支持 Gemini 默认后端及 OpenRouter、vLLM、llama.cpp 等。macOS/Android 提供预构建包，iOS 需源码构建，Windows 暂仅以源码形式提供。
+开源语音听写应用：按住/点按快捷键说话，转录文本插入光标处；录制时在 500 ms 内捕获焦点应用的可访问性文本或截图作为上下文，用于正确拼写项目名、缩写与技术术语，录音内容始终是转录依据。提供 Dictate/Rewrite/Translate 三种模式，Rewrite 与 Translate 同时保留原始转录；支持 WAV/MP3/M4A/Opus 文件转录、本地个人词典、CLI 工具 dnt、失败重试与可选备用后端。用户自带 API key，无官方账号与服务器。macOS 提供 Homebrew 与签名安装包，Windows 需 dotnet 构建，iOS 需源码构建。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 屏幕上下文在 500ms 预算内采集，仅用于拼写纠正
-- 三种模式：Dictate/Rewrite/Translate，原始转写始终保留
-- 无 DoNotType 账号/服务器/遥测，请求直连所选 provider
-- 四平台客户端共享同一版本化 prompt，提供 CLI 与文件转录
+- 屏幕上下文用于拼写，录音作为转录依据
+- 三种模式均保留原始转录，可检查随请求发送的提示与上下文
+- Provider 可选：Gemini、OpenRouter、自托管 vLLM/llama.cpp 等
+- 文件转录与 dnt CLI，支持摘要输出
 
 ## 适用场景
 
-- 口述含专有名词的技术内容并得到正确拼写
-- 用 CLI 转录录音文件并生成摘要/行动项
-- 跨 macOS/Windows/Android/iOS 统一的语音输入
+- 语音输入含专有名词的技术文档与代码提交信息
+- 说一种语言、输出另一种语言的听写
+- 把访谈/会议录音转录为纪要和行动项
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7:  Open-source voice dictation that keeps your wording by default,
-> L31: translating it into keystrokes. DoNotType turns that bandwidth into text at your cursor:
 > L171: |**Provider choice**|Google Gemini by default, OpenRouter, self-hosted vLLM or llama.cpp, and speech-recognition s
+> L138: |Tap the platform shortcut and speak naturally, or hold it if you prefer.|While you speak, DoNotType captures a bo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bojieli/DoNotType 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-19", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-10-28 55 → 2026-11-30 56（+1）
+2026-10-29 55 → 2026-12-01 56（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a743df20c33f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `fdde8f2bded3` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # alexiosus/KOTfor1C
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
 
-**1C 自动化测试的 VS Code 扩展，含 AI 辅助功能**
+**1C 自动化测试开发者的 VS Code 扩展：编写、运行与维护测试**
 
-面向 1C 平台 QA 与自动化测试工程师的 VS Code 扩展：以 YAML 格式编写 Gherkin 场景，提供 IntelliSense、诊断与 quick fix、场景树管理、通过 Vanessa Automation 构建与运行测试、信息库管理、表单探索器与参数管理。AI 功能包括生成场景描述、按 git diff 生成 AI 报告、AI 评审变更测试，支持 LM Studio、Ollama、OpenAI 等提供方。限制：构建需 СППР 处理、运行需 Vanessa Automation、仅在 Windows 完整验证，Form Explorer 为 beta。
+面向 1C:Enterprise 自动化测试的 VS Code 扩展：帮助编写 СППР 与 Vanessa Automation 测试场景，提供步骤/参数/变量补全、按语义搜索步骤、嵌套调用导航、测试管理器、编译与执行、Form Explorer 从表单录制步骤，并通过 MCP 会话控制运行中的 Vanessa。读写测试只需 VS Code 1.106+；编译 СППР 与执行测试需 Windows、1C 平台及 Vanessa Automation；macOS/Linux 的本地 1C 操作暂为非支持场景。含 MCP 接入的 AI 功能区。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Gherkin 场景编辑器：IntelliSense、诊断、quick fix、语义搜索
-- 在 VS Code 内构建并通过 Vanessa Automation 运行测试，含实时步骤高亮
-- AI 工具：场景描述生成、git diff 报告、变更测试 AI 评审
-- 信息库管理与表单探索器（beta），无需在测试库安装运行时扩展
+- 步骤/参数/变量 IntelliSense 与本地语义搜索（无 AI 服务）
+- 通过 MCP 控制运行中的 Vanessa 会话，查看执行结果
+- Form Explorer 从活动 1C 表单生成步骤参数
+- 连接 MCP 客户端（Codex/Claude Code）执行测试排查与修复
 
 ## 适用场景
 
-- 在 VS Code 中编写和调试 1C YAML 自动化测试
-- 从测试管理器一键准备测试库并运行 Vanessa Automation
-- 用 AI 生成测试描述并评审变更测试的覆盖情况
+- 在 VS Code 中编写与维护 1C 的 СППР/Vanessa 自动化测试
+- 从应用表单录制操作生成测试步骤
+- 接入 MCP 客户端排查失败的测试并生成修复
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:软件开发工具/测试自动化
 
 ## 证据(README 行号)
 
-> L3: **KOT** (_**K**eep **O**n **T**esting_) **for 1C** — расширение VS Code для разработки и поддержки автотестов 1С в Y
-> L26: - Генерация описания сценария в `KOTМетаданные.Описание` — что проверяется, какой бизнес-процесс, какие развилки.
-> L29: - Поддержка LM Studio, Ollama, OpenAI, Gemini, Azure и любого совместимого OpenAI-провайдера.
+> L13: KOT помогает писать сценарии СППР и Vanessa Automation: подсказывает шаги и параметры, открывает вложенные вызовы, 
+> L38: |Использовать ИИ агентов|Подключение MCP, расследование падений, создание, запуск и исправление тестов и конфигурац
+> L130: |Использовать ИИ|Codex, Claude Code или другой локальный MCP-клиент; мастер **Подключить ИИ** готовит подключение 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "alexiosus/KOTfor1C 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-25", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-01"]
     y-axis "stars" 45 --> 50
     line [46, 47, 48, 49, 49]
 ```
 
-2026-10-28 46 → 2026-11-30 49（+3）
+2026-10-29 46 → 2026-12-01 49（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `cb164c12329a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `16769c8c44cd` · [字段定义](../../DATASET.md)*

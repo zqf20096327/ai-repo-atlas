@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaoyunT/Embodied-daily 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "HaoyunT/Embodied-daily 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 13 --> 22
-    line [14, 21]
+    line [14, 21, 21]
 ```
 
-2026-11-29 14 → 2026-11-30 21（+7）
+2026-11-29 14 → 2026-12-01 21（+7）
 
 
 ---

@@ -45,13 +45,13 @@ OpenHUD 通过 MCP 服务器让 Claude Code、Codex、Cursor 等任意 agent 看
 
 ```mermaid
 xychart-beta
-    title "ultron-hq/openhud 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-11-30"]
+    title "ultron-hq/openhud 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-11-29 3 → 2026-11-30 5（+2）
+2026-11-29 3 → 2026-12-01 5（+2）
 
 
 ---

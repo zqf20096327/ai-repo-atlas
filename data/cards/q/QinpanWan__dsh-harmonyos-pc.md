@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/QinpanWan/dsh-harmonyos-pc) · 个人维护 · 中文 README
 
-**让 DeepSeek Harness(dsh) 在鸿蒙设备上完整运行的适配方案**
+**让 DeepSeek Harness 在鸿蒙桌面/平板设备运行的适配方案**
 
-面向 HarmonyOS 设备的 DeepSeek Harness（dsh）适配工程：通过启动补丁禁用依赖原生二进制的插件行、node_modules 补丁脚本绕开鸿蒙文件系统限制（chmod 600 被拒、不支持硬链接）、八套针对 DeepSeek 前缀缓存的对话预设（实测缓存命中率 93.8%–98.0%）、GitHub 插件安装器与自更新工具链。另含纯 JS 的防注入插件（本地正则扫描提示注入）与知识库、DevEco 开发等预设。不锁 Node 版本（22/24/26），全仓库为纯文本/纯 JS，可逆卸载。
+面向 HarmonyOS/鸿蒙设备的 DeepSeek Harness（dsh）适配仓库：提供八套对话模式 Agent 预设（含缓存命中率优化数据）、修复鸿蒙文件系统限制的启动补丁与 node_modules 补丁脚本、GitHub 插件安装器与自更新器等工具链，以及防注入插件和 Copilot 接入插件。安装方式为 npm 安装 dsh 后拷贝预设目录并配置 settings.yaml；部分预设需手动放置自定义插件。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 启动补丁与 node_modules 补丁绕开鸿蒙无原生 ELF、chmod 600 被拒、不支持硬链接等限制
-- 八套鸿蒙对话模式预设，静态前缀缓存命中率实测 93.8%–98.0%
-- 纯 JS 零依赖的防注入插件 dsh-prompt-antivirus，本地扫描工具参数/结果/消息
-- GitHub 插件一键安装器与 dsh 自更新器（fetch 源码→构建→软链，绕过 isogit 垫片）
+- 八套对话模式 Agent 预设，缓存命中率 93.8%–98.0%
+- 启动补丁与 node_modules 补丁脚本，绕开鸿蒙文件系统限制
+- 全局防注入插件 dsh-prompt-antivirus（block/quarantine/monitor 三模式）
+- 纯 JS/文本实现，含插件一键安装器与 dsh 自更新器
 
 ## 适用场景
 
-- 在鸿蒙 PC/平板上安装并运行 DeepSeek Harness 而不启动即崩
-- 通过缓存优化的对话预设降低 DeepSeek 调用 token 成本
-- 把工作区当知识库做检索问答与 Obsidian 双链笔记
-- 通过 harmony-deveco 预设走通 ArkTS 编译→装真机→启动的开发闭环
+- 在鸿蒙桌面/平板设备上运行 dsh 对话 Agent
+- 通过知识库模式对工作区文档做检索问答与笔记整理
+- 用 deveco 模式驱动 hvigor/ohpm/hdc 完成鸿蒙应用开发闭环
 
 ## 场景标签
 
-`AI 助手` `知识库管理` `编码 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: 让 DeepSeek Harness（dsh）在 **HarmonyOS / 鸿蒙** 设备上完整跑起来的全套适配方案。
 > L30: > - **启动补丁** `harmony.patch.yml`（web）+ `harmony-headless.patch.yml`（headless）：禁用依赖原生二进制的插件行，让 dsh 不再启动即崩
-> L53: |无法加载原生 ELF / `.node` 模块|`node-pty`(subprocess)、`Koffi`(sandbox/fs-local) 启动即崩|`harmony.patch.yml` 禁用这些插件行|
+> L34: > - **工具链**：GitHub 插件一键安装器、dsh 自更新器 + 设置页
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "QinpanWan/dsh-harmonyos-pc 星数(近 12 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30"]
+    title "QinpanWan/dsh-harmonyos-pc 星数(近 11 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
     y-axis "stars" 31 --> 46
-    line [32, 33, 35, 36, 32, 39, 40, 41, 43, 44, 45, 45]
+    line [33, 35, 36, 32, 39, 40, 41, 43, 44, 45, 45]
 ```
 
-2026-10-28 32 → 2026-11-30 45（+13）
+2026-10-29 33 → 2026-12-01 45（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9d54bbd808ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `dea9a21059bf` · [字段定义](../../DATASET.md)*

@@ -2,35 +2,35 @@
 
 ⭐ 43 · Python · 推送 2026-11-25 · [GitHub](https://github.com/researchim-ai/models-at-home) · 组织维护
 
-**在家训练与微调 LLM 的浏览器图形化训练工作室**
+**在本地电脑上训练和微调语言/视觉/动作模型的工作室**
 
-开源的 LLM 训练/微调工作室，通过浏览器 GUI 配置、启动并监控训练，无需写代码。支持从头预训练、继续预训练、SFT 与 GRPO 强化学习四种模式，模型采用 Llama 风格架构（RoPE/SwiGLU/RMSNorm、Flash Attention、KV-Cache）。可从 HuggingFace 一键下载 SmolLM2、Pythia、Qwen、TinyLlama 等模型作基座，流式加载 Hub 数据集并配置过滤。支持多 GPU（DDP/FSDP/DeepSpeed ZeRO 系列），内置对话测试（vLLM 后端）。推荐 Docker Compose 运行，本地运行需 Python 3.10+ 与 CUDA 11.8+。模型权重兼容 HuggingFace 生态，Apache 2.0 许可。
+开源的本地模型训练工作室，由 Electron/React 界面、Python API 和 ML runtime 组成：支持从零预训练、SFT、LoRA/QLoRA、GRPO 系强化学习，VLM Studio 处理视觉-语言模型，VLA Studio 通过行为克隆训练动作策略，另有 world models 与架构搭建（Model Builder）。运行分 Native（本地 Python）或 Docker 模式；内置 52 个双语教学笔记本，示例可在 CPU 上运行。大规模训练需 NVIDIA GPU 与对应 PyTorch/CUDA 构建。README 为俄文，界面支持俄英双语。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 许可风险 | `none` | — |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四种训练模式：预训练/继续预训练/SFT/GRPO 强化学习
-- 浏览器 GUI 配置训练并实时监控 loss、GPU 利用率
-- DDP/FSDP/DeepSpeed ZeRO-2/ZeRO-3/CPU Offload 分布式策略
-- HuggingFace 模型与数据集一键下载，模型兼容 HF 生态
+- 覆盖 LLM/VLM/VLA/world models 四类训练工作流
+- 支持 Full、LoRA、QLoRA 微调与 GRPO/Dr.GRPO/DAPO/SDPO 强化学习
+- Model Builder 可视化搭建架构并传输到训练模块
+- 内置 52 个可编辑的俄英双语教学笔记本，CPU 即可运行示例
 
 ## 适用场景
 
-- 在家中 GPU 上从头预训练或微调自己的小模型
-- 用图形界面完成 SFT 并直接对话测试效果
-- 用 GRPO 奖励函数训练推理能力
-- 以 Docker 规避 CUDA/PyTorch 环境配置
+- 在自己电脑上从零预训练小型语言模型
+- 用 LoRA/QLoRA 在私有数据上微调现成模型
+- 通过演示数据训练机器人动作策略
+- 按论文拆解复现模型结构并做实验对比
 
 ## 场景标签
 
@@ -38,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L10: **Models at Home** is an open-source studio for training and fine-tuning Large Language Models (LLMs) at home. The 
-> L23: - **Browser-based GUI** — Configure, launch, and monitor training without writing code
+> L5: Models at Home — открытая студия для обучения моделей на своём компьютере.
+> L100: Студия состоит из Electron/React-интерфейса, Python API и ML runtime в каталоге `models-at-home/`.
+> L101: Обучение выполняют локальные процессы Python или Docker; это не клиент облачного API.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "researchim-ai/models-at-home 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-10-28 42 → 2026-11-30 43（+1）
+2026-10-29 42 → 2026-12-01 43（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d769647f4445` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `09af680a0bd2` · [字段定义](../../DATASET.md)*

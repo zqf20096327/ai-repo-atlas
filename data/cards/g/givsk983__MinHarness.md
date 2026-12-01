@@ -42,6 +42,18 @@
 > L35: - **`crates/mh-model`**: Multi-protocol AI engine (`rustls`, zero OpenSSL) supporting `openai_chat`, `openai_respon
 > L36: - **`crates/mh-core`**: Multi-turn Agent Loop (with automatic VirtualDisplay routing & cleanup), `SkillStore` & `Sk
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "givsk983/MinHarness 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `aaf098013325` · [字段定义](../../DATASET.md)*

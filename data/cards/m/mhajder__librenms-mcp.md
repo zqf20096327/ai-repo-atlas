@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mhajder/librenms-mcp) · [官网](https://pypi.org/project/librenms-mcp/) · 个人维护
 
-**让 AI agent 通过 MCP 查询和管理 LibreNMS 网络监控的服务器**
+**让 AI agent 通过 MCP 查询和管理 LibreNMS 网络监控的 Python 服务器**
 
-基于 Python 的 Model Context Protocol 服务器，将 LibreNMS 网络监控系统的设备、端口、告警、日志、计费、BGP/OSPF/VRF、ARP/FDB、传感器、服务与 Oxidized 配置备份等功能以 MCP 工具形式暴露给 AI agent，支持读写操作与只读模式。提供分页（默认每页 100 条）以防撑爆 LLM 上下文，图表以 MCP 图像（PNG）返回。需 Python 3.11-3.15 与 LibreNMS API token，可通过 PyPI、源码或 Docker 部署。
+基于 Python 的 Model Context Protocol 服务器，将 LibreNMS 网络监控系统的数据与操作暴露为 MCP 工具，覆盖设备/端口/清单/位置/告警规则/事件日志/syslog/流量图/计费/BGP/OSPF/VRF/ARP/FDB/传感器/Oxidized 配置等约百个工具。支持读写两种操作，可配置只读模式、基于标签的工具过滤、速率限制、TLS 校验，提供 PyPI、源码与 GitHub Packages Docker 镜像三种部署方式，运行需有效的 LibreNMS URL 与 token。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 覆盖设备/端口/告警/日志/计费/路由/传感器等百余个 MCP 工具
-- 只读模式、速率限制与 API 安全配置
-- 列表工具统一分页（默认 100 条/页）防 LLM 上下文过载
-- 图表以 PNG MCP 图像返回，兼容 Claude 等 MCP 客户端
+- 约百个 MCP 工具覆盖设备、端口、告警、路由、计费、传感器等 LibreNMS 资源
+- 只读模式、标签过滤与速率限制等安全机制
+- Docker 镜像以 HTTP Streamable 传输在 8000 端口提供 /mcp 端点
+- 图形以 MCP 图像返回 PNG，斜杠接口名按端口 ID 重试以兼容反向代理
 
 ## 适用场景
 
-- 网络运维团队用 AI agent 查询设备状态与告警
-- 通过对话自动管理 LibreNMS 设备组与告警规则
-- 让 agent 检索 Oxidized 设备配置与网络拓扑
+- 让 Claude 等 MCP 客户端查询网络设备状态、告警与流量图
+- 通过自然语言助手执行设备增删、告警确认等管理操作
+- 在只读模式下安全地将监控数据接入自动化工作流
 
 ## 场景标签
 
- · 领域:网络运维/LLM 基础设施
+ · 领域:网络运维/监控集成
 
 ## 证据(README 行号)
 
 > L3: **Let AI agents query and manage LibreNMS network monitoring through the Model Context Protocol**
 > L15: LibreNMS MCP Server is a Python-based Model Context Protocol (MCP) server designed to provide advanced, programmabl
-> L322: To prevent overloading LLM contexts when querying large LibreNMS production instances, all list, search, and log t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mhajder/librenms-mcp 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-15", "2026-11-20", "2026-11-28", "2026-11-29", "2026-12-01"]
     y-axis "stars" 41 --> 47
     line [42, 43, 44, 45, 46, 46]
 ```
 
-2026-10-28 42 → 2026-11-30 46（+4）
+2026-10-29 42 → 2026-12-01 46（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ae06586cd086` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `787c5a4a48cd` · [字段定义](../../DATASET.md)*

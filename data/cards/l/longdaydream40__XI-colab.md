@@ -42,6 +42,18 @@
 > L40: - **代码化 / AI Agent 热重载调优 ComfyUI**：支持通过 `/v1/comfy/*` 接口对运行中的云端 ComfyUI 进行不释放 GPU 的秒级热重启、拉取实时日志、热同步自定义节点代码与配置、`cons
 > L116: > **不想搭服务器？** 直接下载 `XIcolab-Windows-x64.exe` 或 `XIcolab-Android.apk`，在 **设置 → 运行模式** 中切换为 **本机直连（免服务器）** 并导入你的 `dr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "longdaydream40/XI-colab 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-11-30 4 → 2026-12-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `bdd974123b69` · [字段定义](../../DATASET.md)*

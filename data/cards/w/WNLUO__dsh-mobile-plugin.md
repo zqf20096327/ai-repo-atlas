@@ -41,6 +41,18 @@
 > L53: 移动 API 只开手机需要的口子（`/api/mobile/v1/*`）—— 不暴露 shell、系统设置与任意文件写入。
 > L79: 在 DeepSeek Harness 的 **设置 → 插件** 里搜索并安装 `dsh-mobile-plugin` 进行安装，然后打开 **设置 → 移动端 → 打开配置页面** 做配对。配对二维码、当前监听地址和中转状态都在
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WNLUO/dsh-mobile-plugin 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 453 --> 455
+    line [454, 454]
+```
+
+2026-11-30 454 → 2026-12-01 454（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f9f9100f01e0` · [字段定义](../../DATASET.md)*

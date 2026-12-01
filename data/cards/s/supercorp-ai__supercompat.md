@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "supercorp-ai/supercompat 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "supercorp-ai/supercompat 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 98 --> 101
-    line [100, 99]
+    line [100, 99, 99]
 ```
 
-2026-10-28 100 → 2026-11-30 99（-1）
+2026-10-29 100 → 2026-12-01 99（-1）
 
 
 ---

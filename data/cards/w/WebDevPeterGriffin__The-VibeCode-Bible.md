@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · 推送 2026-11-04 · [GitHub](https://github.com/WebDevPeterGriffin/The-VibeCode-Bible) · [官网](https://www.thegeorge.tech/) · 个人维护
 
-**个人维护的 vibe coding 知识库：40+课程+技能包+本地AI工具**
+**面向开发者的 vibe coding 免费知识库，本地运行**
 
-@web.dev.george 的个人知识库，围绕用 AI agent 快速构建 SaaS：40+ 课程覆盖基础工作流、本地 AI（Ollama 安装与模型运行）、agent harness 工程、LoRA 微调等；捆绑 1,316 个 agent 技能文件与 10 个可执行工作流命令。站点内置本地聊天界面（自动发现 Ollama 模型）、GitHub 密钥扫描工具与创业想法评估器，均通过 Ollama 本地运行，Anthropic API 为可选后端。技术栈 Next.js/TypeScript/Tailwind，clone 后 npm install 运行。
+一个可自托管运行的知识库应用，收录关于用 AI agents 构建 SaaS 并使其经受真实用户考验的课程，覆盖测试、访问控制、支付、部署、监控、agent 协作与本地 AI 等主题。内置三个工具：基于本地模型的 Local Chat（引用所依据的课程）、无需模型的 Security Scan 密钥泄露扫描、Playbook Test 评分工具。git clone 后 npm 运行，仅监听本机；setup 会经 Ollama 下载约 3.5GB 模型，只阅读可跳过模型下载。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 40+ 课程覆盖 4 大主题（基础、构建交付、本地AI与Agentic、进阶）
-- 捆绑 1,316 个 AI agent 技能文件（CursorRules/Claude SEO 等）与 10 个工作流命令
-- 内置本地聊天界面，自动发现 localhost:11434 的 Ollama 模型
-- 本地 LLM 驱动的 GitHub 密钥扫描与创业想法评估工具
+- Local Chat 基于本机模型回答并注明来源课程
+- Security Scan 无需模型即可扫描本地项目的泄露密钥
+- 内置约 1,350 个 agent 技能文件与 10 个工作流
+- 仅监听 localhost 的本地运行方式
 
 ## 适用场景
 
-- 学习用 AI agent 与本地模型构建 SaaS 的完整工作流
-- 获取可直接复用的 agent 技能文件与 slash 命令工作流
-- 在本地离线测试 prompt 与技能文件
+- 学习如何让 AI 构建的应用经受真实用户考验
+- 在本地检索课程内容获得带出处的解答
+- 扫描自己的项目是否有泄露的密钥和 .env 文件
 
 ## 场景标签
 
-`教程课程` `知识库管理` `提示工程` · 领域:Agent 开发
+`教程课程` `网络安全` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: _This repository is the personal knowledge base of **@web.dev.george**. It contains everything I know about buildin
-> L35: ### 📚 40+ Lessons across 4 Topic Areas
+> L1: # The VibeCode Bible
+> L20: ## Who it's for
+> L22: Developers who can already build a working demo with AI agents, and who want real users or are nervous about what h
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "WebDevPeterGriffin/The-VibeCode-Bible 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-28 42 → 2026-11-30 42（+0）
+2026-10-29 42 → 2026-12-01 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a8c04d91a0af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3db4df4f420a` · [字段定义](../../DATASET.md)*

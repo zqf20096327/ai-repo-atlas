@@ -1,10 +1,10 @@
 # jatoran/swe-mux
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/jatoran/swe-mux) · [官网](https://swemux.dev) · 个人维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/jatoran/swe-mux) · [官网](https://swemux.dev) · 个人维护 · 中文 README
 
-**终端多路复用器与编码 agent 控制台，手机经 Tailscale 远程操控**
+**在手机上统一操控各类 coding agent 会话的终端复用器**
 
-在桌面与手机上并排运行 Claude Code、Codex 等编码 agent CLI 的终端复用器与控制台：提供实时状态、告警历史、推送通知、会话间消息、跨会话检索、分支合并队列等功能，手机端经用户自己的 Tailscale 网络访问终端、Git 审查与文件。附带本地语音识别（faster-whisper 或 Windows Speech Recognition）、可检查会话并提出操作的助手。agent CLI 须已安装并登录，swe-mux 不代理它们；数据留在本机，无账号后端。Windows 为主要平台，Linux/macOS 经浏览器 UI 运行。
+swe-mux 在本机真实终端中运行 Claude Code、Codex、pi、opencode 等多种 agent CLI，为所有已识别 agent 提供统一的按键与控制方式，并通过 Tailscale 让手机以 Web 应用形式访问同一工作区。机制上依赖 agent 的 hooks、transcript 与进程树来判定会话状态；本产品不安装、管理或代理这些 agent CLI，要求用户已自行安装并登录至少一个 agent CLI。语音识别在本机运行，无云端语音路径。Apache-2.0 协议，无账号、中继或遥测。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 多 agent 会话并排运行，实时状态、告警与推送通知
-- 经自有 Tailscale 网络从手机访问终端、Git 审查与文件
-- 本地语音识别（faster-whisper/Windows Speech Recognition），无云端语音路径
-- 会话协调、分支合并队列与跨 agent 会话检索
+- 统一控制多种 agent CLI（Claude Code/Codex/pi/opencode 等），会话在原终端原地升级为被跟踪会话
+- 手机经自有 Tailscale 网络访问完整工作区：终端、审批、git diff、笔记、通知
+- 免提交语音对话模式：唤醒词+命令短语，语音转写在本机解码（faster-whisper 或 Windows Speech Recognition）
+- 会话状态从 hooks/transcript/终端/进程树读取，能区分空闲但后台任务仍在运行的情况
 
 ## 适用场景
 
-- 同时运行多个编码 agent 并追踪哪个需要人工介入
-- 在手机上继续查看和操作桌面上的 agent 会话
-- 统一切换个人拥有的 Claude/Codex 账号登录
+- 在手机上审批 agent 请求、查看 git diff 并继续开发
+- 在多个项目里同时跑多个 Claude Code/Codex 会话并统一管理
+- 通过语音口述指令控制 agent 而不占用手
+- 查看各账号的 5 小时/每周配额窗口并在账号间切换
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Run your coding agents together, on your desktop and your phone. Know which ones need you.**
-> L5: Keep Claude Code, Codex and other coding agents side by side, with live status, flexible panes and messages between 
-> L138: swe-mux launches and observes coding-agent CLIs published by other vendors, including Anthropic's Claude Code and 
+> L5: **A terminal multiplexer for all your agent sessions, highly optimized for mobile use.**
+> L7: swe-mux runs Claude Code, Codex, pi, oh-my-pi, opencode or any shell in real terminals on your own machine, with the
+> L102: - At least one agent CLI, already installed and logged in. swe-mux does not install, manage, or proxy them.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jatoran/swe-mux 星数(近 16 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-30"]
+    title "jatoran/swe-mux 星数(近 17 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-30", "2026-12-01"]
     y-axis "stars" 10 --> 47
-    line [14, 24, 28, 30, 13, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+    line [14, 24, 28, 30, 13, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 44]
 ```
 
-2026-10-28 14 → 2026-11-30 44（+30）
+2026-10-29 14 → 2026-12-01 44（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `6ef105d6c1e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `ba997f881b73` · [字段定义](../../DATASET.md)*

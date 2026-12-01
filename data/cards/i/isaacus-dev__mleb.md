@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/isaacus-dev/mleb) · [官网](https://isaacus.com/mleb) · 组织维护
 
-**法律文本嵌入模型评测基准 MLEB 的评测代码与结果集**
+**法律文本嵌入模型基准 MLEB 的评测代码与结果集**
 
-Isaacus 发布的 Massive Legal Embedding Benchmark（MLEB）配套仓库：包含在 MLEB 上评测法律文本嵌入模型的脚本（scripts 目录），以及已评测模型的完整结果（results 目录，mteb 格式）。基准含 10 个数据集，覆盖多种文档类型、司法辖区、法律领域与任务。安装走 git clone 源码 + uv 虚拟环境，API key 通过 .env 文件配置各嵌入模型提供商；可在 MODEL_CONFIGS 中新增模型配置，结果可导出为 JSONL 供基准网站展示。MIT 许可。
+Isaacus 发布的 MLEB（Massive Legal Embedding Benchmark）评测代码仓库：包含 13 个覆盖多种文档类型、司法辖区、法律领域与任务的数据集构成的基准，scripts 目录提供基于 mteb 格式的嵌入模型评测脚本，results 目录存放已评测模型的完整结果，并可通过 export 脚本打包为 JSONL 供 MLEB 网站动态展示。用户通过修改 MODEL_IDS 列表指定待评模型，新增模型需添加 MLEBEvaluationModelConfig 配置。评测通过各嵌入模型提供商的 API key 调用完成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Isaacus 发布的 Massive Legal Embedding Benchmark（MLEB）配套仓库：包�
 
 ## 能力要点
 
-- 提供在 MLEB（10 个法律数据集）上评测嵌入模型的脚本
-- results 目录含已评测模型的完整结果（mteb 格式）
-- 可通过添加 MLEBEvaluationModelConfig 实例扩展新模型
-- export.py 可打包全部结果为 JSONL 供网站动态展示
+- 13 个数据集构成的法律嵌入基准，覆盖多辖区、法律领域与任务
+- scripts/mleb.py 一条命令运行嵌入模型评测，结果以 mteb 格式输出
+- 通过 MODEL_CONFIGS 配置列表可添加新评测模型
+- export.py 将全部结果打包为 JSONL 并用于官网展示
 
 ## 适用场景
 
-- 评测自家法律文本嵌入模型在 MLEB 上的表现
-- 查看各嵌入模型在法律领域基准上的结果
-- 扩展自定义模型配置进行对比评测
+- 评测某个嵌入模型在法律文本任务上的表现
+- 将新嵌入模型接入 MLEB 评测流程并贡献结果
+- 查看各嵌入模型的法律领域基准成绩数据
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Isaacus 发布的 Massive Legal Embedding Benchmark（MLEB）配套仓库：包�
 
 > L4: This repository contains the code used to evaluate embedding models on MLEB (available in the `scripts` directory), 
 > L36: To evaluate embedding models on MLEB, you can simply run the `scripts/mleb.py` script, like so:
+> L46: Results are written in the `mteb` format to the `results` directory.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "isaacus-dev/mleb 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-16", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-12-01"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-10-28 39 → 2026-11-30 41（+2）
+2026-10-29 39 → 2026-12-01 41（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0dfb446dcc00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `9e49ef3e0062` · [字段定义](../../DATASET.md)*

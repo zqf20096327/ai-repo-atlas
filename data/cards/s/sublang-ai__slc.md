@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/sublang-ai/slc) · 组织维护 · 中文 README
 
-**自然语言到状态机的编译器：一段散文生成可运行多 agent 程序**
+**把自然语言工作流编译为可检查、可验证的多智能体状态机程序**
 
-SubLang Compiler（slc）把一段英文或中文散文描述的工作流编译为 GEARS spec 条目、XState 状态机与可由 playbook CLI 运行的注册条目，驱动 AI 编码 agent 按角色执行。编译与执行通过用户已安装的 agent CLI（Claude Code、Codex、Gemini、OpenCode）进行，可按角色选择并可选第二 agent 审查每个编译步骤；无需判断的步骤在编译期改写为纯 shell 命令。要求 POSIX 平台、Node.js >= 23.6 与至少一个受支持的编码 agent CLI。以 npm 全局安装提供。
+slc 是一个 Node.js 命令行编译器：用户以英文或中文段落描述工作流，编译产物包括规范化文本、GEARS 规格条目、XState 状态机及可由 playbook CLI 运行的注册条目。控制流是可检查的确定性状态机，LLM 判断被限制在各状态内部；无需判断的步骤在编译期改写为普通 shell 命令。编译与执行通过用户已有的 agent CLI（Claude Code、Codex、Gemini、OpenCode）按角色选择，可配第二 agent 审查每步编译。支持增量重编译、逐阶段心跳与失速超时，歧义时以问题清单退出（exit 2）。需 Node.js >= 25.5.0，编译前须认证所选 agent。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@ SubLang Compiler（slc）把一段英文或中文散文描述的工作流编译�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 散文 → GEARS 条目 → XState 状态机 → 可运行 playbook 的多阶段编译管线
-- 通过 Claude Code / Codex / Gemini / OpenCode 等 agent CLI 编译与执行，可按角色选择
-- 无需判断的步骤编译期改写为纯 shell 命令，不调用 LLM
-- 每个中间产物为可读可编辑文件，附带绑定回 spec 的验证测试；支持增量重编译与双 agent 审查编译
+- 散文段落编译为 GEARS 规格 + XState 状态机 + 可运行 playbook
+- 无需判断的步骤编译期改写为 shell 命令，不产生 LLM 调用
+- 支持 Claude Code/Codex/Gemini/OpenCode 按 agent CLI 按角色选择
+- 增量重编译：字节相同输入直接复用，变更阶段带 diff 更新
 
 ## 适用场景
 
-- 用一段自然语言描述工作流并生成可检查、可验证的多 agent 程序
-- 让编码与审查 agent 在状态机约束下协作完成任务（如代码评审循环）
-- 审计多 agent 工作流的控制流：谁执行、什么顺序、何时停止
+- 把一段文字描述的流程固化成可审计的多 agent 工作流
+- 让 coder 与 reviewer 两个 agent 在真实 Git 仓库中循环评审代码
+- 对中间产物（GEARS/FSM）手工修改后单阶段重编译
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: _The SubLang Compiler: describe a workflow in a paragraph of prose, get a
 > L11: orchestration framework. `slc` compiles that paragraph into a spec, a
-> L12: state machine, and a runnable **playbook** that drives AI coding agents
+> L26: - **Your agents, per role.** Compilation and execution run through the
+> L34: that executes its output): prose → GEARS spec items → XState machine →
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sublang-ai/slc 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-28 41 → 2026-11-30 41（+0）
+2026-10-29 41 → 2026-12-01 41（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `0ea284a63012` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a63491526612` · [字段定义](../../DATASET.md)*

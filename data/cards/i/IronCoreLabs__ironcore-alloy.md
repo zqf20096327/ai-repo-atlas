@@ -46,12 +46,12 @@ IronCore Labs 的统一加密 SDK，将原 SaaS Shield TSC SDK 与 Cloaked AI �
 ```mermaid
 xychart-beta
     title "IronCoreLabs/ironcore-alloy 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-10-28 31 → 2026-11-30 32（+1）
+2026-10-29 31 → 2026-12-01 32（+1）
 
 
 ---

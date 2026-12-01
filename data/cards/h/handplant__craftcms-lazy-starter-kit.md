@@ -2,9 +2,9 @@
 
 ⭐ 42 · Twig · MIT · 推送 2026-11-25 · [GitHub](https://github.com/handplant/craftcms-lazy-starter-kit) · [官网](https://craft-kit.dev) · 个人维护
 
-**Craft CMS 5 起步套件：面向机构的超媒体优先建站基线**
+**面向机构与开发者的 Craft CMS 5 网站启动模板**
 
-面向代理商、自由职业者与开发者的 Craft CMS 5 起步套件：以条目/字段/关系结构为核心，用 Craft 与 Twig 做服务端渲染，Datastar 通过 HTML 属性与 SSE 提供响应式交互，不要求 Vue/React 与客户端状态。技术栈含 Vite、Tailwind CSS v4、DDEV 本地环境。内置 Matrix/CKEditor 示例、SEO 配置（SEOMate）与 LLM Ready 插件——可输出 llms.txt 并在条目 URL 后加 .md 获取 Markdown 版本。附带演示数据库与示例内容（搜索、博客、地图等）。
+一个 Craft CMS 5 脚手架项目，围绕 entries 架构组织内容建模，内置 Vite 资产流程、Tailwind CSS v4、Datastar 超媒体交互示例（搜索、博客、地图、Todo）、DDEV 本地开发环境、SEOMate SEO 配置以及演示数据库与内容。AI 相关部分为 LLM Ready 插件：可暴露 llms.txt 并支持在 URL 后追加 .md 返回页面的 Markdown 版本；另有 aiGenerated 资产标记开关。要求宿主机安装 Docker、DDEV 与 Git，PHP/Composer/Node 命令均通过 DDEV 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 服务端渲染 + Datastar（SSE/HTML）超媒体优先架构
-- LLM Ready 插件输出 llms.txt 与 .md 页面
-- Vite + Tailwind CSS v4 + DDEV 本地开发环境
-- 内置 Matrix、CKEditor、搜索、地图等真实示例
+- 内置 DDEV + Vite 本地开发环境，克隆后导入演示数据库即可运行
+- Datastar 服务端渲染响应式 UI 示例（SSE、signals、DOM morphing）
+- LLM Ready 插件支持 llms.txt 与 URL 追加 .md 输出 Markdown
+- Demo 内容含页面、博客、搜索、地图与 UI 区块
 
 ## 适用场景
 
-- 以 Craft 条目模型为核心搭建服务端渲染网站
-- 代理商快速起一个结构清晰的 Craft CMS 项目基线
-- 让站点内容以 llms.txt / Markdown 形式供 LLM 读取
+- 为 Craft CMS 项目快速搭建一个可运行的基础工程
+- 学习用 Datastar 做无独立前端应用的超媒体交互
+- 让网站内容以 Markdown/llms.txt 形式供 LLM 读取
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L3: CraftCMS Lazy is a Craft CMS 5 starter kit for building fast, maintainable, server-rendered websites with Vite,
-> L179: CraftCMS Lazy includes the LLM Ready Plugin. It can expose `llms.txt`
+> L58: The LLM Ready plugin can expose `llms.txt` and entry pages as clean Markdown by appending `.md` to URLs.
+> L92: - Docker
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "handplant/craftcms-lazy-starter-kit 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
     y-axis "stars" 40 --> 43
     line [42, 41, 42, 42]
 ```
 
-2026-10-28 42 → 2026-11-30 42（+0）
+2026-10-29 42 → 2026-12-01 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6a5a19f37f1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `09e197bba471` · [字段定义](../../DATASET.md)*

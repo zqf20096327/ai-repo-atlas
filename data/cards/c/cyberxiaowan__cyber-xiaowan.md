@@ -41,6 +41,18 @@
 > L80: 核心规则仍在 `SKILL.md` 与 `references/`：路由、判断方式和隐私边界不随宿主改变。
 > L128: 详细规则采用渐进式加载：通用判断写在 `SKILL.md`，对话、商业判断、隐私和诊断资料整理分别放在 `references/` 中，只在相关场景读取。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cyberxiaowan/cyber-xiaowan 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 388 --> 390
+    line [389, 389]
+```
+
+2026-11-30 389 → 2026-12-01 389（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d5c831fa6feb` · [字段定义](../../DATASET.md)*

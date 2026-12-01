@@ -2,9 +2,9 @@
 
 ⭐ 119 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/cnblogs/dashscope-sdk) · [官网](https://www.nuget.org/packages/Cnblogs.DashScope.AspNetCore) · 组织维护 · 中文 README
 
-**为 .NET 开发者提供的非官方 DashScope（百炼）服务 SDK**
+**给 .NET 开发者的非官方 DashScope（百炼）服务 SDK**
 
-由博客园（Cnblogs）维护的非官方 DashScope（百炼）服务 SDK，以 NuGet 包形式提供三个发行版：控制台应用包、ASP.NET Core 依赖注入包，以及适配 Microsoft.Extensions.AI IChatClient 接口的包。覆盖文本生成、多模态、语音识别/合成、图像/视频/3D 生成、嵌入、重排、批量调用等 API，并处理区域/业务空间端点切换、多模态与文本 API 端点白名单映射、内容安检请求头等功能。维护者声明项目处于活跃开发中，minor 版本也可能出现破坏性变更。
+由博客园维护的非官方阿里云百炼/DashScope .NET SDK，提供控制台与 ASP.NET Core 两种接入方式，并适配 Microsoft.Extensions.AI 的 IChatClient 接口。覆盖文本生成、多模态、TTS、ASR、图像/视频生成、嵌入、重排、微调、批量任务等 API 目录；内置多模态端点白名单与 AutoSyncModelList 模型列表同步机制，支持区域/业务空间切换、内容巡检头与原始消息回退。README 提示项目处于活跃开发中，小版本也可能有破坏性变更。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三个 NuGet 包分别面向控制台、ASP.NET Core 与 Microsoft.Extensions.AI 接口
-- 覆盖文本生成、多模态、TTS/ASR、图像/视频/3D 生成、嵌入与重排等 API
-- 支持北京/新加坡/香港等多个区域端点与业务空间 workspace 切换
-- 内置多模态端点白名单映射，并支持 AutoSyncModelList 按服务模型列表动态判定
+- 提供 DashScopeClient、ASP.NET Core 注入包与 Microsoft.Extensions.AI IChatClient 适配三层接入
+- 覆盖文本生成、多模态、TTS、ASR、图像/视频生成、嵌入、重排、微调、模型部署等 API 目录
+- 内置多模态端点白名单，支持 AutoSyncModelList 按服务模型列表自动判定端点
+- 支持多区域端点、业务空间切换与 X-DashScope-DataInspection 内容巡检配置
 
 ## 适用场景
 
-- 在 .NET 应用中调用阿里云百炼的通义千问等模型 API
-- 在 ASP.NET Core 中通过依赖注入接入 DashScope 客户端
-- 用 IChatClient 接口统一调用文本/多模态模型并做工具调用
-- 为 TTS、流式 ASR、视频生成等场景接入百炼服务
+- 在 .NET 项目中调用通义千问等百炼模型做文本生成
+- 在 ASP.NET Core 应用中通过依赖注入接入 DashScope
+- 用 IChatClient 接口统一调用 Qwen/DeepSeek/Kimi 等模型
+- 管理百炼上的微调任务、模型部署与吞吐预留
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: A non-official DashScope (Bailian) service SDK maintained by Cnblogs.
-> L17: Install NuGet package `Cnblogs.DashScope.Sdk`
+> L53: ### Using `Microsoft.Extensions.AI` Interface
 > L189: ## Supported APIs
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "cnblogs/dashscope-sdk 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-10-28 119 → 2026-11-30 119（+0）
+2026-10-29 119 → 2026-12-01 119（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ad2ec76e05f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `41f03e3b93dd` · [字段定义](../../DATASET.md)*

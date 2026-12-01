@@ -41,6 +41,18 @@
 > L116: LoopForge supports multiple LLM providers via drivers:
 > L124: `~/.loopforge/config.toml` defines providers and routes each task kind to a `(provider, model)` pair:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rexleimo/LoopForge 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c7d55066da5f` · [字段定义](../../DATASET.md)*

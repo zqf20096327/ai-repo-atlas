@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bi-boo/claude-model-fingerprint 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-10", "2026-11-30"]
+    title "bi-boo/claude-model-fingerprint 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
     y-axis "stars" 79 --> 82
-    line [81, 80, 81, 81]
+    line [80, 81, 81]
 ```
 
-2026-10-28 81 → 2026-11-30 81（+0）
+2026-10-29 80 → 2026-12-01 81（+1）
 
 
 ---

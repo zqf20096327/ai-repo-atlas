@@ -40,6 +40,18 @@
 > L3: # Awesome AI Video Editing Awesome
 > L5: > A curated list of **AI-powered video editing & production tools** for developers and creators, with a unique focus
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Supersynergy/awesome-ai-video-editing 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-11-30 10 → 2026-12-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8fb9b5866e57` · [字段定义](../../DATASET.md)*

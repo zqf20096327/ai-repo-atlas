@@ -2,9 +2,9 @@
 
 ⭐ 44 · Java · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fanievh/archi-mcp-server) · 个人维护
 
-**让 LLM 客户端通过 MCP 查询与修改 ArchiMate 架构模型的 Archi 插件**
+**将 Archi 的 ArchiMate 模型经 MCP 暴露给 LLM 客户端的插件**
 
-Eclipse PDE 插件，嵌入 Archi 内运行 MCP HTTP 服务器（默认 127.0.0.1:18090），使 Claude、Cline、LM Studio 等 MCP 兼容客户端能以自然语言查询、搜索、遍历关系并创建/修改当前打开的 ArchiMate 企业架构模型。提供 70 个 MCP 工具与 14 个含 ArchiMate 参考资料的 MCP 资源；含审批门（变更可排队供人工审核）、可选 TLS 与 bearer token 认证，凭据存于 OS keychain。要求 Archi 5.7+、Java 21+，经 .archiplugin 文件安装；README 建议 LLM 至少 8B 参数、工具调用可靠需 14B+。
+以 Eclipse PDE 插件形式运行在 Archi 建模工具内，内嵌 HTTP 服务器（MCP 协议，默认 127.0.0.1:18090），使任何 MCP 兼容 LLM 客户端可对当前打开的 ArchiMate 模型进行自然语言查询、检索、关系遍历、视图构图与内容修改。提供 74 个 MCP 工具与 14 个参考资源；带人工审批门（Approval Mode）、只读模式、TLS 加密与 bearer token 认证；支持通过 Eclipse pluginCustomization 批量预置配置，并提供 Xvfb 下容器/headless 部署文档。要求 Archi 5.8+ 与 Java 21+。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Eclipse PDE 插件，嵌入 Archi 内运行 MCP HTTP 服务器（默认 127.0.0.
 
 ## 能力要点
 
-- 70 个 MCP 工具覆盖查询、搜索、创建、布局、路由、评估与批处理
-- 14 个 MCP 资源：ArchiMate 参考资料、工作流指南与视点配方库
-- 人工审批模式：agent 变更可排队等待用户决定而非立即生效
-- 可选 TLS（自签证书自动生成）与 bearer token 认证，默认仅绑定回环地址
+- 74 个 MCP 工具与 14 个 ArchiMate 参考资源
+- 审批模式：模型修改需人工确认后生效
+- 只读模式仅暴露 20 个读取类工具
+- 支持 TLS、bearer token 认证与批量预置配置
 
 ## 适用场景
 
-- 用对话方式查询企业架构模型中的应用依赖与关系
-- 让 LLM 客户端创建视图、自动布局与连线
-- 在架构治理流程中通过审批门控制 AI 对模型的修改
+- 用自然语言查询企业架构模型中的应用、服务与依赖关系
+- 让 LLM 辅助生成并自动布局 ArchiMate 视图
+- 在审批模式下让 AI 代理安全地修改架构模型
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+ · 领域:企业架构建模/LLM工具接入
 
 ## 证据(README 行号)
 
 > L3: An Eclipse PDE plugin for Archi that exposes ArchiMate models through the Model Context Protocol (MCP), enabling LLM
 > L7: Archi MCP Server embeds an HTTP server inside Archi that speaks MCP. Once running, any MCP-compatible LLM client (Cl
-> L9: The server provides **70 MCP tools** across querying, searching, creating, layout, routing, assessment, batch operat
+> L9: The server provides **74 MCP tools** across querying, searching, creating, layout, routing, assessment, batch operat
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fanievh/archi-mcp-server 星数(近 9 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-26", "2026-12-01"]
     y-axis "stars" 35 --> 45
     line [38, 39, 40, 36, 40, 41, 42, 44, 44]
 ```
 
-2026-10-28 38 → 2026-11-30 44（+6）
+2026-10-29 38 → 2026-12-01 44（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `044e177d90e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `0aaee14c6be7` · [字段定义](../../DATASET.md)*

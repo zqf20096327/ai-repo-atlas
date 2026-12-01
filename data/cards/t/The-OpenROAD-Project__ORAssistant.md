@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/The-OpenROAD-Project/ORAssistant) · 组织维护
 
-**面向 OpenROAD 用户的 RAG 文档问答聊天助手**
+**OpenROAD EDA 工具的 RAG 问答助手，解答文档与常见问题**
 
-OpenROAD 项目官方的聊天助手：对 OpenROAD、OpenROAD-flow-scripts、OpenSTA、Yosys、Klayout 文档做分块与嵌入（FAISS），通过 langgraph 路由 LLM 调用将查询分发到 7 类检索器工具，混合检索后经交叉编码器重排生成回答，用于安装排障与文档查询。架构分后端、Streamlit 前端与人工评测三组件，可 Docker 部署或本地运行（uv 依赖管理），支持 HF/Google GenAI/VertexAI 三种嵌入来源，对话数据用 PostgreSQL 持久化。
+面向 OpenROAD 及 OpenROAD-flow-scripts 用户的聊天助手：将 OpenROAD/ORFS 文档、manpages、OpenSTA/Yosys/Klayout 文档切块嵌入 FAISS 向量库，采用混合检索加 cross-encoder 重排序，并通过 langgraph 的路由 LLM 将查询分发到 7 类 retriever 工具后生成回答。系统分 backend（FastAPI 端点）、frontend（Streamlit）、evaluation 三组件，对话持久化依赖 PostgreSQL，后端经 Alembic 管理数据库迁移；数据可本地爬取构建或从 Hugging Face 拉取预构建 RAG 数据集。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ OpenROAD 项目官方的聊天助手：对 OpenROAD、OpenROAD-flow-scripts、Op
 
 ## 能力要点
 
-- 文档分块嵌入 FAISS，混合检索＋交叉编码器重排
-- langgraph 路由至 7 类检索器工具，LLM tool-calling 调用
-- 后端/前端/评测三组件可分机部署
-- 提供 Docker 部署与 uv 本地安装两条路径
+- 混合检索（向量+语义）与 cross-encoder 重排序的 RAG 架构
+- langgraph 路由 LLM 按查询类型分发到 7 个 retriever 工具
+- 支持 HF/Google GenAI/Vertex AI 三种嵌入来源配置
+- 提供 human evaluation 界面与 LLM judge 评测流程
 
 ## 适用场景
 
-- 查询 OpenROAD/ORFS 工具用法与安装排障
-- 汇总 OpenROAD 文档与在线资源给出答案
-- RAG 系统的人工评测研究
+- 快速解决 OpenROAD/ORFS 安装与常见报错问题
+- 从 OpenROAD 文档和用户指南中获取摘要式回答
+- 检索 OpenSTA、Yosys、Klayout 相关工具文档
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`RAG` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ OpenROAD 项目官方的聊天助手：对 OpenROAD、OpenROAD-flow-scripts、Op
 ```mermaid
 xychart-beta
     title "The-OpenROAD-Project/ORAssistant 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-10", "2026-11-12", "2026-11-16", "2026-12-01"]
     y-axis "stars" 47 --> 52
     line [48, 49, 50, 51, 51]
 ```
 
-2026-10-28 48 → 2026-11-30 51（+3）
+2026-10-29 48 → 2026-12-01 51（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `36e9c956d359` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `f91c42877f47` · [字段定义](../../DATASET.md)*

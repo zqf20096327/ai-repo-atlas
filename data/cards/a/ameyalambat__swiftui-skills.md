@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ameyalambat/swiftui-skills 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-30"]
+    title "ameyalambat/swiftui-skills 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-01"]
     y-axis "stars" 125 --> 128
-    line [127, 126]
+    line [127, 126, 126]
 ```
 
-2026-11-25 127 → 2026-11-30 126（-1）
+2026-11-25 127 → 2026-12-01 126（-1）
 
 
 ---

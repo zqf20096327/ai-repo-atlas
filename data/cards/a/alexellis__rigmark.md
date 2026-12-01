@@ -44,13 +44,13 @@ RigMark 是对 OpenAI 兼容本地推理服务做可复现基准测量的工具�
 
 ```mermaid
 xychart-beta
-    title "alexellis/rigmark 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-30"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    title "alexellis/rigmark 星数(近 2 点)"
+    x-axis ["2026-10-29", "2026-12-01"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-10-28 25 → 2026-11-30 26（+1）
+2026-10-29 26 → 2026-12-01 26（+0）
 
 
 ---

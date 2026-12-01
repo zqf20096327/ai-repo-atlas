@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TysonTranThai/gpu-rental-kit 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-29", "2026-11-30"]
+    title "TysonTranThai/gpu-rental-kit 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11]
+    line [11, 10, 11, 11]
 ```
 
-2026-10-28 11 → 2026-11-30 11（+0）
+2026-10-29 11 → 2026-12-01 11（+0）
 
 
 ---

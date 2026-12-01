@@ -40,6 +40,18 @@
 > L3: One manual Claude Code skill (`/claude-ready`) that audits a repository and sets up a lean `CLAUDE.md`, path-scoped 
 > L5: This repo covers only the initial repo setup and config audits you otherwise repeat on every project, without duplic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shifulegend/claude-ready 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
+```
+
+2026-11-30 86 → 2026-12-01 86（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `f868535e796d` · [字段定义](../../DATASET.md)*

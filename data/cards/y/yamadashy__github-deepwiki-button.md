@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "yamadashy/github-deepwiki-button 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "yamadashy/github-deepwiki-button 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 98 --> 101
-    line [99, 100]
+    line [99, 100, 100]
 ```
 
-2026-10-28 99 → 2026-11-30 100（+1）
+2026-10-29 99 → 2026-12-01 100（+1）
 
 
 ---

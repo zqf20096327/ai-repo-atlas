@@ -47,13 +47,13 @@ Rust 编写的开源 CAD-BIM 编辑器，自带几何内核与文件读取器。
 
 ```mermaid
 xychart-beta
-    title "datadrivenconstruction/OpenConstructionDesign 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+    title "datadrivenconstruction/OpenConstructionDesign 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 0 --> 79
-    line [6, 62, 70, 72, 71, 73]
+    line [6, 62, 70, 72, 71, 73, 73]
 ```
 
-2026-11-25 6 → 2026-11-30 73（+67）
+2026-11-25 6 → 2026-12-01 73（+67）
 
 
 ---

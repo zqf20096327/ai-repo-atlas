@@ -42,6 +42,18 @@ RelyBytes S.r.l. 维护的 Rust 库，编译为 WebAssembly，在 Node 与浏览
 > L24: It reads, draws, edits and writes those files with no office suite anywhere: one Rust library, compiled to WebAssem
 > L68:  Three Rust crates, core, sheet and render, compile to three WebAssembly fronts that make two npm packages: @relyby
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "relybytes/rely-office 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `df6ddd0a28b3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ebongard/renfield) · 个人维护
 
-**自托管离线语音 AI 助手，支持多房间语音卫星与 RAG 知识库**
+**自托管语音 AI 助手：本地运行、100+ 工具集成与 RAG 知识库**
 
-基于 FastAPI + React + Ollama 的自托管个人 AI 助手：提供聊天界面（流式响应）、ReAct Agent 系统（10 个 MCP 服务器、100+ 工具）、混合检索 RAG 知识库（pgvector 稠密向量 + BM25，RRF 融合）、知识图谱、长期记忆与意图反馈学习。语音链路含 Whisper STT、Piper TTS、说话人识别，通过树莓派 Zero 2 W + ReSpeaker HAT（约 58 美元/房间）构建多房间语音卫星，支持 BLE/语音/Web 认证的存在检测。可完全离线运行，LLM 层走 OpenAI 兼容协议可路由到 llama.cpp 等后端；通过 Docker Compose 部署。
+基于 FastAPI + React + Ollama 构建的自托管 AI 助手，支持树莓派语音卫星终端（唤醒词/Whisper STT/Piper TTS/SpeechBrain 声纹识别）、10 个 MCP 服务器与 100+ 工具的 ReAct Agent 循环、混合检索 RAG 知识库与知识图谱。全程可在本地硬件运行，无云依赖；面向希望在自己网络内部署语音助手与家庭/办公自动化的自托管用户。提供 Docker Compose 部署，GPU 加速为可选路径。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 10 个 MCP 服务器、100+ 工具的 ReAct Agent 多步工具链
-- pgvector + BM25 混合检索 RAG，支持 PDF/DOCX/HTML 等格式与 OCR
-- 树莓派语音卫星实现本地唤醒词、STT/TTS 全离线语音
-- 多源存在检测与房间级隐私感知 TTS
+- Raspberry Pi 语音卫星：本地唤醒词、STT、TTS，每间房约 $58
+- 10 个 MCP 服务器、100+ 工具、ReAct Agent 多步工具链
+- RAG 混合检索（pgvector + BM25，RRF 融合）与知识图谱
+- 多房间在场检测：BLE 扫描、声纹识别、Web 认证
 
 ## 适用场景
 
-- 在自有硬件上搭建完全离线、数据不出内网的 AI 助手
-- 用树莓派卫星实现全屋语音交互与多房间音频路由
-- 结合 Home Assistant、n8n、Paperless 做智能家居与文档自动化
+- 在自己网络内搭建不依赖云服务的语音助手
+- 上传文档构建带混合检索的本地知识库问答
+- 通过语音卫星按房间控制智能家居与播放媒体
+- 为多房间场景做在场检测与隐私分级通知
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `RAG` · 领域:对话与助手
+`语音 Agent` `AI 助手` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **Self-hosted AI assistant with voice satellites, 100+ tool integrations, and full offline capability.**
-> L46: - **Chat interface** with streaming responses, conversation history, inline album art, collapsible agent steps
-> L51: - **Voice I/O** — Whisper STT + Piper TTS + SpeechBrain speaker recognition
+> L17: - **10 MCP servers, 100+ tools, Agent Loop** — Weather, search, news, calendar, smart home, media, DLNA, documents,
+> L18: - **Fully offline, self-hosted, GDPR-friendly** — Runs entirely on your hardware. No cloud dependencies. Your data 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ebongard/renfield 星数(近 11 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-25", "2026-11-26", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-25", "2026-11-26", "2026-12-01"]
     y-axis "stars" 38 --> 49
     line [40, 42, 43, 44, 39, 45, 46, 47, 48, 47, 47]
 ```
 
-2026-10-28 40 → 2026-11-30 47（+7）
+2026-10-29 40 → 2026-12-01 47（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6b6cabc3853d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `77304d38657f` · [字段定义](../../DATASET.md)*

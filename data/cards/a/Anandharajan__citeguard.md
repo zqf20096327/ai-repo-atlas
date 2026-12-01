@@ -40,6 +40,18 @@
 > L3: **Does the paper you cite actually say what you claim it says?** CiteGuard checks every `\cite` in your
 > L71: 3. **Claim support:** split the cited abstract into sentences and score each against the citing sentence with a loc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anandharajan/citeguard 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-11-30 5 → 2026-12-01 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9b50034cffa4` · [字段定义](../../DATASET.md)*

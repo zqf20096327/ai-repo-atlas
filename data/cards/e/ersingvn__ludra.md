@@ -45,13 +45,13 @@ TypeScript 游戏引擎，设计目标是被 AI agent（如 Claude Code 插件�
 
 ```mermaid
 xychart-beta
-    title "ersingvn/ludra 星数(近 4 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-11-02", "2026-11-30"]
-    y-axis "stars" 8 --> 22
-    line [9, 20, 21, 21]
+    title "ersingvn/ludra 星数(近 3 点)"
+    x-axis ["2026-10-27", "2026-11-02", "2026-12-01"]
+    y-axis "stars" 19 --> 22
+    line [20, 21, 21]
 ```
 
-2026-10-26 9 → 2026-11-30 21（+12）
+2026-10-27 20 → 2026-12-01 21（+1）
 
 
 ---

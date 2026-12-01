@@ -42,6 +42,18 @@
 > L44: |**Non-interactive mode**|Scaffold with `--name`/`--template`/etc. flags or a `--config` JSON file — zero prompts, 
 > L48: |**spawn doctor**|Scores your project's health out of 100, with per-category breakdowns and a prioritized next step
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Abhiix0/Spawn 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-11-30 33 → 2026-12-01 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `78749f2ac027` · [字段定义](../../DATASET.md)*

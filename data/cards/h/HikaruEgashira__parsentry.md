@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
-**为 CLI AI 代理编排安全扫描的工具，生成威胁模型与并行分析提示**
+**AI Agent 的代码仓库安全扫描编排器**
 
-Rust 实现的安全扫描编排器：读取仓库结构与源代码，枚举攻击面，生成威胁模型提示与按攻击面切分的 .prompt.md 文件，输出编排提示符到 stdout，可管道给任意 CLI 代理（如 claude -p）调度并行子代理执行分析并产出 SARIF 结果；附带实时监控扫描进度的 log 命令。可通过 mise 或 cargo 安装，也提供 agent skill（npx skills add）形式供 Claude 类代理调用。
+Parsentry 分析仓库结构、枚举攻击面并按攻击面生成分析提示词，由 Agent 运行时（Claude Code、Codex CLI、OpenCode、Crush）驱动并行扫描循环。工作流分威胁建模、逐攻击面分析（输出 SARIF）、报告三个阶段，支持全量/增量/模型 diff 三种扫描模式，`scan` 是唯一必需命令。附带 webhook 服务器提供 runs/findings 查询与 GitHub push/PR 事件触发的增量扫描，可输出 PDF 报告。适合为使用 Claude Code 等 CLI Agent 的开发者提供仓库安全分析流程。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ Rust 实现的安全扫描编排器：读取仓库结构与源代码，枚举攻
 
 ## 能力要点
 
-- 读取仓库元数据生成威胁模型提示
-- 按攻击面生成 .prompt.md 并输出编排提示供 CLI 代理调度并行子代理
-- 扫描结果以 SARIF 格式输出
-- 支持 mise/cargo 安装，并提供 agent skill 分发
+- 仓库→威胁模型→并行攻击面分析→SARIF/报告的扫描流水线
+- 按状态自动选择全量、增量或模型 diff 扫描模式
+- Webhook 服务器支持 GitHub push/PR 事件触发增量扫描
+- npx skills add 安装为 Agent Skill，由 Agent 自动派发扫描
 
 ## 适用场景
 
-- 让 CLI 代理对仓库做按攻击面切分的并行安全审计
-- 生成仓库威胁模型提示供代理枚举攻击面
-- 实时监控安全扫描进度
+- 让 Claude Code 等 CLI Agent 自动扫描目标仓库的安全问题
+- GitHub push/PR 事件自动触发增量安全扫描
+- 对扫描结果按 verdict/level/CWE 过滤查询（API）
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **Security Scan orchestrator for AI Agents.**
-> L24: `model` produces a threat model, `scan` generates per-surface prompts and outputs an orchestrator prompt to stdout.
+> L5: Parsentry analyzes repository structure, enumerates attack surfaces, and generates per-surface analysis prompts. An 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HikaruEgashira/parsentry 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-21", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-12-01"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-10-28 47 → 2026-11-30 49（+2）
+2026-10-29 47 → 2026-12-01 49（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `7016b53117c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3e70fa0ef350` · [字段定义](../../DATASET.md)*

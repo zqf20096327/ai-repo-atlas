@@ -40,6 +40,18 @@ aimacode 系列的 Scala 分支，将 Russell 与 Norvig 教材（第 3/4 版）
 > L3: Scala code for the book *Artificial Intelligence: A Modern Approach*. You can use this in conjunction with a course 
 > L7: The figures are those of the 3rd edition, with the matching figure of the 4th edition; the issues list the algorithm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-scala 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
+```
+
+2026-11-30 90 → 2026-12-01 90（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `41f46c7e25fb` · [字段定义](../../DATASET.md)*

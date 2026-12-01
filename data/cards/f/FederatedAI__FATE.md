@@ -46,13 +46,13 @@ FATE（Federated AI Technology Enabler）为 Linux Foundation 托管的开源项
 
 ```mermaid
 xychart-beta
-    title "FederatedAI/FATE 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30"]
+    title "FederatedAI/FATE 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-01"]
     y-axis "stars" 6109 --> 6112
-    line [6110, 6111, 6110]
+    line [6110, 6111, 6110, 6110]
 ```
 
-2026-11-25 6,110 → 2026-11-30 6,110（+0）
+2026-11-25 6,110 → 2026-12-01 6,110（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/huangwb8/skills) · 个人维护 · 中文 README
 
-**Agent Skill 集合与开发流水线：创建、安装、检查、追踪 Skill 执行**
+**为 Claude Code/Codex 提供 Skill 集合与开发流水线**
 
-遵循 Agent Skills 开放标准的可复用 Skill 集合与工程化流水线：`skills/alpha` 提供 17 个生产 Skill（自动测试、多 Agent 协作、Prompt 优化、Git 操作、科研绘图等），安装器把 Skill 复制到 Codex/Claude Code 的技能目录；执行内核 bensz-skill-kernel（bsk CLI，v2.1.6）提供任务阶段管理、自动检查、证据记录、事件账本与执行记录重放。远程 bootstrap 兼容 Python 3.8+，本地安装与 Kernel 需 Python 3.11+，依赖仅 PyYAML 与标准库。
+遵循 Agent Skills 开放标准的可复用 Skill 集合与工程化流水线：`skills/alpha` 提供 17 个生产 Skill（自动测试、多 Agent 协作、Prompt 优化、科研绘图、Git 操作等），并配套安装器、执行内核 `bensz-skill-kernel`（任务阶段管理、检查、证据记录、事件账本、执行重放）与签名发行身份库 `bensz-skill-identity`（Ed25519 签名、信任策略、严格安装）。安装后 Skill 复制到 `~/.codex/skills/` 与 `~/.claude/skills/`，Kernel 要求 Python 3.11+，依赖仅 PyYAML。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 17 个可直接安装的生产 Skill，覆盖测试、协作、Prompt 优化、Git 流程
-- bsk 内核提供任务阶段管理、检查、证据记录与执行重放
-- 远程引导安装无需克隆仓库，默认装到 ~/.codex/skills 与 ~/.claude/skills
-- 遵循 Agent Skills 开放标准，Skill 与通用执行工具分离
+- 17 个生产 Skill 覆盖测试、协作、Prompt、绘图与 Git 流程
+- bensz-skill-kernel 提供任务阶段管理、检查、证据与执行重放
+- bensz-skill-identity 支持 Ed25519 签名发行与严格安装
+- 安装器支持远程引导安装与静默增量更新
 
 ## 适用场景
 
-- 给 Claude Code/Codex CLI 补充可复用的工作流技能
-- 系统化管理与验证 Agent Skill 的触发、步骤与执行证据
-- 团队对 Skill 开发做文档化、测试与迭代管理
+- 给 Codex/Claude Code 会话批量安装可复用 Skill
+- 追踪 Agent 任务执行中哪一步出错、是否遗漏步骤
+- 为 Skill 建立签名发行与文件级验证的信任机制
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: 一套遵循 Agent Skills 开放标准 的可复用 Skill 集合、开发流水线，以及帮助检查和追踪 Skill 执行过程的工具。
-> L22: - **可直接使用的通用 Skills**：覆盖自动测试、多 Agent 协作、并行工作区、Prompt 优化、科研绘图、Git 操作、安装、文档和缺陷反馈。
-> L59: - **任务执行内核**：`packages/bensz-skill-kernel/` 提供 `bsk` CLI，用来管理任务阶段、执行检查、保存证据、记录事件，并重放执行记录。
+> L14: Bensz Agent Skills 项目把 Skill 的创建、测试、文档、安装与发布连成可复用的工程流程；更进一步，执行内核`bensz-skill-kernel`（简称BSK）尝试回答：当 Skill 成为 Agent 系统
+> L55: 安装器默认把 Skill 复制到 `~/.codex/skills/` 和 `~/.claude/skills/`；只安装某个 Skill 可追加 `--skill git-commit`。`skills/beta/` 仅在显式传
+> L241: - Agent Skills 文件格式遵循开放标准；实际触发能力取决于宿主对 Skill 目录的支持。
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "huangwb8/skills 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "huangwb8/skills 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 49 --> 52
-    line [50, 51]
+    line [50, 51, 51]
 ```
 
-2026-10-28 50 → 2026-11-30 51（+1）
+2026-10-29 50 → 2026-12-01 51（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `83456d41e0fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `65b81a64b4a9` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ ResearchScope 通过每日 GitHub Actions 流水线从 arXiv、OpenAlex、ACL An
 
 ```mermaid
 xychart-beta
-    title "kishormorol/ResearchScope 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-13", "2026-11-30"]
+    title "kishormorol/ResearchScope 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-13", "2026-11-30", "2026-12-01"]
     y-axis "stars" 110 --> 114
-    line [111, 112, 113]
+    line [111, 112, 113, 113]
 ```
 
-2026-10-28 111 → 2026-11-30 113（+2）
+2026-10-29 111 → 2026-12-01 113（+2）
 
 
 ---

@@ -39,6 +39,18 @@ aima-data 是《人工智能：一种现代方法》（AIMA）教材算法配套
 > L8: 1. Range data for Robot Localization
 > L45: `aima-python` · `aima-java` · `aima-csharp` · `aima-scala` · `aima-julia` · `aima-lisp` · `aima-javascript` · `aima
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/aima-data 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 283 --> 285
+    line [284, 284]
+```
+
+2026-11-30 284 → 2026-12-01 284（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `9bc5aaf7b2f9` · [字段定义](../../DATASET.md)*

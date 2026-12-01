@@ -2,9 +2,9 @@
 
 ⭐ 43 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/v0lka/c0wrk) · 组织维护
 
-**桌面端研究与编码 AI agent：多步任务的计划-实现-审查闭环**
+**面向研发写作与编码任务的桌面 AI Agent 应用**
 
-面向需要多步完成的工作（研究、编码、写作）的桌面应用。工作开始前生成可审查的图式计划，独立步骤以并行子代理隔离执行；goal 模式下以事先批准的可校验"完成"定义为契约持续工作并自验。支持逐块/逐文件评论真实 diff、暂存提交推送与分支历史车道图。分层安全策略含工具能力组（allow/user_confirm/deny）、路径围栏与命令黑名单。模型接入 Anthropic、OpenAI、ChatGPT 及兼容端点，本地 ONNX Runtime 运行嵌入。发布六平台预构建包（未签名），Linux 需 GTK3/WebKit2GTK 运行库，CUDA13/OpenVINO 为 GPU 加速变体。自述处于 stable beta，API 与配置格式可能变动。
+桌面端 Agent 应用，将计划、实现、审查、修订与提交发布整合在一个流程中。任务被映射为图状计划，独立步骤以并行子代理执行，支持暂停恢复的检查点与步骤复用。用户在开工前审查计划，并预先批准可检查的完成定义（goal 模式）。工具按能力组管理并默认对变更操作要求确认，另含路径限制、命令黑名单等门控。支持多家模型端点与本地嵌入（ONNX Runtime），提供六个平台的预构建包，MIT 许可。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 可审查的 DAG 计划 + 并行隔离子代理 + 可恢复检查点
-- goal 模式：事先批准的可校验完成定义与证据自验
-- 工具能力组策略、路径围栏、命令黑名单等分层安全
-- 本地 ONNX Runtime 嵌入，混合语义+词法搜索
+- 任务映射为可审查的 DAG 计划，独立步骤由并行子代理执行
+- goal 模式：预先批准的完成定义，配合证据自验证直至目标达成或预算耗尽
+- 分层安全：能力组 allow/user_confirm/deny 策略、路径限制、命令黑名单
+- 混合语义+词法搜索，嵌入通过内置 ONNX Runtime 本地运行
 
 ## 适用场景
 
-- 让 AI agent 端到端完成多步编码任务并审查 diff 后提交
-- 设置明确完成条件让 agent 持续迭代直至目标达成
-- 在受控策略下让 agent 执行研究或写作任务
+- 需要多步骤推进的研发与编码任务，在一个应用内完成计划到提交
+- 审查 AI 代理的 diff 并按文件或代码块提交修改意见
+- 在本地或受限网络环境下接入自选模型端点运行代理
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L8: c0wrk is for work that won't fit in a single reply — research, coding, writing, anything that takes more than one st
-> L19: - **Your model, your machine.** Works with Anthropic, OpenAI, ChatGPT, and OpenAI- or Anthropic-compatible endpoint
+> L19: - **Your model, your machine.** Works with Anthropic, OpenAI, ChatGPT, Kimi, and OpenAI- or Anthropic-compatible en
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "v0lka/c0wrk 星数(近 11 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
     y-axis "stars" 32 --> 45
     line [33, 34, 35, 36, 38, 39, 40, 43, 44, 43, 43]
 ```
 
-2026-10-28 33 → 2026-11-30 43（+10）
+2026-10-29 33 → 2026-12-01 43（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b7346073eea4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `38f8b95cab9b` · [字段定义](../../DATASET.md)*

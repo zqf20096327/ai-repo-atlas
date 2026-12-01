@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Mazees/mark-agent) · 个人维护
 
-**Windows 本地运行的个人 AI 助理，带长期记忆与多 Agent 系统**
+**本地运行的个人 AI 伴侣助手，带长期记忆与多 Agent 自动化**
 
-面向个人用户的本地 AI 助理应用：Node.js Core + React 19 / Vite 7 WebUI，优化于 Windows 10/11 64-bit。提供基于 SQLite 与本地 384 维 embedding 的长期向量记忆（episodic/semantic/core memory）、ReAct 式任务规划、多 Sub-Agent 引擎、浏览器/桌面自动化（Windows UIAutomation + C# daemon）、Google Workspace 与 Telegram 集成、离线 RAG 与本地 Whisper 语音交互。AI 后端可选内置 Gemini、DeepSeek、LM Studio 本地或 Cloud API（Groq/Cerebras）。
+运行在本地环境的个人 AI 助手应用，采用 Node.js 核心 + React 19/Vite 7 WebUI 架构，界面通过 Microsoft Edge App Mode 呈现并附 CLI 监视器。核心机制包括：基于 SQLite 与本地 embedding（Transformers.js，384 维）的 Vector Memory 长期记忆与 RAG、ReAct 循环的 Agentic Planning、多 Minibot 并行子代理引擎、基于 C#/PowerShell daemon 的 Windows 桌面自动化、puppeteer-core 多会话浏览器自动化，以及 Telegram Bot 远程控制。针对 Windows 10/11 64-bit 优化，本地运行优先隐私，亦可接 Cloud API。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SQLite 集中存储 + 本地 MiniLM embedding 的长期向量记忆体系
-- 多 Sub-Agent 引擎与 ReAct 任务规划、持久化 checkpoint
-- 离线 RAG 知识库（pdf/docx/txt/md）与 Memory Groomer 记忆合并
-- Windows 桌面自动化、多会话浏览器自动化与 Telegram 远程控制
+- Vector Memory 长期记忆与离线 RAG，本地 embedding 无外部 API 依赖
+- 多 Minibot 并行子代理引擎与持久化任务工作流（SQLite checkpoint）
+- Windows 桌面自动化（UIAutomation + C# daemon）与多会话浏览器控制
+- 内建 Google Gemini 引擎免 API Key，可切换 DeepSeek/LM Studio/Groq/Cerebras
 
 ## 适用场景
 
-- 在本地运行一个记住我习惯与偏好的个人 AI 助理
-- 让 AI 代为操作桌面、浏览器和 Google Workspace 完成任务
-- 通过 Telegram 远程控制 PC 上的助理并接收通知
+- 在本地管理日程、邮件、网盘等 Google Workspace 事务
+- 让 AI 代理自动化操作 Windows 桌面与浏览器完成任务
+- 通过 Telegram 远程控制家中电脑
+- 整理与检索长期对话记忆与本地工作区文件
 
 ## 场景标签
 
-`AI 助手` `多智能体` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: > **Mark BUKAN sekadar asisten virtual biasa. Mark adalah entitas AI yang dirancang untuk memiliki emosi, bertindak
-> L36: - **Multi AI Provider (Built-in Gemini / DeepSeek / Local / Cloud):** Mark hadir dengan **Google Gemini Engine (Gra
+> L11: > Lebih dari sekadar chatbot kaku, Mark adalah _Personal AI OS Companion_ yang berjalan di ekosistem lokal Anda—dil
+> L38: - **Multi AI Provider (Built-in Gemini / DeepSeek / Local / Cloud):** Mark hadir dengan **Google Gemini Engine (Gra
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Mazees/mark-agent 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-18", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-18", "2026-12-01"]
     y-axis "stars" 42 --> 46
     line [43, 44, 45, 45]
 ```
 
-2026-10-28 43 → 2026-11-30 45（+2）
+2026-10-29 43 → 2026-12-01 45（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fbdf374433fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `156077c888fb` · [字段定义](../../DATASET.md)*

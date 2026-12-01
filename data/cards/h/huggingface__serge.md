@@ -44,13 +44,13 @@ serge 是 Hugging Face 维护的 GitHub 评审机器人：调用任意 OpenAI �
 
 ```mermaid
 xychart-beta
-    title "huggingface/serge 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    title "huggingface/serge 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-10-28 54 → 2026-11-30 55（+1）
+2026-10-29 54 → 2026-12-01 55（+1）
 
 
 ---

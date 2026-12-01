@@ -46,12 +46,12 @@ Azure 官方示例模板：一个全栈 Next.js 应用，使用 LlamaIndex.TS �
 ```mermaid
 xychart-beta
     title "Azure-Samples/llama-index-javascript 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-10-28 76 → 2026-11-30 76（+0）
+2026-10-29 76 → 2026-12-01 76（+0）
 
 
 ---

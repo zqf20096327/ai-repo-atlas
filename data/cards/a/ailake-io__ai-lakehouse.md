@@ -1,10 +1,10 @@
 # ailake-io/ai-lakehouse
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
+⭐ 46 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 个人维护
 
-**Rust 编写的向量化湖仓格式：单文件融合 Parquet 表数据、向量与 HNSW 索引**
+**面向 AI/数据团队的表数据+向量+HNSW 索引合一的 Iceberg 兼容文件格式**
 
-基于 Apache Iceberg Spec v2/v3 的存储格式，以 Rust 实现，将表格数据、向量嵌入与 HNSW 索引写入单个扩展 Parquet 文件，置于 S3 层，ACID 事务由 Iceberg 快照隔离提供。标准 Parquet 读取器（Spark/Trino/DuckDB 等）无需插件即可读取；HNSW 索引存于文件 footer。支持几何裁剪、F16/IVF-PQ 量化、BM25 与全文混合检索、多模态 RRF。运行时通过动态 FFI 加载 cuBLAS/hipBLAS，CPU 环境回退到 SIMD。面向数据平台开发者，提供 Rust crate、Python 包与 JVM 插件。
+用 Rust 实现的向量原生 Lakehouse 存储格式：把表格数据、嵌入向量和 HNSW 索引合并进单个 Parquet 扩展文件，通过 Iceberg 规范 v2/v3 提供 ACID 事务、时间旅行与回滚。标准 Parquet 读取器（Spark/Trino/DuckDB 等）无需插件即可读表，向量索引藏在文件 footer 中对普通读取器不可见。运行时动态加载 cuBLAS/hipBLAS，CPU 机器回退 SIMD。提供 Rust crate、Python 包、Airflow provider 与 Spark/Trino/Flink 的 JVM 插件，附 13 个 Docker 演示笔记本。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 表格数据、向量与 HNSW 索引共存于单个 Iceberg 兼容文件
-- 标准 Parquet/Iceberg 读取器无插件读取，索引藏于 footer
-- 几何文件裁剪在 I/O 前消除 95–99% 对象
-- 运行时动态加载 cuBLAS/hipBLAS，同一二进制 CPU(CUDA/ROCm 自适应
+- 单个自包含 .parquet 文件同时承载表格数据、嵌入与 HNSW 索引
+- 基于 manifest 中质心/半径的几何剪枝，查询前可跳过 95–99% 的 S3 对象
+- 运行时动态加载 cuBLAS/hipBLAS，同一二进制支持 CUDA/ROCm/CPU
+- 支持 F16 量化与 IVF-PQ，PQ-only 模式约 5GB 存 1 亿向量
 
 ## 适用场景
 
-- 在既有 Iceberg/Parquet 湖仓上叠加向量检索，避免独立向量数据库
-- 构建带 ACID 事务、时间旅行与回滚的 RAG 数据层
-- 在 Spark/Trino/Flink 流水线中统一表格查询与向量搜索
-- S3 大规模向量负载下用量化与裁剪控制存储与读取成本
+- 在 S3 上统一存放表格与向量数据，避免维护独立向量库
+- 为 RAG 应用组装上下文与混合检索（向量+BM25）
+- 用 Spark/Trino 等 SQL 引擎直接查询带向量索引的 Iceberg 表
+- 构建带情节记忆的 agent 数据层
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`RAG` `向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12: Vector-native Lakehouse format built on Apache Iceberg Spec v2/v3, written in Rust.
 > L14: **Single self-contained file**: tabular data, embeddings, and HNSW index live together in one Parquet-extended file
-> L22: **Iceberg-compatible by spec, not by convention.** Standard Parquet readers (Spark, Trino, DuckDB, Athena, Snowflak
+> L28: **Rust core, first-class Python and JVM.** The write/search path is pure Rust (zero GC pauses, no JVM heap pressure
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ailake-io/ai-lakehouse 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-01"]
     y-axis "stars" 43 --> 47
     line [45, 44, 45, 46, 46]
 ```
 
-2026-10-28 45 → 2026-11-30 46（+1）
+2026-10-29 45 → 2026-12-01 46（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `2b7556147588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `bfc0c4cc7052` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Freelens（Kubernetes 桌面客户端）的 AI 扩展：以聊天形式用自然
 ```mermaid
 xychart-beta
     title "freelensapp/freelens-ai-extension 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-12-01"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-10-28 37 → 2026-11-30 37（+0）
+2026-10-29 37 → 2026-12-01 37（+0）
 
 
 ---

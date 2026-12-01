@@ -2,9 +2,9 @@
 
 ⭐ 42 · Go · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/aliengiraffe/vigilante) · 个人维护
 
-**面向编码 agent 的沙箱优先编排层：issue 到 PR 的受控流水线**
+**为编码 agent 提供沙箱化 issue-to-PR 编排的本地控制面**
 
-Go 实现的本地编排守护服务：监控绑定 GitHub 远端的仓库，读取符合条件的 issue，为每个任务创建独立 git worktree 与分支，在 worktree 中启动受支持的编码 agent CLI（claude/codex/gemini/opencode），通过 issue 评论、本地会话状态与 PR 追踪进度，并提供 resume/redispatch/cleanup 恢复流程。支持 GitHub API 限额感知、fork 模式与不依赖 LLM 的 Node.js 包加固扫描。目前仅 GitHub 为完整实现的后端；容器化沙箱为规划中。
+以 git worktree 为隔离单位、把 GitHub issue 转为受控 PR 流水线的编排层：每个 issue 独立分支与 worktree、凭证作用域收紧、进度经 issue 评论与会话状态回写、提供 resume/redispatch/cleanup 恢复流程，并监控 GitHub API 配额。本身不是模型，而是调度并启动受支持的编码 agent CLI（claude 默认、codex/gemini/opencode 可选）。面向希望在仓库侧约束 agent 行为、留存审计轨迹的开发者与仓库维护者。安装走 Homebrew 或 PyPI（预编译二进制），依赖 git、gh 与本地 agent CLI。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@ Go 实现的本地编排守护服务：监控绑定 GitHub 远端的仓库，读
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个 issue 独立 git worktree 隔离执行
-- 支持 claude/codex/gemini/opencode 四种编码 agent CLI，可按标签路由模型
-- resume/redispatch/cleanup 一等公民恢复流程与 GitHub API 限额感知
-- fork 模式与不依赖 LLM 的 Node.js 依赖加固扫描
+- 每 issue 独立 git worktree 隔离，主检出不受影响
+- provider-neutral：支持 claude（默认）、codex、gemini、opencode 等无头编码 agent CLI
+- resume/redispatch/cleanup 为一等恢复流程，含 GitHub API 速率感知
+- issue 标签路由模型（如 claude:opus、codex:sol）
 
 ## 适用场景
 
-- 把 GitHub issue 自动转成受控的 PR 流水线
-- 隔离运行编码 agent，避免其误读文件或误用凭据
-- 通过 issue 评论与会话状态审计 agent 工作全程
+- 让编码 agent 自动认领 GitHub issue 并提交 PR，同时保持主分支安全
+- 需要完整审计轨迹与受控生命周期管理时运行多个 agent 任务
+- 对 agent 执行做仓库级隔离与凭证收紧
+- 对 Node.js 仓库运行确定性的包加固扫描
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@ Go 实现的本地编排守护服务：监控绑定 GitHub 远端的仓库，读
 ```mermaid
 xychart-beta
     title "aliengiraffe/vigilante 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-23", "2026-11-30"]
+    x-axis ["2026-10-29", "2026-11-23", "2026-12-01"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-10-28 41 → 2026-11-30 42（+1）
+2026-10-29 41 → 2026-12-01 42（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4d1b78db768d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `404b58858bce` · [字段定义](../../DATASET.md)*

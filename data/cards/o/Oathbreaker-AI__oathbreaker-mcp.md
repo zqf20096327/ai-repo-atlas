@@ -41,6 +41,18 @@ Oathbreaker 的 MCP server，提供 ask、list_models、get_balance 三个工具
 > L7: - **Hosted:** `https://oathbreaker.ai/mcp` (Streamable HTTP). Nothing to install.
 > L8: - **Local:** `npx -y oathbreaker-mcp` (stdio), for clients that start a command.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Oathbreaker-AI/oathbreaker-mcp 星数(近 2 点)"
+    x-axis ["2026-11-30", "2026-12-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-11-30 3 → 2026-12-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0d26ec615581` · [字段定义](../../DATASET.md)*
