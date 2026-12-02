@@ -1,6 +1,6 @@
 # surrealdb/surrealml
 
-⭐ 120 · Rust · NOASSERTION · 推送 2026-02-21 · [GitHub](https://github.com/surrealdb/surrealml) · [官网](https://surrealdb.com) · 组织维护
+⭐ 120 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/surrealdb/surrealml) · [官网](https://surrealdb.com) · 组织维护
 
 **将训练好的 ML 模型存储并在 SurrealDB 服务端执行的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "surrealdb/surrealml 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 119 --> 121
     line [120, 120]
 ```
 
-2026-10-29 120 → 2026-12-01 120（+0）
+2026-10-30 120 → 2026-12-02 120（+0）
 
 
 ---

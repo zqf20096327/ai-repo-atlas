@@ -1,6 +1,6 @@
 # netresearch/jira-skill
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/netresearch/jira-skill) · 组织维护
+⭐ 93 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/netresearch/jira-skill) · 组织维护
 
 **面向 Claude Code 等 AI agent 的 Jira 集成技能插件**
 
@@ -46,12 +46,12 @@ Netresearch 维护的 Agent Skills 插件，含两个技能：jira-communication
 ```mermaid
 xychart-beta
     title "netresearch/jira-skill 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-30", "2026-12-02"]
     y-axis "stars" 88 --> 94
     line [90, 89, 90, 92, 93, 93]
 ```
 
-2026-10-29 90 → 2026-12-01 93（+3）
+2026-10-30 90 → 2026-12-02 93（+3）
 
 
 ---

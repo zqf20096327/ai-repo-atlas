@@ -1,6 +1,6 @@
 # qsumm/CodeFlow
 
-⭐ 6 · TypeScript · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/qsumm/CodeFlow) · [官网](https://codeflow.com.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **AI 需求交付平台：从需求澄清到验收的全流程管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

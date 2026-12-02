@@ -1,6 +1,6 @@
 # Alice5412/wechat-message-completion
 
-⭐ 3 · Rust · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Alice5412/wechat-message-completion) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Alice5412/wechat-message-completion) · 个人维护 · 中文 README
 
 **Windows 微信输入框的 AI 消息补全托盘工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alice5412/wechat-message-completion 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # euskadi31/go-tokenizer
 
-⭐ 10 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/euskadi31/go-tokenizer) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/euskadi31/go-tokenizer) · 个人维护
 
 **Go 语言文本分词库，供开发者在 NLP 流程中切分文本**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "euskadi31/go-tokenizer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # William-Lu-stack/Flawless
 
-⭐ 769 · Python · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/William-Lu-stack/Flawless) · 个人维护 · 中文 README
+⭐ 767 · Python · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/William-Lu-stack/Flawless) · 个人维护 · 中文 README
 
 **面向 Kubernetes 与云基础设施的 AI SRE 闭环运维平台**
 
@@ -45,13 +45,13 @@ CISRE 把基础设施的风险发现、证据采集、根因诊断、人工审�
 
 ```mermaid
 xychart-beta
-    title "William-Lu-stack/Flawless 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-30", "2026-12-01"]
+    title "William-Lu-stack/Flawless 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-30", "2026-12-02"]
     y-axis "stars" 765 --> 770
-    line [768, 767, 766, 767, 768, 769, 769]
+    line [767, 766, 767, 768, 769, 767]
 ```
 
-2026-10-29 768 → 2026-12-01 769（+1）
+2026-10-30 767 → 2026-12-02 767（+0）
 
 
 ---

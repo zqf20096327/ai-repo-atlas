@@ -1,6 +1,6 @@
 # CC19990113/dsh-plugin-agentflow
 
-⭐ 6 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/CC19990113/dsh-plugin-agentflow) · [官网](https://www.npmjs.com/package/dsh-plugin-agentflow) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/CC19990113/dsh-plugin-agentflow) · [官网](https://www.npmjs.com/package/dsh-plugin-agentflow) · 个人维护 · 中文 README
 
 **DSH 插件：画布编排 agent 工作流生成对话命令**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的插件，以可视化画布方式编排 agent 工作
 ```mermaid
 xychart-beta
     title "CC19990113/dsh-plugin-agentflow 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 3, 6, 6]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 3, 6, 7]
 ```
 
-2026-10-29 3 → 2026-12-01 6（+3）
+2026-10-30 3 → 2026-12-02 7（+4）
 
 
 ---

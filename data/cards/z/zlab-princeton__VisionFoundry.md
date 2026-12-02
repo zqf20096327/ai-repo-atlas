@@ -1,6 +1,6 @@
 # zlab-princeton/VisionFoundry
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/zlab-princeton/VisionFoundry) · [官网](https://zlab-princeton.github.io/VisionFoundry) · 组织维护
+⭐ 57 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/zlab-princeton/VisionFoundry) · [官网](https://zlab-princeton.github.io/VisionFoundry) · 组织维护
 
 **用合成图像教 VLM 视觉感知：数据生成+SFT/GRPO 训练配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zlab-princeton/VisionFoundry 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    line [57, 58, 57]
 ```
 
-2026-10-29 57 → 2026-12-01 58（+1）
+2026-10-30 57 → 2026-12-02 57（+0）
 
 
 ---

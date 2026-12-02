@@ -1,6 +1,6 @@
 # helixml/kodit
 
-⭐ 127 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/helixml/kodit) · [官网](https://docs.helix.ml/kodit/) · 组织维护
+⭐ 128 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/helixml/kodit) · [官网](https://docs.helix.ml/kodit/) · 组织维护
 
 **为 MCP 编码助手索引 Git 仓库并提供代码/文档搜索的服务器**
 
@@ -46,13 +46,13 @@ Kodit 是一个代码与文档索引服务器：克隆 Git 仓库、切分源码
 
 ```mermaid
 xychart-beta
-    title "helixml/kodit 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 124 --> 128
-    line [125, 126, 125, 127, 127]
+    title "helixml/kodit 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 124 --> 129
+    line [126, 125, 127, 128]
 ```
 
-2026-10-29 125 → 2026-12-01 127（+2）
+2026-10-30 126 → 2026-12-02 128（+2）
 
 
 ---

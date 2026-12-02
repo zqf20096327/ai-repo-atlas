@@ -1,6 +1,6 @@
 # opus-pro/reelmakeeasy
 
-⭐ 8 · TypeScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/opus-pro/reelmakeeasy) · [官网](https://open.opus.pro/reelmakeeasy/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管的 AI 竖屏短视频生成器，由你的编程 Agent 指挥在本机生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

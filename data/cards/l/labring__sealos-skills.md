@@ -1,6 +1,6 @@
 # labring/sealos-skills
 
-⭐ 85 · Python · 推送 2026-09-28 · [GitHub](https://github.com/labring/sealos-skills) · [官网](https://sealos.io/sealos-skills) · 组织维护 · 中文 README
+⭐ 86 · Python · 推送 2026-09-28 · [GitHub](https://github.com/labring/sealos-skills) · [官网](https://sealos.io/sealos-skills) · 组织维护 · 中文 README
 
 **让 AI agent 一句话把项目部署到 Sealos 云的技能插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "labring/sealos-skills 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-10-30", "2026-11-13", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86]
 ```
 
-2026-10-29 83 → 2026-12-01 85（+2）
+2026-10-30 83 → 2026-12-02 86（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 3,801 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 3,846 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**开源 AI 笔记与知识库应用，可零成本部署于 Cloudflare 或 Docker**
+**开源笔记与知识库应用，提供全平台同步与 AI Agent 集成**
 
-EdgeEver 是开源的笔记与个人知识库工作区，保留三栏（目录树/笔记列表/编辑器）工作流，提供富文本与 Markdown 双模式编辑、思维导图、Mermaid 图表、AI 信息卡生成、网页剪藏（20+ 平台解析器）、全平台客户端同步与发布分享。AI 部分：侧边栏助手（BYOK 接入 OpenAI/Anthropic/Gemini/自定义端点）、内建 MCP 远程协议与桌面 ACP 驱动本地 Agent、音视频转录。可在 Cloudflare 免费额度内无服务器运行，或用 Docker 自托管。
+EdgeEver 是一个开源的笔记与个人知识库工作区，保留三栏布局（目录树·笔记列表·编辑器），支持富文本与 Markdown 双模式编辑、多维表格、思维导图、Mermaid 图表、信息海报等笔记类型。数据架构开放，内置 AI 助手（BYOK 接入 OpenAI/Anthropic/Gemini 兼容端点）与 MCP/ACP Agent 协议。可在 Cloudflare 免费额度内 Serverless 部署，或用 Docker 自托管到 VPS/NAS。提供 Web、macOS、Windows、Linux、iOS、Android 客户端与浏览器剪藏扩展。iOS 应用要求非中国大陆 Apple ID。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ EdgeEver 是开源的笔记与个人知识库工作区，保留三栏（目录�
 
 ## 能力要点
 
-- BYOK 侧边栏 AI 助手，兼容 OpenAI/Anthropic/Gemini/自定义端点
-- 内建 Remote MCP（按笔记本粒度读写权限）与桌面 ACP 驱动本地 Agent
-- 20+ 平台深度剪藏解析器与第三方一键迁移（Evernote/Obsidian/Notion 等）
-- Cloudflare 免费额度无服务器部署或 Docker 自托管，SQLite 存储与 ZIP 导入导出
+- 三栏工作流 + 富文本/Markdown 双模式编辑器，支持 1 GiB 分块流式上传
+- BYOK AI 助手兼容 OpenAI、Anthropic、Gemini 及自定义端点
+- 内置 Remote MCP（按笔记本读写权限）与桌面 ACP 驱动本地 Agent
+- Cloudflare 免费额度 Serverless 部署或 Docker 一键自托管
 
 ## 适用场景
 
-- 把 Evernote/Obsidian/Joplin 笔记迁移到自托管知识库
-- 在 Cloudflare 免费额度上零成本搭建多设备同步笔记
-- 通过浏览器扩展把网页文章剪藏为 Markdown 笔记
-- 用 AI 生成思维导图、图表和信息卡
+- 搭建多设备即时同步的个人知识库
+- 从 20+ 平台（小红书、知乎、B 站等）结构化剪藏网页内容
+- 用对话方式生成思维导图、图表与信息海报
+- 从 Evernote/Obsidian/Notion 等一键迁移笔记
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
 > L82: |**AI & Agent Collaboration**|• **Companion AI Assistant & BYOK**: Sidebar AI for summaries, proofreading, translat
+> L92: Cloudflare is the recommended zero-server deployment. Docker is available for users who prefer a VPS, NAS, or home 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tianma-if/edgeever 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2413 --> 3927
-    line [2993, 3026, 3048, 3058, 3071, 2539, 3167, 3189, 3206, 3218, 3231, 3243, 3252, 3278, 3328, 3392, 3436, 3458, 3475, 3495, 3524, 3559, 3605, 3666, 3732, 3801, 3801]
+    title "tianma-if/edgeever 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2409 --> 3976
+    line [3026, 3048, 3058, 3071, 2539, 3167, 3189, 3206, 3218, 3231, 3243, 3252, 3278, 3328, 3392, 3436, 3458, 3475, 3495, 3524, 3559, 3605, 3666, 3732, 3801, 3846]
 ```
 
-2026-10-29 2,993 → 2026-12-01 3,801（+808）
+2026-10-30 3,026 → 2026-12-02 3,846（+820）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `56de0fe3be69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4eafbfdb767d` · [字段定义](../../DATASET.md)*

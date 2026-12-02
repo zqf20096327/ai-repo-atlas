@@ -1,6 +1,6 @@
 # RooAGI/Membrick
 
-⭐ 143 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
+⭐ 177 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
 
 **为 AI 编码 agent 提供跨会话持久记忆的本地存储层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RooAGI/Membrick 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 156
-    line [11, 61, 88, 115, 143, 143]
+    x-axis ["2026-10-30", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 193
+    line [11, 61, 88, 115, 143, 177]
 ```
 
-2026-10-29 11 → 2026-12-01 143（+132）
+2026-10-30 11 → 2026-12-02 177（+166）
 
 
 ---

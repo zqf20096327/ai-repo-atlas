@@ -1,6 +1,6 @@
 # figurehead-ai/AI-juggler
 
-⭐ 8 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/figurehead-ai/AI-juggler) · [官网](https://figurehead.ai/ai-juggler) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 macOS 开发者集中管理多个 AI 编码工具会话与账号额度的桌面应用**
 
@@ -11,7 +11,7 @@ Rust + Tauri 构建的 macOS 本地应用，把用户已装的 Claude Code、Cod
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

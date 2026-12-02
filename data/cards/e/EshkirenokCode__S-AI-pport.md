@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EshkirenokCode/S-AI-pport 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-12-01"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "EshkirenokCode/S-AI-pport 星数(近 2 点)"
+    x-axis ["2026-10-28", "2026-12-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-10-27 3 → 2026-12-01 4（+1）
+2026-10-28 4 → 2026-12-02 4（+0）
 
 
 ---

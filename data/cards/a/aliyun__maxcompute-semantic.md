@@ -1,6 +1,6 @@
 # aliyun/maxcompute-semantic
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/aliyun/maxcompute-semantic) · [官网](https://aliyun.github.io/maxcompute-semantic/) · 组织维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/aliyun/maxcompute-semantic) · [官网](https://aliyun.github.io/maxcompute-semantic/) · 组织维护 · 中文 README
 
 **为 AI agent 提供_MaxCompute 数据语义层与 SQL 护栏的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aliyun/maxcompute-semantic 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 14 --> 20
     line [16, 17, 15, 18, 19, 18, 18]
 ```
 
-2026-10-29 16 → 2026-12-01 18（+2）
+2026-10-30 16 → 2026-12-02 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmirhosseinBahrani/prowl
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/AmirhosseinBahrani/prowl) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用本地 Claude Code 自动审查请求你的 GitHub PR 的后台守护+TUI**
 
@@ -11,7 +11,7 @@ PRowl 以每分钟轮询 GitHub，找出请求你审查的 PR，在本地检出�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

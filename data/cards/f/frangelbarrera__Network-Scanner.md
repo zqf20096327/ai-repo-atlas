@@ -1,6 +1,6 @@
 # frangelbarrera/Network-Scanner
 
-⭐ 26 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/frangelbarrera/Network-Scanner) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/frangelbarrera/Network-Scanner) · 个人维护
 
 **AI 辅助的网络侦察与安全评估工具包（CLI/Web/API/PDF 报告）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "frangelbarrera/Network-Scanner 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-10-29 24 → 2026-12-01 26（+2）
+2026-10-30 24 → 2026-12-02 26（+2）
 
 
 ---

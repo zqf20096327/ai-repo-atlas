@@ -1,6 +1,6 @@
 # clouatre-labs/setup-kiro-action
 
-⭐ 17 · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/clouatre-labs/setup-kiro-action) · [官网](https://github.com/clouatre-labs/setup-kiro-action) · 个人维护
+⭐ 17 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/clouatre-labs/setup-kiro-action) · [官网](https://github.com/clouatre-labs/setup-kiro-action) · 个人维护
 
 **在 CI/CD 中安装并缓存 Kiro CLI 的 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clouatre-labs/setup-kiro-action 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-29 16 → 2026-12-01 17（+1）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

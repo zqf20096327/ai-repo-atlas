@@ -1,6 +1,6 @@
 # prodev717/web-embedded-python
 
-⭐ 13 · HTML · MIT · 推送 2025-12-05 · [GitHub](https://github.com/prodev717/web-embedded-python) · [官网](https://web-embedded-python.netlify.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 HTML 中嵌入原生 Python 的轻量模板引擎与微框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

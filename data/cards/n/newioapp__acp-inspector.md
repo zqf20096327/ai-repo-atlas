@@ -1,6 +1,6 @@
 # newioapp/acp-inspector
 
-⭐ 13 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/newioapp/acp-inspector) · [官网](https://github.com/newioapp/acp-inspector/releases) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/newioapp/acp-inspector) · [官网](https://github.com/newioapp/acp-inspector/releases) · 组织维护
 
 **测试与调试 ACP 智能体的桌面检视器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "newioapp/acp-inspector 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 14（+1）
 
 
 ---

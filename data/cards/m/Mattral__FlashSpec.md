@@ -45,12 +45,12 @@ Python 库，包裹已有的 HuggingFace 因果语言模型与共享 tokenizer �
 ```mermaid
 xychart-beta
     title "Mattral/FlashSpec 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-29 17 → 2026-12-01 17（+0）
+2026-10-30 17 → 2026-12-02 17（+0）
 
 
 ---

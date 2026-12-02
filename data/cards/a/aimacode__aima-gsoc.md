@@ -1,6 +1,6 @@
 # aimacode/aima-gsoc
 
-⭐ 123 · 推送 2026-11-29 · [GitHub](https://github.com/aimacode/aima-gsoc) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 123 · 推送 2026-11-30 · [GitHub](https://github.com/aimacode/aima-gsoc) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **aimacode 项目参与 Google Summer of Code 的选题清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aimacode/aima-gsoc 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-11-30 123 → 2026-12-01 123（+0）
+2026-11-30 123 → 2026-12-02 123（+0）
 
 
 ---

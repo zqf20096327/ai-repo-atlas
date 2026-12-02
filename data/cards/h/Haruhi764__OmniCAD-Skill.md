@@ -1,6 +1,6 @@
 # Haruhi764/OmniCAD-Skill
 
-⭐ 291 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Haruhi764/OmniCAD-Skill) · 个人维护 · 中文 README
+⭐ 302 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Haruhi764/OmniCAD-Skill) · 个人维护 · 中文 README
 
 **面向 Codex 的 AI 二维 CAD 绘图技能：可编辑 DXF 制图与证据驱动验收**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Haruhi764/OmniCAD-Skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 49 --> 313
-    line [71, 160, 245, 273, 291, 291]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 48 --> 325
+    line [71, 160, 245, 273, 291, 302]
 ```
 
-2026-11-26 71 → 2026-12-01 291（+220）
+2026-11-26 71 → 2026-12-02 302（+231）
 
 
 ---

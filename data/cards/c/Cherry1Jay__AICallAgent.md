@@ -1,6 +1,6 @@
 # Cherry1Jay/AICallAgent
 
-⭐ 4 · Java · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Cherry1Jay/AICallAgent) · 个人维护 · 中文 README
+⭐ 5 · Java · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Cherry1Jay/AICallAgent) · 个人维护 · 中文 README
 
 **用任意 OpenAI 兼容大模型接管小米 AI 通话回复的 LSPosed 模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cherry1Jay/AICallAgent 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-21", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-21 4 → 2026-12-01 4（+0）
+2026-11-21 4 → 2026-12-02 5（+1）
 
 
 ---

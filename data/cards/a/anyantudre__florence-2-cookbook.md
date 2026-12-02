@@ -1,6 +1,6 @@
 # anyantudre/florence-2-cookbook
 
-⭐ 225 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/anyantudre/florence-2-cookbook) · [官网](https://github.com/anyantudre/florence-2-cookbook/blob/main/AWESOME.md) · 个人维护
+⭐ 224 · Jupyter Notebook · MIT · 推送 2026-11-02 · [GitHub](https://github.com/anyantudre/florence-2-cookbook) · [官网](https://github.com/anyantudre/florence-2-cookbook/blob/main/AWESOME.md) · 个人维护
 
 **Florence-2 视觉语言模型的非官方上手 notebook 集与指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anyantudre/florence-2-cookbook 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-02"]
     y-axis "stars" 223 --> 226
-    line [224, 225, 225]
+    line [224, 225, 224]
 ```
 
-2026-11-02 224 → 2026-12-01 225（+1）
+2026-11-02 224 → 2026-12-02 224（+0）
 
 
 ---

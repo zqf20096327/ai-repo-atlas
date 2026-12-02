@@ -1,6 +1,6 @@
 # axisvela/praxo-core-ocaml
 
-⭐ 3 · OCaml · MIT · 推送 2026-11-28 · [GitHub](https://github.com/axisvela/praxo-core-ocaml) · [官网](https://axisvela.github.io/praxo-core/languages/ocaml/) · 组织维护
+⭐ 3 · OCaml · MIT · 推送 2026-11-30 · [GitHub](https://github.com/axisvela/praxo-core-ocaml) · [官网](https://axisvela.github.io/praxo-core/languages/ocaml/) · 组织维护
 
 **为 OCaml 开发者提供可嵌入的 AI agent 框架核心库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-ocaml 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 3（+0）
 
 
 ---

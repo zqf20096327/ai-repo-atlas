@@ -1,6 +1,6 @@
 # facebookresearch/stopes
 
-⭐ 315 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/facebookresearch/stopes) · [官网](https://facebookresearch.github.io/stopes/) · 组织维护
+⭐ 316 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/facebookresearch/stopes) · [官网](https://facebookresearch.github.io/stopes/) · 组织维护
 
 **机器翻译研究的数据准备库：清洗单语数据、挖掘双语平行句对**
 
@@ -45,12 +45,12 @@ FAIR NLLB 团队构建的机器翻译数据处理库，提供可扩展流水线�
 ```mermaid
 xychart-beta
     title "facebookresearch/stopes 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 314 --> 316
-    line [315, 315]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 314 --> 317
+    line [315, 316]
 ```
 
-2026-10-29 315 → 2026-12-01 315（+0）
+2026-10-30 315 → 2026-12-02 316（+1）
 
 
 ---

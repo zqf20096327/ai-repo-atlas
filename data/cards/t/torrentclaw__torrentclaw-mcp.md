@@ -45,12 +45,12 @@ TorrentClaw 官方维护的 Model Context Protocol 服务器，把 TorrentClaw A
 ```mermaid
 xychart-beta
     title "torrentclaw/torrentclaw-mcp 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-16", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-12-02"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-10-29 16 → 2026-12-01 18（+2）
+2026-10-30 16 → 2026-12-02 18（+2）
 
 
 ---

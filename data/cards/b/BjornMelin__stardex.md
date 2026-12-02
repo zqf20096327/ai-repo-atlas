@@ -45,12 +45,12 @@ Next.js 前端 + FastAPI 后端的单仓双服务应用：从 GitHub REST API �
 ```mermaid
 xychart-beta
     title "BjornMelin/stardex 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 18（+0）
 
 
 ---

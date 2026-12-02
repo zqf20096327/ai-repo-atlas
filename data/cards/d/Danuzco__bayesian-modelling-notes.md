@@ -1,6 +1,6 @@
 # Danuzco/bayesian-modelling-notes
 
-⭐ 57 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Danuzco/bayesian-modelling-notes) · [官网](https://doctoradoia.cl/cuerpo-academico/daniel-uzcategui/) · 个人维护
+⭐ 58 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Danuzco/bayesian-modelling-notes) · [官网](https://doctoradoia.cl/cuerpo-academico/daniel-uzcategui/) · 个人维护
 
 **智利人工智能博士项目贝叶斯建模课程的手写讲义与 Jupyter notebook**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Danuzco/bayesian-modelling-notes 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 38 --> 58
-    line [39, 52, 53, 54, 55, 56, 57, 57]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 38 --> 59
+    line [39, 52, 53, 54, 55, 56, 57, 58]
 ```
 
-2026-11-15 39 → 2026-12-01 57（+18）
+2026-11-15 39 → 2026-12-02 58（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # drscotthawley/DLAIE
 
-⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2025-12-04 · [GitHub](https://github.com/drscotthawley/DLAIE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **大学深度学习与 AI 伦理课程的教学材料仓库**
 
@@ -11,7 +11,7 @@ Scott H. Hawley 在 Belmont 大学 2019-2023 年讲授的 Deep Learning & AI Eth
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # InternScience/SGI-Bench
 
-⭐ 173 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/InternScience/SGI-Bench) · [官网](https://internscience.github.io/SGI-Page/) · 组织维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/InternScience/SGI-Bench) · [官网](https://internscience.github.io/SGI-Page/) · 组织维护 · 中文 README
 
 **评测 LLM 科学通用智能的科学家对齐基准与评测框架**
 
@@ -46,12 +46,12 @@ SGI-Bench 是面向科学通用智能（SGI）的 LLM 评测基准：覆盖深�
 ```mermaid
 xychart-beta
     title "InternScience/SGI-Bench 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-14", "2026-12-02"]
     y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    line [172, 173, 172]
 ```
 
-2026-10-29 172 → 2026-12-01 173（+1）
+2026-10-30 172 → 2026-12-02 172（+0）
 
 
 ---

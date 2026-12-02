@@ -1,10 +1,10 @@
 # SeriousOldMan/Simulator-Controller
 
-⭐ 465 · AutoHotkey · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
+⭐ 465 · AutoHotkey · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
 
-**模拟赛车玩家的 AI 赛车助手与自动化控制套件**
+**为模拟赛车提供 AI 车组助手（工程师/策略师等）的控制套件**
 
-面向 Sim Racing 的模块化管理与控制应用，核心是可插拔的自动化框架，可接入 Button Box 等外部控制器硬件操控 SimHub 等模拟器组件。在此基础上提供多个基于 AI 的语音聊天助手：Race Engineer 负责进站准备、天气预报与圈速影响计算，Race Strategist 根据位置、车流与天气调整策略，Race Spotter 监视邻近车辆并预警，Driving Coach 提供驾驶指导。另含设置工作台、遥测数据库、团队赛事管理与 900+ 页文档。
+面向模拟赛车（Sim Racing）的模块化管理与控制应用，核心是基于插件的自动化框架，可接入 Button Box 等外部控制器硬件以控制 SimHub 等模拟器组件。内置多个支持语音对话的 AI 助手：Race Engineer（处理进站准备、天气观察、圈速损失计算）、Race Strategist（依比赛态势制定与调整策略）、Race Spotter（提醒附近车辆风险）与 Driving Coach（驾驶指导）。提供 Windows 自动安装器与手动安装包，附 900+ 页文档与视频教程。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 四个语音 AI 助手：工程师、策略师、瞭望员、驾驶教练
-- 插件化自动化框架，支持 Button Box、Stream Deck 等硬件控制器
-- Setup Workbench 自动分析操控问题并给出设置修改建议
-- 提供自动化安装器及多版本安装包
+- 四个 AI 赛事助手：Race Engineer / Strategist / Spotter / Driving Coach
+- 支持语音对话与自定义语音命令（多名称、多语音、多语言）
+- 插件化自动化框架，可接入 Button Box、Stream Deck 等控制器硬件
+- 提供进站自动化、策略工作台、调校工作台、遥测数据管理等功能
 
 ## 适用场景
 
-- 比赛中语音获取进站、天气与轮胎磨损建议
-- 团队赛中共享遥测数据并制定团队策略
-- 分析驾驶风格与车辆设置问题并自动改写设置文件
+- 比赛中让 AI 工程师语音协助进站与监控天气/损伤
+- 团队赛中共享遥测数据并由策略助手制定策略
+- 用 Button Box 和自动化宏控制模拟器组件与车内设置
+- 通过驾驶教练的实时指导提升驾驶技术
 
 ## 场景标签
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "SeriousOldMan/Simulator-Controller 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02"]
     y-axis "stars" 451 --> 466
     line [453, 454, 452, 456, 457, 458, 459, 461, 463, 465, 465]
 ```
 
-2026-10-29 453 → 2026-12-01 465（+12）
+2026-10-30 453 → 2026-12-02 465（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4b8cd34d15e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8c94b04954b8` · [字段定义](../../DATASET.md)*

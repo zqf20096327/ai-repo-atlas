@@ -1,6 +1,6 @@
 # vndee/local-talking-llm
 
-⭐ 897 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/vndee/local-talking-llm) · [官网](https://blog.duy.dev/build-your-own-voice-assistant-and-run-it-locally/) · 个人维护
+⭐ 898 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/vndee/local-talking-llm) · [官网](https://blog.duy.dev/build-your-own-voice-assistant-and-run-it-locally/) · 个人维护
 
 **本地离线语音助手：Whisper 语音识别+Ollama 对话+Chatterbox 合成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vndee/local-talking-llm 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 894 --> 898
-    line [896, 895, 896, 895, 896, 897, 897]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 894 --> 899
+    line [896, 895, 896, 895, 896, 897, 898]
 ```
 
-2026-10-29 896 → 2026-12-01 897（+1）
+2026-10-30 896 → 2026-12-02 898（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PreSeen/CoSens-SDK
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/PreSeen/CoSens-SDK) · [官网](https://cosens.ai) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PreSeen/CoSens-SDK) · [官网](https://cosens.ai) · 组织维护
 
 **面向 Agent 开发者的 CoSens SDK：将执行记录转为可复用 Recipe**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PreSeen/CoSens-SDK 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-28 17 → 2026-12-01 17（+0）
+2026-11-28 17 → 2026-12-02 17（+0）
 
 
 ---

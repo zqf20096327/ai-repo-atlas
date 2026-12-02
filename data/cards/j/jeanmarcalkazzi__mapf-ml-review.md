@@ -1,6 +1,6 @@
 # jeanmarcalkazzi/mapf-ml-review
 
-⭐ 13 · TeX · 推送 2026-11-28 · [GitHub](https://github.com/jeanmarcalkazzi/mapf-ml-review) · [官网](https://jeremarc.com/projects/mapf-ml-review/) · 个人维护
+⭐ 13 · TeX · 推送 2026-11-29 · [GitHub](https://github.com/jeanmarcalkazzi/mapf-ml-review) · [官网](https://jeremarc.com/projects/mapf-ml-review/) · 个人维护
 
 **ML 求解多智能体路径规划（MAPF）论文的持续跟踪综述清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jeanmarcalkazzi/mapf-ml-review 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-18", "2026-12-02"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

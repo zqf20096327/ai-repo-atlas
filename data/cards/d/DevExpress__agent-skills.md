@@ -1,6 +1,6 @@
 # DevExpress/agent-skills
 
-⭐ 69 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
+⭐ 70 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
 
 **给 AI 编码助手注入 DevExpress 产品知识的技能包仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DevExpress/agent-skills 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
     y-axis "stars" 65 --> 71
-    line [66, 67, 66, 67, 70, 69, 69]
+    line [66, 67, 66, 67, 70, 69, 70]
 ```
 
-2026-10-29 66 → 2026-12-01 69（+3）
+2026-10-30 66 → 2026-12-02 70（+4）
 
 
 ---

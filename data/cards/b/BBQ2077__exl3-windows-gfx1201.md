@@ -1,6 +1,6 @@
 # BBQ2077/exl3-windows-gfx1201
 
-⭐ 4 · Python · 推送 2026-10-18 · [GitHub](https://github.com/BBQ2077/exl3-windows-gfx1201) · [官网](https://github.com/BBQ2077/GGUFRun) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RX 9070 (gfx1201) 原生 Windows 上跑 EXL3 量化模型的免安装运行时**
 

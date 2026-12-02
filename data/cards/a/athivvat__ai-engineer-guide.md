@@ -1,6 +1,6 @@
 # athivvat/ai-engineer-guide
 
-⭐ 393 · MDX · MIT · 推送 2026-09-17 · [GitHub](https://github.com/athivvat/ai-engineer-guide) · [官网](https://aiengineer.guide) · 个人维护
+⭐ 394 · MDX · MIT · 推送 2026-09-17 · [GitHub](https://github.com/athivvat/ai-engineer-guide) · [官网](https://aiengineer.guide) · 个人维护
 
 **AI 工程师成长路线图：从零到 AI 工程师的学习指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "athivvat/ai-engineer-guide 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 390 --> 394
-    line [391, 392, 391, 392, 393, 393]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 390 --> 395
+    line [391, 392, 391, 392, 393, 394]
 ```
 
-2026-10-29 391 → 2026-12-01 393（+2）
+2026-10-30 391 → 2026-12-02 394（+3）
 
 
 ---

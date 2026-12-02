@@ -1,6 +1,6 @@
 # Harm0ny-AI/Video2Agent
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Harm0ny-AI/Video2Agent) · [官网](https://awesome-dsh-plugin.com/p/Harm0ny-AI/DSH-Video2Agent--packages-dsh-video2agent/) · 组织维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Harm0ny-AI/Video2Agent) · [官网](https://awesome-dsh-plugin.com/p/Harm0ny-AI/DSH-Video2Agent--packages-dsh-video2agent/) · 组织维护 · 中文 README
 
 **把 YouTube/B 站/抖音/本地视频变成 agent 可检索知识库的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Harm0ny-AI/Video2Agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-11-30 9 → 2026-12-01 9（+0）
+2026-11-30 9 → 2026-12-02 9（+0）
 
 
 ---

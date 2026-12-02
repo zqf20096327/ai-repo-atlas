@@ -1,6 +1,6 @@
 # DrobyshevDev/decisionrl
 
-⭐ 10 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/DrobyshevDev/decisionrl) · [官网](https://drobyshevdev.github.io/decisionrl/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DrobyshevDev/decisionrl) · [官网](https://drobyshevdev.github.io/decisionrl/) · 个人维护
 
 **面向运营决策的强化学习库：定价/库存/能源等 32 种算法**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DrobyshevDev/decisionrl 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-01"]
+    x-axis ["2026-11-23", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-01 10（+0）
+2026-11-23 10 → 2026-12-02 10（+0）
 
 
 ---

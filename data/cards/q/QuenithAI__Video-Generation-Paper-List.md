@@ -1,6 +1,6 @@
 # QuenithAI/Video-Generation-Paper-List
 
-⭐ 171 · 推送 2026-11-14 · [GitHub](https://github.com/QuenithAI/Video-Generation-Paper-List) · 组织维护 · 中文 README
+⭐ 172 · 推送 2026-11-14 · [GitHub](https://github.com/QuenithAI/Video-Generation-Paper-List) · 组织维护 · 中文 README
 
 **视频生成领域论文追踪清单，面向科研人员**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QuenithAI/Video-Generation-Paper-List 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 169 --> 172
-    line [171, 170, 171, 171]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 169 --> 173
+    line [171, 170, 171, 172]
 ```
 
-2026-10-29 171 → 2026-12-01 171（+0）
+2026-10-30 171 → 2026-12-02 172（+1）
 
 
 ---

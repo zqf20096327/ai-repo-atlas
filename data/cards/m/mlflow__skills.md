@@ -1,6 +1,6 @@
 # mlflow/skills
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/mlflow/skills) · 组织维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/mlflow/skills) · 组织维护
 
 **给编码 Agent 装上 MLflow LLMOps 技能包，构建调试评测 GenAI 应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mlflow/skills 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 81 --> 92
-    line [82, 83, 84, 86, 82, 89, 91, 91]
+    title "mlflow/skills 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 81 --> 93
+    line [83, 84, 86, 82, 89, 91, 92]
 ```
 
-2026-10-29 82 → 2026-12-01 91（+9）
+2026-10-30 83 → 2026-12-02 92（+9）
 
 
 ---

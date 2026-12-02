@@ -1,6 +1,6 @@
 # TheoreticalEcology/s-jSDM
 
-⭐ 81 · R · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/TheoreticalEcology/s-jSDM) · [官网](https://cran.r-project.org/web/packages/sjSDM/index.html) · 组织维护
+⭐ 82 · R · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/TheoreticalEcology/s-jSDM) · [官网](https://cran.r-project.org/web/packages/sjSDM/index.html) · 组织维护
 
 **面向生态学研究者的可扩展联合物种分布模型 R 包**
 
@@ -46,12 +46,12 @@ sjSDM 是一个用于估计联合物种分布模型（jSDM）的 R 包，jSDM �
 ```mermaid
 xychart-beta
     title "TheoreticalEcology/s-jSDM 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 81]
+    x-axis ["2026-10-30", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 78 --> 83
+    line [79, 80, 81, 82]
 ```
 
-2026-10-29 79 → 2026-12-01 81（+2）
+2026-10-30 79 → 2026-12-02 82（+3）
 
 
 ---

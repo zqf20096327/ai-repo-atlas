@@ -1,6 +1,6 @@
 # UseWok/usewok
 
-⭐ 10 · JavaScript · 推送 2026-08-23 · [GitHub](https://github.com/UseWok/usewok) · [官网](https://usewok.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 SaaS 产品代运营公开曝光与目录提交的服务**
 

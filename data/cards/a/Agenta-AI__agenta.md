@@ -1,10 +1,10 @@
 # Agenta-AI/agenta
 
-⭐ 4,950 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
+⭐ 4,954 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
 
-**团队协作的 agent 构建工作区：聊天建 agent、共享并在 Slack 等使用**
+**团队协作构建与运行 AI agent 和自动化的开源工作区**
 
-开源的 agent 工作区，用户通过对话描述工作、连接应用并持续反馈来构建专用 agent；agent 可在 Web 应用、Slack、Telegram、WhatsApp Business 中使用，支持按计划或事件触发运行。关键机制包括：每个会话独立沙箱隔离、模型凭据对 agent 不可见、每次运行有追踪与成本记录、每个 agent 有独立浏览器与文件系统、agent 可互相调用组成团队。MIT 许可，可自托管，也可使用托管云版本。
+开源的多用户 agent 工作区：用户通过对话构建专用 agent，连接应用与工具（MCP、Composio 超 1,000 个应用），设置权限与触发条件，agent 可按计划或事件自动运行并保留运行轨迹与成本记录。支持在 Slack、Telegram、WhatsApp 中与 agent 交互，agent 各自拥有沙箱、浏览器与文件系统，可互相调用组成团队。提供 Cloud 托管与自托管两种方式，MIT 许可。明确面向 IT、GTM、HR、法务、财务、支持等团队工作场景，而非写代码的开发环境。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 通过聊天构建 agent，非工程团队成员也可参与
-- Slack/Telegram/WhatsApp 多渠道接入，支持定时与事件触发自动化
-- 会话沙箱隔离、运行追踪与成本记录、按 agent 配置工具权限
-- 支持 Composio 千余应用集成与 MCP 连接
+- 通过聊天构建 agent，支持多用户共享与角色权限设置
+- 每次运行可追踪（traced）并记录成本，会话沙箱隔离
+- 通过 MCP 或 Composio 连接 Gmail、Slack、Notion、GitHub 等 1,000+ 应用
+- 支持 Claude Code、Pi、Codex 等 harness，可用自有订阅或 Ollama 自托管模型
 
 ## 适用场景
 
-- 为团队构建共享的业务 agent（销售线索研究、竞品追踪、客服等）
-- 让 agent 在 Slack/WhatsApp 等现有渠道中与团队协作
-- 自托管并以自有模型运行团队 agent
-- 为重复性工作设置定时或事件触发的自动化
+- 让团队在 Slack 里共享使用自动化 agent 处理销售线索
+- 设定时任务定期生成竞品跟踪摘要发送到 Gmail
+- 自托管在自有服务器上，用自有模型和数据运行 agent
 
 ## 场景标签
 
-`工作流自动化` `LLM 可观测性` · 领域:效率与自动化
+`工作流自动化` `LLM 可观测性` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  The open-source workspace for your agents and your team
 > L59: Agenta is an open-source workspace where you build specialized agents that automate and augment your work.
-> L166: These coding agents provide the execution layer that plans work and uses tools. Agenta adds the shared workspace a
+> L65: For recurring work, you can create automations. Your agents run on a schedule or when an event occurs in a connecte
+> L105: 5. **Auditable.** Every run is traced. Every cost is tracked.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Agenta-AI/agenta 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4848 --> 4959
-    line [4869, 4872, 4876, 4878, 4879, 4857, 4891, 4902, 4905, 4906, 4910, 4912, 4914, 4917, 4920, 4923, 4925, 4927, 4935, 4939, 4940, 4944, 4948, 4950, 4950]
+    title "Agenta-AI/agenta 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4848 --> 4963
+    line [4872, 4876, 4878, 4879, 4857, 4891, 4902, 4905, 4906, 4910, 4912, 4914, 4917, 4920, 4923, 4925, 4927, 4935, 4939, 4940, 4944, 4948, 4950, 4954]
 ```
 
-2026-10-29 4,869 → 2026-12-01 4,950（+81）
+2026-10-30 4,872 → 2026-12-02 4,954（+82）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `b62d177dc27f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `c37eabc862c2` · [字段定义](../../DATASET.md)*

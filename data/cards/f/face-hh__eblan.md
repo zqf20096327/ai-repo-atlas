@@ -1,6 +1,6 @@
 # face-hh/eblan
 
-⭐ 122 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/face-hh/eblan) · [官网](https://eblan.basaltlabs.org) · 个人维护
+⭐ 129 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/face-hh/eblan) · [官网](https://eblan.basaltlabs.org) · 个人维护
 
 **基于 CS2 游戏聊天训练的毒性聊天机器人及基准**
 
@@ -45,12 +45,12 @@ EBLAN 是在 Counter-Strike 2 对局聊天语料上训练的小型语言模型�
 ```mermaid
 xychart-beta
     title "face-hh/eblan 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 54 --> 128
-    line [60, 88, 102, 116, 122, 122]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 54 --> 135
+    line [60, 88, 102, 116, 122, 129]
 ```
 
-2026-11-26 60 → 2026-12-01 122（+62）
+2026-11-26 60 → 2026-12-02 129（+69）
 
 
 ---

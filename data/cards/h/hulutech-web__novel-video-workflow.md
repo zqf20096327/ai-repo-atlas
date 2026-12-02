@@ -1,6 +1,6 @@
 # hulutech-web/novel-video-workflow
 
-⭐ 348 · Go · 推送 2026-04-12 · [GitHub](https://github.com/hulutech-web/novel-video-workflow) · [官网](https://yadou.net) · 组织维护 · 中文 README
+⭐ 350 · Go · 推送 2026-04-12 · [GitHub](https://github.com/hulutech-web/novel-video-workflow) · [官网](https://yadou.net) · 组织维护 · 中文 README
 
 **本地 AI 小说转视频工作流：章节分割、配音字幕图像到剪映草稿**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hulutech-web/novel-video-workflow 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 337 --> 349
-    line [339, 340, 341, 342, 338, 343, 345, 346, 347, 348, 348]
+    title "hulutech-web/novel-video-workflow 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 337 --> 351
+    line [340, 341, 342, 338, 343, 345, 346, 347, 348, 350]
 ```
 
-2026-10-29 339 → 2026-12-01 348（+9）
+2026-10-30 340 → 2026-12-02 350（+10）
 
 
 ---

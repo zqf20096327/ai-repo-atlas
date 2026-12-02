@@ -1,6 +1,6 @@
 # LofiSu/OfferHunter
 
-⭐ 135 · TeX · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LofiSu/OfferHunter) · 个人维护 · 中文 README
+⭐ 140 · TeX · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LofiSu/OfferHunter) · 个人维护 · 中文 README
 
 **用 STAR 法则为 AI 求职者生成简历的开源技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LofiSu/OfferHunter 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 19 --> 145
-    line [29, 113, 135, 135]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 18 --> 151
+    line [29, 113, 135, 140]
 ```
 
-2026-11-28 29 → 2026-12-01 135（+106）
+2026-11-28 29 → 2026-12-02 140（+111）
 
 
 ---

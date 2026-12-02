@@ -1,6 +1,6 @@
 # frankbria/auto-author
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/frankbria/auto-author) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/frankbria/auto-author) · 个人维护
 
 **面向长篇非虚构写作者的 AI 图书创作平台**
 
@@ -45,12 +45,12 @@ Auto Author 是一个自托管的全栈 Web 应用：用户输入书籍摘要（
 ```mermaid
 xychart-beta
     title "frankbria/auto-author 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

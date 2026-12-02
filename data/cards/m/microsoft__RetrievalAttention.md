@@ -1,6 +1,6 @@
 # microsoft/RetrievalAttention
 
-⭐ 158 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/microsoft/RetrievalAttention) · [官网](https://aka.ms/RetroInfer) · 组织维护
+⭐ 159 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/microsoft/RetrievalAttention) · [官网](https://aka.ms/RetroInfer) · 组织维护
 
 **长上下文 LLM 推理加速系统：将 KV 缓存作为向量存储利用注意力稀疏性**
 
@@ -45,12 +45,12 @@ RetroInfer 是微软推出的长上下文 LLM 解码加速系统，把 KV cache 
 ```mermaid
 xychart-beta
     title "microsoft/RetrievalAttention 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 152 --> 159
-    line [154, 153, 154, 153, 158, 158]
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 152 --> 160
+    line [154, 153, 154, 153, 158, 159]
 ```
 
-2026-10-28 154 → 2026-12-01 158（+4）
+2026-10-29 154 → 2026-12-02 159（+5）
 
 
 ---

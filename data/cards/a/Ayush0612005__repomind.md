@@ -1,6 +1,6 @@
 # Ayush0612005/repomind
 
-⭐ 3 · Java · 推送 2026-11-08 · [GitHub](https://github.com/Ayush0612005/repomind) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Java 代码库问答与 PR 审查智能服务**
 

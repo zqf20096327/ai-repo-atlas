@@ -1,6 +1,6 @@
 # kue02/Krss
 
-⭐ 27 · TypeScript · GPL-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/kue02/Krss) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/kue02/Krss) · 个人维护 · 中文 README
 
 **自托管 RSS 阅读器：单二进制+SQLite，内置 AI 摘要翻译与 MCP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kue02/Krss 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 22 --> 28
-    line [23, 26, 27, 27]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 19 --> 74
+    line [23, 26, 27, 70]
 ```
 
-2026-11-26 23 → 2026-12-01 27（+4）
+2026-11-26 23 → 2026-12-02 70（+47）
 
 
 ---

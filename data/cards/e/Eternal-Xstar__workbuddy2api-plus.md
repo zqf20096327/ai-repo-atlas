@@ -1,6 +1,6 @@
 # Eternal-Xstar/workbuddy2api-plus
 
-⭐ 3 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Eternal-Xstar/workbuddy2api-plus) · [官网](https://github.com/Eternal-Xstar/workbuddy2api-plus/wiki) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Eternal-Xstar/workbuddy2api-plus) · [官网](https://github.com/Eternal-Xstar/workbuddy2api-plus/wiki) · 个人维护 · 中文 README
 
 **把 WorkBuddy/CodeBuddy 账号包装成 OpenAI 兼容 API 的多账号网关**
 
@@ -47,12 +47,12 @@ Go 编写的自托管反向代理网关，通过 OAuth 设备授权获取腾讯 
 ```mermaid
 xychart-beta
     title "Eternal-Xstar/workbuddy2api-plus 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # juliosuas/ghost
 
-⭐ 13 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/juliosuas/ghost) · [官网](https://github.com/juliosuas/ghost) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/juliosuas/ghost) · [官网](https://github.com/juliosuas/ghost) · 个人维护
 
 **本地授权 OSINT 调查工作台：单目标多向量取证与带出处的报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "juliosuas/ghost 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

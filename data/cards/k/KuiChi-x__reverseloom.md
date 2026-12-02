@@ -1,6 +1,6 @@
 # KuiChi-x/reverseloom
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/KuiChi-x/reverseloom) · 个人维护 · 中文 README
+⭐ 36 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/KuiChi-x/reverseloom) · 个人维护 · 中文 README
 
 **把浏览器交给 LLM 的网页逆向 Agent：自动还原签名并生成无浏览器爬虫**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KuiChi-x/reverseloom 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 30 --> 36
-    line [31, 33, 34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 30 --> 37
+    line [31, 33, 34, 35, 36]
 ```
 
-2026-10-29 31 → 2026-12-01 35（+4）
+2026-10-30 31 → 2026-12-02 36（+5）
 
 
 ---

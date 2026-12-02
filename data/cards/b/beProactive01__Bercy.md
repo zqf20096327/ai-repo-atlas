@@ -1,6 +1,6 @@
 # beProactive01/Bercy
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/beProactive01/Bercy) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/beProactive01/Bercy) · 个人维护 · 中文 README
 
 **给开发者的本地多 Agent 工作流编排桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beProactive01/Bercy 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-02"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 5（+2）
 
 
 ---

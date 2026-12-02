@@ -1,6 +1,6 @@
 # InternLM/Visual-ERM
 
-⭐ 68 · Python · 推送 2026-03-23 · [GitHub](https://github.com/InternLM/Visual-ERM) · [官网](https://huggingface.co/internlm/Visual-ERM) · 组织维护 · 中文 README
+⭐ 67 · Python · 推送 2026-03-23 · [GitHub](https://github.com/InternLM/Visual-ERM) · [官网](https://huggingface.co/internlm/Visual-ERM) · 组织维护 · 中文 README
 
 **多模态奖励模型：在渲染视觉空间评估 vision-to-code 输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/Visual-ERM 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 66 --> 69
+    line [68, 67]
 ```
 
-2026-10-29 68 → 2026-12-01 68（+0）
+2026-10-30 68 → 2026-12-02 67（-1）
 
 
 ---

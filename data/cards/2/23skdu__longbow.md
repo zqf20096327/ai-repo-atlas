@@ -1,6 +1,6 @@
 # 23skdu/longbow
 
-⭐ 13 · Go · Unlicense · 推送 2026-11-29 · [GitHub](https://github.com/23skdu/longbow) · [官网](https://github.com/23skdu/longbow) · 个人维护
+⭐ 13 · Go · Unlicense · 推送 2026-12-01 · [GitHub](https://github.com/23skdu/longbow) · [官网](https://github.com/23skdu/longbow) · 个人维护
 
 **分布式向量引擎：为 Agent 记忆共享提供低延迟向量检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "23skdu/longbow 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-26", "2026-12-02"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

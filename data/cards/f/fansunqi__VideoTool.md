@@ -45,12 +45,12 @@ NeurIPS 2025 论文 Tool-Augmented Spatiotemporal Reasoning 的官方代码库�
 ```mermaid
 xychart-beta
     title "fansunqi/VideoTool 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 22 --> 27
     line [23, 26, 26]
 ```
 
-2026-10-29 23 → 2026-12-01 26（+3）
+2026-10-30 23 → 2026-12-02 26（+3）
 
 
 ---

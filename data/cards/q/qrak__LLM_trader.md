@@ -1,6 +1,6 @@
 # qrak/LLM_trader
 
-⭐ 141 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护
+⭐ 141 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护
 
 **面向交易者的 LLM 模拟盘交易代理，公开每笔决策与亏损**
 
@@ -44,13 +44,13 @@ Semantic Signal 是一个实验性交易代理：每根 K 线收盘后将市场�
 
 ```mermaid
 xychart-beta
-    title "qrak/LLM_trader 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    title "qrak/LLM_trader 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 134 --> 142
-    line [138, 139, 140, 135, 140, 141, 141]
+    line [139, 140, 135, 140, 141, 141]
 ```
 
-2026-10-29 138 → 2026-12-01 141（+3）
+2026-10-30 139 → 2026-12-02 141（+2）
 
 
 ---

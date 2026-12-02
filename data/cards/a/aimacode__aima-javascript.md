@@ -1,10 +1,10 @@
 # aimacode/aima-javascript
 
-⭐ 578 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aimacode.github.io/aima-javascript/) · 组织维护
+⭐ 577 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aimacode.github.io/aima-javascript/) · 组织维护
 
-**《人工智能：一种现代方法》教材算法的 JavaScript 可视化集合**
+**AIMA 教材算法的 JavaScript 实现与可视化，服务教学**
 
-aimacode 旗下的 JavaScript 子项目，为 Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》中的概念提供可视化演示，并附带算法的 JavaScript 代码实现。README 明确该项目与姊妹项目 aima-python、aima-java 等的定位差异：以可视化为主、代码为辅。可见内容中还列出作者推崇的同类可视化案例（如 Red Blob Games 的 A* 教程）供参考。
+对 Russell 与 Norvig《Artificial Intelligence: A Modern Approach》中概念的 JavaScript 可视化，并附带算法的 JavaScript 实现。项目自述以可视化为主、代码为辅，与 aima-python、aima-java 等姊妹项目定位不同。算法代码以无依赖的纯 ES 模块形式放在 aima/ 目录，用 Node 22 的测试运行器测试；按教材章节顺序索引了搜索、博弈、CSP、逻辑、规划、概率、MDP、博弈论、学习等算法，每个条目对应书中的图号、章节与测试文件，名称链接到 aima-pseudocode 中的伪代码。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@ aimacode 旗下的 JavaScript 子项目，为 Russell 与 Norvig 教材《Artifi
 
 ## 能力要点
 
-- 提供教材概念的可视化演示
-- 附带算法的 JavaScript 代码
-- 为教材算法提供 JavaScript 语言实现版本
+- 覆盖搜索、博弈、CSP、逻辑、规划、概率、MDP、学习等多章算法的 ES 模块实现
+- 每个算法条目带书中图号、章节号与对应测试文件索引
+- 算法代码为无依赖纯 ES 模块，可直接按模块导入
+- 与 aima-pseudocode 姊妹仓库伪代码互链
 
 ## 适用场景
 
-- 学习教材算法时查看交互式可视化
-- 以 JavaScript 参考实现辅助理解算法细节
+- 配合 AIMA 教材学习时可视化理解各算法的运行过程
+- 在 JavaScript 项目中直接导入经典 AI 算法模块
+- 按章节索引查找某算法的实现与测试
 
 ## 场景标签
 
@@ -36,20 +38,20 @@ aimacode 旗下的 JavaScript 子项目，为 Russell 与 Norvig 教材《Artifi
 ## 证据(README 行号)
 
 > L3: Visualizations of concepts from the book *Artificial Intelligence: A Modern Approach*, and JavaScript code for its a
-> L5: - View the visualizations
+> L19: One row per algorithm, in the order of the book, with the same rows in every aimacode repository. Figure is the fig
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aimacode/aima-javascript 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 577 --> 579
-    line [578, 578]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 576 --> 579
+    line [578, 577]
 ```
 
-2026-11-30 578 → 2026-12-01 578（+0）
+2026-11-30 578 → 2026-12-02 577（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `100e38e44e98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `941bcc72e3bb` · [字段定义](../../DATASET.md)*

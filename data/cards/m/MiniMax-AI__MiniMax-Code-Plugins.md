@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Code-Plugins
 
-⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-Plugins) · 组织维护 · 中文 README
+⭐ 29 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-Plugins) · 组织维护 · 中文 README
 
 **MiniMax Code 的社区插件注册表与贡献工具链**
 
@@ -45,12 +45,12 @@ MiniMax-AI 维护的 Agent Plugins 社区仓库：开发者将可移植插件放
 ```mermaid
 xychart-beta
     title "MiniMax-AI/MiniMax-Code-Plugins 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 20 --> 29
-    line [22, 23, 21, 23, 24, 25, 26, 27, 28, 28]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 20 --> 30
+    line [22, 23, 21, 23, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-10-29 22 → 2026-12-01 28（+6）
+2026-10-30 22 → 2026-12-02 29（+7）
 
 
 ---

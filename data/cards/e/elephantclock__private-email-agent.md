@@ -1,6 +1,6 @@
 # elephantclock/private-email-agent
 
-⭐ 3 · Kotlin · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/elephantclock/private-email-agent) · [官网](https://elephantclock.github.io/private-email-agent/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **安卓端侧 AI 邮件代理：分类、摘要并起草回复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

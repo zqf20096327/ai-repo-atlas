@@ -1,6 +1,6 @@
 # robinAKL/agent-room
 
-⭐ 117 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/robinAKL/agent-room) · [官网](https://agent-room.com) · 组织维护 · 中文 README
+⭐ 120 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/robinAKL/agent-room) · [官网](https://agent-room.com) · 组织维护 · 中文 README
 
 **让多家 AI 编码 agent 通过 MCP 在同一房间实时协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "robinAKL/agent-room 星数(近 9 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 106 --> 118
-    line [107, 108, 109, 110, 113, 115, 116, 117, 117]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 106 --> 121
+    line [107, 108, 109, 110, 113, 115, 116, 117, 120]
 ```
 
-2026-11-10 107 → 2026-12-01 117（+10）
+2026-11-10 107 → 2026-12-02 120（+13）
 
 
 ---

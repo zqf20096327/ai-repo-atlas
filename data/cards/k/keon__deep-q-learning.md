@@ -1,6 +1,6 @@
 # keon/deep-q-learning
 
-⭐ 1,333 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/deep-q-learning) · [官网](https://keon.kim/writing/deep-q-learning/) · 个人维护
+⭐ 1,334 · Python · MIT · 推送 2026-05-18 · [GitHub](https://github.com/keon/deep-q-learning) · [官网](https://keon.kim/writing/deep-q-learning/) · 个人维护
 
 **Keras 实现的极简 DQN/DDQN 深度强化学习示例代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "keon/deep-q-learning 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-22", "2026-12-02"]
     y-axis "stars" 1331 --> 1335
-    line [1332, 1333, 1334, 1332, 1334, 1332, 1333, 1333]
+    line [1332, 1333, 1334, 1332, 1334, 1332, 1333, 1334]
 ```
 
-2026-10-29 1,332 → 2026-12-01 1,333（+1）
+2026-10-30 1,332 → 2026-12-02 1,334（+2）
 
 
 ---

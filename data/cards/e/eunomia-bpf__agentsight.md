@@ -1,10 +1,10 @@
 # eunomia-bpf/agentsight
 
-⭐ 809 · C · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eunomia-bpf/agentsight) · [官网](https://eunomia.dev/agentsight/) · 组织维护
+⭐ 811 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/eunomia-bpf/agentsight) · [官网](https://eunomia.dev/agentsight/) · 组织维护 · 中文 README
 
-**面向 AI Agent 的本地系统级可观测性工具**
+**给 AI Agent 做 eBPF 系统级监控的可观测性工具**
 
-AgentSight 是一款本地优先的类 top/strace 观测工具，用 eBPF 与 TLS 流量追踪观察 AI Agent 在系统边界的实际行为：监控活跃会话、进程、模型与工具调用、文件与网络活动，将 prompt 与错误关联，统计时间、token 与资源去向，并支持安全审计。无需 SDK、代理或厂商集成，可观察闭源 CLI Agent。数据存为 SQLite，可经 OpenTelemetry 导出，提供 Web 界面查看时间线、进程树与指标。
+AgentSight 是一款本地优先的类 top/strace 观测工具，通过 eBPF 与 TLS 流量追踪将提示词、模型调用、工具决策与其在机器上的真实效果关联起来，无需 SDK、代理或厂商集成，可观测闭源 CLI agent。提供实时会话视图、语义火焰图、会话回放可视化、SQLite 会话存储与结构化查询，支持将 LLM 调用导出为 OpenTelemetry GenAI spans。Linux eBPF 深度采集需内核 4.1+（推荐 5.0+）与 sudo，无权限时回退到进程快照与会话文件读取。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AgentSight 是一款本地优先的类 top/strace 观测工具，用 eBPF 与 TL
 
 ## 能力要点
 
-- 基于 eBPF 与 TLS 追踪，无需 SDK/proxy 即可观察闭源 CLI Agent
-- 将 LLM 流量与进程执行、文件访问、系统活动跨边界关联
-- 会话存为 SQLite，支持 report 结构化查询与 OpenTelemetry GenAI 导出
-- 提供 Web 界面（时间线/进程树/事件日志/指标）与语义火焰图
+- 基于 eBPF 的内核级事件采集，不依赖 SDK、代理或厂商集成
+- 实时 top 视图与会话回放（GIF/HTML）可视化
+- 支持 Claude Code、Codex、Gemini CLI 等多种 agent 的自动发现与记录
+- 导出 OpenTelemetry GenAI 兼容遥测，评估报告 CPU 开销低于 3%
 
 ## 适用场景
 
-- 排查 Agent 运行失败、卡顿或行为异常的真实系统原因
-- 分析开发会话中 token 与资源的消耗去向
-- 审计 Agent 访问了哪些服务、改动了哪些文件
-- 为现有 Claude Code/Codex 等 CLI 会话生成回放与成本火焰图
+- 排查 agent 运行失败、卡顿或异常行为时的系统级取证
+- 分析 token 与资源消耗，定位慢步骤和重试循环
+- 审计 agent 的文件改动与网络请求等安全敏感行为
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ AgentSight 是一款本地优先的类 top/strace 观测工具，用 eBPF 与 TL
 
 ## 证据(README 行号)
 
+> L1: # AgentSight: System-wide AI agent profiling and monitoring with eBPF
 > L12: AgentSight is a local-first `top`/`strace`-like observability tool for AI agents. It connects prompts, model calls,
 > L18: - **Use it with your existing agents.** Run AgentSight around Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, o
-> L53: AgentSight focuses on the layer those tools often miss: what the agent actually does at the system boundary. It obs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "eunomia-bpf/agentsight 星数(近 22 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 749 --> 814
-    line [762, 764, 768, 754, 777, 780, 781, 786, 787, 790, 791, 792, 795, 796, 800, 801, 802, 803, 805, 807, 809, 809]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 749 --> 816
+    line [762, 764, 768, 754, 777, 780, 781, 786, 787, 790, 791, 792, 795, 796, 800, 801, 802, 803, 805, 807, 809, 811]
 ```
 
-2026-10-29 762 → 2026-12-01 809（+47）
+2026-10-30 762 → 2026-12-02 811（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `62ab24fab47b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2c272761130d` · [字段定义](../../DATASET.md)*

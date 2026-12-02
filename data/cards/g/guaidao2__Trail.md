@@ -1,6 +1,6 @@
 # guaidao2/Trail
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/guaidao2/Trail) · 个人维护 · 中文 README
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/guaidao2/Trail) · 个人维护 · 中文 README
 
 **蓝队与运维人员的 AI 服务器运维与安全研判中枢**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guaidao2/Trail 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-01 3（+0）
+2026-11-28 3 → 2026-12-02 3（+0）
 
 
 ---

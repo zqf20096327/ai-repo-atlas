@@ -1,6 +1,6 @@
 # MacTian/AI-SOP
 
-⭐ 19 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/MacTian/AI-SOP) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/MacTian/AI-SOP) · 个人维护 · 中文 README
 
 **制造业团队的实时 SOP 合规视觉监控应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MacTian/AI-SOP 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-27", "2026-12-02"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-27 19 → 2026-12-01 19（+0）
+2026-11-27 19 → 2026-12-02 20（+1）
 
 
 ---

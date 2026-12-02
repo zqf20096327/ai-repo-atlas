@@ -1,6 +1,6 @@
 # Andro-Meta/ComfyUI-Krea-Moodboards
 
-⭐ 19 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/Andro-Meta/ComfyUI-Krea-Moodboards) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/Andro-Meta/ComfyUI-Krea-Moodboards) · 个人维护
 
 **给 ComfyUI 用户的 Krea 风格情绪板提示词搜索与应用节点包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Andro-Meta/ComfyUI-Krea-Moodboards 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 18 --> 22
+    line [20, 19, 21]
 ```
 
-2026-10-29 20 → 2026-12-01 19（-1）
+2026-10-30 20 → 2026-12-02 21（+1）
 
 
 ---

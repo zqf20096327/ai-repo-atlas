@@ -1,6 +1,6 @@
 # packstub/filament-agents
 
-⭐ 14 · PHP · MIT · 推送 2026-11-25 · [GitHub](https://github.com/packstub/filament-agents) · [官网](https://packstub.dev/plugins/filament-agents) · 组织维护
+⭐ 15 · PHP · MIT · 推送 2026-11-25 · [GitHub](https://github.com/packstub/filament-agents) · [官网](https://packstub.dev/plugins/filament-agents) · 组织维护
 
 **为 Filament v5 面板提供内置 AI 助手与 MCP 服务器的 Laravel 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "packstub/filament-agents 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-10-30", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-10-29 13 → 2026-12-01 14（+1）
+2026-10-30 13 → 2026-12-02 15（+2）
 
 
 ---

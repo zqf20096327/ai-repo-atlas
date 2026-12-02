@@ -1,6 +1,6 @@
 # DLR-RM/NeMO
 
-⭐ 44 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/DLR-RM/NeMO) · [官网](https://sebastian-jung.github.io/nemo/) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/DLR-RM/NeMO) · [官网](https://sebastian-jung.github.io/nemo/) · 组织维护
 
 **少样本感知研究库：从图像生成神经记忆对象做分割/检测/6DoF位姿估计**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DLR-RM/NeMO 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-10-30", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-10-29 43 → 2026-12-01 44（+1）
+2026-10-30 43 → 2026-12-02 45（+2）
 
 
 ---

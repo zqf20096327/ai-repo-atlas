@@ -1,6 +1,6 @@
 # silent-rs/Tiangong
 
-⭐ 52 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/silent-rs/Tiangong) · 组织维护 · 中文 README
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/silent-rs/Tiangong) · 组织维护 · 中文 README
 
 **Rust+Tauri 桌面个人 AI Agent 宿主：插件化扩展电脑操作能力**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "silent-rs/Tiangong 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 48 --> 53
-    line [50, 49, 52, 52]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 48 --> 54
+    line [50, 49, 52, 53]
 ```
 
-2026-10-29 50 → 2026-12-01 52（+2）
+2026-10-30 50 → 2026-12-02 53（+3）
 
 
 ---

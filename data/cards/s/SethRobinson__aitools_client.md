@@ -1,6 +1,6 @@
 # SethRobinson/aitools_client
 
-⭐ 189 · C# · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/SethRobinson/aitools_client) · 个人维护
+⭐ 191 · C# · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/SethRobinson/aitools_client) · 个人维护
 
 **Unity 桌面客户端：用 ComfyUI 与 LLM 生成故事、图像、视频与测验**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SethRobinson/aitools_client 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 187 --> 190
-    line [188, 189, 189]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 187 --> 192
+    line [188, 189, 191]
 ```
 
-2026-10-29 188 → 2026-12-01 189（+1）
+2026-10-30 188 → 2026-12-02 191（+3）
 
 
 ---

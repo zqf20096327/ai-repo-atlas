@@ -1,10 +1,10 @@
 # microsoft/hummingbird
 
-⭐ 3,556 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/microsoft/hummingbird) · 组织维护
+⭐ 3,557 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/hummingbird) · 组织维护
 
-**将训练好的传统 ML 模型编译为张量计算以加速推理的库**
+**把传统 ML 模型编译为张量计算以加速推理的库**
 
-微软开发的模型编译库：把已训练的 scikit-learn 决策树/随机森林、LightGBM、XGBoost 等传统 ML 模型转换为 PyTorch、TorchScript、ONNX、TVM 张量计算，从而利用神经网络框架的优化与硬件加速，无需重写模型。核心机制包括将决策树遍历改写为 GEMM 矩阵乘法等策略。提供遵循 sklearn API 的统一推理接口，可直接替换原模型；转出的 PyTorch/TorchScript 模型可通过 TorchServe 部署。Python 3.9-3.11 经测试，依赖 PyTorch>=1.6.0，通过 pip 安装，MIT 许可。面向希望加速传统 ML 推理的开发者。
+微软出品的 Python 库：将已训练的传统机器学习模型（scikit-learn 决策树/随机森林、LightGBM、XGBoost）重配置为张量算子，编译到 PyTorch、TorchScript、ONNX 和 TVM 后端，以利用向量化与 GPU 执行加速推理。提供遵循 Sklearn API 的统一推理接口，可在不改动推理代码的情况下替换 Sklearn 模型，并可通过 TorchServe 部署。依赖 PyTorch >= 1.6，经 pip 安装，支持 Python 3.9-3.11。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 将 sklearn/LightGBM/XGBoost 模型转换为 PyTorch/TorchScript/ONNX/TVM
-- GEMM 等多种决策树张量化转换策略
-- sklearn 风格统一推理 API，无需修改推理代码
-- 可经 TorchServe 服务化部署
+- 将树模型（决策树/随机森林/LightGBM/XGBoost）编译为 PyTorch、TorchScript、ONNX、TVM 张量计算
+- 统一推理 API 遵循 Sklearn 接口，推理代码无需改动即可替换模型
+- 支持 GEMM 等多种树转换策略
+- 转换后可用 TorchServe 进行服务化部署
 
 ## 适用场景
 
-- 把已上线的 sklearn/LightGBM 模型迁移到 GPU 或张量框架加速推理
-- 统一平台同时服务传统 ML 与神经网络模型
-- 将树模型导出为 ONNX/TorchScript 便于部署
+- 加速 scikit-learn/XGBoost/LightGBM 模型的线上推理
+- 借助 GPU 运行传统 ML 模型
+- 用 TorchServe 统一服务传统模型与神经网络模型
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L10: *Hummingbird* is a library for compiling trained traditional ML models into tensor computations. *Hummingbird* allo
 > L12: Currently, you can use *Hummingbird* to convert your trained traditional ML models into PyTorch, TorchScript, ONNX,
-> L57: In general, Hummingbird syntax is very intuitive and minimal. To run your traditional ML model on DNN frameworks, y
+> L39: Hummingbird requires PyTorch >= 1.6.0. Please go here for instructions on how to install PyTorch based on your plat
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/hummingbird 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-26", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 3551 --> 3557
-    line [3553, 3552, 3553, 3552, 3553, 3554, 3555, 3556, 3556]
+    title "microsoft/hummingbird 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-26", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 3551 --> 3558
+    line [3552, 3553, 3552, 3553, 3554, 3555, 3556, 3557]
 ```
 
-2026-10-29 3,553 → 2026-12-01 3,556（+3）
+2026-10-30 3,552 → 2026-12-02 3,557（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `7b8c066ddfdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `66f6b16aa8dd` · [字段定义](../../DATASET.md)*

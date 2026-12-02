@@ -1,6 +1,6 @@
 # Zyling-ai/ZyHive
 
-⭐ 19 · Go · AGPL-3.0 · 推送 2026-08-02 · [GitHub](https://github.com/Zyling-ai/ZyHive) · [官网](https://zyling.ai) · 组织维护 · 中文 README
+⭐ 19 · Go · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Zyling-ai/ZyHive) · [官网](https://zyling.ai) · 组织维护 · 中文 README
 
 **自托管的多智能体团队管理与协作平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zyling-ai/ZyHive 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 19（+0）
 
 
 ---

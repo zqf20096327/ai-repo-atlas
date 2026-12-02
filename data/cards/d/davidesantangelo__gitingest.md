@@ -1,6 +1,6 @@
 # davidesantangelo/gitingest
 
-⭐ 62 · Ruby · MIT · 推送 2025-12-05 · [GitHub](https://github.com/davidesantangelo/gitingest) · [官网](https://davidesantangelo.github.io/gitingest/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 GitHub 仓库转为 LLM 提示文本的命令行工具**
 
@@ -11,7 +11,7 @@ Ruby 编写的 CLI 工具，通过 GitHub API 抓取指定仓库（user/repo）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

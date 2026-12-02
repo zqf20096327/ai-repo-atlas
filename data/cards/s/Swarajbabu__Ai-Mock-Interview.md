@@ -1,6 +1,6 @@
 # Swarajbabu/Ai-Mock-Interview
 
-⭐ 22 · JavaScript · 推送 2026-04-08 · [GitHub](https://github.com/Swarajbabu/Ai-Mock-Interview) · [官网](https://github.com/Swarajbabu/Ai-Mock-Interview) · 个人维护
+⭐ 23 · JavaScript · 推送 2026-04-08 · [GitHub](https://github.com/Swarajbabu/Ai-Mock-Interview) · [官网](https://github.com/Swarajbabu/Ai-Mock-Interview) · 个人维护
 
 **求职者用的 AI 模拟面试平台：语音视频面试加自动评分反馈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Swarajbabu/Ai-Mock-Interview 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 22 → 2026-12-02 23（+1）
 
 
 ---

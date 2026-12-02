@@ -1,6 +1,6 @@
 # euron-sde-team/euron-open-real-time-ai-conversation-system
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/euron-sde-team/euron-open-real-time-ai-conversation-system) · 组织维护
 
 **自托管实时语音 AI 模拟面试系统，含计划、监考与评分报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "euron-sde-team/euron-open-real-time-ai-conversation-system 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-15 3 → 2026-12-01 3（+0）
+2026-11-15 3 → 2026-12-02 4（+1）
 
 
 ---

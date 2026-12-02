@@ -1,6 +1,6 @@
 # MichaelShii/dsh-plugin-teamflow
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/MichaelShii/dsh-plugin-teamflow) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/MichaelShii/dsh-plugin-teamflow) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的多 Agent 团队研发流水线插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MichaelShii/dsh-plugin-teamflow 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-26", "2026-12-01"]
+    title "MichaelShii/dsh-plugin-teamflow 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-26", "2026-12-02"]
     y-axis "stars" 13 --> 25
-    line [16, 17, 18, 14, 20, 21, 22, 23, 24, 24]
+    line [17, 18, 14, 20, 21, 22, 23, 24, 24]
 ```
 
-2026-10-29 16 → 2026-12-01 24（+8）
+2026-10-30 17 → 2026-12-02 24（+7）
 
 
 ---

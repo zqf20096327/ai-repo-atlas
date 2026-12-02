@@ -1,6 +1,6 @@
 # SlavaSexton/ComfyUI-Agent-Kit
 
-⭐ 126 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) · [官网](https://chronicleofbrothers.com/) · 个人维护
+⭐ 127 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/SlavaSexton/ComfyUI-Agent-Kit) · [官网](https://chronicleofbrothers.com/) · 个人维护
 
 **让 AI 编码代理驱动本地 ComfyUI 生成图像/视频/音频的技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SlavaSexton/ComfyUI-Agent-Kit 星数(近 13 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 109 --> 127
-    line [111, 112, 113, 110, 119, 120, 121, 123, 125, 124, 125, 126, 126]
+    title "SlavaSexton/ComfyUI-Agent-Kit 星数(近 12 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 109 --> 128
+    line [112, 113, 110, 119, 120, 121, 123, 125, 124, 125, 126, 127]
 ```
 
-2026-10-29 111 → 2026-12-01 126（+15）
+2026-10-30 112 → 2026-12-02 127（+15）
 
 
 ---

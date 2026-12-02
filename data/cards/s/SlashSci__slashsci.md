@@ -1,6 +1,6 @@
 # SlashSci/slashsci
 
-⭐ 4 · 推送 2026-11-29 · [GitHub](https://github.com/SlashSci/slashsci) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
+⭐ 4 · 推送 2026-11-30 · [GitHub](https://github.com/SlashSci/slashsci) · [官网](https://slashsci.com/) · 组织维护 · 中文 README
 
 **面向科研人员的本地优先文献管理与沉浸式译读工具**
 
@@ -46,12 +46,12 @@ SlashSci Library 是一款处于内测阶段的桌面文献管理应用，覆盖
 ```mermaid
 xychart-beta
     title "SlashSci/slashsci 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-28 4 → 2026-12-01 4（+0）
+2026-11-28 4 → 2026-12-02 4（+0）
 
 
 ---

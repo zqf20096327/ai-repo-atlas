@@ -1,6 +1,6 @@
 # fatsnk/forksilly.doc
 
-⭐ 177 · Kotlin · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/fatsnk/forksilly.doc) · [官网](https://forksilly.qzz.io) · 个人维护 · 中文 README
+⭐ 179 · Kotlin · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/fatsnk/forksilly.doc) · [官网](https://forksilly.qzz.io) · 个人维护 · 中文 README
 
 **兼容酒馆角色卡/世界书的安卓 LLM 聊天与文生图客户端**
 
@@ -46,12 +46,12 @@ React Native/Expo 构建的安卓应用，面向有 SillyTavern 使用经验的�
 ```mermaid
 xychart-beta
     title "fatsnk/forksilly.doc 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 173 --> 178
-    line [174, 175, 174, 175, 176, 177, 177]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 173 --> 180
+    line [174, 175, 174, 175, 176, 177, 179]
 ```
 
-2026-10-29 174 → 2026-12-01 177（+3）
+2026-10-30 174 → 2026-12-02 179（+5）
 
 
 ---

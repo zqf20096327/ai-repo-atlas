@@ -1,6 +1,6 @@
 # PaddlePaddle/GraphNet
 
-⭐ 98 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/PaddlePaddle/GraphNet) · 组织维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/PaddlePaddle/GraphNet) · 组织维护 · 中文 README
 
 **面向张量编译器研究的大规模计算图基准数据集（2.7K+ 图）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/GraphNet 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 97 --> 99
-    line [98, 98]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 97 --> 100
+    line [98, 99]
 ```
 
-2026-10-29 98 → 2026-12-01 98（+0）
+2026-10-30 98 → 2026-12-02 99（+1）
 
 
 ---

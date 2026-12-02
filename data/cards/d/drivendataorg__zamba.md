@@ -1,6 +1,6 @@
 # drivendataorg/zamba
 
-⭐ 164 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/drivendataorg/zamba) · [官网](https://zamba.drivendata.org/docs/stable/) · 组织维护
+⭐ 165 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/drivendataorg/zamba) · [官网](https://zamba.drivendata.org/docs/stable/) · 组织维护
 
 **用机器学习自动识别相机陷阱影像中动物物种的 Python 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "drivendataorg/zamba 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-12-01"]
-    y-axis "stars" 161 --> 165
-    line [162, 163, 164, 164]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-12-02"]
+    y-axis "stars" 161 --> 166
+    line [162, 163, 164, 165]
 ```
 
-2026-10-29 162 → 2026-12-01 164（+2）
+2026-10-30 162 → 2026-12-02 165（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sadami3066/Sora
 
-⭐ 58 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Sadami3066/Sora) · 个人维护 · 中文 README
+⭐ 60 · Kotlin · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Sadami3066/Sora) · 个人维护 · 中文 README
 
 **跨平台本地优先的个人 AI 助手生态（Android/桌面/中继/插件）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sadami3066/Sora 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 57 --> 61
+    line [58, 60]
 ```
 
-2026-11-30 58 → 2026-12-01 58（+0）
+2026-11-30 58 → 2026-12-02 60（+2）
 
 
 ---

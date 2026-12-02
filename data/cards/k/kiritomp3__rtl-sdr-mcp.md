@@ -1,6 +1,6 @@
 # kiritomp3/rtl-sdr-mcp
 
-⭐ 7 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/kiritomp3/rtl-sdr-mcp) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/kiritomp3/rtl-sdr-mcp) · 个人维护
 
 **给 LLM agent 接入 RTL-SDR 收音机硬件的 MCP 服务器**
 
@@ -47,12 +47,12 @@ MCP 服务器，将 RTL2832U 电视棒封装为 AI agent 可自主调用的工�
 ```mermaid
 xychart-beta
     title "kiritomp3/rtl-sdr-mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-11-10 5 → 2026-12-01 7（+2）
+2026-11-10 5 → 2026-12-02 8（+3）
 
 
 ---

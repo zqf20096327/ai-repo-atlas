@@ -1,6 +1,6 @@
 # biumind/biumind
 
-⭐ 34 · Go · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/biumind/biumind) · [官网](https://biumind.xxlab.tech) · 组织维护 · 中文 README
+⭐ 34 · Go · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/biumind/biumind) · [官网](https://biumind.xxlab.tech) · 组织维护 · 中文 README
 
 **一体化 AI 工作平台：文档、Agent、编码、笔记统一工作台**
 
@@ -46,12 +46,12 @@ BiuMind 将写文档、跑 Agent、写代码、做笔记收进同一个工作台
 ```mermaid
 xychart-beta
     title "biumind/biumind 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-18", "2026-11-29", "2026-12-02"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-10-29 32 → 2026-12-01 34（+2）
+2026-10-30 32 → 2026-12-02 34（+2）
 
 
 ---

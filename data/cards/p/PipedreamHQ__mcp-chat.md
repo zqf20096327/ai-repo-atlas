@@ -1,6 +1,6 @@
 # PipedreamHQ/mcp-chat
 
-⭐ 194 · TypeScript · NOASSERTION · 推送 2026-05-08 · [GitHub](https://github.com/PipedreamHQ/mcp-chat) · [官网](https://pipedream.com/docs/connect/mcp/developers) · 组织维护
+⭐ 196 · TypeScript · NOASSERTION · 推送 2026-05-08 · [GitHub](https://github.com/PipedreamHQ/mcp-chat) · [官网](https://pipedream.com/docs/connect/mcp/developers) · 组织维护
 
 **基于 Pipedream MCP 的开源 AI 聊天参考应用**
 
@@ -46,12 +46,12 @@ Pipedream 构建的开源聊天应用示例，基于 Vercel AI SDK 与 Pipedream
 ```mermaid
 xychart-beta
     title "PipedreamHQ/mcp-chat 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 191 --> 195
-    line [193, 192, 193, 194, 194]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 191 --> 197
+    line [193, 192, 193, 194, 196]
 ```
 
-2026-10-29 193 → 2026-12-01 194（+1）
+2026-10-30 193 → 2026-12-02 196（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lexuss1979/ssh-commander
 
-⭐ 28 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/lexuss1979/ssh-commander) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lexuss1979/ssh-commander) · 个人维护
 
 **本地运行的 AI DevOps 应用：通过 SSH 在你的 VPS 上排查与运维**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lexuss1979/ssh-commander 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "lexuss1979/ssh-commander 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 22 --> 29
-    line [24, 26, 23, 28, 28]
+    line [26, 23, 28, 28]
 ```
 
-2026-10-29 24 → 2026-12-01 28（+4）
+2026-10-30 26 → 2026-12-02 28（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ystemsrx/sql-to-ER
 
-⭐ 195 · JavaScript · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/ystemsrx/sql-to-ER) · [官网](https://ystemsrx.github.io/sql-to-ER/) · 个人维护 · 中文 README
+⭐ 195 · JavaScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ystemsrx/sql-to-ER) · [官网](https://ystemsrx.github.io/sql-to-ER/) · 个人维护 · 中文 README
 
 **在线 SQL/DBML 转 Chen 模型 ER 图的纯前端工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ystemsrx/sql-to-ER 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-10", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-16", "2026-11-26", "2026-11-30", "2026-12-02"]
     y-axis "stars" 191 --> 197
     line [192, 193, 194, 195, 196, 195, 195]
 ```
 
-2026-10-29 192 → 2026-12-01 195（+3）
+2026-10-30 192 → 2026-12-02 195（+3）
 
 
 ---

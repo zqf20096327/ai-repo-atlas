@@ -1,6 +1,6 @@
 # lamagra1998/recipe-lab-sony-pmca
 
-⭐ 11 · 推送 2026-10-12 · [GitHub](https://github.com/lamagra1998/recipe-lab-sony-pmca) · 个人维护
+⭐ 12 · 推送 2026-10-12 · [GitHub](https://github.com/lamagra1998/recipe-lab-sony-pmca) · 个人维护
 
 **给索尼 A6000 相机写入 77 种胶片模拟配方的安卓应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lamagra1998/recipe-lab-sony-pmca 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 9, 10, 11, 11]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 9, 10, 11, 12]
 ```
 
-2026-10-29 9 → 2026-12-01 11（+2）
+2026-10-30 9 → 2026-12-02 12（+3）
 
 
 ---

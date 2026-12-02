@@ -1,6 +1,6 @@
 # glue-lab/sqldeps
 
-⭐ 22 · Python · MIT · 推送 2025-12-05 · [GitHub](https://github.com/glue-lab/sqldeps) · [官网](https://sqldeps.readthedocs.io/en/latest) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 LLM 自动提取并可视化 SQL 依赖关系的工具**
 
@@ -11,7 +11,7 @@ SQLDeps 分析 SQL 脚本，识别执行前必须存在的表和列（依赖）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

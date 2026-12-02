@@ -1,6 +1,6 @@
 # DeepSoftwareAnalytics/Awesome-Issue-Resolution
 
-⭐ 90 · Python · 推送 2026-11-24 · [GitHub](https://github.com/DeepSoftwareAnalytics/Awesome-Issue-Resolution) · [官网](https://deepsoftwareanalytics.github.io/Awesome-Issue-Resolution/) · 组织维护
+⭐ 89 · Python · 推送 2026-11-24 · [GitHub](https://github.com/DeepSoftwareAnalytics/Awesome-Issue-Resolution) · [官网](https://deepsoftwareanalytics.github.io/Awesome-Issue-Resolution/) · 组织维护
 
 **LLM 软件工程 issue 解决论文综述清单（397 篇，14 类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeepSoftwareAnalytics/Awesome-Issue-Resolution 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-28", "2026-12-02"]
     y-axis "stars" 87 --> 92
-    line [89, 88, 89, 90, 91, 90, 90]
+    line [89, 88, 89, 90, 91, 90, 89]
 ```
 
-2026-10-29 89 → 2026-12-01 90（+1）
+2026-10-30 89 → 2026-12-02 89（+0）
 
 
 ---

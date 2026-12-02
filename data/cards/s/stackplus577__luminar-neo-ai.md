@@ -1,6 +1,6 @@
 # stackplus577/luminar-neo-ai
 
-⭐ 73 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/stackplus577/luminar-neo-ai) · [官网](https://stackplus577.github.io/luminar-neo-ai/) · 组织维护
+⭐ 180 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/stackplus577/luminar-neo-ai) · [官网](https://stackplus577.github.io/luminar-neo-ai/) · 组织维护
 
 **面向摄影爱好者的 Windows AI 照片编辑器参考文档**
 
@@ -47,12 +47,12 @@ Windows 平台的非破坏性照片编辑器参考页，围绕目录加图层栈
 ```mermaid
 xychart-beta
     title "stackplus577/luminar-neo-ai 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 79
-    line [6, 73, 73]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 197
+    line [6, 73, 180]
 ```
 
-2026-11-29 6 → 2026-12-01 73（+67）
+2026-11-29 6 → 2026-12-02 180（+174）
 
 
 ---

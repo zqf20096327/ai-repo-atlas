@@ -1,6 +1,6 @@
 # BuffMcBigHuge/ComfyClaw
 
-⭐ 18 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/BuffMcBigHuge/ComfyClaw) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-08-23 · [GitHub](https://github.com/BuffMcBigHuge/ComfyClaw) · 个人维护
 
 **ComfyUI 工作流的发现、检查与执行 CLI，供 LLM/脚本自动化调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BuffMcBigHuge/ComfyClaw 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-12-02"]
     y-axis "stars" 16 --> 19
-    line [18, 17, 18, 18]
+    line [18, 17, 18, 17]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 17（-1）
 
 
 ---

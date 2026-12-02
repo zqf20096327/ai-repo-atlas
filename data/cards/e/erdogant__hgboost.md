@@ -1,6 +1,6 @@
 # erdogant/hgboost
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/erdogant/hgboost) · [官网](http://erdogant.github.io/hgboost) · 个人维护
+⭐ 72 · Python · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/erdogant/hgboost) · [官网](http://erdogant.github.io/hgboost) · 个人维护
 
 **xgboost/catboost/lightboost 的贝叶斯超参数优化 Python 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erdogant/hgboost 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-10-29 71 → 2026-12-01 71（+0）
+2026-10-30 71 → 2026-12-02 72（+1）
 
 
 ---

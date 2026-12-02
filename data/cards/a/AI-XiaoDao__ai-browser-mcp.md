@@ -1,6 +1,6 @@
 # AI-XiaoDao/ai-browser-mcp
 
-⭐ 55 · C++ · MIT · 推送 2026-09-13 · [GitHub](https://github.com/AI-XiaoDao/ai-browser-mcp) · [官网](https://github.com/AI-XiaoDao/ai-browser-mcp#readme) · 个人维护 · 中文 README
+⭐ 54 · C++ · MIT · 推送 2026-09-13 · [GitHub](https://github.com/AI-XiaoDao/ai-browser-mcp) · [官网](https://github.com/AI-XiaoDao/ai-browser-mcp#readme) · 个人维护 · 中文 README
 
 **Windows 本地浏览器自动化 MCP 服务端，向 AI 助手暴露 334 个工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-XiaoDao/ai-browser-mcp 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 52 --> 56
-    line [54, 53, 55, 55]
+    line [54, 53, 55, 54]
 ```
 
-2026-10-29 54 → 2026-12-01 55（+1）
+2026-10-30 54 → 2026-12-02 54（+0）
 
 
 ---

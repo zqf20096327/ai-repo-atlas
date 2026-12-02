@@ -1,6 +1,6 @@
 # zt994451054/winston-shopper
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zt994451054/winston-shopper) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zt994451054/winston-shopper) · 个人维护 · 中文 README
 
 **AI 编程助手只读查询淘宝/京东/拼多多购物数据的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zt994451054/winston-shopper 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-25 3 → 2026-12-01 3（+0）
+2026-11-25 3 → 2026-12-02 4（+1）
 
 
 ---

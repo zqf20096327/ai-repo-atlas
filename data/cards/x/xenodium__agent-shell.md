@@ -1,10 +1,10 @@
 # xenodium/agent-shell
 
-⭐ 2,116 · Emacs Lisp · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
+⭐ 2,121 · Emacs Lisp · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/xenodium/agent-shell) · [官网](https://xenodium.com) · 个人维护
 
-**在 Emacs 中运行 AI coding agent 的 ACP 客户端**
+**在 Emacs 中接入 25 个 AI 编码 agent 的 ACP 客户端**
 
-agent-shell 是一个 Emacs 包（MELPA 发布），通过 Agent Client Protocol（ACP）在 Emacs 缓冲区中接入 AI coding agent，复用 Emacs 原有 buffer 与键绑定，不依赖终端模拟。README 列出当前支持 25 个 agent（Claude Agent、Codex、Gemini CLI、Goose、Cursor 等）及任意支持 ACP 的 agent。各 agent 需另行安装对应 CLI/适配器并置于 PATH，如 claude-agent-acp、codex-acp、goose、grok 等。依赖同作者的 acp.el 进行 ACP 通信，社区有二十余个扩展包。
+一个 Emacs 包（经 MELPA 分发），通过 Agent Client Protocol（ACP）在 Emacs 缓冲区内与 AI agent 会话，复用 Emacs 原生 buffer 与键位绑定，不使用终端模拟。当前列明支持 25 个 agent（Claude Agent、Codex、Gemini CLI、Goose、Cursor 等）及任何实现 ACP 的 agent；依赖配套包 acp.el 通信，各 agent 需在其外部安装对应 CLI 或 ACP 适配器并置于 PATH。围绕它已形成约 30 个第三方扩展包（通知、会话管理、Org 集成等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ agent-shell 是一个 Emacs 包（MELPA 发布），通过 Agent Client Protocol
 
 ## 能力要点
 
-- 通过 ACP 协议接入 25 个 agent 及任意兼容 ACP 的 agent
-- 在 Emacs 原生 buffer 与键绑定中运行，无终端模拟
-- 依赖 acp.el 与 agent 通信
-- 社区提供 20+ 扩展包（Docker 沙箱、通知、多 agent 协调等）
+- 通过 ACP 协议接入 25 个 agent，兼容任何实现 ACP 的 agent
+- 使用 Emacs 原生缓冲区与键位绑定，不依赖终端模拟
+- 依赖 acp.el 与 agent 通信，提供外部依赖安装指引
+- 拥有约 30 个第三方扩展包生态（sidebar、queue、workspace 等）
 
 ## 适用场景
 
-- 在 Emacs 工作流中直接与 Claude Agent、Codex 等 coding agent 交互
-- 统一界面管理多个 AI agent 会话
-- 通过 Org Babel 或 org-mode 扩展将 agent 会话纳入 Emacs 文档流程
+- 在 Emacs 中直接与 Claude Agent、Codex 等编码 agent 对话协作
+- 在熟悉的 Emacs 环境里统一管理多个 agent 会话
+- 接入任何实现了 ACP 协议的自选 agent
 
 ## 场景标签
 
@@ -45,14 +45,14 @@ agent-shell 是一个 Emacs 包（MELPA 发布），通过 Agent Client Protocol
 
 ```mermaid
 xychart-beta
-    title "xenodium/agent-shell 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1976 --> 2128
-    line [2000, 2008, 2016, 2021, 2022, 1988, 2042, 2046, 2048, 2051, 2054, 2055, 2058, 2061, 2067, 2072, 2079, 2088, 2093, 2095, 2100, 2106, 2111, 2112, 2116, 2116]
+    title "xenodium/agent-shell 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1975 --> 2134
+    line [2008, 2016, 2021, 2022, 1988, 2042, 2046, 2048, 2051, 2054, 2055, 2058, 2061, 2067, 2072, 2079, 2088, 2093, 2095, 2100, 2106, 2111, 2112, 2116, 2121]
 ```
 
-2026-10-29 2,000 → 2026-12-01 2,116（+116）
+2026-10-30 2,008 → 2026-12-02 2,121（+113）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `d2855f993900` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `cab2ed4ea882` · [字段定义](../../DATASET.md)*

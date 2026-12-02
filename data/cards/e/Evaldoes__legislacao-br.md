@@ -1,6 +1,6 @@
 # Evaldoes/legislacao-br
 
-⭐ 3 · TypeScript · CC0-1.0 · 推送 2026-11-09 · [GitHub](https://github.com/Evaldoes/legislacao-br) · 个人维护
+⭐ 3 · TypeScript · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/Evaldoes/legislacao-br) · 个人维护
 
 **为开发者提供 Markdown+Git 版本化的巴西联邦法律文本数据集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Evaldoes/legislacao-br 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-01"]
+    x-axis ["2026-11-19", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-19 3 → 2026-12-01 3（+0）
+2026-11-19 3 → 2026-12-02 3（+0）
 
 
 ---

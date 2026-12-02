@@ -1,6 +1,6 @@
 # aventisia/avintra
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/aventisia/avintra) · [官网](https://www.aventisia.com/avintra/) · 组织维护
+⭐ 3 · C# · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/aventisia/avintra) · [官网](https://www.aventisia.com/avintra/) · 组织维护
 
 **企业自托管平台：构建、运行并治理执行实际业务的 AI agents**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aventisia/avintra 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-01 3（+0）
+2026-11-28 3 → 2026-12-02 3（+0）
 
 
 ---

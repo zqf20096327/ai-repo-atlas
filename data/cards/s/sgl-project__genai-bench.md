@@ -1,6 +1,6 @@
 # sgl-project/genai-bench
 
-⭐ 337 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/genai-bench) · [官网](http://docs.sglang.ai/genai-bench/) · 组织维护
+⭐ 338 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/genai-bench) · [官网](http://docs.sglang.ai/genai-bench/) · 组织维护
 
 **面向 LLM 服务系统的 token 级性能基准测试工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sgl-project/genai-bench 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 331 --> 338
-    line [332, 333, 332, 335, 336, 337, 337]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 331 --> 339
+    line [332, 333, 332, 335, 336, 337, 338]
 ```
 
-2026-10-29 332 → 2026-12-01 337（+5）
+2026-10-30 332 → 2026-12-02 338（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # siropkin/budi
 
-⭐ 26 · Rust · MIT · 推送 2026-05-26 · [GitHub](https://github.com/siropkin/budi) · [官网](https://getbudi.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 AI 编码 agent 成本分析工具：追踪 token 与花费去向**
 
@@ -11,7 +11,7 @@ Rust 编写的 CLI 与守护进程，通过实时 tailing 各 AI 编码 agent �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

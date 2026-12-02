@@ -1,6 +1,6 @@
 # TaewoooPark/Agent-Blackbox
 
-⭐ 85 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/TaewoooPark/Agent-Blackbox) · [官网](https://www.npmjs.com/package/@taewooopark/agent-blackbox) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/TaewoooPark/Agent-Blackbox) · [官网](https://www.npmjs.com/package/@taewooopark/agent-blackbox) · 个人维护 · 中文 README
 
 **编程 agent 的本地飞行记录器：回放运行图并评分上下文开销**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TaewoooPark/Agent-Blackbox 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-23", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 78 --> 86
-    line [80, 81, 79, 83, 84, 85, 84, 85, 85]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-23", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 78 --> 87
+    line [80, 81, 79, 83, 84, 85, 84, 85, 86]
 ```
 
-2026-10-29 80 → 2026-12-01 85（+5）
+2026-10-30 80 → 2026-12-02 86（+6）
 
 
 ---

@@ -1,10 +1,10 @@
 # elastic/elastic-labs
 
-⭐ 1,141 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/elastic/elastic-labs) · 组织维护
+⭐ 1,141 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/elastic/elastic-labs) · 组织维护
 
-**Elastic 平台官方示例库：搜索/可观测/安全的 Notebook 与应用**
+**Elastic 官方示例库：搜索/可观测/安全场景的笔记本与应用**
 
-由 Elastic 搜索团队维护的可执行 Python Notebook、示例应用与资源集合，覆盖三大场景：搜索（向量数据库、kNN、混合搜索与 RRF、RAG 与聊天机器人、ELSER/E5 语义搜索、语义重排、学习排序）、可观测性（OpenTelemetry 埋点、ES|QL 日志分析、LLM 应用延迟/Token/成本监控）与安全（检测工程、威胁狩猎、提示注入检测）。含 Chatbot RAG 等三个示例应用，Notebook 可在 Colab 中运行，Apache 2.0 许可。
+Elastic 团队维护的可执行 Python notebook 与示例应用集合，覆盖 Elasticsearch 在搜索、安全、可观测性三类场景的使用方式。内容涉及向量数据库与混合检索（kNN、RRF）、RAG 与问答聊天应用、ELSER/E5 语义搜索、ES|QL 日志分析、LLM 应用监控及提示注入检测等。示例通过 Colab 浏览器环境或本地 notebook 运行，依赖用户的 Elasticsearch 部署；示例代码不含官方订阅支持服务。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 覆盖搜索/可观测/安全三大场景的可执行 Python Notebook 集合
-- 含 Chatbot RAG App、Internal Knowledge Search、Relevance Workbench 三个示例应用
-- LLM 应用监控（延迟、Token 用量、成本）与提示注入检测实验
-- 展示 Elasticsearch 与 OpenAI、Hugging Face、Cohere、Bedrock、Anthropic、LangChain 的连接方式
+- 可执行 Python notebook 覆盖搜索、可观测性、安全三类场景
+- 示例含向量检索、混合搜索（RRF）与 RAG 问答应用构建
+- 提供 LangChain、OpenAI、Anthropic、Cohere、Bedrock 集成示例
+- 含 LLM 应用监控与提示注入检测示例
 
 ## 适用场景
 
-- 学习用 Elasticsearch 构建混合搜索与 RAG 应用
-- 参考 OpenTelemetry 接入与 LLM 应用可观测性方案
-- 复现安全检测工程与威胁狩猎技术
+- 在 Elasticsearch 上学习向量搜索与混合检索
+- 用示例 notebook 搭建 RAG 问答或聊天应用
+- 练习 ES|QL 做日志分析与威胁狩猎
+- 测试 LLM 应用的监控与提示注入检测
 
 ## 场景标签
 
-`RAG` `语义搜索` `LLM 可观测性` `聊天机器人` · 领域:对话与助手
+`RAG` `语义搜索` `向量数据库` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: This repo contains executable Python notebooks, sample apps, and resources for testing out the Elastic platform acro
-> L44: The `notebooks` folder contains a range of executable Python notebooks, so you can test these features out for your
+> L45: The `notebooks` folder contains a range of executable Python notebooks, so you can test these features out for your
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "elastic/elastic-labs 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-30", "2026-12-02"]
     y-axis "stars" 1139 --> 1142
     line [1141, 1140, 1141, 1140, 1141, 1140, 1141, 1141]
 ```
 
-2026-10-29 1,141 → 2026-12-01 1,141（+0）
+2026-10-30 1,141 → 2026-12-02 1,141（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `5c1df5bf6645` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `656d57a37123` · [字段定义](../../DATASET.md)*

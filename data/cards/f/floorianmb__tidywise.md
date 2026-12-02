@@ -1,6 +1,6 @@
 # floorianmb/tidywise
 
-⭐ 10 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/floorianmb/tidywise) · 个人维护 · 中文 README
+⭐ 11 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/floorianmb/tidywise) · 个人维护 · 中文 README
 
 **macOS 用户：用本地模型把散落文件自动归类到主题文件夹**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "floorianmb/tidywise 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 2 --> 11
-    line [3, 9, 10, 10]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 2 --> 12
+    line [3, 9, 10, 11]
 ```
 
-2026-11-26 3 → 2026-12-01 10（+7）
+2026-11-26 3 → 2026-12-02 11（+8）
 
 
 ---

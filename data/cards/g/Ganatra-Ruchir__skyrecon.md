@@ -1,6 +1,6 @@
 # Ganatra-Ruchir/skyrecon
 
-⭐ 13 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Ganatra-Ruchir/skyrecon) · [官网](https://skyrecon-neon.vercel.app) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Ganatra-Ruchir/skyrecon) · [官网](https://skyrecon-neon.vercel.app) · 个人维护
 
 **威胁情报与检测平台：加密库上做 IOC 提取、规则检测与异常发现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ganatra-Ruchir/skyrecon 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

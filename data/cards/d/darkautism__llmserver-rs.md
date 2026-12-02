@@ -1,6 +1,6 @@
 # darkautism/llmserver-rs
 
-⭐ 26 · Rust · 推送 2026-11-27 · [GitHub](https://github.com/darkautism/llmserver-rs) · 个人维护
+⭐ 26 · Rust · 推送 2026-11-30 · [GitHub](https://github.com/darkautism/llmserver-rs) · 个人维护
 
 **在 RK3588 NPU 上运行 LLM 的 OpenAI 风格 API 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "darkautism/llmserver-rs 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-28", "2026-12-02"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-10-29 25 → 2026-12-01 26（+1）
+2026-10-30 25 → 2026-12-02 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wenmo-yu/careerlens
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wenmo-yu/careerlens) · [官网](https://wenmo-yu.github.io/careerlens/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **证据驱动的职业决策 Agent：简历/JD 匹配可回查**
 
@@ -11,7 +11,7 @@ CareerLens 是面向求职者的职业决策 Agent 应用：把简历、自述�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

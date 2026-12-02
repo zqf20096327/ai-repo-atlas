@@ -1,6 +1,6 @@
 # fuma-nama/shark-chat-js
 
-⭐ 173 · TypeScript · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/fuma-nama/shark-chat-js) · [官网](https://shark-chat.vercel.app) · 个人维护
+⭐ 172 · TypeScript · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/fuma-nama/shark-chat-js) · [官网](https://shark-chat.vercel.app) · 个人维护
 
 **Next.js 全栈聊天应用，内置 AI 机器人与消息写作辅助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fuma-nama/shark-chat-js 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 171 --> 174
-    line [172, 173, 173]
+    line [172, 173, 172]
 ```
 
-2026-10-29 172 → 2026-12-01 173（+1）
+2026-10-30 172 → 2026-12-02 172（+0）
 
 
 ---

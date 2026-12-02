@@ -1,6 +1,6 @@
 # siamcafe/bomllm
 
-⭐ 48 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/siamcafe/bomllm) · [官网](https://huggingface.co/bomllm/turbo-thai-config) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/siamcafe/bomllm) · [官网](https://huggingface.co/bomllm/turbo-thai-config) · 个人维护
 
 **个人自托管泰语 AI 基础设施：8 机集群的配置、规则与运维文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "siamcafe/bomllm 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-01"]
-    y-axis "stars" 41 --> 49
-    line [43, 42, 43, 48, 48]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-02"]
+    y-axis "stars" 41 --> 50
+    line [43, 42, 43, 48, 49]
 ```
 
-2026-10-29 43 → 2026-12-01 48（+5）
+2026-10-30 43 → 2026-12-02 49（+6）
 
 
 ---

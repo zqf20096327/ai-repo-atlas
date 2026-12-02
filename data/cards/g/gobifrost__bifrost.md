@@ -1,6 +1,6 @@
 # gobifrost/bifrost
 
-⭐ 75 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/gobifrost/bifrost) · [官网](https://gobifrost.com) · 个人维护
+⭐ 76 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/gobifrost/bifrost) · [官网](https://gobifrost.com) · 个人维护
 
 **面向 MSP 的开源多租户自动化集成平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gobifrost/bifrost 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 65 --> 76
-    line [71, 72, 73, 74, 66, 75, 74, 75, 75]
+    title "gobifrost/bifrost 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 65 --> 77
+    line [72, 73, 74, 66, 75, 74, 75, 76]
 ```
 
-2026-10-29 71 → 2026-12-01 75（+4）
+2026-10-30 72 → 2026-12-02 76（+4）
 
 
 ---

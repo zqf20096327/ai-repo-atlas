@@ -1,6 +1,6 @@
 # mittalsonal/AI-Second-Brain
 
-⭐ 10 · TypeScript · 推送 2026-06-16 · [GitHub](https://github.com/mittalsonal/AI-Second-Brain) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人 AI 知识助手：基于 RAG 回答笔记与文档问题**
 

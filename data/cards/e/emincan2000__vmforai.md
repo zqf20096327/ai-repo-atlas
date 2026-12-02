@@ -1,6 +1,6 @@
 # emincan2000/vmforai
 
-⭐ 3 · Shell · MIT · 推送 2026-11-27 · [GitHub](https://github.com/emincan2000/vmforai) · [官网](vmforai.is-cool.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 AI 编码代理放进虚拟机沙箱运行，一条命令可撤销**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

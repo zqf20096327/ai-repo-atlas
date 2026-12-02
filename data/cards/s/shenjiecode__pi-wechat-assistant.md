@@ -1,6 +1,6 @@
 # shenjiecode/pi-wechat-assistant
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shenjiecode/pi-wechat-assistant) · [官网](https://www.npmjs.com/package/pi-wechat-assistant) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shenjiecode/pi-wechat-assistant) · [官网](https://www.npmjs.com/package/pi-wechat-assistant) · 个人维护 · 中文 README
 
 **微信桥接扩展：在微信中继续 pi 会话**
 
@@ -45,12 +45,12 @@ pi 的微信扩展：通过微信向运行中的 pi 会话发送任务、图片�
 ```mermaid
 xychart-beta
     title "shenjiecode/pi-wechat-assistant 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 19 --> 25
-    line [20, 22, 23, 24, 24]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 19 --> 27
+    line [20, 22, 23, 24, 26]
 ```
 
-2026-10-29 20 → 2026-12-01 24（+4）
+2026-10-30 20 → 2026-12-02 26（+6）
 
 
 ---

@@ -44,12 +44,12 @@ ICML 2024 论文 Visual-Text Cross Alignment 的官方实现。方法将输入�
 ```mermaid
 xychart-beta
     title "JinhaoLee/WCA 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Eileenes/pi-desktop
 
-⭐ 27 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Eileenes/pi-desktop) · [官网](https://eileenes.github.io/pi-desktop/) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Eileenes/pi-desktop) · [官网](https://eileenes.github.io/pi-desktop/) · 个人维护 · 中文 README
 
 **基于 Pi 的 Electron 桌面编程代理客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Eileenes/pi-desktop 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-01"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-10-30 27 → 2026-12-01 27（+0）
+2026-10-30 27 → 2026-12-02 28（+1）
 
 
 ---

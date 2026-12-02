@@ -1,6 +1,6 @@
 # enwove/flyx
 
-⭐ 161 · C++ · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
+⭐ 204 · C++ · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
 **零依赖单文件本地 LLM 推理引擎，提供 OpenAI/Anthropic 兼容 API**
 
@@ -47,12 +47,12 @@ FLYX 是一个零依赖的本地 LLM 推理引擎，打包为约 58 MB 的 Windo
 ```mermaid
 xychart-beta
     title "enwove/flyx 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 3 --> 175
-    line [17, 37, 56, 111, 131, 161, 161]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 222
+    line [17, 37, 56, 111, 131, 161, 204]
 ```
 
-2026-11-25 17 → 2026-12-01 161（+144）
+2026-11-25 17 → 2026-12-02 204（+187）
 
 
 ---

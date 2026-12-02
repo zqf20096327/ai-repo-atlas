@@ -1,6 +1,6 @@
 # Dicklesworthstone/jeffreysprompts.com
 
-⭐ 120 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Dicklesworthstone/jeffreysprompts.com) · [官网](https://jeffreyspromptscom.vercel.app) · 个人维护
+⭐ 120 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Dicklesworthstone/jeffreysprompts.com) · [官网](https://jeffreyspromptscom.vercel.app) · 个人维护
 
 **面向 AI 编程 agent 的提示词策展平台，提供浏览/复制/导出与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/jeffreysprompts.com 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
     y-axis "stars" 117 --> 121
     line [118, 119, 120, 120]
 ```
 
-2026-10-29 118 → 2026-12-01 120（+2）
+2026-10-30 118 → 2026-12-02 120（+2）
 
 
 ---

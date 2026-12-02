@@ -1,6 +1,6 @@
 # benjiyaya/ComfyUI-ReaVideoBreakdown
 
-⭐ 173 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown) · 个人维护 · 中文 README
+⭐ 176 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown) · 个人维护 · 中文 README
 
 **ComfyUI 节点：逐镜头解析视频并生成文生视频提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "benjiyaya/ComfyUI-ReaVideoBreakdown 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 188
-    line [14, 113, 149, 160, 168, 171, 173, 173]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 192
+    line [14, 113, 149, 160, 168, 171, 173, 176]
 ```
 
-2026-11-23 14 → 2026-12-01 173（+159）
+2026-11-23 14 → 2026-12-02 176（+162）
 
 
 ---

@@ -1,6 +1,6 @@
 # Quat3rnion/halogen-dashboard
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Quat3rnion/halogen-dashboard) · 个人维护
+⭐ 36 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Quat3rnion/halogen-dashboard) · 个人维护
 
 **Halogen LLM 推理服务器的实时监控仪表盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Quat3rnion/halogen-dashboard 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 11 --> 37
-    line [15, 16, 18, 13, 26, 28, 31, 32, 34, 35, 35]
+    title "Quat3rnion/halogen-dashboard 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 11 --> 38
+    line [16, 18, 13, 26, 28, 31, 32, 34, 35, 36]
 ```
 
-2026-10-29 15 → 2026-12-01 35（+20）
+2026-10-30 16 → 2026-12-02 36（+20）
 
 
 ---

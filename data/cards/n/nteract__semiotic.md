@@ -1,10 +1,10 @@
 # nteract/semiotic
 
-⭐ 2,719 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
+⭐ 2,719 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
 
-**面向 AI 辅助开发的 React 数据可视化组件库**
+**面向 AI 辅助开发的 React 数据可视化库**
 
-React 数据可视化库，覆盖 XY、分类、网络、地理、实时、物理等图表族，统一以 accessor 驱动的 prop API 使用。为 AI 辅助开发提供配套机制：机器可读的组件 prop schema、面向 LLM 的能力目录入口（semiotic/ai）、MCP 服务器、CLI 校验工具（typo 提示与反模式检测）、diagnoseConfig/auditData 诊断函数，以及 AGENTS.md/llms.txt 等面向编码代理的文档。要求 React 18.1+ 或 19；地理示例需可选的 world-atlas peer 依赖。
+Semiotic 是一个 React 数据可视化库，覆盖 XY、分类、网络、地理、实时、物理等九大类图表组件，支持流式数据 ref 推送渲染与 LinkedCharts 跨图联动。面向 AI 辅助开发场景提供 schema 化组件目录（semiotic/ai）、MCP 服务器、CLI 校验工具、anti-pattern 诊断函数，以及 AGENTS.md 与 llms.txt 等机器可读文档；另支持将 Vega-Lite 规格翻译为 Semiotic 图表。通过 npm 安装，依赖 React 18.1+ 或 19。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ React 数据可视化库，覆盖 XY、分类、网络、地理、实时、物�
 
 ## 能力要点
 
-- 按图表族组织的 React 组件（XY/分类/网络/地理/实时/物理等）
-- semiotic/ai 提供 schema 支撑的图表能力目录，面向 LLM 代码生成
-- semiotic-mcp MCP 服务器支持在任意 MCP 客户端中做工具化图表渲染
-- diagnoseConfig 与 auditData 提供反模式与数值预检诊断
+- 九大类图表组件：XY/分类/网络/地理/实时/物理等
+- 提供 semiotic-mcp MCP 服务器供 MCP 客户端工具化渲染图表
+- ai/schema.json 提供全组件机器可读 prop schema
+- diagnoseConfig 与 auditData 提供反模式检测与数值预检
 
 ## 适用场景
 
-- 在 React 应用中绘制折线、柱状、网络图与地理可视化
-- 构建基于流式数据的实时监控仪表盘
-- 借助 MCP 服务器让编码代理生成并校验图表配置
-- 将 Vega-Lite 规格转换为 Semiotic 图表
+- 在 React 应用中构建实时监控仪表盘与联动视图
+- 让编码助手生成并校验图表配置
+- 将现有 Vega-Lite 规格迁移为 Semiotic 图表
+- 构建网络关系与地理可视化
 
 ## 场景标签
 
- · 领域:前端开发/数据可视化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: A React data visualization library designed for AI-assisted development and streaming data.
-> L194: Semiotic is a data visualization library for React that combines broad chart
+> L203: Semiotic provides a workflow for generating, checking and repairing chart
 > L207: - **`semiotic/ai`** — a single import with the schema-backed chart capability catalog (XY, ordinal, network, realt
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nteract/semiotic 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-01"]
+    title "nteract/semiotic 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02"]
     y-axis "stars" 2715 --> 2720
-    line [2716, 2717, 2716, 2717, 2716, 2718, 2719, 2719]
+    line [2717, 2716, 2717, 2716, 2718, 2719, 2719]
 ```
 
-2026-10-29 2,716 → 2026-12-01 2,719（+3）
+2026-10-30 2,717 → 2026-12-02 2,719（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `63084ebfd19d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `6f4fbbcdf807` · [字段定义](../../DATASET.md)*

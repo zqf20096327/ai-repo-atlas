@@ -1,6 +1,6 @@
 # Jathurshan0330/Cross-Modal-Transformer
 
-⭐ 77 · Jupyter Notebook · 推送 2026-02-12 · [GitHub](https://github.com/Jathurshan0330/Cross-Modal-Transformer) · 组织维护
+⭐ 76 · Jupyter Notebook · 推送 2026-02-12 · [GitHub](https://github.com/Jathurshan0330/Cross-Modal-Transformer) · 组织维护
 
 **科研用：跨模态 Transformer 睡眠分期分类与可解释性实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Jathurshan0330/Cross-Modal-Transformer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 75 --> 78
+    line [77, 76]
 ```
 
-2026-10-29 77 → 2026-12-01 77（+0）
+2026-10-30 77 → 2026-12-02 76（-1）
 
 
 ---

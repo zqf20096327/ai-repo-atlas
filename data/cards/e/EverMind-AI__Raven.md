@@ -1,16 +1,16 @@
 # EverMind-AI/Raven
 
-⭐ 6,364 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护 · 中文 README
+⭐ 6,380 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/EverMind-AI/Raven) · [官网](https://raven.evermind.ai) · 组织维护
 
-**多智能体编排平台：调度内置与第三方 agent 完成复杂任务**
+**多智能体编排平台：协调多个 agent 完成复杂任务**
 
-Raven 以 Host Agent 形式生成 DAG 并编排多个专用 agent，内置 Raven-Research（深度研究与文献综述）、Raven-Code（代码开发与调试）、Raven-Design（幻灯片与视觉设计）、Raven-Oncall（无人值守工作流自动化）四类 agent，通过 EverOS 在会话间携带记忆与上下文。运行时自进化机制将 agent 循环拆分为 Memory/Planning/Capability/Action 四个模块，由实验性的 Curator 工具提出、验证并安装改动。可通过 ACP、CLI 或 OpenAI 兼容 API 接入 16 个第三方 agent 预设。提供 Linux/macOS/WSL2 脚本、Windows PowerShell、Docker Compose 与源码安装途径。
+Raven 是一个多智能体编排系统，以 Host Agent 身份将内置与第三方 agent 组成 DAG 工作流。内置 Raven-Research、Raven-Code、Raven-Design、Raven-Oncall 四个 agent，分别承担研究、编码、视觉设计与无人值守自动化。架构上把 agent 循环拆为 Memory/Planning/Capability/Action 四个策略模块，实验性的 Curator 工具对 harness 做验证后迭代改进；EverOS 提供跨会话记忆。安装支持脚本、Docker 容器与源码方式，通过 ACP、CLI 或 OpenAI 兼容 API 接入 17 种第三方 agent。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@ Raven 以 Host Agent 形式生成 DAG 并编排多个专用 agent，内置 Raven
 
 ## 能力要点
 
-- 生成 DAG 编排多 agent，内置研究/代码/设计/值守四类 agent
-- 运行时自进化：Curator 迭代改写四个策略模块并经验证后安装
-- 通过 ACP/CLI/OpenAI 兼容 API 接入 16 个第三方 agent 预设
-- 多 agent 轨迹可视化：按时间线展示每步执行
+- 一个界面编排多个专项 agent，自动生成任务 DAG
+- 内置研究、编码、设计、值守自动化四个 agent
+- ACP/CLI/OpenAI 兼容 API 三种方式接入第三方 agent，含 17 个预设
+- 实验性 Curator 对 agent harness 做验证后迭代更新
 
 ## 适用场景
 
-- 从任务目标到交付物由多 agent 团队自主完成研究、开发与设计
-- 无人值守运行实验、优化与持续监控类工作流
-- 在统一界面中调度 Claude Code、DeepSeek 等第三方 agent
-- 跨会话保留记忆与上下文的持久化助手
+- 让多个专项 agent 协作完成从需求到交付的完整项目
+- 长时间无人值守跑实验与优化任务
+- 接入自己已有的 agent 统一编排与调度
+- 用 Curator 持续改进某个 agent 的工作策略
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `科研工具` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L23:  One Surface, All Agents: Raven generates DAGs and orchestrates multiple specialized agents for complex tasks.
-> L153: Raven can connect to and orchestrate agents via ACP, CLI, or OpenAI-compatible APIs, with presets for 16 **third-p
+> L153: Raven can connect to and orchestrate agents via ACP, CLI, or OpenAI-compatible APIs, with presets for 17 **third-p
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EverMind-AI/Raven 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 5719 --> 6422
-    line [5882, 5897, 5919, 5939, 5958, 5777, 6114, 6146, 6159, 6181, 6191, 6197, 6216, 6226, 6239, 6252, 6263, 6275, 6286, 6291, 6306, 6322, 6330, 6343, 6355, 6364, 6364]
+    title "EverMind-AI/Raven 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 5717 --> 6440
+    line [5897, 5919, 5939, 5958, 5777, 6114, 6146, 6159, 6181, 6191, 6197, 6216, 6226, 6239, 6252, 6263, 6275, 6286, 6291, 6306, 6322, 6330, 6343, 6355, 6364, 6380]
 ```
 
-2026-10-29 5,882 → 2026-12-01 6,364（+482）
+2026-10-30 5,897 → 2026-12-02 6,380（+483）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `859d4f5c9891` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `95042f0d6e49` · [字段定义](../../DATASET.md)*

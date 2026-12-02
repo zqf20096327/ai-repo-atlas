@@ -1,6 +1,6 @@
 # jyjeanne/crustly
 
-⭐ 28 · Rust · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
+⭐ 28 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
 
 **终端 AI 编程助手：Rust 实现，支持本地 LLM 离线运行**
 
@@ -47,12 +47,12 @@ Rust 编写的终端 AI 编程助手，是 Crush 的重实现（自称 95%+ 功�
 ```mermaid
 xychart-beta
     title "jyjeanne/crustly 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-19", "2026-11-26", "2026-12-02"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-10-29 26 → 2026-12-01 28（+2）
+2026-10-30 26 → 2026-12-02 28（+2）
 
 
 ---

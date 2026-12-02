@@ -46,12 +46,12 @@ Tauri v2 插件与配套 Rust crate（device-ai），把操作系统内置的 AI
 ```mermaid
 xychart-beta
     title "hypothesi/tauri-plugin-device-ai-apis 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-29 15 → 2026-12-01 15（+0）
+2026-11-29 15 → 2026-12-02 15（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Nanochat 的研究分支，在 Transformer 注意力中引入仿生状态机制�
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/bio_inspired_nanochat 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-10-29 62 → 2026-12-01 63（+1）
+2026-10-30 62 → 2026-12-02 63（+1）
 
 
 ---

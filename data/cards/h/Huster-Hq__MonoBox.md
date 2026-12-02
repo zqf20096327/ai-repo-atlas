@@ -1,6 +1,6 @@
 # Huster-Hq/MonoBox
 
-⭐ 25 · Python · 推送 2025-12-05 · [GitHub](https://github.com/Huster-Hq/MonoBox) · [官网](https://arxiv.org/abs/2404.01188) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AAAI 2025 框标注息肉分割方法：单调性约束容忍松框标注**
 

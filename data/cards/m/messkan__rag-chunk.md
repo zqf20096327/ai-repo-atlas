@@ -1,6 +1,6 @@
 # messkan/rag-chunk
 
-⭐ 121 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/messkan/rag-chunk) · 个人维护
+⭐ 122 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/messkan/rag-chunk) · 个人维护
 
 **Markdown 文档 RAG 分块策略的测试与基准 CLI 工具**
 
@@ -45,12 +45,12 @@ Python 命令行工具，面向构建 RAG 管道的开发者：解析并清洗 M
 ```mermaid
 xychart-beta
     title "messkan/rag-chunk 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 120 --> 123
+    line [121, 122]
 ```
 
-2026-10-29 121 → 2026-12-01 121（+0）
+2026-10-30 121 → 2026-12-02 122（+1）
 
 
 ---

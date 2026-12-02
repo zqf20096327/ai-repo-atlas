@@ -1,6 +1,6 @@
 # lidaoyang/dot-chat
 
-⭐ 33 · Java · MulanPSL-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/lidaoyang/dot-chat) · 个人维护 · 中文 README
+⭐ 33 · Java · MulanPSL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lidaoyang/dot-chat) · 个人维护 · 中文 README
 
 **Web 版仿微信聊天软件，接入 DeepSeek AI 智能回复**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lidaoyang/dot-chat 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-12-02"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-10-29 31 → 2026-12-01 33（+2）
+2026-10-30 31 → 2026-12-02 33（+2）
 
 
 ---

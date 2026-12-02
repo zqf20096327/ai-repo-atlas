@@ -1,6 +1,6 @@
 # mockxing/weread2brief
 
-⭐ 7 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/mockxing/weread2brief) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/mockxing/weread2brief) · 个人维护 · 中文 README
 
 **把微信读书书架里的公众号文章抓取并提炼成每日简报**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mockxing/weread2brief 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-08 4 → 2026-12-01 7（+3）
+2026-11-08 4 → 2026-12-02 8（+4）
 
 
 ---

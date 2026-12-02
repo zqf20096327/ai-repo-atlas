@@ -1,6 +1,6 @@
 # xianyu-sheng/Xenon
 
-⭐ 55 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
 **可验证交付的 AI 编码代理框架：让"完成"可核查**
 
@@ -46,12 +46,12 @@ Xenon 是一个 Python 编写的 AI 编码代理 harness，围绕单循环内核
 ```mermaid
 xychart-beta
     title "xianyu-sheng/Xenon 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-02"]
     y-axis "stars" 53 --> 57
     line [56, 54, 56, 55, 56, 55, 55]
 ```
 
-2026-10-29 56 → 2026-12-01 55（-1）
+2026-10-30 56 → 2026-12-02 55（-1）
 
 
 ---

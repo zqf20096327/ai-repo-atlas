@@ -1,6 +1,6 @@
 # kianxyzw/comfyui-model-linker
 
-⭐ 72 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kianxyzw/comfyui-model-linker) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kianxyzw/comfyui-model-linker) · 个人维护
 
 **ComfyUI 扩展：为工作流缺失模型做模糊匹配重链与下载**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kianxyzw/comfyui-model-linker 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 68 --> 73
     line [69, 70, 69, 71, 72, 72]
 ```
 
-2026-10-29 69 → 2026-12-01 72（+3）
+2026-10-30 69 → 2026-12-02 72（+3）
 
 
 ---

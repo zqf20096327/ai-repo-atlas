@@ -1,6 +1,6 @@
 # hackingmaterials/matminer
 
-⭐ 633 · HTML · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/hackingmaterials/matminer) · [官网](https://hackingmaterials.github.io/matminer/) · 组织维护
+⭐ 633 · HTML · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hackingmaterials/matminer) · [官网](https://hackingmaterials.github.io/matminer/) · 组织维护
 
 **材料科学领域的数据挖掘 Python 工具库**
 
@@ -44,12 +44,12 @@ matminer 是一个用于材料科学领域数据挖掘的 Python 库，支持 Py
 ```mermaid
 xychart-beta
     title "hackingmaterials/matminer 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
     y-axis "stars" 621 --> 634
     line [623, 624, 622, 624, 627, 628, 629, 631, 632, 633, 633]
 ```
 
-2026-10-29 623 → 2026-12-01 633（+10）
+2026-10-30 623 → 2026-12-02 633（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # ulsreall/web3-agent-kit
 
-⭐ 23 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ulsreall/web3-agent-kit) · [官网](https://web3agentkit.site/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ulsreall/web3-agent-kit) · [官网](https://web3agentkit.site/) · 个人维护
 
 **构建区块链交互 AI Agent 的 Python 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ulsreall/web3-agent-kit 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-01"]
+    title "ulsreall/web3-agent-kit 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-02"]
     y-axis "stars" 19 --> 24
-    line [20, 21, 20, 21, 22, 23, 23]
+    line [21, 20, 21, 22, 23, 23]
 ```
 
-2026-10-29 20 → 2026-12-01 23（+3）
+2026-10-30 21 → 2026-12-02 23（+2）
 
 
 ---

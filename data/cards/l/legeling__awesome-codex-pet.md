@@ -1,10 +1,10 @@
 # legeling/awesome-codex-pet
 
-⭐ 1,308 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
+⭐ 1,314 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
 
-**给 Codex 用户安装社区像素桌宠的画廊目录**
+**为 Codex 用户提供的社区桌宠图鉴：浏览、一键安装像素宠物**
 
-社区制作的 Codex 宠物资源目录，收录 386 个宠物、11 个分类（游戏角色/动漫角色/原创角色等），每个宠物以 pets/<slug>/ 目录打包（submission.json + pet.json + spritesheet.webp）。通过 npx @legeling/codex-pet 一条命令安装，无需克隆仓库；安装时校验清单与 SHA-256 哈希、先暂存后激活，默认写入 ~/.codex/pets/。宠物分 v1/v2 两版图集规格，v2 支持朝向观看动画；代码 MIT、素材 CC BY-NC 4.0。
+面向 Codex 桌面宠物的社区画廊与源目录仓库，收录 388 个宠物包、分 11 类（游戏/动漫/原创/吉祥物等），配套网站 codexpet.top 提供动画预览、创作者署名、周排行与社区统计。每个宠物是一个包含 submission.json、pet.json 与 spritesheet.webp 的可分享包，支持 v1（9 行动画）与 v2（含 16 向注视）两种规格。通过 npx 一条命令安装，无需 clone 仓库，安装器校验清单与 SHA-256 哈希，代码 MIT、素材 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 386 个宠物、11 类目录，带动画预览与创作者署名
-- npx 一条命令安装，跨 macOS/Linux/Windows，含哈希校验
-- v2 图集规格支持 16 个朝向的观看动画
-- 免费角色点单：提交角色由社区贡献者志愿制作
+- 388 个社区宠物、11 个分类，含动画预览与创作者署名
+- npx 一条命令安装，支持 macOS / Linux / Windows
+- 安装器校验清单与 SHA-256，支持 --force 与可复现安装
+- 宠物包分 v1/v2 规格，v2 含 16 个注视方向
 
 ## 适用场景
 
-- 为 Codex CLI 换一个喜欢的像素桌宠
-- 不克隆仓库直接按宠物 ID 安装
-- 提交新角色给社区贡献者志愿制作
+- 给 Codex 终端挑选并一键安装喜欢的角色桌宠
+- 浏览动画预览后按分类、周排行发现社区宠物
+- 提交想要的角色，由社区贡献者认领制作
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L7:  Awesome Codex Pet is a free community pet gallery. Browse complete animations like a pet store, install a favorite 
-> L13: pets: 386 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
-> L22: - **AI-first contributions** — contributors can create, repair, and submit pets with Codex; advanced contributors c
+> L13: pets: 388 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
+> L55: npx --yes @legeling/codex-pet install firefly--lingxiaotian
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "legeling/awesome-codex-pet 星数(近 24 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1164 --> 1321
-    line [1205, 1212, 1221, 1227, 1177, 1263, 1274, 1277, 1278, 1279, 1281, 1284, 1287, 1291, 1292, 1294, 1297, 1298, 1299, 1302, 1306, 1307, 1308, 1308]
+    title "legeling/awesome-codex-pet 星数(近 23 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1164 --> 1327
+    line [1212, 1221, 1227, 1177, 1263, 1274, 1277, 1278, 1279, 1281, 1284, 1287, 1291, 1292, 1294, 1297, 1298, 1299, 1302, 1306, 1307, 1308, 1314]
 ```
 
-2026-10-29 1,205 → 2026-12-01 1,308（+103）
+2026-10-30 1,212 → 2026-12-02 1,314（+102）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `e085dea8a445` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 low · 依据 README sha `d700bf4647f5` · [字段定义](../../DATASET.md)*

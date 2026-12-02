@@ -1,6 +1,6 @@
 # Project-MONAI/monai-deploy-app-sdk
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/Project-MONAI/monai-deploy-app-sdk) · 组织维护
+⭐ 146 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Project-MONAI/monai-deploy-app-sdk) · 组织维护
 
 **医疗影像 AI 推理应用的开发打包框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Project-MONAI/monai-deploy-app-sdk 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-15", "2026-12-02"]
     y-axis "stars" 143 --> 147
     line [144, 145, 146, 146]
 ```
 
-2026-10-29 144 → 2026-12-01 146（+2）
+2026-10-30 144 → 2026-12-02 146（+2）
 
 
 ---

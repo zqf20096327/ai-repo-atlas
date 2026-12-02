@@ -1,10 +1,10 @@
 # amitshekhariitbhu/machine-learning-interview-questions
 
-⭐ 468 · Markdown · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 468 · Markdown · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**机器学习面试问答速查表，面向 AI/ML 相关求职者**
+**机器学习面试问答速查表，面向 AI/ML 求职者**
 
-由 Outcome School 创始人 Amit Shekhar 维护的机器学习面试题清单，按 AI Engineering（LLM、RAG、MCP、Agent、微调、量化）、机器学习基础、算法、数据预处理与特征工程、优化、深度学习等主题组织问题，每题附带指向其博客文章的答案链接，声明会持续更新。适合准备机器学习、深度学习、MLOps 等岗位面试的读者查阅；内容为问答式知识整理，答案需跳转外部文章获取。
+由 Outcome School 创始人 Amit Shekhar 维护的面试问答清单：按 AI 工程（LLM/RAG/MCP/Agent/微调/量化）、机器学习基础、算法、特征工程、优化、深度学习等主题组织问题，每题链接到外部文章答案。覆盖强化学习、Transformer、VAE/GAN、超参数调优等题目，声明会持续更新新增问答。内容为纯文档形式，无代码与安装步骤。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 按 AI Engineering、ML 基础、算法、特征工程、优化、深度学习等主题组织的面试题清单
-- 每题附指向博客文章的答案链接
-- 覆盖 LLM、RAG、MCP、Agent、微调、量化等 AI Engineering 主题
-- 声明持续更新新问题与答案
+- 按 AI 工程/ML 基础/算法/特征工程/优化/深度学习分类的问答清单
+- AI 工程部分覆盖 LLM、RAG、MCP、Agent、Fine-tuning、Quantization
+- 每题附外部文章形式的答案链接
+- 声明持续更新问答内容
 
 ## 适用场景
 
-- 准备机器学习工程师面试时系统复习知识点
-- 准备 AI/GenAI/MLOps 岗位面试问答
-- 查找某个概念（如 KL 散度、批归一化）的讲解文章
+- 准备 AI 工程师/ML 工程师/MLOps 等岗位面试
+- 按主题清单自查机器学习知识盲区
+- 复习强化学习与深度学习核心概念
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: # Machine Learning Interview Questions and Answers
+> L5: > Machine Learning Interview Questions and Answers - Your Cheat Sheet For Machine Learning Interview
 > L53: ### Fundamentals of Machine Learning
+> L214: ### Deep Learning
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/machine-learning-interview-questions 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
+    title "amitshekhariitbhu/machine-learning-interview-questions 星数(近 14 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
     y-axis "stars" 444 --> 470
-    line [450, 452, 446, 454, 455, 456, 458, 459, 460, 462, 464, 466, 467, 468, 468]
+    line [452, 446, 454, 455, 456, 458, 459, 460, 462, 464, 466, 467, 468, 468]
 ```
 
-2026-10-29 450 → 2026-12-01 468（+18）
+2026-10-30 452 → 2026-12-02 468（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8f925de0362c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `645b4ddcb8fc` · [字段定义](../../DATASET.md)*

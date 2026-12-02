@@ -1,6 +1,6 @@
 # gr-ant/Topwater
 
-⭐ 3 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gr-ant/Topwater) · [官网](https://gr-ant.github.io/Topwater/) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gr-ant/Topwater) · [官网](https://gr-ant.github.io/Topwater/) · 个人维护
 
 **为 LLM agent 提供单个 bash 工具的进程内模拟 Linux 沙箱**
 
@@ -47,12 +47,12 @@ Topwater 在应用程序进程内解释一个 Ubuntu 风格的 shell：内存文
 ```mermaid
 xychart-beta
     title "gr-ant/Topwater 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-01 3（+0）
+2026-11-29 3 → 2026-12-02 3（+0）
 
 
 ---

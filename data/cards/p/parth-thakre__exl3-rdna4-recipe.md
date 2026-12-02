@@ -1,6 +1,6 @@
 # parth-thakre/exl3-rdna4-recipe
 
-⭐ 14 · Shell · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipe) · 个人维护
+⭐ 15 · Shell · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipe) · 个人维护
 
 **在 AMD RX 9070 XT 上本地运行 Qwen3.8-27B 的配置方案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "parth-thakre/exl3-rdna4-recipe 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 4 --> 15
-    line [7, 8, 9, 5, 11, 12, 13, 14, 14]
+    title "parth-thakre/exl3-rdna4-recipe 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 4 --> 16
+    line [8, 9, 5, 11, 12, 13, 14, 15]
 ```
 
-2026-10-29 7 → 2026-12-01 14（+7）
+2026-10-30 8 → 2026-12-02 15（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # ryderderder/orchestrator
 
-⭐ 13 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/ryderderder/orchestrator) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-08-09 · [GitHub](https://github.com/ryderderder/orchestrator) · 个人维护
 
 **把多个 AI 订阅 CLI 编成 tmux 团队并按配额路由**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ryderderder/orchestrator 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 9 --> 14
-    line [11, 10, 12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 9 --> 15
+    line [11, 10, 12, 13, 14]
 ```
 
-2026-10-29 11 → 2026-12-01 13（+2）
+2026-10-30 11 → 2026-12-02 14（+3）
 
 
 ---

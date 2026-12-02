@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "steve-levesque/Portfolio-Teaching 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-10-29 53 → 2026-12-01 53（+0）
+2026-10-30 53 → 2026-12-02 53（+0）
 
 
 ---

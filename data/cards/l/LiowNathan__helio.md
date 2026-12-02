@@ -1,6 +1,6 @@
 # LiowNathan/helio
 
-⭐ 112 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LiowNathan/helio) · 组织维护
+⭐ 112 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LiowNathan/helio) · 组织维护
 
 **内嵌 Helius 文档的助手：解答 RPC 调用与流订阅问题**
 
@@ -46,12 +46,12 @@ Helio 是构建在 Helius 文档站内的助手，由编写文档的团队维护
 ```mermaid
 xychart-beta
     title "LiowNathan/helio 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-11-28 112 → 2026-12-01 112（+0）
+2026-11-28 112 → 2026-12-02 112（+0）
 
 
 ---

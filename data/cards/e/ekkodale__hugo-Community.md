@@ -1,6 +1,6 @@
 # ekkodale/hugo-Community
 
-⭐ 15 · Apache-2.0 · 推送 2026-01-20 · [GitHub](https://github.com/ekkodale/hugo-Community) · [官网](https://hugo.ekkodale.com/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ekkodale/hugo-Community) · [官网](https://hugo.ekkodale.com/) · 组织维护
 
 **企业本地化 AI 平台：整合 Open WebUI 与 LiteLLM 的私有部署栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ekkodale/hugo-Community 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-29 15 → 2026-12-01 15（+0）
+2026-10-30 15 → 2026-12-02 15（+0）
 
 
 ---

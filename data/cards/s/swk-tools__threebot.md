@@ -1,6 +1,6 @@
 # swk-tools/threebot
 
-⭐ 63 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://bot.swk.tools/) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://bot.swk.tools/) · 个人维护
 
 **自托管个人 AI Agent 应用：在自有机器上运行常驻 Bot**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "swk-tools/threebot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 62 --> 67
+    line [63, 66]
 ```
 
-2026-11-30 63 → 2026-12-01 63（+0）
+2026-11-30 63 → 2026-12-02 66（+3）
 
 
 ---

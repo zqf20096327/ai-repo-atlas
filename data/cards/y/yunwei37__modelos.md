@@ -1,6 +1,6 @@
 # yunwei37/modelos
 
-⭐ 60 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
 **裸金属 LLM 推理/训练操作系统：开机即以 HTTP 服务模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yunwei37/modelos 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 59 --> 76
+    line [60, 75]
 ```
 
-2026-11-30 60 → 2026-12-01 60（+0）
+2026-11-30 60 → 2026-12-02 75（+15）
 
 
 ---

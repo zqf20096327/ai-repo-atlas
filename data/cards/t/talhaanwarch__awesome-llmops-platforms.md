@@ -1,6 +1,6 @@
 # talhaanwarch/awesome-llmops-platforms
 
-⭐ 41 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/talhaanwarch/awesome-llmops-platforms) · 个人维护
+⭐ 41 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/talhaanwarch/awesome-llmops-platforms) · 个人维护
 
 **160 个开源 LLMOps 工具的策展清单：追踪、评测、网关、护栏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "talhaanwarch/awesome-llmops-platforms 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-08", "2026-11-14", "2026-11-23", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-14", "2026-11-23", "2026-12-02"]
     y-axis "stars" 37 --> 42
     line [40, 39, 38, 40, 41, 41]
 ```
 
-2026-10-29 40 → 2026-12-01 41（+1）
+2026-10-30 40 → 2026-12-02 41（+1）
 
 
 ---

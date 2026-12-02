@@ -1,6 +1,6 @@
 # srbarrios/agentic-test-explorer
 
-⭐ 37 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/srbarrios/agentic-test-explorer) · [官网](https://oscarbarrios.tech/agentic-test-explorer/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/srbarrios/agentic-test-explorer) · [官网](https://oscarbarrios.tech/agentic-test-explorer/) · 个人维护
 
 **AI 驱动的通用 Web 探索性测试框架：多 agent 操控浏览器找 bug**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "srbarrios/agentic-test-explorer 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 33 --> 38
-    line [36, 34, 35, 36, 37, 37]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 33 --> 39
+    line [36, 34, 35, 36, 37, 38]
 ```
 
-2026-10-29 36 → 2026-12-01 37（+1）
+2026-10-30 36 → 2026-12-02 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kendryte/nncase
 
-⭐ 902 · C# · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/kendryte/nncase) · 组织维护 · 中文 README
+⭐ 903 · C# · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/kendryte/nncase) · 组织维护 · 中文 README
 
 **面向 Kendryte AI 加速器的神经网络编译器，供 K210/K510/K230 部署模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kendryte/nncase 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 898 --> 903
-    line [899, 900, 901, 902, 902]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 898 --> 904
+    line [899, 900, 901, 902, 903]
 ```
 
-2026-10-29 899 → 2026-12-01 902（+3）
+2026-10-30 899 → 2026-12-02 903（+4）
 
 
 ---

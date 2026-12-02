@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "USDepartmentofLabor/soii_neural_autocoder 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-12-02"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-21 23 → 2026-12-01 23（+0）
+2026-11-21 23 → 2026-12-02 23（+0）
 
 
 ---

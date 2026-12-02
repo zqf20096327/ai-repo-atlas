@@ -1,6 +1,6 @@
 # ayazelrico/Milyonus-Agent-5.5
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/ayazelrico/Milyonus-Agent-5.5) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ayazelrico/Milyonus-Agent-5.5) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
 
 **带验证记忆核心的开源自主 Agent，防记忆投毒**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ayazelrico/Milyonus-Agent-5.5 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-29 20 → 2026-12-01 20（+0）
+2026-11-29 20 → 2026-12-02 20（+0）
 
 
 ---

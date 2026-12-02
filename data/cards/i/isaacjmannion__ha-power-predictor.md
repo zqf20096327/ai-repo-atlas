@@ -1,6 +1,6 @@
 # isaacjmannion/ha-power-predictor
 
-⭐ 11 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/isaacjmannion/ha-power-predictor) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/isaacjmannion/ha-power-predictor) · 个人维护
 
 **Home Assistant 家庭用电量预测集成：基于分位数回归的功耗预报**
 
@@ -46,12 +46,12 @@ Home Assistant 自定义集成，读取历史用电、室外温度与逐小时�
 ```mermaid
 xychart-beta
     title "isaacjmannion/ha-power-predictor 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 10（-1）
 
 
 ---

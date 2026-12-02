@@ -1,6 +1,6 @@
 # genspark-ai/clawverse
 
-⭐ 30 · HTML · MIT · 推送 2026-03-25 · [GitHub](https://github.com/genspark-ai/clawverse) · [官网](https://genclawverse.ai) · 组织维护
+⭐ 31 · HTML · MIT · 推送 2026-03-25 · [GitHub](https://github.com/genspark-ai/clawverse) · [官网](https://genclawverse.ai) · 组织维护
 
 **像素风等距小岛建造社交游戏，含 AI 布局与 AI 生成贴图**
 
@@ -45,12 +45,12 @@ Flask + SQLite + 原生 JS 等距渲染器实现的持久化像素小岛建造�
 ```mermaid
 xychart-beta
     title "genspark-ai/clawverse 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 27 --> 31
-    line [28, 30, 30]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 27 --> 32
+    line [28, 30, 31]
 ```
 
-2026-10-29 28 → 2026-12-01 30（+2）
+2026-10-30 28 → 2026-12-02 31（+3）
 
 
 ---

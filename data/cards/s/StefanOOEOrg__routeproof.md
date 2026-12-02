@@ -1,6 +1,6 @@
 # StefanOOEOrg/routeproof
 
-⭐ 3 · MIT · 推送 2026-11-06 · [GitHub](https://github.com/StefanOOEOrg/routeproof) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LiteLLM 代理的路由插件：按成本/质量校准模型选择（概念稿）**
 
@@ -11,7 +11,7 @@ Routeproof 是一个概念仓库：目前仅含 Markdown，无可运行代码，
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

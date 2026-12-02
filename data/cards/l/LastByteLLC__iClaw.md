@@ -45,12 +45,12 @@ Swift 编写的 macOS 26+ 菜单栏 AI agent（iOS 版在路线图中），推�
 ```mermaid
 xychart-beta
     title "LastByteLLC/iClaw 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-10-29 48 → 2026-12-01 48（+0）
+2026-10-30 48 → 2026-12-02 48（+0）
 
 
 ---

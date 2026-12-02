@@ -1,6 +1,6 @@
 # snktshrma/ngps_flight
 
-⭐ 50 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/snktshrma/ngps_flight) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/snktshrma/ngps_flight) · 个人维护
 
 **GNSS 拒止环境下无人机的视觉地理定位系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "snktshrma/ngps_flight 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 45 --> 51
-    line [48, 49, 46, 50, 49, 50, 50]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 45 --> 52
+    line [48, 49, 46, 50, 49, 50, 51]
 ```
 
-2026-10-29 48 → 2026-12-01 50（+2）
+2026-10-30 48 → 2026-12-02 51（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # MauricioPerera/KDD
 
-⭐ 12 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MauricioPerera/KDD) · [官网](https://mauricioperera.github.io/KDD/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MauricioPerera/KDD) · [官网](https://mauricioperera.github.io/KDD/) · 个人维护
 
 **面向 AI agent 开发流程的契约治理模板仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MauricioPerera/KDD 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # pkargupta/idea_catalyst
 
-⭐ 61 · Python · 推送 2026-03-15 · [GitHub](https://github.com/pkargupta/idea_catalyst) · [官网](https://pkargupta.github.io/idea_catalyst.html) · 个人维护
+⭐ 60 · Python · 推送 2026-03-15 · [GitHub](https://github.com/pkargupta/idea_catalyst) · [官网](https://pkargupta.github.io/idea_catalyst.html) · 个人维护
 
 **科研脑暴框架：跨域文献检索生成可迁移研究灵感**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pkargupta/idea_catalyst 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 57 --> 62
-    line [59, 60, 58, 60, 61, 61]
+    line [59, 60, 58, 60, 61, 60]
 ```
 
-2026-10-29 59 → 2026-12-01 61（+2）
+2026-10-30 59 → 2026-12-02 60（+1）
 
 
 ---

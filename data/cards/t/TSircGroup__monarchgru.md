@@ -1,6 +1,6 @@
 # TSircGroup/monarchgru
 
-⭐ 4 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/TSircGroup/monarchgru) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 IoT 永远在线关键词检测的紧凑 GRU 模型研究代码**
 
@@ -11,7 +11,7 @@ MonarchGRU 论文（IEEE AICAS 2026）官方实现：用 Monarch 矩阵替换 GR
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

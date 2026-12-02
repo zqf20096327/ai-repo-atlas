@@ -1,6 +1,6 @@
 # promplate/core
 
-⭐ 31 · Python · 推送 2025-12-04 · [GitHub](https://github.com/promplate/core) · [官网](https://docs.py.promplate.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向提示词开发的 LLM 模板与有限状态机框架（Python SDK）**
 

@@ -1,6 +1,6 @@
 # muhammadibrahim313/btaji-crew-research-lab
 
-⭐ 24 · TeX · 推送 2026-10-13 · [GitHub](https://github.com/muhammadibrahim313/btaji-crew-research-lab) · [官网](https://www.youtube.com/playlist?list=PLJPlXj5tLhiE) · 个人维护
+⭐ 25 · TeX · 推送 2026-10-13 · [GitHub](https://github.com/muhammadibrahim313/btaji-crew-research-lab) · [官网](https://www.youtube.com/playlist?list=PLJPlXj5tLhiE) · 个人维护
 
 **面向学生的机器学习研究入门课程系列（含视频/幻灯/笔记）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "muhammadibrahim313/btaji-crew-research-lab 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 21 --> 25
-    line [23, 22, 23, 24, 24]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 21 --> 26
+    line [23, 22, 23, 24, 25]
 ```
 
-2026-10-29 23 → 2026-12-01 24（+1）
+2026-10-30 23 → 2026-12-02 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kaykavous-ai/tesla-p40-dell-precision-5820
 
-⭐ 10 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/kaykavous-ai/tesla-p40-dell-precision-5820) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/kaykavous-ai/tesla-p40-dell-precision-5820) · 个人维护
 
 **Dell 5820 上 Tesla P40 无法 POST 的根因分析与免刷写 UEFI 修复指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kaykavous-ai/tesla-p40-dell-precision-5820 星数(近 8 点)"
-    x-axis ["2026-10-22", "2026-10-25", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 4, 7, 10, 10]
+    x-axis ["2026-10-22", "2026-10-25", "2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 4, 7, 10, 11]
 ```
 
-2026-10-22 3 → 2026-12-01 10（+7）
+2026-10-22 3 → 2026-12-02 11（+8）
 
 
 ---

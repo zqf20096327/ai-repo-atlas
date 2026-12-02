@@ -1,6 +1,6 @@
 # brycewang-stanford/stata-code
 
-⭐ 56 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/brycewang-stanford/stata-code) · 组织维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/brycewang-stanford/stata-code) · 组织维护 · 中文 README
 
 **给实证研究者的 Stata 智能体桥接器，从 LLM 客户端跑计量分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brycewang-stanford/stata-code 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 51 --> 57
-    line [54, 55, 52, 55, 56, 56]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 51 --> 58
+    line [54, 55, 52, 55, 56, 57]
 ```
 
-2026-10-29 54 → 2026-12-01 56（+2）
+2026-10-30 54 → 2026-12-02 57（+3）
 
 
 ---

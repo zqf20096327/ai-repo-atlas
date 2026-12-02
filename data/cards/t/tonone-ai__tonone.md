@@ -1,6 +1,6 @@
 # tonone-ai/tonone
 
-⭐ 84 · Go Template · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
+⭐ 84 · Go Template · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tonone-ai/tonone) · [官网](https://second.tonone.ai) · 组织维护
 
 **给 Claude Code 装 140 个专家 agent，按 S/M/L 范围规划工作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tonone-ai/tonone 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-23", "2026-11-28", "2026-12-02"]
     y-axis "stars" 75 --> 85
     line [76, 77, 76, 77, 82, 83, 84, 84]
 ```
 
-2026-10-29 76 → 2026-12-01 84（+8）
+2026-10-30 76 → 2026-12-02 84（+8）
 
 
 ---

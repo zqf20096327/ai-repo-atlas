@@ -1,6 +1,6 @@
 # materialyzeai/matpes
 
-⭐ 61 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/materialyzeai/matpes) · [官网](http://matpes.ai) · 组织维护
+⭐ 62 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/materialyzeai/matpes) · [官网](http://matpes.ai) · 组织维护
 
 **面向材料机器学习势训练的基础势能面数据集**
 
@@ -46,12 +46,12 @@ MatPES 是由 Materialyze.AI 实验室与 Materials Project 联合发布的材�
 ```mermaid
 xychart-beta
     title "materialyzeai/matpes 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-10-29 61 → 2026-12-01 61（+0）
+2026-10-30 61 → 2026-12-02 62（+1）
 
 
 ---

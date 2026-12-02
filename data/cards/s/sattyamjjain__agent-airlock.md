@@ -1,6 +1,6 @@
 # sattyamjjain/agent-airlock
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://sattyamjjain.github.io/agent-airlock/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://sattyamjjain.github.io/agent-airlock/) · 个人维护
 
 **AI agent 工具调用的进程内契约校验层，默认拒绝**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sattyamjjain/agent-airlock 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-12", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-29", "2026-12-02"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-10-29 17 → 2026-12-01 19（+2）
+2026-10-30 17 → 2026-12-02 19（+2）
 
 
 ---

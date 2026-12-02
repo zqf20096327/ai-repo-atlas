@@ -1,10 +1,10 @@
 # ai-driven-dev/framework
 
-⭐ 589 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ai-driven-dev/framework) · [官网](https://www.ai-driven-development.org) · 组织维护
+⭐ 593 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ai-driven-dev/framework) · [官网](https://www.ai-driven-development.org) · 组织维护 · 中文 README
 
-**为工程团队提供标准化 AI 驱动开发工作流的插件框架**
+**为 AI 编码工具提供标准化 SDLC 工作流的插件框架**
 
-面向使用 AI 编码工具的工程团队，将 SDLC 流程封装为 9 个插件、56 个技能与 4 个 agent：覆盖项目上下文与记忆、计划/构建/评审/测试/调试、版本控制操作、产品文档（Briefs/Epics/Stories）、头脑风暴与事实核查、端到端特性交付编排等。通过 marketplace 或平铺文件安装到 Claude Code、Cursor、GitHub Copilot、Codex 等已有工具中，含 hooks 与 token 用量遥测（opt-in）。要求 Node 22.12+，MIT 许可。
+一个面向软件开发全流程（SDLC）的插件市场框架，通过 9 个插件、58 个技能、4 个 agent 组织标准化工作流与共享实践，覆盖项目记忆/上下文生成、计划-构建-审查-测试-调试、提交与 PR、产品文档、头脑风暴与事实核查、特性编排（issue 到 PR）等环节；以 marketplace 插件或平铺文件两种形式分发，兼容 Claude Code、Cursor、GitHub Copilot 等多种 AI 编码工具，通过 npx CLI 安装，要求 Node 22.12+。面向使用 AI 编码工具的工程团队。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 9 插件 / 56 技能 / 4 agent 的 SDLC 工作流体系
-- 兼容 Claude Code、Cursor、GitHub Copilot、Codex 等 8 种工具（marketplace 与平铺文件两种安装形态）
-- 项目记忆与上下文生成（aidd-context 插件）
-- /aidd-orchestrator:01-sdlc 将技能串联为端到端特性交付流程
+- 9 个插件、58 个技能、4 个 agent，按 SDLC 环节组织
+- 支持 marketplace 插件与平铺文件两种分发形式
+- 覆盖项目记忆、上下文生成、issue-to-PR 自动化等流程
+- 提供 token 用量遥测插件（opt-in）
 
 ## 适用场景
 
-- 让团队在既有 AI 编码工具中统一采用标准化开发流程
-- 从需求 Brief 到 PR 评审的端到端特性交付
-- 为遗留系统项目建立 AI 可复用的项目记忆与上下文
-- 按任务统计 token 用量以控制成本
+- 让 AI 编码工具按团队标准化工作流交付一个完整特性
+- 为项目建立可复用的 AI 项目记忆与上下文
+- 统一团队在 commit、PR、release 等 VCS 流程中的 AI 使用方式
+- 按目标（修 bug、建功能）查找并运行对应技能
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: # AI-Driven Dev Framework
-> L25: From a rough idea to a reviewed pull request, inside the AI coding tool you already use.
-> L31: ## Works with your tool
+> L5: ## Enterprise-grade SDLC for high-quality production software development.
+> L34:  Claude Code ✅ ✅ ✅
+> L51: npx @ai-driven-dev/cli@latest setup
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ai-driven-dev/framework 星数(近 22 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 528 --> 594
-    line [539, 540, 542, 533, 552, 554, 555, 557, 558, 559, 562, 564, 567, 571, 572, 575, 579, 580, 586, 588, 589, 589]
+    title "ai-driven-dev/framework 星数(近 21 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 527 --> 599
+    line [540, 542, 533, 552, 554, 555, 557, 558, 559, 562, 564, 567, 571, 572, 575, 579, 580, 586, 588, 589, 593]
 ```
 
-2026-10-29 539 → 2026-12-01 589（+50）
+2026-10-30 540 → 2026-12-02 593（+53）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `28ddb7d2cdbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `fd71cfd0cbfd` · [字段定义](../../DATASET.md)*

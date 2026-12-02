@@ -1,6 +1,6 @@
 # mergecrew/mergecrew
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/mergecrew/mergecrew) · 组织维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mergecrew/mergecrew) · 组织维护
 
 **多智能体软件开发生命周期平台，按日产出 PR 并有人工生产闸门**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mergecrew/mergecrew 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

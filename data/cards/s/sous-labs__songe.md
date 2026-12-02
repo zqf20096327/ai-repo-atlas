@@ -1,10 +1,10 @@
 # sous-labs/songe
 
-⭐ 1,104 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/sous-labs/songe) · [官网](https://souslabs.ai/songe) · 组织维护
+⭐ 1,205 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sous-labs/songe) · [官网](https://souslabs.ai/songe) · 组织维护
 
-**利用闲置算力为本地模型自动微调 LoRA 的训练引擎**
+**利用空闲算力在本地微调你自己模型的训练引擎**
 
-以 OpenAI 兼容代理的形式插在编码 agent 与本地模型服务之间，记录对话；agent 闲置时把纠正与偏好整理成 lessons，生成练习场景，通过自蒸馏训练 LoRA 适配器，并在自己的对话上检验，仅在优于现用版本时启用。支持 vLLM、llama.cpp、mlx-lm 旁挂适配器，LM Studio 与 Ollama 走合并副本；默认全部留在本机，云学习为可选开启。无 GPU 时仅做代理与记录，不训练。
+Songe 以 OpenAI 兼容代理的形式位于本地 agent 与本地模型服务之间，记录对话；在 agent 空闲时从对话中提取教训、生成练习场景，通过 on-policy 自蒸馏训练 LoRA 适配器，新版本仅在自身对话检验优于现版本时启用。支持 Quick Dream（改写指令）与 Deep Dream（训练适配器）两种模式，可一键回滚。可选的 Frontier distillation 通过 OpenAI 兼容 API 或 Claude Code/Codex 登录调用云模型写参考答案与评审，默认关闭、有夜间预算上限、密钥脱敏。无 GPU 时仅代理与记录、不训练。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容代理记录对话，闲置时段自动训练 LoRA
-- Quick Dream 注入偏好 / Deep Dream 自蒸馏训练，两档模式
-- 新版本仅在自有对话检验胜出后启用，支持一键回退
-- 无账号、无遥测，数据默认留在本机，云端为可选
+- OpenAI 兼容代理记录 agent 对话，空闲时训练 LoRA 适配器
+- 自蒸馏训练流水线：教训→练习场景→训练→自检→仅在更优时启用
+- 支持 vLLM/llama.cpp/mlx-lm 加载适配器，LM Studio/Ollama 获取合并副本
+- 可选 Frontier distillation：云模型辅助训练，默认关闭且限额
 
 ## 适用场景
 
-- 让本地编码 agent 在我不用电脑时自己学习我的偏好
-- 把日常纠正沉淀为模型适配器而不上传数据
-- 无 GPU 机器上先用代理记录，之后有 GPU 再训练
+- 让本地代码 agent 在夜间空闲时段自动从我的纠错中学习
+- 训练后用我自己的对话检验新版本并随时回滚
+- 为接入 vLLM 或 llama.cpp 的本地模型持续产出 LoRA 适配器
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L18: Songe is a training engine for the model you already run locally. It sits
-> L20: records what happened. While the agent is idle, it fine-tunes a LoRA adapter
-> L109: |Model servers|LM Studio, vLLM, Ollama, llama.cpp, mlx-lm|LM Studio (macOS), vLLM (Linux)|
+> L25: Songe is a training engine for the model you already run locally. It sits
+> L30: than the version in use. vLLM, llama.cpp and mlx-lm load the adapter beside
+> L121: |Agents|opencode and pi (set up for you); any OpenAI-compatible tool|opencode, pi|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sous-labs/songe 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 55 --> 1199
-    line [150, 217, 311, 856, 904, 927, 932, 1104, 1104]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 45 --> 1310
+    line [150, 217, 311, 856, 904, 927, 932, 1104, 1205]
 ```
 
-2026-11-22 150 → 2026-12-01 1,104（+954）
+2026-11-22 150 → 2026-12-02 1,205（+1,055）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c7518be4c738` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `fe4a287bb1b0` · [字段定义](../../DATASET.md)*

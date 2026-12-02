@@ -44,12 +44,12 @@ Invariant Labs 开源的 Agent trace 检查工具，用于对 AI agent 的执行
 ```mermaid
 xychart-beta
     title "invariantlabs-ai/explorer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-10-29 64 → 2026-12-01 64（+0）
+2026-10-30 64 → 2026-12-02 64（+0）
 
 
 ---

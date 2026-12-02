@@ -1,6 +1,6 @@
 # lancedb/lancedb-go
 
-⭐ 62 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/lancedb/lancedb-go) · 组织维护
+⭐ 62 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lancedb/lancedb-go) · 组织维护
 
 **LanceDB 的纯 Go SDK：让 Go 开发者操作 LanceDB 向量数据库**
 
@@ -47,12 +47,12 @@ LanceDB 的 Go 语言 SDK，运行时加载已发布的 lancedb-c 共享库，�
 ```mermaid
 xychart-beta
     title "lancedb/lancedb-go 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-10-29 62 → 2026-12-01 62（+0）
+2026-10-30 62 → 2026-12-02 62（+0）
 
 
 ---

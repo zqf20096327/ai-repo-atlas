@@ -1,6 +1,6 @@
 # pragatidev/AIAgentsBootcamp
 
-⭐ 38 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
 
 **AI Agents 课程配套实训仓库：LangGraph/RAG/多智能体实验**
 
@@ -45,12 +45,12 @@ Udemy 课程《AI Agents Bootcamp》的配套代码仓库，含三次课程重�
 ```mermaid
 xychart-beta
     title "pragatidev/AIAgentsBootcamp 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-28", "2026-12-02"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-10-29 36 → 2026-12-01 38（+2）
+2026-10-30 36 → 2026-12-02 38（+2）
 
 
 ---

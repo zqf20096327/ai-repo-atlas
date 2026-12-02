@@ -1,6 +1,6 @@
 # yeahhe365/OnlineGPT
 
-⭐ 82 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/yeahhe365/OnlineGPT) · [官网](https://www.yeahhe.online/OneDriveShare/%E5%B0%8F%E8%99%8E%E4%BC%9A%E4%BA%AB/%E2%8C%A8%EF%B8%8FCode/%F0%9F%90%8DPython/%F0%9F%95%B7%E7%88%AC%E8%99%AB/OnlineGPT) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/yeahhe365/OnlineGPT) · [官网](https://www.yeahhe.online/OneDriveShare/%E5%B0%8F%E8%99%8E%E4%BC%9A%E4%BA%AB/%E2%8C%A8%EF%B8%8FCode/%F0%9F%90%8DPython/%F0%9F%95%B7%E7%88%AC%E8%99%AB/OnlineGPT) · 个人维护 · 中文 README
 
 **多引擎网页搜索桌面工具，为语言模型提供实时网络信息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yeahhe365/OnlineGPT 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 81 --> 83
-    line [82, 82]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 80 --> 83
+    line [82, 81]
 ```
 
-2026-10-29 82 → 2026-12-01 82（+0）
+2026-10-30 82 → 2026-12-02 81（-1）
 
 
 ---

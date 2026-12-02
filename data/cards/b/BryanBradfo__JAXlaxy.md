@@ -1,6 +1,6 @@
 # BryanBradfo/JAXlaxy
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/BryanBradfo/JAXlaxy) · [官网](https://jaxlaxy.bryanbradfo.me/) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/BryanBradfo/JAXlaxy) · [官网](https://jaxlaxy.bryanbradfo.me/) · 个人维护
 
 **JAX 生态策展清单：按领域导航库与研究工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "BryanBradfo/JAXlaxy 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-02"]
     y-axis "stars" 13 --> 18
     line [16, 14, 16, 17, 17]
 ```
 
-2026-10-29 16 → 2026-12-01 17（+1）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

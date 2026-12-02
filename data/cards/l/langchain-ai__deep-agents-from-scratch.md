@@ -1,6 +1,6 @@
 # langchain-ai/deep-agents-from-scratch
 
-⭐ 856 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/langchain-ai/deep-agents-from-scratch) · 组织维护
+⭐ 855 · Jupyter Notebook · MIT · 推送 2026-08-11 · [GitHub](https://github.com/langchain-ai/deep-agents-from-scratch) · 组织维护
 
 **用 LangGraph 从零实现深度 Agent 模式的教学课程**
 
@@ -43,13 +43,13 @@ LangChain 官方团队维护的教学仓库：通过 5 个渐进式 Jupyter note
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/deep-agents-from-scratch 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-01"]
+    title "langchain-ai/deep-agents-from-scratch 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-02"]
     y-axis "stars" 850 --> 857
-    line [852, 853, 854, 855, 851, 855, 854, 853, 854, 855, 856, 856]
+    line [853, 854, 855, 851, 855, 854, 853, 854, 855, 856, 855]
 ```
 
-2026-10-29 852 → 2026-12-01 856（+4）
+2026-10-30 853 → 2026-12-02 855（+2）
 
 
 ---

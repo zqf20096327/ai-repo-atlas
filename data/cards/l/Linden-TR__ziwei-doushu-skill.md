@@ -1,6 +1,6 @@
 # Linden-TR/ziwei-doushu-skill
 
-⭐ 17 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/Linden-TR/ziwei-doushu-skill) · 个人维护 · 中文 README
+⭐ 18 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/Linden-TR/ziwei-doushu-skill) · 个人维护 · 中文 README
 
 **面向 Claude Code 的紫微斗数排盘与命理分析技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Linden-TR/ziwei-doushu-skill 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-01"]
-    y-axis "stars" 10 --> 18
-    line [12, 13, 14, 11, 16, 17, 17]
+    title "Linden-TR/ziwei-doushu-skill 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-02"]
+    y-axis "stars" 10 --> 19
+    line [13, 14, 11, 16, 17, 18]
 ```
 
-2026-10-29 12 → 2026-12-01 17（+5）
+2026-10-30 13 → 2026-12-02 18（+5）
 
 
 ---

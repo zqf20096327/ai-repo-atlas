@@ -1,6 +1,6 @@
 # RolnickLab/antenna
 
-⭐ 47 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/RolnickLab/antenna) · [官网](https://insectai.org) · 组织维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/RolnickLab/antenna) · [官网](https://insectai.org) · 组织维护
 
 **昆虫相机陷阱数据的处理与ML流水线管理平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RolnickLab/antenna 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47, 47]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 47, 49]
 ```
 
-2026-10-29 45 → 2026-12-01 47（+2）
+2026-10-30 45 → 2026-12-02 49（+4）
 
 
 ---

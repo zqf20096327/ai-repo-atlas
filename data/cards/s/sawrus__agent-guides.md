@@ -1,6 +1,6 @@
 # sawrus/agent-guides
 
-⭐ 21 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sawrus/agent-guides) · [官网](https://sawrus.github.io/agent-guides) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sawrus/agent-guides) · [官网](https://sawrus.github.io/agent-guides) · 组织维护
 
 **为多款编码 agent 统一项目规则与质量门禁的配置包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sawrus/agent-guides 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-26", "2026-12-02"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-10-29 19 → 2026-12-01 21（+2）
+2026-10-30 19 → 2026-12-02 21（+2）
 
 
 ---

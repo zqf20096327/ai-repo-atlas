@@ -1,6 +1,6 @@
 # john-walks-slow/rabbit-skills
 
-⭐ 28 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/john-walks-slow/rabbit-skills) · [官网](https://john-walks-slow.github.io/rabbit-skills/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/john-walks-slow/rabbit-skills) · [官网](https://john-walks-slow.github.io/rabbit-skills/) · 个人维护 · 中文 README
 
 **轻量 Coding Agent 配置套件：指令、子代理与工作流技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-walks-slow/rabbit-skills 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 28, 30]
 ```
 
-2026-10-29 26 → 2026-12-01 28（+2）
+2026-10-30 26 → 2026-12-02 30（+4）
 
 
 ---

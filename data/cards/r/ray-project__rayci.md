@@ -1,6 +1,6 @@
 # ray-project/rayci
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/ray-project/rayci) · 组织维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ray-project/rayci) · 组织维护
 
 **Ray 项目在 Buildkite 上的 CI/CD 脚本与工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ray-project/rayci 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

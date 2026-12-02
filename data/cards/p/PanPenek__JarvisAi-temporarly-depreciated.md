@@ -1,6 +1,6 @@
 # PanPenek/JarvisAi-temporarly-depreciated
 
-⭐ 26 · Python · 推送 2026-11-21 · [GitHub](https://github.com/PanPenek/JarvisAi-temporarly-depreciated) · 个人维护
+⭐ 25 · Python · 推送 2026-11-21 · [GitHub](https://github.com/PanPenek/JarvisAi-temporarly-depreciated) · 个人维护
 
 **全本地离线 AI 语音助手，含唤醒词与屏幕视觉**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PanPenek/JarvisAi-temporarly-depreciated 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-12-02"]
     y-axis "stars" 23 --> 27
-    line [25, 24, 25, 26, 26]
+    line [25, 24, 25, 26, 25]
 ```
 
-2026-11-10 25 → 2026-12-01 26（+1）
+2026-11-10 25 → 2026-12-02 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-webui/terminals
 
-⭐ 141 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/open-webui/terminals) · [官网](https://docs.openwebui.com/ecosystem/open-terminal) · 组织维护
+⭐ 142 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/open-webui/terminals) · [官网](https://docs.openwebui.com/ecosystem/open-terminal) · 组织维护
 
 **Open WebUI 的机器编排层：按模板按需运行终端容器**
 
@@ -45,13 +45,13 @@ Machines API (Terminals) 是面向 Open WebUI（0.13.4+）的机器编排服务�
 
 ```mermaid
 xychart-beta
-    title "open-webui/terminals 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 122 --> 142
-    line [124, 125, 126, 123, 132, 136, 137, 138, 139, 141, 141]
+    title "open-webui/terminals 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 122 --> 143
+    line [125, 126, 123, 132, 136, 137, 138, 139, 141, 142]
 ```
 
-2026-10-29 124 → 2026-12-01 141（+17）
+2026-10-30 125 → 2026-12-02 142（+17）
 
 
 ---

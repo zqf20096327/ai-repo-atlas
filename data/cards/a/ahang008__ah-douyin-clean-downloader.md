@@ -1,6 +1,6 @@
 # ahang008/ah-douyin-clean-downloader
 
-⭐ 258 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/ahang008/ah-douyin-clean-downloader) · 个人维护 · 中文 README
+⭐ 257 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/ahang008/ah-douyin-clean-downloader) · 个人维护 · 中文 README
 
 **Codex 技能：下载抖音原视频、转写归档与批量改写口播稿**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahang008/ah-douyin-clean-downloader 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-29", "2026-12-01"]
+    title "ahang008/ah-douyin-clean-downloader 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-29", "2026-12-02"]
     y-axis "stars" 248 --> 259
-    line [251, 252, 253, 254, 255, 249, 258, 256, 257, 258, 258]
+    line [252, 253, 254, 255, 249, 258, 256, 257, 258, 257]
 ```
 
-2026-10-29 251 → 2026-12-01 258（+7）
+2026-10-30 252 → 2026-12-02 257（+5）
 
 
 ---

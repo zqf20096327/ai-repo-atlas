@@ -1,6 +1,6 @@
 # uioabsdjkn/gator-perspective-skill
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/uioabsdjkn/gator-perspective-skill) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/uioabsdjkn/gator-perspective-skill) · 个人维护 · 中文 README
 
 **给 AI 加载 A 股鳄鱼派交易思维框架的视角 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uioabsdjkn/gator-perspective-skill 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-10-29", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-10-29 3 → 2026-12-01 4（+1）
+2026-10-29 3 → 2026-12-02 5（+2）
 
 
 ---

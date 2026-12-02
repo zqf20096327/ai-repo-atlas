@@ -1,6 +1,6 @@
 # KonstantinosBarmpas/NeuroRVQ
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
+⭐ 58 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
 
 **为科研者提供多模态生物电信号 tokenizer 与基础模型**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 论文 NeuroRVQ 的官方实现：面向 EEG/ECG/EMG/PPG 生物电�
 ```mermaid
 xychart-beta
     title "KonstantinosBarmpas/NeuroRVQ 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-02"]
     y-axis "stars" 53 --> 59
     line [54, 56, 57, 58, 58]
 ```
 
-2026-10-29 54 → 2026-12-01 58（+4）
+2026-10-30 54 → 2026-12-02 58（+4）
 
 
 ---

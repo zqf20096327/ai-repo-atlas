@@ -1,6 +1,6 @@
 # Students-of-Local/hildegard
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Students-of-Local/hildegard) · [官网](https://dbaney.com/hildegard/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自有 GPU 上的本地 AI 创作工作室：视频、语音、角色、3D**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

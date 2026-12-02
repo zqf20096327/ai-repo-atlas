@@ -1,6 +1,6 @@
 # adrianliechti/wingman
 
-⭐ 81 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/adrianliechti/wingman) · 个人维护
+⭐ 81 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/adrianliechti/wingman) · 个人维护
 
 **开源 LLM 推理中心：统一 API 前置多家模型供应商**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "adrianliechti/wingman 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 78 --> 82
     line [79, 80, 79, 81, 81]
 ```
 
-2026-10-29 79 → 2026-12-01 81（+2）
+2026-10-30 79 → 2026-12-02 81（+2）
 
 
 ---

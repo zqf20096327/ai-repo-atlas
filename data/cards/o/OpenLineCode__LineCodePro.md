@@ -1,6 +1,6 @@
 # OpenLineCode/LineCodePro
 
-⭐ 119 · Java · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/OpenLineCode/LineCodePro) · 个人维护 · 中文 README
+⭐ 120 · Java · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/OpenLineCode/LineCodePro) · 个人维护 · 中文 README
 
 **装进口袋的 Android AI 编程工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenLineCode/LineCodePro 星数(近 8 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 110 --> 120
-    line [111, 113, 114, 115, 117, 118, 119, 119]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 110 --> 121
+    line [111, 113, 114, 115, 117, 118, 119, 120]
 ```
 
-2026-11-14 111 → 2026-12-01 119（+8）
+2026-11-14 111 → 2026-12-02 120（+9）
 
 
 ---

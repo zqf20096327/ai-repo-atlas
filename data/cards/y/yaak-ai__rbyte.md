@@ -44,12 +44,12 @@ yaak 维护的 Python 库，实现基于 TensorClass 样本的 PyTorch Dataset�
 ```mermaid
 xychart-beta
     title "yaak-ai/rbyte 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-29 42 → 2026-12-01 42（+0）
+2026-10-30 42 → 2026-12-02 42（+0）
 
 
 ---

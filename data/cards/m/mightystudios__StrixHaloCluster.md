@@ -1,6 +1,6 @@
 # mightystudios/StrixHaloCluster
 
-⭐ 13 · Shell · 推送 2026-11-21 · [GitHub](https://github.com/mightystudios/StrixHaloCluster) · 个人维护
+⭐ 13 · Shell · 推送 2026-12-01 · [GitHub](https://github.com/mightystudios/StrixHaloCluster) · 个人维护
 
 **两台 AMD Strix Halo 迷你主机组建本地 AI 推理集群的配置脚本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mightystudios/StrixHaloCluster 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-12", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-30", "2026-12-02"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-10-29 11 → 2026-12-01 13（+2）
+2026-10-30 11 → 2026-12-02 13（+2）
 
 
 ---

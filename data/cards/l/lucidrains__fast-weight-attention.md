@@ -1,6 +1,6 @@
 # lucidrains/fast-weight-attention
 
-⭐ 35 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/lucidrains/fast-weight-attention) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/fast-weight-attention) · 个人维护
 
 **PyTorch 快速权重情景记忆注意力模块实现，供研究者构建模型**
 
@@ -44,12 +44,12 @@ lucidrains 维护的 PyTorch 库，实现基于注意力的快速权重情景记
 ```mermaid
 xychart-beta
     title "lucidrains/fast-weight-attention 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 34 --> 38
+    line [35, 37]
 ```
 
-2026-10-29 35 → 2026-12-01 35（+0）
+2026-10-30 35 → 2026-12-02 37（+2）
 
 
 ---

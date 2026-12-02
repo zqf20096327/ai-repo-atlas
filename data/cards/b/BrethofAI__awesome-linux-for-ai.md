@@ -1,6 +1,6 @@
 # BrethofAI/awesome-linux-for-ai
 
-⭐ 10 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/BrethofAI/awesome-linux-for-ai) · [官网](https://brethof.ai/awesome/linux-for-ai/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/BrethofAI/awesome-linux-for-ai) · [官网](https://brethof.ai/awesome/linux-for-ai/) · 个人维护
 
 **面向本地 AI 工作站的 Linux 发行版分级清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "BrethofAI/awesome-linux-for-ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-01 10（+0）
+2026-11-21 10 → 2026-12-02 10（+0）
 
 
 ---

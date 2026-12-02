@@ -1,6 +1,6 @@
 # loli/medpy
 
-⭐ 623 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/loli/medpy) · [官网](http://loli.github.io/medpy/) · 个人维护
+⭐ 624 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/loli/medpy) · [官网](http://loli.github.io/medpy/) · 个人维护
 
 **面向医学高维图像的 Python 图像处理库与脚本集**
 
@@ -43,12 +43,12 @@ MedPy 是针对医学（高维）图像的图像处理库，附带一组处理�
 ```mermaid
 xychart-beta
     title "loli/medpy 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-11-14", "2026-11-20", "2026-12-02"]
     y-axis "stars" 622 --> 626
-    line [625, 623, 623]
+    line [625, 623, 624]
 ```
 
-2026-11-14 625 → 2026-12-01 623（-2）
+2026-11-14 625 → 2026-12-02 624（-1）
 
 
 ---

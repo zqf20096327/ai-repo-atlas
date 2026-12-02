@@ -1,6 +1,6 @@
 # liyupi/free-video-downloader
 
-⭐ 304 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/free-video-downloader) · [官网](https://www.codefather.cn/course/2027618983506640897) · 组织维护 · 中文 README
+⭐ 305 · Vue · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/free-video-downloader) · [官网](https://www.codefather.cn/course/2027618983506640897) · 组织维护 · 中文 README
 
 **面向学习者的视频下载加 AI 总结全栈教学项目**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/free-video-downloader 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 295 --> 305
-    line [298, 296, 301, 303, 304, 304]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 295 --> 306
+    line [298, 296, 301, 303, 304, 305]
 ```
 
-2026-10-29 298 → 2026-12-01 304（+6）
+2026-10-30 298 → 2026-12-02 305（+7）
 
 
 ---

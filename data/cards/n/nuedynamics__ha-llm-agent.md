@@ -1,6 +1,6 @@
 # nuedynamics/ha-llm-agent
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/nuedynamics/ha-llm-agent) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/nuedynamics/ha-llm-agent) · 组织维护
 
 **Home Assistant 侧边栏聊天面板：AI 控制设备、生成自动化与仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nuedynamics/ha-llm-agent 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-10-29 4 → 2026-12-01 4（+0）
+2026-10-30 4 → 2026-12-02 5（+1）
 
 
 ---

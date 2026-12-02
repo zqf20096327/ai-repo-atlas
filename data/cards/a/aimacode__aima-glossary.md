@@ -1,6 +1,6 @@
 # aimacode/aima-glossary
 
-⭐ 102 · Unlicense · 推送 2026-11-29 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 102 · Unlicense · 推送 2026-12-01 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **《人工智能：一种现代方法》全部术语的词汇表**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "aimacode/aima-glossary 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-30 102 → 2026-12-01 102（+0）
+2026-11-30 102 → 2026-12-02 102（+0）
 
 
 ---

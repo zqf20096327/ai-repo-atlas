@@ -1,6 +1,6 @@
 # NygenAnalytics/CyteType
 
-⭐ 142 · Python · BSD-3-Clause · 推送 2026-11-24 · [GitHub](https://github.com/NygenAnalytics/CyteType) · [官网](https://www.biorxiv.org/content/10.1101/2025.11.06.686964v1.full-text) · 组织维护
+⭐ 143 · Python · BSD-3-Clause · 推送 2026-11-24 · [GitHub](https://github.com/NygenAnalytics/CyteType) · [官网](https://www.biorxiv.org/content/10.1101/2025.11.06.686964v1.full-text) · 组织维护
 
 **单细胞 RNA-seq 细胞类型注释的多智能体 LLM 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NygenAnalytics/CyteType 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 138 --> 143
-    line [139, 140, 142, 142]
+    x-axis ["2026-10-30", "2026-11-19", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 138 --> 144
+    line [139, 140, 142, 143]
 ```
 
-2026-10-29 139 → 2026-12-01 142（+3）
+2026-10-30 139 → 2026-12-02 143（+4）
 
 
 ---

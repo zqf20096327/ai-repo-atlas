@@ -1,6 +1,6 @@
 # 1146345502/reddit-skills
 
-⭐ 17 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/1146345502/reddit-skills) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/1146345502/reddit-skills) · 个人维护
 
 **让 AI agent 用真实浏览器账号操作 Reddit 的技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1146345502/reddit-skills 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-10-29 16 → 2026-12-01 17（+1）
+2026-10-30 16 → 2026-12-02 18（+2）
 
 
 ---

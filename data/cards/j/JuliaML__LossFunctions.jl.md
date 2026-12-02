@@ -1,6 +1,6 @@
 # JuliaML/LossFunctions.jl
 
-⭐ 153 · Julia · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/JuliaML/LossFunctions.jl) · [官网](https://juliaml.github.io/LossFunctions.jl/stable) · 组织维护
+⭐ 153 · Julia · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/JuliaML/LossFunctions.jl) · [官网](https://juliaml.github.io/LossFunctions.jl/stable) · 组织维护
 
 **Julia 机器学习损失函数库：提供常用监督损失的实现**
 
@@ -45,12 +45,12 @@ Julia 生态的损失函数包，实现机器学习中常用的监督损失（�
 ```mermaid
 xychart-beta
     title "JuliaML/LossFunctions.jl 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-10-29 153 → 2026-12-01 153（+0）
+2026-10-30 153 → 2026-12-02 153（+0）
 
 
 ---

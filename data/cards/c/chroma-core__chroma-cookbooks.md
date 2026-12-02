@@ -1,6 +1,6 @@
 # chroma-core/chroma-cookbooks
 
-⭐ 96 · Jupyter Notebook · 推送 2026-03-16 · [GitHub](https://github.com/chroma-core/chroma-cookbooks) · [官网](https://trychroma.com) · 组织维护
+⭐ 95 · Jupyter Notebook · 推送 2026-03-16 · [GitHub](https://github.com/chroma-core/chroma-cookbooks) · [官网](https://trychroma.com) · 组织维护
 
 **Chroma 示例与指南集合：构建基于 Chroma 的 AI 应用**
 
@@ -43,12 +43,12 @@ chroma-core 维护的示例代码库，提供基于 Chroma（向量数据库）�
 ```mermaid
 xychart-beta
     title "chroma-core/chroma-cookbooks 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 95 --> 97
-    line [96, 96]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 94 --> 97
+    line [96, 95]
 ```
 
-2026-10-29 96 → 2026-12-01 96（+0）
+2026-10-30 96 → 2026-12-02 95（-1）
 
 
 ---

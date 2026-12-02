@@ -1,6 +1,6 @@
 # ValerianXXX/JobFlow
 
-⭐ 198 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ValerianXXX/JobFlow) · 个人维护
+⭐ 197 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ValerianXXX/JobFlow) · 个人维护
 
 **本地优先的 Windows 求职申请工作流：AI 生成有据材料，人工确认提交**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ValerianXXX/JobFlow 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-12-02"]
     y-axis "stars" 195 --> 199
-    line [196, 197, 198, 198]
+    line [196, 197, 198, 197]
 ```
 
-2026-10-29 196 → 2026-12-01 198（+2）
+2026-10-30 196 → 2026-12-02 197（+1）
 
 
 ---

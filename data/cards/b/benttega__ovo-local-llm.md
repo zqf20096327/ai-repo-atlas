@@ -1,6 +1,6 @@
 # benttega/ovo-local-llm
 
-⭐ 106 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/benttega/ovo-local-llm) · [官网](https://ovoment.com) · 个人维护 · 中文 README
+⭐ 105 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/benttega/ovo-local-llm) · [官网](https://ovoment.com) · 个人维护 · 中文 README
 
 **Apple Silicon 本地 LLM 桌面应用：聊天/编码 Agent/图像生成**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "benttega/ovo-local-llm 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-18", "2026-11-26", "2026-12-02"]
     y-axis "stars" 104 --> 107
-    line [106, 105, 106, 106]
+    line [106, 105, 106, 105]
 ```
 
-2026-10-29 106 → 2026-12-01 106（+0）
+2026-10-30 106 → 2026-12-02 105（-1）
 
 
 ---

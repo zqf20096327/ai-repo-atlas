@@ -1,10 +1,10 @@
 # simplexai-labs/linger
 
-⭐ 5,419 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](heylinger.com) · 组织维护
+⭐ 5,628 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/simplexai-labs/linger) · [官网](heylinger.com) · 组织维护
 
-**在消费级 PC 本地运行的开源个人 Agent**
+**在消费级 PC/Mac 本地全量运行的个人 AI 代理**
 
-Linger 是一个在用户自己的 Mac/PC 上本地运行的个人 Agent：内置 MoE 推理引擎 PolyStrata，通过将高频专家放在 GPU、其余放在 RAM/SSD 的方式，使 125B 模型可在 12 GB 显存显卡上运行；提供 Model Autopilot 检测硬件并自动推荐安装模型、跨 Agent 共享的个人 Wiki 记忆（夜间从邮件/聊天/会议整理为图谱页面）、主动型 Another Me（基于规则改写的夜间自学习），以及 Agent 团队、后台任务委派、桌面/浏览器操作和语音转写。桌面应用处于 Beta，另支持 Docker Compose 部署；无 Intel Mac 安装包。
+Linger 是一个开源个人代理，核心是在本地硬件上运行大模型：自带 MoE 推理引擎 PolyStrata，将高频专家放 GPU、其余放 RAM/SSD，使 125B 模型可在 12 GB 显卡加 64 GB 内存上运行，本地推理无 token 费用。代理能力包括读取邮件/Slack/日历生成 wiki 记忆页、主动跟进事项的 Another Me（夜间根据反馈改写决策规则）、多代理团队协作（team.md）、浏览器与桌面操作、语音转录。安装器检测硬件后推荐并安装模型；桌面应用目前处于 Beta，提供 Windows/macOS/Linux 安装包，另有服务器、Docker 与源码方式。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Linger 是一个在用户自己的 Mac/PC 上本地运行的个人 Agent：内�
 
 ## 能力要点
 
-- PolyStrata 引擎：125B 模型以 2-bit 量化运行在 12 GB GPU（需 64 GB RAM）
-- Model Autopilot：检测硬件并自动推荐、安装、验证模型
-- 夜间整理邮件/聊天/会议为个人 Wiki 图谱，所有 Agent 共享检索
-- Another Me 主动跟进事务，每晚依据用户反馈重写决策规则
+- PolyStrata 引擎按专家热度分层放置，125B 模型跑在 12 GB GPU + 64 GB RAM
+- Model Autopilot：检测硬件后自动推荐、安装并验证最佳本地模型
+- 夜间将邮件/聊天/会议整理为个人 wiki，供所有代理检索
+- Another Me 主动代理：夜间读取消息反馈改写决策规则
 
 ## 适用场景
 
-- 在本地电脑上运行个人 AI 助手而不产生云端 token 费用
-- 让 Agent 自动跟进邮件、日历与 Slack 中的重要事项
-- 跨设备共享一台服务器为多个电脑提供 Agent 服务
+- 在无云账单的前提下让代理读写邮件、日历与 Slack 并跟进任务
+- 让代理团队在后台协作完成长任务而自己继续对话
+- 用本地代理做会议记录、转录与后续事项分发
+- 在消费级 GPU 笔记本上离线运行个人 AI 助手
 
 ## 场景标签
 
-`AI 助手` `推理引擎` · 领域:对话与助手
+`AI 助手` `推理引擎` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Linger is an open-source personal agent with a Claude-class brain running locally on your PC.
-> L18: - **A Claude-class brain, running locally.** A 125B model on a 12 GB GPU, on everyday Macs and PCs.
+> L20: - **A loyal AI sidekick.** It remembers what matters, proactively gets things done, and keeps your data on your dev
+> L120: - **Bring your own runtime:** Claude Code, Codex or Pi, on your GPU or your subscription. Each runs as it always d
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "simplexai-labs/linger 星数(近 20 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 5957
-    line [30, 68, 117, 182, 251, 342, 397, 421, 454, 1396, 2820, 3337, 3796, 4196, 4675, 4871, 5101, 5251, 5419, 5419]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 6187
+    line [30, 68, 117, 182, 251, 342, 397, 421, 454, 1396, 2820, 3337, 3796, 4196, 4675, 4871, 5101, 5251, 5419, 5628]
 ```
 
-2026-11-10 30 → 2026-12-01 5,419（+5,389）
+2026-11-10 30 → 2026-12-02 5,628（+5,598）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `41fbe7e7ad12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ff7d537d8486` · [字段定义](../../DATASET.md)*

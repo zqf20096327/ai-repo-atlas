@@ -1,6 +1,6 @@
 # energnn/energnn
 
-⭐ 34 · Python · MPL-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/energnn/energnn) · [官网](https://energnn.readthedocs.io) · 组织维护
+⭐ 34 · Python · MPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/energnn/energnn) · [官网](https://energnn.readthedocs.io) · 组织维护
 
 **面向能源网络的图神经网络库，基于 JAX/Flax**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "energnn/energnn 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-19", "2026-12-02"]
     y-axis "stars" 31 --> 35
     line [32, 34, 34]
 ```
 
-2026-10-29 32 → 2026-12-01 34（+2）
+2026-10-30 32 → 2026-12-02 34（+2）
 
 
 ---

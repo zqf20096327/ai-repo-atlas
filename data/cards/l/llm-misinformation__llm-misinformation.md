@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "llm-misinformation/llm-misinformation 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "llm-misinformation/llm-misinformation 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 87 --> 90
-    line [88, 89, 88, 89, 89]
+    line [89, 88, 89, 89]
 ```
 
-2026-10-29 88 → 2026-12-01 89（+1）
+2026-10-30 89 → 2026-12-02 89（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # koltyakov/varro
 
-⭐ 31 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://marketplace.visualstudio.com/items?itemName=koltyakov.varro) · 个人维护
 
 **在 VS Code 内运行 OpenCode 的编码 agent 工作台扩展**
 
@@ -44,13 +44,13 @@ VS Code/VSCodium 扩展，将 OpenCode CLI 嵌入编辑器并提供图形界面�
 
 ```mermaid
 xychart-beta
-    title "koltyakov/varro 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-27", "2026-11-29", "2026-12-01"]
+    title "koltyakov/varro 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 22 --> 32
-    line [24, 25, 26, 23, 26, 27, 28, 29, 30, 31, 31]
+    line [25, 26, 23, 26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-10-29 24 → 2026-12-01 31（+7）
+2026-10-30 25 → 2026-12-02 31（+6）
 
 
 ---

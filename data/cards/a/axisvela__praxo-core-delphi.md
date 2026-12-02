@@ -1,6 +1,6 @@
 # axisvela/praxo-core-delphi
 
-⭐ 4 · Pascal · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-delphi) · [官网](https://axisvela.github.io/praxo-core/languages/delphi/) · 组织维护
+⭐ 4 · Pascal · MIT · 推送 2026-12-01 · [GitHub](https://github.com/axisvela/praxo-core-delphi) · [官网](https://axisvela.github.io/praxo-core/languages/delphi/) · 组织维护
 
 **Delphi/Free Pascal 可嵌入 AI agent 框架：内置工具、策略与检查点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-delphi 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-01 4（+1）
+2026-11-26 3 → 2026-12-02 4（+1）
 
 
 ---

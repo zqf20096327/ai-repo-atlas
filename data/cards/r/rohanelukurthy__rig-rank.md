@@ -1,6 +1,6 @@
 # rohanelukurthy/rig-rank
 
-⭐ 21 · Go · MIT · 推送 2026-02-24 · [GitHub](https://github.com/rohanelukurthy/rig-rank) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-02-24 · [GitHub](https://github.com/rohanelukurthy/rig-rank) · 个人维护
 
 **通过 Ollama 在本机硬件上评测本地 LLM 性能的 Go CLI**
 
@@ -45,12 +45,12 @@ Go 编写的命令行工具，通过连接本地 Ollama 实例测量指定模型
 ```mermaid
 xychart-beta
     title "rohanelukurthy/rig-rank 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-10-29 21 → 2026-12-01 21（+0）
+2026-10-30 21 → 2026-12-02 22（+1）
 
 
 ---

@@ -46,12 +46,12 @@ Go binding，封装 TensorFlow Lite C API（libtensorflowlite_c.so），供 Go �
 ```mermaid
 xychart-beta
     title "mattn/go-tflite 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-12-02"]
     y-axis "stars" 321 --> 324
     line [322, 323, 322, 322]
 ```
 
-2026-10-29 322 → 2026-12-01 322（+0）
+2026-10-30 322 → 2026-12-02 322（+0）
 
 
 ---

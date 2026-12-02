@@ -1,6 +1,6 @@
 # SynapseLayer/synapse-layer
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/SynapseLayer/synapse-layer) · [官网](https://synapselayer.org) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/SynapseLayer/synapse-layer) · [官网](https://synapselayer.org) · 组织维护
 
 **给 AI agent 的持久记忆基础设施：加密存储与语义检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SynapseLayer/synapse-layer 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-10-29 13 → 2026-12-01 14（+1）
+2026-10-30 13 → 2026-12-02 15（+2）
 
 
 ---

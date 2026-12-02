@@ -1,6 +1,6 @@
 # selfishprimate/seekter
 
-⭐ 87 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/selfishprimate/seekter) · [官网](https://seekter.dev) · 个人维护
+⭐ 88 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/selfishprimate/seekter) · [官网](https://seekter.dev) · 个人维护
 
 **求职者用的 Claude Code 求职代理：搜索、过滤、代填申请**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "selfishprimate/seekter 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 75 --> 88
-    line [79, 80, 76, 85, 86, 87, 87]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 75 --> 89
+    line [79, 80, 76, 85, 86, 87, 88]
 ```
 
-2026-10-29 79 → 2026-12-01 87（+8）
+2026-10-30 79 → 2026-12-02 88（+9）
 
 
 ---

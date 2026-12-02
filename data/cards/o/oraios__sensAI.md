@@ -1,6 +1,6 @@
 # oraios/sensAI
 
-⭐ 83 · Python · NOASSERTION · 推送 2026-04-19 · [GitHub](https://github.com/oraios/sensAI) · [官网](https://oraios.github.io/sensAI/docs/) · 组织维护
+⭐ 84 · Python · NOASSERTION · 推送 2026-04-19 · [GitHub](https://github.com/oraios/sensAI) · [官网](https://oraios.github.io/sensAI/docs/) · 组织维护
 
 **面向快速机器学习实验的 Python 高层工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oraios/sensAI 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 82, 83, 83]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 81 --> 85
+    line [82, 83, 82, 83, 84]
 ```
 
-2026-10-29 82 → 2026-12-01 83（+1）
+2026-10-30 82 → 2026-12-02 84（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # LordPhenixDeNetra/buNtu
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/LordPhenixDeNetra/buNtu) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/LordPhenixDeNetra/buNtu) · 个人维护
 
 **给开发者的 Rust 开源 AI 网关：统一 API 接入 20+ 模型供应商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LordPhenixDeNetra/buNtu 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 3（+0）
 
 
 ---

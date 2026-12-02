@@ -45,12 +45,12 @@ DeepMind 论文《Personality Traits in Large Language Models》的官方复现�
 ```mermaid
 xychart-beta
     title "google-deepmind/personality_in_llms 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 49 --> 52
     line [51, 50, 51, 51]
 ```
 
-2026-10-29 51 → 2026-12-01 51（+0）
+2026-10-30 51 → 2026-12-02 51（+0）
 
 
 ---

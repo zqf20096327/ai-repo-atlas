@@ -1,6 +1,6 @@
 # LofiSu/LofiBot
 
-⭐ 166 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
+⭐ 168 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LofiSu/LofiBot) · 个人维护 · 中文 README
 
 **本地 TypeScript AI agent：把消息与定时事件转为任务**
 
@@ -46,12 +46,12 @@ LofiBot 是本地运行的 TypeScript agent：Router 维持对话进程，Worker
 ```mermaid
 xychart-beta
     title "LofiSu/LofiBot 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 161 --> 167
-    line [162, 166, 166]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 161 --> 169
+    line [162, 166, 168]
 ```
 
-2026-11-29 162 → 2026-12-01 166（+4）
+2026-11-29 162 → 2026-12-02 168（+6）
 
 
 ---

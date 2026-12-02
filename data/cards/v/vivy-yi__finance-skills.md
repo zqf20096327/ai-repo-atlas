@@ -1,6 +1,6 @@
 # vivy-yi/finance-skills
 
-⭐ 48 · HTML · MIT · 推送 2026-06-14 · [GitHub](https://github.com/vivy-yi/finance-skills) · [官网](https://vivy-yi.github.io/finance-skills/) · 个人维护 · 中文 README
+⭐ 49 · HTML · MIT · 推送 2026-06-14 · [GitHub](https://github.com/vivy-yi/finance-skills) · [官网](https://vivy-yi.github.io/finance-skills/) · 个人维护 · 中文 README
 
 **面向 AI Agent 的 CFO 财务职能 Skill 体系（34 场景 × 152 Skill）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vivy-yi/finance-skills 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 41 --> 49
-    line [42, 43, 42, 43, 44, 45, 47, 48, 48]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 41 --> 50
+    line [42, 43, 42, 43, 44, 45, 47, 48, 49]
 ```
 
-2026-10-29 42 → 2026-12-01 48（+6）
+2026-10-30 42 → 2026-12-02 49（+7）
 
 
 ---

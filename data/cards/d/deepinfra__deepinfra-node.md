@@ -45,12 +45,12 @@ DeepInfra 官方维护的 TypeScript/JavaScript SDK，封装 DeepInfra Inference
 ```mermaid
 xychart-beta
     title "deepinfra/deepinfra-node 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-12-02"]
     y-axis "stars" 20 --> 23
     line [21, 22, 21, 21]
 ```
 
-2026-10-29 21 → 2026-12-01 21（+0）
+2026-10-30 21 → 2026-12-02 21（+0）
 
 
 ---

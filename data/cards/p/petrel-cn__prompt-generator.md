@@ -1,6 +1,6 @@
 # petrel-cn/prompt-generator
 
-⭐ 45 · C# · MIT · 推送 2026-10-03 · [GitHub](https://github.com/petrel-cn/prompt-generator) · 个人维护 · 中文 README
+⭐ 46 · C# · MIT · 推送 2026-10-03 · [GitHub](https://github.com/petrel-cn/prompt-generator) · 个人维护 · 中文 README
 
 **中文/图片转英文绘图提示词的 Windows 单文件桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "petrel-cn/prompt-generator 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 40 --> 46
-    line [41, 43, 45, 45]
+    x-axis ["2026-11-12", "2026-11-16", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 40 --> 47
+    line [41, 43, 45, 46]
 ```
 
-2026-11-12 41 → 2026-12-01 45（+4）
+2026-11-12 41 → 2026-12-02 46（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # DataScienceUIBK/Rankify
 
-⭐ 681 · Python · 推送 2026-11-21 · [GitHub](https://github.com/DataScienceUIBK/Rankify) · [官网](https://rankify.readthedocs.io/) · 组织维护
+⭐ 682 · Python · 推送 2026-11-21 · [GitHub](https://github.com/DataScienceUIBK/Rankify) · [官网](https://rankify.readthedocs.io/) · 组织维护
 
 **检索、重排序与 RAG 的 Python 工具包，面向研究评测与开发**
 
@@ -46,12 +46,12 @@ Rankify 是模块化的检索/重排序/RAG 框架：支持 7 种以上检索技
 ```mermaid
 xychart-beta
     title "DataScienceUIBK/Rankify 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-26", "2026-11-27", "2026-12-02"]
     y-axis "stars" 680 --> 685
-    line [684, 683, 684, 683, 684, 683, 682, 681, 681]
+    line [684, 683, 684, 683, 684, 683, 682, 681, 682]
 ```
 
-2026-10-29 684 → 2026-12-01 681（-3）
+2026-10-30 684 → 2026-12-02 682（-2）
 
 
 ---

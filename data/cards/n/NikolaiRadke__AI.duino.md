@@ -1,6 +1,6 @@
 # NikolaiRadke/AI.duino
 
-⭐ 65 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/NikolaiRadke/AI.duino) · [官网](http://www.monstermaker.de) · 个人维护
+⭐ 65 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NikolaiRadke/AI.duino) · [官网](http://www.monstermaker.de) · 个人维护
 
 **给 Arduino IDE 开发者接入多家 AI 的编程助手插件**
 
@@ -45,12 +45,12 @@ AI.duino 是 Arduino IDE 2.X 的插件，将 Claude、ChatGPT、Gemini、Mistral
 ```mermaid
 xychart-beta
     title "NikolaiRadke/AI.duino 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-11-30", "2026-12-02"]
     y-axis "stars" 58 --> 66
     line [60, 59, 61, 62, 63, 64, 65, 65]
 ```
 
-2026-10-29 60 → 2026-12-01 65（+5）
+2026-10-30 60 → 2026-12-02 65（+5）
 
 
 ---

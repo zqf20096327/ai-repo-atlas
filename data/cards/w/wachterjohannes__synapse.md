@@ -1,6 +1,6 @@
 # wachterjohannes/synapse
 
-⭐ 4 · PHP · MIT · 推送 2026-11-21 · [GitHub](https://github.com/wachterjohannes/synapse) · [官网](https://johanneswachter.dev/synapse/) · 个人维护
+⭐ 5 · PHP · MIT · 推送 2026-11-21 · [GitHub](https://github.com/wachterjohannes/synapse) · [官网](https://johanneswachter.dev/synapse/) · 个人维护
 
 **用 Symfony AI 把 markdown 笔记变成可问答的 MCP 第二大脑**
 
@@ -46,12 +46,12 @@ Synapse 将一个 markdown 笔记目录做成第二大脑：capture 类 agent �
 ```mermaid
 xychart-beta
     title "wachterjohannes/synapse 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-23", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-23 4 → 2026-12-01 4（+0）
+2026-11-23 4 → 2026-12-02 5（+1）
 
 
 ---

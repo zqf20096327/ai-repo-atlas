@@ -1,6 +1,6 @@
 # pingcap/autoflow
 
-⭐ 2,987 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
+⭐ 2,988 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
 
 **基于 GraphRAG 与 TiDB 向量存储的对话式知识库工具**
 
@@ -45,12 +45,12 @@ AutoFlow 是构建在 TiDB Vector、LlamaIndex 与 DSPy 之上的开源知识图
 ```mermaid
 xychart-beta
     title "pingcap/autoflow 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 2976 --> 2988
-    line [2978, 2977, 2982, 2983, 2984, 2985, 2987, 2987]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 2976 --> 2989
+    line [2978, 2977, 2982, 2983, 2984, 2985, 2987, 2988]
 ```
 
-2026-10-29 2,978 → 2026-12-01 2,987（+9）
+2026-10-30 2,978 → 2026-12-02 2,988（+10）
 
 
 ---

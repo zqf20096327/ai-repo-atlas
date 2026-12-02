@@ -1,6 +1,6 @@
 # somastllc/somali-nlp-corpus
 
-⭐ 115 · Rust · 推送 2026-11-19 · [GitHub](https://github.com/somastllc/somali-nlp-corpus) · [官网](https://huggingface.co/datasets/somast/somali-nlp-corpus) · 组织维护
+⭐ 116 · Rust · 推送 2026-11-19 · [GitHub](https://github.com/somastllc/somali-nlp-corpus) · [官网](https://huggingface.co/datasets/somast/somali-nlp-corpus) · 组织维护
 
 **索马里语文本语料库与数据处理管线，面向 NLP 研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "somastllc/somali-nlp-corpus 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-01"]
-    y-axis "stars" 107 --> 116
-    line [109, 108, 112, 113, 115, 115]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-02"]
+    y-axis "stars" 107 --> 117
+    line [109, 108, 112, 113, 115, 116]
 ```
 
-2026-10-29 109 → 2026-12-01 115（+6）
+2026-10-30 109 → 2026-12-02 116（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/delegate52
 
-⭐ 125 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/microsoft/delegate52) · [官网](https://arxiv.org/abs/2604.15597) · 组织维护
+⭐ 124 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/microsoft/delegate52) · [官网](https://arxiv.org/abs/2604.15597) · 组织维护
 
 **评测 LLM 长程文档代编辑保真度的基准（52 领域）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/delegate52 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-02"]
     y-axis "stars" 122 --> 126
-    line [123, 124, 125, 125]
+    line [123, 124, 125, 124]
 ```
 
-2026-10-28 123 → 2026-12-01 125（+2）
+2026-10-29 123 → 2026-12-02 124（+1）
 
 
 ---

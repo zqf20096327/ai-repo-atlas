@@ -1,6 +1,6 @@
 # newstarbar/ModCrafting
 
-⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
 
 **给 AI 编码 Agent 提供 43 个 Minecraft Fabric 模组开发 MCP 工具**
 
@@ -47,12 +47,12 @@ ModCrafting 为 Claude Code、Codex、Cursor 等 26 个具名 AI 编码 Agent �
 ```mermaid
 xychart-beta
     title "newstarbar/ModCrafting 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-30 22 → 2026-12-01 22（+0）
+2026-11-30 22 → 2026-12-02 22（+0）
 
 
 ---

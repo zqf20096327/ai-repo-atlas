@@ -1,6 +1,6 @@
 # rakgoorak/SuperAi-RAKKYXD
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/rakgoorak/SuperAi-RAKKYXD) · [官网](https://rakgoorak.github.io/SuperAi-RAKKYXD/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rakgoorak/SuperAi-RAKKYXD) · [官网](https://rakgoorak.github.io/SuperAi-RAKKYXD/) · 个人维护 · 中文 README
 
 **统一多家 AI 编程助手的本地优先桌面工作区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rakgoorak/SuperAi-RAKKYXD 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-27", "2026-12-02"]
     y-axis "stars" 11 --> 16
     line [12, 13, 14, 15, 15]
 ```
 
-2026-11-11 12 → 2026-12-01 15（+3）
+2026-11-11 12 → 2026-12-02 15（+3）
 
 
 ---

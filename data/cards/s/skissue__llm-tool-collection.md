@@ -1,6 +1,6 @@
 # skissue/llm-tool-collection
 
-⭐ 99 · Emacs Lisp · GPL-3.0 · 推送 2026-02-26 · [GitHub](https://github.com/skissue/llm-tool-collection) · 个人维护
+⭐ 100 · Emacs Lisp · GPL-3.0 · 推送 2026-02-26 · [GitHub](https://github.com/skissue/llm-tool-collection) · 个人维护
 
 **Emacs LLM agent 的工具集：文件/缓冲区/搜索/系统类可调用工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skissue/llm-tool-collection 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 96 --> 100
-    line [97, 98, 97, 98, 99, 99]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 96 --> 101
+    line [97, 98, 97, 98, 99, 100]
 ```
 
-2026-10-29 97 → 2026-12-01 99（+2）
+2026-10-30 97 → 2026-12-02 100（+3）
 
 
 ---

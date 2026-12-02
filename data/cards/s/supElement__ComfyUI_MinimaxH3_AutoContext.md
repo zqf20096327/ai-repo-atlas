@@ -1,6 +1,6 @@
 # supElement/ComfyUI_MinimaxH3_AutoContext
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/supElement/ComfyUI_MinimaxH3_AutoContext) · 个人维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/supElement/ComfyUI_MinimaxH3_AutoContext) · 个人维护 · 中文 README
 
 **ComfyUI 节点：显存受限下用 MiniMax H3 分段生成长视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "supElement/ComfyUI_MinimaxH3_AutoContext 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 35 --> 42
-    line [38, 36, 39, 40, 41, 41]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 35 --> 43
+    line [38, 36, 39, 40, 41, 42]
 ```
 
-2026-10-29 38 → 2026-12-01 41（+3）
+2026-10-30 38 → 2026-12-02 42（+4）
 
 
 ---

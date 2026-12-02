@@ -1,6 +1,6 @@
 # Chimera-Protocol/csl-core
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/Chimera-Protocol/csl-core) · [官网](https://runtime.chimera-protocol.com/) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/Chimera-Protocol/csl-core) · [官网](https://runtime.chimera-protocol.com/) · 组织维护
 
 **发现并治理主机上 AI agent 的策略执行框架：Z3+TLA+ 证明、模型外强制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Chimera-Protocol/csl-core 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-10-29 27 → 2026-12-01 28（+1）
+2026-10-30 27 → 2026-12-02 29（+2）
 
 
 ---

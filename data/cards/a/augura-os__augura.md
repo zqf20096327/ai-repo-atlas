@@ -1,6 +1,6 @@
 # augura-os/augura
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/augura-os/augura) · [官网](https://auguraos.com/en) · 组织维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/augura-os/augura) · [官网](https://auguraos.com/en) · 组织维护 · 中文 README
 
 **面向手游 UA 团队的本地优先创意知识图谱系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "augura-os/augura 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-10-29 15 → 2026-12-01 18（+3）
+2026-10-30 15 → 2026-12-02 19（+4）
 
 
 ---

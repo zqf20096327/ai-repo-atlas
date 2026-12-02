@@ -1,6 +1,6 @@
 # vaibhav-space/vindex
 
-⭐ 20 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/vaibhav-space/vindex) · [官网](https://vaibhav-space.github.io/vindex/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/vaibhav-space/vindex) · [官网](https://vaibhav-space.github.io/vindex/) · 个人维护
 
 **本地视频知识编译器：把视频一次性编译成结构化 JSON/Markdown 供 AI 消费**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vaibhav-space/vindex 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-01"]
-    y-axis "stars" 11 --> 21
-    line [16, 12, 19, 20, 20]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
+    y-axis "stars" 11 --> 22
+    line [16, 12, 19, 20, 21]
 ```
 
-2026-10-29 16 → 2026-12-01 20（+4）
+2026-10-30 16 → 2026-12-02 21（+5）
 
 
 ---

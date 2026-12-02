@@ -1,6 +1,6 @@
 # Teriks/dgenerate
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-11-29 · [GitHub](https://github.com/Teriks/dgenerate) · [官网](https://dgenerate.readthedocs.io) · 个人维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/Teriks/dgenerate) · [官网](https://dgenerate.readthedocs.io) · 个人维护
 
 **可脚本化的 Stable Diffusion 图像/视频生成命令行工具与库**
 
@@ -46,12 +46,12 @@ dgenerate 提供命令行与 Python 库两种形态，用于生成和编辑图�
 ```mermaid
 xychart-beta
     title "Teriks/dgenerate 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-29", "2026-12-02"]
     y-axis "stars" 43 --> 47
     line [45, 44, 45, 46, 46]
 ```
 
-2026-10-29 45 → 2026-12-01 46（+1）
+2026-10-30 45 → 2026-12-02 46（+1）
 
 
 ---

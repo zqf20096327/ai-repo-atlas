@@ -1,6 +1,6 @@
 # nakielski/second-brain
 
-⭐ 10 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/nakielski/second-brain) · 个人维护
+⭐ 10 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nakielski/second-brain) · 个人维护
 
 **让 AI agent 交互式搭建 Obsidian 第二大脑知识库的引导清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nakielski/second-brain 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-27 10 → 2026-12-01 10（+0）
+2026-10-28 10 → 2026-12-02 10（+0）
 
 
 ---

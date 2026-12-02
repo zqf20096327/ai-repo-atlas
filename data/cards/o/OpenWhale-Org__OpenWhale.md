@@ -1,6 +1,6 @@
 # OpenWhale-Org/OpenWhale
 
-⭐ 74 · TypeScript · 推送 2026-11-21 · [GitHub](https://github.com/OpenWhale-Org/OpenWhale) · [官网](https://open.whale.dance) · 组织维护 · 中文 README
+⭐ 74 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/OpenWhale-Org/OpenWhale) · [官网](https://open.whale.dance) · 组织维护 · 中文 README
 
 **TypeScript 自动化交易策略框架，AI 可编写/驱动策略**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenWhale-Org/OpenWhale 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-10-29 74 → 2026-12-01 74（+0）
+2026-10-30 74 → 2026-12-02 74（+0）
 
 
 ---

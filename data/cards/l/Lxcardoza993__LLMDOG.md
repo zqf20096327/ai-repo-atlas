@@ -1,6 +1,6 @@
 # Lxcardoza993/LLMDOG
 
-⭐ 13 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Lxcardoza993/LLMDOG) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Lxcardoza993/LLMDOG) · 个人维护 · 中文 README
 
 **LLM 驱动的本机服务看门狗：探活、诊断、自动修复**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lxcardoza993/LLMDOG 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    title "Lxcardoza993/LLMDOG 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 10 --> 15
-    line [12, 13, 14, 11, 14, 13, 13]
+    line [13, 14, 11, 14, 13, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 13（+1）
+2026-10-30 13 → 2026-12-02 12（-1）
 
 
 ---

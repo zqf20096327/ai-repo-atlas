@@ -1,10 +1,10 @@
 # TNY-Robotics/TNY-360
 
-⭐ 365 · C++ · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/TNY-Robotics/TNY-360) · [官网](https://tny-robotics.com/tny-360) · 组织维护
+⭐ 366 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/TNY-Robotics/TNY-360) · [官网](https://tny-robotics.com/tny-360) · 组织维护
 
-**开源四足机器狗的完整源码与硬件设计（含 3D/PCB/固件）**
+**开源四足机器人：硬件+固件+3D模型全套自建方案**
 
-TNY Robotics 团队维护的开源机器狗项目，提供全套自制资料：BOM 物料清单、FreeCAD 工程与可打印 STL、自制 PCB 的 Gerber 文件、以及基于 PlatformIO（C++/ESP-IDF）的 ESP32-S3 固件与传感器驱动。硬件采用 12 个改装位置反馈的 MG996R 舵机、200Hz 闭环控制、双核架构（Core 1 运行运动学控制环、Core 0 处理 WebSocket/UI），带摄像头、ToF 测距、IMU 等传感器，并可通过积木式 Web 应用 TNY-Coder 编程。许可为 CC BY-NC-SA 4.0，限非商业用途。
+面向个人制作者的开源四足机器人项目，提供 3D 打印文件（STL/3MF）、PCB 设计与基于 ESP32-S3 的 ESP-IDF C++ 固件。采用双核架构：Core 0 处理 WebSocket 与 UI 编排，Core 1 运行 200Hz 运动学/控制闭环；通过经 Op-Amp 缓冲板改造的 MG996R 舵机实现位置反馈，支持机械限位自动标定与网页端错误诊断。可经积木式编程界面或 Python/JS/TS SDK 编程，背部扩展口支持自定义模块。许可为 CC BY-NC-SA 4.0（非商业）。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ TNY Robotics 团队维护的开源机器狗项目，提供全套自制资料：B
 
 ## 能力要点
 
-- 提供 BOM、CAD（FreeCAD/STL）、PCB Gerber 与固件的全套自制文件
-- ESP32-S3 双核架构，200Hz 闭环运动学控制
-- MG996R 舵机经 Op-Amp 改装获得位置反馈
-- 支持 TNY-Coder 积木式 Web 编程与背部 I2C/电源扩展口
+- 全套自建材料：STL/3MF 打印文件、PCB 设计、ESP32-S3 固件
+- 双核架构：200Hz 闭环控制与 WebSocket/UI 编排分离
+- Op-Amp 缓冲板改造 MG996R 舵机实现位置反馈
+- 积木编程界面与 Python / JS/TS SDK
 
 ## 适用场景
 
-- 按官方分步指南自制并组装一台开源机器狗
-- 3D 打印结构件、打样自制 PCB 并烧录固件复现整机
-- 在扩展口上开发自定义硬件模块或修改固件
+- 自己 3D 打印并组装一台四足机器人
+- 学习 ESP-IDF 嵌入式控制与舵机闭环反馈
+- 通过 SDK 或扩展口二次开发机器人功能
 
 ## 场景标签
 
- · 领域:机器人/开源硬件
+ · 领域:机器人/硬件开发
 
 ## 证据(README 行号)
 
-> L34: * 🧬 **Dual-Core Architecture:** A segregated system using the ESP32-S3. Core 1 ("Reflex") runs a strict 200Hz kinem
-> L53: * **Vision:** OV2640 Camera Module
+> L26: * 🧠 **ESP32-S3 Firmware** - The ESP-IDF C++ firmware & drivers powering the robot.
+> L31: * 🧬 **Dual-Core Architecture:** A segregated system using the ESP32-S3. Core 0 ("Brain") handles WebSockets, UI, an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TNY-Robotics/TNY-360 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 351 --> 366
-    line [354, 356, 352, 361, 363, 364, 365, 365]
+    title "TNY-Robotics/TNY-360 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 351 --> 367
+    line [356, 352, 361, 363, 364, 365, 366]
 ```
 
-2026-10-29 354 → 2026-12-01 365（+11）
+2026-10-30 356 → 2026-12-02 366（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 low · 依据 README sha `5c6287de97e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `ae8923af69f5` · [字段定义](../../DATASET.md)*

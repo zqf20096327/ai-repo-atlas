@@ -1,6 +1,6 @@
 # erdogant/bnlearn
 
-⭐ 648 · Jupyter Notebook · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/erdogant/bnlearn) · [官网](https://erdogant.github.io/bnlearn) · 个人维护
+⭐ 649 · Jupyter Notebook · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/erdogant/bnlearn) · [官网](https://erdogant.github.io/bnlearn) · 个人维护
 
 **贝叶斯网络因果发现 Python 库：结构/参数学习、推断与采样**
 
@@ -46,12 +46,12 @@ bnlearn 是用于因果发现的 Python 包，通过从数据中学习贝叶斯�
 ```mermaid
 xychart-beta
     title "erdogant/bnlearn 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 644 --> 649
-    line [645, 646, 648, 647, 648, 648]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 644 --> 650
+    line [645, 646, 648, 647, 648, 649]
 ```
 
-2026-10-29 645 → 2026-12-01 648（+3）
+2026-10-30 645 → 2026-12-02 649（+4）
 
 
 ---

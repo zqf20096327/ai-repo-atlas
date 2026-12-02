@@ -1,6 +1,6 @@
 # BigSweetPotatoStudio/HyperChat
 
-⭐ 708 · TypeScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/BigSweetPotatoStudio/HyperChat) · 组织维护 · 中文 README
+⭐ 707 · TypeScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/BigSweetPotatoStudio/HyperChat) · 组织维护 · 中文 README
 
 **本地 AI Agent 平台/聊天客户端，配置文件驱动，MCP 工具集成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BigSweetPotatoStudio/HyperChat 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 707 --> 710
-    line [708, 709, 708, 708]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 706 --> 710
+    line [708, 709, 708, 707]
 ```
 
-2026-10-29 708 → 2026-12-01 708（+0）
+2026-10-30 708 → 2026-12-02 707（-1）
 
 
 ---

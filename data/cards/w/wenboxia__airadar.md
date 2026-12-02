@@ -1,6 +1,6 @@
 # wenboxia/airadar
 
-⭐ 23 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wenboxia/airadar) · [官网](https://wenboxia.github.io/airadar/) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wenboxia/airadar) · [官网](https://wenboxia.github.io/airadar/) · 个人维护 · 中文 README
 
 **每日定时运行的 AI 行业情报筛选与知识库工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wenboxia/airadar 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-10-29 23 → 2026-12-01 23（+0）
+2026-10-30 23 → 2026-12-02 22（-1）
 
 
 ---

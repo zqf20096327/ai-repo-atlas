@@ -1,6 +1,6 @@
 # Wendystar0628/AI-All-Round-Bench
 
-⭐ 185 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Wendystar0628/AI-All-Round-Bench) · [官网](https://octathlon.wendystars.com/) · 个人维护 · 中文 README
+⭐ 199 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Wendystar0628/AI-All-Round-Bench) · [官网](https://octathlon.wendystars.com/) · 个人维护 · 中文 README
 
 **给 AI 编程智能体的限时挑战测评平台，按专题组织并公开排行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Wendystar0628/AI-All-Round-Bench 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 73 --> 195
-    line [83, 107, 155, 165, 175, 180, 185, 185]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 72 --> 210
+    line [83, 107, 155, 165, 175, 180, 185, 199]
 ```
 
-2026-11-23 83 → 2026-12-01 185（+102）
+2026-11-23 83 → 2026-12-02 199（+116）
 
 
 ---

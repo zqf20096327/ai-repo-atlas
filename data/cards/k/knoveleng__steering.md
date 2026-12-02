@@ -1,6 +1,6 @@
 # knoveleng/steering
 
-⭐ 12 · Jupyter Notebook · 推送 2026-09-13 · [GitHub](https://github.com/knoveleng/steering) · [官网](https://knoveleng.github.io/steering/) · 组织维护
+⭐ 11 · Jupyter Notebook · 推送 2026-09-13 · [GitHub](https://github.com/knoveleng/steering) · [官网](https://knoveleng.github.io/steering/) · 组织维护
 
 **LLM 行为控制研究库：通过保范旋转实现激活层面的行为转向**
 
@@ -46,12 +46,12 @@ ACL 2026 论文 Selective Steering 的官方 Python 实现，面向研究者在�
 ```mermaid
 xychart-beta
     title "knoveleng/steering 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    line [11, 12, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

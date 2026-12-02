@@ -1,6 +1,6 @@
 # CarlDog/openchronicle-mcp
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/CarlDog/openchronicle-mcp) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/CarlDog/openchronicle-mcp) · 个人维护
 
 **面向 LLM agent 的持久记忆数据库，REST+MCP 双通道服务**
 
@@ -46,12 +46,12 @@ SQLite 持久化存储，供 LLM agent 跨会话保存决策、里程碑与被�
 ```mermaid
 xychart-beta
     title "CarlDog/openchronicle-mcp 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

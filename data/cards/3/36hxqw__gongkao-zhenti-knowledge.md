@@ -1,6 +1,6 @@
 # 36hxqw/gongkao-zhenti-knowledge
 
-⭐ 3 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/36hxqw/gongkao-zhenti-knowledge) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/36hxqw/gongkao-zhenti-knowledge) · 个人维护
 
 **公考行测/申论真题知识库，作为 Agent Skill 供 AI 宿主检索调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "36hxqw/gongkao-zhenti-knowledge 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-15", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-15 3 → 2026-12-01 3（+0）
+2026-11-15 3 → 2026-12-02 4（+1）
 
 
 ---

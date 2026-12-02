@@ -1,6 +1,6 @@
 # samouraiworld/awesome-mistral
 
-⭐ 49 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 组织维护
+⭐ 49 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 组织维护
 
 **面向 Mistral 生态开发者的资源策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samouraiworld/awesome-mistral 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-29 49 → 2026-12-01 49（+0）
+2026-10-30 49 → 2026-12-02 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sahandsafizadeh/qeep
 
-⭐ 52 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sahandsafizadeh/qeep) · 个人维护
+⭐ 52 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sahandsafizadeh/qeep) · 个人维护
 
 **Go 语言深度学习框架：张量、自动微分与 CUDA 加速**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sahandsafizadeh/qeep 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-21", "2026-12-02"]
     y-axis "stars" 49 --> 53
     line [50, 52, 52]
 ```
 
-2026-10-29 50 → 2026-12-01 52（+2）
+2026-10-30 50 → 2026-12-02 52（+2）
 
 
 ---

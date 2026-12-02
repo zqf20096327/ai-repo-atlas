@@ -1,6 +1,6 @@
 # benedekrozemberczki/littleballoffur
 
-⭐ 714 · Python · GPL-3.0 · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/littleballoffur) · [官网](https://little-ball-of-fur.readthedocs.io) · 个人维护
+⭐ 715 · Python · GPL-3.0 · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/littleballoffur) · [官网](https://little-ball-of-fur.readthedocs.io) · 个人维护
 
 **给开发者的 Python 图采样算法库**
 
@@ -45,12 +45,12 @@ Python 图采样扩展库，为 NetworkX/NetworKit 等图数据提供顶点、�
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/littleballoffur 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 713 --> 715
-    line [714, 714]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 713 --> 716
+    line [714, 715]
 ```
 
-2026-10-29 714 → 2026-12-01 714（+0）
+2026-10-30 714 → 2026-12-02 715（+1）
 
 
 ---

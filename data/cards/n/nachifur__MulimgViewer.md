@@ -1,6 +1,6 @@
 # nachifur/MulimgViewer
 
-⭐ 1,407 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/) · 个人维护 · 中文 README
+⭐ 1,408 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/nachifur/MulimgViewer) · [官网](https://mulimgviewer.readthedocs.io/) · 个人维护 · 中文 README
 
 **多图像浏览器：一个界面并排显示、比较与拼接多图**
 
@@ -47,12 +47,12 @@ MulimgViewer 是一个多图像浏览器，在单一界面加载并排显示来�
 ```mermaid
 xychart-beta
     title "nachifur/MulimgViewer 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 1402 --> 1408
-    line [1403, 1404, 1405, 1404, 1406, 1404, 1406, 1407, 1407]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 1402 --> 1409
+    line [1403, 1404, 1405, 1404, 1406, 1404, 1406, 1407, 1408]
 ```
 
-2026-10-29 1,403 → 2026-12-01 1,407（+4）
+2026-10-30 1,403 → 2026-12-02 1,408（+5）
 
 
 ---

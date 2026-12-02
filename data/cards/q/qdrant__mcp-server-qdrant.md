@@ -1,10 +1,10 @@
 # qdrant/mcp-server-qdrant
 
-⭐ 1,580 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qdrant/mcp-server-qdrant) · [官网](https://qdrant.tech) · 组织维护
+⭐ 1,581 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/qdrant/mcp-server-qdrant) · [官网](https://qdrant.tech) · 组织维护
 
-**给 MCP 客户端提供 Qdrant 语义记忆存取的服务器**
+**给 MCP 客户端提供 Qdrant 语义记忆存取的官方服务器**
 
-Qdrant 官方的 Model Context Protocol 服务器实现，在 Qdrant 向量数据库之上提供语义记忆层，暴露 qdrant-store 与 qdrant-find 两个工具供 MCP 客户端存储和检索信息。通过环境变量配置（Qdrant 服务器 URL/API key 或本地数据库路径、嵌入模型、默认集合、只读模式等），嵌入仅支持 FastEmbed 模型，默认 all-MiniLM-L6-v2。支持 stdio/SSE/streamable-http 三种传输协议，README 另给出将其配置为 Cursor/Windsurf/Claude Code 语义代码搜索工具的定制说明。
+Qdrant 官方实现的 Model Context Protocol 服务器，在 Qdrant 向量数据库之上提供语义记忆层：通过 qdrant-store 与 qdrant-find 两个工具存取信息，供任意 MCP 兼容客户端调用。基于 FastMCP 构建，支持 stdio/SSE/streamable-http 三种传输协议，嵌入默认使用 fastembed 的 all-MiniLM-L6-v2 模型；连接方式支持远程 QDRANT_URL 或本地 QDRANT_LOCAL_PATH。可通过 uvx 运行、Docker 构建或 Smithery 安装，README 给出 Claude Desktop、Cursor/Windsurf、Claude Code、VS Code 的接入配置示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Qdrant 官方的 Model Context Protocol 服务器实现，在 Qdrant 向量数�
 
 ## 能力要点
 
-- 提供 qdrant-store / qdrant-find 两个 MCP 工具存取语义记忆
-- 支持 stdio、SSE、streamable-http 三种传输协议
-- 支持远程 Qdrant 服务器或 QDRANT_LOCAL_PATH 本地数据库两种后端
-- 可自定义工具描述以适配 Cursor/Windsurf 代码搜索场景
+- 提供 qdrant-store/qdrant-find 两个 MCP 工具做语义记忆存取
+- 支持 stdio/SSE/streamable-http 三种传输协议
+- 支持远程 Qdrant 服务器与本地数据库路径两种连接方式
+- 可自定义工具描述，改造为代码语义检索工具
 
 ## 适用场景
 
-- 为支持 MCP 的客户端接入 Qdrant 语义记忆存取
-- 在 Cursor/Windsurf/Claude Code 中做代码片段语义搜索
-- 通过 SSE 在团队或云端共享记忆服务器
+- 为 Claude Desktop 等 MCP 客户端添加长期语义记忆
+- 在 Cursor/Windsurf 中按自然语言检索代码片段
+- 在 Claude Code 中对现有代码库做语义搜索
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Qdrant 官方的 Model Context Protocol 服务器实现，在 Qdrant 向量数�
 
 > L10: This repository is an example of how to create a MCP server for Qdrant, a vector search engine.
 > L14: An official Model Context Protocol server for keeping and retrieving memories in the Qdrant vector search engine.
-> L194: This MCP server can be used with any MCP-compatible client. For example, you can use it with
+> L15: It acts as a semantic memory layer on top of the Qdrant database.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "qdrant/mcp-server-qdrant 星数(近 19 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1551 --> 1582
-    line [1558, 1560, 1561, 1562, 1553, 1565, 1567, 1568, 1570, 1571, 1572, 1573, 1575, 1577, 1578, 1579, 1578, 1580, 1580]
+    title "qdrant/mcp-server-qdrant 星数(近 18 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1551 --> 1583
+    line [1560, 1561, 1562, 1553, 1565, 1567, 1568, 1570, 1571, 1572, 1573, 1575, 1577, 1578, 1579, 1578, 1580, 1581]
 ```
 
-2026-10-29 1,558 → 2026-12-01 1,580（+22）
+2026-10-30 1,560 → 2026-12-02 1,581（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1848f3c424c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `73465737f475` · [字段定义](../../DATASET.md)*

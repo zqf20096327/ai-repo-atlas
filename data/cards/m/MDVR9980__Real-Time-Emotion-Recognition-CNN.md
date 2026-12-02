@@ -1,6 +1,6 @@
 # MDVR9980/Real-Time-Emotion-Recognition-CNN
 
-⭐ 26 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/MDVR9980/Real-Time-Emotion-Recognition-CNN) · 个人维护
+⭐ 27 · Jupyter Notebook · 推送 2026-01-28 · [GitHub](https://github.com/MDVR9980/Real-Time-Emotion-Recognition-CNN) · 个人维护
 
 **CNN 实时摄像头表情识别工具，按情绪叠加滤镜**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MDVR9980/Real-Time-Emotion-Recognition-CNN 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-10-29 26 → 2026-12-01 26（+0）
+2026-10-30 26 → 2026-12-02 27（+1）
 
 
 ---

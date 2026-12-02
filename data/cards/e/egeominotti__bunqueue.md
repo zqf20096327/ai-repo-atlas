@@ -1,16 +1,16 @@
 # egeominotti/bunqueue
 
-⭐ 602 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 602 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
-**为 Bun 生态提供无需 Redis 的任务队列与定时调度**
+**面向 Bun 开发者的任务队列库：内置 SQLite、MCP 与 DLQ，无需 Redis**
 
-面向 Bun/Node.js 等运行时的任务队列库与服务，默认使用内存或单文件 SQLite 持久化，扩展时支持 PostgreSQL 16–18 多 broker 模式。提供 DLQ、cron 调度、S3 备份、任务流依赖（FlowProducer）与内置 MCP server（79 个工具，供 AI agent 控制队列）。API 兼容 BullMQ/BullMQ Pro 的 Queue/Worker/QueuePro 等接口。部署方式包括嵌入式库、Docker 服务器（四种 Linux 基础镜像变体）、独立可执行文件与多语言客户端（Node/Deno/Python/PHP/Go/Rust/Elixir）。
+bunqueue 是运行在 Bun 上的任务队列，提供嵌入式模式（队列运行在应用进程内，内存或单文件 SQLite 持久化）与独立 TCP 服务器模式（支持 PostgreSQL 16–18 多 broker 扩展）。功能覆盖重试退避、优先级、cron 调度、死信队列、速率限制、FlowProducer 任务依赖。内置 MCP server（79 个主工具）供 AI agent 直接控制队列，客户端 API 兼容 BullMQ/BullMQ Pro。提供 Docker 镜像、独立可执行文件及多语言客户端。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 默认无需外部基础设施：内存或单文件 SQLite，PostgreSQL 多 broker 可选
-- 内置 MCP server，含 79 个工具供 AI agent 操控队列
-- 兼容 BullMQ/BullMQ Pro API（Queue/Worker/FlowProducer/QueuePro 等）
-- 提供 DLQ、cron、限流、重试退避、S3 备份等服务端能力
+- 嵌入式模式默认内存/SQLite，无需 Redis 等外部基础设施
+- 内置 MCP server（79 个主工具）供 AI agent 控制队列
+- BullMQ/BullMQ Pro 兼容 API（Queue/Worker/FlowProducer/QueuePro）
+- PostgreSQL 16–18 多 broker 模式与 DLQ、cron、S3 备份
 
 ## 适用场景
 
-- 为 AI agent 搭建带调度能力的任务队列
-- 不想运维 Redis 的单机或嵌入式部署
-- 用 PostgreSQL 多 broker 横向扩展 worker 集群
-- 从 BullMQ 迁移既有 Node/Bun 任务队列代码
+- 为 Bun/Node.js 应用添加后台任务与定时调度
+- 让 AI agent 通过 MCP 直接管理任务队列
+- 不想运维 Redis 的团队部署任务队列
+- 通过 PostgreSQL 多 broker 实现多 worker 扩展
 
 ## 场景标签
 
- · 领域:开发工具/消息队列基础设施
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11:  High-performance job queue for Bun. Memory or one-file SQLite; PostgreSQL 16–18 multi-broker when you scale.
-> L249: - **MCP server included** — 79 primary tools; AI agents get full queue control out of the box
-> L245: - **BullMQ and BullMQ Pro-compatible API** — `Queue`, `Worker`,
+> L249: - **MCP server included**: 79 primary tools (plus 3 optional workflow tools) for direct AI agent queue control
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "egeominotti/bunqueue 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 587 --> 603
     line [590, 591, 588, 591, 592, 593, 594, 595, 597, 599, 602, 602]
 ```
 
-2026-10-29 590 → 2026-12-01 602（+12）
+2026-10-30 590 → 2026-12-02 602（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `5f87da486af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 low · 依据 README sha `47b0ac4e300c` · [字段定义](../../DATASET.md)*

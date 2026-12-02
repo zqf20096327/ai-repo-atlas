@@ -1,10 +1,10 @@
 # cube-js/cube
 
-⭐ 21,313 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/cube-js/cube) · [官网](https://cube.dev) · 组织维护
+⭐ 21,322 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/cube-js/cube) · [官网](https://cube.dev) · 组织维护
 
-**面向 AI、BI 与嵌入式分析的开源语义层**
+**开源语义层：统一指标定义，供 BI、应用与 AI agent 调用**
 
-Cube Core 是开源语义层：以代码形式集中定义指标、维度、关联与访问规则，通过 SQL、REST 和 GraphQL API 向下游暴露给 BI 工具、自定义应用或 AI agent。支持所有 SQL 数据源（Snowflake、Databricks、BigQuery、Presto、Amazon Athena、Postgres 等），内置关系缓存引擎以降低 API 请求延迟并支撑高并发。无头设计，不附带 UI。Docker 本地或自托管运行；开发模式存在认证绕过，仅限本机调试，不可用于生产。
+Cube Core 是开源语义层：在代码中一次性定义指标、维度、连接与访问规则，通过 SQL、REST、GraphQL API 暴露给下游的 BI 工具、自定义应用或 AI agent。无头设计（不带 UI），支持 Snowflake、Databricks、BigQuery、Presto、Amazon Athena、Postgres 等 SQL 数据源，内置关系型缓存引擎提供亚秒延迟与高并发。本地或自托管经 Docker 运行；开发模式会关闭 JWT 校验，仅限本地调试，不可暴露公网。另有基于它的商业产品 Cube。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ Cube Core 是开源语义层：以代码形式集中定义指标、维度、关�
 
 ## 能力要点
 
-- 一次定义指标/维度/访问规则，经 SQL、REST、GraphQL API 供下游消费
-- 兼容 Snowflake、Databricks、BigQuery、Athena、Postgres 等 SQL 数据源
-- 内置关系缓存引擎，提供亚秒级延迟与高并发
-- 无头设计，数据模型与商业版 Cube 双向兼容
+- 代码化定义指标/维度/连接/访问规则，经 SQL、REST、GraphQL API 暴露
+- 支持 Snowflake、Databricks、BigQuery、Presto、Athena、Postgres 等数据源
+- 内置关系型缓存引擎，提供亚秒级 API 延迟与高并发
+- 与商业产品 Cube 数据模型双向兼容
 
 ## 适用场景
 
-- 为 AI agent 提供受治理的语义层 API
-- 自建嵌入式分析，把指标接口暴露给产品
-- 统一内部 BI 工具的指标定义，避免重复建模
+- 为内部 BI 与嵌入式分析提供统一指标层
+- 让 AI agent 通过标准 API 消费受治理的业务指标
+- 自托管构建自定义分析应用
 
 ## 场景标签
 
@@ -45,20 +45,19 @@ Cube Core 是开源语义层：以代码形式集中定义指标、维度、关�
 
 > L9: __Cube Core is the open-source semantic layer.__ Define metrics, dimensions, joins, and access rules once in code, t
 > L26: Cube Core is an open, standalone semantic layer that any analytics application or AI agent can consume through stan
-> L66: Cube is our commercial product — an agentic analytics platform built on Cube Core. Same semantic layer underneath, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cube-js/cube 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 21046 --> 21337
-    line [21124, 21129, 21135, 21138, 21139, 21070, 21192, 21208, 21213, 21220, 21224, 21225, 21230, 21241, 21252, 21260, 21264, 21271, 21277, 21284, 21294, 21297, 21307, 21312, 21313, 21313]
+    title "cube-js/cube 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 21045 --> 21347
+    line [21129, 21135, 21138, 21139, 21070, 21192, 21208, 21213, 21220, 21224, 21225, 21230, 21241, 21252, 21260, 21264, 21271, 21277, 21284, 21294, 21297, 21307, 21312, 21313, 21322]
 ```
 
-2026-10-29 21,124 → 2026-12-01 21,313（+189）
+2026-10-30 21,129 → 2026-12-02 21,322（+193）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `92660131f580` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `263331dea65a` · [字段定义](../../DATASET.md)*

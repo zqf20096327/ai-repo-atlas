@@ -1,6 +1,6 @@
 # UdayaLakmal/Grammable
 
-⭐ 3 · Swift · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/UdayaLakmal/Grammable) · [官网](https://github.com/UdayaLakmal/Grammable) · 个人维护
+⭐ 3 · Swift · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/UdayaLakmal/Grammable) · [官网](https://grammable.codenvia.com) · 个人维护
 
 **macOS 全局 AI 写作助手：用已有 AI 工具改写任意应用中的文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UdayaLakmal/Grammable 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-21 3 → 2026-12-01 3（+0）
+2026-11-21 3 → 2026-12-02 3（+0）
 
 
 ---

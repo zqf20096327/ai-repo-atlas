@@ -1,6 +1,6 @@
 # mosynthkey/beat_this_cpp
 
-⭐ 19 · C++ · MIT · 推送 2026-07-01 · [GitHub](https://github.com/mosynthkey/beat_this_cpp) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-07-01 · [GitHub](https://github.com/mosynthkey/beat_this_cpp) · 个人维护
 
 **给开发者的 C++ 音乐节拍检测器：transformer 模型定位节拍与强拍**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mosynthkey/beat_this_cpp 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-25", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-10-29 15 → 2026-12-01 19（+4）
+2026-10-30 15 → 2026-12-02 20（+5）
 
 
 ---

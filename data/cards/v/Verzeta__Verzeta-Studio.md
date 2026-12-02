@@ -1,6 +1,6 @@
 # Verzeta/Verzeta-Studio
 
-⭐ 20 · C++ · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/Verzeta/Verzeta-Studio) · [官网](https://verzeta.com) · 个人维护
+⭐ 21 · C++ · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/Verzeta/Verzeta-Studio) · [官网](https://verzeta.com) · 个人维护
 
 **本地优先的多 AI agent 团队工作区：多模型在同一对话协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Verzeta/Verzeta-Studio 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-10-29 19 → 2026-12-01 20（+1）
+2026-10-30 19 → 2026-12-02 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # yfge/zhiforge
 
-⭐ 16 · MIT · 推送 2026-03-02 · [GitHub](https://github.com/yfge/zhiforge) · [官网](https://yfge.github.io) · 个人维护 · 中文 README
+⭐ 17 · MIT · 推送 2026-03-02 · [GitHub](https://github.com/yfge/zhiforge) · [官网](https://yfge.github.io) · 个人维护 · 中文 README
 
 **把 Markdown 博客知识库自动转成知乎回答并发布的 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yfge/zhiforge 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

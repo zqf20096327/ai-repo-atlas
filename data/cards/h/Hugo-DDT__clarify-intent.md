@@ -1,6 +1,6 @@
 # Hugo-DDT/clarify-intent
 
-⭐ 18 · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Hugo-DDT/clarify-intent) · 个人维护 · 中文 README
+⭐ 19 · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Hugo-DDT/clarify-intent) · 个人维护 · 中文 README
 
 **教 AI agent 何时提问、何时直接执行的意图对齐 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hugo-DDT/clarify-intent 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
     y-axis "stars" 17 --> 21
-    line [20, 18, 18]
+    line [20, 18, 19]
 ```
 
-2026-10-29 20 → 2026-12-01 18（-2）
+2026-10-30 20 → 2026-12-02 19（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # thebigsleepjoe/TTT-Bots-2
 
-⭐ 17 · Lua · CC-BY-SA-4.0 · 推送 2026-10-29 · [GitHub](https://github.com/thebigsleepjoe/TTT-Bots-2) · 个人维护
+⭐ 18 · Lua · CC-BY-SA-4.0 · 推送 2026-10-29 · [GitHub](https://github.com/thebigsleepjoe/TTT-Bots-2) · 个人维护
 
 **Garry's Mod TTT 游戏模式的玩家机器人插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thebigsleepjoe/TTT-Bots-2 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-01"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-31", "2026-12-02"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-31 17 → 2026-12-01 17（+0）
+2026-10-31 17 → 2026-12-02 18（+1）
 
 
 ---

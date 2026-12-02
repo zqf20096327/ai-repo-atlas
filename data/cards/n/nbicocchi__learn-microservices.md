@@ -1,6 +1,6 @@
 # nbicocchi/learn-microservices
 
-⭐ 35 · Java · MIT · 推送 2026-07-07 · [GitHub](https://github.com/nbicocchi/learn-microservices) · 组织维护
+⭐ 36 · Java · MIT · 推送 2026-07-07 · [GitHub](https://github.com/nbicocchi/learn-microservices) · 组织维护
 
 **微服务架构设计与运维课程（Java/Python，M1-M11 模块）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nbicocchi/learn-microservices 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-10-29 34 → 2026-12-01 35（+1）
+2026-10-30 34 → 2026-12-02 36（+2）
 
 
 ---

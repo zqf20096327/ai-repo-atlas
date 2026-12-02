@@ -1,6 +1,6 @@
 # QwenLM/RationaleRM
 
-⭐ 37 · Python · 推送 2026-03-18 · [GitHub](https://github.com/QwenLM/RationaleRM) · 组织维护 · 中文 README
+⭐ 36 · Python · 推送 2026-03-18 · [GitHub](https://github.com/QwenLM/RationaleRM) · 组织维护 · 中文 README
 
 **对齐奖励模型推理过程的研究项目与评测框架**
 
@@ -46,12 +46,12 @@ Qwen 团队与复旦大学合作的研究项目：发现生成式奖励模型与
 ```mermaid
 xychart-beta
     title "QwenLM/RationaleRM 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 36 --> 39
-    line [38, 37, 37]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 35 --> 39
+    line [38, 37, 36]
 ```
 
-2026-10-29 38 → 2026-12-01 37（-1）
+2026-10-30 38 → 2026-12-02 36（-2）
 
 
 ---

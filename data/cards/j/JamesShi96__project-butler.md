@@ -1,6 +1,6 @@
 # JamesShi96/project-butler
 
-⭐ 378 · Shell · MIT · 推送 2026-07-29 · [GitHub](https://github.com/JamesShi96/project-butler) · 个人维护 · 中文 README
+⭐ 379 · Shell · MIT · 推送 2026-07-29 · [GitHub](https://github.com/JamesShi96/project-butler) · 个人维护 · 中文 README
 
 **为 AI 编码助手提供跨会话项目记忆的 Claude Code 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JamesShi96/project-butler 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 373 --> 379
-    line [374, 375, 376, 377, 378, 378]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 373 --> 380
+    line [374, 375, 376, 377, 378, 379]
 ```
 
-2026-10-29 374 → 2026-12-01 378（+4）
+2026-10-30 374 → 2026-12-02 379（+5）
 
 
 ---

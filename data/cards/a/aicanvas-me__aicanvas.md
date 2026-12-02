@@ -1,6 +1,6 @@
 # aicanvas-me/aicanvas
 
-⭐ 75 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/aicanvas-me/aicanvas) · [官网](https://aicanvas.me) · 组织维护
+⭐ 75 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aicanvas-me/aicanvas) · [官网](https://aicanvas.me) · 组织维护
 
 **为 AI agent 提供的 React 设计系统与 78 个 MIT 组件库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aicanvas-me/aicanvas 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-29", "2026-12-02"]
     y-axis "stars" 67 --> 76
     line [68, 69, 68, 69, 70, 72, 74, 75, 75]
 ```
 
-2026-10-29 68 → 2026-12-01 75（+7）
+2026-10-30 68 → 2026-12-02 75（+7）
 
 
 ---

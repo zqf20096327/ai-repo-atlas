@@ -1,6 +1,6 @@
 # ZengLiangYi/ChatCrystal
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/ZengLiangYi/ChatCrystal) · [官网](https://zengliangyi.github.io/ChatCrystal/) · 个人维护 · 中文 README
+⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ZengLiangYi/ChatCrystal) · [官网](https://zengliangyi.github.io/ChatCrystal/) · 个人维护 · 中文 README
 
 **本地优先的 AI 编程对话知识库：导入沉淀、语义检索、MCP 记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ZengLiangYi/ChatCrystal 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-23", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-23", "2026-11-28", "2026-12-02"]
     y-axis "stars" 59 --> 66
     line [61, 60, 62, 63, 64, 65, 65]
 ```
 
-2026-10-29 61 → 2026-12-01 65（+4）
+2026-10-30 61 → 2026-12-02 65（+4）
 
 
 ---

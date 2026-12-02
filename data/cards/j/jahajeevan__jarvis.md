@@ -1,6 +1,6 @@
 # jahajeevan/jarvis
 
-⭐ 5 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/jahajeevan/jarvis) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/jahajeevan/jarvis) · 个人维护
 
 **macOS 本地优先的桌面语音助手，数据留在本机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jahajeevan/jarvis 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-10-28", "2026-12-02"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-10-27 5 → 2026-12-01 5（+0）
+2026-10-28 5 → 2026-12-02 6（+1）
 
 
 ---

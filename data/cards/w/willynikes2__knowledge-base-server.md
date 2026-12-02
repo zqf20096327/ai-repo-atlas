@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "willynikes2/knowledge-base-server 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-12-01"]
+    title "willynikes2/knowledge-base-server 星数(近 3 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-12-02"]
     y-axis "stars" 189 --> 192
-    line [190, 191, 190, 190]
+    line [191, 190, 190]
 ```
 
-2026-10-29 190 → 2026-12-01 190（+0）
+2026-10-30 191 → 2026-12-02 190（-1）
 
 
 ---

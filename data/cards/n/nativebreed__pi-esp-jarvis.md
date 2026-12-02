@@ -1,6 +1,6 @@
 # nativebreed/pi-esp-jarvis
 
-⭐ 4 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/nativebreed/pi-esp-jarvis) · [官网](https://mothcloud.com/build-your-own-ai-voice-assistant-with-a-raspberry-pi-a-tiny-esp32-screen-and-claude/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在树莓派 5 与 ESP32 屏上自建语音助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

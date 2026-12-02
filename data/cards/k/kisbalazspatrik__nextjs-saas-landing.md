@@ -1,6 +1,6 @@
 # kisbalazspatrik/nextjs-saas-landing
 
-⭐ 38 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/kisbalazspatrik/nextjs-saas-landing) · [官网](https://stargate.nfteam.eu) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/kisbalazspatrik/nextjs-saas-landing) · [官网](https://stargate.nfteam.eu) · 个人维护
 
 **NextJS 构建的 SaaS 落地页模板，供软件产品展示**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kisbalazspatrik/nextjs-saas-landing 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-10-29 38 → 2026-12-01 38（+0）
+2026-10-30 38 → 2026-12-02 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # InfraWhisperer/llmtop
 
-⭐ 22 · Go · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/InfraWhisperer/llmtop) · 组织维护
+⭐ 21 · Go · NOASSERTION · 推送 2026-05-11 · [GitHub](https://github.com/InfraWhisperer/llmtop) · 组织维护
 
 **面向 LLM 推理集群的终端实时监控仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InfraWhisperer/llmtop 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 22 → 2026-12-02 21（-1）
 
 
 ---

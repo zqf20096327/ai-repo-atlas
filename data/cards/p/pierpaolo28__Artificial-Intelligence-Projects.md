@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "pierpaolo28/Artificial-Intelligence-Projects 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 386 --> 388
     line [387, 387]
 ```
 
-2026-11-30 387 → 2026-12-01 387（+0）
+2026-11-30 387 → 2026-12-02 387（+0）
 
 
 ---

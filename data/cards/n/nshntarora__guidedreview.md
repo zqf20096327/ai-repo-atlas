@@ -1,6 +1,6 @@
 # nshntarora/guidedreview
 
-⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nshntarora/guidedreview) · [官网](https://guidedreview.dev) · 个人维护
+⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/nshntarora/guidedreview) · [官网](https://guidedreview.dev) · 个人维护
 
 **把 git diff / GitHub PR 变成有序 AI 代码走查的开发者工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nshntarora/guidedreview 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
     y-axis "stars" 11 --> 84
     line [21, 25, 17, 78, 66, 63, 62, 61, 60, 59, 59]
 ```
 
-2026-10-29 21 → 2026-12-01 59（+38）
+2026-10-30 21 → 2026-12-02 59（+38）
 
 
 ---

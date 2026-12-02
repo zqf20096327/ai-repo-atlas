@@ -1,6 +1,6 @@
 # microsoft/agentsleague-techconnect
 
-⭐ 21 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/microsoft/agentsleague-techconnect) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/microsoft/agentsleague-techconnect) · 组织维护
 
 **微软员工内部 AI agent 黑客松活动的赛事仓库**
 
@@ -46,12 +46,12 @@ Agents League @ TechConnect 是微软面向内部员工举办的 2 小时线下 
 ```mermaid
 xychart-beta
     title "microsoft/agentsleague-techconnect 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-29", "2026-12-02"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-10-28 21 → 2026-12-01 21（+0）
+2026-10-29 21 → 2026-12-02 22（+1）
 
 
 ---

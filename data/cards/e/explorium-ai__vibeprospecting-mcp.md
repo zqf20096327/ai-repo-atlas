@@ -1,6 +1,6 @@
 # explorium-ai/vibeprospecting-mcp
 
-⭐ 296 · JavaScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/explorium-ai/vibeprospecting-mcp) · [官网](https://vibeprospecting.ai) · 组织维护
+⭐ 297 · JavaScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/explorium-ai/vibeprospecting-mcp) · [官网](https://vibeprospecting.ai) · 组织维护
 
 **接入 AI 助手的 B2B 数据 MCP 服务器：建线索名单、查企业、丰富联系人**
 
@@ -44,13 +44,13 @@ Explorium 提供的远程 MCP 服务器，通过单一 URL 与浏览器 OAuth �
 
 ```mermaid
 xychart-beta
-    title "explorium-ai/vibeprospecting-mcp 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 245 --> 300
-    line [273, 278, 284, 287, 249, 293, 294, 295, 296, 296]
+    title "explorium-ai/vibeprospecting-mcp 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 245 --> 301
+    line [278, 284, 287, 249, 293, 294, 295, 296, 297]
 ```
 
-2026-10-29 273 → 2026-12-01 296（+23）
+2026-10-30 278 → 2026-12-02 297（+19）
 
 
 ---

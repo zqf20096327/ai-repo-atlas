@@ -1,6 +1,6 @@
 # holgerleichsenring/agent-smith
 
-⭐ 47 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/holgerleichsenring/agent-smith) · [官网](https://agent-smith.org) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 agentic 工厂：工单进、规格书出、验证后生成 PR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

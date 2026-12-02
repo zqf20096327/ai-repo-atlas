@@ -45,12 +45,12 @@ NeurIPS 2024 论文 Beyond Single Stationary Policies 的官方实现，提出 C
 ```mermaid
 xychart-beta
     title "AlexWanghaoming/CBPR 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HazyResearch/hebbian-mlps
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/HazyResearch/hebbian-mlps) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/HazyResearch/hebbian-mlps) · 组织维护
 
 **MLPs are Hebbians 论文实验复现代码库**
 
@@ -44,12 +44,12 @@ HazyResearch 发布的论文《MLPs are Hebbians: Constructing Efficient Fact-St
 ```mermaid
 xychart-beta
     title "HazyResearch/hebbian-mlps 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-10-29 34 → 2026-12-01 35（+1）
+2026-10-30 34 → 2026-12-02 36（+2）
 
 
 ---

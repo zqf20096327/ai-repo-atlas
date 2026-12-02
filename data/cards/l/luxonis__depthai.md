@@ -1,6 +1,6 @@
 # luxonis/depthai
 
-⭐ 1,069 · Python · 推送 2026-10-26 · [GitHub](https://github.com/luxonis/depthai) · [官网](https://docs.luxonis.com) · 组织维护
+⭐ 1,070 · Python · 推送 2026-10-26 · [GitHub](https://github.com/luxonis/depthai) · [官网](https://docs.luxonis.com) · 组织维护
 
 **Luxonis 平台开发入口：引导至官方文档**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "luxonis/depthai 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
     y-axis "stars" 1068 --> 1072
-    line [1070, 1071, 1070, 1069, 1069]
+    line [1070, 1071, 1070, 1069, 1070]
 ```
 
-2026-10-29 1,070 → 2026-12-01 1,069（-1）
+2026-10-30 1,070 → 2026-12-02 1,070（+0）
 
 
 ---

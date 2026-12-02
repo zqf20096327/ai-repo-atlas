@@ -1,10 +1,10 @@
 # VisActor/skills
 
-⭐ 492 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/VisActor/skills) · [官网](https://www.visactor.com/skills) · 组织维护 · 中文 README
+⭐ 492 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VisActor/skills) · [官网](https://www.visactor.com/skills) · 组织维护 · 中文 README
 
-**为支持 Skills 的 Agent 提供图表、数据故事与海报工具集**
+**面向 agent 的 VisActor 可视化技能包集：图表、数据故事、海报**
 
-VisActor Skills 为 Claude Code、Codex、WorkBuddy、豆包工作等支持 Skills 协议的 Agent 提供可安装的技能包，覆盖商务图表、图表叙事、交互式数据故事、杂志式图文、传记海报、业务/地图仪表盘与自助图表编辑等任务。每个 Skill 以 SKILL.md、参考文件与脚本组成的独立目录发布，可通过 npx skills add 命令行安装，或经 GitHub Releases 下载 ZIP 手动导入；各 Skill 有各自的 Python/Node/浏览器运行时要求。图表与表格技能维护在 VChart/VTable 各自仓库中单独安装。
+为支持 Skills 的 agent（Claude Code、Codex、WorkBuddy、Doubao Work 等）提供的一组可视化技能包，覆盖商业图表、仪表盘、滚动叙事数据故事、杂志风图文、人物海报等 12 个 skill；图表与表格类 skill 维护在 VChart/VTable 仓库中。每个 skill 自含指令、参考与脚本，可经 npx skills add、agent 内发送 URL 或 ZIP 手动导入安装。运行依赖宿主 agent 的文件系统/shell 工具与模型访问；部分 skill 另需 Python、Node.js 或 Chromium。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ VisActor Skills 为 Claude Code、Codex、WorkBuddy、豆包工作等支持 Skil
 
 ## 能力要点
 
-- 11 个独立可安装 Skill，覆盖图表、数据故事、海报与仪表盘任务
-- 支持 npx skills add 命令行安装与 ZIP 手动导入两种途径
-- 每个 Skill 自含 SKILL.md、模板资源与脚本，并有确定性回归测试
-- VChart/VTable 技能从各自库仓库直接安装
+- 12 个 skill 覆盖图表、仪表盘、数据故事、杂志、海报等形态
+- 支持 agent URL 安装、npx skills add 命令行与 ZIP 手动导入三种途径
+- 每个 skill 自含 SKILL.md、参考、模板与脚本，独立安装
+- 附示例画廊，含提示词、输入与结果
 
 ## 适用场景
 
-- 让 Agent 把 CSV 数据生成可分享的 HTML 数据故事或 Web-PPT
-- 把文章与素材转成杂志风格的 HTML/PNG 系列图文
-- 从有出处的事件与照片生成带时间线的传记海报
-- 搭建含指标、筛选和地图的业务仪表盘
+- 让 agent 用我的 CSV 生成可分享的 HTML 数据故事
+- 为报告制作杂志风图文或人物传记海报
+- 搭建含指标与筛选的业务仪表盘
 
 ## 场景标签
 
-`数据分析` `图像生成` · 领域:效率与自动化
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: VisActor Skills provides chart, dashboard, data story and poster tools for Claude Code, Codex, WorkBuddy, Doubao Wor
-> L9: ## Skills
-> L34: Each Skill can be installed separately and includes its instructions, references and scripts. The agent provides mo
+> L35: Each Skill can be installed separately and includes its instructions, references and scripts. The agent provides mo
+> L103: - A host agent with filesystem/shell tools and its own model access; command-line installation also requires Node.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "VisActor/skills 星数(近 16 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-02"]
     y-axis "stars" 470 --> 494
     line [473, 472, 475, 477, 480, 483, 484, 487, 488, 489, 490, 489, 490, 491, 492, 492]
 ```
 
-2026-10-29 473 → 2026-12-01 492（+19）
+2026-10-30 473 → 2026-12-02 492（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `16175a7b5d55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `c1b3e9c8c909` · [字段定义](../../DATASET.md)*

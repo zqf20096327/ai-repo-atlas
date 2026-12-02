@@ -1,6 +1,6 @@
 # inboxpraveen/Movie-Recommendation-System
 
-⭐ 249 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/Movie-Recommendation-System) · [官网](https://inboxpraveen.github.io/projects/project-3.html) · 个人维护
+⭐ 248 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/Movie-Recommendation-System) · [官网](https://inboxpraveen.github.io/projects/project-3.html) · 个人维护
 
 **给开发者的内容型电影推荐系统：训练管线加 Django 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inboxpraveen/Movie-Recommendation-System 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-22", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-22", "2026-11-27", "2026-12-02"]
     y-axis "stars" 245 --> 250
-    line [246, 247, 248, 249, 249]
+    line [246, 247, 248, 249, 248]
 ```
 
-2026-10-29 246 → 2026-12-01 249（+3）
+2026-10-29 246 → 2026-12-02 248（+2）
 
 
 ---

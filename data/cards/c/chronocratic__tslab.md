@@ -1,6 +1,6 @@
 # chronocratic/tslab
 
-⭐ 4 · Python · BSD-3-Clause · 推送 2026-11-12 · [GitHub](https://github.com/chronocratic/tslab) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向时序研究者的可缓存续跑实验框架**
 
@@ -11,7 +11,7 @@ TSLab 将时间序列实验写成普通 Python 脚本，框架负责其余事务
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

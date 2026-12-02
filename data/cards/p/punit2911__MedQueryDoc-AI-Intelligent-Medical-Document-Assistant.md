@@ -1,6 +1,6 @@
 # punit2911/MedQueryDoc-AI-Intelligent-Medical-Document-Assistant
 
-⭐ 84 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/punit2911/MedQueryDoc-AI-Intelligent-Medical-Document-Assistant) · 个人维护
+⭐ 90 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/punit2911/MedQueryDoc-AI-Intelligent-Medical-Document-Assistant) · 个人维护
 
 **面向医疗 PDF 文档的 RAG 问答机器人（LLaMA-2+Pinecone）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "punit2911/MedQueryDoc-AI-Intelligent-Medical-Document-Assistant 星数(近 15 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 28 --> 89
-    line [33, 43, 54, 57, 62, 60, 59, 58, 60, 71, 77, 80, 81, 84, 84]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 28 --> 95
+    line [33, 43, 54, 57, 62, 60, 59, 58, 60, 71, 77, 80, 81, 84, 90]
 ```
 
-2026-11-11 33 → 2026-12-01 84（+51）
+2026-11-11 33 → 2026-12-02 90（+57）
 
 
 ---

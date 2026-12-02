@@ -1,6 +1,6 @@
 # RobotFlow-Labs/container-toolkit-mlx
 
-⭐ 13 · Swift · MIT · 推送 2026-03-15 · [GitHub](https://github.com/RobotFlow-Labs/container-toolkit-mlx) · [官网](https://robotflowlabs.com) · 组织维护
+⭐ 14 · Swift · MIT · 推送 2026-03-15 · [GitHub](https://github.com/RobotFlow-Labs/container-toolkit-mlx) · [官网](https://robotflowlabs.com) · 组织维护
 
 **让 Linux 容器在 Apple Silicon 上调用主机 Metal GPU 跑 MLX 推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RobotFlow-Labs/container-toolkit-mlx 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-10-29 10 → 2026-12-01 13（+3）
+2026-10-30 10 → 2026-12-02 14（+4）
 
 
 ---

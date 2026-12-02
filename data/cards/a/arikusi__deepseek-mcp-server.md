@@ -1,6 +1,6 @@
 # arikusi/deepseek-mcp-server
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/arikusi/deepseek-mcp-server) · [官网](https://mcp.tahirl.com) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/arikusi/deepseek-mcp-server) · [官网](https://mcp.tahirl.com) · 个人维护
 
 **面向 MCP 客户端的 DeepSeek 模型接入服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arikusi/deepseek-mcp-server 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-10-29 26 → 2026-12-01 27（+1）
+2026-10-30 26 → 2026-12-02 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # danielmeppiel/genesis
 
-⭐ 93 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/danielmeppiel/genesis) · [官网](https://danielmeppiel.github.io/genesis/) · 个人维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/danielmeppiel/genesis) · [官网](https://danielmeppiel.github.io/genesis/) · 个人维护
 
 **为 AI 编码 agent 系统做架构设计的 Markdown 技能库**
 
@@ -46,12 +46,12 @@ Genesis 是一个以 agent 技能形式分发的架构设计层：将软件架�
 ```mermaid
 xychart-beta
     title "danielmeppiel/genesis 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 76 --> 94
-    line [77, 79, 80, 81, 82, 83, 85, 91, 92, 93, 93]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 76 --> 95
+    line [77, 79, 80, 81, 82, 83, 85, 91, 92, 93, 94]
 ```
 
-2026-10-29 77 → 2026-12-01 93（+16）
+2026-10-30 77 → 2026-12-02 94（+17）
 
 
 ---

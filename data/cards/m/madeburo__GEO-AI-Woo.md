@@ -1,6 +1,6 @@
 # madeburo/GEO-AI-Woo
 
-⭐ 29 · PHP · GPL-2.0 · 推送 2026-03-20 · [GitHub](https://github.com/madeburo/GEO-AI-Woo) · [官网](https://www.geoai.run) · 组织维护 · 中文 README
+⭐ 28 · PHP · GPL-2.0 · 推送 2026-03-20 · [GitHub](https://github.com/madeburo/GEO-AI-Woo) · [官网](https://www.geoai.run) · 组织维护 · 中文 README
 
 **WordPress/WooCommerce 的 AI 搜索优化插件：生成 llms.txt 与爬虫规则**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madeburo/GEO-AI-Woo 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 28 --> 31
-    line [30, 29, 30, 29, 29]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 27 --> 31
+    line [30, 29, 30, 29, 28]
 ```
 
-2026-10-29 30 → 2026-12-01 29（-1）
+2026-10-30 30 → 2026-12-02 28（-2）
 
 
 ---

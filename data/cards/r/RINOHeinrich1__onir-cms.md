@@ -1,6 +1,6 @@
 # RINOHeinrich1/onir-cms
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 组织维护
 
 **自托管 AI 销售线索对话 CMS：公开聊天链接收集并生成线索档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RINOHeinrich1/onir-cms 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
     y-axis "stars" 2 --> 6
     line [4, 3, 4, 5, 5]
 ```
 
-2026-10-29 4 → 2026-12-01 5（+1）
+2026-10-30 4 → 2026-12-02 5（+1）
 
 
 ---

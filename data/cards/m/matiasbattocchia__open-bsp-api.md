@@ -1,10 +1,10 @@
 # matiasbattocchia/open-bsp-api
 
-⭐ 669 · TypeScript · Unlicense · 推送 2026-11-29 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
+⭐ 672 · TypeScript · Unlicense · 推送 2026-12-01 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**自托管的 WhatsApp/Instagram/TikTok 多租户消息平台，可接 AI agent**
+**自托管多租户 WhatsApp/Instagram/TikTok 消息平台，供 AI agent 读写**
 
-基于 Deno 与 Postgres（Supabase）的多租户消息平台，通过官方 WhatsApp 与 Instagram API 收发消息，数据存入 Supabase 数据库，API 以 PostgREST 形式暴露，每张表即一个端点。支持 webhook 接收、媒体处理（音频/图像/视频/PDF）、内置轻量 agent（MCP/SQL/HTTP 客户端等工具）与外部 agent 协议（chat-completions、responses）。提供 Claude Code 插件、MCP server、n8n 节点与 CLI；面向自用企业或转型 Meta Business Partner 的服务商，另有托管付费版本。
+以 Deno 与 Postgres（Supabase）构建的消息平台：通过官方 WhatsApp、Instagram 与 TikTok API 收发消息，数据存入 Supabase 数据库，API 为 PostgREST 形式（每张表即端点）。支持多租户组织隔离、webhook 外部集成、内置轻量 agent（MCP/SQL/HTTP 客户端等工具）并可对接外部 agent 框架。另提供 MCP server、Claude Code 插件、n8n 节点与 CLI。含托管收费版本，可自托管部署。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 多租户架构，支持多组织隔离与数据导出迁移
-- MCP server 支持 OAuth 2.1 与 API key 两种认证，工具带读写注解
-- 内置轻量 agent 提供 MCP/SQL/HTTP 客户端与计算器工具
-- 提供 Claude Code 插件、n8n 社区节点与 npx CLI
+- 多租户架构，数据按组织隔离（RLS）
+- 内置轻量 agent 与 MCP/SQL/HTTP 客户端工具，支持 chat-completions、responses 协议
+- MCP server 通过 Streamable HTTP 暴露 11+ 个工具（收件箱、回复、发布、指标等）
+- 提供 Claude Code 插件、官方 n8n 社区节点与 npx CLI
 
 ## 适用场景
 
-- 自托管管理企业 WhatsApp/Instagram 客服消息
-- 让 Claude Code 或 MCP 客户端代读代回消息
-- 用 n8n 工作流对接收到的消息做自动回复
-- 作为服务商向多个组织提供消息托管服务
+- 自托管管理企业和客户的 WhatsApp、Instagram 消息
+- 让 AI 助手通过 MCP 读取并代答社媒私信
+- 用 n8n 工作流响应来消息并自动回复
+- 面向其他机构提供消息服务的 Meta 方案服务商转型
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:通信/营销自动化
 
 ## 证据(README 行号)
 
 > L5:  Self-hostable, multi-tenant, AI-agent ready. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡
 > L154: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
+> L172: Create lightweight agents or connect to external, more advanced agents using
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "matiasbattocchia/open-bsp-api 星数(近 22 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 610 --> 674
-    line [620, 623, 625, 629, 615, 641, 645, 647, 648, 650, 651, 652, 653, 654, 655, 659, 660, 661, 663, 667, 669, 669]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 610 --> 677
+    line [620, 623, 625, 629, 615, 641, 645, 647, 648, 650, 651, 652, 653, 654, 655, 659, 660, 661, 663, 667, 669, 672]
 ```
 
-2026-10-29 620 → 2026-12-01 669（+49）
+2026-10-30 620 → 2026-12-02 672（+52）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b3f4bafbed72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `a673f13dcd20` · [字段定义](../../DATASET.md)*

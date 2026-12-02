@@ -1,6 +1,6 @@
 # BooBSD/Tsetlin.jl
 
-⭐ 88 · Julia · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BooBSD/Tsetlin.jl) · [官网](https://arxiv.org/pdf/2508.08350) · 个人维护
+⭐ 89 · Julia · MIT · 推送 2026-11-28 · [GitHub](https://github.com/BooBSD/Tsetlin.jl) · [官网](https://arxiv.org/pdf/2508.08350) · 个人维护
 
 **Julia 实现的 Fuzzy-Pattern Tsetlin Machine 机器学习库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BooBSD/Tsetlin.jl 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 86 --> 89
-    line [87, 88, 88]
+    x-axis ["2026-10-30", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 86 --> 90
+    line [87, 88, 89]
 ```
 
-2026-10-29 87 → 2026-12-01 88（+1）
+2026-10-30 87 → 2026-12-02 89（+2）
 
 
 ---

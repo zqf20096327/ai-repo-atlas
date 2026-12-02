@@ -1,6 +1,6 @@
 # ankinote-ai/ankinote
 
-⭐ 15 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ankinote-ai/ankinote) · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ankinote-ai/ankinote) · 组织维护 · 中文 README
 
 **为 Anki 用户用 AI 自动生成单词/句子/理科题卡片**
 
@@ -46,12 +46,12 @@ AnkiNote 是一个 AI 驱动的 Anki 卡片制作工具：输入单词、短语�
 ```mermaid
 xychart-beta
     title "ankinote-ai/ankinote 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 11 --> 16
     line [12, 14, 15, 15]
 ```
 
-2026-11-26 12 → 2026-12-01 15（+3）
+2026-11-26 12 → 2026-12-02 15（+3）
 
 
 ---

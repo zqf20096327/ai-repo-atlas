@@ -1,6 +1,6 @@
 # dddimcha/embodiOS
 
-⭐ 13 · C · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/dddimcha/embodiOS) · 个人维护
+⭐ 14 · C · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/dddimcha/embodiOS) · 个人维护
 
 **裸机内核内嵌量化 LLM：模型即操作系统的 x86_64/aarch64 单文件**
 
@@ -47,12 +47,12 @@ embodiOS 是一个 bare-metal x86_64 与 aarch64 内核，将量化 LLM（GGUF�
 ```mermaid
 xychart-beta
     title "dddimcha/embodiOS 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 14（+1）
 
 
 ---

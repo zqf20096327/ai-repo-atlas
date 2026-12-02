@@ -1,6 +1,6 @@
 # LianHe-BI/dual-mi50-strata-x99
 
-⭐ 6 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LianHe-BI/dual-mi50-strata-x99) · 个人维护 · 中文 README
+⭐ 8 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LianHe-BI/dual-mi50-strata-x99) · 个人维护 · 中文 README
 
 **双路 MI50 + X99 约¥2800 本地推理整机复现包与部署指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LianHe-BI/dual-mi50-strata-x99 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 8]
 ```
 
-2026-11-29 5 → 2026-12-01 6（+1）
+2026-11-29 5 → 2026-12-02 8（+3）
 
 
 ---

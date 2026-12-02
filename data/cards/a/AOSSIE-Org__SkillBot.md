@@ -1,6 +1,6 @@
 # AOSSIE-Org/SkillBot
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/AOSSIE-Org/SkillBot) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/AOSSIE-Org/SkillBot) · 组织维护
 
 **本地运行的 Discord 机器人：用仓库文档回答贡献者提问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AOSSIE-Org/SkillBot 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-18", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-18 10 → 2026-12-01 12（+2）
+2026-11-18 10 → 2026-12-02 12（+2）
 
 
 ---

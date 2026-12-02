@@ -1,6 +1,6 @@
 # cn-vhql/StoryCraft
 
-⭐ 156 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/cn-vhql/StoryCraft) · 个人维护 · 中文 README
+⭐ 163 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/cn-vhql/StoryCraft) · 个人维护 · 中文 README
 
 **为 3-5 岁儿童生成 AI 图文绘本并导出 Kindle PDF 的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cn-vhql/StoryCraft 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 5 --> 169
-    line [18, 45, 124, 142, 156, 156]
+    x-axis ["2026-10-30", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 177
+    line [18, 45, 124, 142, 156, 163]
 ```
 
-2026-10-29 18 → 2026-12-01 156（+138）
+2026-10-30 18 → 2026-12-02 163（+145）
 
 
 ---

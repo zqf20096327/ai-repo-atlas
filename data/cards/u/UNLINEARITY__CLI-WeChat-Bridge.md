@@ -1,6 +1,6 @@
 # UNLINEARITY/CLI-WeChat-Bridge
 
-⭐ 581 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/UNLINEARITY/CLI-WeChat-Bridge) · [官网](https://unlinearity.github.io/CLI-WeChat-Bridge/) · 个人维护 · 中文 README
+⭐ 582 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/UNLINEARITY/CLI-WeChat-Bridge) · [官网](https://unlinearity.github.io/CLI-WeChat-Bridge/) · 个人维护 · 中文 README
 
 **把微信/企业微信/Telegram 桥接到本地 Codex、Claude Code 等终端 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "UNLINEARITY/CLI-WeChat-Bridge 星数(近 17 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 546 --> 584
-    line [554, 556, 559, 558, 549, 565, 570, 571, 572, 573, 575, 577, 578, 579, 580, 581, 581]
+    title "UNLINEARITY/CLI-WeChat-Bridge 星数(近 16 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 546 --> 585
+    line [556, 559, 558, 549, 565, 570, 571, 572, 573, 575, 577, 578, 579, 580, 581, 582]
 ```
 
-2026-10-29 554 → 2026-12-01 581（+27）
+2026-10-30 556 → 2026-12-02 582（+26）
 
 
 ---

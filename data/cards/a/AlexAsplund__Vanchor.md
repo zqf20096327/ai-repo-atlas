@@ -1,6 +1,6 @@
 # AlexAsplund/Vanchor
 
-⭐ 126 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/AlexAsplund/Vanchor) · [官网](https://vanchor.org) · 个人维护
+⭐ 127 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/AlexAsplund/Vanchor) · [官网](https://vanchor.org) · 个人维护
 
 **把低价拖曳电机改造成 GPS 自动驾驶仪的船用导航系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlexAsplund/Vanchor 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 122 --> 127
-    line [123, 125, 126, 126]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 122 --> 128
+    line [123, 125, 126, 127]
 ```
 
-2026-10-29 123 → 2026-12-01 126（+3）
+2026-10-30 123 → 2026-12-02 127（+4）
 
 
 ---

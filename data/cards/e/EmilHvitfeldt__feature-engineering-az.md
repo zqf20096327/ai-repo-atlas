@@ -1,6 +1,6 @@
 # EmilHvitfeldt/feature-engineering-az
 
-⭐ 175 · HTML · 推送 2026-08-17 · [GitHub](https://github.com/EmilHvitfeldt/feature-engineering-az) · [官网](https://feaz-book.com/) · 个人维护
+⭐ 174 · HTML · 推送 2026-08-17 · [GitHub](https://github.com/EmilHvitfeldt/feature-engineering-az) · [官网](https://feaz-book.com/) · 个人维护
 
 **《Feature Engineering A-Z》图书源码仓库，附 AI 技能**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EmilHvitfeldt/feature-engineering-az 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
     y-axis "stars" 173 --> 176
-    line [174, 175, 175]
+    line [174, 175, 174]
 ```
 
-2026-10-29 174 → 2026-12-01 175（+1）
+2026-10-30 174 → 2026-12-02 174（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yuanchenyang/smalldiffusion
 
-⭐ 800 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/yuanchenyang/smalldiffusion) · [官网](https://www.chenyang.co/diffusion.html) · 个人维护
+⭐ 799 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/yuanchenyang/smalldiffusion) · [官网](https://www.chenyang.co/diffusion.html) · 个人维护
 
 **轻量扩散/流模型训练与采样库，面向实验与快速上手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuanchenyang/smalldiffusion 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-01"]
+    title "yuanchenyang/smalldiffusion 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02"]
     y-axis "stars" 793 --> 801
-    line [795, 796, 794, 797, 798, 797, 798, 800, 800]
+    line [796, 794, 797, 798, 797, 798, 800, 799]
 ```
 
-2026-10-29 795 → 2026-12-01 800（+5）
+2026-10-30 796 → 2026-12-02 799（+3）
 
 
 ---

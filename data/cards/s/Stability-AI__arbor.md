@@ -1,6 +1,6 @@
 # Stability-AI/arbor
 
-⭐ 113 · Python · MIT · 推送 2026-06-22 · [GitHub](https://github.com/Stability-AI/arbor) · [官网](https://arbor.jdihlmann.com) · 组织维护
+⭐ 113 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Stability-AI/arbor) · [官网](https://arbor.jdihlmann.com) · 组织维护
 
 **带显式几何约束的文生 3D 资产生成管线**
 
@@ -11,7 +11,7 @@ Stability AI 发布的推理专用 text-to-3D 生成工具：用户提供提示�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Stability AI 发布的推理专用 text-to-3D 生成工具：用户提供提示�
 ```mermaid
 xychart-beta
     title "Stability-AI/arbor 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-28", "2026-12-02"]
     y-axis "stars" 109 --> 114
     line [110, 111, 112, 113, 113]
 ```
 
-2026-10-29 110 → 2026-12-01 113（+3）
+2026-10-30 110 → 2026-12-02 113（+3）
 
 
 ---

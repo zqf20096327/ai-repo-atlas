@@ -1,6 +1,6 @@
 # mobitouchOS/MaIN.NET
 
-⭐ 199 · C# · MIT · 推送 2026-10-19 · [GitHub](https://github.com/mobitouchOS/MaIN.NET) · [官网](https://usemain.net) · 组织维护
+⭐ 200 · C# · MIT · 推送 2026-10-19 · [GitHub](https://github.com/mobitouchOS/MaIN.NET) · [官网](https://usemain.net) · 组织维护
 
 **.NET 库：将 LLM、RAG 与 Agent 集成进 AI 工作流**
 
@@ -45,12 +45,12 @@ MaIN.NET（Modular Artificial Intelligence Network）是发布在 NuGet 的 .NET
 ```mermaid
 xychart-beta
     title "mobitouchOS/MaIN.NET 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
     y-axis "stars" 198 --> 201
-    line [200, 199, 199]
+    line [200, 199, 200]
 ```
 
-2026-10-29 200 → 2026-12-01 199（-1）
+2026-10-30 200 → 2026-12-02 200（+0）
 
 
 ---

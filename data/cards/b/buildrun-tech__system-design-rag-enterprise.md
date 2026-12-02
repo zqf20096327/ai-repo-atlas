@@ -1,6 +1,6 @@
 # buildrun-tech/system-design-rag-enterprise
 
-⭐ 17 · Java · 推送 2026-11-23 · [GitHub](https://github.com/buildrun-tech/system-design-rag-enterprise) · [官网](https://tinyurl.com/434by77r) · 组织维护
+⭐ 17 · Java · 推送 2026-12-01 · [GitHub](https://github.com/buildrun-tech/system-design-rag-enterprise) · [官网](https://tinyurl.com/434by77r) · 组织维护
 
 **企业级 NotebookLM 简化克隆：笔记本式 RAG 对话平台（Java/AWS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buildrun-tech/system-design-rag-enterprise 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-29 16 → 2026-12-01 17（+1）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

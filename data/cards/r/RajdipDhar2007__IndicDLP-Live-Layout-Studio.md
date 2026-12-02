@@ -1,6 +1,6 @@
 # RajdipDhar2007/IndicDLP-Live-Layout-Studio
 
-⭐ 3 · Python · 推送 2026-11-29 · [GitHub](https://github.com/RajdipDhar2007/IndicDLP-Live-Layout-Studio) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的印度语系文档版面解析 Web 界面**
 

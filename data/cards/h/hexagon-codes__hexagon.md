@@ -1,6 +1,6 @@
 # hexagon-codes/hexagon
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/hexagon-codes/hexagon) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
+⭐ 16 · Go · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/hexagon-codes/hexagon) · [官网](https://hexclaw.net) · 组织维护 · 中文 README
 
 **面向 Go 开发者的 AI Agent 框架：编排、RAG、多 Agent 与持久化执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hexagon-codes/hexagon 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-10-29 14 → 2026-12-01 15（+1）
+2026-10-30 14 → 2026-12-02 16（+2）
 
 
 ---

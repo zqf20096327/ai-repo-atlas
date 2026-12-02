@@ -1,6 +1,6 @@
 # agentevals-dev/agentevals
 
-⭐ 172 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
+⭐ 172 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
 
 **基于 OpenTelemetry 遥测为 agent 行为打分的评测工具**
 
@@ -46,12 +46,12 @@ agentevals 接收 agent 已产出的 OpenTelemetry OTLP 遥测（HTTP/gRPC、实
 ```mermaid
 xychart-beta
     title "agentevals-dev/agentevals 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02"]
     y-axis "stars" 165 --> 173
     line [166, 167, 166, 169, 170, 171, 172, 172]
 ```
 
-2026-10-29 166 → 2026-12-01 172（+6）
+2026-10-30 166 → 2026-12-02 172（+6）
 
 
 ---

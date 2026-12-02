@@ -1,6 +1,6 @@
 # Sansay411/jarvis-island
 
-⭐ 4 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Sansay411/jarvis-island) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Sansay411/jarvis-island) · 个人维护
 
 **Windows 灵动岛形态的语音 AI 代理，可代为操作电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sansay411/jarvis-island 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-22 3 → 2026-12-01 4（+1）
+2026-11-22 3 → 2026-12-02 4（+1）
 
 
 ---

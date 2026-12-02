@@ -1,6 +1,6 @@
 # acodercat/cave-agent
 
-⭐ 225 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/acodercat/cave-agent) · [官网](https://caveagent.dev) · 个人维护
+⭐ 226 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/acodercat/cave-agent) · [官网](https://caveagent.dev) · 个人维护
 
 **让 LLM agent 直接操作 Python 对象的有状态运行时框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "acodercat/cave-agent 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 203 --> 227
-    line [205, 219, 220, 224, 225, 225]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 203 --> 228
+    line [205, 219, 220, 224, 225, 226]
 ```
 
-2026-10-29 205 → 2026-12-01 225（+20）
+2026-10-30 205 → 2026-12-02 226（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # hupe1980/mako
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/hupe1980/mako) · [官网](https://hupe1980.github.io/mako/) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/hupe1980/mako) · [官网](https://hupe1980.github.io/mako/) · 个人维护
 
 **德国能源市场的市场通信与结算运行平台，含 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hupe1980/mako 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-01 10（+0）
+2026-11-26 10 → 2026-12-02 10（+0）
 
 
 ---

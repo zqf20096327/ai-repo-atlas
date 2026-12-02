@@ -1,6 +1,6 @@
 # mazsola2k/ai-video-editor
 
-⭐ 70 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/mazsola2k/ai-video-editor) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/mazsola2k/ai-video-editor) · 个人维护
 
 **面向个人创作者的长视频 AI 自动剪辑流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mazsola2k/ai-video-editor 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-30", "2026-12-01"]
+    title "mazsola2k/ai-video-editor 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-30", "2026-12-02"]
     y-axis "stars" 66 --> 71
-    line [67, 68, 67, 68, 69, 70, 70]
+    line [68, 67, 68, 69, 70, 69]
 ```
 
-2026-10-29 67 → 2026-12-01 70（+3）
+2026-10-30 68 → 2026-12-02 69（+1）
 
 
 ---

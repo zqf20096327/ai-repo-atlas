@@ -1,6 +1,6 @@
 # darwinworks/DangForge
 
-⭐ 22 · MIT · 推送 2026-07-13 · [GitHub](https://github.com/darwinworks/DangForge) · 个人维护 · 中文 README
+⭐ 23 · MIT · 推送 2026-07-13 · [GitHub](https://github.com/darwinworks/DangForge) · 个人维护 · 中文 README
 
 **把 MR Dang 价值投资框架整理成 AI Agent 可执行的股票分析技能**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "darwinworks/DangForge 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-08", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-10-28 19 → 2026-12-01 22（+3）
+2026-10-28 19 → 2026-12-02 23（+4）
 
 
 ---

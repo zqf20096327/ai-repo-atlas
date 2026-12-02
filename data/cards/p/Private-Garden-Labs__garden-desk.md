@@ -1,6 +1,6 @@
 # Private-Garden-Labs/garden-desk
 
-⭐ 245 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Private-Garden-Labs/garden-desk) · [官网](https://gardendesk.ai) · 组织维护
+⭐ 245 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Private-Garden-Labs/garden-desk) · [官网](https://gardendesk.ai) · 组织维护
 
 **本地运行的桌面 AI agent：处理本地文件且不上云**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Private-Garden-Labs/garden-desk 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 244 --> 250
     line [247, 248, 249, 246, 245, 245]
 ```
 
-2026-10-29 247 → 2026-12-01 245（-2）
+2026-10-30 247 → 2026-12-02 245（-2）
 
 
 ---

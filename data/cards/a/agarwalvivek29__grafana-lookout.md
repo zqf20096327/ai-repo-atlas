@@ -1,6 +1,6 @@
 # agarwalvivek29/grafana-lookout
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/agarwalvivek29/grafana-lookout) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agarwalvivek29/grafana-lookout) · 个人维护
 
 **面向自托管 Grafana 的 AI 助手插件：用自然语言查询指标日志并给可点链接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agarwalvivek29/grafana-lookout 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-01"]
+    x-axis ["2026-11-19", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-19 3 → 2026-12-01 3（+0）
+2026-11-19 3 → 2026-12-02 3（+0）
 
 
 ---

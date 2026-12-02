@@ -1,6 +1,6 @@
 # lfpoulain/ragator
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lfpoulain/ragator) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lfpoulain/ragator) · 个人维护
 
 **对 YouTube 频道问答并给出精确时间戳引用**
 
@@ -46,12 +46,12 @@ Ragator 对一个或多个 YouTube 频道的转写文本与视觉描述建立索
 ```mermaid
 xychart-beta
     title "lfpoulain/ragator 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-11-21 4 → 2026-12-01 7（+3）
+2026-11-21 4 → 2026-12-02 7（+3）
 
 
 ---

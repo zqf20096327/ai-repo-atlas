@@ -1,6 +1,6 @@
 # lucidrains/lvsm-pytorch
 
-⭐ 105 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lucidrains/lvsm-pytorch) · 个人维护
+⭐ 105 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/lvsm-pytorch) · 个人维护
 
 **LVSM 大视角合成模型的 Pytorch 实现，面向研究复现**
 
@@ -45,12 +45,12 @@ Adobe Research 论文 LVSM（大视角合成模型，最小化 3D 归纳偏置�
 ```mermaid
 xychart-beta
     title "lucidrains/lvsm-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-30 105 → 2026-12-01 105（+0）
+2026-11-30 105 → 2026-12-02 105（+0）
 
 
 ---

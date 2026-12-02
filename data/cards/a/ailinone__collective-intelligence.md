@@ -1,6 +1,6 @@
 # ailinone/collective-intelligence
 
-⭐ 228 · TypeScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护
+⭐ 228 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ailinone/collective-intelligence) · [官网](https://ailin.one) · 组织维护
 
 **多模型协作引擎：按策略调度大量模型协同产出并留审计**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ailinone/collective-intelligence 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-19", "2026-12-01"]
+    title "ailinone/collective-intelligence 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-19", "2026-12-02"]
     y-axis "stars" 212 --> 229
-    line [222, 223, 225, 213, 225, 226, 227, 228, 228]
+    line [223, 225, 213, 225, 226, 227, 228, 228]
 ```
 
-2026-10-29 222 → 2026-12-01 228（+6）
+2026-10-30 223 → 2026-12-02 228（+5）
 
 
 ---

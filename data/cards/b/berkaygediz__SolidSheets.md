@@ -1,6 +1,6 @@
 # berkaygediz/SolidSheets
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/berkaygediz/SolidSheets) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/berkaygediz/SolidSheets) · 个人维护
 
 **带机器学习功能的跨平台电子表格编辑器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "berkaygediz/SolidSheets 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-22", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-22", "2026-11-29", "2026-12-02"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    line [15, 16, 17, 16]
 ```
 
-2026-10-29 15 → 2026-12-01 17（+2）
+2026-10-30 15 → 2026-12-02 16（+1）
 
 
 ---

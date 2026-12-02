@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-cli
 
-⭐ 81 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/langchain-ai/langsmith-cli) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/langchain-ai/langsmith-cli) · 组织维护
 
 **面向编码 Agent 的 LangSmith 资源查询管理 CLI**
 
@@ -47,12 +47,12 @@ LangSmith 官方 CLI，以 Agent 优先设计，提供对 projects、traces、ru
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-cli 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 79 --> 82
     line [80, 81, 81]
 ```
 
-2026-10-29 80 → 2026-12-01 81（+1）
+2026-10-30 80 → 2026-12-02 81（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # john-rocky/apple-silicon-llm-bench
 
-⭐ 77 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/john-rocky/apple-silicon-llm-bench) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/john-rocky/apple-silicon-llm-bench) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **给 iOS/Mac 开发者在 Apple Silicon 上实测各端侧 LLM 运行时的基准数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/apple-silicon-llm-bench 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 71 --> 78
-    line [73, 72, 73, 74, 76, 77, 77]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 71 --> 79
+    line [73, 72, 73, 74, 76, 77, 78]
 ```
 
-2026-10-29 73 → 2026-12-01 77（+4）
+2026-10-30 73 → 2026-12-02 78（+5）
 
 
 ---

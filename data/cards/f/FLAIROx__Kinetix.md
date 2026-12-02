@@ -1,6 +1,6 @@
 # FLAIROx/Kinetix
 
-⭐ 287 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/FLAIROx/Kinetix) · [官网](https://kinetix-env.github.io/) · 组织维护
+⭐ 289 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/FLAIROx/Kinetix) · [官网](https://kinetix-env.github.io/) · 组织维护
 
 **JAX 2D 刚体物理世界中的强化学习研究框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FLAIROx/Kinetix 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 280 --> 288
-    line [281, 282, 281, 284, 285, 286, 287, 287]
+    title "FLAIROx/Kinetix 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 280 --> 290
+    line [282, 281, 284, 285, 286, 287, 289]
 ```
 
-2026-10-29 281 → 2026-12-01 287（+6）
+2026-10-30 282 → 2026-12-02 289（+7）
 
 
 ---

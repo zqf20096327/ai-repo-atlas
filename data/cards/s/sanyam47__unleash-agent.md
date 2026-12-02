@@ -1,6 +1,6 @@
 # sanyam47/unleash-agent
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
 
 **本地优先的自主编码 Agent，让 1.5B–14B 本地模型执行 OS 任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sanyam47/unleash-agent 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 28 --> 32
-    line [29, 31, 31]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 28 --> 33
+    line [29, 31, 32]
 ```
 
-2026-11-29 29 → 2026-12-01 31（+2）
+2026-11-29 29 → 2026-12-02 32（+3）
 
 
 ---

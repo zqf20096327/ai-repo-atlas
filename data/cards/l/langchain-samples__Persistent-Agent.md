@@ -1,6 +1,6 @@
 # langchain-samples/Persistent-Agent
 
-⭐ 187 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/langchain-samples/Persistent-Agent) · 组织维护
+⭐ 192 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langchain-samples/Persistent-Agent) · 组织维护
 
 **给团队部署常驻 Slack 的目标导向 agent 机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "langchain-samples/Persistent-Agent 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 17 --> 202
-    line [32, 141, 170, 179, 187, 187]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 16 --> 208
+    line [32, 141, 170, 179, 187, 192]
 ```
 
-2026-11-26 32 → 2026-12-01 187（+155）
+2026-11-26 32 → 2026-12-02 192（+160）
 
 
 ---

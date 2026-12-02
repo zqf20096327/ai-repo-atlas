@@ -1,6 +1,6 @@
 # tzachbon/smart-ralph
 
-⭐ 565 · Shell · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tzachbon/smart-ralph) · 个人维护
+⭐ 566 · Shell · MIT · 推送 2026-10-28 · [GitHub](https://github.com/tzachbon/smart-ralph) · 个人维护
 
 **面向 Claude Code/Codex 的规格驱动开发插件，逐任务执行特性**
 
@@ -44,13 +44,13 @@ Claude Code 与 OpenAI Codex 的插件，将特性请求转换为 research、req
 
 ```mermaid
 xychart-beta
-    title "tzachbon/smart-ralph 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-12-01"]
+    title "tzachbon/smart-ralph 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-22", "2026-12-02"]
     y-axis "stars" 561 --> 568
-    line [563, 564, 565, 566, 562, 567, 566, 565, 565]
+    line [564, 565, 566, 562, 567, 566, 565, 566]
 ```
 
-2026-10-29 563 → 2026-12-01 565（+2）
+2026-10-30 564 → 2026-12-02 566（+2）
 
 
 ---

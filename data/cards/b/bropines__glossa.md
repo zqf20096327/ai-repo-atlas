@@ -1,6 +1,6 @@
 # bropines/glossa
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/bropines/glossa) · [官网](https://github.com/bropines/glossa/releases) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/bropines/glossa) · [官网](https://github.com/bropines/glossa/releases) · 个人维护
 
 **全局划词桌面翻译工具：任意程序选文本按热键即得翻译**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bropines/glossa 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 8, 8]
+    x-axis ["2026-11-20", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 8, 10]
 ```
 
-2026-11-20 4 → 2026-12-01 8（+4）
+2026-11-20 4 → 2026-12-02 10（+6）
 
 
 ---

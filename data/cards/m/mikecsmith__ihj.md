@@ -1,6 +1,6 @@
 # mikecsmith/ihj
 
-⭐ 59 · Go · 推送 2026-06-22 · [GitHub](https://github.com/mikecsmith/ihj) · 个人维护
+⭐ 58 · Go · 推送 2026-06-22 · [GitHub](https://github.com/mikecsmith/ihj) · 个人维护
 
 **fzf 风格的终端 issue 跟踪器，含 LLM 辅助待办精炼**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mikecsmith/ihj 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 58 --> 61
-    line [60, 59, 59]
+    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 57 --> 61
+    line [60, 59, 58]
 ```
 
-2026-10-29 60 → 2026-12-01 59（-1）
+2026-10-30 60 → 2026-12-02 58（-2）
 
 
 ---

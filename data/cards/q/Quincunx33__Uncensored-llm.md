@@ -1,6 +1,6 @@
 # Quincunx33/Uncensored-llm
 
-⭐ 4 · 推送 2026-11-27 · [GitHub](https://github.com/Quincunx33/Uncensored-llm) · [官网](https://quincunx33.github.io/Ai-jailbreak) · 个人维护
+⭐ 9 · 推送 2026-11-27 · [GitHub](https://github.com/Quincunx33/Uncensored-llm) · [官网](https://quincunx33.github.io/Ai-jailbreak) · 个人维护
 
 **面向多家 LLM 的越狱提示词存档，用于行为与指令研究**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Quincunx33/Uncensored-llm 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
 ```
 
-2026-11-30 4 → 2026-12-01 4（+0）
+2026-11-30 4 → 2026-12-02 9（+5）
 
 
 ---

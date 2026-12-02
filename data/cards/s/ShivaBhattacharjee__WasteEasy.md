@@ -46,12 +46,12 @@ Envision 黑客松开发的垃圾管理 Web 应用：用户通过应用对垃圾
 ```mermaid
 xychart-beta
     title "ShivaBhattacharjee/WasteEasy 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-29 27 → 2026-12-01 27（+0）
+2026-10-30 27 → 2026-12-02 27（+0）
 
 
 ---

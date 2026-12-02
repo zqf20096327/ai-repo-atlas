@@ -1,6 +1,6 @@
 # 0PeterAdel/tensor-unlock-lab
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/0PeterAdel/tensor-unlock-lab) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/0PeterAdel/tensor-unlock-lab) · 个人维护
 
 **面向 Linux RTX GPU 的优化与基准测试研究工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0PeterAdel/tensor-unlock-lab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 4（+1）
 
 
 ---

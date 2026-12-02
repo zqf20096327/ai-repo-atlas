@@ -1,6 +1,6 @@
 # Anil-matcha/open-spaces
 
-⭐ 7 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Anil-matcha/open-spaces) · [官网](https://github.com/Anil-matcha/open-spaces) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Anil-matcha/open-spaces) · [官网](https://github.com/Anil-matcha/open-spaces) · 个人维护
 
 **可自托管的共享 AI 工作区：共享页面、对话与 AI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/open-spaces 星数(近 9 点)"
-    x-axis ["2026-10-26", "2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-01"]
+    title "Anil-matcha/open-spaces 星数(近 8 点)"
+    x-axis ["2026-10-27", "2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-27", "2026-12-02"]
     y-axis "stars" 0 --> 1013
-    line [922, 920, 919, 3, 922, 4, 5, 7, 7]
+    line [920, 919, 3, 922, 4, 5, 7, 8]
 ```
 
-2026-10-26 922 → 2026-12-01 7（-915）
+2026-10-27 920 → 2026-12-02 8（-912）
 
 
 ---

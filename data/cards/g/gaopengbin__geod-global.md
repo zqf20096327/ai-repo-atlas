@@ -1,6 +1,6 @@
 # gaopengbin/geod-global
 
-⭐ 63 · Rust · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/gaopengbin/geod-global) · [官网](https://geod-global.laogao.xyz) · 个人维护 · 中文 README
+⭐ 64 · Rust · GPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/gaopengbin/geod-global) · [官网](https://geod-global.laogao.xyz) · 个人维护 · 中文 README
 
 **面向 GIS 用户的遥感与地理空间数据聚合下载桌面工具**
 
@@ -46,13 +46,13 @@ Windows 桌面工作区，聚合 17 类共 133 条数据源（含光学/SAR 影�
 
 ```mermaid
 xychart-beta
-    title "gaopengbin/geod-global 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-01"]
+    title "gaopengbin/geod-global 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-02"]
     y-axis "stars" 62 --> 81
-    line [72, 73, 75, 76, 77, 68, 79, 80, 63, 63]
+    line [73, 75, 76, 77, 68, 79, 80, 63, 64]
 ```
 
-2026-10-29 72 → 2026-12-01 63（-9）
+2026-10-30 73 → 2026-12-02 64（-9）
 
 
 ---

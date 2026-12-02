@@ -1,6 +1,6 @@
 # YurunChen/SafePred
 
-⭐ 71 · Python · 推送 2026-03-04 · [GitHub](https://github.com/YurunChen/SafePred) · 个人维护
+⭐ 70 · Python · 推送 2026-03-04 · [GitHub](https://github.com/YurunChen/SafePred) · 个人维护
 
 **面向计算机使用代理的预测式安全护栏（论文官方实现）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YurunChen/SafePred 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 69 --> 72
+    line [71, 70]
 ```
 
-2026-10-29 71 → 2026-12-01 71（+0）
+2026-10-30 71 → 2026-12-02 70（-1）
 
 
 ---

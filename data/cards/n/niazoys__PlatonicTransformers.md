@@ -47,12 +47,12 @@ ICML 2026 论文的配套研究代码，实现 Platonic Transformer：通过 fra
 ```mermaid
 xychart-beta
     title "niazoys/PlatonicTransformers 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-10-29 65 → 2026-12-01 65（+0）
+2026-10-30 65 → 2026-12-02 65（+0）
 
 
 ---

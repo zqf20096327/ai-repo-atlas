@@ -1,6 +1,6 @@
 # altafino/crazy
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/altafino/crazy) · [官网](https://github.com/altafino/crazy#readme) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/altafino/crazy) · [官网](https://github.com/altafino/crazy#readme) · 个人维护
 
 **Linux 桌面工作台：描述应用，由 AI 编码代理构建并安装**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "altafino/crazy 星数(近 7 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02"]
     y-axis "stars" 7 --> 15
-    line [8, 9, 11, 12, 13, 14, 14]
+    line [8, 9, 11, 12, 13, 14, 13]
 ```
 
-2026-11-10 8 → 2026-12-01 14（+6）
+2026-11-10 8 → 2026-12-02 13（+5）
 
 
 ---

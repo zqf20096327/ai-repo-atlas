@@ -1,6 +1,6 @@
 # shibing624/train-jev
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/shibing624/train-jev) · [官网](https://huggingface.co/shibing624) · 个人维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/shibing624/train-jev) · [官网](https://huggingface.co/shibing624) · 个人维护 · 中文 README
 
 **在 Qwen 上训练并部署输出选项概率的决策模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shibing624/train-jev 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 12 --> 22
-    line [15, 17, 13, 19, 20, 21, 21]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 12 --> 23
+    line [15, 17, 13, 19, 20, 21, 22]
 ```
 
-2026-10-29 15 → 2026-12-01 21（+6）
+2026-10-30 15 → 2026-12-02 22（+7）
 
 
 ---

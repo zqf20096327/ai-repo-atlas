@@ -1,6 +1,6 @@
 # nixopus/nixopus
 
-⭐ 1,476 · Go · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/nixopus/nixopus) · [官网](https://nixopus.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **带自主 AI Agent 的自托管应用部署平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

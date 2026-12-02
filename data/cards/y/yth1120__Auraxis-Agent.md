@@ -1,6 +1,6 @@
 # yth1120/Auraxis-Agent
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/yth1120/Auraxis-Agent) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yth1120/Auraxis-Agent) · 个人维护 · 中文 README
 
 **桌面端 AI 智能体工作台：多 Agent 调度与代码/文档/自动化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yth1120/Auraxis-Agent 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

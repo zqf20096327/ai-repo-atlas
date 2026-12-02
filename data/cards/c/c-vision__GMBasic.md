@@ -1,6 +1,6 @@
 # c-vision/GMBasic
 
-⭐ 9 · C · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/c-vision/GMBasic) · 个人维护
+⭐ 9 · C · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/c-vision/GMBasic) · 个人维护
 
 **面向开发者的 AI 增强 BASIC：四后端编译器+本地 LLM 栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "c-vision/GMBasic 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 4 --> 10
     line [5, 7, 8, 9, 9]
 ```
 
-2026-11-26 5 → 2026-12-01 9（+4）
+2026-11-26 5 → 2026-12-02 9（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # longluo/MnnLlmChat
 
-⭐ 21 · C++ · MIT · 推送 2026-07-13 · [GitHub](https://github.com/longluo/MnnLlmChat) · 组织维护 · 中文 README
+⭐ 22 · C++ · MIT · 推送 2026-07-13 · [GitHub](https://github.com/longluo/MnnLlmChat) · 组织维护 · 中文 README
 
 **Android 端离线多模态 LLM 聊天应用（基于 MNN）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "longluo/MnnLlmChat 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 19, 17, 20, 21, 21]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 17, 20, 21, 22]
 ```
 
-2026-10-29 17 → 2026-12-01 21（+4）
+2026-10-30 17 → 2026-12-02 22（+5）
 
 
 ---

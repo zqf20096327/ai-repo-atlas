@@ -1,6 +1,6 @@
 # mionio233-collab/dsharness-go
 
-⭐ 18 · Kotlin · AGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 组织维护 · 中文 README
+⭐ 20 · Kotlin · AGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的原生 Android 客户端，可本地或 API 跑模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mionio233-collab/dsharness-go 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 4 --> 20
-    line [6, 5, 10, 13, 14, 16, 17, 18, 19, 18, 18]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 4 --> 21
+    line [6, 5, 10, 13, 14, 16, 17, 18, 19, 18, 20]
 ```
 
-2026-10-29 6 → 2026-12-01 18（+12）
+2026-10-30 6 → 2026-12-02 20（+14）
 
 
 ---

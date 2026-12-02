@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-junior-engineer-learning
 
-⭐ 269 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-junior-engineer-learning) · 组织维护
+⭐ 270 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-junior-engineer-learning) · 组织维护
 
 **面向 0-2 年经验者的 AI/ML 基础设施工程师入门课程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-infra-curriculum/ai-infra-junior-engineer-learning 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 252 --> 270
-    line [256, 257, 258, 253, 261, 263, 265, 266, 265, 264, 265, 267, 269, 269]
+    title "ai-infra-curriculum/ai-infra-junior-engineer-learning 星数(近 13 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 252 --> 271
+    line [257, 258, 253, 261, 263, 265, 266, 265, 264, 265, 267, 269, 270]
 ```
 
-2026-10-29 256 → 2026-12-01 269（+13）
+2026-10-30 257 → 2026-12-02 270（+13）
 
 
 ---

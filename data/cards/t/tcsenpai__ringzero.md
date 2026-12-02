@@ -1,6 +1,6 @@
 # tcsenpai/ringzero
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/tcsenpai/ringzero) · [官网](https://tcsenpai.github.io/ringzero-site/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/tcsenpai/ringzero) · [官网](https://tcsenpai.github.io/ringzero-site/) · 个人维护
 
 **把语言模型与嵌入模型跑进 ring 0 内核的实验性操作系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tcsenpai/ringzero 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
 ```
 
-2026-11-30 5 → 2026-12-01 5（+0）
+2026-11-30 5 → 2026-12-02 11（+6）
 
 
 ---

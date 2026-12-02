@@ -1,6 +1,6 @@
 # JesperDramsch/ml.recipes
 
-⭐ 79 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/JesperDramsch/ml.recipes) · [官网](https://ml.recipes/) · 个人维护
+⭐ 79 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JesperDramsch/ml.recipes) · [官网](https://ml.recipes/) · 个人维护
 
 **面向科研的机器学习可复现性教程（Jupyter Book）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JesperDramsch/ml.recipes 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-10-29 79 → 2026-12-01 79（+0）
+2026-10-30 79 → 2026-12-02 79（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # flaser381/spotilyze
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-06-29 · [GitHub](https://github.com/flaser381/spotilyze) · 个人维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-06-29 · [GitHub](https://github.com/flaser381/spotilyze) · 个人维护
 
 **本地分析 Spotify 收听史的工具：听味变化与可选 AI 解读**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flaser381/spotilyze 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 13（+1）
+2026-10-30 12 → 2026-12-02 14（+2）
 
 
 ---

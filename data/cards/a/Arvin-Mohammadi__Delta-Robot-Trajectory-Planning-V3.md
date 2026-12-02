@@ -1,6 +1,6 @@
 # Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3
 
-⭐ 15 · Python · 推送 2026-11-25 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3) · 个人维护
+⭐ 15 · Python · 推送 2026-11-29 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3) · 个人维护
 
 **Delta 机器人轨迹规划方法的实验对比研究资料库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-01 15（+1）
+2026-11-26 14 → 2026-12-02 15（+1）
 
 
 ---

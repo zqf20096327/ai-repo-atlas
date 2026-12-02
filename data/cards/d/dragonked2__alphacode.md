@@ -1,10 +1,10 @@
 # dragonked2/alphacode
 
-⭐ 705 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
+⭐ 709 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
 
-**终端里的免费开源 AI 编码代理，可改文件跑测试自动验证**
+**终端里的开源 AI 编码代理：理解代码库、改文件、跑测试并验证**
 
-用 Rust 编写的终端 AI 编码代理：理解代码库、编辑文件、运行命令与测试、驱动真实 Firefox 会话、控制桌面应用，并自我验证后输出报告。工作流为理解-规划-执行-观察-验证循环，会话持久化到磁盘可恢复。内置免费模型，无需 API key 即可启动，也可接入多家模型服务。提供 Swarm 多代理并行模式、40+ 内置工具、技能/MCP 扩展机制，macOS/Linux 一行脚本安装，Windows 提供 PowerShell 安装脚本。
+用 Rust 编写的终端 AI 编码代理，工作循环为理解、计划、执行、观察、验证、报告：读取仓库、编辑文件、运行命令与测试、驱动真实 Firefox 会话与原生桌面应用，并以测试和 diff 自查结果。内置免费模型可无 API key 启动，也可接入 Claude、GPT、Gemini、DeepSeek、Ollama 等 OpenAI 兼容端点。提供交互式 TUI、非交互 `alphacode run`、JSON/NDJSON 输出、会话持久化与恢复、多代理 Swarm 模式及 Skills/MCP/hooks 扩展机制。连接 Firefox 需另装浏览器扩展。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 内置免费模型，无 API key 与注册即可启动
-- 40+ 代理工具覆盖文件、shell、Web、Firefox 与桌面 UI
-- Swarm 模式将大目标拆分给并行代理
-- 会话持久化，可在重启、崩溃或 SSH 断开后恢复
+- 内置免费模型，无需 API key 即可启动
+- 40+ 内置代理工具，覆盖文件、shell、web、Firefox 与桌面 UI 自动化
+- Swarm 多代理并行拆解大目标；会话可跨重启/崩溃/SSH 断连恢复
+- 原生 Rust 单二进制，发布包内置 GUI，无需 Node.js
 
 ## 适用场景
 
-- 在终端里让代理修复 bug 并跑通测试
-- 自动化测试网页表单并报告问题
-- 通过 Swarm 多代理从多视角分析应用
-- 让代理操控桌面应用完成计算等任务
+- 在终端里让代理修复失败测试并自动重跑验证
+- 让代理解释陌生代码库的结构与入口
+- 用 Firefox 代理自动化测试网页表单
+- 用 Swarm 模式从架构、安全、测试等角度并行分析项目
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **No API key needed to start.** Or bring Claude, GPT, Gemini, DeepSeek, GitHub Copilot, OpenRouter, Ollama, LM Studi
+> L7: **Built in Rust. Understands your codebase, edits files, runs commands and tests, drives a real Firefox session, con
 > L111: **AlphaCode is a free, open-source AI coding agent written in Rust that runs in your terminal.** Instead of only s
-> L115: It is an open-source alternative to terminal coding agents such as Claude Code, Codex CLI, Aider, and OpenCode, wi
+> L156: |4|**Reason.** The model you chose (the built-in free AI or your own provider) decides the next action, including 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dragonked2/alphacode 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 418 --> 731
-    line [491, 504, 513, 521, 526, 444, 571, 582, 587, 600, 610, 618, 623, 626, 628, 629, 631, 635, 640, 658, 674, 678, 682, 686, 691, 705, 705]
+    title "dragonked2/alphacode 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 418 --> 735
+    line [504, 513, 521, 526, 444, 571, 582, 587, 600, 610, 618, 623, 626, 628, 629, 631, 635, 640, 658, 674, 678, 682, 686, 691, 705, 709]
 ```
 
-2026-10-29 491 → 2026-12-01 705（+214）
+2026-10-30 504 → 2026-12-02 709（+205）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `aba50c545f72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `9f61916a5268` · [字段定义](../../DATASET.md)*

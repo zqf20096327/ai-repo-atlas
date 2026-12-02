@@ -1,6 +1,6 @@
 # pinecone-io/pinecone-claude-code-plugin
 
-⭐ 68 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/pinecone-io/pinecone-claude-code-plugin) · 组织维护
+⭐ 69 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/pinecone-io/pinecone-claude-code-plugin) · 组织维护
 
 **面向 Claude Code 用户的 Pinecone 向量数据库插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pinecone-io/pinecone-claude-code-plugin 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 67 --> 70
-    line [69, 68, 68]
+    line [69, 68, 69]
 ```
 
-2026-10-29 69 → 2026-12-01 68（-1）
+2026-10-30 69 → 2026-12-02 69（+0）
 
 
 ---

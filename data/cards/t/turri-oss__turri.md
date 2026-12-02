@@ -1,6 +1,6 @@
 # turri-oss/turri
 
-⭐ 52 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/turri-oss/turri) · [官网](https://turri.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从系统定义再生代码的编码 agent（CLI 与桌面版）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

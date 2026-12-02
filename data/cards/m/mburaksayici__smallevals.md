@@ -1,6 +1,6 @@
 # mburaksayici/smallevals
 
-⭐ 23 · Python · 推送 2025-12-04 · [GitHub](https://github.com/mburaksayici/smallevals) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地小模型驱动的 RAG 检索评测框架，0.6B 模型免 API**
 

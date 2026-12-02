@@ -1,6 +1,6 @@
 # SingleZombie/LLSA
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-05-01 · [GitHub](https://github.com/SingleZombie/LLSA) · 组织维护
+⭐ 94 · Python · NOASSERTION · 推送 2026-05-01 · [GitHub](https://github.com/SingleZombie/LLSA) · 组织维护
 
 **CVPR 2026 论文 LLSA 官方实现：log-linear 稀疏注意力算子**
 
@@ -44,12 +44,12 @@ Log-linear Sparse Attention 的官方 PyTorch 实现，提供 Triton/torch 算�
 ```mermaid
 xychart-beta
     title "SingleZombie/LLSA 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
     y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    line [94, 95, 94]
 ```
 
-2026-10-29 94 → 2026-12-01 95（+1）
+2026-10-30 94 → 2026-12-02 94（+0）
 
 
 ---

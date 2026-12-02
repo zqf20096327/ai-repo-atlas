@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/healthcare-ai-model-evaluator 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-12-02"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-10-28 59 → 2026-12-01 59（+0）
+2026-10-29 59 → 2026-12-02 59（+0）
 
 
 ---

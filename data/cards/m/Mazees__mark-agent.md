@@ -1,6 +1,6 @@
 # Mazees/mark-agent
 
-⭐ 45 · JavaScript · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Mazees/mark-agent) · 个人维护
+⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Mazees/mark-agent) · 个人维护
 
 **本地运行的个人 AI 伴侣助手，带长期记忆与多 Agent 自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mazees/mark-agent 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 42 --> 47
+    line [43, 44, 45, 46]
 ```
 
-2026-10-29 43 → 2026-12-01 45（+2）
+2026-10-30 43 → 2026-12-02 46（+3）
 
 
 ---

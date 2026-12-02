@@ -1,6 +1,6 @@
 # gutrfgtd-cyber/CoreGold---Direct-Issue-Global-Virtual-Credit-Card-Infrastructure-Management-Console
 
-⭐ 119 · 推送 2026-10-28 · [GitHub](https://github.com/gutrfgtd-cyber/CoreGold---Direct-Issue-Global-Virtual-Credit-Card-Infrastructure-Management-Console) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 120 · 推送 2026-10-28 · [GitHub](https://github.com/gutrfgtd-cyber/CoreGold---Direct-Issue-Global-Virtual-Credit-Card-Infrastructure-Management-Console) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **商业虚拟信用卡（VCC）管理后台：跨境出海团队开卡与额度管控**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gutrfgtd-cyber/CoreGold---Direct-Issue-Global-Virtual-Credit-Card-Infrastructure-Management-Console 星数(近 16 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 1 --> 129
-    line [11, 21, 31, 35, 75, 93, 107, 112, 115, 114, 112, 113, 116, 118, 119, 119]
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 1 --> 130
+    line [11, 21, 31, 35, 75, 93, 107, 112, 115, 114, 112, 113, 116, 118, 119, 120]
 ```
 
-2026-10-29 11 → 2026-12-01 119（+108）
+2026-10-29 11 → 2026-12-02 120（+109）
 
 
 ---

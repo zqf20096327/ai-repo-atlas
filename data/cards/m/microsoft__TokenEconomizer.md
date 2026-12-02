@@ -1,10 +1,10 @@
 # microsoft/TokenEconomizer
 
-⭐ 8,243 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
+⭐ 8,281 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
 
-**为编程 agent 降低会话成本的插件：跨会话学习剪除浪费**
+**为编码 Agent 会话做黑盒成本控制的插件**
 
-以插件形式为 Claude Code、Codex、GitHub Copilot CLI、Pi 等 agent 提供黑盒成本控制：从同一仓库的历史会话中学习，通过三个机制削减重复开销——micro-skills 记录仓库运行事实并在会话开始注入、tool pruning 按使用统计停用未用工具、loop guard 由 judge 模型检测卡死循环并注入改道提示。不改 agent 本体，学习数据存于本地，插件自身模型调用走用户已有登录。支持多项可开关设置与逐项动作报告。
+TokenEconomizer 是一个以插件形式运行在 Claude Code、Codex、GitHub Copilot CLI 与 Pi 上的成本控制工具，面向在固定仓库中反复使用编码 Agent 的开发者。它不修改 Agent 本身，而是跨会话学习仓库经验：micro-skills 沉淀经三次会话确认的仓库事实并在会话开始注入上下文；tool pruning 通过 Agent 自身设置剔除持续未用的工具；loop guard 用 judge 模型检测卡死的轮次并注入重定向提示，最多每轮一次，从不自行终止会话。模型调用走用户既有登录，学习数据保存在本机 ~/.tokeneconomizer。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- micro-skills 跨会话记忆仓库事实（构建命令、环境变量等），三次会话确认后生效，被反驳即丢弃
-- tool pruning 按跨会话使用统计经 agent 自身设置停用未用工具，可一键恢复
-- loop guard 检测同错误循环并注入改道提示，不代用户终止回合
-- 成本按缓存定价计算，含插件自身调用；支持 Claude Code/Codex/Copilot CLI/Pi 等 4 个正式宿主与 6 个实验宿主
+- 三种机制：micro-skills、tool pruning、failure-loop intervention，均可单独开关
+- 作为 Claude Code / Codex / Copilot CLI / Pi 的插件运行，不改 Agent 本身
+- 成本按缓存计价统计且计入插件自身模型调用，学习数据留在本机
+- 每个动作一行播报，插件任一部分失败时会话照常继续
 
 ## 适用场景
 
-- 在同一仓库反复使用编程 agent 时降低会话开销
-- 避免 agent 每次会话重新摸索仓库的构建与测试命令
-- 发现并干预 agent 反复陷入同一报错的循环
+- 在同一个仓库反复使用编码 Agent 时降低重复成本
+- 防止 Agent 在同一报错上陷入失败循环
+- 减少每次请求都发送从未使用工具的 token 开销
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L57: TokenEconomizer is a plugin for **Claude Code**, **Codex**, the **GitHub Copilot CLI** and **Pi**,
 > L33: TokenEconomizer makes coding agents cheaper to run in the repositories you work in often,
-> L102: You need one of these agents, signed in any way it supports, and Python 3.10 or newer on
+> L57: TokenEconomizer is a plugin for **Claude Code**, **Codex**, the **GitHub Copilot CLI** and **Pi**,
+> L79:  TokenEconomizer: the plugin keeps what it knows about a repository and applies micro-skills, tool pruning and fail
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/TokenEconomizer 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 9045
-    line [327, 581, 1741, 2861, 3736, 223, 5208, 5642, 5733, 5909, 6055, 6111, 6377, 7144, 7487, 7656, 7771, 7842, 7903, 7955, 8030, 8113, 8145, 8167, 8204, 8243, 8243]
+    title "microsoft/TokenEconomizer 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 9086
+    line [581, 1741, 2861, 3736, 223, 5208, 5642, 5733, 5909, 6055, 6111, 6377, 7144, 7487, 7656, 7771, 7842, 7903, 7955, 8030, 8113, 8145, 8167, 8204, 8243, 8281]
 ```
 
-2026-10-29 327 → 2026-12-01 8,243（+7,916）
+2026-10-30 581 → 2026-12-02 8,281（+7,700）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `b4fad007f2b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `e5632d0b431e` · [字段定义](../../DATASET.md)*

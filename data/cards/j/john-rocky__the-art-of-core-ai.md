@@ -1,6 +1,6 @@
 # john-rocky/the-art-of-core-ai
 
-⭐ 10 · Shell · 推送 2026-09-14 · [GitHub](https://github.com/john-rocky/the-art-of-core-ai) · [官网](https://john-rocky.github.io/the-art-of-core-ai/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 iOS/macOS 开发者的 Core AI 端侧部署实战书**
 

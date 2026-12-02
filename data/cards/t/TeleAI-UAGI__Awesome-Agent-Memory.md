@@ -1,10 +1,10 @@
 # TeleAI-UAGI/Awesome-Agent-Memory
 
-⭐ 742 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
+⭐ 742 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
 
-**面向开发者的 LLM/多模态 Agent 记忆资源清单**
+**LLM/多模态 Agent 记忆领域的论文、系统与基准策展清单**
 
-按主题策展的 agent 记忆资源导航，收录开源产品、基准、教程、综述与论文，覆盖非参数记忆（文本/图/多模态）、参数记忆、持续学习、记忆安全等类别。开源条目按 GitHub star 排序，粗体标注有可复现代码的资源；由 Bloo-Mind AI 与 TeleAI 的 Ubiquitous AGI 团队维护，维护者关联条目以 † 标注，失活或存争议项目移入 Archival 子区。清单本身不提供可运行软件。
+面向构建或研究 Agent 记忆的开发者与科研人员，收录记忆系统、评测基准、论文与教程，按非参数/参数记忆、Agent 演化、记忆安全等类别组织，并导航式指引按需求（加记忆层/选基准/追踪架构）跳转章节。收录规则声明：开源产品按 GitHub star 排序（CI 校验）、低于 100 star 进 Emerging 区、API 兼容替代品作为子条目、失效或存疑项目移入 Archival 并标注证据；由 TeleAI 的 Ubiquitous AGI 团队与 Bloo-Mind AI 维护。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 收录 36 个开源记忆产品，按 GitHub star 排序并有 100 星准入规则
-- 类别覆盖文本/图/多模态记忆、参数记忆、持续学习与记忆安全
-- 维护者关联条目以 † 标注，API 兼容替代品作为子项不参与排名
-- 失活、归档或存争议项目移入 Archival 子区并附证据链接
+- 按记忆架构、基准、产品、安全等类别组织的策展清单
+- 开源产品按 star 数排序（CI 校验），<100 star 进入 Emerging 区
+- API 兼容 drop-in 替代品作为被替代产品的无排名子条目
+- 失效/存疑项目移入 Archival 小节并附状态证据
 
 ## 适用场景
 
-- 给正在构建的 agent 选择一个记忆层产品
-- 为记忆系统挑选评估基准
-- 了解 agent 记忆领域的研究架构与综述
+- 为正在开发的 Agent 添加记忆层并挑选合适产品
+- 为记忆系统评估选择合适的 benchmark
+- 系统了解 Agent 记忆领域的研究脉络与综述
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`Agent 记忆` `精选清单` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A curated map of memory for AI agents — the systems, benchmarks, and research that give LLM and multimodal agents l
 > L23:  📋 How this list is curated
-> L85: ## 💿 Products
+> L28:  - This list is maintained by Bloo-Mind AI and the Ubiquitous AGI team at TeleAI. Entries affiliated with the maint
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TeleAI-UAGI/Awesome-Agent-Memory 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
+    title "TeleAI-UAGI/Awesome-Agent-Memory 星数(近 14 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 690 --> 746
-    line [698, 699, 700, 694, 711, 712, 713, 714, 715, 718, 737, 739, 741, 742, 742]
+    line [699, 700, 694, 711, 712, 713, 714, 715, 718, 737, 739, 741, 742, 742]
 ```
 
-2026-10-29 698 → 2026-12-01 742（+44）
+2026-10-30 699 → 2026-12-02 742（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `3f1b1e7fbaa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `3deca080a1e6` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ninocss/UntisPlus
 
-⭐ 45 · Dart · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ninocss/UntisPlus) · [官网](https://nino161er.tech) · 个人维护
+⭐ 45 · Dart · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ninocss/UntisPlus) · [官网](https://nino161er.tech) · 个人维护
 
 **WebUntis 学生端 Flutter 客户端：课表、考试与 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ninocss/UntisPlus 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-11", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-11", "2026-11-18", "2026-12-02"]
     y-axis "stars" 44 --> 47
     line [45, 46, 45, 46, 45, 45]
 ```
 
-2026-10-29 45 → 2026-12-01 45（+0）
+2026-10-30 45 → 2026-12-02 45（+0）
 
 
 ---

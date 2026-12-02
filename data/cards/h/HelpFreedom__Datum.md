@@ -1,6 +1,6 @@
 # HelpFreedom/Datum
 
-⭐ 49 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HelpFreedom/Datum) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/HelpFreedom/Datum) · 个人维护
 
 **面向工程师的 AI-first CAD 编辑器：agent 设计与计算，人负责指导**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HelpFreedom/Datum 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 53
-    line [3, 35, 45, 49, 49]
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 59
+    line [3, 35, 45, 49, 54]
 ```
 
-2026-11-25 3 → 2026-12-01 49（+46）
+2026-11-25 3 → 2026-12-02 54（+51）
 
 
 ---

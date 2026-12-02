@@ -1,6 +1,6 @@
 # thatgfsj-dsh/dsh-plugin-skills
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/thatgfsj-dsh/dsh-plugin-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI agent 编写 DSH 插件构建与技能的技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

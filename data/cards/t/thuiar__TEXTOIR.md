@@ -1,6 +1,6 @@
 # thuiar/TEXTOIR
 
-⭐ 253 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/thuiar/TEXTOIR) · [官网](https://github.com/thuiar/TEXTOIR) · 组织维护
+⭐ 254 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/thuiar/TEXTOIR) · [官网](https://github.com/thuiar/TEXTOIR) · 组织维护
 
 **文本开放意图识别工具包：集成检测与发现算法供科研复现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thuiar/TEXTOIR 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 251 --> 254
-    line [252, 253, 253]
+    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 251 --> 255
+    line [252, 253, 254]
 ```
 
-2026-10-29 252 → 2026-12-01 253（+1）
+2026-10-30 252 → 2026-12-02 254（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternLM/Spatial-SSRL
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/InternLM/Spatial-SSRL) · [官网](https://arxiv.org/abs/2510.27606) · 组织维护 · 中文 README
+⭐ 144 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/InternLM/Spatial-SSRL) · [官网](https://arxiv.org/abs/2510.27606) · 组织维护 · 中文 README
 
 **自监督强化学习框架，提升大型视觉语言模型的空间理解能力**
 
@@ -46,12 +46,12 @@ CVPR 2026 论文的官方代码发布：提出 Spatial-SSRL 训练范式，用�
 ```mermaid
 xychart-beta
     title "InternLM/Spatial-SSRL 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 140 --> 144
-    line [141, 142, 143, 143]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 140 --> 145
+    line [141, 142, 143, 144]
 ```
 
-2026-10-29 141 → 2026-12-01 143（+2）
+2026-10-30 141 → 2026-12-02 144（+3）
 
 
 ---

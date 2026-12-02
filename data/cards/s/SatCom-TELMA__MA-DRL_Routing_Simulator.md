@@ -1,6 +1,6 @@
 # SatCom-TELMA/MA-DRL_Routing_Simulator
 
-⭐ 163 · Jupyter Notebook · 推送 2026-05-31 · [GitHub](https://github.com/SatCom-TELMA/MA-DRL_Routing_Simulator) · 组织维护
+⭐ 164 · Jupyter Notebook · 推送 2026-05-31 · [GitHub](https://github.com/SatCom-TELMA/MA-DRL_Routing_Simulator) · 组织维护
 
 **卫星星座路由仿真器：用多智能体深度强化学习评估路由时延**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SatCom-TELMA/MA-DRL_Routing_Simulator 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 161 --> 164
-    line [162, 163, 163]
+    x-axis ["2026-10-30", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 161 --> 165
+    line [162, 163, 164]
 ```
 
-2026-10-29 162 → 2026-12-01 163（+1）
+2026-10-30 162 → 2026-12-02 164（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kirito-Elucidator/MathModel-QA-Engine
 
-⭐ 12 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/Kirito-Elucidator/MathModel-QA-Engine) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/Kirito-Elucidator/MathModel-QA-Engine) · 个人维护 · 中文 README
 
 **面向数模备赛的 MCM/ICM 获奖论文 RAG 问答引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kirito-Elucidator/MathModel-QA-Engine 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 12]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 11, 12, 13]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 13（+2）
 
 
 ---

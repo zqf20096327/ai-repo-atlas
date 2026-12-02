@@ -1,6 +1,6 @@
 # junaiddshaukat/finetune-anywhere
 
-⭐ 7 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/junaiddshaukat/finetune-anywhere) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/junaiddshaukat/finetune-anywhere) · 个人维护
 
 **小模型微调并在本地运行的分硬件教程指南**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "junaiddshaukat/finetune-anywhere 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7, 7]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 6, 7, 8]
 ```
 
-2026-11-22 3 → 2026-12-01 7（+4）
+2026-11-22 3 → 2026-12-02 8（+5）
 
 
 ---

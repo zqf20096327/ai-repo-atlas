@@ -1,6 +1,6 @@
 # Yang1Bai/nature-paper-hub
 
-⭐ 21 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Yang1Bai/nature-paper-hub) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Yang1Bai/nature-paper-hub) · 个人维护 · 中文 README
 
 **面向 19 个顶刊投稿的全流程 AI 论文写作 agent 技能集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Yang1Bai/nature-paper-hub 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-10-29 19 → 2026-12-01 21（+2）
+2026-10-30 19 → 2026-12-02 22（+3）
 
 
 ---

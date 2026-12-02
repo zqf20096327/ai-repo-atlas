@@ -1,6 +1,6 @@
 # RyanCoreAI/spring-ai-crossborder-customer-service
 
-⭐ 33 · Java · MIT · 推送 2026-11-14 · [GitHub](https://github.com/RyanCoreAI/spring-ai-crossborder-customer-service) · [官网](https://yanxai.com/projects/) · 个人维护 · 中文 README
+⭐ 34 · Java · MIT · 推送 2026-11-14 · [GitHub](https://github.com/RyanCoreAI/spring-ai-crossborder-customer-service) · [官网](https://yanxai.com/projects/) · 个人维护 · 中文 README
 
 **跨境电商多语言客服 Agent 平台（Spring AI + Vue）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RyanCoreAI/spring-ai-crossborder-customer-service 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 24 --> 34
-    line [26, 25, 27, 28, 30, 31, 32, 33, 33]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 24 --> 35
+    line [26, 25, 27, 28, 30, 31, 32, 33, 34]
 ```
 
-2026-10-29 26 → 2026-12-01 33（+7）
+2026-10-30 26 → 2026-12-02 34（+8）
 
 
 ---

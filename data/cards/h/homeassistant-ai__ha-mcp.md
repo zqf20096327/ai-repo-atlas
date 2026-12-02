@@ -1,10 +1,10 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,185 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,202 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
-**让 Claude/ChatGPT 等 AI 助手通过 MCP 管理 Home Assistant**
+**让 Claude/ChatGPT 等 AI 助手配置与自动化 Home Assistant 的 MCP 服务器**
 
-HA-MCP 是一个 MCP 服务器，提供 87 个工具，使 Claude、ChatGPT 等 AI 客户端能够配置和自动化 Home Assistant。官方推荐以 HA-MCP integration 形式通过内置 Marketplace 安装并在 Home Assistant 进程内运行，适用于 OS、Supervised、Container、Core 全部安装类型；另有 app（add-on）、Docker、PyPI/uvx、本地 stdio 等安装方式，但同一客户端只能配置一种。支持 webhook 远程访问、本地网络直连、OIDC 认证，并提供连接托管 demo 环境的一键脚本（Windows/macOS/Linux）。
+为 Home Assistant 提供 MCP 协议服务器的集成层，提供 87 个工具，使 AI 助手可创建/编辑自动化、更新 Lovelace 仪表盘、读取执行轨迹调试问题。推荐通过 Home Assistant 内置 Marketplace 安装的集成方式在进程内运行，兼容 OS/Supervised/Container/Core 全部安装类型；另有 app(add-on)、Docker、PyPI/uvx 等独立部署方式。远程访问通过 webhook、Nabu Casa 或隧道实现，支持 OIDC 与 HA 账号认证，提供面向 15+ 客户端的 Setup Wizard。仅支持当前稳定版 Home Assistant。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@ HA-MCP 是一个 MCP 服务器，提供 87 个工具，使 Claude、ChatGPT 等 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 87 个工具供 AI 客户端操作 Home Assistant
-- 支持 Marketplace 集成、add-on、Docker、PyPI/uvx、stdio 多种安装方式
-- 支持 webhook 远程访问、本地网络直连与 OIDC 认证
-- 提供接入托管 demo 环境的一键安装脚本
+- 87 个 MCP 工具管理 Home Assistant 自动化与仪表盘
+- 支持 Marketplace 集成、add-on、Docker、PyPI/uvx 多种部署
+- Setup Wizard 生成 Claude Code、Gemini CLI、ChatGPT 等 15+ 客户端配置
+- 支持 OIDC、HA 账号认证与远程 webhook 接入
 
 ## 适用场景
 
-- 通过对话让 AI 助手配置和自动化家庭设备
-- 在 Claude Desktop 或 ChatGPT 中连接自建的 Home Assistant 实例
-- 没有公网地址时通过隧道或 webhook 代理远程接入
+- 用自然语言让 AI 创建和修改家中自动化
+- 让 AI 分析自动化执行轨迹并调试故障
+- 通过公共演示服务器先试用再接入自己的实例
 
 ## 场景标签
 
- · 领域:智能家居/LLM 基础设施
+ · 领域:智能家居/自动化
 
 ## 证据(README 行号)
 
 > L5:  # HA-MCP — Manage Home Assistant with AI
 > L18:  Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
-> L42: 6. Paste that URL into your AI client — done.
+> L24: The recommended way to run ha-mcp is the **HA-MCP integration**. It installs into Home Assistant through the built-
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "homeassistant-ai/ha-mcp 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4900 --> 8483
-    line [5323, 5352, 5370, 5379, 5392, 5198, 5505, 6551, 7225, 7675, 7749, 7814, 7868, 7907, 7951, 7984, 8000, 8021, 8035, 8070, 8088, 8124, 8136, 8153, 8161, 8185, 8185]
+    title "homeassistant-ai/ha-mcp 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4898 --> 8502
+    line [5352, 5370, 5379, 5392, 5198, 5505, 6551, 7225, 7675, 7749, 7814, 7868, 7907, 7951, 7984, 8000, 8021, 8035, 8070, 8088, 8124, 8136, 8153, 8161, 8185, 8202]
 ```
 
-2026-10-29 5,323 → 2026-12-01 8,185（+2,862）
+2026-10-30 5,352 → 2026-12-02 8,202（+2,850）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0d5f4b0ca360` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `24c33c402580` · [字段定义](../../DATASET.md)*

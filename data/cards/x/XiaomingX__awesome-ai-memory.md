@@ -1,6 +1,6 @@
 # XiaomingX/awesome-ai-memory
 
-⭐ 200 · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/XiaomingX/awesome-ai-memory) · [官网](https://x.com/seclink) · 个人维护 · 中文 README
+⭐ 202 · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/XiaomingX/awesome-ai-memory) · [官网](https://x.com/seclink) · 个人维护 · 中文 README
 
 **LLM 长期记忆项目与论文的中文精选清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "XiaomingX/awesome-ai-memory 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 191 --> 201
-    line [193, 194, 192, 195, 196, 197, 199, 200, 200]
+    title "XiaomingX/awesome-ai-memory 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 191 --> 203
+    line [194, 192, 195, 196, 197, 199, 200, 202]
 ```
 
-2026-10-29 193 → 2026-12-01 200（+7）
+2026-10-30 194 → 2026-12-02 202（+8）
 
 
 ---

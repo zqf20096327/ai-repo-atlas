@@ -1,6 +1,6 @@
 # dharunram-lgtm/Echo_Knowledge
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dharunram-lgtm/Echo_Knowledge) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dharunram-lgtm/Echo_Knowledge) · 个人维护
 
 **本地优先的个人知识管理桌面应用：语义检索与带出处的 AI 问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dharunram-lgtm/Echo_Knowledge 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-01"]
+    x-axis ["2026-11-12", "2026-12-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-12 4 → 2026-12-01 4（+0）
+2026-11-12 4 → 2026-12-02 4（+0）
 
 
 ---

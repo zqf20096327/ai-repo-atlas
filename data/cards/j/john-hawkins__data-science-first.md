@@ -1,6 +1,6 @@
 # john-hawkins/data-science-first
 
-⭐ 19 · Jupyter Notebook · 推送 2026-04-16 · [GitHub](https://github.com/john-hawkins/data-science-first) · [官网](http://getting-data-science-done.com/) · 个人维护
+⭐ 20 · Jupyter Notebook · 推送 2026-04-16 · [GitHub](https://github.com/john-hawkins/data-science-first) · [官网](http://getting-data-science-done.com/) · 个人维护
 
 **书籍配套代码仓库：语言模型融入数据科学工作流的示例**
 
@@ -45,12 +45,12 @@ John Hawkins 所著 Data Science First 一书的配套代码仓库，以 Python 
 ```mermaid
 xychart-beta
     title "john-hawkins/data-science-first 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 20（+1）
 
 
 ---

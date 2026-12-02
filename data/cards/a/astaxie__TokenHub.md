@@ -1,10 +1,10 @@
 # astaxie/TokenHub
 
-⭐ 1,462 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
+⭐ 1,464 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
 
-**企业级 AI 模型访问治理网关：路由、权限与成本归因**
+**给企业提供统一 AI 模型接入与用量治理的私有网关**
 
-面向企业的 Token 治理基础设施，在模型调用之前设置治理层：模型路由、按人/团队/项目的密钥与权限分配、缓存与配额降本、用量归因及与上游账单的对账。平台区分用户、团队负责人、管理员三种角色工作区，提供 OpenAI 兼容及 Anthropic Messages 格式 API，支持 SQLite 单机与 PostgreSQL 多实例部署，提供 systemd 与 Docker Compose 两种安装方式。基于 Go 1.26 构建。
+Go 编写、以 Docker Compose 或 systemd 原生方式部署的企业 Token 治理网关，在每次模型调用前施加路由、权限、配额与预算控制：按场景/成本/健康度/fallback 策略选模型，按项目与团队分发 API key 而非复制上游密钥，用量日志归属到用户/项目/模型，并与上游账单做对账。提供用户/团队负责人/管理员三类工作台，默认 SQLite 单机部署，PostgreSQL 支持多实例，控制台支持英中日俄四种语言。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 项目级密钥管理：成员权限、配额与并发控制
-- 路由策略支持优先级、权重、故障转移与健康诊断
-- 用量按用户/项目/团队/模型/成本中心归因并可对账
-- OAuth/OIDC 企业登录、RBAC 与审计日志
+- OpenAI 兼容 API（chat/completions、embeddings、images）与 Anthropic Messages API
+- 原生 Provider 适配器覆盖 OpenAI/Azure/Anthropic/Gemini/DeepSeek/Qwen 等，含 150+ 模板
+- 用量分析与请求日志按用户/项目/团队/模型/成本中心归属
+- SQLite-first 私有部署，支持 systemd 与 Docker Compose，PostgreSQL 多实例
 
 ## 适用场景
 
-- 企业内统一管理多团队的模型密钥与访问权限
-- 按场景、成本与健康状况路由模型调用
-- 将内部用量与上游账单对账以核算 AI 成本
-- 私有化部署一套模型接入治理平台
+- 企业内部为各团队统一分发受控的模型访问 key 与配额
+- 财务与平台团队核对内部用量与上游账单，解释 AI 成本
+- 管理员通过路由策略切换模型而无需改写客户端代码
 
 ## 场景标签
 
@@ -39,20 +38,20 @@
 ## 证据(README 行号)
 
 > L5:  TokenHub is enterprise Token Governance infrastructure for AI: model routing, access control, token cost optimizati
-> L65: - OpenAI-compatible model APIs: `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`; Anthropic Messages APIs:
+> L26: TokenHub gives enterprises a governance layer for the AI model lifecycle, from provider access and project keys to 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "astaxie/TokenHub 星数(近 24 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 1385 --> 1469
-    line [1403, 1406, 1409, 1410, 1392, 1428, 1431, 1434, 1439, 1441, 1442, 1444, 1447, 1448, 1450, 1449, 1450, 1449, 1451, 1453, 1454, 1459, 1462, 1462]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 1385 --> 1471
+    line [1403, 1406, 1409, 1410, 1392, 1428, 1431, 1434, 1439, 1441, 1442, 1444, 1447, 1448, 1450, 1449, 1450, 1449, 1451, 1453, 1454, 1459, 1462, 1464]
 ```
 
-2026-10-29 1,403 → 2026-12-01 1,462（+59）
+2026-10-30 1,403 → 2026-12-02 1,464（+61）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `99976cd5ebba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `7ef3216951af` · [字段定义](../../DATASET.md)*

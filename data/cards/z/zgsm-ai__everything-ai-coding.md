@@ -1,6 +1,6 @@
 # zgsm-ai/everything-ai-coding
 
-⭐ 206 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
+⭐ 206 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
 
 **AI 编程资源聚合库：检索并一键安装 MCP/Skills/Rules/Prompts**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zgsm-ai/everything-ai-coding 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-30", "2026-12-02"]
     y-axis "stars" 205 --> 208
     line [206, 207, 206, 206]
 ```
 
-2026-10-29 206 → 2026-12-01 206（+0）
+2026-10-30 206 → 2026-12-02 206（+0）
 
 
 ---

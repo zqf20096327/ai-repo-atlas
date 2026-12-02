@@ -1,6 +1,6 @@
 # Azornes/Comfyui-LayerForge
 
-⭐ 355 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Azornes/Comfyui-LayerForge) · 个人维护
+⭐ 356 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Azornes/Comfyui-LayerForge) · 个人维护
 
 **ComfyUI 的类 Photoshop 分层画布编辑节点，服务合成与重绘工作流**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，在浏览器中提供多层画布编辑器：图层的
 ```mermaid
 xychart-beta
     title "Azornes/Comfyui-LayerForge 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 351 --> 356
-    line [352, 353, 354, 353, 354, 355, 355]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 351 --> 357
+    line [352, 353, 354, 353, 354, 355, 356]
 ```
 
-2026-10-29 352 → 2026-12-01 355（+3）
+2026-10-30 352 → 2026-12-02 356（+4）
 
 
 ---

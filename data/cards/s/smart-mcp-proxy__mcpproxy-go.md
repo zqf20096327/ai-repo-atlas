@@ -1,10 +1,10 @@
 # smart-mcp-proxy/mcpproxy-go
 
-⭐ 439 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/smart-mcp-proxy/mcpproxy-go) · [官网](https://mcpproxy.app) · 组织维护
+⭐ 439 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/smart-mcp-proxy/mcpproxy-go) · [官网](https://mcpproxy.app) · 组织维护
 
-**给 AI Agent 前置的 MCP 服务器安全代理与工具发现网关**
+**给 AI Agent 提供 MCP 服务器统一安全接入的本地代理网关**
 
-以单一二进制提供的 MCP 代理网关：将数百个上游 MCP 服务器聚合为一个端点，agent 只看到少量检索与调用工具（retrieve_tools/describe_tool/call_tool_* 变体），通过 BM25 按需检索工具并按需加载 schema，以减少上下文占用。新服务器进入隔离区，需人工审核批准后工具才对 agent 可见；调用按 read/write/destructive 意图变体校验，全部调用写入本地 Activity Log。支持可插拔 Docker 安全扫描器（Snyk/Semgrep/Trivy 等，输出 SARIF）。提供 web UI 与 macOS 菜单栏应用，README 同时给出令牌节省的实测口径与不适用范围。
+用 Go 编写的单二进制 MCP 代理：将数百个上游 MCP 服务器聚合为一个 HTTP 端点，供 Cursor、VS Code、Claude Desktop 等 AI 客户端接入。核心机制包括：新服务器隔离审查（quarantine）后才向 agent 开放工具、BM25 按需检索工具以减少上下文占用、按 read/write/destructive 意图校验调用、本地 Activity Log 审计与敏感数据检测。提供 macOS/Windows/Linux 安装包与内嵌 Web UI，macOS 另有菜单栏应用。README 明确其 token 节省仅在工具数超过盈亏平衡点后出现。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- BM25 工具检索与按需 schema 加载，减少 agent 上下文占用
-- 新服务器隔离审核机制与工具定义变更复查（manual/scan/auto 信任模式）
-- read/write/destructive 意图校验与本地 Activity Log 审计
-- 可插拔 Docker 安全扫描器，结果归一为 SARIF
+- 新服务器隔离审查机制：工具须经人工批准才暴露给 agent
+- BM25 工具检索按需返回 schema，减少上下文占用
+- 按 read/write/destructive 意图校验工具调用，全调用记入本地审计日志
+- 可插拔安全扫描器（Snyk/Semgrep/Trivy 等），结果归一化为 SARIF
 
 ## 适用场景
 
-- 接入大量 MCP 服务器时绕过 IDE 的工具数量上限
-- 控制 agent 上下文中工具定义占用的 token
-- 新接入的 MCP 服务器先隔离审核再放行
-- 为 cron/CI 无人值守任务预检工具可用性
+- 让 Cursor 等 AI 客户端安全接入大量 MCP 服务器
+- 自动执行（cron/CI）前预检所需工具是否就绪
+- 审计 agent 实际调用了哪些工具及返回内容
 
 ## 场景标签
 
- · 领域:AI Agent 基础设施/MCP 网关
+ · 领域:AI 基础设施/MCP 网关
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "smart-mcp-proxy/mcpproxy-go 星数(近 22 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
+    title "smart-mcp-proxy/mcpproxy-go 星数(近 21 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 394 --> 443
-    line [400, 402, 403, 404, 405, 398, 409, 413, 416, 420, 422, 423, 424, 425, 426, 427, 429, 431, 435, 438, 439, 439]
+    line [402, 403, 404, 405, 398, 409, 413, 416, 420, 422, 423, 424, 425, 426, 427, 429, 431, 435, 438, 439, 439]
 ```
 
-2026-10-29 400 → 2026-12-01 439（+39）
+2026-10-30 402 → 2026-12-02 439（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c7bc86266a01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ccdd14eb359b` · [字段定义](../../DATASET.md)*

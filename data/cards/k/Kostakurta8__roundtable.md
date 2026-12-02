@@ -1,6 +1,6 @@
 # Kostakurta8/roundtable
 
-⭐ 22 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Kostakurta8/roundtable) · [官网](https://kostakurta8.github.io/roundtable/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/Kostakurta8/roundtable) · [官网](https://kostakurta8.github.io/roundtable/) · 个人维护
 
 **将 Claude Code 子代理会话可视化为像素办公室的本地监控工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kostakurta8/roundtable 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 22 → 2026-12-02 23（+1）
 
 
 ---

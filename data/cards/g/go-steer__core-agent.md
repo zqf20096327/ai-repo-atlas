@@ -1,6 +1,6 @@
 # go-steer/core-agent
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/go-steer/core-agent) · [官网](https://go-steer.github.io/core-agent/) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/go-steer/core-agent) · [官网](https://go-steer.github.io/core-agent/) · 组织维护
 
 **基于 Google ADK 的可复用 Go 多轮 LLM agent 基础库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "go-steer/core-agent 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-01 10（+0）
+2026-11-30 10 → 2026-12-02 10（+0）
 
 
 ---

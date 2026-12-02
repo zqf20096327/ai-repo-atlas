@@ -1,6 +1,6 @@
 # dailab/MAXi-XAI-lib
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/dailab/MAXi-XAI-lib) · 组织维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dailab/MAXi-XAI-lib) · 组织维护
 
 **面向开发者的模型无关机器学习预测解释生成库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dailab/MAXi-XAI-lib 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

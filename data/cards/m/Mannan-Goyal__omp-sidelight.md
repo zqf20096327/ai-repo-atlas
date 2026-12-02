@@ -1,6 +1,6 @@
 # Mannan-Goyal/omp-sidelight
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Mannan-Goyal/omp-sidelight) · [官网](https://www.npmjs.com/package/omp-sidelight) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **omp 编码 agent 长回答的全屏阅读与侧栏追问插件**
 
@@ -11,7 +11,7 @@ omp（oh-my-pi）的插件，把编码 agent 生成的长回答渲染成全屏�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

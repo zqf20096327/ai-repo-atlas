@@ -1,6 +1,6 @@
 # JuliaPOMDP/POMDPs.jl
 
-⭐ 771 · Julia · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/JuliaPOMDP/POMDPs.jl) · [官网](http://juliapomdp.github.io/POMDPs.jl/latest/) · 组织维护
+⭐ 771 · Julia · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/JuliaPOMDP/POMDPs.jl) · [官网](http://juliapomdp.github.io/POMDPs.jl/latest/) · 组织维护
 
 **Julia 的 MDP/POMDP 定义、求解与仿真接口框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JuliaPOMDP/POMDPs.jl 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-02"]
     y-axis "stars" 769 --> 773
     line [770, 771, 772, 771, 771]
 ```
 
-2026-10-29 770 → 2026-12-01 771（+1）
+2026-10-30 770 → 2026-12-02 771（+1）
 
 
 ---

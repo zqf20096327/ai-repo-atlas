@@ -1,6 +1,6 @@
 # savadks95/LLM_Tails
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/savadks95/LLM_Tails) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/savadks95/LLM_Tails) · 个人维护
 
 **给 AI 编程 agent 的纪律化编码模式：提示词+钩子+技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "savadks95/LLM_Tails 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-02"]
     y-axis "stars" 4 --> 18
-    line [15, 5, 15, 17, 16, 16]
+    line [15, 5, 15, 17, 16, 17]
 ```
 
-2026-10-29 15 → 2026-12-01 16（+1）
+2026-10-30 15 → 2026-12-02 17（+2）
 
 
 ---

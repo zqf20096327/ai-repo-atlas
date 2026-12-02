@@ -1,10 +1,10 @@
 # fathah/hermes-desktop
 
-⭐ 14,658 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/fathah/hermes-desktop) · [官网](https://hermesone.org) · 组织维护 · 中文 README
+⭐ 14,658 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fathah/hermes-desktop) · [官网](https://hermesone.org) · 组织维护 · 中文 README
 
-**为 Hermes Agent 提供安装、配置与对话的桌面应用**
+**Hermes Agent 的原生桌面客户端：安装、配置与对话一站式管理**
 
-社区维护的原生桌面应用，把 Hermes Agent 的安装、provider 配置与日常使用集中到 GUI：首次启动引导本地安装（调用官方安装脚本，存放于 ~/.hermes）或连接远程 API，本地模式经 127.0.0.1:8642 以 SSE 流式通信。覆盖会话管理、多 Profile 隔离、记忆条目编辑、SOUL.md 人格编辑、cron 定时任务、16 个消息网关与备份/日志查看。API key 默认存于 .env，可选 command provider 对接多种密码管理器；该 provider 仅限 POSIX 系统。项目处于活跃开发期。
+社区维护的原生桌面应用，用于安装、配置并与 Hermes Agent 交互，替代手工管理 CLI。首启引导选择本地或远程后端，本地模式运行官方安装脚本（依赖 Git、uv、Python 3.11+），文件存于 ~/.hermes；提供流式聊天界面、22 个斜杠命令、会话搜索（SQLite FTS5）、多 Profile 隔离、14 个工具集、记忆系统、SOUL.md 人格编辑、cron 定时任务与 16 个消息平台网关。以安装包分发，支持自动更新；项目处于活跃开发期。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 引导式首次安装 Hermes Agent（本地/远程两种模式）
-- 多 provider 支持：OpenRouter、Anthropic、OpenAI、Gemini、Grok 等 11 类及 OpenAI 兼容本地端点
-- 22 个 slash 命令与 14 个工具集（浏览器、终端、图像生成、TTS 等）
-- secrets command provider 可对接 KeePassXC、GnuPG、pass、1Password CLI 等
+- 首启引导安装 Hermes Agent 并解析依赖（Git/uv/Python 3.11+）
+- 本地（127.0.0.1:8642）与远程 API 服务器双模式，SSE 流式输出
+- 16 个消息平台网关（Telegram/Slack/微信/飞书等）与 cron 定时任务
+- API key 支持 env 与 command 两种 secrets provider，可接 KeePassXC/GnuPG/1Password 等
 
 ## 适用场景
 
-- 不想手动操作 CLI、用图形界面安装和管理 Hermes Agent
-- 在本地运行 Ollama/LM Studio 等模型端点并与桌面聊天 UI 配合
-- 通过 Telegram/Discord/微信等消息平台接入同一个 agent
+- 一站式安装、配置并图形化管理 Hermes Agent
+- 通过 Telegram/Slack/飞书等平台接入同一 agent
+- 在本地 OpenAI 兼容端点（LM Studio/Ollama/vLLM/llama.cpp）上运行对话
+- 用 cron 定时任务向多个渠道投递 agent 结果
 
 ## 场景标签
 
@@ -45,20 +46,20 @@
 ## 证据(README 行号)
 
 > L26: Hermes One is a community maintained native desktop app for installing, configuring, and chatting with Hermes Agent
-> L88: - **Multi-provider support** — OpenRouter, Anthropic, OpenAI, Google (Gemini), xAI (Grok), Nous Portal, Qwen, MiniM
+> L28: Instead of managing the CLI by hand, the app walks through install, provider setup, and day-to-day usage in one pla
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fathah/hermes-desktop 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    title "fathah/hermes-desktop 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 14434 --> 14678
-    line [14477, 14487, 14497, 14501, 14509, 14454, 14550, 14561, 14569, 14571, 14574, 14577, 14584, 14588, 14598, 14608, 14610, 14612, 14614, 14622, 14629, 14639, 14645, 14647, 14658, 14658]
+    line [14487, 14497, 14501, 14509, 14454, 14550, 14561, 14569, 14571, 14574, 14577, 14584, 14588, 14598, 14608, 14610, 14612, 14614, 14622, 14629, 14639, 14645, 14647, 14658, 14658]
 ```
 
-2026-10-29 14,477 → 2026-12-01 14,658（+181）
+2026-10-30 14,487 → 2026-12-02 14,658（+171）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 mid · 依据 README sha `c46bad7f5c71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `f9b36cb66aea` · [字段定义](../../DATASET.md)*

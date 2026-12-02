@@ -1,6 +1,6 @@
 # sune-org/sune
 
-⭐ 50 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 个人维护
+⭐ 50 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 个人维护
 
 **BYOK 的多模型聊天应用：浏览器与安卓端使用自有 API key**
 
@@ -46,12 +46,12 @@ Sune 是一个浏览器聊天应用与 Android App（apk），用户自带 API k
 ```mermaid
 xychart-beta
     title "sune-org/sune 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-19", "2026-11-29", "2026-12-02"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-10-29 48 → 2026-12-01 50（+2）
+2026-10-30 48 → 2026-12-02 50（+2）
 
 
 ---

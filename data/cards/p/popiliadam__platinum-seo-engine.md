@@ -1,6 +1,6 @@
 # popiliadam/platinum-seo-engine
 
-⭐ 26 · Python · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/popiliadam/platinum-seo-engine) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/popiliadam/platinum-seo-engine) · 个人维护
 
 **Claude Code 插件：把 SEO 运营变成受契约约束的可审计工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "popiliadam/platinum-seo-engine 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-12-02"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 26]
 ```
 
-2026-10-29 26 → 2026-12-01 26（+0）
+2026-10-30 26 → 2026-12-02 26（+0）
 
 
 ---

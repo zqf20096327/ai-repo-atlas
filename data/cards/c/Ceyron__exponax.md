@@ -1,6 +1,6 @@
 # Ceyron/exponax
 
-⭐ 235 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Ceyron/exponax) · [官网](https://fkoehler.site/exponax/) · 个人维护
+⭐ 236 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Ceyron/exponax) · [官网](https://fkoehler.site/exponax/) · 个人维护
 
 **科研/开发者用的可微分多维偏微分方程谱方法求解库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ceyron/exponax 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 232 --> 236
-    line [233, 234, 235, 235]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 232 --> 237
+    line [233, 234, 235, 236]
 ```
 
-2026-10-29 233 → 2026-12-01 235（+2）
+2026-10-30 233 → 2026-12-02 236（+3）
 
 
 ---

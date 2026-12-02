@@ -1,6 +1,6 @@
 # EdwardAThomson/NovelWriter
 
-⭐ 88 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/EdwardAThomson/NovelWriter) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/EdwardAThomson/NovelWriter) · 个人维护
 
 **帮作者用 LLM 生成世界观、大纲与章节的小说写作应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EdwardAThomson/NovelWriter 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 81 --> 89
-    line [82, 84, 82, 87, 88, 88]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 81 --> 90
+    line [82, 84, 82, 87, 88, 89]
 ```
 
-2026-10-29 82 → 2026-12-01 88（+6）
+2026-10-30 82 → 2026-12-02 89（+7）
 
 
 ---

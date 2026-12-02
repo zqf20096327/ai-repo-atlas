@@ -1,6 +1,6 @@
 # microsoft/semiparametric-distillation
 
-⭐ 10 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/semiparametric-distillation) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/semiparametric-distillation) · 组织维护
 
 **复现 ICRL 2021 半参数推断知识蒸馏论文实验的代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/semiparametric-distillation 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-01"]
+    x-axis ["2026-11-18", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-18 10 → 2026-12-01 10（+0）
+2026-11-18 10 → 2026-12-02 10（+0）
 
 
 ---

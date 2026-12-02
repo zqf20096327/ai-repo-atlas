@@ -1,6 +1,6 @@
 # R3LAMP4GO/clipping-gta-6
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/R3LAMP4GO/clipping-gta-6) · [官网](https://whop.com/opsyscollective/products) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/R3LAMP4GO/clipping-gta-6) · [官网](https://whop.com/opsyscollective/products) · 个人维护
 
 **让 Claude Code/Codex 实时剪辑 GTA 6 直流成字幕竖屏 Shorts**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "R3LAMP4GO/clipping-gta-6 星数(近 7 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 8, 11, 12, 13, 13]
+    x-axis ["2026-11-19", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 4 --> 15
+    line [5, 6, 8, 11, 12, 13, 14]
 ```
 
-2026-11-19 5 → 2026-12-01 13（+8）
+2026-11-19 5 → 2026-12-02 14（+9）
 
 
 ---

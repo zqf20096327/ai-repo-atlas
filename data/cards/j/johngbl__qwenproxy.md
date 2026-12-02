@@ -1,6 +1,6 @@
 # johngbl/qwenproxy
 
-⭐ 47 · TypeScript · ISC · 推送 2026-11-19 · [GitHub](https://github.com/johngbl/qwenproxy) · [官网](https://www.npmjs.com/package/qwenproxy-cli) · 个人维护
+⭐ 48 · TypeScript · ISC · 推送 2026-11-19 · [GitHub](https://github.com/johngbl/qwenproxy) · [官网](https://www.npmjs.com/package/qwenproxy-cli) · 个人维护
 
 **将 Qwen 网页版封装为 OpenAI/Anthropic 兼容 API 的本地网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "johngbl/qwenproxy 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 35 --> 48
-    line [38, 39, 40, 36, 41, 42, 43, 44, 46, 47, 47]
+    title "johngbl/qwenproxy 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-21", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 35 --> 49
+    line [39, 40, 36, 41, 42, 43, 44, 46, 47, 48]
 ```
 
-2026-10-29 38 → 2026-12-01 47（+9）
+2026-10-30 39 → 2026-12-02 48（+9）
 
 
 ---

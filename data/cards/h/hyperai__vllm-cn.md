@@ -1,6 +1,6 @@
 # hyperai/vllm-cn
 
-⭐ 199 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/hyperai/vllm-cn) · [官网](https://vllm.hyper.ai) · 组织维护 · 中文 README
+⭐ 200 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/hyperai/vllm-cn) · [官网](https://vllm.hyper.ai) · 组织维护 · 中文 README
 
 **vLLM 官方文档的中文翻译与社区项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hyperai/vllm-cn 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 197 --> 200
-    line [199, 198, 199, 198, 199, 199]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 197 --> 201
+    line [199, 198, 199, 198, 199, 200]
 ```
 
-2026-10-29 199 → 2026-12-01 199（+0）
+2026-10-30 199 → 2026-12-02 200（+1）
 
 
 ---

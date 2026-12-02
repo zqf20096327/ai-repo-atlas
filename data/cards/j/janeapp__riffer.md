@@ -1,6 +1,6 @@
 # janeapp/riffer
 
-⭐ 13 · Ruby · MIT · 推送 2026-11-29 · [GitHub](https://github.com/janeapp/riffer) · [官网](http://riffer.ai/) · 组织维护
+⭐ 13 · Ruby · MIT · 推送 2026-12-01 · [GitHub](https://github.com/janeapp/riffer) · [官网](http://riffer.ai/) · 组织维护
 
 **构建 AI 应用与 Agent 的 Ruby 一体化框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "janeapp/riffer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

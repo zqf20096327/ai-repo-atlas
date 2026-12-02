@@ -1,6 +1,6 @@
 # HardCodeDev777/UnityNeuroSpeech
 
-⭐ 52 · C# · MIT · 推送 2026-01-21 · [GitHub](https://github.com/HardCodeDev777/UnityNeuroSpeech) · [官网](https://hardcodedev777.github.io/UnityNeuroSpeech/) · 个人维护
+⭐ 53 · C# · MIT · 推送 2026-01-21 · [GitHub](https://github.com/HardCodeDev777/UnityNeuroSpeech) · [官网](https://hardcodedev777.github.io/UnityNeuroSpeech/) · 个人维护
 
 **Unity 全语音 AI 角色框架：本地 STT+LLM+TTS 实现角色对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HardCodeDev777/UnityNeuroSpeech 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-10-29 52 → 2026-12-01 52（+0）
+2026-10-30 52 → 2026-12-02 53（+1）
 
 
 ---

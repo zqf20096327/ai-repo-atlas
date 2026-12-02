@@ -1,6 +1,6 @@
 # leapwithluvi/storycraft-skills
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/leapwithluvi/storycraft-skills) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/leapwithluvi/storycraft-skills) · 个人维护
 
 **为 AI 写作 agent 提供 23 个小说创作技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leapwithluvi/storycraft-skills 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-12-01"]
+    x-axis ["2026-11-02", "2026-11-11", "2026-12-02"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-11-02 3 → 2026-12-01 4（+1）
+2026-11-02 3 → 2026-12-02 3（+0）
 
 
 ---

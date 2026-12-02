@@ -1,6 +1,6 @@
 # jrollin/cartog
 
-⭐ 22 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/jrollin/cartog) · [官网](https://www.cartog.dev) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jrollin/cartog) · [官网](https://www.cartog.dev) · 个人维护
 
 **本地代码知识图谱 CLI/MCP 服务器：图谱结构查询+RAG 语义检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jrollin/cartog 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 17 --> 23
     line [19, 18, 20, 21, 22, 22]
 ```
 
-2026-10-29 19 → 2026-12-01 22（+3）
+2026-10-30 19 → 2026-12-02 22（+3）
 
 
 ---

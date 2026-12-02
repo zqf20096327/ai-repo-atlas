@@ -1,6 +1,6 @@
 # dexadata/dexaflow
 
-⭐ 64 · Go · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
+⭐ 63 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
 **Go 编写的 Airflow 兼容工作流编排器，支持单机与 Kubernetes 部署**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dexadata/dexaflow 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
+    title "dexadata/dexaflow 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
     y-axis "stars" 49 --> 65
-    line [50, 54, 56, 50, 56, 64, 64]
+    line [54, 56, 50, 56, 64, 63]
 ```
 
-2026-10-29 50 → 2026-12-01 64（+14）
+2026-10-30 54 → 2026-12-02 63（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hiepler/EuConform
 
-⭐ 129 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Hiepler/EuConform) · [官网](https://euconform.eu) · 个人维护
+⭐ 130 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/Hiepler/EuConform) · [官网](https://euconform.eu) · 个人维护
 
 **给 AI 合规团队提供 EU AI Act 风险分级与偏见测试的开源工具包**
 
@@ -47,12 +47,12 @@ EuConform 定义开放的 AI 合规证据格式，并提供生成、校验与实
 ```mermaid
 xychart-beta
     title "Hiepler/EuConform 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 125 --> 130
-    line [126, 128, 129, 129]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 125 --> 131
+    line [126, 128, 129, 130]
 ```
 
-2026-10-29 126 → 2026-12-01 129（+3）
+2026-10-30 126 → 2026-12-02 130（+4）
 
 
 ---

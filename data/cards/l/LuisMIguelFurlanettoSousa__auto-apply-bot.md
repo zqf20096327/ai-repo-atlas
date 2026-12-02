@@ -1,6 +1,6 @@
 # LuisMIguelFurlanettoSousa/auto-apply-bot
 
-⭐ 47 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/LuisMIguelFurlanettoSousa/auto-apply-bot) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/LuisMIguelFurlanettoSousa/auto-apply-bot) · 个人维护
 
 **用 Gemini 驱动浏览器自动投递求职申请的 AI agent**
 
@@ -46,12 +46,12 @@ TypeScript 编写的求职自动化 agent：以 Google Gemini 为决策核心，
 ```mermaid
 xychart-beta
     title "LuisMIguelFurlanettoSousa/auto-apply-bot 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 44, 46, 47, 47]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 44, 46, 47, 48]
 ```
 
-2026-10-29 44 → 2026-12-01 47（+3）
+2026-10-30 44 → 2026-12-02 48（+4）
 
 
 ---

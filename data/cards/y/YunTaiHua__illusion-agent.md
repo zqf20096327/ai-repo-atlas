@@ -1,6 +1,6 @@
 # YunTaiHua/illusion-agent
 
-⭐ 85 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/YunTaiHua/illusion-agent) · [官网](https://github.com/YunTaiHua/illusion-agent/releases/latest) · 个人维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/YunTaiHua/illusion-agent) · [官网](https://github.com/YunTaiHua/illusion-agent/releases/latest) · 个人维护 · 中文 README
 
 **面向终端与浏览器用户的多模型 AI agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YunTaiHua/illusion-agent 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-25", "2026-11-26", "2026-12-02"]
     y-axis "stars" 76 --> 86
     line [80, 81, 77, 83, 84, 83, 84, 85, 85]
 ```
 
-2026-10-29 80 → 2026-12-01 85（+5）
+2026-10-30 80 → 2026-12-02 85（+5）
 
 
 ---

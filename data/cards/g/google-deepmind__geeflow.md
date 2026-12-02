@@ -1,6 +1,6 @@
 # google-deepmind/geeflow
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google-deepmind/geeflow) · [官网](https://google-deepmind.github.io/geeflow/) · 组织维护
+⭐ 141 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google-deepmind/geeflow) · [官网](https://google-deepmind.github.io/geeflow/) · 组织维护
 
 **面向地理空间 AI 研究的大规模数据集生成库（基于 Google Earth Engine）**
 
@@ -46,12 +46,12 @@ GeeFlow 是 Python 库，使用 Google Earth Engine 读取卫星与遥感数据�
 ```mermaid
 xychart-beta
     title "google-deepmind/geeflow 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 134 --> 141
-    line [136, 135, 137, 138, 139, 140, 139, 140, 140]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 134 --> 142
+    line [136, 135, 137, 138, 139, 140, 139, 140, 141]
 ```
 
-2026-10-29 136 → 2026-12-01 140（+4）
+2026-10-30 136 → 2026-12-02 141（+5）
 
 
 ---

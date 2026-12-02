@@ -1,6 +1,6 @@
 # Spidey007-Arch/jarvis
 
-⭐ 3 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Spidey007-Arch/jarvis) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Spidey007-Arch/jarvis) · 个人维护
 
 **Windows 个人 AI 桌面助手：对话、操作电脑、定时任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Spidey007-Arch/jarvis 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-21", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-21 3 → 2026-12-01 3（+0）
+2026-11-21 3 → 2026-12-02 4（+1）
 
 
 ---

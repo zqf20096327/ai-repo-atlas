@@ -1,6 +1,6 @@
 # Rocketgraph/rocketgraph
 
-⭐ 177 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/Rocketgraph/rocketgraph) · [官网](https://rocketgraph.app) · 组织维护
+⭐ 176 · Python · NOASSERTION · 推送 2026-06-03 · [GitHub](https://github.com/Rocketgraph/rocketgraph) · [官网](https://rocketgraph.app) · 组织维护
 
 **自托管日志聚类与流式异常检测层，运行在现有可观测性栈旁**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rocketgraph/rocketgraph 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-12-02"]
     y-axis "stars" 175 --> 178
-    line [176, 177, 177]
+    line [176, 177, 176]
 ```
 
-2026-10-29 176 → 2026-12-01 177（+1）
+2026-10-30 176 → 2026-12-02 176（+0）
 
 
 ---

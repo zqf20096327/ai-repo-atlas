@@ -1,6 +1,6 @@
 # riesbri/dshline
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/riesbri/dshline) · [官网](https://dshline.xyz) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/riesbri/dshline) · [官网](https://dshline.xyz) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的终端原生 TUI 前端，带真实滚动回显**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "riesbri/dshline 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-12-02"]
     y-axis "stars" 22 --> 28
     line [23, 26, 27, 27]
 ```
 
-2026-10-29 23 → 2026-12-01 27（+4）
+2026-10-30 23 → 2026-12-02 27（+4）
 
 
 ---

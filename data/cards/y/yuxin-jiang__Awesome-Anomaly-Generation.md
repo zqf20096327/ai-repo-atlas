@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuxin-jiang/Awesome-Anomaly-Generation 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "yuxin-jiang/Awesome-Anomaly-Generation 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 23, 22, 22]
+    line [22, 23, 22, 22]
 ```
 
-2026-10-29 23 → 2026-12-01 22（-1）
+2026-10-30 22 → 2026-12-02 22（+0）
 
 
 ---

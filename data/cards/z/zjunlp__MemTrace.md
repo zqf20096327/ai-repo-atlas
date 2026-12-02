@@ -1,6 +1,6 @@
 # zjunlp/MemTrace
 
-⭐ 91 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zjunlp/MemTrace) · 组织维护 · 中文 README
+⭐ 92 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zjunlp/MemTrace) · 组织维护 · 中文 README
 
 **给开发者定位 LLM 记忆系统出错步骤的追踪与归因工具**
 
@@ -46,12 +46,12 @@ MemTrace 面向开发者，用于追踪并归因 LLM 记忆系统给出错误答
 ```mermaid
 xychart-beta
     title "zjunlp/MemTrace 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 78 --> 92
-    line [79, 82, 83, 86, 91, 91]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 78 --> 93
+    line [79, 82, 83, 86, 91, 92]
 ```
 
-2026-10-29 79 → 2026-12-01 91（+12）
+2026-10-30 79 → 2026-12-02 92（+13）
 
 
 ---

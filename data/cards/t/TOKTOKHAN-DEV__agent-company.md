@@ -1,6 +1,6 @@
 # TOKTOKHAN-DEV/agent-company
 
-⭐ 87 · HTML · MIT · 推送 2026-08-27 · [GitHub](https://github.com/TOKTOKHAN-DEV/agent-company) · [官网](https://www.agent-company.site) · 组织维护
+⭐ 88 · HTML · MIT · 推送 2026-08-27 · [GitHub](https://github.com/TOKTOKHAN-DEV/agent-company) · [官网](https://www.agent-company.site) · 组织维护
 
 **让 AI 编码代理团队像公司一样协作的 monorepo 模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TOKTOKHAN-DEV/agent-company 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-01"]
+    title "TOKTOKHAN-DEV/agent-company 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-02"]
     y-axis "stars" 84 --> 89
-    line [85, 87, 85, 87, 88, 87, 87]
+    line [87, 85, 87, 88, 87, 88]
 ```
 
-2026-10-29 85 → 2026-12-01 87（+2）
+2026-10-30 87 → 2026-12-02 88（+1）
 
 
 ---

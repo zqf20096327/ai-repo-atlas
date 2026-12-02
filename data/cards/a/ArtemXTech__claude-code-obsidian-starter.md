@@ -1,6 +1,6 @@
 # ArtemXTech/claude-code-obsidian-starter
 
-⭐ 232 · Typst · 推送 2026-11-01 · [GitHub](https://github.com/ArtemXTech/claude-code-obsidian-starter) · [官网](https://artemxtech.substack.com) · 个人维护
+⭐ 231 · Typst · 推送 2026-11-01 · [GitHub](https://github.com/ArtemXTech/claude-code-obsidian-starter) · [官网](https://artemxtech.substack.com) · 个人维护
 
 **Claude Code + Obsidian 预配置启动模板：项目管理与日常例程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArtemXTech/claude-code-obsidian-starter 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02"]
     y-axis "stars" 223 --> 233
-    line [224, 225, 224, 226, 227, 230, 231, 232, 232]
+    line [224, 225, 224, 226, 227, 230, 231, 232, 231]
 ```
 
-2026-10-29 224 → 2026-12-01 232（+8）
+2026-10-30 224 → 2026-12-02 231（+7）
 
 
 ---

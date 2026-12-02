@@ -1,6 +1,6 @@
 # TissueImageAnalytics/tiatoolbox
 
-⭐ 568 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/TissueImageAnalytics/tiatoolbox) · [官网](https://warwick.ac.uk/tia) · 组织维护
+⭐ 570 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/TissueImageAnalytics/tiatoolbox) · [官网](https://warwick.ac.uk/tia) · 组织维护
 
 **计算病理学图像分析工具箱：病理切片的端到端处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TissueImageAnalytics/tiatoolbox 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 560 --> 570
-    line [561, 565, 568, 569, 568, 568]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 560 --> 571
+    line [561, 565, 568, 569, 568, 570]
 ```
 
-2026-10-29 561 → 2026-12-01 568（+7）
+2026-10-30 561 → 2026-12-02 570（+9）
 
 
 ---

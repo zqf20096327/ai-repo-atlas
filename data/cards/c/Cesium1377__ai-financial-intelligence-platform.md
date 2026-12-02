@@ -1,6 +1,6 @@
 # Cesium1377/ai-financial-intelligence-platform
 
-⭐ 4 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Cesium1377/ai-financial-intelligence-platform) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Cesium1377/ai-financial-intelligence-platform) · 个人维护
 
 **面向分析用户的 17 家美国上市公司财报分析仪表盘，附可选 AI 报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Cesium1377/ai-financial-intelligence-platform 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-08", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-08 4 → 2026-12-01 4（+0）
+2026-11-08 4 → 2026-12-02 5（+1）
 
 
 ---

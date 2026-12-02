@@ -1,10 +1,10 @@
 # budtmo/docker-android
 
-⭐ 16,210 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
+⭐ 16,217 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
 
-**供开发者测试运行 Android 应用的 Docker 化模拟器**
+**Docker 内运行 Android 模拟器的镜像，供开发测试用**
 
-提供封装 Android 模拟器的 Docker 镜像，覆盖多种设备型号与 Android 版本，支持 noVNC 网页查看容器内屏幕、日志共享 Web-UI、adb connect 外部控制、构建 Android 项目以及运行 Appium/Espresso 等 UI 测试，并可集成 Genymotion Cloud 与部署到 Azure/AWS/GCP。另含 beta 版 docker-android MCP-Server 与 Appium MCP，AI-Agent 功能（由 Ollama/vLLM 本地 LLM 驱动、自然语言控制模拟器）仅在赞助制的 pro 版本中提供。宿主机要求 Ubuntu 与开启虚拟化（/dev/kvm）。
+Docker-Android 是一个用于 Android 应用开发与测试的 Docker 镜像：提供多种设备型号与皮肤的模拟器、noVNC 网页查看、日志 Web 分享、adb connect 容器外控制，可构建 Android 项目并运行 Appium/Espresso 等测试。镜像按 Android 版本（11-14）与用途（开发/类生产）分标签发布，另有 Genymotion 版与 MCP 版。支持 KVM 虚拟化、NVIDIA/AMD/Intel GPU、WSL2 加速与数据卷持久化；含 beta 版 MCP-Server、Appium MCP 与 AI-Agent（AI-Agent 为主办者赞助制 Pro 版功能）。
 
 ## 筛选速览
 
@@ -27,40 +27,41 @@
 
 ## 能力要点
 
-- Docker 镜像形式提供 Android 11–14 开发/生产级模拟器及多种设备皮肤
-- noVNC 网页查看、日志 Web-UI 分享、adb connect 外部控制
-- 内置 docker-android MCP-Server（beta）与 Appium MCP
-- 支持 NVIDIA GPU 渲染与 WSL2 嵌套虚拟化加速
+- 提供多设备型号模拟器镜像（Android 11-14，开发/类生产两类）
+- 支持 noVNC 网页查看容器内画面与 adb connect 外部控制
+- 支持 http docker-android MCP-Server 与 Appium MCP（beta）
+- 可配置 NVIDIA/AMD/Intel GPU 与 WSL2 KVM 加速
 
 ## 适用场景
 
-- 在 CI（如 Jenkins）中运行 Android UI 自动化测试
-- 通过浏览器远程查看和操作容器内的 Android 模拟器
-- 在云端批量部署 Android 测试环境
-- 用本地 LLM 通过自然语言控制模拟器（pro 版）
+- 在容器里运行 Android 模拟器做 App 原生/Web/混合应用测试
+- 用 Appium 跑 UI 自动化测试
+- 在 Jenkins 流水线中部署模拟器
+- 上云部署到 Azure/AWS/GCP
 
 ## 场景标签
 
- · 领域:开发/测试工具
+ · 领域:开发工具/移动测试
 
 ## 证据(README 行号)
 
 > L3: Docker-Android is a docker image built to be used for everything related to Android. It can be used for Application 
 > L27: 8. It support (http) docker-android MCP-Server (beta-version)
 > L29: 10. It support AI-Agent (beta-version) - supported local-LLM server: Ollama, VLLM
+> L205: |AI-Agent|No|Yes|Currently supported local-LLM server: Ollama, VLLM, It can also control emulator via REST-API|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "budtmo/docker-android 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 15995 --> 16229
-    line [16050, 16059, 16070, 16078, 16014, 16106, 16113, 16119, 16125, 16128, 16135, 16139, 16146, 16153, 16162, 16167, 16178, 16185, 16187, 16198, 16204, 16203, 16204, 16207, 16210, 16210]
+    title "budtmo/docker-android 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 15994 --> 16237
+    line [16059, 16070, 16078, 16014, 16106, 16113, 16119, 16125, 16128, 16135, 16139, 16146, 16153, 16162, 16167, 16178, 16185, 16187, 16198, 16204, 16203, 16204, 16207, 16210, 16217]
 ```
 
-2026-10-29 16,050 → 2026-12-01 16,210（+160）
+2026-10-30 16,059 → 2026-12-02 16,217（+158）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `e6b2e19d582f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2d8a98f23e72` · [字段定义](../../DATASET.md)*

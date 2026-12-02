@@ -1,6 +1,6 @@
 # IanShaw027/wemp-operator
 
-⭐ 115 · JavaScript · MIT · 推送 2026-02-02 · [GitHub](https://github.com/IanShaw027/wemp-operator) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · MIT · 推送 2026-02-02 · [GitHub](https://github.com/IanShaw027/wemp-operator) · 个人维护 · 中文 README
 
 **微信公众号自动化运营 OpenClaw 技能：采集、分析、互动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IanShaw027/wemp-operator 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-12", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-28", "2026-12-02"]
     y-axis "stars" 112 --> 116
-    line [113, 114, 115, 115]
+    line [113, 114, 115, 114]
 ```
 
-2026-10-29 113 → 2026-12-01 115（+2）
+2026-10-30 113 → 2026-12-02 114（+1）
 
 
 ---

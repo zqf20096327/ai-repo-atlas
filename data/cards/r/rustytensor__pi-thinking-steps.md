@@ -1,6 +1,6 @@
 # rustytensor/pi-thinking-steps
 
-⭐ 143 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/rustytensor/pi-thinking-steps) · [官网](https://www.npmjs.com/package/pi-thinking-steps) · 个人维护
+⭐ 143 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rustytensor/pi-thinking-steps) · [官网](https://www.npmjs.com/package/pi-thinking-steps) · 个人维护
 
 **Pi 终端扩展：以三种模式结构化展示模型推理步骤**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rustytensor/pi-thinking-steps 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28", "2026-12-02"]
     y-axis "stars" 137 --> 144
     line [138, 139, 138, 139, 140, 142, 143, 143]
 ```
 
-2026-10-29 138 → 2026-12-01 143（+5）
+2026-10-30 138 → 2026-12-02 143（+5）
 
 
 ---

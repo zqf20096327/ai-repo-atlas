@@ -1,6 +1,6 @@
 # smsnobin77/Awesome-Multimodal-Unlearning
 
-⭐ 13 · Python · CC0-1.0 · 推送 2026-10-12 · [GitHub](https://github.com/smsnobin77/Awesome-Multimodal-Unlearning) · [官网](https://smsnobin77.github.io/Awesome-Multimodal-Unlearning/) · 组织维护
+⭐ 14 · Python · CC0-1.0 · 推送 2026-10-12 · [GitHub](https://github.com/smsnobin77/Awesome-Multimodal-Unlearning) · [官网](https://smsnobin77.github.io/Awesome-Multimodal-Unlearning/) · 组织维护
 
 **多模态机器遗忘综述：跨视觉/语言/视频/音频的论文、数据集与基准清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smsnobin77/Awesome-Multimodal-Unlearning 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-29 11 → 2026-12-01 13（+2）
+2026-10-30 11 → 2026-12-02 14（+3）
 
 
 ---

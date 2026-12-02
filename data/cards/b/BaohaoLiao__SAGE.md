@@ -1,6 +1,6 @@
 # BaohaoLiao/SAGE
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-03-28 · [GitHub](https://github.com/BaohaoLiao/SAGE) · [官网](https://arxiv.org/abs/2602.03143) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-03-28 · [GitHub](https://github.com/BaohaoLiao/SAGE) · [官网](https://arxiv.org/abs/2602.03143) · 个人维护
 
 **论文复现代码：LLM 自生成提示改善 GRPO 强化学习训练**
 
@@ -46,12 +46,12 @@ SAGE（Self-Hinting）方法的开源实现：在 GRPO 强化学习中，当困�
 ```mermaid
 xychart-beta
     title "BaohaoLiao/SAGE 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    line [29, 30, 29]
 ```
 
-2026-10-29 29 → 2026-12-01 30（+1）
+2026-10-30 29 → 2026-12-02 29（+0）
 
 
 ---

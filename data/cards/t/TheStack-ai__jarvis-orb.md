@@ -1,6 +1,6 @@
 # TheStack-ai/jarvis-orb
 
-⭐ 26 · Python · MIT · 推送 2026-04-28 · [GitHub](https://github.com/TheStack-ai/jarvis-orb) · [官网](https://jarvis-brain-visualizer.vercel.app) · 组织维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-04-28 · [GitHub](https://github.com/TheStack-ai/jarvis-orb) · [官网](https://jarvis-brain-visualizer.vercel.app) · 组织维护 · 中文 README
 
 **给 Claude Code/Cursor 的持久记忆 MCP 服务器与 3D 思维可视化 Orb**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheStack-ai/jarvis-orb 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-15", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-10-30", "2026-11-15", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-10-29 24 → 2026-12-01 26（+2）
+2026-10-30 24 → 2026-12-02 27（+3）
 
 
 ---

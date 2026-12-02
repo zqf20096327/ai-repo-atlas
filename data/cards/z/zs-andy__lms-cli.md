@@ -1,6 +1,6 @@
 # zs-andy/lms-cli
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/zs-andy/lms-cli) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zs-andy/lms-cli) · 个人维护 · 中文 README
 
 **面向学生与 AI agent 的多平台 LMS 终端查询与只读 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zs-andy/lms-cli 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-27 10 → 2026-12-01 10（+0）
+2026-11-27 10 → 2026-12-02 11（+1）
 
 
 ---

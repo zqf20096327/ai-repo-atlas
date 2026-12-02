@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy3-preview
 
-⭐ 478 · Python · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hy3-preview) · 组织维护 · 中文 README
+⭐ 477 · Python · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hy3-preview) · 组织维护 · 中文 README
 
 **腾讯 295B MoE 推理与 Agent 大模型权重（Hy3 preview）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hy3-preview 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 477 --> 482
-    line [481, 480, 479, 481, 479, 480, 479, 478, 478]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 476 --> 482
+    line [481, 480, 479, 481, 479, 480, 479, 478, 477]
 ```
 
-2026-10-29 481 → 2026-12-01 478（-3）
+2026-10-30 481 → 2026-12-02 477（-4）
 
 
 ---

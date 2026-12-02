@@ -1,6 +1,6 @@
 # KoichiYasuoka/esupar
 
-⭐ 56 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/KoichiYasuoka/esupar) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KoichiYasuoka/esupar) · 个人维护
 
 **基于 Transformers 的多语言分词/词性标注/依存句法分析库**
 
@@ -45,12 +45,12 @@ Python NLP 库，基于 Transformers 与 SuPar，提供分词、词性标注与�
 ```mermaid
 xychart-beta
     title "KoichiYasuoka/esupar 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-10-29 55 → 2026-12-01 56（+1）
+2026-10-30 55 → 2026-12-02 56（+1）
 
 
 ---

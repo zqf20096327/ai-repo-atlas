@@ -1,6 +1,6 @@
 # MotionXperts/MotionExpert
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/MotionXperts/MotionExpert) · [官网](https://motionxperts.github.io/) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/MotionXperts/MotionExpert) · [官网](https://motionxperts.github.io/) · 组织维护
 
 **基于运动分析生成体育教练指导语的生成式指令模型（ACL 2025）**
 
@@ -45,12 +45,12 @@ CoachMe 是 ACL 2025 论文的官方实现：基于 3D 骨骼坐标序列（22 �
 ```mermaid
 xychart-beta
     title "MotionXperts/MotionExpert 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-10-29 30 → 2026-12-01 31（+1）
+2026-10-30 30 → 2026-12-02 31（+1）
 
 
 ---

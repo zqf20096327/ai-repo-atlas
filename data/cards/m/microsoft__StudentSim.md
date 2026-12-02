@@ -1,6 +1,6 @@
 # microsoft/StudentSim
 
-⭐ 83 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/StudentSim) · 组织维护
+⭐ 84 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/StudentSim) · 组织维护
 
 **为AI辅导研究者训练单个学生模拟器以测试辅导方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/StudentSim 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 78 --> 84
-    line [79, 80, 81, 82, 83, 83]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 78 --> 85
+    line [79, 80, 81, 82, 83, 84]
 ```
 
-2026-10-28 79 → 2026-12-01 83（+4）
+2026-10-29 79 → 2026-12-02 84（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # depthsky2016/filewise
 
-⭐ 11 · Swift · MIT · 推送 2026-11-29 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
+⭐ 13 · Swift · MIT · 推送 2026-11-29 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
 
 **Mac 本机读文件内容并批量生成可读文件名的管理器**
 
@@ -46,12 +46,12 @@ Filewise 是一款 Mac 文件管理器：读取 PDF、Office 文档、文本及�
 ```mermaid
 xychart-beta
     title "depthsky2016/filewise 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
 ```
 
-2026-11-30 11 → 2026-12-01 11（+0）
+2026-11-30 11 → 2026-12-02 13（+2）
 
 
 ---

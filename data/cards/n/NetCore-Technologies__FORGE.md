@@ -1,6 +1,6 @@
 # NetCore-Technologies/FORGE
 
-⭐ 3 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
+⭐ 3 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/NetCore-Technologies/FORGE) · [官网](https://netcore-technologies.github.io/FORGE/) · 组织维护
 
 **面向小型团队的本地代码验证与 agent 工具策略 CLI 工作台**
 
@@ -11,7 +11,7 @@ FORGE 是一个本地优先的开发者工作台 CLI，面向小型团队与开�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ FORGE 是一个本地优先的开发者工作台 CLI，面向小型团队与开�
 ```mermaid
 xychart-beta
     title "NetCore-Technologies/FORGE 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-01 3（+0）
+2026-11-29 3 → 2026-12-02 3（+0）
 
 
 ---

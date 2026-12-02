@@ -1,6 +1,6 @@
 # kalavai-net/kalavai-client
 
-⭐ 224 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/kalavai-net/kalavai-client) · [官网](https://kalavai-net.github.io/kalavai-client/) · 组织维护
+⭐ 225 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/kalavai-net/kalavai-client) · [官网](https://kalavai-net.github.io/kalavai-client/) · 组织维护
 
 **整合闲置 GPU 资源跑大型 AI 工作负载的开源平台客户端**
 
@@ -46,12 +46,12 @@ kalavai-client 是 Kalavai 平台的主交互工具：将多台机器（本地�
 ```mermaid
 xychart-beta
     title "kalavai-net/kalavai-client 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-02"]
     y-axis "stars" 222 --> 226
-    line [223, 224, 223, 224, 225, 224, 224]
+    line [223, 224, 223, 224, 225, 224, 225]
 ```
 
-2026-10-29 223 → 2026-12-01 224（+1）
+2026-10-30 223 → 2026-12-02 225（+2）
 
 
 ---

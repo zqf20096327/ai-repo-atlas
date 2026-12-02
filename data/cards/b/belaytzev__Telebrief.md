@@ -1,6 +1,6 @@
 # belaytzev/Telebrief
 
-⭐ 26 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/belaytzev/Telebrief) · [官网](https://telebrief.ti1orn.com) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/belaytzev/Telebrief) · [官网](https://telebrief.ti1orn.com) · 个人维护
 
 **自部署 Telegram 频道 AI 摘要机器人：定时生成分组日报**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "belaytzev/Telebrief 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 23 --> 27
     line [25, 24, 26, 26]
 ```
 
-2026-10-29 25 → 2026-12-01 26（+1）
+2026-10-30 25 → 2026-12-02 26（+1）
 
 
 ---

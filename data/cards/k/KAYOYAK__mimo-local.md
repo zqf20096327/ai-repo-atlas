@@ -1,6 +1,6 @@
 # KAYOYAK/mimo-local
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/KAYOYAK/mimo-local) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/KAYOYAK/mimo-local) · 个人维护 · 中文 README
 
 **给个人开发者的全离线本地 AI 编程助手桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KAYOYAK/mimo-local 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-21 3 → 2026-12-01 3（+0）
+2026-11-21 3 → 2026-12-02 3（+0）
 
 
 ---

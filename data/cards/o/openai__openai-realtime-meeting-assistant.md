@@ -1,6 +1,6 @@
 # openai/openai-realtime-meeting-assistant
 
-⭐ 277 · Go · MIT · 推送 2026-05-11 · [GitHub](https://github.com/openai/openai-realtime-meeting-assistant) · 组织维护
+⭐ 278 · Go · MIT · 推送 2026-05-11 · [GitHub](https://github.com/openai/openai-realtime-meeting-assistant) · 组织维护
 
 **用语音操作共享 Kanban 看板的 OpenAI Realtime API 演示应用**
 
@@ -46,12 +46,12 @@ OpenAI 官方示例：基于 Go 与 Pion WebRTC 的多人站会应用，多名�
 ```mermaid
 xychart-beta
     title "openai/openai-realtime-meeting-assistant 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
     y-axis "stars" 274 --> 279
-    line [276, 277, 275, 278, 277, 277]
+    line [276, 277, 275, 278, 277, 278]
 ```
 
-2026-10-29 276 → 2026-12-01 277（+1）
+2026-10-30 276 → 2026-12-02 278（+2）
 
 
 ---

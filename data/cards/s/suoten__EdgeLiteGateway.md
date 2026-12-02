@@ -1,6 +1,6 @@
 # suoten/EdgeLiteGateway
 
-⭐ 64 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
+⭐ 64 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
 
 **给工业物联网开发者：开源边缘AI网关，采集+ONNX推理+视觉确认**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "suoten/EdgeLiteGateway 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 57 --> 65
     line [62, 58, 64, 64]
 ```
 
-2026-10-29 62 → 2026-12-01 64（+2）
+2026-10-30 62 → 2026-12-02 64（+2）
 
 
 ---

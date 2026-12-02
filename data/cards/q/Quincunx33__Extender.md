@@ -1,6 +1,6 @@
 # Quincunx33/Extender
 
-⭐ 4 · JavaScript · 推送 2026-10-17 · [GitHub](https://github.com/Quincunx33/Extender) · [官网](https://meawpromt.pages.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将粗略想法转写为可直接复制使用的 AI 提示词的 Web 工具**
 

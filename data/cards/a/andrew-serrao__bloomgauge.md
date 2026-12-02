@@ -1,6 +1,6 @@
 # andrew-serrao/bloomgauge
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/andrew-serrao/bloomgauge) · [官网](https://bloomgauge.io) · 个人维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/andrew-serrao/bloomgauge) · [官网](https://bloomgauge.io) · 个人维护
 
 **Mac 上 Darkbloom 供给的收益面板与模型管理器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andrew-serrao/bloomgauge 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 19 --> 26
-    line [20, 24, 25, 25]
+    x-axis ["2026-11-01", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 19 --> 27
+    line [20, 24, 25, 26]
 ```
 
-2026-11-01 20 → 2026-12-01 25（+5）
+2026-11-01 20 → 2026-12-02 26（+6）
 
 
 ---

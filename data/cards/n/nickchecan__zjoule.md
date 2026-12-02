@@ -1,6 +1,6 @@
 # nickchecan/zjoule
 
-⭐ 57 · Java · MIT · 推送 2026-10-25 · [GitHub](https://github.com/nickchecan/zjoule) · 个人维护
+⭐ 57 · Java · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nickchecan/zjoule) · 个人维护
 
 **给 ABAP 开发者的 Eclipse AI 助手插件，接入 Ollama/SAP AI Core**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nickchecan/zjoule 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-10-29 57 → 2026-12-01 57（+0）
+2026-10-30 57 → 2026-12-02 57（+0）
 
 
 ---

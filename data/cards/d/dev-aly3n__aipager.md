@@ -1,6 +1,6 @@
 # dev-aly3n/aipager
 
-⭐ 22 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护
 
 **通过 Telegram 远程操控本机 Claude Code 会话的工具**
 
@@ -45,12 +45,12 @@ aipager 把运行在用户自己电脑上的 Claude Code 终端会话接入 Tele
 ```mermaid
 xychart-beta
     title "dev-aly3n/aipager 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-30", "2026-12-02"]
     y-axis "stars" 13 --> 23
     line [14, 15, 16, 14, 19, 20, 21, 22, 22]
 ```
 
-2026-10-29 14 → 2026-12-01 22（+8）
+2026-10-30 14 → 2026-12-02 22（+8）
 
 
 ---

@@ -45,12 +45,12 @@ IEEE CIVEMSA 2019 论文的 MATLAB 源码：从单次非接触手掌图像中提
 ```mermaid
 xychart-beta
     title "AngeloUNIMI/FusionNet 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 18（+0）
 
 
 ---

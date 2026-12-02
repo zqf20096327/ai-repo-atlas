@@ -1,6 +1,6 @@
 # PolarBean/DeepSlice
 
-⭐ 136 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PolarBean/DeepSlice) · [官网](https://www.deepslice.com.au) · 组织维护
+⭐ 137 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PolarBean/DeepSlice) · [官网](https://www.deepslice.com.au) · 组织维护
 
 **深度学习自动对齐小鼠/大鼠脑切片至脑图谱的 Python 库**
 
@@ -45,12 +45,12 @@ DeepSlice 是用深度学习将组织学脑切片自动对齐到 Allen 脑图谱
 ```mermaid
 xychart-beta
     title "PolarBean/DeepSlice 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 133 --> 137
-    line [134, 135, 136, 136]
+    x-axis ["2026-10-30", "2026-11-13", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 133 --> 138
+    line [134, 135, 136, 137]
 ```
 
-2026-10-29 134 → 2026-12-01 136（+2）
+2026-10-30 134 → 2026-12-02 137（+3）
 
 
 ---

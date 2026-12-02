@@ -1,6 +1,6 @@
 # AutoShiftOps/querytuner
 
-⭐ 41 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AutoShiftOps/querytuner) · [官网](https://querytuner.com) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AutoShiftOps/querytuner) · [官网](https://querytuner.com) · 组织维护
 
 **免连库的 SQL 查询诊断工具：粘贴即分析性能问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AutoShiftOps/querytuner 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 39, 40, 41, 41]
+    line [39, 40, 39, 40, 41, 40]
 ```
 
-2026-10-29 39 → 2026-12-01 41（+2）
+2026-10-30 39 → 2026-12-02 40（+1）
 
 
 ---

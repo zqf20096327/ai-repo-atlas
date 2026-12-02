@@ -45,12 +45,12 @@ PyTorch 实现的 SwarmFormer 架构，用于英文文本分类（情感分析�
 ```mermaid
 xychart-beta
     title "takara-ai/SwarmFormer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 16（+0）
 
 
 ---

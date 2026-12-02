@@ -33,7 +33,7 @@ ElevenLabs 官方 Flutter SDK，封装与 ElevenAgents 的实时双向语音会�
 
 ## 场景标签
 
- · 领域:语音 AI / 客户端 SDK
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -46,12 +46,12 @@ ElevenLabs 官方 Flutter SDK，封装与 ElevenAgents 的实时双向语音会�
 ```mermaid
 xychart-beta
     title "elevenlabs/elevenlabs-flutter 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-02"]
     y-axis "stars" 38 --> 43
     line [39, 40, 41, 42, 42]
 ```
 
-2026-10-29 39 → 2026-12-01 42（+3）
+2026-10-30 39 → 2026-12-02 42（+3）
 
 
 ---

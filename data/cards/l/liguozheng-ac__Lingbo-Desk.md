@@ -1,6 +1,6 @@
 # liguozheng-ac/Lingbo-Desk
 
-⭐ 218 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/liguozheng-ac/Lingbo-Desk) · 个人维护 · 中文 README
+⭐ 218 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/liguozheng-ac/Lingbo-Desk) · 个人维护 · 中文 README
 
 **Windows 桌面语音 Agent：对话发起任务，后台执行并交付文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liguozheng-ac/Lingbo-Desk 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-16", "2026-11-26", "2026-12-02"]
     y-axis "stars" 216 --> 219
     line [217, 218, 218]
 ```
 
-2026-11-16 217 → 2026-12-01 218（+1）
+2026-11-16 217 → 2026-12-02 218（+1）
 
 
 ---

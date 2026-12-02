@@ -1,16 +1,16 @@
 # Agent-Field/CodeAF
 
-⭐ 848 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Agent-Field/CodeAF) · [官网](agentfield.ai/codeaf) · 组织维护
+⭐ 869 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Agent-Field/CodeAF) · [官网](agentfield.ai/codeaf) · 组织维护
 
-**面向开源模型的多智能体编码工具：单窗口管理多项目编码任务**
+**面向开源模型的编码 agent 工厂：单窗口管理多项目多任务**
 
-用 Go 编写的编码 harness，以单个二进制分发（darwin/linux/windows），面向 DeepSeek、Qwen、GLM、Kimi 等开源模型。核心机制：一个窗口管理机器上所有项目的对话与任务，对话可拆成任务树，每个任务在仓库私有副本的独立分支上运行，通过检查后自动落到用户分支；每个任务由 worker/planner/checker 三席模型组执行，按各 provider 的表现自动选型，并设有花费上限。含 senior-dev、sec、review 三个内置子 harness，支持 headless 模式用于 CI/cron。README 自称处于 early preview 阶段。
+用 Go 编写、编译为单个二进制的 coding harness，专为开源/开放权重模型设计。用户以对话方式描述问题，系统拆分为任务树，每个任务在仓库私有副本与独立分支上运行，自带调度、测试检查与合并；通过 worker/planner/checker 三个模型席位为每类调用选模型，支持按任务设花费上限。内置 senior-dev、sec、review 三个子 harness，分别处理代码修改、本地安全审计与 PR 审查。当前为 early preview，README 自述可能有粗糙之处。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单窗口管理多项目：home 列出全部项目、对话、运行状态与花费
-- 对话拆解为任务树，各任务在独立分支的仓库副本中运行
-- worker/planner/checker 三席模型组，按任务类型自动选模型
-- 内置 senior-dev/sec/review 子 harness 与定时自动化任务
+- 单二进制运行，支持 darwin/linux/windows
+- 对话拆分为任务树，任务在独立分支的仓库副本中运行
+- worker/planner/checker 多席位模型分配与花费上限
+- 内置 senior-dev、sec、review 子 harness 及自定义 subharness
 
 ## 适用场景
 
-- 同时推进多个仓库的编码任务，只处理需要人工判断的节点
-- 用开源模型跑安全审计与 PR 审查
-- 在 CI 或脚本中以 headless 方式执行编码指令
+- 用开源模型驱动编码 agent 处理多个仓库的修复任务
+- 一次对话拆出多项改动并自动测试合并到分支
+- 对本地代码做安全审计并输出 SARIF/JSON 报告
+- 在 CI、cron 或脚本中以 headless 方式运行编码任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L20: CodeAF is a coding harness built for open models, to get the most out of every
-> L31: Written in Go as one small binary, with nothing else to install or run. Apache
+> L114: - **It does the middle.** It sizes the work, splits it, runs the parts where
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Agent-Field/CodeAF 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 506 --> 879
-    line [565, 585, 597, 604, 613, 537, 651, 687, 695, 711, 724, 741, 745, 764, 783, 795, 804, 813, 819, 825, 835, 839, 841, 846, 848, 848]
+    title "Agent-Field/CodeAF 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 504 --> 902
+    line [585, 597, 604, 613, 537, 651, 687, 695, 711, 724, 741, 745, 764, 783, 795, 804, 813, 819, 825, 835, 839, 841, 846, 848, 869]
 ```
 
-2026-10-29 565 → 2026-12-01 848（+283）
+2026-10-30 585 → 2026-12-02 869（+284）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `3ac214740985` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `dbde2add33f4` · [字段定义](../../DATASET.md)*

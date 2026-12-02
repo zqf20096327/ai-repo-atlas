@@ -1,6 +1,6 @@
 # seanZhang414/openadserver
 
-⭐ 268 · Python · NOASSERTION · 推送 2025-12-21 · [GitHub](https://github.com/seanZhang414/openadserver) · [官网](https://github.com/seanZhang414/openadserver) · 个人维护
+⭐ 269 · Python · NOASSERTION · 推送 2025-12-21 · [GitHub](https://github.com/seanZhang414/openadserver) · [官网](https://github.com/seanZhang414/openadserver) · 个人维护
 
 **自托管开源广告投放平台，内置 ML CTR 预估**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seanZhang414/openadserver 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 256 --> 269
-    line [257, 258, 257, 261, 262, 263, 264, 265, 267, 268, 268]
+    title "seanZhang414/openadserver 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 256 --> 270
+    line [258, 257, 261, 262, 263, 264, 265, 267, 268, 269]
 ```
 
-2026-10-29 257 → 2026-12-01 268（+11）
+2026-10-30 258 → 2026-12-02 269（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # Havensky-stack/windows-ninfer-V100X2
 
-⭐ 14 · C++ · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/Havensky-stack/windows-ninfer-V100X2) · [官网](https://github.com/Havensky-stack/windows-ninfer-V100X2/releases) · 个人维护 · 中文 README
+⭐ 15 · C++ · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/Havensky-stack/windows-ninfer-V100X2) · [官网](https://github.com/Havensky-stack/windows-ninfer-V100X2/releases) · 个人维护 · 中文 README
 
 **让 Windows 双 Tesla V100 用户本地运行 Qwen 模型的推理发行包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Havensky-stack/windows-ninfer-V100X2 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 9 --> 15
-    line [11, 10, 12, 13, 14, 14]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 9 --> 16
+    line [11, 10, 12, 13, 14, 15]
 ```
 
-2026-10-29 11 → 2026-12-01 14（+3）
+2026-10-30 11 → 2026-12-02 15（+4）
 
 
 ---

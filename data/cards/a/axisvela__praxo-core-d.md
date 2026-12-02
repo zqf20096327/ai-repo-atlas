@@ -1,6 +1,6 @@
 # axisvela/praxo-core-d
 
-⭐ 4 · D · MIT · 推送 2026-11-26 · [GitHub](https://github.com/axisvela/praxo-core-d) · [官网](https://axisvela.github.io/praxo-core/languages/d/) · 个人维护 · 中文 README
+⭐ 4 · D · MIT · 推送 2026-12-01 · [GitHub](https://github.com/axisvela/praxo-core-d) · [官网](https://axisvela.github.io/praxo-core/languages/d/) · 个人维护 · 中文 README
 
 **为 D 语言开发者提供可嵌入的 AI agent 执行框架**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的原生 D 实现是一个 MIT 许可的可嵌入 agent 框架：提
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-d 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-12-01 4（+0）
+2026-11-29 4 → 2026-12-02 4（+0）
 
 
 ---

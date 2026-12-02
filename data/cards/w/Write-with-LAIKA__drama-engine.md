@@ -1,6 +1,6 @@
 # Write-with-LAIKA/drama-engine
 
-⭐ 42 · TypeScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/Write-with-LAIKA/drama-engine) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/Write-with-LAIKA/drama-engine) · 组织维护
 
 **浏览器端 TypeScript 多智能体叙事对话框架**
 
@@ -46,12 +46,12 @@ TypeScript 编写的叙事智能体框架，可在浏览器中执行，面向前
 ```mermaid
 xychart-beta
     title "Write-with-LAIKA/drama-engine 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-10-29 42 → 2026-12-01 42（+0）
+2026-10-30 42 → 2026-12-02 43（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # default-cybe/conclave
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/default-cybe/conclave) · [官网](https://conclave.dymnitguys.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 coding agent 中枢：自有设备上运行多模型编程代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

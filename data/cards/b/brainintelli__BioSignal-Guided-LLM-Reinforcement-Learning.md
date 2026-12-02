@@ -1,6 +1,6 @@
 # brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning
 
-⭐ 289 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) · 组织维护 · 中文 README
+⭐ 364 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) · 组织维护 · 中文 README
 
 **类器官神经信号作为 LLM 智能体策略输入的生存游戏实验研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 131 --> 303
-    line [145, 165, 198, 233, 289, 289]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 124 --> 385
+    line [145, 165, 198, 233, 289, 364]
 ```
 
-2026-11-26 145 → 2026-12-01 289（+144）
+2026-11-26 145 → 2026-12-02 364（+219）
 
 
 ---

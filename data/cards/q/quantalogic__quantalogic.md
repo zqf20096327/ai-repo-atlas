@@ -1,6 +1,6 @@
 # quantalogic/quantalogic
 
-⭐ 471 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/quantalogic/quantalogic) · 组织维护
+⭐ 470 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/quantalogic/quantalogic) · 组织维护
 
 **Python ReAct/CodeAct 编码与自动化 agent 框架，附 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "quantalogic/quantalogic 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-02"]
     y-axis "stars" 468 --> 472
-    line [470, 471, 470, 469, 470, 471, 471]
+    line [470, 471, 470, 469, 470, 471, 470]
 ```
 
-2026-10-29 470 → 2026-12-01 471（+1）
+2026-10-30 470 → 2026-12-02 470（+0）
 
 
 ---

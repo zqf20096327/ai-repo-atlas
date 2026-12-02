@@ -1,6 +1,6 @@
 # xisnn/dsh-outpost
 
-⭐ 8 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/xisnn/dsh-outpost) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xisnn/dsh-outpost) · 个人维护
 
 **DeepSeek Harness 的非官方手机与桌面客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xisnn/dsh-outpost 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "xisnn/dsh-outpost 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 5 --> 9
-    line [7, 8, 6, 8, 8]
+    line [8, 6, 8, 8]
 ```
 
-2026-10-29 7 → 2026-12-01 8（+1）
+2026-10-30 8 → 2026-12-02 8（+0）
 
 
 ---

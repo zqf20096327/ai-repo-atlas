@@ -1,10 +1,10 @@
 # naveedharri/baalda
 
-⭐ 392 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/naveedharri/baalda) · [官网](https://baalda.com) · 组织维护
+⭐ 398 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/naveedharri/baalda) · [官网](https://baalda.com) · 组织维护
 
-**团队的本地 Markdown 第二大脑，AI 可读写并实时协作**
+**团队共享的第二大脑：Markdown 文件协同编辑，AI 可读写**
 
-本地优先的桌面笔记与知识库应用：笔记为磁盘上的纯 .md 文件，通过磁盘文件与 CRDT 之间的双向操作桥实现人机编辑合并与实时协同。AI 接入有两条路径——本地 agent 直接编辑文件（文件监听器同步变更），云端/自主 agent 经内置 MCP 端点按与人相同的权限读写。技术栈为 Tauri v2 + Rust + React + Postgres + Yjs/Hocuspocus。可下载安装包，也可自建（Node/Rust/Docker），或使用官方托管后端。
+Baalda 是一款面向团队笔记与知识的桌面应用：笔记以普通 .md 文件存于本地磁盘，通过 CRDT 实现多人实时协同编辑，并支持文件夹级共享权限（view/edit）。AI 接入方式有二：本地 agent（如 Claude Code、Codex）直接编辑 vault 文件夹，云端 agent 通过 MCP 连接并继承连接者的权限。搜索、链接、标签本地运行，可离线使用；提供托管服务，服务器亦可自托管（Node + Postgres）。Apache-2.0 开源，ee/ 目录含商业特性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 纯 .md 文件为事实来源，同时支持实时协作（CRDT 操作合并而非整文件覆盖）
-- AI 可编辑：本地 CLI agent 直接改文件，云端 agent 经 MCP 端点受同套文件夹权限约束
-- 本地全文搜索（SQLite FTS5）、反向链接与标签索引
-- 自托管（Tauri+Node+Postgres），支持 Docker Compose 一键部署
+- 笔记为本地普通 .md 文件，可用任意编辑器打开或纳入 Git
+- CRDT 实时协同：人、AI、队友的编辑合并而非互相覆盖
+- 本地 agent 直接编辑文件，云端 agent 经 MCP 连接且权限随人
+- 可自托管（Node + Postgres，docker compose 部署）
 
 ## 适用场景
 
-- 团队把共享知识库放在自己的磁盘与服务器上
-- 让 Claude Code 等 agent 像队友一样读写团队笔记
-- 多人实时协同编辑同一份 Markdown 笔记
+- 团队知识库实时协同编辑并保持本地 Markdown 所有权
+- 让 AI 助手以团队成员身份读写共享笔记
+- 离线环境下本地使用笔记，联网后同步
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L18: Baalda is a local-first desktop app for notes and knowledge: your second brain. Every note is a plain `.md` file on
-> L41: - 🤖 **AI-editable, two ways.** Local-first means a local agent (Claude Code, Codex, any CLI tool) edits the `.md` f
+> L13: Baalda is a desktop app for your team's notes and knowledge. Every note is a plain `.md` file in a folder on your c
+> L17: - **Your AI as a teammate.** A local agent (Claude Code, Codex) edits the files directly. Cloud agents connect over
+> L24: The `.md` file on disk is the source of truth. A live CRDT keeps every open copy in sync, so edits from a person, a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "naveedharri/baalda 星数(近 24 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 199 --> 409
-    line [251, 255, 261, 263, 267, 216, 299, 326, 327, 332, 338, 343, 351, 357, 361, 366, 373, 376, 380, 382, 388, 390, 392, 392]
+    title "naveedharri/baalda 星数(近 23 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 198 --> 416
+    line [255, 261, 263, 267, 216, 299, 326, 327, 332, 338, 343, 351, 357, 361, 366, 373, 376, 380, 382, 388, 390, 392, 398]
 ```
 
-2026-10-29 251 → 2026-12-01 392（+141）
+2026-10-30 255 → 2026-12-02 398（+143）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1e983c0e6022` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ef07ad9a74e0` · [字段定义](../../DATASET.md)*

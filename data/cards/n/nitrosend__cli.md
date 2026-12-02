@@ -1,6 +1,6 @@
 # nitrosend/cli
 
-⭐ 116 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nitrosend/cli) · [官网](https://www.npmjs.com/package/@nitrosend/cli) · 组织维护
+⭐ 117 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nitrosend/cli) · [官网](https://www.npmjs.com/package/@nitrosend/cli) · 组织维护
 
 **Nitrosend 邮件/短信营销平台的终端 CLI，可调用其 MCP 工具**
 
@@ -46,12 +46,12 @@ Nitrosend 营销服务的命令行客户端：起草与发送 campaign、单发�
 ```mermaid
 xychart-beta
     title "nitrosend/cli 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-10", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-10", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 114 --> 119
-    line [118, 117, 116, 115, 116, 116]
+    line [118, 117, 116, 115, 116, 117]
 ```
 
-2026-10-29 118 → 2026-12-01 116（-2）
+2026-10-30 118 → 2026-12-02 117（-1）
 
 
 ---

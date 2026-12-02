@@ -1,6 +1,6 @@
 # atalantahq/atalanta
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/atalantahq/atalanta) · [官网](https://atalanta.sh) · 组织维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/atalantahq/atalanta) · [官网](https://atalanta.sh) · 组织维护
 
 **YAML 编写移动/Web/API 测试的 Rust 单二进制测试运行器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atalantahq/atalanta 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-02"]
+    y-axis "stars" 4 --> 15
+    line [5, 14]
 ```
 
-2026-11-26 5 → 2026-12-01 5（+0）
+2026-11-26 5 → 2026-12-02 14（+9）
 
 
 ---

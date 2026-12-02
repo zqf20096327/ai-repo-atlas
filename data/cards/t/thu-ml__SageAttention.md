@@ -1,16 +1,16 @@
 # thu-ml/SageAttention
 
-⭐ 4,029 · Cuda · Apache-2.0 · 推送 2026-01-17 · [GitHub](https://github.com/thu-ml/SageAttention) · [官网](https://arxiv.org/abs/2410.02367) · 组织维护 · 中文 README
+⭐ 4,028 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/thu-ml/SageAttention) · [官网](https://arxiv.org/abs/2410.02367) · 组织维护
 
-**量化注意力算子库：为 GPU 推理提供 2-5x 提速的即插即用 attention 内核**
+**为 LLM 与图像/视频模型提供量化 Attention 推理加速内核**
 
-清华 thu-ml 团队开源的量化 attention 内核官方实现，覆盖 SageAttention/2/2++/3 三代。通过对 QK^T 做 INT8 量化与平滑、对 PV 做 FP8/FP16 量化并采用两级累加策略，在 Ampere/Ada/Hopper/Blackwell GPU 上以即插即用方式替换 scaled_dot_product_attention，加速语言、图像与视频模型推理，README 给出 CogVideoX 替换示例与内核基准脚本。安装支持 pip 与源码编译，需满足 python/torch/triton/CUDA 版本要求；README 注明并非所有模型可直接替换，建议修改目标模型 Attention 类。
+SageAttention 系列的官方实现仓库，提供 SageAttention、SageAttention2、SageAttention2++ 与 SageAttention3 的内核代码：对 QK^T 做 INT8 量化平滑、对 PV 做 FP8/FP16 量化，支持 Triton 与 CUDA 后端、可变序列长度、group-query attention 与 torch.compile/distributed 推理。通过替换 scaled_dot_product_attention 即可接入现有模型，附带 CogVideoX 等 example 与 benchmark 脚本。针对 Ampere、Ada、Hopper、Blackwell GPU 提供优化内核，不同架构对应不同 CUDA 版本要求。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- INT8 QK^T 量化+平滑、FP8/FP16 PV 量化与两级累加
-- 面向 Ampere/Ada/Hopper（及 RTX5090/Blackwell）优化的多后端内核
-- 可一行替换 F.scaled_dot_product_attention，提供 sageattn 自动选核 API
-- 支持 torch.compile（非 cudagraphs 模式）、分布式推理与变长序列
+- 提供 sageattn 自动按 GPU 选择最优内核的即插即用 API
+- 支持 INT8/FP8 量化、变长序列与 group-query attention
+- 提供 CogVideoX 等端到端示例与内核 benchmark 脚本
+- 覆盖 Ampere、Ada、Hopper、Blackwell 四代 GPU 架构
 
 ## 适用场景
 
-- 视频/图像生成模型推理加速（如 CogVideoX）
-- LLM 推理中替换默认 attention 内核提速
-- 对比 FlashAttention2/3 做内核基准测试
+- 替换 DiT 模型中的 attention 以加速图像/视频生成推理
+- 为 LLM 推理降低 attention 计算耗时
+- 对不同内核做速度与精度基准测试
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`视频生成` `模型量化` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: This repository provides the official implementation of SageAttention, SageAttention2, and SageAttention2++, which a
-> L22: + Optmized kernels for **Ampere, Ada and Hopper GPUs.**
-> L120: We can replace `scaled_dot_product_attention` easily.
+> L64: + `python>=3.9` , `torch>=2.3.0` , `triton>=3.0.0`
+> L100: from sageattention import sageattn
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "thu-ml/SageAttention 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    title "thu-ml/SageAttention 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 3969 --> 4034
-    line [3981, 3983, 3984, 3985, 3974, 4001, 4004, 4006, 4007, 4009, 4011, 4012, 4013, 4015, 4014, 4016, 4017, 4019, 4020, 4023, 4025, 4026, 4027, 4029, 4029]
+    line [3983, 3984, 3985, 3974, 4001, 4004, 4006, 4007, 4009, 4011, 4012, 4013, 4015, 4014, 4016, 4017, 4019, 4020, 4023, 4025, 4026, 4027, 4029, 4028]
 ```
 
-2026-10-29 3,981 → 2026-12-01 4,029（+48）
+2026-10-30 3,983 → 2026-12-02 4,028（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `828452b6fc71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `d605a8ecad3f` · [字段定义](../../DATASET.md)*

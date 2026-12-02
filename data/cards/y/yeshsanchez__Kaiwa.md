@@ -1,6 +1,6 @@
 # yeshsanchez/Kaiwa
 
-⭐ 18 · JavaScript · AGPL-3.0 · 推送 2026-08-14 · [GitHub](https://github.com/yeshsanchez/Kaiwa) · [官网](https://yeshsanchez.github.io/Kaiwa/) · 个人维护
+⭐ 19 · JavaScript · AGPL-3.0 · 推送 2026-08-14 · [GitHub](https://github.com/yeshsanchez/Kaiwa) · [官网](https://yeshsanchez.github.io/Kaiwa/) · 个人维护
 
 **本地运行的日语会话 AI 导师：聊天、语音、角色扮演与复习**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yeshsanchez/Kaiwa 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 11 --> 19
-    line [12, 13, 12, 14, 15, 16, 17, 18, 18]
+    title "yeshsanchez/Kaiwa 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 11 --> 20
+    line [13, 12, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-10-29 12 → 2026-12-01 18（+6）
+2026-10-30 13 → 2026-12-02 19（+6）
 
 
 ---

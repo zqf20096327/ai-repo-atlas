@@ -1,6 +1,6 @@
 # cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources
 
-⭐ 66 · 推送 2026-03-10 · [GitHub](https://github.com/cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources) · [官网](https://cybergeekgyan.github.io/Zero-to-AI-Engineer-Roadmap-and-Resources/) · 个人维护
+⭐ 67 · 推送 2026-03-10 · [GitHub](https://github.com/cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources) · [官网](https://cybergeekgyan.github.io/Zero-to-AI-Engineer-Roadmap-and-Resources/) · 个人维护
 
 **AI 工程师成长路线图与资源清单，覆盖基础到面试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cybergeekgyan/Zero-to-AI-Engineer-Roadmap-and-Resources 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-10-29 66 → 2026-12-01 66（+0）
+2026-10-30 66 → 2026-12-02 67（+1）
 
 
 ---

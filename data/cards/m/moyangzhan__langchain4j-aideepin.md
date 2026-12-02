@@ -1,10 +1,10 @@
 # moyangzhan/langchain4j-aideepin
 
-⭐ 1,406 · Java · MIT · 推送 2026-11-25 · [GitHub](https://github.com/moyangzhan/langchain4j-aideepin) · [官网](http://www.aideepin.com) · 个人维护 · 中文 README
+⭐ 1,407 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/moyangzhan/langchain4j-aideepin) · [官网](http://www.aideepin.com) · 组织维护 · 中文 README
 
-**企业构建智能业务助手的 AI 应用平台（聊天/RAG/工作流）**
+**面向企业快速搭建智能助手的 AI 应用平台**
 
-基于 Spring Boot + langchain4j + langgraph4j 的后端与 Vue 3 前端组成的 AI 应用平台，面向需要快速搭建智能业务助手的团队。功能覆盖多角色聊天、文生图与图像编辑、向量检索与知识图谱双路的 RAG 知识库、可视化工作流编辑器、MCP 服务市场、语音输入输出（ASR/TTS）及长短记忆抽取。通过 OpenAPI 以 RESTful 形式开放角色、知识库与工作流，支持流式与阻塞两种响应模式；部署与升级文档另行提供。
+基于 Spring Boot + langchain4j + langgraph4j 的后端与 Vue 3 前端组成的 AI 应用平台，提供多角色流式聊天、绘画（文生图与图像编辑）、支持向量检索与知识图谱的 RAG 知识库、可视化工作流编排、MCP 服务市场、长短记忆提取、语音输入输出及 Open API 集成。支持 OpenAI、Qwen、SiliconFlow、Ollama、DeepSeek 等模型平台，存储支持本地与阿里云 OSS。仓库含后端、管理后台与用户端三部分，文档站点由 GitHub Actions 自动构建发布。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 知识库同时支持向量检索与知识图谱检索
-- 可视化 AI 工作流编辑器，含条件分支、并行执行与人工反馈节点
-- MCP 服务市场接入外部工具与数据源
-- 对话长短记忆自动抽取，Open API 支持流式/阻塞模式
+- 知识库同时支持向量搜索与知识图谱检索
+- 可视化工作流编辑器，含条件分支、并行执行与 LLM 调用等内置节点
+- ASR/TTS 提供四种文本/语音组合模式与可选 AI 音色
+- 自动从对话中提取关键信息形成长期记忆
 
 ## 适用场景
 
-- 为企业客服或业务助手搭建聊天与知识库问答
-- 用可视化编辑器编排包含 LLM 调用与人工反馈的工作流
-- 通过 MCP 市场给助手扩展外部工具
-- 接入语音输入输出构建语音交互助手
+- 为企业搭建业务智能助手和客服机器人
+- 构建带知识库检索与图谱检索的企业问答系统
+- 用可视化工作流编排 LLM 调用与人工反馈环节
+- 需要语音交互与长期记忆的对话应用
 
 ## 场景标签
 
-`RAG` `文档问答` `工作流自动化` `图像生成` · 领域:效率与自动化
+`聊天机器人` `RAG` `工作流自动化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **LangChain4j-AIDeepIn — AI application platform.**
 > L7: Integrates AI chat, knowledge base (RAG), workflow orchestration, long/short-term memory, MCP tools, and more — for 
 > L36: |Knowledge Base (RAG)|Supports both vector search and knowledge graph retrieval|
+> L46: |Model Platform|Chat|Image Generation|Image Recognition|Text-to-Speech|Speech Recognition|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "moyangzhan/langchain4j-aideepin 星数(近 13 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 1383 --> 1408
-    line [1385, 1387, 1388, 1385, 1392, 1399, 1401, 1403, 1404, 1403, 1405, 1406, 1406]
+    title "moyangzhan/langchain4j-aideepin 星数(近 12 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 1383 --> 1409
+    line [1387, 1388, 1385, 1392, 1399, 1401, 1403, 1404, 1403, 1405, 1406, 1407]
 ```
 
-2026-10-29 1,385 → 2026-12-01 1,406（+21）
+2026-10-30 1,387 → 2026-12-02 1,407（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `3b3522bc17d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `9b6deafa0c62` · [字段定义](../../DATASET.md)*

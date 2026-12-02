@@ -1,6 +1,6 @@
 # MoyuFamily/ai-relay
 
-⭐ 131 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/MoyuFamily/ai-relay) · [官网](https://airelay.izmw.me) · 组织维护 · 中文 README
+⭐ 131 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/MoyuFamily/ai-relay) · [官网](https://airelay.izmw.me) · 组织维护 · 中文 README
 
 **个人 AI API 网关：聚合多模型提供商到一个端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MoyuFamily/ai-relay 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-21", "2026-12-02"]
     y-axis "stars" 128 --> 134
     line [129, 130, 132, 133, 132, 131, 131]
 ```
 
-2026-10-29 129 → 2026-12-01 131（+2）
+2026-10-30 129 → 2026-12-02 131（+2）
 
 
 ---

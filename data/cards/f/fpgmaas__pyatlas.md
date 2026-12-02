@@ -1,6 +1,6 @@
 # fpgmaas/pyatlas
 
-⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/fpgmaas/pyatlas) · [官网](https://fpgmaas.github.io/pyatlas/) · 个人维护
+⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/fpgmaas/pyatlas) · [官网](https://fpgmaas.github.io/pyatlas/) · 个人维护
 
 **PyPI 前 1 万 Python 包的交互式向量嵌入地图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fpgmaas/pyatlas 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 93 --> 96
-    line [94, 95, 94, 95, 95]
+    line [94, 95, 94, 95, 94]
 ```
 
-2026-10-29 94 → 2026-12-01 95（+1）
+2026-10-30 94 → 2026-12-02 94（+0）
 
 
 ---

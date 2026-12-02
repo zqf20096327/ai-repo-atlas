@@ -1,6 +1,6 @@
 # ratschlab/DeepSpot
 
-⭐ 108 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ratschlab/DeepSpot) · [官网](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v3) · 组织维护
+⭐ 109 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ratschlab/DeepSpot) · [官网](https://www.medrxiv.org/content/10.1101/2025.02.09.25321567v3) · 组织维护
 
 **从 H&E 病理图像预测空间转录组学的研究模型库**
 
@@ -44,13 +44,13 @@ DeepSpot 是一个深度学习模型，从 H&E 病理图像预测空间基因表
 
 ```mermaid
 xychart-beta
-    title "ratschlab/DeepSpot 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 102 --> 109
-    line [104, 105, 103, 105, 106, 107, 108, 108]
+    title "ratschlab/DeepSpot 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 102 --> 110
+    line [105, 103, 105, 106, 107, 108, 109]
 ```
 
-2026-10-29 104 → 2026-12-01 108（+4）
+2026-10-30 105 → 2026-12-02 109（+4）
 
 
 ---

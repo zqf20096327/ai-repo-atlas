@@ -1,6 +1,6 @@
 # dhsakilkhan503-a11y/claude-haiku-5-5-high-volume-billing
 
-⭐ 113 · 推送 2026-11-09 · [GitHub](https://github.com/dhsakilkhan503-a11y/claude-haiku-5-5-high-volume-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 114 · 推送 2026-11-09 · [GitHub](https://github.com/dhsakilkhan503-a11y/claude-haiku-5-5-high-volume-billing) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 Claude Haiku 5.5 高频扣费用户的 CoreGold 虚拟卡推广指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dhsakilkhan503-a11y/claude-haiku-5-5-high-volume-billing 星数(近 14 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 3 --> 123
-    line [13, 27, 32, 38, 37, 36, 40, 44, 53, 68, 89, 111, 113, 113]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 3 --> 124
+    line [13, 27, 32, 38, 37, 36, 40, 44, 53, 68, 89, 111, 113, 114]
 ```
 
-2026-11-10 13 → 2026-12-01 113（+100）
+2026-11-10 13 → 2026-12-02 114（+101）
 
 
 ---

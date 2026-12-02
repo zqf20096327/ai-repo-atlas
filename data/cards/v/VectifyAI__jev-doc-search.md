@@ -1,6 +1,6 @@
 # VectifyAI/jev-doc-search
 
-⭐ 170 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/VectifyAI/jev-doc-search) · [官网](pageindex.ai) · 组织维护
+⭐ 171 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/VectifyAI/jev-doc-search) · [官网](pageindex.ai) · 组织维护
 
 **面向开发者的长文档检索方案：用 Jev Choice 树搜索定位 PDF 页面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VectifyAI/jev-doc-search 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 155 --> 171
-    line [159, 160, 156, 164, 165, 166, 167, 168, 170, 170]
+    title "VectifyAI/jev-doc-search 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 155 --> 172
+    line [160, 156, 164, 165, 166, 167, 168, 170, 171]
 ```
 
-2026-10-29 159 → 2026-12-01 170（+11）
+2026-10-30 160 → 2026-12-02 171（+11）
 
 
 ---

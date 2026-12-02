@@ -1,6 +1,6 @@
 # RightNow-AI/auto
 
-⭐ 132 · Rust · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/RightNow-AI/auto) · [官网](https://runinfra.ai/) · 组织维护
+⭐ 132 · Rust · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/RightNow-AI/auto) · [官网](https://www.rightnowai.co) · 组织维护
 
 **把记录的 LLM agent 行为编译为经验证的 wasm 二进制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RightNow-AI/auto 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
     y-axis "stars" 128 --> 133
     line [129, 130, 129, 131, 132, 132]
 ```
 
-2026-10-29 129 → 2026-12-01 132（+3）
+2026-10-30 129 → 2026-12-02 132（+3）
 
 
 ---

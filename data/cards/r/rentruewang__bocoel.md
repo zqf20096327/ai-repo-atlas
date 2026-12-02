@@ -1,6 +1,6 @@
 # rentruewang/bocoel
 
-⭐ 288 · Python · BSD-3-Clause · 推送 2026-09-08 · [GitHub](https://github.com/rentruewang/bocoel) · [官网](https://bocoel.rentruewang.com/) · 个人维护
+⭐ 288 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/rentruewang/bocoel) · [官网](https://bocoel.rentruewang.com/) · 个人维护
 
 **用贝叶斯优化精选子集，低成本评测大语言模型**
 
@@ -46,12 +46,12 @@ Python 库，通过编码语料为嵌入向量，再用贝叶斯优化（高斯�
 ```mermaid
 xychart-beta
     title "rentruewang/bocoel 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 287 --> 289
     line [288, 288]
 ```
 
-2026-10-29 288 → 2026-12-01 288（+0）
+2026-10-30 288 → 2026-12-02 288（+0）
 
 
 ---

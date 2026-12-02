@@ -1,6 +1,6 @@
 # EliotAndres/iphone-use-app
 
-⭐ 47 · C · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/EliotAndres/iphone-use-app) · 个人维护
+⭐ 48 · C · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/EliotAndres/iphone-use-app) · 个人维护
 
 **在 iPhone 本机运行的 LLM 手机操控 Agent 应用**
 
@@ -45,12 +45,12 @@ iOS 应用，让视觉语言模型操控其所在的 iPhone：通过开发者镜
 ```mermaid
 xychart-beta
     title "EliotAndres/iphone-use-app 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 38 --> 48
-    line [39, 41, 43, 44, 46, 45, 47, 47]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 38 --> 49
+    line [39, 41, 43, 44, 46, 45, 47, 48]
 ```
 
-2026-11-10 39 → 2026-12-01 47（+8）
+2026-11-10 39 → 2026-12-02 48（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # secfoo-com/secfoo
 
-⭐ 1,079 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/secfoo-com/secfoo) · [官网](https://secfoo.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把已有编码 Agent 变成安全审查 CLI，输出 SARIF**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

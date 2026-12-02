@@ -1,6 +1,6 @@
 # ChiHoc/ai-system-design-guide-zh
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ChiHoc/ai-system-design-guide-zh) · [官网](https://chihoc.github.io/ai-system-design-guide-zh/) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ChiHoc/ai-system-design-guide-zh) · [官网](https://chihoc.github.io/ai-system-design-guide-zh/) · 个人维护 · 中文 README
 
 **AI 系统设计指南的简体中文镜像阅读站，面向面试与生产参考**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChiHoc/ai-system-design-guide-zh 星数(近 4 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 14]
 ```
 
-2026-11-12 10 → 2026-12-01 12（+2）
+2026-11-12 10 → 2026-12-02 14（+4）
 
 
 ---

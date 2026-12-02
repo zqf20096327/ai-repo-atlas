@@ -1,16 +1,16 @@
 # code-yeongyu/oh-my-openagent
 
-⭐ 71,188 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/code-yeongyu/oh-my-openagent) · [官网](https://omo.dev) · 个人维护
+⭐ 71,232 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/code-yeongyu/oh-my-openagent) · [官网](https://omo.dev) · 个人维护 · 中文 README
 
-**面向开发者的终端 AI agent 编排工具，多人协作图式执行任务**
+**单命令编码 Agent 工具：用关键词调度多智能体完成开发任务**
 
-OmO 提供单一 `omo` 命令，用于在终端中把任务（研究、文档、前后端代码）交给 agent 完成。输入 `mass ulw` 关键词可将任务分解为多个 agent 组成的图并行执行，各部分可运行在不同模型上并互相校验。内置基于 git 仓库 markdown 文件的记忆系统（Kibitzer）、技能按需加载、多模型混合路由，支持从 OpenCode/LazyCodex 迁移配置。提供 curl 安装脚本与 npm/bun 包两种安装方式。
+OmO 提供单一 `omo` 命令的终端 Agent，用于代码编写、研究与文档生成等开发任务。核心机制包括：`ultrawork`/`mass ulw` 关键词触发任务分解为多智能体图并行执行，每个子任务可使用不同模型；以 git 仓库中的 markdown 文件存放记忆系统；`/login` 支持 Claude、ChatGPT、Kimi、GLM 订阅登录，各模型内置定制系统提示词；技能按需加载；提供 `/resume`、`omo doctor` 迁移自 OpenCode 的配置。限制：官方未与所提模型项目关联。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -27,39 +27,38 @@ OmO 提供单一 `omo` 命令，用于在终端中把任务（研究、文档、
 
 ## 能力要点
 
-- `mass ulw` 关键词把任务分解为多 agent 图并行执行
-- 基于 git markdown 文件的记忆系统与轻量辅助模型
-- `/login` 支持 Claude、ChatGPT、Kimi、GLM 订阅登录
-- 提供 OpenCode/LazyCodex 配置迁移（omo setup/doctor）
+- `mass ulw` 关键词将任务分解为多智能体图并行执行，各部分选用适配模型
+- 记忆系统以 git 仓库 markdown 文件存储，由低成本模型辅助主 Agent 避免重复错误
+- `/login` 支持 Claude、ChatGPT、Kimi、GLM 订阅，模型自带调优系统提示词
+- 提供 `omo setup` 从 OpenCode 迁移 provider 密钥、MCP 服务器与技能
 
 ## 适用场景
 
-- 在终端用自然语言完成跨多文件的开发与研究任务
-- 把大任务拆成多 agent 图并行跑不同模型
-- 跨模型会话保留记忆，避免重复说明上下文
+- 在终端用自然语言描述任务让 Agent 规划并编写代码
+- 把复杂任务拆成多个子智能体并行执行并逐步校验
+- 从 OpenCode/LazyCodex 迁移已有 provider 配置与技能
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L30: OmO is one `omo` command that turns your tokens into finished work: research across ten thousand sources, a deck pe
 > L55: **Hundreds of agents, one keyword.** Type `mass ulw` and the whole job becomes a graph of agents: deep research ove
-> L59: **Mix models without thinking about it.** Use the frontier models you love together with the cheap ones. Just sign 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "code-yeongyu/oh-my-openagent 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 70218 --> 71276
-    line [70435, 70474, 70503, 70540, 70576, 70306, 70783, 70826, 70845, 70881, 70892, 70911, 70922, 70951, 70979, 70995, 71005, 71029, 71047, 71061, 71085, 71114, 71139, 71160, 71169, 71188, 71188]
+    title "code-yeongyu/oh-my-openagent 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 70214 --> 71324
+    line [70474, 70503, 70540, 70576, 70306, 70783, 70826, 70845, 70881, 70892, 70911, 70922, 70951, 70979, 70995, 71005, 71029, 71047, 71061, 71085, 71114, 71139, 71160, 71169, 71188, 71232]
 ```
 
-2026-10-29 70,435 → 2026-12-01 71,188（+753）
+2026-10-30 70,474 → 2026-12-02 71,232（+758）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `7a6c035681b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `cd71df9fac93` · [字段定义](../../DATASET.md)*

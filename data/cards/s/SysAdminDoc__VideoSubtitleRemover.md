@@ -1,6 +1,6 @@
 # SysAdminDoc/VideoSubtitleRemover
 
-⭐ 118 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/SysAdminDoc/VideoSubtitleRemover) · [官网](https://github.com/SysAdminDoc/VideoSubtitleRemover/releases/latest) · 个人维护
+⭐ 119 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SysAdminDoc/VideoSubtitleRemover) · [官网](https://github.com/SysAdminDoc/VideoSubtitleRemover/releases/latest) · 个人维护
 
 **本地去除视频硬字幕与文字的 Windows 桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SysAdminDoc/VideoSubtitleRemover 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 100 --> 119
-    line [103, 104, 101, 109, 110, 111, 112, 114, 113, 114, 115, 116, 118, 118]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 100 --> 120
+    line [103, 104, 101, 109, 110, 111, 112, 114, 113, 114, 115, 116, 118, 119]
 ```
 
-2026-10-29 103 → 2026-12-01 118（+15）
+2026-10-30 103 → 2026-12-02 119（+16）
 
 
 ---

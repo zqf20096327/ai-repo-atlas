@@ -1,6 +1,6 @@
 # Pangolin-spg/pangolinfo-amazon-scraper-cli
 
-⭐ 10 · Python · 推送 2026-05-12 · [GitHub](https://github.com/Pangolin-spg/pangolinfo-amazon-scraper-cli) · [官网](https://www.pangolinfo.com/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **调用 Pangolinfo API 采集 Amazon 数据的 CLI，输出供 Agent 使用的 JSON/Markdown**
 

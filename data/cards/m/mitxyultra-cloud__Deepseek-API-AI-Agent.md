@@ -1,6 +1,6 @@
 # mitxyultra-cloud/Deepseek-API-AI-Agent
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/mitxyultra-cloud/Deepseek-API-AI-Agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 DeepSeek 网页账号转为 OpenAI 兼容 API 的网关代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

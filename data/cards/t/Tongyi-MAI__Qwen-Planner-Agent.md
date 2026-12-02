@@ -1,6 +1,6 @@
 # Tongyi-MAI/Qwen-Planner-Agent
 
-⭐ 116 · HTML · 推送 2026-09-26 · [GitHub](https://github.com/Tongyi-MAI/Qwen-Planner-Agent) · [官网](https://tongyi-mai.github.io/Qwen-Planner-Agent/) · 组织维护 · 中文 README
+⭐ 117 · HTML · 推送 2026-09-26 · [GitHub](https://github.com/Tongyi-MAI/Qwen-Planner-Agent) · [官网](https://tongyi-mai.github.io/Qwen-Planner-Agent/) · 组织维护 · 中文 README
 
 **移动端规划智能体框架的博客与技术报告展示仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tongyi-MAI/Qwen-Planner-Agent 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 111 --> 117
-    line [112, 113, 115, 116, 116]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 111 --> 118
+    line [112, 113, 115, 116, 117]
 ```
 
-2026-10-29 112 → 2026-12-01 116（+4）
+2026-10-30 112 → 2026-12-02 117（+5）
 
 
 ---

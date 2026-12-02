@@ -1,6 +1,6 @@
 # uf0rs/wopps-agent
 
-⭐ 3 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/uf0rs/wopps-agent) · [官网](https://github.com/uf0rs/wopps-agent/releases/latest) · 组织维护
+⭐ 3 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/uf0rs/wopps-agent) · [官网](https://github.com/uf0rs/wopps-agent/releases/latest) · 组织维护
 
 **面向终端用户的本地终端 AI 助手，含对话式视频剪辑功能**
 
@@ -46,12 +46,12 @@ UF0RS STUDIO 开发的本地 AI 助手，运行于终端与桌面，通过交互
 ```mermaid
 xychart-beta
     title "uf0rs/wopps-agent 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-01"]
+    x-axis ["2026-11-02", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-02 3 → 2026-12-01 3（+0）
+2026-11-02 3 → 2026-12-02 3（+0）
 
 
 ---

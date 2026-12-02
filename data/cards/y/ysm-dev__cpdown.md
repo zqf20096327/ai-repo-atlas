@@ -1,6 +1,6 @@
 # ysm-dev/cpdown
 
-⭐ 583 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ysm-dev/cpdown) · [官网](https://chromewebstore.google.com/detail/cpdown/knnaflplggjdedobhbidojmmnocfbopf) · 个人维护
+⭐ 583 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ysm-dev/cpdown) · [官网](https://chromewebstore.google.com/detail/cpdown/knnaflplggjdedobhbidojmmnocfbopf) · 个人维护
 
 **浏览器扩展：一键复制网页内容/YouTube 字幕为干净 Markdown**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ysm-dev/cpdown 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-02"]
     y-axis "stars" 581 --> 585
     line [582, 583, 584, 583, 582, 583, 583]
 ```
 
-2026-10-29 582 → 2026-12-01 583（+1）
+2026-10-30 582 → 2026-12-02 583（+1）
 
 
 ---

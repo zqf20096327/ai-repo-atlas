@@ -1,6 +1,6 @@
 # mrsaraei/MorphoStain
 
-⭐ 6 · Python · 推送 2026-11-18 · [GitHub](https://github.com/mrsaraei/MorphoStain) · [官网](https://doi.org/10.64898/2026.11.15.26368147) · 个人维护
+⭐ 6 · Python · 推送 2026-12-01 · [GitHub](https://github.com/mrsaraei/MorphoStain) · [官网](https://doi.org/10.64898/2026.11.15.26368147) · 个人维护
 
 **阿尔茨海默病理切片双染解混的深度学习框架与桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrsaraei/MorphoStain 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-01"]
+    x-axis ["2026-11-14", "2026-12-02"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-14 6 → 2026-12-01 6（+0）
+2026-11-14 6 → 2026-12-02 6（+0）
 
 
 ---

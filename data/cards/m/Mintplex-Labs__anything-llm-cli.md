@@ -1,6 +1,6 @@
 # Mintplex-Labs/anything-llm-cli
 
-⭐ 35 · TypeScript · 推送 2026-03-05 · [GitHub](https://github.com/Mintplex-Labs/anything-llm-cli) · [官网](https://anythingllm.com) · 组织维护
+⭐ 36 · TypeScript · 推送 2026-03-05 · [GitHub](https://github.com/Mintplex-Labs/anything-llm-cli) · [官网](https://anythingllm.com) · 组织维护
 
 **终端与 AnythingLLM 实例对话的命令行客户端**
 
@@ -45,12 +45,12 @@ Mintplex-Labs 维护的 CLI 工具，通过 AnythingLLM Developer API 从终端�
 ```mermaid
 xychart-beta
     title "Mintplex-Labs/anything-llm-cli 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-26", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 32 --> 37
+    line [33, 34, 35, 36]
 ```
 
-2026-10-29 33 → 2026-12-01 35（+2）
+2026-10-30 33 → 2026-12-02 36（+3）
 
 
 ---

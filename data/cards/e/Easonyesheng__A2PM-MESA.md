@@ -1,6 +1,6 @@
 # Easonyesheng/A2PM-MESA
 
-⭐ 172 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Easonyesheng/A2PM-MESA) · 个人维护 · 中文 README
+⭐ 172 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Easonyesheng/A2PM-MESA) · 个人维护 · 中文 README
 
 **给研究者的高分辨率图像点匹配增强框架**
 
@@ -46,12 +46,12 @@ A2PM 家族（SGAM/MESA/DMESA）的官方 Hydra 实现：先用 SAM 生成的区
 ```mermaid
 xychart-beta
     title "Easonyesheng/A2PM-MESA 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 171 --> 173
     line [172, 172]
 ```
 
-2026-10-29 172 → 2026-12-01 172（+0）
+2026-10-30 172 → 2026-12-02 172（+0）
 
 
 ---

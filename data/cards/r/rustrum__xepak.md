@@ -1,6 +1,6 @@
 # rustrum/xepak
 
-⭐ 11 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/rustrum/xepak) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rustrum/xepak) · 个人维护
 
 **基于 DSL 的 SQLite 数据库 REST/RPC/MCP 服务生成器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rustrum/xepak 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-13", "2026-11-30", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-13 10 → 2026-12-01 11（+1）
+2026-11-13 10 → 2026-12-02 11（+1）
 
 
 ---

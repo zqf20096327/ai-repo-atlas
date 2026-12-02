@@ -1,6 +1,6 @@
 # PangenomeAI/academic-skills-food-nutrition
 
-⭐ 48 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PangenomeAI/academic-skills-food-nutrition) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PangenomeAI/academic-skills-food-nutrition) · 组织维护
 
 **食品营养与农业科研 AI 技能库，覆盖文献综述到论文全流程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PangenomeAI/academic-skills-food-nutrition 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 36 --> 49
-    line [38, 39, 37, 41, 42, 43, 45, 48, 48]
+    title "PangenomeAI/academic-skills-food-nutrition 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 36 --> 50
+    line [39, 37, 41, 42, 43, 45, 48, 49]
 ```
 
-2026-10-29 38 → 2026-12-01 48（+10）
+2026-10-30 39 → 2026-12-02 49（+10）
 
 
 ---

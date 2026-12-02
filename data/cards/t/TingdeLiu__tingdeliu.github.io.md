@@ -1,6 +1,6 @@
 # TingdeLiu/tingdeliu.github.io
 
-⭐ 156 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/TingdeLiu/tingdeliu.github.io) · [官网](https://tingdeliu.github.io/) · 个人维护 · 中文 README
+⭐ 158 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/TingdeLiu/tingdeliu.github.io) · [官网](https://tingdeliu.github.io/) · 个人维护 · 中文 README
 
 **具身智能与机器人导航领域的个人研究笔记博客**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TingdeLiu/tingdeliu.github.io 星数(近 13 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 129 --> 158
-    line [132, 136, 138, 140, 131, 149, 151, 152, 153, 154, 155, 156, 156]
+    title "TingdeLiu/tingdeliu.github.io 星数(近 12 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 129 --> 160
+    line [136, 138, 140, 131, 149, 151, 152, 153, 154, 155, 156, 158]
 ```
 
-2026-10-29 132 → 2026-12-01 156（+24）
+2026-10-30 136 → 2026-12-02 158（+22）
 
 
 ---

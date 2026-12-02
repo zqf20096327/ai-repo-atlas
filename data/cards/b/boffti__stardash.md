@@ -1,6 +1,6 @@
 # boffti/stardash
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/boffti/stardash) · [官网](https://stardash.dev) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/boffti/stardash) · [官网](https://stardash.dev) · 个人维护
 
 **把 GitHub stars 变成 AI 辅助的发现、整理与贡献工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boffti/stardash 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-02"]
     y-axis "stars" 10 --> 39
     line [12, 33, 34, 36, 37, 37]
 ```
 
-2026-10-29 12 → 2026-12-01 37（+25）
+2026-10-30 12 → 2026-12-02 37（+25）
 
 
 ---

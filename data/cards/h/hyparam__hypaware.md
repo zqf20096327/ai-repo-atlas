@@ -1,6 +1,6 @@
 # hyparam/hypaware
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hyparam/hypaware) · [官网](https://hypaware.ai) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hyparam/hypaware) · [官网](https://hypaware.ai) · 组织维护
 
 **AI 客户端会话录制与分析工具：把各 agent 历史变成可查询数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hyparam/hypaware 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
     y-axis "stars" 11 --> 18
     line [13, 16, 12, 16, 17, 17]
 ```
 
-2026-10-29 13 → 2026-12-01 17（+4）
+2026-10-30 13 → 2026-12-02 17（+4）
 
 
 ---

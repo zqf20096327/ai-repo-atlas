@@ -1,6 +1,6 @@
 # peace-orefejo/attest
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/peace-orefejo/attest) · [官网](https://pypi.org/project/agent-attest/) · 个人维护
 
 **基于工具真实输出的 AI agent 评测库，逐条核验答案声明**
 
@@ -46,12 +46,12 @@ Python 评测库（pip 包 agent-attest），面向开发 AI agent 的开发者�
 ```mermaid
 xychart-beta
     title "peace-orefejo/attest 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 16 --> 21
     line [17, 19, 17, 20, 20]
 ```
 
-2026-10-29 17 → 2026-12-01 20（+3）
+2026-10-30 17 → 2026-12-02 20（+3）
 
 
 ---

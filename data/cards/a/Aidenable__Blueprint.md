@@ -1,6 +1,6 @@
 # Aidenable/Blueprint
 
-⭐ 31 · Swift · MIT · 推送 2026-09-02 · [GitHub](https://github.com/Aidenable/Blueprint) · 个人维护
+⭐ 30 · Swift · MIT · 推送 2026-09-02 · [GitHub](https://github.com/Aidenable/Blueprint) · 个人维护
 
 **macOS 数据库 ER 图绘制工具：无限画布草图转为 SQL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aidenable/Blueprint 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-13", "2026-11-14", "2026-12-02"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    line [29, 30, 31, 30]
 ```
 
-2026-10-29 29 → 2026-12-01 31（+2）
+2026-10-30 29 → 2026-12-02 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # StudentTraineeCenter/edu-agent
 
-⭐ 24 · TypeScript · MIT · 推送 2025-12-30 · [GitHub](https://github.com/StudentTraineeCenter/edu-agent) · [官网](https://app-eduagent-dev-swc-web-yq6q81.azurewebsites.net/) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2025-12-30 · [GitHub](https://github.com/StudentTraineeCenter/edu-agent) · [官网](https://app-eduagent-dev-swc-web-yq6q81.azurewebsites.net/) · 组织维护
 
 **面向学生与教育者的 AI 个性化学习平台（RAG+Agent）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "StudentTraineeCenter/edu-agent 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 22 --> 25
-    line [24, 23, 24, 24]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 22 --> 26
+    line [24, 23, 24, 25]
 ```
 
-2026-10-29 24 → 2026-12-01 24（+0）
+2026-10-30 24 → 2026-12-02 25（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awlx/llm-router 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-12-01"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    title "awlx/llm-router 星数(近 2 点)"
+    x-axis ["2026-10-28", "2026-12-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-10-27 7 → 2026-12-01 8（+1）
+2026-10-28 8 → 2026-12-02 8（+0）
 
 
 ---

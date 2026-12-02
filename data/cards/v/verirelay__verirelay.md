@@ -1,6 +1,6 @@
 # verirelay/verirelay
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/verirelay/verirelay) · [官网](https://verirelay.com) · 组织维护 · 中文 README
+⭐ 16 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/verirelay/verirelay) · [官网](https://verirelay.com) · 组织维护 · 中文 README
 
 **给 API 转发链路生成可验证回执的透明中继代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "verirelay/verirelay 星数(近 8 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 3 --> 16
-    line [4, 12, 13, 14, 13, 14, 15, 15]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 3 --> 17
+    line [4, 12, 13, 14, 13, 14, 15, 16]
 ```
 
-2026-11-18 4 → 2026-12-01 15（+11）
+2026-11-18 4 → 2026-12-02 16（+12）
 
 
 ---

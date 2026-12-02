@@ -1,6 +1,6 @@
 # Nikhil-creat/vigilai-engine-mesh
 
-⭐ 3 · Python · 推送 2026-10-16 · [GitHub](https://github.com/Nikhil-creat/vigilai-engine-mesh) · [官网](https://nikhil-creat.github.io/vigilai-engine-mesh/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业的分布式 vLLM 推理与 RAG 网关基础设施**
 

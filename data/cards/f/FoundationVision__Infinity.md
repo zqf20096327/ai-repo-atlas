@@ -1,6 +1,6 @@
 # FoundationVision/Infinity
 
-⭐ 1,595 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/FoundationVision/Infinity) · 组织维护
+⭐ 1,596 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/FoundationVision/Infinity) · 组织维护
 
 **逐位自回归文生图模型，生成高分辨率图像**
 
@@ -45,12 +45,12 @@ CVPR 2025 Oral 论文的官方实现：Infinity 以逐位 token 预测框架做�
 ```mermaid
 xychart-beta
     title "FoundationVision/Infinity 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 1591 --> 1596
-    line [1593, 1592, 1593, 1594, 1595, 1595]
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 1591 --> 1597
+    line [1593, 1592, 1593, 1594, 1595, 1596]
 ```
 
-2026-10-29 1,593 → 2026-12-01 1,595（+2）
+2026-10-30 1,593 → 2026-12-02 1,596（+3）
 
 
 ---

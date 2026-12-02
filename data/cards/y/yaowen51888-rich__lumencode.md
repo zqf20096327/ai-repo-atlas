@@ -1,6 +1,6 @@
 # yaowen51888-rich/lumencode
 
-⭐ 39 · JavaScript · 推送 2026-08-24 · [GitHub](https://github.com/yaowen51888-rich/lumencode) · 个人维护 · 中文 README
+⭐ 38 · JavaScript · 推送 2026-08-24 · [GitHub](https://github.com/yaowen51888-rich/lumencode) · 个人维护 · 中文 README
 
 **统计 15 款 AI 编码工具用量与行级 AI 代码归因的分析工具**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "yaowen51888-rich/lumencode 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 38 --> 42
-    line [41, 40, 39, 39]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 37 --> 42
+    line [41, 40, 39, 38]
 ```
 
-2026-10-29 41 → 2026-12-01 39（-2）
+2026-10-30 41 → 2026-12-02 38（-3）
 
 
 ---

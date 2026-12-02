@@ -1,6 +1,6 @@
 # CC19990113/dsh-plugin-codegraph
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/CC19990113/dsh-plugin-codegraph) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/CC19990113/dsh-plugin-codegraph) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness agent 提供符号级代码结构查询工具的插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness (dsh) 的插件，向 agent 暴露 codegraph 与 codegraph_inde
 ```mermaid
 xychart-beta
     title "CC19990113/dsh-plugin-codegraph 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 12 --> 22
-    line [13, 14, 15, 16, 17, 18, 21, 21]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 12 --> 23
+    line [13, 14, 15, 16, 17, 18, 21, 22]
 ```
 
-2026-10-29 13 → 2026-12-01 21（+8）
+2026-10-30 13 → 2026-12-02 22（+9）
 
 
 ---

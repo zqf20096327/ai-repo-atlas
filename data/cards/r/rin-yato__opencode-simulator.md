@@ -1,6 +1,6 @@
 # rin-yato/opencode-simulator
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/rin-yato/opencode-simulator) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/rin-yato/opencode-simulator) · 个人维护
 
 **在 OpenCode Desktop 内嵌入 iOS 模拟器并供 agent 驱动的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rin-yato/opencode-simulator 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 35 --> 43
-    line [36, 40, 41, 42, 42]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 35 --> 44
+    line [36, 40, 41, 42, 43]
 ```
 
-2026-11-11 36 → 2026-12-01 42（+6）
+2026-11-11 36 → 2026-12-02 43（+7）
 
 
 ---

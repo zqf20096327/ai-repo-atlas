@@ -1,6 +1,6 @@
 # liulangjietou/kb-rag
 
-⭐ 27 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/liulangjietou/kb-rag) · 个人维护 · 中文 README
+⭐ 27 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/liulangjietou/kb-rag) · 个人维护 · 中文 README
 
 **自托管企业知识库/RAG 系统：文档接入、混合检索与有据问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liulangjietou/kb-rag 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-16", "2026-11-23", "2026-11-27", "2026-12-02"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-16 25 → 2026-12-01 27（+2）
+2026-11-16 25 → 2026-12-02 27（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kobanium/TamaGo
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/kobanium/TamaGo) · 个人维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/kobanium/TamaGo) · 个人维护 · 中文 README
 
 **Python 围棋引擎：MCTS+神经网络走子，支持监督与强化学习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kobanium/TamaGo 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-10-29 71 → 2026-12-01 71（+0）
+2026-10-30 71 → 2026-12-02 71（+0）
 
 
 ---

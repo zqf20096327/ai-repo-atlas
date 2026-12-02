@@ -45,12 +45,12 @@ Leabra（Local, Error-driven and Associative, Biologically Realistic Algorithm�
 ```mermaid
 xychart-beta
     title "emer/leabra 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 99 --> 103
     line [100, 102, 102]
 ```
 
-2026-10-29 100 → 2026-12-01 102（+2）
+2026-10-30 100 → 2026-12-02 102（+2）
 
 
 ---

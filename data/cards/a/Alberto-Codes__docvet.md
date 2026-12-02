@@ -1,6 +1,6 @@
 # Alberto-Codes/docvet
 
-⭐ 10 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/Alberto-Codes/docvet) · [官网](https://alberto-codes.github.io/docvet/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Alberto-Codes/docvet) · [官网](https://alberto-codes.github.io/docvet/) · 个人维护
 
 **Python 项目 docstring 质量检查 CLI，服务 AI 编码流程**
 
@@ -46,12 +46,12 @@ docvet 将 docstring 存在性度量、基于 AST 的完整性检查、基于 gi
 ```mermaid
 xychart-beta
     title "Alberto-Codes/docvet 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dogxii/iFace
 
-⭐ 157 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dogxii/iFace) · [官网](https://face.dogxi.me) · 个人维护 · 中文 README
+⭐ 157 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dogxii/iFace) · [官网](https://face.dogxi.me) · 个人维护 · 中文 README
 
 **工程师面试刷题工具，内置题库与自定义 AI 教练辅助**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dogxii/iFace 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
     y-axis "stars" 151 --> 158
     line [153, 152, 153, 154, 156, 157, 157]
 ```
 
-2026-10-29 153 → 2026-12-01 157（+4）
+2026-10-30 153 → 2026-12-02 157（+4）
 
 
 ---

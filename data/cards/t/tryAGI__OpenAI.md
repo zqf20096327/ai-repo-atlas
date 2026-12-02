@@ -1,6 +1,6 @@
 # tryAGI/OpenAI
 
-⭐ 37 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/tryAGI/OpenAI) · [官网](https://tryagi.github.io/OpenAI/) · 组织维护
+⭐ 37 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tryAGI/OpenAI) · [官网](https://tryagi.github.io/OpenAI/) · 组织维护
 
 **基于官方 OpenAPI 规范生成的 OpenAI C#/.NET SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tryAGI/OpenAI 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AhsanAyaz/react-in-90ish
 
-⭐ 142 · HTML · 推送 2025-12-05 · [GitHub](https://github.com/AhsanAyaz/react-in-90ish) · [官网](https://ahsanayaz.github.io/react-in-90ish/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **90 分钟 React 速成教程，含视频与全栈实战项目**
 

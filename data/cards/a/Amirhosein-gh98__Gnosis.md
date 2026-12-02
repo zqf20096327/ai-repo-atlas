@@ -1,6 +1,6 @@
 # Amirhosein-gh98/Gnosis
 
-⭐ 47 · Python · 推送 2026-07-15 · [GitHub](https://github.com/Amirhosein-gh98/Gnosis) · 个人维护
+⭐ 46 · Python · 推送 2026-07-15 · [GitHub](https://github.com/Amirhosein-gh98/Gnosis) · 个人维护
 
 **科研工作：给冻结 LLM 附加自意识头，预测回答的正确概率**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Amirhosein-gh98/Gnosis 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 45 --> 48
-    line [47, 46, 47, 47]
+    line [47, 46, 47, 46]
 ```
 
-2026-10-29 47 → 2026-12-01 47（+0）
+2026-10-30 47 → 2026-12-02 46（-1）
 
 
 ---

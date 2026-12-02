@@ -1,6 +1,6 @@
 # createdbyadham/LiteDB
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/createdbyadham/LiteDB) · [官网](https://litedb-landing.vercel.app/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/createdbyadham/LiteDB) · [官网](https://litedb-landing.vercel.app/) · 个人维护
 
 **带 AI 写入护栏的 SQLite/PostgreSQL 桌面 SQL 客户端**
 
@@ -47,12 +47,12 @@ Tauri + Rust + React 构建的桌面数据库客户端，支持 SQLite 原生读
 ```mermaid
 xychart-beta
     title "createdbyadham/LiteDB 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-19", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-19 10 → 2026-12-01 11（+1）
+2026-11-19 10 → 2026-12-02 12（+2）
 
 
 ---

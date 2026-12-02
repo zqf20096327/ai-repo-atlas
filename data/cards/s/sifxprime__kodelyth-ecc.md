@@ -1,6 +1,6 @@
 # sifxprime/kodelyth-ecc
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/sifxprime/kodelyth-ecc) · [官网](https://ecc.kodelyth.com) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sifxprime/kodelyth-ecc) · [官网](https://ecc.kodelyth.com) · 个人维护
 
 **面向编码 AI 工具的本地 agent/技能工具包：70 个专家 agent 加意图路由**
 
@@ -46,12 +46,12 @@ Kodelyth ECC 是分发给多种 AI 编码工具的本地工具包：70 个专家
 ```mermaid
 xychart-beta
     title "sifxprime/kodelyth-ecc 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-28", "2026-12-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lulakien/inkling2-mini-3090-recipe
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/lulakien/inkling2-mini-3090-recipe) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/lulakien/inkling2-mini-3090-recipe) · 个人维护
 
 **在 1-2 张 RTX 3090 上运行 Inkling-2-Mini 的 vLLM 配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lulakien/inkling2-mini-3090-recipe 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 3 --> 8
-    line [4, 6, 5, 7, 7]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 3 --> 12
+    line [4, 6, 5, 7, 11]
 ```
 
-2026-11-26 4 → 2026-12-01 7（+3）
+2026-11-26 4 → 2026-12-02 11（+7）
 
 
 ---

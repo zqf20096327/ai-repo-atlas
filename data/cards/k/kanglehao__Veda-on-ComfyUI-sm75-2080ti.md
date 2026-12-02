@@ -1,6 +1,6 @@
 # kanglehao/Veda-on-ComfyUI-sm75-2080ti
 
-⭐ 5 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kanglehao/Veda-on-ComfyUI-sm75-2080ti) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 RTX 2080 Ti 等 sm_75 显卡在 ComfyUI 中运行 Veda 稀疏注意力加速**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点 fork，在上游 Veda（仅支持 SM80+ 的 Triton 路�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

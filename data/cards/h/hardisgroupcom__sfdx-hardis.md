@@ -1,6 +1,6 @@
 # hardisgroupcom/sfdx-hardis
 
-⭐ 441 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
+⭐ 442 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
 
 **面向 Salesforce 管理员/开发者的 DevOps 工具箱 CLI 与 VS Code 扩展**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hardisgroupcom/sfdx-hardis 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 414 --> 443
-    line [421, 425, 427, 416, 431, 435, 436, 437, 438, 440, 439, 440, 441, 441]
+    title "hardisgroupcom/sfdx-hardis 星数(近 13 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 414 --> 444
+    line [425, 427, 416, 431, 435, 436, 437, 438, 440, 439, 440, 441, 442]
 ```
 
-2026-10-29 421 → 2026-12-01 441（+20）
+2026-10-30 425 → 2026-12-02 442（+17）
 
 
 ---

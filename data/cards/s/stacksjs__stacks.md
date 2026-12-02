@@ -1,10 +1,10 @@
 # stacksjs/stacks
 
-⭐ 638 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 组织维护
+⭐ 638 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/stacksjs/stacks) · [官网](https://stacksjs.com) · 组织维护
 
-**给全栈开发者的快速应用/库/云开发框架**
+**全栈开发框架：一体化构建 Web/桌面应用、API 与云基础设施**
 
-Stacks 是一个约定优于配置的全栈 TypeScript 开发框架，覆盖前端组件与路由、后端 serverless/传统 API、ORM 与数据库、云基础设施管理及 CI/CD 发布，通过统一的 Buddy CLI 驱动 dev/build/test/migrate 等日常流程。运行前提是通过 Pantry 工具链自动配置 Bun、Git、SQLite 等，目前要求 macOS、Linux 或 WSL 环境，Windows 原生支持在路线图中。框架内含 AI 相关引擎（agentic 工作流集成、用应用数据微调基础模型、LLM 友好创作），并提供供 Claude Code、Codex、Cursor 使用的 agent skills。
+Stacks 是一个快速开发框架，目标是帮助开发者创建并维护前端、后端与云基础设施，减少样板代码。它以约定优先于配置为原则，通过单一 CLI（buddy）覆盖开发服务器、构建、测试、数据库迁移、脚手架等日常工作流。引擎划分包括前端（组件/UI Kit/桌面应用转换）、后端（API、ORM、队列、缓存、通知、支付等）与云（serverless、CDN、DNS、部署管理、CI/CD）。依赖 Pantry 工具链供应 Bun、Git、SQLite；当前仅支持 macOS、Linux 或 WSL，Windows 原生支持在路线图中。项目处于 1.0 前的活跃开发期，声明可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Stacks 是一个约定优于配置的全栈 TypeScript 开发框架，覆盖前�
 
 ## 能力要点
 
-- 单一 Buddy CLI 覆盖开发、构建、测试、迁移、部署流程
-- 前端/后端/云基础设施/CI-CD 多引擎一体框架
-- 支持 Web 与桌面应用（含系统托盘应用）
-- 提供供 Claude Code、Codex、Cursor 使用的 agent skills 与 LLM 友好创作模式
+- 单一 buddy CLI 覆盖 dev/build/test/migrate/scaffold 等工作流
+- Web 应用可转换为桌面应用（含系统托盘应用）
+- 云开发引擎覆盖 serverless、CDN、DNS、防火墙与零停机部署
+- 通过 Pantry 清单自动供应 Bun、Git、SQLite 等工具链
 
 ## 适用场景
 
-- 用一套框架快速搭建 Web 与桌面全栈应用
-- 以约定优于配置方式创建和维护云基础设施
-- 构建框架无关的组件与函数库并自动发布
+- 用一套框架同时开发前端、API 与云基础设施
+- 把 Web 应用打包为桌面应用
+- 以 push-to-deploy 方式管理生产部署与发布
 
 ## 场景标签
 
- · 领域:开发框架/全栈开发工具
+ · 领域:软件开发框架/全栈开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ Stacks 是一个约定优于配置的全栈 TypeScript 开发框架，覆盖前�
 ```mermaid
 xychart-beta
     title "stacksjs/stacks 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-21", "2026-11-29", "2026-12-02"]
     y-axis "stars" 635 --> 639
     line [636, 638, 637, 638, 637, 638, 638]
 ```
 
-2026-10-29 636 → 2026-12-01 638（+2）
+2026-10-30 636 → 2026-12-02 638（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `7250d188763e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `293f8e31cd91` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aiflowy/aiflowy
 
-⭐ 801 · Vue · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/aiflowy/aiflowy) · [官网](https://aiflowy.tech) · 组织维护 · 中文 README
+⭐ 799 · Vue · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/aiflowy/aiflowy) · [官网](https://aiflowy.tech) · 组织维护 · 中文 README
 
 **Java 企业级 AI 应用开发平台：Bot/RAG/工作流一体化**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiflowy/aiflowy 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-01"]
+    title "aiflowy/aiflowy 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-02"]
     y-axis "stars" 789 --> 802
-    line [791, 792, 790, 795, 796, 797, 798, 801, 801]
+    line [792, 790, 795, 796, 797, 798, 801, 799]
 ```
 
-2026-10-29 791 → 2026-12-01 801（+10）
+2026-10-30 792 → 2026-12-02 799（+7）
 
 
 ---

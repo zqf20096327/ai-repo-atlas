@@ -1,6 +1,6 @@
 # Brescou/langgraph-agent-stack
 
-⭐ 20 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Brescou/langgraph-agent-stack) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Brescou/langgraph-agent-stack) · 个人维护
 
 **面向 ML 工程师的多 agent LangGraph 生产级自托管模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Brescou/langgraph-agent-stack 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-29 20 → 2026-12-01 20（+0）
+2026-10-30 20 → 2026-12-02 20（+0）
 
 
 ---

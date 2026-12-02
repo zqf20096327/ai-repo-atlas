@@ -1,6 +1,6 @@
 # Positronic-Robotics/positronic
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Positronic-Robotics/positronic) · [官网](https://positronic.ro/) · 组织维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Positronic-Robotics/positronic) · [官网](https://positronic.ro/) · 组织维护
 
 **机器人 ML 开发全生命周期工具栈：采集数据、训练评估、部署推理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Positronic-Robotics/positronic 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 86 --> 92
-    line [87, 90, 91, 91]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 86 --> 93
+    line [87, 90, 91, 92]
 ```
 
-2026-10-29 87 → 2026-12-01 91（+4）
+2026-10-30 87 → 2026-12-02 92（+5）
 
 
 ---

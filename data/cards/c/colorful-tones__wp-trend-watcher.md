@@ -1,6 +1,6 @@
 # colorful-tones/wp-trend-watcher
 
-⭐ 14 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/colorful-tones/wp-trend-watcher) · [官网](https://colorful-tones.github.io/wp-trend-watcher/) · 组织维护
+⭐ 14 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/colorful-tones/wp-trend-watcher) · [官网](https://colorful-tones.github.io/wp-trend-watcher/) · 组织维护
 
 **为 WordPress 开发者生成 AI 辅助、人工审阅的周报工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "colorful-tones/wp-trend-watcher 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-15", "2026-12-02"]
     y-axis "stars" 13 --> 16
     line [15, 14, 14]
 ```
 
-2026-10-29 15 → 2026-12-01 14（-1）
+2026-10-30 15 → 2026-12-02 14（-1）
 
 
 ---

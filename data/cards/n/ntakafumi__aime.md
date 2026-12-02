@@ -1,6 +1,6 @@
 # ntakafumi/aime
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/ntakafumi/aime) · 个人维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/ntakafumi/aime) · 个人维护
 
 **模型不可知的 XAI 库：学习逆算子解释黑箱模型**
 
@@ -45,12 +45,12 @@ Python 库，通过学习近似逆算子 A† 将模型输出映射回输入特�
 ```mermaid
 xychart-beta
     title "ntakafumi/aime 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 23 --> 27
+    line [24, 26]
 ```
 
-2026-10-29 24 → 2026-12-01 24（+0）
+2026-10-30 24 → 2026-12-02 26（+2）
 
 
 ---

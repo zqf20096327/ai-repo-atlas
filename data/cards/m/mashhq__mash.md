@@ -1,6 +1,6 @@
 # mashhq/mash
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mashhq/mash) · [官网](https://getmash.io/) · 组织维护
 
 **给编码 agent 用户聚合检索多工具聊天历史的本地搜索工具**
 
@@ -11,7 +11,7 @@ Mash 读取本机上 Claude Code、Codex、Copilot、Cursor、OpenCode、Antigra
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Mash 读取本机上 Claude Code、Codex、Copilot、Cursor、OpenCode、Antigra
 ```mermaid
 xychart-beta
     title "mashhq/mash 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-11-28"]
+    x-axis ["2026-11-26", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-11-28 3（+0）
+2026-11-26 3 → 2026-12-02 3（+0）
 
 
 ---

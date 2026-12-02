@@ -1,6 +1,6 @@
 # wildcard/caro
 
-⭐ 41 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/wildcard/caro) · [官网](https://caro.sh/) · 组织维护
+⭐ 41 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/wildcard/caro) · [官网](https://caro.sh/) · 组织维护
 
 **把自然语言转成安全 POSIX 命令的本地 LLM CLI**
 
@@ -45,12 +45,12 @@ Rust 编写的 CLI，将自然语言描述转换为 POSIX shell 命令，单二�
 ```mermaid
 xychart-beta
     title "wildcard/caro 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-18", "2026-12-02"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-10-29 40 → 2026-12-01 41（+1）
+2026-10-30 40 → 2026-12-02 41（+1）
 
 
 ---

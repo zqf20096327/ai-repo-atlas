@@ -1,6 +1,6 @@
 # rasidi3112/helios
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/rasidi3112/helios) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/rasidi3112/helios) · 个人维护
 
 **基于 MCP 的可审计知识合成平台：引用可核验的答案**
 
@@ -46,12 +46,12 @@ Helios Collective 是一个构建在 Model Context Protocol 上的知识合成�
 ```mermaid
 xychart-beta
     title "rasidi3112/helios 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-30 6 → 2026-12-01 6（+0）
+2026-11-30 6 → 2026-12-02 6（+0）
 
 
 ---

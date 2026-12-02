@@ -46,12 +46,12 @@ OpenAssembler 是一个开源编译器，将自定义 GPU kernel（PTX、@kernel
 ```mermaid
 xychart-beta
     title "lucialuka/OpenAssembler 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-14", "2026-11-27", "2026-12-02"]
     y-axis "stars" 220 --> 234
     line [221, 233, 233]
 ```
 
-2026-11-14 221 → 2026-12-01 233（+12）
+2026-11-14 221 → 2026-12-02 233（+12）
 
 
 ---

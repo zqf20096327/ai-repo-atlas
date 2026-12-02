@@ -1,6 +1,6 @@
 # lektohq/lekto
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/lektohq/lekto) · [官网](https://lekto.dev) · 个人维护
 
 **自托管文档管理系统：OCR 归档文档并提供可解释检索与 AI 客户端接入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lektohq/lekto 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-11-21"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-13", "2026-12-02"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
 ```
 
-2026-11-13 5 → 2026-11-21 5（+0）
+2026-11-13 5 → 2026-12-02 10（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # vostride/id-agent
 
-⭐ 84 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/vostride/id-agent) · [官网](https://vostride.com/) · 组织维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/vostride/id-agent) · [官网](https://vostride.com/) · 组织维护 · 中文 README
 
 **为 AI agent 生成省 token、可读的词组 ID（UUID 替代）**
 
@@ -46,12 +46,12 @@ id-agent 提供 JavaScript/TypeScript 与 Python 两套实现，生成基于 409
 ```mermaid
 xychart-beta
     title "vostride/id-agent 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 80 --> 85
-    line [81, 83, 84, 84]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 80 --> 86
+    line [81, 83, 84, 85]
 ```
 
-2026-10-29 81 → 2026-12-01 84（+3）
+2026-10-30 81 → 2026-12-02 85（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # UltraInstinct0x/vlc-auto-dub
 
-⭐ 11 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/UltraInstinct0x/vlc-auto-dub) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/UltraInstinct0x/vlc-auto-dub) · 个人维护
 
 **VLC 扩展：本地为视频生成翻译配音音轨与字幕**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "UltraInstinct0x/vlc-auto-dub 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 12（+2）
 
 
 ---

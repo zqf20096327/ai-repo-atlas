@@ -1,6 +1,6 @@
 # jmagly/carbonyl-agent
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/carbonyl-agent) · [官网](https://github.com/jmagly/carbonyl-agent) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/carbonyl-agent) · [官网](https://github.com/jmagly/carbonyl-agent) · 个人维护
 
 **Carbonyl 终端浏览器 Python 自动化 SDK，面向 LLM 代理网页交互**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jmagly/carbonyl-agent 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    line [16, 17, 16]
 ```
 
-2026-10-29 16 → 2026-12-01 17（+1）
+2026-10-30 16 → 2026-12-02 16（+0）
 
 
 ---

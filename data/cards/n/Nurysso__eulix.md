@@ -1,6 +1,6 @@
 # Nurysso/eulix
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Nurysso/eulix) · [官网](https://nurysso.github.io/eulix-site/) · 个人维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Nurysso/eulix) · [官网](https://nurysso.github.io/eulix-site/) · 个人维护
 
 **本地优先的大型代码库索引与检索工具：符号、调用图、可选 LLM 问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nurysso/eulix 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 21, 22, 23, 23]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 21, 22, 23, 25]
 ```
 
-2026-10-29 21 → 2026-12-01 23（+2）
+2026-10-30 21 → 2026-12-02 25（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # klarkxy/open-console-gateway
 
-⭐ 99 · Rust · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/klarkxy/open-console-gateway) · [官网](https://klarkxy.github.io/open-console-gateway/) · 个人维护 · 中文 README
+⭐ 100 · Rust · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/klarkxy/open-console-gateway) · [官网](https://klarkxy.github.io/open-console-gateway/) · 个人维护 · 中文 README
 
 **本地自托管 AI 订阅与 API 网关：统一接入多家服务商**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "klarkxy/open-console-gateway 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-12-01"]
+    title "klarkxy/open-console-gateway 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-12-02"]
     y-axis "stars" 98 --> 101
-    line [100, 99, 100, 99, 100, 99, 99]
+    line [99, 100, 99, 100, 99, 100]
 ```
 
-2026-10-29 100 → 2026-12-01 99（-1）
+2026-10-30 99 → 2026-12-02 100（+1）
 
 
 ---

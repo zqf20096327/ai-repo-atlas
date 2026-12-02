@@ -1,6 +1,6 @@
 # inseq-team/inseq
 
-⭐ 478 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/inseq-team/inseq) · [官网](https://inseq.org) · 组织维护
+⭐ 478 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/inseq-team/inseq) · [官网](https://inseq.org) · 组织维护
 
 **面向研究者的序列生成模型事后可解释性分析工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inseq-team/inseq 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-15", "2026-11-21", "2026-11-22", "2026-12-02"]
     y-axis "stars" 476 --> 479
     line [477, 478, 477, 478, 478]
 ```
 
-2026-10-29 477 → 2026-12-01 478（+1）
+2026-10-30 477 → 2026-12-02 478（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dotstell/dotstell
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/dotstell/dotstell) · [官网](https://dotstell.app) · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/dotstell/dotstell) · [官网](https://dotstell.app) · 组织维护
 
 **自托管个人知识图谱：笔记/人脉/任务互联并接入 AI**
 
@@ -47,12 +47,12 @@ Dotstell 是一个开源个人知识图谱应用，将笔记、联系人、任�
 ```mermaid
 xychart-beta
     title "dotstell/dotstell 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-01 10（+0）
+2026-11-27 10 → 2026-12-02 10（+0）
 
 
 ---

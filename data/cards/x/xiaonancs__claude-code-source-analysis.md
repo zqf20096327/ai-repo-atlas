@@ -1,6 +1,6 @@
 # xiaonancs/claude-code-source-analysis
 
-⭐ 98 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/claude-code-source-analysis) · 个人维护 · 中文 README
+⭐ 99 · JavaScript · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/xiaonancs/claude-code-source-analysis) · 个人维护 · 中文 README
 
 **Claude Code v2.1.88 源码逆向解析的研究文集（30 篇）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaonancs/claude-code-source-analysis 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 93 --> 99
-    line [94, 95, 94, 97, 98, 98]
+    title "xiaonancs/claude-code-source-analysis 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 93 --> 100
+    line [95, 94, 97, 98, 99]
 ```
 
-2026-10-29 94 → 2026-12-01 98（+4）
+2026-10-30 95 → 2026-12-02 99（+4）
 
 
 ---

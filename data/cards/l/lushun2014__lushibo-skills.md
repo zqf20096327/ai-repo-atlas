@@ -1,6 +1,6 @@
 # lushun2014/lushibo-skills
 
-⭐ 5 · Python · 推送 2026-10-15 · [GitHub](https://github.com/lushun2014/lushibo-skills) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **CLI Agent 的 51 个技能包：覆盖安全与工程多领域**
 

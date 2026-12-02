@@ -1,6 +1,6 @@
 # kbhujbal/Trident-synthetic_aperture_radar_maritime_vessel_detection_yolov8
 
-⭐ 37 · Python · MIT · 推送 2025-12-04 · [GitHub](https://github.com/kbhujbal/Trident-synthetic_aperture_radar_maritime_vessel_detection_yolov8) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测 SAR 卫星影像中船舶的系统：Lee 滤波+YOLOv8-OBB**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

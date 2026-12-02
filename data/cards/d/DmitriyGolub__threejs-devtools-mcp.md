@@ -1,6 +1,6 @@
 # DmitriyGolub/threejs-devtools-mcp
 
-⭐ 139 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/DmitriyGolub/threejs-devtools-mcp) · [官网](https://www.npmjs.com/package/threejs-devtools-mcp) · 个人维护
+⭐ 140 · TypeScript · MIT · 推送 2026-10-14 · [GitHub](https://github.com/DmitriyGolub/threejs-devtools-mcp) · [官网](https://www.npmjs.com/package/threejs-devtools-mcp) · 个人维护
 
 **Three.js 场景的 MCP 工具服务器：让 AI agent 实时检查与修改 3D 场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DmitriyGolub/threejs-devtools-mcp 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 125 --> 140
-    line [128, 126, 129, 130, 131, 132, 134, 135, 136, 139, 139]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 125 --> 141
+    line [128, 126, 129, 130, 131, 132, 134, 135, 136, 139, 140]
 ```
 
-2026-10-29 128 → 2026-12-01 139（+11）
+2026-10-30 128 → 2026-12-02 140（+12）
 
 
 ---

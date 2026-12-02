@@ -1,6 +1,6 @@
 # hec-ovi/text-to-3D-skill
 
-⭐ 49 · C++ · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/hec-ovi/text-to-3D-skill) · 个人维护
+⭐ 50 · C++ · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/hec-ovi/text-to-3D-skill) · 个人维护
 
 **AMD 核显上本地文生带贴图 GLB 并自动绑骨的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hec-ovi/text-to-3D-skill 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 43 --> 50
-    line [44, 45, 46, 47, 48, 49, 49]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 43 --> 51
+    line [44, 45, 46, 47, 48, 49, 50]
 ```
 
-2026-10-29 44 → 2026-12-01 49（+5）
+2026-10-30 44 → 2026-12-02 50（+6）
 
 
 ---

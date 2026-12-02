@@ -1,6 +1,6 @@
 # HXSLtim/Moshu
 
-⭐ 13 · Python · 推送 2026-10-12 · [GitHub](https://github.com/HXSLtim/Moshu) · [官网](https://github.com/HXSLtim/Nai) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-10-12 · [GitHub](https://github.com/HXSLtim/Moshu) · [官网](https://github.com/HXSLtim/Nai) · 个人维护 · 中文 README
 
 **作者主导的本地 AI 长篇小说创作系统，多Agent协作续写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HXSLtim/Moshu 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 13（+1）
+2026-10-30 12 → 2026-12-02 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ishandutta2007/Video-Generation-Landscape
 
-⭐ 40 · MIT · 推送 2026-09-07 · [GitHub](https://github.com/ishandutta2007/Video-Generation-Landscape) · 个人维护
+⭐ 43 · MIT · 推送 2026-09-07 · [GitHub](https://github.com/ishandutta2007/Video-Generation-Landscape) · 个人维护
 
 **AI 视频生成模型/论文/数据集的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ishandutta2007/Video-Generation-Landscape 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 35 --> 41
-    line [37, 36, 38, 40, 40]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 35 --> 44
+    line [37, 36, 38, 40, 43]
 ```
 
-2026-10-29 37 → 2026-12-01 40（+3）
+2026-10-30 37 → 2026-12-02 43（+6）
 
 
 ---

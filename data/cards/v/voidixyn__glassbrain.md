@@ -1,6 +1,6 @@
 # voidixyn/glassbrain
 
-⭐ 8 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/voidixyn/glassbrain) · [官网](https://voidixyn.github.io/glassbrain/) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/voidixyn/glassbrain) · [官网](https://voidixyn.github.io/glassbrain/) · 个人维护
 
 **查看与比对 agent 知识图谱的可视化与 diff 工具**
 
@@ -46,12 +46,12 @@ glassbrain 读取 agent 生成的知识图谱（两个数组的 JSON 格式）�
 ```mermaid
 xychart-beta
     title "voidixyn/glassbrain 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-11-14", "2026-11-19", "2026-12-02"]
     y-axis "stars" 4 --> 9
     line [5, 6, 7, 8, 8]
 ```
 
-2026-11-10 5 → 2026-12-01 8（+3）
+2026-11-10 5 → 2026-12-02 8（+3）
 
 
 ---

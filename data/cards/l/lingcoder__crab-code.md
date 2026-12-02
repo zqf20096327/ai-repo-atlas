@@ -1,6 +1,6 @@
 # lingcoder/crab-code
 
-⭐ 78 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/lingcoder/crab-code) · [官网](https://github.com/lingcoder/crab-code) · 组织维护 · 中文 README
+⭐ 80 · Rust · MIT · 推送 2026-11-09 · [GitHub](https://github.com/lingcoder/crab-code) · [官网](https://github.com/lingcoder/crab-code) · 组织维护 · 中文 README
 
 **Rust 实现的开源 Claude Code 替代品：可接任意 LLM 的 Agentic 编程 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lingcoder/crab-code 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 75 --> 79
-    line [77, 76, 77, 78, 78]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 75 --> 81
+    line [77, 76, 77, 78, 80]
 ```
 
-2026-10-29 77 → 2026-12-01 78（+1）
+2026-10-30 77 → 2026-12-02 80（+3）
 
 
 ---

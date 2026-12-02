@@ -1,6 +1,6 @@
 # TalyxTerminal/TalyxTerminal
 
-⭐ 98 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
+⭐ 120 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
 
 **本地运行的模块化金融终端：图表、量化研究与 AI Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TalyxTerminal/TalyxTerminal 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 107
-    line [4, 6, 14, 25, 37, 63, 98, 98]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 131
+    line [4, 6, 14, 25, 37, 63, 98, 120]
 ```
 
-2026-11-23 4 → 2026-12-01 98（+94）
+2026-11-23 4 → 2026-12-02 120（+116）
 
 
 ---

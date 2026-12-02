@@ -1,6 +1,6 @@
 # Enoa-devteam/Stella_project
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Enoa-devteam/Stella_project) · [官网](https://enoa-devteam.github.io/Stella_project-homepage/) · 组织维护 · 中文 README
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Enoa-devteam/Stella_project) · [官网](https://enoa-devteam.github.io/Stella_project-homepage/) · 组织维护 · 中文 README
 
 **QQ 群聊拟人化聊天机器人：8K 上下文下的记忆系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Enoa-devteam/Stella_project 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-01"]
+    x-axis ["2026-11-13", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-13 10 → 2026-12-01 10（+0）
+2026-11-13 10 → 2026-12-02 10（+0）
 
 
 ---

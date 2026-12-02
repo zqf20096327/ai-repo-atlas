@@ -1,6 +1,6 @@
 # openplan-labs/PythonPDDL
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/openplan-labs/PythonPDDL) · [官网](https://openplan-labs.github.io/PythonPDDL/) · 个人维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openplan-labs/PythonPDDL) · [官网](https://openplan-labs.github.io/PythonPDDL/) · 个人维护
 
 **零依赖纯 Python 的 PDDL 自动规划框架：解析、接地、14 种规划器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openplan-labs/PythonPDDL 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 36 --> 39
     line [38, 37, 37]
 ```
 
-2026-10-29 38 → 2026-12-01 37（-1）
+2026-10-30 38 → 2026-12-02 37（-1）
 
 
 ---

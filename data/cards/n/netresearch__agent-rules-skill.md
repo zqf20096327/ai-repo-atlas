@@ -1,6 +1,6 @@
 # netresearch/agent-rules-skill
 
-⭐ 94 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/netresearch/agent-rules-skill) · 组织维护
+⭐ 94 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/netresearch/agent-rules-skill) · 组织维护
 
 **为 AI 编码 agent 生成 AGENTS.md 规范文件的 Agent Skill**
 
@@ -45,12 +45,12 @@ Netresearch 开发的 Agent Skill，按 agents.md 规范生成并维护 AGENTS.m
 ```mermaid
 xychart-beta
     title "netresearch/agent-rules-skill 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02"]
     y-axis "stars" 87 --> 95
     line [88, 89, 88, 89, 90, 91, 92, 93, 94, 94]
 ```
 
-2026-10-29 88 → 2026-12-01 94（+6）
+2026-10-30 88 → 2026-12-02 94（+6）
 
 
 ---

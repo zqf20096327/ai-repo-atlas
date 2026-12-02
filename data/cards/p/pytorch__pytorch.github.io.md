@@ -1,6 +1,6 @@
 # pytorch/pytorch.github.io
 
-⭐ 294 · HTML · BSD-3-Clause · 推送 2026-11-11 · [GitHub](https://github.com/pytorch/pytorch.github.io) · [官网](https://pytorch.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PyTorch 官网源码：文档与教程静态站点**
 
@@ -11,7 +11,7 @@ PyTorch 官方网站 pytorch.org 的源码仓库，用 Jekyll 和 Bootstrap 构�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # kingstacker/Libzora
 
-⭐ 98 · C# · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/kingstacker/Libzora) · [官网](https://libzora.stacker.beauty/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨平台墨水屏/Kindle 书籍管理与阅读桌面软件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

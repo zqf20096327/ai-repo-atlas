@@ -1,6 +1,6 @@
 # Samix2026/saudi-legal-ai-framework
 
-⭐ 38 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Samix2026/saudi-legal-ai-framework) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Samix2026/saudi-legal-ai-framework) · 个人维护
 
 **沙特法律 AI 上下文框架：技能文件与数据集供 LLM 引用沙特法规**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Samix2026/saudi-legal-ai-framework 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 33 --> 39
-    line [34, 36, 37, 38, 38]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 33 --> 40
+    line [34, 36, 37, 38, 39]
 ```
 
-2026-10-29 34 → 2026-12-01 38（+4）
+2026-10-30 34 → 2026-12-02 39（+5）
 
 
 ---

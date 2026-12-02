@@ -1,6 +1,6 @@
 # CanReader/FastNN
 
-⭐ 12 · Rust · MIT · 推送 2026-11-23 · [GitHub](https://github.com/CanReader/FastNN) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CanReader/FastNN) · 个人维护
 
 **为 Rust 开发者提供内置 CUDA 加速的神经网络训练库**
 
@@ -46,12 +46,12 @@ FastNN 是一个以 Rust 编写、单 crate 交付的深度学习库：提供带
 ```mermaid
 xychart-beta
     title "CanReader/FastNN 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 9 --> 13
-    line [11, 10, 11, 12, 12]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 9 --> 14
+    line [11, 10, 11, 12, 13]
 ```
 
-2026-10-31 11 → 2026-12-01 12（+1）
+2026-10-31 11 → 2026-12-02 13（+2）
 
 
 ---

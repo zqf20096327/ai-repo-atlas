@@ -1,6 +1,6 @@
 # anthonyweidai/SvANet
 
-⭐ 76 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/anthonyweidai/SvANet) · 组织维护
+⭐ 77 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/anthonyweidai/SvANet) · 组织维护
 
 **医学小目标分割网络 SvANet 的官方 PyTorch 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anthonyweidai/SvANet 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 75 --> 77
-    line [76, 76]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
 ```
 
-2026-10-29 76 → 2026-12-01 76（+0）
+2026-10-30 76 → 2026-12-02 77（+1）
 
 
 ---

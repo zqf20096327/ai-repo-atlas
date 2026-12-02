@@ -1,6 +1,6 @@
 # aivrar/vllm-windows-build
 
-⭐ 69 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/aivrar/vllm-windows-build) · [官网](https://github.com/aivrar/vllm-windows-build/wiki) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/aivrar/vllm-windows-build) · [官网](https://github.com/aivrar/vllm-windows-build/wiki) · 个人维护
 
 **为 Windows 用户提供的 vLLM 原生预编译 CUDA 轮子**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aivrar/vllm-windows-build 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 62 --> 70
-    line [63, 64, 63, 65, 66, 67, 68, 69, 69]
+    title "aivrar/vllm-windows-build 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 62 --> 71
+    line [64, 63, 65, 66, 67, 68, 69, 70]
 ```
 
-2026-10-29 63 → 2026-12-01 69（+6）
+2026-10-30 64 → 2026-12-02 70（+6）
 
 
 ---

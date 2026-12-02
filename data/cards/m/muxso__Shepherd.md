@@ -1,6 +1,6 @@
 # muxso/Shepherd
 
-⭐ 15 · Rust · GPL-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/muxso/Shepherd) · 组织维护 · 中文 README
+⭐ 15 · Rust · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/muxso/Shepherd) · 组织维护 · 中文 README
 
 **监督 AI 开发全流程的工程平台：需求拆解、人工审批门与验证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "muxso/Shepherd 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-18", "2026-12-02"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 15（+1）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

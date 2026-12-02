@@ -1,6 +1,6 @@
 # imoling/iml-work
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/imoling/iml-work) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/imoling/iml-work) · 组织维护 · 中文 README
 
 **企业员工的 AI 分身：在 OA/CRM/ERP 里执行读写操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imoling/iml-work 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

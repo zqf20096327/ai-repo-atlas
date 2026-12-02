@@ -1,6 +1,6 @@
 # GalaxyXieyu/Awesome-Langgraph-Learn
 
-⭐ 80 · HTML · MIT · 推送 2026-07-16 · [GitHub](https://github.com/GalaxyXieyu/Awesome-Langgraph-Learn) · [官网](https://aigalaxy.top/) · 个人维护 · 中文 README
+⭐ 81 · HTML · MIT · 推送 2026-07-16 · [GitHub](https://github.com/GalaxyXieyu/Awesome-Langgraph-Learn) · [官网](https://aigalaxy.top/) · 个人维护 · 中文 README
 
 **LangGraph 中文教程仓库：从入门图构建到生产部署的完整路径**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GalaxyXieyu/Awesome-Langgraph-Learn 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 77 --> 81
-    line [78, 79, 80, 80]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 77 --> 82
+    line [78, 79, 80, 81]
 ```
 
-2026-10-29 78 → 2026-12-01 80（+2）
+2026-10-30 78 → 2026-12-02 81（+3）
 
 
 ---

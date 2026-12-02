@@ -1,10 +1,10 @@
 # BlockRunAI/Franklin
 
-⭐ 570 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
+⭐ 570 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/BlockRunAI/Franklin) · [官网](https://franklin.run) · 组织维护
 
-**带 USDC 钱包的自主经济 AI agent，按结果付费执行交易与研究任务**
+**自带 USDC 钱包的自主经济 agent：按结果付费执行交易与研究任务**
 
-TypeScript 编写的终端 agent，以 npm 包发布：持有用户自控的 USDC 钱包，通过 x402 微支付协议按次结算，购买模型调用、行情数据、搜索与媒体生成；交易计划需用户批准后执行，跨会话维护目标与钱包绑定的交易日志，从 93 个模型中按任务选择。付费提供两条路径：链上钱包（Solana/Base/Arc）或 BlockRun 预付 API key，二者可同时配置。要求 Node.js 20.19+，另有 VS Code 扩展与 macOS/Windows 桌面 Beta 版。
+Franklin 是 BlockRun 团队发布的 TypeScript 自主经济 agent，以 npm 包和终端 CLI 形式运行：持有用户掌控的 USDC 钱包，通过 x402 微支付协议按次结算，购买模型调用、行情数据、搜索与媒体生成，旗舰场景为交易——购买实时行情、生成交易计划待用户批准后才执行资金操作，并维护钱包绑定的交易日志与跨会话目标。支持 Solana/Base/Arc 三条链或预付费 API key 两种付费路由，提供 VS Code 扩展与 macOS/Windows 桌面 beta，需 Node.js 20.19+。
 
 ## 筛选速览
 
@@ -16,43 +16,42 @@ TypeScript 编写的终端 agent，以 npm 包发布：持有用户自控的 USD
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- x402 链上微支付按动作结算，钱包即身份，无需注册
-- 交易计划经用户批准后执行，预算上限即钱包余额
-- 从 93 个模型中按任务选型，钱包与 API key 双付费路径
-- 钱包模式支出精确到链上结算额，聊天支出按 token 估算并标记
+- 钱包即身份：USDC on-chain 按次结算，无需注册或 KYC
+- 交易计划需用户批准后资金才移动，钱包余额为硬性预算上限
+- 从 93 个模型中按任务选型，支持 Solana/Base/Arc 三链与预付费 key 双路由
+- x402 微支付协议逐笔记录实际结算金额，提供 franklin stats/balance 支出追踪
 
 ## 适用场景
 
-- 用 USDC 预算让 agent 自主执行交易与研究任务
-- 按动作付费调用多个前沿模型与付费 API，无需订阅
-- 在终端与 VS Code 间共用同一钱包与会话历史
+- 让我设定预算与目标，由 agent 自主购买数据与模型完成交易研究
+- 不想订阅 AI 服务，只为实际完成的任务按结果付费
+- 在终端和 VS Code 之间共享同一钱包与配置管理 agent 任务
 
 ## 场景标签
 
-`金融量化` `AI 助手` · 领域:对话与助手
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L32: Franklin Agent is an **autonomous economic agent** — an AI that holds a USDC wallet and spends it to get real work 
-> L36: Built by the BlockRun team. Apache-2.0. TypeScript. Ships as one npm package.
-> L46: > **Requires Node.js 20.19+ (Node 22 LTS recommended).** Check with `node -v`. Older Node crashes at startup with `
+> L34: Funding it is your choice. Fund a **USDC wallet** and every paid action routes through the x402 micropayment protoc
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BlockRunAI/Franklin 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 562 --> 571
     line [563, 564, 565, 566, 567, 568, 569, 570, 570]
 ```
 
-2026-10-29 563 → 2026-12-01 570（+7）
+2026-10-30 563 → 2026-12-02 570（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4ad896bde780` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `d956bb3c1d8a` · [字段定义](../../DATASET.md)*

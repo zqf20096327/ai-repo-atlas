@@ -1,6 +1,6 @@
 # guuguo/remodeck
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 的手机远程控制与 3D 桌面控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guuguo/remodeck 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 10 --> 20
-    line [11, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 10 --> 21
+    line [11, 16, 17, 18, 19, 20]
 ```
 
-2026-11-25 11 → 2026-12-01 19（+8）
+2026-11-25 11 → 2026-12-02 20（+9）
 
 
 ---

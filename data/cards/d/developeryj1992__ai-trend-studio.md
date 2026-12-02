@@ -1,6 +1,6 @@
 # developeryj1992/ai-trend-studio
 
-⭐ 249 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/developeryj1992/ai-trend-studio) · 个人维护 · 中文 README
+⭐ 260 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/developeryj1992/ai-trend-studio) · 个人维护 · 中文 README
 
 **本地优先的 AI 热点雷达与直播内容结构化笔记工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "developeryj1992/ai-trend-studio 星数(近 9 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-02", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-01"]
+    title "developeryj1992/ai-trend-studio 星数(近 8 点)"
+    x-axis ["2026-10-28", "2026-11-02", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 234 --> 306
-    line [240, 241, 254, 300, 279, 240, 243, 249, 249]
+    line [241, 254, 300, 279, 240, 243, 249, 260]
 ```
 
-2026-10-27 240 → 2026-12-01 249（+9）
+2026-10-28 241 → 2026-12-02 260（+19）
 
 
 ---

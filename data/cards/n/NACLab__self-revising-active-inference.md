@@ -45,12 +45,12 @@ ICRA 2025 论文 SR-AIF 的官方实现：在部分可观测、连续动作、�
 ```mermaid
 xychart-beta
     title "NACLab/self-revising-active-inference 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-10-29 65 → 2026-12-01 65（+0）
+2026-10-30 65 → 2026-12-02 65（+0）
 
 
 ---

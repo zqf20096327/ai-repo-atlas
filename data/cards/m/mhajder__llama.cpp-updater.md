@@ -1,6 +1,6 @@
 # mhajder/llama.cpp-updater
 
-⭐ 18 · Shell · MIT · 推送 2026-11-27 · [GitHub](https://github.com/mhajder/llama.cpp-updater) · 个人维护
+⭐ 18 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mhajder/llama.cpp-updater) · 个人维护
 
 **一条命令更新 llama.cpp 的 Bash 脚本：下载 nightly 二进制或源码编译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mhajder/llama.cpp-updater 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 18（+0）
 
 
 ---

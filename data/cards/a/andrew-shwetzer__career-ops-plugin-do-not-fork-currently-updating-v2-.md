@@ -1,6 +1,6 @@
 # andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2-
 
-⭐ 514 · HTML · MIT · 推送 2026-07-23 · [GitHub](https://github.com/andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2-) · 个人维护
+⭐ 515 · HTML · MIT · 推送 2026-07-23 · [GitHub](https://github.com/andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2-) · 个人维护
 
 **给求职者的 Claude Cowork 插件：职位评估与求职全流程技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2- 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 504 --> 515
-    line [507, 506, 507, 508, 505, 511, 512, 513, 512, 513, 514, 514]
+    title "andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2- 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 504 --> 516
+    line [506, 507, 508, 505, 511, 512, 513, 512, 513, 514, 515]
 ```
 
-2026-10-29 507 → 2026-12-01 514（+7）
+2026-10-30 506 → 2026-12-02 515（+9）
 
 
 ---

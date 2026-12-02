@@ -1,6 +1,6 @@
 # religa/multi_mcp
 
-⭐ 37 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/religa/multi_mcp) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/religa/multi_mcp) · 个人维护
 
 **面向 Claude Code 的多模型编排 MCP 服务器，做代码审查与分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "religa/multi_mcp 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-02"]
     y-axis "stars" 35 --> 38
     line [37, 36, 37, 36, 37, 37]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 37（+0）
 
 
 ---

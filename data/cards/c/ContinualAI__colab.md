@@ -44,12 +44,12 @@ ContinualAI 社区维护的 Google Colaboratory 教程仓库：收录持续学�
 ```mermaid
 xychart-beta
     title "ContinualAI/colab 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 359 --> 361
     line [360, 360]
 ```
 
-2026-10-29 360 → 2026-12-01 360（+0）
+2026-10-30 360 → 2026-12-02 360（+0）
 
 
 ---

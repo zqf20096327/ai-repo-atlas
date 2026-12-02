@@ -1,6 +1,6 @@
 # dadafeiGeorge/zheqimingsi
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dadafeiGeorge/zheqimingsi) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dadafeiGeorge/zheqimingsi) · 个人维护 · 中文 README
 
 **面向哲学研读者的离线典藏阅读器，带 AI 伴读、电台与翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dadafeiGeorge/zheqimingsi 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 11 --> 23
-    line [12, 17, 20, 22, 22]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 11 --> 24
+    line [12, 17, 20, 22, 23]
 ```
 
-2026-11-27 12 → 2026-12-01 22（+10）
+2026-11-27 12 → 2026-12-02 23（+11）
 
 
 ---

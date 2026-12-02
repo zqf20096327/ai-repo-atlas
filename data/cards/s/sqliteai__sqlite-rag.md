@@ -1,6 +1,6 @@
 # sqliteai/sqlite-rag
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sqliteai/sqlite-rag) · [官网](https://sqlite.ai) · 组织维护
 
 **基于 SQLite 的混合检索引擎：向量搜索+全文检索做文档 RAG**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sqliteai/sqlite-rag 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-11-08", "2026-11-13"]
+    x-axis ["2026-10-18", "2026-11-08", "2026-12-02"]
     y-axis "stars" 86 --> 89
     line [87, 88, 88]
 ```
 
-2026-10-18 87 → 2026-11-13 88（+1）
+2026-10-18 87 → 2026-12-02 88（+1）
 
 
 ---

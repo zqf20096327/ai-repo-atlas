@@ -1,6 +1,6 @@
 # seehiong/multi-agent-system-using-langgraph
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2025-12-04 · [GitHub](https://github.com/seehiong/multi-agent-system-using-langgraph) · [官网](https://seehiong.github.io/posts/2025/11/building-a-langgraph-multi-agent-system/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **博客配套的 LangGraph 多智能体系统示例仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

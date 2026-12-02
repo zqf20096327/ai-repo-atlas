@@ -1,6 +1,6 @@
 # josefdc/liner-notes
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/josefdc/liner-notes) · [官网](https://josefdc.github.io/liner-notes/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **追溯歌曲采样与历史并标注每个论断依据的音乐研究 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

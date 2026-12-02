@@ -1,6 +1,6 @@
 # Dandush03/ArborLM
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Dandush03/ArborLM) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Dandush03/ArborLM) · 个人维护
 
 **面向研究者的语言模型神经记忆开放实验项目**
 
@@ -43,12 +43,12 @@ ArborLM 是一项开放研究：探索带可训练层级神经参数记忆的语
 ```mermaid
 xychart-beta
     title "Dandush03/ArborLM 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-12-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-01 4（+0）
+2026-11-27 4 → 2026-12-02 4（+0）
 
 
 ---

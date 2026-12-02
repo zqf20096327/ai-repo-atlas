@@ -1,6 +1,6 @@
 # STUkh/sparq-assistant
 
-⭐ 30 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/STUkh/sparq-assistant) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/STUkh/sparq-assistant) · 个人维护
 
 **为 QA 工程师与开发者生成手工测试与 E2E 自动化测试的 AI 助手**
 
@@ -46,12 +46,12 @@ SparQ 安装在 AI 编码助手（Claude Code/Cursor/Codex）中的测试生成�
 ```mermaid
 xychart-beta
     title "STUkh/sparq-assistant 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-10-29 30 → 2026-12-01 30（+0）
+2026-10-30 30 → 2026-12-02 31（+1）
 
 
 ---

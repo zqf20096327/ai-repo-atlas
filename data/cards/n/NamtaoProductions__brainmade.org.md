@@ -1,6 +1,6 @@
 # NamtaoProductions/brainmade.org
 
-⭐ 121 · HTML · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/NamtaoProductions/brainmade.org) · [官网](https://brainmade.org) · 个人维护
+⭐ 122 · HTML · CC0-1.0 · 推送 2026-11-12 · [GitHub](https://github.com/NamtaoProductions/brainmade.org) · [官网](https://brainmade.org) · 个人维护
 
 **标注作品由人类创作的 Brainmade 标志与项目清单网站**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NamtaoProductions/brainmade.org 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 108 --> 122
-    line [109, 113, 116, 117, 119, 118, 119, 120, 121, 121]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 108 --> 123
+    line [109, 113, 116, 117, 119, 118, 119, 120, 121, 122]
 ```
 
-2026-10-29 109 → 2026-12-01 121（+12）
+2026-10-30 109 → 2026-12-02 122（+13）
 
 
 ---

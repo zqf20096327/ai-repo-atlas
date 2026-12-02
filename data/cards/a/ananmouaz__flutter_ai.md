@@ -1,6 +1,6 @@
 # ananmouaz/flutter_ai
 
-⭐ 14 · Dart · BSD-3-Clause · 推送 2026-10-03 · [GitHub](https://github.com/ananmouaz/flutter_ai) · [官网](https://pub.dev/packages/flutter_ai_elements) · 个人维护
+⭐ 15 · Dart · BSD-3-Clause · 推送 2026-10-03 · [GitHub](https://github.com/ananmouaz/flutter_ai) · [官网](https://pub.dev/packages/flutter_ai_elements) · 个人维护
 
 **Flutter AI 聊天工具包：流式对话、工具调用、生成式 UI 与语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ananmouaz/flutter_ai 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

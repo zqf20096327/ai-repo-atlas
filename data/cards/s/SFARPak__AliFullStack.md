@@ -1,6 +1,6 @@
 # SFARPak/AliFullStack
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/SFARPak/AliFullStack) · 组织维护
+⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/SFARPak/AliFullStack) · 组织维护
 
 **本地优先的开源全栈 AI 应用构建器，用 LLM 生成前后端代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SFARPak/AliFullStack 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    line [83, 84, 83]
 ```
 
-2026-10-29 83 → 2026-12-01 84（+1）
+2026-10-30 83 → 2026-12-02 83（+0）
 
 
 ---

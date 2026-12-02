@@ -1,6 +1,6 @@
 # mrjoshuak/godoc-mcp
 
-⭐ 130 · Go · MIT · 推送 2026-03-06 · [GitHub](https://github.com/mrjoshuak/godoc-mcp) · [官网](https://github.com/mrjoshuak) · 个人维护
+⭐ 131 · Go · MIT · 推送 2026-03-06 · [GitHub](https://github.com/mrjoshuak/godoc-mcp) · [官网](https://github.com/mrjoshuak) · 个人维护
 
 **为 AI 编程 agent 提供 Go 文档的 MCP 服务器，降低 token 消耗**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrjoshuak/godoc-mcp 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-11-25", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 125 --> 131
-    line [126, 127, 128, 130, 130]
+    x-axis ["2026-10-30", "2026-11-13", "2026-11-25", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 125 --> 132
+    line [126, 127, 128, 130, 131]
 ```
 
-2026-10-29 126 → 2026-12-01 130（+4）
+2026-10-30 126 → 2026-12-02 131（+5）
 
 
 ---

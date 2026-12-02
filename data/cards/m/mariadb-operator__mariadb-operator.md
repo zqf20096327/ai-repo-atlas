@@ -1,6 +1,6 @@
 # mariadb-operator/mariadb-operator
 
-⭐ 1,043 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mariadb-operator/mariadb-operator) · [官网](https://github.com/mariadb-operator/mariadb-operator/blob/main/docs/README.md) · 组织维护
+⭐ 1,044 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mariadb-operator/mariadb-operator) · [官网](https://github.com/mariadb-operator/mariadb-operator/blob/main/docs/README.md) · 组织维护
 
 **在 Kubernetes 上声明式运维 MariaDB 的云原生 Operator**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mariadb-operator/mariadb-operator 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 1026 --> 1044
-    line [1030, 1032, 1027, 1034, 1035, 1036, 1037, 1038, 1039, 1038, 1039, 1041, 1042, 1043, 1043]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 1026 --> 1045
+    line [1030, 1032, 1027, 1034, 1035, 1036, 1037, 1038, 1039, 1038, 1039, 1041, 1042, 1043, 1044]
 ```
 
-2026-10-29 1,030 → 2026-12-01 1,043（+13）
+2026-10-30 1,030 → 2026-12-02 1,044（+14）
 
 
 ---

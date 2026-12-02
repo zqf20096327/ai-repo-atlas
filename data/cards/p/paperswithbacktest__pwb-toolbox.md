@@ -1,6 +1,6 @@
 # paperswithbacktest/pwb-toolbox
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/paperswithbacktest/pwb-toolbox) · [官网](https://paperswithbacktest.com/) · 组织维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/paperswithbacktest/pwb-toolbox) · [官网](https://paperswithbacktest.com/) · 组织维护
 
 **为量化交易者提供数据集与回测工具的 Python 包**
 
@@ -46,12 +46,12 @@ pwb-toolbox 提供系统性交易策略开发的工具与资源：通过 API key
 ```mermaid
 xychart-beta
     title "paperswithbacktest/pwb-toolbox 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02"]
     y-axis "stars" 81 --> 85
-    line [83, 82, 83, 84, 84]
+    line [83, 82, 83, 84, 83]
 ```
 
-2026-10-29 83 → 2026-12-01 84（+1）
+2026-10-30 83 → 2026-12-02 83（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # chinesehuazhou/python-weekly
 
-⭐ 1,908 · 推送 2026-11-23 · [GitHub](https://github.com/chinesehuazhou/python-weekly) · [官网](https://weekly.pythoncat.top) · 个人维护 · 中文 README
+⭐ 1,909 · 推送 2026-11-30 · [GitHub](https://github.com/chinesehuazhou/python-weekly) · [官网](https://weekly.pythoncat.top) · 个人维护 · 中文 README
 
 **面向 Python 开发者的中英文内容精选周刊**
 
-由 Python Cat 制作的周刊，从 400+ 中英文信息源筛选文章、教程、开源项目、软件工具、播客视频与热门话题，每期含 12 篇文章与 12 个开源项目，并附编辑摘要与补充材料。采用 AI 聚合 + 人工编辑的流程；自第 47 期起转为付费订阅（Patreon），旧期内容按 n+50 期节奏逐步免费开放。官网提供往期归档，已发布 176 期。
+由 Python Cat 维护的周刊，从 400+ 中英文信息源中筛选文章、教程、开源项目、音视频与热门话题，每期收录 12 篇文章与 12 个开源项目，并附编辑摘要与补充材料。采用 AI 聚合信息流加人工编辑筛选的方式，对 1000+ star 的项目做特殊标注。自第 47 期起转为付费订阅（Patreon），早期内容随更新逐步免费开放，已发布 177 期。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每期精选 12 篇技术文章与 12 个开源项目，附编辑摘要与补充材料
-- 从中英文 400+ 信息源筛选，对 1000+ star 项目特殊标注
-- AI 聚合信息流 + 人工编辑筛选的制作流程
-- 已发布 176 期，累计收录 2131 篇文章与 2058 个项目
+- 每期 12 篇精选文章与 12 个开源项目，累计 2143 篇文章、2070 个项目
+- AI 聚合加人工编辑的双重筛选流程，每条内容附摘要与编辑点评
+- 1000+ star 开源项目的特殊高亮展示
+- 提供官网、Telegram、微信、Twitter 等多渠道分发
 
 ## 适用场景
 
-- 每周跟进 Python 生态的文章、教程与新开源项目
-- 了解 CPython、PEP、打包工具等热门话题动态
-- 作为学习资源筛选的定期输入，减少自行检索成本
+- 每周跟踪 Python 生态的文章与开源项目动态
+- 了解 PEP、CPython、性能优化等热门话题进展
+- 为技术选型发现新的开源工具与库
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L18: Python Trending Weekly is produced by **Python Cat**, carefully curating over 400+ Chinese and English information 
-> L36: Each issue features 12 carefully selected technical articles plus 12 open-source projects, enhanced with multimedia
 > L38: ### 🤖 AI-Powered + Human-Curated
+> L52: Starting from issue #47, this weekly newsletter has transitioned to a paid model. If you'd like to learn more about
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "chinesehuazhou/python-weekly 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02"]
     y-axis "stars" 1901 --> 1913
-    line [1902, 1903, 1902, 1904, 1903, 1905, 1907, 1910, 1911, 1912, 1911, 1912, 1910, 1908, 1908]
+    line [1902, 1903, 1902, 1904, 1903, 1905, 1907, 1910, 1911, 1912, 1911, 1912, 1910, 1908, 1909]
 ```
 
-2026-10-29 1,902 → 2026-12-01 1,908（+6）
+2026-10-30 1,902 → 2026-12-02 1,909（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `4a9703cb74c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `e3f6dd666abc` · [字段定义](../../DATASET.md)*

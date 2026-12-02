@@ -1,6 +1,6 @@
 # zhameersheraz/trash-sorter
 
-⭐ 6 · JavaScript · 推送 2026-11-29 · [GitHub](https://github.com/zhameersheraz/trash-sorter) · [官网](https://trash-sorter.enjeanearz.workers.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浏览器端垃圾分类识别 Web 应用：摄像头对准垃圾即显示对应垃圾桶**
 

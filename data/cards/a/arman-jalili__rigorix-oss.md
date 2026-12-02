@@ -1,6 +1,6 @@
 # arman-jalili/rigorix-oss
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/arman-jalili/rigorix-oss) · [官网](https://rigorix.eu) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/arman-jalili/rigorix-oss) · [官网](https://rigorix.eu) · 个人维护
 
 **AI coding agent 的确定性执行边界：计划审批与审计**
 
@@ -47,12 +47,12 @@ Rust 实现的 agent 执行治理层：将意图编译为可审查的执行计�
 ```mermaid
 xychart-beta
     title "arman-jalili/rigorix-oss 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-10-29 18 → 2026-12-01 19（+1）
+2026-10-30 18 → 2026-12-02 20（+2）
 
 
 ---

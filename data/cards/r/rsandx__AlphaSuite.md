@@ -1,6 +1,6 @@
 # rsandx/AlphaSuite
 
-⭐ 251 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/rsandx/AlphaSuite) · [官网](https://alphasuite.aitransformer.net) · 个人维护
+⭐ 252 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/rsandx/AlphaSuite) · [官网](https://alphasuite.aitransformer.net) · 个人维护
 
 **面向交易者的开源量化分析与策略回测平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rsandx/AlphaSuite 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 245 --> 252
-    line [247, 246, 247, 248, 249, 250, 251, 251]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 245 --> 253
+    line [247, 246, 247, 248, 249, 250, 251, 252]
 ```
 
-2026-10-29 247 → 2026-12-01 251（+4）
+2026-10-30 247 → 2026-12-02 252（+5）
 
 
 ---

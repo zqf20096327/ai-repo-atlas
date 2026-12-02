@@ -1,6 +1,6 @@
 # baughmann/tikara
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/baughmann/tikara) · [官网](https://baughmann.github.io/tikara/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/baughmann/tikara) · [官网](https://baughmann.github.io/tikara/) · 个人维护
 
 **基于 Apache Tika 的 Python 文档内容与元数据提取库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "baughmann/tikara 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

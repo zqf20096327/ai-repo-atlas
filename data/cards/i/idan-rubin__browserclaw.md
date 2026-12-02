@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw
 
-⭐ 83 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
 
 **面向 agent 开发者的浏览器自动化库：快照加编号引用定位网页元素**
 
@@ -46,12 +46,12 @@ TypeScript/Node 库，源自 OpenClaw，基于 Playwright 构建，可嵌入任�
 ```mermaid
 xychart-beta
     title "idan-rubin/browserclaw 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-10-29 82 → 2026-12-01 83（+1）
+2026-10-30 82 → 2026-12-02 83（+1）
 
 
 ---

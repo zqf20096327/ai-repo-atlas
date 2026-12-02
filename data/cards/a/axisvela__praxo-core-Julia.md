@@ -1,6 +1,6 @@
 # axisvela/praxo-core-Julia
 
-⭐ 3 · Julia · MIT · 推送 2026-11-29 · [GitHub](https://github.com/axisvela/praxo-core-Julia) · [官网](https://axisvela.github.io/praxo-core/languages/julia/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PRAXO-CORE AI 代理框架契约的 Julia 实现**
 
@@ -11,7 +11,7 @@ PRAXO-CORE AI 代理框架契约（SPEC 0.2.0）的 Julia 语言实现，实现�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

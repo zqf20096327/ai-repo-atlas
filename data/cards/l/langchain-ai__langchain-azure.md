@@ -1,6 +1,6 @@
 # langchain-ai/langchain-azure
 
-⭐ 148 · Jupyter Notebook · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langchain-ai/langchain-azure) · 组织维护
+⭐ 148 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/langchain-ai/langchain-azure) · 组织维护
 
 **给 LangChain/LangGraph 用户提供 Azure 服务集成包集合**
 
@@ -45,12 +45,12 @@ langchain-ai 维护的 Azure 集成仓库，包含 langchain-azure-ai、cosmosdb
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-azure 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-12-02"]
     y-axis "stars" 145 --> 149
     line [146, 147, 148, 148]
 ```
 
-2026-10-29 146 → 2026-12-01 148（+2）
+2026-10-30 146 → 2026-12-02 148（+2）
 
 
 ---

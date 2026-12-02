@@ -1,6 +1,6 @@
 # mthines/lorekit
 
-⭐ 25 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
 
 **为 AI 编程 agent 提供本地/远程持久记忆的 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mthines/lorekit 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 19 --> 26
     line [20, 22, 25, 25]
 ```
 
-2026-10-29 20 → 2026-12-01 25（+5）
+2026-10-30 20 → 2026-12-02 25（+5）
 
 
 ---

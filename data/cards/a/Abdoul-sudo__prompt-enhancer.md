@@ -1,6 +1,6 @@
 # Abdoul-sudo/prompt-enhancer
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Abdoul-sudo/prompt-enhancer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude Code 插件：一键结合上下文改写提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # stepandel/chroma-explorer
 
-⭐ 46 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/stepandel/chroma-explorer) · [官网](https://www.chroma-explorer.com/) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/stepandel/chroma-explorer) · [官网](https://www.chroma-explorer.com/) · 个人维护
 
 **macOS 桌面应用：浏览与管理 ChromaDB 向量数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stepandel/chroma-explorer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-10-29 46 → 2026-12-01 46（+0）
+2026-10-30 46 → 2026-12-02 47（+1）
 
 
 ---

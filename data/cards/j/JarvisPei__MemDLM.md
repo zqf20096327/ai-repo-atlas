@@ -1,6 +1,6 @@
 # JarvisPei/MemDLM
 
-⭐ 11 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/JarvisPei/MemDLM) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/JarvisPei/MemDLM) · 个人维护
 
 **给扩散语言模型加参数化记忆的训练研究代码库**
 
@@ -45,12 +45,12 @@ MemDLM 通过双层优化弥合扩散语言模型的训练-推理差距：内循
 ```mermaid
 xychart-beta
     title "JarvisPei/MemDLM 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 10（-1）
 
 
 ---

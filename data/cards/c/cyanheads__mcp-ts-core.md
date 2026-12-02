@@ -1,6 +1,6 @@
 # cyanheads/mcp-ts-core
 
-⭐ 155 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/cyanheads/mcp-ts-core) · [官网](https://www.npmjs.com/package/@cyanheads/mcp-ts-core) · 个人维护
+⭐ 154 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/cyanheads/mcp-ts-core) · [官网](https://www.npmjs.com/package/@cyanheads/mcp-ts-core) · 个人维护
 
 **给开发者用 TypeScript 构建 MCP 服务器的基础框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyanheads/mcp-ts-core 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-02"]
     y-axis "stars" 151 --> 156
-    line [152, 153, 152, 153, 154, 155, 155]
+    line [152, 153, 152, 153, 154, 155, 154]
 ```
 
-2026-10-29 152 → 2026-12-01 155（+3）
+2026-10-30 152 → 2026-12-02 154（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # coenlab/mlquantify
 
-⭐ 10 · Python · BSD-3-Clause · 推送 2026-11-14 · [GitHub](https://github.com/coenlab/mlquantify) · [官网](https://coenlab.github.io/mlquantify/) · 个人维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/coenlab/mlquantify) · [官网](https://coenlab.github.io/mlquantify/) · 个人维护
 
 **面向 ML 研究者的类分布估计（quantification）Python 库**
 
@@ -45,12 +45,12 @@ mlquantify 是用于 quantification（supervised prevalence estimation）的 Pyt
 ```mermaid
 xychart-beta
     title "coenlab/mlquantify 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

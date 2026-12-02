@@ -1,6 +1,6 @@
 # InditexTech/cerbia
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/InditexTech/cerbia) · [官网](https://inditextech.github.io/cerbia/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/InditexTech/cerbia) · [官网](https://inditextech.github.io/cerbia/) · 组织维护
 
 **为 AI agent 输入输出配置安全门禁的检测库**
 
@@ -45,13 +45,13 @@ CerbIA 是一个面向 AI 与 LLM 流水线的模块化威胁检测 Python 库�
 
 ```mermaid
 xychart-beta
-    title "InditexTech/cerbia 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "InditexTech/cerbia 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 32 --> 53
-    line [33, 42, 33, 52, 52]
+    line [42, 33, 52, 52]
 ```
 
-2026-10-29 33 → 2026-12-01 52（+19）
+2026-10-30 42 → 2026-12-02 52（+10）
 
 
 ---

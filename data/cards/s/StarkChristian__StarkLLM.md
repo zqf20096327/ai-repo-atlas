@@ -1,6 +1,6 @@
 # StarkChristian/StarkLLM
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
 
 **Windows 本地文档问答助手，模型经 Ollama 在本机运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StarkChristian/StarkLLM 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-20", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 15]
 ```
 
-2026-11-20 10 → 2026-12-01 11（+1）
+2026-11-20 10 → 2026-12-02 15（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # fangpin/llm-from-scratch
 
-⭐ 136 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/fangpin/llm-from-scratch) · [官网](https://fangpin.github.io/llm-from-scratch/) · 个人维护 · 中文 README
+⭐ 137 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/fangpin/llm-from-scratch) · [官网](https://fangpin.github.io/llm-from-scratch/) · 个人维护 · 中文 README
 
 **从零实现 LLM 的教育性 PyTorch 项目：含训练/微调全流程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fangpin/llm-from-scratch 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 134 --> 137
-    line [135, 136, 135, 136, 136]
+    title "fangpin/llm-from-scratch 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 134 --> 138
+    line [136, 135, 136, 137]
 ```
 
-2026-10-29 135 → 2026-12-01 136（+1）
+2026-10-30 136 → 2026-12-02 137（+1）
 
 
 ---

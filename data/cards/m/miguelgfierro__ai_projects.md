@@ -1,6 +1,6 @@
 # miguelgfierro/ai_projects
 
-⭐ 874 · Jupyter Notebook · NOASSERTION · 推送 2026-02-09 · [GitHub](https://github.com/miguelgfierro/ai_projects) · [官网](https://miguelgfierro.com/) · 个人维护
+⭐ 875 · Jupyter Notebook · NOASSERTION · 推送 2026-02-09 · [GitHub](https://github.com/miguelgfierro/ai_projects) · [官网](https://miguelgfierro.com/) · 个人维护
 
 **多领域机器学习项目代码示例集合（附博客讲解）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "miguelgfierro/ai_projects 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 869 --> 875
-    line [870, 871, 870, 871, 872, 873, 874, 874]
+    title "miguelgfierro/ai_projects 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-11", "2026-11-23", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 869 --> 876
+    line [871, 870, 871, 872, 873, 874, 875]
 ```
 
-2026-10-29 870 → 2026-12-01 874（+4）
+2026-10-30 871 → 2026-12-02 875（+4）
 
 
 ---

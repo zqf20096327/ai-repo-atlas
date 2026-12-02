@@ -1,6 +1,6 @@
 # lfai/lfai-landscape
 
-⭐ 390 · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/lfai/lfai-landscape) · [官网](https://l.lfai.foundation/) · 组织维护
+⭐ 390 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lfai/lfai-landscape) · [官网](https://l.lfai.foundation/) · 组织维护
 
 **开源 AI 与数据生态项目全景图（LF AI 基金会官方景观图）**
 
@@ -45,12 +45,12 @@ LF AI & Data 基金会维护的开源 AI 与数据领域项目全景图，仿照
 ```mermaid
 xychart-beta
     title "lfai/lfai-landscape 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-02"]
     y-axis "stars" 386 --> 392
     line [387, 389, 391, 390, 390]
 ```
 
-2026-10-29 387 → 2026-12-01 390（+3）
+2026-10-30 387 → 2026-12-02 390（+3）
 
 
 ---

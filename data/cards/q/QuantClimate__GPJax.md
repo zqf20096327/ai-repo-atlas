@@ -1,6 +1,6 @@
 # QuantClimate/GPJax
 
-⭐ 676 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/QuantClimate/GPJax) · [官网](https://gpjax.quantclimate.com) · 组织维护
+⭐ 675 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/QuantClimate/GPJax) · [官网](https://gpjax.quantclimate.com) · 组织维护
 
 **为科研人员提供 JAX 上的高斯过程建模接口**
 
@@ -47,12 +47,12 @@ GPJax 是构建于 JAX 之上的高斯过程模型库，定位为面向研究者
 ```mermaid
 xychart-beta
     title "QuantClimate/GPJax 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-11", "2026-11-12", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-11", "2026-11-12", "2026-11-20", "2026-12-02"]
     y-axis "stars" 668 --> 677
-    line [670, 669, 670, 672, 674, 676, 676]
+    line [670, 669, 670, 672, 674, 676, 675]
 ```
 
-2026-10-29 670 → 2026-12-01 676（+6）
+2026-10-30 670 → 2026-12-02 675（+5）
 
 
 ---

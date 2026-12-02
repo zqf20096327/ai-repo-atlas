@@ -1,6 +1,6 @@
 # gokayfem/ComfyUI_VLM_nodes
 
-⭐ 593 · Python · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/gokayfem/ComfyUI_VLM_nodes) · [官网](https://registry.comfy.org/nodes/comfyui_vlm_nodes) · 个人维护
+⭐ 594 · Python · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/gokayfem/ComfyUI_VLM_nodes) · [官网](https://registry.comfy.org/nodes/comfyui_vlm_nodes) · 个人维护
 
 **ComfyUI 视觉语言模型节点包：图像/视频描述、检测与分割**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gokayfem/ComfyUI_VLM_nodes 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 590 --> 594
-    line [592, 591, 592, 593, 592, 593, 593]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 590 --> 595
+    line [592, 591, 592, 593, 592, 593, 594]
 ```
 
-2026-10-29 592 → 2026-12-01 593（+1）
+2026-10-30 592 → 2026-12-02 594（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # alfadur7/llm-wiki-newsroom
 
-⭐ 177 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/alfadur7/llm-wiki-newsroom) · [官网](https://alfadur7.github.io/llm-wiki-newsroom/) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/alfadur7/llm-wiki-newsroom) · [官网](https://alfadur7.github.io/llm-wiki-newsroom/) · 个人维护
 
 **多角色 agent 新闻室：把文档自动整理成互链 markdown 维基**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alfadur7/llm-wiki-newsroom 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-02"]
     y-axis "stars" 171 --> 178
     line [173, 172, 173, 175, 176, 177, 177]
 ```
 
-2026-10-29 173 → 2026-12-01 177（+4）
+2026-10-30 173 → 2026-12-02 177（+4）
 
 
 ---

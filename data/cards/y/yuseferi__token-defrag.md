@@ -1,6 +1,6 @@
 # yuseferi/token-defrag
 
-⭐ 9 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
+⭐ 9 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
 **为 Claude Code/OpenCode 会话估算并压缩重复上下文 token 的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuseferi/token-defrag 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-11-29 9 → 2026-12-01 9（+0）
+2026-11-29 9 → 2026-12-02 9（+0）
 
 
 ---

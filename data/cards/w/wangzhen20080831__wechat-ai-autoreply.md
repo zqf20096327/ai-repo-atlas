@@ -1,6 +1,6 @@
 # wangzhen20080831/wechat-ai-autoreply
 
-⭐ 5 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/wangzhen20080831/wechat-ai-autoreply) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **微信 4.x 个人号 DeepSeek 自动回复机器人（Windows）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

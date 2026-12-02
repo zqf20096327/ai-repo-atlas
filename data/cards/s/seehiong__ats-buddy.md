@@ -1,6 +1,6 @@
 # seehiong/ats-buddy
 
-⭐ 142 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/seehiong/ats-buddy) · [官网](https://seehiong.github.io/ats-buddy/) · 个人维护
+⭐ 143 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/seehiong/ats-buddy) · [官网](https://seehiong.github.io/ats-buddy/) · 个人维护
 
 **本地运行的 ATS 简历匹配分析器：打分、关键词差距与改写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seehiong/ats-buddy 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 136 --> 143
-    line [138, 139, 137, 140, 141, 142, 142]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 136 --> 144
+    line [138, 139, 137, 140, 141, 142, 143]
 ```
 
-2026-10-29 138 → 2026-12-01 142（+4）
+2026-10-30 138 → 2026-12-02 143（+5）
 
 
 ---

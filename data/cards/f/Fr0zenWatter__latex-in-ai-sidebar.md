@@ -1,6 +1,6 @@
 # Fr0zenWatter/latex-in-ai-sidebar
 
-⭐ 43 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Fr0zenWatter/latex-in-ai-sidebar) · 个人维护 · 中文 README
+⭐ 44 · Python · 推送 2026-11-03 · [GitHub](https://github.com/Fr0zenWatter/latex-in-ai-sidebar) · 个人维护 · 中文 README
 
 **AI 应用侧栏内的 LaTeX 工作区：写作、改稿与审阅**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fr0zenWatter/latex-in-ai-sidebar 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 34 --> 44
-    line [40, 35, 41, 42, 43, 43]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 34 --> 45
+    line [40, 35, 41, 42, 43, 44]
 ```
 
-2026-10-29 40 → 2026-12-01 43（+3）
+2026-10-30 40 → 2026-12-02 44（+4）
 
 
 ---

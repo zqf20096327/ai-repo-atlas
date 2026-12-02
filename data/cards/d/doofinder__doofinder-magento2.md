@@ -1,6 +1,6 @@
 # doofinder/doofinder-magento2
 
-⭐ 13 · PHP · MIT · 推送 2026-11-26 · [GitHub](https://github.com/doofinder/doofinder-magento2) · [官网](https://www.doofinder.com/en/solutions/magento) · 组织维护
+⭐ 13 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/doofinder/doofinder-magento2) · [官网](https://www.doofinder.com/en/solutions/magento) · 组织维护
 
 **Magento 2 商店的 Doofinder AI 搜索集成插件**
 
@@ -46,12 +46,12 @@ Doofinder 官方维护的 Magento 2 搜索模块：将商店目录自动索引�
 ```mermaid
 xychart-beta
     title "doofinder/doofinder-magento2 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

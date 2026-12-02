@@ -1,6 +1,6 @@
 # microsoft/SkillLens
 
-⭐ 189 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/SkillLens) · [官网](https://microsoft.github.io/SkillLens/) · 组织维护
+⭐ 190 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/SkillLens) · [官网](https://microsoft.github.io/SkillLens/) · 组织维护
 
 **研究模型生成 agent 技能全生命周期的评测框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/SkillLens 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 182 --> 190
-    line [183, 184, 185, 186, 187, 188, 189, 189]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 182 --> 191
+    line [183, 184, 185, 186, 187, 188, 189, 190]
 ```
 
-2026-10-28 183 → 2026-12-01 189（+6）
+2026-10-29 183 → 2026-12-02 190（+7）
 
 
 ---

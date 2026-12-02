@@ -1,6 +1,6 @@
 # runkids/skillshare-hub
 
-⭐ 22 · Shell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/runkids/skillshare-hub) · 个人维护 · 中文 README
+⭐ 22 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/runkids/skillshare-hub) · 个人维护 · 中文 README
 
 **AI CLI 技能策展目录：232 个技能、11 类，可自建组织内部 hub**
 
@@ -46,12 +46,12 @@ skillshare 的官方默认技能目录仓库，收录 232 个 agent 技能，按
 ```mermaid
 xychart-beta
     title "runkids/skillshare-hub 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-21", "2026-12-02"]
     y-axis "stars" 16 --> 23
     line [17, 19, 20, 21, 22, 22]
 ```
 
-2026-10-29 17 → 2026-12-01 22（+5）
+2026-10-30 17 → 2026-12-02 22（+5）
 
 
 ---

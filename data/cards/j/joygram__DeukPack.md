@@ -1,6 +1,6 @@
 # joygram/DeukPack
 
-⭐ 19 · Handlebars · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护 · 中文 README
+⭐ 19 · Handlebars · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/joygram/DeukPack) · [官网](https://deuklab.com/deukpack) · 组织维护 · 中文 README
 
 **给开发者：一种 IDL 生成 6 种语言的类型对象与序列化代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joygram/DeukPack 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-29 19 → 2026-12-01 19（+0）
+2026-11-29 19 → 2026-12-02 19（+0）
 
 
 ---

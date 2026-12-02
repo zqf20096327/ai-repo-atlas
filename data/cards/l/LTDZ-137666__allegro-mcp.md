@@ -1,6 +1,6 @@
 # LTDZ-137666/allegro-mcp
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/LTDZ-137666/allegro-mcp) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/LTDZ-137666/allegro-mcp) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 读取并操作 Cadence Allegro PCB 编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LTDZ-137666/allegro-mcp 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-18", "2026-12-02"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-18 3 → 2026-12-01 3（+0）
+2026-11-18 3 → 2026-12-02 5（+2）
 
 
 ---

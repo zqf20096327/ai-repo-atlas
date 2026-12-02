@@ -1,6 +1,6 @@
 # crynta/BibleOS
 
-⭐ 34 · TypeScript · MIT · 推送 2026-04-14 · [GitHub](https://github.com/crynta/BibleOS) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-04-14 · [GitHub](https://github.com/crynta/BibleOS) · 个人维护
 
 **带 AI 经文对话的跨平台轻量圣经阅读器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crynta/BibleOS 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 29 --> 35
-    line [34, 30, 34, 34]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 29 --> 36
+    line [34, 30, 34, 35]
 ```
 
-2026-10-29 34 → 2026-12-01 34（+0）
+2026-10-30 34 → 2026-12-02 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # yiiwang118/zotero-glossa
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/yiiwang118/zotero-glossa) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Zotero 研究助手插件：与论文对话、翻译选区、存为笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

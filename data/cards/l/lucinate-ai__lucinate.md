@@ -1,6 +1,6 @@
 # lucinate-ai/lucinate
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/lucinate-ai/lucinate) · [官网](https://lucinate.ai) · 组织维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lucinate-ai/lucinate) · [官网](https://lucinate.ai) · 组织维护
 
 **终端原生 AI 聊天客户端，接入 OpenClaw/Hermes/Ollama 等后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucinate-ai/lucinate 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-25", "2026-12-02"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 14（+2）
+2026-10-30 12 → 2026-12-02 14（+2）
 
 
 ---

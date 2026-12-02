@@ -1,6 +1,6 @@
 # Siddhant-K-code/LLMTraceFX
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Siddhant-K-code/LLMTraceFX) · [官网](https://siddhantkhare.com/writing?q=Inference+lab) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Siddhant-K-code/LLMTraceFX) · [官网](https://siddhantkhare.com/writing?q=Inference+lab) · 个人维护
 
 **面向本地模型与 OpenAI 兼容 API 的 LLM 推理测量与验证工具包**
 
@@ -46,12 +46,12 @@ evidence-first 的推理测量工具包：将 MLX/MLX-LM 本地运行、OpenAI �
 ```mermaid
 xychart-beta
     title "Siddhant-K-code/LLMTraceFX 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-22", "2026-12-02"]
     y-axis "stars" 13 --> 17
     line [14, 16, 16]
 ```
 
-2026-10-29 14 → 2026-12-01 16（+2）
+2026-10-30 14 → 2026-12-02 16（+2）
 
 
 ---

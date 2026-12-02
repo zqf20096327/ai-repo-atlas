@@ -1,6 +1,6 @@
 # qingshangongzai/Color_Card
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/qingshangongzai/Color_Card) · [官网](https://color-card.hxiaostudio.cn) · 个人维护 · 中文 README
+⭐ 31 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/qingshangongzai/Color_Card) · [官网](https://color-card.hxiaostudio.cn) · 个人维护 · 中文 README
 
 **面向摄影师和设计师的本地一站式取色与配色分析桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qingshangongzai/Color_Card 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-18", "2026-11-30", "2026-12-02"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-10-29 29 → 2026-12-01 31（+2）
+2026-10-30 29 → 2026-12-02 31（+2）
 
 
 ---

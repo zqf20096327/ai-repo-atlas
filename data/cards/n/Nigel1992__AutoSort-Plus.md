@@ -1,6 +1,6 @@
 # Nigel1992/AutoSort-Plus
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Nigel1992/AutoSort-Plus) · [官网](https://nigel1992.github.io/AutoSort-Plus/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Nigel1992/AutoSort-Plus) · [官网](https://nigel1992.github.io/AutoSort-Plus/) · 个人维护
 
 **AI 自动邮件分类的 Thunderbird 扩展**
 
@@ -44,13 +44,13 @@ Thunderbird 邮件客户端扩展：用户右键选择多封邮件后调用 AI �
 
 ```mermaid
 xychart-beta
-    title "Nigel1992/AutoSort-Plus 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-01"]
+    title "Nigel1992/AutoSort-Plus 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 14, 15, 16, 16]
+    line [15, 14, 15, 16, 16]
 ```
 
-2026-10-29 14 → 2026-12-01 16（+2）
+2026-10-30 15 → 2026-12-02 16（+1）
 
 
 ---

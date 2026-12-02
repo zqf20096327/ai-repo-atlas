@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-12-02"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-10-27 90 → 2026-12-01 90（+0）
+2026-10-28 90 → 2026-12-02 90（+0）
 
 
 ---

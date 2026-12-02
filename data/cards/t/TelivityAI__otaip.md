@@ -1,6 +1,6 @@
 # TelivityAI/otaip
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/TelivityAI/otaip) · [官网](https://telivity.app) · 组织维护
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TelivityAI/otaip) · [官网](https://telivity.app) · 组织维护
 
 **面向旅游业的 AI agent 编排平台：覆盖机票酒店全预订生命周期**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TelivityAI/otaip 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
     y-axis "stars" 44 --> 48
     line [46, 45, 46, 47, 47]
 ```
 
-2026-10-29 46 → 2026-12-01 47（+1）
+2026-10-30 46 → 2026-12-02 47（+1）
 
 
 ---

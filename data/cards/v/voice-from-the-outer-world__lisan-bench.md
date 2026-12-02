@@ -1,6 +1,6 @@
 # voice-from-the-outer-world/lisan-bench
 
-⭐ 68 · Python · 推送 2026-05-31 · [GitHub](https://github.com/voice-from-the-outer-world/lisan-bench) · 个人维护
+⭐ 67 · Python · 推送 2026-05-31 · [GitHub](https://github.com/voice-from-the-outer-world/lisan-bench) · 个人维护
 
 **轻量 LLM 基准：词链变换任务同时考察规划、词汇与长输出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "voice-from-the-outer-world/lisan-bench 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 64 --> 69
-    line [67, 68, 65, 68, 68]
+    line [67, 68, 65, 68, 67]
 ```
 
-2026-10-29 67 → 2026-12-01 68（+1）
+2026-10-30 67 → 2026-12-02 67（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # loayabdalslam/NeuroOS
 
-⭐ 74 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/loayabdalslam/NeuroOS) · 个人维护
+⭐ 75 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/loayabdalslam/NeuroOS) · 个人维护
 
 **以 agent 为核心的本地桌面操作环境：14 个应用由一个 agent 循环驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "loayabdalslam/NeuroOS 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 69 --> 75
-    line [70, 73, 74, 74]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 69 --> 76
+    line [70, 73, 74, 75]
 ```
 
-2026-10-29 70 → 2026-12-01 74（+4）
+2026-10-30 70 → 2026-12-02 75（+5）
 
 
 ---

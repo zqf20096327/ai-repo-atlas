@@ -1,6 +1,6 @@
 # goyohan0611-png/turnbook
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/goyohan0611-png/turnbook) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/goyohan0611-png/turnbook) · 个人维护 · 中文 README
 
 **本地长期记忆层：让多个 AI 编码代理共享逐字对话记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "goyohan0611-png/turnbook 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 7 --> 16
-    line [8, 9, 10, 13, 14, 15, 15]
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 7 --> 17
+    line [8, 9, 10, 13, 14, 15, 16]
 ```
 
-2026-10-28 8 → 2026-12-01 15（+7）
+2026-10-28 8 → 2026-12-02 16（+8）
 
 
 ---

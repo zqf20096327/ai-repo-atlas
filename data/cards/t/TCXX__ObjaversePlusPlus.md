@@ -1,6 +1,6 @@
 # TCXX/ObjaversePlusPlus
 
-⭐ 115 · Python · NOASSERTION · 推送 2025-12-04 · [GitHub](https://github.com/TCXX/ObjaversePlusPlus) · [官网](https://huggingface.co/datasets/cindyxl/ObjaversePlusPlus) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **带质量标注的精选 3D 物体数据集，供筛选训练数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

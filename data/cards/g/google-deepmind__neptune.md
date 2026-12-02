@@ -1,6 +1,6 @@
 # google-deepmind/neptune
 
-⭐ 101 · Apache-2.0 · 推送 2026-04-28 · [GitHub](https://github.com/google-deepmind/neptune) · 组织维护
+⭐ 102 · Apache-2.0 · 推送 2026-04-28 · [GitHub](https://github.com/google-deepmind/neptune) · 组织维护
 
 **长视频推理评测数据集合集：4 个视频问答基准数据集**
 
@@ -46,12 +46,12 @@ DeepMind 维护的视频 QA 数据集集合，包含四个基准：Minerva-cultu
 ```mermaid
 xychart-beta
     title "google-deepmind/neptune 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 102]
 ```
 
-2026-10-29 100 → 2026-12-01 101（+1）
+2026-10-30 100 → 2026-12-02 102（+2）
 
 
 ---

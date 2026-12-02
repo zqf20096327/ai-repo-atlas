@@ -44,12 +44,12 @@ lucidrains 维护的 PyTorch 研究探索仓库：在自回归语言建模损失
 ```mermaid
 xychart-beta
     title "lucidrains/transformer-lm-gan 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-29 41 → 2026-12-01 41（+0）
+2026-10-30 41 → 2026-12-02 41（+0）
 
 
 ---

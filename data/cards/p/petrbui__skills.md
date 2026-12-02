@@ -1,6 +1,6 @@
 # petrbui/skills
 
-⭐ 11 · MIT · 推送 2026-05-07 · [GitHub](https://github.com/petrbui/skills) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/petrbui/skills) · 个人维护
 
 **自适应 AI 老师 agent 技能：定位并补齐知识盲区**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "petrbui/skills 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

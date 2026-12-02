@@ -1,6 +1,6 @@
 # TensorOpsAI/LLMstudio
 
-⭐ 390 · Python · MPL-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/TensorOpsAI/LLMstudio) · [官网](https://tensorops.ai) · 组织维护
+⭐ 390 · Python · MPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TensorOpsAI/LLMstudio) · [官网](https://tensorops.ai) · 组织维护
 
 **帮助开发者将 LLM 应用推向生产的框架与工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TensorOpsAI/LLMstudio 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-02"]
     y-axis "stars" 388 --> 392
     line [390, 391, 390, 389, 390, 390]
 ```
 
-2026-10-29 390 → 2026-12-01 390（+0）
+2026-10-30 390 → 2026-12-02 390（+0）
 
 
 ---

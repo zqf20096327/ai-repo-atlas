@@ -1,6 +1,6 @@
 # mxyhi/token_proxy
 
-⭐ 94 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
+⭐ 94 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
 **本地 AI API 网关：统一池化多订阅与密钥供各 agent 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mxyhi/token_proxy 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-13", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-13", "2026-12-02"]
     y-axis "stars" 92 --> 95
     line [94, 93, 94, 94]
 ```
 
-2026-10-29 94 → 2026-12-01 94（+0）
+2026-10-30 94 → 2026-12-02 94（+0）
 
 
 ---

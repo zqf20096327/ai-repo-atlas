@@ -1,6 +1,6 @@
 # truthofmatthew/persian-license-plate-recognition
 
-⭐ 451 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/truthofmatthew/persian-license-plate-recognition) · 个人维护
+⭐ 452 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/truthofmatthew/persian-license-plate-recognition) · 个人维护
 
 **从摄像头/视频/照片读取伊朗车牌并判断车辆准入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "truthofmatthew/persian-license-plate-recognition 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-11", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02"]
     y-axis "stars" 449 --> 453
-    line [450, 451, 452, 451, 452, 451, 451]
+    line [450, 451, 452, 451, 452, 451, 452]
 ```
 
-2026-10-28 450 → 2026-12-01 451（+1）
+2026-10-28 450 → 2026-12-02 452（+2）
 
 
 ---

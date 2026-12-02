@@ -1,6 +1,6 @@
 # kjgpta/tracesage
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/kjgpta/tracesage) · [官网](https://kjgpta.github.io/tracesage/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/kjgpta/tracesage) · [官网](https://kjgpta.github.io/tracesage/) · 个人维护
 
 **给 LLM agent 与 AI 助手会话做本地化观测追踪的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kjgpta/tracesage 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    line [29, 30, 29]
 ```
 
-2026-11-25 29 → 2026-12-01 30（+1）
+2026-11-25 29 → 2026-12-02 29（+0）
 
 
 ---

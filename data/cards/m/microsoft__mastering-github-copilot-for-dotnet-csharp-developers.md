@@ -1,6 +1,6 @@
 # microsoft/mastering-github-copilot-for-dotnet-csharp-developers
 
-⭐ 401 · C# · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers) · 组织维护
+⭐ 402 · C# · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers) · 组织维护
 
 **面向 C#/.NET 开发者的 GitHub Copilot 六课教学课程**
 
@@ -43,13 +43,13 @@ Microsoft 维护的 6 课时 GitHub Copilot 课程：从 GitHub 仓库基础、C
 
 ```mermaid
 xychart-beta
-    title "microsoft/mastering-github-copilot-for-dotnet-csharp-developers 星数(近 8 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 391 --> 402
-    line [394, 395, 392, 397, 399, 400, 401, 401]
+    title "microsoft/mastering-github-copilot-for-dotnet-csharp-developers 星数(近 7 点)"
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 391 --> 403
+    line [395, 392, 397, 399, 400, 401, 402]
 ```
 
-2026-10-28 394 → 2026-12-01 401（+7）
+2026-10-29 395 → 2026-12-02 402（+7）
 
 
 ---

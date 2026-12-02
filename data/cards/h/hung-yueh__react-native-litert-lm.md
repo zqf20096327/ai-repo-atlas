@@ -1,6 +1,6 @@
 # hung-yueh/react-native-litert-lm
 
-⭐ 65 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/hung-yueh/react-native-litert-lm) · [官网](https://litert.dev) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/hung-yueh/react-native-litert-lm) · [官网](https://litert.dev) · 个人维护
 
 **React Native 端侧 LLM 推理库，基于 LiteRT-LM 与 Nitro Modules**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hung-yueh/react-native-litert-lm 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 62 --> 66
-    line [63, 64, 63, 65, 65]
+    title "hung-yueh/react-native-litert-lm 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 62 --> 67
+    line [64, 63, 65, 66]
 ```
 
-2026-10-29 63 → 2026-12-01 65（+2）
+2026-10-30 64 → 2026-12-02 66（+2）
 
 
 ---

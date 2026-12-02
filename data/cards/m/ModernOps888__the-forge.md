@@ -1,6 +1,6 @@
 # ModernOps888/the-forge
 
-⭐ 14 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/ModernOps888/the-forge) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/ModernOps888/the-forge) · 个人维护
 
 **多 LLM 竞争+进化育种生成代码的平台，编译器做裁判**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ModernOps888/the-forge 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 13（-1）
 
 
 ---

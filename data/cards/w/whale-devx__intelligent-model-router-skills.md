@@ -1,6 +1,6 @@
 # whale-devx/intelligent-model-router-skills
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/whale-devx/intelligent-model-router-skills) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/whale-devx/intelligent-model-router-skills) · 个人维护
 
 **给 agent 的模型选型技能：基于清单与证据生成路由决策**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whale-devx/intelligent-model-router-skills 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-26 4 → 2026-12-01 5（+1）
+2026-11-26 4 → 2026-12-02 5（+1）
 
 
 ---

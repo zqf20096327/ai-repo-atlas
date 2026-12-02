@@ -1,6 +1,6 @@
 # NickYangSX/chat-audit-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NickYangSX/chat-audit-mcp) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NickYangSX/chat-audit-mcp) · 个人维护 · 中文 README
 
 **给 Agent 检索本地聊天记录并提供完整性证据的 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NickYangSX/chat-audit-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 3（+0）
 
 
 ---

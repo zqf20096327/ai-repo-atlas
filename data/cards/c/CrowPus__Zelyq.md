@@ -1,6 +1,6 @@
 # CrowPus/Zelyq
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/CrowPus/Zelyq) · [官网](https://zelyq.dev) · 组织维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/CrowPus/Zelyq) · [官网](https://zelyq.dev) · 组织维护
 
 **自托管 AI 应用构建平台：描述需求，Agent 在真实工作区生成并部署应用**
 
@@ -47,12 +47,12 @@ Zelyq 是一个自托管开发者平台，将应用构建、密钥管理、CI �
 ```mermaid
 xychart-beta
     title "CrowPus/Zelyq 星数(近 3 点)"
-    x-axis ["2026-10-20", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-21", "2026-11-29", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-20 10 → 2026-12-01 11（+1）
+2026-10-21 10 → 2026-12-02 11（+1）
 
 
 ---

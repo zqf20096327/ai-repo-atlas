@@ -1,6 +1,6 @@
 # 7ZoneSystems/NativeLab
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/7ZoneSystems/NativeLab) · [官网](https://7zonesystems.github.io/NativeLab/) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/7ZoneSystems/NativeLab) · [官网](https://7zonesystems.github.io/NativeLab/) · 个人维护
 
 **全本地 LLM 桌面/终端客户端，封装 llama.cpp 运行模型**
 
@@ -47,12 +47,12 @@ NativeLab 提供桌面 PyQt6 GUI 与终端 CLI 两种形态，在本机运行大
 ```mermaid
 xychart-beta
     title "7ZoneSystems/NativeLab 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

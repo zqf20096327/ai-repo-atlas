@@ -1,6 +1,6 @@
 # ShadowLLM/shadow-peft
 
-⭐ 37 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/ShadowLLM/shadow-peft) · [官网](https://arxiv.org/abs/2604.19254) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/ShadowLLM/shadow-peft) · [官网](https://arxiv.org/abs/2604.19254) · 组织维护
 
 **参数高效微调框架：用可拆卸 Shadow 网络适配冻结大模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShadowLLM/shadow-peft 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 35 --> 38
+    line [37, 36]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 36（-1）
 
 
 ---

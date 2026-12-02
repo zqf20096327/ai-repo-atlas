@@ -1,6 +1,6 @@
 # metorial/metorial-platform
 
-⭐ 221 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/metorial/metorial-platform) · [官网](https://metorial.com/) · 组织维护
+⭐ 221 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/metorial/metorial-platform) · [官网](https://metorial.com/) · 组织维护
 
 **面向开发者的开源 MCP 集成平台，一次函数调用接入数千工具**
 
@@ -45,12 +45,12 @@ Metorial Platform 是基于 Model Context Protocol（MCP）的开源集成平台
 ```mermaid
 xychart-beta
     title "metorial/metorial-platform 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-12-02"]
     y-axis "stars" 220 --> 224
     line [222, 221, 223, 222, 221, 221]
 ```
 
-2026-10-29 222 → 2026-12-01 221（-1）
+2026-10-30 222 → 2026-12-02 221（-1）
 
 
 ---

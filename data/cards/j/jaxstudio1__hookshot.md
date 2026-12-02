@@ -1,6 +1,6 @@
 # jaxstudio1/hookshot
 
-⭐ 3 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/jaxstudio1/hookshot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行：把 YouTube 长视频自动剪成带字幕的竖屏短视频**
 
@@ -11,7 +11,7 @@ Hookshot 是一个在本地 Windows PC 运行的视频切片工具：输入 YouT
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

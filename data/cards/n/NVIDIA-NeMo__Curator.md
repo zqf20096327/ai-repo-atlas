@@ -1,10 +1,10 @@
 # NVIDIA-NeMo/Curator
 
-⭐ 1,879 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/NVIDIA-NeMo/Curator) · 组织维护
+⭐ 1,880 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA-NeMo/Curator) · 组织维护
 
-**面向 ML 工程师的 GPU 加速多模态数据清洗策展工具**
+**给 ML 工程师与数据团队的 GPU 加速 LLM 训练数据清洗流水线工具包**
 
-NVIDIA NeMo 套件中的数据预处理与策展库：以可组合的 stage 构建流水线，对大规模文本、图像、视频、音频数据集执行加载、过滤、去重、分类与转换，供 AI 训练使用；同一流水线可运行于笔记本或多节点集群（Ray/Cosmos-Xenna 执行器、Slurm 部署）。GPU 路径要求 Linux x86_64、CUDA 12 与约 16GB 显存，text_cuda12 需用 uv 安装并应用 override 文件；标准 pip 对该 extra 不支持。Nemotron 系列模型的预训练数据管线即由其驱动。
+NeMo Curator 提供 GPU 加速、可重复的数据处理流水线，用于加载、过滤、去重、转换大规模文本、图像、视频与音频数据集。流水线由 Stage 组成、经可插拔 executor（默认 XennaExecutor）执行，可在单机 CPU 或多节点 Ray/Slurm 集群运行，基于 RAPIDS（cuDF/cuML/cuGraph）扩展。CPU 路径无需 GPU；CUDA 13 路径需 uv 覆盖文件安装且不支持标准 pip；音视频依赖 FFmpeg 需自建 Docker 镜像，26.09 起不再发布新的 NGC 容器镜像。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ NVIDIA NeMo 套件中的数据预处理与策展库：以可组合的 stage 构�
 
 ## 能力要点
 
-- 文本/图像/视频/音频四模态的模态化 stage 构件
-- Stage 声明资源需求，执行器自动扩缩副本，流式执行重叠 CPU/GPU 工作
-- 内置推理服务器：流水线内启动 OpenAI 兼容端点用于分类与合成数据生成
-- 提供 Nemotron-CC 端到端复现等 recipes 与教程
+- 覆盖文本/图像/视频/音频四种模态的数据清洗与去重操作
+- 基于 RAPIDS 与 Ray 的多节点、多 GPU 分布式执行
+- 流水线由 Stage 组成，executor 按 Stage 自动扩缩副本
+- 提供复现 Nemotron-CC 数据集的端到端 recipe 与 SDG 教程
 
 ## 适用场景
 
-- 构建可重复的大规模训练数据策展流水线而非一次性脚本
-- 对 Common Crawl 类语料做质量过滤与多级去重
-- 构建图像美学/NSFW 过滤、视频场景检测、音频 ASR 数据集
-- 在 Slurm/Kubernetes 多节点 HPC 环境运行策展任务
+- 为 LLM 预训练/微调构建可重复的大规模数据清洗流水线
+- 在 HPC Slurm 集群上做多节点文本去重与质量过滤
+- 构建 ASR 转录、WER 过滤等语音数据集
+- 用教程复现 Nemotron-CC 数据集与合成数据生成阶段
 
 ## 场景标签
 
-`模型训练` `MLOps` · 领域:训练与推理
+`教程课程` `微调` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: **NeMo Curator helps ML engineers and data teams build repeatable, GPU-accelerated pipelines that load, filter, ded
-> L22: |**Inference Server**|Spin up an OpenAI-compatible LLM endpoint inside your pipeline for SDG, classification, and s
+> L124: NeMo Curator pipelines are composed of **stages**, each handling a discrete curation task (load, filter, dedupe, c
+> L129: - **Executors** run the pipeline: the XennaExecutor (Cosmos-Xenna) is the production default, with experimental Ra
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA-NeMo/Curator 星数(近 22 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1820 --> 1884
-    line [1831, 1839, 1843, 1845, 1825, 1856, 1857, 1859, 1860, 1861, 1859, 1860, 1861, 1863, 1866, 1868, 1872, 1876, 1877, 1878, 1879, 1879]
+    title "NVIDIA-NeMo/Curator 星数(近 21 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1820 --> 1885
+    line [1839, 1843, 1845, 1825, 1856, 1857, 1859, 1860, 1861, 1859, 1860, 1861, 1863, 1866, 1868, 1872, 1876, 1877, 1878, 1879, 1880]
 ```
 
-2026-10-29 1,831 → 2026-12-01 1,879（+48）
+2026-10-30 1,839 → 2026-12-02 1,880（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0f38e3a04c64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `23a7d745c594` · [字段定义](../../DATASET.md)*

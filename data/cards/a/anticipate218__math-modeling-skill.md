@@ -1,6 +1,6 @@
 # anticipate218/math-modeling-skill
 
-⭐ 60 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/anticipate218/math-modeling-skill) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/anticipate218/math-modeling-skill) · 个人维护 · 中文 README
 
 **给 AI 助手的数学建模竞赛技能包：选题建模到论文合规全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anticipate218/math-modeling-skill 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 53 --> 61
-    line [55, 56, 54, 59, 60, 60]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 53 --> 62
+    line [55, 56, 54, 59, 60, 61]
 ```
 
-2026-10-29 55 → 2026-12-01 60（+5）
+2026-10-30 55 → 2026-12-02 61（+6）
 
 
 ---

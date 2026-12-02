@@ -1,6 +1,6 @@
 # AEmotionStudio/ComfyUI-FFMPEGA
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-FFMPEGA) · [官网](https://aemotionstudio.org/) · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/AEmotionStudio/ComfyUI-FFMPEGA) · [官网](https://aemotionstudio.org/) · 组织维护
 
 **ComfyUI 自然语言视频编辑节点套件：AI 生成 FFmpeg 流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AEmotionStudio/ComfyUI-FFMPEGA 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 17 --> 21
+    line [19, 18, 19, 20]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 20（+1）
 
 
 ---

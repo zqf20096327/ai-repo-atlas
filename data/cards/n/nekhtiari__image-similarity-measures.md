@@ -1,6 +1,6 @@
 # nekhtiari/image-similarity-measures
 
-⭐ 649 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/nekhtiari/image-similarity-measures) · 组织维护
+⭐ 650 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/nekhtiari/image-similarity-measures) · 组织维护
 
 **Python 包与命令行工具：八种指标度量两图像相似度**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nekhtiari/image-similarity-measures 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 648 --> 650
-    line [649, 649]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 648 --> 651
+    line [649, 650]
 ```
 
-2026-10-29 649 → 2026-12-01 649（+0）
+2026-10-30 649 → 2026-12-02 650（+1）
 
 
 ---

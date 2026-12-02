@@ -1,6 +1,6 @@
 # kirinonakar/AItranslator
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/kirinonakar/AItranslator) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kirinonakar/AItranslator) · 个人维护
 
 **桌面端文本翻译与摘要应用，接入本地/云端 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kirinonakar/AItranslator 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 13 --> 16
     line [15, 14, 15, 15]
 ```
 
-2026-10-29 15 → 2026-12-01 15（+0）
+2026-10-30 15 → 2026-12-02 15（+0）
 
 
 ---

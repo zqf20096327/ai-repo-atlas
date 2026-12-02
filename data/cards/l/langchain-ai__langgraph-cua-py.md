@@ -1,6 +1,6 @@
 # langchain-ai/langgraph-cua-py
 
-⭐ 219 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langchain-ai/langgraph-cua-py) · 组织维护
+⭐ 219 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langchain-ai/langgraph-cua-py) · 组织维护
 
 **基于 LangGraph 的计算机使用代理（CUA）Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langgraph-cua-py 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 216 --> 220
     line [218, 217, 218, 219, 219]
 ```
 
-2026-10-29 218 → 2026-12-01 219（+1）
+2026-10-30 218 → 2026-12-02 219（+1）
 
 
 ---

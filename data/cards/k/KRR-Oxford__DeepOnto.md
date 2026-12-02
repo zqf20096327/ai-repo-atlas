@@ -1,6 +1,6 @@
 # KRR-Oxford/DeepOnto
 
-⭐ 333 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/KRR-Oxford/DeepOnto) · [官网](https://krr-oxford.github.io/DeepOnto/) · 组织维护
+⭐ 334 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/KRR-Oxford/DeepOnto) · [官网](https://krr-oxford.github.io/DeepOnto/) · 组织维护
 
 **面向本体工程的深度学习 Python 包：本体处理与匹配/推理工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KRR-Oxford/DeepOnto 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 324 --> 334
-    line [327, 328, 325, 328, 330, 331, 332, 333, 333]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 324 --> 335
+    line [327, 328, 325, 328, 330, 331, 332, 333, 334]
 ```
 
-2026-10-29 327 → 2026-12-01 333（+6）
+2026-10-30 327 → 2026-12-02 334（+7）
 
 
 ---

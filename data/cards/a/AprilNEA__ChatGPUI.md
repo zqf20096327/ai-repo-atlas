@@ -1,6 +1,6 @@
 # AprilNEA/ChatGPUI
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-06-25 · [GitHub](https://github.com/AprilNEA/ChatGPUI) · 个人维护
+⭐ 40 · Rust · NOASSERTION · 推送 2026-06-25 · [GitHub](https://github.com/AprilNEA/ChatGPUI) · 个人维护
 
 **基于 GPUI 的 GPU 加速原生 LLM 聊天客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AprilNEA/ChatGPUI 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-02"]
     y-axis "stars" 37 --> 41
-    line [39, 40, 39, 38, 39, 39]
+    line [39, 40, 39, 38, 39, 40]
 ```
 
-2026-10-29 39 → 2026-12-01 39（+0）
+2026-10-30 39 → 2026-12-02 40（+1）
 
 
 ---

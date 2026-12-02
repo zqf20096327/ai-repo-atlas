@@ -1,6 +1,6 @@
 # KunalSiyag/gridfall
 
-⭐ 5 · GDScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/KunalSiyag/gridfall) · [官网](https://kunalsiyag.github.io/gridfall/) · 个人维护
+⭐ 5 · GDScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KunalSiyag/gridfall) · [官网](https://kunalsiyag.github.io/gridfall/) · 个人维护
 
 **由 5 个 AI 市长与约 100 个 AI 居民驱动的 SimCity 式城市模拟**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KunalSiyag/gridfall 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 3, 5, 5]
 ```
 
-2026-10-29 3 → 2026-12-01 5（+2）
+2026-10-30 3 → 2026-12-02 5（+2）
 
 
 ---

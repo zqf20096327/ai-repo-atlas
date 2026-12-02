@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-calendar
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/STARDUSTLC666/dsh-calendar) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/STARDUSTLC666/dsh-calendar) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的原生日历工作台插件：排期找空档并安全写入 CalDAV**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-calendar 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-12-01 11（+1）
+2026-11-28 10 → 2026-12-02 11（+1）
 
 
 ---

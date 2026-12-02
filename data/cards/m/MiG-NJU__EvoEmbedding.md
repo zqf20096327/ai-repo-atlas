@@ -1,6 +1,6 @@
 # MiG-NJU/EvoEmbedding
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/MiG-NJU/EvoEmbedding) · [官网](https://MIG-NJU.github.io/EvoEmbedding/) · 组织维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/MiG-NJU/EvoEmbedding) · [官网](https://MIG-NJU.github.io/EvoEmbedding/) · 组织维护
 
 **可演化嵌入模型：为长上下文检索与Agent记忆生成上下文感知表示**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MiG-NJU/EvoEmbedding 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-10-29 58 → 2026-12-01 58（+0）
+2026-10-30 58 → 2026-12-02 59（+1）
 
 
 ---

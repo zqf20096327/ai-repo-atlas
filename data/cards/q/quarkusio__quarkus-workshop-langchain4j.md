@@ -1,6 +1,6 @@
 # quarkusio/quarkus-workshop-langchain4j
 
-⭐ 118 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/quarkusio/quarkus-workshop-langchain4j) · [官网](http://quarkus.io/quarkus-workshop-langchain4j/) · 组织维护
+⭐ 118 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/quarkusio/quarkus-workshop-langchain4j) · [官网](http://quarkus.io/quarkus-workshop-langchain4j/) · 组织维护
 
 **Java 开发者学习用 Quarkus+LangChain4j 构建 AI 应用的工作坊教程**
 
@@ -44,12 +44,12 @@ Quarkus 官方 LangChain4j 工作坊教程：通过分步骤的练习，教 Java
 ```mermaid
 xychart-beta
     title "quarkusio/quarkus-workshop-langchain4j 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-02"]
     y-axis "stars" 111 --> 119
     line [112, 113, 114, 116, 117, 118, 118]
 ```
 
-2026-10-29 112 → 2026-12-01 118（+6）
+2026-10-30 112 → 2026-12-02 118（+6）
 
 
 ---

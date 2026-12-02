@@ -1,6 +1,6 @@
 # Deibler/edmund-harness
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Deibler/edmund-harness) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Deibler/edmund-harness) · 个人维护
 
 **把 Claude Code/Codex 变成亲友可 iMessage 联系的私人助手守护进程**
 
@@ -45,13 +45,13 @@ macOS 守护进程，将 Claude Code 或 Codex CLI 封装为可通过 iMessage �
 
 ```mermaid
 xychart-beta
-    title "Deibler/edmund-harness 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-11-01", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 13 --> 25
-    line [14, 20, 21, 22, 24, 24]
+    title "Deibler/edmund-harness 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-01", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 24, 24]
 ```
 
-2026-10-27 14 → 2026-12-01 24（+10）
+2026-10-28 20 → 2026-12-02 24（+4）
 
 
 ---

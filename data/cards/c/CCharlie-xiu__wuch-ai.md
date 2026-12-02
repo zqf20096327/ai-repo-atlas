@@ -1,6 +1,6 @@
 # CCharlie-xiu/wuch-ai
 
-⭐ 101 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
+⭐ 101 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CCharlie-xiu/wuch-ai) · [官网](https://wuch-ai.net) · 个人维护 · 中文 README
 
 **对话生成可交互画布 UI 的 Web 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CCharlie-xiu/wuch-ai 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "CCharlie-xiu/wuch-ai 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 5 --> 109
-    line [39, 49, 64, 71, 82, 13, 101, 101]
+    line [49, 64, 71, 82, 13, 101, 101]
 ```
 
-2026-10-29 39 → 2026-12-01 101（+62）
+2026-10-30 49 → 2026-12-02 101（+52）
 
 
 ---

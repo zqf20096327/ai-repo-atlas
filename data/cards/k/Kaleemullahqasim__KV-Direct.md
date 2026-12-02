@@ -1,6 +1,6 @@
 # Kaleemullahqasim/KV-Direct
 
-⭐ 11 · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Kaleemullahqasim/KV-Direct) · 组织维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-08-12 · [GitHub](https://github.com/Kaleemullahqasim/KV-Direct) · [官网](https://kaleemullahqasim.github.io) · 组织维护 · 中文 README
 
 **用残差流检查点替代 KV 缓存的有界内存推理研究论文**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Kaleemullahqasim/KV-Direct 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-14", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

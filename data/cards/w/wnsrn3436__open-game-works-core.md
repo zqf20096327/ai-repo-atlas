@@ -1,6 +1,6 @@
 # wnsrn3436/open-game-works-core
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/wnsrn3436/open-game-works-core) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/wnsrn3436/open-game-works-core) · 个人维护 · 中文 README
 
 **让 AI agent 在预置 core 上开发商业级服务器-客户端游戏的 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wnsrn3436/open-game-works-core 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 11 --> 25
-    line [22, 12, 23, 24, 24]
+    line [22, 12, 23, 24, 23]
 ```
 
-2026-10-29 22 → 2026-12-01 24（+2）
+2026-10-30 22 → 2026-12-02 23（+1）
 
 
 ---

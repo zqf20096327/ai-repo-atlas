@@ -1,6 +1,6 @@
 # Neal006/deja
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Neal006/deja) · [官网](https://www.npmjs.com/package/dejactx) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Neal006/deja) · [官网](https://www.npmjs.com/package/dejactx) · 个人维护
 
 **给编码 agent 的本地代理：去重旧上下文并按成本模型逐出，降低 token 账单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Neal006/deja 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-12-02"]
     y-axis "stars" 9 --> 16
-    line [10, 11, 13, 14, 15, 15]
+    line [10, 11, 13, 14, 15, 14]
 ```
 
-2026-11-10 10 → 2026-12-01 15（+5）
+2026-11-10 10 → 2026-12-02 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # openticketai/open-ticket-ai
 
-⭐ 10 · Python · LGPL-2.1 · 推送 2026-09-18 · [GitHub](https://github.com/openticketai/open-ticket-ai) · [官网](https://openticketai.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向客服团队的开源工单 AI 分类与路由引擎**
 
@@ -11,7 +11,7 @@ on-premise 的工单自动化引擎，接入工单系统，通过机器学习自
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

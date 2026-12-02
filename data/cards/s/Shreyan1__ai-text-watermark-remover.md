@@ -1,6 +1,6 @@
 # Shreyan1/ai-text-watermark-remover
 
-⭐ 28 · Python · 推送 2026-08-16 · [GitHub](https://github.com/Shreyan1/ai-text-watermark-remover) · 个人维护
+⭐ 29 · Python · 推送 2026-08-16 · [GitHub](https://github.com/Shreyan1/ai-text-watermark-remover) · 个人维护
 
 **本地去除 AI 文本水印（SynthID-Text/KGW/Unigram）的命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shreyan1/ai-text-watermark-remover 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 16 --> 29
-    line [19, 20, 17, 24, 25, 26, 27, 28, 28]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 16 --> 30
+    line [19, 20, 17, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-10-29 19 → 2026-12-01 28（+9）
+2026-10-30 19 → 2026-12-02 29（+10）
 
 
 ---

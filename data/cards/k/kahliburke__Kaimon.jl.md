@@ -1,6 +1,6 @@
 # kahliburke/Kaimon.jl
 
-⭐ 73 · Julia · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kahliburke/Kaimon.jl) · [官网](https://kahliburke.github.io/Kaimon.jl/dev/) · 个人维护
+⭐ 73 · Julia · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kahliburke/Kaimon.jl) · [官网](https://kahliburke.github.io/Kaimon.jl/dev/) · 个人维护
 
 **让 AI agent 通过 MCP 全面操作 Julia 运行时的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kahliburke/Kaimon.jl 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-01"]
+    title "kahliburke/Kaimon.jl 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-02"]
     y-axis "stars" 57 --> 74
-    line [61, 63, 58, 66, 67, 68, 69, 71, 72, 73, 73]
+    line [63, 58, 66, 67, 68, 69, 71, 72, 73, 73]
 ```
 
-2026-10-29 61 → 2026-12-01 73（+12）
+2026-10-30 63 → 2026-12-02 73（+10）
 
 
 ---

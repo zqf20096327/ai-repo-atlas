@@ -1,6 +1,6 @@
 # guillermina-gatti/manual-operaciones
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/guillermina-gatti/manual-operaciones) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **企业内部操作手册平台，RAG 助手引用内部文档作答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

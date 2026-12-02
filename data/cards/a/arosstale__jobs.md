@@ -1,6 +1,6 @@
 # arosstale/jobs
 
-⭐ 69 · HTML · 推送 2026-03-17 · [GitHub](https://github.com/arosstale/jobs) · [官网](https://arosstale.github.io/jobs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 BLS 数据与 LLM 评估美国 342 种职业的 AI 暴露度可视化**
 

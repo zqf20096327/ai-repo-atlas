@@ -1,6 +1,6 @@
 # wccjitou-lgtm/openvsp-ai-r2
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/wccjitou-lgtm/openvsp-ai-r2) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/wccjitou-lgtm/openvsp-ai-r2) · 个人维护 · 中文 README
 
 **基于 OpenVSP 的简体中文 AI 辅助飞行器概念设计原型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wccjitou-lgtm/openvsp-ai-r2 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-01 3（+0）
+2026-11-26 3 → 2026-12-02 4（+1）
 
 
 ---

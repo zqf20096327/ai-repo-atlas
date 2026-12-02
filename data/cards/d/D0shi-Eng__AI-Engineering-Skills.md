@@ -1,6 +1,6 @@
 # D0shi-Eng/AI-Engineering-Skills
 
-⭐ 3 · Python · 推送 2026-11-28 · [GitHub](https://github.com/D0shi-Eng/AI-Engineering-Skills) · 个人维护
+⭐ 4 · Python · 推送 2026-11-28 · [GitHub](https://github.com/D0shi-Eng/AI-Engineering-Skills) · 个人维护
 
 **为 Claude 提供的 300 个跨 15 个工程领域的 Agent Skills 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "D0shi-Eng/AI-Engineering-Skills 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 4（+1）
 
 
 ---

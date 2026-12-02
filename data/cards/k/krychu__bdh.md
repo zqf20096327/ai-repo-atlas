@@ -1,6 +1,6 @@
 # krychu/bdh
 
-⭐ 18 · Python · 推送 2025-12-04 · [GitHub](https://github.com/krychu/bdh) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **BDH 论文的 PyTorch 教学实现：寻路任务演示与推理可视化**
 

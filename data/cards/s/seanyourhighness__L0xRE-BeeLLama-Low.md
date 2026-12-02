@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-BeeLLama-Low
 
-⭐ 24 · Cuda · 推送 2026-11-26 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
+⭐ 25 · Cuda · 推送 2026-11-26 · [GitHub](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low) · [官网](https://github.com/seanyourhighness/L0xRE-BeeLLama-Low/releases/latest) · 个人维护
 
 **面向 RTX 30/40/50 显卡用户的本地 LLM 运行时与模型包**
 
@@ -45,12 +45,12 @@ L0xRE 是一个在 Linux 与 Windows 上运行的本地推理运行时，捆绑 
 ```mermaid
 xychart-beta
     title "seanyourhighness/L0xRE-BeeLLama-Low 星数(近 9 点)"
-    x-axis ["2026-10-18", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1 --> 26
-    line [3, 4, 18, 19, 21, 22, 23, 24, 24]
+    x-axis ["2026-10-18", "2026-11-08", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1 --> 27
+    line [3, 4, 18, 19, 21, 22, 23, 24, 25]
 ```
 
-2026-10-18 3 → 2026-12-01 24（+21）
+2026-10-18 3 → 2026-12-02 25（+22）
 
 
 ---

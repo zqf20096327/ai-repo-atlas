@@ -1,6 +1,6 @@
 # songguomix/ConeCode
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/songguomix/ConeCode) · [官网](https://github.com/songguomix/ConeCode/releases/latest) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/songguomix/ConeCode) · [官网](https://github.com/songguomix/ConeCode/releases/latest) · 个人维护 · 中文 README
 
 **面向 AI 编码代理的桌面工作台，含受限证据驱动的自我改进（RSI）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "songguomix/ConeCode 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-12-01"]
+    title "songguomix/ConeCode 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-12-02"]
     y-axis "stars" 13 --> 34
-    line [18, 19, 14, 24, 25, 27, 32, 33, 33]
+    line [19, 14, 24, 25, 27, 32, 33, 33]
 ```
 
-2026-10-29 18 → 2026-12-01 33（+15）
+2026-10-30 19 → 2026-12-02 33（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # aws-samples/aws-ai-ml-workshop-kr
 
-⭐ 307 · Jupyter Notebook · MIT-0 · 推送 2026-08-04 · [GitHub](https://github.com/aws-samples/aws-ai-ml-workshop-kr) · 组织维护
+⭐ 307 · Jupyter Notebook · MIT-0 · 推送 2026-11-29 · [GitHub](https://github.com/aws-samples/aws-ai-ml-workshop-kr) · 组织维护
 
 **AWS 韩语 AI/ML 实操工作坊示例集合**
 
@@ -44,12 +44,12 @@ AWS 官方 samples 组织维护的韩文本地化 AI/ML 工作坊材料仓库，
 ```mermaid
 xychart-beta
     title "aws-samples/aws-ai-ml-workshop-kr 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 306 --> 308
     line [307, 307]
 ```
 
-2026-10-29 307 → 2026-12-01 307（+0）
+2026-10-30 307 → 2026-12-02 307（+0）
 
 
 ---

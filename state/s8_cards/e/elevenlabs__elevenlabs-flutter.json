@@ -1,1 +1,77 @@
-{"fn": "elevenlabs/elevenlabs-flutter", "sha": "74958d648531", "source": "readme", "identity": {"one_liner": "给 Flutter 开发者接入 ElevenAgents 语音对话会话的官方 SDK", "review": "ElevenLabs 官方 Flutter SDK，封装与 ElevenAgents 的实时双向语音会话：通过 LiveKit WebRTC 传输音频，支持文本消息、会话状态回调、响应评分反馈、客户端工具注册（供 agent 调用设备端函数）以及按会话覆盖配置。公共 agent 用 agent ID 启动会话，私有 agent 需后端用 API key 生成会话令牌。支持自定义端点的区域部署（数据驻留），平台支持 Android API 21+ 与 iOS 13+。", "highlights": ["基于 LiveKit WebRTC 的实时全双工语音流", "客户端工具注册机制：agent 可调用设备端函数", "ChangeNotifier 响应式状态管理与细粒度事件回调", "自定义端点支持区域部署与数据驻留"], "use_cases": ["在 Flutter 应用中集成与 ElevenLabs agent 的语音对话", "让 agent 调用手机端能力（如获取定位）完成设备侧操作", "需要区域端点部署以满足数据驻留要求的语音应用"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["语音对话", "Flutter SDK", "Conversational AI", "实时通信"], "domain": "语音 AI / 客户端 SDK", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "company", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L8: Official Flutter SDK for ElevenAgents. Build voice-enabled applications with real-time bidirectional audio communication", "L14: - **Client Tools** - Register device-side functions that agents can invoke", "L122: For private agents, generate a conversation token from your backend and pass it to the SDK:"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-01", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "elevenlabs/elevenlabs-flutter",
+ "sha": "74958d648531",
+ "source": "readme",
+ "identity": {
+  "one_liner": "给 Flutter 开发者接入 ElevenAgents 语音对话会话的官方 SDK",
+  "review": "ElevenLabs 官方 Flutter SDK，封装与 ElevenAgents 的实时双向语音会话：通过 LiveKit WebRTC 传输音频，支持文本消息、会话状态回调、响应评分反馈、客户端工具注册（供 agent 调用设备端函数）以及按会话覆盖配置。公共 agent 用 agent ID 启动会话，私有 agent 需后端用 API key 生成会话令牌。支持自定义端点的区域部署（数据驻留），平台支持 Android API 21+ 与 iOS 13+。",
+  "highlights": [
+   "基于 LiveKit WebRTC 的实时全双工语音流",
+   "客户端工具注册机制：agent 可调用设备端函数",
+   "ChangeNotifier 响应式状态管理与细粒度事件回调",
+   "自定义端点支持区域部署与数据驻留"
+  ],
+  "use_cases": [
+   "在 Flutter 应用中集成与 ElevenLabs agent 的语音对话",
+   "让 agent 调用手机端能力（如获取定位）完成设备侧操作",
+   "需要区域端点部署以满足数据驻留要求的语音应用"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "语音对话",
+   "Flutter SDK",
+   "Conversational AI",
+   "实时通信"
+  ],
+  "domain": "对话与助手",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "voice-agent"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "company",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L8: Official Flutter SDK for ElevenAgents. Build voice-enabled applications with real-time bidirectional audio communication",
+   "L14: - **Client Tools** - Register device-side functions that agents can invoke",
+   "L122: For private agents, generate a conversation token from your backend and pass it to the SDK:"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-01",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

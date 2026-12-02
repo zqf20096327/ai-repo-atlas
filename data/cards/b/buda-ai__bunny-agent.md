@@ -1,6 +1,6 @@
 # buda-ai/bunny-agent
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/buda-ai/bunny-agent) · [官网](https://sandagent.dev/  ) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/buda-ai/bunny-agent) · [官网](https://sandagent.dev/  ) · 组织维护
 
 **多模型编程 agent CLI/SDK：本地或远程沙箱执行编码任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "buda-ai/bunny-agent 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-10-29 29 → 2026-12-01 29（+0）
+2026-10-30 29 → 2026-12-02 29（+0）
 
 
 ---

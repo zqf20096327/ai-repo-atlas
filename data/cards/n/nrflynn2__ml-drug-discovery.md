@@ -1,6 +1,6 @@
 # nrflynn2/ml-drug-discovery
 
-⭐ 125 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/nrflynn2/ml-drug-discovery) · [官网](https://www.manning.com/books/machine-learning-for-drug-discovery) · 个人维护
+⭐ 126 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/nrflynn2/ml-drug-discovery) · [官网](https://www.manning.com/books/machine-learning-for-drug-discovery) · 个人维护
 
 **《Machine Learning for Drug Discovery》图书配套代码与数据仓库**
 
@@ -45,12 +45,12 @@ Manning 出版书籍 Build AI Drug Discovery Pipelines 的官方配套仓库，�
 ```mermaid
 xychart-beta
     title "nrflynn2/ml-drug-discovery 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-27", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 111 --> 126
-    line [114, 116, 117, 112, 119, 120, 121, 122, 123, 124, 125, 125]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-27", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 111 --> 127
+    line [114, 116, 117, 112, 119, 120, 121, 122, 123, 124, 125, 126]
 ```
 
-2026-10-29 114 → 2026-12-01 125（+11）
+2026-10-30 114 → 2026-12-02 126（+12）
 
 
 ---

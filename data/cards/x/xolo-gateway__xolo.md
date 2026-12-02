@@ -1,6 +1,6 @@
 # xolo-gateway/xolo
 
-⭐ 10 · Go · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/xolo-gateway/xolo) · [官网](https://xolo-gateway.org/) · 组织维护
+⭐ 10 · Go · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/xolo-gateway/xolo) · [官网](https://xolo-gateway.org/) · 组织维护
 
 **企业级 LLM 网关：认证、代理、配额与用量监控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xolo-gateway/xolo 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-29 10 → 2026-12-01 10（+0）
+2026-11-29 10 → 2026-12-02 10（+0）
 
 
 ---

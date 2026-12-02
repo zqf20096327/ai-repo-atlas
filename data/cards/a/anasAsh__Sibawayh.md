@@ -1,6 +1,6 @@
 # anasAsh/Sibawayh
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/anasAsh/Sibawayh) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/anasAsh/Sibawayh) · 个人维护
 
 **让 AI agent 写出规范阿拉伯语并在回答前自查的技能与校对器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anasAsh/Sibawayh 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02"]
     y-axis "stars" 6 --> 11
     line [7, 9, 10, 10]
 ```
 
-2026-11-23 7 → 2026-12-01 10（+3）
+2026-11-23 7 → 2026-12-02 10（+3）
 
 
 ---

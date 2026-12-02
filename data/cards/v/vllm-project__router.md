@@ -1,10 +1,10 @@
 # vllm-project/router
 
-⭐ 540 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/vllm-project/router) · 组织维护
+⭐ 545 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/vllm-project/router) · 组织维护
 
-**vLLM 大规模部署的请求路由与负载均衡器**
+**为 vLLM 大规模部署提供请求路由与负载均衡的组件**
 
-面向 vLLM 大规模部署的轻量请求转发系统，以 Rust 实现并提供 Python 包。核心机制包括多种负载均衡算法（kv_aware、cache-aware、consistent_hash、round robin 等）、prefill/decode 分离路由（支持 NIXL、NCCL、Mooncake 连接器）、Kubernetes 服务发现、熔断器、指数退避重试、Prometheus 指标，以及可加载 WASM 中间件插件的 OnRequest 钩子。面向运维 vLLM 集群的工程师使用。
+vLLM 官方生态中的请求转发系统，面向 vLLM 大规模部署场景，提供多种负载均衡算法（kv-aware、cache-aware、一致性哈希、round robin 等）、prefill/decode 分离路由、Kubernetes 原生服务发现与健康监控，并内置熔断器、指数退避重试、Prometheus 指标端点。以 Rust 实现，提供 PyPI 包与 cargo 源码构建两种获取方式，支持 WASM 中间件插件与 gRPC worker 路由。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多种负载均衡算法：kv_aware、cache-aware、consistent_hash 等
-- prefill/decode 分离路由，支持 NIXL/NCCL/Mooncake 连接器
-- Kubernetes 原生服务发现与健康监控
-- 熔断器、重试逻辑与 Prometheus 指标端点
+- kv-aware/cache-aware/一致性哈希等 6 种负载均衡算法
+- prefill/decode 分离架构的专门路由，支持 NIXL/NCCL/Mooncake 连接器
+- Kubernetes 原生服务发现与 worker 健康监控
+- 熔断器、重试与 Prometheus 指标等运维能力
 
 ## 适用场景
 
-- 为多副本 vLLM 集群做请求分发与会话亲和
+- 为多副本 vLLM 推理集群做统一入口与请求分发
 - 部署 prefill/decode 分离的推理架构
-- 在 Kubernetes 中自动发现并管理 vLLM worker
-- 为推理服务增加熔断、重试与指标采集
+- 在 Kubernetes 中自动发现并管理 vLLM worker 节点
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: A high-performance and light-weight request forwarding system for vLLM large scale deployments, providing advanced l
-> L10: - **Load Balancing**: Multiple algorithms (`kv_aware`, cache-aware, power of two, consistent hashing, random, round
+> L10: - **Load Balancing**: Multiple algorithms (kv-aware, cache-aware, power of two, consistent hashing, random, round r
 > L13: - **Service Discovery**: Kubernetes-native worker management and health monitoring
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vllm-project/router 星数(近 20 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 478 --> 545
-    line [487, 490, 491, 483, 504, 509, 511, 512, 517, 518, 519, 520, 521, 523, 527, 528, 530, 539, 540, 540]
+    title "vllm-project/router 星数(近 19 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 477 --> 551
+    line [490, 491, 483, 504, 509, 511, 512, 517, 518, 519, 520, 521, 523, 527, 528, 530, 539, 540, 545]
 ```
 
-2026-10-29 487 → 2026-12-01 540（+53）
+2026-10-30 490 → 2026-12-02 545（+55）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2ca632e25006` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `654f2a0575e6` · [字段定义](../../DATASET.md)*

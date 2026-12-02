@@ -1,6 +1,6 @@
 # yoheinakajima/activegraph
 
-⭐ 711 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/yoheinakajima/activegraph) · [官网](https://activegraph.ai) · 个人维护
+⭐ 712 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/yoheinakajima/activegraph) · [官网](https://activegraph.ai) · 个人维护
 
 **事件溯源图运行时：为长时运行、可审计的 agent 提供框架**
 
@@ -45,12 +45,12 @@ Python 编写的反应式图运行时与 agent 构建框架：以对象+类型�
 ```mermaid
 xychart-beta
     title "yoheinakajima/activegraph 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 706 --> 712
-    line [708, 707, 708, 707, 708, 709, 710, 711, 711]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 706 --> 713
+    line [708, 707, 708, 707, 708, 709, 710, 711, 712]
 ```
 
-2026-10-29 708 → 2026-12-01 711（+3）
+2026-10-30 708 → 2026-12-02 712（+4）
 
 
 ---

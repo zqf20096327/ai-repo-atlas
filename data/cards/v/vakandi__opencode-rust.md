@@ -1,6 +1,6 @@
 # vakandi/opencode-rust
 
-⭐ 17 · Rust · MIT · 推送 2026-10-30 · [GitHub](https://github.com/vakandi/opencode-rust) · [官网](https://vakandi.github.io/opencode-rust/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-10-30 · [GitHub](https://github.com/vakandi/opencode-rust) · [官网](https://vakandi.github.io/opencode-rust/) · 个人维护
 
 **Rust 实现的开源 AI 编码代理，CLI/TUI/HTTP 服务**
 
@@ -45,12 +45,12 @@ OpenCode 的 Rust 实现，提供 CLI、TUI 与 HTTP server 三种形态，统�
 ```mermaid
 xychart-beta
     title "vakandi/opencode-rust 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 11 --> 55
-    line [52, 39, 18, 14, 15, 16, 17, 17]
+    line [52, 39, 18, 14, 15, 16, 17, 18]
 ```
 
-2026-10-29 52 → 2026-12-01 17（-35）
+2026-10-30 52 → 2026-12-02 18（-34）
 
 
 ---

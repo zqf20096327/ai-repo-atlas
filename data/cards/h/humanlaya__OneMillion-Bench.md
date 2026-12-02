@@ -1,6 +1,6 @@
 # humanlaya/OneMillion-Bench
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/humanlaya/OneMillion-Bench) · [官网](https://openreview.net/forum?id=2gAr3pMVHH) · 组织维护 · 中文 README
+⭐ 55 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/humanlaya/OneMillion-Bench) · [官网](https://openreview.net/forum?id=2gAr3pMVHH) · 组织维护 · 中文 README
 
 **语言 Agent 专业领域能力评测基准：数据集+CLI 工具+自动评分**
 
@@ -46,12 +46,12 @@ NeurIPS 2026 论文配套的评测工具与数据集：覆盖医疗、金融、�
 ```mermaid
 xychart-beta
     title "humanlaya/OneMillion-Bench 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 54 --> 57
-    line [56, 55, 56, 56]
+    line [56, 55, 56, 55]
 ```
 
-2026-10-29 56 → 2026-12-01 56（+0）
+2026-10-30 56 → 2026-12-02 55（-1）
 
 
 ---

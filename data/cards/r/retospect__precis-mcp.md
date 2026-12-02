@@ -1,6 +1,6 @@
 # retospect/precis-mcp
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/retospect/precis-mcp) · [官网](https://pypi.org/project/precis-mcp/) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/retospect/precis-mcp) · [官网](https://pypi.org/project/precis-mcp/) · 个人维护
 
 **面向 LLM agent 的 MCP 服务器：读文献写论文并做模拟**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "retospect/precis-mcp 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-08", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 10 --> 15
     line [11, 13, 14, 13, 13]
 ```
 
-2026-11-08 11 → 2026-12-01 13（+2）
+2026-11-08 11 → 2026-12-02 13（+2）
 
 
 ---

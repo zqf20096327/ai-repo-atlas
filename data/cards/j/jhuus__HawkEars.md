@@ -1,6 +1,6 @@
 # jhuus/HawkEars
 
-⭐ 18 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jhuus/HawkEars) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jhuus/HawkEars) · 个人维护
 
 **音频鸟类与两栖类声音识别的桌面/CLI 分析工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jhuus/HawkEars 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-11", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-11-25", "2026-12-02"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-10-29 15 → 2026-12-01 18（+3）
+2026-10-30 15 → 2026-12-02 18（+3）
 
 
 ---

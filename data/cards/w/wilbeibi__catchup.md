@@ -1,6 +1,6 @@
 # wilbeibi/catchup
 
-⭐ 85 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
+⭐ 85 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
 **本地优先 CLI：在编码 Agent 间交接并恢复会话上下文**
 
@@ -44,13 +44,13 @@ catchup 是一个本地优先的 CLI 工具，用于在 AI 编码 Agent 之间�
 
 ```mermaid
 xychart-beta
-    title "wilbeibi/catchup 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-01"]
+    title "wilbeibi/catchup 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
     y-axis "stars" 78 --> 86
-    line [80, 81, 79, 83, 84, 85, 85]
+    line [81, 79, 83, 84, 85, 85]
 ```
 
-2026-10-29 80 → 2026-12-01 85（+5）
+2026-10-30 81 → 2026-12-02 85（+4）
 
 
 ---

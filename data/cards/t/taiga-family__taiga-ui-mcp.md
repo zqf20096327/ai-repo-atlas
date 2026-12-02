@@ -1,6 +1,6 @@
 # taiga-family/taiga-ui-mcp
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/taiga-family/taiga-ui-mcp) · [官网](https://www.npmjs.com/package/@taiga-ui/mcp) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/taiga-family/taiga-ui-mcp) · [官网](https://www.npmjs.com/package/@taiga-ui/mcp) · 组织维护
 
 **为 AI 助手提供 Taiga UI 组件文档检索的 MCP 服务器**
 
@@ -44,12 +44,12 @@ Taiga UI 家族维护的 Model Context Protocol 服务器，面向使用 Taiga U
 ```mermaid
 xychart-beta
     title "taiga-family/taiga-ui-mcp 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-20", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-20", "2026-11-28", "2026-12-02"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-10-29 15 → 2026-12-01 17（+2）
+2026-10-30 15 → 2026-12-02 17（+2）
 
 
 ---

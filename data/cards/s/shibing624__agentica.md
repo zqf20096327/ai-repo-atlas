@@ -1,10 +1,10 @@
 # shibing624/agentica
 
-⭐ 368 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/shibing624/agentica) · [官网](https://shibing624.github.io/agentica/) · 个人维护 · 中文 README
+⭐ 368 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/shibing624/agentica) · [官网](https://shibing624.github.io/agentica/) · 个人维护 · 中文 README
 
-**个人多端 AI Agent 工作台：多会话协作、持久记忆与技能自进化**
+**开发者与个人用户的多端 AI Agent 工作台与框架**
 
-以多种形态提供的 AI Agent 框架与工作台：桌面应用（macOS/Windows/Linux）、CLI 终端、本地 Web、IM（微信/飞书/Telegram 等）远程接入，以及 Python 与 TypeScript SDK 用于嵌入自建服务。核心机制包括子任务派生与后台进程、长期记忆自动记录、经验沉淀为可复用 Skill、上下文满窗时的换窗与压缩策略。数据与记忆存于本地。对多家模型厂商适配，会话内可切换模型，Apache 2.0 协议。
+运行在本机的 AI Agent 工作台与框架，提供桌面端、CLI、本地 Web、IM（微信/飞书/Telegram 等）四种使用入口，并发布 Python SDK（PyPI `agentica`）与 npm SDK（`@agentica-ai/sdk`）。核心机制包括：子任务派生与后台进程、多终端共享本地记忆、经验沉淀为可复用 Skill 的自进化、长会话的上下文压缩与换窗交接。对 DeepSeek、智谱、通义千问、Kimi、豆包及 OpenAI、Claude 等模型做适配并支持会话内切换。Apache 2.0 协议，桌面端提供 macOS/Windows/Linux 安装包。README 中的对比表与基准分数属项目自述，未经第三方核验。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Desktop/CLI/Web/IM 多端共用本地记忆、技能与会话记录
-- 子任务派生、后台执行与 Worktree 分支隔离的多会话协作
-- 长期记忆自动记录与经验沉淀为可复用 Skill
-- Python SDK (agentica) 与 npm (@agentica-ai/sdk) 二次开发
+- 多终端入口（Desktop/CLI/Web/IM）共享同一套本地记忆与技能
+- Agent 派生只读子任务与后台进程，`/worktree` 分支隔离多会话并行
+- 长期记忆自动记录，经验沉淀为可复用 Skill
+- 提供 Python 与 TypeScript SDK 供二次开发
 
 ## 适用场景
 
-- 在终端和桌面端用多个 Agent 并行处理编码任务
-- 通过手机微信远程查看和指挥电脑上运行的任务
-- 在自己的 Python/Node 服务中嵌入 Agent 能力
+- 在终端里用多个会话并行写代码、查 Bug
+- 通过微信/Telegram 在手机上远程指挥电脑上的任务
+- 把 Agent 嵌入自己的 Python 或 Node 服务
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  跑在你自己电脑上的全能 AI 工作台。 桌面端、CLI 终端、本地网页、手机微信随时开干，记忆与技能越用越熟 —— 同时提供 Python & TypeScript SDK。
 > L34: |**🐍 Python SDK & 📦 npm SDK**|把 Agent 嵌入你自己的 Python 服务或 Node / TypeScript 应用|Python 5 分钟上手 · TypeScript SDK (`@agen
-> L126: 软件本身。同一套 agent harness，既是本机工作台（Desktop、CLI、Web、IM），也是可嵌入线上服务的 Python 与 TypeScript SDK：
+> L79: |**模型选择**|✅ 多厂商自由切换（国产 / 海外 / 本地 Ollama）|仅 Claude|仅 OpenAI|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "shibing624/agentica 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-27", "2026-12-02"]
     y-axis "stars" 356 --> 369
     line [359, 357, 360, 363, 364, 365, 366, 367, 368, 368]
 ```
 
-2026-10-29 359 → 2026-12-01 368（+9）
+2026-10-30 359 → 2026-12-02 368（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `36a3044fa464` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `a2470e9d87d5` · [字段定义](../../DATASET.md)*

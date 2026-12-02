@@ -1,6 +1,6 @@
 # raamonp/rl-gym-orchestrator
 
-⭐ 55 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/raamonp/rl-gym-orchestrator) · 组织维护
+⭐ 55 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/raamonp/rl-gym-orchestrator) · 组织维护
 
 **面向 LLM 的强化学习微调框架，生成式训练环境+多维奖励塑形**
 
@@ -46,12 +46,12 @@ ReasonForge 是一个用于语言模型强化学习微调的研究框架，围�
 ```mermaid
 xychart-beta
     title "raamonp/rl-gym-orchestrator 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-10-29 55 → 2026-12-01 55（+0）
+2026-10-30 55 → 2026-12-02 55（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HUBioDataLab/DrugGEN
 
-⭐ 108 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/HUBioDataLab/DrugGEN) · 组织维护
+⭐ 109 · Python · GPL-3.0 · 推送 2026-08-11 · [GitHub](https://github.com/HUBioDataLab/DrugGEN) · 组织维护
 
 **面向特定靶蛋白的药物分子从头生成系统（图Transformer GAN）**
 
@@ -45,12 +45,12 @@ DrugGEN 是端到端生成式模型：将分子表示为图，用含图 Transfor
 ```mermaid
 xychart-beta
     title "HUBioDataLab/DrugGEN 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 104 --> 109
-    line [105, 107, 108, 108]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 104 --> 110
+    line [105, 107, 108, 109]
 ```
 
-2026-10-29 105 → 2026-12-01 108（+3）
+2026-10-30 105 → 2026-12-02 109（+4）
 
 
 ---

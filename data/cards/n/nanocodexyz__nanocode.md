@@ -1,10 +1,10 @@
 # nanocodexyz/nanocode
 
-⭐ 913 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/nanocodexyz/nanocode) · [官网](https://nanocode.xyz) · 个人维护
+⭐ 1,009 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/nanocodexyz/nanocode) · [官网](https://nanocode.xyz) · 个人维护
 
-**Rust SDK：为嵌入式 agent 提供统一运行时**
+**面向开发者的嵌入式 agent SDK：一个运行时承载 Codex 与 Claude**
 
-以 Rust 编写的 agent SDK 与 CLI，将 Codex 和 Claude 两类 harness 统一到同一运行时，各保留其自带的提示词与工具；可在终端、服务器、Worker、浏览器标签页或应用中运行。机制包括：每次模型与工具调用写入日志以实现进程终止后回合可续（durable）、Code Mode 让模型生成单一程序调用全部工具且仅结果进入上下文、子 agent 生成独立的 durable 会话。支付方式支持 ChatGPT/Claude 订阅、API key 或 Tempo 账户。
+以 Rust 编写的 SDK 与 CLI（命令 nc），为 Codex 和 Claude 两套 harness 提供统一运行时，可在终端、服务器、Worker、浏览器标签页或应用中运行。核心机制包括：每次模型与工具调用均写入日志的持久化执行（进程退出后回合可续跑）、Code Mode（模型编写单一程序调用所有工具、仅结果进入上下文）、子 agent 会话派生。计费方式支持订阅、API key 或 Tempo 账户支付。提供 TypeScript（WebAssembly）、Swift、C 语言绑定仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每次模型与工具调用记录日志，进程死亡后回合可完成（durable）
-- Code Mode：模型写一个程序调用全部工具，仅结果进入上下文
-- 同一 SDK 提供 TypeScript/WebAssembly、Swift、C 多语言版本
-- 支付方式支持订阅、API key 或 Tempo 账户
+- 持久化执行：模型与工具调用全量日志，进程死亡后回合可完成
+- Code Mode：模型写一个程序调用所有工具，仅结果进入上下文
+- 同一运行时覆盖 Codex 与 Claude harness
+- 多语言绑定：TypeScript/WebAssembly、Swift、C
 
 ## 适用场景
 
-- 在终端或服务器中通过 nc CLI 与代码库进行问答
-- 将 agent 运行时嵌入浏览器标签页或应用中
-- 为需要进程中断恢复的长回合 agent 场景提供运行时
+- 在终端对工作区提问并执行代码级工具调用
+- 将 agent 会话嵌入服务器、Worker 或应用
+- 用子 agent 会话拆分并管理长任务
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L5: SDK for frontier embedded agents, in Rust. One runtime for the Codex and Claude harnesses, with their own prompts an
 > L9: - **Durable.** Every model call and tool call is journaled, so a turn finishes after its process dies.
+> L15: ## The CLI
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nanocodexyz/nanocode 星数(近 20 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 671 --> 935
-    line [693, 710, 716, 717, 719, 723, 727, 728, 730, 731, 749, 783, 808, 820, 837, 857, 890, 904, 913, 913]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 662 --> 1040
+    line [693, 710, 716, 717, 719, 723, 727, 728, 730, 731, 749, 783, 808, 820, 837, 857, 890, 904, 913, 1009]
 ```
 
-2026-11-10 693 → 2026-12-01 913（+220）
+2026-11-10 693 → 2026-12-02 1,009（+316）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `523a651a6663` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `131be0d2ed09` · [字段定义](../../DATASET.md)*

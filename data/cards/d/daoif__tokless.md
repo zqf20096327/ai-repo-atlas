@@ -1,6 +1,6 @@
 # daoif/tokless
 
-⭐ 78 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
+⭐ 82 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
 **为 AI 编程 Agent 省流与账单透视的零依赖 CLI 套件**
 
@@ -45,12 +45,12 @@ tokless 是挂在 Antigravity、Claude Code、Codex CLI 等编程 Agent 上的 N
 ```mermaid
 xychart-beta
     title "daoif/tokless 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 7 --> 84
-    line [13, 27, 41, 61, 67, 68, 73, 78, 78]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 7 --> 88
+    line [13, 27, 41, 61, 67, 68, 73, 78, 82]
 ```
 
-2026-11-22 13 → 2026-12-01 78（+65）
+2026-11-22 13 → 2026-12-02 82（+69）
 
 
 ---

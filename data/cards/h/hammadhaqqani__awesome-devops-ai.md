@@ -1,6 +1,6 @@
 # hammadhaqqani/awesome-devops-ai
 
-⭐ 44 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
+⭐ 45 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/hammadhaqqani/awesome-devops-ai) · [官网](https://hammadhaqqani.com) · 个人维护
 
 **面向 DevOps/SRE/平台工程师的 AI 工具与 MCP 资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hammadhaqqani/awesome-devops-ai 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 42, 43, 44, 44]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 42, 43, 44, 45]
 ```
 
-2026-10-29 42 → 2026-12-01 44（+2）
+2026-10-30 42 → 2026-12-02 45（+3）
 
 
 ---

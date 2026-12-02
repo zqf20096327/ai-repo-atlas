@@ -1,6 +1,6 @@
 # Protocol-Lattice/go-agent
 
-⭐ 263 · Go · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Protocol-Lattice/go-agent) · 组织维护
+⭐ 262 · Go · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/Protocol-Lattice/go-agent) · 组织维护
 
 **Go 语言 AI agent 框架：可插拔 LLM、记忆与多 agent 编排**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Protocol-Lattice/go-agent 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "Protocol-Lattice/go-agent 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 259 --> 264
-    line [261, 262, 260, 263, 263]
+    line [262, 260, 263, 262]
 ```
 
-2026-10-29 261 → 2026-12-01 263（+2）
+2026-10-30 262 → 2026-12-02 262（+0）
 
 
 ---

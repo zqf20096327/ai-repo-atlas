@@ -1,6 +1,6 @@
 # microsoft/mcp-azure-security-guide
 
-⭐ 13 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/mcp-azure-security-guide) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/mcp-azure-security-guide) · [官网](https://microsoft.github.io/mcp-azure-security-guide/) · 组织维护
 
 **Azure 上 MCP 系统的 OWASP Top 10 安全实施指南文档库**
 
@@ -45,12 +45,12 @@ Microsoft 维护的 MCP（Model Context Protocol）安全实施指南仓库，�
 ```mermaid
 xychart-beta
     title "microsoft/mcp-azure-security-guide 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-28 13 → 2026-12-01 13（+0）
+2026-10-29 13 → 2026-12-02 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0xTaoZ/onebrain-rooms
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · 个人维护 · 中文 README
+⭐ 40 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/0xTaoZ/onebrain-rooms) · [官网](https://tzheng.dev/projects/onebrain/) · 个人维护 · 中文 README
 
 **把 Claude Code/Codex/Gemini 放进一个群聊并共享 git 记忆的 Mac 桌面应用**
 
@@ -46,12 +46,12 @@ macOS（Apple Silicon）桌面应用，将本机已装的编码 CLI（Claude Cod
 ```mermaid
 xychart-beta
     title "0xTaoZ/onebrain-rooms 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 37 --> 41
+    line [38, 40]
 ```
 
-2026-11-30 38 → 2026-12-01 38（+0）
+2026-11-30 38 → 2026-12-02 40（+2）
 
 
 ---

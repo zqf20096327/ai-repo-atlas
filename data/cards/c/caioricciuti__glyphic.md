@@ -1,6 +1,6 @@
 # caioricciuti/glyphic
 
-⭐ 77 · Svelte · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/caioricciuti/glyphic) · 个人维护
+⭐ 76 · Svelte · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/caioricciuti/glyphic) · 个人维护
 
 **Claude Code 的桌面图形管理界面：可视化管理配置与文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caioricciuti/glyphic 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 75 --> 78
+    line [77, 76]
 ```
 
-2026-10-29 77 → 2026-12-01 77（+0）
+2026-10-30 77 → 2026-12-02 76（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AtlasOmnia/community-plugins
 
-⭐ 61 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/AtlasOmnia/community-plugins) · [官网](https://hermesagenttools.com/) · 组织维护
+⭐ 62 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/AtlasOmnia/community-plugins) · [官网](https://hermesagenttools.com/) · 组织维护
 
 **Hermes 桌面客户端社区插件策展清单**
 
@@ -46,12 +46,12 @@ AtlasOmnia 维护的 Hermes 桌面客户端社区插件目录：按外观、协�
 ```mermaid
 xychart-beta
     title "AtlasOmnia/community-plugins 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-02", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 53 --> 62
-    line [54, 55, 57, 56, 57, 58, 59, 60, 61, 61]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-02", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 53 --> 63
+    line [54, 55, 57, 56, 57, 58, 59, 60, 61, 62]
 ```
 
-2026-10-28 54 → 2026-12-01 61（+7）
+2026-10-28 54 → 2026-12-02 62（+8）
 
 
 ---

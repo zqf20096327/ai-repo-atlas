@@ -1,6 +1,6 @@
 # zhixiang-luo/shengzhang
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/zhixiang-luo/shengzhang) · [官网](https://bigai.xin/shengzhang/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zhixiang-luo/shengzhang) · [官网](https://bigai.xin/shengzhang/) · 个人维护 · 中文 README
 
 **面向年轻个人用户的语音一句话记账应用**
 
@@ -46,12 +46,12 @@ Expo/React Native 开发的语音优先、本地优先个人记账应用：按�
 ```mermaid
 xychart-beta
     title "zhixiang-luo/shengzhang 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-21", "2026-12-02"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-10-29 5 → 2026-12-01 6（+1）
+2026-10-30 5 → 2026-12-02 6（+1）
 
 
 ---

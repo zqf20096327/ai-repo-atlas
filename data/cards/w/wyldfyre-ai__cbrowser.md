@@ -1,6 +1,6 @@
 # wyldfyre-ai/cbrowser
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/wyldfyre-ai/cbrowser) · [官网](https://cbrowser.ai) · 组织维护
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/wyldfyre-ai/cbrowser) · [官网](https://cbrowser.ai) · 组织维护
 
 **面向开发者与测试人员的认知化浏览器自动化 CLI/库/MCP 工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wyldfyre-ai/cbrowser 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-26 19 → 2026-12-01 19（+0）
+2026-11-26 19 → 2026-12-02 19（+0）
 
 
 ---

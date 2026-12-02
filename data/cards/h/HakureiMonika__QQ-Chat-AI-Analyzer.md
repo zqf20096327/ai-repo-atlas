@@ -1,6 +1,6 @@
 # HakureiMonika/QQ-Chat-AI-Analyzer
 
-⭐ 43 · Python · GPL-3.0 · 推送 2026-01-12 · [GitHub](https://github.com/HakureiMonika/QQ-Chat-AI-Analyzer) · 个人维护 · 中文 README
+⭐ 44 · Python · GPL-3.0 · 推送 2026-01-12 · [GitHub](https://github.com/HakureiMonika/QQ-Chat-AI-Analyzer) · 个人维护 · 中文 README
 
 **本地部署的 QQ 群聊记录 LLM 分析与年度报告生成工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "HakureiMonika/QQ-Chat-AI-Analyzer 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-25", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-25", "2026-11-29", "2026-12-02"]
     y-axis "stars" 42 --> 46
-    line [44, 45, 44, 43, 43]
+    line [44, 45, 44, 43, 44]
 ```
 
-2026-10-29 44 → 2026-12-01 43（-1）
+2026-10-30 44 → 2026-12-02 44（+0）
 
 
 ---

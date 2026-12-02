@@ -45,12 +45,12 @@ Claude Code 的社区飞书（Feishu/Lark）Channel 插件，以本地 MCP 服�
 ```mermaid
 xychart-beta
     title "whobot-ai/claude-code-feishu-channel 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 25 --> 28
     line [27, 26, 27, 27]
 ```
 
-2026-10-29 27 → 2026-12-01 27（+0）
+2026-10-30 27 → 2026-12-02 27（+0）
 
 
 ---

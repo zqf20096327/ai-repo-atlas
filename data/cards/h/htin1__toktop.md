@@ -1,6 +1,6 @@
 # htin1/toktop
 
-⭐ 173 · Rust · MIT · 推送 2025-12-07 · [GitHub](https://github.com/htin1/toktop) · [官网](https://crates.io/crates/toktop) · 个人维护
+⭐ 174 · Rust · MIT · 推送 2025-12-07 · [GitHub](https://github.com/htin1/toktop) · [官网](https://crates.io/crates/toktop) · 个人维护
 
 **终端中监控 OpenAI/Anthropic token 用量与成本的 TUI 面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "htin1/toktop 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
     y-axis "stars" 172 --> 175
-    line [174, 173, 173]
+    line [174, 173, 174]
 ```
 
-2026-10-29 174 → 2026-12-01 173（-1）
+2026-10-30 174 → 2026-12-02 174（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # maelstrom-co/maelstrom
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/maelstrom-co/maelstrom) · [官网](https://maelstrom-ai.co) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/maelstrom-co/maelstrom) · [官网](https://maelstrom-ai.co) · 组织维护
 
 **AI 编排 UI 框架：让模型实时编排你预构建的组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maelstrom-co/maelstrom 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-20", "2026-12-02"]
     y-axis "stars" 10 --> 17
     line [11, 13, 15, 16, 16]
 ```
 
-2026-10-29 11 → 2026-12-01 16（+5）
+2026-10-30 11 → 2026-12-02 16（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # 123zhaozheng/SlideForge
 
-⭐ 69 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/123zhaozheng/SlideForge) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/123zhaozheng/SlideForge) · 个人维护 · 中文 README
 
 **把文档/想法/AI扁平幻灯片转为原生可编辑 PPTX 的 Agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "123zhaozheng/SlideForge 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4 --> 77
-    line [10, 71, 69, 69]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 78
+    line [10, 71, 69, 72]
 ```
 
-2026-11-27 10 → 2026-12-01 69（+59）
+2026-11-27 10 → 2026-12-02 72（+62）
 
 
 ---

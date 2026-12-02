@@ -1,6 +1,6 @@
 # tomDeprez/Tor6IA
 
-⭐ 4 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tomDeprez/Tor6IA) · [官网](https://github.com/tomDeprez/Tor6IA/releases/latest) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tomDeprez/Tor6IA) · [官网](https://github.com/tomDeprez/Tor6IA/releases/latest) · 个人维护 · 中文 README
 
 **P2P 共享闲置电脑运行开源 LLM，赚积分换更大模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tomDeprez/Tor6IA 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-28", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-28 4 → 2026-12-01 4（+0）
+2026-11-28 4 → 2026-12-02 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # imagewize/ollama-opencode-setup
 
-⭐ 14 · Shell · MIT · 推送 2026-11-06 · [GitHub](https://github.com/imagewize/ollama-opencode-setup) · 个人维护
+⭐ 14 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/imagewize/ollama-opencode-setup) · 个人维护
 
 **Apple Silicon 上用本地 Ollama 模型运行 OpenCode CLI 的配置与文档集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "imagewize/ollama-opencode-setup 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-01"]
+    title "imagewize/ollama-opencode-setup 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 12, 13, 14, 14]
+    line [13, 12, 13, 14, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 14（+2）
+2026-10-30 13 → 2026-12-02 14（+1）
 
 
 ---

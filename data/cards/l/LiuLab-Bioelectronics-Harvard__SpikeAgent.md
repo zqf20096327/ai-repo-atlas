@@ -1,6 +1,6 @@
 # LiuLab-Bioelectronics-Harvard/SpikeAgent
 
-⭐ 62 · Python · MIT · 推送 2025-12-05 · [GitHub](https://github.com/LiuLab-Bioelectronics-Harvard/SpikeAgent) · [官网](https://doi.org/10.1101/2025.02.11.637754) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模态 LLM agent，自动化与标准化锋电位分选流程（本仓库已迁移）**
 
@@ -11,7 +11,7 @@ SpikeAgent 是面向神经科学研究的 LLM 驱动 agent，用于自动化和�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # SoupDevs/BooruRamen
 
-⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/SoupDevs/BooruRamen) · 组织维护
+⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/SoupDevs/BooruRamen) · 组织维护
 
 **本地学习你喜好的 booru 图站个性化浏览与推荐客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SoupDevs/BooruRamen 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

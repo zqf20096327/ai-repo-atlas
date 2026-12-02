@@ -1,10 +1,10 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,094 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
+⭐ 5,097 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 组织维护 · 中文 README
 
-**浏览器扩展：一站式管理多个 AI 中转站账号的余额与密钥**
+**AI 中转站账号管理浏览器扩展：余额、签到、密钥一站式**
 
-面向 AI 中转站用户的浏览器扩展（Chrome/Edge/Firefox），集中管理多个 New API 兼容中转站账号：统一查看余额、用量与状态图表，跨站比较同模型有效价格，支持定时自动签到、页面内快速抓取 Base URL 与 API Key 并测试连通性，一键导出凭据到 CC Switch、Cherry Studio 等客户端，并可管理 OmniRoute、New API 等自托管网关的渠道与模型同步。数据默认本地存储，支持加密 WebDAV 同步。Safari 版需 Xcode 编译。
+面向使用多个 AI 中转站账号的用户，此浏览器扩展（Chrome/Edge/Firefox 商店上架）将分散在各站点的余额、用量、公告汇总到统一看板；支持定时自动签到、跨站点同模型价格对比、页面捕获 Base URL/API Key 入库、一键连通性与模型可用性测试。密钥可一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端，也可直接管理 OmniRoute、New API、Sub2API 等自托管网关的渠道与模型同步。数据默认存本地，可选 WebDAV 加密同步；Safari 构建需 Xcode 编译。
 
 ## 筛选速览
 
@@ -21,39 +21,39 @@
 ## 能力要点
 
 - 多中转站账号余额/用量统一看板与趋势图表
-- 多站自动签到与跨站模型价格对比
-- 页面快速抓取 API 凭据并一键测试、导出到多个客户端
-- 管理 OmniRoute/New API 等自托管网关的渠道与模型重定向
+- 多站点一键/定时自动签到与任务结果通知
+- 跨站点模型价格对比与 API/模型可用性一键测试
+- 凭证一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端，并支持自托管网关渠道管理与模型同步/重定向
 
 ## 适用场景
 
-- 我有多个中转站账号，想在扩展里统一看余额和用量
-- 想自动签到领每日奖励，不用每天手动登录
-- 想把不同站点的 Key 导出到 Cherry Studio/Claude Code Router 等工具
-- 自建了 New API 网关，想在扩展里管理渠道和同步模型列表
+- 同时持有多个中转站账号时集中查看余额与用量
+- 自动完成各站点每日签到领取奖励
+- 对比同一模型在不同站点的实际价格后再选用
+- 把收集到的 API Key 快速配置进本地 AI 客户端
 
 ## 场景标签
 
- · 领域:AI 基础设施/账号与凭据管理
+ · 领域:AI 基础设施/账号与网关管理工具
 
 ## 证据(README 行号)
 
 > L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
-> L46: **All API Hub is your AI asset manager**: add your site URLs and let the extension handle the rest.
 > L78: - **Manage Popular AI Gateways in One Place**: Manage OmniRoute, CLIProxyAPI, New API, Sub2API, Magpie, gpt-load, A
+> L64: - **One-Click Client Export**: Send credentials to CC Switch, Cherry Studio, Claude Code Router, Kilo Code, Roo Cod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "qixing-jk/all-api-hub 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4960 --> 5106
-    line [4987, 5019, 5024, 5031, 5041, 4972, 5053, 5056, 5060, 5061, 5065, 5067, 5069, 5072, 5077, 5074, 5076, 5078, 5085, 5084, 5086, 5087, 5090, 5094, 5094]
+    title "qixing-jk/all-api-hub 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4960 --> 5109
+    line [5019, 5024, 5031, 5041, 4972, 5053, 5056, 5060, 5061, 5065, 5067, 5069, 5072, 5077, 5074, 5076, 5078, 5085, 5084, 5086, 5087, 5090, 5094, 5097]
 ```
 
-2026-10-29 4,987 → 2026-12-01 5,094（+107）
+2026-10-30 5,019 → 2026-12-02 5,097（+78）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6d9a13b54ce3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `3fa88fa938c1` · [字段定义](../../DATASET.md)*

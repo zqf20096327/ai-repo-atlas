@@ -1,6 +1,6 @@
 # badhope/world-walker
 
-⭐ 21 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/badhope/world-walker) · [官网](https://badhope.github.io/world-walker/) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/badhope/world-walker) · [官网](https://badhope.github.io/world-walker/) · 个人维护 · 中文 README
 
 **给 AI Agent 调用的确定性文字互动游戏规则内核（MCP+CLI+只读面板）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "badhope/world-walker 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-22", "2026-12-02"]
     y-axis "stars" 15 --> 22
     line [16, 18, 16, 18, 19, 20, 21, 21]
 ```
 
-2026-10-29 16 → 2026-12-01 21（+5）
+2026-10-30 16 → 2026-12-02 21（+5）
 
 
 ---

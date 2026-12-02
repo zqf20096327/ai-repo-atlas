@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andresvourakis/ai-data-scientist-handbook 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 133 --> 135
     line [134, 134]
 ```
 
-2026-10-29 134 → 2026-12-01 134（+0）
+2026-10-30 134 → 2026-12-02 134（+0）
 
 
 ---

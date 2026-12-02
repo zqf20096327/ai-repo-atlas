@@ -1,6 +1,6 @@
 # Azure/agent-app-ingestion
 
-⭐ 187 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Azure/agent-app-ingestion) · [官网](https://aka.ms/agentlz) · 组织维护
+⭐ 187 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Azure/agent-app-ingestion) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **为 Agent Landing Zone 生成 RAG 知识的文档摄取服务**
 
@@ -46,12 +46,12 @@ Python 3.12 编写的摄取服务，属于 Agent Landing Zone 体系：对文档
 ```mermaid
 xychart-beta
     title "Azure/agent-app-ingestion 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 186 --> 189
     line [188, 187, 187]
 ```
 
-2026-10-29 188 → 2026-12-01 187（-1）
+2026-10-30 188 → 2026-12-02 187（-1）
 
 
 ---

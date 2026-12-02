@@ -1,6 +1,6 @@
 # xmpuspus/cloudwright
 
-⭐ 33 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/xmpuspus/cloudwright) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xmpuspus/cloudwright) · 个人维护
 
 **自然语言生成云架构的 CLI：Terraform、成本与合规报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xmpuspus/cloudwright 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-29 33 → 2026-12-01 33（+0）
+2026-10-30 33 → 2026-12-02 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ishandutta2007/Image-Denoising-Landscape
 
-⭐ 20 · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ishandutta2007/Image-Denoising-Landscape) · 个人维护
+⭐ 22 · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ishandutta2007/Image-Denoising-Landscape) · 个人维护
 
 **图像去噪研究/模型/数据集/工具的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ishandutta2007/Image-Denoising-Landscape 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 20, 20]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-12", "2026-11-15", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 20, 22]
 ```
 
-2026-10-29 18 → 2026-12-01 20（+2）
+2026-10-30 18 → 2026-12-02 22（+4）
 
 
 ---

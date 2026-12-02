@@ -1,6 +1,6 @@
 # chjm-ai/vococo
 
-⭐ 42 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/chjm-ai/vococo) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/chjm-ai/vococo) · 个人维护 · 中文 README
 
 **基于 Claude 订阅的单用户常驻语音 AI 私人助理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chjm-ai/vococo 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-29 42 → 2026-12-01 42（+0）
+2026-10-30 42 → 2026-12-02 42（+0）
 
 
 ---

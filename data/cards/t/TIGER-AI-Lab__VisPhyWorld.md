@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/VisPhyWorld
 
-⭐ 16 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/TIGER-AI-Lab/VisPhyWorld) · [官网](https://tiger-ai-lab.github.io/VisPhyWorld/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/TIGER-AI-Lab/VisPhyWorld) · [官网](https://tiger-ai-lab.github.io/VisPhyWorld/) · 组织维护
 
 **评测 MLLM 物理推理的代码驱动视频重建框架与基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TIGER-AI-Lab/VisPhyWorld 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 15（-1）
 
 
 ---

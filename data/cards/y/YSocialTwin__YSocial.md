@@ -1,6 +1,6 @@
 # YSocialTwin/YSocial
 
-⭐ 37 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/YSocialTwin/YSocial) · [官网](https://y-not.social) · 组织维护
+⭐ 37 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/YSocialTwin/YSocial) · [官网](https://y-not.social) · 组织维护
 
 **面向计算社会科学的社交媒体数字孪生仿真平台（LLM 驱动）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YSocialTwin/YSocial 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 33 --> 38
     line [35, 36, 34, 36, 37, 37]
 ```
 
-2026-10-29 35 → 2026-12-01 37（+2）
+2026-10-30 35 → 2026-12-02 37（+2）
 
 
 ---

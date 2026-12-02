@@ -1,10 +1,10 @@
 # comet-ml/opik
 
-⭐ 23,528 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护
+⭐ 23,532 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
 
-**开源 LLM 应用可观测与评测平台：追踪、评估、监控**
+**LLM 应用与 Agent 的可观测、评测与监控平台**
 
-由 Comet 开发的开源 LLM 可观测与评测平台（Apache-2.0），覆盖 AI agent 追踪、LLM 评估、prompt 管理与生产监控。机制上通过 Python/TypeScript SDK 与 @track 装饰器记录嵌套调用链，支持 LLM-as-a-judge 指标（幻觉检测、审核、RAG 评估）、数据集与实验、PyTest CI/CD 集成及在线评估规则。提供云托管与自托管两种部署，自托管支持 Docker Compose 与 Kubernetes/Helm；通过 OpenTelemetry 可从 Java、Ruby、.NET 等语言发送追踪。面向构建 LLM 应用与 agent 的工程团队。
+Comet 出品的开源 LLM 可观测与评测平台，覆盖开发到生产的完整链路：Agent 追踪（多步调用与工具调用的 trace 树）、数据集与实验管理、LLM-as-a-judge 指标（幻觉检测、审核、RAG 评估）、提示词管理与 Playground、生产仪表盘与在线评估规则、CI/CD 集成（PyTest）。提供 Python/TypeScript SDK 及 REST API，任何有 OpenTelemetry SDK 的语言均可接入。Apache-2.0 许可，支持云端与自托管（Docker Compose/Kubernetes+Helm），后端完整包含在仓库内。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 多步 agent 追踪：LLM 调用、工具执行、检索步骤的完整追踪树
-- LLM-as-a-judge 评估指标：幻觉检测、审核、RAG 评估（答案相关性、上下文精度）
-- 自托管完整平台含服务端与 Web 应用，Apache-2.0 许可
-- 集成列表覆盖大量框架与 provider，含 PyTest CI/CD 评估与 MCP 服务器
+- 多步 Agent 追踪：LLM 调用、工具执行、检索步骤的完整 trace 树
+- LLM-as-a-judge 评测：幻觉检测、审核、RAG 相关性/上下文精度指标
+- 丰富框架集成（LangChain、Autogen、CrewAI、Dify 等）与 OpenTelemetry 一等支持
+- 自托管完整平台（含服务端与 Web 应用），Apache-2.0 无商业许可限制
 
 ## 适用场景
 
-- 跟踪调试多步 agent 工作流与 RAG 系统的调用链
-- 用数据集与 LLM-as-a-judge 自动评估 prompt 变更效果
-- 在企业自有基础设施内自托管监控生产 LLM 调用
-- 在 CI/CD 流水线中每次提交时测试 LLM pipeline
+- 追踪与调试多步 LLM Agent 与 RAG 流水线的调用链
+- 用数据集和 LLM-as-a-judge 自动评测 LLM 应用质量
+- 在生产环境监控 trace 量、token 用量与用户反馈
+- 将 LLM 管道评估纳入每次提交的 CI/CD 流程
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`LLM 可观测性` `模型评测` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  Opik is the open-source LLM observability and evaluation platform for AI agent tracing, LLM evaluation, prompt man
 > L33: - **AI Agent Tracing & Observability**: Deep tracing of LLM calls, conversation logging, and agent activity, with f
-> L34: - **LLM Evaluation**: Datasets, experiments, and LLM-as-a-judge metrics for hallucination detection, moderation, an
+> L59: **Who it's for:** ML engineers building LLM-powered agents, AI teams moving from prototype to production, and engin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "comet-ml/opik 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 22817 --> 23592
-    line [22989, 23023, 23045, 23066, 23093, 22881, 23260, 23312, 23346, 23366, 23395, 23415, 23437, 23444, 23446, 23452, 23456, 23476, 23482, 23487, 23492, 23513, 23517, 23523, 23521, 23528, 23528]
+    title "comet-ml/opik 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 22816 --> 23597
+    line [23023, 23045, 23066, 23093, 22881, 23260, 23312, 23346, 23366, 23395, 23415, 23437, 23444, 23446, 23452, 23456, 23476, 23482, 23487, 23492, 23513, 23517, 23523, 23521, 23528, 23532]
 ```
 
-2026-10-29 22,989 → 2026-12-01 23,528（+539）
+2026-10-30 23,023 → 2026-12-02 23,532（+509）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `24f29c1eefe5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `6a40ae6ba8cd` · [字段定义](../../DATASET.md)*

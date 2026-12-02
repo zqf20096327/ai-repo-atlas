@@ -1,6 +1,6 @@
 # luisg0nc/torno
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/luisg0nc/torno) · [官网](https://torno.luisg.me) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/luisg0nc/torno) · [官网](https://torno.luisg.me) · 个人维护
 
 **配合 Claude Code 的桌面 CAD 工作台，保存即重建模型**
 
@@ -46,12 +46,12 @@ Electron + three.js 桌面应用，用于以 AI 编码代理生成参数化 CAD 
 ```mermaid
 xychart-beta
     title "luisg0nc/torno 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 6 --> 13
-    line [7, 8, 9, 8, 11, 12, 12]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 6 --> 14
+    line [7, 8, 9, 8, 11, 12, 13]
 ```
 
-2026-11-08 7 → 2026-12-01 12（+5）
+2026-11-08 7 → 2026-12-02 13（+6）
 
 
 ---

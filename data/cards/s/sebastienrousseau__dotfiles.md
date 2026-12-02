@@ -1,6 +1,6 @@
 # sebastienrousseau/dotfiles
 
-⭐ 84 · Shell · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/sebastienrousseau/dotfiles) · [官网](https://doc.dotfiles.io/) · 个人维护
+⭐ 84 · Shell · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sebastienrousseau/dotfiles) · [官网](https://doc.dotfiles.io/) · 个人维护
 
 **为开发者的多平台工作站提供 chezmoi 管理的 dotfiles 配置框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sebastienrousseau/dotfiles 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-27", "2026-12-02"]
     y-axis "stars" 81 --> 85
     line [82, 83, 84, 84]
 ```
 
-2026-10-29 82 → 2026-12-01 84（+2）
+2026-10-30 82 → 2026-12-02 84（+2）
 
 
 ---

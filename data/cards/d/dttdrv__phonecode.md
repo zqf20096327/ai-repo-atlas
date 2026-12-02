@@ -1,6 +1,6 @@
 # dttdrv/phonecode
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/dttdrv/phonecode) · [官网](https://dttdrv.xyz/phonecode) · 个人维护
+⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/dttdrv/phonecode) · [官网](https://dttdrv.xyz/phonecode) · 个人维护
 
 **在 Android 手机本地运行编码 agent 的应用**
 
@@ -45,12 +45,12 @@ PhoneCode 是在 Android 设备上运行 agent 循环的编码代理应用：在
 ```mermaid
 xychart-beta
     title "dttdrv/phonecode 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 13（+2）
 
 
 ---

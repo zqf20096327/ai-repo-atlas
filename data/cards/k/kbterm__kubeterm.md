@@ -1,6 +1,6 @@
 # kbterm/kubeterm
 
-⭐ 233 · 推送 2026-11-20 · [GitHub](https://github.com/kbterm/kubeterm) · [官网](https://www.kubeterm.com) · 组织维护
+⭐ 232 · 推送 2026-11-20 · [GitHub](https://github.com/kbterm/kubeterm) · [官网](https://www.kubeterm.com) · 组织维护
 
 **桌面与移动端 Kubernetes 图形管理工具，内置运维 AI 助手**
 
@@ -46,12 +46,12 @@ Kubeterm 是本地运行的 Kubernetes 集群图形管理应用，无需向集�
 ```mermaid
 xychart-beta
     title "kbterm/kubeterm 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-21", "2026-12-02"]
     y-axis "stars" 230 --> 234
-    line [231, 232, 233, 233]
+    line [231, 232, 233, 232]
 ```
 
-2026-10-29 231 → 2026-12-01 233（+2）
+2026-10-30 231 → 2026-12-02 232（+1）
 
 
 ---

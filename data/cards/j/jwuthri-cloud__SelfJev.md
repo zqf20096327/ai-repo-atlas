@@ -1,6 +1,6 @@
 # jwuthri-cloud/SelfJev
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/jwuthri-cloud/SelfJev) · [官网](https://www.selfjev.dev) · 个人维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/jwuthri-cloud/SelfJev) · [官网](https://www.selfjev.dev) · 个人维护
 
 **自托管 4B 决策模型：把文本与问题转为结构化决策输出**
 
@@ -45,12 +45,12 @@ SelfJev 是一个自托管的决策模型（selfjev-4b，基于 Qwen3.5-4B 加 r
 ```mermaid
 xychart-beta
     title "jwuthri-cloud/SelfJev 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
     y-axis "stars" 31 --> 62
     line [59, 60, 50, 34, 33, 33]
 ```
 
-2026-10-29 59 → 2026-12-01 33（-26）
+2026-10-30 59 → 2026-12-02 33（-26）
 
 
 ---

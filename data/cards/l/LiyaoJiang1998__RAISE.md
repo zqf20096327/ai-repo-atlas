@@ -1,6 +1,6 @@
 # LiyaoJiang1998/RAISE
 
-⭐ 10 · Python · 推送 2026-06-03 · [GitHub](https://github.com/LiyaoJiang1998/RAISE) · [官网](https://arxiv.org/abs/2603.00483) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **免训练的需求自适应文生图对齐框架，供研究复现**
 

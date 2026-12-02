@@ -1,6 +1,6 @@
 # framerslab/safeos
 
-⭐ 58 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/framerslab/safeos) · [官网](https://safeos.sh/) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/framerslab/safeos) · [官网](https://safeos.sh/) · 组织维护
 
 **给宠物、婴儿、老人看护用的浏览器端离线监测 PWA**
 
@@ -47,12 +47,12 @@ SafeOS Guardian 是一个 Progressive Web App，把带摄像头和麦克风的�
 ```mermaid
 xychart-beta
     title "framerslab/safeos 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-18", "2026-12-02"]
     y-axis "stars" 56 --> 59
     line [58, 57, 58, 58]
 ```
 
-2026-10-29 58 → 2026-12-01 58（+0）
+2026-10-30 58 → 2026-12-02 58（+0）
 
 
 ---

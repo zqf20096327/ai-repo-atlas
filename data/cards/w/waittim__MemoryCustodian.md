@@ -1,6 +1,6 @@
 # waittim/MemoryCustodian
 
-⭐ 25 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/waittim/MemoryCustodian) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/waittim/MemoryCustodian) · 个人维护
 
 **给编码 agent 的项目记忆工具：仓库内 Markdown 持久记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "waittim/MemoryCustodian 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-10-29 25 → 2026-12-01 25（+0）
+2026-10-30 25 → 2026-12-02 26（+1）
 
 
 ---

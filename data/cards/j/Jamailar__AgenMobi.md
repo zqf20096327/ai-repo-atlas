@@ -1,6 +1,6 @@
 # Jamailar/AgenMobi
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Jamailar/AgenMobi) · [官网](https://agenmobi.com/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Jamailar/AgenMobi) · [官网](https://agenmobi.com/) · 个人维护 · 中文 README
 
 **macOS 上的多设备真机控制台与 AI 工作流桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Jamailar/AgenMobi 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 4（+1）
 
 
 ---

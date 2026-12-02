@@ -1,10 +1,10 @@
 # Fission-AI/OpenSpec
 
-⭐ 75,981 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Fission-AI/OpenSpec) · [官网](https://openspec.dev/) · 组织维护
+⭐ 76,103 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Fission-AI/OpenSpec) · [官网](https://openspec.dev/) · 组织维护
 
-**为 AI 编码助手提供规格驱动开发的 CLI 工具**
+**为 AI 编码助手提供规格驱动开发工作流的 CLI 工具**
 
-OpenSpec 是一个 CLI 工具，在 AI 编码助手中引入规格驱动开发流程：通过 `openspec init` 在项目中创建 specs/changes 目录结构，AI 依据 spec 先产出计划与需求（纯 Markdown 格式），人在写代码前审阅。提供 /openspec-explore、/openspec-propose 等 skills，支持 30+ AI 编码工具，并支持跨仓库共享需求的 Stores（beta）。通过 npm、Homebrew 或安装脚本分发，需 Node.js 22.20.0+（npm 安装时）。
+OpenSpec 通过 CLI（openspec init/update）在项目中建立 specs/changes 目录结构，让人类与 AI 编码助手在写代码前先就 Markdown 格式的规格（含需求与场景）达成一致。以技能（skills）形式向 30+ AI 编码工具暴露 /openspec-explore、/openspec-propose 等命令，支持通过 profile 配置扩展工作流，支持 Stores 跨仓库共享规划（beta）。安装途径包括独立安装脚本、npm、Homebrew，需 Node.js 22.20.0+（npm 方式）。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@ OpenSpec 是一个 CLI 工具，在 AI 编码助手中引入规格驱动开发�
 
 ## 能力要点
 
-- AI 编码前先生成 spec，人类审阅计划后再写代码
-- 通过 skills 机制适配 30+ AI 编码工具
-- Stores 支持跨仓库共享需求（beta）
-- 规格为纯 Markdown，无需学习特殊语法
+- 提供 CLI 初始化并生成规格目录（openspec init）
+- 以 skills 形式兼容 30+ AI 编码工具
+- Stores 支持跨仓库共享规格（beta）
+- 匿名遥测可通过配置或环境变量关闭
 
 ## 适用场景
 
-- 在写代码前让 AI 与团队对齐功能需求
-- 跨多个仓库协调一个功能的规划
-- 团队以共享 spec 仓库作为需求的单一事实来源
+- 在 AI 写代码前与助手对齐需求规格
+- 团队把规格存放在独立仓库供多个代码仓库引用
+- 用 /openspec-explore 探索和梳理待实现的功能
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/软件工程
 
 ## 证据(README 行号)
 
-> L129: AI coding assistants are powerful but unpredictable when requirements live only in chat history. OpenSpec adds a l
-> L134: - **Use your tools** — works with 30+ AI assistants via skills
-> L102: These are skills. Most tools invoke them as `/openspec-propose` and Codex as `$openspec-propose`, or you can ask f
+> L123: AI coding assistants are powerful but unpredictable when requirements live only in chat history. OpenSpec adds a l
+> L128: - **Use your tools** — works with 30+ AI assistants via skills
+> L100: Both are in the default profile. If you want the expanded workflow (`openspec-new-change`, `openspec-continue-chan
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Fission-AI/OpenSpec 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 72582 --> 76290
-    line [73255, 73352, 73449, 73527, 73600, 72891, 74277, 74538, 74627, 74725, 74798, 74860, 74913, 75000, 75091, 75185, 75272, 75344, 75422, 75464, 75568, 75722, 75810, 75891, 75938, 75981, 75981]
+    title "Fission-AI/OpenSpec 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 72570 --> 76424
+    line [73352, 73449, 73527, 73600, 72891, 74277, 74538, 74627, 74725, 74798, 74860, 74913, 75000, 75091, 75185, 75272, 75344, 75422, 75464, 75568, 75722, 75810, 75891, 75938, 75981, 76103]
 ```
 
-2026-10-29 73,255 → 2026-12-01 75,981（+2,726）
+2026-10-30 73,352 → 2026-12-02 76,103（+2,751）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `eb57c488f526` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `7f291db7f79b` · [字段定义](../../DATASET.md)*

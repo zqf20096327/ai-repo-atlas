@@ -1,6 +1,6 @@
 # panda-sandeep/epigram
 
-⭐ 402 · TypeScript · AGPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/panda-sandeep/epigram) · [官网](https://epigram.news) · 个人维护
+⭐ 401 · TypeScript · AGPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/panda-sandeep/epigram) · [官网](https://epigram.news) · 个人维护
 
 **开源 AI 新闻摘要应用：为读者提供个性化解的新闻简报**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "panda-sandeep/epigram 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 401 --> 404
-    line [403, 402, 402]
+    x-axis ["2026-11-08", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 400 --> 404
+    line [403, 402, 401]
 ```
 
-2026-11-08 403 → 2026-12-01 402（-1）
+2026-11-08 403 → 2026-12-02 401（-2）
 
 
 ---

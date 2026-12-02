@@ -1,6 +1,6 @@
 # TikiTribe/claude-secure-coding-rules
 
-⭐ 148 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/TikiTribe/claude-secure-coding-rules) · 组织维护
+⭐ 147 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/TikiTribe/claude-secure-coding-rules) · 组织维护
 
 **供 Claude Code 加载的安全编码规则集：默认生成安全代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TikiTribe/claude-secure-coding-rules 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-02"]
     y-axis "stars" 142 --> 149
-    line [143, 144, 143, 145, 146, 147, 148, 148]
+    line [143, 144, 143, 145, 146, 147, 148, 147]
 ```
 
-2026-10-29 143 → 2026-12-01 148（+5）
+2026-10-30 143 → 2026-12-02 147（+4）
 
 
 ---

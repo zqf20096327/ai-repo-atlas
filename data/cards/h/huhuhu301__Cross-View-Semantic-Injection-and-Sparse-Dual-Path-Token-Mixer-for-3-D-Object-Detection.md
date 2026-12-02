@@ -1,6 +1,6 @@
 # huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection) · [官网](https://github.com/huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection/blob/main/docs/SHOWCASE.md) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection) · [官网](https://github.com/huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection/blob/main/docs/SHOWCASE.md) · 个人维护
 
 **基于 OpenPCDet 的 LiDAR 三维目标检测模型 RV-SDTM 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
 ```
 
-2026-11-30 11 → 2026-12-01 11（+0）
+2026-11-30 11 → 2026-12-02 14（+3）
 
 
 ---

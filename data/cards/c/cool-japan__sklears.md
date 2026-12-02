@@ -1,6 +1,6 @@
 # cool-japan/sklears
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/cool-japan/sklears) · [官网](https://github.com/cool-japan/sklears) · 组织维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/cool-japan/sklears) · [官网](https://github.com/cool-japan/sklears) · 组织维护
 
 **Rust 实现的机器学习库，复刻 scikit-learn API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cool-japan/sklears 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 18 --> 27
-    line [21, 22, 19, 25, 26, 26]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 18 --> 28
+    line [21, 22, 19, 25, 26, 27]
 ```
 
-2026-10-29 21 → 2026-12-01 26（+5）
+2026-10-30 21 → 2026-12-02 27（+6）
 
 
 ---

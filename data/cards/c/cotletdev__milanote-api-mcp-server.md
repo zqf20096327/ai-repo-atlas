@@ -1,6 +1,6 @@
 # cotletdev/milanote-api-mcp-server
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/cotletdev/milanote-api-mcp-server) · [官网](https://cotlet.dev/integrations/milanote-api-mcp-server) · 组织维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/cotletdev/milanote-api-mcp-server) · [官网](https://cotlet.dev/integrations/milanote-api-mcp-server) · 组织维护
 
 **让 AI 助手通过 MCP 操作 Milanote 看板的 API/MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cotletdev/milanote-api-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-11-08 6 → 2026-12-01 8（+2）
+2026-11-08 6 → 2026-12-02 9（+3）
 
 
 ---

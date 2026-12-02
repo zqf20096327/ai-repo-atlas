@@ -1,6 +1,6 @@
 # ArintonAkos/DataVo-DBMS
 
-⭐ 18 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ArintonAkos/DataVo-DBMS) · [官网](https://arintonakos.github.io/DataVo-DBMS/) · 个人维护
+⭐ 19 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ArintonAkos/DataVo-DBMS) · [官网](https://arintonakos.github.io/DataVo-DBMS/) · 个人维护
 
 **.NET 嵌入式数据库：进程内 SQL、LSM 存储、HNSW 向量搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArintonAkos/DataVo-DBMS 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 18, 18]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 16, 18, 19]
 ```
 
-2026-11-25 14 → 2026-12-01 18（+4）
+2026-11-25 14 → 2026-12-02 19（+5）
 
 
 ---

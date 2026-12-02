@@ -1,6 +1,6 @@
 # ZhiyuanChen/CHANfiG
 
-⭐ 29 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/ZhiyuanChen/CHANfiG) · [官网](https://chanfig.danling.org) · 个人维护
+⭐ 29 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ZhiyuanChen/CHANfiG) · [官网](https://chanfig.danling.org) · 个人维护
 
 **面向机器学习训练的 Python 配置管理库：命令行改配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhiyuanChen/CHANfiG 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-10-29 29 → 2026-12-01 29（+0）
+2026-10-30 29 → 2026-12-02 29（+0）
 
 
 ---

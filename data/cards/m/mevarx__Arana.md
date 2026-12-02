@@ -1,6 +1,6 @@
 # mevarx/Arana
 
-⭐ 10 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mevarx/Arana) · [官网](https://arana.mevarx.xyz/) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/mevarx/Arana) · [官网](https://arana.mevarx.xyz/) · 个人维护 · 中文 README
 
 **给 AI Agent 和脚本提供只读网页访问的 Rust CLI 与本地 MCP**
 
@@ -47,12 +47,12 @@ Arana 是一个 Rust 编写的 CLI 工具，附带本地 MCP 服务器（stdio �
 ```mermaid
 xychart-beta
     title "mevarx/Arana 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 4 --> 11
-    line [5, 7, 9, 10, 10]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 4 --> 12
+    line [5, 7, 9, 10, 11]
 ```
 
-2026-11-25 5 → 2026-12-01 10（+5）
+2026-11-25 5 → 2026-12-02 11（+6）
 
 
 ---

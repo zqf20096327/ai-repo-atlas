@@ -1,16 +1,16 @@
 # Neywa-Labs/mlx-vlm
 
-⭐ 5,951 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
+⭐ 5,956 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
 
-**Mac（Apple Silicon）本地运行与微调视觉语言模型的 Python 包**
+**在 Apple Silicon Mac 上本地推理与微调视觉语言模型的库**
 
-基于 Apple MLX 的 VLM 推理与微调工具，输入支持文本、图像、视频、音频，全部在 Mac 本地运行。提供 CLI（mlx_vlm.generate/chat）、本地服务器（chat/messages/audio/image/cache/metrics 等端点）、模型转换与量化（mlx_vlm.convert，支持 RTN/AWQ/混合量化）、训练任务管理，以及投机解码（dflash/eagle3/mtp 三类 drafter）。另附带可装入编码 agent 的技能包。要求 Python 3.10+ 与 Apple Silicon Mac。
+基于 Apple MLX 框架的 Python 包，面向 Mac（Apple Silicon）用户，提供视觉语言模型的加载、推理、量化转换与训练。输入支持文本、图像、视频、音频，输出可通过 CLI（mlx_vlm.generate）、本地服务器（chat/messages/image 等端点）、Gradio UI 或 Python API 获得。支持 thinking budget 控制、投机解码（dflash/eagle3/mtp 三类 drafter），并内置转换 Hugging Face 模型到 MLX 格式的工具。MIT 许可，通过 PyPI 分发，需 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- CLI 与本地服务器两种推理方式，支持文本/图像/视频/音频输入
-- Hugging Face 模型转换与量化（RTN/AWQ、4-bit 等）
-- 投机解码支持 dflash、eagle3、mtp 三类 drafter 家族
-- thinking 模型支持 thinking budget 与启停控制
+- CLI、本地服务器、Gradio UI 与 Python API 四种推理方式
+- 支持 Hugging Face 模型到 MLX 的转换与量化（RTN/AWQ）
+- 投机解码支持 dflash、eagle3、mtp 三类 drafter
+- 附带可装入 Claude Code/Codex/Gemini 的 agent skills 包
 
 ## 适用场景
 
-- 在 Mac 上本地跑多模态模型的推理和调试
-- 把 HF 上的 VLM 转成量化 MLX 格式后本地部署
-- 对 VLM 做本地微调训练并跟踪训练任务
-- 给编码 agent 装 skills 来按项目规范使用本工具
+- 在 Mac 本地运行多模态模型生成文本/图像结果
+- 将 Hugging Face 上的 VLM 转换并量化到 MLX 格式
+- 对视觉语言模型进行微调训练并跟踪训练过程
+- 通过本地服务器端点对外提供多模态推理服务
 
 ## 场景标签
 
-`微调` `模型量化` `推理引擎` · 领域:训练与推理
+`多模态` `推理引擎` `微调` `模型量化` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L3: Any input. Any output. All local. Runs locally on your Mac. Install with pip install -U mlx-vlm or try it in Nativ.
 > L5:  Run and fine-tune multimodal models on Apple Silicon. Text, images, video, and audio in — any out. Built on MLX.
-> L99: This repo ships an agent-skills bundle under `skills/` for common MLX-VLM workflows — usage, conversion, developmen
-> L105: |`convert-quantize`|Convert and quantize Hugging Face models to MLX (`mlx_vlm.convert`) — bits/group size, quant m
+> L105: |`cli-inference`|Run and debug command-line inference (`mlx_vlm.generate`) — text/image/audio inputs and image-gen
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Neywa-Labs/mlx-vlm 星数(近 21 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 5810 --> 5963
-    line [5822, 5832, 5836, 5840, 5845, 5846, 5848, 5853, 5859, 5861, 5862, 5865, 5900, 5915, 5928, 5935, 5940, 5945, 5947, 5951, 5951]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 5809 --> 5969
+    line [5822, 5832, 5836, 5840, 5845, 5846, 5848, 5853, 5859, 5861, 5862, 5865, 5900, 5915, 5928, 5935, 5940, 5945, 5947, 5951, 5956]
 ```
 
-2026-11-08 5,822 → 2026-12-01 5,951（+129）
+2026-11-08 5,822 → 2026-12-02 5,956（+134）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `08790650a6b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `0955c07110f1` · [字段定义](../../DATASET.md)*

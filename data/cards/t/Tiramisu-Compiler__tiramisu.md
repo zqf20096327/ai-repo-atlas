@@ -1,6 +1,6 @@
 # Tiramisu-Compiler/tiramisu
 
-⭐ 965 · C++ · MIT · 推送 2026-07-21 · [GitHub](https://github.com/Tiramisu-Compiler/tiramisu) · [官网](http://tiramisu-compiler.org) · 组织维护
+⭐ 966 · C++ · MIT · 推送 2026-07-21 · [GitHub](https://github.com/Tiramisu-Compiler/tiramisu) · [官网](http://tiramisu-compiler.org) · 组织维护
 
 **多面体编译器：用 C++ API 表达并优化数据并行算法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tiramisu-Compiler/tiramisu 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 962 --> 966
-    line [963, 964, 963, 964, 963, 965, 965]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 962 --> 967
+    line [963, 964, 963, 964, 963, 965, 966]
 ```
 
-2026-10-29 963 → 2026-12-01 965（+2）
+2026-10-30 963 → 2026-12-02 966（+3）
 
 
 ---

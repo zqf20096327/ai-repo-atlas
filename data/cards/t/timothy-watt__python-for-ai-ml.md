@@ -1,6 +1,6 @@
 # timothy-watt/python-for-ai-ml
 
-⭐ 31 · Jupyter Notebook · MIT · 推送 2026-03-01 · [GitHub](https://github.com/timothy-watt/python-for-ai-ml) · [官网](https://github.com/timothy-watt/python-for-ai-ml) · 个人维护
+⭐ 32 · Jupyter Notebook · MIT · 推送 2026-03-01 · [GitHub](https://github.com/timothy-watt/python-for-ai-ml) · [官网](https://github.com/timothy-watt/python-for-ai-ml) · 个人维护
 
 **免费 Python 与 AI/ML 交互式教科书，全程在 Colab 运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timothy-watt/python-for-ai-ml 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 28 --> 32
-    line [30, 29, 30, 31, 31]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 28 --> 33
+    line [30, 29, 30, 31, 32]
 ```
 
-2026-10-29 30 → 2026-12-01 31（+1）
+2026-10-30 30 → 2026-12-02 32（+2）
 
 
 ---

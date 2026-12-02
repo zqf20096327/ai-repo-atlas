@@ -1,6 +1,6 @@
 # scimorph/secureml
 
-⭐ 37 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/scimorph/secureml) · [官网](https://secureml.readthedocs.io) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/scimorph/secureml) · [官网](https://secureml.readthedocs.io) · 组织维护
 
 **面向开发者的隐私保护 AI Python 工具库：匿名化、差分隐私与合规检查**
 
@@ -46,12 +46,12 @@ SecureML 是一个开源 Python 库，与 TensorFlow 和 PyTorch 集成，为开
 ```mermaid
 xychart-beta
     title "scimorph/secureml 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 35 --> 38
+    line [37, 36]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 36（-1）
 
 
 ---

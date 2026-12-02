@@ -1,6 +1,6 @@
 # TopCited/topcited-skills
 
-⭐ 10 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/TopCited/topcited-skills) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/TopCited/topcited-skills) · 组织维护
 
 **教 AI 代理做 SEO/GEO 的技能包：知识库、CLI 驱动与可见性工作流**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TopCited/topcited-skills 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "TopCited/topcited-skills 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 5 --> 11
-    line [7, 10, 6, 10, 10]
+    line [10, 6, 10, 10]
 ```
 
-2026-10-29 7 → 2026-12-01 10（+3）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

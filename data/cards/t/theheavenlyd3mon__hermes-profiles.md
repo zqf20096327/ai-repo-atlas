@@ -1,6 +1,6 @@
 # theheavenlyd3mon/hermes-profiles
 
-⭐ 61 · Python · 推送 2026-08-13 · [GitHub](https://github.com/theheavenlyd3mon/hermes-profiles) · 个人维护
+⭐ 62 · Python · 推送 2026-08-13 · [GitHub](https://github.com/theheavenlyd3mon/hermes-profiles) · 个人维护
 
 **Hermes Agent 的角色配置集合：编排/编码/科研等专用 agent 人格**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "theheavenlyd3mon/hermes-profiles 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 50 --> 62
-    line [54, 55, 51, 57, 58, 59, 60, 61, 61]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 50 --> 63
+    line [54, 55, 51, 57, 58, 59, 60, 61, 62]
 ```
 
-2026-10-29 54 → 2026-12-01 61（+7）
+2026-10-30 54 → 2026-12-02 62（+8）
 
 
 ---

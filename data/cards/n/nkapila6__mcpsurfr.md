@@ -1,6 +1,6 @@
 # nkapila6/mcpsurfr
 
-⭐ 151 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nkapila6/mcpsurfr) · 个人维护
+⭐ 151 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nkapila6/mcpsurfr) · 个人维护
 
 **无 API key 的本地网页搜索 MCP 服务器，结果在本机重排**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nkapila6/mcpsurfr 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "nkapila6/mcpsurfr 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 134 --> 152
-    line [148, 150, 135, 151, 151]
+    line [150, 135, 151, 151]
 ```
 
-2026-10-29 148 → 2026-12-01 151（+3）
+2026-10-30 150 → 2026-12-02 151（+1）
 
 
 ---

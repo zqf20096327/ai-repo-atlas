@@ -1,6 +1,6 @@
 # AIpRoBuilder/FlowX
 
-⭐ 296 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/AIpRoBuilder/FlowX) · [官网](https://www.flow-x.work) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **让编码 agent 生成、审计并运行 AI 工作流的 MCP 服务器与 SDK**
 
@@ -11,7 +11,7 @@ FlowX 通过 MCP、Python SDK 或 A2A 三个接口，让外部编码 agent 按�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

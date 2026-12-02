@@ -1,6 +1,6 @@
 # edagher92-coder/arc-llm-lab
 
-⭐ 12 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/edagher92-coder/arc-llm-lab) · [官网](https://edagher92-coder.github.io/arc-llm-lab/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/edagher92-coder/arc-llm-lab) · [官网](https://edagher92-coder.github.io/arc-llm-lab/) · 个人维护
 
 **Intel Arc 显卡上跑 Qwen 27B 的调优与评测栈：基准、调参、可靠性评估**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "edagher92-coder/arc-llm-lab 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02"]
     y-axis "stars" 9 --> 13
     line [11, 12, 10, 12, 11, 12, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

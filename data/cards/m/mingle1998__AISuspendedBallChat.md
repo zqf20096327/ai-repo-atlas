@@ -1,6 +1,6 @@
 # mingle1998/AISuspendedBallChat
 
-⭐ 37 · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/mingle1998/AISuspendedBallChat) · [官网](https://www.npmjs.com/package/ai-suspended-ball-chat) · 个人维护 · 中文 README
+⭐ 38 · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/mingle1998/AISuspendedBallChat) · [官网](https://www.npmjs.com/package/ai-suspended-ball-chat) · 个人维护 · 中文 README
 
 **Vue3 应用的 AI 聊天悬浮球/面板前端组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mingle1998/AISuspendedBallChat 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 38（+1）
 
 
 ---

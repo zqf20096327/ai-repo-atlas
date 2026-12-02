@@ -1,6 +1,6 @@
 # orhanerday/open-ai
 
-⭐ 2,358 · PHP · MIT · 推送 2026-10-21 · [GitHub](https://github.com/orhanerday/open-ai) · 个人维护
+⭐ 2,357 · PHP · MIT · 推送 2026-10-21 · [GitHub](https://github.com/orhanerday/open-ai) · 个人维护
 
 **给 PHP 开发者的 OpenAI REST API 客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "orhanerday/open-ai 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 2357 --> 2362
-    line [2361, 2360, 2359, 2358, 2358]
+    x-axis ["2026-10-30", "2026-11-13", "2026-11-16", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 2356 --> 2362
+    line [2361, 2360, 2359, 2358, 2357]
 ```
 
-2026-10-29 2,361 → 2026-12-01 2,358（-3）
+2026-10-30 2,361 → 2026-12-02 2,357（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # dynamicslab/pysindy
 
-⭐ 1,932 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/dynamicslab/pysindy) · [官网](https://pysindy.readthedocs.io/en/latest/) · 组织维护
+⭐ 1,934 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/dynamicslab/pysindy) · [官网](https://pysindy.readthedocs.io/en/latest/) · 组织维护
 
 **从测量数据稀疏辨识非线性动力学方程的 Python 库**
 
@@ -44,13 +44,13 @@ PySINDy 实现系统辨识方法 SINDy（Brunton et al. 2016a）及文献中的�
 
 ```mermaid
 xychart-beta
-    title "dynamicslab/pysindy 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1923 --> 1934
-    line [1925, 1927, 1928, 1929, 1924, 1930, 1931, 1933, 1932, 1933, 1932, 1932]
+    title "dynamicslab/pysindy 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1923 --> 1935
+    line [1927, 1928, 1929, 1924, 1930, 1931, 1933, 1932, 1933, 1932, 1934]
 ```
 
-2026-10-29 1,925 → 2026-12-01 1,932（+7）
+2026-10-30 1,927 → 2026-12-02 1,934（+7）
 
 
 ---

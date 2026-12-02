@@ -1,6 +1,6 @@
 # edwardjones7/keepos
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/edwardjones7/keepos) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/edwardjones7/keepos) · 个人维护
 
 **在 Obsidian 库内常驻运行的个人 Telegram AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "edwardjones7/keepos 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-29", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-29 3 → 2026-12-01 3（+0）
+2026-11-29 3 → 2026-12-02 4（+1）
 
 
 ---

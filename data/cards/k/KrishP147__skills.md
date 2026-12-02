@@ -1,6 +1,6 @@
 # KrishP147/skills
 
-⭐ 37 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/KrishP147/skills) · [官网](https://www.krishpunjabi.com/skills) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KrishP147/skills) · [官网](https://www.krishpunjabi.com/skills) · 个人维护
 
 **给开发者的 Claude Code 技能/子代理集合：规划、编排与多账号工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KrishP147/skills 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "KrishP147/skills 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36, 37, 37]
+    line [37, 36, 37, 37]
 ```
 
-2026-10-29 36 → 2026-12-01 37（+1）
+2026-10-30 37 → 2026-12-02 37（+0）
 
 
 ---

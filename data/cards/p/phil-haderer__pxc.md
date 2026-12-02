@@ -1,6 +1,6 @@
 # phil-haderer/pxc
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
+⭐ 207 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
 **给 PhotoCraft 用户的本地生成式 AI 图像伴侣：生成、扩图、填充、擦除、精修、放大**
 
@@ -47,12 +47,12 @@ PxC 是 PhotoCraft 图像编辑器的伴生应用，通过本机运行的 ComfyU
 ```mermaid
 xychart-beta
     title "phil-haderer/pxc 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 15 --> 189
-    line [29, 72, 134, 153, 175, 175]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 12 --> 224
+    line [29, 72, 134, 153, 175, 207]
 ```
 
-2026-11-26 29 → 2026-12-01 175（+146）
+2026-11-26 29 → 2026-12-02 207（+178）
 
 
 ---

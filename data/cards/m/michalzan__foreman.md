@@ -1,6 +1,6 @@
 # michalzan/foreman
 
-⭐ 4 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/michalzan/foreman) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/michalzan/foreman) · 个人维护
 
 **让 Claude Code 无人值守运行持续干活的 hooks 管家插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "michalzan/foreman 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-10 3 → 2026-12-01 4（+1）
+2026-11-10 3 → 2026-12-02 4（+1）
 
 
 ---

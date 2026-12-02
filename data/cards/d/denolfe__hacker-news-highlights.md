@@ -1,6 +1,6 @@
 # denolfe/hacker-news-highlights
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/denolfe/hacker-news-highlights) · [官网](https://hacker-news-highlights.transistor.fm/) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/denolfe/hacker-news-highlights) · [官网](https://hacker-news-highlights.transistor.fm/) · 个人维护
 
 **每日将 Hacker News 前 10 帖生成 AI 摘要播客**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "denolfe/hacker-news-highlights 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 20（+1）
 
 
 ---

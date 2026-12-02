@@ -1,6 +1,6 @@
 # 7oMB2006/Bilibili-Video-Research
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/7oMB2006/Bilibili-Video-Research) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/7oMB2006/Bilibili-Video-Research) · 个人维护 · 中文 README
 
 **面向 Codex/OpenCode 的 Bilibili 视频研究 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "7oMB2006/Bilibili-Video-Research 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-10-29 18 → 2026-12-01 19（+1）
+2026-10-30 18 → 2026-12-02 20（+2）
 
 
 ---

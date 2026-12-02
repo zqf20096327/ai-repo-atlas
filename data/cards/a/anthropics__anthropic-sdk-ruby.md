@@ -1,10 +1,10 @@
 # anthropics/anthropic-sdk-ruby
 
-⭐ 378 · Ruby · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
+⭐ 378 · Ruby · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
 
-**Ruby 应用接入 Claude API 的官方 SDK**
+**Ruby 开发者接入 Claude API 的官方 SDK**
 
-Anthropic 官方 Ruby SDK，通过 Claude API 在 Ruby 应用中调用 Claude 模型。安装方式为在 Gemfile 中添加 gem 依赖（当前版本 2.14.0），要求 Ruby 3.2.0 及以上。README 提供 getting started 示例代码，完整文档托管于 platform.claude.com。项目采用 Apache 2.0 许可，此前的版本及早期第三方贡献仍保留 MIT 许可。
+Anthropic 官方 Ruby SDK，让 Ruby 应用通过 Anthropic 客户端库调用 Claude API。通过 Gemfile 添加依赖即可安装，要求 Ruby 3.2.0 及以上版本。完整文档位于 platform.claude.com。许可证为 Apache 2.0，此前的历史版本及更早合并的第三方贡献仍按 MIT 许可发布。项目致谢了首个 Anthropic Ruby SDK 的原作者。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Anthropic 官方 Ruby SDK，通过 Claude API 在 Ruby 应用中调用 Claude �
 
 ## 能力要点
 
-- 官方维护的 Claude API Ruby 接入 SDK
-- 通过 Gemfile/gem 安装，版本 2.14.0
+- 提供从 Ruby 应用访问 Claude API 的官方 SDK
+- 通过 Gemfile 以 gem 形式安装（anthropic ~> 2.15.0）
 - 要求 Ruby 3.2.0+
-- Apache 2.0 许可，旧版本保留 MIT 许可
+- Apache 2.0 许可，历史版本保留 MIT 许可
 
 ## 适用场景
 
 - 在 Ruby 应用中调用 Claude API
-- 为 Ruby 项目接入 Claude 模型能力
+- 为 Ruby 项目集成 Anthropic 模型能力
 
 ## 场景标签
 
@@ -37,20 +37,20 @@ Anthropic 官方 Ruby SDK，通过 Claude API 在 Ruby 应用中调用 Claude �
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Ruby provides access to the Claude API from Ruby applications.
-> L11: ## Installation
+> L13: Add to your application's Gemfile:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anthropics/anthropic-sdk-ruby 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-02"]
     y-axis "stars" 375 --> 381
     line [377, 376, 378, 379, 380, 379, 378, 378]
 ```
 
-2026-10-29 377 → 2026-12-01 378（+1）
+2026-10-30 377 → 2026-12-02 378（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `db958a7e5eec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `1a4b14fc5053` · [字段定义](../../DATASET.md)*

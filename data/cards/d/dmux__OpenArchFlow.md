@@ -1,6 +1,6 @@
 # dmux/OpenArchFlow
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/dmux/OpenArchFlow) · [官网](https://openarchflow.cloud) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/dmux/OpenArchFlow) · [官网](https://openarchflow.cloud) · 组织维护
 
 **用自然语言生成 AWS 架构图并部署到本地模拟器的 PWA**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dmux/OpenArchFlow 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 26 --> 34
-    line [27, 28, 27, 30, 32, 33, 33]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 26 --> 35
+    line [27, 28, 27, 30, 32, 33, 34]
 ```
 
-2026-10-29 27 → 2026-12-01 33（+6）
+2026-10-30 27 → 2026-12-02 34（+7）
 
 
 ---

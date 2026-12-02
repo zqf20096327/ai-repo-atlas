@@ -1,6 +1,6 @@
 # KAYOYAK/hachimodock-minimind-esp32p4
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/KAYOYAK/hachimodock-minimind-esp32p4) · [官网](https://github.com/KAYOYAK/hachimodock-minimind-esp32p4/releases/tag/v0.1.0) · 个人维护 · 中文 README
+⭐ 6 · C · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/KAYOYAK/hachimodock-minimind-esp32p4) · [官网](https://github.com/KAYOYAK/hachimodock-minimind-esp32p4/releases/tag/v0.1.0) · 个人维护 · 中文 README
 
 **ESP32-P4 上全离线运行自训练 MiniMind 的 AI 桌宠**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KAYOYAK/hachimodock-minimind-esp32p4 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-11-08 4 → 2026-12-01 6（+2）
+2026-11-08 4 → 2026-12-02 6（+2）
 
 
 ---

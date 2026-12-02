@@ -1,6 +1,6 @@
 # alexandriax/pawvis
 
-⭐ 28 · Swift · MIT · 推送 2026-09-03 · [GitHub](https://github.com/alexandriax/pawvis) · [官网](https://pawvis.app) · 个人维护
+⭐ 29 · Swift · MIT · 推送 2026-09-03 · [GitHub](https://github.com/alexandriax/pawvis) · [官网](https://pawvis.app) · 个人维护
 
 **macOS 免触手势与语音控制应用：用手与语音代替鼠标键盘**
 
@@ -45,13 +45,13 @@ macOS 桌面应用，将摄像头画面中的手部追踪转为指针控制：�
 
 ```mermaid
 xychart-beta
-    title "alexandriax/pawvis 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 23 --> 29
-    line [24, 25, 24, 26, 27, 28, 28]
+    title "alexandriax/pawvis 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 23 --> 30
+    line [25, 24, 26, 27, 28, 29]
 ```
 
-2026-10-29 24 → 2026-12-01 28（+4）
+2026-10-30 25 → 2026-12-02 29（+4）
 
 
 ---

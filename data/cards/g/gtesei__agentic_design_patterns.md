@@ -1,6 +1,6 @@
 # gtesei/agentic_design_patterns
 
-⭐ 20 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/gtesei/agentic_design_patterns) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/gtesei/agentic_design_patterns) · 个人维护 · 中文 README
 
 **Agentic AI 设计模式精选目录：28 种模式的讲解与可运行示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gtesei/agentic_design_patterns 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-10-29 20 → 2026-12-01 20（+0）
+2026-10-30 20 → 2026-12-02 21（+1）
 
 
 ---

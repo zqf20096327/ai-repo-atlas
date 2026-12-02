@@ -1,6 +1,6 @@
 # iamarunbrahma/pdf-to-markdown
 
-⭐ 216 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/iamarunbrahma/pdf-to-markdown) · 个人维护
+⭐ 217 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/iamarunbrahma/pdf-to-markdown) · 个人维护
 
 **纯 Python 的 PDF 转 Markdown 结构化提取工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamarunbrahma/pdf-to-markdown 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-01"]
+    title "iamarunbrahma/pdf-to-markdown 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
     y-axis "stars" 212 --> 218
-    line [215, 216, 213, 217, 216, 216]
+    line [216, 213, 217, 216, 217]
 ```
 
-2026-10-29 215 → 2026-12-01 216（+1）
+2026-10-30 216 → 2026-12-02 217（+1）
 
 
 ---

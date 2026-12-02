@@ -1,6 +1,6 @@
 # ai9app/AI-Cinematic-Prompt-Director
 
-⭐ 27 · MIT · 推送 2026-06-21 · [GitHub](https://github.com/ai9app/AI-Cinematic-Prompt-Director) · [官网](https://ai9app.io/ai-media-agent) · 组织维护
+⭐ 28 · MIT · 推送 2026-06-21 · [GitHub](https://github.com/ai9app/AI-Cinematic-Prompt-Director) · [官网](https://ai9app.io/ai-media-agent) · 组织维护
 
 **面向 AI 视频模型的 250 条电影摄影知识库与提示词框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai9app/AI-Cinematic-Prompt-Director 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 20 --> 28
-    line [22, 23, 21, 24, 25, 26, 27, 27]
+    title "ai9app/AI-Cinematic-Prompt-Director 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 20 --> 29
+    line [23, 21, 24, 25, 26, 27, 28]
 ```
 
-2026-10-29 22 → 2026-12-01 27（+5）
+2026-10-30 23 → 2026-12-02 28（+5）
 
 
 ---

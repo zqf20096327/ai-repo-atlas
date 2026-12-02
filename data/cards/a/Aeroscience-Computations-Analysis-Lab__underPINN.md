@@ -1,6 +1,6 @@
 # Aeroscience-Computations-Analysis-Lab/underPINN
 
-⭐ 40 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/Aeroscience-Computations-Analysis-Lab/underPINN) · [官网](http://docs.underpinn.dev/) · 组织维护
+⭐ 41 · Python · GPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/Aeroscience-Computations-Analysis-Lab/underPINN) · [官网](http://docs.underpinn.dev/) · 组织维护
 
 **给科研与工程用户：基于 JAX 的物理信息神经网络（PINN）求解 PDE 的模块化框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aeroscience-Computations-Analysis-Lab/underPINN 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 36 --> 42
+    line [37, 38, 39, 40, 41]
 ```
 
-2026-10-29 37 → 2026-12-01 40（+3）
+2026-10-30 37 → 2026-12-02 41（+4）
 
 
 ---

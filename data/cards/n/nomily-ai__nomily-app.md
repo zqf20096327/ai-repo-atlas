@@ -1,6 +1,6 @@
 # nomily-ai/nomily-app
 
-⭐ 1,017 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护
+⭐ 1,018 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护
 
 **BYOK 录音伴侣应用：转录、说话人分离、AI 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nomily-ai/nomily-app 星数(近 6 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 1011 --> 1018
-    line [1012, 1013, 1014, 1015, 1017, 1017]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 1011 --> 1019
+    line [1012, 1013, 1014, 1015, 1017, 1018]
 ```
 
-2026-11-16 1,012 → 2026-12-01 1,017（+5）
+2026-11-16 1,012 → 2026-12-02 1,018（+6）
 
 
 ---

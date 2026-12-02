@@ -1,6 +1,6 @@
 # creativecommons/cc-signals
 
-⭐ 133 · CC-BY-4.0 · 推送 2025-12-04 · [GitHub](https://github.com/creativecommons/cc-signals) · [官网](https://creativecommons.org/ai-and-the-commons/cc-signals/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Creative Commons 提出的 AI 数据复用偏好信号规范草案**
 
@@ -11,7 +11,7 @@ CC signals 是 Creative Commons 发布的框架草案，供内容集合管理者
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

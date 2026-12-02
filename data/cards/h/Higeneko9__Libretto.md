@@ -1,6 +1,6 @@
 # Higeneko9/Libretto
 
-⭐ 17 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Higeneko9/Libretto) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Higeneko9/Libretto) · 个人维护
 
 **为 ComfyUI 用户提供节点式图像提示词组装与生成管理桌面工具**
 
@@ -46,12 +46,12 @@ Libretto 是面向 ComfyUI 用户的节点式提示词生成工具：把角色�
 ```mermaid
 xychart-beta
     title "Higeneko9/Libretto 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 2 --> 18
-    line [3, 11, 16, 17, 17]
+    x-axis ["2026-11-18", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 2 --> 20
+    line [3, 11, 16, 17, 19]
 ```
 
-2026-11-18 3 → 2026-12-01 17（+14）
+2026-11-18 3 → 2026-12-02 19（+16）
 
 
 ---

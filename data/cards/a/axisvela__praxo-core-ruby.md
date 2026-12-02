@@ -1,6 +1,6 @@
 # axisvela/praxo-core-ruby
 
-⭐ 3 · Ruby · MIT · 推送 2026-11-27 · [GitHub](https://github.com/axisvela/praxo-core-ruby) · [官网](https://axisvela.github.io/praxo-core/languages/ruby/) · 组织维护 · 中文 README
+⭐ 3 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/axisvela/praxo-core-ruby) · [官网](https://axisvela.github.io/praxo-core/languages/ruby/) · 组织维护 · 中文 README
 
 **给 Ruby 应用嵌入带策略与检查点的 agent 循环框架**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的 Ruby 实现：可嵌入 Ruby 应用的 MIT 许可 agent 框架，
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-ruby 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-01 3（+0）
+2026-11-29 3 → 2026-12-02 3（+0）
 
 
 ---

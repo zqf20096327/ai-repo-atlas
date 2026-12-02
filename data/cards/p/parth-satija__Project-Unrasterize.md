@@ -1,6 +1,6 @@
 # parth-satija/Project-Unrasterize
 
-⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/parth-satija/Project-Unrasterize) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/parth-satija/Project-Unrasterize) · 个人维护
 
 **从多视角渲染训练小型神经网络做 3D 物体任意视角合成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "parth-satija/Project-Unrasterize 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-30 5 → 2026-12-01 5（+0）
+2026-11-30 5 → 2026-12-02 6（+1）
 
 
 ---

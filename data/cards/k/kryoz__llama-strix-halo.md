@@ -1,6 +1,6 @@
 # kryoz/llama-strix-halo
 
-⭐ 14 · Shell · 推送 2026-07-26 · [GitHub](https://github.com/kryoz/llama-strix-halo) · 个人维护
+⭐ 15 · Shell · 推送 2026-07-26 · [GitHub](https://github.com/kryoz/llama-strix-halo) · 个人维护
 
 **AMD Strix Halo 128Gb 迷你主机上部署 llama.cpp 服务器的配置指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kryoz/llama-strix-halo 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

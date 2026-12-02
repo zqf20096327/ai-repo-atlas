@@ -1,6 +1,6 @@
 # jaimitoes/ComfyUI-LTX2-TRAINER
 
-⭐ 21 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/jaimitoes/ComfyUI-LTX2-TRAINER) · [官网](https://github.com/Lightricks/LTX-2) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/jaimitoes/ComfyUI-LTX2-TRAINER) · [官网](https://github.com/Lightricks/LTX-2) · 个人维护
 
 **ComfyUI 内训练 LTX 2.X 视频模型 LoRA 的自定义节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaimitoes/ComfyUI-LTX2-TRAINER 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 12 --> 22
-    line [14, 15, 17, 13, 19, 20, 21, 21]
+    title "jaimitoes/ComfyUI-LTX2-TRAINER 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 12 --> 23
+    line [15, 17, 13, 19, 20, 21, 22]
 ```
 
-2026-10-29 14 → 2026-12-01 21（+7）
+2026-10-30 15 → 2026-12-02 22（+7）
 
 
 ---

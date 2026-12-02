@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CoderOneHQ/ultimate-volleyball 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-10-29 99 → 2026-12-01 99（+0）
+2026-10-30 99 → 2026-12-02 99（+0）
 
 
 ---

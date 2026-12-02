@@ -1,6 +1,6 @@
 # TUI-NICR/ESANet
 
-⭐ 282 · Python · Apache-2.0 · 推送 2026-01-01 · [GitHub](https://github.com/TUI-NICR/ESANet) · 组织维护
+⭐ 283 · Python · Apache-2.0 · 推送 2026-01-01 · [GitHub](https://github.com/TUI-NICR/ESANet) · 组织维护
 
 **面向移动机器人的高效 RGB-D 室内语义分割网络**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "TUI-NICR/ESANet 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 280 --> 283
-    line [281, 282, 282]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 280 --> 284
+    line [281, 282, 283]
 ```
 
-2026-10-29 281 → 2026-12-01 282（+1）
+2026-10-30 281 → 2026-12-02 283（+2）
 
 
 ---

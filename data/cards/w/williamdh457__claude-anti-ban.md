@@ -1,6 +1,6 @@
 # williamdh457/claude-anti-ban
 
-⭐ 19 · PowerShell · MIT · 推送 2026-11-17 · [GitHub](https://github.com/williamdh457/claude-anti-ban) · 个人维护 · 中文 README
+⭐ 20 · PowerShell · MIT · 推送 2026-11-17 · [GitHub](https://github.com/williamdh457/claude-anti-ban) · 个人维护 · 中文 README
 
 **面向 Claude 用户的防封环境配置 skill：让 AI 自动完成一致性环境搭建**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "williamdh457/claude-anti-ban 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 4 --> 20
-    line [5, 19, 19]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 4 --> 21
+    line [5, 19, 20]
 ```
 
-2026-11-22 5 → 2026-12-01 19（+14）
+2026-11-22 5 → 2026-12-02 20（+15）
 
 
 ---

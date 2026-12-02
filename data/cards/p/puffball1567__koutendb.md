@@ -1,6 +1,6 @@
 # puffball1567/koutendb
 
-⭐ 20 · Nim · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/puffball1567/koutendb) · [官网](https://puffball1567.github.io/koutendb/) · 个人维护
+⭐ 21 · Nim · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/puffball1567/koutendb) · [官网](https://puffball1567.github.io/koutendb/) · 个人维护
 
 **面向 RAG/AI 检索的局部性优先文档+向量数据库**
 
@@ -46,12 +46,12 @@ KoutenDB 是用 Nim 编写的嵌入式/自托管文档与向量数据库：应�
 ```mermaid
 xychart-beta
     title "puffball1567/koutendb 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-10-29 19 → 2026-12-01 20（+1）
+2026-10-30 19 → 2026-12-02 21（+2）
 
 
 ---

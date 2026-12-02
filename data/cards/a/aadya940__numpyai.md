@@ -1,6 +1,6 @@
 # aadya940/numpyai
 
-⭐ 37 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/aadya940/numpyai) · [官网](https://numpyai.readthedocs.io/en/latest/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/aadya940/numpyai) · [官网](https://numpyai.readthedocs.io/en/latest/) · 个人维护
 
 **用自然语言操作 NumPy 数组的 Python 库（LLM 驱动）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aadya940/numpyai 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    line [36, 37, 36]
 ```
 
-2026-10-29 36 → 2026-12-01 37（+1）
+2026-10-30 36 → 2026-12-02 36（+0）
 
 
 ---

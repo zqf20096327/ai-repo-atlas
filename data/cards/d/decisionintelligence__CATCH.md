@@ -1,6 +1,6 @@
 # decisionintelligence/CATCH
 
-⭐ 211 · Python · 推送 2025-12-30 · [GitHub](https://github.com/decisionintelligence/CATCH) · [官网](https://arxiv.org/pdf/2410.12261) · 组织维护
+⭐ 212 · Python · 推送 2025-12-30 · [GitHub](https://github.com/decisionintelligence/CATCH) · [官网](https://arxiv.org/pdf/2410.12261) · 组织维护
 
 **多变量时间序列异常检测框架（ICLR 2025 论文官方实现）**
 
@@ -45,12 +45,12 @@ CATCH 是 ICLR 2025 论文的官方 PyTorch 实现，面向多变量时间序列
 ```mermaid
 xychart-beta
     title "decisionintelligence/CATCH 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 206 --> 212
-    line [208, 209, 207, 209, 210, 211, 211]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 206 --> 213
+    line [208, 209, 207, 209, 210, 211, 212]
 ```
 
-2026-10-29 208 → 2026-12-01 211（+3）
+2026-10-30 208 → 2026-12-02 212（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # shanraisshan/shanraisshan
 
-⭐ 35 · Python · 推送 2026-08-05 · [GitHub](https://github.com/shanraisshan/shanraisshan) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
+⭐ 36 · Python · 推送 2026-08-05 · [GitHub](https://github.com/shanraisshan/shanraisshan) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
 
 **软件架构师个人 GitHub 主页：聚合 Claude Code 等实践仓库与社区动态**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/shanraisshan 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 35, 36]
 ```
 
-2026-10-29 32 → 2026-12-01 35（+3）
+2026-10-30 32 → 2026-12-02 36（+4）
 
 
 ---

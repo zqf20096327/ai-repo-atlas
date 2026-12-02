@@ -1,6 +1,6 @@
 # mrcanlaco/PeakPulse-AI
 
-⭐ 97 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mrcanlaco/PeakPulse-AI) · [官网](https://pulse.freqpilot.dev) · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/mrcanlaco/PeakPulse-AI) · [官网](https://pulse.freqpilot.dev) · 个人维护 · 中文 README
 
 **实时金融衍生品市场异常检测与时序 ML 雷达系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrcanlaco/PeakPulse-AI 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 96 --> 99
-    line [97, 98, 97, 98, 97, 97]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 95 --> 99
+    line [97, 98, 97, 98, 97, 96]
 ```
 
-2026-10-29 97 → 2026-12-01 97（+0）
+2026-10-30 97 → 2026-12-02 96（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # appatalks/Synapse
 
-⭐ 3 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/appatalks/Synapse) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在本地硬件上运行 MoE 开放权重模型的桌面应用**
 
@@ -11,7 +11,7 @@ SYNAPSE 将本地聊天、模型控制、硬件监控与 OpenAI 兼容 API 集�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

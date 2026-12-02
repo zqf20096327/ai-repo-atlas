@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sinfony8838/LocalCode 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-12-01"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "Sinfony8838/LocalCode 星数(近 2 点)"
+    x-axis ["2026-10-28", "2026-12-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-10-27 4 → 2026-12-01 5（+1）
+2026-10-28 5 → 2026-12-02 5（+0）
 
 
 ---

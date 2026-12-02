@@ -1,6 +1,6 @@
 # MbBrainz/ttslab
 
-⭐ 57 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/MbBrainz/ttslab) · [官网](https://ttslab.dev) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/MbBrainz/ttslab) · [官网](https://ttslab.dev) · 个人维护
 
 **在浏览器本地测试 TTS/STT 模型的 Web 应用**
 
@@ -45,12 +45,12 @@ TTSLab 是一个基于 Next.js 的 Web 应用，用户可在浏览器中运行�
 ```mermaid
 xychart-beta
     title "MbBrainz/ttslab 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
     y-axis "stars" 53 --> 58
     line [55, 56, 54, 56, 57, 57]
 ```
 
-2026-10-29 55 → 2026-12-01 57（+2）
+2026-10-30 55 → 2026-12-02 57（+2）
 
 
 ---

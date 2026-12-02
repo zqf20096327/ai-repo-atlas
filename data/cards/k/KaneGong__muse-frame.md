@@ -1,6 +1,6 @@
 # KaneGong/muse-frame
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/KaneGong/muse-frame) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/KaneGong/muse-frame) · 个人维护 · 中文 README
 
 **给摄影师的本地 AI 人像摄影工作台，生成人像作品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KaneGong/muse-frame 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-01 3（+0）
+2026-11-28 3 → 2026-12-02 3（+0）
 
 
 ---

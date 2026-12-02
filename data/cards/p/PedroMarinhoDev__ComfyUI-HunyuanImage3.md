@@ -45,13 +45,13 @@ ComfyUI 自定义节点包，将腾讯 80B MoE 文生图模型 HunyuanImage-3.0�
 
 ```mermaid
 xychart-beta
-    title "PedroMarinhoDev/ComfyUI-HunyuanImage3 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
+    title "PedroMarinhoDev/ComfyUI-HunyuanImage3 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
     y-axis "stars" 42 --> 46
-    line [44, 45, 43, 44, 45, 45]
+    line [45, 43, 44, 45, 45]
 ```
 
-2026-10-29 44 → 2026-12-01 45（+1）
+2026-10-30 45 → 2026-12-02 45（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mayer79/statistical_computing_material
 
-⭐ 13 · TeX · 推送 2026-09-05 · [GitHub](https://github.com/mayer79/statistical_computing_material) · [官网](https://mayer79.github.io/statistical_computing_material/) · 组织维护
+⭐ 16 · TeX · 推送 2026-09-05 · [GitHub](https://github.com/mayer79/statistical_computing_material) · [官网](https://mayer79.github.io/statistical_computing_material/) · 组织维护
 
 **统计计算课程讲义：R 语言与统计/机器学习教学材料**
 
@@ -44,12 +44,12 @@ Michael Mayer 在伯尔尼大学讲授的 Statistical Computing 课程讲义仓�
 ```mermaid
 xychart-beta
     title "mayer79/statistical_computing_material 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 17
+    line [13, 16]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 16（+3）
 
 
 ---

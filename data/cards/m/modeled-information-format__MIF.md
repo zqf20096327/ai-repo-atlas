@@ -1,6 +1,6 @@
 # modeled-information-format/MIF
 
-⭐ 13 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/modeled-information-format/MIF) · [官网](https://mif-spec.dev/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/modeled-information-format/MIF) · [官网](https://mif-spec.dev/) · 个人维护
 
 **AI 知识可移植交换的开放内容格式规范（Markdown+JSON-LD）**
 
@@ -46,12 +46,12 @@ MIF（Modeled Information Format）是一个 MIT 许可的开放规范，为 OKF
 ```mermaid
 xychart-beta
     title "modeled-information-format/MIF 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 14（+1）
 
 
 ---

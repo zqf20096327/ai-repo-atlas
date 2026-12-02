@@ -1,6 +1,6 @@
 # hardenedlinux/SonicBoom
 
-⭐ 37 · C++ · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护 · 中文 README
+⭐ 36 · C++ · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护 · 中文 README
 
 **C++/CUDA 原生张量运行时，面向消费级 GPU 的本地 LLM 推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hardenedlinux/SonicBoom 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-23", "2026-11-30", "2026-12-02"]
     y-axis "stars" 30 --> 38
-    line [32, 31, 34, 33, 34, 35, 37, 37]
+    line [32, 31, 34, 33, 34, 35, 37, 36]
 ```
 
-2026-10-29 32 → 2026-12-01 37（+5）
+2026-10-30 32 → 2026-12-02 36（+4）
 
 
 ---

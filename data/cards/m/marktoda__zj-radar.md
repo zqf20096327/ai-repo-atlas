@@ -1,6 +1,6 @@
 # marktoda/zj-radar
 
-⭐ 75 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/marktoda/zj-radar) · [官网](https://crates.io/crates/zj-radar) · 个人维护
+⭐ 76 · Rust · MIT · 推送 2026-11-19 · [GitHub](https://github.com/marktoda/zj-radar) · [官网](https://crates.io/crates/zj-radar) · 个人维护
 
 **为 Zellij 用户提供跨标签页的 AI agent 状态侧栏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "marktoda/zj-radar 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 65 --> 76
-    line [67, 69, 66, 74, 75, 74, 75, 75]
+    title "marktoda/zj-radar 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 65 --> 77
+    line [69, 66, 74, 75, 74, 75, 76]
 ```
 
-2026-10-29 67 → 2026-12-01 75（+8）
+2026-10-30 69 → 2026-12-02 76（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # InternLM/EndoCoT
 
-⭐ 50 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/InternLM/EndoCoT) · [官网](https://internlm.github.io/EndoCoT/) · 组织维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/InternLM/EndoCoT) · [官网](https://internlm.github.io/EndoCoT/) · 组织维护 · 中文 README
 
 **扩散模型内生思维链推理训练范式，用于复杂结构化生成**
 
@@ -46,12 +46,12 @@ ECCV 2026 论文 EndoCoT 的官方实现：在扩散模型中引入内生的链�
 ```mermaid
 xychart-beta
     title "InternLM/EndoCoT 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 49 --> 52
-    line [51, 50, 50]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 48 --> 52
+    line [51, 50, 49]
 ```
 
-2026-10-29 51 → 2026-12-01 50（-1）
+2026-10-30 51 → 2026-12-02 49（-2）
 
 
 ---

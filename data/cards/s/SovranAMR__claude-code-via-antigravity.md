@@ -1,6 +1,6 @@
 # SovranAMR/claude-code-via-antigravity
 
-⭐ 48 · JavaScript · NOASSERTION · 推送 2026-02-13 · [GitHub](https://github.com/SovranAMR/claude-code-via-antigravity) · [官网](https://github.com/SovranAMR/claude-code-via-antigravity#quick-start) · 个人维护
+⭐ 49 · JavaScript · NOASSERTION · 推送 2026-02-13 · [GitHub](https://github.com/SovranAMR/claude-code-via-antigravity) · [官网](https://github.com/SovranAMR/claude-code-via-antigravity#quick-start) · 个人维护
 
 **本地代理：用 Google 订阅免费驱动 Claude Code CLI**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SovranAMR/claude-code-via-antigravity 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-01"]
-    y-axis "stars" 45 --> 49
-    line [46, 47, 46, 47, 48, 48]
+    title "SovranAMR/claude-code-via-antigravity 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
+    y-axis "stars" 45 --> 50
+    line [47, 46, 47, 48, 49]
 ```
 
-2026-10-29 46 → 2026-12-01 48（+2）
+2026-10-30 47 → 2026-12-02 49（+2）
 
 
 ---

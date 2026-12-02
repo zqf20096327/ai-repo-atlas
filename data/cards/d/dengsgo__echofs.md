@@ -1,6 +1,6 @@
 # dengsgo/echofs
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
 
 **把任意目录变成可分享、可挂载的 Web 站点的 Rust 文件服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dengsgo/echofs 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    line [32, 33, 32]
 ```
 
-2026-10-29 32 → 2026-12-01 33（+1）
+2026-10-30 32 → 2026-12-02 32（+0）
 
 
 ---

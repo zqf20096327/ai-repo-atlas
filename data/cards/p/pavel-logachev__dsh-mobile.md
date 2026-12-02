@@ -1,6 +1,6 @@
 # pavel-logachev/dsh-mobile
 
-⭐ 20 · Kotlin · MIT · 推送 2026-11-18 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://github.com/pavel-logachev/dsh-mobile/releases/latest) · 个人维护
+⭐ 21 · Kotlin · MIT · 推送 2026-11-18 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://github.com/pavel-logachev/dsh-mobile/releases/latest) · 个人维护
 
 **安卓手机远程操控电脑上 DeepSeek Harness agent 的客户端**
 
@@ -45,13 +45,13 @@ Android 应用（Kotlin/Jetpack Compose）配合电脑端的 Node.js 伴侣插�
 
 ```mermaid
 xychart-beta
-    title "pavel-logachev/dsh-mobile 星数(近 11 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-30", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 5 --> 21
-    line [6, 7, 8, 12, 14, 15, 16, 18, 19, 20, 20]
+    title "pavel-logachev/dsh-mobile 星数(近 10 点)"
+    x-axis ["2026-10-28", "2026-10-30", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 6 --> 22
+    line [7, 8, 12, 14, 15, 16, 18, 19, 20, 21]
 ```
 
-2026-10-27 6 → 2026-12-01 20（+14）
+2026-10-28 7 → 2026-12-02 21（+14）
 
 
 ---

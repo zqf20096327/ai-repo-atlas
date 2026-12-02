@@ -1,6 +1,6 @@
 # visual-layer/fastdup
 
-⭐ 1,914 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/visual-layer/fastdup) · [官网](https://docs.visual-layer.com/fastdup_docs_old/First%20Steps/getting-started) · 组织维护
+⭐ 1,913 · Python · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/visual-layer/fastdup) · [官网](https://docs.visual-layer.com/fastdup_docs_old/First%20Steps/getting-started) · 组织维护
 
 **图像/视频数据集质量分析工具：找重复、异常与错标**
 
@@ -45,12 +45,12 @@ fastdup 是面向图像与视频数据集的分析工具，识别重复/近重�
 ```mermaid
 xychart-beta
     title "visual-layer/fastdup 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-11", "2026-11-21", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 1913 --> 1918
-    line [1916, 1917, 1915, 1916, 1915, 1914, 1914]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-11", "2026-11-21", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 1912 --> 1918
+    line [1916, 1917, 1915, 1916, 1915, 1914, 1913]
 ```
 
-2026-10-29 1,916 → 2026-12-01 1,914（-2）
+2026-10-30 1,916 → 2026-12-02 1,913（-3）
 
 
 ---

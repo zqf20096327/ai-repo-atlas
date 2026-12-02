@@ -1,6 +1,6 @@
 # felan-ai/felan
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/felan-ai/felan) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/felan-ai/felan) · 组织维护
 
 **面向开发者的本地终端编程 Agent，注重成本与可验证任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "felan-ai/felan 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "felan-ai/felan 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 19, 21, 21]
+    line [20, 19, 21, 21]
 ```
 
-2026-10-29 19 → 2026-12-01 21（+2）
+2026-10-30 20 → 2026-12-02 21（+1）
 
 
 ---

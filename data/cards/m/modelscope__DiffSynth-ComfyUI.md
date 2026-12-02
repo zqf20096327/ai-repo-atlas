@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-ComfyUI
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/modelscope/DiffSynth-ComfyUI) · 组织维护 · 中文 README
 
 **将 DiffSynth-Studio 生成能力接入 ComfyUI 的自定义节点插件**
 
@@ -45,12 +45,12 @@ ModelScope 维护的 ComfyUI 自定义节点插件：把 DiffSynth-Studio 的模
 ```mermaid
 xychart-beta
     title "modelscope/DiffSynth-ComfyUI 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 10 --> 14
-    line [12, 13, 11, 12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 10 --> 15
+    line [12, 13, 11, 12, 13, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 13（+1）
+2026-10-30 12 → 2026-12-02 14（+2）
 
 
 ---

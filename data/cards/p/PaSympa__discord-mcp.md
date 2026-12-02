@@ -1,6 +1,6 @@
 # PaSympa/discord-mcp
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/PaSympa/discord-mcp) · [官网](https://pasympa.github.io/discord-mcp/) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PaSympa/discord-mcp) · [官网](https://pasympa.github.io/discord-mcp/) · 个人维护
 
 **让 AI 助手通过 MCP 管理与审核 Discord 服务器的服务器**
 
@@ -46,12 +46,12 @@ discord-mcp 是一个 MCP server，将 Claude、Codex、Cursor、VS Code 等 MCP
 ```mermaid
 xychart-beta
     title "PaSympa/discord-mcp 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02"]
     y-axis "stars" 28 --> 43
     line [29, 32, 33, 34, 37, 38, 39, 41, 42, 42]
 ```
 
-2026-10-29 29 → 2026-12-01 42（+13）
+2026-10-30 29 → 2026-12-02 42（+13）
 
 
 ---

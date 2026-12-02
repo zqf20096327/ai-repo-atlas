@@ -44,12 +44,12 @@ DeepMind 发布的《Sharpness-Aware Minimization and the Edge of Stability》�
 ```mermaid
 xychart-beta
     title "google-deepmind/sam_edge 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 22 → 2026-12-02 22（+0）
 
 
 ---

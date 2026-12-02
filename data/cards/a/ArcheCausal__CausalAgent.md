@@ -1,6 +1,6 @@
 # ArcheCausal/CausalAgent
 
-⭐ 39 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/ArcheCausal/CausalAgent) · 组织维护 · 中文 README
+⭐ 39 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ArcheCausal/CausalAgent) · 组织维护 · 中文 README
 
 **面向表格数据的因果分析多智能体应用，产出报告与因果图**
 
@@ -45,13 +45,13 @@ CausalAgent 是面向表格数据的因果分析 Web 应用：用户上传数据
 
 ```mermaid
 xychart-beta
-    title "ArcheCausal/CausalAgent 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "ArcheCausal/CausalAgent 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 35 --> 40
-    line [36, 37, 36, 39, 39]
+    line [37, 36, 39, 39]
 ```
 
-2026-10-29 36 → 2026-12-01 39（+3）
+2026-10-30 37 → 2026-12-02 39（+2）
 
 
 ---

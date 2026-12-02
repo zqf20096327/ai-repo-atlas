@@ -1,6 +1,6 @@
 # Pulkit-Khandelwal/purple-mri
 
-⭐ 26 · Python · 推送 2026-11-23 · [GitHub](https://github.com/Pulkit-Khandelwal/purple-mri) · [官网](https://purple-mri.readthedocs.io) · 组织维护
+⭐ 26 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Pulkit-Khandelwal/purple-mri) · [官网](https://purple-mri.readthedocs.io) · 组织维护
 
 **离体人脑 MRI 分割、皮层重建与解剖分区的科研工具链**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Pulkit-Khandelwal/purple-mri 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-10-29 26 → 2026-12-01 26（+0）
+2026-10-30 26 → 2026-12-02 26（+0）
 
 
 ---

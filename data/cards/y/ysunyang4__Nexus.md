@@ -1,10 +1,10 @@
 # ysunyang4/Nexus
 
-⭐ 516 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ysunyang4/Nexus) · [官网](https://github.com/ysunyang4/Nexus) · 个人维护 · 中文 README
+⭐ 526 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/ysunyang4/Nexus) · [官网](https://github.com/ysunyang4/Nexus) · 个人维护
 
-**本地 MCP 执行网关：让网页版 AI 操作本地文件、终端与 Git**
+**AI agent 的本地执行运行时：任务、记忆与回滚留在自己机器上**
 
-Nexus 是一个本地 MCP 执行网关，提供两种运行方式：一是通过 WebAgent 浏览器扩展把 ChatGPT、DeepSeek、Claude、Gemini、Kimi 等网页聊天接入本地仓库、终端、LSP、Git worktree 与构建流程，无需 API key；二是通过 Streamable HTTP MCP 端点（127.0.0.1:18080/mcp）为 Cursor、Claude Code 等原生客户端提供 Blender、Unity、Playwright、Windows Computer Use 等工具，并内置 token 节流机制。共提供 332 个规范化 MCP 工具，带操作日志 WAL、路径沙箱与权限控制。桌面端基于 Tauri 2 构建，AGPL-3.0 许可。
+Nexus 将 AI 模型推理与本地工具执行分离：提供 Action Ledger WAL、检查点回滚、持久任务与项目记忆、令牌权限守卫，并通过 3 个通用元工具（发现/执行/脚本）暴露 332 项能力，统一连接 ComfyUI、Blender、Unity、Playwright、Git、终端与外部 MCP 服务器。接入方式包括桌面安装包（Windows/macOS/Linux）、WebAgent 浏览器扩展桥接网页 AI，以及 MCP 客户端配置；也可从源码构建（需 Node.js>=24、pnpm>=10、Rust）。适合希望在本地托管 agent 执行环境的开发者。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@ Nexus 是一个本地 MCP 执行网关，提供两种运行方式：一是通过
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 332 个规范化 MCP 工具，覆盖文件系统、Git、终端、浏览器自动化等 24 个能力维度
-- 内置 Token Guardrail：按需发现工具、单轮批量执行、载荷卸载以减少上下文占用
-- ACID 操作日志 WAL：写前日志、崩溃恢复与幂等防护
-- 多级路径沙箱与敏感文件屏蔽，命令风险分级并默认阻断破坏性系统调用
+- 3 个元工具暴露 332 项能力，降低上下文开销
+- Action Ledger WAL 与检查点回滚机制
+- 桌面安装包 + WebAgent 浏览器扩展 + MCP 网关多种接入
+- 本地令牌与工作区权限控制（Read-Only 默认）
 
 ## 适用场景
 
-- 让网页版 AI 订阅直接操作本地代码仓库完成编写与测试修复
-- 为 Cursor/Claude Code 等客户端接入桌面与 3D 工具
-- AI 驱动的 Blender/Unity 场景与着色器生成
-- Windows 桌面 UI 自动化与视觉验证
+- 让 ChatGPT/DeepSeek 等网页 AI 直接操作本地工作区文件
+- 为 Claude Code、Cursor 等 MCP 客户端提供统一本地执行环境
+- AI 编码工作流中的多文件编辑与版本回滚
+- 通过 MCP 统一驱动 ComfyUI/Blender/Unity 等创意软件
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: **Nexus** is a local MCP execution gateway with two ways to run—giving browser-based AI chats Codex-style workstati
-> L25: |**⚡ Native Clients → Token-Lean & Supercharged** *(Cursor, Antigravity, Claude Code, Codex CLI, Windsurf)*|Connect
+> L25: Nexus is a local runtime that keeps tasks, memory and rollback state outside the chat window. MCP is one of the way
+> L29: - **Execution Intelligence** — Discover, compose, and execute tools through a context-efficient 3-meta-tool archite
+> L44: |**Claude Code**|Streamable HTTP MCP|One-line `claude mcp add` setup|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ysunyang4/Nexus 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 360 --> 530
-    line [374, 406, 431, 452, 478, 493, 496, 505, 510, 513, 516, 516]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 359 --> 541
+    line [374, 406, 431, 452, 478, 493, 496, 505, 510, 513, 516, 526]
 ```
 
-2026-11-18 374 → 2026-12-01 516（+142）
+2026-11-18 374 → 2026-12-02 526（+152）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2a28ef087e8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `f62a57760e1b` · [字段定义](../../DATASET.md)*

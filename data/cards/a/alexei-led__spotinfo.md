@@ -1,6 +1,6 @@
 # alexei-led/spotinfo
 
-⭐ 165 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/alexei-led/spotinfo) · 个人维护
+⭐ 166 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/alexei-led/spotinfo) · 个人维护
 
 **跨 AWS/GCP/Azure 的 Spot 实例比价 CLI，内嵌价格快照可离线**
 
@@ -45,12 +45,12 @@ Go 编写的命令行工具，面向需要挑选 Spot/抢占式实例的云成�
 ```mermaid
 xychart-beta
     title "alexei-led/spotinfo 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 163 --> 166
-    line [165, 164, 165, 165]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 163 --> 167
+    line [165, 164, 165, 166]
 ```
 
-2026-10-29 165 → 2026-12-01 165（+0）
+2026-10-30 165 → 2026-12-02 166（+1）
 
 
 ---

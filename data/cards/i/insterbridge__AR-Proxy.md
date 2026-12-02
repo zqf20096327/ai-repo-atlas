@@ -1,6 +1,6 @@
 # insterbridge/AR-Proxy
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/insterbridge/AR-Proxy) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/insterbridge/AR-Proxy) · 个人维护
 
 **本地自动重试代理，为 AgentRouter 上游失败做重试与并发限制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "insterbridge/AR-Proxy 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-14", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-14 3 → 2026-12-01 4（+1）
+2026-11-14 3 → 2026-12-02 5（+2）
 
 
 ---

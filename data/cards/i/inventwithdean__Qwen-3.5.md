@@ -1,6 +1,6 @@
 # inventwithdean/Qwen-3.5
 
-⭐ 4 · Rust · MIT · 推送 2026-10-24 · [GitHub](https://github.com/inventwithdean/Qwen-3.5) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 实现的 Qwen3.5 2B 本地推理引擎，含自研 GPU 内核**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

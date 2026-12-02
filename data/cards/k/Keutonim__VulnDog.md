@@ -1,6 +1,6 @@
 # Keutonim/VulnDog
 
-⭐ 37 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Keutonim/VulnDog) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Keutonim/VulnDog) · 个人维护
 
 **给漏洞猎手的本地被动代理：标记流量中值得追查的请求**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Keutonim/VulnDog 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 6 --> 39
-    line [8, 12, 25, 37, 37]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 5 --> 44
+    line [8, 12, 25, 37, 41]
 ```
 
-2026-11-26 8 → 2026-12-01 37（+29）
+2026-11-26 8 → 2026-12-02 41（+33）
 
 
 ---

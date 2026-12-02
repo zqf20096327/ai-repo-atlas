@@ -1,6 +1,6 @@
 # thisis0xczar/FrogPost
 
-⭐ 110 · JavaScript · 推送 2025-12-04 · [GitHub](https://github.com/thisis0xczar/FrogPost) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **测试 iframe postMessage 通信安全漏洞的 Chrome 扩展**
 

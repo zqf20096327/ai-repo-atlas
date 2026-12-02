@@ -1,6 +1,6 @@
 # eric11yothelast-Hwanshen/PhantomCheck
 
-⭐ 41 · Kotlin · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/eric11yothelast-Hwanshen/PhantomCheck) · [官网](https://github.com/eric11yothelast-Hwanshen/PhantomCheck/releases/latest) · 个人维护 · 中文 README
+⭐ 43 · Kotlin · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/eric11yothelast-Hwanshen/PhantomCheck) · [官网](https://github.com/eric11yothelast-Hwanshen/PhantomCheck/releases/latest) · 个人维护 · 中文 README
 
 **面向 Android 用户的本地防诈骗短信与通知管理应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eric11yothelast-Hwanshen/PhantomCheck 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 27 --> 42
-    line [28, 35, 39, 41, 41]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 27 --> 44
+    line [28, 35, 39, 41, 43]
 ```
 
-2026-11-26 28 → 2026-12-01 41（+13）
+2026-11-26 28 → 2026-12-02 43（+15）
 
 
 ---

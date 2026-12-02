@@ -1,6 +1,6 @@
 # WeiminXiong/Video2GUI
 
-⭐ 40 · JavaScript · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/WeiminXiong/Video2GUI) · [官网](https://weiminxiong.github.io/Video2GUI/) · 组织维护 · 中文 README
+⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-06-29 · [GitHub](https://github.com/WeiminXiong/Video2GUI) · [官网](https://weiminxiong.github.io/Video2GUI/) · 组织维护 · 中文 README
 
 **从互联网视频自动合成 GUI 交互轨迹数据集（WildGUI）的论文代码库**
 
@@ -44,12 +44,12 @@ ICML 2026 论文 Video2GUI 的代码与数据仓库：提出三阶段全自动�
 ```mermaid
 xychart-beta
     title "WeiminXiong/Video2GUI 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-10-29 40 → 2026-12-01 40（+0）
+2026-10-30 40 → 2026-12-02 41（+1）
 
 
 ---

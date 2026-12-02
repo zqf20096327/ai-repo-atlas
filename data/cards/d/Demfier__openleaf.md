@@ -46,12 +46,12 @@ Manifest V3 浏览器扩展，嵌入 overleaf.com 编辑器：Citations 标签�
 ```mermaid
 xychart-beta
     title "Demfier/openleaf 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-10-29 129 → 2026-12-01 129（+0）
+2026-10-30 129 → 2026-12-02 129（+0）
 
 
 ---

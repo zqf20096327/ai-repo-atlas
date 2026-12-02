@@ -1,6 +1,6 @@
 # ollama4j/ollama4j-examples
 
-⭐ 10 · Java · MIT · 推送 2025-12-04 · [GitHub](https://github.com/ollama4j/ollama4j-examples) · [官网](https://ollama4j.github.io/ollama4j/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Java 开发者的 Ollama4j 库示例集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

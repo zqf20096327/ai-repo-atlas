@@ -1,6 +1,6 @@
 # jishnujayakumar/MV-Tractus
 
-⭐ 124 · C · 推送 2025-12-04 · [GitHub](https://github.com/jishnujayakumar/MV-Tractus) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从 H264 视频中提取运动向量的 CLI 与 Python 工具**
 

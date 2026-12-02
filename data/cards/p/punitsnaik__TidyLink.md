@@ -1,6 +1,6 @@
 # punitsnaik/TidyLink
 
-⭐ 26 · Kotlin · MIT · 推送 2026-11-23 · [GitHub](https://github.com/punitsnaik/TidyLink) · 个人维护
+⭐ 26 · Kotlin · MIT · 推送 2026-11-30 · [GitHub](https://github.com/punitsnaik/TidyLink) · 个人维护
 
 **Android 书签管理器：AI 自动分类与摘要保存的链接**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "punitsnaik/TidyLink 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-02"]
     y-axis "stars" 22 --> 27
     line [23, 24, 23, 24, 25, 26, 26]
 ```
 
-2026-10-29 23 → 2026-12-01 26（+3）
+2026-10-30 23 → 2026-12-02 26（+3）
 
 
 ---

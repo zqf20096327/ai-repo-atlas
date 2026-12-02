@@ -45,12 +45,12 @@ ICML 2026 论文 CorrSteer 的官方实现：一种生成时 LLM steering 方法
 ```mermaid
 xychart-beta
     title "seonglae/CorrSteer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 12（+0）
 
 
 ---

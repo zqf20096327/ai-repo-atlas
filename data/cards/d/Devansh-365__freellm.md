@@ -1,6 +1,6 @@
 # Devansh-365/freellm
 
-⭐ 79 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
+⭐ 80 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Devansh-365/freellm) · [官网](https://freellms.vercel.app) · 个人维护
 
 **面向开发者的 OpenAI 兼容免费 LLM 网关，聚合 8 家提供商自动切换**
 
@@ -45,13 +45,13 @@ TypeScript 编写的 API 网关，以 OpenAI 兼容端点聚合 Groq、Gemini、
 
 ```mermaid
 xychart-beta
-    title "Devansh-365/freellm 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 65 --> 80
-    line [66, 68, 66, 71, 72, 73, 75, 78, 79, 79]
+    title "Devansh-365/freellm 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 65 --> 81
+    line [68, 66, 71, 72, 73, 75, 78, 79, 80]
 ```
 
-2026-10-29 66 → 2026-12-01 79（+13）
+2026-10-30 68 → 2026-12-02 80（+12）
 
 
 ---

@@ -1,10 +1,10 @@
 # ModelCloud/GPTQModel
 
-⭐ 1,298 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ 1,298 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
-**为 LLM 提供量化压缩、评估与多硬件加速推理的工具包**
+**LLM 量化压缩工具包，支持多硬件后端推理部署**
 
-GPTQModel 是一个 LLM 量化平台，把校准、量化、评估、格式转换与加速推理整合在一个工作流中：从预训练模型出发，选择压缩配方（GPTQ/AWQ/EXL3/GGUF/FP8/MACaQ 等十余种方法），验证质量后保存量化检查点，用于原生推理或兼容部署引擎。支持多GPU/加速器/CPU 后端与 MoE、多模态模型，通过 PyPI 发布，量化检查点可在 Hugging Face 检索。
+将校准、量化、评估、转换与加速推理整合为单一工作流：从预训练模型出发，选择压缩方案（GPTQ、AWQ、QQQ、EXL3、Paro、MACaQ、NVFP4 等多种量化方法），验证质量后保存检查点，供原生推理或兼容部署引擎使用。以 PyPI 包形式发布，支持 NVIDIA CUDA、AMD ROCm/HIP、Intel XPU、Tenstorrent、Apple Metal/MLX 等硬件路径，并可导出 GGUF（需 llama-cpp-python extra）。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ GPTQModel 是一个 LLM 量化平台，把校准、量化、评估、格式转�
 
 ## 能力要点
 
-- 十余种量化方法：GPTQ、ADMM-Q、AWQ、QQQ、EXL3、GGUF、FP8、MACaQ 等
-- 覆盖 NVIDIA CUDA、AMD ROCm、Apple Metal/MLX、Tenstorrent 等后端
-- 量化-评估-转换-推理一体化工作流，检查点可在兼容引擎部署
-- 支持 dense 与 MoE 工作流，校准批次可自动调节
+- 整合校准、量化、评估、转换与加速推理的统一工作流
+- 支持 GPTQ/AWQ/QQQ/EXL3/MACaQ/NVFP4 等多种量化方法
+- 覆盖 CUDA、ROCm、XPU、Tenstorrent、Metal/MLX 等硬件后端
+- model.budget() 可估算上下文长度与批量大小是否适配显存预算
 
 ## 适用场景
 
-- 把大模型压缩到低比特以减少显存占用后本地部署
-- 为 GGUF/vLLM/SGLang 等引擎生成量化检查点
-- 对比不同量化配方在 WikiText-2 等基准上的质量
+- 将本地大模型压缩到低比特以减少显存占用
+- 为 vLLM/SGLang 等部署引擎生成兼容检查点
+- 在 AMD、Apple、华为等非 NVIDIA 硬件上运行量化模型
+- 对比不同量化方法在 WikiText-2 困惑度上的质量表现
 
 ## 场景标签
 
-`模型量化` `推理引擎` `模型评测` · 领域:评测与运维
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3:  An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators
 > L74: GPT-QModel brings calibration, quantization, evaluation, conversion, and accelerated
-> L76: recipe, validate its quality, and save a checkpoint for native inference or a
+> L83: |**GPTQ**|Calibration-driven, low-bit weight quantization with mixed precision and broad checkpoint/runtime support
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ModelCloud/GPTQModel 星数(近 18 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02"]
     y-axis "stars" 1275 --> 1300
     line [1281, 1283, 1284, 1277, 1288, 1289, 1290, 1289, 1290, 1291, 1292, 1293, 1295, 1294, 1295, 1296, 1298, 1298]
 ```
 
-2026-10-29 1,281 → 2026-12-01 1,298（+17）
+2026-10-30 1,281 → 2026-12-02 1,298（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `b089f9cb940d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `79be27623c5d` · [字段定义](../../DATASET.md)*

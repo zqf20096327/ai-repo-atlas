@@ -45,12 +45,12 @@ TableMamba 是 PyTorch 实现的序列推荐模型：以 Mamba 选择性状态�
 ```mermaid
 xychart-beta
     title "kyegomez/TableMamba 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

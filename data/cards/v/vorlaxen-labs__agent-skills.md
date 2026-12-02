@@ -1,6 +1,6 @@
 # vorlaxen-labs/agent-skills
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/vorlaxen-labs/agent-skills) · [官网](https://www.npmjs.com/package/@vorlaxen-labs/agent-skills) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vorlaxen-labs/agent-skills) · [官网](https://www.npmjs.com/package/@vorlaxen-labs/agent-skills) · 组织维护
 
 **为 AI 编码工具安装 SKILL.md 技能并生成 AGENTS.md 的 CLI**
 
@@ -46,12 +46,12 @@ Vorlaxen Labs 出品的 npm CLI，提供 init/add/hub/update/remove/doctor/list 
 ```mermaid
 xychart-beta
     title "vorlaxen-labs/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-01"]
+    x-axis ["2026-11-22", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-01 10（+0）
+2026-11-22 10 → 2026-12-02 10（+0）
 
 
 ---

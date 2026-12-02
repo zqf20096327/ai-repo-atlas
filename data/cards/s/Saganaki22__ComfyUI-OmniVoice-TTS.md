@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-OmniVoice-TTS
 
-⭐ 568 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/Saganaki22/ComfyUI-OmniVoice-TTS) · [官网](https://zhu-han.github.io/omnivoice/) · 个人维护 · 中文 README
+⭐ 569 · Python · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/Saganaki22/ComfyUI-OmniVoice-TTS) · [官网](https://zhu-han.github.io/omnivoice/) · 个人维护 · 中文 README
 
 **ComfyUI 的 OmniVoice 零样本文本转语音节点集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-OmniVoice-TTS 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 560 --> 569
-    line [562, 563, 561, 566, 567, 568, 568]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 560 --> 570
+    line [562, 563, 561, 566, 567, 568, 569]
 ```
 
-2026-10-29 562 → 2026-12-01 568（+6）
+2026-10-30 562 → 2026-12-02 569（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-RTX-EP-ABI
 
-⭐ 33 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/NVIDIA/TensorRT-RTX-EP-ABI) · [官网](https://nvidia.github.io/TensorRT-RTX-EP-ABI/) · 组织维护
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/TensorRT-RTX-EP-ABI) · [官网](https://nvidia.github.io/TensorRT-RTX-EP-ABI/) · 组织维护
 
 **面向 NVIDIA RTX GPU 的 ONNX Runtime 推理执行提供器插件**
 
@@ -46,12 +46,12 @@ NVIDIA 维护的独立插件，实现 ORT Plugin EP ABI，通过 TensorRT for RT
 ```mermaid
 xychart-beta
     title "NVIDIA/TensorRT-RTX-EP-ABI 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-10-29", "2026-12-02"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-10-28 33 → 2026-12-01 33（+0）
+2026-10-29 33 → 2026-12-02 34（+1）
 
 
 ---

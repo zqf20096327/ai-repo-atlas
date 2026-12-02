@@ -1,10 +1,10 @@
 # Dicklesworthstone/fast_vector_similarity
 
-⭐ 431 · Rust · 推送 2026-11-29 · [GitHub](https://github.com/Dicklesworthstone/fast_vector_similarity) · [官网](https://pypi.org/project/fast-vector-similarity/) · 个人维护
+⭐ 430 · Rust · 推送 2026-12-01 · [GitHub](https://github.com/Dicklesworthstone/fast_vector_similarity) · [官网](https://pypi.org/project/fast-vector-similarity/) · 个人维护
 
-**给需要比较向量嵌入的开发者提供多指标相似度计算与搜索的 Rust 库**
+**给数据分析和 ML 开发者的高性能向量相似度 Rust 库**
 
-以 Rust 实现并附带 Python 绑定的向量相似度计算库：支持 Spearman、Kendall Tau、距离相关性、Jensen-Shannon、Hoeffding's D、互信息、余弦相似度等指标，并提供自助法（bootstrap）置信区间估计。通过 rayon 并行与向量化运算提升性能，附带基准测试与数值正确性验证套件。面向需要比较文本嵌入或统计向量的数据分析与机器学习场景，可直接处理 4096 维 LLM 嵌入，提供批量打分、top-k 搜索与可复用索引类。
+以 Rust 实现并附带 Python 绑定的向量相似度计算库：支持 Spearman、Kendall Tau、距离相关性、Jensen-Shannon、Hoeffding's D、归一化互信息、余弦相似度等 9 种度量，并通过自助法（bootstrapping）估计度量的置信区间。内部使用 rayon 并行与 ndarray 向量化操作，附带基准测试套件验证数值正确性。提供批量打分、top-k 检索、成对距离矩阵（含 condensed 形式）等 API，结果以 JSON 或原生列表返回，可直接对接 sklearn 层次聚类等下游流程。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 8 种相似度/依赖度量指标与自助法置信区间
-- rayon 并行计算与 ndarray 向量化优化
-- Python 绑定提供批量打分、top-k 搜索与 CosineIndex/SimilarityIndex 可复用索引
-- 附带基准测试套件验证数值正确性
+- 9 种相似度/相关性度量与自助法置信区间
+- rayon 并行与 ndarray 向量化的性能优化
+- 批量 top-k 检索与成对距离矩阵（支持 sklearn precomputed 与 SciPy 层次聚类）
+- Cargo.toml 引入 Rust 或 pip 安装 Python 绑定两种使用方式
 
 ## 适用场景
 
-- 对 LLM 生成的文本嵌入做相似度排序与 top-k 检索
-- 统计分析中计算向量间多种依赖度量与置信区间
-- 在 Rust 项目中复用同一语料库反复执行嵌入搜索
+- 对 LLM 文本嵌入（如 4096 维向量）做相似度排序与 top-k 检索
+- 为聚类分析生成成对距离矩阵并用 silhouette 评估
+- 用统计相关性度量分析变量间依赖关系
+- 通过自助法重采样评估相似度得分的稳定性
 
 ## 场景标签
 
@@ -38,20 +39,21 @@
 ## 证据(README 行号)
 
 > L5: The Fast Vector Similarity Library is a high-performance Rust-based tool for efficiently computing similarity measur
-> L48: - `py_compute_vector_similarity_stats`: For computing various vector similarity measures.
+> L81: ## Use with Text Embedding Vectors from LLMs
+> L83: This library is highly compatible with modern language models like Llama2, enabling easy analysis of text embedding
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/fast_vector_similarity 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02"]
     y-axis "stars" 428 --> 432
-    line [429, 430, 429, 430, 431, 431]
+    line [429, 430, 429, 430, 431, 430]
 ```
 
-2026-10-29 429 → 2026-12-01 431（+2）
+2026-10-30 429 → 2026-12-02 430（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0632ba82ddb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `1de5c42a769a` · [字段定义](../../DATASET.md)*

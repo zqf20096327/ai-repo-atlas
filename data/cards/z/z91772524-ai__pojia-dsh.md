@@ -1,6 +1,6 @@
 # z91772524-ai/pojia-dsh
 
-⭐ 17 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/pojia-dsh) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/z91772524-ai/pojia-dsh) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 写入操作者人格配置的本地脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "z91772524-ai/pojia-dsh 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 17, 17]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 17, 18]
 ```
 
-2026-10-29 14 → 2026-12-01 17（+3）
+2026-10-30 14 → 2026-12-02 18（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # kaanncavdar/ratica
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/kaanncavdar/ratica) · [官网](https://ratica.kaancavdar.com) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/kaanncavdar/ratica) · [官网](https://ratica.kaancavdar.com) · 个人维护
 
 **离线 AI PDF 整书翻译器，保留原版式并输出 EPUB**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kaanncavdar/ratica 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 7 --> 16
-    line [8, 9, 8, 12, 13, 14, 15, 15]
+    title "kaanncavdar/ratica 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 7 --> 17
+    line [9, 8, 12, 13, 14, 15, 16]
 ```
 
-2026-10-29 8 → 2026-12-01 15（+7）
+2026-10-30 9 → 2026-12-02 16（+7）
 
 
 ---

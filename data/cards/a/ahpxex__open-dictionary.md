@@ -1,6 +1,6 @@
 # ahpxex/open-dictionary
 
-⭐ 146 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/ahpxex/open-dictionary) · [官网](https://ahpxex.github.io/open-english-dictionary/) · 个人维护 · 中文 README
+⭐ 147 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/ahpxex/open-dictionary) · [官网](https://ahpxex.github.io/open-english-dictionary/) · 个人维护 · 中文 README
 
 **面向语言学习者的开放英语词典及可复现数据管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahpxex/open-dictionary 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 140 --> 147
-    line [143, 142, 143, 142, 141, 142, 143, 144, 145, 146, 146]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 140 --> 148
+    line [143, 142, 143, 142, 141, 142, 143, 144, 145, 146, 147]
 ```
 
-2026-10-29 143 → 2026-12-01 146（+3）
+2026-10-30 143 → 2026-12-02 147（+4）
 
 
 ---

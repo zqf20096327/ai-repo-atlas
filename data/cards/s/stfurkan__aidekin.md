@@ -1,6 +1,6 @@
 # stfurkan/aidekin
 
-⭐ 15 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/stfurkan/aidekin) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/stfurkan/aidekin) · 组织维护
 
 **一行脚本嵌入网站的浏览器内端侧语音+文本 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stfurkan/aidekin 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-29 15 → 2026-12-01 15（+0）
+2026-10-30 15 → 2026-12-02 16（+1）
 
 
 ---

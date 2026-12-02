@@ -1,6 +1,6 @@
 # IlhamriSKY/TEDI
 
-⭐ 173 · TypeScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/IlhamriSKY/TEDI) · [官网](https://tedi.ilhamriski.com) · 个人维护
+⭐ 172 · TypeScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/IlhamriSKY/TEDI) · [官网](https://tedi.ilhamriski.com) · 个人维护
 
 **八合一开发者工作台：终端/SSH/编辑器/AI Agent 集于一个窗口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IlhamriSKY/TEDI 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-25", "2026-12-02"]
     y-axis "stars" 167 --> 174
-    line [169, 168, 170, 171, 173, 173]
+    line [169, 168, 170, 171, 173, 172]
 ```
 
-2026-10-29 169 → 2026-12-01 173（+4）
+2026-10-30 169 → 2026-12-02 172（+3）
 
 
 ---

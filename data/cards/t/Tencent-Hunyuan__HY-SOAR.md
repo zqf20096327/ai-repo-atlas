@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY-SOAR
 
-⭐ 752 · Python · NOASSERTION · 推送 2026-04-21 · [GitHub](https://github.com/Tencent-Hunyuan/HY-SOAR) · 组织维护 · 中文 README
+⭐ 751 · Python · NOASSERTION · 推送 2026-04-21 · [GitHub](https://github.com/Tencent-Hunyuan/HY-SOAR) · 组织维护 · 中文 README
 
 **扩散模型的无奖励后训练方法：生成时自我纠错**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HY-SOAR 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 751 --> 753
-    line [752, 752]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 750 --> 753
+    line [752, 751]
 ```
 
-2026-10-29 752 → 2026-12-01 752（+0）
+2026-10-30 752 → 2026-12-02 751（-1）
 
 
 ---

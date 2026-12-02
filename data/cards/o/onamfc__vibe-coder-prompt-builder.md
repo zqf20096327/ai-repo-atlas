@@ -1,6 +1,6 @@
 # onamfc/vibe-coder-prompt-builder
 
-⭐ 12 · TypeScript · 推送 2025-12-04 · [GitHub](https://github.com/onamfc/vibe-coder-prompt-builder) · [官网](https://vibe-coder-prompt-builder.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **帮助 vibe coder 生成生产级项目规格提示词的 React 应用**
 

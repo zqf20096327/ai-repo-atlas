@@ -1,6 +1,6 @@
 # yang-ai-lab/HEARTS
 
-⭐ 55 · Python · 推送 2026-06-29 · [GitHub](https://github.com/yang-ai-lab/HEARTS) · [官网](https://yang-ai-lab.github.io/HEARTS/) · 组织维护
+⭐ 56 · Python · 推送 2026-06-29 · [GitHub](https://github.com/yang-ai-lab/HEARTS) · [官网](https://yang-ai-lab.github.io/HEARTS/) · 组织维护
 
 **评测 LLM agent 在健康时间序列上推理能力的基准框架**
 
@@ -45,12 +45,12 @@ HEARTS 是一个面向真实健康时间序列数据的 LLM agent 推理评测�
 ```mermaid
 xychart-beta
     title "yang-ai-lab/HEARTS 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 52 --> 56
-    line [55, 53, 55, 55]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 52 --> 57
+    line [55, 53, 55, 56]
 ```
 
-2026-10-29 55 → 2026-12-01 55（+0）
+2026-10-30 55 → 2026-12-02 56（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Yuvakunaal/kunaal-illustrations
 
-⭐ 11 · MIT · 推送 2026-06-25 · [GitHub](https://github.com/Yuvakunaal/kunaal-illustrations) · [官网](https://kunaal-portfolio.vercel.app/) · 个人维护
+⭐ 12 · MIT · 推送 2026-06-25 · [GitHub](https://github.com/Yuvakunaal/kunaal-illustrations) · [官网](https://kunaal-portfolio.vercel.app/) · 个人维护
 
 **让 AI agent 为英文文章生成手绘风格插图的技术**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yuvakunaal/kunaal-illustrations 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 12（+2）
 
 
 ---

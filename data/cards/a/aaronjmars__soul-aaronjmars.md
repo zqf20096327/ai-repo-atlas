@@ -1,6 +1,6 @@
 # aaronjmars/soul-aaronjmars
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aaronjmars/soul-aaronjmars) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/aaronjmars/soul-aaronjmars) · 个人维护
 
 **让 LLM 以特定真人口吻思考与回应的人格档案框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaronjmars/soul-aaronjmars 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 14（+1）
 
 
 ---

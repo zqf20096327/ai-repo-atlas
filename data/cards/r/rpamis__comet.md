@@ -1,10 +1,10 @@
 # rpamis/comet
 
-⭐ 3,326 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/rpamis/comet) · [官网](https://docs.comet.rpamis.com) · 组织维护 · 中文 README
+⭐ 3,330 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rpamis/comet) · [官网](https://docs.comet.rpamis.com) · 组织维护 · 中文 README
 
-**为 agent 提供可恢复长任务工作流与 Skill 平台的开发工具**
+**面向 agent 的可恢复长任务工作流与 Skill 平台**
 
-Comet 是面向 agent 的可恢复长任务工作流与 Skill 平台，提供两条独立的需求工作流：Native（面向强模型，由自身纯 Node.js 运行时驱动，无需 Bash/WSL）与 Classic（保留 OpenSpec + Superpowers 五阶段治理）。通过 Comet Any 与 JavaScript/TypeScript SDK 将既有 Skills 与工具组合为带用户确认、结果校验、中断恢复的工作流；Comet Eval 提供 Rubric、Pass@k、Pass^k 评分以评估 Skill；并含个人记忆、项目知识管理与三栏 Dashboard。跨平台支持 Windows/macOS/Linux，任务状态存于项目内以便恢复。
+为 agent 提供可恢复的长时任务工作流与 Skill 平台：内置 Native（仅依赖自身 Runtime，面向强模型）与 Classic（保留 OpenSpec + Superpowers 五阶段治理）两条工作流；通过 Comet Any 与 JavaScript/TypeScript SDK 将已有 Skills 和工具组合成带用户确认、结果校验与中断恢复的工作流；Comet Eval 提供 Rubric、Pass@k、Pass^k 评分以评估 Skill。纯 Node.js Runtime 支持 Windows/macOS/Linux，任务状态存于项目内以支持中断后恢复，并提供三栏 Dashboard。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Comet 是面向 agent 的可恢复长任务工作流与 Skill 平台，提供两
 
 ## 能力要点
 
-- Native/Classic 双工作流与状态机、阶段检查、可恢复归档
-- Supervisor Change 按依赖 DAG 拆分需求，多 agent 在隔离 worktree 并行实现
-- @rpamis/comet/runtime SDK 编排 Skill/工具步骤、审批与中断恢复
-- Comet Eval 以 Rubric、Pass@k、Pass^k 评分并支持接入 LangSmith
+- Native/Classic 双工作流，`/comet` 按项目配置确定性转发
+- SDK（@rpamis/comet/runtime）编排工具/Skill 步骤、审批与中断恢复
+- Comet Eval 用 Rubric/Pass@k/Pass^k 评分评估 Skill，支持接入 LangSmith
+- 纯 Node.js 跨平台 Runtime，无需 Bash/WSL，任务状态支持恢复
 
 ## 适用场景
 
-- 将需求从确认到验收归档跑成可恢复的开发工作流
-- 把已有 Skills 组合为带确认与恢复的独立工作流应用
-- 用 Pass@k/Pass^k 与 Rubric 评估和迭代自建 Skill
-- 多 agent 并行交付含多个独立交付物的复杂需求
+- 把需求从确认到验收归档交给 agent 工作流执行
+- 将已有 Skills 组合成可安装分发的工作流应用
+- 为自建 Skill 建立可复现的评估与迭代流程
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `知识库管理` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L57: **Comet is a resumable long-running task workflow and Skill platform for agents.**
-> L99: - **Composable Skill Runtime SDK** — `@rpamis/comet/runtime` orchestrates Skill/tool steps, approval, outcome valid
+> L63: Use Comet Any or the SDK to combine existing Skills and tools into workflows with user confirmation, outcome valida
+> L65: Use Comet Eval to evolve your Skills with scientific **Rubric**, **Pass@k**, and **Pass^k** scoring.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rpamis/comet 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 3220 --> 3335
-    line [3241, 3255, 3260, 3263, 3229, 3283, 3290, 3292, 3294, 3295, 3298, 3299, 3298, 3303, 3306, 3305, 3307, 3311, 3313, 3316, 3322, 3324, 3322, 3326, 3326]
+    title "rpamis/comet 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 3219 --> 3340
+    line [3255, 3260, 3263, 3229, 3283, 3290, 3292, 3294, 3295, 3298, 3299, 3298, 3303, 3306, 3305, 3307, 3311, 3313, 3316, 3322, 3324, 3322, 3326, 3330]
 ```
 
-2026-10-29 3,241 → 2026-12-01 3,326（+85）
+2026-10-30 3,255 → 2026-12-02 3,330（+75）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `7460c9037bbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `532ba871cbb4` · [字段定义](../../DATASET.md)*

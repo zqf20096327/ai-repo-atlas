@@ -46,12 +46,12 @@ ActiveCampaign 官方维护的 Postmark 邮件平台 Agent Skills 集合，包�
 ```mermaid
 xychart-beta
     title "ActiveCampaign/postmark-skills 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-19", "2026-11-26", "2026-12-02"]
     y-axis "stars" 45 --> 48
     line [46, 47, 46, 46]
 ```
 
-2026-10-29 46 → 2026-12-01 46（+0）
+2026-10-30 46 → 2026-12-02 46（+0）
 
 
 ---

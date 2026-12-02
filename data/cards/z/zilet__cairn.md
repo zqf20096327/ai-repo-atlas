@@ -1,6 +1,6 @@
 # zilet/cairn
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zilet/cairn) · [官网](https://codespaces.new/zilet/cairn) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zilet/cairn) · [官网](https://codespaces.new/zilet/cairn) · 个人维护
 
 **自托管健康教练系统：整合训练/饮食/睡眠/体检数据给出每日建议**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zilet/cairn 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-10-29 10 → 2026-12-01 12（+2）
+2026-10-30 10 → 2026-12-02 13（+3）
 
 
 ---

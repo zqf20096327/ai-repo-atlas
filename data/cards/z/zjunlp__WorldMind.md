@@ -1,6 +1,6 @@
 # zjunlp/WorldMind
 
-⭐ 46 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/zjunlp/WorldMind) · [官网](https://zjunlp.github.io/WorldMind/) · 组织维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/zjunlp/WorldMind) · [官网](https://zjunlp.github.io/WorldMind/) · 组织维护 · 中文 README
 
 **通过经验学习对齐智能体世界模型的研究框架（EMNLP 2026）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/WorldMind 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-11", "2026-11-15", "2026-12-02"]
     y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    line [44, 45, 46, 45]
 ```
 
-2026-10-29 44 → 2026-12-01 46（+2）
+2026-10-30 44 → 2026-12-02 45（+1）
 
 
 ---

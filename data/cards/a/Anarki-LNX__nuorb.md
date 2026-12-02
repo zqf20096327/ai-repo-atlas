@@ -1,6 +1,6 @@
 # Anarki-LNX/nuorb
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Anarki-LNX/nuorb) · [官网](https://anarki-lnx.github.io/nuorb/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Anarki-LNX/nuorb) · [官网](https://anarki-lnx.github.io/nuorb/) · 个人维护
 
 **自托管私有 AI 语音助手：Docker 服务器 + Android 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anarki-LNX/nuorb 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 3（+0）
 
 
 ---

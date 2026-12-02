@@ -1,6 +1,6 @@
 # voocel/litellm
 
-⭐ 69 · Go · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/voocel/litellm) · 个人维护 · 中文 README
+⭐ 70 · Go · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/voocel/litellm) · 个人维护 · 中文 README
 
 **Go 语言多供应商 LLM 调用 SDK 与自托管网关**
 
@@ -45,12 +45,12 @@ LiteLLM Go 是一个类型化的 Go SDK：根包提供与供应商无关的 API�
 ```mermaid
 xychart-beta
     title "voocel/litellm 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-25", "2026-12-02"]
     y-axis "stars" 66 --> 71
-    line [67, 69, 70, 69, 69]
+    line [67, 69, 70, 69, 70]
 ```
 
-2026-10-29 67 → 2026-12-01 69（+2）
+2026-10-30 67 → 2026-12-02 70（+3）
 
 
 ---

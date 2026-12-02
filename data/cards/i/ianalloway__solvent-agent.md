@@ -1,6 +1,6 @@
 # ianalloway/solvent-agent
 
-⭐ 115 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://pypi.org/project/solvent-agent/) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://pypi.org/project/solvent-agent/) · 个人维护
 
 **离线优先的 Python AI agent：模拟经营一个自带利润门控的小型研究业务**
 
@@ -45,13 +45,13 @@ SOLVENT 是一个 CLI 形式的 AI agent，模拟研究业务的完整商业闭�
 
 ```mermaid
 xychart-beta
-    title "ianalloway/solvent-agent 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-01"]
+    title "ianalloway/solvent-agent 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
     y-axis "stars" 110 --> 116
-    line [111, 112, 111, 114, 115, 115]
+    line [112, 111, 114, 115, 115]
 ```
 
-2026-10-29 111 → 2026-12-01 115（+4）
+2026-10-30 112 → 2026-12-02 115（+3）
 
 
 ---

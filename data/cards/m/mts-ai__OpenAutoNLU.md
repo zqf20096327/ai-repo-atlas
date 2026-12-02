@@ -1,6 +1,6 @@
 # mts-ai/OpenAutoNLU
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/mts-ai/OpenAutoNLU) · [官网](https://openautonlu.dev) · 组织维护 · 中文 README
+⭐ 57 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/mts-ai/OpenAutoNLU) · [官网](https://openautonlu.dev) · 组织维护 · 中文 README
 
 **面向从业者与科研的 NLU 模型自动训练流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mts-ai/OpenAutoNLU 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 56 --> 59
+    line [58, 57]
 ```
 
-2026-10-29 58 → 2026-12-01 58（+0）
+2026-10-30 58 → 2026-12-02 57（-1）
 
 
 ---

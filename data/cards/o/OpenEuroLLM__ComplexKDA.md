@@ -1,6 +1,6 @@
 # OpenEuroLLM/ComplexKDA
 
-⭐ 12 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/OpenEuroLLM/ComplexKDA) · [官网](https://arxiv.org/abs/2609.24797) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/OpenEuroLLM/ComplexKDA) · [官网](https://arxiv.org/abs/2609.24797) · 组织维护
 
 **Complex Kimi Delta Attention 论文的可复现实验工件库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenEuroLLM/ComplexKDA 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-28", "2026-12-02"]
     y-axis "stars" 8 --> 13
     line [10, 9, 10, 11, 12, 12]
 ```
 
-2026-10-29 10 → 2026-12-01 12（+2）
+2026-10-30 10 → 2026-12-02 12（+2）
 
 
 ---

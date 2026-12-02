@@ -1,10 +1,10 @@
 # Twigpine/openclaude
 
-⭐ 34,590 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
+⭐ 34,607 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Twigpine/openclaude) · [官网](https://openclaude.twigpine.com) · 组织维护
 
-**开源终端编码 Agent CLI：一个入口接入云与本地多种模型后端**
+**面向多模型后端的终端 coding-agent CLI**
 
-面向终端的编码 Agent 命令行工具，可在同一终端工作流中调用 OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama、Atomic Chat 等后端。功能覆盖 bash 与文件工具、grep/glob、子 Agent、任务、MCP、斜杠命令、流式输出、会话恢复/分叉/管理、后台会话（含 ps/wait/logs/attach/agents 子命令）以及网页搜索后端选择。通过 /provider 做引导式供应商配置并保存凭据 profile；不自动读取项目 .env，不读取 .claude 配置目录，无需安装 Claude Code。安装方式为 npm 全局包与 AUR 包，运行需 Node.js >=24.22.1。
+开源的 coding-agent 命令行工具，可在云 API 与本地模型后端之间保持统一的终端工作流：提示、工具调用、子代理、MCP、斜杠命令与流式输出。支持 OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama、Atomic Chat 等后端，通过 /provider 进行引导式配置并保存凭证档案。基于 npm 安装，运行需 Node.js ≥24.22.1（源码构建需 Bun），附 VS Code 扩展；后台会话为本地子进程，不启动守护进程或网络服务。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 单一 CLI 接入云 API 与本地模型后端（OpenAI 兼容、Gemini、GitHub Models、Ollama 等）
-- 编码 Agent 工作流：bash、文件工具、grep/glob、agents、tasks、MCP、web 工具
-- 后台会话管理与等待/日志/派发子命令，适用于脚本与 CI
-- 捆绑 VS Code 扩展与 /provider 引导式供应商配置
+- 一个 CLI 接入云 API 与本地模型后端，无需逐厂商工具
+- 内置 bash、文件工具、grep、glob、agents、tasks、MCP 与 web 工具
+- 会话恢复/分叉、会话管理及后台会话（--bg/agents/ps/logs/wait）
+- 配套 VS Code 扩展与 Arch Linux AUR 社区包
 
 ## 适用场景
 
-- 在终端里用统一工作流切换云与本地模型做编码任务
-- 在 CI 脚本中运行并等待非交互的后台 Agent 任务
-- 用 MCP、斜杠命令和子 Agent 组织自己的编码工作流
+- 在终端用同一套工作流切换云端 API 和本地 Ollama 模型
+- 通过 /provider 保存多家服务商配置档案
+- 用后台会话在 CI 或脚本中运行长任务并等待结果
 
 ## 场景标签
 
@@ -46,20 +46,20 @@
 
 > L7: OpenClaude is an open-source coding-agent CLI for cloud and local model providers.
 > L9: Use OpenAI-compatible APIs, Gemini, GitHub Models, Codex OAuth, Codex, Ollama, Atomic Chat, and other supported back
-> L103: - Coding-agent workflows in one place: bash, file tools, grep, glob, agents, tasks, MCP, and web tools
+> L101: - One CLI across cloud APIs and local model backends — no per-provider tooling
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Twigpine/openclaude 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 34083 --> 34636
-    line [34192, 34210, 34215, 34224, 34245, 34129, 34308, 34316, 34335, 34347, 34360, 34375, 34382, 34398, 34405, 34420, 34425, 34452, 34475, 34485, 34500, 34538, 34550, 34561, 34568, 34590, 34590]
+    title "Twigpine/openclaude 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 34082 --> 34654
+    line [34210, 34215, 34224, 34245, 34129, 34308, 34316, 34335, 34347, 34360, 34375, 34382, 34398, 34405, 34420, 34425, 34452, 34475, 34485, 34500, 34538, 34550, 34561, 34568, 34590, 34607]
 ```
 
-2026-10-29 34,192 → 2026-12-01 34,590（+398）
+2026-10-30 34,210 → 2026-12-02 34,607（+397）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `aed6b72866d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `eb0925d19731` · [字段定义](../../DATASET.md)*

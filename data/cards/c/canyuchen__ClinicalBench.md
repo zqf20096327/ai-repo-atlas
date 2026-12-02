@@ -1,6 +1,6 @@
 # canyuchen/ClinicalBench
 
-⭐ 40 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/canyuchen/ClinicalBench) · [官网](https://clinicalbench.github.io) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/canyuchen/ClinicalBench) · [官网](https://clinicalbench.github.io) · 组织维护
 
 **临床预测基准：22 个 LLM 对 11 个传统 ML 模型的评测框架**
 
@@ -45,12 +45,12 @@ KDD 2026 论文的官方代码库，提供可安装的 clinicalbench 包：在 M
 ```mermaid
 xychart-beta
     title "canyuchen/ClinicalBench 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-10-30", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-10-29 39 → 2026-12-01 40（+1）
+2026-10-30 39 → 2026-12-02 41（+2）
 
 
 ---

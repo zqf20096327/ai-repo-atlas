@@ -1,6 +1,6 @@
 # notaaaronfr/myelinate
 
-⭐ 7 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/notaaaronfr/myelinate) · [官网](https://notaaaronfr.github.io/myelinate/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给任意 agent 框架加自改进技能与记忆的治理网关**
 
@@ -11,7 +11,7 @@ Myelinate 是一个可挂接到任意 agent 框架的自改进组件：agent 每
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

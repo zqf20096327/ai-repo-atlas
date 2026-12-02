@@ -1,22 +1,22 @@
 # scikit-learn/scikit-learn
 
-⭐ 68,381 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/scikit-learn/scikit-learn) · [官网](https://scikit-learn.org) · 组织维护
+⭐ 68,403 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/scikit-learn/scikit-learn) · [官网](https://scikit-learn.org) · 组织维护
 
-**给 Python 用户提供构建于 SciPy 之上的机器学习模块**
+**Python 机器学习库：提供分类回归聚类等算法**
 
-基于 SciPy 的 Python 机器学习模块，以 3-Clause BSD 许可分发。项目 2007 年由 David Cournapeau 在 Google Summer of Code 中发起，现由志愿者社区并获多个组织支持维护。要求 Python ≥3.12 及 NumPy、SciPy、Narwhals、joblib、threadpoolctl 等依赖；绘图功能需 Matplotlib。支持 pip 或 conda-forge 安装，可用 pytest 运行测试套件，通过 git clone 获取最新源码，并附开发指南与变更日志。
+基于 SciPy 的 Python 机器学习模块，以 3-Clause BSD 许可分发，由社区志愿者及多家机构支持维护（始于 2007 年 GSoC 项目）。依赖 Python ≥3.12、NumPy、SciPy、Narwhals、joblib、threadpoolctl；绘图与示例另需 Matplotlib、scikit-image、pandas、seaborn、Plotly 等可选依赖。通过 pip 或 conda 安装，可用 pytest 运行测试套件，提供文档、变更日志与贡献指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -26,39 +26,39 @@
 
 ## 能力要点
 
-- 基于 SciPy 的 Python 机器学习模块，BSD 3-Clause 许可
-- 支持 pip 与 conda-forge 两种安装途径
-- 绘图能力（plot_ 函数与 *Display 类）依赖 Matplotlib
-- 提供开发指南、测试套件与 SKLEARN_SEED 随机种子控制
+- 构建于 SciPy 之上的 Python 机器学习模块
+- 支持 pip 与 conda 两种安装方式
+- 提供 pytest 测试套件与 SKLEARN_SEED 随机数控制
+- BSD 3-Clause 许可，社区与机构共同维护
 
 ## 适用场景
 
-- 在 Python 环境中安装并使用机器学习模块
-- 为已有 NumPy/SciPy 工作流补充机器学习能力
-- 以贡献者身份参与代码、文档与测试开发
+- 在 Python 项目中加入机器学习算法
+- 复现他人论文中的数据处理与建模流程
+- 参与开源机器学习库的代码贡献
 
 ## 场景标签
 
- · 领域:机器学习/数据科学工具库
+ · 领域:机器学习/通用算法库
 
 ## 证据(README 行号)
 
 > L48: **scikit-learn** is a Python module for machine learning built on top of
-> L56: It is currently maintained by a community of contributors, with volunteers but also `support from several
-> L61: Installation
+> L49: SciPy and is distributed under the 3-Clause BSD license.
+> L66: scikit-learn requires:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "scikit-learn/scikit-learn 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 67837 --> 68430
-    line [67975, 67908, 67929, 67949, 67956, 67886, 68092, 68134, 68144, 68159, 68162, 68172, 68185, 68205, 68219, 68233, 68254, 68275, 68280, 68291, 68299, 68331, 68350, 68342, 68356, 68381, 68381]
+    title "scikit-learn/scikit-learn 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 67835 --> 68454
+    line [67908, 67929, 67949, 67956, 67886, 68092, 68134, 68144, 68159, 68162, 68172, 68185, 68205, 68219, 68233, 68254, 68275, 68280, 68291, 68299, 68331, 68350, 68342, 68356, 68381, 68403]
 ```
 
-2026-10-29 67,975 → 2026-12-01 68,381（+406）
+2026-10-30 67,908 → 2026-12-02 68,403（+495）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `1a518d0e9189` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4689dd29134f` · [字段定义](../../DATASET.md)*

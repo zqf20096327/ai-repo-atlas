@@ -1,16 +1,16 @@
 # saksham2001/PulseLoopiOS
 
-⭐ 340 · Swift · CC-BY-4.0 · 推送 2026-11-16 · [GitHub](https://github.com/saksham2001/PulseLoopiOS) · 个人维护
+⭐ 342 · Swift · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/saksham2001/PulseLoopiOS) · 个人维护
 
-**平价智能指环的 iOS 健康追踪器，可选拒绝付费墙的 AI 教练**
+**平价智能戒指的原生 iOS 健康追踪器，带可选 AI 教练**
 
-原生 iOS 健康追踪应用，通过蓝牙 LE 直连指环、解码私有协议（心率、血氧、步数、睡眠分期等），不依赖厂商云与账号，数据经 SwiftData 本地持久化。提供 Today/Vitals/Sleep/Activity 仪表盘、锻炼记录、营养追踪、Apple Health 导出与 Strava 上传。可叠加 AI 教练：基于用户数据的 agent 循环，读取指标、自主分析、绘图、长期记忆，支持 OpenAI/Gemini/OpenRouter/MiniMax/苹果端侧模型及自托管 OpenAI 兼容服务器。支持 8 个驱动家族的指环；CC BY 4.0 许可。
+PulseLoop 是面向平价蓝牙智能戒指的原生 iOS 健康追踪应用，通过 BLE 直连戒指解码其私有协议（心率、血氧、步数、睡眠分期等），无厂商云与账号，数据经 SwiftData 本地存储。提供 Today/Vitals/Sleep/Activity 仪表盘、锻炼记录、营养追踪、Apple Health 导出与 Strava 上传。可选 AI 教练以 agent 循环读取用户指标，运行分析、生成图表、维护长期记忆并回答睡眠/心率/活动相关问题。安装方式包括 TestFlight beta、侧载 IPA 或 Xcode 源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- BLE 直连指环解码私有协议，无厂商云、无账号
-- 可选拟人 AI 教练：数据分析、绘图、长期记忆与工具调用
-- 8 个驱动家族支持多型号平价指环，含能力检测
-- Apple Health 导出、Strava 上传、GPS 路线与灵动岛组件
+- BLE 直连戒指解码私有协议，无厂商云、无账号
+- AI 教练支持 OpenAI、Gemini、OpenRouter、Apple 端侧模型及 Ollama/llama.cpp/vLLM 等自托管服务器
+- 支持 8 个戒指驱动家族，含 Colmi R02 系列等型号适配表
+- 锻炼记录、营养追踪、Apple Health 导出与 Strava 上传
 
 ## 适用场景
 
-- 用平价指环本地追踪睡眠、心率与活动数据
-- 通过 AI 教练提问个人睡眠与恢复情况
-- 自托管本地 LLM 服务器做隐私优先的 AI 分析
-- 将指环数据导出到 Apple Health 或 Strava
+- 用几十美元的智能戒指追踪睡眠、心率与活动数据
+- 自托管本地 LLM 作为私人健康教练分析我的恢复状况
+- 把戒指数据导出到 Apple Health 并上传 Strava
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:健康/可穿戴设备
 
 ## 证据(README 行号)
 
 > L31: PulseLoop is a native iOS health tracker for affordable Bluetooth smart rings,
+> L39: static charts, you get a coach that can read your metrics, run its own
 > L63: - **AI Coach** — an agentic loop (OpenAI, Google Gemini, OpenRouter, MiniMax,
-> L145: **Not supported:** Oura, Ultrahuman, RingConn, and the SIMSONLAB **LA380-YJ**.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "saksham2001/PulseLoopiOS 星数(近 16 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 308 --> 344
-    line [316, 326, 327, 328, 311, 333, 335, 336, 337, 338, 340, 338, 340, 341, 340, 340]
+    title "saksham2001/PulseLoopiOS 星数(近 15 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 308 --> 345
+    line [326, 327, 328, 311, 333, 335, 336, 337, 338, 340, 338, 340, 341, 340, 342]
 ```
 
-2026-10-29 316 → 2026-12-01 340（+24）
+2026-10-30 326 → 2026-12-02 342（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2d28471a2c44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `9298b1dedaf7` · [字段定义](../../DATASET.md)*

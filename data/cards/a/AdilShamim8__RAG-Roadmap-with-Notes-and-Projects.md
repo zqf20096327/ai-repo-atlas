@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdilShamim8/RAG-Roadmap-with-Notes-and-Projects 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-01"]
+    title "AdilShamim8/RAG-Roadmap-with-Notes-and-Projects 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
     y-axis "stars" 9 --> 14
-    line [11, 12, 10, 12, 13, 13]
+    line [12, 10, 12, 13, 13]
 ```
 
-2026-10-29 11 → 2026-12-01 13（+2）
+2026-10-30 12 → 2026-12-02 13（+1）
 
 
 ---

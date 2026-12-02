@@ -1,6 +1,6 @@
 # danterolle/tund
 
-⭐ 14 · C · MIT · 推送 2026-08-14 · [GitHub](https://github.com/danterolle/tund) · [官网](https://danterolle.github.io/tund/) · 个人维护
+⭐ 15 · C · MIT · 推送 2026-08-14 · [GitHub](https://github.com/danterolle/tund) · [官网](https://danterolle.github.io/tund/) · 个人维护
 
 **自建虚拟局域网工具：UDP 隧道组建 10.9.0.0/24 联机子网**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danterolle/tund 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

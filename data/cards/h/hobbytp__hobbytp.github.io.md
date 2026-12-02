@@ -1,6 +1,6 @@
 # hobbytp/hobbytp.github.io
 
-⭐ 15 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/hobbytp/hobbytp.github.io) · [官网](https://hobbytp.github.io/) · 个人维护 · 中文 README
+⭐ 15 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/hobbytp/hobbytp.github.io) · [官网](https://hobbytp.github.io/) · 个人维护 · 中文 README
 
 **个人 AI 技术博客：论文解读、技术分析与开源项目分享**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hobbytp/hobbytp.github.io 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 15（+1）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

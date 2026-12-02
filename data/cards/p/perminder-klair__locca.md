@@ -1,6 +1,6 @@
 # perminder-klair/locca
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/perminder-klair/locca) · [官网](https://locca.klair.co) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/perminder-klair/locca) · [官网](https://locca.klair.co) · 个人维护
 
 **管理本地 GGUF 模型与 llama.cpp 服务器的终端 TUI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "perminder-klair/locca 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-10-29 32 → 2026-12-01 33（+1）
+2026-10-30 32 → 2026-12-02 33（+1）
 
 
 ---

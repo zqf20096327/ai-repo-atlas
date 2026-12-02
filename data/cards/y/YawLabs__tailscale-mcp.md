@@ -1,6 +1,6 @@
 # YawLabs/tailscale-mcp
 
-⭐ 39 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/YawLabs/tailscale-mcp) · [官网](https://yaw.sh/mcp-servers/tailscale-mcp/) · 组织维护
+⭐ 39 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/YawLabs/tailscale-mcp) · [官网](https://yaw.sh/mcp-servers/tailscale-mcp/) · 组织维护
 
 **让 AI 助手通过 MCP 管理 Tailscale tailnet 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YawLabs/tailscale-mcp 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02"]
     y-axis "stars" 34 --> 40
     line [35, 36, 37, 38, 39, 39]
 ```
 
-2026-10-29 35 → 2026-12-01 39（+4）
+2026-10-30 35 → 2026-12-02 39（+4）
 
 
 ---

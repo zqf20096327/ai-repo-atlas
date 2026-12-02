@@ -1,6 +1,6 @@
 # csinva/imodels
 
-⭐ 1,630 · Jupyter Notebook · MIT · 推送 2026-11-25 · [GitHub](https://github.com/csinva/imodels) · [官网](https://csinva.io/imodels) · 组织维护
+⭐ 1,630 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/csinva/imodels) · [官网](https://csinva.io/imodels) · 组织维护
 
 **面向数据科学者的可解释预测建模 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "csinva/imodels 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-23", "2026-12-02"]
     y-axis "stars" 1628 --> 1633
     line [1630, 1629, 1630, 1631, 1632, 1631, 1630, 1630]
 ```
 
-2026-10-29 1,630 → 2026-12-01 1,630（+0）
+2026-10-30 1,630 → 2026-12-02 1,630（+0）
 
 
 ---

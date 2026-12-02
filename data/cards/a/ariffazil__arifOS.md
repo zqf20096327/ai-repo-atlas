@@ -1,6 +1,6 @@
 # ariffazil/arifOS
 
-⭐ 53 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ariffazil/arifOS) · [官网](https://arif-fazil.com) · 个人维护
+⭐ 53 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ariffazil/arifOS) · [官网](https://arif-fazil.com) · 个人维护
 
 **给 AI agent 的独立治理内核：执行前裁决提案并留存审计收据**
 
@@ -46,12 +46,12 @@ arifOS 是面向 AI agent 的模型无关治理平面：在执行前按 F1–F13
 ```mermaid
 xychart-beta
     title "ariffazil/arifOS 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 52 --> 55
     line [54, 53, 53]
 ```
 
-2026-10-29 54 → 2026-12-01 53（-1）
+2026-10-30 54 → 2026-12-02 53（-1）
 
 
 ---

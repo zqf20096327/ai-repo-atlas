@@ -1,6 +1,6 @@
 # NVIDIA/digital-health-skills
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/digital-health-skills) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/digital-health-skills) · 组织维护
 
 **面向医疗 AI 的 agent 技能与临床 ASR 评测工作流指南**
 
@@ -46,12 +46,12 @@ NVIDIA Digital Health 维护的仓库，提供 markdown 形式的 agent skills�
 ```mermaid
 xychart-beta
     title "NVIDIA/digital-health-skills 星数(近 10 点)"
-    x-axis ["2026-10-28", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 10 --> 22
-    line [12, 11, 13, 15, 16, 18, 19, 20, 21, 21]
+    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 10 --> 23
+    line [12, 11, 13, 15, 16, 18, 19, 20, 21, 22]
 ```
 
-2026-10-28 12 → 2026-12-01 21（+9）
+2026-10-29 12 → 2026-12-02 22（+10）
 
 
 ---

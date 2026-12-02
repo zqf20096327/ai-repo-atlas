@@ -1,6 +1,6 @@
 # Rekin226/aquascope
 
-⭐ 31 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护
 
 **浏览器端水文数据分析工具：统一37个全球水数据源并自动执行分析流程**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Rekin226/aquascope 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 29 --> 32
     line [31, 30, 31, 31]
 ```
 
-2026-10-29 31 → 2026-12-01 31（+0）
+2026-10-30 31 → 2026-12-02 31（+0）
 
 
 ---

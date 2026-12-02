@@ -1,6 +1,6 @@
 # bruc3van/dsh-market-pro
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 AI 原生插件·技能·MCP 市场**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bruc3van/dsh-market-pro 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 10 --> 24
-    line [11, 16, 20, 23, 23]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 10 --> 28
+    line [11, 16, 20, 23, 27]
 ```
 
-2026-11-26 11 → 2026-12-01 23（+12）
+2026-11-26 11 → 2026-12-02 27（+16）
 
 
 ---

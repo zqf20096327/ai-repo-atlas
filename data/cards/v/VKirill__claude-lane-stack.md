@@ -1,6 +1,6 @@
 # VKirill/claude-lane-stack
 
-⭐ 125 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/VKirill/claude-lane-stack) · [官网](https://github.com/VKirill/claude-lane-stack) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单人使用的多 agent 编码流水线：Claude Code 任 PM 调度各厂商 CLI 写码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

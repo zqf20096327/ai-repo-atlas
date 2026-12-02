@@ -1,6 +1,6 @@
 # otheru-ai/ember
 
-⭐ 28 · C++ · MIT · 推送 2026-09-11 · [GitHub](https://github.com/otheru-ai/ember) · [官网](https://otheru.ai/) · 组织维护
+⭐ 27 · C++ · MIT · 推送 2026-09-11 · [GitHub](https://github.com/otheru-ai/ember) · [官网](https://otheru.ai/) · 组织维护
 
 **面向 AMD Strix Halo 的 DeepSeek-V4-Flash 本地推理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "otheru-ai/ember 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 26 --> 29
+    line [28, 27]
 ```
 
-2026-10-29 28 → 2026-12-01 28（+0）
+2026-10-30 28 → 2026-12-02 27（-1）
 
 
 ---

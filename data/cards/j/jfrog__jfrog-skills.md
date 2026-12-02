@@ -1,6 +1,6 @@
 # jfrog/jfrog-skills
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
 
 **JFrog 平台的 AI agent 技能包：用自然语言操作制品库**
 
@@ -46,13 +46,13 @@ JFrog 官方维护的一组 AI coding agent 技能：基础技能 `jfrog` 覆盖
 
 ```mermaid
 xychart-beta
-    title "jfrog/jfrog-skills 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
+    title "jfrog/jfrog-skills 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 24 --> 28
-    line [25, 26, 25, 26, 27, 27]
+    line [26, 25, 26, 27, 27]
 ```
 
-2026-10-29 25 → 2026-12-01 27（+2）
+2026-10-30 26 → 2026-12-02 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # weisser-dev/awesome-opencode
 
-⭐ 50 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/weisser-dev/awesome-opencode) · [官网](https://www.npmjs.com/package/@weisser-dev/awesome-opencode) · 个人维护
+⭐ 51 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/weisser-dev/awesome-opencode) · [官网](https://www.npmjs.com/package/@weisser-dev/awesome-opencode) · 个人维护
 
 **为 OpenCode 用户提供 agent/技能/MCP 配置的交互式安装 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "weisser-dev/awesome-opencode 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 40 --> 51
-    line [43, 44, 41, 45, 46, 47, 48, 49, 50, 50]
+    title "weisser-dev/awesome-opencode 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-20", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 40 --> 52
+    line [44, 41, 45, 46, 47, 48, 49, 50, 51]
 ```
 
-2026-10-29 43 → 2026-12-01 50（+7）
+2026-10-30 44 → 2026-12-02 51（+7）
 
 
 ---

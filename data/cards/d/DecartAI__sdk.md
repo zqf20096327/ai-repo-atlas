@@ -1,6 +1,6 @@
 # DecartAI/sdk
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/DecartAI/sdk) · [官网](https://docs.platform.decart.ai/sdks/javascript) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DecartAI/sdk) · [官网](https://docs.platform.decart.ai/sdks/javascript) · 组织维护
 
 **接入 Decart 实时视频生成模型的 JavaScript SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DecartAI/sdk 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
     y-axis "stars" 18 --> 24
     line [20, 19, 22, 23, 23]
 ```
 
-2026-10-29 20 → 2026-12-01 23（+3）
+2026-10-30 20 → 2026-12-02 23（+3）
 
 
 ---

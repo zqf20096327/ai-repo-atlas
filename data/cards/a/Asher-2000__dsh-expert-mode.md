@@ -1,6 +1,6 @@
 # Asher-2000/dsh-expert-mode
 
-⭐ 16 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/Asher-2000/dsh-expert-mode) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/Asher-2000/dsh-expert-mode) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的专家模式预设：1 协调官 + 17 领域专家子代理**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Asher-2000/dsh-expert-mode 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-21", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-21", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-10-29 13 → 2026-12-01 16（+3）
+2026-10-30 13 → 2026-12-02 17（+4）
 
 
 ---

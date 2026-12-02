@@ -1,6 +1,6 @@
 # kdpa-llc/local-skills-mcp
 
-⭐ 43 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/kdpa-llc/local-skills-mcp) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kdpa-llc/local-skills-mcp) · 组织维护
 
 **让任意 MCP 客户端加载本地技能文件的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kdpa-llc/local-skills-mcp 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-13", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-13", "2026-11-30", "2026-12-02"]
     y-axis "stars" 39 --> 44
     line [40, 41, 42, 43, 43]
 ```
 
-2026-10-29 40 → 2026-12-01 43（+3）
+2026-10-30 40 → 2026-12-02 43（+3）
 
 
 ---

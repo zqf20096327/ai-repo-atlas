@@ -1,6 +1,6 @@
 # convex/dryad
 
-⭐ 41 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/convex/dryad) · [官网](https://dryad.gg) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/convex/dryad) · [官网](https://dryad.gg) · 组织维护
 
 **面向任意 GitHub 仓库的语义代码搜索示例应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "convex/dryad 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 39 --> 42
     line [40, 41, 40, 41, 41]
 ```
 
-2026-10-29 40 → 2026-12-01 41（+1）
+2026-10-30 40 → 2026-12-02 41（+1）
 
 
 ---

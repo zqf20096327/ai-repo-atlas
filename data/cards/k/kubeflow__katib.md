@@ -1,10 +1,10 @@
 # kubeflow/katib
 
-⭐ 1,707 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/kubeflow/katib) · [官网](https://www.kubeflow.org/docs/components/katib) · 组织维护
+⭐ 1,706 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/kubeflow/katib) · [官网](https://www.kubeflow.org/docs/components/katib) · 组织维护
 
 **Kubernetes 原生 AutoML 系统：超参调优与神经架构搜索**
 
-Kubeflow Katib 是 Kubernetes 原生的 AutoML 项目，支持超参调优、早停与神经架构搜索。它对 ML 框架不可知，可调优任意语言编写的应用，原生支持 TensorFlow、PyTorch、XGBoost 等框架，并可借助 Kubeflow Training Operator、Argo Workflows、Tekton Pipelines 等 Kubernetes Custom Resources 执行训练任务。内置随机搜索、贝叶斯优化、TPE、HyperBand、PBT 等多种搜索算法，底层对接 Goptuna、Hyperopt、Optuna 等框架。提供 Python SDK（pip 安装），控制平面通过 kubectl apply 安装。README 声明项目已弃用，用户应迁移至 Kubeflow Trainer 的 OptimizationJob API。
+Kubeflow 旗下的 Kubernetes 原生 AutoML 项目，提供超参数调优、早停与神经架构搜索能力。对 ML 框架保持无关，可调优任意语言编写的应用，原生支持 TensorFlow、PyTorch、XGBoost 等；训练作业可使用任意 Kubernetes Custom Resource，开箱支持 Kubeflow Training Operator、Argo Workflows、Tekton Pipelines。内置随机搜索、贝叶斯优化、TPE、HyperBand、PBT 等多种搜索算法，底层依托 Goptuna、Hyperopt、Optuna 等框架，提供 Python SDK。README 声明项目已弃用，应迁移至 Kubeflow Trainer 的 OptimizationJob API。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@ Kubeflow Katib 是 Kubernetes 原生的 AutoML 项目，支持超参调优、早
 ## 能力要点
 
 - 支持超参调优、早停与神经架构搜索
-- 内置随机搜索、贝叶斯优化、TPE、HyperBand、PBT 等多种算法
-- 框架不可知：原生支持 TensorFlow/PyTorch/XGBoost，可调优任意语言应用
-- 提供 Python SDK 与 kubectl 安装路径
+- 对 ML 框架无关，原生支持 TensorFlow/PyTorch/XGBoost
+- 提供随机搜索、贝叶斯优化、TPE、HyperBand、PBT 等多种算法
+- 提供 Python SDK 创建调优作业
 
 ## 适用场景
 
-- 在 Kubernetes 集群上运行分布式超参调优实验
-- 对任意 ML 框架的训练作业做自动超参搜索
-- 执行神经架构搜索任务
+- 在 Kubernetes 集群上自动化超参数调优实验
+- 对任意语言的 ML 应用做分布式超参搜索
+- 运行神经架构搜索与早停实验
+- 通过 Python SDK 快速创建调优 Experiment
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ Kubeflow Katib 是 Kubernetes 原生的 AutoML 项目，支持超参调优、早
 
 ## 证据(README 行号)
 
-> L27: Kubeflow Katib is a Kubernetes-native project for automated machine learning (AutoML).
-> L29: Hyperparameter Tuning,
-> L33: Katib is the project which is agnostic to machine learning (ML) frameworks.
+> L29: Kubeflow Katib is a Kubernetes-native project for automated machine learning (AutoML).
+> L31: Hyperparameter Tuning,
+> L42: with out of the box support for Kubeflow Training Operator,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kubeflow/katib 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 1706 --> 1709
-    line [1707, 1708, 1707, 1707]
+    x-axis ["2026-10-30", "2026-11-11", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 1705 --> 1709
+    line [1707, 1708, 1707, 1706]
 ```
 
-2026-10-29 1,707 → 2026-12-01 1,707（+0）
+2026-10-30 1,707 → 2026-12-02 1,706（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `fe1a85bc0512` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b6d943d9bb54` · [字段定义](../../DATASET.md)*

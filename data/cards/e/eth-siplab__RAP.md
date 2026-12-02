@@ -1,6 +1,6 @@
 # eth-siplab/RAP
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/eth-siplab/RAP) · [官网](https://arxiv.org/abs/2305.13093) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/eth-siplab/RAP) · [官网](https://arxiv.org/abs/2305.13093) · 组织维护
 
 **本地图像修复 Web 应用：按区域分割后各配专属修复模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eth-siplab/RAP 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-12", "2026-11-13", "2026-12-01"]
-    y-axis "stars" 72 --> 76
-    line [73, 74, 75, 75]
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-13", "2026-12-02"]
+    y-axis "stars" 72 --> 77
+    line [73, 74, 75, 76]
 ```
 
-2026-10-29 73 → 2026-12-01 75（+2）
+2026-10-30 73 → 2026-12-02 76（+3）
 
 
 ---

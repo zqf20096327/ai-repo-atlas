@@ -1,6 +1,6 @@
 # langchain-tracer/Axon
 
-⭐ 96 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/langchain-tracer/Axon) · [官网](https://www.npmjs.com/package/@axon-ai/cli) · 组织维护
+⭐ 95 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/langchain-tracer/Axon) · [官网](https://www.npmjs.com/package/@axon-ai/cli) · 组织维护
 
 **本地 LLM/agent 链路追踪观测工具，OTLP 接收+实时仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-tracer/Axon 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-02"]
     y-axis "stars" 90 --> 98
-    line [93, 91, 92, 94, 96, 97, 96, 95, 96, 96]
+    line [93, 91, 92, 94, 96, 97, 96, 95, 96, 95]
 ```
 
-2026-10-29 93 → 2026-12-01 96（+3）
+2026-10-30 93 → 2026-12-02 95（+2）
 
 
 ---

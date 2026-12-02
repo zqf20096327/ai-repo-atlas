@@ -1,6 +1,6 @@
 # Rfluid/aura
 
-⭐ 18 · Rust · 推送 2026-11-23 · [GitHub](https://github.com/Rfluid/aura) · 个人维护
+⭐ 18 · Rust · 推送 2026-11-30 · [GitHub](https://github.com/Rfluid/aura) · 个人维护
 
 **系统托盘 AI agent 用量指示器：实时显示 token 与配额**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rfluid/aura 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-10-29 19 → 2026-12-01 18（-1）
+2026-10-30 19 → 2026-12-02 18（-1）
 
 
 ---

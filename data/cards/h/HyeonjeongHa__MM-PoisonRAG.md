@@ -1,6 +1,6 @@
 # HyeonjeongHa/MM-PoisonRAG
 
-⭐ 20 · Python · 推送 2025-12-04 · [GitHub](https://github.com/HyeonjeongHa/MM-PoisonRAG) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **针对多模态 RAG 的知识投毒攻击框架官方实现**
 

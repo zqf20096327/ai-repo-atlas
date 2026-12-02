@@ -1,6 +1,6 @@
 # calebfaruki/sycophant
 
-⭐ 18 · Rust · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/calebfaruki/sycophant) · 个人维护
+⭐ 18 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/calebfaruki/sycophant) · 个人维护
 
 **在 Kubernetes 上零信任隔离运行自主 AI agent 的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "calebfaruki/sycophant 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02"]
     y-axis "stars" 13 --> 19
     line [14, 16, 17, 18, 18]
 ```
 
-2026-10-29 14 → 2026-12-01 18（+4）
+2026-10-30 14 → 2026-12-02 18（+4）
 
 
 ---

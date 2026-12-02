@@ -45,12 +45,12 @@ GitHub 模板仓库：将 Vite + React 19 + TypeScript 前端与 `/api/*` Worker
 ```mermaid
 xychart-beta
     title "henkisdabro/cloudflare-workers-react-boilerplate 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

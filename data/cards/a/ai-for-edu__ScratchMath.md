@@ -1,6 +1,6 @@
 # ai-for-edu/ScratchMath
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/ai-for-edu/ScratchMath) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **评测 MLLM 诊断学生手写数学草稿错误的论文与基准数据集**
 
@@ -11,7 +11,7 @@ ScratchMath 是一篇 AIED 2026 论文的官方仓库，附基准数据集与评
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

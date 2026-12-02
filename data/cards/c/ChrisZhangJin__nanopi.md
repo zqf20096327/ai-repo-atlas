@@ -1,6 +1,6 @@
 # ChrisZhangJin/nanopi
 
-⭐ 30 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ChrisZhangJin/nanopi) · 个人维护 · 中文 README
+⭐ 30 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ChrisZhangJin/nanopi) · 个人维护 · 中文 README
 
 **单文件约 4MB 静态 Rust 编码 agent CLI，适配老旧低资源 Linux**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChrisZhangJin/nanopi 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-12-02"]
     y-axis "stars" 29 --> 33
     line [31, 30, 32, 31, 30, 30]
 ```
 
-2026-10-29 31 → 2026-12-01 30（-1）
+2026-10-30 31 → 2026-12-02 30（-1）
 
 
 ---

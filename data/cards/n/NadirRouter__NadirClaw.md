@@ -1,10 +1,10 @@
 # NadirRouter/NadirClaw
 
-⭐ 667 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
+⭐ 667 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/NadirRouter/NadirClaw) · [官网](https://getnadir.com) · 组织维护
 
-**自托管 LLM 路由器：把简单提示路由到廉价/本地模型降本**
+**自托管 LLM 路由器：将简单提示路由到低价模型以降低 API 成本**
 
-以 OpenAI/Anthropic 兼容代理形式运行的 LLM 路由器，自托管部署，API key 不出本机。核心机制为三步级联：约 10ms 嵌入分类器预测最小可行模型、规则启发式验证器给回答打分（拒绝/截断/JSON 格式检查）、低于阈值 τ=0.80 时自动升级到更强模型；另有上下文压缩、回退链、会话模型固定、N 层 YAML 路由配置与成本追踪 CLI。许可证为 PolyForm Noncommercial 1.0.0（source-available），商业使用需向官方购买许可；托管版 Nadir Pro 提供训练版分类器与仪表盘。
+以 OpenAI/Anthropic 兼容代理形式运行的 LLM 路由器：每次请求先由约 10ms 的嵌入分类器预测能回答该提示的最小模型，便宜模型的回答经规则启发式校验器（拒答/截断/JSON 格式失败）打分，低于 τ=0.80 阈值时自动升级到更强模型，并对每条请求对照基线计价。支持三级/N 级 YAML 路由配置、声明式级联规则热重载、agentic/推理/视觉请求检测、上下文压缩与回退链。通过 pip 安装，本地运行，API key 不离开本机；采用 PolyForm Noncommercial 许可，商用需向官方获取许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 路由-验证-升级三步级联，启发式验证器阈值 τ=0.80
-- OpenAI/Anthropic 兼容 API，适配 Claude Code、Codex、Cursor 等客户端
-- 可插拔分类器（centroid/DistilBERT/Laya）与 N 层 YAML 配置热重载
-- 上下文压缩、回退链、成本追踪（nadirclaw savings CLI）
+- 分类-校验-升级三段式路由，每请求约 10ms 分类开销
+- OpenAI 与 Anthropic 兼容端点，适配 Claude Code/Cursor 等 OpenAI 兼容客户端
+- 可插拔分类器与 N 级 YAML 配置，规则热重载
+- 内置成本跟踪（savings CLI）、预算告警与回退链
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等编码工具做代理，压低 API 账单
-- 本地自托管路由，不经过第三方中转
-- 按请求自动在廉价模型与高端模型间分层
+- 在编码会话中把简单提示交给低价模型降低 API 开销
+- 为 Claude Code/Codex 等工具提供本地 drop-in 代理
+- 需要模型故障时自动回退链保证可用性
+- 跟踪并报告每个请求相对基线的节省金额
 
 ## 场景标签
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "NadirRouter/NadirClaw 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-29", "2026-12-02"]
     y-axis "stars" 659 --> 668
     line [660, 661, 663, 665, 666, 667, 666, 667, 667]
 ```
 
-2026-10-29 660 → 2026-12-01 667（+7）
+2026-10-30 660 → 2026-12-02 667（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8640dba7cfbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `4d5c3c28d9c9` · [字段定义](../../DATASET.md)*

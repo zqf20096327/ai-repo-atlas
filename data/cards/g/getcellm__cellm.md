@@ -1,6 +1,6 @@
 # getcellm/cellm
 
-⭐ 952 · C# · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/getcellm/cellm) · [官网](https://getcellm.com) · 组织维护
+⭐ 953 · C# · NOASSERTION · 推送 2026-09-07 · [GitHub](https://github.com/getcellm/cellm) · [官网](https://getcellm.com) · 组织维护
 
 **在 Excel 公式中调用 LLM 的加载项，批量处理多行数据**
 
@@ -46,12 +46,12 @@ Cellm 是一个 Windows Excel 扩展，提供 =PROMPT() 公式，对单元格或
 ```mermaid
 xychart-beta
     title "getcellm/cellm 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-13", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-13", "2026-11-26", "2026-12-02"]
     y-axis "stars" 951 --> 956
-    line [954, 955, 954, 953, 952, 952]
+    line [954, 955, 954, 953, 952, 953]
 ```
 
-2026-10-29 954 → 2026-12-01 952（-2）
+2026-10-30 954 → 2026-12-02 953（-1）
 
 
 ---

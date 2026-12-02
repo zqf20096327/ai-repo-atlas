@@ -1,6 +1,6 @@
 # sede-open/synthoseis
 
-⭐ 137 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/sede-open/synthoseis) · 组织维护
+⭐ 138 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/sede-open/synthoseis) · 组织维护
 
 **为深度学习生成带标签的合成地震训练数据的 Python 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sede-open/synthoseis 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 131 --> 138
-    line [134, 132, 135, 136, 137, 137]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 131 --> 139
+    line [134, 132, 135, 136, 137, 138]
 ```
 
-2026-10-29 134 → 2026-12-01 137（+3）
+2026-10-30 134 → 2026-12-02 138（+4）
 
 
 ---

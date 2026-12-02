@@ -1,6 +1,6 @@
 # microsoft/vscode-data-analysis-for-copilot
 
-⭐ 56 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/vscode-data-analysis-for-copilot) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/vscode-data-analysis-for-copilot) · 组织维护
 
 **让 Copilot 代理执行 Python 完成数据分析的 VS Code 扩展**
 
@@ -44,12 +44,12 @@ VS Code 扩展，为 GitHub Copilot 的 @data 代理提供代码执行工具：�
 ```mermaid
 xychart-beta
     title "microsoft/vscode-data-analysis-for-copilot 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-12-02"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-10-28 56 → 2026-12-01 56（+0）
+2026-10-29 56 → 2026-12-02 56（+0）
 
 
 ---

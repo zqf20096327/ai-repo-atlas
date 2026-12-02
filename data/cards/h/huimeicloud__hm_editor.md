@@ -1,6 +1,6 @@
 # huimeicloud/hm_editor
 
-⭐ 125 · HTML · LGPL-2.1 · 推送 2026-11-26 · [GitHub](https://github.com/huimeicloud/hm_editor) · [官网](https://editor.huimei.com/) · 组织维护 · 中文 README
+⭐ 126 · HTML · LGPL-2.1 · 推送 2026-11-26 · [GitHub](https://github.com/huimeicloud/hm_editor) · [官网](https://editor.huimei.com/) · 组织维护 · 中文 README
 
 **面向医疗信息化的开源电子病历编辑器内核，支持AI服务对接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huimeicloud/hm_editor 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-02"]
     y-axis "stars" 123 --> 127
-    line [125, 124, 125, 126, 125, 125]
+    line [125, 124, 125, 126, 125, 126]
 ```
 
-2026-10-29 125 → 2026-12-01 125（+0）
+2026-10-30 125 → 2026-12-02 126（+1）
 
 
 ---

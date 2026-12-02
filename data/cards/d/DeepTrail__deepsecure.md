@@ -1,6 +1,6 @@
 # DeepTrail/deepsecure
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/DeepTrail/deepsecure) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/DeepTrail/deepsecure) · 组织维护
 
 **为 AI agent 提供身份认证与密钥管理的安全基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeepTrail/deepsecure 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 51 --> 54
-    line [52, 53, 52, 53, 53]
+    line [52, 53, 52, 53, 52]
 ```
 
-2026-10-29 52 → 2026-12-01 53（+1）
+2026-10-30 52 → 2026-12-02 52（+0）
 
 
 ---

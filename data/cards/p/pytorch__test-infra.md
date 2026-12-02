@@ -1,6 +1,6 @@
 # pytorch/test-infra
 
-⭐ 124 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/pytorch/test-infra) · [官网](https://hud.pytorch.org/) · 组织维护
+⭐ 124 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/pytorch/test-infra) · [官网](https://hud.pytorch.org/) · 组织维护
 
 **支撑 PyTorch CI/CD 系统的测试基础设施代码集合**
 
@@ -45,12 +45,12 @@ PyTorch 组织的测试基础设施仓库：包含追踪禁用测试与慢测试
 ```mermaid
 xychart-beta
     title "pytorch/test-infra 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 113 --> 125
     line [114, 116, 117, 118, 121, 124, 124]
 ```
 
-2026-10-29 114 → 2026-12-01 124（+10）
+2026-10-30 114 → 2026-12-02 124（+10）
 
 
 ---

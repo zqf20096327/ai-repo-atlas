@@ -1,6 +1,6 @@
 # khanhtq29vn/contextcraft
 
-⭐ 66 · Rust · MIT · 推送 2026-11-26 · [GitHub](https://github.com/khanhtq29vn/contextcraft) · [官网](https://khanhtq29vn.github.io/contextcraft/) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/khanhtq29vn/contextcraft) · [官网](https://khanhtq29vn.github.io/contextcraft/) · 个人维护
 
 **为 LLM 生成符合 token 预算的代码库上下文的压缩工具**
 
@@ -45,13 +45,13 @@ ContextCraft 将仓库转换为适配 LLM token 预算的代码上下文：以�
 
 ```mermaid
 xychart-beta
-    title "khanhtq29vn/contextcraft 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
+    title "khanhtq29vn/contextcraft 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
     y-axis "stars" 37 --> 68
-    line [56, 60, 61, 62, 64, 39, 65, 66, 66]
+    line [60, 61, 62, 64, 39, 65, 66, 66]
 ```
 
-2026-10-29 56 → 2026-12-01 66（+10）
+2026-10-30 60 → 2026-12-02 66（+6）
 
 
 ---

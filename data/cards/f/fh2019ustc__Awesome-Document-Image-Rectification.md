@@ -1,6 +1,6 @@
 # fh2019ustc/Awesome-Document-Image-Rectification
 
-⭐ 574 · 推送 2026-10-24 · [GitHub](https://github.com/fh2019ustc/Awesome-Document-Image-Rectification) · 个人维护
+⭐ 575 · 推送 2026-10-24 · [GitHub](https://github.com/fh2019ustc/Awesome-Document-Image-Rectification) · 个人维护
 
 **文档图像矫正领域论文、数据集与演示的论文集清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fh2019ustc/Awesome-Document-Image-Rectification 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-01"]
+    title "fh2019ustc/Awesome-Document-Image-Rectification 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
     y-axis "stars" 570 --> 576
-    line [573, 574, 571, 574, 575, 574, 574]
+    line [574, 571, 574, 575, 574, 575]
 ```
 
-2026-10-29 573 → 2026-12-01 574（+1）
+2026-10-30 574 → 2026-12-02 575（+1）
 
 
 ---

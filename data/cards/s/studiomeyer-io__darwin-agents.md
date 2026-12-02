@@ -1,6 +1,6 @@
 # studiomeyer-io/darwin-agents
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/studiomeyer-io/darwin-agents) · [官网](https://matthiasmeyer.tech/repos/darwin-agents) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/studiomeyer-io/darwin-agents) · [官网](https://matthiasmeyer.tech/repos/darwin-agents) · 组织维护
 
 **自动优化自身提示词的 AI agent 构建框架**
 
@@ -45,12 +45,12 @@ TypeScript 框架，用于构建能在运行中自我改进的 AI agent：agent 
 ```mermaid
 xychart-beta
     title "studiomeyer-io/darwin-agents 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

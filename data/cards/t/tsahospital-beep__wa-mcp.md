@@ -1,6 +1,6 @@
 # tsahospital-beep/wa-mcp
 
-⭐ 5 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tsahospital-beep/wa-mcp) · [官网](https://tsahospital-beep.github.io/wa-mcp/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tsahospital-beep/wa-mcp) · [官网](https://tsahospital-beep.github.io/wa-mcp/) · 个人维护
 
 **本地 MCP 服务器：让 Claude/Cursor 等 AI 助手搜索、读取、发送 WhatsApp 消息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tsahospital-beep/wa-mcp 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-01"]
+    x-axis ["2026-11-25", "2026-12-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-25 5 → 2026-12-01 5（+0）
+2026-11-25 5 → 2026-12-02 5（+0）
 
 
 ---

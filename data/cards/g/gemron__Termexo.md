@@ -1,6 +1,6 @@
 # gemron/Termexo
 
-⭐ 59 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
+⭐ 61 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
 **让一个 AI 操作其他编码 agent 的本地工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gemron/Termexo 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 49 --> 60
-    line [51, 52, 53, 50, 55, 56, 58, 59, 59]
+    title "gemron/Termexo 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 49 --> 62
+    line [52, 53, 50, 55, 56, 58, 59, 61]
 ```
 
-2026-10-29 51 → 2026-12-01 59（+8）
+2026-10-30 52 → 2026-12-02 61（+9）
 
 
 ---

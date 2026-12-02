@@ -1,6 +1,6 @@
 # SupratimRK/Ai-rewrite
 
-⭐ 22 · JavaScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/SupratimRK/Ai-rewrite) · [官网](https://smrk.in) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SupratimRK/Ai-rewrite) · [官网](https://smrk.in) · 个人维护
 
 **Chrome 扩展：在任意网页输入框中右键或一键 AI 改写文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SupratimRK/Ai-rewrite 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 22 → 2026-12-02 22（+0）
 
 
 ---

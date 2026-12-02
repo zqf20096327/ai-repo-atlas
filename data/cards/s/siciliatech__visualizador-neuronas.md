@@ -1,6 +1,6 @@
 # siciliatech/visualizador-neuronas
 
-⭐ 3 · HTML · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/siciliatech/visualizador-neuronas) · 个人维护
+⭐ 4 · HTML · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/siciliatech/visualizador-neuronas) · 个人维护
 
 **本地浏览器可视化工具：实时展示 transformer 逐词生成时的神经元激活**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "siciliatech/visualizador-neuronas 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-28", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-27 3 → 2026-12-01 3（+0）
+2026-10-28 3 → 2026-12-02 4（+1）
 
 
 ---

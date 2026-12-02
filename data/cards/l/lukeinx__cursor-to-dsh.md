@@ -1,6 +1,6 @@
 # lukeinx/cursor-to-dsh
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lukeinx/cursor-to-dsh) · [官网](https://www.npmjs.com/package/cursor-to-dsh) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lukeinx/cursor-to-dsh) · [官网](https://www.npmjs.com/package/cursor-to-dsh) · 个人维护 · 中文 README
 
 **把 Cursor 模型注册为 DSH 模型提供方的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lukeinx/cursor-to-dsh 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-10", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-10 3 → 2026-12-01 4（+1）
+2026-11-10 3 → 2026-12-02 5（+2）
 
 
 ---

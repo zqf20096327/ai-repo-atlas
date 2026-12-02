@@ -1,6 +1,6 @@
 # microsoft/agentsleague
 
-⭐ 283 · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/agentsleague) · 组织维护
+⭐ 284 · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/agentsleague) · 组织维护
 
 **微软主办的两周 AI agent 开发者竞赛（已结束）**
 
@@ -46,12 +46,12 @@ Microsoft 在 GitHub 举办的 Agents League 开发者挑战赛仓库：2026 年
 ```mermaid
 xychart-beta
     title "microsoft/agentsleague 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-11-27", "2026-12-02"]
     y-axis "stars" 282 --> 286
-    line [285, 284, 283, 283]
+    line [285, 284, 283, 284]
 ```
 
-2026-10-28 285 → 2026-12-01 283（-2）
+2026-10-29 285 → 2026-12-02 284（-1）
 
 
 ---

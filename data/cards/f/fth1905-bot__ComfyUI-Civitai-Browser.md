@@ -44,13 +44,13 @@ ComfyUI 前端+API 扩展，在侧栏增加 Civitai 浏览页：可按类别搜�
 
 ```mermaid
 xychart-beta
-    title "fth1905-bot/ComfyUI-Civitai-Browser 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-12-01"]
+    title "fth1905-bot/ComfyUI-Civitai-Browser 星数(近 3 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-12-02"]
     y-axis "stars" 26 --> 29
-    line [27, 28, 27, 27]
+    line [28, 27, 27]
 ```
 
-2026-10-29 27 → 2026-12-01 27（+0）
+2026-10-30 28 → 2026-12-02 27（-1）
 
 
 ---

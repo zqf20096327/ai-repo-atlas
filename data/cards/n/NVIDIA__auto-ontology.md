@@ -1,10 +1,10 @@
 # NVIDIA/auto-ontology
 
-⭐ 17,673 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
+⭐ 18,260 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
 
-**从企业元数据自动构建语义本体层，供 LLM/Agent 通过 MCP 检索与查询**
+**从企业数据自动起草本体，为 LLM/agent 提供可校验的语义层**
 
-NVIDIA 开源的 Python 框架：从数据库目录元数据自动生成本体（概念、映射、关系、指标、血缘、认证六类元素），存入 Postgres+pgvector，经语义编译后以 MCP、CLI 与 API 暴露给任意 agent harness。回答流程中模型在 retrieve/run_sql/submit 工具间循环，查询前按目录校验表名列名，答案附带 SQL 与推导步骤；支持 Ossie YAML 导入导出。部署依赖 Docker Compose v2、uv 与 NVIDIA API key。
+NVIDIA 开源的 Python 框架，从现有 schema、元数据与查询历史自动生成本体（ontology）初稿，经专家认证后通过 MCP、CLI 与 API 向任意 agent harness 提供业务概念、映射、关系、指标与血缘。核心机制为两阶段流程：生成（catalog 摄取、外键推断、pgvector 嵌入、语义编译）与回答（retrieve/run_sql/submit 工具循环，每个答案附 SQL 与步骤）。首个用例为 text-to-SQL，需要 Docker Compose v2、uv 与 NVIDIA API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NVIDIA 开源的 Python 框架：从数据库目录元数据自动生成本体�
 
 ## 能力要点
 
-- 从元数据自动生成本体草稿，人工认证后复用，含血缘与 SQL 指标
-- 通过 FastMCP 向任意 MCP 客户端提供只读工具，按用户权限执行
-- 答案返回 SQL 与步骤，SQL 执行前对照目录与检索结果校验
-- 兼容 Apache Ossie 语义模型开放标准，支持 YAML 导入导出
+- 从 schema、元数据与查询历史自动生成本体初稿，专家认证后复用
+- 通过 MCP、CLI 与 API 将语义上下文暴露给任意 agent harness
+- 回答附 SQL 与执行步骤，支持 check_answerable 可答性检查
+- 兼容 Apache Ossie 标准导入导出语义模型
 
 ## 适用场景
 
-- 为企业数据问答 agent 提供受治理的业务指标定义与口径
-- 多源数据定义冲突时统一指标与实体语义
-- text-to-SQL 场景要求答案可解释、可回溯 SQL
+- 企业 text-to-SQL 场景中统一指标口径与业务术语
+- 多源数据存在定义冲突时给 agent 提供受治理的语义上下文
+- 用真实问题验证并认证本体草稿后再交由 agent 使用
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ NVIDIA 开源的 Python 框架：从数据库目录元数据自动生成本体�
 
 ## 证据(README 行号)
 
-> L6: Agents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answere
-> L15: - **Expose:** serve context to any agent harness through MCP, CLI, and API.
-> L233: The MCP server gives any MCP client read-only
+> L8: NVIDIA Auto Ontology is an open library that drafts an ontology from existing context (schemas, metadata, query hist
+> L19: - **Expose:** serve context to any agent harness through MCP, CLI, and API.
+> L219: |MCP server|FastMCP|Read-only agent tools over the public API|3003|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/auto-ontology 星数(近 27 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 19430
-    line [306, 508, 595, 653, 673, 691, 102, 10212, 11798, 12204, 12523, 12799, 13002, 13310, 13620, 13795, 13949, 14050, 14169, 14339, 14666, 14931, 15031, 15672, 16705, 17673, 17673]
+    title "NVIDIA/auto-ontology 星数(近 26 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 20075
+    line [508, 595, 653, 673, 691, 102, 10212, 11798, 12204, 12523, 12799, 13002, 13310, 13620, 13795, 13949, 14050, 14169, 14339, 14666, 14931, 15031, 15672, 16705, 17673, 18260]
 ```
 
-2026-10-28 306 → 2026-12-01 17,673（+17,367）
+2026-10-29 508 → 2026-12-02 18,260（+17,752）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f9a3c7788c41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `71cf1c3efdb2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc
 
-⭐ 111 · 推送 2026-11-13 · [GitHub](https://github.com/TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 113 · 推送 2026-11-13 · [GitHub](https://github.com/TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 虚拟卡+USDT 为 AI 训练算力付费设预算上限**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TabethaBult399205/virtual-card-usdt-finetuning-lora-rlhf-compute-vcc 星数(近 11 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 0 --> 121
-    line [3, 8, 20, 25, 29, 39, 53, 76, 102, 111, 111]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 0 --> 124
+    line [3, 8, 20, 25, 29, 39, 53, 76, 102, 111, 113]
 ```
 
-2026-11-13 3 → 2026-12-01 111（+108）
+2026-11-13 3 → 2026-12-02 113（+110）
 
 
 ---

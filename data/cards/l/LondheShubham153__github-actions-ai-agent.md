@@ -1,6 +1,6 @@
 # LondheShubham153/github-actions-ai-agent
 
-⭐ 4 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/LondheShubham153/github-actions-ai-agent) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/LondheShubham153/github-actions-ai-agent) · 个人维护
 
 **用本地模型诊断 GitHub Actions 失败运行的持久化 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LondheShubham153/github-actions-ai-agent 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 2 --> 5
-    line [4, 3, 4, 4]
+    line [4, 3, 4, 3]
 ```
 
-2026-10-29 4 → 2026-12-01 4（+0）
+2026-10-30 4 → 2026-12-02 3（-1）
 
 
 ---

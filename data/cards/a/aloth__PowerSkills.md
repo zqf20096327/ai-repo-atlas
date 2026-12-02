@@ -1,6 +1,6 @@
 # aloth/PowerSkills
 
-⭐ 53 · PowerShell · MIT · 推送 2026-11-07 · [GitHub](https://github.com/aloth/PowerSkills) · [官网](https://github.com/aloth/PowerSkills#readme) · 个人维护
+⭐ 54 · PowerShell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/aloth/PowerSkills) · [官网](https://github.com/aloth/PowerSkills#readme) · 个人维护
 
 **给 Windows 上的 AI agent 提供 PowerShell 结构化技能工具箱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aloth/PowerSkills 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 46 --> 54
-    line [47, 48, 47, 49, 50, 52, 53, 53]
+    title "aloth/PowerSkills 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 46 --> 55
+    line [48, 47, 49, 50, 52, 53, 54]
 ```
 
-2026-10-29 47 → 2026-12-01 53（+6）
+2026-10-30 48 → 2026-12-02 54（+6）
 
 
 ---

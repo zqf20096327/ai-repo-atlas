@@ -1,6 +1,6 @@
 # magicnight/Mac-MLX
 
-⭐ 89 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
+⭐ 90 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/magicnight/Mac-MLX) · [官网](https://macmlx.app/) · 个人维护
 
 **Apple Silicon 原生 macOS 本地 LLM 推理应用与 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "magicnight/Mac-MLX 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 79 --> 90
-    line [80, 83, 80, 84, 85, 86, 87, 88, 89, 89]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 79 --> 91
+    line [80, 83, 80, 84, 85, 86, 87, 88, 89, 90]
 ```
 
-2026-10-29 80 → 2026-12-01 89（+9）
+2026-10-30 80 → 2026-12-02 90（+10）
 
 
 ---

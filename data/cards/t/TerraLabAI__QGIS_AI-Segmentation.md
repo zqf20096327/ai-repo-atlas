@@ -1,6 +1,6 @@
 # TerraLabAI/QGIS_AI-Segmentation
 
-⭐ 46 · Python · GPL-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/TerraLabAI/QGIS_AI-Segmentation) · [官网](https://terra-lab.ai/ai-segmentation) · 组织维护
+⭐ 47 · Python · GPL-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/TerraLabAI/QGIS_AI-Segmentation) · [官网](https://terra-lab.ai/ai-segmentation) · 组织维护
 
 **QGIS 插件：点击或命名对象，从影像生成矢量多边形**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TerraLabAI/QGIS_AI-Segmentation 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 42 --> 47
-    line [43, 45, 46, 46]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 42 --> 48
+    line [43, 45, 46, 47]
 ```
 
-2026-10-29 43 → 2026-12-01 46（+3）
+2026-10-30 43 → 2026-12-02 47（+4）
 
 
 ---

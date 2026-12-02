@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "photon-hq/vercel-chat-adapter-imessage 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-27 13 → 2026-12-01 13（+0）
+2026-10-28 13 → 2026-12-02 13（+0）
 
 
 ---

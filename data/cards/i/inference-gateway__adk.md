@@ -1,6 +1,6 @@
 # inference-gateway/adk
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/inference-gateway/adk) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/inference-gateway/adk) · 组织维护
 
 **Go 语言的 A2A 协议 Agent 开发工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inference-gateway/adk 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 24 --> 28
     line [25, 27, 27]
 ```
 
-2026-10-29 25 → 2026-12-01 27（+2）
+2026-10-30 25 → 2026-12-02 27（+2）
 
 
 ---

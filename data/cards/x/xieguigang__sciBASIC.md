@@ -1,6 +1,6 @@
 # xieguigang/sciBASIC
 
-⭐ 80 · Visual Basic .NET · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/xieguigang/sciBASIC) · [官网](http://sciBASIC.NET/) · 个人维护
+⭐ 80 · Visual Basic .NET · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/xieguigang/sciBASIC) · [官网](http://sciBASIC.NET/) · 个人维护
 
 **VB.NET 科学计算运行时：数据科学、深度学习与 LLM 推理脚本化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xieguigang/sciBASIC 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 78 --> 81
     line [80, 79, 80, 80]
 ```
 
-2026-10-29 80 → 2026-12-01 80（+0）
+2026-10-30 80 → 2026-12-02 80（+0）
 
 
 ---

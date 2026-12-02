@@ -1,6 +1,6 @@
 # sqwishai/ippon
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/sqwishai/ippon) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
 **在 Apple silicon Mac 上本地运行决策模型并输出概率的推理运行时**
 
@@ -47,12 +47,12 @@ ippon 是面向 macOS（Apple silicon）的决策模型本地运行时：加载�
 ```mermaid
 xychart-beta
     title "sqwishai/ippon 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 58 --> 64
-    line [59, 60, 63, 63]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 58 --> 65
+    line [59, 60, 63, 64]
 ```
 
-2026-11-28 59 → 2026-12-01 63（+4）
+2026-11-28 59 → 2026-12-02 64（+5）
 
 
 ---

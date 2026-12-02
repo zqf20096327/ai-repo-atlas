@@ -1,6 +1,6 @@
 # ankurCES/Lapis-Zero
 
-⭐ 6 · Kotlin · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ankurCES/Lapis-Zero) · 个人维护
+⭐ 7 · Kotlin · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ankurCES/Lapis-Zero) · 个人维护
 
 **给 CardputerZero 手持机的 agentic 固件：看屏操作你的电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ankurCES/Lapis-Zero 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-27", "2026-12-02"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-11-27 6 → 2026-12-01 6（+0）
+2026-11-27 6 → 2026-12-02 7（+1）
 
 
 ---

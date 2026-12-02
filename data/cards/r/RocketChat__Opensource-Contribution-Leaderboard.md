@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RocketChat/Opensource-Contribution-Leaderboard 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "RocketChat/Opensource-Contribution-Leaderboard 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 46 --> 50
-    line [49, 48, 49, 47, 47]
+    line [48, 49, 47, 47]
 ```
 
-2026-10-29 49 → 2026-12-01 47（-2）
+2026-10-30 48 → 2026-12-02 47（-1）
 
 
 ---

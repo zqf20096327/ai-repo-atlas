@@ -1,10 +1,10 @@
 # Shpigford/nurb
 
-⭐ 659 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
+⭐ 665 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
-**用自然语言让 AI 生成可 3D 打印零件的桌面 CAD 应用**
+**让 AI 把自然语言描述变成可 3D 打印零件的桌面 CAD 应用**
 
-面向 3D 打印用户的桌面应用：用户用日常语言描述零件，接入的 AI agent 编写 Python 参数函数生成 B-rep 实体（OCCT 内核），每个版本经 15 条可打印性规则检查（悬空、薄壁、翘曲等）并在实时查看器中呈现；参数以滑块调节，导出内嵌打印设置的 3MF，也可调本机 OrcaSlicer/Bambu Studio 估算打印时间与耗材。几何、检查、导出全部本地运行，AI 对话走云端订阅（Claude Code、Codex、Gemini、Cursor、Grok）。0.x 的 CLI 与 PyPI 包已移除。
+桌面应用（先发 Apple silicon，Windows/Linux 后续），用户用自然语言描述零件，接入的 AI agent（Claude Code、Codex、Gemini、Cursor、Grok，用用户自己的订阅）生成 Python 参数化模型，实时 3D 查看器展示每次改动。内置 15 条可打印性检查规则、27 个打印机配置、参数滑块、多点标注、多色与文字刻印、装配体与版本历史；建模与导出本地运行，AI 调用需联网。1.0 起移除 0.x 的命令行与 PyPI 包，改为本地数据库存储项目。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI 写 Python 参数函数生成 B-rep 实体，参数映射为查看器滑块
-- 15 条可打印性规则检查精确实体，发现项定位到具体面
-- 导出内嵌打印设置的 3MF，另支持 STL/STEP/GLB
-- 零件尺寸必须记录测量方式，未实测的猜测会被标记
+- 接入用户已有的 AI agent（Claude Code/Codex/Gemini/Cursor/Grok）生成参数化零件
+- 15 条可打印性检查规则针对精确 B-rep 实体运行，结论带坐标定位
+- 导出 3MF 内嵌打印设置，支持直连 Bambu Studio/OrcaSlicer/PrusaSlicer
+- 27 个打印机配置文件与多色、装配体、版本历史支持
 
 ## 适用场景
 
-- 用一句话生成台锯集尘口转接件等实用打印零件
-- 打印前提前发现薄壁、悬空等设计问题
-- 导出 3MF 直接交给切片软件双色打印文字件
+- 用自然语言快速生成适配实物尺寸的打印件
+- 长时打印前自动生成小尺寸配合测试件验证公差
+- 管理多个相关零件的项目并一键排盘导出多色 3MF
+- 通过分享链接让他人浏览并下载零件模型
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3: Tell your AI what you need printed. Watch the part take shape live. Print it.
 > L5: nurb turns the AI you already pay for into a CAD partner for 3D printing. You describe the part in plain words, the 
 > L21: The chat inside the app runs the agent you already have: Claude Code, Codex, Gemini, Cursor or Grok, on your own su
+> L90: You never have to read this, but for the curious: a part is a small Python function the AI writes, and its keyword 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Shpigford/nurb 星数(近 20 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 612 --> 663
-    line [619, 622, 624, 616, 631, 633, 634, 635, 636, 637, 639, 645, 647, 650, 651, 654, 656, 657, 659, 659]
+    title "Shpigford/nurb 星数(近 19 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 612 --> 669
+    line [622, 624, 616, 631, 633, 634, 635, 636, 637, 639, 645, 647, 650, 651, 654, 656, 657, 659, 665]
 ```
 
-2026-10-29 619 → 2026-12-01 659（+40）
+2026-10-30 622 → 2026-12-02 665（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `11248c67df7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `ba2ac560aaa4` · [字段定义](../../DATASET.md)*

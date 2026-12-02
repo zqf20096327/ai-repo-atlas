@@ -1,6 +1,6 @@
 # LUMIA-Group/PonderLM-2
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/LUMIA-Group/PonderLM-2) · [官网](https://www.arxiv.org/abs/2509.23184) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/LUMIA-Group/PonderLM-2) · [官网](https://www.arxiv.org/abs/2509.23184) · 组织维护
 
 **ICML 2026 论文官方实现：连续空间潜思考预训练 LLM**
 
@@ -47,12 +47,12 @@ LLaMA-Factory 的精简分支，实现 PonderLM-2 预训练方法：模型在预
 ```mermaid
 xychart-beta
     title "LUMIA-Group/PonderLM-2 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 17, 18, 18]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 17, 18, 19]
 ```
 
-2026-10-29 17 → 2026-12-01 18（+1）
+2026-10-30 17 → 2026-12-02 19（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NERSC/sc25-dl-tutorial
 
-⭐ 18 · Python · 推送 2026-09-09 · [GitHub](https://github.com/NERSC/sc25-dl-tutorial) · 组织维护
+⭐ 19 · Python · 推送 2026-09-09 · [GitHub](https://github.com/NERSC/sc25-dl-tutorial) · 组织维护
 
 **SC25 大规模深度学习教程示例代码：分布式训练 ViT 天气预报模型**
 
@@ -45,12 +45,12 @@ NERSC 为 SC25 教程 Deep Learning at Scale 提供的示例代码仓库：以 P
 ```mermaid
 xychart-beta
     title "NERSC/sc25-dl-tutorial 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/archai
 
-⭐ 488 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/archai) · [官网](https://microsoft.github.io/archai) · 组织维护
+⭐ 488 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/archai) · [官网](https://microsoft.github.io/archai) · 组织维护
 
 **微软开源的神经架构搜索（NAS）研究库，加速高效深度网络生成**
 
@@ -45,12 +45,12 @@ Archai 提供模块化、可复现的神经架构搜索（NAS）框架：定义�
 ```mermaid
 xychart-beta
     title "microsoft/archai 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-02"]
     y-axis "stars" 486 --> 491
     line [487, 488, 490, 488, 488]
 ```
 
-2026-10-29 487 → 2026-12-01 488（+1）
+2026-10-30 487 → 2026-12-02 488（+1）
 
 
 ---

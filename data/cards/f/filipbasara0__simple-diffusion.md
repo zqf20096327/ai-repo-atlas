@@ -1,6 +1,6 @@
 # filipbasara0/simple-diffusion
 
-⭐ 137 · Python · MIT · 推送 2025-12-05 · [GitHub](https://github.com/filipbasara0/simple-diffusion) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **PyTorch 极简去噪扩散模型实现，无条件图像生成**
 
@@ -11,7 +11,7 @@ PyTorch 编写的极简去噪扩散概率模型（DDPM/DDIM）实现：包含 DD
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

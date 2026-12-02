@@ -1,6 +1,6 @@
 # Cognitic-Labs/geoskills
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/Cognitic-Labs/geoskills) · [官网](https://aivsrank.com) · 组织维护
+⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/Cognitic-Labs/geoskills) · [官网](https://aivsrank.com) · 组织维护
 
 **面向网站运营者的 GEO Agent 技能套件：审计与修复 AI 可见性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cognitic-Labs/geoskills 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 36]
 ```
 
-2026-10-29 31 → 2026-12-01 35（+4）
+2026-10-30 31 → 2026-12-02 36（+5）
 
 
 ---

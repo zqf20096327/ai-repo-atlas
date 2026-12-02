@@ -1,6 +1,6 @@
 # jorgemunozl/deepLearning_lectures
 
-⭐ 11 · Jupyter Notebook · 推送 2026-03-14 · [GitHub](https://github.com/jorgemunozl/deepLearning_lectures) · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-03-14 · [GitHub](https://github.com/jorgemunozl/deepLearning_lectures) · 个人维护
 
 **深度学习教学 notebook 合集：从基础到前沿架构**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jorgemunozl/deepLearning_lectures 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

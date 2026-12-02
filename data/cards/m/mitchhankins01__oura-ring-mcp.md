@@ -1,6 +1,6 @@
 # mitchhankins01/oura-ring-mcp
 
-⭐ 38 · TypeScript · 推送 2026-02-08 · [GitHub](https://github.com/mitchhankins01/oura-ring-mcp) · 个人维护
+⭐ 39 · TypeScript · 推送 2026-02-08 · [GitHub](https://github.com/mitchhankins01/oura-ring-mcp) · 个人维护
 
 **把 Oura 戒指健康数据接入 Claude 等 AI 助手的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mitchhankins01/oura-ring-mcp 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 30 --> 39
-    line [31, 34, 35, 37, 38, 38]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 30 --> 40
+    line [31, 34, 35, 37, 38, 39]
 ```
 
-2026-10-29 31 → 2026-12-01 38（+7）
+2026-10-30 31 → 2026-12-02 39（+8）
 
 
 ---

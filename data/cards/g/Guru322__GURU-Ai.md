@@ -1,16 +1,16 @@
 # Guru322/GURU-Ai
 
-⭐ 1,170 · JavaScript · NOASSERTION · 推送 2026-04-15 · [GitHub](https://github.com/Guru322/GURU-Ai) · [官网](http://guru.is-a.dev/) · 个人维护
+⭐ 1,170 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Guru322/GURU-Ai) · [官网](http://guru.is-a.dev/) · 个人维护
 
-**通过配对码接入 WhatsApp 的命令式聊天机器人（Node.js）**
+**WhatsApp 聊天机器人：手机（Termux/Node.js）即可部署**
 
-以 Node.js 实现的 WhatsApp 机器人：git clone 源码安装并 npm install 依赖，通过 .env 配置 MongoDB 连接、手机号与所有者列表；npm start 启动后默认监听 5000 端口，浏览器访问 localhost:5000 获取配对码，再经 WhatsApp Linked Devices 完成设备配对。命令以 . 为前缀调用（.ping/.menu/.list/.alive 等），config.js 提供机器人名称、贴纸水印等附加设置。仓库主题标签含 ai/chatgpt/openai，但 README 正文未描述具体 AI 功能机制。
+一个基于 Node.js 的 WhatsApp 机器人，通过配对码将 WhatsApp 账号连接为机器人会话，支持以「.」前缀调用命令（如 .ping/.menu/.list/.alive）、服务器监听 5000 端口提供配对界面与连接状态。配置需提供 MongoDB 连接 URI、手机号与所有者列表，可编辑 config.js 设置机器人名称、贴纸水印等。仓库主题标签含 chatgpt/openai/termux，README 正文未展示具体 AI 功能说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,14 @@
 
 ## 能力要点
 
-- 配对码方式接入 WhatsApp（Linked Devices 流程）
-- 前缀式命令系统（.menu/.list/.help 查看全部命令）
-- MongoDB 持久化与 .env/config.js 双层配置
-- 内置 Web 配对界面（默认端口 5000）
+- 配对码方式连接 WhatsApp（Linked Devices）
+- 前缀命令系统：.ping/.menu/.list/.alive 等
+- MongoDB 作为外部存储依赖，config.js 自定义贴纸水印等设置
 
 ## 适用场景
 
-- 在自己的 WhatsApp 账号上运行命令式聊天机器人
-- 通过 .menu/.list 浏览和调用机器人功能
-- 按所有者列表管理机器人控制权限
+- 在 Termux 或服务器上运行自己的 WhatsApp 机器人
+- 通过聊天命令查询机器人状态与命令菜单
 
 ## 场景标签
 
@@ -37,7 +35,7 @@
 
 ## 证据(README 行号)
 
-> L60:  After starting, the bot will print a pairing code.
+> L41: PHONE_NUMBER=&lt;Your WhatsApp phone number with country code&gt;
 > L61: Open WhatsApp > Linked Devices > Link a Device > Link with phone number and enter the pairing code to connect.
 
 ## 星数曲线
@@ -45,13 +43,13 @@
 ```mermaid
 xychart-beta
     title "Guru322/GURU-Ai 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-28", "2026-12-02"]
     y-axis "stars" 1166 --> 1171
     line [1167, 1168, 1167, 1168, 1169, 1170, 1170]
 ```
 
-2026-10-29 1,167 → 2026-12-01 1,170（+3）
+2026-10-30 1,167 → 2026-12-02 1,170（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 low · 依据 README sha `1a48857dfa6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `c8b798468476` · [字段定义](../../DATASET.md)*

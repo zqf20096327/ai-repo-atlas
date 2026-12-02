@@ -1,6 +1,6 @@
 # 777genius/social-monitor
 
-⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/777genius/social-monitor) · [官网](https://social-monitor.app) · 个人维护
+⭐ 55 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/777genius/social-monitor) · [官网](https://social-monitor.app) · 个人维护
 
 **自托管社媒/新闻聚合监控工具：跨源收集、排序并生成 AI 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "777genius/social-monitor 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 48 --> 56
     line [50, 49, 51, 52, 53, 54, 55, 55]
 ```
 
-2026-10-29 50 → 2026-12-01 55（+5）
+2026-10-30 50 → 2026-12-02 55（+5）
 
 
 ---

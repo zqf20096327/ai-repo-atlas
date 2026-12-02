@@ -1,6 +1,6 @@
 # okfcli/okf
 
-⭐ 31 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/okfcli/okf) · [官网](https://useokf.com) · 组织维护
 
 **OKF 知识目录格式的厂商中立 Go CLI：创建/校验/索引/搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "okfcli/okf 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 28 --> 32
-    line [29, 31, 30, 31, 31]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 28 --> 34
+    line [29, 31, 30, 31, 33]
 ```
 
-2026-10-29 29 → 2026-12-01 31（+2）
+2026-10-30 29 → 2026-12-02 33（+4）
 
 
 ---

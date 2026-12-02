@@ -1,6 +1,6 @@
 # browser-use/gemini-demo
 
-⭐ 10 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/browser-use/gemini-demo) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/browser-use/gemini-demo) · 组织维护
 
 **用 Browser-Use 与 Gemini 自动填写并提交申请表单的示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "browser-use/gemini-demo 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-01"]
+    x-axis ["2026-11-08", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-01 10（+0）
+2026-11-08 10 → 2026-12-02 10（+0）
 
 
 ---

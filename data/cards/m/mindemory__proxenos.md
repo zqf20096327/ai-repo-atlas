@@ -1,6 +1,6 @@
 # mindemory/proxenos
 
-⭐ 4 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/mindemory/proxenos) · [官网](https://mindemory.io/proxenos) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mindemory/proxenos) · [官网](https://mindemory.io/proxenos) · 个人维护
 
 **本机私有的个人记忆工具：读你的记录并代拟下一步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mindemory/proxenos 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-02 3 → 2026-12-01 4（+1）
+2026-11-02 3 → 2026-12-02 4（+1）
 
 
 ---

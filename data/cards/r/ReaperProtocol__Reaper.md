@@ -45,12 +45,12 @@ TypeScript 编写的加密市场结构扫描器，基于 Claude Agent SDK 构建
 ```mermaid
 xychart-beta
     title "ReaperProtocol/Reaper 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-29 23 → 2026-12-01 23（+0）
+2026-10-30 23 → 2026-12-02 23（+0）
 
 
 ---

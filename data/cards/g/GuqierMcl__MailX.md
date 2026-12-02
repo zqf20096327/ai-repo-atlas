@@ -1,6 +1,6 @@
 # GuqierMcl/MailX
 
-⭐ 85 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 个人维护 · 中文 README
+⭐ 106 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 个人维护 · 中文 README
 
 **本地优先的桌面邮件客户端，内置 AI 助手与翻译**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GuqierMcl/MailX 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 22 --> 90
-    line [27, 29, 47, 72, 85, 85]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 20 --> 113
+    line [27, 29, 47, 72, 85, 106]
 ```
 
-2026-11-26 27 → 2026-12-01 85（+58）
+2026-11-26 27 → 2026-12-02 106（+79）
 
 
 ---

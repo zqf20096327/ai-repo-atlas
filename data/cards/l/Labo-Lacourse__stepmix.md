@@ -1,6 +1,6 @@
 # Labo-Lacourse/stepmix
 
-⭐ 92 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/Labo-Lacourse/stepmix) · [官网](https://stepmix.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 93 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/Labo-Lacourse/stepmix) · [官网](https://stepmix.readthedocs.io/en/latest/index.html) · 组织维护
 
 **基于伪似然的广义混合模型 Python 库：潜类别/潜剖面分析与聚类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Labo-Lacourse/stepmix 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 91 --> 94
+    line [92, 93]
 ```
 
-2026-10-29 92 → 2026-12-01 92（+0）
+2026-10-30 92 → 2026-12-02 93（+1）
 
 
 ---

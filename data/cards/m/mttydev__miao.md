@@ -1,6 +1,6 @@
 # mttydev/miao
 
-⭐ 137 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
+⭐ 180 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
 
 **终端里的开源 AI 编程代理：自选模型、会话持久、成本可见**
 
@@ -47,12 +47,12 @@ miao 是运行在终端的 AI 代理，用用户自选的模型执行写代码�
 ```mermaid
 xychart-beta
     title "mttydev/miao 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 11 --> 148
-    line [22, 86, 98, 128, 137, 137]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 7 --> 195
+    line [22, 86, 98, 128, 137, 180]
 ```
 
-2026-11-26 22 → 2026-12-01 137（+115）
+2026-11-26 22 → 2026-12-02 180（+158）
 
 
 ---

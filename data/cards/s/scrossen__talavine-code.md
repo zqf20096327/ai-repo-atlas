@@ -1,6 +1,6 @@
 # scrossen/talavine-code
 
-⭐ 3 · C# · MIT · 推送 2026-11-06 · [GitHub](https://github.com/scrossen/talavine-code) · [官网](https://talavine.com/talavine-code) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **带拒绝绕行与多模型比审的本地优先编码 Agent 桌面工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

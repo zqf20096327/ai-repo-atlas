@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-codex-plugins
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/langchain-ai/langsmith-codex-plugins) · [官网](https://langchain.com) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langchain-ai/langsmith-codex-plugins) · [官网](https://langchain.com) · 组织维护
 
 **把 OpenAI Codex 的会话与工具调用发送到 LangSmith 的追踪插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-codex-plugins 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-27", "2026-12-02"]
     y-axis "stars" 12 --> 16
     line [14, 13, 14, 13, 14, 15, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 15（+1）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

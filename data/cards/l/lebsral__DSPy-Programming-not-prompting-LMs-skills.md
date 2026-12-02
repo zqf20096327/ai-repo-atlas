@@ -1,6 +1,6 @@
 # lebsral/DSPy-Programming-not-prompting-LMs-skills
 
-⭐ 12 · Python · 推送 2026-06-28 · [GitHub](https://github.com/lebsral/DSPy-Programming-not-prompting-LMs-skills) · 个人维护
+⭐ 13 · Python · 推送 2026-06-28 · [GitHub](https://github.com/lebsral/DSPy-Programming-not-prompting-LMs-skills) · 个人维护
 
 **面向 Claude Code 等编程 agent 的 DSPy 技能包（约 60 个技能）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lebsral/DSPy-Programming-not-prompting-LMs-skills 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 13（+1）
 
 
 ---

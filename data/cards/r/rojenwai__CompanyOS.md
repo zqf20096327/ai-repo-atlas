@@ -1,6 +1,6 @@
 # rojenwai/CompanyOS
 
-⭐ 19 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/rojenwai/CompanyOS) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/rojenwai/CompanyOS) · 个人维护
 
 **面向 AI 原生公司的开源运营手册与 agent 编排运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rojenwai/CompanyOS 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 22]
 ```
 
-2026-10-29 17 → 2026-12-01 19（+2）
+2026-10-30 17 → 2026-12-02 22（+5）
 
 
 ---

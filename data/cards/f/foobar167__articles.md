@@ -1,6 +1,6 @@
 # foobar167/articles
 
-⭐ 75 · Jupyter Notebook · MIT · 推送 2026-10-01 · [GitHub](https://github.com/foobar167/articles) · 个人维护
+⭐ 74 · Jupyter Notebook · MIT · 推送 2026-10-01 · [GitHub](https://github.com/foobar167/articles) · 个人维护
 
 **个人技术文章与操作指南合集（机器学习、Ubuntu 等）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "foobar167/articles 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 73 --> 76
+    line [75, 74]
 ```
 
-2026-10-29 75 → 2026-12-01 75（+0）
+2026-10-30 75 → 2026-12-02 74（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TharaneshA/answergit
 
-⭐ 170 · TypeScript · 推送 2025-12-11 · [GitHub](https://github.com/TharaneshA/answergit) · [官网](https://answergit.vercel.app) · 个人维护
+⭐ 169 · TypeScript · 推送 2025-12-11 · [GitHub](https://github.com/TharaneshA/answergit) · [官网](https://answergit.vercel.app) · 个人维护
 
 **AI 驱动的 GitHub 仓库浏览器：提问获得代码解释**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TharaneshA/answergit 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-12-02"]
     y-axis "stars" 167 --> 171
-    line [168, 169, 170, 170]
+    line [168, 169, 170, 169]
 ```
 
-2026-10-29 168 → 2026-12-01 170（+2）
+2026-10-30 168 → 2026-12-02 169（+1）
 
 
 ---

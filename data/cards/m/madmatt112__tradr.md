@@ -1,6 +1,6 @@
 # madmatt112/tradr
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/madmatt112/tradr) · [官网](https://www.tradr.cloud) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/madmatt112/tradr) · [官网](https://www.tradr.cloud) · 个人维护
 
 **面向期权与股票交易者的自托管交易日志与分析平台**
 
@@ -45,12 +45,12 @@ Tradr 是可自托管的交易日志与分析平台，面向期权和股票交�
 ```mermaid
 xychart-beta
     title "madmatt112/tradr 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-10-30", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-10-29 13 → 2026-12-01 14（+1）
+2026-10-30 13 → 2026-12-02 15（+2）
 
 
 ---

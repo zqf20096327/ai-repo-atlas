@@ -1,10 +1,10 @@
 # KevinMusgrave/pytorch-metric-learning
 
-⭐ 6,342 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/KevinMusgrave/pytorch-metric-learning) · [官网](https://kevinmusgrave.github.io/pytorch-metric-learning/) · 个人维护
+⭐ 6,343 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/KevinMusgrave/pytorch-metric-learning) · [官网](https://kevinmusgrave.github.io/pytorch-metric-learning/) · 个人维护
 
-**PyTorch 度量学习库：训练/评估相似度检索的嵌入模型**
+**给开发者训练/评估嵌入的 PyTorch 度量学习库**
 
-基于 PyTorch 的度量学习库，以可组合组件（损失函数、难例挖掘器、距离、reducer、正则化器）嵌入自定义训练循环，用于检索、聚类、识别及成对/三元组学习任务。核心包仅依赖 PyTorch 与 NumPy，Faiss 检索后端与 scikit-learn 聚类指标以可选扩展提供。面向做嵌入训练与相似度搜索的研究者与开发者，每个组件页面附签名、张量契约与引用论文，另有完整训练/评估示例。
+PyTorch 度量学习库，以可组合组件训练嵌入模型：提供对比类损失、难例挖掘器、距离、reducers、正则器与采样器，用户可在自己的训练循环中调用，用于检索、聚类、识别及成对/三元组学习；并包含 NMI/AMI 等检索与聚类评估指标。核心包仅依赖 PyTorch 和 NumPy，Faiss 检索后端与 scikit-learn 聚类指标通过 optional extras 提供。v3 要求 Python 3.12+、PyTorch 2.14+。附任务索引、概念文档、完整示例代码与引用论文。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 可组合的损失/挖掘器/距离/reducer 组件体系
-- 对比损失等成对与三元组损失实现
-- 可选 Faiss 检索后端与 NMI/AMI 聚类指标
-- 组件页面附带论文引用与完整训练评估示例
+- 可组合的损失、挖掘器、距离、reducer、采样器组件体系
+- 检索评估指标与 Faiss 检索后端（optional extras）
+- 每个组件标注签名、默认值、tensor 约定与参考论文
+- 核心包仅依赖 PyTorch 与 NumPy
 
 ## 适用场景
 
-- 训练图像检索或聚类的嵌入模型
-- 在自定义训练循环中做难例挖掘与对比学习
-- 自监督学习场景下评估嵌入质量
+- 训练图像检索用的嵌入模型
+- 自监督/对比学习实验中的难例挖掘
+- 为聚类或识别任务评估嵌入质量
 
 ## 场景标签
 
- · 领域:机器学习/度量学习库
+ · 领域:机器学习/深度学习
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "KevinMusgrave/pytorch-metric-learning 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-11-01", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-02"]
     y-axis "stars" 6340 --> 6345
-    line [6344, 6342, 6343, 6341, 6343, 6342, 6342]
+    line [6344, 6342, 6343, 6341, 6343, 6342, 6343]
 ```
 
-2026-10-28 6,344 → 2026-12-01 6,342（-2）
+2026-10-28 6,344 → 2026-12-02 6,343（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `5ad4731c9c59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `e5937aa6f1f7` · [字段定义](../../DATASET.md)*

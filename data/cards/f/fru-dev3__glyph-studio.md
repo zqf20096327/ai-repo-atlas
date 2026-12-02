@@ -1,6 +1,6 @@
 # fru-dev3/glyph-studio
 
-⭐ 38 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 个人维护
+⭐ 38 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 个人维护
 
 **本地优先的 macOS 个人 AI 助手，按人生领域管理记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fru-dev3/glyph-studio 星数(近 5 点)"
-    x-axis ["2026-10-27", "2026-11-10", "2026-11-18", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-11-10", "2026-11-18", "2026-11-29", "2026-12-02"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 38, 38]
 ```
 
-2026-10-27 37 → 2026-12-01 38（+1）
+2026-10-28 37 → 2026-12-02 38（+1）
 
 
 ---

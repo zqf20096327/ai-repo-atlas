@@ -1,6 +1,6 @@
 # KallistoX/mcp-unifi-applications
 
-⭐ 41 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/KallistoX/mcp-unifi-applications) · [官网](https://pypi.org/project/mcp-unifi-applications/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/KallistoX/mcp-unifi-applications) · [官网](https://pypi.org/project/mcp-unifi-applications/) · 个人维护
 
 **让 AI agent 查询 UniFi 官方 API 文档的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KallistoX/mcp-unifi-applications 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-10-29 40 → 2026-12-01 41（+1）
+2026-10-30 40 → 2026-12-02 41（+1）
 
 
 ---

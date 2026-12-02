@@ -1,6 +1,6 @@
 # RagView/RagView
 
-⭐ 83 · 推送 2025-12-05 · [GitHub](https://github.com/RagView/RagView) · [官网](https://ragview.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者和企业的 RAG 方案评测与选型平台**
 

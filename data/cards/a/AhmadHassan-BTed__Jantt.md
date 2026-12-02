@@ -1,6 +1,6 @@
 # AhmadHassan-BTed/Jantt
 
-⭐ 6,240 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AhmadHassan-BTed/Jantt) · [官网](https://ahmadhassan-bted.github.io/Jantt/) · 个人维护
+⭐ 6,237 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AhmadHassan-BTed/Jantt) · [官网](https://ahmadhassan-bted.github.io/Jantt/) · 个人维护
 
 **无代码 AI 甘特图工具：自然语言生成并编辑项目时间线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AhmadHassan-BTed/Jantt 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 6236 --> 6241
-    line [6240, 6239, 6240, 6237, 6240, 6240]
+    line [6240, 6239, 6240, 6237, 6240, 6237]
 ```
 
-2026-11-25 6,240 → 2026-12-01 6,240（+0）
+2026-11-25 6,240 → 2026-12-02 6,237（-3）
 
 
 ---

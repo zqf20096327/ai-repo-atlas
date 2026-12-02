@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-gemini-4-neon
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/sandbase-lab/awesome-gemini-4-neon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon) · 组织维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/sandbase-lab/awesome-gemini-4-neon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon) · 组织维护
 
 **Gemini 4 Neon 视频与提示词策展清单，含教程与模型对比**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-gemini-4-neon 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-11-27 3 → 2026-12-01 5（+2）
+2026-11-27 3 → 2026-12-02 6（+3）
 
 
 ---

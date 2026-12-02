@@ -45,12 +45,12 @@ RAIL（Remote Agent Invocation Layer）提供一套由多个子项目组成的�
 ```mermaid
 xychart-beta
     title "RAIL-Suite/RAIL 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 14（+0）
 
 
 ---

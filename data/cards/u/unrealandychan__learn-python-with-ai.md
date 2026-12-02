@@ -1,6 +1,6 @@
 # unrealandychan/learn-python-with-ai
 
-⭐ 35 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/unrealandychan/learn-python-with-ai) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/unrealandychan/learn-python-with-ai) · 个人维护 · 中文 README
 
 **面向 AI 应用开发的 Python 自学课程（75 课）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "unrealandychan/learn-python-with-ai 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 30 --> 36
-    line [32, 31, 34, 35, 35]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 30 --> 37
+    line [32, 31, 34, 35, 36]
 ```
 
-2026-10-29 32 → 2026-12-01 35（+3）
+2026-10-30 32 → 2026-12-02 36（+4）
 
 
 ---

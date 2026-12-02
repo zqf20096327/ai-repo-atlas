@@ -1,6 +1,6 @@
 # tsotchke/eshkol
 
-⭐ 176 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
+⭐ 177 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/tsotchke/eshkol) · [官网](https://eshkol.ai) · 个人维护
 
 **给科研与 AI 开发者的带原生自动微分的类 Scheme 语言**
 
@@ -44,13 +44,13 @@ Eshkol 是一门基于 Scheme 的数学计算编程语言，将自动微分作�
 
 ```mermaid
 xychart-beta
-    title "tsotchke/eshkol 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-12", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 173 --> 177
-    line [175, 176, 174, 175, 176, 176]
+    title "tsotchke/eshkol 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-12", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 173 --> 178
+    line [176, 174, 175, 176, 177]
 ```
 
-2026-10-29 175 → 2026-12-01 176（+1）
+2026-10-30 176 → 2026-12-02 177（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # shyftai/GTMOS
 
-⭐ 44 · PLpgSQL · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/shyftai/GTMOS) · [官网](https://shyft.ai) · 组织维护
+⭐ 45 · PLpgSQL · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/shyftai/GTMOS) · [官网](https://shyft.ai) · 组织维护
 
 **面向 B2B 外联销售的 Claude Code 插件：从 ICP 到投放全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shyftai/GTMOS 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-10-29 44 → 2026-12-01 44（+0）
+2026-10-30 44 → 2026-12-02 45（+1）
 
 
 ---

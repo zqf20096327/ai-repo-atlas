@@ -1,6 +1,6 @@
 # rzeldent/esp32-cam-ai
 
-⭐ 32 · C++ · MIT · 推送 2026-09-29 · [GitHub](https://github.com/rzeldent/esp32-cam-ai) · [官网](https://github.com/rzeldent/ESP32-CAM-AI) · 个人维护
+⭐ 33 · C++ · MIT · 推送 2026-09-29 · [GitHub](https://github.com/rzeldent/esp32-cam-ai) · [官网](https://github.com/rzeldent/ESP32-CAM-AI) · 个人维护
 
 **让 LLM/AI 助手通过 MCP 远程控制 ESP32-CAM 的固件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rzeldent/esp32-cam-ai 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 32, 32]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 32, 33]
 ```
 
-2026-10-29 29 → 2026-12-01 32（+3）
+2026-10-30 29 → 2026-12-02 33（+4）
 
 
 ---

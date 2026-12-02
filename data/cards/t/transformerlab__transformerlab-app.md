@@ -1,6 +1,6 @@
 # transformerlab/transformerlab-app
 
-⭐ 5,199 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/transformerlab/transformerlab-app) · [官网](https://lab.cloud) · 组织维护
+⭐ 5,197 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/transformerlab/transformerlab-app) · [官网](https://lab.cloud) · 组织维护
 
 **面向 AI 研究者的开源训练/评测/推理一体化平台**
 
@@ -45,13 +45,13 @@ Transformer Lab 是开源机器学习平台，分个人版与团队版：个人�
 
 ```mermaid
 xychart-beta
-    title "transformerlab/transformerlab-app 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 5197 --> 5201
-    line [5200, 5199, 5198, 5200, 5199, 5198, 5199, 5198, 5199, 5200, 5199, 5199]
+    title "transformerlab/transformerlab-app 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 5196 --> 5201
+    line [5199, 5198, 5200, 5199, 5198, 5199, 5198, 5199, 5200, 5199, 5197]
 ```
 
-2026-10-29 5,200 → 2026-12-01 5,199（-1）
+2026-10-30 5,199 → 2026-12-02 5,197（-2）
 
 
 ---

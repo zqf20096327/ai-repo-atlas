@@ -1,6 +1,6 @@
 # lcmd-epfl/MolCraftDiffusion
 
-⭐ 21 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/lcmd-epfl/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lcmd-epfl/MolCraftDiffusion) · [官网](https://pregHosh.github.io/MolCraftDiffusion/) · 组织维护
 
 **3D 分子生成统一框架：训练、引导生成与评测一体化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lcmd-epfl/MolCraftDiffusion 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-10-29 20 → 2026-12-01 21（+1）
+2026-10-30 20 → 2026-12-02 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tinyBigGAMES/VindexLLM
 
-⭐ 75 · Pascal · NOASSERTION · 推送 2026-04-21 · [GitHub](https://github.com/tinyBigGAMES/VindexLLM) · 组织维护
+⭐ 79 · Pascal · NOASSERTION · 推送 2026-04-21 · [GitHub](https://github.com/tinyBigGAMES/VindexLLM) · 组织维护
 
 **纯 Delphi 编写的 GPU LLM 推理引擎，Vulkan 运行 GGUF 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tinyBigGAMES/VindexLLM 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 71 --> 76
-    line [72, 75, 75]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 71 --> 80
+    line [72, 75, 79]
 ```
 
-2026-10-29 72 → 2026-12-01 75（+3）
+2026-10-30 72 → 2026-12-02 79（+7）
 
 
 ---

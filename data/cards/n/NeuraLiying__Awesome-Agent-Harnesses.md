@@ -1,6 +1,6 @@
 # NeuraLiying/Awesome-Agent-Harnesses
 
-⭐ 97 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) · 个人维护
+⭐ 97 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) · 个人维护
 
 **面向研究者的 agent harness 论文与工程资源策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeuraLiying/Awesome-Agent-Harnesses 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-01"]
+    title "NeuraLiying/Awesome-Agent-Harnesses 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-12-02"]
     y-axis "stars" 47 --> 101
-    line [51, 53, 58, 59, 64, 51, 91, 95, 97, 97]
+    line [53, 58, 59, 64, 51, 91, 95, 97, 97]
 ```
 
-2026-10-29 51 → 2026-12-01 97（+46）
+2026-10-30 53 → 2026-12-02 97（+44）
 
 
 ---

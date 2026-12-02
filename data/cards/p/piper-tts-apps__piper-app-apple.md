@@ -1,6 +1,6 @@
 # piper-tts-apps/piper-app-apple
 
-⭐ 71 · Swift · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/piper-tts-apps/piper-app-apple) · 组织维护
+⭐ 71 · Swift · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/piper-tts-apps/piper-app-apple) · 组织维护
 
 **Piper 神经 TTS 的 iOS/macOS 官方应用移植**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "piper-tts-apps/piper-app-apple 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
     y-axis "stars" 65 --> 72
     line [68, 66, 70, 71, 71]
 ```
 
-2026-10-29 68 → 2026-12-01 71（+3）
+2026-10-30 68 → 2026-12-02 71（+3）
 
 
 ---

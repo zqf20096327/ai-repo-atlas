@@ -1,6 +1,6 @@
 # the-puzzler/ANNA
 
-⭐ 40 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/the-puzzler/ANNA) · [官网](https://the-puzzler.github.io/blog/beautiful-on-the-inside/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/the-puzzler/ANNA) · [官网](https://the-puzzler.github.io/blog/beautiful-on-the-inside/) · 个人维护
 
 **组织网络内部表征的正则化方法 PyTorch 实现**
 
@@ -45,12 +45,12 @@ ANNA（激活最近邻对齐）是一种正则化器：每层对激活做 batch 
 ```mermaid
 xychart-beta
     title "the-puzzler/ANNA 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 39 --> 47
+    line [40, 46]
 ```
 
-2026-11-30 40 → 2026-12-01 40（+0）
+2026-11-30 40 → 2026-12-02 46（+6）
 
 
 ---

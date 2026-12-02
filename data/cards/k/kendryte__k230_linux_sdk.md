@@ -1,6 +1,6 @@
 # kendryte/k230_linux_sdk
 
-⭐ 68 · C · BSD-2-Clause · 推送 2026-11-27 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
+⭐ 68 · C · BSD-2-Clause · 推送 2026-11-30 · [GitHub](https://github.com/kendryte/k230_linux_sdk) · [官网](https://www.kendryte.com/zh/sdkResource/230linux) · 组织维护 · 中文 README
 
 **为 K230 RISC-V 芯片构建 Linux 系统镜像的 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kendryte/k230_linux_sdk 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-12-02"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 68]
 ```
 
-2026-10-29 66 → 2026-12-01 68（+2）
+2026-10-30 66 → 2026-12-02 68（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Anirbit-AI/Expositions-With-PyTorch
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Anirbit-AI/Expositions-With-PyTorch) · 个人维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Anirbit-AI/Expositions-With-PyTorch) · 个人维护
 
 **面向理论研究者的 PyTorch 教学材料合集**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "Anirbit-AI/Expositions-With-PyTorch 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

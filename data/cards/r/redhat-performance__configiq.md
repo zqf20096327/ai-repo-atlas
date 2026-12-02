@@ -1,6 +1,6 @@
 # redhat-performance/configiq
 
-⭐ 23 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
 
 **面向工程师的 LLM 推理容量规划与 GPU 成本建模工具**
 
@@ -11,7 +11,7 @@ Red Hat 性能团队维护的 Next.js Web 应用：提供 GPU 显存与成本估
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ Red Hat 性能团队维护的 Next.js Web 应用：提供 GPU 显存与成本估
 
 ```mermaid
 xychart-beta
-    title "redhat-performance/configiq 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "redhat-performance/configiq 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 21, 23, 23]
+    line [22, 21, 23, 23]
 ```
 
-2026-10-29 21 → 2026-12-01 23（+2）
+2026-10-30 22 → 2026-12-02 23（+1）
 
 
 ---

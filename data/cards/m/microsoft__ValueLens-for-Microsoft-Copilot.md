@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ValueLens-for-Microsoft-Copilot 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-12-02"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-28 23 → 2026-12-01 23（+0）
+2026-10-29 23 → 2026-12-02 23（+0）
 
 
 ---

@@ -1,16 +1,16 @@
 # browseros-ai/BrowserOS
 
-⭐ 14,539 · Rust · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/browseros-ai/BrowserOS) · [官网](https://BrowserOS.com) · 组织维护
+⭐ 14,548 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/browseros-ai/BrowserOS) · [官网](https://BrowserOS.com) · 组织维护
 
-**为已有 coding agent 提供登录会话浏览器的 Chromium 分支**
+**为 AI agent 打造的 Chromium 浏览器：让代理用你的登录会话干活**
 
-BrowserOS neo 是一个基于 Chromium 的浏览器分支（AGPL-3.0），设计目标是被用户已有的 MCP 兼容 agent（如 Claude Code、Codex、Cursor、VS Code 等）驱动来执行真实网页任务。关键机制：自动发现并连接本机 agent，agent 在独立标签组中以用户已登录会话操作，遇到登录等需人工介入时通知用户交接；页面以短文本而非截图形式读取以减少 token；会话、截图与历史保存在本地。提供 macOS/Windows 安装包与 Linux AppImage/DEB，亦可经 Homebrew 安装；浏览器本体源码构建约需 100 GB 磁盘。
+基于 Chromium 分叉的桌面浏览器，定位为 agent 的运行载体：自动发现本机的 Claude Code、Codex、Cursor、VS Code 等 MCP 兼容代理并一键接入，让代理在用户真实登录会话中执行订机票、整理线索、对账等任务。每个代理拥有独立标签组，可并行运行，页面以短文本而非截图形式读取以降低 token 消耗，会话与历史保留在本机。提供 macOS/Windows/Linux 安装包及 Homebrew 安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,16 +27,16 @@ BrowserOS neo 是一个基于 Chromium 的浏览器分支（AGPL-3.0），设计
 
 ## 能力要点
 
-- 自动发现并连接本机 MCP 兼容 agent（Claude Code、Codex、Cursor、VS Code、Zed 等）
-- agent 使用用户已登录会话操作，每个 agent 拥有独立标签组，可并行运行
-- 页面以短文本而非截图形式读取，会话数据保留在本地磁盘
-- 提供 Chrome 登录信息、书签与扩展的一键导入
+- 自动发现并连接本机 MCP 兼容代理（Claude Code、Codex、Cursor、Zed 等）
+- 代理在用户真实登录会话中运行，独立标签组互不干扰
+- 页面以短文本读取而非截图，README 声称 token 消耗更低
+- Chromium 分叉，兼容 Chrome 扩展与书签一键导入
 
 ## 适用场景
 
-- 让已有 coding agent 代为完成需要登录的网页操作（订票、比价、复制线索）
-- 在 Salesforce/Brex 等业务系统中执行销售线索整理与账单核对
-- 并行运行多个 agent 执行研究与部署类任务，同时保留自己的浏览器标签
+- 让编码代理直接操作我已登录的网页完成部署验证
+- 并行运行多个代理分别处理销售线索、账单核对等任务
+- 把 Chrome 的登录状态和扩展迁移过来给代理使用
 
 ## 场景标签
 
@@ -44,22 +44,22 @@ BrowserOS neo 是一个基于 Chromium 的浏览器分支（AGPL-3.0），设计
 
 ## 证据(README 行号)
 
-> L1: BrowserOS neo: a browser for your agents to do your chores.
 > L4: Put Claude Code, Codex, Cursor, and OpenCode to work on your real tasks. BrowserOS neo connects to the agents you al
-> L87: Yes. neo is a Chromium fork, so extensions work, and bookmarks, passwords and settings import in one click.
+> L29: 3. **Automatically connects to your agents.** neo finds Claude Code, Codex, Cursor, VS Code and more on your machin
+> L42: How BrowserOS neo works: it connects to your LLM apps, runs many agents side by side, keeps your data on your compu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "browseros-ai/BrowserOS 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 14040 --> 14584
-    line [14157, 14176, 14191, 14198, 14211, 14085, 14282, 14303, 14316, 14328, 14339, 14345, 14354, 14368, 14381, 14401, 14416, 14432, 14441, 14452, 14465, 14488, 14504, 14522, 14530, 14539, 14539]
+    title "browseros-ai/BrowserOS 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 14039 --> 14594
+    line [14176, 14191, 14198, 14211, 14085, 14282, 14303, 14316, 14328, 14339, 14345, 14354, 14368, 14381, 14401, 14416, 14432, 14441, 14452, 14465, 14488, 14504, 14522, 14530, 14539, 14548]
 ```
 
-2026-10-29 14,157 → 2026-12-01 14,539（+382）
+2026-10-30 14,176 → 2026-12-02 14,548（+372）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `b7b63f1428cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `76d899befc7e` · [字段定义](../../DATASET.md)*

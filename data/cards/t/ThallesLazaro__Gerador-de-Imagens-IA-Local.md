@@ -1,6 +1,6 @@
 # ThallesLazaro/Gerador-de-Imagens-IA-Local
 
-⭐ 7 · JavaScript · 推送 2026-10-24 · [GitHub](https://github.com/ThallesLazaro/Gerador-de-Imagens-IA-Local) · [官网](https://tutoriaisse.com/arquivos/gerador-de-imagens-ia-local) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 本地 AI 图像与视频生成器，含编辑/合成**
 

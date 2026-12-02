@@ -1,6 +1,6 @@
 # Nexis-AI/NexBench
 
-⭐ 75 · TypeScript · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Nexis-AI/NexBench) · [官网](https://nex-t1.ai) · 组织维护
+⭐ 76 · TypeScript · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/Nexis-AI/NexBench) · [官网](https://nex-t1.ai) · 组织维护
 
 **自主 Web3 agent 链上能力评测基准：214 任务、确定性分叉主网**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nexis-AI/NexBench 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-30", "2026-12-02"]
     y-axis "stars" 74 --> 94
-    line [93, 92, 80, 79, 78, 75, 75]
+    line [93, 92, 80, 79, 78, 75, 76]
 ```
 
-2026-10-29 93 → 2026-12-01 75（-18）
+2026-10-30 93 → 2026-12-02 76（-17）
 
 
 ---

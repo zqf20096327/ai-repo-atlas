@@ -1,6 +1,6 @@
 # AharaOoO/ComfyUI-Acheng-ShotVault
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/AharaOoO/ComfyUI-Acheng-ShotVault) · 个人维护 · 中文 README
+⭐ 18 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/AharaOoO/ComfyUI-Acheng-ShotVault) · 个人维护 · 中文 README
 
 **ComfyUI 节点套件：MiniMax H3 多镜头视频的分镜规划与拼接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AharaOoO/ComfyUI-Acheng-ShotVault 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 11, 12, 13, 13]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 7 --> 19
+    line [8, 9, 11, 12, 13, 18]
 ```
 
-2026-11-26 8 → 2026-12-01 13（+5）
+2026-11-26 8 → 2026-12-02 18（+10）
 
 
 ---

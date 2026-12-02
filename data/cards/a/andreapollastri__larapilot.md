@@ -1,6 +1,6 @@
 # andreapollastri/larapilot
 
-⭐ 26 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/andreapollastri/larapilot) · 个人维护
+⭐ 26 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/andreapollastri/larapilot) · 个人维护
 
 **Laravel 的 spec 驱动工作流：让 AI 编辑器按流程交付已评审代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andreapollastri/larapilot 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-28", "2026-12-02"]
     y-axis "stars" 22 --> 27
     line [23, 24, 23, 24, 25, 26, 26]
 ```
 
-2026-10-29 23 → 2026-12-01 26（+3）
+2026-10-30 23 → 2026-12-02 26（+3）
 
 
 ---

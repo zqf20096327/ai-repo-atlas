@@ -1,6 +1,6 @@
 # sam1am/gmail-assist
 
-⭐ 54 · Python · 推送 2026-08-09 · [GitHub](https://github.com/sam1am/gmail-assist) · [官网](http://merrythieves.com) · 个人维护
+⭐ 52 · Python · 推送 2026-08-09 · [GitHub](https://github.com/sam1am/gmail-assist) · [官网](http://merrythieves.com) · 个人维护
 
 **用 GPT-3 为 Gmail 未读邮件按重要性打标签的脚本**
 
@@ -44,12 +44,12 @@ Python 脚本，通过 Gmail API 读取未读且未被其标注过的邮件，�
 ```mermaid
 xychart-beta
     title "sam1am/gmail-assist 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 51 --> 55
+    line [54, 52]
 ```
 
-2026-10-29 54 → 2026-12-01 54（+0）
+2026-10-30 54 → 2026-12-02 52（-2）
 
 
 ---

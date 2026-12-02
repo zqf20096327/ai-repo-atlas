@@ -1,6 +1,6 @@
 # EayonLee/SecPlexus
 
-⭐ 4 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/EayonLee/SecPlexus) · [官网](https://www.secplexus.com) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/EayonLee/SecPlexus) · [官网](https://www.secplexus.com) · 个人维护 · 中文 README
 
 **面向 SOC 团队的开源 AI 安全运营平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EayonLee/SecPlexus 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-10-29 3 → 2026-12-01 4（+1）
+2026-10-30 3 → 2026-12-02 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # blackwell-systems/gcf-proxy
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/blackwell-systems/gcf-proxy) · [官网](https://www.gcformat.com) · 个人维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/blackwell-systems/gcf-proxy) · [官网](https://www.gcformat.com) · 个人维护
 
 **MCP 代理：将 JSON 响应转码为 GCF 以减少 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blackwell-systems/gcf-proxy 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

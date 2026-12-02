@@ -1,6 +1,6 @@
 # tinycomputers/tiny-tpu
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
 
 **可在浏览器观看运行的 4×4 脉动阵列 TPU RTL 可视化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tinycomputers/tiny-tpu 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 17 --> 24
-    line [18, 20, 21, 22, 23, 23]
+    x-axis ["2026-10-28", "2026-11-18", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 17 --> 25
+    line [18, 20, 21, 22, 23, 24]
 ```
 
-2026-10-27 18 → 2026-12-01 23（+5）
+2026-10-28 18 → 2026-12-02 24（+6）
 
 
 ---

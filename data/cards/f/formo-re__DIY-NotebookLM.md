@@ -1,6 +1,6 @@
 # formo-re/DIY-NotebookLM
 
-⭐ 10 · MIT · 推送 2026-05-31 · [GitHub](https://github.com/formo-re/DIY-NotebookLM) · [官网](https://youtu.be/keQwKXHx50Q) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-05-31 · [GitHub](https://github.com/formo-re/DIY-NotebookLM) · [官网](https://youtu.be/keQwKXHx50Q) · 个人维护 · 中文 README
 
 **用 Gemini Notebook 打造陪伴式读书 AI 精灵的方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "formo-re/DIY-NotebookLM 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

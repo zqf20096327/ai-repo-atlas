@@ -1,6 +1,6 @@
 # genalyu/office-cursor
 
-⭐ 63 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/genalyu/office-cursor) · [官网](https://genalyu.github.io/office-cursor/) · 个人维护 · 中文 README
+⭐ 108 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/genalyu/office-cursor) · [官网](https://genalyu.github.io/office-cursor/) · 个人维护 · 中文 README
 
 **macOS Word/PPT 编辑助手：AI 建议先预览再采纳**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "genalyu/office-cursor 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 59 --> 112
+    line [63, 108]
 ```
 
-2026-11-30 63 → 2026-12-01 63（+0）
+2026-11-30 63 → 2026-12-02 108（+45）
 
 
 ---

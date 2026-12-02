@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "yazgx97/MLSecOps-DevSecOps-Awesome 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-12-01"]
+    title "yazgx97/MLSecOps-DevSecOps-Awesome 星数(近 3 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-12-02"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 22, 22]
+    line [23, 22, 22]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 23 → 2026-12-02 22（-1）
 
 
 ---

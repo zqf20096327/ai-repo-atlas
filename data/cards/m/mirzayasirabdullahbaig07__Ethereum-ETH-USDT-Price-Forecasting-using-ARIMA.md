@@ -1,6 +1,6 @@
 # mirzayasirabdullahbaig07/Ethereum-ETH-USDT-Price-Forecasting-using-ARIMA
 
-⭐ 50 · Jupyter Notebook · 推送 2026-08-26 · [GitHub](https://github.com/mirzayasirabdullahbaig07/Ethereum-ETH-USDT-Price-Forecasting-using-ARIMA) · 个人维护
+⭐ 49 · Jupyter Notebook · 推送 2026-08-26 · [GitHub](https://github.com/mirzayasirabdullahbaig07/Ethereum-ETH-USDT-Price-Forecasting-using-ARIMA) · 个人维护
 
 **用 ARIMA 模型预测以太坊（ETH/USDT）未来价格的时间序列分析项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/Ethereum-ETH-USDT-Price-Forecasting-using-ARIMA 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 49 --> 52
-    line [51, 50, 51, 50, 50]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 48 --> 52
+    line [51, 50, 51, 50, 49]
 ```
 
-2026-10-29 51 → 2026-12-01 50（-1）
+2026-10-30 51 → 2026-12-02 49（-2）
 
 
 ---

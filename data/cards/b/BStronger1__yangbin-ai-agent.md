@@ -1,6 +1,6 @@
 # BStronger1/yangbin-ai-agent
 
-⭐ 7 · Java · 推送 2026-11-28 · [GitHub](https://github.com/BStronger1/yangbin-ai-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向开发者的多空间 AI 智能体工作台（对话/任务/编程）**
 

@@ -1,6 +1,6 @@
 # qpython-android/qpython
 
-⭐ 1,231 · Java · 推送 2026-04-14 · [GitHub](https://github.com/qpython-android/qpython) · [官网](https://www.qpython.org) · 组织维护 · 中文 README
+⭐ 1,232 · Java · 推送 2026-04-14 · [GitHub](https://github.com/qpython-android/qpython) · [官网](https://www.qpython.org) · 组织维护 · 中文 README
 
 **Android 上的 Python 引擎与 IDE，面向 Python 与 AI 学习者**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "qpython-android/qpython 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 1226 --> 1232
-    line [1227, 1228, 1227, 1228, 1229, 1230, 1231, 1231]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 1226 --> 1233
+    line [1227, 1228, 1227, 1228, 1229, 1230, 1231, 1232]
 ```
 
-2026-10-29 1,227 → 2026-12-01 1,231（+4）
+2026-10-30 1,227 → 2026-12-02 1,232（+5）
 
 
 ---

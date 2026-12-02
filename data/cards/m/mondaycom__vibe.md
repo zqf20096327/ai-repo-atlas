@@ -1,6 +1,6 @@
 # mondaycom/vibe
 
-⭐ 695 · TypeScript · 推送 2026-11-25 · [GitHub](https://github.com/mondaycom/vibe) · [官网](https://vibe.monday.com/) · 组织维护
+⭐ 695 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/mondaycom/vibe) · [官网](https://vibe.monday.com/) · 组织维护
 
 **monday.com 官方 React UI 设计系统与组件库**
 
@@ -44,13 +44,13 @@ monday.com 官方维护的 React.js UI 资源集合：提供核心组件库（@v
 
 ```mermaid
 xychart-beta
-    title "mondaycom/vibe 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-30", "2026-12-01"]
+    title "mondaycom/vibe 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-30", "2026-12-02"]
     y-axis "stars" 688 --> 696
-    line [691, 692, 689, 694, 695, 694, 695, 695]
+    line [692, 689, 694, 695, 694, 695, 695]
 ```
 
-2026-10-29 691 → 2026-12-01 695（+4）
+2026-10-30 692 → 2026-12-02 695（+3）
 
 
 ---

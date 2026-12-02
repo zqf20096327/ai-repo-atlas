@@ -1,10 +1,10 @@
 # radareorg/r2ai
 
-⭐ 548 · C · MIT · 推送 2026-11-06 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
+⭐ 549 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/radareorg/r2ai) · [官网](https://www.radare.org) · 组织维护
 
-**radare2 的 LLM 逆向分析插件：解释函数与反编译**
+**radare2 的 LLM 逆向分析插件：辅助反编译与代码解释**
 
-radareorg 维护的 radare2 逆向工程 AI 插件集合，包含两个插件：r2ai 原生插件与侧重反编译的 decai（r2js）。功能包括自定义角色与提示词、r2pipe 脚本化、REPL/批处理模式、ReAct 自动任务求解（函数调用）、本地与远程语言模型接入、内置向量数据库的 RAG，以及将 r2 命令输出嵌入后回答问题。推荐通过 r2pm 安装，API key 经环境变量或配置文件设置。
+为 radare2 提供的两个插件集合：r2ai 为原生 AI 插件，decai 侧重反编译。功能包括自定义角色与提示词、r2pipe 脚本化调用、REPL 与批处理模式、基于 ReAct 与函数调用的自动任务求解、使用本地或远程语言模型（ollama、openai、grok、anthropic 等）、通过内置向量数据库做 RAG，以及将 r2 命令输出嵌入后回答问题。通过 r2pm 安装，API key 经环境变量或配置文件设置。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ radareorg 维护的 radare2 逆向工程 AI 插件集合，包含两个插件：
 
 ## 能力要点
 
-- r2ai 与 decai 两个 radare2 插件，后者专注反编译
-- 支持本地与远程语言模型（ollama、openai、grok、anthropic 等）
-- ReAct 自动模式通过函数调用解决任务
-- 内置向量数据库，支持 markdown/代码/文本文件的 RAG
+- 支持 ReAct 自动模式，用函数调用求解任务
+- 可使用本地与远程语言模型（ollama、openai、grok、anthropic 等）
+- 内置向量数据库支持 markdown/代码/文本文件的 RAG
+- r2pipe 脚本化，支持 repl 与 batch 两种模式
 
 ## 适用场景
 
-- 逆向分析时让 AI 解释当前函数或设备用途
-- 对恶意软件做反编译与去混淆分析
-- 将 r2 命令输出嵌入并向模型提问
+- 逆向分析时让模型解释当前函数行为
+- 用 decai 辅助反编译代码
+- 将 r2 命令输出交给模型提问并分析
 
 ## 场景标签
 
-`RAG` `编码 Agent` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L17: * **r2ai** - native AI plugin for radare2
 > L34: * Use local and remote language models (ollama, openai, grok, anthropic, ..)
+> L58: - Adds the **r2ai** command to the radare2 shell: `r2 -qc r2ai`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "radareorg/r2ai 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 485 --> 553
-    line [490, 491, 536, 537, 538, 539, 542, 543, 544, 545, 546, 547, 548, 548]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-27", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 485 --> 554
+    line [490, 491, 536, 537, 538, 539, 542, 543, 544, 545, 546, 547, 548, 549]
 ```
 
-2026-10-29 490 → 2026-12-01 548（+58）
+2026-10-30 490 → 2026-12-02 549（+59）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ae02c05e7120` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ceb04c94f0c7` · [字段定义](../../DATASET.md)*

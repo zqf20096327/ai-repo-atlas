@@ -1,6 +1,6 @@
 # AdityaKr015/Free-Resources-for-AI-ML
 
-⭐ 24 · 推送 2026-08-16 · [GitHub](https://github.com/AdityaKr015/Free-Resources-for-AI-ML) · 个人维护
+⭐ 25 · 推送 2026-08-16 · [GitHub](https://github.com/AdityaKr015/Free-Resources-for-AI-ML) · 个人维护
 
 **面向学生的免费 AI/ML 训练资源清单：平台对比与上手指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdityaKr015/Free-Resources-for-AI-ML 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-11-19", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-10-30", "2026-11-11", "2026-11-19", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-10-29 21 → 2026-12-01 24（+3）
+2026-10-30 21 → 2026-12-02 25（+4）
 
 
 ---

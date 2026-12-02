@@ -1,6 +1,6 @@
 # benoitc/erlang-python
 
-⭐ 110 · Erlang · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/benoitc/erlang-python) · 个人维护
+⭐ 111 · Erlang · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/benoitc/erlang-python) · 个人维护
 
 **在 Erlang/Elixir 中嵌入运行 Python 代码的 BEAM 互操作库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benoitc/erlang-python 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 109 --> 111
-    line [110, 110]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 109 --> 112
+    line [110, 111]
 ```
 
-2026-10-29 110 → 2026-12-01 110（+0）
+2026-10-30 110 → 2026-12-02 111（+1）
 
 
 ---

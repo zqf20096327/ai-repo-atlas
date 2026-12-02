@@ -1,6 +1,6 @@
 # illuin-tech/vidore-benchmark
 
-⭐ 278 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/illuin-tech/vidore-benchmark) · [官网](https://huggingface.co/vidore) · 组织维护
+⭐ 277 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/illuin-tech/vidore-benchmark) · [官网](https://huggingface.co/vidore) · 组织维护
 
 **视觉文档检索评测框架：评测 ViDoRe v3 端到端检索管线**
 
@@ -46,12 +46,12 @@ ViDoRe 基准的评测代码库，现聚焦管线评测：通过继承 BasePipel
 ```mermaid
 xychart-beta
     title "illuin-tech/vidore-benchmark 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 277 --> 279
-    line [278, 278]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 276 --> 279
+    line [278, 277]
 ```
 
-2026-10-29 278 → 2026-12-01 278（+0）
+2026-10-30 278 → 2026-12-02 277（-1）
 
 
 ---

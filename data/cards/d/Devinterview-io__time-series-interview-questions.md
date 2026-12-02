@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习与数据科学面试准备资料：以问�
 ```mermaid
 xychart-beta
     title "Devinterview-io/time-series-interview-questions 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-10-29 45 → 2026-12-01 46（+1）
+2026-10-30 45 → 2026-12-02 46（+1）
 
 
 ---

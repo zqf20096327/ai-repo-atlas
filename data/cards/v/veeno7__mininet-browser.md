@@ -1,6 +1,6 @@
 # veeno7/mininet-browser
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/veeno7/mininet-browser) · [官网](https://veeno7.github.io/mininet-browser/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/veeno7/mininet-browser) · [官网](https://veeno7.github.io/mininet-browser/) · 个人维护
 
 **让任意 AI 驱动的浏览器：多 AI 分标签操控网页，用户掌控审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "veeno7/mininet-browser 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-01"]
+    x-axis ["2026-11-15", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-15 3 → 2026-12-01 3（+0）
+2026-11-15 3 → 2026-12-02 3（+0）
 
 
 ---

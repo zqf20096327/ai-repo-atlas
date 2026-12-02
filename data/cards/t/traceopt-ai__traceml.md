@@ -1,6 +1,6 @@
 # traceopt-ai/traceml
 
-⭐ 190 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/traceopt-ai/traceml) · [官网](https://traceopt.ai/) · 组织维护
+⭐ 190 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/traceopt-ai/traceml) · [官网](https://traceopt.ai/) · 组织维护
 
 **诊断 PyTorch 训练慢因、对比运行并在 CI 拦截性能回退的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "traceopt-ai/traceml 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-12", "2026-11-13", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-12", "2026-11-13", "2026-11-27", "2026-12-02"]
     y-axis "stars" 187 --> 191
     line [189, 188, 189, 190, 190]
 ```
 
-2026-10-28 189 → 2026-12-01 190（+1）
+2026-10-29 189 → 2026-12-02 190（+1）
 
 
 ---

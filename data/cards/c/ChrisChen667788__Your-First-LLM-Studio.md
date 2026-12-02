@@ -46,12 +46,12 @@ First LLM Studio 是运行在 Apple Silicon 上的本地优先 LLM 工作台，�
 ```mermaid
 xychart-beta
     title "ChrisChen667788/Your-First-LLM-Studio 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-10-29 81 → 2026-12-01 81（+0）
+2026-10-30 81 → 2026-12-02 81（+0）
 
 
 ---

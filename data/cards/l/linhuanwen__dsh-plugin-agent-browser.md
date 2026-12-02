@@ -1,6 +1,6 @@
 # linhuanwen/dsh-plugin-agent-browser
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/linhuanwen/dsh-plugin-agent-browser) · [官网](https://github.com/linhuanwen/dsh-plugin-agent-browser/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/linhuanwen/dsh-plugin-agent-browser) · [官网](https://github.com/linhuanwen/dsh-plugin-agent-browser/releases/latest) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 桌面端加一个 Agent 可操作的真浏览器侧栏插件**
 
@@ -47,12 +47,12 @@ DSH Desktop 插件，在右侧栏渲染 Electron `<webview>` 浏览器面板，�
 ```mermaid
 xychart-beta
     title "linhuanwen/dsh-plugin-agent-browser 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 2 --> 12
-    line [3, 7, 10, 11, 11]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 2 --> 13
+    line [3, 7, 10, 11, 12]
 ```
 
-2026-11-25 3 → 2026-12-01 11（+8）
+2026-11-25 3 → 2026-12-02 12（+9）
 
 
 ---

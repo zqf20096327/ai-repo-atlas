@@ -1,6 +1,6 @@
 # skrun-dev/skrun
 
-⭐ 211 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/skrun-dev/skrun) · [官网](https://github.com/skrun-dev/skrun) · 组织维护
+⭐ 212 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/skrun-dev/skrun) · [官网](https://github.com/skrun-dev/skrun) · 组织维护
 
 **把 Agent Skill 部署为 POST /run API 的开源多模型运行时**
 
@@ -46,12 +46,12 @@ Skrun 是开源 agent 运行时：将 SKILL.md、AGENTS.md 或自定义格式声
 ```mermaid
 xychart-beta
     title "skrun-dev/skrun 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 208 --> 212
-    line [210, 209, 210, 211, 210, 211, 211]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 208 --> 213
+    line [210, 209, 210, 211, 210, 211, 212]
 ```
 
-2026-10-29 210 → 2026-12-01 211（+1）
+2026-10-30 210 → 2026-12-02 212（+2）
 
 
 ---

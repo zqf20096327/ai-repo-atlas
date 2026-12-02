@@ -1,6 +1,6 @@
 # AoharuCat/Closure
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/AoharuCat/Closure) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/AoharuCat/Closure) · 个人维护 · 中文 README
 
 **本地优先的 AI 小说创作 IDE：面向网文与长篇作者**
 
@@ -46,12 +46,12 @@ Closure 是 OrisonSpace（Apache-2.0）的 fork，以 AGPL-3.0-or-later 发布�
 ```mermaid
 xychart-beta
     title "AoharuCat/Closure 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    line [20, 19, 20]
 ```
 
-2026-10-29 20 → 2026-12-01 19（-1）
+2026-10-30 20 → 2026-12-02 20（+0）
 
 
 ---

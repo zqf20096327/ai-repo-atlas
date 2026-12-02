@@ -1,6 +1,6 @@
 # phillipclapham/anneal-memory
 
-⭐ 12 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/phillipclapham/anneal-memory) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/phillipclapham/anneal-memory) · 个人维护
 
 **给 AI agent 开发者的本地长期记忆库：情景压缩为身份，带引用校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phillipclapham/anneal-memory 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 12（+0）
 
 
 ---

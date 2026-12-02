@@ -1,6 +1,6 @@
 # Mhmdwael77/ai-football-analytics
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/Mhmdwael77/ai-football-analytics) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/Mhmdwael77/ai-football-analytics) · 个人维护
 
 **从比赛视频生成战术与球员表现报告的足球视觉分析系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mhmdwael77/ai-football-analytics 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-08 10 → 2026-12-01 12（+2）
+2026-11-08 10 → 2026-12-02 13（+3）
 
 
 ---

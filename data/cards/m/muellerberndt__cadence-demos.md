@@ -1,6 +1,6 @@
 # muellerberndt/cadence-demos
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
+⭐ 21 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
 **Cadence 学习大脑的示例应用集：演示在线学习与定居机制**
 
@@ -46,12 +46,12 @@ muellerberndt 维护的 Cadence 库配套示例仓库，含 7 个演示：Rover 
 ```mermaid
 xychart-beta
     title "muellerberndt/cadence-demos 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-16", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-12-02"]
     y-axis "stars" 17 --> 22
     line [18, 20, 21, 21]
 ```
 
-2026-10-29 18 → 2026-12-01 21（+3）
+2026-10-30 18 → 2026-12-02 21（+3）
 
 
 ---

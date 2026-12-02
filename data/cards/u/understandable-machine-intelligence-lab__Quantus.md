@@ -1,6 +1,6 @@
 # understandable-machine-intelligence-lab/Quantus
 
-⭐ 682 · Jupyter Notebook · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/understandable-machine-intelligence-lab/Quantus) · [官网](https://quantus.readthedocs.io/) · 组织维护
+⭐ 681 · Jupyter Notebook · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/understandable-machine-intelligence-lab/Quantus) · [官网](https://quantus.readthedocs.io/) · 组织维护
 
 **XAI 评测工具包：量化评估神经网络解释方法的质量**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "understandable-machine-intelligence-lab/Quantus 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-02"]
     y-axis "stars" 677 --> 683
-    line [678, 680, 681, 682, 682]
+    line [678, 680, 681, 682, 681]
 ```
 
-2026-10-29 678 → 2026-12-01 682（+4）
+2026-10-30 678 → 2026-12-02 681（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # TheLynxHub/LynxHub
 
-⭐ 426 · TypeScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 个人维护
+⭐ 427 · TypeScript · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 个人维护
 
 **给 AI 高级用户的一站式本地 AI 接口管理桌面环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheLynxHub/LynxHub 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-19", "2026-11-21", "2026-12-01"]
+    title "TheLynxHub/LynxHub 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-19", "2026-11-21", "2026-12-02"]
     y-axis "stars" 425 --> 428
-    line [426, 427, 426, 427, 426, 426]
+    line [427, 426, 427, 426, 427]
 ```
 
-2026-10-29 426 → 2026-12-01 426（+0）
+2026-10-30 427 → 2026-12-02 427（+0）
 
 
 ---

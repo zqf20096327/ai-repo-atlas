@@ -1,6 +1,6 @@
 # anthony-chaudhary/fak
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
+⭐ 50 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/anthony-chaudhary/fak) · [官网](https://anthony-chaudhary.github.io/fak/showcase.html) · 个人维护
 
 **本地编码模型运行时：在自己电脑上跑模型并通过网关安全接入编码 agent**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "anthony-chaudhary/fak 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02"]
     y-axis "stars" 41 --> 52
-    line [43, 44, 42, 47, 48, 49, 50, 51, 51]
+    line [43, 44, 42, 47, 48, 49, 50, 51, 50]
 ```
 
-2026-10-29 43 → 2026-12-01 51（+8）
+2026-10-30 43 → 2026-12-02 50（+7）
 
 
 ---

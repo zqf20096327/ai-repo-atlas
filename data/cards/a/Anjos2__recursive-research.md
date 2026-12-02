@@ -1,6 +1,6 @@
 # Anjos2/recursive-research
 
-⭐ 55 · MIT · 推送 2026-04-22 · [GitHub](https://github.com/Anjos2/recursive-research) · 个人维护 · 中文 README
+⭐ 56 · MIT · 推送 2026-04-22 · [GitHub](https://github.com/Anjos2/recursive-research) · 个人维护 · 中文 README
 
 **Claude Code 插件：跨领域递归式深度研究技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anjos2/recursive-research 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-15", "2026-12-01"]
-    y-axis "stars" 51 --> 56
-    line [52, 54, 55, 55]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-12-02"]
+    y-axis "stars" 51 --> 57
+    line [52, 54, 55, 56]
 ```
 
-2026-10-29 52 → 2026-12-01 55（+3）
+2026-10-30 52 → 2026-12-02 56（+4）
 
 
 ---

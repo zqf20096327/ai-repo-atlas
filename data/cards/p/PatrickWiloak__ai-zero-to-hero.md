@@ -1,6 +1,6 @@
 # PatrickWiloak/ai-zero-to-hero
 
-⭐ 24 · Python · CC-BY-4.0 · 推送 2026-11-25 · [GitHub](https://github.com/PatrickWiloak/ai-zero-to-hero) · [官网](https://ai.noblerworks.com/) · 组织维护
+⭐ 26 · Python · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/PatrickWiloak/ai-zero-to-hero) · [官网](https://ai.noblerworks.com/) · 组织维护
 
 **免费 AI 学习资源库：156 篇论文白话解读 + 学习/应用/治理指南**
 
@@ -47,12 +47,12 @@ Nobler Works 维护的 AI 知识仓库，由六大指南板块组成：Learn（�
 ```mermaid
 xychart-beta
     title "PatrickWiloak/ai-zero-to-hero 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 9 --> 25
-    line [10, 14, 17, 18, 19, 20, 21, 23, 24, 24]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 9 --> 27
+    line [10, 14, 17, 18, 19, 20, 21, 23, 24, 26]
 ```
 
-2026-11-02 10 → 2026-12-01 24（+14）
+2026-11-02 10 → 2026-12-02 26（+16）
 
 
 ---

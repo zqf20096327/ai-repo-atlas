@@ -1,6 +1,6 @@
 # contember/okena
 
-⭐ 105 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
+⭐ 106 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
 
 **用 Rust/GPUI 构建的终端复用器：多项目工作区与工作区恢复**
 
@@ -47,12 +47,12 @@ Okena 是基于 Rust 与 GPUI（Zed 编辑器 UI 框架的 retained-mode 构建�
 ```mermaid
 xychart-beta
     title "contember/okena 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 101 --> 106
-    line [103, 102, 103, 104, 105, 105]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 101 --> 107
+    line [103, 102, 103, 104, 105, 106]
 ```
 
-2026-10-29 103 → 2026-12-01 105（+2）
+2026-10-30 103 → 2026-12-02 106（+3）
 
 
 ---

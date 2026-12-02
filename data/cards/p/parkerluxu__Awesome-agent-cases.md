@@ -1,6 +1,6 @@
 # parkerluxu/Awesome-agent-cases
 
-⭐ 29 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/parkerluxu/Awesome-agent-cases) · [官网](https://agentcaseshare.cn/) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/parkerluxu/Awesome-agent-cases) · [官网](https://agentcaseshare.cn/) · 个人维护 · 中文 README
 
 **双语 AI Agent 案例与资讯知识库，面向构建者与研究者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "parkerluxu/Awesome-agent-cases 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 17 --> 30
-    line [20, 18, 24, 25, 26, 28, 29, 29]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 17 --> 31
+    line [20, 18, 24, 25, 26, 28, 29, 30]
 ```
 
-2026-10-29 20 → 2026-12-01 29（+9）
+2026-10-30 20 → 2026-12-02 30（+10）
 
 
 ---

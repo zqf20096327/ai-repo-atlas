@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Replyze/ai-customer-support-agent 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-01"]
+    x-axis ["2026-11-18", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-18 19 → 2026-12-01 19（+0）
+2026-11-18 19 → 2026-12-02 19（+0）
 
 
 ---

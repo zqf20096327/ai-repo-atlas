@@ -47,12 +47,12 @@ Python CLI，自动发现并读取 Claude Code、Cursor、ChatGPT 等 9 种 AI �
 ```mermaid
 xychart-beta
     title "ctxray/ctxray 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-10-29 47 → 2026-12-01 47（+0）
+2026-10-30 47 → 2026-12-02 47（+0）
 
 
 ---

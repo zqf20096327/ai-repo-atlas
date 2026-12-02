@@ -1,6 +1,6 @@
 # oldmoldycake/Snagr
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/oldmoldycake/Snagr) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/oldmoldycake/Snagr) · 个人维护
 
 **自托管二手市场价格追踪器：LLM agent 驱动浏览器巡检在售商品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oldmoldycake/Snagr 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-29 21 → 2026-12-01 21（+0）
+2026-10-30 21 → 2026-12-02 21（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # RunanywhereAI/trnrt
 
-⭐ 1,662 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/RunanywhereAI/trnrt) · [官网](https://runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels) · 组织维护
+⭐ 1,661 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/RunanywhereAI/trnrt) · [官网](https://runanywhere.ai/blog/glm-5-3-flash-trainium2-nki-megakernels) · 组织维护
 
-**面向 AWS Trainium 的开源 LLM 推理引擎**
+**面向 AWS Trainium 芯片的开源 LLM 推理引擎，提供 OpenAI 兼容 API**
 
-TrnRT 是在 AWS Trainium 上运行的开源大语言模型推理引擎，提供 OpenAI 兼容 API，从单个 trn2.48xlarge 实例服务；解码以 NKI megakernels 方式执行（约每半层一个内核），并在设备与主机内存间维护前缀缓存。通过离线编译流程在 CPU 主机上构建计算图，服务节点默认不再编译。支持延迟/均衡/吞吐三种构建档位、会话亲和路由、结构化输出与多种调度策略。首个支持的模型为 GLM-5.3-Flash，更多开源模型待加入；本版本设备端端到端运行尚待验证。
+RunAnywhere 开发的开源推理引擎，在 AWS Trainium2 实例（trn2.48xlarge）上服务大语言模型，以 NKI megakernels 执行 decode、维护设备与主机内存间的 prefix cache，通过单实例提供 OpenAI 兼容 API 与 Anthropic Messages API。首个支持模型为 GLM-5.3-Flash；Qwen3.8-27B、GLM-5.3、DeepSeek-V4.1-Flash 处于实验状态（仅 CPU 验证）。部署需要 Docker、一台编译用 x86_64 主机与一台 Trainium2 服务实例，编译缓存构建需数小时。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TrnRT 是在 AWS Trainium 上运行的开源大语言模型推理引擎，提供
 
 ## 能力要点
 
-- NKI megakernels 解码：KDA 注意力、融合 DSA 层、MoE FFN 每半层单内核
-- 1M-token 上下文（稀疏注意力 top-2048 + 线性注意力）与 FP8 KV 前缀缓存（含主机内存分层）
-- OpenAI chat/completions/Responses、Anthropic Messages、原生 /generate 与 /tokenize API
-- latency/balanced/throughput 三种构建档位，--preset auto 按 --users 选择
+- NKI megakernels：每层半个融合内核执行 decode（KDA attention、fused DSA、mHC、MoE FFN）
+- 1M-token 上下文：稀疏注意力（top 2,048）与线性注意力，固定状态大小
+- OpenAI chat/completions/Responses、Anthropic Messages、/generate、/tokenize 多种 API，支持流式、工具调用与结构化输出
+- 三种构建（latency/balanced/throughput）按并发用户数自动选择
 
 ## 适用场景
 
-- 在 trn2.48xlarge 上以 OpenAI 兼容 API 服务 GLM-5.3-Flash
-- 运行编码 agent 会话类长上下文推理负载
-- 离线编译缓存后在设备上部署推理服务
+- 在 AWS Trainium2 上部署 GLM-5.3-Flash 供 OpenAI 客户端调用
+- 运行 coding-agent 会话等长上下文高并发推理负载
+- 为支持新模型家族扩展 Neuron SDK 推理能力
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ TrnRT 是在 AWS Trainium 上运行的开源大语言模型推理引擎，提供
 ## 证据(README 行号)
 
 > L17: **TrnRT** is an open inference engine for large language models on AWS Trainium. It serves an OpenAI-compatible API
-> L71: |**Agent-ready APIs**|OpenAI chat, completions and Responses, the Anthropic Messages API, the native `/generate` an
+> L77: |**Agent-ready APIs**|OpenAI chat, completions and Responses, the Anthropic Messages API, the native `/generate` an
+> L132: |**AWS Trainium2**, `trn2.48xlarge` (16 chips, 2 engines × TP 32, LNC 2)|✅ Supported|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RunanywhereAI/trnrt 星数(近 18 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 0 --> 1828
-    line [12, 1015, 1319, 1565, 1584, 1585, 1583, 1586, 1609, 1631, 1638, 1649, 1653, 1658, 1661, 1663, 1662, 1662]
+    line [12, 1015, 1319, 1565, 1584, 1585, 1583, 1586, 1609, 1631, 1638, 1649, 1653, 1658, 1661, 1663, 1662, 1661]
 ```
 
-2026-11-08 12 → 2026-12-01 1,662（+1,650）
+2026-11-08 12 → 2026-12-02 1,661（+1,649）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `7b37699df0a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `e5a0288d490d` · [字段定义](../../DATASET.md)*

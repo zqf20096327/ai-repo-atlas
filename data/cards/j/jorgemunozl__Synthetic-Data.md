@@ -1,6 +1,6 @@
 # jorgemunozl/Synthetic-Data
 
-⭐ 11 · Python · 推送 2026-03-06 · [GitHub](https://github.com/jorgemunozl/Synthetic-Data) · [官网](https://jorgemunozl.github.io) · 个人维护
+⭐ 12 · Python · 推送 2026-03-06 · [GitHub](https://github.com/jorgemunozl/Synthetic-Data) · [官网](https://jorgemunozl.github.io) · 个人维护
 
 **生成 Mermaid 流程图合成数据集的 FastAPI 服务，用 LangGraph 编排**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jorgemunozl/Synthetic-Data 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

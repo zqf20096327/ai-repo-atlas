@@ -1,10 +1,10 @@
 # jamiepine/voicebox
 
-⭐ 61,511 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jamiepine/voicebox) · [官网](https://voicebox.sh) · 个人维护
+⭐ 61,619 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jamiepine/voicebox) · [官网](https://voicebox.sh) · 个人维护
 
-**本地运行的 AI 语音工作室：语音克隆、TTS、听写与 Agent 语音输出**
+**本地运行的 AI 语音工作室：克隆声音、生成语音、全局听写**
 
-本地优先的 AI 语音应用，集语音克隆、语音生成、全局听写与语音转写于一体：支持 8 个 TTS 引擎（Qwen3-TTS、Chatterbox、Kokoro 等）、23 种语言、零样本克隆与 50+ 预设音色，附带 8 种后处理音频特效、多轨 Stories 编辑器、自动分块生成长文本，并通过 Whisper 实现 STT 与全局热键听写。提供 REST API 与内置 MCP 服务器，可让支持 MCP 的 Agent 调用 voicebox_speak 发声。基于 Tauri (Rust) 构建，MIT 许可，macOS 提供 DMG、Windows 提供 MSI，Linux 暂需源码构建。
+本地优先的桌面语音应用，整合 9 个 TTS 引擎（Qwen3-TTS、Kokoro、Chatterbox 等）与 Whisper 转写，提供零样本声音克隆、23 种语言语音生成、8 种后处理音效、全局热键听写与多轨 Stories 编辑器。内置 OpenAI 兼容 REST API 与 MCP server，可让 MCP agent 调用语音输出。基于 Tauri (Rust) 构建，macOS/Windows 提供安装包，Linux 需源码构建，支持 Docker 部署；模型与语音数据不离开本机。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 8 个可切换 TTS 引擎，23 种语言，零样本语音克隆与 50+ 预设音色
-- 全局热键听写 + Whisper 转写，macOS 上经辅助功能校验自动粘贴到焦点文本框
-- 内置 MCP 服务器与 REST API，MCP-aware Agent 一次工具调用即可用克隆音色发声
-- 8 种后处理特效（基于 pedalboard）与多轨 Stories 编辑器
+- 9 个可切换的 TTS 引擎，支持零样本声音克隆与 50+ 预设音色
+- 全局听写热键 + Whisper STT，转录可经本地 LLM 清洗润色
+- OpenAI 兼容 API（/v1/audio/speech）与内置 MCP server，供 agent 集成语音
+- 自动分块与交叉淡化实现不限长度生成，Stories 多轨时间线编辑
 
 ## 适用场景
 
-- 从几秒参考音频克隆音色并生成长篇配音或播客
-- 在任何应用的文本框里按热键语音输入
-- 让 Claude Code、Cursor 等 Agent 用指定音色播报任务结果
-- 离线处理语音数据，音频与转写不离开本机
+- 用几秒参考音频克隆自己的声音并生成多语言配音
+- 在任意应用中按键说话、自动转写粘贴文字
+- 为播客和有声书做多音轨制作并导出 M4B 章节
+- 给 Claude Code、Cursor 等 MCP agent 配置自定义语音输出
 
 ## 场景标签
 
@@ -44,22 +44,22 @@
 
 ## 证据(README 行号)
 
-> L61: Voicebox is a **local-first AI voice studio** — a free and open-source alternative to **ElevenLabs** and **WisprFlo
-> L66: - **8 TTS engines** — Qwen3-TTS, Qwen CustomVoice, Qwen VoiceDesign, LuxTTS, Chatterbox Multilingual, Chatterbox Tu
-> L200: Voicebox runs OpenAI Whisper for transcription — the same model that backs dictation, the Captures tab, and the `/
+> L73: Voicebox is a **local-first AI voice studio** — a free and open-source alternative to **ElevenLabs** and **WisprFlo
+> L78: - **9 TTS engines** — Qwen3-TTS, Qwen CustomVoice, Qwen VoiceDesign, LuxTTS, Chatterbox Multilingual, Chatterbox Tu
+> L213: Voicebox runs OpenAI Whisper for transcription — the same model that backs dictation, the Captures tab, and the `/
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jamiepine/voicebox 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 58138 --> 61817
-    line [58882, 58987, 59062, 59127, 59198, 58444, 60118, 60381, 60455, 60520, 60576, 60629, 60698, 60765, 60824, 60896, 60953, 60984, 61083, 61145, 61215, 61315, 61349, 61405, 61443, 61511, 61511]
+    title "jamiepine/voicebox 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 58127 --> 61936
+    line [58987, 59062, 59127, 59198, 58444, 60118, 60381, 60455, 60520, 60576, 60629, 60698, 60765, 60824, 60896, 60953, 60984, 61083, 61145, 61215, 61315, 61349, 61405, 61443, 61511, 61619]
 ```
 
-2026-10-29 58,882 → 2026-12-01 61,511（+2,629）
+2026-10-30 58,987 → 2026-12-02 61,619（+2,632）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e4d245d82834` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `1f6cddcca96f` · [字段定义](../../DATASET.md)*

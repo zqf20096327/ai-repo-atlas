@@ -1,6 +1,6 @@
 # anirudhmkdev/Txt2Img
 
-⭐ 41 · CSS · 推送 2026-05-17 · [GitHub](https://github.com/anirudhmkdev/Txt2Img) · [官网](https://txt2img-one.vercel.app/) · 个人维护
+⭐ 42 · CSS · 推送 2026-05-17 · [GitHub](https://github.com/anirudhmkdev/Txt2Img) · [官网](https://txt2img-one.vercel.app/) · 个人维护
 
 **浏览器端免费 AI 文生图工具，无需 API key**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anirudhmkdev/Txt2Img 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-12", "2026-11-25", "2026-12-01"]
+    title "anirudhmkdev/Txt2Img 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-12", "2026-11-25", "2026-12-02"]
     y-axis "stars" 39 --> 43
-    line [42, 41, 40, 41, 41]
+    line [41, 40, 41, 42]
 ```
 
-2026-10-29 42 → 2026-12-01 41（-1）
+2026-10-30 41 → 2026-12-02 42（+1）
 
 
 ---

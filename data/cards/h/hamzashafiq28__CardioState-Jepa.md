@@ -1,6 +1,6 @@
 # hamzashafiq28/CardioState-Jepa
 
-⭐ 12 · Python · 推送 2026-08-14 · [GitHub](https://github.com/hamzashafiq28/CardioState-Jepa) · 个人维护
+⭐ 13 · Python · 推送 2026-08-14 · [GitHub](https://github.com/hamzashafiq28/CardioState-Jepa) · 个人维护
 
 **为心血管研究者提供跨 ECG/PPG/PCG 的共享预训练编码器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hamzashafiq28/CardioState-Jepa 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-12-01"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-12-02"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-10-29 10 → 2026-12-01 12（+2）
+2026-10-30 10 → 2026-12-02 13（+3）
 
 
 ---

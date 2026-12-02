@@ -1,10 +1,10 @@
 # clidey/whodb
 
-⭐ 5,074 · Go · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
+⭐ 5,074 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/clidey/whodb) · [官网](https://whodb.com) · 组织维护
 
-**自托管的数据库管理工作台：浏览、编辑、查询与可视化 schema**
+**自托管数据库工作台：浏览、编辑、查询与 AI 问答**
 
-WhoDB 是一个轻量自托管数据库工作区，支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse 等多类数据源的浏览编辑、SQL 查询草稿本、交互式 schema 关系图、数据导入导出与 mock 数据生成。提供 Docker、桌面应用、CLI 与 MCP server 多种形态；AI 功能为可选项，可接入 Ollama、OpenAI、Anthropic、LM Studio 或 OpenAI 兼容服务以自然语言提问。商业版 Platform 提供组织级功能。
+基于 Go 后端与 React/TypeScript 前端的自托管数据库工作台，以浏览器为主要形态，另提供桌面应用与终端 CLI。功能包括表格网格式数据浏览编辑、交互式模式关系图、多单元格查询草稿板（带自动补全与历史）、导入导出与模拟数据生成。支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse 等多种数据源。AI 为可选功能：可接入 Ollama、OpenAI、Anthropic、LM Studio 等，以自然语言提问。CLI 内置 MCP server 供 AI 工具调用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ WhoDB 是一个轻量自托管数据库工作区，支持 PostgreSQL、MySQL、M
 
 ## 能力要点
 
-- 支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse 等 20+ 种数据源
-- 表格网格内联编辑、查询草稿本与交互式 schema 图
-- CLI 内置 MCP server 供 AI 工具调用
-- 可选接入 Ollama/LM Studio 等本地或托管 AI 供应商
+- 支持 16+ 种数据库（关系型、文档、KV、搜索引擎、列存）
+- 表格网格编辑、交互式 schema 关系图与多单元格查询草稿板
+- 可选接入 Ollama/LM Studio 本地模型或托管 AI 提供商
+- CLI 内置 MCP server，Docker/桌面/Snap/npm 多种安装途径
 
 ## 适用场景
 
-- 自托管一个轻量数据库客户端替代重型工具
-- 帮同事可视化探索陌生数据库的表关系
+- 本地数据库的日常浏览、查询与数据编辑
+- 帮助同事探索不熟悉的数据库 schema
 - 通过自然语言向数据库提问
-- 为 AI 工具提供数据库访问的 MCP server
+- 用 MCP server 让 AI 工具连接数据库
 
 ## 场景标签
 
@@ -38,21 +38,22 @@ WhoDB 是一个轻量自托管数据库工作区，支持 PostgreSQL、MySQL、M
 
 ## 证据(README 行号)
 
-> L36: WhoDB gives you one place to explore your databases, edit data, run queries, and understand how a schema fits toget
 > L38: Use it when you want to inspect a local database, help a teammate explore unfamiliar data, or work without installi
+> L54: - **Browse and edit data** in a spreadsheet-style grid with sorting, filtering, pagination, and inline editing.
+> L130: You can add a hosted AI provider directly from WhoDB—no backend configuration or restart is required. Open Chat, c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "clidey/whodb 星数(近 22 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-01"]
+    title "clidey/whodb 星数(近 21 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 5038 --> 5077
-    line [5042, 5046, 5047, 5048, 5041, 5051, 5053, 5054, 5055, 5056, 5058, 5059, 5060, 5063, 5064, 5065, 5066, 5069, 5070, 5071, 5074, 5074]
+    line [5046, 5047, 5048, 5041, 5051, 5053, 5054, 5055, 5056, 5058, 5059, 5060, 5063, 5064, 5065, 5066, 5069, 5070, 5071, 5074, 5074]
 ```
 
-2026-10-29 5,042 → 2026-12-01 5,074（+32）
+2026-10-30 5,046 → 2026-12-02 5,074（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `fe8c2c75847b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4269097462d5` · [字段定义](../../DATASET.md)*

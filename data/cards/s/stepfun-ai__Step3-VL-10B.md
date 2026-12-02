@@ -1,6 +1,6 @@
 # stepfun-ai/Step3-VL-10B
 
-⭐ 413 · Apache-2.0 · 推送 2026-01-21 · [GitHub](https://github.com/stepfun-ai/Step3-VL-10B) · 组织维护 · 中文 README
+⭐ 412 · Apache-2.0 · 推送 2026-01-21 · [GitHub](https://github.com/stepfun-ai/Step3-VL-10B) · 组织维护 · 中文 README
 
 **10B 参数开源多模态基础模型，视觉感知与推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stepfun-ai/Step3-VL-10B 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-15", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 412 --> 415
-    line [413, 414, 413, 413]
+    x-axis ["2026-10-30", "2026-11-15", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 411 --> 415
+    line [413, 414, 413, 412]
 ```
 
-2026-10-29 413 → 2026-12-01 413（+0）
+2026-10-30 413 → 2026-12-02 412（-1）
 
 
 ---

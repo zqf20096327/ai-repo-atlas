@@ -1,6 +1,6 @@
 # microsoft/windows-365-for-agents
 
-⭐ 15 · C# · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/windows-365-for-agents) · 组织维护
+⭐ 16 · C# · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/windows-365-for-agents) · 组织维护
 
 **微软官方文档：让 AI agent 在云端 Windows PC 上执行任务**
 
@@ -45,12 +45,12 @@ Windows 365 for Agents 的开发者文档仓库：提供 Entra ID 加入、Intun
 ```mermaid
 xychart-beta
     title "microsoft/windows-365-for-agents 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-10-28 12 → 2026-12-01 15（+3）
+2026-10-29 12 → 2026-12-02 16（+4）
 
 
 ---

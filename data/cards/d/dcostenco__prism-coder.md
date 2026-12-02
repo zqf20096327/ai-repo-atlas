@@ -1,6 +1,6 @@
 # dcostenco/prism-coder
 
-⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 组织维护
+⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 组织维护
 
 **给 AI 编码代理提供跨会话持久记忆的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@ Prism Coder 是一个 MCP 服务器，为 Claude、Cursor 等 AI 工具提供跨
 ```mermaid
 xychart-beta
     title "dcostenco/prism-coder 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 155 --> 157
     line [156, 156]
 ```
 
-2026-10-29 156 → 2026-12-01 156（+0）
+2026-10-30 156 → 2026-12-02 156（+0）
 
 
 ---

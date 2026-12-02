@@ -1,6 +1,6 @@
 # hwdsl2/embedcrate
 
-⭐ 11 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/hwdsl2/embedcrate) · [官网](https://embedcrate.com) · 组织维护
+⭐ 11 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hwdsl2/embedcrate) · [官网](https://embedcrate.com) · 组织维护
 
 **自托管文本嵌入与重排 API 服务器，供开发者本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hwdsl2/embedcrate 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

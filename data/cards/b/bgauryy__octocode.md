@@ -1,10 +1,10 @@
 # bgauryy/octocode
 
-⭐ 969 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/bgauryy/octocode) · [官网](https://octocode.ai/) · 个人维护
+⭐ 971 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bgauryy/octocode) · [官网](https://octocode.ai/) · 组织维护
 
-**面向 AI 代理与开发者的代码研究工具集（CLI/MCP）**
+**面向 AI agent 的代码研究工具集（MCP/CLI），带出处的代码问答**
 
-以同一套工具集研究本地代码与外部代码（GitHub 仓库、PR、npm），底层为预编译的 Rust 引擎，提供 ripgrep+AST 搜索、目录树浏览、精确区域读取、LSP 语义导航、代码压缩/骨架化与克隆功能。可作为 CLI 或 MCP 服务器使用，共 17 个工具（MCP 默认注册 8 个，按 flag 扩展）。面向希望以低 token 消耗获取可引用代码上下文的 AI 编码代理与开发者；需 Node.js 20.12+，GitHub 认证可选。
+Octocode 以 npm 包同时提供 MCP 服务器与 CLI，共 17 个工具：本地代码检索（structureSearch/localSearch/localFetch）、符号级 AST/LSP 搜索、GitHub 代码与历史查询、包元数据解析、依赖图构建查询、安全通告检查，以及按语义回答问题的 clasify。定位是给编码 agent 通过 MCP 接入或开发者在终端使用，回答引用具体文件与行号。需 Node.js 24.15+；GitHub 代码搜索与私有仓库需登录；语义分类需配置 provider key。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 本地与 GitHub/npm 代码统一工具集，Rust 引擎驱动
-- 17 个工具：代码搜索、AST 结构匹配、LSP 语义导航、死代码分析等
-- CLI 与 MCP 双界面，每个 MCP 工具同为普通命令（JSON 入、YAML 出）
-- 按 flag 控制工具注册与 token 密度（concise/minify 分级）
+- 17 个工具统一以 MCP 与 CLI 两种接口提供，同名同 JSON 输入
+- 回答附带出处：文件、行号、commit、PR 或补丁可逐步追查
+- 支持依赖图快照查询 importers/循环/影响面
+- 提供约 20 个捆绑技能（研究、调试、PR 评审等）可一键安装到 Codex 项目
 
 ## 适用场景
 
-- 让编码代理在改代码前先获取带文件/行锚点的证据型上下文
-- 跨仓库对比实现模式、追踪 PR 与提交历史
-- 对大型文件做压缩/骨架化读取以节省 token
+- 让编码 agent 追踪函数调用方并读取出处行
+- 检查依赖版本是否受安全通告影响
+- 定位引入某行为的具体 commit 与 PR
 
 ## 场景标签
 
- · 领域:开发者工具/代码智能
+`编码 Agent` `代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L14: Octocode researches **your local code and external code alike** (GitHub repositories, PRs, npm) with one toolset: r
-> L60: claude mcp add-json octocode --scope user '{"command":"npx","type":"stdio","args":["octocode-mcp@latest"]}'
-> L210: The MCP server exposes the Octocode tool catalog directly to your AI assistant over stdio.
+> L11: Octocode helps you answer questions about code and show where the answer came from. Trace a caller to its source li
+> L17: One npm package, `octocode-mcp`, is both the MCP server and the CLI: an MCP client runs it bare, and `npx -y octoco
+> L51: **17 tools.** With default settings you get 7 tools over MCP and 14 in the CLI. Set `OCTOCODE_ENABLE_LOCAL=true` in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bgauryy/octocode 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 954 --> 970
-    line [956, 955, 957, 958, 959, 961, 962, 963, 965, 967, 966, 967, 968, 969, 969]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 954 --> 972
+    line [956, 955, 957, 958, 959, 961, 962, 963, 965, 967, 966, 967, 968, 969, 971]
 ```
 
-2026-10-29 956 → 2026-12-01 969（+13）
+2026-10-30 956 → 2026-12-02 971（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `72d668a5b6e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `80430dffb6f1` · [字段定义](../../DATASET.md)*

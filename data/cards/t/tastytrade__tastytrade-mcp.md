@@ -1,6 +1,6 @@
 # tastytrade/tastytrade-mcp
 
-⭐ 42 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/tastytrade/tastytrade-mcp) · [官网](https://developer.tastytrade.com/) · 组织维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/tastytrade/tastytrade-mcp) · [官网](https://developer.tastytrade.com/) · 组织维护
 
 **给 LLM agent 接入 tastytrade 券商 API 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tastytrade/tastytrade-mcp 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 31 --> 43
     line [34, 36, 32, 37, 36, 37, 38, 39, 40, 41, 42, 42]
 ```
 
-2026-10-29 34 → 2026-12-01 42（+8）
+2026-10-30 34 → 2026-12-02 42（+8）
 
 
 ---

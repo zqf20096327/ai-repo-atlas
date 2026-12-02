@@ -1,6 +1,6 @@
 # workstonedai-collab/social-media-read-for-agent
 
-⭐ 3 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/workstonedai-collab/social-media-read-for-agent) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给本地 Agent 提供国内社媒搜索与只读阅读的 MCP 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

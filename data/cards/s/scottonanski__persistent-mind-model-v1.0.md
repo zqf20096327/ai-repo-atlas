@@ -1,6 +1,6 @@
 # scottonanski/persistent-mind-model-v1.0
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/scottonanski/persistent-mind-model-v1.0) · 个人维护
+⭐ 47 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/scottonanski/persistent-mind-model-v1.0) · 个人维护
 
 **为 AI 系统提供可重建的身份、记忆与承诺的事件溯源运行时**
 
@@ -46,12 +46,12 @@ Persistent Mind Model 是一个事件溯源运行时：将模型与用户的交�
 ```mermaid
 xychart-beta
     title "scottonanski/persistent-mind-model-v1.0 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-10-29 46 → 2026-12-01 47（+1）
+2026-10-30 46 → 2026-12-02 47（+1）
 
 
 ---

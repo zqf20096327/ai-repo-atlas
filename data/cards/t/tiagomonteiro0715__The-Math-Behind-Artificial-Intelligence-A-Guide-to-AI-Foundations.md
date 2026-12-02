@@ -1,6 +1,6 @@
 # tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations
 
-⭐ 191 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations) · [官网](https://www.freecodecamp.org/news/the-math-behind-artificial-intelligence-book) · 个人维护
+⭐ 192 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations) · [官网](https://www.freecodecamp.org/news/the-math-behind-artificial-intelligence-book) · 个人维护
 
 **面向工程师的 AI 数学基础书籍（含 Python 示例）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 188 --> 192
-    line [189, 190, 189, 190, 191, 191]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 188 --> 193
+    line [189, 190, 189, 190, 191, 192]
 ```
 
-2026-10-29 189 → 2026-12-01 191（+2）
+2026-10-30 189 → 2026-12-02 192（+3）
 
 
 ---

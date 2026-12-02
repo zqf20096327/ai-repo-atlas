@@ -1,6 +1,6 @@
 # hortator-ai/Hortator
 
-⭐ 48 · Go · MIT · 推送 2026-06-21 · [GitHub](https://github.com/hortator-ai/Hortator) · [官网](https://hortator.ai) · 组织维护
+⭐ 47 · Go · MIT · 推送 2026-06-21 · [GitHub](https://github.com/hortator-ai/Hortator) · [官网](https://hortator.ai) · 组织维护
 
 **让 AI agent 在 K8s 上受控派生子 agent 的 Kubernetes operator**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hortator-ai/Hortator 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-22", "2026-11-30", "2026-12-02"]
     y-axis "stars" 41 --> 49
-    line [43, 42, 44, 45, 46, 47, 48, 48]
+    line [43, 42, 44, 45, 46, 47, 48, 47]
 ```
 
-2026-10-29 43 → 2026-12-01 48（+5）
+2026-10-30 43 → 2026-12-02 47（+4）
 
 
 ---

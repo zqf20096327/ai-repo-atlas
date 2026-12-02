@@ -1,6 +1,6 @@
 # stepfun-ai/GEBench
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/stepfun-ai/GEBench) · 组织维护 · 中文 README
+⭐ 49 · Python · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/stepfun-ai/GEBench) · 组织维护 · 中文 README
 
 **图像生成模型作为 GUI 环境的生成能力基准测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stepfun-ai/GEBench 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 50 --> 53
-    line [52, 51, 51]
+    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 48 --> 53
+    line [52, 51, 49]
 ```
 
-2026-10-29 52 → 2026-12-01 51（-1）
+2026-10-30 52 → 2026-12-02 49（-3）
 
 
 ---

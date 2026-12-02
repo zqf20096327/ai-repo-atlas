@@ -1,6 +1,6 @@
 # BinarySword/kiro-project-template
 
-⭐ 20 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/BinarySword/kiro-project-template) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/BinarySword/kiro-project-template) · 个人维护
 
 **面向 Kiro AI agent 的项目脚手架模板：47 篇 steering 文档、48 个 hooks 与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BinarySword/kiro-project-template 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-10-29 20 → 2026-12-01 20（+0）
+2026-10-30 20 → 2026-12-02 21（+1）
 
 
 ---

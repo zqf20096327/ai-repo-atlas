@@ -1,6 +1,6 @@
 # wontopos/glasshouse
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/wontopos/glasshouse) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/wontopos/glasshouse) · 组织维护
 
 **公开可复核的 AI 记忆基准结果发布处（规则+逐题记录）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wontopos/glasshouse 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-29 16 → 2026-12-01 17（+1）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

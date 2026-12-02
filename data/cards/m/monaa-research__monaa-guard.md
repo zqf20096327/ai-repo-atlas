@@ -1,6 +1,6 @@
 # monaa-research/monaa-guard
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/monaa-research/monaa-guard) · [官网](https://monaa.tech/guard) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/monaa-research/monaa-guard) · [官网](https://monaa.tech/guard) · 个人维护
 
 **为 Claude Code/Cursor 等 MCP agent 提供本地防火墙与 token 压缩的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "monaa-research/monaa-guard 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 4（+1）
 
 
 ---

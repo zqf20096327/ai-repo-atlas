@@ -1,6 +1,6 @@
 # The-AI-Disclosures-Project/Open-Memory-Protocol
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
 **AI agent 记忆跨系统传输与共享的开放协议规范**
 
@@ -46,12 +46,12 @@ AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议制�
 ```mermaid
 xychart-beta
     title "The-AI-Disclosures-Project/Open-Memory-Protocol 星数(近 16 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 22 --> 58
     line [25, 26, 31, 33, 35, 36, 37, 39, 40, 48, 49, 52, 53, 54, 55, 55]
 ```
 
-2026-10-29 25 → 2026-12-01 55（+30）
+2026-10-29 25 → 2026-12-02 55（+30）
 
 
 ---

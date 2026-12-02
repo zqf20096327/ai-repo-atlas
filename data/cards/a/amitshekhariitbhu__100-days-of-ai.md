@@ -1,6 +1,6 @@
 # amitshekhariitbhu/100-days-of-ai
 
-⭐ 84 · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/amitshekhariitbhu/100-days-of-ai) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 84 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/amitshekhariitbhu/100-days-of-ai) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **100 天 AI 工程概念学习路线：每天一个概念配一篇博客**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/100-days-of-ai 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02"]
     y-axis "stars" 69 --> 85
     line [70, 71, 70, 73, 74, 75, 76, 77, 82, 84, 84]
 ```
 
-2026-10-29 70 → 2026-12-01 84（+14）
+2026-10-30 70 → 2026-12-02 84（+14）
 
 
 ---

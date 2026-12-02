@@ -1,6 +1,6 @@
 # devYRPauli/putaway
 
-⭐ 7 · Swift · MIT · 推送 2026-10-16 · [GitHub](https://github.com/devYRPauli/putaway) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Mac 菜单栏与 CLI 工具：把下载文件归入既有文件夹**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

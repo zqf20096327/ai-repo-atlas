@@ -1,6 +1,6 @@
 # Llaminar/llaminar
 
-⭐ 48 · C++ · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Llaminar/llaminar) · [官网](https://llaminar.ai) · 组织维护
+⭐ 49 · C++ · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Llaminar/llaminar) · [官网](https://llaminar.ai) · 组织维护
 
 **C++ 编写的 LLM 推理引擎，CPU/NVIDIA/AMD 混合并行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Llaminar/llaminar 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 44 --> 49
-    line [47, 45, 47, 48, 48]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 44 --> 50
+    line [47, 45, 47, 48, 49]
 ```
 
-2026-10-29 47 → 2026-12-01 48（+1）
+2026-10-30 47 → 2026-12-02 49（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # addozhang/dsh-discord
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/addozhang/dsh-discord) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/addozhang/dsh-discord) · 个人维护 · 中文 README
 
 **在 Discord 服务器中运行 DeepSeek Harness 会话的适配器插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "addozhang/dsh-discord 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-01 10（+0）
+2026-11-30 10 → 2026-12-02 11（+1）
 
 
 ---

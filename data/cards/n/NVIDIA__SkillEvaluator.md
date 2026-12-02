@@ -1,10 +1,10 @@
 # NVIDIA/SkillEvaluator
 
-⭐ 4,686 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/NVIDIA/SkillEvaluator) · [官网](https://docs.nvidia.com/skills/skillevaluator/) · 组织维护
+⭐ 4,716 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/NVIDIA/SkillEvaluator) · [官网](https://docs.nvidia.com/skills/skillevaluator/) · 组织维护
 
-**评估 AI agent 技能质量、安全与实际效果的 CLI 与 CI 框架**
+**为开发者评测 AI agent 技能质量与安全的三层框架**
 
-SkillEvaluator 是一个面向 AI agent 技能（skill）与插件的三层评估框架：Tier 1 做静态校验（质量、schema、版本、PII、许可证、Unicode、脚本 lint、Harness 兼容性检查），安全扫描使用 SkillSpector、Gitleaks、Bandit 及可选 Semgrep；Tier 2 用嵌入做语义去重与重叠检测；Tier 3 在 Docker 沙箱中做带/不带技能的对照运行以度量技能提升。Tier 1 无需 API key 即可运行；完整三层需配置 provider、扫描器与沙箱。提供 pip 安装的 CLI、可复用的 GitHub/GitLab CI 模板，属 NVIDIA Verified Skills 流水线的一部分。
+NVIDIA 出品的 CLI/CI 框架，用于检查 AI agent 技能与插件：Tier 1 提供 500+ 静态规则的质量、schema、PII、许可证、Unicode 与脚本检查及 harness 兼容性检测，安全扫描依托 SkillSpector、Gitleaks、Bandit 与可选 Semgrep；Tier 2 做嵌入语义去重；Tier 3 通过 Docker 沙箱中的 agent 实测技能对任务结果的影响。无 key 即可跑静态质量检查；全层需 NVIDIA Build 等 provider 密钥。提供 GitHub/GitLab CI 模板与 `skillevaluator ci init` 一键接入。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ SkillEvaluator 是一个面向 AI agent 技能（skill）与插件的三层评�
 
 ## 能力要点
 
-- 500+ 静态规则与检测模式，Tier 1 质量检查无需 LLM key、GPU 或 Docker
-- Harness Check 检测技能能否被 codex、claude-code 等 agent 运行时加载
-- Tier 3 对照运行度量技能对 agent 任务结果的实际提升，沙箱默认 Docker
-- skillevaluator ci init 生成 GitHub/GitLab CI 质量门禁配置
+- 三层流水线：静态校验、语义去重、live agent 评测技能增益
+- 500+ 静态规则与检测模式，无 LLM key 即可运行 Tier 1
+- harness-check 检测 Claude Code/Codex 等能否加载技能
+- 可复用 GitHub/GitLab CI 模板，`ci init` 生成 setup PR
 
 ## 适用场景
 
-- 合并前对 agent 技能做质量与安全门禁检查
-- 检测技能在 claude-code/codex 等运行时中的加载兼容性
-- 评估某个技能对 agent 任务完成率的实际影响
-- 为技能仓库接入自动化评估 CI 流水线
+- 技能合并前在 CI 里做质量与安全门禁
+- 检测技能文件能否被目标 agent harness 正确加载
+- 用嵌入与目录对比发现技能间重复指导
+- 生成合成评测数据集并实测技能对 agent 表现的增益
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: SkillEvaluator checks AI agent skills and plugins, and measures a skill's effect
 > L26: Agent Skills specification. SkillEvaluator is part of
-> L208: |Tier 1: Validation|Is the skill safe, well-formed and harness-compatible?|`skillevaluator tier1 ./my-skill --no-l
+> L211: |Tier 3: Live Agent Evaluation|Does the skill help the agent?|`skillevaluator tier3 ./my-skill`|Provider access, a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/SkillEvaluator 星数(近 27 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 186 --> 5095
-    line [606, 609, 612, 616, 617, 618, 595, 657, 683, 830, 1110, 1222, 1549, 2662, 3323, 3679, 4110, 4260, 4324, 4385, 4454, 4551, 4581, 4614, 4636, 4686, 4686]
+    title "NVIDIA/SkillEvaluator 星数(近 26 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 183 --> 5128
+    line [609, 612, 616, 617, 618, 595, 657, 683, 830, 1110, 1222, 1549, 2662, 3323, 3679, 4110, 4260, 4324, 4385, 4454, 4551, 4581, 4614, 4636, 4686, 4716]
 ```
 
-2026-10-28 606 → 2026-12-01 4,686（+4,080）
+2026-10-29 609 → 2026-12-02 4,716（+4,107）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `bbb695b802d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8be897b8778b` · [字段定义](../../DATASET.md)*

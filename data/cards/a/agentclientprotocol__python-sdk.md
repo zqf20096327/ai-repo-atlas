@@ -1,10 +1,10 @@
 # agentclientprotocol/python-sdk
 
-⭐ 355 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
+⭐ 355 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
 
-**ACP 协议 Python SDK：构建 ACP agent 与客户端**
+**构建 ACP 协议 agent 与客户端的 Python SDK**
 
-Agent Client Protocol 的 Python SDK，面向构建 ACP agent 与客户端的开发者。提供生成的 Pydantic 模型与基于 stdio、Streamable HTTP、WebSocket 的 asyncio 传输层；HTTP/WebSocket 传输需安装 http extra。文档覆盖连接 Zed、Toad 等编辑器的 Quickstart、协议扩展方法、实验性 v2 运行时与双栈路由器。要求 Python 3.10–3.15，通过 PyPI 或 uv 安装，开发流程含 make 格式化、类型检查与 pytest 测试。
+面向 Agent Client Protocol（ACP）的官方 Python SDK，用于构建 ACP agent 和客户端。内置生成的 Pydantic 数据模型，提供 stdio、Streamable HTTP、WebSocket 三种 asyncio 传输层；HTTP/WebSocket 传输需安装 http extra。当前 ACP v2 处于 Preview 阶段，提供双栈 AgentProtocolRouter。文档包含连接 Zed 等编辑器的 quickstart、协议特性、API 参考与迁移指南。要求 Python 3.10–3.15，通过 pip 或 uv 安装，开发流程使用 make 脚本与 pytest。
 
 ## 筛选速览
 
@@ -16,19 +16,19 @@ Agent Client Protocol 的 Python SDK，面向构建 ACP agent 与客户端的开
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 生成式 Pydantic 模型与 asyncio 传输（stdio/HTTP/WebSocket）
-- 支持连接 Zed、Toad、Lody、T3 Code 等 ACP 客户端
-- 含实验性协议 v2 运行时与双栈 AgentProtocolRouter
+- 生成的 Pydantic 模型与 asyncio 传输层（stdio/Streamable HTTP/WebSocket）
+- 支持 ACP v2 Preview 与双栈 AgentProtocolRouter
+- 提供连接 Zed、Toad、Lody、T3 Code 的 quickstart 文档
 
 ## 适用场景
 
-- 为自己的 agent 实现 ACP 协议接入
-- 用 Python 以编程方式驱动 ACP agent
-- 在 Web 传输上部署 ACP 服务
+- 用 Python 构建可接入 Zed 等编辑器的 ACP agent
+- 从 Python 代码驱动并测试 ACP agent
+- 通过 HTTP/WebSocket 在网络环境下提供 ACP 服务
 
 ## 场景标签
 
@@ -37,20 +37,20 @@ Agent Client Protocol 的 Python SDK，面向构建 ACP agent 与客户端的开
 ## 证据(README 行号)
 
 > L12: Python SDK for building Agent Client Protocol (ACP) agents and clients, with generated Pydantic models and asyncio 
-> L46: - Quickstart — Connect your agent to Zed, Toad, Lody, or T3 Code, or drive agents programmatically.
+> L48: - Quickstart — Connect an agent to Zed, Toad, Lody, or T3 Code, or drive agents from Python.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "agentclientprotocol/python-sdk 星数(近 13 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-01"]
+    title "agentclientprotocol/python-sdk 星数(近 12 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02"]
     y-axis "stars" 340 --> 356
-    line [341, 342, 343, 344, 341, 346, 347, 348, 349, 352, 354, 355, 355]
+    line [342, 343, 344, 341, 346, 347, 348, 349, 352, 354, 355, 355]
 ```
 
-2026-10-29 341 → 2026-12-01 355（+14）
+2026-10-30 342 → 2026-12-02 355（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a44aa7763bf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `cc202fe2a0ae` · [字段定义](../../DATASET.md)*

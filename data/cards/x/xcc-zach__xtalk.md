@@ -1,6 +1,6 @@
 # xcc-zach/xtalk
 
-⭐ 250 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/xcc-zach/xtalk) · [官网](https://xtalk.sjtuxlance.com) · 个人维护
+⭐ 250 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/xcc-zach/xtalk) · [官网](https://xtalk.sjtuxlance.com) · 个人维护
 
 **开源全双工级联语音对话系统框架：低延迟可打断的人机语音交互**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xcc-zach/xtalk 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 247 --> 251
     line [249, 250, 248, 250, 250]
 ```
 
-2026-10-29 249 → 2026-12-01 250（+1）
+2026-10-30 249 → 2026-12-02 250（+1）
 
 
 ---

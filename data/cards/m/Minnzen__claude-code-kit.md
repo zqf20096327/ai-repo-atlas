@@ -1,6 +1,6 @@
 # Minnzen/claude-code-kit
 
-⭐ 32 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Minnzen/claude-code-kit) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Minnzen/claude-code-kit) · 个人维护 · 中文 README
 
 **React 终端组件与无头 Agent 框架工具包，用于构建 CLI 与 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Minnzen/claude-code-kit 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-18", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-10-30", "2026-11-18", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-10-29 30 → 2026-12-01 32（+2）
+2026-10-30 30 → 2026-12-02 33（+3）
 
 
 ---

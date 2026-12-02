@@ -1,6 +1,6 @@
 # axelered/papyrus
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/axelered/papyrus) · [官网](http://docs.axelered.com/papyrus) · 组织维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/axelered/papyrus) · [官网](http://docs.axelered.com/papyrus) · 组织维护
 
 **自托管文档处理 API：读取、转换、渲染文件与网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "axelered/papyrus 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 15 --> 78
-    line [20, 61, 70, 73, 73]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 14 --> 92
+    line [20, 61, 70, 73, 86]
 ```
 
-2026-11-27 20 → 2026-12-01 73（+53）
+2026-11-27 20 → 2026-12-02 86（+66）
 
 
 ---

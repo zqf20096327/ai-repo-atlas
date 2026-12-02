@@ -1,6 +1,6 @@
 # ra1phdd/zev
 
-⭐ 3 · Go · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ra1phdd/zev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的自然语言转 shell 命令 CLI 工具**
 
@@ -11,7 +11,7 @@ Go 编写的命令行工具：用户以自然语言描述需求，生成至多�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

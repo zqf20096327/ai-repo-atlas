@@ -1,6 +1,6 @@
 # rabestro/paperless-genie
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/rabestro/paperless-genie) · [官网](https://jc.id.lv/paperless-genie/) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/rabestro/paperless-genie) · [官网](https://jc.id.lv/paperless-genie/) · 个人维护
 
 **通过 Telegram 聊天管理 Paperless-ngx 文档库的 AI 机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rabestro/paperless-genie 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

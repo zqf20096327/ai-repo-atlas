@@ -1,6 +1,6 @@
 # zhikunqingtao/zhikuncode
 
-⭐ 549 · Java · MIT · 推送 2026-11-28 · [GitHub](https://github.com/zhikunqingtao/zhikuncode) · [官网](https://zhikunqingtao.github.io/zhikuncode/) · 个人维护 · 中文 README
+⭐ 552 · Java · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zhikunqingtao/zhikuncode) · [官网](https://zhikunqingtao.github.io/zhikuncode/) · 个人维护 · 中文 README
 
 **自托管浏览器 AI 编程工作台，多 Agent 协作完成长程任务**
 
@@ -46,13 +46,13 @@ ZhikunCode 是一个自托管的开源 AI 编程工作台，由 Java 后端、Re
 
 ```mermaid
 xychart-beta
-    title "zhikunqingtao/zhikuncode 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-01"]
-    y-axis "stars" 526 --> 551
-    line [532, 531, 534, 528, 542, 543, 542, 543, 547, 548, 549, 549]
+    title "zhikunqingtao/zhikuncode 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-12-02"]
+    y-axis "stars" 526 --> 554
+    line [531, 534, 528, 542, 543, 542, 543, 547, 548, 549, 552]
 ```
 
-2026-10-29 532 → 2026-12-01 549（+17）
+2026-10-30 531 → 2026-12-02 552（+21）
 
 
 ---

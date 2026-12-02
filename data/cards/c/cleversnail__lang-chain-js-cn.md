@@ -1,6 +1,6 @@
 # cleversnail/lang-chain-js-cn
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · TypeScript · 推送 2026-10-07 · [GitHub](https://github.com/cleversnail/lang-chain-js-cn) · [官网](https://cleversnail.github.io/lang-chain-js-cn/) · 个人维护 · 中文 README
 
 **面向 JS/TS 开发者的 LangChain.js 中文入门电子书教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cleversnail/lang-chain-js-cn 星数(近 3 点)"
-    x-axis ["2026-10-20", "2026-11-10", "2026-11-22"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-10-21", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-10-20 8 → 2026-11-22 9（+1）
+2026-10-21 8 → 2026-12-02 10（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ericgandrade/agentic-sdlc
 
-⭐ 110 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ericgandrade/agentic-sdlc) · [官网](https://www.npmjs.com/package/agentic-sdlc-method) · 个人维护
+⭐ 113 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ericgandrade/agentic-sdlc) · [官网](https://www.npmjs.com/package/agentic-sdlc-method) · 个人维护
 
 **为使用 AI 编码智能体的团队提供覆盖 7 阶段的 AI 原生软件交付方法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ericgandrade/agentic-sdlc 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 94 --> 111
-    line [95, 108, 110, 110]
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 94 --> 114
+    line [95, 108, 110, 113]
 ```
 
-2026-11-26 95 → 2026-12-01 110（+15）
+2026-11-26 95 → 2026-12-02 113（+18）
 
 
 ---

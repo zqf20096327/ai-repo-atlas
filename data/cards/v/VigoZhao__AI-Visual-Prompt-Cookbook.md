@@ -1,10 +1,10 @@
 # VigoZhao/AI-Visual-Prompt-Cookbook
 
-⭐ 925 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook) · [官网](https://prompts.vigocreativeai.com/site/) · 个人维护
+⭐ 929 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook) · [官网](https://prompts.vigocreativeai.com/site/) · 个人维护
 
-**AI 图像生成的 JSON 风格提示词库：复制即得一致视觉风格**
+**AI 图像生成的结构化风格 JSON 提示词库**
 
-面向 AI 图像生成的提示词风格库，将每种视觉风格提炼为结构化 style.json，含 prompt_template、environment_variables、negative_prompt 与 style_fidelity_anchors 字段；用户复制 JSON 粘贴到 ChatGPT、Claude、Nano Banana Pro 等 LLM 图像工作流，替换变量后生成最终提示词。共收录 191 种风格，按照片涂鸦、拼贴海报、字体海报、旅行城市等 6 类组织，每周更新；提供 Python 脚本校验 JSON 格式，README 有多语言版本。
+将视觉风格提炼为自包含的 style.json 提示词模板：含变量占位符、示例取值、风格保真锚点与负面提示词，用户替换变量后粘贴到 ChatGPT、Claude、Nano Banana Pro 等 LLM 图像工作流生成图片。收录 344 个风格，按照片涂鸦、拼贴、字体海报、旅行、编辑极简、产品广告六类组织，每个风格附 16:9 与 9:16 双预览图，按周更新风格，支持 Python 脚本校验 JSON 格式，README 提供多语言版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 191 种视觉风格，每种为一个自包含 style.json 加两张预览图
-- style.json 含变量声明、负面提示词与风格保真锚点字段
-- 提供 python3 脚本校验库内 JSON 格式
-- README 提供英/简中/繁中/日/韩/印尼语版本
+- 344 个 style.json 风格模板，含变量占位符与示例取值
+- 结构化字段：风格保真锚点、避免复制内容、负面提示词
+- 每个风格附横竖两版预览图与 Copy Prompt 库
+- Python 脚本校验 JSON，README 提供六种语言版本
 
 ## 适用场景
 
-- 为社交图片或产品海报快速套用固定视觉风格
-- 在多次生成间保持风格一致并便于迭代
-- 按类别浏览寻找特定海报或编辑排版风格
+- 为社交快照、海报、产品广告快速套用统一视觉风格
+- 在不同图像模型间复用同一套风格提示词
+- 按类别浏览查找字体海报、旅行拼贴等特定风格灵感
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L17:  Copy a JSON, get a style. Drop one <code>style.json</code> into ChatGPT, Claude, Nano Banana Pro, or any LLM image
 > L19:  A curated library of plug-and-play visual prompt styles for AI image generation, distilled from visual design refe
-> L40: Most AI image prompts are one-off text blobs: hard to reuse, hard to compare, and hard to iterate on. This repo tak
+> L102: Six visual systems to start with. Every style ships as one JSON plus two preview images. Browse the complete set o
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "VigoZhao/AI-Visual-Prompt-Cookbook 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 792 --> 937
-    line [817, 820, 823, 824, 804, 838, 840, 841, 843, 844, 846, 849, 853, 858, 860, 862, 869, 879, 888, 896, 902, 908, 916, 919, 925, 925]
+    title "VigoZhao/AI-Visual-Prompt-Cookbook 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 792 --> 941
+    line [820, 823, 824, 804, 838, 840, 841, 843, 844, 846, 849, 853, 858, 860, 862, 869, 879, 888, 896, 902, 908, 916, 919, 925, 929]
 ```
 
-2026-10-29 817 → 2026-12-01 925（+108）
+2026-10-30 820 → 2026-12-02 929（+109）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `e32d5dce8134` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `d41fd1ce58f4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aws-samples/sample-agentic-coding-harness-benchmarks
 
-⭐ 23 · Python · MIT-0 · 推送 2026-11-23 · [GitHub](https://github.com/aws-samples/sample-agentic-coding-harness-benchmarks) · [官网](https://aws.amazon.com/blogs/aws-cloud-financial-management/tokenomics-for-coding-agents-benchmark-cost-and-quality-on-your-own-code/) · 组织维护
+⭐ 23 · Python · MIT-0 · 推送 2026-11-30 · [GitHub](https://github.com/aws-samples/sample-agentic-coding-harness-benchmarks) · [官网](https://aws.amazon.com/blogs/aws-cloud-financial-management/tokenomics-for-coding-agents-benchmark-cost-and-quality-on-your-own-code/) · 组织维护
 
 **编码 agent 跨模型基准工具与 swe-router 模型选型技能**
 
@@ -44,13 +44,13 @@ AWS samples 出品的样例仓库，包含两部分：基准测试 harness 驱�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-agentic-coding-harness-benchmarks 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-01"]
+    title "aws-samples/sample-agentic-coding-harness-benchmarks 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-12-02"]
     y-axis "stars" 17 --> 24
-    line [18, 20, 18, 21, 22, 23, 23]
+    line [20, 18, 21, 22, 23, 23]
 ```
 
-2026-10-29 18 → 2026-12-01 23（+5）
+2026-10-30 20 → 2026-12-02 23（+3）
 
 
 ---

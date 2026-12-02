@@ -1,6 +1,6 @@
 # OrderLab/TrainCheck
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/OrderLab/TrainCheck) · [官网](http://orderlab.io/TrainCheck/) · 组织维护
+⭐ 75 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/OrderLab/TrainCheck) · [官网](http://orderlab.io/TrainCheck/) · 组织维护
 
 **AI 训练的观测框架：学习健康运行的不变量以捕获静默训练错误**
 
@@ -46,12 +46,12 @@ TrainCheck 通过追踪 PyTorch API 调用与模型状态变化，先从一次�
 ```mermaid
 xychart-beta
     title "OrderLab/TrainCheck 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-10-29 75 → 2026-12-01 75（+0）
+2026-10-30 75 → 2026-12-02 75（+0）
 
 
 ---

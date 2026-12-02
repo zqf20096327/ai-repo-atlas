@@ -1,6 +1,6 @@
 # Jinsong-Zhou/xhs-autopilot
 
-⭐ 21 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/Jinsong-Zhou/xhs-autopilot) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/Jinsong-Zhou/xhs-autopilot) · 个人维护 · 中文 README
 
 **面向小红书创作者的 AI Agent 内容创作全流程自动化技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jinsong-Zhou/xhs-autopilot 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 18 --> 22
-    line [20, 19, 21, 21]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 18 --> 23
+    line [20, 19, 21, 22]
 ```
 
-2026-10-29 20 → 2026-12-01 21（+1）
+2026-10-30 20 → 2026-12-02 22（+2）
 
 
 ---

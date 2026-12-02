@@ -45,12 +45,12 @@ QuickNode 维护的 AI agent 技能仓库：以 SKILL.md 结构化指令集形�
 ```mermaid
 xychart-beta
     title "quiknode-labs/blockchain-skills 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-10-29 19 → 2026-12-01 20（+1）
+2026-10-30 19 → 2026-12-02 20（+1）
 
 
 ---

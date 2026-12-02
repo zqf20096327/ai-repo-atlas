@@ -1,6 +1,6 @@
 # Lyl101010/antigravity-codex-monitor
 
-⭐ 21 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Lyl101010/antigravity-codex-monitor) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Lyl101010/antigravity-codex-monitor) · 个人维护 · 中文 README
 
 **为 Antigravity 提供实时监控 Codex 任务并派单的 MCP App**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lyl101010/antigravity-codex-monitor 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 8 --> 22
-    line [9, 19, 21, 21]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 8 --> 29
+    line [9, 19, 21, 28]
 ```
 
-2026-11-28 9 → 2026-12-01 21（+12）
+2026-11-28 9 → 2026-12-02 28（+19）
 
 
 ---

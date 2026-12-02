@@ -1,6 +1,6 @@
 # automl/neps
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/automl/neps) · [官网](https://automl.github.io/neps/) · 组织维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/automl/neps) · [官网](https://automl.github.io/neps/) · 组织维护
 
 **面向深度学习专家的神经管线与超参数搜索工具**
 
@@ -47,12 +47,12 @@ NePS 是一个深度学习管线设计选择调优工具，支持超参数优化
 ```mermaid
 xychart-beta
     title "automl/neps 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-10-29 89 → 2026-12-01 89（+0）
+2026-10-30 89 → 2026-12-02 89（+0）
 
 
 ---

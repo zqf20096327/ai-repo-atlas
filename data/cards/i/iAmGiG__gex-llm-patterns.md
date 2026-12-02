@@ -1,6 +1,6 @@
 # iAmGiG/gex-llm-patterns
 
-⭐ 37 · Python · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/iAmGiG/gex-llm-patterns) · 个人维护
+⭐ 37 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/iAmGiG/gex-llm-patterns) · 个人维护
 
 **博士研究：用时间混淆测试验证 LLM 对期权 GEX 结构的推理能力**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iAmGiG/gex-llm-patterns 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
     y-axis "stars" 32 --> 38
     line [33, 35, 36, 37, 37]
 ```
 
-2026-10-29 33 → 2026-12-01 37（+4）
+2026-10-30 33 → 2026-12-02 37（+4）
 
 
 ---

@@ -46,12 +46,12 @@ Java 平台层（Spring Boot 3 模块化单体）+ Python AI Worker（LangGraph�
 ```mermaid
 xychart-beta
     title "zzzlip/langgraph-AI-interview-agent 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-10-29 58 → 2026-12-01 58（+0）
+2026-10-30 58 → 2026-12-02 58（+0）
 
 
 ---

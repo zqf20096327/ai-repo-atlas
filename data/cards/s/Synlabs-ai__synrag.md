@@ -1,6 +1,6 @@
 # Synlabs-ai/synrag
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Synlabs-ai/synrag) · [官网](https://ai.synlabs.pro) · 组织维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Synlabs-ai/synrag) · [官网](https://ai.synlabs.pro) · 组织维护
 
 **给 AI Agent 提供本地检索与引用上下文的 CPU 检索引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Synlabs-ai/synrag 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 6 --> 10
     line [7, 8, 9, 9]
 ```
 
-2026-11-28 7 → 2026-12-01 9（+2）
+2026-11-28 7 → 2026-12-02 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # shadowlzt/ironclaw-ai-vision
 
-⭐ 116 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/shadowlzt/ironclaw-ai-vision) · 个人维护
+⭐ 116 · HTML · 推送 2026-12-01 · [GitHub](https://github.com/shadowlzt/ironclaw-ai-vision) · 个人维护
 
 **离线优先的认知训练 PWA：导入内容并用 AI 生成对抗式思维训练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shadowlzt/ironclaw-ai-vision 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 115 --> 118
     line [116, 117, 116, 116]
 ```
 
-2026-10-29 116 → 2026-12-01 116（+0）
+2026-10-30 116 → 2026-12-02 116（+0）
 
 
 ---

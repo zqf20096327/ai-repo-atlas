@@ -1,6 +1,6 @@
 # crewAIInc/crewAI-quickstarts
 
-⭐ 69 · Jupyter Notebook · MIT · 推送 2026-05-20 · [GitHub](https://github.com/crewAIInc/crewAI-quickstarts) · [官网](https://docs.crewai.com) · 组织维护
+⭐ 70 · Jupyter Notebook · MIT · 推送 2026-05-20 · [GitHub](https://github.com/crewAIInc/crewAI-quickstarts) · [官网](https://docs.crewai.com) · 组织维护
 
 **CrewAI 框架的快速上手与功能示例集合**
 
@@ -44,12 +44,12 @@ CrewAI 官方维护的 quickstart 与功能演示合集：每个示例独立可�
 ```mermaid
 xychart-beta
     title "crewAIInc/crewAI-quickstarts 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 67 --> 70
-    line [69, 68, 69, 69]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 67 --> 71
+    line [69, 68, 69, 70]
 ```
 
-2026-10-29 69 → 2026-12-01 69（+0）
+2026-10-30 69 → 2026-12-02 70（+1）
 
 
 ---

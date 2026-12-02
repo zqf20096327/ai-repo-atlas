@@ -1,6 +1,6 @@
 # uday629/posting-assistant
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/uday629/posting-assistant) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/uday629/posting-assistant) · 个人维护
 
 **桌面 AI 发帖助手：按个人风格写文案并经 Buffer 多渠道排期视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "uday629/posting-assistant 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 4（+1）
 
 
 ---

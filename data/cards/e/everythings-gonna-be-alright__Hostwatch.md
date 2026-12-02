@@ -1,6 +1,6 @@
 # everythings-gonna-be-alright/Hostwatch
 
-⭐ 13 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/everythings-gonna-be-alright/Hostwatch) · [官网](https://hostwatch.tech) · 个人维护
+⭐ 24 · Swift · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/everythings-gonna-be-alright/Hostwatch) · [官网](https://hostwatch.tech) · 个人维护
 
 **macOS 行为式入侵检测：学习正常行为并拦截可疑连接与命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "everythings-gonna-be-alright/Hostwatch 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 14
-    line [3, 13, 13]
+    x-axis ["2026-11-16", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1 --> 26
+    line [3, 13, 24]
 ```
 
-2026-11-16 3 → 2026-12-01 13（+10）
+2026-11-16 3 → 2026-12-02 24（+21）
 
 
 ---

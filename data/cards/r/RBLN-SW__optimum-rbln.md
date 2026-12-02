@@ -1,6 +1,6 @@
 # RBLN-SW/optimum-rbln
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/RBLN-SW/optimum-rbln) · [官网](https://docs.rbln.ai/software/optimum/optimum_rbln.html) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/RBLN-SW/optimum-rbln) · [官网](https://docs.rbln.ai/software/optimum/optimum_rbln.html) · 组织维护
 
 **把 HuggingFace 模型编译并运行在 RBLN NPU 上的接口库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RBLN-SW/optimum-rbln 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 19（+0）
 
 
 ---

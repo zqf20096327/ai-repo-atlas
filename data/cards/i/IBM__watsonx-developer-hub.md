@@ -1,6 +1,6 @@
 # IBM/watsonx-developer-hub
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/IBM/watsonx-developer-hub) · [官网](https://www.ibm.com/watsonx/developer/) · 组织维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/IBM/watsonx-developer-hub) · [官网](https://www.ibm.com/watsonx/developer/) · 组织维护
 
 **面向开发者的 watsonx 平台 Gen AI 示例与指南集合**
 
@@ -44,12 +44,12 @@ IBM 维护的 watsonx Developer Hub，收录使用 watsonx API 构建与部署�
 ```mermaid
 xychart-beta
     title "IBM/watsonx-developer-hub 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-10-29 51 → 2026-12-01 51（+0）
+2026-10-30 51 → 2026-12-02 51（+0）
 
 
 ---

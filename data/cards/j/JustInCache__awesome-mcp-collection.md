@@ -1,6 +1,6 @@
 # JustInCache/awesome-mcp-collection
 
-⭐ 19 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 个人维护
 
 **MCP 服务器策展清单：按类别/技术栈组织并附配置**
 
@@ -45,12 +45,12 @@ Model Context Protocol 服务器的策展清单：收录官方参考实现与社
 ```mermaid
 xychart-beta
     title "JustInCache/awesome-mcp-collection 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
     y-axis "stars" 16 --> 20
     line [18, 17, 18, 19, 19]
 ```
 
-2026-10-29 18 → 2026-12-01 19（+1）
+2026-10-30 18 → 2026-12-02 19（+1）
 
 
 ---

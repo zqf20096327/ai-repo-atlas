@@ -1,6 +1,6 @@
 # zai-org/zai-coding-plugins
 
-⭐ 130 · JavaScript · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/zai-org/zai-coding-plugins) · 组织维护 · 中文 README
+⭐ 131 · JavaScript · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/zai-org/zai-coding-plugins) · 组织维护 · 中文 README
 
 **Z.ai 的 Claude Code 插件市场：GLM Coding Plan 用量查询与反馈**
 
@@ -43,12 +43,12 @@ Z.ai（zai-org）维护的 Claude Code 插件集合，当前包含两个插件�
 ```mermaid
 xychart-beta
     title "zai-org/zai-coding-plugins 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 127 --> 131
-    line [130, 129, 128, 129, 130, 130]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 127 --> 132
+    line [130, 129, 128, 129, 130, 131]
 ```
 
-2026-10-29 130 → 2026-12-01 130（+0）
+2026-10-30 130 → 2026-12-02 131（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # asimfish/awesome_loop_transformer
 
-⭐ 19 · HTML · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
+⭐ 21 · HTML · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/asimfish/awesome_loop_transformer) · [官网](https://asimfish.github.io/awesome_loop_transformer/) · 个人维护 · 中文 README
 
 **循环/递归深度 Transformer 论文策展清单与深度解读报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asimfish/awesome_loop_transformer 星数(近 11 点)"
-    x-axis ["2026-10-19", "2026-10-22", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 5 --> 20
-    line [6, 7, 10, 11, 12, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-10-20", "2026-10-22", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 5 --> 22
+    line [6, 7, 10, 11, 12, 15, 16, 17, 18, 19, 21]
 ```
 
-2026-10-19 6 → 2026-12-01 19（+13）
+2026-10-20 6 → 2026-12-02 21（+15）
 
 
 ---

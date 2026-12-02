@@ -1,6 +1,6 @@
 # benavlabs/fastroai
 
-⭐ 17 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/benavlabs/fastroai) · [官网](https://docs.fastro.ai/lib) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/benavlabs/fastroai) · [官网](https://docs.fastro.ai/lib) · 组织维护
 
 **基于 PydanticAI 的轻量 AI 编排库：成本追踪/管道/容错工具**
 
@@ -46,12 +46,12 @@ Python 库，对 PydanticAI 做生产化封装：以微分为单位自动计算�
 ```mermaid
 xychart-beta
     title "benavlabs/fastroai 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-21", "2026-12-02"]
     y-axis "stars" 16 --> 19
     line [18, 17, 17]
 ```
 
-2026-10-29 18 → 2026-12-01 17（-1）
+2026-10-30 18 → 2026-12-02 17（-1）
 
 
 ---

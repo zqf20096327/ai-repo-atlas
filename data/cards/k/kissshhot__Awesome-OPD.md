@@ -1,6 +1,6 @@
 # kissshhot/Awesome-OPD
 
-⭐ 26 · Python · 推送 2026-10-10 · [GitHub](https://github.com/kissshhot/Awesome-OPD) · 个人维护 · 中文 README
+⭐ 27 · Python · 推送 2026-10-10 · [GitHub](https://github.com/kissshhot/Awesome-OPD) · 个人维护 · 中文 README
 
 **LLM 在策略蒸馏（OPD）论文策展清单：114 篇、双语摘要**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kissshhot/Awesome-OPD 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-10-29 26 → 2026-12-01 26（+0）
+2026-10-30 26 → 2026-12-02 27（+1）
 
 
 ---

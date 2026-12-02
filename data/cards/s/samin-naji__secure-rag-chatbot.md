@@ -1,6 +1,6 @@
 # samin-naji/secure-rag-chatbot
 
-⭐ 3 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/samin-naji/secure-rag-chatbot) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/samin-naji/secure-rag-chatbot) · 个人维护
 
 **带权限控制与审计日志的安全 RAG 问答 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "samin-naji/secure-rag-chatbot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 4（+1）
 
 
 ---

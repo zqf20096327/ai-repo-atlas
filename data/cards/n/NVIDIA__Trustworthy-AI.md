@@ -1,6 +1,6 @@
 # NVIDIA/Trustworthy-AI
 
-⭐ 73 · Python · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/NVIDIA/Trustworthy-AI) · 组织维护
+⭐ 73 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/Trustworthy-AI) · 组织维护
 
 **NVIDIA 可信 AI 文档模板与社区工具集合**
 
@@ -44,12 +44,12 @@ NVIDIA 维护的可信 AI（Trustworthy AI）文档仓库：提供 Model Card++�
 ```mermaid
 xychart-beta
     title "NVIDIA/Trustworthy-AI 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-06", "2026-11-14", "2026-11-20", "2026-11-23", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-14", "2026-11-20", "2026-11-23", "2026-12-02"]
     y-axis "stars" 68 --> 74
     line [69, 70, 69, 70, 72, 73, 73]
 ```
 
-2026-10-28 69 → 2026-12-01 73（+4）
+2026-10-29 69 → 2026-12-02 73（+4）
 
 
 ---

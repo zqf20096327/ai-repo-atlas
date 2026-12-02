@@ -1,6 +1,6 @@
 # john-rocky/CoreML-LLM
 
-⭐ 210 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/john-rocky/CoreML-LLM) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 209 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/john-rocky/CoreML-LLM) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **在 Apple 神经引擎上本地运行 LLM 的 Swift 包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "john-rocky/CoreML-LLM 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-01"]
+    title "john-rocky/CoreML-LLM 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-23", "2026-12-02"]
     y-axis "stars" 200 --> 212
-    line [202, 203, 201, 205, 206, 207, 209, 211, 210, 210]
+    line [203, 201, 205, 206, 207, 209, 211, 210, 209]
 ```
 
-2026-10-29 202 → 2026-12-01 210（+8）
+2026-10-30 203 → 2026-12-02 209（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Onenightcarnival/agent-engineering-philosophy
 
-⭐ 131 · Shell · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/Onenightcarnival/agent-engineering-philosophy) · [官网](https://onenightcarnival.github.io/agent-engineering-philosophy/) · 个人维护 · 中文 README
+⭐ 132 · Shell · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/Onenightcarnival/agent-engineering-philosophy) · [官网](https://onenightcarnival.github.io/agent-engineering-philosophy/) · 个人维护 · 中文 README
 
 **把 agent 视作打工人的 AI 工程哲学书籍（写作中）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Onenightcarnival/agent-engineering-philosophy 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 120 --> 132
-    line [124, 125, 121, 127, 128, 129, 130, 131, 131]
+    title "Onenightcarnival/agent-engineering-philosophy 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 120 --> 133
+    line [125, 121, 127, 128, 129, 130, 131, 132]
 ```
 
-2026-10-29 124 → 2026-12-01 131（+7）
+2026-10-30 125 → 2026-12-02 132（+7）
 
 
 ---

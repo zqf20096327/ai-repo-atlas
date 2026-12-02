@@ -1,6 +1,6 @@
 # mims-harvard/Qworld
 
-⭐ 36 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/mims-harvard/Qworld) · [官网](https://qworld.openscientist.ai) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/mims-harvard/Qworld) · [官网](https://qworld.openscientist.ai) · 组织维护
 
 **为单个问题生成多维评估准则的 LLM 评测方法与库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mims-harvard/Qworld 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 34 --> 37
+    line [36, 35]
 ```
 
-2026-10-29 36 → 2026-12-01 36（+0）
+2026-10-30 36 → 2026-12-02 35（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # leochiu-a/git-pr-ai
 
-⭐ 80 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/leochiu-a/git-pr-ai) · [官网](https://leochiu-a.github.io/git-pr-ai) · 个人维护
+⭐ 80 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/leochiu-a/git-pr-ai) · [官网](https://leochiu-a.github.io/git-pr-ai) · 个人维护
 
 **用 AI 辅助开发者完成 git 分支、提交与 PR 全流程的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leochiu-a/git-pr-ai 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-10-29 80 → 2026-12-01 80（+0）
+2026-10-30 80 → 2026-12-02 80（+0）
 
 
 ---

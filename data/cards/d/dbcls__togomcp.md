@@ -1,6 +1,6 @@
 # dbcls/togomcp
 
-⭐ 22 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/dbcls/togomcp) · [官网](http://togomcp.rdfportal.org/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dbcls/togomcp) · [官网](http://togomcp.rdfportal.org/) · 组织维护
 
 **让 AI 助手用自然语言查询生命科学知识图谱的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dbcls/togomcp 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-01"]
+    title "dbcls/togomcp 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 19, 21, 22, 22]
+    line [20, 19, 21, 22, 22]
 ```
 
-2026-10-29 19 → 2026-12-01 22（+3）
+2026-10-30 20 → 2026-12-02 22（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Joy-word/AutoXiaoer
 
-⭐ 36 · Kotlin · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Joy-word/AutoXiaoer) · 个人维护 · 中文 README
+⭐ 37 · Kotlin · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Joy-word/AutoXiaoer) · 个人维护 · 中文 README
 
 **安卓手机上的端侧视觉 Agent 应用：像人一样操作手机完成自然语言任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Joy-word/AutoXiaoer 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 27 --> 37
-    line [28, 32, 34, 35, 36, 36]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-11-20", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 27 --> 38
+    line [28, 32, 34, 35, 36, 37]
 ```
 
-2026-10-29 28 → 2026-12-01 36（+8）
+2026-10-30 28 → 2026-12-02 37（+9）
 
 
 ---

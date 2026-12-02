@@ -1,6 +1,6 @@
 # itsmuaaz/termux-whisper
 
-⭐ 16 · Shell · 推送 2026-02-16 · [GitHub](https://github.com/itsmuaaz/termux-whisper) · 个人维护
+⭐ 17 · Shell · 推送 2026-02-16 · [GitHub](https://github.com/itsmuaaz/termux-whisper) · 个人维护
 
 **Android 离线语音转文字工具：Termux 上封装 whisper.cpp**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itsmuaaz/termux-whisper 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-10-29 15 → 2026-12-01 16（+1）
+2026-10-30 15 → 2026-12-02 17（+2）
 
 
 ---

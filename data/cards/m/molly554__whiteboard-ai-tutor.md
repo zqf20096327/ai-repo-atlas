@@ -1,10 +1,10 @@
 # molly554/whiteboard-ai-tutor
 
-⭐ 581 · HTML · MIT · 推送 2026-11-27 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
+⭐ 587 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
 
-**开源白板 AI 教师：模型边讲边画，附六模型教学基准**
+**白板 AI 家教与 LLM 教学能力基准（6 模型 288 次生成）**
 
-参考实现加基准两部分：模型以冻结提示词流式输出 JSON 绘制指令，浏览器播放器逐步回放为手写白板课程，学生可打断并回传板书状态；支持六种绘图操作与课程 PDF 导出。基准部分对 Claude、Gemini、DeepSeek 六模型在 8 个场景、两种思考设置、三次重复下共 288 次生成，64 块板书经盲审评分并给出排行榜。本地浏览结果无需 API key，生成新课程需自带 key。
+开源项目包含两部分：一个白板教学回放/生成系统的参考实现，以及一个模型教学能力基准。模型以固定 prompt 流式输出 JSON 绘图指令，浏览器播放器将其渲染为逐笔手写并配旁白，学生可打断并把当前板书回传给模型继续。基准覆盖 6 个模型、8 个场景、288 次生成、64 块盲评板书，含盲评、linter 与人工审计。回放无需 API key；生成新课需自备 OpenRouter/DeepSeek key 运行 runner。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型输出 JSON 指令、播放器渲染为可回放的白板课程，学生可打断
-- 288 次生成、64 块盲审板书的模型对比基准与排行榜
-- 课程导出为 A4 横版 PDF，含打断时的板书与提问
-- 实验性 widget 操作：学生可拖动曲线并由代码判定答案
+- 模型流式输出 6 种 JSON 绘图操作，播放器渲染为手写动画
+- 学生可打断：板书状态（id/类型/包围盒/文本）回传模型续写
+- 64 块盲评板书与排行榜（盲评通过率、首笔延迟、单课成本）
+- 板书可导出为 A4 横版 PDF，无需服务端
 
 ## 适用场景
 
-- 观看/回放 AI 在白板上讲解数学、科学、经济学课程
-- 对比同一问题下不同 LLM 的板书教学质量
-- 复现基准或用自己的 API key 跑新的白板课程
+- 回放并对比不同模型讲解同一问题的板书
+- 自备 API key 生成新的白板课程
+- 复现或扩展该 JSON 绘图协议与教学基准
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: **An open-source AI tutor that teaches on a whiteboard — and a benchmark of which LLM does it best.**
-> L27: in — looks like a model capability. It isn't. It is a small protocol: the model streams drawing instructions as JSO
-> L34: - **A benchmark** of how well they teach: same prompt, same eight scenarios (science, maths, economics), six models
+> L4: **An open-source AI tutor that teaches on a whiteboard — and a benchmark of which LLM does it best.**
+> L33: - **A reference implementation** of that loop: the protocol, a whiteboard player, and a runner for Claude, Gemini a
+> L38: It is not a hosted tutoring app. The player replays recorded lessons; to generate new ones, run the benchmark runne
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "molly554/whiteboard-ai-tutor 星数(近 19 点)"
-    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 0 --> 637
-    line [14, 53, 95, 137, 183, 208, 220, 256, 359, 453, 522, 548, 556, 567, 571, 576, 580, 581, 581]
+    x-axis ["2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 0 --> 644
+    line [14, 53, 95, 137, 183, 208, 220, 256, 359, 453, 522, 548, 556, 567, 571, 576, 580, 581, 587]
 ```
 
-2026-11-11 14 → 2026-12-01 581（+567）
+2026-11-11 14 → 2026-12-02 587（+573）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9fcd74e9abf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `61e737abd7f3` · [字段定义](../../DATASET.md)*

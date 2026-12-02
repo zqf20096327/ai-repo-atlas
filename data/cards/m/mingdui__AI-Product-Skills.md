@@ -1,6 +1,6 @@
 # mingdui/AI-Product-Skills
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/mingdui/AI-Product-Skills) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/mingdui/AI-Product-Skills) · 个人维护 · 中文 README
 
 **面向产品经理的 11 个 agent skill：需求→PRD→可交互原型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mingdui/AI-Product-Skills 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-29 11 → 2026-12-01 13（+2）
+2026-10-30 11 → 2026-12-02 14（+3）
 
 
 ---

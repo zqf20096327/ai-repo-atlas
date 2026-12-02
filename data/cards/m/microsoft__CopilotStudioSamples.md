@@ -1,6 +1,6 @@
 # microsoft/CopilotStudioSamples
 
-⭐ 809 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/CopilotStudioSamples) · 组织维护
+⭐ 808 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/microsoft/CopilotStudioSamples) · 组织维护
 
 **微软 Copilot Studio 官方示例与制品合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/CopilotStudioSamples 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-25", "2026-12-02"]
     y-axis "stars" 806 --> 812
-    line [808, 807, 808, 810, 811, 809, 809]
+    line [808, 807, 808, 810, 811, 809, 808]
 ```
 
-2026-10-28 808 → 2026-12-01 809（+1）
+2026-10-29 808 → 2026-12-02 808（+0）
 
 
 ---

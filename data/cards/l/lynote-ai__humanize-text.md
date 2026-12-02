@@ -1,10 +1,10 @@
 # lynote-ai/humanize-text
 
-⭐ 3,455 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/lynote-ai/humanize-text) · [官网](https://lynote.ai/ai-humanizer) · 组织维护 · 中文 README
+⭐ 3,461 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lynote-ai/humanize-text) · [官网](https://lynote.ai/ai-humanizer) · 组织维护 · 中文 README
 
-**给开发者的 AI 文本改写管线：把 AI 生成文本改写为自然文风**
+**开发者用的开源 AI 文本人性化改写管道，含完整步骤追踪**
 
-开源的 AI 文本 humanizer 管线：标准档由两次高温 LLM 改写加两次机器翻译跳转（中文→日文→芬兰语→英文，分别经 Google Translate 与 Niutrans）组成，每一步中间结果可通过 --json/--verbose 追踪。默认使用 DeepSeek，可配置 OpenRouter、Atlas Cloud、OrcaRouter、LiteLLM 或任何 OpenAI 兼容端点。提供 Python CLI、n8n 工作流与 Docker 三种运行方式；另开源自研改写模型的结构优先训练数据管线（代码与策略，不含权重）。使用需自备 LLM 与 Niutrans 的 API key。
+将 AI 生成的文本重写为更自然的散文的开源管道：两次高温 LLM 改写叠加两次跨翻译引擎的远距离语言跳转（中→日→芬→英），每一步可追踪并以 JSON 输出。默认用 DeepSeek，支持任意 OpenAI 兼容端点，需自备 LLM 与 Niutrans API key。提供 Python CLI、n8n 无代码工作流、Docker 三种运行方式；另有托管版与商业 API（按输入字数计费）。README 明确声明不保证绕过检测器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 2 次 LLM 改写 + 2 次跨引擎翻译的四级改写链，每步可追踪
-- 支持 DeepSeek/OpenRouter/Atlas Cloud/OrcaRouter/LiteLLM 及任意 OpenAI 兼容端点
-- standard/advanced/focus 三档，focus 含检测引导的反馈回路
-- 附结构优先的训练数据管线（SFT→KTO），含策略与测试
+- 4 步管道：2 次 LLM 改写 + 2 次多引擎机器翻译，全程步骤可追踪
+- 支持 standard/advanced/focus 三档处理强度，focus 含检测引导反馈环
+- 开源结构优先训练数据管道（SFT→KTO），含策略、测试与演示记录
+- 三种运行方式：Python CLI、n8n 工作流、Docker 自托管 REST 端点
 
 ## 适用场景
 
-- 让 AI 辅助生成的英文草稿读起来更自然
-- 无代码用户通过 n8n 工作流接入文本改写
-- 自托管 REST 端点批量处理 AI 生成文本
-- 研究 AI 文本特征改写的数据构建方法
+- 把 AI 起草的文稿改写得更自然、保留关键信息
+- 自托管 REST 端点批量处理改写请求
+- 用 n8n 无代码流程接入现有自动化
+- 研究 AI 文本的结构级改写与训练数据构建方法
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L3: **Open-source AI humanizer: rewrite AI-generated drafts into natural, human-sounding prose — and see every step it t
-> L51: The open pipeline combines two LLM rewrites with two machine-translation hops across distant languages and differen
-> L46: - **Three ways to run it.** Python CLI, a no-code n8n workflow, or Docker.
+> L52: The open pipeline combines two LLM rewrites with two machine-translation hops across distant languages and differen
+> L46: - **Runs end-to-end with your own keys.** DeepSeek (default), OpenRouter, Atlas Cloud, OrcaRouter, LiteLLM, or any 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lynote-ai/humanize-text 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    title "lynote-ai/humanize-text 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 3438 --> 3530
-    line [3460, 3467, 3474, 3477, 3479, 3448, 3486, 3497, 3500, 3506, 3511, 3512, 3513, 3516, 3520, 3516, 3522, 3523, 3477, 3445, 3449, 3453, 3455, 3451, 3455, 3455]
+    line [3467, 3474, 3477, 3479, 3448, 3486, 3497, 3500, 3506, 3511, 3512, 3513, 3516, 3520, 3516, 3522, 3523, 3477, 3445, 3449, 3453, 3455, 3451, 3455, 3461]
 ```
 
-2026-10-29 3,460 → 2026-12-01 3,455（-5）
+2026-10-30 3,467 → 2026-12-02 3,461（-6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `d09220fe7062` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `5be6204bd078` · [字段定义](../../DATASET.md)*

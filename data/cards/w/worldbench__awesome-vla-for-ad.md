@@ -1,6 +1,6 @@
 # worldbench/awesome-vla-for-ad
 
-⭐ 533 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/worldbench/awesome-vla-for-ad) · [官网](https://worldbench.github.io/vla4ad) · 组织维护
+⭐ 534 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/worldbench/awesome-vla-for-ad) · [官网](https://worldbench.github.io/vla4ad) · 组织维护
 
 **自动驾驶 VLA/VA 模型综述论文配套的文献清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "worldbench/awesome-vla-for-ad 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 516 --> 534
-    line [521, 522, 517, 524, 527, 530, 529, 530, 531, 533, 533]
+    title "worldbench/awesome-vla-for-ad 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 516 --> 535
+    line [522, 517, 524, 527, 530, 529, 530, 531, 533, 534]
 ```
 
-2026-10-29 521 → 2026-12-01 533（+12）
+2026-10-30 522 → 2026-12-02 534（+12）
 
 
 ---

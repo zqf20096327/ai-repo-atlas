@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq
 
-⭐ 16 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq) · 组织维护
 
 **微软 Frontier Tour 实验：用 IQ 服务构建 agent 就绪知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-11", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-11", "2026-12-02"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-10-28 15 → 2026-12-01 16（+1）
+2026-10-29 15 → 2026-12-02 16（+1）
 
 
 ---

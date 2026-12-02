@@ -1,6 +1,6 @@
 # Mateusz-Dera/ROCm-AI-Installer
 
-⭐ 52 · Shell · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/Mateusz-Dera/ROCm-AI-Installer) · 个人维护
+⭐ 52 · Shell · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Mateusz-Dera/ROCm-AI-Installer) · 个人维护
 
 **AMD GPU (ROCm) 上安装各类 AI 应用的 Linux 一键安装脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mateusz-Dera/ROCm-AI-Installer 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-19", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-12-02"]
     y-axis "stars" 50 --> 53
     line [52, 51, 52, 52]
 ```
 
-2026-10-29 52 → 2026-12-01 52（+0）
+2026-10-30 52 → 2026-12-02 52（+0）
 
 
 ---

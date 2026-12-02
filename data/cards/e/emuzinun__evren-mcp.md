@@ -1,6 +1,6 @@
 # emuzinun/evren-mcp
 
-⭐ 11 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/emuzinun/evren-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/emuzinun/evren-mcp) · 个人维护
 
 **把 EVREN AI 平台接入 Claude Code 的非官方 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emuzinun/evren-mcp 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 3 --> 12
     line [10, 4, 11, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

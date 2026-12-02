@@ -1,6 +1,6 @@
 # arthurdjn/pytorch-pointcloud
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/arthurdjn/pytorch-pointcloud) · [官网](https://pytorch-pointcloud.org) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/arthurdjn/pytorch-pointcloud) · [官网](https://pytorch-pointcloud.org) · 个人维护
 
 **点云深度学习模型库：提供预训练权重与统一接口**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "arthurdjn/pytorch-pointcloud 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-12-02"]
     y-axis "stars" 29 --> 37
     line [31, 30, 33, 34, 36, 36]
 ```
 
-2026-10-29 31 → 2026-12-01 36（+5）
+2026-10-30 31 → 2026-12-02 36（+5）
 
 
 ---

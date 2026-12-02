@@ -1,6 +1,6 @@
 # xencon/aixcl
 
-⭐ 19 · Shell · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/xencon/aixcl) · [官网](https://www.xenithconsulting.com/) · 个人维护
+⭐ 20 · Shell · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/xencon/aixcl) · [官网](https://www.xenithconsulting.com/) · 个人维护
 
 **自托管本地 LLM 的 Agentic SDLC 平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xencon/aixcl 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 20（+1）
 
 
 ---

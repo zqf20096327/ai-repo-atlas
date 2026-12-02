@@ -1,6 +1,6 @@
 # microsoft/github-copilot-for-data-science
 
-⭐ 276 · Jupyter Notebook · MIT · 推送 2026-04-26 · [GitHub](https://github.com/microsoft/github-copilot-for-data-science) · 组织维护
+⭐ 277 · Jupyter Notebook · MIT · 推送 2026-04-26 · [GitHub](https://github.com/microsoft/github-copilot-for-data-science) · 组织维护
 
 **面向数据科学者的 GitHub Copilot 高级功能教学工作坊**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/github-copilot-for-data-science 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-01"]
-    y-axis "stars" 275 --> 277
-    line [276, 276]
+    x-axis ["2026-10-29", "2026-12-02"]
+    y-axis "stars" 275 --> 278
+    line [276, 277]
 ```
 
-2026-10-28 276 → 2026-12-01 276（+0）
+2026-10-29 276 → 2026-12-02 277（+1）
 
 
 ---

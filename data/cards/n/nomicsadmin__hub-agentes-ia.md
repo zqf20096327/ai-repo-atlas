@@ -1,6 +1,6 @@
 # nomicsadmin/hub-agentes-ia
 
-⭐ 13 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/nomicsadmin/hub-agentes-ia) · [官网](https://tech.gruponomics.com.br) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/nomicsadmin/hub-agentes-ia) · [官网](https://tech.gruponomics.com.br) · 组织维护
 
 **非程序员自建 AI agent 付费知识库模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nomicsadmin/hub-agentes-ia 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 13（+1）
+2026-10-30 12 → 2026-12-02 14（+2）
 
 
 ---

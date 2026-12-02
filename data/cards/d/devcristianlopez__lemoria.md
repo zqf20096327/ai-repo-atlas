@@ -1,6 +1,6 @@
 # devcristianlopez/lemoria
 
-⭐ 17 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/devcristianlopez/lemoria) · [官网](https://lemoria.org/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/devcristianlopez/lemoria) · [官网](https://lemoria.org/) · 个人维护
 
 **为 AI 辅助开发提供持久记忆与 SDD 编排的 CLI 系统**
 
@@ -47,12 +47,12 @@ Python CLI 工具，面向使用 OpenCode 的开发者：将开发流程组织�
 ```mermaid
 xychart-beta
     title "devcristianlopez/lemoria 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-12-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-27 17 → 2026-12-01 17（+0）
+2026-10-28 17 → 2026-12-02 17（+0）
 
 
 ---

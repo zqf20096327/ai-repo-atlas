@@ -1,6 +1,6 @@
 # rshodoskar-star/openclaw-desktop
 
-⭐ 120 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/rshodoskar-star/openclaw-desktop) · [官网](https://github.com/rshodoskar-star/openclaw-desktop/releases) · 个人维护 · 中文 README
+⭐ 121 · TypeScript · MIT · 推送 2026-06-30 · [GitHub](https://github.com/rshodoskar-star/openclaw-desktop) · [官网](https://github.com/rshodoskar-star/openclaw-desktop/releases) · 个人维护 · 中文 README
 
 **OpenClaw Gateway 的原生桌面客户端，浏览器外的完整管理界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rshodoskar-star/openclaw-desktop 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 119 --> 121
-    line [120, 120]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 119 --> 122
+    line [120, 121]
 ```
 
-2026-10-29 120 → 2026-12-01 120（+0）
+2026-10-30 120 → 2026-12-02 121（+1）
 
 
 ---

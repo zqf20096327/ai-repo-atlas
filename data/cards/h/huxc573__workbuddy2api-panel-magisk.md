@@ -1,6 +1,6 @@
 # huxc573/workbuddy2api-panel-magisk
 
-⭐ 3 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/huxc573/workbuddy2api-panel-magisk) · 个人维护 · 中文 README
+⭐ 4 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/huxc573/workbuddy2api-panel-magisk) · 个人维护 · 中文 README
 
 **把 WorkBuddy2API Panel 打包为 Android root 模块：开机自启+崩溃拉起**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huxc573/workbuddy2api-panel-magisk 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-12-01 3（+0）
+2026-11-28 3 → 2026-12-02 4（+1）
 
 
 ---

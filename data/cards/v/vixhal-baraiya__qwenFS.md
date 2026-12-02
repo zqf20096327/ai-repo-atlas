@@ -1,6 +1,6 @@
 # vixhal-baraiya/qwenFS
 
-⭐ 99 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/vixhal-baraiya/qwenFS) · 个人维护
+⭐ 103 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/vixhal-baraiya/qwenFS) · 个人维护
 
 **把文件系统直接编译进 Qwen3.5-2B 权重的实验性模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vixhal-baraiya/qwenFS 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 93 --> 100
-    line [94, 96, 97, 98, 99, 99]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 93 --> 104
+    line [94, 96, 97, 98, 99, 103]
 ```
 
-2026-11-08 94 → 2026-12-01 99（+5）
+2026-11-08 94 → 2026-12-02 103（+9）
 
 
 ---

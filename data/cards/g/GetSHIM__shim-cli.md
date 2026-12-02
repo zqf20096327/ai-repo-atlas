@@ -1,6 +1,6 @@
 # GetSHIM/shim-cli
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/GetSHIM/shim-cli) · [官网](https://getshim.tech/products/shim-cli) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/GetSHIM/shim-cli) · [官网](https://getshim.tech/products/shim-cli) · 组织维护
 
 **给编码代理的本地流量审计与隐私脱敏工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GetSHIM/shim-cli 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-18", "2026-12-02"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-10-29 39 → 2026-12-01 41（+2）
+2026-10-30 39 → 2026-12-02 41（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # redstone-md/Mapr
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-05-07 · [GitHub](https://github.com/redstone-md/Mapr) · [官网](https://redstone.md/projects/mapr) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-05-07 · [GitHub](https://github.com/redstone-md/Mapr) · [官网](https://redstone.md/projects/mapr) · 组织维护
 
 **AI 多智能体逆向分析前端站点的 CLI/TUI，产出 Markdown 报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "redstone-md/Mapr 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-10-29 23 → 2026-12-01 23（+0）
+2026-10-30 23 → 2026-12-02 22（-1）
 
 
 ---

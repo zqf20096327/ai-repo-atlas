@@ -1,6 +1,6 @@
 # JosephKJ/Awesome-Novel-Class-Discovery
 
-⭐ 539 · 推送 2026-09-04 · [GitHub](https://github.com/JosephKJ/Awesome-Novel-Class-Discovery) · 个人维护
+⭐ 540 · 推送 2026-09-04 · [GitHub](https://github.com/JosephKJ/Awesome-Novel-Class-Discovery) · 个人维护
 
 **Novel Class Discovery 研究论文清单：面向科研人员**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JosephKJ/Awesome-Novel-Class-Discovery 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 534 --> 540
-    line [538, 535, 538, 539, 539]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 534 --> 541
+    line [538, 535, 538, 539, 540]
 ```
 
-2026-10-29 538 → 2026-12-01 539（+1）
+2026-10-30 538 → 2026-12-02 540（+2）
 
 
 ---

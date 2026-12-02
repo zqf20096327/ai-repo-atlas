@@ -1,10 +1,10 @@
 # superlinked/sie
 
-⭐ 3,571 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
+⭐ 3,576 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
 
-**自托管推理引擎：用一套 OpenAI 兼容 API 运行 agent 所需的 100+ 开源模型**
+**为 agent 自托管 100+ 开放模型的统一推理服务器与集群**
 
-Superlinked 开源的推理服务器与生产集群：以单一 API 服务 agent 各环节的模型调用——检索/重排、文档转 markdown、结构化抽取、内容安全、agent 循环、翻译、视觉与语音转录，模型目录含 Stella、SPLADE、Qwen3、GLiNER 等 100+ 个，按需加载并 LRU 逐出。提供 OpenAI 兼容端点，配套 Python/TypeScript SDK、Docker 镜像、Kubernetes/Helm 部署与 KEDA 缩容到零。macOS Apple Silicon 与 Linux 可本地 pip 运行，文本生成需 GPU 镜像；遥测在 0.13.0 前默认开启。整体 Apache 2.0。
+SIE（Superlinked Inference Engine）是一个自托管推理引擎，把 agent 所需的各类模型——检索嵌入与重排、文档转 Markdown、结构化输出、分类与决策、内容安全、agent 循环、翻译、语音转写与图像理解——收敛到单一 API 与一个集群中，按需加载模型并以 LRU 淘汰。提供 OpenAI 兼容端点（/v1/embeddings、/v1/chat/completions 等）便于迁移，内置预配置模型目录，附 Kubernetes/Helm 部署配置、KEDA 自动伸缩与 Grafana 看板。提供 Python 与 TypeScript SDK，及 LangChain、LlamaIndex、Qdrant 等九项集成。遥测自 0.13.0 起默认关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Superlinked 开源的推理服务器与生产集群：以单一 API 服务 agent
 
 ## 能力要点
 
-- OpenAI 兼容 API（/v1/embeddings、/v1/chat/completions 等）
-- 预配置 100+ 模型目录，多模型并发、按需加载与 LRU 逐出
-- Kubernetes/Helm 部署、KEDA 自动伸缩与 Grafana 面板
-- 与 LangChain、LlamaIndex、Haystack、DSPy、CrewAI 及 Chroma/Qdrant/Weaviate/LanceDB 集成
+- OpenAI 兼容 API（/v1/embeddings、/v1/chat/completions、/v1/completions、/v1/responses）
+- 100+ 模型按需加载与 LRU 淘汰，覆盖检索、OCR、分类、生成、语音等任务
+- Kubernetes/Helm 部署配置，含 KEDA 自动伸缩（缩至零）与 Grafana 看板
+- Python 与 TypeScript SDK，及 LangChain/LlamaIndex/Qdrant 等九项集成
 
 ## 适用场景
 
-- 在自有云中统一托管 agent 全链路的模型推理
-- 以 OpenAI 兼容接口替换分散的多模型服务
-- 为向量库与 RAG 框架提供本地 embedding 与重排服务
+- 为 agent 应用在自有云中自托管搜索、OCR、安全审核等模型推理
+- 用 OpenAI 兼容端点把现有调用迁移到自托管开放模型
+- 以 Helm/KEDA 在生产集群部署可伸缩的多模型推理服务
+- 通过 MCP 从 Claude 等 MCP 客户端卸载文档与结构化输出任务以节省 token
 
 ## 场景标签
 
@@ -37,21 +38,22 @@ Superlinked 开源的推理服务器与生产集群：以单一 API 服务 agent
 
 ## 证据(README 行号)
 
+> L9:  Self-hosted inference for agents. Every open model your agents call, served from one cluster in your cloud.
 > L26: SIE is an open-source inference engine that runs the models behind every agent task through one API: search and ret
-> L31: - Ships Kubernetes and Helm deployment configs for the load-balancing gateway, KEDA autoscaling, and Grafana dashbo
+> L152: The same code works against a production cluster. SIE ships a load-balancing gateway and Kubernetes deployment sur
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "superlinked/sie 星数(近 24 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 3428 --> 3584
-    line [3456, 3458, 3457, 3459, 3441, 3478, 3482, 3506, 3511, 3514, 3517, 3519, 3522, 3528, 3529, 3533, 3534, 3538, 3545, 3563, 3567, 3568, 3571, 3571]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 3428 --> 3589
+    line [3456, 3458, 3457, 3459, 3441, 3478, 3482, 3506, 3511, 3514, 3517, 3519, 3522, 3528, 3529, 3533, 3534, 3538, 3545, 3563, 3567, 3568, 3571, 3576]
 ```
 
-2026-10-29 3,456 → 2026-12-01 3,571（+115）
+2026-10-30 3,456 → 2026-12-02 3,576（+120）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `c0b0e3f443f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `5857473317e9` · [字段定义](../../DATASET.md)*

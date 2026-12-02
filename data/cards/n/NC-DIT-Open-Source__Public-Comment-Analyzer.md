@@ -1,6 +1,6 @@
 # NC-DIT-Open-Source/Public-Comment-Analyzer
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/NC-DIT-Open-Source/Public-Comment-Analyzer)
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NC-DIT-Open-Source/Public-Comment-Analyzer)
 
 **政府公共意见批量分析工具：上传表格获取逐条分析与汇总**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NC-DIT-Open-Source/Public-Comment-Analyzer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 12（+0）
 
 
 ---

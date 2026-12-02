@@ -1,6 +1,6 @@
 # chhaseeb47/HASI-MD
 
-⭐ 31 · JavaScript · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/chhaseeb47/HASI-MD) · [官网](https://github.com/chhaseeb47/HASI-MD) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Baileys 的 WhatsApp 多设备机器人，含 AI 聊天功能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

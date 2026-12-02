@@ -1,6 +1,6 @@
 # lofty14/restaurant-digitalization-blueprint
 
-⭐ 71 · MIT · 推送 2026-10-09 · [GitHub](https://github.com/lofty14/restaurant-digitalization-blueprint) · 组织维护 · 中文 README
+⭐ 72 · MIT · 推送 2026-10-09 · [GitHub](https://github.com/lofty14/restaurant-digitalization-blueprint) · 组织维护 · 中文 README
 
 **餐饮连锁数字化+AI 全景蓝图：自然语言方案供 AI 直接施工**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lofty14/restaurant-digitalization-blueprint 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 68 --> 72
-    line [69, 70, 71, 71]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 68 --> 73
+    line [69, 70, 71, 72]
 ```
 
-2026-10-29 69 → 2026-12-01 71（+2）
+2026-10-30 69 → 2026-12-02 72（+3）
 
 
 ---

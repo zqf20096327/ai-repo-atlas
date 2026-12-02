@@ -1,6 +1,6 @@
 # gmberton/deep-visual-geo-localization-benchmark
 
-⭐ 260 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/gmberton/deep-visual-geo-localization-benchmark) · 个人维护
+⭐ 259 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/gmberton/deep-visual-geo-localization-benchmark) · 个人维护
 
 **视觉地理定位基准工具箱：训练/评测多组合的 VPR 流水线**
 
@@ -45,12 +45,12 @@ CVPR 2022 Oral 论文 Deep Visual Geo-localization Benchmark 的官方代码库�
 ```mermaid
 xychart-beta
     title "gmberton/deep-visual-geo-localization-benchmark 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-15", "2026-12-02"]
     y-axis "stars" 258 --> 261
-    line [259, 260, 260]
+    line [259, 260, 259]
 ```
 
-2026-10-29 259 → 2026-12-01 260（+1）
+2026-10-30 259 → 2026-12-02 259（+0）
 
 
 ---

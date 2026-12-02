@@ -1,6 +1,6 @@
 # a-mhamdi/jlai
 
-⭐ 11 · Julia · MIT · 推送 2026-11-23 · [GitHub](https://github.com/a-mhamdi/jlai) · [官网](https://a-mhamdi.github.io/jlai/) · 个人维护
+⭐ 11 · Julia · MIT · 推送 2026-11-30 · [GitHub](https://github.com/a-mhamdi/jlai) · [官网](https://a-mhamdi.github.io/jlai/) · 个人维护
 
 **用 Julia 学习 AI 算法的课程材料库（讲义+实验+代码）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "a-mhamdi/jlai 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Neutone/neutone_sdk
 
-⭐ 636 · Python · LGPL-2.1 · 推送 2025-12-05 · [GitHub](https://github.com/Neutone/neutone_sdk) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 PyTorch 神经音频模型封装为 VST 插件可加载格式的 SDK**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | LGPL-2.1 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

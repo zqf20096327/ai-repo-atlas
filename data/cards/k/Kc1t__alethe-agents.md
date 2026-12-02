@@ -1,10 +1,10 @@
 # Kc1t/alethe-agents
 
-⭐ 1,245 · TypeScript · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护
+⭐ 1,249 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Kc1t/alethe-agents) · [官网](https://alethe-agents.kc1t.com/) · 个人维护 · 中文 README
 
-**本地优先桌面工作区：并行运行与管理多个编程 agent**
+**本地优先桌面工作台：并行运行、组织与恢复多个编码 agent**
 
-基于 Tauri/Rust/React/xterm.js 的跨平台（macOS/Windows/Linux）桌面应用，为 Claude Code、Codex、Copilot 等编程 agent CLI 与 shell 提供真实 PTY、分屏面板与持久布局；每个 agent 保持独立会话与历史，支持崩溃后会话恢复、Claude Code 与 Codex 间的对话交接、MCP 服务器与技能的统一管理、插件系统（含插件目录与 SHA-256 校验）、Git 面板与 PR 审查面板。可选 9router 本地代理做多提供商回退路由，编排板由 lead agent 向并行 worker 分派任务。声明为早期公开版本。
+基于 Tauri/Rust/React/xterm.js 的跨平台桌面应用，为多个编码 agent 与 shell 提供统一工作区：每个 agent 运行在真实 PTY 中，支持分屏、持久布局与崩溃后恢复会话。应用集中管理各 agent 共享的 CLI、MCP 服务器与技能，提供 Claude Code→Codex 会话交接、插件系统（含目录与 SHA-256 校验）、Git/PR 面板，以及通过 alethe 技能实现的 lead-worker 编排。桌面应用免费开源，更新检查与用量轮询默认开启。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 13 类 agent/shell 在真实 PTY 中并行运行，支持会话恢复
-- MCP/技能统一管理与跨 agent 配置同步
-- 插件系统带权限声明、信任对话框与 SHA-256 校验目录
-- alethe 编排技能：lead agent 分派 Claude/Codex worker，输出结果而非转录
+- 每个 agent 独立 PTY、会话与历史，Claude Code/Codex/Cursor/OpenCode 会话可恢复
+- MCP 服务器集中管理：读取多 agent 配置、跨 agent 复制、验证连通
+- alethe 编排技能：lead agent 分发任务给多个 worker，按 playbook 与成本条件调度
+- 插件目录安装带 SHA-256 校验与信任对话框
 
 ## 适用场景
 
-- 同时管理跨多个仓库的多个编程 agent 会话
-- 统一查看与修改各 agent 的 MCP 服务器配置
-- 用编排板把任务分派给并行 worker 并跟踪成本
+- 在多个仓库并行运行多个编码 agent 并保持会话不丢失
+- 把 Claude Code 对话上下文交接给 Codex 继续工作
+- 用 lead-worker 编排把重构任务分发给多个模型 worker
+- 集中查看和管理机器上所有 agent 的 MCP 服务器与技能
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  Run Claude Code, Codex, Copilot and your shells side by side — in one local-first desktop app.
 > L47: **Alethe is a desktop workspace built for that.** Every agent runs in a real PTY inside a persistent
-> L52: Cross-platform (Windows, macOS, Linux), local-first, built with Tauri, Rust, React, and `xterm.js`.
+> L97: Agents can optionally be routed through 9router, a local proxy
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Kc1t/alethe-agents 星数(近 26 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 956 --> 1271
-    line [1059, 1071, 1079, 1082, 1086, 982, 1140, 1171, 1185, 1190, 1194, 1201, 1204, 1208, 1214, 1215, 1219, 1222, 1225, 1228, 1236, 1241, 1240, 1242, 1245, 1245]
+    title "Kc1t/alethe-agents 星数(近 25 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 956 --> 1275
+    line [1071, 1079, 1082, 1086, 982, 1140, 1171, 1185, 1190, 1194, 1201, 1204, 1208, 1214, 1215, 1219, 1222, 1225, 1228, 1236, 1241, 1240, 1242, 1245, 1249]
 ```
 
-2026-10-29 1,059 → 2026-12-01 1,245（+186）
+2026-10-30 1,071 → 2026-12-02 1,249（+178）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `142b84851415` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `bee99534c6e8` · [字段定义](../../DATASET.md)*

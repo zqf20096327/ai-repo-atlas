@@ -1,6 +1,6 @@
 # julyfun/how-to
 
-⭐ 14 · Markdown · 推送 2026-11-27 · [GitHub](https://github.com/julyfun/how-to) · [官网](https://how-to.fun) · 个人维护 · 中文 README
+⭐ 14 · Markdown · 推送 2026-11-30 · [GitHub](https://github.com/julyfun/how-to) · [官网](https://how-to.fun) · 个人维护 · 中文 README
 
 **个人技术问题解决笔记仓库（30k 行，Markdown）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "julyfun/how-to 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 14（+0）
 
 
 ---

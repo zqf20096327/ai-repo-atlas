@@ -1,6 +1,6 @@
 # kostin-ak/ai-autopilot-mcp
 
-⭐ 4 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kostin-ak/ai-autopilot-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kostin-ak/ai-autopilot-mcp) · 个人维护
 
 **给 AI agent 提供 Windows 桌面 UI 自动化的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kostin-ak/ai-autopilot-mcp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 3 --> 12
+    line [4, 11]
 ```
 
-2026-11-30 4 → 2026-12-01 4（+0）
+2026-11-30 4 → 2026-12-02 11（+7）
 
 
 ---

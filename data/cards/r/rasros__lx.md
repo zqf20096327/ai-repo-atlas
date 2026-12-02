@@ -1,6 +1,6 @@
 # rasros/lx
 
-⭐ 55 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/rasros/lx) · 个人维护
+⭐ 54 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/rasros/lx) · 个人维护
 
 **面向开发者的 CLI：把项目文件打包成可粘贴的 LLM 上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rasros/lx 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    line [54, 55, 54]
 ```
 
-2026-10-29 54 → 2026-12-01 55（+1）
+2026-10-30 54 → 2026-12-02 54（+0）
 
 
 ---

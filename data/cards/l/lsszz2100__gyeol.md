@@ -1,6 +1,6 @@
 # lsszz2100/gyeol
 
-⭐ 21 · CSS · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
+⭐ 22 · CSS · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
 
 **面向韩/英语用户的 AI 演示文稿生成工作室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/gyeol 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 11 --> 22
-    line [12, 21, 21]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 11 --> 23
+    line [12, 21, 22]
 ```
 
-2026-11-29 12 → 2026-12-01 21（+9）
+2026-11-29 12 → 2026-12-02 22（+10）
 
 
 ---

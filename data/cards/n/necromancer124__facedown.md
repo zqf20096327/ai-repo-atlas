@@ -46,12 +46,12 @@ facedown 将项目密钥存入加密的 `.env.facedown` 文件（AES-256-GCM，�
 ```mermaid
 xychart-beta
     title "necromancer124/facedown 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-01 3（+0）
+2026-11-28 3 → 2026-12-02 3（+0）
 
 
 ---

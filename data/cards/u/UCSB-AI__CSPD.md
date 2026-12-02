@@ -1,6 +1,6 @@
 # UCSB-AI/CSPD
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/UCSB-AI/CSPD) · [官网](https://arxiv.org/abs/2611.27376) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/UCSB-AI/CSPD) · [官网](https://arxiv.org/abs/2611.27376) · 组织维护
 
 **给 RL 研究者：把各领域 RL 专家蒸馏为可拼接的软提示**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "UCSB-AI/CSPD 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 2 --> 16
-    line [3, 13, 15, 15]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 2 --> 18
+    line [3, 13, 15, 17]
 ```
 
-2026-11-25 3 → 2026-12-01 15（+12）
+2026-11-25 3 → 2026-12-02 17（+14）
 
 
 ---

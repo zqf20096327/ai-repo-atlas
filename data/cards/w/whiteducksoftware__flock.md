@@ -1,6 +1,6 @@
 # whiteducksoftware/flock
 
-⭐ 127 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/whiteducksoftware/flock) · [官网](https://whiteducksoftware.github.io/flock/) · 组织维护
+⭐ 128 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/whiteducksoftware/flock) · [官网](https://whiteducksoftware.github.io/flock/) · 组织维护
 
 **声明式黑板多智能体编排框架，用类型契约替代提示图**
 
@@ -47,12 +47,12 @@ Flock 是一个 Python 多智能体编排框架：各智能体声明消费与发
 ```mermaid
 xychart-beta
     title "whiteducksoftware/flock 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 121 --> 128
-    line [122, 123, 125, 122, 126, 127, 127]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 121 --> 129
+    line [122, 123, 125, 122, 126, 127, 128]
 ```
 
-2026-10-29 122 → 2026-12-01 127（+5）
+2026-10-30 122 → 2026-12-02 128（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # rpoteau/pyPhysChem
 
-⭐ 16 · Jupyter Notebook · 推送 2026-11-25 · [GitHub](https://github.com/rpoteau/pyPhysChem) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/rpoteau/pyPhysChem) · 个人维护
 
 **物理化学教学用 Jupyter notebook 集合，含化学 ML 示例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rpoteau/pyPhysChem 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-25", "2026-11-26", "2026-12-02"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-10-29 14 → 2026-12-01 16（+2）
+2026-10-30 14 → 2026-12-02 16（+2）
 
 
 ---

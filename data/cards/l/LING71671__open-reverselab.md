@@ -1,10 +1,10 @@
 # LING71671/open-reverselab
 
-⭐ 1,405 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/LING71671/open-reverselab) · [官网](https://ling71671.github.io/open-reverselab/) · 个人维护
+⭐ 1,406 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/LING71671/open-reverselab) · [官网](https://ling71671.github.io/open-reverselab/) · 个人维护 · 中文 README
 
-**面向逆向工程任务的 AI 工作台：桌面应用 + 知识库 + MCP 工具**
+**面向逆向工程人员的 AI 分析工作台，覆盖红/蓝双视角**
 
-以目标驱动的 AI 逆向工程工作台：桌面端按 red/blue/both 三种分析策略选择，用户输入文件、目录或 URL 目标并下达 Goal，画布展示执行分支，活动、日志、报告视图留存证据。Goals 默认无时限与 token 限制，可并行运行。知识库覆盖 Web/CTF、Android/APK、Windows/PE 与通用主题，通过 Extensions 页安装知识包；MCP 连接支持 stdio 与 Streamable HTTP。桌面包需另行安装 Python、Ghidra、Frida、x64dbg 等外部工具，并在设置中配置 OpenAI 兼容端点；Windows x64 为桌面打包目标，macOS/Linux 走源码 CLI/MCP 流程。
+提供桌面端工作区，用户指定文件、目录或 URL 目标与 Goal，由配置的 OpenAI 兼容端点驱动任务执行，画布展示执行分支并保留日志与报告等证据。支持 red/blue/both 三种分析策略、无数量限制的并发 Goal、工作区隔离。内置安全知识库（Web/CTF、Android/APK、Windows/PE 等）经 kb 子模块引入，通过 MCP 连接 Ghidra、Frida、x64dbg、Rizin 等外部工具。桌面包仅限 Windows x64，macOS/Linux 走 CLI/MCP 源码流程；Python 3.11+ 与 MCP 服务器需单独安装配置。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- red/blue/both 三策略独立分析与证据交叉验证机制
-- Goals 并行运行且默认无时限/ token 限制
-- 知识库覆盖 Web/CTF、Android/APK、Windows/PE 等领域，经 Extensions 安装
-- MCP 工具对接 Ghidra、Frida、x64dbg、Rizin，支持 stdio 与 Streamable HTTP
+- red/blue/both 独立分析策略，both 模式下交换证据并独立校验
+- 并发 Goal 无应用层数量限制，可运行中追加指令或停止
+- 知识库经 Git 子模块与 Extensions 页导入，支持 MCP stdio 与 Streamable HTTP
+- MCP 工具对接 Ghidra、Frida、x64dbg、Rizin
 
 ## 适用场景
 
-- 对样本或目标做红队/蓝队方向的 AI 辅助逆向分析
-- CTF 比赛或安全学习中按知识库条目执行工具脚本
-- 恶意软件分析的取证留存：日志、报告与执行历史
+- 对二进制样本或 APK 做红队/蓝队视角的 AI 辅助分析
+- CTF 题目解包、密码题求解与 Web 探测
+- 整理恶意软件分析工作流并留存执行证据
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`工作流自动化` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **An AI workspace for target-based reverse engineering**
-> L41: The desktop executes target triage, Python actions, and tools discovered through configured MCP connections, withou
+> L3: Open ReverseLab — AI reverse engineering workspace
+> L37: 3. Open Settings and configure an OpenAI-compatible chat-completions endpoint and model, then enter a target and ob
 > L49: The knowledge base covers Web/CTF, Android/APK, Windows/PE, and general topics such as cryptography and protocols. 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LING71671/open-reverselab 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 1289 --> 1415
-    line [1319, 1323, 1326, 1327, 1326, 1299, 1352, 1358, 1364, 1368, 1370, 1372, 1370, 1374, 1376, 1379, 1382, 1385, 1386, 1388, 1391, 1397, 1401, 1405, 1405]
+    title "LING71671/open-reverselab 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 1289 --> 1416
+    line [1323, 1326, 1327, 1326, 1299, 1352, 1358, 1364, 1368, 1370, 1372, 1370, 1374, 1376, 1379, 1382, 1385, 1386, 1388, 1391, 1397, 1401, 1405, 1406]
 ```
 
-2026-10-29 1,319 → 2026-12-01 1,405（+86）
+2026-10-30 1,323 → 2026-12-02 1,406（+83）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `50ea19061048` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `3c3cbe3d020b` · [字段定义](../../DATASET.md)*

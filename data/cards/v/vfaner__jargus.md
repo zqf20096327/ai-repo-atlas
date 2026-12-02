@@ -1,6 +1,6 @@
 # vfaner/jargus
 
-⭐ 33 · Java · MIT · 推送 2026-10-27 · [GitHub](https://github.com/vfaner/jargus) · [官网](https://jargus.qqmu.com/) · 个人维护 · 中文 README
+⭐ 33 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/vfaner/jargus) · [官网](https://jargus.qqmu.com/) · 个人维护 · 中文 README
 
 **面向中小 Java 团队的代码质量评审平台，单 JAR 交付**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vfaner/jargus 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 30 --> 34
     line [33, 31, 33, 33]
 ```
 
-2026-10-29 33 → 2026-12-01 33（+0）
+2026-10-30 33 → 2026-12-02 33（+0）
 
 
 ---

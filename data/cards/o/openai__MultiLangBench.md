@@ -1,6 +1,6 @@
 # openai/MultiLangBench
 
-⭐ 46 · PLpgSQL · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/openai/MultiLangBench) · 组织维护
+⭐ 45 · PLpgSQL · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/openai/MultiLangBench) · 组织维护
 
 **评测语言模型实现 SQLite 能力的多语言基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/MultiLangBench 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-26", "2026-11-30", "2026-12-02"]
     y-axis "stars" 31 --> 47
-    line [42, 32, 43, 44, 45, 46, 46]
+    line [42, 32, 43, 44, 45, 46, 45]
 ```
 
-2026-10-29 42 → 2026-12-01 46（+4）
+2026-10-30 42 → 2026-12-02 45（+3）
 
 
 ---

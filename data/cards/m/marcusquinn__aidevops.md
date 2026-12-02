@@ -1,10 +1,10 @@
 # marcusquinn/aidevops
 
-⭐ 476 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
+⭐ 477 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
-**OpenCode 的 AI DevOps 框架插件：从意图到验证交付的 Agent 自动化**
+**为 OpenCode 用户提供 AI DevOps 自动化框架与 agent 工具链**
 
-aidevops.sh 是 OpenCode 插件形式的 AI DevOps 框架，提供 17 个主 Agent、2,250+ 子 Agent、2,210+ 辅助脚本与 110+ 斜杠命令，覆盖软件交付、运维自动化、安全审计、基础设施、业务与内容生产等场景。关键机制包括按需加载上下文、模型路由分级、Pulse 定时无人值守 worker 调度、Git 安全工作流与证据留存，密钥与私有状态不进入聊天与 Git。通过 brew/npm 安装，面向开发者与团队。
+aidevops.sh 是 OpenCode 插件形式的 AI DevOps 框架，包含 17 个主 agent、2,250+ 子 agent、2,210+ 辅助脚本和 110+ 斜杠命令，覆盖从意图到验证交付的完整流程。机制上按需加载上下文、按 workload 分层路由模型、对敏感操作设门控、在仓库内持久化任务/决策/证据，并提供 Pulse 调度器做无人值守的周期性工作分发。安装走 Homebrew 或全局 npm，需配合 OpenCode 等运行时使用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ aidevops.sh 是 OpenCode 插件形式的 AI DevOps 框架，提供 17 个主 Age
 
 ## 能力要点
 
-- 17 主 Agent + 2,250+ 子 Agent + 110+ 斜杠命令的模块化编排
-- Pulse 每 2 分钟调度 headless worker 实现无人值守自动交付
-- provider-neutral 模型路由（simple/standard/thinking 分级）
-- 密钥管理、提示注入防御与操作验证的安全门控
+- 17 主 agent + 2,256 子 agent + 111 斜杠命令的模块化结构
+- 模型按 simple/standard/thinking 工作负载分层路由，token 效率导向
+- Pulse 每 2 分钟调度 headless worker 处理 auto-dispatch 标签的 issue
+- 密钥管理、prompt-injection 防御与操作验证等安全机制
 
 ## 适用场景
 
-- 用自然语言描述目标，让 Agent 全流程完成实现、验证与 PR
-- 为仓库开启 Pulse worker 自动处理带 auto-dispatch 标签的 issue
-- 在团队协作中统一 AI 开发约定与 Git 安全工作流
+- 让 AI agent 接管仓库的规划、实现、验证到 PR 的全流程
+- 配置无人值守的周期性自动化任务与 worker 调度
+- 管理多个模型 provider 账号并在限流时自动轮换
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `工作流自动化` `模型网关` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **aidevops.sh** is an OpenCode
-> L8: workflows, model routing, operational automation, and service integrations for
+> L167: - **Recommended runtime:** OpenCode; Claude Code and Codex CLI are supported interactive runtimes
 > L170: - **Routing:** provider-neutral `simple`, `standard`, and `thinking` workload tiers
 
 ## 星数曲线
@@ -46,13 +46,13 @@ aidevops.sh 是 OpenCode 插件形式的 AI DevOps 框架，提供 17 个主 Age
 ```mermaid
 xychart-beta
     title "marcusquinn/aidevops 星数(近 21 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 416 --> 481
-    line [423, 425, 434, 435, 421, 441, 445, 451, 452, 454, 455, 456, 467, 468, 469, 470, 471, 473, 474, 476, 476]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 416 --> 482
+    line [423, 425, 434, 435, 421, 441, 445, 451, 452, 454, 455, 456, 467, 468, 469, 470, 471, 473, 474, 476, 477]
 ```
 
-2026-10-29 423 → 2026-12-01 476（+53）
+2026-10-30 423 → 2026-12-02 477（+54）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `de944ad7e93b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `64d7a609a7d0` · [字段定义](../../DATASET.md)*

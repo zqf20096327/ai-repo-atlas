@@ -1,16 +1,16 @@
 # huggingface/transformers.js
 
-⭐ 16,459 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/huggingface/transformers.js) · [官网](https://huggingface.co/docs/transformers.js) · 组织维护
+⭐ 16,462 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/huggingface/transformers.js) · [官网](https://huggingface.co/docs/transformers.js) · 组织维护
 
-**让 Web 开发者在浏览器中直接运行 Transformers 预训练模型**
+**在浏览器中直接运行 Transformer 模型的 JavaScript 库**
 
-Transformers.js 是 Hugging Face transformers Python 库的 JavaScript 实现复古刻，设计为功能等价，提供相同的 pipeline API。它基于 ONNX Runtime 在浏览器中运行预训练模型，无需服务器，支持 NLP、视觉、音频、多模态等任务。模型可从 PyTorch/TensorFlow/JAX 经 Optimum 转为 ONNX。默认通过 WASM 在 CPU 上运行，可切换 WebGPU 在 GPU 上运行；支持 fp32/fp16/q8/q4 量化以降低带宽。默认使用 Hub 托管模型与预编译 WASM 二进制，也支持自定义模型路径。通过 npm 安装或 CDN 直接引入。
+Transformers.js 是 Hugging Face 官方的 JavaScript 库，提供与 Python transformers 库功能等价的 pipeline API，通过 ONNX Runtime 在浏览器端运行预训练模型，无需服务器。支持 NLP（分类、问答、摘要、翻译、文本生成）、视觉（检测、分割、深度估计）、音频（语音识别、语音合成）及多模态任务。默认 WASM/CPU 运行，可切换 WebGPU；默认加载 Hub 托管模型与预编译 WASM，支持自定义模型路径与量化选项（fp32/fp16/q8/q4）。经 NPM 安装或 CDN 直接引入。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,21 +26,21 @@ Transformers.js 是 Hugging Face transformers Python 库的 JavaScript 实现复
 
 ## 能力要点
 
-- 功能等价于 transformers Python 库的 pipeline API
-- 基于 ONNX Runtime，浏览器内运行无需服务器
-- 支持 WASM/CPU 与 WebGPU/GPU 两种设备后端
-- 支持 fp32/fp16/q8/q4 量化以适配资源受限环境
+- 与 Python transformers 等价的 pipeline API，支持各模态常见任务
+- 基于 ONNX Runtime 在浏览器本地运行模型，无需服务器
+- 支持 WASM（CPU）与 WebGPU（GPU）两种运行后端
+- 支持 q8/q4 等量化选项以降低带宽与提升性能
 
 ## 适用场景
 
-- 在网页中直接运行文本分类、问答、翻译等 NLP 模型
-- 浏览器内做语音识别或文字转语音
-- 前端实现图像分类、目标检测、背景移除等视觉任务
-- 用官方模板快速启动自己的 Web ML 项目
+- 在网页端实现文本分类、问答、翻译等 NLP 功能
+- 浏览器内运行语音识别或语音合成
+- 网页端图像分类、目标检测与背景移除
+- 零样本图像/音频分类等多模态演示应用
 
 ## 场景标签
 
-`语音识别` `目标检测` `语音合成` · 领域:内容生成
+`语音合成` `语音识别` `目标检测` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -51,14 +51,14 @@ Transformers.js 是 Hugging Face transformers Python 库的 JavaScript 实现复
 
 ```mermaid
 xychart-beta
-    title "huggingface/transformers.js 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 16361 --> 16470
-    line [16384, 16388, 16389, 16395, 16370, 16407, 16411, 16413, 16416, 16417, 16418, 16423, 16425, 16427, 16435, 16438, 16440, 16446, 16453, 16458, 16459, 16460, 16461, 16459, 16459]
+    title "huggingface/transformers.js 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 16361 --> 16471
+    line [16388, 16389, 16395, 16370, 16407, 16411, 16413, 16416, 16417, 16418, 16423, 16425, 16427, 16435, 16438, 16440, 16446, 16453, 16458, 16459, 16460, 16461, 16459, 16462]
 ```
 
-2026-10-29 16,384 → 2026-12-01 16,459（+75）
+2026-10-30 16,388 → 2026-12-02 16,462（+74）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `7a4afde5b4f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `97f83827d59d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ember-tooling/ember-mcp
 
-⭐ 29 · JavaScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ember-tooling/ember-mcp) · 组织维护
+⭐ 29 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ember-tooling/ember-mcp) · 组织维护
 
 **面向 Ember.js 开发者的 MCP Server：为 AI agent 提供文档与最佳实践访问**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ember-tooling/ember-mcp 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-12", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-12", "2026-12-02"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-10-29 28 → 2026-12-01 29（+1）
+2026-10-30 28 → 2026-12-02 29（+1）
 
 
 ---

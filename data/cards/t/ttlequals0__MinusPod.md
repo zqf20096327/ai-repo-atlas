@@ -1,16 +1,16 @@
 # ttlequals0/MinusPod
 
-⭐ 591 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
+⭐ 594 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
 
-**自托管服务器：在播放前去除播客与 YouTube 节目中的广告**
+**自托管播客去广告服务器：播放前自动剪除广告**
 
-订阅 RSS 源、YouTube 播放列表或频道后，先本地或远程转录音频（faster-whisper/Parakeet/whisper.cpp/Groq 等），由 LLM 标记广告段并由 FFmpeg 剪切，再重新发布去除广告的 RSS 播放流。检测结果带类别与每源动作（删除/静音/保留/章节），低置信度剪切进入波形审核队列，用户修正沉淀为跨集模式，重复广告无需再次 LLM 调用。LLM 可选（LLM_PROVIDER=none 时用音频线索、指纹与 SponsorBlock 运行），需 Docker 部署，提供 Web UI、REST API 与加密备份。声明仅限个人使用。
+自托管服务器，订阅 RSS 播客源或 YouTube 频道/播放列表，在用户收听前完成广告检测与剪切：本地转录（faster-whisper、Parakeet）或远程 API，LLM 在转录文本中定位广告段落并二次校验，FFmpeg 执行剪切后重新发布 RSS。支持音频线索、指纹、跨下载差分与 SponsorBlock 标记等多种检测手段；人工修正沉淀为跨集 pattern，重复广告无需再次 LLM 调用。LLM 可选（LLM_PROVIDER=none），无 LLM 时仅 SponsorBlock 覆盖 YouTube。提供 Web UI、REST API、加密备份与口令认证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- LLM 检测广告 + 二次验证 + 可选审核者确认边界
-- 修正沉淀为跨集模式，重复广告无需再次 LLM 调用
-- LLM 可完全关闭，改用音频线索、指纹与 SponsorBlock
-- Podcasting 2.0 标签再生，含转录、章节与 AI 内容披露
+- LLM 检测广告 + 二次校验 + 可选复核者确认边界
+- 人工修正转为跨集 pattern，重复广告免 LLM 调用
+- 支持 LLM_PROVIDER=none 的无 LLM 运行模式
+- 剪切后重新生成 RSS 与 Podcasting 2.0 标签
 
 ## 适用场景
 
-- 订阅播客 RSS，播放前自动剪掉赞助片段
+- 自托管订阅播客，收听前自动去除广告
 - 把 YouTube 频道转成无广告的播客源
-- 在审核队列中用波形编辑器微调低置信度剪切点
+- 管理大量订阅源并按源设置不同处理模式
 
 ## 场景标签
 
- · 领域:媒体/内容处理
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: MinusPod is a self-hosted server that strips ads from podcasts and YouTube shows before you hit play. Point it at an
-> L27: - Or no LLM at all. With the provider set to None, MinusPod uses audio cues, fingerprints, text patterns, the cross
-> L61: - Docker on an amd64 or arm64 host. An NVIDIA GPU speeds up local transcription but is not required.
+> L18: - An LLM finds ads in the transcript, a second pass verifies the cut, and an optional reviewer (it needs an LLM pro
+> L53: The transcriber turns the episode into text, an LLM marks the ad segments, FFmpeg cuts them, and Flask serves the m
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ttlequals0/MinusPod 星数(近 23 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 488 --> 600
-    line [509, 512, 513, 515, 519, 497, 536, 539, 542, 544, 545, 546, 547, 546, 549, 551, 554, 557, 565, 588, 589, 591, 591]
+    title "ttlequals0/MinusPod 星数(近 22 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 488 --> 603
+    line [512, 513, 515, 519, 497, 536, 539, 542, 544, 545, 546, 547, 546, 549, 551, 554, 557, 565, 588, 589, 591, 594]
 ```
 
-2026-10-29 509 → 2026-12-01 591（+82）
+2026-10-30 512 → 2026-12-02 594（+82）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `1e5222382d15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `0cb8d24527a7` · [字段定义](../../DATASET.md)*

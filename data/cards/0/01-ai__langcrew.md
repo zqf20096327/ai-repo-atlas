@@ -1,6 +1,6 @@
 # 01-ai/langcrew
 
-⭐ 117 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/01-ai/langcrew) · [官网](https://langcrew.ai) · 组织维护 · 中文 README
+⭐ 118 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/01-ai/langcrew) · [官网](https://langcrew.ai) · 组织维护 · 中文 README
 
 **基于 LangGraph 的高级多智能体开发框架，面向产品化交付**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "01-ai/langcrew 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 116 --> 119
+    line [117, 118]
 ```
 
-2026-10-29 117 → 2026-12-01 117（+0）
+2026-10-30 117 → 2026-12-02 118（+1）
 
 
 ---

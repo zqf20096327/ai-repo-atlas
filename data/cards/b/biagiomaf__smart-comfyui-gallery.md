@@ -1,6 +1,6 @@
 # biagiomaf/smart-comfyui-gallery
 
-⭐ 409 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/biagiomaf/smart-comfyui-gallery) · [官网](https://smartgallerydam.com) · 个人维护
+⭐ 410 · HTML · MIT · 推送 2026-11-26 · [GitHub](https://github.com/biagiomaf/smart-comfyui-gallery) · [官网](https://smartgallerydam.com) · 个人维护
 
 **面向 ComfyUI 创作者的自托管数字资产管理与画廊系统**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "biagiomaf/smart-comfyui-gallery 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 395 --> 410
-    line [396, 399, 396, 402, 404, 405, 406, 407, 408, 409, 409]
+    title "biagiomaf/smart-comfyui-gallery 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-19", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 395 --> 411
+    line [399, 396, 402, 404, 405, 406, 407, 408, 409, 410]
 ```
 
-2026-10-29 396 → 2026-12-01 409（+13）
+2026-10-30 399 → 2026-12-02 410（+11）
 
 
 ---

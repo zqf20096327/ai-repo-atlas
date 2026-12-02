@@ -1,10 +1,10 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 927 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 928 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**中文开发者的 Claude Code 技能精选与原创技能集**
+**给中文开发者的 Claude Code Skills 精选清单与原创技能集**
 
-面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库，收录 453+ 经核验的第三方技能并按场景分类（平台运营、开发效率、内容创作、学术科研、AI Agent、中文专属等），另含 22 个可一键安装的原创中文技能（如 skill-translator、zh-code-reviewer）。安装途径包括 Claude Code 插件市场命令、npx skills CLI 按需单装、git clone 复制到各客户端技能目录；README 提供跨 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的技能路径对照表，采用 MIT 许可。
+面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：收录 453+ 条按场景分类的第三方技能（平台运营、开发效率、内容创作、学术科研、AI Agent、金融等），每条附中文说明与适用场景；另含 22 个自研原创中文技能（skill-translator、zh-code-reviewer、api-tester 等），可通过 Claude Code 插件市场一条命令安装，或 git clone 后复制到各工具技能目录，兼容 Codex / Cursor / Gemini CLI / OpenClaw 的技能路径。MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 453+ 精选第三方技能按场景分类，含公众号/小红书/飞书/企微等国内平台分类
-- 22 个原创中文技能，支持 /plugin 一键安装或 npx skills 单装
-- skill-translator 可将英文 SKILL.md 无损转为中文触发版并做安全与 Windows 兼容预检
-- 提供跨 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的技能目录路径对照
+- 453+ 条精选技能按场景分类，每条附中文说明与限制说明
+- 22 个可一键安装的原创中文技能包
+- 公众号/小红书/飞书/企微等国内平台技能独立分类
+- skill-translator 支持英文 SKILL.md 无损汉化与 Windows 兼容预检
 
 ## 适用场景
 
-- 为 Claude Code 快速补齐代码审查、README 写作、API 测试等技能
-- 把高星英文 Skill 汉化成中文触发版供团队使用
-- 查找公众号、小红书、飞书等国内平台运营相关技能
-- 为 Codex / Cursor / Gemini CLI 等多工具混用环境挑选通用技能
+- 为 Claude Code / Codex / Cursor 快速补齐代码审查、测试、重构等技能
+- 查找公众号、小红书、飞书等国内平台运营技能
+- 将高星英文 Skill 汉化为中文触发版
 
 ## 场景标签
 
@@ -38,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L11: **中文开发者最好的 Claude Code Skills 资源站。** 不只是列表，更包含可直接安装的原创技能包。
 > L47: **claude-code-skills-zh（Claude Code Skills 中文精选集）** 是面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：**453+** 个
+> L53: - 适合：使用 Claude Code、Codex、Gemini CLI、Cursor、OpenClaw 的中文开发者与团队
+> L131: Claude Code Skills 是可复用的指令模块，让 Claude Code 拥有特定领域的专业能力。只需一个 `SKILL.md` 文件，就能让 Claude 变成代码审查专家、安全审计师、文档写手…
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "laolaoshiren/claude-code-skills-zh 星数(近 17 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 890 --> 930
-    line [900, 899, 893, 907, 906, 907, 908, 909, 910, 913, 916, 920, 924, 927, 926, 927, 927]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 890 --> 931
+    line [900, 899, 893, 907, 906, 907, 908, 909, 910, 913, 916, 920, 924, 927, 926, 927, 928]
 ```
 
-2026-10-29 900 → 2026-12-01 927（+27）
+2026-10-30 900 → 2026-12-02 928（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `7cb7b3d3eaac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `f5e701bef922` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-cli
 
-⭐ 306 · TypeScript · LGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
+⭐ 306 · TypeScript · LGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
 
 **将 SonarQube 静态分析接入终端与 AI coding agent 的 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SonarSource/sonarqube-cli 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-01"]
+    title "SonarSource/sonarqube-cli 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-02"]
     y-axis "stars" 292 --> 307
-    line [294, 298, 300, 293, 302, 304, 305, 306, 306]
+    line [298, 300, 293, 302, 304, 305, 306, 306]
 ```
 
-2026-10-29 294 → 2026-12-01 306（+12）
+2026-10-30 298 → 2026-12-02 306（+8）
 
 
 ---

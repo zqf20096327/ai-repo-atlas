@@ -1,6 +1,6 @@
 # iDiagoValeta/MonkeyGrab
 
-⭐ 16 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/iDiagoValeta/MonkeyGrab) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/iDiagoValeta/MonkeyGrab) · 个人维护
 
 **本地多语言 PDF 问答 RAG 系统，数据不出本机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iDiagoValeta/MonkeyGrab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-30 16 → 2026-12-01 16（+0）
+2026-11-30 16 → 2026-12-02 16（+0）
 
 
 ---

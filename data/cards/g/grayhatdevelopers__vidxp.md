@@ -1,6 +1,6 @@
 # grayhatdevelopers/vidxp
 
-⭐ 64 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/grayhatdevelopers/vidxp) · 组织维护
+⭐ 65 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/grayhatdevelopers/vidxp) · 组织维护
 
 **本地优先的视频语义搜索引擎：按语音、画面、人脸搜索视频**
 
@@ -46,12 +46,12 @@ VidXP 将单个或成批视频索引为可按语义搜索的库：支持语音�
 ```mermaid
 xychart-beta
     title "grayhatdevelopers/vidxp 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 58 --> 65
-    line [59, 60, 61, 62, 63, 64, 64]
+    x-axis ["2026-10-30", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 58 --> 66
+    line [59, 60, 61, 62, 63, 64, 65]
 ```
 
-2026-10-29 59 → 2026-12-01 64（+5）
+2026-10-30 59 → 2026-12-02 65（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # ageerle/ruoyi-admin
 
-⭐ 413 · Vue · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ageerle/ruoyi-admin) · [官网](https://admin.ruoyiai.chat/chat) · 个人维护 · 中文 README
+⭐ 414 · Vue · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ageerle/ruoyi-admin) · [官网](https://admin.ruoyiai.chat/chat) · 个人维护 · 中文 README
 
 **RuoYi-AI 平台的管理后台：系统/模型/知识库/工作流管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ageerle/ruoyi-admin 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 409 --> 414
-    line [410, 411, 412, 411, 413, 413]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 409 --> 415
+    line [410, 411, 412, 411, 413, 414]
 ```
 
-2026-10-29 410 → 2026-12-01 413（+3）
+2026-10-30 410 → 2026-12-02 414（+4）
 
 
 ---

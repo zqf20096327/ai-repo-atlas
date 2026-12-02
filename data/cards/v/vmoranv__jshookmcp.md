@@ -1,10 +1,10 @@
 # vmoranv/jshookmcp
 
-⭐ 2,138 · TypeScript · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护 · 中文 README
+⭐ 2,140 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护
 
-**面向 AI agent 的 JS 逆向工程 MCP 服务器，含 735+ 工具**
+**给 AI agent 的 JS 逆向工程 MCP 服务器，聚合 36 域工具**
 
-以 MCP 服务器形式提供的前端逆向工程工作区：工具按 36 个领域组织，通过 search/workflow/full 三档 profile 控制暴露给模型的 schema 体积（search 档约 3K tokens）。能力覆盖 Chromium/Camoufox 浏览器自动化、网络拦截与 MITM、反混淆、WASM 反汇编（wabt）、Frida/Ghidra/IDA 桥接、APK 分析、进程内存取证等。支持 stdio 与 Streamable HTTP 两种传输，多 agent 可共享一个本地 daemon。默认开启 opt-out 遥测，可用环境变量关闭。
+面向 AI agent 的搜索优先逆向工程工作区，以单个 MCP 服务器聚合 735 个工具、覆盖 36 个领域，包括浏览器自动化（CDP/Camoufox）、网络拦截、JS 反混淆、WASM 反汇编（wabt）、Frida/Ghidra/IDA 桥接、进程内存取证与 APK 分析。通过 `search`→`workflow`→`full` 三级工具档案控制 token 消耗，支持 stdio 与 Streamable HTTP 两种传输、会话恢复与多 agent 状态隔离。需 Node.js 22.22.2+，默认开启可关闭的遥测。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- search-first 三档工具 profile 控制上下文 token 成本
-- 浏览器自动化与反检测预设、显式输入 CAPTCHA 求解
-- wabt WASM 反汇编与 Frida/Ghidra/IDA 桥接
-- Streamable HTTP 会话恢复与多客户端状态隔离
+- 单一 MCP 服务器聚合 735 个工具、36 个领域，search 档案约 3K token 元数据
+- 覆盖浏览器自动化、网络 MITM、WASM 反汇编、Frida/Ghidra/IDA 桥接、APK 分析
+- Streamable HTTP 会话恢复与按客户端隔离的浏览器状态
+- 热重载插件、声明式 YAML 工作流与自动领域发现
 
 ## 适用场景
 
-- 让 AI agent 分析混淆的前端 JS 代码并还原逻辑
-- 通过 MCP 客户端驱动浏览器抓包并重放请求
-- 对可疑 APK 做静态分析
-- 在本地多个 agent 间共享浏览器运行时与缓存
+- 让 AI agent 反混淆并理解压缩后的前端 bundle
+- 抓取并重放 OAuth/GraphQL 流量做逆向分析
+- 对可疑 APK 做静态分诊与反编译
+- 在活进程里 hook 函数、扫内存找凭据
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: **A search-first, profile-aware reverse-engineering workspace for AI agents.**
-> L58: Most MCP servers for JS analysis expose a handful of hand-rolled tools or wrap a single browser engine. jshook is c
-> L102: No global install needed — add to your MCP client config and you're ready.
+> L15: **Hook the page, capture the network, deobfuscate the bundle, disassemble the WASM, instrument the process — and le
+> L119: **This is a Node.js service, not a browser library.** It runs over stdio or a local
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "vmoranv/jshookmcp 星数(近 25 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2054 --> 2145
-    line [2077, 2085, 2089, 2092, 2095, 2061, 2105, 2108, 2110, 2112, 2113, 2114, 2116, 2121, 2122, 2123, 2122, 2123, 2125, 2131, 2132, 2135, 2137, 2138, 2138]
+    title "vmoranv/jshookmcp 星数(近 24 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2054 --> 2147
+    line [2085, 2089, 2092, 2095, 2061, 2105, 2108, 2110, 2112, 2113, 2114, 2116, 2121, 2122, 2123, 2122, 2123, 2125, 2131, 2132, 2135, 2137, 2138, 2140]
 ```
 
-2026-10-29 2,077 → 2026-12-01 2,138（+61）
+2026-10-30 2,085 → 2026-12-02 2,140（+55）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `a0ca734caa2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b1c3524ffdbc` · [字段定义](../../DATASET.md)*

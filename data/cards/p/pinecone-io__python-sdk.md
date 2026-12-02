@@ -1,6 +1,6 @@
 # pinecone-io/python-sdk
 
-⭐ 456 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
+⭐ 457 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/pinecone-io/python-sdk) · [官网](https://pinecone-io.github.io/python-sdk/) · 组织维护
 
 **Pinecone 向量数据库官方 Python 客户端 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pinecone-io/python-sdk 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
     y-axis "stars" 453 --> 458
-    line [456, 454, 456, 457, 456, 456]
+    line [456, 454, 456, 457, 456, 457]
 ```
 
-2026-10-29 456 → 2026-12-01 456（+0）
+2026-10-30 456 → 2026-12-02 457（+1）
 
 
 ---

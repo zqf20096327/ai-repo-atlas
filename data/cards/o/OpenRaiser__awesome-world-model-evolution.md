@@ -1,6 +1,6 @@
 # OpenRaiser/awesome-world-model-evolution
 
-⭐ 138 · MIT · 推送 2026-03-19 · [GitHub](https://github.com/OpenRaiser/awesome-world-model-evolution) · 个人维护 · 中文 README
+⭐ 137 · MIT · 推送 2026-03-19 · [GitHub](https://github.com/OpenRaiser/awesome-world-model-evolution) · 个人维护 · 中文 README
 
 **世界模型研究演进论文清单：从专用模型到统一多模态模型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "OpenRaiser/awesome-world-model-evolution 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 135 --> 139
-    line [136, 138, 138]
+    line [136, 138, 137]
 ```
 
-2026-10-29 136 → 2026-12-01 138（+2）
+2026-10-30 136 → 2026-12-02 137（+1）
 
 
 ---

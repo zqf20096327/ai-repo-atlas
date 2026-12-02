@@ -1,6 +1,6 @@
 # microsoft/vscode-copilotstudio
 
-⭐ 119 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/vscode-copilotstudio) · 组织维护
+⭐ 120 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/vscode-copilotstudio) · 组织维护
 
 **VS Code 扩展：在本地编辑与同步 Copilot Studio 智能体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/vscode-copilotstudio 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 114 --> 120
-    line [115, 116, 117, 118, 119, 119]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 114 --> 121
+    line [115, 116, 117, 118, 119, 120]
 ```
 
-2026-10-28 115 → 2026-12-01 119（+4）
+2026-10-29 115 → 2026-12-02 120（+5）
 
 
 ---

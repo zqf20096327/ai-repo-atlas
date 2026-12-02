@@ -1,6 +1,6 @@
 # ejfkdev/zread
 
-⭐ 49 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/ejfkdev/zread) · [官网](https://zread.ai) · 个人维护 · 中文 README
+⭐ 50 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/ejfkdev/zread) · [官网](https://zread.ai) · 个人维护 · 中文 README
 
 **阅读 GitHub 项目文档的 CLI 与 MCP 服务器工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ejfkdev/zread 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 46 --> 50
-    line [47, 48, 49, 49]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 46 --> 51
+    line [47, 48, 49, 50]
 ```
 
-2026-10-29 47 → 2026-12-01 49（+2）
+2026-10-30 47 → 2026-12-02 50（+3）
 
 
 ---

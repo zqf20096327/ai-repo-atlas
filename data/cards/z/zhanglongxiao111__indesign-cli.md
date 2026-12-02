@@ -1,6 +1,6 @@
 # zhanglongxiao111/indesign-cli
 
-⭐ 61 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/zhanglongxiao111/indesign-cli) · [官网](https://github.com/zhanglongxiao111/indesign-cli/releases/latest) · 个人维护 · 中文 README
+⭐ 62 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zhanglongxiao111/indesign-cli) · [官网](https://github.com/zhanglongxiao111/indesign-cli/releases/latest) · 个人维护 · 中文 README
 
 **给 AI Agent 提供 InDesign 自动化能力的命令行工具**
 
@@ -46,12 +46,12 @@ indesign-cli 把 Adobe InDesign 的自动化能力包装为 Agent 友好的 CLI�
 ```mermaid
 xychart-beta
     title "zhanglongxiao111/indesign-cli 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 58 --> 62
-    line [60, 59, 60, 61, 61]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 58 --> 63
+    line [60, 59, 60, 61, 62]
 ```
 
-2026-10-29 60 → 2026-12-01 61（+1）
+2026-10-30 60 → 2026-12-02 62（+2）
 
 
 ---

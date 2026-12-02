@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
+⭐ 89 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护 · 中文 README
 
 **给 Agent 与企业负载提供高可用推理网关与可验证执行凭证**
 
@@ -47,12 +47,12 @@ BatchIn 是一个 AI 推理控制平面与多模型网关：通过对冲双派�
 ```mermaid
 xychart-beta
     title "aw3703/batchin-public 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 88 --> 92
     line [91, 89, 89]
 ```
 
-2026-10-29 91 → 2026-12-01 89（-2）
+2026-10-30 91 → 2026-12-02 89（-2）
 
 
 ---

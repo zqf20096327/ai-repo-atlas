@@ -1,6 +1,6 @@
 # CrowKing63/Orbital
 
-⭐ 50 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/CrowKing63/Orbital) · [官网](https://crowking63.github.io/Orbital/) · 个人维护
+⭐ 51 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/CrowKing63/Orbital) · [官网](https://crowking63.github.io/Orbital/) · 个人维护
 
 **Windows 划词弹出的 AI 动作栏：翻译、总结、改写、自定义提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CrowKing63/Orbital 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 50, 50]
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 48 --> 52
+    line [50, 49, 50, 51]
 ```
 
-2026-11-21 50 → 2026-12-01 50（+0）
+2026-11-21 50 → 2026-12-02 51（+1）
 
 
 ---

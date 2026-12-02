@@ -1,6 +1,6 @@
 # chen-hao-chao/mdm-prime-v2
 
-⭐ 30 · Python · 推送 2026-10-06 · [GitHub](https://github.com/chen-hao-chao/mdm-prime-v2) · [官网](https://chen-hao-chao.github.io/mdm-prime-v2/) · 组织维护
+⭐ 29 · Python · 推送 2026-10-06 · [GitHub](https://github.com/chen-hao-chao/mdm-prime-v2) · [官网](https://chen-hao-chao.github.io/mdm-prime-v2/) · 组织维护
 
 **EMNLP 2026 论文的扩散语言模型扩展性实验代码实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chen-hao-chao/mdm-prime-v2 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 28 --> 31
+    line [30, 29]
 ```
 
-2026-10-29 30 → 2026-12-01 30（+0）
+2026-10-30 30 → 2026-12-02 29（-1）
 
 
 ---

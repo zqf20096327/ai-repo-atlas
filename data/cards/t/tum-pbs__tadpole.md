@@ -1,6 +1,6 @@
 # tum-pbs/tadpole
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
 
 **三维偏微分方程的自动编码器科学基础模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tum-pbs/tadpole 星数(近 6 点)"
-    x-axis ["2026-10-27", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 23 --> 33
-    line [24, 29, 30, 31, 32, 32]
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 23 --> 35
+    line [24, 29, 30, 31, 32, 34]
 ```
 
-2026-10-27 24 → 2026-12-01 32（+8）
+2026-10-28 24 → 2026-12-02 34（+10）
 
 
 ---

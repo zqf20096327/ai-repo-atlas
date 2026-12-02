@@ -1,6 +1,6 @@
 # peterfei/ifai
 
-⭐ 101 · TypeScript · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/peterfei/ifai) · [官网](https://docs.ifai.today) · 个人维护 · 中文 README
+⭐ 100 · TypeScript · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/peterfei/ifai) · [官网](https://docs.ifai.today) · 个人维护 · 中文 README
 
 **面向开发者的 AI Agent 编排助手与代码编辑器（Tauri 2.0）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peterfei/ifai 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 98 --> 102
-    line [100, 101, 99, 101, 101]
+    line [100, 101, 99, 101, 100]
 ```
 
-2026-10-29 100 → 2026-12-01 101（+1）
+2026-10-30 100 → 2026-12-02 100（+0）
 
 
 ---

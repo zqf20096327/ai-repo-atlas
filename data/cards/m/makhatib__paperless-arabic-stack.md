@@ -1,6 +1,6 @@
 # makhatib/paperless-arabic-stack
 
-⭐ 3 · Shell · MIT · 推送 2026-10-30 · [GitHub](https://github.com/makhatib/paperless-arabic-stack) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2026-10-30 · [GitHub](https://github.com/makhatib/paperless-arabic-stack) · 个人维护
 
 **一键安装面向阿拉伯语文档的 Paperless-ngx + GPT 归档栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "makhatib/paperless-arabic-stack 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-12", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-12 3 → 2026-12-01 3（+0）
+2026-11-12 3 → 2026-12-02 4（+1）
 
 
 ---

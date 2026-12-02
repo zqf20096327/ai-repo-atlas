@@ -45,12 +45,12 @@ TypeScript 编写的命令行工具，对 SKILL.md 格式的 AI agent 技能进�
 ```mermaid
 xychart-beta
     title "joeynyc/skillscore 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 18（+0）
 
 
 ---

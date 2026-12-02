@@ -1,6 +1,6 @@
 # Shahfarzane/opencode-mobile
 
-⭐ 139 · TypeScript · MIT · 推送 2026-01-15 · [GitHub](https://github.com/Shahfarzane/opencode-mobile) · 个人维护
+⭐ 140 · TypeScript · MIT · 推送 2026-01-15 · [GitHub](https://github.com/Shahfarzane/opencode-mobile) · 个人维护
 
 **OpenCode AI 编程代理的 iOS 原生移动客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shahfarzane/opencode-mobile 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 129 --> 140
-    line [131, 132, 133, 130, 134, 135, 136, 137, 138, 139, 139]
+    title "Shahfarzane/opencode-mobile 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 129 --> 141
+    line [132, 133, 130, 134, 135, 136, 137, 138, 139, 140]
 ```
 
-2026-10-29 131 → 2026-12-01 139（+8）
+2026-10-30 132 → 2026-12-02 140（+8）
 
 
 ---

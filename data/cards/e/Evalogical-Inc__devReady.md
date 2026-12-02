@@ -1,6 +1,6 @@
 # Evalogical-Inc/devReady
 
-⭐ 4 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Evalogical-Inc/devReady) · [官网](https://devready-ten.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者与 AI agent 做项目环境要求预检的只读 CLI**
 
@@ -11,7 +11,7 @@ DevReady 是零依赖、只读的命令行工具：读取项目声明的要求�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

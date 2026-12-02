@@ -1,6 +1,6 @@
 # MoonshotAI/K2-Vendor-Verifier
 
-⭐ 603 · Python · 推送 2026-02-14 · [GitHub](https://github.com/MoonshotAI/K2-Vendor-Verifier) · 组织维护 · 中文 README
+⭐ 602 · Python · 推送 2026-02-14 · [GitHub](https://github.com/MoonshotAI/K2-Vendor-Verifier) · 组织维护 · 中文 README
 
 **Kimi K2 各 API 供应商 toolcall 精度评测工具与榜单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MoonshotAI/K2-Vendor-Verifier 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
     y-axis "stars" 593 --> 604
-    line [600, 594, 601, 602, 603, 603]
+    line [600, 594, 601, 602, 603, 602]
 ```
 
-2026-10-29 600 → 2026-12-01 603（+3）
+2026-10-30 600 → 2026-12-02 602（+2）
 
 
 ---

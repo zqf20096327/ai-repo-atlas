@@ -1,6 +1,6 @@
 # QwenLM/BabelArena
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/QwenLM/BabelArena) · 组织维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/QwenLM/BabelArena) · 组织维护 · 中文 README
 
 **覆盖 23 种语言的大规模 LLM Agent 多语言评测基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QwenLM/BabelArena 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-16", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-16", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 9 --> 19
-    line [10, 12, 15, 16, 17, 18, 18]
+    line [10, 12, 15, 16, 17, 18, 17]
 ```
 
-2026-10-28 10 → 2026-12-01 18（+8）
+2026-10-28 10 → 2026-12-02 17（+7）
 
 
 ---

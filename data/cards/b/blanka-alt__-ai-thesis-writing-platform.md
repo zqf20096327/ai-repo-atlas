@@ -1,6 +1,6 @@
 # blanka-alt/-ai-thesis-writing-platform
 
-⭐ 156 · 推送 2026-11-25 · [GitHub](https://github.com/blanka-alt/-ai-thesis-writing-platform) · [官网](https://mysoul.echomysoul.us.kg/) · 个人维护 · 中文 README
+⭐ 194 · 推送 2026-11-25 · [GitHub](https://github.com/blanka-alt/-ai-thesis-writing-platform) · [官网](https://mysoul.echomysoul.us.kg/) · 个人维护 · 中文 README
 
 **面向教培/创业团队的 AI 论文写作平台源码（OEM 白标）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blanka-alt/-ai-thesis-writing-platform 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 49 --> 165
-    line [58, 92, 125, 156, 156]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 45 --> 207
+    line [58, 92, 125, 156, 194]
 ```
 
-2026-11-27 58 → 2026-12-01 156（+98）
+2026-11-27 58 → 2026-12-02 194（+136）
 
 
 ---

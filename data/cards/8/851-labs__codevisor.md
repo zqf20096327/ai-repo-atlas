@@ -1,6 +1,6 @@
 # 851-labs/codevisor
 
-⭐ 29 · Swift · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/851-labs/codevisor) · [官网](https://codevisor.dev) · 组织维护
+⭐ 29 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/851-labs/codevisor) · [官网](https://codevisor.dev) · 组织维护
 
 **在 macOS 上运行多种编码 agent 的原生桌面客户端**
 
@@ -44,13 +44,13 @@ Codevisor 是一个原生 macOS 桌面应用（纯 Swift 编写，无 Electron�
 
 ```mermaid
 xychart-beta
-    title "851-labs/codevisor 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-23", "2026-12-01"]
+    title "851-labs/codevisor 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-23", "2026-12-02"]
     y-axis "stars" 18 --> 30
-    line [20, 22, 19, 24, 25, 26, 28, 29, 29]
+    line [22, 19, 24, 25, 26, 28, 29, 29]
 ```
 
-2026-10-29 20 → 2026-12-01 29（+9）
+2026-10-30 22 → 2026-12-02 29（+7）
 
 
 ---

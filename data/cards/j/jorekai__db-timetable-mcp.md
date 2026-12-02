@@ -1,6 +1,6 @@
 # jorekai/db-timetable-mcp
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/jorekai/db-timetable-mcp) · [官网](https://db-timetable-mcp-web.vercel.app/de) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jorekai/db-timetable-mcp) · [官网](https://db-timetable-mcp-web.vercel.app/de) · 个人维护
 
 **接入德铁时刻表 API 的 MCP 服务器，供 LLM 查询车站班次**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jorekai/db-timetable-mcp 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-10-29 17 → 2026-12-01 18（+1）
+2026-10-30 17 → 2026-12-02 18（+1）
 
 
 ---

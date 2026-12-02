@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noahgift/kubernetes-hello-world-python-flask 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-01"]
+    x-axis ["2026-11-25", "2026-12-02"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-25 38 → 2026-12-01 38（+0）
+2026-11-25 38 → 2026-12-02 38（+0）
 
 
 ---

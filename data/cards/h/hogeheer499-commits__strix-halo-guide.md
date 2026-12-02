@@ -1,10 +1,10 @@
 # hogeheer499-commits/strix-halo-guide
 
-⭐ 374 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
+⭐ 375 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
-**面向 Strix Halo 设备的本地 LLM 安装脚本与实测基准指南**
+**AMD Strix Halo 本地 LLM 部署脚本与实测基准指南**
 
-针对 AMD Ryzen AI MAX+ 395（128GB 统一内存）设备的本地 LLM 部署指南与基准数据集：提供六步 Quick Start 与 setup.sh 脚本（修改 GRUB 启动参数、升级 Mesa/RADV、配置 Ollama Vulkan 环境变量），附带 boot/answer 检查脚本验证模型是否 100% 跑在 GPU 上。基准行均为单流实测并附原始日志；社区结果独立收录，覆盖 13 台不同 OEM 设备，并给出 RPC、MTP、IOMMU 等经验规则。限制：脚本仅适用于 Ubuntu 24.04、120–136GiB 内存机型，无自动回滚。
+面向 AMD Ryzen AI MAX+ 395（Strix Halo，128GB 统一内存）主机的本地 LLM 部署指南：提供一键 setup.sh 脚本（修改 GRUB 启动参数、升级 Mesa/RADV、配置 Ollama Vulkan 环境变量），附带 boot/answer 两步校验脚本，以及 llama-bench 直测的单流生成速度基准表。数据来自一台 Beelink GTR9 Pro 与 13 台社区系统的证据汇总，覆盖 Vulkan/RADV、ROCm RPC、MTP 推测解码等路径。限制：脚本仅支持 128GB 内存 + Ubuntu 24.04，无自动回滚，全新硬件完整安装尚未验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 128GB 机型的一键 setup.sh 与 boot/answer 自动检查脚本
-- 基准行附原始日志，单流直测 llama-bench
-- 收录 13 台 Strix Halo 系统的社区实测数据
-- 总结 RPC、MTP/投机解码、IOMMU 策略等经验规则
+- 一键 setup 脚本配置 Ollama Vulkan 并含启动与已知答案校验
+- 基于 llama-bench 的单流基准：gpt-oss-120b 55.6 t/s 等实测行
+- 汇总 13 台 Strix Halo 系统的社区实测与踩坑经验
+- 维护者有 13 个开源项目的 19 个上游 PR 被合并
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上把 Qwen 等模型配置为 100% GPU 运行
-- 购机前按 RAM 大小与任务选择合适模型
-- 排查 Vulkan/CPU fallback 等部署问题
+- 在 Strix Halo 迷你主机上部署本地 LLM 并确认模型跑满 GPU
+- 选购前按 RAM 容量和任务挑选模型与配置
+- 排查 llama.cpp 批量参数、散热、IOMMU 等性能问题
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "hogeheer499-commits/strix-halo-guide 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 362 --> 375
-    line [366, 367, 363, 370, 372, 373, 372, 373, 374, 373, 374, 374]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 362 --> 376
+    line [366, 367, 363, 370, 372, 373, 372, 373, 374, 373, 374, 375]
 ```
 
-2026-10-29 366 → 2026-12-01 374（+8）
+2026-10-30 366 → 2026-12-02 375（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a7c986093368` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `c912cdcb41b0` · [字段定义](../../DATASET.md)*

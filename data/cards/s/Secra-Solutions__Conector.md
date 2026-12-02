@@ -1,6 +1,6 @@
 # Secra-Solutions/Conector
 
-⭐ 6 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Secra-Solutions/Conector) · [官网](https://secra.es) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管 MCP 网关：一次接入 1,178 个应用供 47 个 AI agent 调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

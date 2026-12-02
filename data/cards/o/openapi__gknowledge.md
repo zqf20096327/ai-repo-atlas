@@ -1,6 +1,6 @@
 # openapi/gknowledge
 
-⭐ 30 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/openapi/gknowledge) · [官网](https://openapi.github.io/gknowledge) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/openapi/gknowledge) · [官网](https://openapi.github.io/gknowledge) · 组织维护 · 中文 README
 
 **GNOME 原生桌面应用：把文档变成 LLM 持续维护的链接知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openapi/gknowledge 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 23 --> 31
-    line [26, 27, 28, 24, 28, 29, 30, 30]
+    title "openapi/gknowledge 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 23 --> 32
+    line [27, 28, 24, 28, 29, 30, 31]
 ```
 
-2026-10-29 26 → 2026-12-01 30（+4）
+2026-10-30 27 → 2026-12-02 31（+4）
 
 
 ---

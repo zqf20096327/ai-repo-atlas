@@ -1,6 +1,6 @@
 # nosqlnull/ChatGPT-SparkAi
 
-⭐ 64 · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/nosqlnull/ChatGPT-SparkAi) · [官网](https://docs.sparkaigc.com) · 组织维护 · 中文 README
+⭐ 65 · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/nosqlnull/ChatGPT-SparkAi) · [官网](https://docs.sparkaigc.com) · 组织维护 · 中文 README
 
 **可私有化部署的一站式 AIGC 商业系统：AI 对话/绘画/视频/智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nosqlnull/ChatGPT-SparkAi 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-11", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 59 --> 66
-    line [60, 61, 63, 64, 65, 64, 64]
+    line [60, 61, 63, 64, 65, 64, 65]
 ```
 
-2026-10-29 60 → 2026-12-01 64（+4）
+2026-10-30 60 → 2026-12-02 65（+5）
 
 
 ---

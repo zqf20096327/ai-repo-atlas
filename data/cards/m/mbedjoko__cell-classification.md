@@ -1,6 +1,6 @@
 # mbedjoko/cell-classification
 
-⭐ 13 · Jupyter Notebook · 推送 2026-02-10 · [GitHub](https://github.com/mbedjoko/cell-classification) · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-11-29 · [GitHub](https://github.com/mbedjoko/cell-classification) · 个人维护
 
 **细胞图像分类教学 notebook：从预处理到模型评估的完整流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mbedjoko/cell-classification 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-30 13 → 2026-12-01 13（+0）
+2026-11-30 13 → 2026-12-02 13（+0）
 
 
 ---

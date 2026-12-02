@@ -1,10 +1,10 @@
 # Mars-Sea/dsh-commandcode-provider
 
-⭐ 494 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
+⭐ 495 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
 
-**为 dsh 接入 Command Code 模型的 provider 插件**
+**为 dsh 提供 Command Code 模型接入的插件**
 
-非官方的 DeepSeek Harness (dsh) LLM provider 插件，从 pi-commandcode-provider 移植，通过 `dsh plugin add` 安装后注册 `commandcode` provider 路由。提供实时模型目录（含套餐档位、FREE 徽章、峰/谷时段、图像支持与上下文窗口标注）、多账户轮换与专用模型路由、浏览器登录与配额面板、会话成本估算、reasoning effort 档位与图像输入、经 Command Code 端点的 web_search、可选 ZDR 路由。需自有 Command Code 账户/密钥，Node.js 24.9+，适配 dsh 0.2.2-rc.1 起的版本线。
+非官方的 DeepSeek Harness（dsh）LLM provider 插件，从 pi-commandcode-provider 移植。通过一条 `dsh plugin add` 命令注册 `commandcode` provider 路由并接入实时模型目录；功能包括多账户轮换与额度交接、浏览器授权登录、计划层级与免费模型标注、峰值/谷时定价倒计时、会话成本估算、ZDR 路由开关、图片输入与推理强度选择。同时支持 Web 与 dsh-TUI 两种 profile 安装，社区维护，需自备 Command Code 账户与 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 带套餐档位与上下文窗口标注的实时模型目录
-- 多账户轮换、固定偏好账户与专用模型路由
-- /commandcode 用量仪表盘与会话成本估算
-- reasoning effort 选择与 Vision 模型图像输入
+- 一条 dsh plugin 命令注册 commandcode provider 与实时模型目录
+- 多账户自动轮换：额度用尽切换到下一账户，可固定偏好账户
+- 带计划层级、FREE 徽章、峰值定价与上下文窗口标注的模型选择器
+- 支持浏览器授权登录、ZDR 路由与图片输入
 
 ## 适用场景
 
-- 在 dsh 中使用 Command Code 订阅的 DeepSeek 模型
-- 多个 Command Code 账户间自动切换以应对用量上限
-- 在终端 UI 中按套餐档位挑选并管理可见模型
-- 跟踪各会话/日期范围的 token 与成本
+- 在 dsh 的 Web 界面或终端 UI 中接入 Command Code 模型
+- 多个 Command Code 订阅间自动轮换使用额度
+- 按计划层级与免费模型筛选可选模型
 
 ## 场景标签
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "Mars-Sea/dsh-commandcode-provider 星数(近 18 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 427 --> 500
-    line [443, 445, 447, 433, 465, 473, 474, 477, 482, 483, 486, 487, 488, 489, 490, 491, 494, 494]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 427 --> 501
+    line [443, 445, 447, 433, 465, 473, 474, 477, 482, 483, 486, 487, 488, 489, 490, 491, 494, 495]
 ```
 
-2026-10-29 443 → 2026-12-01 494（+51）
+2026-10-30 443 → 2026-12-02 495（+52）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `6b03d7002644` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `5e1e31c221ad` · [字段定义](../../DATASET.md)*

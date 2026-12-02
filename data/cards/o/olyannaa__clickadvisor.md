@@ -1,6 +1,6 @@
 # olyannaa/clickadvisor
 
-⭐ 18 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/olyannaa/clickadvisor) · [官网](https://clickadvisor.lovable.app) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/olyannaa/clickadvisor) · [官网](https://clickadvisor.lovable.app) · 个人维护 · 中文 README
 
 **ClickHouse SQL 性能分析与规则引擎 CLI，含 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "olyannaa/clickadvisor 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 18（+0）
 
 
 ---

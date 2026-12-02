@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mochamad-Rizky/tradingview-desktop-mcp 星数(近 4 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    title "Mochamad-Rizky/tradingview-desktop-mcp 星数(近 3 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5, 5]
 ```
 
-2026-10-27 3 → 2026-12-01 5（+2）
+2026-10-28 4 → 2026-12-02 5（+1）
 
 
 ---

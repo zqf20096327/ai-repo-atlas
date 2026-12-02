@@ -1,6 +1,6 @@
 # sonuoffsec/AI-Security-Hub
 
-⭐ 19 · MIT · 推送 2026-06-14 · [GitHub](https://github.com/sonuoffsec/AI-Security-Hub) · 个人维护
+⭐ 20 · MIT · 推送 2026-06-14 · [GitHub](https://github.com/sonuoffsec/AI-Security-Hub) · 个人维护
 
 **AI/LLM/Agent/MCP 安全资源库：payload、速查表、实验与 CTF**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sonuoffsec/AI-Security-Hub 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-01"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-22", "2026-12-02"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-22 19 → 2026-12-01 19（+0）
+2026-11-22 19 → 2026-12-02 20（+1）
 
 
 ---

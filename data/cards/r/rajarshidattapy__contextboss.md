@@ -1,6 +1,6 @@
 # rajarshidattapy/contextboss
 
-⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rajarshidattapy/contextboss) · [官网](https://contextboss.vercel.app) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rajarshidattapy/contextboss) · [官网](https://contextboss.vercel.app) · 个人维护
 
 **为 agent 管理上下文窗口预算的 Python 库与 MCP 服务器**
 
@@ -46,12 +46,12 @@ ContextBoss 将上下文窗口当作预算管理：把 system、task、memory、
 ```mermaid
 xychart-beta
     title "rajarshidattapy/contextboss 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-26", "2026-12-02"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-26 4 → 2026-12-01 4（+0）
+2026-11-26 4 → 2026-12-02 5（+1）
 
 
 ---

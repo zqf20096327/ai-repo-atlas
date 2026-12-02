@@ -1,6 +1,6 @@
 # OpenADMET/openadmet-models
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/OpenADMET/openadmet-models) · [官网](https://docs.openadmet.org/en/latest/) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/OpenADMET/openadmet-models) · [官网](https://docs.openadmet.org/en/latest/) · 组织维护
 
 **面向 ADMET 预测任务的机器学习建模工具库**
 
@@ -44,12 +44,12 @@ openadmet-models 提供 OpenADMET 项目中机器学习架构与训练流程的�
 ```mermaid
 xychart-beta
     title "OpenADMET/openadmet-models 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-12-02"]
     y-axis "stars" 60 --> 64
     line [62, 61, 63, 62, 63, 63]
 ```
 
-2026-10-29 62 → 2026-12-01 63（+1）
+2026-10-30 62 → 2026-12-02 63（+1）
 
 
 ---

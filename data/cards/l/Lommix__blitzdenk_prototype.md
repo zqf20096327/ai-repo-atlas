@@ -1,6 +1,6 @@
 # Lommix/blitzdenk_prototype
 
-⭐ 16 · Rust · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Lommix/blitzdenk_prototype) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Lommix/blitzdenk_prototype) · 个人维护
 
 **Rust 终端多模型 AI 编码代理（原型，已冻结开发）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lommix/blitzdenk_prototype 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 15（-1）
 
 
 ---

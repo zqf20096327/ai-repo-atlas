@@ -1,6 +1,6 @@
 # xai-org/community-writer
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/xai-org/community-writer) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/xai-org/community-writer) · 组织维护
 
 **为 X Community Notes 自动起草事实核查笔记的 AI 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xai-org/community-writer 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-29", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-29 10 → 2026-12-01 10（+0）
+2026-11-29 10 → 2026-12-02 11（+1）
 
 
 ---

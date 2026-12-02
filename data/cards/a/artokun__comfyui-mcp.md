@@ -1,10 +1,10 @@
 # artokun/comfyui-mcp
 
-⭐ 967 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 组织维护
+⭐ 971 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 组织维护
 
-**用任意 LLM 通过 MCP 驱动 ComfyUI 的本地控制平面**
+**用任意 LLM 通过自然语言操控 ComfyUI 的 MCP 服务与侧边栏 Agent**
 
-一个 MCP server 与 ComfyUI 侧栏 agent 的组合：读取本地已装模型与节点、逐节点编写与编辑画布 graph、运行工作流并迭代生成图像/视频/音频，另提供模型与自定义节点管理、故障诊断和 42 个技能。支持 Claude 订阅、ChatGPT、Gemini、Ollama 本地模型及任一 OpenAI 兼容端点，同一套工具覆盖本地/局域网/VPS/Comfy Cloud 部署形态。以 npm 包分发，无需 clone 仓库，依赖已安装的 ComfyUI。
+为 ComfyUI 提供 MCP 服务器与侧边栏 Agent 面板：按自然语言生成图像、视频与音频，逐节点编写和修改实时工作流图，管理模型与自定义节点，并运行/迭代工作流。支持 Claude、ChatGPT、Gemini、本地 Ollama 或任意 OpenAI 兼容端点；内置 38 个 MCP 工具、42 个 AI 技能、56 个安装包、4 个自主 Agent 与 VRAM 看门狗等钩子。默认以 stdio 运行，可经 --tunnel 暴露为带鉴权的 HTTP 服务；目标为本地自托管 ComfyUI，也支持 LAN/VPS/RunPod/Comfy Cloud。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 38 个 MCP 工具 + 4 个自治 agent + 3 个 hooks（VRAM watchdog、保存警告、任务完成通知）
-- 42 个内置技能：Flux/WAN/LTX 等模型指南、模型注册表、Civitai、节点编写
-- 自然语言编辑实时 ComfyUI graph，支持 rewind/rollback 与多标签
-- 56 个一键安装包（installer packs），manifest 驱动并带 CI 校验
+- 38 个 MCP 工具与 42 个模型族技能（Flux/WAN/Qwen/ERNIE 等）
+- 自然语言逐节点编辑实时 ComfyUI 图，支持回滚与多标签
+- LLM Arena 在真实 ComfyUI 任务上对各模型打分
+- VRAM 看门狗在执行前检查 GPU 剩余显存并告警
 
 ## 适用场景
 
-- 用自然语言让 agent 搭建并执行 ComfyUI 图像生成工作流
-- 在 RunPod/VPS 上远程驱动本地机器上的 agent 操作云端 ComfyUI
-- 批量扫参生成并对比、可视化与 diff 工作流
-- 诊断工作流失败原因并修复自定义节点问题
+- 用本地 Ollama 离线驱动 ComfyUI 生成图片
+- 让 Agent 自动搭建并调试失败的工作流
+- 对 cfg/sampler/seed 等参数做批量扫描生成
+- 远程从本机操控 RunPod 或局域网内的 ComfyUI
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12: **The local-first, agent-native control plane for ComfyUI.** An MCP server plus a live sidebar agent that generates
+> L65: **More than a bridge.** Most ComfyUI MCP servers are thin connectors. They forward a prompt and hand back an image.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "artokun/comfyui-mcp 星数(近 24 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 851 --> 977
-    line [876, 879, 880, 882, 861, 899, 910, 919, 924, 928, 931, 932, 935, 938, 943, 944, 947, 952, 957, 960, 961, 965, 967, 967]
+    title "artokun/comfyui-mcp 星数(近 23 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 850 --> 982
+    line [879, 880, 882, 861, 899, 910, 919, 924, 928, 931, 932, 935, 938, 943, 944, 947, 952, 957, 960, 961, 965, 967, 971]
 ```
 
-2026-10-29 876 → 2026-12-01 967（+91）
+2026-10-30 879 → 2026-12-02 971（+92）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `af351d3025fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 low · 依据 README sha `3fcbc446f699` · [字段定义](../../DATASET.md)*

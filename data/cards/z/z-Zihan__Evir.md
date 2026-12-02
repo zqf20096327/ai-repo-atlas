@@ -1,6 +1,6 @@
 # z-Zihan/Evir
 
-⭐ 11 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/z-Zihan/Evir) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/z-Zihan/Evir) · 个人维护 · 中文 README
 
 **本地优先 BYOM 桌面项目 Agent：自带模型读改运行验证代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "z-Zihan/Evir 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

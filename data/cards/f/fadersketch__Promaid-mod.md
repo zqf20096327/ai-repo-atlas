@@ -1,6 +1,6 @@
 # fadersketch/Promaid-mod
 
-⭐ 35 · Java · MIT · 推送 2026-10-30 · [GitHub](https://github.com/fadersketch/Promaid-mod) · 个人维护 · 中文 README
+⭐ 35 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fadersketch/Promaid-mod) · 个人维护 · 中文 README
 
 **车万女仆扩展模组：战斗/生产调度加可选 LLM 对话与记忆**
 
@@ -46,12 +46,12 @@ Minecraft 1.20.1 Forge / 1.21.1 NeoForge 模组，为《车万女仆》TLM 增�
 ```mermaid
 xychart-beta
     title "fadersketch/Promaid-mod 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-22", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-22", "2026-12-02"]
     y-axis "stars" 29 --> 36
     line [31, 30, 32, 33, 34, 35, 35]
 ```
 
-2026-10-29 31 → 2026-12-01 35（+4）
+2026-10-30 31 → 2026-12-02 35（+4）
 
 
 ---

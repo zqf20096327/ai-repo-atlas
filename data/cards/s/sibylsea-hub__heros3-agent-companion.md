@@ -1,6 +1,6 @@
 # sibylsea-hub/heros3-agent-companion
 
-⭐ 5 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/sibylsea-hub/heros3-agent-companion) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/sibylsea-hub/heros3-agent-companion) · 个人维护 · 中文 README
 
 **让 AI agent 陪你玩英雄无敌3（VCMI）的游戏 mod**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sibylsea-hub/heros3-agent-companion 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-10-29 5 → 2026-12-01 5（+0）
+2026-10-30 5 → 2026-12-02 6（+1）
 
 
 ---

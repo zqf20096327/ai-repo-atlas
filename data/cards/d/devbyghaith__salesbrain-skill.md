@@ -1,6 +1,6 @@
 # devbyghaith/salesbrain-skill
 
-⭐ 3 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/devbyghaith/salesbrain-skill) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/devbyghaith/salesbrain-skill) · 个人维护
 
 **给 AI agent 提供证据分级的销售判断技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devbyghaith/salesbrain-skill 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-10", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-01 3（+0）
+2026-11-10 3 → 2026-12-02 4（+1）
 
 
 ---

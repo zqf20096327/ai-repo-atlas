@@ -1,6 +1,6 @@
 # visionpilot-project/VisionPilot
 
-⭐ 44 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 组织维护
 
 **自动驾驶仿真感知平台：车道/目标检测与控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "visionpilot-project/VisionPilot 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-29", "2026-12-02"]
     y-axis "stars" 40 --> 45
     line [41, 42, 43, 44, 44]
 ```
 
-2026-10-29 41 → 2026-12-01 44（+3）
+2026-10-30 41 → 2026-12-02 44（+3）
 
 
 ---

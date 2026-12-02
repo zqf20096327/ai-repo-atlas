@@ -1,6 +1,6 @@
 # Mirantis/prism
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://docs.lenshq.io/prism-agent/) · 组织维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://docs.lenshq.io/prism-agent/) · 组织维护
 
 **自托管企业 AI Agent：对话结束后仍持续记忆与执行任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mirantis/prism 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 20 --> 26
-    line [21, 24, 25, 25]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 20 --> 34
+    line [21, 24, 25, 33]
 ```
 
-2026-11-27 21 → 2026-12-01 25（+4）
+2026-11-27 21 → 2026-12-02 33（+12）
 
 
 ---

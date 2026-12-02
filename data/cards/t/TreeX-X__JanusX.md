@@ -1,6 +1,6 @@
 # TreeX-X/JanusX
 
-⭐ 163 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/TreeX-X/JanusX) · [官网](https://treex-x.github.io/JanusX/) · 个人维护 · 中文 README
+⭐ 164 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/TreeX-X/JanusX) · [官网](https://treex-x.github.io/JanusX/) · 个人维护 · 中文 README
 
 **把项目、终端与 AI 编程 CLI 放进同一桌面工作区的 Electron 应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TreeX-X/JanusX 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "TreeX-X/JanusX 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 155 --> 165
-    line [163, 164, 156, 163, 163]
+    line [164, 156, 163, 164]
 ```
 
-2026-10-29 163 → 2026-12-01 163（+0）
+2026-10-30 164 → 2026-12-02 164（+0）
 
 
 ---

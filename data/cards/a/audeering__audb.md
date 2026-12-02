@@ -1,6 +1,6 @@
 # audeering/audb
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/audeering/audb) · [官网](https://audeering.github.io/audb/) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/audeering/audb) · [官网](https://audeering.github.io/audb/) · 组织维护
 
 **音频/视频标注数据集的版本管理与分发库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "audeering/audb 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 37（+0）
 
 
 ---

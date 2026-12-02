@@ -1,6 +1,6 @@
 # yuruotong1/xbrain
 
-⭐ 46 · Python · 推送 2025-12-05 · [GitHub](https://github.com/yuruotong1/xbrain) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **极简智能体开发框架：装饰器接入 Function Call**
 

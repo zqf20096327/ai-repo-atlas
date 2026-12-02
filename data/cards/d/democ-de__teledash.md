@@ -1,6 +1,6 @@
 # democ-de/teledash
 
-⭐ 19 · 推送 2025-12-04 · [GitHub](https://github.com/democ-de/teledash) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向研究与调查的 Telegram 内容搜索分析 Web 应用**
 

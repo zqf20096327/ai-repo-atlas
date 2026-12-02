@@ -1,6 +1,6 @@
 # imu-useful/hi-shell
 
-⭐ 12 · QML · GPL-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/imu-useful/hi-shell) · [官网](https://t.me/tux_emp) · 个人维护
+⭐ 13 · QML · GPL-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/imu-useful/hi-shell) · [官网](https://t.me/tux_emp) · 个人维护
 
 **面向 Hyprland 的 Material 3 桌面 shell，内置 AI 聊天**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "imu-useful/hi-shell 星数(近 7 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 2 --> 13
-    line [3, 5, 6, 9, 11, 12, 12]
+    title "imu-useful/hi-shell 星数(近 6 点)"
+    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 4 --> 14
+    line [5, 6, 9, 11, 12, 13]
 ```
 
-2026-10-27 3 → 2026-12-01 12（+9）
+2026-10-28 5 → 2026-12-02 13（+8）
 
 
 ---

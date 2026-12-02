@@ -1,6 +1,6 @@
 # rohitg00/awesome-ai-apps
 
-⭐ 850 · HTML · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/rohitg00/awesome-ai-apps) · [官网](https://aiengineeringfromscratch.com) · 个人维护
+⭐ 852 · HTML · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/rohitg00/awesome-ai-apps) · [官网](https://aiengineeringfromscratch.com) · 个人维护
 
 **实用 AI agent 与 LLM 应用集合（5 类完整示例）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rohitg00/awesome-ai-apps 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 843 --> 852
-    line [847, 844, 848, 851, 850, 851, 850, 849, 850, 850]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 843 --> 853
+    line [847, 844, 848, 851, 850, 851, 850, 849, 850, 852]
 ```
 
-2026-10-29 847 → 2026-12-01 850（+3）
+2026-10-30 847 → 2026-12-02 852（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A
 
-⭐ 3 · Python · 推送 2026-11-09 · [GitHub](https://github.com/dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A) · 组织维护
+⭐ 3 · Python · 推送 2026-11-30 · [GitHub](https://github.com/dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A) · 组织维护
 
 **帝国理工深度学习期末课程作业材料与触觉数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dianzdd123/2026-2027-Deep-Learning-Final-Coursework-Part-A 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-01 3（+0）
+2026-11-29 3 → 2026-12-02 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SubmitGame/awesome-ai-game-dev-tools
 
-⭐ 95 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
+⭐ 96 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
 **游戏开发与逆向混改的 AI 工具清单（144 个活跃条目）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SubmitGame/awesome-ai-game-dev-tools 星数(近 16 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 43 --> 99
-    line [65, 68, 70, 71, 47, 78, 84, 85, 86, 88, 89, 90, 93, 94, 95, 95]
+    title "SubmitGame/awesome-ai-game-dev-tools 星数(近 15 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 43 --> 100
+    line [68, 70, 71, 47, 78, 84, 85, 86, 88, 89, 90, 93, 94, 95, 96]
 ```
 
-2026-10-29 65 → 2026-12-01 95（+30）
+2026-10-30 68 → 2026-12-02 96（+28）
 
 
 ---

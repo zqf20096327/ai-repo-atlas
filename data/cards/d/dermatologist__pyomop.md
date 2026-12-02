@@ -1,6 +1,6 @@
 # dermatologist/pyomop
 
-⭐ 69 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/dermatologist/pyomop) · [官网](https://nuchange.ca/2025/08/vibe-coding-fhir-to-omop-cdm.html?github) · 个人维护
+⭐ 69 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/dermatologist/pyomop) · [官网](https://nuchange.ca/2025/08/vibe-coding-fhir-to-omop-cdm.html?github) · 个人维护
 
 **OMOP 临床数据模型 Python 管理库，支持自然语言查询与 MCP**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dermatologist/pyomop 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-11", "2026-11-25", "2026-12-02"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 69]
 ```
 
-2026-10-29 67 → 2026-12-01 69（+2）
+2026-10-30 67 → 2026-12-02 69（+2）
 
 
 ---

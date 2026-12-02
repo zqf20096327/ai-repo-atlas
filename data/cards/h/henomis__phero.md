@@ -1,6 +1,6 @@
 # henomis/phero
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/henomis/phero) · [官网](http://simonevellei.com/phero/) · 个人维护
+⭐ 78 · Go · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/henomis/phero) · [官网](http://simonevellei.com/phero/) · 个人维护
 
 **Go 语言多智能体 AI 系统构建框架**
 
@@ -45,12 +45,12 @@ Go 语言多智能体框架，提供核心编排包（agent）、LLM 抽象层�
 ```mermaid
 xychart-beta
     title "henomis/phero 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 72 --> 78
-    line [74, 75, 73, 76, 77, 77]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 72 --> 79
+    line [74, 75, 73, 76, 77, 78]
 ```
 
-2026-10-29 74 → 2026-12-01 77（+3）
+2026-10-30 74 → 2026-12-02 78（+4）
 
 
 ---

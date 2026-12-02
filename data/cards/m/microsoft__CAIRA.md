@@ -1,6 +1,6 @@
 # microsoft/CAIRA
 
-⭐ 230 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/microsoft/CAIRA) · [官网](https://microsoft.github.io/CAIRA/) · 组织维护
+⭐ 229 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/microsoft/CAIRA) · [官网](https://microsoft.github.io/CAIRA/) · 组织维护
 
 **面向构建 Azure AI 方案的编码代理参考架构库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/CAIRA 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-29", "2026-11-26", "2026-12-02"]
     y-axis "stars" 228 --> 231
-    line [229, 230, 230]
+    line [229, 230, 229]
 ```
 
-2026-10-28 229 → 2026-12-01 230（+1）
+2026-10-29 229 → 2026-12-02 229（+0）
 
 
 ---

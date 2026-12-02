@@ -1,10 +1,10 @@
 # simple-agent-lab/RSIHub
 
-⭐ 391 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/simple-agent-lab/RSIHub) · 组织维护 · 中文 README
+⭐ 392 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/simple-agent-lab/RSIHub) · 组织维护 · 中文 README
 
-**给 agent 研究者提供的自进化实验框架：冻结评测器下做可审计改进**
+**面向 agent 自进化研究的可控实验框架：固定评估器+可溯源谱系**
 
-RSIHub 是一个文件式 agent 进化框架：在冻结评测器与声明式变异边界内，按 select→rollout→analyze→mutate→guardrail→evaluate→absorb 循环运行候选 agent，记录每次生成的改动谱系（archive.jsonl 与 Git 标签）使结果可复现可审计。评测阶段由框架持有、不可被 recipe 选择；operator 以子进程运行。面向 agent 构建者与研究者，提供 hill_climb/aevolve/ahe/gepa/hyperagents 等配方，实验在 Harbor 执行器上跑，需 Python 3.12+，可选 Docker 隔离。
+RSIHub 是一个基于文件的 agent 进化实验框架：候选 agent 在冻结的评估器上运行，每次变异限定在声明过的可变路径内，全部生成记录（父提交、评估记录、工件）写入 archive.jsonl 与 Git 标签，保证可复现与可审计。进化循环由 select→rollout→analyze→mutate→guardrail→evaluate→absorb 七阶段组成，评估阶段由框架控制而非配方可选。内置 hill_climb、aevolve、ahe、gepa、hyperagents 五种配方，所有试验在 Harbor 执行器上运行。需要 Python 3.12+，面向 agent 构建者与研究人员，目前为活跃原型阶段。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ RSIHub 是一个文件式 agent 进化框架：在冻结评测器与声明式变
 
 ## 能力要点
 
-- 冻结评测器与声明式可变面，防止候选 agent 改动评分契约
-- 七阶段进化循环，operator 以九个命名 stage 插入，recipe 免代码组合
-- 每次生成记录 parent commit、评测记录与工件到 archive.jsonl 与 Git 标签
-- evolve agent 支持外层 agent 驱动研究动作序列并保留会话笔记
+- 七阶段进化循环，评估器冻结且框架所有，配方不可干预评分
+- 可变路径声明 + guardrail 校验实际 diff 边界
+- 证据写入 archive.jsonl 与 Git 标签，报告可重算
+- 五种配方（hill_climb/aevolve/ahe/gepa/hyperagents）可组合
 
 ## 适用场景
 
-- 在固定评测下比较不同 agent 进化策略（AHE/GEPA 等）
-- 改进 agent 的提示词、技能包、harness 与实现代码
-- 以 Codex 类模型为 mutate 算子在 Terminal-Bench 2 上跑进化实验
-- 用 evolve view 浏览实验的健康度、进度与逐次 trial 结果
+- 在固定评估下比较不同 agent 进化策略
+- 迭代改进 agent 的提示词、技能与 harness 代码
+- 对自改进实验做可复现的谱系追溯与审计
+- 以 Skill 为整体单元进化指令与校验脚本
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L66: RSIHub gives an agent a controlled way to improve itself. It runs candidate
-> L89: may be edited, and which evaluations admit a new generation. The framework owns
-> L91: on Harbor, which provides
+> L118: Evaluation is never a selectable operator — it stays framework-owned. See
+> L122: An outer agent can choose the research action sequence through `evolve agent`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "simple-agent-lab/RSIHub 星数(近 23 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 165 --> 411
-    line [271, 293, 304, 308, 309, 185, 342, 357, 358, 362, 365, 367, 368, 373, 374, 376, 377, 379, 382, 386, 390, 391, 391]
+    title "simple-agent-lab/RSIHub 星数(近 22 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 165 --> 412
+    line [293, 304, 308, 309, 185, 342, 357, 358, 362, 365, 367, 368, 373, 374, 376, 377, 379, 382, 386, 390, 391, 392]
 ```
 
-2026-10-29 271 → 2026-12-01 391（+120）
+2026-10-30 293 → 2026-12-02 392（+99）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `b8d256056605` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `66fffde1cf94` · [字段定义](../../DATASET.md)*

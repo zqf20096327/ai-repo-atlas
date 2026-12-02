@@ -1,6 +1,6 @@
 # TadMSTR/homelab-agent
 
-⭐ 46 · Shell · MIT · 推送 2026-11-24 · [GitHub](https://github.com/TadMSTR/homelab-agent) · 个人维护
+⭐ 46 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/TadMSTR/homelab-agent) · 个人维护
 
 **单服务器自托管多 Agent 平台参考构建：持久记忆与任务协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TadMSTR/homelab-agent 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 42 --> 47
     line [45, 46, 43, 46, 46]
 ```
 
-2026-10-29 45 → 2026-12-01 46（+1）
+2026-10-30 45 → 2026-12-02 46（+1）
 
 
 ---

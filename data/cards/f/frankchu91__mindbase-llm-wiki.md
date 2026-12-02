@@ -1,6 +1,6 @@
 # frankchu91/mindbase-llm-wiki
 
-⭐ 141 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/frankchu91/mindbase-llm-wiki) · [官网](https://frankchu91.github.io/mindbase-llm-wiki/) · 个人维护
+⭐ 142 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/frankchu91/mindbase-llm-wiki) · [官网](https://frankchu91.github.io/mindbase-llm-wiki/) · 个人维护
 
 **AI 自动维护个人 Markdown 维基的知识库工具**
 
@@ -45,13 +45,13 @@ Karpathy LLM Wiki 想法的开源实现：用户投入论文、文章、笔记�
 
 ```mermaid
 xychart-beta
-    title "frankchu91/mindbase-llm-wiki 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 134 --> 142
-    line [135, 136, 137, 135, 137, 138, 139, 140, 141, 141]
+    title "frankchu91/mindbase-llm-wiki 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 134 --> 143
+    line [136, 137, 135, 137, 138, 139, 140, 141, 142]
 ```
 
-2026-10-29 135 → 2026-12-01 141（+6）
+2026-10-30 136 → 2026-12-02 142（+6）
 
 
 ---

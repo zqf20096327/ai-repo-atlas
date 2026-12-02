@@ -1,6 +1,6 @@
 # alexrozanski/LlamaChat
 
-⭐ 1,500 · Swift · MIT · 推送 2026-06-17 · [GitHub](https://github.com/alexrozanski/LlamaChat) · [官网](https://llamachat.app) · 个人维护
+⭐ 1,499 · Swift · MIT · 推送 2026-06-17 · [GitHub](https://github.com/alexrozanski/LlamaChat) · [官网](https://llamachat.app) · 个人维护
 
 **在 Mac 上本地对话 LLaMA/Alpaca/GPT4All 模型的原生应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexrozanski/LlamaChat 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 1499 --> 1505
-    line [1504, 1503, 1504, 1503, 1502, 1501, 1500, 1500]
+    title "alexrozanski/LlamaChat 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 1498 --> 1505
+    line [1503, 1504, 1503, 1502, 1501, 1500, 1499]
 ```
 
-2026-10-29 1,504 → 2026-12-01 1,500（-4）
+2026-10-30 1,503 → 2026-12-02 1,499（-4）
 
 
 ---

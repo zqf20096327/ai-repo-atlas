@@ -1,6 +1,6 @@
 # vanyu0710/Varen-AI-CAD
 
-⭐ 66 · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/vanyu0710/Varen-AI-CAD) · [官网](https://vanyu0710.github.io/Varen-AI-CAD/) · 个人维护 · 中文 README
+⭐ 67 · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/vanyu0710/Varen-AI-CAD) · [官网](https://vanyu0710.github.io/Varen-AI-CAD/) · 个人维护 · 中文 README
 
 **面向机械工程师的 AI CAD 建模 Agent，一句话生成可复核装配**
 
@@ -46,12 +46,12 @@ Varen CAD 是面向概念设计与快速原型的 AI CAD 建模 Agent：接收�
 ```mermaid
 xychart-beta
     title "vanyu0710/Varen-AI-CAD 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-01"]
-    y-axis "stars" 58 --> 67
-    line [64, 65, 59, 65, 64, 65, 66, 66]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-12-02"]
+    y-axis "stars" 58 --> 68
+    line [64, 65, 59, 65, 64, 65, 66, 67]
 ```
 
-2026-10-29 64 → 2026-12-01 66（+2）
+2026-10-30 64 → 2026-12-02 67（+3）
 
 
 ---

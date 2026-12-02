@@ -1,6 +1,6 @@
 # dolphin-creator/VideoContext-Engine
 
-⭐ 40 · Python · 推送 2025-12-04 · [GitHub](https://github.com/dolphin-creator/VideoContext-Engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地视频理解微服务：场景切分+Whisper 转录+Qwen3-VL 描述**
 

@@ -1,6 +1,6 @@
 # hyperjumptech/grule-rule-engine
 
-⭐ 2,539 · Go · NOASSERTION · 推送 2026-02-10 · [GitHub](https://github.com/hyperjumptech/grule-rule-engine) · 组织维护
+⭐ 2,540 · Go · NOASSERTION · 推送 2026-02-10 · [GitHub](https://github.com/hyperjumptech/grule-rule-engine) · 组织维护
 
 **Go 语言的规则引擎库：以 DSL 声明业务规则并执行推理**
 
@@ -46,12 +46,12 @@ Grule 是用 Go 编写的规则引擎库，受 JBOSS Drools 启发但更简化�
 ```mermaid
 xychart-beta
     title "hyperjumptech/grule-rule-engine 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 2532 --> 2540
-    line [2534, 2533, 2534, 2536, 2537, 2539, 2539]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 2532 --> 2541
+    line [2534, 2533, 2534, 2536, 2537, 2539, 2540]
 ```
 
-2026-10-29 2,534 → 2026-12-01 2,539（+5）
+2026-10-30 2,534 → 2026-12-02 2,540（+6）
 
 
 ---

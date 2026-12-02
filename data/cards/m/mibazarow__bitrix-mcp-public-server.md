@@ -1,6 +1,6 @@
 # mibazarow/bitrix-mcp-public-server
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/mibazarow/bitrix-mcp-public-server) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/mibazarow/bitrix-mcp-public-server) · 个人维护
 
 **为 AI 代理提供 Bitrix Framework 代码与文档查询的自托管 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mibazarow/bitrix-mcp-public-server 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-18", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-18 3 → 2026-12-01 3（+0）
+2026-11-18 3 → 2026-12-02 4（+1）
 
 
 ---

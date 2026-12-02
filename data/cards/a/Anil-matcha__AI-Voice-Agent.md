@@ -1,6 +1,6 @@
 # Anil-matcha/AI-Voice-Agent
 
-⭐ 47 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Anil-matcha/AI-Voice-Agent) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Anil-matcha/AI-Voice-Agent) · 个人维护
 
 **自托管的 AI 语音通话代理，实时接听与回应语音电话**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/AI-Voice-Agent 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 41 --> 48
-    line [42, 45, 46, 47, 47]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 41 --> 49
+    line [42, 45, 46, 47, 48]
 ```
 
-2026-10-29 42 → 2026-12-01 47（+5）
+2026-10-30 42 → 2026-12-02 48（+6）
 
 
 ---

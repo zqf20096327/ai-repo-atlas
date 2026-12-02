@@ -1,6 +1,6 @@
 # ZethWang/CreativeBench
 
-⭐ 75 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/ZethWang/CreativeBench) · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/ZethWang/CreativeBench) · 组织维护
 
 **创造性代码生成的基准与数据合成框架（论文官方代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZethWang/CreativeBench 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 73 --> 76
+    line [75, 74]
 ```
 
-2026-10-29 75 → 2026-12-01 75（+0）
+2026-10-30 75 → 2026-12-02 74（-1）
 
 
 ---

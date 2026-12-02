@@ -1,6 +1,6 @@
 # foomakers/pair
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/foomakers/pair) · [官网](https://pair.foomakers.com) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/foomakers/pair) · [官网](https://pair.foomakers.com) · 组织维护
 
 **为 AI 编码助手提供团队知识库与技能的开发流程层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "foomakers/pair 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-01 11（+1）
+2026-11-23 10 → 2026-12-02 11（+1）
 
 
 ---

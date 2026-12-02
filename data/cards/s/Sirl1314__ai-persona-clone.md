@@ -1,6 +1,6 @@
 # Sirl1314/ai-persona-clone
 
-⭐ 3 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Sirl1314/ai-persona-clone) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Sirl1314/ai-persona-clone) · 个人维护 · 中文 README
 
 **自托管个人 AI 分身：聊天记录训练出风格化对话智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sirl1314/ai-persona-clone 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-01 3（+0）
+2026-11-26 3 → 2026-12-02 4（+1）
 
 
 ---

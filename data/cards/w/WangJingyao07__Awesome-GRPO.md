@@ -1,6 +1,6 @@
 # WangJingyao07/Awesome-GRPO
 
-⭐ 292 · Python · 推送 2026-11-12 · [GitHub](https://github.com/WangJingyao07/Awesome-GRPO) · 个人维护
+⭐ 291 · Python · 推送 2026-11-12 · [GitHub](https://github.com/WangJingyao07/Awesome-GRPO) · 个人维护
 
 **面向 LLM 强化微调研究者的 GRPO 及其变体实现与论文合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WangJingyao07/Awesome-GRPO 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 291 --> 293
-    line [292, 292]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 290 --> 293
+    line [292, 291]
 ```
 
-2026-10-29 292 → 2026-12-01 292（+0）
+2026-10-30 292 → 2026-12-02 291（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # deepseek-ai/clangd-ascend
 
-⭐ 40 · C++ · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/deepseek-ai/clangd-ascend) · 组织维护 · 中文 README
+⭐ 41 · C++ · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/deepseek-ai/clangd-ascend) · 组织维护 · 中文 README
 
 **为 AscendC 算子开发定制的 clangd 语言服务器**
 
@@ -46,12 +46,12 @@ deepseek-ai 维护的 clangd 定制版本，面向华为昇腾 AscendC 算子（
 ```mermaid
 xychart-beta
     title "deepseek-ai/clangd-ascend 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 32 --> 41
-    line [34, 33, 34, 35, 36, 38, 39, 40, 40]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 32 --> 42
+    line [34, 33, 34, 35, 36, 38, 39, 40, 41]
 ```
 
-2026-10-29 34 → 2026-12-01 40（+6）
+2026-10-30 34 → 2026-12-02 41（+7）
 
 
 ---

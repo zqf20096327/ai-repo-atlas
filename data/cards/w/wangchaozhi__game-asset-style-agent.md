@@ -1,6 +1,6 @@
 # wangchaozhi/game-asset-style-agent
 
-⭐ 7 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wangchaozhi/game-asset-style-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向游戏开发者的风格一致素材生成 Web 应用：Claude 审核批量出图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

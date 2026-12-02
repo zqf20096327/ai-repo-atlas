@@ -1,6 +1,6 @@
 # weirdstuff-dev/openheim
 
-⭐ 10 · Rust · MIT · 推送 2026-11-29 · [GitHub](https://github.com/weirdstuff-dev/openheim) · [官网](https://openheim.io) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/weirdstuff-dev/openheim) · [官网](https://openheim.io) · 个人维护
 
 **多 provider 的开源 Rust AI agent 运行时，随处运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "weirdstuff-dev/openheim 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-10 10 → 2026-12-01 10（+0）
+2026-11-10 10 → 2026-12-02 10（+0）
 
 
 ---

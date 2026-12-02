@@ -1,6 +1,6 @@
 # d-wwei/great-writer
 
-⭐ 26 · Shell · MIT · 推送 2026-04-14 · [GitHub](https://github.com/d-wwei/great-writer) · 个人维护 · 中文 README
+⭐ 27 · Shell · MIT · 推送 2026-04-14 · [GitHub](https://github.com/d-wwei/great-writer) · 个人维护 · 中文 README
 
 **装在 AI agent 上的写作技能：9 模式 6 阶段管线产出去 AI 腔文稿**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d-wwei/great-writer 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-10-29 24 → 2026-12-01 26（+2）
+2026-10-30 24 → 2026-12-02 27（+3）
 
 
 ---

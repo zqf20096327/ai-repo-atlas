@@ -1,6 +1,6 @@
 # imlrz/DeepResearch-Bench-II
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/imlrz/DeepResearch-Bench-II) · [官网](https://arxiv.org/abs/2601.08536) · 组织维护 · 中文 README
+⭐ 105 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/imlrz/DeepResearch-Bench-II) · [官网](https://arxiv.org/abs/2601.08536) · 组织维护 · 中文 README
 
 **面向深度研究 agent 的专家报告 rubric 评测基准与评测管线**
 
@@ -47,12 +47,12 @@ DeepResearch Bench II 仓库包含两部分：基于 132 篇专家撰写的 CC B
 ```mermaid
 xychart-beta
     title "imlrz/DeepResearch-Bench-II 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 95 --> 105
-    line [99, 96, 98, 99, 100, 101, 102, 103, 104, 104]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 95 --> 106
+    line [99, 96, 98, 99, 100, 101, 102, 103, 104, 105]
 ```
 
-2026-10-29 99 → 2026-12-01 104（+5）
+2026-10-30 99 → 2026-12-02 105（+6）
 
 
 ---

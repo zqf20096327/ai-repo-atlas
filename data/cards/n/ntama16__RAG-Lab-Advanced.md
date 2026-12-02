@@ -1,6 +1,6 @@
 # ntama16/RAG-Lab-Advanced
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/ntama16/RAG-Lab-Advanced) · [官网](https://ntama16.github.io/raglab-tour/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/ntama16/RAG-Lab-Advanced) · [官网](https://ntama16.github.io/raglab-tour/) · 个人维护
 
 **本地 RAG 实验室：逐阶段追踪从查询到带引用答案的全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ntama16/RAG-Lab-Advanced 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-01 3（+0）
+2026-11-26 3 → 2026-12-02 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-ppt
 
-⭐ 63 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-ppt) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/STARDUSTLC666/dsh-ppt) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 演示文稿插件：一键生成可编辑 PPTX**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-ppt 星数(近 11 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 36 --> 65
-    line [38, 41, 42, 43, 44, 47, 51, 52, 57, 63, 63]
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 35 --> 72
+    line [38, 41, 42, 43, 44, 47, 51, 52, 57, 63, 69]
 ```
 
-2026-11-18 38 → 2026-12-01 63（+25）
+2026-11-18 38 → 2026-12-02 69（+31）
 
 
 ---

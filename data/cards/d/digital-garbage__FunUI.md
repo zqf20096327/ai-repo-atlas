@@ -1,6 +1,6 @@
 # digital-garbage/FunUI
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/digital-garbage/FunUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 ComfyUI 后端的非线性视频编辑与生成浏览器工作室**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

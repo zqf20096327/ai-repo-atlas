@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RectangleStory/Superpowers_Multi_AI 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "RectangleStory/Superpowers_Multi_AI 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 75 --> 78
-    line [76, 77, 76, 77, 77]
+    line [77, 76, 77, 77]
 ```
 
-2026-10-29 76 → 2026-12-01 77（+1）
+2026-10-30 77 → 2026-12-02 77（+0）
 
 
 ---

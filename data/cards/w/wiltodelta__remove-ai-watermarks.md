@@ -1,10 +1,10 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,584 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,601 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**清除自生成图像/视频/音频中可见与隐性 AI 水印及来源元数据的工具**
+**去除自生成图像/视频/音频 AI 水印与溯源元数据的 Python 库**
 
-面向自生成内容的 AI 来源标记清理工具，以 Python 库、CLI 和 agent skill 三种形式提供。功能覆盖已知可见水印（如 Gemini 星标、23 种视频水印）的定位与修复填充、C2PA/EXIF/XMP/IPTC 等 AI 元数据剥离、兼容公共音频水印的检测与清理；隐性像素水印处理依赖扩散重生成，需 CUDA。另提供基于像素的 10 提供商来源分类（opt-in）。作者声明仅限对自拥有的内容合法使用，部分司法辖区限制移除 AI 标签。raiw.cc 以托管服务形式运行同一库。
+面向用户自生成内容的 AI 溯源标记清理工具，提供 Python 库、CLI 与 agent skill 三种形态。功能覆盖：可见水印检测与移除（识别 Gemini、Sora、Veo、Seedance 等 23 种视频标记）、C2PA/EXIF/XMP/IPTC 元数据剥离、兼容公共模型的水印处理（SynthID 签名读取、VideoSeal/AudioSeal 检测）、以及通过扩散重生成破坏不可见水印（需 CUDA）。按功能拆分多个 pip extras 安装，官方托管服务 raiw.cc 提供部分免费与付费档位。声明仅限对自有内容的合法使用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 23 种可见 AI 视频水印的选择性 GOP 流复制清除
-- C2PA/EXIF/XMP/IPTC 元数据及 TC260 AIGC 标签识别与剥离
-- 隐性水印经扩散重生成移除（CUDA 必需，Wan 2.1 可选后端）
-- 音频兼容公共水印方案（AudioSeal/wavmark/perth 等）检测与清理
+- 识别 23 种可见 AI 视频标记（Sora、Veo、Seedance、Kling 等）并支持选择性 GOP 流拷贝清理
+- 读取 C2PA/EXIF/XMP 及 TC260 AIGC 标签等 AI 溯源元数据
+- 提供音频水印识别（AudioSeal/WavMark/SilentCipher 等多 scheme）与清理
+- 以 agent skill 形式安装到 Claude Code、Codex、Cursor 等 agent
 
 ## 适用场景
 
-- 清除自己生成的 Gemini/Sora/Veo 图片视频上的可见水印
-- 批量剥离视频文件中的 AI 来源元数据标签
-- 检测并清理兼容的公共音频水印并验证输出文件
-- 为 agent 添加移除 AI 水印的技能
+- 清理自己生成的图片中的 Gemini 可见水印与元数据
+- 批量检查视频文件的 AI 溯源标记与 AIGC 元数据
+- 识别音频中的公共模型水印并验证输出文件
 
 ## 场景标签
 
@@ -39,21 +38,22 @@
 ## 证据(README 行号)
 
 > L3: Remove AI provenance marks from images, video, and audio you generated yourself:
+> L5: - known visible labels such as the Google Gemini sparkle watermark and vendor text marks;
+> L8: - C2PA, EXIF, XMP, IPTC, and related AI metadata.
 > L73: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
-> L40: > This is a research project on AI provenance signals, for lawful use on content
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "wiltodelta/remove-ai-watermarks 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 6069 --> 6630
-    line [6169, 6180, 6221, 6227, 6243, 6115, 6317, 6340, 6353, 6361, 6377, 6388, 6401, 6415, 6432, 6447, 6462, 6473, 6480, 6483, 6490, 6520, 6540, 6558, 6570, 6584, 6584]
+    title "wiltodelta/remove-ai-watermarks 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 6067 --> 6649
+    line [6180, 6221, 6227, 6243, 6115, 6317, 6340, 6353, 6361, 6377, 6388, 6401, 6415, 6432, 6447, 6462, 6473, 6480, 6483, 6490, 6520, 6540, 6558, 6570, 6584, 6601]
 ```
 
-2026-10-29 6,169 → 2026-12-01 6,584（+415）
+2026-10-30 6,180 → 2026-12-02 6,601（+421）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `12a8e6fb450c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `f727a0e4844d` · [字段定义](../../DATASET.md)*

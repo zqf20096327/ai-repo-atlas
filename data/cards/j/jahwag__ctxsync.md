@@ -1,6 +1,6 @@
 # jahwag/ctxsync
 
-⭐ 738 · Python · MIT · 推送 2026-06-11 · [GitHub](https://github.com/jahwag/ctxsync) · 个人维护
+⭐ 737 · Python · MIT · 推送 2026-06-11 · [GitHub](https://github.com/jahwag/ctxsync) · 个人维护
 
 **本地文件与 Claude.ai Projects 自动同步的 Python 工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jahwag/ctxsync 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 737 --> 741
-    line [740, 739, 740, 739, 738, 738]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 736 --> 741
+    line [740, 739, 740, 739, 738, 737]
 ```
 
-2026-10-29 740 → 2026-12-01 738（-2）
+2026-10-30 740 → 2026-12-02 737（-3）
 
 
 ---

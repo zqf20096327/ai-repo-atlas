@@ -1,6 +1,6 @@
 # santiment/sanpy
 
-⭐ 114 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/santiment/sanpy) · 组织维护
+⭐ 115 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/santiment/sanpy) · 组织维护
 
 **Santiment API 的 Python 客户端：获取 3000+ 加密资产数据**
 
@@ -45,12 +45,12 @@ Santiment API 的 Python 客户端库，提供链上、社交、开发活动与�
 ```mermaid
 xychart-beta
     title "santiment/sanpy 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 113 --> 115
-    line [114, 114]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 113 --> 116
+    line [114, 115]
 ```
 
-2026-10-29 114 → 2026-12-01 114（+0）
+2026-10-30 114 → 2026-12-02 115（+1）
 
 
 ---

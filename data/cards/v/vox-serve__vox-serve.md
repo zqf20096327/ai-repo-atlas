@@ -1,6 +1,6 @@
 # vox-serve/vox-serve
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/vox-serve/vox-serve) · [官网](https://vox-serve.github.io/) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/vox-serve/vox-serve) · [官网](https://vox-serve.github.io/) · 组织维护
 
 **为开发者提供 TTS/STS 语音模型的低延迟流式推理服务引擎**
 
@@ -45,13 +45,13 @@ VoxServe 是面向 SpeechLM（TTS/STS 模型）的推理服务系统，以 HTTP 
 
 ```mermaid
 xychart-beta
-    title "vox-serve/vox-serve 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-08", "2026-11-14", "2026-12-01"]
+    title "vox-serve/vox-serve 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-08", "2026-11-14", "2026-12-02"]
     y-axis "stars" 77 --> 81
-    line [79, 78, 79, 80, 79, 79]
+    line [78, 79, 80, 79, 78]
 ```
 
-2026-10-29 79 → 2026-12-01 79（+0）
+2026-10-30 78 → 2026-12-02 78（+0）
 
 
 ---

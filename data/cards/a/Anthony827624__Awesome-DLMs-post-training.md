@@ -1,6 +1,6 @@
 # Anthony827624/Awesome-DLMs-post-training
 
-⭐ 12 · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/Anthony827624/Awesome-DLMs-post-training) · 个人维护
+⭐ 12 · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Anthony827624/Awesome-DLMs-post-training) · 个人维护
 
 **扩散语言模型后训练论文与技术博客策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anthony827624/Awesome-DLMs-post-training 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 12（+0）
 
 
 ---

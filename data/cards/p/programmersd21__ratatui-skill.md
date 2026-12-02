@@ -1,6 +1,6 @@
 # programmersd21/ratatui-skill
 
-⭐ 20 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/programmersd21/ratatui-skill) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/programmersd21/ratatui-skill) · 个人维护
 
 **让 AI 助手按当前 API 生成 ratatui 终端界面的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "programmersd21/ratatui-skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 13 --> 21
-    line [14, 15, 16, 18, 20, 20]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 13 --> 23
+    line [14, 15, 16, 18, 20, 22]
 ```
 
-2026-11-26 14 → 2026-12-01 20（+6）
+2026-11-26 14 → 2026-12-02 22（+8）
 
 
 ---

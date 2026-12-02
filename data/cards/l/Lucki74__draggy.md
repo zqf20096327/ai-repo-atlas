@@ -1,6 +1,6 @@
 # Lucki74/draggy
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Lucki74/draggy) · [官网](https://draggy.org) · 个人维护
 
 **跨平台本地 AI 助手与编码 Agent 桌面应用**
 
@@ -11,7 +11,7 @@ Draggy 是一款 Windows/macOS/Linux 桌面应用，通过内嵌 llama.cpp 引�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Draggy 是一款 Windows/macOS/Linux 桌面应用，通过内嵌 llama.cpp 引�
 ```mermaid
 xychart-beta
     title "Lucki74/draggy 星数(近 6 点)"
-    x-axis ["2026-10-22", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-24"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 6, 3, 7, 7]
+    x-axis ["2026-10-23", "2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 6, 3, 7, 10]
 ```
 
-2026-10-22 3 → 2026-11-24 7（+4）
+2026-10-23 3 → 2026-12-02 10（+7）
 
 
 ---

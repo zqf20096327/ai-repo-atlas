@@ -1,6 +1,6 @@
 # TianSuya/ZoteroChat
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/TianSuya/ZoteroChat) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/TianSuya/ZoteroChat) · 个人维护 · 中文 README
 
 **Zotero 阅读器侧边栏论文问答插件：PDF 全文常驻上下文**
 
@@ -45,12 +45,12 @@ Zotero 7-9 的阅读器侧边栏聊天插件：打开的 PDF 全文与元数据�
 ```mermaid
 xychart-beta
     title "TianSuya/ZoteroChat 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-19", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-12-02"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-10-29 16 → 2026-12-01 18（+2）
+2026-10-30 16 → 2026-12-02 18（+2）
 
 
 ---

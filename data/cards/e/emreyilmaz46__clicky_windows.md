@@ -1,6 +1,6 @@
 # emreyilmaz46/clicky_windows
 
-⭐ 25 · C# · MIT · 推送 2026-04-10 · [GitHub](https://github.com/emreyilmaz46/clicky_windows) · 个人维护
+⭐ 24 · C# · MIT · 推送 2026-04-10 · [GitHub](https://github.com/emreyilmaz46/clicky_windows) · 个人维护
 
 **Windows 11 语音 AI 屏幕助手：说话提问，蓝点指向屏幕元素**
 
@@ -45,12 +45,12 @@ Farzaa macOS 版 Clicky 的 Windows 移植，用 .NET 8 + WPF 从零重实现。
 ```mermaid
 xychart-beta
     title "emreyilmaz46/clicky_windows 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-10-29 25 → 2026-12-01 25（+0）
+2026-10-30 25 → 2026-12-02 24（-1）
 
 
 ---

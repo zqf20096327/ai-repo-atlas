@@ -1,6 +1,6 @@
 # lij768423-svg/pluggable-city-travel-agent
 
-⭐ 4 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lij768423-svg/pluggable-city-travel-agent) · [官网](https://melancholy.live/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向自由行用户的大模型旅行行程规划 Agent（Web + MCP）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

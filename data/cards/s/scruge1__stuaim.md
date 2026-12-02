@@ -1,6 +1,6 @@
 # scruge1/stuaim
 
-⭐ 22 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/scruge1/stuaim) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/scruge1/stuaim) · 个人维护
 
 **低显存本地模型的命令行 agent harness：项目控制与独立验证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scruge1/stuaim 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-21", "2026-11-23", "2026-12-01"]
+    x-axis ["2026-11-10", "2026-11-21", "2026-11-23", "2026-12-02"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-10 20 → 2026-12-01 22（+2）
+2026-11-10 20 → 2026-12-02 22（+2）
 
 
 ---

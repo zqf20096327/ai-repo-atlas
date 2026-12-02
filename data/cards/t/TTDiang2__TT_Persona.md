@@ -1,6 +1,6 @@
 # TTDiang2/TT_Persona
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
 
 **给本地 Qwen 等大模型做人格注入的本地调音台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TTDiang2/TT_Persona 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-20", "2026-12-01"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-08", "2026-11-20", "2026-12-02"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-08 4 → 2026-12-01 5（+1）
+2026-11-08 4 → 2026-12-02 6（+2）
 
 
 ---

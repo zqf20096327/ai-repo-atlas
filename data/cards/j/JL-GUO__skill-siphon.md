@@ -1,6 +1,6 @@
 # JL-GUO/skill-siphon
 
-⭐ 32 · MIT · 推送 2026-11-29 · [GitHub](https://github.com/JL-GUO/skill-siphon) · 个人维护 · 中文 README
+⭐ 33 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JL-GUO/skill-siphon) · 个人维护 · 中文 README
 
 **把高星 Agent Skill 提炼为可学习资料的技能工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JL-GUO/skill-siphon 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 24 --> 33
-    line [25, 27, 29, 30, 32, 32]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 24 --> 34
+    line [25, 27, 29, 30, 32, 33]
 ```
 
-2026-11-20 25 → 2026-12-01 32（+7）
+2026-11-20 25 → 2026-12-02 33（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # krasserm/bayesian-machine-learning
 
-⭐ 1,921 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/krasserm/bayesian-machine-learning) · 个人维护
+⭐ 1,922 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-12 · [GitHub](https://github.com/krasserm/bayesian-machine-learning) · 个人维护
 
 **贝叶斯机器学习方法的教学笔记本合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "krasserm/bayesian-machine-learning 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 1918 --> 1922
-    line [1920, 1919, 1920, 1921, 1920, 1921, 1921]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 1918 --> 1923
+    line [1920, 1919, 1920, 1921, 1920, 1921, 1922]
 ```
 
-2026-10-29 1,920 → 2026-12-01 1,921（+1）
+2026-10-30 1,920 → 2026-12-02 1,922（+2）
 
 
 ---

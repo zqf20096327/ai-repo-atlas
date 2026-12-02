@@ -1,6 +1,6 @@
 # vinceAmstoutz/symfony-security-auditor
 
-⭐ 102 · PHP · MIT · 推送 2026-11-28 · [GitHub](https://github.com/vinceAmstoutz/symfony-security-auditor) · 个人维护
+⭐ 102 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vinceAmstoutz/symfony-security-auditor) · 个人维护
 
 **给 Symfony 应用做多 Agent AI 安全审计的 CLI/Bundle 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vinceAmstoutz/symfony-security-auditor 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02"]
     y-axis "stars" 98 --> 103
     line [100, 99, 101, 102, 102]
 ```
 
-2026-10-29 100 → 2026-12-01 102（+2）
+2026-10-30 100 → 2026-12-02 102（+2）
 
 
 ---

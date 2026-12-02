@@ -1,6 +1,6 @@
 # bhouston/mycoder
 
-⭐ 569 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/bhouston/mycoder) · [官网](https://mycoder.ai) · 组织维护
+⭐ 568 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/bhouston/mycoder) · [官网](https://mycoder.ai) · 组织维护
 
 **命令行 AI 编程代理，驱动编码任务自动化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bhouston/mycoder 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-13", "2026-11-19", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-13", "2026-11-19", "2026-12-02"]
     y-axis "stars" 565 --> 570
-    line [566, 567, 568, 569, 569]
+    line [566, 567, 568, 569, 568]
 ```
 
-2026-10-29 566 → 2026-12-01 569（+3）
+2026-10-30 566 → 2026-12-02 568（+2）
 
 
 ---

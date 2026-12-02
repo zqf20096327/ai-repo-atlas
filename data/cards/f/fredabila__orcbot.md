@@ -46,12 +46,12 @@ OrcBot 是本地运行的 TypeScript 自主 agent：以 supervisor 式循环规�
 ```mermaid
 xychart-beta
     title "fredabila/orcbot 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-29 11 → 2026-12-01 11（+0）
+2026-10-30 11 → 2026-12-02 11（+0）
 
 
 ---

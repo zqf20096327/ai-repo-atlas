@@ -1,6 +1,6 @@
 # Demonbane18/relmio
 
-⭐ 68 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
 
 **为自托管 n8n 用户提供本地向导安装 OpenAI OAuth sidecar**
 
@@ -46,12 +46,12 @@ Relmio 是一个本地浏览器安装向导，帮助用户在自托管 n8n 旁�
 ```mermaid
 xychart-beta
     title "Demonbane18/relmio 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 58 --> 69
-    line [59, 60, 67, 68, 68]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 58 --> 70
+    line [59, 60, 67, 68, 69]
 ```
 
-2026-10-29 59 → 2026-12-01 68（+9）
+2026-10-30 59 → 2026-12-02 69（+10）
 
 
 ---

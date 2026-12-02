@@ -46,12 +46,12 @@ ACM ToIT 论文 Joint Architecture Design and Workload Partitioning for DNN Infe
 ```mermaid
 xychart-beta
     title "fangvv/EdgeDI 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-01 18（+0）
+2026-10-30 18 → 2026-12-02 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iamzifei/wechat-article-publisher-skill
 
-⭐ 159 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/iamzifei/wechat-article-publisher-skill) · 个人维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/iamzifei/wechat-article-publisher-skill) · 个人维护 · 中文 README
 
 **把 Markdown/HTML 文章一键发布到微信公众号草稿箱的 Claude Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iamzifei/wechat-article-publisher-skill 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 156 --> 160
-    line [157, 158, 159, 159]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 156 --> 161
+    line [157, 158, 159, 160]
 ```
 
-2026-10-29 157 → 2026-12-01 159（+2）
+2026-10-30 157 → 2026-12-02 160（+3）
 
 
 ---

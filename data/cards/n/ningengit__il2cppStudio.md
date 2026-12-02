@@ -1,6 +1,6 @@
 # ningengit/il2cppStudio
 
-⭐ 3 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ningengit/il2cppStudio) · 个人维护
+⭐ 8 · C# · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ningengit/il2cppStudio) · 个人维护
 
 **面向逆向工程者的 Unity IL2CPP 反编译与分析工具套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ningengit/il2cppStudio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 9
+    line [3, 8]
 ```
 
-2026-11-30 3 → 2026-12-01 3（+0）
+2026-11-30 3 → 2026-12-02 8（+5）
 
 
 ---

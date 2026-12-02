@@ -1,6 +1,6 @@
 # savantskie/persistent-ai-memory
 
-⭐ 238 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/savantskie/persistent-ai-memory) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/savantskie/persistent-ai-memory) · 个人维护
 
 **给 AI 助手的本地持久记忆系统：SQLite 存储与语义检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "savantskie/persistent-ai-memory 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-13", "2026-11-15", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-13", "2026-11-15", "2026-11-26", "2026-12-02"]
     y-axis "stars" 234 --> 239
-    line [236, 235, 236, 237, 238, 238]
+    line [236, 235, 236, 237, 238, 237]
 ```
 
-2026-10-29 236 → 2026-12-01 238（+2）
+2026-10-30 236 → 2026-12-02 237（+1）
 
 
 ---

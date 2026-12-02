@@ -1,6 +1,6 @@
 # ailake-io/ai-lakehouse
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 个人维护
+⭐ 46 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 个人维护
 
 **面向 AI/数据团队的表数据+向量+HNSW 索引合一的 Iceberg 兼容文件格式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ailake-io/ai-lakehouse 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
     y-axis "stars" 43 --> 47
     line [45, 44, 45, 46, 46]
 ```
 
-2026-10-29 45 → 2026-12-01 46（+1）
+2026-10-30 45 → 2026-12-02 46（+1）
 
 
 ---

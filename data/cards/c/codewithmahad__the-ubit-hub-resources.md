@@ -1,6 +1,6 @@
 # codewithmahad/the-ubit-hub-resources
 
-⭐ 21 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/codewithmahad/the-ubit-hub-resources) · 个人维护
+⭐ 22 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/codewithmahad/the-ubit-hub-resources) · 个人维护
 
 **给 UBIT 学生的课程资料归档：讲义 PDF 与学习指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codewithmahad/the-ubit-hub-resources 星数(近 4 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 21, 21]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 21, 22]
 ```
 
-2026-10-31 18 → 2026-12-01 21（+3）
+2026-10-31 18 → 2026-12-02 22（+4）
 
 
 ---

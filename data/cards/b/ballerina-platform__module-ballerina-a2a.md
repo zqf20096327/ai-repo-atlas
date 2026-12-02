@@ -1,6 +1,6 @@
 # ballerina-platform/module-ballerina-a2a
 
-⭐ 10 · Ballerina · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/ballerina-platform/module-ballerina-a2a) · 组织维护
+⭐ 10 · Ballerina · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ballerina-platform/module-ballerina-a2a) · 组织维护
 
 **Ballerina 的 A2A 协议客户端与服务器实现库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ballerina-platform/module-ballerina-a2a 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

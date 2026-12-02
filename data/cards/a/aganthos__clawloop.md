@@ -1,6 +1,6 @@
 # aganthos/clawloop
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/aganthos/clawloop) · [官网](https://aganthos.com) · 组织维护
+⭐ 48 · Python · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/aganthos/clawloop) · [官网](https://aganthos.com) · 组织维护
 
 **让 LLM agent 从经验中学习的训练框架：三层学习闭环**
 
@@ -47,12 +47,12 @@ Python 框架，通过采集 agent 与环境交互的 episode 轨迹，在三个
 ```mermaid
 xychart-beta
     title "aganthos/clawloop 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-10-29 47 → 2026-12-01 47（+0）
+2026-10-30 47 → 2026-12-02 48（+1）
 
 
 ---

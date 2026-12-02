@@ -1,6 +1,6 @@
 # fortunto2/openai-oxide
 
-⭐ 33 · Rust · MIT · 推送 2026-08-22 · [GitHub](https://github.com/fortunto2/openai-oxide) · [官网](https://fortunto2.github.io/openai-oxide/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-08-22 · [GitHub](https://github.com/fortunto2/openai-oxide) · [官网](https://fortunto2.github.io/openai-oxide/) · 个人维护
 
 **Rust 核心、多语言绑定的 OpenAI API 客户端 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fortunto2/openai-oxide 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    line [32, 33, 32]
 ```
 
-2026-10-29 32 → 2026-12-01 33（+1）
+2026-10-30 32 → 2026-12-02 32（+0）
 
 
 ---

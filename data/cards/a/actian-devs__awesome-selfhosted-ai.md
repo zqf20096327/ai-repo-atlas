@@ -1,6 +1,6 @@
 # actian-devs/awesome-selfhosted-ai
 
-⭐ 7 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/actian-devs/awesome-selfhosted-ai) · 组织维护
+⭐ 7 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/actian-devs/awesome-selfhosted-ai) · 组织维护
 
 **自托管 AI 工具策展清单：模型、推理、向量库、Agent 等分类收录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "actian-devs/awesome-selfhosted-ai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02"]
     y-axis "stars" 2 --> 8
     line [3, 5, 6, 7, 7]
 ```
 
-2026-10-30 3 → 2026-12-01 7（+4）
+2026-10-30 3 → 2026-12-02 7（+4）
 
 
 ---

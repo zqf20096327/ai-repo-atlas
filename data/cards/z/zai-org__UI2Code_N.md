@@ -1,6 +1,6 @@
 # zai-org/UI2Code_N
 
-⭐ 90 · Python · 推送 2026-05-02 · [GitHub](https://github.com/zai-org/UI2Code_N) · 组织维护 · 中文 README
+⭐ 89 · Python · 推送 2026-05-02 · [GitHub](https://github.com/zai-org/UI2Code_N) · 组织维护 · 中文 README
 
 **UI 截图转前端代码的 VLM，交互式视觉优化生成/编辑/打磨**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zai-org/UI2Code_N 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
     y-axis "stars" 86 --> 91
-    line [87, 89, 90, 90]
+    line [87, 89, 90, 89]
 ```
 
-2026-10-29 87 → 2026-12-01 90（+3）
+2026-10-30 87 → 2026-12-02 89（+2）
 
 
 ---

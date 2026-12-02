@@ -1,6 +1,6 @@
 # glincker/glin-profanity
 
-⭐ 70 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/glincker/glin-profanity) · [官网](https://www.glincker.com/tools/glin-profanity) · 组织维护
+⭐ 70 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/glincker/glin-profanity) · [官网](https://www.glincker.com/tools/glin-profanity) · 组织维护
 
 **离线运行的脏话/PII/密文检测库，含 MCP server 与多语言词典**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "glincker/glin-profanity 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-01"]
+    title "glincker/glin-profanity 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
     y-axis "stars" 65 --> 71
-    line [66, 67, 66, 69, 70, 70]
+    line [67, 66, 69, 70, 70]
 ```
 
-2026-10-29 66 → 2026-12-01 70（+4）
+2026-10-30 67 → 2026-12-02 70（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # 8crsk/openclaw-android
 
-⭐ 21 · Kotlin · MIT · 推送 2026-11-27 · [GitHub](https://github.com/8crsk/openclaw-android) · [官网](https://4ais.in) · 个人维护
+⭐ 21 · Kotlin · MIT · 推送 2026-11-30 · [GitHub](https://github.com/8crsk/openclaw-android) · [官网](https://4ais.in) · 个人维护
 
 **在 Android 手机本地运行的 AI agent，通过读屏与模拟点击代办手机操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "8crsk/openclaw-android 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
     y-axis "stars" 14 --> 22
     line [18, 19, 20, 15, 20, 21, 21]
 ```
 
-2026-10-29 18 → 2026-12-01 21（+3）
+2026-10-30 18 → 2026-12-02 21（+3）
 
 
 ---

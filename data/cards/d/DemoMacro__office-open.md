@@ -1,6 +1,6 @@
 # DemoMacro/office-open
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/DemoMacro/office-open) · [官网](https://www.office-open.com/) · 组织维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DemoMacro/office-open) · [官网](https://www.office-open.com/) · 组织维护 · 中文 README
 
 **面向 AI agent 与代码调用的 Office 文档生成/解析/修补库**
 
@@ -46,13 +46,13 @@ TypeScript/JavaScript 库，从纯 JSON 或类型化 API 生成、解析并修�
 
 ```mermaid
 xychart-beta
-    title "DemoMacro/office-open 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-01"]
+    title "DemoMacro/office-open 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-02"]
     y-axis "stars" 37 --> 44
-    line [38, 39, 38, 41, 42, 43, 42, 42]
+    line [39, 38, 41, 42, 43, 42, 43]
 ```
 
-2026-10-29 38 → 2026-12-01 42（+4）
+2026-10-30 39 → 2026-12-02 43（+4）
 
 
 ---

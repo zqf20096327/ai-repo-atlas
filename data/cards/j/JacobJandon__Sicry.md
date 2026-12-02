@@ -1,6 +1,6 @@
 # JacobJandon/Sicry
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/JacobJandon/Sicry) · [官网](https://github.com/JacobJandon/Sicry) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/JacobJandon/Sicry) · [官网](https://github.com/JacobJandon/Sicry) · 个人维护
 
 **给 AI agent 用的单文件 Tor/.onion 访问层与暗网 OSINT 工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JacobJandon/Sicry 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 17 --> 22
-    line [19, 18, 19, 20, 21, 21]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 17 --> 23
+    line [19, 18, 19, 20, 21, 22]
 ```
 
-2026-10-29 19 → 2026-12-01 21（+2）
+2026-10-30 19 → 2026-12-02 22（+3）
 
 
 ---

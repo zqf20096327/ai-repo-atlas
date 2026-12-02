@@ -1,6 +1,6 @@
 # latiotech/LAST
 
-⭐ 185 · Python · GPL-3.0 · 推送 2026-05-28 · [GitHub](https://github.com/latiotech/LAST) · [官网](http://latio.tech/) · 组织维护
+⭐ 186 · Python · GPL-3.0 · 推送 2026-05-28 · [GitHub](https://github.com/latiotech/LAST) · [官网](http://latio.tech/) · 组织维护
 
 **CLI 代码安全扫描工具：用 OpenAI/Gemini 扫描安全与代码异味**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "latiotech/LAST 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 183 --> 186
-    line [184, 185, 185]
+    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 183 --> 187
+    line [184, 185, 186]
 ```
 
-2026-10-29 184 → 2026-12-01 185（+1）
+2026-10-30 184 → 2026-12-02 186（+2）
 
 
 ---

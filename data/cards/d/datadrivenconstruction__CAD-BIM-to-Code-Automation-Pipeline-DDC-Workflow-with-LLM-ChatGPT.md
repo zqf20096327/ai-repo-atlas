@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 47 --> 54
     line [49, 48, 53, 53]
 ```
 
-2026-10-29 49 → 2026-12-01 53（+4）
+2026-10-30 49 → 2026-12-02 53（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # keras-team/keras-hub
 
-⭐ 999 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/keras-team/keras-hub) · [官网](https://keras.io/keras_hub/) · 组织维护
+⭐ 999 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/keras-team/keras-hub) · [官网](https://keras.io/keras_hub/) · 组织维护
 
 **Keras 3 预训练模型库：文本/图像/音频任务的加载与微调**
 
@@ -46,12 +46,12 @@ KerasHub 是 Keras 3 的预训练建模扩展库，以 Layer/Model 形式提供�
 ```mermaid
 xychart-beta
     title "keras-team/keras-hub 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-25", "2026-12-02"]
     y-axis "stars" 994 --> 1000
     line [996, 997, 995, 997, 998, 999, 998, 999, 999]
 ```
 
-2026-10-29 996 → 2026-12-01 999（+3）
+2026-10-30 996 → 2026-12-02 999（+3）
 
 
 ---

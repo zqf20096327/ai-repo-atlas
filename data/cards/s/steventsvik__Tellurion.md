@@ -1,6 +1,6 @@
 # steventsvik/Tellurion
 
-⭐ 144 · Zig · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
+⭐ 144 · Zig · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
 **在 macOS 终端中实时观测与管控多个 AI 编码 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "steventsvik/Tellurion 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-01"]
+    title "steventsvik/Tellurion 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-02"]
     y-axis "stars" 116 --> 146
-    line [133, 134, 135, 136, 118, 141, 143, 144, 144]
+    line [134, 135, 136, 118, 141, 143, 144, 144]
 ```
 
-2026-10-29 133 → 2026-12-01 144（+11）
+2026-10-30 134 → 2026-12-02 144（+10）
 
 
 ---

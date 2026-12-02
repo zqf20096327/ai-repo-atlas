@@ -1,6 +1,6 @@
 # url-kaist/MambaGlue
 
-⭐ 284 · Python · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/url-kaist/MambaGlue) · 组织维护
+⭐ 285 · Python · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/url-kaist/MambaGlue) · 组织维护
 
 **Mamba+Transformer 混合架构的图像局部特征匹配网络（ICRA'25）**
 
@@ -45,12 +45,12 @@ KAIST 团队发表的 MambaGlue：将 Mamba 与 Transformer 混合用于两张�
 ```mermaid
 xychart-beta
     title "url-kaist/MambaGlue 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 279 --> 285
-    line [283, 280, 283, 284, 284]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 279 --> 286
+    line [283, 280, 283, 284, 285]
 ```
 
-2026-10-29 283 → 2026-12-01 284（+1）
+2026-10-30 283 → 2026-12-02 285（+2）
 
 
 ---

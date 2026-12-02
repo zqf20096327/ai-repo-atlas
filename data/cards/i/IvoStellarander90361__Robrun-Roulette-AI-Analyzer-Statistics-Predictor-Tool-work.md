@@ -1,6 +1,6 @@
 # IvoStellarander90361/Robrun-Roulette-AI-Analyzer-Statistics-Predictor-Tool-work
 
-⭐ 60 · 推送 2026-11-24 · [GitHub](https://github.com/IvoStellarander90361/Robrun-Roulette-AI-Analyzer-Statistics-Predictor-Tool-work) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Robrun 轮盘玩家的 AI 模式分析与概率追踪工具**
 

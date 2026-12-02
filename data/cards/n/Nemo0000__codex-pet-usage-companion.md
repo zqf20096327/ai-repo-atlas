@@ -1,6 +1,6 @@
 # Nemo0000/codex-pet-usage-companion
 
-⭐ 97 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/Nemo0000/codex-pet-usage-companion) · 个人维护 · 中文 README
+⭐ 98 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/Nemo0000/codex-pet-usage-companion) · 个人维护 · 中文 README
 
 **Windows 托盘工具：切换 Codex 宠物并查看 ChatGPT 用量限额**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nemo0000/codex-pet-usage-companion 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 96 --> 99
-    line [98, 97, 97]
+    line [98, 97, 98]
 ```
 
-2026-10-29 98 → 2026-12-01 97（-1）
+2026-10-30 98 → 2026-12-02 98（+0）
 
 
 ---

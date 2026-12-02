@@ -1,6 +1,6 @@
 # hekmon/comfyui-openai-api
 
-⭐ 58 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hekmon/comfyui-openai-api) · [官网](https://registry.comfy.org/nodes/openai-api) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/hekmon/comfyui-openai-api) · [官网](https://registry.comfy.org/nodes/openai-api) · 个人维护
 
 **ComfyUI 节点包：在工作流中调用 OpenAI 兼容 API 的 LLM/VLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hekmon/comfyui-openai-api 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 51 --> 59
-    line [54, 55, 52, 55, 56, 57, 58, 58]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 51 --> 60
+    line [54, 55, 52, 55, 56, 57, 58, 59]
 ```
 
-2026-10-29 54 → 2026-12-01 58（+4）
+2026-10-30 54 → 2026-12-02 59（+5）
 
 
 ---

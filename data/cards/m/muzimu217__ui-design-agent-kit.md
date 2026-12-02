@@ -1,6 +1,6 @@
 # muzimu217/ui-design-agent-kit
 
-⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/muzimu217/ui-design-agent-kit) · [官网](https://agent.kcos.club) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/muzimu217/ui-design-agent-kit) · [官网](https://agent.kcos.club) · 个人维护 · 中文 README
 
 **面向 UI 设计的智能体提示词与工作流套件：从口语需求到可验收界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "muzimu217/ui-design-agent-kit 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 22, 23, 24, 24]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 22, 23, 24, 25]
 ```
 
-2026-10-29 22 → 2026-12-01 24（+2）
+2026-10-30 22 → 2026-12-02 25（+3）
 
 
 ---

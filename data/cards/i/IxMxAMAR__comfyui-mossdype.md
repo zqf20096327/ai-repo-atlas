@@ -1,6 +1,6 @@
 # IxMxAMAR/comfyui-mossdype
 
-⭐ 3 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/IxMxAMAR/comfyui-mossdype) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/IxMxAMAR/comfyui-mossdype) · 个人维护
 
 **ComfyUI 节点：让 MOSS-Image 渲染超出 4MP 训练分辨率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IxMxAMAR/comfyui-mossdype 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-12-01"]
+    x-axis ["2026-10-26", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-26 3 → 2026-12-01 3（+0）
+2026-10-26 3 → 2026-12-02 3（+0）
 
 
 ---

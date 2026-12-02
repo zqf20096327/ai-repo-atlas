@@ -1,6 +1,6 @@
 # dizcorvus/flop-airdrop-skill
 
-⭐ 10 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/dizcorvus/flop-airdrop-skill) · [官网](https://flop.finance/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dizcorvus/flop-airdrop-skill) · [官网](https://flop.finance/) · 个人维护
 
 **面向 AI agent 的 FLOP 创世空投操作技能与规则说明**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dizcorvus/flop-airdrop-skill 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-16", "2026-12-02"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
 ```
 
-2026-11-16 10 → 2026-12-01 10（+0）
+2026-11-16 10 → 2026-12-02 13（+3）
 
 
 ---

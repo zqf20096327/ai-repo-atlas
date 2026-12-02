@@ -45,13 +45,13 @@ mistrial 是一个 Python CLI 与 GitHub Action，用于测量 LLM 评审器（j
 
 ```mermaid
 xychart-beta
-    title "hemanth1999k/mistrial 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-10-28", "2026-12-01"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    title "hemanth1999k/mistrial 星数(近 2 点)"
+    x-axis ["2026-10-28", "2026-12-02"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-10-27 5 → 2026-12-01 7（+2）
+2026-10-28 7 → 2026-12-02 7（+0）
 
 
 ---

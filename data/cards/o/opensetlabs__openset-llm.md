@@ -1,10 +1,10 @@
 # opensetlabs/openset-llm
 
-⭐ 2,561 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/opensetlabs/openset-llm) · 组织维护
+⭐ 2,936 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/opensetlabs/openset-llm) · 组织维护
 
-**无GPU用户：8GB内存CPU上本地运行LLM推理引擎**
+**在普通 CPU（无 GPU、8GB 内存）上运行本地 LLM 推理的服务器**
 
-面向普通 x86 CPU 的 LLM 推理引擎：无需 GPU、8 GB 内存下运行 27B 三值量化模型（5.95 GB 文件），提供 OpenAI 兼容 API 与本地聊天页面。技术途径为重写 matmul 内核、投机解码、注意力与缓存等运行时层，基于 PrismML 的 llama.cpp fork 打补丁。安装途径包括一键脚本（预编译引擎）、源码编译（需 git/cmake/C++ 编译器）和 Docker 镜像；要求 Linux 或 WSL2、AVX-512 或 AVX2。MIT 许可。
+面向 x86-64 CPU 的 LLM 推理引擎，基于 PrismML 的 llama.cpp 分支修改内核与运行时，当前运行 Qwen3.8-27B 三值量化模型（5.95 GB）。提供 OpenAI 兼容 API、内置聊天页面、多请求并发（--multi）与推测解码。安装提供一键脚本、每版本预构建引擎与 ghcr 容器镜像，也可 git clone 后用 cmake/C++ 编译。平台限定 Linux 或 WSL2，CPU 需 AVX-512 或 AVX2，MIT 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 8 GB 内存、无 GPU 运行 27B 三值量化模型
-- 提供 OpenAI 兼容 API，现有客户端与 agent 可直接使用
-- 支持 AVX-512 与 AVX2（256-bit 内核）两类 CPU
-- 一键脚本安装预编译引擎，另提供 Docker 镜像与源码编译
+- 无 GPU、8 GB 内存运行 27B 模型的推理引擎
+- OpenAI 兼容 API，现有客户端与 agent 无需改动
+- 每版本提供预构建引擎、容器镜像与一键安装脚本
+- 支持 AVX2 机器的 256-bit 内核与推测解码、磁盘断点续读
 
 ## 适用场景
 
-- 在无 GPU 的笔记本或云主机上本地运行大模型对话
-- 为已有 OpenAI 兼容客户端和 agent 提供本地推理后端
-- 本地搜索、抽取、agent、语音等场景的离线推理，无按 token 计费
+- 在没有 GPU 的笔记本或云虚拟机上本地运行 27B 级别模型
+- 为本地部署的 agent 或现有 OpenAI 客户端提供推理后端
+- 在边缘/低成本服务器上离线运行搜索、抽取等 LLM 任务
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L62: openset-llm is an inference engine for ordinary CPUs; more models and more hardware will follow. Today it runs
+> L64: (5.95 GB), on x86 CPUs: fastest with AVX-512, and on our 256-bit kernels where the CPU only has AVX2. It is a set o
 > L65: serves an OpenAI-compatible API, so the clients and agents you already use work unchanged.
-> L107: **For developers.** The same server speaks the OpenAI API, so existing clients and agents work unchanged.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "opensetlabs/openset-llm 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 588 --> 2740
-    line [767, 1726, 2181, 2310, 2561, 2561]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 551 --> 3152
+    line [767, 1726, 2181, 2310, 2561, 2936]
 ```
 
-2026-11-26 767 → 2026-12-01 2,561（+1,794）
+2026-11-26 767 → 2026-12-02 2,936（+2,169）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `5df87e196798` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `25c6e3cf071d` · [字段定义](../../DATASET.md)*

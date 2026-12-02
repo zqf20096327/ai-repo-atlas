@@ -1,6 +1,6 @@
 # RightNow-AI/ouroboros
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-04-02 · [GitHub](https://github.com/RightNow-AI/ouroboros) · [官网](https://runinfra.ai/) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-04-02 · [GitHub](https://github.com/RightNow-AI/ouroboros) · [官网](https://www.rightnowai.co) · 组织维护
 
 **为递归 Transformer 生成动态权重的超网络研究库**
 
@@ -45,12 +45,12 @@ PyTorch 研究项目：在递归 transformer 块上挂载 CompactController 超�
 ```mermaid
 xychart-beta
     title "RightNow-AI/ouroboros 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 35 --> 38
     line [37, 36, 37, 37]
 ```
 
-2026-10-29 37 → 2026-12-01 37（+0）
+2026-10-30 37 → 2026-12-02 37（+0）
 
 
 ---

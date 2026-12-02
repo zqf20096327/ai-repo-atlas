@@ -1,6 +1,6 @@
 # najiuwanan/xianyu-Plus
 
-⭐ 27 · Java · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/najiuwanan/xianyu-Plus) · 个人维护 · 中文 README
+⭐ 28 · Java · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/najiuwanan/xianyu-Plus) · 个人维护 · 中文 README
 
 **私有部署的闲鱼多账号运营助手：客服、发货、订单一站管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "najiuwanan/xianyu-Plus 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 23 --> 28
-    line [25, 26, 24, 27, 27]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 23 --> 29
+    line [25, 26, 24, 27, 28]
 ```
 
-2026-10-29 25 → 2026-12-01 27（+2）
+2026-10-30 25 → 2026-12-02 28（+3）
 
 
 ---

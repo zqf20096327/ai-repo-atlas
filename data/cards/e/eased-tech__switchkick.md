@@ -1,6 +1,6 @@
 # eased-tech/switchkick
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/eased-tech/switchkick) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/eased-tech/switchkick) · 组织维护
 
 **给 coding agents 用的本地代理：经 OpenRouter 逐轮路由模型**
 
@@ -46,12 +46,12 @@ switchkick 是面向 coding agents 与 OpenAI/Anthropic SDK 应用的本地代�
 ```mermaid
 xychart-beta
     title "eased-tech/switchkick 星数(近 2 点)"
-    x-axis ["2026-10-27", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-27 3 → 2026-12-01 3（+0）
+2026-10-28 3 → 2026-12-02 3（+0）
 
 
 ---

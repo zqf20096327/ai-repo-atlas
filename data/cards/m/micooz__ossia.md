@@ -1,6 +1,6 @@
 # micooz/ossia
 
-⭐ 21 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/micooz/ossia) · [官网](http://ossia.apporz.com) · 组织维护 · 中文 README
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/micooz/ossia) · [官网](http://ossia.apporz.com) · 组织维护 · 中文 README
 
 **通过 AI agent 对话创建和编辑乐谱的记谱软件**
 
@@ -46,12 +46,12 @@ Ossia 是一款桌面乐谱软件，通过内置服务与 AI agent 连接，用�
 ```mermaid
 xychart-beta
     title "micooz/ossia 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 11 --> 22
-    line [12, 15, 16, 19, 21, 21]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 11 --> 24
+    line [12, 15, 16, 19, 21, 23]
 ```
 
-2026-11-26 12 → 2026-12-01 21（+9）
+2026-11-26 12 → 2026-12-02 23（+11）
 
 
 ---

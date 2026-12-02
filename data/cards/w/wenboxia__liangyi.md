@@ -1,6 +1,6 @@
 # wenboxia/liangyi
 
-⭐ 59 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/wenboxia/liangyi) · [官网](https://liangyi-five.vercel.app) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/wenboxia/liangyi) · [官网](https://liangyi-five.vercel.app) · 个人维护 · 中文 README
 
 **跨厂商多 Agent 工作流：用对抗批判链把产品想法打磨成方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wenboxia/liangyi 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-16", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-12-02"]
     y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    line [57, 58, 59, 58]
 ```
 
-2026-10-29 57 → 2026-12-01 59（+2）
+2026-10-30 57 → 2026-12-02 58（+1）
 
 
 ---

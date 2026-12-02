@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sacredbanana/AmigaGPT 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-12-01"]
-    y-axis "stars" 79 --> 82
-    line [81, 80, 80]
+    title "sacredbanana/AmigaGPT 星数(近 2 点)"
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
 ```
 
-2026-10-29 81 → 2026-12-01 80（-1）
+2026-10-30 80 → 2026-12-02 80（+0）
 
 
 ---

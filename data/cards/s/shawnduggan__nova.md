@@ -1,6 +1,6 @@
 # shawnduggan/nova
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/shawnduggan/nova) · 个人维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/shawnduggan/nova) · 个人维护
 
 **Obsidian 的 AI 写作编辑插件：对话式就地编辑文档**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shawnduggan/nova 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    line [34, 35, 34]
 ```
 
-2026-10-29 34 → 2026-12-01 35（+1）
+2026-10-30 34 → 2026-12-02 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # FareedKhan-dev/14-rag-failures
 
-⭐ 35 · Jupyter Notebook · MIT · 推送 2025-12-04 · [GitHub](https://github.com/FareedKhan-dev/14-rag-failures) · [官网](https://medium.com/@fareedkhandev/solving-14-common-rag-failures-through-knowledge-graphs-7125a8837a17) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **14 个 Notebook 演示朴素 RAG 失败场景及知识图谱解法**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

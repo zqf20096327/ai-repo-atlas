@@ -1,6 +1,6 @@
 # sanidhyy/genius-ai
 
-⭐ 85 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sanidhyy/genius-ai) · [官网](https://ai-genius.netlify.app/) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/sanidhyy/genius-ai) · [官网](https://ai-genius.netlify.app/) · 个人维护
 
 **基于 Next.js 的多模态 AI SaaS 平台模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanidhyy/genius-ai 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 84 --> 87
+    line [85, 86]
 ```
 
-2026-10-29 85 → 2026-12-01 85（+0）
+2026-10-30 85 → 2026-12-02 86（+1）
 
 
 ---

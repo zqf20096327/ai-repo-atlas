@@ -1,6 +1,6 @@
 # kushals256/jevcache
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.vercel.app) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.vercel.app) · 个人维护
 
 **OpenAI 兼容的本地聊天响应缓存代理，同意图问题跳过模型调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kushals256/jevcache 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-29 12 → 2026-12-01 13（+1）
+2026-10-30 12 → 2026-12-02 14（+2）
 
 
 ---

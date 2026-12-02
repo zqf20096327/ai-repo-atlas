@@ -1,6 +1,6 @@
 # waterbili/PerimeterX_RE
 
-⭐ 28 · JavaScript · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/waterbili/PerimeterX_RE) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/waterbili/PerimeterX_RE) · 个人维护 · 中文 README
 
 **PerimeterX 反爬 SDK 的纯算法逆向重建，生成 _px3/_px2 cookie**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "waterbili/PerimeterX_RE 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 11 --> 29
-    line [17, 18, 19, 12, 20, 21, 22, 24, 25, 26, 28, 28]
+    title "waterbili/PerimeterX_RE 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 11 --> 30
+    line [18, 19, 12, 20, 21, 22, 24, 25, 26, 28, 29]
 ```
 
-2026-10-29 17 → 2026-12-01 28（+11）
+2026-10-30 18 → 2026-12-02 29（+11）
 
 
 ---

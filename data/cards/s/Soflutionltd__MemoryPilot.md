@@ -1,6 +1,6 @@
 # Soflutionltd/MemoryPilot
 
-⭐ 19 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Soflutionltd/MemoryPilot) · [官网](https://soflution.com) · 组织维护
+⭐ 19 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Soflutionltd/MemoryPilot) · [官网](https://soflution.com) · 组织维护
 
 **给 AI 助手/Coding Agent 的本地 MCP 记忆服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Soflutionltd/MemoryPilot 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-10-29 18 → 2026-12-01 19（+1）
+2026-10-30 18 → 2026-12-02 19（+1）
 
 
 ---

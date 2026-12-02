@@ -1,6 +1,6 @@
 # br4adam/bookmarks
 
-⭐ 70 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/br4adam/bookmarks) · [官网](https://kmarks.boo) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-05-09 · [GitHub](https://github.com/br4adam/bookmarks) · [官网](https://kmarks.boo) · 个人维护
 
 **网页书签管理应用：保存、打标签、命令菜单检索**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "br4adam/bookmarks 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 68 --> 71
+    line [70, 69]
 ```
 
-2026-10-29 70 → 2026-12-01 70（+0）
+2026-10-30 70 → 2026-12-02 69（-1）
 
 
 ---

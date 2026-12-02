@@ -1,6 +1,6 @@
 # Pick-Your-AI/.github
 
-⭐ 3 · Python · 推送 2026-11-17 · [GitHub](https://github.com/Pick-Your-AI/.github) · [官网](https://github.com/Pick-Your-AI) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Pick Your AI 组织的档案与社区治理文件仓库**
 

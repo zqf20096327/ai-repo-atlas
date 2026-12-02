@@ -1,6 +1,6 @@
 # ignfab/geocontext
 
-⭐ 34 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ignfab/geocontext) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ignfab/geocontext) · 组织维护
 
 **面向 AI 助手的法国 Géoplateforme 地理数据 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ignfab/geocontext 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 32, 33, 34, 34]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 28 --> 36
+    line [29, 30, 32, 33, 34, 35]
 ```
 
-2026-10-29 29 → 2026-12-01 34（+5）
+2026-10-30 29 → 2026-12-02 35（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # github/copilot-engine-sdk
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/github/copilot-engine-sdk) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/github/copilot-engine-sdk) · 组织维护
 
 **GitHub Copilot agent 平台的引擎构建 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "github/copilot-engine-sdk 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-29 23 → 2026-12-01 23（+0）
+2026-10-30 23 → 2026-12-02 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CotaAI/cota
 
-⭐ 32 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
 
 **通过标注思维链对话示例构建领域对话智能体的平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CotaAI/cota 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-10-29 31 → 2026-12-01 32（+1）
+2026-10-30 31 → 2026-12-02 32（+1）
 
 
 ---

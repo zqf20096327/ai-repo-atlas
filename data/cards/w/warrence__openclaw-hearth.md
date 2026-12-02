@@ -1,6 +1,6 @@
 # warrence/openclaw-hearth
 
-⭐ 16 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/warrence/openclaw-hearth) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/warrence/openclaw-hearth) · 个人维护
 
 **自托管的家庭多用户 AI 聊天应用，基于 OpenClaw**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "warrence/openclaw-hearth 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 15, 16, 16]
+    title "warrence/openclaw-hearth 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 14 --> 18
+    line [16, 15, 16, 17]
 ```
 
-2026-10-29 15 → 2026-12-01 16（+1）
+2026-10-30 16 → 2026-12-02 17（+1）
 
 
 ---

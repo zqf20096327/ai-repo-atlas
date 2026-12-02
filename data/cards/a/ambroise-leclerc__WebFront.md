@@ -1,6 +1,6 @@
 # ambroise-leclerc/WebFront
 
-⭐ 47 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ambroise-leclerc/WebFront) · [官网](www.webfront.fr) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 C++ 开发者提供基于 TypeScript/React 的反应式 GUI 框架**
 
@@ -11,7 +11,7 @@ Header-only 的 C++23 UI 库：应用逻辑留在 C++，界面用 TypeScript/Rea
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

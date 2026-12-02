@@ -1,6 +1,6 @@
 # amplifying-ai/awesome-generative-engine-optimization
 
-⭐ 543 · 推送 2026-04-14 · [GitHub](https://github.com/amplifying-ai/awesome-generative-engine-optimization) · 组织维护
+⭐ 544 · 推送 2026-04-14 · [GitHub](https://github.com/amplifying-ai/awesome-generative-engine-optimization) · 组织维护
 
 **生成式引擎优化（GEO）资源策展清单：指南、工具与研究**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amplifying-ai/awesome-generative-engine-optimization 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 530 --> 544
-    line [533, 534, 535, 531, 539, 540, 541, 542, 541, 542, 541, 542, 543, 543]
+    title "amplifying-ai/awesome-generative-engine-optimization 星数(近 13 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 530 --> 545
+    line [534, 535, 531, 539, 540, 541, 542, 541, 542, 541, 542, 543, 544]
 ```
 
-2026-10-29 533 → 2026-12-01 543（+10）
+2026-10-30 534 → 2026-12-02 544（+10）
 
 
 ---

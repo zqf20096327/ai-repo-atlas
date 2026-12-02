@@ -1,6 +1,6 @@
 # MoonshotAI/kimi-agent-sdk
 
-⭐ 583 · TypeScript · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/MoonshotAI/kimi-agent-sdk) · 组织维护
+⭐ 584 · TypeScript · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/MoonshotAI/kimi-agent-sdk) · 组织维护
 
 **在应用中接入 Kimi CLI agent 运行时的多语言 SDK**
 
@@ -45,12 +45,12 @@ MoonshotAI 提供的 Go/Node.js/Python 三语言 SDK，将 Kimi Code（Kimi CLI�
 ```mermaid
 xychart-beta
     title "MoonshotAI/kimi-agent-sdk 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 578 --> 584
-    line [581, 580, 579, 580, 581, 582, 583, 582, 583, 583]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 578 --> 585
+    line [581, 580, 579, 580, 581, 582, 583, 582, 583, 584]
 ```
 
-2026-10-29 581 → 2026-12-01 583（+2）
+2026-10-30 581 → 2026-12-02 584（+3）
 
 
 ---

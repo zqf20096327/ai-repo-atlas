@@ -46,12 +46,12 @@ JevGPT 是构建在 TypeSafe AI `jev-latest` 决策模型上的聊天客户端�
 ```mermaid
 xychart-beta
     title "Bewinxed/jevgpt 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-29 32 → 2026-12-01 32（+0）
+2026-10-30 32 → 2026-12-02 32（+0）
 
 
 ---

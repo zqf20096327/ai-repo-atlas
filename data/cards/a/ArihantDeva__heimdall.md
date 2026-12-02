@@ -1,6 +1,6 @@
 # ArihantDeva/heimdall
 
-⭐ 143 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ArihantDeva/heimdall) · [官网](https://www.npmjs.com/package/@arihantdeva/heimdall) · 个人维护
+⭐ 144 · JavaScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ArihantDeva/heimdall) · [官网](https://www.npmjs.com/package/@arihantdeva/heimdall) · 个人维护
 
 **给 AI 编码代理提供跨仓库持久记忆与可验证检索**
 
@@ -46,12 +46,12 @@ Heimdall 是一个本地守护进程形式的代理记忆工具：用 tree-sitte
 ```mermaid
 xychart-beta
     title "ArihantDeva/heimdall 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 135 --> 144
-    line [136, 137, 136, 137, 139, 140, 142, 143, 143]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-20", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 135 --> 145
+    line [136, 137, 136, 137, 139, 140, 142, 143, 144]
 ```
 
-2026-10-29 136 → 2026-12-01 143（+7）
+2026-10-30 136 → 2026-12-02 144（+8）
 
 
 ---

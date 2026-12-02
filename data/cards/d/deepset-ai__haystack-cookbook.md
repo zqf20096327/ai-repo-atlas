@@ -1,6 +1,6 @@
 # deepset-ai/haystack-cookbook
 
-⭐ 551 · Jupyter Notebook · 推送 2026-11-02 · [GitHub](https://github.com/deepset-ai/haystack-cookbook) · [官网](https://haystack.deepset.ai/cookbook) · 组织维护
+⭐ 551 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/deepset-ai/haystack-cookbook) · [官网](https://haystack.deepset.ai/cookbook) · 组织维护
 
 **Haystack 框架的示例 notebook 集合：演示模型接入与检索用法**
 
@@ -44,12 +44,12 @@ deepset 维护的 Haystack 示例 notebook 合集，覆盖不同模型提供商�
 ```mermaid
 xychart-beta
     title "deepset-ai/haystack-cookbook 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-28", "2026-12-02"]
     y-axis "stars" 547 --> 552
     line [549, 548, 550, 551, 550, 551, 551]
 ```
 
-2026-10-29 549 → 2026-12-01 551（+2）
+2026-10-30 549 → 2026-12-02 551（+2）
 
 
 ---

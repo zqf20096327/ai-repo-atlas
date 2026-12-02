@@ -1,6 +1,6 @@
 # Hatamleh/ship-app
 
-⭐ 12 · TypeScript · 推送 2026-08-07 · [GitHub](https://github.com/Hatamleh/ship-app) · [官网](https://qacart.com) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-08-07 · [GitHub](https://github.com/Hatamleh/ship-app) · [官网](https://qacart.com) · 个人维护
 
 **教学软件测试用的发货管理应用，内置 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hatamleh/ship-app 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-10", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-10 11 → 2026-12-01 12（+1）
+2026-11-10 11 → 2026-12-02 13（+2）
 
 
 ---

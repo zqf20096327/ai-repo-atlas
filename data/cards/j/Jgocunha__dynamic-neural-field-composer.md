@@ -1,6 +1,6 @@
 # Jgocunha/dynamic-neural-field-composer
 
-⭐ 19 · C++ · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Jgocunha/dynamic-neural-field-composer) · [官网](https://youtu.be/Ss_FOccIM_o) · 个人维护
+⭐ 19 · C++ · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Jgocunha/dynamic-neural-field-composer) · [官网](https://youtu.be/Ss_FOccIM_o) · 个人维护
 
 **构建与仿真动态神经场（DNF）架构的 C++20 库与交互应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jgocunha/dynamic-neural-field-composer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 19（+0）
 
 
 ---

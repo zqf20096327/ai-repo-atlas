@@ -1,6 +1,6 @@
 # wilhelm-lab/dlomix
 
-⭐ 44 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/wilhelm-lab/dlomix) · [官网](https://dlomix.readthedocs.io/) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/wilhelm-lab/dlomix) · [官网](https://dlomix.readthedocs.io/) · 组织维护
 
 **蛋白质组学深度学习框架：多后端实现肽段预测模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wilhelm-lab/dlomix 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 41 --> 45
-    line [43, 42, 44, 44]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 41 --> 46
+    line [43, 42, 44, 45]
 ```
 
-2026-10-29 43 → 2026-12-01 44（+1）
+2026-10-30 43 → 2026-12-02 45（+2）
 
 
 ---

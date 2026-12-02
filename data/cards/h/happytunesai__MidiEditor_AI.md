@@ -1,6 +1,6 @@
 # happytunesai/MidiEditor_AI
 
-⭐ 27 · C++ · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 个人维护
+⭐ 28 · C++ · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/happytunesai/MidiEditor_AI) · [官网](https://midieditor-ai.de/) · 个人维护
 
 **带 AI 副驾驶的 Windows MIDI 编辑器，自然语言作曲改谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "happytunesai/MidiEditor_AI 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27, 27]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 22 --> 29
+    line [23, 24, 25, 26, 27, 28]
 ```
 
-2026-10-29 23 → 2026-12-01 27（+4）
+2026-10-30 23 → 2026-12-02 28（+5）
 
 
 ---

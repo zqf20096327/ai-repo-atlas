@@ -1,6 +1,6 @@
 # hwdsl2/scribecrate-live
 
-⭐ 41 · Shell · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/hwdsl2/scribecrate-live) · [官网](https://scribecrate.live) · 组织维护 · 中文 README
+⭐ 41 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hwdsl2/scribecrate-live) · [官网](https://scribecrate.live) · 组织维护 · 中文 README
 
 **自托管实时语音转写服务器，WebSocket 与 OpenAI 兼容 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hwdsl2/scribecrate-live 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
     y-axis "stars" 36 --> 42
     line [38, 37, 39, 41, 41]
 ```
 
-2026-10-29 38 → 2026-12-01 41（+3）
+2026-10-30 38 → 2026-12-02 41（+3）
 
 
 ---

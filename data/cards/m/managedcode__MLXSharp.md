@@ -1,6 +1,6 @@
 # managedcode/MLXSharp
 
-⭐ 10 · C# · MIT · 推送 2026-11-23 · [GitHub](https://github.com/managedcode/MLXSharp) · 组织维护
+⭐ 10 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/managedcode/MLXSharp) · 组织维护
 
 **在 .NET 中接入 Apple MLX 的封装库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "managedcode/MLXSharp 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-01"]
+    x-axis ["2026-11-08", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-01 10（+0）
+2026-11-08 10 → 2026-12-02 10（+0）
 
 
 ---

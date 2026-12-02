@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gavinchen-520/agent-user-interaction 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-10-29 5 → 2026-12-01 5（+0）
+2026-10-30 5 → 2026-12-02 5（+0）
 
 
 ---

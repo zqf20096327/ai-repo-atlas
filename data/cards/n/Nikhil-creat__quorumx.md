@@ -1,6 +1,6 @@
 # Nikhil-creat/quorumx
 
-⭐ 3 · HTML · 推送 2026-10-15 · [GitHub](https://github.com/Nikhil-creat/quorumx) · [官网](https://nikhil-creat.github.io/quorumx/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览器端 Raft KV 集群演示页，含 Groq 助手与 CNN 热力图**
 

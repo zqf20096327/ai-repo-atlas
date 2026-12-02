@@ -1,6 +1,6 @@
 # ilien-dev/svipall
 
-⭐ 24 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/ilien-dev/svipall) · [官网](https://svipall.ilien.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 Rust 网页抓取 MCP 服务器与 CLI，供 AI agent 阅读 Web**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

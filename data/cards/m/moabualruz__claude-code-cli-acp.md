@@ -1,6 +1,6 @@
 # moabualruz/claude-code-cli-acp
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/moabualruz/claude-code-cli-acp) · [官网](https://www.npmjs.com/package/claude-code-cli-acp) · 个人维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/moabualruz/claude-code-cli-acp) · [官网](https://www.npmjs.com/package/claude-code-cli-acp) · 个人维护
 
 **把 Claude Code CLI 接入 ACP 编辑器（如 Zed）的 Rust 适配器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moabualruz/claude-code-cli-acp 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-10-29 19 → 2026-12-01 21（+2）
+2026-10-30 19 → 2026-12-02 22（+3）
 
 
 ---

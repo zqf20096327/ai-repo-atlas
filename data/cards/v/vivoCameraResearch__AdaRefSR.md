@@ -1,6 +1,6 @@
 # vivoCameraResearch/AdaRefSR
 
-⭐ 74 · Python · 推送 2026-05-19 · [GitHub](https://github.com/vivoCameraResearch/AdaRefSR) · 组织维护 · 中文 README
+⭐ 75 · Python · 推送 2026-05-19 · [GitHub](https://github.com/vivoCameraResearch/AdaRefSR) · 组织维护 · 中文 README
 
 **基于参考图的单步扩散超分辨率研究框架（ICLR 2026）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vivoCameraResearch/AdaRefSR 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-01"]
-    y-axis "stars" 70 --> 75
-    line [71, 72, 71, 73, 74, 74]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-02"]
+    y-axis "stars" 70 --> 76
+    line [71, 72, 71, 73, 74, 75]
 ```
 
-2026-10-29 71 → 2026-12-01 74（+3）
+2026-10-30 71 → 2026-12-02 75（+4）
 
 
 ---

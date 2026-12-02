@@ -1,6 +1,6 @@
 # hyperai/triton-cn
 
-⭐ 130 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/hyperai/triton-cn) · [官网](https://triton.hyper.ai) · 组织维护 · 中文 README
+⭐ 131 · TypeScript · MIT · 推送 2026-03-05 · [GitHub](https://github.com/hyperai/triton-cn) · [官网](https://triton.hyper.ai) · 组织维护 · 中文 README
 
 **Triton 中文文档翻译项目：GPU 内核编程语言的学习资料**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hyperai/triton-cn 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 127 --> 131
-    line [129, 128, 129, 130, 130]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 127 --> 132
+    line [129, 128, 129, 130, 131]
 ```
 
-2026-10-29 129 → 2026-12-01 130（+1）
+2026-10-30 129 → 2026-12-02 131（+2）
 
 
 ---

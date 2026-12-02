@@ -1,6 +1,6 @@
 # burakgon/opendictate-desktop
 
-⭐ 4 · Rust · MIT · 推送 2026-11-10 · [GitHub](https://github.com/burakgon/opendictate-desktop) · [官网](https://github.com/burakgon/opendictate-desktop/releases/latest) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/burakgon/opendictate-desktop) · [官网](https://github.com/burakgon/opendictate-desktop/releases/latest) · 个人维护
 
 **桌面语音输入与语音命令工具：按键即说即录，支持自定义模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "burakgon/opendictate-desktop 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-18", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-18 3 → 2026-12-01 4（+1）
+2026-11-18 3 → 2026-12-02 5（+2）
 
 
 ---

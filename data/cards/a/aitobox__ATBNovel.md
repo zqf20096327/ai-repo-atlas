@@ -1,6 +1,6 @@
 # aitobox/ATBNovel
 
-⭐ 11 · HTML · MIT · 推送 2026-09-12 · [GitHub](https://github.com/aitobox/ATBNovel) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-09-12 · [GitHub](https://github.com/aitobox/ATBNovel) · 个人维护 · 中文 README
 
 **面向长篇小说创作者的全自动多智能体 AI 写作与管理平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aitobox/ATBNovel 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-19", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-30", "2026-11-19", "2026-12-02"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 12（+2）
 
 
 ---

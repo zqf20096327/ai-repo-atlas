@@ -1,6 +1,6 @@
 # microsoft/typechat.net
 
-⭐ 229 · C# · MIT · 推送 2026-11-29 · [GitHub](https://github.com/microsoft/typechat.net) · 组织维护
+⭐ 229 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/microsoft/typechat.net) · 组织维护
 
 **帮助 .NET 开发者用强类型构建自然语言界面库**
 
@@ -46,12 +46,12 @@ TypeChat.NET 提供跨平台 .NET 库，借助语言模型把用户自然语言�
 ```mermaid
 xychart-beta
     title "microsoft/typechat.net 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 228 --> 231
     line [230, 229, 229]
 ```
 
-2026-10-29 230 → 2026-12-01 229（-1）
+2026-10-30 230 → 2026-12-02 229（-1）
 
 
 ---

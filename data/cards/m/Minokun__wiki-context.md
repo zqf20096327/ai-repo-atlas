@@ -1,6 +1,6 @@
 # Minokun/wiki-context
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Minokun/wiki-context) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Minokun/wiki-context) · 个人维护 · 中文 README
 
 **为 AI Agent 提供离线编译知识库与零幻觉检索的 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Minokun/wiki-context 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-01 3（+0）
+2026-11-26 3 → 2026-12-02 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # JuliusBrussee/cavegemma
 
-⭐ 123 · Python · 推送 2026-11-17 · [GitHub](https://github.com/JuliusBrussee/cavegemma) · [官网](https://huggingface.co/JBrussee/gemma-4-31B-caveman) · 个人维护
+⭐ 124 · Python · 推送 2026-11-17 · [GitHub](https://github.com/JuliusBrussee/cavegemma) · [官网](https://huggingface.co/JBrussee/gemma-4-31B-caveman) · 个人维护
 
 **以穴居人简练风格输出回答的 Gemma 4 31B LoRA 微调模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JuliusBrussee/cavegemma 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-01"]
-    y-axis "stars" 119 --> 124
-    line [121, 120, 122, 123, 123]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    y-axis "stars" 119 --> 125
+    line [121, 120, 122, 123, 124]
 ```
 
-2026-10-29 121 → 2026-12-01 123（+2）
+2026-10-30 121 → 2026-12-02 124（+3）
 
 
 ---

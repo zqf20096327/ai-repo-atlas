@@ -1,6 +1,6 @@
 # critias-ai/critias-pricing-agent
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/critias-ai/critias-pricing-agent) · [官网](https://critias.ai) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/critias-ai/critias-pricing-agent) · [官网](https://critias.ai) · 组织维护
 
 **本地定价分析 agent：对自己数据做毛利与价量分析并核验数字**
 
@@ -46,12 +46,12 @@ Critias 是一个开源定价分析 agent，以本地浏览器应用形式运行
 ```mermaid
 xychart-beta
     title "critias-ai/critias-pricing-agent 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-01"]
+    x-axis ["2026-11-13", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-13 3 → 2026-12-01 3（+0）
+2026-11-13 3 → 2026-12-02 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # unarbos/arbos
 
-⭐ 33 · Rust · 推送 2026-11-20 · [GitHub](https://github.com/unarbos/arbos) · [官网](https://arbos.life) · 个人维护
+⭐ 33 · Rust · 推送 2026-11-30 · [GitHub](https://github.com/unarbos/arbos) · [官网](https://arbos.life) · 个人维护
 
 **自托管的 AI agent 工作台：Mac/iPhone/终端与项目 agent 对话协作**
 
@@ -45,12 +45,12 @@ Arbos 是面向单用户的 AI agent 协作平台，自称可自托管的 Grokbo
 ```mermaid
 xychart-beta
     title "unarbos/arbos 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
     y-axis "stars" 30 --> 34
     line [32, 31, 32, 33, 33]
 ```
 
-2026-10-29 32 → 2026-12-01 33（+1）
+2026-10-30 32 → 2026-12-02 33（+1）
 
 
 ---

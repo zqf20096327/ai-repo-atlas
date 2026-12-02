@@ -46,12 +46,12 @@ SwiftUI（iOS）与 Jetpack Compose（Android）构建的开源圣经应用，�
 ```mermaid
 xychart-beta
     title "vanities/swiftbible 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 13（+0）
 
 
 ---

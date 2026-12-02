@@ -1,6 +1,6 @@
 # ACEyumoooo/Girl-Agent-Love
 
-⭐ 3 · Ren'Py · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/ACEyumoooo/Girl-Agent-Love) · 个人维护 · 中文 README
+⭐ 3 · Ren'Py · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ACEyumoooo/Girl-Agent-Love) · 个人维护 · 中文 README
 
 **基于 Ren'Py 的 AI 实时生成 galgame 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ACEyumoooo/Girl-Agent-Love 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-01"]
+    x-axis ["2026-11-14", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-14 3 → 2026-12-01 3（+0）
+2026-11-14 3 → 2026-12-02 3（+0）
 
 
 ---

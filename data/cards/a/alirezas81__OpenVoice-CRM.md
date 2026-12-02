@@ -1,6 +1,6 @@
 # alirezas81/OpenVoice-CRM
 
-⭐ 7 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/alirezas81/OpenVoice-CRM) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/alirezas81/OpenVoice-CRM) · 个人维护
 
 **开源实时语音对话与电话客服 CRM 骨架，本地麦克风接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alirezas81/OpenVoice-CRM 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02"]
     y-axis "stars" 4 --> 8
     line [5, 7, 7]
 ```
 
-2026-11-27 5 → 2026-12-01 7（+2）
+2026-11-27 5 → 2026-12-02 7（+2）
 
 
 ---

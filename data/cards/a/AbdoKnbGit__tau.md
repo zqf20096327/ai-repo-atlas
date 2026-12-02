@@ -1,10 +1,10 @@
 # AbdoKnbGit/tau
 
-⭐ 434 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
+⭐ 434 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
 
-**面向开发者的自适应编码 Agent 命令行工具，内置 30 个提供商适配**
+**面向开发者的终端自适应编码 agent，多 provider 直连**
 
-Tau 是一个终端中运行的编码 Agent harness，通过 npx 安装后以 `tau` 命令启动，`/login` 选择提供商即可工作。内置完整 agent loop（tools、skills、subagents、MCP、LSP、hooks）、影子 git 快照与恢复、持久 Python 内核、终端 Mermaid 图、浏览器自动化、可对话的存活子代理、GitHub 自动化与故障回退。要求 Node.js 24 LTS（20.19+/22.12+ 亦可）及 Git、Bash、gh，可选 Go 构建原生辅助程序。
+Tau 是运行在终端的编码 agent（harness），npm 安装、`tau` 命令启动，内置完整 agent 循环（工具、skills、子代理、MCP 服务器、hooks、LSP）。30 个 provider 各有原生适配器直连各自 API，无代理转发。提供基于独立 shadow git 仓库的快照回滚、持久 Python 内核单回合批量执行、终端 Mermaid 绘图、Chrome 浏览器自动化、QR 配对的手机远程控制与共享会话、GitHub 自动化、子代理模型按 provider 配置及故障回退。需 Node.js 20.19+（推荐 24 LTS）、Git、Bash。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ Tau 是一个终端中运行的编码 Agent harness，通过 npx 安装后以 `t
 
 ## 能力要点
 
-- 30 个提供商原生适配器，直连各提供商 API，无代理层
-- 影子 git 仓库中的工作树快照，支持保存、diff 与恢复
-- 持久 Python 内核：多文件任务单轮执行，减少上下文膨胀
-- 可交互的持久子代理，支持并行编辑排队与独立模型配置
+- 30 个 provider 原生适配器，直连 API 无代理
+- 快照/时间旅行基于独立 shadow git 仓库
+- 持久 Python 内核单回合运行工作流
+- QR 配对手机远程控制与团队共享会话链接
 
 ## 适用场景
 
-- 在终端中让 AI Agent 直接修改和审查代码库
-- 用手机远程查看、提示并批准本地运行的 Agent 会话
-- 子代理用低价模型做检索以降低整体调用开销
-- Agent 改坏代码后从快照恢复到之前的状态
+- 在终端用自然语言驱动多 provider 模型完成编码任务
+- agent 破坏文件后用快照恢复到之前状态
+- 多子代理并行检索代码库并各自指定模型
+- 用手机远程查看并批准本机运行的 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: Tau is an adaptive coding harness that is simple to use. It costs less to run, gives you higher quality output, and
+> L61: 30 providers with native adapters. Not a routing layer, not a translation proxy. Each provider speaks its own API t
 > L65: Everything a full agent loop needs is built in: tools, skills, subagents, MCP servers, LSP and hooks. It all works 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AbdoKnbGit/tau 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-01"]
+    title "AbdoKnbGit/tau 星数(近 13 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 418 --> 435
-    line [422, 423, 419, 425, 427, 428, 429, 430, 432, 431, 432, 433, 434, 434]
+    line [423, 419, 425, 427, 428, 429, 430, 432, 431, 432, 433, 434, 434]
 ```
 
-2026-10-29 422 → 2026-12-01 434（+12）
+2026-10-30 423 → 2026-12-02 434（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `ad9bd64e57ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4a015aeb4a84` · [字段定义](../../DATASET.md)*

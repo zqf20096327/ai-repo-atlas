@@ -1,6 +1,6 @@
 # MicroClub-USTHB/micro-bot
 
-⭐ 4 · Python · 推送 2026-11-29 · [GitHub](https://github.com/MicroClub-USTHB/micro-bot) · [官网](https://micro-bot.microclub.info) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Micro Club 社团的文档问答 RAG 助手：带来源引用**
 

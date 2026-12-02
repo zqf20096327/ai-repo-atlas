@@ -45,12 +45,12 @@ Rust 编写的向量数据库库：以 λτ（lambda-tau，Rayleigh-Laplacian �
 ```mermaid
 xychart-beta
     title "tuned-org-uk/arrowspace-rs 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-29 43 → 2026-12-01 43（+0）
+2026-10-30 43 → 2026-12-02 43（+0）
 
 
 ---

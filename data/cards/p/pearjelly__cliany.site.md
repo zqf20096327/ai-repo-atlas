@@ -1,6 +1,6 @@
 # pearjelly/cliany.site
 
-⭐ 10 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/pearjelly/cliany.site) · [官网](https://www.cliany.site) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/pearjelly/cliany.site) · [官网](https://www.cliany.site) · 个人维护 · 中文 README
 
 **把重复浏览器操作录制成可复用 CLI 命令的自动化框架**
 
@@ -46,12 +46,12 @@ cliany-site 通过 Chrome CDP 观察页面 AXTree，借助 LLM（Claude/GPT-4o�
 ```mermaid
 xychart-beta
     title "pearjelly/cliany.site 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

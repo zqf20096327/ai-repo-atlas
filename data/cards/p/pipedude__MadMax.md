@@ -1,6 +1,6 @@
 # pipedude/MadMax
 
-⭐ 19 · Python · 推送 2026-06-13 · [GitHub](https://github.com/pipedude/MadMax) · 个人维护
+⭐ 18 · Python · 推送 2026-06-13 · [GitHub](https://github.com/pipedude/MadMax) · 个人维护
 
 **面向设备的实时语音 agent，带本地唤醒词与长期记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pipedude/MadMax 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-10-29 19 → 2026-12-01 19（+0）
+2026-10-30 19 → 2026-12-02 18（-1）
 
 
 ---

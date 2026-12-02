@@ -1,6 +1,6 @@
 # zerocostaipro/awesome-zerocost-ai
 
-⭐ 3 · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/zerocostaipro/awesome-zerocost-ai) · [官网](https://zerocostai.pro) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向找免费 AI 工具的用户：937+ 经核验免登录工具清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

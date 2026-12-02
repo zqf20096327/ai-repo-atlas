@@ -1,6 +1,6 @@
 # jcmgray/autoray
 
-⭐ 176 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/jcmgray/autoray) · [官网](https://autoray.readthedocs.io) · 个人维护
+⭐ 176 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/jcmgray/autoray) · [官网](https://autoray.readthedocs.io) · 个人维护
 
 **后端无关的张量运算抽象库：一套代码适配多个数组框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jcmgray/autoray 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 173 --> 177
     line [175, 174, 176, 176]
 ```
 
-2026-10-29 175 → 2026-12-01 176（+1）
+2026-10-30 175 → 2026-12-02 176（+1）
 
 
 ---

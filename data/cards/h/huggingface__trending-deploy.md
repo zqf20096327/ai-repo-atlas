@@ -45,12 +45,12 @@ Hugging Face 维护的部署决策工具：给定一组带趋势分数（trendin
 ```mermaid
 xychart-beta
     title "huggingface/trending-deploy 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 12（+0）
 
 
 ---

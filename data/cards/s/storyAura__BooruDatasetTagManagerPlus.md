@@ -1,6 +1,6 @@
 # storyAura/BooruDatasetTagManagerPlus
 
-⭐ 31 · C# · MIT · 推送 2026-11-20 · [GitHub](https://github.com/storyAura/BooruDatasetTagManagerPlus) · 个人维护 · 中文 README
+⭐ 32 · C# · MIT · 推送 2026-11-20 · [GitHub](https://github.com/storyAura/BooruDatasetTagManagerPlus) · 个人维护 · 中文 README
 
 **面向 LoRA/角色数据集的 Windows 打标工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "storyAura/BooruDatasetTagManagerPlus 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 23 --> 32
-    line [25, 24, 26, 27, 28, 29, 30, 31, 31]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 23 --> 33
+    line [25, 24, 26, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-10-29 25 → 2026-12-01 31（+6）
+2026-10-30 25 → 2026-12-02 32（+7）
 
 
 ---

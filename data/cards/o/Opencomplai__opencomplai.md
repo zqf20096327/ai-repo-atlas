@@ -1,6 +1,6 @@
 # Opencomplai/opencomplai
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Opencomplai/opencomplai) · [官网](https://opencomplai.com/) · 组织维护
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Opencomplai/opencomplai) · [官网](https://opencomplai.com/) · 组织维护
 
 **面向 CI/CD 的 EU AI Act 合规自动化规则引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Opencomplai/opencomplai 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-02"]
     y-axis "stars" 16 --> 21
     line [17, 18, 17, 18, 19, 20, 20]
 ```
 
-2026-10-29 17 → 2026-12-01 20（+3）
+2026-10-30 17 → 2026-12-02 20（+3）
 
 
 ---

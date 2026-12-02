@@ -1,6 +1,6 @@
 # lopadova/claude-mem-sync
 
-⭐ 27 · TypeScript · MIT · 推送 2026-06-20 · [GitHub](https://github.com/lopadova/claude-mem-sync) · [官网](https://doc.claude-mem-sync.padosoft.com) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-06-20 · [GitHub](https://github.com/lopadova/claude-mem-sync) · [官网](https://doc.claude-mem-sync.padosoft.com) · 个人维护
 
 **为 claude-mem 提供团队 AI 记忆共享：经 git 同步开发者间记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lopadova/claude-mem-sync 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-10-29 27 → 2026-12-01 27（+0）
+2026-10-30 27 → 2026-12-02 28（+1）
 
 
 ---

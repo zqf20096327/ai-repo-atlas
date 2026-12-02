@@ -1,6 +1,6 @@
 # DaniloCVieira/iMESc
 
-⭐ 10 · R · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/DaniloCVieira/iMESc) · 个人维护
+⭐ 11 · R · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/DaniloCVieira/iMESc) · 个人维护
 
 **面向环境科学的交互式机器学习数据分析应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DaniloCVieira/iMESc 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 11（+1）
 
 
 ---

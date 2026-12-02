@@ -1,6 +1,6 @@
 # BetaBots-LLC/callimachus
 
-⭐ 49 · Rust · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/BetaBots-LLC/callimachus) · [官网](https://callimachus.app) · 组织维护
+⭐ 49 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/BetaBots-LLC/callimachus) · [官网](https://callimachus.app) · 组织维护
 
 **为开发者本地索引并检索 13 种 AI 编码代理的会话历史**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BetaBots-LLC/callimachus 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-21", "2026-11-26", "2026-12-02"]
     y-axis "stars" 45 --> 51
     line [46, 47, 48, 49, 50, 49, 49]
 ```
 
-2026-10-29 46 → 2026-12-01 49（+3）
+2026-10-30 46 → 2026-12-02 49（+3）
 
 
 ---

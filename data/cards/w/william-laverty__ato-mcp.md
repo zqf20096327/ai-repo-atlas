@@ -1,6 +1,6 @@
 # william-laverty/ato-mcp
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/william-laverty/ato-mcp) · [官网](https://ato-mcp.com.au) · 个人维护
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/william-laverty/ato-mcp) · [官网](https://ato-mcp.com.au) · 个人维护
 
 **连接 AI agent 与澳大利亚税务知识库的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "william-laverty/ato-mcp 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-25", "2026-12-01"]
-    y-axis "stars" 11 --> 21
-    line [14, 15, 12, 16, 17, 18, 19, 20, 20]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-25", "2026-12-02"]
+    y-axis "stars" 11 --> 22
+    line [14, 15, 12, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-10-29 14 → 2026-12-01 20（+6）
+2026-10-30 14 → 2026-12-02 21（+7）
 
 
 ---

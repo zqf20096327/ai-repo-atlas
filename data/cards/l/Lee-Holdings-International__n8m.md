@@ -1,6 +1,6 @@
 # Lee-Holdings-International/n8m
 
-⭐ 10 · TypeScript · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Lee-Holdings-International/n8m) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Lee-Holdings-International/n8m) · 组织维护
 
 **给 n8n 用户的 AI CLI：从命令行生成、修改、测试、部署工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lee-Holdings-International/n8m 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-21", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-21 10 → 2026-12-01 10（+0）
+2026-11-21 10 → 2026-12-02 11（+1）
 
 
 ---

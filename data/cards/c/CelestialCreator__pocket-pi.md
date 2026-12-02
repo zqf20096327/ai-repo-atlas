@@ -1,6 +1,6 @@
 # CelestialCreator/pocket-pi
 
-⭐ 28 · Kotlin · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/CelestialCreator/pocket-pi) · [官网](https://github.com/CelestialCreator/pocket-pi/releases/latest) · 个人维护
+⭐ 27 · Kotlin · NOASSERTION · 推送 2026-05-14 · [GitHub](https://github.com/CelestialCreator/pocket-pi) · [官网](https://github.com/CelestialCreator/pocket-pi/releases/latest) · 个人维护
 
 **在 Android 手机上单 APK 运行 Pi 编程代理的应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CelestialCreator/pocket-pi 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-12-02"]
     y-axis "stars" 22 --> 29
-    line [23, 24, 23, 26, 27, 28, 28]
+    line [23, 24, 23, 26, 27, 28, 27]
 ```
 
-2026-10-29 23 → 2026-12-01 28（+5）
+2026-10-30 23 → 2026-12-02 27（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # intuit/foresight-rl-core
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/intuit/foresight-rl-core) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/intuit/foresight-rl-core) · 组织维护
 
 **给开发者的配置驱动 LLM 强化学习微调训练库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "intuit/foresight-rl-core 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-12-01"]
-    y-axis "stars" 6 --> 36
-    line [9, 8, 28, 30, 33, 34, 34]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-12-02"]
+    y-axis "stars" 6 --> 37
+    line [9, 8, 28, 30, 33, 34, 35]
 ```
 
-2026-10-29 9 → 2026-12-01 34（+25）
+2026-10-30 9 → 2026-12-02 35（+26）
 
 
 ---

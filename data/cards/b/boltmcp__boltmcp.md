@@ -1,6 +1,6 @@
 # boltmcp/boltmcp
 
-⭐ 371 · HCL · 推送 2026-11-23 · [GitHub](https://github.com/boltmcp/boltmcp) · [官网](https://install.boltmcp.io) · 组织维护
+⭐ 371 · HCL · 推送 2026-11-30 · [GitHub](https://github.com/boltmcp/boltmcp) · [官网](https://install.boltmcp.io) · 组织维护
 
 **在 Kubernetes 上部署 BoltMCP 的安装工具，支持 Claude 引导安装**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "boltmcp/boltmcp 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-26", "2026-12-02"]
     y-axis "stars" 369 --> 374
     line [371, 370, 372, 373, 372, 371, 371]
 ```
 
-2026-10-29 371 → 2026-12-01 371（+0）
+2026-10-30 371 → 2026-12-02 371（+0）
 
 
 ---

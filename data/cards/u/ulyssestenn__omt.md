@@ -1,6 +1,6 @@
 # ulyssestenn/omt
 
-⭐ 50 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ulyssestenn/omt) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ulyssestenn/omt) · 个人维护
 
 **本地 Ollama 模型跑分对比 CLI：同一提示词测试多个模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ulyssestenn/omt 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 50, 49, 50, 50]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 48 --> 52
+    line [50, 49, 50, 49, 50, 51]
 ```
 
-2026-10-29 50 → 2026-12-01 50（+0）
+2026-10-30 50 → 2026-12-02 51（+1）
 
 
 ---

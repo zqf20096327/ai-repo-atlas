@@ -1,6 +1,6 @@
 # eleboucher/memini
 
-⭐ 34 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/eleboucher/memini) · 个人维护
+⭐ 35 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/eleboucher/memini) · 个人维护
 
 **给 MCP 智能体提供持久分层记忆的 Go 单二进制服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eleboucher/memini 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 30 --> 35
-    line [33, 31, 34, 34]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 30 --> 36
+    line [33, 31, 34, 35]
 ```
 
-2026-10-29 33 → 2026-12-01 34（+1）
+2026-10-30 33 → 2026-12-02 35（+2）
 
 
 ---

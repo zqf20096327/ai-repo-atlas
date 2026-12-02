@@ -1,6 +1,6 @@
 # higra/Higra
 
-⭐ 119 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/higra/Higra) · [官网](https://higra.readthedocs.io/) · 组织维护
+⭐ 119 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/higra/Higra) · [官网](https://higra.readthedocs.io/) · 组织维护
 
 **面向稀疏图与层次化聚类分析的 C++/Python 库**
 
@@ -46,12 +46,12 @@ Higra 提供 C++/Python 双接口，专注稀疏图分析与层次化方法：�
 ```mermaid
 xychart-beta
     title "higra/Higra 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 117 --> 120
     line [118, 119, 119]
 ```
 
-2026-10-29 118 → 2026-12-01 119（+1）
+2026-10-30 118 → 2026-12-02 119（+1）
 
 
 ---

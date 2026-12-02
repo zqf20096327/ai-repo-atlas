@@ -1,6 +1,6 @@
 # emilsvennesson/opencode-websearch
 
-⭐ 75 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/emilsvennesson/opencode-websearch) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/emilsvennesson/opencode-websearch) · 个人维护
 
 **为 OpenCode 提供基于模型服务商内置搜索的网页搜索插件**
 
@@ -45,13 +45,13 @@ OpenCode 插件，为其 `websearch` 工具新增 `native` 后端，调用用户
 
 ```mermaid
 xychart-beta
-    title "emilsvennesson/opencode-websearch 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-01"]
-    y-axis "stars" 69 --> 76
-    line [71, 72, 73, 74, 70, 73, 74, 75, 75]
+    title "emilsvennesson/opencode-websearch 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02"]
+    y-axis "stars" 69 --> 77
+    line [72, 73, 74, 70, 73, 74, 75, 76]
 ```
 
-2026-10-29 71 → 2026-12-01 75（+4）
+2026-10-30 72 → 2026-12-02 76（+4）
 
 
 ---

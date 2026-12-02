@@ -46,12 +46,12 @@ Copyleaks 维护的 Angular npm 模块 @copyleaks/ng-web-report，在应用内�
 ```mermaid
 xychart-beta
     title "Copyleaks/ng-web-report 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-30 22 → 2026-12-02 22（+0）
 
 
 ---

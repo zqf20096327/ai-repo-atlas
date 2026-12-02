@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "parthmax2/ghostrun 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-12-01"]
-    y-axis "stars" 26 --> 29
-    line [28, 27, 27]
+    title "parthmax2/ghostrun 星数(近 2 点)"
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-10-29 28 → 2026-12-01 27（-1）
+2026-10-30 27 → 2026-12-02 27（+0）
 
 
 ---

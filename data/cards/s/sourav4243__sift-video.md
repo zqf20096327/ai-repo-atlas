@@ -1,6 +1,6 @@
 # sourav4243/sift-video
 
-⭐ 47 · Rust · GPL-3.0 · 推送 2026-04-07 · [GitHub](https://github.com/sourav4243/sift-video) · 个人维护
+⭐ 48 · Rust · GPL-3.0 · 推送 2026-04-07 · [GitHub](https://github.com/sourav4243/sift-video) · 个人维护
 
 **多模态语义视频搜索引擎：用自然语言检索视频内时间戳**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sourav4243/sift-video 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-10-29 47 → 2026-12-01 47（+0）
+2026-10-30 47 → 2026-12-02 48（+1）
 
 
 ---

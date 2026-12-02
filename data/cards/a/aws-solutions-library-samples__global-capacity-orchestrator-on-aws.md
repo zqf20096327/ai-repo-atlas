@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/global-capacity-orchestrator-on-aws
 
-⭐ 57 · Python · MIT-0 · 推送 2026-11-29 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
+⭐ 57 · Python · MIT-0 · 推送 2026-11-30 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
 
 **多区域 GPU/加速器算力编排平台：统一 API 提交训练与推理任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/global-capacity-orchestrator-on-aws 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-27", "2026-12-02"]
     y-axis "stars" 51 --> 58
     line [53, 52, 53, 55, 56, 57, 57]
 ```
 
-2026-10-29 53 → 2026-12-01 57（+4）
+2026-10-30 53 → 2026-12-02 57（+4）
 
 
 ---

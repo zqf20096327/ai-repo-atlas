@@ -1,6 +1,6 @@
 # binary-core-llc/bowerbot
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/binary-core-llc/bowerbot) · [官网](https://binarycore.us/bowerbot) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/binary-core-llc/bowerbot) · [官网](https://binarycore.us/bowerbot) · 组织维护
 
 **AI agent：从自然语言组装可投产的 OpenUSD 场景**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "binary-core-llc/bowerbot 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-12-02"]
     y-axis "stars" 34 --> 40
     line [36, 37, 35, 37, 38, 39, 39]
 ```
 
-2026-10-29 36 → 2026-12-01 39（+3）
+2026-10-30 36 → 2026-12-02 39（+3）
 
 
 ---

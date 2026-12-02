@@ -1,6 +1,6 @@
 # DolphinMiner/coderbook
 
-⭐ 3 · MIT · 推送 2026-10-16 · [GitHub](https://github.com/DolphinMiner/coderbook) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给程序员编码 agent 用的工程协作规范手册（技能）**
 
@@ -11,7 +11,7 @@ Coderbook 是一套面向编码 agent 的工程规范技能：将功能讨论、
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

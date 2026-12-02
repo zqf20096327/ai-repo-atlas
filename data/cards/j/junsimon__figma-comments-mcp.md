@@ -1,6 +1,6 @@
 # junsimon/figma-comments-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/junsimon/figma-comments-mcp) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/junsimon/figma-comments-mcp) · 个人维护
 
 **让 Claude 读取并操作 Figma/FigJam 画布评论的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "junsimon/figma-comments-mcp 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-01"]
+    x-axis ["2026-11-11", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-11 10 → 2026-12-01 10（+0）
+2026-11-11 10 → 2026-12-02 10（+0）
 
 
 ---

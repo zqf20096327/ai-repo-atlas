@@ -1,6 +1,6 @@
 # Skopaq-AI/skopaqtrader
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/Skopaq-AI/skopaqtrader) · [官网](https://skopaq-ai.github.io/skopaqtrader/) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/Skopaq-AI/skopaqtrader) · [官网](https://skopaq-ai.github.io/skopaqtrader/) · 组织维护
 
 **面向印度股市的开源多智能体 LLM 量化交易平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Skopaq-AI/skopaqtrader 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 21 --> 24
-    line [23, 22, 23, 23]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 21 --> 25
+    line [23, 22, 23, 24]
 ```
 
-2026-10-29 23 → 2026-12-01 23（+0）
+2026-10-30 23 → 2026-12-02 24（+1）
 
 
 ---

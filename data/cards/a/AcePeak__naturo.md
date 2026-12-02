@@ -1,6 +1,6 @@
 # AcePeak/naturo
 
-⭐ 11 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/AcePeak/naturo) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/AcePeak/naturo) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 Windows 桌面自动化引擎（MCP 服务器）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AcePeak/naturo 星数(近 3 点)"
-    x-axis ["2026-10-27", "2026-11-14", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-28", "2026-11-14", "2026-12-02"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-27 10 → 2026-12-01 11（+1）
+2026-10-28 10 → 2026-12-02 12（+2）
 
 
 ---

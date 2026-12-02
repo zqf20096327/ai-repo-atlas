@@ -1,6 +1,6 @@
 # ultron-hq/openhud
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ultron-hq/openhud) · [官网](https://openhud.ai) · 组织维护
+⭐ 9 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ultron-hq/openhud) · [官网](https://openhud.ai) · 组织维护
 
 **给 AI agent 提供屏幕查看与键鼠控制能力的桌面工具**
 
@@ -46,12 +46,12 @@ OpenHUD 通过 MCP 服务器让 Claude Code、Codex、Cursor 等任意 agent 看
 ```mermaid
 xychart-beta
     title "ultron-hq/openhud 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 9]
 ```
 
-2026-11-29 3 → 2026-12-01 5（+2）
+2026-11-29 3 → 2026-12-02 9（+6）
 
 
 ---

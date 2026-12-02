@@ -1,6 +1,6 @@
 # ccarter01011/traxagent-claude-plugin
 
-⭐ 171 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 个人维护
+⭐ 170 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ccarter01011/traxagent-claude-plugin) · [官网](https://www.traxagent.io) · 个人维护
 
 **给团队用 AI 助手查询与治理 AI 支出的 MCP 插件**
 
@@ -46,12 +46,12 @@ TraxAgent 提供一个只读 MCP 服务器（https://www.traxagent.io/mcp）和 
 ```mermaid
 xychart-beta
     title "ccarter01011/traxagent-claude-plugin 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
     y-axis "stars" 65 --> 182
-    line [74, 137, 136, 173, 171, 171]
+    line [74, 137, 136, 173, 171, 170]
 ```
 
-2026-11-21 74 → 2026-12-01 171（+97）
+2026-11-21 74 → 2026-12-02 170（+96）
 
 
 ---

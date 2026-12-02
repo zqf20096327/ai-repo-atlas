@@ -1,6 +1,6 @@
 # Aimee51819/FileFlipper
 
-⭐ 52 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Aimee51819/FileFlipper) · [官网](https://fileflipper.app) · 个人维护 · 中文 README
+⭐ 53 · C# · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Aimee51819/FileFlipper) · [官网](https://fileflipper.app) · 个人维护 · 中文 README
 
 **在 Finder/资源管理器中 Shift 拖拽即可转换文件格式的桌面工具**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Aimee51819/FileFlipper 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-12-01"]
-    y-axis "stars" 43 --> 53
-    line [47, 44, 50, 51, 52, 52]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-12-02"]
+    y-axis "stars" 43 --> 54
+    line [47, 44, 50, 51, 52, 53]
 ```
 
-2026-10-29 47 → 2026-12-01 52（+5）
+2026-10-30 47 → 2026-12-02 53（+6）
 
 
 ---

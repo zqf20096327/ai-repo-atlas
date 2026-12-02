@@ -1,6 +1,6 @@
 # jfaccioli/seo-keyword-clusters
 
-⭐ 57 · Jupyter Notebook · 推送 2025-12-05 · [GitHub](https://github.com/jfaccioli/seo-keyword-clusters) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **SEO 关键词聚类的早期原型（已归档，仅供学习）**
 

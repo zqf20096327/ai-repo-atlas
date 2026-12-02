@@ -1,6 +1,6 @@
 # ersilia-os/lazy-qsar
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/ersilia-os/lazy-qsar) · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ersilia-os/lazy-qsar) · 组织维护
 
 **少配置快速构建监督 QSAR 模型的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ersilia-os/lazy-qsar 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-01 10（+0）
+2026-11-26 10 → 2026-12-02 10（+0）
 
 
 ---

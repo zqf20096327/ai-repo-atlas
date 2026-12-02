@@ -1,6 +1,6 @@
 # KardelRuveyda/sovereign-cloud-devsummit26
 
-⭐ 4 · HTML · MIT · 推送 2026-10-18 · [GitHub](https://github.com/KardelRuveyda/sovereign-cloud-devsummit26) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **数据不出本机的 RAG 助手教学演示：三种模型后端一键切换**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

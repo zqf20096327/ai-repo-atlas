@@ -1,6 +1,6 @@
 # REAL-Lab-NU/MedicalRSI
 
-⭐ 7 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/REAL-Lab-NU/MedicalRSI) · [官网](https://real-lab-nu.github.io/MedicalRSI/) · 组织维护
+⭐ 8 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/REAL-Lab-NU/MedicalRSI) · [官网](https://real-lab-nu.github.io/MedicalRSI/) · 组织维护
 
 **给科研人员的医疗递归自我改进 Agent 训练框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "REAL-Lab-NU/MedicalRSI 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7, 7]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 7, 8]
 ```
 
-2026-11-27 3 → 2026-12-01 7（+4）
+2026-11-27 3 → 2026-12-02 8（+5）
 
 
 ---

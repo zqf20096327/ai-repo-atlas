@@ -1,6 +1,6 @@
 # romkravets/autoTestScreen
 
-⭐ 14 · JavaScript · 推送 2026-06-24 · [GitHub](https://github.com/romkravets/autoTestScreen) · 个人维护
+⭐ 14 · JavaScript · 推送 2026-11-30 · [GitHub](https://github.com/romkravets/autoTestScreen) · 个人维护
 
 **面向 vseosvita.ua 教师的 AI 试题生成与自动填站工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "romkravets/autoTestScreen 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-12-02"]
     y-axis "stars" 13 --> 18
     line [17, 16, 14, 14]
 ```
 
-2026-10-29 17 → 2026-12-01 14（-3）
+2026-10-30 17 → 2026-12-02 14（-3）
 
 
 ---

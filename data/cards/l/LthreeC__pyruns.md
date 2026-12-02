@@ -1,6 +1,6 @@
 # LthreeC/pyruns
 
-⭐ 47 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
 
 **磁盘优先的 Python 实验与终端任务运行管理器**
 
@@ -46,12 +46,12 @@ Pyruns 以 pip 包提供的 CLI 工具（短入口 pyr），把命令、配置�
 ```mermaid
 xychart-beta
     title "LthreeC/pyruns 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02"]
     y-axis "stars" 43 --> 54
     line [53, 52, 44, 45, 47, 47]
 ```
 
-2026-10-29 53 → 2026-12-01 47（-6）
+2026-10-30 53 → 2026-12-02 47（-6）
 
 
 ---

@@ -1,10 +1,10 @@
 # bmad-code-org/BMAD-METHOD
 
-⭐ 55,890 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
+⭐ 55,967 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) · 组织维护
 
-**给开发者的敏捷 AI 驱动开发方法：把想法变成可交付软件**
+**为 AI 编码工具提供敏捷 AI 驱动开发的技能模块与方法框架**
 
-一套基于 Agent Skills 开放格式的敏捷 AI 驱动开发（AiDD）方法与技能模块集合：BMad Agent 作为总协调入口，配合专职 agent（澄清、规划、架构、构建、验证）与工作流，把决策显式化并在会话间保留上下文。通过 npx 交互式安装器装入支持 skills 的 AI 编码工具（Claude Code、Codex、Cursor 等），提供 Fast Lane（小改动直达构建）与 Full Depth（规格/UX/架构/工单）两种路径，模块可自定义且随更新保留。要求 Node.js 22+、uv、Git。
+BMad Method 是一套面向 AI 驱动开发（AiDD）的敏捷方法与 Agent 技能模块集：通过 npx 安装器或各编码工具的原生插件市场，将专家 Agent（产品、架构、UX、开发等）与工作流装进支持 skills 的 AI 编码工具中，把需求、规格、架构与工单作为上下文在工作会话间传递。核心入口是 `bmad` Agent（负责安装、更新与调度），小改动走一步式 `bmad-build`，复杂工作扩展为共享规格与工单。要求宿主工具支持 skills，依赖 uv、Node.js 22+ 与 Git。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- BMad Agent 作为统一入口协调安装、更新与工作流调度
-- 基于开放 Agent Skills 格式，可与第三方技能并存
-- 官方可选模块：Toolsmith、Founder、Creative、TEA、BMad Loop、Game Dev Studio
-- 通过 _bmad/custom/ 实现跨更新的项目级自定义
+- `bmad` Agent 作为统一入口负责安装、更新与工作流调度
+- 基于开放的 Agent Skills 格式，可与第三方技能并用
+- 支持 Claude Code/Codex/Cursor 等工具的原生插件市场安装
+- 通过 `_bmad/custom/` 做项目级定制且可跨版本保留
 
 ## 适用场景
 
-- 在支持 skills 的 AI 编码工具中按敏捷流程交付软件
-- 为现有代码库引入规格与架构规划流程
-- 团队在会话间共享产品决策与工单上下文
+- 在 AI 编码工具中以结构化流程管理需求到构建的全过程
+- 个人开发者在周末原型项目上按需扩展规划深度
+- 团队在既有代码库上共享产品决策与架构上下文
 
 ## 场景标签
 
@@ -43,22 +43,22 @@
 
 ## 证据(README 行号)
 
-> L15: - **One front door, unlimited power** — The **BMad Agent (`bmad`)** is your Chief of Staff: ask it anything, let it
+> L7: **Agile Ai Driven Development — turn an idea or change request into working software without giving up the thinking.
 > L34: You need an AI coding tool that supports skills (such as Claude Code, Codex, or Cursor), uv for BMad setup and Pyth
-> L45: `npx bmad-method` wraps the Skills CLI (`install`, `update`, `status`), lets you pick modules and coding tools once
+> L43: npx bmad-method install -m method -t claude-code -y
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bmad-code-org/BMAD-METHOD 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 54363 --> 56028
-    line [54684, 54744, 54782, 54817, 54858, 54501, 55126, 55225, 55269, 55305, 55346, 55367, 55398, 55432, 55480, 55519, 55550, 55578, 55601, 55627, 55670, 55744, 55794, 55842, 55859, 55890, 55890]
+    title "bmad-code-org/BMAD-METHOD 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 54355 --> 56113
+    line [54744, 54782, 54817, 54858, 54501, 55126, 55225, 55269, 55305, 55346, 55367, 55398, 55432, 55480, 55519, 55550, 55578, 55601, 55627, 55670, 55744, 55794, 55842, 55859, 55890, 55967]
 ```
 
-2026-10-29 54,684 → 2026-12-01 55,890（+1,206）
+2026-10-30 54,744 → 2026-12-02 55,967（+1,223）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ac8a7564eab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8033fdaceca2` · [字段定义](../../DATASET.md)*

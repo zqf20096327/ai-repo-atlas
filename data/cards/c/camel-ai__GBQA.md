@@ -1,6 +1,6 @@
 # camel-ai/GBQA
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-06-25 · [GitHub](https://github.com/camel-ai/GBQA) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-06-25 · [GitHub](https://github.com/camel-ai/GBQA) · 组织维护
 
 **面向 agent 的工业级质量保障评测基准，评测真实软件中的缺陷发现能力**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "camel-ai/GBQA 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-10-29 17 → 2026-12-01 17（+0）
+2026-10-30 17 → 2026-12-02 16（-1）
 
 
 ---

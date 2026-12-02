@@ -1,6 +1,6 @@
 # nshkrdotcom/claude_agent_sdk
 
-⭐ 38 · Elixir · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
+⭐ 39 · Elixir · MIT · 推送 2026-11-26 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
 
 **Elixir 的 Claude Code SDK：以编程方式驱动 Claude CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nshkrdotcom/claude_agent_sdk 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    x-axis ["2026-10-30", "2026-11-13", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 35 --> 40
+    line [36, 37, 38, 39]
 ```
 
-2026-10-29 36 → 2026-12-01 38（+2）
+2026-10-30 36 → 2026-12-02 39（+3）
 
 
 ---

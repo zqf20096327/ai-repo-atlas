@@ -1,6 +1,6 @@
 # trflorian/virtual-hand-clone
 
-⭐ 22 · GDScript · MIT · 推送 2026-05-16 · [GitHub](https://github.com/trflorian/virtual-hand-clone) · [官网](https://medium.com/@flip.flo.dev/real-time-hand-tracking-in-godot-creating-virtual-3d-clones-of-my-hands-ecbfb73c2fcf) · 个人维护
+⭐ 22 · GDScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/trflorian/virtual-hand-clone) · [官网](https://medium.com/@flip.flo.dev/real-time-hand-tracking-in-godot-creating-virtual-3d-clones-of-my-hands-ecbfb73c2fcf) · 个人维护
 
 **用单个摄像头追踪手部并在 Godot 中生成 3D 手部克隆**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "trflorian/virtual-hand-clone 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-10-29 21 → 2026-12-01 22（+1）
+2026-10-30 21 → 2026-12-02 22（+1）
 
 
 ---

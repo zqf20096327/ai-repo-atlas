@@ -1,6 +1,6 @@
 # docker/portcullis
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/docker/portcullis) · 组织维护
+⭐ 17 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/docker/portcullis) · 组织维护
 
 **检测并脱敏文本中 API 令牌与云凭据的 Go 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "docker/portcullis 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-01"]
+    title "docker/portcullis 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 14, 16, 17, 17]
+    line [15, 16, 14, 16, 17, 17]
 ```
 
-2026-10-29 14 → 2026-12-01 17（+3）
+2026-10-30 15 → 2026-12-02 17（+2）
 
 
 ---

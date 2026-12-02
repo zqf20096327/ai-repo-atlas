@@ -45,12 +45,12 @@ AI SDK Guardrails 是一个为 Vercel AI SDK 提供输入/输出安全控制中�
 ```mermaid
 xychart-beta
     title "jagreehal/ai-sdk-guardrails 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-29 24 → 2026-12-01 24（+0）
+2026-10-30 24 → 2026-12-02 24（+0）
 
 
 ---

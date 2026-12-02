@@ -1,6 +1,6 @@
 # 6fears7/nospy-ai
 
-⭐ 13 · Go · MIT · 推送 2026-11-05 · [GitHub](https://github.com/6fears7/nospy-ai) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-11-05 · [GitHub](https://github.com/6fears7/nospy-ai) · 个人维护
 
 **LLM API 流量中的敏感信息脱敏与还原代理**
 
@@ -46,12 +46,12 @@ nospy 是部署在 AI agent 与 LLM API 之间的前向代理：请求中的密�
 ```mermaid
 xychart-beta
     title "6fears7/nospy-ai 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-29 13 → 2026-12-01 13（+0）
+2026-10-30 13 → 2026-12-02 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # s88cj-stack/Lithicsoft-Trainer-Forge
 
-⭐ 56 · HTML · 推送 2026-11-29 · [GitHub](https://github.com/s88cj-stack/Lithicsoft-Trainer-Forge) · 组织维护
+⭐ 56 · HTML · 推送 2026-12-01 · [GitHub](https://github.com/s88cj-stack/Lithicsoft-Trainer-Forge) · 组织维护
 
 **模型免疫化训练工具包：训练出难以被侧信道剖析的模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "s88cj-stack/Lithicsoft-Trainer-Forge 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-10-29 56 → 2026-12-01 56（+0）
+2026-10-30 56 → 2026-12-02 56（+0）
 
 
 ---

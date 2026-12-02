@@ -1,6 +1,6 @@
 # froehlicht/motion2midi
 
-⭐ 34 · HTML · 推送 2025-12-04 · [GitHub](https://github.com/froehlicht/motion2midi) · [官网](https://motion2midi.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **摄像头手部追踪驱动的 MIDI 控制插件，用于 DAW**
 

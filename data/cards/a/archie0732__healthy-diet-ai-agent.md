@@ -1,6 +1,6 @@
 # archie0732/healthy-diet-ai-agent
 
-⭐ 557 · TypeScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/archie0732/healthy-diet-ai-agent) · 个人维护 · 中文 README
+⭐ 558 · TypeScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/archie0732/healthy-diet-ai-agent) · 个人维护 · 中文 README
 
 **营养建议 AI agent 与版本感知 RAG 检索研究后端**
 
@@ -45,12 +45,12 @@ Bun + TypeScript 的营养问答 AI agent 后端，含食物图像 YOLO 识别�
 ```mermaid
 xychart-beta
     title "archie0732/healthy-diet-ai-agent 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
     y-axis "stars" 552 --> 614
-    line [608, 609, 608, 567, 561, 560, 559, 557, 557]
+    line [608, 609, 608, 567, 561, 560, 559, 557, 558]
 ```
 
-2026-11-12 608 → 2026-12-01 557（-51）
+2026-11-12 608 → 2026-12-02 558（-50）
 
 
 ---

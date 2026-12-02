@@ -1,6 +1,6 @@
 # sifanexisted/jaxpi2
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/sifanexisted/jaxpi2) · [官网](https://sifanexisted.github.io/jaxpi2/) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/sifanexisted/jaxpi2) · [官网](https://sifanexisted.github.io/jaxpi2/) · 组织维护
 
 **JAX 实现的物理信息神经网络库：解 PDE、多 GPU 训练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sifanexisted/jaxpi2 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 33 --> 36
+    line [35, 34]
 ```
 
-2026-10-29 35 → 2026-12-01 35（+0）
+2026-10-30 35 → 2026-12-02 34（-1）
 
 
 ---

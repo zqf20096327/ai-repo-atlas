@@ -1,6 +1,6 @@
 # ken-fs/awesome-ai-micro-drama
 
-⭐ 20 · 推送 2026-10-04 · [GitHub](https://github.com/ken-fs/awesome-ai-micro-drama) · [官网](https://openmicrodrama.com) · 个人维护 · 中文 README
+⭐ 21 · 推送 2026-10-04 · [GitHub](https://github.com/ken-fs/awesome-ai-micro-drama) · [官网](https://openmicrodrama.com) · 个人维护 · 中文 README
 
 **AI 竖屏短剧制作的开源工具、agent 技能与提示词策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ken-fs/awesome-ai-micro-drama 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4 --> 21
-    line [6, 5, 12, 15, 16, 17, 18, 19, 20, 20]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 22
+    line [6, 5, 12, 15, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-10-29 6 → 2026-12-01 20（+14）
+2026-10-30 6 → 2026-12-02 21（+15）
 
 
 ---

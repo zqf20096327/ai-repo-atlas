@@ -1,6 +1,6 @@
 # memvector/ext-memvector
 
-⭐ 27 · C++ · MIT · 推送 2026-03-02 · [GitHub](https://github.com/memvector/ext-memvector) · [官网](https://github.com/memvector/ext-memvector) · 组织维护
+⭐ 26 · C++ · MIT · 推送 2026-03-02 · [GitHub](https://github.com/memvector/ext-memvector) · [官网](https://github.com/memvector/ext-memvector) · 组织维护
 
 **PHP 进程内向量存储与本地嵌入/重排扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "memvector/ext-memvector 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 25 --> 28
-    line [26, 27, 26, 27, 27]
+    line [26, 27, 26, 27, 26]
 ```
 
-2026-10-29 26 → 2026-12-01 27（+1）
+2026-10-30 26 → 2026-12-02 26（+0）
 
 
 ---

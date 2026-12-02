@@ -1,6 +1,6 @@
 # alkhatibdev/dpolens
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/alkhatibdev/dpolens) · [官网](https://dpolens.com) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/alkhatibdev/dpolens) · [官网](https://dpolens.com) · 个人维护
 
 **自托管 MCP 服务器：为 AI 编码助手提供隐私政策与法律的精确版本化引用**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "alkhatibdev/dpolens 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-10-26", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-10-26 3 → 2026-12-01 10（+7）
+2026-10-26 3 → 2026-12-02 11（+8）
 
 
 ---

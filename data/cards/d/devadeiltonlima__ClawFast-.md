@@ -1,6 +1,6 @@
 # devadeiltonlima/ClawFast-
 
-⭐ 12 · MIT · 推送 2026-11-28 · [GitHub](https://github.com/devadeiltonlima/ClawFast-) · 个人维护
+⭐ 12 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/devadeiltonlima/ClawFast-) · 个人维护
 
 **终端里的 AI 渗透测试 Agent：recon、漏洞验证到报告**
 
@@ -46,12 +46,12 @@ ClawFast 是一个运行在终端（另有 Windows 桌面 App，beta）的 AI �
 ```mermaid
 xychart-beta
     title "devadeiltonlima/ClawFast- 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-27 10 → 2026-12-01 12（+2）
+2026-11-27 10 → 2026-12-02 12（+2）
 
 
 ---

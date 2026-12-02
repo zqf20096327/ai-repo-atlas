@@ -1,6 +1,6 @@
 # Forlives/21-day-self-interview
 
-⭐ 110 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/Forlives/21-day-self-interview) · 个人维护 · 中文 README
+⭐ 111 · Python · MIT · 推送 2026-06-08 · [GitHub](https://github.com/Forlives/21-day-self-interview) · 个人维护 · 中文 README
 
 **AI 存在主义心理咨询师技能：21 晚每晚三问并记忆回映**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Forlives/21-day-self-interview 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 104 --> 111
-    line [105, 106, 107, 105, 108, 109, 110, 110]
+    title "Forlives/21-day-self-interview 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 104 --> 112
+    line [106, 107, 105, 108, 109, 110, 111]
 ```
 
-2026-10-29 105 → 2026-12-01 110（+5）
+2026-10-30 106 → 2026-12-02 111（+5）
 
 
 ---

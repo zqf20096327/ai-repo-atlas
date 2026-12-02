@@ -1,10 +1,10 @@
 # lobehub/lobe-icons
 
-⭐ 2,743 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/lobehub/lobe-icons) · [官网](https://icons.lobehub.com) · 组织维护 · 中文 README
+⭐ 2,753 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lobehub/lobe-icons) · [官网](https://icons.lobehub.com) · 组织维护 · 中文 README
 
-**面向 React/React Native 应用的 340+ AI/LLM 品牌 Logo 图标库**
+**为 React/React Native 应用提供 340+ AI/LLM 品牌图标的图标库**
 
-Lobe Icons 收录 340+ AI 模型、服务商与应用品牌的 Logo，以 React 与 React Native 组件形式提供，同时发布静态 SVG/PNG/WEBP 资源。组件支持 mono、color、text、avatar 四种样式适配明暗主题，可传入模型或服务商 id（如 gpt-4o、openai）获取对应 Logo，按需导入以减小包体积，也可不经框架直接通过 CDN URL 引用图片。另提供 skills.md、llms.txt 与技能文件供编码代理读取使用。安装依赖 React 19，@lobehub/ui 为 peer dependency。
+面向前端开发者的 AI 品牌 Logo 图标包：收录 340+ 模型、服务商与应用品牌，以静态 SVG/PNG/WebP 与 React、React Native 组件两种形式提供，含单色、彩色、文字与头像四种样式，支持明暗主题；可按模型或服务商 id（如 gpt-4o、openai）取对应 Logo，按需引入以控制包体积。另提供 CDN 直链与 Vue 3 适配包，通过 skills.md 与 llms.txt 供编码 agent 读取用法。React 19 与 @lobehub/ui 为 peer 依赖。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Lobe Icons 收录 340+ AI 模型、服务商与应用品牌的 Logo，以 React 
 
 ## 能力要点
 
-- 340+ AI/LLM 品牌图标，覆盖模型、服务商与应用品牌
-- 传入模型/服务商 id 直接获取对应 Logo 组件
-- 提供 SVG/PNG/WEBP 静态资源与 CDN 直链（含明暗两套）
-- 提供 skills.md 与 llms.txt 供编码代理学习使用
+- 340+ AI 模型、服务商与应用品牌图标，支持 SVG/PNG/WebP 静态格式
+- 按模型/服务商 id 取 Logo（如 gpt-4o、openai）
+- Mono/Color/Text/Avatar 四种样式，适配明暗主题
+- 提供 skills.md 与 llms.txt 供编码 agent 自学用法
 
 ## 适用场景
 
-- 在 AI 应用界面中展示所接入模型或服务商的品牌图标
-- 在官网或文档中通过 CDN 链接直接引用 AI 品牌 Logo
-- React Native/Expo 应用中渲染 AI 品牌 Logo
-- 让编码代理按 skills.md 自动接入图标组件
+- 在 AI 应用界面中展示各模型与厂商品牌标识
+- React Native 应用中按需渲染 AI 品牌 Logo
+- 通过 CDN 直链在纯 HTML 页面嵌入 AI 品牌 PNG/WebP 图标
 
 ## 场景标签
 
- · 领域:前端开发/设计资源
+ · 领域:前端/设计资源
 
 ## 证据(README 行号)
 
-> L5: 340+ AI model and provider logos, ready for React, React Native, or as static SVG / PNG / WEBP.
 > L34: The logos of the AI world, ready to drop into your app: 300+ AI / LLM model, provider and application brands.
 > L40: - **Use it anywhere**: React, React Native, or plain image URLs from a CDN.
+> L41: - **AI-native**: Your coding agent can learn it on its own from `skills.md` and `llms.txt`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lobehub/lobe-icons 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2630 --> 2753
-    line [2656, 2657, 2658, 2661, 2664, 2640, 2683, 2692, 2697, 2700, 2705, 2701, 2704, 2705, 2707, 2709, 2713, 2716, 2721, 2725, 2727, 2731, 2737, 2739, 2741, 2743, 2743]
+    title "lobehub/lobe-icons 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2629 --> 2764
+    line [2657, 2658, 2661, 2664, 2640, 2683, 2692, 2697, 2700, 2705, 2701, 2704, 2705, 2707, 2709, 2713, 2716, 2721, 2725, 2727, 2731, 2737, 2739, 2741, 2743, 2753]
 ```
 
-2026-10-29 2,656 → 2026-12-01 2,743（+87）
+2026-10-30 2,657 → 2026-12-02 2,753（+96）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `fa11df1aeb83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4bc82d8d010b` · [字段定义](../../DATASET.md)*

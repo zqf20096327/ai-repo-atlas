@@ -1,6 +1,6 @@
 # akyourowngames/A.N.K.I.T.A
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/akyourowngames/A.N.K.I.T.A) · [官网](https://ankita-sable.vercel.app) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/akyourowngames/A.N.K.I.T.A) · [官网](https://ankita-sable.vercel.app) · 个人维护
 
 **开源桌面个人 AI 助手：Electron 应用+浮动伴侣+终端 CLI**
 
@@ -45,12 +45,12 @@ Ankita 是运行在 Windows 桌面的个人 AI 工作区，以 Electron 桌面�
 ```mermaid
 xychart-beta
     title "akyourowngames/A.N.K.I.T.A 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-28", "2026-10-31", "2026-11-08", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"]
     y-axis "stars" 10 --> 19
     line [11, 13, 15, 16, 17, 18, 18]
 ```
 
-2026-10-28 11 → 2026-12-01 18（+7）
+2026-10-28 11 → 2026-12-02 18（+7）
 
 
 ---

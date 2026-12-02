@@ -1,6 +1,6 @@
 # Nikhil-creat/nexusgate
 
-⭐ 3 · Go · 推送 2026-10-16 · [GitHub](https://github.com/Nikhil-creat/nexusgate) · [官网](https://nikhil-creat.github.io/nexusgate/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI/API 流量的 Go 网关：负载均衡、限流与鉴权**
 

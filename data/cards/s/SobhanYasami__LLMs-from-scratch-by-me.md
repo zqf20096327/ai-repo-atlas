@@ -1,6 +1,6 @@
 # SobhanYasami/LLMs-from-scratch-by-me
 
-⭐ 5 · HTML · 推送 2026-10-19 · [GitHub](https://github.com/SobhanYasami/LLMs-from-scratch-by-me) · [官网](https://sobhanyasami.github.io/LLMs-from-scratch-by-me/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用五种语言逐章实现《从零构建 LLM》的学习仓库**
 

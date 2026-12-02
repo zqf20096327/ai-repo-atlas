@@ -1,6 +1,6 @@
 # TonggiSimanjuntak/llm-hallucination
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-24 · [GitHub](https://github.com/TonggiSimanjuntak/llm-hallucination) · 组织维护
+⭐ 10 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/TonggiSimanjuntak/llm-hallucination) · 组织维护
 
 **印尼语公共服务问题 LLM 幻觉检测与 RAG 缓解研究项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TonggiSimanjuntak/llm-hallucination 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-26", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-01 10（+0）
+2026-11-26 10 → 2026-12-02 10（+0）
 
 
 ---

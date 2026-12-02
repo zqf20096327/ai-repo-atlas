@@ -1,6 +1,6 @@
 # dabit3/react-native-ai
 
-⭐ 1,306 · TypeScript · MIT · 推送 2026-09-05 · [GitHub](https://github.com/dabit3/react-native-ai) · [官网](https://nader.codes) · 个人维护
+⭐ 1,307 · TypeScript · MIT · 推送 2026-09-05 · [GitHub](https://github.com/dabit3/react-native-ai) · [官网](https://nader.codes) · 个人维护
 
 **构建跨平台移动 AI 应用的全栈框架，面向开发者**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dabit3/react-native-ai 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-12", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 1301 --> 1307
-    line [1303, 1302, 1304, 1305, 1304, 1305, 1306, 1306]
+    title "dabit3/react-native-ai 星数(近 7 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-12", "2026-11-21", "2026-11-23", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 1301 --> 1308
+    line [1302, 1304, 1305, 1304, 1305, 1306, 1307]
 ```
 
-2026-10-29 1,303 → 2026-12-01 1,306（+3）
+2026-10-30 1,302 → 2026-12-02 1,307（+5）
 
 
 ---

@@ -46,12 +46,12 @@ Object Scope 是一个纯浏览器端运行的物体检测平台，使用 Tensor
 ```mermaid
 xychart-beta
     title "fouad-salehi/object-scope 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-30", "2026-12-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-30 15 → 2026-12-01 15（+0）
+2026-11-30 15 → 2026-12-02 15（+0）
 
 
 ---

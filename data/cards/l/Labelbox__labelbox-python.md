@@ -1,6 +1,6 @@
 # Labelbox/labelbox-python
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Labelbox/labelbox-python) · [官网](https://labelbox.com) · 组织维护
+⭐ 158 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Labelbox/labelbox-python) · [官网](https://labelbox.com) · 组织维护
 
 **Labelbox 平台的 Python SDK：供企业做数据标注与模型评估**
 
@@ -46,12 +46,12 @@ Labelbox 官方 Python SDK，通过 API key 连接 Labelbox 平台，支持数�
 ```mermaid
 xychart-beta
     title "Labelbox/labelbox-python 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-29", "2026-12-02"]
     y-axis "stars" 156 --> 159
     line [158, 157, 158, 158]
 ```
 
-2026-10-29 158 → 2026-12-01 158（+0）
+2026-10-30 158 → 2026-12-02 158（+0）
 
 
 ---

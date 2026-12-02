@@ -45,12 +45,12 @@ Python CLI 工具，读取 feeds.txt 中的 RSS 订阅源，并发抓取并提�
 ```mermaid
 xychart-beta
     title "rb81/ollama-feed-summarizer 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-29 16 → 2026-12-01 16（+0）
+2026-10-30 16 → 2026-12-02 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Marbacj/SQL-Reconciliation-Agent
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-10-24 · [GitHub](https://github.com/Marbacj/SQL-Reconciliation-Agent) · 个人维护 · 中文 README
+⭐ 24 · Python · NOASSERTION · 推送 2026-10-24 · [GitHub](https://github.com/Marbacj/SQL-Reconciliation-Agent) · 个人维护 · 中文 README
 
 **自然语言 SQL 对账平台：非技术人员对话完成跨表差异核对**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Marbacj/SQL-Reconciliation-Agent 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    line [24, 23, 24]
 ```
 
-2026-10-29 24 → 2026-12-01 23（-1）
+2026-10-30 24 → 2026-12-02 24（+0）
 
 
 ---

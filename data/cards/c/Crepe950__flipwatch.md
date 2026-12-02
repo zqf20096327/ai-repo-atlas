@@ -1,6 +1,6 @@
 # Crepe950/flipwatch
 
-⭐ 8 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Crepe950/flipwatch) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管二手市场低价商品监控与 AI 交易分析工具**
 
@@ -11,7 +11,7 @@ FlipWatch 是一个自托管的本地二手交易平台监控工具：按关键�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

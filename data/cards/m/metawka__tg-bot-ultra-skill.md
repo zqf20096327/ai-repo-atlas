@@ -1,6 +1,6 @@
 # metawka/tg-bot-ultra-skill
 
-⭐ 3 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/metawka/tg-bot-ultra-skill) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/metawka/tg-bot-ultra-skill) · 个人维护
 
 **让 Claude Code 构建 Telegram 富消息机器人的技能与 BotFather MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metawka/tg-bot-ultra-skill 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-19", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-19 3 → 2026-12-01 3（+0）
+2026-11-19 3 → 2026-12-02 4（+1）
 
 
 ---

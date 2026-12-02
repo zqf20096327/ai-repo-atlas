@@ -1,6 +1,6 @@
 # Oal36ar/ytmaxxing
 
-⭐ 5 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Oal36ar/ytmaxxing) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Oal36ar/ytmaxxing) · 个人维护
 
 **把 YouTube 长视频转成 AI agent 可用的技能与知识库的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Oal36ar/ytmaxxing 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-01"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 8]
 ```
 
-2026-11-27 3 → 2026-12-01 5（+2）
+2026-11-27 3 → 2026-12-02 8（+5）
 
 
 ---

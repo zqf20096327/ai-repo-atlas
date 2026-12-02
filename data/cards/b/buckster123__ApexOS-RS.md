@@ -1,6 +1,6 @@
 # buckster123/ApexOS-RS
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/buckster123/ApexOS-RS) · 个人维护
+⭐ 11 · Rust · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/buckster123/ApexOS-RS) · 个人维护
 
 **跑在自有单板机上的本地 AI agent 系统，可自我改写代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "buckster123/ApexOS-RS 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-10", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-10 10 → 2026-12-01 10（+0）
+2026-11-10 10 → 2026-12-02 11（+1）
 
 
 ---

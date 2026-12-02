@@ -1,6 +1,6 @@
 # sao-coding/locus
 
-⭐ 149 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
+⭐ 172 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 GPU 渲染数据库客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sao-coding/locus 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 104 --> 153
-    line [108, 137, 149, 149]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 102 --> 178
+    line [108, 137, 149, 172]
 ```
 
-2026-11-28 108 → 2026-12-01 149（+41）
+2026-11-28 108 → 2026-12-02 172（+64）
 
 
 ---

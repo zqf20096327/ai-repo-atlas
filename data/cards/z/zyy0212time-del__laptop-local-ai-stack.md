@@ -1,6 +1,6 @@
 # zyy0212time-del/laptop-local-ai-stack
 
-⭐ 10 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/zyy0212time-del/laptop-local-ai-stack) · 个人维护
+⭐ 10 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zyy0212time-del/laptop-local-ai-stack) · 个人维护
 
 **消费级笔记本本地 AI 全栈调优工程案例：运行时+量化+推理策略+评测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zyy0212time-del/laptop-local-ai-stack 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-01 10（+0）
+2026-11-28 10 → 2026-12-02 10（+0）
 
 
 ---

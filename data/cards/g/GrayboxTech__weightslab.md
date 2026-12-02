@@ -1,6 +1,6 @@
 # GrayboxTech/weightslab
 
-⭐ 182 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/GrayboxTech/weightslab) · [官网](https://www.graybx.com) · 组织维护
+⭐ 183 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/GrayboxTech/weightslab) · [官网](https://www.graybx.com) · 组织维护
 
 **ML 团队实时监控并中途干预 PyTorch 训练的平台**
 
@@ -45,13 +45,13 @@ WeightsLab 通过包装参数、模型、优化器与数据集接入现有 PyTor
 
 ```mermaid
 xychart-beta
-    title "GrayboxTech/weightslab 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 168 --> 183
-    line [170, 175, 176, 169, 177, 178, 179, 180, 181, 182, 182]
+    title "GrayboxTech/weightslab 星数(近 10 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-19", "2026-11-20", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 168 --> 184
+    line [175, 176, 169, 177, 178, 179, 180, 181, 182, 183]
 ```
 
-2026-10-29 170 → 2026-12-01 182（+12）
+2026-10-30 175 → 2026-12-02 183（+8）
 
 
 ---

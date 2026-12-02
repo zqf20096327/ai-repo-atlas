@@ -43,12 +43,12 @@ LangExtract 的 provider 插件包，用于通过 AWS Bedrock 调用模型完成
 ```mermaid
 xychart-beta
     title "andyxhadji/langextract-bedrock 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

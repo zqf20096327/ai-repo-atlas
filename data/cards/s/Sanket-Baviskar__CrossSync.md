@@ -1,6 +1,6 @@
 # Sanket-Baviskar/CrossSync
 
-⭐ 6 · Kotlin · GPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/Sanket-Baviskar/CrossSync) · [官网](https://github.com/Sanket-Baviskar/CrossSync/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 与 Android 间局域网剪贴板与文件同步工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

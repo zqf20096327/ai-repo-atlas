@@ -1,10 +1,10 @@
 # strands-agents/harness-sdk
 
-⭐ 9,319 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/strands-agents/harness-sdk) · [官网](http://strandsagents.com/) · 组织维护
+⭐ 9,325 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/strands-agents/harness-sdk) · [官网](http://strandsagents.com/) · 组织维护
 
-**Python/TypeScript 开源 SDK：构建并端到端控制 AI agent**
+**面向开发者的开源 AI agent 构建与运行 SDK**
 
-Strands Agents 是在 Python 与 TypeScript 中构建和运行 AI agent 的开源 SDK，以模型驱动方式用少量代码搭建 agent 循环。SDK 内置生命周期控制（轮次上限、token 预算、取消）、工具与结构化输出、MCP、多 agent 模式、记忆与会话、流式、护栏、追踪与评测；另提供组装好的 harness（create_harness/createHarness）、CLI、MCP server 与文档站，以 monorepo 形式组织。模型可替换，默认走 Amazon Bedrock（TypeScript），需配置 AWS 凭证或传入其他模型。
+以模型驱动方式构建和运行 AI agent 的开源 SDK，提供 Python、TypeScript、Rust 三种实现（Rust 为 developer preview）。monorepo 包含完整组装的 harness、底层 SDK、CLI、MCP server 与文档站点。SDK 内置 agent loop、生命周期控制（turn 限制、token 预算、取消）、工具与结构化输出、MCP、多 agent 模式、memory/sessions、流式输出、guardrails、tracing 与 evals，在用户进程内运行，无托管控制平面。默认模型后端为 Amazon Bedrock，需配置 AWS 凭据或换用其他 provider。
 
 ## 筛选速览
 
@@ -13,47 +13,45 @@ Strands Agents 是在 Python 与 TypeScript 中构建和运行 AI agent 的开�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Python 与 TypeScript 双 SDK，含 agent 循环、模型 providers 与工具
-- harness 通过 create_harness()/createHarness() 提供带基准默认值的组装 agent
-- 内置 MCP、双向流式、多 agent 模式、护栏、追踪与评测
-- CLI 与面向编码 agent 的 MCP server、Claude Code/Codex/Cursor 插件
+- Python/TypeScript/Rust 三语言 SDK 与 create_harness() 快速组装入口
+- 支持 Amazon Bedrock、Anthropic、OpenAI、Gemini、Ollama 等模型后端
+- 内置 MCP、双向流式、多 agent 模式、guardrails、tracing 与 evals
+- 提供 strands CLI 终端原型与面向编码 agent 的 MCP server
 
 ## 适用场景
 
-- 用几行代码搭建生产级 agent 而非手写 agent 循环
-- 在本地进程内运行 agent，无需托管控制平面
-- 统一接口切换多家模型 provider 与云后端
-- 为编码 agent 提供 Strands 脚手架与文档知识
+- 在自有进程中构建生产级 AI agent 并端到端控制 agent loop
+- 需要跨模型后端可移植的 agent 应用开发
+- 通过 MCP 与 guardrails 接入工具并拦截校验 agent 行为
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L29: Strands Agents is an open-source SDK for building and running AI agents in Python and TypeScript. Choose Strands wh
-> L56: - **Model agnostic.** First-class support for Amazon Bedrock, Anthropic, OpenAI, and Gemini, plus many more provide
-> L98: The Strands Harness SDK lets you go deeper and control every part of the agent: the loop, tools, model providers, m
+> L29: Strands Agents is an open-source SDK for building and running AI agents in Python, TypeScript and Rust (developer p
+> L58: - **Model agnostic.** First-class support for Amazon Bedrock, Anthropic, OpenAI, and Gemini, plus many more provide
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "strands-agents/harness-sdk 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 8904 --> 9356
-    line [8986, 8996, 9005, 9014, 9023, 8941, 9077, 9148, 9174, 9191, 9199, 9209, 9216, 9226, 9236, 9247, 9257, 9262, 9265, 9272, 9279, 9290, 9293, 9301, 9306, 9319, 9319]
+    title "strands-agents/harness-sdk 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 8903 --> 9363
+    line [8996, 9005, 9014, 9023, 8941, 9077, 9148, 9174, 9191, 9199, 9209, 9216, 9226, 9236, 9247, 9257, 9262, 9265, 9272, 9279, 9290, 9293, 9301, 9306, 9319, 9325]
 ```
 
-2026-10-29 8,986 → 2026-12-01 9,319（+333）
+2026-10-30 8,996 → 2026-12-02 9,325（+329）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `4866c1160bba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `f2edcf376159` · [字段定义](../../DATASET.md)*

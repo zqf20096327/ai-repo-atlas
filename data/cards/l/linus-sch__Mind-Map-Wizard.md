@@ -1,6 +1,6 @@
 # linus-sch/Mind-Map-Wizard
 
-⭐ 360 · JavaScript · NOASSERTION · 推送 2026-07-19 · [GitHub](https://github.com/linus-sch/Mind-Map-Wizard) · [官网](https://mindmapwizard.com) · 个人维护
+⭐ 361 · JavaScript · NOASSERTION · 推送 2026-07-19 · [GitHub](https://github.com/linus-sch/Mind-Map-Wizard) · [官网](https://mindmapwizard.com) · 个人维护
 
 **浏览器内运行的 AI 文本生成思维导图工具**
 
@@ -46,12 +46,12 @@ mindmapwizard.com 背后的开源项目：用户输入主题或上传文件，�
 ```mermaid
 xychart-beta
     title "linus-sch/Mind-Map-Wizard 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-27", "2026-12-02"]
     y-axis "stars" 357 --> 362
-    line [359, 358, 360, 361, 360, 360]
+    line [359, 358, 360, 361, 360, 361]
 ```
 
-2026-10-29 359 → 2026-12-01 360（+1）
+2026-10-30 359 → 2026-12-02 361（+2）
 
 
 ---

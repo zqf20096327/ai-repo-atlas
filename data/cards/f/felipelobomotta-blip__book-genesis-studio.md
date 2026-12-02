@@ -1,6 +1,6 @@
 # felipelobomotta-blip/book-genesis-studio
 
-⭐ 173 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/felipelobomotta-blip/book-genesis-studio) · [官网](https://felipelobomotta-blip.github.io/book-genesis-studio/) · 个人维护
+⭐ 174 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/felipelobomotta-blip/book-genesis-studio) · [官网](https://felipelobomotta-blip.github.io/book-genesis-studio/) · 个人维护
 
 **给 AI agent 提供从想法到成书的写作工作流插件**
 
@@ -44,13 +44,13 @@ Book Genesis 为 Claude Code、Codex、OpenCode 等多个 agent 宿主安装一�
 
 ```mermaid
 xychart-beta
-    title "felipelobomotta-blip/book-genesis-studio 星数(近 18 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 148 --> 175
-    line [152, 153, 156, 150, 159, 160, 161, 162, 163, 164, 165, 166, 168, 169, 170, 172, 173, 173]
+    title "felipelobomotta-blip/book-genesis-studio 星数(近 17 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 148 --> 176
+    line [153, 156, 150, 159, 160, 161, 162, 163, 164, 165, 166, 168, 169, 170, 172, 173, 174]
 ```
 
-2026-10-29 152 → 2026-12-01 173（+21）
+2026-10-30 153 → 2026-12-02 174（+21）
 
 
 ---

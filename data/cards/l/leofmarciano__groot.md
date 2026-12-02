@@ -1,6 +1,6 @@
 # leofmarciano/groot
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/leofmarciano/groot) · [官网](marcianotheory.com) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/leofmarciano/groot) · [官网](marcianotheory.com) · 个人维护
 
 **开源类型化决策模型：长上下文上一次前向给出校准概率分布**
 
@@ -46,12 +46,12 @@ Groot 1 是基于 mmBERT 编码器（small/base 各一，分别 149M/482M 参数
 ```mermaid
 xychart-beta
     title "leofmarciano/groot 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 11 --> 16
-    line [13, 12, 14, 15, 15]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 11 --> 19
+    line [13, 12, 14, 15, 18]
 ```
 
-2026-10-29 13 → 2026-12-01 15（+2）
+2026-10-30 13 → 2026-12-02 18（+5）
 
 
 ---

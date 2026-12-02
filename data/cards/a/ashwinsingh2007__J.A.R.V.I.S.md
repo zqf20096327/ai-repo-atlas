@@ -1,6 +1,6 @@
 # ashwinsingh2007/J.A.R.V.I.S
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/ashwinsingh2007/J.A.R.V.I.S) · [官网](https://ashwinsingh2007.github.io/J.A.R.V.I.S/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ashwinsingh2007/J.A.R.V.I.S) · [官网](https://ashwinsingh2007.github.io/J.A.R.V.I.S/) · 个人维护
 
 **macOS 语音助手：唤醒词对话、本地语音与记忆，Claude Code 驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashwinsingh2007/J.A.R.V.I.S 星数(近 3 点)"
-    x-axis ["2026-11-01", "2026-11-15", "2026-12-01"]
+    x-axis ["2026-11-01", "2026-11-15", "2026-12-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-01 3 → 2026-12-01 4（+1）
+2026-11-01 3 → 2026-12-02 4（+1）
 
 
 ---

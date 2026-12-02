@@ -1,6 +1,6 @@
 # warning5/quant-platform
 
-⭐ 19 · Java · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/warning5/quant-platform) · [官网](https://www.hwtx.site) · 个人维护 · 中文 README
+⭐ 20 · Java · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/warning5/quant-platform) · [官网](https://www.hwtx.site) · 个人维护 · 中文 README
 
 **A 股量化投研一体化平台：因子挖掘、回测与 AI 分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "warning5/quant-platform 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-10-29 18 → 2026-12-01 19（+1）
+2026-10-30 18 → 2026-12-02 20（+2）
 
 
 ---

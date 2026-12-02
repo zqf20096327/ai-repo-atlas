@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Evolutionary-Intelligence/SAEI-Swarm-and-Evolutionary-Intelligence 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 154 --> 156
     line [155, 155]
 ```
 
-2026-10-29 155 → 2026-12-01 155（+0）
+2026-10-30 155 → 2026-12-02 155（+0）
 
 
 ---

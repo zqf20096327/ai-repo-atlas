@@ -1,6 +1,6 @@
 # PavelShaura/review_ducktective
 
-⭐ 21 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/PavelShaura/review_ducktective) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/PavelShaura/review_ducktective) · 个人维护 · 中文 README
 
 **自托管 LLM 代码评审平台：可离线运行，findings 附代码证据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PavelShaura/review_ducktective 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-30", "2026-12-02"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    line [19, 20, 21, 20]
 ```
 
-2026-10-29 19 → 2026-12-01 21（+2）
+2026-10-30 19 → 2026-12-02 20（+1）
 
 
 ---

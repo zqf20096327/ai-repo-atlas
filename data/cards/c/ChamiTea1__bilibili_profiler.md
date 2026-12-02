@@ -1,6 +1,6 @@
 # ChamiTea1/bilibili_profiler
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/ChamiTea1/bilibili_profiler) · [官网](chami.asia) · 个人维护 · 中文 README
 
 **分析B站弹幕发送者画像的本地工具，含LLM判定**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChamiTea1/bilibili_profiler 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-25", "2026-10-27", "2026-11-06", "2026-11-08", "2026-11-20"]
-    y-axis "stars" 4 --> 10
-    line [5, 7, 8, 9, 8, 9, 9]
+    title "ChamiTea1/bilibili_profiler 星数(近 6 点)"
+    x-axis ["2026-10-19", "2026-10-25", "2026-10-27", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 9, 8, 9, 10]
 ```
 
-2026-10-18 5 → 2026-11-20 9（+4）
+2026-10-19 7 → 2026-12-02 10（+3）
 
 
 ---

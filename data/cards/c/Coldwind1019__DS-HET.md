@@ -1,6 +1,6 @@
 # Coldwind1019/DS-HET
 
-⭐ 3 · Java · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Coldwind1019/DS-HET) · [官网](https://github.com/Coldwind1019/DS-HET/releases) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Coldwind1019/DS-HET) · [官网](https://github.com/Coldwind1019/DS-HET/releases) · 个人维护 · 中文 README
 
 **在 Android 手机本地运行 DeepSeek Harness 的 AI 终端应用**
 
@@ -46,12 +46,12 @@ Android 应用，内置 proot Ubuntu 容器与 Node.js 运行时，在本机运�
 ```mermaid
 xychart-beta
     title "Coldwind1019/DS-HET 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-01 3（+0）
+2026-11-29 3 → 2026-12-02 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PaddlePaddle/PaDiff
 
-⭐ 53 · Python · 推送 2025-12-05 · [GitHub](https://github.com/PaddlePaddle/PaDiff) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Paddle 与 PyTorch 模型精度对齐工具，定位精度 diff 首现位置**
 

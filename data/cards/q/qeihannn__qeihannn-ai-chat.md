@@ -1,6 +1,6 @@
 # qeihannn/qeihannn-ai-chat
 
-⭐ 12 · TypeScript · 推送 2025-12-05 · [GitHub](https://github.com/qeihannn/qeihannn-ai-chat) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的 AI 聊天界面，基于 Ollama 隐私优先**
 

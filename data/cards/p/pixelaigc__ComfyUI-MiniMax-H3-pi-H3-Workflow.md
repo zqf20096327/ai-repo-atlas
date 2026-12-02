@@ -1,6 +1,6 @@
 # pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow
 
-⭐ 108 · 推送 2026-11-23 · [GitHub](https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow) · [官网](https://pixelaigc.cc) · 个人维护 · 中文 README
+⭐ 122 · 推送 2026-11-23 · [GitHub](https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow) · [官网](https://pixelaigc.cc) · 个人维护 · 中文 README
 
 **ComfyUI 首尾帧音视频生成工作流，面向 RTX 3060 用户**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 41 --> 114
-    line [47, 80, 82, 87, 108, 108]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 40 --> 129
+    line [47, 80, 82, 87, 108, 122]
 ```
 
-2026-11-25 47 → 2026-12-01 108（+61）
+2026-11-25 47 → 2026-12-02 122（+75）
 
 
 ---

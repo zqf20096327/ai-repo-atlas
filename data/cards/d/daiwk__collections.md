@@ -1,6 +1,6 @@
 # daiwk/collections
 
-⭐ 149 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/daiwk/collections) · [官网](https://www.daiwk.net/) · 个人维护 · 中文 README
+⭐ 150 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/daiwk/collections) · [官网](https://www.daiwk.net/) · 个人维护 · 中文 README
 
 **算法工程师的 LLM×搜广推×Agent 知识库与论文笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daiwk/collections 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-01"]
-    y-axis "stars" 148 --> 150
-    line [149, 149]
+    x-axis ["2026-11-26", "2026-12-02"]
+    y-axis "stars" 148 --> 151
+    line [149, 150]
 ```
 
-2026-11-26 149 → 2026-12-01 149（+0）
+2026-11-26 149 → 2026-12-02 150（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Perplexity lily 引擎的 fork，用 Rust 与手写 Metal 内核在 Apple Silico
 ```mermaid
 xychart-beta
     title "fabiogreter/lily-qwen3.8-flash-next 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-02", "2026-12-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 12（+1）
 
 
 ---

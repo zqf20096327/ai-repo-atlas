@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "carlosplanchon/betterhtmlchunking 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-10-29 57 → 2026-12-01 57（+0）
+2026-10-30 57 → 2026-12-02 57（+0）
 
 
 ---

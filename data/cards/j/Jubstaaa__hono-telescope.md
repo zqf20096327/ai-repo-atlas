@@ -1,6 +1,6 @@
 # Jubstaaa/hono-telescope
 
-⭐ 28 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Jubstaaa/hono-telescope) · [官网](https://hono-telescope.ilkerbalcilar.com/telescope) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Jubstaaa/hono-telescope) · [官网](https://hono-telescope.ilkerbalcilar.com/telescope) · 个人维护
 
 **Hono 应用的 Telescope 式调试面板，附带供 AI agent 读取遥测的 MCP 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jubstaaa/hono-telescope 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-28", "2026-12-02"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-10-29 27 → 2026-12-01 28（+1）
+2026-10-30 27 → 2026-12-02 28（+1）
 
 
 ---

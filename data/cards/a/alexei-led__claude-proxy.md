@@ -1,6 +1,6 @@
 # alexei-led/claude-proxy
 
-⭐ 3 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alexei-led/claude-proxy) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/alexei-led/claude-proxy) · 个人维护
 
 **为 Claude Code 提供单一本地端点接入多家模型提供方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexei-led/claude-proxy 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-01"]
+    x-axis ["2026-11-27", "2026-12-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-01 3（+0）
+2026-11-27 3 → 2026-12-02 3（+0）
 
 
 ---

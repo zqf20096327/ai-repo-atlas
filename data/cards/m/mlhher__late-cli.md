@@ -1,10 +1,10 @@
 # mlhher/late-cli
 
-⭐ 458 · Go · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/mlhher/late-cli) · 个人维护
+⭐ 458 · Go · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/mlhher/late-cli) · 个人维护 · 中文 README
 
-**面向本地模型的编码 agent CLI：隔离上下文长任务不掉链**
+**面向编程任务的开发者 CLI agent：以子代理隔离保护主上下文**
 
-用 Go 编写的终端编码 agent，单静态二进制、零运行时依赖。核心机制是将主编排器与临时 Coder/Researcher 子代理隔离：子代理的中间执行噪声在任务完成后销毁，仅结构化结果回传，使编排器上下文维持在 64k 以内而累计任务可达数十万 token。还提供针对 llama.cpp/llama-server 的实时 logit 偏置、工具注册表剪枝、并行子代理（默认关闭）、插件系统（npm/Git/本地目录）与基于 podman 的无根 devcontainer 沙箱。定位本地模型工作流，自动发现运行在 :9931 端口的 llama-server。
+用 Go 编写的命令行编码 agent。机制上：主编排器不含文件写入工具、以 AST 拦截会改动仓库的 bash 重定向，编辑强制放入一次性并行子代理执行，结束后仅返回结构化诊断；支持混合模型路由（/model 切换）与并行子代理数量配置。单静态二进制、无运行时依赖，可连接本地 llama-server 或通过 OPENAI_* 环境变量接入云 API；支持 rootless Podman 无人值守运行、MCP 与插件。限制：无人值守模式文档标注为不受支持。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 主编排器与子代理架构性强隔离，子代理临时上下文用后销毁
-- 对 llama.cpp/llama-server 实现实时 logit 偏置抑制冗余思考 token
-- 并行子代理可通过 --max-async-subagents 启用，工具注册表物理剪枝
-- Go 静态二进制，启动 <10ms，无遥测
+- 主编排器物理移除写入工具并 AST 拦截 bash 改写，编辑走一次性并行子代理
+- 单静态 Go 二进制，零依赖，自动连接 :9931 的 llama-server
+- /model 混合路由：编排器与工人可分别指定本地或云模型
+- late-podman 支持 rootless 容器内无人值守运行与 MCP/插件系统
 
 ## 适用场景
 
-- 在消费级硬件上用量化本地模型跑长周期编码任务
-- 让 agent 自主解决跨文件重构与合并冲突
-- 在一次性容器中 overnight 自主运行编码工作流
+- 在本地小模型上运行长时程重构与多文件任务
+- 夜间无人值守批量执行大规模改动
+- 用便宜模型跑工人、强模型做编排以降低成本
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Late isolates execution steps to keep your model's context clean during long workflows.
-> L63: 1. **Architecturally Enforced Isolation:** The Lead Orchestrator strictly plans and verifies. It spawns ephemeral C
-> L147: Zero config. Point `llama-server` at any GGUF and Late connects on `:9931` automatically.
+> L9:  Late strips write tools from the planner and blocks bash workarounds.
+> L62: 1. **Hard-Enforced Tool Pruning (Not a Prompt Suggestion):** The Orchestrator literally has no file-writing tools a
+> L64: 3. **Parallel Subagents:** Independent plan steps run concurrently across isolated workers (`--max-async-subagents`
+> L102: Start `llama-server` on port `:9931` with any GGUF and launch `late`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mlhher/late-cli 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02"]
     y-axis "stars" 445 --> 460
     line [452, 453, 454, 446, 455, 456, 457, 458, 459, 458, 458]
 ```
 
-2026-10-29 452 → 2026-12-01 458（+6）
+2026-10-30 452 → 2026-12-02 458（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `820934568b8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `1876c8ce67b8` · [字段定义](../../DATASET.md)*

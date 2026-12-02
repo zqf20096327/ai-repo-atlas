@@ -1,6 +1,6 @@
 # nirvanasangsara-AI/phosphor-hud
 
-⭐ 18 · Swift · MIT · 推送 2026-11-29 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
+⭐ 18 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nirvanasangsara-AI/phosphor-hud) · 个人维护
 
 **macOS 悬浮 HUD：汇总多个 AI 编码订阅的用量与限额**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nirvanasangsara-AI/phosphor-hud 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
     y-axis "stars" 11 --> 19
     line [12, 17, 18, 18]
 ```
 
-2026-11-28 12 → 2026-12-01 18（+6）
+2026-11-28 12 → 2026-12-02 18（+6）
 
 
 ---

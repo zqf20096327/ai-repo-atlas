@@ -1,6 +1,6 @@
 # deepseek-php/deepseek-php-client
 
-⭐ 476 · PHP · MIT · 推送 2026-05-24 · [GitHub](https://github.com/deepseek-php/deepseek-php-client) · 组织维护 · 中文 README
+⭐ 478 · PHP · MIT · 推送 2026-05-24 · [GitHub](https://github.com/deepseek-php/deepseek-php-client) · 组织维护 · 中文 README
 
 **PHP 应用的 DeepSeek API 客户端 SDK**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepseek-php/deepseek-php-client 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-25", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 472 --> 477
-    line [473, 474, 473, 474, 475, 476, 475, 476, 476]
+    title "deepseek-php/deepseek-php-client 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-25", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 472 --> 479
+    line [474, 473, 474, 475, 476, 475, 476, 478]
 ```
 
-2026-10-29 473 → 2026-12-01 476（+3）
+2026-10-30 474 → 2026-12-02 478（+4）
 
 
 ---

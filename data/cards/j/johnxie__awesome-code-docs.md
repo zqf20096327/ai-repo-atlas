@@ -1,6 +1,6 @@
 # johnxie/awesome-code-docs
 
-⭐ 66 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/johnxie/awesome-code-docs) · [官网](https://github.com/johnxie/awesome-code-docs#-tutorial-catalog) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/johnxie/awesome-code-docs) · [官网](https://github.com/johnxie/awesome-code-docs#-tutorial-catalog) · 个人维护
 
 **为开发者提供 203 篇开源 AI 工具深度教程的编目清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "johnxie/awesome-code-docs 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-20", "2026-12-02"]
     y-axis "stars" 65 --> 69
     line [67, 66, 67, 68, 66, 66]
 ```
 
-2026-10-29 67 → 2026-12-01 66（-1）
+2026-10-30 67 → 2026-12-02 66（-1）
 
 
 ---

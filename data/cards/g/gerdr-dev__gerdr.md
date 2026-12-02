@@ -1,6 +1,6 @@
 # gerdr-dev/gerdr
 
-⭐ 9 · Go · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gerdr-dev/gerdr) · [官网](https://gerdr.dev) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gerdr-dev/gerdr) · [官网](https://gerdr.dev) · 个人维护
 
 **多编程 agent 统一窗口：分屏会话、审批卡片与手机远程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gerdr-dev/gerdr 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 8, 9, 10]
 ```
 
-2026-11-26 6 → 2026-12-01 9（+3）
+2026-11-26 6 → 2026-12-02 10（+4）
 
 
 ---

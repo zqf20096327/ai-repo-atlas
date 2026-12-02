@@ -1,10 +1,10 @@
 # heygen-com/hyperframes
 
-⭐ 92,628 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
+⭐ 93,489 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/heygen-com/hyperframes) · [官网](https://hyperframes.studio) · 组织维护
 
-**面向人与 AI agent 的开源视频编辑框架：写 HTML 渲染 MP4**
+**开源 AI 视频编辑框架：写 HTML 渲染 MP4，供人与 agent 使用**
 
-HeyGen 开源的框架与配套应用：把 HTML、CSS、JavaScript、媒体与可 seek 的动画确定性地渲染为 MP4。提供三种使用方式：免费的 Studio 桌面应用（描述需求或导入素材后由 agent 编辑）、为 Claude Code/Codex/Cursor 等 coding agent 安装的 9 个 skills、以及本地 CLI（init/preview/render）。核心框架 Apache 2.0；Studio 有免费计划，Pro 订阅（$25/月）提供视频、语音、音乐模型与 25,000 月度积分。支持云端渲染与 AWS Lambda。
+HeyGen 开源的 HTML 转 MP4 视频框架（Apache 2.0）：将 HTML、CSS、JavaScript、媒体与可寻址动画确定性渲染为视频，无需 React。提供三种使用方式：面向普通用户的 Studio 桌面应用（免费计划+Pro 订阅）、供 Claude Code/Codex 等编码 agent 安装的 9 个 skills（含约 450 个组件注册表、逐帧视频重建、五种风格模板），以及本地 CLI（init/preview/render）。要求 Node.js 22.19+ 与 FFmpeg，支持云端渲染与 AWS Lambda。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ HeyGen 开源的框架与配套应用：把 HTML、CSS、JavaScript、媒体与�
 
 ## 能力要点
 
-- HTML/CSS/JS 到 MP4 的确定性渲染框架（Apache 2.0，无 React 要求）
-- 为 Claude Code、Codex、Cursor 等 agent 提供的 9 个 skills 及约 450 个可编辑组件目录
-- CLI 本地渲染、hyperframes cloud render 云渲染与 AWS Lambda 渲染
-- Studio 应用支持脚本化编辑、字幕、改词定位帧级修改
+- HTML/CSS/JS 确定性渲染为 MP4，支持可寻址动画
+- 9 个 agent skills：含 450 个组件注册表与逐帧视频重建
+- Studio 桌面应用支持 Mac/Windows/Linux
+- 支持云端渲染与 AWS Lambda
 
 ## 适用场景
 
-- 用自然语言描述或导入素材生成产品介绍与社媒视频
-- 让 coding agent 按需求生成并渲染动效视频
-- 把任意视频重建为可逐帧编辑的 HyperFrames 项目
-- 用代码替代 After Effects 制作可流水线复用的动效
+- 用自然语言描述生成产品介绍或解说视频
+- 把已拍素材剪成带字幕配乐的社交媒体视频
+- 让编码 agent 重建任意视频为可编辑项目
+- 用代码做动效图表动画并接入自动化流水线
 
 ## 场景标签
 
@@ -47,19 +47,20 @@ HeyGen 开源的框架与配套应用：把 HTML、CSS、JavaScript、媒体与�
 
 > L26: HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake 
 > L28: Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and 
+> L127: The skills teach agents the HyperFrames production loop: plan the video, write valid HTML, wire seekable animation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "heygen-com/hyperframes 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 69146 --> 94762
-    line [74589, 75346, 75941, 76462, 76995, 71280, 80960, 82229, 82796, 83363, 83874, 84272, 84671, 85219, 85929, 86488, 86995, 87422, 87795, 88218, 88955, 90116, 90804, 91479, 92021, 92628, 92628]
+    title "heygen-com/hyperframes 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 69060 --> 95709
+    line [75346, 75941, 76462, 76995, 71280, 80960, 82229, 82796, 83363, 83874, 84272, 84671, 85219, 85929, 86488, 86995, 87422, 87795, 88218, 88955, 90116, 90804, 91479, 92021, 92628, 93489]
 ```
 
-2026-10-29 74,589 → 2026-12-01 92,628（+18,039）
+2026-10-30 75,346 → 2026-12-02 93,489（+18,143）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `34488dbca948` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `e9e015318027` · [字段定义](../../DATASET.md)*

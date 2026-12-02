@@ -1,6 +1,6 @@
 # omid-sakaki-ghazvini/Projects
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-14 · [GitHub](https://github.com/omid-sakaki-ghazvini/Projects) · [官网](https://omidsakaki.ir/) · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-11-30 · [GitHub](https://github.com/omid-sakaki-ghazvini/Projects) · [官网](https://omidsakaki.ir/) · 个人维护
 
 **AI 学习项目集：TensorFlow/PyTorch 笔记本覆盖 CV/NLP 等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "omid-sakaki-ghazvini/Projects 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

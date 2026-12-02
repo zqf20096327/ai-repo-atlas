@@ -1,6 +1,6 @@
 # harryzhz/dsh-lark-bridge
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/harryzhz/dsh-lark-bridge) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/harryzhz/dsh-lark-bridge) · 个人维护 · 中文 README
 
 **把 Claude Code/Codex 等 Coding Agent 接入飞书群的 DSH 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harryzhz/dsh-lark-bridge 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-01"]
+    x-axis ["2026-11-28", "2026-12-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-28 5 → 2026-12-01 5（+0）
+2026-11-28 5 → 2026-12-02 5（+0）
 
 
 ---

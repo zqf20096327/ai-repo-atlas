@@ -1,6 +1,6 @@
 # Pushkinist/rMLX
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Pushkinist/rMLX) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Pushkinist/rMLX) · 个人维护
 
 **Apple Silicon 上的 Rust 单二进制 MLX 推理服务器，OpenAI/Anthropic 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pushkinist/rMLX 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
     y-axis "stars" 15 --> 19
     line [16, 18, 18]
 ```
 
-2026-10-29 16 → 2026-12-01 18（+2）
+2026-10-30 16 → 2026-12-02 18（+2）
 
 
 ---

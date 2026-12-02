@@ -1,6 +1,6 @@
 # johnohhh1/ollama-webchat-ubuntu
 
-⭐ 11 · Go · MIT · 推送 2026-11-13 · [GitHub](https://github.com/johnohhh1/ollama-webchat-ubuntu) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-11-13 · [GitHub](https://github.com/johnohhh1/ollama-webchat-ubuntu) · 个人维护
 
 **为 Linux 用户提供官方 Ollama 桌面应用的 GTK 原生移植**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "johnohhh1/ollama-webchat-ubuntu 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-01"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-13", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-13 11 → 2026-12-01 11（+0）
+2026-11-13 11 → 2026-12-02 10（-1）
 
 
 ---

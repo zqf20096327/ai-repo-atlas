@@ -1,6 +1,6 @@
 # Jdrg4/vesper
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-10-17 · [GitHub](https://github.com/Jdrg4/vesper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 GitHub 仓库 AI 代码审查 agent，自动开 PR**
 
@@ -11,7 +11,7 @@ Vesper 通过 GitHub App 接管指定仓库，按 cron、push webhook、手动�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

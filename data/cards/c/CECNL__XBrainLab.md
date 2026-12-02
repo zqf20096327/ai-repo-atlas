@@ -1,6 +1,6 @@
 # CECNL/XBrainLab
 
-⭐ 14 · Python · GPL-3.0 · 推送 2025-12-05 · [GitHub](https://github.com/CECNL/XBrainLab) · [官网](https://docs.google.com/presentation/d/1GoPNo0FKgotTUpPmYyAzRrkXfdhufbOtzasi6yyeJic/edit?usp=sharing) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向神经科学发现的 EEG 深度学习解码工具箱**
 
@@ -11,7 +11,7 @@ XBrainLab 是基于深度学习的 EEG 解码工具箱，面向神经科学研�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

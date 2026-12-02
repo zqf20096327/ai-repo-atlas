@@ -1,6 +1,6 @@
 # claws-lab/XLingEval
 
-⭐ 409 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/claws-lab/XLingEval) · [官网](https://claws-lab.github.io/XLingEval/) · 组织维护
+⭐ 408 · Python · Apache-2.0 · 推送 2026-05-14 · [GitHub](https://github.com/claws-lab/XLingEval) · [官网](https://claws-lab.github.io/XLingEval/) · 组织维护
 
 **医疗问答 LLM 跨语言评测框架与基准数据集（论文代码）**
 
@@ -45,13 +45,13 @@ Web Conference 2024 论文 "Better to Ask in English" 的代码与资源库：�
 
 ```mermaid
 xychart-beta
-    title "claws-lab/XLingEval 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-01"]
+    title "claws-lab/XLingEval 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-12-02"]
     y-axis "stars" 347 --> 415
-    line [372, 374, 377, 383, 389, 352, 409, 410, 409, 409]
+    line [374, 377, 383, 389, 352, 409, 410, 409, 408]
 ```
 
-2026-10-29 372 → 2026-12-01 409（+37）
+2026-10-30 374 → 2026-12-02 408（+34）
 
 
 ---

@@ -1,6 +1,6 @@
 # seuros/action_mcp
 
-⭐ 125 · Ruby · MIT · 推送 2026-11-23 · [GitHub](https://github.com/seuros/action_mcp) · 个人维护
+⭐ 125 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/seuros/action_mcp) · 个人维护
 
 **给 Rails 应用提供 MCP 服务器能力的 Ruby gem**
 
@@ -45,13 +45,13 @@ ActionMCP 是一个 Ruby gem，以 Rails Engine 形式为 Rails 应用提供 Mod
 
 ```mermaid
 xychart-beta
-    title "seuros/action_mcp 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-01"]
+    title "seuros/action_mcp 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 122 --> 126
-    line [124, 125, 123, 125, 125]
+    line [125, 123, 125, 125]
 ```
 
-2026-10-29 124 → 2026-12-01 125（+1）
+2026-10-30 125 → 2026-12-02 125（+0）
 
 
 ---

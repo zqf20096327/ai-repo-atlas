@@ -1,6 +1,6 @@
 # leeoisaboy/lora-cosyvoice123-chanting
 
-⭐ 10 · Python · 推送 2026-06-18 · [GitHub](https://github.com/leeoisaboy/lora-cosyvoice123-chanting) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-06-18 · [GitHub](https://github.com/leeoisaboy/lora-cosyvoice123-chanting) · 个人维护 · 中文 README
 
 **中文古诗词吟诵的 CosyVoice 1/2/3 LoRA 微调实验框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leeoisaboy/lora-cosyvoice123-chanting 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-01"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-22", "2026-12-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-01 10（+0）
+2026-11-22 10 → 2026-12-02 11（+1）
 
 
 ---

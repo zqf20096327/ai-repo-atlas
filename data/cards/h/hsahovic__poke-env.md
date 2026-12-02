@@ -1,10 +1,10 @@
 # hsahovic/poke-env
 
-⭐ 544 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
+⭐ 545 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/hsahovic/poke-env) · [官网](https://poke-env.readthedocs.io/) · 个人维护
 
-**构建 Pokémon Showdown 对战 bot 的 Python 接口库**
+**Python 库：在 Pokémon Showdown 上构建对战 bot 与 RL 实验**
 
-面向 Pokémon Showdown 平台的 Python 库，用于构建脚本化 bot、self-play 实验和强化学习工作流。要求 Python >= 3.10 并连接一个 Pokémon Showdown 服务器，官方推荐自建本地服务器并使用 --no-security 关闭限流。内置 RandomPlayer 等玩家类，用户可继承 Player 并覆写 choose_move 编写自己的 bot。文档与示例托管在 Read the Docs，多个基于它的对战 bot 项目（RL、LLM、MCTS 类）已被收录为案例。
+poke-env 是一个连接 Pokémon Showdown 对战服务器的 Python 接口库，用于构建脚本化 agent、自博弈实验和强化学习工作流。用户可通过继承 Player 类并覆写 choose_move 实现自定义 bot，库内置 RandomPlayer 等可直接对战的玩家实现。要求 Python >= 3.10 与可访问的 Showdown 服务器，训练与本地开发推荐自建服务器（--no-security 关闭限流）。数据文件改编自 Showdown 的 js 数据文件，文档托管于 Read the Docs。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 Player 类接口，子类化并覆写 choose_move 即可编写 bot
-- 内置 RandomPlayer，可与本地服务器直接对局验证环境
-- 支持 self-play 实验与强化学习工作流
-- 数据文件来自 Pokémon Showdown 的 js 数据文件
+- 通过继承 Player 并覆写 choose_move 构建自定义对战 bot
+- 内置 RandomPlayer，可开箱运行两个 bot 的本地对战
+- 支持脚本化 agent、自博弈实验与强化学习工作流
+- 数据文件改编自 Pokémon Showdown 的 js 数据文件
 
 ## 适用场景
 
-- 训练 Pokémon 对战的强化学习 agent
-- 搭建 LLM 对战 bot 并在 Showdown 天梯上评测
-- 用模拟对战做队伍构建与策略研究
+- 训练强化学习 agent 在 Pokémon 对战梯子上对战
+- 搭建本地 Showdown 服务器进行自博弈实验
+- 基于 Smogon 使用统计生成对战队伍
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L9: `poke-env` is a Python library for building scripted agents, self-play
 > L10: experiments, and reinforcement learning workflows on
-> L49: To build your own bot, subclass `Player` and override `choose_move`. The
+> L11: Pokemon Showdown.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hsahovic/poke-env 星数(近 10 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 531 --> 545
-    line [535, 536, 538, 532, 541, 542, 541, 542, 544, 544]
+    title "hsahovic/poke-env 星数(近 9 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 531 --> 546
+    line [536, 538, 532, 541, 542, 541, 542, 544, 545]
 ```
 
-2026-10-29 535 → 2026-12-01 544（+9）
+2026-10-30 536 → 2026-12-02 545（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `796a4f626d27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `55a665a2befc` · [字段定义](../../DATASET.md)*

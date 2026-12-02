@@ -1,6 +1,6 @@
 # xiaoxu123195/tool_forge
 
-⭐ 66 · TypeScript · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/xiaoxu123195/tool_forge) · [官网](https://github.com/xiaoxu123195/tool_forge/releases/latest) · 个人维护 · 中文 README
+⭐ 67 · TypeScript · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/xiaoxu123195/tool_forge) · [官网](https://github.com/xiaoxu123195/tool_forge/releases/latest) · 个人维护 · 中文 README
 
 **给程序员的全本地桌面工具箱：46 工具含 AI 问答与用量洞察**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "xiaoxu123195/tool_forge 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 64 --> 67
-    line [65, 66, 66]
+    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67]
 ```
 
-2026-10-29 65 → 2026-12-01 66（+1）
+2026-10-30 65 → 2026-12-02 67（+2）
 
 
 ---

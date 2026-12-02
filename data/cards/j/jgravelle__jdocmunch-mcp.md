@@ -1,6 +1,6 @@
 # jgravelle/jdocmunch-mcp
 
-⭐ 208 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/jgravelle/jdocmunch-mcp) · [官网](https://j.gravelle.us/jDocMunch) · 个人维护
+⭐ 208 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/jgravelle/jdocmunch-mcp) · [官网](https://j.gravelle.us/jDocMunch) · 个人维护
 
 **面向编码 agent 的文档分节检索 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jgravelle/jdocmunch-mcp 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-11", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-11", "2026-11-26", "2026-12-02"]
     y-axis "stars" 205 --> 209
     line [207, 206, 207, 208, 208]
 ```
 
-2026-10-29 207 → 2026-12-01 208（+1）
+2026-10-30 207 → 2026-12-02 208（+1）
 
 
 ---

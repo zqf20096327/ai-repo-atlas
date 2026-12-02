@@ -1,16 +1,16 @@
 # openvetta/open-vetta
 
-⭐ 517 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/openvetta/open-vetta) · [官网](https://www.openvetta.com) · 组织维护 · 中文 README
+⭐ 523 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openvetta/open-vetta) · [官网](https://www.openvetta.com) · 组织维护 · 中文 README
 
-**本地优先的开源桌面 AI agent 工作区，处理编码与文档等真实任务**
+**本地优先的开源桌面 AI agent 工作台，集成模型、文件与工具**
 
-Electron 桌面工作区，把模型、项目文件、本地工具与可复用能力整合到同一环境，供编码、文档、数据、研究与自动化工作流使用；agent 可检查工作区、在可见权限边界内调用工具、产出真实文件并保留执行轨迹供审查。BYOK 接入模型提供商或 OpenAI 兼容端点，lite 构建不依赖官方后端；通过 skill、MCP、plugin、theme、SDK/RPC/CLI 多层扩展，附 CLI、iOS 客户端与 IM 网关。
+一个跨平台桌面 AI agent 应用：把模型（BYOK 接入各家 provider、OpenAI 兼容端点或本地推理）、项目文件、本地命令工具和可复用能力整合进单一工作区，可执行编码、文档、数据、研究等任务并产出真实文件。工具调用有权限边界，执行轨迹可回溯。提供 skills/MCP/插件/主题/SDK/CLI 多级扩展体系。源码 checkout 默认产出 lite 构建，不依赖官方后端；官方安装包可选启用账号/订阅/托管市场集成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Electron 桌面工作区，把模型、项目文件、本地工具与可复用�
 
 ## 能力要点
 
-- BYOK 接入提供商、OpenAI 兼容端点或本地推理
-- 工具调用带可见权限边界与可审查执行轨迹
-- Skill/MCP/Plugin/Theme/SDK 多层扩展模型
-- lite 构建无官方后端依赖，凭据存本地
+- BYOK 接入 provider、OpenAI 兼容端点与本地推理
+- 工具调用权限边界与可回溯的执行轨迹
+- 五级扩展体系：Skill、MCP、Plugin、Theme、SDK/RPC/CLI
+- Bun/TypeScript monorepo，含 CLI、iOS/Android 客户端与 Go IM 网关
 
 ## 适用场景
 
-- 在本地环境里让 agent 完成编码与文件产出任务
-- 通过 MCP 和插件把外部工具接入 agent 工作流
-- 用批处理任务把同一工作流跑在多个目录上
-- 用 SDK/RPC/CLI 从其他程序驱动 agent
+- 在本地环境中让 agent 处理编码、文档与数据任务
+- 通过 skills/MCP/插件扩展 agent 的工作流程
+- 构建并发布插件或插件市场
+- 通过 IM 网关或移动端在桌面之外继续任务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@ Electron 桌面工作区，把模型、项目文件、本地工具与可复用�
 
 ## 证据(README 行号)
 
-> L22: Open Vetta brings models, project files, local tools, and reusable capabilities into one desktop workspace. Use it 
-> L24: It is more than a chat interface: Vetta can inspect a workspace, use tools with visible permission boundaries, prod
-> L33: |**Bring your own models**|Connect supported providers, OpenAI-compatible endpoints, or local inference through BYO
+> L5:  An open-source desktop AI agent for real work — local-first, extensible, and under your control.
+> L26: It is more than a chat interface: Vetta can inspect a workspace, use tools with visible permission boundaries, prod
+> L35: |**Bring your own models**|Connect supported providers, OpenAI-compatible endpoints, or local inference through BYO
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openvetta/open-vetta 星数(近 15 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 277 --> 538
-    line [302, 298, 302, 301, 300, 299, 300, 299, 302, 463, 492, 508, 515, 517, 517]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 276 --> 545
+    line [302, 298, 302, 301, 300, 299, 300, 299, 302, 463, 492, 508, 515, 517, 523]
 ```
 
-2026-10-29 302 → 2026-12-01 517（+215）
+2026-10-30 302 → 2026-12-02 523（+221）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `26a310c42aae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `1bbc669857d1` · [字段定义](../../DATASET.md)*

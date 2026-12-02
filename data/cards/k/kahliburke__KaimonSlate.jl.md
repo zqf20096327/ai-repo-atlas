@@ -1,6 +1,6 @@
 # kahliburke/KaimonSlate.jl
 
-⭐ 37 · Julia · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kahliburke/KaimonSlate.jl) · [官网](https://kahliburke.github.io/KaimonSlate.jl/dev/) · 个人维护
+⭐ 37 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kahliburke/KaimonSlate.jl) · [官网](https://kahliburke.github.io/KaimonSlate.jl/dev/) · 个人维护
 
 **响应式 Julia notebook：单元格 DAG、跨机执行与 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kahliburke/KaimonSlate.jl 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-12", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-12-02"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-10-29 35 → 2026-12-01 37（+2）
+2026-10-30 35 → 2026-12-02 37（+2）
 
 
 ---

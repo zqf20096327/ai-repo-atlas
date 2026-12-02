@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-engineering-interview-questions
 
-⭐ 3,769 · Markdown · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 3,774 · Markdown · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向 AI 工程岗位求职者的面试题集与答案清单**
+**AI 工程面试题库：面向 AI 工程岗位的问答清单**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，面向 AI Engineer、LLM Engineer、MLOps Engineer 等 12 类岗位的求职者。内容以问答列表组织，覆盖 LLM 基础（Transformer、注意力、KV Cache、采样）、Prompt Engineering、RAG、MCP、Agent、微调与量化等主题；多数问题附外部视频/文章链接作为答案，作者声明会持续更新新增问答。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，目标读者为 AI Engineer、LLM Engineer、MLOps Engineer 等 11 类岗位求职者。按 LLM Fundamentals、Prompt Engineering 等章节组织题目，覆盖 Transformer 架构、注意力机制、KV Cache、量化、RLHF/DPO/GRPO、提示注入防御等主题；多数条目附链接，答案以外部视频/文章形式提供，仓库声明将持续更新。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按主题组织的面试问答清单，覆盖 12 类 AI 工程岗位
-- 主题覆盖 LLM、RAG、MCP、Agent、微调、量化
-- 问题多附作者的视频/文章作为答案来源
+- 面向 11 类 AI 工程岗位的面试问答组织
+- 覆盖 LLM 基础、采样策略、KV Cache、MoE、对齐训练等主题
+- 含场景式问题（内存管理、上下文超限、幻觉修复等）
+- 答案以作者的视频与文章链接形式提供
 
 ## 适用场景
 
 - 准备 AI Engineer / LLM Engineer 岗位面试
-- 按清单自查 LLM 基础与 Prompt Engineering 知识点
-- 查漏补缺学习 Transformer、RLHF 等主题的讲解资料
+- 系统性梳理 Transformer 与提示工程知识点
+- 团队招聘时抽取面试题参考
 
 ## 场景标签
 
@@ -37,20 +38,21 @@
 ## 证据(README 行号)
 
 > L5: > AI Engineering Interview Questions and Answers - Your Cheat Sheet For AI Engineering Interviews
-> L42: > **Note: We will keep updating this with new questions and answers.**
+> L21: ## Table of Contents
+> L44: ### Must Know
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/ai-engineering-interview-questions 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 3519 --> 3791
-    line [3583, 3584, 3590, 3595, 3598, 3541, 3620, 3632, 3637, 3641, 3649, 3654, 3657, 3667, 3671, 3677, 3678, 3680, 3713, 3729, 3739, 3748, 3752, 3754, 3757, 3769, 3769]
+    title "amitshekhariitbhu/ai-engineering-interview-questions 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 3518 --> 3797
+    line [3584, 3590, 3595, 3598, 3541, 3620, 3632, 3637, 3641, 3649, 3654, 3657, 3667, 3671, 3677, 3678, 3680, 3713, 3729, 3739, 3748, 3752, 3754, 3757, 3769, 3774]
 ```
 
-2026-10-29 3,583 → 2026-12-01 3,769（+186）
+2026-10-30 3,584 → 2026-12-02 3,774（+190）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3d250ef927c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `df1550c87835` · [字段定义](../../DATASET.md)*

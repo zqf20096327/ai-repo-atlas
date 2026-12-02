@@ -1,6 +1,6 @@
 # tusKANNy/kannolo
 
-⭐ 80 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/tusKANNy/kannolo) · 组织维护
+⭐ 80 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tusKANNy/kannolo) · 组织维护
 
 **为开发者提供稠密/稀疏/多向量嵌入的 Rust 近邻搜索索引库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tusKANNy/kannolo 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02"]
     y-axis "stars" 76 --> 81
     line [77, 78, 79, 80, 80]
 ```
 
-2026-10-29 77 → 2026-12-01 80（+3）
+2026-10-30 77 → 2026-12-02 80（+3）
 
 
 ---

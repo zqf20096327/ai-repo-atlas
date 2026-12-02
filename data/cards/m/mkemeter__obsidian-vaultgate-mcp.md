@@ -1,6 +1,6 @@
 # mkemeter/obsidian-vaultgate-mcp
 
-⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/mkemeter/obsidian-vaultgate-mcp) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/mkemeter/obsidian-vaultgate-mcp) · 个人维护
 
 **让任意 MCP AI 客户端本地读写 Obsidian 笔记库的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mkemeter/obsidian-vaultgate-mcp 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
+    title "mkemeter/obsidian-vaultgate-mcp 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
     y-axis "stars" 10 --> 21
-    line [13, 16, 11, 19, 20, 20]
+    line [16, 11, 19, 20, 20]
 ```
 
-2026-10-29 13 → 2026-12-01 20（+7）
+2026-10-30 16 → 2026-12-02 20（+4）
 
 
 ---

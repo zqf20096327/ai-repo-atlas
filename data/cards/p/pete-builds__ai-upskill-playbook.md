@@ -1,6 +1,6 @@
 # pete-builds/ai-upskill-playbook
 
-⭐ 10 · MIT · 推送 2026-11-13 · [GitHub](https://github.com/pete-builds/ai-upskill-playbook) · [官网](https://pete-builds.github.io/ai-upskill-playbook/) · 个人维护
+⭐ 10 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pete-builds/ai-upskill-playbook) · [官网](https://pete-builds.github.io/ai-upskill-playbook/) · 个人维护
 
 **个人 AI 系统自学路线图：在自有硬件上构建与运维 AI 栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pete-builds/ai-upskill-playbook 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-02 10（+0）
 
 
 ---

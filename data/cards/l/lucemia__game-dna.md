@@ -1,6 +1,6 @@
 # lucemia/game-dna
 
-⭐ 11 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/lucemia/game-dna) · [官网](https://game-dna.pages.dev) · 个人维护
+⭐ 12 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucemia/game-dna) · [官网](https://game-dna.pages.dev) · 个人维护
 
 **给 coding agent 用的 102 个浏览器游戏元素：模块+提示词+演示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucemia/game-dna 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 4 --> 12
-    line [5, 9, 10, 11, 11]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 4 --> 13
+    line [5, 9, 10, 11, 12]
 ```
 
-2026-11-26 5 → 2026-12-01 11（+6）
+2026-11-26 5 → 2026-12-02 12（+7）
 
 
 ---

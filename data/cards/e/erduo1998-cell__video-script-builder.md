@@ -1,6 +1,6 @@
 # erduo1998-cell/video-script-builder
 
-⭐ 14 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/erduo1998-cell/video-script-builder) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/erduo1998-cell/video-script-builder) · 个人维护 · 中文 README
 
 **把中文视频逐字稿转为程序化视频分镜规格的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "erduo1998-cell/video-script-builder 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 12 --> 15
-    line [14, 13, 14, 14]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 12 --> 16
+    line [14, 13, 14, 15]
 ```
 
-2026-10-29 14 → 2026-12-01 14（+0）
+2026-10-30 14 → 2026-12-02 15（+1）
 
 
 ---

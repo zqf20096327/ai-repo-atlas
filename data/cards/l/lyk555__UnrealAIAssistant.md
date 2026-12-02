@@ -1,6 +1,6 @@
 # lyk555/UnrealAIAssistant
 
-⭐ 12 · C++ · MIT · 推送 2026-03-20 · [GitHub](https://github.com/lyk555/UnrealAIAssistant) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-03-20 · [GitHub](https://github.com/lyk555/UnrealAIAssistant) · 个人维护
 
 **Unreal Engine 5.5 编辑器插件：接入 CodeX/Claude Code 等 AI 编码 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lyk555/UnrealAIAssistant 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-01"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-29 11 → 2026-12-01 12（+1）
+2026-10-30 11 → 2026-12-02 13（+2）
 
 
 ---

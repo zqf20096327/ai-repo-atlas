@@ -1,6 +1,6 @@
 # pambrose/jev4k
 
-⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/pambrose/jev4k) · [官网](https://jev4k.com) · 个人维护
+⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/pambrose/jev4k) · [官网](https://jev4k.com) · 个人维护
 
 **面向 TypeSafe Jev 模型的 Kotlin 多平台 DSL 与客户端**
 
@@ -46,12 +46,12 @@ jev4k 是访问 TypeSafe Jev 模型的 Kotlin Multiplatform 库：开发者用 D
 ```mermaid
 xychart-beta
     title "pambrose/jev4k 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 12（+0）
 
 
 ---

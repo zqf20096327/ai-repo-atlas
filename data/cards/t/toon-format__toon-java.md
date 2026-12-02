@@ -1,6 +1,6 @@
 # toon-format/toon-java
 
-⭐ 164 · Java · MIT · 推送 2026-11-28 · [GitHub](https://github.com/toon-format/toon-java) · 组织维护
+⭐ 165 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/toon-format/toon-java) · 组织维护
 
 **面向 Java 开发者的 TOON 格式编码解码库，压缩 LLM 上下文 token**
 
@@ -46,12 +46,12 @@ TOON 序列化格式的社区 Java 实现：提供 encode/decode 双向 API，�
 ```mermaid
 xychart-beta
     title "toon-format/toon-java 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 159 --> 165
-    line [163, 160, 163, 164, 164]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 159 --> 166
+    line [163, 160, 163, 164, 165]
 ```
 
-2026-10-29 163 → 2026-12-01 164（+1）
+2026-10-30 163 → 2026-12-02 165（+2）
 
 
 ---

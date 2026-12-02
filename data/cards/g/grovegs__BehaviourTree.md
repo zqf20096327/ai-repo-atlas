@@ -1,6 +1,6 @@
 # grovegs/BehaviourTree
 
-⭐ 35 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
+⭐ 35 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/grovegs/BehaviourTree) · 组织维护
 
 **面向 .NET/Unity/Godot 的轻量行为树框架**
 
@@ -44,13 +44,13 @@ Grove Games 开发的 C# 行为树框架，用于游戏 AI 行为构建：通过
 
 ```mermaid
 xychart-beta
-    title "grovegs/BehaviourTree 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-02", "2026-11-10", "2026-11-15", "2026-12-01"]
+    title "grovegs/BehaviourTree 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-10", "2026-11-15", "2026-12-02"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 33, 34, 35, 35]
+    line [34, 33, 34, 35, 35]
 ```
 
-2026-10-29 33 → 2026-12-01 35（+2）
+2026-10-30 34 → 2026-12-02 35（+1）
 
 
 ---

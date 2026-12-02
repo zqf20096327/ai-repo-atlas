@@ -1,6 +1,6 @@
 # anowell/are-we-learning-yet
 
-⭐ 543 · Rust · CC-BY-4.0 · 推送 2026-11-23 · [GitHub](https://github.com/anowell/are-we-learning-yet) · [官网](http://arewelearningyet.com) · 个人维护
+⭐ 543 · Rust · CC-BY-4.0 · 推送 2026-11-30 · [GitHub](https://github.com/anowell/are-we-learning-yet) · [官网](http://arewelearningyet.com) · 个人维护
 
 **Rust 机器学习生态的策展目录站点（arewelearningyet.com）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anowell/are-we-learning-yet 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-12-02"]
     y-axis "stars" 536 --> 544
     line [538, 539, 537, 538, 539, 540, 541, 543, 543]
 ```
 
-2026-10-29 538 → 2026-12-01 543（+5）
+2026-10-30 538 → 2026-12-02 543（+5）
 
 
 ---

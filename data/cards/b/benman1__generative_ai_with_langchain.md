@@ -1,6 +1,6 @@
 # benman1/generative_ai_with_langchain
 
-⭐ 1,461 · Jupyter Notebook · MIT · 推送 2026-09-26 · [GitHub](https://github.com/benman1/generative_ai_with_langchain) · [官网](https://amzn.to/4dErkya) · 个人维护
+⭐ 1,462 · Jupyter Notebook · MIT · 推送 2026-09-26 · [GitHub](https://github.com/benman1/generative_ai_with_langchain) · [官网](https://amzn.to/4dErkya) · 个人维护
 
 **《Generative AI with LangChain》第二版书籍配套代码仓库**
 
@@ -44,13 +44,13 @@ Packt 出版书籍 Generative AI with LangChain (2nd Edition, 2025) 的官方代
 
 ```mermaid
 xychart-beta
-    title "benman1/generative_ai_with_langchain 星数(近 14 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-01"]
+    title "benman1/generative_ai_with_langchain 星数(近 13 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-23", "2026-12-02"]
     y-axis "stars" 1444 --> 1463
-    line [1448, 1449, 1450, 1451, 1445, 1458, 1457, 1458, 1459, 1460, 1462, 1460, 1461, 1461]
+    line [1449, 1450, 1451, 1445, 1458, 1457, 1458, 1459, 1460, 1462, 1460, 1461, 1462]
 ```
 
-2026-10-29 1,448 → 2026-12-01 1,461（+13）
+2026-10-30 1,449 → 2026-12-02 1,462（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # adelinecaviezel-blip/-qwen-3-8-max-cloud-spend-guard
 
-⭐ 114 · 推送 2026-11-05 · [GitHub](https://github.com/adelinecaviezel-blip/-qwen-3-8-max-cloud-spend-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 115 · 推送 2026-11-05 · [GitHub](https://github.com/adelinecaviezel-blip/-qwen-3-8-max-cloud-spend-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向海外算力租用的虚拟卡付费控制服务宣传页**
 
@@ -43,12 +43,12 @@ README 为 CoreGold 商业虚拟卡服务的推广文档，而非软件项目：
 ```mermaid
 xychart-beta
     title "adelinecaviezel-blip/-qwen-3-8-max-cloud-spend-guard 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 1 --> 124
-    line [11, 33, 46, 50, 56, 55, 52, 54, 69, 90, 112, 114, 114]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    y-axis "stars" 1 --> 125
+    line [11, 33, 46, 50, 56, 55, 52, 54, 69, 90, 112, 114, 115]
 ```
 
-2026-11-08 11 → 2026-12-01 114（+103）
+2026-11-08 11 → 2026-12-02 115（+104）
 
 
 ---

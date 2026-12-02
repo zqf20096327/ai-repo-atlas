@@ -1,6 +1,6 @@
 # miantiao-me/ssh-ai-chat
 
-⭐ 923 · TypeScript · AGPL-3.0 · 推送 2025-12-20 · [GitHub](https://github.com/miantiao-me/ssh-ai-chat) · [官网](https://chat.agi.li) · 个人维护 · 中文 README
+⭐ 921 · TypeScript · AGPL-3.0 · 推送 2025-12-20 · [GitHub](https://github.com/miantiao-me/ssh-ai-chat) · [官网](https://chat.agi.li) · 个人维护 · 中文 README
 
 **通过 SSH 终端与 AI 聊天的自托管 TUI 服务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "miantiao-me/ssh-ai-chat 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 922 --> 926
-    line [925, 924, 923, 924, 925, 924, 923, 923]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 920 --> 926
+    line [925, 924, 923, 924, 925, 924, 923, 921]
 ```
 
-2026-10-29 925 → 2026-12-01 923（-2）
+2026-10-30 925 → 2026-12-02 921（-4）
 
 
 ---

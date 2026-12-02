@@ -1,6 +1,6 @@
 # Hainrixz/whatsapp-closer-agentkit
 
-⭐ 43 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/whatsapp-closer-agentkit) · [官网](https://hainrixz.github.io/whatsapp-closer-agentkit/) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/whatsapp-closer-agentkit) · [官网](https://hainrixz.github.io/whatsapp-closer-agentkit/) · 个人维护
 
 **供 Claude Code 按蓝图逐步构建 WhatsApp 销售 closer agent 的指令包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hainrixz/whatsapp-closer-agentkit 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 37 --> 44
-    line [39, 40, 38, 41, 42, 43, 43]
+    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 37 --> 45
+    line [39, 40, 38, 41, 42, 43, 44]
 ```
 
-2026-10-29 39 → 2026-12-01 43（+4）
+2026-10-30 39 → 2026-12-02 44（+5）
 
 
 ---

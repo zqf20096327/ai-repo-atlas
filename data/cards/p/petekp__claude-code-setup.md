@@ -1,6 +1,6 @@
 # petekp/claude-code-setup
 
-⭐ 50 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/petekp/claude-code-setup) · 个人维护
+⭐ 50 · Shell · MIT · 推送 2026-11-30 · [GitHub](https://github.com/petekp/claude-code-setup) · 个人维护
 
 **个人 Claude Code / Codex 配置模板：技能链接与设置同步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "petekp/claude-code-setup 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-29", "2026-12-02"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-10-29 48 → 2026-12-01 50（+2）
+2026-10-30 48 → 2026-12-02 50（+2）
 
 
 ---

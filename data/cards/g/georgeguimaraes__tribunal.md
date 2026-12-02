@@ -1,6 +1,6 @@
 # georgeguimaraes/tribunal
 
-⭐ 120 · Elixir · MIT · 推送 2026-11-24 · [GitHub](https://github.com/georgeguimaraes/tribunal) · 个人维护
+⭐ 121 · Elixir · MIT · 推送 2026-11-30 · [GitHub](https://github.com/georgeguimaraes/tribunal) · 个人维护
 
 **Elixir 的 LLM 输出评测框架：在 ExUnit/CI 中断言质量与安全**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/tribunal 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-15", "2026-12-01"]
-    y-axis "stars" 117 --> 121
-    line [118, 119, 120, 120]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-12-02"]
+    y-axis "stars" 117 --> 122
+    line [118, 119, 120, 121]
 ```
 
-2026-10-29 118 → 2026-12-01 120（+2）
+2026-10-30 118 → 2026-12-02 121（+3）
 
 
 ---

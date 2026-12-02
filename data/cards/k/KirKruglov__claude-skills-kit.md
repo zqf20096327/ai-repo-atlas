@@ -1,6 +1,6 @@
 # KirKruglov/claude-skills-kit
 
-⭐ 23 · MIT · 推送 2026-07-27 · [GitHub](https://github.com/KirKruglov/claude-skills-kit) · 个人维护 · 中文 README
+⭐ 24 · MIT · 推送 2026-07-27 · [GitHub](https://github.com/KirKruglov/claude-skills-kit) · 个人维护 · 中文 README
 
 **面向非技术用户的 Claude agent 技能策展包（77 个）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KirKruglov/claude-skills-kit 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-01"]
-    y-axis "stars" 20 --> 24
-    line [22, 21, 22, 23, 23]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
+    y-axis "stars" 20 --> 25
+    line [22, 21, 22, 23, 24]
 ```
 
-2026-10-29 22 → 2026-12-01 23（+1）
+2026-10-30 22 → 2026-12-02 24（+2）
 
 
 ---

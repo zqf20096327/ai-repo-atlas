@@ -1,6 +1,6 @@
 # pgEdge/ai-dba-workbench
 
-⭐ 51 · Go · PostgreSQL · 推送 2026-11-27 · [GitHub](https://github.com/pgEdge/ai-dba-workbench) · [官网](https://docs.pgedge.com/ai-dba-workbench) · 组织维护
+⭐ 51 · Go · PostgreSQL · 推送 2026-11-30 · [GitHub](https://github.com/pgEdge/ai-dba-workbench) · [官网](https://docs.pgedge.com/ai-dba-workbench) · 组织维护
 
 **给 PostgreSQL DBA 的监控管理台：可选 AI 代理辅助诊断**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pgEdge/ai-dba-workbench 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-01"]
+    title "pgEdge/ai-dba-workbench 星数(近 5 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
     y-axis "stars" 48 --> 52
-    line [49, 50, 49, 50, 51, 51]
+    line [50, 49, 50, 51, 51]
 ```
 
-2026-10-29 49 → 2026-12-01 51（+2）
+2026-10-30 50 → 2026-12-02 51（+1）
 
 
 ---

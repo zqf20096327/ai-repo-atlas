@@ -1,6 +1,6 @@
 # hash-anu/snkv
 
-⭐ 80 · C · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/hash-anu/snkv) · [官网](https://hash-anu.github.io/snkv/) · 个人维护
+⭐ 80 · C · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/hash-anu/snkv) · [官网](https://hash-anu.github.io/snkv/) · 个人维护
 
 **C 语言嵌入式 ACID 键值存储，支持 TTL 与向量检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hash-anu/snkv 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-08", "2026-11-10", "2026-12-01"]
+    title "hash-anu/snkv 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
     y-axis "stars" 77 --> 81
-    line [79, 78, 79, 80, 80]
+    line [78, 79, 80, 80]
 ```
 
-2026-10-29 79 → 2026-12-01 80（+1）
+2026-10-30 78 → 2026-12-02 80（+2）
 
 
 ---

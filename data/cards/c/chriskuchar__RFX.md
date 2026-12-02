@@ -1,6 +1,6 @@
 # chriskuchar/RFX
 
-⭐ 17 · C++ · MIT · 推送 2025-12-04 · [GitHub](https://github.com/chriskuchar/RFX) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GPU 加速的随机森林库，提供完整可解释性与交互可视化**
 
@@ -11,7 +11,7 @@ Breiman 与 Cutler 原始随机森林方法论的 Python 实现，C++/CUDA 后�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

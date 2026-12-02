@@ -1,6 +1,6 @@
 # lds051332/KnowledgeAgent
 
-⭐ 12 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/lds051332/KnowledgeAgent) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-08-27 · [GitHub](https://github.com/lds051332/KnowledgeAgent) · 个人维护 · 中文 README
 
 **自托管 Agentic RAG 知识库：从自有文档获得带引用的问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lds051332/KnowledgeAgent 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-30", "2026-12-02"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-10-29 12 → 2026-12-01 12（+0）
+2026-10-30 12 → 2026-12-02 11（-1）
 
 
 ---

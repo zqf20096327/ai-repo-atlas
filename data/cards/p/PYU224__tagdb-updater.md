@@ -1,6 +1,6 @@
 # PYU224/tagdb-updater
 
-⭐ 10 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/PYU224/tagdb-updater) · [官网](https://pyu224.github.io/tagdb-updater/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PYU224/tagdb-updater) · [官网](https://pyu224.github.io/tagdb-updater/) · 个人维护
 
 **供 NovelAI/Stable Diffusion 用户的 Danbooru 日文标签数据集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PYU224/tagdb-updater 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-01"]
+    x-axis ["2026-11-29", "2026-12-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-29 10 → 2026-12-01 10（+0）
+2026-11-29 10 → 2026-12-02 10（+0）
 
 
 ---

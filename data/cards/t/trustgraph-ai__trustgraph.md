@@ -1,10 +1,10 @@
 # trustgraph-ai/trustgraph
 
-⭐ 3,435 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/trustgraph-ai/trustgraph) · [官网](https://TrustGraph.ai) · 组织维护
+⭐ 3,458 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/trustgraph-ai/trustgraph) · [官网](https://TrustGraph.ai) · 组织维护
 
-**面向 AI agent 的开源本体运行时与知识治理平台**
+**供企业部署 AI 代理的开源本体超图知识运行时**
 
-TrustGraph 将文档与结构化数据转为基于本体的知识图谱，运行 Docker/Podman/Kubernetes 部署的一组容器。核心机制包括：OntologyRAG 用本体引导三元组抽取并按约束校验、SHACL-AF 策略对每条查询做节点级过滤、PROV-O 溯源与推理轨迹、GraphRAG/DocumentRAG 检索，以及 ReAct 等 agent 编排与 MCP server。知识以 W3C 标准（RDF/OWL/SPARQL）存储，可打包为 Context Cores 迁移。README 注明它不是完整 OWL 推理器。
+TrustGraph 是面向 AI 代理的开源本体超图平台，将领域知识、OWL 本体、业务逻辑、流程、提示词、配置、策略与审计线索统一存入基于 W3C 标准（RDF、RDF-star、命名图、SHACL、PROV-O）的单一存储，并按策略控制代理与用户的访问。核心机制包括：命名图实现原生版本管理、OntologyRAG 用本体引导抽取并用约束校验三元组、SHACL-AF 策略对每次查询逐节点评估、PROV-O 跨维度溯源提供可解释追踪。通过 Docker/Podman/Kubernetes 部署，提供 REST、SPARQL、MCP、Python SDK 与 CLI。限制：非完整 OWL 推理器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ TrustGraph 将文档与结构化数据转为基于本体的知识图谱，运行
 
 ## 能力要点
 
-- 基于 W3C 标准（RDF、OWL、SHACL、PROV-O）存储本体与溯源，支持 Turtle/TriG 导入导出
-- SHACL-AF 策略对 REST API、SPARQL、GraphRAG 查询做三态（Allowed/Filtered/Violation）过滤并发布审计事件
-- OntologyRAG 以本体引导抽取并校验 domain/range 与子类约束；另提供 GraphRAG 与混合检索
-- MCP server 与 ReAct、Plan-then-Execute、Supervisor 三种 agent 编排模式
+- 以命名图实现的超图多维数据模型，支持本体/逻辑/提示词/策略的原生版本管理
+- OntologyRAG 用版本化本体引导抽取，三元组经域/值域约束校验
+- SHACL-AF 策略对每次查询与远程检索逐节点评估（Allowed/Filtered/Violation）
+- PROV-O 跨维度溯源与 GraphRAG/DocumentRAG 推理追踪
 
 ## 适用场景
 
-- 企业需要把文档与数据沉淀为本体约束的知识图谱供 agent 查询
-- 对 agent 回答做节点级访问控制与可查询的审计溯源
-- 在自有云或本地环境运行知识图谱服务，避免绑定单一平台
-- 通过 MCP 或 SPARQL 将知识图谱接入现有 agent 流程
+- 为高风险决策的企业 AI 代理提供可审计的知识存储与访问治理
+- 将文档抽取为本体约束下的知识图谱并支持 GraphRAG 查询
+- 需要对每个回答追溯到来源、本体版本与策略评估的可解释场景
+- 在自有云或本地部署并完全掌控知识资产与模型选择
 
 ## 场景标签
 
@@ -38,21 +38,22 @@ TrustGraph 将文档与结构化数据转为基于本体的知识图谱，运行
 
 ## 证据(README 行号)
 
-> L7: ### The open-source ontology runtime for AI agents
-> L73: - **MCP server** with tools for graph queries, SPARQL, GraphQL over structured data and embeddings, with bearer-tok
+> L7: ### The open source ontology hypergraph runtime for AI agents
+> L17: For enterprises deploying AI agents where decisions carry real risk, TrustGraph is the open-source **hypergraph pla
+> L95: * **Agent orchestrator** with ReAct, Plan-then-Execute, and Supervisor patterns.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "trustgraph-ai/trustgraph 星数(近 27 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]
-    y-axis "stars" 2771 --> 3495
-    line [2845, 2848, 2854, 2859, 2861, 2831, 2902, 2906, 2908, 2911, 2917, 2921, 2922, 2926, 2934, 2939, 2940, 3074, 3185, 3218, 3256, 3308, 3338, 3360, 3405, 3435, 3435]
+    title "trustgraph-ai/trustgraph 星数(近 26 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    y-axis "stars" 2769 --> 3520
+    line [2848, 2854, 2859, 2861, 2831, 2902, 2906, 2908, 2911, 2917, 2921, 2922, 2926, 2934, 2939, 2940, 3074, 3185, 3218, 3256, 3308, 3338, 3360, 3405, 3435, 3458]
 ```
 
-2026-10-29 2,845 → 2026-12-01 3,435（+590）
+2026-10-30 2,848 → 2026-12-02 3,458（+610）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `ab6b5531884a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2787dd810ef7` · [字段定义](../../DATASET.md)*

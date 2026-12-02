@@ -1,6 +1,6 @@
 # Verlintas/NovaBAIC
 
-⭐ 123 · Kotlin · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/Verlintas/NovaBAIC) · [官网](https://verlintas.dev/NovaBAIC/) · 个人维护 · 中文 README
+⭐ 124 · Kotlin · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/Verlintas/NovaBAIC) · [官网](https://verlintas.dev/NovaBAIC/) · 个人维护 · 中文 README
 
 **本地优先的 Android AI 智能体：让 AI 通过工具真实操作设备**
 
@@ -47,12 +47,12 @@ BetterAIChat2（代号 Nova）是一款本地优先的 Android AI 智能体应�
 ```mermaid
 xychart-beta
     title "Verlintas/NovaBAIC 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 0 --> 134
-    line [9, 17, 24, 8, 99, 114, 119, 120, 121, 123, 123]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-25", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 0 --> 135
+    line [9, 17, 24, 8, 99, 114, 119, 120, 121, 123, 124]
 ```
 
-2026-10-29 9 → 2026-12-01 123（+114）
+2026-10-30 9 → 2026-12-02 124（+115）
 
 
 ---

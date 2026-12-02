@@ -1,6 +1,6 @@
 # MigoXLab/LMeterX
 
-⭐ 220 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/MigoXLab/LMeterX) · 组织维护 · 中文 README
+⭐ 221 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/MigoXLab/LMeterX) · 组织维护 · 中文 README
 
 **面向 LLM/HTTP/A2A/MCP 服务的通用 API 压测平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MigoXLab/LMeterX 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-01"]
-    y-axis "stars" 212 --> 221
-    line [216, 213, 218, 219, 218, 220, 220]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-18", "2026-11-26", "2026-12-02"]
+    y-axis "stars" 212 --> 222
+    line [216, 213, 218, 219, 218, 220, 221]
 ```
 
-2026-10-29 216 → 2026-12-01 220（+4）
+2026-10-30 216 → 2026-12-02 221（+5）
 
 
 ---

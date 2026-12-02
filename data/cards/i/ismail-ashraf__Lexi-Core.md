@@ -1,6 +1,6 @@
 # ismail-ashraf/Lexi-Core
 
-⭐ 3 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ismail-ashraf/Lexi-Core) · 个人维护
+⭐ 4 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ismail-ashraf/Lexi-Core) · 个人维护
 
 **全栈文档智能系统：解析文档、语义检索并以 RAG 回答问题**
 
@@ -46,12 +46,12 @@ LexiCore 是全栈文档智能系统：前端上传文档后，经 FastAPI 分�
 ```mermaid
 xychart-beta
     title "ismail-ashraf/Lexi-Core 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-01"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-13", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-13 3 → 2026-12-01 3（+0）
+2026-11-13 3 → 2026-12-02 4（+1）
 
 
 ---

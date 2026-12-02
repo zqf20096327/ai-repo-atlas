@@ -46,12 +46,12 @@ MoM（Mixture of Models）是一个 Python 3.12+ 的自托管 LLM 网关，兼�
 ```mermaid
 xychart-beta
     title "arashbehmand/mom-llm 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-02"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-29 30 → 2026-12-01 30（+0）
+2026-10-30 30 → 2026-12-02 30（+0）
 
 
 ---

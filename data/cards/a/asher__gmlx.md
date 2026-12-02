@@ -1,6 +1,6 @@
 # asher/gmlx
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
 
 **Apple Silicon 上运行 K/IQ 量化 GGUF 模型的本地推理平台**
 
@@ -47,12 +47,12 @@ gmlx 是面向 Apple Silicon Mac 的本地推理平台：在终端或浏览器�
 ```mermaid
 xychart-beta
     title "asher/gmlx 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-02"]
     y-axis "stars" 42 --> 53
     line [45, 46, 43, 48, 49, 50, 51, 52, 52]
 ```
 
-2026-10-29 45 → 2026-12-01 52（+7）
+2026-10-30 45 → 2026-12-02 52（+7）
 
 
 ---

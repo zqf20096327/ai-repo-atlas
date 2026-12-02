@@ -1,6 +1,6 @@
 # SnehaDeshmukh28/IndianBailJudgments-1200
 
-⭐ 12 · NOASSERTION · 推送 2025-12-05 · [GitHub](https://github.com/SnehaDeshmukh28/IndianBailJudgments-1200) · [官网](https://huggingface.co/datasets/SnehaDeshmukh/IndianBailJudgments-1200) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **印度保释判决标注数据集：1200 份法院命令（1975–2025）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

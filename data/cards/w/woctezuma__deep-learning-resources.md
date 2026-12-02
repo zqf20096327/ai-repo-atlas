@@ -1,6 +1,6 @@
 # woctezuma/deep-learning-resources
 
-⭐ 46 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/woctezuma/deep-learning-resources) · 个人维护
+⭐ 46 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/woctezuma/deep-learning-resources) · 个人维护
 
 **深度学习书籍、课程、视频与博客的学习资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "woctezuma/deep-learning-resources 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-26", "2026-12-01"]
+    x-axis ["2026-11-08", "2026-11-26", "2026-12-02"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-08 45 → 2026-12-01 46（+1）
+2026-11-08 45 → 2026-12-02 46（+1）
 
 
 ---

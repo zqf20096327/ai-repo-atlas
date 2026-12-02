@@ -1,6 +1,6 @@
 # HenryNdubuaku/cuda-tutorials
 
-⭐ 241 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/HenryNdubuaku/cuda-tutorials) · [官网](https://henryndubuaku.github.io/cognition-compendium/chapter%2019%20-%20CUDA%20and%20GPU%20programming/05.%20CUDA%20tutorials%20-%20vectors%20and%20statistics/) · 个人维护
+⭐ 241 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/cuda-tutorials) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/chapter%2019%20-%20CUDA%20and%20GPU%20programming/05.%20CUDA%20tutorials%20-%20vectors%20and%20statistics/) · 个人维护
 
 **19 篇 CUDA C++ GPU 编程教程（已并入新仓库）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HenryNdubuaku/cuda-tutorials 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-02"]
     y-axis "stars" 237 --> 242
     line [239, 238, 239, 240, 241, 241]
 ```
 
-2026-10-29 239 → 2026-12-01 241（+2）
+2026-10-30 239 → 2026-12-02 241（+2）
 
 
 ---

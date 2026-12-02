@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Flux3-PE-GGUF-T8
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/T8mars/Comfyui-Flux3-PE-GGUF-T8) · [官网](https://huggingface.co/t8star/Flux3-PE-GGUF-Comfy) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ComfyUI 本地 FLUX 3 提示词增强节点，支持参考图与布局**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

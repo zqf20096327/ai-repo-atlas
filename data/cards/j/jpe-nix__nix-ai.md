@@ -1,6 +1,6 @@
 # jpe-nix/nix-ai
 
-⭐ 12 · Nix · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jpe-nix/nix-ai) · 个人维护
+⭐ 12 · Nix · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jpe-nix/nix-ai) · 个人维护
 
 **Nix 声明式管理 AI 编码工具链与 MCP 服务器的 home-manager 模块**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "jpe-nix/nix-ai 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-11-18", "2026-11-30", "2026-12-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-18 11 → 2026-12-01 12（+1）
+2026-11-18 11 → 2026-12-02 12（+1）
 
 
 ---

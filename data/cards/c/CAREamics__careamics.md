@@ -1,6 +1,6 @@
 # CAREamics/careamics
 
-⭐ 162 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/CAREamics/careamics) · [官网](https://careamics.github.io/) · 组织维护
+⭐ 162 · Python · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/CAREamics/careamics) · [官网](https://careamics.github.io/) · 组织维护
 
 **面向科研用户的图像去噪/复原 PyTorch 库**
 
@@ -45,12 +45,12 @@ CAREamics 是一个基于 PyTorch 的显微图像复原库，将 Noise2Void 及�
 ```mermaid
 xychart-beta
     title "CAREamics/careamics 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-02"]
     y-axis "stars" 156 --> 163
     line [157, 158, 157, 159, 160, 161, 162, 162]
 ```
 
-2026-10-29 157 → 2026-12-01 162（+5）
+2026-10-30 157 → 2026-12-02 162（+5）
 
 
 ---

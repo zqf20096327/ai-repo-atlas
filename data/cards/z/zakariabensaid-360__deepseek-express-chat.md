@@ -1,6 +1,6 @@
 # zakariabensaid-360/deepseek-express-chat
 
-⭐ 4 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/zakariabensaid-360/deepseek-express-chat) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/zakariabensaid-360/deepseek-express-chat) · 个人维护
 
 **本地隐私优先的 DeepSeek 网页聊天界面，经 Ollama 运行**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "zakariabensaid-360/deepseek-express-chat 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-01"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-16", "2026-12-02"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-16 4 → 2026-12-01 4（+0）
+2026-11-16 4 → 2026-12-02 3（-1）
 
 
 ---

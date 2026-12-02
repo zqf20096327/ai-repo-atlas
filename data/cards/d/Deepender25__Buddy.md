@@ -1,6 +1,6 @@
 # Deepender25/Buddy
 
-⭐ 11 · Kotlin · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Deepender25/Buddy) · 个人维护
+⭐ 12 · Kotlin · MIT · 推送 2026-04-18 · [GitHub](https://github.com/Deepender25/Buddy) · 个人维护
 
 **Android 全局文本 AI 助手：任意应用内触发 /fix 等指令即时改写文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Deepender25/Buddy 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-11", "2026-12-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-29 10 → 2026-12-01 11（+1）
+2026-10-30 10 → 2026-12-02 12（+2）
 
 
 ---

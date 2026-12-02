@@ -1,6 +1,6 @@
 # browser-use/contact-use
 
-⭐ 39 · HTML · 推送 2026-11-08 · [GitHub](https://github.com/browser-use/contact-use) · 组织维护
+⭐ 39 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/browser-use/contact-use) · 组织维护
 
 **用 LLM 浏览器代理查找联系任意个人或组织的方式**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "browser-use/contact-use 星数(近 2 点)"
-    x-axis ["2026-11-14", "2026-12-01"]
+    x-axis ["2026-11-14", "2026-12-02"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-14 39 → 2026-12-01 39（+0）
+2026-11-14 39 → 2026-12-02 39（+0）
 
 
 ---

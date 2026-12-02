@@ -1,6 +1,6 @@
 # pixano/pixano
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
+⭐ 65 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
 
 **为计算机视觉数据集提供 AI 辅助探索与标注的 Python 工具**
 
@@ -46,12 +46,12 @@ CEA List 开源的计算机视觉数据集探索与标注工具：基于 Lance �
 ```mermaid
 xychart-beta
     title "pixano/pixano 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-10-29 64 → 2026-12-01 65（+1）
+2026-10-30 64 → 2026-12-02 65（+1）
 
 
 ---

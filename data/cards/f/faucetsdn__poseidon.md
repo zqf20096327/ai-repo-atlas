@@ -1,6 +1,6 @@
 # faucetsdn/poseidon
 
-⭐ 435 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/faucetsdn/poseidon) · 组织维护
+⭐ 436 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/faucetsdn/poseidon) · 组织维护
 
 **基于 SDN 与机器学习的网络设备识别与态势感知工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "faucetsdn/poseidon 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-02"]
     y-axis "stars" 433 --> 437
-    line [434, 435, 436, 435, 435]
+    line [434, 435, 436, 435, 436]
 ```
 
-2026-10-29 434 → 2026-12-01 435（+1）
+2026-10-30 434 → 2026-12-02 436（+2）
 
 
 ---

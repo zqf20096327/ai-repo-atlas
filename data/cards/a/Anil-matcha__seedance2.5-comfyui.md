@@ -1,6 +1,6 @@
 # Anil-matcha/seedance2.5-comfyui
 
-⭐ 18 · Python · 推送 2026-10-15 · [GitHub](https://github.com/Anil-matcha/seedance2.5-comfyui) · 个人维护
+⭐ 18 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Anil-matcha/seedance2.5-comfyui) · 个人维护
 
 **在 ComfyUI 中调用 Seedance 2.5 视频生成 API 的自定义节点包**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，通过 MuAPI 接入字节跳动 Seedance 2.5 视
 ```mermaid
 xychart-beta
     title "Anil-matcha/seedance2.5-comfyui 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
     y-axis "stars" 17 --> 21
     line [19, 20, 18, 18]
 ```
 
-2026-10-29 19 → 2026-12-01 18（-1）
+2026-10-30 19 → 2026-12-02 18（-1）
 
 
 ---
