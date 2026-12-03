@@ -1,6 +1,6 @@
 # joyfulneurob/SLB-Agent
 
-⭐ 19 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/joyfulneurob/SLB-Agent) · [官网](https://t.me/jiaoliuqunsbl) · 组织维护 · 中文 README
+⭐ 20 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/joyfulneurob/SLB-Agent) · [官网](https://t.me/jiaoliuqunsbl) · 组织维护 · 中文 README
 
 **桌面多模型 AI Agent 客户端，内置破限与红队插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joyfulneurob/SLB-Agent 星数(近 9 点)"
-    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 20
-    line [3, 6, 9, 10, 11, 15, 17, 18, 19]
+    title "joyfulneurob/SLB-Agent 星数(近 10 点)"
+    x-axis ["2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 21
+    line [3, 6, 9, 10, 11, 15, 17, 18, 19, 20]
 ```
 
-2026-11-12 3 → 2026-12-02 19（+16）
+2026-11-12 3 → 2026-12-03 20（+17）
 
 
 ---

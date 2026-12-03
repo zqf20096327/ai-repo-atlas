@@ -1,6 +1,6 @@
 # theagentplane/tokenops
 
-⭐ 84 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://theagentplane.github.io) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
 **为多智能体系统提供按 run 的 token 预算治理**
 
@@ -45,12 +45,12 @@ TokenOps 是 Python 包（PyPI 名 agent-tokenops），为整个 agent 工作流
 ```mermaid
 xychart-beta
     title "theagentplane/tokenops 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 82 --> 86
-    line [85, 83, 84, 84]
+    line [85, 83, 84, 85]
 ```
 
-2026-10-30 85 → 2026-12-02 84（-1）
+2026-10-31 85 → 2026-12-03 85（+0）
 
 
 ---

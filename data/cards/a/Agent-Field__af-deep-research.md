@@ -1,6 +1,6 @@
 # Agent-Field/af-deep-research
 
-⭐ 102 · Python · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/Agent-Field/af-deep-research) · [官网](https://agentfield.ai/) · 组织维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/Agent-Field/af-deep-research) · [官网](https://agentfield.ai/) · 组织维护
 
 **自主深度研究后端 API：多代理并行检索并产出结构化研究报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Agent-Field/af-deep-research 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 99 --> 103
-    line [100, 101, 100, 102, 102]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 99 --> 104
+    line [100, 101, 100, 102, 103]
 ```
 
-2026-10-30 100 → 2026-12-02 102（+2）
+2026-10-31 100 → 2026-12-03 103（+3）
 
 
 ---

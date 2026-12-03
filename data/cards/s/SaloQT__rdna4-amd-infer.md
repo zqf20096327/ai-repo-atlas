@@ -1,6 +1,6 @@
 # SaloQT/rdna4-amd-infer
 
-⭐ 22 · C · 推送 2026-11-30 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
+⭐ 26 · C · 推送 2026-12-02 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
 
 **面向 RX 9070 XT 的本地 LLM 推理引擎，免装 Windows ROCm**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SaloQT/rdna4-amd-infer 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 23
-    line [4, 10, 13, 15, 20, 22]
+    title "SaloQT/rdna4-amd-infer 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 28
+    line [4, 10, 13, 15, 20, 22, 26]
 ```
 
-2026-11-26 4 → 2026-12-02 22（+18）
+2026-11-26 4 → 2026-12-03 26（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # ultralytics/magellan
 
-⭐ 72 · MATLAB · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/magellan) · [官网](https://ultralytics.com) · 组织维护
+⭐ 75 · MATLAB · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/magellan) · [官网](https://ultralytics.com) · 组织维护
 
 **MATLAB 机器学习地球观测与中子制图工具集**
 
@@ -45,12 +45,12 @@ Ultralytics 维护的 MATLAB 开源仓库，将机器学习用于地球观测与
 ```mermaid
 xychart-beta
     title "ultralytics/magellan 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 66 --> 73
-    line [67, 69, 71, 72, 72]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 66 --> 76
+    line [67, 69, 71, 72, 75]
 ```
 
-2026-10-30 67 → 2026-12-02 72（+5）
+2026-10-31 67 → 2026-12-03 75（+8）
 
 
 ---

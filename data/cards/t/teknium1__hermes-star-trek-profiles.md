@@ -1,6 +1,6 @@
 # teknium1/hermes-star-trek-profiles
 
-⭐ 168 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/teknium1/hermes-star-trek-profiles) · 个人维护
+⭐ 167 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/teknium1/hermes-star-trek-profiles) · 个人维护
 
 **给 Hermes Agent 用户：68 个可安装的星际迷航角色人格配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "teknium1/hermes-star-trek-profiles 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-19", "2026-11-26", "2026-12-03"]
     y-axis "stars" 165 --> 169
-    line [167, 166, 167, 166, 168, 168]
+    line [167, 166, 167, 166, 168, 167]
 ```
 
-2026-10-30 167 → 2026-12-02 168（+1）
+2026-10-31 167 → 2026-12-03 167（+0）
 
 
 ---

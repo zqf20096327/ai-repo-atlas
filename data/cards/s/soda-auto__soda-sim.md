@@ -1,6 +1,6 @@
 # soda-auto/soda-sim
 
-⭐ 135 · C++ · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/soda-auto/soda-sim) · [官网](https://soda.auto/products/sim/) · 组织维护
+⭐ 136 · C++ · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/soda-auto/soda-sim) · [官网](https://soda.auto/products/sim/) · 组织维护
 
 **面向自动驾驶/ADAS 开发验证的车辆仿真器（UnrealEngine 插件）**
 
@@ -46,12 +46,12 @@ SODA.AUTO 团队开发的车辆与机器人仿真器，以 UnrealEngine 5.4 插�
 ```mermaid
 xychart-beta
     title "soda-auto/soda-sim 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 134 --> 136
-    line [135, 135]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 134 --> 137
+    line [135, 136]
 ```
 
-2026-10-30 135 → 2026-12-02 135（+0）
+2026-10-31 135 → 2026-12-03 136（+1）
 
 
 ---

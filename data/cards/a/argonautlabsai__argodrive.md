@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "argonautlabsai/argodrive 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-02"]
+    title "argonautlabsai/argodrive 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-02", "2026-12-03"]
     y-axis "stars" 5 --> 11
-    line [6, 10]
+    line [6, 10, 10]
 ```
 
-2026-10-18 6 → 2026-12-02 10（+4）
+2026-10-18 6 → 2026-12-03 10（+4）
 
 
 ---

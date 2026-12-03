@@ -1,6 +1,6 @@
 # Nikhil-creat/modelroute
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Nikhil-creat/modelroute) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/Nikhil-creat/modelroute) · 个人维护
 
 **按置信度在大/小模型间路由请求的 LLM 路由系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/modelroute 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 4（+1）
 
 
 ---

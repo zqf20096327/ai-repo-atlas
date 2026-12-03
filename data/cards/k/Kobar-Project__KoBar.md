@@ -1,6 +1,6 @@
 # Kobar-Project/KoBar
 
-⭐ 97 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/Kobar-Project/KoBar) · [官网](https://kobar.org) · 个人维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Kobar-Project/KoBar) · [官网](https://kobar.org) · 个人维护
 
 **模块化置顶桌面工具条：笔记+按需插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kobar-Project/KoBar 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 94 --> 98
     line [97, 95, 97, 97]
 ```
 
-2026-10-30 97 → 2026-12-02 97（+0）
+2026-10-31 97 → 2026-12-03 97（+0）
 
 
 ---

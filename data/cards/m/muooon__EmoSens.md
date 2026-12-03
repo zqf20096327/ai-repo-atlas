@@ -1,6 +1,6 @@
 # muooon/EmoSens
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护 · 中文 README
 
 **情感驱动的 PyTorch 系优化器系列（emoPulse 自动学习率）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "muooon/EmoSens 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-10-30 21 → 2026-12-02 21（+0）
+2026-10-31 21 → 2026-12-03 22（+1）
 
 
 ---

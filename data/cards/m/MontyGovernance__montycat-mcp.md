@@ -1,6 +1,6 @@
 # MontyGovernance/montycat-mcp
 
-⭐ 28 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/MontyGovernance/montycat-mcp) · [官网](https://montygovernance.com/docs) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/MontyGovernance/montycat-mcp) · [官网](https://montygovernance.com/docs) · 组织维护
 
 **自托管 MCP 服务器：为 AI agents 提供共享持久记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MontyGovernance/montycat-mcp 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-26", "2026-12-03"]
     y-axis "stars" 22 --> 29
-    line [23, 24, 25, 27, 28, 27, 28, 28]
+    line [23, 24, 25, 27, 28, 27, 28, 27]
 ```
 
-2026-10-30 23 → 2026-12-02 28（+5）
+2026-10-31 23 → 2026-12-03 27（+4）
 
 
 ---

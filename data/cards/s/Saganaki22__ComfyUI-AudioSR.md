@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-AudioSR
 
-⭐ 105 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-AudioSR) · [官网](https://huggingface.co/drbaph/AudioSR) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-AudioSR) · [官网](https://huggingface.co/drbaph/AudioSR) · 个人维护
 
 **ComfyUI 音频超分节点：用潜扩散将音频升至 48kHz**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-AudioSR 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 101 --> 106
-    line [102, 104, 105, 105]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 101 --> 107
+    line [102, 104, 105, 106]
 ```
 
-2026-10-30 102 → 2026-12-02 105（+3）
+2026-10-31 102 → 2026-12-03 106（+4）
 
 
 ---

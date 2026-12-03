@@ -1,6 +1,6 @@
 # dralgorhythm/claude-agentic-framework
 
-⭐ 136 · Shell · 推送 2026-07-24 · [GitHub](https://github.com/dralgorhythm/claude-agentic-framework) · 个人维护
+⭐ 135 · Shell · 推送 2026-07-24 · [GitHub](https://github.com/dralgorhythm/claude-agentic-framework) · 个人维护
 
 **Claude Code 项目多 Agent 协作框架模板（技能+Agent+安全钩子）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dralgorhythm/claude-agentic-framework 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-21", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-21", "2026-11-30", "2026-12-03"]
     y-axis "stars" 127 --> 137
-    line [129, 128, 132, 133, 134, 135, 136, 136]
+    line [129, 128, 132, 133, 134, 135, 136, 135]
 ```
 
-2026-10-30 129 → 2026-12-02 136（+7）
+2026-10-31 129 → 2026-12-03 135（+6）
 
 
 ---

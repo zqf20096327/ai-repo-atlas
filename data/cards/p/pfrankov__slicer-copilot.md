@@ -1,6 +1,6 @@
 # pfrankov/slicer-copilot
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/pfrankov/slicer-copilot) · 个人维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/pfrankov/slicer-copilot) · 个人维护
 
 **用 LLM 自动调优 Bambu Studio 3D 打印参数的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pfrankov/slicer-copilot 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-21", "2026-11-25", "2026-12-03"]
     y-axis "stars" 14 --> 21
     line [15, 16, 17, 19, 20, 20]
 ```
 
-2026-10-30 15 → 2026-12-02 20（+5）
+2026-10-31 15 → 2026-12-03 20（+5）
 
 
 ---

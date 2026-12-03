@@ -1,6 +1,6 @@
 # midas-research/audino
 
-⭐ 1,148 · TypeScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/midas-research/audino) · 组织维护
+⭐ 1,149 · TypeScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/midas-research/audino) · 组织维护
 
 **开源音频标注工具：为语音任务制作转写与标签数据**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "midas-research/audino 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-10", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02"]
+    title "midas-research/audino 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-10", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-03"]
     y-axis "stars" 1146 --> 1150
-    line [1148, 1147, 1148, 1149, 1148, 1149, 1148, 1148]
+    line [1147, 1148, 1149, 1148, 1149, 1148, 1149]
 ```
 
-2026-10-30 1,148 → 2026-12-02 1,148（+0）
+2026-10-31 1,147 → 2026-12-03 1,149（+2）
 
 
 ---

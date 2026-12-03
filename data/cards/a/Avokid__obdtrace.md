@@ -1,6 +1,6 @@
 # Avokid/obdtrace
 
-⭐ 3 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Avokid/obdtrace) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Avokid/obdtrace) · 个人维护
 
 **面向车主与 AI agent 的本地 OBD-II 读取与会话记录工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Avokid/obdtrace 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-02 3（+0）
+2026-11-26 3 → 2026-12-03 3（+0）
 
 
 ---

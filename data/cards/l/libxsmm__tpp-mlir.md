@@ -1,6 +1,6 @@
 # libxsmm/tpp-mlir
 
-⭐ 166 · MLIR · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
+⭐ 166 · MLIR · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/libxsmm/tpp-mlir) · [官网](https://arxiv.org/abs/2404.15204) · 组织维护
 
 **基于 MLIR 的线性代数 TPP 编译器实验，自动选择最优微内核**
 
@@ -46,12 +46,12 @@ libxsmm 组织维护的 out-of-tree MLIR 方言项目：用 MLIR 自动为线性
 ```mermaid
 xychart-beta
     title "libxsmm/tpp-mlir 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 165 --> 167
     line [166, 166]
 ```
 
-2026-10-30 166 → 2026-12-02 166（+0）
+2026-10-31 166 → 2026-12-03 166（+0）
 
 
 ---

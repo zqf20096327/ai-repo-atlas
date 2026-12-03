@@ -1,6 +1,6 @@
 # xiaozhichao2025/JimengCli_api
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/xiaozhichao2025/JimengCli_api) · 个人维护 · 中文 README
+⭐ 54 · TypeScript · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/xiaozhichao2025/JimengCli_api) · 个人维护 · 中文 README
 
 **将火山即梦 CLI 封装为 OpenAI 协议 API 的自建网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiaozhichao2025/JimengCli_api 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54]
 ```
 
-2026-10-30 52 → 2026-12-02 53（+1）
+2026-10-31 52 → 2026-12-03 54（+2）
 
 
 ---

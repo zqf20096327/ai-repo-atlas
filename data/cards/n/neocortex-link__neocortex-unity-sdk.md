@@ -1,6 +1,6 @@
 # neocortex-link/neocortex-unity-sdk
 
-⭐ 36 · C# · MIT · 推送 2026-11-26 · [GitHub](https://github.com/neocortex-link/neocortex-unity-sdk) · [官网](https://neocortex.link) · 组织维护
+⭐ 36 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/neocortex-link/neocortex-unity-sdk) · [官网](https://neocortex.link) · 组织维护
 
 **把 Neocortex 平台上的 AI 角色接入 Unity 游戏的 SDK**
 
@@ -11,7 +11,7 @@ Neocortex Unity SDK：将用户在 Neocortex 网页平台上构建的角色导�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Neocortex Unity SDK：将用户在 Neocortex 网页平台上构建的角色导�
 ```mermaid
 xychart-beta
     title "neocortex-link/neocortex-unity-sdk 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-10-30 36 → 2026-12-02 36（+0）
+2026-10-31 36 → 2026-12-03 36（+0）
 
 
 ---

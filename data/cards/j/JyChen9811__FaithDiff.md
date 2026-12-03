@@ -1,6 +1,6 @@
 # JyChen9811/FaithDiff
 
-⭐ 274 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/JyChen9811/FaithDiff) · 组织维护 · 中文 README
+⭐ 275 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/JyChen9811/FaithDiff) · 组织维护 · 中文 README
 
 **面向老照片/胶片等真实退化的扩散模型图像超分与修复库**
 
@@ -46,13 +46,13 @@ CVPR 2025 论文 FaithDiff 的官方实现，利用扩散先验做忠实图像�
 
 ```mermaid
 xychart-beta
-    title "JyChen9811/FaithDiff 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
+    title "JyChen9811/FaithDiff 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-03"]
     y-axis "stars" 272 --> 276
-    line [274, 275, 273, 275, 274, 274]
+    line [275, 273, 275, 274, 275]
 ```
 
-2026-10-30 274 → 2026-12-02 274（+0）
+2026-10-31 275 → 2026-12-03 275（+0）
 
 
 ---

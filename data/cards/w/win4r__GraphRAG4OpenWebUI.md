@@ -1,6 +1,6 @@
 # win4r/GraphRAG4OpenWebUI
 
-⭐ 604 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/win4r/GraphRAG4OpenWebUI) · [官网](https://www.bilibili.com/video/BV1gPkCYEENe/) · 个人维护 · 中文 README
+⭐ 604 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/win4r/GraphRAG4OpenWebUI) · [官网](https://www.bilibili.com/video/BV1gPkCYEENe/) · 个人维护 · 中文 README
 
 **将 Microsoft GraphRAG 接入 Open WebUI 的检索 API 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "win4r/GraphRAG4OpenWebUI 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-12-03"]
     y-axis "stars" 603 --> 605
     line [604, 604]
 ```
 
-2026-11-08 604 → 2026-12-02 604（+0）
+2026-11-08 604 → 2026-12-03 604（+0）
 
 
 ---

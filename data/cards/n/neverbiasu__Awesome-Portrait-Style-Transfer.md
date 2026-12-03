@@ -1,6 +1,6 @@
 # neverbiasu/Awesome-Portrait-Style-Transfer
 
-⭐ 30 · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/neverbiasu/Awesome-Portrait-Style-Transfer) · 个人维护
+⭐ 31 · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/neverbiasu/Awesome-Portrait-Style-Transfer) · 个人维护
 
 **肖像风格迁移论文策展清单（GAN 与扩散模型两大类）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "neverbiasu/Awesome-Portrait-Style-Transfer 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-10-30 29 → 2026-12-02 30（+1）
+2026-10-31 29 → 2026-12-03 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # opensetlabs/openset-llm
 
-⭐ 2,936 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/opensetlabs/openset-llm) · 组织维护
+⭐ 3,132 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/opensetlabs/openset-llm) · 组织维护
 
 **在普通 CPU（无 GPU、8GB 内存）上运行本地 LLM 推理的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "opensetlabs/openset-llm 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 551 --> 3152
-    line [767, 1726, 2181, 2310, 2561, 2936]
+    title "opensetlabs/openset-llm 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 531 --> 3368
+    line [767, 1726, 2181, 2310, 2561, 2936, 3132]
 ```
 
-2026-11-26 767 → 2026-12-02 2,936（+2,169）
+2026-11-26 767 → 2026-12-03 3,132（+2,365）
 
 
 ---

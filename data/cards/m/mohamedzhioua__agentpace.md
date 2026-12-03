@@ -1,6 +1,6 @@
 # mohamedzhioua/agentpace
 
-⭐ 7 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/mohamedzhioua/agentpace) · [官网](https://mohamedzhioua.github.io/agentpace/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mohamedzhioua/agentpace) · [官网](https://mohamedzhioua.github.io/agentpace/) · 个人维护
 
 **为开发者度量编码 agent 实际耗时的 CLI 与数据集**
 
@@ -47,12 +47,12 @@ agentpace 基于 3,383 条真实 Claude Code 子代理运行与 Codex 回合记�
 ```mermaid
 xychart-beta
     title "mohamedzhioua/agentpace 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-16", "2026-12-03"]
     y-axis "stars" 4 --> 8
     line [5, 6, 7, 7]
 ```
 
-2026-11-10 5 → 2026-12-02 7（+2）
+2026-11-10 5 → 2026-12-03 7（+2）
 
 
 ---

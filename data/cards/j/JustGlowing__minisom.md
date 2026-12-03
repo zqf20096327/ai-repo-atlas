@@ -1,6 +1,6 @@
 # JustGlowing/minisom
 
-⭐ 1,609 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/JustGlowing/minisom) · 个人维护
+⭐ 1,609 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JustGlowing/minisom) · 个人维护
 
 **给研究者和学生的 NumPy 版自组织映射（SOM）最小实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JustGlowing/minisom 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03"]
     y-axis "stars" 1606 --> 1612
     line [1607, 1608, 1610, 1611, 1609, 1609]
 ```
 
-2026-10-30 1,607 → 2026-12-02 1,609（+2）
+2026-10-31 1,607 → 2026-12-03 1,609（+2）
 
 
 ---

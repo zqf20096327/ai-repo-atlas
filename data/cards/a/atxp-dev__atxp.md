@@ -44,13 +44,13 @@ ATXP（Agent Transaction Protocol）以标准 MCP 服务器形式运行，让 AI
 
 ```mermaid
 xychart-beta
-    title "atxp-dev/atxp 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    title "atxp-dev/atxp 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 44 --> 48
-    line [45, 46, 47]
+    line [45, 46, 47, 47]
 ```
 
-2026-10-30 45 → 2026-12-02 47（+2）
+2026-10-31 45 → 2026-12-03 47（+2）
 
 
 ---

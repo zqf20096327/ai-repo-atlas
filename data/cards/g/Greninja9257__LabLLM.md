@@ -1,6 +1,6 @@
 # Greninja9257/LabLLM
 
-⭐ 37 · Swift · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Greninja9257/LabLLM) · [官网](https://greninja9257.github.io/LabLLM/) · 个人维护
+⭐ 36 · Swift · MIT · 推送 2026-08-20 · [GitHub](https://github.com/Greninja9257/LabLLM) · [官网](https://greninja9257.github.io/LabLLM/) · 个人维护
 
 **macOS 原生应用：在 Apple Silicon 上从零构建、训练并对话小 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Greninja9257/LabLLM 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 36 --> 40
-    line [39, 38, 39, 38, 37, 37]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 35 --> 40
+    line [39, 38, 39, 38, 37, 36]
 ```
 
-2026-10-30 39 → 2026-12-02 37（-2）
+2026-10-31 39 → 2026-12-03 36（-3）
 
 
 ---

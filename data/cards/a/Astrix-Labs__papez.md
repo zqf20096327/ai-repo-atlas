@@ -1,6 +1,6 @@
 # Astrix-Labs/papez
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/Astrix-Labs/papez) · [官网](https://papez.ai) · 组织维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-11-01 · [GitHub](https://github.com/Astrix-Labs/papez) · [官网](https://papez.ai) · 组织维护
 
 **给 AI agent 的因果图记忆引擎，MCP 服务形式提供**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Astrix-Labs/papez 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-10-30 31 → 2026-12-02 32（+1）
+2026-10-31 31 → 2026-12-03 33（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nitsan-technologies/ns_t3af
 
-⭐ 24 · PHP · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/nitsan-technologies/ns_t3af) · [官网](https://t3planet.de/ai-foundation-fur-typo3) · 组织维护
+⭐ 24 · PHP · GPL-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nitsan-technologies/ns_t3af) · [官网](https://t3planet.de/ai-foundation-fur-typo3) · 组织维护
 
 **TYPO3 的 AI 基础扩展：内置 MCP 服务器与多 LLM 管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nitsan-technologies/ns_t3af 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "nitsan-technologies/ns_t3af 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 23 --> 26
-    line [25, 24]
+    line [25, 24, 24]
 ```
 
-2026-10-30 25 → 2026-12-02 24（-1）
+2026-10-31 25 → 2026-12-03 24（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huxc573/workbuddy2api-panel-magisk 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
+    title "huxc573/workbuddy2api-panel-magisk 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-28 3 → 2026-12-02 4（+1）
+2026-11-28 3 → 2026-12-03 4（+1）
 
 
 ---

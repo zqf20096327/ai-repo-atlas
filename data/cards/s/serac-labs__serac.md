@@ -1,6 +1,6 @@
 # serac-labs/serac
 
-⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/serac-labs/serac) · [官网](https://serac.build) · 组织维护
+⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/serac-labs/serac) · [官网](https://serac.build) · 组织维护
 
 **面向 ServiceNow 的 MCP 服务器与配套 agent 技能指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "serac-labs/serac 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 76 --> 79
     line [77, 78, 77, 77]
 ```
 
-2026-10-30 77 → 2026-12-02 77（+0）
+2026-10-31 77 → 2026-12-03 77（+0）
 
 
 ---

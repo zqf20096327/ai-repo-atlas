@@ -1,6 +1,6 @@
 # codez0mb1e/FinArt.AI
 
-⭐ 41 · MIT · 推送 2026-03-07 · [GitHub](https://github.com/codez0mb1e/FinArt.AI) · 个人维护
+⭐ 42 · MIT · 推送 2026-03-07 · [GitHub](https://github.com/codez0mb1e/FinArt.AI) · 个人维护
 
 **AI 在金融领域的资源清单：数据集、论文、案例与框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "codez0mb1e/FinArt.AI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-10-30 41 → 2026-12-02 41（+0）
+2026-10-31 41 → 2026-12-03 42（+1）
 
 
 ---

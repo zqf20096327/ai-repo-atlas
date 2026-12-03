@@ -1,6 +1,6 @@
 # julioczn/graphite
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/julioczn/graphite) · [官网](https://julioczn.github.io/graphite/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/julioczn/graphite) · [官网](https://julioczn.github.io/graphite/) · 个人维护
 
 **面向开发者与 DBA 的多数据库桌面客户端，带 AI 助手与 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "julioczn/graphite 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03"]
     y-axis "stars" 6 --> 11
     line [7, 8, 9, 10, 10]
 ```
 
-2026-11-25 7 → 2026-12-02 10（+3）
+2026-11-25 7 → 2026-12-03 10（+3）
 
 
 ---

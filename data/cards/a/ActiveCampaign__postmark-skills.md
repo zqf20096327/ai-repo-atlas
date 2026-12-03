@@ -1,6 +1,6 @@
 # ActiveCampaign/postmark-skills
 
-⭐ 46 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ActiveCampaign/postmark-skills) · [官网](https://postmark.com) · 组织维护
+⭐ 47 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ActiveCampaign/postmark-skills) · [官网](https://postmark.com) · 组织维护
 
 **Postmark 邮件平台的 AI agent 技能集（5 个技能）**
 
@@ -46,12 +46,12 @@ ActiveCampaign 官方维护的 Postmark 邮件平台 Agent Skills 集合，包�
 ```mermaid
 xychart-beta
     title "ActiveCampaign/postmark-skills 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-26", "2026-12-03"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 46, 46]
+    line [46, 47, 46, 47]
 ```
 
-2026-10-30 46 → 2026-12-02 46（+0）
+2026-10-31 46 → 2026-12-03 47（+1）
 
 
 ---

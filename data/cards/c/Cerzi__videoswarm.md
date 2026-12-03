@@ -1,6 +1,6 @@
 # Cerzi/videoswarm
 
-⭐ 108 · JavaScript · GPL-3.0 · 推送 2026-10-27 · [GitHub](https://github.com/Cerzi/videoswarm) · [官网](https://github.com/Cerzi/videoswarm/releases) · 个人维护
+⭐ 109 · JavaScript · GPL-3.0 · 推送 2026-10-27 · [GitHub](https://github.com/Cerzi/videoswarm) · [官网](https://github.com/Cerzi/videoswarm/releases) · 个人维护
 
 **大规模视频集批量播放与审阅的桌面浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cerzi/videoswarm 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 104 --> 109
-    line [106, 105, 106, 107, 108, 108]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 104 --> 110
+    line [106, 105, 106, 107, 108, 109]
 ```
 
-2026-10-30 106 → 2026-12-02 108（+2）
+2026-10-31 106 → 2026-12-03 109（+3）
 
 
 ---

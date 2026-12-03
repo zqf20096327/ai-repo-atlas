@@ -1,6 +1,6 @@
 # abbott567/voiceover-testing-with-claude
 
-⭐ 5 · HTML · MIT · 推送 2026-10-19 · [GitHub](https://github.com/abbott567/voiceover-testing-with-claude) · [官网](https://www.craigabbott.co.uk/blog/2026/automated-screen-reader-testing-with-claude-code-voiceover-and-gherkin/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 Claude Code 驱动 macOS VoiceOver 自动执行屏幕阅读器无障碍测试**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # wzdavid/ThinkWiki
 
-⭐ 38 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/wzdavid/ThinkWiki) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/wzdavid/ThinkWiki) · 个人维护 · 中文 README
 
 **面向 agent 的本地知识库技能：把文档笔记变成 Markdown wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wzdavid/ThinkWiki 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-10-30 38 → 2026-12-02 38（+0）
+2026-10-31 38 → 2026-12-03 39（+1）
 
 
 ---

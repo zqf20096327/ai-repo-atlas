@@ -1,6 +1,6 @@
 # VUXXE/cartoon-3d-short
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/VUXXE/cartoon-3d-short) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/VUXXE/cartoon-3d-short) · 个人维护
 
 **让 AI agent 生成 2D 角色入 3D 世界的动画故事短片的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VUXXE/cartoon-3d-short 星数(近 7 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 12
-    line [4, 5, 6, 9, 10, 11, 11]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 3 --> 14
+    line [4, 5, 6, 9, 10, 11, 13]
 ```
 
-2026-11-14 4 → 2026-12-02 11（+7）
+2026-11-14 4 → 2026-12-03 13（+9）
 
 
 ---

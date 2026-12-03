@@ -1,6 +1,6 @@
 # Etamus/NeveAI
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Etamus/NeveAI) · [官网](https://huggingface.co/NeveAI) · 个人维护
 
 **本地离线 AI 工作台：对话、文档、语音、图像与代码执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Etamus/NeveAI 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-27", "2026-12-03"]
     y-axis "stars" 64 --> 67
     line [66, 65, 66, 65, 66, 66]
 ```
 
-2026-10-30 66 → 2026-12-02 66（+0）
+2026-10-31 66 → 2026-12-03 66（+0）
 
 
 ---

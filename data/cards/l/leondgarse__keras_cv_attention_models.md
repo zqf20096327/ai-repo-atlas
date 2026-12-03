@@ -1,6 +1,6 @@
 # leondgarse/keras_cv_attention_models
 
-⭐ 625 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/leondgarse/keras_cv_attention_models) · 个人维护
+⭐ 626 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/leondgarse/keras_cv_attention_models) · 个人维护
 
 **Keras/PyTorch 双后端的视觉模型实现库：识别、检测等预训练模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leondgarse/keras_cv_attention_models 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 623 --> 626
-    line [625, 624, 625, 625]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 623 --> 627
+    line [625, 624, 625, 626]
 ```
 
-2026-10-30 625 → 2026-12-02 625（+0）
+2026-10-31 625 → 2026-12-03 626（+1）
 
 
 ---

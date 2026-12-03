@@ -1,6 +1,6 @@
 # software-mansion/react-native-executorch
 
-⭐ 1,799 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/software-mansion/react-native-executorch) · [官网](https://executorch.swmansion.com) · 组织维护
+⭐ 1,800 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/software-mansion/react-native-executorch) · [官网](https://executorch.swmansion.com) · 组织维护
 
 **React Native 端侧 AI 推理库：手机本地运行模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "software-mansion/react-native-executorch 星数(近 17 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 1772 --> 1801
-    line [1779, 1781, 1782, 1783, 1774, 1789, 1788, 1791, 1792, 1793, 1792, 1794, 1795, 1796, 1798, 1799, 1799]
+    title "software-mansion/react-native-executorch 星数(近 16 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 1772 --> 1802
+    line [1781, 1782, 1783, 1774, 1789, 1788, 1791, 1792, 1793, 1792, 1794, 1795, 1796, 1798, 1799, 1800]
 ```
 
-2026-10-30 1,779 → 2026-12-02 1,799（+20）
+2026-10-31 1,781 → 2026-12-03 1,800（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # OpenDataBox/CrackSQL
 
-⭐ 88 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/OpenDataBox/CrackSQL) · [官网](https://dl.acm.org/doi/10.1145/3725278) · 组织维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-03-08 · [GitHub](https://github.com/OpenDataBox/CrackSQL) · [官网](https://dl.acm.org/doi/10.1145/3725278) · 组织维护 · 中文 README
 
 **面向数据库迁移场景的 SQL 方言翻译系统（规则+LLM 混合）**
 
@@ -46,12 +46,12 @@ CrackSQL 是一个 SQL 方言翻译工具，结合 SQLGlot 规则与大语言模
 ```mermaid
 xychart-beta
     title "OpenDataBox/CrackSQL 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 86 --> 89
+    line [88, 87]
 ```
 
-2026-10-30 88 → 2026-12-02 88（+0）
+2026-10-31 88 → 2026-12-03 87（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Noble-Lab/Carafe
 
-⭐ 26 · Java · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/Noble-Lab/Carafe) · 组织维护
+⭐ 26 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Noble-Lab/Carafe) · 组织维护
 
 **为 DIA 蛋白质组学生成实验特定 in silico 谱图库的深度学习工具**
 
@@ -45,12 +45,12 @@ Carafe2 通过在用户自己的 DIA 数据上直接训练保留时间、碎片�
 ```mermaid
 xychart-beta
     title "Noble-Lab/Carafe 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-10-30 26 → 2026-12-02 26（+0）
+2026-10-31 26 → 2026-12-03 26（+0）
 
 
 ---

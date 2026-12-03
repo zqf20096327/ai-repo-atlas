@@ -1,6 +1,6 @@
 # Creative-Inertia/OSCAR_Public
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/Creative-Inertia/OSCAR_Public) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/Creative-Inertia/OSCAR_Public) · 个人维护
 
 **让 Claude Code 通过自然语言驱动 Fusion 360 建模的 MCP 构建包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Creative-Inertia/OSCAR_Public 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

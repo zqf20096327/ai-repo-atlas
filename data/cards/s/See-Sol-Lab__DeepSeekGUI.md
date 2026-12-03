@@ -1,6 +1,6 @@
 # See-Sol-Lab/DeepSeekGUI
 
-⭐ 281 · TypeScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/See-Sol-Lab/DeepSeekGUI) · [官网](https://www.ailover-atlas.com/deepseekgui/) · 组织维护 · 中文 README
+⭐ 280 · TypeScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/See-Sol-Lab/DeepSeekGUI) · [官网](https://www.ailover-atlas.com/deepseekgui/) · 组织维护 · 中文 README
 
 **基于 DeepSeek Harness 的本地 agentic 编程桌面工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "See-Sol-Lab/DeepSeekGUI 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-03"]
     y-axis "stars" 270 --> 283
-    line [274, 271, 274, 275, 276, 280, 281, 282, 281, 281]
+    line [274, 271, 274, 275, 276, 280, 281, 282, 281, 280]
 ```
 
-2026-10-30 274 → 2026-12-02 281（+7）
+2026-10-31 274 → 2026-12-03 280（+6）
 
 
 ---

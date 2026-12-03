@@ -1,6 +1,6 @@
 # alexgreensh/eval-genius
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/alexgreensh/eval-genius) · [官网](https://alexgreenshpun.com) · 个人维护 · 中文 README
+⭐ 30 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/alexgreensh/eval-genius) · [官网](https://alexgreenshpun.com) · 个人维护 · 中文 README
 
 **教 AI 编码 agent 何时需要评测、如何搭建与解读的技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alexgreensh/eval-genius 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 19 --> 30
-    line [22, 24, 20, 26, 27, 28, 29, 29]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 19 --> 31
+    line [22, 24, 20, 26, 27, 28, 29, 30]
 ```
 
-2026-10-30 22 → 2026-12-02 29（+7）
+2026-10-31 22 → 2026-12-03 30（+8）
 
 
 ---

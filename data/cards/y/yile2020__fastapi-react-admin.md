@@ -1,6 +1,6 @@
 # yile2020/fastapi-react-admin
 
-⭐ 263 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
+⭐ 264 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
 
 **给开发者的 AI 友好型全栈后台管理系统基座**
 
@@ -47,12 +47,12 @@ FastAPI + React 19 的 monorepo 管理后台基础工程，包含后端、web �
 ```mermaid
 xychart-beta
     title "yile2020/fastapi-react-admin 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 234 --> 265
-    line [236, 237, 257, 262, 263, 263]
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 234 --> 266
+    line [236, 237, 257, 262, 263, 264]
 ```
 
-2026-11-20 236 → 2026-12-02 263（+27）
+2026-11-20 236 → 2026-12-03 264（+28）
 
 
 ---

@@ -1,6 +1,6 @@
 # WindustH/wish-core
 
-⭐ 18 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/WindustH/wish-core) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/WindustH/wish-core) · 个人维护 · 中文 README
 
 **本地运行的极简 AI agent 执行框架，含 Web 应用与 HTTP API**
 
@@ -45,12 +45,12 @@ Wish 是一个以单个 Rust 程序交付的 AI agent harness，内嵌数据库�
 ```mermaid
 xychart-beta
     title "WindustH/wish-core 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-12", "2026-11-20", "2026-12-03"]
     y-axis "stars" 17 --> 21
     line [19, 20, 19, 18, 18]
 ```
 
-2026-10-30 19 → 2026-12-02 18（-1）
+2026-10-31 19 → 2026-12-03 18（-1）
 
 
 ---

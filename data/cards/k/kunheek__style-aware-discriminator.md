@@ -1,6 +1,6 @@
 # kunheek/style-aware-discriminator
 
-⭐ 115 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/kunheek/style-aware-discriminator) · [官网](https://arxiv.org/abs/2203.15375) · 组织维护
+⭐ 116 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/kunheek/style-aware-discriminator) · [官网](https://arxiv.org/abs/2203.15375) · 组织维护
 
 **CVPR 2022 论文官方实现：风格感知判别器的可控图像翻译 PyTorch 代码**
 
@@ -45,12 +45,12 @@ POSTECH 团队发布的 CVPR 2022 论文 "A Style-Aware Discriminator for Contro
 ```mermaid
 xychart-beta
     title "kunheek/style-aware-discriminator 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 114 --> 117
+    line [115, 116]
 ```
 
-2026-10-30 115 → 2026-12-02 115（+0）
+2026-10-31 115 → 2026-12-03 116（+1）
 
 
 ---

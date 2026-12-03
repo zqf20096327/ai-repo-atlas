@@ -45,13 +45,13 @@ Vision OS（原 Jarvis-android）是一个 Android 启动器与个人智能层�
 
 ```mermaid
 xychart-beta
-    title "kian-irani/Jarvis-android 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "kian-irani/Jarvis-android 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-10-30 10 → 2026-12-02 11（+1）
+2026-10-31 10 → 2026-12-03 11（+1）
 
 
 ---

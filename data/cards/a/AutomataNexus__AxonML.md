@@ -1,6 +1,6 @@
 # AutomataNexus/AxonML
 
-⭐ 37 · Rust · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/AutomataNexus/AxonML) · [官网](https://automatanexus.com) · 组织维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/AutomataNexus/AxonML) · [官网](https://automatanexus.com) · 组织维护
 
 **纯 Rust 编写的 PyTorch 等价深度学习框架（22+ crates）**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "AutomataNexus/AxonML 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 32 --> 38
-    line [33, 34, 33, 35, 36, 37, 37]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 32 --> 39
+    line [33, 34, 33, 35, 36, 37, 38]
 ```
 
-2026-10-30 33 → 2026-12-02 37（+4）
+2026-10-31 33 → 2026-12-03 38（+5）
 
 
 ---

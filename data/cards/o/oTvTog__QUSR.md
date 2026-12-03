@@ -1,6 +1,6 @@
 # oTvTog/QUSR
 
-⭐ 17 · Python · 推送 2026-03-10 · [GitHub](https://github.com/oTvTog/QUSR) · 个人维护
+⭐ 18 · Python · 推送 2026-03-10 · [GitHub](https://github.com/oTvTog/QUSR) · 个人维护
 
 **面向真实世界超分的质量感知不确定性引导扩散模型（ICASSP 2026）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oTvTog/QUSR 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 18（+1）
 
 
 ---

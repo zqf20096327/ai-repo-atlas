@@ -45,12 +45,12 @@ Python + scikit-learn 的客户评论情感分类流水线：生成确定性的�
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Sentiment-Analysis-NLP 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-10-30 26 → 2026-12-02 26（+0）
+2026-10-31 26 → 2026-12-03 26（+0）
 
 
 ---

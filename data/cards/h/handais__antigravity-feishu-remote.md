@@ -1,6 +1,6 @@
 # handais/antigravity-feishu-remote
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/handais/antigravity-feishu-remote) · [官网](https://github.com/handais/antigravity-feishu-remote#readme) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/handais/antigravity-feishu-remote) · [官网](https://github.com/handais/antigravity-feishu-remote#readme) · 个人维护 · 中文 README
 
 **通过飞书 WebSocket 远程控制本机 Antigravity 的插件**
 
@@ -46,12 +46,12 @@ Node.js 编写的 Antigravity（`agy` CLI）飞书远程控制插件：以 WebSo
 ```mermaid
 xychart-beta
     title "handais/antigravity-feishu-remote 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-28 5 → 2026-12-02 6（+1）
+2026-11-28 5 → 2026-12-03 6（+1）
 
 
 ---

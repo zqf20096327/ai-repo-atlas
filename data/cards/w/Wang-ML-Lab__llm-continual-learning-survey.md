@@ -1,6 +1,6 @@
 # Wang-ML-Lab/llm-continual-learning-survey
 
-⭐ 569 · 推送 2025-12-23 · [GitHub](https://github.com/Wang-ML-Lab/llm-continual-learning-survey) · 组织维护
+⭐ 570 · 推送 2025-12-23 · [GitHub](https://github.com/Wang-ML-Lab/llm-continual-learning-survey) · 组织维护
 
 **LLM 持续学习论文综述清单（CSUR 2025，持续更新）**
 
@@ -46,12 +46,12 @@ ACM Computing Surveys 2025 论文 "Continual Learning of Large Language Models: 
 ```mermaid
 xychart-beta
     title "Wang-ML-Lab/llm-continual-learning-survey 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 566 --> 570
-    line [567, 568, 569, 569]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 566 --> 571
+    line [567, 568, 569, 570]
 ```
 
-2026-10-30 567 → 2026-12-02 569（+2）
+2026-10-31 567 → 2026-12-03 570（+3）
 
 
 ---

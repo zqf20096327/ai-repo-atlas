@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SatCom-TELMA/MA-DRL_Routing_Simulator 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-12-02"]
+    title "SatCom-TELMA/MA-DRL_Routing_Simulator 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-18", "2026-12-02", "2026-12-03"]
     y-axis "stars" 161 --> 165
-    line [162, 163, 164]
+    line [162, 163, 164, 164]
 ```
 
-2026-10-30 162 → 2026-12-02 164（+2）
+2026-10-31 162 → 2026-12-03 164（+2）
 
 
 ---

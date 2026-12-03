@@ -1,6 +1,6 @@
 # shogo-labs/shogo-ai
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/shogo-labs/shogo-ai) · [官网](https://shogo.ai) · 组织维护
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/shogo-labs/shogo-ai) · [官网](https://shogo.ai) · 组织维护
 
 **构建与运行 AI agent 的开源 TypeScript 平台，可自托管**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shogo-labs/shogo-ai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
     y-axis "stars" 16 --> 22
     line [19, 17, 20, 21, 21]
 ```
 
-2026-10-30 19 → 2026-12-02 21（+2）
+2026-10-31 19 → 2026-12-03 21（+2）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShouldBeQuincy/LectureFlow 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-12-02"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    title "ShouldBeQuincy/LectureFlow 星数(近 2 点)"
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-10-28 7 → 2026-12-02 8（+1）
+2026-10-29 8 → 2026-12-03 8（+0）
 
 
 ---

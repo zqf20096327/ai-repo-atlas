@@ -1,6 +1,6 @@
 # guithepc/resume-optimizer-star-ats
 
-⭐ 24 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/resume-optimizer-star-ats) · 个人维护
+⭐ 25 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/resume-optimizer-star-ats) · 个人维护
 
 **改写简历要点的 Claude 技能：STAR/XYZ 框架加 ATS 关键词审计**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "guithepc/resume-optimizer-star-ats 星数(近 6 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 17 --> 25
-    line [18, 19, 20, 21, 23, 24]
+    title "guithepc/resume-optimizer-star-ats 星数(近 7 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 17 --> 26
+    line [18, 19, 20, 21, 23, 24, 25]
 ```
 
-2026-11-10 18 → 2026-12-02 24（+6）
+2026-11-10 18 → 2026-12-03 25（+7）
 
 
 ---

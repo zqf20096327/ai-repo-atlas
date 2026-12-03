@@ -1,6 +1,6 @@
 # MicroZ-LLC/AllInOneIME
 
-⭐ 59 · Swift · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
+⭐ 65 · Swift · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
 
 **macOS 输入法：任意输入框内用 @ 命令调用 AI 改写/翻译/问答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MicroZ-LLC/AllInOneIME 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 7 --> 63
-    line [11, 13, 14, 15, 16, 17, 19, 20, 40, 51, 52, 59]
+    title "MicroZ-LLC/AllInOneIME 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 6 --> 70
+    line [11, 13, 14, 15, 16, 17, 19, 20, 40, 51, 52, 59, 65]
 ```
 
-2026-10-30 11 → 2026-12-02 59（+48）
+2026-10-31 11 → 2026-12-03 65（+54）
 
 
 ---

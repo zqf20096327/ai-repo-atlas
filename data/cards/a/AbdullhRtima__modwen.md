@@ -1,6 +1,6 @@
 # AbdullhRtima/modwen
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/AbdullhRtima/modwen) · [官网](https://modwen.rtima.org/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向阿拉伯语优先的本地离线会议转写笔记应用**
 
@@ -11,7 +11,7 @@ Modwen（مُدوَّن）是一款在 Mac 和 Windows 本地运行的会议笔�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

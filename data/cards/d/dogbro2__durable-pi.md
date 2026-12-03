@@ -1,6 +1,6 @@
 # dogbro2/durable-pi
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/dogbro2/durable-pi) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/dogbro2/durable-pi) · 个人维护 · 中文 README
 
 **自架多用户 AI 工作台：持久 agent + 知识库 + 可分享文件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dogbro2/durable-pi 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 12
-    line [4, 5, 7, 8, 9, 10, 11]
+    title "dogbro2/durable-pi 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-08 4 → 2026-12-02 11（+7）
+2026-11-08 4 → 2026-12-03 12（+8）
 
 
 ---

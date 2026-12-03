@@ -1,6 +1,6 @@
 # Gr122lyBr/voicetag
 
-⭐ 54 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/Gr122lyBr/voicetag) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/Gr122lyBr/voicetag) · 个人维护
 
 **给开发者的说话人分离与具名识别 Python 库**
 
@@ -46,12 +46,12 @@ Python 库，结合 pyannote.audio 做说话人分离、resemblyzer 计算语音
 ```mermaid
 xychart-beta
     title "Gr122lyBr/voicetag 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 53 --> 56
-    line [54, 55, 54, 54]
+    line [54, 55, 54, 55]
 ```
 
-2026-10-30 54 → 2026-12-02 54（+0）
+2026-10-31 54 → 2026-12-03 55（+1）
 
 
 ---

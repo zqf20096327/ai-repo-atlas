@@ -1,6 +1,6 @@
 # jolo-build/jolo
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/jolo-build/jolo) · [官网](https://jolo.build) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jolo-build/jolo) · [官网](https://jolo.build) · 组织维护
 
 **面向 AI 编程 agent 的桌面工作台与终端 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jolo-build/jolo 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-28", "2026-12-03"]
     y-axis "stars" 11 --> 19
     line [18, 13, 12, 12]
 ```
 
-2026-10-30 18 → 2026-12-02 12（-6）
+2026-10-31 18 → 2026-12-03 12（-6）
 
 
 ---

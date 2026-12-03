@@ -1,6 +1,6 @@
 # himelmallick/IntegratedLearner
 
-⭐ 34 · R · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/himelmallick/IntegratedLearner) · 个人维护
+⭐ 35 · R · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/himelmallick/IntegratedLearner) · 个人维护
 
 **多组学预测与分类的 R 机器学习集成框架**
 
@@ -46,12 +46,12 @@ Bioconductor 生态的 R 包，为多组学数据（宏基因组、代谢组等�
 ```mermaid
 xychart-beta
     title "himelmallick/IntegratedLearner 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-10-30 34 → 2026-12-02 34（+0）
+2026-10-31 34 → 2026-12-03 35（+1）
 
 
 ---

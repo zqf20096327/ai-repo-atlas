@@ -1,6 +1,6 @@
 # codeably-ai/codeably
 
-⭐ 47 · C# · MIT · 推送 2026-11-30 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://agent-smith.org) · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://agent-smith.org) · 个人维护
 
 **给开发团队的工单到 PR 自动化代理工厂，自托管运行**
 
@@ -40,6 +40,18 @@ codeably（2026 年 11 月前名 Agent Smith）是一个开源的代理式软件
 
 > L19: codeably is an open source agentic software factory, a project led by its creator, Holger Leichsenring. You drop a 
 > L59: |Azure DevOps Boards|Anthropic Claude|CLI single-binary|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codeably-ai/codeably 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-02 47 → 2026-12-03 47（+0）
 
 
 ---

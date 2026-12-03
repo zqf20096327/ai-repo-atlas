@@ -1,6 +1,6 @@
 # Tardo/OdooTerminal
 
-⭐ 155 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Tardo/OdooTerminal) · 个人维护
+⭐ 155 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Tardo/OdooTerminal) · 个人维护
 
 **Odoo 开发者浏览器终端扩展：用命令操作 Odoo json-rpc**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tardo/OdooTerminal 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
     y-axis "stars" 151 --> 156
     line [154, 152, 154, 155, 155]
 ```
 
-2026-10-30 154 → 2026-12-02 155（+1）
+2026-10-31 154 → 2026-12-03 155（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openai/circuit_sparsity
 
-⭐ 542 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/openai/circuit_sparsity) · [官网](https://openai.com/index/understanding-neural-networks-through-sparse-circuits/) · 组织维护
+⭐ 541 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/openai/circuit_sparsity) · [官网](https://openai.com/index/understanding-neural-networks-through-sparse-circuits/) · 组织维护
 
 **稀疏电路模型的可视化与推理工具：Gao et al. 2025 论文配套**
 
@@ -44,13 +44,13 @@ OpenAI 发布的 Gao et al. 2025 论文配套代码：提供轻量 GPT 实现（
 
 ```mermaid
 xychart-beta
-    title "openai/circuit_sparsity 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-02"]
+    title "openai/circuit_sparsity 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-03"]
     y-axis "stars" 538 --> 544
-    line [540, 539, 540, 539, 540, 541, 542, 543, 542, 542]
+    line [539, 540, 539, 540, 541, 542, 543, 542, 541]
 ```
 
-2026-10-30 540 → 2026-12-02 542（+2）
+2026-10-31 539 → 2026-12-03 541（+2）
 
 
 ---

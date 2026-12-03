@@ -43,13 +43,13 @@ Python 脚本，通过 Gmail API 读取未读且未被其标注过的邮件，�
 
 ```mermaid
 xychart-beta
-    title "sam1am/gmail-assist 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "sam1am/gmail-assist 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 51 --> 55
-    line [54, 52]
+    line [54, 52, 52]
 ```
 
-2026-10-30 54 → 2026-12-02 52（-2）
+2026-10-31 54 → 2026-12-03 52（-2）
 
 
 ---

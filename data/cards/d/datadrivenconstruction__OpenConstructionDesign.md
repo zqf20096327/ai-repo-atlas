@@ -1,6 +1,6 @@
 # datadrivenconstruction/OpenConstructionDesign
 
-⭐ 74 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
+⭐ 85 · Rust · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
 **开源 CAD-BIM 编辑器：AI 生成建筑模型草稿，IFC 进出，MCP 可驱动**
 
@@ -47,13 +47,13 @@ Rust 编写的开源 CAD-BIM 编辑器，自带几何内核与文件读取器。
 
 ```mermaid
 xychart-beta
-    title "datadrivenconstruction/OpenConstructionDesign 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 0 --> 80
-    line [6, 62, 70, 72, 71, 73, 74]
+    title "datadrivenconstruction/OpenConstructionDesign 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 92
+    line [6, 62, 70, 72, 71, 73, 74, 85]
 ```
 
-2026-11-25 6 → 2026-12-02 74（+68）
+2026-11-25 6 → 2026-12-03 85（+79）
 
 
 ---

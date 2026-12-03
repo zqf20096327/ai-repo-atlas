@@ -1,6 +1,6 @@
 # lhh737/KnowledgeBase-RAG-LLM-System
 
-⭐ 300 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/lhh737/KnowledgeBase-RAG-LLM-System) · 个人维护 · 中文 README
+⭐ 301 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/lhh737/KnowledgeBase-RAG-LLM-System) · 个人维护 · 中文 README
 
 **本地知识库 RAG 问答学习项目：上传 txt 后检索增强问答**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lhh737/KnowledgeBase-RAG-LLM-System 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-02"]
+    title "lhh737/KnowledgeBase-RAG-LLM-System 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-25", "2026-12-03"]
     y-axis "stars" 291 --> 303
-    line [293, 294, 292, 299, 300, 301, 302, 301, 300, 300]
+    line [294, 292, 299, 300, 301, 302, 301, 300, 301]
 ```
 
-2026-10-30 293 → 2026-12-02 300（+7）
+2026-10-31 294 → 2026-12-03 301（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # monkeyteamvip/x-virality-score
 
-⭐ 36 · HTML · MIT · 推送 2026-10-27 · [GitHub](https://github.com/monkeyteamvip/x-virality-score) · [官网](https://monkeyteamvip.github.io/kiosa-board/) · 个人维护
+⭐ 37 · HTML · MIT · 推送 2026-10-27 · [GitHub](https://github.com/monkeyteamvip/x-virality-score) · [官网](https://monkeyteamvip.github.io/kiosa-board/) · 个人维护
 
 **面向 X 创作者的每日爆款摘要与自托管仪表盘工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "monkeyteamvip/x-virality-score 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-31", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 27 --> 37
-    line [28, 29, 32, 34, 35, 36, 36]
+    title "monkeyteamvip/x-virality-score 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 28 --> 38
+    line [29, 32, 34, 35, 36, 37]
 ```
 
-2026-10-28 28 → 2026-12-02 36（+8）
+2026-10-29 29 → 2026-12-03 37（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # elisaterumi-ai/agent-skills-in-practice
 
-⭐ 133 · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/elisaterumi-ai/agent-skills-in-practice) · 个人维护
+⭐ 134 · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/elisaterumi-ai/agent-skills-in-practice) · 个人维护
 
 **AI 技能（Skills）设计与应用的实践指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elisaterumi-ai/agent-skills-in-practice 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 130 --> 134
-    line [131, 132, 133, 133]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 130 --> 135
+    line [131, 132, 133, 134]
 ```
 
-2026-10-30 131 → 2026-12-02 133（+2）
+2026-10-31 131 → 2026-12-03 134（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # AIPMAndy/goskill
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/goskill) · [官网](https://github.com/AIPMAndy/goskill) · 个人维护 · 中文 README
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/goskill) · [官网](https://github.com/AIPMAndy/goskill) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 长任务提供目标驱动逐轮验收的执行 Skill**
 
@@ -46,12 +46,12 @@ GoSkill 是一个轻量 Python 库/OpenClaw Skill，把任务从一次性调用�
 ```mermaid
 xychart-beta
     title "AIPMAndy/goskill 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-10-30 63 → 2026-12-02 63（+0）
+2026-10-31 63 → 2026-12-03 63（+0）
 
 
 ---

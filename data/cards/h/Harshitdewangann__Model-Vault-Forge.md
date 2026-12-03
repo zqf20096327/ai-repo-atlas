@@ -46,12 +46,12 @@ NeuralForge Studio 宣称为开源模型装配、调优与部署套件，功能�
 ```mermaid
 xychart-beta
     title "Harshitdewangann/Model-Vault-Forge 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-10-30 56 → 2026-12-02 56（+0）
+2026-10-31 56 → 2026-12-03 56（+0）
 
 
 ---

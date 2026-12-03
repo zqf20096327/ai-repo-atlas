@@ -1,6 +1,6 @@
 # thoufeeque22/zeroburn
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/thoufeeque22/zeroburn) · [官网](https://directly.social) · 组织维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/thoufeeque22/zeroburn) · [官网](https://directly.social) · 组织维护
 
 **降低 Claude/Gemini 编码代理 token 消耗的编排工具集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thoufeeque22/zeroburn 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 13
-    line [3, 6, 8, 9, 10, 11, 12]
+    title "thoufeeque22/zeroburn 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 14
+    line [3, 6, 8, 9, 10, 11, 12, 13]
 ```
 
-2026-11-23 3 → 2026-12-02 12（+9）
+2026-11-23 3 → 2026-12-03 13（+10）
 
 
 ---

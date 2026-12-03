@@ -1,6 +1,6 @@
 # couchbase-examples/rag-demo
 
-⭐ 26 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/couchbase-examples/rag-demo) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/couchbase-examples/rag-demo) · 组织维护
 
 **基于 Couchbase 向量检索的 PDF 对话 RAG 演示应用**
 
@@ -46,12 +46,12 @@ Streamlit 演示应用：上传 PDF 后在聊天框提问，用 Couchbase 向量
 ```mermaid
 xychart-beta
     title "couchbase-examples/rag-demo 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-28", "2026-12-03"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-10-30 25 → 2026-12-02 26（+1）
+2026-10-31 25 → 2026-12-03 26（+1）
 
 
 ---

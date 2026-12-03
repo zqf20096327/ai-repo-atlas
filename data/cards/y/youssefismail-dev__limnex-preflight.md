@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youssefismail-dev/limnex-preflight 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-02 4（+0）
+2026-11-26 4 → 2026-12-03 4（+0）
 
 
 ---

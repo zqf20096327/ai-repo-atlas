@@ -1,6 +1,6 @@
 # DweskZ/EcuDataMCP
 
-⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DweskZ/EcuDataMCP) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/DweskZ/EcuDataMCP) · 个人维护
 
 **让 AI 助手检索分析厄瓜多尔政府开放数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DweskZ/EcuDataMCP 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

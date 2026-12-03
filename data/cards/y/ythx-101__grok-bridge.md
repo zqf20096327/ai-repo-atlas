@@ -1,6 +1,6 @@
 # ythx-101/grok-bridge
 
-⭐ 162 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/grok-bridge) · 个人维护 · 中文 README
+⭐ 163 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/grok-bridge) · 个人维护 · 中文 README
 
 **把已登录 Safari 的 Grok 网页变成本地 REST API/CLI**
 
@@ -46,12 +46,12 @@ macOS 上的本地桥接服务：通过 AppleScript 向已登录 grok.com 的 Sa
 ```mermaid
 xychart-beta
     title "ythx-101/grok-bridge 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-11-12", "2026-11-25", "2026-12-03"]
     y-axis "stars" 161 --> 164
-    line [163, 162, 162]
+    line [163, 162, 163]
 ```
 
-2026-11-12 163 → 2026-12-02 162（-1）
+2026-11-12 163 → 2026-12-03 163（+0）
 
 
 ---

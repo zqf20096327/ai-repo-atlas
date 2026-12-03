@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "ConrayGambit/Strategy-Consultant-5-Consulting-Frameworks 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 28 --> 34
-    line [31, 32, 29, 33, 33]
+    line [32, 29, 33, 33]
 ```
 
-2026-10-30 31 → 2026-12-02 33（+2）
+2026-10-31 32 → 2026-12-03 33（+1）
 
 
 ---

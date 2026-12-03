@@ -1,6 +1,6 @@
 # Dicklesworthstone/bio_inspired_nanochat
 
-⭐ 63 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Dicklesworthstone/bio_inspired_nanochat) · 个人维护
+⭐ 62 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Dicklesworthstone/bio_inspired_nanochat) · 个人维护
 
 **面向研究者的仿生结构改造版 Nanochat 训练/生成项目**
 
@@ -45,12 +45,12 @@ Nanochat 的研究分支，在 Transformer 注意力中引入仿生状态机制�
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/bio_inspired_nanochat 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
     y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    line [62, 63, 62]
 ```
 
-2026-10-30 62 → 2026-12-02 63（+1）
+2026-10-31 62 → 2026-12-03 62（+0）
 
 
 ---

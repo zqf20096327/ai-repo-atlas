@@ -1,6 +1,6 @@
 # aikostevens/f5-tts-kokoro-local-voice-cloning-fp8
 
-⭐ 168 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/aikostevens/f5-tts-kokoro-local-voice-cloning-fp8) · 个人维护
+⭐ 164 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aikostevens/f5-tts-kokoro-local-voice-cloning-fp8) · 个人维护
 
 **Windows 本地语音克隆整合包：F5-TTS 与 Kokoro 的便携 GUI**
 
@@ -40,6 +40,18 @@
 > L13: **F5-TTS & Kokoro Local Voice Cloning GUI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distributi
 > L17: - **Pre-Bundled CUDA 12.8 & Triton**: Ready-to-run Windows x64 environment for **F5-TTS & Kokoro Local Voice Clonin
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aikostevens/f5-tts-kokoro-local-voice-cloning-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 163 --> 169
+    line [168, 164]
+```
+
+2026-12-02 168 → 2026-12-03 164（-4）
 
 
 ---

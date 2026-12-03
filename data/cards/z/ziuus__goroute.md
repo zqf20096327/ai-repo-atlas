@@ -1,6 +1,6 @@
 # ziuus/goroute
 
-⭐ 9 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ziuus/goroute) · [官网](https://goroute-website.vercel.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向编码代理的单二进制 LLM 网关与多账户路由器**
 
@@ -11,7 +11,7 @@ Go 编写的单二进制 LLM 网关，部署在开发工具/编码代理与上�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

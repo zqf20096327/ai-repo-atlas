@@ -1,6 +1,6 @@
 # lighthousesienna/unsloth-windows-local-ai-x64
 
-⭐ 173 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lighthousesienna/unsloth-windows-local-ai-x64) · 个人维护
+⭐ 169 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lighthousesienna/unsloth-windows-local-ai-x64) · 个人维护
 
 **Windows x64 免安装版本地 AI 运行环境（CUDA/FP8/GGUF 打包）**
 
@@ -39,6 +39,18 @@
 
 > L13: **Unsloth Windows** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lighthousesienna/unsloth-windows-local-ai-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 168 --> 174
+    line [173, 169]
+```
+
+2026-12-02 173 → 2026-12-03 169（-4）
 
 
 ---

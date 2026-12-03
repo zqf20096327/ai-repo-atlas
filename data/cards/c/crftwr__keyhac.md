@@ -1,6 +1,6 @@
 # crftwr/keyhac
 
-⭐ 17 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/crftwr/keyhac) · [官网](https://crftwr.github.io/keyhac/) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/crftwr/keyhac) · [官网](https://crftwr.github.io/keyhac/) · 组织维护
 
 **Python 脚本化键盘自定义工具：改键并可由 AI 代写自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crftwr/keyhac 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-30", "2026-12-03"]
     y-axis "stars" 10 --> 18
     line [12, 11, 14, 15, 16, 17, 17]
 ```
 
-2026-10-30 12 → 2026-12-02 17（+5）
+2026-10-31 12 → 2026-12-03 17（+5）
 
 
 ---

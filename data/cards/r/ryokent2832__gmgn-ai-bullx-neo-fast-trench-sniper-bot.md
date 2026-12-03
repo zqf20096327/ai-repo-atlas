@@ -1,6 +1,6 @@
 # ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot
 
-⭐ 170 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot) · 个人维护
+⭐ 164 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot) · 个人维护
 
 **Windows 加密货币交易狙击 CLI，对接 GMGN.ai 与 BullX Neo**
 
@@ -39,6 +39,18 @@
 
 > L13: **GMGN.ai & BullX Neo Fast Trench Sniper CLI** is a high-frequency execution terminal and strategy automation suite
 > L17: - **Low-Latency WebSocket Stream**: Real-time pool and orderbook tracking for **GMGN.ai & BullX Neo Fast Trench Sni
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 163 --> 171
+    line [170, 164]
+```
+
+2026-12-02 170 → 2026-12-03 164（-6）
 
 
 ---

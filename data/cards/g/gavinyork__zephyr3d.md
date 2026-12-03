@@ -1,6 +1,6 @@
 # gavinyork/zephyr3d
 
-⭐ 144 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gavinyork/zephyr3d) · [官网](https://zephyr3d.org) · 个人维护 · 中文 README
+⭐ 144 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/gavinyork/zephyr3d) · [官网](https://zephyr3d.org) · 个人维护 · 中文 README
 
 **面向浏览器开发者的 TypeScript 3D 渲染引擎，含可视化编辑器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gavinyork/zephyr3d 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-03"]
     y-axis "stars" 138 --> 145
     line [140, 141, 139, 143, 144, 144]
 ```
 
-2026-10-30 140 → 2026-12-02 144（+4）
+2026-10-31 140 → 2026-12-03 144（+4）
 
 
 ---

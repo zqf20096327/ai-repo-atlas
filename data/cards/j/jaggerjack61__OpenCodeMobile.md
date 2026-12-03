@@ -1,6 +1,6 @@
 # jaggerjack61/OpenCodeMobile
 
-⭐ 17 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
+⭐ 18 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
 
 **OpenCode Go 的原生 Android 聊天客户端**
 
@@ -46,12 +46,12 @@ Kotlin + Jetpack Compose 编写的 Android 应用，接入 OpenCode Go 的 OpenA
 ```mermaid
 xychart-beta
     title "jaggerjack61/OpenCodeMobile 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 18（+2）
 
 
 ---

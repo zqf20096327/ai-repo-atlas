@@ -1,6 +1,6 @@
 # one-ie/one
 
-⭐ 135 · Astro · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/one-ie/one) · [官网](https://template.one.ie) · 组织维护
+⭐ 135 · Astro · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/one-ie/one) · [官网](https://template.one.ie) · 组织维护
 
 **开发者用 Markdown 定义 agents/skills/workflows 并随 Astro 站点一起构建部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "one-ie/one 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-21", "2026-12-03"]
     y-axis "stars" 131 --> 136
     line [132, 133, 134, 135, 135]
 ```
 
-2026-10-30 132 → 2026-12-02 135（+3）
+2026-10-31 132 → 2026-12-03 135（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mistval/yozakura
 
-⭐ 44 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/mistval/yozakura) · [官网](https://mistval.github.io/yozakura/) · 个人维护
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/mistval/yozakura) · [官网](https://mistval.github.io/yozakura/) · 个人维护
 
 **LLM 驱动的社会模拟与角色扮演引擎：NPC 自主生活**
 
@@ -44,13 +44,13 @@ Yozakura 是一个 AI 驱动的社会模拟应用：角色（含用户）在地�
 
 ```mermaid
 xychart-beta
-    title "mistval/yozakura 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 38 --> 45
-    line [39, 40, 39, 40, 41, 42, 43, 44, 44]
+    title "mistval/yozakura 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-22", "2026-11-25", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 38 --> 46
+    line [40, 39, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-10-30 39 → 2026-12-02 44（+5）
+2026-10-31 40 → 2026-12-03 45（+5）
 
 
 ---

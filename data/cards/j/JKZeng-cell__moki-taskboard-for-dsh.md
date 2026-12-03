@@ -1,6 +1,6 @@
 # JKZeng-cell/moki-taskboard-for-dsh
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/JKZeng-cell/moki-taskboard-for-dsh) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/JKZeng-cell/moki-taskboard-for-dsh) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness Desktop 提供项目看板与 agent 任务调度插件**
 
@@ -46,12 +46,12 @@ MOKI 是 DeepSeek Harness Desktop 的插件，在桌面端添加项目任务台�
 ```mermaid
 xychart-beta
     title "JKZeng-cell/moki-taskboard-for-dsh 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-02 3（+0）
+2026-11-22 3 → 2026-12-03 4（+1）
 
 
 ---

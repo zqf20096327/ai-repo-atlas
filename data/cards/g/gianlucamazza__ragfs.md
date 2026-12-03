@@ -1,6 +1,6 @@
 # gianlucamazza/ragfs
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/gianlucamazza/ragfs) · [官网](https://gianlucamazza.github.io/ragfs/) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/gianlucamazza/ragfs) · [官网](https://gianlucamazza.github.io/ragfs/) · 个人维护
 
 **面向 LLM agent 的 FUSE 文件系统：结构化文件操作与本地语义搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gianlucamazza/ragfs 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-26", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-26", "2026-11-30", "2026-12-03"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-10-30 14 → 2026-12-02 17（+3）
+2026-10-31 14 → 2026-12-03 17（+3）
 
 
 ---

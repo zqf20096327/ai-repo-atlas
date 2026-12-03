@@ -1,6 +1,6 @@
 # AnXMuy/AgenticASR
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/AnXMuy/AgenticASR) · [官网](https://anxmuy.github.io/blog/agenticasr/) · 组织维护 · 中文 README
+⭐ 64 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/AnXMuy/AgenticASR) · [官网](https://anxmuy.github.io/blog/agenticasr/) · 组织维护 · 中文 README
 
 **把 ASR 转写精修为干净书面文本的语音识别研究框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnXMuy/AgenticASR 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-10-31", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-10-30 62 → 2026-12-02 63（+1）
+2026-10-31 62 → 2026-12-03 64（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # spectral-mcp/spectral
 
-⭐ 125 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/spectral-mcp/spectral) · [官网](https://www.getspectral.sh/) · 组织维护
+⭐ 126 · Python · MIT · 推送 2026-03-31 · [GitHub](https://github.com/spectral-mcp/spectral) · [官网](https://www.getspectral.sh/) · 组织维护
 
 **捕获应用流量并生成 MCP 工具，让 AI agent 直接调用私有 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "spectral-mcp/spectral 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 120 --> 126
-    line [121, 124, 125, 125]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 120 --> 127
+    line [121, 124, 125, 126]
 ```
 
-2026-10-30 121 → 2026-12-02 125（+4）
+2026-10-31 121 → 2026-12-03 126（+5）
 
 
 ---

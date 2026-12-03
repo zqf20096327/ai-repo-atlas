@@ -1,6 +1,6 @@
 # firslov/asHub
 
-⭐ 139 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/firslov/asHub) · 个人维护 · 中文 README
+⭐ 139 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/firslov/asHub) · 个人维护 · 中文 README
 
 **开源桌面 Agent 工作区：聚合会话、模型、子代理与终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "firslov/asHub 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-10-30 139 → 2026-12-02 139（+0）
+2026-10-31 139 → 2026-12-03 139（+0）
 
 
 ---

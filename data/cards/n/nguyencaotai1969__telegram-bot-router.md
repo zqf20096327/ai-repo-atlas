@@ -1,6 +1,6 @@
 # nguyencaotai1969/telegram-bot-router
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/nguyencaotai1969/telegram-bot-router) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nguyencaotai1969/telegram-bot-router) · 个人维护
 
 **让开发者通过 Telegram 群话题远程操控本机 Claude Code**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nguyencaotai1969/telegram-bot-router 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-02"]
+    title "nguyencaotai1969/telegram-bot-router 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-15", "2026-12-02", "2026-12-03"]
     y-axis "stars" 3 --> 9
-    line [4, 5, 7, 8]
+    line [4, 5, 7, 8, 8]
 ```
 
-2026-11-10 4 → 2026-12-02 8（+4）
+2026-11-10 4 → 2026-12-03 8（+4）
 
 
 ---

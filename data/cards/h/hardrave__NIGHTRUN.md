@@ -1,6 +1,6 @@
 # hardrave/NIGHTRUN
 
-⭐ 312 · Rust · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/hardrave/NIGHTRUN) · [官网](https://nightrun.io) · 个人维护
+⭐ 313 · Rust · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/hardrave/NIGHTRUN) · [官网](https://nightrun.io) · 个人维护
 
 **无操作系统、直接从 UEFI 启动的本地 LLM 对话运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hardrave/NIGHTRUN 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 301 --> 313
-    line [303, 302, 304, 305, 307, 308, 310, 312]
+    title "hardrave/NIGHTRUN 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 301 --> 314
+    line [303, 302, 304, 305, 307, 308, 310, 312, 313]
 ```
 
-2026-10-30 303 → 2026-12-02 312（+9）
+2026-10-31 303 → 2026-12-03 313（+10）
 
 
 ---

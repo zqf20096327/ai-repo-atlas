@@ -1,6 +1,6 @@
 # nishantnnb/spectrolipi
 
-⭐ 13 · JavaScript · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/nishantnnb/spectrolipi) · [官网](https://spectrolipi.com) · 个人维护
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/nishantnnb/spectrolipi) · [官网](https://spectrolipi.com) · 个人维护
 
 **浏览器内生物声学频谱图标注与 BirdNET 辅助分析工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nishantnnb/spectrolipi 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-31", "2026-11-20", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-30 11 → 2026-12-02 13（+2）
+2026-10-31 11 → 2026-12-03 14（+3）
 
 
 ---

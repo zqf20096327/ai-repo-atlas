@@ -1,6 +1,6 @@
 # ARM-software/armnn
 
-⭐ 1,318 · C++ · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ARM-software/armnn) · [官网](https://developer.arm.com/products/processors/machine-learning/arm-nn) · 组织维护
+⭐ 1,319 · C++ · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ARM-software/armnn) · [官网](https://developer.arm.com/products/processors/machine-learning/arm-nn) · 组织维护
 
 **面向 Arm CPU/GPU/NPU 的开源 ML 推理引擎 SDK（已停止维护）**
 
@@ -46,12 +46,12 @@ Arm 官方开源的 C++ 机器学习推理引擎 SDK，用于在 Arm Cortex-A CP
 ```mermaid
 xychart-beta
     title "ARM-software/armnn 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-20", "2026-12-03"]
     y-axis "stars" 1317 --> 1321
-    line [1320, 1319, 1318, 1318]
+    line [1320, 1319, 1318, 1319]
 ```
 
-2026-10-30 1,320 → 2026-12-02 1,318（-2）
+2026-10-31 1,320 → 2026-12-03 1,319（-1）
 
 
 ---

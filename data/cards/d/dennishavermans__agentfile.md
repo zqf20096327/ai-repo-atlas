@@ -1,6 +1,6 @@
 # dennishavermans/agentfile
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dennishavermans/agentfile) · [官网](https://www.npmjs.com/package/@agentfile/cli) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/dennishavermans/agentfile) · [官网](https://www.npmjs.com/package/@agentfile/cli) · 个人维护
 
 **CLI 工具：检测仓库中 AI agent 配置的漂移与风险**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dennishavermans/agentfile 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
+    title "dennishavermans/agentfile 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-20", "2026-12-02", "2026-12-03"]
     y-axis "stars" 10 --> 14
-    line [11, 13, 12]
+    line [11, 13, 12, 13]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 11 → 2026-12-03 13（+2）
 
 
 ---

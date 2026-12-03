@@ -1,6 +1,6 @@
 # rockbenben/ai-job-search-cn
 
-⭐ 53 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/rockbenben/ai-job-search-cn) · [官网](https://github.com/rockbenben/ai-job-search-cn/blob/main/SETUP.md) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rockbenben/ai-job-search-cn) · [官网](https://github.com/rockbenben/ai-job-search-cn/blob/main/SETUP.md) · 个人维护 · 中文 README
 
 **让 AI 编码工具搜国内招聘站、筛岗并备好投递材料的技能集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rockbenben/ai-job-search-cn 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 37 --> 54
-    line [40, 41, 42, 38, 44, 45, 47, 48, 49, 50, 51, 52, 53]
+    title "rockbenben/ai-job-search-cn 星数(近 14 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 37 --> 55
+    line [40, 41, 42, 38, 44, 45, 47, 48, 49, 50, 51, 52, 53, 54]
 ```
 
-2026-10-30 40 → 2026-12-02 53（+13）
+2026-10-31 40 → 2026-12-03 54（+14）
 
 
 ---

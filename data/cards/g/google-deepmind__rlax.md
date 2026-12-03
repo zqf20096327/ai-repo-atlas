@@ -1,6 +1,6 @@
 # google-deepmind/rlax
 
-⭐ 1,452 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google-deepmind/rlax) · [官网](https://rlax.readthedocs.io) · 组织维护
+⭐ 1,453 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google-deepmind/rlax) · [官网](https://rlax.readthedocs.io) · 组织维护
 
 **给研究者的 JAX 强化学习算子库，供构建学习型 agent**
 
@@ -45,13 +45,13 @@ DeepMind 维护的基于 JAX 的库，提供实现强化学习智能体所需的
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/rlax 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 1447 --> 1453
-    line [1450, 1451, 1448, 1452, 1452]
+    title "google-deepmind/rlax 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 1447 --> 1454
+    line [1451, 1448, 1452, 1453]
 ```
 
-2026-10-30 1,450 → 2026-12-02 1,452（+2）
+2026-10-31 1,451 → 2026-12-03 1,453（+2）
 
 
 ---

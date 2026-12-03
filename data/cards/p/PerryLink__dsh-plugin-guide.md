@@ -1,6 +1,6 @@
 # PerryLink/dsh-plugin-guide
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
 
 **DSH 插件质量三层指南：解释检查什么并路由判定**
 
@@ -45,13 +45,13 @@ DSH 插件生态的指南层包：以 ENTRY/FLOW/BOOST 三层问题清单解释�
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-plugin-guide 星数(近 14 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02"]
+    title "PerryLink/dsh-plugin-guide 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-03"]
     y-axis "stars" 58 --> 75
-    line [62, 64, 65, 59, 65, 66, 67, 69, 70, 71, 72, 73, 74, 74]
+    line [64, 65, 59, 65, 66, 67, 69, 70, 71, 72, 73, 74, 74]
 ```
 
-2026-10-30 62 → 2026-12-02 74（+12）
+2026-10-31 64 → 2026-12-03 74（+10）
 
 
 ---

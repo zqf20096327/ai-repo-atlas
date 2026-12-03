@@ -1,6 +1,6 @@
 # darshanbajgain/keepcontext
 
-⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/darshanbajgain/keepcontext) · 个人维护
+⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/darshanbajgain/keepcontext) · 个人维护
 
 **自托管跨 AI 应用的共享记忆与任务接续 MCP 服务器**
 
@@ -46,12 +46,12 @@ KeepContext 是一个带 Web 仪表盘和单一 MCP 端点的自托管服务器�
 ```mermaid
 xychart-beta
     title "darshanbajgain/keepcontext 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-12-03"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-08 5 → 2026-12-02 5（+0）
+2026-11-08 5 → 2026-12-03 5（+0）
 
 
 ---

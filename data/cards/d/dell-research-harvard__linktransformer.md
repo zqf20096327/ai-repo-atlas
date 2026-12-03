@@ -1,6 +1,6 @@
 # dell-research-harvard/linktransformer
 
-⭐ 149 · Python · GPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/dell-research-harvard/linktransformer) · [官网](https://linktransformer.github.io/) · 组织维护
+⭐ 150 · Python · GPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/dell-research-harvard/linktransformer) · [官网](https://linktransformer.github.io/) · 组织维护
 
 **面向表格数据的语义记录链接与去重 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dell-research-harvard/linktransformer 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 145 --> 150
-    line [148, 146, 148, 149, 149]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 145 --> 151
+    line [148, 146, 148, 149, 150]
 ```
 
-2026-10-30 148 → 2026-12-02 149（+1）
+2026-10-31 148 → 2026-12-03 150（+2）
 
 
 ---

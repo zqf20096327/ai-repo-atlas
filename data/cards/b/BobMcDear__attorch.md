@@ -1,6 +1,6 @@
 # BobMcDear/attorch
 
-⭐ 607 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/BobMcDear/attorch) · 个人维护
+⭐ 608 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/BobMcDear/attorch) · 个人维护
 
 **用 Triton 实现的 PyTorch 神经网络层子集库，供开发者改写**
 
@@ -45,12 +45,12 @@ attorch 是用纯 Python 与 OpenAI Triton 编写的 PyTorch nn 模块子集，�
 ```mermaid
 xychart-beta
     title "BobMcDear/attorch 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-12-03"]
     y-axis "stars" 604 --> 609
-    line [605, 606, 607, 608, 607, 607]
+    line [605, 606, 607, 608, 607, 608]
 ```
 
-2026-10-30 605 → 2026-12-02 607（+2）
+2026-10-31 605 → 2026-12-03 608（+3）
 
 
 ---

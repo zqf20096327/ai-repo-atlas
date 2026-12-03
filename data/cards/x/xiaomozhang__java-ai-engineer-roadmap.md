@@ -1,6 +1,6 @@
 # xiaomozhang/java-ai-engineer-roadmap
 
-⭐ 68 · Java · 推送 2026-04-30 · [GitHub](https://github.com/xiaomozhang/java-ai-engineer-roadmap) · [官网](https://xdfeastbuys.top/) · 个人维护 · 中文 README
+⭐ 70 · Java · 推送 2026-04-30 · [GitHub](https://github.com/xiaomozhang/java-ai-engineer-roadmap) · [官网](https://xdfeastbuys.top/) · 个人维护 · 中文 README
 
 **Java 工程师转型 AI 工程师的学习路线图与文档仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaomozhang/java-ai-engineer-roadmap 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 62 --> 69
-    line [66, 63, 66, 67, 68, 68]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 62 --> 71
+    line [66, 63, 66, 67, 68, 70]
 ```
 
-2026-10-30 66 → 2026-12-02 68（+2）
+2026-10-31 66 → 2026-12-03 70（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # geml-spec/geml
 
-⭐ 31 · JavaScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 组织维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 组织维护 · 中文 README
 
 **面向人机共写的结构化纯文本标记语言与 CLI 工具**
 
@@ -46,12 +46,12 @@ GEML 是一种轻量级标记语言，用统一的类型化块（typed block）�
 ```mermaid
 xychart-beta
     title "geml-spec/geml 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-10-30 29 → 2026-12-02 31（+2）
+2026-10-31 29 → 2026-12-03 31（+2）
 
 
 ---

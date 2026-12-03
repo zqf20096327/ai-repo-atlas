@@ -1,6 +1,6 @@
 # thechandanbhagat/cv-forge
 
-⭐ 30 · TypeScript · MIT · 推送 2025-12-19 · [GitHub](https://github.com/thechandanbhagat/cv-forge) · [官网](https://www.npmjs.com/package/cv-forge) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/thechandanbhagat/cv-forge) · [官网](https://www.npmjs.com/package/cv-forge) · 个人维护
 
 **生成 ATS 友好求职简历/求职信/邮件模板的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thechandanbhagat/cv-forge 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-30 30 → 2026-12-02 30（+0）
+2026-10-31 30 → 2026-12-03 30（+0）
 
 
 ---

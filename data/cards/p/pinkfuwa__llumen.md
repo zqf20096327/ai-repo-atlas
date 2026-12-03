@@ -1,6 +1,6 @@
 # pinkfuwa/llumen
 
-⭐ 103 · Rust · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/pinkfuwa/llumen) · [官网](https://pinkfuwa.github.io/llumen/) · 个人维护 · 中文 README
+⭐ 103 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/pinkfuwa/llumen) · [官网](https://pinkfuwa.github.io/llumen/) · 个人维护 · 中文 README
 
 **面向低配设备的自托管 LLM 聊天界面，零配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pinkfuwa/llumen 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-19", "2026-12-03"]
     y-axis "stars" 99 --> 104
     line [101, 100, 101, 102, 103, 103]
 ```
 
-2026-10-30 101 → 2026-12-02 103（+2）
+2026-10-31 101 → 2026-12-03 103（+2）
 
 
 ---

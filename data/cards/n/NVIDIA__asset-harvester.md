@@ -1,6 +1,6 @@
 # NVIDIA/asset-harvester
 
-⭐ 279 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/asset-harvester) · 组织维护
+⭐ 281 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/NVIDIA/asset-harvester) · 组织维护
 
 **从驾驶日志提取仿真用 3D 高斯资产生成模型（NVIDIA）**
 
@@ -44,13 +44,13 @@ NVIDIA 发布的生成式 AI 模型与端到端流水线：将真实驾驶日志
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/asset-harvester 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 271 --> 280
-    line [274, 272, 275, 276, 277, 278, 279]
+    title "NVIDIA/asset-harvester 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 271 --> 282
+    line [274, 272, 275, 276, 277, 278, 279, 281]
 ```
 
-2026-10-29 274 → 2026-12-02 279（+5）
+2026-10-30 274 → 2026-12-03 281（+7）
 
 
 ---

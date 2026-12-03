@@ -1,6 +1,6 @@
 # Dongdarealest/SkillClinic
 
-⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Dongdarealest/SkillClinic) · [官网](https://dongdarealest.github.io/SkillClinic/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Dongdarealest/SkillClinic) · [官网](https://dongdarealest.github.io/SkillClinic/) · 个人维护
 
 **审计本机 AI skill 文件的零依赖安全检查 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dongdarealest/SkillClinic 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-03"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-02 4（+1）
+2026-11-26 3 → 2026-12-03 4（+1）
 
 
 ---

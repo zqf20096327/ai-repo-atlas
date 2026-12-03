@@ -1,6 +1,6 @@
 # claroshq/claros
 
-⭐ 49 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/claroshq/claros) · [官网](https://claros.org) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/claroshq/claros) · [官网](https://claros.org) · 组织维护
 
 **开源自托管生命周期邮件引擎，AI 起草人工审批**
 
@@ -41,6 +41,18 @@
 > L5: An AI-native alternative to Customer.io, Loops, and Mautic. Flows are written in plain language, compiled once by an
 > L30: **Your stack, your keys.** Emails go through your Resend or SMTP account, or Cloudflare Email Service for transacti
 > L53: |`git clone https://github.com/claroshq/claros.git && cd claros` `docker compose run --rm install` `docker compose 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "claroshq/claros 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
+```
+
+2026-12-02 49 → 2026-12-03 50（+1）
 
 
 ---

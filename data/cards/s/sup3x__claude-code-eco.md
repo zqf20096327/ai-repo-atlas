@@ -1,6 +1,6 @@
 # sup3x/claude-code-eco
 
-⭐ 44 · JavaScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/sup3x/claude-code-eco) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-08-16 · [GitHub](https://github.com/sup3x/claude-code-eco) · 个人维护
 
 **Claude Code 省 token 插件：减少冗余输出与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sup3x/claude-code-eco 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 39 --> 45
-    line [41, 40, 42, 43, 44, 44]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 39 --> 46
+    line [41, 40, 42, 43, 44, 45]
 ```
 
-2026-10-30 41 → 2026-12-02 44（+3）
+2026-10-31 41 → 2026-12-03 45（+4）
 
 
 ---

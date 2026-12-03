@@ -1,6 +1,6 @@
 # dngames/wirebuddy
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/dngames/wirebuddy) · [官网](https://www.npmjs.com/package/wirebuddy) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/dngames/wirebuddy) · [官网](https://www.npmjs.com/package/wirebuddy) · 个人维护
 
 **供人与 AI agent 共用的浏览器端 Wireshark 风格包分析器**
 
@@ -47,12 +47,12 @@ WireBuddy 在浏览器中提供 Wireshark 风格的包查看界面，通过 MCP 
 ```mermaid
 xychart-beta
     title "dngames/wirebuddy 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-10", "2026-12-03"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-10-30 3 → 2026-12-02 5（+2）
+2026-10-30 3 → 2026-12-03 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AutoVerse-ai/Verse-library
 
-⭐ 39 · Jupyter Notebook · NCSA · 推送 2026-10-11 · [GitHub](https://github.com/AutoVerse-ai/Verse-library) · [官网](https://autoverse-ai.github.io/Verse-library/) · 组织维护
+⭐ 40 · Jupyter Notebook · NCSA · 推送 2026-10-11 · [GitHub](https://github.com/AutoVerse-ai/Verse-library) · [官网](https://autoverse-ai.github.io/Verse-library/) · 组织维护
 
 **多智能体混合系统场景的建模、仿真与形式化验证库**
 
@@ -45,12 +45,12 @@ UIUC Reliable Autonomy 研究组维护的 Python 库，用于创建、仿真并�
 ```mermaid
 xychart-beta
     title "AutoVerse-ai/Verse-library 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-10-30 39 → 2026-12-02 39（+0）
+2026-10-31 39 → 2026-12-03 40（+1）
 
 
 ---

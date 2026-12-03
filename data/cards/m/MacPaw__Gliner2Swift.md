@@ -1,6 +1,6 @@
 # MacPaw/Gliner2Swift
 
-⭐ 43 · Swift · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/MacPaw/Gliner2Swift) · 组织维护
+⭐ 43 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MacPaw/Gliner2Swift) · 组织维护
 
 **GLiNER2 的 Swift/MLX 移植：Apple 设备上信息抽取**
 
@@ -45,12 +45,12 @@ MacPaw 出品的 GLiNER2 统一模式信息抽取框架的 Swift/MLX 实现，�
 ```mermaid
 xychart-beta
     title "MacPaw/Gliner2Swift 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-30 43 → 2026-12-02 43（+0）
+2026-10-31 43 → 2026-12-03 43（+0）
 
 
 ---

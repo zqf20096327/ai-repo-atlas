@@ -1,6 +1,6 @@
 # mlcommons/croissant
 
-⭐ 923 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/mlcommons/croissant) · [官网](https://mlcommons.org/croissant) · 组织维护
+⭐ 925 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/mlcommons/croissant) · [官网](https://mlcommons.org/croissant) · 组织维护
 
 **ML 数据集元数据标准格式及读取库 mlcroissant**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlcommons/croissant 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 915 --> 924
-    line [916, 919, 921, 922, 923, 923]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 915 --> 926
+    line [916, 919, 921, 922, 923, 925]
 ```
 
-2026-10-30 916 → 2026-12-02 923（+7）
+2026-10-31 916 → 2026-12-03 925（+9）
 
 
 ---

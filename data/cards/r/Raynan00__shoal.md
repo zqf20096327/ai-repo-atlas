@@ -1,6 +1,6 @@
 # Raynan00/shoal
 
-⭐ 15 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Raynan00/shoal) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/Raynan00/shoal) · 个人维护
 
 **用 AI 用户群体在真实浏览器中测试网站、生成摩擦地图的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Raynan00/shoal 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-15", "2026-12-02"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-10-31", "2026-11-15", "2026-12-03"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-10-30 14 → 2026-12-02 15（+1）
+2026-10-31 14 → 2026-12-03 16（+2）
 
 
 ---

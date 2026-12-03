@@ -1,6 +1,6 @@
 # scottydlamini88/hunyuan-allinone-local-ai
 
-⭐ 190 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/scottydlamini88/hunyuan-allinone-local-ai) · 个人维护
+⭐ 183 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/scottydlamini88/hunyuan-allinone-local-ai) · 个人维护
 
 **Windows 便携一体化本地 AI 运行环境，免配置直接启动**
 
@@ -39,6 +39,18 @@
 
 > L13: **Hunyuan AllInOne** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scottydlamini88/hunyuan-allinone-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 182 --> 191
+    line [190, 183]
+```
+
+2026-12-02 190 → 2026-12-03 183（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # erikbhat76/qwen-fp8
 
-⭐ 188 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/erikbhat76/qwen-fp8) · 个人维护 · 中文 README
+⭐ 181 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/erikbhat76/qwen-fp8) · 个人维护 · 中文 README
 
 **Windows 便携版 Qwen 本地运行整合包（CUDA/FP8）**
 
@@ -40,6 +40,18 @@
 > L13: **Qwen** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton, 
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L18: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erikbhat76/qwen-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 180 --> 189
+    line [188, 181]
+```
+
+2026-12-02 188 → 2026-12-03 181（-7）
 
 
 ---

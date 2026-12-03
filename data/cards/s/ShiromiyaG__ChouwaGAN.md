@@ -1,6 +1,6 @@
 # ShiromiyaG/ChouwaGAN
 
-⭐ 3 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/ShiromiyaG/ChouwaGAN) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/ShiromiyaG/ChouwaGAN) · 个人维护
 
 **歌声合成的 mel 声码器：仅预测源增益的 ConvNeXt 网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShiromiyaG/ChouwaGAN 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-28 3 → 2026-12-02 3（+0）
+2026-10-29 3 → 2026-12-03 4（+1）
 
 
 ---

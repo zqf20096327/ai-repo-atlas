@@ -1,6 +1,6 @@
 # agenttrailhq/guard
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agenttrailhq/guard) · [官网](https://www.agenttrail.sh) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agenttrailhq/guard) · [官网](https://www.agenttrail.sh) · 组织维护
 
 **给 AI 编码 agent 加护栏的本地 CLI：工具调用执行前拦截检查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agenttrailhq/guard 星数(近 8 点)"
-    x-axis ["2026-10-21", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 5 --> 16
-    line [6, 10, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-10-22", "2026-11-10", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 5 --> 19
+    line [6, 10, 11, 12, 13, 14, 15, 18]
 ```
 
-2026-10-21 6 → 2026-12-02 15（+9）
+2026-10-22 6 → 2026-12-03 18（+12）
 
 
 ---

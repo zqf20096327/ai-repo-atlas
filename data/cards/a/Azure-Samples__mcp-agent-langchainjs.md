@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/mcp-agent-langchainjs 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    title "Azure-Samples/mcp-agent-langchainjs 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 203 --> 208
-    line [204, 205, 207]
+    line [204, 205, 207, 207]
 ```
 
-2026-10-30 204 → 2026-12-02 207（+3）
+2026-10-31 204 → 2026-12-03 207（+3）
 
 
 ---

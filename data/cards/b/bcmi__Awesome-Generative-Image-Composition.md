@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bcmi/Awesome-Generative-Image-Composition 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-10-30 154 → 2026-12-02 154（+0）
+2026-10-31 154 → 2026-12-03 154（+0）
 
 
 ---

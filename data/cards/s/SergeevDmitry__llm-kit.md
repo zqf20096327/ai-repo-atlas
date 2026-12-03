@@ -1,6 +1,6 @@
 # SergeevDmitry/llm-kit
 
-⭐ 44 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/SergeevDmitry/llm-kit) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/SergeevDmitry/llm-kit) · 个人维护
 
 **面向 LLM 工程杂务的小型 TypeScript 包集合（分块/重试/计费等）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SergeevDmitry/llm-kit 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 43 --> 55
-    line [51, 54, 51, 49, 48, 45, 44, 44]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 42 --> 55
+    line [51, 54, 51, 49, 48, 45, 44, 43]
 ```
 
-2026-10-30 51 → 2026-12-02 44（-7）
+2026-10-31 51 → 2026-12-03 43（-8）
 
 
 ---

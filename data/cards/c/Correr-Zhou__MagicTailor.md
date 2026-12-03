@@ -1,6 +1,6 @@
 # Correr-Zhou/MagicTailor
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/Correr-Zhou/MagicTailor) · [官网](https://correr-zhou.github.io/MagicTailor/) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/Correr-Zhou/MagicTailor) · [官网](https://correr-zhou.github.io/MagicTailor/) · 组织维护
 
 **文生图扩散模型组件级个性化训练框架（IJCAI 2025 论文官方实现）**
 
@@ -44,12 +44,12 @@ MagicTailor 是 IJCAI 2025 (Oral) 论文的官方实现，针对文生图扩散�
 ```mermaid
 xychart-beta
     title "Correr-Zhou/MagicTailor 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 98 --> 102
-    line [99, 101, 101]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 98 --> 103
+    line [99, 101, 102]
 ```
 
-2026-10-30 99 → 2026-12-02 101（+2）
+2026-10-31 99 → 2026-12-03 102（+3）
 
 
 ---

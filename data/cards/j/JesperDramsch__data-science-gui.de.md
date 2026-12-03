@@ -45,12 +45,12 @@ Skillshare 平台《Data Science and Business Analytics with Python》课程的�
 ```mermaid
 xychart-beta
     title "JesperDramsch/data-science-gui.de 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-10-30 41 → 2026-12-02 42（+1）
+2026-10-31 41 → 2026-12-03 42（+1）
 
 
 ---

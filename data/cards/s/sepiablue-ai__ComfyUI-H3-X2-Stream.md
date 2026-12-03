@@ -1,6 +1,6 @@
 # sepiablue-ai/ComfyUI-H3-X2-Stream
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-10-15 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-H3-X2-Stream) · [官网](https://sayakabenchmark.pages.dev/) · 个人维护 · 中文 README
+⭐ 39 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sepiablue-ai/ComfyUI-H3-X2-Stream) · [官网](https://sayakabenchmark.pages.dev/) · 个人维护 · 中文 README
 
 **加速 MiniMax H3 视频生成的 ComfyUI 自定义节点：INT8 X2 VAE + 异步 NVENC 保存**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sepiablue-ai/ComfyUI-H3-X2-Stream 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-29", "2026-12-03"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 39]
 ```
 
-2026-10-30 37 → 2026-12-02 39（+2）
+2026-10-31 37 → 2026-12-03 39（+2）
 
 
 ---

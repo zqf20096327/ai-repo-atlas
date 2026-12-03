@@ -1,6 +1,6 @@
 # traceloop/hub
 
-⭐ 235 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/traceloop/hub) · [官网](https://www.traceloop.com/docs/hub) · 组织维护
+⭐ 236 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/traceloop/hub) · [官网](https://www.traceloop.com/docs/hub) · 组织维护
 
 **Rust 编写的 LLM 网关：统一 OpenAI 兼容 API 接多家提供商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "traceloop/hub 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 230 --> 236
-    line [231, 233, 234, 235, 235]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-22", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 230 --> 237
+    line [231, 233, 234, 235, 236]
 ```
 
-2026-10-30 231 → 2026-12-02 235（+4）
+2026-10-31 231 → 2026-12-03 236（+5）
 
 
 ---

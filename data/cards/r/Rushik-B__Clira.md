@@ -1,6 +1,6 @@
 # Rushik-B/Clira
 
-⭐ 23 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Rushik-B/Clira) · [官网](https://tryclira.com) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-04-25 · [GitHub](https://github.com/Rushik-B/Clira) · [官网](https://tryclira.com) · 个人维护
 
 **开源自托管 AI 行政助理：代管邮件、日历与消息，动作需人工批准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rushik-B/Clira 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 19 --> 24
-    line [21, 20, 21, 22, 23, 23]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 19 --> 25
+    line [21, 20, 21, 22, 23, 24]
 ```
 
-2026-10-30 21 → 2026-12-02 23（+2）
+2026-10-31 21 → 2026-12-03 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # paolo-perrone/agent-harness
 
-⭐ 20 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/paolo-perrone/agent-harness) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/paolo-perrone/agent-harness) · 个人维护
 
 **五层 agent harness 可运行示例：演示各层防护及其阻止的故障**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paolo-perrone/agent-harness 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-12-03"]
     y-axis "stars" 12 --> 21
-    line [15, 13, 18, 19, 20, 20]
+    line [15, 13, 18, 19, 20, 19]
 ```
 
-2026-10-30 15 → 2026-12-02 20（+5）
+2026-10-31 15 → 2026-12-03 19（+4）
 
 
 ---

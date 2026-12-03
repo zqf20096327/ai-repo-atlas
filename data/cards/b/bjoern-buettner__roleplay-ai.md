@@ -1,6 +1,6 @@
 # bjoern-buettner/roleplay-ai
 
-⭐ 20 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/bjoern-buettner/roleplay-ai) · [官网](https://wolfgang-ai.com) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bjoern-buettner/roleplay-ai) · [官网](https://wolfgang-ai.com) · 个人维护
 
 **桌面角色扮演游戏 AI 主持人助手，含自训练模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bjoern-buettner/roleplay-ai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-30 20 → 2026-12-02 20（+0）
+2026-10-31 20 → 2026-12-03 20（+0）
 
 
 ---

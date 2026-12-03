@@ -1,6 +1,6 @@
 # wenyuanw/quick-prompt
 
-⭐ 859 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/wenyuanw/quick-prompt) · [官网](https://quick-prompt.wenyuanw.me/) · 个人维护 · 中文 README
+⭐ 860 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/wenyuanw/quick-prompt) · [官网](https://quick-prompt.wenyuanw.me/) · 个人维护 · 中文 README
 
 **管理提示词库并在任意网页输入框快速插入的浏览器插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wenyuanw/quick-prompt 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-02"]
+    title "wenyuanw/quick-prompt 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 858 --> 863
-    line [860, 859, 860, 861, 860, 861, 862, 861, 860, 859]
+    line [860, 859, 860, 861, 860, 861, 862, 861, 860, 859, 860]
 ```
 
-2026-10-30 860 → 2026-12-02 859（-1）
+2026-10-31 860 → 2026-12-03 860（+0）
 
 
 ---

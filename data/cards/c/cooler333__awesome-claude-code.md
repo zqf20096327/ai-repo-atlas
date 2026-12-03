@@ -1,6 +1,6 @@
 # cooler333/awesome-claude-code
 
-⭐ 18 · Python · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护 · 中文 README
+⭐ 18 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护 · 中文 README
 
 **Claude Code 与 AI agent 工具的星标排行策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cooler333/awesome-claude-code 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-16", "2026-11-26", "2026-12-03"]
     y-axis "stars" 13 --> 19
     line [14, 15, 17, 18, 18]
 ```
 
-2026-10-30 14 → 2026-12-02 18（+4）
+2026-10-31 14 → 2026-12-03 18（+4）
 
 
 ---

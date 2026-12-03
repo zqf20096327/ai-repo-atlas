@@ -46,12 +46,12 @@ OneKey Gateway 提供统一网关，让开发者与 AI Agent 以一次认证接�
 ```mermaid
 xychart-beta
     title "aiagenta2z/onekey-gateway 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-10-30 52 → 2026-12-02 52（+0）
+2026-10-31 52 → 2026-12-03 52（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nikhil-creat/ecopulse-ai
 
-⭐ 3 · Python · 推送 2026-11-16 · [GitHub](https://github.com/Nikhil-creat/ecopulse-ai) · [官网](https://nikhil-creat.github.io/ecopulse-ai/) · 个人维护
+⭐ 4 · Python · 推送 2026-11-16 · [GitHub](https://github.com/Nikhil-creat/ecopulse-ai) · [官网](https://nikhil-creat.github.io/ecopulse-ai/) · 个人维护
 
 **城市空气质量预测与健康决策平台，含 CNN 与 RAG 机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/ecopulse-ai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 4（+1）
 
 
 ---

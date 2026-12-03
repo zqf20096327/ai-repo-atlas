@@ -1,6 +1,6 @@
 # lucidrains/byol-pytorch
 
-⭐ 1,898 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/lucidrains/byol-pytorch) · 个人维护
+⭐ 1,900 · Python · MIT · 推送 2026-04-27 · [GitHub](https://github.com/lucidrains/byol-pytorch) · 个人维护
 
 **PyTorch 实现的 BYOL 自监督学习库，可包裹任意图像网络**
 
@@ -45,12 +45,12 @@ DeepMind 论文 Bootstrap Your Own Latent 的 PyTorch 实现：提供一个模�
 ```mermaid
 xychart-beta
     title "lucidrains/byol-pytorch 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 1896 --> 1900
-    line [1899, 1898, 1899, 1897, 1898, 1898]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 1896 --> 1901
+    line [1899, 1898, 1899, 1897, 1898, 1900]
 ```
 
-2026-10-30 1,899 → 2026-12-02 1,898（-1）
+2026-10-31 1,899 → 2026-12-03 1,900（+1）
 
 
 ---

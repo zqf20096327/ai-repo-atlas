@@ -46,13 +46,13 @@ Verel 是一个 Python 编写的 agent 框架，核心机制是 verdict bus：�
 
 ```mermaid
 xychart-beta
-    title "amitpatole/verel 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-12-02"]
+    title "amitpatole/verel 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-02", "2026-12-03"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-08 10 → 2026-12-02 12（+2）
+2026-11-08 10 → 2026-12-03 12（+2）
 
 
 ---

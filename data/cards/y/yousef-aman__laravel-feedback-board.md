@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yousef-aman/laravel-feedback-board 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-12-02"]
-    y-axis "stars" 3 --> 8
-    line [4, 6, 7, 7]
+    title "yousef-aman/laravel-feedback-board 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-02", "2026-12-03"]
+    y-axis "stars" 5 --> 8
+    line [6, 7, 7]
 ```
 
-2026-10-28 4 → 2026-12-02 7（+3）
+2026-10-29 6 → 2026-12-03 7（+1）
 
 
 ---

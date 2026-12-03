@@ -1,6 +1,6 @@
 # Bomx/distribb-skill
 
-⭐ 205 · Python · 推送 2026-10-11 · [GitHub](https://github.com/Bomx/distribb-skill) · [官网](https://distribb.io) · 组织维护
+⭐ 204 · Python · 推送 2026-10-11 · [GitHub](https://github.com/Bomx/distribb-skill) · [官网](https://distribb.io) · 组织维护
 
 **面向 AI agent 的 SEO 自动化技能包，接入 Distribb 数据与发布网络**
 
@@ -46,12 +46,12 @@ Distribb 提供的 agent 技能包，可安装到 Claude Code、Codex、OpenClaw
 ```mermaid
 xychart-beta
     title "Bomx/distribb-skill 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-03"]
     y-axis "stars" 200 --> 206
-    line [202, 201, 203, 204, 203, 204, 205, 205]
+    line [202, 201, 203, 204, 203, 204, 205, 204]
 ```
 
-2026-10-30 202 → 2026-12-02 205（+3）
+2026-10-31 202 → 2026-12-03 204（+2）
 
 
 ---

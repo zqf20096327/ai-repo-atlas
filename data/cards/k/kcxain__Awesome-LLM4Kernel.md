@@ -1,6 +1,6 @@
 # kcxain/Awesome-LLM4Kernel
 
-⭐ 84 · HTML · 推送 2026-03-31 · [GitHub](https://github.com/kcxain/Awesome-LLM4Kernel) · [官网](https://kechang.xin/Awesome-LLM4Kernel/) · 个人维护
+⭐ 85 · HTML · 推送 2026-03-31 · [GitHub](https://github.com/kcxain/Awesome-LLM4Kernel) · [官网](https://kechang.xin/Awesome-LLM4Kernel/) · 个人维护
 
 **LLM 辅助 GPU 内核开发领域的论文/基准综述清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kcxain/Awesome-LLM4Kernel 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 81 --> 85
-    line [83, 82, 83, 84, 84]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 81 --> 86
+    line [83, 82, 83, 84, 85]
 ```
 
-2026-10-30 83 → 2026-12-02 84（+1）
+2026-10-31 83 → 2026-12-03 85（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # phenobarbital/ai-parrot
 
-⭐ 34 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
 
 **面向多供应商的异步 Python AI Agent 构建与编排框架**
 
@@ -47,12 +47,12 @@ AI-Parrot 是一个 async-first、vendor-agnostic 的 Python 框架，用于构�
 ```mermaid
 xychart-beta
     title "phenobarbital/ai-parrot 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-25", "2026-11-26", "2026-12-03"]
     y-axis "stars" 32 --> 35
     line [33, 34, 33, 34, 34]
 ```
 
-2026-10-30 33 → 2026-12-02 34（+1）
+2026-10-31 33 → 2026-12-03 34（+1）
 
 
 ---

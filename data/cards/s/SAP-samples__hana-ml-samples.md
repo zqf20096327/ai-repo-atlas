@@ -1,6 +1,6 @@
 # SAP-samples/hana-ml-samples
 
-⭐ 115 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/SAP-samples/hana-ml-samples) · 组织维护
+⭐ 116 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/SAP-samples/hana-ml-samples) · 组织维护
 
 **SAP HANA 预测与机器学习场景的示例代码集（教学用）**
 
@@ -44,12 +44,12 @@ SAP 官方提供的教学性示例代码仓库，覆盖 SAP HANA 预测分析与
 ```mermaid
 xychart-beta
     title "SAP-samples/hana-ml-samples 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 114 --> 117
+    line [115, 116]
 ```
 
-2026-10-30 115 → 2026-12-02 115（+0）
+2026-10-31 115 → 2026-12-03 116（+1）
 
 
 ---

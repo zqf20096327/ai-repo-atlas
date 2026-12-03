@@ -1,6 +1,6 @@
 # zoharbabin/due-diligence-agents
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/zoharbabin/due-diligence-agents) · [官网](https://zoharbabin.com/due-diligence-agents/) · 个人维护
+⭐ 142 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/zoharbabin/due-diligence-agents) · [官网](https://zoharbabin.com/due-diligence-agents/) · 个人维护
 
 **面向 M&A 尽调团队的 13 个 AI agent 数据室跨域审查工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zoharbabin/due-diligence-agents 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 128 --> 141
-    line [133, 129, 134, 136, 137, 138, 139, 140, 140]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 128 --> 143
+    line [133, 129, 134, 136, 137, 138, 139, 140, 142]
 ```
 
-2026-10-30 133 → 2026-12-02 140（+7）
+2026-10-31 133 → 2026-12-03 142（+9）
 
 
 ---

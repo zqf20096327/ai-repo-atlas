@@ -1,6 +1,6 @@
 # W-Mai/atman
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/W-Mai/atman) · [官网](https://atman.run) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/W-Mai/atman) · [官网](https://atman.run) · 个人维护
 
 **为开发者提供流驱动的 AI 编码 Agent 运行时与 .at 工作流 DSL**
 
@@ -46,12 +46,12 @@ atman 是一个以 Rust 编写的终端 TUI 应用与运行时，用户用 .at D
 ```mermaid
 xychart-beta
     title "W-Mai/atman 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-26", "2026-12-03"]
     y-axis "stars" 9 --> 15
     line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-10-30 10 → 2026-12-02 14（+4）
+2026-10-31 10 → 2026-12-03 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # BigDataBiology/SemiBin
 
-⭐ 175 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
+⭐ 175 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
 
 **给微生物组研究者：用深度学习做宏基因组分箱的工具**
 
@@ -45,12 +45,12 @@ SemiBin 是一个命令行宏基因组分箱（binning）工具，使用孪生�
 ```mermaid
 xychart-beta
     title "BigDataBiology/SemiBin 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 174 --> 176
     line [175, 175]
 ```
 
-2026-10-30 175 → 2026-12-02 175（+0）
+2026-10-31 175 → 2026-12-03 175（+0）
 
 
 ---

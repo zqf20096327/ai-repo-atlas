@@ -1,6 +1,6 @@
 # itsyuimorii/obsidian-gemma4-litert-wiki
 
-⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/itsyuimorii/obsidian-gemma4-litert-wiki) · [官网](https://gemma-wiki-demo.vercel.app/tour.html) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/itsyuimorii/obsidian-gemma4-litert-wiki) · [官网](https://gemma-wiki-demo.vercel.app/tour.html) · 个人维护
 
 **Obsidian 插件：本地运行 Gemma 4 E4B，把笔记构建成 LLM wiki 并对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itsyuimorii/obsidian-gemma4-litert-wiki 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-27", "2026-12-03"]
     y-axis "stars" 16 --> 21
     line [17, 19, 20, 20]
 ```
 
-2026-10-30 17 → 2026-12-02 20（+3）
+2026-10-31 17 → 2026-12-03 20（+3）
 
 
 ---

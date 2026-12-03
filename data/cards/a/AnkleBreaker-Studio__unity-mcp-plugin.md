@@ -1,6 +1,6 @@
 # AnkleBreaker-Studio/unity-mcp-plugin
 
-⭐ 257 · C# · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/AnkleBreaker-Studio/unity-mcp-plugin) · [官网](https://github.com/AnkleBreaker-Studio/unity-mcp-server) · 组织维护
+⭐ 258 · C# · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/AnkleBreaker-Studio/unity-mcp-plugin) · [官网](https://github.com/AnkleBreaker-Studio/unity-mcp-server) · 组织维护
 
 **让 Claude/Cursor 等 MCP 客户端操控 Unity Editor 的 UPM 插件**
 
@@ -46,13 +46,13 @@ UPM 格式的 Unity 编辑器桥接插件，与配套的 Node MCP 服务器配�
 
 ```mermaid
 xychart-beta
-    title "AnkleBreaker-Studio/unity-mcp-plugin 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-02"]
+    title "AnkleBreaker-Studio/unity-mcp-plugin 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-26", "2026-11-29", "2026-12-03"]
     y-axis "stars" 255 --> 260
-    line [258, 259, 258, 257, 258, 257, 256, 257, 258, 259, 257, 257]
+    line [259, 258, 257, 258, 257, 256, 257, 258, 259, 257, 258]
 ```
 
-2026-10-30 258 → 2026-12-02 257（-1）
+2026-10-31 259 → 2026-12-03 258（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # 1llu50ry/Decompile
 
-⭐ 631 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/1llu50ry/Decompile) · [官网](https://github.com/1llu50ry/Decompile) · 个人维护 · 中文 README
+⭐ 636 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/1llu50ry/Decompile) · [官网](https://github.com/1llu50ry/Decompile) · 个人维护 · 中文 README
 
 **面向游戏逆向/安全研究的 MCP 服务器，聚合反编译工具与技能库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "1llu50ry/Decompile 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 583 --> 635
-    line [587, 598, 607, 616, 620, 621, 623, 631]
+    title "1llu50ry/Decompile 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 583 --> 640
+    line [587, 598, 607, 616, 620, 621, 623, 631, 636]
 ```
 
-2026-11-22 587 → 2026-12-02 631（+44）
+2026-11-22 587 → 2026-12-03 636（+49）
 
 
 ---

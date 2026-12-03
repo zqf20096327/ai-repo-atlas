@@ -1,6 +1,6 @@
 # sammwyy/aish
 
-⭐ 23 · Rust · MIT · 推送 2025-12-06 · [GitHub](https://github.com/sammwyy/aish) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言执行 shell 命令与文件操作的 CLI 助手**
 
@@ -11,7 +11,7 @@ Rust 编写的命令行 AI 助手：接收自然语言请求，经 LLM 理解后
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # microsoft/GitHubCopilot_Customized
 
-⭐ 65 · TypeScript · 推送 2026-11-01 · [GitHub](https://github.com/microsoft/GitHubCopilot_Customized) · 组织维护
+⭐ 65 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/GitHubCopilot_Customized) · 组织维护
 
 **GitHub Copilot 官方动手实验演示项目（OctoCAT Supply 电商站）**
 
@@ -46,12 +46,12 @@ GitHub Universe 2025 的配套演示仓库：一个 TypeScript 电商应用（Re
 ```mermaid
 xychart-beta
     title "microsoft/GitHubCopilot_Customized 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-11-23", "2026-12-03"]
     y-axis "stars" 64 --> 67
     line [66, 65, 65]
 ```
 
-2026-10-29 66 → 2026-12-02 65（-1）
+2026-10-30 66 → 2026-12-03 65（-1）
 
 
 ---

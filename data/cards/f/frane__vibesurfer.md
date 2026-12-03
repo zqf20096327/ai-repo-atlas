@@ -1,6 +1,6 @@
 # frane/vibesurfer
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/frane/vibesurfer) · [官网](https://crates.io/crates/vibesurfer) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/frane/vibesurfer) · [官网](https://crates.io/crates/vibesurfer) · 个人维护
 
 **给 LLM/agent 用的 Rust 浏览器守护进程，省 token 地读写网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "frane/vibesurfer 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-28", "2026-12-03"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-10-30 16 → 2026-12-02 18（+2）
+2026-10-31 16 → 2026-12-03 18（+2）
 
 
 ---

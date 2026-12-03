@@ -1,6 +1,6 @@
 # Perruer/keelflow
 
-⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/Perruer/keelflow) · [官网](https://github.com/Perruer/keelflow#quick-start) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/Perruer/keelflow) · [官网](https://github.com/Perruer/keelflow#quick-start) · 个人维护 · 中文 README
 
 **Flowise 的安全维护分支：可视化构建 AI agent 与 LLM 工作流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Perruer/keelflow 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 40 --> 44
-    line [42, 43, 41, 43, 43]
+    title "Perruer/keelflow 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 40 --> 45
+    line [43, 41, 43, 44]
 ```
 
-2026-10-30 42 → 2026-12-02 43（+1）
+2026-10-31 43 → 2026-12-03 44（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # iT-CAF/CAF-AI
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/iT-CAF/CAF-AI) · 组织维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/iT-CAF/CAF-AI) · 组织维护
 
 **本机离线运行的阿拉伯语优先全能 AI 助手（聊天/代码/图像/文档/语音）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iT-CAF/CAF-AI 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-02"]
+    x-axis ["2026-11-18", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-18 3 → 2026-12-02 3（+0）
+2026-11-18 3 → 2026-12-03 3（+0）
 
 
 ---

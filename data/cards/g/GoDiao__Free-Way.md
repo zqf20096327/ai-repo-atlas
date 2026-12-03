@@ -1,6 +1,6 @@
 # GoDiao/Free-Way
 
-⭐ 42 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/GoDiao/Free-Way) · [官网](https://godiao.github.io/Free-Way/) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/GoDiao/Free-Way) · [官网](https://godiao.github.io/Free-Way/) · 个人维护 · 中文 README
 
 **本地 LLM 网关：让编码工具免费使用多家免费层模型**
 
@@ -45,12 +45,12 @@ Node.js 编写的本地 API 网关，在 localhost:8787 同时暴露 OpenAI 与 
 ```mermaid
 xychart-beta
     title "GoDiao/Free-Way 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03"]
     y-axis "stars" 39 --> 43
-    line [41, 40, 41, 42, 42]
+    line [41, 40, 41, 42, 41]
 ```
 
-2026-10-30 41 → 2026-12-02 42（+1）
+2026-10-31 41 → 2026-12-03 41（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "milanglacier/Helix-Zellij-or-Tmux-AI-REPL-Workflow 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-02"]
-    y-axis "stars" 46 --> 49
-    line [48, 47, 47]
+    title "milanglacier/Helix-Zellij-or-Tmux-AI-REPL-Workflow 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-10-30 48 → 2026-12-02 47（-1）
+2026-10-31 47 → 2026-12-03 47（+0）
 
 
 ---

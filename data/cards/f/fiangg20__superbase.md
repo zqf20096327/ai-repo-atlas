@@ -1,6 +1,6 @@
 # fiangg20/superbase
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fiangg20/superbase) · [官网](https://superbase.fiangaming005.workers.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 AI 助手接入 Roblox 执行器实时会话的本地 MCP 服务器**
 
@@ -11,7 +11,7 @@ Superbase 是运行在本地的 Model Context Protocol 服务器，通过 Roblox
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

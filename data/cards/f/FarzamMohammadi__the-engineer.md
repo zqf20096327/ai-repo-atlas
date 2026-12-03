@@ -1,6 +1,6 @@
 # FarzamMohammadi/the-engineer
 
-⭐ 12 · TypeScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/FarzamMohammadi/the-engineer) · [官网](https://farzammohammadi.github.io/the-engineer/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/FarzamMohammadi/the-engineer) · [官网](https://farzammohammadi.github.io/the-engineer/) · 个人维护
 
 **把 AI 编码 CLI 编排成自主工程师的任务编排守护进程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FarzamMohammadi/the-engineer 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-02"]
+    title "FarzamMohammadi/the-engineer 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    line [12, 13]
 ```
 
-2026-10-30 13 → 2026-12-02 12（-1）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

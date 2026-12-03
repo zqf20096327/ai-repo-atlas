@@ -1,6 +1,6 @@
 # powerset-co/inference-bench
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/powerset-co/inference-bench) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/powerset-co/inference-bench) · 组织维护
 
 **对推理服务商的速度与成本做基准测试的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "powerset-co/inference-bench 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-16", "2026-12-03"]
     y-axis "stars" 6 --> 14
     line [7, 9, 12, 13, 13]
 ```
 
-2026-11-10 7 → 2026-12-02 13（+6）
+2026-11-10 7 → 2026-12-03 13（+6）
 
 
 ---

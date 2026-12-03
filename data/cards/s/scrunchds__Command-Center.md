@@ -1,6 +1,6 @@
 # scrunchds/Command-Center
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/scrunchds/Command-Center) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/scrunchds/Command-Center) · 个人维护
 
 **面向 Obsidian 用户的本地优先 AI 多 agent 编排插件与个人运营中枢**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scrunchds/Command-Center 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-10-30 11 → 2026-12-02 13（+2）
+2026-10-31 11 → 2026-12-03 14（+3）
 
 
 ---

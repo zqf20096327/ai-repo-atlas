@@ -45,12 +45,12 @@ Apideck Unified API 的 Model Context Protocol 服务器：向任意 MCP 兼容 
 ```mermaid
 xychart-beta
     title "apideck-libraries/mcp 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-27", "2026-12-03"]
     y-axis "stars" 19 --> 22
     line [20, 21, 20, 20]
 ```
 
-2026-10-30 20 → 2026-12-02 20（+0）
+2026-10-31 20 → 2026-12-03 20（+0）
 
 
 ---

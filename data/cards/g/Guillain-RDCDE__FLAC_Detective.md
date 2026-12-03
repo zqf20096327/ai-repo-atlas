@@ -1,6 +1,6 @@
 # Guillain-RDCDE/FLAC_Detective
 
-⭐ 28 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Guillain-RDCDE/FLAC_Detective) · [官网](https://pypi.org/project/flac-detective/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Guillain-RDCDE/FLAC_Detective) · [官网](https://pypi.org/project/flac-detective/) · 个人维护
 
 **检测伪装成 FLAC 的有损压缩音乐文件的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Guillain-RDCDE/FLAC_Detective 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 24 --> 29
     line [26, 25, 27, 28, 28]
 ```
 
-2026-10-30 26 → 2026-12-02 28（+2）
+2026-10-31 26 → 2026-12-03 28（+2）
 
 
 ---

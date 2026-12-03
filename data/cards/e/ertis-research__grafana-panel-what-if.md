@@ -1,6 +1,6 @@
 # ertis-research/grafana-panel-what-if
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/ertis-research/grafana-panel-what-if) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ertis-research/grafana-panel-what-if) · 组织维护
 
 **Grafana 面板插件：对 ML 模型做 What-If 预测分析**
 
@@ -46,12 +46,12 @@ Grafana 应用插件，对接通过 HTTP 接收数值字段的 AI/ML 模型，�
 ```mermaid
 xychart-beta
     title "ertis-research/grafana-panel-what-if 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

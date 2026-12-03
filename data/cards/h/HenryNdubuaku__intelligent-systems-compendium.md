@@ -1,6 +1,6 @@
 # HenryNdubuaku/intelligent-systems-compendium
 
-⭐ 7,815 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
+⭐ 7,821 · Cuda · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [官网](https://henryndubuaku.github.io/intelligent-systems-compendium/) · 个人维护
 
 **面向工程师/研究者的开源 AI-数学-计算教科书（26 章）**
 
@@ -39,6 +39,18 @@
 
 > L10: Most textbooks bury good ideas under dense notation, skip the intuition, assume you already know half the material,
 > L17: |#|Chapter|Summary|Status|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HenryNdubuaku/intelligent-systems-compendium 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 7814 --> 7822
+    line [7815, 7821]
+```
+
+2026-12-02 7,815 → 2026-12-03 7,821（+6）
 
 
 ---

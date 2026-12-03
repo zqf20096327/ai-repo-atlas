@@ -1,6 +1,6 @@
 # PaddlePaddle/HALOps
 
-⭐ 28 · Cuda · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/PaddlePaddle/HALOps) · 组织维护 · 中文 README
+⭐ 28 · Cuda · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/PaddlePaddle/HALOps) · 组织维护 · 中文 README
 
 **面向 NVIDIA Blackwell 的 LLM 推理高性能算子库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PaddlePaddle/HALOps 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-28", "2026-12-02"]
+    title "PaddlePaddle/HALOps 星数(近 9 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 13 --> 29
-    line [14, 19, 23, 24, 25, 26, 27, 28]
+    line [14, 19, 23, 24, 25, 26, 27, 28, 28]
 ```
 
-2026-10-29 14 → 2026-12-02 28（+14）
+2026-10-29 14 → 2026-12-03 28（+14）
 
 
 ---

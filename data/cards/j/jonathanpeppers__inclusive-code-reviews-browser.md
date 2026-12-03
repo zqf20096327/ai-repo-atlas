@@ -1,6 +1,6 @@
 # jonathanpeppers/inclusive-code-reviews-browser
 
-⭐ 35 · JavaScript · LGPL-2.1 · 推送 2026-11-30 · [GitHub](https://github.com/jonathanpeppers/inclusive-code-reviews-browser) · 个人维护
+⭐ 35 · JavaScript · LGPL-2.1 · 推送 2026-12-02 · [GitHub](https://github.com/jonathanpeppers/inclusive-code-reviews-browser) · 个人维护
 
 **浏览器扩展：发评论前提示改写不包容措辞**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jonathanpeppers/inclusive-code-reviews-browser 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-10-30 35 → 2026-12-02 35（+0）
+2026-10-31 35 → 2026-12-03 35（+0）
 
 
 ---

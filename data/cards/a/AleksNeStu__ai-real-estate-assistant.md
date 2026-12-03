@@ -1,6 +1,6 @@
 # AleksNeStu/ai-real-estate-assistant
 
-⭐ 330 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://realty.kittray.com) · 个人维护
+⭐ 330 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://realty.kittray.com) · 个人维护
 
 **房产搜索与市场分析的开源 AI 对话助手（RAG）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AleksNeStu/ai-real-estate-assistant 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02"]
+    title "AleksNeStu/ai-real-estate-assistant 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-21", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 319 --> 331
-    line [320, 321, 322, 323, 325, 326, 325, 326, 327, 330]
+    line [320, 321, 322, 323, 325, 326, 325, 326, 327, 330, 330]
 ```
 
-2026-10-30 320 → 2026-12-02 330（+10）
+2026-10-31 320 → 2026-12-03 330（+10）
 
 
 ---

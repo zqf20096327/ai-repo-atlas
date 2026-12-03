@@ -1,6 +1,6 @@
 # GustavoBaranda/chatflow-agent
 
-⭐ 24 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
 
 **面向 WhatsApp/Telegram/Webhook 的轻量异步多智能体框架**
 
@@ -46,12 +46,12 @@ Python 编写的多智能体编排框架，仅 2 个运行时依赖（pydantic�
 ```mermaid
 xychart-beta
     title "GustavoBaranda/chatflow-agent 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-10-30 25 → 2026-12-02 24（-1）
+2026-10-31 25 → 2026-12-03 24（-1）
 
 
 ---

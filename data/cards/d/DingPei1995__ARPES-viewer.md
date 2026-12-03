@@ -1,6 +1,6 @@
 # DingPei1995/ARPES-viewer
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/DingPei1995/ARPES-viewer) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/DingPei1995/ARPES-viewer) · 个人维护 · 中文 README
 
 **ARPES 实验数据到出版级图像的 PyQt 分析工具，可由 AI agent 驱动**
 
@@ -46,13 +46,13 @@ Python/PyQt5 编写的 ARPES（角分辨光电子能谱）数据分析程序：�
 
 ```mermaid
 xychart-beta
-    title "DingPei1995/ARPES-viewer 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-15", "2026-12-02"]
+    title "DingPei1995/ARPES-viewer 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-15", "2026-12-02", "2026-12-03"]
     y-axis "stars" 7 --> 16
-    line [8, 12, 13, 14, 15]
+    line [8, 12, 13, 14, 15, 15]
 ```
 
-2026-10-31 8 → 2026-12-02 15（+7）
+2026-10-31 8 → 2026-12-03 15（+7）
 
 
 ---

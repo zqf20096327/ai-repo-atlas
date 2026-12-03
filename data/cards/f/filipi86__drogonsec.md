@@ -1,6 +1,6 @@
 # filipi86/drogonsec
 
-⭐ 223 · Go · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/filipi86/drogonsec) · [官网](https://cross-intel.com/opensource/drogonsec) · 组织维护
+⭐ 224 · Go · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/filipi86/drogonsec) · [官网](https://cross-intel.com/opensource/drogonsec) · 组织维护
 
 **开源安全扫描器：SAST/SCA/密钥检测/IaC 分析并给出 AI 修复建议**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "filipi86/drogonsec 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02"]
+    title "filipi86/drogonsec 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 212 --> 225
-    line [214, 213, 214, 219, 220, 221, 222, 223, 224, 223]
+    line [214, 213, 214, 219, 220, 221, 222, 223, 224, 223, 224]
 ```
 
-2026-10-30 214 → 2026-12-02 223（+9）
+2026-10-31 214 → 2026-12-03 224（+10）
 
 
 ---

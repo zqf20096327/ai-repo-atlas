@@ -1,6 +1,6 @@
 # echowheat99/koboldcpp-webui
 
-⭐ 242 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/echowheat99/koboldcpp-webui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Windows x64 用户提供预配置的 KoboldCPP 本地 LLM 运行环境**
 
@@ -11,7 +11,7 @@ KoboldCPP v1.5.2 的 Windows 10/11 x64 独立发行版，捆绑 CUDA 12.8、Trit
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # slmndrmz1134/konsey-cli
 
-⭐ 3 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/slmndrmz1134/konsey-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨多个编码 Agent CLI 跑多模型 LLM 评审会的命令行工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # christian-byrne/audio-separation-nodes-comfyui
 
-⭐ 695 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/christian-byrne/audio-separation-nodes-comfyui) · 个人维护
+⭐ 696 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/christian-byrne/audio-separation-nodes-comfyui) · 个人维护
 
 **ComfyUI 音频分离节点集：Demucs 分离人声/鼓/贝斯等四轨**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，核心的 Audio Separation 节点使用 Hybrid D
 ```mermaid
 xychart-beta
     title "christian-byrne/audio-separation-nodes-comfyui 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 645 --> 699
-    line [651, 657, 660, 649, 675, 676, 677, 680, 683, 684, 689, 695, 695]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 645 --> 700
+    line [651, 657, 660, 649, 675, 676, 677, 680, 683, 684, 689, 695, 696]
 ```
 
-2026-10-30 651 → 2026-12-02 695（+44）
+2026-10-31 651 → 2026-12-03 696（+45）
 
 
 ---

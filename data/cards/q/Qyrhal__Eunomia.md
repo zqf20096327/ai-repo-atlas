@@ -1,6 +1,6 @@
 # Qyrhal/Eunomia
 
-⭐ 10 · Rust · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Qyrhal/Eunomia) · [官网](https://midhunkumar05.github.io/eunomia/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 的自托管记忆库：vault 化存储与跨会话回忆**
 
@@ -11,7 +11,7 @@ Eunomia 是一个自托管的 AI 记忆服务，以 vault 为单位为个人、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

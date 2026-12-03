@@ -1,6 +1,6 @@
 # elastic/mcp-server-elasticsearch
 
-⭐ 739 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/elastic/mcp-server-elasticsearch) · [官网](https://www.elastic.co/elasticsearch) · 组织维护
+⭐ 740 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/elastic/mcp-server-elasticsearch) · [官网](https://www.elastic.co/elasticsearch) · 组织维护
 
 **连接 AI 代理与 Elasticsearch 数据的 MCP 服务器**
 
@@ -45,13 +45,13 @@ Elastic 官方维护的 Model Context Protocol 服务器，以 Docker 容器形�
 
 ```mermaid
 xychart-beta
-    title "elastic/mcp-server-elasticsearch 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 724 --> 740
-    line [728, 725, 728, 729, 732, 733, 734, 735, 736, 737, 739]
+    title "elastic/mcp-server-elasticsearch 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 724 --> 741
+    line [728, 725, 728, 729, 732, 733, 734, 735, 736, 737, 739, 740]
 ```
 
-2026-10-30 728 → 2026-12-02 739（+11）
+2026-10-31 728 → 2026-12-03 740（+12）
 
 
 ---

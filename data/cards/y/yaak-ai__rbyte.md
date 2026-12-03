@@ -1,6 +1,6 @@
 # yaak-ai/rbyte
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/yaak-ai/rbyte) · [官网](https://www.yaak.ai) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/yaak-ai/rbyte) · [官网](https://www.yaak.ai) · 组织维护
 
 **面向空间智能的 PyTorch 多模态数据集加载库**
 
@@ -44,12 +44,12 @@ yaak 维护的 Python 库，实现基于 TensorClass 样本的 PyTorch Dataset�
 ```mermaid
 xychart-beta
     title "yaak-ai/rbyte 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-10-30 42 → 2026-12-02 42（+0）
+2026-10-31 42 → 2026-12-03 42（+0）
 
 
 ---

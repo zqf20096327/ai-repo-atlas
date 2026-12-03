@@ -1,6 +1,6 @@
 # iOSDevSK/mcp-for-woocommerce
 
-⭐ 15 · PHP · GPL-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/iOSDevSK/mcp-for-woocommerce) · [官网](https://mcpforwoocommerce.com) · 个人维护
+⭐ 16 · PHP · GPL-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/iOSDevSK/mcp-for-woocommerce) · [官网](https://mcpforwoocommerce.com) · 个人维护
 
 **WooCommerce 商店的 MCP 服务器插件：向 AI 客户端只读暴露商品数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iOSDevSK/mcp-for-woocommerce 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

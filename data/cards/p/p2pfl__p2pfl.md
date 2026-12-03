@@ -1,6 +1,6 @@
 # p2pfl/p2pfl
 
-⭐ 156 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/p2pfl/p2pfl) · [官网](https://p2pfl.com) · 组织维护
+⭐ 157 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/p2pfl/p2pfl) · [官网](https://p2pfl.com) · 组织维护
 
 **去中心化联邦学习库：在 P2P 网络上协同训练模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "p2pfl/p2pfl 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 154 --> 157
-    line [155, 156, 156]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 154 --> 158
+    line [155, 156, 157]
 ```
 
-2026-10-30 155 → 2026-12-02 156（+1）
+2026-10-31 155 → 2026-12-03 157（+2）
 
 
 ---

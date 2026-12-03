@@ -1,6 +1,6 @@
 # LogeshR15/screener-mcp
 
-⭐ 30 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LogeshR15/screener-mcp) · [官网](https://logeshr15.github.io/screener-mcp/) · 个人维护
 
 **给 Claude 接入印度股市数据的 MCP 服务器（Screener.in/NSE/MCX）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LogeshR15/screener-mcp 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 16 --> 31
-    line [19, 20, 17, 22, 24, 26, 28, 29, 30, 30]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-18", "2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 16 --> 32
+    line [19, 20, 17, 22, 24, 26, 28, 29, 30, 31]
 ```
 
-2026-10-30 19 → 2026-12-02 30（+11）
+2026-10-31 19 → 2026-12-03 31（+12）
 
 
 ---

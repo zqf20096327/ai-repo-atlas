@@ -1,6 +1,6 @@
 # google/vertex-ai-nas
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-03-03 · [GitHub](https://github.com/google/vertex-ai-nas) · [官网](https://cloud.google.com/vertex-ai/docs/training/neural-architecture-search/overview) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/vertex-ai-nas) · [官网](https://cloud.google.com/vertex-ai/docs/training/neural-architecture-search/overview) · 组织维护
 
 **Vertex AI 神经架构搜索（NAS）的代码仓库**
 
@@ -43,12 +43,12 @@ Google Vertex AI 神经架构搜索（NAS）的代码仓库：支持按准确率
 ```mermaid
 xychart-beta
     title "google/vertex-ai-nas 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-12-03"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-10-29 31 → 2026-12-02 31（+0）
+2026-10-30 31 → 2026-12-03 31（+0）
 
 
 ---

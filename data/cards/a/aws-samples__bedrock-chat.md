@@ -1,6 +1,6 @@
 # aws-samples/bedrock-chat
 
-⭐ 1,323 · TypeScript · MIT-0 · 推送 2026-11-24 · [GitHub](https://github.com/aws-samples/bedrock-chat) · 组织维护 · 中文 README
+⭐ 1,325 · TypeScript · MIT-0 · 推送 2026-12-01 · [GitHub](https://github.com/aws-samples/bedrock-chat) · 组织维护 · 中文 README
 
 **基于 Amazon Bedrock 的多语言生成式 AI 对话平台**
 
@@ -46,12 +46,12 @@ AWS 官方 samples 出品的生成式 AI 聊天平台：基于 Amazon Bedrock �
 ```mermaid
 xychart-beta
     title "aws-samples/bedrock-chat 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-12", "2026-11-19", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-12", "2026-11-19", "2026-11-21", "2026-12-03"]
     y-axis "stars" 1322 --> 1326
-    line [1325, 1324, 1325, 1324, 1323, 1323]
+    line [1325, 1324, 1325, 1324, 1323, 1325]
 ```
 
-2026-10-30 1,325 → 2026-12-02 1,323（-2）
+2026-10-31 1,325 → 2026-12-03 1,325（+0）
 
 
 ---

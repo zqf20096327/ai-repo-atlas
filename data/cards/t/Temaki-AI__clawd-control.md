@@ -1,6 +1,6 @@
 # Temaki-AI/clawd-control
 
-⭐ 116 · HTML · MIT · 推送 2026-02-28 · [GitHub](https://github.com/Temaki-AI/clawd-control) · [官网](https://clawdcontrol.com) · 组织维护
+⭐ 115 · HTML · MIT · 推送 2026-02-28 · [GitHub](https://github.com/Temaki-AI/clawd-control) · [官网](https://clawdcontrol.com) · 组织维护
 
 **监控管理 Clawdbot AI agent 集群的实时仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Temaki-AI/clawd-control 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 113 --> 117
-    line [115, 114, 116, 116]
+    line [115, 114, 116, 115]
 ```
 
-2026-10-30 115 → 2026-12-02 116（+1）
+2026-10-31 115 → 2026-12-03 115（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # stared/baba-is-harbor
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/stared/baba-is-harbor) · [官网](https://quesma.com/benchmarks/babaisbench/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/stared/baba-is-harbor) · [官网](https://quesma.com/benchmarks/babaisbench/) · 个人维护
 
 **基于 Baba Is You 的 AI agent 解谜基准（Harbor 框架）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stared/baba-is-harbor 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-23", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-10-31", "2026-11-23", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-10-30 15 → 2026-12-02 17（+2）
+2026-10-31 15 → 2026-12-03 18（+3）
 
 
 ---

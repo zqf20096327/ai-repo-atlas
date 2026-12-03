@@ -1,6 +1,6 @@
 # wzxsdf/DeepRAG
 
-⭐ 38 · Python · 推送 2026-11-29 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
+⭐ 42 · Python · 推送 2026-11-29 · [GitHub](https://github.com/wzxsdf/DeepRAG) · 个人维护 · 中文 README
 
 **基于 LangGraph 的 CRAG 纠正式检索增强生成问答系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wzxsdf/DeepRAG 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 15 --> 40
-    line [17, 29, 32, 38]
+    title "wzxsdf/DeepRAG 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 15 --> 44
+    line [17, 29, 32, 38, 42]
 ```
 
-2026-11-28 17 → 2026-12-02 38（+21）
+2026-11-28 17 → 2026-12-03 42（+25）
 
 
 ---

@@ -1,6 +1,6 @@
 # Claire1217/benchmark-radar
 
-⭐ 15 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/Claire1217/benchmark-radar) · [官网](https://benchmark-radar.com) · 组织维护
+⭐ 16 · HTML · 推送 2026-12-01 · [GitHub](https://github.com/Claire1217/benchmark-radar) · [官网](https://benchmark-radar.com) · 组织维护
 
 **每日更新的 AI 基准追踪与可检索基准库（3,715 条）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Claire1217/benchmark-radar 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 10 --> 16
-    line [12, 13, 12, 11, 12, 15]
+    title "Claire1217/benchmark-radar 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 10 --> 17
+    line [12, 13, 12, 11, 12, 15, 16]
 ```
 
-2026-10-30 12 → 2026-12-02 15（+3）
+2026-10-31 12 → 2026-12-03 16（+4）
 
 
 ---

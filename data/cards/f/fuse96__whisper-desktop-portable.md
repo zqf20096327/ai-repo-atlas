@@ -1,6 +1,6 @@
 # fuse96/whisper-desktop-portable
 
-⭐ 185 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fuse96/whisper-desktop-portable) · 个人维护
+⭐ 179 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fuse96/whisper-desktop-portable) · 个人维护
 
 **Whisper 的 Windows 免安装整合包：开箱即跑本地语音应用**
 
@@ -40,6 +40,18 @@
 > L13: **Whisper Desktop** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L44:  - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuse96/whisper-desktop-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 178 --> 186
+    line [185, 179]
+```
+
+2026-12-02 185 → 2026-12-03 179（-6）
 
 
 ---

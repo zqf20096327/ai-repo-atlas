@@ -1,6 +1,6 @@
 # onfire7777/universal-ai-skills-library
 
-⭐ 17 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/onfire7777/universal-ai-skills-library) · [官网](https://github.com/onfire7777/universal-ai-skills-library/wiki) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/onfire7777/universal-ai-skills-library) · [官网](https://github.com/onfire7777/universal-ai-skills-library/wiki) · 个人维护
 
 **为多款 AI 客户端提供共享技能库与按需路由加载的技能系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "onfire7777/universal-ai-skills-library 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 17（+1）
 
 
 ---

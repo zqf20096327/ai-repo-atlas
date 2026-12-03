@@ -1,6 +1,6 @@
 # labomics/midas
 
-⭐ 75 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/labomics/midas) · 组织维护
+⭐ 76 · Python · MIT · 推送 2026-05-10 · [GitHub](https://github.com/labomics/midas) · 组织维护
 
 **单细胞镶嵌多模态数据整合与填补的 PyTorch 模型**
 
@@ -45,12 +45,12 @@ MIDAS 算法的 PyTorch 实现，面向处理镶嵌式单细胞多模态数据�
 ```mermaid
 xychart-beta
     title "labomics/midas 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-10-30 75 → 2026-12-02 75（+0）
+2026-10-31 75 → 2026-12-03 76（+1）
 
 
 ---

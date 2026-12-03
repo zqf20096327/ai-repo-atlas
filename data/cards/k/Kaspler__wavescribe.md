@@ -1,6 +1,6 @@
 # Kaspler/wavescribe
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Kaspler/wavescribe) · [官网](https://wavescribe.org) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Kaspler/wavescribe) · [官网](https://wavescribe.org) · 个人维护
 
 **给需要收听广播的用户：离线转写翻译电台内容并可告警**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kaspler/wavescribe 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
+    title "Kaspler/wavescribe 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    line [5, 6, 7, 7]
 ```
 
-2026-11-28 5 → 2026-12-02 7（+2）
+2026-11-28 5 → 2026-12-03 7（+2）
 
 
 ---

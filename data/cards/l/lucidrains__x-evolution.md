@@ -1,6 +1,6 @@
 # lucidrains/x-evolution
 
-⭐ 54 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/x-evolution) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucidrains/x-evolution) · 个人维护
 
 **PyTorch 进化算法库：进化策略训练与分布式运行**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/x-evolution 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 52 --> 56
+    line [53, 54, 55]
 ```
 
-2026-10-30 53 → 2026-12-02 54（+1）
+2026-10-31 53 → 2026-12-03 55（+2）
 
 
 ---

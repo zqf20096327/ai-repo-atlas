@@ -1,6 +1,6 @@
 # gd-vae/gd-vae
 
-⭐ 38 · TeX · GPL-2.0 · 推送 2026-04-25 · [GitHub](https://github.com/gd-vae/gd-vae) · [官网](https://web.atzberger.org) · 组织维护
+⭐ 37 · TeX · GPL-2.0 · 推送 2026-04-25 · [GitHub](https://github.com/gd-vae/gd-vae) · [官网](https://web.atzberger.org) · 组织维护
 
 **学习非线性动力学嵌入的几何动态变分自编码器库**
 
@@ -45,12 +45,12 @@ GD-VAEs（Geometric Dynamic Variational Autoencoders）是一套面向非线性�
 ```mermaid
 xychart-beta
     title "gd-vae/gd-vae 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-10-30 38 → 2026-12-02 38（+0）
+2026-10-31 38 → 2026-12-03 37（-1）
 
 
 ---

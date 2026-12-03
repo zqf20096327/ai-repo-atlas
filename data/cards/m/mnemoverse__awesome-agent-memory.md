@@ -1,6 +1,6 @@
 # mnemoverse/awesome-agent-memory
 
-⭐ 68 · CC0-1.0 · 推送 2026-11-30 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 个人维护
+⭐ 69 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 个人维护
 
 **AI agent 记忆系统、框架、基准与研究的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mnemoverse/awesome-agent-memory 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 56 --> 69
-    line [65, 57, 66, 67, 68, 68]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 56 --> 70
+    line [65, 57, 66, 67, 68, 69]
 ```
 
-2026-10-30 65 → 2026-12-02 68（+3）
+2026-10-31 65 → 2026-12-03 69（+4）
 
 
 ---

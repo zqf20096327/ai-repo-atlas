@@ -1,6 +1,6 @@
 # lancedb/lerobot-lancedb
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/lancedb/lerobot-lancedb) · [官网](https://lancedb.github.io/lerobot-lancedb/) · 组织维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lancedb/lerobot-lancedb) · [官网](https://lancedb.github.io/lerobot-lancedb/) · 组织维护
 
 **把 LeRobot 机器人数据集转为 Lance 格式并直接训练的加载器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lancedb/lerobot-lancedb 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-13", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-13", "2026-11-28", "2026-12-03"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-10-30 30 → 2026-12-02 33（+3）
+2026-10-31 30 → 2026-12-03 33（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lektohq/lekto
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/lektohq/lekto) · [官网](https://lekto.dev) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/lektohq/lekto) · [官网](https://lekto.dev) · 个人维护
 
 **自托管文档管理系统：OCR 归档文档并提供可解释检索与 AI 客户端接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lektohq/lekto 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-02"]
+    title "lektohq/lekto 星数(近 3 点)"
+    x-axis ["2026-11-13", "2026-12-02", "2026-12-03"]
     y-axis "stars" 4 --> 11
-    line [5, 10]
+    line [5, 10, 10]
 ```
 
-2026-11-13 5 → 2026-12-02 10（+5）
+2026-11-13 5 → 2026-12-03 10（+5）
 
 
 ---

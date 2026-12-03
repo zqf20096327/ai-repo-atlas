@@ -1,6 +1,6 @@
 # dashenbibi/tutorial-generator
 
-⭐ 16 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dashenbibi/tutorial-generator) · 个人维护 · 中文 README
+⭐ 17 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dashenbibi/tutorial-generator) · 个人维护 · 中文 README
 
 **AI Skill：从任意 URL 自动生成带截图与 TTS 解说的图文/视频教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dashenbibi/tutorial-generator 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-10-30 15 → 2026-12-02 16（+1）
+2026-10-31 15 → 2026-12-03 17（+2）
 
 
 ---

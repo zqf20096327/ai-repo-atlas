@@ -1,6 +1,6 @@
 # aimacode/aima-scala
 
-⭐ 90 · Scala · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aimacode/aima-scala) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 90 · Scala · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-scala) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **《人工智能：现代方法》书中算法的 Scala 教学实现**
 
@@ -45,12 +45,12 @@ aimacode 系列的 Scala 分支，将 Russell 与 Norvig 教材（第 3/4 版）
 ```mermaid
 xychart-beta
     title "aimacode/aima-scala 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-30 90 → 2026-12-02 90（+0）
+2026-11-30 90 → 2026-12-03 90（+0）
 
 
 ---

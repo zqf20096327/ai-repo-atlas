@@ -1,6 +1,6 @@
 # diningphil/mlwiz
 
-⭐ 16 · Python · BSD-3-Clause · 推送 2026-11-24 · [GitHub](https://github.com/diningphil/mlwiz) · 个人维护
+⭐ 16 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/diningphil/mlwiz) · 个人维护
 
 **ML 研究实验框架：用 YAML 配置复现模型选择与风险评估**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diningphil/mlwiz 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-30 16 → 2026-12-02 16（+0）
+2026-10-31 16 → 2026-12-03 16（+0）
 
 
 ---

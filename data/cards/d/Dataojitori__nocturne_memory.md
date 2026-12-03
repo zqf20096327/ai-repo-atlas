@@ -1,6 +1,6 @@
 # Dataojitori/nocturne_memory
 
-⭐ 1,440 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Dataojitori/nocturne_memory) · [官网](https://misaligned.top/memory) · 个人维护 · 中文 README
+⭐ 1,443 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Dataojitori/nocturne_memory) · [官网](https://misaligned.top/memory) · 个人维护 · 中文 README
 
 **给 MCP Agent 提供可回滚、可视化的长期记忆服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dataojitori/nocturne_memory 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 1405 --> 1443
-    line [1412, 1408, 1425, 1426, 1427, 1428, 1434, 1437, 1435, 1437, 1440]
+    title "Dataojitori/nocturne_memory 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 1405 --> 1446
+    line [1412, 1408, 1425, 1426, 1427, 1428, 1434, 1437, 1435, 1437, 1440, 1443]
 ```
 
-2026-10-30 1,412 → 2026-12-02 1,440（+28）
+2026-10-31 1,412 → 2026-12-03 1,443（+31）
 
 
 ---

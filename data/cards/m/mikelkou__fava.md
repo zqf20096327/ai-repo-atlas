@@ -45,12 +45,12 @@ FAVA 基于 Variational Autoencoder 从单细胞 RNA 测序（scRNA-seq）、蛋
 ```mermaid
 xychart-beta
     title "mikelkou/fava 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-10-30 43 → 2026-12-02 43（+0）
+2026-10-31 43 → 2026-12-03 43（+0）
 
 
 ---

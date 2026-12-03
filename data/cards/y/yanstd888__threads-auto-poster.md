@@ -1,6 +1,6 @@
 # yanstd888/threads-auto-poster
 
-⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/yanstd888/threads-auto-poster) · [官网](https://threads.aiclub.ai.id/) · 个人维护
+⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/yanstd888/threads-auto-poster) · [官网](https://threads.aiclub.ai.id/) · 个人维护
 
 **自托管的 Threads 排程发布台，带可选 AI 草稿与人工审批**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanstd888/threads-auto-poster 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-12-02"]
+    title "yanstd888/threads-auto-poster 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-12-03"]
     y-axis "stars" 34 --> 64
-    line [38, 47, 36, 61, 62, 61, 61]
+    line [47, 36, 61, 62, 61, 62]
 ```
 
-2026-10-30 38 → 2026-12-02 61（+23）
+2026-10-31 47 → 2026-12-03 62（+15）
 
 
 ---

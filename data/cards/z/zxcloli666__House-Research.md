@@ -1,6 +1,6 @@
 # zxcloli666/House-Research
 
-⭐ 25 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/zxcloli666/House-Research) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/zxcloli666/House-Research) · 个人维护 · 中文 README
 
 **自动化房产挂牌监控：抓取 Avito/ЦИАН 并由 AI 分析推送 Telegram**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zxcloli666/House-Research 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 23, 24, 25, 25]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 23, 24, 25, 26]
 ```
 
-2026-10-30 23 → 2026-12-02 25（+2）
+2026-10-31 23 → 2026-12-03 26（+3）
 
 
 ---

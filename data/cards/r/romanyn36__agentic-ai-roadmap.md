@@ -1,6 +1,6 @@
 # romanyn36/agentic-ai-roadmap
 
-⭐ 139 · MIT · 推送 2026-08-21 · [GitHub](https://github.com/romanyn36/agentic-ai-roadmap) · [官网](https://1toskill.com/roadmap/ai-engineer) · 个人维护
+⭐ 138 · MIT · 推送 2026-08-21 · [GitHub](https://github.com/romanyn36/agentic-ai-roadmap) · [官网](https://1toskill.com/roadmap/ai-engineer) · 个人维护
 
 **AI 工程师学习路线图：从 Python/数学到 Agentic AI 部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "romanyn36/agentic-ai-roadmap 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 137 --> 140
+    line [139, 138]
 ```
 
-2026-10-30 139 → 2026-12-02 139（+0）
+2026-10-31 139 → 2026-12-03 138（-1）
 
 
 ---

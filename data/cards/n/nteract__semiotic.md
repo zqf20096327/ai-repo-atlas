@@ -1,6 +1,6 @@
 # nteract/semiotic
 
-⭐ 2,719 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
+⭐ 2,721 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/nteract/semiotic) · [官网](https://semiotic.nteract.io) · 组织维护
 
 **面向 AI 辅助开发的 React 数据可视化库**
 
@@ -47,12 +47,12 @@ Semiotic 是一个 React 数据可视化库，覆盖 XY、分类、网络、地�
 ```mermaid
 xychart-beta
     title "nteract/semiotic 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 2715 --> 2720
-    line [2717, 2716, 2717, 2716, 2718, 2719, 2719]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 2715 --> 2722
+    line [2717, 2716, 2717, 2716, 2718, 2719, 2721]
 ```
 
-2026-10-30 2,717 → 2026-12-02 2,719（+2）
+2026-10-31 2,717 → 2026-12-03 2,721（+4）
 
 
 ---

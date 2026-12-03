@@ -42,12 +42,12 @@ DNIKit（Data and Network Introspection Kit）是 Apple 维护的 Python 工具�
 ```mermaid
 xychart-beta
     title "apple/dnikit 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 77 --> 80
     line [79, 78, 79, 79]
 ```
 
-2026-10-30 79 → 2026-12-02 79（+0）
+2026-10-31 79 → 2026-12-03 79（+0）
 
 
 ---

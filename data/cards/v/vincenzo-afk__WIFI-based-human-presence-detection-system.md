@@ -1,6 +1,6 @@
 # vincenzo-afk/WIFI-based-human-presence-detection-system
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/vincenzo-afk/WIFI-based-human-presence-detection-system) · 个人维护
 
 **基于 WiFi CSI 的人体存在/区域/活动检测实时仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vincenzo-afk/WIFI-based-human-presence-detection-system 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 42 --> 47
-    line [45, 43, 46, 46]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 42 --> 48
+    line [45, 43, 46, 47]
 ```
 
-2026-10-30 45 → 2026-12-02 46（+1）
+2026-10-31 45 → 2026-12-03 47（+2）
 
 
 ---

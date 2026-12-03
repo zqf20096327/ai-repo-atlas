@@ -1,6 +1,6 @@
 # DiveWind/soul-agent
 
-⭐ 36 · Python · 推送 2026-04-28 · [GitHub](https://github.com/DiveWind/soul-agent) · 个人维护 · 中文 README
+⭐ 35 · Python · 推送 2026-04-28 · [GitHub](https://github.com/DiveWind/soul-agent) · 个人维护 · 中文 README
 
 **为 OpenClaw agent 提供人格、心跳日常与关系记忆的技能包**
 
@@ -46,12 +46,12 @@ OpenClaw 技能包，让宿主 agent 具备持续运行状态：双层心跳引�
 ```mermaid
 xychart-beta
     title "DiveWind/soul-agent 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 34 --> 37
+    line [36, 35]
 ```
 
-2026-10-30 36 → 2026-12-02 36（+0）
+2026-10-31 36 → 2026-12-03 35（-1）
 
 
 ---

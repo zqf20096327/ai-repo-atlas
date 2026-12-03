@@ -1,6 +1,6 @@
 # artarasov/zenmoney-mcp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/artarasov/zenmoney-mcp) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-09-04 · [GitHub](https://github.com/artarasov/zenmoney-mcp) · 个人维护
 
 **ZenMoney 个人理财 MCP 服务器，供 Claude 等客户端操作账目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "artarasov/zenmoney-mcp 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-10-30 19 → 2026-12-02 21（+2）
+2026-10-31 19 → 2026-12-03 22（+3）
 
 
 ---

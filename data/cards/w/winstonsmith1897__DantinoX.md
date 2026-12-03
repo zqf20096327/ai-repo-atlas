@@ -48,12 +48,12 @@ JAX/Flax NNX 实现的 Transformer 训练与生成库：将模型骨干（MHA/GQ
 ```mermaid
 xychart-beta
     title "winstonsmith1897/DantinoX 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

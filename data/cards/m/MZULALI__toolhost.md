@@ -1,6 +1,6 @@
 # MZULALI/toolhost
 
-⭐ 26 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/MZULALI/toolhost) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/MZULALI/toolhost) · 个人维护
 
 **让 LLM 在运行时自写并调用工具的 Node.js 宿主库**
 
@@ -46,12 +46,12 @@ TypeScript 库，向模型提供 create_tool 等 5 个内置工具：模型提�
 ```mermaid
 xychart-beta
     title "MZULALI/toolhost 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 21 --> 27
-    line [22, 24, 25, 26, 26]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 21 --> 29
+    line [22, 24, 25, 26, 28]
 ```
 
-2026-10-30 22 → 2026-12-02 26（+4）
+2026-10-31 22 → 2026-12-03 28（+6）
 
 
 ---

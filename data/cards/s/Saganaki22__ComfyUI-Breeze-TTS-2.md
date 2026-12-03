@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-Breeze-TTS-2
 
-⭐ 161 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Saganaki22/ComfyUI-Breeze-TTS-2) · [官网](https://huggingface.co/drbaph/Breeze-TTS-2-comfyui) · 个人维护 · 中文 README
+⭐ 164 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Saganaki22/ComfyUI-Breeze-TTS-2) · [官网](https://huggingface.co/drbaph/Breeze-TTS-2-comfyui) · 个人维护 · 中文 README
 
 **ComfyUI 的 Breeze TTS 2 语音合成节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saganaki22/ComfyUI-Breeze-TTS-2 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 95 --> 167
-    line [137, 138, 140, 101, 153, 154, 156, 158, 159, 160, 161, 161]
+    title "Saganaki22/ComfyUI-Breeze-TTS-2 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 95 --> 170
+    line [138, 140, 101, 153, 154, 156, 158, 159, 160, 161, 164]
 ```
 
-2026-10-30 137 → 2026-12-02 161（+24）
+2026-10-31 138 → 2026-12-03 164（+26）
 
 
 ---

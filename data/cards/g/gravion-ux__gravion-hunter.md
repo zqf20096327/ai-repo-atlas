@@ -1,6 +1,6 @@
 # gravion-ux/gravion-hunter
 
-⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/gravion-ux/gravion-hunter) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/gravion-ux/gravion-hunter) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向授权赏金猎人的自主漏洞挖掘 agent 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gravion-ux/gravion-hunter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-03"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-25 4 → 2026-12-02 5（+1）
+2026-11-25 4 → 2026-12-03 5（+1）
 
 
 ---

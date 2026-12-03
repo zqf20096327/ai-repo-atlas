@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "alinturatpx-dotcom/LightShotTranslate 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "alinturatpx-dotcom/LightShotTranslate 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 4 --> 8
-    line [5, 6, 5, 7, 7]
+    line [6, 5, 7, 7]
 ```
 
-2026-10-30 5 → 2026-12-02 7（+2）
+2026-10-31 6 → 2026-12-03 7（+1）
 
 
 ---

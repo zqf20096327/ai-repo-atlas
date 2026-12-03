@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jonathan-Pearce/calibration-toolbox 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-10-30 76 → 2026-12-02 76（+0）
+2026-10-31 76 → 2026-12-03 76（+0）
 
 
 ---

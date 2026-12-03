@@ -1,6 +1,6 @@
 # ccmdi/osintbench
 
-⭐ 14 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/ccmdi/osintbench) · [官网](https://osintbench.org) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ccmdi/osintbench) · [官网](https://osintbench.org) · 个人维护
 
 **评估 LLM 执行 OSINT 任务的基准工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ccmdi/osintbench 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-03"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-10-30 11 → 2026-12-02 14（+3）
+2026-10-31 11 → 2026-12-03 14（+3）
 
 
 ---

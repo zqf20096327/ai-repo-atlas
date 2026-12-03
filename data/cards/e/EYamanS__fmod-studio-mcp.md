@@ -1,6 +1,6 @@
 # EYamanS/fmod-studio-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/EYamanS/fmod-studio-mcp) · [官网](https://pypi.org/project/fmod-studio-mcp/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/EYamanS/fmod-studio-mcp) · [官网](https://pypi.org/project/fmod-studio-mcp/) · 个人维护
 
 **供 AI agent 实时操控 FMOD Studio 音频制作的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EYamanS/fmod-studio-mcp 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 14 --> 18
-    line [17, 15, 17, 16, 17, 17]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 14 --> 19
+    line [17, 15, 17, 16, 17, 18]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # gustavodiasdev/mcpx-cli
 
-⭐ 12 · TypeScript · MIT · 推送 2026-02-06 · [GitHub](https://github.com/gustavodiasdev/mcpx-cli) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-02-06 · [GitHub](https://github.com/gustavodiasdev/mcpx-cli) · 个人维护
 
 **统一配置 MCP 服务器并同步到各 AI CLI 的命令行工具**
 
@@ -45,12 +45,12 @@ Node.js/TypeScript 编写的交互式 CLI：以单个 .mcpx.json 文件作为项
 ```mermaid
 xychart-beta
     title "gustavodiasdev/mcpx-cli 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

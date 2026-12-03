@@ -1,6 +1,6 @@
 # codedb-io/codedb-lens
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/codedb-io/codedb-lens) · [官网](https://app.codedb.com.br/lens?utm_source=github&utm_medium=repo) · 组织维护
+⭐ 8 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/codedb-io/codedb-lens) · [官网](https://app.codedb.com.br/lens?utm_source=github&utm_medium=repo) · 组织维护
 
 **SQL Server 与 PostgreSQL 只读健康检查 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "codedb-io/codedb-lens 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-11-08", "2026-12-03"]
     y-axis "stars" 2 --> 9
     line [3, 8, 8]
 ```
 
-2026-10-28 3 → 2026-12-02 8（+5）
+2026-10-29 3 → 2026-12-03 8（+5）
 
 
 ---

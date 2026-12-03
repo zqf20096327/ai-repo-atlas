@@ -1,6 +1,6 @@
 # ldbumble/taskuary
 
-⭐ 155 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
+⭐ 155 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
 **本地运行的 AI 收件箱工作台：代理代办，用户审批后发出**
 
@@ -44,13 +44,13 @@ Taskuary 把邮件（Gmail/Outlook）、聊天（Slack/Teams/WhatsApp/Telegram�
 
 ```mermaid
 xychart-beta
-    title "ldbumble/taskuary 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-02"]
+    title "ldbumble/taskuary 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-18", "2026-11-19", "2026-11-26", "2026-11-27", "2026-12-03"]
     y-axis "stars" 140 --> 156
-    line [144, 143, 141, 148, 149, 150, 151, 152, 154, 155, 155]
+    line [143, 141, 148, 149, 150, 151, 152, 154, 155, 155]
 ```
 
-2026-10-30 144 → 2026-12-02 155（+11）
+2026-10-31 143 → 2026-12-03 155（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # UCAS-GYX/YouTube-GDD
 
-⭐ 42 · Python · Apache-2.0 · 推送 2025-12-12 · [GitHub](https://github.com/UCAS-GYX/YouTube-GDD) · 组织维护
+⭐ 43 · Python · Apache-2.0 · 推送 2025-12-12 · [GitHub](https://github.com/UCAS-GYX/YouTube-GDD) · 组织维护
 
 **枪支检测数据集 YouTube-GDD：5000 图、16064 枪支标注**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "UCAS-GYX/YouTube-GDD 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 40 --> 43
-    line [42, 41, 42, 42]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 40 --> 44
+    line [42, 41, 42, 43]
 ```
 
-2026-10-30 42 → 2026-12-02 42（+0）
+2026-10-31 42 → 2026-12-03 43（+1）
 
 
 ---

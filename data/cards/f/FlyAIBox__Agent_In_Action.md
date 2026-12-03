@@ -1,6 +1,6 @@
 # FlyAIBox/Agent_In_Action
 
-⭐ 217 · Jupyter Notebook · MIT · 推送 2026-01-23 · [GitHub](https://github.com/FlyAIBox/Agent_In_Action) · [官网](https://u.geekbang.org/subject/intro/1010961&utm_source=jksj-AgenticAI-jksjznty-1124&utm_content=jksj-AgenticAI-jksjznty-1124&utm_term=jksj-AgenticAI-jksjznty-1124?utm_term=pc_interstitial_2063) · 个人维护 · 中文 README
+⭐ 218 · Jupyter Notebook · MIT · 推送 2026-01-23 · [GitHub](https://github.com/FlyAIBox/Agent_In_Action) · [官网](https://u.geekbang.org/subject/intro/1010961&utm_source=jksj-AgenticAI-jksjznty-1124&utm_content=jksj-AgenticAI-jksjznty-1124&utm_term=jksj-AgenticAI-jksjznty-1124?utm_term=pc_interstitial_2063) · 个人维护 · 中文 README
 
 **面向中高级学习者的企业级 AI 智能体实战课程（6 个项目）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FlyAIBox/Agent_In_Action 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 204 --> 218
-    line [207, 205, 212, 214, 215, 216, 217, 217]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 204 --> 219
+    line [207, 205, 212, 214, 215, 216, 217, 218]
 ```
 
-2026-10-30 207 → 2026-12-02 217（+10）
+2026-10-31 207 → 2026-12-03 218（+11）
 
 
 ---

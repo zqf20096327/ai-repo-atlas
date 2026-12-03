@@ -1,6 +1,6 @@
 # google-deepmind/regress-lm
 
-⭐ 371 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google-deepmind/regress-lm) · 组织维护
+⭐ 372 · Python · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/google-deepmind/regress-lm) · 组织维护
 
 **序列到序列数值预测库：从可分词输入预测浮点数**
 
@@ -44,13 +44,13 @@ DeepMind 开源的机器学习库，实现 sequence-to-sequence 数值回归：�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/regress-lm 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 365 --> 372
-    line [367, 368, 366, 368, 370, 371, 371]
+    title "google-deepmind/regress-lm 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 365 --> 373
+    line [368, 366, 368, 370, 371, 372]
 ```
 
-2026-10-30 367 → 2026-12-02 371（+4）
+2026-10-31 368 → 2026-12-03 372（+4）
 
 
 ---

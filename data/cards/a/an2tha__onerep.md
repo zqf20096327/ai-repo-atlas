@@ -1,6 +1,6 @@
 # an2tha/onerep
 
-⭐ 79 · TypeScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/an2tha/onerep) · [官网](https://www.onerep.life) · 个人维护
+⭐ 80 · TypeScript · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/an2tha/onerep) · [官网](https://www.onerep.life) · 个人维护
 
 **自托管可用的个人健身与营养追踪应用，带 AI 教练**
 
@@ -45,12 +45,12 @@ OneRep 是开源个人健身应用，覆盖 Web、PWA、iOS 与 Android。核心
 ```mermaid
 xychart-beta
     title "an2tha/onerep 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 72 --> 80
-    line [75, 74, 73, 77, 78, 79, 79]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 72 --> 81
+    line [75, 74, 73, 77, 78, 79, 80]
 ```
 
-2026-10-30 75 → 2026-12-02 79（+4）
+2026-10-31 75 → 2026-12-03 80（+5）
 
 
 ---

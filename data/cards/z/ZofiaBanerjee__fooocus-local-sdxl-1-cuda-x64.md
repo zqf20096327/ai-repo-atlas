@@ -1,6 +1,6 @@
 # ZofiaBanerjee/fooocus-local-sdxl-1-cuda-x64
 
-⭐ 188 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZofiaBanerjee/fooocus-local-sdxl-1-cuda-x64) · 个人维护
+⭐ 185 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZofiaBanerjee/fooocus-local-sdxl-1-cuda-x64) · 个人维护
 
 **Fooocus SDXL 一键 Windows 便携整合包，本地生成图像**
 
@@ -40,6 +40,18 @@
 > L13: **Fooocus Local Studio SDXL 1-Click Portable** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distrib
 > L18: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZofiaBanerjee/fooocus-local-sdxl-1-cuda-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 184 --> 189
+    line [188, 185]
+```
+
+2026-12-02 188 → 2026-12-03 185（-3）
 
 
 ---

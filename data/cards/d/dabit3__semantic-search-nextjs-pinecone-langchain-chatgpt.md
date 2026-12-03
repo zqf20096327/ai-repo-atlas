@@ -1,6 +1,6 @@
 # dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt
 
-⭐ 760 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt) · 个人维护
+⭐ 761 · TypeScript · 推送 2026-02-26 · [GitHub](https://github.com/dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt) · 个人维护
 
 **Next.js 语义搜索入门模板：文本向量化入 Pinecone 后可查询**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "dabit3/semantic-search-nextjs-pinecone-langchain-chatgpt 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 759 --> 761
-    line [760, 760]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 759 --> 762
+    line [760, 761]
 ```
 
-2026-10-30 760 → 2026-12-02 760（+0）
+2026-10-31 760 → 2026-12-03 761（+1）
 
 
 ---

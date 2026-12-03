@@ -1,6 +1,6 @@
 # jifengshandian/easyeda-ai-assistant
 
-⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/jifengshandian/easyeda-ai-assistant) · [官网](https://github.com/jifengshandian/easyeda-ai-assistant) · 个人维护 · 中文 README
+⭐ 99 · TypeScript · Apache-2.0 · 推送 2026-03-13 · [GitHub](https://github.com/jifengshandian/easyeda-ai-assistant) · [官网](https://github.com/jifengshandian/easyeda-ai-assistant) · 个人维护 · 中文 README
 
 **嘉立创 EDA Pro 原理图 AI 审查对话插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jifengshandian/easyeda-ai-assistant 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03"]
     y-axis "stars" 97 --> 101
-    line [98, 99, 98, 99, 100, 100]
+    line [98, 99, 98, 99, 100, 99]
 ```
 
-2026-10-30 98 → 2026-12-02 100（+2）
+2026-10-31 98 → 2026-12-03 99（+1）
 
 
 ---

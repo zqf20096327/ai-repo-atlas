@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/EmoReward
 
-⭐ 42 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/Tencent-Hunyuan/EmoReward) · [官网](https://emoreward-project.github.io/) · 组织维护 · 中文 README
+⭐ 43 · Python · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/Tencent-Hunyuan/EmoReward) · [官网](https://emoreward-project.github.io/) · 组织维护 · 中文 README
 
 **情感视频生成 RL 的自进化奖励校准机制官方实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/EmoReward 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 37 --> 43
-    line [38, 40, 41, 42, 42]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-18", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 37 --> 44
+    line [38, 40, 41, 42, 43]
 ```
 
-2026-11-08 38 → 2026-12-02 42（+4）
+2026-11-08 38 → 2026-12-03 43（+5）
 
 
 ---

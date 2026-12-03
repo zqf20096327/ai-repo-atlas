@@ -1,6 +1,6 @@
 # sinedied/mini-scraper
 
-⭐ 56 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/sinedied/mini-scraper) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-07-31 · [GitHub](https://github.com/sinedied/mini-scraper) · 个人维护
 
 **给掌机模拟器 ROM 抓取盒绘封面的 CLI 工具，可选 AI 匹配**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sinedied/mini-scraper 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 55, 56, 56]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 54 --> 58
+    line [55, 56, 55, 56, 57]
 ```
 
-2026-10-30 55 → 2026-12-02 56（+1）
+2026-10-31 55 → 2026-12-03 57（+2）
 
 
 ---

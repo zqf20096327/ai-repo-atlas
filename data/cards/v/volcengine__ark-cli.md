@@ -1,6 +1,6 @@
 # volcengine/ark-cli
 
-⭐ 155 · jq · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/volcengine/ark-cli) · [官网](https://console.volcengine.com/ark/region:cn-beijing/arkcli) · 组织维护 · 中文 README
+⭐ 157 · jq · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/volcengine/ark-cli) · [官网](https://console.volcengine.com/ark/region:cn-beijing/arkcli) · 组织维护 · 中文 README
 
 **把火山方舟能力接入终端与本地 AI Agent 的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "volcengine/ark-cli 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 146 --> 156
-    line [148, 147, 148, 149, 151, 152, 153, 154, 155, 155]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 146 --> 158
+    line [148, 147, 148, 149, 151, 152, 153, 154, 155, 157]
 ```
 
-2026-10-30 148 → 2026-12-02 155（+7）
+2026-10-31 148 → 2026-12-03 157（+9）
 
 
 ---

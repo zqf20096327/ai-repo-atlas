@@ -45,12 +45,12 @@ TypeScript 编写的 Model Context Protocol 服务器，通过 stdio JSON-RPC �
 ```mermaid
 xychart-beta
     title "techsaurabh-394/mcp-notes-server 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 3（+0）
 
 
 ---

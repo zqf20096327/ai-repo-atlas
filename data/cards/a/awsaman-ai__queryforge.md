@@ -1,6 +1,6 @@
 # awsaman-ai/queryforge
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/awsaman-ai/queryforge) · [官网](https://queryforge-service.amtry.in) · 个人维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/awsaman-ai/queryforge) · [官网](https://queryforge-service.amtry.in) · 个人维护
 
 **自然语言转安全查询的库：LLM 填 AST，确定性编译为 SQL/Mongo 等**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "awsaman-ai/queryforge 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03"]
     y-axis "stars" 14 --> 17
     line [16, 15, 16, 15, 15]
 ```
 
-2026-10-30 16 → 2026-12-02 15（-1）
+2026-10-31 16 → 2026-12-03 15（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # IchimaruGin728/Gins-Blog
 
-⭐ 42 · Astro · MIT · 推送 2026-05-17 · [GitHub](https://github.com/IchimaruGin728/Gins-Blog) · [官网](https://blog.ichimarugin728.com) · 个人维护 · 中文 README
+⭐ 43 · Astro · MIT · 推送 2026-05-17 · [GitHub](https://github.com/IchimaruGin728/Gins-Blog) · [官网](https://blog.ichimarugin728.com) · 个人维护 · 中文 README
 
 **部署在 Cloudflare 边缘的博客平台，含 AI 语义搜索与 MCP 接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IchimaruGin728/Gins-Blog 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 39 --> 43
-    line [41, 40, 42, 41, 42, 42]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 39 --> 44
+    line [41, 40, 42, 41, 42, 43]
 ```
 
-2026-10-30 41 → 2026-12-02 42（+1）
+2026-10-31 41 → 2026-12-03 43（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # soulvon/BuddyRelay
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/soulvon/BuddyRelay) · [官网](https://open-vsx.org/extension/soulvon/buddy-relay) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/soulvon/BuddyRelay) · [官网](https://open-vsx.org/extension/soulvon/buddy-relay) · 个人维护 · 中文 README
 
 **CodeBuddy IDE 多账号管理与无感切号扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "soulvon/BuddyRelay 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-02 3（+0）
+2026-11-28 3 → 2026-12-03 3（+0）
 
 
 ---

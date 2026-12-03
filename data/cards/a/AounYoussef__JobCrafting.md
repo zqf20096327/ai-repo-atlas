@@ -1,6 +1,6 @@
 # AounYoussef/JobCrafting
 
-⭐ 13 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/AounYoussef/JobCrafting) · [官网](https://jobcrafting.vercel.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-07-02 · [GitHub](https://github.com/AounYoussef/JobCrafting) · [官网](https://jobcrafting.vercel.app) · 个人维护
 
 **AI 职业匹配平台：帮用户找到契合技能与价值观的工作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AounYoussef/JobCrafting 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-12-03"]
     y-axis "stars" 11 --> 15
-    line [14, 12, 13, 13]
+    line [14, 12, 13, 12]
 ```
 
-2026-10-30 14 → 2026-12-02 13（-1）
+2026-10-31 14 → 2026-12-03 12（-2）
 
 
 ---

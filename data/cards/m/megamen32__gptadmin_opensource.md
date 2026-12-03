@@ -1,6 +1,6 @@
 # megamen32/gptadmin_opensource
 
-⭐ 11 · Go · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/megamen32/gptadmin_opensource) · [官网](https://became.bezrabotnyi.com) · 个人维护
+⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/megamen32/gptadmin_opensource) · [官网](https://became.bezrabotnyi.com) · 个人维护
 
 **自托管 MCP hub：让多种 AI 助手统一控制服务器基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "megamen32/gptadmin_opensource 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 9 --> 12
     line [11, 10, 11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

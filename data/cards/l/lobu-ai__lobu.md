@@ -1,6 +1,6 @@
 # lobu-ai/lobu
 
-⭐ 240 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
+⭐ 240 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
 
 **给 AI Agent 提供共享工具、记忆与自动化的自托管数据层**
 
@@ -40,6 +40,18 @@ Lobu 以 MCP 服务器的形式为已有 Agent（Claude Code、ChatGPT、Codex�
 > L94: Instead of every agent rebuilding the same state through per-session tool calls, Lobu runs a shared data layer:
 > L98: - **Use from any agent.** Authorized MCP clients read and contribute to the same organizational state according to 
 > L48: The same MCP endpoint works with **Claude Code, Codex, OpenCode, Antigravity, ChatGPT, Claude Desktop, Cursor**, an
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lobu-ai/lobu 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 239 --> 241
+    line [240, 240]
+```
+
+2026-12-02 240 → 2026-12-03 240（+0）
 
 
 ---

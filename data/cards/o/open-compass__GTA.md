@@ -1,6 +1,6 @@
 # open-compass/GTA
 
-⭐ 153 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/open-compass/GTA) · 组织维护
+⭐ 154 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/open-compass/GTA) · 组织维护
 
 **通用工具智能体基准与评测框架，覆盖原子调用到开放式工作流**
 
@@ -45,13 +45,13 @@ GTA-2 是面向通用工具智能体的基准与评测套件，包含两部分�
 
 ```mermaid
 xychart-beta
-    title "open-compass/GTA 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    title "open-compass/GTA 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 152 --> 155
-    line [153, 154, 153]
+    line [153, 154, 153, 154]
 ```
 
-2026-10-30 153 → 2026-12-02 153（+0）
+2026-10-31 153 → 2026-12-03 154（+1）
 
 
 ---

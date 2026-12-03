@@ -1,6 +1,6 @@
 # zaqisilverano/agentmind
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/zaqisilverano/agentmind) · [官网](https://agentmind.zaqi.build) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **输入一个想法，五个 agent 协作生成可编辑导出的 3D 思维图**
 
@@ -11,7 +11,7 @@ Web 端头脑风暴工具：用户输入想法后由 LLM 拆解为分支与子�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

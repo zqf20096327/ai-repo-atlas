@@ -1,6 +1,6 @@
 # mahmoud20138/Tradecraft
 
-⭐ 19 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/mahmoud20138/Tradecraft) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/mahmoud20138/Tradecraft) · 个人维护
 
 **Claude Code 技能合集：169 个技能+5 个入口命令覆盖交易与开发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mahmoud20138/Tradecraft 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-14", "2026-11-29", "2026-12-03"]
     y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    line [17, 18, 19, 17]
 ```
 
-2026-10-30 17 → 2026-12-02 19（+2）
+2026-10-31 17 → 2026-12-03 17（+0）
 
 
 ---

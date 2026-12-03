@@ -1,6 +1,6 @@
 # ClaireMoonlit/codex-nvidia-proxy
 
-⭐ 30 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/ClaireMoonlit/codex-nvidia-proxy) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ClaireMoonlit/codex-nvidia-proxy) · 个人维护 · 中文 README
 
 **本地代理：让 Codex 使用 NVIDIA NIM 免费模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ClaireMoonlit/codex-nvidia-proxy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-10-30 30 → 2026-12-02 30（+0）
+2026-10-31 30 → 2026-12-03 30（+0）
 
 
 ---

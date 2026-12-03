@@ -1,6 +1,6 @@
 # kynoproj/kynomesh
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/kynoproj/kynomesh) · [官网](https://kyno.sh) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/kynoproj/kynomesh) · [官网](https://kyno.sh) · 组织维护
 
 **Kubernetes 原生的分布式多智能体编排平台（Agent Mesh）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kynoproj/kynomesh 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-03"]
     y-axis "stars" 23 --> 28
     line [25, 24, 25, 26, 27, 27]
 ```
 
-2026-10-30 25 → 2026-12-02 27（+2）
+2026-10-31 25 → 2026-12-03 27（+2）
 
 
 ---

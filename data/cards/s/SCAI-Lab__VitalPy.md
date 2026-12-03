@@ -1,6 +1,6 @@
 # SCAI-Lab/VitalPy
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/SCAI-Lab/VitalPy) · 组织维护
+⭐ 23 · Python · GPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/SCAI-Lab/VitalPy) · 组织维护
 
 **PPG 生命体征信号分析与特征提取库（400+ 特征）**
 
@@ -46,12 +46,12 @@ Python 3.9+ 编写的生命体征信号分析包，当前支持 PPG 信号预处
 ```mermaid
 xychart-beta
     title "SCAI-Lab/VitalPy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-10-30 24 → 2026-12-02 24（+0）
+2026-10-31 24 → 2026-12-03 23（-1）
 
 
 ---

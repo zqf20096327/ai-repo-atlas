@@ -1,6 +1,6 @@
 # anahitapouladi/credit-card-fraud-detection-random-forest
 
-⭐ 3 · Jupyter Notebook · 推送 2026-11-17 · [GitHub](https://github.com/anahitapouladi/credit-card-fraud-detection-random-forest) · [官网](https://www.kaggle.com/code/anahitapouladi/credit-card-fraud-detection-random-forest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **信用卡欺诈检测学习项目：对比随机森林与逻辑回归基线并分析阈值**
 

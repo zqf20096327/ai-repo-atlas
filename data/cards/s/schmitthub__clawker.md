@@ -1,6 +1,6 @@
 # schmitthub/clawker
 
-⭐ 59 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/schmitthub/clawker) · [官网](https://docs.clawker.dev) · 个人维护
+⭐ 60 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/schmitthub/clawker) · [官网](https://docs.clawker.dev) · 个人维护
 
 **在 Docker 容器中隔离运行 AI coding agent 的自托管 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "schmitthub/clawker 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-10-30 58 → 2026-12-02 59（+1）
+2026-10-31 58 → 2026-12-03 60（+2）
 
 
 ---

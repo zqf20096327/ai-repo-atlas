@@ -1,6 +1,6 @@
 # aimacode/aima-data
 
-⭐ 284 · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/aimacode/aima-data) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 284 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-data) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **为 AIMA 教材算法配套的数据文件集**
 
@@ -44,12 +44,12 @@ aima-data 是《人工智能：一种现代方法》（AIMA）教材算法配套
 ```mermaid
 xychart-beta
     title "aimacode/aima-data 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 283 --> 285
     line [284, 284]
 ```
 
-2026-11-30 284 → 2026-12-02 284（+0）
+2026-11-30 284 → 2026-12-03 284（+0）
 
 
 ---

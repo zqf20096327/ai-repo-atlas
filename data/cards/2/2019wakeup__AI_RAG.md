@@ -1,6 +1,6 @@
 # 2019wakeup/AI_RAG
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/2019wakeup/AI_RAG) · 组织维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/2019wakeup/AI_RAG) · 组织维护 · 中文 README
 
 **面向沥青路面养护材料的带证据引用与可信拒答知识库问答系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "2019wakeup/AI_RAG 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    title "2019wakeup/AI_RAG 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-12-02 4（+1）
+2026-11-27 3 → 2026-12-03 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-multicore
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
 **面向 Ascend NPU 开发者的 megakernel 编程框架**
 
@@ -46,12 +46,12 @@ HyperMulticore 是运行在华为 Ascend NPU 上的 megakernel 编程框架，�
 ```mermaid
 xychart-beta
     title "mindspore-ai/hyper-multicore 星数(近 10 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-03"]
     y-axis "stars" 9 --> 73
-    line [14, 15, 31, 52, 63, 66, 67, 68, 67, 67]
+    line [14, 15, 31, 52, 63, 66, 67, 68, 67, 68]
 ```
 
-2026-11-02 14 → 2026-12-02 67（+53）
+2026-11-02 14 → 2026-12-03 68（+54）
 
 
 ---

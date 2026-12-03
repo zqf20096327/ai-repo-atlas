@@ -1,6 +1,6 @@
 # 2sellyogurt/AI-CAD-Audit-System
 
-⭐ 17 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/2sellyogurt/AI-CAD-Audit-System) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/2sellyogurt/AI-CAD-Audit-System) · 个人维护 · 中文 README
 
 **面向建筑审查的施工图 AI 合规审图平台（GB 规范）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "2sellyogurt/AI-CAD-Audit-System 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 13, 15, 16, 17]
+    title "2sellyogurt/AI-CAD-Audit-System 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 12, 13, 15, 16, 17, 18]
 ```
 
-2026-10-30 10 → 2026-12-02 17（+7）
+2026-10-31 10 → 2026-12-03 18（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgriciDaniel/marketing-skill-pack
 
-⭐ 57 · HTML · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/marketing-skill-pack) · [官网](https://agricidaniel.com/blog/ai-marketing-automation-stack) · 个人维护
+⭐ 58 · HTML · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/marketing-skill-pack) · [官网](https://agricidaniel.com/blog/ai-marketing-automation-stack) · 个人维护
 
 **一条命令安装 AI 营销技能包（Claude Code 技能集合）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/marketing-skill-pack 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 50 --> 58
-    line [51, 52, 51, 53, 54, 57, 57]
+    title "AgriciDaniel/marketing-skill-pack 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 50 --> 59
+    line [52, 51, 53, 54, 57, 58]
 ```
 
-2026-10-30 51 → 2026-12-02 57（+6）
+2026-10-31 52 → 2026-12-03 58（+6）
 
 
 ---

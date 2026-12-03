@@ -1,6 +1,6 @@
 # holistic-ai/surface
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/holistic-ai/surface) · [官网](https://holistic-ai.github.io/surface/) · 组织维护
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/holistic-ai/surface) · [官网](https://holistic-ai.github.io/surface/) · 组织维护
 
 **本地扫描 AI 工具、站点、token 消耗与花费的终端仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "holistic-ai/surface 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-10-30 31 → 2026-12-02 31（+0）
+2026-10-31 31 → 2026-12-03 32（+1）
 
 
 ---

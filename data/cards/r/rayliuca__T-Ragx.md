@@ -1,6 +1,6 @@
 # rayliuca/T-Ragx
 
-⭐ 99 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/rayliuca/T-Ragx) · [官网](https://github.com/rayliuca/T-Ragx) · 个人维护
+⭐ 100 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/rayliuca/T-Ragx) · [官网](https://github.com/rayliuca/T-Ragx) · 个人维护
 
 **给译者的 RAG 增强机器翻译框架：LLM+翻译记忆产出译文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rayliuca/T-Ragx 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 98 --> 100
-    line [99, 99]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 98 --> 101
+    line [99, 100]
 ```
 
-2026-10-30 99 → 2026-12-02 99（+0）
+2026-10-31 99 → 2026-12-03 100（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pablo-reyes8/kimi-k3-pytorch
 
-⭐ 14 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/pablo-reyes8/kimi-k3-pytorch) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/pablo-reyes8/kimi-k3-pytorch) · 个人维护
 
 **纯 PyTorch 从零复现 Kimi K3 架构的研究实现与训练框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pablo-reyes8/kimi-k3-pytorch 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-29", "2026-12-03"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 14, 14]
+    line [14, 15, 14, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

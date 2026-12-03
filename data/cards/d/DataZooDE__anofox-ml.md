@@ -1,6 +1,6 @@
 # DataZooDE/anofox-ml
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/DataZooDE/anofox-ml) · 组织维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/DataZooDE/anofox-ml) · 组织维护
 
 **让 DuckDB 用户在 SQL 中按组拟合 196 个 scikit-learn 兼容模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DataZooDE/anofox-ml 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-11-13", "2026-12-03"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-10 3 → 2026-12-02 4（+1）
+2026-11-10 3 → 2026-12-03 4（+1）
 
 
 ---

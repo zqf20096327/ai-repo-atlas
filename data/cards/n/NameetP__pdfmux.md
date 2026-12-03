@@ -1,6 +1,6 @@
 # NameetP/pdfmux
 
-⭐ 89 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/NameetP/pdfmux) · [官网](https://pdfmux.com) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/NameetP/pdfmux) · [官网](https://pdfmux.com) · 个人维护
 
 **PDF 提取与自审计工具：为 RAG 管线提供带页级校验的文档解析**
 
@@ -45,13 +45,13 @@ pdfmux 是一个 Python/CLI 形式的 PDF 提取工具：按页面内容类型�
 
 ```mermaid
 xychart-beta
-    title "NameetP/pdfmux 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-26", "2026-12-02"]
+    title "NameetP/pdfmux 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 83 --> 90
-    line [86, 84, 86, 87, 88, 89]
+    line [86, 84, 86, 87, 88, 89, 89]
 ```
 
-2026-10-30 86 → 2026-12-02 89（+3）
+2026-10-31 86 → 2026-12-03 89（+3）
 
 
 ---

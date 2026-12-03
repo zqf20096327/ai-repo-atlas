@@ -1,6 +1,6 @@
 # ariel-frischer/autospec
 
-⭐ 150 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ariel-frischer/autospec) · [官网](https://ariel-frischer.github.io/autospec/) · 个人维护
+⭐ 150 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ariel-frischer/autospec) · [官网](https://ariel-frischer.github.io/autospec/) · 个人维护
 
 **给开发者的 spec→plan→tasks→implement 自动化 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ariel-frischer/autospec 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-22", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-22", "2026-11-23", "2026-12-03"]
     y-axis "stars" 146 --> 151
     line [147, 148, 149, 150, 150]
 ```
 
-2026-10-30 147 → 2026-12-02 150（+3）
+2026-10-31 147 → 2026-12-03 150（+3）
 
 
 ---

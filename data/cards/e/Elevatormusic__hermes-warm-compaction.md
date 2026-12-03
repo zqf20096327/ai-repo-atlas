@@ -1,6 +1,6 @@
 # Elevatormusic/hermes-warm-compaction
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Elevatormusic/hermes-warm-compaction) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Elevatormusic/hermes-warm-compaction) · 个人维护
 
 **为 Hermes Agent 提供热缓存上下文压缩的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Elevatormusic/hermes-warm-compaction 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 64 --> 80
-    line [68, 69, 65, 73, 74, 75, 76, 77, 78, 79]
+    title "Elevatormusic/hermes-warm-compaction 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 64 --> 81
+    line [68, 69, 65, 73, 74, 75, 76, 77, 78, 79, 80]
 ```
 
-2026-10-30 68 → 2026-12-02 79（+11）
+2026-10-31 68 → 2026-12-03 80（+12）
 
 
 ---

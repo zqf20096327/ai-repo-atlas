@@ -45,12 +45,12 @@ App Use 是一个 Python 库，用于连接 AI agent 与 iOS/Android 移动应�
 ```mermaid
 xychart-beta
     title "erickjtorres/app-use 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-10-30 69 → 2026-12-02 69（+0）
+2026-10-31 69 → 2026-12-03 69（+0）
 
 
 ---

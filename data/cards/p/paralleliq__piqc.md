@@ -1,6 +1,6 @@
 # paralleliq/piqc
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
 
 **Kubernetes 推理集群 GPU 浪费扫描器：一条命令找出闲置与错配**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "paralleliq/piqc 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-28", "2026-11-30", "2026-12-02"]
+    title "paralleliq/piqc 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 30 --> 33
-    line [32, 31, 32, 31]
+    line [32, 31, 32, 31, 31]
 ```
 
-2026-10-30 32 → 2026-12-02 31（-1）
+2026-10-31 32 → 2026-12-03 31（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cooperstruct/liveportrait-ai-face-animator-portable-webui-x64
 
-⭐ 167 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/cooperstruct/liveportrait-ai-face-animator-portable-webui-x64) · 个人维护
+⭐ 163 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/cooperstruct/liveportrait-ai-face-animator-portable-webui-x64) · 个人维护
 
 **Windows x64 便携版 LivePortrait 人脸动画本地 WebUI**
 
@@ -39,6 +39,18 @@ LivePortrait 人脸动画工具的 Windows 10/11 x64 免安装发行版，捆绑
 
 > L13: **LivePortrait AI Face Animator Portable** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distributio
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cooperstruct/liveportrait-ai-face-animator-portable-webui-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 162 --> 168
+    line [167, 163]
+```
+
+2026-12-02 167 → 2026-12-03 163（-4）
 
 
 ---

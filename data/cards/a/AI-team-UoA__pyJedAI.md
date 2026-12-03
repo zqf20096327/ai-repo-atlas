@@ -1,6 +1,6 @@
 # AI-team-UoA/pyJedAI
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-03-22 · [GitHub](https://github.com/AI-team-UoA/pyJedAI) · [官网](https://pyjedai.readthedocs.io) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-03-22 · [GitHub](https://github.com/AI-team-UoA/pyJedAI) · [官网](https://pyjedai.readthedocs.io) · 组织维护
 
 **面向实体消解的 Python 工作流库：清洗与匹配结构化数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-team-UoA/pyJedAI 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 102]
 ```
 
-2026-10-30 100 → 2026-12-02 101（+1）
+2026-10-31 100 → 2026-12-03 102（+2）
 
 
 ---

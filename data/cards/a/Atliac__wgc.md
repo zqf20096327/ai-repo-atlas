@@ -1,6 +1,6 @@
 # Atliac/wgc
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/Atliac/wgc) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Atliac/wgc) · 个人维护
 
 **面向 ML/CV 流程的 Windows 屏幕捕获 Rust 封装库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Atliac/wgc 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-10-30 10 → 2026-12-02 11（+1）
+2026-10-31 10 → 2026-12-03 11（+1）
 
 
 ---

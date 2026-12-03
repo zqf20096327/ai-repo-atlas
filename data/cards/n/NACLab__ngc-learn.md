@@ -1,6 +1,6 @@
 # NACLab/ngc-learn
 
-⭐ 216 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/NACLab/ngc-learn) · [官网](https://ngc-learn.readthedocs.io/en/latest/#) · 组织维护
+⭐ 216 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/NACLab/ngc-learn) · [官网](https://ngc-learn.readthedocs.io/en/latest/#) · 组织维护
 
 **面向计算神经科学与NeuroAI研究的生物可塑性神经网络仿真库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NACLab/ngc-learn 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-03"]
     y-axis "stars" 210 --> 217
     line [212, 211, 214, 215, 216, 216]
 ```
 
-2026-10-30 212 → 2026-12-02 216（+4）
+2026-10-31 212 → 2026-12-03 216（+4）
 
 
 ---

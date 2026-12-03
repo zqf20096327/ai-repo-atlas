@@ -1,6 +1,6 @@
 # SvReenen/Deskdrop
 
-⭐ 64 · Kotlin · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/SvReenen/Deskdrop) · [官网](https://svreenen.github.io/Deskdrop/) · 个人维护
+⭐ 65 · Kotlin · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/SvReenen/Deskdrop) · [官网](https://svreenen.github.io/Deskdrop/) · 个人维护
 
 **带本地/云端 AI 的 Android 隐私键盘（HeliBoard 分支）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SvReenen/Deskdrop 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 57 --> 65
-    line [59, 58, 59, 60, 61, 62, 61, 62, 64, 64]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 57 --> 66
+    line [59, 58, 59, 60, 61, 62, 61, 62, 64, 65]
 ```
 
-2026-10-30 59 → 2026-12-02 64（+5）
+2026-10-31 59 → 2026-12-03 65（+6）
 
 
 ---

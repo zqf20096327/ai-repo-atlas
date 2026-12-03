@@ -1,6 +1,6 @@
 # robertsLando/upscaler
 
-⭐ 13 · Python · 推送 2026-02-16 · [GitHub](https://github.com/robertsLando/upscaler) · 个人维护
+⭐ 12 · Python · 推送 2026-02-16 · [GitHub](https://github.com/robertsLando/upscaler) · 个人维护
 
 **基于 Real-ESRGAN 的图像放大工具，提供 Web API 与 UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robertsLando/upscaler 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-15", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-15", "2026-12-03"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    line [12, 13, 12]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

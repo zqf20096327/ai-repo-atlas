@@ -1,6 +1,6 @@
 # genlm/genlm-control
 
-⭐ 192 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/genlm/genlm-control) · [官网](https://genlm.org/genlm-control/) · 组织维护
+⭐ 193 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/genlm/genlm-control) · [官网](https://genlm.org/genlm-control/) · 组织维护
 
 **用可编程约束控制 LLM 文本生成的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "genlm/genlm-control 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 191 --> 193
-    line [192, 192]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 191 --> 194
+    line [192, 193]
 ```
 
-2026-10-30 192 → 2026-12-02 192（+0）
+2026-10-31 192 → 2026-12-03 193（+1）
 
 
 ---

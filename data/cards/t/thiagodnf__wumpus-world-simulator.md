@@ -1,6 +1,6 @@
 # thiagodnf/wumpus-world-simulator
 
-⭐ 52 · JavaScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/thiagodnf/wumpus-world-simulator) · [官网](https://thiagodnf.github.io/wumpus-world-simulator) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/thiagodnf/wumpus-world-simulator) · [官网](https://thiagodnf.github.io/wumpus-world-simulator) · 个人维护
 
 **用 JavaScript/HTML/CSS 实现的 Wumpus 世界模拟器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thiagodnf/wumpus-world-simulator 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-10-30 52 → 2026-12-02 52（+0）
+2026-10-31 52 → 2026-12-03 53（+1）
 
 
 ---

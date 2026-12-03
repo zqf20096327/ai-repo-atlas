@@ -1,6 +1,6 @@
 # BaseModelAI/cleora
 
-⭐ 547 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/BaseModelAI/cleora) · [官网](https://cleora.ai) · 组织维护
+⭐ 546 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/BaseModelAI/cleora) · [官网](https://cleora.ai) · 组织维护
 
 **在 CPU 上秒级生成图/超图实体嵌入向量的开源模型库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BaseModelAI/cleora 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-20", "2026-11-21", "2026-12-03"]
     y-axis "stars" 544 --> 549
-    line [547, 545, 546, 547, 548, 547, 547]
+    line [547, 545, 546, 547, 548, 547, 546]
 ```
 
-2026-10-30 547 → 2026-12-02 547（+0）
+2026-10-31 547 → 2026-12-03 546（-1）
 
 
 ---

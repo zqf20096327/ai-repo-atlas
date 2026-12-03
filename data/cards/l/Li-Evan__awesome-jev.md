@@ -1,6 +1,6 @@
 # Li-Evan/awesome-jev
 
-⭐ 30 · HTML · CC0-1.0 · 推送 2026-11-01 · [GitHub](https://github.com/Li-Evan/awesome-jev) · [官网](https://li-evan.github.io/awesome-jev/) · 组织维护 · 中文 README
+⭐ 30 · HTML · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/Li-Evan/awesome-jev) · [官网](https://li-evan.github.io/awesome-jev/) · 组织维护 · 中文 README
 
 **Jev（TypeSafe System One）模型应用项目策展清单（3,398 条，16 类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Li-Evan/awesome-jev 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
     y-axis "stars" 26 --> 31
     line [28, 27, 29, 30, 30]
 ```
 
-2026-10-30 28 → 2026-12-02 30（+2）
+2026-10-31 28 → 2026-12-03 30（+2）
 
 
 ---

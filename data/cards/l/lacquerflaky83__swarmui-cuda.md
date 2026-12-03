@@ -1,6 +1,6 @@
 # lacquerflaky83/swarmui-cuda
 
-⭐ 274 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lacquerflaky83/swarmui-cuda) · 个人维护
+⭐ 262 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lacquerflaky83/swarmui-cuda) · 个人维护
 
 **面向 Windows 用户的 SwarmUI 便携分发包：内置 CUDA 环境开箱即用**
 
@@ -39,6 +39,18 @@
 
 > L13: **SwarmUI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lacquerflaky83/swarmui-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 261 --> 275
+    line [274, 262]
+```
+
+2026-12-02 274 → 2026-12-03 262（-12）
 
 
 ---

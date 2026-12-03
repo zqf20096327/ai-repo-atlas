@@ -1,6 +1,6 @@
 # flanker/llmprice.cn
 
-⭐ 32 · HTML · 推送 2026-08-28 · [GitHub](https://github.com/flanker/llmprice.cn) · [官网](https://llmprice.cn/) · 个人维护 · 中文 README
+⭐ 33 · HTML · 推送 2026-08-28 · [GitHub](https://github.com/flanker/llmprice.cn) · [官网](https://llmprice.cn/) · 个人维护 · 中文 README
 
 **对比主流大模型 API 价格的静态网页（元/百万 Token）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "flanker/llmprice.cn 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-10-30 31 → 2026-12-02 32（+1）
+2026-10-31 31 → 2026-12-03 33（+2）
 
 
 ---

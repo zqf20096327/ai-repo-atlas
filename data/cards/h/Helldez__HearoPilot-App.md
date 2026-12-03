@@ -1,6 +1,6 @@
 # Helldez/HearoPilot-App
 
-⭐ 112 · Kotlin · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/Helldez/HearoPilot-App) · 个人维护
+⭐ 113 · Kotlin · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/Helldez/HearoPilot-App) · 个人维护
 
 **Android 离线会议助手：本机实时转录与 LLM 摘要**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Helldez/HearoPilot-App 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 104 --> 113
-    line [106, 105, 109, 110, 111, 112]
+    title "Helldez/HearoPilot-App 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 104 --> 114
+    line [106, 105, 109, 110, 111, 112, 113]
 ```
 
-2026-10-30 106 → 2026-12-02 112（+6）
+2026-10-31 106 → 2026-12-03 113（+7）
 
 
 ---

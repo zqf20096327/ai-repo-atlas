@@ -44,12 +44,12 @@ Shape Variation Analyzer 是一个 3D Slicer 扩展模块，基于深度学习�
 ```mermaid
 xychart-beta
     title "DCBIA-OrthoLab/ShapeVariationAnalyzer 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

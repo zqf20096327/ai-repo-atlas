@@ -1,6 +1,6 @@
 # diaoquesang/Medical-AI-Guide
 
-⭐ 51 · MIT · 推送 2026-09-15 · [GitHub](https://github.com/diaoquesang/Medical-AI-Guide) · 个人维护 · 中文 README
+⭐ 52 · MIT · 推送 2026-09-15 · [GitHub](https://github.com/diaoquesang/Medical-AI-Guide) · 个人维护 · 中文 README
 
 **面向医学AI初学者与科研人员的系统化学习科研指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diaoquesang/Medical-AI-Guide 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 46 --> 52
-    line [48, 47, 49, 50, 51, 51]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 46 --> 53
+    line [48, 47, 49, 50, 51, 52]
 ```
 
-2026-10-30 48 → 2026-12-02 51（+3）
+2026-10-31 48 → 2026-12-03 52（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # sylvain-wei/TIME
 
-⭐ 33 · Python · 推送 2026-09-29 · [GitHub](https://github.com/sylvain-wei/TIME) · [官网](https://sylvain-wei.github.io/TIME/) · 组织维护
+⭐ 34 · Python · 推送 2026-09-29 · [GitHub](https://github.com/sylvain-wei/TIME) · [官网](https://sylvain-wei.github.io/TIME/) · 组织维护
 
 **评测 LLM 真实场景时序推理的多级基准数据集**
 
@@ -45,12 +45,12 @@ NeurIPS 2025 (Spotlight) Datasets & Benchmarks 论文的配套基准：TIME 含 
 ```mermaid
 xychart-beta
     title "sylvain-wei/TIME 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-10-30 33 → 2026-12-02 33（+0）
+2026-10-31 33 → 2026-12-03 34（+1）
 
 
 ---

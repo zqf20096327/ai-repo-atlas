@@ -1,6 +1,6 @@
 # xrpcommunity/XRP-community-wallet
 
-⭐ 2,220 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/xrpcommunity/XRP-community-wallet) · [官网](https://wallet.xrp.community)
+⭐ 2,219 · TypeScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/xrpcommunity/XRP-community-wallet) · [官网](https://wallet.xrp.community)
 
 **社区构建的 XRP 与 EVM 非托管网页钱包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xrpcommunity/XRP-community-wallet 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    title "xrpcommunity/XRP-community-wallet 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2214 --> 2283
-    line [2275, 2278, 2271, 2252, 2249, 2246, 2245, 2246, 2245, 2220, 2219, 2220]
+    line [2275, 2278, 2271, 2252, 2249, 2246, 2245, 2246, 2245, 2220, 2219, 2220, 2219]
 ```
 
-2026-10-30 2,275 → 2026-12-02 2,220（-55）
+2026-10-31 2,275 → 2026-12-03 2,219（-56）
 
 
 ---

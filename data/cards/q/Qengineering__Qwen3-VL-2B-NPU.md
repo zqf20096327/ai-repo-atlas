@@ -1,6 +1,6 @@
 # Qengineering/Qwen3-VL-2B-NPU
 
-⭐ 42 · C++ · BSD-3-Clause · 推送 2026-07-22 · [GitHub](https://github.com/Qengineering/Qwen3-VL-2B-NPU) · [官网](https://qengineering.eu/deep-learning-examples-on-raspberry-32-64-os.html) · 个人维护
+⭐ 43 · C++ · BSD-3-Clause · 推送 2026-07-22 · [GitHub](https://github.com/Qengineering/Qwen3-VL-2B-NPU) · [官网](https://qengineering.eu/deep-learning-examples-on-raspberry-32-64-os.html) · 个人维护
 
 **在 RK3588 NPU 上运行 Qwen3-VL-2B 视觉语言模型的 C++ 应用**
 
@@ -45,12 +45,12 @@ Qengineering 提供的 C++ 应用，将 Qwen3-VL-2B 视觉语言模型部署到 
 ```mermaid
 xychart-beta
     title "Qengineering/Qwen3-VL-2B-NPU 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-10-30 42 → 2026-12-02 42（+0）
+2026-10-31 42 → 2026-12-03 43（+1）
 
 
 ---

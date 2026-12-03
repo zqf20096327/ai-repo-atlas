@@ -1,6 +1,6 @@
 # dunkbing/gitmind
 
-⭐ 5 · TypeScript · 推送 2026-11-23 · [GitHub](https://github.com/dunkbing/gitmind) · [官网](https://gitmind.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为编码 agent 提供基于 git 的共享记忆的 MCP 服务器**
 

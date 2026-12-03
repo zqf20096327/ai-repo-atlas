@@ -1,6 +1,6 @@
 # luolianst/tsov
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/luolianst/tsov) · 个人维护 · 中文 README
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/luolianst/tsov) · 个人维护 · 中文 README
 
 **本地优先的 AI 音乐工作台：哼唱转 MIDI、对话式编曲混音导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luolianst/tsov 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 17 --> 24
     line [21, 18, 21, 23, 23]
 ```
 
-2026-10-30 21 → 2026-12-02 23（+2）
+2026-10-31 21 → 2026-12-03 23（+2）
 
 
 ---

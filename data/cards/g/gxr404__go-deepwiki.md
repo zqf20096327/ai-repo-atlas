@@ -1,6 +1,6 @@
 # gxr404/go-deepwiki
 
-⭐ 49 · JavaScript · 推送 2026-01-01 · [GitHub](https://github.com/gxr404/go-deepwiki) · [官网](https://greasyfork.org/zh-CN/scripts/534059-github-go-deepwiki) · 个人维护 · 中文 README
+⭐ 49 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/gxr404/go-deepwiki) · [官网](https://greasyfork.org/zh-CN/scripts/534059-github-go-deepwiki) · 个人维护 · 中文 README
 
 **油猴脚本：在 GitHub 页面添加跳转 DeepWiki 按钮**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "gxr404/go-deepwiki 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-30 49 → 2026-12-02 49（+0）
+2026-10-31 49 → 2026-12-03 49（+0）
 
 
 ---

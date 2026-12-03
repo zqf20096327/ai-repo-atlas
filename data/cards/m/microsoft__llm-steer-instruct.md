@@ -1,6 +1,6 @@
 # microsoft/llm-steer-instruct
 
-⭐ 101 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/microsoft/llm-steer-instruct) · 组织维护
+⭐ 102 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/microsoft/llm-steer-instruct) · 组织维护
 
 **ICLR 2025 论文代码：用激活转向提升 LLM 指令遵循**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/llm-steer-instruct 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 98 --> 102
-    line [99, 100, 101, 101]
+    x-axis ["2026-10-30", "2026-11-16", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 98 --> 103
+    line [99, 100, 101, 102]
 ```
 
-2026-10-29 99 → 2026-12-02 101（+2）
+2026-10-30 99 → 2026-12-03 102（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # kevinten-ai/ai-agent-agentscope-codereview
 
-⭐ 77 · Java · 推送 2026-06-28 · [GitHub](https://github.com/kevinten-ai/ai-agent-agentscope-codereview) · [官网](https://java.agentscope.io) · 个人维护 · 中文 README
+⭐ 78 · Java · 推送 2026-06-28 · [GitHub](https://github.com/kevinten-ai/ai-agent-agentscope-codereview) · [官网](https://java.agentscope.io) · 个人维护 · 中文 README
 
 **基于 AgentScope Java SDK 的代码审查 Agent 项目与框架学习教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kevinten-ai/ai-agent-agentscope-codereview 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 67 --> 78
-    line [69, 70, 71, 68, 73, 75, 76, 77, 77]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 67 --> 79
+    line [69, 70, 71, 68, 73, 75, 76, 77, 78]
 ```
 
-2026-10-30 69 → 2026-12-02 77（+8）
+2026-10-31 69 → 2026-12-03 78（+9）
 
 
 ---

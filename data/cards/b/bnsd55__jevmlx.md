@@ -1,6 +1,6 @@
 # bnsd55/jevmlx
 
-⭐ 78 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/bnsd55/jevmlx) · [官网](https://github.com/bnsd55/jevmlx#readme) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/bnsd55/jevmlx) · [官网](https://github.com/bnsd55/jevmlx#readme) · 个人维护
 
 **Apple Silicon 上的 MLX 并行受限决策库：单次前向产出结构化 JSON**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bnsd55/jevmlx 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-28", "2026-12-03"]
     y-axis "stars" 74 --> 80
-    line [76, 77, 75, 78, 79, 78, 78]
+    line [76, 77, 75, 78, 79, 78, 79]
 ```
 
-2026-10-30 76 → 2026-12-02 78（+2）
+2026-10-31 76 → 2026-12-03 79（+3）
 
 
 ---

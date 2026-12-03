@@ -1,6 +1,6 @@
 # Orange-OpenSource/Cool-Chic
 
-⭐ 247 · Python · BSD-3-Clause · 推送 2026-07-17 · [GitHub](https://github.com/Orange-OpenSource/Cool-Chic) · [官网](https://orange-opensource.github.io/Cool-Chic/) · 组织维护
+⭐ 248 · Python · BSD-3-Clause · 推送 2026-07-17 · [GitHub](https://github.com/Orange-OpenSource/Cool-Chic) · [官网](https://orange-opensource.github.io/Cool-Chic/) · 组织维护
 
 **低复杂度神经图像/视频编解码器，基于过拟合实现压缩**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Orange-OpenSource/Cool-Chic 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 239 --> 248
-    line [243, 244, 240, 246, 247, 247]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 239 --> 249
+    line [243, 244, 240, 246, 247, 248]
 ```
 
-2026-10-30 243 → 2026-12-02 247（+4）
+2026-10-31 243 → 2026-12-03 248（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # RUCAIBox/RecBole
 
-⭐ 4,627 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/RUCAIBox/RecBole) · [官网](https://recbole.io/) · 组织维护 · 中文 README
+⭐ 4,629 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/RUCAIBox/RecBole) · [官网](https://recbole.io/) · 组织维护 · 中文 README
 
 **面向推荐算法研究的统一 PyTorch 实现库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RUCAIBox/RecBole 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 4619 --> 4628
-    line [4620, 4622, 4627, 4627]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 4619 --> 4630
+    line [4620, 4622, 4627, 4629]
 ```
 
-2026-11-25 4,620 → 2026-12-02 4,627（+7）
+2026-11-25 4,620 → 2026-12-03 4,629（+9）
 
 
 ---

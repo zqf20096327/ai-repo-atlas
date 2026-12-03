@@ -1,6 +1,6 @@
 # cool-japan/tenflowers
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/cool-japan/tenflowers) · [官网](https://github.com/cool-japan/tenflowers) · 组织维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/cool-japan/tenflowers) · [官网](https://github.com/cool-japan/tenflowers) · 组织维护
 
 **纯 Rust 实现的机器学习框架，复刻 TensorFlow 架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cool-japan/tenflowers 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 20]
 ```
 
-2026-10-30 17 → 2026-12-02 18（+1）
+2026-10-31 17 → 2026-12-03 20（+3）
 
 
 ---

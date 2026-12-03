@@ -45,13 +45,13 @@ keygraph 读取数据库元数据（键、索引、外键、粒度、状态码�
 
 ```mermaid
 xychart-beta
-    title "alikarami76/keygraph 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    title "alikarami76/keygraph 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-08 3 → 2026-12-02 4（+1）
+2026-11-08 3 → 2026-12-03 4（+1）
 
 
 ---

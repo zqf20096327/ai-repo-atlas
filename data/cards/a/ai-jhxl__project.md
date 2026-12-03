@@ -1,6 +1,6 @@
 # ai-jhxl/project
 
-⭐ 13 · Python · 推送 2026-02-27 · [GitHub](https://github.com/ai-jhxl/project) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-02-27 · [GitHub](https://github.com/ai-jhxl/project) · 个人维护 · 中文 README
 
 **给 Python 学习者的 300+ 实战项目中文注释源码合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-jhxl/project 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-13", "2026-11-18", "2026-12-03"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-10-29 10 → 2026-12-02 13（+3）
+2026-10-29 10 → 2026-12-03 14（+4）
 
 
 ---

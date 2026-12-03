@@ -1,6 +1,6 @@
 # microsoft/DocAtlas-Harness
 
-⭐ 38 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
 
 **面向长篇多模态文档理解的开源 agent harness，供模型接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/DocAtlas-Harness 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-22", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 20 --> 39
-    line [22, 23, 21, 29, 30, 31, 33, 34, 36, 37, 38, 38]
+    title "microsoft/DocAtlas-Harness 星数(近 11 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-18", "2026-11-22", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 20 --> 40
+    line [23, 21, 29, 30, 31, 33, 34, 36, 37, 38, 39]
 ```
 
-2026-10-29 22 → 2026-12-02 38（+16）
+2026-10-30 23 → 2026-12-03 39（+16）
 
 
 ---

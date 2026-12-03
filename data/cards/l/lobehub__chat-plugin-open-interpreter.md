@@ -44,12 +44,12 @@ LobeHub 维护的 LobeChat 插件，把 Open Interpreter 集成到 LobeChat 中�
 ```mermaid
 xychart-beta
     title "lobehub/chat-plugin-open-interpreter 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-30 24 → 2026-12-02 24（+0）
+2026-10-31 24 → 2026-12-03 24（+0）
 
 
 ---

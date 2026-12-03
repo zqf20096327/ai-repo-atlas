@@ -1,6 +1,6 @@
 # bintocher/mcp-superset
 
-⭐ 66 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/bintocher/mcp-superset) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bintocher/mcp-superset) · 个人维护
 
 **管理 Apache Superset 的 MCP server，提供 137 个工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bintocher/mcp-superset 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-03"]
     y-axis "stars" 58 --> 67
     line [60, 59, 64, 65, 66, 66]
 ```
 
-2026-10-30 60 → 2026-12-02 66（+6）
+2026-10-31 60 → 2026-12-03 66（+6）
 
 
 ---

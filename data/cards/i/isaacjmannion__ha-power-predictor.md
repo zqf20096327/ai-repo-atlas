@@ -45,13 +45,13 @@ Home Assistant 自定义集成，读取历史用电、室外温度与逐小时�
 
 ```mermaid
 xychart-beta
-    title "isaacjmannion/ha-power-predictor 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "isaacjmannion/ha-power-predictor 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-10-30 11 → 2026-12-02 10（-1）
+2026-10-31 11 → 2026-12-03 10（-1）
 
 
 ---

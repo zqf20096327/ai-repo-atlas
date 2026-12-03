@@ -1,6 +1,6 @@
 # boommanpro/gaia-workflow-engine
 
-⭐ 223 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 组织维护 · 中文 README
+⭐ 224 · Java · MIT · 推送 2026-12-01 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 组织维护 · 中文 README
 
 **给开发者和团队的可视化 AI 工作流编排引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "boommanpro/gaia-workflow-engine 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 215 --> 224
-    line [217, 216, 218, 220, 221, 223, 223]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 215 --> 225
+    line [217, 216, 218, 220, 221, 223, 224]
 ```
 
-2026-10-30 217 → 2026-12-02 223（+6）
+2026-10-31 217 → 2026-12-03 224（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # ritwickbhargav80/google-adk-session
 
-⭐ 3 · Python · 推送 2026-10-17 · [GitHub](https://github.com/ritwickbhargav80/google-adk-session) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ADK 周末行程规划 agent：基于 MongoDB 向量检索生成行程**
 

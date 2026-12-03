@@ -46,12 +46,12 @@ Python 实现的 Model Context Protocol 服务器，把 Amazing Marvin 任务管
 ```mermaid
 xychart-beta
     title "bgheneti/Amazing-Marvin-MCP 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-10-30 44 → 2026-12-02 45（+1）
+2026-10-31 44 → 2026-12-03 45（+1）
 
 
 ---

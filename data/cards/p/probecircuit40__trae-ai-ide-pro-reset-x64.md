@@ -1,6 +1,6 @@
 # probecircuit40/trae-ai-ide-pro-reset-x64
 
-⭐ 157 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/probecircuit40/trae-ai-ide-pro-reset-x64) · 个人维护
+⭐ 154 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/probecircuit40/trae-ai-ide-pro-reset-x64) · 个人维护
 
 **Windows x64 便携版 Trae AI IDE 发行包与试用重置工具**
 
@@ -38,6 +38,18 @@
 > L3: **Trae AI IDE — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 > L13: **Trae AI IDE** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, T
 > L63: `Trae AI IDE` · `trae ai ide pro reset x64` · `trae ai ide windows 11` · `trae ai ide x64` · `trae ai ide 2026` · `
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "probecircuit40/trae-ai-ide-pro-reset-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 153 --> 158
+    line [157, 154]
+```
+
+2026-12-02 157 → 2026-12-03 154（-3）
 
 
 ---

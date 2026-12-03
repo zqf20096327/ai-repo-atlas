@@ -1,6 +1,6 @@
 # 100yenadmin/glasses-platform
 
-⭐ 6 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/100yenadmin/glasses-platform) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/100yenadmin/glasses-platform) · 个人维护 · 中文 README
 
 **把 Hermes agent 接入智能眼镜与语音设备的网关平台插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "100yenadmin/glasses-platform 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6]
+    title "100yenadmin/glasses-platform 星数(近 4 点)"
+    x-axis ["2026-11-19", "2026-11-20", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 6, 7]
 ```
 
-2026-11-19 3 → 2026-12-02 6（+3）
+2026-11-19 3 → 2026-12-03 7（+4）
 
 
 ---

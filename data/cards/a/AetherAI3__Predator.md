@@ -1,6 +1,6 @@
 # AetherAI3/Predator
 
-⭐ 12 · 推送 2026-11-30 · [GitHub](https://github.com/AetherAI3/Predator) · [官网](https://aethersystems.net/defense-stack#defense-stack) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 安全研究与软件修复 agent 的公开展示与证据仓库**
 

@@ -1,6 +1,6 @@
 # EmblemCompany/Agent-skills
 
-⭐ 13 · Shell · MIT · 推送 2026-05-15 · [GitHub](https://github.com/EmblemCompany/Agent-skills) · [官网](https://emblemvault.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI agent 的 EmblemAI 加密技能集合（7 链 200+ 工具）**
 
@@ -11,7 +11,7 @@ EmblemAI 官方维护的 Agent Skills 技能仓库：提供 emblem-ai 核心技�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

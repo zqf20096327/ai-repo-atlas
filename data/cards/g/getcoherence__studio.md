@@ -1,6 +1,6 @@
 # getcoherence/studio
 
-⭐ 80 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/getcoherence/studio) · [官网](https://studio.getcoherence.io) · 组织维护
+⭐ 81 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/getcoherence/studio) · [官网](https://studio.getcoherence.io) · 组织维护
 
 **带 AI 编辑功能的开源录屏工具：自动字幕、智能剪辑、配音**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "getcoherence/studio 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 75 --> 81
-    line [78, 76, 80, 80]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 75 --> 82
+    line [78, 76, 80, 81]
 ```
 
-2026-10-30 78 → 2026-12-02 80（+2）
+2026-10-31 78 → 2026-12-03 81（+3）
 
 
 ---

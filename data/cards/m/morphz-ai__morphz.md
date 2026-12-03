@@ -1,6 +1,6 @@
 # morphz-ai/morphz
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.ai) · 组织维护 · 中文 README
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.ai) · 组织维护 · 中文 README
 
 **持久认知 agent 运行时：结构化上下文+确定性事务内核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "morphz-ai/morphz 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
     y-axis "stars" 30 --> 39
     line [36, 37, 31, 37, 38, 38]
 ```
 
-2026-10-30 36 → 2026-12-02 38（+2）
+2026-10-31 36 → 2026-12-03 38（+2）
 
 
 ---

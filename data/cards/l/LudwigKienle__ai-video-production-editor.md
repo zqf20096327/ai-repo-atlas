@@ -1,6 +1,6 @@
 # LudwigKienle/ai-video-production-editor
 
-⭐ 199 · TypeScript · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
+⭐ 200 · TypeScript · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
 
 **面向电影人与 AI 艺术家的本地 AI 视频制作工作站**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LudwigKienle/ai-video-production-editor 星数(近 19 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 137 --> 204
-    line [153, 157, 142, 170, 174, 177, 178, 181, 183, 184, 185, 189, 190, 192, 194, 195, 197, 198, 199]
+    title "LudwigKienle/ai-video-production-editor 星数(近 20 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 137 --> 205
+    line [153, 157, 142, 170, 174, 177, 178, 181, 183, 184, 185, 189, 190, 192, 194, 195, 197, 198, 199, 200]
 ```
 
-2026-10-30 153 → 2026-12-02 199（+46）
+2026-10-31 153 → 2026-12-03 200（+47）
 
 
 ---

@@ -1,6 +1,6 @@
 # zsyu9779/dsh-desktop
 
-⭐ 12 · Go · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zsyu9779/dsh-desktop) · [官网](https://zsyu9779.github.io/dsh-desktop/) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-11-09 · [GitHub](https://github.com/zsyu9779/dsh-desktop) · [官网](https://zsyu9779.github.io/dsh-desktop/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的非官方跨平台桌面壳（Wails）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zsyu9779/dsh-desktop 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

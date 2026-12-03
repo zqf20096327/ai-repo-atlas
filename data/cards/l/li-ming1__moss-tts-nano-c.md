@@ -1,6 +1,6 @@
 # li-ming1/moss-tts-nano-c
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/li-ming1/moss-tts-nano-c) · 个人维护 · 中文 README
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/li-ming1/moss-tts-nano-c) · 个人维护 · 中文 README
 
 **Windows CPU 上的 MOSS-TTS-Nano 单文件 C11 流式语音合成**
 
@@ -45,12 +45,12 @@ OpenMOSS MOSS-TTS-Nano (0.1B) 的单文件 C11 推理实现，仅依赖 onnxrunt
 ```mermaid
 xychart-beta
     title "li-ming1/moss-tts-nano-c 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-29 3 → 2026-12-02 3（+0）
+2026-10-29 3 → 2026-12-03 4（+1）
 
 
 ---

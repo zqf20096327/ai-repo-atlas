@@ -1,6 +1,6 @@
 # MatthewZMD/aidermacs
 
-⭐ 936 · Emacs Lisp · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/MatthewZMD/aidermacs) · 个人维护
+⭐ 938 · Emacs Lisp · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/MatthewZMD/aidermacs) · 个人维护
 
 **在 Emacs 中集成 Aider 的 AI 结对编程前端**
 
@@ -45,13 +45,13 @@ Aidermacs 是将 Aider 命令行工具接入 Emacs 的 AI 结对编程包：提�
 
 ```mermaid
 xychart-beta
-    title "MatthewZMD/aidermacs 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-12-02"]
-    y-axis "stars" 932 --> 937
-    line [933, 934, 933, 934, 935, 936, 936]
+    title "MatthewZMD/aidermacs 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-12-03"]
+    y-axis "stars" 932 --> 939
+    line [934, 933, 934, 935, 936, 938]
 ```
 
-2026-10-30 933 → 2026-12-02 936（+3）
+2026-10-31 934 → 2026-12-03 938（+4）
 
 
 ---

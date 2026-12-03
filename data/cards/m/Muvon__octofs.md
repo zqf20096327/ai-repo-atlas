@@ -1,6 +1,6 @@
 # Muvon/octofs
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Muvon/octofs) · [官网](https://octomind.run/product/octofs/) · 个人维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Muvon/octofs) · [官网](https://octomind.run/product/octofs/) · 个人维护
 
 **Rust 编写的 MCP 文件系统服务器，供 AI 编程代理读写编辑文件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Muvon/octofs 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 17 --> 24
-    line [18, 19, 18, 19, 20, 21, 23, 23]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 18, 19, 20, 21, 23, 24]
 ```
 
-2026-10-30 18 → 2026-12-02 23（+5）
+2026-10-31 18 → 2026-12-03 24（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/RIM-pytorch
 
-⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/RIM-pytorch) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lucidrains/RIM-pytorch) · 个人维护
 
 **PyTorch 实现的 Recurrent Independent Mechanisms 研究代码库**
 
@@ -44,12 +44,12 @@ lucidrains 对 Goyal 等人（MILA）提出的 Recurrent Independent Mechanisms�
 ```mermaid
 xychart-beta
     title "lucidrains/RIM-pytorch 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-10-30 27 → 2026-12-02 27（+0）
+2026-10-31 27 → 2026-12-03 26（-1）
 
 
 ---

@@ -44,13 +44,13 @@ Bandicoot 是提供 Armadillo 类似 API 的 GPU 加速线性代数 C++ 库，�
 
 ```mermaid
 xychart-beta
-    title "conradsnicta/bandicoot-code 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    title "conradsnicta/bandicoot-code 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 29 --> 33
-    line [30, 31, 32]
+    line [30, 31, 32, 32]
 ```
 
-2026-10-30 30 → 2026-12-02 32（+2）
+2026-10-31 30 → 2026-12-03 32（+2）
 
 
 ---

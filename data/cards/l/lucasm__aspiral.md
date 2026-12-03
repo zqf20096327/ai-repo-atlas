@@ -1,6 +1,6 @@
 # lucasm/aspiral
 
-⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
+⭐ 104 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/lucasm/aspiral) · [官网](https://aspiral.app) · 个人维护
 
 **面向普通用户的跨搜索引擎与 AI 工具聚合助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucasm/aspiral 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-26 104 → 2026-12-02 104（+0）
+2026-11-26 104 → 2026-12-03 104（+0）
 
 
 ---

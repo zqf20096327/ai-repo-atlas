@@ -1,6 +1,6 @@
 # VaporTang/yolo-vision-pipeline-rknn
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/VaporTang/yolo-vision-pipeline-rknn) · 个人维护 · 中文 README
+⭐ 50 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/VaporTang/yolo-vision-pipeline-rknn) · 个人维护 · 中文 README
 
 **面向瑞芯微 NPU 的 YOLOv8 训练-导出-转换一体化流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VaporTang/yolo-vision-pipeline-rknn 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 48 --> 52
-    line [49, 51, 51]
+    line [49, 51, 50]
 ```
 
-2026-10-30 49 → 2026-12-02 51（+2）
+2026-10-31 49 → 2026-12-03 50（+1）
 
 
 ---

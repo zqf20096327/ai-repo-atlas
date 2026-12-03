@@ -1,6 +1,6 @@
 # caoj47883-create/wangzhe-jiaoyanshi
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/caoj47883-create/wangzhe-jiaoyanshi) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/caoj47883-create/wangzhe-jiaoyanshi) · 个人维护 · 中文 README
 
 **王者荣耀玩家的 BP/出装/数据 Android 助手，含 AI 问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "caoj47883-create/wangzhe-jiaoyanshi 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-28", "2026-12-03"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-28 4 → 2026-12-02 4（+0）
+2026-11-28 4 → 2026-12-03 5（+1）
 
 
 ---

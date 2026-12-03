@@ -1,6 +1,6 @@
 # matthewprice/JobFinderOS
 
-⭐ 226 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/matthewprice/JobFinderOS) · 个人维护
+⭐ 233 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/matthewprice/JobFinderOS) · 个人维护
 
 **在 Claude Code 内运行的求职 agent 套件：爬岗、打分、备面试、写外联**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "matthewprice/JobFinderOS 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 178 --> 230
-    line [182, 184, 188, 190, 189, 191, 192, 193, 226]
+    title "matthewprice/JobFinderOS 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 177 --> 238
+    line [182, 184, 188, 190, 189, 191, 192, 193, 226, 233]
 ```
 
-2026-11-01 182 → 2026-12-02 226（+44）
+2026-11-01 182 → 2026-12-03 233（+51）
 
 
 ---

@@ -1,6 +1,6 @@
 # kristofer399/krita-ai-diffusion-cuda-x64
 
-⭐ 189 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kristofer399/krita-ai-diffusion-cuda-x64) · 个人维护
+⭐ 181 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kristofer399/krita-ai-diffusion-cuda-x64) · 个人维护
 
 **为 Windows x64/NVIDIA 用户提供免安装即启的 Krita AI Diffusion 运行包**
 
@@ -39,6 +39,18 @@
 
 > L13: **Krita AI Diffusion** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kristofer399/krita-ai-diffusion-cuda-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 180 --> 190
+    line [189, 181]
+```
+
+2026-12-02 189 → 2026-12-03 181（-8）
 
 
 ---

@@ -1,6 +1,6 @@
 # earthwalker17/MiniDSH
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/earthwalker17/MiniDSH) · [官网](https://www.npmjs.com/package/minidsh) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/earthwalker17/MiniDSH) · [官网](https://www.npmjs.com/package/minidsh) · 个人维护
 
 **本地优先的极简编码 agent 运行框架，面向终端与浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "earthwalker17/MiniDSH 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 15 --> 20
+    line [16, 19]
 ```
 
-2026-10-30 16 → 2026-12-02 16（+0）
+2026-10-31 16 → 2026-12-03 19（+3）
 
 
 ---

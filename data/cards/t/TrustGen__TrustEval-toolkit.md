@@ -1,6 +1,6 @@
 # TrustGen/TrustEval-toolkit
 
-⭐ 136 · Python · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/TrustGen/TrustEval-toolkit) · [官网](https://trusteval-docs.readthedocs.io) · 组织维护 · 中文 README
+⭐ 137 · Python · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/TrustGen/TrustEval-toolkit) · [官网](https://trusteval-docs.readthedocs.io) · 组织维护 · 中文 README
 
 **生成式基础模型可信度评测工具包与基准（ICLR'26/NAACL'25 Demo）**
 
@@ -46,12 +46,12 @@ TrustGen/TrustEval 是面向生成式基础模型（LLM/VLM/T2I）的可信度�
 ```mermaid
 xychart-beta
     title "TrustGen/TrustEval-toolkit 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 135 --> 137
-    line [136, 136]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 135 --> 138
+    line [136, 137]
 ```
 
-2026-10-30 136 → 2026-12-02 136（+0）
+2026-10-31 136 → 2026-12-03 137（+1）
 
 
 ---

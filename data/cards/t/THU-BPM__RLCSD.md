@@ -1,6 +1,6 @@
 # THU-BPM/RLCSD
 
-⭐ 118 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/THU-BPM/RLCSD) · [官网](https://arxiv.org/abs/2606.11709) · 组织维护
+⭐ 119 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/THU-BPM/RLCSD) · [官网](https://arxiv.org/abs/2606.11709) · 组织维护
 
 **面向 LLM 推理训练的对比式 on-policy 自蒸馏 RL 方法代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "THU-BPM/RLCSD 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 114 --> 119
-    line [115, 116, 117, 118, 118]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 114 --> 120
+    line [115, 116, 117, 118, 119]
 ```
 
-2026-10-30 115 → 2026-12-02 118（+3）
+2026-10-31 115 → 2026-12-03 119（+4）
 
 
 ---

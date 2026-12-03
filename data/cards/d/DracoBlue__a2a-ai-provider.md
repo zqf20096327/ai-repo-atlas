@@ -1,6 +1,6 @@
 # DracoBlue/a2a-ai-provider
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/DracoBlue/a2a-ai-provider) · [官网](https://npmjs.com/package/a2a-ai-provider) · 个人维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/DracoBlue/a2a-ai-provider) · [官网](https://npmjs.com/package/a2a-ai-provider) · 个人维护
 
 **为 Vercel AI SDK 提供 A2A 协议 Provider 的适配库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DracoBlue/a2a-ai-provider 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-10-30 31 → 2026-12-02 31（+0）
+2026-10-31 31 → 2026-12-03 32（+1）
 
 
 ---

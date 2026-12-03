@@ -1,6 +1,6 @@
 # ranajahanzaib/bikesharing-demand-forecast
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ranajahanzaib/bikesharing-demand-forecast) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ranajahanzaib/bikesharing-demand-forecast) · 个人维护
 
 **面向市政共享单车需求预测的开源预测与评估平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/bikesharing-demand-forecast 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 3（+0）
 
 
 ---

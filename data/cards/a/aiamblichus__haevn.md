@@ -45,13 +45,13 @@ Chrome Manifest V3 扩展，将 ChatGPT、Claude、Gemini、Poe、DeepSeek、Qwe
 
 ```mermaid
 xychart-beta
-    title "aiamblichus/haevn 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "aiamblichus/haevn 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 16 --> 20
-    line [17, 19]
+    line [17, 19, 19]
 ```
 
-2026-10-30 17 → 2026-12-02 19（+2）
+2026-10-31 17 → 2026-12-03 19（+2）
 
 
 ---

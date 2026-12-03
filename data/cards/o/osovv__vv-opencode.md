@@ -1,6 +1,6 @@
 # osovv/vv-opencode
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
 
 **OpenCode 之上的规范优先代理开发流程层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "osovv/vv-opencode 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-28", "2026-12-03"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-10-30 16 → 2026-12-02 18（+2）
+2026-10-31 16 → 2026-12-03 18（+2）
 
 
 ---

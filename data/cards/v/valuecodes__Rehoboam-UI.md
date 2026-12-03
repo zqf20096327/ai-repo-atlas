@@ -1,6 +1,6 @@
 # valuecodes/Rehoboam-UI
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/valuecodes/Rehoboam-UI) · [官网](https://rehoboam.valuecodes.fi) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/valuecodes/Rehoboam-UI) · [官网](https://rehoboam.valuecodes.fi) · 个人维护
 
 **复刻《西部世界》Rehoboam 界面的 React 时间线可视化应用**
 
@@ -46,12 +46,12 @@ pnpm monorepo，包含 React Web UI、Cloudflare Worker API 与定时任务三�
 ```mermaid
 xychart-beta
     title "valuecodes/Rehoboam-UI 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-12-03"]
     y-axis "stars" 41 --> 44
     line [42, 43, 42, 42]
 ```
 
-2026-10-30 42 → 2026-12-02 42（+0）
+2026-10-31 42 → 2026-12-03 42（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # obra/edition
 
-⭐ 11 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/obra/edition) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/obra/edition) · 个人维护
 
 **自托管 RSS/Atom 阅读器：AI 聚类新闻故事并生成中立简报**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "obra/edition 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 12
-    line [4, 6, 11]
+    title "obra/edition 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 14
+    line [4, 6, 11, 13]
 ```
 
-2026-11-29 4 → 2026-12-02 11（+7）
+2026-11-29 4 → 2026-12-03 13（+9）
 
 
 ---

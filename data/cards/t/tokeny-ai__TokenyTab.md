@@ -1,6 +1,6 @@
 # tokeny-ai/TokenyTab
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tokeny-ai/TokenyTab) · 组织维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tokeny-ai/TokenyTab) · 组织维护 · 中文 README
 
 **AI 原生新标签页工作台：把网站变成 AI 可用工具**
 
@@ -46,13 +46,13 @@ Chrome/Edge MV3 扩展形式的新标签页与侧边栏工作台，基于 pi Age
 
 ```mermaid
 xychart-beta
-    title "tokeny-ai/TokenyTab 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "tokeny-ai/TokenyTab 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-11-30 4 → 2026-12-02 6（+2）
+2026-11-30 4 → 2026-12-03 7（+3）
 
 
 ---

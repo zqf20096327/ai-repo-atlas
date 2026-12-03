@@ -44,13 +44,13 @@ PaddleTS 是基于 PaddlePaddle 的 Python 时序建模库，面向领域专家�
 
 ```mermaid
 xychart-beta
-    title "PaddlePaddle/PaddleTS 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-02"]
-    y-axis "stars" 543 --> 546
-    line [544, 545, 545]
+    title "PaddlePaddle/PaddleTS 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 544 --> 546
+    line [545, 545]
 ```
 
-2026-10-30 544 → 2026-12-02 545（+1）
+2026-10-31 545 → 2026-12-03 545（+0）
 
 
 ---

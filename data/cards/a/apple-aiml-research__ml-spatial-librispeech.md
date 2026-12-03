@@ -45,12 +45,12 @@ Apple ML Research 发布的空间音频合成数据集：基于 LibriSpeech 语�
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-spatial-librispeech 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-14", "2026-12-03"]
     y-axis "stars" 129 --> 132
     line [130, 131, 131]
 ```
 
-2026-10-30 130 → 2026-12-02 131（+1）
+2026-10-31 130 → 2026-12-03 131（+1）
 
 
 ---

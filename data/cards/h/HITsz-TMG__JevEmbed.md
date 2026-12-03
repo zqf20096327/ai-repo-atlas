@@ -1,6 +1,6 @@
 # HITsz-TMG/JevEmbed
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/HITsz-TMG/JevEmbed) · [官网](https://github.com/HITsz-TMG/JevEmbed) · 组织维护 · 中文 README
+⭐ 81 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/HITsz-TMG/JevEmbed) · [官网](https://github.com/HITsz-TMG/JevEmbed) · 组织维护 · 中文 README
 
 **面向开发者的嵌入模型决策工具包：合成、微调、推理与评测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HITsz-TMG/JevEmbed 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 70 --> 81
-    line [72, 71, 78, 80, 79, 80, 80]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 70 --> 82
+    line [72, 71, 78, 80, 79, 80, 81]
 ```
 
-2026-10-30 72 → 2026-12-02 80（+8）
+2026-10-31 72 → 2026-12-03 81（+9）
 
 
 ---

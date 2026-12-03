@@ -1,6 +1,6 @@
 # reis428/system_prompts_leaks
 
-⭐ 12 · JavaScript · 推送 2026-10-12 · [GitHub](https://github.com/reis428/system_prompts_leaks) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **浏览各主流聊天机器人系统提示词合集的桌面应用**
 

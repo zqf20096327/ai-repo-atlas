@@ -1,6 +1,6 @@
 # KeWang0622/MRFoundry
 
-⭐ 33 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/KeWang0622/MRFoundry) · [官网](https://kewang0622.github.io/slides/mrfoundry/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/KeWang0622/MRFoundry) · [官网](https://kewang0622.github.io/slides/mrfoundry/) · 个人维护
 
 **给编码 agent 的 MRI 科研技能与参考知识库（7 个技能）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KeWang0622/MRFoundry 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-02"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-15", "2026-12-03"]
+    y-axis "stars" 29 --> 36
+    line [30, 31, 32, 33, 35]
 ```
 
-2026-10-30 30 → 2026-12-02 33（+3）
+2026-10-31 30 → 2026-12-03 35（+5）
 
 
 ---

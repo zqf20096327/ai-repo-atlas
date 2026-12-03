@@ -1,6 +1,6 @@
 # n9896027/CleanNest
 
-⭐ 14 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/n9896027/CleanNest) · 个人维护 · 中文 README
+⭐ 14 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/n9896027/CleanNest) · 个人维护 · 中文 README
 
 **隐私优先的 macOS 原生清理与系统监测工具，可选本机 AI 辅助**
 
@@ -45,12 +45,12 @@ Swift 编写的原生 macOS 图形客户端，功能包括磁盘空间分析、�
 ```mermaid
 xychart-beta
     title "n9896027/CleanNest 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

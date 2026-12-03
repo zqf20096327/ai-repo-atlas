@@ -45,12 +45,12 @@ Microblink BlinkID SDK 的 React Native 封装，为跨平台应用提供证件�
 ```mermaid
 xychart-beta
     title "microblink/blinkid-react-native 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 187 --> 189
     line [188, 188]
 ```
 
-2026-10-30 188 → 2026-12-02 188（+0）
+2026-10-31 188 → 2026-12-03 188（+0）
 
 
 ---

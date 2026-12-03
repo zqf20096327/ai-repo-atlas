@@ -46,13 +46,13 @@ TranscreveAI 是一个视频智能 CLI 管线：通过 yt-dlp 下载视频、抽
 
 ```mermaid
 xychart-beta
-    title "DeHor-Labs/transcreve-ai 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-02"]
+    title "DeHor-Labs/transcreve-ai 星数(近 3 点)"
+    x-axis ["2026-11-11", "2026-12-02", "2026-12-03"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-11 10 → 2026-12-02 11（+1）
+2026-11-11 10 → 2026-12-03 11（+1）
 
 
 ---

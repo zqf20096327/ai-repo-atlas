@@ -1,6 +1,6 @@
 # MoMoM101/RAG-ReActAgent
 
-⭐ 206 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/MoMoM101/RAG-ReActAgent) · [官网](https://github.com/MoMoM101/RAG-ReActAgent#readme) · 个人维护 · 中文 README
+⭐ 207 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/MoMoM101/RAG-ReActAgent) · [官网](https://github.com/MoMoM101/RAG-ReActAgent#readme) · 个人维护 · 中文 README
 
 **本地优先的 RAG 知识库问答系统，带 ReAct Agent 与引用校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MoMoM101/RAG-ReActAgent 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-20", "2026-12-03"]
     y-axis "stars" 205 --> 209
-    line [208, 207, 206, 206]
+    line [208, 207, 206, 207]
 ```
 
-2026-10-30 208 → 2026-12-02 206（-2）
+2026-10-31 208 → 2026-12-03 207（-1）
 
 
 ---

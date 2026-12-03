@@ -1,6 +1,6 @@
 # JoaquinRuiz/medula
 
-⭐ 14 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/JoaquinRuiz/medula) · [官网](https://www.youtube.com/watch?v=FIOXJXRfsZQ) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JoaquinRuiz/medula) · [官网](https://www.youtube.com/watch?v=FIOXJXRfsZQ) · 个人维护
 
 **多编码 agent 并发协作的协调内核与可复现评测实验室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JoaquinRuiz/medula 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
     y-axis "stars" 11 --> 15
     line [13, 12, 13, 14, 14]
 ```
 
-2026-10-30 13 → 2026-12-02 14（+1）
+2026-10-31 13 → 2026-12-03 14（+1）
 
 
 ---

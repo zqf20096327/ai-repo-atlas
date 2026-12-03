@@ -1,6 +1,6 @@
 # AttilaKirby95/lustify-workflows-cuda
 
-⭐ 182 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AttilaKirby95/lustify-workflows-cuda) · 个人维护
+⭐ 175 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/AttilaKirby95/lustify-workflows-cuda) · 个人维护
 
 **面向 Windows 用户的预配置 ComfyUI 式本地图像工作流便携包**
 
@@ -40,6 +40,18 @@
 > L13: **Lustify Workflows** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 1
 > L20: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AttilaKirby95/lustify-workflows-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 174 --> 183
+    line [182, 175]
+```
+
+2026-12-02 182 → 2026-12-03 175（-7）
 
 
 ---

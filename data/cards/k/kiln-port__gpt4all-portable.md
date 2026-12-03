@@ -1,6 +1,6 @@
 # kiln-port/gpt4all-portable
 
-⭐ 239 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kiln-port/gpt4all-portable) · 个人维护 · 中文 README
+⭐ 225 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kiln-port/gpt4all-portable) · 个人维护 · 中文 README
 
 **GPT4All 的 Windows x64 免安装整合包，本地运行 LLM**
 
@@ -39,6 +39,18 @@
 > L13: **GPT4All** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L35: |**Memory**|4 GB RAM minimum (8 GB+ recommended)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kiln-port/gpt4all-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 224 --> 240
+    line [239, 225]
+```
+
+2026-12-02 239 → 2026-12-03 225（-14）
 
 
 ---

@@ -1,6 +1,6 @@
 # ashp15205/guardian-runtime
 
-⭐ 20 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ashp15205/guardian-runtime) · [官网](https://ashp15205.github.io/guardian-runtime/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ashp15205/guardian-runtime) · [官网](https://ashp15205.github.io/guardian-runtime/) · 个人维护
 
 **本地 LLM 代理防火墙：拦截提示词防泄密并管控 API 支出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ashp15205/guardian-runtime 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-20", "2026-12-03"]
     y-axis "stars" 19 --> 22
     line [20, 21, 20, 20]
 ```
 
-2026-10-30 20 → 2026-12-02 20（+0）
+2026-10-31 20 → 2026-12-03 20（+0）
 
 
 ---

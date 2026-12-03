@@ -1,6 +1,6 @@
 # screedelta61/uvr5-local-ai
 
-⭐ 228 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/screedelta61/uvr5-local-ai) · 个人维护 · 中文 README
+⭐ 218 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/screedelta61/uvr5-local-ai) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 UVR5 免安装便携打包分发**
 
@@ -40,6 +40,18 @@
 > L13: **UVR5** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton, 
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L31: |**Memory**|4 GB RAM minimum (8 GB+ recommended)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "screedelta61/uvr5-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 217 --> 229
+    line [228, 218]
+```
+
+2026-12-02 228 → 2026-12-03 218（-10）
 
 
 ---

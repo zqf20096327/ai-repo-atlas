@@ -1,6 +1,6 @@
 # johnkklin/tw-legal-syllogism-workbench
 
-⭐ 8 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/johnkklin/tw-legal-syllogism-workbench) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/johnkklin/tw-legal-syllogism-workbench) · 个人维护 · 中文 README
 
 **台湾法学三段论推演工作台：本地法规 RAG 生成分析初稿**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "johnkklin/tw-legal-syllogism-workbench 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 5 --> 9
-    line [6, 8]
+    title "johnkklin/tw-legal-syllogism-workbench 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 5 --> 10
+    line [6, 8, 9]
 ```
 
-2026-11-30 6 → 2026-12-02 8（+2）
+2026-11-30 6 → 2026-12-03 9（+3）
 
 
 ---

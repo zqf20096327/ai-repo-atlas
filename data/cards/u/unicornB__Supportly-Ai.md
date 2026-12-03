@@ -1,6 +1,6 @@
 # unicornB/Supportly-Ai
 
-⭐ 40 · TypeScript · 推送 2026-05-23 · [GitHub](https://github.com/unicornB/Supportly-Ai) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · 推送 2026-05-23 · [GitHub](https://github.com/unicornB/Supportly-Ai) · 个人维护 · 中文 README
 
 **给小团队自部署的 Cloudflare 原生 AI 智能客服后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "unicornB/Supportly-Ai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 34 --> 41
-    line [38, 39, 35, 40, 40]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 34 --> 43
+    line [38, 39, 35, 40, 42]
 ```
 
-2026-10-30 38 → 2026-12-02 40（+2）
+2026-10-31 38 → 2026-12-03 42（+4）
 
 
 ---

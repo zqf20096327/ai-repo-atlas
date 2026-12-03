@@ -1,6 +1,6 @@
 # graphsignal/graphsignal
 
-⭐ 278 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/graphsignal/graphsignal) · [官网](https://graphsignal.com) · 组织维护
+⭐ 278 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/graphsignal/graphsignal) · [官网](https://graphsignal.com) · 组织维护
 
 **AI agent 可调用的 GPU 推理性能 profiler，本地侧车采集分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "graphsignal/graphsignal 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-03"]
     y-axis "stars" 271 --> 279
     line [273, 272, 276, 277, 278, 278]
 ```
 
-2026-10-30 273 → 2026-12-02 278（+5）
+2026-10-31 273 → 2026-12-03 278（+5）
 
 
 ---

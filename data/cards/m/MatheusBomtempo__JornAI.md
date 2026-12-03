@@ -1,6 +1,6 @@
 # MatheusBomtempo/JornAI
 
-⭐ 116 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/MatheusBomtempo/JornAI) · [官网](https://jorn-ia.vercel.app/about) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/MatheusBomtempo/JornAI) · [官网](https://jorn-ia.vercel.app/about) · 个人维护
 
 **新闻编辑室的 AI 辅助 Instagram 发文工具，人工终审**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MatheusBomtempo/JornAI 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 115 --> 136
-    line [132, 133, 135, 119, 130, 129, 119, 117, 116, 116]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 111 --> 137
+    line [132, 133, 135, 119, 130, 129, 119, 117, 116, 113]
 ```
 
-2026-10-30 132 → 2026-12-02 116（-16）
+2026-10-31 132 → 2026-12-03 113（-19）
 
 
 ---

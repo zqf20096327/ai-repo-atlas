@@ -1,6 +1,6 @@
 # insideout-ai/make-it-work
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
 
 **面向 Claude Code 的代码库上下文与需求工程命令集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "insideout-ai/make-it-work 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-23", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-23", "2026-11-25", "2026-12-03"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-10-30 12 → 2026-12-02 14（+2）
+2026-10-31 12 → 2026-12-03 14（+2）
 
 
 ---

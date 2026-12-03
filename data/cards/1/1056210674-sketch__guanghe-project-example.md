@@ -1,6 +1,6 @@
 # 1056210674-sketch/guanghe-project-example
 
-⭐ 5 · Java · MIT · 推送 2026-11-18 · [GitHub](https://github.com/1056210674-sketch/guanghe-project-example) · [官网](https://www.guangheai.com/) · 组织维护 · 中文 README
+⭐ 6 · Java · MIT · 推送 2026-11-18 · [GitHub](https://github.com/1056210674-sketch/guanghe-project-example) · [官网](https://www.guangheai.com/) · 组织维护 · 中文 README
 
 **企业级全栈 AI Agent 框架：对话、知识、内容创作与 GEO 监测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "1056210674-sketch/guanghe-project-example 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-20", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-20 4 → 2026-12-02 5（+1）
+2026-11-20 4 → 2026-12-03 6（+2）
 
 
 ---

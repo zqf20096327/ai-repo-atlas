@@ -1,6 +1,6 @@
 # Haimanot25/lograke
 
-⭐ 9 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Haimanot25/lograke) · [官网](https://www.npmjs.com/package/lograke) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Haimanot25/lograke) · [官网](https://www.npmjs.com/package/lograke) · 个人维护
 
 **自适应日志分析平台：解析、搜索、可视化日志并提供 AI 洞察**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Haimanot25/lograke 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 8 --> 16
-    line [15, 12, 14, 13, 10, 9, 9]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 7 --> 16
+    line [15, 12, 14, 13, 10, 9, 8]
 ```
 
-2026-10-30 15 → 2026-12-02 9（-6）
+2026-10-31 15 → 2026-12-03 8（-7）
 
 
 ---

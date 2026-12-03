@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "junkunyuan/Awesome-Domain-Generalization 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-16", "2026-11-21", "2026-12-02"]
+    title "junkunyuan/Awesome-Domain-Generalization 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-16", "2026-11-21", "2026-12-02", "2026-12-03"]
     y-axis "stars" 543 --> 546
-    line [544, 545, 544, 545]
+    line [544, 545, 544, 545, 545]
 ```
 
-2026-11-08 544 → 2026-12-02 545（+1）
+2026-11-08 544 → 2026-12-03 545（+1）
 
 
 ---

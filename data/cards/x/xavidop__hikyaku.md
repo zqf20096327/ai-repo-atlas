@@ -1,6 +1,6 @@
 # xavidop/hikyaku
 
-⭐ 3 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/xavidop/hikyaku) · [官网](https://xavidop.github.io/hikyaku/) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xavidop/hikyaku) · [官网](https://xavidop.github.io/hikyaku/) · 个人维护
 
 **面向消息中继场景的 CLI：多端点读写、AI 路由、消息不丢失**
 
@@ -47,12 +47,12 @@ Go 编写的消息中继工具：从 webhook、WebSocket、Kafka、SQS 等端点
 ```mermaid
 xychart-beta
     title "xavidop/hikyaku 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-28 3 → 2026-12-02 3（+0）
+2026-11-28 3 → 2026-12-03 3（+0）
 
 
 ---

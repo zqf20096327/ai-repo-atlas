@@ -1,6 +1,6 @@
 # Theorvane/OpenScene
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Theorvane/OpenScene) · [官网](https://openscene.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Theorvane/OpenScene) · [官网](https://openscene.app) · 个人维护
 
 **本地优先桌面视频剪辑器，AI Agent 可直接操作时间线**
 
@@ -46,12 +46,12 @@ Electron 桌面视频编辑器（另有共享同一编辑核心的 React Native 
 ```mermaid
 xychart-beta
     title "Theorvane/OpenScene 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-11-29", "2026-12-03"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-10 11 → 2026-12-02 10（-1）
+2026-11-10 11 → 2026-12-03 10（-1）
 
 
 ---

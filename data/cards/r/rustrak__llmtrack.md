@@ -1,6 +1,6 @@
 # rustrak/llmtrack
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/rustrak/llmtrack) · 个人维护
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/rustrak/llmtrack) · 个人维护
 
 **自托管 LLM 网关：统一 API、虚拟密钥与团队用量计费**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rustrak/llmtrack 星数(近 6 点)"
-    x-axis ["2026-10-25", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 7, 10]
+    title "rustrak/llmtrack 星数(近 7 点)"
+    x-axis ["2026-10-25", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 7, 10, 11]
 ```
 
-2026-10-25 3 → 2026-12-02 10（+7）
+2026-10-25 3 → 2026-12-03 11（+8）
 
 
 ---

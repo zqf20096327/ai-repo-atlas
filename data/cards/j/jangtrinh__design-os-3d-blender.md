@@ -1,6 +1,6 @@
 # jangtrinh/design-os-3d-blender
 
-⭐ 123 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/jangtrinh/design-os-3d-blender) · [官网](https://jangtrinh.github.io/design-os-3d-blender/) · 个人维护
+⭐ 124 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/jangtrinh/design-os-3d-blender) · [官网](https://jangtrinh.github.io/design-os-3d-blender/) · 个人维护
 
 **让编码 agent 通过 MCP 在 Blender 中建模并交付可打印零件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jangtrinh/design-os-3d-blender 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 100 --> 125
-    line [107, 102, 112, 113, 115, 116, 117, 118, 120, 121, 122, 123, 123]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 100 --> 126
+    line [107, 102, 112, 113, 115, 116, 117, 118, 120, 121, 122, 123, 124]
 ```
 
-2026-10-30 107 → 2026-12-02 123（+16）
+2026-10-31 107 → 2026-12-03 124（+17）
 
 
 ---

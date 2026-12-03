@@ -1,6 +1,6 @@
 # ai-guard-dev/eslint-plugin-ai-guard
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) · [官网](https://getaiguard.dev) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) · [官网](https://getaiguard.dev) · 组织维护
 
 **检测 AI 辅助代码缺陷模式的 ESLint 插件与 CI 守护工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-guard-dev/eslint-plugin-ai-guard 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-19", "2026-12-03"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-10-30 19 → 2026-12-02 21（+2）
+2026-10-31 19 → 2026-12-03 21（+2）
 
 
 ---

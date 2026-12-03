@@ -1,6 +1,6 @@
 # stkzlv/ContentEngineAI
 
-⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/stkzlv/ContentEngineAI) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/stkzlv/ContentEngineAI) · 个人维护
 
 **电商产品短视频自动化生产流水线，含抓取/配音/字幕/发布**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stkzlv/ContentEngineAI 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-30", "2026-12-03"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

@@ -44,13 +44,13 @@ NX-AI 维护的 mLSTM（矩阵 LSTM）内核库，提供 JAX、PyTorch 原生实
 
 ```mermaid
 xychart-beta
-    title "NX-AI/mlstm_kernels 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "NX-AI/mlstm_kernels 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 95 --> 98
-    line [96, 97]
+    line [96, 97, 97]
 ```
 
-2026-10-30 96 → 2026-12-02 97（+1）
+2026-10-31 96 → 2026-12-03 97（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # datolabs-io/opsy
 
-⭐ 206 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/datolabs-io/opsy) · 组织维护
+⭐ 207 · Go · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/datolabs-io/opsy) · 组织维护
 
 **面向 SRE/DevOps 的 AI 命令行运维助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "datolabs-io/opsy 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 204 --> 207
-    line [206, 205, 206, 206]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 204 --> 208
+    line [206, 205, 206, 207]
 ```
 
-2026-10-30 206 → 2026-12-02 206（+0）
+2026-10-31 206 → 2026-12-03 207（+1）
 
 
 ---

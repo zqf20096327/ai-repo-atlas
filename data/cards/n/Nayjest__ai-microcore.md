@@ -1,6 +1,6 @@
 # Nayjest/ai-microcore
 
-⭐ 108 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Nayjest/ai-microcore) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Nayjest/ai-microcore) · 个人维护
 
 **为 Python 开发者提供的 LLM 与向量库适配层，简化 AI 应用开发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nayjest/ai-microcore 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 107 --> 112
+    line [108, 111]
 ```
 
-2026-10-30 108 → 2026-12-02 108（+0）
+2026-10-31 108 → 2026-12-03 111（+3）
 
 
 ---

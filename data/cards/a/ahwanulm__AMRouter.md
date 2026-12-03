@@ -1,6 +1,6 @@
 # ahwanulm/AMRouter
 
-⭐ 15 · JavaScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/ahwanulm/AMRouter) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/ahwanulm/AMRouter) · 个人维护
 
 **自托管 AI 网关：单一端点代理多家 AI 提供商并自动故障转移**
 
@@ -45,12 +45,12 @@ Express 后端 + Vite/React 前端的自托管 AI 网关，对外暴露 OpenAI �
 ```mermaid
 xychart-beta
     title "ahwanulm/AMRouter 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

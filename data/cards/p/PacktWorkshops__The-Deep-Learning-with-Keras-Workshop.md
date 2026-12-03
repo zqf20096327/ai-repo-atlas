@@ -45,12 +45,12 @@ Packt 出版的《The Deep Learning with Keras Workshop》一书配套仓库，�
 ```mermaid
 xychart-beta
     title "PacktWorkshops/The-Deep-Learning-with-Keras-Workshop 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-10-30 51 → 2026-12-02 51（+0）
+2026-10-31 51 → 2026-12-03 51（+0）
 
 
 ---

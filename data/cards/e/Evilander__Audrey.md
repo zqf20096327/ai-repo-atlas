@@ -45,12 +45,12 @@ Audrey 以 npm 包安装在 Codex / Claude Code 旁，通过 hooks 形成记忆�
 ```mermaid
 xychart-beta
     title "Evilander/Audrey 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-10-30 26 → 2026-12-02 26（+0）
+2026-10-31 26 → 2026-12-03 26（+0）
 
 
 ---

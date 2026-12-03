@@ -1,6 +1,6 @@
 # lez-s/StereoDiffusion
 
-⭐ 98 · Python · MIT · 推送 2025-12-25 · [GitHub](https://github.com/lez-s/StereoDiffusion) · [官网](https://arxiv.org/abs/2403.04965) · 个人维护
+⭐ 99 · Python · MIT · 推送 2025-12-25 · [GitHub](https://github.com/lez-s/StereoDiffusion) · [官网](https://arxiv.org/abs/2403.04965) · 个人维护
 
 **基于 Stable Diffusion 的免训练立体图像对生成方法**
 
@@ -44,12 +44,12 @@ StereoDiffusion 是一篇 CVPR 论文的官方实现：在原始 Stable Diffusio
 ```mermaid
 xychart-beta
     title "lez-s/StereoDiffusion 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 97 --> 99
-    line [98, 98]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 97 --> 100
+    line [98, 99]
 ```
 
-2026-10-30 98 → 2026-12-02 98（+0）
+2026-10-31 98 → 2026-12-03 99（+1）
 
 
 ---

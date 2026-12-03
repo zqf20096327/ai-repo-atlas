@@ -1,6 +1,6 @@
 # Vojtechs199/deepseek-v3-webui-x64
 
-⭐ 216 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Vojtechs199/deepseek-v3-webui-x64) · 个人维护
+⭐ 207 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Vojtechs199/deepseek-v3-webui-x64) · 个人维护
 
 **DeepSeek V3 的 Windows x64 便携打包分发，本地运行 WebUI 与 API**
 
@@ -39,6 +39,18 @@
 
 > L13: **DeepSeek V3** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, T
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vojtechs199/deepseek-v3-webui-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 206 --> 217
+    line [216, 207]
+```
+
+2026-12-02 216 → 2026-12-03 207（-9）
 
 
 ---

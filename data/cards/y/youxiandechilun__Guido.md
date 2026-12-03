@@ -1,6 +1,6 @@
 # youxiandechilun/Guido
 
-⭐ 40 · Java · 推送 2026-07-11 · [GitHub](https://github.com/youxiandechilun/Guido) · 个人维护 · 中文 README
+⭐ 41 · Java · 推送 2026-07-11 · [GitHub](https://github.com/youxiandechilun/Guido) · 个人维护 · 中文 README
 
 **景区导览 AI 数字人系统：多模态问答、本地 RAG 与路线推荐**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youxiandechilun/Guido 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 35 --> 41
-    line [37, 36, 39, 40, 40]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 35 --> 42
+    line [37, 36, 39, 40, 41]
 ```
 
-2026-10-30 37 → 2026-12-02 40（+3）
+2026-10-31 37 → 2026-12-03 41（+4）
 
 
 ---

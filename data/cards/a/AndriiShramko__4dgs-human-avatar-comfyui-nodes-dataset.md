@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AndriiShramko/4dgs-human-avatar-comfyui-nodes-dataset 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-27", "2026-12-02"]
+    title "AndriiShramko/4dgs-human-avatar-comfyui-nodes-dataset 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-27", "2026-12-03"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 12]
+    line [12, 11, 12, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

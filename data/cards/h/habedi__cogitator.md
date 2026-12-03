@@ -1,6 +1,6 @@
 # habedi/cogitator
 
-⭐ 191 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/habedi/cogitator) · [官网](https://habedi.github.io/cogitator/) · 个人维护
+⭐ 190 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/habedi/cogitator) · [官网](https://habedi.github.io/cogitator/) · 个人维护
 
 **帮助研究者与开发者实验思维链提示的 Python 工具库**
 
@@ -46,12 +46,12 @@ Python 库，用于实验和使用大模型中的思维链（CoT）提示方法�
 ```mermaid
 xychart-beta
     title "habedi/cogitator 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 190 --> 192
-    line [191, 191]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 189 --> 192
+    line [191, 190]
 ```
 
-2026-10-30 191 → 2026-12-02 191（+0）
+2026-10-31 191 → 2026-12-03 190（-1）
 
 
 ---

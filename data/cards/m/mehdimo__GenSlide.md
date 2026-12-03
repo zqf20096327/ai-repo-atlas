@@ -1,6 +1,6 @@
 # mehdimo/GenSlide
 
-⭐ 42 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/mehdimo/GenSlide) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-03-13 · [GitHub](https://github.com/mehdimo/GenSlide) · 个人维护
 
 **文本/文档生成 PowerPoint 幻灯片的 LangGraph Agent 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mehdimo/GenSlide 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-10-30 42 → 2026-12-02 42（+0）
+2026-10-31 42 → 2026-12-03 43（+1）
 
 
 ---

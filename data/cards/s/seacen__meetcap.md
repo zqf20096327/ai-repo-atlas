@@ -1,6 +1,6 @@
 # seacen/meetcap
 
-⭐ 306 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
+⭐ 306 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/seacen/meetcap) · [官网](https://meetcap.seacen.dev) · 个人维护 · 中文 README
 
 **Mac 端本地转录会议并生成纪要的会议助手**
 
@@ -46,13 +46,13 @@ macOS 桌面应用：录制任意会议（应用/浏览器标签/会议室/已�
 
 ```mermaid
 xychart-beta
-    title "seacen/meetcap 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-02"]
+    title "seacen/meetcap 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-21", "2026-12-03"]
     y-axis "stars" 238 --> 312
-    line [298, 300, 301, 244, 303, 304, 305, 306, 306]
+    line [300, 301, 244, 303, 304, 305, 306, 306]
 ```
 
-2026-10-30 298 → 2026-12-02 306（+8）
+2026-10-31 300 → 2026-12-03 306（+6）
 
 
 ---

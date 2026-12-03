@@ -1,6 +1,6 @@
 # StarmoonAI/Starmoon
 
-⭐ 546 · TypeScript · GPL-3.0 · 推送 2026-03-27 · [GitHub](https://github.com/StarmoonAI/Starmoon) · [官网](https://www.elatoai.com) · 组织维护
+⭐ 547 · TypeScript · GPL-3.0 · 推送 2026-03-27 · [GitHub](https://github.com/StarmoonAI/Starmoon) · [官网](https://www.elatoai.com) · 组织维护
 
 **开源 ESP32 对话 AI 伴侣设备的软硬件框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StarmoonAI/Starmoon 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 545 --> 548
-    line [546, 547, 546, 547, 546, 546]
+    line [546, 547, 546, 547, 546, 547]
 ```
 
-2026-10-30 546 → 2026-12-02 546（+0）
+2026-10-31 546 → 2026-12-03 547（+1）
 
 
 ---

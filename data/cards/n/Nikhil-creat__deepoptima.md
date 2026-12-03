@@ -1,6 +1,6 @@
 # Nikhil-creat/deepoptima
 
-⭐ 3 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Nikhil-creat/deepoptima) · [官网](https://deepoptima.vercel.app) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Nikhil-creat/deepoptima) · [官网](https://deepoptima.vercel.app) · 个人维护
 
 **表格数据 AutoML 平台：上传 CSV 自动搜索模型**
 
@@ -46,12 +46,12 @@ DeepOptima Studio 是面向表格数据的 AutoML 平台：用户注册后上传
 ```mermaid
 xychart-beta
     title "Nikhil-creat/deepoptima 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 4（+1）
 
 
 ---

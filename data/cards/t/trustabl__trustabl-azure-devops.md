@@ -1,6 +1,6 @@
 # trustabl/trustabl-azure-devops
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/trustabl/trustabl-azure-devops) · 组织维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/trustabl/trustabl-azure-devops) · 组织维护
 
 **在 Azure Pipelines 中扫描 AI agent 代码库可靠性的扩展任务**
 
@@ -46,12 +46,12 @@ Azure DevOps 流水线任务，封装专有工具 trustabl：下载其官方发�
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-azure-devops 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 18 --> 26
     line [19, 24, 19, 25, 25]
 ```
 
-2026-10-30 19 → 2026-12-02 25（+6）
+2026-10-31 19 → 2026-12-03 25（+6）
 
 
 ---

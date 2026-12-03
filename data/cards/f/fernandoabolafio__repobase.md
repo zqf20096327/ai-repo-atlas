@@ -1,6 +1,6 @@
 # fernandoabolafio/repobase
 
-⭐ 17 · TypeScript · MIT · 推送 2026-01-31 · [GitHub](https://github.com/fernandoabolafio/repobase) · [官网](https://repobase.dev) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-01-31 · [GitHub](https://github.com/fernandoabolafio/repobase) · [官网](https://repobase.dev) · 个人维护
 
 **Git 仓库索引与搜索工具，供 AI 工具通过 MCP 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fernandoabolafio/repobase 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 18（+1）
 
 
 ---

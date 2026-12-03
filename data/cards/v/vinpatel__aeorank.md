@@ -1,6 +1,6 @@
 # vinpatel/aeorank
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
 **网站 AI 可见性扫描 CLI：12 维打分并生成 8 个 AI 可读文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vinpatel/aeorank 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-14", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-12-03"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-10-30 18 → 2026-12-02 20（+2）
+2026-10-31 18 → 2026-12-03 20（+2）
 
 
 ---

@@ -45,12 +45,12 @@ Bash/CLI 研究工具：搜索 arXiv、PubMed，解析 DOI（Crossref），经 a
 ```mermaid
 xychart-beta
     title "p7dotorg/paper7 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chickadee-project/chickadee_studio
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/chickadee-project/chickadee_studio) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/chickadee-project/chickadee_studio) · 组织维护
 
 **检测公共网站隐藏广告的桌面应用：OCR+本地ML+DOM分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chickadee-project/chickadee_studio 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-28 16 → 2026-12-02 16（+0）
+2026-10-29 16 → 2026-12-03 16（+0）
 
 
 ---

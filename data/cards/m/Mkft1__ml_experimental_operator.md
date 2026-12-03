@@ -1,6 +1,6 @@
 # Mkft1/ml_experimental_operator
 
-⭐ 3 · Go · 推送 2026-10-17 · [GitHub](https://github.com/Mkft1/ml_experimental_operator) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Kubernetes Operator：自动化 ML 超参数搜索实验**
 

@@ -1,6 +1,6 @@
 # SohaibBazaz/RAG-Based-University-Assistant-Chatbot
 
-⭐ 14 · Python · 推送 2025-12-22 · [GitHub](https://github.com/SohaibBazaz/RAG-Based-University-Assistant-Chatbot) · 个人维护
+⭐ 15 · Python · 推送 2025-12-22 · [GitHub](https://github.com/SohaibBazaz/RAG-Based-University-Assistant-Chatbot) · 个人维护
 
 **面向大学生的 PDF 问答聊天机器人（RAG + Gemini）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SohaibBazaz/RAG-Based-University-Assistant-Chatbot 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-10-31", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-10-30 13 → 2026-12-02 14（+1）
+2026-10-31 13 → 2026-12-03 15（+2）
 
 
 ---

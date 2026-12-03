@@ -1,6 +1,6 @@
 # worldbench/VideoLucy
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/worldbench/VideoLucy) · [官网](https://videolucy.github.io) · 组织维护 · 中文 README
+⭐ 70 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/worldbench/VideoLucy) · [官网](https://videolucy.github.io) · 组织维护 · 中文 README
 
 **长视频理解的深记忆回溯框架，附 EgoMem 评测基准**
 
@@ -45,12 +45,12 @@ NeurIPS 2025 论文的官方实现：VideoLucy 采用渐进粒度的分层记忆
 ```mermaid
 xychart-beta
     title "worldbench/VideoLucy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-10-30 69 → 2026-12-02 69（+0）
+2026-10-31 69 → 2026-12-03 70（+1）
 
 
 ---

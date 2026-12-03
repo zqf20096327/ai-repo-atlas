@@ -1,6 +1,6 @@
 # microsoft/PromptKit
 
-⭐ 116 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/PromptKit) · 组织维护
+⭐ 117 · JavaScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/PromptKit) · 组织维护
 
 **可组合、版本化提示词组件库，覆盖工程任务全流程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/PromptKit 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 112 --> 117
-    line [113, 114, 115, 116]
+    title "microsoft/PromptKit 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-21", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 112 --> 118
+    line [113, 114, 115, 116, 117]
 ```
 
-2026-10-30 113 → 2026-12-02 116（+3）
+2026-10-31 113 → 2026-12-03 117（+4）
 
 
 ---

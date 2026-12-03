@@ -1,6 +1,6 @@
 # guywaldman/magic-cli
 
-⭐ 745 · Rust · MIT · 推送 2026-04-21 · [GitHub](https://github.com/guywaldman/magic-cli) · [官网](https://guywaldman.com/posts/introducing-magic-cli) · 个人维护
+⭐ 744 · Rust · MIT · 推送 2026-04-21 · [GitHub](https://github.com/guywaldman/magic-cli) · [官网](https://guywaldman.com/posts/introducing-magic-cli) · 个人维护
 
 **用 LLM 帮你在终端生成与搜索命令的 CLI 工具**
 
@@ -45,13 +45,13 @@ Rust 编写的命令行工具，借助 LLM 提供三类功能：按自然语言�
 
 ```mermaid
 xychart-beta
-    title "guywaldman/magic-cli 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-02"]
+    title "guywaldman/magic-cli 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-23", "2026-11-29", "2026-12-03"]
     y-axis "stars" 743 --> 747
-    line [745, 744, 745, 744, 746, 745, 746, 745, 745]
+    line [744, 745, 744, 746, 745, 746, 745, 744]
 ```
 
-2026-10-30 745 → 2026-12-02 745（+0）
+2026-10-31 744 → 2026-12-03 744（+0）
 
 
 ---

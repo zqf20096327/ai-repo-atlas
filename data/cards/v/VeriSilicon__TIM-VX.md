@@ -1,6 +1,6 @@
 # VeriSilicon/TIM-VX
 
-⭐ 265 · C · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/VeriSilicon/TIM-VX) · 组织维护
+⭐ 266 · C · NOASSERTION · 推送 2026-03-30 · [GitHub](https://github.com/VeriSilicon/TIM-VX) · 组织维护
 
 **VeriSilicon NPU 的神经网络部署后端绑定模块（C++）**
 
@@ -45,12 +45,12 @@ VeriSilicon 提供的软件集成模块，用于将神经网络部署到 VeriSil
 ```mermaid
 xychart-beta
     title "VeriSilicon/TIM-VX 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 261 --> 266
-    line [263, 262, 263, 264, 265, 265]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 261 --> 267
+    line [263, 262, 263, 264, 265, 266]
 ```
 
-2026-10-30 263 → 2026-12-02 265（+2）
+2026-10-31 263 → 2026-12-03 266（+3）
 
 
 ---

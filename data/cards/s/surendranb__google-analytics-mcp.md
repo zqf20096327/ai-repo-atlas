@@ -1,6 +1,6 @@
 # surendranb/google-analytics-mcp
 
-⭐ 242 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/surendranb/google-analytics-mcp) · [官网](https://ga4mcp.com) · 个人维护
+⭐ 242 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/surendranb/google-analytics-mcp) · [官网](https://ga4mcp.com) · 个人维护
 
 **把 GA4 网站分析数据接入 AI agent 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "surendranb/google-analytics-mcp 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-03"]
     y-axis "stars" 241 --> 245
     line [243, 244, 243, 244, 243, 242, 242]
 ```
 
-2026-10-30 243 → 2026-12-02 242（-1）
+2026-10-31 243 → 2026-12-03 242（-1）
 
 
 ---

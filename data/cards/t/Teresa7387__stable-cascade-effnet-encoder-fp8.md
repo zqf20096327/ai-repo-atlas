@@ -1,6 +1,6 @@
 # Teresa7387/stable-cascade-effnet-encoder-fp8
 
-⭐ 203 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Teresa7387/stable-cascade-effnet-encoder-fp8) · 个人维护 · 中文 README
+⭐ 189 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Teresa7387/stable-cascade-effnet-encoder-fp8) · 个人维护 · 中文 README
 
 **Windows 便携版 Stable Cascade effnet encoder 分发包，开箱运行**
 
@@ -39,6 +39,18 @@
 
 > L13: **Stable Cascade: effnet encoder.safetensors** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distrib
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Teresa7387/stable-cascade-effnet-encoder-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 188 --> 204
+    line [203, 189]
+```
+
+2026-12-02 203 → 2026-12-03 189（-14）
 
 
 ---

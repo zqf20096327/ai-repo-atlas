@@ -1,6 +1,6 @@
 # LunonAI/lunon-deep-research
 
-⭐ 82 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LunonAI/lunon-deep-research) · [官网](https://lunon.ai) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LunonAI/lunon-deep-research) · [官网](https://lunon.ai) · 组织维护
 
 **自研深度研究 agent：一个问题生成带引用的结构化报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LunonAI/lunon-deep-research 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
-    y-axis "stars" 81 --> 83
-    line [82, 82]
+    x-axis ["2026-11-29", "2026-12-03"]
+    y-axis "stars" 81 --> 84
+    line [82, 83]
 ```
 
-2026-11-29 82 → 2026-12-02 82（+0）
+2026-11-29 82 → 2026-12-03 83（+1）
 
 
 ---

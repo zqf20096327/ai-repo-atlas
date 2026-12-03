@@ -1,6 +1,6 @@
 # edujbarrios/llm7R
 
-⭐ 38 · R · GPL-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/edujbarrios/llm7R) · [官网](https://llm7.io/) · 个人维护
+⭐ 43 · R · GPL-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/edujbarrios/llm7R) · [官网](https://llm7.io/) · 个人维护
 
 **在 R 中调用 LLM7.io API 的轻量客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "edujbarrios/llm7R 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-15", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38]
+    title "edujbarrios/llm7R 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 34 --> 44
+    line [35, 36, 37, 38, 43]
 ```
 
-2026-10-30 35 → 2026-12-02 38（+3）
+2026-10-31 35 → 2026-12-03 43（+8）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "thisisnabi/Nube 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-12-02"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    title "thisisnabi/Nube 星数(近 2 点)"
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-10-28 3 → 2026-12-02 5（+2）
+2026-10-29 5 → 2026-12-03 5（+0）
 
 
 ---

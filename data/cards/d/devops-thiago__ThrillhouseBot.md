@@ -1,6 +1,6 @@
 # devops-thiago/ThrillhouseBot
 
-⭐ 38 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
+⭐ 39 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
 **自托管的 AI 代码审查 GitHub App：审 PR diff 并给内联建议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devops-thiago/ThrillhouseBot 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 35 --> 39
-    line [37, 36, 37, 38, 38]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 35 --> 40
+    line [37, 36, 37, 38, 39]
 ```
 
-2026-10-30 37 → 2026-12-02 38（+1）
+2026-10-31 37 → 2026-12-03 39（+2）
 
 
 ---

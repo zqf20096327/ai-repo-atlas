@@ -1,6 +1,6 @@
 # FusionBrainLab/gigaevo-core
 
-⭐ 129 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FusionBrainLab/gigaevo-core) · [官网](https://airi-institute.github.io/gigaevo-cover/) · 组织维护
+⭐ 130 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FusionBrainLab/gigaevo-core) · [官网](https://airi-institute.github.io/gigaevo-cover/) · 组织维护
 
 **用 LLM 做变异算子的进化算法框架，自动迭代改进程序**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FusionBrainLab/gigaevo-core 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 126 --> 130
-    line [128, 127, 129, 129]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 126 --> 131
+    line [128, 127, 129, 130]
 ```
 
-2026-10-30 128 → 2026-12-02 129（+1）
+2026-10-31 128 → 2026-12-03 130（+2）
 
 
 ---

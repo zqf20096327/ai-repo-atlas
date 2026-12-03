@@ -42,12 +42,12 @@ Paperspace 官方 CLI：通过终端命令 pspace [command] [flags] 管理和操
 ```mermaid
 xychart-beta
     title "Paperspace/cli 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

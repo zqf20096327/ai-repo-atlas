@@ -1,6 +1,6 @@
 # EM-GeekLab/LLMOne
 
-⭐ 90 · TypeScript · MulanPSL-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/EM-GeekLab/LLMOne) · 组织维护 · 中文 README
+⭐ 90 · TypeScript · MulanPSL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/EM-GeekLab/LLMOne) · 组织维护 · 中文 README
 
 **企业级大模型私有化部署平台：全栈自动化交付推理服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EM-GeekLab/LLMOne 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 88 --> 91
     line [90, 89, 90, 90]
 ```
 
-2026-10-30 90 → 2026-12-02 90（+0）
+2026-10-31 90 → 2026-12-03 90（+0）
 
 
 ---

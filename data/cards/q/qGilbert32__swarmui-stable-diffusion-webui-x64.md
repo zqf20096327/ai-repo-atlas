@@ -1,6 +1,6 @@
 # qGilbert32/swarmui-stable-diffusion-webui-x64
 
-⭐ 185 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/qGilbert32/swarmui-stable-diffusion-webui-x64) · 个人维护
+⭐ 180 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/qGilbert32/swarmui-stable-diffusion-webui-x64) · 个人维护
 
 **Windows x64 便携版 Stable Diffusion 工作室，解压即运行本地生图**
 
@@ -40,6 +40,18 @@
 > L13: **SwarmUI Stable Diffusion** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L35: |**Memory**|4 GB RAM minimum (8 GB+ recommended)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qGilbert32/swarmui-stable-diffusion-webui-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 179 --> 186
+    line [185, 180]
+```
+
+2026-12-02 185 → 2026-12-03 180（-5）
 
 
 ---

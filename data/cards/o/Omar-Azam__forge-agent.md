@@ -1,6 +1,6 @@
 # Omar-Azam/forge-agent
 
-⭐ 42 · JavaScript · MIT · 推送 2026-07-23 · [GitHub](https://github.com/Omar-Azam/forge-agent) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-07-23 · [GitHub](https://github.com/Omar-Azam/forge-agent) · 个人维护
 
 **免费自主编程 agent：浏览器驱动网页版 AI 写代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Omar-Azam/forge-agent 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-03"]
     y-axis "stars" 36 --> 43
-    line [38, 39, 37, 40, 41, 42, 42]
+    line [38, 39, 37, 40, 41, 42, 41]
 ```
 
-2026-10-30 38 → 2026-12-02 42（+4）
+2026-10-31 38 → 2026-12-03 41（+3）
 
 
 ---

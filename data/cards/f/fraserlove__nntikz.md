@@ -1,6 +1,6 @@
 # fraserlove/nntikz
 
-⭐ 101 · TeX · MIT · 推送 2026-03-31 · [GitHub](https://github.com/fraserlove/nntikz) · 个人维护
+⭐ 102 · TeX · MIT · 推送 2026-03-31 · [GitHub](https://github.com/fraserlove/nntikz) · 个人维护
 
 **神经网络与深度学习概念的 TikZ 图集，供学术写作使用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fraserlove/nntikz 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 102]
 ```
 
-2026-10-30 100 → 2026-12-02 101（+1）
+2026-10-31 100 → 2026-12-03 102（+2）
 
 
 ---

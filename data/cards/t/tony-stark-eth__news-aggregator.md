@@ -1,6 +1,6 @@
 # tony-stark-eth/news-aggregator
 
-⭐ 18 · PHP · MIT · 推送 2026-07-18 · [GitHub](https://github.com/tony-stark-eth/news-aggregator) · 个人维护
+⭐ 18 · PHP · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tony-stark-eth/news-aggregator) · 个人维护
 
 **自托管的 AI 增强 RSS/Atom 新闻聚合器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tony-stark-eth/news-aggregator 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-30 18 → 2026-12-02 18（+0）
+2026-10-31 18 → 2026-12-03 18（+0）
 
 
 ---

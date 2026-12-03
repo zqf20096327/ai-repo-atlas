@@ -1,6 +1,6 @@
 # lincolixavier/job-hunt-agent
 
-⭐ 37 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/lincolixavier/job-hunt-agent) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lincolixavier/job-hunt-agent) · 个人维护
 
 **把 AI 编码代理改造成求职助理的工作流与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lincolixavier/job-hunt-agent 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 20 --> 38
-    line [21, 26, 30, 35, 37, 37]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 20 --> 40
+    line [21, 26, 30, 35, 37, 39]
 ```
 
-2026-11-23 21 → 2026-12-02 37（+16）
+2026-11-23 21 → 2026-12-03 39（+18）
 
 
 ---

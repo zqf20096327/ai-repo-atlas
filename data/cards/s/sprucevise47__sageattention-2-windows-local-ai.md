@@ -1,6 +1,6 @@
 # sprucevise47/sageattention-2-windows-local-ai
 
-⭐ 176 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sprucevise47/sageattention-2-windows-local-ai) · 个人维护
+⭐ 164 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sprucevise47/sageattention-2-windows-local-ai) · 个人维护
 
 **Windows x64 免编译的 SageAttention 2 便携运行包，含本地 WebUI**
 
@@ -39,6 +39,18 @@
 
 > L13: **SageAttention 2 Windows** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with 
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sprucevise47/sageattention-2-windows-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 163 --> 177
+    line [176, 164]
+```
+
+2026-12-02 176 → 2026-12-03 164（-12）
 
 
 ---

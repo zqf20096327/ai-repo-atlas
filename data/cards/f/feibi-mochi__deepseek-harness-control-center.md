@@ -1,6 +1,6 @@
 # feibi-mochi/deepseek-harness-control-center
 
-⭐ 77 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/feibi-mochi/deepseek-harness-control-center) · 个人维护 · 中文 README
+⭐ 76 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/feibi-mochi/deepseek-harness-control-center) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：余额/用量/峰谷计费监控与多账户管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "feibi-mochi/deepseek-harness-control-center 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-03"]
     y-axis "stars" 74 --> 79
-    line [78, 75, 78, 77, 77]
+    line [78, 75, 78, 77, 76]
 ```
 
-2026-10-30 78 → 2026-12-02 77（-1）
+2026-10-31 78 → 2026-12-03 76（-2）
 
 
 ---

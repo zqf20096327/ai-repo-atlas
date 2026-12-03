@@ -1,6 +1,6 @@
 # HIT-Champion/Signet
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/HIT-Champion/Signet) · [官网](https://signet.htechcs.com) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/HIT-Champion/Signet) · [官网](https://signet.htechcs.com) · 组织维护
 
 **自部署电子公文核心平台，含越南 NĐ 30/2020 电子办公室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HIT-Champion/Signet 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03"]
     y-axis "stars" 9 --> 21
     line [10, 20, 20]
 ```
 
-2026-11-02 10 → 2026-12-02 20（+10）
+2026-11-02 10 → 2026-12-03 20（+10）
 
 
 ---

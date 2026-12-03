@@ -1,6 +1,6 @@
 # ArtificialAnalysis/aa-agentperf-local
 
-⭐ 136 · Python · Apache-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/ArtificialAnalysis/aa-agentperf-local) · [官网](https://artificialanalysis.ai) · 组织维护
+⭐ 138 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ArtificialAnalysis/aa-agentperf-local) · [官网](https://artificialanalysis.ai) · 组织维护
 
 **本地 LLM 推理性能基准工具：回放真实 agent 轨迹测吞吐与延迟**
 
@@ -46,12 +46,12 @@ Artificial Analysis 开源的本地模型服务基准测试工具：将录制的
 ```mermaid
 xychart-beta
     title "ArtificialAnalysis/aa-agentperf-local 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 106 --> 138
-    line [118, 123, 124, 126, 108, 129, 132, 133, 134, 133, 134, 135, 136]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 105 --> 141
+    line [123, 124, 126, 108, 129, 132, 133, 134, 133, 134, 135, 136, 138]
 ```
 
-2026-10-30 118 → 2026-12-02 136（+18）
+2026-10-31 123 → 2026-12-03 138（+15）
 
 
 ---

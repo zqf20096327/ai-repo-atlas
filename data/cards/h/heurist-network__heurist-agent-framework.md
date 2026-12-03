@@ -1,6 +1,6 @@
 # heurist-network/heurist-agent-framework
 
-⭐ 827 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/heurist-network/heurist-agent-framework) · [官网](https://agent.heurist.ai/) · 组织维护
+⭐ 828 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/heurist-network/heurist-agent-framework) · [官网](https://agent.heurist.ai/) · 组织维护
 
 **多接口 AI agent 框架：构建带推理、工具与记忆的智能体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "heurist-network/heurist-agent-framework 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-29", "2026-11-30", "2026-12-03"]
     y-axis "stars" 825 --> 830
-    line [826, 828, 826, 828, 829, 828, 827, 826, 827, 827]
+    line [826, 828, 826, 828, 829, 828, 827, 826, 827, 828]
 ```
 
-2026-10-30 826 → 2026-12-02 827（+1）
+2026-10-31 826 → 2026-12-03 828（+2）
 
 
 ---

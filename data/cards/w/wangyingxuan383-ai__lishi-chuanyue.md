@@ -1,6 +1,6 @@
 # wangyingxuan383-ai/lishi-chuanyue
 
-⭐ 13 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/wangyingxuan383-ai/lishi-chuanyue) · [官网](https://github.com/wangyingxuan383-ai/lishi-chuanyue/releases) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/wangyingxuan383-ai/lishi-chuanyue) · [官网](https://github.com/wangyingxuan383-ai/lishi-chuanyue/releases) · 个人维护 · 中文 README
 
 **装在手机和电脑里的历史穿越 AI 互动小说应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wangyingxuan383-ai/lishi-chuanyue 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-12-03"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 13（+0）
 
 
 ---

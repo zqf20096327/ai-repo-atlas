@@ -41,6 +41,18 @@
 > L39: In this study, the dataset used to train the DL-based channel estimation models is generated through a reference ex
 > L48: This dataset is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may shar
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ocatak/6g-channel-estimation-dataset 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
+```
+
+2026-12-02 64 → 2026-12-03 64（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b3d2e6edcc48` · [字段定义](../../DATASET.md)*

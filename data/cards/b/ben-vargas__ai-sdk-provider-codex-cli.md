@@ -1,6 +1,6 @@
 # ben-vargas/ai-sdk-provider-codex-cli
 
-⭐ 72 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ben-vargas/ai-sdk-provider-codex-cli) · 个人维护
+⭐ 73 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ben-vargas/ai-sdk-provider-codex-cli) · 个人维护
 
 **让 AI SDK 通过 Codex CLI 调用 ChatGPT 订阅的社区 provider**
 
@@ -46,12 +46,12 @@ Vercel AI SDK v7 的社区 provider 包，通过 spawn OpenAI Codex CLI 使开�
 ```mermaid
 xychart-beta
     title "ben-vargas/ai-sdk-provider-codex-cli 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 70 --> 73
-    line [71, 72, 72]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 70 --> 74
+    line [71, 72, 73]
 ```
 
-2026-10-30 71 → 2026-12-02 72（+1）
+2026-10-31 71 → 2026-12-03 73（+2）
 
 
 ---

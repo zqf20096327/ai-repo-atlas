@@ -1,6 +1,6 @@
 # owkin/FLamby
 
-⭐ 246 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/owkin/FLamby) · [官网](https://owkin.github.io/FLamby/) · 组织维护
+⭐ 247 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/owkin/FLamby) · [官网](https://owkin.github.io/FLamby/) · 组织维护
 
 **医疗跨孤岛联邦学习基准套件：7 个真实数据集与策略评测**
 
@@ -46,12 +46,12 @@ Owkin 维护的 cross-silo 联邦学习（FL）基准：以 dataset suite 形式
 ```mermaid
 xychart-beta
     title "owkin/FLamby 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 245 --> 247
-    line [246, 246]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 245 --> 248
+    line [246, 247]
 ```
 
-2026-10-30 246 → 2026-12-02 246（+0）
+2026-10-31 246 → 2026-12-03 247（+1）
 
 
 ---

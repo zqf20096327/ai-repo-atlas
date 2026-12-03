@@ -1,6 +1,6 @@
 # Picovoice/speech-to-text-benchmark
 
-⭐ 699 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Picovoice/speech-to-text-benchmark) · [官网](https://picovoice.ai/) · 组织维护
+⭐ 700 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/Picovoice/speech-to-text-benchmark) · [官网](https://picovoice.ai/) · 组织维护
 
 **对多个语音识别引擎进行基准测试的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Picovoice/speech-to-text-benchmark 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-25", "2026-12-03"]
     y-axis "stars" 698 --> 701
-    line [699, 700, 699, 699]
+    line [699, 700, 699, 700]
 ```
 
-2026-10-30 699 → 2026-12-02 699（+0）
+2026-10-31 699 → 2026-12-03 700（+1）
 
 
 ---

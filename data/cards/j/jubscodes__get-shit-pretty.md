@@ -1,6 +1,6 @@
 # jubscodes/get-shit-pretty
 
-⭐ 59 · JavaScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/jubscodes/get-shit-pretty) · [官网](https://gsp.jubs.studio/) · 个人维护
+⭐ 60 · JavaScript · MIT · 推送 2026-06-07 · [GitHub](https://github.com/jubscodes/get-shit-pretty) · [官网](https://gsp.jubs.studio/) · 个人维护
 
 **面向 AI 编码工具的设计工程技能系统：从品牌到代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jubscodes/get-shit-pretty 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 57, 58, 57, 58, 59, 59]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 54 --> 61
+    line [55, 56, 57, 58, 57, 58, 59, 60]
 ```
 
-2026-10-30 55 → 2026-12-02 59（+4）
+2026-10-31 55 → 2026-12-03 60（+5）
 
 
 ---

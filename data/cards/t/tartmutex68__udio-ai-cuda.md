@@ -1,6 +1,6 @@
 # tartmutex68/udio-ai-cuda
 
-⭐ 186 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tartmutex68/udio-ai-cuda) · 个人维护 · 中文 README
+⭐ 184 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tartmutex68/udio-ai-cuda) · 个人维护 · 中文 README
 
 **Windows x64 便携式 AI 生成工作室整合包（CUDA/GGUF/FP8）**
 
@@ -40,6 +40,18 @@
 > L3: **Udio AI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 > L13: **Udio AI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tartmutex68/udio-ai-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 183 --> 187
+    line [186, 184]
+```
+
+2026-12-02 186 → 2026-12-03 184（-2）
 
 
 ---

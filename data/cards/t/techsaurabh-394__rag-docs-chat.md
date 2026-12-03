@@ -1,6 +1,6 @@
 # techsaurabh-394/rag-docs-chat
 
-⭐ 3 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/techsaurabh-394/rag-docs-chat) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/techsaurabh-394/rag-docs-chat) · 个人维护
 
 **上传 PDF 提问并返回带出处引用答案的 RAG 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techsaurabh-394/rag-docs-chat 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 3（+0）
 
 
 ---

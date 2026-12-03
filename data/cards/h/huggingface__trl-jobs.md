@@ -45,12 +45,12 @@ Hugging Face 官方维护的 TRL Jobs 封装库：通过单条命令在 Hugging 
 ```mermaid
 xychart-beta
     title "huggingface/trl-jobs 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-10-30 73 → 2026-12-02 73（+0）
+2026-10-31 73 → 2026-12-03 73（+0）
 
 
 ---

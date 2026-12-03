@@ -1,6 +1,6 @@
 # HowieHwong/TrustLLM
 
-⭐ 635 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/HowieHwong/TrustLLM) · [官网](https://trustllmbenchmark.github.io/TrustLLM-Website/) · 组织维护
+⭐ 637 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/HowieHwong/TrustLLM) · [官网](https://trustllmbenchmark.github.io/TrustLLM-Website/) · 组织维护
 
 **评测 LLM 可信度的研究工具包：六维度基准与评分**
 
@@ -46,12 +46,12 @@ ICML 2024 论文配套的开源研究工具包，用于评估大语言模型在�
 ```mermaid
 xychart-beta
     title "HowieHwong/TrustLLM 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 631 --> 637
-    line [634, 632, 635, 636, 635, 635]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 631 --> 638
+    line [634, 632, 635, 636, 635, 637]
 ```
 
-2026-10-30 634 → 2026-12-02 635（+1）
+2026-10-31 634 → 2026-12-03 637（+3）
 
 
 ---

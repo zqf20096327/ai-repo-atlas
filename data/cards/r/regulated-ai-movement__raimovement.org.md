@@ -43,13 +43,13 @@ raimovement.org 网站的代码库与静态内容仓库，基于 Next.js 与 nex
 
 ```mermaid
 xychart-beta
-    title "regulated-ai-movement/raimovement.org 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "regulated-ai-movement/raimovement.org 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 10, 11, 11]
+    line [11, 10, 11, 11]
 ```
 
-2026-10-30 10 → 2026-12-02 11（+1）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

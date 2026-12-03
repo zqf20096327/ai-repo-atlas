@@ -1,6 +1,6 @@
 # vanich-git/MelonTools
 
-⭐ 8 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vanich-git/MelonTools) · 个人维护 · 中文 README
+⭐ 9 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vanich-git/MelonTools) · 个人维护 · 中文 README
 
 **本地桌面应用：管理 Codex 账户池、多模型网关与定时任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vanich-git/MelonTools 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 7, 8, 8]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-26", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 7, 8, 9]
 ```
 
-2026-11-16 3 → 2026-12-02 8（+5）
+2026-11-16 3 → 2026-12-03 9（+6）
 
 
 ---

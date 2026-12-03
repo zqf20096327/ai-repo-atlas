@@ -1,6 +1,6 @@
 # delltrak/wamcp
 
-⭐ 32 · TypeScript · 推送 2026-11-27 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
+⭐ 32 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
 
 **让 AI agent 通过 MCP 接入 WhatsApp 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "delltrak/wamcp 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-22", "2026-11-29", "2026-12-03"]
     y-axis "stars" 25 --> 33
     line [26, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-10-30 26 → 2026-12-02 32（+6）
+2026-10-31 26 → 2026-12-03 32（+6）
 
 
 ---

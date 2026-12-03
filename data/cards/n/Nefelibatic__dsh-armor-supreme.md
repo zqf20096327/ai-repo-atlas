@@ -1,6 +1,6 @@
 # Nefelibatic/dsh-armor-supreme
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Nefelibatic/dsh-armor-supreme) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Nefelibatic/dsh-armor-supreme) · 个人维护 · 中文 README
 
 **DSH agent 的破甲预设插件：红队测试用的分层提示词装配**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nefelibatic/dsh-armor-supreme 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 5 --> 20
-    line [6, 10, 13, 15, 17, 19]
+    title "Nefelibatic/dsh-armor-supreme 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 5 --> 21
+    line [6, 10, 13, 15, 17, 19, 20]
 ```
 
-2026-11-23 6 → 2026-12-02 19（+13）
+2026-11-23 6 → 2026-12-03 20（+14）
 
 
 ---

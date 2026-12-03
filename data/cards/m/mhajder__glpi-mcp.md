@@ -1,6 +1,6 @@
 # mhajder/glpi-mcp
 
-⭐ 5 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mhajder/glpi-mcp) · [官网](https://pypi.org/project/glpi-mcp-server/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mhajder/glpi-mcp) · [官网](https://pypi.org/project/glpi-mcp-server/) · 个人维护
 
 **让 AI agent 通过 MCP 操作 GLPI 工单、资产与知识库的服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mhajder/glpi-mcp 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-12-02"]
+    title "mhajder/glpi-mcp 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 3, 5]
+    line [3, 4, 3, 5, 5]
 ```
 
-2026-11-10 3 → 2026-12-02 5（+2）
+2026-11-10 3 → 2026-12-03 5（+2）
 
 
 ---

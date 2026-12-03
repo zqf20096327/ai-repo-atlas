@@ -1,6 +1,6 @@
 # jmrplens/gitlab-mcp-server
 
-⭐ 57 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
+⭐ 57 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
 
 **让 AI 助手执行 GitLab 操作的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jmrplens/gitlab-mcp-server 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03"]
     y-axis "stars" 44 --> 58
     line [45, 47, 48, 49, 51, 52, 53, 54, 56, 57, 57]
 ```
 
-2026-10-30 45 → 2026-12-02 57（+12）
+2026-10-31 45 → 2026-12-03 57（+12）
 
 
 ---

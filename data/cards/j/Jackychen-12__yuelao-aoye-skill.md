@@ -1,6 +1,6 @@
 # Jackychen-12/yuelao-aoye-skill
 
-⭐ 10 · HTML · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Jackychen-12/yuelao-aoye-skill) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Jackychen-12/yuelao-aoye-skill) · 个人维护 · 中文 README
 
 **婚恋条件定位报告的 Claude Agent Skill：分步问答后输出画像匹配**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jackychen-12/yuelao-aoye-skill 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-13", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-13 10 → 2026-12-02 10（+0）
+2026-11-13 10 → 2026-12-03 11（+1）
 
 
 ---

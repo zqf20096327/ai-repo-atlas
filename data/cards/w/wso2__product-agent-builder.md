@@ -1,6 +1,6 @@
 # wso2/product-agent-builder
 
-⭐ 42 · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/wso2/product-agent-builder) · 组织维护
+⭐ 42 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wso2/product-agent-builder) · 组织维护
 
 **给开发者的开源 AI agent 构建平台，可视化+代码双向开发**
 
@@ -45,13 +45,13 @@ Choreo Agent Builder 是一个开源 IDE，可通过可视化设计器、编写 
 
 ```mermaid
 xychart-beta
-    title "wso2/product-agent-builder 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "wso2/product-agent-builder 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 1 --> 45
-    line [4, 37, 38, 4, 42, 42]
+    line [37, 38, 4, 42, 42]
 ```
 
-2026-10-30 4 → 2026-12-02 42（+38）
+2026-10-31 37 → 2026-12-03 42（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # browsemake/browser-cli
 
-⭐ 50 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/browsemake/browser-cli) · 组织维护
+⭐ 49 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/browsemake/browser-cli) · 组织维护
 
 **供 LLM agent 调用的浏览器自动化命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "browsemake/browser-cli 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49, 50, 50]
+    line [49, 50, 49, 50, 49]
 ```
 
-2026-10-30 49 → 2026-12-02 50（+1）
+2026-10-31 49 → 2026-12-03 49（+0）
 
 
 ---

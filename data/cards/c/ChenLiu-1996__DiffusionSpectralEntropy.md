@@ -1,6 +1,6 @@
 # ChenLiu-1996/DiffusionSpectralEntropy
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-02-14 · [GitHub](https://github.com/ChenLiu-1996/DiffusionSpectralEntropy) · [官网](https://arxiv.org/abs/2312.04823) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-02-14 · [GitHub](https://github.com/ChenLiu-1996/DiffusionSpectralEntropy) · [官网](https://arxiv.org/abs/2312.04823) · 组织维护
 
 **测量神经网络表征熵与互信息的科研库（DSE/DSMI）**
 
@@ -47,12 +47,12 @@ Krishnaswamy Lab（耶鲁）发表的 ICMLW 2023/IEEE CISS 2024 论文官方实�
 ```mermaid
 xychart-beta
     title "ChenLiu-1996/DiffusionSpectralEntropy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 18（+1）
 
 
 ---

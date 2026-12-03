@@ -1,6 +1,6 @@
 # liuminxin45/star-library
 
-⭐ 9 · C · MIT · 推送 2026-11-03 · [GitHub](https://github.com/liuminxin45/star-library) · [官网](https://www.liuminxin.cn/works/star-library) · 个人维护 · 中文 README
+⭐ 9 · C · MIT · 推送 2026-12-01 · [GitHub](https://github.com/liuminxin45/star-library) · [官网](https://www.liuminxin.cn/works/star-library) · 个人维护 · 中文 README
 
 **给 GitHub 收藏者的本地星标管理器：中文概括与发现**
 
@@ -45,13 +45,13 @@ Windows 原生的 GitHub Stars 管理器，用 Win32/Direct2D 实现为单文件
 
 ```mermaid
 xychart-beta
-    title "liuminxin45/star-library 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    title "liuminxin45/star-library 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9, 9]
 ```
 
-2026-10-28 6 → 2026-12-02 9（+3）
+2026-10-29 7 → 2026-12-03 9（+2）
 
 
 ---

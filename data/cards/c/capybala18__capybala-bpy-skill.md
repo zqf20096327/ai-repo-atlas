@@ -1,6 +1,6 @@
 # capybala18/capybala-bpy-skill
 
-⭐ 12 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/capybala18/capybala-bpy-skill) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/capybala18/capybala-bpy-skill) · 个人维护 · 中文 README
 
 **驱动 AI agent 无头操作 Blender 建模渲染的技能文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "capybala18/capybala-bpy-skill 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 8 --> 13
-    line [10, 9, 10, 11, 12, 12]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 8 --> 14
+    line [10, 9, 10, 11, 12, 13]
 ```
 
-2026-10-30 10 → 2026-12-02 12（+2）
+2026-10-31 10 → 2026-12-03 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # bjh0222/AIEdu
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/bjh0222/AIEdu) · 个人维护 · 中文 README
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/bjh0222/AIEdu) · 个人维护 · 中文 README
 
 **本地优先的 AI 学习材料生成与阅读工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bjh0222/AIEdu 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 3（+0）
 
 
 ---

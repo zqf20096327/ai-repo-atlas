@@ -1,6 +1,6 @@
 # artemnovitckii/person-to-skill
 
-⭐ 10 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/artemnovitckii/person-to-skill) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/artemnovitckii/person-to-skill) · 个人维护
 
 **把书籍、文档与 YouTube 视频编译为带引用的跨 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "artemnovitckii/person-to-skill 星数(近 2 点)"
-    x-axis ["2026-11-11", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-11", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-11 10 → 2026-12-02 10（+0）
+2026-11-11 10 → 2026-12-03 11（+1）
 
 
 ---

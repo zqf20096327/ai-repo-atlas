@@ -1,6 +1,6 @@
 # obrenoalvim/zero-drift
 
-⭐ 38 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/obrenoalvim/zero-drift) · [官网](https://github.com/obrenoalvim/zero-drift) · 个人维护
+⭐ 37 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/obrenoalvim/zero-drift) · [官网](https://github.com/obrenoalvim/zero-drift) · 个人维护
 
 **让 Claude Code 长会话保持不漂移的任务交接技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "obrenoalvim/zero-drift 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-11-21", "2026-11-26", "2026-12-03"]
     y-axis "stars" 33 --> 39
-    line [37, 34, 35, 36, 37, 36, 37, 38, 38]
+    line [37, 34, 35, 36, 37, 36, 37, 38, 37]
 ```
 
-2026-10-30 37 → 2026-12-02 38（+1）
+2026-10-31 37 → 2026-12-03 37（+0）
 
 
 ---

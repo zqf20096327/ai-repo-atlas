@@ -1,6 +1,6 @@
 # fal-ai/fal-js
 
-⭐ 190 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/fal-ai/fal-js) · [官网](https://fal.ai) · 组织维护
+⭐ 190 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fal-ai/fal-js) · [官网](https://fal.ai) · 组织维护
 
 **面向开发者的 fal.ai 模型服务 JavaScript/TypeScript 客户端库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fal-ai/fal-js 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
     y-axis "stars" 186 --> 191
     line [188, 187, 189, 190, 190]
 ```
 
-2026-10-30 188 → 2026-12-02 190（+2）
+2026-10-31 188 → 2026-12-03 190（+2）
 
 
 ---

@@ -45,12 +45,12 @@ Penn State 网络安全实验室发布的书籍《AI for Cybersecurity: A Handbo
 ```mermaid
 xychart-beta
     title "PSUCyberSecurityLab/AIforCybersecurity 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-27 24 → 2026-12-02 24（+0）
+2026-11-27 24 → 2026-12-03 24（+0）
 
 
 ---

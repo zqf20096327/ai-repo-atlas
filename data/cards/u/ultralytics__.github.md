@@ -1,6 +1,6 @@
 # ultralytics/.github
 
-⭐ 85 · AGPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/ultralytics/.github) · [官网](https://ultralytics.com) · 组织维护
+⭐ 88 · AGPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/ultralytics/.github) · [官网](https://ultralytics.com) · 组织维护
 
 **Ultralytics 组织级 GitHub 社区健康文件与模板仓库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ultralytics/.github 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 79 --> 86
-    line [80, 81, 83, 84, 85]
+    title "ultralytics/.github 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 79 --> 89
+    line [80, 81, 83, 84, 85, 88]
 ```
 
-2026-10-30 80 → 2026-12-02 85（+5）
+2026-10-31 80 → 2026-12-03 88（+8）
 
 
 ---

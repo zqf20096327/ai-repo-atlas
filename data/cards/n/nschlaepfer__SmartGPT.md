@@ -45,12 +45,12 @@ SmartGPT 是构建 AI agent 的 TypeScript 框架，采用推理模型与上下�
 ```mermaid
 xychart-beta
     title "nschlaepfer/SmartGPT 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-10-30 68 → 2026-12-02 68（+0）
+2026-10-31 68 → 2026-12-03 68（+0）
 
 
 ---

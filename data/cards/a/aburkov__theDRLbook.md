@@ -1,6 +1,6 @@
 # aburkov/theDRLbook
 
-⭐ 15 · Jupyter Notebook · 推送 2026-10-31 · [GitHub](https://github.com/aburkov/theDRLbook) · [官网](http://www.thedrlbook.com) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-10-31 · [GitHub](https://github.com/aburkov/theDRLbook) · [官网](http://www.thedrlbook.com) · 个人维护
 
 **《百页深度强化学习》官方代码仓库**
 
@@ -40,13 +40,13 @@ Andriy Burkov 所著 The Hundred-Page Deep Reinforcement Learning Book 的官方
 
 ```mermaid
 xychart-beta
-    title "aburkov/theDRLbook 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 14, 15]
+    title "aburkov/theDRLbook 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 14, 15, 16]
 ```
 
-2026-11-15 10 → 2026-12-02 15（+5）
+2026-11-15 10 → 2026-12-03 16（+6）
 
 
 ---

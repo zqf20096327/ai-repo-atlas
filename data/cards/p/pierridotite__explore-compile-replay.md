@@ -45,13 +45,13 @@ ECR 是一个确定性的 agent 测试模式与开放契约：agent 按角色探
 
 ```mermaid
 xychart-beta
-    title "pierridotite/explore-compile-replay 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02"]
+    title "pierridotite/explore-compile-replay 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 3 --> 10
-    line [4, 7, 8, 9]
+    line [4, 7, 8, 9, 9]
 ```
 
-2026-11-26 4 → 2026-12-02 9（+5）
+2026-11-26 4 → 2026-12-03 9（+5）
 
 
 ---

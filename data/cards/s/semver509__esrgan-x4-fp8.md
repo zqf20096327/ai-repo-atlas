@@ -1,6 +1,6 @@
 # semver509/esrgan-x4-fp8
 
-⭐ 176 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/semver509/esrgan-x4-fp8) · 个人维护 · 中文 README
+⭐ 170 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/semver509/esrgan-x4-fp8) · 个人维护 · 中文 README
 
 **Windows x64 本地 ESRGAN x4 超分便携整合包：解压即用**
 
@@ -40,6 +40,18 @@
 > L13: **ESRGAN x4** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tri
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L33: |**OS**|Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "semver509/esrgan-x4-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 169 --> 177
+    line [176, 170]
+```
+
+2026-12-02 176 → 2026-12-03 170（-6）
 
 
 ---

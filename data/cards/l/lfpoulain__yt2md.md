@@ -1,6 +1,6 @@
 # lfpoulain/yt2md
 
-⭐ 8 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/lfpoulain/yt2md) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/lfpoulain/yt2md) · 个人维护
 
 **全本地转录 YouTube 频道并生成 RAG 语料库的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lfpoulain/yt2md 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 6, 7, 8, 8]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 6, 7, 8, 9]
 ```
 
-2026-11-22 3 → 2026-12-02 8（+5）
+2026-11-22 3 → 2026-12-03 9（+6）
 
 
 ---

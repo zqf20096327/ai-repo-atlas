@@ -1,6 +1,6 @@
 # Cookiezisg/Anselm
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Cookiezisg/Anselm) · [官网](https://anselm.website) · 个人维护 · 中文 README
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Cookiezisg/Anselm) · [官网](https://anselm.website) · 个人维护 · 中文 README
 
 **本地优先的桌面 Agent 工作流平台：对话生成并持久运行工作流**
 
@@ -46,13 +46,13 @@ Flutter 桌面应用 + Go sidecar + SQLite 的本地运行时：用户用自然�
 
 ```mermaid
 xychart-beta
-    title "Cookiezisg/Anselm 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-27", "2026-12-02"]
+    title "Cookiezisg/Anselm 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
     y-axis "stars" 9 --> 13
-    line [11, 10, 12, 12]
+    line [10, 12, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 10 → 2026-12-03 12（+2）
 
 
 ---

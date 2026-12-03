@@ -1,6 +1,6 @@
 # CaicoLeung/aic
 
-⭐ 24 · Rust · 推送 2026-11-30 · [GitHub](https://github.com/CaicoLeung/aic) · [官网](https://caicoleung.github.io/aic-web/) · 个人维护 · 中文 README
+⭐ 23 · Rust · 推送 2026-11-30 · [GitHub](https://github.com/CaicoLeung/aic) · [官网](https://caicoleung.github.io/aic-web/) · 个人维护 · 中文 README
 
 **Rust CLI：把工作区改动拆成原子提交，复用已有 AI 授权**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CaicoLeung/aic 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-12-03"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    line [22, 23, 24, 23]
 ```
 
-2026-10-30 22 → 2026-12-02 24（+2）
+2026-10-31 22 → 2026-12-03 23（+1）
 
 
 ---

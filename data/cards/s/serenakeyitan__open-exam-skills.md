@@ -1,6 +1,6 @@
 # serenakeyitan/open-exam-skills
 
-⭐ 179 · Python · NOASSERTION · 推送 2026-02-02 · [GitHub](https://github.com/serenakeyitan/open-exam-skills) · [官网](https://kael.im/) · 个人维护
+⭐ 180 · Python · NOASSERTION · 推送 2026-02-02 · [GitHub](https://github.com/serenakeyitan/open-exam-skills) · [官网](https://kael.im/) · 个人维护
 
 **面向学生与教师的学习技能集：思维导图/闪卡/测验/引用核查**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "serenakeyitan/open-exam-skills 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 155 --> 181
-    line [163, 164, 157, 170, 174, 175, 177, 178, 179, 179]
+    title "serenakeyitan/open-exam-skills 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 155 --> 182
+    line [164, 157, 170, 174, 175, 177, 178, 179, 180]
 ```
 
-2026-10-30 163 → 2026-12-02 179（+16）
+2026-10-31 164 → 2026-12-03 180（+16）
 
 
 ---

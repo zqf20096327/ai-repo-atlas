@@ -1,6 +1,6 @@
 # deijany/searxng-ai-summary
 
-⭐ 4 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/deijany/searxng-ai-summary) · [官网](https://hub.docker.com/r/deijany/searxng-ai-summary) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/deijany/searxng-ai-summary) · [官网](https://hub.docker.com/r/deijany/searxng-ai-summary) · 个人维护
 
 **自托管代理：为 SearXNG 结果叠加可切换模型的 AI 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deijany/searxng-ai-summary 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-10-29", "2026-10-31", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-10-28 3 → 2026-12-02 4（+1）
+2026-10-29 3 → 2026-12-03 5（+2）
 
 
 ---

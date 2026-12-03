@@ -1,6 +1,6 @@
 # Codehagen/Quincy
 
-⭐ 8 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Codehagen/Quincy) · [官网](https://hirequincy.com) · 个人维护
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Codehagen/Quincy) · [官网](https://hirequincy.com) · 个人维护
 
 **面向内容创作者的 AI 内容主管 agent：从素材生成各渠道草稿并发布**
 
@@ -46,12 +46,12 @@ Quincy 是一个自托管的 Next.js 应用，定位为 AI 内容主管：用户
 ```mermaid
 xychart-beta
     title "Codehagen/Quincy 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 5 --> 10
+    line [6, 7, 8, 9]
 ```
 
-2026-11-21 6 → 2026-12-02 8（+2）
+2026-11-21 6 → 2026-12-03 9（+3）
 
 
 ---

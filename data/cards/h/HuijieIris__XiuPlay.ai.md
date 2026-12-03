@@ -1,6 +1,6 @@
 # HuijieIris/XiuPlay.ai
 
-⭐ 3 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/HuijieIris/XiuPlay.ai) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先桌面 agent：把一个游戏点子变成可玩的 Web/Godot 游戏**
 

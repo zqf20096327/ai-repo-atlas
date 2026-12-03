@@ -1,6 +1,6 @@
 # haslam22/blackstone
 
-⭐ 42 · Java · MIT · 推送 2025-12-19 · [GitHub](https://github.com/haslam22/blackstone) · 个人维护
+⭐ 41 · Java · MIT · 推送 2025-12-19 · [GitHub](https://github.com/haslam22/blackstone) · 个人维护
 
 **带内置 AI 的五子棋（Gomoku）游戏管理器**
 
@@ -45,12 +45,12 @@ Java 编写的五子棋对局程序，包含基于 Negamax（Minimax + α-β 剪
 ```mermaid
 xychart-beta
     title "haslam22/blackstone 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 40 --> 43
+    line [42, 41]
 ```
 
-2026-10-30 42 → 2026-12-02 42（+0）
+2026-10-31 42 → 2026-12-03 41（-1）
 
 
 ---

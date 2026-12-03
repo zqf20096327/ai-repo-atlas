@@ -1,6 +1,6 @@
 # xyun92/trilane
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/xyun92/trilane) · [官网](https://github.com/xyun92/trilane) · 组织维护 · 中文 README
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/xyun92/trilane) · [官网](https://github.com/xyun92/trilane) · 组织维护 · 中文 README
 
 **面向授权灰盒测试的自主 AI 渗透测试与多 agent 安全审计工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xyun92/trilane 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 29 --> 34
     line [31, 32, 30, 33, 33]
 ```
 
-2026-10-30 31 → 2026-12-02 33（+2）
+2026-10-31 31 → 2026-12-03 33（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # copserotor/jboogx-machine-learner-animatediff-webui
 
-⭐ 175 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/copserotor/jboogx-machine-learner-animatediff-webui) · 个人维护
+⭐ 169 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/copserotor/jboogx-machine-learner-animatediff-webui) · 个人维护
 
 **Windows 便携版 ComfyUI 风格 AnimateDiff 工作流整合包，开箱即用**
 
@@ -40,6 +40,18 @@
 > L13: **JBOOGX & MACHINE LEARNER ANIMATEDIFF WORKFLOW** is a pre-configured, self-contained Windows 10/11 (`x86_64`) dist
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L20: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "copserotor/jboogx-machine-learner-animatediff-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 168 --> 176
+    line [175, 169]
+```
+
+2026-12-02 175 → 2026-12-03 169（-6）
 
 
 ---

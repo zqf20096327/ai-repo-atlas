@@ -1,6 +1,6 @@
 # cryybash/Void
 
-⭐ 43 · Nim · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cryybash/Void) · 个人维护
+⭐ 43 · Nim · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/cryybash/Void) · 个人维护
 
 **给 Vim 用户的终端编辑器：本地编码 agent 编辑需逐条确认**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cryybash/Void 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-29", "2026-12-03"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-29 43 → 2026-12-02 43（+0）
+2026-11-29 43 → 2026-12-03 43（+0）
 
 
 ---

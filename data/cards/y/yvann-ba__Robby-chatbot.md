@@ -1,6 +1,6 @@
 # yvann-ba/Robby-chatbot
 
-⭐ 812 · Python · Apache-2.0 · 推送 2026-02-21 · [GitHub](https://github.com/yvann-ba/Robby-chatbot) · [官网](https://robby-chatbot.streamlit.app/) · 个人维护
+⭐ 813 · Python · Apache-2.0 · 推送 2026-02-21 · [GitHub](https://github.com/yvann-ba/Robby-chatbot) · [官网](https://robby-chatbot.streamlit.app/) · 个人维护
 
 **与 CSV/PDF/TXT 文件及 YouTube 视频对话的开源聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yvann-ba/Robby-chatbot 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
     y-axis "stars" 811 --> 814
-    line [813, 812, 812]
+    line [813, 812, 813]
 ```
 
-2026-10-30 813 → 2026-12-02 812（-1）
+2026-10-31 813 → 2026-12-03 813（+0）
 
 
 ---

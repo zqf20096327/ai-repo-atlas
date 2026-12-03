@@ -1,6 +1,6 @@
 # JunLin615/os-optics
 
-⭐ 46 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JunLin615/os-optics) · [官网](https://opensci-optics.com/) · 个人维护 · 中文 README
 
 **面向工程师与 AI 编码代理的本地光学设计仿真 Python 引擎**
 
@@ -40,6 +40,18 @@
 
 > L27: **OS Optics** (`os-optics`) is a deterministic, local-first Python optical design and physical simulation engine re
 > L44: - **Natively parallel & built for multi-agent swarms** — The simulation core is completely stateless, I/O-free, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JunLin615/os-optics 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 45 --> 50
+    line [46, 49]
+```
+
+2026-12-02 46 → 2026-12-03 49（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ctala/ai-benchmarks-alternativos
 
-⭐ 15 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ctala/ai-benchmarks-alternativos) · [官网](https://benchmarks.cristiantala.com) · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ctala/ai-benchmarks-alternativos) · [官网](https://benchmarks.cristiantala.com) · 个人维护
 
 **面向西语创业者/Agent 开发者的 LLM 西语基准测试与选型数据集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ctala/ai-benchmarks-alternativos 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "ctala/ai-benchmarks-alternativos 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 12 --> 16
-    line [13, 14, 13, 15, 15]
+    line [14, 13, 15, 15]
 ```
 
-2026-10-30 13 → 2026-12-02 15（+2）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

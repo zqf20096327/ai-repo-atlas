@@ -1,6 +1,6 @@
 # sanjio3/SAVR
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/sanjio3/SAVR) · [官网](https://github.com/sanjio3/SAVR/releases/latest) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sanjio3/SAVR) · [官网](https://github.com/sanjio3/SAVR/releases/latest) · 个人维护 · 中文 README
 
 **用本地 LLM 与确定性重放确认 SAST 漏洞报告的扫描流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sanjio3/SAVR 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-11-12", "2026-11-20", "2026-12-03"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-12 5 → 2026-12-02 6（+1）
+2026-11-12 5 → 2026-12-03 6（+1）
 
 
 ---

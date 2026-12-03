@@ -1,6 +1,6 @@
 # SciSharp/Gym.NET
 
-⭐ 141 · C# · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/SciSharp/Gym.NET) · [官网](https://scisharp.github.io/Gym.NET/) · 组织维护
+⭐ 141 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SciSharp/Gym.NET) · [官网](https://scisharp.github.io/Gym.NET/) · 组织维护
 
 **.NET 平台的强化学习环境库：C# 移植 Gymnasium 39 个环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SciSharp/Gym.NET 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
     y-axis "stars" 139 --> 142
     line [141, 140, 141, 140, 141, 141]
 ```
 
-2026-10-30 141 → 2026-12-02 141（+0）
+2026-10-31 141 → 2026-12-03 141（+0）
 
 
 ---

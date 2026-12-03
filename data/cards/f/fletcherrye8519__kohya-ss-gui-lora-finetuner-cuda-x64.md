@@ -1,6 +1,6 @@
 # fletcherrye8519/kohya-ss-gui-lora-finetuner-cuda-x64
 
-⭐ 170 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fletcherrye8519/kohya-ss-gui-lora-finetuner-cuda-x64) · 个人维护
+⭐ 164 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fletcherrye8519/kohya-ss-gui-lora-finetuner-cuda-x64) · 个人维护
 
 **Windows x64 便携版 LoRA 微调工具包（捆绑 CUDA 12.8）**
 
@@ -39,6 +39,18 @@
 
 > L13: **Kohya SS GUI LoRA Fine-Tuner CUDA 12.8** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distributio
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fletcherrye8519/kohya-ss-gui-lora-finetuner-cuda-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 163 --> 171
+    line [170, 164]
+```
+
+2026-12-02 170 → 2026-12-03 164（-6）
 
 
 ---

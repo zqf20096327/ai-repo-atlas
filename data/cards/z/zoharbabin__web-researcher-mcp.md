@@ -1,6 +1,6 @@
 # zoharbabin/web-researcher-mcp
 
-⭐ 79 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zoharbabin/web-researcher-mcp) · [官网](https://zoharbabin.com/web-researcher-mcp/) · 个人维护
+⭐ 81 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/zoharbabin/web-researcher-mcp) · [官网](https://zoharbabin.com/web-researcher-mcp/) · 个人维护
 
 **给 Claude/Cursor 等 MCP 客户端提供联网检索与引文核查的本地服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zoharbabin/web-researcher-mcp 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 69 --> 80
-    line [74, 75, 70, 77, 78, 79, 79]
+    title "zoharbabin/web-researcher-mcp 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 69 --> 82
+    line [75, 70, 77, 78, 79, 81]
 ```
 
-2026-10-30 74 → 2026-12-02 79（+5）
+2026-10-31 75 → 2026-12-03 81（+6）
 
 
 ---

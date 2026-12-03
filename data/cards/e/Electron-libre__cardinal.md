@@ -1,6 +1,6 @@
 # Electron-libre/cardinal
 
-⭐ 5 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Electron-libre/cardinal) · [官网](https://github.com/Electron-libre/cardinal/blob/main/docs/tutorial.md) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Electron-libre/cardinal) · [官网](https://github.com/Electron-libre/cardinal/blob/main/docs/tutorial.md) · 个人维护
 
 **为多项目同步 Claude Code agent 技能、钩子与门禁的脚手架工具**
 
@@ -45,12 +45,12 @@ Cardinal 将一套 Claude Code 技能（issue 工作流、规范编写、发布�
 ```mermaid
 xychart-beta
     title "Electron-libre/cardinal 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-27 5 → 2026-12-02 5（+0）
+2026-11-27 5 → 2026-12-03 5（+0）
 
 
 ---

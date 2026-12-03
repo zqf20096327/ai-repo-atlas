@@ -1,6 +1,6 @@
 # lyzbcy/experiment-report-skill
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lyzbcy/experiment-report-skill) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/lyzbcy/experiment-report-skill) · 个人维护 · 中文 README
 
 **给 AI 编程工具的实验报告生成技能：真实跑实验后交付 md+docx 报告**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lyzbcy/experiment-report-skill 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 9 --> 15
-    line [11, 12, 10, 13, 14, 14]
+    title "lyzbcy/experiment-report-skill 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 9 --> 16
+    line [12, 10, 13, 14, 15]
 ```
 
-2026-10-30 11 → 2026-12-02 14（+3）
+2026-10-31 12 → 2026-12-03 15（+3）
 
 
 ---

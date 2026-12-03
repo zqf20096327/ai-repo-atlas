@@ -1,6 +1,6 @@
 # superXdev/vesper
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/superXdev/vesper) · [官网](https://vesper.frd.lol) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/superXdev/vesper) · [官网](https://vesper.frd.lol) · 个人维护
 
 **面向市场/营销人员：调研公司与竞对，产出增长渠道与实验建议**
 
@@ -45,12 +45,12 @@ Vesper 从公开信息调研一家公司及最多 4 个竞品，输出客户获�
 ```mermaid
 xychart-beta
     title "superXdev/vesper 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-12-02 3（+0）
+2026-11-28 3 → 2026-12-03 4（+1）
 
 
 ---

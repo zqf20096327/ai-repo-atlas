@@ -1,6 +1,6 @@
 # xgxgnpu/Physics-informed-vibe-coding
 
-⭐ 136 · Python · 推送 2026-10-29 · [GitHub](https://github.com/xgxgnpu/Physics-informed-vibe-coding) · 组织维护 · 中文 README
+⭐ 137 · Python · 推送 2026-10-29 · [GitHub](https://github.com/xgxgnpu/Physics-informed-vibe-coding) · 组织维护 · 中文 README
 
 **科学机器学习算法的 JAX-GPU 代码集合（PINNs/PIELM/RFM/神经算子）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xgxgnpu/Physics-informed-vibe-coding 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 130 --> 137
-    line [133, 134, 131, 136, 136]
+    title "xgxgnpu/Physics-informed-vibe-coding 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 130 --> 138
+    line [134, 131, 136, 137]
 ```
 
-2026-10-30 133 → 2026-12-02 136（+3）
+2026-10-31 134 → 2026-12-03 137（+3）
 
 
 ---

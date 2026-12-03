@@ -1,6 +1,6 @@
 # microsoft/brainsmith
 
-⭐ 63 · Python · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/microsoft/brainsmith) · [官网](https://microsoft.github.io/brainsmith/) · 组织维护
+⭐ 64 · Python · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/microsoft/brainsmith) · [官网](https://microsoft.github.io/brainsmith/) · 组织维护
 
 **微软开源工具：把 ONNX 模型自动转为 FPGA 数据流加速器 RTL**
 
@@ -45,12 +45,12 @@ Brainsmith 是微软开源的 AI 加速编译工具链：读取 ONNX 神经网�
 ```mermaid
 xychart-beta
     title "microsoft/brainsmith 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 62, 63, 63]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 62, 63, 64]
 ```
 
-2026-10-29 62 → 2026-12-02 63（+1）
+2026-10-30 62 → 2026-12-03 64（+2）
 
 
 ---

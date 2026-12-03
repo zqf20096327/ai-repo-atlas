@@ -44,13 +44,13 @@ Google DeepMind 论文 Long-form factuality in large language models 的官方�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/long-form-factuality 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-02"]
+    title "google-deepmind/long-form-factuality 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-16", "2026-11-21", "2026-11-26", "2026-12-03"]
     y-axis "stars" 697 --> 701
-    line [699, 700, 698, 699, 698, 699, 699]
+    line [700, 698, 699, 698, 699, 699]
 ```
 
-2026-10-30 699 → 2026-12-02 699（+0）
+2026-10-31 700 → 2026-12-03 699（-1）
 
 
 ---

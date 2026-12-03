@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZhenyuanPAN822/relationship-candlestick-lab 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    title "ZhenyuanPAN822/relationship-candlestick-lab 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 83 --> 86
+    line [84, 85, 85]
 ```
 
-2026-10-30 83 → 2026-12-02 85（+2）
+2026-10-31 84 → 2026-12-03 85（+1）
 
 
 ---

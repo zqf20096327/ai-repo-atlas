@@ -1,6 +1,6 @@
 # frgfm/torch-scan
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/frgfm/torch-scan) · [官网](https://frgfm.github.io/torch-scan/) · 个人维护
+⭐ 221 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/frgfm/torch-scan) · [官网](https://frgfm.github.io/torch-scan/) · 个人维护
 
 **给 PyTorch 开发者度量模型资源开销的分析库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "frgfm/torch-scan 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 220 --> 223
     line [221, 222, 221, 221]
 ```
 
-2026-10-30 221 → 2026-12-02 221（+0）
+2026-10-31 221 → 2026-12-03 221（+0）
 
 
 ---

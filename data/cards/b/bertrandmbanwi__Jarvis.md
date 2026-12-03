@@ -1,6 +1,6 @@
 # bertrandmbanwi/Jarvis
 
-⭐ 47 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/bertrandmbanwi/Jarvis) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/bertrandmbanwi/Jarvis) · 个人维护
 
 **macOS 语音 AI 助手：对话控制电脑、浏览器与日常任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bertrandmbanwi/Jarvis 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 40 --> 48
-    line [41, 42, 41, 43, 45, 46, 47, 47]
+    title "bertrandmbanwi/Jarvis 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 40 --> 49
+    line [42, 41, 43, 45, 46, 47, 48]
 ```
 
-2026-10-30 41 → 2026-12-02 47（+6）
+2026-10-31 42 → 2026-12-03 48（+6）
 
 
 ---

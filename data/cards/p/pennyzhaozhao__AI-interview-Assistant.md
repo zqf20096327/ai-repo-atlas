@@ -46,13 +46,13 @@ macOS（SwiftUI）与 Windows（WPF/.NET 10）双端桌面应用，功能覆盖�
 
 ```mermaid
 xychart-beta
-    title "pennyzhaozhao/AI-interview-Assistant 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    title "pennyzhaozhao/AI-interview-Assistant 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 14 --> 24
-    line [15, 18, 19, 21, 23]
+    line [15, 18, 19, 21, 23, 23]
 ```
 
-2026-11-25 15 → 2026-12-02 23（+8）
+2026-11-25 15 → 2026-12-03 23（+8）
 
 
 ---

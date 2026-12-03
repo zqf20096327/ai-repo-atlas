@@ -1,6 +1,6 @@
 # msobkyy/react-native-shader-orbs
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/msobkyy/react-native-shader-orbs) · [官网](react-native-shader-orbs.vercel.app) · 个人维护
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/msobkyy/react-native-shader-orbs) · [官网](react-native-shader-orbs.vercel.app) · 个人维护
 
 **为 React Native/Expo 开发者提供 33 个 WebGPU shader 球组件**
 
@@ -45,12 +45,12 @@ React Native 与 Expo 的 GPU shader 球组件库，提供 33 个 WebGPU shader�
 ```mermaid
 xychart-beta
     title "msobkyy/react-native-shader-orbs 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-08 4 → 2026-12-02 6（+2）
+2026-11-08 4 → 2026-12-03 7（+3）
 
 
 ---

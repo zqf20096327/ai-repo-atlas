@@ -1,6 +1,6 @@
 # ultralytics/functions-matlab
 
-⭐ 84 · MATLAB · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/ultralytics/functions-matlab) · [官网](https://ultralytics.com) · 组织维护
+⭐ 87 · MATLAB · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/ultralytics/functions-matlab) · [官网](https://ultralytics.com) · 组织维护
 
 **Ultralytics 生态共享的 MATLAB 工具函数库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ultralytics/functions-matlab 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 78 --> 85
-    line [79, 81, 83, 84, 84]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 78 --> 88
+    line [79, 81, 83, 84, 87]
 ```
 
-2026-10-30 79 → 2026-12-02 84（+5）
+2026-10-31 79 → 2026-12-03 87（+8）
 
 
 ---

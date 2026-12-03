@@ -1,6 +1,6 @@
 # mahpate/Vlite
 
-⭐ 3 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mahpate/Vlite) · [官网](https://mahpate.github.io/Vlite/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给嵌入检索应用的 Rust 单文件向量与图数据库**
 
@@ -11,7 +11,7 @@ VLite 以单个 .vlite 文件承载向量、元数据与属性图，可作为嵌
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

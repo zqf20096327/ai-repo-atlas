@@ -1,6 +1,6 @@
 # amarisaster/StardewValley-MCP
 
-⭐ 43 · C# · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/amarisaster/StardewValley-MCP) · 个人维护
+⭐ 44 · C# · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/amarisaster/StardewValley-MCP) · 个人维护
 
 **让 AI 陪伴角色通过 MCP 操作星露谷物语的模组+服务端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amarisaster/StardewValley-MCP 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 36 --> 44
-    line [39, 40, 41, 37, 42, 41, 42, 43, 42, 43, 43]
+    title "amarisaster/StardewValley-MCP 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 36 --> 45
+    line [40, 41, 37, 42, 41, 42, 43, 42, 43, 44]
 ```
 
-2026-10-30 39 → 2026-12-02 43（+4）
+2026-10-31 40 → 2026-12-03 44（+4）
 
 
 ---

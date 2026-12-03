@@ -46,12 +46,12 @@ PyTorch 实现的论文代码库 DCA-BiGRU，对应论文《基于注意力机�
 ```mermaid
 xychart-beta
     title "liguge/Fault-diagnosis-for-small-samples-based-on-attention-mechanism 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 292 --> 297
     line [295, 293, 296, 296]
 ```
 
-2026-10-30 295 → 2026-12-02 296（+1）
+2026-10-31 295 → 2026-12-03 296（+1）
 
 
 ---

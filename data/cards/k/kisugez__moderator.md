@@ -1,6 +1,6 @@
 # kisugez/moderator
 
-⭐ 29 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/kisugez/moderator) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/kisugez/moderator) · 个人维护
 
 **BYOK 内容审核 API：自带 AI key，审消息并跟踪违规用户**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kisugez/moderator 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-12-03"]
     y-axis "stars" 27 --> 33
-    line [32, 28, 29, 29]
+    line [32, 28, 29, 28]
 ```
 
-2026-10-30 32 → 2026-12-02 29（-3）
+2026-10-31 32 → 2026-12-03 28（-4）
 
 
 ---

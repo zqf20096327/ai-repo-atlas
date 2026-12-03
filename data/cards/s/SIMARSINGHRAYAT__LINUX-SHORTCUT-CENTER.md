@@ -1,6 +1,6 @@
 # SIMARSINGHRAYAT/LINUX-SHORTCUT-CENTER
 
-⭐ 80 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/SIMARSINGHRAYAT/LINUX-SHORTCUT-CENTER) · [官网](https://linux-shortcut-center.vercel.app) · 个人维护
+⭐ 81 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/SIMARSINGHRAYAT/LINUX-SHORTCUT-CENTER) · [官网](https://linux-shortcut-center.vercel.app) · 个人维护
 
 **Linux 终端命令与 AI 桌面应用安装指引的策展中心**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SIMARSINGHRAYAT/LINUX-SHORTCUT-CENTER 星数(近 15 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 53 --> 82
-    line [55, 65, 66, 67, 68, 69, 70, 71, 72, 74, 78, 79, 78, 79, 80]
+    title "SIMARSINGHRAYAT/LINUX-SHORTCUT-CENTER 星数(近 16 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 53 --> 83
+    line [55, 65, 66, 67, 68, 69, 70, 71, 72, 74, 78, 79, 78, 79, 80, 81]
 ```
 
-2026-11-08 55 → 2026-12-02 80（+25）
+2026-11-08 55 → 2026-12-03 81（+26）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/aerial-cuda-accelerated-ran
 
-⭐ 465 · C++ · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
+⭐ 468 · C++ · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
 
 **面向 NVIDIA GPU 的 5G/6G 基站软件 SDK，构建 O-RAN 合规 gNB**
 
@@ -45,12 +45,12 @@ NVIDIA Aerial CUDA-Accelerated RAN 是用于构建商用级、符合 3GPP 与 O-
 ```mermaid
 xychart-beta
     title "NVIDIA/aerial-cuda-accelerated-ran 星数(近 12 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 449 --> 466
-    line [452, 453, 450, 456, 457, 458, 459, 460, 462, 464, 465, 465]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 449 --> 469
+    line [452, 453, 450, 456, 457, 458, 459, 460, 462, 464, 465, 468]
 ```
 
-2026-10-29 452 → 2026-12-02 465（+13）
+2026-10-30 452 → 2026-12-03 468（+16）
 
 
 ---

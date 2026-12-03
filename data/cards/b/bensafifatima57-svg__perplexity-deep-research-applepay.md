@@ -1,6 +1,6 @@
 # bensafifatima57-svg/perplexity-deep-research-applepay
 
-⭐ 116 · 推送 2026-11-06 · [GitHub](https://github.com/bensafifatima57-svg/perplexity-deep-research-applepay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 117 · 推送 2026-11-06 · [GitHub](https://github.com/bensafifatima57-svg/perplexity-deep-research-applepay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡以开通 Perplexity Pro 的支付指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "bensafifatima57-svg/perplexity-deep-research-applepay 星数(近 14 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 0 --> 127
-    line [4, 25, 39, 44, 49, 48, 45, 46, 54, 66, 87, 110, 111, 116]
+    title "bensafifatima57-svg/perplexity-deep-research-applepay 星数(近 15 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 128
+    line [4, 25, 39, 44, 49, 48, 45, 46, 54, 66, 87, 110, 111, 116, 117]
 ```
 
-2026-11-08 4 → 2026-12-02 116（+112）
+2026-11-08 4 → 2026-12-03 117（+113）
 
 
 ---

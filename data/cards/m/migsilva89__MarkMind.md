@@ -1,6 +1,6 @@
 # migsilva89/MarkMind
 
-⭐ 106 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/migsilva89/MarkMind) · [官网](https://www.markmind.xyz/) · 个人维护
+⭐ 106 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/migsilva89/MarkMind) · [官网](https://www.markmind.xyz/) · 个人维护
 
 **Chrome 扩展：用 AI 自动整理浏览器书签到合适文件夹**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "migsilva89/MarkMind 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-03"]
     y-axis "stars" 102 --> 107
     line [105, 103, 104, 105, 106, 106]
 ```
 
-2026-10-30 105 → 2026-12-02 106（+1）
+2026-10-31 105 → 2026-12-03 106（+1）
 
 
 ---

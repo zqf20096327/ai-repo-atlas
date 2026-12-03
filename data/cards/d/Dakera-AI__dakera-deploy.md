@@ -1,6 +1,6 @@
 # Dakera-AI/dakera-deploy
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/Dakera-AI/dakera-deploy) · [官网](https://dakera.ai/docs) · 组织维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/Dakera-AI/dakera-deploy) · [官网](https://dakera.ai/docs) · 组织维护
 
 **AI agent 记忆服务器的自托管部署仓库：Docker/K8s/Helm**
 
@@ -47,12 +47,12 @@ Dakera agent 记忆平台的官方部署仓库，提供 Docker Compose、Kuberne
 ```mermaid
 xychart-beta
     title "Dakera-AI/dakera-deploy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 20（+1）
 
 
 ---

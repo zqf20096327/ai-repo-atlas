@@ -1,6 +1,6 @@
 # andrader/jup
 
-⭐ 17 · Python · 推送 2026-08-08 · [GitHub](https://github.com/andrader/jup) · [官网](https://andrader.github.io/jup/) · 个人维护
+⭐ 17 · Python · 推送 2026-12-01 · [GitHub](https://github.com/andrader/jup) · [官网](https://andrader.github.io/jup/) · 个人维护
 
 **跨 AI 助手安装与同步 agent 技能的命令行工具**
 
@@ -46,12 +46,12 @@ Python 编写的 CLI 工具 jup，面向使用多个 AI 编程助手的开发者
 ```mermaid
 xychart-beta
     title "andrader/jup 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 15 --> 18
     line [17, 16, 17, 17]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 17（+0）
 
 
 ---

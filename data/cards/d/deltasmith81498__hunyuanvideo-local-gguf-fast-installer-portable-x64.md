@@ -1,6 +1,6 @@
 # deltasmith81498/hunyuanvideo-local-gguf-fast-installer-portable-x64
 
-⭐ 138 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/deltasmith81498/hunyuanvideo-local-gguf-fast-installer-portable-x64) · 个人维护
+⭐ 135 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/deltasmith81498/hunyuanvideo-local-gguf-fast-installer-portable-x64) · 个人维护
 
 **Windows x64 一体化打包的本地 HunyuanVideo 视频生成环境**
 
@@ -39,6 +39,18 @@
 
 > L13: **HunyuanVideo Local GGUF Fast Installer** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distributio
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deltasmith81498/hunyuanvideo-local-gguf-fast-installer-portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 134 --> 139
+    line [138, 135]
+```
+
+2026-12-02 138 → 2026-12-03 135（-3）
 
 
 ---

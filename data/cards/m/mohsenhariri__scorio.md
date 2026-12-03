@@ -1,6 +1,6 @@
 # mohsenhariri/scorio
 
-⭐ 33 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsenhariri/scorio) · [官网](https://mohsenhariri.github.io/scorio/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsenhariri/scorio) · [官网](https://mohsenhariri.github.io/scorio/) · 个人维护
 
 **LLM 统计学评测与排名框架：贝叶斯评测、排名与答案聚合**
 
@@ -45,12 +45,12 @@ Bayes@N（ICLR 2026）与 Ranking Reasoning LLMs（ACL 2026）论文的配套实
 ```mermaid
 xychart-beta
     title "mohsenhariri/scorio 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03"]
     y-axis "stars" 23 --> 34
-    line [24, 25, 27, 31, 32, 33, 33]
+    line [24, 25, 27, 31, 32, 33, 32]
 ```
 
-2026-10-30 24 → 2026-12-02 33（+9）
+2026-10-31 24 → 2026-12-03 32（+8）
 
 
 ---

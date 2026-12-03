@@ -1,6 +1,6 @@
 # qdrant/examples
 
-⭐ 232 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/qdrant/examples) · 组织维护
+⭐ 232 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/qdrant/examples) · 组织维护
 
 **Qdrant 向量检索引擎的教程与示例集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/examples 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-12-03"]
     y-axis "stars" 229 --> 233
     line [231, 230, 231, 232, 232]
 ```
 
-2026-10-30 231 → 2026-12-02 232（+1）
+2026-10-31 231 → 2026-12-03 232（+1）
 
 
 ---

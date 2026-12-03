@@ -1,6 +1,6 @@
 # alexkroman/tiny-audio
 
-⭐ 180 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/alexkroman/tiny-audio) · [官网](https://huggingface.co/spaces/mazesmazes/tiny-audio) · 个人维护
+⭐ 180 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alexkroman/tiny-audio) · [官网](https://huggingface.co/spaces/mazesmazes/tiny-audio) · 个人维护
 
 **可低成本训练的语音转文字 LLM 开源实现及配套课程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexkroman/tiny-audio 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "alexkroman/tiny-audio 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 174 --> 181
-    line [176, 177, 178, 175, 179, 180]
+    line [176, 177, 178, 175, 179, 180, 180]
 ```
 
-2026-10-30 176 → 2026-12-02 180（+4）
+2026-10-31 176 → 2026-12-03 180（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # vivy-yi/awesome-agent-orchestration
 
-⭐ 118 · NOASSERTION · 推送 2026-03-05 · [GitHub](https://github.com/vivy-yi/awesome-agent-orchestration) · 个人维护 · 中文 README
+⭐ 119 · NOASSERTION · 推送 2026-03-05 · [GitHub](https://github.com/vivy-yi/awesome-agent-orchestration) · 个人维护 · 中文 README
 
 **AI Agent 编排框架与协议策展清单（多智能体/群体智能/MCP/A2A）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vivy-yi/awesome-agent-orchestration 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 102 --> 119
-    line [109, 110, 103, 111, 112, 113, 114, 115, 116, 117, 118]
+    title "vivy-yi/awesome-agent-orchestration 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 102 --> 120
+    line [109, 110, 103, 111, 112, 113, 114, 115, 116, 117, 118, 119]
 ```
 
-2026-10-30 109 → 2026-12-02 118（+9）
+2026-10-31 109 → 2026-12-03 119（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgriciDaniel/hive-mind
 
-⭐ 16 · CC-BY-4.0 · 推送 2026-10-27 · [GitHub](https://github.com/AgriciDaniel/hive-mind) · [官网](agricidaniel.com/hive-mind.pdf) · 个人维护
+⭐ 17 · CC-BY-4.0 · 推送 2026-10-27 · [GitHub](https://github.com/AgriciDaniel/hive-mind) · [官网](agricidaniel.com/hive-mind.pdf) · 个人维护
 
 **AI agent 设计指南：九个部件的架构方法，对照 85 份来源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/hive-mind 星数(近 8 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 3 --> 17
-    line [4, 5, 7, 9, 13, 14, 15, 16]
+    title "AgriciDaniel/hive-mind 星数(近 9 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-02", "2026-11-08", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 18
+    line [4, 5, 7, 9, 13, 14, 15, 16, 17]
 ```
 
-2026-10-29 4 → 2026-12-02 16（+12）
+2026-10-29 4 → 2026-12-03 17（+13）
 
 
 ---

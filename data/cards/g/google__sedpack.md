@@ -1,6 +1,6 @@
 # google/sedpack
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google/sedpack) · [官网](https://google.github.io/sedpack/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/sedpack) · [官网](https://google.github.io/sedpack/) · 组织维护
 
 **面向深度学习的数据打包与数据集存储 Python 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/sedpack 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "google/sedpack 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 37 --> 40
-    line [38, 39, 38, 39, 39]
+    line [39, 38, 39, 39]
 ```
 
-2026-10-30 38 → 2026-12-02 39（+1）
+2026-10-31 39 → 2026-12-03 39（+0）
 
 
 ---

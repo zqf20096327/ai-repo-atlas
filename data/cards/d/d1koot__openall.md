@@ -1,6 +1,6 @@
 # d1koot/openall
 
-⭐ 8 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/d1koot/openall) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/d1koot/openall) · 个人维护
 
 **用 Claude 辅助逆向 Windows x64 程序并汇编成册的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "d1koot/openall 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-11-08", "2026-12-03"]
+    y-axis "stars" 6 --> 9
+    line [8, 7]
 ```
 
-2026-11-08 8 → 2026-12-02 8（+0）
+2026-11-08 8 → 2026-12-03 7（-1）
 
 
 ---

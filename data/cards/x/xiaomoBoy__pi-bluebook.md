@@ -1,6 +1,6 @@
 # xiaomoBoy/pi-bluebook
 
-⭐ 351 · Markdown · MIT · 推送 2026-10-28 · [GitHub](https://github.com/xiaomoBoy/pi-bluebook) · [官网](https://pi.xiaomovps.com) · 个人维护 · 中文 README
+⭐ 352 · Markdown · MIT · 推送 2026-10-28 · [GitHub](https://github.com/xiaomoBoy/pi-bluebook) · [官网](https://pi.xiaomovps.com) · 个人维护 · 中文 README
 
 **Pi Coding Agent 中文学习手册：从安装到长期工作流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaomoBoy/pi-bluebook 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 324 --> 353
-    line [337, 338, 326, 346, 347, 346, 348, 349, 350, 351]
+    title "xiaomoBoy/pi-bluebook 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 324 --> 354
+    line [337, 338, 326, 346, 347, 346, 348, 349, 350, 351, 352]
 ```
 
-2026-10-30 337 → 2026-12-02 351（+14）
+2026-10-31 337 → 2026-12-03 352（+15）
 
 
 ---

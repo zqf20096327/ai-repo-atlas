@@ -1,6 +1,6 @@
 # HimanshuMohanty-Git24/kumokg
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/HimanshuMohanty-Git24/kumokg) · [官网](https://himanshumohanty-git24.github.io/kumokg/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/HimanshuMohanty-Git24/kumokg) · [官网](https://himanshumohanty-git24.github.io/kumokg/) · 个人维护
 
 **为编码 agent 构建带出处校验和人工审核的知识图谱**
 
@@ -47,12 +47,12 @@ KumoKG 将任意语料转换为带逐字引文出处的双时态知识图谱：�
 ```mermaid
 xychart-beta
     title "HimanshuMohanty-Git24/kumokg 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-30", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 5（+2）
 
 
 ---

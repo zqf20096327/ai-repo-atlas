@@ -45,12 +45,12 @@ RAPiD-Seg 论文（ECCV 2024 Oral）的官方 PyTorch 实现：提供 RAPiD（Ra
 ```mermaid
 xychart-beta
     title "l1997i/Rapid_Seg 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-10-30 53 → 2026-12-02 53（+0）
+2026-10-31 53 → 2026-12-03 53（+0）
 
 
 ---

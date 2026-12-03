@@ -1,6 +1,6 @@
 # YesWeAreBot/YesImBot
 
-⭐ 195 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/YesWeAreBot/YesImBot) · [官网](https://docs.yesimbot.chat) · 组织维护 · 中文 README
+⭐ 194 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/YesWeAreBot/YesImBot) · [官网](https://docs.yesimbot.chat) · 组织维护 · 中文 README
 
 **基于 Koishi 的群聊 AI 插件与运行时，让 LLM 融入群聊**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YesWeAreBot/YesImBot 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03"]
     y-axis "stars" 192 --> 196
-    line [194, 193, 194, 195, 195]
+    line [194, 193, 194, 195, 194]
 ```
 
-2026-10-30 194 → 2026-12-02 195（+1）
+2026-10-31 194 → 2026-12-03 194（+0）
 
 
 ---

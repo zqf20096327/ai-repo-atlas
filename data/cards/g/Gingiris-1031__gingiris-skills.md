@@ -1,6 +1,6 @@
 # Gingiris-1031/gingiris-skills
 
-⭐ 92 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Gingiris-1031/gingiris-skills) · 个人维护 · 中文 README
 
 **面向创始人与增长运营的 Claude Code Agent 技能合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Gingiris-1031/gingiris-skills 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 86 --> 93
-    line [87, 88, 87, 89, 90, 91, 92, 92]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 86 --> 94
+    line [87, 88, 87, 89, 90, 91, 92, 93]
 ```
 
-2026-10-30 87 → 2026-12-02 92（+5）
+2026-10-31 87 → 2026-12-03 93（+6）
 
 
 ---

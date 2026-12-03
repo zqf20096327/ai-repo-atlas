@@ -1,6 +1,6 @@
 # neur0map/PikoChan
 
-⭐ 24 · Swift · MIT · 推送 2026-03-12 · [GitHub](https://github.com/neur0map/PikoChan) · 个人维护
+⭐ 25 · Swift · MIT · 推送 2026-03-12 · [GitHub](https://github.com/neur0map/PikoChan) · 个人维护
 
 **驻留 macOS 刘海区的本地 AI 伙伴应用（Mac 用户）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neur0map/PikoChan 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-10-30 23 → 2026-12-02 24（+1）
+2026-10-31 23 → 2026-12-03 25（+2）
 
 
 ---

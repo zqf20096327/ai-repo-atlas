@@ -1,6 +1,6 @@
 # dachosen1/formulaic
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-05-31 · [GitHub](https://github.com/dachosen1/formulaic) · [官网](https://dachosen1.github.io/formulaic/) · 个人维护
+⭐ 10 · R · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/dachosen1/formulaic) · [官网](https://dachosen1.github.io/formulaic/) · 个人维护
 
 **R 用户动态生成公式对象并做质量检查的 R 包**
 
@@ -45,12 +45,12 @@ formulaic 是一个发布于 CRAN 的 R 包，用于以编程方式动态生成�
 ```mermaid
 xychart-beta
     title "dachosen1/formulaic 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

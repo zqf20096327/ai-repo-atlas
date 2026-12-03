@@ -46,12 +46,12 @@ AgentBox 是一个开源 TypeScript SDK，用于在沙箱环境中运行 AI 编�
 ```mermaid
 xychart-beta
     title "TwillAI/agentbox-sdk 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 165 --> 167
     line [166, 166]
 ```
 
-2026-10-30 166 → 2026-12-02 166（+0）
+2026-10-31 166 → 2026-12-03 166（+0）
 
 
 ---

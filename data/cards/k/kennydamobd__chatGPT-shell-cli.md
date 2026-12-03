@@ -1,6 +1,6 @@
 # kennydamobd/chatGPT-shell-cli
 
-⭐ 36 · Shell · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kennydamobd/chatGPT-shell-cli) · 个人维护
+⭐ 34 · Shell · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kennydamobd/chatGPT-shell-cli) · 个人维护
 
 **终端调用 OpenAI 聊天与 DALL-E 图像生成的 shell 脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kennydamobd/chatGPT-shell-cli 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 35 --> 51
-    line [50, 36, 36]
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 33 --> 51
+    line [50, 36, 34]
 ```
 
-2026-11-08 50 → 2026-12-02 36（-14）
+2026-11-08 50 → 2026-12-03 34（-16）
 
 
 ---

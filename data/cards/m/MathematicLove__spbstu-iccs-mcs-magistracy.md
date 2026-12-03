@@ -1,6 +1,6 @@
 # MathematicLove/spbstu-iccs-mcs-magistracy
 
-⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/MathematicLove/spbstu-iccs-mcs-magistracy) · 个人维护
+⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/MathematicLove/spbstu-iccs-mcs-magistracy) · 个人维护
 
 **硕士学习课程作业与论文的存档仓库（俄语）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MathematicLove/spbstu-iccs-mcs-magistracy 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-20", "2026-11-30", "2026-12-03"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-10-30 17 → 2026-12-02 20（+3）
+2026-10-31 17 → 2026-12-03 20（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThomasBury/arfs
 
-⭐ 145 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
 **给数据科学者做全相关特征选择的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThomasBury/arfs 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 144 --> 146
-    line [145, 145]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 144 --> 147
+    line [145, 146]
 ```
 
-2026-10-30 145 → 2026-12-02 145（+0）
+2026-10-31 145 → 2026-12-03 146（+1）
 
 
 ---

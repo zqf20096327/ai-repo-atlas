@@ -1,6 +1,6 @@
 # vlm-run/vlmrun-cookbook
 
-⭐ 312 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/vlm-run/vlmrun-cookbook) · [官网](https://docs.vlm.run/introduction) · 组织维护
+⭐ 313 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/vlm-run/vlmrun-cookbook) · [官网](https://docs.vlm.run/introduction) · 组织维护
 
 **VLM Run 平台的示例与教程集：图像/视频/文档结构化提取**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vlm-run/vlmrun-cookbook 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 310 --> 314
-    line [312, 311, 312, 313, 312, 312]
+    line [312, 311, 312, 313, 312, 313]
 ```
 
-2026-10-30 312 → 2026-12-02 312（+0）
+2026-10-31 312 → 2026-12-03 313（+1）
 
 
 ---

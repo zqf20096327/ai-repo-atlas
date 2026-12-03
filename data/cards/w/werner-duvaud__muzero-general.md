@@ -1,6 +1,6 @@
 # werner-duvaud/muzero-general
 
-⭐ 2,883 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/werner-duvaud/muzero-general) · [官网](https://github.com/werner-duvaud/muzero-general/wiki/MuZero-Documentation) · 个人维护
+⭐ 2,884 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/werner-duvaud/muzero-general) · [官网](https://github.com/werner-duvaud/muzero-general/wiki/MuZero-Documentation) · 个人维护
 
 **给研究者的 MuZero 教学级 PyTorch 实现，可接入 Gymnasium 环境训练**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "werner-duvaud/muzero-general 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2876 --> 2884
-    line [2877, 2878, 2880, 2879, 2880, 2881, 2877, 2878, 2880, 2881, 2882, 2883]
+    title "werner-duvaud/muzero-general 星数(近 13 点)"
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2876 --> 2885
+    line [2877, 2878, 2880, 2879, 2880, 2881, 2877, 2878, 2880, 2881, 2882, 2883, 2884]
 ```
 
-2026-10-30 2,877 → 2026-12-02 2,883（+6）
+2026-10-30 2,877 → 2026-12-03 2,884（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # yami-inc/ai-death-game
 
-⭐ 31 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/yami-inc/ai-death-game) · [官网](https://deathgame.ai.yami.net/) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/yami-inc/ai-death-game) · [官网](https://deathgame.ai.yami.net/) · 组织维护
 
 **浏览器版 AI 死亡游戏：5 个 AI 代理辩论互投，玩家任 GM 介入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yami-inc/ai-death-game 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-10-30 31 → 2026-12-02 31（+0）
+2026-10-31 31 → 2026-12-03 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # engineer-owl/kokoro-tts-cuda
 
-⭐ 267 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/engineer-owl/kokoro-tts-cuda) · 个人维护 · 中文 README
+⭐ 256 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/engineer-owl/kokoro-tts-cuda) · 个人维护 · 中文 README
 
 **Windows CUDA 便携版 Kokoro TTS 语音合成套件**
 
@@ -40,6 +40,18 @@
 > L13: **Kokoro TTS** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tr
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L35: |**Memory**|4 GB RAM minimum (8 GB+ recommended)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "engineer-owl/kokoro-tts-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 255 --> 268
+    line [267, 256]
+```
+
+2026-12-02 267 → 2026-12-03 256（-11）
 
 
 ---

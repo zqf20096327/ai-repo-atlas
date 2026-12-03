@@ -1,6 +1,6 @@
 # Microck/discord.py-self-mcp
 
-⭐ 80 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Microck/discord.py-self-mcp) · [官网](https://www.npmjs.com/package/discord-selfbot-mcp) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Microck/discord.py-self-mcp) · [官网](https://www.npmjs.com/package/discord-selfbot-mcp) · 个人维护
 
 **让 AI 助手操作个人 Discord 账号的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Microck/discord.py-self-mcp 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 72 --> 81
-    line [73, 76, 77, 78, 79, 80, 80]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-22", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 72 --> 82
+    line [73, 76, 77, 78, 79, 80, 81]
 ```
 
-2026-10-30 73 → 2026-12-02 80（+7）
+2026-10-31 73 → 2026-12-03 81（+8）
 
 
 ---

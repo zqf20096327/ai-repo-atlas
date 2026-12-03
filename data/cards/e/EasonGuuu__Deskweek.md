@@ -1,6 +1,6 @@
 # EasonGuuu/Deskweek
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/EasonGuuu/Deskweek) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/EasonGuuu/Deskweek) · 个人维护 · 中文 README
 
 **Windows 桌面周历与待办小组件，可选 AI 提取待办**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EasonGuuu/Deskweek 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-11-10 5 → 2026-12-02 7（+2）
+2026-11-10 5 → 2026-12-03 8（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # PRABHUSIDDARTH/distraction-monitor-v1
 
-⭐ 10 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/PRABHUSIDDARTH/distraction-monitor-v1) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/PRABHUSIDDARTH/distraction-monitor-v1) · 个人维护
 
 **给个人用户的实时屏幕短视频检测与专注提醒工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PRABHUSIDDARTH/distraction-monitor-v1 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 11（+1）
 
 
 ---

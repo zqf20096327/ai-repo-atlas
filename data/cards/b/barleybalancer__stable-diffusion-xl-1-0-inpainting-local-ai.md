@@ -1,6 +1,6 @@
 # barleybalancer/stable-diffusion-xl-1-0-inpainting-local-ai
 
-⭐ 167 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/barleybalancer/stable-diffusion-xl-1-0-inpainting-local-ai) · 个人维护
+⭐ 161 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/barleybalancer/stable-diffusion-xl-1-0-inpainting-local-ai) · 个人维护
 
 **SDXL 1.0 局部重绘模型的 Windows x64 一键便携整合包**
 
@@ -39,6 +39,18 @@
 
 > L13: **stable-diffusion-xl-1.0-inpainting-0.1** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distributio
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "barleybalancer/stable-diffusion-xl-1-0-inpainting-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 160 --> 168
+    line [167, 161]
+```
+
+2026-12-02 167 → 2026-12-03 161（-6）
 
 
 ---

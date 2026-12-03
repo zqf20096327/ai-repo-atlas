@@ -45,13 +45,13 @@ MatPES 是由 Materialyze.AI 实验室与 Materials Project 联合发布的材�
 
 ```mermaid
 xychart-beta
-    title "materialyzeai/matpes 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "materialyzeai/matpes 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 60 --> 63
-    line [61, 62]
+    line [61, 62, 62]
 ```
 
-2026-10-30 61 → 2026-12-02 62（+1）
+2026-10-31 61 → 2026-12-03 62（+1）
 
 
 ---

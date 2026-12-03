@@ -1,6 +1,6 @@
 # NewLifeX/NewLife.AI
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/NewLifeX/NewLife.AI) · 组织维护 · 中文 README
+⭐ 23 · C# · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/NewLifeX/NewLife.AI) · 组织维护 · 中文 README
 
 **.NET 统一 AI 网关库：46 家 LLM 服务商单一接口接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NewLifeX/NewLife.AI 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-02"]
+    title "NewLifeX/NewLife.AI 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-29", "2026-12-03"]
     y-axis "stars" 19 --> 24
-    line [20, 21, 20, 22, 23, 23]
+    line [21, 20, 22, 23, 23]
 ```
 
-2026-10-30 20 → 2026-12-02 23（+3）
+2026-10-31 21 → 2026-12-03 23（+2）
 
 
 ---

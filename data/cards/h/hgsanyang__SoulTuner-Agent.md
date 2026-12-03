@@ -1,6 +1,6 @@
 # hgsanyang/SoulTuner-Agent
 
-⭐ 24 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/hgsanyang/SoulTuner-Agent) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/hgsanyang/SoulTuner-Agent) · 个人维护 · 中文 README
 
 **自然语言音乐推荐 Agent：用一句话获得有解释的歌单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hgsanyang/SoulTuner-Agent 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 23 --> 26
-    line [25, 24, 24]
+    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 22 --> 26
+    line [25, 24, 23]
 ```
 
-2026-10-30 25 → 2026-12-02 24（-1）
+2026-10-31 25 → 2026-12-03 23（-2）
 
 
 ---

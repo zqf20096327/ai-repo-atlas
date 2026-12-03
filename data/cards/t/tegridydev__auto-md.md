@@ -1,6 +1,6 @@
 # tegridydev/auto-md
 
-⭐ 167 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tegridydev/auto-md) · 个人维护
+⭐ 168 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/tegridydev/auto-md) · 个人维护
 
 **把代码库/文档转换为 Markdown 与 RAG 就绪数据包的本地工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tegridydev/auto-md 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 166 --> 168
-    line [167, 167]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 166 --> 169
+    line [167, 168]
 ```
 
-2026-10-30 167 → 2026-12-02 167（+0）
+2026-10-31 167 → 2026-12-03 168（+1）
 
 
 ---

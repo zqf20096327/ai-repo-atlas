@@ -1,6 +1,6 @@
 # web3dev1337/gastown-gui
 
-⭐ 97 · JavaScript · MIT · 推送 2026-08-31 · [GitHub](https://github.com/web3dev1337/gastown-gui) · 个人维护
+⭐ 96 · JavaScript · MIT · 推送 2026-08-31 · [GitHub](https://github.com/web3dev1337/gastown-gui) · 个人维护
 
 **Gas Town 多智能体编排系统的独立 Web 图形界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "web3dev1337/gastown-gui 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 94 --> 98
-    line [95, 96, 95, 96, 97, 97]
+    line [95, 96, 95, 96, 97, 96]
 ```
 
-2026-10-30 95 → 2026-12-02 97（+2）
+2026-10-31 95 → 2026-12-03 96（+1）
 
 
 ---

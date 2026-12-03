@@ -1,6 +1,6 @@
 # kyegomez/ScreenAI
 
-⭐ 389 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/ScreenAI) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 390 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/ScreenAI) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **ScreenAI 视觉语言模型的 PyTorch 复现：UI 与信息图理解**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/ScreenAI 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 386 --> 390
-    line [387, 388, 389, 389]
+    x-axis ["2026-10-31", "2026-11-20", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 386 --> 391
+    line [387, 388, 389, 390]
 ```
 
-2026-10-30 387 → 2026-12-02 389（+2）
+2026-10-31 387 → 2026-12-03 390（+3）
 
 
 ---

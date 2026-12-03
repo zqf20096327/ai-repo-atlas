@@ -1,6 +1,6 @@
 # Alchemist-X/predict-raven
 
-⭐ 77 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Alchemist-X/predict-raven) · [官网](https://forecasting-agent.com) · 个人维护 · 中文 README
+⭐ 78 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Alchemist-X/predict-raven) · [官网](https://forecasting-agent.com) · 个人维护 · 中文 README
 
 **面向预测市场的自主预测/交易 agent 框架，预测事件概率并交易**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Alchemist-X/predict-raven 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 75 --> 79
+    line [76, 77, 78]
 ```
 
-2026-10-30 76 → 2026-12-02 77（+1）
+2026-10-31 76 → 2026-12-03 78（+2）
 
 
 ---

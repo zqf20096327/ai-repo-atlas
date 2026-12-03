@@ -1,6 +1,6 @@
 # appolloqin/huohuo-drama
 
-⭐ 15 · TypeScript · 推送 2026-10-20 · [GitHub](https://github.com/appolloqin/huohuo-drama) · [官网](https://www.seeddrama.com/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/appolloqin/huohuo-drama) · [官网](https://www.seeddrama.com/) · 个人维护 · 中文 README
 
 **面向创作者的开源全栈 AI 短剧与 AI 小说创作平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "appolloqin/huohuo-drama 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-12-02"]
+    title "appolloqin/huohuo-drama 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-19", "2026-12-02", "2026-12-03"]
     y-axis "stars" 12 --> 16
-    line [13, 14, 15]
+    line [13, 14, 15, 15]
 ```
 
-2026-10-30 13 → 2026-12-02 15（+2）
+2026-10-31 13 → 2026-12-03 15（+2）
 
 
 ---

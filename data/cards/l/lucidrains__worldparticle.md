@@ -1,6 +1,6 @@
 # lucidrains/worldparticle
 
-⭐ 58 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/lucidrains/worldparticle) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucidrains/worldparticle) · 个人维护
 
 **WorldParticle 论文的 PyTorch 实现：Transformer 模拟拉格朗日粒子动力学**
 
@@ -43,13 +43,13 @@ lucidrains 维护的 WorldParticle 官方描述中论文实现：用 Transformer
 
 ```mermaid
 xychart-beta
-    title "lucidrains/worldparticle 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 44 --> 59
-    line [45, 46, 48, 51, 52, 53, 54, 55, 58]
+    title "lucidrains/worldparticle 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 44 --> 62
+    line [45, 46, 48, 51, 52, 53, 54, 55, 58, 61]
 ```
 
-2026-10-30 45 → 2026-12-02 58（+13）
+2026-10-31 45 → 2026-12-03 61（+16）
 
 
 ---

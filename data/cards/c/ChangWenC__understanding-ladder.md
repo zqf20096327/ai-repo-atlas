@@ -1,6 +1,6 @@
 # ChangWenC/understanding-ladder
 
-⭐ 124 · MIT · 推送 2026-10-06 · [GitHub](https://github.com/ChangWenC/understanding-ladder) · [官网](https://changwenc.github.io/understanding-ladder/docs/demo/) · 个人维护 · 中文 README
+⭐ 125 · MIT · 推送 2026-10-06 · [GitHub](https://github.com/ChangWenC/understanding-ladder) · [官网](https://changwenc.github.io/understanding-ladder/docs/demo/) · 个人维护 · 中文 README
 
 **按 Karpathy 理解阶梯自动选择格式的 agent 解释技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChangWenC/understanding-ladder 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 113 --> 125
-    line [116, 114, 121, 122, 123, 124, 124]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 113 --> 126
+    line [116, 114, 121, 122, 123, 124, 125]
 ```
 
-2026-10-30 116 → 2026-12-02 124（+8）
+2026-10-31 116 → 2026-12-03 125（+9）
 
 
 ---

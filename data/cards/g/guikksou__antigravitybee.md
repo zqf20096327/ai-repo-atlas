@@ -1,6 +1,6 @@
 # guikksou/antigravitybee
 
-⭐ 5 · Python · 推送 2026-11-24 · [GitHub](https://github.com/guikksou/antigravitybee) · 个人维护
+⭐ 6 · Python · 推送 2026-11-24 · [GitHub](https://github.com/guikksou/antigravitybee) · 个人维护
 
 **Google Antigravity 的像素风桌面宠物挂件，实时同步 agent 状态**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guikksou/antigravitybee 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-21 3 → 2026-12-02 5（+2）
+2026-11-21 3 → 2026-12-03 6（+3）
 
 
 ---

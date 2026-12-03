@@ -1,6 +1,6 @@
 # emit-sds/daily-trace-gases
 
-⭐ 10 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/emit-sds/daily-trace-gases) · [官网](https://www.nature.com/articles/s41598-026-70499-1) · 组织维护
+⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/emit-sds/daily-trace-gases) · [官网](https://www.nature.com/articles/s41598-026-70499-1) · 组织维护
 
 **检测甲烷等四种痕量气体羽流的科研代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emit-sds/daily-trace-gases 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # iusztinpaul/designing-real-world-ai-agents-workshop
 
-⭐ 523 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop) · [官网](https://academy.towardsai.net/courses/agent-engineering?utm_source=github&utm_medium=aieng&utm_campaign=2026_aieng_workshop&utm_id=researchwriter) · 个人维护
+⭐ 525 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop) · [官网](https://academy.towardsai.net/courses/agent-engineering?utm_source=github&utm_medium=aieng&utm_campaign=2026_aieng_workshop&utm_id=researchwriter) · 个人维护
 
 **动手工坊：从零构建深度研究+技术写作多智能体系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iusztinpaul/designing-real-world-ai-agents-workshop 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 516 --> 524
-    line [518, 520, 521, 517, 521, 522, 523, 523]
+    title "iusztinpaul/designing-real-world-ai-agents-workshop 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 516 --> 526
+    line [520, 521, 517, 521, 522, 523, 525]
 ```
 
-2026-10-30 518 → 2026-12-02 523（+5）
+2026-10-31 520 → 2026-12-03 525（+5）
 
 
 ---

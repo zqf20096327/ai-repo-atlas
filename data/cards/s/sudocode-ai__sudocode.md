@@ -1,6 +1,6 @@
 # sudocode-ai/sudocode
 
-⭐ 296 · TypeScript · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/sudocode-ai/sudocode) · [官网](https://sudocode.ai) · 组织维护
+⭐ 295 · TypeScript · Apache-2.0 · 推送 2026-03-18 · [GitHub](https://github.com/sudocode-ai/sudocode) · [官网](https://sudocode.ai) · 组织维护
 
 **开发者工具：在代码仓库内编排与记忆多 coding agent 协作**
 
@@ -45,12 +45,12 @@ sudocode 是一个驻留在 git 仓库中的轻量级 agent 编排系统，面�
 ```mermaid
 xychart-beta
     title "sudocode-ai/sudocode 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 294 --> 297
-    line [295, 296, 296]
+    line [295, 296, 295]
 ```
 
-2026-10-30 295 → 2026-12-02 296（+1）
+2026-10-31 295 → 2026-12-03 295（+0）
 
 
 ---

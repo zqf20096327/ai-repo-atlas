@@ -45,12 +45,12 @@ Itential 官方维护的 Model Context Protocol 服务器，向 AI 助手暴露 
 ```mermaid
 xychart-beta
     title "itential/itential-mcp 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-10-30 36 → 2026-12-02 36（+0）
+2026-10-31 36 → 2026-12-03 36（+0）
 
 
 ---

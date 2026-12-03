@@ -1,6 +1,6 @@
 # impossibleG/phorminx
 
-⭐ 115 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/impossibleG/phorminx) · [官网](phorminx.net) · 个人维护
+⭐ 116 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/impossibleG/phorminx) · [官网](phorminx.net) · 个人维护
 
 **本地优先的 Windows 听写与会议转录笔记应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "impossibleG/phorminx 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02"]
+    title "impossibleG/phorminx 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 107 --> 200
-    line [193, 126, 118, 116, 115, 114, 115]
+    line [193, 126, 118, 116, 115, 114, 115, 116]
 ```
 
-2026-10-30 193 → 2026-12-02 115（-78）
+2026-10-31 193 → 2026-12-03 116（-77）
 
 
 ---

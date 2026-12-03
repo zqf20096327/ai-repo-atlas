@@ -1,6 +1,6 @@
 # pandastack-io/pandaflow
 
-⭐ 11 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/pandastack-io/pandaflow) · [官网](https://pandastack.ai) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/pandastack-io/pandaflow) · [官网](https://pandastack.ai) · 组织维护
 
 **AI agent 可视化工作流构建器：拖拽编排 LLM/数据库/API/代码节点**
 
@@ -45,12 +45,12 @@ PandaFlow 是开源的 AI agent 可视化工作流构建平台：在 React Flow 
 ```mermaid
 xychart-beta
     title "pandastack-io/pandaflow 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-29", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-28 10 → 2026-12-02 11（+1）
+2026-10-29 10 → 2026-12-03 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # FavorPan/ai-daily-pulse
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/FavorPan/ai-daily-pulse) · [官网](https://ai-daily-pulse.top) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FavorPan/ai-daily-pulse) · [官网](https://ai-daily-pulse.top) · 个人维护 · 中文 README
 
 **AI 资讯自动化雷达：评分过滤 51 个 RSS 源生成每日双语摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FavorPan/ai-daily-pulse 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

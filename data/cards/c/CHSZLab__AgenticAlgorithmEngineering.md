@@ -1,6 +1,6 @@
 # CHSZLab/AgenticAlgorithmEngineering
 
-⭐ 178 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
+⭐ 179 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
 **让自主 agent 按算法工程循环优化代码并产出补丁与 PDF 报告的方法论/技能**
 
@@ -46,13 +46,13 @@ Agentic Algorithm Engineering 是一套方法论及其技能/插件实现：将�
 
 ```mermaid
 xychart-beta
-    title "CHSZLab/AgenticAlgorithmEngineering 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 23 --> 192
-    line [37, 67, 143, 161, 170, 176, 178]
+    title "CHSZLab/AgenticAlgorithmEngineering 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 23 --> 193
+    line [37, 67, 143, 161, 170, 176, 178, 179]
 ```
 
-2026-11-22 37 → 2026-12-02 178（+141）
+2026-11-22 37 → 2026-12-03 179（+142）
 
 
 ---

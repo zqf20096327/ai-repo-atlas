@@ -1,6 +1,6 @@
 # UPC-ViRVIG/pymotion
 
-⭐ 69 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/UPC-ViRVIG/pymotion) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-06-19 · [GitHub](https://github.com/UPC-ViRVIG/pymotion) · 组织维护
 
 **面向角色动画神经网络的动作数据处理 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UPC-ViRVIG/pymotion 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 67 --> 71
+    line [68, 69, 70]
 ```
 
-2026-10-30 68 → 2026-12-02 69（+1）
+2026-10-31 68 → 2026-12-03 70（+2）
 
 
 ---

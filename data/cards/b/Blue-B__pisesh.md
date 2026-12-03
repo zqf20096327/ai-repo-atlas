@@ -1,6 +1,6 @@
 # Blue-B/pisesh
 
-⭐ 11 · JavaScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/Blue-B/pisesh) · [官网](https://www.npmjs.com/package/pisesh) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Blue-B/pisesh) · [官网](https://www.npmjs.com/package/pisesh) · 个人维护
 
 **为 pi coding-agent 会话提供书签、搜索与恢复的终端 TUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Blue-B/pisesh 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 9 --> 12
     line [11, 10, 11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

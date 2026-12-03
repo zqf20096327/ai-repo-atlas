@@ -1,6 +1,6 @@
 # LikithMeruvu/AI-Clipping-Software
 
-⭐ 47 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/LikithMeruvu/AI-Clipping-Software) · [官网](https://dqzlwjzg.manus.space) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/LikithMeruvu/AI-Clipping-Software) · [官网](https://dqzlwjzg.manus.space) · 个人维护
 
 **把长视频自动切成带字幕竖屏短视频的剪辑工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LikithMeruvu/AI-Clipping-Software 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 39 --> 48
-    line [41, 40, 41, 42, 43, 44, 45, 46, 47, 47]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 39 --> 51
+    line [41, 40, 41, 42, 43, 44, 45, 46, 47, 50]
 ```
 
-2026-10-30 41 → 2026-12-02 47（+6）
+2026-10-31 41 → 2026-12-03 50（+9）
 
 
 ---

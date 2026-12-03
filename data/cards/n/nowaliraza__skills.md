@@ -1,6 +1,6 @@
 # nowaliraza/skills
 
-⭐ 14 · MIT · 推送 2026-11-20 · [GitHub](https://github.com/nowaliraza/skills) · 个人维护
+⭐ 15 · MIT · 推送 2026-11-20 · [GitHub](https://github.com/nowaliraza/skills) · 个人维护
 
 **面向生产环境工程师的 AI Agent 代码审查技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nowaliraza/skills 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 3 --> 15
-    line [4, 5, 6, 10, 13, 14]
+    title "nowaliraza/skills 星数(近 7 点)"
+    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 16
+    line [4, 5, 6, 10, 13, 14, 15]
 ```
 
-2026-11-21 4 → 2026-12-02 14（+10）
+2026-11-21 4 → 2026-12-03 15（+11）
 
 
 ---

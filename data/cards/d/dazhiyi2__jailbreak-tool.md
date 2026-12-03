@@ -1,6 +1,6 @@
 # dazhiyi2/jailbreak-tool
 
-⭐ 6 · C# · MIT · 推送 2026-10-23 · [GitHub](https://github.com/dazhiyi2/jailbreak-tool) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给本机 AI 客户端注入提示词并从日志验证生效的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

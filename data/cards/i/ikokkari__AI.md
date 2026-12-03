@@ -42,13 +42,13 @@ Ryerson University（Chang School）CCPS 721 Artificial Intelligence I 课程资
 
 ```mermaid
 xychart-beta
-    title "ikokkari/AI 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "ikokkari/AI 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 16, 17, 17]
+    line [17, 16, 17, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 17 → 2026-12-03 17（+0）
 
 
 ---

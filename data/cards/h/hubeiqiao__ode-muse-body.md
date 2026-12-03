@@ -1,6 +1,6 @@
 # hubeiqiao/ode-muse-body
 
-⭐ 39 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/hubeiqiao/ode-muse-body) · [官网](https://youtu.be/0wcoqi5CVuQ) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/hubeiqiao/ode-muse-body) · [官网](https://youtu.be/0wcoqi5CVuQ) · 个人维护
 
 **让 AI agent 经 ESP32 蓝牙实体操控闲置 iPad 的具身系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hubeiqiao/ode-muse-body 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 33 --> 40
-    line [34, 35, 37, 38, 39, 39]
+    x-axis ["2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 33 --> 41
+    line [34, 35, 37, 38, 39, 40]
 ```
 
-2026-11-08 34 → 2026-12-02 39（+5）
+2026-11-08 34 → 2026-12-03 40（+6）
 
 
 ---

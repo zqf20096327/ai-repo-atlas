@@ -1,6 +1,6 @@
 # wycto/dsh-dock
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/wycto/dsh-dock) · [官网](https://www.npmjs.com/package/dsh-dock) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wycto/dsh-dock) · [官网](https://www.npmjs.com/package/dsh-dock) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：一个面板统一管理用量记账、模型与通知等小功能**
 
@@ -47,12 +47,12 @@ DeepSeek Harness（dsh）的功能坞插件：以模块化面板聚合十余项�
 ```mermaid
 xychart-beta
     title "wycto/dsh-dock 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-12-03"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-10-29 15 → 2026-12-02 16（+1）
+2026-10-30 15 → 2026-12-03 16（+1）
 
 
 ---

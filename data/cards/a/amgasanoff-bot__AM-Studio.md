@@ -1,6 +1,6 @@
 # amgasanoff-bot/AM-Studio
 
-⭐ 8 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/amgasanoff-bot/AM-Studio) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/amgasanoff-bot/AM-Studio) · [官网](https://amgasanoff-bot.github.io/AM-Studio/) · 个人维护
 
 **Linux 本地图像生成与照片修复的 Vulkan 桌面 GUI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amgasanoff-bot/AM-Studio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 9
-    line [4, 8]
+    title "amgasanoff-bot/AM-Studio 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 10
+    line [4, 8, 9]
 ```
 
-2026-11-30 4 → 2026-12-02 8（+4）
+2026-11-30 4 → 2026-12-03 9（+5）
 
 
 ---

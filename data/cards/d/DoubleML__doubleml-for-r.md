@@ -1,6 +1,6 @@
 # DoubleML/doubleml-for-r
 
-⭐ 172 · R · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/DoubleML/doubleml-for-r) · [官网](https://docs.doubleml.org) · 组织维护
+⭐ 173 · R · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/DoubleML/doubleml-for-r) · [官网](https://docs.doubleml.org) · 组织维护
 
 **R 语言双重机器学习因果推断包，供研究者估计处理效应**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DoubleML/doubleml-for-r 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 171 --> 173
-    line [172, 172]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 171 --> 174
+    line [172, 173]
 ```
 
-2026-10-30 172 → 2026-12-02 172（+0）
+2026-10-31 172 → 2026-12-03 173（+1）
 
 
 ---

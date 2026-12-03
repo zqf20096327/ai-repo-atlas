@@ -1,6 +1,6 @@
 # brcrusoe72/agent-search
 
-⭐ 90 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/brcrusoe72/agent-search) · [官网](https://pypi.org/project/agentsearch-client/) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/brcrusoe72/agent-search) · [官网](https://pypi.org/project/agentsearch-client/) · 个人维护
 
 **给 AI agent 用的自托管搜索 API 与 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "brcrusoe72/agent-search 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 87 --> 91
-    line [89, 88, 90, 89, 90]
+    title "brcrusoe72/agent-search 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 87 --> 92
+    line [89, 88, 90, 89, 90, 91]
 ```
 
-2026-10-30 89 → 2026-12-02 90（+1）
+2026-10-31 89 → 2026-12-03 91（+2）
 
 
 ---

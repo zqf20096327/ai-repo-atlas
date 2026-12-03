@@ -1,6 +1,6 @@
 # earthai-tech/pycsamt
 
-⭐ 47 · Python · LGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 组织维护 · 中文 README
+⭐ 47 · Python · LGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 组织维护 · 中文 README
 
 **电磁地球物理科研工具箱：数据处理、反演与 AI 辅助**
 
@@ -46,13 +46,13 @@ pyCSAMT v2 是覆盖受控源与天然源电磁地球物理（CSAMT/AMT/MT/TDEM�
 
 ```mermaid
 xychart-beta
-    title "earthai-tech/pycsamt 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-27", "2026-12-02"]
+    title "earthai-tech/pycsamt 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-27", "2026-12-03"]
     y-axis "stars" 42 --> 48
-    line [43, 45, 43, 45, 46, 47, 47]
+    line [45, 43, 45, 46, 47, 47]
 ```
 
-2026-10-30 43 → 2026-12-02 47（+4）
+2026-10-31 45 → 2026-12-03 47（+2）
 
 
 ---

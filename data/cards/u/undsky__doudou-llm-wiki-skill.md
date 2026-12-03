@@ -1,6 +1,6 @@
 # undsky/doudou-llm-wiki-skill
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/undsky/doudou-llm-wiki-skill) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
+⭐ 34 · Python · NOASSERTION · 推送 2026-09-17 · [GitHub](https://github.com/undsky/doudou-llm-wiki-skill) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
 
 **LLM 驱动的个人知识库技能：整理素材并回答问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "undsky/doudou-llm-wiki-skill 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-10-30 33 → 2026-12-02 33（+0）
+2026-10-31 33 → 2026-12-03 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # skyegunasekaran/mikoshi
 
-⭐ 5 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/skyegunasekaran/mikoshi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的 LLM agent 集群实验运行时**
 
@@ -11,7 +11,7 @@ Mikoshi 是开源 Python 运行时，用于研究多个 LLM agent 在共享仓�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

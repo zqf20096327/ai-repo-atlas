@@ -1,6 +1,6 @@
 # CarlosVallejoRuiz/slurp
 
-⭐ 47 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CarlosVallejoRuiz/slurp) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/CarlosVallejoRuiz/slurp) · 个人维护
 
 **面向 AI 编程代理的知识图谱子图选取 CLI：按 token 预算输出最相关子图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CarlosVallejoRuiz/slurp 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-10-30 47 → 2026-12-02 47（+0）
+2026-10-31 47 → 2026-12-03 48（+1）
 
 
 ---

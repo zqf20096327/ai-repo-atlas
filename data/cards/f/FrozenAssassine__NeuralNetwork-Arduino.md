@@ -1,6 +1,6 @@
 # FrozenAssassine/NeuralNetwork-Arduino
 
-⭐ 15 · C++ · 推送 2026-01-05 · [GitHub](https://github.com/FrozenAssassine/NeuralNetwork-Arduino) · [官网](https://medium.com/@FrozenAssassine/neural-network-from-scratch-on-esp32-2a53a7b65f9f) · 个人维护
+⭐ 16 · C++ · 推送 2026-01-05 · [GitHub](https://github.com/FrozenAssassine/NeuralNetwork-Arduino) · [官网](https://medium.com/@FrozenAssassine/neural-network-from-scratch-on-esp32-2a53a7b65f9f) · 个人维护
 
 **在 ESP32/Arduino 上运行神经网络的轻量 C++ 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FrozenAssassine/NeuralNetwork-Arduino 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

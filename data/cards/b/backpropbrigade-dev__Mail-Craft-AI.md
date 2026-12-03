@@ -1,6 +1,6 @@
 # backpropbrigade-dev/Mail-Craft-AI
 
-⭐ 3 · TypeScript · 推送 2026-10-23 · [GitHub](https://github.com/backpropbrigade-dev/Mail-Craft-AI) · [官网](https://ai-email-generator-wine.vercel.app/) · 组织维护
+⭐ 4 · TypeScript · 推送 2026-10-23 · [GitHub](https://github.com/backpropbrigade-dev/Mail-Craft-AI) · [官网](https://ai-email-generator-wine.vercel.app/) · 组织维护
 
 **面向邮件撰写者的 AI 邮件生成器，输入信息生成邮件并可导出**
 
@@ -45,12 +45,12 @@ React + TypeScript 前端与 FastAPI + Groq 后端组成的全栈应用：用户
 ```mermaid
 xychart-beta
     title "backpropbrigade-dev/Mail-Craft-AI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 4（+1）
 
 
 ---

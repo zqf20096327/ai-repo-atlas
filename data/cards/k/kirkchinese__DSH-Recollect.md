@@ -45,13 +45,13 @@ Recollect 是 DeepSeek Harness（DSH）的插件，提供一套兼容 Claude Cod
 
 ```mermaid
 xychart-beta
-    title "kirkchinese/DSH-Recollect 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-23", "2026-11-27", "2026-12-02"]
+    title "kirkchinese/DSH-Recollect 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 4 --> 7
-    line [5, 6, 5, 6]
+    line [5, 6, 5, 6, 6]
 ```
 
-2026-11-08 5 → 2026-12-02 6（+1）
+2026-11-08 5 → 2026-12-03 6（+1）
 
 
 ---

@@ -46,13 +46,13 @@ Cinefoundry 在单台 NVIDIA DGX Spark 上以 26 个角色 agent（创意总监�
 
 ```mermaid
 xychart-beta
-    title "hojiahao/cinefoundry 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-10", "2026-12-02"]
+    title "hojiahao/cinefoundry 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-12-03"]
     y-axis "stars" 8 --> 11
-    line [9, 10, 9, 10, 10]
+    line [10, 9, 10, 10]
 ```
 
-2026-10-29 9 → 2026-12-02 10（+1）
+2026-10-30 10 → 2026-12-03 10（+0）
 
 
 ---

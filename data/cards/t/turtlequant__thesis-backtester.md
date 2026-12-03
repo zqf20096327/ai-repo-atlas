@@ -1,6 +1,6 @@
 # turtlequant/thesis-backtester
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-08-19 · [GitHub](https://github.com/turtlequant/thesis-backtester) · [官网](https://turtlequant.github.io/thesis-backtester/) · 组织维护 · 中文 README
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-08-19 · [GitHub](https://github.com/turtlequant/thesis-backtester) · [官网](https://turtlequant.github.io/thesis-backtester/) · 组织维护 · 中文 README
 
 **A 股结构化投研回测应用：算子+DAG 把定性投资论点变成可验证实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "turtlequant/thesis-backtester 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-10-30 21 → 2026-12-02 21（+0）
+2026-10-31 21 → 2026-12-03 22（+1）
 
 
 ---

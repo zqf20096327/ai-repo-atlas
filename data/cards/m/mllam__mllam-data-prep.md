@@ -1,6 +1,6 @@
 # mllam/mllam-data-prep
 
-⭐ 18 · Python · 推送 2026-11-16 · [GitHub](https://github.com/mllam/mllam-data-prep) · [官网](https://kutt.to/mllam) · 组织维护
+⭐ 18 · Python · 推送 2026-12-02 · [GitHub](https://github.com/mllam/mllam-data-prep) · [官网](https://kutt.to/mllam) · 组织维护
 
 **用声明式 YAML 配置生成 ML 天气预报模型训练数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mllam/mllam-data-prep 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 16 --> 19
     line [17, 18, 17, 18, 18]
 ```
 
-2026-10-30 17 → 2026-12-02 18（+1）
+2026-10-31 17 → 2026-12-03 18（+1）
 
 
 ---

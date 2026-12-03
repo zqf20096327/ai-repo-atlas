@@ -1,6 +1,6 @@
 # o4f6bgpac3/concise
 
-⭐ 21 · Shell · MIT · 推送 2026-04-08 · [GitHub](https://github.com/o4f6bgpac3/concise) · 个人维护
+⭐ 22 · Shell · MIT · 推送 2026-04-08 · [GitHub](https://github.com/o4f6bgpac3/concise) · 个人维护
 
 **让 Claude 等编程助手简洁回复的技能/插件，省约60-70%输出token**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "o4f6bgpac3/concise 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 18 --> 22
-    line [19, 21, 21]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 18 --> 23
+    line [19, 21, 22]
 ```
 
-2026-10-30 19 → 2026-12-02 21（+2）
+2026-10-31 19 → 2026-12-03 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # eddyhhlure1Eddy/win-cu
 
-⭐ 3 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/eddyhhlure1Eddy/win-cu) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/eddyhhlure1Eddy/win-cu) · 个人维护
 
 **让 AI agent 通过 MCP 操控 Windows PC 的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eddyhhlure1Eddy/win-cu 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-29 3 → 2026-12-02 3（+0）
+2026-10-29 3 → 2026-12-03 4（+1）
 
 
 ---

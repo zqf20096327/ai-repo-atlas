@@ -1,6 +1,6 @@
 # xenofei/SillyTavern-ScenePulse
 
-⭐ 24 · JavaScript · GPL-3.0 · 推送 2026-04-27 · [GitHub](https://github.com/xenofei/SillyTavern-ScenePulse) · [官网](https://github.com/xenofei/SillyTavern-ScenePulse#readme) · 个人维护
+⭐ 25 · JavaScript · GPL-3.0 · 推送 2026-04-27 · [GitHub](https://github.com/xenofei/SillyTavern-ScenePulse) · [官网](https://github.com/xenofei/SillyTavern-ScenePulse#readme) · 个人维护
 
 **SillyTavern 扩展：从 AI 回复实时提取并追踪角色/关系/任务/氛围**
 
@@ -45,12 +45,12 @@ SillyTavern 角色扮演前端的扩展：每次 AI 回复后自动解析 LLM �
 ```mermaid
 xychart-beta
     title "xenofei/SillyTavern-ScenePulse 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-10-30 23 → 2026-12-02 24（+1）
+2026-10-31 23 → 2026-12-03 25（+2）
 
 
 ---

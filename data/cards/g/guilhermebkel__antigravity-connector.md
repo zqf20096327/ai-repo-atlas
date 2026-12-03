@@ -1,6 +1,6 @@
 # guilhermebkel/antigravity-connector
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/guilhermebkel/antigravity-connector) · [官网](http://antigravity-connector.guilherr.me/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/guilhermebkel/antigravity-connector) · [官网](http://antigravity-connector.guilherr.me/) · 个人维护
 
 **把 Google AI Pro 订阅转为 OpenAI 兼容 API 与 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guilhermebkel/antigravity-connector 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 3（+0）
 
 
 ---

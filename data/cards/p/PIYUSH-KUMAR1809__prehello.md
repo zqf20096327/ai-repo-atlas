@@ -1,6 +1,6 @@
 # PIYUSH-KUMAR1809/prehello
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/PIYUSH-KUMAR1809/prehello) · [官网](https://www.npmjs.com/package/prehello) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/PIYUSH-KUMAR1809/prehello) · [官网](https://www.npmjs.com/package/prehello) · 个人维护
 
 **本地 CLI：审计 coding agent 启动前加载的上下文 token 占用**
 
@@ -47,12 +47,12 @@ prehello 扫描仓库与用户级 agent 配置，统计 Claude Code、Cursor、C
 ```mermaid
 xychart-beta
     title "PIYUSH-KUMAR1809/prehello 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-02 3 → 2026-12-02 4（+1）
+2026-11-02 3 → 2026-12-03 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # rouyang2017/SISSO
 
-⭐ 381 · Fortran · Apache-2.0 · 推送 2026-01-26 · [GitHub](https://github.com/rouyang2017/SISSO) · 个人维护
+⭐ 382 · Fortran · Apache-2.0 · 推送 2026-01-26 · [GitHub](https://github.com/rouyang2017/SISSO) · 个人维护
 
 **材料科学场景的符号回归+压缩感知建模程序（Fortran/MPI）**
 
@@ -45,12 +45,12 @@ SISSO（Sure Independence Screening and Sparsifying Operator）是数据驱动�
 ```mermaid
 xychart-beta
     title "rouyang2017/SISSO 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 375 --> 382
-    line [377, 376, 379, 380, 381, 381]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 375 --> 383
+    line [377, 376, 379, 380, 381, 382]
 ```
 
-2026-10-30 377 → 2026-12-02 381（+4）
+2026-10-31 377 → 2026-12-03 382（+5）
 
 
 ---

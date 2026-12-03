@@ -1,6 +1,6 @@
 # microsoft/microhacks-rag-ai
 
-⭐ 10 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/microsoft/microhacks-rag-ai) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/microhacks-rag-ai) · 组织维护
 
 **微软半天制 RAG 动手工作坊：基于 Azure 构建企业检索问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/microhacks-rag-ai 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-02 10（+0）
+2026-10-30 10 → 2026-12-03 10（+0）
 
 
 ---

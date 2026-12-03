@@ -1,6 +1,6 @@
 # KrasimirKralev/harvest-hollow
 
-⭐ 19 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/KrasimirKralev/harvest-hollow) · [官网](https://krasimirkralev.github.io/harvest-hollow/) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/KrasimirKralev/harvest-hollow) · [官网](https://krasimirkralev.github.io/harvest-hollow/) · 个人维护
 
 **双人合作的浏览器 3D 农场游戏，附 AI 愿望改模助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "KrasimirKralev/harvest-hollow 星数(近 11 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 3 --> 20
-    line [4, 7, 8, 10, 11, 14, 15, 16, 17, 18, 19]
+    title "KrasimirKralev/harvest-hollow 星数(近 12 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 21
+    line [4, 7, 8, 10, 11, 14, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-10-29 4 → 2026-12-02 19（+15）
+2026-10-29 4 → 2026-12-03 20（+16）
 
 
 ---

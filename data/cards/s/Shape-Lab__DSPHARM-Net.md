@@ -45,12 +45,12 @@ DSPHARM-Net 是论文 'Leveraging Input-Level Feature Deformation with Guided-At
 ```mermaid
 xychart-beta
     title "Shape-Lab/DSPHARM-Net 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-28 17 → 2026-12-02 17（+0）
+2026-10-29 17 → 2026-12-03 17（+0）
 
 
 ---

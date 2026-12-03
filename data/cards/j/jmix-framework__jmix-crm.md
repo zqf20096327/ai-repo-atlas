@@ -1,6 +1,6 @@
 # jmix-framework/jmix-crm
 
-⭐ 32 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/jmix-framework/jmix-crm) · [官网](https://demo.jmix.io/b2b-crm) · 组织维护
+⭐ 32 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jmix-framework/jmix-crm) · [官网](https://demo.jmix.io/b2b-crm) · 组织维护
 
 **基于 Jmix 的企业 B2B CRM 示例应用，内置 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jmix-framework/jmix-crm 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-25", "2026-12-03"]
     y-axis "stars" 26 --> 33
     line [29, 27, 29, 30, 31, 32, 32]
 ```
 
-2026-10-30 29 → 2026-12-02 32（+3）
+2026-10-31 29 → 2026-12-03 32（+3）
 
 
 ---

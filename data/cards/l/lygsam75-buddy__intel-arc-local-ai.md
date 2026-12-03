@@ -1,6 +1,6 @@
 # lygsam75-buddy/intel-arc-local-ai
 
-⭐ 3 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/lygsam75-buddy/intel-arc-local-ai) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/lygsam75-buddy/intel-arc-local-ai) · 个人维护 · 中文 README
 
 **Intel Arc Pro B 系列显卡本地 AI 实测数据手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lygsam75-buddy/intel-arc-local-ai 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-12", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-12 3 → 2026-12-02 3（+0）
+2026-11-12 3 → 2026-12-03 4（+1）
 
 
 ---

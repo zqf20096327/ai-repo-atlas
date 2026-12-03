@@ -1,6 +1,6 @@
 # doganarif/promptpilot
 
-⭐ 78 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/doganarif/promptpilot) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/doganarif/promptpilot) · 个人维护
 
 **给开发者的提示词版本管理与 A/B 测试 CLI 工具**
 
@@ -45,12 +45,12 @@ Python 库与 CLI 工具，面向使用 LLM API 的开发者：以 YAML 文件�
 ```mermaid
 xychart-beta
     title "doganarif/promptpilot 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 76 --> 79
+    line [78, 77]
 ```
 
-2026-10-30 78 → 2026-12-02 78（+0）
+2026-10-31 78 → 2026-12-03 77（-1）
 
 
 ---

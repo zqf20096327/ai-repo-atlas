@@ -1,6 +1,6 @@
 # zxh0/vibe-writing
 
-⭐ 38 · Python · CC0-1.0 · 推送 2026-11-29 · [GitHub](https://github.com/zxh0/vibe-writing) · [官网](https://zxh0.github.io/vibe-writing/) · 个人维护 · 中文 README
+⭐ 39 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/zxh0/vibe-writing) · [官网](https://zxh0.github.io/vibe-writing/) · 个人维护 · 中文 README
 
 **LLM/深度学习图解笔记与 AI 书籍的写作仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zxh0/vibe-writing 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 32 --> 39
-    line [33, 34, 35, 37, 38]
+    title "zxh0/vibe-writing 星数(近 6 点)"
+    x-axis ["2026-11-11", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 32 --> 40
+    line [33, 34, 35, 37, 38, 39]
 ```
 
-2026-11-11 33 → 2026-12-02 38（+5）
+2026-11-11 33 → 2026-12-03 39（+6）
 
 
 ---

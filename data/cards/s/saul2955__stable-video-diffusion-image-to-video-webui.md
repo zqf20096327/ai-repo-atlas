@@ -1,6 +1,6 @@
 # saul2955/stable-video-diffusion-image-to-video-webui
 
-⭐ 180 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/saul2955/stable-video-diffusion-image-to-video-webui) · 个人维护 · 中文 README
+⭐ 174 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/saul2955/stable-video-diffusion-image-to-video-webui) · 个人维护 · 中文 README
 
 **Windows 便携版图生视频分发包：本地 WebUI 与 API 一键启动**
 
@@ -39,6 +39,18 @@
 
 > L13: **Stable Video Diffusion Image-to-Video** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saul2955/stable-video-diffusion-image-to-video-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 173 --> 181
+    line [180, 174]
+```
+
+2026-12-02 180 → 2026-12-03 174（-6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hyper-AI-Lab/cyber-ai-team
 
-⭐ 20 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Hyper-AI-Lab/cyber-ai-team) · [官网](https://github.com/Hyper-AI-Lab/cyber-ai-team#readme) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/Hyper-AI-Lab/cyber-ai-team) · [官网](https://github.com/Hyper-AI-Lab/cyber-ai-team#readme) · 组织维护
 
 **给一人公司的自托管 AI 公司操作系统，多智能体协作+ERPNext 记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hyper-AI-Lab/cyber-ai-team 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 17 --> 21
-    line [19, 18, 19, 20, 20]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 17 --> 22
+    line [19, 18, 19, 20, 21]
 ```
 
-2026-10-30 19 → 2026-12-02 20（+1）
+2026-10-31 19 → 2026-12-03 21（+2）
 
 
 ---

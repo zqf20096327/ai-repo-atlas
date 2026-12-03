@@ -1,6 +1,6 @@
 # EmilianoMJ11/transformers-training-recipes
 
-⭐ 53 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/EmilianoMJ11/transformers-training-recipes) · 个人维护
+⭐ 53 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/EmilianoMJ11/transformers-training-recipes) · 个人维护
 
 **Hugging Face Trainer 训练示例与微调配方参考合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EmilianoMJ11/transformers-training-recipes 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-10-30 53 → 2026-12-02 53（+0）
+2026-10-31 53 → 2026-12-03 53（+0）
 
 
 ---

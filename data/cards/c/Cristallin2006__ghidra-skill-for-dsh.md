@@ -1,6 +1,6 @@
 # Cristallin2006/ghidra-skill-for-dsh
 
-⭐ 12 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Cristallin2006/ghidra-skill-for-dsh) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Cristallin2006/ghidra-skill-for-dsh) · 个人维护 · 中文 README
 
 **为 dsh 提供基于 Ghidra headless 的逆向工程 agent skill 家族**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Cristallin2006/ghidra-skill-for-dsh 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 11 → 2026-12-03 13（+2）
 
 
 ---

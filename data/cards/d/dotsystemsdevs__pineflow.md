@@ -1,6 +1,6 @@
 # dotsystemsdevs/pineflow
 
-⭐ 17 · MIT · 推送 2026-10-20 · [GitHub](https://github.com/dotsystemsdevs/pineflow) · [官网](https://stackpine.app/pineflow) · 组织维护
+⭐ 17 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/dotsystemsdevs/pineflow) · [官网](https://stackpine.app/pineflow) · 组织维护
 
 **从想法到上架 App Store 的 11 章 Claude Code 移动开发工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dotsystemsdevs/pineflow 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 15 --> 18
     line [16, 17, 16, 17, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 17（+1）
 
 
 ---

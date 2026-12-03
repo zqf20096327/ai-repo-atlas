@@ -1,6 +1,6 @@
 # Graysons504/liveportrait-webui
 
-⭐ 512 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Graysons504/liveportrait-webui) · 个人维护
+⭐ 489 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Graysons504/liveportrait-webui) · 个人维护
 
 **LivePortrait 的 Windows 便携整合包与本地 WebUI，一键运行人像驱动**
 
@@ -40,6 +40,18 @@
 > L13: **LivePortrait** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, 
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L35: |**Memory**|4 GB RAM minimum (8 GB+ recommended)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Graysons504/liveportrait-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 487 --> 514
+    line [512, 489]
+```
+
+2026-12-02 512 → 2026-12-03 489（-23）
 
 
 ---

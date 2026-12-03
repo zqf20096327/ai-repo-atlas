@@ -1,6 +1,6 @@
 # Vikas9892/rag_evaluation
 
-⭐ 10 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Vikas9892/rag_evaluation) · [官网](https://rag-evaluation-rosy.vercel.app/) · 个人维护
+⭐ 11 · Python · 推送 2026-09-11 · [GitHub](https://github.com/Vikas9892/rag_evaluation) · [官网](https://rag-evaluation-rosy.vercel.app/) · 个人维护
 
 **从零实现的 RAG 管线与检索质量评测平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vikas9892/rag_evaluation 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-10-28 10 → 2026-12-02 10（+0）
+2026-10-29 10 → 2026-12-03 11（+1）
 
 
 ---

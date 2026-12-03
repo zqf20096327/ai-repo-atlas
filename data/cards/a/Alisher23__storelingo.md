@@ -1,6 +1,6 @@
 # Alisher23/storelingo
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Alisher23/storelingo) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Alisher23/storelingo) · 个人维护
 
 **移动应用商店元数据的 AI 本地化 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alisher23/storelingo 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-29", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-02 3（+0）
+2026-11-29 3 → 2026-12-03 3（+0）
 
 
 ---

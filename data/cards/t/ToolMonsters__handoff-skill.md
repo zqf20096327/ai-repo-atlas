@@ -1,6 +1,6 @@
 # ToolMonsters/handoff-skill
 
-⭐ 44 · MIT · 推送 2026-07-23 · [GitHub](https://github.com/ToolMonsters/handoff-skill) · 组织维护
+⭐ 43 · MIT · 推送 2026-07-23 · [GitHub](https://github.com/ToolMonsters/handoff-skill) · 组织维护
 
 **Claude 技能：把当前对话生成完整交接文档供任意 LLM 续接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ToolMonsters/handoff-skill 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
     y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    line [43, 44, 43]
 ```
 
-2026-10-30 43 → 2026-12-02 44（+1）
+2026-10-31 43 → 2026-12-03 43（+0）
 
 
 ---

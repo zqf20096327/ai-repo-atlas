@@ -1,6 +1,6 @@
 # starryark/ref2scene
 
-⭐ 3 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/starryark/ref2scene) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/starryark/ref2scene) · 个人维护
 
 **把参考照片变成可编辑、相机匹配的 Blender 场景的工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "starryark/ref2scene 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-22", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-22 3 → 2026-12-02 3（+0）
+2026-11-22 3 → 2026-12-03 4（+1）
 
 
 ---

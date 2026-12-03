@@ -1,6 +1,6 @@
 # vazquez508/comfyui-inpaint-workflow-cuda
 
-⭐ 179 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vazquez508/comfyui-inpaint-workflow-cuda) · 个人维护
+⭐ 169 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/vazquez508/comfyui-inpaint-workflow-cuda) · 个人维护
 
 **面向 Windows 用户的预配置 ComfyUI inpaint 便携发行包**
 
@@ -40,6 +40,18 @@
 > L13: **ComfyUI inpaint workflow** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L31: |**Memory**|4 GB RAM minimum (8 GB+ recommended)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vazquez508/comfyui-inpaint-workflow-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 168 --> 180
+    line [179, 169]
+```
+
+2026-12-02 179 → 2026-12-03 169（-10）
 
 
 ---

@@ -1,6 +1,6 @@
 # JGalego/awesome-safety-critical-ai
 
-⭐ 66 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/JGalego/awesome-safety-critical-ai) · [官网](https://awesome.critical-ai.dev) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JGalego/awesome-safety-critical-ai) · [官网](https://awesome.critical-ai.dev) · 个人维护
 
 **面向安全攸关领域从业者的 AI 可靠性资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JGalego/awesome-safety-critical-ai 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-14", "2026-12-03"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-10-30 65 → 2026-12-02 66（+1）
+2026-10-31 65 → 2026-12-03 66（+1）
 
 
 ---

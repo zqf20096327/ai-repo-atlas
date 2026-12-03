@@ -45,12 +45,12 @@ SAGE（Shapley Additive Global importancE）是面向机器学习从业者的模
 ```mermaid
 xychart-beta
     title "iancovert/sage 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 293 --> 295
     line [294, 294]
 ```
 
-2026-10-30 294 → 2026-12-02 294（+0）
+2026-10-31 294 → 2026-12-03 294（+0）
 
 
 ---

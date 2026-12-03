@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-js
 
-⭐ 456 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
+⭐ 457 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
 
 **面向 Node.js 开发者的 ElevenLabs API 官方 SDK**
 
@@ -44,13 +44,13 @@ ElevenLabs 官方 Node.js SDK，封装其语音 API：支持 TTS 模型（Eleven
 
 ```mermaid
 xychart-beta
-    title "elevenlabs/elevenlabs-js 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 445 --> 457
-    line [448, 449, 446, 450, 451, 452, 453, 454, 456, 455, 456, 456]
+    title "elevenlabs/elevenlabs-js 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 445 --> 458
+    line [449, 446, 450, 451, 452, 453, 454, 456, 455, 456, 457]
 ```
 
-2026-10-30 448 → 2026-12-02 456（+8）
+2026-10-31 449 → 2026-12-03 457（+8）
 
 
 ---

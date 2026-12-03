@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-Android
 
-⭐ 474 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Android) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 475 · Kotlin · 推送 2026-11-27 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Android) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **为 Android 开发者提供端侧人脸识别与活体检测 SDK 及演示应用**
 
@@ -46,12 +46,12 @@ FacePlugin 的 Android SDK 仓库，包含引擎二进制（facerecognitionsdk.a
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Android 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03"]
     y-axis "stars" 473 --> 477
-    line [475, 476, 474, 474]
+    line [475, 476, 474, 475]
 ```
 
-2026-11-25 475 → 2026-12-02 474（-1）
+2026-11-25 475 → 2026-12-03 475（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # DirtyBeastAfterTheToad/LLMidi
 
-⭐ 14 · C++ · 推送 2025-12-06 · [GitHub](https://github.com/DirtyBeastAfterTheToad/LLMidi) · [官网](https://rallem.com/llmidi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 LLM 从自然语言生成 MIDI 音乐模式的 VST3 插件**
 

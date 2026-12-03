@@ -1,6 +1,6 @@
 # huggingface/legion
 
-⭐ 112 · Python · 推送 2026-11-30 · [GitHub](https://github.com/huggingface/legion) · 组织维护
+⭐ 118 · Python · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
 **多智能体协作编排工具：容器中运行协作 agent 团队**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/legion 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 16 --> 120
-    line [24, 79, 98, 103, 107, 112]
+    title "huggingface/legion 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 15 --> 127
+    line [24, 79, 98, 103, 107, 112, 118]
 ```
 
-2026-11-26 24 → 2026-12-02 112（+88）
+2026-11-26 24 → 2026-12-03 118（+94）
 
 
 ---

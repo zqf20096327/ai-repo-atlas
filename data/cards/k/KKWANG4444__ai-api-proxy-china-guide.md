@@ -1,6 +1,6 @@
 # KKWANG4444/ai-api-proxy-china-guide
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/KKWANG4444/ai-api-proxy-china-guide) · [官网](https://docs.aifast.hk/start/?utm_source=github&utm_medium=repository&utm_campaign=developer_acquisition&utm_content=repo-about-guide) · 组织维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/KKWANG4444/ai-api-proxy-china-guide) · [官网](https://docs.aifast.hk/start/?utm_source=github&utm_medium=repository&utm_campaign=developer_acquisition&utm_content=repo-about-guide) · 组织维护 · 中文 README
 
 **国内开发者接入 AI API 中转站的配置与排错指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KKWANG4444/ai-api-proxy-china-guide 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-02"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "KKWANG4444/ai-api-proxy-china-guide 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-10-30 10 → 2026-12-02 11（+1）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

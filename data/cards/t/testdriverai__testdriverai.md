@@ -1,6 +1,6 @@
 # testdriverai/testdriverai
 
-⭐ 342 · JavaScript · 推送 2026-09-21 · [GitHub](https://github.com/testdriverai/testdriverai) · [官网](https://testdriver.ai) · 组织维护
+⭐ 341 · JavaScript · 推送 2026-09-21 · [GitHub](https://github.com/testdriverai/testdriverai) · [官网](https://testdriver.ai) · 组织维护
 
 **面向 E2E 测试的 Computer-Use SDK，用视觉 LLM 驱动测试**
 
@@ -45,12 +45,12 @@ TestDriver SDK 是一个 vitest 的 JS 插件，用于生成端到端测试：�
 ```mermaid
 xychart-beta
     title "testdriverai/testdriverai 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 330 --> 476
-    line [463, 464, 365, 356, 357, 346, 344, 343, 342, 342]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-20", "2026-11-21", "2026-11-23", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 329 --> 476
+    line [463, 464, 365, 356, 357, 346, 344, 343, 342, 341]
 ```
 
-2026-10-30 463 → 2026-12-02 342（-121）
+2026-10-31 463 → 2026-12-03 341（-122）
 
 
 ---

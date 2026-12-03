@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-java
 
-⭐ 500 · Java · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
+⭐ 500 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/milvus-io/milvus-sdk-java) · [官网](https://milvus.io) · 组织维护
 
 **Milvus 向量数据库的 Java 客户端 SDK**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "milvus-io/milvus-sdk-java 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-02"]
+    title "milvus-io/milvus-sdk-java 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03"]
     y-axis "stars" 498 --> 502
-    line [499, 500, 499, 500, 501, 500, 500]
+    line [500, 499, 500, 501, 500, 500]
 ```
 
-2026-10-30 499 → 2026-12-02 500（+1）
+2026-10-31 500 → 2026-12-03 500（+0）
 
 
 ---

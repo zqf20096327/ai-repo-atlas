@@ -47,12 +47,12 @@ README 实际内容为 Productivity Panda：基于 React/TypeScript/Radix UI 的
 ```mermaid
 xychart-beta
     title "aryankumar06/Dailysync.ai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-10-30 16 → 2026-12-02 16（+0）
+2026-10-31 16 → 2026-12-03 16（+0）
 
 
 ---

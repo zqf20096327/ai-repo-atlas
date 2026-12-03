@@ -1,6 +1,6 @@
 # Blaizzy/mlx-embeddings
 
-⭐ 456 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/Blaizzy/mlx-embeddings) · 个人维护
+⭐ 458 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/Blaizzy/mlx-embeddings) · 个人维护
 
 **在 Mac 上用 MLX 本地运行视觉与语言嵌入模型的 Python 包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blaizzy/mlx-embeddings 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 448 --> 457
-    line [452, 451, 452, 449, 452, 453, 454, 455, 456, 456]
+    title "Blaizzy/mlx-embeddings 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 448 --> 459
+    line [451, 452, 449, 452, 453, 454, 455, 456, 458]
 ```
 
-2026-10-30 452 → 2026-12-02 456（+4）
+2026-10-31 451 → 2026-12-03 458（+7）
 
 
 ---

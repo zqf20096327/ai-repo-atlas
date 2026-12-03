@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hackerlolord/roblox-shorts-skill-suite 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    title "hackerlolord/roblox-shorts-skill-suite 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 9
-    line [3, 5, 8]
+    line [3, 5, 8, 8]
 ```
 
-2026-11-29 3 → 2026-12-02 8（+5）
+2026-11-29 3 → 2026-12-03 8（+5）
 
 
 ---

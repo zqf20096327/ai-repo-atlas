@@ -1,6 +1,6 @@
 # aunicall/ai-job-search-zh
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/aunicall/ai-job-search-zh) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/aunicall/ai-job-search-zh) · 个人维护 · 中文 README
 
 **本地求职者的全流程 AI 求职助手：职位、简历、投递、面试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aunicall/ai-job-search-zh 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-11-01", "2026-11-08", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 6, 7, 8, 9, 9]
+    title "aunicall/ai-job-search-zh 星数(近 6 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-01", "2026-11-08", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 3 --> 11
+    line [4, 6, 7, 8, 9, 10]
 ```
 
-2026-10-28 3 → 2026-12-02 9（+6）
+2026-10-29 4 → 2026-12-03 10（+6）
 
 
 ---

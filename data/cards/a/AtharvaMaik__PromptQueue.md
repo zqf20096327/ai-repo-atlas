@@ -1,6 +1,6 @@
 # AtharvaMaik/PromptQueue
 
-⭐ 10 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/AtharvaMaik/PromptQueue) · [官网](https://github.com/AtharvaMaik/PromptQueue) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/AtharvaMaik/PromptQueue) · [官网](https://github.com/AtharvaMaik/PromptQueue) · 个人维护
 
 **给 AI 工具限流重置时刻定时排队发送 prompt 的 CLI 调度器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AtharvaMaik/PromptQueue 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-08", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-08 10 → 2026-12-02 10（+0）
+2026-11-08 10 → 2026-12-03 11（+1）
 
 
 ---

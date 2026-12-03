@@ -1,6 +1,6 @@
 # YurunChen/SafePred
 
-⭐ 70 · Python · 推送 2026-03-04 · [GitHub](https://github.com/YurunChen/SafePred) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向计算机使用代理的预测式安全护栏（论文官方实现）**
 

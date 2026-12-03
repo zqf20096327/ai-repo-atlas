@@ -1,6 +1,6 @@
 # piotrhanson15/stable-diffusion-webui-portable
 
-⭐ 255 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/piotrhanson15/stable-diffusion-webui-portable) · 个人维护
+⭐ 247 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/piotrhanson15/stable-diffusion-webui-portable) · 个人维护
 
 **Windows 免安装版 Stable Diffusion WebUI 分发包：解压即运行本地生图**
 
@@ -39,6 +39,18 @@
 
 > L13: **Stable Diffusion WebUI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with C
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "piotrhanson15/stable-diffusion-webui-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 246 --> 256
+    line [255, 247]
+```
+
+2026-12-02 255 → 2026-12-03 247（-8）
 
 
 ---

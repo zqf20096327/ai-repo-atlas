@@ -1,6 +1,6 @@
 # HimanshuMohanty-Git24/upasarathi
 
-⭐ 87 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/HimanshuMohanty-Git24/upasarathi) · [官网](https://upasarathi.vercel.app/) · 个人维护
+⭐ 93 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/HimanshuMohanty-Git24/upasarathi) · [官网](https://upasarathi.vercel.app/) · 个人维护
 
 **13部奥义书知识图谱阅读站+检测AI迎合倾向的对齐评测工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HimanshuMohanty-Git24/upasarathi 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 0 --> 95
-    line [6, 18, 37, 50, 61, 71, 81, 87]
+    title "HimanshuMohanty-Git24/upasarathi 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 101
+    line [6, 18, 37, 50, 61, 71, 81, 87, 93]
 ```
 
-2026-11-23 6 → 2026-12-02 87（+81）
+2026-11-23 6 → 2026-12-03 93（+87）
 
 
 ---

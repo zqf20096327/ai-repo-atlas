@@ -1,6 +1,6 @@
 # coredipper/operon
 
-⭐ 35 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/coredipper/operon) · [官网](https://pypi.org/project/operon-ai/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coredipper/operon) · [官网](https://pypi.org/project/operon-ai/) · 个人维护
 
 **面向 AI agent 系统的生物学启发控制模式库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coredipper/operon 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 32 --> 36
     line [33, 34, 33, 34, 35, 35]
 ```
 
-2026-10-30 33 → 2026-12-02 35（+2）
+2026-10-31 33 → 2026-12-03 35（+2）
 
 
 ---

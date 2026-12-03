@@ -1,6 +1,6 @@
 # DigitalDreams-Lab/OpenVorld
 
-⭐ 31 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/DigitalDreams-Lab/OpenVorld) · [官网](https://openvorld.com) · 组织维护
+⭐ 32 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DigitalDreams-Lab/OpenVorld) · [官网](https://openvorld.com) · 组织维护
 
 **给 AI agent 团队一个像素风 RPG 世界看板的本地优先工作台**
 
@@ -45,12 +45,12 @@ OpenVorld 将 AI agent 协作过程可视化为像素 RPG 世界：每个项目�
 ```mermaid
 xychart-beta
     title "DigitalDreams-Lab/OpenVorld 星数(近 8 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 1 --> 33
-    line [3, 7, 8, 20, 25, 29, 31, 31]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 1 --> 34
+    line [3, 7, 8, 20, 25, 29, 31, 32]
 ```
 
-2026-11-16 3 → 2026-12-02 31（+28）
+2026-11-16 3 → 2026-12-03 32（+29）
 
 
 ---

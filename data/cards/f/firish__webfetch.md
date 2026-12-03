@@ -1,6 +1,6 @@
 # firish/webfetch
 
-⭐ 61 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/firish/webfetch) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/firish/webfetch) · 个人维护
 
 **本地运行的 LLM 联网搜索工具：搜索→抓取→压缩流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "firish/webfetch 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-10-30 60 → 2026-12-02 61（+1）
+2026-10-31 60 → 2026-12-03 62（+2）
 
 
 ---

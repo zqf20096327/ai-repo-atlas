@@ -1,6 +1,6 @@
 # hi-paris/XPER
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-06-02 · [GitHub](https://github.com/hi-paris/XPER) · [官网](https://hi-paris.github.io/XPER/) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/hi-paris/XPER) · [官网](https://hi-paris.github.io/XPER/) · 组织维护
 
 **度量各输入特征对模型预测性能贡献的 Python 解释性库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hi-paris/XPER 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-10-30 21 → 2026-12-02 22（+1）
+2026-10-31 21 → 2026-12-03 22（+1）
 
 
 ---

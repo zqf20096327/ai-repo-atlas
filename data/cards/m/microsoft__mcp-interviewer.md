@@ -45,12 +45,12 @@ Microsoft 出品的 Python CLI 工具，用于在 LLM agent 使用前检查 MCP 
 ```mermaid
 xychart-beta
     title "microsoft/mcp-interviewer 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 157 --> 159
     line [158, 158]
 ```
 
-2026-10-30 158 → 2026-12-02 158（+0）
+2026-10-31 158 → 2026-12-03 158（+0）
 
 
 ---

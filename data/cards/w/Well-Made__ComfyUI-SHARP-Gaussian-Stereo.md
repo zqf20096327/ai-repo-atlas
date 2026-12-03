@@ -1,6 +1,6 @@
 # Well-Made/ComfyUI-SHARP-Gaussian-Stereo
 
-⭐ 21 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
+⭐ 22 · JavaScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/Well-Made/ComfyUI-SHARP-Gaussian-Stereo) · 个人维护
 
 **ComfyUI 节点：单图生成高斯泼溅并在立体查看器中检视**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Well-Made/ComfyUI-SHARP-Gaussian-Stereo 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 13 --> 22
-    line [14, 18, 19, 21]
+    title "Well-Made/ComfyUI-SHARP-Gaussian-Stereo 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 13 --> 23
+    line [14, 18, 19, 21, 22]
 ```
 
-2026-11-28 14 → 2026-12-02 21（+7）
+2026-11-28 14 → 2026-12-03 22（+8）
 
 
 ---

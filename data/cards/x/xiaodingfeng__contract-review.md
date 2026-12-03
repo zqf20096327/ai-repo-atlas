@@ -42,6 +42,18 @@
 > L11: - 📄 合同上传与 AI 预分析
 > L48: - 🧠 向量检索与 AI 能力
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaodingfeng/contract-review 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 169 --> 171
+    line [170, 170]
+```
+
+2026-12-02 170 → 2026-12-03 170（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `54b4fea0f109` · [字段定义](../../DATASET.md)*

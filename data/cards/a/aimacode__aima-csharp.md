@@ -1,6 +1,6 @@
 # aimacode/aima-csharp
 
-⭐ 190 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aimacode/aima-csharp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 191 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-csharp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 C# 实现，供课程教学与自学使用**
 
@@ -44,13 +44,13 @@ Russell 与 Norvig 所著《人工智能：一种现代方法》书中算法的 
 
 ```mermaid
 xychart-beta
-    title "aimacode/aima-csharp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 188 --> 191
-    line [189, 190]
+    title "aimacode/aima-csharp 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 188 --> 192
+    line [189, 190, 191]
 ```
 
-2026-11-30 189 → 2026-12-02 190（+1）
+2026-11-30 189 → 2026-12-03 191（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ahmedfgad/GeneticAlgorithmPython
 
-⭐ 2,235 · Python · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/ahmedfgad/GeneticAlgorithmPython) · [官网](https://pygad.readthedocs.io) · 个人维护
+⭐ 2,236 · Python · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/ahmedfgad/GeneticAlgorithmPython) · [官网](https://pygad.readthedocs.io) · 个人维护
 
 **遗传算法 Python 库：优化问题与机器学习训练**
 
@@ -45,12 +45,12 @@ PyGAD 是一个 Python 3 库，用于构建遗传算法并优化机器学习算�
 ```mermaid
 xychart-beta
     title "ahmedfgad/GeneticAlgorithmPython 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-11-29", "2026-12-03"]
     y-axis "stars" 2232 --> 2238
-    line [2234, 2233, 2235, 2237, 2234, 2235, 2235]
+    line [2234, 2233, 2235, 2237, 2234, 2235, 2236]
 ```
 
-2026-10-30 2,234 → 2026-12-02 2,235（+1）
+2026-10-31 2,234 → 2026-12-03 2,236（+2）
 
 
 ---

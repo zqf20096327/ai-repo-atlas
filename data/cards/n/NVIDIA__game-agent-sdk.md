@@ -1,6 +1,6 @@
 # NVIDIA/game-agent-sdk
 
-⭐ 32 · C++ · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/NVIDIA/game-agent-sdk) · 组织维护
+⭐ 33 · C++ · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/NVIDIA/game-agent-sdk) · 组织维护
 
 **游戏内 AI 伴侣开发 SDK：本地 GPU 推理的 C99/C++ 构建块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA/game-agent-sdk 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 29, 31, 32, 32]
+    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 29, 31, 32, 33]
 ```
 
-2026-10-29 29 → 2026-12-02 32（+3）
+2026-10-30 29 → 2026-12-03 33（+4）
 
 
 ---

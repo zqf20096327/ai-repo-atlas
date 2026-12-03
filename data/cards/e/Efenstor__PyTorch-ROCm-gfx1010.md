@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Efenstor/PyTorch-ROCm-gfx1010 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "Efenstor/PyTorch-ROCm-gfx1010 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-10-30 24 → 2026-12-02 25（+1）
+2026-10-31 24 → 2026-12-03 25（+1）
 
 
 ---

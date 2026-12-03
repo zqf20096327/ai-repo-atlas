@@ -1,6 +1,6 @@
 # XMUDeepLIT/LegalGraphRAG
 
-⭐ 74 · Python · 推送 2026-10-31 · [GitHub](https://github.com/XMUDeepLIT/LegalGraphRAG) · [官网](https://arxiv.org/abs/2605.28120) · 组织维护 · 中文 README
+⭐ 75 · Python · 推送 2026-10-31 · [GitHub](https://github.com/XMUDeepLIT/LegalGraphRAG) · [官网](https://arxiv.org/abs/2605.28120) · 组织维护 · 中文 README
 
 **法律判决预测的多智能体图检索 RAG 评测框架（ACL'26 论文官方代码）**
 
@@ -44,13 +44,13 @@ ACL'26 论文的官方代码，提供法律判决预测的主实验可复现管�
 
 ```mermaid
 xychart-beta
-    title "XMUDeepLIT/LegalGraphRAG 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 63 --> 75
-    line [65, 66, 67, 64, 70, 71, 73, 74, 74]
+    title "XMUDeepLIT/LegalGraphRAG 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 63 --> 76
+    line [66, 67, 64, 70, 71, 73, 74, 75]
 ```
 
-2026-10-30 65 → 2026-12-02 74（+9）
+2026-10-31 66 → 2026-12-03 75（+9）
 
 
 ---

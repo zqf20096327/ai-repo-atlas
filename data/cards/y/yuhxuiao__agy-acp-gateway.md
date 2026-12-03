@@ -1,6 +1,6 @@
 # yuhxuiao/agy-acp-gateway
 
-⭐ 15 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护
 
 **为开发者把 Antigravity CLI 变成多协议 API 网关**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuhxuiao/agy-acp-gateway 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 2 --> 16
-    line [3, 6, 7, 9, 10, 12, 13, 15]
+    title "yuhxuiao/agy-acp-gateway 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 23
+    line [3, 6, 7, 9, 10, 12, 13, 15, 22]
 ```
 
-2026-11-15 3 → 2026-12-02 15（+12）
+2026-11-15 3 → 2026-12-03 22（+19）
 
 
 ---

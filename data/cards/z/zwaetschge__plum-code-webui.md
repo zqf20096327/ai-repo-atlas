@@ -1,6 +1,6 @@
 # zwaetschge/plum-code-webui
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zwaetschge/plum-code-webui) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zwaetschge/plum-code-webui) · 个人维护
 
 **自托管的多 CLI 编码 agent Web 控制台（含原生 Android 客户端）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zwaetschge/plum-code-webui 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 26 --> 31
-    line [28, 27, 28, 29, 30, 30]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 26 --> 32
+    line [28, 27, 28, 29, 30, 31]
 ```
 
-2026-10-30 28 → 2026-12-02 30（+2）
+2026-10-31 28 → 2026-12-03 31（+3）
 
 
 ---

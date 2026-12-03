@@ -1,6 +1,6 @@
 # emiwltz/pi-personal
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/emiwltz/pi-personal) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/emiwltz/pi-personal) · 个人维护
 
 **常驻本机、经 Telegram 随时可达的个人 pi agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emiwltz/pi-personal 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 3（+0）
 
 
 ---

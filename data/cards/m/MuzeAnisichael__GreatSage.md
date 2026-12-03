@@ -44,13 +44,13 @@ Electron + Python 后端构成的 Windows 桌面语音秘书：同时监听麦�
 
 ```mermaid
 xychart-beta
-    title "MuzeAnisichael/GreatSage 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
+    title "MuzeAnisichael/GreatSage 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 44 --> 68
-    line [66, 47, 46]
+    line [66, 47, 46, 46]
 ```
 
-2026-10-30 66 → 2026-12-02 46（-20）
+2026-10-31 66 → 2026-12-03 46（-20）
 
 
 ---

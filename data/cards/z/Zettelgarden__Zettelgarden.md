@@ -1,6 +1,6 @@
 # Zettelgarden/Zettelgarden
 
-⭐ 171 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Zettelgarden/Zettelgarden) · [官网](https://zettelgarden.com) · 个人维护
+⭐ 172 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/Zettelgarden/Zettelgarden) · [官网](https://zettelgarden.com) · 个人维护
 
 **自托管的 zettelkasten 知识管理系统，附 AI 辅助摘要与语义搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zettelgarden/Zettelgarden 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 169 --> 172
-    line [170, 171, 171]
+    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 169 --> 173
+    line [170, 171, 172]
 ```
 
-2026-10-30 170 → 2026-12-02 171（+1）
+2026-10-31 170 → 2026-12-03 172（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # oliverran/stock-daily-analyzer
 
-⭐ 16 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/oliverran/stock-daily-analyzer) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/oliverran/stock-daily-analyzer) · 个人维护 · 中文 README
 
 **A股技术信号扫描、研究日报与组合回测的 Python 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oliverran/stock-daily-analyzer 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-08", "2026-12-03"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-08 16 → 2026-12-02 16（+0）
+2026-11-08 16 → 2026-12-03 17（+1）
 
 
 ---

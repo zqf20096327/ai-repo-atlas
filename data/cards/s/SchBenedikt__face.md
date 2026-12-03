@@ -1,6 +1,6 @@
 # SchBenedikt/face
 
-⭐ 29 · Python · 推送 2026-11-28 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
+⭐ 30 · Python · 推送 2026-11-28 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
 
 **本地人脸检测与识别搜索系统，以图搜相似人脸**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SchBenedikt/face 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 24 --> 30
-    line [26, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 24 --> 31
+    line [26, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-10-30 26 → 2026-12-02 29（+3）
+2026-10-31 26 → 2026-12-03 30（+4）
 
 
 ---

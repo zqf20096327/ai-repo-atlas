@@ -1,6 +1,6 @@
 # miquido/draive
 
-⭐ 111 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/miquido/draive) · [官网](https://www.miquido.com/) · 组织维护
+⭐ 111 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/miquido/draive) · [官网](https://www.miquido.com/) · 组织维护
 
 **Python LLM 框架：构建带类型化输出与可观测性的生产级 agent**
 
@@ -46,12 +46,12 @@ Draive 是由 Miquido 开发的 Python 框架，面向开发者构建 LLM agent 
 ```mermaid
 xychart-beta
     title "miquido/draive 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-10-30 111 → 2026-12-02 111（+0）
+2026-10-31 111 → 2026-12-03 111（+0）
 
 
 ---

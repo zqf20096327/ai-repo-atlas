@@ -1,6 +1,6 @@
 # thatcherrivet27/stable-cascade-stage-b-local-ai
 
-⭐ 251 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/thatcherrivet27/stable-cascade-stage-b-local-ai) · 个人维护
+⭐ 242 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/thatcherrivet27/stable-cascade-stage-b-local-ai) · 个人维护
 
 **Windows 预配置的 Stable Cascade Stage B 本地便携运行包**
 
@@ -40,6 +40,18 @@
 > L13: **Stable Cascade: stage b lite.safetensors** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribut
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L33: |**OS**|Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thatcherrivet27/stable-cascade-stage-b-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 241 --> 252
+    line [251, 242]
+```
+
+2026-12-02 251 → 2026-12-03 242（-9）
 
 
 ---

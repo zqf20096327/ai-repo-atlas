@@ -1,6 +1,6 @@
 # samber/the-great-gpt-firewall
 
-⭐ 101 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/samber/the-great-gpt-firewall) · 个人维护
+⭐ 101 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/samber/the-great-gpt-firewall) · 个人维护
 
 **用 robots.txt 屏蔽 AI 爬虫/GPT 的网站清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "samber/the-great-gpt-firewall 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-20", "2026-12-03"]
     y-axis "stars" 100 --> 103
     line [101, 102, 101, 101]
 ```
 
-2026-10-30 101 → 2026-12-02 101（+0）
+2026-10-31 101 → 2026-12-03 101（+0）
 
 
 ---

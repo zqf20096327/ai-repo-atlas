@@ -1,6 +1,6 @@
 # bojieli/DoNotType
 
-⭐ 56 · Swift · MIT · 推送 2026-11-23 · [GitHub](https://github.com/bojieli/DoNotType) · 个人维护
+⭐ 56 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bojieli/DoNotType) · 个人维护
 
 **结合屏幕上下文的语音听写工具，多平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bojieli/DoNotType 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-19", "2026-12-03"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-10-30 55 → 2026-12-02 56（+1）
+2026-10-31 55 → 2026-12-03 56（+1）
 
 
 ---

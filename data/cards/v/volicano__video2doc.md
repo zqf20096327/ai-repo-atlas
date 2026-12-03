@@ -1,6 +1,6 @@
 # volicano/video2doc
 
-⭐ 4 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/volicano/video2doc) · [官网](https://pypi.org/project/video2doc/) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/volicano/video2doc) · [官网](https://pypi.org/project/video2doc/) · 个人维护 · 中文 README
 
 **把面试/教学视频转成带配图单页图文教程的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "volicano/video2doc 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-02 3 → 2026-12-02 4（+1）
+2026-11-02 3 → 2026-12-03 5（+2）
 
 
 ---

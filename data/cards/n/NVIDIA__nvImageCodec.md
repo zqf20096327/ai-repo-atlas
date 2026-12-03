@@ -1,6 +1,6 @@
 # NVIDIA/nvImageCodec
 
-⭐ 164 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/NVIDIA/nvImageCodec) · [官网](https://docs.nvidia.com/cuda/nvimagecodec/index.html) · 组织维护
+⭐ 165 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/NVIDIA/nvImageCodec) · [官网](https://docs.nvidia.com/cuda/nvimagecodec/index.html) · 组织维护
 
 **NVIDIA 的 GPU/CPU 加速图像编解码库，统一接口**
 
@@ -45,12 +45,12 @@ nvImageCodec 是一个提供统一接口的加速图像编解码库，采用扩�
 ```mermaid
 xychart-beta
     title "NVIDIA/nvImageCodec 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 161 --> 165
-    line [163, 162, 164, 164]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 161 --> 166
+    line [163, 162, 164, 165]
 ```
 
-2026-10-30 163 → 2026-12-02 164（+1）
+2026-10-31 163 → 2026-12-03 165（+2）
 
 
 ---

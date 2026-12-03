@@ -1,6 +1,6 @@
 # giansha/Global-Workspace-Agents
 
-⭐ 19 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/giansha/Global-Workspace-Agents) · [官网](https://giansha.github.io/Global-Workspace-Agents/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/giansha/Global-Workspace-Agents) · [官网](https://giansha.github.io/Global-Workspace-Agents/) · 个人维护
 
 **基于全局工作空间理论的多智能体 LLM 主动思考架构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "giansha/Global-Workspace-Agents 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 20（+1）
 
 
 ---

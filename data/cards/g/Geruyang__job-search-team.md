@@ -1,6 +1,6 @@
 # Geruyang/job-search-team
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Geruyang/job-search-team) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Geruyang/job-search-team) · 个人维护
 
 **帮求职者按自定规则筛选岗位并授权沟通投递的 Agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Geruyang/job-search-team 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 3 --> 12
-    line [4, 10, 11, 11]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 3 --> 13
+    line [4, 10, 11, 12]
 ```
 
-2026-11-02 4 → 2026-12-02 11（+7）
+2026-11-02 4 → 2026-12-03 12（+8）
 
 
 ---

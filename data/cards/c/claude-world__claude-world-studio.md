@@ -1,6 +1,6 @@
 # claude-world/claude-world-studio
 
-⭐ 74 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/claude-world/claude-world-studio) · 组织维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/claude-world/claude-world-studio) · 组织维护 · 中文 README
 
 **面向 Threads 的 AI 内容流水线：趋势发现到自动发布**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "claude-world/claude-world-studio 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-30", "2026-12-02"]
+    title "claude-world/claude-world-studio 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 70 --> 75
-    line [71, 72, 73, 74]
+    line [71, 72, 73, 74, 74]
 ```
 
-2026-10-30 71 → 2026-12-02 74（+3）
+2026-10-31 71 → 2026-12-03 74（+3）
 
 
 ---

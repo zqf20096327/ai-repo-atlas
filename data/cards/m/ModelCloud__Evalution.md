@@ -1,6 +1,6 @@
 # ModelCloud/Evalution
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ModelCloud/Evalution) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ModelCloud/Evalution) · [官网](https://x.com/Qubitium) · 组织维护
 
 **多引擎 LLM 基准评测工具包，面向快速、忠于基准的模型评估**
 
@@ -46,12 +46,12 @@ Evalution 是 Python 编写的 LLM 评测工具包，内置 153 个基准套件�
 ```mermaid
 xychart-beta
     title "ModelCloud/Evalution 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 15 --> 18
     line [17, 16, 17, 17]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 17（+0）
 
 
 ---

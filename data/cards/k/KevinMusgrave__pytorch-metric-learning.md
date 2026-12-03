@@ -1,6 +1,6 @@
 # KevinMusgrave/pytorch-metric-learning
 
-⭐ 6,343 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/KevinMusgrave/pytorch-metric-learning) · [官网](https://kevinmusgrave.github.io/pytorch-metric-learning/) · 个人维护
+⭐ 6,344 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/KevinMusgrave/pytorch-metric-learning) · [官网](https://kevinmusgrave.github.io/pytorch-metric-learning/) · 个人维护
 
 **给开发者训练/评估嵌入的 PyTorch 度量学习库**
 
@@ -44,13 +44,13 @@ PyTorch 度量学习库，以可组合组件训练嵌入模型：提供对比类
 
 ```mermaid
 xychart-beta
-    title "KevinMusgrave/pytorch-metric-learning 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-11-01", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-02"]
+    title "KevinMusgrave/pytorch-metric-learning 星数(近 8 点)"
+    x-axis ["2026-10-29", "2026-11-01", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 6340 --> 6345
-    line [6344, 6342, 6343, 6341, 6343, 6342, 6343]
+    line [6344, 6342, 6343, 6341, 6343, 6342, 6343, 6344]
 ```
 
-2026-10-28 6,344 → 2026-12-02 6,343（-1）
+2026-10-29 6,344 → 2026-12-03 6,344（+0）
 
 
 ---

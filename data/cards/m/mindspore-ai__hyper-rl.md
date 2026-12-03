@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-rl
 
-⭐ 45 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
+⭐ 46 · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
 
 **面向 LLM 与工具使用 agent 的强化学习训练框架**
 
@@ -41,6 +41,18 @@ Hyper-RL 是一个用于大语言模型和工具使用 agent 的强化学习框�
 > L10: Hyper-RL is a reinforcement learning framework for large language models and tool-using agents. HyperParallel provi
 > L21: - **Minimal stack:** HyperParallel handles training and parallelism; vLLM handles sampling. Synchronous training us
 > L60: Clone the standalone repository and use a compatible Linux ARM64 / Ascend runtime. The pinned HyperParallel wheel i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mindspore-ai/hyper-rl 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
+```
+
+2026-12-02 45 → 2026-12-03 46（+1）
 
 
 ---

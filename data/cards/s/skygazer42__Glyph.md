@@ -1,6 +1,6 @@
 # skygazer42/Glyph
 
-⭐ 17 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/skygazer42/Glyph) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/skygazer42/Glyph) · 个人维护 · 中文 README
 
 **面向政务服务的多智能体政策咨询与补贴测算系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skygazer42/Glyph 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-27 17 → 2026-12-02 17（+0）
+2026-11-27 17 → 2026-12-03 17（+0）
 
 
 ---

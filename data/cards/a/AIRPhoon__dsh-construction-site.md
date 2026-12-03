@@ -1,6 +1,6 @@
 # AIRPhoon/dsh-construction-site
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/AIRPhoon/dsh-construction-site) · [官网](https://github.com/AIRPhoon/dsh-construction-site) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/AIRPhoon/dsh-construction-site) · [官网](https://github.com/AIRPhoon/dsh-construction-site) · 个人维护 · 中文 README
 
 **为 DSH 主 Agent 提供代码审查与模块监督的工作流插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 的社区插件（独立于 DeepSeek AI），以施工现场协
 ```mermaid
 xychart-beta
     title "AIRPhoon/dsh-construction-site 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-10", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-02 3（+0）
+2026-11-10 3 → 2026-12-03 4（+1）
 
 
 ---

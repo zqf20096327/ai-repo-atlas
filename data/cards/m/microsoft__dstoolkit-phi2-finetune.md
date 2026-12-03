@@ -1,6 +1,6 @@
 # microsoft/dstoolkit-phi2-finetune
 
-⭐ 23 · Jupyter Notebook · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/microsoft/dstoolkit-phi2-finetune) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用自有数据微调 Phi-2 模型的分步教程仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

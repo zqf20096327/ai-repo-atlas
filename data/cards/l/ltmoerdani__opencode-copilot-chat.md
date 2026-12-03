@@ -1,6 +1,6 @@
 # ltmoerdani/opencode-copilot-chat
 
-⭐ 215 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ltmoerdani/opencode-copilot-chat) · [官网](https://opencode.ai) · 个人维护
+⭐ 215 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ltmoerdani/opencode-copilot-chat) · [官网](https://opencode.ai) · 个人维护
 
 **把 OpenCode 网关模型接入 GitHub Copilot Chat 的 VS Code 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ltmoerdani/opencode-copilot-chat 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-15", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03"]
     y-axis "stars" 209 --> 216
     line [210, 211, 213, 214, 213, 211, 212, 213, 214, 213, 214, 215, 215]
 ```
 
-2026-10-30 210 → 2026-12-02 215（+5）
+2026-10-31 210 → 2026-12-03 215（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # DevEnterpriseSoftware/scrapi-mcp
 
-⭐ 19 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/DevEnterpriseSoftware/scrapi-mcp) · [官网](https://scrapi.tech) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DevEnterpriseSoftware/scrapi-mcp) · [官网](https://scrapi.tech) · 组织维护
 
 **MCP 服务器：让 MCP 客户端通过 ScrAPI 抓取网页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DevEnterpriseSoftware/scrapi-mcp 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-10-30 18 → 2026-12-02 19（+1）
+2026-10-31 18 → 2026-12-03 19（+1）
 
 
 ---

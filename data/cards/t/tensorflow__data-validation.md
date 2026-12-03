@@ -1,6 +1,6 @@
 # tensorflow/data-validation
 
-⭐ 787 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/tensorflow/data-validation) · 组织维护
+⭐ 788 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/tensorflow/data-validation) · 组织维护
 
 **机器学习数据的统计探索与数据校验 Python 库**
 
@@ -45,13 +45,13 @@ TensorFlow Data Validation (TFDV) 是面向机器学习数据管线的探索与�
 
 ```mermaid
 xychart-beta
-    title "tensorflow/data-validation 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 785 --> 788
-    line [786, 787, 786, 787]
+    title "tensorflow/data-validation 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 785 --> 789
+    line [786, 787, 786, 787, 788]
 ```
 
-2026-10-30 786 → 2026-12-02 787（+1）
+2026-10-31 786 → 2026-12-03 788（+2）
 
 
 ---

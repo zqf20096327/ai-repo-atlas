@@ -1,6 +1,6 @@
 # hive-agi/hive-mcp
 
-⭐ 31 · Clojure · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/hive-agi/hive-mcp) · [官网](https://hive-mcp.com) · 组织维护
+⭐ 31 · Clojure · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/hive-agi/hive-mcp) · [官网](https://hive-mcp.com) · 组织维护
 
 **带持久记忆与多 Agent 协调的 Clojure MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hive-agi/hive-mcp 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-10-30 29 → 2026-12-02 31（+2）
+2026-10-31 29 → 2026-12-03 31（+2）
 
 
 ---

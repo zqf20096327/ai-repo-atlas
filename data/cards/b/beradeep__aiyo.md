@@ -1,6 +1,6 @@
 # beradeep/aiyo
 
-⭐ 58 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/beradeep/aiyo) · 个人维护
+⭐ 57 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/beradeep/aiyo) · 个人维护
 
 **安卓 BYOK AI 聊天应用：自带 OpenRouter key 对话数百模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beradeep/aiyo 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-03"]
     y-axis "stars" 53 --> 59
-    line [54, 55, 57, 58, 58]
+    line [54, 55, 57, 58, 57]
 ```
 
-2026-10-30 54 → 2026-12-02 58（+4）
+2026-10-31 54 → 2026-12-03 57（+3）
 
 
 ---

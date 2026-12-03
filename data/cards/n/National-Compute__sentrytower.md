@@ -1,6 +1,6 @@
 # National-Compute/sentrytower
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/National-Compute/sentrytower) · [官网](https://sentrytower.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用多智能体审计代码仓库并输出漏洞报告的安全工具**
 
@@ -11,7 +11,7 @@ SentryTower 以攻击者视角读取仓库，对代码单元做安全信号排�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

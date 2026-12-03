@@ -1,6 +1,6 @@
 # Dreamer-Toby/STEPQuant
 
-⭐ 107 · Python · 推送 2026-10-23 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
+⭐ 109 · Python · 推送 2026-10-23 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
 
 **Delta-rule 模型循环状态的后训练量化压缩方法（论文官方代码）**
 
@@ -44,13 +44,13 @@ STEPQuant 是针对 Delta-rule 线性注意力模型（Qwen、Kimi-Linear 等）
 
 ```mermaid
 xychart-beta
-    title "Dreamer-Toby/STEPQuant 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 96 --> 108
-    line [102, 97, 103, 104, 105, 106, 107]
+    title "Dreamer-Toby/STEPQuant 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 96 --> 110
+    line [102, 97, 103, 104, 105, 106, 107, 109]
 ```
 
-2026-10-30 102 → 2026-12-02 107（+5）
+2026-10-31 102 → 2026-12-03 109（+7）
 
 
 ---

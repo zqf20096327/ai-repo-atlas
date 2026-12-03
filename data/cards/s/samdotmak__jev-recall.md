@@ -1,6 +1,6 @@
 # samdotmak/jev-recall
 
-⭐ 39 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/samdotmak/jev-recall) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/samdotmak/jev-recall) · 个人维护
 
 **AI 助手记忆检索过滤库：用 Jev 分类器按相关性筛选记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "samdotmak/jev-recall 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-10-30 38 → 2026-12-02 39（+1）
+2026-10-31 38 → 2026-12-03 40（+2）
 
 
 ---

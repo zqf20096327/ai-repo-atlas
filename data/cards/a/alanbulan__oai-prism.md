@@ -1,6 +1,6 @@
 # alanbulan/oai-prism
 
-⭐ 26 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/alanbulan/oai-prism) · 个人维护 · 中文 README
+⭐ 27 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/alanbulan/oai-prism) · 个人维护 · 中文 README
 
 **把 OpenAI Prism 私有协议转成标准 API 的 Go 网关**
 
@@ -44,13 +44,13 @@ Go 单二进制网关，将 prism.openai.com 的私有协议（start+轮询、Se
 
 ```mermaid
 xychart-beta
-    title "alanbulan/oai-prism 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "alanbulan/oai-prism 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 27, 26, 26]
+    line [26, 27, 26, 27]
 ```
 
-2026-10-30 27 → 2026-12-02 26（-1）
+2026-10-31 26 → 2026-12-03 27（+1）
 
 
 ---

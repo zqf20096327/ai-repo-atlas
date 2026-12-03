@@ -1,6 +1,6 @@
 # canyongbs/advisingapp
 
-⭐ 337 · PHP · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/canyongbs/advisingapp) · [官网](https://advising.app) · 组织维护
+⭐ 337 · PHP · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/canyongbs/advisingapp) · [官网](https://advising.app) · 组织维护
 
 **面向高校的学生成功平台与招生 CRM，含 AI 聊天**
 
@@ -46,12 +46,12 @@ Canyon GBS 开发的高校学生互动与关系管理平台：覆盖短信/邮�
 ```mermaid
 xychart-beta
     title "canyongbs/advisingapp 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-30", "2026-12-03"]
     y-axis "stars" 336 --> 341
     line [340, 339, 337, 337]
 ```
 
-2026-10-30 340 → 2026-12-02 337（-3）
+2026-10-31 340 → 2026-12-03 337（-3）
 
 
 ---

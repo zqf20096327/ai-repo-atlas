@@ -1,6 +1,6 @@
 # zmyybc/AlphaNet
 
-⭐ 122 · Python · GPL-3.0 · 推送 2026-07-26 · [GitHub](https://github.com/zmyybc/AlphaNet) · 个人维护
+⭐ 122 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/zmyybc/AlphaNet) · 个人维护
 
 **局域标架等变机器学习原子间势，用于原子体系模拟**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zmyybc/AlphaNet 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 121 --> 123
     line [122, 122]
 ```
 
-2026-10-30 122 → 2026-12-02 122（+0）
+2026-10-31 122 → 2026-12-03 122（+0）
 
 
 ---

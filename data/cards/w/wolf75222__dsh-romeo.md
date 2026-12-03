@@ -1,6 +1,6 @@
 # wolf75222/dsh-romeo
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wolf75222/dsh-romeo) · 个人维护
 
 **一条命令在 ROMEO 超算上启动 DeepSeek/Kimi 并接入 dsh 编码代理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wolf75222/dsh-romeo 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-11-25"]
+    x-axis ["2026-11-15", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-15 3 → 2026-11-25 3（+0）
+2026-11-15 3 → 2026-12-03 3（+0）
 
 
 ---

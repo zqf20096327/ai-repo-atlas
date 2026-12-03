@@ -1,6 +1,6 @@
 # malav2110/explain-diff-html
 
-⭐ 20 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/malav2110/explain-diff-html) · [官网](https://malav2110.github.io/explain-diff-html/) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/malav2110/explain-diff-html) · [官网](https://malav2110.github.io/explain-diff-html/) · 个人维护
 
 **把 PR/代码 diff 生成为讲解逻辑流程的单页 HTML 的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "malav2110/explain-diff-html 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 15 --> 21
-    line [16, 20, 20]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 15 --> 23
+    line [16, 20, 22]
 ```
 
-2026-10-30 16 → 2026-12-02 20（+4）
+2026-10-31 16 → 2026-12-03 22（+6）
 
 
 ---

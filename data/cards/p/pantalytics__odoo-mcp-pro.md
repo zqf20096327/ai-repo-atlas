@@ -1,6 +1,6 @@
 # pantalytics/odoo-mcp-pro
 
-⭐ 96 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/pantalytics/odoo-mcp-pro) · [官网](https://www.pantalytics.com/apps/odoo-mcp-server) · 组织维护
+⭐ 97 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/pantalytics/odoo-mcp-pro) · [官网](https://www.pantalytics.com/apps/odoo-mcp-server) · 组织维护
 
 **将 AI 助手接入 Odoo ERP 的 MCP 连接器，用自然语言管理业务数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pantalytics/odoo-mcp-pro 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 87 --> 97
-    line [89, 88, 91, 92, 93, 94, 95, 96, 96]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 87 --> 98
+    line [89, 88, 91, 92, 93, 94, 95, 96, 97]
 ```
 
-2026-10-30 89 → 2026-12-02 96（+7）
+2026-10-31 89 → 2026-12-03 97（+8）
 
 
 ---

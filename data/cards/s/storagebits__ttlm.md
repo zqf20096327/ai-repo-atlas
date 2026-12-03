@@ -47,12 +47,12 @@ TTLM 是一个 decoder-only transformer（2 层、宽 32、21,984 个三值参�
 ```mermaid
 xychart-beta
     title "storagebits/ttlm 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-02 3（+0）
+2026-11-27 3 → 2026-12-03 3（+0）
 
 
 ---

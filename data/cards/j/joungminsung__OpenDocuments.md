@@ -1,6 +1,6 @@
 # joungminsung/OpenDocuments
 
-⭐ 125 · TypeScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/joungminsung/OpenDocuments) · [官网](https://joungminsung.github.io/OpenDocuments/) · 个人维护 · 中文 README
+⭐ 126 · TypeScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/joungminsung/OpenDocuments) · [官网](https://joungminsung.github.io/OpenDocuments/) · 个人维护 · 中文 README
 
 **自托管 RAG 平台：对组织文档做带引用的 AI 搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joungminsung/OpenDocuments 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-11-30", "2026-12-03"]
     y-axis "stars" 120 --> 128
-    line [122, 121, 123, 126, 127, 126, 125, 125]
+    line [122, 121, 123, 126, 127, 126, 125, 126]
 ```
 
-2026-10-30 122 → 2026-12-02 125（+3）
+2026-10-31 122 → 2026-12-03 126（+4）
 
 
 ---

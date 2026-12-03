@@ -46,12 +46,12 @@ Oscar 是一个以机器人身份加入 Google Meet、Zoom 和 Teams 会议的 A
 ```mermaid
 xychart-beta
     title "namannaitik34/oscar 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-29", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-02 3（+0）
+2026-11-29 3 → 2026-12-03 3（+0）
 
 
 ---

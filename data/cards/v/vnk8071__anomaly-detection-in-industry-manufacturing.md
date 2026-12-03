@@ -1,6 +1,6 @@
 # vnk8071/anomaly-detection-in-industry-manufacturing
 
-⭐ 112 · Python · 推送 2026-04-09 · [GitHub](https://github.com/vnk8071/anomaly-detection-in-industry-manufacturing) · 个人维护
+⭐ 113 · Python · 推送 2026-04-09 · [GitHub](https://github.com/vnk8071/anomaly-detection-in-industry-manufacturing) · 个人维护
 
 **基于 Anomalib 的工业异常检测训练与推理管线，含 UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vnk8071/anomaly-detection-in-industry-manufacturing 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 110 --> 113
-    line [111, 112, 112]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 110 --> 114
+    line [111, 112, 113]
 ```
 
-2026-10-30 111 → 2026-12-02 112（+1）
+2026-10-31 111 → 2026-12-03 113（+2）
 
 
 ---

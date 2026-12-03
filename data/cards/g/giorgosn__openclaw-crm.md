@@ -1,6 +1,6 @@
 # giorgosn/openclaw-crm
 
-⭐ 64 · TypeScript · MIT · 推送 2026-03-07 · [GitHub](https://github.com/giorgosn/openclaw-crm) · [官网](https://openclaw-crm.402box.io) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-03-07 · [GitHub](https://github.com/giorgosn/openclaw-crm) · [官网](https://openclaw-crm.402box.io) · 个人维护
 
 **自托管开源 CRM，原生支持 AI agent 与内置 AI 对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "giorgosn/openclaw-crm 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-10-30 64 → 2026-12-02 64（+0）
+2026-10-31 64 → 2026-12-03 65（+1）
 
 
 ---

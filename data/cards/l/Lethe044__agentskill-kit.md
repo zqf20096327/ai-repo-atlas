@@ -1,6 +1,6 @@
 # Lethe044/agentskill-kit
 
-⭐ 52 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Lethe044/agentskill-kit) · [官网](https://lethe044.github.io/agentskill-kit/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Lethe044/agentskill-kit) · [官网](https://lethe044.github.io/agentskill-kit/) · 个人维护
 
 **给 agent 技能做 lint/安全扫描/测试与跨工具导出的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lethe044/agentskill-kit 星数(近 6 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 47 --> 53
-    line [48, 49, 50, 51, 52, 52]
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 47 --> 54
+    line [48, 49, 50, 51, 52, 53]
 ```
 
-2026-10-28 48 → 2026-12-02 52（+4）
+2026-10-29 48 → 2026-12-03 53（+5）
 
 
 ---

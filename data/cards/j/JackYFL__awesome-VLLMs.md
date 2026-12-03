@@ -1,6 +1,6 @@
 # JackYFL/awesome-VLLMs
 
-⭐ 222 · 推送 2026-11-07 · [GitHub](https://github.com/JackYFL/awesome-VLLMs) · 组织维护
+⭐ 223 · 推送 2026-12-01 · [GitHub](https://github.com/JackYFL/awesome-VLLMs) · 组织维护
 
 **视觉大语言模型（VLLM）应用论文清单，供研究者查阅**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JackYFL/awesome-VLLMs 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 220 --> 223
-    line [221, 222, 222]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 220 --> 224
+    line [221, 222, 223]
 ```
 
-2026-10-30 221 → 2026-12-02 222（+1）
+2026-10-31 221 → 2026-12-03 223（+2）
 
 
 ---

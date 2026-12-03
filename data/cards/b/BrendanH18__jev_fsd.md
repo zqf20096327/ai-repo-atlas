@@ -1,6 +1,6 @@
 # BrendanH18/jev_fsd
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/BrendanH18/jev_fsd) · [官网](https://brendanh18.github.io/jev_fsd/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/BrendanH18/jev_fsd) · [官网](https://brendanh18.github.io/jev_fsd/) · 个人维护
 
 **在真实加拿大街道上给 AI 模型做驾驶测试的模拟器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrendanH18/jev_fsd 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 7 --> 15
-    line [8, 9, 10, 8, 12, 13, 14, 14]
+    title "BrendanH18/jev_fsd 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 7 --> 16
+    line [9, 10, 8, 12, 13, 14, 15]
 ```
 
-2026-10-30 8 → 2026-12-02 14（+6）
+2026-10-31 9 → 2026-12-03 15（+6）
 
 
 ---

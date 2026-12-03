@@ -1,6 +1,6 @@
 # er-fo/CADAgent
 
-⭐ 98 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/er-fo/CADAgent) · [官网](https://cadagent.co) · 个人维护
+⭐ 99 · Python · MIT · 推送 2026-09-06 · [GitHub](https://github.com/er-fo/CADAgent) · [官网](https://cadagent.co) · 个人维护
 
 **面向 Fusion 360 的 AI 建模助手：自然语言生成与修改 CAD 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "er-fo/CADAgent 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 95 --> 99
-    line [96, 97, 98, 98]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 95 --> 100
+    line [96, 97, 98, 99]
 ```
 
-2026-10-30 96 → 2026-12-02 98（+2）
+2026-10-31 96 → 2026-12-03 99（+3）
 
 
 ---

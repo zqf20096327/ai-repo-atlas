@@ -1,6 +1,6 @@
 # sapientorius/Nebulynk
 
-⭐ 275 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/sapientorius/Nebulynk) · [官网](https://nebulynk.net) · 组织维护
+⭐ 272 · JavaScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/sapientorius/Nebulynk) · [官网](https://nebulynk.net) · 组织维护
 
 **自托管团队协作平台：聊天、会议与 AI 跟进一体化**
 
@@ -46,12 +46,12 @@ Nebulynk 是一个自托管的团队协作平台，集成频道与私信聊天�
 ```mermaid
 xychart-beta
     title "sapientorius/Nebulynk 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 270 --> 330
-    line [325, 309, 287, 280, 278, 277, 276, 275, 275]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 267 --> 330
+    line [325, 309, 287, 280, 278, 277, 276, 275, 272]
 ```
 
-2026-10-30 325 → 2026-12-02 275（-50）
+2026-10-31 325 → 2026-12-03 272（-53）
 
 
 ---

@@ -1,6 +1,6 @@
 # RiccardoBiosas/awesome-MLSecOps
 
-⭐ 498 · Astro · MIT · 推送 2026-11-30 · [GitHub](https://github.com/RiccardoBiosas/awesome-MLSecOps) · [官网](https://awesomemlsecops.com/) · 个人维护
+⭐ 499 · Astro · MIT · 推送 2026-11-30 · [GitHub](https://github.com/RiccardoBiosas/awesome-MLSecOps) · [官网](https://awesomemlsecops.com/) · 个人维护
 
 **面向安全工程师与红队的 MLSecOps 开源工具与资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RiccardoBiosas/awesome-MLSecOps 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 480 --> 499
-    line [482, 483, 484, 481, 490, 491, 492, 493, 494, 493, 494, 498, 498]
+    title "RiccardoBiosas/awesome-MLSecOps 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 480 --> 500
+    line [483, 484, 481, 490, 491, 492, 493, 494, 493, 494, 498, 499]
 ```
 
-2026-10-30 482 → 2026-12-02 498（+16）
+2026-10-31 483 → 2026-12-03 499（+16）
 
 
 ---

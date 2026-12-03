@@ -1,6 +1,6 @@
 # Encephos/markdown-link-resolver
 
-⭐ 27 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Encephos/markdown-link-resolver) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Encephos/markdown-link-resolver) · 个人维护
 
 **零依赖 Python 工具：解析 Markdown 相对链接并将图片内联为 Base64**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Encephos/markdown-link-resolver 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 28, 27, 27]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 25 --> 30
+    line [27, 28, 29, 28, 27, 26]
 ```
 
-2026-10-30 27 → 2026-12-02 27（+0）
+2026-10-31 27 → 2026-12-03 26（-1）
 
 
 ---

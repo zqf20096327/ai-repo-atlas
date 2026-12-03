@@ -1,6 +1,6 @@
 # romainvo/efficient-unrolling
 
-⭐ 12 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/romainvo/efficient-unrolling) · [官网](https://romainvo.github.io/efficient-unrolling/) · 个人维护
+⭐ 13 · Jupyter Notebook · 推送 2026-06-23 · [GitHub](https://github.com/romainvo/efficient-unrolling) · [官网](https://romainvo.github.io/efficient-unrolling/) · 个人维护
 
 **面向科研者的3D大规模逆问题展开网络训练与重建代码**
 
@@ -45,12 +45,12 @@ CVPR 2026 论文 'Efficient Unrolling for Large Scale 3D Inverse Problems' 的�
 ```mermaid
 xychart-beta
     title "romainvo/efficient-unrolling 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

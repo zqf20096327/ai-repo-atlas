@@ -1,6 +1,6 @@
 # nouman-io/Auto-Apply-AI
 
-⭐ 19 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nouman-io/Auto-Apply-AI) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nouman-io/Auto-Apply-AI) · 个人维护
 
 **为求职者自动匹配并投递职位的多智能体工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nouman-io/Auto-Apply-AI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-26 19 → 2026-12-02 19（+0）
+2026-11-26 19 → 2026-12-03 20（+1）
 
 
 ---

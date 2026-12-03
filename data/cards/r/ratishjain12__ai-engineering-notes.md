@@ -1,6 +1,6 @@
 # ratishjain12/ai-engineering-notes
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ratishjain12/ai-engineering-notes) · [官网](https://learn.ratishfolio.com) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ratishjain12/ai-engineering-notes) · [官网](https://learn.ratishfolio.com) · 个人维护
 
 **AI 工程主题的公开学习笔记站，逐题记录理解与资源**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ratishjain12/ai-engineering-notes 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
+    title "ratishjain12/ai-engineering-notes 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 5 --> 19
-    line [8, 6, 11, 14, 18]
+    line [8, 6, 11, 14, 18, 17]
 ```
 
-2026-10-30 8 → 2026-12-02 18（+10）
+2026-10-31 8 → 2026-12-03 17（+9）
 
 
 ---

@@ -45,12 +45,12 @@ ComfyUI 功能节点集，提供图像与 latent 的 EXR 高精度读写节点�
 ```mermaid
 xychart-beta
     title "spacepxl/ComfyUI-HQ-Image-Save 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-10-30 104 → 2026-12-02 104（+0）
+2026-10-31 104 → 2026-12-03 104（+0）
 
 
 ---

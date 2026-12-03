@@ -1,6 +1,6 @@
 # PaulDuvall/ai-development-patterns
 
-⭐ 686 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PaulDuvall/ai-development-patterns) · [官网](https://paulduvall.github.io/ai-development-patterns/) · 个人维护
+⭐ 687 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/PaulDuvall/ai-development-patterns) · [官网](https://paulduvall.github.io/ai-development-patterns/) · 个人维护
 
 **面向团队用 AI 辅助开发软件的模式目录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PaulDuvall/ai-development-patterns 星数(近 14 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 669 --> 687
-    line [672, 670, 674, 675, 676, 677, 678, 679, 680, 681, 682, 684, 685, 686]
+    title "PaulDuvall/ai-development-patterns 星数(近 15 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 669 --> 688
+    line [672, 670, 674, 675, 676, 677, 678, 679, 680, 681, 682, 684, 685, 686, 687]
 ```
 
-2026-10-30 672 → 2026-12-02 686（+14）
+2026-10-31 672 → 2026-12-03 687（+15）
 
 
 ---

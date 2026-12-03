@@ -1,6 +1,6 @@
 # OpenAnimal/OpenAnimal
 
-⭐ 15 · C++ · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/OpenAnimal/OpenAnimal) · 个人维护
+⭐ 16 · C++ · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/OpenAnimal/OpenAnimal) · 个人维护
 
 **虚幻引擎动物行为模拟框架，带神经网络感知与情感建模**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenAnimal/OpenAnimal 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 15, 15]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 15, 16]
 ```
 
-2026-10-30 12 → 2026-12-02 15（+3）
+2026-10-31 12 → 2026-12-03 16（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ganochenkodg/qdrant-operator
 
-⭐ 64 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ganochenkodg/qdrant-operator) · 个人维护
+⭐ 67 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ganochenkodg/qdrant-operator) · 个人维护
 
 **为开发者提供 Kubernetes 上 Qdrant 向量数据库集群的自动化运维**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ganochenkodg/qdrant-operator 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03"]
     y-axis "stars" 54 --> 70
-    line [55, 69, 68, 67, 64, 64]
+    line [55, 69, 68, 67, 64, 67]
 ```
 
-2026-11-25 55 → 2026-12-02 64（+9）
+2026-11-25 55 → 2026-12-03 67（+12）
 
 
 ---

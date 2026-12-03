@@ -1,6 +1,6 @@
 # miloserdev/numallama
 
-⭐ 17 · C · MIT · 推送 2026-11-28 · [GitHub](https://github.com/miloserdev/numallama) · 个人维护 · 中文 README
+⭐ 18 · C · MIT · 推送 2026-11-28 · [GitHub](https://github.com/miloserdev/numallama) · 个人维护 · 中文 README
 
 **面向大 NUMA Arm 服务器的 Llama/Qwen 系列本地 CPU 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "miloserdev/numallama 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 6 --> 18
-    line [7, 8, 10, 16, 17]
+    title "miloserdev/numallama 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 6 --> 19
+    line [7, 8, 10, 16, 17, 18]
 ```
 
-2026-11-22 7 → 2026-12-02 17（+10）
+2026-11-22 7 → 2026-12-03 18（+11）
 
 
 ---

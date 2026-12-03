@@ -1,6 +1,6 @@
 # amramer/Badminton-visionAI
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-04-05 · [GitHub](https://github.com/amramer/Badminton-visionAI) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-04-05 · [GitHub](https://github.com/amramer/Badminton-visionAI) · 个人维护
 
 **羽毛球比赛视频分析流水线：追踪、轨迹、击球分类与看板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amramer/Badminton-visionAI 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-22", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-13", "2026-11-16", "2026-11-22", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-13 11 → 2026-12-02 14（+3）
+2026-11-13 11 → 2026-12-03 15（+4）
 
 
 ---

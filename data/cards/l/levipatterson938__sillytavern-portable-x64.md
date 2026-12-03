@@ -1,6 +1,6 @@
 # levipatterson938/sillytavern-portable-x64
 
-⭐ 247 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/levipatterson938/sillytavern-portable-x64) · 个人维护
+⭐ 239 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/levipatterson938/sillytavern-portable-x64) · 个人维护
 
 **给 Windows 用户的 SillyTavern 免安装本地 AI WebUI 整合包**
 
@@ -38,6 +38,18 @@
 
 > L13: **SillyTavern** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, T
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "levipatterson938/sillytavern-portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 238 --> 248
+    line [247, 239]
+```
+
+2026-12-02 247 → 2026-12-03 239（-8）
 
 
 ---

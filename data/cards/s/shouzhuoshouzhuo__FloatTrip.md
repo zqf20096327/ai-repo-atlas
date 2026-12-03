@@ -1,6 +1,6 @@
 # shouzhuoshouzhuo/FloatTrip
 
-⭐ 84 · Python · 推送 2026-11-28 · [GitHub](https://github.com/shouzhuoshouzhuo/FloatTrip) · 个人维护 · 中文 README
+⭐ 85 · Python · 推送 2026-11-28 · [GitHub](https://github.com/shouzhuoshouzhuo/FloatTrip) · 个人维护 · 中文 README
 
 **对话式旅行规划 Agent：从一句想法生成可编辑的逐日行程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shouzhuoshouzhuo/FloatTrip 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 70 --> 85
-    line [73, 71, 77, 79, 80, 81, 80, 81, 82, 84]
+    title "shouzhuoshouzhuo/FloatTrip 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 70 --> 86
+    line [73, 71, 77, 79, 80, 81, 80, 81, 82, 84, 85]
 ```
 
-2026-10-30 73 → 2026-12-02 84（+11）
+2026-10-31 73 → 2026-12-03 85（+12）
 
 
 ---

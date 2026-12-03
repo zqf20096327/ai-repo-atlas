@@ -1,6 +1,6 @@
 # gudaochangsheng/MaskUnet
 
-⭐ 105 · Python · 推送 2026-05-19 · [GitHub](https://github.com/gudaochangsheng/MaskUnet) · [官网](https://gudaochangsheng.github.io/MaskUnet-Page/) · 组织维护 · 中文 README
+⭐ 103 · Python · 推送 2026-05-19 · [GitHub](https://github.com/gudaochangsheng/MaskUnet) · [官网](https://gudaochangsheng.github.io/MaskUnet-Page/) · 组织维护 · 中文 README
 
 **CVPR 2025 论文官方实现：掩码 U-Net 参数提升扩散生成质量**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gudaochangsheng/MaskUnet 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 104 --> 125
-    line [124, 109, 108, 106, 105, 105]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-27", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 101 --> 126
+    line [124, 109, 108, 106, 105, 103]
 ```
 
-2026-10-30 124 → 2026-12-02 105（-19）
+2026-10-31 124 → 2026-12-03 103（-21）
 
 
 ---

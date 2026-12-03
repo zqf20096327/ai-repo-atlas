@@ -1,6 +1,6 @@
 # nikita-rulenko/Helixir
 
-⭐ 91 · Rust · MIT · 推送 2026-08-25 · [GitHub](https://github.com/nikita-rulenko/Helixir) · 个人维护
+⭐ 91 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nikita-rulenko/Helixir) · 个人维护
 
 **给 AI agent 用的跨 harness 持久记忆与治理控制平面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nikita-rulenko/Helixir 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 87 --> 92
     line [89, 88, 91, 91]
 ```
 
-2026-10-30 89 → 2026-12-02 91（+2）
+2026-10-31 89 → 2026-12-03 91（+2）
 
 
 ---

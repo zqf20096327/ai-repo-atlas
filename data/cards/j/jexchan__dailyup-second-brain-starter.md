@@ -1,6 +1,6 @@
 # jexchan/dailyup-second-brain-starter
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/jexchan/dailyup-second-brain-starter) · 个人维护 · 中文 README
+⭐ 38 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/jexchan/dailyup-second-brain-starter) · 个人维护 · 中文 README
 
 **面向人机长期协作的 Obsidian 第二大脑模板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jexchan/dailyup-second-brain-starter 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37]
+    title "jexchan/dailyup-second-brain-starter 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-10-30 35 → 2026-12-02 37（+2）
+2026-10-31 35 → 2026-12-03 38（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # btitkin/ComfyUI-KSampler-Matrix-Lab
 
-⭐ 36 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/btitkin/ComfyUI-KSampler-Matrix-Lab) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/btitkin/ComfyUI-KSampler-Matrix-Lab) · 个人维护
 
 **ComfyUI 节点集：生成采样器/调度器/模型的对比网格图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "btitkin/ComfyUI-KSampler-Matrix-Lab 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 35 --> 38
-    line [37, 36, 36]
+    line [37, 36, 37]
 ```
 
-2026-10-30 37 → 2026-12-02 36（-1）
+2026-10-31 37 → 2026-12-03 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # PacifAIst/survany
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/PacifAIst/survany) · [官网](https://survany.com) · 组织维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/PacifAIst/survany) · [官网](https://survany.com) · 组织维护
 
 **浏览器扩展：监控任意标签页或摄像头，人工批准后经 Telegram/邮件告警**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PacifAIst/survany 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-27 3 → 2026-12-02 3（+0）
+2026-11-27 3 → 2026-12-03 4（+1）
 
 
 ---

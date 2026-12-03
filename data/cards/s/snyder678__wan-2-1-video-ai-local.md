@@ -1,6 +1,6 @@
 # snyder678/wan-2-1-video-ai-local
 
-⭐ 149 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/snyder678/wan-2-1-video-ai-local) · 个人维护
+⭐ 142 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/snyder678/wan-2-1-video-ai-local) · 个人维护
 
 **Windows 便携版 ComfyUI 打包环境：本地运行 Wan 2.1 视频生成模型**
 
@@ -39,6 +39,18 @@
 
 > L13: **Wan 2.1 Video AI Local ComfyUI Installer** is a self-contained, portable 64-bit AI generation and local inference
 > L34: |**GPU**|NVIDIA RTX / GTX (CUDA 12+) or AMD/Intel (DirectML)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "snyder678/wan-2-1-video-ai-local 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 141 --> 150
+    line [149, 142]
+```
+
+2026-12-02 149 → 2026-12-03 142（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # conradsnicta/armadillo-gmm
 
-⭐ 12 · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/conradsnicta/armadillo-gmm) · 组织维护
+⭐ 12 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/conradsnicta/armadillo-gmm) · 组织维护
 
 **C++ 多线程高斯混合模型与 EM 训练类库（已并入 Armadillo）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "conradsnicta/armadillo-gmm 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

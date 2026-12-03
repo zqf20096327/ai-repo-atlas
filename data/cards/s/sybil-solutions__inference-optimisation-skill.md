@@ -1,6 +1,6 @@
 # sybil-solutions/inference-optimisation-skill
 
-⭐ 3,004 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sybil-solutions/inference-optimisation-skill) · 组织维护
+⭐ 3,030 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/sybil-solutions/inference-optimisation-skill) · 组织维护
 
 **供 Agent 使用的本地 LLM 推理提速调优技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sybil-solutions/inference-optimisation-skill 星数(近 13 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 675 --> 3215
-    line [886, 1071, 1252, 1325, 1462, 1931, 2164, 2692, 2812, 2877, 2920, 2968, 3004]
+    title "sybil-solutions/inference-optimisation-skill 星数(近 14 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 672 --> 3244
+    line [886, 1071, 1252, 1325, 1462, 1931, 2164, 2692, 2812, 2877, 2920, 2968, 3004, 3030]
 ```
 
-2026-11-18 886 → 2026-12-02 3,004（+2,118）
+2026-11-18 886 → 2026-12-03 3,030（+2,144）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "saratbanik/Email-or-SMS-Spam-Detection 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-08", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    title "saratbanik/Email-or-SMS-Spam-Detection 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-08", "2026-11-18", "2026-12-03"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6, 6]
 ```
 
-2026-10-28 3 → 2026-12-02 6（+3）
+2026-10-29 4 → 2026-12-03 6（+2）
 
 
 ---

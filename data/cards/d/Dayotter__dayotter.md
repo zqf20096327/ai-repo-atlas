@@ -1,6 +1,6 @@
 # Dayotter/dayotter
 
-⭐ 52 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Dayotter/dayotter) · [官网](https://dayotter.com) · 组织维护
+⭐ 54 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Dayotter/dayotter) · [官网](https://dayotter.com) · 组织维护
 
 **开源自托管日历与预约平台，内置 AI 助手 Otter**
 
@@ -45,12 +45,12 @@ TypeScript/Next.js 编写的日历聚合与预约排程应用：连接 Google、
 ```mermaid
 xychart-beta
     title "Dayotter/dayotter 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 48 --> 53
-    line [49, 50, 51, 52, 52]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-23", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 48 --> 55
+    line [49, 50, 51, 52, 54]
 ```
 
-2026-10-30 49 → 2026-12-02 52（+3）
+2026-10-31 49 → 2026-12-03 54（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # gamingnews5/awesome-opus-5.5-games
 
-⭐ 11 · Python · 推送 2026-10-27 · [GitHub](https://github.com/gamingnews5/awesome-opus-5.5-games) · [官网](https://games.omgithub.com/) · 个人维护
+⭐ 12 · Python · 推送 2026-10-27 · [GitHub](https://github.com/gamingnews5/awesome-opus-5.5-games) · [官网](https://games.omgithub.com/) · 个人维护
 
 **AI 生成游戏来源清单：3888 个游戏条目按模型与评分浏览**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gamingnews5/awesome-opus-5.5-games 星数(近 8 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 2 --> 12
-    line [3, 6, 7, 8, 9, 10, 11, 11]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-21", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 2 --> 13
+    line [3, 6, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-02 3 → 2026-12-02 11（+8）
+2026-11-02 3 → 2026-12-03 12（+9）
 
 
 ---

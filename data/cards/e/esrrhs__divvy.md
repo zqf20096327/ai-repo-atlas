@@ -1,6 +1,6 @@
 # esrrhs/divvy
 
-⭐ 62 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
 
 **统一操控多个桌面 Agent 应用的单 exe 代理层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "esrrhs/divvy 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-10-28 62 → 2026-12-02 62（+0）
+2026-10-29 62 → 2026-12-03 62（+0）
 
 
 ---

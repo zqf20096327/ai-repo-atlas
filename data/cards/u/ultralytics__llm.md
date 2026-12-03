@@ -1,6 +1,6 @@
 # ultralytics/llm
 
-⭐ 125 · JavaScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ultralytics/llm) · [官网](https://chatjs-ultralytics.vercel.app/examples/web/demo) · 组织维护
+⭐ 128 · JavaScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/ultralytics/llm) · [官网](https://chatjs-ultralytics.vercel.app/examples/web/demo) · 组织维护
 
 **面向 Web 应用的零依赖 JavaScript AI 聊天挂件**
 
@@ -45,12 +45,12 @@ Ultralytics LLM 提供一个原生 JavaScript（约 1700 行、零依赖）的�
 ```mermaid
 xychart-beta
     title "ultralytics/llm 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 119 --> 126
-    line [120, 122, 124, 125, 125]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 119 --> 129
+    line [120, 122, 124, 125, 128]
 ```
 
-2026-10-30 120 → 2026-12-02 125（+5）
+2026-10-31 120 → 2026-12-03 128（+8）
 
 
 ---

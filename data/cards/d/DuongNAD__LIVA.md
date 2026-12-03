@@ -1,6 +1,6 @@
 # DuongNAD/LIVA
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/DuongNAD/LIVA) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/DuongNAD/LIVA) · 个人维护
 
 **面向 Windows 用户的 100% 本地离线桌面 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DuongNAD/LIVA 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

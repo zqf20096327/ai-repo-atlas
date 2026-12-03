@@ -1,6 +1,6 @@
 # OceanOver/Tomechat
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/OceanOver/Tomechat) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/OceanOver/Tomechat) · 个人维护 · 中文 README
 
 **基于 LangChain 与远程 LLM API 的 RAG 知识库聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OceanOver/Tomechat 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-10-30 22 → 2026-12-02 22（+0）
+2026-10-31 22 → 2026-12-03 23（+1）
 
 
 ---

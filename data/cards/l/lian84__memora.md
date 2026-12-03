@@ -1,6 +1,6 @@
 # lian84/memora
 
-⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/lian84/memora) · 个人维护
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/lian84/memora) · 个人维护
 
 **自托管的文件优先个人 AI 助手，基于 Pi 构建**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lian84/memora 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02"]
+    title "lian84/memora 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 10
-    line [3, 5, 6, 8, 9]
+    line [3, 5, 6, 8, 9, 9]
 ```
 
-2026-11-26 3 → 2026-12-02 9（+6）
+2026-11-26 3 → 2026-12-03 9（+6）
 
 
 ---

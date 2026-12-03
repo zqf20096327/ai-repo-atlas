@@ -1,6 +1,6 @@
 # jhaizhou-ops/pinrule
 
-⭐ 75 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/jhaizhou-ops/pinrule) · [官网](https://pypi.org/project/pinrule/) · 个人维护 · 中文 README
+⭐ 76 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/jhaizhou-ops/pinrule) · [官网](https://pypi.org/project/pinrule/) · 个人维护 · 中文 README
 
 **给 AI 编程助手的长期行为规则固定框架：防止长任务中规则漂移**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jhaizhou-ops/pinrule 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 69 --> 76
-    line [71, 72, 73, 70, 73, 75, 75]
+    title "jhaizhou-ops/pinrule 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 69 --> 77
+    line [72, 73, 70, 73, 75, 76]
 ```
 
-2026-10-30 71 → 2026-12-02 75（+4）
+2026-10-31 72 → 2026-12-03 76（+4）
 
 
 ---

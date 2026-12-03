@@ -1,6 +1,6 @@
 # astrogilda/tsbootstrap
 
-⭐ 98 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/astrogilda/tsbootstrap) · [官网](https://tsbootstrap.readthedocs.io/en/latest/) · 个人维护
 
 **时序重采样与不确定性量化 Python 库：块自助法+共形预测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "astrogilda/tsbootstrap 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-25", "2026-12-03"]
     y-axis "stars" 95 --> 99
     line [96, 97, 98, 98]
 ```
 
-2026-10-30 96 → 2026-12-02 98（+2）
+2026-10-31 96 → 2026-12-03 98（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # devanshranjan10/landmines
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/devanshranjan10/landmines) · [官网](https://landmine.tech) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/devanshranjan10/landmines) · [官网](https://landmine.tech) · 个人维护
 
 **给编码代理拦截已知依赖 bug 的预编辑钩子与 MCP 服务**
 
@@ -46,12 +46,12 @@ landmines 读取项目 lockfile，检索与所固定版本完全对应的开放 
 ```mermaid
 xychart-beta
     title "devanshranjan10/landmines 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 8, 10, 10]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 8, 10, 11]
 ```
 
-2026-10-30 8 → 2026-12-02 10（+2）
+2026-10-31 8 → 2026-12-03 11（+3）
 
 
 ---

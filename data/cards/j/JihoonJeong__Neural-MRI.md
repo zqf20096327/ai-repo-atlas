@@ -1,6 +1,6 @@
 # JihoonJeong/Neural-MRI
 
-⭐ 16 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/JihoonJeong/Neural-MRI) · [官网](https://jihoonjeong.github.io/Neural-MRI/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/JihoonJeong/Neural-MRI) · [官网](https://jihoonjeong.github.io/Neural-MRI/) · 个人维护
 
 **LLM 内部机制可视化诊断工具，如脑部 MRI 般扫描模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JihoonJeong/Neural-MRI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 16（+0）
+2026-10-31 16 → 2026-12-03 17（+1）
 
 
 ---

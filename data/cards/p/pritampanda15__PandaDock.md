@@ -1,6 +1,6 @@
 # pritampanda15/PandaDock
 
-⭐ 107 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/pritampanda15/PandaDock) · [官网](https://www.biorxiv.org/content/10.64898/2026.08.19.745667v1) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pritampanda15/PandaDock) · [官网](https://www.biorxiv.org/content/10.64898/2026.08.19.745667v1) · 个人维护
 
 **面向药物研究者的分子对接工具套件，带 GNN 亲和力打分**
 
@@ -47,12 +47,12 @@ PandaDock 是一个分子对接套件，将柔性配体构象搜索（逐键采�
 ```mermaid
 xychart-beta
     title "pritampanda15/PandaDock 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
     y-axis "stars" 105 --> 108
     line [106, 107, 107]
 ```
 
-2026-10-30 106 → 2026-12-02 107（+1）
+2026-10-31 106 → 2026-12-03 107（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openSUSE/cavil
 
-⭐ 66 · Perl · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openSUSE/cavil) · 组织维护
+⭐ 67 · Perl · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openSUSE/cavil) · 组织维护
 
 **开源法律审查与 SBOM 系统，供 openSUSE/SUSE 打包合规使用**
 
@@ -47,12 +47,12 @@ Cavil 是被 openSUSE Tumbleweed/Leap 与 SUSE Linux Enterprise 开发使用的�
 ```mermaid
 xychart-beta
     title "openSUSE/cavil 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-16", "2026-11-20", "2026-12-03"]
     y-axis "stars" 63 --> 68
-    line [64, 65, 67, 66, 66]
+    line [64, 65, 67, 66, 67]
 ```
 
-2026-10-30 64 → 2026-12-02 66（+2）
+2026-10-31 64 → 2026-12-03 67（+3）
 
 
 ---

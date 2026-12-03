@@ -1,6 +1,6 @@
 # huguryildiz/ieee-acm-paper-writing
 
-⭐ 14 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huguryildiz/ieee-acm-paper-writing) · [官网](https://ieee-acm-paper-writing.vercel.app) · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huguryildiz/ieee-acm-paper-writing) · [官网](https://ieee-acm-paper-writing.vercel.app) · 个人维护
 
 **IEEE/ACM 工程论文写作技能包：有证据门控的起草改写与审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "huguryildiz/ieee-acm-paper-writing 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-11-02", "2026-11-08", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 13, 14, 14]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-08", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 13, 14, 15]
 ```
 
-2026-10-28 10 → 2026-12-02 14（+4）
+2026-10-29 10 → 2026-12-03 15（+5）
 
 
 ---

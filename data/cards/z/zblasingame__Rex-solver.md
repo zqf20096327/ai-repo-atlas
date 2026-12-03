@@ -1,6 +1,6 @@
 # zblasingame/Rex-solver
 
-⭐ 14 · Python · MIT · 推送 2026-08-02 · [GitHub](https://github.com/zblasingame/Rex-solver) · [官网](https://rex-solver.github.io) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zblasingame/Rex-solver) · [官网](https://rex-solver.github.io) · 个人维护
 
 **扩散模型的可逆指数 Runge-Kutta 求解器参考实现**
 
@@ -45,12 +45,12 @@ ICML 2026 Oral 论文的官方实现：Rex 通过对显式（随机）Runge–Ku
 ```mermaid
 xychart-beta
     title "zblasingame/Rex-solver 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

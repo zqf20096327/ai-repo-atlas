@@ -1,6 +1,6 @@
 # Aliu-AiRobot/ESEILANE
 
-⭐ 93 · HTML · NOASSERTION · 推送 2026-06-28 · [GitHub](https://github.com/Aliu-AiRobot/ESEILANE) · [官网](https://eseilane.org) · 组织维护
+⭐ 92 · HTML · NOASSERTION · 推送 2026-06-28 · [GitHub](https://github.com/Aliu-AiRobot/ESEILANE) · [官网](https://eseilane.org) · 组织维护
 
 **面向 LLM 与 GraphRAG 的知识图谱引擎（Rust 核心）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aliu-AiRobot/ESEILANE 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 92 --> 97
-    line [96, 95, 93, 93]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 91 --> 97
+    line [96, 95, 93, 92]
 ```
 
-2026-10-30 96 → 2026-12-02 93（-3）
+2026-10-31 96 → 2026-12-03 92（-4）
 
 
 ---

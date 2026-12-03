@@ -46,13 +46,13 @@ DeepMind 维护的 PushWorld 操作规划基准：提供人可编辑格式存储
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/pushworld 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "google-deepmind/pushworld 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 95 --> 98
-    line [96, 97]
+    line [96, 97, 97]
 ```
 
-2026-10-30 96 → 2026-12-02 97（+1）
+2026-10-31 96 → 2026-12-03 97（+1）
 
 
 ---

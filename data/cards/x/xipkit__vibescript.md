@@ -1,6 +1,6 @@
 # xipkit/vibescript
 
-⭐ 17 · Rust · MIT · 推送 2026-11-25 · [GitHub](https://github.com/xipkit/vibescript) · [官网](https://vibescript-lang.org) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/xipkit/vibescript) · [官网](https://vibescript-lang.org) · 个人维护
 
 **面向 AI 编写的可嵌入静态类型脚本语言（Rust 实现）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xipkit/vibescript 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 17（+1）
 
 
 ---

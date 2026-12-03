@@ -1,6 +1,6 @@
 # southleft/figmalint
 
-⭐ 88 · TypeScript · ISC · 推送 2026-11-26 · [GitHub](https://github.com/southleft/figmalint) · [官网](https://southleft.com) · 组织维护
+⭐ 89 · TypeScript · ISC · 推送 2026-11-26 · [GitHub](https://github.com/southleft/figmalint) · [官网](https://southleft.com) · 组织维护
 
 **Figma 设计系统合规审计插件，可选 AI 增强**
 
@@ -46,13 +46,13 @@ Figma 插件，对组件做设计系统规范、可访问性（WCAG 2.2 对比�
 
 ```mermaid
 xychart-beta
-    title "southleft/figmalint 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-26", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 79 --> 89
-    line [80, 81, 83, 84, 88]
+    title "southleft/figmalint 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 79 --> 90
+    line [80, 81, 83, 84, 88, 89]
 ```
 
-2026-10-30 80 → 2026-12-02 88（+8）
+2026-10-31 80 → 2026-12-03 89（+9）
 
 
 ---

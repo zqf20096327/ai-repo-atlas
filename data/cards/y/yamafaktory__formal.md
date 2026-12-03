@@ -1,6 +1,6 @@
 # yamafaktory/formal
 
-⭐ 27 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/yamafaktory/formal) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/yamafaktory/formal) · 个人维护
 
 **基于 Lean 4 + Mathlib 的代码属性形式化验证服务，供 agent 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yamafaktory/formal 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-22", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-22", "2026-11-28", "2026-12-03"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-10-30 25 → 2026-12-02 27（+2）
+2026-10-31 25 → 2026-12-03 27（+2）
 
 
 ---

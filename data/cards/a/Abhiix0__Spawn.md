@@ -1,6 +1,6 @@
 # Abhiix0/Spawn
 
-⭐ 36 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Abhiix0/Spawn) · [官网](https://spawnio.pages.dev) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Abhiix0/Spawn) · [官网](https://spawnio.pages.dev) · 个人维护
 
 **给开发者与 AI agent 的 Python 项目脚手架与仓库诊断 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abhiix0/Spawn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 32 --> 37
-    line [33, 36]
+    title "Abhiix0/Spawn 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 32 --> 38
+    line [33, 36, 37]
 ```
 
-2026-11-30 33 → 2026-12-02 36（+3）
+2026-11-30 33 → 2026-12-03 37（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # sirfyyn/flelink
 
-⭐ 3 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sirfyyn/flelink) · [官网](https://flelink.run) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sirfyyn/flelink) · [官网](https://flelink.run) · 个人维护
 
 **一条命令在本地运行大模型的推理服务与桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sirfyyn/flelink 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-02 3（+0）
+2026-11-10 3 → 2026-12-03 3（+0）
 
 
 ---

@@ -45,12 +45,12 @@ spacy-conll 是一个 spaCy 管道组件，将已解析文档格式化为 CoNLL-
 ```mermaid
 xychart-beta
     title "BramVanroy/spacy_conll 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-27 81 → 2026-12-02 81（+0）
+2026-11-27 81 → 2026-12-03 81（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BeOnAuto/runtime
 
-⭐ 110 · 推送 2026-11-25 · [GitHub](https://github.com/BeOnAuto/runtime) · [官网](https://on.auto) · 组织维护
+⭐ 109 · 推送 2026-11-25 · [GitHub](https://github.com/BeOnAuto/runtime) · [官网](https://on.auto) · 组织维护
 
 **为企业客户运行 Auto playbooks 的执行运行时**
 
@@ -43,12 +43,12 @@ Auto Runtime 是运行 Auto playbooks 的软件组件。使用方式有两条路
 ```mermaid
 xychart-beta
     title "BeOnAuto/runtime 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 109 --> 114
-    line [113, 112, 111, 110, 110]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-23", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 108 --> 114
+    line [113, 112, 111, 110, 109]
 ```
 
-2026-10-30 113 → 2026-12-02 110（-3）
+2026-10-31 113 → 2026-12-03 109（-4）
 
 
 ---

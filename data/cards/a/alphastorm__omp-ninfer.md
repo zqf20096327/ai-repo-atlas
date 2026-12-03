@@ -1,6 +1,6 @@
 # alphastorm/omp-ninfer
 
-⭐ 51 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/alphastorm/omp-ninfer) · [官网](https://alphastorm.github.io/omp-ninfer/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/alphastorm/omp-ninfer) · [官网](https://alphastorm.github.io/omp-ninfer/) · 个人维护
 
 **让编码 agent 会话在 GPU 上跨重启存续的本地推理套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alphastorm/omp-ninfer 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-12-02"]
-    y-axis "stars" 45 --> 52
-    line [47, 46, 48, 49, 50, 51, 51]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-13", "2026-11-15", "2026-12-03"]
+    y-axis "stars" 45 --> 53
+    line [47, 46, 48, 49, 50, 51, 52]
 ```
 
-2026-10-30 47 → 2026-12-02 51（+4）
+2026-10-31 47 → 2026-12-03 52（+5）
 
 
 ---

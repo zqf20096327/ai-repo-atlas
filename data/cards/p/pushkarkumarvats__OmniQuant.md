@@ -1,6 +1,6 @@
 # pushkarkumarvats/OmniQuant
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/pushkarkumarvats/OmniQuant) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-02-20 · [GitHub](https://github.com/pushkarkumarvats/OmniQuant) · 个人维护
 
 **Python/Rust/TS 混合的量化研究与交易仿真平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pushkarkumarvats/OmniQuant 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 16 --> 22
-    line [18, 19, 17, 19, 20, 19, 20, 21, 21]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-22", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 16 --> 23
+    line [18, 19, 17, 19, 20, 19, 20, 21, 22]
 ```
 
-2026-10-30 18 → 2026-12-02 21（+3）
+2026-10-31 18 → 2026-12-03 22（+4）
 
 
 ---

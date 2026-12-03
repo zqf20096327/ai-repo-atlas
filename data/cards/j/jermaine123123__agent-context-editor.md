@@ -1,6 +1,6 @@
 # jermaine123123/agent-context-editor
 
-⭐ 64 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/jermaine123123/agent-context-editor) · 个人维护 · 中文 README
+⭐ 65 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/jermaine123123/agent-context-editor) · 个人维护 · 中文 README
 
 **跨 Agent 插件：手动排除/编辑/压缩 AI 对话上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jermaine123123/agent-context-editor 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 64, 64]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 61 --> 66
+    line [62, 63, 64, 65]
 ```
 
-2026-10-30 62 → 2026-12-02 64（+2）
+2026-10-31 62 → 2026-12-03 65（+3）
 
 
 ---

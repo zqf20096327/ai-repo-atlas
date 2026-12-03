@@ -1,6 +1,6 @@
 # qdrant/migration
 
-⭐ 86 · Go · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/qdrant/migration) · 组织维护
+⭐ 86 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/qdrant/migration) · 组织维护
 
 **Qdrant 官方数据迁移 CLI：从 17 类来源迁向量数据**
 
@@ -46,12 +46,12 @@ Qdrant 提供的命令行迁移工具，将 Chroma、Pinecone、Milvus、Weaviat
 ```mermaid
 xychart-beta
     title "qdrant/migration 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 84 --> 87
     line [85, 86, 85, 86, 86]
 ```
 
-2026-10-30 85 → 2026-12-02 86（+1）
+2026-10-31 85 → 2026-12-03 86（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # le12377/dafeiyu-life
 
-⭐ 6 · Python · 推送 2026-11-30 · [GitHub](https://github.com/le12377/dafeiyu-life) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人 QQ AI 陪伴机器人的完整配置档案与安装记录**
 

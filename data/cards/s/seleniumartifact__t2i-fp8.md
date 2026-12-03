@@ -1,6 +1,6 @@
 # seleniumartifact/t2i-fp8
 
-⭐ 285 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/seleniumartifact/t2i-fp8) · 个人维护
+⭐ 280 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/seleniumartifact/t2i-fp8) · 个人维护
 
 **Windows x64 便携版文生图本地运行环境，免配置直接启动**
 
@@ -40,6 +40,18 @@ T2I 是一个面向 Windows 10/11 x64 的预配置便携发行包，捆绑 CUDA 
 > L3: **T2I — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 > L13: **T2I** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton, F
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seleniumartifact/t2i-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 279 --> 286
+    line [285, 280]
+```
+
+2026-12-02 285 → 2026-12-03 280（-5）
 
 
 ---

@@ -1,6 +1,6 @@
 # multi-zhangyang/fuck-your-ai-detection-rate
 
-⭐ 120 · Python · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/multi-zhangyang/fuck-your-ai-detection-rate) · 个人维护 · 中文 README
+⭐ 119 · Python · AGPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/multi-zhangyang/fuck-your-ai-detection-rate) · 个人维护 · 中文 README
 
 **本地运行的 DOCX/TXT 长文档改写与审阅工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "multi-zhangyang/fuck-your-ai-detection-rate 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
     y-axis "stars" 114 --> 121
-    line [115, 116, 115, 119, 120, 120]
+    line [115, 116, 115, 119, 120, 119]
 ```
 
-2026-10-30 115 → 2026-12-02 120（+5）
+2026-10-31 115 → 2026-12-03 119（+4）
 
 
 ---

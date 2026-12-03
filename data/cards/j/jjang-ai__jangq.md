@@ -1,6 +1,6 @@
 # jjang-ai/jangq
 
-⭐ 233 · Python · 推送 2026-11-22 · [GitHub](https://github.com/jjang-ai/jangq) · [官网](https://jangq.ai/) · 个人维护
+⭐ 234 · Python · 推送 2026-11-22 · [GitHub](https://github.com/jjang-ai/jangq) · [官网](https://jangq.ai/) · 个人维护
 
 **Apple Silicon 上的 MLX 混合精度量化格式与运行时**
 
@@ -45,12 +45,12 @@ JANG（J-Adaptive N-bit Grading）为 MLX 提供混合精度量化格式与配�
 ```mermaid
 xychart-beta
     title "jjang-ai/jangq 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 230 --> 234
-    line [231, 232, 231, 232, 233, 233]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 230 --> 235
+    line [231, 232, 231, 232, 233, 234]
 ```
 
-2026-10-30 231 → 2026-12-02 233（+2）
+2026-10-31 231 → 2026-12-03 234（+3）
 
 
 ---

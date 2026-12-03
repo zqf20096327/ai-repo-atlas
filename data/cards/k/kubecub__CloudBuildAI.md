@@ -1,6 +1,6 @@
 # kubecub/CloudBuildAI
 
-⭐ 12 · Go · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kubecub/CloudBuildAI) · [官网](https://kubecub.github.io/CloudBuildAI/) · 组织维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-10-31 · [GitHub](https://github.com/kubecub/CloudBuildAI) · [官网](https://kubecub.github.io/CloudBuildAI/) · 组织维护 · 中文 README
 
 **输入 GitHub 仓库地址，AI 自动生成 Dockerfile 与 K8s 部署文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kubecub/CloudBuildAI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

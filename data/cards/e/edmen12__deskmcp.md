@@ -1,6 +1,6 @@
 # edmen12/deskmcp
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/edmen12/deskmcp) · [官网](https://edmen12.github.io/deskmcp/) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/edmen12/deskmcp) · [官网](https://edmen12.github.io/deskmcp/) · 个人维护
 
 **让 ChatGPT 受控访问本地文件与终端的 MCP 策略网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "edmen12/deskmcp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-02 10（+0）
+2026-11-26 10 → 2026-12-03 11（+1）
 
 
 ---

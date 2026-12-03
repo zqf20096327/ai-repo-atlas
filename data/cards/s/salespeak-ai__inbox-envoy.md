@@ -1,6 +1,6 @@
 # salespeak-ai/inbox-envoy
 
-⭐ 5 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/salespeak-ai/inbox-envoy) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/salespeak-ai/inbox-envoy) · 组织维护
 
 **教会个人 AI 代理分拣邮件并调研陌生邀约的开放技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salespeak-ai/inbox-envoy 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-12-03"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-25 5 → 2026-12-02 5（+0）
+2026-11-25 5 → 2026-12-03 5（+0）
 
 
 ---

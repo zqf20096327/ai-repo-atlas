@@ -1,6 +1,6 @@
 # mvplab-ai/agentdream
 
-⭐ 33 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
 
 **给 AI agent 做睡眠期记忆整理的 CLI/库：合并去重、纠错、出报告**
 
@@ -46,13 +46,13 @@ agentdream 读取 agent 已有的记忆存储（markdown 文件夹、JSON/JSONL�
 
 ```mermaid
 xychart-beta
-    title "mvplab-ai/agentdream 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    title "mvplab-ai/agentdream 星数(近 5 点)"
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 18 --> 34
-    line [19, 21, 24, 33]
+    line [19, 21, 24, 33, 33]
 ```
 
-2026-11-28 19 → 2026-12-02 33（+14）
+2026-11-28 19 → 2026-12-03 33（+14）
 
 
 ---

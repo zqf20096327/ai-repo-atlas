@@ -1,6 +1,6 @@
 # brtydse100/vllm-optimizer
 
-⭐ 11 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/brtydse100/vllm-optimizer) · [官网](https://brtydse100.github.io/vllm-optimizer/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/brtydse100/vllm-optimizer) · [官网](https://brtydse100.github.io/vllm-optimizer/) · 个人维护
 
 **面向 vLLM 用户的基准驱动服务配置自动寻优工具**
 
@@ -46,12 +46,12 @@ vLLM 是推理服务运行时，其服务参数组合对负载敏感；本工具
 ```mermaid
 xychart-beta
     title "brtydse100/vllm-optimizer 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

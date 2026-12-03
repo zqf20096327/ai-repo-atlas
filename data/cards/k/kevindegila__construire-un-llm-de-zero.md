@@ -1,6 +1,6 @@
 # kevindegila/construire-un-llm-de-zero
 
-⭐ 48 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/kevindegila/construire-un-llm-de-zero) · [官网](https://llmdezero.com) · 个人维护
+⭐ 50 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-09 · [GitHub](https://github.com/kevindegila/construire-un-llm-de-zero) · [官网](https://llmdezero.com) · 个人维护
 
 **法语教程仓库：22 章笔记本从零手写 LLM 到 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kevindegila/construire-un-llm-de-zero 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 45 --> 49
-    line [46, 47, 48, 48]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 45 --> 51
+    line [46, 47, 48, 50]
 ```
 
-2026-10-30 46 → 2026-12-02 48（+2）
+2026-10-31 46 → 2026-12-03 50（+4）
 
 
 ---

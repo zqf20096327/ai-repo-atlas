@@ -1,6 +1,6 @@
 # lobehub/lobehub-gateway
 
-⭐ 28 · Go · 推送 2026-11-21 · [GitHub](https://github.com/lobehub/lobehub-gateway) · 组织维护
+⭐ 29 · Go · 推送 2026-11-21 · [GitHub](https://github.com/lobehub/lobehub-gateway) · 组织维护
 
 **LobeHub 网关服务的 Go 自托管单实例重实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lobehub/lobehub-gateway 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-18", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 25 --> 29
-    line [27, 26, 27, 28, 28]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-18", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 25 --> 30
+    line [27, 26, 27, 28, 29]
 ```
 
-2026-10-30 27 → 2026-12-02 28（+1）
+2026-10-31 27 → 2026-12-03 29（+2）
 
 
 ---

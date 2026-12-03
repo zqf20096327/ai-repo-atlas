@@ -1,6 +1,6 @@
 # Rogelio320/jan-ai-fp8
 
-⭐ 184 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Rogelio320/jan-ai-fp8) · 个人维护
+⭐ 175 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Rogelio320/jan-ai-fp8) · 个人维护
 
 **Jan AI 的 Windows x64 便携发行包：本地 AI WebUI 与 API 服务器**
 
@@ -39,6 +39,18 @@
 
 > L13: **Jan AI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rogelio320/jan-ai-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 174 --> 185
+    line [184, 175]
+```
+
+2026-12-02 184 → 2026-12-03 175（-9）
 
 
 ---

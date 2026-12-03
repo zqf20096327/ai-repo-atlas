@@ -1,6 +1,6 @@
 # SamurAIGPT/ai-knowledge-base
 
-⭐ 19 · JavaScript · 推送 2026-07-27 · [GitHub](https://github.com/SamurAIGPT/ai-knowledge-base) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=ai-knowledge-base) · 组织维护
+⭐ 20 · JavaScript · 推送 2026-07-27 · [GitHub](https://github.com/SamurAIGPT/ai-knowledge-base) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=ai-knowledge-base) · 组织维护
 
 **自托管知识库 RAG 聊天机器人构建平台（Next.js SaaS）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamurAIGPT/ai-knowledge-base 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 18, 19]
+    title "SamurAIGPT/ai-knowledge-base 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 18, 19, 20]
 ```
 
-2026-10-30 17 → 2026-12-02 19（+2）
+2026-10-31 17 → 2026-12-03 20（+3）
 
 
 ---

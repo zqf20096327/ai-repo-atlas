@@ -1,6 +1,6 @@
 # alexisrolland/ComfyUI-Blender
 
-⭐ 225 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/alexisrolland/ComfyUI-Blender) · 个人维护
+⭐ 224 · Python · GPL-3.0 · 推送 2026-08-21 · [GitHub](https://github.com/alexisrolland/ComfyUI-Blender) · 个人维护
 
 **Blender 插件+ComfyUI 自定义节点：在 Blender 内运行 ComfyUI 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexisrolland/ComfyUI-Blender 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-15", "2026-11-16", "2026-11-20", "2026-12-03"]
     y-axis "stars" 212 --> 226
-    line [214, 213, 220, 221, 222, 223, 224, 225, 225]
+    line [214, 213, 220, 221, 222, 223, 224, 225, 224]
 ```
 
-2026-10-30 214 → 2026-12-02 225（+11）
+2026-10-31 214 → 2026-12-03 224（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # xuyang-liu16/hermes-code-bridge
 
-⭐ 42 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/xuyang-liu16/hermes-code-bridge) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/xuyang-liu16/hermes-code-bridge) · 个人维护 · 中文 README
 
 **让 Hermes Agent 调度本地编码 CLI（Codex/Claude Code 等）的插件与技能**
 
@@ -45,12 +45,12 @@ Hermes Agent 的插件+技能（SKILL.md），把 Hermes 变成本地编码代�
 ```mermaid
 xychart-beta
     title "xuyang-liu16/hermes-code-bridge 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-10-30 41 → 2026-12-02 42（+1）
+2026-10-31 41 → 2026-12-03 43（+2）
 
 
 ---

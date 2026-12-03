@@ -1,6 +1,6 @@
 # VasiHemanth/tokentelemetry
 
-⭐ 389 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/VasiHemanth/tokentelemetry) · [官网](https://tokentelemetry.com/docs/) · 个人维护
+⭐ 390 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/VasiHemanth/tokentelemetry) · [官网](https://tokentelemetry.com/docs/) · 个人维护
 
 **本地 token 遥测面板：追踪多个 AI agent 的用量与成本**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VasiHemanth/tokentelemetry 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 383 --> 390
-    line [386, 385, 384, 385, 387, 388, 387, 388, 389, 387, 388, 389]
+    title "VasiHemanth/tokentelemetry 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 383 --> 391
+    line [386, 385, 384, 385, 387, 388, 387, 388, 389, 387, 388, 389, 390]
 ```
 
-2026-10-30 386 → 2026-12-02 389（+3）
+2026-10-31 386 → 2026-12-03 390（+4）
 
 
 ---

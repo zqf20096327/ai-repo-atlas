@@ -1,6 +1,6 @@
 # samlheath/ldsr-portable-x64
 
-⭐ 285 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/samlheath/ldsr-portable-x64) · 个人维护
+⭐ 278 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/samlheath/ldsr-portable-x64) · 个人维护
 
 **LDSR 的 Windows 10/11 x64 便携版分发与配置工作区**
 
@@ -38,6 +38,18 @@ README 声明其为面向 Windows 10/11 的独立 64 位桌面工具与便携工
 
 > L11: **LDSR** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. 
 > L60: `ldsr 绿色便携版 下载 x64` · `ldsr portable x64` · `ldsr portable deutsch` · `ldsr full indir x64` · `ldsr portable` · `ld
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samlheath/ldsr-portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 277 --> 286
+    line [285, 278]
+```
+
+2026-12-02 285 → 2026-12-03 278（-7）
 
 
 ---

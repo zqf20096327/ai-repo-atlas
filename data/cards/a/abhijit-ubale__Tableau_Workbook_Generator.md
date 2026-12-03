@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "abhijit-ubale/Tableau_Workbook_Generator 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "abhijit-ubale/Tableau_Workbook_Generator 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 26 --> 32
-    line [31, 27, 31, 27, 27]
+    line [27, 31, 27, 27]
 ```
 
-2026-10-30 31 → 2026-12-02 27（-4）
+2026-10-31 27 → 2026-12-03 27（+0）
 
 
 ---

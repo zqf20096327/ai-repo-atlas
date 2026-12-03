@@ -41,6 +41,18 @@
 > L18:  - **State-of-the-art Anomaly Detection Approaches** including **Statistical/Machine Learning/Deep Learning** model
 > L180:  - **predict(X)**: Predict if instance in *X* is outlier or not.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "datamllab/pyodds 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 256 --> 258
+    line [257, 257]
+```
+
+2026-12-02 257 → 2026-12-03 257（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `2d7dcc5063ae` · [字段定义](../../DATASET.md)*

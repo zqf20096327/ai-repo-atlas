@@ -1,6 +1,6 @@
 # MIC-DKFZ/nnWorkbench
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/MIC-DKFZ/nnWorkbench) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/MIC-DKFZ/nnWorkbench) · 组织维护
 
 **为医学影像标注者提供 nnU-Net/nnInteractive 一体化 GUI 与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MIC-DKFZ/nnWorkbench 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-14", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-14 3 → 2026-12-02 4（+1）
+2026-11-14 3 → 2026-12-03 5（+2）
 
 
 ---

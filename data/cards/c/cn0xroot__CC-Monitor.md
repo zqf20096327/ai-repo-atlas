@@ -1,6 +1,6 @@
 # cn0xroot/CC-Monitor
 
-⭐ 66 · JavaScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/cn0xroot/CC-Monitor) · [官网](www.cc-monitor.com) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/cn0xroot/CC-Monitor) · [官网](www.cc-monitor.com) · 个人维护 · 中文 README
 
 **监控并审计 Claude Code 在本机行为的工具，高风险操作可拦截**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cn0xroot/CC-Monitor 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 63 --> 68
+    line [64, 65, 66, 67]
 ```
 
-2026-10-30 64 → 2026-12-02 66（+2）
+2026-10-31 64 → 2026-12-03 67（+3）
 
 
 ---

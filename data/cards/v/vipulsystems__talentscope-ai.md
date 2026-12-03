@@ -1,6 +1,6 @@
 # vipulsystems/talentscope-ai
 
-⭐ 13 · Python · 推送 2026-07-17 · [GitHub](https://github.com/vipulsystems/talentscope-ai) · 个人维护
+⭐ 14 · Python · 推送 2026-12-01 · [GitHub](https://github.com/vipulsystems/talentscope-ai) · 个人维护
 
 **AI 面试分析平台：视觉/语音/NLP 评估候选人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vipulsystems/talentscope-ai 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nekomeowww/insights-bot
 
-⭐ 287 · Go · MIT · 推送 2026-02-11 · [GitHub](https://github.com/nekomeowww/insights-bot) · 个人维护 · 中文 README
+⭐ 288 · Go · MIT · 推送 2026-02-11 · [GitHub](https://github.com/nekomeowww/insights-bot) · 个人维护 · 中文 README
 
 **接入 GPT 的信息流摘要机器人，面向 Telegram/Slack/Discord 用户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nekomeowww/insights-bot 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-26", "2026-12-03"]
     y-axis "stars" 286 --> 289
-    line [288, 287, 288, 287, 287]
+    line [288, 287, 288, 287, 288]
 ```
 
-2026-10-30 288 → 2026-12-02 287（-1）
+2026-10-31 288 → 2026-12-03 288（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # meshery-extensions/tcslabs-academy
 
-⭐ 24 · Makefile · Apache-2.0 · 推送 2026-10-02 · [GitHub](https://github.com/meshery-extensions/tcslabs-academy) · 组织维护
+⭐ 24 · Makefile · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/meshery-extensions/tcslabs-academy) · 组织维护
 
 **面向工程师的云原生+AI 认证学习内容仓库（Meshery Academy）**
 
@@ -45,12 +45,12 @@ TCS Labs 在 Meshery Academy 平台上的官方学习内容仓库：以 Markdown
 ```mermaid
 xychart-beta
     title "meshery-extensions/tcslabs-academy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-30 24 → 2026-12-02 24（+0）
+2026-10-31 24 → 2026-12-03 24（+0）
 
 
 ---

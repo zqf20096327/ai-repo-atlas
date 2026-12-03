@@ -1,6 +1,6 @@
 # LongxingTan/Time-series-prediction
 
-⭐ 892 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/LongxingTan/Time-series-prediction) · [官网](https://time-series-prediction.readthedocs.io/en/latest/) · 个人维护 · 中文 README
+⭐ 892 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LongxingTan/Time-series-prediction) · [官网](https://time-series-prediction.readthedocs.io/en/latest/) · 个人维护 · 中文 README
 
 **面向开发者与研究者的 TensorFlow 时间序列深度学习库**
 
@@ -46,12 +46,12 @@ TFTS 是基于 TensorFlow/Keras 的时间序列软件包，支持预测、分类
 ```mermaid
 xychart-beta
     title "LongxingTan/Time-series-prediction 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 891 --> 894
     line [892, 893, 892, 892]
 ```
 
-2026-10-30 892 → 2026-12-02 892（+0）
+2026-10-31 892 → 2026-12-03 892（+0）
 
 
 ---

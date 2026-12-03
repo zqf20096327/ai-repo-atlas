@@ -1,6 +1,6 @@
 # skainguyen1412/antigravity-superpowers
 
-⭐ 341 · JavaScript · 推送 2026-02-26 · [GitHub](https://github.com/skainguyen1412/antigravity-superpowers) · 个人维护
+⭐ 340 · JavaScript · 推送 2026-02-26 · [GitHub](https://github.com/skainguyen1412/antigravity-superpowers) · 个人维护
 
 **将 Superpowers 技能工作流移植到 Antigravity 的 13 技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "skainguyen1412/antigravity-superpowers 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02"]
+    title "skainguyen1412/antigravity-superpowers 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03"]
     y-axis "stars" 329 --> 342
-    line [332, 333, 330, 335, 336, 337, 338, 339, 340, 341, 341]
+    line [333, 330, 335, 336, 337, 338, 339, 340, 341, 340]
 ```
 
-2026-10-30 332 → 2026-12-02 341（+9）
+2026-10-31 333 → 2026-12-03 340（+7）
 
 
 ---

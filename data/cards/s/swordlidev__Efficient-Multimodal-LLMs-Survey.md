@@ -1,6 +1,6 @@
 # swordlidev/Efficient-Multimodal-LLMs-Survey
 
-⭐ 388 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/swordlidev/Efficient-Multimodal-LLMs-Survey) · 组织维护
+⭐ 389 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/swordlidev/Efficient-Multimodal-LLMs-Survey) · 组织维护
 
 **面向研究者的高效多模态大模型综述论文清单**
 
@@ -38,6 +38,18 @@
 
 > L3: > **Efficient Multimodal Large Language Models: A Survey**[ [arXiv]](https://arxiv.org/pdf/2405.10739v1)
 > L20: In the past year, Multimodal Large Language Models (MLLMs) have demonstrated remarkable performance in tasks such a
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "swordlidev/Efficient-Multimodal-LLMs-Survey 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 387 --> 390
+    line [388, 389]
+```
+
+2026-12-02 388 → 2026-12-03 389（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # trentmcnitt/opentask
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/trentmcnitt/opentask) · [官网](https://opentask.mcnitt.io) · 个人维护
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/trentmcnitt/opentask) · [官网](https://opentask.mcnitt.io) · 个人维护
 
 **自托管的 AI 任务与习惯管理器（Web/iOS/Watch/Mac）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "trentmcnitt/opentask 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-03"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-10-30 12 → 2026-12-02 14（+2）
+2026-10-31 12 → 2026-12-03 14（+2）
 
 
 ---

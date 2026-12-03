@@ -1,6 +1,6 @@
 # Blockether/svar
 
-⭐ 22 · Clojure · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Blockether/svar) · 个人维护
+⭐ 22 · Clojure · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Blockether/svar) · 个人维护
 
 **Clojure 库：从任意文本 LLM 获得类型安全的结构化输出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Blockether/svar 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-28", "2026-12-03"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-10-30 21 → 2026-12-02 22（+1）
+2026-10-31 21 → 2026-12-03 22（+1）
 
 
 ---

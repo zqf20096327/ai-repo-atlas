@@ -1,6 +1,6 @@
 # chiphoton/DeepSeek-Harness-Video-Director
 
-⭐ 73 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/DeepSeek-Harness-Video-Director) · 个人维护 · 中文 README
+⭐ 74 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/DeepSeek-Harness-Video-Director) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的节点画布视频生成编排插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chiphoton/DeepSeek-Harness-Video-Director 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    title "chiphoton/DeepSeek-Harness-Video-Director 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
     y-axis "stars" 64 --> 75
-    line [67, 68, 65, 69, 70, 71, 72, 73, 74, 72, 73, 73]
+    line [68, 65, 69, 70, 71, 72, 73, 74, 72, 73, 74]
 ```
 
-2026-10-30 67 → 2026-12-02 73（+6）
+2026-10-31 68 → 2026-12-03 74（+6）
 
 
 ---

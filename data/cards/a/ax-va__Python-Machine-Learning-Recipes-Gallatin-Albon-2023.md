@@ -1,6 +1,6 @@
 # ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023
 
-⭐ 27 · Python · 推送 2026-08-21 · [GitHub](https://github.com/ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023) · 个人维护
+⭐ 26 · Python · 推送 2026-08-21 · [GitHub](https://github.com/ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023) · 个人维护
 
 **《Machine Learning with Python Cookbook》第二版代码配方集**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ax-va/Python-Machine-Learning-Recipes-Gallatin-Albon-2023 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 25 --> 28
+    line [27, 26]
 ```
 
-2026-10-30 27 → 2026-12-02 27（+0）
+2026-10-31 27 → 2026-12-03 26（-1）
 
 
 ---

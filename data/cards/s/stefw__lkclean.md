@@ -45,12 +45,12 @@ Manifest V3 + TypeScript 编写的 Chrome 扩展，用 MutationObserver 监听 L
 ```mermaid
 xychart-beta
     title "stefw/lkclean 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

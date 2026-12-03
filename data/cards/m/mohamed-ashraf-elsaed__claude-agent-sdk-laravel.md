@@ -1,6 +1,6 @@
 # mohamed-ashraf-elsaed/claude-agent-sdk-laravel
 
-⭐ 20 · PHP · MIT · 推送 2026-11-01 · [GitHub](https://github.com/mohamed-ashraf-elsaed/claude-agent-sdk-laravel) · [官网](https://mohamedashrafelsaed.com/projects/claude-agent-sdk-laravel/) · 个人维护
+⭐ 19 · PHP · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mohamed-ashraf-elsaed/claude-agent-sdk-laravel) · [官网](https://mohamedashrafelsaed.com/projects/claude-agent-sdk-laravel/) · 个人维护
 
 **PHP/Laravel 封装 Claude Code CLI 的 Agent SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohamed-ashraf-elsaed/claude-agent-sdk-laravel 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-12-03"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    line [18, 19, 20, 19]
 ```
 
-2026-10-30 18 → 2026-12-02 20（+2）
+2026-10-31 18 → 2026-12-03 19（+1）
 
 
 ---

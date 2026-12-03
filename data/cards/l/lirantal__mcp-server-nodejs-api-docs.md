@@ -1,6 +1,6 @@
 # lirantal/mcp-server-nodejs-api-docs
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/lirantal/mcp-server-nodejs-api-docs) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/lirantal/mcp-server-nodejs-api-docs) · 个人维护
 
 **为 Claude/Cursor 提供 Node.js API 文档查询的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lirantal/mcp-server-nodejs-api-docs 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

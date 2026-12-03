@@ -44,13 +44,13 @@ FAIR NLLB 团队构建的机器翻译数据处理库，提供可扩展流水线�
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/stopes 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "facebookresearch/stopes 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 314 --> 317
-    line [315, 316]
+    line [315, 316, 316]
 ```
 
-2026-10-30 315 → 2026-12-02 316（+1）
+2026-10-31 315 → 2026-12-03 316（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # XHToken/codex-XCoSpan
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/XHToken/codex-XCoSpan) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Codex 插件：本地模型与云端分析协同，本地脱敏并人工审核**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

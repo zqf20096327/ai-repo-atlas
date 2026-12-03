@@ -45,12 +45,12 @@ Hands-on Computer Vision 是一个由学生研究小组（semillero）维护的�
 ```mermaid
 xychart-beta
     title "cvail-research/Hands-on-Computer-Vision 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 59 --> 62
     line [61, 60, 61, 61]
 ```
 
-2026-10-30 61 → 2026-12-02 61（+0）
+2026-10-31 61 → 2026-12-03 61（+0）
 
 
 ---

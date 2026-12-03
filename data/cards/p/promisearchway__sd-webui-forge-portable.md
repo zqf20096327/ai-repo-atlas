@@ -1,6 +1,6 @@
 # promisearchway/sd-webui-forge-portable
 
-⭐ 178 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/promisearchway/sd-webui-forge-portable) · 个人维护 · 中文 README
+⭐ 175 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/promisearchway/sd-webui-forge-portable) · 个人维护 · 中文 README
 
 **Windows 免安装版 SD WebUI Forge 图像生成整合包**
 
@@ -39,6 +39,18 @@
 
 > L13: **SD WebUI Forge** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "promisearchway/sd-webui-forge-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 174 --> 179
+    line [178, 175]
+```
+
+2026-12-02 178 → 2026-12-03 175（-3）
 
 
 ---

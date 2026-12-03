@@ -1,6 +1,6 @@
 # gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph
 
-⭐ 29 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph) · [官网](https://crewm8.ai) · 组织维护
+⭐ 30 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph) · [官网](https://crewm8.ai) · 组织维护
 
 **37 个社交媒体运营 agent 技能包，覆盖 4 平台 12 类职能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 17 --> 30
-    line [18, 19, 18, 19, 23, 24, 25, 26, 27, 28, 29, 29]
+    title "gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 17 --> 31
+    line [19, 18, 19, 23, 24, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-10-30 18 → 2026-12-02 29（+11）
+2026-10-31 19 → 2026-12-03 30（+11）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: K8sGPT gives Kubernetes SRE superpowers to everyone
 > L20: * Docker installed and running
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "k8sgpt-ai/docs 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-02 47 → 2026-12-03 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `c8b85745a202` · [字段定义](../../DATASET.md)*

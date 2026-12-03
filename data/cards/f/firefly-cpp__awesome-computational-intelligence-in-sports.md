@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "firefly-cpp/awesome-computational-intelligence-in-sports 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 26 --> 31
     line [27, 30, 30]
 ```
 
-2026-10-30 27 → 2026-12-02 30（+3）
+2026-10-31 27 → 2026-12-03 30（+3）
 
 
 ---

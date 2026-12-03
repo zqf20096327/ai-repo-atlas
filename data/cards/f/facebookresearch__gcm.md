@@ -1,6 +1,6 @@
 # facebookresearch/gcm
 
-⭐ 247 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/facebookresearch/gcm) · [官网](https://facebookresearch.github.io/gcm/) · 组织维护
+⭐ 247 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/facebookresearch/gcm) · [官网](https://facebookresearch.github.io/gcm/) · 组织维护
 
 **面向 HPC 集群的 GPU 大规模监控工具集**
 
@@ -45,12 +45,12 @@ Meta FAIR 开源的 GPU 集群监控工具集，用于支撑数十万 GPU 规模
 ```mermaid
 xychart-beta
     title "facebookresearch/gcm 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-03"]
     y-axis "stars" 241 --> 248
     line [242, 243, 242, 246, 245, 246, 247, 247]
 ```
 
-2026-10-30 242 → 2026-12-02 247（+5）
+2026-10-31 242 → 2026-12-03 247（+5）
 
 
 ---

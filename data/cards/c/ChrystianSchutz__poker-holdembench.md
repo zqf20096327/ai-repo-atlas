@@ -1,6 +1,6 @@
 # ChrystianSchutz/poker-holdembench
 
-⭐ 5 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/ChrystianSchutz/poker-holdembench) · [官网](https://chrystianschutz.com/blog/ai-poker-holdembench/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 研究者的单挑无限注德州扑克评测基准**
 
@@ -11,7 +11,7 @@ HoldemBench 用重复发牌的单挑无限注德州扑克测量 AI agent 的出�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # geekjourneyx/jina-cli
 
-⭐ 311 · Go · MIT · 推送 2026-03-01 · [GitHub](https://github.com/geekjourneyx/jina-cli) · 个人维护 · 中文 README
+⭐ 310 · Go · MIT · 推送 2026-03-01 · [GitHub](https://github.com/geekjourneyx/jina-cli) · 个人维护 · 中文 README
 
 **封装 Jina AI Reader API 的网页转 Markdown CLI，供 AI Agent 调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geekjourneyx/jina-cli 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-14", "2026-11-15", "2026-11-18", "2026-12-03"]
     y-axis "stars" 309 --> 314
-    line [311, 310, 311, 313, 312, 311, 311]
+    line [311, 310, 311, 313, 312, 311, 310]
 ```
 
-2026-10-30 311 → 2026-12-02 311（+0）
+2026-10-31 311 → 2026-12-03 310（-1）
 
 
 ---

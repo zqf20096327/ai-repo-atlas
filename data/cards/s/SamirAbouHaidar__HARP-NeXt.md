@@ -1,6 +1,6 @@
 # SamirAbouHaidar/HARP-NeXt
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/SamirAbouHaidar/HARP-NeXt) · 组织维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/SamirAbouHaidar/HARP-NeXt) · 组织维护
 
 **面向机器人与嵌入式系统的 3D LiDAR 语义分割网络（IROS 2025）**
 
@@ -45,12 +45,12 @@ HARP-NeXt 是一个用于 3D LiDAR 点云语义分割的深度学习网络，IRO
 ```mermaid
 xychart-beta
     title "SamirAbouHaidar/HARP-NeXt 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-10-30 23 → 2026-12-02 23（+0）
+2026-10-31 23 → 2026-12-03 24（+1）
 
 
 ---

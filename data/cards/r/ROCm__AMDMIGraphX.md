@@ -1,6 +1,6 @@
 # ROCm/AMDMIGraphX
 
-⭐ 342 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ROCm/AMDMIGraphX) · [官网](https://rocm.docs.amd.com/projects/AMDMIGraphX/en/latest/) · 组织维护
+⭐ 342 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ROCm/AMDMIGraphX) · [官网](https://rocm.docs.amd.com/projects/AMDMIGraphX/en/latest/) · 组织维护
 
 **AMD GPU 上的机器学习模型推理图优化引擎**
 
@@ -45,12 +45,12 @@ AMD MIGraphX 是 ROCm 生态中的图推理引擎，用于加速机器学习模�
 ```mermaid
 xychart-beta
     title "ROCm/AMDMIGraphX 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-30", "2026-12-03"]
     y-axis "stars" 336 --> 343
     line [337, 338, 337, 338, 339, 341, 342, 342]
 ```
 
-2026-10-30 337 → 2026-12-02 342（+5）
+2026-10-31 337 → 2026-12-03 342（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # jacobemanuel/leks
 
-⭐ 3 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jacobemanuel/leks) · [官网](https://majewski.studio) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jacobemanuel/leks) · [官网](https://majewski.studio) · 个人维护
 
 **给编码 agent 的本地搜索服务器：带出处与时效状态检索笔记**
 
@@ -46,12 +46,12 @@ LEKS 是运行在本机的 MCP 搜索服务器：索引项目里的笔记、决�
 ```mermaid
 xychart-beta
     title "jacobemanuel/leks 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-02"]
+    x-axis ["2026-11-22", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-22 3 → 2026-12-02 3（+0）
+2026-11-22 3 → 2026-12-03 3（+0）
 
 
 ---

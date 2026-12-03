@@ -1,6 +1,6 @@
 # echopuffin/stable-cascade-stage-b-safetensors-local-ai
 
-⭐ 192 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/echopuffin/stable-cascade-stage-b-safetensors-local-ai) · 个人维护 · 中文 README
+⭐ 183 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/echopuffin/stable-cascade-stage-b-safetensors-local-ai) · 个人维护 · 中文 README
 
 **预配置的 Stable Cascade Stage B Windows 便携版生成环境**
 
@@ -40,6 +40,18 @@
 > L13: **stable cascade stage b.safetensors** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bu
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L33: |**OS**|Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "echopuffin/stable-cascade-stage-b-safetensors-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 182 --> 193
+    line [192, 183]
+```
+
+2026-12-02 192 → 2026-12-03 183（-9）
 
 
 ---

@@ -1,6 +1,6 @@
 # jasperfalconer928/taesdxl-decoder-webui
 
-⭐ 209 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jasperfalconer928/taesdxl-decoder-webui) · 个人维护
+⭐ 202 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jasperfalconer928/taesdxl-decoder-webui) · 个人维护
 
 **Windows 便携整合包：本地运行 TaesdXL 图像生成与 API 服务**
 
@@ -40,6 +40,18 @@
 > L3: **TAESDXL Decoder — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 > L13: **TAESDXL Decoder** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jasperfalconer928/taesdxl-decoder-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 201 --> 210
+    line [209, 202]
+```
+
+2026-12-02 209 → 2026-12-03 202（-7）
 
 
 ---

@@ -1,6 +1,6 @@
 # FERMat-ML/OMatG
 
-⭐ 61 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/FERMat-ML/OMatG) · [官网](https://openreview.net/forum?id=gHGrzxFujU) · 组织维护
+⭐ 62 · Python · MIT · 推送 2026-06-30 · [GitHub](https://github.com/FERMat-ML/OMatG) · [官网](https://openreview.net/forum?id=gHGrzxFujU) · 组织维护
 
 **无机晶体结构预测与从头生成的生成式框架**
 
@@ -46,12 +46,12 @@ OMatG 是面向无机晶体材料的生成式建模框架，支持两种生成�
 ```mermaid
 xychart-beta
     title "FERMat-ML/OMatG 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 59 --> 62
-    line [61, 60, 61, 61]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 59 --> 63
+    line [61, 60, 61, 62]
 ```
 
-2026-10-30 61 → 2026-12-02 61（+0）
+2026-10-31 61 → 2026-12-03 62（+1）
 
 
 ---

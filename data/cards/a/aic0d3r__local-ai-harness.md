@@ -1,6 +1,6 @@
 # aic0d3r/local-ai-harness
 
-⭐ 40 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
 
 **给本地跑编程 agent 的硬件检测与引擎切换工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aic0d3r/local-ai-harness 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-12-02"]
+    title "aic0d3r/local-ai-harness 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 37 --> 41
-    line [38, 39, 40]
+    line [38, 39, 40, 40]
 ```
 
-2026-11-10 38 → 2026-12-02 40（+2）
+2026-11-10 38 → 2026-12-03 40（+2）
 
 
 ---

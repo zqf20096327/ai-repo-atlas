@@ -1,6 +1,6 @@
 # DatanoiseTV/aigateway
 
-⭐ 14 · Go · 推送 2026-03-04 · [GitHub](https://github.com/DatanoiseTV/aigateway) · 个人维护
+⭐ 15 · Go · 推送 2026-03-04 · [GitHub](https://github.com/DatanoiseTV/aigateway) · 个人维护
 
 **自托管 LLM API 网关：按客户端独立配置路由多提供商**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DatanoiseTV/aigateway 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

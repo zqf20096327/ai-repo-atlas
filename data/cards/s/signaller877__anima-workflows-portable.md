@@ -1,6 +1,6 @@
 # signaller877/anima-workflows-portable
 
-⭐ 208 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/signaller877/anima-workflows-portable) · 个人维护 · 中文 README
+⭐ 201 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/signaller877/anima-workflows-portable) · 个人维护 · 中文 README
 
 **Windows 便携版整合包：开箱即用的本地 AI 图像生成工作流环境**
 
@@ -40,6 +40,18 @@
 > L13: **Anima Workflows** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.
 > L17: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "signaller877/anima-workflows-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 200 --> 209
+    line [208, 201]
+```
+
+2026-12-02 208 → 2026-12-03 201（-7）
 
 
 ---

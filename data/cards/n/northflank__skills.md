@@ -1,6 +1,6 @@
 # northflank/skills
 
-⭐ 41 · JavaScript · 推送 2026-11-24 · [GitHub](https://github.com/northflank/skills) · [官网](https://northflank.com) · 组织维护
+⭐ 41 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/northflank/skills) · [官网](https://northflank.com) · 组织维护
 
 **让编码 agent 部署与管理 Northflank 工作负载的技能包**
 
@@ -46,12 +46,12 @@ Northflank 官方发布的 agent skill：为编码 agent 提供在 Northflank �
 ```mermaid
 xychart-beta
     title "northflank/skills 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-03"]
     y-axis "stars" 37 --> 42
     line [39, 38, 39, 40, 41, 41]
 ```
 
-2026-10-30 39 → 2026-12-02 41（+2）
+2026-10-31 39 → 2026-12-03 41（+2）
 
 
 ---

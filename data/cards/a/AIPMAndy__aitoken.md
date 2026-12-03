@@ -1,6 +1,6 @@
 # AIPMAndy/aitoken
 
-⭐ 7 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/aitoken) · [官网](https://kb.metaver.vip/aitoken) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **海外 AI 服务、账号订阅与 Token 供应的个人实测笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

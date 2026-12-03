@@ -1,6 +1,6 @@
 # masterFoad/NanoSage
 
-⭐ 265 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/masterFoad/NanoSage) · 个人维护
+⭐ 266 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/masterFoad/NanoSage) · 个人维护
 
 **本地 LLM 驱动的递归搜索工具：多源探索并生成报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "masterFoad/NanoSage 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 264 --> 266
-    line [265, 265]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 264 --> 267
+    line [265, 266]
 ```
 
-2026-10-30 265 → 2026-12-02 265（+0）
+2026-10-31 265 → 2026-12-03 266（+1）
 
 
 ---

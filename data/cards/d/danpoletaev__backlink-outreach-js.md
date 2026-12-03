@@ -1,6 +1,6 @@
 # danpoletaev/backlink-outreach-js
 
-⭐ 69 · TypeScript · 推送 2026-03-12 · [GitHub](https://github.com/danpoletaev/backlink-outreach-js) · [官网](https://apify.com/daniil.poletaev/backlink-outreach-js) · 个人维护
+⭐ 70 · TypeScript · 推送 2026-03-12 · [GitHub](https://github.com/danpoletaev/backlink-outreach-js) · [官网](https://apify.com/daniil.poletaev/backlink-outreach-js) · 个人维护
 
 **SEO 外链建设的自动化外联 Agent：找站、取联系方式、生成个性化消息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danpoletaev/backlink-outreach-js 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 65 --> 70
-    line [67, 66, 68, 69, 69]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 65 --> 71
+    line [67, 66, 68, 69, 70]
 ```
 
-2026-10-30 67 → 2026-12-02 69（+2）
+2026-10-31 67 → 2026-12-03 70（+3）
 
 
 ---

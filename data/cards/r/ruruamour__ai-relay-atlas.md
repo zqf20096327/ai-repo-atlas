@@ -1,6 +1,6 @@
 # ruruamour/ai-relay-atlas
 
-⭐ 5 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ruruamour/ai-relay-atlas) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为选型者聚合 AI API 中转站与发卡店铺公开行情的名单地图**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

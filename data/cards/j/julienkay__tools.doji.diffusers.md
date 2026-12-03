@@ -1,6 +1,6 @@
 # julienkay/tools.doji.diffusers
 
-⭐ 66 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 个人维护
+⭐ 66 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 个人维护
 
 **在 Unity 中用 Sentis 运行扩散模型的包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.diffusers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-26 66 → 2026-12-02 66（+0）
+2026-11-26 66 → 2026-12-03 66（+0）
 
 
 ---

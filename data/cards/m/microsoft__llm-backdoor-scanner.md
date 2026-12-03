@@ -1,6 +1,6 @@
 # microsoft/llm-backdoor-scanner
 
-⭐ 60 · Jupyter Notebook · MIT · 推送 2026-03-26 · [GitHub](https://github.com/microsoft/llm-backdoor-scanner) · 组织维护
+⭐ 61 · Jupyter Notebook · MIT · 推送 2026-03-26 · [GitHub](https://github.com/microsoft/llm-backdoor-scanner) · 组织维护
 
 **检测并重建微调 LLM 中隐藏后门触发词的研究框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/llm-backdoor-scanner 星数(近 7 点)"
-    x-axis ["2026-10-29", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 42 --> 61
-    line [46, 43, 49, 50, 51, 53, 60]
+    title "microsoft/llm-backdoor-scanner 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 42 --> 62
+    line [46, 43, 49, 50, 51, 53, 60, 61]
 ```
 
-2026-10-29 46 → 2026-12-02 60（+14）
+2026-10-30 46 → 2026-12-03 61（+15）
 
 
 ---

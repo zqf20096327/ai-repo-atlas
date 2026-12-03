@@ -1,6 +1,6 @@
 # jyh20030112/dsh-visual-plugin
 
-⭐ 23 · JavaScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/jyh20030112/dsh-visual-plugin) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/jyh20030112/dsh-visual-plugin) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本地优先视觉媒体插件：图像/视频理解与历史记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jyh20030112/dsh-visual-plugin 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-10-30 21 → 2026-12-02 23（+2）
+2026-10-31 21 → 2026-12-03 24（+3）
 
 
 ---

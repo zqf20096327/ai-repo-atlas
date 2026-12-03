@@ -1,6 +1,6 @@
 # closure5573/facefusion-fp8
 
-⭐ 326 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/closure5573/facefusion-fp8) · 个人维护
+⭐ 316 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/closure5573/facefusion-fp8) · 个人维护
 
 **面向 Windows 用户的 FaceFusion 免安装预配置发行包**
 
@@ -39,6 +39,18 @@ FaceFusion v3.1.8 的 Windows 10/11 x64 独立发行版，预打包 CUDA 12.8、
 
 > L13: **FaceFusion** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tr
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "closure5573/facefusion-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 315 --> 327
+    line [326, 316]
+```
+
+2026-12-02 326 → 2026-12-03 316（-10）
 
 
 ---

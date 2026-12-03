@@ -45,12 +45,12 @@ Codebasics 社区维护的 Python 库，以不到 200 行纯实现 ReACT（Reaso
 ```mermaid
 xychart-beta
     title "codebasics-community/nanoagents 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-10-30 25 → 2026-12-02 25（+0）
+2026-10-31 25 → 2026-12-03 25（+0）
 
 
 ---

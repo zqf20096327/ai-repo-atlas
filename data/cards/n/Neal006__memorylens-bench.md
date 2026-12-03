@@ -1,6 +1,6 @@
 # Neal006/memorylens-bench
 
-⭐ 11 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Neal006/memorylens-bench) · [官网](https://github.com/Neal006/memorylens) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Neal006/memorylens-bench) · [官网](https://github.com/Neal006/memorylens) · 个人维护
 
 **测量 LLM 多轮对话记忆衰减的开源基准工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Neal006/memorylens-bench 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

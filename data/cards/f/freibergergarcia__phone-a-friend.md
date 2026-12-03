@@ -1,6 +1,6 @@
 # freibergergarcia/phone-a-friend
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/freibergergarcia/phone-a-friend) · [官网](https://phone-a-friend.space.fast) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/freibergergarcia/phone-a-friend) · [官网](https://phone-a-friend.space.fast) · 个人维护
 
 **让编码 agent 在任务中调用另一模型的 CLI 中继**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "freibergergarcia/phone-a-friend 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-12-02"]
+    x-axis ["2026-10-27", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-26 10 → 2026-12-02 10（+0）
+2026-10-27 10 → 2026-12-03 10（+0）
 
 
 ---

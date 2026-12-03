@@ -1,6 +1,6 @@
 # Haiderkhan64/H64LM
 
-⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/Haiderkhan64/H64LM) · 个人维护
+⭐ 21 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/Haiderkhan64/H64LM) · 个人维护
 
 **面向研究的从零实现 MoE LLM 训练栈（249M，PyTorch）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Haiderkhan64/H64LM 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-10-30 19 → 2026-12-02 20（+1）
+2026-10-31 19 → 2026-12-03 21（+2）
 
 
 ---

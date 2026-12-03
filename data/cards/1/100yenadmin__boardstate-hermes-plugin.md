@@ -1,6 +1,6 @@
 # 100yenadmin/boardstate-hermes-plugin
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/100yenadmin/boardstate-hermes-plugin) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/100yenadmin/boardstate-hermes-plugin) · 个人维护
 
 **Hermes agent 的看板插件：一句指令生成并持续维护 KPI 看板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "100yenadmin/boardstate-hermes-plugin 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-10", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 15]
 ```
 
-2026-11-10 11 → 2026-12-02 13（+2）
+2026-11-10 11 → 2026-12-03 15（+4）
 
 
 ---

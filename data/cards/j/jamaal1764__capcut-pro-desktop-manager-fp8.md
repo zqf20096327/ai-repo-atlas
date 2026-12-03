@@ -1,6 +1,6 @@
 # jamaal1764/capcut-pro-desktop-manager-fp8
 
-⭐ 162 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jamaal1764/capcut-pro-desktop-manager-fp8) · 个人维护
+⭐ 153 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jamaal1764/capcut-pro-desktop-manager-fp8) · 个人维护
 
 **给 Windows 用户的便携式本地量化模型推理运行环境**
 
@@ -39,6 +39,18 @@
 
 > L13: **CapCut Pro Desktop Configuration Utility** is a self-contained, portable 64-bit AI generation and local inference
 > L21: - **100% Offline Local Execution**: Runs entirely on your local hardware with an optional localhost API server.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jamaal1764/capcut-pro-desktop-manager-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 152 --> 163
+    line [162, 153]
+```
+
+2026-12-02 162 → 2026-12-03 153（-9）
 
 
 ---

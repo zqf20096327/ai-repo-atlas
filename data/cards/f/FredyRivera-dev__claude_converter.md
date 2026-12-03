@@ -1,6 +1,6 @@
 # FredyRivera-dev/claude_converter
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/FredyRivera-dev/claude_converter) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/FredyRivera-dev/claude_converter) · 个人维护
 
 **零依赖 Python 库：把编程 agent 会话 JSONL 转为 Hugging Face messages 格式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FredyRivera-dev/claude_converter 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-12-02"]
-    y-axis "stars" 47 --> 50
-    line [49, 48, 49, 49]
+    title "FredyRivera-dev/claude_converter 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-10-30 49 → 2026-12-02 49（+0）
+2026-10-31 48 → 2026-12-03 50（+2）
 
 
 ---

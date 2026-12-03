@@ -1,6 +1,6 @@
 # revolover00/Bakloriya-AI-SKILLS
 
-⭐ 7 · MIT · 推送 2026-11-20 · [GitHub](https://github.com/revolover00/Bakloriya-AI-SKILLS) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向埃及 Bakloriya 课程体系的 AI 教师技能库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

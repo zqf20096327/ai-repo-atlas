@@ -1,6 +1,6 @@
 # lulu-sk/CodexFlow
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/lulu-sk/CodexFlow) · [官网](https://github.com/lulu-sk/CodexFlow/releases/latest) · 个人维护 · 中文 README
 
 **面向 AI 编程 Agent 的 Windows/WSL 统一桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lulu-sk/CodexFlow 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 84 --> 87
-    line [86, 85, 85]
+    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 83 --> 87
+    line [86, 85, 84]
 ```
 
-2026-10-30 86 → 2026-12-02 85（-1）
+2026-10-31 86 → 2026-12-03 84（-2）
 
 
 ---

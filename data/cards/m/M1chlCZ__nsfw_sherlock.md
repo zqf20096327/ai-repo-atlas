@@ -1,6 +1,6 @@
 # M1chlCZ/nsfw_sherlock
 
-⭐ 31 · Go · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/M1chlCZ/nsfw_sherlock) · 个人维护
+⭐ 31 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/M1chlCZ/nsfw_sherlock) · 个人维护
 
 **自托管 NSFW 图片/视频内容审核 API 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "M1chlCZ/nsfw_sherlock 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-10-30 31 → 2026-12-02 31（+0）
+2026-10-31 31 → 2026-12-03 31（+0）
 
 
 ---

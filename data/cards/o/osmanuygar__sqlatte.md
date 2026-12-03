@@ -1,6 +1,6 @@
 # osmanuygar/sqlatte
 
-⭐ 32 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/osmanuygar/sqlatte) · [官网](https://osmanuygar.github.io/sqlatte-docs/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/osmanuygar/sqlatte) · [官网](https://osmanuygar.github.io/sqlatte-docs/) · 个人维护
 
 **面向分析师与 AI agent 的受治数据层：自然语言转 SQL 统一管控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "osmanuygar/sqlatte 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 32]
 ```
 
-2026-10-30 32 → 2026-12-02 32（+0）
+2026-10-31 32 → 2026-12-03 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # beihzb/dsh-opencode-session-header
 
-⭐ 16 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/beihzb/dsh-opencode-session-header) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/beihzb/dsh-opencode-session-header) · 个人维护 · 中文 README
 
 **DSH 插件：为 OpenCode Go 请求注入会话头，修复 400 错误**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beihzb/dsh-opencode-session-header 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 15 --> 18
-    line [16, 17, 16, 16]
+    line [16, 17, 16, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 16（+0）
+2026-10-31 16 → 2026-12-03 17（+1）
 
 
 ---

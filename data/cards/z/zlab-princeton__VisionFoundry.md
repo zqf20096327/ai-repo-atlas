@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zlab-princeton/VisionFoundry 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
+    title "zlab-princeton/VisionFoundry 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-02", "2026-12-03"]
     y-axis "stars" 56 --> 59
-    line [57, 58, 57]
+    line [57, 58, 57, 57]
 ```
 
-2026-10-30 57 → 2026-12-02 57（+0）
+2026-10-31 57 → 2026-12-03 57（+0）
 
 
 ---

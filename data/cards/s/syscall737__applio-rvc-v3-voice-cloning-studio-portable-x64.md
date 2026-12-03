@@ -1,6 +1,6 @@
 # syscall737/applio-rvc-v3-voice-cloning-studio-portable-x64
 
-⭐ 157 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/syscall737/applio-rvc-v3-voice-cloning-studio-portable-x64) · 个人维护
+⭐ 150 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/syscall737/applio-rvc-v3-voice-cloning-studio-portable-x64) · 个人维护
 
 **为 Windows 用户提供 Applio RVC v3 声音克隆的免安装整合包**
 
@@ -39,6 +39,18 @@
 
 > L13: **Applio RVC v3 Voice Cloning Studio** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bu
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syscall737/applio-rvc-v3-voice-cloning-studio-portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 149 --> 158
+    line [157, 150]
+```
+
+2026-12-02 157 → 2026-12-03 150（-7）
 
 
 ---

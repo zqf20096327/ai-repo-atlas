@@ -1,6 +1,6 @@
 # CrawlScript/MMClaw
 
-⭐ 151 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/CrawlScript/MMClaw) · 个人维护 · 中文 README
+⭐ 152 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/CrawlScript/MMClaw) · 个人维护 · 中文 README
 
 **纯 Python 轻量多模态 Agent 内核，可接入多渠道聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CrawlScript/MMClaw 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 150 --> 152
-    line [151, 151]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 150 --> 153
+    line [151, 152]
 ```
 
-2026-10-30 151 → 2026-12-02 151（+0）
+2026-10-31 151 → 2026-12-03 152（+1）
 
 
 ---

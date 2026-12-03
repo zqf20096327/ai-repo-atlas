@@ -1,6 +1,6 @@
 # nomoremrniceguy123/fR33d0M
 
-⭐ 10 · NOASSERTION · 推送 2025-12-06 · [GitHub](https://github.com/nomoremrniceguy123/fR33d0M) · [官网](https://tgbot-umber-rho.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究/IoC 开发用途的 GPT 越狱提示词**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

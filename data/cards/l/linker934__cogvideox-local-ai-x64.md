@@ -1,6 +1,6 @@
 # linker934/cogvideox-local-ai-x64
 
-⭐ 165 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/linker934/cogvideox-local-ai-x64) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/linker934/cogvideox-local-ai-x64) · 个人维护
 
 **CogVideoX 的 Windows x64 免安装整合包，本地生成视频**
 
@@ -39,6 +39,18 @@
 
 > L13: **CogVideoX** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tri
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linker934/cogvideox-local-ai-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 157 --> 166
+    line [165, 158]
+```
+
+2026-12-02 165 → 2026-12-03 158（-7）
 
 
 ---

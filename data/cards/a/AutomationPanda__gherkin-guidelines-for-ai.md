@@ -1,6 +1,6 @@
 # AutomationPanda/gherkin-guidelines-for-ai
 
-⭐ 65 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/AutomationPanda/gherkin-guidelines-for-ai) · 个人维护
+⭐ 67 · MIT · 推送 2026-04-30 · [GitHub](https://github.com/AutomationPanda/gherkin-guidelines-for-ai) · 个人维护
 
 **供 AI 编码代理使用的 Gherkin 场景编写规范文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AutomationPanda/gherkin-guidelines-for-ai 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 59 --> 66
-    line [62, 60, 63, 64, 65, 65]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 59 --> 68
+    line [62, 60, 63, 64, 65, 67]
 ```
 
-2026-10-30 62 → 2026-12-02 65（+3）
+2026-10-31 62 → 2026-12-03 67（+5）
 
 
 ---

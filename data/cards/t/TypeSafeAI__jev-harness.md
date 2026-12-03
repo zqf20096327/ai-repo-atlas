@@ -1,6 +1,6 @@
 # TypeSafeAI/jev-harness
 
-⭐ 43 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/TypeSafeAI/jev-harness) · [官网](https://jev.guru) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/TypeSafeAI/jev-harness) · [官网](https://jev.guru) · 个人维护
 
 **LLM 编码提案的审查决策框架：证据留痕、代码裁决**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TypeSafeAI/jev-harness 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    title "TypeSafeAI/jev-harness 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03"]
     y-axis "stars" 33 --> 44
-    line [36, 37, 38, 34, 39, 40, 41, 42, 43, 43]
+    line [37, 38, 34, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-10-30 36 → 2026-12-02 43（+7）
+2026-10-31 37 → 2026-12-03 43（+6）
 
 
 ---

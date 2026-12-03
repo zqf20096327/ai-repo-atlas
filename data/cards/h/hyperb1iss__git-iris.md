@@ -1,6 +1,6 @@
 # hyperb1iss/git-iris
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/hyperb1iss/git-iris) · [官网](https://hyperb1iss.github.io/git-iris) · 个人维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/hyperb1iss/git-iris) · [官网](https://hyperb1iss.github.io/git-iris) · 个人维护
 
 **AI agent 驱动的 Git 工具：生成提交信息、代码审查与变更日志**
 
@@ -46,12 +46,12 @@ Rust 编写的 Git CLI 工具，内含名为 Iris 的智能 agent，通过工具
 ```mermaid
 xychart-beta
     title "hyperb1iss/git-iris 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
     y-axis "stars" 41 --> 44
-    line [43, 42, 42]
+    line [43, 42, 43]
 ```
 
-2026-10-30 43 → 2026-12-02 42（-1）
+2026-10-31 43 → 2026-12-03 43（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # python-adaptive/adaptive
 
-⭐ 1,234 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/python-adaptive/adaptive) · [官网](http://adaptive.readthedocs.io/) · 组织维护
+⭐ 1,233 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/python-adaptive/adaptive) · [官网](http://adaptive.readthedocs.io/) · 组织维护
 
 **数学函数的自适应并行采样 Python 库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "python-adaptive/adaptive 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-02"]
+    title "python-adaptive/adaptive 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-18", "2026-11-20", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 1229 --> 1235
-    line [1231, 1230, 1232, 1233, 1232, 1231, 1232, 1233, 1234]
+    line [1231, 1230, 1232, 1233, 1232, 1231, 1232, 1233, 1234, 1233]
 ```
 
-2026-10-30 1,231 → 2026-12-02 1,234（+3）
+2026-10-31 1,231 → 2026-12-03 1,233（+2）
 
 
 ---

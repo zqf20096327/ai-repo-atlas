@@ -1,6 +1,6 @@
 # alexey-max-fedorov/gizmo-ai-unlimited
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/alexey-max-fedorov/gizmo-ai-unlimited) · [官网](https://gizmo.best) · 个人维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/alexey-max-fedorov/gizmo-ai-unlimited) · [官网](https://gizmo.best) · 个人维护
 
 **解除 Gizmo AI 测验限制的浏览器扩展（安全研究项目）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexey-max-fedorov/gizmo-ai-unlimited 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

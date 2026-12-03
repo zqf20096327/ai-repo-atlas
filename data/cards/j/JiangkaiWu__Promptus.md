@@ -1,6 +1,6 @@
 # JiangkaiWu/Promptus
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-04-20 · [GitHub](https://github.com/JiangkaiWu/Promptus) · [官网](https://arxiv.org/abs/2405.20032) · 组织维护
+⭐ 104 · Python · Apache-2.0 · 推送 2026-04-20 · [GitHub](https://github.com/JiangkaiWu/Promptus) · [官网](https://arxiv.org/abs/2405.20032) · 组织维护
 
 **AAAI 2026 论文官方实现：用 Stable Diffusion 提示词流替代视频流传输**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JiangkaiWu/Promptus 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 97 --> 104
-    line [98, 99, 98, 100, 101, 102, 103, 103]
+    title "JiangkaiWu/Promptus 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 97 --> 105
+    line [99, 98, 100, 101, 102, 103, 104]
 ```
 
-2026-10-30 98 → 2026-12-02 103（+5）
+2026-10-31 99 → 2026-12-03 104（+5）
 
 
 ---

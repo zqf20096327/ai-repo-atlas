@@ -1,6 +1,6 @@
 # metawhisp/amazing-seo-skill
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/metawhisp/amazing-seo-skill) · [官网](https://github.com/metawhisp/amazing-seo-skill) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/metawhisp/amazing-seo-skill) · [官网](https://github.com/metawhisp/amazing-seo-skill) · 个人维护
 
 **Claude Code 的 SEO/AEO/GEO 审计技能：站点体检+AI 引用检测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "metawhisp/amazing-seo-skill 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 12 --> 16
     line [13, 14, 13, 15, 15]
 ```
 
-2026-10-30 13 → 2026-12-02 15（+2）
+2026-10-31 13 → 2026-12-03 15（+2）
 
 
 ---

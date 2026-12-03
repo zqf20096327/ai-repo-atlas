@@ -1,6 +1,6 @@
 # Noah4ever/ai-chat-speed-booster
 
-⭐ 106 · TypeScript · MIT · 推送 2026-05-20 · [GitHub](https://github.com/Noah4ever/ai-chat-speed-booster) · [官网](https://projects.thiering.org/ai-chat-speed-booster/) · 个人维护
+⭐ 105 · TypeScript · MIT · 推送 2026-05-20 · [GitHub](https://github.com/Noah4ever/ai-chat-speed-booster) · [官网](https://projects.thiering.org/ai-chat-speed-booster/) · 个人维护
 
 **浏览器扩展：让长 AI 对话只加载最近消息以保持流畅**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Noah4ever/ai-chat-speed-booster 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-23", "2026-12-03"]
     y-axis "stars" 104 --> 107
-    line [106, 105, 106, 106]
+    line [106, 105, 106, 105]
 ```
 
-2026-10-30 106 → 2026-12-02 106（+0）
+2026-10-31 106 → 2026-12-03 105（-1）
 
 
 ---

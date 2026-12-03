@@ -1,6 +1,6 @@
 # nirholas/PAI
 
-⭐ 125 · Shell · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
+⭐ 126 · Shell · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
 
 **可启动的 Debian 12 live USB：离线本地运行 Ollama 的隐私 AI 桌面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nirholas/PAI 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 114 --> 126
-    line [115, 122, 123, 124, 125, 125]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 114 --> 127
+    line [115, 122, 123, 124, 125, 126]
 ```
 
-2026-10-30 115 → 2026-12-02 125（+10）
+2026-10-31 115 → 2026-12-03 126（+11）
 
 
 ---

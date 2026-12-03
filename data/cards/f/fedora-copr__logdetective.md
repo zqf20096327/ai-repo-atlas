@@ -1,6 +1,6 @@
 # fedora-copr/logdetective
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/fedora-copr/logdetective) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/fedora-copr/logdetective) · 组织维护
 
 **用 LLM 与 Drain 模板挖掘分析构建日志的服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fedora-copr/logdetective 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 43 --> 47
-    line [45, 44, 45, 46, 46]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 43 --> 48
+    line [45, 44, 45, 46, 47]
 ```
 
-2026-10-30 45 → 2026-12-02 46（+1）
+2026-10-31 45 → 2026-12-03 47（+2）
 
 
 ---

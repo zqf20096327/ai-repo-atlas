@@ -1,6 +1,6 @@
 # The-AgenticFlow/openflows
 
-⭐ 51 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/The-AgenticFlow/openflows) · [官网](https://openflows.dev) · 组织维护
+⭐ 51 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/The-AgenticFlow/openflows) · [官网](https://openflows.dev) · 组织维护
 
 **自托管 AI 开发团队：把 GitHub issue 自动变成已审查的 PR**
 
@@ -46,12 +46,12 @@ OpenFlows 在 Coder 工作区内协调五个 AI agent（NEXUS 协调、FORGE 实
 ```mermaid
 xychart-beta
     title "The-AgenticFlow/openflows 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
     y-axis "stars" 43 --> 52
     line [44, 45, 44, 45, 51, 51]
 ```
 
-2026-10-30 44 → 2026-12-02 51（+7）
+2026-10-31 44 → 2026-12-03 51（+7）
 
 
 ---

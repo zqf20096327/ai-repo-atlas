@@ -1,6 +1,6 @@
 # fit-process-mining/ProMoAI
 
-⭐ 79 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/fit-process-mining/ProMoAI) · [官网](https://promoai.streamlit.app) · 组织维护
+⭐ 80 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/fit-process-mining/ProMoAI) · [官网](https://promoai.streamlit.app) · 组织维护
 
 **把自然语言转成流程模型的 AI 流程挖掘套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fit-process-mining/ProMoAI 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-12-02"]
-    y-axis "stars" 74 --> 80
-    line [77, 75, 77, 78, 79, 79]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-14", "2026-12-03"]
+    y-axis "stars" 74 --> 81
+    line [77, 75, 77, 78, 79, 80]
 ```
 
-2026-10-30 77 → 2026-12-02 79（+2）
+2026-10-31 77 → 2026-12-03 80（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # PocketLLM/pocketllm-lite
 
-⭐ 31 · Dart · MIT · 推送 2026-12-01 · [GitHub](https://github.com/PocketLLM/pocketllm-lite) · [官网](https://pocketllm-lite.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Android 本地优先 AI 聊天应用：设备端跑模型、带 RAG 与隐私审计**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

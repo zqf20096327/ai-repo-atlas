@@ -1,6 +1,6 @@
 # JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl
 
-⭐ 149 · Julia · MIT · 推送 2026-11-23 · [GitHub](https://github.com/JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl) · [官网](https://juliadecisionfocusedlearning.github.io/ImplicitDifferentiation.jl/) · 组织维护
+⭐ 150 · Julia · MIT · 推送 2026-11-23 · [GitHub](https://github.com/JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl) · [官网](https://juliadecisionfocusedlearning.github.io/ImplicitDifferentiation.jl/) · 组织维护
 
 **Julia 库：对隐函数定义的映射做自动微分**
 
@@ -45,12 +45,12 @@ Julia 包，为隐式定义的前向映射 y(x)（由条件 c(x,y(x))=0 确定�
 ```mermaid
 xychart-beta
     title "JuliaDecisionFocusedLearning/ImplicitDifferentiation.jl 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 145 --> 150
-    line [146, 147, 148, 149, 149]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 145 --> 151
+    line [146, 147, 148, 149, 150]
 ```
 
-2026-10-30 146 → 2026-12-02 149（+3）
+2026-10-31 146 → 2026-12-03 150（+4）
 
 
 ---

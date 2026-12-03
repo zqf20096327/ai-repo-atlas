@@ -1,6 +1,6 @@
 # hermoso-ai/hermoso
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/hermoso-ai/hermoso) · [官网](https://hermoso.ai/mcp/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 营销 agent 的 MCP server 与 CLI：从调研到投放广告**
 
@@ -11,7 +11,7 @@ Hermoso 将自身暴露为 MCP server、CLI 与 Claude 技能包，供 Claude Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

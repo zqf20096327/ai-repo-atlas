@@ -1,6 +1,6 @@
 # krnel-ai/krnel-graph
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/krnel-ai/krnel-graph) · [官网](https://krnel.ai) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/krnel-ai/krnel-graph) · [官网](https://krnel.ai) · 组织维护
 
 **面向机制可解释性研究的 Python 计算图工具箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "krnel-ai/krnel-graph 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-10-30 23 → 2026-12-02 24（+1）
+2026-10-31 23 → 2026-12-03 24（+1）
 
 
 ---

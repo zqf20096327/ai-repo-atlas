@@ -1,6 +1,6 @@
 # bnlbnf/relaywatch
 
-⭐ 45 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/bnlbnf/relaywatch) · [官网](http://relaywatch.online) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/bnlbnf/relaywatch) · [官网](http://relaywatch.online) · 个人维护 · 中文 README
 
 **AI API 中转站聚合监控与模型比价平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bnlbnf/relaywatch 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 41 --> 46
-    line [42, 43, 44, 43, 44, 45]
+    title "bnlbnf/relaywatch 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 41 --> 47
+    line [42, 43, 44, 43, 44, 45, 46]
 ```
 
-2026-10-30 42 → 2026-12-02 45（+3）
+2026-10-31 42 → 2026-12-03 46（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # OpenDemon/Pilipili-AutoVideo
 
-⭐ 213 · Python · 推送 2026-03-25 · [GitHub](https://github.com/OpenDemon/Pilipili-AutoVideo) · 组织维护 · 中文 README
+⭐ 214 · Python · 推送 2026-03-25 · [GitHub](https://github.com/OpenDemon/Pilipili-AutoVideo) · 组织维护 · 中文 README
 
 **本地部署的全自动 AI 视频代理：一句话生成带字幕成片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenDemon/Pilipili-AutoVideo 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-27", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 207 --> 214
-    line [208, 209, 211, 212, 213, 213]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-27", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 207 --> 215
+    line [208, 209, 211, 212, 213, 214]
 ```
 
-2026-10-30 208 → 2026-12-02 213（+5）
+2026-10-31 208 → 2026-12-03 214（+6）
 
 
 ---

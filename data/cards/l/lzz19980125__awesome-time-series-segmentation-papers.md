@@ -1,6 +1,6 @@
 # lzz19980125/awesome-time-series-segmentation-papers
 
-⭐ 549 · MATLAB · GPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/lzz19980125/awesome-time-series-segmentation-papers) · 个人维护
+⭐ 550 · MATLAB · GPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/lzz19980125/awesome-time-series-segmentation-papers) · 个人维护
 
 **时间序列分割论文阅读清单（按研究团队索引）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lzz19980125/awesome-time-series-segmentation-papers 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 544 --> 550
-    line [546, 545, 547, 548, 549, 549]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 544 --> 551
+    line [546, 545, 547, 548, 549, 550]
 ```
 
-2026-10-30 546 → 2026-12-02 549（+3）
+2026-10-31 546 → 2026-12-03 550（+4）
 
 
 ---

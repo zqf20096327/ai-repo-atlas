@@ -1,6 +1,6 @@
 # RudySen/comfyui-muse
 
-⭐ 39 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/RudySen/comfyui-muse) · [官网](https://ko-fi.com/rudysen) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/RudySen/comfyui-muse) · [官网](https://ko-fi.com/rudysen) · 个人维护
 
 **嵌入 ComfyUI 的本地 LLM 多会话聊天面板节点**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，在画布内提供持久多会话 LLM 聊天面板，�
 ```mermaid
 xychart-beta
     title "RudySen/comfyui-muse 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 37 --> 40
-    line [39, 38, 39, 39]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 37 --> 41
+    line [39, 38, 39, 40]
 ```
 
-2026-10-30 39 → 2026-12-02 39（+0）
+2026-10-31 39 → 2026-12-03 40（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # waleedkhokar/python-ai-engineering-journey
 
-⭐ 38 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/waleedkhokar/python-ai-engineering-journey) · [官网](https://python-ai-journey.vercel.app) · 个人维护
+⭐ 38 · Jupyter Notebook · 推送 2026-12-01 · [GitHub](https://github.com/waleedkhokar/python-ai-engineering-journey) · [官网](https://python-ai-journey.vercel.app) · 个人维护
 
 **个人 Python 到 AI 工程的学习笔记与实践项目仓库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "waleedkhokar/python-ai-engineering-journey 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-02"]
+    title "waleedkhokar/python-ai-engineering-journey 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-03"]
     y-axis "stars" 16 --> 40
-    line [25, 26, 27, 29, 18, 33, 35, 36, 37, 38, 38]
+    line [26, 27, 29, 18, 33, 35, 36, 37, 38, 38]
 ```
 
-2026-10-30 25 → 2026-12-02 38（+13）
+2026-10-31 26 → 2026-12-03 38（+12）
 
 
 ---

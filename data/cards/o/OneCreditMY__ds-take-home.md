@@ -1,6 +1,6 @@
 # OneCreditMY/ds-take-home
 
-⭐ 9 · HTML · 推送 2026-11-19 · [GitHub](https://github.com/OneCreditMY/ds-take-home) · 组织维护
+⭐ 10 · HTML · 推送 2026-11-19 · [GitHub](https://github.com/OneCreditMY/ds-take-home) · 组织维护
 
 **面向初级数据科学家的 LLM 招聘带回家测评题**
 
@@ -45,13 +45,13 @@ OneCredit 发布的数据科学岗位带回家测评模板：候选人生成一�
 
 ```mermaid
 xychart-beta
-    title "OneCreditMY/ds-take-home 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 10
-    line [3, 5, 6, 7, 9]
+    title "OneCreditMY/ds-take-home 星数(近 6 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 6, 7, 9, 10]
 ```
 
-2026-11-20 3 → 2026-12-02 9（+6）
+2026-11-20 3 → 2026-12-03 10（+7）
 
 
 ---

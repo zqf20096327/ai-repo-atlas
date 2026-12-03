@@ -45,13 +45,13 @@ Python 包，提供两种能力：AI 抓取器——分析页面压缩快照后�
 
 ```mermaid
 xychart-beta
-    title "PushpenderIndia/browsegenie 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-12-02"]
+    title "PushpenderIndia/browsegenie 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
     y-axis "stars" 51 --> 54
-    line [53, 52, 53, 53]
+    line [52, 53, 53]
 ```
 
-2026-10-30 53 → 2026-12-02 53（+0）
+2026-10-31 52 → 2026-12-03 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # BBQuercus/deepBlink
 
-⭐ 39 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/BBQuercus/deepBlink) · [官网](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab546/6312733) · 组织维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/BBQuercus/deepBlink) · [官网](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkab546/6312733) · 组织维护
 
 **显微镜衍射极限光点的深度学习检测与定位工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BBQuercus/deepBlink 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-10-30 39 → 2026-12-02 39（+0）
+2026-10-31 39 → 2026-12-03 40（+1）
 
 
 ---

@@ -45,13 +45,13 @@ LofiBot 是本地运行的 TypeScript agent：Router 维持对话进程，Worker
 
 ```mermaid
 xychart-beta
-    title "LofiSu/LofiBot 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
+    title "LofiSu/LofiBot 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 161 --> 169
-    line [162, 166, 168]
+    line [162, 166, 168, 168]
 ```
 
-2026-11-29 162 → 2026-12-02 168（+6）
+2026-11-29 162 → 2026-12-03 168（+6）
 
 
 ---

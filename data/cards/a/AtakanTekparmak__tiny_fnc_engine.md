@@ -1,6 +1,6 @@
 # AtakanTekparmak/tiny_fnc_engine
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/AtakanTekparmak/tiny_fnc_engine) · [官网](https://pypi.org/project/tiny-fnc-engine/) · 个人维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/AtakanTekparmak/tiny_fnc_engine) · [官网](https://pypi.org/project/tiny-fnc-engine/) · 个人维护
 
 **解析并执行 LLM 输出函数调用的极简 Python 引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AtakanTekparmak/tiny_fnc_engine 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-10-30 37 → 2026-12-02 37（+0）
+2026-10-31 37 → 2026-12-03 38（+1）
 
 
 ---

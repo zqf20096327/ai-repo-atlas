@@ -1,6 +1,6 @@
 # baomingli04/ComfyUI-AI-Drama-Studio
 
-⭐ 15 · Python · 推送 2026-11-08 · [GitHub](https://github.com/baomingli04/ComfyUI-AI-Drama-Studio) · 个人维护 · 中文 README
+⭐ 18 · Python · 推送 2026-11-08 · [GitHub](https://github.com/baomingli04/ComfyUI-AI-Drama-Studio) · 个人维护 · 中文 README
 
 **本地运行的 AI 漫剧/短剧一站式生产平台，从剧本到成片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "baomingli04/ComfyUI-AI-Drama-Studio 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 6 --> 16
-    line [7, 9, 10, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 6 --> 19
+    line [7, 9, 10, 11, 12, 13, 14, 15, 18]
 ```
 
-2026-11-08 7 → 2026-12-02 15（+8）
+2026-11-08 7 → 2026-12-03 18（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # huangyiminghappy/ai-eval-platform
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/huangyiminghappy/ai-eval-platform) · 个人维护 · 中文 README
+⭐ 23 · Python · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/huangyiminghappy/ai-eval-platform) · 个人维护 · 中文 README
 
 **自托管 AI 应用评测平台：评测 RAG/Agent/多轮对话与接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huangyiminghappy/ai-eval-platform 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 14 --> 23
-    line [16, 15, 19, 20, 22, 22]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 14 --> 24
+    line [16, 15, 19, 20, 22, 23]
 ```
 
-2026-10-30 16 → 2026-12-02 22（+6）
+2026-10-31 16 → 2026-12-03 23（+7）
 
 
 ---

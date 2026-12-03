@@ -1,6 +1,6 @@
 # samukbg/Jarvis-Live
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/samukbg/Jarvis-Live) · [官网](https://jarvis-live.xyz) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/samukbg/Jarvis-Live) · [官网](https://jarvis-live.xyz) · 个人维护
 
 **自托管实时语音 AI 助手：照片级虚拟形象+委派编码 Agent 执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samukbg/Jarvis-Live 星数(近 7 点)"
-    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-12", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-26", "2026-11-27", "2026-12-03"]
     y-axis "stars" 3 --> 13
     line [4, 5, 6, 7, 11, 12, 12]
 ```
 
-2026-11-12 4 → 2026-12-02 12（+8）
+2026-11-12 4 → 2026-12-03 12（+8）
 
 
 ---

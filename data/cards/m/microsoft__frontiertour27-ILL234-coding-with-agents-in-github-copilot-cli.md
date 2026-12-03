@@ -43,13 +43,13 @@ Microsoft Frontier Tour 2027 的动手实验课程（ILL234）配套仓库：围
 
 ```mermaid
 xychart-beta
-    title "microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli 星数(近 4 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 29 --> 38
-    line [30, 37, 30, 37, 37]
+    line [37, 30, 37, 37]
 ```
 
-2026-10-29 30 → 2026-12-02 37（+7）
+2026-10-30 37 → 2026-12-03 37（+0）
 
 
 ---

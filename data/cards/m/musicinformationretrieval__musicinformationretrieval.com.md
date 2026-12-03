@@ -1,6 +1,6 @@
 # musicinformationretrieval/musicinformationretrieval.com
 
-⭐ 1,310 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/musicinformationretrieval/musicinformationretrieval.com) · [官网](http://musicinformationretrieval.com) · 组织维护
+⭐ 1,311 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/musicinformationretrieval/musicinformationretrieval.com) · [官网](http://musicinformationretrieval.com) · 组织维护
 
 **音乐信息检索（MIR）教学笔记本合集网站**
 
@@ -45,12 +45,12 @@ musicinformationretrieval.com 的源码仓库，收录 Jupyter 教学笔记本�
 ```mermaid
 xychart-beta
     title "musicinformationretrieval/musicinformationretrieval.com 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-12-03"]
     y-axis "stars" 1292 --> 1312
-    line [1294, 1299, 1304, 1293, 1311, 1309, 1310, 1310]
+    line [1294, 1299, 1304, 1293, 1311, 1309, 1310, 1311]
 ```
 
-2026-10-30 1,294 → 2026-12-02 1,310（+16）
+2026-10-31 1,294 → 2026-12-03 1,311（+17）
 
 
 ---

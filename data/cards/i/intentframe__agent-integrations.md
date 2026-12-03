@@ -45,13 +45,13 @@ IntentFrame 的 Hermes Agent（Nous Research）集成插件：在 agent 之外�
 
 ```mermaid
 xychart-beta
-    title "intentframe/agent-integrations 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "intentframe/agent-integrations 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 12]
+    line [12, 11, 12, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

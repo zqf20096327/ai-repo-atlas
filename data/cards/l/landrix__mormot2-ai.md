@@ -1,6 +1,6 @@
 # landrix/mormot2-ai
 
-⭐ 11 · Pascal · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/landrix/mormot2-ai) · 个人维护
+⭐ 12 · Pascal · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/landrix/mormot2-ai) · 个人维护
 
 **为 FPC/Delphi 开发者提供 MCP 服务、LLM 客户端、向量检索与 RAG 的 mORMot2 扩展库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "landrix/mormot2-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-12-02 11（+0）
+2026-11-26 11 → 2026-12-03 12（+1）
 
 
 ---

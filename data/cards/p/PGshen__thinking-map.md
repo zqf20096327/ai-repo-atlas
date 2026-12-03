@@ -1,6 +1,6 @@
 # PGshen/thinking-map
 
-⭐ 189 · Go · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/PGshen/thinking-map) · [官网](https://thinking.zero-zero.cc) · 个人维护 · 中文 README
+⭐ 188 · Go · Apache-2.0 · 推送 2026-08-23 · [GitHub](https://github.com/PGshen/thinking-map) · [官网](https://thinking.zero-zero.cc) · 个人维护 · 中文 README
 
 **把 AI 思考过程转为可视化思维导图、可随时干预的问题解决助手**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "PGshen/thinking-map 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-28", "2026-12-03"]
     y-axis "stars" 184 --> 190
-    line [185, 186, 185, 187, 188, 189, 189]
+    line [185, 186, 185, 187, 188, 189, 188]
 ```
 
-2026-10-30 185 → 2026-12-02 189（+4）
+2026-10-31 185 → 2026-12-03 188（+3）
 
 
 ---

@@ -44,13 +44,13 @@ ICML 2026 论文的官方代码：在 MEG 上进行长上下文预训练学习�
 
 ```mermaid
 xychart-beta
-    title "neural-processing-lab/MEG-XL 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "neural-processing-lab/MEG-XL 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 18]
 ```
 
-2026-10-30 19 → 2026-12-02 18（-1）
+2026-10-31 19 → 2026-12-03 18（-1）
 
 
 ---

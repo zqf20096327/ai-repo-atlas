@@ -1,6 +1,6 @@
 # aledelpho/Arthemy_Live-Tuner-SDXL-ComfyUI
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/aledelpho/Arthemy_Live-Tuner-SDXL-ComfyUI) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/aledelpho/Arthemy_Live-Tuner-SDXL-ComfyUI) · 个人维护
 
 **免训练调节 SDXL/U-Net 与 CLIP 分区强度的 ComfyUI 节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aledelpho/Arthemy_Live-Tuner-SDXL-ComfyUI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

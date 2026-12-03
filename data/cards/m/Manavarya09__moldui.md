@@ -1,6 +1,6 @@
 # Manavarya09/moldui
 
-⭐ 23 · JavaScript · MIT · 推送 2026-06-20 · [GitHub](https://github.com/Manavarya09/moldui) · [官网](https://moldui.vercel.app) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-06-20 · [GitHub](https://github.com/Manavarya09/moldui) · [官网](https://moldui.vercel.app) · 个人维护
 
 **面向已有代码库的浏览器可视化拖拽编辑器，由 Claude 改写源码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Manavarya09/moldui 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 19 --> 24
-    line [21, 22, 20, 22, 23, 23]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 19 --> 25
+    line [21, 22, 20, 22, 23, 24]
 ```
 
-2026-10-30 21 → 2026-12-02 23（+2）
+2026-10-31 21 → 2026-12-03 24（+3）
 
 
 ---

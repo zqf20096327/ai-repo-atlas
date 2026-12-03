@@ -7,7 +7,7 @@
 {"product": "Hugging Face", "repos": ["NLPOptimize/flash-tokenizer", "OpenCSGs/csghub", "cool-japan/trustformers", "hangar-hub/hangar", "marcelroed/gigatoken"], "n": 5}
 {"product": "Jasper", "repos": ["IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio", "SamurAIGPT/social-post"], "n": 2}
 {"product": "LangChain", "repos": ["Mangaba-ai/mangaba_ai", "Michael-A-Kuykendall/rustchain", "ModelEngine-Group/fit-framework", "OoriData/OgbujiPT", "SreejaPasula/flowmcp", "johnnichev/selectools", "nMaroulis/protolink", "stanford-mast/a1", "swarmclawai/swarmclaw", "ulsreall/web3-agent-kit", "zeative/zaflow"], "n": 11}
-{"product": "Lovable", "repos": ["BuildingTechAlternatives/OpenThorn", "Manavarya09/moldui", "SimaDevelopment/opsiforce", "buildingopen/openpage", "davidmonterocrespo24/DaveLovable", "dyad-sh/dyad", "liyupi/yu-ai-code-mother", "polterguy/magic", "sa4hnd/vibra-code", "sammwyy/singulary", "sanidhyy/lovable-clone", "tinykit-studio/tinykit"], "n": 12}
+{"product": "Lovable", "repos": ["BuildingTechAlternatives/OpenThorn", "Manavarya09/moldui", "SimaDevelopment/opsiforce", "blue-idea/liorui", "buildingopen/openpage", "davidmonterocrespo24/DaveLovable", "dyad-sh/dyad", "liyupi/yu-ai-code-mother", "polterguy/magic", "sa4hnd/vibra-code", "sammwyy/singulary", "sanidhyy/lovable-clone", "tinykit-studio/tinykit"], "n": 13}
 {"product": "Perplexity", "repos": ["archestack/best-of-ai", "edoigtrd/ubiquite", "jasonzliang/caesar-agent", "mahak867/ai-projects-hub", "precious112/prism-ai-deep-research", "xprivo/ai-chat"], "n": 6}
 {"product": "Runway", "repos": ["06pratyush/ai-video-pipeline", "Anil-matcha/Open-AI-Design-Agent"], "n": 2}
 {"product": "Suno", "repos": ["archestack/best-of-ai", "fspecii/ace-step-ui", "noah-chelednik/the-muser"], "n": 3}

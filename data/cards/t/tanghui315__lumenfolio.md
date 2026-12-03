@@ -1,6 +1,6 @@
 # tanghui315/lumenfolio
 
-⭐ 25 · Rust · AGPL-3.0 · 推送 2026-09-03 · [GitHub](https://github.com/tanghui315/lumenfolio) · 个人维护 · 中文 README
+⭐ 25 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/tanghui315/lumenfolio) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI 知识库：汇集文档笔记并可提问溯源**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tanghui315/lumenfolio 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 23 --> 26
     line [25, 24, 25, 25]
 ```
 
-2026-10-30 25 → 2026-12-02 25（+0）
+2026-10-31 25 → 2026-12-03 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Xnhyacinth/Awesome-LLM-Long-Context-Modeling
 
-⭐ 2,191 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) · [官网](https://arxiv.org/abs/2503.17407) · 个人维护
+⭐ 2,192 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) · [官网](https://arxiv.org/abs/2503.17407) · 个人维护
 
 **长上下文 LLM 建模论文与博客的策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xnhyacinth/Awesome-LLM-Long-Context-Modeling 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-02"]
+    title "Xnhyacinth/Awesome-LLM-Long-Context-Modeling 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2185 --> 2194
-    line [2187, 2186, 2191, 2192, 2193, 2192, 2191, 2190, 2191]
+    line [2187, 2186, 2191, 2192, 2193, 2192, 2191, 2190, 2191, 2192]
 ```
 
-2026-10-30 2,187 → 2026-12-02 2,191（+4）
+2026-10-31 2,187 → 2026-12-03 2,192（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # Keyvanhardani/german-ocr
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/Keyvanhardani/german-ocr) · [官网](https://german-ocr.de) · 个人维护
+⭐ 118 · Python · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/Keyvanhardani/german-ocr) · [官网](https://german-ocr.de) · 个人维护
 
 **德语文档 OCR 模型与服务：从发票、收据、表单提取文本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Keyvanhardani/german-ocr 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 113 --> 118
-    line [115, 116, 114, 116, 117, 117]
+    title "Keyvanhardani/german-ocr 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 113 --> 119
+    line [116, 114, 116, 117, 118]
 ```
 
-2026-10-30 115 → 2026-12-02 117（+2）
+2026-10-31 116 → 2026-12-03 118（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AI-sandbox/gnomix
 
-⭐ 130 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
+⭐ 131 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
 
 **基因组本地祖先推断工具：为遗传数据预测区段祖先来源**
 
@@ -44,13 +44,13 @@ Gnomix 的 Python 实现，用于基因组数据的本地祖先去卷积：支�
 
 ```mermaid
 xychart-beta
-    title "AI-sandbox/gnomix 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 125 --> 131
-    line [127, 126, 127, 128, 129, 130]
+    title "AI-sandbox/gnomix 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 125 --> 132
+    line [127, 126, 127, 128, 129, 130, 131]
 ```
 
-2026-10-30 127 → 2026-12-02 130（+3）
+2026-10-31 127 → 2026-12-03 131（+4）
 
 
 ---

@@ -47,12 +47,12 @@ DevSphere 是构建在 GitHub Discussions 上的免费开发者社区，提供�
 ```mermaid
 xychart-beta
     title "Sumit-tech01/DevSphere-Community 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-02 3（+0）
+2026-11-27 3 → 2026-12-03 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohamedsadiqaguenaou/NoMusic
 
-⭐ 28 · Rust · ISC · 推送 2026-10-18 · [GitHub](https://github.com/mohamedsadiqaguenaou/NoMusic) · [官网](https://chromewebstore.google.com/detail/fepfnjijcojaoihcekfhonohejglmdbc?utm_source=github.com) · 个人维护
+⭐ 29 · Rust · ISC · 推送 2026-10-18 · [GitHub](https://github.com/mohamedsadiqaguenaou/NoMusic) · [官网](https://chromewebstore.google.com/detail/fepfnjijcojaoihcekfhonohejglmdbc?utm_source=github.com) · 个人维护
 
 **实时移除网页视频背景音乐的浏览器扩展，全本地处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohamedsadiqaguenaou/NoMusic 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 20 --> 29
-    line [25, 21, 25, 26, 27, 28, 28]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 20 --> 30
+    line [25, 21, 25, 26, 27, 28, 29]
 ```
 
-2026-10-30 25 → 2026-12-02 28（+3）
+2026-10-31 25 → 2026-12-03 29（+4）
 
 
 ---

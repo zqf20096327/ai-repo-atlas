@@ -1,6 +1,6 @@
 # damanhduc140902/gpt-oss
 
-⭐ 88 · HIP · MIT · 推送 2026-09-30 · [GitHub](https://github.com/damanhduc140902/gpt-oss) · 个人维护
+⭐ 91 · HIP · MIT · 推送 2026-09-30 · [GitHub](https://github.com/damanhduc140902/gpt-oss) · 个人维护
 
 **纯 C++/HIP 从零实现的 gpt-oss AMD GPU 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "damanhduc140902/gpt-oss 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 13 --> 94
-    line [19, 25, 42, 88, 88]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 12 --> 98
+    line [19, 25, 42, 88, 91]
 ```
 
-2026-10-30 19 → 2026-12-02 88（+69）
+2026-10-31 19 → 2026-12-03 91（+72）
 
 
 ---

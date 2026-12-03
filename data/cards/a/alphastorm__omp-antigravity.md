@@ -1,6 +1,6 @@
 # alphastorm/omp-antigravity
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alphastorm/omp-antigravity) · [官网](https://alphastorm.github.io/omp-antigravity/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/alphastorm/omp-antigravity) · [官网](https://alphastorm.github.io/omp-antigravity/) · 个人维护
 
 **给 Oh My Pi 接入 Google Antigravity 服务的模型的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alphastorm/omp-antigravity 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-18", "2026-12-03"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 6, 11]
 ```
 
-2026-11-13 4 → 2026-12-02 6（+2）
+2026-11-13 4 → 2026-12-03 11（+7）
 
 
 ---

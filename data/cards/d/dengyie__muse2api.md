@@ -1,6 +1,6 @@
 # dengyie/muse2api
 
-⭐ 3 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/dengyie/muse2api) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dengyie/muse2api) · 个人维护 · 中文 README
 
 **把 muse.ai 网页端封装为 OpenAI 兼容 API 的反向代理网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dengyie/muse2api 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-02 3（+0）
+2026-11-26 3 → 2026-12-03 3（+0）
 
 
 ---

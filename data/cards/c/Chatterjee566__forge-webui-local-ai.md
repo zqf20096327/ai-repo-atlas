@@ -1,6 +1,6 @@
 # Chatterjee566/forge-webui-local-ai
 
-⭐ 181 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Chatterjee566/forge-webui-local-ai) · 个人维护 · 中文 README
+⭐ 170 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Chatterjee566/forge-webui-local-ai) · 个人维护 · 中文 README
 
 **Windows 本地 AI 生成便携包：开箱运行 Forge WebUI 图像生成环境**
 
@@ -39,6 +39,18 @@
 
 > L13: **Forge WebUI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, T
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Chatterjee566/forge-webui-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 169 --> 182
+    line [181, 170]
+```
+
+2026-12-02 181 → 2026-12-03 170（-11）
 
 
 ---

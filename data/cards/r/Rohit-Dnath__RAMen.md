@@ -1,6 +1,6 @@
 # Rohit-Dnath/RAMen
 
-⭐ 38 · Go · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/Rohit-Dnath/RAMen) · 个人维护
+⭐ 39 · Go · BSD-3-Clause · 推送 2026-10-22 · [GitHub](https://github.com/Rohit-Dnath/RAMen) · 个人维护
 
 **面向 AI 应用的内存数据存储：兼容 Redis 协议，带向量检索、语义缓存与 MCP 服务端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rohit-Dnath/RAMen 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-10-30 37 → 2026-12-02 38（+1）
+2026-10-31 37 → 2026-12-03 39（+2）
 
 
 ---

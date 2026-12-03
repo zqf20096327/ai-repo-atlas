@@ -1,6 +1,6 @@
 # nnrj/threejson
 
-⭐ 39 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/nnrj/threejson) · [官网](https://threejson.org/) · 组织维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/nnrj/threejson) · [官网](https://threejson.org/) · 组织维护 · 中文 README
 
 **JSON 驱动的 Three.js 声明式场景运行时，供人与 Agent 构建 3D 世界**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nnrj/threejson 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-10-30 39 → 2026-12-02 39（+0）
+2026-10-31 39 → 2026-12-03 40（+1）
 
 
 ---

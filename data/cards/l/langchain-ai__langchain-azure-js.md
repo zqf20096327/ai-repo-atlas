@@ -1,6 +1,6 @@
 # langchain-ai/langchain-azure-js
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/langchain-ai/langchain-azure-js) · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/langchain-ai/langchain-azure-js) · 组织维护
 
 **为 LangChain.js 提供微软 Azure AI 服务集成的仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-azure-js 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

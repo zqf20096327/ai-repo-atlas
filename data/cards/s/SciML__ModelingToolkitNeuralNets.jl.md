@@ -1,6 +1,6 @@
 # SciML/ModelingToolkitNeuralNets.jl
 
-⭐ 43 · Julia · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SciML/ModelingToolkitNeuralNets.jl) · [官网](https://docs.sciml.ai/ModelingToolkitNeuralNets/stable/) · 组织维护
+⭐ 43 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SciML/ModelingToolkitNeuralNets.jl) · [官网](https://docs.sciml.ai/ModelingToolkitNeuralNets/stable/) · 组织维护
 
 **Julia 包：在 ODE 系统中嵌入神经网络块求解 UDE**
 
@@ -44,12 +44,12 @@ ModelingToolkitNeuralNets.jl 是 SciML 组织的 Julia 包，用于创建类似 
 ```mermaid
 xychart-beta
     title "SciML/ModelingToolkitNeuralNets.jl 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-14", "2026-11-16", "2026-12-03"]
     y-axis "stars" 40 --> 44
     line [41, 42, 43, 43]
 ```
 
-2026-10-30 41 → 2026-12-02 43（+2）
+2026-10-31 41 → 2026-12-03 43（+2）
 
 
 ---

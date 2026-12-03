@@ -1,6 +1,6 @@
 # Jeffereyn163/gpt2-webui
 
-⭐ 209 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Jeffereyn163/gpt2-webui) · 个人维护
+⭐ 204 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Jeffereyn163/gpt2-webui) · 个人维护
 
 **Windows 便携版本地模型推理运行时发行包：免配置直接启动 WebUI 与 API**
 
@@ -39,6 +39,18 @@
 
 > L13: **gpt2** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton, 
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jeffereyn163/gpt2-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 203 --> 210
+    line [209, 204]
+```
+
+2026-12-02 209 → 2026-12-03 204（-5）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nateshmbhat/card-scanner-flutter 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-12-02"]
+    title "nateshmbhat/card-scanner-flutter 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
     y-axis "stars" 136 --> 139
-    line [137, 138, 137, 137]
+    line [138, 137, 137]
 ```
 
-2026-10-30 137 → 2026-12-02 137（+0）
+2026-10-31 138 → 2026-12-03 137（-1）
 
 
 ---

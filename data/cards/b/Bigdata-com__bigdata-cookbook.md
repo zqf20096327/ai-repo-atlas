@@ -1,6 +1,6 @@
 # Bigdata-com/bigdata-cookbook
 
-⭐ 39 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Bigdata-com/bigdata-cookbook) · [官网](http://www.bigdata.com) · 组织维护
+⭐ 39 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Bigdata-com/bigdata-cookbook) · [官网](http://www.bigdata.com) · 组织维护
 
 **基于 Bigdata API 的金融文本分析即用笔记本合集**
 
@@ -47,12 +47,12 @@ Bigdata.com 维护的金融研究 notebook 库：将新闻、财报、电话会�
 ```mermaid
 xychart-beta
     title "Bigdata-com/bigdata-cookbook 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 37 --> 40
     line [38, 39, 38, 39, 39]
 ```
 
-2026-10-30 38 → 2026-12-02 39（+1）
+2026-10-31 38 → 2026-12-03 39（+1）
 
 
 ---

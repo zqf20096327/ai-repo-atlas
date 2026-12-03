@@ -1,6 +1,6 @@
 # hpdic/libcertex
 
-⭐ 5 · Cuda · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/hpdic/libcertex) · [官网](https://arxiv.org/abs/2611.29252) · 个人维护
+⭐ 6 · Cuda · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/hpdic/libcertex) · [官网](https://arxiv.org/abs/2611.29252) · 个人维护
 
 **NVIDIA GPU 上的精确 k 近邻搜索库，兼容 cuVS/Faiss 等接口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hpdic/libcertex 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-26 5 → 2026-12-02 5（+0）
+2026-11-26 5 → 2026-12-03 6（+1）
 
 
 ---

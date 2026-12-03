@@ -1,6 +1,6 @@
 # dualverse-ai/pocketrl
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/dualverse-ai/pocketrl) · [官网](https://dualverse-ai.github.io/pocketrl/) · 组织维护
 
 **低显存 RLVR 训练库：单张 RTX 5090 训 7B 模型 RL**
 
@@ -40,6 +40,18 @@ PocketRL 是一个 RLVR（可验证奖励强化学习）训练代码库，用于
 > L12: PocketRL is a memory-efficient, low-cost RLVR code base. It trains a 7B model with RL on **one RTX 5090** in **7.3 
 > L339: 1. **ActGRA** compresses the gradient. Each layer's gradient is a sum of outer products with its input activations
 > L357: PocketRL needs Linux, Python 3.10 or later and PyTorch 2.6 or later. On RTX 5090s, use a PyTorch build for CUDA 12
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dualverse-ai/pocketrl 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 42 --> 107
+    line [47, 102]
+```
+
+2026-12-02 47 → 2026-12-03 102（+55）
 
 
 ---

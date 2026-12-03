@@ -45,13 +45,13 @@ DeepMind 维护的视频 QA 数据集集合，包含四个基准：Minerva-cultu
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/neptune 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    title "google-deepmind/neptune 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-02", "2026-12-03"]
     y-axis "stars" 99 --> 103
-    line [100, 101, 102]
+    line [100, 101, 102, 102]
 ```
 
-2026-10-30 100 → 2026-12-02 102（+2）
+2026-10-31 100 → 2026-12-03 102（+2）
 
 
 ---

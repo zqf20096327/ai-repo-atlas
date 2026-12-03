@@ -1,6 +1,6 @@
 # GetCassis/ontology-skills
 
-⭐ 33 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
 
 **为分析 agent 构建和扩展数据仓库本体（ontology）的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GetCassis/ontology-skills 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-11-08 31 → 2026-12-02 33（+2）
+2026-11-08 31 → 2026-12-03 34（+3）
 
 
 ---

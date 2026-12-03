@@ -45,12 +45,12 @@ Python 脚本实现基于 Keras Sequential 模型的卷积神经网络，对小�
 ```mermaid
 xychart-beta
     title "aadium/wheat-disease-detection 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

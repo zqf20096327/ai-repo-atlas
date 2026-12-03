@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide
 
-⭐ 64 · 推送 2026-11-25 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 94 · 推送 2026-11-25 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海团队的海外虚拟卡开卡与采购管理操作指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 1 --> 69
-    line [6, 19, 30, 47, 64]
+    title "nintendoitsaso-wq/coregold-usdt-vcc-78-ai-international-standards-team-procurement-guide 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 102
+    line [6, 19, 30, 47, 64, 94]
 ```
 
-2026-11-26 6 → 2026-12-02 64（+58）
+2026-11-26 6 → 2026-12-03 94（+88）
 
 
 ---

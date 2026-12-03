@@ -1,6 +1,6 @@
 # EvanYao826/AgentCraft
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/EvanYao826/AgentCraft) · 个人维护 · 中文 README
+⭐ 39 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/EvanYao826/AgentCraft) · 个人维护 · 中文 README
 
 **多 Agent 协作 RAG 知识库全栈系统，兼作 Agent 架构学习项目**
 
@@ -45,12 +45,12 @@ Spring Boot + FastAPI + React 全栈 RAG 知识库问答平台：用户上传 PD
 ```mermaid
 xychart-beta
     title "EvanYao826/AgentCraft 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-12", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-12", "2026-11-18", "2026-12-03"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 37, 38, 39]
 ```
 
-2026-10-30 35 → 2026-12-02 38（+3）
+2026-10-31 35 → 2026-12-03 39（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # dreddnafious/thereisnospoon
 
-⭐ 1,246 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/dreddnafious/thereisnospoon) · 个人维护
+⭐ 1,247 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/dreddnafious/thereisnospoon) · 个人维护
 
 **为工程师从第一性原理讲解机器学习的入门读物**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dreddnafious/thereisnospoon 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02"]
+    title "dreddnafious/thereisnospoon 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 1245 --> 1249
-    line [1247, 1246, 1247, 1246, 1247, 1248, 1246]
+    line [1247, 1246, 1247, 1246, 1247, 1248, 1246, 1247]
 ```
 
-2026-10-30 1,247 → 2026-12-02 1,246（-1）
+2026-10-31 1,247 → 2026-12-03 1,247（+0）
 
 
 ---

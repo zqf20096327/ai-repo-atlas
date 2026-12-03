@@ -1,6 +1,6 @@
 # IntelLabs/causality-lab
 
-⭐ 254 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/IntelLabs/causality-lab) · 组织维护
+⭐ 256 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/IntelLabs/causality-lab) · 组织维护
 
 **Intel Labs 因果发现与因果推理算法研究代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IntelLabs/causality-lab 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 252 --> 255
-    line [253, 254, 254]
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 252 --> 257
+    line [253, 254, 256]
 ```
 
-2026-10-30 253 → 2026-12-02 254（+1）
+2026-10-31 253 → 2026-12-03 256（+3）
 
 
 ---

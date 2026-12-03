@@ -1,6 +1,6 @@
 # viniciusscience/fishid-studio
 
-⭐ 41 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/viniciusscience/fishid-studio) · [官网](https://fishid.tech) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/viniciusscience/fishid-studio) · [官网](https://fishid.tech) · 个人维护
 
 **面向渔业与科研的海洋鱼类识别、跟踪与体长测量平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "viniciusscience/fishid-studio 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
     y-axis "stars" 18 --> 43
     line [20, 26, 33, 34, 38, 41, 41]
 ```
 
-2026-11-25 20 → 2026-12-02 41（+21）
+2026-11-25 20 → 2026-12-03 41（+21）
 
 
 ---

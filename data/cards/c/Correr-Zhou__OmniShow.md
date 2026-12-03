@@ -1,6 +1,6 @@
 # Correr-Zhou/OmniShow
 
-⭐ 476 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/Correr-Zhou/OmniShow) · [官网](https://correr-zhou.github.io/OmniShow/) · 组织维护 · 中文 README
+⭐ 477 · Python · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/Correr-Zhou/OmniShow) · [官网](https://correr-zhou.github.io/OmniShow/) · 组织维护 · 中文 README
 
 **人-物交互视频生成模型：统一文本/参考图/音频/姿态多模态条件**
 
@@ -44,13 +44,13 @@ OmniShow 是 ICML 2026 论文的官方代码库，面向人-物交互视频生�
 
 ```mermaid
 xychart-beta
-    title "Correr-Zhou/OmniShow 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-28", "2026-11-30", "2026-12-02"]
+    title "Correr-Zhou/OmniShow 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 473 --> 478
-    line [474, 475, 476, 477, 476, 477, 476]
+    line [474, 475, 476, 477, 476, 477, 476, 477]
 ```
 
-2026-10-30 474 → 2026-12-02 476（+2）
+2026-10-31 474 → 2026-12-03 477（+3）
 
 
 ---

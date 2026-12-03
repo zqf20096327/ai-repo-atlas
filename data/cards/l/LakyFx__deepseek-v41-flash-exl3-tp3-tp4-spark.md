@@ -1,6 +1,6 @@
 # LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark) · 个人维护
 
 **在 3-4 台 DGX Spark 上运行 DeepSeek 1017 EXL3 的推理配方与基准仓库**
 
@@ -46,12 +46,12 @@ TensorFold 项目的部署配方仓库：给出在 3 或 4 台 NVIDIA DGX Spark 
 ```mermaid
 xychart-beta
     title "LakyFx/deepseek-v41-flash-exl3-tp3-tp4-spark 星数(近 6 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 14 --> 23
-    line [15, 17, 20, 21, 22, 22]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-22", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 14 --> 24
+    line [15, 17, 20, 21, 22, 23]
 ```
 
-2026-11-01 15 → 2026-12-02 22（+7）
+2026-11-01 15 → 2026-12-03 23（+8）
 
 
 ---

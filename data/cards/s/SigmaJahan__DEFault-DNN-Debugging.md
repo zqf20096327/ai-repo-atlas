@@ -1,6 +1,6 @@
 # SigmaJahan/DEFault-DNN-Debugging
 
-⭐ 10 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/SigmaJahan/DEFault-DNN-Debugging) · [官网](https://default-ai.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SigmaJahan/DEFault-DNN-Debugging) · [官网](https://default-ai.com) · 个人维护
 
 **检测并诊断 DNN 程序故障的研究工具（ICSE 2025 论文复现包）**
 
@@ -46,12 +46,12 @@ DEFault 是 ICSE 2025 论文的复现包：在模型训练过程中采集动态�
 ```mermaid
 xychart-beta
     title "SigmaJahan/DEFault-DNN-Debugging 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-30 10 → 2026-12-02 10（+0）
+2026-11-30 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AnnenkovLabs/dopamine-talk
 
-⭐ 14 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AnnenkovLabs/dopamine-talk) · [官网](https://dopamine.annenkov.me) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AnnenkovLabs/dopamine-talk) · [官网](https://dopamine.annenkov.me) · 个人维护
 
 **给 AI 编码代理去说教腔的 SKILL.md 提示词包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AnnenkovLabs/dopamine-talk 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 5 --> 15
-    line [6, 9, 12, 13, 14, 14]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 5 --> 16
+    line [6, 9, 12, 13, 14, 15]
 ```
 
-2026-11-26 6 → 2026-12-02 14（+8）
+2026-11-26 6 → 2026-12-03 15（+9）
 
 
 ---

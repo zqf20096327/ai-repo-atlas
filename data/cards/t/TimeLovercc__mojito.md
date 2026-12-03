@@ -1,6 +1,6 @@
 # TimeLovercc/mojito
 
-⭐ 122 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TimeLovercc/mojito) · [官网](https://timelovercc.github.io/mojito/) · 个人维护 · 中文 README
+⭐ 123 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/TimeLovercc/mojito) · [官网](https://timelovercc.github.io/mojito/) · 个人维护 · 中文 README
 
 **自托管的自我进化个人助手：通过对话让 Claude Code 改写应用本身**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TimeLovercc/mojito 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 118 --> 123
-    line [120, 119, 120, 121, 122, 122]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 118 --> 124
+    line [120, 119, 120, 121, 122, 123]
 ```
 
-2026-10-30 120 → 2026-12-02 122（+2）
+2026-10-31 120 → 2026-12-03 123（+3）
 
 
 ---

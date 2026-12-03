@@ -1,6 +1,6 @@
 # instadeepai/deeppcb-kicad-plugin
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/instadeepai/deeppcb-kicad-plugin) · [官网](https://deeppcb.ai/) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/instadeepai/deeppcb-kicad-plugin) · [官网](https://deeppcb.ai/) · 组织维护
 
 **为 KiCad 用户提供 DeepPCB 云端 AI 自动布线插件**
 
@@ -45,12 +45,12 @@ KiCad PCB 编辑器的外部插件：将当前 PCB 上传至 DeepPCB 云端布�
 ```mermaid
 xychart-beta
     title "instadeepai/deeppcb-kicad-plugin 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 65 --> 72
-    line [69, 66, 70, 71, 71]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 65 --> 73
+    line [69, 66, 70, 71, 72]
 ```
 
-2026-10-30 69 → 2026-12-02 71（+2）
+2026-10-31 69 → 2026-12-03 72（+3）
 
 
 ---

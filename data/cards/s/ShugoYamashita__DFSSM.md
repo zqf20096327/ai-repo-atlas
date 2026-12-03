@@ -1,6 +1,6 @@
 # ShugoYamashita/DFSSM
 
-⭐ 17 · Python · 推送 2025-12-06 · [GitHub](https://github.com/ShugoYamashita/DFSSM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ACCV 2024 论文官方代码：频域增强状态空间模型的图像去雨**
 

@@ -1,6 +1,6 @@
 # filliptm/ComfyUI-FL-MiniMaxH3
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/filliptm/ComfyUI-FL-MiniMaxH3) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/filliptm/ComfyUI-FL-MiniMaxH3) · 个人维护
 
 **ComfyUI 的 MiniMax H3 视频生成工作流节点包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "filliptm/ComfyUI-FL-MiniMaxH3 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 22, 22]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 20 --> 24
+    line [22, 21, 22, 23]
 ```
 
-2026-10-30 22 → 2026-12-02 22（+0）
+2026-10-31 22 → 2026-12-03 23（+1）
 
 
 ---

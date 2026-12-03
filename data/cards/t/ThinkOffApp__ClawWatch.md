@@ -1,6 +1,6 @@
 # ThinkOffApp/ClawWatch
 
-⭐ 77 · Kotlin · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/ClawWatch) · [官网](https://thinkoff.io) · 组织维护
+⭐ 78 · Kotlin · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/ClawWatch) · [官网](https://thinkoff.io) · 组织维护
 
 **在 Galaxy Watch 上原生运行的离线语音 AI 手表智能体**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/ClawWatch 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 68 --> 78
-    line [70, 71, 69, 73, 74, 75, 76, 77]
+    title "ThinkOffApp/ClawWatch 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 68 --> 79
+    line [70, 71, 69, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-10-30 70 → 2026-12-02 77（+7）
+2026-10-31 70 → 2026-12-03 78（+8）
 
 
 ---

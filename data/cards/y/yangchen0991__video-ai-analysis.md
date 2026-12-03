@@ -1,6 +1,6 @@
 # yangchen0991/video-ai-analysis
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/yangchen0991/video-ai-analysis) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-06-03 · [GitHub](https://github.com/yangchen0991/video-ai-analysis) · 个人维护 · 中文 README
 
 **本地单用户 AI 影视分析平台：逐镜拆解视频生成专业分镜报告**
 
@@ -46,12 +46,12 @@ React + Express 构建的单用户本地应用：上传视频后用 Canvas 直�
 ```mermaid
 xychart-beta
     title "yangchen0991/video-ai-analysis 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 15 --> 19
+    line [16, 18]
 ```
 
-2026-10-30 16 → 2026-12-02 16（+0）
+2026-10-31 16 → 2026-12-03 18（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kcsinclair/kaos-control
 
-⭐ 18 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/kcsinclair/kaos-control) · [官网](https://kaos-control.io) · 个人维护
+⭐ 19 · Go · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/kcsinclair/kaos-control) · [官网](https://kaos-control.io) · 个人维护
 
 **自托管的 Claude Code agent 编排器，按角色门控驱动 SDLC 流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kcsinclair/kaos-control 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-10-31", "2026-11-27", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-10-30 16 → 2026-12-02 18（+2）
+2026-10-31 16 → 2026-12-03 19（+3）
 
 
 ---

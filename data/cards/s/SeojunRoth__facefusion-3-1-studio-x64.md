@@ -1,6 +1,6 @@
 # SeojunRoth/facefusion-3-1-studio-x64
 
-⭐ 211 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SeojunRoth/facefusion-3-1-studio-x64) · 个人维护
+⭐ 199 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/SeojunRoth/facefusion-3-1-studio-x64) · 个人维护
 
 **FaceFusion 3.1 的 Windows x64 便携分发与安装包**
 
@@ -40,6 +40,18 @@
 > L11: **FaceFusion 3.1 Studio** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10
 > L29: |**Runtime**|Visual C++ 2022 (`vcruntime140.dll` included)|
 > L36:  - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SeojunRoth/facefusion-3-1-studio-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 198 --> 212
+    line [211, 199]
+```
+
+2026-12-02 211 → 2026-12-03 199（-12）
 
 
 ---

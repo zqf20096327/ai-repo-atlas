@@ -1,6 +1,6 @@
 # basetenlabs/truss-examples
 
-⭐ 236 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/basetenlabs/truss-examples) · [官网](https://trussml.com) · 组织维护
+⭐ 237 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/basetenlabs/truss-examples) · [官网](https://trussml.com) · 组织维护
 
 **Truss 模型部署示例集：数十个可直接部署的示例**
 
@@ -44,12 +44,12 @@ Baseten 维护的 Truss 部署示例仓库，收录数十个示例模型，可�
 ```mermaid
 xychart-beta
     title "basetenlabs/truss-examples 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 233 --> 237
-    line [234, 235, 234, 235, 236, 236]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-27", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 233 --> 238
+    line [234, 235, 234, 235, 236, 237]
 ```
 
-2026-10-30 234 → 2026-12-02 236（+2）
+2026-10-31 234 → 2026-12-03 237（+3）
 
 
 ---

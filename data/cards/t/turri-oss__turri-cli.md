@@ -1,6 +1,6 @@
 # turri-oss/turri-cli
 
-⭐ 52 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
 
 **开发者用规格驱动的编码 Agent，从系统定义再生代码**
 
@@ -41,6 +41,18 @@
 > L8: **turri** is the first coding agent with the power of regenerative software. It gives you back control over engineer
 > L146: `init-config`'s models are only a starting point. **turri** is built on pi, so any model pi supports works - Anthr
 > L18: **turri** is built on pi and runs on macOS, Linux, and WSL (native Windows via Git Bash is best effort). You'll nee
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "turri-oss/turri-cli 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 51 --> 57
+    line [52, 56]
+```
+
+2026-12-02 52 → 2026-12-03 56（+4）
 
 
 ---

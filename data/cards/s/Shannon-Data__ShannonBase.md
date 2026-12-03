@@ -1,6 +1,6 @@
 # Shannon-Data/ShannonBase
 
-⭐ 201 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Shannon-Data/ShannonBase) · [官网](https://www.shannonbase.org) · 组织维护 · 中文 README
+⭐ 201 · C++ · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Shannon-Data/ShannonBase) · [官网](https://www.shannonbase.org) · 组织维护 · 中文 README
 
 **面向 AI 的 MySQL 兼容数据库：SQL 内完成训练/推理/向量检索/RAG/Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shannon-Data/ShannonBase 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-03"]
     y-axis "stars" 197 --> 202
     line [200, 198, 200, 201, 201]
 ```
 
-2026-10-30 200 → 2026-12-02 201（+1）
+2026-10-31 200 → 2026-12-03 201（+1）
 
 
 ---

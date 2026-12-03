@@ -1,6 +1,6 @@
 # asaotomo/DeepSentry
 
-⭐ 42 · Go · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/asaotomo/DeepSentry) · [官网](https://www.hx0.store/products/deepsentry) · 组织维护 · 中文 README
+⭐ 42 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/asaotomo/DeepSentry) · [官网](https://www.hx0.store/products/deepsentry) · 组织维护 · 中文 README
 
 **本地运行的安全应急与智能运维 AI Agent，中文下达安全巡检任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asaotomo/DeepSentry 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 38 --> 43
     line [39, 40, 42, 42]
 ```
 
-2026-10-30 39 → 2026-12-02 42（+3）
+2026-10-31 39 → 2026-12-03 42（+3）
 
 
 ---

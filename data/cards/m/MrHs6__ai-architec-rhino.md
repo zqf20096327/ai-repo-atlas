@@ -1,6 +1,6 @@
 # MrHs6/ai-architec-rhino
 
-⭐ 4 · C# · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/MrHs6/ai-architec-rhino) · [官网](https://ai-arch.ir) · 个人维护
+⭐ 5 · C# · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/MrHs6/ai-architec-rhino) · [官网](https://ai-arch.ir) · 个人维护
 
 **给 Rhino 建筑师的 AI 建模插件：对话生成本土几何**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrHs6/ai-architec-rhino 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-18", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-18 3 → 2026-12-02 4（+1）
+2026-11-18 3 → 2026-12-03 5（+2）
 
 
 ---

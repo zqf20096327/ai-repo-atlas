@@ -1,6 +1,6 @@
 # bayesml/BayesML
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/bayesml/BayesML) · [官网](https://bayesml.github.io/BayesML/) · 组织维护
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/bayesml/BayesML) · [官网](https://bayesml.github.io/BayesML/) · 组织维护
 
 **面向教学科研的贝叶斯机器学习 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bayesml/BayesML 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-23", "2026-12-03"]
     y-axis "stars" 27 --> 30
     line [29, 28, 28]
 ```
 
-2026-10-30 29 → 2026-12-02 28（-1）
+2026-10-31 29 → 2026-12-03 28（-1）
 
 
 ---

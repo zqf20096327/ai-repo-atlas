@@ -1,6 +1,6 @@
 # 3li7alaki/mint
 
-⭐ 10 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/3li7alaki/mint) · [官网](https://mint.area-51.cloud) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/3li7alaki/mint) · [官网](https://mint.area-51.cloud) · 个人维护
 
 **为 agent 完成声明提供独立核验与回执的 CLI**
 
@@ -46,12 +46,12 @@ mint 是一个 Go 编写的静态二进制 CLI，位于 agent 工作流之外充
 ```mermaid
 xychart-beta
     title "3li7alaki/mint 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

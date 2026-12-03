@@ -1,6 +1,6 @@
 # mylamour/blog
 
-⭐ 65 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/mylamour/blog) · [官网](https://fz.cool) · 个人维护 · 中文 README
+⭐ 65 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/mylamour/blog) · [官网](https://fz.cool) · 个人维护 · 中文 README
 
 **个人双语技术博客（Hexo 静态站，安全/机器学习主题）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mylamour/blog 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-10-30 64 → 2026-12-02 65（+1）
+2026-10-31 64 → 2026-12-03 65（+1）
 
 
 ---

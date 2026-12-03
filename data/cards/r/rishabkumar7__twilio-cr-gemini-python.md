@@ -44,13 +44,13 @@ Python/FastAPI 应用：拨打 Twilio 号号后，经 ConversationRelay 建立 W
 
 ```mermaid
 xychart-beta
-    title "rishabkumar7/twilio-cr-gemini-python 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "rishabkumar7/twilio-cr-gemini-python 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 31 --> 34
-    line [32, 33, 32, 33, 33]
+    line [33, 32, 33, 33]
 ```
 
-2026-10-30 32 → 2026-12-02 33（+1）
+2026-10-31 33 → 2026-12-03 33（+0）
 
 
 ---

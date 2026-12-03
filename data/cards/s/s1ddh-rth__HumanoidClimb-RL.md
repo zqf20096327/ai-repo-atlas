@@ -1,6 +1,6 @@
 # s1ddh-rth/HumanoidClimb-RL
 
-⭐ 11 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/s1ddh-rth/HumanoidClimb-RL) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/s1ddh-rth/HumanoidClimb-RL) · 个人维护
 
 **训练人形机器人完成攀岩动态动作的强化学习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "s1ddh-rth/HumanoidClimb-RL 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

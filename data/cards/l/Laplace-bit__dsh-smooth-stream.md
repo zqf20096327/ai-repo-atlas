@@ -1,6 +1,6 @@
 # Laplace-bit/dsh-smooth-stream
 
-⭐ 104 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Laplace-bit/dsh-smooth-stream) · [官网](https://laplace-bit.github.io/dsh-smooth-stream/) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Laplace-bit/dsh-smooth-stream) · [官网](https://laplace-bit.github.io/dsh-smooth-stream/) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness Web UI 提供流式渲染与平滑滚动插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Laplace-bit/dsh-smooth-stream 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 89 --> 105
-    line [90, 91, 92, 90, 95, 98, 99, 100, 101, 102, 103, 104, 104]
+    title "Laplace-bit/dsh-smooth-stream 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 89 --> 106
+    line [91, 92, 90, 95, 98, 99, 100, 101, 102, 103, 104, 105]
 ```
 
-2026-10-30 90 → 2026-12-02 104（+14）
+2026-10-31 91 → 2026-12-03 105（+14）
 
 
 ---

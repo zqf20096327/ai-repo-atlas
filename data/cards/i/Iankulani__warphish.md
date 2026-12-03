@@ -1,6 +1,6 @@
 # Iankulani/warphish
 
-⭐ 10 · Python · 推送 2026-09-30 · [GitHub](https://github.com/Iankulani/warphish) · [官网](https://iankulani.github.io/warphish-DOC/) · 个人维护
+⭐ 10 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Iankulani/warphish) · [官网](https://iankulani.github.io/warphish-DOC/) · 个人维护
 
 **为安全团队提供一体化渗透测试与钓鱼模拟命令平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Iankulani/warphish 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-08 10 → 2026-12-02 10（+0）
+2026-11-08 10 → 2026-12-03 10（+0）
 
 
 ---

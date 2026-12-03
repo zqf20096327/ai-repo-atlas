@@ -1,6 +1,6 @@
 # Sinfony8838/LocalCode
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Sinfony8838/LocalCode) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Sinfony8838/LocalCode) · 个人维护 · 中文 README
 
 **Windows 本地优先 AI 编程桌面，Ollama 本地推理与隔离 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sinfony8838/LocalCode 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-10-28 5 → 2026-12-02 5（+0）
+2026-10-29 5 → 2026-12-03 6（+1）
 
 
 ---

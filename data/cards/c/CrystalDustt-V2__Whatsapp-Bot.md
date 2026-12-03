@@ -1,6 +1,6 @@
 # CrystalDustt-V2/Whatsapp-Bot
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/CrystalDustt-V2/Whatsapp-Bot) · [官网](https://crystaldust-v0.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/CrystalDustt-V2/Whatsapp-Bot) · [官网](https://crystaldust-v0.vercel.app) · 个人维护
 
 **个人 WhatsApp 账号的 TypeScript 混合机器人框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CrystalDustt-V2/Whatsapp-Bot 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-02 10（+0）
+2026-11-27 10 → 2026-12-03 10（+0）
 
 
 ---

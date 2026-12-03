@@ -1,6 +1,6 @@
 # smithjohn78390/curated-translations-zh
 
-⭐ 152 · 推送 2026-06-19 · [GitHub](https://github.com/smithjohn78390/curated-translations-zh) · 个人维护 · 中文 README
+⭐ 153 · 推送 2026-06-19 · [GitHub](https://github.com/smithjohn78390/curated-translations-zh) · 个人维护 · 中文 README
 
 **优质文章与论文的非官方中文翻译存档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "smithjohn78390/curated-translations-zh 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 149 --> 153
-    line [150, 152, 151, 152, 151, 152, 152]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-14", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 149 --> 154
+    line [150, 152, 151, 152, 151, 152, 153]
 ```
 
-2026-10-30 150 → 2026-12-02 152（+2）
+2026-10-31 150 → 2026-12-03 153（+3）
 
 
 ---

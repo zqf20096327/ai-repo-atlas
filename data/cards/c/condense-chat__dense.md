@@ -1,6 +1,6 @@
 # condense-chat/dense
 
-⭐ 16 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/condense-chat/dense) · [官网](https://condense.chat) · 组织维护
 
 **压缩编码 agent 上下文的 CLI 代理：为 Claude Code 等省 token**
 
@@ -45,12 +45,12 @@ dense 是 Condense 的开源 CLI：启动 Claude Code、Codex 或 OpenCode 编�
 ```mermaid
 xychart-beta
     title "condense-chat/dense 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-12-03"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-10 16 → 2026-12-02 16（+0）
+2026-11-10 16 → 2026-12-03 16（+0）
 
 
 ---

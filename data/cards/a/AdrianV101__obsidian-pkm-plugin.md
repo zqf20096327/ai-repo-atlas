@@ -1,6 +1,6 @@
 # AdrianV101/obsidian-pkm-plugin
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/AdrianV101/obsidian-pkm-plugin) · [官网](https://www.npmjs.com/package/obsidian-pkm) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AdrianV101/obsidian-pkm-plugin) · [官网](https://www.npmjs.com/package/obsidian-pkm) · 个人维护
 
 **把 Obsidian 库变成 Claude Code 持久知识库的 MCP 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdrianV101/obsidian-pkm-plugin 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
     y-axis "stars" 13 --> 17
     line [15, 14, 15, 16, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 16（+1）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

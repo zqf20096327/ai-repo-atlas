@@ -1,6 +1,6 @@
 # Chen-Jin-Han/Math-Modeling
 
-⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Chen-Jin-Han/Math-Modeling) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Chen-Jin-Han/Math-Modeling) · 个人维护 · 中文 README
 
 **个人数学建模项目与资料库：竞赛论文、代码与模型案例**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chen-Jin-Han/Math-Modeling 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 12 --> 25
-    line [16, 13, 17, 20, 21, 22, 23, 24]
+    title "Chen-Jin-Han/Math-Modeling 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 12 --> 26
+    line [16, 13, 17, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-10-30 16 → 2026-12-02 24（+8）
+2026-10-31 16 → 2026-12-03 25（+9）
 
 
 ---

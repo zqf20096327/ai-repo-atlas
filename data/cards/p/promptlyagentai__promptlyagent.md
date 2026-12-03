@@ -1,6 +1,6 @@
 # promptlyagentai/promptlyagent
 
-⭐ 13 · PHP · NOASSERTION · 推送 2026-06-27 · [GitHub](https://github.com/promptlyagentai/promptlyagent) · [官网](https://promptlyagent.ai) · 组织维护
+⭐ 12 · PHP · NOASSERTION · 推送 2026-06-27 · [GitHub](https://github.com/promptlyagentai/promptlyagent) · [官网](https://promptlyagent.ai) · 组织维护
 
 **Laravel 多智能体编排与知识管理框架，含 RAG 与包扩展体系**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "promptlyagentai/promptlyagent 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 12（-1）
 
 
 ---

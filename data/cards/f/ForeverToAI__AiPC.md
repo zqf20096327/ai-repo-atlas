@@ -1,6 +1,6 @@
 # ForeverToAI/AiPC
 
-⭐ 45 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/ForeverToAI/AiPC) · [官网](https://aipc.sysik.mom) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/ForeverToAI/AiPC) · [官网](https://aipc.sysik.mom) · 个人维护
 
 **让 AI agent 通过 MCP 获得真实 PC 控制能力的本地服务**
 
@@ -44,13 +44,13 @@ AiPC 是本地服务加控制台工具，通过 MCP（Model Context Protocol）�
 
 ```mermaid
 xychart-beta
-    title "ForeverToAI/AiPC 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-02"]
+    title "ForeverToAI/AiPC 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-03"]
     y-axis "stars" 42 --> 50
-    line [48, 49, 45, 46, 47, 48, 43, 44, 45, 45]
+    line [49, 45, 46, 47, 48, 43, 44, 45, 43]
 ```
 
-2026-10-30 48 → 2026-12-02 45（-3）
+2026-10-31 49 → 2026-12-03 43（-6）
 
 
 ---

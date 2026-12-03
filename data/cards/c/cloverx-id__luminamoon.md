@@ -1,6 +1,6 @@
 # cloverx-id/luminamoon
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/cloverx-id/luminamoon) · [官网](https://cloverx-id.github.io/luminamoon/) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/cloverx-id/luminamoon) · [官网](https://cloverx-id.github.io/luminamoon/) · 个人维护
 
 **面向开发者的低精度优化器与多模态数据处理 monorepo**
 
@@ -45,13 +45,13 @@ PROJECT LOOMY 的官方参考实现与中央 monorepo，以 Rust + Python 提供
 
 ```mermaid
 xychart-beta
-    title "cloverx-id/luminamoon 星数(近 2 点)"
-    x-axis ["2026-10-26", "2026-12-02"]
+    title "cloverx-id/luminamoon 星数(近 3 点)"
+    x-axis ["2026-10-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-10-26 3 → 2026-12-02 4（+1）
+2026-10-26 3 → 2026-12-03 4（+1）
 
 
 ---

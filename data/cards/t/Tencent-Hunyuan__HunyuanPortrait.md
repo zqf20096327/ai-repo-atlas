@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HunyuanPortrait
 
-⭐ 369 · Python · NOASSERTION · 推送 2025-12-07 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanPortrait) · 组织维护 · 中文 README
+⭐ 367 · Python · NOASSERTION · 推送 2025-12-07 · [GitHub](https://github.com/Tencent-Hunyuan/HunyuanPortrait) · 组织维护 · 中文 README
 
 **单张参考图驱动的人物动画生成框架（CVPR 2025）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/HunyuanPortrait 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-02"]
+    title "Tencent-Hunyuan/HunyuanPortrait 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 356 --> 370
-    line [359, 361, 357, 363, 364, 365, 366, 368, 369]
+    line [359, 361, 357, 363, 364, 365, 366, 368, 369, 367]
 ```
 
-2026-10-30 359 → 2026-12-02 369（+10）
+2026-10-31 359 → 2026-12-03 367（+8）
 
 
 ---

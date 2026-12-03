@@ -1,6 +1,6 @@
 # Juneo-Lab/decision-forge
 
-⭐ 395 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/Juneo-Lab/decision-forge) · [官网](https://juneo-lab.github.io/decision-forge/) · 组织维护 · 中文 README
+⭐ 430 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Juneo-Lab/decision-forge) · [官网](https://juneo-lab.github.io/decision-forge/) · 组织维护 · 中文 README
 
 **把组织政策编译成可验证决策训练数据的 Python 管线**
 
@@ -44,13 +44,13 @@ Decision Forge 读取手册、SOP、审批规则等组织文档，编译为带�
 
 ```mermaid
 xychart-beta
-    title "Juneo-Lab/decision-forge 星数(近 12 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 0 --> 431
-    line [29, 145, 212, 260, 327, 387, 388, 385, 352, 358, 381, 395]
+    title "Juneo-Lab/decision-forge 星数(近 13 点)"
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-18", "2026-11-21", "2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 470
+    line [29, 145, 212, 260, 327, 387, 388, 385, 352, 358, 381, 395, 430]
 ```
 
-2026-11-02 29 → 2026-12-02 395（+366）
+2026-11-02 29 → 2026-12-03 430（+401）
 
 
 ---

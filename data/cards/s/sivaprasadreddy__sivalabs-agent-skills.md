@@ -1,6 +1,6 @@
 # sivaprasadreddy/sivalabs-agent-skills
 
-⭐ 200 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sivaprasadreddy/sivalabs-agent-skills) · 个人维护
+⭐ 200 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sivaprasadreddy/sivalabs-agent-skills) · 个人维护
 
 **给 AI 编程 agent 用的应用工程与 Spring Boot 技能合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sivaprasadreddy/sivalabs-agent-skills 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-29", "2026-12-02"]
+    title "sivaprasadreddy/sivalabs-agent-skills 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 189 --> 201
-    line [194, 195, 190, 194, 195, 196, 198, 200]
+    line [194, 195, 190, 194, 195, 196, 198, 200, 200]
 ```
 
-2026-10-30 194 → 2026-12-02 200（+6）
+2026-10-31 194 → 2026-12-03 200（+6）
 
 
 ---

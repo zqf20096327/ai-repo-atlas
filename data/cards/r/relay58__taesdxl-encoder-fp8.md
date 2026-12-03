@@ -1,6 +1,6 @@
 # relay58/taesdxl-encoder-fp8
 
-⭐ 163 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/relay58/taesdxl-encoder-fp8) · 个人维护 · 中文 README
+⭐ 160 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/relay58/taesdxl-encoder-fp8) · 个人维护 · 中文 README
 
 **Windows 便携版 TAESDXL Encoder 运行环境整合包，开箱即用**
 
@@ -40,6 +40,18 @@
 > L13: **TAESDXL Encoder** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L21: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "relay58/taesdxl-encoder-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 159 --> 164
+    line [163, 160]
+```
+
+2026-12-02 163 → 2026-12-03 160（-3）
 
 
 ---

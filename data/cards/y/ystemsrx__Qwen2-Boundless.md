@@ -39,6 +39,18 @@
 > L5: Qwen2-Boundless is a fine-tuned variant of Qwen2-1.5B-Instruct for research on Chinese-language conversational gener
 > L9: The model was fine-tuned with LLaMA-Factory on primarily Chinese instruction data, including a dataset of sensitive 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ystemsrx/Qwen2-Boundless 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 292 --> 294
+    line [293, 293]
+```
+
+2026-12-02 293 → 2026-12-03 293（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `781bb485fa76` · [字段定义](../../DATASET.md)*

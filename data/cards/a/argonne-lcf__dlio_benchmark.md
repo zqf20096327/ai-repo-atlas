@@ -1,6 +1,6 @@
 # argonne-lcf/dlio_benchmark
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/argonne-lcf/dlio_benchmark) · [官网](https://dlio-benchmark.readthedocs.io) · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/argonne-lcf/dlio_benchmark) · [官网](https://dlio-benchmark.readthedocs.io) · 组织维护
 
 **深度学习应用的 I/O 基准测试工具，模拟数据加载 I/O 行为**
 
@@ -45,12 +45,12 @@ Argonne 实验室 ALCF 团队维护的 I/O 基准：通过 Data Generator 生成
 ```mermaid
 xychart-beta
     title "argonne-lcf/dlio_benchmark 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 111 --> 114
-    line [113, 112, 113, 113]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 111 --> 115
+    line [113, 112, 113, 114]
 ```
 
-2026-10-30 113 → 2026-12-02 113（+0）
+2026-10-31 113 → 2026-12-03 114（+1）
 
 
 ---

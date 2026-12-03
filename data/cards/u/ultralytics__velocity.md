@@ -1,6 +1,6 @@
 # ultralytics/velocity
 
-⭐ 148 · Python · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/velocity) · [官网](https://www.ultralytics.com) · 组织维护
+⭐ 151 · Python · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/velocity) · [官网](https://www.ultralytics.com) · 组织维护
 
 **基于 ML 与运动恢复结构的车辆测速研究工具库**
 
@@ -44,12 +44,12 @@ Ultralytics 维护的研究代码库，结合机器学习与 Structure-from-Moti
 ```mermaid
 xychart-beta
     title "ultralytics/velocity 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 141 --> 149
-    line [142, 144, 145, 147, 148, 148]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 141 --> 152
+    line [142, 144, 145, 147, 148, 151]
 ```
 
-2026-10-30 142 → 2026-12-02 148（+6）
+2026-10-31 142 → 2026-12-03 151（+9）
 
 
 ---

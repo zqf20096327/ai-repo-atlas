@@ -43,12 +43,12 @@ langchain-ai 维护的 Cohere 集成仓库，含单一 Python 包 langchain-cohe
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-cohere 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-30 49 → 2026-12-02 49（+0）
+2026-10-31 49 → 2026-12-03 49（+0）
 
 
 ---

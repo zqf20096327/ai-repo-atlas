@@ -1,6 +1,6 @@
 # amitshekhariitbhu/machine-learning-interview-questions
 
-⭐ 468 · Markdown · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 469 · Markdown · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **机器学习面试问答速查表，面向 AI/ML 求职者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/machine-learning-interview-questions 星数(近 14 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 444 --> 470
-    line [452, 446, 454, 455, 456, 458, 459, 460, 462, 464, 466, 467, 468, 468]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 444 --> 471
+    line [452, 446, 454, 455, 456, 458, 459, 460, 462, 464, 466, 467, 468, 469]
 ```
 
-2026-10-30 452 → 2026-12-02 468（+16）
+2026-10-31 452 → 2026-12-03 469（+17）
 
 
 ---

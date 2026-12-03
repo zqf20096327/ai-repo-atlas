@@ -1,6 +1,6 @@
 # SkardiLabs/skardi
 
-⭐ 112 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
+⭐ 112 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
 
 **给 AI agent 提供自改进数据上下文的 Rust 框架**
 
@@ -47,12 +47,12 @@ Skardi 是一个面向 agent 的自改进上下文框架：agent 通过统一 SQ
 ```mermaid
 xychart-beta
     title "SkardiLabs/skardi 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-23", "2026-12-03"]
     y-axis "stars" 107 --> 113
     line [109, 108, 111, 110, 111, 112, 112]
 ```
 
-2026-10-30 109 → 2026-12-02 112（+3）
+2026-10-31 109 → 2026-12-03 112（+3）
 
 
 ---

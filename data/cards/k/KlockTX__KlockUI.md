@@ -1,6 +1,6 @@
 # KlockTX/KlockUI
 
-⭐ 28 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/KlockTX/KlockUI) · [官网](https://github.com/KlockTX/KlockUI/releases/latest) · 个人维护 · 中文 README
+⭐ 30 · JavaScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/KlockTX/KlockUI) · [官网](https://github.com/KlockTX/KlockUI/releases/latest) · 个人维护 · 中文 README
 
 **本地 AI 出图工作台：把 ComfyUI 封装成表单式界面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KlockTX/KlockUI 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 17 --> 29
-    line [18, 24, 26, 27, 28, 27, 28, 28]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 17 --> 31
+    line [18, 24, 26, 27, 28, 27, 28, 30]
 ```
 
-2026-11-20 18 → 2026-12-02 28（+10）
+2026-11-20 18 → 2026-12-03 30（+12）
 
 
 ---

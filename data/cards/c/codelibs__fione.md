@@ -1,6 +1,6 @@
 # codelibs/fione
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/codelibs/fione) · [官网](https://fione.codelibs.org/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/codelibs/fione) · [官网](https://fione.codelibs.org/) · 组织维护
 
 **面向 Fess 的企业 AutoML 扩展平台**
 
@@ -42,12 +42,12 @@ Fione 是搜索服务器 Fess 的 AutoML 扩展，定位为企业 AI 平台。RE
 ```mermaid
 xychart-beta
     title "codelibs/fione 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 17（+1）
 
 
 ---

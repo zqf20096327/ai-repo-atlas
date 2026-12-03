@@ -1,6 +1,6 @@
 # AI-SDC/SACRO-ML
 
-⭐ 45 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/AI-SDC/SACRO-ML) · [官网](https://ai-sdc.github.io/SACRO-ML/) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AI-SDC/SACRO-ML) · [官网](https://ai-sdc.github.io/SACRO-ML/) · 组织维护
 
 **对已训练 ML 模型做统计披露控制评估的工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI-SDC/SACRO-ML 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
+    title "AI-SDC/SACRO-ML 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
     y-axis "stars" 41 --> 46
-    line [43, 44, 42, 44, 45, 45]
+    line [44, 42, 44, 45, 45]
 ```
 
-2026-10-30 43 → 2026-12-02 45（+2）
+2026-10-31 44 → 2026-12-03 45（+1）
 
 
 ---

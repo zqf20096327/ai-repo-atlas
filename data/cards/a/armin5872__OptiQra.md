@@ -1,6 +1,6 @@
 # armin5872/OptiQra
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/armin5872/OptiQra) · [官网](https://optiqra.vercel.app) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/armin5872/OptiQra) · [官网](https://optiqra.vercel.app) · 个人维护
 
 **面向站长的网站审计与修复工具：SEO/AEO/GEO/性能可访问性检查并自动修复**
 
@@ -47,12 +47,12 @@ OptiQra 通过爬取网站或上传项目压缩包，按 180+ 条规则检查 SE
 ```mermaid
 xychart-beta
     title "armin5872/OptiQra 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-12-03"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-10-30 11 → 2026-12-02 13（+2）
+2026-10-31 11 → 2026-12-03 13（+2）
 
 
 ---

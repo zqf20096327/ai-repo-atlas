@@ -1,6 +1,6 @@
 # peremartra/Rearchitecting-LLMs
 
-⭐ 81 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/peremartra/Rearchitecting-LLMs) · [官网](https://hubs.la/Q040tvsK0) · 个人维护
+⭐ 82 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/peremartra/Rearchitecting-LLMs) · [官网](https://hubs.la/Q040tvsK0) · 个人维护
 
 **Manning 图书配套代码库：教工程师做 LLM 结构化压缩优化**
 
@@ -46,12 +46,12 @@ Manning 出版书籍《Rearchitecting LLMs》的官方仓库，提供按章节�
 ```mermaid
 xychart-beta
     title "peremartra/Rearchitecting-LLMs 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 75 --> 82
-    line [77, 76, 79, 80, 81, 80, 81, 81]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 75 --> 83
+    line [77, 76, 79, 80, 81, 80, 81, 82]
 ```
 
-2026-10-30 77 → 2026-12-02 81（+4）
+2026-10-31 77 → 2026-12-03 82（+5）
 
 
 ---

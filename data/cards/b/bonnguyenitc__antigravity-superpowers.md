@@ -1,6 +1,6 @@
 # bonnguyenitc/antigravity-superpowers
 
-⭐ 23 · Python · MIT · 推送 2026-05-08 · [GitHub](https://github.com/bonnguyenitc/antigravity-superpowers) · [官网](https://www.npmjs.com/package/agy-superpowers) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-05-08 · [GitHub](https://github.com/bonnguyenitc/antigravity-superpowers) · [官网](https://www.npmjs.com/package/agy-superpowers) · 个人维护
 
 **为 Google Antigravity agent 移植的 Superpowers 技能库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bonnguyenitc/antigravity-superpowers 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 18 --> 24
-    line [20, 19, 21, 22, 23, 23]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 18 --> 25
+    line [20, 19, 21, 22, 23, 24]
 ```
 
-2026-10-30 20 → 2026-12-02 23（+3）
+2026-10-31 20 → 2026-12-03 24（+4）
 
 
 ---

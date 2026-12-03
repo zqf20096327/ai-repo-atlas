@@ -1,6 +1,6 @@
 # CelikE/prompt-refiner-skill
 
-⭐ 6 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/CelikE/prompt-refiner-skill) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/CelikE/prompt-refiner-skill) · 个人维护
 
 **给编程 agent 用的提示词整理技能：先改写请求再执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CelikE/prompt-refiner-skill 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-10", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-11-10 5 → 2026-12-02 6（+1）
+2026-11-10 5 → 2026-12-03 7（+2）
 
 
 ---

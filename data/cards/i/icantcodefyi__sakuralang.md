@@ -1,6 +1,6 @@
 # icantcodefyi/sakuralang
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/icantcodefyi/sakuralang) · [官网](https://www.sakuralang.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI agent 的编程语言：签名即契约，编译器给结构化反馈**
 
@@ -11,7 +11,7 @@ Sakura Lang 是一种 agent-first 编程语言：函数签名声明效果（effe
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

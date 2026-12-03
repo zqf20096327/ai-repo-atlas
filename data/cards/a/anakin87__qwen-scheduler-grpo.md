@@ -1,6 +1,6 @@
 # anakin87/qwen-scheduler-grpo
 
-⭐ 272 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/anakin87/qwen-scheduler-grpo) · 个人维护
+⭐ 273 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/anakin87/qwen-scheduler-grpo) · 个人维护
 
 **用 GRPO 训练 Qwen 模型从事件与优先级生成日程的实验仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "anakin87/qwen-scheduler-grpo 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 271 --> 273
-    line [272, 272]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 271 --> 274
+    line [272, 273]
 ```
 
-2026-10-30 272 → 2026-12-02 272（+0）
+2026-10-31 272 → 2026-12-03 273（+1）
 
 
 ---

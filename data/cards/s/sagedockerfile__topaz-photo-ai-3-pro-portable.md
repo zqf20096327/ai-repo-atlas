@@ -1,6 +1,6 @@
 # sagedockerfile/topaz-photo-ai-3-pro-portable
 
-⭐ 156 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sagedockerfile/topaz-photo-ai-3-pro-portable) · 个人维护
+⭐ 150 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sagedockerfile/topaz-photo-ai-3-pro-portable) · 个人维护
 
 **Windows x64 离线本地 AI 图像处理运行时打包（v2.3.5）**
 
@@ -39,6 +39,18 @@
 
 > L13: **Topaz Photo AI 3 Pro** is a self-contained, portable 64-bit AI generation and local inference workspace for Windo
 > L21: - **100% Offline Local Execution**: Runs entirely on your local hardware with an optional localhost API server.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sagedockerfile/topaz-photo-ai-3-pro-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 149 --> 157
+    line [156, 150]
+```
+
+2026-12-02 156 → 2026-12-03 150（-6）
 
 
 ---

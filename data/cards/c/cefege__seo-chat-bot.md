@@ -1,6 +1,6 @@
 # cefege/seo-chat-bot
 
-⭐ 80 · Python · 推送 2026-04-13 · [GitHub](https://github.com/cefege/seo-chat-bot) · 个人维护
+⭐ 81 · Python · 推送 2026-04-13 · [GitHub](https://github.com/cefege/seo-chat-bot) · 个人维护
 
 **基于 RAG 的语义 SEO 问答聊天机器人，回答带内联引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cefege/seo-chat-bot 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 78 --> 81
-    line [80, 79, 80, 80]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 78 --> 82
+    line [80, 79, 80, 81]
 ```
 
-2026-10-30 80 → 2026-12-02 80（+0）
+2026-10-31 80 → 2026-12-03 81（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Krocean/PPHTML-BD
 
-⭐ 88 · PowerShell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
+⭐ 98 · PowerShell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Krocean/PPHTML-BD) · [官网](https://krocean.github.io/ppt-html-examples/) · 个人维护
 
 **让 PPT 幻灯片内嵌可交互网页的 AI agent 技能**
 
@@ -41,6 +41,18 @@
 > L18: PowerPoint 슬라이드 쇼 안에서 요즘 웹 페이지가 그대로 움직입니다. 스크롤, 애니메이션, 유리 효과, 3D, 캔버스, 입력창까지 브라우저에서 되는 것은 슬라이드 위에서도 됩니다.
 > L19: AI(Claude Code·Codex·Gemini CLI)에게 "이 내용을 눌러 볼 수 있는 발표 자료로 만들어 줘"라고 말하면 `.pptm` 이 나옵니다.
 > L171: AI 없이 직접 쓸 수도 있습니다.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Krocean/PPHTML-BD 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 87 --> 99
+    line [88, 98]
+```
+
+2026-12-02 88 → 2026-12-03 98（+10）
 
 
 ---

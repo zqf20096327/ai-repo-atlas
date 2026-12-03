@@ -1,6 +1,6 @@
 # timwuhaotian/killi
 
-⭐ 56 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护 · 中文 README
+⭐ 56 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护 · 中文 README
 
 **终端 AI 编码 agent：轻量单二进制，提示缓存友好**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "timwuhaotian/killi 星数(近 9 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-02"]
+    title "timwuhaotian/killi 星数(近 10 点)"
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-15", "2026-11-19", "2026-12-02", "2026-12-03"]
     y-axis "stars" 15 --> 59
-    line [18, 24, 45, 52, 53, 55, 56, 55, 56]
+    line [18, 24, 45, 52, 53, 55, 56, 55, 56, 56]
 ```
 
-2026-11-01 18 → 2026-12-02 56（+38）
+2026-11-01 18 → 2026-12-03 56（+38）
 
 
 ---

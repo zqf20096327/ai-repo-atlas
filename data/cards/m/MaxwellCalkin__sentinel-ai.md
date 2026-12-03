@@ -1,6 +1,6 @@
 # MaxwellCalkin/sentinel-ai
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-03-09 · [GitHub](https://github.com/MaxwellCalkin/sentinel-ai) · [官网](https://maxwellcalkin.github.io/sentinel-ai/) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-03-09 · [GitHub](https://github.com/MaxwellCalkin/sentinel-ai) · [官网](https://maxwellcalkin.github.io/sentinel-ai/) · 个人维护
 
 **给 LLM 应用的实时安全防护层：11 类扫描器拦截注入与泄露**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "MaxwellCalkin/sentinel-ai 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-10-30 25 → 2026-12-02 27（+2）
+2026-10-31 25 → 2026-12-03 28（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # kyegomez/OpioidRL
 
-⭐ 11 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/OpioidRL) · [官网](https://discord.com/servers/agora-999382051935506503) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/OpioidRL) · [官网](https://discord.com/servers/agora-999382051935506503) · 组织维护
 
 **模拟药物成瘾行为的强化学习环境库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/OpioidRL 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

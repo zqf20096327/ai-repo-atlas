@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "black-roland/homeassistant-yandexgpt 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 46 --> 50
-    line [49, 48, 47, 48, 48]
+    title "black-roland/homeassistant-yandexgpt 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 46 --> 49
+    line [48, 47, 48, 48]
 ```
 
-2026-10-30 49 → 2026-12-02 48（-1）
+2026-10-31 48 → 2026-12-03 48（+0）
 
 
 ---

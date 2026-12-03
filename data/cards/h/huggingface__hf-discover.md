@@ -1,6 +1,6 @@
 # huggingface/hf-discover
 
-⭐ 50 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/huggingface/hf-discover) · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/huggingface/hf-discover) · 组织维护
 
 **面向 agent 的资源发现客户端/服务器：检索技能与 MCP Server 目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/hf-discover 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-12-03"]
     y-axis "stars" 46 --> 51
     line [47, 49, 50, 50]
 ```
 
-2026-10-30 47 → 2026-12-02 50（+3）
+2026-10-31 47 → 2026-12-03 50（+3）
 
 
 ---

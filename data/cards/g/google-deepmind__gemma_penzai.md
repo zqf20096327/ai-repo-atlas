@@ -1,6 +1,6 @@
 # google-deepmind/gemma_penzai
 
-⭐ 101 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/google-deepmind/gemma_penzai) · 组织维护
+⭐ 102 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-13 · [GitHub](https://github.com/google-deepmind/gemma_penzai) · 组织维护
 
 **基于 Penzai 的 Gemma 模型可视化与研究工具包**
 
@@ -44,12 +44,12 @@ Google DeepMind 维护的 JAX 研究工具包，基于 Penzai 扩展对 Gemma 3 
 ```mermaid
 xychart-beta
     title "google-deepmind/gemma_penzai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 100 --> 102
-    line [101, 101]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 100 --> 103
+    line [101, 102]
 ```
 
-2026-10-30 101 → 2026-12-02 101（+0）
+2026-10-31 101 → 2026-12-03 102（+1）
 
 
 ---

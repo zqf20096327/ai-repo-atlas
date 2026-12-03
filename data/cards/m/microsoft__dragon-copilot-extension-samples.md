@@ -46,12 +46,12 @@ Microsoft 维护的 Dragon Copilot 产品家族扩展开发资源库：包含 Ph
 ```mermaid
 xychart-beta
     title "microsoft/dragon-copilot-extension-samples 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-12-03"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-29 18 → 2026-12-02 18（+0）
+2026-10-30 18 → 2026-12-03 18（+0）
 
 
 ---

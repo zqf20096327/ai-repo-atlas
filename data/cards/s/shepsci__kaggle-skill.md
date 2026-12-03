@@ -1,6 +1,6 @@
 # shepsci/kaggle-skill
 
-⭐ 116 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shepsci/kaggle-skill) · [官网](https://github.com/shepsci/kaggle-skill) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/shepsci/kaggle-skill) · [官网](https://github.com/shepsci/kaggle-skill) · 个人维护
 
 **让 AI 编码代理查询与操作 Kaggle 竞赛的技能插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shepsci/kaggle-skill 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-23", "2026-11-30", "2026-12-03"]
     y-axis "stars" 105 --> 117
-    line [106, 110, 112, 113, 114, 115, 116, 116]
+    line [106, 110, 112, 113, 114, 115, 116, 115]
 ```
 
-2026-10-30 106 → 2026-12-02 116（+10）
+2026-10-31 106 → 2026-12-03 115（+9）
 
 
 ---

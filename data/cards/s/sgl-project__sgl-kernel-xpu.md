@@ -1,6 +1,6 @@
 # sgl-project/sgl-kernel-xpu
 
-⭐ 40 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sgl-project/sgl-kernel-xpu) · 组织维护
+⭐ 40 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sgl-project/sgl-kernel-xpu) · 组织维护
 
 **SGLang 框架面向 Intel XPU 的官方 kernel 库**
 
@@ -45,12 +45,12 @@ sglang-kernel-xpu 是 SGLang 框架在 Intel XPU 平台上的官方计算 kernel
 ```mermaid
 xychart-beta
     title "sgl-project/sgl-kernel-xpu 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-27", "2026-12-03"]
     y-axis "stars" 35 --> 41
     line [37, 36, 37, 38, 39, 40, 40]
 ```
 
-2026-10-30 37 → 2026-12-02 40（+3）
+2026-10-31 37 → 2026-12-03 40（+3）
 
 
 ---

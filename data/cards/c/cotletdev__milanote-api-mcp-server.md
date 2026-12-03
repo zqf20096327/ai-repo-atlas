@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cotletdev/milanote-api-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02"]
+    title "cotletdev/milanote-api-mcp-server 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9]
+    line [6, 7, 8, 9, 9]
 ```
 
-2026-11-08 6 → 2026-12-02 9（+3）
+2026-11-08 6 → 2026-12-03 9（+3）
 
 
 ---

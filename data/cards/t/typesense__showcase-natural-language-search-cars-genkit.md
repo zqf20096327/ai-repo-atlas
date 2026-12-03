@@ -44,12 +44,12 @@ Typesense 官方 showcase 项目：基于 NextJS 的示例 Web 应用，演示"G
 ```mermaid
 xychart-beta
     title "typesense/showcase-natural-language-search-cars-genkit 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

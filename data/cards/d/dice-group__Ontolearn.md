@@ -1,6 +1,6 @@
 # dice-group/Ontolearn
 
-⭐ 83 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/dice-group/Ontolearn) · [官网](https://ontolearn-docs-dice-group.netlify.app/index.html) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/dice-group/Ontolearn) · [官网](https://ontolearn-docs-dice-group.netlify.app/index.html) · 组织维护
 
 **从正负例中学习 OWL 类表达式的 Python 机器学习库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dice-group/Ontolearn 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-26", "2026-11-27", "2026-12-03"]
     y-axis "stars" 76 --> 84
     line [78, 77, 78, 80, 82, 83, 83]
 ```
 
-2026-10-30 78 → 2026-12-02 83（+5）
+2026-10-31 78 → 2026-12-03 83（+5）
 
 
 ---

@@ -45,12 +45,12 @@ Finn 是部署在 iMessage 中的个人 AI 伴侣，通过 Spectrum 网关收发
 ```mermaid
 xychart-beta
     title "ambrosecltr/ProjectFinn 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

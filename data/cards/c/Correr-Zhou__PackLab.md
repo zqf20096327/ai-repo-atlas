@@ -1,6 +1,6 @@
 # Correr-Zhou/PackLab
 
-⭐ 12 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Correr-Zhou/PackLab) · 组织维护
+⭐ 13 · Python · 推送 2026-09-23 · [GitHub](https://github.com/Correr-Zhou/PackLab) · 组织维护
 
 **面向机器人装箱任务的多模态大模型开发、训练与评测框架**
 
@@ -45,12 +45,12 @@ CUHK 团队发布的机器人装箱领域 MLLM 全流程框架，含三个组件
 ```mermaid
 xychart-beta
     title "Correr-Zhou/PackLab 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # utkukose/ai-cardiology-tkd-NB-lecture
 
-⭐ 5 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/utkukose/ai-cardiology-tkd-NB-lecture) · [官网](https://utkukose.github.io/ai-cardiology-tkd-NB-lecture/) · 组织维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/utkukose/ai-cardiology-tkd-NB-lecture) · [官网](https://utkukose.github.io/ai-cardiology-tkd-NB-lecture/) · 组织维护
 
 **面向心脏病医生的 11 周 Python 与 AI 培训课程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "utkukose/ai-cardiology-tkd-NB-lecture 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02"]
+    title "utkukose/ai-cardiology-tkd-NB-lecture 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-22 3 → 2026-12-02 5（+2）
+2026-11-22 3 → 2026-12-03 5（+2）
 
 
 ---

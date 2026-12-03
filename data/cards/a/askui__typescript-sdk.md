@@ -1,6 +1,6 @@
 # askui/typescript-sdk
 
-⭐ 100 · TypeScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/askui/typescript-sdk) · [官网](https://docs.askui.com/) · 组织维护
+⭐ 100 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/askui/typescript-sdk) · [官网](https://docs.askui.com/) · 组织维护
 
 **基于屏幕内容识别的端到端 UI 自动化 SDK（TypeScript）**
 
@@ -43,12 +43,12 @@ AskUI 的 TypeScript SDK（ADK）仓库，面向端到端自动化与 UI 测试�
 ```mermaid
 xychart-beta
     title "askui/typescript-sdk 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-10-30 100 → 2026-12-02 100（+0）
+2026-10-31 100 → 2026-12-03 100（+0）
 
 
 ---

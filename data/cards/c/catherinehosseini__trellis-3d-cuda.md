@@ -1,6 +1,6 @@
 # catherinehosseini/trellis-3d-cuda
 
-⭐ 428 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/catherinehosseini/trellis-3d-cuda) · 个人维护 · 中文 README
+⭐ 416 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/catherinehosseini/trellis-3d-cuda) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 TRELLIS 3D 预配置 CUDA 便携发行包**
 
@@ -39,6 +39,18 @@
 
 > L13: **TRELLIS 3D** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tr
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "catherinehosseini/trellis-3d-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 415 --> 429
+    line [428, 416]
+```
+
+2026-12-02 428 → 2026-12-03 416（-12）
 
 
 ---

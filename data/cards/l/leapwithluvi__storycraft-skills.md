@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "leapwithluvi/storycraft-skills 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-11", "2026-12-02"]
+    title "leapwithluvi/storycraft-skills 星数(近 4 点)"
+    x-axis ["2026-11-02", "2026-11-11", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-11-02 3 → 2026-12-02 3（+0）
+2026-11-02 3 → 2026-12-03 3（+0）
 
 
 ---

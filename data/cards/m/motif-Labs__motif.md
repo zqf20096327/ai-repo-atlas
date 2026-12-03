@@ -1,6 +1,6 @@
 # motif-Labs/motif
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/motif-Labs/motif) · [官网](https://www.getmotif.dev/) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/motif-Labs/motif) · [官网](https://www.getmotif.dev/) · 组织维护
 
 **自托管的 AI agent 经验图谱：会话记忆、人工审核与评测数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "motif-Labs/motif 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 19 --> 25
-    line [21, 20, 23, 24, 24]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 19 --> 26
+    line [21, 20, 23, 24, 25]
 ```
 
-2026-10-30 21 → 2026-12-02 24（+3）
+2026-10-31 21 → 2026-12-03 25（+4）
 
 
 ---

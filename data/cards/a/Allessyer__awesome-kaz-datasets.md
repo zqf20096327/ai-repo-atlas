@@ -1,6 +1,6 @@
 # Allessyer/awesome-kaz-datasets
 
-⭐ 70 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Allessyer/awesome-kaz-datasets) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Allessyer/awesome-kaz-datasets) · 个人维护
 
 **哈萨克语 NLP/语音/视觉公开数据集核验目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Allessyer/awesome-kaz-datasets 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-12-03"]
     y-axis "stars" 64 --> 71
-    line [67, 65, 67, 68, 69, 70, 70]
+    line [67, 65, 67, 68, 69, 70, 69]
 ```
 
-2026-10-30 67 → 2026-12-02 70（+3）
+2026-10-31 67 → 2026-12-03 69（+2）
 
 
 ---

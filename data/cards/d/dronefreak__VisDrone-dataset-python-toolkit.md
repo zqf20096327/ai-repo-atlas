@@ -1,6 +1,6 @@
 # dronefreak/VisDrone-dataset-python-toolkit
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/dronefreak/VisDrone-dataset-python-toolkit) · [官网](https://huggingface.co/spaces/dronefreak/visdrone-aerial-detection) · 个人维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/dronefreak/VisDrone-dataset-python-toolkit) · [官网](https://huggingface.co/spaces/dronefreak/visdrone-aerial-detection) · 个人维护
 
 **VisDrone 无人机航拍目标检测工具包：33 个模型的训练评测推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dronefreak/VisDrone-dataset-python-toolkit 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 84 --> 89
-    line [85, 86, 85, 87, 88, 88]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 84 --> 90
+    line [85, 86, 85, 87, 88, 89]
 ```
 
-2026-10-30 85 → 2026-12-02 88（+3）
+2026-10-31 85 → 2026-12-03 89（+4）
 
 
 ---

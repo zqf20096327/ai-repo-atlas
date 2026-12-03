@@ -1,6 +1,6 @@
 # dvelm/SCAIL-2-Unlimited-Video-Low-VRAM
 
-⭐ 11 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/dvelm/SCAIL-2-Unlimited-Video-Low-VRAM) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/dvelm/SCAIL-2-Unlimited-Video-Low-VRAM) · 个人维护
 
 **为低显存 GPU 提供单图驱动无限长视频生成的工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dvelm/SCAIL-2-Unlimited-Video-Low-VRAM 星数(近 3 点)"
-    x-axis ["2026-10-19", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-10-20", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-10-19 10 → 2026-12-02 11（+1）
+2026-10-20 10 → 2026-12-03 12（+2）
 
 
 ---

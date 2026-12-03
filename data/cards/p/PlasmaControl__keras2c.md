@@ -1,6 +1,6 @@
 # PlasmaControl/keras2c
 
-⭐ 96 · C · LGPL-3.0 · 推送 2026-05-08 · [GitHub](https://github.com/PlasmaControl/keras2c) · 组织维护
+⭐ 97 · C · LGPL-3.0 · 推送 2026-05-08 · [GitHub](https://github.com/PlasmaControl/keras2c) · 组织维护
 
 **将 Keras 模型前向推理转换为纯 C99 代码的部署库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PlasmaControl/keras2c 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 95 --> 97
-    line [96, 96]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 95 --> 98
+    line [96, 97]
 ```
 
-2026-10-30 96 → 2026-12-02 96（+0）
+2026-10-31 96 → 2026-12-03 97（+1）
 
 
 ---

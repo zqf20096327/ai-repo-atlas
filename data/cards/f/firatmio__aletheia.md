@@ -1,6 +1,6 @@
 # firatmio/aletheia
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/firatmio/aletheia) · [官网](https://aletheia.firattunaarslan.me) · 个人维护
+⭐ 20 · Go · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/firatmio/aletheia) · [官网](https://aletheia.firattunaarslan.me) · 个人维护
 
 **面向编码 agent 的可验证记忆服务器，记忆附代码证据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "firatmio/aletheia 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 7 --> 20
-    line [16, 8, 16, 18, 17, 18, 19, 19]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-21", "2026-11-25", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 7 --> 21
+    line [16, 8, 16, 18, 17, 18, 19, 20]
 ```
 
-2026-10-30 16 → 2026-12-02 19（+3）
+2026-10-31 16 → 2026-12-03 20（+4）
 
 
 ---

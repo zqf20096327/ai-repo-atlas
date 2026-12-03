@@ -1,6 +1,6 @@
 # filbench/filbench-eval
 
-⭐ 13 · Python · 推送 2026-09-06 · [GitHub](https://github.com/filbench/filbench-eval) · [官网](https://huggingface.co/spaces/UD-Filipino/filbench-leaderboard) · 组织维护
+⭐ 14 · Python · 推送 2026-09-06 · [GitHub](https://github.com/filbench/filbench-eval) · [官网](https://huggingface.co/spaces/UD-Filipino/filbench-leaderboard) · 组织维护
 
 **菲律宾语 LLM 评测基准与排行榜工具套件**
 
@@ -45,12 +45,12 @@ FilBench 的评测与实验仓库：包含覆盖文化知识、生成、阅读�
 ```mermaid
 xychart-beta
     title "filbench/filbench-eval 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 14（+1）
 
 
 ---

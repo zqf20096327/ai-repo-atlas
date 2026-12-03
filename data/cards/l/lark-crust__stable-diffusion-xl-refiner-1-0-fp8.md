@@ -1,6 +1,6 @@
 # lark-crust/stable-diffusion-xl-refiner-1-0-fp8
 
-⭐ 214 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lark-crust/stable-diffusion-xl-refiner-1-0-fp8) · 个人维护 · 中文 README
+⭐ 207 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lark-crust/stable-diffusion-xl-refiner-1-0-fp8) · 个人维护 · 中文 README
 
 **SDXL Refiner 1.0 的 Windows x64 便携版整合包，本地运行图像精修**
 
@@ -39,6 +39,18 @@
 
 > L13: **stable-diffusion-xl-refiner-1.0** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundl
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lark-crust/stable-diffusion-xl-refiner-1-0-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 206 --> 215
+    line [214, 207]
+```
+
+2026-12-02 214 → 2026-12-03 207（-7）
 
 
 ---

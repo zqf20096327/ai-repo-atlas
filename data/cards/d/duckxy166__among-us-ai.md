@@ -1,6 +1,6 @@
 # duckxy166/among-us-ai
 
-⭐ 25 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/duckxy166/among-us-ai) · [官网](https://www.youtube.com/@LDuckxy) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/duckxy166/among-us-ai) · [官网](https://www.youtube.com/@LDuckxy) · 个人维护 · 中文 README
 
 **让多个 LLM 互相对战 Among Us 社交推理游戏的竞技场**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "duckxy166/among-us-ai 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-03"]
     y-axis "stars" 1 --> 27
     line [3, 9, 12, 14, 17, 19, 21, 23, 25, 25]
 ```
 
-2026-11-10 3 → 2026-12-02 25（+22）
+2026-11-10 3 → 2026-12-03 25（+22）
 
 
 ---

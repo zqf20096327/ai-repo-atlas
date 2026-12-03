@@ -45,12 +45,12 @@ Browserbase 官方维护的 Ruby 3.2.0+ 库，通过 REST API 访问 Stagehand A
 ```mermaid
 xychart-beta
     title "browserbase/stagehand-ruby 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

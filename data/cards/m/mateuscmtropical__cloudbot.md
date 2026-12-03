@@ -1,6 +1,6 @@
 # mateuscmtropical/cloudbot
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/mateuscmtropical/cloudbot) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mateuscmtropical/cloudbot) · 个人维护
 
 **VPS 上的常驻 AI 同事：托管各家 AI CLI 替你干活**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mateuscmtropical/cloudbot 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-12-03"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-08 4 → 2026-12-02 4（+0）
+2026-11-08 4 → 2026-12-03 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hust-open-atom-club/oh-dsh
 
-⭐ 326 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/hust-open-atom-club/oh-dsh) · [官网](https://dsh.openatom.club/) · 组织维护 · 中文 README
+⭐ 327 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/hust-open-atom-club/oh-dsh) · [官网](https://dsh.openatom.club/) · 组织维护 · 中文 README
 
 **DSH runtime 发行版：Desktop/Web/TUI 三端本地 AI 开发工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hust-open-atom-club/oh-dsh 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 321 --> 327
-    line [323, 324, 322, 324, 325, 324, 326, 326]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 321 --> 328
+    line [323, 324, 322, 324, 325, 324, 326, 327]
 ```
 
-2026-10-30 323 → 2026-12-02 326（+3）
+2026-10-31 323 → 2026-12-03 327（+4）
 
 
 ---

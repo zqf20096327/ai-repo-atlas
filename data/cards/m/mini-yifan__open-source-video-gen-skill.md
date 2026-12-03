@@ -1,6 +1,6 @@
 # mini-yifan/open-source-video-gen-skill
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/mini-yifan/open-source-video-gen-skill) · 个人维护 · 中文 README
+⭐ 45 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/mini-yifan/open-source-video-gen-skill) · 个人维护 · 中文 README
 
 **给创作者：一句话想法经 Agent 技能集自动生成成片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mini-yifan/open-source-video-gen-skill 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 38 --> 45
-    line [40, 39, 40, 41, 42, 43, 44, 44]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-11-22", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 38 --> 46
+    line [40, 39, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-10-30 40 → 2026-12-02 44（+4）
+2026-10-31 40 → 2026-12-03 45（+5）
 
 
 ---

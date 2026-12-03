@@ -1,6 +1,6 @@
 # NeuroDiffGym/neurodiffeq
 
-⭐ 794 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/NeuroDiffGym/neurodiffeq) · [官网](http://pypi.org/project/neurodiffeq/) · 组织维护
+⭐ 793 · Python · MIT · 推送 2026-04-22 · [GitHub](https://github.com/NeuroDiffGym/neurodiffeq) · [官网](http://pypi.org/project/neurodiffeq/) · 组织维护
 
 **用神经网络求解微分方程的 PyTorch 库，供科研计算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeuroDiffGym/neurodiffeq 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 789 --> 795
-    line [790, 791, 790, 791, 792, 791, 790, 793, 794]
+    line [791, 790, 791, 792, 791, 790, 793, 794, 793]
 ```
 
-2026-10-30 790 → 2026-12-02 794（+4）
+2026-10-31 791 → 2026-12-03 793（+2）
 
 
 ---

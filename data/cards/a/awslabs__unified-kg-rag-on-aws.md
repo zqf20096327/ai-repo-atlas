@@ -1,6 +1,6 @@
 # awslabs/unified-kg-rag-on-aws
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护 · 中文 README
 
 **AWS 原生知识图谱 RAG 框架，统一 GraphRAG 与 LightRAG 两种检索方法**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awslabs/unified-kg-rag-on-aws 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-02"]
+    title "awslabs/unified-kg-rag-on-aws 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 35 --> 43
-    line [37, 36, 39, 40, 41, 42]
+    line [37, 36, 39, 40, 41, 42, 42]
 ```
 
-2026-10-30 37 → 2026-12-02 42（+5）
+2026-10-31 37 → 2026-12-03 42（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # ojspace/md-anything
 
-⭐ 51 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ojspace/md-anything) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ojspace/md-anything) · 个人维护
 
 **本地优先的文件转 Markdown CLI + MCP 服务器，供 agent 摄取文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ojspace/md-anything 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 48 --> 52
-    line [49, 50, 51, 51]
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 48 --> 53
+    line [49, 50, 51, 52]
 ```
 
-2026-10-30 49 → 2026-12-02 51（+2）
+2026-10-31 49 → 2026-12-03 52（+3）
 
 
 ---

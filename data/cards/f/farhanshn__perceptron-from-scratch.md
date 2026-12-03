@@ -1,6 +1,6 @@
 # farhanshn/perceptron-from-scratch
 
-⭐ 57 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/farhanshn/perceptron-from-scratch) · 个人维护
+⭐ 59 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/farhanshn/perceptron-from-scratch) · 个人维护
 
 **纯 Python 从零实现感知算法并与 scikit-learn 对比**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "farhanshn/perceptron-from-scratch 星数(近 6 点)"
-    x-axis ["2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 0 --> 62
-    line [4, 45, 47, 53, 55, 57]
+    title "farhanshn/perceptron-from-scratch 星数(近 7 点)"
+    x-axis ["2026-11-19", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 64
+    line [4, 45, 47, 53, 55, 57, 59]
 ```
 
-2026-11-19 4 → 2026-12-02 57（+53）
+2026-11-19 4 → 2026-12-03 59（+55）
 
 
 ---

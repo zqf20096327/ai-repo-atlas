@@ -1,6 +1,6 @@
 # MichaelAcostaDev/Lectoriia
 
-⭐ 4 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/MichaelAcostaDev/Lectoriia) · [官网](https://lectoriia.vercel.app) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/MichaelAcostaDev/Lectoriia) · [官网](https://lectoriia.vercel.app) · 个人维护
 
 **无需外部 AI 的 PDF/文本阅读分析 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MichaelAcostaDev/Lectoriia 星数(近 5 点)"
-    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-14", "2026-11-25", "2026-12-03"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5, 4, 4]
+    line [3, 4, 5, 4, 3]
 ```
 
-2026-11-10 3 → 2026-12-02 4（+1）
+2026-11-10 3 → 2026-12-03 3（+0）
 
 
 ---

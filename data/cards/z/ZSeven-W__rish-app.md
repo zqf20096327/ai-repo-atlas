@@ -1,6 +1,6 @@
 # ZSeven-W/rish-app
 
-⭐ 163 · Objective-C++ · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ZSeven-W/rish-app) · 个人维护 · 中文 README
+⭐ 164 · Objective-C++ · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ZSeven-W/rish-app) · 个人维护 · 中文 README
 
 **iOS/Android 本地优先移动 AI agent 应用：对话+工作区**
 
@@ -46,12 +46,12 @@ Rish 是一个实验性原生移动应用，提供对话与本地工作区：Rus
 ```mermaid
 xychart-beta
     title "ZSeven-W/rish-app 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 160 --> 164
-    line [162, 161, 163, 163]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 160 --> 165
+    line [162, 161, 163, 164]
 ```
 
-2026-10-30 162 → 2026-12-02 163（+1）
+2026-10-31 162 → 2026-12-03 164（+2）
 
 
 ---

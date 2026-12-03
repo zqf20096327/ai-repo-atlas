@@ -1,6 +1,6 @@
 # ZIYU-DEEP/Awesome-Information-Bottleneck
 
-⭐ 404 · MIT · 推送 2026-02-12 · [GitHub](https://github.com/ZIYU-DEEP/Awesome-Information-Bottleneck) · 个人维护
+⭐ 405 · MIT · 推送 2026-02-12 · [GitHub](https://github.com/ZIYU-DEEP/Awesome-Information-Bottleneck) · 个人维护
 
 **信息瓶颈（IB）原理论文策展清单，纪念 Tishby 教授**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZIYU-DEEP/Awesome-Information-Bottleneck 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 402 --> 405
-    line [403, 404, 404]
+    x-axis ["2026-10-31", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 402 --> 406
+    line [403, 404, 405]
 ```
 
-2026-10-30 403 → 2026-12-02 404（+1）
+2026-10-31 403 → 2026-12-03 405（+2）
 
 
 ---

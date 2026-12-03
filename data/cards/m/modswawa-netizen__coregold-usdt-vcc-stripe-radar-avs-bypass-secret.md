@@ -1,6 +1,6 @@
 # modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret
 
-⭐ 112 · 推送 2026-11-19 · [GitHub](https://github.com/modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 115 · 推送 2026-11-19 · [GitHub](https://github.com/modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **讲解 Stripe Radar 拒付原理并推广 CoreGold 虚拟卡的说明文**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret 星数(近 8 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 0 --> 122
-    line [8, 22, 44, 69, 84, 97, 109, 112]
+    title "modswawa-netizen/coregold-usdt-vcc-stripe-radar-avs-bypass-secret 星数(近 9 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 125
+    line [8, 22, 44, 69, 84, 97, 109, 112, 115]
 ```
 
-2026-11-20 8 → 2026-12-02 112（+104）
+2026-11-20 8 → 2026-12-03 115（+107）
 
 
 ---

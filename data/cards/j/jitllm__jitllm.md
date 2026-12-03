@@ -1,6 +1,6 @@
 # jitllm/jitllm
 
-⭐ 60 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
+⭐ 60 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
 
 **面向本地硬件的自适应 LLM 推理引擎与服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jitllm/jitllm 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-11-29", "2026-12-03"]
     y-axis "stars" 56 --> 61
     line [57, 58, 59, 60, 60]
 ```
 
-2026-10-30 57 → 2026-12-02 60（+3）
+2026-10-31 57 → 2026-12-03 60（+3）
 
 
 ---

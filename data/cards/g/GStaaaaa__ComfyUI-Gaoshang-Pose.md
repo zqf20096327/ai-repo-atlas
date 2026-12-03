@@ -1,6 +1,6 @@
 # GStaaaaa/ComfyUI-Gaoshang-Pose
 
-⭐ 25 · JavaScript · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/GStaaaaa/ComfyUI-Gaoshang-Pose) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/GStaaaaa/ComfyUI-Gaoshang-Pose) · 个人维护 · 中文 README
 
 **ComfyUI 多人姿势编辑器节点：1–9 人独立摆姿接入 Qwen 图像编辑**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点，提供最多 9 人的独立姿势编辑器：彩色编
 ```mermaid
 xychart-beta
     title "GStaaaaa/ComfyUI-Gaoshang-Pose 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 21 --> 26
-    line [22, 24, 25, 25]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 21 --> 27
+    line [22, 24, 25, 26]
 ```
 
-2026-10-30 22 → 2026-12-02 25（+3）
+2026-10-31 22 → 2026-12-03 26（+4）
 
 
 ---

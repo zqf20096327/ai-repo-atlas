@@ -46,12 +46,12 @@ Cyber 是一个基于 Cosmos SDK/CosmWasm 技术栈的区块链协议节点（Ru
 ```mermaid
 xychart-beta
     title "cyberia-to/cyber 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-10-30 54 → 2026-12-02 54（+0）
+2026-10-31 54 → 2026-12-03 54（+0）
 
 
 ---

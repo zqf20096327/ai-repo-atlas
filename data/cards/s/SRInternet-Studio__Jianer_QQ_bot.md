@@ -1,6 +1,6 @@
 # SRInternet-Studio/Jianer_QQ_bot
 
-⭐ 143 · Python · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/SRInternet-Studio/Jianer_QQ_bot) · 组织维护 · 中文 README
+⭐ 144 · Python · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/SRInternet-Studio/Jianer_QQ_bot) · 组织维护 · 中文 README
 
 **基于 OneBot v11 的 QQ 群机器人：多模型 AI 对话与群管娱乐**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SRInternet-Studio/Jianer_QQ_bot 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-23", "2026-12-02"]
+    title "SRInternet-Studio/Jianer_QQ_bot 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-23", "2026-12-03"]
     y-axis "stars" 138 --> 145
-    line [140, 141, 139, 143, 144, 143, 143]
+    line [141, 139, 143, 144, 143, 144]
 ```
 
-2026-10-30 140 → 2026-12-02 143（+3）
+2026-10-31 141 → 2026-12-03 144（+3）
 
 
 ---

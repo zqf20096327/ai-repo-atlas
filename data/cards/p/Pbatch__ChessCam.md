@@ -1,6 +1,6 @@
 # Pbatch/ChessCam
 
-⭐ 272 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
+⭐ 273 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
 
 **用手机摄像头替代国际象棋电子棋盘、直播记谱的应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Pbatch/ChessCam 星数(近 6 点)"
-    x-axis ["2026-11-12", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 269 --> 273
-    line [270, 271, 270, 271, 272, 272]
+    x-axis ["2026-11-12", "2026-11-18", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 269 --> 274
+    line [270, 271, 270, 271, 272, 273]
 ```
 
-2026-11-12 270 → 2026-12-02 272（+2）
+2026-11-12 270 → 2026-12-03 273（+3）
 
 
 ---

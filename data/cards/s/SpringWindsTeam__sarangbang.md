@@ -1,6 +1,6 @@
 # SpringWindsTeam/sarangbang
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/SpringWindsTeam/sarangbang) · [官网](https://pypi.org/project/sarangbang/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SpringWindsTeam/sarangbang) · [官网](https://pypi.org/project/sarangbang/) · 组织维护
 
 **面向研究者的韩语群聊 LLM 舆论模拟引擎**
 
@@ -46,12 +46,12 @@ Python 库与 CLI 工具，模拟虚拟市民在韩语小群聊中就政策、�
 ```mermaid
 xychart-beta
     title "SpringWindsTeam/sarangbang 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-28 11 → 2026-12-02 11（+0）
+2026-10-29 11 → 2026-12-03 11（+0）
 
 
 ---

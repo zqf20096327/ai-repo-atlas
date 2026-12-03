@@ -1,6 +1,6 @@
 # AssafWoo/homebrew-pandafilter
 
-⭐ 102 · Rust · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AssafWoo/homebrew-pandafilter) · [官网](https://assafwoo.github.io/homebrew-pandafilter/) · 个人维护
+⭐ 103 · Rust · MIT · 推送 2026-06-12 · [GitHub](https://github.com/AssafWoo/homebrew-pandafilter) · [官网](https://assafwoo.github.io/homebrew-pandafilter/) · 个人维护
 
 **AI 编码 agent 的上下文过滤层：压缩命令输出、降低 token 消耗**
 
@@ -50,12 +50,12 @@
 ```mermaid
 xychart-beta
     title "AssafWoo/homebrew-pandafilter 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 100 --> 103
-    line [101, 102, 102]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 100 --> 104
+    line [101, 102, 103]
 ```
 
-2026-10-30 101 → 2026-12-02 102（+1）
+2026-10-31 101 → 2026-12-03 103（+2）
 
 
 ---

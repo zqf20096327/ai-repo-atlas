@@ -1,6 +1,6 @@
 # DaraSingh1998/foretype
 
-⭐ 4 · Swift · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/DaraSingh1998/foretype) · 个人维护
+⭐ 5 · Swift · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/DaraSingh1998/foretype) · 个人维护
 
 **macOS 全局内联自动补全工具：本地 LLM 帮你少打字**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DaraSingh1998/foretype 星数(近 3 点)"
-    x-axis ["2026-11-12", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-12", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-12 3 → 2026-12-02 4（+1）
+2026-11-12 3 → 2026-12-03 5（+2）
 
 
 ---

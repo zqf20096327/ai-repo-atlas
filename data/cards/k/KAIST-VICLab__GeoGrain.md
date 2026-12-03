@@ -1,6 +1,6 @@
 # KAIST-VICLab/GeoGrain
 
-⭐ 11 · 推送 2026-12-01 · [GitHub](https://github.com/KAIST-VICLab/GeoGrain) · [官网](https://kaist-viclab.github.io/GeoGrain_site) · 组织维护
+⭐ 11 · 推送 2026-12-02 · [GitHub](https://github.com/KAIST-VICLab/GeoGrain) · [官网](https://kaist-viclab.github.io/GeoGrain_site) · 组织维护
 
 **面向遥感小目标的粒度感知布局生成图像的论文代码仓库**
 
@@ -45,13 +45,13 @@ KAIST VICLab 的 GeoGrain 论文官方实现仓库，提出一个面向遥感影
 
 ```mermaid
 xychart-beta
-    title "KAIST-VICLab/GeoGrain 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    title "KAIST-VICLab/GeoGrain 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-27 10 → 2026-12-02 11（+1）
+2026-11-27 10 → 2026-12-03 11（+1）
 
 
 ---

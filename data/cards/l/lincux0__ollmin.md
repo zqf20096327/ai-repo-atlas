@@ -1,6 +1,6 @@
 # lincux0/ollmin
 
-⭐ 10 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/lincux0/ollmin) · 个人维护 · 中文 README
+⭐ 10 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lincux0/ollmin) · 个人维护 · 中文 README
 
 **面向低端 PC 的轻量 Ollama 桌面客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lincux0/ollmin 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

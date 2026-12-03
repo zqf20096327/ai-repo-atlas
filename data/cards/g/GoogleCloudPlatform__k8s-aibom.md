@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/k8s-aibom
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
+⭐ 78 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
 
 **为 Kubernetes AI 工作负载自动生成带证据的 ML-BOM 清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/k8s-aibom 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 55 --> 79
-    line [62, 63, 57, 67, 68, 69, 70, 73, 74, 75, 76, 77, 77]
+    title "GoogleCloudPlatform/k8s-aibom 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-23", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 55 --> 80
+    line [63, 57, 67, 68, 69, 70, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-10-30 62 → 2026-12-02 77（+15）
+2026-10-31 63 → 2026-12-03 78（+15）
 
 
 ---

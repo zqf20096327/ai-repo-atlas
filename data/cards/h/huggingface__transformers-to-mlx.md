@@ -1,6 +1,6 @@
 # huggingface/transformers-to-mlx
 
-⭐ 51 · Python · 推送 2026-06-16 · [GitHub](https://github.com/huggingface/transformers-to-mlx) · 组织维护
+⭐ 52 · Python · 推送 2026-06-16 · [GitHub](https://github.com/huggingface/transformers-to-mlx) · 组织维护
 
 **将 transformers LLM 架构转换为 MLX 的 Agent Skill**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的 Agent Skill，用于把 transformers 语言模型移植�
 ```mermaid
 xychart-beta
     title "huggingface/transformers-to-mlx 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-10-30 51 → 2026-12-02 51（+0）
+2026-10-31 51 → 2026-12-03 52（+1）
 
 
 ---

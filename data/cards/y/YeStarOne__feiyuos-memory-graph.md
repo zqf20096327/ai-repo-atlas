@@ -1,6 +1,6 @@
 # YeStarOne/feiyuos-memory-graph
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YeStarOne/feiyuos-memory-graph) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/YeStarOne/feiyuos-memory-graph) · 个人维护 · 中文 README
 
 **给 DSH QQ 机器人加会遗忘的长期记忆图谱插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YeStarOne/feiyuos-memory-graph 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-10", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-10 3 → 2026-12-02 3（+0）
+2026-11-10 3 → 2026-12-03 4（+1）
 
 
 ---

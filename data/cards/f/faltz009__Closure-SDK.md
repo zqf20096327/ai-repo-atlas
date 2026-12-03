@@ -1,6 +1,6 @@
 # faltz009/Closure-SDK
 
-⭐ 27 · Rust · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/faltz009/Closure-SDK) · [官网](https://faltz009.github.io/Closure-SDK/) · 个人维护
+⭐ 28 · Rust · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/faltz009/Closure-SDK) · [官网](https://faltz009.github.io/Closure-SDK/) · 个人维护
 
 **用四元数旋转几何比对两条记录流，找出缺失/移动/变更**
 
@@ -45,12 +45,12 @@ Rust 编写的流对账 SDK 与 CLI：将每条记录映射为单位四元数，
 ```mermaid
 xychart-beta
     title "faltz009/Closure-SDK 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-10-30 27 → 2026-12-02 27（+0）
+2026-10-31 27 → 2026-12-03 28（+1）
 
 
 ---

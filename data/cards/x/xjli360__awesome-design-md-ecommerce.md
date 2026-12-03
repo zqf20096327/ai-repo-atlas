@@ -1,6 +1,6 @@
 # xjli360/awesome-design-md-ecommerce
 
-⭐ 31 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/xjli360/awesome-design-md-ecommerce) · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/xjli360/awesome-design-md-ecommerce) · 组织维护 · 中文 README
 
 **电商品牌 DESIGN.md 设计规范合集，供 AI 编码 agent 构建品牌一致 UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xjli360/awesome-design-md-ecommerce 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 18 --> 32
-    line [19, 22, 24, 25, 26, 27, 28, 29, 31, 31]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-25", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 18 --> 33
+    line [19, 22, 24, 25, 26, 27, 28, 29, 31, 32]
 ```
 
-2026-10-30 19 → 2026-12-02 31（+12）
+2026-10-31 19 → 2026-12-03 32（+13）
 
 
 ---

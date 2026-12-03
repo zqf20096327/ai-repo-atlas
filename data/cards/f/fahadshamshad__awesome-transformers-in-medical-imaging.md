@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fahadshamshad/awesome-transformers-in-medical-imaging 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    title "fahadshamshad/awesome-transformers-in-medical-imaging 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
     y-axis "stars" 1296 --> 1300
-    line [1297, 1298, 1297, 1298, 1299, 1299]
+    line [1298, 1297, 1298, 1299, 1299]
 ```
 
-2026-10-30 1,297 → 2026-12-02 1,299（+2）
+2026-10-31 1,298 → 2026-12-03 1,299（+1）
 
 
 ---

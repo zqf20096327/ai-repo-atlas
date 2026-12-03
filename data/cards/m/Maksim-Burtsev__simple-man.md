@@ -1,6 +1,6 @@
 # Maksim-Burtsev/simple-man
 
-⭐ 11 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Maksim-Burtsev/simple-man) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Maksim-Burtsev/simple-man) · 个人维护
 
 **让编码 agent 少说话多办事的沟通策略技能（agent skill）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Maksim-Burtsev/simple-man 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
+    title "Maksim-Burtsev/simple-man 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-03"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 11, 11]
+    line [12, 11, 12, 11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 12 → 2026-12-03 11（-1）
 
 
 ---

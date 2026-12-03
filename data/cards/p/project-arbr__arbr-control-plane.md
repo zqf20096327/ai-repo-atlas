@@ -1,6 +1,6 @@
 # project-arbr/arbr-control-plane
 
-⭐ 31 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/project-arbr/arbr-control-plane) · [官网](https://projectarbr.org/) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/project-arbr/arbr-control-plane) · [官网](https://projectarbr.org/) · 组织维护
 
 **自托管 LLM 网关与治理控制平面：观测调用、推荐可审批回滚的路由优化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "project-arbr/arbr-control-plane 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-12-02"]
+    title "project-arbr/arbr-control-plane 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31]
+    line [29, 30, 31, 31]
 ```
 
-2026-10-30 29 → 2026-12-02 31（+2）
+2026-10-31 29 → 2026-12-03 31（+2）
 
 
 ---

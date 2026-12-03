@@ -1,6 +1,6 @@
 # vinitshahdeo/awesome-ai-startups-hiring
 
-⭐ 87 · 推送 2026-11-18 · [GitHub](https://github.com/vinitshahdeo/awesome-ai-startups-hiring) · [官网](https://peerlist.io/vinitshahdeo/project/awesome-ai-startups-hiring-in-2026) · 个人维护
+⭐ 88 · 推送 2026-11-18 · [GitHub](https://github.com/vinitshahdeo/awesome-ai-startups-hiring) · [官网](https://peerlist.io/vinitshahdeo/project/awesome-ai-startups-hiring-in-2026) · 个人维护
 
 **求职者视角的 AI 创业公司招聘清单（含融资与分类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vinitshahdeo/awesome-ai-startups-hiring 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 77 --> 88
-    line [80, 81, 82, 78, 86, 87, 87]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 77 --> 89
+    line [80, 81, 82, 78, 86, 87, 88]
 ```
 
-2026-10-30 80 → 2026-12-02 87（+7）
+2026-10-31 80 → 2026-12-03 88（+8）
 
 
 ---

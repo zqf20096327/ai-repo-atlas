@@ -1,6 +1,6 @@
 # Boom-Vitt/data-factory
 
-⭐ 8 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Boom-Vitt/data-factory) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Boom-Vitt/data-factory) · 个人维护
 
 **把多个 AI Agent 对话汇总为本地 JSONL 库，供搜索与微调**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Boom-Vitt/data-factory 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
+    title "Boom-Vitt/data-factory 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 9
-    line [3, 5, 7, 8]
+    line [3, 5, 7, 8, 8]
 ```
 
-2026-11-26 3 → 2026-12-02 8（+5）
+2026-11-26 3 → 2026-12-03 8（+5）
 
 
 ---

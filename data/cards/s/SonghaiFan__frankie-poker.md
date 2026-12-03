@@ -1,6 +1,6 @@
 # SonghaiFan/frankie-poker
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/SonghaiFan/frankie-poker) · [官网](https://songhaifan.github.io/frankie-poker/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/SonghaiFan/frankie-poker) · [官网](https://songhaifan.github.io/frankie-poker/) · 个人维护 · 中文 README
 
 **与 LLM 对打德州扑克的开源网页游乐场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SonghaiFan/frankie-poker 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 12 --> 16
     line [14, 13, 15, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 15（+1）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

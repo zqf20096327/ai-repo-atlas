@@ -1,6 +1,6 @@
 # abhinavsaini1/grand-tour-codebase-walkthrough
 
-⭐ 212 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) · 个人维护
+⭐ 163 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) · 个人维护
 
 **开发者的代码库交互式架构讲解与验证问答工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abhinavsaini1/grand-tour-codebase-walkthrough 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
     y-axis "stars" 0 --> 231
-    line [17, 212, 212]
+    line [17, 212, 163]
 ```
 
-2026-11-28 17 → 2026-12-02 212（+195）
+2026-11-28 17 → 2026-12-03 163（+146）
 
 
 ---

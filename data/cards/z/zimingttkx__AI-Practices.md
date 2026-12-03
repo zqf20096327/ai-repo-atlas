@@ -1,6 +1,6 @@
 # zimingttkx/AI-Practices
 
-⭐ 436 · Jupyter Notebook · MIT · 推送 2026-11-30 · [GitHub](https://github.com/zimingttkx/AI-Practices) · [官网](https://zimingttkx.github.io/AI-Practices/) · 个人维护 · 中文 README
+⭐ 457 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zimingttkx/AI-Practices) · [官网](https://zimingttkx.github.io/AI-Practices/) · 个人维护 · 中文 README
 
 **机器学习与深度学习系统化实战教程库（14 模块）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zimingttkx/AI-Practices 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 434 --> 451
-    line [450, 449, 435, 437, 439, 438, 435, 436, 436]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 433 --> 459
+    line [450, 449, 435, 437, 439, 438, 435, 436, 457]
 ```
 
-2026-10-30 450 → 2026-12-02 436（-14）
+2026-10-31 450 → 2026-12-03 457（+7）
 
 
 ---

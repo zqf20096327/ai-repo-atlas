@@ -1,6 +1,6 @@
 # nagisanzenin/nonhuman
 
-⭐ 111 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
+⭐ 138 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 组织维护
 
 **为编码 Agent 提供的 700-token 节省 token 模式技能**
 
@@ -40,6 +40,18 @@
 > L3: **Agent-first coding mode. One 700-token skill for any coding agent.**
 > L39: Agent-written code is increasingly read only by agents. Comments, padding, narration, and extra round-trips serve a
 > L45: |**01**|**Fewer calls**|Batch independent tool calls; read targeted ranges once; one edit per file; verify once; ch
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nagisanzenin/nonhuman 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 109 --> 140
+    line [111, 138]
+```
+
+2026-12-02 111 → 2026-12-03 138（+27）
 
 
 ---

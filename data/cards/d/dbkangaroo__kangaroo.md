@@ -1,6 +1,6 @@
 # dbkangaroo/kangaroo
 
-⭐ 519 · TSQL · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/dbkangaroo/kangaroo) · [官网](https://www.datatable.online/?from=github) · 组织维护 · 中文 README
+⭐ 518 · TSQL · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/dbkangaroo/kangaroo) · [官网](https://www.datatable.online/?from=github) · 组织维护 · 中文 README
 
 **面向多种数据库的 AI 增强型 SQL 客户端与管理工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dbkangaroo/kangaroo 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    title "dbkangaroo/kangaroo 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02", "2026-12-03"]
     y-axis "stars" 515 --> 520
-    line [518, 516, 519, 518, 519]
+    line [518, 516, 519, 518, 519, 518]
 ```
 
-2026-10-30 518 → 2026-12-02 519（+1）
+2026-10-31 518 → 2026-12-03 518（+0）
 
 
 ---

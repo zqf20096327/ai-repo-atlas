@@ -1,6 +1,6 @@
 # hoxo-m/densratio_py
 
-⭐ 135 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/hoxo-m/densratio_py) · [官网](https://github.com/hoxo-m/densratio_py) · 组织维护
+⭐ 136 · Python · MIT · 推送 2026-05-05 · [GitHub](https://github.com/hoxo-m/densratio_py) · [官网](https://github.com/hoxo-m/densratio_py) · 组织维护
 
 **密度比估计 Python 库：从两组样本估计 p(x)/q(x)**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoxo-m/densratio_py 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 134 --> 136
-    line [135, 135]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 134 --> 137
+    line [135, 136]
 ```
 
-2026-10-30 135 → 2026-12-02 135（+0）
+2026-10-31 135 → 2026-12-03 136（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pytorch/gloo
 
-⭐ 1,469 · C++ · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/pytorch/gloo) · [官网](https://pytorch.org/docs/stable/distributed.html) · 组织维护
+⭐ 1,469 · C++ · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/pytorch/gloo) · [官网](https://pytorch.org/docs/stable/distributed.html) · 组织维护
 
 **面向多机训练的集合通信库：提供 barrier/broadcast/allreduce 等原语**
 
@@ -45,13 +45,13 @@ Gloo 是用于机器学习多机训练的集合通信库，提供 barrier、broa
 
 ```mermaid
 xychart-beta
-    title "pytorch/gloo 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-02"]
+    title "pytorch/gloo 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-18", "2026-11-19", "2026-11-21", "2026-12-03"]
     y-axis "stars" 1458 --> 1470
-    line [1462, 1463, 1459, 1464, 1465, 1466, 1467, 1468, 1469, 1469]
+    line [1463, 1459, 1464, 1465, 1466, 1467, 1468, 1469, 1469]
 ```
 
-2026-10-30 1,462 → 2026-12-02 1,469（+7）
+2026-10-31 1,463 → 2026-12-03 1,469（+6）
 
 
 ---

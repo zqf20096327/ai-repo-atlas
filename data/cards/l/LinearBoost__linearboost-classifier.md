@@ -1,6 +1,6 @@
 # LinearBoost/linearboost-classifier
 
-⭐ 230 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/LinearBoost/linearboost-classifier) · 个人维护
+⭐ 231 · Jupyter Notebook · MIT · 推送 2026-11-22 · [GitHub](https://github.com/LinearBoost/linearboost-classifier) · 个人维护
 
 **基于 SEFR 线性分类器的快速 boosting 分类 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LinearBoost/linearboost-classifier 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-12-03"]
     y-axis "stars" 229 --> 232
-    line [231, 230, 230]
+    line [231, 230, 231]
 ```
 
-2026-10-30 231 → 2026-12-02 230（-1）
+2026-10-31 231 → 2026-12-03 231（+0）
 
 
 ---

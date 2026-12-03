@@ -1,6 +1,6 @@
 # Anil-matcha/open-grok-bot
 
-⭐ 27 · Python · 推送 2026-09-20 · [GitHub](https://github.com/Anil-matcha/open-grok-bot) · 个人维护
+⭐ 28 · Python · 推送 2026-09-20 · [GitHub](https://github.com/Anil-matcha/open-grok-bot) · 个人维护
 
 **本地优先的 AI agent 工作区：bot 人设聊天+审批式工具与电脑操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/open-grok-bot 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 14 --> 28
-    line [15, 18, 22, 23, 24, 25, 26, 27]
+    title "Anil-matcha/open-grok-bot 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 14 --> 29
+    line [15, 18, 22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-10-30 15 → 2026-12-02 27（+12）
+2026-10-31 15 → 2026-12-03 28（+13）
 
 
 ---

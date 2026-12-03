@@ -1,6 +1,6 @@
 # LeonKohli/copy4ai
 
-⭐ 52 · JavaScript · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/LeonKohli/copy4ai) · [官网](https://copy4ai.dev) · 个人维护
+⭐ 53 · JavaScript · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/LeonKohli/copy4ai) · [官网](https://copy4ai.dev) · 个人维护
 
 **VS Code 扩展：把选中文件与项目树复制成可粘贴给 LLM 的内容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LeonKohli/copy4ai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 48 --> 53
-    line [49, 50, 51, 52, 52]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-22", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 48 --> 54
+    line [49, 50, 51, 52, 53]
 ```
 
-2026-10-30 49 → 2026-12-02 52（+3）
+2026-10-31 49 → 2026-12-03 53（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-video-motion
 
-⭐ 8 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-video-motion) · 个人维护
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/wonseokjung/connect-ai-video-motion) · [官网](https://wonseokjung.github.io/connect-ai-video-motion/) · 个人维护
 
 **给编码 Agent 的视频动效技能包：在人像视频上叠加动态图形**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wonseokjung/connect-ai-video-motion 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02"]
+    title "wonseokjung/connect-ai-video-motion 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-11-26 5 → 2026-12-02 8（+3）
+2026-11-26 5 → 2026-12-03 8（+3）
 
 
 ---

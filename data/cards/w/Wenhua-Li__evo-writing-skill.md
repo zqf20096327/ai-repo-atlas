@@ -1,6 +1,6 @@
 # Wenhua-Li/evo-writing-skill
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Wenhua-Li/evo-writing-skill) · [官网](https://wenhua-li.github.io/evo-writing-skill/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Wenhua-Li/evo-writing-skill) · [官网](https://wenhua-li.github.io/evo-writing-skill/) · 个人维护 · 中文 README
 
 **进化计算论文写作的 Agent 技能：去除 AI 腔与防御性表述**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wenhua-Li/evo-writing-skill 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-23", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-23 3 → 2026-12-02 3（+0）
+2026-11-23 3 → 2026-12-03 4（+1）
 
 
 ---

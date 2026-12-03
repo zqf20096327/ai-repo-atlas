@@ -1,6 +1,6 @@
 # manycore-research/ComfyUI-Lux3D
 
-⭐ 151 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/manycore-research/ComfyUI-Lux3D) · 组织维护 · 中文 README
+⭐ 152 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/manycore-research/ComfyUI-Lux3D) · 组织维护 · 中文 README
 
 **为 ComfyUI 用户提供图/文生 3D 与 3D 后处理的节点扩展**
 
@@ -46,12 +46,12 @@ ComfyUI 扩展，通过调用 Lux3D 云服务，在工作流中把文本描述�
 ```mermaid
 xychart-beta
     title "manycore-research/ComfyUI-Lux3D 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 134 --> 152
-    line [135, 145, 149, 150, 151, 151]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 134 --> 153
+    line [135, 145, 149, 150, 151, 152]
 ```
 
-2026-10-30 135 → 2026-12-02 151（+16）
+2026-10-31 135 → 2026-12-03 152（+17）
 
 
 ---

@@ -38,6 +38,18 @@ Russell 与 Norvig《人工智能：一种现代方法》教材的早期网页�
 > L3: Web links of the early 2000s for the book *Artificial Intelligence: A Modern Approach*.
 > L5: The file links.txt is a list of web links that we recommended, back in the early 2000s. We are no longer maintaining
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aimacode/old-links 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-02 44 → 2026-12-03 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `7a1cd145ae02` · [字段定义](../../DATASET.md)*

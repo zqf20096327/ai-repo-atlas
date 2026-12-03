@@ -1,6 +1,6 @@
 # hazelhu644-collab/tiktok-creator-sop-tool
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/hazelhu644-collab/tiktok-creator-sop-tool) · [官网](https://tiktok-creator-sop-tool.vercel.app) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-09-14 · [GitHub](https://github.com/hazelhu644-collab/tiktok-creator-sop-tool) · [官网](https://tiktok-creator-sop-tool.vercel.app) · 个人维护 · 中文 README
 
 **给 TikTok Shop 卖家做达人建联与跟进管理的 SOP 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hazelhu644-collab/tiktok-creator-sop-tool 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-02 10（+0）
+2026-11-26 10 → 2026-12-03 11（+1）
 
 
 ---

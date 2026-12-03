@@ -1,6 +1,6 @@
 # relatehq/relate
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/relatehq/relate) · [官网](https://relatehq.dev) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/relatehq/relate) · [官网](https://relatehq.dev) · 组织维护
 
 **TypeScript 业务数据建模库：带权限与证据的统一读取 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "relatehq/relate 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "relatehq/relate 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 15 --> 22
-    line [17, 19, 16, 21, 21]
+    line [19, 16, 21, 21]
 ```
 
-2026-10-30 17 → 2026-12-02 21（+4）
+2026-10-31 19 → 2026-12-03 21（+2）
 
 
 ---

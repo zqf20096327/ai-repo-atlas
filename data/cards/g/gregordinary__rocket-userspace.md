@@ -1,6 +1,6 @@
 # gregordinary/rocket-userspace
 
-⭐ 25 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gregordinary/rocket-userspace) · 个人维护
+⭐ 25 · C · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gregordinary/rocket-userspace) · 个人维护
 
 **面向 Rockchip NPU 的用户态驱动与 matmul/算子库（RK3588/RK3576）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gregordinary/rocket-userspace 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-12-03"]
     y-axis "stars" 20 --> 26
     line [23, 21, 23, 24, 25, 25]
 ```
 
-2026-10-30 23 → 2026-12-02 25（+2）
+2026-10-31 23 → 2026-12-03 25（+2）
 
 
 ---

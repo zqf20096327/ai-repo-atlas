@@ -1,6 +1,6 @@
 # tuxevil/tuxevil-rotator
 
-⭐ 86 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
 **面向非技术用户的多供应商多账号 LLM 本地代理网关**
 
@@ -46,12 +46,12 @@ OpenAI 兼容的本地网关，将 Google Antigravity、Ollama Cloud、OpenAI Co
 ```mermaid
 xychart-beta
     title "tuxevil/tuxevil-rotator 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 78 --> 87
-    line [80, 79, 81, 82, 83, 82, 84, 85, 86, 86]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 78 --> 88
+    line [80, 79, 81, 82, 83, 82, 84, 85, 86, 87]
 ```
 
-2026-10-30 80 → 2026-12-02 86（+6）
+2026-10-31 80 → 2026-12-03 87（+7）
 
 
 ---

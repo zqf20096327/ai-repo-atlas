@@ -1,6 +1,6 @@
 # IndelibleVivi/agent-memory-study
 
-⭐ 33 · Python · 推送 2026-11-13 · [GitHub](https://github.com/IndelibleVivi/agent-memory-study) · [官网](https://indeliblevivi.github.io/agent-memory-study/) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-01 · [GitHub](https://github.com/IndelibleVivi/agent-memory-study) · [官网](https://indeliblevivi.github.io/agent-memory-study/) · 个人维护 · 中文 README
 
 **agent memory 主题的来源链接式研究阅读库（12 文章/27 札记）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IndelibleVivi/agent-memory-study 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-30 33 → 2026-12-02 33（+0）
+2026-10-31 33 → 2026-12-03 33（+0）
 
 
 ---

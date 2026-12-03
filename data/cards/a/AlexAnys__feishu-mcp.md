@@ -1,6 +1,6 @@
 # AlexAnys/feishu-mcp
 
-⭐ 35 · Shell · MIT · 推送 2026-03-31 · [GitHub](https://github.com/AlexAnys/feishu-mcp) · 个人维护 · 中文 README
+⭐ 36 · Shell · MIT · 推送 2026-03-31 · [GitHub](https://github.com/AlexAnys/feishu-mcp) · 个人维护 · 中文 README
 
 **让 AI 助手读写飞书文档/表格/知识库的 MCP 配置与集成指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlexAnys/feishu-mcp 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-10-30 34 → 2026-12-02 35（+1）
+2026-10-31 34 → 2026-12-03 36（+2）
 
 
 ---

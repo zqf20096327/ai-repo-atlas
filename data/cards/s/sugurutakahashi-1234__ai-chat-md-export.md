@@ -1,6 +1,6 @@
 # sugurutakahashi-1234/ai-chat-md-export
 
-⭐ 63 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/sugurutakahashi-1234/ai-chat-md-export) · [官网](https://www.npmjs.com/package/ai-chat-md-export) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sugurutakahashi-1234/ai-chat-md-export) · [官网](https://www.npmjs.com/package/ai-chat-md-export) · 个人维护
 
 **将 ChatGPT/Claude 聊天记录转为 Markdown 的离线 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sugurutakahashi-1234/ai-chat-md-export 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-27", "2026-12-03"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-10-30 62 → 2026-12-02 63（+1）
+2026-10-31 62 → 2026-12-03 63（+1）
 
 
 ---

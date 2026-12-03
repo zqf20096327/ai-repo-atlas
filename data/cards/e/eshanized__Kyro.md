@@ -1,6 +1,6 @@
 # eshanized/Kyro
 
-⭐ 3 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/eshanized/Kyro) · [官网](https://kyro.tonmoyinfrastructure.org/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/eshanized/Kyro) · [官网](https://kyro.tonmoyinfrastructure.org/) · 个人维护
 
 **本地优先的自主桌面 AI Agent，用自然语言操控电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eshanized/Kyro 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-02", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-02 3 → 2026-12-02 3（+0）
+2026-11-02 3 → 2026-12-03 4（+1）
 
 
 ---

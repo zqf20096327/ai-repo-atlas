@@ -1,6 +1,6 @@
 # johnsonlee/graphite
 
-⭐ 79 · Kotlin · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
+⭐ 80 · Kotlin · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
 
 **为 AI agent 提供可查询代码程序图的 MCP 工具**
 
@@ -45,12 +45,12 @@ Graphite 从 JVM/Android 字节码、编译后的 JavaScript 产物及 Swift/Obj
 ```mermaid
 xychart-beta
     title "johnsonlee/graphite 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 9 --> 85
-    line [15, 30, 31, 32, 37, 54, 76, 77, 78, 79, 79]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 9 --> 86
+    line [15, 30, 31, 32, 37, 54, 76, 77, 78, 79, 80]
 ```
 
-2026-10-30 15 → 2026-12-02 79（+64）
+2026-10-31 15 → 2026-12-03 80（+65）
 
 
 ---

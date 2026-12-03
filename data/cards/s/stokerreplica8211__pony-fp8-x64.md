@@ -1,6 +1,6 @@
 # stokerreplica8211/pony-fp8-x64
 
-⭐ 267 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/stokerreplica8211/pony-fp8-x64) · 个人维护 · 中文 README
+⭐ 260 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/stokerreplica8211/pony-fp8-x64) · 个人维护 · 中文 README
 
 **Windows 免安装的 Pony 图像生成整合包：解压即跑 WebUI 与 API**
 
@@ -40,6 +40,18 @@
 > L3: **Pony — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 > L11: **Pony** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton, 
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "stokerreplica8211/pony-fp8-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 259 --> 268
+    line [267, 260]
+```
+
+2026-12-02 267 → 2026-12-03 260（-7）
 
 
 ---

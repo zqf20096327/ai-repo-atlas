@@ -1,6 +1,6 @@
 # knowbel/knowbel-reader
 
-⭐ 5 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/knowbel/knowbel-reader) · [官网](https://knowbel.github.io/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生研读教材与论文的 PDF/EPUB 阅读器，AI 解答绑定原文出处**
 

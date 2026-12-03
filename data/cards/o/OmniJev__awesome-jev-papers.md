@@ -1,6 +1,6 @@
 # OmniJev/awesome-jev-papers
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/OmniJev/awesome-jev-papers) · [官网](https://omnijev.github.io/awesome-jev-papers/) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/OmniJev/awesome-jev-papers) · [官网](https://omnijev.github.io/awesome-jev-papers/) · 组织维护
 
 **围绕 Jev/System One 决策模型的论文清单（228 篇）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OmniJev/awesome-jev-papers 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 6 --> 15
-    line [9, 11, 7, 12, 13, 14, 14]
+    title "OmniJev/awesome-jev-papers 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 6 --> 16
+    line [11, 7, 12, 13, 14, 15]
 ```
 
-2026-10-30 9 → 2026-12-02 14（+5）
+2026-10-31 11 → 2026-12-03 15（+4）
 
 
 ---

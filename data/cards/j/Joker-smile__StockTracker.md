@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Joker-smile/StockTracker 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "Joker-smile/StockTracker 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 33]
 ```
 
-2026-10-30 32 → 2026-12-02 33（+1）
+2026-10-31 32 → 2026-12-03 33（+1）
 
 
 ---

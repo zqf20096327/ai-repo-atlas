@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "searadacunha/STOP-BULLSHITING 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-12-02"]
+    title "searadacunha/STOP-BULLSHITING 星数(近 4 点)"
+    x-axis ["2026-11-13", "2026-11-14", "2026-12-02", "2026-12-03"]
     y-axis "stars" 14 --> 20
-    line [15, 16, 19]
+    line [15, 16, 19, 19]
 ```
 
-2026-11-13 15 → 2026-12-02 19（+4）
+2026-11-13 15 → 2026-12-03 19（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # trademav/ramdeck-core-public
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/trademav/ramdeck-core-public) · [官网](https://ramdeck.com) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/trademav/ramdeck-core-public) · [官网](https://ramdeck.com) · 组织维护
 
 **帮助开发者审计 RAMDeck 节点代理：跨设备池化内存的本地 AI 集群**
 
@@ -45,12 +45,12 @@ RAMDeck 商业产品的公共参考快照（v0.9），包含贡献节点代理�
 ```mermaid
 xychart-beta
     title "trademav/ramdeck-core-public 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-16", "2026-11-29", "2026-12-03"]
     y-axis "stars" 61 --> 73
-    line [67, 62, 69, 70, 71, 72, 71, 71]
+    line [67, 62, 69, 70, 71, 72, 71, 72]
 ```
 
-2026-10-30 67 → 2026-12-02 71（+4）
+2026-10-31 67 → 2026-12-03 72（+5）
 
 
 ---

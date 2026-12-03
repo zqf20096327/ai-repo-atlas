@@ -1,6 +1,6 @@
 # marblebootloader230/f5-tts-portable-x64
 
-⭐ 238 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/marblebootloader230/f5-tts-portable-x64) · 个人维护
+⭐ 228 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/marblebootloader230/f5-tts-portable-x64) · 个人维护
 
 **给 Windows 用户的 F5-TTS 语音合成免配置便携包**
 
@@ -39,6 +39,18 @@
 
 > L13: **F5-TTS** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marblebootloader230/f5-tts-portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 227 --> 239
+    line [238, 228]
+```
+
+2026-12-02 238 → 2026-12-03 228（-10）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/SecRL
 
-⭐ 165 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/microsoft/SecRL) · [官网](https://arxiv.org/abs/2507.14201) · 组织维护
+⭐ 166 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/SecRL) · [官网](https://arxiv.org/abs/2507.14201) · 组织维护
 
 **评测 LLM agent 网络威胁调查能力的基准**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/SecRL 星数(近 9 点)"
-    x-axis ["2026-10-29", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 160 --> 166
-    line [162, 161, 162, 163, 164, 165, 164, 165, 165]
+    title "microsoft/SecRL 星数(近 8 点)"
+    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 160 --> 167
+    line [161, 162, 163, 164, 165, 164, 165, 166]
 ```
 
-2026-10-29 162 → 2026-12-02 165（+3）
+2026-10-30 161 → 2026-12-03 166（+5）
 
 
 ---

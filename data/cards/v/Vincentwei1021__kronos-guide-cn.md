@@ -1,6 +1,6 @@
 # Vincentwei1021/kronos-guide-cn
 
-⭐ 74 · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Vincentwei1021/kronos-guide-cn) · [官网](https://github.com/shiyu-coder/Kronos) · 个人维护 · 中文 README
+⭐ 75 · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Vincentwei1021/kronos-guide-cn) · [官网](https://github.com/shiyu-coder/Kronos) · 个人维护 · 中文 README
 
 **面向中文用户的 Kronos 金融 K 线基础模型实战指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vincentwei1021/kronos-guide-cn 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 64 --> 75
-    line [67, 69, 70, 65, 72, 73, 74, 74]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 64 --> 76
+    line [67, 69, 70, 65, 72, 73, 74, 75]
 ```
 
-2026-10-30 67 → 2026-12-02 74（+7）
+2026-10-31 67 → 2026-12-03 75（+8）
 
 
 ---

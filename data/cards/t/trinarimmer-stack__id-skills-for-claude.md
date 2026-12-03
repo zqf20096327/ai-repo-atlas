@@ -1,6 +1,6 @@
 # trinarimmer-stack/id-skills-for-claude
 
-⭐ 28 · 推送 2026-03-31 · [GitHub](https://github.com/trinarimmer-stack/id-skills-for-claude) · 个人维护
+⭐ 28 · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/trinarimmer-stack/id-skills-for-claude) · 个人维护
 
 **给教学设计者的 Claude 技能文件库，赋予领域思维框架**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "trinarimmer-stack/id-skills-for-claude 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-13", "2026-11-22", "2026-11-26", "2026-12-03"]
     y-axis "stars" 23 --> 29
     line [24, 25, 26, 27, 28, 28]
 ```
 
-2026-10-30 24 → 2026-12-02 28（+4）
+2026-10-31 24 → 2026-12-03 28（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # XimilalaXiang/DeLive
 
-⭐ 264 · TypeScript · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/XimilalaXiang/DeLive) · [官网](https://delive.me) · 个人维护 · 中文 README
+⭐ 263 · TypeScript · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/XimilalaXiang/DeLive) · [官网](https://delive.me) · 个人维护 · 中文 README
 
 **系统音频实时转写与 AI 复核桌面工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "XimilalaXiang/DeLive 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 260 --> 269
-    line [268, 267, 261, 262, 263, 264, 264]
+    title "XimilalaXiang/DeLive 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 260 --> 268
+    line [267, 261, 262, 263, 264, 263]
 ```
 
-2026-10-30 268 → 2026-12-02 264（-4）
+2026-10-31 267 → 2026-12-03 263（-4）
 
 
 ---

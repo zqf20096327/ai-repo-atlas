@@ -1,6 +1,6 @@
 # theyiliang/SciLoam
 
-⭐ 10 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/theyiliang/SciLoam) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/theyiliang/SciLoam) · 个人维护 · 中文 README
 
 **给小型科研团队：带权限、版本与可溯源问答的知识协同工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theyiliang/SciLoam 星数(近 7 点)"
-    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 11
-    line [3, 5, 6, 8, 9, 10, 10]
+    x-axis ["2026-11-20", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 2 --> 15
+    line [3, 5, 6, 8, 9, 10, 14]
 ```
 
-2026-11-20 3 → 2026-12-02 10（+7）
+2026-11-20 3 → 2026-12-03 14（+11）
 
 
 ---

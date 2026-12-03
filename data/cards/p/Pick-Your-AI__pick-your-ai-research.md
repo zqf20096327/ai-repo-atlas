@@ -45,12 +45,12 @@ Pick Your AI 组织的研究工作区：为仿 PCPartPicker 的 AI 系统搭建�
 ```mermaid
 xychart-beta
     title "Pick-Your-AI/pick-your-ai-research 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

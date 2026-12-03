@@ -1,6 +1,6 @@
 # 2Fivers/lastdrop
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/2Fivers/lastdrop) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Windows 11 托盘应用：一键查看各 AI 服务剩余用量**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

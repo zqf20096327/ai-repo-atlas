@@ -1,6 +1,6 @@
 # fikrilal/burnly
 
-⭐ 28 · Rust · 推送 2026-10-12 · [GitHub](https://github.com/fikrilal/burnly) · [官网](https://burnly.dev/) · 个人维护
+⭐ 27 · Rust · 推送 2026-10-12 · [GitHub](https://github.com/fikrilal/burnly) · [官网](https://burnly.dev/) · 个人维护
 
 **本地托盘应用：追踪 AI 编程工具的 token 用量与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fikrilal/burnly 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 26 --> 30
+    line [29, 28, 27]
 ```
 
-2026-10-30 29 → 2026-12-02 28（-1）
+2026-10-31 29 → 2026-12-03 27（-2）
 
 
 ---

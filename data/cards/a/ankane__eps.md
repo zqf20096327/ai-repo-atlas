@@ -1,6 +1,6 @@
 # ankane/eps
 
-⭐ 693 · Ruby · MIT · 推送 2026-10-17 · [GitHub](https://github.com/ankane/eps) · 个人维护
+⭐ 692 · Ruby · MIT · 推送 2026-10-17 · [GitHub](https://github.com/ankane/eps) · 个人维护
 
 **Ruby 机器学习库：快速构建并部署预测模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ankane/eps 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 692 --> 694
-    line [693, 693]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 691 --> 694
+    line [693, 692]
 ```
 
-2026-10-30 693 → 2026-12-02 693（+0）
+2026-10-31 693 → 2026-12-03 692（-1）
 
 
 ---

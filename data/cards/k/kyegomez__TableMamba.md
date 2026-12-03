@@ -1,6 +1,6 @@
 # kyegomez/TableMamba
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/kyegomez/TableMamba) · [官网](https://swarms.ai) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/kyegomez/TableMamba) · [官网](https://swarms.ai) · 个人维护
 
 **基于 Mamba 的序列推荐模型：多兴趣 SSM 头按对数间隔时标编码用户历史**
 
@@ -45,12 +45,12 @@ TableMamba 是 PyTorch 实现的序列推荐模型：以 Mamba 选择性状态�
 ```mermaid
 xychart-beta
     title "kyegomez/TableMamba 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 10（-1）
 
 
 ---

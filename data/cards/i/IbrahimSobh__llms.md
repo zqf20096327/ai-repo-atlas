@@ -1,6 +1,6 @@
 # IbrahimSobh/llms
 
-⭐ 394 · Jupyter Notebook · MIT · 推送 2026-10-08 · [GitHub](https://github.com/IbrahimSobh/llms) · 个人维护
+⭐ 395 · Jupyter Notebook · MIT · 推送 2026-10-08 · [GitHub](https://github.com/IbrahimSobh/llms) · 个人维护
 
 **大语言模型理论教程仓库：从 n-gram 到 Transformer 与实践**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IbrahimSobh/llms 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 393 --> 395
-    line [394, 394]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 393 --> 396
+    line [394, 395]
 ```
 
-2026-10-30 394 → 2026-12-02 394（+0）
+2026-10-31 394 → 2026-12-03 395（+1）
 
 
 ---

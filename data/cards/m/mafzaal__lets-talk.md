@@ -1,6 +1,6 @@
 # mafzaal/lets-talk
 
-⭐ 10 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/mafzaal/lets-talk) · [官网](https://thedataguy.pro/lets-talk/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mafzaal/lets-talk) · [官网](https://thedataguy.pro/lets-talk/) · 个人维护
 
 **为技术博客嵌入 RAG 问答聊天组件的开源项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mafzaal/lets-talk 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-02 10（+0）
+2026-11-26 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nexu-io/sbti-skill
 
-⭐ 32 · JavaScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/nexu-io/sbti-skill) · [官网](https://github.com/nexu-io/nexu) · 组织维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/nexu-io/sbti-skill) · [官网](https://github.com/nexu-io/nexu) · 组织维护 · 中文 README
 
 **给 AI agent 的 SBTI 赛博人格测试技能，30 题出 27 种人格**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nexu-io/sbti-skill 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-10-31", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-10-30 31 → 2026-12-02 32（+1）
+2026-10-31 31 → 2026-12-03 33（+2）
 
 
 ---

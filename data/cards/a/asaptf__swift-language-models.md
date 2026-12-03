@@ -1,6 +1,6 @@
 # asaptf/swift-language-models
 
-⭐ 13 · Swift · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/asaptf/swift-language-models) · [官网](https://www.amazon.com/dp/B0H7BPJLHC) · 个人维护
+⭐ 14 · Swift · Apache-2.0 · 推送 2026-08-11 · [GitHub](https://github.com/asaptf/swift-language-models) · [官网](https://www.amazon.com/dp/B0H7BPJLHC) · 个人维护
 
 **纯 Swift 从零实现语言模型的四部曲教程（n-gram→GPT→RAG）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asaptf/swift-language-models 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 10 --> 14
-    line [12, 11, 12, 13, 13]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 10 --> 15
+    line [12, 11, 12, 13, 14]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 14（+2）
 
 
 ---

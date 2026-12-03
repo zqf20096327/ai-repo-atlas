@@ -1,6 +1,6 @@
 # DrSeedon/orchestra
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/DrSeedon/orchestra) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/DrSeedon/orchestra) · 个人维护
 
 **自托管持久 AI agent 团队管理平台，带任务分解与合并检查**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "DrSeedon/orchestra 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-22", "2026-12-03"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-10-30 21 → 2026-12-02 23（+2）
+2026-10-31 21 → 2026-12-03 23（+2）
 
 
 ---

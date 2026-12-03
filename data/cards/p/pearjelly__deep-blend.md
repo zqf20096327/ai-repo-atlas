@@ -1,6 +1,6 @@
 # pearjelly/deep-blend
 
-⭐ 102 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
+⭐ 102 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
 
 **DSH 插件：在 DeepSeek Harness 内创建并迭代 Blender 产品场景**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pearjelly/deep-blend 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 95 --> 103
     line [102, 96, 102, 102]
 ```
 
-2026-10-30 102 → 2026-12-02 102（+0）
+2026-10-31 102 → 2026-12-03 102（+0）
 
 
 ---

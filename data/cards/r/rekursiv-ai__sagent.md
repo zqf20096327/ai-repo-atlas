@@ -1,6 +1,6 @@
 # rekursiv-ai/sagent
 
-⭐ 84 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/rekursiv-ai/sagent) · [官网](https://rekursiv.ai) · 组织维护
+⭐ 84 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rekursiv-ai/sagent) · [官网](https://rekursiv.ai) · 组织维护
 
 **面向开发者的多提供商 coding-agent CLI 与强类型 Python 库**
 
@@ -47,12 +47,12 @@ sagent 同时提供命令行工具与可导入的 Python 库，用于构建与�
 ```mermaid
 xychart-beta
     title "rekursiv-ai/sagent 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-12-03"]
     y-axis "stars" 82 --> 85
     line [83, 84, 83, 84, 84]
 ```
 
-2026-10-30 83 → 2026-12-02 84（+1）
+2026-10-31 83 → 2026-12-03 84（+1）
 
 
 ---

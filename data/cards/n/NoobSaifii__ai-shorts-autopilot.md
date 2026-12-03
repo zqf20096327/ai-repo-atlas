@@ -46,12 +46,12 @@ Python 编写的短视频自动化流水线：Gemini 生成脚本、Kokoro 神�
 ```mermaid
 xychart-beta
     title "NoobSaifii/ai-shorts-autopilot 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 3（+0）
 
 
 ---

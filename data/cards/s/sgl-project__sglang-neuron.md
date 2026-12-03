@@ -1,6 +1,6 @@
 # sgl-project/sglang-neuron
 
-⭐ 18 · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
+⭐ 19 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
 
 **在 AWS Trainium NeuronCores 上运行 SGLang 的平台插件**
 
@@ -45,12 +45,12 @@ SGLang 的平台插件，使 SGLang 的启动器、调度器与 API 可在 AWS T
 ```mermaid
 xychart-beta
     title "sgl-project/sglang-neuron 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 18, 18]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 18, 19]
 ```
 
-2026-11-13 14 → 2026-12-02 18（+4）
+2026-11-13 14 → 2026-12-03 19（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # aitradingbotspro/ai-automated-trading-bot
 
-⭐ 74 · Python · 推送 2026-03-14 · [GitHub](https://github.com/aitradingbotspro/ai-automated-trading-bot) · 个人维护
+⭐ 73 · Python · 推送 2026-03-14 · [GitHub](https://github.com/aitradingbotspro/ai-automated-trading-bot) · 个人维护
 
 **接收 TradingView 告警并按风控在交易所下单的 webhook 机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aitradingbotspro/ai-automated-trading-bot 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-12", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-11-25", "2026-12-03"]
     y-axis "stars" 72 --> 76
-    line [75, 74, 73, 74, 74]
+    line [75, 74, 73, 74, 73]
 ```
 
-2026-10-30 75 → 2026-12-02 74（-1）
+2026-10-31 75 → 2026-12-03 73（-2）
 
 
 ---

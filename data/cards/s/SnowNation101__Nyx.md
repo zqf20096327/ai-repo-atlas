@@ -1,6 +1,6 @@
 # SnowNation101/Nyx
 
-⭐ 14 · Python · MIT · 推送 2025-12-06 · [GitHub](https://github.com/SnowNation101/Nyx) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文实现：面向通用 RAG 的混合模态检索器 Nyx 与数据集 NyxQA**
 
@@ -11,7 +11,7 @@ SIGIR'26 论文的官方实现仓库，提出统一混合模态检索器 Nyx，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ralphschuler/orbitpal
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ralphschuler/orbitpal) · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/ralphschuler/orbitpal) · 个人维护
 
 **给主播的桌面 AI 副播：Twitch/YouTube 直播对话与 3D 角色呈现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ralphschuler/orbitpal 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-10-28 3 → 2026-12-02 3（+0）
+2026-10-29 3 → 2026-12-03 3（+0）
 
 
 ---

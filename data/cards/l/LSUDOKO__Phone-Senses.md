@@ -1,6 +1,6 @@
 # LSUDOKO/Phone-Senses
 
-⭐ 46 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LSUDOKO/Phone-Senses) · [官网](https://phone-senses.pages.dev) · 个人维护
 
 **让 Hermes Agent 读取安卓手机通知/SMS/UPI 的插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LSUDOKO/Phone-Senses 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 16 --> 48
-    line [18, 46]
+    title "LSUDOKO/Phone-Senses 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 14 --> 63
+    line [18, 46, 59]
 ```
 
-2026-11-30 18 → 2026-12-02 46（+28）
+2026-11-30 18 → 2026-12-03 59（+41）
 
 
 ---

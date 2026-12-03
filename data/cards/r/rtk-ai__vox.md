@@ -1,6 +1,6 @@
 # rtk-ai/vox
 
-⭐ 168 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/rtk-ai/vox) · 组织维护 · 中文 README
+⭐ 169 · Rust · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/rtk-ai/vox) · 组织维护 · 中文 README
 
 **本地 TTS/STT 单文件 Rust 工具，为 AI 编程助手提供语音**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rtk-ai/vox 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 164 --> 169
-    line [165, 166, 168]
+    title "rtk-ai/vox 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 164 --> 170
+    line [165, 166, 168, 169]
 ```
 
-2026-10-30 165 → 2026-12-02 168（+3）
+2026-10-31 165 → 2026-12-03 169（+4）
 
 
 ---

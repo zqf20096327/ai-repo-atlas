@@ -1,6 +1,6 @@
 # savannah-i-g/TSUKUYOMI
 
-⭐ 95 · NOASSERTION · 推送 2026-04-28 · [GitHub](https://github.com/savannah-i-g/TSUKUYOMI) · 个人维护
+⭐ 94 · NOASSERTION · 推送 2026-04-28 · [GitHub](https://github.com/savannah-i-g/TSUKUYOMI) · 个人维护
 
 **面向 LLM 的情报分析提示工程框架（JSON 模块化）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "savannah-i-g/TSUKUYOMI 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-11", "2026-12-03"]
     y-axis "stars" 93 --> 96
-    line [95, 94, 95, 95]
+    line [95, 94, 95, 94]
 ```
 
-2026-10-30 95 → 2026-12-02 95（+0）
+2026-10-31 95 → 2026-12-03 94（-1）
 
 
 ---

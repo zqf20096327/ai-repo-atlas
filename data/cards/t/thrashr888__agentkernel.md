@@ -1,6 +1,6 @@
 # thrashr888/agentkernel
 
-⭐ 63 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
+⭐ 63 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
 
 **在隔离 microVM/沙箱中运行 AI 编程 agent 的安全执行框架**
 
@@ -47,12 +47,12 @@ Rust 编写的沙箱执行框架：以 Firecracker microVM（宣称低于 125ms 
 ```mermaid
 xychart-beta
     title "thrashr888/agentkernel 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-30", "2026-12-03"]
     y-axis "stars" 58 --> 64
     line [59, 61, 62, 63, 63]
 ```
 
-2026-10-30 59 → 2026-12-02 63（+4）
+2026-10-31 59 → 2026-12-03 63（+4）
 
 
 ---

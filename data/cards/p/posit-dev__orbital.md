@@ -1,6 +1,6 @@
 # posit-dev/orbital
 
-⭐ 122 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/posit-dev/orbital) · [官网](https://posit-dev.github.io/orbital/) · 组织维护
+⭐ 122 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/posit-dev/orbital) · [官网](https://posit-dev.github.io/orbital/) · 组织维护
 
 **将 SKLearn 流水线与 PyTorch 前馈网络转为 SQL 查询**
 
@@ -44,12 +44,12 @@ Python 库：解析已训练的 scikit-learn 流水线和 PyTorch 前馈神经�
 ```mermaid
 xychart-beta
     title "posit-dev/orbital 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 120 --> 123
     line [121, 122, 122]
 ```
 
-2026-10-30 121 → 2026-12-02 122（+1）
+2026-10-31 121 → 2026-12-03 122（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_Ternary-Bonsai-2
 
-⭐ 8 · Python · 推送 2026-10-17 · [GitHub](https://github.com/47thtechcorner/RayCodes_Ternary-Bonsai-2) · [官网](https://youtu.be/KW9PYnYDhjg) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地隐私视觉文档扫描与 PII 脱敏工具**
 

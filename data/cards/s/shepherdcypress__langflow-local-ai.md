@@ -1,6 +1,6 @@
 # shepherdcypress/langflow-local-ai
 
-⭐ 161 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/shepherdcypress/langflow-local-ai) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/shepherdcypress/langflow-local-ai) · 个人维护
 
 **为 Windows 用户提供 Langflow 的免安装本地运行包**
 
@@ -39,6 +39,18 @@
 
 > L13: **Langflow** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trit
 > L18: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shepherdcypress/langflow-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 151 --> 162
+    line [161, 152]
+```
+
+2026-12-02 161 → 2026-12-03 152（-9）
 
 
 ---

@@ -1,6 +1,6 @@
 # drawbridgeoasis19/gpt-sovits-local-ai-x64
 
-⭐ 300 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64) · 个人维护
+⭐ 279 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64) · 个人维护
 
 **给 Windows 用户的 GPT-SoVITS 语音合成免配置整合包**
 
@@ -40,6 +40,18 @@ GPT-SoVITS 的预配置 Windows x64 便携发行版，打包 CUDA 12.8、Triton�
 > L13: **GPT-SoVITS** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tr
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L41: 1. **Open the Release Portal**: Click **Open GPT-SoVITS Setup & Download Portal (v2.5.6)** at the top of this page.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "drawbridgeoasis19/gpt-sovits-local-ai-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 277 --> 302
+    line [300, 279]
+```
+
+2026-12-02 300 → 2026-12-03 279（-21）
 
 
 ---

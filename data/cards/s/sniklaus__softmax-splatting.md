@@ -1,6 +1,6 @@
 # sniklaus/softmax-splatting
 
-⭐ 513 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
+⭐ 514 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/softmax-splatting) · 个人维护
 
 **给视觉研究者提供可微前向形变算子的 PyTorch 参考实现**
 
@@ -45,12 +45,12 @@ softmax splatting 算子的参考实现，出自 CVPR 2020 论文《Softmax Spla
 ```mermaid
 xychart-beta
     title "sniklaus/softmax-splatting 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-03"]
     y-axis "stars" 511 --> 515
-    line [514, 513, 512, 513, 513]
+    line [514, 513, 512, 513, 514]
 ```
 
-2026-11-16 514 → 2026-12-02 513（-1）
+2026-11-16 514 → 2026-12-03 514（+0）
 
 
 ---

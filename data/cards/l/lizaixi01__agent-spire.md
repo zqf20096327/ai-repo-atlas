@@ -1,6 +1,6 @@
 # lizaixi01/agent-spire
 
-⭐ 5 · TypeScript · 推送 2026-10-17 · [GitHub](https://github.com/lizaixi01/agent-spire) · [官网](https://lizaixi01.github.io/agent-spire/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用像素卡牌爬塔游戏学习 AI Agent 工程知识**
 

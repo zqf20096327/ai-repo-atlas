@@ -1,6 +1,6 @@
 # ad-si/cai
 
-⭐ 206 · Rust · ISC · 推送 2026-10-17 · [GitHub](https://github.com/ad-si/cai) · [官网](https://crates.io/crates/cai) · 个人维护
+⭐ 206 · Rust · ISC · 推送 2026-12-01 · [GitHub](https://github.com/ad-si/cai) · [官网](https://crates.io/crates/cai) · 个人维护
 
 **终端用户的多模型 AI 任务 CLI：一条命令产出文本/图像/视频等结果**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具，用高层子命令（value/image/video/music/ocr
 ```mermaid
 xychart-beta
     title "ad-si/cai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-21", "2026-11-27", "2026-12-03"]
     y-axis "stars" 202 --> 207
     line [203, 204, 205, 206, 206]
 ```
 
-2026-10-30 203 → 2026-12-02 206（+3）
+2026-10-31 203 → 2026-12-03 206（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # aadeshrao123/Unreal-MCP
 
-⭐ 40 · C++ · MPL-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/aadeshrao123/Unreal-MCP) · [官网](https://codefizz.dev) · 个人维护
+⭐ 41 · C++ · MPL-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/aadeshrao123/Unreal-MCP) · [官网](https://codefizz.dev) · 个人维护
 
 **用 AI 客户端控制 Unreal Engine 5 编辑器的 MCP/CLI 桥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aadeshrao123/Unreal-MCP 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-10-30 39 → 2026-12-02 40（+1）
+2026-10-31 39 → 2026-12-03 41（+2）
 
 
 ---

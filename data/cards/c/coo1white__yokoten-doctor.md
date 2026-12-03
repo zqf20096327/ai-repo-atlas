@@ -1,6 +1,6 @@
 # coo1white/yokoten-doctor
 
-⭐ 7 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/coo1white/yokoten-doctor) · [官网](https://doctor.yokoten.app) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coo1white/yokoten-doctor) · [官网](https://doctor.yokoten.app) · 个人维护
 
 **预览 AI 对你的仓库的理解并生成 AGENTS.md**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coo1white/yokoten-doctor 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-12-03"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-08 7 → 2026-12-02 7（+0）
+2026-11-08 7 → 2026-12-03 7（+0）
 
 
 ---

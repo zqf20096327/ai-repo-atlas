@@ -1,6 +1,6 @@
 # RagavRida/agentdom
 
-⭐ 13 · JavaScript · MIT · 推送 2026-05-14 · [GitHub](https://github.com/RagavRida/agentdom) · [官网](https://getagentdom.com) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-05-14 · [GitHub](https://github.com/RagavRida/agentdom) · [官网](https://getagentdom.com) · 个人维护
 
 **让 AI agent 统一调用 REST/浏览器/桌面/CLI 的通用运行时**
 
@@ -45,12 +45,12 @@ AgentDOM 是连接 AI agent 与各类软件的基础设施层：将 intent 路�
 ```mermaid
 xychart-beta
     title "RagavRida/agentdom 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 12（-1）
 
 
 ---

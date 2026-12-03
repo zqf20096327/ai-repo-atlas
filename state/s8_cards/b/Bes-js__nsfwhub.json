@@ -1,1 +1,77 @@
-{"fn": "Bes-js/nsfwhub", "sha": "7c937b856ce9", "source": "readme", "identity": {"one_liner": "Node.js/Deno/Bun 开发者调用 NSFW Hub 图片与 GIF API 的零依赖客户端", "review": "一个无依赖的 JavaScript/TypeScript 客户端库，封装 NSFW Hub 的成人图片与 GIF HTTP API：提供按分类方法名调用、运行时传分类名、自定义客户端默认配置（endpoint/超时/HTTP 版本）、AbortSignal 取消请求，以及六类错误码的错误处理。附带完整 TypeScript 类型声明与编辑器文档。运行环境要求 Node.js 20.19+、Bun 1.1.29+ 或 Deno 2（npm: 导入）。上游 API 返回显式成人内容，内容可用性取决于上游服务。", "highlights": ["零依赖，支持 Node.js 20.19+/Bun 1.1.29+/Deno 2 三种运行时", "内置 TypeScript 类型声明（NsfwCategory、NsfwResponse 等）", "可配置 endpoint、超时、HTTP/1.1 与 HTTP/2 传输，支持 AbortSignal 取消", "结构化错误码（HTTP_ERROR/TIMEOUT/NETWORK_ERROR 等）供程序化处理"], "use_cases": ["在 Node.js 应用中按分类获取成人图片与 GIF 的 URL", "用 TypeScript 项目获得完整类型提示调用该 API", "对请求超时、限流（429）、网络失败做自定义错误处理"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "viral", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": "idea"}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": true, "lines": [27]}}, "links": {"scenario_tags": ["API客户端", "成人内容", "TypeScript", "Node.js"], "domain": "网络请求/内容获取客户端库", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L9:  A dependency-free JavaScript and TypeScript client for the NSFW Hub image and GIF API.", "L16: The upstream API serves explicit adult content.", "L65: |`Nsfw.gif(options?)`|Request a known category by method name.|"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-02", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "Bes-js/nsfwhub",
+ "sha": "7c937b856ce9",
+ "source": "readme",
+ "identity": {
+  "one_liner": "Node.js/Deno/Bun 开发者调用 NSFW Hub 图片与 GIF API 的零依赖客户端",
+  "review": "一个无依赖的 JavaScript/TypeScript 客户端库，封装 NSFW Hub 的成人图片与 GIF HTTP API：提供按分类方法名调用、运行时传分类名、自定义客户端默认配置（endpoint/超时/HTTP 版本）、AbortSignal 取消请求，以及六类错误码的错误处理。附带完整 TypeScript 类型声明与编辑器文档。运行环境要求 Node.js 20.19+、Bun 1.1.29+ 或 Deno 2（npm: 导入）。上游 API 返回显式成人内容，内容可用性取决于上游服务。",
+  "highlights": [
+   "零依赖，支持 Node.js 20.19+/Bun 1.1.29+/Deno 2 三种运行时",
+   "内置 TypeScript 类型声明（NsfwCategory、NsfwResponse 等）",
+   "可配置 endpoint、超时、HTTP/1.1 与 HTTP/2 传输，支持 AbortSignal 取消",
+   "结构化错误码（HTTP_ERROR/TIMEOUT/NETWORK_ERROR 等）供程序化处理"
+  ],
+  "use_cases": [
+   "在 Node.js 应用中按分类获取成人图片与 GIF 的 URL",
+   "用 TypeScript 项目获得完整类型提示调用该 API",
+   "对请求超时、限流（429）、网络失败做自定义错误处理"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "viral",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "idea"
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": true,
+   "lines": [
+    27
+   ]
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "API客户端",
+   "成人内容",
+   "TypeScript",
+   "Node.js"
+  ],
+  "domain": "网络请求/内容获取客户端库",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L9:  A dependency-free JavaScript and TypeScript client for the NSFW Hub image and GIF API.",
+   "L16: The upstream API serves explicit adult content.",
+   "L65: |`Nsfw.gif(options?)`|Request a known category by method name.|"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-02",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

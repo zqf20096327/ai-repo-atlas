@@ -1,6 +1,6 @@
 # xycu/agent-smith
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/xycu/agent-smith) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/xycu/agent-smith) · 个人维护
 
 **为开发者编排 AI 软件工程工作流的 Claude Code 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xycu/agent-smith 星数(近 2 点)"
-    x-axis ["2026-11-12", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-12", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-12 3 → 2026-12-02 3（+0）
+2026-11-12 3 → 2026-12-03 4（+1）
 
 
 ---

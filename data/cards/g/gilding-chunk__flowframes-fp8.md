@@ -1,6 +1,6 @@
 # gilding-chunk/flowframes-fp8
 
-⭐ 174 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gilding-chunk/flowframes-fp8) · 个人维护
+⭐ 169 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gilding-chunk/flowframes-fp8) · 个人维护
 
 **Windows 免安装的本地 AI 生成分发包：解压即运行**
 
@@ -39,6 +39,18 @@
 
 > L13: **Flowframes** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Tr
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gilding-chunk/flowframes-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 168 --> 175
+    line [174, 169]
+```
+
+2026-12-02 174 → 2026-12-03 169（-5）
 
 
 ---

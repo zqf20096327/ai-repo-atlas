@@ -1,6 +1,6 @@
 # XxNILOYxX/nomad
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-04-19 · [GitHub](https://github.com/XxNILOYxX/nomad) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-04-19 · [GitHub](https://github.com/XxNILOYxX/nomad) · 个人维护
 
 **核反应堆燃料装载模式优化工具：GA/PSO + ML 代理模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XxNILOYxX/nomad 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

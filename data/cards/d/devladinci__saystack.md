@@ -1,6 +1,6 @@
 # devladinci/saystack
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/devladinci/saystack) · [官网](https://devladinci.github.io/saystack/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/devladinci/saystack) · [官网](https://devladinci.github.io/saystack/) · 个人维护
 
 **给 LLM 聊天 UI 的语音输入输出库：朗读、跟读高亮与听写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devladinci/saystack 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 15, 15]
+    line [15, 14, 15, 14]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 14（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Loqira-Labs/agentkot
 
-⭐ 14 · 推送 2026-11-26 · [GitHub](https://github.com/Loqira-Labs/agentkot) · [官网](https://agentkot.ai) · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-11-26 · [GitHub](https://github.com/Loqira-Labs/agentkot) · [官网](https://agentkot.ai) · 组织维护 · 中文 README
 
 **自托管单文件多 provider AI agent 编排运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Loqira-Labs/agentkot 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

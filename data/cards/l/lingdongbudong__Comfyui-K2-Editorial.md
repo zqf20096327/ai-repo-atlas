@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-K2-Editorial
 
-⭐ 81 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/lingdongbudong/Comfyui-K2-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 100 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/lingdongbudong/Comfyui-K2-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **为二次元出图用户自动装配 Krea2 长文提示词的 ComfyUI 节点**
 
@@ -45,13 +45,13 @@ ComfyUI 自定义节点，按「母题整块 + 有限替换位」机制装配英
 
 ```mermaid
 xychart-beta
-    title "lingdongbudong/Comfyui-K2-Editorial 星数(近 15 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 0 --> 88
-    line [3, 7, 11, 12, 14, 17, 23, 30, 39, 47, 56, 59, 65, 69, 81]
+    title "lingdongbudong/Comfyui-K2-Editorial 星数(近 16 点)"
+    x-axis ["2026-11-14", "2026-11-15", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 109
+    line [3, 7, 11, 12, 14, 17, 23, 30, 39, 47, 56, 59, 65, 69, 81, 100]
 ```
 
-2026-11-14 3 → 2026-12-02 81（+78）
+2026-11-14 3 → 2026-12-03 100（+97）
 
 
 ---

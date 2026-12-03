@@ -1,6 +1,6 @@
 # wanshuiyin/ARIS-Movie-Director
 
-⭐ 82 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/wanshuiyin/ARIS-Movie-Director) · [官网](https://wanshuiyin.github.io/ARIS-Movie-Director/comic/) · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/wanshuiyin/ARIS-Movie-Director) · [官网](https://wanshuiyin.github.io/ARIS-Movie-Director/comic/) · 个人维护 · 中文 README
 
 **模糊故事经多智能体审计生成交叉模型校验的图像电影**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wanshuiyin/ARIS-Movie-Director 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
     y-axis "stars" 72 --> 83
     line [74, 73, 76, 77, 78, 79, 80, 81, 80, 82, 82]
 ```
 
-2026-10-30 74 → 2026-12-02 82（+8）
+2026-10-31 74 → 2026-12-03 82（+8）
 
 
 ---

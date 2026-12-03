@@ -1,6 +1,6 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 129 · TypeScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
+⭐ 157 · TypeScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
 **让 Gemini 网页版/AI Studio 连接本地 MCP 工具的 Chrome 扩展**
 
@@ -40,6 +40,18 @@
 > L7: **MCP SuperAssistant G** 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），**让 Gemini 网页版与 Google AI Studio 也能像 AI
 > L9: 相比原版，本项目重点修复了多工具并发合批、自动发送卡住与历史对话误回放等高频断点，大幅精简了省 token 的工具说明，并针对 WebCodex 与 RTK 输出压缩做了开箱适配。你可以直接下载 GitHub Releases 中的
 > L87: 网页 AI（Gemini / AI Studio） ←→ 本浏览器扩展 ←→ 本地 Proxy（SSE） ←→ WebCodex（本地项目）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andrewngcanton-gif/MCP-SuperAssistant-G 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 127 --> 159
+    line [129, 157]
+```
+
+2026-12-02 129 → 2026-12-03 157（+28）
 
 
 ---

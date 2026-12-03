@@ -1,6 +1,6 @@
 # appodd/SecondPick
 
-⭐ 5 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/appodd/SecondPick) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/appodd/SecondPick) · 个人维护 · 中文 README
 
 **自托管闲鱼二手选购工作台：监控采集商品并可选 AI 研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "appodd/SecondPick 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-23", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-11-23", "2026-11-29", "2026-12-03"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-08 3 → 2026-12-02 5（+2）
+2026-11-08 3 → 2026-12-03 5（+2）
 
 
 ---

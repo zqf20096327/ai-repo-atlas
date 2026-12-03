@@ -1,1 +1,86 @@
-{"fn": "WSK-build/DSHBox", "sha": "de0f29b921c0", "source": "readme", "identity": {"one_liner": "在安卓手机本地运行或远程连接 DeepSeek Harness 的随身 AI 工作台", "review": "开源 Android 应用，为 DeepSeek Harness（DSH）提供移动端载体：本地通过 PRoot + Debian 沙箱内嵌运行 DSH 0.2.2-rc.2，或扫码/粘贴配对远程连接其他设备上的 DSH。配套终端、文件管理器、内嵌浏览器自动化（24 项工具）与手机操控 Pilot（40 项能力，含无障碍/Shizuku/直连三通路与逐项审批），提供系统 WebView 与内置 GeckoView 158 双渲染 APK 变体。要求 Android 10+ ARM64，日常使用无需 Root 或 Termux。", "highlights": ["本地内嵌 PRoot + Debian 沙箱运行 DSH，DSH 源码零修改", "远程连接支持扫码/配对链接、代理/直连与多设备分组管理", "browser-use 插件向 DSH 开放 24 项网页操作工具", "Pilot 提供 40 项手机操控能力与禁止/审批/完全访问三档权限"], "use_cases": ["在手机或平板上本地运行 DSH 处理任务", "远程连接电脑上的 DSH 并在移动端继续会话", "让 AI 通过浏览器自动化完成网页操作任务", "通过受控审批让 AI 助手操控手机应用"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "viral", "deploy": "library", "model_dep": "locked-api", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["移动端AI工作台", "agent客户端", "Android应用", "浏览器自动化", "手机操控"], "domain": "AI 工具/移动端客户端", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["deepseek"]}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["中英双语 README 以简体中文为主", "内置中国大陆 npm 镜像探测", "搜索引擎默认必应并支持百度"]}, "trust": {"confidence": "mid", "evidence": ["L16: **DSHBox** is an open-source mobile app for **DeepSeek Harness (DSH)**. It can run DSH locally on your phone or tablet, ", "L27: |本地运行|在移动端装配 PRoot + Debian 沙箱，内置 Node.js 与 DSH `0.2.2-rc.2` 运行层，本地运行 DSH|", "L28: |远程连接|扫码或粘贴配对链接，连接同一局域网或公网上的 DSH；支持代理 / 直连与多设备管理和切换|"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-02", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "WSK-build/DSHBox",
+ "sha": "de0f29b921c0",
+ "source": "readme",
+ "identity": {
+  "one_liner": "在安卓手机本地运行或远程连接 DeepSeek Harness 的随身 AI 工作台",
+  "review": "开源 Android 应用，为 DeepSeek Harness（DSH）提供移动端载体：本地通过 PRoot + Debian 沙箱内嵌运行 DSH 0.2.2-rc.2，或扫码/粘贴配对远程连接其他设备上的 DSH。配套终端、文件管理器、内嵌浏览器自动化（24 项工具）与手机操控 Pilot（40 项能力，含无障碍/Shizuku/直连三通路与逐项审批），提供系统 WebView 与内置 GeckoView 158 双渲染 APK 变体。要求 Android 10+ ARM64，日常使用无需 Root 或 Termux。",
+  "highlights": [
+   "本地内嵌 PRoot + Debian 沙箱运行 DSH，DSH 源码零修改",
+   "远程连接支持扫码/配对链接、代理/直连与多设备分组管理",
+   "browser-use 插件向 DSH 开放 24 项网页操作工具",
+   "Pilot 提供 40 项手机操控能力与禁止/审批/完全访问三档权限"
+  ],
+  "use_cases": [
+   "在手机或平板上本地运行 DSH 处理任务",
+   "远程连接电脑上的 DSH 并在移动端继续会话",
+   "让 AI 通过浏览器自动化完成网页操作任务",
+   "通过受控审批让 AI 助手操控手机应用"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "viral",
+  "deploy": "library",
+  "model_dep": "locked-api",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "移动端AI工作台",
+   "agent客户端",
+   "Android应用",
+   "浏览器自动化",
+   "手机操控"
+  ],
+  "domain": "效率与自动化",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "deepseek"
+  ],
+  "scenario_tags_v2": [
+   "browser-automation",
+   "ai-assistant"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "中英双语 README 以简体中文为主",
+   "内置中国大陆 npm 镜像探测",
+   "搜索引擎默认必应并支持百度"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L16: **DSHBox** is an open-source mobile app for **DeepSeek Harness (DSH)**. It can run DSH locally on your phone or tablet, ",
+   "L27: |本地运行|在移动端装配 PRoot + Debian 沙箱，内置 Node.js 与 DSH `0.2.2-rc.2` 运行层，本地运行 DSH|",
+   "L28: |远程连接|扫码或粘贴配对链接，连接同一局域网或公网上的 DSH；支持代理 / 直连与多设备管理和切换|"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-02",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

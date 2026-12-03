@@ -1,6 +1,6 @@
 # vimrc552/stable-diffusion-forge-fp8
 
-⭐ 150 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vimrc552/stable-diffusion-forge-fp8) · 个人维护
+⭐ 140 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vimrc552/stable-diffusion-forge-fp8) · 个人维护
 
 **给 Windows 用户的 Stable Diffusion Forge 免配置整合包下载**
 
@@ -39,6 +39,18 @@
 
 > L13: **Stable Diffusion Forge** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with C
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vimrc552/stable-diffusion-forge-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 139 --> 151
+    line [150, 140]
+```
+
+2026-12-02 150 → 2026-12-03 140（-10）
 
 
 ---

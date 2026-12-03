@@ -1,6 +1,6 @@
 # cirolini/genai-code-review
 
-⭐ 372 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/cirolini/genai-code-review) · 个人维护
+⭐ 373 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/cirolini/genai-code-review) · 个人维护
 
 **用 LLM 审查 PR diff 并在 PR 上发内联评论的 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cirolini/genai-code-review 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-21", "2026-12-03"]
     y-axis "stars" 371 --> 374
-    line [372, 373, 372, 372]
+    line [372, 373, 372, 373]
 ```
 
-2026-10-30 372 → 2026-12-02 372（+0）
+2026-10-31 372 → 2026-12-03 373（+1）
 
 
 ---

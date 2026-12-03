@@ -1,6 +1,6 @@
 # pidifa/code-trace-tree-vscode
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/pidifa/code-trace-tree-vscode) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/pidifa/code-trace-tree-vscode) · 个人维护
 
 **带 AI agent 技能的 VS Code/JetBrains 代码追踪树插件**
 
@@ -46,12 +46,12 @@ VS Code/JetBrains 插件，以嵌套树结构记录代码工作流：可对行�
 ```mermaid
 xychart-beta
     title "pidifa/code-trace-tree-vscode 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-19", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 11 --> 15
-    line [14, 13, 12, 12]
+    x-axis ["2026-11-08", "2026-11-19", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 10 --> 15
+    line [14, 13, 12, 11]
 ```
 
-2026-11-08 14 → 2026-12-02 12（-2）
+2026-11-08 14 → 2026-12-03 11（-3）
 
 
 ---

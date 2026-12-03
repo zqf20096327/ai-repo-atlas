@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CMLab-Korea/Awesome-Video-Frame-Interpolation 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-12-02"]
+    title "CMLab-Korea/Awesome-Video-Frame-Interpolation 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-12-02", "2026-12-03"]
     y-axis "stars" 168 --> 174
-    line [169, 171, 172, 173]
+    line [169, 171, 172, 173, 173]
 ```
 
-2026-10-30 169 → 2026-12-02 173（+4）
+2026-10-31 169 → 2026-12-03 173（+4）
 
 
 ---

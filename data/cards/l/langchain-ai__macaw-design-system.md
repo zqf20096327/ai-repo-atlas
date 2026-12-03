@@ -1,6 +1,6 @@
 # langchain-ai/macaw-design-system
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/langchain-ai/macaw-design-system) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/langchain-ai/macaw-design-system) · 组织维护
 
 **LangChain 产品套件共享的 React 设计系统与组件库**
 
@@ -45,12 +45,12 @@ LangChain 官方维护的共享 UI 与设计基础库，以三个 npm 包发布�
 ```mermaid
 xychart-beta
     title "langchain-ai/macaw-design-system 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 9 --> 14
-    line [11, 10, 12, 13, 13]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 9 --> 15
+    line [11, 10, 12, 13, 14]
 ```
 
-2026-10-30 11 → 2026-12-02 13（+2）
+2026-10-31 11 → 2026-12-03 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ctxd-dev/ctxd
 
-⭐ 50 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/ctxd-dev/ctxd) · [官网](https://ctxd.dev) · 组织维护
+⭐ 50 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ctxd-dev/ctxd) · [官网](https://ctxd.dev) · 组织维护
 
 **为 AI agent 提供本地文件上下文的基础设施**
 
@@ -42,13 +42,13 @@ ctxd 是面向 AI agent 的本地上下文基础设施：追踪用户在计算�
 
 ```mermaid
 xychart-beta
-    title "ctxd-dev/ctxd 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
+    title "ctxd-dev/ctxd 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
     y-axis "stars" 49 --> 60
-    line [59, 58, 59, 55, 50, 50]
+    line [58, 59, 55, 50, 50]
 ```
 
-2026-10-30 59 → 2026-12-02 50（-9）
+2026-10-31 58 → 2026-12-03 50（-8）
 
 
 ---

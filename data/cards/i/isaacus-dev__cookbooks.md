@@ -1,6 +1,6 @@
 # isaacus-dev/cookbooks
 
-⭐ 62 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/isaacus-dev/cookbooks) · [官网](https://docs.isaacus.com) · 组织维护
+⭐ 63 · Jupyter Notebook · MIT · 推送 2026-11-11 · [GitHub](https://github.com/isaacus-dev/cookbooks) · [官网](https://docs.isaacus.com) · 组织维护
 
 **Isaacus AI 模型实践指南与代码示例集合**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "isaacus-dev/cookbooks 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 35 --> 64
-    line [37, 38, 56, 59, 60, 61, 62]
+    title "isaacus-dev/cookbooks 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-12", "2026-11-16", "2026-11-18", "2026-11-20", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 35 --> 65
+    line [37, 38, 56, 59, 60, 61, 62, 63]
 ```
 
-2026-10-30 37 → 2026-12-02 62（+25）
+2026-10-31 37 → 2026-12-03 63（+26）
 
 
 ---

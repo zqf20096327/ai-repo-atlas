@@ -1,6 +1,6 @@
 # deep-div/multimodel-rag
 
-⭐ 33 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/deep-div/multimodel-rag) · 个人维护
+⭐ 34 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/deep-div/multimodel-rag) · 个人维护
 
 **多模态 RAG 项目：从 PDF 检索并生成图文回答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deep-div/multimodel-rag 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 31 --> 35
+    line [33, 32, 33, 34]
 ```
 
-2026-10-30 33 → 2026-12-02 33（+0）
+2026-10-31 33 → 2026-12-03 34（+1）
 
 
 ---

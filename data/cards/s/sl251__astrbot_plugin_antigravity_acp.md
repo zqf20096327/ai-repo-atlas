@@ -1,6 +1,6 @@
 # sl251/astrbot_plugin_antigravity_acp
 
-⭐ 18 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护
 
 **把 Google Antigravity 经 agy CLI 接成 AstrBot 原生 Provider 的插件**
 
@@ -44,13 +44,13 @@ AstrBot 插件，通过本机官方 agy 客户端的 ACP 协议（stdio 管道�
 
 ```mermaid
 xychart-beta
-    title "sl251/astrbot_plugin_antigravity_acp 星数(近 9 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 7 --> 19
-    line [8, 9, 10, 11, 14, 15, 16, 17, 18]
+    title "sl251/astrbot_plugin_antigravity_acp 星数(近 10 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 7 --> 22
+    line [8, 9, 10, 11, 14, 15, 16, 17, 18, 21]
 ```
 
-2026-11-18 8 → 2026-12-02 18（+10）
+2026-11-18 8 → 2026-12-03 21（+13）
 
 
 ---

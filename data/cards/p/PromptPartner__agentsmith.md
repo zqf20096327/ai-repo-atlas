@@ -1,6 +1,6 @@
 # PromptPartner/agentsmith
 
-⭐ 144 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护 · 中文 README
+⭐ 145 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护 · 中文 README
 
 **给编码 agent 的通用运行框架：任务界定+验证证据+交接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PromptPartner/agentsmith 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-12-03"]
     y-axis "stars" 142 --> 175
-    line [173, 172, 154, 152, 144, 144]
+    line [173, 172, 154, 152, 144, 145]
 ```
 
-2026-10-30 173 → 2026-12-02 144（-29）
+2026-10-31 173 → 2026-12-03 145（-28）
 
 
 ---

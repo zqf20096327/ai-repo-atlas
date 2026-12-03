@@ -1,6 +1,6 @@
 # internet-projects/inkling2-mlx
 
-⭐ 7 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/internet-projects/inkling2-mlx) · [官网](https://netprojects.com) · 组织维护
+⭐ 9 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/internet-projects/inkling2-mlx) · [官网](https://netprojects.com) · 组织维护
 
 **在 Apple Silicon 上以 MLX-VLM 运行 Inkling 2 Mini 的推理运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "internet-projects/inkling2-mlx 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-27", "2026-12-03"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
 ```
 
-2026-11-27 7 → 2026-12-02 7（+0）
+2026-11-27 7 → 2026-12-03 9（+2）
 
 
 ---

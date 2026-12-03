@@ -1,6 +1,6 @@
 # cubert-hyperspectral/cuvis-ai
 
-⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/cubert-hyperspectral/cuvis-ai) · [官网](https://docs.cuvis.ai/) · 组织维护
+⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/cubert-hyperspectral/cuvis-ai) · [官网](https://docs.cuvis.ai/) · 组织维护
 
 **构建高光谱视频 AI 处理管线的模块化节点框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cubert-hyperspectral/cuvis-ai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-11-18", "2026-12-03"]
     y-axis "stars" 15 --> 21
     line [16, 17, 19, 20, 20]
 ```
 
-2026-10-30 16 → 2026-12-02 20（+4）
+2026-10-31 16 → 2026-12-03 20（+4）
 
 
 ---

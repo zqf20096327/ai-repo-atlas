@@ -1,6 +1,6 @@
 # PhilipSchmid/textwarden
 
-⭐ 49 · Swift · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
+⭐ 50 · Swift · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/PhilipSchmid/textwarden) · [官网](https://textwarden.io) · 个人维护
 
 **macOS 端上隐私语法检查器，全程本地运行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PhilipSchmid/textwarden 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 39 --> 50
-    line [43, 40, 45, 46, 47, 48, 49]
+    title "PhilipSchmid/textwarden 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 39 --> 51
+    line [43, 40, 45, 46, 47, 48, 49, 50]
 ```
 
-2026-10-30 43 → 2026-12-02 49（+6）
+2026-10-31 43 → 2026-12-03 50（+7）
 
 
 ---

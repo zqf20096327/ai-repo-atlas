@@ -1,6 +1,6 @@
 # emelia-io/claude-outreach
 
-⭐ 24 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/emelia-io/claude-outreach) · [官网](https://emelia.io) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/emelia-io/claude-outreach) · [官网](https://emelia.io) · 组织维护
 
 **在 Claude Code 内运行 B2B 外联全流程的技能与代理包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emelia-io/claude-outreach 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 18 --> 25
-    line [21, 19, 22, 23, 24, 24]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 18 --> 26
+    line [21, 19, 22, 23, 24, 25]
 ```
 
-2026-10-30 21 → 2026-12-02 24（+3）
+2026-10-31 21 → 2026-12-03 25（+4）
 
 
 ---

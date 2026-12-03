@@ -1,6 +1,6 @@
 # sober-hey/jarvis-agent
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/sober-hey/jarvis-agent) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sober-hey/jarvis-agent) · 个人维护 · 中文 README
 
 **语音驱动的个人 AI 助理：长期记忆、自主作息，跑在 macOS 本机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sober-hey/jarvis-agent 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-08", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-08 3 → 2026-12-02 3（+0）
+2026-11-08 3 → 2026-12-03 3（+0）
 
 
 ---

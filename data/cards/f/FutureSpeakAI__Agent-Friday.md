@@ -1,6 +1,6 @@
 # FutureSpeakAI/Agent-Friday
 
-⭐ 14 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FutureSpeakAI/Agent-Friday) · [官网](https://futurespeak.ai) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/FutureSpeakAI/Agent-Friday) · [官网](https://futurespeak.ai) · 组织维护
 
 **本地优先的 Windows 私人 AI 语音助手，行动前需用户批准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FutureSpeakAI/Agent-Friday 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-25", "2026-12-03"]
     y-axis "stars" 13 --> 17
     line [16, 15, 14, 14]
 ```
 
-2026-10-30 16 → 2026-12-02 14（-2）
+2026-10-31 16 → 2026-12-03 14（-2）
 
 
 ---

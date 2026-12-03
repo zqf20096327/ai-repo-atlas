@@ -1,6 +1,6 @@
 # tudor-city-ventures/tinfoil-kit
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tudor-city-ventures/tinfoil-kit) · [官网](https://tinfoilkit.com) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tudor-city-ventures/tinfoil-kit) · [官网](https://tinfoilkit.com) · 组织维护
 
 **离线应急知识套件：断网时提供本地 AI 问答、离线图书馆与离线地图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tudor-city-ventures/tinfoil-kit 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-02 4（+0）
+2026-11-26 4 → 2026-12-03 4（+0）
 
 
 ---

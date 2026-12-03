@@ -1,6 +1,6 @@
 # ntnu-ai-lab/EvoLP.jl
 
-⭐ 28 · Julia · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ntnu-ai-lab/EvoLP.jl) · [官网](https://ntnu-ai-lab.github.io/EvoLP.jl/) · 组织维护
+⭐ 29 · Julia · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ntnu-ai-lab/EvoLP.jl) · [官网](https://ntnu-ai-lab.github.io/EvoLP.jl/) · 组织维护
 
 **Julia 进化计算实验场：积木式构建优化算法**
 
@@ -46,12 +46,12 @@ Julia 语言的进化计算工具库：提供随机种群生成器、父代选�
 ```mermaid
 xychart-beta
     title "ntnu-ai-lab/EvoLP.jl 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-10-30 28 → 2026-12-02 28（+0）
+2026-10-31 28 → 2026-12-03 29（+1）
 
 
 ---

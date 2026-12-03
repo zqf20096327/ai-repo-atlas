@@ -1,6 +1,6 @@
 # redouble-ai/nucleo
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/redouble-ai/nucleo) · [官网](https://docs.redouble.ai) · 组织维护
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/redouble-ai/nucleo) · [官网](https://docs.redouble.ai) · 组织维护
 
 **嵌入 Java 应用进程内运行 AI agent 的运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "redouble-ai/nucleo 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-30 18 → 2026-12-02 18（+0）
+2026-10-31 18 → 2026-12-03 18（+0）
 
 
 ---

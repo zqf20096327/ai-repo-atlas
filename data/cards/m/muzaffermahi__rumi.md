@@ -1,6 +1,6 @@
 # muzaffermahi/rumi
 
-⭐ 9 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/muzaffermahi/rumi) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/muzaffermahi/rumi) · 个人维护
 
 **本地优先写作工作区：把段落委托给 AI 代理并在边栏取回结果**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "muzaffermahi/rumi 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-02", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 4 --> 10
-    line [5, 7, 8, 9, 9]
+    title "muzaffermahi/rumi 星数(近 4 点)"
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9, 8]
 ```
 
-2026-10-28 5 → 2026-12-02 9（+4）
+2026-10-29 7 → 2026-12-03 8（+1）
 
 
 ---

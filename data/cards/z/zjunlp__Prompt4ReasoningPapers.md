@@ -41,6 +41,18 @@ ACL 2023 综述《Reasoning with Language Model Prompting: A Survey》的配套�
 > L13: - **2022-12-19 We release a new survey paper:"Reasoning with Language Model Prompting: A Survey" based on this repo
 > L22: Reasoning, as an essential ability for complex problem-solving, can provide back-end support for various real-world
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zjunlp/Prompt4ReasoningPapers 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 1007 --> 1009
+    line [1008, 1008]
+```
+
+2026-12-02 1,008 → 2026-12-03 1,008（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `88d69d5c5dd3` · [字段定义](../../DATASET.md)*

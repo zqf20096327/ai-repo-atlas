@@ -1,6 +1,6 @@
 # ortus-boxlang/bx-ai
 
-⭐ 21 · Java · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/ortus-boxlang/bx-ai) · [官网](https://www.boxlang.io) · 组织维护
+⭐ 21 · Java · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ortus-boxlang/bx-ai) · [官网](https://www.boxlang.io) · 组织维护
 
 **BoxLang 语言的官方 AI 模块：统一 API 编排多模型、Agent 与 RAG**
 
@@ -47,12 +47,12 @@ Ortus Solutions 维护的 BoxLang AI 库，为运行在 JVM 上的 BoxLang 语�
 ```mermaid
 xychart-beta
     title "ortus-boxlang/bx-ai 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-12-03"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-10-30 19 → 2026-12-02 21（+2）
+2026-10-31 19 → 2026-12-03 21（+2）
 
 
 ---

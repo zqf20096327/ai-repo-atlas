@@ -1,6 +1,6 @@
 # questionjie-max/echo-memory
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/questionjie-max/echo-memory) · [官网](https://github.com/questionjie-max/echo-memory/releases/latest) · 个人维护 · 中文 README
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/questionjie-max/echo-memory) · [官网](https://github.com/questionjie-max/echo-memory/releases/latest) · 个人维护 · 中文 README
 
 **macOS 本地个人记忆库：把录音、文档与 AI 对话转为可复用记忆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "questionjie-max/echo-memory 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "questionjie-max/echo-memory 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 17 --> 26
-    line [19, 20, 18, 25, 25]
+    line [20, 18, 25, 25]
 ```
 
-2026-10-30 19 → 2026-12-02 25（+6）
+2026-10-31 20 → 2026-12-03 25（+5）
 
 
 ---

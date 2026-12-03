@@ -1,6 +1,6 @@
 # skegdb/skeg
 
-⭐ 45 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/skegdb/skeg) · [官网](https://skegdb.com) · 组织维护
+⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/skegdb/skeg) · [官网](https://skegdb.com) · 组织维护
 
 **面向多租户的高内存效率向量数据库，兼容 Redis 协议**
 
@@ -45,13 +45,13 @@ Rust 编写的单进程向量数据库兼键值存储，对外讲 Redis（RESP3�
 
 ```mermaid
 xychart-beta
-    title "skegdb/skeg 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 34 --> 46
-    line [35, 37, 38, 45]
+    title "skegdb/skeg 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 34 --> 52
+    line [35, 37, 38, 45, 51]
 ```
 
-2026-10-30 35 → 2026-12-02 45（+10）
+2026-10-31 35 → 2026-12-03 51（+16）
 
 
 ---

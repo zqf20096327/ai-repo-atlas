@@ -1,6 +1,6 @@
 # brettr2301/hunyuan3d-2-webui
 
-⭐ 176 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/brettr2301/hunyuan3d-2-webui) · 个人维护 · 中文 README
+⭐ 171 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/brettr2301/hunyuan3d-2-webui) · 个人维护 · 中文 README
 
 **为 Windows 用户打包的 Hunyuan3D-2 3D 生成便携整合包**
 
@@ -40,6 +40,18 @@
 > L13: **Hunyuan3D-2** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, T
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L63: `ollama` · `hunyuan3d-2 windows 11` · `tai hunyuan3d-2 full x64` · `hunyuan3d-2 免安装 专业版 2026` · `download hunyuan3d
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brettr2301/hunyuan3d-2-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 170 --> 177
+    line [176, 171]
+```
+
+2026-12-02 176 → 2026-12-03 171（-5）
 
 
 ---

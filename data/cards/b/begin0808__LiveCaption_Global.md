@@ -1,6 +1,6 @@
 # begin0808/LiveCaption_Global
 
-⭐ 44 · JavaScript · 推送 2026-07-31 · [GitHub](https://github.com/begin0808/LiveCaption_Global) · [官网](https://begin0808.github.io/LiveCaption_Global/) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · 推送 2026-07-31 · [GitHub](https://github.com/begin0808/LiveCaption_Global) · [官网](https://begin0808.github.io/LiveCaption_Global/) · 个人维护 · 中文 README
 
 **为浏览器影片提供本机离线实时双语字幕的 Chrome 扩展系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "begin0808/LiveCaption_Global 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 39 --> 45
-    line [41, 40, 43, 44, 44]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 39 --> 46
+    line [41, 40, 43, 44, 45]
 ```
 
-2026-10-30 41 → 2026-12-02 44（+3）
+2026-10-31 41 → 2026-12-03 45（+4）
 
 
 ---

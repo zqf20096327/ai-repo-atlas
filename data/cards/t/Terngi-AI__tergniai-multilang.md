@@ -1,6 +1,6 @@
 # Terngi-AI/tergniai-multilang
 
-⭐ 12 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Terngi-AI/tergniai-multilang) · [官网](https://www.terngiai.com) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Terngi-AI/tergniai-multilang) · [官网](https://www.terngiai.com) · 组织维护
 
 **面向开发者的 109 语言翻译与 AI 对话自托管 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Terngi-AI/tergniai-multilang 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-12-03"]
     y-axis "stars" 2 --> 13
     line [3, 4, 8, 10, 11, 12, 12]
 ```
 
-2026-10-30 3 → 2026-12-02 12（+9）
+2026-10-31 3 → 2026-12-03 12（+9）
 
 
 ---

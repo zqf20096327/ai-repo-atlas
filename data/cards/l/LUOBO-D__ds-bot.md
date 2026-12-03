@@ -1,6 +1,6 @@
 # LUOBO-D/ds-bot
 
-⭐ 6 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/LUOBO-D/ds-bot) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/LUOBO-D/ds-bot) · 个人维护 · 中文 README
 
 **给 QQ 个人号接入 AI 人格聊天：角色卡、记忆、情绪、识图语音**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LUOBO-D/ds-bot 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-10-30 6 → 2026-12-02 6（+0）
+2026-10-31 6 → 2026-12-03 7（+1）
 
 
 ---

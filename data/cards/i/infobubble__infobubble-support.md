@@ -1,6 +1,6 @@
 # infobubble/infobubble-support
 
-⭐ 75 · 推送 2026-11-25 · [GitHub](https://github.com/infobubble/infobubble-support) · [官网](https://infobubble.github.io/infobubble-support/) · 个人维护
+⭐ 75 · 推送 2026-12-01 · [GitHub](https://github.com/infobubble/infobubble-support) · [官网](https://infobubble.github.io/infobubble-support/) · 个人维护
 
 **macOS 新闻阅读器：RSS 聚合并用 AI 过滤与总结文章**
 
@@ -46,13 +46,13 @@ InfoBubble 的支持页面仓库。InfoBubble 是一款部分免费的 macOS 应
 
 ```mermaid
 xychart-beta
-    title "infobubble/infobubble-support 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-26", "2026-12-02"]
+    title "infobubble/infobubble-support 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 70 --> 77
-    line [71, 72, 74, 75, 76, 75]
+    line [71, 72, 74, 75, 76, 75, 75]
 ```
 
-2026-10-30 71 → 2026-12-02 75（+4）
+2026-10-31 71 → 2026-12-03 75（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Fire0206/Presight-AI
 
-⭐ 34 · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Fire0206/Presight-AI) · [官网](https://presight.cloud) · 个人维护 · 中文 README
+⭐ 34 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Fire0206/Presight-AI) · [官网](https://presight.cloud) · 个人维护 · 中文 README
 
 **个人投资者的基金股票研究工作台，含 AI 对话与智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fire0206/Presight-AI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-10-30 34 → 2026-12-02 34（+0）
+2026-10-31 34 → 2026-12-03 34（+0）
 
 
 ---

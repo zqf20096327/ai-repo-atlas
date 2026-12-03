@@ -1,6 +1,6 @@
 # alexodexo/omni-agent
 
-⭐ 3 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/alexodexo/omni-agent) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alexodexo/omni-agent) · 个人维护
 
 **Claude Code 后台委派任务给其他模型与账号的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexodexo/omni-agent 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-02"]
+    x-axis ["2026-11-10", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-10 3 → 2026-12-02 3（+0）
+2026-11-10 3 → 2026-12-03 3（+0）
 
 
 ---

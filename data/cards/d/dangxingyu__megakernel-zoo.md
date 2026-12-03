@@ -1,6 +1,6 @@
 # dangxingyu/megakernel-zoo
 
-⭐ 71 · Cuda · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/dangxingyu/megakernel-zoo) · [官网](https://dangxingyu.github.io/megakernel/) · 个人维护
+⭐ 72 · Cuda · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/dangxingyu/megakernel-zoo) · [官网](https://dangxingyu.github.io/megakernel/) · 个人维护
 
 **针对特定模型与GPU的 megakernel LLM 解码推理引擎合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dangxingyu/megakernel-zoo 星数(近 11 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 27 --> 75
-    line [31, 36, 39, 41, 45, 63, 64, 65, 67, 71, 71]
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 27 --> 76
+    line [31, 36, 39, 41, 45, 63, 64, 65, 67, 71, 72]
 ```
 
-2026-11-20 31 → 2026-12-02 71（+40）
+2026-11-20 31 → 2026-12-03 72（+41）
 
 
 ---

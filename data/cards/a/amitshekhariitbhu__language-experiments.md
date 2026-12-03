@@ -1,6 +1,6 @@
 # amitshekhariitbhu/language-experiments
 
-⭐ 11 · C++ · MIT · 推送 2026-03-10 · [GitHub](https://github.com/amitshekhariitbhu/language-experiments) · [官网](https://outcomeschool.com) · 个人维护
+⭐ 12 · C++ · MIT · 推送 2026-03-10 · [GitHub](https://github.com/amitshekhariitbhu/language-experiments) · [官网](https://outcomeschool.com) · 个人维护
 
 **编程语言实验知识库：10 种语言 100 个揭示反直觉行为的脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/language-experiments 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

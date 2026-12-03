@@ -1,6 +1,6 @@
 # google/scaaml
 
-⭐ 210 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google/scaaml) · [官网](https://google.github.io/scaaml/) · 组织维护
+⭐ 210 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google/scaaml) · [官网](https://google.github.io/scaaml/) · 组织维护
 
 **面向侧信道攻击的深度学习框架，含教程/模型/数据集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/scaaml 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    title "google/scaaml 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 207 --> 211
-    line [208, 209, 208, 209, 210, 210]
+    line [209, 208, 209, 210, 210]
 ```
 
-2026-10-30 208 → 2026-12-02 210（+2）
+2026-10-31 209 → 2026-12-03 210（+1）
 
 
 ---

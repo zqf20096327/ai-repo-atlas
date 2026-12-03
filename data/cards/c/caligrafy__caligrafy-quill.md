@@ -47,12 +47,12 @@ Caligrafy 是一个 PHP MVC 框架，将每个功能写成 capability（含输�
 ```mermaid
 xychart-beta
     title "caligrafy/caligrafy-quill 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-27 10 → 2026-12-02 10（+0）
+2026-11-27 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # estebanbaigts/Yumi
 
-⭐ 20 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/estebanbaigts/Yumi) · [官网](https://estebanbaigts.github.io/Yumi/) · 个人维护
+⭐ 20 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/estebanbaigts/Yumi) · [官网](https://estebanbaigts.github.io/Yumi/) · 个人维护
 
 **驻留 Mac 刘海区的 AI 伴侣应用：先请示后行动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "estebanbaigts/Yumi 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-30 20 → 2026-12-02 20（+0）
+2026-10-31 20 → 2026-12-03 20（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # shinzo-labs/shinzo
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-02-06 · [GitHub](https://github.com/shinzo-labs/shinzo) · [官网](https://shinzo.ai) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-02-06 · [GitHub](https://github.com/shinzo-labs/shinzo) · [官网](https://shinzo.ai) · 组织维护
 
 **AI agent 与 MCP 服务器的可观测性平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shinzo-labs/shinzo 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 32, 33, 33]
+    title "shinzo-labs/shinzo 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 31 --> 35
+    line [33, 32, 33, 34]
 ```
 
-2026-10-30 32 → 2026-12-02 33（+1）
+2026-10-31 33 → 2026-12-03 34（+1）
 
 
 ---

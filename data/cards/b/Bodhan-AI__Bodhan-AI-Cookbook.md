@@ -1,6 +1,6 @@
 # Bodhan-AI/Bodhan-AI-Cookbook
 
-⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook) · 组织维护
+⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook) · 组织维护
 
 **面向开发者的 Bodhan AI API 示例与教程集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bodhan-AI/Bodhan-AI-Cookbook 星数(近 3 点)"
-    x-axis ["2026-10-23", "2026-11-28", "2026-12-02"]
+    title "Bodhan-AI/Bodhan-AI-Cookbook 星数(近 4 点)"
+    x-axis ["2026-10-23", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 13
-    line [3, 10, 12]
+    line [3, 10, 12, 12]
 ```
 
-2026-10-23 3 → 2026-12-02 12（+9）
+2026-10-23 3 → 2026-12-03 12（+9）
 
 
 ---

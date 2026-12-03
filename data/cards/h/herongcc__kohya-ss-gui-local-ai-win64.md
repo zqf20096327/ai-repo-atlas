@@ -1,6 +1,6 @@
 # herongcc/kohya-ss-gui-local-ai-win64
 
-⭐ 254 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) · 个人维护 · 中文 README
+⭐ 244 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) · 个人维护 · 中文 README
 
 **Windows x64 便携版 Kohya SS GUI， bundled CUDA/GGUF 运行时用于本地模型训练与管理**
 
@@ -40,6 +40,18 @@
 > L13: **Kohya SS GUI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, 
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L67: `download kohya ss gui full version x64` · `kohya` · `baixar kohya ss gui portable x64` · `kohya ss gui Windows 11 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "herongcc/kohya-ss-gui-local-ai-win64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 243 --> 255
+    line [254, 244]
+```
+
+2026-12-02 254 → 2026-12-03 244（-10）
 
 
 ---

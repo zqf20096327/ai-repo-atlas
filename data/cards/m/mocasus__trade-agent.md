@@ -1,6 +1,6 @@
 # mocasus/trade-agent
 
-⭐ 14 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/mocasus/trade-agent) · [官网](https://github.com/mocasus/trade-agent#quick-start) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/mocasus/trade-agent) · [官网](https://github.com/mocasus/trade-agent#quick-start) · 个人维护
 
 **模块化 AI 加密货币交易 agent：LLM 分析行情后决策执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mocasus/trade-agent 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

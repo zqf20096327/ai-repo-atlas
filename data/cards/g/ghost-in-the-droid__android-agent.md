@@ -1,6 +1,6 @@
 # ghost-in-the-droid/android-agent
 
-⭐ 434 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ghost-in-the-droid/android-agent) · [官网](https://ghostinthedroid.com) · 组织维护
+⭐ 438 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ghost-in-the-droid/android-agent) · [官网](https://ghostinthedroid.com) · 组织维护
 
 **给 AI agent 提供真实手机操控身体的移动设备自动化框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ghost-in-the-droid/android-agent 星数(近 11 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 421 --> 435
-    line [422, 425, 427, 429, 432, 430, 431, 430, 431, 432, 434]
+    title "ghost-in-the-droid/android-agent 星数(近 12 点)"
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 421 --> 439
+    line [422, 425, 427, 429, 432, 430, 431, 430, 431, 432, 434, 438]
 ```
 
-2026-11-15 422 → 2026-12-02 434（+12）
+2026-11-15 422 → 2026-12-03 438（+16）
 
 
 ---

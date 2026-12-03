@@ -1,6 +1,6 @@
 # emielvangoor/paseo-tui
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
 
 **在终端运行并操控 Paseo 编码代理的键盘优先 TUI 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emielvangoor/paseo-tui 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 7, 9, 10, 10]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 7, 9, 10, 11]
 ```
 
-2026-11-26 3 → 2026-12-02 10（+7）
+2026-11-26 3 → 2026-12-03 11（+8）
 
 
 ---

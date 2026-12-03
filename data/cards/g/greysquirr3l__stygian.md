@@ -1,6 +1,6 @@
 # greysquirr3l/stygian
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/greysquirr3l/stygian) · [官网](https://greysquirr3l.github.io/stygian) · 个人维护
+⭐ 16 · Rust · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/greysquirr3l/stygian) · [官网](https://greysquirr3l.github.io/stygian) · 个人维护
 
 **Rust 网页抓取工具集：图执行引擎与反检测浏览器自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "greysquirr3l/stygian 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

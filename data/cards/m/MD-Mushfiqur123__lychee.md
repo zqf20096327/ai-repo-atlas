@@ -1,6 +1,6 @@
 # MD-Mushfiqur123/lychee
 
-⭐ 44 · Go · MIT · 推送 2026-06-17 · [GitHub](https://github.com/MD-Mushfiqur123/lychee) · [官网](https://github.com/MD-Mushfiqur123/lychee) · 个人维护
+⭐ 45 · Go · MIT · 推送 2026-06-17 · [GitHub](https://github.com/MD-Mushfiqur123/lychee) · [官网](https://github.com/MD-Mushfiqur123/lychee) · 个人维护
 
 **本地 LLM 运行时：兼容 Ollama 端口，支持 HuggingFace 模型直拉**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MD-Mushfiqur123/lychee 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 43, 44, 44]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 43, 44, 45]
 ```
 
-2026-10-30 42 → 2026-12-02 44（+2）
+2026-10-31 42 → 2026-12-03 45（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shaivpidadi/refrag
 
-⭐ 30 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/Shaivpidadi/refrag) · 个人维护
+⭐ 31 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/Shaivpidadi/refrag) · 个人维护
 
 **RAG 检索优化库：微块切分+查询时压缩降低上下文 token**
 
@@ -45,12 +45,12 @@ REFRAG 论文（arXiv:2509.01092）的独立开源实现，以 Python 库形式�
 ```mermaid
 xychart-beta
     title "Shaivpidadi/refrag 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-10-30 30 → 2026-12-02 30（+0）
+2026-10-31 30 → 2026-12-03 31（+1）
 
 
 ---

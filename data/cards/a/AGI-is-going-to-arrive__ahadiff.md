@@ -1,6 +1,6 @@
 # AGI-is-going-to-arrive/ahadiff
 
-⭐ 248 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/AGI-is-going-to-arrive/ahadiff) · [官网](https://agi-is-going-to-arrive.github.io/ahadiff/) · 个人维护 · 中文 README
+⭐ 249 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/AGI-is-going-to-arrive/ahadiff) · [官网](https://agi-is-going-to-arrive.github.io/ahadiff/) · 个人维护 · 中文 README
 
 **把 Git/diff/文档改动变成带证据的课程与测验的学习工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AGI-is-going-to-arrive/ahadiff 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-02"]
+    title "AGI-is-going-to-arrive/ahadiff 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-27", "2026-11-30", "2026-12-03"]
     y-axis "stars" 234 --> 250
-    line [240, 242, 244, 235, 245, 247, 248, 249, 248, 248]
+    line [242, 244, 235, 245, 247, 248, 249, 248, 249]
 ```
 
-2026-10-30 240 → 2026-12-02 248（+8）
+2026-10-31 242 → 2026-12-03 249（+7）
 
 
 ---

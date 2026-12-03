@@ -1,6 +1,6 @@
 # santosomar/AI-agents-for-cybersecurity
 
-⭐ 275 · Python · BSD-3-Clause · 推送 2026-10-30 · [GitHub](https://github.com/santosomar/AI-agents-for-cybersecurity) · 个人维护
+⭐ 276 · Python · BSD-3-Clause · 推送 2026-10-30 · [GitHub](https://github.com/santosomar/AI-agents-for-cybersecurity) · 个人维护
 
 **面向安全团队的 AI agent 实战代码、实验与参考资料库**
 
@@ -46,13 +46,13 @@ Omar Santos 维护的伴生代码仓库，服务于其培训课程、视频课�
 
 ```mermaid
 xychart-beta
-    title "santosomar/AI-agents-for-cybersecurity 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 255 --> 276
-    line [259, 262, 263, 256, 268, 269, 270, 271, 272, 273, 274, 275, 275]
+    title "santosomar/AI-agents-for-cybersecurity 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 254 --> 278
+    line [262, 263, 256, 268, 269, 270, 271, 272, 273, 274, 275, 276]
 ```
 
-2026-10-30 259 → 2026-12-02 275（+16）
+2026-10-31 262 → 2026-12-03 276（+14）
 
 
 ---

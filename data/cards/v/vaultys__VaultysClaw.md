@@ -1,6 +1,6 @@
 # vaultys/VaultysClaw
 
-⭐ 85 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/vaultys/VaultysClaw) · [官网](https://docs.vaultys.ai) · 组织维护
+⭐ 85 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vaultys/VaultysClaw) · [官网](https://docs.vaultys.ai) · 组织维护
 
 **面向 AI agent 的身份与访问控制平面，基于签名能力证书**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vaultys/VaultysClaw 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-03"]
     y-axis "stars" 82 --> 86
     line [84, 83, 84, 85, 85]
 ```
 
-2026-10-30 84 → 2026-12-02 85（+1）
+2026-10-31 84 → 2026-12-03 85（+1）
 
 
 ---

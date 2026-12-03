@@ -1,6 +1,6 @@
 # gluztm/dsh-chief
 
-⭐ 96 · JavaScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
+⭐ 116 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 侧栏插件：任务督导、安全拦截与语音/传呼提醒**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gluztm/dsh-chief 星数(近 12 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 0 --> 104
-    line [7, 8, 9, 10, 11, 12, 27, 35, 43, 58, 77, 96]
+    title "gluztm/dsh-chief 星数(近 13 点)"
+    x-axis ["2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 126
+    line [7, 8, 9, 10, 11, 12, 27, 35, 43, 58, 77, 96, 116]
 ```
 
-2026-11-18 7 → 2026-12-02 96（+89）
+2026-11-18 7 → 2026-12-03 116（+109）
 
 
 ---

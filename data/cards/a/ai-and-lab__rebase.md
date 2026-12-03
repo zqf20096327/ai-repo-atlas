@@ -1,6 +1,6 @@
 # ai-and-lab/rebase
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ai-and-lab/rebase) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/ai-and-lab/rebase) · 组织维护
 
 **免训练上下文图像分割方法（ACCV 2026 Oral）的官方仓库**
 
@@ -44,12 +44,12 @@ REBASE 提出基于参考背景子空间消除的免训练上下文分割方法�
 ```mermaid
 xychart-beta
     title "ai-and-lab/rebase 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

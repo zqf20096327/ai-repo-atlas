@@ -1,6 +1,6 @@
 # lhz56/bento
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
 
 **Mac 应用：粘贴 GitHub 仓库，用已有 AI 订阅生成可运行课程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lhz56/bento 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 6 --> 16
-    line [7, 11, 15]
+    title "lhz56/bento 星数(近 4 点)"
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 6 --> 18
+    line [7, 11, 15, 17]
 ```
 
-2026-11-29 7 → 2026-12-02 15（+8）
+2026-11-29 7 → 2026-12-03 17（+10）
 
 
 ---

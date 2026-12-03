@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "worldbench/awesome-spatial-intelligence 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    title "worldbench/awesome-spatial-intelligence 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 155 --> 158
-    line [156, 157, 156]
+    line [156, 157, 156, 156]
 ```
 
-2026-10-30 156 → 2026-12-02 156（+0）
+2026-10-31 156 → 2026-12-03 156（+0）
 
 
 ---

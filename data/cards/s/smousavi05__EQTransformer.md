@@ -1,6 +1,6 @@
 # smousavi05/EQTransformer
 
-⭐ 421 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/smousavi05/EQTransformer) · [官网](https://rebrand.ly/EQT-documentations) · 个人维护
+⭐ 422 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/smousavi05/EQTransformer) · [官网](https://rebrand.ly/EQT-documentations) · 个人维护
 
 **地震信号检测与震相拾取的深度学习 Python 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smousavi05/EQTransformer 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 418 --> 422
-    line [419, 420, 419, 420, 419, 420, 421, 421]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 418 --> 423
+    line [419, 420, 419, 420, 419, 420, 421, 422]
 ```
 
-2026-10-30 419 → 2026-12-02 421（+2）
+2026-10-31 419 → 2026-12-03 422（+3）
 
 
 ---

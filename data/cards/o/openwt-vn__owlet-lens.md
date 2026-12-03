@@ -1,6 +1,6 @@
 # openwt-vn/owlet-lens
 
-⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/openwt-vn/owlet-lens) · [官网](https://openwt.vn/open-source/owlet-lens/) · 组织维护
+⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openwt-vn/owlet-lens) · [官网](https://openwt.vn/open-source/owlet-lens/) · 组织维护
 
 **AI 代码评审工具：以评审线程互动并自动关闭已修复项**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openwt-vn/owlet-lens 星数(近 10 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02"]
+    title "openwt-vn/owlet-lens 星数(近 11 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 44
-    line [5, 6, 23, 25, 26, 29, 31, 32, 33, 41]
+    line [5, 6, 23, 25, 26, 29, 31, 32, 33, 41, 41]
 ```
 
-2026-11-10 5 → 2026-12-02 41（+36）
+2026-11-10 5 → 2026-12-03 41（+36）
 
 
 ---

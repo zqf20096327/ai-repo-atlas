@@ -1,6 +1,6 @@
 # hhy-huang/HiRAG
 
-⭐ 552 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/hhy-huang/HiRAG) · [官网](https://arxiv.org/pdf/2503.10150) · 组织维护
+⭐ 553 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/hhy-huang/HiRAG) · [官网](https://arxiv.org/pdf/2503.10150) · 组织维护
 
 **基于分层知识的 Graph RAG 系统，EMNLP 2025 Findings 论文**
 
@@ -45,12 +45,12 @@ HiRAG 是论文《Retrieval-Augmented Generation with Hierarchical Knowledge》�
 ```mermaid
 xychart-beta
     title "hhy-huang/HiRAG 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-12-03"]
     y-axis "stars" 551 --> 557
-    line [555, 556, 555, 553, 552, 552]
+    line [555, 556, 555, 553, 552, 553]
 ```
 
-2026-10-30 555 → 2026-12-02 552（-3）
+2026-10-31 555 → 2026-12-03 553（-2）
 
 
 ---

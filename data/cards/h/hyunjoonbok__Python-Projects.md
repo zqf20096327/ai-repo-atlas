@@ -1,6 +1,6 @@
 # hyunjoonbok/Python-Projects
 
-⭐ 49 · Jupyter Notebook · 推送 2026-07-02 · [GitHub](https://github.com/hyunjoonbok/Python-Projects) · 个人维护
+⭐ 48 · Jupyter Notebook · 推送 2026-07-02 · [GitHub](https://github.com/hyunjoonbok/Python-Projects) · 个人维护
 
 **个人数据科学项目集：营销分析与ML/DL建模的Jupyter笔记本合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyunjoonbok/Python-Projects 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 47 --> 50
+    line [49, 48]
 ```
 
-2026-10-30 49 → 2026-12-02 49（+0）
+2026-10-31 49 → 2026-12-03 48（-1）
 
 
 ---

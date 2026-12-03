@@ -1,6 +1,6 @@
 # Houseofmvps/ultraship
 
-⭐ 124 · JavaScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Houseofmvps/ultraship) · [官网](https://www.npmjs.com/package/ultraship) · 个人维护
+⭐ 123 · JavaScript · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Houseofmvps/ultraship) · [官网](https://www.npmjs.com/package/ultraship) · 个人维护
 
 **Claude Code 插件：43 技能+40 工具+13 Agent 覆盖开发到上线全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Houseofmvps/ultraship 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-19", "2026-12-03"]
     y-axis "stars" 122 --> 125
-    line [123, 124, 123, 124, 124]
+    line [123, 124, 123, 124, 123]
 ```
 
-2026-10-30 123 → 2026-12-02 124（+1）
+2026-10-31 123 → 2026-12-03 123（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 1012905/DeepSeek-Reasonix-rs
 
-⭐ 12 · Go · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · 个人维护 · 中文 README
+⭐ 12 · Go · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/1012905/DeepSeek-Reasonix-rs) · 个人维护 · 中文 README
 
 **本地运行的 AI 编码代理，提供桌面、CLI、网页与编辑器四种入口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "1012905/DeepSeek-Reasonix-rs 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-20", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03"]
     y-axis "stars" 7 --> 13
     line [8, 10, 11, 12, 12]
 ```
 
-2026-11-20 8 → 2026-12-02 12（+4）
+2026-11-20 8 → 2026-12-03 12（+4）
 
 
 ---

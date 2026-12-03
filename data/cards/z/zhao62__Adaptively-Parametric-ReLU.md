@@ -46,12 +46,12 @@ IEEE TIE 2021 论文的官方实现仓库：APReLU 是一种动态激活函数�
 ```mermaid
 xychart-beta
     title "zhao62/Adaptively-Parametric-ReLU 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-29", "2026-12-03"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-29 16 → 2026-12-02 16（+0）
+2026-11-29 16 → 2026-12-03 16（+0）
 
 
 ---

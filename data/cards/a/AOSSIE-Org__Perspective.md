@@ -1,6 +1,6 @@
 # AOSSIE-Org/Perspective
 
-⭐ 59 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/AOSSIE-Org/Perspective) · [官网](https://perspective-aossie.vercel.app/) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/AOSSIE-Org/Perspective) · [官网](https://perspective-aossie.vercel.app/) · 组织维护
 
 **为新闻与社媒内容生成可信来源反叙事的 AI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AOSSIE-Org/Perspective 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 57, 58, 59, 59]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 54 --> 61
+    line [55, 56, 57, 58, 59, 60]
 ```
 
-2026-10-30 55 → 2026-12-02 59（+4）
+2026-10-31 55 → 2026-12-03 60（+5）
 
 
 ---

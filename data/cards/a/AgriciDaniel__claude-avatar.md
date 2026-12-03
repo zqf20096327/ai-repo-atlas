@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-avatar
 
-⭐ 35 · HTML · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-avatar) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 36 · HTML · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-avatar) · [官网](https://agricidaniel.com) · 个人维护
 
 **连接 Claude Code CLI 的 3D 语音对话数字人，带口型同步**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/claude-avatar 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 36]
 ```
 
-2026-10-30 31 → 2026-12-02 35（+4）
+2026-10-31 31 → 2026-12-03 36（+5）
 
 
 ---

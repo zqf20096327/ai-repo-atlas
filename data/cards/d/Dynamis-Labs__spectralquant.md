@@ -1,6 +1,6 @@
 # Dynamis-Labs/spectralquant
 
-⭐ 204 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/Dynamis-Labs/spectralquant) · [官网](https://arxiv.org/abs/XXXX.XXXXX) · 组织维护
+⭐ 205 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/Dynamis-Labs/spectralquant) · [官网](https://arxiv.org/abs/XXXX.XXXXX) · 组织维护
 
 **LLM 推理 KV 缓存压缩方法的研究论文代码（NeurIPS 2026 投稿）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dynamis-Labs/spectralquant 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 203 --> 205
-    line [204, 204]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 203 --> 206
+    line [204, 205]
 ```
 
-2026-10-30 204 → 2026-12-02 204（+0）
+2026-10-31 204 → 2026-12-03 205（+1）
 
 
 ---

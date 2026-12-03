@@ -1,6 +1,6 @@
 # FlorianBruniaux/flow-lean
 
-⭐ 24 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/FlorianBruniaux/flow-lean) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FlorianBruniaux/flow-lean) · 个人维护
 
 **模型无关的 LLM agent 输出风格控制技能：简洁、行动优先、保留证据与风险**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlorianBruniaux/flow-lean 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 20 --> 25
     line [23, 24, 21, 24, 24]
 ```
 
-2026-10-30 23 → 2026-12-02 24（+1）
+2026-10-31 23 → 2026-12-03 24（+1）
 
 
 ---

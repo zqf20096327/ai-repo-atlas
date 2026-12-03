@@ -1,6 +1,6 @@
 # deeptexas-ai/deep-holdem-ai
 
-⭐ 34 · C++ · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/deeptexas-ai/deep-holdem-ai) · [官网](https://deeptexas-ai.github.io/deep-holdem-ai/) · 个人维护 · 中文 README
+⭐ 35 · C++ · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/deeptexas-ai/deep-holdem-ai) · [官网](https://deeptexas-ai.github.io/deep-holdem-ai/) · 个人维护 · 中文 README
 
 **面向 HUNL 德州扑克的研究源码：CFR 子博弈与 ReBeL 递归求解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deeptexas-ai/deep-holdem-ai 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 31 --> 35
-    line [33, 32, 33, 34, 34]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 31 --> 36
+    line [33, 32, 33, 34, 35]
 ```
 
-2026-10-30 33 → 2026-12-02 34（+1）
+2026-10-31 33 → 2026-12-03 35（+2）
 
 
 ---

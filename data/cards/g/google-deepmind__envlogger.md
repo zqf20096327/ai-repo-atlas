@@ -44,13 +44,13 @@ EnvLogger 是 DeepMind 开发的 dm_env.Environment 包装器，用于录制智�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/envlogger 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "google-deepmind/envlogger 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 135 --> 138
-    line [136, 137]
+    line [136, 137, 137]
 ```
 
-2026-10-30 136 → 2026-12-02 137（+1）
+2026-10-31 136 → 2026-12-03 137（+1）
 
 
 ---

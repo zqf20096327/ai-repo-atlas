@@ -1,6 +1,6 @@
 # nhatkhangcs/Machine-Learning-HCMUT-Labs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Jupyter Notebook · 推送 2026-06-27 · [GitHub](https://github.com/nhatkhangcs/Machine-Learning-HCMUT-Labs) · 个人维护
 
 **给机器学习课学生的实验代码与教程仓库**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "nhatkhangcs/Machine-Learning-HCMUT-Labs 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
+    x-axis ["2026-10-30", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-29 10 → 2026-12-01 10（+0）
+2026-10-30 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # takashiishida/bibfixer
 
-⭐ 185 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/takashiishida/bibfixer) · 个人维护
+⭐ 186 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/takashiishida/bibfixer) · 个人维护
 
 **用 LLM+网络搜索自动清洗补全 BibTeX 条目的 Python 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "takashiishida/bibfixer 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    title "takashiishida/bibfixer 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 184 --> 188
-    line [187, 186, 187, 186, 185, 185]
+    line [186, 187, 186, 185, 186]
 ```
 
-2026-10-30 187 → 2026-12-02 185（-2）
+2026-10-31 186 → 2026-12-03 186（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jagres0039/hermes-market-skills
 
-⭐ 11 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/jagres0039/hermes-market-skills) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-05-30 · [GitHub](https://github.com/jagres0039/hermes-market-skills) · 个人维护
 
 **为 Hermes AI agent 提供加密货币/印尼股票/外汇大宗商品市场分析技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jagres0039/hermes-market-skills 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-08 10 → 2026-12-02 11（+1）
+2026-11-08 10 → 2026-12-03 12（+2）
 
 
 ---

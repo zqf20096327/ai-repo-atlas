@@ -1,6 +1,6 @@
 # antoinejaussoin/retro-board
 
-⭐ 814 · TypeScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/antoinejaussoin/retro-board) · [官网](https://www.retrospected.com) · 个人维护
+⭐ 814 · TypeScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/antoinejaussoin/retro-board) · [官网](https://www.retrospected.com) · 个人维护
 
 **为工程团队提供带 AI 教练的敏捷回顾看板**
 
@@ -46,12 +46,12 @@ Retrospected 是一个实时敏捷回顾看板，团队可在板上添加卡片�
 ```mermaid
 xychart-beta
     title "antoinejaussoin/retro-board 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-29", "2026-12-03"]
     y-axis "stars" 813 --> 818
     line [816, 817, 816, 815, 814, 814]
 ```
 
-2026-10-30 816 → 2026-12-02 814（-2）
+2026-10-31 816 → 2026-12-03 814（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # peintune/runjam
 
-⭐ 221 · Rust · MIT · 推送 2026-10-18 · [GitHub](https://github.com/peintune/runjam) · [官网](https://runjam.app) · 组织维护 · 中文 README
+⭐ 223 · Rust · MIT · 推送 2026-10-18 · [GitHub](https://github.com/peintune/runjam) · [官网](https://runjam.app) · 组织维护 · 中文 README
 
 **本地优先桌面端，统一管理多个 AI 编程 Agent CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "peintune/runjam 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 219 --> 223
-    line [221, 220, 221, 222, 221, 221]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 219 --> 224
+    line [221, 220, 221, 222, 221, 223]
 ```
 
-2026-10-30 221 → 2026-12-02 221（+0）
+2026-10-31 221 → 2026-12-03 223（+2）
 
 
 ---

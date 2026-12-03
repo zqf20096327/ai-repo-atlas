@@ -1,6 +1,6 @@
 # pilotspace/ADD
 
-⭐ 19 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/pilotspace/ADD) · [官网](https://www.npmjs.com/package/@pilotspace/add) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/pilotspace/ADD) · [官网](https://www.npmjs.com/package/@pilotspace/add) · 组织维护
 
 **给 AI 编码代理的技能文件：让每次改动留下规则、假设与可复核证据**
 
@@ -46,12 +46,12 @@ ADD 是一个安装到项目中的单个 skill 文件（无引擎、无 CLI）�
 ```mermaid
 xychart-beta
     title "pilotspace/ADD 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 18（-1）
 
 
 ---

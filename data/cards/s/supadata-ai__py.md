@@ -1,6 +1,6 @@
 # supadata-ai/py
 
-⭐ 21 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/supadata-ai/py) · [官网](https://supadata.ai) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/supadata-ai/py) · [官网](https://supadata.ai) · 组织维护
 
 **Supadata 数据抓取 API 的官方 Python SDK**
 
@@ -45,12 +45,12 @@ Supadata API 的官方 Python 客户端库，供开发者通过 API key 调用 S
 ```mermaid
 xychart-beta
     title "supadata-ai/py 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-10-30 21 → 2026-12-02 21（+0）
+2026-10-31 21 → 2026-12-03 22（+1）
 
 
 ---

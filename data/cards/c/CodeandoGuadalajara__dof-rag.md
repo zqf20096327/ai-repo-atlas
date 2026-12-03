@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CodeandoGuadalajara/dof-rag 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "CodeandoGuadalajara/dof-rag 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-10-30 25 → 2026-12-02 26（+1）
+2026-10-31 25 → 2026-12-03 26（+1）
 
 
 ---

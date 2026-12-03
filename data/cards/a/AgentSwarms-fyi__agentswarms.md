@@ -1,6 +1,6 @@
 # AgentSwarms-fyi/agentswarms
 
-⭐ 310 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
+⭐ 310 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
 **自托管代理 AI 与数据平台：agent、RAG、ETL、湖仓与 BI 一体**
 
@@ -46,13 +46,13 @@ AgentSwarms 是一个自托管（self-hosted）的开源可用（source-availabl
 
 ```mermaid
 xychart-beta
-    title "AgentSwarms-fyi/agentswarms 星数(近 15 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02"]
+    title "AgentSwarms-fyi/agentswarms 星数(近 16 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 277 --> 313
-    line [286, 288, 290, 280, 295, 297, 298, 300, 301, 302, 303, 304, 305, 306, 310]
+    line [286, 288, 290, 280, 295, 297, 298, 300, 301, 302, 303, 304, 305, 306, 310, 310]
 ```
 
-2026-10-30 286 → 2026-12-02 310（+24）
+2026-10-31 286 → 2026-12-03 310（+24）
 
 
 ---

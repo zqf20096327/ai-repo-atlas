@@ -1,6 +1,6 @@
 # agentclientprotocol/python-sdk
 
-⭐ 355 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
+⭐ 356 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
 
 **构建 ACP 协议 agent 与客户端的 Python SDK**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentclientprotocol/python-sdk 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 340 --> 356
-    line [342, 343, 344, 341, 346, 347, 348, 349, 352, 354, 355, 355]
+    title "agentclientprotocol/python-sdk 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-15", "2026-11-20", "2026-11-23", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 340 --> 357
+    line [343, 344, 341, 346, 347, 348, 349, 352, 354, 355, 356]
 ```
 
-2026-10-30 342 → 2026-12-02 355（+13）
+2026-10-31 343 → 2026-12-03 356（+13）
 
 
 ---

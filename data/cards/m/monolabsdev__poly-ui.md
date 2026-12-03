@@ -1,6 +1,6 @@
 # monolabsdev/poly-ui
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/monolabsdev/poly-ui) · [官网](https://www.polyui.co.uk/) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/monolabsdev/poly-ui) · [官网](https://www.polyui.co.uk/) · 组织维护
 
 **本地模型与云端供应商聚合的桌面 AI 对话客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "monolabsdev/poly-ui 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 17（+0）
 
 
 ---

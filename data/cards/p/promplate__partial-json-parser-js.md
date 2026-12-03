@@ -1,6 +1,6 @@
 # promplate/partial-json-parser-js
 
-⭐ 248 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/promplate/partial-json-parser-js) · [官网](https://npmx.dev/partial-json) · 组织维护
+⭐ 249 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/promplate/partial-json-parser-js) · [官网](https://npmx.dev/partial-json) · 组织维护
 
 **解析 LLM 流式输出的不完整 JSON 的 JS 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "promplate/partial-json-parser-js 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 245 --> 249
-    line [246, 248, 248]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 245 --> 250
+    line [246, 248, 249]
 ```
 
-2026-10-30 246 → 2026-12-02 248（+2）
+2026-10-31 246 → 2026-12-03 249（+3）
 
 
 ---

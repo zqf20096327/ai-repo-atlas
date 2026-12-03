@@ -1,6 +1,6 @@
 # Thanatos9404/llmslim
 
-⭐ 27 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
 
 **给 AI agent 的长期记忆与上下文压缩层：无 LLM 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Thanatos9404/llmslim 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03"]
     y-axis "stars" 20 --> 28
     line [24, 21, 25, 26, 27, 26, 27, 27]
 ```
 
-2026-10-30 24 → 2026-12-02 27（+3）
+2026-10-31 24 → 2026-12-03 27（+3）
 
 
 ---

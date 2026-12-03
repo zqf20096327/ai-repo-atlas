@@ -1,6 +1,6 @@
 # padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server
 
-⭐ 40 · TypeScript · 推送 2026-11-29 · [GitHub](https://github.com/padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-12-01 · [GitHub](https://github.com/padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server) · 个人维护
 
 **Playwright 测试框架 + MCP 服务器：让 AI 客户端运行与读取测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "padmarajnidagundi/Playwright-AI-Agent-POM-MCP-Server 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-10-30 39 → 2026-12-02 40（+1）
+2026-10-31 39 → 2026-12-03 40（+1）
 
 
 ---

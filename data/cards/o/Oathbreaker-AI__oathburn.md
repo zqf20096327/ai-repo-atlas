@@ -1,6 +1,6 @@
 # Oathbreaker-AI/oathburn
 
-⭐ 120 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
+⭐ 161 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
 **为开源权重 LLM 自动去除拒答行为，无需训练**
 
@@ -45,13 +45,13 @@ Oathburn 是 Heretic 的维护分支，通过 ARA/abliteration 修改模型参�
 
 ```mermaid
 xychart-beta
-    title "Oathbreaker-AI/oathburn 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 82 --> 123
-    line [85, 120]
+    title "Oathbreaker-AI/oathburn 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 78 --> 168
+    line [85, 120, 161]
 ```
 
-2026-11-30 85 → 2026-12-02 120（+35）
+2026-11-30 85 → 2026-12-03 161（+76）
 
 
 ---

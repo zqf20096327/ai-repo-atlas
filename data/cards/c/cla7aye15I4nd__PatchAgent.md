@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cla7aye15I4nd/PatchAgent 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-12-02"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    title "cla7aye15I4nd/PatchAgent 星数(近 2 点)"
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 125 --> 127
+    line [126, 126]
 ```
 
-2026-10-30 125 → 2026-12-02 126（+1）
+2026-10-31 126 → 2026-12-03 126（+0）
 
 
 ---

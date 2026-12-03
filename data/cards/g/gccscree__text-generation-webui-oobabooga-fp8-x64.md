@@ -1,6 +1,6 @@
 # gccscree/text-generation-webui-oobabooga-fp8-x64
 
-⭐ 172 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gccscree/text-generation-webui-oobabooga-fp8-x64) · 个人维护
+⭐ 166 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/gccscree/text-generation-webui-oobabooga-fp8-x64) · 个人维护
 
 **Windows x64 免安装分发版：本地运行 LLM 文本生成 WebUI**
 
@@ -39,6 +39,18 @@
 
 > L13: **Text Generation WebUI (Oobabooga)** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bun
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gccscree/text-generation-webui-oobabooga-fp8-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 165 --> 173
+    line [172, 166]
+```
+
+2026-12-02 172 → 2026-12-03 166（-6）
 
 
 ---

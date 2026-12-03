@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-csharp
 
-⭐ 140 · C# · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/milvus-io/milvus-sdk-csharp) · 组织维护
+⭐ 140 · C# · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/milvus-io/milvus-sdk-csharp) · 组织维护
 
 **面向 .NET 开发者的 Milvus 向量数据库官方 C# 客户端**
 
@@ -45,13 +45,13 @@ Milvus 向量数据库的官方 C# SDK，仓库内含两代客户端：V2（Milv
 
 ```mermaid
 xychart-beta
-    title "milvus-io/milvus-sdk-csharp 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "milvus-io/milvus-sdk-csharp 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 137 --> 141
-    line [138, 139, 138, 139, 140]
+    line [138, 139, 138, 139, 140, 140]
 ```
 
-2026-10-30 138 → 2026-12-02 140（+2）
+2026-10-31 138 → 2026-12-03 140（+2）
 
 
 ---

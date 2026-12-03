@@ -1,6 +1,6 @@
 # benedekrozemberczki/shapley
 
-⭐ 228 · Python · MIT · 推送 2026-01-01 · [GitHub](https://github.com/benedekrozemberczki/shapley) · 个人维护
+⭐ 229 · Python · MIT · 推送 2026-01-01 · [GitHub](https://github.com/benedekrozemberczki/shapley) · 个人维护
 
 **计算集成学习中分类器 Shapley 值的 Python 库**
 
@@ -44,12 +44,12 @@ CIKM 2021 论文 "The Shapley Value of Classifiers in Ensemble Games" 的官方�
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/shapley 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 227 --> 229
-    line [228, 228]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 227 --> 230
+    line [228, 229]
 ```
 
-2026-10-30 228 → 2026-12-02 228（+0）
+2026-10-31 228 → 2026-12-03 229（+1）
 
 
 ---

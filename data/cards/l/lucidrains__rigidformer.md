@@ -1,6 +1,6 @@
 # lucidrains/rigidformer
 
-⭐ 32 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/lucidrains/rigidformer) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/lucidrains/rigidformer) · 个人维护
 
 **RigidFormer 论文的 PyTorch 实现：用 Transformer 学习刚体动力学**
 
@@ -45,12 +45,12 @@ MIT 与 Meta 合作的 RigidFormer（Learning Rigid Dynamics using Transformers�
 ```mermaid
 xychart-beta
     title "lucidrains/rigidformer 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 30 --> 33
+    line [32, 31]
 ```
 
-2026-10-30 32 → 2026-12-02 32（+0）
+2026-10-31 32 → 2026-12-03 31（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangyuahn/nori-code
 
-⭐ 19 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/wangyuahn/nori-code) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/wangyuahn/nori-code) · 个人维护 · 中文 README
 
 **面向持久多 agent 团队的编码助手（CLI/TUI + Electron 桌面）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wangyuahn/nori-code 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 18（-1）
 
 
 ---

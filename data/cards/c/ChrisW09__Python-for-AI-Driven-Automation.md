@@ -1,6 +1,6 @@
 # ChrisW09/Python-for-AI-Driven-Automation
 
-⭐ 29 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ChrisW09/Python-for-AI-Driven-Automation) · [官网](https://chrisw09.github.io/Python-for-AI-Driven-Automation/) · 个人维护
+⭐ 31 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ChrisW09/Python-for-AI-Driven-Automation) · [官网](https://chrisw09.github.io/Python-for-AI-Driven-Automation/) · 个人维护
 
 **从 Python 入门到上线 AI 自动化的实践课程（134 个笔记本）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChrisW09/Python-for-AI-Driven-Automation 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 26 --> 30
-    line [27, 29, 29]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 26 --> 32
+    line [27, 29, 31]
 ```
 
-2026-10-30 27 → 2026-12-02 29（+2）
+2026-10-31 27 → 2026-12-03 31（+4）
 
 
 ---

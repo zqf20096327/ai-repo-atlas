@@ -1,6 +1,6 @@
 # daimonionnn/amd-vega-rocm-vulkan-llm-toolkit
 
-⭐ 23 · Shell · MIT · 推送 2026-09-15 · [GitHub](https://github.com/daimonionnn/amd-vega-rocm-vulkan-llm-toolkit) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-09-15 · [GitHub](https://github.com/daimonionnn/amd-vega-rocm-vulkan-llm-toolkit) · 个人维护
 
 **在 AMD Vega 核显上运行本地 LLM 的脚本与基准工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daimonionnn/amd-vega-rocm-vulkan-llm-toolkit 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 16 --> 24
-    line [19, 20, 17, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 16 --> 25
+    line [19, 20, 17, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-10-30 19 → 2026-12-02 23（+4）
+2026-10-31 19 → 2026-12-03 24（+5）
 
 
 ---

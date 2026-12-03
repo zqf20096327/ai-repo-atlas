@@ -1,6 +1,6 @@
 # oracle/accelerated-data-science
 
-⭐ 126 · Python · UPL-1.0 · 推送 2026-10-23 · [GitHub](https://github.com/oracle/accelerated-data-science) · [官网](https://accelerated-data-science.readthedocs.io/) · 组织维护
+⭐ 126 · Python · UPL-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/oracle/accelerated-data-science) · [官网](https://accelerated-data-science.readthedocs.io/) · 组织维护
 
 **Oracle 云数据科学 Python SDK：模型全生命周期管理与 OCI 服务接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oracle/accelerated-data-science 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-12-03"]
     y-axis "stars" 123 --> 127
     line [124, 125, 124, 125, 126, 126]
 ```
 
-2026-10-30 124 → 2026-12-02 126（+2）
+2026-10-31 124 → 2026-12-03 126（+2）
 
 
 ---

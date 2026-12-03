@@ -1,6 +1,6 @@
 # SIU-Sirocco-2025/Eco-Track
 
-⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/SIU-Sirocco-2025/Eco-Track) · [官网](https://ecotrack.asia/) · 组织维护
+⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/SIU-Sirocco-2025/Eco-Track) · [官网](https://ecotrack.salgo.io.vn) · 组织维护
 
 **胡志明市空气质量监测与 24 小时 AQI 预测系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SIU-Sirocco-2025/Eco-Track 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

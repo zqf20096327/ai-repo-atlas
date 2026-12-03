@@ -46,12 +46,12 @@ Windows 桌面应用（Rust/React/SQLite 栈），读取本地 AI 工具已生�
 ```mermaid
 xychart-beta
     title "engasnm111/lnwdeck 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 13（+0）
 
 
 ---

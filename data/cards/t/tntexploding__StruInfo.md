@@ -1,6 +1,6 @@
 # tntexploding/StruInfo
 
-⭐ 91 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/tntexploding/StruInfo) · 个人维护 · 中文 README
+⭐ 92 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/tntexploding/StruInfo) · 个人维护 · 中文 README
 
 **自托管个人文档知识库：整理检索、问答与图谱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tntexploding/StruInfo 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-26", "2026-11-27", "2026-12-03"]
     y-axis "stars" 90 --> 93
-    line [91, 92, 91, 91]
+    line [91, 92, 91, 92]
 ```
 
-2026-10-30 91 → 2026-12-02 91（+0）
+2026-10-31 91 → 2026-12-03 92（+1）
 
 
 ---

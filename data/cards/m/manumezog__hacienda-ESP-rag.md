@@ -1,6 +1,6 @@
 # manumezog/hacienda-ESP-rag
 
-⭐ 5 · TypeScript · 推送 2026-10-18 · [GitHub](https://github.com/manumezog/hacienda-ESP-rag) · [官网](https://hacienda-esp-rag.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向法律/财税场景的 RAG 基准：MRL 压缩向量+本地文本回填**
 

@@ -45,12 +45,12 @@ ericc-ch/copilot-api 的 fork，通过逆向工程的 GitHub Copilot 代理，�
 ```mermaid
 xychart-beta
     title "xianml/copilot-api-pro 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-12-03"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-10-30 23 → 2026-12-02 22（-1）
+2026-10-31 23 → 2026-12-03 22（-1）
 
 
 ---

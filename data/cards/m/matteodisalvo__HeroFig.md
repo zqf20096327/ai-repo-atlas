@@ -1,6 +1,6 @@
 # matteodisalvo/HeroFig
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/matteodisalvo/HeroFig) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/matteodisalvo/HeroFig) · 个人维护
 
 **科研人员绘制论文出版级插图的桌面可视化编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matteodisalvo/HeroFig 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 13, 14, 14]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 13, 14, 15]
 ```
 
-2026-10-30 13 → 2026-12-02 14（+1）
+2026-10-31 13 → 2026-12-03 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # BaseInfinity/claude-sdlc-harness
 
-⭐ 53 · Shell · 推送 2026-11-17 · [GitHub](https://github.com/BaseInfinity/claude-sdlc-harness) · [官网](https://www.npmjs.com/package/agentic-sdlc-wizard) · 个人维护
+⭐ 55 · Shell · 推送 2026-11-17 · [GitHub](https://github.com/BaseInfinity/claude-sdlc-harness) · [官网](https://www.npmjs.com/package/agentic-sdlc-wizard) · 个人维护
 
 **给 Claude Code 加装 SDLC 纪律的钩子/技能工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BaseInfinity/claude-sdlc-harness 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 50 --> 54
-    line [52, 53, 51, 53, 53]
+    title "BaseInfinity/claude-sdlc-harness 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 50 --> 56
+    line [53, 51, 53, 55]
 ```
 
-2026-10-30 52 → 2026-12-02 53（+1）
+2026-10-31 53 → 2026-12-03 55（+2）
 
 
 ---

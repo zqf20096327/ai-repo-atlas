@@ -1,6 +1,6 @@
 # CHIANGEL/Awesome-LLM-for-RecSys
 
-⭐ 1,567 · MIT · 推送 2026-10-26 · [GitHub](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) · 个人维护 · 中文 README
+⭐ 1,569 · MIT · 推送 2026-10-26 · [GitHub](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) · 个人维护 · 中文 README
 
 **LLM 推荐系统论文与资源清单（附 TOIS 综述）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CHIANGEL/Awesome-LLM-for-RecSys 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 1562 --> 1569
-    line [1566, 1563, 1568, 1567, 1566, 1567, 1568, 1567]
+    title "CHIANGEL/Awesome-LLM-for-RecSys 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 1562 --> 1570
+    line [1566, 1563, 1568, 1567, 1566, 1567, 1568, 1567, 1569]
 ```
 
-2026-10-30 1,566 → 2026-12-02 1,567（+1）
+2026-10-31 1,566 → 2026-12-03 1,569（+3）
 
 
 ---

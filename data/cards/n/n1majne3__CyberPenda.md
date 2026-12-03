@@ -1,6 +1,6 @@
 # n1majne3/CyberPenda
 
-⭐ 43 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/n1majne3/CyberPenda) · [官网](https://cyberpenda-demo.vercel.app) · 个人维护 · 中文 README
+⭐ 50 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/n1majne3/CyberPenda) · [官网](https://cyberpenda-demo.vercel.app) · 个人维护 · 中文 README
 
 **本地优先的授权渗透测试 agent 工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "n1majne3/CyberPenda 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 25 --> 44
-    line [27, 28, 26, 31, 32, 33, 43]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 24 --> 52
+    line [28, 26, 31, 32, 33, 43, 50]
 ```
 
-2026-10-30 27 → 2026-12-02 43（+16）
+2026-10-31 28 → 2026-12-03 50（+22）
 
 
 ---

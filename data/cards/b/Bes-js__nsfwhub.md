@@ -41,6 +41,18 @@
 > L16: The upstream API serves explicit adult content.
 > L65: |`Nsfw.gif(options?)`|Request a known category by method name.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Bes-js/nsfwhub 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 82 --> 84
+    line [83, 83]
+```
+
+2026-12-02 83 → 2026-12-03 83（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `7c937b856ce9` · [字段定义](../../DATASET.md)*

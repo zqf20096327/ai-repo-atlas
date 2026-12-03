@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bncc-dev/bncc-benchmark 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-12-02"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    title "bncc-dev/bncc-benchmark 星数(近 2 点)"
+    x-axis ["2026-10-29", "2026-12-03"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-10-28 10 → 2026-12-02 12（+2）
+2026-10-29 12 → 2026-12-03 12（+0）
 
 
 ---

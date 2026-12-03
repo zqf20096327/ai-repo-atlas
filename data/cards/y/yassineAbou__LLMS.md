@@ -45,12 +45,12 @@ Kotlin Multiplatform + Compose 构建的多端应用，覆盖 Android、iOS、De
 ```mermaid
 xychart-beta
     title "yassineAbou/LLMS 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-10-30 71 → 2026-12-02 71（+0）
+2026-10-31 71 → 2026-12-03 71（+0）
 
 
 ---

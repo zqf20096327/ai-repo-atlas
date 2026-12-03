@@ -1,6 +1,6 @@
 # Vivswan/litellm-vscode-chat
 
-⭐ 75 · TypeScript · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Vivswan/litellm-vscode-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=vivswan.litellm-vscode-chat) · 个人维护
+⭐ 75 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Vivswan/litellm-vscode-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=vivswan.litellm-vscode-chat) · 个人维护
 
 **让 VS Code Copilot Chat 接入 100+ LLM 的 LiteLLM 扩展**
 
@@ -45,13 +45,13 @@ VS Code 扩展：通过 LiteLLM 代理为 GitHub Copilot Chat 提供统一的 10
 
 ```mermaid
 xychart-beta
-    title "Vivswan/litellm-vscode-chat 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-26", "2026-12-02"]
+    title "Vivswan/litellm-vscode-chat 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-20", "2026-11-26", "2026-12-03"]
     y-axis "stars" 68 --> 76
-    line [70, 71, 69, 72, 73, 74, 75, 75]
+    line [71, 69, 72, 73, 74, 75, 75]
 ```
 
-2026-10-30 70 → 2026-12-02 75（+5）
+2026-10-31 71 → 2026-12-03 75（+4）
 
 
 ---

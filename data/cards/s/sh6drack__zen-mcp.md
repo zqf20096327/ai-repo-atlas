@@ -1,6 +1,6 @@
 # sh6drack/zen-mcp
 
-⭐ 29 · JavaScript · 推送 2026-05-16 · [GitHub](https://github.com/sh6drack/zen-mcp) · 个人维护
+⭐ 30 · JavaScript · 推送 2026-05-16 · [GitHub](https://github.com/sh6drack/zen-mcp) · 个人维护
 
 **面向 Zen Browser 的 MCP 服务器：让 AI 客户端自动化浏览器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sh6drack/zen-mcp 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 23 --> 30
-    line [27, 24, 28, 29, 29]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 23 --> 31
+    line [27, 24, 28, 29, 30]
 ```
 
-2026-10-30 27 → 2026-12-02 29（+2）
+2026-10-31 27 → 2026-12-03 30（+3）
 
 
 ---

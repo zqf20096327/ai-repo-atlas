@@ -1,6 +1,6 @@
 # conorbronsdon/ai-tools-for-creators
 
-⭐ 14 · MIT · 推送 2026-11-30 · [GitHub](https://github.com/conorbronsdon/ai-tools-for-creators) · [官网](https://conorbronsdon.com/go/ai-tools-for-creators) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/conorbronsdon/ai-tools-for-creators) · [官网](https://conorbronsdon.com/go/ai-tools-for-creators) · 个人维护
 
 **面向内容创作者的 AI 技能与 MCP 服务器策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "conorbronsdon/ai-tools-for-creators 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-29", "2026-12-03"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

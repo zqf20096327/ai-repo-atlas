@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Drama-3
 
-⭐ 33 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护 · 中文 README
+⭐ 35 · Python · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/T8mars/Comfyui-Drama-3) · [官网](https://huggingface.co/t8star/Drama-3-Comfy) · 个人维护 · 中文 README
 
 **DRAMA-3 本地语音创作工作室与 ComfyUI 原生节点集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "T8mars/Comfyui-Drama-3 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 2 --> 35
-    line [9, 11, 15, 18, 4, 23, 25, 28, 29, 30, 33, 33]
+    title "T8mars/Comfyui-Drama-3 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 1 --> 38
+    line [11, 15, 18, 4, 23, 25, 28, 29, 30, 33, 35]
 ```
 
-2026-10-30 9 → 2026-12-02 33（+24）
+2026-10-31 11 → 2026-12-03 35（+24）
 
 
 ---

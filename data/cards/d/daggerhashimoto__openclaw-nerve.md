@@ -1,6 +1,6 @@
 # daggerhashimoto/openclaw-nerve
 
-⭐ 872 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
+⭐ 871 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
 **OpenClaw 的自托管实时 Web 控制台：语音、看板与会话管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "daggerhashimoto/openclaw-nerve 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02"]
+    title "daggerhashimoto/openclaw-nerve 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-10", "2026-11-15", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03"]
     y-axis "stars" 870 --> 877
-    line [874, 875, 876, 873, 874, 873, 872, 871, 872, 872]
+    line [875, 876, 873, 874, 873, 872, 871, 872, 871]
 ```
 
-2026-10-30 874 → 2026-12-02 872（-2）
+2026-10-31 875 → 2026-12-03 871（-4）
 
 
 ---

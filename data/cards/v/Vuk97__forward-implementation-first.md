@@ -1,6 +1,6 @@
 # Vuk97/forward-implementation-first
 
-⭐ 186 · Shell · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Vuk97/forward-implementation-first) · 个人维护
+⭐ 187 · Shell · MIT · 推送 2026-08-31 · [GitHub](https://github.com/Vuk97/forward-implementation-first) · 个人维护
 
 **给编码 agent 的行为规则技能：先交付实现，不被自造的簿记卡住**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vuk97/forward-implementation-first 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 179 --> 187
-    line [180, 181, 180, 184, 185, 186, 186]
+    title "Vuk97/forward-implementation-first 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 179 --> 188
+    line [181, 180, 184, 185, 186, 187]
 ```
 
-2026-10-30 180 → 2026-12-02 186（+6）
+2026-10-31 181 → 2026-12-03 187（+6）
 
 
 ---

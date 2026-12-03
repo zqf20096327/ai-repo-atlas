@@ -1,6 +1,6 @@
 # OlehDemishev/AIHubBar
 
-⭐ 3 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/OlehDemishev/AIHubBar) · [官网](https://olehdemishev.github.io/AIHubBar/) · 个人维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/OlehDemishev/AIHubBar) · [官网](https://olehdemishev.github.io/AIHubBar/) · 个人维护 · 中文 README
 
 **macOS 菜单栏 AI 服务用量与会话管理面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OlehDemishev/AIHubBar 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-12-02 3（+0）
+2026-11-28 3 → 2026-12-03 4（+1）
 
 
 ---

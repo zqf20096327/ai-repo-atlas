@@ -1,6 +1,6 @@
 # mohammadtavakoli78/BEAM
 
-⭐ 179 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/mohammadtavakoli78/BEAM) · 个人维护
+⭐ 180 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/mohammadtavakoli78/BEAM) · 个人维护
 
 **LLM 长期记忆评测基准 BEAM 与记忆增强框架 LIGHT（ICLR 2026）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohammadtavakoli78/BEAM 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 163 --> 180
-    line [167, 164, 173, 175, 176, 177, 179]
+    title "mohammadtavakoli78/BEAM 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 163 --> 181
+    line [167, 164, 173, 175, 176, 177, 179, 180]
 ```
 
-2026-10-30 167 → 2026-12-02 179（+12）
+2026-10-31 167 → 2026-12-03 180（+13）
 
 
 ---

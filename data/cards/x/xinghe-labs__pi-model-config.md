@@ -1,6 +1,6 @@
 # xinghe-labs/pi-model-config
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/xinghe-labs/pi-model-config) · [官网](https://www.npmjs.com/package/pi-model-config) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/xinghe-labs/pi-model-config) · [官网](https://www.npmjs.com/package/pi-model-config) · 组织维护 · 中文 README
 
 **给 Pi 用户添加并同步第三方模型端点配置的 CLI 扩展**
 
@@ -45,12 +45,12 @@ Pi 编码代理的扩展包：从 URL 与 API key 添加第三方、自托管或
 ```mermaid
 xychart-beta
     title "xinghe-labs/pi-model-config 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
+    x-axis ["2026-11-30", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-30 3 → 2026-12-02 3（+0）
+2026-11-30 3 → 2026-12-03 3（+0）
 
 
 ---

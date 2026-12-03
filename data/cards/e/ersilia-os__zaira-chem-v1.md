@@ -1,6 +1,6 @@
 # ersilia-os/zaira-chem-v1
 
-⭐ 47 · Python · GPL-3.0 · 推送 2026-07-07 · [GitHub](https://github.com/ersilia-os/zaira-chem-v1) · 组织维护
+⭐ 48 · Python · GPL-3.0 · 推送 2026-07-07 · [GitHub](https://github.com/ersilia-os/zaira-chem-v1) · 组织维护
 
 **化学结构的自动机器学习 (Q)SAR 建模库（已归档版本）**
 
@@ -45,12 +45,12 @@ Ersilia 系列工具中面向生物医学问题的自动化机器学习库，本
 ```mermaid
 xychart-beta
     title "ersilia-os/zaira-chem-v1 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-10-30 47 → 2026-12-02 47（+0）
+2026-10-31 47 → 2026-12-03 48（+1）
 
 
 ---

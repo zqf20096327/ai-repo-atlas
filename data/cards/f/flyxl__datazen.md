@@ -1,6 +1,6 @@
 # flyxl/datazen
 
-⭐ 120 · Rust · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/flyxl/datazen) · [官网](https://flyxl.github.io/datazen/) · 个人维护 · 中文 README
+⭐ 120 · Rust · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/flyxl/datazen) · [官网](https://flyxl.github.io/datazen/) · 个人维护 · 中文 README
 
 **面向开发者的开源桌面数据库客户端，支持 AI 诊断与 MCP**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "flyxl/datazen 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-08", "2026-11-14", "2026-11-15", "2026-12-02"]
+    title "flyxl/datazen 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-14", "2026-11-15", "2026-12-03"]
     y-axis "stars" 116 --> 121
-    line [118, 117, 118, 119, 120, 120]
+    line [117, 118, 119, 120, 120]
 ```
 
-2026-10-30 118 → 2026-12-02 120（+2）
+2026-10-31 117 → 2026-12-03 120（+3）
 
 
 ---

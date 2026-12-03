@@ -1,6 +1,6 @@
 # google/agents-cli-extensions
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google/agents-cli-extensions) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/google/agents-cli-extensions) · 组织维护
 
 **agents-cli 的官方扩展集合：接入其他 agent 框架**
 
@@ -44,13 +44,13 @@ Google Agents CLI 团队维护的扩展仓库，扩展机制通过覆盖或新�
 
 ```mermaid
 xychart-beta
-    title "google/agents-cli-extensions 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-02"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "google/agents-cli-extensions 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-21 10 → 2026-12-02 11（+1）
+2026-11-21 10 → 2026-12-03 12（+2）
 
 
 ---

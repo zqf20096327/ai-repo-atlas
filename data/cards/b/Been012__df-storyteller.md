@@ -1,6 +1,6 @@
 # Been012/df-storyteller
 
-⭐ 15 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Been012/df-storyteller) · [官网](https://github.com/Been012/df-storyteller/wiki) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Been012/df-storyteller) · [官网](https://github.com/Been012/df-storyteller/wiki) · 个人维护
 
 **矮人要塞玩家的编年史日志与传说浏览器，可选 AI 辅助写作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Been012/df-storyteller 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 13 --> 16
-    line [14, 15, 14, 15, 15]
+    line [14, 15, 14, 15, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 15（+1）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

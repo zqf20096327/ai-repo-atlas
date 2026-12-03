@@ -1,6 +1,6 @@
 # LAMDA-NeSy/ChinaTravel
 
-⭐ 141 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/LAMDA-NeSy/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
+⭐ 142 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/LAMDA-NeSy/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
 
 **面向语言 Agent 的中文真实旅行规划基准（评测数据集+评估器）**
 
@@ -45,13 +45,13 @@ LAMDA-NeSy 维护的旅行规划基准：提供中英双语结构化沙盒数据
 
 ```mermaid
 xychart-beta
-    title "LAMDA-NeSy/ChinaTravel 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 134 --> 142
-    line [136, 137, 135, 138, 139, 140, 141, 141]
+    title "LAMDA-NeSy/ChinaTravel 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-16", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 134 --> 143
+    line [137, 135, 138, 139, 140, 141, 142]
 ```
 
-2026-10-30 136 → 2026-12-02 141（+5）
+2026-10-31 137 → 2026-12-03 142（+5）
 
 
 ---

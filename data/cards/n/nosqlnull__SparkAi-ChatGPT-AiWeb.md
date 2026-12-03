@@ -1,6 +1,6 @@
 # nosqlnull/SparkAi-ChatGPT-AiWeb
 
-⭐ 78 · JavaScript · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/nosqlnull/SparkAi-ChatGPT-AiWeb) · [官网](https://docs.sparkaigc.com) · 个人维护 · 中文 README
+⭐ 79 · JavaScript · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/nosqlnull/SparkAi-ChatGPT-AiWeb) · [官网](https://docs.sparkaigc.com) · 个人维护 · 中文 README
 
 **可私有部署的 AIGC 商业网站系统：AI 对话/绘画/视频+会员支付**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nosqlnull/SparkAi-ChatGPT-AiWeb 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78]
+    title "nosqlnull/SparkAi-ChatGPT-AiWeb 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-10-30 76 → 2026-12-02 78（+2）
+2026-10-31 76 → 2026-12-03 79（+3）
 
 
 ---

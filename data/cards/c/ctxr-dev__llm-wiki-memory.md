@@ -1,6 +1,6 @@
 # ctxr-dev/llm-wiki-memory
 
-⭐ 129 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/ctxr-dev/llm-wiki-memory) · 组织维护
+⭐ 130 · JavaScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/ctxr-dev/llm-wiki-memory) · 组织维护
 
 **给 AI 编程 agent 的本地 git 版本化记忆层（MCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ctxr-dev/llm-wiki-memory 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-28", "2026-12-03"]
     y-axis "stars" 128 --> 131
-    line [129, 130, 129, 129]
+    line [129, 130, 129, 130]
 ```
 
-2026-10-30 129 → 2026-12-02 129（+0）
+2026-10-31 129 → 2026-12-03 130（+1）
 
 
 ---

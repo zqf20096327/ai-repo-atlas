@@ -1,6 +1,6 @@
 # MoaKK/AI-Code-Reviewer
 
-⭐ 41 · TypeScript · 推送 2026-05-04 · [GitHub](https://github.com/MoaKK/AI-Code-Reviewer) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-05-04 · [GitHub](https://github.com/MoaKK/AI-Code-Reviewer) · 个人维护
 
 **用 Claude API 自动审查 PR 的 GitHub Actions 机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MoaKK/AI-Code-Reviewer 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19", "2026-12-03"]
     y-axis "stars" 36 --> 43
-    line [39, 37, 38, 41, 42, 41, 41]
+    line [39, 37, 38, 41, 42, 41, 40]
 ```
 
-2026-10-30 39 → 2026-12-02 41（+2）
+2026-10-31 39 → 2026-12-03 40（+1）
 
 
 ---

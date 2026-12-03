@@ -1,6 +1,6 @@
 # Chess-analysis-mcp/tintins-chess-analysis
 
-⭐ 60 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://chess-analysis-mcp.github.io/tintins-chess-analysis/) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://chess-analysis-mcp.github.io/tintins-chess-analysis/) · 个人维护
 
 **国际象棋复盘教练：Stockfish 引擎分析 + LLM 白话讲解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chess-analysis-mcp/tintins-chess-analysis 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 51 --> 61
-    line [54, 52, 56, 58, 59, 60, 60]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 51 --> 62
+    line [54, 52, 56, 58, 59, 60, 61]
 ```
 
-2026-10-30 54 → 2026-12-02 60（+6）
+2026-10-31 54 → 2026-12-03 61（+7）
 
 
 ---

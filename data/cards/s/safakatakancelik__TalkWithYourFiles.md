@@ -1,6 +1,6 @@
 # safakatakancelik/TalkWithYourFiles
 
-⭐ 94 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/safakatakancelik/TalkWithYourFiles) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/safakatakancelik/TalkWithYourFiles) · 个人维护
 
 **上传文档并提问的开源 RAG 问答应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "safakatakancelik/TalkWithYourFiles 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 92 --> 95
-    line [94, 93, 94, 93, 94, 94]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 92 --> 96
+    line [94, 93, 94, 93, 94, 95]
 ```
 
-2026-10-30 94 → 2026-12-02 94（+0）
+2026-10-31 94 → 2026-12-03 95（+1）
 
 
 ---

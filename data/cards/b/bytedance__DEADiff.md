@@ -1,6 +1,6 @@
 # bytedance/DEADiff
 
-⭐ 279 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bytedance/DEADiff) · 组织维护 · 中文 README
+⭐ 280 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/bytedance/DEADiff) · 组织维护 · 中文 README
 
 **风格化文生图扩散模型：按参考图风格生成新图像**
 
@@ -44,12 +44,12 @@ CVPR 2024 论文 DEADiff 的官方实现，由中科大与字节跳动人员完�
 ```mermaid
 xychart-beta
     title "bytedance/DEADiff 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 277 --> 280
-    line [278, 279, 279]
+    x-axis ["2026-10-30", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 277 --> 281
+    line [278, 279, 280]
 ```
 
-2026-10-29 278 → 2026-12-02 279（+1）
+2026-10-30 278 → 2026-12-03 280（+2）
 
 
 ---

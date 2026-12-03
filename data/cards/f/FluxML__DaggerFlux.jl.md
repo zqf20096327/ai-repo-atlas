@@ -1,6 +1,6 @@
 # FluxML/DaggerFlux.jl
 
-⭐ 69 · Julia · NOASSERTION · 推送 2026-06-12 · [GitHub](https://github.com/FluxML/DaggerFlux.jl) · 组织维护
+⭐ 69 · Julia · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/FluxML/DaggerFlux.jl) · 组织维护
 
 **Julia 包：为 Flux 模型提供跨多 worker/GPU 的分布式微分流水线**
 
@@ -44,12 +44,12 @@ Dagger.jl 与 Flux.jl 的早期集成包，通过 Dagger 的任务图调度将 F
 ```mermaid
 xychart-beta
     title "FluxML/DaggerFlux.jl 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-10-30 68 → 2026-12-02 69（+1）
+2026-10-31 68 → 2026-12-03 69（+1）
 
 
 ---

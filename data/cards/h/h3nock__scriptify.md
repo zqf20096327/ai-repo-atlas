@@ -1,6 +1,6 @@
 # h3nock/scriptify
 
-⭐ 13 · Python · 推送 2025-12-09 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-01 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
 
 **基于 LSTM+attention 的手写合成端到端项目：训练到部署**
 
@@ -45,12 +45,12 @@ PyTorch 实现的手写序列生成系统，复现 Alex Graves 论文的 3 层 L
 ```mermaid
 xychart-beta
     title "h3nock/scriptify 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 13（+0）
 
 
 ---

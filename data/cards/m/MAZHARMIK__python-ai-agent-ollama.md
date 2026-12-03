@@ -1,6 +1,6 @@
 # MAZHARMIK/python-ai-agent-ollama
 
-⭐ 50 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MAZHARMIK/python-ai-agent-ollama) · [官网](https://www.youtube.com/watch?v=f0HBW-47wwU&list=PLGSKQmIKK2zQ) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MAZHARMIK/python-ai-agent-ollama) · [官网](https://www.youtube.com/watch?v=f0HBW-47wwU&list=PLGSKQmIKK2zQ) · 个人维护
 
 **从零用 Python 写的本地 AI agent 教学项目，配合 Ollama 运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MAZHARMIK/python-ai-agent-ollama 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 27 --> 52
-    line [36, 37, 29, 40, 41, 42, 43, 45, 46, 47, 49, 50]
+    title "MAZHARMIK/python-ai-agent-ollama 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-19", "2026-11-21", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 27 --> 53
+    line [36, 37, 29, 40, 41, 42, 43, 45, 46, 47, 49, 50, 51]
 ```
 
-2026-10-30 36 → 2026-12-02 50（+14）
+2026-10-31 36 → 2026-12-03 51（+15）
 
 
 ---

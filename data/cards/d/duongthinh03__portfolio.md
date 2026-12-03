@@ -1,6 +1,6 @@
 # duongthinh03/portfolio
 
-⭐ 82 · Python · 推送 2026-06-30 · [GitHub](https://github.com/duongthinh03/portfolio) · [官网](https://dqt-03.vercel.app/) · 个人维护
+⭐ 81 · Python · 推送 2026-06-30 · [GitHub](https://github.com/duongthinh03/portfolio) · [官网](https://dqt-03.vercel.app/) · 个人维护
 
 **个人作品集网站：展示全栈/.NET 开发者的项目与经历**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "duongthinh03/portfolio 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 81 --> 85
-    line [83, 84, 83, 82, 82]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 80 --> 85
+    line [83, 84, 83, 82, 81]
 ```
 
-2026-10-30 83 → 2026-12-02 82（-1）
+2026-10-31 83 → 2026-12-03 81（-2）
 
 
 ---

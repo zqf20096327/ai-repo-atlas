@@ -1,6 +1,6 @@
 # raia-live/amfs
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/raia-live/amfs) · [官网](https://www.sense-lab.ai) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/raia-live/amfs) · [官网](https://www.sense-lab.ai) · 组织维护
 
 **给 AI agent 提供跨运行自我改进的记忆与经验引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raia-live/amfs 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 87 --> 95
-    line [90, 88, 91, 92, 93, 94, 94]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 87 --> 96
+    line [90, 88, 91, 92, 93, 94, 95]
 ```
 
-2026-10-30 90 → 2026-12-02 94（+4）
+2026-10-31 90 → 2026-12-03 95（+5）
 
 
 ---

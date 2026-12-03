@@ -1,6 +1,6 @@
 # mlnjsh/context-engineering
 
-⭐ 12 · MIT · 推送 2026-03-25 · [GitHub](https://github.com/mlnjsh/context-engineering) · 组织维护
+⭐ 13 · MIT · 推送 2026-03-25 · [GitHub](https://github.com/mlnjsh/context-engineering) · 组织维护
 
 **LLM 上下文工程研究资源指南：论文/视频/博文/工具清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mlnjsh/context-engineering 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

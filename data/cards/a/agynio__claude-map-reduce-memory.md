@@ -1,6 +1,6 @@
 # agynio/claude-map-reduce-memory
 
-⭐ 29 · TypeScript · MIT · 推送 2026-04-15 · [GitHub](https://github.com/agynio/claude-map-reduce-memory) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-04-15 · [GitHub](https://github.com/agynio/claude-map-reduce-memory) · 个人维护
 
 **Claude Code agent 的跨会话全局持久记忆 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agynio/claude-map-reduce-memory 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-10-30 29 → 2026-12-02 29（+0）
+2026-10-31 29 → 2026-12-03 30（+1）
 
 
 ---

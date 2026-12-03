@@ -40,6 +40,18 @@
 > L8: TE2Rules is a technique to explain Tree Ensemble models (TE) like XGBoost, Random Forest, trained on a binary classi
 > L50: TE2Rules contains a ```ModelExplainer``` class with an ```explain()``` method which returns a rule list correspondi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linkedin/TE2Rules 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 65 --> 67
+    line [66, 66]
+```
+
+2026-12-02 66 → 2026-12-03 66（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4f69107264c6` · [字段定义](../../DATASET.md)*

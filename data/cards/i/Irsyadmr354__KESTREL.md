@@ -1,6 +1,6 @@
 # Irsyadmr354/KESTREL
 
-⭐ 113 · 推送 2026-12-01 · [GitHub](https://github.com/Irsyadmr354/KESTREL) · [官网](https://irsyadmr354.github.io/KESTREL/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **适用于各模型的 60 行通用系统提示词文件**
 

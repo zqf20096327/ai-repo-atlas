@@ -1,6 +1,6 @@
 # CodeCat04/LoreCraft
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/CodeCat04/LoreCraft) · 个人维护
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/CodeCat04/LoreCraft) · 个人维护
 
 **本地优先的世界观 wiki 与小说写作应用，AI 助手通读你的设定**
 
@@ -46,13 +46,13 @@ LoreCraft 是一个桌面端创作工具：用 Wikipedia 式的 wiki 管理虚�
 
 ```mermaid
 xychart-beta
-    title "CodeCat04/LoreCraft 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-12-02"]
+    title "CodeCat04/LoreCraft 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-16", "2026-11-18", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-11-10 3 → 2026-12-02 6（+3）
+2026-11-10 3 → 2026-12-03 6（+3）
 
 
 ---

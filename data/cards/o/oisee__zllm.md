@@ -1,6 +1,6 @@
 # oisee/zllm
 
-⭐ 72 · ABAP · MIT · 推送 2026-01-01 · [GitHub](https://github.com/oisee/zllm) · 个人维护
+⭐ 73 · ABAP · MIT · 推送 2026-01-01 · [GitHub](https://github.com/oisee/zllm) · 个人维护
 
 **纯 ABAP 实现的企业 LLM 编排框架，供 SAP 开发者构建 AI 工作流**
 
@@ -46,12 +46,12 @@ ZLLM 是运行于 SAP/ABAP 系统内的 LLM 编排框架，功能包括顺序/�
 ```mermaid
 xychart-beta
     title "oisee/zllm 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 71 --> 73
-    line [72, 72]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 71 --> 74
+    line [72, 73]
 ```
 
-2026-10-30 72 → 2026-12-02 72（+0）
+2026-10-31 72 → 2026-12-03 73（+1）
 
 
 ---

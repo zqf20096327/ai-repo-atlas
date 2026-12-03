@@ -1,6 +1,6 @@
 # litegraphdb/litegraph
 
-⭐ 134 · C# · 推送 2026-11-18 · [GitHub](https://github.com/litegraphdb/litegraph) · [官网](https://litegraphdb.com) · 组织维护
+⭐ 134 · C# · 推送 2026-12-02 · [GitHub](https://github.com/litegraphdb/litegraph) · [官网](https://litegraphdb.com) · 组织维护
 
 **面向 AI 应用的多模态属性图数据库：图+JSON+向量+MCP 一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "litegraphdb/litegraph 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-27", "2026-12-03"]
     y-axis "stars" 131 --> 135
     line [132, 133, 134, 134]
 ```
 
-2026-10-30 132 → 2026-12-02 134（+2）
+2026-10-31 132 → 2026-12-03 134（+2）
 
 
 ---

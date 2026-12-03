@@ -1,6 +1,6 @@
 # Primex-tech-labs/ai-ecommerce
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Primex-tech-labs/ai-ecommerce) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Primex-tech-labs/ai-ecommerce) · 个人维护
 
 **面向开发者的 AI 辅助电商店面前端框架（含链上托管结算）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Primex-tech-labs/ai-ecommerce 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
-    y-axis "stars" 13 --> 16
-    line [15, 14]
+    title "Primex-tech-labs/ai-ecommerce 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 13 --> 30
+    line [15, 14, 29]
 ```
 
-2026-11-27 15 → 2026-12-02 14（-1）
+2026-11-27 15 → 2026-12-03 29（+14）
 
 
 ---

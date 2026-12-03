@@ -1,6 +1,6 @@
 # axisvela/praxo-core-go
 
-⭐ 4 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/axisvela/praxo-core-go) · [官网](https://axisvela.github.io/praxo-core/languages/go/) · 组织维护
+⭐ 4 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/axisvela/praxo-core-go) · [官网](https://axisvela.github.io/praxo-core/languages/go/) · 组织维护
 
 **给 Go 开发者的可嵌入 AI Agent 执行内核：策略控制+工具调用+检查点**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的 Go 参考实现，以 Go 模块形式分发，进程内运行、�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-go 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-29", "2026-12-03"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-29 4 → 2026-12-02 4（+0）
+2026-11-29 4 → 2026-12-03 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # albinotonnina/echos
 
-⭐ 61 · TypeScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/albinotonnina/echos) · [官网](https://www.echos.sh) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/albinotonnina/echos) · [官网](https://www.echos.sh) · 个人维护
 
 **自托管的个人 AI 知识系统：对话式捕获、搜索与写作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "albinotonnina/echos 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-10-30 61 → 2026-12-02 61（+0）
+2026-10-31 61 → 2026-12-03 61（+0）
 
 
 ---

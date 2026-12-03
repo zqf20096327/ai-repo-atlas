@@ -1,6 +1,6 @@
 # AEON-7/Aeon3.8-Flash-Next-Ultimate-Uncensored
 
-⭐ 3 · 推送 2026-11-26 · [GitHub](https://github.com/AEON-7/Aeon3.8-Flash-Next-Ultimate-Uncensored) · [官网](https://huggingface.co/AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS) · 个人维护
+⭐ 3 · 推送 2026-12-01 · [GitHub](https://github.com/AEON-7/Aeon3.8-Flash-Next-Ultimate-Uncensored) · [官网](https://huggingface.co/AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS) · 个人维护
 
 **为 DGX Spark 用户提供去审查版 Qwen 180B 模型的部署指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AEON-7/Aeon3.8-Flash-Next-Ultimate-Uncensored 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-02 3（+0）
+2026-11-27 3 → 2026-12-03 3（+0）
 
 
 ---

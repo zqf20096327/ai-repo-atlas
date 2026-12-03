@@ -1,6 +1,6 @@
 # marcopatzelt/brunnfeld-agentic-world
 
-⭐ 141 · TypeScript · MIT · 推送 2026-04-06 · [GitHub](https://github.com/marcopatzelt/brunnfeld-agentic-world) · 个人维护
+⭐ 142 · TypeScript · MIT · 推送 2026-04-06 · [GitHub](https://github.com/marcopatzelt/brunnfeld-agentic-world) · 个人维护
 
 **中世纪村庄经济模拟：最多 1000 个 LLM 智能体自主生产与交易**
 
@@ -45,12 +45,12 @@ Node.js/TypeScript 实现的 LLM 多智能体经济模拟引擎：22 个地点�
 ```mermaid
 xychart-beta
     title "marcopatzelt/brunnfeld-agentic-world 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 138 --> 142
-    line [139, 140, 141, 141]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 138 --> 143
+    line [139, 140, 141, 142]
 ```
 
-2026-10-30 139 → 2026-12-02 141（+2）
+2026-10-31 139 → 2026-12-03 142（+3）
 
 
 ---

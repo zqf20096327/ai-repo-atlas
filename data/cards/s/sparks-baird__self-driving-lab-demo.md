@@ -1,6 +1,6 @@
 # sparks-baird/self-driving-lab-demo
 
-⭐ 91 · Jupyter Notebook · MIT · 推送 2026-07-29 · [GitHub](https://github.com/sparks-baird/self-driving-lab-demo) · [官网](https://self-driving-lab-demo.readthedocs.io/) · 组织维护
+⭐ 92 · Jupyter Notebook · MIT · 推送 2026-07-29 · [GitHub](https://github.com/sparks-baird/self-driving-lab-demo) · [官网](https://self-driving-lab-demo.readthedocs.io/) · 组织维护
 
 **低成本自主实验（自驱动实验室）教学演示软硬件套件**
 
@@ -47,12 +47,12 @@ sparks-baird 团队维护的自驱动实验室演示项目，覆盖三个教学�
 ```mermaid
 xychart-beta
     title "sparks-baird/self-driving-lab-demo 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 88 --> 92
-    line [90, 89, 90, 91, 91]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 88 --> 93
+    line [90, 89, 90, 91, 92]
 ```
 
-2026-10-30 90 → 2026-12-02 91（+1）
+2026-10-31 90 → 2026-12-03 92（+2）
 
 
 ---

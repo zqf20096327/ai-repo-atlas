@@ -1,6 +1,6 @@
 # Serg-Norseman/GEDKeeper
 
-⭐ 217 · C# · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Serg-Norseman/GEDKeeper) · [官网](https://gedkeeper.net/) · 个人维护
+⭐ 217 · C# · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Serg-Norseman/GEDKeeper) · [官网](https://gedkeeper.net/) · 个人维护
 
 **个人家谱数据库管理软件，支持 GEDCOM 与多平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Serg-Norseman/GEDKeeper 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-27", "2026-12-03"]
     y-axis "stars" 214 --> 218
     line [215, 216, 217, 217]
 ```
 
-2026-10-30 215 → 2026-12-02 217（+2）
+2026-10-31 215 → 2026-12-03 217（+2）
 
 
 ---

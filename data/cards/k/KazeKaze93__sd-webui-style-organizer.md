@@ -45,12 +45,12 @@ Stable Diffusion WebUI（Forge/reForge/A1111）的浏览器端扩展，用可视
 ```mermaid
 xychart-beta
     title "KazeKaze93/sd-webui-style-organizer 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-14", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-14", "2026-12-03"]
     y-axis "stars" 39 --> 43
     line [40, 41, 42, 42]
 ```
 
-2026-10-30 40 → 2026-12-02 42（+2）
+2026-10-31 40 → 2026-12-03 42（+2）
 
 
 ---

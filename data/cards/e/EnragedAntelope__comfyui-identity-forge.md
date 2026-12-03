@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EnragedAntelope/comfyui-identity-forge 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-11", "2026-12-02"]
+    title "EnragedAntelope/comfyui-identity-forge 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-11", "2026-12-03"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 28, 29, 29]
+    line [29, 28, 29, 29]
 ```
 
-2026-10-30 28 → 2026-12-02 29（+1）
+2026-10-31 29 → 2026-12-03 29（+0）
 
 
 ---

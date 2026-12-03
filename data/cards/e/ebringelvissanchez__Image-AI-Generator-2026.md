@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ebringelvissanchez/Image-AI-Generator-2026 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "ebringelvissanchez/Image-AI-Generator-2026 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 51 --> 54
-    line [52, 53, 52, 53, 53]
+    line [53, 52, 53, 53]
 ```
 
-2026-10-30 52 → 2026-12-02 53（+1）
+2026-10-31 53 → 2026-12-03 53（+0）
 
 
 ---

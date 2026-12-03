@@ -1,6 +1,6 @@
 # kafein-technology/KAI-Flow
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/kafein-technology/KAI-Flow) · [官网](https://kaiflow.io) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/kafein-technology/KAI-Flow) · [官网](https://kaiflow.io) · 组织维护
 
 **节点式可视化 AI 工作流编排平台，用于搭建 LLM/Agent/RAG 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kafein-technology/KAI-Flow 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 54 --> 60
-    line [56, 57, 55, 58, 59, 59]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 54 --> 61
+    line [56, 57, 55, 58, 59, 60]
 ```
 
-2026-10-30 56 → 2026-12-02 59（+3）
+2026-10-31 56 → 2026-12-03 60（+4）
 
 
 ---

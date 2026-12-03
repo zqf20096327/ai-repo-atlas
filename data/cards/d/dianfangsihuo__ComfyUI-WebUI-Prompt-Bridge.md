@@ -1,6 +1,6 @@
 # dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge
 
-⭐ 60 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · [官网](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · 个人维护 · 中文 README
+⭐ 61 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · [官网](https://github.com/dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的 WebUI 式提示词编辑工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dianfangsihuo/ComfyUI-WebUI-Prompt-Bridge 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 52 --> 61
-    line [55, 53, 57, 58, 59, 60, 60]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 52 --> 62
+    line [55, 53, 57, 58, 59, 60, 61]
 ```
 
-2026-10-30 55 → 2026-12-02 60（+5）
+2026-10-31 55 → 2026-12-03 61（+6）
 
 
 ---

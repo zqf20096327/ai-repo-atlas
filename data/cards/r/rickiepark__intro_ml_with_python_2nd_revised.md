@@ -45,12 +45,12 @@ Andreas Müller 与 Sarah Guido 所著《Introduction to Machine Learning with P
 ```mermaid
 xychart-beta
     title "rickiepark/intro_ml_with_python_2nd_revised 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-23", "2026-12-03"]
     y-axis "stars" 60 --> 63
     line [62, 61, 61]
 ```
 
-2026-10-30 62 → 2026-12-02 61（-1）
+2026-10-31 62 → 2026-12-03 61（-1）
 
 
 ---

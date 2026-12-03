@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-engineer-solutions
 
-⭐ 13 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-engineer-solutions) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-engineer-solutions) · 组织维护
 
 **AI 基础设施工程师课程的 119 个项目参考答案仓库**
 
@@ -46,12 +46,12 @@ AI Career Curriculum 生态中 Engineer 轨道的解决方案仓库：为 10 个
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-engineer-solutions 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

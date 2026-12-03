@@ -1,6 +1,6 @@
 # STARDUSTLC666/deepseek-computer-use
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/STARDUSTLC666/deepseek-computer-use) · [官网](https://www.npmjs.com/package/deepseek-computer-use) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 DSH 加 Windows 桌面操作能力的插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的 Windows 桌面操作插件：提供窗口截图、U
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

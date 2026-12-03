@@ -1,6 +1,6 @@
 # AdamBien/zsmith
 
-⭐ 19 · Java · MIT · 推送 2026-11-06 · [GitHub](https://github.com/AdamBien/zsmith) · [官网](https://bce.design) · 个人维护
+⭐ 19 · Java · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AdamBien/zsmith) · [官网](https://bce.design) · 个人维护
 
 **Java 25 零依赖 AI agent 框架：单 jar 提供 agentic 循环与工具执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdamBien/zsmith 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-29", "2026-11-30", "2026-12-03"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-10-30 16 → 2026-12-02 19（+3）
+2026-10-31 16 → 2026-12-03 19（+3）
 
 
 ---

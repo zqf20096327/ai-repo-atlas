@@ -1,6 +1,6 @@
 # Nikhil-creat/uatlas
 
-⭐ 3 · HTML · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Nikhil-creat/uatlas) · [官网](https://nikhil-creat.github.io/uatlas/) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Nikhil-creat/uatlas) · [官网](https://nikhil-creat.github.io/uatlas/) · 个人维护
 
 **面向开发者的代码库问答 RAG copilot**
 
@@ -45,12 +45,12 @@ Agentic RAG 开发者助手：通过 GitHub API 摄取仓库，按函数/类/标
 ```mermaid
 xychart-beta
     title "Nikhil-creat/uatlas 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-10-30 3 → 2026-12-02 3（+0）
+2026-10-31 3 → 2026-12-03 4（+1）
 
 
 ---

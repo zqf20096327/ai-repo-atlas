@@ -1,6 +1,6 @@
 # LuckyOneTwoThree/Qwitch
 
-⭐ 11 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LuckyOneTwoThree/Qwitch) · 组织维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/LuckyOneTwoThree/Qwitch) · 组织维护 · 中文 README
 
 **给多账号 AI 工具用户的本地账号管理与号池网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LuckyOneTwoThree/Qwitch 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 4 --> 12
-    line [5, 7, 9, 10, 11]
+    title "LuckyOneTwoThree/Qwitch 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 4 --> 14
+    line [5, 7, 9, 10, 11, 13]
 ```
 
-2026-11-27 5 → 2026-12-02 11（+6）
+2026-11-27 5 → 2026-12-03 13（+8）
 
 
 ---

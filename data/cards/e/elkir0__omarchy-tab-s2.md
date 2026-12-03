@@ -1,6 +1,6 @@
 # elkir0/omarchy-tab-s2
 
-⭐ 5 · Shell · GPL-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/elkir0/omarchy-tab-s2) · 个人维护
+⭐ 5 · Shell · GPL-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/elkir0/omarchy-tab-s2) · 个人维护
 
 **在三星 Galaxy Tab S2 平板上运行的 64 位 Linux 系统移植，内置 AI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elkir0/omarchy-tab-s2 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-27 5 → 2026-12-02 5（+0）
+2026-11-27 5 → 2026-12-03 5（+0）
 
 
 ---

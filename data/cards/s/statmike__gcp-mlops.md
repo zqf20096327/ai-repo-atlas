@@ -1,6 +1,6 @@
 # statmike/gcp-mlops
 
-⭐ 720 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/statmike/gcp-mlops) · 个人维护
+⭐ 721 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/statmike/gcp-mlops) · 个人维护
 
 **GCP 端到端 ML/MLOps/Data+AI/Agent 工作流笔记本库（580+）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "statmike/gcp-mlops 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 716 --> 721
-    line [718, 717, 720, 719, 720, 719, 720, 720]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-21", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 716 --> 722
+    line [718, 717, 720, 719, 720, 719, 720, 721]
 ```
 
-2026-10-30 718 → 2026-12-02 720（+2）
+2026-10-31 718 → 2026-12-03 721（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-Anima-Wardrobe-V5
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V5) · [官网](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V5) · 个人维护 · 中文 README
+⭐ 47 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V5) · [官网](https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V5) · 个人维护 · 中文 README
 
 **ComfyUI 用户的动漫提示词随机生成插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lingdongbudong/Comfyui-Anima-Wardrobe-V5 星数(近 13 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 27 --> 47
-    line [28, 30, 31, 33, 35, 36, 37, 39, 41, 43, 44, 45, 46]
+    title "lingdongbudong/Comfyui-Anima-Wardrobe-V5 星数(近 14 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 27 --> 48
+    line [28, 30, 31, 33, 35, 36, 37, 39, 41, 43, 44, 45, 46, 47]
 ```
 
-2026-11-08 28 → 2026-12-02 46（+18）
+2026-11-08 28 → 2026-12-03 47（+19）
 
 
 ---

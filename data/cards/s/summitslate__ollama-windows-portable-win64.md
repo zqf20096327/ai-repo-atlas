@@ -1,6 +1,6 @@
 # summitslate/ollama-windows-portable-win64
 
-⭐ 201 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/summitslate/ollama-windows-portable-win64) · 个人维护 · 中文 README
+⭐ 196 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/summitslate/ollama-windows-portable-win64) · 个人维护 · 中文 README
 
 **Ollama 的 Windows x64 便携版打包分发**
 
@@ -37,6 +37,18 @@
 
 > L11: **Ollama Windows** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Wi
 > L25: |**Package**|Ollama Windows|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "summitslate/ollama-windows-portable-win64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 195 --> 202
+    line [201, 196]
+```
+
+2026-12-02 201 → 2026-12-03 196（-5）
 
 
 ---

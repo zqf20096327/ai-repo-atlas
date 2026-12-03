@@ -1,6 +1,6 @@
 # materialyzeai/maml
 
-⭐ 467 · Python · BSD-3-Clause · 推送 2026-11-17 · [GitHub](https://github.com/materialyzeai/maml) · 组织维护
+⭐ 468 · Python · BSD-3-Clause · 推送 2026-11-17 · [GitHub](https://github.com/materialyzeai/maml) · 组织维护
 
 **材料科学机器学习 Python 库：描述符、势函数与建模接口**
 
@@ -47,12 +47,12 @@ maml 为材料科学机器学习提供高层接口，本身不重新实现 ML �
 ```mermaid
 xychart-beta
     title "materialyzeai/maml 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-12-03"]
     y-axis "stars" 466 --> 469
-    line [467, 468, 467, 467]
+    line [467, 468, 467, 468]
 ```
 
-2026-10-30 467 → 2026-12-02 467（+0）
+2026-10-31 467 → 2026-12-03 468（+1）
 
 
 ---

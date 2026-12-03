@@ -1,6 +1,6 @@
 # localixai/localix-cli
 
-⭐ 370 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://cli.localix.ai) · 组织维护
+⭐ 371 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://cli.localix.ai) · 组织维护
 
 **给开发者在终端/编辑器/CI 里跑编码任务的轻量 agent CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "localixai/localix-cli 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 0 --> 406
-    line [4, 368, 369, 368, 369, 370]
+    title "localixai/localix-cli 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 0 --> 407
+    line [4, 368, 369, 368, 369, 370, 371]
 ```
 
-2026-11-13 4 → 2026-12-02 370（+366）
+2026-11-13 4 → 2026-12-03 371（+367）
 
 
 ---

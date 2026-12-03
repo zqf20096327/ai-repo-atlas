@@ -1,6 +1,6 @@
 # nzeronfourme/MovieShort-AI
 
-⭐ 22 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/nzeronfourme/MovieShort-AI) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/nzeronfourme/MovieShort-AI) · [官网](https://t.me/github_raskopki) · 个人维护 · 中文 README
 
 **自动将整片电影剪成 YouTube Shorts 竖屏短视频的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nzeronfourme/MovieShort-AI 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-14", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03"]
     y-axis "stars" 11 --> 23
     line [12, 15, 16, 17, 18, 19, 21, 22, 22]
 ```
 
-2026-10-30 12 → 2026-12-02 22（+10）
+2026-10-31 12 → 2026-12-03 22（+10）
 
 
 ---

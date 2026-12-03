@@ -1,6 +1,6 @@
 # receyuki/stable-diffusion-prompt-reader
 
-⭐ 1,345 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/receyuki/stable-diffusion-prompt-reader) · 个人维护 · 中文 README
+⭐ 1,346 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/receyuki/stable-diffusion-prompt-reader) · 个人维护 · 中文 README
 
 **读取 Stable Diffusion 生成图像中提示词的独立查看器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "receyuki/stable-diffusion-prompt-reader 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02"]
+    title "receyuki/stable-diffusion-prompt-reader 星数(近 8 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 1341 --> 1348
-    line [1343, 1342, 1343, 1344, 1346, 1347, 1345]
+    line [1343, 1342, 1343, 1344, 1346, 1347, 1345, 1346]
 ```
 
-2026-11-08 1,343 → 2026-12-02 1,345（+2）
+2026-11-08 1,343 → 2026-12-03 1,346（+3）
 
 
 ---

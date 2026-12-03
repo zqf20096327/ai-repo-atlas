@@ -1,6 +1,6 @@
 # duyumingze/dsh-aifisher-canvas
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/duyumingze/dsh-aifisher-canvas) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/duyumingze/dsh-aifisher-canvas) · 个人维护 · 中文 README
 
 **把 AI 创作无限画布做成 DSH 插件，Agent 替你搭建生成流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "duyumingze/dsh-aifisher-canvas 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-18", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-18 3 → 2026-12-02 3（+0）
+2026-11-18 3 → 2026-12-03 4（+1）
 
 
 ---

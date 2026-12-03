@@ -1,6 +1,6 @@
 # HICAI-ZJU/SciKGs
 
-⭐ 45 · 推送 2026-01-21 · [GitHub](https://github.com/HICAI-ZJU/SciKGs) · 组织维护
+⭐ 46 · 推送 2026-01-21 · [GitHub](https://github.com/HICAI-ZJU/SciKGs) · 组织维护
 
 **AI for Science 中科学知识图谱的综述与论文清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "HICAI-ZJU/SciKGs 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-10-30 44 → 2026-12-02 45（+1）
+2026-10-31 44 → 2026-12-03 46（+2）
 
 
 ---

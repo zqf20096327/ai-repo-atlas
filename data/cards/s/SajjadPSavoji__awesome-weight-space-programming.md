@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SajjadPSavoji/awesome-weight-space-programming 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02"]
+    title "SajjadPSavoji/awesome-weight-space-programming 星数(近 7 点)"
+    x-axis ["2026-11-13", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 3 --> 10
-    line [4, 5, 8, 9, 8, 9]
+    line [4, 5, 8, 9, 8, 9, 9]
 ```
 
-2026-11-13 4 → 2026-12-02 9（+5）
+2026-11-13 4 → 2026-12-03 9（+5）
 
 
 ---

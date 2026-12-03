@@ -1,6 +1,6 @@
 # deborahschwartz831/w-okada-realtime-voice-changer-fp8-x64
 
-⭐ 191 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/deborahschwartz831/w-okada-realtime-voice-changer-fp8-x64) · 个人维护
+⭐ 183 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/deborahschwartz831/w-okada-realtime-voice-changer-fp8-x64) · 个人维护
 
 **为 Windows 用户提供预配置的实时变声运行包，免环境配置即开即用**
 
@@ -39,6 +39,18 @@ W-Okada Realtime Voice Changer v3.5.4 是一个面向 Windows 10/11 x64 的独�
 
 > L13: **W-Okada Realtime Voice Changer** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundle
 > L18: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deborahschwartz831/w-okada-realtime-voice-changer-fp8-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 182 --> 192
+    line [191, 183]
+```
+
+2026-12-02 191 → 2026-12-03 183（-8）
 
 
 ---

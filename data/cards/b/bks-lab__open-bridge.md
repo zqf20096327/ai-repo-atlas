@@ -1,6 +1,6 @@
 # bks-lab/open-bridge
 
-⭐ 16 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/bks-lab/open-bridge) · [官网](https://bks-lab.github.io/open-bridge/) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bks-lab/open-bridge) · [官网](https://bks-lab.github.io/open-bridge/) · 组织维护
 
 **给编码代理用的跨会话记忆与工作区：git 中的 markdown/YAML 上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bks-lab/open-bridge 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-11-25", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-11", "2026-11-25", "2026-11-27", "2026-12-03"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-10-30 13 → 2026-12-02 16（+3）
+2026-10-31 13 → 2026-12-03 16（+3）
 
 
 ---

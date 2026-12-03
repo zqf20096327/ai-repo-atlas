@@ -1,6 +1,6 @@
 # zhenhanchen1-cyber/minimax-h3-ascend
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/zhenhanchen1-cyber/minimax-h3-ascend) · [官网](https://gitcode.com/nxxwjbl/minimax-h3-nvidia-uncensored) · 个人维护 · 中文 README
 
 **在昇腾 NPU 上本地部署 MiniMax-H3 视频生成的脚本方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhenhanchen1-cyber/minimax-h3-ascend 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-26"]
-    y-axis "stars" 3 --> 10
-    line [4, 7, 9]
+    title "zhenhanchen1-cyber/minimax-h3-ascend 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 3 --> 11
+    line [4, 7, 9, 10]
 ```
 
-2026-11-08 4 → 2026-11-26 9（+5）
+2026-11-08 4 → 2026-12-03 10（+6）
 
 
 ---

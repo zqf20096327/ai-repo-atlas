@@ -1,6 +1,6 @@
 # uhub/awesome-agent-skills
 
-⭐ 13 · 推送 2026-11-11 · [GitHub](https://github.com/uhub/awesome-agent-skills) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-11-11 · [GitHub](https://github.com/uhub/awesome-agent-skills) · 个人维护 · 中文 README
 
 **Agent Skills 生态的精选资源清单，供开发者检索框架与技能**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "uhub/awesome-agent-skills 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    title "uhub/awesome-agent-skills 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-21 10 → 2026-12-02 13（+3）
+2026-11-21 10 → 2026-12-03 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # MPMyburgh/claude-dreamstate
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MPMyburgh/claude-dreamstate) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/MPMyburgh/claude-dreamstate) · 个人维护
 
 **Claude Code 模组：单次会话换用发散思维规则集替代全局 CLAUDE.md**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MPMyburgh/claude-dreamstate 星数(近 2 点)"
-    x-axis ["2026-11-08", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-08", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-08 3 → 2026-12-02 3（+0）
+2026-11-08 3 → 2026-12-03 4（+1）
 
 
 ---

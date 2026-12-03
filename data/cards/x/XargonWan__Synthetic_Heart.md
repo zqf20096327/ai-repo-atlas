@@ -1,6 +1,6 @@
 # XargonWan/Synthetic_Heart
 
-⭐ 114 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/XargonWan/Synthetic_Heart) · [官网](https://synthetic-heart.readthedocs.io) · 个人维护
+⭐ 115 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/XargonWan/Synthetic_Heart) · [官网](https://synthetic-heart.readthedocs.io) · 个人维护
 
 **面向终端用户的持久化 AI 人格/数字陪伴应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XargonWan/Synthetic_Heart 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 97 --> 115
-    line [108, 111, 98, 112, 113, 114, 114]
+    title "XargonWan/Synthetic_Heart 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 97 --> 116
+    line [111, 98, 112, 113, 114, 115]
 ```
 
-2026-10-30 108 → 2026-12-02 114（+6）
+2026-10-31 111 → 2026-12-03 115（+4）
 
 
 ---

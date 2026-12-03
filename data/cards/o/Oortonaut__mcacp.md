@@ -1,6 +1,6 @@
 # Oortonaut/mcacp
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-02-01 · [GitHub](https://github.com/Oortonaut/mcacp) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-02-01 · [GitHub](https://github.com/Oortonaut/mcacp) · 个人维护
 
 **MCP 与 ACP 协议桥接服务器：任意 MCP 客户端操控 ACP 编程 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Oortonaut/mcacp 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

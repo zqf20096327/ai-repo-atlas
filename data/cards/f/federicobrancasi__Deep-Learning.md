@@ -1,6 +1,6 @@
 # federicobrancasi/Deep-Learning
 
-⭐ 121 · TeX · AGPL-3.0 · 推送 2026-07-20 · [GitHub](https://github.com/federicobrancasi/Deep-Learning) · 个人维护
+⭐ 120 · TeX · AGPL-3.0 · 推送 2026-07-20 · [GitHub](https://github.com/federicobrancasi/Deep-Learning) · 个人维护
 
 **面向学生与研究者的 LaTeX 深度学习教科书，附 TikZ 图源码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "federicobrancasi/Deep-Learning 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-03"]
     y-axis "stars" 118 --> 122
-    line [120, 119, 120, 121, 121]
+    line [120, 119, 120, 121, 120]
 ```
 
-2026-10-30 120 → 2026-12-02 121（+1）
+2026-10-31 120 → 2026-12-03 120（+0）
 
 
 ---

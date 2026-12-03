@@ -1,6 +1,6 @@
 # lechmazur/nyt-connections
 
-⭐ 252 · Python · 推送 2026-11-18 · [GitHub](https://github.com/lechmazur/nyt-connections) · 个人维护
+⭐ 252 · Python · 推送 2026-12-02 · [GitHub](https://github.com/lechmazur/nyt-connections) · 个人维护
 
 **用 940 道扩展版 NYT Connections 谜题评测 LLM 的基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lechmazur/nyt-connections 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-20", "2026-11-29", "2026-12-03"]
     y-axis "stars" 247 --> 254
     line [250, 248, 250, 251, 253, 252, 252]
 ```
 
-2026-10-30 250 → 2026-12-02 252（+2）
+2026-10-31 250 → 2026-12-03 252（+2）
 
 
 ---

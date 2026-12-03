@@ -45,13 +45,13 @@ Qdrant 官方的 .NET 客户端库，以 NuGet 包 Qdrant.Client 发布，通过
 
 ```mermaid
 xychart-beta
-    title "qdrant/qdrant-dotnet 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
+    title "qdrant/qdrant-dotnet 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-02", "2026-12-03"]
     y-axis "stars" 230 --> 234
-    line [231, 232, 233]
+    line [231, 232, 233, 233]
 ```
 
-2026-10-30 231 → 2026-12-02 233（+2）
+2026-10-31 231 → 2026-12-03 233（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # llnl/dmx-learn
 
-⭐ 10 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-30 · [GitHub](https://github.com/llnl/dmx-learn) · 组织维护
+⭐ 10 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/llnl/dmx-learn) · 组织维护
 
 **科研人员对异构数据拟合分布式混合密度模型的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "llnl/dmx-learn 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

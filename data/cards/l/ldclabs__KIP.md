@@ -1,6 +1,6 @@
 # ldclabs/KIP
 
-⭐ 92 · HTML · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护 · 中文 README
+⭐ 92 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ldclabs/KIP) · [官网](https://anda.ai) · 组织维护 · 中文 README
 
 **AI Agent 的持久记忆与学习开放协议**
 
@@ -47,12 +47,12 @@ KIP（Knowledge Interaction Protocol）是面向 AI Agent 持久记忆与学习�
 ```mermaid
 xychart-beta
     title "ldclabs/KIP 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-13", "2026-12-03"]
     y-axis "stars" 87 --> 93
     line [88, 91, 88, 91, 92, 92]
 ```
 
-2026-10-30 88 → 2026-12-02 92（+4）
+2026-10-31 88 → 2026-12-03 92（+4）
 
 
 ---

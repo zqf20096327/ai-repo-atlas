@@ -1,6 +1,6 @@
 # Silasvanceneo/claude-ojousama
 
-⭐ 12 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Silasvanceneo/claude-ojousama) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Silasvanceneo/claude-ojousama) · 个人维护 · 中文 README
 
 **Windows/macOS/Linux 像素风 AI 桌宠：看屏幕、主动帮忙、记习惯**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Silasvanceneo/claude-ojousama 星数(近 5 点)"
-    x-axis ["2026-10-28", "2026-10-30", "2026-11-10", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12, 12]
+    x-axis ["2026-10-29", "2026-10-30", "2026-11-10", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 8 --> 14
+    line [9, 10, 11, 12, 13]
 ```
 
-2026-10-28 9 → 2026-12-02 12（+3）
+2026-10-29 9 → 2026-12-03 13（+4）
 
 
 ---

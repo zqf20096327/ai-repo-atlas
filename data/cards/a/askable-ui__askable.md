@@ -1,6 +1,6 @@
 # askable-ui/askable
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/askable-ui/askable) · [官网](https://askable-ui.com) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/askable-ui/askable) · [官网](https://askable-ui.com) · 组织维护
 
 **前端 UI 上下文捕获库：把用户所见转为 LLM 实时结构化上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "askable-ui/askable 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

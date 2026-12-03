@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Furyton/awesome-language-model-analysis 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 102 --> 104
     line [103, 103]
 ```
 
-2026-10-30 103 → 2026-12-02 103（+0）
+2026-10-31 103 → 2026-12-03 103（+0）
 
 
 ---

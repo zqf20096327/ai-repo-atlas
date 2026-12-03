@@ -1,6 +1,6 @@
 # maziyarpanahi/ai-demos
 
-⭐ 16 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/maziyarpanahi/ai-demos) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/maziyarpanahi/ai-demos) · 个人维护
 
 **可运行、可改写的开源 AI 示例集合（视觉/多模态等）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maziyarpanahi/ai-demos 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 12 --> 17
-    line [13, 15, 16, 16]
+    x-axis ["2026-10-31", "2026-11-26", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 12 --> 18
+    line [13, 15, 16, 17]
 ```
 
-2026-10-30 13 → 2026-12-02 16（+3）
+2026-10-31 13 → 2026-12-03 17（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # deusyu/translate-book
 
-⭐ 2,505 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,515 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
 **整本书并行翻译的 Agent Skill：PDF/DOCX/EPUB 译成任意语言**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deusyu/translate-book 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 2452 --> 2509
-    line [2456, 2461, 2473, 2474, 2487, 2486, 2498, 2505]
+    title "deusyu/translate-book 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2451 --> 2520
+    line [2456, 2461, 2473, 2474, 2487, 2486, 2498, 2505, 2515]
 ```
 
-2026-11-23 2,456 → 2026-12-02 2,505（+49）
+2026-11-23 2,456 → 2026-12-03 2,515（+59）
 
 
 ---

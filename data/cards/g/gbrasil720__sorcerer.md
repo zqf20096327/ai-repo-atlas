@@ -1,6 +1,6 @@
 # gbrasil720/sorcerer
 
-⭐ 11 · Swift · MIT · 推送 2026-10-26 · [GitHub](https://github.com/gbrasil720/sorcerer) · [官网](https://sorcererapp.dev) · 个人维护
+⭐ 12 · Swift · MIT · 推送 2026-10-26 · [GitHub](https://github.com/gbrasil720/sorcerer) · [官网](https://sorcererapp.dev) · 个人维护
 
 **macOS 本地应用：模拟 AI agent 社区演绎 what-if 假设**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gbrasil720/sorcerer 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 7 --> 12
-    line [10, 8, 10, 11, 11]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 7 --> 13
+    line [10, 8, 10, 11, 12]
 ```
 
-2026-10-30 10 → 2026-12-02 11（+1）
+2026-10-31 10 → 2026-12-03 12（+2）
 
 
 ---

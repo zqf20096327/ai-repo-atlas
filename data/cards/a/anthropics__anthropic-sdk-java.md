@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-java
 
-⭐ 392 · Kotlin · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/anthropics/anthropic-sdk-java) · 组织维护
+⭐ 394 · Kotlin · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/anthropics/anthropic-sdk-java) · 组织维护
 
 **Java 应用接入 Claude API 的官方 SDK**
 
@@ -43,13 +43,13 @@ Anthropic 官方 Java SDK，提供从 Java 应用访问 Claude API 的客户端�
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-java 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02"]
+    title "anthropics/anthropic-sdk-java 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-16", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 385 --> 395
-    line [387, 386, 391, 392, 394, 393, 392, 393, 391, 392]
+    line [387, 386, 391, 392, 394, 393, 392, 393, 391, 392, 394]
 ```
 
-2026-10-30 387 → 2026-12-02 392（+5）
+2026-10-31 387 → 2026-12-03 394（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # tianyupaipai-cmd/xinchao-dynamic-mind
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/tianyupaipai-cmd/xinchao-dynamic-mind) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/tianyupaipai-cmd/xinchao-dynamic-mind) · 个人维护 · 中文 README
 
 **可自托管的 AI 动态状态层：驱动力、念头池与睡眠供多端接入**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tianyupaipai-cmd/xinchao-dynamic-mind 星数(近 12 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-26", "2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-02"]
+    title "tianyupaipai-cmd/xinchao-dynamic-mind 星数(近 13 点)"
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-26", "2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-12-02", "2026-12-03"]
     y-axis "stars" 0 --> 244
-    line [214, 215, 216, 217, 218, 219, 220, 215, 221, 222, 223, 11]
+    line [214, 215, 216, 217, 218, 219, 220, 215, 221, 222, 223, 11, 11]
 ```
 
-2026-10-18 214 → 2026-12-02 11（-203）
+2026-10-18 214 → 2026-12-03 11（-203）
 
 
 ---

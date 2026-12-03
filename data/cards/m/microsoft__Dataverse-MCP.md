@@ -1,6 +1,6 @@
 # microsoft/Dataverse-MCP
 
-⭐ 65 · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/Dataverse-MCP) · 组织维护
+⭐ 66 · MIT · 推送 2026-07-10 · [GitHub](https://github.com/microsoft/Dataverse-MCP) · 组织维护
 
 **微软 Dataverse MCP 服务器的上手实验教程仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Dataverse-MCP 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-10-30", "2026-12-03"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-10-29 65 → 2026-12-02 65（+0）
+2026-10-30 65 → 2026-12-03 66（+1）
 
 
 ---

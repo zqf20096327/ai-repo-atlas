@@ -1,6 +1,6 @@
 # VintLin/skill-flow
 
-⭐ 269 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/VintLin/skill-flow) · 个人维护 · 中文 README
+⭐ 270 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/VintLin/skill-flow) · 个人维护 · 中文 README
 
 **跨编程 Agent 统一安装与管理 skills 的 CLI/桌面工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VintLin/skill-flow 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 263 --> 270
-    line [264, 265, 266, 267, 268, 269]
+    title "VintLin/skill-flow 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 263 --> 271
+    line [264, 265, 266, 267, 268, 269, 270]
 ```
 
-2026-10-30 264 → 2026-12-02 269（+5）
+2026-10-31 264 → 2026-12-03 270（+6）
 
 
 ---

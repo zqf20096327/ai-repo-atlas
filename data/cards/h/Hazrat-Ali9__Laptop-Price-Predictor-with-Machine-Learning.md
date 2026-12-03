@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning
 
-⭐ 45 · 推送 2026-03-13 · [GitHub](https://github.com/Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning) · 个人维护
+⭐ 54 · 推送 2026-03-13 · [GitHub](https://github.com/Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning) · 个人维护
 
 **基于硬件配置预测笔记本电脑价格的机器学习项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 20 --> 47
-    line [23, 22, 28, 32, 34, 36, 37, 41, 42, 43, 44, 45]
+    title "Hazrat-Ali9/Laptop-Price-Predictor-with-Machine-Learning 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 19 --> 57
+    line [23, 22, 28, 32, 34, 36, 37, 41, 42, 43, 44, 45, 54]
 ```
 
-2026-10-30 23 → 2026-12-02 45（+22）
+2026-10-31 23 → 2026-12-03 54（+31）
 
 
 ---

@@ -1,6 +1,6 @@
 # PanStudio/zulipchat-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/PanStudio/zulipchat-mcp) · [官网](https://pypi.org/project/zulipchat-mcp/) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/PanStudio/zulipchat-mcp) · [官网](https://pypi.org/project/zulipchat-mcp/) · 个人维护
 
 **把 MCP 客户端 AI 助手接入 Zulip 聊天的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PanStudio/zulipchat-mcp 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-27 33 → 2026-12-02 33（+0）
+2026-11-27 33 → 2026-12-03 33（+0）
 
 
 ---

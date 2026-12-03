@@ -1,6 +1,6 @@
 # southleft/design-systems-mcp
 
-⭐ 230 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/southleft/design-systems-mcp) · [官网](https://design-systems-mcp.southleft.com/) · 个人维护
+⭐ 231 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/southleft/design-systems-mcp) · [官网](https://design-systems-mcp.southleft.com/) · 个人维护
 
 **给 AI 编码工具的设计系统知识库 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "southleft/design-systems-mcp 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 221 --> 231
-    line [222, 224, 222, 226, 227, 228, 229, 230, 230]
+    title "southleft/design-systems-mcp 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 221 --> 232
+    line [224, 222, 226, 227, 228, 229, 230, 231]
 ```
 
-2026-10-30 222 → 2026-12-02 230（+8）
+2026-10-31 224 → 2026-12-03 231（+7）
 
 
 ---

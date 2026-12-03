@@ -1,6 +1,6 @@
 # natexcvi/go-llm
 
-⭐ 158 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/natexcvi/go-llm) · 个人维护
+⭐ 158 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/natexcvi/go-llm) · 个人维护
 
 **Go 语言的 LLM agent 构建框架，提供任务编排与可恢复运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "natexcvi/go-llm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 157 --> 159
     line [158, 158]
 ```
 
-2026-11-26 158 → 2026-12-02 158（+0）
+2026-11-26 158 → 2026-12-03 158（+0）
 
 
 ---

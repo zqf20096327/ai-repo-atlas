@@ -45,12 +45,12 @@ TileDB Vector Search 是构建在 TileDB 存储引擎之上的向量搜索 C++ �
 ```mermaid
 xychart-beta
     title "TileDB-Inc/TileDB-Vector-Search 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-10-30 69 → 2026-12-02 69（+0）
+2026-10-31 69 → 2026-12-03 69（+0）
 
 
 ---

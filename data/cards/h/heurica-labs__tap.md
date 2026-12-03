@@ -1,6 +1,6 @@
 # heurica-labs/tap
 
-⭐ 4 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/heurica-labs/tap) · [官网](https://heurica.dev/tap) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/heurica-labs/tap) · [官网](https://heurica.dev/tap) · 组织维护
 
 **让任意聊天模型以纯文本格式进行工具调用的协议与解析库**
 
@@ -46,12 +46,12 @@ TAP（Text Action Protocol）定义一种纯文本工具调用协议：模型回
 ```mermaid
 xychart-beta
     title "heurica-labs/tap 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-30", "2026-12-03"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-11-30 4 → 2026-12-02 4（+0）
+2026-11-30 4 → 2026-12-03 5（+1）
 
 
 ---

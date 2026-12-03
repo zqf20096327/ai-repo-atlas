@@ -1,6 +1,6 @@
 # straff2002/OpenGlasses
 
-⭐ 142 · Swift · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
+⭐ 142 · Swift · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
 
 **给 iPhone/眼镜等苹果设备用户的私有多模型语音 AI 助手**
 
@@ -47,12 +47,12 @@ Avenkin 是面向个人的隐私型 AI 助手 iOS 应用，覆盖 iPhone、AirPo
 ```mermaid
 xychart-beta
     title "straff2002/OpenGlasses 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-12-03"]
     y-axis "stars" 141 --> 143
     line [142, 142]
 ```
 
-2026-11-28 142 → 2026-12-02 142（+0）
+2026-11-28 142 → 2026-12-03 142（+0）
 
 
 ---

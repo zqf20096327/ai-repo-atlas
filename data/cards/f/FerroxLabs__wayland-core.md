@@ -1,6 +1,6 @@
 # FerroxLabs/wayland-core
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/FerroxLabs/wayland-core) · [官网](https://getwayland.com) · 组织维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/FerroxLabs/wayland-core) · [官网](https://getwayland.com) · 组织维护
 
 **Rust 编写的多供应商自进化 AI agent 命令行引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "FerroxLabs/wayland-core 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 40 --> 44
     line [42, 41, 43, 43]
 ```
 
-2026-10-30 42 → 2026-12-02 43（+1）
+2026-10-31 42 → 2026-12-03 43（+1）
 
 
 ---

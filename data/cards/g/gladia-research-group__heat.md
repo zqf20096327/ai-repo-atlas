@@ -46,12 +46,12 @@ HEAT 是论文《Faster Fully Homomorphic Inference via Approximations-Weights C
 ```mermaid
 xychart-beta
     title "gladia-research-group/heat 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-28 10 → 2026-12-02 10（+0）
+2026-10-29 10 → 2026-12-03 10（+0）
 
 
 ---

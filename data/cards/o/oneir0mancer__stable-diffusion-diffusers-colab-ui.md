@@ -1,6 +1,6 @@
 # oneir0mancer/stable-diffusion-diffusers-colab-ui
 
-⭐ 20 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/oneir0mancer/stable-diffusion-diffusers-colab-ui) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/oneir0mancer/stable-diffusion-diffusers-colab-ui) · 个人维护
 
 **在 Google Colab 用 IPython widgets 跑 Stable Diffusion 的 UI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oneir0mancer/stable-diffusion-diffusers-colab-ui 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "oneir0mancer/stable-diffusion-diffusers-colab-ui 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 19 --> 22
-    line [21, 20]
+    line [21, 20, 21]
 ```
 
-2026-10-30 21 → 2026-12-02 20（-1）
+2026-10-31 21 → 2026-12-03 21（+0）
 
 
 ---

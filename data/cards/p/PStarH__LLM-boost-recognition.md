@@ -41,6 +41,18 @@
 > L76: python -m llm_boost voice path/to/audio.wav --model base
 > L91: python -m llm_boost ocr image.png --llm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PStarH/LLM-boost-recognition 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
+```
+
+2026-12-02 63 → 2026-12-03 63（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `28f09fd665c4` · [字段定义](../../DATASET.md)*

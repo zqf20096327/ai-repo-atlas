@@ -1,6 +1,6 @@
 # YuniqueUnic/a2ui-ask
 
-⭐ 27 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/YuniqueUnic/a2ui-ask) · [官网](https://yuniqueunic.github.io/schemaui/) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/YuniqueUnic/a2ui-ask) · [官网](https://yuniqueunic.github.io/schemaui/) · 个人维护 · 中文 README
 
 **把 AI agent 的结构化提问转成浏览器表单的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuniqueUnic/a2ui-ask 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-30 27 → 2026-12-02 27（+0）
+2026-10-31 27 → 2026-12-03 27（+0）
 
 
 ---

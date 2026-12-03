@@ -1,6 +1,6 @@
 # Snowflake-Labs/snowflake-demo-notebooks
 
-⭐ 382 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Snowflake-Labs/snowflake-demo-notebooks) · 组织维护
+⭐ 382 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Snowflake-Labs/snowflake-demo-notebooks) · 组织维护
 
 **Snowflake Notebook 官方演示与教程笔记本合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Snowflake-Labs/snowflake-demo-notebooks 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-23", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-21", "2026-11-23", "2026-12-03"]
     y-axis "stars" 379 --> 384
     line [381, 382, 380, 382, 383, 382, 381, 382, 382]
 ```
 
-2026-10-30 381 → 2026-12-02 382（+1）
+2026-10-31 381 → 2026-12-03 382（+1）
 
 
 ---

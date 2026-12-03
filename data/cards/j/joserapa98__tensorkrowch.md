@@ -1,6 +1,6 @@
 # joserapa98/tensorkrowch
 
-⭐ 52 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/joserapa98/tensorkrowch) · [官网](https://joserapa98.github.io/tensorkrowch/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joserapa98/tensorkrowch) · [官网](https://joserapa98.github.io/tensorkrowch/) · 个人维护
 
 **基于 PyTorch 的张量网络构建与训练库，面向机器学习**
 
@@ -46,12 +46,12 @@ TensorKrowch 是构建在 PyTorch 之上的 Python 库，提供 Nodes、Edges、
 ```mermaid
 xychart-beta
     title "joserapa98/tensorkrowch 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-14", "2026-11-28", "2026-12-03"]
     y-axis "stars" 51 --> 54
     line [52, 53, 52, 52]
 ```
 
-2026-10-30 52 → 2026-12-02 52（+0）
+2026-10-31 52 → 2026-12-03 52（+0）
 
 
 ---

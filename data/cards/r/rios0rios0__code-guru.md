@@ -1,6 +1,6 @@
 # rios0rios0/code-guru
 
-⭐ 15 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
 
 **用 AI 自动审查 GitHub/Azure DevOps PR 的 CLI 工具**
 
@@ -46,12 +46,12 @@ Go 编写的命令行工具与 webhook 服务器，调用三种 AI 后端（Anth
 ```mermaid
 xychart-beta
     title "rios0rios0/code-guru 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 15（+0）
 
 
 ---

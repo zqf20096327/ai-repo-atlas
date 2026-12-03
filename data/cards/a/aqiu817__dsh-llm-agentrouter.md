@@ -1,6 +1,6 @@
 # aqiu817/dsh-llm-agentrouter
 
-⭐ 40 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/aqiu817/dsh-llm-agentrouter) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aqiu817/dsh-llm-agentrouter) · 个人维护 · 中文 README
 
 **把 AgentRouter 中转站接入 DeepSeek Harness 的 profile 插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness 的 profile bundle：在 llm-pi-ai 上声明单条 agentrouter 
 ```mermaid
 xychart-beta
     title "aqiu817/dsh-llm-agentrouter 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-21", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 34 --> 41
-    line [35, 36, 35, 36, 37, 38, 37, 38, 39, 40]
+    line [36, 35, 36, 37, 38, 37, 38, 39, 40, 40]
 ```
 
-2026-10-30 35 → 2026-12-02 40（+5）
+2026-10-31 36 → 2026-12-03 40（+4）
 
 
 ---

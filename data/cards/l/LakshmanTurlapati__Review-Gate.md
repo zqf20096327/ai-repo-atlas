@@ -1,6 +1,6 @@
 # LakshmanTurlapati/Review-Gate
 
-⭐ 1,520 · JavaScript · 推送 2026-04-02 · [GitHub](https://github.com/LakshmanTurlapati/Review-Gate) · [官网](https://www.youtube.com/watch?v=mZmNM-AIf4M) · 个人维护
+⭐ 1,521 · JavaScript · 推送 2026-04-02 · [GitHub](https://github.com/LakshmanTurlapati/Review-Gate) · [官网](https://www.youtube.com/watch?v=mZmNM-AIf4M) · 个人维护
 
 **Cursor IDE 的交互式审查规则与 MCP 工具，让 Agent 在单次请求内循环待命**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LakshmanTurlapati/Review-Gate 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
     y-axis "stars" 1519 --> 1526
-    line [1524, 1525, 1522, 1520, 1520]
+    line [1524, 1525, 1522, 1520, 1521]
 ```
 
-2026-10-30 1,524 → 2026-12-02 1,520（-4）
+2026-10-31 1,524 → 2026-12-03 1,521（-3）
 
 
 ---

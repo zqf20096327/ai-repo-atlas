@@ -46,12 +46,12 @@ OpenClaw 的 QQ 渠道插件，通过 NapCat（OneBot v11 WebSocket）连接 QQ�
 ```mermaid
 xychart-beta
     title "CreatorAris/openclaw-qq-plugin 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # den-run-ai/pdfmini
 
-⭐ 29 · JavaScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/den-run-ai/pdfmini) · [官网](https://den-run-ai.github.io/pdfmini/) · 组织维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/den-run-ai/pdfmini) · [官网](https://den-run-ai.github.io/pdfmini/) · 组织维护
 
 **浏览器本地压缩与合并 PDF 的静态网页工具，文件不上传**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "den-run-ai/pdfmini 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-10-30 29 → 2026-12-02 29（+0）
+2026-10-31 29 → 2026-12-03 29（+0）
 
 
 ---

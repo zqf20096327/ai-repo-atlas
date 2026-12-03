@@ -1,6 +1,6 @@
 # itwanger/PaiCLI-Python
 
-⭐ 116 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/itwanger/PaiCLI-Python) · 个人维护 · 中文 README
+⭐ 117 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/itwanger/PaiCLI-Python) · 个人维护 · 中文 README
 
 **终端 AI Agent CLI：面向真实项目开发的读写/执行/检索/记忆工具链**
 
@@ -45,12 +45,12 @@ Python 实现的终端 AI Agent CLI，面向真实项目开发场景：内置文
 ```mermaid
 xychart-beta
     title "itwanger/PaiCLI-Python 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 105 --> 117
-    line [108, 109, 106, 113, 114, 115, 116]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 105 --> 118
+    line [109, 106, 113, 114, 115, 116, 117]
 ```
 
-2026-10-30 108 → 2026-12-02 116（+8）
+2026-10-31 109 → 2026-12-03 117（+8）
 
 
 ---

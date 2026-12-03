@@ -1,6 +1,6 @@
 # ialibanadeem/football-analysis-cv
 
-⭐ 14 · Python · 推送 2026-07-22 · [GitHub](https://github.com/ialibanadeem/football-analysis-cv) · 个人维护
+⭐ 15 · Python · 推送 2026-07-22 · [GitHub](https://github.com/ialibanadeem/football-analysis-cv) · 个人维护
 
 **足球比赛视频分析管线：跟踪球员并计算速度/控球**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ialibanadeem/football-analysis-cv 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-02"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-16", "2026-11-19", "2026-12-03"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-10-30 10 → 2026-12-02 14（+4）
+2026-10-31 10 → 2026-12-03 15（+5）
 
 
 ---

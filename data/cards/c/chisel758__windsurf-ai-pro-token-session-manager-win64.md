@@ -1,6 +1,6 @@
 # chisel758/windsurf-ai-pro-token-session-manager-win64
 
-⭐ 166 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/chisel758/windsurf-ai-pro-token-session-manager-win64) · 个人维护
+⭐ 160 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/chisel758/windsurf-ai-pro-token-session-manager-win64) · 个人维护
 
 **Windows x64 便携版 AI 工具发行包，含 CUDA/GGUF 运行时**
 
@@ -39,6 +39,18 @@
 
 > L13: **Windsurf AI Pro Token & Session Manager CLI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distri
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chisel758/windsurf-ai-pro-token-session-manager-win64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 159 --> 167
+    line [166, 160]
+```
+
+2026-12-02 166 → 2026-12-03 160（-6）
 
 
 ---

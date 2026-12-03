@@ -1,6 +1,6 @@
 # tshmieldev/sharp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tshmieldev/sharp) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/tshmieldev/sharp) · 个人维护
 
 **用自选 LLM 按自然语言规则过滤 X 时间线的浏览器扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tshmieldev/sharp 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-10-31", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-10-30 32 → 2026-12-02 33（+1）
+2026-10-31 32 → 2026-12-03 34（+2）
 
 
 ---

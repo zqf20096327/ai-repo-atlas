@@ -1,6 +1,6 @@
 # c0nsTantin77/i2dl-exam-qa
 
-⭐ 23 · Python · 推送 2026-11-15 · [GitHub](https://github.com/c0nsTantin77/i2dl-exam-qa) · [官网](https://c0nstantin77.github.io/i2dl-exam-qa/) · 个人维护
+⭐ 23 · Python · 推送 2026-12-01 · [GitHub](https://github.com/c0nsTantin77/i2dl-exam-qa) · [官网](https://c0nstantin77.github.io/i2dl-exam-qa/) · 个人维护
 
 **TUM 深度学习课程的历年考题复习网站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "c0nsTantin77/i2dl-exam-qa 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-10-30 23 → 2026-12-02 23（+0）
+2026-10-31 23 → 2026-12-03 23（+0）
 
 
 ---

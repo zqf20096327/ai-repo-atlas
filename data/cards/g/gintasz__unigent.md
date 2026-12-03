@@ -1,6 +1,6 @@
 # gintasz/unigent
 
-⭐ 99 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/gintasz/unigent) · 个人维护
+⭐ 100 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/gintasz/unigent) · 个人维护
 
 **TypeScript 跨 CLI 的有状态 agent 工作流 SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gintasz/unigent 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-20", "2026-11-22", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-20", "2026-11-22", "2026-12-03"]
     y-axis "stars" 98 --> 104
-    line [102, 103, 100, 99, 99]
+    line [102, 103, 100, 99, 100]
 ```
 
-2026-10-30 102 → 2026-12-02 99（-3）
+2026-10-31 102 → 2026-12-03 100（-2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Task-force-for-AI-agents-in-Healthcare/haarf 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-12", "2026-12-02"]
+    title "Task-force-for-AI-agents-in-Healthcare/haarf 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-12", "2026-12-02", "2026-12-03"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-10-30 24 → 2026-12-02 27（+3）
+2026-10-31 24 → 2026-12-03 27（+3）
 
 
 ---

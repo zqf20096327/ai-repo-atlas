@@ -1,6 +1,6 @@
 # ningg/happy-llm-colab
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/ningg/happy-llm-colab) · [官网](http://ningg.top/happy-llm-colab/) · 个人维护 · 中文 README
+⭐ 76 · Python · NOASSERTION · 推送 2026-05-24 · [GitHub](https://github.com/ningg/happy-llm-colab) · [官网](http://ningg.top/happy-llm-colab/) · 个人维护 · 中文 README
 
 **happy-llm 教程的 Colab 笔记本版本，免费 GPU 在线实践**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ningg/happy-llm-colab 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-10-30 75 → 2026-12-02 75（+0）
+2026-10-31 75 → 2026-12-03 76（+1）
 
 
 ---

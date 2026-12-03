@@ -1,6 +1,6 @@
 # qfzhao670/xhs-ads-agent
 
-⭐ 11 · JavaScript · 推送 2026-11-30 · [GitHub](https://github.com/qfzhao670/xhs-ads-agent) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/qfzhao670/xhs-ads-agent) · 个人维护 · 中文 README
 
 **本地优先的小红书图文内容生成桌面工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qfzhao670/xhs-ads-agent 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 4 --> 12
-    line [5, 8, 9, 11]
+    title "qfzhao670/xhs-ads-agent 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 4 --> 15
+    line [5, 8, 9, 11, 14]
 ```
 
-2026-11-26 5 → 2026-12-02 11（+6）
+2026-11-26 5 → 2026-12-03 14（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # rorosaga/hoff-harness
 
-⭐ 8 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/rorosaga/hoff-harness) · [官网](https://hoff.rorosaga.com) · 个人维护
+⭐ 8 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rorosaga/hoff-harness) · [官网](https://hoff.rorosaga.com) · 个人维护
 
 **为编码 agent 提供的 macOS 指引光标：圈选讲解与代操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rorosaga/hoff-harness 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-10-29 8 → 2026-12-02 8（+0）
+2026-10-29 8 → 2026-12-03 8（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # eullm/eullm
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/eullm/eullm) · [官网](https://www.eullm.eu) · 组织维护
+⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/eullm/eullm) · [官网](https://www.eullm.eu) · 组织维护
 
 **本地 GGUF 推理运行时：单二进制、兼容 Ollama/OpenAI API、面向 EU 合规**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eullm/eullm 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-11-16", "2026-11-20", "2026-11-30", "2026-12-03"]
     y-axis "stars" 59 --> 64
     line [60, 61, 62, 63, 61, 62, 62]
 ```
 
-2026-10-30 60 → 2026-12-02 62（+2）
+2026-10-31 60 → 2026-12-03 62（+2）
 
 
 ---

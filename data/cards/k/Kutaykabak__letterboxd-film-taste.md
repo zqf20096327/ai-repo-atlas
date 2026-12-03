@@ -1,6 +1,6 @@
 # Kutaykabak/letterboxd-film-taste
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Kutaykabak/letterboxd-film-taste) · [官网](https://kutaykabak.github.io/letterboxd-film-taste/) · 个人维护 · 中文 README
+⭐ 4 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Kutaykabak/letterboxd-film-taste) · [官网](https://kutaykabak.github.io/letterboxd-film-taste/) · 个人维护 · 中文 README
 
 **基于个人 Letterboxd 评分的数据科学与评分预测分析项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kutaykabak/letterboxd-film-taste 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-02 3（+0）
+2026-11-26 3 → 2026-12-03 4（+1）
 
 
 ---

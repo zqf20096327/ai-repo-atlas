@@ -1,6 +1,6 @@
 # havvk/ComfyUI_AIIA
 
-⭐ 13 · Python · 推送 2026-02-24 · [GitHub](https://github.com/havvk/ComfyUI_AIIA) · 个人维护 · 中文 README
+⭐ 14 · Python · 推送 2026-02-24 · [GitHub](https://github.com/havvk/ComfyUI_AIIA) · 个人维护 · 中文 README
 
 **ComfyUI 节点套件：媒体浏览器与长视频生成、数字人节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "havvk/ComfyUI_AIIA 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 14（+1）
 
 
 ---

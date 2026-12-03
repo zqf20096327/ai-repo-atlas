@@ -1,6 +1,6 @@
 # femboyisp/kibble
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/femboyisp/kibble) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/femboyisp/kibble) · 个人维护
 
 **Rust 数据摄取与清洗工具：把任意来源加工成微调数据集和知识库**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "femboyisp/kibble 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-15", "2026-11-25", "2026-11-27", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-15", "2026-11-25", "2026-11-27", "2026-12-03"]
     y-axis "stars" 12 --> 16
-    line [14, 13, 14, 15, 15]
+    line [14, 13, 14, 15, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 15（+1）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

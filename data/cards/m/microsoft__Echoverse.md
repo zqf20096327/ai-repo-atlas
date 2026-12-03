@@ -1,6 +1,6 @@
 # microsoft/Echoverse
 
-⭐ 41 · HTML · MIT · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/Echoverse) · 组织维护
+⭐ 41 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/Echoverse) · 组织维护
 
 **计算机使用 agent 的深度仿真环境工厂与评测 harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Echoverse 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-12-03"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-10-29 41 → 2026-12-02 41（+0）
+2026-10-30 41 → 2026-12-03 41（+0）
 
 
 ---

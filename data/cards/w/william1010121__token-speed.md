@@ -1,6 +1,6 @@
 # william1010121/token-speed
 
-⭐ 12 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/william1010121/token-speed) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/william1010121/token-speed) · 个人维护 · 中文 README
 
 **Codex 与 Claude Code 的 token 吞吐量终端观测工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "william1010121/token-speed 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "william1010121/token-speed 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 12, 12]
+    line [12, 11, 12, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # initMAX/zabbix-ai-skills
 
-⭐ 32 · AGPL-3.0 · 推送 2026-03-31 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
+⭐ 33 · AGPL-3.0 · 推送 2026-03-31 · [GitHub](https://github.com/initMAX/zabbix-ai-skills) · [官网](https://www.initmax.com) · 组织维护
 
 **Zabbix 运维 AI 技能集：通过 MCP 自动执行监控管理任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "initMAX/zabbix-ai-skills 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-25", "2026-12-03"]
     y-axis "stars" 27 --> 34
-    line [29, 28, 32, 33, 32, 32]
+    line [29, 28, 32, 33, 32, 33]
 ```
 
-2026-10-30 29 → 2026-12-02 32（+3）
+2026-10-31 29 → 2026-12-03 33（+4）
 
 
 ---

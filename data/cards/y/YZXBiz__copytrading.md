@@ -1,6 +1,6 @@
 # YZXBiz/copytrading
 
-⭐ 103 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/YZXBiz/copytrading) · [官网](https://github.com/YZXBiz/copytrading/releases) · 组织维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/YZXBiz/copytrading) · [官网](https://github.com/YZXBiz/copytrading/releases) · 组织维护 · 中文 README
 
 **把 Discord 交易信号按风控限制复制到 Alpaca 账户的 macOS 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YZXBiz/copytrading 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
     y-axis "stars" 57 --> 108
-    line [104, 61, 104, 103, 103]
+    line [104, 61, 104, 103, 104]
 ```
 
-2026-10-30 104 → 2026-12-02 103（-1）
+2026-10-31 104 → 2026-12-03 104（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ShinChven/comfydl
 
-⭐ 11 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/ShinChven/comfydl) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-01-11 · [GitHub](https://github.com/ShinChven/comfydl) · 个人维护
 
 **为 ComfyUI 用户自动下载并归位模型文件的 CLI 工具**
 
@@ -45,12 +45,12 @@ ComfyDL 是一个 Python 命令行工具，用于从 Hugging Face、Civitai 等�
 ```mermaid
 xychart-beta
     title "ShinChven/comfydl 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # stone16/Invoice-Manager
 
-⭐ 57 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stone16/Invoice-Manager) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/stone16/Invoice-Manager) · 个人维护 · 中文 README
 
 **自部署发票管理与报销工作台：OCR+AI 双引擎识别与查重**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stone16/Invoice-Manager 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-30", "2026-12-03"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-30 57 → 2026-12-02 57（+0）
+2026-11-30 57 → 2026-12-03 58（+1）
 
 
 ---

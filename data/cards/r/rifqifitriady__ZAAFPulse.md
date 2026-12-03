@@ -1,6 +1,6 @@
 # rifqifitriady/ZAAFPulse
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/rifqifitriady/ZAAFPulse) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 AI coding agent 可观测面板与模型网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # anandapurva55/multi-source-mcp-benchmark
 
-⭐ 11 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/anandapurva55/multi-source-mcp-benchmark) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/anandapurva55/multi-source-mcp-benchmark) · 个人维护
 
 **评测工具型 AI agent 处理相互矛盾证据的 MCP 基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anandapurva55/multi-source-mcp-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-26 11 → 2026-12-02 11（+0）
+2026-11-26 11 → 2026-12-03 11（+0）
 
 
 ---

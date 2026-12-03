@@ -1,6 +1,6 @@
 # wiresage/routeros-skills
 
-⭐ 11 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wiresage/routeros-skills) · [官网](https://mikrotik-mcp.com) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/wiresage/routeros-skills) · [官网](https://mikrotik-mcp.com) · 组织维护
 
 **教 AI 编码代理使用 MikroTik RouterOS 的技能库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wiresage/routeros-skills 星数(近 7 点)"
-    x-axis ["2026-10-28", "2026-10-31", "2026-11-08", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 3 --> 12
-    line [4, 5, 7, 8, 9, 10, 11]
+    title "wiresage/routeros-skills 星数(近 8 点)"
+    x-axis ["2026-10-29", "2026-10-31", "2026-11-08", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-10-28 4 → 2026-12-02 11（+7）
+2026-10-29 4 → 2026-12-03 12（+8）
 
 
 ---

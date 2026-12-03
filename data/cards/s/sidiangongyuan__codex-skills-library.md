@@ -1,6 +1,6 @@
 # sidiangongyuan/codex-skills-library
 
-⭐ 28 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sidiangongyuan/codex-skills-library) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sidiangongyuan/codex-skills-library) · 个人维护 · 中文 README
 
 **18 个可安装的 Codex 工作流技能库：科研写作与开发运维**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sidiangongyuan/codex-skills-library 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 23 --> 29
-    line [24, 25, 26, 27, 28]
+    title "sidiangongyuan/codex-skills-library 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 23 --> 37
+    line [24, 25, 26, 27, 28, 36]
 ```
 
-2026-10-30 24 → 2026-12-02 28（+4）
+2026-10-31 24 → 2026-12-03 36（+12）
 
 
 ---

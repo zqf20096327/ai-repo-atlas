@@ -1,6 +1,6 @@
 # schwarztim/freetaxusa-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/schwarztim/freetaxusa-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/schwarztim/freetaxusa-mcp) · 个人维护
 
 **让 AI 助手通过 FreeTaxUSA 代为报税的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "schwarztim/freetaxusa-mcp 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-11-16", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-02", "2026-11-16", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-02 10 → 2026-12-02 12（+2）
+2026-11-02 10 → 2026-12-03 13（+3）
 
 
 ---

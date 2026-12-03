@@ -46,12 +46,12 @@ Python 编写的命令行工具，安装后提供 procli 命令，用于在 LLM 
 ```mermaid
 xychart-beta
     title "narenaryan/promptml-cli 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-10-30 12 → 2026-12-02 12（+0）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

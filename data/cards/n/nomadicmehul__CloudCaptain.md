@@ -1,6 +1,6 @@
 # nomadicmehul/CloudCaptain
 
-⭐ 259 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护
+⭐ 259 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/nomadicmehul/CloudCaptain) · [官网](https://cloudcaptain.io/) · 个人维护
 
 **从零构建云/DevOps/AIOps 工具的实操课程，含 AI 导师**
 
@@ -39,6 +39,18 @@
 
 > L3:  Cloud, DevOps &amp; AIOps from scratch. Build the tool. Use the tool. Ship an artifact.
 > L84: `npx skills add nomadicmehul/CloudCaptain` installs four skills: `captain-start` (placement quiz and a plan in `LEA
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nomadicmehul/CloudCaptain 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 258 --> 260
+    line [259, 259]
+```
+
+2026-12-02 259 → 2026-12-03 259（+0）
 
 
 ---

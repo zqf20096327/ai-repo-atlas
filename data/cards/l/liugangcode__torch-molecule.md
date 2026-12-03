@@ -1,6 +1,6 @@
 # liugangcode/torch-molecule
 
-⭐ 341 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/liugangcode/torch-molecule) · 组织维护
+⭐ 342 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/liugangcode/torch-molecule) · 组织维护
 
 **分子发现的 sklearn 风格深度学习库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liugangcode/torch-molecule 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 332 --> 342
-    line [333, 341, 341]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 332 --> 343
+    line [333, 341, 342]
 ```
 
-2026-10-30 333 → 2026-12-02 341（+8）
+2026-10-31 333 → 2026-12-03 342（+9）
 
 
 ---

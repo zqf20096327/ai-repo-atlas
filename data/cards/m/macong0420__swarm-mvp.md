@@ -1,6 +1,6 @@
 # macong0420/swarm-mvp
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/macong0420/swarm-mvp) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/macong0420/swarm-mvp) · 个人维护 · 中文 README
 
 **在并行 Git worktree 中规划并执行编码任务的多 agent 编排 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "macong0420/swarm-mvp 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "macong0420/swarm-mvp 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-30 3 → 2026-12-02 4（+1）
+2026-11-30 3 → 2026-12-03 5（+2）
 
 
 ---

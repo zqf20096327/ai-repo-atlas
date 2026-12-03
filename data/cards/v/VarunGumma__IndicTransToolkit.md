@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "VarunGumma/IndicTransToolkit 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-10-30 39 → 2026-12-02 39（+0）
+2026-10-31 39 → 2026-12-03 39（+0）
 
 
 ---

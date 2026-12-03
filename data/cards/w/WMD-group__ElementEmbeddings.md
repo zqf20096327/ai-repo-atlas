@@ -1,6 +1,6 @@
 # WMD-group/ElementEmbeddings
 
-⭐ 52 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/WMD-group/ElementEmbeddings) · [官网](https://wmd-group.github.io/ElementEmbeddings/) · 组织维护
+⭐ 52 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/WMD-group/ElementEmbeddings) · [官网](https://wmd-group.github.io/ElementEmbeddings/) · 组织维护
 
 **化学元素嵌入表示的分析与特征化 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WMD-group/ElementEmbeddings 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-10-30 52 → 2026-12-02 52（+0）
+2026-10-31 52 → 2026-12-03 52（+0）
 
 
 ---

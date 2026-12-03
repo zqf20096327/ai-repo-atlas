@@ -1,6 +1,6 @@
 # julienkay/tools.doji.midas
 
-⭐ 66 · C# · MIT · 推送 2026-10-25 · [GitHub](https://github.com/julienkay/tools.doji.midas) · 组织维护
+⭐ 66 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.midas) · 组织维护
 
 **Unity 中运行 MiDaS 单目深度估计的 Sentis 资产包**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.midas 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-10-28 66 → 2026-12-02 66（+0）
+2026-10-29 66 → 2026-12-03 66（+0）
 
 
 ---

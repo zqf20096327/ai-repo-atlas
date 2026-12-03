@@ -46,13 +46,13 @@ Python 框架，通过采集 agent 与环境交互的 episode 轨迹，在三个
 
 ```mermaid
 xychart-beta
-    title "aganthos/clawloop 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "aganthos/clawloop 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 46 --> 49
-    line [47, 48]
+    line [47, 48, 48]
 ```
 
-2026-10-30 47 → 2026-12-02 48（+1）
+2026-10-31 47 → 2026-12-03 48（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # skainguyen1412/antigravity-usage
 
-⭐ 413 · TypeScript · MIT · 推送 2026-02-24 · [GitHub](https://github.com/skainguyen1412/antigravity-usage) · 个人维护
+⭐ 414 · TypeScript · MIT · 推送 2026-02-24 · [GitHub](https://github.com/skainguyen1412/antigravity-usage) · 个人维护
 
 **追踪 Antigravity 模型配额与用量的 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "skainguyen1412/antigravity-usage 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 399 --> 414
-    line [402, 400, 402, 403, 404, 406, 409, 410, 411, 413]
+    title "skainguyen1412/antigravity-usage 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 399 --> 415
+    line [402, 400, 402, 403, 404, 406, 409, 410, 411, 413, 414]
 ```
 
-2026-10-30 402 → 2026-12-02 413（+11）
+2026-10-31 402 → 2026-12-03 414（+12）
 
 
 ---

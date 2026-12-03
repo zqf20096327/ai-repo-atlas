@@ -1,6 +1,6 @@
 # davidgentry960/flux-1-dev-gguf-portable-x64
 
-⭐ 248 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/davidgentry960/flux-1-dev-gguf-portable-x64) · 个人维护
+⭐ 238 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/davidgentry960/flux-1-dev-gguf-portable-x64) · 个人维护
 
 **Windows x64 一体化打包的 Flux.1 Dev 图像生成运行环境**
 
@@ -39,6 +39,18 @@
 
 > L13: **Flux.1 Dev GGUF** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "davidgentry960/flux-1-dev-gguf-portable-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 237 --> 249
+    line [248, 238]
+```
+
+2026-12-02 248 → 2026-12-03 238（-10）
 
 
 ---

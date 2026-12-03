@@ -1,6 +1,6 @@
 # ChenLiu-1996/LM-Dispersion
 
-⭐ 130 · Python · NOASSERTION · 推送 2026-06-21 · [GitHub](https://github.com/ChenLiu-1996/LM-Dispersion) · [官网](https://chenliu-1996.github.io/projects/LM-Dispersion/) · 个人维护
+⭐ 131 · Python · NOASSERTION · 推送 2026-06-21 · [GitHub](https://github.com/ChenLiu-1996/LM-Dispersion) · [官网](https://chenliu-1996.github.io/projects/LM-Dispersion/) · 个人维护
 
 **ICML 2026 论文官方代码：embedding 凝聚现象观测与 dispersion loss 训练目标**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChenLiu-1996/LM-Dispersion 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 122 --> 131
-    line [123, 126, 127, 128, 129, 130, 130]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-13", "2026-11-14", "2026-11-16", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 122 --> 132
+    line [123, 126, 127, 128, 129, 130, 131]
 ```
 
-2026-10-30 123 → 2026-12-02 130（+7）
+2026-10-31 123 → 2026-12-03 131（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # nuwaves/socratic-tutor
 
-⭐ 6 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/nuwaves/socratic-tutor) · [官网](https://nuwaves.xyz) · 个人维护
+⭐ 7 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/nuwaves/socratic-tutor) · [官网](https://nuwaves.xyz) · 个人维护
 
 **把 LLM 变成苏格拉底式私人导师的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nuwaves/socratic-tutor 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-11-22", "2026-12-02"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-11-13", "2026-11-15", "2026-11-22", "2026-12-03"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-11-13 3 → 2026-12-02 6（+3）
+2026-11-13 3 → 2026-12-03 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # MerlinStacks/socaliseit
 
-⭐ 33 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/MerlinStacks/socaliseit) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/MerlinStacks/socaliseit) · 组织维护
 
 **面向品牌与代理商的自托管社媒运营平台，带 AI 内容生成**
 
@@ -45,12 +45,12 @@ Overseek Socials 是基于 Next.js/React/Prisma/PostgreSQL 的社交媒体运营
 ```mermaid
 xychart-beta
     title "MerlinStacks/socaliseit 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-30", "2026-12-03"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-10-30 31 → 2026-12-02 33（+2）
+2026-10-31 31 → 2026-12-03 33（+2）
 
 
 ---

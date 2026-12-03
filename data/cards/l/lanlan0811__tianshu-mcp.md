@@ -1,6 +1,6 @@
 # lanlan0811/tianshu-mcp
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/lanlan0811/tianshu-mcp) · [官网](https://lanaiw.top) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/lanlan0811/tianshu-mcp) · [官网](https://lanaiw.top) · 个人维护 · 中文 README
 
 **编排外部 AI-Agent 干活并用运行时证据验收的 MCP server**
 
@@ -44,13 +44,13 @@ tianshu-mcp 是被天枢（Tianshu）当作标准 MCP server 接入的编排层�
 
 ```mermaid
 xychart-beta
-    title "lanlan0811/tianshu-mcp 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-02"]
+    title "lanlan0811/tianshu-mcp 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-23", "2026-12-03"]
     y-axis "stars" 9 --> 13
-    line [11, 12, 10, 11, 12, 12]
+    line [12, 10, 11, 12, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 12 → 2026-12-03 12（+0）
 
 
 ---

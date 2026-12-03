@@ -1,6 +1,6 @@
 # stackplus577/luminar-neo-ai
 
-⭐ 180 · Rust · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/stackplus577/luminar-neo-ai) · [官网](https://stackplus577.github.io/luminar-neo-ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向摄影爱好者的 Windows AI 照片编辑器参考文档**
 
@@ -11,7 +11,7 @@ Windows 平台的非破坏性照片编辑器参考页，围绕目录加图层栈
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

@@ -1,6 +1,6 @@
 # jiemianduan/image-to-prompt
 
-⭐ 37 · MIT · 推送 2026-08-07 · [GitHub](https://github.com/jiemianduan/image-to-prompt) · 个人维护 · 中文 README
+⭐ 38 · MIT · 推送 2026-08-07 · [GitHub](https://github.com/jiemianduan/image-to-prompt) · 个人维护 · 中文 README
 
 **从参考图重建可复用文生图提示词的 Agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiemianduan/image-to-prompt 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 30 --> 38
-    line [34, 31, 35, 36, 37, 37]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 30 --> 39
+    line [34, 31, 35, 36, 37, 38]
 ```
 
-2026-10-30 34 → 2026-12-02 37（+3）
+2026-10-31 34 → 2026-12-03 38（+4）
 
 
 ---

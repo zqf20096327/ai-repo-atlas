@@ -1,6 +1,6 @@
 # oooscoos/Benzi
 
-⭐ 179 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/oooscoos/Benzi) · [官网](https://varianttech.net) · 个人维护
+⭐ 180 · HTML · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/oooscoos/Benzi) · [官网](https://varianttech.net/demo) · 个人维护
 
 **为 AI 编码模型提供代码智能索引的基础设施**
 
@@ -45,12 +45,12 @@ Benzi 将代码库先编译为可查询的调用、数据流、控制流与类�
 ```mermaid
 xychart-beta
     title "oooscoos/Benzi 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-02"]
-    y-axis "stars" 169 --> 180
-    line [171, 170, 175, 177, 179, 179]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-12-03"]
+    y-axis "stars" 169 --> 181
+    line [171, 170, 175, 177, 179, 180]
 ```
 
-2026-10-30 171 → 2026-12-02 179（+8）
+2026-10-31 171 → 2026-12-03 180（+9）
 
 
 ---

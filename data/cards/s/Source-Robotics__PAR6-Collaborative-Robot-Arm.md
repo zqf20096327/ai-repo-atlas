@@ -45,13 +45,13 @@ PAR6 是一个 3D 打印的协作机械臂开源项目，提供可打印的 STL 
 
 ```mermaid
 xychart-beta
-    title "Source-Robotics/PAR6-Collaborative-Robot-Arm 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-23", "2026-12-02"]
+    title "Source-Robotics/PAR6-Collaborative-Robot-Arm 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-23", "2026-12-02", "2026-12-03"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-10-30 39 → 2026-12-02 41（+2）
+2026-10-31 39 → 2026-12-03 41（+2）
 
 
 ---

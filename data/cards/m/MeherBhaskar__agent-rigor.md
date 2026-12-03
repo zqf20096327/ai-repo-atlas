@@ -1,6 +1,6 @@
 # MeherBhaskar/agent-rigor
 
-⭐ 43 · Shell · MIT · 推送 2026-07-11 · [GitHub](https://github.com/MeherBhaskar/agent-rigor) · 个人维护
+⭐ 42 · Shell · MIT · 推送 2026-07-11 · [GitHub](https://github.com/MeherBhaskar/agent-rigor) · 个人维护
 
 **给 AI 编程助手的工程纪律技能库：18 个 Agent Skill 约束代理行为**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "MeherBhaskar/agent-rigor 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    line [41, 42, 43, 42]
 ```
 
-2026-10-30 41 → 2026-12-02 43（+2）
+2026-10-31 41 → 2026-12-03 42（+1）
 
 
 ---

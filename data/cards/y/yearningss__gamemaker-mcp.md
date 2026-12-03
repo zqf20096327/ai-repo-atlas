@@ -1,6 +1,6 @@
 # yearningss/gamemaker-mcp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/yearningss/gamemaker-mcp) · [官网](https://www.npmjs.com/package/gamemaker-mcp) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/yearningss/gamemaker-mcp) · [官网](https://www.npmjs.com/package/gamemaker-mcp) · 个人维护
 
 **面向 GameMaker 项目的本地 MCP 服务器：AI 客户端结构化读写与构建**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yearningss/gamemaker-mcp 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02"]
+    title "yearningss/gamemaker-mcp 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03"]
     y-axis "stars" 19 --> 25
-    line [24, 23, 22, 20, 21, 22, 21]
+    line [24, 23, 22, 20, 21, 22, 21, 22]
 ```
 
-2026-10-30 24 → 2026-12-02 21（-3）
+2026-10-31 24 → 2026-12-03 22（-2）
 
 
 ---

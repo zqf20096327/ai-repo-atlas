@@ -1,6 +1,6 @@
 # lucidrains/deep-cross-attention
 
-⭐ 112 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/lucidrains/deep-cross-attention) · 个人维护
+⭐ 113 · Python · MIT · 推送 2026-04-03 · [GitHub](https://github.com/lucidrains/deep-cross-attention) · 个人维护
 
 **DeepCrossAttention 注意力机制的 PyTorch 实现，供研究者使用**
 
@@ -43,13 +43,13 @@ Heddes 等人在 Google Research 提出的 DeepCrossAttention（DCA）的 PyTorc
 
 ```mermaid
 xychart-beta
-    title "lucidrains/deep-cross-attention 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 106 --> 113
-    line [107, 108, 110, 111, 112]
+    title "lucidrains/deep-cross-attention 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 106 --> 114
+    line [107, 108, 110, 111, 112, 113]
 ```
 
-2026-10-30 107 → 2026-12-02 112（+5）
+2026-10-31 107 → 2026-12-03 113（+6）
 
 
 ---

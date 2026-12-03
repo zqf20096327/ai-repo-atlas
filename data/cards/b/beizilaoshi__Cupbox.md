@@ -1,6 +1,6 @@
 # beizilaoshi/Cupbox
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/beizilaoshi/Cupbox) · [官网](https://afdian.com/a/beilaishi) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给开发者和 AI 智能体的本地杂活工具箱（CLI+MCP+桌面版）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

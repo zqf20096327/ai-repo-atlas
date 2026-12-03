@@ -1,6 +1,6 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,029 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
+⭐ 1,039 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
 
 **手机安全远程访问 DeepSeek Harness 的插件与 Android App**
 
@@ -45,13 +45,13 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 
 ```mermaid
 xychart-beta
-    title "saya-ch/dsh-mobile 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 1003 --> 1031
-    line [1005, 1010, 1015, 1017, 1021, 1029]
+    title "saya-ch/dsh-mobile 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 1002 --> 1042
+    line [1005, 1010, 1015, 1017, 1021, 1029, 1039]
 ```
 
-2026-11-26 1,005 → 2026-12-02 1,029（+24）
+2026-11-26 1,005 → 2026-12-03 1,039（+34）
 
 
 ---

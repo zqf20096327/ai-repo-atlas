@@ -1,6 +1,6 @@
 # Graphene-Lab/OdooTool
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Graphene-Lab/OdooTool) · [官网](https://www.odoo.com/) · 组织维护
+⭐ 3 · C# · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Graphene-Lab/OdooTool) · [官网](https://www.odoo.com/) · 组织维护
 
 **让 LLM agent 通过 JSON-2 API 读写自托管 Odoo ERP 数据的工具插件**
 
@@ -46,12 +46,12 @@ OdooTool 是运行在 AgentBridge 宿主内的插件，将 agent 的决策转换
 ```mermaid
 xychart-beta
     title "Graphene-Lab/OdooTool 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-02"]
+    x-axis ["2026-11-19", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-19 3 → 2026-12-02 3（+0）
+2026-11-19 3 → 2026-12-03 3（+0）
 
 
 ---

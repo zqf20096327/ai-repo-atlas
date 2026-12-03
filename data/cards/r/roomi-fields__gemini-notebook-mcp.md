@@ -1,6 +1,6 @@
 # roomi-fields/gemini-notebook-mcp
 
-⭐ 252 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/roomi-fields/gemini-notebook-mcp) · [官网](https://notebooklm.roomi-fields.com/) · 个人维护
+⭐ 254 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/roomi-fields/gemini-notebook-mcp) · [官网](https://notebooklm.roomi-fields.com/) · 个人维护
 
 **非官方 NotebookLM/Gemini Notebook 的 MCP 服务器与 REST API**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "roomi-fields/gemini-notebook-mcp 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 240 --> 253
-    line [241, 242, 243, 244, 249, 251, 252]
+    title "roomi-fields/gemini-notebook-mcp 星数(近 8 点)"
+    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 240 --> 255
+    line [241, 242, 243, 244, 249, 251, 252, 254]
 ```
 
-2026-11-21 241 → 2026-12-02 252（+11）
+2026-11-21 241 → 2026-12-03 254（+13）
 
 
 ---

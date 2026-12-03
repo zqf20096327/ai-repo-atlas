@@ -1,6 +1,6 @@
 # fikrikarim/volocal
 
-⭐ 105 · Swift · MIT · 推送 2026-04-02 · [GitHub](https://github.com/fikrikarim/volocal) · [官网](https://apps.apple.com/app/volocal/id6761493288) · 个人维护
+⭐ 106 · Swift · MIT · 推送 2026-04-02 · [GitHub](https://github.com/fikrikarim/volocal) · [官网](https://apps.apple.com/app/volocal/id6761493288) · 个人维护
 
 **iOS 端完全本地运行的实时语音 AI 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fikrikarim/volocal 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 101 --> 106
-    line [102, 103, 104, 105, 105]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-22", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 101 --> 107
+    line [102, 103, 104, 105, 106]
 ```
 
-2026-10-30 102 → 2026-12-02 105（+3）
+2026-10-31 102 → 2026-12-03 106（+4）
 
 
 ---

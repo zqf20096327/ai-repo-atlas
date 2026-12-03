@@ -1,6 +1,6 @@
 # pnsk-lab/hikkaku
 
-⭐ 66 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/pnsk-lab/hikkaku) · [官网](https://pnsk-lab.github.io/hikkaku/) · 组织维护
+⭐ 65 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/pnsk-lab/hikkaku) · [官网](https://pnsk-lab.github.io/hikkaku/) · 组织维护
 
 **用 TypeScript 生成 Scratch 项目的库，附 AI 编程技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pnsk-lab/hikkaku 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 64 --> 67
-    line [65, 66, 65, 66, 66]
+    line [65, 66, 65, 66, 65]
 ```
 
-2026-10-30 65 → 2026-12-02 66（+1）
+2026-10-31 65 → 2026-12-03 65（+0）
 
 
 ---

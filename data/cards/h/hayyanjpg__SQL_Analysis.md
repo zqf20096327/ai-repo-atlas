@@ -1,6 +1,6 @@
 # hayyanjpg/SQL_Analysis
 
-⭐ 3 · JavaScript · 推送 2026-11-20 · [GitHub](https://github.com/hayyanjpg/SQL_Analysis) · [官网](https://sql-analysis.vercel.app) · 个人维护
+⭐ 3 · JavaScript · 推送 2026-12-02 · [GitHub](https://github.com/hayyanjpg/SQL_Analysis) · [官网](https://sql-analysis.vercel.app) · 个人维护
 
 **自然语言查询 PostgreSQL 的 text-to-SQL 数据分析台**
 
@@ -45,12 +45,12 @@ SIFT 是一个基于自然语言的数据分析平台：用户以 Google 或邮�
 ```mermaid
 xychart-beta
     title "hayyanjpg/SQL_Analysis 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-02 3（+0）
+2026-11-26 3 → 2026-12-03 3（+0）
 
 
 ---

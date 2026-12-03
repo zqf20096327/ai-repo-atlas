@@ -1,6 +1,6 @@
 # Aruvaro-Chulvi/OFFLINED
 
-⭐ 55 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED) · [官网](https://www.offlined.org/) · 组织维护
+⭐ 57 · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED) · [官网](https://www.offlined.org/) · 组织维护
 
 **给离线环境用户的本地知识+AI 套件：维基、地图、星空与本地 AI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Aruvaro-Chulvi/OFFLINED 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 53 --> 58
+    line [54, 55, 57]
 ```
 
-2026-11-23 54 → 2026-12-02 55（+1）
+2026-11-23 54 → 2026-12-03 57（+3）
 
 
 ---

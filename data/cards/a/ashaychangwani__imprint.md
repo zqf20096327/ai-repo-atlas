@@ -1,6 +1,6 @@
 # ashaychangwani/imprint
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ashaychangwani/imprint) · [官网](https://github.com/ashaychangwani/imprint) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ashaychangwani/imprint) · [官网](https://github.com/ashaychangwani/imprint) · 个人维护
 
 **录制浏览器操作一次，编译成 AI agent 可调用的确定性 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashaychangwani/imprint 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-25", "2026-12-03"]
     y-axis "stars" 22 --> 25
     line [24, 23, 23]
 ```
 
-2026-10-30 24 → 2026-12-02 23（-1）
+2026-10-31 24 → 2026-12-03 23（-1）
 
 
 ---

@@ -45,12 +45,12 @@ DiEM 论文（Learning Diffusion Priors from Observations by Expectation Maximiz
 ```mermaid
 xychart-beta
     title "francois-rozet/diem 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-10-30 38 → 2026-12-02 38（+0）
+2026-10-31 38 → 2026-12-03 38（+0）
 
 
 ---

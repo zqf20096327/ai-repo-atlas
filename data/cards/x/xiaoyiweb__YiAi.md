@@ -1,6 +1,6 @@
 # xiaoyiweb/YiAi
 
-⭐ 156 · Vue · MIT · 推送 2026-05-11 · [GitHub](https://github.com/xiaoyiweb/YiAi) · 个人维护 · 中文 README
+⭐ 155 · Vue · MIT · 推送 2026-05-11 · [GitHub](https://github.com/xiaoyiweb/YiAi) · 个人维护 · 中文 README
 
 **自托管 AI 对话平台：聚合 GPT/Claude/MJ 等模型的 ChatWeb**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaoyiweb/YiAi 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 155 --> 158
-    line [157, 156, 156]
+    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 154 --> 158
+    line [157, 156, 155]
 ```
 
-2026-10-30 157 → 2026-12-02 156（-1）
+2026-10-31 157 → 2026-12-03 155（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # XBlueSky/cortexes
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/XBlueSky/cortexes) · [官网](https://cortexes.pages.dev) · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/XBlueSky/cortexes) · [官网](https://cortexes.pages.dev) · 个人维护 · 中文 README
 
 **Claude Code 个人知识库插件：会话记录、记忆蒸馏与混合检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XBlueSky/cortexes 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-28", "2026-12-03"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-10-30 24 → 2026-12-02 26（+2）
+2026-10-31 24 → 2026-12-03 26（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Iconmind/iconmind
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Iconmind/iconmind) · [官网](https://iconmind.dev) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Iconmind/iconmind) · [官网](https://iconmind.dev) · 组织维护
 
 **面向 AI 软件的开源图标集（5,287 图标），含 MCP 服务器**
 
@@ -45,12 +45,12 @@ MIT 许可的开源图标库，覆盖 AI/LLM、agents、MCP、RAG、数据工程
 ```mermaid
 xychart-beta
     title "Iconmind/iconmind 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-02"]
-    y-axis "stars" 10 --> 15
-    line [13, 11, 13, 14, 14]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-12-03"]
+    y-axis "stars" 10 --> 16
+    line [13, 11, 13, 14, 15]
 ```
 
-2026-10-30 13 → 2026-12-02 14（+1）
+2026-10-31 13 → 2026-12-03 15（+2）
 
 
 ---

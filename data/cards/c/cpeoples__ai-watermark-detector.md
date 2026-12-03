@@ -1,6 +1,6 @@
 # cpeoples/ai-watermark-detector
 
-⭐ 11 · Rust · MIT · 推送 2026-09-05 · [GitHub](https://github.com/cpeoples/ai-watermark-detector) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-09-05 · [GitHub](https://github.com/cpeoples/ai-watermark-detector) · 个人维护
 
 **检测文本水印与验证 C2PA 文件溯源的 Rust CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cpeoples/ai-watermark-detector 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-14", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-14 10 → 2026-12-02 11（+1）
+2026-11-14 10 → 2026-12-03 12（+2）
 
 
 ---

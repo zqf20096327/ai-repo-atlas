@@ -1,6 +1,6 @@
 # xyangzhou/WorldLeague
 
-⭐ 26 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/xyangzhou/WorldLeague) · [官网](https://xyangzhou.github.io/WorldLeague/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/xyangzhou/WorldLeague) · [官网](https://xyangzhou.github.io/WorldLeague/) · 组织维护
 
 **具身 AI 基准：60 个模拟机器人任务上量化物理目标达成进度**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xyangzhou/WorldLeague 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 18 --> 27
-    line [19, 21, 22, 26]
+    title "xyangzhou/WorldLeague 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 18 --> 28
+    line [19, 21, 22, 26, 27]
 ```
 
-2026-11-26 19 → 2026-12-02 26（+7）
+2026-11-26 19 → 2026-12-03 27（+8）
 
 
 ---

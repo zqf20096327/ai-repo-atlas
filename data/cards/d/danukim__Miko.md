@@ -1,6 +1,6 @@
 # danukim/Miko
 
-⭐ 295 · C# · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/danukim/Miko) · [官网](https://www.youtube.com/@0neReality) · 个人维护
+⭐ 297 · C# · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/danukim/Miko) · [官网](https://www.youtube.com/@0neReality) · 个人维护
 
 **Windows 桌面 3D AI 伙伴：Ollama 本地大模型 + 双语音合成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "danukim/Miko 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 284 --> 296
-    line [289, 291, 285, 292, 293, 294, 295]
+    title "danukim/Miko 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 284 --> 298
+    line [289, 291, 285, 292, 293, 294, 295, 297]
 ```
 
-2026-10-30 289 → 2026-12-02 295（+6）
+2026-10-31 289 → 2026-12-03 297（+8）
 
 
 ---

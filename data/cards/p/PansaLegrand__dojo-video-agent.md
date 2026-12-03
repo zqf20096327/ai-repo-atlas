@@ -1,6 +1,6 @@
 # PansaLegrand/dojo-video-agent
 
-⭐ 127 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 个人维护
+⭐ 136 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 个人维护
 
 **本地运行的开源视频编辑器，可与 AI 代理在同一时间线协作剪辑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PansaLegrand/dojo-video-agent 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 49 --> 134
-    line [56, 59, 62, 65, 67, 73, 75, 81, 96, 100, 110, 115, 118, 127]
+    title "PansaLegrand/dojo-video-agent 星数(近 15 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 48 --> 144
+    line [56, 59, 62, 65, 67, 73, 75, 81, 96, 100, 110, 115, 118, 127, 136]
 ```
 
-2026-11-16 56 → 2026-12-02 127（+71）
+2026-11-16 56 → 2026-12-03 136（+80）
 
 
 ---

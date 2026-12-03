@@ -39,6 +39,18 @@
 > L5: This repository builds various docker images used for continuous integration for fastai on a recurring schedule defi
 > L7: These Docker containers are useful for testing scenarios that require reproducibility. Some familiarity with Docker 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fastai/docker-containers 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
+```
+
+2026-12-02 182 → 2026-12-03 182（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `d1c9ae4fd9d6` · [字段定义](../../DATASET.md)*

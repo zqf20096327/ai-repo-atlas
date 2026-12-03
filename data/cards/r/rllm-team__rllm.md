@@ -1,6 +1,6 @@
 # rllm-team/rllm
 
-⭐ 441 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/rllm-team/rllm) · [官网](https://relationllm.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 442 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/rllm-team/rllm) · [官网](https://relationllm.readthedocs.io/) · 组织维护 · 中文 README
 
 **面向关系表学习（RTL）的 PyTorch 库，组合 GNN/LLM/TNN 模块**
 
@@ -45,12 +45,12 @@ rLLM 是上海交通大学与清华大学师生维护的 PyTorch 关系表学习
 ```mermaid
 xychart-beta
     title "rllm-team/rllm 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 440 --> 442
-    line [441, 441]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 440 --> 443
+    line [441, 442]
 ```
 
-2026-10-30 441 → 2026-12-02 441（+0）
+2026-10-31 441 → 2026-12-03 442（+1）
 
 
 ---

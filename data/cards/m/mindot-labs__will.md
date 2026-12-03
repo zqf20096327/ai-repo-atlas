@@ -1,6 +1,6 @@
 # mindot-labs/will
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/mindot-labs/will) · [官网](https://mindot.io) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/mindot-labs/will) · [官网](https://mindot.io) · 组织维护
 
 **持久化自主 Agent 引擎：40+ 认知引擎驱动，LLM 仅作组件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mindot-labs/will 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-02"]
+    x-axis ["2026-11-13", "2026-12-03"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-13 15 → 2026-12-02 15（+0）
+2026-11-13 15 → 2026-12-03 15（+0）
 
 
 ---

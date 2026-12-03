@@ -1,6 +1,6 @@
 # stanGSA/ZhiMing
 
-⭐ 91 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
+⭐ 91 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
 
 **给对命理与 AI 感兴趣的用户：事实可核验的多智能体命理咨询应用与 MCP Server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stanGSA/ZhiMing 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
     y-axis "stars" 89 --> 92
     line [90, 91, 91]
 ```
 
-2026-11-28 90 → 2026-12-02 91（+1）
+2026-11-28 90 → 2026-12-03 91（+1）
 
 
 ---

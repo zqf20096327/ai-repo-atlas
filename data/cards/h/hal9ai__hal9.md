@@ -1,6 +1,6 @@
 # hal9ai/hal9
 
-⭐ 181 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/hal9ai/hal9) · [官网](https://hal9.com/docs/learn/code/) · 组织维护
+⭐ 182 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/hal9ai/hal9) · [官网](https://hal9.com/docs/learn/code/) · 组织维护
 
 **帮开发者用 Python 创建并部署生成式 AI 应用（聊天机器人/Agent/API）**
 
@@ -45,12 +45,12 @@ hal9 是一个面向生成式 AI 的 Python 包：用 input()/print()（或 h9.i
 ```mermaid
 xychart-beta
     title "hal9ai/hal9 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 180 --> 182
-    line [181, 181]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 180 --> 183
+    line [181, 182]
 ```
 
-2026-10-30 181 → 2026-12-02 181（+0）
+2026-10-31 181 → 2026-12-03 182（+1）
 
 
 ---

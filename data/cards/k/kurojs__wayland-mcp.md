@@ -1,6 +1,6 @@
 # kurojs/wayland-mcp
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/kurojs/wayland-mcp) · [官网](https://pypi.org/project/wayland-mcp-kurojs/) · 个人维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/kurojs/wayland-mcp) · [官网](https://pypi.org/project/wayland-mcp-kurojs/) · 个人维护
 
 **Wayland 桌面自动化 MCP 服务器：截屏 VLM 分析与键鼠控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kurojs/wayland-mcp 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-10-30 15 → 2026-12-02 17（+2）
+2026-10-31 15 → 2026-12-03 18（+3）
 
 
 ---

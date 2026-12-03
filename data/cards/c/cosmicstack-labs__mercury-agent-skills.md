@@ -1,6 +1,6 @@
 # cosmicstack-labs/mercury-agent-skills
 
-⭐ 492 · JavaScript · MIT · 推送 2026-08-25 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent-skills) · [官网](https://skills.mercuryagent.sh) · 组织维护
+⭐ 494 · JavaScript · MIT · 推送 2026-08-25 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent-skills) · [官网](https://skills.mercuryagent.sh) · 组织维护
 
 **AI agent 技能清单库：132 个 SKILL.md 供多 agent 安装使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cosmicstack-labs/mercury-agent-skills 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 484 --> 494
-    line [487, 485, 490, 491, 492, 493, 492, 492]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-21", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 484 --> 495
+    line [487, 485, 490, 491, 492, 493, 492, 494]
 ```
 
-2026-10-30 487 → 2026-12-02 492（+5）
+2026-10-31 487 → 2026-12-03 494（+7）
 
 
 ---

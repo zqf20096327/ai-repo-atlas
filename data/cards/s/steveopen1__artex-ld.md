@@ -1,6 +1,6 @@
 # steveopen1/artex-ld
 
-⭐ 11 · Go · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/steveopen1/artex-ld) · 个人维护 · 中文 README
+⭐ 16 · Go · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/steveopen1/artex-ld) · 个人维护 · 中文 README
 
 **给授权渗透测试者的 AI 自主渗透平台，输出证据级报告**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "steveopen1/artex-ld 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 2 --> 12
-    line [3, 6, 7, 9, 11]
+    title "steveopen1/artex-ld 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2 --> 17
+    line [3, 6, 7, 9, 11, 16]
 ```
 
-2026-11-25 3 → 2026-12-02 11（+8）
+2026-11-25 3 → 2026-12-03 16（+13）
 
 
 ---

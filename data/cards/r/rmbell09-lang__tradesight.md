@@ -1,6 +1,6 @@
 # rmbell09-lang/tradesight
 
-⭐ 171 · Python · 推送 2026-10-08 · [GitHub](https://github.com/rmbell09-lang/tradesight) · [官网](https://rmbell09-lang.github.io/tradesight/) · 组织维护
+⭐ 172 · Python · 推送 2026-10-08 · [GitHub](https://github.com/rmbell09-lang/tradesight) · [官网](https://rmbell09-lang.github.io/tradesight/) · 组织维护
 
 **自托管的策略研究与 Alpaca 模拟盘交易系统（仅 paper 模式）**
 
@@ -45,12 +45,12 @@ TradeSight 是面向量化交易研究者（QC Autonomous 维护）的自托管�
 ```mermaid
 xychart-beta
     title "rmbell09-lang/tradesight 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 168 --> 172
-    line [169, 171, 171]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 168 --> 173
+    line [169, 171, 172]
 ```
 
-2026-10-30 169 → 2026-12-02 171（+2）
+2026-10-31 169 → 2026-12-03 172（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # tuke307/luki-fitti
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/tuke307/luki-fitti) · [官网](https://luki-fitti.tony-luke.de/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向健身者的开源训练与饮食追踪应用（Web/iPhone/Watch）**
 
@@ -11,7 +11,7 @@ LukiFitti 是一个社区驱动的开源健身与饮食追踪应用，覆盖 Web
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

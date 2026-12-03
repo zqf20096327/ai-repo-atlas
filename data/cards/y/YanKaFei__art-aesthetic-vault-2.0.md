@@ -1,6 +1,6 @@
 # YanKaFei/art-aesthetic-vault-2.0
 
-⭐ 31 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YanKaFei/art-aesthetic-vault-2.0) · 个人维护 · 中文 README
+⭐ 32 · HTML · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YanKaFei/art-aesthetic-vault-2.0) · 个人维护 · 中文 README
 
 **面向 AI 影视/美术工作者的证据型艺术风格知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YanKaFei/art-aesthetic-vault-2.0 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-02"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-29", "2026-12-03"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-29 31 → 2026-12-02 31（+0）
+2026-11-29 31 → 2026-12-03 32（+1）
 
 
 ---

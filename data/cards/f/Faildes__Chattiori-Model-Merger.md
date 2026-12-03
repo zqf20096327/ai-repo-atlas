@@ -1,6 +1,6 @@
 # Faildes/Chattiori-Model-Merger
 
-⭐ 53 · Python · 推送 2026-10-15 · [GitHub](https://github.com/Faildes/Chattiori-Model-Merger) · 个人维护
+⭐ 54 · Python · 推送 2026-10-15 · [GitHub](https://github.com/Faildes/Chattiori-Model-Merger) · 个人维护
 
 **Stable Diffusion/Flux 模型合并 CLI 工具：按用户设定比例融合权重**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Faildes/Chattiori-Model-Merger 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-10-30 53 → 2026-12-02 53（+0）
+2026-10-31 53 → 2026-12-03 54（+1）
 
 
 ---

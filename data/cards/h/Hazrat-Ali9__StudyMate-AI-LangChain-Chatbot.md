@@ -1,6 +1,6 @@
 # Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot
 
-⭐ 34 · Python · 推送 2026-11-29 · [GitHub](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · [官网](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · 个人维护
+⭐ 49 · Python · 推送 2026-12-02 · [GitHub](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · [官网](https://github.com/Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot) · 个人维护
 
 **面向初学者的教育问答聊天机器人，LangChain 构建多路由并发管道**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot 星数(近 11 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 8 --> 36
-    line [10, 11, 15, 22, 25, 26, 30, 31, 32, 33, 34]
+    title "Hazrat-Ali9/StudyMate-AI-LangChain-Chatbot 星数(近 12 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 7 --> 52
+    line [10, 11, 15, 22, 25, 26, 30, 31, 32, 33, 34, 49]
 ```
 
-2026-11-08 10 → 2026-12-02 34（+24）
+2026-11-08 10 → 2026-12-03 49（+39）
 
 
 ---

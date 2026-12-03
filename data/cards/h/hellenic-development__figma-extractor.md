@@ -1,6 +1,6 @@
 # hellenic-development/figma-extractor
 
-⭐ 18 · Go · BSD-3-Clause · 推送 2026-11-16 · [GitHub](https://github.com/hellenic-development/figma-extractor) · [官网](https://hellenic.dev) · 组织维护
+⭐ 18 · Go · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/hellenic-development/figma-extractor) · [官网](https://hellenic.dev) · 组织维护
 
 **从 Figma 文件提取设计规格为 Markdown 供 AI 实现的 Go CLI 工具**
 
@@ -45,12 +45,12 @@ Go 编写的命令行工具，通过 Figma REST API 与个人访问令牌读取 
 ```mermaid
 xychart-beta
     title "hellenic-development/figma-extractor 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-30 18 → 2026-12-02 18（+0）
+2026-10-31 18 → 2026-12-03 18（+0）
 
 
 ---

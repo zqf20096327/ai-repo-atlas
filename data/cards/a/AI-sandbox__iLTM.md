@@ -1,6 +1,6 @@
 # AI-sandbox/iLTM
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/AI-sandbox/iLTM) · [官网](https://arxiv.org/abs/2511.15941) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/AI-sandbox/iLTM) · [官网](https://arxiv.org/abs/2511.15941) · 组织维护
 
 **表格数据基础模型：开箱即用的分类与回归预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-sandbox/iLTM 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-20", "2026-11-25", "2026-11-29", "2026-12-03"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 32, 32]
 ```
 
-2026-10-30 31 → 2026-12-02 32（+1）
+2026-10-31 31 → 2026-12-03 32（+1）
 
 
 ---

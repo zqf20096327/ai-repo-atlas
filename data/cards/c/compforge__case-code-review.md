@@ -1,6 +1,6 @@
 # compforge/case-code-review
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/compforge/case-code-review) · 个人维护 · 中文 README
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/compforge/case-code-review) · 个人维护 · 中文 README
 
 **面向开发者的轨迹评估驱动 agentic 代码审查流水线**
 
@@ -46,12 +46,12 @@ ccr 是一个 agentic 代码审查流水线：将代码变更组织为最小可�
 ```mermaid
 xychart-beta
     title "compforge/case-code-review 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-02"]
+    x-axis ["2026-11-22", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-02 10（+0）
+2026-11-22 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lobehub/sd-webui-lobe-theme
 
-⭐ 2,711 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/lobehub/sd-webui-lobe-theme) · [官网](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · 组织维护 · 中文 README
+⭐ 2,712 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/lobehub/sd-webui-lobe-theme) · [官网](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · 组织维护 · 中文 README
 
 **给 Stable Diffusion WebUI 用户的现代化界面主题扩展**
 
@@ -45,12 +45,12 @@ Lobe Theme 是运行于 Stable Diffusion WebUI 之上的界面主题扩展，以
 ```mermaid
 xychart-beta
     title "lobehub/sd-webui-lobe-theme 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-13", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03"]
     y-axis "stars" 2710 --> 2717
-    line [2713, 2716, 2713, 2714, 2715, 2716, 2714, 2713, 2712, 2713, 2711, 2711]
+    line [2713, 2716, 2713, 2714, 2715, 2716, 2714, 2713, 2712, 2713, 2711, 2712]
 ```
 
-2026-10-30 2,713 → 2026-12-02 2,711（-2）
+2026-10-31 2,713 → 2026-12-03 2,712（-1）
 
 
 ---

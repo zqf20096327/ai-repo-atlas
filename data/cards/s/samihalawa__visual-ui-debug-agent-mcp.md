@@ -1,6 +1,6 @@
 # samihalawa/visual-ui-debug-agent-mcp
 
-⭐ 85 · JavaScript · ISC · 推送 2026-11-01 · [GitHub](https://github.com/samihalawa/visual-ui-debug-agent-mcp) · [官网](https://www.npmjs.com/package/visual-ui-debug-agent-mcp) · 个人维护
+⭐ 85 · JavaScript · ISC · 推送 2026-12-01 · [GitHub](https://github.com/samihalawa/visual-ui-debug-agent-mcp) · [官网](https://www.npmjs.com/package/visual-ui-debug-agent-mcp) · 个人维护
 
 **给 MCP 客户端提供浏览器 UI 检查与测试能力的 MCP 服务器**
 
@@ -46,12 +46,12 @@ VUDA 是一个基于 Playwright 的 Model Context Protocol (MCP) 服务器，通
 ```mermaid
 xychart-beta
     title "samihalawa/visual-ui-debug-agent-mcp 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
     y-axis "stars" 82 --> 86
     line [84, 83, 84, 85, 85]
 ```
 
-2026-10-30 84 → 2026-12-02 85（+1）
+2026-10-31 84 → 2026-12-03 85（+1）
 
 
 ---

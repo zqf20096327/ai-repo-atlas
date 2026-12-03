@@ -1,6 +1,6 @@
 # Harm0ny-AI/Video2Agent
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/Harm0ny-AI/Video2Agent) · [官网](https://awesome-dsh-plugin.com/p/Harm0ny-AI/DSH-Video2Agent--packages-dsh-video2agent/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **把 YouTube/B 站/抖音/本地视频变成 agent 可检索知识库的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

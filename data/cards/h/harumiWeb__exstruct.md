@@ -1,6 +1,6 @@
 # harumiWeb/exstruct
 
-⭐ 204 · Python · BSD-3-Clause · 推送 2026-11-17 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
+⭐ 204 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
 
 **为 LLM/RAG 流水线与 AI agent 提供读取和编辑 Excel 的 Python 工具**
 
@@ -45,13 +45,13 @@ ExStruct 将 Excel 工作簿读取为结构化 JSON，输出单元格、形状�
 
 ```mermaid
 xychart-beta
-    title "harumiWeb/exstruct 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-02"]
+    title "harumiWeb/exstruct 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-11-26", "2026-11-28", "2026-12-03"]
     y-axis "stars" 201 --> 205
-    line [204, 203, 204, 203, 202, 203, 204, 204]
+    line [203, 204, 203, 202, 203, 204, 204]
 ```
 
-2026-10-30 204 → 2026-12-02 204（+0）
+2026-10-31 203 → 2026-12-03 204（+1）
 
 
 ---

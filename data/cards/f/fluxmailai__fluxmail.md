@@ -1,6 +1,6 @@
 # fluxmailai/fluxmail
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/fluxmailai/fluxmail) · [官网](https://fluxmail.ai) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/fluxmailai/fluxmail) · [官网](https://fluxmail.ai) · 组织维护
 
 **自托管邮件 MCP 服务器：让 AI agent 收发管理邮件**
 
@@ -45,12 +45,12 @@ Fluxmail 以 MCP server、REST API 与 CLI 三种形态提供邮箱操作：连�
 ```mermaid
 xychart-beta
     title "fluxmailai/fluxmail 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-30", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-30 10 → 2026-12-02 10（+0）
+2026-11-30 10 → 2026-12-03 11（+1）
 
 
 ---

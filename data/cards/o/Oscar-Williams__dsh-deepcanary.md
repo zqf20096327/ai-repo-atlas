@@ -1,6 +1,6 @@
 # Oscar-Williams/dsh-deepcanary
 
-⭐ 182 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Oscar-Williams/dsh-deepcanary) · [官网](https://www.npmjs.com/package/dsh-deepcanary) · 个人维护 · 中文 README
+⭐ 182 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Oscar-Williams/dsh-deepcanary) · [官网](https://www.npmjs.com/package/dsh-deepcanary) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的任务收件箱与本地通知插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Oscar-Williams/dsh-deepcanary 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-02"]
+    title "Oscar-Williams/dsh-deepcanary 星数(近 10 点)"
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-20", "2026-12-02", "2026-12-03"]
     y-axis "stars" 110 --> 189
-    line [116, 131, 141, 154, 160, 169, 182, 183, 182]
+    line [116, 131, 141, 154, 160, 169, 182, 183, 182, 182]
 ```
 
-2026-11-08 116 → 2026-12-02 182（+66）
+2026-11-08 116 → 2026-12-03 182（+66）
 
 
 ---

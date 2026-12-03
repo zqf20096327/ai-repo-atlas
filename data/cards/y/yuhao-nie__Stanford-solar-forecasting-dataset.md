@@ -1,6 +1,6 @@
 # yuhao-nie/Stanford-solar-forecasting-dataset
 
-⭐ 263 · Jupyter Notebook · MIT · 推送 2026-10-07 · [GitHub](https://github.com/yuhao-nie/Stanford-solar-forecasting-dataset) · 组织维护
+⭐ 264 · Jupyter Notebook · MIT · 推送 2026-10-07 · [GitHub](https://github.com/yuhao-nie/Stanford-solar-forecasting-dataset) · 组织维护
 
 **斯坦福天空图像与光伏功率数据集：短期太阳能预测研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuhao-nie/Stanford-solar-forecasting-dataset 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 258 --> 264
-    line [260, 261, 259, 262, 263, 262, 263, 263]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-16", "2026-11-18", "2026-12-03"]
+    y-axis "stars" 258 --> 265
+    line [260, 261, 259, 262, 263, 262, 263, 264]
 ```
 
-2026-10-30 260 → 2026-12-02 263（+3）
+2026-10-31 260 → 2026-12-03 264（+4）
 
 
 ---

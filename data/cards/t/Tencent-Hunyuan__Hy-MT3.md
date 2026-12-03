@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-MT3
 
-⭐ 148 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT3) · 组织维护 · 中文 README
+⭐ 158 · Python · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT3) · 组织维护 · 中文 README
 
 **腾讯混元第三代多语言翻译模型：102 种语言的开发者翻译模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/Hy-MT3 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 66 --> 155
-    line [73, 91, 100, 106, 132, 148]
+    title "Tencent-Hunyuan/Hy-MT3 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 65 --> 166
+    line [73, 91, 100, 106, 132, 148, 158]
 ```
 
-2026-11-26 73 → 2026-12-02 148（+75）
+2026-11-26 73 → 2026-12-03 158（+85）
 
 
 ---

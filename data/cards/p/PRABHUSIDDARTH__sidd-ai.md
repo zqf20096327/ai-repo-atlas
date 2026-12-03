@@ -1,6 +1,6 @@
 # PRABHUSIDDARTH/sidd-ai
 
-⭐ 19 · Java · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/PRABHUSIDDARTH/sidd-ai) · [官网](https://www.producthunt.com/products/sidd-ai?launch=sidd-ai) · 个人维护
+⭐ 20 · Java · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/PRABHUSIDDARTH/sidd-ai) · [官网](https://www.producthunt.com/products/sidd-ai?launch=sidd-ai) · 个人维护
 
 **Java 开发者的多 LLM 统一调用 SDK（8 家提供商）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PRABHUSIDDARTH/sidd-ai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 20（+1）
 
 
 ---

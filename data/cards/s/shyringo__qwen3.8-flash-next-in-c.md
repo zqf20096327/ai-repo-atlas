@@ -1,6 +1,6 @@
 # shyringo/qwen3.8-flash-next-in-c
 
-⭐ 25 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/qwen3.8-flash-next-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
+⭐ 26 · C · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/shyringo/qwen3.8-flash-next-in-c) · [官网](https://shyringo.github.io/shyringo/) · 个人维护 · 中文 README
 
 **纯 C 实现的 Qwen3.8-Flash-Next CPU 本地推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shyringo/qwen3.8-flash-next-in-c 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-10-30 23 → 2026-12-02 25（+2）
+2026-10-31 23 → 2026-12-03 26（+3）
 
 
 ---

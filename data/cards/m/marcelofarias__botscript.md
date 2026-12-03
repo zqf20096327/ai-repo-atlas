@@ -45,12 +45,12 @@ botscript 是一门编译到 TypeScript 的小型超集语言，设计目标是�
 ```mermaid
 xychart-beta
     title "marcelofarias/botscript 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 15（+0）
 
 
 ---

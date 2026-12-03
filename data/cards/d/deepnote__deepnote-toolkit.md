@@ -45,12 +45,12 @@ Deepnote 官方维护的 Python 工具包，支撑 Deepnote Cloud 与开源版�
 ```mermaid
 xychart-beta
     title "deepnote/deepnote-toolkit 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-10-30 27 → 2026-12-02 27（+0）
+2026-10-31 27 → 2026-12-03 27（+0）
 
 
 ---

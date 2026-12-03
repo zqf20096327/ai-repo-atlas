@@ -1,6 +1,6 @@
 # wuhen8/webos
 
-⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/wuhen8/webos) · [官网](https://webos.686860.xyz) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/wuhen8/webos) · [官网](https://webos.686860.xyz) · 个人维护 · 中文 README
 
 **仿 macOS 风格的 Web 桌面操作系统，Go + React 构建**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wuhen8/webos 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-10-30 31 → 2026-12-02 31（+0）
+2026-10-31 31 → 2026-12-03 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # indiser/ViralContent-Factory
 
-⭐ 25 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/indiser/ViralContent-Factory) · [官网](https://indiser.github.io/ViralContent-Factory/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/indiser/ViralContent-Factory) · [官网](https://indiser.github.io/ViralContent-Factory/) · 个人维护
 
 **自动化流水线：抓取 Reddit 故事生成 TikTok/Shorts 竖屏视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "indiser/ViralContent-Factory 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-25", "2026-12-03"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-10-30 23 → 2026-12-02 25（+2）
+2026-10-31 23 → 2026-12-03 25（+2）
 
 
 ---

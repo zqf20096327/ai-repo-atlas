@@ -1,6 +1,6 @@
 # fishshellpotter856/llama-4-cuda-x64
 
-⭐ 150 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fishshellpotter856/llama-4-cuda-x64) · 个人维护
+⭐ 144 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fishshellpotter856/llama-4-cuda-x64) · 个人维护
 
 **Windows x64 便携版 Llama 4 本地运行包：下载即运行**
 
@@ -40,6 +40,18 @@
 > L13: **Llama 4** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L17: - **Pre-Bundled CUDA 12.8 & Triton**: Ready-to-run Windows x64 environment for **Llama 4** with zero dependency con
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fishshellpotter856/llama-4-cuda-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 143 --> 151
+    line [150, 144]
+```
+
+2026-12-02 150 → 2026-12-03 144（-6）
 
 
 ---

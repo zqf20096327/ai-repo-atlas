@@ -1,6 +1,6 @@
 # olegpustovit/agentpack
 
-⭐ 17 · Go · MIT · 推送 2026-11-30 · [GitHub](https://github.com/olegpustovit/agentpack) · [官网](https://olegpustovit.github.io/agentpack) · 个人维护
+⭐ 18 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/olegpustovit/agentpack) · [官网](https://olegpustovit.github.io/agentpack) · 个人维护
 
 **为编程 agent 固定 skills 与插件版本的项目清单/锁文件工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "olegpustovit/agentpack 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-10-31", "2026-11-18", "2026-12-03"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 18（+2）
 
 
 ---

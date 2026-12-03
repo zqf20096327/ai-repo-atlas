@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-mdm
 
-⭐ 516 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-mdm) · [官网](https://machinelearning.apple.com/research/matryoshka-diffusion-models) · 组织维护
+⭐ 517 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-mdm) · [官网](https://machinelearning.apple.com/research/matryoshka-diffusion-models) · 组织维护
 
 **训练高分辨率文生图扩散模型的研究框架（Matryoshka）**
 
@@ -45,12 +45,12 @@ Apple 研究团队随论文《Matryoshka Diffusion Models》发布的 Python 训
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-mdm 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 514 --> 517
-    line [516, 515, 516, 516]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 514 --> 518
+    line [516, 515, 516, 517]
 ```
 
-2026-10-30 516 → 2026-12-02 516（+0）
+2026-10-31 516 → 2026-12-03 517（+1）
 
 
 ---

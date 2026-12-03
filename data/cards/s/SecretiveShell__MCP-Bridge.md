@@ -1,6 +1,6 @@
 # SecretiveShell/MCP-Bridge
 
-⭐ 921 · Python · MIT · 推送 2025-12-08 · [GitHub](https://github.com/SecretiveShell/MCP-Bridge) · 个人维护
+⭐ 922 · Python · MIT · 推送 2025-12-08 · [GitHub](https://github.com/SecretiveShell/MCP-Bridge) · 个人维护
 
 **中间件：为 OpenAI 兼容端点接入 MCP 工具调用**
 
@@ -44,13 +44,13 @@ MCP-Bridge 部署在 OpenAI API 客户端与推理引擎之间：将请求改写
 
 ```mermaid
 xychart-beta
-    title "SecretiveShell/MCP-Bridge 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-02"]
+    title "SecretiveShell/MCP-Bridge 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-15", "2026-11-16", "2026-11-21", "2026-11-27", "2026-12-03"]
     y-axis "stars" 920 --> 924
-    line [923, 922, 923, 922, 923, 922, 923, 922, 921, 921]
+    line [922, 923, 922, 923, 922, 923, 922, 921, 922]
 ```
 
-2026-10-30 923 → 2026-12-02 921（-2）
+2026-10-31 922 → 2026-12-03 922（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # czottmann/interfazzle
 
-⭐ 23 · Swift · MIT · 推送 2025-12-06 · [GitHub](https://github.com/czottmann/interfazzle) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 Swift 符号图生成 Markdown 接口文档的 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

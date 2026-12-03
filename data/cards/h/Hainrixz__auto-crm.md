@@ -1,6 +1,6 @@
 # Hainrixz/auto-crm
 
-⭐ 85 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/auto-crm) · [官网](https://www.tododeia.com/) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Hainrixz/auto-crm) · [官网](https://www.tododeia.com/) · 个人维护
 
 **本地运行的 CRM：用 Claude Code 把销售流程定制到你的业务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hainrixz/auto-crm 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-21", "2026-12-03"]
     y-axis "stars" 80 --> 87
-    line [82, 83, 81, 84, 85, 86, 85, 85]
+    line [82, 83, 81, 84, 85, 86, 85, 86]
 ```
 
-2026-10-30 82 → 2026-12-02 85（+3）
+2026-10-31 82 → 2026-12-03 86（+4）
 
 
 ---

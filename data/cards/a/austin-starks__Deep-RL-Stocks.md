@@ -1,6 +1,6 @@
 # austin-starks/Deep-RL-Stocks
 
-⭐ 178 · Python · 推送 2026-11-28 · [GitHub](https://github.com/austin-starks/Deep-RL-Stocks) · [官网](https://nexustrade.io/) · 个人维护
+⭐ 179 · Python · 推送 2026-11-28 · [GitHub](https://github.com/austin-starks/Deep-RL-Stocks) · [官网](https://nexustrade.io/) · 个人维护
 
 **用深度强化学习对股市进行交易训练与测试的研究库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "austin-starks/Deep-RL-Stocks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 177 --> 179
-    line [178, 178]
+    x-axis ["2026-11-30", "2026-12-03"]
+    y-axis "stars" 177 --> 180
+    line [178, 179]
 ```
 
-2026-11-30 178 → 2026-12-02 178（+0）
+2026-11-30 178 → 2026-12-03 179（+1）
 
 
 ---

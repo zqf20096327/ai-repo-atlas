@@ -1,6 +1,6 @@
 # primaprashant/awesome-voice-typing
 
-⭐ 221 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
+⭐ 221 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
 
 **开源语音输入与听写工具策展清单，按平台与本地/云分类**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "primaprashant/awesome-voice-typing 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02"]
+    title "primaprashant/awesome-voice-typing 星数(近 13 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 206 --> 222
-    line [209, 210, 207, 214, 215, 216, 217, 218, 219, 218, 220, 221]
+    line [209, 210, 207, 214, 215, 216, 217, 218, 219, 218, 220, 221, 221]
 ```
 
-2026-10-30 209 → 2026-12-02 221（+12）
+2026-10-31 209 → 2026-12-03 221（+12）
 
 
 ---

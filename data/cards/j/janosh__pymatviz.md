@@ -1,6 +1,6 @@
 # janosh/pymatviz
 
-⭐ 340 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/janosh/pymatviz) · [官网](https://janosh.github.io/pymatviz) · 个人维护
+⭐ 341 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/janosh/pymatviz) · [官网](https://janosh.github.io/pymatviz) · 个人维护
 
 **材料信息学可视化工具库，面向材料科研绘图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "janosh/pymatviz 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 338 --> 342
-    line [339, 340, 339, 340, 341, 340, 340]
+    line [339, 340, 339, 340, 341, 340, 341]
 ```
 
-2026-10-30 339 → 2026-12-02 340（+1）
+2026-10-31 339 → 2026-12-03 341（+2）
 
 
 ---

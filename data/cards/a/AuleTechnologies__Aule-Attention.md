@@ -1,6 +1,6 @@
 # AuleTechnologies/Aule-Attention
 
-⭐ 162 · Zig · 推送 2026-01-27 · [GitHub](https://github.com/AuleTechnologies/Aule-Attention) · [官网](https://auletechnologies.com) · 组织维护
+⭐ 163 · Zig · 推送 2026-01-27 · [GitHub](https://github.com/AuleTechnologies/Aule-Attention) · [官网](https://auletechnologies.com) · 组织维护
 
 **跨厂商 GPU 的 FlashAttention-2 实现库，免编译即装即用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AuleTechnologies/Aule-Attention 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 158 --> 163
-    line [160, 159, 161, 162, 162]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 158 --> 164
+    line [160, 159, 161, 162, 163]
 ```
 
-2026-10-30 160 → 2026-12-02 162（+2）
+2026-10-31 160 → 2026-12-03 163（+3）
 
 
 ---

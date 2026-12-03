@@ -1,6 +1,6 @@
 # openai/openai-sora-sample-app
 
-⭐ 85 · TypeScript · MIT · 推送 2025-12-16 · [GitHub](https://github.com/openai/openai-sora-sample-app) · 组织维护
+⭐ 87 · TypeScript · MIT · 推送 2025-12-16 · [GitHub](https://github.com/openai/openai-sora-sample-app) · 组织维护
 
 **基于 Sora Video API 的 NextJS 视频生成示例应用**
 
@@ -44,13 +44,13 @@ OpenAI 官方维护的 NextJS 示例应用，构建于 Sora Video API 与 OpenAI
 
 ```mermaid
 xychart-beta
-    title "openai/openai-sora-sample-app 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 82 --> 86
-    line [85, 84, 83, 84, 85, 84, 85, 84, 85, 85]
+    title "openai/openai-sora-sample-app 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-19", "2026-11-20", "2026-11-26", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 82 --> 88
+    line [84, 83, 84, 85, 84, 85, 84, 85, 87]
 ```
 
-2026-10-30 85 → 2026-12-02 85（+0）
+2026-10-31 84 → 2026-12-03 87（+3）
 
 
 ---

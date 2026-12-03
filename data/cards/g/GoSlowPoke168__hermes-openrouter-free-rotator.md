@@ -1,6 +1,6 @@
 # GoSlowPoke168/hermes-openrouter-free-rotator
 
-⭐ 18 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/GoSlowPoke168/hermes-openrouter-free-rotator) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/GoSlowPoke168/hermes-openrouter-free-rotator) · 个人维护
 
 **Hermes Agent 插件：自动轮换 OpenRouter 免费模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GoSlowPoke168/hermes-openrouter-free-rotator 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 14 --> 19
-    line [16, 17, 15, 18, 18]
+    title "GoSlowPoke168/hermes-openrouter-free-rotator 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 14 --> 20
+    line [17, 15, 18, 19]
 ```
 
-2026-10-30 16 → 2026-12-02 18（+2）
+2026-10-31 17 → 2026-12-03 19（+2）
 
 
 ---

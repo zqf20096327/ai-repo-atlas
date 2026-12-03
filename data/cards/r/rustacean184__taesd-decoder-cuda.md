@@ -1,6 +1,6 @@
 # rustacean184/taesd-decoder-cuda
 
-⭐ 281 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rustacean184/taesd-decoder-cuda) · 个人维护
+⭐ 272 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rustacean184/taesd-decoder-cuda) · 个人维护
 
 **给 Windows 用户提供的 TAESD 解码器 CUDA 免安装整合包**
 
@@ -40,6 +40,18 @@
 > L13: **TAESD Decoder** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8,
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L21: - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rustacean184/taesd-decoder-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 271 --> 282
+    line [281, 272]
+```
+
+2026-12-02 281 → 2026-12-03 272（-9）
 
 
 ---

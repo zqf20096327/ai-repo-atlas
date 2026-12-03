@@ -1,6 +1,6 @@
 # qdxiao/llmjsonrepair
 
-⭐ 13 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/qdxiao/llmjsonrepair) · [官网](https://go.dev/play/p/dTQxHA5zIhQ) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/qdxiao/llmjsonrepair) · [官网](https://go.dev/play/p/dTQxHA5zIhQ) · 个人维护 · 中文 README
 
 **修复 LLM 输出残缺 JSON 的 Go 库**
 
@@ -46,12 +46,12 @@ Go 语言库，针对 LLM 输出的 JSON 因截断、缺少引号、括号未闭
 ```mermaid
 xychart-beta
     title "qdxiao/llmjsonrepair 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-28 12 → 2026-12-02 13（+1）
+2026-11-28 12 → 2026-12-03 14（+2）
 
 
 ---

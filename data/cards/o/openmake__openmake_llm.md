@@ -1,6 +1,6 @@
 # openmake/openmake_llm
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
 **自托管 AI 工作台：协调多模型、agent 与 MCP 工具执行任务**
 
@@ -46,13 +46,13 @@ OpenMake 是一个自托管的 AI 工作区与 agent 运行时：Planner 将用�
 
 ```mermaid
 xychart-beta
-    title "openmake/openmake_llm 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-12-02"]
+    title "openmake/openmake_llm 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-25", "2026-12-03"]
     y-axis "stars" 42 --> 46
-    line [44, 43, 44, 43, 44, 45, 44, 45, 45]
+    line [43, 44, 43, 44, 45, 44, 45, 45]
 ```
 
-2026-10-30 44 → 2026-12-02 45（+1）
+2026-10-31 43 → 2026-12-03 45（+2）
 
 
 ---

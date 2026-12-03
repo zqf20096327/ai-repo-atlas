@@ -1,6 +1,6 @@
 # steipete/camsnap
 
-⭐ 151 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/steipete/camsnap) · [官网](https://camsnap.ai) · 个人维护
+⭐ 153 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/steipete/camsnap) · [官网](https://camsnap.ai) · 个人维护
 
 **从 RTSP/ONVIF 摄像头抓取快照与短片的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "steipete/camsnap 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-14", "2026-11-22", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 145 --> 152
-    line [146, 148, 149, 150, 151, 151]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-14", "2026-11-22", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 145 --> 154
+    line [146, 148, 149, 150, 151, 153]
 ```
 
-2026-10-30 146 → 2026-12-02 151（+5）
+2026-10-31 146 → 2026-12-03 153（+7）
 
 
 ---

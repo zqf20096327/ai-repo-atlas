@@ -1,6 +1,6 @@
 # sillog-admin/SILLOG
 
-⭐ 30 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sillog-admin/SILLOG) · [官网](https://sillog.app) · 组织维护 · 中文 README
+⭐ 31 · Swift · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/sillog-admin/SILLOG) · [官网](https://sillog.app) · 组织维护 · 中文 README
 
 **macOS 个人工作记录应用：自动记录活动并用 AI 整理成业务图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sillog-admin/SILLOG 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 4 --> 32
-    line [6, 8, 15, 24, 27, 28, 30, 30]
+    x-axis ["2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-18", "2026-11-20", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 4 --> 33
+    line [6, 8, 15, 24, 27, 28, 30, 31]
 ```
 
-2026-11-13 6 → 2026-12-02 30（+24）
+2026-11-13 6 → 2026-12-03 31（+25）
 
 
 ---

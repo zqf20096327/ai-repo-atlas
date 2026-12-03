@@ -1,6 +1,6 @@
 # ModelJars/modeljars
 
-⭐ 30 · Java · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
+⭐ 30 · Java · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
 
 **JVM 生态的模型编目与分发规范：用 Maven 坐标管理本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ModelJars/modeljars 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 25 --> 31
     line [27, 26, 30, 30]
 ```
 
-2026-10-30 27 → 2026-12-02 30（+3）
+2026-10-31 27 → 2026-12-03 30（+3）
 
 
 ---

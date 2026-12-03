@@ -1,6 +1,6 @@
 # Haidra-Org/horde-worker-reGen
 
-⭐ 190 · Python · AGPL-3.0 · 推送 2026-05-06 · [GitHub](https://github.com/Haidra-Org/horde-worker-reGen) · [官网](https://aihorde.net/) · 组织维护
+⭐ 191 · Python · AGPL-3.0 · 推送 2026-05-06 · [GitHub](https://github.com/Haidra-Org/horde-worker-reGen) · [官网](https://aihorde.net/) · 组织维护
 
 **AI Horde 众包网络的图像生成志愿 worker 客户端**
 
@@ -44,13 +44,13 @@ AI Horde 去中心化众包 AI 平台的官方 worker 客户端：在本地 GPU 
 
 ```mermaid
 xychart-beta
-    title "Haidra-Org/horde-worker-reGen 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 186 --> 191
-    line [187, 188, 189, 190]
+    title "Haidra-Org/horde-worker-reGen 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 186 --> 192
+    line [187, 188, 189, 190, 191]
 ```
 
-2026-10-30 187 → 2026-12-02 190（+3）
+2026-10-31 187 → 2026-12-03 191（+4）
 
 
 ---

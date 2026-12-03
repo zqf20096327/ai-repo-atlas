@@ -1,6 +1,6 @@
 # Nikhil-creat/eavie
 
-⭐ 3 · HTML · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Nikhil-creat/eavie) · [官网](https://nikhil-creat.github.io/eavie/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **企业级 agentic 视觉智能引擎：LangGraph 代理+混合 RAG**
 
@@ -11,7 +11,7 @@ EAVIE 是一个企业级 agentic 视觉智能引擎，后端基于 FastAPI 异�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # charlescao460/MapleStoryDetectionSampleGenerator
 
-⭐ 55 · C# · MIT · 推送 2026-06-26 · [GitHub](https://github.com/charlescao460/MapleStoryDetectionSampleGenerator) · 个人维护
+⭐ 56 · C# · MIT · 推送 2026-06-26 · [GitHub](https://github.com/charlescao460/MapleStoryDetectionSampleGenerator) · 个人维护
 
 **为冒险岛生成目标检测训练样本的工具（COCO/TFRecord/Darknet）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "charlescao460/MapleStoryDetectionSampleGenerator 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 50 --> 56
-    line [51, 52, 53, 54, 55, 55]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-22", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 50 --> 57
+    line [51, 52, 53, 54, 55, 56]
 ```
 
-2026-10-30 51 → 2026-12-02 55（+4）
+2026-10-31 51 → 2026-12-03 56（+5）
 
 
 ---

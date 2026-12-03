@@ -1,6 +1,6 @@
 # mshadmanrahman/claudecode-guide
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/mshadmanrahman/claudecode-guide) · [官网](https://claudecodeguide.dev) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mshadmanrahman/claudecode-guide) · [官网](https://claudecodeguide.dev) · 个人维护
 
 **面向初学者到团队负责人的 Claude Code 使用指南站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mshadmanrahman/claudecode-guide 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 43 --> 46
     line [45, 44, 45, 45]
 ```
 
-2026-10-30 45 → 2026-12-02 45（+0）
+2026-10-31 45 → 2026-12-03 45（+0）
 
 
 ---

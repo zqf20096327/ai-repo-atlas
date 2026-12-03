@@ -1,6 +1,6 @@
 # fadii-99/job-apply-skill
 
-⭐ 5 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/fadii-99/job-apply-skill) · [官网](https://github.com/fadii-99/job-apply-skill#quick-start) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/fadii-99/job-apply-skill) · [官网](https://github.com/fadii-99/job-apply-skill#quick-start) · 个人维护
 
 **求职者的 Claude Code 技能：自动申请 LinkedIn 职位并生成定制 ATS 简历**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fadii-99/job-apply-skill 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-23 3 → 2026-12-02 5（+2）
+2026-11-23 3 → 2026-12-03 6（+3）
 
 
 ---

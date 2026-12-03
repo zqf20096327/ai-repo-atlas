@@ -45,12 +45,12 @@ aws-samples 维护的示例仓库，围绕 Amazon SageMakerAI 展开 GenAIOps/ML
 ```mermaid
 xychart-beta
     title "aws-samples/sample-aiops-on-amazon-sagemakerai 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

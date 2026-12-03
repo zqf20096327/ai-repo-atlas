@@ -1,6 +1,6 @@
 # amazon-science/auction-gym
 
-⭐ 203 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/amazon-science/auction-gym) · 组织维护
+⭐ 204 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-11 · [GitHub](https://github.com/amazon-science/auction-gym) · 组织维护
 
 **在线广告拍卖的仿真环境：可复现评测 bandit 与 RL 出价方法**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "amazon-science/auction-gym 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 202 --> 204
-    line [203, 203]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 202 --> 205
+    line [203, 204]
 ```
 
-2026-10-30 203 → 2026-12-02 203（+0）
+2026-10-31 203 → 2026-12-03 204（+1）
 
 
 ---

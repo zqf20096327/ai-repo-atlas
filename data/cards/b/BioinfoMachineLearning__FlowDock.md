@@ -1,6 +1,6 @@
 # BioinfoMachineLearning/FlowDock
 
-⭐ 148 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/BioinfoMachineLearning/FlowDock) · 组织维护
+⭐ 149 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/BioinfoMachineLearning/FlowDock) · 组织维护
 
 **几何流匹配模型：生成蛋白质-配体复合物结构并预测亲和力**
 
@@ -45,12 +45,12 @@ ISMB 2025 论文 FlowDock 的官方 PyTorch/Lightning/Hydra 代码库。模型�
 ```mermaid
 xychart-beta
     title "BioinfoMachineLearning/FlowDock 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 145 --> 149
-    line [146, 147, 148, 148]
+    x-axis ["2026-10-31", "2026-11-16", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 145 --> 150
+    line [146, 147, 148, 149]
 ```
 
-2026-10-30 146 → 2026-12-02 148（+2）
+2026-10-31 146 → 2026-12-03 149（+3）
 
 
 ---

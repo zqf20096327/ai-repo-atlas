@@ -1,6 +1,6 @@
 # aws-samples/aws-kr-startup-samples
 
-⭐ 46 · Jupyter Notebook · MIT-0 · 推送 2026-04-02 · [GitHub](https://github.com/aws-samples/aws-kr-startup-samples) · [官网](https://www.awsstartup.io) · 组织维护
+⭐ 47 · Jupyter Notebook · MIT-0 · 推送 2026-04-02 · [GitHub](https://github.com/aws-samples/aws-kr-startup-samples) · [官网](https://www.awsstartup.io) · 组织维护
 
 **AWS 韩国 Startup SA 团队实操样例与工作坊资料合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aws-samples/aws-kr-startup-samples 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 44 --> 47
-    line [46, 45, 46, 46]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 44 --> 48
+    line [46, 45, 46, 47]
 ```
 
-2026-10-30 46 → 2026-12-02 46（+0）
+2026-10-31 46 → 2026-12-03 47（+1）
 
 
 ---

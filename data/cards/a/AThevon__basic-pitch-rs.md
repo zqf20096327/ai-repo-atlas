@@ -1,6 +1,6 @@
 # AThevon/basic-pitch-rs
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/AThevon/basic-pitch-rs) · [官网](https://athevon.github.io/basic-pitch-rs/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 版 Basic Pitch：音频转 MIDI 多音高转录工具**
 
@@ -11,7 +11,7 @@ Spotify Basic Pitch 的非官方 Rust 移植：读取 WAV/AIFF/CAF/FLAC/MP3/Ogg/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

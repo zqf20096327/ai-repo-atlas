@@ -1,6 +1,6 @@
 # KelaoHu/dsh-lowtide
 
-⭐ 183 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
+⭐ 182 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的错峰任务队列插件：闲时排任务，谷时自动跑**
 
@@ -46,13 +46,13 @@ lowtide 是 DeepSeek Harness (dsh) 的插件，解决白天随手记下的 agent
 
 ```mermaid
 xychart-beta
-    title "KelaoHu/dsh-lowtide 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-02"]
+    title "KelaoHu/dsh-lowtide 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-20", "2026-11-28", "2026-12-03"]
     y-axis "stars" 169 --> 184
-    line [179, 180, 170, 178, 181, 182, 183, 183]
+    line [180, 170, 178, 181, 182, 183, 182]
 ```
 
-2026-10-30 179 → 2026-12-02 183（+4）
+2026-10-31 180 → 2026-12-03 182（+2）
 
 
 ---

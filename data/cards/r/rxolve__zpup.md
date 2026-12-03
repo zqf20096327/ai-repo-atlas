@@ -1,6 +1,6 @@
 # rxolve/zpup
 
-⭐ 25 · HTML · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rxolve/zpup) · [官网](https://rxolve.github.io/zpup/) · 个人维护
+⭐ 26 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/rxolve/zpup) · [官网](https://rxolve.github.io/zpup/) · 个人维护
 
 **用 JSON 描述小型 3D 场景并渲染为平面 SVG 的库**
 
@@ -47,12 +47,12 @@ TypeScript 编写的伪 3D 场景渲染库：接收纯对象/JSON 描述的场�
 ```mermaid
 xychart-beta
     title "rxolve/zpup 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-26 25 → 2026-12-02 25（+0）
+2026-11-26 25 → 2026-12-03 26（+1）
 
 
 ---

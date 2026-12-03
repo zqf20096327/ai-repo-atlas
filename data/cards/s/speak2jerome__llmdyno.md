@@ -1,6 +1,6 @@
 # speak2jerome/llmdyno
 
-⭐ 3 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/speak2jerome/llmdyno) · [官网](https://zynxtech.in/projects/llmdyno/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/speak2jerome/llmdyno) · [官网](https://zynxtech.in/projects/llmdyno/) · 个人维护
 
 **为开发者提供本地与云端 LLM 编码代理基准测试工具**
 
@@ -46,12 +46,12 @@ LLMDyno 是一个以编码代理身份运行本地与云端 LLM 的基准测试�
 ```mermaid
 xychart-beta
     title "speak2jerome/llmdyno 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-12-03"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-25 3 → 2026-12-02 3（+0）
+2026-11-25 3 → 2026-12-03 3（+0）
 
 
 ---

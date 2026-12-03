@@ -1,6 +1,6 @@
 # hututuQQQ/sigma
 
-⭐ 11 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/hututuQQQ/sigma) · [官网](https://sigmacode.biz) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **开源 AI 编程代理：沙箱执行长任务、断点恢复、证据化收尾**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

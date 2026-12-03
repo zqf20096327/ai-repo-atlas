@@ -45,12 +45,12 @@ Java 编写、Maven 构建的项目，提供 ADAMS（Advanced Data Mining and Ma
 ```mermaid
 xychart-beta
     title "waikato-datamining/adams-base 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-10-30 24 → 2026-12-02 24（+0）
+2026-10-31 24 → 2026-12-03 24（+0）
 
 
 ---

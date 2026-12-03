@@ -1,6 +1,6 @@
 # xxxpixel-x/sepio
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xxxpixel-x/sepio) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/xxxpixel-x/sepio) · 个人维护 · 中文 README
 
 **多 AI 协作桌面工作区：多个 AI 同空间讨论分工并共改一个项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xxxpixel-x/sepio 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-30", "2026-12-03"]
+    y-axis "stars" 5 --> 8
+    line [7, 6]
 ```
 
-2026-11-30 7 → 2026-12-02 7（+0）
+2026-11-30 7 → 2026-12-03 6（-1）
 
 
 ---

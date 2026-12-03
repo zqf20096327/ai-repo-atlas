@@ -1,6 +1,6 @@
 # daiki894/whisperx-gui-fp8-x64
 
-⭐ 193 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/daiki894/whisperx-gui-fp8-x64) · 个人维护
+⭐ 188 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/daiki894/whisperx-gui-fp8-x64) · 个人维护
 
 **WhisperX 的 Windows x64 便携整合包，本地语音转录**
 
@@ -39,6 +39,18 @@
 
 > L13: **WhisperX GUI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, 
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daiki894/whisperx-gui-fp8-x64 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 187 --> 194
+    line [193, 188]
+```
+
+2026-12-02 193 → 2026-12-03 188（-5）
 
 
 ---

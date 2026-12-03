@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-performance-learning
 
-⭐ 82 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-performance-learning) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-performance-learning) · 组织维护
 
 **面向资深工程师的 AI/ML 性能优化学习课程（8 模块 3 项目）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-performance-learning 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-10", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 78 --> 83
-    line [79, 80, 81, 82, 82]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 78 --> 84
+    line [79, 80, 81, 82, 83]
 ```
 
-2026-10-30 79 → 2026-12-02 82（+3）
+2026-10-31 79 → 2026-12-03 83（+4）
 
 
 ---

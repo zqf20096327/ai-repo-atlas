@@ -1,6 +1,6 @@
 # thededman/HAL9000
 
-⭐ 4 · C++ · MIT · 推送 2026-11-30 · [GitHub](https://github.com/thededman/HAL9000) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-12-01 · [GitHub](https://github.com/thededman/HAL9000) · 个人维护
 
 **让 M5Stack 小设备扮演 HAL 9000 对话的桌面伴侣固件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thededman/HAL9000 星数(近 2 点)"
-    x-axis ["2026-11-20", "2026-12-02"]
+    x-axis ["2026-11-20", "2026-12-03"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-20 4 → 2026-12-02 4（+0）
+2026-11-20 4 → 2026-12-03 4（+0）
 
 
 ---

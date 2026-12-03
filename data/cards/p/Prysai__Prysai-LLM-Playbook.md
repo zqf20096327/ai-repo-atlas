@@ -1,6 +1,6 @@
 # Prysai/Prysai-LLM-Playbook
 
-⭐ 439 · Python · NOASSERTION · 推送 2026-09-23 · [GitHub](https://github.com/Prysai/Prysai-LLM-Playbook) · [官网](https://docs.prysai.com/llm-playbook/) · 组织维护 · 中文 README
+⭐ 437 · Python · NOASSERTION · 推送 2026-09-23 · [GitHub](https://github.com/Prysai/Prysai-LLM-Playbook) · [官网](https://docs.prysai.com/llm-playbook/) · 组织维护 · 中文 README
 
 **面向学习者的 LLM 使用课程：五单元基础路线与平台适配层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Prysai/Prysai-LLM-Playbook 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-08", "2026-11-10", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-29", "2026-12-03"]
     y-axis "stars" 431 --> 440
-    line [434, 435, 432, 433, 436, 437, 438, 439, 439]
+    line [434, 435, 432, 433, 436, 437, 438, 439, 437]
 ```
 
-2026-10-30 434 → 2026-12-02 439（+5）
+2026-10-31 434 → 2026-12-03 437（+3）
 
 
 ---

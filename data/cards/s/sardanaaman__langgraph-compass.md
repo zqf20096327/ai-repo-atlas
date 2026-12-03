@@ -45,12 +45,12 @@ Compass 是一个可插入 LangGraph 图的 CompassNode 组件，用于在对话
 ```mermaid
 xychart-beta
     title "sardanaaman/langgraph-compass 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 17（+0）
 
 
 ---

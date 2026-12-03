@@ -1,6 +1,6 @@
 # zeljkoavramovic/agentic-design-patterns
 
-⭐ 129 · HTML · 推送 2026-05-26 · [GitHub](https://github.com/zeljkoavramovic/agentic-design-patterns) · [官网](https://zeljkoavramovic.github.io/agentic-design-patterns/) · 个人维护
+⭐ 130 · HTML · 推送 2026-05-26 · [GitHub](https://github.com/zeljkoavramovic/agentic-design-patterns) · [官网](https://zeljkoavramovic.github.io/agentic-design-patterns/) · 个人维护
 
 **29 种 agentic 设计模式的单文件交互式教程与参考**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zeljkoavramovic/agentic-design-patterns 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 127 --> 130
-    line [128, 129, 129]
+    x-axis ["2026-10-31", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 127 --> 131
+    line [128, 129, 130]
 ```
 
-2026-10-30 128 → 2026-12-02 129（+1）
+2026-10-31 128 → 2026-12-03 130（+2）
 
 
 ---

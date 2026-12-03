@@ -1,6 +1,6 @@
 # LMTYdotcom/skills
 
-⭐ 85 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/LMTYdotcom/skills) · [官网](https://lmty.com) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/LMTYdotcom/skills) · [官网](https://lmty.com) · 组织维护
 
 **给 GTM/销售从业者的 Agent 技能包：竞争情报与销售赋能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LMTYdotcom/skills 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
     y-axis "stars" 81 --> 86
     line [83, 82, 84, 85, 85]
 ```
 
-2026-10-30 83 → 2026-12-02 85（+2）
+2026-10-31 83 → 2026-12-03 85（+2）
 
 
 ---

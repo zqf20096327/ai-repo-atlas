@@ -1,6 +1,6 @@
 # ferrislucas/promptr
 
-⭐ 952 · JavaScript · MIT · 推送 2026-04-24 · [GitHub](https://github.com/ferrislucas/promptr) · 个人维护
+⭐ 953 · JavaScript · MIT · 推送 2026-04-24 · [GitHub](https://github.com/ferrislucas/promptr) · 个人维护
 
 **用自然语言指令让 OpenAI 模型修改代码库的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ferrislucas/promptr 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 949 --> 954
-    line [950, 952, 953, 952, 952]
+    line [950, 952, 953, 952, 953]
 ```
 
-2026-10-29 950 → 2026-12-02 952（+2）
+2026-10-30 950 → 2026-12-03 953（+3）
 
 
 ---

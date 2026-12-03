@@ -1,6 +1,6 @@
 # GustikS/NeuraLogic
 
-⭐ 121 · Java · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GustikS/NeuraLogic) · 组织维护
+⭐ 122 · Java · MIT · 推送 2026-10-01 · [GitHub](https://github.com/GustikS/NeuraLogic) · 组织维护
 
 **通过可微逻辑编程整合深度与关系学习的 Java 框架**
 
@@ -46,12 +46,12 @@ Lifted Relational Neural Networks 概念的官方 Java 后端实现：用类 Dat
 ```mermaid
 xychart-beta
     title "GustikS/NeuraLogic 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-30", "2026-12-03"]
     y-axis "stars" 120 --> 123
-    line [122, 121, 121]
+    line [122, 121, 122]
 ```
 
-2026-10-30 122 → 2026-12-02 121（-1）
+2026-10-31 122 → 2026-12-03 122（+0）
 
 
 ---

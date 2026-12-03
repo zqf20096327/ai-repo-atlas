@@ -1,6 +1,6 @@
 # lk-eternal/lk-harness
 
-⭐ 13 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/lk-eternal/lk-harness) · [官网](https://lk-ai.top/harness) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · 推送 2026-12-02 · [GitHub](https://github.com/lk-eternal/lk-harness) · [官网](https://lk-ai.top/harness) · 个人维护 · 中文 README
 
 **桌面 Agent 宿主：让本地 Agent 经飞书/微信/手机随时受指挥**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，在本机目录与仓库中运行 Agent，应用负责�
 ```mermaid
 xychart-beta
     title "lk-eternal/lk-harness 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-26 13 → 2026-12-02 13（+0）
+2026-11-26 13 → 2026-12-03 14（+1）
 
 
 ---

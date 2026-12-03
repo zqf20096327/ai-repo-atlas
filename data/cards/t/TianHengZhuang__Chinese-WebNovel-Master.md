@@ -1,6 +1,6 @@
 # TianHengZhuang/Chinese-WebNovel-Master
 
-⭐ 11 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/TianHengZhuang/Chinese-WebNovel-Master) · 个人维护 · 中文 README
+⭐ 10 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/TianHengZhuang/Chinese-WebNovel-Master) · 个人维护 · 中文 README
 
 **中文网文多智能体创作工作流：从市场分析到投稿打包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TianHengZhuang/Chinese-WebNovel-Master 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 10（-1）
 
 
 ---

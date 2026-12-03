@@ -45,12 +45,12 @@ renocrypt.com 的源码仓库：基于 Astro 5 的静态站点（无运行时服
 ```mermaid
 xychart-beta
     title "renocrypt/renocrypt.com 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

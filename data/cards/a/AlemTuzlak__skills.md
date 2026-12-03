@@ -1,6 +1,6 @@
 # AlemTuzlak/skills
 
-⭐ 45 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/AlemTuzlak/skills) · 个人维护
+⭐ 45 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/AlemTuzlak/skills) · 个人维护
 
 **面向开发者的个人 AI agent 技能集：把 PR/想法变成内容与课程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlemTuzlak/skills 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "AlemTuzlak/skills 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 42 --> 46
-    line [44, 45, 43, 45, 45]
+    line [45, 43, 45, 45]
 ```
 
-2026-10-30 44 → 2026-12-02 45（+1）
+2026-10-31 45 → 2026-12-03 45（+0）
 
 
 ---

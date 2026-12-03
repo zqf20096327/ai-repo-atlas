@@ -1,6 +1,6 @@
 # syalia-srl/beaver
 
-⭐ 38 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/syalia-srl/beaver) · [官网](https://syalia.com/beaver/) · 组织维护
+⭐ 38 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/syalia-srl/beaver) · [官网](https://syalia.com/beaver/) · 组织维护
 
 **给开发者的纯 Python 嵌入式多模型数据库：关系/文档/向量/图/事件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "syalia-srl/beaver 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-10-30 37 → 2026-12-02 38（+1）
+2026-10-31 37 → 2026-12-03 38（+1）
 
 
 ---

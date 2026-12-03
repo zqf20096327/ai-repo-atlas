@@ -1,6 +1,6 @@
 # pdovhomilja/nextcrm-app
 
-⭐ 746 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
+⭐ 749 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/pdovhomilja/nextcrm-app) · [官网](https://nextcrm.app) · 个人维护
 
 **可自托管的开源 CRM，内置 MCP 服务器供 AI agent 读写数据**
 
@@ -40,6 +40,18 @@ NextCRM 是一个自托管 CRM，数据存于用户自己的 PostgreSQL 数据�
 > L25: NextCRM is a CRM you run on your own server, with your data in your own PostgreSQL database. Next to the usual sale
 > L27: - **MCP server for AI agents.** Claude, Cursor or your own agent can read and update CRM records with a personal AP
 > L44: - **MCP server**: tools for every CRM module over streamable HTTP (tools reference).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pdovhomilja/nextcrm-app 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 745 --> 750
+    line [746, 749]
+```
+
+2026-12-02 746 → 2026-12-03 749（+3）
 
 
 ---

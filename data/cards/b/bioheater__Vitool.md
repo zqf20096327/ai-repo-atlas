@@ -1,6 +1,6 @@
 # bioheater/Vitool
 
-⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/bioheater/Vitool) · 个人维护
+⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/bioheater/Vitool) · 个人维护
 
 **Windows 本地视频工具箱：下载、剪辑、打码、转录与总结**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bioheater/Vitool 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-02"]
+    x-axis ["2026-11-22", "2026-12-03"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-02 12（+0）
+2026-11-22 12 → 2026-12-03 12（+0）
 
 
 ---

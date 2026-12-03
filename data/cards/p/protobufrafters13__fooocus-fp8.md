@@ -1,6 +1,6 @@
 # protobufrafters13/fooocus-fp8
 
-⭐ 249 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/protobufrafters13/fooocus-fp8) · 个人维护 · 中文 README
+⭐ 238 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/protobufrafters13/fooocus-fp8) · 个人维护 · 中文 README
 
 **Fooocus 的 Windows 便携整合包：免配置直接运行本地文生图**
 
@@ -39,6 +39,18 @@
 
 > L13: **Fooocus** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "protobufrafters13/fooocus-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 237 --> 250
+    line [249, 238]
+```
+
+2026-12-02 249 → 2026-12-03 238（-11）
 
 
 ---

@@ -1,6 +1,6 @@
 # sedum-dev/sedum
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/sedum-dev/sedum) · [官网](https://sedum.dev) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/sedum-dev/sedum) · [官网](https://sedum.dev) · 组织维护
 
 **面向开发者的英文自然语言浏览器 e2e 测试 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sedum-dev/sedum 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-10-30 14 → 2026-12-02 15（+1）
+2026-10-31 14 → 2026-12-03 15（+1）
 
 
 ---

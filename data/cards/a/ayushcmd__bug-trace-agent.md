@@ -1,6 +1,6 @@
 # ayushcmd/bug-trace-agent
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/bug-trace-agent) · [官网](https://ayushcmd.github.io/bug-trace-agent/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/bug-trace-agent) · [官网](https://ayushcmd.github.io/bug-trace-agent/) · 个人维护
 
 **展示 bug 修复工作流（从失败测试到修复提案与人工审批）的演示项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ayushcmd/bug-trace-agent 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-11-13", "2026-11-21", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-11-13 3 → 2026-12-02 4（+1）
+2026-11-13 3 → 2026-12-03 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # FredYakumo/zihuan-next
 
-⭐ 103 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/FredYakumo/zihuan-next) · 个人维护 · 中文 README
+⭐ 103 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/FredYakumo/zihuan-next) · 个人维护 · 中文 README
 
 **Rust 编写的 AI Agent 平台：提供写码 Agent 与 QQ 机器人 Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FredYakumo/zihuan-next 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-02"]
+    title "FredYakumo/zihuan-next 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-26", "2026-12-03"]
     y-axis "stars" 31 --> 109
-    line [38, 39, 37, 40, 41, 89, 99, 101, 103, 103]
+    line [39, 37, 40, 41, 89, 99, 101, 103, 103]
 ```
 
-2026-10-30 38 → 2026-12-02 103（+65）
+2026-10-31 39 → 2026-12-03 103（+64）
 
 
 ---

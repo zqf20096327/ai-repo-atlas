@@ -1,6 +1,6 @@
 # huggingface/kernels-community
 
-⭐ 161 · C++ · 推送 2026-11-30 · [GitHub](https://github.com/huggingface/kernels-community) · 组织维护
+⭐ 161 · C++ · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/kernels-community) · 组织维护
 
 **Hugging Face Kernel Hub 的内核源码仓库**
 
@@ -43,12 +43,12 @@ Hugging Face 维护的 kernels-community 组织下计算内核（compute kernels
 ```mermaid
 xychart-beta
     title "huggingface/kernels-community 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-13", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 153 --> 162
-    line [154, 155, 154, 157, 158, 159, 160, 159, 161]
+    line [155, 154, 157, 158, 159, 160, 159, 161, 161]
 ```
 
-2026-10-30 154 → 2026-12-02 161（+7）
+2026-10-31 155 → 2026-12-03 161（+6）
 
 
 ---

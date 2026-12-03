@@ -1,6 +1,6 @@
 # tushar2704/Cheap-Yellow-Display-Community
 
-⭐ 5 · C++ · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/tushar2704/Cheap-Yellow-Display-Community) · [官网](https://tushar2704.github.io/Cheap-Yellow-Display-Community/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ESP32 便宜黄屏（CYD）开发者社区资源中心**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

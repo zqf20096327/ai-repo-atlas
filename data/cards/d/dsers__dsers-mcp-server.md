@@ -1,6 +1,6 @@
 # dsers/dsers-mcp-server
 
-⭐ 20 · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/dsers/dsers-mcp-server) · [官网](https://smithery.ai/servers/dsers/mcp-server) · 组织维护 · 中文 README
+⭐ 20 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dsers/dsers-mcp-server) · [官网](https://smithery.ai/servers/dsers/mcp-server) · 组织维护 · 中文 README
 
 **DSers 官方托管的 MCP 服务器：让 AI 客户端操作代发货工作流**
 
@@ -46,12 +46,12 @@ DSers 官方托管的远程 MCP 服务，本仓库仅含连接信息、用户文
 ```mermaid
 xychart-beta
     title "dsers/dsers-mcp-server 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03"]
     y-axis "stars" 15 --> 21
     line [18, 16, 19, 20, 20]
 ```
 
-2026-10-30 18 → 2026-12-02 20（+2）
+2026-10-31 18 → 2026-12-03 20（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # wjxcom/wjx-ai-kit
 
-⭐ 24 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/wjxcom/wjx-ai-kit) · [官网](https://www.npmjs.com/package/wjx-mcp-server) · 组织维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/wjxcom/wjx-ai-kit) · [官网](https://www.npmjs.com/package/wjx-mcp-server) · 组织维护 · 中文 README
 
 **问卷星 OpenAPI 工具包：TypeScript SDK + CLI + MCP Server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wjxcom/wjx-ai-kit 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 26]
 ```
 
-2026-10-30 22 → 2026-12-02 24（+2）
+2026-10-31 22 → 2026-12-03 26（+4）
 
 
 ---

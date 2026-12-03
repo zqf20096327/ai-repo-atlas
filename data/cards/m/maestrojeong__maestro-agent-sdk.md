@@ -1,6 +1,6 @@
 # maestrojeong/maestro-agent-sdk
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/maestrojeong/maestro-agent-sdk) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/maestrojeong/maestro-agent-sdk) · 个人维护 · 中文 README
 
 **面向产品嵌入的 TypeScript agent SDK：可插拔提供商与内置工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maestrojeong/maestro-agent-sdk 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

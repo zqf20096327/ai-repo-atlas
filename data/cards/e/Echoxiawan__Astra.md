@@ -1,6 +1,6 @@
 # Echoxiawan/Astra
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Echoxiawan/Astra) · 个人维护 · 中文 README
+⭐ 114 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Echoxiawan/Astra) · 个人维护 · 中文 README
 
 **用自然语言在真机上跑移动端 UI 测试并生成 pytest+Appium 脚本**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Echoxiawan/Astra 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 51 --> 117
-    line [56, 68, 80, 81, 82, 112]
+    title "Echoxiawan/Astra 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 51 --> 119
+    line [56, 68, 80, 81, 82, 112, 114]
 ```
 
-2026-11-22 56 → 2026-12-02 112（+56）
+2026-11-22 56 → 2026-12-03 114（+58）
 
 
 ---

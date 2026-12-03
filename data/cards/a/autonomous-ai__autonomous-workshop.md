@@ -1,6 +1,6 @@
 # autonomous-ai/autonomous-workshop
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/autonomous-ai/autonomous-workshop) · [官网](www.autonomous.ai/toys) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/autonomous-ai/autonomous-workshop) · [官网](www.autonomous.ai/toys) · 组织维护
 
 **让用户创建并指挥自主 AI 发明家持续设计玩具与游戏的引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "autonomous-ai/autonomous-workshop 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 20 --> 26
-    line [22, 23, 21, 24, 25]
+    line [23, 21, 24, 25, 25]
 ```
 
-2026-10-30 22 → 2026-12-02 25（+3）
+2026-10-31 23 → 2026-12-03 25（+2）
 
 
 ---

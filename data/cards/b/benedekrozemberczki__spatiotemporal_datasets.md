@@ -1,6 +1,6 @@
 # benedekrozemberczki/spatiotemporal_datasets
 
-⭐ 64 · Apache-2.0 · 推送 2025-12-28 · [GitHub](https://github.com/benedekrozemberczki/spatiotemporal_datasets) · 个人维护
+⭐ 65 · Apache-2.0 · 推送 2025-12-28 · [GitHub](https://github.com/benedekrozemberczki/spatiotemporal_datasets) · 个人维护
 
 **时空图数据集合集：面向 GNN 研究的基准数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/spatiotemporal_datasets 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-10-30 64 → 2026-12-02 64（+0）
+2026-10-31 64 → 2026-12-03 65（+1）
 
 
 ---

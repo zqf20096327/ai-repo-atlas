@@ -1,6 +1,6 @@
 # kirillsaidov/ollama-mcp-example
 
-⭐ 25 · Python · Unlicense · 推送 2026-07-10 · [GitHub](https://github.com/kirillsaidov/ollama-mcp-example) · 个人维护
+⭐ 26 · Python · Unlicense · 推送 2026-07-10 · [GitHub](https://github.com/kirillsaidov/ollama-mcp-example) · 个人维护
 
 **面向初学者的 Ollama MCP 服务器/客户端搭建示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kirillsaidov/ollama-mcp-example 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-10-30 25 → 2026-12-02 25（+0）
+2026-10-31 25 → 2026-12-03 26（+1）
 
 
 ---

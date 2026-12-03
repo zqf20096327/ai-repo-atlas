@@ -1,6 +1,6 @@
 # valohai/tensorflow-example
 
-⭐ 20 · Python · 推送 2026-05-11 · [GitHub](https://github.com/valohai/tensorflow-example) · [官网](https://valohai.com/) · 组织维护
+⭐ 20 · Python · 推送 2026-12-01 · [GitHub](https://github.com/valohai/tensorflow-example) · [官网](https://valohai.com/) · 组织维护
 
 **Valohai 平台的 TensorFlow 示例项目：手写数字检测全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "valohai/tensorflow-example 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-10-30 20 → 2026-12-02 20（+0）
+2026-10-31 20 → 2026-12-03 20（+0）
 
 
 ---

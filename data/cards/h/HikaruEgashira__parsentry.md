@@ -1,6 +1,6 @@
 # HikaruEgashira/parsentry
 
-⭐ 49 · Rust · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
+⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
 **AI Agent 的代码仓库安全扫描编排器**
 
@@ -45,12 +45,12 @@ Parsentry 分析仓库结构、枚举攻击面并按攻击面生成分析提示�
 ```mermaid
 xychart-beta
     title "HikaruEgashira/parsentry 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-21", "2026-12-03"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-10-30 47 → 2026-12-02 49（+2）
+2026-10-31 47 → 2026-12-03 49（+2）
 
 
 ---

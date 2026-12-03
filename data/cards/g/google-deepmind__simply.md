@@ -1,6 +1,6 @@
 # google-deepmind/simply
 
-⭐ 590 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-deepmind/simply) · 组织维护
+⭐ 591 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-deepmind/simply) · 组织维护
 
 **供人与 AI agent 快速迭代 LLM 前沿研究的极简 JAX 研究代码库**
 
@@ -45,13 +45,13 @@ Google DeepMind 维护的 JAX 研究代码库，覆盖 LLM 及自回归模型的
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/simply 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
+    title "google-deepmind/simply 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02", "2026-12-03"]
     y-axis "stars" 584 --> 592
-    line [586, 585, 590, 591, 590]
+    line [586, 585, 590, 591, 590, 591]
 ```
 
-2026-10-30 586 → 2026-12-02 590（+4）
+2026-10-31 586 → 2026-12-03 591（+5）
 
 
 ---

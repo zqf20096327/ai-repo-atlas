@@ -1,6 +1,6 @@
 # Graphlet-AI/graphml-class
 
-⭐ 79 · Jupyter Notebook · MIT · 推送 2025-12-06 · [GitHub](https://github.com/Graphlet-AI/graphml-class) · [官网](https://graphlet.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **图机器学习全栈课程（理论、实践、工具与技术）**
 
@@ -11,7 +11,7 @@ Graphlet AI 出品的全栈图机器学习课程（v1.1.2），由 Russell Jurne
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

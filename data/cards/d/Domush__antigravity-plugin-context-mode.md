@@ -1,6 +1,6 @@
 # Domush/antigravity-plugin-context-mode
 
-⭐ 158 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
+⭐ 165 · JavaScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
 
 **Google Antigravity 的上下文压缩插件：拦截大文件与命令输出**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Domush/antigravity-plugin-context-mode 星数(近 14 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 41 --> 168
-    line [51, 58, 67, 85, 99, 107, 123, 130, 143, 149, 151, 153, 156, 158]
+    title "Domush/antigravity-plugin-context-mode 星数(近 15 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 40 --> 176
+    line [51, 58, 67, 85, 99, 107, 123, 130, 143, 149, 151, 153, 156, 158, 165]
 ```
 
-2026-11-16 51 → 2026-12-02 158（+107）
+2026-11-16 51 → 2026-12-03 165（+114）
 
 
 ---

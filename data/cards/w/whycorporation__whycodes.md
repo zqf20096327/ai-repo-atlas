@@ -1,6 +1,6 @@
 # whycorporation/whycodes
 
-⭐ 28 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/whycorporation/whycodes) · [官网](https://why.codes) · 组织维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/whycorporation/whycodes) · [官网](https://why.codes) · 组织维护 · 中文 README
 
 **Rust 编写的终端编码 agent，支持多模型提供方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whycorporation/whycodes 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 21 --> 29
     line [23, 24, 22, 28, 28]
 ```
 
-2026-10-30 23 → 2026-12-02 28（+5）
+2026-10-31 23 → 2026-12-03 28（+5）
 
 
 ---

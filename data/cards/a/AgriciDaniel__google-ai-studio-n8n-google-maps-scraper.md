@@ -1,6 +1,6 @@
 # AgriciDaniel/google-ai-studio-n8n-google-maps-scraper
 
-⭐ 36 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/google-ai-studio-n8n-google-maps-scraper) · [官网](https://agricidaniel.com/blog/n8n-seo-automation-beginners-guide) · 个人维护
+⭐ 37 · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/google-ai-studio-n8n-google-maps-scraper) · [官网](https://agricidaniel.com/blog/n8n-seo-automation-beginners-guide) · 个人维护
 
 **无代码 Google Maps 线索采集教程：AI Studio + n8n 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/google-ai-studio-n8n-google-maps-scraper 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 32 --> 37
-    line [34, 33, 35, 36, 36]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 32 --> 38
+    line [34, 33, 35, 36, 37]
 ```
 
-2026-10-30 34 → 2026-12-02 36（+2）
+2026-10-31 34 → 2026-12-03 37（+3）
 
 
 ---

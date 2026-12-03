@@ -1,6 +1,6 @@
 # FlacSy/BadWords
 
-⭐ 24 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/FlacSy/BadWords) · [官网](https://badwords.flacsy.dev) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FlacSy/BadWords) · [官网](https://badwords.flacsy.dev) · 个人维护
 
 **多语言脏话过滤库（Rust 核心，Python/JS/Rust），可选 ML 毒性评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FlacSy/BadWords 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 21 --> 25
     line [23, 24, 22, 24, 24]
 ```
 
-2026-10-30 23 → 2026-12-02 24（+1）
+2026-10-31 23 → 2026-12-03 24（+1）
 
 
 ---

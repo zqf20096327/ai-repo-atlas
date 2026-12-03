@@ -1,6 +1,6 @@
 # Shilren/interview-doc-agent
 
-⭐ 31 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/Shilren/interview-doc-agent) · 个人维护 · 中文 README
+⭐ 34 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/Shilren/interview-doc-agent) · 个人维护 · 中文 README
 
 **求职文档 Agent Skill：把零散经历沉淀成经历库，生成简历与面试逐字稿**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shilren/interview-doc-agent 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 21 --> 32
-    line [26, 22, 26, 27, 28, 29, 30, 31]
+    title "Shilren/interview-doc-agent 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-20", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 21 --> 35
+    line [26, 22, 26, 27, 28, 29, 30, 31, 34]
 ```
 
-2026-10-30 26 → 2026-12-02 31（+5）
+2026-10-31 26 → 2026-12-03 34（+8）
 
 
 ---

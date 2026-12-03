@@ -1,6 +1,6 @@
 # joshuaswarren/remnic
 
-⭐ 236 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joshuaswarren/remnic) · [官网](https://remnic.ai) · 个人维护
+⭐ 241 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/joshuaswarren/remnic) · [官网](https://remnic.ai) · 个人维护
 
 **给 AI agent 提供本地化共享记忆与上下文存储**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "joshuaswarren/remnic 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 228 --> 237
-    line [230, 231, 229, 232, 233, 234, 235, 236]
+    title "joshuaswarren/remnic 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-21", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 228 --> 242
+    line [230, 231, 229, 232, 233, 234, 235, 236, 241]
 ```
 
-2026-10-30 230 → 2026-12-02 236（+6）
+2026-10-31 230 → 2026-12-03 241（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-android
 
-⭐ 30 · Kotlin · MIT · 推送 2026-11-24 · [GitHub](https://github.com/elevenlabs/elevenlabs-android) · [官网](https://elevenlabs.io/) · 组织维护
+⭐ 30 · Kotlin · MIT · 推送 2026-12-01 · [GitHub](https://github.com/elevenlabs/elevenlabs-android) · [官网](https://elevenlabs.io/) · 组织维护
 
 **Android 版 ElevenLabs 对话 Agent 官方 Kotlin SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elevenlabs/elevenlabs-android 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-16", "2026-12-03"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-10-30 29 → 2026-12-02 30（+1）
+2026-10-31 29 → 2026-12-03 30（+1）
 
 
 ---

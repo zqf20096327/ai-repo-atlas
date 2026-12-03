@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "caioricciuti/glyphic 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "caioricciuti/glyphic 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 75 --> 78
-    line [77, 76]
+    line [77, 76, 76]
 ```
 
-2026-10-30 77 → 2026-12-02 76（-1）
+2026-10-31 77 → 2026-12-03 76（-1）
 
 
 ---

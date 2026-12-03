@@ -1,6 +1,6 @@
 # VedAstro/Vedic-Astrology-AI-MCP-Server
 
-⭐ 12 · TypeScript · 推送 2026-03-25 · [GitHub](https://github.com/VedAstro/Vedic-Astrology-AI-MCP-Server) · [官网](https://vedastro.org/MCPServerApp.html) · 组织维护
+⭐ 13 · TypeScript · 推送 2026-03-25 · [GitHub](https://github.com/VedAstro/Vedic-Astrology-AI-MCP-Server) · [官网](https://vedastro.org/MCPServerApp.html) · 组织维护
 
 **把吠陀占星计算通过 MCP 提供给 AI 助手的工具服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VedAstro/Vedic-Astrology-AI-MCP-Server 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-31", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 11 → 2026-12-03 13（+2）
 
 
 ---

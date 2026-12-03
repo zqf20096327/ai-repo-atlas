@@ -1,6 +1,6 @@
 # asanchezyali/talking-avatar-with-ai
 
-⭐ 477 · JavaScript · 推送 2026-09-16 · [GitHub](https://github.com/asanchezyali/talking-avatar-with-ai) · 个人维护
+⭐ 478 · JavaScript · 推送 2026-09-16 · [GitHub](https://github.com/asanchezyali/talking-avatar-with-ai) · 个人维护
 
 **可对话数字人项目：GPT 生成回答、Whisper 听音、ElevenLabs 发声**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "asanchezyali/talking-avatar-with-ai 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 471 --> 478
-    line [472, 473, 472, 473, 475, 476, 477, 477]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-10", "2026-11-14", "2026-11-16", "2026-11-18", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 471 --> 479
+    line [472, 473, 472, 473, 475, 476, 477, 478]
 ```
 
-2026-10-30 472 → 2026-12-02 477（+5）
+2026-10-31 472 → 2026-12-03 478（+6）
 
 
 ---

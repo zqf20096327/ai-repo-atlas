@@ -1,6 +1,6 @@
 # AIPMAndy/safeskill
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/AIPMAndy/safeskill) · 个人维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/safeskill) · 个人维护 · 中文 README
 
 **给 AI Skill 使用者做的安装前静态安全扫描工具**
 
@@ -46,12 +46,12 @@ SafeSkill 是面向 AI Skill / Agent Skill 的静态安全扫描器（SAST）：
 ```mermaid
 xychart-beta
     title "AIPMAndy/safeskill 星数(近 2 点)"
-    x-axis ["2026-10-28", "2026-12-02"]
+    x-axis ["2026-10-29", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-28 10 → 2026-12-02 10（+0）
+2026-10-29 10 → 2026-12-03 10（+0）
 
 
 ---

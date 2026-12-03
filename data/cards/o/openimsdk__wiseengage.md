@@ -1,6 +1,6 @@
 # openimsdk/wiseengage
 
-⭐ 157 · Go · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/openimsdk/wiseengage) · [官网](https://openim.io) · 组织维护
+⭐ 157 · Go · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/openimsdk/wiseengage) · [官网](https://openim.io) · 组织维护
 
 **开源智能客服系统，自称可替代 Intercom 等产品**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "openimsdk/wiseengage 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 156 --> 159
     line [158, 157, 157]
 ```
 
-2026-10-30 158 → 2026-12-02 157（-1）
+2026-10-31 158 → 2026-12-03 157（-1）
 
 
 ---

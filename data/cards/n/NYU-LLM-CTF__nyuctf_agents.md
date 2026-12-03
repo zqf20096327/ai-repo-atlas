@@ -1,6 +1,6 @@
 # NYU-LLM-CTF/nyuctf_agents
 
-⭐ 183 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/NYU-LLM-CTF/nyuctf_agents) · [官网](https://nyu-llm-ctf.github.io) · 组织维护
+⭐ 184 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/NYU-LLM-CTF/nyuctf_agents) · [官网](https://nyu-llm-ctf.github.io) · 组织维护
 
 **解 CTF 题目的 LLM 多智能体框架（D-CIPHER 与基线）**
 
@@ -44,13 +44,13 @@ NYU CTF Bench 配套的自动化解题智能体仓库，含 D-CIPHER 多智能�
 
 ```mermaid
 xychart-beta
-    title "NYU-LLM-CTF/nyuctf_agents 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 171 --> 184
-    line [174, 175, 172, 177, 178, 179, 180, 181, 182, 183, 183]
+    title "NYU-LLM-CTF/nyuctf_agents 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-13", "2026-11-14", "2026-11-19", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 171 --> 185
+    line [175, 172, 177, 178, 179, 180, 181, 182, 183, 184]
 ```
 
-2026-10-30 174 → 2026-12-02 183（+9）
+2026-10-31 175 → 2026-12-03 184（+9）
 
 
 ---

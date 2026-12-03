@@ -1,6 +1,6 @@
 # shaqmughal/seekstone
 
-⭐ 41 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
 
 **让 Claude/Cursor 等 MCP 客户端直读 Obsidian 库的本地服务器**
 
@@ -47,12 +47,12 @@ Seekstone 是一个 Obsidian vault 的 MCP 服务器，为 Claude 等 Model Cont
 ```mermaid
 xychart-beta
     title "shaqmughal/seekstone 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03"]
     y-axis "stars" 33 --> 42
     line [34, 35, 36, 38, 40, 41, 41]
 ```
 
-2026-10-30 34 → 2026-12-02 41（+7）
+2026-10-31 34 → 2026-12-03 41（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/locoformer
 
-⭐ 130 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/lucidrains/locoformer) · 个人维护
 
 **基于 Transformer-XL 的跨形态机器人运动模型库（wip）**
 
@@ -44,12 +44,12 @@ LocoFormer 的研究代码实现：在仿真中对多种机器人本体（cross-
 ```mermaid
 xychart-beta
     title "lucidrains/locoformer 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 127 --> 131
-    line [129, 128, 130, 130]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 127 --> 132
+    line [129, 128, 130, 131]
 ```
 
-2026-10-30 129 → 2026-12-02 130（+1）
+2026-10-31 129 → 2026-12-03 131（+2）
 
 
 ---

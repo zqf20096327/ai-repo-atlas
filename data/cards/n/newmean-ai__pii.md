@@ -1,6 +1,6 @@
 # newmean-ai/pii
 
-⭐ 205 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/newmean-ai/pii) · [官网](https://pii.newmean.ai) · 组织维护
+⭐ 206 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/newmean-ai/pii) · [官网](https://pii.newmean.ai) · 组织维护
 
 **在文本发送给 LLM 前本地遮蔽 PII 的多语言 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "newmean-ai/pii 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 193 --> 206
-    line [194, 201, 202, 204, 205]
+    title "newmean-ai/pii 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 193 --> 207
+    line [194, 201, 202, 204, 205, 206]
 ```
 
-2026-11-26 194 → 2026-12-02 205（+11）
+2026-11-26 194 → 2026-12-03 206（+12）
 
 
 ---

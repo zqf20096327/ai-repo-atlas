@@ -1,6 +1,6 @@
 # neurreps/awesome-neural-geometry
 
-⭐ 1,091 · 推送 2026-02-24 · [GitHub](https://github.com/neurreps/awesome-neural-geometry) · [官网](https://neurreps.org) · 组织维护
+⭐ 1,090 · 推送 2026-02-24 · [GitHub](https://github.com/neurreps/awesome-neural-geometry) · [官网](https://neurreps.org) · 组织维护
 
 **神经表示几何研究的资源与文献策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neurreps/awesome-neural-geometry 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 1084 --> 1092
-    line [1085, 1087, 1086, 1089, 1090, 1091, 1091]
+    title "neurreps/awesome-neural-geometry 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 1085 --> 1092
+    line [1087, 1086, 1089, 1090, 1091, 1090]
 ```
 
-2026-10-30 1,085 → 2026-12-02 1,091（+6）
+2026-10-31 1,087 → 2026-12-03 1,090（+3）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wccjitou-lgtm/openvsp-ai-r2 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    title "wccjitou-lgtm/openvsp-ai-r2 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-03"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-02 4（+1）
+2026-11-26 3 → 2026-12-03 4（+1）
 
 
 ---

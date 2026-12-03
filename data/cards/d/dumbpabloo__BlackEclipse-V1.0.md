@@ -1,6 +1,6 @@
 # dumbpabloo/BlackEclipse-V1.0
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/dumbpabloo/BlackEclipse-V1.0) · [官网](https://dumbpabloo.github.io/BlackEclipse-V1.0/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/dumbpabloo/BlackEclipse-V1.0) · [官网](https://dumbpabloo.github.io/BlackEclipse-V1.0/) · 个人维护
 
 **面向投资者的本地优先金融 agentic 自动化运行框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dumbpabloo/BlackEclipse-V1.0 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 6 --> 11
-    line [7, 10, 10]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 6 --> 12
+    line [7, 10, 11]
 ```
 
-2026-11-28 7 → 2026-12-02 10（+3）
+2026-11-28 7 → 2026-12-03 11（+4）
 
 
 ---

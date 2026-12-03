@@ -1,6 +1,6 @@
 # Alanosy/exam-platform
 
-⭐ 890 · Java · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Alanosy/exam-platform) · [官网](https://doc.alan.org.cn) · 个人维护 · 中文 README
+⭐ 887 · Java · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Alanosy/exam-platform) · [官网](https://doc.alan.org.cn) · 个人维护 · 中文 README
 
 **面向学校/培训机构的开箱即用在线考试系统（微服务+Vue3）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alanosy/exam-platform 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-02"]
+    title "Alanosy/exam-platform 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-21", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03"]
     y-axis "stars" 884 --> 891
-    line [889, 885, 887, 888, 889, 888, 889, 890]
+    line [889, 885, 887, 888, 889, 888, 889, 890, 887]
 ```
 
-2026-10-30 889 → 2026-12-02 890（+1）
+2026-10-31 889 → 2026-12-03 887（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # snipe6941/deepbump-fp8-x64
 
-⭐ 186 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/snipe6941/deepbump-fp8-x64) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Windows 用户的本地 AI WebUI 便携整合包（FP8/CUDA）**
 
@@ -11,7 +11,7 @@ Deepbump 是一个自包含的 Windows 10/11 x64 预配置发行包，捆绑 CUD
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

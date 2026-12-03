@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleMaterials
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/PaddlePaddle/PaddleMaterials) · [官网](https://paddlepaddle.github.io/PaddleMaterials/) · 组织维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/PaddlePaddle/PaddleMaterials) · [官网](https://paddlepaddle.github.io/PaddleMaterials/) · 组织维护
 
 **材料科学研究者的端到端深度学习工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PaddleMaterials 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-26", "2026-12-03"]
     y-axis "stars" 127 --> 132
     line [128, 130, 131, 131]
 ```
 
-2026-10-30 128 → 2026-12-02 131（+3）
+2026-10-31 128 → 2026-12-03 131（+3）
 
 
 ---

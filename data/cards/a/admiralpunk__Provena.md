@@ -1,6 +1,6 @@
 # admiralpunk/Provena
 
-⭐ 10 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/admiralpunk/Provena) · [官网](https://admiralpunk.github.io/Provena/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/admiralpunk/Provena) · [官网](https://admiralpunk.github.io/Provena/) · 个人维护
 
 **为 AI 编码代理提供带溯源审计的自托管记忆（MCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "admiralpunk/Provena 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-11-28", "2026-12-02"]
+    x-axis ["2026-10-18", "2026-11-28", "2026-12-03"]
     y-axis "stars" 6 --> 11
     line [7, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-02 10（+3）
+2026-10-18 7 → 2026-12-03 10（+3）
 
 
 ---

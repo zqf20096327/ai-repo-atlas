@@ -1,6 +1,6 @@
 # wmcbtech30/JakeyBot
 
-⭐ 43 · Python · 推送 2026-08-15 · [GitHub](https://github.com/wmcbtech30/JakeyBot) · 个人维护
+⭐ 42 · Python · 推送 2026-08-15 · [GitHub](https://github.com/wmcbtech30/JakeyBot) · 个人维护
 
 **Discord 多模型 AI 与音乐机器人，接入主流大模型聊天**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wmcbtech30/JakeyBot 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 42 --> 45
-    line [44, 43, 43]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 41 --> 45
+    line [44, 43, 42]
 ```
 
-2026-10-30 44 → 2026-12-02 43（-1）
+2026-10-31 44 → 2026-12-03 42（-2）
 
 
 ---

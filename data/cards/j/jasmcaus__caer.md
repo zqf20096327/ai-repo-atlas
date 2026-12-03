@@ -1,6 +1,6 @@
 # jasmcaus/caer
 
-⭐ 822 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/jasmcaus/caer) · [官网](https://caer.readthedocs.io) · 个人维护
+⭐ 823 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/jasmcaus/caer) · [官网](https://caer.readthedocs.io) · 个人维护
 
 **轻量级 GPU 加速的 Python 计算机视觉库，简化研究原型开发**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jasmcaus/caer 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 821 --> 824
-    line [822, 823, 822, 822]
+    line [822, 823, 822, 823]
 ```
 
-2026-10-30 822 → 2026-12-02 822（+0）
+2026-10-31 822 → 2026-12-03 823（+1）
 
 
 ---

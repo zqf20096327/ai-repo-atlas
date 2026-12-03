@@ -1,6 +1,6 @@
 # PerryLink/dsh-click
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/PerryLink/dsh-click) · [官网](https://www.npmjs.com/package/dsh-click) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/PerryLink/dsh-click) · [官网](https://www.npmjs.com/package/dsh-click) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的原生桌面控制插件：看屏幕、点击输入、审批把关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-click 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 20 --> 29
-    line [23, 24, 21, 25, 26, 27, 28, 28]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-22", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 20 --> 30
+    line [23, 24, 21, 25, 26, 27, 28, 29]
 ```
 
-2026-10-30 23 → 2026-12-02 28（+5）
+2026-10-31 23 → 2026-12-03 29（+6）
 
 
 ---

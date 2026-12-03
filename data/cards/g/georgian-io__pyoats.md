@@ -1,6 +1,6 @@
 # georgian-io/pyoats
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/georgian-io/pyoats) · 组织维护
+⭐ 114 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/georgian-io/pyoats) · 组织维护
 
 **面向时间序列的异常检测 Python 库，统一接口适配多模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgian-io/pyoats 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-12-02"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    x-axis ["2026-10-31", "2026-11-11", "2026-12-03"]
+    y-axis "stars" 111 --> 115
+    line [112, 113, 114]
 ```
 
-2026-10-30 112 → 2026-12-02 113（+1）
+2026-10-31 112 → 2026-12-03 114（+2）
 
 
 ---

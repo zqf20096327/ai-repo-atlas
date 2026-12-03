@@ -1,6 +1,6 @@
 # dakshinsiva/voice-doctor
 
-⭐ 3 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/dakshinsiva/voice-doctor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度语音 agent 的体检与修复 Claude Code 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

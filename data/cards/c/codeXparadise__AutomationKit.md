@@ -1,6 +1,6 @@
 # codeXparadise/AutomationKit
 
-⭐ 4 · HTML · MIT · 推送 2026-10-24 · [GitHub](https://github.com/codeXparadise/AutomationKit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 自动化栈：n8n+本地 LLM+向量搜索一键 Docker 部署**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

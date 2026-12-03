@@ -1,6 +1,6 @@
 # KlaatAI/klaatcode
 
-⭐ 344 · TypeScript · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/KlaatAI/klaatcode) · [官网](https://klaatai.com) · 组织维护
+⭐ 343 · TypeScript · NOASSERTION · 推送 2026-09-16 · [GitHub](https://github.com/KlaatAI/klaatcode) · [官网](https://klaatai.com) · 组织维护
 
 **终端 AI 编程代理，按任务难度自动路由模型档位以降成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KlaatAI/klaatcode 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 343 --> 354
-    line [353, 352, 353, 352, 344, 345, 344]
+    title "KlaatAI/klaatcode 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-20", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 342 --> 354
+    line [353, 352, 353, 352, 344, 345, 344, 343]
 ```
 
-2026-10-30 353 → 2026-12-02 344（-9）
+2026-10-31 353 → 2026-12-03 343（-10）
 
 
 ---

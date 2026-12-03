@@ -1,6 +1,6 @@
 # umran666/UniqToken
 
-⭐ 18 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/umran666/UniqToken) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/umran666/UniqToken) · 个人维护
 
 **面向研究实验的 Unigram/BPE 分词器工具包，含 Rust 加速**
 
@@ -45,12 +45,12 @@ Python 分词器研究工具包，捆绑 PyO3/Rust 原生扩展：支持 Unigram
 ```mermaid
 xychart-beta
     title "umran666/UniqToken 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-10-30 18 → 2026-12-02 18（+0）
+2026-10-31 18 → 2026-12-03 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ForLegalAI/mcp-ms-office-documents
 
-⭐ 47 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ForLegalAI/mcp-ms-office-documents) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/ForLegalAI/mcp-ms-office-documents) · 组织维护
 
 **MCP 服务器：让 AI 助手生成 Office 文档与邮件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ForLegalAI/mcp-ms-office-documents 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 42 --> 48
-    line [43, 44, 45, 47, 47]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-13", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 42 --> 49
+    line [43, 44, 45, 47, 48]
 ```
 
-2026-10-30 43 → 2026-12-02 47（+4）
+2026-10-31 43 → 2026-12-03 48（+5）
 
 
 ---

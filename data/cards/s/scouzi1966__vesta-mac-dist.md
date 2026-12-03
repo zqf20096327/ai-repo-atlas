@@ -1,6 +1,6 @@
 # scouzi1966/vesta-mac-dist
 
-⭐ 84 · 推送 2026-05-09 · [GitHub](https://github.com/scouzi1966/vesta-mac-dist) · 个人维护
+⭐ 85 · 推送 2026-05-09 · [GitHub](https://github.com/scouzi1966/vesta-mac-dist) · 个人维护
 
 **macOS 本地多后端 AI 聊天应用（Apple Silicon）**
 
@@ -45,12 +45,12 @@ Vesta 是面向 macOS Tahoe（26.0+）Apple Silicon 用户的 SwiftUI AI 聊天�
 ```mermaid
 xychart-beta
     title "scouzi1966/vesta-mac-dist 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-10-30 84 → 2026-12-02 84（+0）
+2026-10-31 84 → 2026-12-03 85（+1）
 
 
 ---

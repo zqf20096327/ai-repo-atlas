@@ -1,6 +1,6 @@
 # supermandiao/zhanshen-dsh
 
-⭐ 4 · 推送 2026-11-16 · [GitHub](https://github.com/supermandiao/zhanshen-dsh) · 个人维护 · 中文 README
+⭐ 5 · 推送 2026-11-16 · [GitHub](https://github.com/supermandiao/zhanshen-dsh) · 个人维护 · 中文 README
 
 **Android 端本地代理对话应用，内置破甲系统提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "supermandiao/zhanshen-dsh 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-22 3 → 2026-12-02 4（+1）
+2026-11-22 3 → 2026-12-03 5（+2）
 
 
 ---

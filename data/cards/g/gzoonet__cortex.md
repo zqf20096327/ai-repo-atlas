@@ -1,6 +1,6 @@
 # gzoonet/cortex
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/gzoonet/cortex) · [官网](https://github.com/gzoonet/cortex) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gzoonet/cortex) · [官网](https://github.com/gzoonet/cortex) · 个人维护
 
 **给开发者的本地优先知识图谱工具，跨项目查询决策与模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gzoonet/cortex 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-12-03"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-10-30 24 → 2026-12-02 26（+2）
+2026-10-31 24 → 2026-12-03 26（+2）
 
 
 ---

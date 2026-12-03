@@ -1,6 +1,6 @@
 # Merserk/ComfyUI-PiD
 
-⭐ 131 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Merserk/ComfyUI-PiD) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Merserk/ComfyUI-PiD) · 个人维护
 
 **ComfyUI 节点集：接入 NVIDIA PiD/PixelDiT 解码与放大**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Merserk/ComfyUI-PiD 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-26", "2026-12-03"]
     y-axis "stars" 130 --> 134
-    line [133, 132, 133, 132, 131, 131]
+    line [133, 132, 133, 132, 131, 132]
 ```
 
-2026-10-30 133 → 2026-12-02 131（-2）
+2026-10-31 133 → 2026-12-03 132（-1）
 
 
 ---

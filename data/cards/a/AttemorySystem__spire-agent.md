@@ -1,6 +1,6 @@
 # AttemorySystem/spire-agent
 
-⭐ 42 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/AttemorySystem/spire-agent) · 组织维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/AttemorySystem/spire-agent) · 组织维护 · 中文 README
 
 **自主游玩《杀戮尖塔》的 AI agent，实现 A20H 多次通关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AttemorySystem/spire-agent 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 37 --> 43
-    line [38, 39, 40, 38, 42, 42]
+    title "AttemorySystem/spire-agent 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 37 --> 44
+    line [39, 40, 38, 42, 43]
 ```
 
-2026-10-30 38 → 2026-12-02 42（+4）
+2026-10-31 39 → 2026-12-03 43（+4）
 
 
 ---

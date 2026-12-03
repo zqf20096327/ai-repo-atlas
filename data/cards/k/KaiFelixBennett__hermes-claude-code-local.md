@@ -1,6 +1,6 @@
 # KaiFelixBennett/hermes-claude-code-local
 
-⭐ 32 · Shell · 推送 2026-10-05 · [GitHub](https://github.com/KaiFelixBennett/hermes-claude-code-local) · [官网](https://hermes-agent.nousresearch.com/) · 个人维护
+⭐ 33 · Shell · 推送 2026-10-05 · [GitHub](https://github.com/KaiFelixBennett/hermes-claude-code-local) · [官网](https://hermes-agent.nousresearch.com/) · 个人维护
 
 **在本地 llama.cpp 上运行 Hermes Agent 与 Claude Code 的接线和脚本套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KaiFelixBennett/hermes-claude-code-local 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-10-30 32 → 2026-12-02 32（+0）
+2026-10-31 32 → 2026-12-03 33（+1）
 
 
 ---

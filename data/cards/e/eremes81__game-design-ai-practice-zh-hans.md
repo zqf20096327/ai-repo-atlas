@@ -1,6 +1,6 @@
 # eremes81/game-design-ai-practice-zh-hans
 
-⭐ 19 · HTML · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/eremes81/game-design-ai-practice-zh-hans) · [官网](https://eremes81.github.io/game-design-ai-practice-zh-hans/) · 个人维护 · 中文 README
+⭐ 19 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/eremes81/game-design-ai-practice-zh-hans) · [官网](https://eremes81.github.io/game-design-ai-practice-zh-hans/) · 个人维护 · 中文 README
 
 **免费电子书：游戏策划实务中活用 Claude Code 的实战手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eremes81/game-design-ai-practice-zh-hans 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-25", "2026-12-03"]
     y-axis "stars" 12 --> 20
     line [16, 13, 16, 17, 18, 19, 19]
 ```
 
-2026-10-30 16 → 2026-12-02 19（+3）
+2026-10-31 16 → 2026-12-03 19（+3）
 
 
 ---

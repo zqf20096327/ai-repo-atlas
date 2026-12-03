@@ -1,6 +1,6 @@
 # AiXenix/AiXenix-Telegram-Scraper-AI
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AiXenix/AiXenix-Telegram-Scraper-AI) · [官网](https://aixenix.com) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/AiXenix/AiXenix-Telegram-Scraper-AI) · [官网](https://aixenix.com) · 个人维护 · 中文 README
 
 **Telegram 频道的 AI 新闻编辑台：采集、去重、按批准发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AiXenix/AiXenix-Telegram-Scraper-AI 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-25 4 → 2026-12-02 5（+1）
+2026-11-25 4 → 2026-12-03 5（+1）
 
 
 ---

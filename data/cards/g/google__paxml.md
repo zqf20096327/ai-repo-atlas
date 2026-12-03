@@ -1,6 +1,6 @@
 # google/paxml
 
-⭐ 563 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google/paxml) · 组织维护
+⭐ 565 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/google/paxml) · 组织维护
 
 **给大模型训练研究者的 Jax 大规模训练框架**
 
@@ -45,12 +45,12 @@ Google 维护的基于 Jax 的机器学习实验框架，用于配置与运行�
 ```mermaid
 xychart-beta
     title "google/paxml 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 559 --> 564
-    line [560, 561, 563, 563]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 559 --> 566
+    line [560, 561, 563, 565]
 ```
 
-2026-10-30 560 → 2026-12-02 563（+3）
+2026-10-31 560 → 2026-12-03 565（+5）
 
 
 ---

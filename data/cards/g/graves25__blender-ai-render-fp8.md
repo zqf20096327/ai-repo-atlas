@@ -1,6 +1,6 @@
 # graves25/blender-ai-render-fp8
 
-⭐ 167 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/graves25/blender-ai-render-fp8) · 个人维护 · 中文 README
+⭐ 164 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/graves25/blender-ai-render-fp8) · 个人维护 · 中文 README
 
 **面向 Windows 用户的 Blender AI 渲染便携整合包**
 
@@ -40,6 +40,18 @@ v3.9.7 是一个自包含的 Windows 10/11 x64 便携发行版，捆绑 CUDA 12.
 > L13: **Blender AI Render** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 1
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
 > L29: |**OS**|Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "graves25/blender-ai-render-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 163 --> 168
+    line [167, 164]
+```
+
+2026-12-02 167 → 2026-12-03 164（-3）
 
 
 ---

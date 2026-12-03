@@ -1,6 +1,6 @@
 # kishormorol/ResearchScope
 
-⭐ 113 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/kishormorol/ResearchScope) · [官网](https://kishormorol.github.io/ResearchScope/) · 个人维护
+⭐ 113 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/kishormorol/ResearchScope) · [官网](https://kishormorol.github.io/ResearchScope/) · 个人维护
 
 **面向 CS 研究者的论文评分检索与研究缺口发现平台**
 
@@ -47,12 +47,12 @@ ResearchScope 通过每日 GitHub Actions 流水线从 arXiv、OpenAlex、ACL An
 ```mermaid
 xychart-beta
     title "kishormorol/ResearchScope 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-30", "2026-12-03"]
     y-axis "stars" 110 --> 114
     line [111, 112, 113, 113]
 ```
 
-2026-10-30 111 → 2026-12-02 113（+2）
+2026-10-31 111 → 2026-12-03 113（+2）
 
 
 ---

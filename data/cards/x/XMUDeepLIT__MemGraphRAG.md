@@ -1,6 +1,6 @@
 # XMUDeepLIT/MemGraphRAG
 
-⭐ 235 · Python · MIT · 推送 2026-06-20 · [GitHub](https://github.com/XMUDeepLIT/MemGraphRAG) · [官网](https://arxiv.org/pdf/2606.00610) · 组织维护 · 中文 README
+⭐ 236 · Python · MIT · 推送 2026-06-20 · [GitHub](https://github.com/XMUDeepLIT/MemGraphRAG) · [官网](https://arxiv.org/pdf/2606.00610) · 组织维护 · 中文 README
 
 **三层记忆结构的 GraphRAG 框架：连接段落、事实与本体模式**
 
@@ -45,12 +45,12 @@ KDD 2026 论文的配套框架，将非结构化语料组织为本体模式层�
 ```mermaid
 xychart-beta
     title "XMUDeepLIT/MemGraphRAG 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 229 --> 236
-    line [233, 230, 233, 234, 235, 234, 235, 235]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-13", "2026-11-20", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 229 --> 237
+    line [233, 230, 233, 234, 235, 234, 235, 236]
 ```
 
-2026-10-30 233 → 2026-12-02 235（+2）
+2026-10-31 233 → 2026-12-03 236（+3）
 
 
 ---

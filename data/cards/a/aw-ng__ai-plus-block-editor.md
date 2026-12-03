@@ -46,12 +46,12 @@ WordPress 插件，在 Gutenberg 区块编辑器内提供标题、摘要、Slug�
 ```mermaid
 xychart-beta
     title "aw-ng/ai-plus-block-editor 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-10-30 32 → 2026-12-02 32（+0）
+2026-10-31 32 → 2026-12-03 32（+0）
 
 
 ---

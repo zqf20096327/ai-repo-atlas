@@ -1,6 +1,6 @@
 # ZinYY/TreeLoRA
 
-⭐ 351 · Python · 推送 2025-12-15 · [GitHub](https://github.com/ZinYY/TreeLoRA) · [官网](https://arxiv.org/abs/2506.10355) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ICML 2025 论文 TreeLoRA 的 PyTorch 官方实现：LLM 高效持续学习**
 

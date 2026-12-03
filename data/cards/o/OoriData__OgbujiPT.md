@@ -1,6 +1,6 @@
 # OoriData/OgbujiPT
 
-⭐ 115 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/OoriData/OgbujiPT) · 组织维护
+⭐ 116 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/OoriData/OgbujiPT) · 组织维护
 
 **面向 LLM 应用的知识库工具包：存储/检索/管理语义知识**
 
@@ -45,12 +45,12 @@ Python 编写的通用知识库（knowledge bank）系统，为 LLM 应用提供
 ```mermaid
 xychart-beta
     title "OoriData/OgbujiPT 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 114 --> 116
-    line [115, 115]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 114 --> 117
+    line [115, 116]
 ```
 
-2026-10-30 115 → 2026-12-02 115（+0）
+2026-10-31 115 → 2026-12-03 116（+1）
 
 
 ---

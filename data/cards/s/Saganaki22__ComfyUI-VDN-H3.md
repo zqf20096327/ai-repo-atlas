@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-VDN-H3
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-09-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-VDN-H3) · [官网](https://huggingface.co/drbaph/vdn-minimax-h3-int8-convrot-comfyui) · 个人维护 · 中文 README
+⭐ 247 · Python · Apache-2.0 · 推送 2026-09-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-VDN-H3) · [官网](https://huggingface.co/drbaph/vdn-minimax-h3-int8-convrot-comfyui) · 个人维护 · 中文 README
 
 **把 MiniMax-H3 的 Video Delta Net 混合注意力移植为 ComfyUI 原生节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saganaki22/ComfyUI-VDN-H3 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 241 --> 247
-    line [242, 243, 244, 242, 244, 246, 245, 246, 246]
+    title "Saganaki22/ComfyUI-VDN-H3 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 241 --> 248
+    line [243, 244, 242, 244, 246, 245, 246, 247]
 ```
 
-2026-10-30 242 → 2026-12-02 246（+4）
+2026-10-31 243 → 2026-12-03 247（+4）
 
 
 ---

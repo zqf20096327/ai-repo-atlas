@@ -1,6 +1,6 @@
 # lrahimi24/applio-fp8
 
-⭐ 331 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lrahimi24/applio-fp8) · 个人维护 · 中文 README
+⭐ 315 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/lrahimi24/applio-fp8) · 个人维护 · 中文 README
 
 **Windows 便携式 AI 推理工作室发行包：解压即用免装 Python**
 
@@ -39,6 +39,18 @@
 
 > L13: **Applio** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Triton
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lrahimi24/applio-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 314 --> 332
+    line [331, 315]
+```
+
+2026-12-02 331 → 2026-12-03 315（-16）
 
 
 ---

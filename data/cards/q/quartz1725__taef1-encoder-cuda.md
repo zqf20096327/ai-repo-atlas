@@ -1,6 +1,6 @@
 # quartz1725/taef1-encoder-cuda
 
-⭐ 178 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/quartz1725/taef1-encoder-cuda) · 个人维护
+⭐ 167 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/quartz1725/taef1-encoder-cuda) · 个人维护
 
 **Windows x64 打包的 TAEF1 编码器便携运行环境**
 
@@ -39,6 +39,18 @@
 
 > L13: **TAEF1 Encoder** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8,
 > L19: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quartz1725/taef1-encoder-cuda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 166 --> 179
+    line [178, 167]
+```
+
+2026-12-02 178 → 2026-12-03 167（-11）
 
 
 ---

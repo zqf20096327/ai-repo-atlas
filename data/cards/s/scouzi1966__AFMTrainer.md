@@ -1,6 +1,6 @@
 # scouzi1966/AFMTrainer
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/scouzi1966/AFMTrainer) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/scouzi1966/AFMTrainer) · 个人维护
 
 **训练 Apple 端侧基础模型 LoRA 适配器的图形界面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scouzi1966/AFMTrainer 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/copilot-agent-inventory-samples
 
-⭐ 28 · MIT · 推送 2026-10-27 · [GitHub](https://github.com/microsoft/copilot-agent-inventory-samples) · 组织维护
+⭐ 29 · MIT · 推送 2026-10-27 · [GitHub](https://github.com/microsoft/copilot-agent-inventory-samples) · 组织维护
 
 **Microsoft Graph API 示例集：清点租户内 Copilot agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-agent-inventory-samples 星数(近 3 点)"
-    x-axis ["2026-10-29", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-30", "2026-11-13", "2026-12-03"]
     y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    line [29, 28, 29]
 ```
 
-2026-10-29 29 → 2026-12-02 28（-1）
+2026-10-30 29 → 2026-12-03 29（+0）
 
 
 ---

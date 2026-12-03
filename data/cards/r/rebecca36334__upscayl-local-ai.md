@@ -1,6 +1,6 @@
 # rebecca36334/upscayl-local-ai
 
-⭐ 217 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rebecca36334/upscayl-local-ai) · 个人维护 · 中文 README
+⭐ 207 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/rebecca36334/upscayl-local-ai) · 个人维护 · 中文 README
 
 **为 Windows 用户提供打包好的本地 AI 图像生成便携运行环境**
 
@@ -39,6 +39,18 @@
 
 > L13: **Upscayl** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L20: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rebecca36334/upscayl-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 206 --> 218
+    line [217, 207]
+```
+
+2026-12-02 217 → 2026-12-03 207（-10）
 
 
 ---

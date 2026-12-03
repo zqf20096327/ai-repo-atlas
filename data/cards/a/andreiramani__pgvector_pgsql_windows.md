@@ -1,6 +1,6 @@
 # andreiramani/pgvector_pgsql_windows
 
-⭐ 237 · 推送 2026-11-27 · [GitHub](https://github.com/andreiramani/pgvector_pgsql_windows) · 个人维护
+⭐ 238 · 推送 2026-11-27 · [GitHub](https://github.com/andreiramani/pgvector_pgsql_windows) · 个人维护
 
 **PostgreSQL pgvector 扩展的 Windows x64 预编译二进制发布**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andreiramani/pgvector_pgsql_windows 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 225 --> 238
-    line [230, 231, 226, 233, 234, 235, 236, 237, 237]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 225 --> 239
+    line [230, 231, 226, 233, 234, 235, 236, 237, 238]
 ```
 
-2026-10-30 230 → 2026-12-02 237（+7）
+2026-10-31 230 → 2026-12-03 238（+8）
 
 
 ---

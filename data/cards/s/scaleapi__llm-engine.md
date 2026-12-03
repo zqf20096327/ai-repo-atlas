@@ -1,6 +1,6 @@
 # scaleapi/llm-engine
 
-⭐ 841 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/scaleapi/llm-engine) · [官网](https://llm-engine.scale.com) · 组织维护
+⭐ 842 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/scaleapi/llm-engine) · [官网](https://llm-engine.scale.com) · 组织维护
 
 **面向开发者的 LLM 微调与推理服务引擎**
 
@@ -45,12 +45,12 @@ Scale 公司开源的 LLM Engine，以 Python 库、CLI 和 Helm Chart 形式提
 ```mermaid
 xychart-beta
     title "scaleapi/llm-engine 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-12", "2026-11-18", "2026-11-21", "2026-12-03"]
     y-axis "stars" 838 --> 844
-    line [839, 840, 841, 842, 843, 841, 841]
+    line [839, 840, 841, 842, 843, 841, 842]
 ```
 
-2026-10-30 839 → 2026-12-02 841（+2）
+2026-10-31 839 → 2026-12-03 842（+3）
 
 
 ---

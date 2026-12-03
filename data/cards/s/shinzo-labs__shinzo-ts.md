@@ -1,6 +1,6 @@
 # shinzo-labs/shinzo-ts
 
-⭐ 68 · TypeScript · MIT · 推送 2025-12-08 · [GitHub](https://github.com/shinzo-labs/shinzo-ts) · [官网](https://shinzo.ai) · 组织维护
+⭐ 69 · TypeScript · MIT · 推送 2025-12-08 · [GitHub](https://github.com/shinzo-labs/shinzo-ts) · [官网](https://shinzo.ai) · 组织维护
 
 **MCP 服务器的 OpenTelemetry 可观测性 TypeScript SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shinzo-labs/shinzo-ts 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-10-30 68 → 2026-12-02 68（+0）
+2026-10-31 68 → 2026-12-03 69（+1）
 
 
 ---

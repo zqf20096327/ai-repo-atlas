@@ -1,6 +1,6 @@
 # patelvivekdev/turso-vector-search
 
-⭐ 12 · TypeScript · 推送 2025-12-06 · [GitHub](https://github.com/patelvivekdev/turso-vector-search) · [官网](https://turso-vector-search.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **演示用 RAG 聊天机器人示例：Turso 向量库 + Gemini**
 

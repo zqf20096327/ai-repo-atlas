@@ -1,6 +1,6 @@
 # Azornes/Comfyui-Model-Resolver
 
-⭐ 55 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Azornes/Comfyui-Model-Resolver) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Azornes/Comfyui-Model-Resolver) · 个人维护
 
 **ComfyUI 扩展：自动定位工作流缺失模型并下载更新路径**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Azornes/Comfyui-Model-Resolver 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 45 --> 56
-    line [48, 46, 49, 50, 51, 52, 53, 54, 55]
+    title "Azornes/Comfyui-Model-Resolver 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-18", "2026-11-19", "2026-11-23", "2026-11-29", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 45 --> 57
+    line [48, 46, 49, 50, 51, 52, 53, 54, 55, 56]
 ```
 
-2026-10-30 48 → 2026-12-02 55（+7）
+2026-10-31 48 → 2026-12-03 56（+8）
 
 
 ---

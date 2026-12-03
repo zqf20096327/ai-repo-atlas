@@ -1,6 +1,6 @@
 # TaewoooPark/Motifcode
 
-⭐ 80 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/TaewoooPark/Motifcode) · 个人维护 · 中文 README
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/TaewoooPark/Motifcode) · 个人维护 · 中文 README
 
 **为 Motif-3 模型定制的终端编码 Agent（类 Claude Code 形态）**
 
@@ -45,13 +45,13 @@ Motifcode 是一个终端编码 Agent 宿主（harness），交互形态对标 C
 
 ```mermaid
 xychart-beta
-    title "TaewoooPark/Motifcode 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-18", "2026-12-02"]
-    y-axis "stars" 76 --> 81
-    line [79, 77, 79, 78, 77, 78, 80]
+    title "TaewoooPark/Motifcode 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-15", "2026-11-18", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 76 --> 82
+    line [79, 77, 79, 78, 77, 78, 80, 81]
 ```
 
-2026-10-30 79 → 2026-12-02 80（+1）
+2026-10-31 79 → 2026-12-03 81（+2）
 
 
 ---

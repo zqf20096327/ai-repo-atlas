@@ -1,6 +1,6 @@
 # eric8810/authy
 
-⭐ 22 · Rust · MIT · 推送 2026-02-26 · [GitHub](https://github.com/eric8810/authy) · [官网](https://authy.scotares.com) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-02-26 · [GitHub](https://github.com/eric8810/authy) · [官网](https://authy.scotares.com) · 个人维护
 
 **面向 AI agent 的本地加密密钥库与分发 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eric8810/authy 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-14", "2026-12-03"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    line [23, 22, 23]
 ```
 
-2026-10-30 23 → 2026-12-02 22（-1）
+2026-10-31 23 → 2026-12-03 23（+0）
 
 
 ---

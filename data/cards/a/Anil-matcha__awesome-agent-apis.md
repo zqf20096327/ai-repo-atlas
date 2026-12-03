@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-agent-apis
 
-⭐ 1,073 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Anil-matcha/awesome-agent-apis) · [官网](https://muapi.ai/agent-skills) · 组织维护
+⭐ 1,075 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/Anil-matcha/awesome-agent-apis) · [官网](https://muapi.ai/agent-skills) · 组织维护
 
 **面向 agent 的 API 工具目录：660+ 生成媒体模型与第三方工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/awesome-agent-apis 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 1062 --> 1074
-    line [1063, 1065, 1063, 1067, 1068, 1070, 1071, 1070, 1072, 1073, 1073]
+    title "Anil-matcha/awesome-agent-apis 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-18", "2026-11-21", "2026-11-25", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 1062 --> 1076
+    line [1065, 1063, 1067, 1068, 1070, 1071, 1070, 1072, 1073, 1075]
 ```
 
-2026-10-30 1,063 → 2026-12-02 1,073（+10）
+2026-10-31 1,065 → 2026-12-03 1,075（+10）
 
 
 ---

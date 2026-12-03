@@ -1,6 +1,6 @@
 # Birubhai1964/interview-copilot
 
-⭐ 211 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/Birubhai1964/interview-copilot) · 个人维护
+⭐ 163 · HTML · 推送 2026-12-02 · [GitHub](https://github.com/Birubhai1964/interview-copilot) · 个人维护
 
 **面试场景的实时 AI 辅导应用：转录问题并生成回答框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Birubhai1964/interview-copilot 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03"]
     y-axis "stars" 0 --> 231
-    line [3, 211, 211]
+    line [3, 211, 163]
 ```
 
-2026-11-28 3 → 2026-12-02 211（+208）
+2026-11-28 3 → 2026-12-03 163（+160）
 
 
 ---

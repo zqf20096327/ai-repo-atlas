@@ -1,6 +1,6 @@
 # isakskogstad/Skolverket-MCP
 
-⭐ 13 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/isakskogstad/Skolverket-MCP) · [官网](https://skolverket-mcp.onrender.com/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/isakskogstad/Skolverket-MCP) · [官网](https://skolverket-mcp.onrender.com/) · 个人维护
 
 **瑞典教育署开放数据的 MCP 服务器：让 AI 助手查询课纲与学校数据**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "isakskogstad/Skolverket-MCP 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-10-30 13 → 2026-12-02 13（+0）
+2026-10-31 13 → 2026-12-03 13（+0）
 
 
 ---

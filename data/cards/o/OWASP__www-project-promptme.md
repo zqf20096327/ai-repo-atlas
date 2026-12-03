@@ -1,6 +1,6 @@
 # OWASP/www-project-promptme
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/OWASP/www-project-promptme) · [官网](https://owasp.org/www-project-promptme/) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/OWASP/www-project-promptme) · [官网](https://owasp.org/www-project-promptme/) · 组织维护
 
 **演示 OWASP LLM Top 10 安全漏洞的故意脆弱教学应用**
 
@@ -45,12 +45,12 @@ OWASP 维护的教育项目：基于 Python 与 Ollama 框架和开源模型（m
 ```mermaid
 xychart-beta
     title "OWASP/www-project-promptme 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 42 --> 47
-    line [44, 43, 45, 46, 46]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 42 --> 48
+    line [44, 43, 45, 46, 47]
 ```
 
-2026-10-30 44 → 2026-12-02 46（+2）
+2026-10-31 44 → 2026-12-03 47（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lab-rasool/MINDS
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-02-23 · [GitHub](https://github.com/lab-rasool/MINDS) · [官网](https://lab-rasool.github.io/MINDS/) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-02-23 · [GitHub](https://github.com/lab-rasool/MINDS) · [官网](https://lab-rasool.github.io/MINDS/) · 组织维护
 
 **面向肿瘤研究者的多模态肿瘤数据整合与队列构建框架**
 
@@ -46,12 +46,12 @@ MINDS 是整合多模态肿瘤数据的框架：从 NIH NCI CRDC 与 IDC 门户�
 ```mermaid
 xychart-beta
     title "lab-rasool/MINDS 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

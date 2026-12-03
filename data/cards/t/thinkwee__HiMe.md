@@ -1,6 +1,6 @@
 # thinkwee/HiMe
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/thinkwee/HiMe) · [官网](https://thinkwee.top/hime/) · 组织维护 · 中文 README
+⭐ 76 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/thinkwee/HiMe) · [官网](https://thinkwee.top/hime/) · 组织维护 · 中文 README
 
 **自托管本地个人健康 AI Agent 平台，接入可穿戴设备数据**
 
@@ -46,12 +46,12 @@ HiMe 是一个自托管、完全本地运行的开源个人健康 AI Agent 平�
 ```mermaid
 xychart-beta
     title "thinkwee/HiMe 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 70 --> 76
-    line [71, 72, 73, 74, 75, 75]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-25", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 70 --> 77
+    line [71, 72, 73, 74, 75, 76]
 ```
 
-2026-10-30 71 → 2026-12-02 75（+4）
+2026-10-31 71 → 2026-12-03 76（+5）
 
 
 ---

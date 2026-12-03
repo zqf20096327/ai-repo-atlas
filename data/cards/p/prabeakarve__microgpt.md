@@ -1,6 +1,6 @@
 # prabeakarve/microgpt
 
-⭐ 32 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/prabeakarve/microgpt) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/prabeakarve/microgpt) · 个人维护 · 中文 README
 
 **给学习者的纯 NumPy 从零实现 GPT：可读可训练的语言模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prabeakarve/microgpt 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 31 --> 52
-    line [51, 32, 32]
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 27 --> 53
+    line [51, 32, 29]
 ```
 
-2026-11-08 51 → 2026-12-02 32（-19）
+2026-11-08 51 → 2026-12-03 29（-22）
 
 
 ---

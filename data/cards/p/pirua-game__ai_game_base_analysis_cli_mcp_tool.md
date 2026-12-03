@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pirua-game/ai_game_base_analysis_cli_mcp_tool 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "pirua-game/ai_game_base_analysis_cli_mcp_tool 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 69 --> 72
-    line [70, 71, 70, 71, 71]
+    line [71, 70, 71, 71]
 ```
 
-2026-10-30 70 → 2026-12-02 71（+1）
+2026-10-31 71 → 2026-12-03 71（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hexinfo/dat
 
-⭐ 258 · Java · Apache-2.0 · 推送 2025-12-26 · [GitHub](https://github.com/hexinfo/dat) · [官网](https://deepwiki.com/hexinfo/dat) · 组织维护 · 中文 README
+⭐ 257 · Java · Apache-2.0 · 推送 2025-12-26 · [GitHub](https://github.com/hexinfo/dat) · [官网](https://deepwiki.com/hexinfo/dat) · 组织维护 · 中文 README
 
 **面向企业智能问数的语义建模框架：自然语言查数据库**
 
@@ -45,12 +45,12 @@ Java 编写的智能问数（ChatBI/NL2SQL）框架，而非平台：通过 YAML
 ```mermaid
 xychart-beta
     title "hexinfo/dat 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 257 --> 259
-    line [258, 258]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 256 --> 259
+    line [258, 257]
 ```
 
-2026-10-30 258 → 2026-12-02 258（+0）
+2026-10-31 258 → 2026-12-03 257（-1）
 
 
 ---

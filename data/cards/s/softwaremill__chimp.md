@@ -1,6 +1,6 @@
 # softwaremill/chimp
 
-⭐ 105 · Scala · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/softwaremill/chimp) · [官网](https://chimp.softwaremill.com) · 组织维护
+⭐ 105 · Scala · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/softwaremill/chimp) · [官网](https://chimp.softwaremill.com) · 组织维护
 
 **Scala 3 构建 MCP 服务器与客户端的 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "softwaremill/chimp 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
     y-axis "stars" 102 --> 106
     line [104, 103, 104, 105, 105]
 ```
 
-2026-10-30 104 → 2026-12-02 105（+1）
+2026-10-31 104 → 2026-12-03 105（+1）
 
 
 ---

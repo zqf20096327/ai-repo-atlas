@@ -1,6 +1,6 @@
 # kfastov/tgcli
 
-⭐ 46 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/kfastov/tgcli) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kfastov/tgcli) · 个人维护
 
 **个人 Telegram 账号的 CLI 客户端与消息归档工具，可选 MCP 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kfastov/tgcli 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-25", "2026-12-03"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 46]
 ```
 
-2026-10-30 44 → 2026-12-02 46（+2）
+2026-10-31 44 → 2026-12-03 46（+2）
 
 
 ---

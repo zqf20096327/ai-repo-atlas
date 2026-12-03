@@ -1,6 +1,6 @@
 # andybbruno/deepagents-docker
 
-⭐ 34 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/andybbruno/deepagents-docker) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-09-14 · [GitHub](https://github.com/andybbruno/deepagents-docker) · 个人维护
 
 **为 Deep Agents 提供 Docker 沙箱后端的 Python 库**
 
@@ -45,12 +45,12 @@ deepagents-docker 是一个 Python 库，为 LangChain 的 Deep Agents 提供 Do
 ```mermaid
 xychart-beta
     title "andybbruno/deepagents-docker 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-26", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-26", "2026-12-03"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    line [32, 33, 34, 33]
 ```
 
-2026-10-30 32 → 2026-12-02 34（+2）
+2026-10-31 32 → 2026-12-03 33（+1）
 
 
 ---

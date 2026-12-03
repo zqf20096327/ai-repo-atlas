@@ -1,6 +1,6 @@
 # joeseesun/bilibili-ai-arena
 
-⭐ 12 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/joeseesun/bilibili-ai-arena) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/joeseesun/bilibili-ai-arena) · 个人维护 · 中文 README
 
 **B站 AI 无限竞技场测评视频的可检索索引（190个视频/33位UP主）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "joeseesun/bilibili-ai-arena 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-12-02"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-31", "2026-11-14", "2026-12-03"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 11 → 2026-12-03 13（+2）
 
 
 ---

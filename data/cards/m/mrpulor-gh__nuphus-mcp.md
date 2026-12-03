@@ -1,6 +1,6 @@
 # mrpulor-gh/nuphus-mcp
 
-⭐ 337 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/mrpulor-gh/nuphus-mcp) · [官网](https://github.com/mrpulor-gh/nuphus-mcp) · 个人维护 · 中文 README
+⭐ 339 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/mrpulor-gh/nuphus-mcp) · [官网](https://github.com/mrpulor-gh/nuphus-mcp) · 个人维护 · 中文 README
 
 **给 AI agent 提供桌面/浏览器自动化能力的 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrpulor-gh/nuphus-mcp 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 327 --> 338
-    line [329, 331, 332, 328, 333, 334, 335, 336, 337, 337]
+    title "mrpulor-gh/nuphus-mcp 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 327 --> 340
+    line [331, 332, 328, 333, 334, 335, 336, 337, 339]
 ```
 
-2026-10-30 329 → 2026-12-02 337（+8）
+2026-10-31 331 → 2026-12-03 339（+8）
 
 
 ---

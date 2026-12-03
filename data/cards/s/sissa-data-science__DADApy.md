@@ -1,6 +1,6 @@
 # sissa-data-science/DADApy
 
-⭐ 156 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/sissa-data-science/DADApy) · [官网](https://dadapy.readthedocs.io/) · 组织维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sissa-data-science/DADApy) · [官网](https://dadapy.readthedocs.io/) · 组织维护
 
 **高维数据流形表征的 Python 库，供科研数据分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sissa-data-science/DADApy 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 155 --> 157
     line [156, 156]
 ```
 
-2026-10-30 156 → 2026-12-02 156（+0）
+2026-10-31 156 → 2026-12-03 156（+0）
 
 
 ---

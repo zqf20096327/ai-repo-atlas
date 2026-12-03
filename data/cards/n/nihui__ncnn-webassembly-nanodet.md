@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nihui/ncnn-webassembly-nanodet 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 132 --> 136
-    line [133, 134, 135, 135]
+    title "nihui/ncnn-webassembly-nanodet 星数(近 3 点)"
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 133 --> 136
+    line [134, 135, 135]
 ```
 
-2026-10-28 133 → 2026-12-02 135（+2）
+2026-10-29 134 → 2026-12-03 135（+1）
 
 
 ---

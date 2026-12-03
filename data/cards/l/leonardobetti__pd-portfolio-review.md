@@ -1,6 +1,6 @@
 # leonardobetti/pd-portfolio-review
 
-⭐ 40 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/leonardobetti/pd-portfolio-review) · [官网](https://pd-portfolio-review.vercel.app/) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/leonardobetti/pd-portfolio-review) · [官网](https://pd-portfolio-review.vercel.app/) · 个人维护
 
 **AI agent 技能：以招聘评审视角给设计作品集打分出报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "leonardobetti/pd-portfolio-review 星数(近 12 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 20 --> 41
-    line [27, 29, 32, 21, 34, 35, 36, 37, 38, 39, 40, 40]
+    title "leonardobetti/pd-portfolio-review 星数(近 11 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 19 --> 43
+    line [29, 32, 21, 34, 35, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-10-30 27 → 2026-12-02 40（+13）
+2026-10-31 29 → 2026-12-03 41（+12）
 
 
 ---

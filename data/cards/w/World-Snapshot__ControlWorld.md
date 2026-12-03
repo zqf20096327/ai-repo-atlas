@@ -1,6 +1,6 @@
 # World-Snapshot/ControlWorld
 
-⭐ 4 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/World-Snapshot/ControlWorld) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/World-Snapshot/ControlWorld) · 组织维护
 
 **给研究者提供的 WSM 世界快照模型插件式推理控制 WebUI**
 
@@ -45,12 +45,12 @@ ControlWorld 是 World Snapshot 生态的交互控制面板，以插件机制接
 ```mermaid
 xychart-beta
     title "World-Snapshot/ControlWorld 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-02"]
+    x-axis ["2026-11-27", "2026-12-03"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-27 4 → 2026-12-02 4（+0）
+2026-11-27 4 → 2026-12-03 4（+0）
 
 
 ---

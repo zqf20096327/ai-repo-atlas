@@ -1,6 +1,6 @@
 # CommonHuman-Lab/nyxstrike
 
-⭐ 159 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/CommonHuman-Lab/nyxstrike) · [官网](https://discord.gg/aC8Q2xJFgp) · 组织维护
+⭐ 160 · Python · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/CommonHuman-Lab/nyxstrike) · [官网](https://discord.gg/aC8Q2xJFgp) · 组织维护
 
 **把 LLM agent 接入 200+ 攻击工具的渗透测试编排引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CommonHuman-Lab/nyxstrike 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03"]
     y-axis "stars" 154 --> 161
-    line [156, 155, 157, 158, 159, 160, 159, 159]
+    line [156, 155, 157, 158, 159, 160, 159, 160]
 ```
 
-2026-10-30 156 → 2026-12-02 159（+3）
+2026-10-31 156 → 2026-12-03 160（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # vins13pattar/principal-ai-engineer-handbook
 
-⭐ 98 · MDX · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vins13pattar/principal-ai-engineer-handbook) · [官网](https://handbook.vinodspattar.in) · 个人维护
+⭐ 98 · MDX · MIT · 推送 2026-12-01 · [GitHub](https://github.com/vins13pattar/principal-ai-engineer-handbook) · [官网](https://handbook.vinodspattar.in) · 个人维护
 
 **面向 Principal/Staff AI 工程师的生产级 AI 系统知识手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vins13pattar/principal-ai-engineer-handbook 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-12-03"]
     y-axis "stars" 95 --> 99
     line [96, 97, 98, 98]
 ```
 
-2026-10-30 96 → 2026-12-02 98（+2）
+2026-10-31 96 → 2026-12-03 98（+2）
 
 
 ---

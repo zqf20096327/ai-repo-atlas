@@ -1,6 +1,6 @@
 # allemaar/open-skills
 
-⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/allemaar/open-skills) · [官网](https://allemaar.com) · 个人维护
+⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/allemaar/open-skills) · [官网](https://allemaar.com) · 个人维护
 
 **面向 AI 编程 agent 的个人技能包（70 个可读技能）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "allemaar/open-skills 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "allemaar/open-skills 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 16（+1）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

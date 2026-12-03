@@ -1,6 +1,6 @@
 # qarium/goga
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-11-22 · [GitHub](https://github.com/qarium/goga) · 个人维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/qarium/goga) · 个人维护
 
 **面向开发者的 AI-SDLC 框架：用流水线编排 CLI agent 开发流程**
 
@@ -46,12 +46,12 @@ Goga 是一个构建 Specification-Driven Development（SDD）流程的开源平
 ```mermaid
 xychart-beta
     title "qarium/goga 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-22", "2026-11-25", "2026-12-03"]
     y-axis "stars" 42 --> 47
     line [43, 44, 43, 44, 45, 46, 46]
 ```
 
-2026-10-30 43 → 2026-12-02 46（+3）
+2026-10-31 43 → 2026-12-03 46（+3）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ibaiGorordo/Sapiens-Pytorch-Inference 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-10-30 153 → 2026-12-02 153（+0）
+2026-10-31 153 → 2026-12-03 153（+0）
 
 
 ---

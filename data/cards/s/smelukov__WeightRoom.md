@@ -1,6 +1,6 @@
 # smelukov/WeightRoom
 
-⭐ 19 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/smelukov/WeightRoom) · [官网](https://smelukov.github.io/WeightRoom/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/smelukov/WeightRoom) · [官网](https://smelukov.github.io/WeightRoom/) · 个人维护
 
 **网页版 LLM 硬件计算器：估算本地/云端运行的显存、存储与吞吐**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smelukov/WeightRoom 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Liu-Bot24/liusheng-subtitles
 
-⭐ 65 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Liu-Bot24/liusheng-subtitles) · [官网](https://blog.liu-qi.cn/tools) · 个人维护 · 中文 README
+⭐ 65 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Liu-Bot24/liusheng-subtitles) · [官网](https://blog.liu-qi.cn/tools) · 个人维护 · 中文 README
 
 **给无字幕/外语流媒体视频生成并翻译字幕的 Chrome 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Liu-Bot24/liusheng-subtitles 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-11-30", "2026-12-03"]
     y-axis "stars" 59 --> 66
     line [61, 60, 63, 64, 65, 65]
 ```
 
-2026-10-30 61 → 2026-12-02 65（+4）
+2026-10-31 61 → 2026-12-03 65（+4）
 
 
 ---

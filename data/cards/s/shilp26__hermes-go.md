@@ -1,6 +1,6 @@
 # shilp26/hermes-go
 
-⭐ 49 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/shilp26/hermes-go) · [官网](https://shilp26.github.io/hermes-go/) · 个人维护
+⭐ 49 · HTML · MIT · 推送 2026-12-01 · [GitHub](https://github.com/shilp26/hermes-go) · [官网](https://shilp26.github.io/hermes-go/) · 个人维护
 
 **自托管 Hermes Agent 的 Android 移动客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shilp26/hermes-go 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-25", "2026-12-02"]
+    title "shilp26/hermes-go 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-14", "2026-11-21", "2026-11-25", "2026-12-03"]
     y-axis "stars" 41 --> 50
-    line [43, 44, 42, 46, 47, 48, 49, 49]
+    line [44, 42, 46, 47, 48, 49, 49]
 ```
 
-2026-10-30 43 → 2026-12-02 49（+6）
+2026-10-31 44 → 2026-12-03 49（+5）
 
 
 ---

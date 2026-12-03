@@ -1,6 +1,6 @@
 # clawwork-ai/ClawWork
 
-⭐ 535 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/clawwork-ai/ClawWork) · [官网](https://clawwork-ai.github.io/ClawWork/) · 组织维护 · 中文 README
+⭐ 536 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/clawwork-ai/ClawWork) · [官网](https://clawwork-ai.github.io/ClawWork/) · 组织维护 · 中文 README
 
 **给 OpenClaw 用户的多会话并行桌面客户端，本地管理 agent 任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "clawwork-ai/ClawWork 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-27", "2026-11-30", "2026-12-02"]
+    title "clawwork-ai/ClawWork 星数(近 8 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-15", "2026-11-27", "2026-11-30", "2026-12-03"]
     y-axis "stars" 530 --> 537
-    line [531, 532, 531, 533, 534, 535, 536, 535, 535]
+    line [532, 531, 533, 534, 535, 536, 535, 536]
 ```
 
-2026-10-30 531 → 2026-12-02 535（+4）
+2026-10-31 532 → 2026-12-03 536（+4）
 
 
 ---

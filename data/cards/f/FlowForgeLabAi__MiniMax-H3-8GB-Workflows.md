@@ -1,6 +1,6 @@
 # FlowForgeLabAi/MiniMax-H3-8GB-Workflows
 
-⭐ 32 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/FlowForgeLabAi/MiniMax-H3-8GB-Workflows) · 组织维护 · 中文 README
+⭐ 33 · MIT · 推送 2026-10-24 · [GitHub](https://github.com/FlowForgeLabAi/MiniMax-H3-8GB-Workflows) · 组织维护 · 中文 README
 
 **面向 8GB 笔记本 GPU 的 MiniMax H3 ComfyUI 三档工作流与实测指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FlowForgeLabAi/MiniMax-H3-8GB-Workflows 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 20 --> 33
-    line [21, 22, 24, 25, 24, 25, 26, 27, 30, 32, 32]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-16", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03"]
+    y-axis "stars" 20 --> 34
+    line [21, 22, 24, 25, 24, 25, 26, 27, 30, 32, 33]
 ```
 
-2026-10-30 21 → 2026-12-02 32（+11）
+2026-10-31 21 → 2026-12-03 33（+12）
 
 
 ---

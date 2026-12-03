@@ -1,6 +1,6 @@
 # SAP/project-aegis
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/SAP/project-aegis) · 组织维护
 
 **为 AI 工作流提供可组合 guardrail 的 Python 库**
 
@@ -11,7 +11,7 @@ SAP 开源的 Python guardrail 库：在 agent 输入输出两侧校验与清洗
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@ SAP 开源的 Python guardrail 库：在 agent 输入输出两侧校验与清洗
 
 ```mermaid
 xychart-beta
-    title "SAP/project-aegis 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-29"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9]
+    title "SAP/project-aegis 星数(近 4 点)"
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 9, 10]
 ```
 
-2026-11-16 7 → 2026-11-29 9（+2）
+2026-11-16 7 → 2026-12-03 10（+3）
 
 
 ---

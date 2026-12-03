@@ -1,6 +1,6 @@
 # ds-hu/dsh-acp-paseo
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/ds-hu/dsh-acp-paseo) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ds-hu/dsh-acp-paseo) · 个人维护 · 中文 README
 
 **将 DeepSeek Harness 接入 Paseo 的 ACP 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ds-hu/dsh-acp-paseo 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-10-30 14 → 2026-12-02 14（+0）
+2026-10-31 14 → 2026-12-03 14（+0）
 
 
 ---

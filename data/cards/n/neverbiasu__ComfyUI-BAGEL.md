@@ -1,6 +1,6 @@
 # neverbiasu/ComfyUI-BAGEL
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/neverbiasu/ComfyUI-BAGEL) · 个人维护
+⭐ 188 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/neverbiasu/ComfyUI-BAGEL) · 个人维护
 
 **在 ComfyUI 中原生加载运行 BAGEL 多模态模型的自定义节点包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neverbiasu/ComfyUI-BAGEL 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 186 --> 189
-    line [188, 187, 187]
+    line [188, 187, 188]
 ```
 
-2026-10-30 188 → 2026-12-02 187（-1）
+2026-10-31 188 → 2026-12-03 188（+0）
 
 
 ---

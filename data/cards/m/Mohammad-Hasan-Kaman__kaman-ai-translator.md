@@ -1,6 +1,6 @@
 # Mohammad-Hasan-Kaman/kaman-ai-translator
 
-⭐ 72 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
 **把 PDF/EPUB 书籍翻译为波斯语等语言的桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 10 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-02"]
+    title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 9 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-11-14", "2026-11-15", "2026-11-25", "2026-12-03"]
     y-axis "stars" 46 --> 74
-    line [59, 60, 62, 48, 69, 70, 69, 70, 72, 72]
+    line [60, 62, 48, 69, 70, 69, 70, 72, 72]
 ```
 
-2026-10-30 59 → 2026-12-02 72（+13）
+2026-10-31 60 → 2026-12-03 72（+12）
 
 
 ---

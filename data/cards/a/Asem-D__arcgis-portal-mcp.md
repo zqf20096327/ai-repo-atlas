@@ -1,6 +1,6 @@
 # Asem-D/arcgis-portal-mcp
 
-⭐ 24 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Asem-D/arcgis-portal-mcp) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Asem-D/arcgis-portal-mcp) · 个人维护
 
 **让 AI 助手用自然语言操作 ArcGIS Portal/Online 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Asem-D/arcgis-portal-mcp 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-10-30 23 → 2026-12-02 24（+1）
+2026-10-31 23 → 2026-12-03 25（+2）
 
 
 ---

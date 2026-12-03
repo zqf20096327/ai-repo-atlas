@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WangJingyao07/Awesome-GRPO 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "WangJingyao07/Awesome-GRPO 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 290 --> 293
-    line [292, 291]
+    line [292, 291, 291]
 ```
 
-2026-10-30 292 → 2026-12-02 291（-1）
+2026-10-31 292 → 2026-12-03 291（-1）
 
 
 ---

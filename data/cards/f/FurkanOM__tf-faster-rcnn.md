@@ -1,6 +1,6 @@
 # FurkanOM/tf-faster-rcnn
 
-⭐ 93 · Python · Apache-2.0 · 推送 2026-03-30 · [GitHub](https://github.com/FurkanOM/tf-faster-rcnn) · 个人维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-03-30 · [GitHub](https://github.com/FurkanOM/tf-faster-rcnn) · 个人维护
 
 **TensorFlow 2 从零实现的 Faster R-CNN 目标检测库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FurkanOM/tf-faster-rcnn 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-10-30 93 → 2026-12-02 93（+0）
+2026-10-31 93 → 2026-12-03 94（+1）
 
 
 ---

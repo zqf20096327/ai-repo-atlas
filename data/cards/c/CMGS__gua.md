@@ -1,6 +1,6 @@
 # CMGS/gua
 
-⭐ 42 · Go · MIT · 推送 2026-10-21 · [GitHub](https://github.com/CMGS/gua) · 个人维护 · 中文 README
+⭐ 41 · Go · MIT · 推送 2026-10-21 · [GitHub](https://github.com/CMGS/gua) · 个人维护 · 中文 README
 
 **多租户 AI agent 服务器：把微信/Telegram 接到 AI agent CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CMGS/gua 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-12-02"]
+    title "CMGS/gua 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 39 --> 43
-    line [40, 41, 40, 42, 42]
+    line [41, 40, 42, 41]
 ```
 
-2026-10-30 40 → 2026-12-02 42（+2）
+2026-10-31 41 → 2026-12-03 41（+0）
 
 
 ---

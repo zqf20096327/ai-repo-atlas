@@ -1,6 +1,6 @@
 # julienkay/tools.doji.transformers
 
-⭐ 25 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/julienkay/tools.doji.transformers) · 个人维护
+⭐ 25 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.transformers) · 个人维护
 
 **让 Unity 开发者在游戏/应用内运行预训练 transformer 模型**
 
@@ -46,12 +46,12 @@ Hugging Face transformers 库的 C# 移植，以 Unity 包形式发布，基于 
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.transformers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
+    x-axis ["2026-11-26", "2026-12-03"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-26 25 → 2026-12-02 25（+0）
+2026-11-26 25 → 2026-12-03 25（+0）
 
 
 ---

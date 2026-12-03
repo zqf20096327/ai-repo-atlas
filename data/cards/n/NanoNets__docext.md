@@ -1,6 +1,6 @@
 # NanoNets/docext
 
-⭐ 2,085 · Python · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/NanoNets/docext) · [官网](https://nanonets.com/document-parsing-and-extraction) · 组织维护
+⭐ 2,087 · Python · Apache-2.0 · 推送 2026-03-17 · [GitHub](https://github.com/NanoNets/docext) · [官网](https://nanonets.com/document-parsing-and-extraction) · 组织维护
 
 **本地部署的 OCR-free 文档信息抽取与 Markdown 转换工具包**
 
@@ -45,13 +45,13 @@ Nanonets 开发的本地部署文档智能工具包，基于视觉语言模型�
 
 ```mermaid
 xychart-beta
-    title "NanoNets/docext 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 2084 --> 2090
-    line [2089, 2088, 2087, 2086, 2087, 2086, 2085, 2085]
+    title "NanoNets/docext 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-19", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 2084 --> 2089
+    line [2088, 2087, 2086, 2087, 2086, 2085, 2087]
 ```
 
-2026-10-30 2,089 → 2026-12-02 2,085（-4）
+2026-10-31 2,088 → 2026-12-03 2,087（-1）
 
 
 ---

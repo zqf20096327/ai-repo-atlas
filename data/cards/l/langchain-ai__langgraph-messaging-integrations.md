@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langgraph-messaging-integrations 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-10-30 66 → 2026-12-02 66（+0）
+2026-10-31 66 → 2026-12-03 66（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mo374z/PatientsWithPersonality
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/mo374z/PatientsWithPersonality) · [官网](https://mo374z.github.io/PatientsWithPersonality/) · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/mo374z/PatientsWithPersonality) · [官网](https://mo374z.github.io/PatientsWithPersonality/) · 组织维护
 
 **给临床 LLM 研究者：可控人格与选择性披露的患者模拟框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mo374z/PatientsWithPersonality 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 14]
 ```
 
-2026-11-27 10 → 2026-12-02 12（+2）
+2026-11-27 10 → 2026-12-03 14（+4）
 
 
 ---

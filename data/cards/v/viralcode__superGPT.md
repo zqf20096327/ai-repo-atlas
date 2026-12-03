@@ -1,6 +1,6 @@
 # viralcode/superGPT
 
-⭐ 17 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/viralcode/superGPT) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/viralcode/superGPT) · 个人维护
 
 **从零训练 LLM 的 PyTorch 框架：实现前沿架构特性**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "viralcode/superGPT 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 14 --> 18
-    line [16, 15, 16, 17, 17]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 14 --> 19
+    line [16, 15, 16, 17, 18]
 ```
 
-2026-10-30 16 → 2026-12-02 17（+1）
+2026-10-31 16 → 2026-12-03 18（+2）
 
 
 ---

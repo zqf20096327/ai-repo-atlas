@@ -1,6 +1,6 @@
 # openaudr/audr
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/openaudr/audr) · [官网](https://openaudr.dev/) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openaudr/audr) · [官网](https://openaudr.dev/) · 组织维护
 
 **记录与核算 Agent 运行成本的开放 JSON 标准（AUDR）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openaudr/audr 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-19", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 14 --> 19
-    line [15, 17, 18, 18]
+    x-axis ["2026-10-31", "2026-11-19", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 18, 19]
 ```
 
-2026-10-30 15 → 2026-12-02 18（+3）
+2026-10-31 15 → 2026-12-03 19（+4）
 
 
 ---

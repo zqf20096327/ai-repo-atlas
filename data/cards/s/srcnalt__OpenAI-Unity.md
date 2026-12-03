@@ -40,6 +40,18 @@
 > L6: An unofficial Unity package that allows you to use the OpenAI API directly in the Unity game engine.
 > L59: You can use the `OpenAIApi` class to make async requests to the OpenAI API.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srcnalt/OpenAI-Unity 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 841 --> 843
+    line [842, 842]
+```
+
+2026-12-02 842 → 2026-12-03 842（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `96b7462235c9` · [字段定义](../../DATASET.md)*

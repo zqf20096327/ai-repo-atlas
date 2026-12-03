@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-26", "2026-11-30", "2026-12-02"]
+    title "sjtu-suzhou-ai-zhiwei-tech/bank-rag-benchmark 星数(近 5 点)"
+    x-axis ["2026-11-15", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-15 10 → 2026-12-02 13（+3）
+2026-11-15 10 → 2026-12-03 13（+3）
 
 
 ---

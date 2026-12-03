@@ -1,6 +1,6 @@
 # ethos-link/rails-conventions
 
-⭐ 20 · Ruby · MIT · 推送 2026-10-27 · [GitHub](https://github.com/ethos-link/rails-conventions) · 组织维护
+⭐ 20 · Ruby · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ethos-link/rails-conventions) · 组织维护
 
 **面向编码 Agent 的 Rails 8 约定技能包：按既有代码库规范写码与审查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ethos-link/rails-conventions 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 17 --> 21
     line [18, 19, 18, 20, 20]
 ```
 
-2026-10-30 18 → 2026-12-02 20（+2）
+2026-10-31 18 → 2026-12-03 20（+2）
 
 
 ---

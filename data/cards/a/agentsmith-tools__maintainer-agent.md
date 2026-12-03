@@ -1,6 +1,6 @@
 # agentsmith-tools/maintainer-agent
 
-⭐ 19 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-02 · [GitHub](https://github.com/agentsmith-tools/maintainer-agent) · [官网](https://agentsmith-tools.github.io/maintainer-agent/) · 个人维护
 
 **无人值守的开源仓库维护 agent：审查 PR、建 issue、按证据合并**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentsmith-tools/maintainer-agent 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-02"]
-    y-axis "stars" 12 --> 20
-    line [13, 19]
+    title "agentsmith-tools/maintainer-agent 星数(近 3 点)"
+    x-axis ["2026-11-21", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 12 --> 21
+    line [13, 19, 20]
 ```
 
-2026-11-21 13 → 2026-12-02 19（+6）
+2026-11-21 13 → 2026-12-03 20（+7）
 
 
 ---

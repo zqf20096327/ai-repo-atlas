@@ -1,6 +1,6 @@
 # chojs23/lazyagent
 
-⭐ 80 · Go · MIT · 推送 2026-05-23 · [GitHub](https://github.com/chojs23/lazyagent) · 个人维护
+⭐ 79 · Go · MIT · 推送 2026-05-23 · [GitHub](https://github.com/chojs23/lazyagent) · 个人维护
 
 **观测 Claude/Codex/OpenCode 编码 agent 会话的 TUI/Web 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chojs23/lazyagent 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    line [79, 80, 79]
 ```
 
-2026-10-30 79 → 2026-12-02 80（+1）
+2026-10-31 79 → 2026-12-03 79（+0）
 
 
 ---

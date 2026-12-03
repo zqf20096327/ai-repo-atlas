@@ -1,6 +1,6 @@
 # botingw/langgraph-dev-navigator
 
-⭐ 23 · HTML · MIT · 推送 2026-05-20 · [GitHub](https://github.com/botingw/langgraph-dev-navigator) · 个人维护
+⭐ 24 · HTML · MIT · 推送 2026-05-20 · [GitHub](https://github.com/botingw/langgraph-dev-navigator) · 个人维护
 
 **面向 LangGraph 开发的 AI 编程助手接地框架：RAG+知识图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "botingw/langgraph-dev-navigator 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-10-30 23 → 2026-12-02 23（+0）
+2026-10-31 23 → 2026-12-03 24（+1）
 
 
 ---

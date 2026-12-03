@@ -1,6 +1,6 @@
 # neshani/illumination_pipeline
 
-⭐ 11 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/neshani/illumination_pipeline) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-01-09 · [GitHub](https://github.com/neshani/illumination_pipeline) · 个人维护
 
 **把 EPUB 电子书自动转为配图插画的本地 AI 命令行流水线**
 
@@ -45,12 +45,12 @@ Python 命令行工具，面向使用本地 AI 的电子书读者与 AI 绘图�
 ```mermaid
 xychart-beta
     title "neshani/illumination_pipeline 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

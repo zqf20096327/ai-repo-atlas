@@ -1,6 +1,6 @@
 # mnielLab/NetTCR-2.2
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-02-02 · [GitHub](https://github.com/mnielLab/NetTCR-2.2) · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-02-02 · [GitHub](https://github.com/mnielLab/NetTCR-2.2) · 组织维护
 
 **深度学习模型：基于序列预测肽-TCR 结合特异性**
 
@@ -45,12 +45,12 @@ NetTCR-2.2 是用卷积神经网络预测给定 TCR 是否结合特定肽的深�
 ```mermaid
 xychart-beta
     title "mnielLab/NetTCR-2.2 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-10-30 15 → 2026-12-02 15（+0）
+2026-10-31 15 → 2026-12-03 14（-1）
 
 
 ---

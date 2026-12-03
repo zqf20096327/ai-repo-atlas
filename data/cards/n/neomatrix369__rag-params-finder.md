@@ -1,6 +1,6 @@
 # neomatrix369/rag-params-finder
 
-⭐ 21 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/neomatrix369/rag-params-finder) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/neomatrix369/rag-params-finder) · 个人维护
 
 **RAG 参数扫描评测工具：在构建应用前找到最优检索配置**
 
@@ -45,12 +45,12 @@ Python/FastAPI 后端加 React 仪表盘的 RAG 参数扫描实验工具：给�
 ```mermaid
 xychart-beta
     title "neomatrix369/rag-params-finder 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 18 --> 22
     line [20, 19, 21, 21]
 ```
 
-2026-10-30 20 → 2026-12-02 21（+1）
+2026-10-31 20 → 2026-12-03 21（+1）
 
 
 ---

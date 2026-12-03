@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/PlanningBench
 
-⭐ 29 · NOASSERTION · 推送 2026-05-29 · [GitHub](https://github.com/Tencent-Hunyuan/PlanningBench) · 组织维护 · 中文 README
+⭐ 30 · NOASSERTION · 推送 2026-05-29 · [GitHub](https://github.com/Tencent-Hunyuan/PlanningBench) · 组织维护 · 中文 README
 
 **面向 LLM 的合成规划基准与数据构建框架（467 评测实例）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/PlanningBench 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-30", "2026-12-02"]
+    title "Tencent-Hunyuan/PlanningBench 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 27 --> 31
-    line [28, 29, 30, 29]
+    line [28, 29, 30, 29, 30]
 ```
 
-2026-10-30 28 → 2026-12-02 29（+1）
+2026-10-31 28 → 2026-12-03 30（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bergschloss/Refine-Cycle-for-Hermes-Agent
 
-⭐ 45 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Bergschloss/Refine-Cycle-for-Hermes-Agent) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Bergschloss/Refine-Cycle-for-Hermes-Agent) · 个人维护
 
 **Hermes Agent 自我改进插件：跨会话识别重复错误并写入最小修正**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bergschloss/Refine-Cycle-for-Hermes-Agent 星数(近 8 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02"]
+    title "Bergschloss/Refine-Cycle-for-Hermes-Agent 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-21", "2026-11-23", "2026-11-25", "2026-12-03"]
     y-axis "stars" 41 --> 47
-    line [42, 43, 42, 44, 45, 46, 45, 45]
+    line [43, 42, 44, 45, 46, 45, 46]
 ```
 
-2026-10-30 42 → 2026-12-02 45（+3）
+2026-10-31 43 → 2026-12-03 46（+3）
 
 
 ---

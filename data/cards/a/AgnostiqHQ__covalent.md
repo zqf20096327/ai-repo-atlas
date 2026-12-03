@@ -1,6 +1,6 @@
 # AgnostiqHQ/covalent
 
-⭐ 869 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/AgnostiqHQ/covalent) · [官网](https://www.covalent.xyz) · 组织维护
+⭐ 870 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/AgnostiqHQ/covalent) · [官网](https://www.covalent.xyz) · 组织维护
 
 **面向 AI/ML 工程师的 Python 工作流编排库：一行改动在任何云/本地集群跑计算任务**
 
@@ -45,12 +45,12 @@ Covalent 是 Agnostiq 维护的开源 Python 库，面向 AI/ML 工程师、开�
 ```mermaid
 xychart-beta
     title "AgnostiqHQ/covalent 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-10", "2026-11-21", "2026-12-03"]
     y-axis "stars" 867 --> 871
-    line [868, 869, 870, 869, 869]
+    line [868, 869, 870, 869, 870]
 ```
 
-2026-10-30 868 → 2026-12-02 869（+1）
+2026-10-31 868 → 2026-12-03 870（+2）
 
 
 ---

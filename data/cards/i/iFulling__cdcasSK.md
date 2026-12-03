@@ -1,6 +1,6 @@
 # iFulling/cdcasSK
 
-⭐ 16 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/iFulling/cdcasSK) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/iFulling/cdcasSK) · 个人维护 · 中文 README
 
 **英华学堂刷课用户脚本：视频自动播放与考试 AI 搜题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iFulling/cdcasSK 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-13", "2026-12-03"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-10-30 15 → 2026-12-02 16（+1）
+2026-10-31 15 → 2026-12-03 16（+1）
 
 
 ---

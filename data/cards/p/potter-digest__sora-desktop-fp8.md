@@ -1,6 +1,6 @@
 # potter-digest/sora-desktop-fp8
 
-⭐ 169 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/potter-digest/sora-desktop-fp8) · 个人维护
+⭐ 160 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/potter-digest/sora-desktop-fp8) · 个人维护
 
 **预配置的 Windows 便携版视频生成工作室，一键启动 WebUI 与 API**
 
@@ -39,6 +39,18 @@
 
 > L13: **Sora Desktop** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, 
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "potter-digest/sora-desktop-fp8 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 159 --> 170
+    line [169, 160]
+```
+
+2026-12-02 169 → 2026-12-03 160（-9）
 
 
 ---

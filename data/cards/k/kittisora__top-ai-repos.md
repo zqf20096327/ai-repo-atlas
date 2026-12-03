@@ -1,6 +1,6 @@
 # kittisora/top-ai-repos
 
-⭐ 77 · TypeScript · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/kittisora/top-ai-repos) · [官网](https://topairepos.com) · 个人维护
+⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/kittisora/top-ai-repos) · [官网](https://topairepos.com) · 个人维护
 
 **开源 AI 仓库发现与追踪站点：按趋势与质量双维度排名**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kittisora/top-ai-repos 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 70 --> 78
-    line [71, 72, 73, 71, 72, 73, 74, 75, 76, 77, 77]
+    title "kittisora/top-ai-repos 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 70 --> 82
+    line [72, 73, 71, 72, 73, 74, 75, 76, 77, 81]
 ```
 
-2026-10-30 71 → 2026-12-02 77（+6）
+2026-10-31 72 → 2026-12-03 81（+9）
 
 
 ---

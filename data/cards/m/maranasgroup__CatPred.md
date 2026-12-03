@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "maranasgroup/CatPred 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "maranasgroup/CatPred 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 97 --> 101
-    line [98, 100]
+    line [98, 100, 100]
 ```
 
-2026-10-30 98 → 2026-12-02 100（+2）
+2026-10-31 98 → 2026-12-03 100（+2）
 
 
 ---

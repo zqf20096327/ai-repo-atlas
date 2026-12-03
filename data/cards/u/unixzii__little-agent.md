@@ -1,6 +1,6 @@
 # unixzii/little-agent
 
-⭐ 94 · Rust · MIT · 推送 2026-02-13 · [GitHub](https://github.com/unixzii/little-agent) · 个人维护
+⭐ 93 · Rust · MIT · 推送 2026-02-13 · [GitHub](https://github.com/unixzii/little-agent) · 个人维护
 
 **轻量可嵌入式 agent 框架（Rust，含 C API 与 CLI）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unixzii/little-agent 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 92 --> 95
+    line [94, 93]
 ```
 
-2026-10-30 94 → 2026-12-02 94（+0）
+2026-10-31 94 → 2026-12-03 93（-1）
 
 
 ---

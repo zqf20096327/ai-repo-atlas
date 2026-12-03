@@ -1,6 +1,6 @@
 # oramasearch/oramacore
 
-⭐ 267 · Rust · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/oramasearch/oramacore) · [官网](https://docs.orama.com/docs/cloud) · 组织维护
+⭐ 268 · Rust · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/oramasearch/oramacore) · [官网](https://docs.orama.com/docs/cloud) · 组织维护
 
 **自建答案引擎与搜索的 AI 运行时：全文检索+向量库+LLM 接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oramasearch/oramacore 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-21", "2026-12-02"]
-    y-axis "stars" 262 --> 268
-    line [265, 263, 265, 266, 267, 267]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-11-21", "2026-12-03"]
+    y-axis "stars" 262 --> 269
+    line [265, 263, 265, 266, 267, 268]
 ```
 
-2026-10-30 265 → 2026-12-02 267（+2）
+2026-10-31 265 → 2026-12-03 268（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # php-programmist/PiWright
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/php-programmist/PiWright) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/php-programmist/PiWright) · 个人维护 · 中文 README
 
 **pi coding agent 的开源 Windows 桌面 GUI，整合聊天/看板/Git/编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "php-programmist/PiWright 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 12]
 ```
 
-2026-11-26 9 → 2026-12-02 11（+2）
+2026-11-26 9 → 2026-12-03 12（+3）
 
 
 ---

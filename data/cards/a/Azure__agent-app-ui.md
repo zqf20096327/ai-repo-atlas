@@ -46,12 +46,12 @@ Agent Landing Zone 的 Web 客户端，基于 Chainlit 构建：流式显示代�
 ```mermaid
 xychart-beta
     title "Azure/agent-app-ui 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

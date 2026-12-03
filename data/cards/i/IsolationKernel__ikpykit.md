@@ -46,12 +46,12 @@ IKPyKit 是实现 Isolation Kernel 的 Python 库，提供核相似度计算、�
 ```mermaid
 xychart-beta
     title "IsolationKernel/ikpykit 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 11（+0）
 
 
 ---

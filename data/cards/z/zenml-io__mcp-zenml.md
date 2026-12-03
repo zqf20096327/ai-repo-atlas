@@ -1,6 +1,6 @@
 # zenml-io/mcp-zenml
 
-⭐ 49 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/zenml-io/mcp-zenml) · [官网](https://www.zenml.io) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zenml-io/mcp-zenml) · [官网](https://www.zenml.io) · 组织维护
 
 **将 MCP 客户端接入 ZenML MLOps/LLMOps 管线的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zenml-io/mcp-zenml 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-10-30 49 → 2026-12-02 49（+0）
+2026-10-31 49 → 2026-12-03 49（+0）
 
 
 ---

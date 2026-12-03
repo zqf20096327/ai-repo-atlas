@@ -1,6 +1,6 @@
 # Simonstorms/slidelot
 
-⭐ 10 · TypeScript · 推送 2026-11-11 · [GitHub](https://github.com/Simonstorms/slidelot) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-11-11 · [GitHub](https://github.com/Simonstorms/slidelot) · 个人维护
 
 **TikTok 轮播图内容生成器：自动产出文案与幻灯片草稿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Simonstorms/slidelot 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-28", "2026-12-03"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-28 10 → 2026-12-02 10（+0）
+2026-11-28 10 → 2026-12-03 11（+1）
 
 
 ---

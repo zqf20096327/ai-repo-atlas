@@ -1,6 +1,6 @@
 # Gusheng-GS/grade-analysis-workbench
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Gusheng-GS/grade-analysis-workbench) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给高中班主任的成绩分析工具：导入成绩表，AI 生成补弱方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

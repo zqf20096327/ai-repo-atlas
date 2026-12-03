@@ -1,6 +1,6 @@
 # guithepc/cover-letter-tailor
 
-⭐ 14 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/cover-letter-tailor) · 个人维护
+⭐ 15 · 推送 2026-05-19 · [GitHub](https://github.com/guithepc/cover-letter-tailor) · 个人维护
 
 **从 CV 和职位描述生成定制求职信的 Claude skill**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "guithepc/cover-letter-tailor 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    title "guithepc/cover-letter-tailor 星数(近 4 点)"
+    x-axis ["2026-11-10", "2026-11-12", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-10 12 → 2026-12-02 14（+2）
+2026-11-10 12 → 2026-12-03 15（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # zmedelis/bosquet
 
-⭐ 379 · Clojure · EPL-1.0 · 推送 2026-09-30 · [GitHub](https://github.com/zmedelis/bosquet) · [官网](https://zmedelis.github.io/bosquet/) · 个人维护
+⭐ 378 · Clojure · EPL-1.0 · 推送 2026-09-30 · [GitHub](https://github.com/zmedelis/bosquet) · [官网](https://zmedelis.github.io/bosquet/) · 个人维护
 
 **Clojure 的 LLM 应用构建工具库：提示模板、Agent 与记忆管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zmedelis/bosquet 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 378 --> 382
-    line [380, 381, 379, 380, 379, 379]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 377 --> 382
+    line [380, 381, 379, 380, 379, 378]
 ```
 
-2026-10-30 380 → 2026-12-02 379（-1）
+2026-10-31 380 → 2026-12-03 378（-2）
 
 
 ---

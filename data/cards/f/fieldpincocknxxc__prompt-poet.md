@@ -1,6 +1,6 @@
 # fieldpincocknxxc/prompt-poet
 
-⭐ 34 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fieldpincocknxxc/prompt-poet) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/fieldpincocknxxc/prompt-poet) · 组织维护
 
 **低代码 LLM 提示词模板库：YAML+Jinja2、token 计数与缓存感知截断**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fieldpincocknxxc/prompt-poet 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-27", "2026-12-02"]
-    y-axis "stars" 33 --> 51
-    line [50, 34, 34]
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-03"]
+    y-axis "stars" 32 --> 51
+    line [50, 34, 33]
 ```
 
-2026-11-08 50 → 2026-12-02 34（-16）
+2026-11-08 50 → 2026-12-03 33（-17）
 
 
 ---

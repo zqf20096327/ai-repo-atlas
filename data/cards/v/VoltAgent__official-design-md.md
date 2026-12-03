@@ -1,6 +1,6 @@
 # VoltAgent/official-design-md
 
-⭐ 536 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/VoltAgent/official-design-md) · [官网](https://getdesign.md/) · 组织维护
+⭐ 538 · MIT · 推送 2026-09-21 · [GitHub](https://github.com/VoltAgent/official-design-md) · [官网](https://getdesign.md/) · 组织维护
 
 **官方 DESIGN.md 收录清单：追踪公司自行发布的设计系统文档**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "VoltAgent/official-design-md 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 526 --> 537
-    line [528, 527, 530, 531, 532, 533, 534, 535, 536]
+    title "VoltAgent/official-design-md 星数(近 10 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-15", "2026-11-16", "2026-11-20", "2026-11-26", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 526 --> 539
+    line [528, 527, 530, 531, 532, 533, 534, 535, 536, 538]
 ```
 
-2026-10-30 528 → 2026-12-02 536（+8）
+2026-10-31 528 → 2026-12-03 538（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # okyanus-11/CYD_AI_Companion
 
-⭐ 3 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/okyanus-11/CYD_AI_Companion) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/okyanus-11/CYD_AI_Companion) · 个人维护
 
 **ESP32 触摸屏设备上的 Wi-Fi AI 聊天固件，调用 Groq 接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "okyanus-11/CYD_AI_Companion 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-28", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-28 3 → 2026-12-02 3（+0）
+2026-11-28 3 → 2026-12-03 4（+1）
 
 
 ---

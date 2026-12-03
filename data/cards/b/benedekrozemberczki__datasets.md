@@ -1,6 +1,6 @@
 # benedekrozemberczki/datasets
 
-⭐ 657 · MIT · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/datasets) · 个人维护
+⭐ 658 · MIT · 推送 2025-12-20 · [GitHub](https://github.com/benedekrozemberczki/datasets) · 个人维护
 
 **面向图挖掘与机器学习研究的图数据集合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/datasets 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 656 --> 658
-    line [657, 657]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 656 --> 659
+    line [657, 658]
 ```
 
-2026-10-30 657 → 2026-12-02 657（+0）
+2026-10-31 657 → 2026-12-03 658（+1）
 
 
 ---

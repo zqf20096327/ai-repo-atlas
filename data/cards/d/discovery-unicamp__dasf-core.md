@@ -1,6 +1,6 @@
 # discovery-unicamp/dasf-core
 
-⭐ 13 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/discovery-unicamp/dasf-core) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/discovery-unicamp/dasf-core) · 组织维护
 
 **用 Dask 与 RAPIDS 加速扩展机器学习算法的 Python 框架**
 
@@ -45,12 +45,12 @@ DASF 是面向机器学习算法加速与扩展的 Python 通用框架：通过 
 ```mermaid
 xychart-beta
     title "discovery-unicamp/dasf-core 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-10", "2026-12-03"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-10-30 12 → 2026-12-02 13（+1）
+2026-10-31 12 → 2026-12-03 13（+1）
 
 
 ---

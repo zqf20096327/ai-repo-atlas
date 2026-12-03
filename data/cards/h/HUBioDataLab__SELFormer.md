@@ -44,13 +44,13 @@ SELFormer 是基于 RoBERTa 架构的化学语言模型，以 SELFIES 分子字�
 
 ```mermaid
 xychart-beta
-    title "HUBioDataLab/SELFormer 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-30", "2026-12-02"]
+    title "HUBioDataLab/SELFormer 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-30", "2026-12-02", "2026-12-03"]
     y-axis "stars" 116 --> 119
-    line [117, 118, 117]
+    line [117, 118, 117, 117]
 ```
 
-2026-10-30 117 → 2026-12-02 117（+0）
+2026-10-31 117 → 2026-12-03 117（+0）
 
 
 ---

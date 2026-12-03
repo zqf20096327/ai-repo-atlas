@@ -1,6 +1,6 @@
 # saddle-jetty/dify-ai-webui
 
-⭐ 197 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/saddle-jetty/dify-ai-webui) · 个人维护 · 中文 README
+⭐ 189 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/saddle-jetty/dify-ai-webui) · 个人维护 · 中文 README
 
 **面向 Windows 用户的预配置本地 AI 运行环境便携发行包**
 
@@ -39,6 +39,18 @@
 
 > L13: **Dify AI** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 12.8, Trito
 > L17: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saddle-jetty/dify-ai-webui 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 188 --> 198
+    line [197, 189]
+```
+
+2026-12-02 197 → 2026-12-03 189（-8）
 
 
 ---

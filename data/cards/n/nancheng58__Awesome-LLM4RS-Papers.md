@@ -1,6 +1,6 @@
 # nancheng58/Awesome-LLM4RS-Papers
 
-⭐ 765 · 推送 2026-11-16 · [GitHub](https://github.com/nancheng58/Awesome-LLM4RS-Papers) · 个人维护
+⭐ 766 · 推送 2026-11-16 · [GitHub](https://github.com/nancheng58/Awesome-LLM4RS-Papers) · 个人维护
 
 **面向研究者的 LLM 增强推荐系统论文清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nancheng58/Awesome-LLM4RS-Papers 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-02"]
+    title "nancheng58/Awesome-LLM4RS-Papers 星数(近 5 点)"
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-20", "2026-12-03"]
     y-axis "stars" 764 --> 768
-    line [767, 766, 767, 766, 765, 765]
+    line [766, 767, 766, 765, 766]
 ```
 
-2026-10-30 767 → 2026-12-02 765（-2）
+2026-10-31 766 → 2026-12-03 766（+0）
 
 
 ---

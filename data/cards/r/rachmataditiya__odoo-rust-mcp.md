@@ -1,6 +1,6 @@
 # rachmataditiya/odoo-rust-mcp
 
-⭐ 18 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/rachmataditiya/odoo-rust-mcp) · [官网](https://github.com/rachmataditiya/odoo-rust-mcp) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-10-25 · [GitHub](https://github.com/rachmataditiya/odoo-rust-mcp) · [官网](https://github.com/rachmataditiya/odoo-rust-mcp) · 个人维护
 
 **Rust 实现的 Odoo ERP MCP 服务器，供 MCP 客户端访问 Odoo**
 
@@ -45,12 +45,12 @@ Rust 编写的 Model Context Protocol 服务器，连接 Odoo ERP 实例：支�
 ```mermaid
 xychart-beta
     title "rachmataditiya/odoo-rust-mcp 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-12-02"]
-    y-axis "stars" 13 --> 19
-    line [16, 14, 16, 17, 18, 18]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-11", "2026-11-23", "2026-12-03"]
+    y-axis "stars" 13 --> 20
+    line [16, 14, 16, 17, 18, 19]
 ```
 
-2026-10-30 16 → 2026-12-02 18（+2）
+2026-10-31 16 → 2026-12-03 19（+3）
 
 
 ---

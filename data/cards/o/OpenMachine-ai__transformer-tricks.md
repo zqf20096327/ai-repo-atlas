@@ -1,6 +1,6 @@
 # OpenMachine-ai/transformer-tricks
 
-⭐ 236 · TeX · MIT · 推送 2026-10-12 · [GitHub](https://github.com/OpenMachine-ai/transformer-tricks) · 组织维护
+⭐ 237 · TeX · MIT · 推送 2026-10-12 · [GitHub](https://github.com/OpenMachine-ai/transformer-tricks) · 组织维护
 
 **简化并加速 Transformer 模型的技巧与工具集（PyPI 库）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenMachine-ai/transformer-tricks 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 233 --> 237
-    line [234, 236, 236]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 233 --> 238
+    line [234, 236, 237]
 ```
 
-2026-10-30 234 → 2026-12-02 236（+2）
+2026-10-31 234 → 2026-12-03 237（+3）
 
 
 ---

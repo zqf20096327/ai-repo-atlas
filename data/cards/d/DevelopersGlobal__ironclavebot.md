@@ -1,6 +1,6 @@
 # DevelopersGlobal/ironclavebot
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/DevelopersGlobal/ironclavebot) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的自托管沙箱 AI Agent，单二进制运行**
 
@@ -11,7 +11,7 @@ Go 编写的自托管 AI Agent 工作区：将 Agent 的终端与文件系统操
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

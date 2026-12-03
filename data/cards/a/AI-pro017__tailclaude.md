@@ -1,6 +1,6 @@
 # AI-pro017/tailclaude
 
-⭐ 17 · TypeScript · 推送 2026-10-09 · [GitHub](https://github.com/AI-pro017/tailclaude) · 组织维护
+⭐ 18 · TypeScript · 推送 2026-10-09 · [GitHub](https://github.com/AI-pro017/tailclaude) · 组织维护
 
 **把 Claude Code 发布成浏览器 Web 界面的自托管网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI-pro017/tailclaude 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-10-30 17 → 2026-12-02 17（+0）
+2026-10-31 17 → 2026-12-03 18（+1）
 
 
 ---

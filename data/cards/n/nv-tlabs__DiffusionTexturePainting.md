@@ -1,6 +1,6 @@
 # nv-tlabs/DiffusionTexturePainting
 
-⭐ 126 · Python · NOASSERTION · 推送 2026-01-16 · [GitHub](https://github.com/nv-tlabs/DiffusionTexturePainting) · [官网](https://research.nvidia.com/labs/toronto-ai/DiffusionTexturePainting/) · 组织维护
+⭐ 127 · Python · NOASSERTION · 推送 2026-01-16 · [GitHub](https://github.com/nv-tlabs/DiffusionTexturePainting) · [官网](https://research.nvidia.com/labs/toronto-ai/DiffusionTexturePainting/) · 组织维护
 
 **SIGGRAPH 2024 论文：用扩散模型在 3D 网格表面交互式纹理绘制**
 
@@ -46,12 +46,12 @@ NVIDIA Research 的研究代码（SIGGRAPH 2024）：基于 2D 生成扩散模�
 ```mermaid
 xychart-beta
     title "nv-tlabs/DiffusionTexturePainting 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 125 --> 127
-    line [126, 126]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 125 --> 128
+    line [126, 127]
 ```
 
-2026-10-30 126 → 2026-12-02 126（+0）
+2026-10-31 126 → 2026-12-03 127（+1）
 
 
 ---

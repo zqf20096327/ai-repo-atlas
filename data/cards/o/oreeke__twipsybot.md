@@ -1,6 +1,6 @@
 # oreeke/twipsybot
 
-⭐ 21 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/oreeke/twipsybot) · [官网](https://twipsybot.oreeke.com) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/oreeke/twipsybot) · [官网](https://twipsybot.oreeke.com) · 个人维护
 
 **面向 Misskey 联邦宇宙的插件化 AI 机器人**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "oreeke/twipsybot 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-10-30 21 → 2026-12-02 21（+0）
+2026-10-31 21 → 2026-12-03 21（+0）
 
 
 ---

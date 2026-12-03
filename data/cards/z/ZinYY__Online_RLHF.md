@@ -1,6 +1,6 @@
 # ZinYY/Online_RLHF
 
-⭐ 96 · Python · 推送 2026-10-24 · [GitHub](https://github.com/ZinYY/Online_RLHF) · [官网](https://arxiv.org/abs/2502.07193) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **论文复现的 Online RLHF 训练管线，面向 LLM 后训练研究者**
 

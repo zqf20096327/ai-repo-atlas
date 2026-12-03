@@ -1,6 +1,6 @@
 # burkesquires/python_biologist
 
-⭐ 158 · Gnuplot · 推送 2026-02-05 · [GitHub](https://github.com/burkesquires/python_biologist) · 个人维护
+⭐ 158 · Gnuplot · 推送 2026-12-01 · [GitHub](https://github.com/burkesquires/python_biologist) · 个人维护
 
 **面向生物学家的 Python 教学材料集：Jupyter 笔记本与讲义**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "burkesquires/python_biologist 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-12", "2026-11-16", "2026-11-18", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-12", "2026-11-16", "2026-11-18", "2026-12-03"]
     y-axis "stars" 155 --> 159
     line [157, 156, 157, 158, 158]
 ```
 
-2026-10-30 157 → 2026-12-02 158（+1）
+2026-10-31 157 → 2026-12-03 158（+1）
 
 
 ---

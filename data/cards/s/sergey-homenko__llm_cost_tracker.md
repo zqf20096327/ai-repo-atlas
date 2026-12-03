@@ -1,6 +1,6 @@
 # sergey-homenko/llm_cost_tracker
 
-⭐ 45 · Ruby · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/sergey-homenko/llm_cost_tracker) · [官网](https://rubygems.org/gems/llm_cost_tracker) · 个人维护
+⭐ 45 · Ruby · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/sergey-homenko/llm_cost_tracker) · [官网](https://rubygems.org/gems/llm_cost_tracker) · 个人维护
 
 **Rails 应用的 LLM 支出记账与预算控制 gem**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sergey-homenko/llm_cost_tracker 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-10-30 45 → 2026-12-02 45（+0）
+2026-10-31 45 → 2026-12-03 45（+0）
 
 
 ---

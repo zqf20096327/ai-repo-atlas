@@ -45,12 +45,12 @@ MCP server 与 CLI，把 TickTick、Notion、GitHub、Obsidian、Airtable 等既
 ```mermaid
 xychart-beta
     title "renezander030/agentic-task-system 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-18", "2026-11-25", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-18", "2026-11-25", "2026-12-03"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-10-30 17 → 2026-12-02 19（+2）
+2026-10-31 17 → 2026-12-03 19（+2）
 
 
 ---

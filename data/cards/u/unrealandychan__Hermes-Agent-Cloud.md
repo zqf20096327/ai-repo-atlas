@@ -1,6 +1,6 @@
 # unrealandychan/Hermes-Agent-Cloud
 
-⭐ 30 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/unrealandychan/Hermes-Agent-Cloud) · [官网](https://hermes-easy-deploy.vercel.app) · 个人维护
+⭐ 31 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/unrealandychan/Hermes-Agent-Cloud) · [官网](https://hermes-easy-deploy.vercel.app) · 个人维护
 
 **一条命令将 Hermes Agent 部署到 AWS/Azure/GCP 的 CLI 工具**
 
@@ -45,12 +45,12 @@ Bash + Terraform 编写的部署 CLI：通过向导式或 flags 模式将 Hermes
 ```mermaid
 xychart-beta
     title "unrealandychan/Hermes-Agent-Cloud 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 28 --> 31
-    line [30, 29, 30, 30]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 28 --> 32
+    line [30, 29, 30, 31]
 ```
 
-2026-10-30 30 → 2026-12-02 30（+0）
+2026-10-31 30 → 2026-12-03 31（+1）
 
 
 ---

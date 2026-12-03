@@ -1,6 +1,6 @@
 # cisco-ai-defense/adversarial-hubness-detector
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-03-17 · [GitHub](https://github.com/cisco-ai-defense/adversarial-hubness-detector) · [官网](https://blogs.cisco.com/ai/your-models-memory-has-been-compromised-adversarial-hubness-in-rag-systems) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-03-17 · [GitHub](https://github.com/cisco-ai-defense/adversarial-hubness-detector) · [官网](https://blogs.cisco.com/ai/your-models-memory-has-been-compromised-adversarial-hubness-in-rag-systems) · 组织维护
 
 **检测 RAG/向量库中对抗性枢纽文档的安全扫描器**
 
@@ -45,12 +45,12 @@ Cisco AI Defense 维护的开源安全扫描器，审计向量索引与嵌入，
 ```mermaid
 xychart-beta
     title "cisco-ai-defense/adversarial-hubness-detector 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-10-30 19 → 2026-12-02 19（+0）
+2026-10-31 19 → 2026-12-03 20（+1）
 
 
 ---

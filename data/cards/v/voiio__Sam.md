@@ -1,6 +1,6 @@
 # voiio/Sam
 
-⭐ 11 · Python · BSD-3-Clause · 推送 2026-11-28 · [GitHub](https://github.com/voiio/Sam) · [官网](https://code.voiio.de/Sam/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **部署在 Slack 的 AI 同事机器人，代查资料、发邮件、建 Issue**
 
@@ -11,7 +11,7 @@ Sam 是运行在公司 Slack 工作区内的 AI 机器人：通过网页搜索�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

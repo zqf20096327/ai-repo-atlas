@@ -1,6 +1,6 @@
 # guillaumegay13/fieldflow
 
-⭐ 110 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/guillaumegay13/fieldflow) · [官网](https://fieldflow.dev) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/guillaumegay13/fieldflow) · [官网](https://fieldflow.dev) · 个人维护
 
 **把 OpenAPI 规格的 REST API 转为字段过滤工具并暴露给 MCP 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guillaumegay13/fieldflow 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 109 --> 111
-    line [110, 110]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 109 --> 112
+    line [110, 111]
 ```
 
-2026-10-30 110 → 2026-12-02 110（+0）
+2026-10-31 110 → 2026-12-03 111（+1）
 
 
 ---

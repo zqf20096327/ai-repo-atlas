@@ -1,6 +1,6 @@
 # ultralytics/wave
 
-⭐ 91 · Python · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/wave) · [官网](https://ultralytics.com) · 组织维护
+⭐ 94 · Python · AGPL-3.0 · 推送 2026-08-28 · [GitHub](https://github.com/ultralytics/wave) · [官网](https://ultralytics.com) · 组织维护
 
 **用深度学习读出全波形 ToF 粒子探测器信号的代码库**
 
@@ -45,12 +45,12 @@ Ultralytics WAVE（WAveform Vector Exploitation）提供用深度学习对全波
 ```mermaid
 xychart-beta
     title "ultralytics/wave 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 84 --> 92
-    line [86, 85, 88, 90, 91, 91]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-16", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 84 --> 95
+    line [86, 85, 88, 90, 91, 94]
 ```
 
-2026-10-30 86 → 2026-12-02 91（+5）
+2026-10-31 86 → 2026-12-03 94（+8）
 
 
 ---

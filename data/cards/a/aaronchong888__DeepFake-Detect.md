@@ -1,6 +1,6 @@
 # aaronchong888/DeepFake-Detect
 
-⭐ 164 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/aaronchong888/DeepFake-Detect) · [官网](https://deepfake-detect.com/) · 个人维护
+⭐ 164 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aaronchong888/DeepFake-Detect) · [官网](https://deepfake-detect.com/) · 个人维护
 
 **开源深度伪造检测训练管线：TensorFlow/Keras/EfficientNet**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aaronchong888/DeepFake-Detect 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
     y-axis "stars" 161 --> 165
     line [164, 162, 164, 164]
 ```
 
-2026-10-30 164 → 2026-12-02 164（+0）
+2026-10-31 164 → 2026-12-03 164（+0）
 
 
 ---

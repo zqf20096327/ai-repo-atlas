@@ -1,6 +1,6 @@
 # AetherAI3/agent-browser
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/AetherAI3/agent-browser) · [官网](https://aetherai3.github.io/agent-browser/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 AI agent 的自托管 Chrome：单会话 API 控制+人可实时接管**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

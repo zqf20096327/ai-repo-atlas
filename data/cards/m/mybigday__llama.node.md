@@ -1,6 +1,6 @@
 # mybigday/llama.node
 
-⭐ 23 · C++ · 推送 2026-11-22 · [GitHub](https://github.com/mybigday/llama.node) · 个人维护
+⭐ 23 · C++ · 推送 2026-12-01 · [GitHub](https://github.com/mybigday/llama.node) · 个人维护
 
 **llama.cpp 的 Node.js 绑定，供 Node 与浏览器运行 LLaMA 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mybigday/llama.node 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-10-30 22 → 2026-12-02 23（+1）
+2026-10-31 22 → 2026-12-03 23（+1）
 
 
 ---

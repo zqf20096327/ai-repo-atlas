@@ -1,6 +1,6 @@
 # vllm-project/vllm-gr
 
-⭐ 222 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/vllm-project/vllm-gr) · 组织维护 · 中文 README
+⭐ 228 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vllm-project/vllm-gr) · 组织维护 · 中文 README
 
 **vLLM 的生成式推荐模型推理扩展，产出排序物品ID**
 
@@ -46,13 +46,13 @@ vLLM-GR 是 vLLM 的独立扩展，将 vLLM 从自回归文本生成扩展到生
 
 ```mermaid
 xychart-beta
-    title "vllm-project/vllm-gr 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 129 --> 230
-    line [137, 173, 192, 203, 213, 222]
+    title "vllm-project/vllm-gr 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 128 --> 237
+    line [137, 173, 192, 203, 213, 222, 228]
 ```
 
-2026-11-26 137 → 2026-12-02 222（+85）
+2026-11-26 137 → 2026-12-03 228（+91）
 
 
 ---

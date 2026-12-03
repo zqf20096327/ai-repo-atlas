@@ -1,6 +1,6 @@
 # pmprompt/claude-plugin-product-management
 
-⭐ 60 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/pmprompt/claude-plugin-product-management) · [官网](https://pmprompt.com/claude-product-management-plugin) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/pmprompt/claude-plugin-product-management) · [官网](https://pmprompt.com/claude-product-management-plugin) · 组织维护
 
 **面向产品经理的 Claude 插件：30 个 PM 技能/命令包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "pmprompt/claude-plugin-product-management 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 52 --> 61
-    line [55, 53, 57, 58, 59, 60, 60]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 52 --> 62
+    line [55, 53, 57, 58, 59, 60, 61]
 ```
 
-2026-10-30 55 → 2026-12-02 60（+5）
+2026-10-31 55 → 2026-12-03 61（+6）
 
 
 ---

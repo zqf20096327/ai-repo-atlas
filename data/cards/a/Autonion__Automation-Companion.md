@@ -1,6 +1,6 @@
 # Autonion/Automation-Companion
 
-⭐ 10 · Kotlin · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Autonion/Automation-Companion) · [官网](https://play.google.com/store/apps/details?id=com.autonion.automationcompanion) · 组织维护
+⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Autonion/Automation-Companion) · [官网](https://play.google.com/store/apps/details?id=com.autonion.automationcompanion) · 组织维护
 
 **免 root 的离线优先 Android 自动化应用，支持本地/云端 LLM 驱动任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Autonion/Automation-Companion 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-30 10 → 2026-12-02 10（+0）
+2026-10-31 10 → 2026-12-03 10（+0）
 
 
 ---

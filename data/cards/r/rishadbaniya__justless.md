@@ -1,6 +1,6 @@
 # rishadbaniya/justless
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/rishadbaniya/justless) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/rishadbaniya/justless) · 个人维护
 
 **为编码 agent 压缩工具输出与代码上下文的本地 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rishadbaniya/justless 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 7, 8, 9, 10]
+    title "rishadbaniya/justless 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 3 --> 12
+    line [4, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-11-20 4 → 2026-12-02 10（+6）
+2026-11-20 4 → 2026-12-03 11（+7）
 
 
 ---

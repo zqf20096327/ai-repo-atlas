@@ -1,6 +1,6 @@
 # KennispuntTwente/tidyprompt
 
-⭐ 33 · R · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/KennispuntTwente/tidyprompt) · [官网](https://kennispunttwente.github.io/tidyprompt/) · 组织维护
+⭐ 33 · R · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/KennispuntTwente/tidyprompt) · [官网](https://kennispunttwente.github.io/tidyprompt/) · 组织维护
 
 **R 语言的 LLM 提示词构建与交互逻辑框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KennispuntTwente/tidyprompt 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-12-03"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-10-30 33 → 2026-12-02 33（+0）
+2026-10-31 33 → 2026-12-03 33（+0）
 
 
 ---

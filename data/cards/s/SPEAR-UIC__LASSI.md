@@ -45,13 +45,13 @@ LASSI 用大语言模型在 CUDA 与 OpenMP GPU offload 两种编程模型之间
 
 ```mermaid
 xychart-beta
-    title "SPEAR-UIC/LASSI 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-02"]
+    title "SPEAR-UIC/LASSI 星数(近 3 点)"
+    x-axis ["2026-11-16", "2026-12-02", "2026-12-03"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-16 13 → 2026-12-02 14（+1）
+2026-11-16 13 → 2026-12-03 14（+1）
 
 
 ---

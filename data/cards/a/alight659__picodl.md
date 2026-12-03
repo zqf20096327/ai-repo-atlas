@@ -1,6 +1,6 @@
 # alight659/picodl
 
-⭐ 10 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/alight659/picodl) · [官网](https://picodl.vercel.app) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alight659/picodl) · [官网](https://picodl.vercel.app) · 个人维护
 
 **学习用途的纯 numpy 从零实现深度学习库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alight659/picodl 星数(近 2 点)"
-    x-axis ["2026-10-22", "2026-12-02"]
+    x-axis ["2026-10-22", "2026-12-03"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-22 10 → 2026-12-02 10（+0）
+2026-10-22 10 → 2026-12-03 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # taotaoboom/buaa_machine_learning
 
-⭐ 12 · 推送 2026-03-29 · [GitHub](https://github.com/taotaoboom/buaa_machine_learning) · 个人维护 · 中文 README
+⭐ 13 · 推送 2026-03-29 · [GitHub](https://github.com/taotaoboom/buaa_machine_learning) · 个人维护 · 中文 README
 
 **北航机器学习课程复习资料库：笔记、真题与答案**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "taotaoboom/buaa_machine_learning 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    title "taotaoboom/buaa_machine_learning 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-22 10 → 2026-12-02 12（+2）
+2026-11-22 10 → 2026-12-03 13（+3）
 
 
 ---

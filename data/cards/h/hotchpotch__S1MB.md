@@ -1,6 +1,6 @@
 # hotchpotch/S1MB
 
-⭐ 10 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/hotchpotch/S1MB) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/hotchpotch/S1MB) · 个人维护 · 中文 README
 
 **为 System One 决策模型提供跨 100+ 基准的比较评测**
 
@@ -46,12 +46,12 @@ S1MB 是一个模型评测基准与排行榜项目，用统一输入与指标比
 ```mermaid
 xychart-beta
     title "hotchpotch/S1MB 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-02"]
-    y-axis "stars" 3 --> 11
-    line [6, 7, 4, 9, 10, 10]
+    x-axis ["2026-10-31", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-12", "2026-12-03"]
+    y-axis "stars" 3 --> 12
+    line [6, 7, 4, 9, 10, 11]
 ```
 
-2026-10-30 6 → 2026-12-02 10（+4）
+2026-10-31 6 → 2026-12-03 11（+5）
 
 
 ---

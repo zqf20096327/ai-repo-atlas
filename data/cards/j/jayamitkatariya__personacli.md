@@ -1,6 +1,6 @@
 # jayamitkatariya/personacli
 
-⭐ 29 · TypeScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jayamitkatariya/personacli) · [官网](https://jayamitkatariya.github.io/personacli/) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jayamitkatariya/personacli) · [官网](https://jayamitkatariya.github.io/personacli/) · 个人维护
 
 **本地优先的个人工作区：Markdown 笔记、任务与知文件的 AI 聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jayamitkatariya/personacli 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-02"]
-    y-axis "stars" 23 --> 30
-    line [24, 26, 27, 28, 29, 29]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-16", "2026-11-26", "2026-11-29", "2026-12-03"]
+    y-axis "stars" 23 --> 31
+    line [24, 26, 27, 28, 29, 30]
 ```
 
-2026-10-30 24 → 2026-12-02 29（+5）
+2026-10-31 24 → 2026-12-03 30（+6）
 
 
 ---

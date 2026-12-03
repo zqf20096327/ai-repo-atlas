@@ -1,6 +1,6 @@
 # memwyreai/Memwyre
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/memwyreai/Memwyre) · [官网](https://memwyre.tech) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/memwyreai/Memwyre) · [官网](https://memwyre.tech) · 组织维护
 
 **面向 LLM 与 AI agent 的开源持久记忆基础设施层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "memwyreai/Memwyre 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-02"]
+    title "memwyreai/Memwyre 星数(近 6 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-03"]
     y-axis "stars" 19 --> 35
-    line [32, 33, 34, 27, 20, 22, 22]
+    line [33, 34, 27, 20, 22, 21]
 ```
 
-2026-10-30 32 → 2026-12-02 22（-10）
+2026-10-31 33 → 2026-12-03 21（-12）
 
 
 ---

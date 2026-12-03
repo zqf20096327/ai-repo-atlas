@@ -1,6 +1,6 @@
 # conqueror/mcgill-showcases
 
-⭐ 11 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/conqueror/mcgill-showcases) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/conqueror/mcgill-showcases) · 组织维护
 
 **面向学生的 McGill 机器学习教学项目集（25 个可复现 showcase）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "conqueror/mcgill-showcases 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-10-31", "2026-12-03"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-10-30 11 → 2026-12-02 11（+0）
+2026-10-31 11 → 2026-12-03 12（+1）
 
 
 ---

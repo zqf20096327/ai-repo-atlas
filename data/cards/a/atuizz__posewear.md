@@ -1,6 +1,6 @@
 # atuizz/posewear
 
-⭐ 2,428 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atuizz/posewear) · [官网](https://posewear.pages.dev) · 个人维护 · 中文 README
+⭐ 2,458 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atuizz/posewear) · [官网](https://posewear.pages.dev) · 个人维护 · 中文 README
 
 **给画师与 AI 生图用户的视觉参考库与浏览器画布创作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "atuizz/posewear 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-02"]
-    y-axis "stars" 2372 --> 2433
-    line [2377, 2428]
+    title "atuizz/posewear 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03"]
+    y-axis "stars" 2369 --> 2466
+    line [2377, 2428, 2458]
 ```
 
-2026-11-30 2,377 → 2026-12-02 2,428（+51）
+2026-11-30 2,377 → 2026-12-03 2,458（+81）
 
 
 ---

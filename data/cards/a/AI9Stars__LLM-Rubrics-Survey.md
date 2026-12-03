@@ -1,6 +1,6 @@
 # AI9Stars/LLM-Rubrics-Survey
 
-⭐ 73 · MIT · 推送 2026-07-02 · [GitHub](https://github.com/AI9Stars/LLM-Rubrics-Survey) · [官网](https://arxiv.org/abs/2606.08625v2) · 组织维护 · 中文 README
+⭐ 75 · MIT · 推送 2026-07-02 · [GitHub](https://github.com/AI9Stars/LLM-Rubrics-Survey) · [官网](https://arxiv.org/abs/2606.08625v2) · 组织维护 · 中文 README
 
 **LLM 评测量规（rubrics）综述论文与论文清单仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI9Stars/LLM-Rubrics-Survey 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-10", "2026-11-20", "2026-12-02"]
-    y-axis "stars" 70 --> 74
-    line [71, 72, 73, 73]
+    x-axis ["2026-10-31", "2026-11-10", "2026-11-20", "2026-12-03"]
+    y-axis "stars" 70 --> 76
+    line [71, 72, 73, 75]
 ```
 
-2026-10-30 71 → 2026-12-02 73（+2）
+2026-10-31 71 → 2026-12-03 75（+4）
 
 
 ---

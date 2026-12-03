@@ -1,6 +1,6 @@
 # DevelopersGlobal/ai-agent-skills
 
-⭐ 220 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/DevelopersGlobal/ai-agent-skills) · [官网](https://developersglobal.github.io/ai-agent-skills/) · 组织维护
+⭐ 221 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/DevelopersGlobal/ai-agent-skills) · [官网](https://developersglobal.github.io/ai-agent-skills/) · 组织维护
 
 **面向 AI 编码 agent 的生产级技能提示词清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DevelopersGlobal/ai-agent-skills 星数(近 7 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 212 --> 221
-    line [216, 213, 217, 218, 219, 220, 220]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 212 --> 222
+    line [216, 213, 217, 218, 219, 220, 221]
 ```
 
-2026-10-30 216 → 2026-12-02 220（+4）
+2026-10-31 216 → 2026-12-03 221（+5）
 
 
 ---

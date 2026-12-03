@@ -1,6 +1,6 @@
 # jenly1314/MLKit
 
-⭐ 1,178 · Kotlin · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/jenly1314/MLKit) · [官网](https://jenly1314.github.io/MLKit/) · 个人维护 · 中文 README
+⭐ 1,179 · Kotlin · Apache-2.0 · 推送 2026-06-11 · [GitHub](https://github.com/jenly1314/MLKit) · [官网](https://jenly1314.github.io/MLKit/) · 个人维护 · 中文 README
 
 **Android 端 Google ML Kit 机器视觉功能的封装工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jenly1314/MLKit 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 1175 --> 1179
-    line [1176, 1177, 1178, 1177, 1178, 1178]
+    x-axis ["2026-10-31", "2026-11-08", "2026-11-15", "2026-11-21", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 1175 --> 1180
+    line [1176, 1177, 1178, 1177, 1178, 1179]
 ```
 
-2026-10-30 1,176 → 2026-12-02 1,178（+2）
+2026-10-31 1,176 → 2026-12-03 1,179（+3）
 
 
 ---

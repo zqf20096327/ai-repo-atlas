@@ -1,6 +1,6 @@
 # sdsds222/Unitale
 
-⭐ 244 · HTML · MIT · 推送 2026-07-05 · [GitHub](https://github.com/sdsds222/Unitale) · [官网](https://www.bilibili.com/video/BV1AkzLB7E8M/?spm_id_from=333.1387.homepage.video_card.click) · 个人维护 · 中文 README
+⭐ 245 · HTML · MIT · 推送 2026-07-05 · [GitHub](https://github.com/sdsds222/Unitale) · [官网](https://www.bilibili.com/video/BV1AkzLB7E8M/?spm_id_from=333.1387.homepage.video_card.click) · 个人维护 · 中文 README
 
 **浏览器内一键生成多角色有声书的 AI 工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sdsds222/Unitale 星数(近 9 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-29", "2026-11-30", "2026-12-02"]
-    y-axis "stars" 235 --> 245
-    line [237, 238, 236, 240, 241, 242, 243, 244, 244]
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-14", "2026-11-29", "2026-11-30", "2026-12-03"]
+    y-axis "stars" 235 --> 246
+    line [237, 238, 236, 240, 241, 242, 243, 244, 245]
 ```
 
-2026-10-30 237 → 2026-12-02 244（+7）
+2026-10-31 237 → 2026-12-03 245（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # bold84/cot_proxy
 
-⭐ 50 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/bold84/cot_proxy) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/bold84/cot_proxy) · 个人维护
 
 **LLM API 代理：按模型定制参数、自动切换思考模式并过滤 think 标签**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bold84/cot_proxy 星数(近 2 点)"
-    x-axis ["2026-11-02", "2026-12-02"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-02", "2026-12-03"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-02 50 → 2026-12-02 50（+0）
+2026-11-02 50 → 2026-12-03 51（+1）
 
 
 ---

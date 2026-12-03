@@ -1,6 +1,6 @@
 # aristoapp/hermes-membase
 
-⭐ 12 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/aristoapp/hermes-membase) · [官网](https://docs.membase.so/connectors/hermes) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/aristoapp/hermes-membase) · [官网](https://docs.membase.so/connectors/hermes) · 组织维护
 
 **为 Hermes Agent 提供跨会话持久记忆的插件**
 
@@ -46,12 +46,12 @@ Membase 官方 Hermes 插件，为 Hermes Agent 提供跨会话的长期记忆�
 ```mermaid
 xychart-beta
     title "aristoapp/hermes-membase 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-10-30 11 → 2026-12-02 12（+1）
+2026-10-31 11 → 2026-12-03 13（+2）
 
 
 ---

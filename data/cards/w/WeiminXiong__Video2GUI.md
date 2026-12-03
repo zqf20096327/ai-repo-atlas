@@ -43,13 +43,13 @@ ICML 2026 论文 Video2GUI 的代码与数据仓库：提出三阶段全自动�
 
 ```mermaid
 xychart-beta
-    title "WeiminXiong/Video2GUI 星数(近 2 点)"
-    x-axis ["2026-10-30", "2026-12-02"]
+    title "WeiminXiong/Video2GUI 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-02", "2026-12-03"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-10-30 40 → 2026-12-02 41（+1）
+2026-10-31 40 → 2026-12-03 41（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sider-ai/wandesk
 
-⭐ 75 · TypeScript · ISC · 推送 2026-10-13 · [GitHub](https://github.com/Sider-ai/wandesk) · [官网](https://wandesk.ai) · 组织维护 · 中文 README
+⭐ 75 · TypeScript · ISC · 推送 2026-12-01 · [GitHub](https://github.com/Sider-ai/wandesk) · [官网](https://wandesk.ai) · 组织维护 · 中文 README
 
 **开源 AI 桌面：内置 agent 按描述生成 Worker 应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sider-ai/wandesk 星数(近 6 点)"
-    x-axis ["2026-10-30", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-02"]
+    title "Sider-ai/wandesk 星数(近 7 点)"
+    x-axis ["2026-10-31", "2026-11-14", "2026-11-18", "2026-11-20", "2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 69 --> 76
-    line [70, 71, 70, 73, 74, 75]
+    line [70, 71, 70, 73, 74, 75, 75]
 ```
 
-2026-10-30 70 → 2026-12-02 75（+5）
+2026-10-31 70 → 2026-12-03 75（+5）
 
 
 ---

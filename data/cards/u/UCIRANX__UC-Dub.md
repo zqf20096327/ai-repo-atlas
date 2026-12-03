@@ -1,6 +1,6 @@
 # UCIRANX/UC-Dub
 
-⭐ 6 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/UCIRANX/UC-Dub) · [官网](https://t.me/UCIRANIR) · 个人维护
+⭐ 8 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/UCIRANX/UC-Dub) · [官网](https://t.me/UCIRANIR) · 个人维护
 
 **安卓端 Gemini Live 实时翻译配音：手机内音频配波斯语字幕**
 
@@ -45,12 +45,12 @@ Android 应用（Kotlin）：通过 AudioPlaybackCapture 捕获手机内正在�
 ```mermaid
 xychart-beta
     title "UCIRANX/UC-Dub 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-02"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-11-14", "2026-11-16", "2026-12-03"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 8]
 ```
 
-2026-11-14 5 → 2026-12-02 6（+1）
+2026-11-14 5 → 2026-12-03 8（+3）
 
 
 ---

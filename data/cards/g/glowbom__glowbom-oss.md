@@ -1,6 +1,6 @@
 # glowbom/glowbom-oss
 
-⭐ 162 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/glowbom/glowbom-oss) · [官网](https://glowbom.com) · 组织维护
+⭐ 162 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/glowbom/glowbom-oss) · [官网](https://glowbom.com) · 组织维护
 
 **本地运行编码代理的开源后端、CLI 与浏览器界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "glowbom/glowbom-oss 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-03"]
     y-axis "stars" 161 --> 165
     line [164, 162, 162]
 ```
 
-2026-10-30 164 → 2026-12-02 162（-2）
+2026-10-31 164 → 2026-12-03 162（-2）
 
 
 ---

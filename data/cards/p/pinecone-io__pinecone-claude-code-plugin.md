@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pinecone-io/pinecone-claude-code-plugin 星数(近 3 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-02"]
+    title "pinecone-io/pinecone-claude-code-plugin 星数(近 4 点)"
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-02", "2026-12-03"]
     y-axis "stars" 67 --> 70
-    line [69, 68, 69]
+    line [69, 68, 69, 69]
 ```
 
-2026-10-30 69 → 2026-12-02 69（+0）
+2026-10-31 69 → 2026-12-03 69（+0）
 
 
 ---

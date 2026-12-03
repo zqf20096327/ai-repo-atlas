@@ -1,6 +1,6 @@
 # tensorflow/neural-structured-learning
 
-⭐ 1,014 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/tensorflow/neural-structured-learning) · [官网](https://www.tensorflow.org/neural_structured_learning) · 组织维护
+⭐ 1,015 · Python · Apache-2.0 · 推送 2026-10-05 · [GitHub](https://github.com/tensorflow/neural-structured-learning) · [官网](https://www.tensorflow.org/neural_structured_learning) · 组织维护
 
 **给开发者的 TensorFlow 结构化信号训练框架（图学习+对抗学习）**
 
@@ -46,12 +46,12 @@ Neural Structured Learning（NSL）是 TensorFlow 下的训练框架，供开发
 ```mermaid
 xychart-beta
     title "tensorflow/neural-structured-learning 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-13", "2026-11-26", "2026-12-02"]
-    y-axis "stars" 1011 --> 1015
-    line [1012, 1013, 1014, 1014]
+    x-axis ["2026-10-31", "2026-11-13", "2026-11-26", "2026-12-03"]
+    y-axis "stars" 1011 --> 1016
+    line [1012, 1013, 1014, 1015]
 ```
 
-2026-10-30 1,012 → 2026-12-02 1,014（+2）
+2026-10-31 1,012 → 2026-12-03 1,015（+3）
 
 
 ---

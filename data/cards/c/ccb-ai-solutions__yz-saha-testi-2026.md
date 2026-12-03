@@ -1,6 +1,6 @@
 # ccb-ai-solutions/yz-saha-testi-2026
 
-⭐ 6 · HTML · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/ccb-ai-solutions/yz-saha-testi-2026) · [官网](https://ccb-ai.com) · 组织维护
+⭐ 6 · HTML · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ccb-ai-solutions/yz-saha-testi-2026) · [官网](https://ccb-ai.com) · 组织维护
 
 **14个开源语言模型在土耳其语企业任务上的基准测试报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ccb-ai-solutions/yz-saha-testi-2026 星数(近 3 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-12-02"]
+    x-axis ["2026-11-02", "2026-11-08", "2026-12-03"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-11-02 5 → 2026-12-02 6（+1）
+2026-11-02 5 → 2026-12-03 6（+1）
 
 
 ---

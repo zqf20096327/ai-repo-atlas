@@ -1,6 +1,6 @@
 # tesfayevillanueva39008/whisperkit-coreml-portable
 
-⭐ 203 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/tesfayevillanueva39008/whisperkit-coreml-portable) · 个人维护
+⭐ 197 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/tesfayevillanueva39008/whisperkit-coreml-portable) · 个人维护
 
 **Windows 免安装整合包：捆绑 CUDA/量化运行时的本地生成工作室**
 
@@ -39,6 +39,18 @@
 
 > L13: **whisperkit-coreml** is a pre-configured, self-contained Windows 10/11 (`x86_64`) distribution bundled with CUDA 1
 > L21: - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tesfayevillanueva39008/whisperkit-coreml-portable 星数(近 2 点)"
+    x-axis ["2026-12-02", "2026-12-03"]
+    y-axis "stars" 196 --> 204
+    line [203, 197]
+```
+
+2026-12-02 203 → 2026-12-03 197（-6）
 
 
 ---

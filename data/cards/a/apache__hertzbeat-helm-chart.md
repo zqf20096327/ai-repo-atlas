@@ -1,6 +1,6 @@
 # apache/hertzbeat-helm-chart
 
-⭐ 10 · Go Template · Apache-2.0 · 推送 2026-08-17 · [GitHub](https://github.com/apache/hertzbeat-helm-chart) · [官网](https://hertzbeat.apache.org/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Helm Chart：在 Kubernetes 集群部署 HertzBeat 实时监控系统**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

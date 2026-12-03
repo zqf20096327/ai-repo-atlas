@@ -1,6 +1,6 @@
 # chengyuchen1037/Arena-Agents
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/chengyuchen1037/Arena-Agents) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/chengyuchen1037/Arena-Agents) · 个人维护 · 中文 README
 
 **AI 狼人杀多智能体博弈沙盒：LLM 玩家与主持人对局社交推理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chengyuchen1037/Arena-Agents 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-02"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-03"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-02 3（+0）
+2026-11-26 3 → 2026-12-03 4（+1）
 
 
 ---

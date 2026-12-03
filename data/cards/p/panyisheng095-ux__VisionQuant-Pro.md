@@ -1,6 +1,6 @@
 # panyisheng095-ux/VisionQuant-Pro
 
-⭐ 142 · Python · MIT · 推送 2026-02-27 · [GitHub](https://github.com/panyisheng095-ux/VisionQuant-Pro) · 个人维护 · 中文 README
+⭐ 143 · Python · MIT · 推送 2026-02-27 · [GitHub](https://github.com/panyisheng095-ux/VisionQuant-Pro) · 个人维护 · 中文 README
 
 **给量化研究者：用视觉模型学习K线形态并做因子验证回测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "panyisheng095-ux/VisionQuant-Pro 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-12-02"]
-    y-axis "stars" 140 --> 143
-    line [142, 141, 142, 142]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-03"]
+    y-axis "stars" 140 --> 144
+    line [142, 141, 142, 143]
 ```
 
-2026-10-30 142 → 2026-12-02 142（+0）
+2026-10-31 142 → 2026-12-03 143（+1）
 
 
 ---

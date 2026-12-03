@@ -1,6 +1,6 @@
 # lechmazur/sycophancy
 
-⭐ 72 · 推送 2026-08-06 · [GitHub](https://github.com/lechmazur/sycophancy) · 个人维护
+⭐ 73 · 推送 2026-08-06 · [GitHub](https://github.com/lechmazur/sycophancy) · 个人维护
 
 **测量 LLM 迎合倾向的基准与排行榜：同案反视角矛盾检测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lechmazur/sycophancy 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-02"]
-    y-axis "stars" 67 --> 73
-    line [71, 68, 71, 72, 72]
+    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-25", "2026-12-03"]
+    y-axis "stars" 67 --> 74
+    line [71, 68, 71, 72, 73]
 ```
 
-2026-10-30 71 → 2026-12-02 72（+1）
+2026-10-31 71 → 2026-12-03 73（+2）
 
 
 ---

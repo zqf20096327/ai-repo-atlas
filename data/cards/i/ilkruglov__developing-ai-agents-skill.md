@@ -1,6 +1,6 @@
 # ilkruglov/developing-ai-agents-skill
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/ilkruglov/developing-ai-agents-skill) · 个人维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/ilkruglov/developing-ai-agents-skill) · 个人维护
 
 **基于 Bojie Li 著作的 AI 代理设计/调试/评测技能插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ilkruglov/developing-ai-agents-skill 星数(近 11 点)"
-    x-axis ["2026-10-30", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-27", "2026-12-02"]
+    title "ilkruglov/developing-ai-agents-skill 星数(近 12 点)"
+    x-axis ["2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-11", "2026-11-16", "2026-11-19", "2026-11-27", "2026-12-02", "2026-12-03"]
     y-axis "stars" 25 --> 57
-    line [42, 43, 45, 27, 48, 49, 51, 52, 53, 54, 55]
+    line [42, 43, 45, 27, 48, 49, 51, 52, 53, 54, 55, 55]
 ```
 
-2026-10-30 42 → 2026-12-02 55（+13）
+2026-10-31 42 → 2026-12-03 55（+13）
 
 
 ---
