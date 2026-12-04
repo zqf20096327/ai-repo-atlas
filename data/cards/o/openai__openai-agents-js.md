@@ -2,9 +2,9 @@
 
 ⭐ 4,057 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/openai/openai-agents-js) · [官网](https://openai.github.io/openai-agents-js/) · 组织维护
 
-**OpenAI 官方的 JS/TS 多 Agent 与语音 Agent 开发框架**
+**JS/TS 多智能体工作流与语音智能体开发框架**
 
-OpenAI 维护的 JavaScript/TypeScript Agent 开发框架，声明 provider-agnostic，支持 OpenAI API 及其他提供商。核心概念包括：带指令/工具/护栏/交接的 Agent、绑定文件系统工作区的沙箱 Agent（macOS/Linux 用 UnixLocalSandboxClient，Windows 用 DockerSandboxClient）、面向语音的低延迟 Realtime Agent，以及工具调用（函数/MCP/托管工具）、护栏、Human-in-the-loop、会话历史与内置 Tracing。运行环境需 Node.js 22+、Deno 或 Bun，Cloudflare Workers 为实验性支持。文本与沙箱 Agent 需设置 OPENAI_API_KEY，浏览器端 Realtime Agent 需服务端签发临时 token。
+OpenAI 官方的 JavaScript/TypeScript Agents SDK，用于构建多智能体工作流与语音智能体。核心概念包括：配置了指令、工具、护栏与交接的 Agent；带文件系统沙箱环境的长任务 Sandbox Agent；面向浏览器低延迟口语交互的 Realtime Agent；以及工具调用（函数/MCP/托管工具）、输入输出校验、人在环、会话历史管理与内置 tracing 追踪调试。声明为 provider-agnostic，支持 OpenAI API 及其他提供方。运行环境要求 Node.js 22+、Deno 或 Bun；文本与沙箱智能体需设置 OPENAI_API_KEY。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ OpenAI 维护的 JavaScript/TypeScript Agent 开发框架，声明 provider-agno
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent/沙箱 Agent/Realtime Agent 三类 Agent 抽象
-- 工具调用支持函数、MCP 与托管工具
-- 内置护栏、Human-in-the-loop、会话管理与 Tracing
-- 声明 provider-agnostic，支持 OpenAI API 及更多提供商
+- 多智能体工作流：Agent 间以工具/Handoffs 方式委托任务
+- 内置 tracing 追踪与调试 UI
+- Sandbox Agent 提供文件系统沙箱（macOS/Linux 本地、Windows 走 Docker）
+- Realtime Agent 支持浏览器端低延迟语音交互
 
 ## 适用场景
 
-- 用 TypeScript 构建 LLM 多 Agent 工作流
-- 开发带文件系统沙箱与命令执行的长时间任务 Agent
-- 在浏览器中构建低延迟语音交互 Agent
+- 在 Node.js/Deno/Bun 应用中编排多智能体协作流程
+- 构建浏览器端实时语音对话智能体
+- 需要长任务沙箱执行与工作区状态的智能体工作流
+- 对智能体运行做追踪、调试与优化
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows in JavaScript/TypeS
-> L13: 1. **Realtime Agents**: Low-latency agents for spoken interactions, with tools, guardrails, handoffs, and conversat
+> L15: 1. **Tools**: Various Tools let agents take actions (functions, MCP, hosted tools)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `00544b3accdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `16272642b1f3` · [字段定义](../../DATASET.md)*

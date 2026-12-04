@@ -2,9 +2,9 @@
 
 ⭐ 822 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/chenxiachan/thoughtdag) · [官网](https://chenxiachan.github.io/thoughtdag/) · 个人维护 · 中文 README
 
-**无限画布：LLM 对话生长为可编辑的思考图谱**
+**把 LLM 对话组织为可编辑上下文图的无限画布应用**
 
-ThoughtDAG 是一个开源 AI 画布，把每轮对话交换变成节点，通过连线（wires）决定哪些对话路径进入下一轮模型上下文；支持分支侧问、从 PDF/图片/网页段落提问并保留来源、预览请求后再发送。可作为 macOS/Windows/Linux 桌面应用、DeepSeek Harness 插件、CLI 与只读 MCP 运行，可打开本地 Claude Code/Codex 等会话为图谱；附带上下文测量研究报告与方法脚本，本地数据存储在用户机器上。
+桌面/插件形式的 AI 画布工具：每次对话交换成为节点，连线决定哪些对话路径进入下一轮模型上下文，可在发送前预览请求内容；支持从答案、PDF、图片或网页的段落分支提问。可打开本地 Claude Code、Codex、DeepSeek Harness、Pi 会话为图，recall 机制将相关历史讨论引入问题。数据本地保存，远程模型调用按配置的 provider 计费，也支持本地端点。研究部分公开了上下文测量的方法与数据。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ ThoughtDAG 是一个开源 AI 画布，把每轮对话交换变成节点，通�
 
 ## 能力要点
 
-- 连线即上下文：可断开/连接对话路径并预览发给模型的请求
-- 从答案段落、PDF、图片、网页提问并裁剪为带来源的节点
-- 打开本地 Claude Code、Codex、DeepSeek Harness、Pi 会话为图谱
-- 浏览器示例画布无需 API key 即可打开
+- 连线即上下文：连接/断开对话路径决定模型下一轮读取的内容
+- 可从答案、PDF、图片或网页片段分支提问并保留来源
+- 打开本地 Claude Code/Codex/DeepSeek Harness/Pi 会话为图，含 recall 与可选 Jev 排序层
+- 提供桌面应用、DeepSeek Harness 插件、CLI 与只读 MCP 四种使用方式
 
 ## 适用场景
 
-- 在同一画布上并行推进多条探究线索并控制各自延续
-- 审计并编辑一次提问实际使用的上下文材料
-- 以图谱形式回顾和续接此前的 agent 会话记录
+- 在同一画布上并行推进多条问题线索并控制各线索是否延续
+- 从长文档/网页片段发起提问而不打断主对话
+- 把历史 agent 会话可视化为图并复用其中的讨论
+- 检查并编辑每次请求实际使用的来源材料
 
 ## 场景标签
 
-`知识库管理` `知识图谱` · 领域:知识与检索
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **An open-source AI canvas that makes model context visible, editable and testable.**
+> L7: Each exchange becomes a node. **Wires are the context.**
 > L22: - **Edit the context.** Wires decide which conversation paths reach the next question. Disconnect a path and its no
-> L64: Canvases, documents and the history index stay on your machine. Remote model calls send the relevant content to the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `aa41bc3bef12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6589ae545276` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 859 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
 
-**为 Hermes Agent 提供无损记忆的本地上下文引擎插件**
+**为 Hermes Agent 提供本地无损记忆的上下文引擎插件**
 
-以 Hermes 插件形式安装的上下文引擎，用插件本地 SQLite 存储（含 FTS 元数据）保留每轮原始消息，替代一次性压缩：旧上下文折叠为深度感知的摘要节点并组成层级 DAG，活动提示由系统提示、高价值摘要与受保护新鲜尾部组装；提供 13 个默认召回工具（如 lcm_recall、lcm_grep、lcm_status）供 agent 搜索与展开被压缩内容。默认本地配置无需 API key，语义检索默认用进程内 FastEmbed，可选 Voyage、OpenAI 兼容或 Ollama 后端。要求 Hermes ≥ 0.21.3。
+以 Hermes 插件形式安装的上下文引擎，用 SQLite 存储保留每一轮原始消息，将旧上下文压缩为层级式摘要 DAG，并提供 lcm_recall、lcm_grep 等多个召回工具让 agent 按需检索被压缩的内容，而非依赖一次性摘要。默认本地运行无需 API key；可选接入云嵌入与 Voyage 重排。支持敏感信息脱敏、会话过滤、大负载外置与诊断命令。要求 Hermes ≥ 0.21.3，v0.24.0 起重命名为 hermes-lcm-x/lcm-x，属破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SQLite 原始消息存储 + 层级摘要 DAG 的无损上下文机制
-- 13 个默认召回工具支持分页检索，不淹没主提示
-- 敏感模式脱敏、会话忽略、大负载外部化等控制项
-- 默认本地 FastEmbed 语义检索，可选 Voyage/OpenAI 兼容/Ollama
+- SQLite+FTS 本地存储保留原始消息，摘要 DAG 保留来源谱系
+- 16 个可声明的 agent 工具用于检索、展开与诊断压缩内容
+- 内置 FastEmbed 本地嵌入，可选 Voyage/OpenAI 兼容/Ollama 语义检索
+- 敏感模式脱敏、会话 glob 过滤、大负载外置等控制项
 
 ## 适用场景
 
-- 长会话中让 agent 随时检索被压缩的原始对话细节
-- 保持 Hermes Agent 提示长度有界但不丢失历史轮次
-- 对存储内容做敏感信息脱敏与会话过滤
+- 长时间使用 Hermes Agent 时保留完整会话历史供检索
+- 让 agent 在上下文压缩后仍能找回精确的早期细节
+- 通过工具查询会话运行状态与存储健康状况
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 
 > L3: Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent
 > L80: LCM-X replaces one-shot active-context compression with a SQLite-backed,
-> L82: messages, and gives the agent tools to recover exact detail after compaction.
-> L110: Hermes Agent's built-in compressor is a practical continuity layer: when the
+> L121: 1. **Persists messages** in a plugin-local SQLite store with FTS metadata.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `ba50f9d6b384` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `8c4c91869bb3` · [字段定义](../../DATASET.md)*

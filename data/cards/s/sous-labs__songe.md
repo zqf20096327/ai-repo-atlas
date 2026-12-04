@@ -2,9 +2,9 @@
 
 ⭐ 1,258 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/sous-labs/songe) · [官网](https://souslabs.ai/songe) · 组织维护
 
-**利用空闲算力在本地微调你自己模型的训练引擎**
+**利用闲置 GPU 在本地微调你本地模型的训练引擎**
 
-Songe 以 OpenAI 兼容代理的形式位于本地 agent 与本地模型服务之间，记录对话；在 agent 空闲时从对话中提取教训、生成练习场景，通过 on-policy 自蒸馏训练 LoRA 适配器，新版本仅在自身对话检验优于现版本时启用。支持 Quick Dream（改写指令）与 Deep Dream（训练适配器）两种模式，可一键回滚。可选的 Frontier distillation 通过 OpenAI 兼容 API 或 Claude Code/Codex 登录调用云模型写参考答案与评审，默认关闭、有夜间预算上限、密钥脱敏。无 GPU 时仅代理与记录、不训练。
+Songe 以 OpenAI 兼容代理形式部署在 agent 与本地模型服务之间，记录对话并从中提取教训；在 agent 空闲时用自蒸馏训练 LoRA 适配器，新版本经自有对话检验胜出后才启用，可一键回退。支持 Quick Dream（把偏好写入指令）与 Deep Dream（真正训练）两种模式；可选 Frontier distillation 调用云端模型辅助训练，默认关闭、设夜间预算、密钥脱敏。无 GPU 时仅代理与记录不训练。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Songe 以 OpenAI 兼容代理的形式位于本地 agent 与本地模型服务�
 
 ## 能力要点
 
-- OpenAI 兼容代理记录 agent 对话，空闲时训练 LoRA 适配器
-- 自蒸馏训练流水线：教训→练习场景→训练→自检→仅在更优时启用
-- 支持 vLLM/llama.cpp/mlx-lm 加载适配器，LM Studio/Ollama 获取合并副本
-- 可选 Frontier distillation：云模型辅助训练，默认关闭且限额
+- OpenAI 兼容代理记录 agent 对话，空闲时段训练 LoRA
+- 自蒸馏流程：教训→练习场景→训练→自检→仅在更优时启用
+- 支持 vLLM/llama.cpp/mlx-lm 旁载适配器，LM Studio/Ollama 载入合并副本
+- X-Songe-Learn 头与 #nolearn 标记可让对话不被记录
 
 ## 适用场景
 
-- 让本地代码 agent 在夜间空闲时段自动从我的纠错中学习
-- 训练后用我自己的对话检验新版本并随时回滚
-- 为接入 vLLM 或 llama.cpp 的本地模型持续产出 LoRA 适配器
+- 让 coding agent 在夜间用闲置算力学习我的纠正与偏好
+- 为本地模型持续微调 LoRA 而不上传任何对话
+- 在 LM Studio/vLLM 等本地服务旁无损试用新版本
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Songe 以 OpenAI 兼容代理的形式位于本地 agent 与本地模型服务�
 
 ## 证据(README 行号)
 
-> L25: Songe is a training engine for the model you already run locally. It sits
-> L30: than the version in use. vLLM, llama.cpp and mlx-lm load the adapter beside
-> L121: |Agents|opencode and pi (set up for you); any OpenAI-compatible tool|opencode, pi|
+> L31: Songe is a training engine for the model you already run locally. It sits
+> L33: records what happened. While the agent is idle, it fine-tunes a LoRA adapter
+> L36: than the version in use. vLLM, llama.cpp and mlx-lm load the adapter beside
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `fe4a287bb1b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `93af636ef3dd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 6,633 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**去除自生成图像/视频/音频 AI 水印与溯源元数据的 Python 库**
+**去除自有图像/视频/音频中 AI 水印与溯源元数据的 CLI 工具**
 
-面向用户自生成内容的 AI 溯源标记清理工具，提供 Python 库、CLI 与 agent skill 三种形态。功能覆盖：可见水印检测与移除（识别 Gemini、Sora、Veo、Seedance 等 23 种视频标记）、C2PA/EXIF/XMP/IPTC 元数据剥离、兼容公共模型的水印处理（SynthID 签名读取、VideoSeal/AudioSeal 检测）、以及通过扩散重生成破坏不可见水印（需 CUDA）。按功能拆分多个 pip extras 安装，官方托管服务 raiw.cc 提供部分免费与付费档位。声明仅限对自有内容的合法使用。
+面向用户自生成内容的 AI 溯源标记清理工具，提供 Python 库、CLI 与 agent skill 三种形态。功能覆盖可见水印移除（Gemini 星标及 Sora、Veo、Seedance、豆包等视频标记）、C2PA/EXIF/XMP/IPTC 元数据剥离、兼容公开音频水印清理，以及可选的扩散重建破坏不可见水印（需 CUDA）。按功能拆分为多个 extras 安装，含 10 供应商像素来源分类器。作者声明仅限自有内容合法使用，并提示部分地区限制移除 AI 标签。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 识别 23 种可见 AI 视频标记（Sora、Veo、Seedance、Kling 等）并支持选择性 GOP 流拷贝清理
-- 读取 C2PA/EXIF/XMP 及 TC260 AIGC 标签等 AI 溯源元数据
-- 提供音频水印识别（AudioSeal/WavMark/SilentCipher 等多 scheme）与清理
-- 以 agent skill 形式安装到 Claude Code、Codex、Cursor 等 agent
+- 图像/视频/音频的可见水印、不可见水印、AI 元数据三类清理
+- C2PA、EXIF、XMP、IPTC 及 TC260 AIGC 标签识别与剥离
+- 基于 SynthID、C2PA 等公开溯源格式的 identify 检测
+- uv tool install 分模块 extras 安装，并提供 agent skill
 
 ## 适用场景
 
-- 清理自己生成的图片中的 Gemini 可见水印与元数据
-- 批量检查视频文件的 AI 溯源标记与 AIGC 元数据
-- 识别音频中的公共模型水印并验证输出文件
+- 清理自己用 Gemini/Sora 等生成的图片上的可见水印
+- 剥离自生成视频文件中的 AI 溯源元数据
+- 检测并处理自生成音频中的兼容公开水印
 
 ## 场景标签
 
@@ -37,10 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Remove AI provenance marks from images, video, and audio you generated yourself:
-> L5: - known visible labels such as the Google Gemini sparkle watermark and vendor text marks;
-> L8: - C2PA, EXIF, XMP, IPTC, and related AI metadata.
-> L73: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
+> L15: uv tool install "remove-ai-watermarks[visible]"   # CLI for visible marks and metadata
+> L104: |Metadata inspection and stripping|`remove-ai-watermarks`|
+> L115: |Invisible image removal (needs CUDA)|`remove-ai-watermarks[qwen-zimage]`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `f727a0e4844d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b78220a7f87c` · [字段定义](../../DATASET.md)*

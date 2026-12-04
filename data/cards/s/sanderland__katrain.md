@@ -2,9 +2,9 @@
 
 ⭐ 2,562 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/sanderland/katrain) · 个人维护
 
-**围棋训练桌面应用：用 KataGo 分析对局并陪练**
+**借助 KataGo AI 分析与反馈训练围棋水平的桌面工具**
 
-基于 Kivy 的围棋（Baduk）学习与对弈工具，内置 KataGo 分析引擎与 b10c384h6nbt transformer 模型，Windows/Linux/macOS 开箱即用。功能包括复盘对局按目数损失标注失误、教学对局自动悔棋、多种校准段位与风格化 AI 对手（Human-like、Historical Pro、KataJigo 等）、变着探索与深入分析、死活题求解、生成聚焦失误的 SGF 复盘。可切换模型与 KataGo 二进制（CUDA/TensorRT/ROCm/ONNX），也可覆盖引擎启动命令连接远程服务器。提供 Windows/macOS 安装包，并支持 pipx/PyPI 与 brew 安装。
+KaTrain 是一个围棋分析与对弈训练工具，接入 KataGo 引擎提供 AI 反馈：复盘找出失分最多的着法、与多种弱化版 AI 对弈并获得即时错误标记、自动生成聚焦错误的 SGF 复盘。程序内置 Windows/Linux/macOS 可用的 KataGo 二进制与默认模型，可在应用内下载替换模型与引擎版本（含支持多 GPU 的配置说明）。界面使用 Kivy，提供 10 种语言，含教学对局模式与详细分析面板。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 复盘按目数损失标注每手失误并生成 SGF 复盘
-- 多种校准段位与风格的 AI 对手（含 KataGo 全强度、Human-like 人类模型）
-- 内置 KataGo（OpenCL/Metal 后端）与 transformer 模型，可下载切换不同后端二进制
-- 分析模式支持深度分析、期望领地、死活题框定与连续分析
+- 着法即时反馈：用颜色与圆点大小标示失分幅度及是否被惩罚
+- 多种内置 AI 对手（全强度 KataGo、定级 Bot、Human-like/历史职业等）
+- 分析面板支持候选着法评估、领域选择、死活题框选、连续分析
+- 内置 KataGo 引擎与模型，应用内下载更换模型/引擎版本
 
 ## 适用场景
 
-- 复盘自己的棋局，找出目数损失最大的失误
-- 与不同段位、不同风格的 AI 对弈并即时获得反馈
-- 做死活题和定式局部分析
-- 给初学者上课用的教学对局（坏棋自动悔棋重下）
+- 复盘自己的对局，找出失分最多的坏棋
+- 与不同棋力、不同风格的 AI 对弈练习
+- 做死活题和定式研究时借助引擎分析
+- 生成带错误标注的 SGF 给学生讲解
 
 ## 场景标签
 
- · 领域:游戏/棋类训练工具
+ · 领域:游戏/体育训练
 
 ## 证据(README 行号)
 
 > L9: KaTrain is a tool for analyzing games and playing go with AI feedback from KataGo:
-> L49: KaTrain comes pre-packaged with a working KataGo for Windows, Linux and Mac (OpenCL, except on Apple Silicon where 
+> L42: * Alternatively use `pipx install katrain` to install the latest version from PyPI on any 64-bit OS in an isolated 
+> L91:  * **KataGo** is full KataGo, above professional level. The analysis and feedback given is always based on this ful
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `ae6fc51d9bfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6d8815d81581` · [字段定义](../../DATASET.md)*

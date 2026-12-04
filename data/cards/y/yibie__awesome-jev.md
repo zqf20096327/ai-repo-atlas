@@ -2,9 +2,9 @@
 
 ⭐ 2,667 · Python · 推送 2026-12-01 · [GitHub](https://github.com/yibie/awesome-jev) · 个人维护
 
-**Jev 类型化决策模型的应用项目与讨论清单**
+**收录基于 Jev 类型化决策模型构建的项目与实践的清单**
 
-收录基于 TypeSafe AI 的 Jev（System One 类型化决策模型）构建的公开项目与实践的 awesome 清单。Jev 接收非结构化状态加类型化问题，返回带置信度的选择、评分或布尔决策。清单按 16 个类别组织条目（分类路由、验证护栏、评分排序、Agent 决策等），覆盖各行业决策模式；条目须公开可引用且确实使用 Jev，并明确声明收录不代表质量背书，提醒对批量提交项目保持审慎。
+awesome 型策展清单，聚合公开可引用的、真实使用 TypeSafe AI 的 Jev 模型做类型化决策的项目、集成与讨论。Jev 接收非结构化状态加类型化问题，返回带置信度的选择、评分或布尔值，用作分类、路由、评分、验证与 agent 护栏的决策层。条目按 16 个类别组织，并按目标编程 agent（Claude Code/Codex/Pi 等）提供交叉索引。清单仅核验收录规则，不审查代码质量、安全或成熟度，并提示对同日批量提交项目保持谨慎。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 16 个应用类别组织条目，覆盖分类、路由、评分、护栏等决策场景
-- 收录规则要求条目公开可引用且真实使用 Jev 做类型化决策
-- 明确声明收录非背书，不审核代码质量与可运行性
-- 按目标编码 agent（Claude Code/Pi/Codex 等）提供索引
+- 按 16 个类别组织条目，含覆盖统计
+- 按目标编程 agent（Multi/Claude Code/Codex/Pi 等）交叉索引
+- 明确收录标准与'收录非背书'声明
+- 提供采纳前的自查清单
 
 ## 适用场景
 
-- 了解 Jev 在生产工作流中的真实决策用例
-- 为智能体或应用寻找类型化决策层的设计模式参考
-- 将项目提交收录以获得公开曝光
+- 查找在生产工作流中用 Jev 做类型化决策的项目
+- 为编程 agent 寻找基于 Jev 的模型路由或护栏工具
+- 了解类型化决策模式在哪些行业已有实践
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A curated awesome list of public projects and practices built on Jev, TypeSafe AI's System One model for typed decis
 > L7: Jev is not a chat model. It takes unstructured state plus a **typed question** and returns a **typed decision** — a 
+> L62: - Classification & Routing — 81 entries
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `83396cadc0eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `4963fc768dca` · [字段定义](../../DATASET.md)*

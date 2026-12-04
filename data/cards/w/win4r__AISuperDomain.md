@@ -2,9 +2,9 @@
 
 ⭐ 2,002 · C# · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/win4r/AISuperDomain) · [官网](https://www.bilibili.com/video/BV1gM411L7K3/) · 个人维护 · 中文 README
 
-**桌面多 AI 聚合客户端：一次提问同时获取多个 AI 回答**
+**一次提问同时获取 10+ 个 AI 回答的桌面聚合客户端**
 
-Aila 是一款桌面应用，将多个 AI 聊天服务整合到一个界面：用户输入一个问题，可同时收到多个 AI 的回答，并可选择同时显示 1/2/3/4/6 个 AI 的回复窗口。支持全屏查看单个回答、提示词建议与持久提示、JSON 配置文件自定义模型与提示词，还可通过浏览器 devtool 检查网页输入框并编写脚本接入任意新 AI。通过 Releases 下载安装包安装，Windows 需预装 .NET 8 并安装证书。
+跨平台桌面应用，将多个 AI 聊天服务集成到单一界面：用户输入一个问题后同时获得多家 AI 的回答，可在 1/2/3/4/6 个窗口布局间切换，支持全屏查看单家回答、'/' 提示建议、'#' 持久提示、Tab+Enter 提交与切换按钮。通过 JSON 配置文件可添加新 AI 模型、修改提示词，并提供了借助浏览器 devtool 检查输入框 HTML、让 ChatGPT 生成接入脚本的自定义流程。Windows 需预装 .NET 8 并安装证书。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Aila 是一款桌面应用，将多个 AI 聊天服务整合到一个界面：�
 
 ## 能力要点
 
-- 一次提问同时获取多个 AI 模型的回答
-- 可配置同时显示 1/2/3/4/6 个 AI 回复窗口
-- 通过 JSON 配置文件添加新 AI 模型与修改提示词
-- 提供用 ChatGPT 辅助生成接入脚本的流程
+- 一次提问同时获取多家 AI 的回答
+- 可配置同时展示 1/2/3/4/6 个 AI 回答窗口
+- JSON 配置文件支持添加新 AI 与修改提示词
+- 提供基于浏览器 devtool 的自定义接入脚本流程
 
 ## 适用场景
 
-- 同时对比多个 AI 对同一问题的回答
-- 将常用 AI 服务集中到一个桌面界面使用
-- 通过脚本接入列表之外的 AI 网站
+- 对同一问题横向比较多家的 AI 回答
+- 在单一界面内使用多个 AI 聊天服务
+- 通过配置文件接入新的 AI 网站并定制提示词
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L13: Welcome to the Aila Desktop Application GitHub repository! This innovative software integrates multiple leading AI 
-> L18: Aila sets itself apart by allowing users to pose a question and receive simultaneous answers from a variety of AI m
-> L21: Aila currently supports the following AI models:
+> L16: Welcome to the Aila Desktop Application GitHub repository! This innovative software integrates multiple leading AI 
+> L24: Aila currently supports the following AI models:
+> L55: Customize your viewing experience by choosing how many AI responses to display simultaneously. Options include 1, 2
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `9cb9450f1e94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c320cd22a801` · [字段定义](../../DATASET.md)*

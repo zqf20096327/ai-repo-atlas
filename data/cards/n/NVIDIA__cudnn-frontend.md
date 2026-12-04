@@ -2,9 +2,9 @@
 
 ⭐ 1,023 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
 
-**cuDNN 库的 C++/Python 前端接口与开源 GPU 内核集合**
+**面向 GPU 开发者的 cuDNN 图 API 与开源核接入库**
 
-提供 header-only C++ API 与 Python 接口（含 PyTorch 集成）访问 cuDNN Graph API，面向 Hopper/Blackwell GPU，支持 FP16/BF16/FP8/MXFP8 精度。核心机制是统一 Graph API：以图描述子计算（SDPA/Flash Attention、Grouped GEMM/MoE 融合、归一化+激活融合等），内置自动调优并按测速对后端与开源 FROST 引擎排序。另开源一批 CuTe DSL 内核（Flex Attention、NSA、线性注意力等），可通过环境变量选择引擎。限制：需 NVIDIA GPU、驱动、CUDA Toolkit 与 cuDNN 8.5+。
+cuDNN 库的开源前端入口，提供 header-only C++ API 与 Python 接口（nanobind 绑定、原生 PyTorch 集成），面向 Hopper 与 Blackwell 架构 GPU，支持 FP16/BF16/FP8/MXFP8 精度。核心机制是统一 Graph API 描述子图并内置自动调优；同时发布一批开源 CuTe DSL 核（SDPA/Flash Attention、MoE 分组 GEMM 融合、RMSNorm+SiLU、稀疏注意力等），可通过环境变量启用或选择执行计划。安装依赖 cuDNN≥8.5、CUDA Toolkit 与 NVIDIA 驱动。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- header-only C++ API 与带 PyTorch 集成的 Python 接口
-- 统一 Graph API 描述子计算并内置自动调优
-- 开源 SDPA、Grouped GEMM+SwiGLU、NSA 等 CuTe DSL 内核
-- 支持 FP16/BF16/FP8/MXFP8 精度与 CUDA graph 集成
+- header-only C++ API 与 Python 接口（含 PyTorch 集成与 torch.compile 兼容包装器）
+- 统一 Graph API 描述子图，内置自动调优与计划选择
+- 开源 CuTe DSL 核：SDPA/Flash Attention、分组 GEMM+SwiGLU、Flex Attention、NSA 等
+- 支持 Hopper/Blackwell GPU 上的 FP8/MXFP8 精度
 
 ## 适用场景
 
-- 为 PyTorch/自研框架接入 cuDNN 的注意力与 GEMM 内核
-- MoE 训练中的 Grouped GEMM 融合计算
-- 检查、修改并贡献开源 GPU 注意力内核
+- 给大模型训练/推理管线接入 cuDNN attention 与 MoE GEMM 核
+- 在 PyTorch 中通过自定义算子调用 cuDNN 融合核
+- 检查、修改并贡献开源 GPU 核实现
 
 ## 场景标签
 
- · 领域:深度学习/GPU 计算库
+ · 领域:GPU 计算库/深度学习基础设施
 
 ## 证据(README 行号)
 
 > L9: **cuDNN Frontend** is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection of high
 > L11: It provides a **header-only C++ API** and a **Python interface** (with native PyTorch integration) to the cuDNN Gra
-> L89: * **Unified Graph API:** Create reusable, persistent `cudnn_frontend::graph::Graph` objects to describe complex sub
+> L102: pip install nvidia-cudnn-frontend
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `fa5a0a36f9a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `2b7293a77834` · [字段定义](../../DATASET.md)*

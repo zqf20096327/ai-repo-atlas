@@ -2,9 +2,9 @@
 
 ⭐ 1,123 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
 
-**面向 LLM/VLM 的 PyTorch 分布式微调训练库**
+**面向 LLM/VLM 微调开发者的 PyTorch 分布式训练库**
 
-NVIDIA 维护的 PyTorch 原生分布式训练库，为大型语言与视觉语言模型提供 SFT、LoRA、RL 与投机解码训练器（drafter）训练支持，开箱支持 Hugging Face 格式模型。通过 FSDP2、专家/流水线/上下文并行等并行策略在多 GPU/多节点上运行，以 recipe 形式给出各模型的训练配置，并提供文档、示例与模型覆盖页。需要 NVIDIA GPU 环境。
+NeMo AutoModel 是 NVIDIA 维护的 PyTorch 原生分布式训练库，面向大语言模型与视觉语言模型的微调。基于 FSDP2 提供专家并行、流水线并行、上下文并行等并行策略，支持全参数 SFT 与 LoRA，并宣称开箱支持 Hugging Face 模型。README 以 News 形式持续记录新增模型覆盖（密集、MoE、VLM、文生图模型）与打包序列、投机解码训练等功能，配套 recipe、文档与模型覆盖页。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ NVIDIA 维护的 PyTorch 原生分布式训练库，为大型语言与视觉语�
 
 ## 能力要点
 
-- 提供 SFT、LoRA 与 RL（REINFORCE-Zero 等路线）训练能力
-- 支持 FSDP2 与专家/流水线/上下文并行
-- 开箱支持 Hugging Face 格式模型并提供各模型 recipe
-- 支持 EAGLE、DFlash 等投机解码 drafter 的端到端训练
+- 支持 SFT、LoRA 与全参数微调，含 128K/256K 长上下文打包序列 recipe
+- 提供 FSDP2、专家并行、流水线并行、上下文并行等分布式并行方式
+- 覆盖密集、MoE、视觉语言、文生图等多类 Hugging Face 模型
+- 支持 EAGLE/DFlash 等投机解码 drafter 的端到端训练
 
 ## 适用场景
 
-- 在多 GPU 集群上对 LLM/VLM 做全参数或 LoRA 微调
-- 按现成 recipe 复现特定模型的训练配置
+- 在多 GPU/多节点上微调开源 LLM 或 VLM
+- 为 MoE 大模型选择专家/流水线/上下文并行策略做 SFT 或 LoRA
 - 训练投机解码 drafter 并导出到推理布局
+- 查找特定开源模型的现成微调 recipe
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L1: # 🚀 NeMo AutoModel
 > L9: 📖 Documentation • 🔥 Ready-to-Use Recipes • 💡 Examples • Model Coverage • Performance • 🤝 Contributing
-> L64: - [04/25/2026]**DeepSeek V4 Flash** We now support finetuning `deepseek-ai/DeepSeek-V4-Flash`, thanks to @Khazic. C
+> L41: - [08/14/2026]**Qwen3.8-27B** We now support full-parameter SFT and LoRA fine-tuning for Qwen's dense 27B vision-la
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `57745f074a41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8fa7572ce338` · [字段定义](../../DATASET.md)*

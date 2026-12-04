@@ -2,9 +2,9 @@
 
 ⭐ 763 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
-**面向开发者的 LangGraph 实战课程配套代码仓库**
+**面向开发者的 LangGraph 实战课程，动手构建生产级 LLM Agent**
 
-Udemy 课程的动手实践配套仓库，以分支为单位组织 6 个 LangGraph 项目（Agentic RAG、ReAct、Reflection、Reflexion 等），以提交为单位对应课程课时，可通过 checkout 分支与回溯提交逐课学习。包含分课时提交索引、.env 环境变量配置（OpenAI/Tavily/LangSmith key）、Discord 社区与课程配套模板仓库。需按课程学习使用，非独立软件。
+Udemy 课程配套的实战代码仓库：每个分支是一个项目、每个 commit 是一节课，覆盖 Agentic RAG（自纠错与自适应路由）、ReAct Agent、Reflection/Reflexion Agent 及多步骤图。学习者通过 git clone 后切换分支、逐 commit 跟随课程；需配置 OPENAI_API_KEY、TAVILY_API_KEY 等环境变量，并可选启用 LangSmith 追踪。配套 Discord 社区与课程更新。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Udemy 课程的动手实践配套仓库，以分支为单位组织 6 个 LangGra
 
 ## 能力要点
 
-- 每个分支一个项目、每个提交一节课的课程结构
-- 覆盖 Agentic RAG、ReAct、Reflection/Reflexion 等工作流实现
-- 提交索引表列出各课时对应的 commit hash，可逐课检出
+- 六个项目分支：Agentic RAG、ReAct、Reflection/Reflexion 等
+- 11 节 Agentic RAG 课程含文档评分、Tavily 网络搜索、自适应路由
+- 以 commit 粒度组织课程，可 cherry-pick 或回退实验
 
 ## 适用场景
 
-- 跟学 LangGraph 构建 agent 的实战课程
-- 参考 Agentic RAG 的检索打分与自适应路由实现
-- 逐提交对比学习 agent 代码的演进过程
+- 我想系统学习用 LangGraph 搭建 Agent 工作流
+- 我想动手实现带自纠错和路由的 Agentic RAG 管线
+- 我想通过逐 commit 跟练掌握 ReAct 与反思式 Agent
 
 ## 场景标签
 
@@ -37,7 +37,8 @@ Udemy 课程的动手实践配套仓库，以分支为单位组织 6 个 LangGra
 ## 证据(README 行号)
 
 > L10: > **Build production-grade AI agents—fast.** This repository is the hands-on companion to my Udemy bestseller. Ever
-> L33: |#|Commit|Lesson Title|Key Skill|
+> L19: ## 🗂️ Repository Map
+> L31: ## 📚 Lesson-By-Lesson: *Agentic RAG* Branch
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `5dfe90de6bb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05ea07efb2f6` · [字段定义](../../DATASET.md)*

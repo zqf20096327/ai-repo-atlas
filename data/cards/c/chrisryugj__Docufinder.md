@@ -2,9 +2,9 @@
 
 ⭐ 686 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/chrisryugj/Docufinder) · 个人维护
 
-**本地离线的韩文文档全文搜索引擎（HWP/PDF/Office）**
+**面向韩文用户的本地文档全文搜索工具，按内容查找 HWP/PDF/Office 文件**
 
-基于 Tauri 2 的桌面文档内容搜索工具，对文件夹自动索引后按正文关键词检索，支持 HWP/HWPX（含 HWP3）、Word、PPT、Excel、PDF（含扫描 OCR）、图片与邮件格式；带文件名即时搜索、文档预览与原版式渲染、版本比较、Markdown 导出。可选 AI 功能包括基于索引文档的自然语言问答（RAG，标注出处与页码）与文档摘要，需 Gemini 或 OpenAI 兼容 API；关闭 AI 后为纯本地运行。提供 Windows/macOS 安装包与内网专用 Lite 版。
+基于 Tauri 2 的桌面应用，注册文件夹后自动索引，在文档正文中执行关键词检索，结果附预览与页码定位；支持 HWP/HWPX/DOCX/PPTX/XLSX/PDF/图片/邮件等格式解析，扫描件与图片经 OCR 提取文本。索引与搜索默认完全本地（SQLite FTS5 + KoSimCSE 嵌入）。可选 AI 问答与摘要功能需配置 Gemini 或 OpenAI 兼容服务器 API key，关闭后即为纯本地搜索工具。另提供移除网络代码的内网专用 Lite 构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 100% 本地运行的关键词/文件名/语义搜索（SQLite FTS5 + ONNX 嵌入）
-- HWP/HWPX/PDF 结果带页码定位并跳转预览
-- 可选 RAG 问答与摘要，支持 Gemini 及 OpenAI 兼容端点（含 vLLM/Ollama/LiteLLM 等本地 LLM）
-- 内网专用的 Lite 构建版本移除全部网络代码
+- HWP/HWPX/PDF 等正文内容索引与全文检索，含页码定位
+- 本地 OCR（PaddleOCR ONNX）处理扫描 PDF 与图片
+- 可选 AI 问答与摘要，支持 Gemini 或 OpenAI 兼容服务器（vLLM/Ollama/LiteLLM 等）
+- 提供无网络代码的内网专用 Anything Lite 构建
 
 ## 适用场景
 
-- 在本地大量韩文办公文档中按正文内容搜索
-- 内网/离线环境下对 HWP、PDF、Office 文档做索引检索
-- 用自然语言向已索引文档提问并获得出处页码
+- 在大量韩文办公文档中按内容查找文件
+- 内网/离线环境下检索本地文档
+- 对合同、报告等文档做 AI 摘要与问答
 
 ## 场景标签
 
-`RAG` `语义搜索` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` `语义搜索` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5:  내 PC 문서를 통째로 뒤지는 100% 로컬 검색 엔진
-> L31: ### AI 질의응답 (선택)
-> L242: - **AI 기능은 설정에서 완전히 비활성화** 가능 → 순수 로컬 검색 도구로 동작
+> L32: "2026년 예산 얼마야?", "연차 조건이 뭐야?" 같은 자연어 질문을 하면 인덱싱된 문서에서 관련 부분을 찾아 답변합니다. **근거 문서 + 페이지**까지 표시. 답변 아래 **'MD 저장'** 버튼으로
+> L247: - **AI 기능은 설정에서 완전히 비활성화** 가능 → 순수 로컬 검색 도구로 동작
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `853fcf813eca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `dfeaa956cdfe` · [字段定义](../../DATASET.md)*

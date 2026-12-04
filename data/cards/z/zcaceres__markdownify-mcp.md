@@ -2,9 +2,9 @@
 
 ⭐ 3,007 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zcaceres/markdownify-mcp) · 个人维护
 
-**MCP 服务器：把 PDF/音频/网页等转换为 Markdown**
+**MCP 服务器：把文件/网页/Git 仓库转换为 Markdown**
 
-实现 Model Context Protocol 的服务器，提供一组工具将文件与网页内容转为 Markdown：支持 PDF、图片（OCR）、音频（转录）、DOCX/XLSX/PPTX，以及 YouTube 字幕、Bing 搜索结果、通用网页，并可读取已有 Markdown 文件。默认以 stdio 运行，可切换为无状态 Streamable HTTP（默认仅监听回环地址，无内置鉴权，需配合 MD_ALLOWED_PATHS 做读取边界限制）。安装依赖 Bun、Node.js 22+ 与 uv 管理的 Python 环境，另提供 Docker 镜像（仅含 pdf 功能子集）。
+基于 MCP TypeScript SDK 构建的无状态 MCP 服务器，附带独立本地 CLI，将本地文件（PDF/DOCX/XLSX/PPTX/图片/音频）、公开网页（含 YouTube 字幕、Bing 搜索结果）以及公开 Git 仓库转换为 Markdown，并支持读取已有 Markdown 文件。默认提供 4 工具 compact 工具集，可切换 11 工具 classic 模式；支持 stdio 与 Streamable HTTP 两种传输方式，提供 SSRF 校验、路径白名单与 Docker 部署方案。面向使用 MCP 客户端（如 Claude Desktop、Cursor 等）的用户。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 10 个转换工具：PDF/图片/音频/DOCX/XLSX/PPTX/网页/YouTube/Bing 搜索
-- 支持 stdio 与 Streamable HTTP 两种传输模式
-- MD_ALLOWED_PATHS 限制服务器可读取的目录边界
-- 提供 Docker 镜像并进入 Docker MCP catalog（mcp/markdownify）
+- 转换本地文档/图片/音频、网页、YouTube 字幕与 Git 仓库为 Markdown
+- 支持 stdio 与 Streamable HTTP 两种传输及 Docker 部署
+- compact/classic 两套工具集与跨 MCP 客户端对齐（Claude/Gemini/ChatGPT）
+- 内置 SSRF 校验、IP 固定与 MD_ALLOWED_PATHS 路径边界
 
 ## 适用场景
 
-- 给支持 MCP 的桌面应用添加文件转 Markdown 工具
-- 把网页、YouTube 视频或 Bing 搜索结果转成 Markdown 存档
-- 通过 HTTP 方式在本地把文档目录批量转为 Markdown
+- 让 MCP 客户端读取 PDF/Office 文档内容为 Markdown
+- 为 LLM 上下文准备网页与代码仓库的 Markdown 版本
+- 自托管 HTTP 服务批量转换文档
 
 ## 场景标签
 
-`文档解析` `OCR` · 领域:知识与检索
+`文档解析` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Markdownify is a Model Context Protocol (MCP) server that converts various file types and web content to Markdown fo
-> L89: ## Usage with HTTP (Streamable HTTP transport)
+> L8: Markdownify is a stateless Model Context Protocol (MCP) server (`mcp-markdownify-server`, built on MCP TypeScript SD
+> L26: - **Cross-provider MCP alignment** (Anthropic Claude, Google Gemini, OpenAI ChatGPT / Agents SDK):
+> L83: Compatible with Claude Desktop, Claude Code, Gemini CLI, Codex CLI, Cursor, and MCP Inspector:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ea44402d3aab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c876bb5e0183` · [字段定义](../../DATASET.md)*

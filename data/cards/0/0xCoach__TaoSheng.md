@@ -2,45 +2,45 @@
 
 ⭐ 544 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
 
-**安卓全天收音 lifelog 应用：录音转写认人并整理成待办与记忆**
+**安卓端全天录音→转写→认人→AI 整理待办与记忆的个人记录应用**
 
-基于 Kotlin/Jetpack Compose 的 Android 应用：手机麦克风或外接蓝牙设备全天收音，Silero VAD 本机人声检测，SenseVoice 本地离线转写或豆包等云端转写，CAM++ 声纹区分说话人，再交由大模型整理成事件、待办与每日回顾。数据留存本机、无需账号；官方不设服务器，整理模型需用户自备 API Key 或使用按点数扣费的官方服务。提供 APK 安装包，支持 FSL-1.1-MIT 许可。
+一款 Android 应用（Kotlin/Jetpack Compose），将手机麦克风或蓝牙/外接收音设备作为全天音源：Silero VAD 只在有人声时录音，可选 SenseVoice 本机离线转写（NPU 加速）或豆包等云端转写，本机声纹区分说话人，再由大模型整理成待办、事件与记忆，支持自然语言反查并附原话出处。覆盖通话录音、夜间鼾声梦话、环境音、足迹与屏幕时间。数据留在本机、无需账号；分发为 arm64 APK，需 Android 10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 离线转写（SenseVoice，骁龙 NPU 加速）+ 本机声纹认人，声音不出手机
-- 夜间自动记录睡眠、鼾声与梦话，可生成 7/30/90 天 PDF 报告
-- 内置 DeepSeek、豆包、通义、Kimi 等十多家服务商，支持主备模型自动切换
-- 记忆以 Markdown + JSON 增量推送到 10 种通道，可复制给 Claude Code、Codex 等智能体
+- 全天收音+本机 Silero VAD 人声检测，实测耗电约 0.5%/小时
+- SenseVoice 本机离线转写（sherpa-onnx + QNN NPU）与 CAM++ 本机声纹认人
+- AI 整理成待办/事件/记忆，问问答案可回溯原话
+- 支持 Omi、ADeus、录音豆 D3200 等硬件按适配规范接入
 
 ## 适用场景
 
-- 开会、通话中答应的事自动变成待办并提醒
-- 放床边记录夜间鼾声、梦话并生成睡眠声音地图
-- 打字反查过去的对话与承诺，答案附原话出处
-- 把每日记忆推送到 Obsidian 或自己的 Agent 做二次加工
+- 开会答应的事自动变待办并强提醒
+- 记录夜间鼾声梦话并生成给医生的一页报告
+- 打字反查过去说过的话与约定，答案附原话
+- 把每日记忆推送给自己的 AI Agent 再加工
 
 ## 场景标签
 
-`语音识别` `知识库管理` · 领域:知识与检索
+`知识库管理` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: 一部安卓手机就够：全天收音 → 自动转写 → 认出谁在说 → AI 整理成待办、约定和记忆。
-> L317: |界面|Kotlin · Jetpack Compose · 浅色暖橙主题 + 夜间模式|
-> L321: |本机模型|Silero VAD · CAM++ 声纹 · SenseVoice（sherpa-onnx + 高通 QNN NPU）· pyannote 分段|
+> L63: - 可选 SenseVoice 本地完全离线识别，骁龙 NPU 加速
+> L131: - 内置 DeepSeek、豆包、通义、Kimi、智谱等十多家服务商，可查余额、低额提醒
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `feab45d6b299` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `04a064ff6033` · [字段定义](../../DATASET.md)*

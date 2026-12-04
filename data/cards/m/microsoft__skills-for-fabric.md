@@ -2,9 +2,9 @@
 
 ⭐ 1,410 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/skills-for-fabric) · 组织维护
 
-**让 AI 编码工具操作 Microsoft Fabric 的技能与 MCP 集合**
+**为 GitHub Copilot CLI 等工具提供操作 Microsoft Fabric 的 AI 技能集**
 
-微软官方发布的可复用 AI 助手指令集：为 GitHub Copilot CLI、Claude Code、Cursor、Windsurf、Codex 等兼容工具提供理解 Fabric 工作负载、API、查询模式与运维实践的技能，按 `fabric-skills`（全量）与 `powerbi-authoring`（Power BI 创作）两个插件包分发。安装途径包括 Copilot CLI 插件市场、APM 单技能安装（支持 --target 指定工具）以及克隆仓库后由各工具自动读取根配置文件。多数 Fabric 操作需 Azure 认证（az login）；包内含注册为 MCP 服务器的 powerbi-modeling-mcp，经 npx 启动。
+微软官方发布的可复用 AI 助手指令与 MCP 系统集合，覆盖 SQL 数据仓库、Spark/Lakehouse、Power BI 语义模型、Eventhouse/KQL、Eventstreams、Dataflows Gen2、迁移与 medallion 架构等工作负载。通过 Copilot CLI 的 plugin marketplace 以 bundle 方式安装，或经 APM（Agent Package Manager）按单个技能安装到 copilot/claude/cursor/codex 等目标工具。部分 bundle 附带 MCP 服务器注册以获得实时数据访问，多数 Fabric 操作需 Azure 认证。三个旧 persona bundle 已退役为 fabric-skills 的弃用别名。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过 Copilot CLI 插件市场一键安装 fabric-skills 或 powerbi-authoring 包
-- APM (Agent Package Manager) 支持按 --skill 单技能安装、--target 部署到 claude/cursor/codex 等工具
-- 根目录含 CLAUDE.md/.cursorrules/.windsurfrules/AGENTS.md/GEMINI.md，克隆仓库即被各工具自动识别
-- 技能配合 MCP 服务器提供对数据源和 API 的实时工具访问，复用 Azure CLI 登录
+- 通过 Copilot CLI marketplace 或 APM 两种途径安装，支持按技能粒度部署
+- 覆盖 SQL DW、Spark/Lakehouse、Power BI、KQL、Eventstreams 等多种 Fabric 工作负载
+- 附带 MCP 服务器注册，提供对数据源与 API 的实时工具访问
+- 根级 CLAUDE.md/AGENTS.md/GEMINI.md 供 Claude Code、Cursor、Windsurf、Codex 等工具克隆后自动识别
 
 ## 适用场景
 
-- 在 Copilot CLI 中让 AI 按最佳实践设计 NYC 出租车数据的 medallion 架构
-- 让 AI 助手梳理并文档化我的 Fabric 工作区
-- 为 Power BI 语义模型与 PBIP 工作流安装专门的创作技能包
-- 迁移与端到端架构场景中为 AI 编码工具注入 Fabric 模式知识
+- 在 Copilot CLI 中让 AI 助手为纽约出租车数据设计 medallion 架构
+- 让 AI 助手整理并记录我的 Fabric 工作区
+- 为 Power BI 报告与语义模型创作获取操作指引
+- 以单个技能粒度将 Fabric 操作知识部署到多个 AI 编码工具
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `数据分析` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Microsoft Fabric Skills are reusable AI assistant instructions for working with Microsoft Fabric. They help GitHub C
-> L145: |Bundle|Use it for|
-> L183: Skills provide guidance and patterns. MCP servers provide live tool access to data sources and APIs. Some bundles 
+> L143: ## What is included
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `8a6af9b1b9a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1757d664bb39` · [字段定义](../../DATASET.md)*

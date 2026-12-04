@@ -1,10 +1,10 @@
 # Open-Less/openless
 
-⭐ 4,225 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 个人维护 · 中文 README
+⭐ 4,225 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Open-Less/openless) · [官网](https://openless.top) · 组织维护 · 中文 README
 
-**开源 AI 语音输入工具：按住说话，松开输出润色文本**
+**开源 AI 语音输入工具：按住说话，松开得润色文字**
 
-跨平台开源语音输入应用，覆盖 macOS、Windows、Linux、Android、iOS 与 HarmonyOS。按住快捷键说话，松开后将语音转为去除口头语、保留约束条件的结构化文本或可直接使用的 AI 提示词。采用两段式（ASR+LLM）或单步多模态音频模型管线，可组合约 30 种语音引擎与 20 余种 LLM，支持本地离线运行；提供风格包市场、按应用自动切换风格、个人词典、最长 1 小时连续录音，以及手机经局域网向电脑光标处输入。桌面端通过安装包或 Homebrew cask 安装。
+基于 Tauri/Rust 的跨平台语音输入应用，覆盖 macOS、Windows、Linux、Android、iOS 与 HarmonyOS。流程为两阶段（ASR 转录 + LLM 润色），也支持单步多模态模型；可将口语转写为结构化长提示词。支持约 30 种语音引擎与 20+ LLM（含本地离线引擎）组合，提供风格包市场、按应用自动切换风格、个人词典与纠错规则、连续听写与最长 1 小时录音、手机局域网遥控输入、端到端加密同步。桌面端提供安装包与 Homebrew cask，使用需自配 ASR/LLM API key 或本地引擎。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按住快捷键说话，松开即得去口头语、结构化的文本或提示词
-- 两段式管线可组合约 30 种 ASR 引擎与 20+ LLM，含本地离线引擎
-- 风格包市场与按应用/应用类别自动切换风格（Auto Style）
-- 最长 1 小时连续录音与 10–20 段背靠背听写后台排队
+- 两阶段（ASR+LLM）与单步多模态两种转写路径，支持本地离线引擎
+- 风格包与按应用类别的 Auto Style 自动切换（编码/聊天/邮件等）
+- 连续 10–20 段后台排队听写与最长 1 小时录音
+- 手机浏览器经局域网遥控向电脑光标处口述输入
 
 ## 适用场景
 
-- 对着 AI 编程助手口头描述功能改动或 bug 修复细节
-- 写邮件、PR、文档时用语音输入并自动润色成正式文风
-- 在无网络或不愿上传数据的环境下用本地模型做语音输入
-- 用手机浏览器经局域网向电脑光标处语音输入
+- 向 AI 编码代理口述长篇需求并自动整理为结构化提示词
+- 在任意应用中按快捷键语音输入润色后的文字
+- 会议/长篇口述录音的后台转写整理
+- 用母语口述并实时输出目标语言文本到邮件或文档
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7:  Hold a hotkey and talk. Turn complete spoken thoughts into clean, structured text or ready-to-run AI prompts straig
 > L40: OpenLess is a cross-platform, open-source AI voice-input app covering **macOS, Windows, Linux, Android, iOS, and Ha
-> L133:  - **Two-Stage (ASR + LLM)**: Mix Volcengine (Doubao ASR), Alibaba Bailian, iFlytek RTASR, Tencent Hunyuan, Google
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `cfcab79defe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7650819cd55c` · [字段定义](../../DATASET.md)*

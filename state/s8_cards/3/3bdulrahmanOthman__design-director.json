@@ -1,1 +1,77 @@
-{"fn": "3bdulrahmanOthman/design-director", "sha": "c57c2cf43a07", "source": "readme", "identity": {"one_liner": "给 AI agent 提供结构化设计创意指导流程的 agent skill", "review": "Design Director 是一个 provider-neutral 的 agent skill，以 SKILL.md 为入口，为 AI agent 提供从意图理解、视觉方向确立、参考调研、视觉产出、评审到交付交接的结构化设计流程。工作流为动态图，简单编辑走直连路径，复杂工作走完整生命周期（Visual World→Creative Brief→CDIR 等）。不捆绑 provider 凭据、不选定宿主模型，能力取决于宿主暴露的工具与权限。通过 Skills CLI 安装，不是组件库、框架或 npm 包。", "highlights": ["SKILL.md 格式的 agent skill，经 Skills CLI（npx skills add）安装", "动态图工作流：意图→设计程序→视觉综合→评审→交付交接", "provider-neutral：不捆绑凭据、不选宿主模型、不覆盖宿主权限", "支持界面、营销页、品牌系统、数据可视化、动效与 3D 等多类设计任务"], "use_cases": ["让 AI agent 按设计总监流程产出营销网站或产品界面", "在保留现有品牌资产的前提下让 agent 基于截图/URL 做设计迭代", "为设计产出准备含决策依据与验收证据的交付包"]}, "filters": {"ai_role": "ai-ecosystem", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": "idea"}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": true, "lines": [107]}}, "links": {"scenario_tags": ["agent-skills", "设计自动化", "设计系统", "创意指导"], "domain": "设计/agent 工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L7: A provider-neutral agent skill for turning product and creative intent into researched, art-directed, reviewed design de", "L13: Design Director is an **agent skill** that gives an AI agent a structured design-direction process. It helps the agent u", "L76: The skill is provider-neutral. It does not bundle provider credentials, choose the host's model, manage billing, or over"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-04", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "3bdulrahmanOthman/design-director",
+ "sha": "c57c2cf43a07",
+ "source": "readme",
+ "identity": {
+  "one_liner": "给 AI agent 提供结构化设计创意指导流程的 agent skill",
+  "review": "Design Director 是一个 provider-neutral 的 agent skill，以 SKILL.md 为入口，为 AI agent 提供从意图理解、视觉方向确立、参考调研、视觉产出、评审到交付交接的结构化设计流程。工作流为动态图，简单编辑走直连路径，复杂工作走完整生命周期（Visual World→Creative Brief→CDIR 等）。不捆绑 provider 凭据、不选定宿主模型，能力取决于宿主暴露的工具与权限。通过 Skills CLI 安装，不是组件库、框架或 npm 包。",
+  "highlights": [
+   "SKILL.md 格式的 agent skill，经 Skills CLI（npx skills add）安装",
+   "动态图工作流：意图→设计程序→视觉综合→评审→交付交接",
+   "provider-neutral：不捆绑凭据、不选宿主模型、不覆盖宿主权限",
+   "支持界面、营销页、品牌系统、数据可视化、动效与 3D 等多类设计任务"
+  ],
+  "use_cases": [
+   "让 AI agent 按设计总监流程产出营销网站或产品界面",
+   "在保留现有品牌资产的前提下让 agent 基于截图/URL 做设计迭代",
+   "为设计产出准备含决策依据与验收证据的交付包"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-ecosystem",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "idea"
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": true,
+   "lines": [
+    107
+   ]
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "agent-skills",
+   "设计自动化",
+   "设计系统",
+   "创意指导"
+  ],
+  "domain": "设计/agent 工具",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L7: A provider-neutral agent skill for turning product and creative intent into researched, art-directed, reviewed design de",
+   "L13: Design Director is an **agent skill** that gives an AI agent a structured design-direction process. It helps the agent u",
+   "L76: The skill is provider-neutral. It does not bundle provider credentials, choose the host's model, manage billing, or over"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-04",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

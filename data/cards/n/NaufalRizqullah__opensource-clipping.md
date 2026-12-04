@@ -2,9 +2,9 @@
 
 ⭐ 595 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
-**把长视频/播客自动剪辑成短片的 AI 视频流水线**
+**把长视频/播客自动切条成带字幕的短视频的 AI 工具**
 
-面向内容创作者的 AI 自动剪辑流水线：输入 YouTube/TikTok/Instagram 等视频链接，输出高光短片。机制包括 Faster-Whisper 词级转录、Gemini/NVIDIA NIM/自托管 vLLM 选择高光并生成元数据、MediaPipe 人脸追踪构图、Pyannote 说话人分离、卡拉OK字幕、B-Roll 插入、自动缩略图与背景音乐，并支持自动上传 YouTube/Facebook。运行需 Python 3.10+ 与 FFmpeg，推荐 Colab/Kaggle GPU 运行，另提供 GitHub Pages 的 Web Studio 界面。
+面向视频与播客创作者的开源 AI 切条管线：读取 YouTube/TikTok 等来源视频，用 Faster-Whisper 做词级转写，由 AI 提供者（Gemini 默认，可选 NVIDIA NIM、自托管 vLLM、LiteLLM）挑选亮点并生成元数据，再经 MediaPipe 人脸追踪自动取景、生成卡拉OK式逐词字幕、B-Roll 混剪、缩略图与 BGM，并可自动上传到 YouTube 与 Facebook Reels。运行依赖 Python 3.10+、FFmpeg，推荐 CUDA GPU，另提供 Colab/Kaggle 笔记本与浏览器 Studio 前端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Faster-Whisper 词级转录 + LLM 高光选择与元数据生成
-- MediaPipe 人脸追踪自动构图与 Pyannote 说话人分屏/镜头切换
-- 卡拉OK字幕、B-Roll 插入、钩子预告与自动缩略图
-- 自动上传 YouTube/Facebook，支持定时发布
+- Faster-Whisper 词级转写与 Pyannote 说话人分离，支持播客分屏/镜头切换
+- AI 亮点挑选与元数据生成，支持 Gemini/NVIDIA NIM/vLLM/LiteLLM 多后端
+- MediaPipe BlazeFace 人脸追踪自动取景与防抖算法
+- GitHub Pages 浏览器 Studio 连接 Kaggle/Colab 后端，无需本地部署
 
 ## 适用场景
 
-- 把长视频和播客批量转成 9:16 短片
-- 为高光片段自动生成字幕与标题元数据
-- 无需本地 GPU，在 Colab/Kaggle 上跑剪辑流水线
-- 剪辑完成后自动发布到 YouTube/Facebook
+- 把播客长视频批量切条为 9:16 短视频
+- 生成带逐词卡拉OK字幕和自动缩略图的短视频
+- 自动上传剪辑片段到 YouTube 并定时发布
+- 无本地 GPU 时用 Colab 跑通整条切条流程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6:  Turn long-form videos into cinematic short clips with AI-powered highlights, karaoke subtitles, and auto-thumbnails
-> L42: |**AI Content Curator**|**Google Gemini**, **NVIDIA NIM**, or self-hosted **vLLM** analyzes context, selects highli
-> L165: |`--ai-provider`|`gemini`|AI provider for analysis (`gemini`, `nvidia`, or `vllm`). See provider settings.|
+> L41: |**AI Transcriber**|Word-level transcription using **Faster-Whisper** (large-v3)|
+> L42: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
+> L225: |`--ai-provider`|`gemini`|AI provider for analysis (`gemini`, `nvidia`, `vllm`, or `litellm`). See provider settin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `16506da1dec3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2440dd3eab3b` · [字段定义](../../DATASET.md)*

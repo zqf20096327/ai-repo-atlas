@@ -1,10 +1,10 @@
 # koharu-rs/koharu
 
-⭐ 6,912 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/koharu-rs/koharu) · [官网](https://koharu.rs) · 个人维护 · 中文 README
+⭐ 6,912 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/koharu-rs/koharu) · [官网](https://koharu.rs) · 个人维护
 
-**本地优先的 ML 漫画翻译工具：检测/OCR/修补/翻译一条龙**
+**本地方案漫画翻译桌面应用：检测、OCR、修复与 LLM 翻译一体化**
 
-用 Rust 编写的漫画翻译桌面应用，将目标检测、OCR、图像修补与 LLM 翻译组合为可分步执行的流水线，支持面板/气泡/文字/音效的检测分割，日中韩英四语 OCR，Generative inpainting 去字与画面重建，多语言排版与 PNG/CBZ/PDF/PSD 导出。视觉模型与 LLM 均默认在本地运行以保留数据，也可接入托管云服务；另提供 MCP server 供 AI agent 驱动工作流。通过 winget、Homebrew 或 release 安装包分发，开发构建需 Rust、Bun 与 LLVM。
+用 Rust 编写的漫画翻译工具，采用 local-first 工作流，在本机运行视觉模型与 LLM。流程覆盖面板/气泡/文本检测分割、日中韩英 OCR、生成式修复去除原文、LLM 翻译与校对、GPU 画布手动排版，并支持 PNG/CBZ/PDF/PSD 导出。翻译可走本地 GGUF 模型或托管 API；提供 MCP server 供 AI agent 驱动流程。通过 WinGet/Homebrew/安装包分发，开发构建需 Rust、Bun 与 LLVM。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 检测/OCR/翻译/修补按页面或项目范围选择性执行
-- 本地 GGUF 推理与托管云服务（OpenAI、Anthropic、DeepSeek 等）均可用于翻译
-- 支持 CUDA、ROCm/HIP、Metal、Vulkan 四类硬件加速
-- Agent 驱动工作流，内置 MCP server
+- 检测、OCR、翻译、修复可按页或项目选择性执行
+- 本地 GGUF 推理与托管 LLM API（BYOK）双路径
+- 支持 CUDA/ROCm/Metal/Vulkan 硬件加速
+- 内置 MCP server，可由 AI agent 驱动工作流
 
 ## 适用场景
 
-- 汉化/翻译漫画并保留分层 PSD 供后期编辑
-- 在本地离线环境完成漫画翻译以保护数据隐私
-- 通过 MCP server 让 AI agent 自动化翻译流水线
+- 将日文漫画批量翻译为中文或其他语言并导出 CBZ/PDF
+- 翻译后用 GPU 画布手动调整文本排版与修复效果
+- 通过 MCP 让 AI agent 自动化整本翻译流程
 
 ## 场景标签
 
-`图像视频处理` `目标检测` `OCR` · 领域:感知与多模态
+`图像视频处理` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L13: Koharu introduces a local-first workflow for manga translation, utilizing the power of ML to automate the process. 
 > L29: - Local GGUF inference and hosted providers for LLM translation, including ChatGPT and Grok sign-in
+> L39: Koharu supports CUDA on Windows and Linux, ROCm / HIP on x86-64 Windows and Linux, Metal on Apple silicon, and Vulk
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `77e7d7a30cb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2d4fcb9fe575` · [字段定义](../../DATASET.md)*

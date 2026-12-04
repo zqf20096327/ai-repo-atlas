@@ -1,10 +1,10 @@
 # w01fb0ss/PiBot
 
-⭐ 824 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护 · 中文 README
+⭐ 824 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/w01fb0ss/PiBot) · [官网](https://pibot.space) · 个人维护
 
-**桌面端本地优先的多 Bot 协作 AI agent 团队应用**
+**本地优先的桌面 AI Bot 团队：代办任务、风险步骤需批准**
 
-Electron 桌面应用：在用户自己的电脑上运行一组命名的 Bot，可单聊或群聊，Bot 能规划、执行命令、编辑文件、浏览网页并协作传递任务，风险步骤需用户审批。数据（聊天、文件、记忆、密钥）留在本地。支持按话题选择模型（含 Ollama 本地模型、OpenRouter、自有 API key）、MCP 连接、定时/触发式任务，提供 macOS/Windows/Linux 桌面端与 Android 应用，也可从源码构建。
+Pi Bot 是运行在用户自己电脑（macOS/Windows/Linux）上的桌面应用：用户与具名 Bot 直接或群聊协作，Bot 在指定工作目录内规划、运行命令、编辑文件并互相交接；每次工具调用经过统一策略引擎，命令在沙箱中执行，风险步骤等待用户批准并写入审计日志。聊天、文件、密钥保存在本地，无遥测。可接入 Claude Code、Codex 等编码代理作为 Bot，并支持 Android 应用远程批准。Apache-2.0，提供安装包与源码构建两条路径。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Electron 桌面应用：在用户自己的电脑上运行一组命名的 Bot，�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 Bot 群聊与任务分配，协调者规划并由用户确认后执行
-- 统一策略引擎审批每次工具调用，命令在沙箱中运行并写入审计日志
-- 本地模型经 Ollama 接入，支持 OpenRouter 与自有 API key
-- 工作目录内变更可审查，macOS 支持自动检查点恢复
+- 命令沙箱执行 + 单一策略引擎审批 + 审计日志
+- Android 端到端加密连接，手机上批准执行步骤
+- macOS 自动检查点回滚变更
+- 群聊协作：协调者规划并分配步骤给成员 Bot
 
 ## 适用场景
 
-- 让多个 Bot 在本地协作完成编码、研究、写作等任务
-- 定时或文件夹触发的自动化例行任务
-- 通过 MCP 与本地文档知识库扩展 Bot 能力
-- 在桌面与 Android 之间跟进任务进度和审批
+- 在本地电脑上让多个 AI Bot 协作完成开发/写作任务
+- 从手机远程批准 Bot 的风险操作
+- 把 Claude Code、Codex 等编码代理拉进群聊协同
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
-> L61: - **Models.** Local models through Ollama, OpenRouter, your own API keys, and supported
+> L28: Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
+> L42: - **Bots and roles.** Create Bots with a name, a role (developer, researcher, writer, translator,
+> L53: - **Models.** Local models through Ollama, OpenRouter, your own API keys, and supported
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d68631095639` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d25db6450bab` · [字段定义](../../DATASET.md)*

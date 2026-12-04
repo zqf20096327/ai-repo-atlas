@@ -2,9 +2,9 @@
 
 ⭐ 1,022 · TypeScript · 推送 2026-12-03 · [GitHub](https://github.com/MadAppGang/claudish) · [官网](https://claudish.com) · 组织维护
 
-**本地代理 CLI：让 Claude Code 使用任意厂商模型运行**
+**用任意模型运行 Claude Code 的本地代理 CLI**
 
-Claudish 是一个 CLI 工具，通过在本地启动 Anthropic API 兼容代理服务器，使 Claude Code 可以调用其他 AI 模型。支持通过订阅登录（OAuth）或自带 API key 接入 OpenRouter、Google、OpenAI、Kimi、GLM、Alibaba 等云厂商，以及 Ollama、LM Studio、vLLM、MLX 本地运行时；提供 provider@model 路由语法、会话中切换模型、成本跟踪、JSON 输出、MCP 服务器模式与 Claude Code 标志透传。前提是本机已安装 Claude Code CLI 且至少配置一个 API key 或本地模型。
+Claudish 是一个 CLI 工具，通过在本地启动一个 Anthropic API 兼容的代理服务器，让 Claude Code 以其他 AI 模型运行。支持经 OpenRouter 的 580+ 模型、多家云厂商直接接入，以及 Ollama、LM Studio、vLLM、MLX 等本地模型；可用已有订阅经 OAuth 登录（BYOK）。提供 monitor 模式记录流量、成本追踪、JSON 输出、多模型角色映射（opus/sonnet/haiku）与 MCP 服务器模式。前置条件为已安装 Claude Code 且至少具备一个 API key 或本地模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Claudish 是一个 CLI 工具，通过在本地启动 Anthropic API 兼容代理
 
 ## 能力要点
 
-- 本地 Anthropic API 兼容代理，令 Claude Code 运行任意模型
-- 支持订阅 OAuth 登录（ChatGPT Plus、Gemini、Kimi、GLM 等）与 BYOK 两种方式
-- 本地模型路径：Ollama/LM Studio/vLLM/MLX，代码不出本机
-- 支持 --mcp 服务器模式、成本跟踪、并行实例隔离代理
+- 本地 Anthropic API 兼容代理，使 Claude Code 运行任意模型
+- 支持云厂商直接接入与 Ollama/LM Studio/vLLM/MLX 本地模型
+- OAuth 登录复用已有订阅，支持 monitor 流量记录与成本追踪
+- 模型角色映射与权限分类器可单独路由到 Anthropic
 
 ## 适用场景
 
-- 用已有的多厂商订阅或 API key 驱动 Claude Code 编码
-- 通过本地 Ollama/LM Studio 模型离线运行编码代理
-- 在同一会话中切换不同模型并跟踪成本
+- 用已有的 Gemini/ChatGPT/Kimi 订阅驱动 Claude Code
+- 本地运行模型实现代码不出本机的离线编码
+- 在多个模型间切换并对比成本
+- 通过 monitor 模式调试 Claude Code 的 API 流量
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: **Claudish** (Claude-ish) is a CLI tool that allows you to run Claude Code with any AI model by proxying requests t
 > L16: - **Cloud:** OpenRouter (580+ models), Google Gemini, OpenAI, MiniMax, Kimi, GLM, Z.AI, Sakana Fugu, OllamaCloud, O
-> L17: - **Local:** Ollama, LM Studio, vLLM, MLX
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `65b02fccfb36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `46015ca6212d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,390 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/giancarloerra/SocratiCode) · [官网](https://socraticode.cloud) · 个人维护
 
-**给 AI 助手提供代码库语义检索与依赖图分析的 MCP 引擎**
+**给 AI 编程助手提供代码库语义理解与检索的 MCP 上下文引擎**
 
-以 MCP 服务器、Claude Code/Codex 插件和 VS Code 扩展形式发布的代码库上下文引擎：提供混合语义+BM25 检索、多语言依赖图、符号级影响分析与调用流追踪、HTML 图谱查看器，以及数据库/API/基础设施配置的可搜索上下文。默认本地 Docker 运行 Qdrant 与 Ollama，无需 API key，数据不出本机；支持断点续传索引、文件监视自动更新与多分支多仓库索引。要求 Node.js 18.17+，采用 AGPL-3.0 许可，另有 Cloud 私测托管版。
+开源代码库上下文引擎，通过 MCP 服务器、Claude Code/Codex 原生插件或 VS Code 扩展接入各类 AI 编码助手。提供混合语义+BM25（RRF 融合）搜索、跨项目与分支感知检索、多语言依赖图与循环依赖可视化、18 种语言的符号级影响分析与调用流追踪、交互式 HTML 图谱查看器，以及数据库 schema/API 规范/基础设施配置等可搜索上下文。默认经 Docker 本地运行 Qdrant 与 Ollama，无需 API key，数据不出本机；支持可断点续传的批量索引与文件监听自动更新，宣称经手 4000 万行级企业仓库。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 18 种语言的 AST 感知分块与混合语义+BM25（RRF 融合）检索
-- 符号级影响分析、blast-radius 与调用流追踪及循环依赖可视化
-- 批处理可断点续传索引，文件监视器自动保持索引更新
-- 多智能体共享同一索引并自动协调，零配置
+- 混合语义 + BM25（RRF 融合）代码搜索，AST 感知分块
+- 18 种语言的多语言依赖图、符号级影响分析与调用流追踪
+- 可断点续传的索引与文件监听自动增量更新，多分支/多仓库/多 Agent 共享单一索引
+- 默认本地 Docker 化 Qdrant + Ollama 嵌入，无需 API key；可选 OpenAI/Google 云端嵌入
 
 ## 适用场景
 
-- 让 Claude Code/VS Code 里的 AI 助手理解 4000 万行级企业代码库
-- 在改动前查询某个符号的影响范围与调用链
-- 把数据库 schema、API 规范、基础设施配置纳入 AI 可检索上下文
-- 多个 AI 智能体同时在同一代码库上协作开发
+- 让 Claude Code/Cursor 等 AI 助手在大型代码库中精准检索与导航
+- 分析改动影响范围（blast radius）与跨模块调用链
+- 将数据库、API 与基础设施配置纳入 AI 可查询的上下文
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `多智能体` · 领域:Agent 开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L36: **One thing, done well: deep codebase intelligence with zero setup, no bloat, and full automation.** SocratiCode gi
-> L52: > **Requirements:** Node.js 18.17 or newer with `npx` on `PATH`, plus Docker running for the default local Qdrant a
 > L110: SocratiCode can be installed as a native agent plugin, a VS Code editor extension, or a directly configured local 
+> L44: The first Qdrant‑based MCP/Claude Plugin/Skill that pairs auto‑managed, zero‑config local Docker deployment with **
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `ede7996f17db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `47e1a00ab3ab` · [字段定义](../../DATASET.md)*

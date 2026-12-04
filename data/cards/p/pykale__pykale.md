@@ -2,9 +2,9 @@
 
 ⭐ 493 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pykale/pykale) · [官网](https://pykale.github.io/) · 组织维护
 
-**面向跨学科研究者的知识感知多源机器学习 PyTorch 库**
+**面向跨学科研究的知识感知多源机器学习 PyTorch 库**
 
-PyTorch 生态中的 Python 库，通过统一的 pipeline 式 API（loaddata/prepdata/embed/predict/evaluate/interpret 等模块）降低机器学习在跨学科研究中的使用门槛，聚焦图、图像、视频的多模态学习与迁移学习，遵循减少重复、复用资源、循环利用模型的绿色机器学习原则。面向机器学习专家与领域终端用户两类人群，应用方向包括生物信息学、图分析、图像/视频识别与医学影像。支持 Python 3.11/3.12 与 PyTorch <2.13，提供教程、示例与 Jupyter notebook。
+PyKale 是 PyTorch 生态中的库，目标是让跨学科研究者更易使用机器学习，连接数据、软件与终端用户。采用统一的 pipeline 式 API（loaddata/prepdata/embed/predict/evaluate/interpret/pipeline），当前聚焦图、图像与视频的多模态学习与迁移学习，配套深度学习与降维模型。设计遵循 green ML 的减少重复、复用资源、跨领域回收模型原则。支持 Python 3.11/3.12 与 PyTorch <2.16，可从 PyPI 安装；提供教程、示例与 Jupyter/Colab/Binder 笔记本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PyTorch 生态中的 Python 库，通过统一的 pipeline 式 API（loaddata/pr
 
 ## 能力要点
 
-- 统一的 pipeline 式 API：数据加载、预处理、嵌入、预测、评估、解释模块化组合
+- 统一的 pipeline 式 API：数据加载、预处理、嵌入、预测、评估、解释
 - 聚焦图、图像、视频的多模态学习与迁移学习
-- 列于 PyTorch Landscape 的 Multimodal 类别，定位训练侧工作流
-- 提供 Jupyter notebook 教程（Colab/Binder 可打开）
+- 被 PyTorch Landscape 列于 Multimodal 类别
+- 提供交互式 Jupyter 教程，可经 Colab/Binder 打开
 
 ## 适用场景
 
-- 在生物信息学或医学影像研究中做多模态预测任务
-- 跨学科项目复用现成的机器学习 pipeline 模块
-- 教学与入门：通过 Colab/Binder notebook 学习 API 用法
+- 在生物信息学、医学影像等跨学科领域做多模态预测任务
+- 构建可复用的机器学习工作流与部署系统
+- 迁移学习/域适应研究
+- 图数据分析与图像视频识别实验
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`科研工具` `多模态` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L22: PyKale is a library in the PyTorch ecosystem aiming to make machine learning more accessible to interdisciplinary r
-> L39: - `predict` predicts a desired output
-> L57: pip install pykale
+> L26: PyKale enforces *standardization* and *minimalism*, via green machine learning concepts of *reducing* repetitions a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `dea8d0baf491` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0b2911e1f050` · [字段定义](../../DATASET.md)*

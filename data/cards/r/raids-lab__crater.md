@@ -2,9 +2,9 @@
 
 ⭐ 584 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/raids-lab/crater) · [官网](https://raids-lab.github.io/crater/en/) · 组织维护 · 中文 README
 
-**面向 GPU 集群共享团队的 Kubernetes AI 训练推理管控平台**
+**给共享 GPU 集群团队提供 Kubernetes 原生 AI 训练推理管控平台**
 
-构建在 Kubernetes 与 Volcano 之上的控制平面，用于运营多团队共享的 GPU 集群：提供用户/账户/队列/配额/审批等治理，基于队列的准入与优先级调度，作业模板与提交、克隆、停止等生命周期管理，Jupyter/WebIDE 交互式开发环境，数据集/模型/镜像资产管理，以及指标、日志、Grafana 面板的观测能力。支持 NVIDIA GPU、国产加速卡、vGPU 类资源的异构调度。通过 Helm 部署，提供 Web 控制台、CLI、HTTP API 与面向 Agent 的命令技能。面向高校、科研机构、企业 AI 团队与内部平台团队。
+Crater 是构建在 Kubernetes 与 Volcano 之上的共享 AI 集群控制平面，通过 Web 控制台、CLI、HTTP API 与 agent 命令技能管理用户/账户/队列/配额/审批，提交训练与服务工作负载，提供 Jupyter/WebIDE 交互环境、可复用作业模板、数据集/模型/镜像资产管理、Grafana 监控日志与 GPU 分析。面向高校、科研院所、企业 AI 团队等共享 GPU 场景，支持 NVIDIA GPU、国产加速卡与 vGPU 类资源，经 Helm 以 OCI chart 部署，前置要求为运行中的 Kubernetes 集群、kubectl 与 Helm v3。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多租户治理：用户、账户、队列、配额、审批与成本可见性
-- 基于 Kubernetes 与 Volcano 的队列准入与优先级调度
-- 异构加速器：NVIDIA GPU、国产加速卡、vGPU 类资源与 DRA/CDI 设备集成
-- Web 控制台、CLI、HTTP API 与面向 Agent 的命令技能四种操作界面
+- 多租户治理：账户、队列、配额、审批与成本可见性
+- 基于 Kubernetes/Volcano 的队列准入与优先级调度
+- LLM 快速部署模板、推理网关与模型服务集成
+- Web/CLI/HTTP API/agent 命令技能四种操作界面
 
 ## 适用场景
 
-- 高校实验室多团队共享 GPU 集群的配额与队列管理
-- 为大模型微调与推理服务提供快速部署模板
-- 课程教学场景下的学生账号、配额与 Web 作业提交
-- 数据集准备与离线批处理管线的调度与观测
+- 高校与科研院所多团队共享 GPU 集群的配额与调度管理
+- LLM 微调与推理服务的快速部署与资源治理
+- 课程实验与教学工作负载的 Web 端提交与公平访问
+- 数据集准备与离线批处理流水线的托管运行
 
 ## 场景标签
 
- · 领域:AI 基础设施/集群管控平台
+`微调` `推理引擎` `MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: ### A Kubernetes-native control plane for shared AI computing clusters
 > L37: **Crater** is a Kubernetes-native platform for operating shared AI computing clusters. It helps organizations manag
 > L39: Crater is designed for environments where different teams and workloads share the same GPU cluster: long-running tr
+> L93:  ⌨️ Web, CLI &amp; Agent Interfaces
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b23aa01d12fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `403ac001c8dc` · [字段定义](../../DATASET.md)*

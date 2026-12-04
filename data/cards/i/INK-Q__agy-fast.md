@@ -2,9 +2,9 @@
 
 ⭐ 3,571 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/INK-Q/agy-fast) · 个人维护 · 中文 README
 
-**Google Antigravity 的本地 MCP 加速插件，降低延迟与 token 配额消耗**
+**为 Google Antigravity 降低延迟与 token 消耗的本地 MCP 加速插件**
 
-为 Google Antigravity（CLI/Desktop 2.0/IDE）提供的零依赖本地 MCP 插件：将高频搜索、多语言符号大纲、原子化多文件编辑、构建/测试检查合并为批量本地调用，并在会话启动时注入一次工作区快照。README 提供基于 55 个真实会话（8,446 LLM turns、17,302 tool calls）的分析与 10 天脱敏转写基准数据，声明 LLM turns -33.7%、计费配额 -31.5%、上传流量 -39.7%，且不改动原生 UI、diff 查看器与安全检查。支持独立 stdio MCP 服务器挂载到第三方 MCP host，自带离线基准 CLI。
+面向 Google Antigravity（CLI `agy`、Desktop 2.0、IDE）的零依赖本地 MCP 插件，通过将高频搜索、多语言符号概要、原子多文件编辑与构建/测试检查合并为本地批量调用，并在会话开始时注入工作区快照，减少 LLM 回合数、计费 token 配额与上传流量。提供 Node.js 安装脚本、npm/npx 安装、git clone 到插件目录、单仓库安装等多种方式，不修补客户端二进制。要求 Node.js >= 20，可选 ripgrep 加速代码搜索。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 个组合式 MCP 工具：batch_search、quick_outline/read_slices、apply_edits、run_checks
-- SessionStart hook 注入 ≤1.5 KB 工作区快照（~35–50 ms）
-- 零运行时依赖的预构建 ESM bundle，Node.js >= 20 即可运行
-- 离线 benchmark CLI 可在本地转写上复测（node dist/benchmark.mjs analyze --local）
+- 提供 5 个本地 Stdio MCP 复合工具，单次调用批量执行多个逻辑操作
+- SessionStart 钩子约 35–50 ms 注入 ≤1.5 KB 工作区快照
+- 零运行时依赖，无需 npm install，附带离线基准 CLI
+- 支持标准 MCP 主机以纯 MCP stdio 服务器方式挂载
 
 ## 适用场景
 
-- 在 Antigravity 中减少 coding agent 的往返轮次与 token 消耗
-- 第三方 MCP host 通过 npx 挂载纯 MCP 服务器使用批量工具
-- 用本地转写数据量化优化前后的配额与流量差异
+- 减少 Antigravity 编码 agent 的往返回合与等待时间
+- 降低计费 token 配额与工具返回上传流量
+- 在标准 MCP 宿主中复用同一套批量搜索/编辑/检查工具
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L19: **`agy-fast`** is a zero-dependency, policy-compliant local MCP plugin for **Google Antigravity** (CLI `agy`, Deskt
+> L63: #### Standalone Pure MCP Server (Any Standard MCP Host)
 > L135: |**Local Stdio MCP Server**|`mcp_config.json` → `dist/mcp-server.mjs`|Persistent local process exposing 5 eagerly 
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `df83ed8ea181` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c5a37266f456` · [字段定义](../../DATASET.md)*

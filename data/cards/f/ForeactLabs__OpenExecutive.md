@@ -2,9 +2,9 @@
 
 ⭐ 5,860 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ForeactLabs/OpenExecutive) · [官网](https://openexecutive.ai) · 组织维护
 
-**开源 AI 虚拟高管团队：一个统一高管人设加多个专家 agent**
+**给企业领导层的虚拟高管团队：单一高管人设背后由 8-9 个专员 agent 支撑**
 
-ForeAct Labs 开发的多 agent 虚拟高管系统：以一个统一的 Executive 人设面向用户，背后由 9 个专家 agent（战略、财务、人事、法务、运营、营销、产品、销售、董事会）与一个分诊 agent 组成，内部架构不暴露给用户。支持审批分级、以本人语气代拟邮件（As you）、以自身名义执行动作（As me）、浏览器扩展自动完成网页任务，并可接入 Slack/Discord/Telegram/Notion/Confluence/MCP 工具等。模型可自选：Claude、OpenRouter 各模型、Ollama/LM Studio/vLLM 等本地模型。限制：API 须单实例运行，调度器不可直接水平扩展；另预告托管云服务。技术栈为 FastAPI + Next.js，通过 git clone 与 make 运行。
+由 ForeAct Labs 开发的虚拟高管系统（FastAPI 后端 + Next.js Web UI）：对外呈现单一一致的高管声音，内部由战略、财务、法务、运营等九个专员 agent 加一个分诊 agent 组成。支持审批级别与支出审批范围、跨会话情景记忆（SQLite）、ChromaDB 双层 RAG（内置管理知识 + 企业文档）、内置定时任务调度、Chrome 扩展浏览器操作，以及 Slack/Discord/Telegram/邮件/Google Workspace/Microsoft 365/Notion/Confluence/MCP 等集成。要求 Python 3.11+ 和 Node 22.6+，API 须单实例运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ForeAct Labs 开发的多 agent 虚拟高管系统：以一个统一的 Executiv
 
 ## 能力要点
 
-- 单一高管人设背后由 9 个专家 agent 与分诊 agent 构成
-- As you 以本人语气代拟邮件，Approvals 决定哪些动作可自主执行
-- 双层知识检索（内置 MBA 级知识 + 上传公司文档，ChromaDB）与 SQLite 情景记忆
-- 模型自选：Claude/OpenRouter/本地 Ollama、vLLM 等，可按 agent 混用
+- 单一高管人设输出，内部多 agent 架构对用户隐藏
+- As you / As me 模式代写邮件或代执行任务，配 Approvals 审批控制
+- 双层 RAG：内置管理知识 + 企业文档，存于本地 ChromaDB
+- 支持 Claude、OpenRouter 模型及 Ollama/LM Studio/vLLM 本地模型，可按 agent 混配
 
 ## 适用场景
 
-- 让 AI 高管助手回答管理问题并跟踪决策与后续事项
-- 用本人语气代拟邮件草稿，按审批规则决定是否自主发送
-- 通过浏览器扩展让它在网页上代为完成表单填写等任务
-- 接入 Slack/Notion/Confluence 等已有工作渠道协同办公
+- 让 AI 高管团队处理战略、财务、法务等领域的问答与跟进
+- 授权 AI 以我的口吻回复 Gmail/Outlook 收件箱
+- 同步 Notion/Confluence/网盘内容到知识库供团队问答
+- 通过 Chrome 扩展让 AI 在网页上代为完成操作
 
 ## 场景标签
 
-`AI 助手` `多智能体` `RAG` · 领域:Agent 开发
+`多智能体` `RAG` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L8: Open Executive is designed to transform leadership and management. Highly configurable, it can be deployed at any ma
 > L22: Developed by ForeAct Labs, Open Executive provides a single coherent executive voice backed by nine specialist AI a
-> L36: All responses come from one consistent executive voice. The internal agent architecture is never exposed to the use
 > L72: **Bring your own model.** Open Executive runs on Claude, on any model OpenRouter offers (GPT, Gemini, Llama, DeepSe
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `426c46243ce8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ea104cd0815c` · [字段定义](../../DATASET.md)*

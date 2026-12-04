@@ -2,9 +2,9 @@
 
 ⭐ 1,784 · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向工程师逐步学习 LLM 内部原理的博客/视频教程集**
+**为学习者提供 LLM 内部原理的分步教程合集**
 
-由 Outcome School 创始人 Amit Shekhar 撰写维护的 LLM 原理学习资料合集，以系列博客和视频形式组织，主题涵盖 tokenization（含 BPE、Stop Token）、Attention 的数学推导（Q/K/V、√dₖ 缩放、因果掩码）、Transformer 架构各组件、反向传播与交叉熵损失、logprobs、受限解码、SwiGLU、归一化、KV Cache，以及 LLM/RAG/MCP/Agent/Fine-tuning 等概念概览。README 声明该系列会随新博客和视频持续增长。仓库本身不含可安装运行的软件。
+由 Outcome School 创始人 Amit Shekhar 维护的 LLM 原理教学系列，以博客与视频形式逐步讲解 tokenization、BPE、Stop Token、Attention 数学（Q/K/V、√dₖ 缩放、因果掩码）、反向传播、交叉熵损失、logprobs、约束解码、Transformer 架构、FFN、SwiGLU、归一化与 KV Cache 等主题，每节附要点清单与入口链接。仓库声明系列会持续扩充。仓库本身不含可安装运行的产品代码，仅为学习资源索引。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 覆盖 tokenization→attention→推理优化的分步教程系列
-- Attention 数学推导（Q/K/V、√dₖ 缩放、因果掩码）配数值示例
-- 博客与视频两种形式，含代码示例
-- 作者声明系列持续扩展
+- 覆盖从 tokenization 到注意力机制再到推理优化的分步讲解
+- 多个主题附逐步数值示例（如注意力矩阵运算、交叉熵损失计算）
+- 以博客和视频两种形式组织内容并持续更新
 
 ## 适用场景
 
-- 系统学习 LLM 从分词到推理的内部原理
-- 理解 Transformer 架构各组件的数学细节
-- 为 AI 工程实践补充底层概念（RAG、微调、量化）
+- 系统学习 LLM 从文本到 token、嵌入到注意力的内部机制
+- 理解 BPE、Stop Token、KV Cache 等工程概念的原理
+- 通过数值示例掌握注意力与反向传播的数学推导
 
 ## 场景标签
 
@@ -37,8 +36,8 @@
 
 ## 证据(README 行号)
 
+> L3: # LLM Internals
 > L5: **Learn LLM internals step by step - from tokenization to attention to inference optimization.**
-> L28: In this blog, we will learn about how an LLM works. We will also see how text is turned into tokens and embeddings,
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ad605b296dbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05814aa4d26b` · [字段定义](../../DATASET.md)*

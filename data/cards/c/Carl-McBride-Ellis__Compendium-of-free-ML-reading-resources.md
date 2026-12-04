@@ -2,9 +2,9 @@
 
 ⭐ 585 · 推送 2026-12-01 · [GitHub](https://github.com/Carl-McBride-Ellis/Compendium-of-free-ML-reading-resources) · 个人维护
 
-**机器学习免费阅读资源清单：收录 200 本免费书籍与 arXiv 论文**
+**为 ML 学习者汇集 200 本免费机器学习阅读资源**
 
-按 18 个主题分类整理的机器学习免费阅读资源汇编，覆盖数据清洗、数学基础、统计与概率、优化、机器学习、深度学习、强化学习、NLP/LLM、因果推断、共形预测、时间序列等方向，共收录 200 本由作者或出版方免费公开的书籍及 arXiv 论文，每条目标注 PDF 或 HTML 电子书格式，并附目录与各分类计数。README 未涉及任何安装或运行步骤，仓库本体即清单内容。
+按 18 个主题分类整理的免费机器学习书籍与论文清单，覆盖数据清洗、数学基础、统计与概率、优化、回归、机器学习、深度学习、强化学习、NLP/LLM、因果推断、时间序列等方向，共收录 200 本书。每条标注资源形式（PDF 或 HTML 在线书），并注明所有书籍均由作者/出版方免费开放，arXiv 论文天然免费。清单本身不提供软件功能，仅作为阅读资源目录。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录 200 本免费书籍，按 18 个主题分类组织
-- 每条目标注 PDF 或 HTML 电子书格式
-- 包含 arXiv 论文及作者/出版方免费公开的书籍
+- 按 18 个主题分类收录 200 本免费书籍与论文
+- 每条条目标注 PDF 或 HTML 在线书形式
+- 覆盖从数学基础到 LLM、因果推断的完整学习路径
 
 ## 适用场景
 
-- 系统学习机器学习数学基础与统计知识
-- 查找深度学习、强化学习、因果推断等方向的免费教材
-- 为教学或自学课程挑选参考书目
+- 系统学习机器学习时按主题查找免费教材
+- 补充特定方向（如因果推断、共形预测）的阅读材料
+- 教学或自学时挑选统计与数学基础书目
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 ## 证据(README 行号)
 
 > L1: # Compendium of free ML reading resources
+> L5: ## ToC
 > L25: Total number of books: **200**
-> L27:  Note: All books listed here have been made freely available by their respective authors/publishers, and all arXiv 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `3fb5543f7761` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f41eac77bd0a` · [字段定义](../../DATASET.md)*

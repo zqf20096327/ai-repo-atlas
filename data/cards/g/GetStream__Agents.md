@@ -2,9 +2,9 @@
 
 ⭐ 8,224 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://visionagents.ai) · 组织维护
 
-**Go 后端框架：构建文本/语音/视频 AI Agent**
+**用 Go 快速搭建文本/语音/视频 AI Agent 的后端框架**
 
-Stream Agents 是用于构建文本、语音和视频 agent 的 Go 后端。Agent 通过文件夹结构加 YAML 定义，配套多种后端语言（Python/Go/Node/Ruby/PHP/.NET/Rust）与客户端 SDK（Swift/Kotlin/React/Flutter/React Native）。内置 LLM 与 STT 路由、知识库、技能、工具调用与 MCP、电话收拨、Slack/WhatsApp 等连接器、会话持久化、沙箱、搜索、仿真测试与监控，并提供按日/周/月的美元消费限额等成本控制手段。支持自托管或使用带免费额度的托管版本。
+以 Go 实现的 Agent 后端，通过文件夹结构加 YAML 定义 agent，配套 Python/Go/Node/Ruby/PHP/.NET/Rust 后端 SDK 与 Swift/Kotlin/React/Flutter/React Native 客户端 SDK。内置知识库、技能、护栏、路由、连接器、电话、沙箱、记忆与持久化等组件，提供 CLI 初始化与测试命令、会话监控、token 用量统计与按日/周/月的消费限额。可自托管或使用其托管版本，托管版含免费额度与按量计费。
 
 ## 筛选速览
 
@@ -21,26 +21,25 @@ Stream Agents 是用于构建文本、语音和视频 agent 的 Go 后端。Agen
 ## 能力要点
 
 - 文件夹结构 + YAML 定义 agent，CLI 一键初始化与测试
-- 多语言后端 SDK 与六种客户端 SDK，覆盖 chat/voice/video
-- 内置 LLM/STT 路由、电话、连接器、记忆与持久化、沙箱
-- Session/聚合级 token 统计与按组织的支出限额
+- 多语言后端 SDK 与五类客户端 SDK（聊天/语音/视频）
+- 内置模拟拨测与监控、token 用量统计与消费限额
+- 连接器体系覆盖 Slack/WhatsApp/Notion/Salesforce 等，支持 MCP
 
 ## 适用场景
 
-- 给应用快速加上文本/语音/视频 agent 能力
-- 接听呼入电话自动处理订单或筛选候选人
-- 在多个底层模型间切换并控制 AI 成本
-- 用仿真脚本在上线前回归测试 agent 行为
+- 给自己的应用添加聊天、语音通话与视频 agent
+- 构建接听/外呼电话的语音 agent（如订餐、筛选候选人）
+- 搭建带知识库与沙箱的客服支持 agent
+- 需要切换底层模型并控制成本的团队
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `语音 Agent` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: Stream Agents is a Go backend for building text, voice and video agents.
-> L11: 1. Agents are defined in a folder structure + YAML
-> L13: 3. All the components you need are integrated with sensible defaults. (Guardrails, Knowledge, Routing, Connectors, 
+> L14: 3. All the components you need are integrated with sensible defaults. (Guardrails, Knowledge, Routing, Connectors, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `29335204cfa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a338c6896bbd` · [字段定义](../../DATASET.md)*

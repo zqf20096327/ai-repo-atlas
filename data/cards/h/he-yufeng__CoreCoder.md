@@ -2,9 +2,9 @@
 
 ⭐ 1,988 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**千行 Python 极简编程 Agent，供学习源码后自行分叉**
+**千行级可读 Python 编码 agent，供学习与 fork**
 
-以可通读为目标的极简 coding agent：引擎约 1,738 行、全包 26 文件 3,872 行纯 Python，提供主循环、8 个工具（bash/文件读写/grep/子 Agent 等）、三级上下文压缩、plan mode、hooks、checkpoints 与 token 成本统计。默认走 OpenAI 兼容 API，经两个环境变量切换模型服务商，可选 LiteLLM 后端。定位不是日常生产工具，而是可打断点、可修改重跑的源码读物，配套 8 篇中英双语解析文章。
+以 Claude Code 类生产编码 agent 为蓝本的极简重实现：引擎（主循环、模型接口、上下文、工具、会话）约 1,758 行，全包 26 文件 3,892 行，定位是可通读、可断点改写的参考实现而非日用工具。功能包含 8 个工具（bash/文件读写编辑/glob/grep/todo/子 agent）、plan 模式、hooks、checkpoints、三级上下文压缩与 token 花费统计；默认走 OpenAI 兼容 API，可配 LiteLLM 可选后端。所有改盘与执行命令操作需用户确认。
 
 ## 筛选速览
 
@@ -16,28 +16,28 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 个工具与 while 循环主循环，端到端可运行
-- 三级上下文压缩：机械裁剪→摘要→紧急收缩
-- 支持 OpenAI 兼容 API、模型回退链与思维链流式显示
-- 提供 8 篇中英双语源码解析文章
+- 引擎约 1,758 行纯 Python，端到端可通读、可断点修改重跑
+- 8 个工具 + MCP 服务器接入（mcp__* 工具）
+- 三级上下文压缩（机械裁剪→摘要→紧急压缩）
+- 模型回退链与 temperature 400 重试等供应商兼容处理
 
 ## 适用场景
 
-- 通读源码理解 coding agent 的实际工作机制
-- 在其基础上分叉开发自己的编程 Agent
-- 用最小实现对比学习生产级 agent 的架构设计
+- 通读源码理解编码 agent 的实际工作机制
+- 在此基础上 fork 出自己的 agent
+- 本地跑通读写文件、执行命令的最小 agent 循环
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `教程课程` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **The nanoGPT of coding agents. A 1.7k-line engine inside 3,872 readable lines of pure Python: understand how a codi
+> L3: **The nanoGPT of coding agents. A 1.7k-line engine inside 3,892 readable lines of pure Python: understand how a codi
 > L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
 > L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `64a684e39873` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `05b355665dce` · [字段定义](../../DATASET.md)*

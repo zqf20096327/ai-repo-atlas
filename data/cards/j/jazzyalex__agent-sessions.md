@@ -2,9 +2,9 @@
 
 ⭐ 960 · Swift · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jazzyalex/agent-sessions) · [官网](https://jazzyalex.github.io/agent-sessions/?campaign=github&ref=about-sidebar) · 个人维护
 
-**给 Mac 开发者统一检索与恢复各 AI 编码 agent 的本地会话历史**
+**Mac 用户的 AI 编码代理会话历史本地浏览与管理应用**
 
-一个本地优先的 macOS 应用，聚合浏览、搜索、分析并恢复多种 AI 编码 agent（Codex、Claude Code、Cursor Agent、Copilot CLI 等 16 种来源格式）的本地会话记录。机制：在本地解析并索引各 agent 的会话文件夹，支持布尔查询、会话 ID 前缀搜索，读取而非改写记录；提供 Codex/Claude 配额逐会话消耗计量、按 API 费率估算成本、会话元数据面板，并可将支持的 CLI 会话在多个终端应用中恢复。通过 DMG 或 Homebrew 安装，需 macOS 14+。
+本地优先的 macOS 应用，聚合 Codex、Claude Code、Cursor 等 16 种 AI 编码代理的本地会话历史，支持布尔查询、文件路径与会话 ID 搜索，可复制 resume 命令或直接在多个终端打开会话。提供 Codex/Claude 的按会话配额消耗追踪、API 等价成本估算与 Session Info 元数据面板。索引、解析、搜索均在本地完成，不上传会话历史，通过 Sparkle 签名更新。要求 macOS 14+。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 在单一应用中搜索 16 种 agent 格式的本地会话历史，索引在本地构建
-- Quota Meter 逐会话显示 Codex/Claude 配额消耗速率与 API 等价成本估算
-- 复制 resume 命令或在 Terminal/iTerm2/Warp/Ghostty 等终端中恢复支持的 CLI 会话
-- 无遥测，不上传会话历史；更新经签名与公证
+- 聚合 16 种 AI 编码代理的本地会话历史，统一搜索浏览
+- Codex/Claude 按会话配额燃烧率与 API 等价成本视图
+- 支持在 Terminal/iTerm2/Warp/Ghostty 等恢复会话
+- 本地索引与搜索，无遥测
 
 ## 适用场景
 
-- 找回某次改动对应的 agent 会话记录并继续该会话
-- 监控多个活跃 Codex/Claude 会话的配额消耗速度
-- 按 agent、模型对比各会话的 token 用量与 API 等价成本
+- 在多个 AI 编码代理的会话历史中查找过去处理过的任务
+- 监控哪些活跃会话正在消耗 Codex/Claude 配额
+- 恢复并继续之前中断的代理 CLI 会话
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码 agent 会话管理
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: Search local conversations from Codex, Claude Code, Cursor, and **13 other coding agents** in one Mac app. Read the 
+> L9: Open source. Your session history stays on your Mac. No telemetry.
 > L42: - **Keep transcripts on your Mac.** Agent Sessions builds its search index locally and does not upload session hist
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `09bb157c9a53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3d3a3e1aa7c0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 6,677 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/BlockRunAI/ClawRouter) · [官网](https://www.npmjs.com/package/@blockrun/clawrouter) · 组织维护
 
-**面向自主 Agent 的本地 LLM 路由器：钱包签名即账户，USDC 按请求付费**
+**面向自主 agent 的本地 LLM 路由器：钱包签名即账户，USDC 按请求付费**
 
-MIT 许可的 TypeScript 开源 LLM 路由器，作为 BlockRun 平台的客户端入口：本地运行 15 维评分路由（<1ms），将请求转发到 93 个聊天模型及图像/视频/语音等接口。支付支持三种路径——USDC x402 钱包签名（Solana/Base，无需注册）、信用卡充值后的 API key、以及 8 个免费模型（无注册无 key）。以 npm 包形式分发，可作为 OpenClaw 插件安装，或以本地代理（端口 8402）方式供 OpenAI 兼容客户端接入；macOS 另提供 Electron 桌面控制面板。
+MIT 许可的 TypeScript 本地路由器，为无法注册账号、无法使用信用卡的自主 agent 提供 LLM 接入：本地生成钱包，通过 x402 协议以 USDC（Solana/Base）按请求结算，也支持信用卡注册充值换取 API key。声称对每个请求做 15 维本地评分（<1ms），路由到能胜任的最便宜模型，聚合 91 个聊天模型及图像/视频/语音等工具与数据源。8 个开放权重模型免费、无需注册。作为 OpenClaw 插件或端口 8402 的本地 OpenAI 兼容代理运行，桌面端提供 Electron 控制面板。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MIT 许可的 TypeScript 开源 LLM 路由器，作为 BlockRun 平台的客户�
 
 ## 能力要点
 
-- 本地 15 维评分路由，<1ms 选出最便宜的可用模型
-- x402 USDC 钱包签名认证，无需账户与 API key
-- 8 个免费模型开箱可用，支持固定模型或 auto 路由
-- 提供 OpenClaw 插件、npm CLI、本地代理与 macOS 桌面端四种形态
+- 本地 15 维评分路由，<1ms 选模型，聚合 91 个聊天模型
+- x402 + USDC 按请求结算，钱包签名即认证，无需注册账号
+- 8 个免费模型开箱即用，无需 key 与钱包
+- 支持 OpenClaw 插件、本地代理接入 continue.dev/Cursor/任意 OpenAI 兼容客户端
 
 ## 适用场景
 
-- 让自主 Agent 通过钱包按请求付费调用多家模型
-- 用 continue.dev/Cursor 等客户端接入本地路由代理降低 API 开销
-- 零成本体验：固定免费模型运行路由器
+- 让自主 agent 自行付费调用 LLM 而无需人工注册账号
+- 为编码助手配置统一的模型路由与计费端点
+- 以本地路由策略降低多模型调用的 API 开销
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `8c36a89dbd7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `fdced06e0af1` · [字段定义](../../DATASET.md)*

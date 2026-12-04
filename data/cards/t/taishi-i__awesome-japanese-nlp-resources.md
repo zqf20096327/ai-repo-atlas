@@ -2,9 +2,9 @@
 
 ⭐ 1,036 · CC0-1.0 · 推送 2026-12-01 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护 · 中文 README
 
-**日语 NLP 资源清单：903 个仓库与 549 个 HF 资源，附搜索技能**
+**面向 NLP 从业者的日语自然语言处理资源清单（911 个仓库）**
 
-按词法分析、句法解析、字符转换、预处理、分句等任务分类组织日语 NLP 资源清单，收录 903 个 GitHub 仓库、549 个 Hugging Face 模型/数据集及 168 个多语资源，每类附下载量、星标与最近提交统计表。提供 Claude Code 与 Codex 插件，内置 search/discover/compare/research 四个技能，可对内置的 1,450+ 条资源数据集进行检索与对比，并按查询语言自动回复。许可证为 CC0-1.0。
+按形态分析、句法解析、字符转换、预处理、分句等任务类别组织日语 NLP 资源的清单，收录 Python/JavaScript 库、LLM、词典、语料库与数据集，并列出各库的周下载量、star 数与最近提交时间。附带的 Claude Code / Codex 插件内置 1,450+ 条资源数据集，提供 search、discover、compare、research 四个技能用于检索与对比资源，支持按查询语言自动切换回复语言。以 CC0-1.0 许可发布，另有配套网站按任务、热度、更新时间浏览资源。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 903 个 GitHub 仓库与 549 个 Hugging Face 模型/数据集
-- 按形态分析、句法解析、转换、预处理、分句等任务分类，附下载/星标/活跃度统计表
+- 收录 911 个 GitHub 仓库与 560 个 Hugging Face 模型/数据集
 - 提供 Claude Code 与 Codex 插件，含 search/discover/compare/research 四个技能
-- 许可证 CC0-1.0
+- 按形态分析、解析、转换、预处理等任务分类，附下载量与维护状态表格
+- 多语言 README（英语/日语/繁体中文/简体中文）
 
 ## 适用场景
 
-- 查找日语形态分析、分句等任务的 Python 库
-- 让 Claude Code/Codex 直接检索并对比日语 NLP 工具
-- 为日语 NLP 项目挑选数据集与语料
+- 查找适合日语形态分析或句法解析的 Python 库
+- 在 Claude Code 中直接检索与对比日语 NLP 资源
+- 为日语语料预处理选择归一化/清洗工具
+- 了解日语 NLP 生态中各库的活跃度与下载量
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
-> L12: - Listed information on 903 GitHub repositories
-> L29: Search, discover, and track Japanese NLP resources directly from Claude Code or Codex using the `awesome-japanese-n
+> L12: - Listed information on 911 GitHub repositories
+> L39: Search, discover, and track Japanese NLP resources directly from Claude Code or Codex using the `awesome-japanese-n
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ccdddf1316b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `04dcb25e5960` · [字段定义](../../DATASET.md)*

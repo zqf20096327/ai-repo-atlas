@@ -2,9 +2,9 @@
 
 ⭐ 2,665 · HTML · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Vincentwei1021/video-talkcraft) · [官网](https://vincentwei1021.github.io/video-talkcraft/) · 个人维护 · 中文 README
 
-**给 Claude Code/Codex 的 agent skill：口播稿+配音自动生成动效解说视频**
+**把 Claude Code / Codex 变成口播视频动效工作室的 agent skill**
 
-一个 AI agent skill（技能包），运行在 Claude Code / Codex 中：用户提供口播稿与成品配音，skill 在本机做字级时间戳对齐、生成 SHOTBOOK 分镜，再用 Remotion 渲染解说成片。内置 108 张动效配方卡（自包含 tsx 源码与 HTML 预览）、七层反 PPT 镜头系统与三重验收（机器闸 + 独立审片）。时间戳对齐默认用 FireRedASR2-CTC（CPU），备选 faster-whisper；可选接入 Fish Audio 生成配音。中文口播优先设计，中英混排支持。附剪映式动效工作台做多轨后期微调。
+video-talkcraft 是 video-shotcraft 系列的口播视频篇，以 agent skill 形式分发：用户提交口播稿与成品配音，agent 在本机做字级时间戳对齐（默认 FireRedASR2-CTC int8，备选 faster-whisper），按语义拍写 SHOTBOOK 分镜，调用 108 张 Remotion 动效配方卡渲染解说成片，并执行静止段检测、音效逐 cue 验证与独立审片的三重验收。附剪映式动效工作台支持多轨微调与透明通道导出。环境依赖 Node 18+、Python 3.10+、ffmpeg；商业使用需事先授权。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 字级配音同步：CPU 时间戳对齐，字级偏差中位 20–40ms（README 实测数据）
-- 108 张动效配方卡，每张含自包含 Remotion tsx 源码与可跑 HTML 预览
-- 三重验收：静止段检测、音效轨逐 cue 验证、独立评审子代理审片
-- 动效工作台：多轨时间线后期台，成片可拆七类轨道逐项微调
+- 字级配音同步：CPU 时间戳对齐，动效节拍锚定到具体字
+- 108 张动效配方卡，每张含自包含 Remotion tsx 源码与 HTML 预览
+- 七层反 PPT 镜头系统与三重验收（机器闸 + 独立审片）
+- 剪映式动效工作台：多轨时间线、参数化微调、透明通道导出
 
 ## 适用场景
 
-- 把知识科普、产品评测类口播稿+配音一键做成带动效的解说视频
-- 真人录音先自动剪掉口水词和停顿再做时间戳对齐
-- 给剪映/PR/AE 导出带透明通道的动效叠加素材
-- 为 B 站/抖音等平台批量产出竖屏或横屏解说成片
+- 把口播稿和配音自动做成知识科普/产品评测类解说视频
+- 为长口播稿生成分镜动效后在工作台逐轨微调成片
+- 给真人录音剪掉口水词与停顿后再做字级同步
+- 从动效配方卡画廊挑选模板复用到自己的 Remotion 工程
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: 系列的口播视频篇：一个把 Claude Code / Codex 变成口播视频动效工作室的 AI agent skill。
+> L16: 给它一份口播稿和一条成品配音，它在本机对齐字级时间戳、把每个语义拍写进 SHOTBOOK
 > L204: 一个开源的 AI agent skill（Claude Code / Codex 技能包），用于 AI 视频制作：
-> L207: 跑三重验收，产出可直接发布的解说成片。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `6cbffaf48262` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `0a26ecbd78fe` · [字段定义](../../DATASET.md)*

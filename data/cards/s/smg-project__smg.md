@@ -2,9 +2,9 @@
 
 ⭐ 762 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/smg-project/smg) · [官网](https://lightseek.org/smg) · 组织维护
 
-**Rust 编写的引擎无关 LLM 网关：统一接入多种推理后端**
+**面向大规模 LLM 部署的引擎无关模型路由网关**
 
-Shepherd Model Gateway（SMG）是面向大规模 LLM 部署的模型路由网关：将自托管引擎（vLLM、SGLang、TensorRT-LLM、TokenSpeed、MLX 等）与云厂商（OpenAI、Anthropic、Gemini、xAI、OCI、Bedrock、Azure OpenAI 等）聚合到单一兼容 OpenAI/Anthropic 的端点之后，提供 KV cache 感知路由（radix tree 前缀复用）、10 种路由策略、原生 gRPC 流式管线、多租户与 OIDC 认证、聊天历史存储、MCP 工具执行、WASM 插件与 90+ Prometheus 指标。以 Docker 镜像与 PyPI 包提供，附 CLI 启动命令。
+用 Rust 编写的 LLM 网关，集中管理推理 worker 生命周期，在自托管引擎与云服务商之间做流量负载均衡，统一暴露单一端点。核心机制包括基于 KV-cache 状态的 radix tree 缓存感知路由、原生 gRPC 流水线、prefill/decode 分离、10 种路由策略、Kubernetes pod 发现、多租户控制、OIDC/API-key 认证、WASM 中间件插件、MCP 工具执行，以及 90+ Prometheus 指标与 OpenTelemetry 追踪。聊天历史存储支持 PostgreSQL、Oracle、Redis 或内存，数据留在用户自有基础设施内。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Shepherd Model Gateway（SMG）是面向大规模 LLM 部署的模型路由网�
 
 ## 能力要点
 
-- KV cache 感知路由与 10 种路由策略（radix tree 前缀复用）
-- 兼容 OpenAI Chat/Responses、Anthropic Messages、Gemini 等多套 API
-- 21 种工具调用解析器与 16 种推理解析器，自动模型检测
-- 多租户、优先级准入调度、OIDC 认证、WASM 插件与 MCP 集成
+- 缓存感知路由：以 radix tree 跟踪各 worker 的 KV-cache 状态复用前缀
+- OpenAI Chat Completions/Responses/Embeddings 与 Anthropic Messages、Gemini Interactions 等多套 API 覆盖
+- 10 种路由策略与 21 个 tool-call 解析器、16 个 reasoning 解析器
+- SWIM gossip 与 CRDT 复制状态的多节点高可用部署
 
 ## 适用场景
 
-- 将多套自托管推理引擎与云厂商收敛到统一网关做负载均衡
-- 在企业内做多租户 LLM 服务治理与可观测性监控
-- 在 Kubernetes 集群内做服务发现与多节点高可用部署
+- 统一接入 vLLM/SGLang 等自托管引擎与 OpenAI/Anthropic 等云服务商
+- 大规模部署中最大化 GPU 利用率并均衡多个推理 worker 的负载
+- 多租户场景下按租户做优先级调度、限流与可观测性监控
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Shepherd Model Gateway（SMG）是面向大规模 LLM 部署的模型路由网�
 
 > L15: Engine-agnostic, high-performance model-routing gateway for large-scale LLM deployments. SMG centralizes worker lif
 > L24: |**🔌 One API, Any Backend**|Route to self-hosted engines over HTTP or gRPC, or to OpenAI, Anthropic, Gemini, and xA
+> L65: |**Self-Hosted Engines**|vLLM · SGLang · TokenSpeed · TensorRT-LLM · MLX (Apple Silicon) · any OpenAI-compatible se
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `7f1e820256eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `571ff2ee8105` · [字段定义](../../DATASET.md)*

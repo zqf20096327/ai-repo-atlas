@@ -4,7 +4,7 @@
 
 **给 AI agent 提供网页搜索、抓取与浏览器自动化的 MCP 服务器**
 
-Bright Data 出品的 Model Context Protocol 服务器，向 AI agent 与 LLM 客户端开放 30+ 工具：网页搜索（Bing/Google）、URL 抓取为 Markdown/HTML/JSON-LD、1200+ 预构建站点抓取器的结构化 JSON 输出、远程浏览器自动化，以及向 ChatGPT 发送提示并回收回答文本。工具按分组加载以控制上下文占用。支持托管远程服务器（URL 即用）与本地 npx 实例两种部署；每账户每月 5,000 次免费请求，超出后按量计费，依赖 Bright Data 账户 API token。
+Bright Data MCP 服务器通过 Model Context Protocol 向 AI agent 提供 31 个工具：网页搜索（Bing/Google 结构化结果）、页面抓取为 Markdown/HTML/JSON、1,200+ 预构建爬虫的结构化数据、远程浏览器自动化（15 个工具）及 ChatGPT 响应采集。支持托管远程服务器（一个 URL）与本地 npx 运行两种部署方式，可按 GROUPS/TOOLS 参数裁剪加载的工具以控制上下文消耗。免费层每月 5,000 次请求，超出后按量计费；抓取工具不渲染 JavaScript，需交互的页面走浏览器工具。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Bright Data 出品的 Model Context Protocol 服务器，向 AI agent 与 LLM �
 
 ## 能力要点
 
-- 30+ 工具覆盖搜索、抓取、结构化数据、浏览器自动化
-- 1200+ 预构建抓取器返回 JSON，无需解析 HTML
-- 支持托管远程与本地 npx 两种部署方式
-- 工具分组（GROUPS/TOOLS）按需加载以减少上下文占用
+- 31 个 MCP 工具覆盖搜索、抓取、结构化数据与浏览器自动化
+- 1,200+ 预构建爬虫返回干净 JSON，覆盖 Amazon、LinkedIn、TikTok 等平台
+- 托管 URL 免安装或本地 npx 部署，按 GROUPS/TOOLS 裁剪工具
+- 长页面分片读取（snapshot_id 续读）与每批 5 个 URL 的并行采集
 
 ## 适用场景
 
-- 让 coding agent 实时查询 npm/PyPI/GitHub 包与仓库数据
-- 用 live web 数据回答时效性问题而非仅靠训练数据
-- 采集电商价格、社交媒体指标等结构化数据做市场分析
-- 替换 agent 内置的搜索与 fetch 工具，处理需 JS 渲染的页面
+- 让 AI agent 搜索并阅读实时网页数据回答问题
+- 采集电商平台商品价格、评价与库存结构化数据
+- 为编码 agent 按需获取 npm/PyPI 包元数据
+- 监控社交平台账号帖子与互动指标
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Bright Data 出品的 Model Context Protocol 服务器，向 AI agent 与 LLM �
 ## 证据(README 行号)
 
 > L7:  Web search, page scraping, structured data extraction, and browser automation for AI agents and LLMs over the Model
-> L26: The Bright Data MCP server gives AI agents real-time access to public web data. It exposes **30 tools** covering:
+> L26: The Bright Data MCP server gives AI agents real-time access to public web data. It exposes **31 tools** covering:
 > L35: Two deployment options: a hosted remote server (one URL, no installation) or a local instance via `npx @brightdata/
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `95b2e77bec7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f8d3abfcdbce` · [字段定义](../../DATASET.md)*

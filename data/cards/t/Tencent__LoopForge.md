@@ -2,9 +2,9 @@
 
 ⭐ 6,249 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Tencent/LoopForge) · [官网](https://loopforge.cn) · 组织维护 · 中文 README
 
-**自托管的 coding agent 交付编排平台：LOOP 工作流+人工审批门**
+**自托管工作台：编排编码代理交付代码并经人工审批**
 
-腾讯开源的自托管工作区，团队通过聊天与多个编码 agent 协作交付软件：Main Bot 在 Docker 沙箱中检出仓库、按项目角色分派任务并提交 PR；可复用的交付流程保存为 LOOP，由 Agent、Script、Human-gate 与子 LOOP 节点顺序执行，支持条件路由、暂停重试、从任意节点重跑。以 Compose 部署 GHCR 镜像运行，含 MySQL 服务与内置沙箱，服务监听 8090 端口，首个注册账号为管理员。MIT 许可，支持 GitHub/GitLab/Gitea 等 Git 主机与企业微信通知。
+自托管平台，团队通过聊天与编码代理协作交付软件：Main Bot 在 Docker 沙箱中打开仓库、按项目角色委派任务并提交 PR；可验证的工作方式可保存为 LOOP（含代理节点、脚本节点、人工审批门的可复用交付流程），支持条件路由与分支汇合。以 Go 服务实现，通过 start.sh 拉取 GHCR 镜像并启动 MySQL 与平台服务，监听 0.0.0.0:8090，面向可信团队部署（Docker socket 直通宿主 daemon）。Local 模式已标记弃用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Main Bot 对话工作区与可复用 LOOP 工作流两种工作方式
-- 10 个编码 agent CLI 作为执行器（CodeBuddy/Codex/Claude Code/Cursor CLI 等）
-- 人工审批门可打回指定步骤、暂停/接管运行中的 LOOP
-- 内置 ghcr.io 与南京大学镜像的摘要校验回退机制
+- LOOP 工作流包含 Agent、Script、Human-gate 与子 LOOP 节点
+- 十个编码代理 CLI 作为执行器，每个角色可选 CLI 与模型
+- 人工审批门可暂停、退回指定步骤或从任意节点重跑
+- 支持 GitHub 设备码授权连接仓库，无需 PAT
 
 ## 适用场景
 
-- 团队用编码 agent 以固定阶段和签核流程交付需求
-- 在自建服务器上隔离运行 agent 并保留节点日志与工件
-- 通过审批门控制哪些代码可以合并
+- 团队用编码代理按固定阶段交付需求并保留人工审批
+- 把已验证的修复流程固化为可复用的 LOOP
+- 自托管环境下集中管理多个编码代理 CLI 的密钥与运行
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L24: **LoopForge** is a self-hosted workspace where your team ships software with coding agents. Describe what you need 
 > L26: Coding-agent CLIs do the work: CodeBuddy, Codex, Claude Code, OpenCode, Cursor CLI, Antigravity, Kimi Code, Pi, Dee
-> L33: |How it runs|Main Bot opens a conversation workspace (a Docker sandbox with your repos) on demand and calls project
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `24dee93ca82c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05377df61aee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,006 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
-**OpenClaw 仓库的周检 review bot：扫描 issue/PR 并提出关闭建议**
+**AI 审查机器人：定期扫描 issue/PR 并提出可关闭项与理由**
 
-面向 OpenClaw 系仓库的保守型自动审查机器人：定时扫描开放 issue 与 PR，生成带证据、决策与维护者评论草稿的审查记录，并通过确定性安全门控仅对高置信度项执行关闭。每项维护单条可编辑的标记评论而非重复发帖；输出顾问性标签（复现状态、缺信息、good first issue 等）供维护者过滤；维护者可通过 @clawsweeper review/re-review/explain/stop 命令交互。状态存于 Cloudflare Durable Object/R2，提供实时仪表盘；Commit review 通道已于 2026 年 7 月退役。
+面向 OpenClaw 系仓库的自动化审查机器人：按计划扫描开放 issue 与 PR，生成含决策、证据、建议评论与 GitHub 快照哈希的审查记录，并同步为每条目一条可就地编辑的公开评论。仅在实现、不可复现、重复/被取代、外部 PR 长期搁置等高置信场景下提出关闭建议，apply 前重取 GitHub 实时状态并经多项确定性安全门校验；维护者可用 @clawsweeper 命令触发审查、解释或停止。状态存储于 Cloudflare Durable Object 与 R2，提供只读仪表盘。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 定时+事件驱动的 issue/PR 审查，输出带证据与快照哈希的持久化记录
-- 确定性安全门控：仅在 10 类明确情形下提出关闭建议
-- 维护者评论命令（review/re-review/explain/stop）与权限路由
-- Cloudflare Durable Object/R2 状态存储与实时仪表盘
+- 每周定时扫描 issue/PR 并生成含证据的审查记录
+- 多条确定性安全门约束的关闭建议，维护者条目默认保持开放
+- @clawsweeper review/re-review/explain/stop 评论命令
+- Cloudflare Durable Object/R2 状态存储与只读仪表盘
 
 ## 适用场景
 
-- 维护者每周清理积压 issue/PR 的关闭建议
-- 给仓库 issue 打顾问性标签便于分诊过滤
-- 外部贡献者请求对自己的 PR 做只读审查
+- 自动审查积压的 issue 与 PR 并给出关闭理由
+- 维护者用评论命令按需触发单项审查或说明
+- 通过仪表盘查看审查队列与通知状态
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: ClawSweeper is the conservative review bot for OpenClaw repositories. It keeps
-> L27: one-item reviews. Each review writes
-> L82: Apply and artifact replay also maintain Codex-authored decision packet JSON at
+> L25: Scheduled runs scan open issues and pull requests, while target repositories can
+> L113: ClawSweeper may propose a close only when the item is clearly one of these:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d117663be620` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `68151b003bb2` · [字段定义](../../DATASET.md)*

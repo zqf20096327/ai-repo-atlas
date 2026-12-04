@@ -2,9 +2,9 @@
 
 ⭐ 6,205 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
 
-**为 Paperless-ngx 文档库自动生成元数据并支持问答的工具**
+**为 Paperless-ngx 或独立文档库自动打标归档并支持问答的工具**
 
-自动分析文档并填写标题、标签、通信方、文档类型、日期与自定义字段，支持自然语言向整个档案提问并给出带出处的回答。可作为 Paperless-ngx 2.x/3.x 的扩展，也可用内置档案独立运行（支持上传、文件夹监视、邮件、WebDAV 等取件途径）。通过 PaddleOCR 在本地识别扫描件与照片，并可生成可搜索 PDF；提供 MCP 服务器供 agent 检索与修改文档。以 Docker 方式部署，端口 3000，含设置向导、双因素认证与单点登录。
+Paperless-AI 分析文档并自动填写标题、标签、通信方、文档类型、日期与自定义字段，支持自然语言就整个档案库提问并给出带出处的回答。可作为 Paperless-ngx（2.x/3.x）的扩展运行，也可用内置档案独立运行（上传、文件夹监听、邮件、WebDAV）。内置 PaddleOCR 本地 OCR 处理扫描件，支持写入可搜索 PDF；提供 MCP 服务器供 agent 检索和操作文档、工作流规则、日历订阅、备份恢复、双因素认证与单点登录。通过 Docker Compose 部署，配置向导选择 AI 提供方与处理选项。README 说明本项目为个人业余项目，v4 大部分代码由 AI 编码工具辅助完成。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自动填写文档元数据，支持定时或 Paperless-ngx 工作流触发
-- 本地 PaddleOCR（CPU 或 NVIDIA GPU）读取扫描件并生成可搜索 PDF
-- 自然语言档案问答，混合关键词与向量检索并引用来源
-- 内置 MCP 服务器，供 Claude 等 agent 搜索/读取/修改文档
+- 自动填写文档元数据：标题、标签、通信方、类型、日期与自定义字段
+- 自然语言档案问答，混合关键词与向量检索，回答附出处
+- PaddleOCR 本地 OCR（CPU 或 NVIDIA GPU），可生成可搜索 PDF
+- MCP 服务器供 Claude、Hermes、OpenCode 等 agent 搜索/读取/修改文档
 
 ## 适用场景
 
-- 自动为 Paperless-ngx 新文档补全标题、标签与类型
-- 用自然语言查询租房合同、账单等档案内容
-- 扫描件批量本地 OCR 并生成可搜索 PDF
-- 让外部 agent 通过 MCP 管理和检索文档库
+- 自动为扫描文档打标签和分类，免去手动整理
+- 用自然语言查询整个档案库，如查找某份合同的签署时间
+- 在完全本地环境下（Ollama）处理敏感文档
+- 从 Paperless-ngx 迁移或与其配合使用，保留文档 ID
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`OCR` `文档解析` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: **Paperless-AI** analyzes your documents and fills in title, tags, correspondent, document type, date and custom fie
-> L10: AI providers: OpenAI, Anthropic (Claude), **Ollama (fully local)**, Azure OpenAI and every OpenAI-compatible API (D
 > L19: - **Ask your archive** – questions in plain language, hybrid keyword and vector search, answers with sources
+> L22: - **AI agents (MCP)** – an MCP server for Claude, Hermes, OpenCode and other agents: search, read, ask, change and 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `90199d5296a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c9c0acd71266` · [字段定义](../../DATASET.md)*

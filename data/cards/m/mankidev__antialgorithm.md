@@ -1,16 +1,16 @@
 # mankidev/antialgorithm
 
-⭐ 1,177 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mankidev/antialgorithm) · 个人维护
+⭐ 1,177 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mankidev/antialgorithm) · 个人维护 · 中文 README
 
-**让 AI agent 远离平庸首选答案的创意技能包**
+**让 Agent 在创意工作中远离最平庸首选的技能**
 
-一个面向创意工作的 agent 技能：命名、故事、游戏点子、海报、UI。机制是让模型先说出其最初、最平均的选择，再基于项目理由移开。附四个 Python 脚本：seed.py 用系统随机性生成视觉/文本/创意起点并保存历史避免重复；moves.py 记录每次非默认答案的手法避免复用；rough.py 抖动 SVG 线条产生手作感；check.py 渲染 SVG 检查文字越界、遮挡、对比度等问题。支持 skills CLI、git clone 及 Claude Code 插件三种安装方式，脚本需 Python 3。
+一个面向创意类工作的 Agent 技能：使命名、故事、游戏点子、海报、UI 等任务中的模型先明确说出其最初的“平均”选择，再基于项目理由偏离它。附带 Python 脚本组：seed.py 从系统随机性生成起点并记录历史避免重复，moves.py 记录偏离默认答案的手法日志供模型读取避免复用，rough.py 扰动 SVG 线条营造手工感，check.py 检查 SVG 文本溢出/对比度/尺寸问题。脚本需 Python 3，check.py 另需 numpy、Pillow 与 rsvg-convert 或 cairosvg。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 先暴露模型的平均首选，再依据项目理由主动偏离
-- seed.py 基于系统随机性生成起点并跨会话去重
-- rough.py 与 check.py 提供 SVG 手作化处理与排版检查
-- 支持 skills CLI 安装及 Claude Code 插件方式
+- 先指认模型最“平均”的首选，再带理由偏离的创意工作流
+- seed.py 随机种子机制，跨会话去重并支持固定轴位
+- rough.py 对 SVG 做手工风格扰动，check.py 检查文字溢出/对比度/尺寸
+- 通过 skills CLI、git clone 或 Claude Code 插件方式安装
 
 ## 适用场景
 
-- 给项目、产品或游戏起名时避免平庸选项
-- 让 agent 生成海报/SVG 时保持手作风格
-- 为创意写作或 UI 设计引入随机起点
+- 给产品或项目起一个不那么雷同的名字
+- 生成海报/UI 等 SVG 视觉作品时避免模板化结果
+- 为游戏或故事寻找偏离常规套路的创意点子
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Agent skill for creative work: names, story, game ideas, posters, UI. It makes the model name its first, most avera
-> L21: The skills CLI puts it where your agent reads skills, for Codex, Cursor, OpenCode, Claude Code and others:
+> L19: ## Install
+> L45: The scripts need Python 3. `check.py` also needs numpy, Pillow and `rsvg-convert` (or the cairosvg package).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `605f7ec2836c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `b653fffb90ac` · [字段定义](../../DATASET.md)*

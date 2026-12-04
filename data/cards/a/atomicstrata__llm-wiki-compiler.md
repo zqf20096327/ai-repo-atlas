@@ -2,9 +2,9 @@
 
 ⭐ 2,299 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/atomicstrata/llm-wiki-compiler) · [官网](https://llmwiki.atomicstrata.ai) · 个人维护
 
-**把原始资料编译成可引用溯源的互联 markdown wiki 的 CLI**
+**知识编译器 CLI：把原始资料编译成可引用溯源的 wiki**
 
-实现 Karpathy 提出的 LLM Wiki 模式的知识编译器：将论文、笔记、PDF、网页等原始资料经两阶段 LLM 流水线（先抽取概念、再生成 concept/entity/comparison/overview 类型页面）编译为带来源引用与行号溯源的互联 wiki，编译一次后供 agent 与人复用，而非每次查询重新检索。提供 CLI、TypeScript SDK、MCP server 与本地只读查看器，支持 BM25 与语义混合检索、审查队列、过期检测修复、健康度评估，可导出 OKF/JSON/GraphML/Marp/llms.txt。通过 npm 全局安装，运行需 Node.js 24+。
+以 CLI、SDK 与 MCP 服务器形式提供的知识编译工具：将论文、笔记、PDF、网页等原始资料经两阶段 LLM 流水线提取概念并生成带类型（concept/entity/comparison/overview）的互链 markdown 页面，每段声明引用源文件与行号。检索采用语义块搜索加 BM25 重排与 wikilink 图扩展；写入路径强制执行信任门与审查队列，`llmwiki eval` 输出健康度与引用覆盖率。通过 profile.json 可定义实体模式、生命周期状态机与工作流，并提供 AutoSci、Newsroom 等模板。要求 Node.js 24+，npm 全局安装。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 两阶段 LLM 流水线生成带行号引用的类型化 wiki 页面
-- MCP server 暴露 ingest/compile/query/context-pack 等工具给 agent
-- 运行时强制信任门与 fail-closed 的 CLP profile（实体 schema、状态机、审查门）
-- 混合检索（语义块搜索+BM25 重排+wikilink 图扩展）生成证据包
+- 两阶段 LLM 流水线生成带类型页面，声明级源引用与 lint 校验
+- 混合检索：语义块搜索 + BM25 重排 + wikilink 图扩展
+- 运行时信任门与审查队列，规则由运行时强制而非提示词约定
+- MCP server 暴露 ingest/compile/query/lint/eval 等工具给兼容 agent
 
 ## 适用场景
 
-- 把课题组论文和笔记编译成可溯源的知识库供 agent 查询
-- 给 agent 提供稳定引用上下文包而不是一堆散乱文件
-- 长期积累并审查生成知识，检测修复过期页面
-- 以 OKF/JSON/GraphML 等格式与下游系统交换编译后的知识
+- 把一批论文和笔记编译成可检索、可审计的持久知识库
+- 为 agent 提供带引用的上下文包而非散乱原始文件
+- 检测并修复过时、孤立的已编译页面
+- 以 OKF/JSON/GraphML/Marp 等格式导出编译知识供下游使用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L68: Compile raw sources into an interlinked, citation-traceable markdown wiki that agents and humans can browse, query,
-> L70: llmwiki implements the LLM Wiki pattern: instead of re-discovering knowledge from raw files at query time, compile 
+> L66: ## What llmwiki does
+> L86: - **Compiled wiki, not chunks.** A two-phase LLM pipeline extracts concepts, then generates typed pages: `concept`,
 > L96: - **MCP server.** `llmwiki serve` exposes ingest, compile, query, lint, read, status, eval, context-pack, and OKF e
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `98adc0484671` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `451cb0d67c81` · [字段定义](../../DATASET.md)*

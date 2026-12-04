@@ -1,16 +1,16 @@
 # linshenkx/prompt-optimizer
 
-⭐ 43,099 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护
+⭐ 43,099 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护 · 中文 README
 
-**面向 AI 使用者的提示词优化、测试与资产化工具**
+**面向 AI 使用者的提示词优化、测试与评估工具**
 
-提供四种使用形态：网页应用、桌面应用、Chrome 扩展与 Docker 部署。用户从手写、模板、本地导入或 Prompt Garden 获取提示词，在其中进行优化、迭代、评估与收藏管理；支持系统/用户提示词、变量模板、多轮对话测试、Arena 多模型对比、Function Calling，以及文生图/图生图/视频提示词工作区。数据默认本地存储，模型请求发往用户自行配置的服务；支持 MCP 协议接入 Claude Desktop 等 AI 应用。需先在模型管理器中配置可用模型。
+提供提示词的优化、测试、评估与收藏管理，支持四种使用形态：Web 应用、桌面应用、Chrome 扩展和 Docker 部署。核心机制包括一键多轮迭代优化、变量模板复用、同一任务多模型并排对比（Arena）、分析与评估管线驱动的智能改写，并支持文生图与视频提示词工作区。数据默认本地存储，模型请求发往用户自行配置的服务；可通过 MCP 服务器供 Claude Desktop、Codex、Cursor 等客户端复用模型配置与收藏。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 一键优化与多轮迭代改进提示词，支持分析/评估/对比评估流水线
-- Arena 功能：同一提示词在多个模型间并排对比输出
-- 文生图、图生图、多图与视频提示词工作区
-- MCP 协议支持，提供 optimize-user-prompt 等 3 个工具
+- 一键优化与多轮迭代、系统/用户提示词/变量模板/多消息上下文多种优化模式
+- Arena 多模型并排对比与评估管线（单结果评估、对比评估、评估驱动改写）
+- 四种形态：Web、桌面（Windows/macOS/Linux）、Chrome 扩展、Docker
+- MCP 服务器（stdio）供 MCP 客户端复用模型、收藏与历史
 
 ## 适用场景
 
-- 优化并迭代改进写给各主流模型的提示词
-- 用变量模板复用提示词，批量测试不同输入
-- 在多个模型间对比同一任务的效果以选型
-- 将提示词保存为带版本历史的可复用资产
+- 把手头提示词优化后直接在常用模型上测试效果
+- 同一任务在多个模型间并排对比选择
+- 将提示词沉淀为带版本历史的可复用资产
+- 让 AI 助手通过 MCP 复用已有模型配置做提示词优化
 
 ## 场景标签
 
@@ -45,8 +45,8 @@
 ## 证据(README 行号)
 
 > L21: Prompt Optimizer is a powerful AI prompt optimization tool that helps you write better AI prompts and improve the q
-> L48: - 🤖 **Multi-model Integration**: Support for mainstream AI models including OpenAI, Gemini, DeepSeek, Grok, Zhipu A
-> L158: Prompt Optimizer now supports the Model Context Protocol (MCP), enabling integration with AI applications that sup
+> L48: - 🎯 **Intelligent Optimization**: One-click prompt optimization with multi-round iterative improvements to enhance 
+> L162: With the redesigned `@prompt-optimizer/mcp-server` (requires Node.js 24–26), AI assistants can directly reuse your
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d2af86c5d1c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `cf01d7406a15` · [字段定义](../../DATASET.md)*

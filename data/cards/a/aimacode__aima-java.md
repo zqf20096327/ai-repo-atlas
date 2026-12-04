@@ -2,9 +2,9 @@
 
 ⭐ 1,622 · Java · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-java) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**《AI：现代方法》教材算法的 Java 实现，供学习者运行研究**
+**《AI:现代方法》教材算法的 Java 参考实现**
 
-为 Russell 与 Norvig 的教材《Artificial Intelligence: A Modern Approach》提供 Java 实现：核心库 aima-core 以 Maven 构建，AIMA 各章节算法对应书中图表编号编目，每个条目附代码类与对应单元测试类名，并链接 aima-pseudocode 中的伪代码。覆盖搜索、博弈、CSP、逻辑推理、规划、概率推理、时序模型、决策与 MDP 等主题。另含 aima-gui 图形演示模块（Ant 构建）与可在 Binder 在线运行的 notebooks。要求 JDK 17。
+为 Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》提供 Java 实现，按教材章节以表格索引每个算法，链接 aima-pseudocode 的伪代码并配套 JUnit 测试。核心库 aima-core 基于 Maven 与 JDK 17 构建，图形界面示例在 aima-gui（用 Ant 构建），并附带可在 Binder 在线运行的 Notebook，覆盖搜索、约束满足、逻辑、概率推理、强化学习等主题。主要面向学习与教学场景。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按书中图表编号编目的算法索引，链接 aima-pseudocode 伪代码
-- 每个算法附对应 JUnit 测试类
-- notebooks 可在 Binder 在线运行，覆盖搜索到深度学习各主题
-- aima-gui 提供图形界面演示
+- 按教材章节索引全部算法实现，并关联伪代码与测试文件
+- aima-core 用 Maven/JDK 17 构建，可作为 Maven 依赖引入其他项目
+- Notebook 可在 Binder 上在线运行
+- 算法覆盖搜索、CSP、逻辑、贝叶斯推理、规划、MDP 等
 
 ## 适用场景
 
-- 边读教材边运行各章节算法的 Java 实现
-- 通过单元测试了解算法行为
-- 在线 Binder notebook 中交互式学习经典搜索与概率推理
+- 结合教材学习各章算法的 Java 实现
+- 在课程或教学中演示搜索、CSP、逻辑推理等算法
+- 为算法作业或实验复用经过测试的实现
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Java code for the book *Artificial Intelligence: A Modern Approach*.
-> L44: One row per algorithm, in the order of the book, with the same rows in every aimacode repository. Figure is the fig
+> L44: The table has one row per algorithm, in the order of the book, and the same rows in all the aimacode repositories. 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `54080a662a7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `66de98b94f3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,164 · Markdown · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向开发者的 AI 系统设计教程：从 LLM 推理到 RAG 与 Agent**
+**面向工程师的 AI 系统设计分步学习指南**
 
-一份系统整理 AI 系统设计知识的教程仓库，覆盖 LLM 推理（prefill/decode、KV Cache）、GPU 硬件、扩展与负载均衡、缓存、路由、RAG、Agent、多 Agent、语音 AI、护栏、评测、可观测性与成本优化等主题，并给出面试解题框架。内容为分章节的说明文本，每节链接到作者的深入博客。目标读者为希望转入 AI 工程的软件工程师、ML 工程师及准备 AI 系统设计面试的人。无安装或运行步骤，属于纯学习资料。
+由 Outcome School 创始人维护的教学型指南仓库，将 GPU、推理服务器、KV Cache、缓存、路由、向量数据库、RAG、AI Agent、MCP、多智能体、语音 AI、护栏、评测、可观测性与成本优化等内容组织为循序渐进的章节，每节面向初学者写作并链接到深入博客。内容同时覆盖 AI System Design 面试的解题框架与真实案例。仓库为纯文本教程，不包含可运行的代码组件，作者声明内容会随新博客持续增长。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖推理、扩展、缓存、RAG、Agent、评测等主题的章节化教程
-- 提供面试解题框架与案例
-- 每个主题链接到作者的深入博客
-- Mermaid 图展示学习路径
+- 覆盖推理、硬件、缓存、RAG、Agent、评测、可观测性等主题的章节化教程
+- 每节链接到作者的深入博客文章
+- 提供 AI System Design 面试解题框架与案例研究
+- 附 mermaid 学习路径图
 
 ## 适用场景
 
-- 系统学习 AI 系统设计概念
-- 准备 AI 系统设计面试
-- 了解 LLM 生产部署的架构要点
+- 准备 AI System Design 面试
+- 后端/移动/前端开发者了解 AI 系统的构建方式
+- ML 工程师了解模型上生产的系统设计约束
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, a
+> L48: In this guide, we will learn about AI System Design, the discipline of putting GPUs, inference servers, caches, vec
 > L85: ## What Will We Learn in This AI System Design Guide?
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `af747d7c3451` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e92888e36350` · [字段定义](../../DATASET.md)*

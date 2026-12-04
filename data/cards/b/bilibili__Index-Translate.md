@@ -2,9 +2,9 @@
 
 ⭐ 2,260 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
 
-**B 站发布的多语言多模态翻译模型家族，含免费 API**
+**面向开发者/研究者的多语言多模态翻译模型家族（文本/图像/语音）**
 
-Bilibili 发布的翻译模型家族，基于 Qwen3.5，文本模型覆盖 150 种语言并遵循术语、格式等翻译指令。家族包含文本与图像翻译（Index-Translate）、语音转字幕与克隆配音（Index-Echo）、音节控制配音（Index-Homura）与长文档翻译（Index-NativeLong），Omni 版本整合文本、图像、中英文语音识别与语音到文本翻译。提供 2B/9B/35B-A3B 权重（Hugging Face 与 ModelScope）、GGUF/FP8/FP4 量化版、免费 OpenAI 兼容 API 与在线 Demo。
+bilibili 发布的翻译模型家族，基于 Qwen3.5 构建，文本模型覆盖 150 种语言并支持术语、格式等翻译指令。含四个子系列：Index-Translate（文本与图像翻译）、Index-Echo（语音转字幕与克隆配音）、Index-Homura（音节控制配音）、Index-NativeLong（长文档翻译），以及整合文本/图像/ASR/语音翻译的 Omni 系列，提供 2B/9B/35B-A3B 权重、GGUF/FP8/NVFP4 量化版本与免费在线 API。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Bilibili 发布的翻译模型家族，基于 Qwen3.5，文本模型覆盖 150 �
 
 ## 能力要点
 
-- 文本翻译覆盖 150 种语言，支持术语与格式等翻译指令
-- Omni 版本支持图像翻译、中英文 ASR 与中英双向语音翻译
-- 提供 GGUF（llama.cpp）、FP8/FP4（vLLM）官方量化版
-- 免费公开 API，OpenAI 兼容，零 GPU 调用
+- 150 语言文本翻译，支持术语/格式/内容保留类指令
+- 原生视觉编码器的图像翻译，零 OCR 依赖
+- Index-Echo 语音转字幕与保留说话人音色的克隆配音
+- 提供 GGUF（llama.cpp）、FP8/NVFP4（vLLM）量化版本与 OpenAI 兼容免费 API
 
 ## 适用场景
 
-- 调用免费 API 做多语言文本与图像翻译
-- 语音转字幕或保留说话人音色的跨语言配音
-- 保持术语一致的长文档整篇翻译
-- 用 llama.cpp 在本地跑量化权重做翻译
+- 对接 OpenAI 兼容 API 做零 GPU 的文本与图像翻译
+- 用 llama.cpp 在本地运行量化权重做翻译
+- 语音转字幕与跨语言配音工作流
+- 整篇文档翻译并保持术语与人名一致
 
 ## 场景标签
 
-`语音识别` `多模态` · 领域:感知与多模态
+`多模态` `语音识别` `模型量化` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L82: Index-Translate is a family of multilingual, multimodal translation models built on Qwen3.5. The text models cover 
 > L84: - **Index-Translate (Text & Multimodal Vision)**: Covers 150 languages for text translation, with native support fo
+> L16: > **New: Index-Translate-Omni 2B / 9B / 35BA3B** brings together text translation, image translation, Chinese/Engli
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `ad85a98ef450` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `54ff54cd5037` · [字段定义](../../DATASET.md)*

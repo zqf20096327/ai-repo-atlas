@@ -2,9 +2,9 @@
 
 ⭐ 791 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Han-1413141/dsh-cost-meter) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的费用与配额跟踪插件**
+**为 DSH 用户提供会话/模型成本、令牌用量与额度追踪插件**
 
-以 DSH 插件形式运行的成本计量工具：按会话、模型与调用记录费用与 token 用量，聚合显示多提供商账户余额、订阅配额与预算，区分 API 计费与 Plan 等效费用；支持费率编辑、峰谷时段提醒、统计导出与历史导入，提供中英双语界面。需要 Node.js ≥ 20 与 DSH 0.2.0 以上版本，通过 dsh plugin 命令或 Windows 安装脚本安装。
+DeepSeek Harness 的成本追踪插件：按会话、模型和调用记录成本与令牌用量，汇总 API 账单、订阅额度、多服务商余额与自定义预算，提供峰谷计费提醒、缓存命中率统计与用量导出，UI 支持中英双语与明暗主题。以 dsh plugin 形式安装，要求 Node.js ≥ 20 与 DSH 0.2.0+，支持 web 与桌面两种宿主，Windows 另有 PowerShell 安装脚本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按会话/模型/调用粒度记录费用与 token，含父子 subagent 成本归因
-- 聚合多提供商订阅配额与余额，区分 API 费用与 Plan 等效费用
-- 峰谷时段费率分层与切换前弹窗/系统通知
-- 预算控制（日/月/累计/自定义日期）与统计导出
+- 按会话/模型/调用维度追踪成本与令牌用量，含父子代理成本归因
+- 汇总多家服务商订阅额度与余额（Codex、Claude、GLM、Kimi 等）
+- 支持日/月/累计/自定义日期预算与峰谷计费提醒
+- 可同步 DeepSeek 官方价格与 OpenRouter 目录，汇率与倍数可编辑
 
 ## 适用场景
 
-- 跟踪多个 DeepSeek 相关账户的余额与订阅配额
-- 为 LLM 用量设置日/月预算并接收超支前提醒
-- 导出会话费用统计用于对账或复盘
+- 追踪我在 DSH 中各会话的 API 花费与令牌消耗
+- 在同一界面查看多个服务商的订阅额度和账户余额
+- 设置预算并接收峰谷计费切换前的通知
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3:  Cost tracking and subscription quotas for DeepSeek Harness
 > L13: Track costs and tokens by conversation, model and call. View account balances, subscription quotas and budgets toge
-> L24: Requires **Node.js ≥ 20, DSH 0.2.0 or later**, and pnpm available to DSH. See host compatibility.
-> L56: - **Conversation and call costs**: Cost entries in the composer, header and each turn. Inspect rates, tokens, recor
+> L27: dsh plugin --profile web add dsh-cost-meter
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `067887b2b011` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2a29fe56bec7` · [字段定义](../../DATASET.md)*

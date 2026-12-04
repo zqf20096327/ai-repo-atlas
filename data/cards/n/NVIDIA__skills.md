@@ -2,15 +2,15 @@
 
 ⭐ 4,323 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/skills) · [官网](https://docs.nvidia.com/skills) · 组织维护
 
-**NVIDIA 官方 Agent 技能与插件目录，装入 Claude Code 等 agent 使用 NVIDIA 产品**
+**面向编码 Agent 的 NVIDIA 产品技能与插件目录**
 
-NVIDIA 维护的官方 Agent Skills 与 Plugins 目录：Skills 是教会 AI agent 正确使用 NVIDIA 软件的可移植指令集，覆盖 Physical AI/机器人、仿真、CUDA-X 库、RAG 与 AI Blueprints 及平台工具；Plugins 将某产品的技能连同本地 MCP 服务器打包为单一安装。技能由各产品仓库每日自动同步镜像至此，发布前经签名、扫描与评估。通过 skills CLI（npx）或插件市场安装到 Claude Code、Codex、Cursor 等 agent，需 CLI v1.5.16 及以上。
+该仓库是 NVIDIA 官方维护的 Agent Skills 与插件目录：Skills 是教会 AI Agent 使用 NVIDIA 软件的指令集，覆盖 Physical AI、机器人、仿真、CUDA-X 库、RAG 与平台工具；Plugins 将一个产品的技能和所需的本地 MCP 服务器打包为单次安装。技能通过自动化同步流水线每日镜像到本仓库，发布前经过签名、扫描与评估。通过 skills CLI（npx）安装到 Claude Code、Codex、Cursor 等编码 Agent，要求 CLI 版本不低于 v1.5.16。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,23 @@ NVIDIA 维护的官方 Agent Skills 与 Plugins 目录：Skills 是教会 AI age
 
 ## 能力要点
 
-- 通过 npx skills add 命令安装技能，支持 --agent 指定多个目标 agent
-- 插件目录覆盖 CUDA-X 各产品线（BioNeMo、cuDF、cuOpt、CUDA-Q、DeepStream 等）
-- 技能每日自动同步镜像，发布前签名、扫描并评估
-- 提供 NVIDIA Skill Finder 技能，按用途检索并安装合适技能
+- Skills/Plugins 双形态：单个技能经 npx skills add 安装，整组工具集作为 Verified Plugin 安装
+- 支持 Claude Code、Codex、Cursor、OpenClaw、Hermes、Kiro 等多个 Agent 目标（--agent 参数）
+- 提供 Skill Finder 技能自动检索并推荐合适技能
+- 技能经签名、扫描与评估后每日同步镜像发布
 
 ## 适用场景
 
-- 让编码 agent 按 NVIDIA 官方指引调用 cuOpt、cuDF 等 CUDA-X 库
-- 为 Claude Code/Codex/Cursor 一键安装某 NVIDIA 产品的完整工具集插件
-- 用 Skill Finder 为自己的工作流找到并安装对应技能
-- 运行 BioNeMo 分子模拟与药物发现流水线时获取 agent 操作指引
+- 让编码 Agent 按 NVIDIA 官方指引使用 cuOpt、cuDF、BioNeMo 等产品
+- 一次安装把某产品的全部技能打包进 Claude Code/Codex/Cursor
+- 用 npx skills update/list/check 管理已装技能的更新与清理
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `精选清单` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Official, NVIDIA-verified Agent Skills & Plugins for Claude Code, Codex, and other coding agents.**
 > L15: Skills are portable instruction sets that teach AI agents how to use NVIDIA software optimally: Physical AI and rob
 > L17: This repository is a catalog of both. Skills are maintained in their respective product repos and mirrored here dai
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `e0aba1064764` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `1255d757371d` · [字段定义](../../DATASET.md)*

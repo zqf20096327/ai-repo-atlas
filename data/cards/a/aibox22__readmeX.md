@@ -2,9 +2,9 @@
 
 ⭐ 665 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/aibox22/readmeX) · 个人维护 · 中文 README
 
-**给 AI Agent 用的 README 写作技能：创建、审查、优化三条流水线**
+**Agent Skill：让 AI 代理读仓库后撰写、审查并优化 README**
 
-以 Agent Skills 形式分发的 README 写作技能：对话中的 AI 读取 `skills/readmex` 后执行创建、审查、优化三条流水线，可分开使用；审查流水线对照仓库核对正文主张并输出记分卡（五项阻断全部通过、八项至少 14/16），优化流水线把需要保留的图渲染为静态 SVG。扫描与机械检查由仓库内的 Python 脚本完成，图表渲染用 Node.js 脚本，机械脚本只报告事实不打分。安装方式是把技能目录整目录复制到支持 Agent Skills 的工具（如 Cursor）的技能目录。
+readmex 是一个部署在 Agent Skills 宿主（如 Cursor）中的技能，而非独立 CLI。三步工作流：为无 README 的项目起草；对照仓库内容核查命令与声明并输出评分卡；优化静态 SVG 工作流图等视觉资产。安装方式是将 skill 目录复制到宿主的 skills 目录，随后在对话中以 /readmex 提示词调用。审查流程先返回评分卡并等待确认再修改文本；图像生成与 GIF 制作需显式批准。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 创建/审查/优化三条流水线，可独立或组合使用
-- 审查对照仓库文件与行号核对正文主张，核对失败不发布对应图
-- 输出记分卡：五项阻断项加八项评分（至少 14/16）
-- 图表仅支持 architecture 或 workflow 两种类型，可渲染为静态 SVG
+- 三步工作流：创建、对照仓库审查（评分卡）、视觉优化
+- Python 脚本扫描仓库并做机械核查，评分卡基于证据
+- 静态 SVG 工作流图由 Node.js 入口渲染，无需 npm install
+- GIF 制作可选，依赖 Pillow、ffmpeg 与 rsvg-convert/sips
 
 ## 适用场景
 
-- 为还没有 README 的项目快速生成中文 README 初稿
-- 对已有 README 做记分卡式审查，找出与仓库不符的表述
-- 把 README 中的架构图、流程图转为可版本管理的静态 SVG
+- 为缺少 README 的项目快速起草说明文档
+- 对现有 README 做对照仓库的审查与修正排序
+- 为 README 生成架构图与工作流示意图
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: 用创建、审查、优化三条流水线，把 README 写成能对照仓库核对的正文。对话里的 AI 读取 `skills/readmex` 后写作；扫描、机械检查和渲染由仓库里的脚本完成。
-> L9: 三条流水线可以分开用。快速创建只起稿；审查对照仓库核对主张；优化把需要保留的图做成静态 SVG。生图和 GIF 都要明确同意后才会做。
-> L34: 需要能加载 Agent Skills 的工具。技能目录是 `skills/readmex`，安装时整目录复制。Cursor 的用户技能目录是 `~/.cursor/skills`：
+> L30: readmex is an Agent Skill for writing, reviewing, and improving READMEs. It asks the agent to read your repository 
+> L103: readmex runs inside an Agent Skills host rather than as a standalone README generator. The host agent follows the 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `91ca8e1301fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d644f12f7b1f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,668 · HTML · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
-**面向 AI 工程师的 GPU/CUDA/LLM/Agent 系统性学习资源集**
+**面向 AI 工程师的基础设施知识库：GPU/CUDA 到 LLM/Agent 学习资源**
 
-按八个章节组织的中文学习资源集合：GPU 架构与互连（NVLink/CXL/GPUDirect）、AI 集群运维（nvidia-smi/InfiniBand/NCCL）、Kubernetes 云原生 AI 基础设施（HAMi/vLLM+LWS）、CUDA 与 TileLang 编程、昇腾 NPU/CANN、LLM 理论（Tokenizer/MoE/量化）、Agent 与工作流编排、模型训练实战。每章为文章/教程/外部资源导航，全仓库提供 11 处可运行 Demo 总索引。面向 AI 工程师、系统架构师与研究人员，不包含可安装的产品本体。
+以中文撰写的人工智能基础设施学习资源集合，按八个章节组织：硬件架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生平台与 GPU 虚拟化、CUDA 与 NPU 底层编程、LLM 应用开发与编排、机器学习基础、LLM 理论、大模型训练。每章提供概念解析文章、源码级拆解与实战案例链接，仓库内含 11 处可运行 Demo 的总索引。内容以链接与文档门户为主，面向系统性学习路径而非运行时工具。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 覆盖硬件架构、集群运维、云原生、CUDA 编程、NPU、LLM 理论、Agent、训练八大板块
-- 全仓库 11 处可运行 Demo 的总索引，含依赖要求与验证状态
-- 含 GPU 虚拟化（HAMi）专题与 70B 模型从零训练复盘
-- 收录 Qwen2 微调、NPU 上 RAG/LoRA 等实战 Notebook
+- 覆盖硬件到应用的八章节 AI 基础设施知识体系
+- 11 处可运行 Demo 总索引，含依赖要求与验证状态
+- 含 GPU 虚拟化（HAMi）、TileLang、DOCA、CANN 等专题源码级拆解
+- 整合 NJU/SJTU 课程与经典教材的机器学习基础路径
 
 ## 适用场景
 
-- 系统学习 GPU 架构、CUDA 编程与 AI 集群运维知识
-- 了解 Kubernetes 上大模型推理调度与 GPU 资源切分方案
-- 为大模型微调与训练工程查找实践资料
-- 入门昇腾 NPU 的 CANN 编程与模型迁移
+- 系统学习 GPU 架构、CUDA 编程与 NCCL 通信
+- 搭建 Kubernetes 上的 GPU 资源管理与推理调度方案
+- 入门大模型理论与 Agent 应用开发
+- 查找 NPU/昇腾工具链的端到端实战资料
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: 本仓库是一个全面的人工智能基础设施（AI Infrastructure）学习资源集合，涵盖从硬件基础到高级应用的完整技术栈。内容包括 GPU 架构与编程、CUDA 开发、大语言模型、AI 系统设计、性能优化、企业级部署等核心领域，旨
+> L5: > - **适用人群**：AI 工程师、系统架构师、GPU 编程开发者、大模型应用开发者、技术研究人员。
 > L7: > - **想直接跑代码？** 全仓库 11 处可运行 Demo 的总索引见 **Demos 总索引**——含依赖要求、对应文章与验证状态。
-> L318: - 从芯片到 Agent：AI 基础设施的阅读地图 - 按本仓库章节体系组织的系统书单，覆盖硬件、集群、云原生、GPU 编程、LLM 理论/训练/推理、Agent、RAG 全链路。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8148acc98a70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e9c17fafbc76` · [字段定义](../../DATASET.md)*

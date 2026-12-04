@@ -2,9 +2,9 @@
 
 ⭐ 1,087 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/jae-jae/fetcher-mcp) · [官网](https://1team.top) · 个人维护 · 中文 README
 
-**基于 Playwright 无头浏览器的 MCP 网页抓取服务器**
+**供 MCP 客户端调用的网页抓取 MCP 服务器，基于 Playwright**
 
-通过 Playwright 无头浏览器抓取网页内容，执行 JavaScript 以处理动态页面；内置 Readability 算法提取正文并去除广告、导航等元素，输出 HTML 或 Markdown。提供 fetch_url 与 fetch_urls（多标签并行抓取）两个工具，自动屏蔽图片、样式等资源以减少带宽。支持 stdio 与 Streamable HTTP/SSE 传输，提供 Docker 部署、调试模式（可显示浏览器窗口用于手动登录）与内网地址默认拦截。
+基于 Playwright 无头浏览器的 MCP 服务器，向 MCP 客户端提供 fetch_url 与 fetch_urls 两个工具：执行 JavaScript 以获取动态页面内容，用 Readability 算法提取正文并去除广告与导航，默认输出 Markdown，也可返回 HTML 或纯文本；支持多 URL 并行抓取、屏蔽图片等资源、超时与导航等待参数。通过 npx 直接运行，可配置到 Claude Desktop，支持 stdio 与 HTTP/SSE 传输并提供 REST 端点，也可用 Docker 部署。HTTP 模式无鉴权，README 提示仅在可信网络使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Playwright 执行 JavaScript，支持动态网页与现代 Web 应用
-- Readability 算法智能提取正文并转为 Markdown/HTML/纯文本
-- fetch_urls 多标签并行批量抓取
-- 默认拦截回环/内网/云元数据目标，HTTP 端点无鉴权需注意部署环境
+- Playwright 执行 JavaScript，抓取动态渲染页面
+- Readability 正文提取，默认输出 Markdown
+- fetch_urls 多标签页并行批量抓取
+- 支持 stdio/HTTP/SSE 传输与 OpenAPI REST 端点
 
 ## 适用场景
 
-- 为支持 MCP 的客户端提供网页内容抓取能力
-- 批量并行抓取多个 URL 并统一输出 Markdown
-- 需要手动登录后抓取需要鉴权的页面
+- 让 MCP 客户端读取需要 JS 渲染的网页正文
+- 批量抓取多个 URL 内容供后续分析
+- 配合 debug 模式手动登录后抓取需鉴权的页面
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L14: MCP server for fetch web page content using Playwright headless browser.
-> L61: - `POST /tools/{name}` - REST endpoint for each tool (`fetch_url`, `fetch_urls`, `browser_install`)
+> L79: Configure this MCP server in Claude Desktop:
+> L136: - `fetch_urls` - Batch retrieve web page content from multiple URLs in parallel
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `dad52628d081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `604297bf492c` · [字段定义](../../DATASET.md)*

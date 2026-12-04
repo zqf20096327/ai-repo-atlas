@@ -2,9 +2,9 @@
 
 ⭐ 455 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/caipe-io/ai-platform-engineering) · [官网](https://caipe.io) · 组织维护
 
-**构建、治理与运行 AI agent 及工作流的开源平台**
+**构建、治理和运维 AI Agent 与工作流的开源平台**
 
-CAIPE 定位为面向平台工程的 AI 平台，覆盖 agent 的创建、部署、治理与运行全周期。其机制组合包括：agent 运行时执行、工作流自动化、技能与 MCP 集成、企业知识接入、身份与授权、可观测性，以及多渠道体验。项目提供每周例会、CNCF Slack 社区频道与项目文档，采用 Apache-2.0 许可证，接受社区贡献。README 中未包含具体安装命令或硬件要求。
+CAIPE 是一个用于构建、部署和管理 AI agent 及工作流的平台：为 agent 提供工具与知识、控制其访问权限、观察其运行状态。团队可通过 Web、Slack、Webex 或 CLI 使用这些 agent。README 包含每周例会、Slack 社区、OpenSSF Baseline Level 1 认证与贡献指南，安装与部署细节需参考其 Getting Started 文档。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ CAIPE 定位为面向平台工程的 AI 平台，覆盖 agent 的创建、部署
 
 ## 能力要点
 
-- 覆盖 agent 构建、部署、治理、运行全周期
-- 集成 MCP 与技能机制、企业知识与身份授权
-- 提供可观测性与多渠道体验
-- 每周例会与 CNCF Slack 社区
+- 支持从 Web、Slack、Webex、CLI 多渠道使用 agent
+- 提供 agent 访问控制与运行可观测
+- Apache-2.0 许可，通过 OpenSSF Baseline Level 1
+- 有每周社区例会与 Slack 频道
 
 ## 适用场景
 
-- 平台工程团队搭建 agent 运行平台
-- 企业对 agent 与工作流做治理和授权管控
-- 接入 MCP 与企业知识构建 agentic 工作流
+- 为团队搭建和管理 AI agent 工作流
+- 统一管控 agent 可访问的工具与权限
+- 在 Slack/Webex 等协作工具中接入 agent
 
 ## 场景标签
 
-`工作流自动化` `多智能体` `LLM 可观测性` · 领域:Agent 开发
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **CAIPE** (pronounced like *cape* 🦸) is an open-source AI platform for building, deploying, governing, and operating
-> L3: License: Apache-2.0
+> L1: # CAIPE: An Open-Source Platform for AI Agents
+> L12: **CAIPE** (pronounced *cape*) is a platform for building, deploying, and managing AI agents and workflows. Give age
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c3c0b7821cd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `29a7a061af77` · [字段定义](../../DATASET.md)*

@@ -2,34 +2,35 @@
 
 ⭐ 977 · JavaScript · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/ningbainb/deepseek-harness-desktop) · [官网](https://ningbainb.github.io/deepseek-harness-desktop/) · 个人维护 · 中文 README
 
-**面向开发者的 DeepSeek Harness 开源桌面工作台客户端**
+**给开发者的 DeepSeek Harness 桌面工作台客户端**
 
-基于官方 DSH Runtime 的跨平台桌面应用，将 AI 对话、代码修改、Git 操作、文件预览、任务看板、定时调度、SSH 远程开发与插件/Skills 管理整合在同一窗口。安装包内置 Node.js、pnpm、MinGit 与 DSH，无需手动准备依赖；桌面宿主独立管理数据目录与更新源，按 BSD-3-Clause 开源。Windows 为正式版，macOS arm64 与 Linux x64 为未签名 Preview。
+基于官方 DSH 运行时的社区开源桌面客户端（Electron），零配置安装包内置 Node.js、pnpm、Git 与 DSH Runtime。功能覆盖 AI 对话与代码修改、文件预览与编辑、Git 图谱与 SCM 操作、任务看板与定时自动化、Skills/插件生态、SSH/手机远程访问、QQ Bot 接入、用量统计、多套皮肤与桌宠。支持 Windows x64 正式版，macOS arm64 与 Linux x64 为 Preview 且未签名。按 BSD-3-Clause 发布，不修改官方源码。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 开箱即用安装包，内置 Node.js、Git、pnpm 与 DSH Runtime
-- Agent Team 与性价比模式的多模型协作，支持 Codex、Gemini CLI 等助手同窗协作
-- Browser Use 与 Computer Use 智能操控，操作需逐次审批
-- 手机远程控制、SSH/Web Terminal/SFTP、QQ Bot 接入
+- 零配置安装包，内置 Node.js/Git/pnpm 与 DSH Runtime
+- 任务看板交给 DSH Agent Session 执行并保存 Task Run 与 Evidence
+- SSH/Web Terminal/SFTP/端口转发与手机远程控制
+- Browser Use 与 Computer Use 智能操控，默认关闭且逐次审批
 
 ## 适用场景
 
-- 在一个桌面应用里完成 AI 对话驱动的代码修改与 Git 提交
-- 把周期性开发维护任务交给看板与定时调度执行
-- 从手机或 SSH 远程接入本机 AI 编程工作区
+- 在一个桌面应用中完成 AI 对话、代码修改与 Git 操作
+- 通过任务看板与定时任务管理周期性开发维护工作
+- 用手机或 SSH 在远程环境接入本机 Harness 工作区
+- 通过 QQ Bot 让聊天工具联动本地 Agent
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L7: DeepSeek Harness Desktop 是基于官方 DSH 的社区开源桌面工作台，用于对话、项目、插件和任务自动化。
-> L454:  让 DeepSeek Harness 成为 Windows、macOS 与 Linux 上可以每天使用的 AI 编程桌面工作台。
+> L257: 桌面版直接运行 DeepSeek Harness Web Surface，并由桌面宿主管理本地 DSH Runtime。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d58030c2a439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ca6d01a36ea9` · [字段定义](../../DATASET.md)*

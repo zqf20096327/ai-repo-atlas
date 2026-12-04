@@ -2,9 +2,9 @@
 
 ⭐ 1,646 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
 
-**normalizing flows 资源策展清单：论文、软件包、仓库与博文**
+**归一化流学习资源清单：论文、应用、视频、软件包汇总**
 
-janosh 维护的 normalizing flows（NF）主题 awesome 清单：收录 60 篇出版物、14 个软件包（按 PyTorch/TensorFlow/JAX/Julia 分类）、18 个代码仓库、8 个应用、8 个视频与 5 篇博文。条目含论文摘要、代码链接与日期；主题覆盖密度估计、贝叶斯采样、分子模拟、时间序列预测、对抗攻击等 NF 应用。接受 Pull Request 贡献，带链接检查与 DOI。
+以 awesome-list 形式收录归一化流（Normalizing Flows）相关资源，按 Publications（60 条）、Applications（8 条）、Videos（8 条）、Packages（14 条，按 PyTorch/TensorFlow/JAX/Julia 框架分类）、Repos（18 条）、Blog Posts 组织。每条论文附日期、作者与摘要式描述，多数附代码链接。本体是链接目录，不包含可运行软件；安装与运行说明仅指各被收录仓库自身。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ janosh 维护的 normalizing flows（NF）主题 awesome 清单：收录 60 篇�
 
 ## 能力要点
 
-- 60 篇论文逐条附摘要与代码链接
-- 14 个 NF 软件包按 PyTorch/TensorFlow/JAX/Julia 四框架分类
-- 覆盖密度估计、贝叶斯采样、分子模拟、时序预测等应用方向（8 个应用条目）
+- 收录 60 篇归一化流相关论文并附摘要与代码链接
+- Packages 按 PyTorch、TensorFlow、JAX、Julia 四类框架分组
+- Applications 与 Videos 等多类型资源分类组织
+- 接受社区 Pull Request 与链接检查维护
 
 ## 适用场景
 
-- 查找 normalizing flows 的经典与最新论文及对应实现
-- 按深度学习框架选择可用的 NF 软件包
-- 了解 NF 在科学计算与贝叶斯推断中的应用案例
+- 入门归一化流时查找论文与讲解视频
+- 按框架筛选可用的 NF 实现包
+- 调研密度估计、生成建模等方向的 NF 研究进展
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2474f516cb4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d3137759ff60` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 981 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/tommy0103/obelisk) · [官网](https://obelisk.antinomie.org) · 个人维护 · 中文 README
 
-**把多个编码 agent 的历史会话索引成可查询数据库供 agent 与人使用**
+**把多个编码 agent 的历史会话索引成可查询数据库**
 
-Obelisk 将本地多种编码 agent（Claude Code、Codex、GitHub Copilot 等 13 个 provider）的历史会话索引进同一个 SQLite 数据库并保持增量更新。面向两类用户：agent 通过 CLI 与技能用 JS 查询自身会话历史；人类通过 Electron 桌面应用浏览会话、管理记忆文件、查看用量统计与周期回顾卡片。要求 Node.js 22.13+，FTS5 全文检索覆盖所有层，桌面应用运行时索引写入由其独占，CLI 保持只读。
+Obelisk 将本地 13 种编码 agent（Claude Code、Codex、Devin 等）的会话、消息、工具调用、subagent 记录索引进一个 SQLite 库，通过 FTS5 全文检索，供两类受众使用：agent 侧提供 CLI 与技能，agent 编写 JS 查询并用自己的历史回答问题；人类侧提供 Electron 桌面应用浏览会话、管理记忆文件、查看 token 统计与周报卡片。支持每周/月 recap 卡片生成、markdown 记忆注册与召回、被取代历史的 inactive 行保留。需 Node.js 22.13+，CLI 零运行时 npm 依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Obelisk 将本地多种编码 agent（Claude Code、Codex、GitHub Copilot 等 1
 
 ## 能力要点
 
-- 13 个 provider 的会话统一映射到同一 SQLite schema，行带 source 前缀防碰撞
-- agent 侧提供 search()/sql() 等 JS 查询接口与 /obelisk 技能
-- markdown 记忆文件经审批注册后可在后续会话通过 memories() 召回
-- Electron 桌面应用含会话浏览、热力图、token 图表与回顾卡片
+- 13 种 provider 会话统一投影到共享 SQLite schema，FTS5 全文检索
+- agent 侧技能让 agent 编写 JS 查询并生成 `search()`/`sql()` 查询
+- 记忆层：agent 提议 markdown 记忆文件，批准后经 `obelisk --attune` 注册
+- Electron 桌面应用提供会话浏览、活动热力图与可分享 recap 卡片
 
 ## 适用场景
 
-- 让编码 agent 查询自己过去的会话记录回答'上次改了什么'
-- 浏览和检索散落在各工具目录里的 agent 会话历史
-- 生成每周/每月可分享的工作回顾卡片
+- 在 agent 会话中用 `/obelisk` 询问上次某 bug 改了哪些文件及原因
+- 查找某文件最近被哪些 sessions 反复修改
+- 找出最近失败的 tool calls 及其所属任务
+- 生成可分享的每周/每月工作 recap 卡片
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ Obelisk 将本地多种编码 agent（Claude Code、Codex、GitHub Copilot 等 1
 
 > L11: Obelisk indexes your local coding-agent history into one SQLite database and
 > L14: - **Agents** — the `obelisk` CLI plus an agent skill that teaches coding agents
+> L17: - **Humans** — an Electron desktop app to browse sessions, manage memories,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8b0d46109b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c7838742b5c1` · [字段定义](../../DATASET.md)*

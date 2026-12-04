@@ -2,9 +2,9 @@
 
 ⭐ 756 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Haohao-end/openagent) · [官网](https://openllm.cloud) · 个人维护 · 中文 README
 
-**给团队构建、编排、发布 AI 应用的全栈平台**
+**全栈 AI 应用平台：构建、编排、发布智能体应用**
 
-OpenAgent 是一个全栈 AI 应用平台，包含 Flask 后端、Celery worker、Vue 3 前端与 Docker Compose 部署栈。核心能力包括：自然语言创建 AI 应用的工作区（草稿/发布/版本对比）、Deep Research 多步推理执行、可视化工作流编辑（LLM/工具/检索/代码/HTTP/分支等节点）、数据集与文档管理（Weaviate/FAISS 检索），以及通过 REST/SSE 的 OpenAPI 交付。运行需至少一个模型提供商 API key，全栈建议 8 GB+ 内存。提供中英文文档。
+全栈 AI agent 平台，供团队构建、编排、发布和运营 AI 应用。后端为 Flask + Celery + LangChain/LangGraph，前端为 Vue 3，提供可视化工作流编辑（LLM、工具、检索、代码、HTTP、分支等节点）、数据集与文档管理及 RAG 检索、Deep Research 多步推理执行、A2A 委托路由，发布应用可经 REST/SSE 的 OpenAPI 接口交付。安装以 Docker Compose 全栈启动，也支持本地开发方式分别运行 API、Celery 与前端；默认沙箱运行在百度 CFC。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenAgent 是一个全栈 AI 应用平台，包含 Flask 后端、Celery worker�
 
 ## 能力要点
 
-- Deep Research 多步任务分解与能力协调执行
-- 可视化工作流编辑器，节点覆盖 LLM、工具、检索、代码、HTTP、分支
-- 数据集管理与 RAG 检索接入应用和工作流
-- 发布应用经 POST /api/openapi/chat 提供 REST/SSE 接口
+- 可视化工作流编辑器：LLM、工具、数据集检索、代码执行、HTTP、参数提取等节点
+- Deep Research 多步任务分解与能力协调（enable_deep_thinking）
+- A2A 委托：主页助手将请求路由到已发布的公共 agent
+- 数据集管理、混合检索（语义/全文），经 OpenAPI REST/SSE 发布应用
 
 ## 适用场景
 
-- 团队构建和发布面向业务的 AI 应用
-- 用可视化工作流编排 LLM、检索与工具调用
-- 管理文档数据集并为应用接入知识检索
-- 通过 OpenAPI 把 AI 应用交付给其他系统调用
+- 团队一站式构建、调试并发布垂直领域 AI 应用
+- 用可视化工作流编排 LLM、工具与知识库检索
+- 通过 A2A 将用户请求分发到多个已发布 agent
+- 为已发布应用提供 OpenAPI 接口供外部系统集成
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `RAG` · 领域:Agent 开发
+`Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  An end-to-end AI agent platform for building, orchestrating, publishing, and operating AI applications.
-> L31: OpenAgent is a full-stack platform for teams building AI applications rather than a single chat demo. The repositor
+> L29: OpenAgent is a full-stack platform for teams building AI applications rather than a single chat demo. The repositor
 > L57: - AI framework and orchestration: LangChain, LangGraph, workflow orchestration, tool calling, A2A delegation, skill
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `ab3c9dc68661` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c73839f4920c` · [字段定义](../../DATASET.md)*

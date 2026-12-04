@@ -2,9 +2,9 @@
 
 ⭐ 636 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/snchimata/tokenfold) · 个人维护
 
-**为 LLM 开发者提供本地可逆上下文压缩，节省 token 预算**
+**LLM 上下文无损压缩工具：本地压缩 schema 与日志、减少 token**
 
-Tokenfold 是一个 provider 中立的上下文压缩工具：核心（Rust 实现）对文本、JSON、分组上下文与 provider 请求做无损结构压缩，在本地完成、不调用第三方服务，并输出可校验的 receipt。可选的 Tokenfold Select 组件（149.6M 参数评分模型）提供查询感知的相关性排序，需显式配置并单独获取模型文件。提供 Python/TypeScript SDK、CLI、MCP 服务器与 OpenAI 兼容本地代理等多种入口。默认路径离线、无需模型或 GPU。
+提供本地运行的上下文压缩 SDK 与多种入口：Python/TypeScript SDK 的 fit() 工作流可将文本、JSON、分组上下文适配到指定 token 预算，核心 Core 路径离线且不依赖模型，压缩可逆（exact JSON-value recovery）。另提供 MCP 服务器（供编码 agent 压缩 shell 输出）、监听 loopback 的本地代理（转发 OpenAI 兼容请求前做无损变换）、CLI 与 Rust 库。可选用 Select 评分器按相关性筛选内容，需单独获取权重与逐次授权。基准数字基于固定 fixtures，README 明示不代表普遍节省或质量保证。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Tokenfold 是一个 provider 中立的上下文压缩工具：核心（Rust 实�
 
 ## 能力要点
 
-- 无损结构压缩：两个 fixture 上 45.6-63.9% token 节省，JSON 值可精确恢复
-- 多种入口：Python/TypeScript SDK、CLI、MCP 服务器、OpenAI 兼容本地代理
-- 可选 Select 评分模型（149.6M 参数）做查询感知相关性排序，需显式同意加载
-- MCP 集成提供 compress/inspect/retrieve/stats 工具及 Git/构建/测试日志预置过滤器
+- Core 结构化压缩在 fixtures 上无损（45.6-63.9%），可精确还原 JSON 值
+- stdio MCP 服务器暴露 compress/inspect/retrieve/stats 工具，预置 Git/diff/构建/测试日志过滤
+- 本地代理监听 127.0.0.1:8787，转发前应用无损变换，凭据原样转发
+- tokenfold init 支持 Claude Code 的 .mcp.json 项目级注册与 doctor 校验
 
 ## 适用场景
 
-- 编码 Agent 处理大体积 shell 输出时压缩内容避免耗尽上下文窗口
-- 在本地代理层压缩发往 OpenAI 兼容上游的请求以降低 token 消耗
-- 将 JSON schema 与日志在本地可逆压缩后再交给模型
+- 编码 agent 输出过大耗尽上下文窗口前压缩 shell/测试日志
+- 让现有 OpenAI 兼容客户端通过本地代理减少发送 token
+- 将 JSON 工具 schema 与 API 响应适配到指定 token 预算
+- 按相关性从超预算上下文中筛选保留内容组
 
 ## 场景标签
 
- · 领域:LLM 基础设施/上下文管理
+ · 领域:LLM 基础设施/上下文与成本优化
 
 ## 证据(README 行号)
 
-> L9:  Python-first SDK. TypeScript alongside it. Rust at the core.
-> L10:  One <code>fit()</code> workflow for text, JSON, grouped context, and provider requests.
-> L160: Coding agents can exhaust context limits on large shell outputs. Tokenfold runs as a
+> L7:  Tokenfold Select brings query-aware relevance ranking to your LLM context. Fit complete context groups to a token b
+> L135: |MCP|`tokenfold mcp serve`|Coding agents and editors; install the CLI first|
+> L186: Start the local proxy once, then point an existing client at it. The proxy
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bea16192eed8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c74177c7623c` · [字段定义](../../DATASET.md)*

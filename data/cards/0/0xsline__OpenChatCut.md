@@ -2,9 +2,9 @@
 
 ⭐ 3,473 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
 
-**本地优先的对话式 AI 视频编辑器，代理直接写真实时间线**
+**开源本地优先的对话式 AI 视频剪辑器，带多轨时间线**
 
-基于 Electron/React/Remotion 的桌面视频编辑器，将多轨时间线编辑与对话式 Agent 结合：内置 Agent 与外部 MCP 客户端共享同一套编辑工具，编辑以提案形式写入可撤销的真实轨道、片段、转场、字幕与媒体，而非一次性生成不可改的视频。支持逐词转录驱动的文本剪辑、图像/视频/语音/音乐生成、WebGL 特效、LUT 与动态图形模板，导出 MP4、SRT、FCFPXML 及完整工程。采用 AGPL 许可，项目与媒体默认保留在本地，API key 保留在服务端。
+基于 Electron/React/Remotion 的桌面视频编辑器，定位为 ChatCut 的开源替代品（AGPL）。将对话式 agent 与专业多轨时间线放在同一工作区：内置 agent 与经 MCP 接入的 Codex/Claude Code 共享同一套编辑工具，编辑以提案形式写入真实轨道、片段、转场与字幕，可继续手动修改、撤销与保存版本。提供词级转写的文本剪辑、WebGL 特效与 LUT、Motion Graphics 模板、图像/视频/语音/音乐生成任务，导出 MP4、音频、字幕与 FCPXML。项目和媒体默认留在本机，API key 可在设置中配置，未配置的功能显式报告缺失而不影响本地编辑。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 Agent 与外部 MCP Agent 共享同一套编辑工具
-- 编辑写入真实时间线轨道，可撤销、可版本化、可继续手动编辑
-- 逐词转录驱动剪辑：文本删除口误/停顿，字幕自动避开人脸
-- 导出 MP4、音频、SRT 字幕、FCPXML 与完整工程数据
+- 内置 agent 与外部 MCP agent 共享同一套编辑工具
+- 多轨时间线：转场、特效、LUT、关键帧，所有 AI 编辑写入真实项目可撤销
+- 词级转写驱动的文本剪辑、自动字幕与说话人处理
+- 提供 macOS/Windows/Linux 桌面安装包及源码、Docker 运行方式
 
 ## 适用场景
 
-- 口播/访谈视频：转录后通过文本删除错误、停顿并自动生成字幕
-- 让 Agent 完成粗剪、转场、配乐与节奏，再手动精修
-- 为短视频平台重构画幅并生成标题、字幕、配音与音乐
-- 开发者用 Codex/Claude Code 经 MCP 检查和修改真实工程
+- 通过文字描述让 agent 完成粗剪、转场、配乐并保留手动微调空间
+- 口播/访谈视频按转写文本删除错误、停顿并自动生成字幕
+- 用 Claude Code 或 Codex 通过 MCP 检查和修改真实剪辑工程
+- 制作短视频与社媒内容后经 agent 发布到各平台
 
 ## 场景标签
 
- · 领域:视频创作/桌面工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L45: OpenChatCut is an **open-source ChatCut alternative**: a video editor that brings **conversational agents** and **p
-> L51: OpenChatCut is built for creators and developers who want AI to participate in the actual editing workflow without 
-> L196: Only add the model or media-service credentials you actually use to `.env.local`. Features without configured thir
+> L57: - 🤖 **Agent-native**: the built-in agent and external MCP agents share the same editing tools.
+> L63: - 📦 **Production-ready exports**: MP4, audio, captions, FCPXML, and complete project data.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `410356306f30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c4f045246028` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 7,585 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ValueCell-ai/ClawX) · [官网](https://claw-x.com) · 组织维护 · 中文 README
 
-**为 OpenClaw AI Agent 提供图形化桌面界面，免去命令行操作**
+**为 OpenClaw AI agents 提供图形界面的桌面应用**
 
-基于 Electron 与 React 构建的桌面应用，内嵌 OpenClaw 运行时，将命令行方式的 AI Agent 编排转为图形界面操作。功能覆盖多会话聊天、Agent 创建与生命周期管理、多渠道管理（含内置微信与钉钉插件）、Cron 定时任务、本地技能管理、模型提供商统一配置（凭据存入系统钥匙串）、语音听写与本地计算机操作。提供安装包与源码构建两种方式，最低 4GB 内存。另提供面向企业的商业版本联系方式。
+基于 Electron + React 的桌面应用，在官方 OpenClaw 核心之上构建，内嵌其运行时，将命令行式 AI agent 编排转为图形界面操作：引导式安装向导、可视化配置、Gateway 进程生命周期管理、多会话聊天界面、agent 创建与删除管理、技能本地管理、定时任务与多渠道（微信/钉钉）管理。预配置模型提供商，凭据存入系统密钥链；提供 Windows/macOS/Linux 安装包，并可从源码构建；企业版需联系获取。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 内嵌 OpenClaw 运行时，一键安装与向导式配置，无需终端命令
-- 多渠道管理：内置腾讯个人微信插件与钉钉连接器
-- Cron 定时任务与可本地管理的技能系统（pdf/xlsx/docx/pptx 技能）
-- 凭据存入系统钥匙串的提供商集成与 macOS/Windows 本地计算机操作
+- 内嵌 OpenClaw 运行时，一键安装与引导式设置向导，无需终端
+- 多会话聊天界面：流式 Markdown、KaTeX、@agent 路由、/skill 卡片
+- 多渠道管理：微信个人号插件与钉钉连接器，含可选 Workspace OAuth
+- 定时任务、本地技能管理及 pdf/xlsx/docx/pptx 文档处理技能
 
 ## 适用场景
 
-- 在桌面上配置和管理多个专用 AI Agent
-- 定时让 Agent 监控信息源并把结果推送到微信/钉钉等渠道
-- 把 Agent 接入开发流程做代码审查与文档生成
-- 为不熟悉命令行的用户搭建 AI Agent 工作流
+- 不想用命令行的用户在桌面端配置和管理 AI agent
+- 通过定时任务自动监控信息源并推送到微信/钉钉等渠道
+- 为开发流程接入 AI 做代码评审与文档生成
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L26: **ClawX** bridges the gap between powerful AI agents and everyday users. Built on top of OpenClaw, it transforms co
 > L47: Building AI agents shouldn't require mastering the command line. ClawX was designed with a simple philosophy: **pow
-> L69: - **🔐 Secure Provider Integration**: Connect OpenAI, Anthropic, Z.AI / GLM, and other providers with credentials st
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `302c34238cbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f7f526ebea7f` · [字段定义](../../DATASET.md)*

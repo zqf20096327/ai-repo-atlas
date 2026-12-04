@@ -4,7 +4,7 @@
 
 **面向企业的数字员工构建与运行平台**
 
-企业级 Agent 平台：通过 Employee → Workflow/SOP → Skill → Connector → Tool 五层能力模型，把大模型编排为客服、销售、数据分析、HR、经营分析等岗位数字员工。关键机制包括 SKILL.md 技能规程播种、StateGraph 状态机含人工审批节点、按 (user_id, employee_id) 隔离的长期记忆、超长对话自动压缩、全链路 run/trace 可观测，以及 SQL 只读校验、工具白名单等安全护栏。需 OpenAI 兼容模型 API，自身不需 GPU；MIT 许可，另提供企业落地技术支持联系方式。
+基于 FastAPI 后端与 Vue 前端的企业 AI 数字员工平台，通过 Employee→Workflow/SOP→Skill→Connector→Tool 五层能力模型，将模型、技能规程、知识库与 MCP 连接器装配为可对话、可审批、可观测的岗位型 agent。内置 8 个示例员工（客服、数据分析、HR、经营分析等），支持 Web/桌面工作台、10 类 IM 接入、PostgreSQL 持久化、HITL 审批护栏、SQL 只读校验与全链路 Trace；模型通过 OpenAI 兼容协议外接，应用本身不需要 GPU。MIT 许可，另提供企业落地咨询服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 五层能力模型：Employee/Workflow/SOP/Skill/Connector/Tool 页面化配置
-- HITL 人工审批中断恢复与敏感词、工具白名单多层护栏
-- 超长对话自动压缩与跨会话长期记忆落盘
-- 企业知识本体：实体/关系、多跳路径、来源溯源与审计
+- 五层能力模型：员工、SOP、SKILL.md 技能、MCP 连接器、原子工具
+- HITL 审批中断与敏感词/白名单/SQL 只读校验等多层护栏
+- 跨会话长期记忆按 (user_id, employee_id) 落盘，超长对话自动压缩
+- 全链路 Trace 记录 LLM 与工具调用输入输出、耗时与 token 消耗
 
 ## 适用场景
 
-- 把客服、销售、HR 等岗位流程固化为可审批的数字员工
-- 在飞书、钉钉、企业微信等 IM 渠道接入企业 Agent
-- 数据分析报告与经营分析的自动化生成
+- 把客服、HR、经营分析等岗位经验固化为可配置的数字员工
+- 在飞书/钉钉/企业微信等 IM 中接入企业问答与审批流程
+- 通过工作台做带只读校验的数据库分析与报告生成
 
 ## 场景标签
 
-`Agent 记忆` `数据分析` `工作流自动化` `知识图谱` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `数据分析` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: UniEmployee 是一套面向企业的**数字员工构建与运行平台**：把专业员工的工作经验、业务流程和判断标准，固化为可随时上岗、可配置、可审批、可观测的 AI 数字员工。通过 **Employee → Workflow/SOP
-> L154: 编译期 `compiler.compile_agent()` 读取 catalog 中的员工配置，按需装配工具与连接器、拼接 system_prompt，最终经 `create_deep_agent()` 生成可运行 agent
+> L144: 3. **发起会话**：进入聊天页选择数字员工并发送消息。
+> L65: - 任意 OpenAI Chat Completions 兼容的模型接口与 API Key（如 DeepSeek、OpenAI）
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `ea898cc6618c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5c85175877e3` · [字段定义](../../DATASET.md)*

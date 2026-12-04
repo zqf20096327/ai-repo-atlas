@@ -2,15 +2,15 @@
 
 ⭐ 8,244 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/osaurus-ai/osaurus) · [官网](https://osaurus.ai) · 组织维护
 
-**macOS 本地 AI agent 平台：本地/云模型+记忆+工具自主执行**
+**macOS 本地 AI 代理运行时：管理模型、记忆、工具与代理**
 
-纯 Swift 编写的开源 agent 运行框架，运行在 Apple Silicon Mac 上，支持完全离线。核心机制是一个 Orchestrator 助手，将请求分派给自带或自定义 agent（各含独立提示词、模型、工具、记忆与工作目录），并支持工作流、定时自动化、分层记忆、Linux VM 沙箱代码执行、浏览器/计算机使用、加密身份与端到端同步。模型可本地（MLX）或云端，切换模型时 agent 与记忆保持不变。需 macOS 15.5+ 与 Apple Silicon；沙箱与 Apple 基础模型需 macOS 26+。
+纯 Swift 编写的开源 macOS 代理框架：单一 Orchestrator 助手调度多个自定义代理，每个代理有独立提示、模型、工具、记忆与工作目录。支持本地 MLX 模型、Apple Foundation Models 与多家云端模型；代理、记忆与密钥本地存储，可完全离线运行。同时作为本地服务器提供 OpenAI/Anthropic/Ollama/Open Responses 格式的兼容端点，并双向支持 MCP。需 macOS 15.5+ 与 Apple Silicon，沙箱 VM 需 macOS 26+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 提供 OpenAI/Responses/Anthropic/Ollama 兼容的本地 API 端点
-- 本地模型经 MLX 运行于 Apple Silicon，亦支持多家云端提供商
-- 既是 MCP 服务器也是 MCP 客户端
-- 隐私过滤器在云端发送前替换设备上的敏感信息
+- 本地服务器提供 OpenAI/Responses/Anthropic/Ollama 四种 drop-in API 端点
+- 代理循环、工作流、定时自动化、分层记忆与文档知识库
+- 双向 MCP：既是 MCP server 又是可接远程 MCP 的客户端
+- 云发送前的本地隐私过滤器，替换姓名/邮箱/密钥等敏感信息
 
 ## 适用场景
 
-- 在 Mac 上离线运行自有 agent 与个人记忆
-- 通过本地 API 端点接入现有开发工具
-- 定时或事件触发的自动化工作流
-- 给 MCP 客户端开放本机工具能力
+- 在 Mac 上离线运行带记忆与工具的本地 AI 代理
+- 给已有 OpenAI/Anthropic/Ollama 客户端提供本地推理端点
+- 用工作流与自动化定时执行多步骤任务
+- 让代理操作日历、邮件等 Apple 原生应用
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6:  Agents, memory, tools, and identity that live on your Mac. Built purely in Swift. Fully offline. Open source.
-> L43: You talk to one assistant, the **Orchestrator**. Ask in your own words and it decides how to handle the request:
-> L55: - **Agents**: custom agents, each with its own prompt, model, tools, memory, working folder, and avatar. They can r
+> L39: Osaurus keeps it on your Mac. Your agents, memory, tools, and keys live locally, work fully offline with local mode
+> L69: - **MCP, both ways**: Osaurus is an MCP server for other clients, and an MCP client that connects to remote MCP ser
+> L113: |OpenAI|`http://127.0.0.1:1337/v1/chat/completions`|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `7f74197bffa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c9f24c4031d0` · [字段定义](../../DATASET.md)*

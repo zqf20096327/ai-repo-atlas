@@ -2,9 +2,9 @@
 
 ⭐ 9,378 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/ai-boost/awesome-prompts) · [官网](https://agentcraft.dev/en/prompts/agents/) · 组织维护 · 中文 README
 
-**面向开发者与 agent 工程的 LLM 提示词、框架与论文清单**
+**面向 LLM 与 agent 开发者的提示词、框架与论文清单**
 
-一个 awesome 类提示词聚合清单：收录 3,239 条日常提示词，覆盖编程、写作、营销、教育、研究等 16 个类别，每条提供英文与中文双语版本（其中 1,190 条标注为机器翻译）；另含面向 Claude Code、Codex、Cline 等编码 agent 的提示词工程条目，以及 agent harness、上下文工程、红队等方向的内容与论文索引。条目以表格加 CSV 原始数据形式提供，并提供在线浏览站点与 Hugging Face 数据集。
+一份 awesome 类型的提示词资源清单：收录 3,324 条覆盖写作、编程、营销、学习等 16 类的日常提示词，每条提供英文与中文双语版本（部分为机器翻译并标注），另设 Prompt Engineering 类目、Claude Code 技能目录、图像与视频提示词、Hugging Face 数据集，以及带论文出处的 agent harness / 循环编排 / 权限分类等工程设计类提示词条目。内容以表格浏览为主，可通过 agentcraft.dev 在线画廊预览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3,239 条双语提示词，按 16 个类别组织，附 CSV 原始数据
-- 收录针对 Claude Code、Codex CLI、Cline、Kimi Code 等工具的提示词架构条目
-- 包含 agent harness 设计、循环工程、多 agent 编排等工程向内容
-- 提供在线画廊与 Hugging Face 数据集两种访问形式
+- 3,324 条日常提示词，按 16 个类别组织，英文/中文双语
+- 收录基于论文与开源项目改写的 agent harness 与循环工程设计提示词
+- 提供 Hugging Face 数据集与在线画廊（agentcraft.dev）
+- 含 Claude Code skills 目录与图像/视频提示词分区
 
 ## 适用场景
 
-- 为编码 agent 工具寻找经过整理的系统提示词模板
-- 查找中英双语的日常写作、营销、学习类提示词
-- 了解 agent harness 与提示词工程方向的相关论文与实践
+- 为编程或写作任务查找现成的双语提示词模板
+- 为编码 agent 设计 harness、循环编排与权限策略时参考提示词范式
+- 检索 prompt engineering 与 context engineering 相关论文条目
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Curated prompts, frameworks, and papers for LLMs — with an engineering bias.
-> L33: **3,239 everyday prompts** for writing, coding, marketing, study, design and more. Every prompt comes in English an
+> L33: **3,324 everyday prompts** for writing, coding, marketing, study, design and more. Every prompt comes in English an
+> L85: |🧱 Agent Harness Designer|System prompt for designing reliable agent runtimes — tool minimization, approval gates, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8b469cb4671c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ff9edae0d246` · [字段定义](../../DATASET.md)*

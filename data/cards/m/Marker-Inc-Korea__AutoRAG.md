@@ -2,9 +2,9 @@
 
 ⭐ 6,441 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · 组织维护
 
-**个人图书馆员 Agent：检索、阅读并引用本机文件**
+**本地优先的个人图书馆 Agent：检索并引用电脑里的文件**
 
-AutoRAG 2.0 定位为个人图书馆员 Agent：对本地文件做混合关键词+语义检索并经重排序，回答中每条论断附带出处引用；可接入 Slack、KakaoTalk、Telegram、GitHub、Obsidian 等数据源与既往编码 agent 会话。提供 Dazzi 桌面应用、TUI、CLI、MCP server、TypeScript API 等多种使用面，支持 macOS/Linux/Windows。语义索引用 MinSync 本地 Qwen3-Embedding-0.6B；旧版 RAG AutoML 工具移入 legacy/ 目录并处于维护模式。
+AutoRAG Agent 是面向办公室工作的本地文件检索 Agent（2.0 版），原 RAG AutoML 工具移入 legacy/ 目录并保持维护模式。核心机制：混合关键词+语义检索配 reranker，回答附带引用出处；语义索引用 MinSync 本地 Qwen3-Embedding-0.6B 引擎在机器上运行。可同时检索 Slack/KakaoTalk/Telegram 等消息源与 GitHub、Obsidian、编码 Agent 会话。通过桌面应用 Dazzi、TUI、CLI、Messenger、MCP server、TypeScript API 等多种界面提供。最低需 8 GB 内存。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ AutoRAG 2.0 定位为个人图书馆员 Agent：对本地文件做混合关键�
 
 ## 能力要点
 
-- 混合关键词+语义检索加重排序，回答附引用出处
-- 本地 Qwen3-Embedding-0.6B 嵌入索引，文件内容默认不出本机
-- 同一引擎覆盖桌面应用/TUI/CLI/MCP server/TypeScript API 多种形态
-- 文件版本堆叠（Latest/Similar/Exact）与 Quick Look 预览
+- 混合关键词+语义检索并配 reranker，回答链接原文出处
+- 本地嵌入引擎（Qwen3-Embedding-0.6B），文件内容默认不发送远端
+- 多数据源检索：消息应用、GitHub、Obsidian、编码 Agent 会话等
+- 提供桌面应用/TUI/CLI/MCP server/TypeScript API 多种使用界面
 
 ## 适用场景
 
-- 在桌面应用中用自然语言提问并核对引用出处
-- 通过 MCP server 给编码 agent 提供本机文件检索
-- 按触发规则让 agent 自动整理新文件
+- 用自然语言询问并让 AI 引用本地文件回答
+- 把本地文件检索接入 Claude Code 等编码 Agent（MCP）
+- 从 Telegram/Discord 聊天应用中查询电脑资料
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `4a502bb97077` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `42be26617585` · [字段定义](../../DATASET.md)*

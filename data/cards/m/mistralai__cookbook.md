@@ -2,9 +2,9 @@
 
 ⭐ 2,373 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mistralai/cookbook) · 组织维护
 
-**Mistral 模型示例笔记本合集，供开发者学习接入用法**
+**Mistral 模型使用示例与教程笔记本集合**
 
-Mistral AI 官方维护的示例仓库，收录官方与社区贡献的笔记本和 Markdown 示例，覆盖 chat、embeddings、RAG、function calling、OCR、moderation、评估、agent 等类别，另设第三方工具区收录 LangChain、LLamaIndex、Ollama 等搭配示例。贡献者需按提交指南以 .md 或 .ipynb 格式提交并标注版本以保证可复现；仓库内置基于 Quarto 的本地预览站点，可渲染已提交的笔记本内容但不执行代码。
+由 Mistral 团队与社区、合作伙伴共同贡献的示例集合，以 .ipynb 与 .md 文件组织成主笔记本与第三方工具两个清单，覆盖 RAG、function calling、OCR、内容审核、评测与 agent 构建等主题，多数示例调用 Mistral AI API。提交需遵循格式、可复现性（标注包版本）与版权等指南；仓库内置基于 Quarto 的本地预览站点用于查看内容，不执行笔记本代码。面向希望学习或展示 Mistral 模型用法的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Mistral AI 官方维护的示例仓库，收录官方与社区贡献的笔记本
 
 ## 能力要点
 
-- 按类别组织的主笔记本表：RAG、function calling、OCR、moderation、评估、agent 等
-- 第三方工具区收录与 LangChain/LLamaIndex/Ollama 等搭配的社区示例
-- 内置 Quarto 本地预览站点，渲染笔记本内容但不执行代码
-- 提供社区贡献的提交指南与内容准则
+- 主笔记本覆盖 RAG、function calling、OCR、moderation、评测、agent 等类别
+- 第三方工具清单收录 LangChain、LLamaIndex、Ollama 等配合使用的示例
+- 内置 Quarto 本地预览站点，渲染笔记本内容而不执行代码
+- 提供社区 PR 提交与内容指南
 
 ## 适用场景
 
-- 学习 Mistral API 在 RAG、OCR、function calling 等场景的用法
-- 查找 Mistral 与 LangChain/Ollama 等框架搭配的示例代码
-- 向官方仓库提交自己的 Mistral 模型示例
+- 按示例学习 Mistral API 的 RAG 与 function calling 用法
+- 参考评测与 LLM-as-a-Judge 笔记本构建离线评估
+- 查找社区中 Mistral 模型与第三方框架搭配的示例
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `RAG` `模型评测` `OCR` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: The Mistral Cookbook features examples contributed by Mistralers and our community, as well as our partners. If you 
 > L7: ## Main Notebooks
+> L125: This repository includes a lightweight Quarto preview site for reviewing Markdown and notebook cookbooks locally.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `483ffa813be7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c15f3fb0dee3` · [字段定义](../../DATASET.md)*

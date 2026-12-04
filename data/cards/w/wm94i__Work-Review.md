@@ -2,9 +2,9 @@
 
 ⭐ 1,854 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/wm94i/Work-Review) · [官网](https://aiqst.com) · 个人维护 · 中文 README
 
-**本地优先的个人工作回顾工具，自动记录活动并生成日报**
+**本地优先的个人工作记录工具，生成日报并可就记录提问**
 
-自动记录前台应用、浏览器页面、窗口标题、使用时长及可选截图与 OCR 文本，组织为可回顾的时间线；基于本地记录回答问题并生成日/周/月报，支持 Markdown/Obsidian 导出。数据默认存于本地 SQLite，AI 默认关闭，需自行配置模型（本地 Ollama/LM Studio 或云端 API）后启用增强问答与摘要；另提供助手扩展（技能、定时任务、MCP 工具审批）与桌面宠物 Beta。定位个人使用，明确排除员工监控场景。
+桌面端个人工作回顾工具：自动记录前台应用、浏览器页面、窗口标题、使用时长及可选截图与 OCR 文本，汇总为统一时间线与统计视图，支持项目时间归属、会话聚合与敏感信息匿名化过滤。在本地记录之上提供两种问答/摘要模式：零配置的基础模板，以及用户自行配置模型后的 AI 增强模式；日报支持 Markdown/Obsidian 分节导出。数据默认存于本地 SQLite，明确声明不面向员工监控场景。macOS/Windows/Linux 提供安装包。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 自动记录应用/网页/窗口标题/时长，可选截图与 OCR
-- 基于本地记录的问答与结构化日报，支持 Markdown/Obsidian 导出
-- AI 可选：本地 Ollama/LM Studio 或 17 种云端模型端点
-- MCP 工具逐次审批、敏感词过滤、按应用匿名化/忽略
+- 自动记录前台应用、浏览器页面、窗口标题与时长，可选截图与 OCR
+- 基础模板模式零配置生成结构化日报，AI 增强模式调用自配置模型
+- 本地 SQLite 存储，支持逐应用匿名化/忽略、敏感词过滤与域名黑名单
+- 助手扩展：本地 SKILL.md 技能、定时只读任务、MCP 工具逐次审批
 
 ## 适用场景
 
-- 回顾我今天实际做了什么、各任务花了多少时间
-- 快速整理并导出每日/每周工作报告
-- 按应用与域名做项目时间归因和专注度统计
+- 回顾今天和最近几天实际做了什么、时间花在哪
+- 快速拼装当天/本周/本月的工作日报并导出到 Obsidian
+- 按项目规则统计任务耗时与上下文切换情况
 
 ## 场景标签
 
- · 领域:个人效率/时间追踪
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  A local-first personal work review tool that records context, helps you review your day, and generates daily report
-> L164: The core of Work Review is always **local recording**. AI's role is to make records easier to read and review, not
+> L174: The core of Work Review is always **local recording**. AI's role is to make records easier to read and review, not
+> L181: Supported providers: Ollama (local) / LM Studio (local) / OpenAI compatible / DeepSeek / Qwen / Zhipu / Kimi / Dou
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `cc12796c391d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `6e039f6a3a29` · [字段定义](../../DATASET.md)*

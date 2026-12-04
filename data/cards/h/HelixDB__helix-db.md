@@ -2,9 +2,9 @@
 
 ⭐ 6,343 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/HelixDB/helix-db) · [官网](https://helix-db.com) · 组织维护
 
-**面向 AI 应用的内置向量与全文检索的 Rust 图数据库**
+**面向 AI 应用的图数据库：内置向量与全文检索**
 
-用 Rust 编写的开源（Apache 2.0）OLTP 图数据库，在对象存储之上支持实体、关系、嵌入与文本的单一事务引擎，可同时做图遍历、ANN 向量检索与 BM25 全文检索。提供 CLI 安装、本地/嵌入式/云三种部署方式，Docker 或 Podman 启动本地实例；通过 Rust/TypeScript/Python/Go 四种 SDK 发送 JSON 查询，源码构建还支持 openCypher 读取与 CRUD。README 声明用途集中于 AI 应用的长期记忆、GraphRAG 与混合 RAG 及知识图谱。
+用 Rust 编写的开源（Apache 2.0）图数据库，构建在对象存储之上，将实体、关系、嵌入向量与文本存于同一事务引擎，支持图遍历、近似最近邻向量检索（可被图遍历预过滤）与 BM25 关键词检索的组合查询。提供 Rust/TypeScript/Python/Go 四种 SDK，通过 HTTP 端点查询；本地运行需 Docker 或 Podman，也支持嵌入式模式与自托管服务器；另有托管云服务。定位场景为 agent 长期记忆、GraphRAG/混合 RAG 与内部知识图谱。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 图遍历预过滤的向量近似最近邻检索，向量作为节点/边属性原生索引
-- 一条查询可组合图遍历、向量相似与 BM25 关键词检索
-- 提供嵌入式模式、本地服务器（内存/磁盘/S3 兼容存储）与托管云部署
-- helix chef 安装查询技能与文档 MCP 并交由编码代理构建应用
+- 图、向量、BM25 三类检索可在同一条查询中组合
+- 向量检索可被图遍历预过滤，限定在关联节点范围内
+- 提供嵌入式模式、本地/自托管服务器（内存/磁盘/S3 兼容对象存储）与托管云三种部署方式
+- helix chef 安装查询技能与文档 MCP 并移交给编码 agent 构建应用
 
 ## 适用场景
 
-- 为 AI 应用存储和检索长期 agent 记忆
-- 搭建 GraphRAG 或混合 RAG 的检索后端
-- 构建关联文档、人员与决策的内部知识图谱
+- 为 agent 应用提供长期记忆存储与检索
+- 搭建 GraphRAG 或混合 RAG 检索层
+- 构建关联文档、人员、工具与决策的内部知识图谱
+- 用一条查询同时做图遍历、向量相似与关键词检索
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L17: HelixDB is an open-source (Apache 2.0) graph database with native vector search and BM25
 > L179: Memory and retrieval for AI applications: long-term agent memory, GraphRAG and hybrid RAG, and
-> L87: Write queries with an SDK and send them to a running instance through `POST /v2/query`. There is
+> L185: No. Vectors are properties on nodes and edges, indexed natively, so embeddings, relationships and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `6504a590ad35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f8ab775ab8a1` · [字段定义](../../DATASET.md)*

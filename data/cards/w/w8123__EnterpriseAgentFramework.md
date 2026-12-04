@@ -2,9 +2,9 @@
 
 ⭐ 1,109 · Java · MIT · 推送 2026-12-03 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · 组织维护 · 中文 README
 
-**企业业务系统智能化改造的智能体开发与运行平台**
+**企业业务系统智能化改造平台：让 AI 在 OA/ERP/CRM 中查数据、办业务**
 
-面向已有 OA、ERP、CRM、eHR 等企业业务系统的智能体开发与运行平台：扫描页面与接口形成能力地图，推荐改造项并生成标准化工程任务交给 AI Coding 工具实施；业务能力以 Capability 形式注册，Agent 负责意图理解与 Workflow 选择，写入类操作需用户确认并保留 Trace 审计。后端为 Java/Spring Boot 五服务架构，配套 Vue 管理端，通过预构建镜像脚本或源码部署。
+面向已有企业业务系统的智能体开发与运行平台，提供系统接入、页面/接口扫描、改造项推荐、AI Coding 任务交付、Capability 注册、Workflow 编排发布与上线治理的全流程。平台通过 SDK（Java/C#/Python/Node/Go/PHP）或 OpenAPI 导入登记业务能力，Embed 与 Page Bridge 将对话入口嵌入原页面并显式注册页面动作，按风险级别执行确认策略并保留 Trace。五服务拓扑基于 Java 17/Spring Boot，含知识库、模型中心与 EvalOps/RunOps。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 页面扫描、改造推荐、AI Coding 实施、验收与上线的完整改造流程
-- Capability / Tool / Workflow 三类对象独立建模与治理
-- READ 自动执行、WRITE 需确认、IRREVERSIBLE 默认拒绝的运行策略
-- MCP Hub 与 A2A 互联中心对外发布 Tool 与远程 Agent
+- 业务接口沉淀为可治理 Capability，支持多语言 SDK 注册与 OpenAPI 导入
+- Agent 负责意图规划，Workflow 按已发布 GraphSpec 稳定执行并留 Trace
+- 按 READ/WRITE/IRREVERSIBLE 风险级别过滤工具并强制确认，后端保留最终鉴权
+- EvalOps 版本化数据集评测与 RunOps 运行证据聚合
 
 ## 适用场景
 
-- 让员工在原有 ERP 页面里用自然语言查库存、建客户
-- 为缺少接口文档的存量系统做有代码依据的智能化盘点
-- 在企业内对 Agent 运行做身份继承、工具白名单和审计追踪
+- 在 OA/ERP/CRM 原系统中嵌入 AI 助手，员工自然语言查数据、填表单
+- 对存量企业系统做有代码依据的智能化盘点与改造推荐
+- 通过 MCP/A2A 将企业能力发布给外部工具与远程 Agent
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `模型评测` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  ReachAI · 面向企业业务系统的智能体开发与运行底座
-> L75: 业务系统继续沿用原有页面、身份、权限、接口和业务规则；ReachAI 在平台侧统一提供智能体调度、工作流执行、模型接入、操作确认和运行追踪。完成基础接入后，后续新增 AI 场景可以持续复用同一套智能运行底座。
-> L116: ReachAI 将任务范围、仓库上下文、修改约束、结构化输出和验收条件封装为标准化工程任务，交付给 Codex、Trae、Cursor 或 Claude Code 执行。AI Coding 工具持续回传进度、问题和交付证据；只有
+> L79: 业务系统继续沿用原有页面、身份、权限、接口和业务规则；ReachAI 在平台侧统一提供智能体调度、工作流执行、模型接入、操作确认和运行追踪。完成基础接入后，后续新增 AI 场景可以持续复用同一套智能运行底座。
+> L285: |平台后端|Java 17、Spring Boot 3.4.5、Spring AI 1.0.0、Spring AI Alibaba 1.0.0.2|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `8e44b500c6f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8baf8a3796c8` · [字段定义](../../DATASET.md)*

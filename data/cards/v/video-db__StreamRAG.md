@@ -2,9 +2,9 @@
 
 ⭐ 506 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/video-db/StreamRAG) · 组织维护
 
-**让开发者在 ChatGPT/Claude 中搜索并播放视频收藏集**
+**给开发者的视频库搜索/播放 Agent 接入方案**
 
-VideoDB 提供的视频搜索与流式 Agent 参考实现：上传视频建立收藏集后，通过 ChatGPT GPT Action（openapi.yaml + Flask 服务）或远程 MCP 服务器（mcp.videodb.io）在 ChatGPT/Claude/Cursor 中执行跨视频搜索、返回摘要答案并播放对应片段，也可发布到 ChatGPT Store。依赖 VideoDB 账户 API key（免费额度 $20），本仓库现为构建自有应用的参考代码。
+面向开发者的视频检索与流式播放方案：将多视频上传为 VideoDB 集合后，可在 ChatGPT、Claude 或任意 MCP 客户端中自然语言搜索视频、获取 RAG 摘要回答并播放片段。仓库提供 Flask 服务端参考实现（含 openapi.yaml 与提示词），用于自建并发布到 ChatGPT Store；现版同时支持一键添加 Claude/MCP 连接器，视频集合存储在用户 VideoDB 账户中，需 VideoDB API key。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ VideoDB 提供的视频搜索与流式 Agent 参考实现：上传视频建立�
 
 ## 能力要点
 
-- 支持经 ChatGPT Action 与远程 MCP 两种方式接入对话工具
-- 跨视频搜索返回实时视频片段或合集
-- 输出摘要式文本回答（RAG）与视频要点洞察
-- 可发布可搜索收藏集到 ChatGPT Store
+- 支持在 ChatGPT 与 Claude 中搜索视频集合并播放片段
+- 提供 Flask 服务端与 openapi.yaml 参考实现，可发布到 ChatGPT Store
+- 提供远程 MCP 服务端地址供 Cursor 等 MCP 客户端接入
+- 支持上传多视频建立集合并生成 RAG 摘要回答
 
 ## 适用场景
 
-- 在 ChatGPT 里搜索自己的视频库并播放相关片段
-- 从长视频中提取要点摘要
-- 把视频收藏集作为可搜索应用发布到 ChatGPT Store
-- 在 Cursor/Claude Code 等 MCP 客户端中接入视频检索
+- 在 ChatGPT 里直接搜索自己的视频库并播放关键片段
+- 构建视频检索 GPT 并发布到 ChatGPT Store
+- 在 MCP 客户端中接入远程视频搜索服务
 
 ## 场景标签
 
-`RAG` `语义搜索` `聊天机器人` · 领域:对话与助手
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L24: Now you can search your video collection in ChatGPT and Claude without building a custom GPT. The collection you up
-> L47: * 🔍 Search across these videos and get real-time video responses or compilations.
-> L49: * 📝 Receive summarized text answers (RAG).
+> L45: It enables developers to:
+> L57: - **Install dependencies:** Run `pip install -r requirements.txt` in your terminal.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `cff7b2ecc164` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `35c699e11d63` · [字段定义](../../DATASET.md)*

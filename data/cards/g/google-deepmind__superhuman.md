@@ -2,9 +2,9 @@
 
 ⭐ 827 · Lean · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google-deepmind/superhuman) · 组织维护
 
-**DeepMind 超人推理团队的项目与数据集合集仓库**
+**DeepMind 数学推理团队的项目与数据集集合**
 
-Google DeepMind Superhuman Reasoning 团队（Thang Luong 领导）的聚合仓库，收录多个项目与数据集：AlphaGeometry（Nature 论文）、AlphaGeometry2（2024 IMO 银牌成果）、IMO Bench 基准套件（含 400 道简答题、60 道专家审校证明题、1000 条人工评分数据的 IMO-GradingBench）、以及数学研究 agent Aletheia（基于 Gemini Deep Think）的提示词与输出。多数内容链接至独立仓库，本仓库以清单与数据发布为主。
+Google DeepMind Superhuman Reasoning 团队的仓库，托管其项目、基准与数据集：AlphaGeometry/AlphaGeometry2 几何求解项目链接、IMO Bench 数学推理基准（含 IMO-AnswerBench 400 题、IMO-ProofBench 60 道专家审核证明题、IMO-GradingBench 1000 条人工评分数据）、Aletheia 数学研究 agent 的提示词与输出、FutureMath 与 Cohen–Lenstra 启发式相关数论结果。面向 AI 数学研究与评测人员提供数据与索引。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Google DeepMind Superhuman Reasoning 团队（Thang Luong 领导）的聚合仓�
 
 ## 能力要点
 
-- 汇集 AlphaGeometry / AlphaGeometry2 等项目入口
-- IMO Bench 三个子基准：AnswerBench / ProofBench / GradingBench
-- Aletheia 数学研究 agent 的提示词与输出数据
+- IMO Bench 三个基准：400 题 AnswerBench、60 题 ProofBench、1000 条人工评分数据
+- Aletheia 发布研究级数学问题上的提示词与输出
+- AlphaGeometry2 记录 2024 IMO 银牌成绩并链接子仓库
 
 ## 适用场景
 
-- 查找超人推理团队各项目的官方入口与论文
-- 使用 IMO 系列基准评测数学推理模型
-- 研究数学研究 agent 的提示词与输出样例
+- 评测 AI 模型的数学推理与证明能力
+- 训练或校准自动评分系统
+- 查阅研究级数学问题的 agent 提示词与输出样例
 
 ## 场景标签
 
-`模型评测` `精选清单` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: This repository hosts projects and datasets created by Google DeepMind's
 > L16: A suite of advanced benchmarks designed to evaluate robust mathematical
-> L29: A math research agent, powered by Gemini Deep Think, that can iteratively
+> L25: * *IMO-GradingBench*: A dataset of 1000 human gradings to advance automatic
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a682a912593f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7cec34da0557` · [字段定义](../../DATASET.md)*

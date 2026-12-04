@@ -2,9 +2,9 @@
 
 ⭐ 2,394 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/KevRojo/Dulus) · [官网](https://dulus.ai/benchmarks) · 个人维护
 
-**面向个人用户的桌面与终端 AI agent，处理文件、shell 与浏览器任务**
+**面向个人用户的省钱型桌面/终端 AI 智能体助手**
 
-开源部分为终端 agent（pip 安装，GPLv3），桌面版为闭源应用，免费层使用用户自备 API key 或本地模型，Operator 订阅提供托管模型额度（Fuel）。功能包括多模型会话中切换（/model）、最多 26 个 agent 的圆桌协作、屏幕操作、语音、Telegram 配对、~1,900 个 MCP 服务器与约 69,000 技能市场、OpenAI 兼容 API 端点。由单人开发者维护，附测试规模与提交统计。
+Dulus 是一个桌面与终端 AI Agent，核心为开源终端代理（GPLv3，pip 安装），另提供闭源桌面应用。它可在用户文件、shell、浏览器和屏幕中执行操作，带持久化记忆、最多 26 席位的多模型 Round Table 协作、缓存优化推理以降低长会话成本。支持 40+ 提供商接入，可安装约 1,900 个 MCP 服务器、约 69,000 技能与 1,946 插件。免费版使用用户自己的 API 密钥或本地模型；托管模型通过付费 Fuel 余额计费。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 最多 26 个模型/agent 的 Round Table 协作与共享任务板
-- ~1,900 MCP 服务器、~69,000 技能、1,946 插件的内置市场与 Auto-adapt
-- 屏幕操作、WebDrive 内置浏览器、实时终端与语音（Astral Voice）
-- OpenAI 兼容 API 端点，可用 Fuel 支付
+- 多模型 Round Table：最多 26 个 AI 代理共桌协作并汇总单一答案
+- 约 1,900 个 MCP 服务器、约 69,000 技能、1,946 插件的开放目录与 Auto-adapt 转换
+- 缓存优化的请求塑形，长会话成本降低
+- 桌面 GUI、CLI、Telegram 多端，含 WebDrive 内置浏览器与实时终端面板
 
 ## 适用场景
 
-- 让 agent 读取文件、跑命令、修测试并持续对话
-- 在桌面端用自备 API key 或本地模型运行 agent
-- 用 Telegram 从手机继续同一会话并审批操作
-- 按工作类型安装技能包到独立工作区
+- 在自己文件、shell 和浏览器中让代理执行开发与日常任务
+- 让多个不同模型就同一问题辩论并给出汇总建议
+- 用自己的 API 密钥或本地模型零成本运行代理
+- 通过 Telegram 在手机上继续桌面上的对话与审批
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: > Dulus is an AI agent for your desktop and terminal. It works in your files, your shell, your browser and your scr
-> L136: ### The Round Table
-> L152: **40+ provider integrations** — the major APIs, local runtimes, and Dulus's own hosted models — with one reasoning
+> L41: > Dulus is an AI agent for your desktop and terminal. It works in your files, your shell, your browser and your scr
+> L157: **40+ provider integrations** — the major APIs, local runtimes, and Dulus's own hosted models — with one reasoning
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ec63d6b25e91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5c9c04e34742` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **本地运行的 AI 语音工作室：克隆声音、生成语音、全局听写**
 
-本地优先的桌面语音应用，整合 9 个 TTS 引擎（Qwen3-TTS、Kokoro、Chatterbox 等）与 Whisper 转写，提供零样本声音克隆、23 种语言语音生成、8 种后处理音效、全局热键听写与多轨 Stories 编辑器。内置 OpenAI 兼容 REST API 与 MCP server，可让 MCP agent 调用语音输出。基于 Tauri (Rust) 构建，macOS/Windows 提供安装包，Linux 需源码构建，支持 Docker 部署；模型与语音数据不离开本机。
+Voicebox 是本地优先的开源语音应用，整合 9 个 TTS 引擎（Qwen3-TTS、Chatterbox、Kokoro 等）支持 23 种语言的零样本克隆与语音生成，并内置基于 Whisper 的语音转文字与全局听写快捷键。提供 REST API 与 MCP 服务器，可将语音输出接入支持 MCP 的 agent；支持 OpenAI 兼容的 /v1/audio/speech 端点。桌面端基于 Tauri 构建，提供 macOS/Windows/Linux 安装包及 Docker 方式；GPU 后端依赖 CUDA/ROCm/MLX，OmniVoice 引擎权重为非商业许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 9 个可切换的 TTS 引擎，支持零样本声音克隆与 50+ 预设音色
-- 全局听写热键 + Whisper STT，转录可经本地 LLM 清洗润色
-- OpenAI 兼容 API（/v1/audio/speech）与内置 MCP server，供 agent 集成语音
-- 自动分块与交叉淡化实现不限长度生成，Stories 多轨时间线编辑
+- 9 个可切换的 TTS 引擎，支持零样本声音克隆与 23 种语言
+- 基于 Whisper 的语音转文字与全局听写热键（macOS 自动粘贴）
+- OpenAI 兼容 API 与内置 MCP 服务器，支持 agent 语音输出
+- 自动分块与交叉淡化支持长文本生成，多轨 Stories 编辑器导出 M4B/MP3
 
 ## 适用场景
 
-- 用几秒参考音频克隆自己的声音并生成多语言配音
-- 在任意应用中按键说话、自动转写粘贴文字
-- 为播客和有声书做多音轨制作并导出 M4B 章节
-- 给 Claude Code、Cursor 等 MCP agent 配置自定义语音输出
+- 用几秒参考音频克隆声音并批量生成配音或有声书
+- 全局快捷键语音听写输入到任意应用
+- 给 Claude Code 等 MCP agent 配置自定义语音输出
+- 在本地离线环境下处理语音合成与转写，数据不出本机
 
 ## 场景标签
 
@@ -46,7 +46,7 @@
 
 > L73: Voicebox is a **local-first AI voice studio** — a free and open-source alternative to **ElevenLabs** and **WisprFlo
 > L78: - **9 TTS engines** — Qwen3-TTS, Qwen CustomVoice, Qwen VoiceDesign, LuxTTS, Chatterbox Multilingual, Chatterbox Tu
-> L213: Voicebox runs OpenAI Whisper for transcription — the same model that backs dictation, the Captures tab, and the `/
+> L85: - **Voice input** — global dictation hotkey with push-to-talk and toggle modes, accessibility-verified auto-paste o
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `1f6cddcca96f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `748bd13ddb8a` · [字段定义](../../DATASET.md)*

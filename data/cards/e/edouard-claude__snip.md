@@ -2,9 +2,9 @@
 
 ⭐ 488 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/edouard-claude/snip) · [官网](https://edouard-claude.github.io/snip/) · 个人维护
 
-**过滤 shell 输出以减少 AI 编码助手 token 消耗的 CLI 代理**
+**为 AI 编码助手过滤 shell 输出的 CLI 代理，降低 token 消耗**
 
-用 Go 编写的 CLI 代理，置于 AI 编码助手与 shell 之间：拦截 shell 命令输出，经声明式 YAML 过滤管道压缩后再送入助手上下文窗口，README 实测会话称节省 60-90% token。内置 132 个过滤器和 20 种管道动作，覆盖 git、go、cargo、npm、docker、kubectl 等命令。通过 `snip init` 以原生 hook 或提示注入方式接入 Claude Code、Cursor、Copilot、Gemini CLI、Codex、Aider 等十余种工具，也可独立或经 shell 别名使用；未匹配的命令原样透传。
+以 CLI 代理形式运行在 AI 编码工具与 shell 之间，通过声明式 YAML 管道过滤命令输出后再送入模型上下文。内置 132 个过滤器覆盖 git、go、cargo、npm、docker、kubectl 等约 100 个命令，提供 20 种管道动作（按行保留/删除、截断、去 ANSI 等），无匹配时命令原样透传。通过 snip init 为 14 种 AI 工具安装 hook 或提示注入，也可脱离 AI 工具独立使用；另提供 token 节省报告（snip gain）。从源码安装需 Go 1.25+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 声明式 YAML 过滤器，过滤器是数据文件而非编译代码
-- 内置 132 个过滤器覆盖 100 种命令、20 种管道动作
-- `snip init` 一条命令接入 Claude Code、Cursor、Codex 等 14 种 AI 编码工具
-- 未匹配命令零开销透传，`snip gain` 输出节省报告
+- 声明式 YAML 过滤器，与二进制引擎独立演进
+- 132 个内置过滤器，覆盖 100 个开发命令
+- 为 14 种 AI 编码工具一键安装 hook 或提示注入
+- 无匹配命令零开销透传，fail-open 设计
 
 ## 适用场景
 
-- 减少 AI 编码助手会话中的 shell 输出 token 消耗
-- 让 Claude Code/Cursor/Codex 等工具自动压缩测试与 git 输出
-- 自定义 YAML 管道压缩特定项目命令的输出
+- 让 Claude Code/Cursor 等 agent 会话少消耗上下文 token
+- 在多个 AI 编码工具间统一命令输出压缩策略
+- 编写自定义 YAML 过滤器处理团队专属命令
+- 脱离 AI 工具单独压缩长命令输出
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
 > L8: **CLI proxy that filters shell output before it reaches your AI coding assistant's context window.** Works with Clau
 > L12: snip sits between your AI tool and the shell, filtering output through **declarative YAML pipelines**. Write a YAML
-> L114: |**Claude Code**|`snip init`|PreToolUse hook (native)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `454a8d21e905` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3f5c3908ba71` · [字段定义](../../DATASET.md)*

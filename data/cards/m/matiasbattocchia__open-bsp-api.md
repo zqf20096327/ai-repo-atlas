@@ -2,9 +2,9 @@
 
 ⭐ 677 · TypeScript · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**自托管多租户 WhatsApp/Instagram/TikTok 消息平台，供 AI agent 读写**
+**自托管的 WhatsApp/Instagram/TikTok 消息平台，供 AI 代理读写消息**
 
-以 Deno 与 Postgres（Supabase）构建的消息平台：通过官方 WhatsApp、Instagram 与 TikTok API 收发消息，数据存入 Supabase 数据库，API 为 PostgREST 形式（每张表即端点）。支持多租户组织隔离、webhook 外部集成、内置轻量 agent（MCP/SQL/HTTP 客户端等工具）并可对接外部 agent 框架。另提供 MCP server、Claude Code 插件、n8n 节点与 CLI。含托管收费版本，可自托管部署。
+基于 Deno 与 Postgres（Supabase）的多租户消息平台，通过官方 WhatsApp 与 Instagram API 收发消息并存入数据库，每个数据库表即一个 PostgREST 端点。支持 webhook 事件推送、媒体文件解析（音频/图像/视频/PDF/CSV 等）、内置轻量级代理（MCP/SQL/HTTP 客户端、计算器工具）及通过 chat-completions 与 responses 协议接入外部代理。提供 Claude Code 插件、npx CLI、n8n 社区节点与 MCP server（OAuth 2.1 与 API key 两种认证），另有付费托管版与配套 React Web 界面项目。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Unlicense |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多租户架构，数据按组织隔离（RLS）
-- 内置轻量 agent 与 MCP/SQL/HTTP 客户端工具，支持 chat-completions、responses 协议
-- MCP server 通过 Streamable HTTP 暴露 11+ 个工具（收件箱、回复、发布、指标等）
-- 提供 Claude Code 插件、官方 n8n 社区节点与 npx CLI
+- PostgREST over 数据库：每张表即端点，webhook 推送原始行数据
+- MCP server 暴露 status/inbox/reply/publish/metrics/query/change 等工具
+- 内置轻量代理与外部代理双路径（chat-completions/responses 协议）
+- 多租户架构，数据按组织隔离并可导出迁移
 
 ## 适用场景
 
-- 自托管管理企业和客户的 WhatsApp、Instagram 消息
-- 让 AI 助手通过 MCP 读取并代答社媒私信
-- 用 n8n 工作流响应来消息并自动回复
-- 面向其他机构提供消息服务的 Meta 方案服务商转型
+- 让 Claude Code/Cursor 等 MCP 客户端代读代回 WhatsApp 消息
+- 自托管管理多个组织的多渠道消息会话
+- 用 n8n 工作流对接收到的消息触发自动回复
+- 从 Twilio 等平台迁移现有 WhatsApp 集成
 
 ## 场景标签
 
- · 领域:通信/营销自动化
+ · 领域:消息/通信平台
 
 ## 证据(README 行号)
 
-> L5:  Self-hostable, multi-tenant, AI-agent ready. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡
 > L154: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
-> L172: Create lightweight agents or connect to external, more advanced agents using
+> L183: > This project prioritizes a decoupled architecture between communication and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `a673f13dcd20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `7ac0ab9009f7` · [字段定义](../../DATASET.md)*

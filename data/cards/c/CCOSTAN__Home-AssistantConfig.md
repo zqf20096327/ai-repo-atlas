@@ -2,9 +2,9 @@
 
 ⭐ 5,339 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CCOSTAN/Home-AssistantConfig) · [官网](https://www.vcloudinfo.com/) · 个人维护
 
-**公开的家庭 Home Assistant 配置示例库，供浏览借鉴**
+**公开的 Home Assistant 家庭自动化配置参考，供浏览与借鉴**
 
-作者 Carlo Costanzo 公开其自用智能家居 Home Assistant 的完整 YAML 配置，包含自动化、脚本、场景、仪表盘与所关联的硬件清单（车库门、门锁、漏水检测、喷灌、Powerwall、特斯拉、扫地机等）。README 明确说明这不是开箱即用的部署包，仅作浏览与灵感来源，复用需自行调整实体、密钥与服务；Issues 充当变更日志，GitHub Actions 用于校验公开 YAML。运行在 Docker/compose 上，另附可选的 Codex skills。
+Carlo Costanzo（Bear Stone Smart Home / vCloudInfo）公开的个人 Home Assistant 配置仓库：以 config/ 目录组织可复用的自动化、脚本、场景、仪表盘与包配置，并按功能罗列特色示例（夜间灯光、漏水响应、Tesla 告警、Frigate 车位检测、HVAC 维护提醒等）。明确声明这不是一键可运行的部署模板，实体 ID、密钥与本地端点需自行替换；配套 YouTube 视频、博客与硬件清单提供背景。Issues 兼作变更记录。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 提供真实家庭环境中的自动化、脚本、场景与仪表盘配置
-- 硬件清单与对应配置文件一一对应（约 20 类设备）
-- GitHub Actions 校验公开 YAML 与仪表盘
-- 附带 Docker add-ons（Duplicati 备份、Cloudflared 隧道、WordPress）
+- config/ 下按功能组织的自动化、脚本、场景与仪表盘 YAML 示例
+- GitHub Actions 对公开 YAML 与仪表盘做验证
+- 示例与真实硬件清单对应（Garadget、Phyn Plus、Rachio、Powerwall 等）
+- 含 Frigate 对象检测与本地包裹识别、Codex 技能（可选）等配置
 
 ## 适用场景
 
-- 想借鉴他人 Home Assistant 自动化写法的自建智能家居用户
-- 为漏水、车库、HVAC、扫地机等设备寻找自动化配置示例
-- 参考家庭网络与基础设施监控（WAN、网关、Docker 更新）的配置
+- 为自建 Home Assistant 自动化寻找可借鉴的真实配置写法
+- 参考漏水、车库、HVAC、清洁机器人等家庭场景的自动化实现
+- 对照硬件清单了解设备与配置文件的对应关系
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L14: Live, personal Home Assistant configuration shared for **browsing and inspiration**. This is not a turnkey clone-an
-> L36: - A live record of how my smart home runs, with real-world automations, scripts, and scenes.
-> L31: - Codex skills (optional): Home Assistant Codex Skills
+> L45: - Runs on Docker/compose today; this README is a browsing guide, not a how-to-install. Current HA version is tracke
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `0088dc4b41ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e7294ea781a9` · [字段定义](../../DATASET.md)*

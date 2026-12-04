@@ -2,9 +2,9 @@
 
 ⭐ 1,165 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/okou-ai/okou) · [官网](https://www.okou.ai) · 组织维护
 
-**团队 AI 工作者：接入现有工具并代为执行跨部门任务**
+**面向团队执行多步骤工作的 AI 协作助手**
 
-Okou 是一个开源的团队 AI 代理产品：用户以 @mention 方式布置角色化任务，代理自行规划步骤并调用所需工具完成工作。关键机制包括：可复用工作流的运行-保存-交接-自动化四步沉淀、多任务并行聊天、每任务独立 Firecracker microVM 沙箱隔离、按工具/代理的细粒度权限，以及外发邮件和资金操作强制人工确认。支持 Slack 集成与自托管，模型提供方可按运行或按代理选择。
+Okou 接入团队已有的工具与数据，按自然语言下达的任务自动执行多步骤工作流，交付可打开、发送和编辑的成品（演示文稿、网站、报告、图片、邮件草稿等）。内置一方研究数据（社交、公司、新闻、SEO、广告、行情等）无需 API key；提供 5,000+ 连接器与自定义 API 连接器；可保存、共享工作流并按计划触发；云端运行并可通过 Slack、Teams、Telegram 等消息渠道使用；以 Web 应用与 Slack 集成方式提供，无本地安装步骤。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Okou 是一个开源的团队 AI 代理产品：用户以 @mention 方式布置�
 
 ## 能力要点
 
-- 任务级沙箱隔离：每个任务在独立 Firecracker microVM 中运行，凭证不出沙箱
-- 外发动作人工把关：邮件草稿不自动发送，预算变动需审批
-- 工作流资产化：重复任务可保存为团队共享工作流并定时/触发运行
-- 30+ 预置任务配方，宣称 3,000+ 工具连接器
+- 自然语言下达任务，交付成品工件（deck/网站/报告/图片/草稿）
+- 内置一方研究数据，无需 API key 与配置
+- 5,000+ 连接器，支持自定义 API 与 MCP server 连接器
+- 工作流可保存、团队共享并按计划/触发自动化
 
 ## 适用场景
 
-- 让代理根据 CRM 数据起草投资人更新和营销外联内容
-- 把 Sentry 噪音归类并转为工程工单
-- 销售线索打分并起草跟进邮件
-- 为新人生成入职清单和会议纪要
+- 让 AI 代为完成多步骤的市场调研与周报产出
+- 在 Slack/Telegram 里触发团队共享的自动化工作流
+- 用已有业务数据生成演示文稿、网站与跟进邮件草稿
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Okou 是一个开源的团队 AI 代理产品：用户以 @mention 方式布置�
 
 ## 证据(README 行号)
 
-> L14:  Give it a job, not a prompt.
-> L70: - **Isolated execution** — every task runs in its own Firecracker microVM. Credentials never leave the sandbox.
-> L91: Model providers are yours to pick — Anthropic, OpenAI, DeepSeek, Google and others, selected per run or per agent.
+> L15:  Okou is the AI teammate that gets the right data, runs the whole workflow, and delivers finished work.
+> L34: Hand Okou a job, including the long, multi-step ones nobody has time to sit through. It comes back with a **real ar
+> L108: Nothing runs on your computer. Close the laptop, get on a plane: the job keeps running and the finished work is wa
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `5ea6a45b6449` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `700de0bb32ec` · [字段定义](../../DATASET.md)*

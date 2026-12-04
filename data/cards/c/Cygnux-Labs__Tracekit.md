@@ -2,9 +2,9 @@
 
 ⭐ 1,023 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Cygnux-Labs/Tracekit) · [官网](https://cygnuxlabs.com/tracekit) · 组织维护
 
-**给 AI agent 工具调用做防篡改审计与策略拦截的安全库**
+**为 AI agent 提供工具调用前审计与防篡改签名记录的安全层**
 
-Tracekit 嵌入 agent 的工具调用路径：每次调用先判定（允许/拒绝/转人工审批，审批绑定精确参数且一次性），随后由 agent 不可触及的签名进程把调用、决策与结果写入哈希链追加式日志，借鉴 Certificate Transparency 由独立见证者共同签名。每次运行可导出 .tkb 文件，任何人在浏览器或 Python/TypeScript/Go 验证器中离线校验，篡改会定位到具体事件。支持 40+ agent 框架接入，MIT 许可，自托管运行。
+Tracekit 嵌入 agent 的工具调用路径，在每次调用执行前做允许/拒绝/人工审批判定，并由 agent 无法触及的 signer 进程将调用、决策与结果签名进 append-only 哈希链。每次运行导出为 .tkb 文件，任何人在离线或浏览器中即可验证，篡改会在具体记录处标记 TAMPERED。设计参照 Certificate Transparency，含独立 witness 联签。以 Python/TypeScript/Go 验证器与 SDK 提供，MIT 许可，可自托管；集成覆盖 43 个 agent 与框架，其中部分标注为实验性。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Tracekit 嵌入 agent 的工具调用路径：每次调用先判定（允许/拒
 
 ## 能力要点
 
-- 运行前逐调用策略门控：allow/deny/转人工，审批绑定精确参数
-- 签名进程持有哈希链日志，agent 无法改写，丢失事件生成已签名空隙
-- .tkb 文件离线可验证，浏览器即可核验，篡改定位到事件编号
-- 三行代码接入：pip 安装 + tracekit.instrument() 自动发现框架
+- 工具调用前策略门控：allow/deny/人工审批，审批绑定精确参数
+- agent 不可触及的 signer 生成防篡改哈希链日志，丢失事件成为签名间隙
+- .tkb 导出文件支持离线与浏览器内验证，定位到被篡改的具体记录
+- 兼容 LangChain/LangGraph、OpenAI Agents SDK、MCP、Claude Code 等多框架
 
 ## 适用场景
 
-- 编码 agent 上线后审计它到底改了什么、跑过哪些命令
-- 把 agent 接入生产数据库/邮件/支付前拦截危险调用
-- 给企业客户的每个 agent 运行交付可自行核验的证据文件
-- 按 EU AI Act、ISO 42001 等映射准备审计材料
+- 把 agent 接入生产数据库、邮件、支付前设策略门与人工审批
+- 向企业客户交付每次运行的离线可验证记录
+- 审计编码 agent 过去一周执行过哪些危险命令
 
 ## 场景标签
 
@@ -38,7 +37,8 @@ Tracekit 嵌入 agent 的工具调用路径：每次调用先判定（允许/拒
 
 ## 证据(README 行号)
 
-> L130: `tracekit.instrument()` starts a dev signer (or reuses the running one) and gates and records every tool and model
+> L36: Tracekit sits in the tool-call path, the way a flight recorder sits in a plane:
+> L40: |**Stop**|Checks every tool call *before it runs*: allow, deny, or hold it for a person. An approval covers exactly
 > L135:  Works with Claude Code, Codex CLI, Cursor and Gemini CLI; the Python and TypeScript SDKs; the OpenAI Agents SDK, 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `01fb903fc0b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `da3f39a436ee` · [字段定义](../../DATASET.md)*

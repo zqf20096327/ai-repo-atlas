@@ -2,15 +2,15 @@
 
 ⭐ 565 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Lifecycle-Innovations-Limited/claude-ops) · [官网](https://github.com/Lifecycle-Innovations-Limited/claude-ops/wiki) · 组织维护
 
-**把 Claude Code 变成业务操作系统的插件：运维、收入、收件箱一站式**
+**Claude Code 的商业运营系统插件：57 技能、21 agents、统一收件箱**
 
-以 Claude Code 插件形式提供的业务操作面板与自动化层：57+ 技能（slash 命令）与多个专用 agent 覆盖基础设施健康（AWS 17+ 服务）、CI/CD、统一收件箱（Slack/Gmail/WhatsApp/Telegram）、自主 PR 合并与构建失败自动修复、收入快照（Stripe+RevenueCat）、电商（Shopify）、营销（Klaviyo/Meta/GA4）、语音（Twilio/Bland/ElevenLabs）与监控（Datadog/New Relic/OTEL）。后台 launchd 守护进程预取数据加速简报加载；含密钥扫描、rm -rf 拦截等安全钩子；通过安装器可同步到 Codex/Grok/Hermes 等多个 CLI。
+以 Claude Code 插件形式分发的商业运营层：将基础设施健康、CI/CD、统一收件箱（WhatsApp/Email/Slack/Telegram）、PR 自主合并、AWS 监控、营收（Stripe/RevenueCat）、电商（Shopify）、营销（Klaviyo/Meta/GA4）、语音（Bland/ElevenLabs/Twilio）、APM（Datadog/New Relic/OTEL）等 22 个服务集成进对话界面。机制上通过 pre-execution shell 块预取数据、launchd daemon 预热缓存，内置 secret-scan 等安全钩子与预算上限。安装走插件市场或跨 CLI 安装器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 71 个 slash 技能覆盖运维、收入、电商、营销、语音等业务面
-- PR 合并后构建失败自动修复，带预算上限与单飞锁防失控
-- launchd 守护进程预取简报数据，缓存加载 <3 秒
-- 跨 CLI 安装器将技能镜像到 Codex/Gemini/Grok/Hermes/OpenCode
+- 57+ 技能、21+ 专职 agents 构成的 Claude Code 插件
+- 统一收件箱覆盖 WhatsApp/Email/Slack/Telegram 等渠道
+- 跨 CLI 安装器将技能镜像到 Claude Code/Codex/Grok/Cursor/Hermes 等布局
+- 自主 PR 合并与部署失败自动修复（带预算上限与审批门控）
 
 ## 适用场景
 
-- 一人/小团队用 Claude Code 管理从基础设施到收入的日常业务
-- 早晨一条命令获得业务全局简报并自主处理收件箱与 PR
-- 统一操作 WhatsApp/Telegram/Slack 等多渠道客户沟通
+- 每天通过一条命令获取业务晨报（营收、PR、基础设施、收件箱）
+- 让 agent 自主执行 PR 合并与构建失败修复
+- 在对话中查询 Stripe 营收、Shopify 订单与 AWS 服务状态
+- 用 AI agent 执行外呼、TTS 与会议自动入会
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` `AI 助手` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Claude Code Plugin
+> L3: **Business Operating System for Claude Code**
 > L24: Turn Claude Code into a complete business operating system — infrastructure health, CI/CD status, unified inbox, op
-> L218: All skills use pre-execution shell blocks (`!` fences) that gather data _before_ model context loads — zero extra 
+> L109: All 71 skills, grouped by category:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `15f063adf7f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c3e9b3aca0ba` · [字段定义](../../DATASET.md)*

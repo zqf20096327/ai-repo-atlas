@@ -2,15 +2,15 @@
 
 ⭐ 524 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/expectedparrot/edsl) · [官网](https://docs.expectedparrot.com) · 组织维护
 
-**面向科研者的 AI 问卷调查/实验 DSL 框架**
+**用 AI 代理和 LLM 设计、运行并分析调查与实验的 Python 库**
 
-EDSL 是一个 Python 领域特定语言库，用于设计、运行和分析由 AI agent 与大语言模型回答的问卷与实验，应用于计算社会科学、市场研究与数据标注。核心机制包括声明式问题类型、参数化场景（CSV/PDF/PNG 导入）、带特质的 agent 人设构建、多模型并行运行、管道与跳题逻辑、自动缓存 API 调用与远程结果存储以复现输出。运行需 Python 3.10-3.13 及 LLM API key（自有 key 或 Expected Parrot 统一 key）。
+MIT 许可的 Python 库，用于设计与运行 AI 驱动的问卷调查和社会科学/市场研究模拟：用户以自然语言描述研究，由编码代理（Codex、Claude Code、Cursor 等）调用 EDSL 编写并执行。支持问题分支、多 LLM 人格模拟作答、真实人类回收（链接/邮件/Prolific）、数据标注与一致性校验，结果可 SQL 查询、导出 CSV；提供响应缓存与作业共享以复现研究。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ EDSL 是一个 Python 领域特定语言库，用于设计、运行和分析由 
 
 ## 能力要点
 
-- 声明式问卷设计与 skip/piping 逻辑的数据标注流
-- 构建带特质参数的 agent 人设列表生成多样化回答
-- 一次运行多个 LLM 并在统一界面对比回答
-- API 调用自动缓存，远程结果可无成本复现
+- 通过一个 Expected Parrot API key 接入 OpenAI、Anthropic、Google 等多个模型的托管推理
+- 支持问卷逻辑：跳转、引用前题答案、矩阵/预算分配等多种题型
+- 同一研究可同时投递给 AI 人格与真实人类受访者并对比结果
+- 缓存模型响应、作业可保存与分享以复现
 
 ## 适用场景
 
-- 用大量 AI agent 模拟社会科学问卷预测试
-- 用问卷形式对数据集做批量标注
-- 同时对比多个 LLM 在同一组问题上的回答
-- 在 Coop 平台分享可复现的研究工作流
+- 用大量 LLM 模拟受访者做社会科学或市场研究
+- 将 AI 标注与人工标注结果按记录 ID 对齐并检查分歧
+- 投发问卷给真实受访者并回收结构化答案
+- 设计交叉实验比较措辞、人格与模型对评分的影响
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ EDSL 是一个 Python 领域特定语言库，用于设计、运行和分析由 
 
 ## 证据(README 行号)
 
-> L5: EDSL makes it easy to conduct computational social science and market research with AI. Use it to design and run sur
-> L24: 1. Run `pip install edsl` to install the package. See the installation guide.
-> L105: ml = ModelList(Model(m) for m in ["gpt-4o", "gemini-1.5-flash"])
+> L5: Expected Parrot’s EDSL is an MIT-licensed Python library for surveys and simulations. You describe a study in natura
+> L163: ## Run with LLM-Simulated Personas
+> L181: |Compare AI models|Ask hundreds of models the same questions with one Expected Parrot key, use your own provider k
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b129c0320ae6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5d2e89b4b65f` · [字段定义](../../DATASET.md)*

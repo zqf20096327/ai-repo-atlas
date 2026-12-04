@@ -1,10 +1,10 @@
 # gomlx/gomlx
 
-⭐ 1,700 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/gomlx/gomlx) · 个人维护
+⭐ 1,700 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/gomlx/gomlx) · 组织维护
 
-**Go 语言机器学习框架：训练/微调/运行模型，多后端加速**
+**Go 语言机器学习与数学框架：训练/微调/运行模型**
 
-面向 Go 语言的机器学习与通用数学库集合，自述定位类似 Go 版 PyTorch/Jax/TensorFlow，支持模型训练、微调、修改与组合，可读取 HuggingFace 模型。核心机制是定义统一 backend API，由可插拔后端执行计算：纯 Go 后端（可编译至 WASM）、基于 OpenXLA 的 JIT 编译后端（CPU/GPU/TPU、Shardy 分布式）、ONNX Runtime 后端，以及 macOS 的 mps/mlx 后端。提供可微分算子、训练时的指标绘图 UI 工具、PEFT/LoRA 微调包，并附多类训练与推理示例。以 Go 库形式分发，Apache 2.0 许可。
+GoMLX 提供 Go 语言的机器学习与通用数学库和工具，用于训练、微调、修改和组合模型，可读取 HuggingFace 上的模型。核心机制是定义统一的后端 API，由 6 种后端实现执行计算：纯 Go 后端（可编译到 WASM）、基于 OpenXLA 的 xla 后端（JIT 编译到 CPU/GPU/TPU）、基于 ONNX Runtime 的 onnx 后端，以及实验性纯 Go CUDA 后端、Apple mps/mlx 后端。通过 GOMLX_BACKEND 环境变量选择后端；支持 XLA Shardy 分布式执行和 PEFT/LoRA 微调。README 自述更偏啰嗦的 API 风格。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 统一 backend API，含纯 Go、OpenXLA、ONNX Runtime、Apple mps/mlx 五种实现
-- 纯 Go 后端无 C/C++ 依赖，可编译至 WASM 在浏览器运行
-- PEFT/LoRA 微调包：导入即自动注入低秩适配器并冻结基座权重
-- 支持 Shardy 多 TPU/多 GPU 分布式执行与 .onnx 模型导出
+- 统一 backend API 下 6 种后端实现：xla、go、onnx、cuda、mps、mlx
+- 纯 Go 后端无 C/C++ 依赖，可编译到 WASM 在浏览器运行
+- 支持 PEFT/LoRA 微调，零代码改动注入低秩适配器
+- 支持 XLA Shardy 多 TPU/多 GPU 分布式执行
 
 ## 适用场景
 
-- 在 Go 项目中训练或微调机器学习模型
-- 读取 HuggingFace 模型做推理（如 LLM 文本生成、NER、图像分割）
+- 用 Go 构建和训练自己的机器学习模型
+- 在 Go 服务中运行 HuggingFace 上的模型做推理
 - 将模型导出为 .onnx 供其他推理系统使用
-- 在浏览器/WASM 环境运行模型推理
+- 在浏览器中通过 WASM 运行模型推理
 
 ## 场景标签
 
-`微调` `模型训练` · 领域:训练与推理
+`微调` `模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L20: **GoMLX** is an easy-to-use set of Machine Learning and generic math libraries and tools.
-> L28: It defines a common "backend" API to run models. It includes a pure Go backend that is portable and also runs in WA
-> L122: GoMLX is a friendly "intermediary ML API", that hosts a common API and a library
+> L23: It can be used to train, fine-tune, modify, and combine machine learning models (it reads models from HuggingFace,
+> L126: GoMLX is a friendly "intermediary ML API", that hosts a common API and a library
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `624e403dc47d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `9c73700229f7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,081 · R · LGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/mlr-org/mlr3) · [官网](https://mlr3.mlr-org.com) · 组织维护
 
-**R 语言面向对象机器学习框架，mlr 的继任者**
+**R 语言机器学习框架：提供训练、预测、重采样等基础构件**
 
-mlr-org 团队维护的 R 机器学习框架，提供任务、学习器、重采样、基准评测等基础构建块，支持回归、分类与生存分析，核心学习器由扩展包 mlr3learners 与 mlr3extralearners 提供。采用 R6 面向对象设计与 data.table 计算，运行时依赖较少；通过 future 抽象支持并行后端完成重采样与基准实验并行化。配套书籍、速查表、教程视频与 I2ML 课程资源。可作为 mlr3verse 元包的一部分安装。
+mlr3 是 mlr 在 R 中的重写版本，面向数据科学与机器学习用户，以面向对象（R6）方式提供任务定义、学习器、重采样与性能度量等机器学习基础构件。支持分类、回归等任务的训练与预测、交叉验证重采样与基准测试，并通过 future 抽象实现并行化。本包只实现核心构件，可视化与扩展功能分布在 mlr3learners、mlr3tuning、mlr3pipelines 等扩展包中；运行时依赖刻意保持精简，安装来自 CRAN。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ mlr-org 团队维护的 R 机器学习框架，提供任务、学习器、重采
 
 ## 能力要点
 
-- 覆盖任务构建、训练预测、重采样与基准评测的 ML 基础构建块
-- R6 + data.table 的面向对象设计与低依赖策略
-- 通过 future 抽象支持多并行后端的重采样/基准实验
-- 扩展包生态（mlr3learners/mlr3pipelines/mlr3tuning 等）与配套书籍课程
+- 提供任务、学习器、重采样、度量等机器学习基础构件
+- 基于 future 抽象对重采样与基准测试并行化
+- 对象可查询属性与能力（Reflections 机制）
+- 由 mlr3learners/mlr3extralearners 等扩展包生态补充学习器
 
 ## 适用场景
 
-- 在 R 中做分类/回归任务的训练、评估与交叉验证
-- 组织可复现的机器学习工作流与基准实验
-- 教学场景：I2ML 课程演示与练习使用
+- 在 R 中完成分类与回归模型的训练和预测
+- 对模型做交叉验证重采样与基准比较
+- 借助 targets 构建可复现的机器学习工作流
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:机器学习/数据科学
 
 ## 证据(README 行号)
 
 > L6: Efficient, object-oriented programming on the building blocks of machine
-> L25:  - Recommended core regression, classification, and survival learners
 > L111: learner = lrn("classif.rpart", cp = .01)
+> L278:  title = {{mlr3}: A modern object-oriented machine learning framework in {R}},
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `26a5cb81558d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8a07e5af29bc` · [字段定义](../../DATASET.md)*

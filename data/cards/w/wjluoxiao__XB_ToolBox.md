@@ -2,44 +2,44 @@
 
 ⭐ 488 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wjluoxiao/XB_ToolBox) · [官网](https://space.bilibili.com/302329373) · 个人维护 · 中文 README
 
-**ComfyUI 节点套件：帮新手简化工作流并在 AMD GPU 上做显存优化**
+**ComfyUI 节点套件：为新手简化 AI 图像/视频工作流并优化 AMD GPU 显存**
 
-面向 ComfyUI 新手的自定义节点套件，包含 141 个节点，覆盖参数集中管理、显存优化、长视频接力生成、Wan 系列视频节点、音频/语音处理、本地 LLM 提示词工具等 15 个区域。通过时空分块劫持、UNet/Checkpoint 动态显存卸载等机制，使消费级 GPU 能运行原本易 OOM 的 14B~22B 视频模型；同时提供硬件状态面板与 VRAM 计算器辅助调参。
+一个包含 141 个节点的 ComfyUI 自定义节点套件，目标用户是刚接触 ComfyUI 的 AI 新手。功能覆盖：统一参数枢纽（图像/视频参数集中管理）、显存优化（分级清理、Block Swap、GGUF 加载器、SageAttention）、长视频分段接力（InfiniteTalk/Wan Animate/SCAIL 中继节点）、Wan 视频节点家族（内置 VAE 分块）、CosyVoice3 语音克隆、本地 LLM 提示词套件（支持本地模型与在线 API 后端）。明确面向原生 AMD GPU 生态做实验性内核优化。Wan 模型本体节点来自 ComfyUI-WanVideoWrapper，本套件不自带模型文件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 141 个节点覆盖参数管理、显存优化、视频接力、音频、LLM 等 15 个区域
-- 分级显存清理（不清卸/卸载至 RAM/全量释放）与 Block Swap 机制
-- Param Bus + Relay 节点将长视频任务拆为多段接力，规避单次 OOM
-- 本地 LLM 与在线 API 双后端，API key 存于 ComfyUI user 目录
+- 141 个节点覆盖参数管理、显存优化、长视频接力、语音、本地 LLM 等 14 个区域
+- 通过时空分块与显存卸载让消费级 GPU 运行 14B~22B 3D-DiT 视频模型
+- 本地 LLM 节点同时支持本地模型与在线 API 后端，API key 存于 ComfyUI user 目录
+- 针对原生 AMD GPU 生态的实验性内核优化（ROCm 别名、DirectML 分割路径）
 
 ## 适用场景
 
-- 在消费级 AMD GPU 上运行大型视频生成模型
-- 为 ComfyUI 新手可视化理解 VAE 分块与时序切片概念
-- 将复杂工作流的分散参数整合到统一控制面板
-- 制作长时数字人/口播视频分段接力生成
+- 在消费级 AMD/其他 GPU 上降低视频生成工作流的显存占用
+- 作为 ComfyUI 新手集中管理图像/视频生成参数并学习 VAE/分块概念
+- 搭建数字人、长视频接力、语音克隆类 ComfyUI 工作流
+- 用本地 LLM 节点增强或反向解析提示词
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: The primary goal of **XB_ToolBox** is to help AI beginners new to ComfyUI quickly master workflows, making local dep
-> L12: - **Extreme VRAM Optimization:** Through "Spatiotemporal Chunk Hijacking", "Dynamic VRAM Offloading for UNet/Checkp
+> L76: Re-implementations of the Wan video nodes with **VAE tiling** built in (spatial + temporal chunking to flatten the 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 low · 依据 README sha `dd084ce1139b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `216d718d03de` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 4,945 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) · [官网](https://ai-pose-gallery.anhao.app/) · 个人维护 · 中文 README
 
-**Qwen-Image 2.1 NSFW/姿势出图的 agent 技能与配方库**
+**Qwen-Image 2.1 NSFW/姿势出图配方 skill，含 136 个 3D 姿势库**
 
-提供一套基于 ComfyUI 与 qwen_image_2.1_int8_convrot 底模的本地出图配方：作者级提示词结构、NSFW LoRA、136 个 3D 姿势库与 VNCCS 人偶姿势控制。以 agent 技能（SKILL.md）形式供 Claude Code/Codex/Cursor/OpenClaw 使用，也可由人类手动运行脚本。含四条路线（T2I/Edit/姿势迁移/VNCCS PoseStudio）、自检脚本 doctor.py 与完整安装指南。硬件要求：最低 NVIDIA 12GB 显存 + 32GB 内存，模型文件合计约 16GB。
+基于 ComfyUI 与 Qwen-Image 2.1 int8 底模的本地出图配方包：提供作者级提示词结构、NSFW LoRA 配置、136 个 VNCCS 3D 骨骼姿势、288 组在线姿势参考图目录与 12 个角色参考素材库（目录随仓库分发，图片按需下载）。以 agent 技能（SKILL.md）+ Python 脚本形式提供，供 Claude Code / Codex / Cursor / OpenClaw 及人工跟跑；包含四条路线（T2I / Edit / 脚本姿势迁移 / VNCCS PoseStudio）。模型文件约 16GB，最低要求 NVIDIA 12GB 显存 + 32GB 内存。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四条出图路线：T2I、Edit、脚本姿势迁移、VNCCS PoseStudio
-- 136 个 3D 姿势库（HuggingFace 4 个公开仓库 + 55 个手工精选）
-- 提示词配方含大胆度阶梯 L0–L3 与 7 要素结构要求
-- doctor.py 自检 ComfyUI 连通性、底模/LoRA、姿势库等缺失项
+- 四条出图路线：T2I、Edit 保身份换姿势、脚本姿势迁移、VNCCS 3D 人偶精确姿势控制
+- 136 个 VNCCS 3D 姿势（骨骼旋转 JSON）+ 288 组/1,439 张多角度白模姿势参考（按需下载）
+- 12 库角色参考目录（5,703 条），覆盖人像/服装/表情/场景/光影等
+- doctor.py 自检脚本逐项检查 ComfyUI 连通性、底模/LoRA、节点与姿势库
 
 ## 适用场景
 
-- 本地复现 Civitai 作者的 NSFW/姿势出图效果
-- 为已有角色图保脸换姿势
-- 通过 3D 人偶指定精确姿势生成图片
-- 在 agent 工具中以技能形式调用出图配方
+- 用 ComfyUI 本地复刻指定姿势的人像出图配方
+- 给已有角色图换姿势并保持人脸与服装
+- 通过 3D 人偶调姿势后一键生成对应画面
+- 让 agent（Claude Code / OpenClaw）按 SKILL.md 规则跟跑出图流程
 
 ## 场景标签
 
-`图像生成` `提示工程` · 领域:Agent 开发
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: **Qwen-Image 2.1 本地 NSFW / 姿势出图完整配方** — 作者级提示词结构 + NSFW LoRA + 136 个 3D 姿势库 + VNCCS 人偶精确姿势控制。
+> L7: **Qwen-Image 2.1 本地 NSFW / 姿势出图完整配方** — 作者级提示词结构 + NSFW LoRA + 136 个 VNCCS 3D 骨骼姿势 + 288 组 / 1,439 张在线姿势参考 + 12 库角色参
 > L11: - 适用：Claude Code / Codex / Cursor / OpenClaw（agent 技能）+ 人类手动使用
+> L139: |新 NSFW/性感图（文字出图）|① T2I + NSFW LoRA（必开）|`scripts/qwen_pose_test.py --mode t2i`|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `7edec8f59115` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3ac61bdfc2d7` · [字段定义](../../DATASET.md)*

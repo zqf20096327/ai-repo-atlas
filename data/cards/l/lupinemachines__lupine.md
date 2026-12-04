@@ -2,9 +2,9 @@
 
 ⭐ 2,479 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lupinemachines/lupine) · [官网](https://lupine.sh) · 组织维护
 
-**把远程机器上的 GPU 通过 IP 挂载给无 GPU 机器**
+**GPU over IP 桥：让无 GPU 机器挂载远端 GPU**
 
-GPU-over-IP 桥接工具：GPU 机器运行 server，CPU-only 机器运行 client，CUDA 驱动调用经 HTTP/2 跨网络转发，本地程序自带 CUDA runtime 库。客户端以 libcuda/NVML/NCCL/nvSHMEM/HIP shim 形式提供，支持多服务器 GPU 聚合为单一设备序号、跨服务器内存拷贝、TCP keepalive 与连接重试、zstd 压缩、TLS 代理、Prometheus 指标、设备 printf 转发与可选 checkpoint provider。以 GHCR Docker 镜像与 Python wheel 分发，本地开发仅需 Docker。
+LUPINE 在 GPU 机器上运行 server、在 CPU-only 机器上运行 client，通过长连接 TCP/HTTP2 传输 CUDA driver API 与 NVML 调用，使远端 GPU 以本地设备形式出现；程序自带 CUDA runtime，仅 driver 调用跨网络。客户端以 libcuda/NVML/NCCL/nvSHMEM shim 形式分发（Python wheel 或 Docker 镜像），支持多服务器多 GPU 聚合、跨服务器内存拷贝、TLS 代理、TCP keepalive、zstd 压缩、Prometheus 指标、设备 printf 转发与可选 checkpoint provider。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GPU-over-IP 桥接工具：GPU 机器运行 server，CPU-only 机器运行 clien
 
 ## 能力要点
 
-- CUDA 驱动 API 与 NVML 经网络转发，仅驱动调用跨网络
-- 多服务器 GPU 聚合为单一本地序号列表，支持跨服务器拷贝
+- CUDA driver API 与 NVML 的网络转发 shim（libcuda.so.1/libnvidia-ml.so.1）
+- 多服务器 GPU 聚合为本地 ordinal 列表，支持跨服务器 DtoD/Peer 拷贝
 - TCP keepalive、连接重试与 zstd 压缩保障长连接稳定
-- server 端暴露 Prometheus GPU 指标，支持 SIGTERM 优雅排空
+- 内置 Prometheus 指标端点与设备 printf 转发
 
 ## 适用场景
 
-- 让只有 CPU 的机器使用远程 GPU 跑 CUDA 程序
-- 把分散在多台机器的 GPU 聚合给单个训练任务
-- 在 NAT/云负载均衡环境下保持长时间 GPU 连接不断开
-- 集中监控多台 GPU 主机的显存与利用率
+- 让 CPU-only 机器透明使用远端 GPU 跑 CUDA 程序
+- PyTorch 训练任务挂载多台 GPU 主机的设备
+- 容器化集群中集中管理与监控远端 GPU 资源
 
 ## 场景标签
 
- · 领域:基础设施/网络与计算虚拟化
+ · 领域:ML 基础设施/远程 GPU
 
 ## 证据(README 行号)
 
 > L3: LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached
-> L237: This path derives a small PyTorch client image from the published LUPINE client
+> L60: work through the driver by itself. Programs run their own CUDA runtime and
+> L249: This path derives a small PyTorch client image from the published LUPINE client
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `9e19de000a87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `ad50358a81f1` · [字段定义](../../DATASET.md)*

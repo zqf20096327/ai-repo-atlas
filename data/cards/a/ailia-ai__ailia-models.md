@@ -1,10 +1,10 @@
 # ailia-ai/ailia-models
 
-⭐ 2,407 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ailia-ai/ailia-models) · 组织维护 · 中文 README
+⭐ 2,407 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/ailia-ai/ailia-models) · 组织维护
 
-**428 个预训练 AI 模型合集，统一 CLI 运行推理**
+**429 个预训练 AI 模型合集：统一 CLI 运行检测/识别/生成**
 
-面向 ailia SDK 的预训练模型集合，收录 428 个模型，覆盖目标检测、语音识别、图像生成、LLM、姿态估计、OCR、分割等数十个类别。每个模型以 Python 脚本形式提供，调用方式一致：无需参数，权重自动下载。安装 via pip3 install ailia 后 clone 仓库并安装 requirements.txt 即可运行。另有 Unity/Kotlin/C++/Flutter/Rust/JS 等多语言版本用于生产部署，模型本身为 Python 原型阶段。
+ailia SDK 的预训练模型集合，共 429 个模型，覆盖目标检测、语音识别、图像生成、LLM 等 40 余类任务，通过统一的 Python CLI 运行：无需额外参数，权重自动下载。README 给出 pip 安装与 git clone 源码获取方式，并提供教程、Google Colaboratory 与文档链接。模型以 Python 原型为主，另有 unity/kotlin/c++/flutter/rust/js 版本供部署到生产环境；运行依赖 ailia SDK，支持多平台与 GPU 加速。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 428 个预训练模型统一 CLI 调用，权重自动下载
-- 覆盖检测、分割、语音、扩散生成、LLM/VLM 等数十类任务
-- 提供 Unity/C++/Kotlin/Flutter/Rust/JS 等多语言对应版本
-- 基于跨平台 ailia SDK，支持 Vulkan/Metal GPU 加速
+- 429 个预训练模型，统一 CLI 方式运行，权重自动下载
+- 覆盖 40 余类任务：目标检测、语音识别、图像分割、扩散生成、姿态估计等
+- 提供 unity/kotlin/c++/flutter/rust/js 多语言版本用于生产部署
+- 依托 ailia SDK 支持 Windows/Mac/Linux/iOS/Android/Jetson/Raspberry Pi 与 Vulkan/Metal GPU 加速
 
 ## 适用场景
 
-- 在本地快速试用某个目标检测或分割模型
-- 用 Python 原型验证后迁移到 Unity/C++ 生产部署
-- 为项目挑选人脸识别、OCR、TTS 等现成模型方案
+- 用统一 CLI 快速跑通各类视觉/语音/NLP 模型推理
+- 在移动端或树莓派等平台上部署离线 AI 推理
+- 从 Python 原型过渡到 Unity/C++ 等生产环境部署
 
 ## 场景标签
 
-`图像生成` `目标检测` `人脸识别` `OCR` · 领域:内容生成
+`图像生成` `语音识别` `人脸识别` `目标检测` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L6: The collection of pre-trained, state-of-the-art AI models: 428 models covering object detection, speech recognition,
+> L6: The collection of pre-trained, state-of-the-art AI models: 429 models covering object detection, speech recognition,
 > L10: Every model works the same way: no arguments needed, weights download automatically.
 > L81: ailia SDK is a cross-platform, high-speed inference SDK for AI. It supports Windows, Mac, Linux, iOS, Android, Jets
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f151c315417b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8590a6efda20` · [字段定义](../../DATASET.md)*

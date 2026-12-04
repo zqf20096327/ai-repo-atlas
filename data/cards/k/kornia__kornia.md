@@ -2,9 +2,9 @@
 
 ⭐ 12,503 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护
 
-**基于 PyTorch 的可微几何计算机视觉库，面向空间 AI 开发**
+**基于 PyTorch 的可微几何计算机视觉库**
 
-构建于 PyTorch 之上的可微计算机视觉库，提供 1200+ 公开算子，涵盖相机模型、对极几何、最小解算器与 RANSAC、特征检测/描述/匹配、图像处理与增广等，输入在何设备上即在何设备上运行，无 NumPy 往返。支持批量逐样本参数调用、保留梯度的可微几何变换，以及 SIFT、DISK、LoFTR、LightGlue 等本地特征方法；多数算子支持 torch.compile 与 ONNX 导出。以 PyPI 包分发，接受 CPU/CUDA/MPS 张量，float16/bfloat16 依算子限制支持。
+Kornia 是构建在 PyTorch 之上的可微计算机视觉库，提供 1200+ 公开算子，覆盖图像处理、数据增强、特征检测与匹配、相机几何、位姿估计、光流与立体视觉等。核心机制包括批内逐样本参数、设备端 RANSAC 鲁棒估计、保持梯度的可微几何变换，以及可同时变换图像/掩码/框/关键点的 AugmentationSequential。算子支持 CPU/CUDA/MPS 与半精度，多数可编译导出 ONNX；也内置 YuNet、LoFTR、SAM 等预训练模型。通过 pip 安装，开发环境用 pixi 管理。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 1200+ 公开算子，覆盖几何、特征、增广、形态学等类别
-- 批量调用支持逐样本参数（sigma、角度、变换矩阵按 batch 传入）
-- 可微几何：depth_to_3d_v2、相机模型（Brown–Conrady/Kannala–Brandt）、李群 So3/Se3
-- 1000+ 算子可导出 ONNX，多数配置可在 torch.compile 下运行
+- 1,200+ 公开算子，覆盖几何视觉、特征匹配、增强与损失函数
+- 可微几何：depth_to_3d、Lie 群等对深度/位姿/相机参数保持梯度
+- 批式极小解算器与设备端 RANSAC 鲁棒估计
+- 支持 CPU/CUDA/MPS 与 float16/bfloat16，1000+ 算子可导出 ONNX
 
 ## 适用场景
 
-- 为深度学习训练构建带标注的图像增广流水线
-- 在 GPU 上批量执行几何变换与特征匹配
-- 做相机标定、位姿估计与三维重建相关开发
-- 将视觉算子导出 ONNX 部署到其他运行时
+- 训练管线中做带标注的批量几何数据增强
+- SLAM/机器人视觉中做相机标定、本质矩阵与 PnP 求解
+- 特征检测描述与图像匹配（LoFTR、LightGlue、DISK 等）
+- 把视觉算子编译导出为 ONNX 部署
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L21: **Kornia** is a differentiable computer vision library that provides a rich set of differentiable image processing 
+> L29: - **Breadth.** 1,200+ public operators, most with no torchvision equivalent: camera models and
 > L83: 3. **AI Models**
-> L84: Leverage pre-trained AI models optimized for a variety of vision tasks, all within the Kornia ecosystem.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `5bbe296e269b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `459f6296ccad` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,966 · Dart · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/TNT-Likely/BeeCount) · [官网](https://count.beejz.com) · 个人维护 · 中文 README
 
-**本地优先的跨端开源记账应用，含AI记账与多种自建同步**
+**本地优先的开源跨端记账应用，支持自建云同步与 AI 记账**
 
-基于 Flutter 的个人记账应用，支持 iOS/Android/Web 三端，提供多账本、多账户、二级分类、预算、周期记账、标签与图表等基础记账功能。数据默认本地存储，支持 BeeCount Cloud 自建、iCloud、Supabase、WebDAV、S3 五种同步方案。AI 部分提供自然语言对话记账、OCR 票据识别（本地 TFLite + 云端双引擎）、语音记账与截图自动记账，云端模型基于智谱 GLM。采用 BSL 许可，商业使用需付费授权；HarmonyOS 版本已停止更新。
+基于 Flutter 的个人记账应用，覆盖 iOS/Android/Web 平台，提供多账本、多账户、预算、周期记账、图表与桌面小组件等功能。AI 部分包括自然语言对话记账、OCR 票据识别（本地 TFLite 与云端模型双引擎）、语音记账与截图自动记账。同步支持 BeeCount Cloud 自托管、iCloud、Supabase、WebDAV、S3 五种方案，默认本地存储，不配置云也可使用。采用 BSL 许可证，个人使用免费，商业使用需付费授权。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- AI 对话 / OCR / 语音 / 截图四种自动记账方式
-- 5 种同步方案（自建云/iCloud/Supabase/WebDAV/S3）
-- 离线优先，无云配置也可完整使用
-- 桌面小组件 8 类内容、14 种规格
+- 五种同步方案：自建 BeeCount Cloud / iCloud / Supabase / WebDAV / S3
+- AI 记账四种方式：对话、OCR 双引擎、语音、截图自动入账
+- 多端实时协同的共享账本与 AES-256 加密备份
+- 默认本地存储，离线可用，支持 CSV/支付宝/微信账单导入导出
 
 ## 适用场景
 
-- 多设备同步记账，数据由自己掌控
-- 拍照或截图自动识别账单并入账
-- 家人或团队共享同一本账本
-- 导入支付宝/微信 CSV 账单做支出分析
+- 跨 iPhone/Android/Web 多端同步记账并共享家庭账本
+- 不把账单数据交给第三方、自建 NAS/VPS 存储的个人财务管理
+- 拍照或语音快速记录日常收支
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L42: 一款轻量、开源、隐私可控的**个人财务管理**和**支出追踪** App。
-> L60: - **AI 小助手** — 自然语言对话记账,智能理解意图,基于智谱 GLM-4
-> L65:  📝 基础记账 — 多账本 / 多账户 / 二级分类 / 预算 / 周期记账 / 标签 / 图表 / 导入导出
+> L58:  🤖 AI 智能记账 — AI 对话 / OCR / 语音 / 截图自动识别
+> L12: 支持 BeeCount Cloud 自建云端 / iCloud / Supabase / WebDAV / S3 五种同步方案
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `422b4ba2a26e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `5347f58e11f1` · [字段定义](../../DATASET.md)*

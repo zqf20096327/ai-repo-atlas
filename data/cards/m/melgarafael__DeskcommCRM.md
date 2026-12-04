@@ -2,9 +2,9 @@
 
 ⭐ 5,653 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
 
-**自托管开源 CRM，AI agent 经 WhatsApp 接待、鉴定并成交客户**
+**自托管开源 CRM：AI 代理经 WhatsApp 接待、跟进与成交客户**
 
-基于 Next.js/TypeScript/Supabase 的自托管销售 CRM：AI agent 通过 WhatsApp（WAHA 网关）接待客户、资质鉴定并完成销售，含销售漏斗与自动化规则（cron 驱动）。安装路径为 VPS 上的 git clone + install.sh 脚本，使用预构建 Docker 镜像，无需安装 Node 或编译；支持 ARM64、自动 HTTPS、幂等重装、界面内一键更新与失败回滚。MIT 许可，多租户，定位 LGPD 合规，支持 MCP。
+面向以聊天渠道销售的企业，提供部署在自己服务器上的 CRM：AI 代理在 WhatsApp 上接待客户并进行销售，配套销售漏斗、收件箱、自动化规则（QUANDO/SE/ENTÃO）与指标分析。WhatsApp 连接依赖 WAHA（QR code 接入，支持 NOWEB 镜像），数据存于 Supabase（云或同机自托管），AI 侧需自备 OpenRouter/Anthropic/OpenAI 密钥。通过 hostgator-setup-kit 脚本一键安装，无需手动装 Node 或编译；更新走界面按钮或 update.sh，自动备份数据库并支持维护时间窗。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI agent 经 WhatsApp 接待、资质鉴定并销售
-- 一条命令 VPS 安装：预构建镜像，自动 HTTPS，幂等
-- 界面内更新：自动备份、失败自动回滚、维护时间窗
-- 多租户、MCP 就绪、LGPD 定位
+- AI 代理在 WhatsApp 内接待、资格审核与销售，QR code 接入
+- 一键 VPS 安装脚本：生成密钥、建库、HTTPS、幂等可重复执行
+- 界面内一键更新：自动备份数据库、失败自动回滚镜像、维护时间窗
+- 多租户、MCP-ready、LGPD 合规声明（MIT 许可）
 
 ## 适用场景
 
-- 用 WhatsApp 做销售渠道的商家自托管客户管理
-- 替代按月付费的聊天销售 CRM 并保留数据自主权
-- 为不同垂直行业客户批量部署聊天销售系统
+- 把 WhatsApp 客服与销售流程放进自有服务器的 CRM
+- 用 AI 代理自动接待、跟进 WhatsApp 上的潜在客户
+- 替代按月付费的聊天销售类 SaaS，数据自主掌控
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L7: **Agentes de IA que atendem, qualificam e vendem no WhatsApp — dentro de um CRM open source rodando no seu servidor.
+> L82: |**VPS com Docker**|HostGator (parceria) — ou qualquer VPS com Docker. 4 GB de RAM recomendados|
 > L85: |**IA**|Uma chave de **OpenRouter**, **Anthropic** ou **OpenAI** — o instalador pergunta qual você quer|
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `3f9c19a09999` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9eea1bf076f0` · [字段定义](../../DATASET.md)*

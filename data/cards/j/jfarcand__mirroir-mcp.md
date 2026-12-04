@@ -2,9 +2,9 @@
 
 ⭐ 460 · Swift · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
 
-**让 AI agent 通过 macOS iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
+**让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的服务器**
 
-以 MCP 服务器形式提供 45 个工具（tap/type/swipe/读屏/listen/launch/run_steps），使 Claude Code、Codex、Cursor 等支持 MCP 的客户端可驱动 iPhone Mirroring 中的真实 iPhone，无需开发者模式、Xcode 或越狱。探索结果可固化为 SKILL.md 技能并编译为无 LLM 的确定性回放，可在 CI 运行并输出 pass/fail/DRIFT 判定。读屏支持本地 OCR 与 AI 视觉两种模式；默认只暴露 14 个只读工具，权限与拦截应用可在 permissions.json 配置。要求 macOS 15+ 与 iPhone Mirroring。
+基于 macOS iPhone Mirroring 的 MCP 服务器：45 个工具（点击、输入、滑动、读屏、监听）让 Claude、Codex、Cursor 等 MCP 客户端操作手机上已登录的应用，手机端无需安装任何东西。探索过的操作可固化为 SKILL.md 技能，编译为不依赖模型的回放用于 CI，并给出 DRIFT 判定。默认只读、本地 OCR 读屏、无遥测，提供权限文件、应用黑名单与暂停开关。需要 macOS 15+ 与已连接的 iPhone。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 45 个 MCP 工具驱动真实 iPhone，无开发者模式/Xcode/越狱要求
-- 探索可编译为无 LLM 回放（mirroir test），无 token、可在 CI 运行，含 DRIFT（exit 65）判定
-- 读屏双模式：Apple Vision OCR + 端上 YOLO 图标检测（默认），可切 AI 视觉
-- 默认只读 14 工具 + blockedApps + kill switch 的安全设计
+- 45 个 MCP 工具驱动点击/输入/滑动/读屏/监听，手机端零安装
+- 探索生成 SKILL.md 技能，编译为无 AI 参与的回放并可入 CI
+- 默认仅暴露 14 个只读工具，支持 blockedApps 与 mirroir pause 急停
+- 支持 VNC、浏览器页面等跨设备控制手机
 
 ## 适用场景
 
-- 让 coding agent 在我的真实 iPhone 上跨应用完成事务（如建播放列表、记清单）
-- 把 agent 操作录成技能并编译为 CI 回归测试
-- 在真实手机上自动化测试登录界面等移动端流程
-- 让 agent 玩 Chess.com 等手机游戏
+- 让 agent 在 Spotify 上与我对话并生成播放列表
+- 自动读取日程、回复邮件、整理 WhatsApp 消息
+- 在真实 iPhone 上测试 App 登录界面并纳入 CI
+- 跨 iPhone、浏览器与 HTTP 跑同一场景并检查漂移
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11: jfarcand/mirroir-mcp MCP server
-> L28: No Developer Mode, no Xcode, nothing installed on the phone. mirroir-mcp drives your iPhone through macOS iPhone Mi
-> L72: - **Tools.** 45 MCP tools: tap, type, swipe, read the screen, listen, launch, and `run_steps` to repeat a sequence 
+> L18: Claude, Codex, Cursor or any MCP agent taps, types, swipes and reads your iPhone through macOS iPhone Mirroring, wi
+> L55: - **Tools.** 45 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `4dfec9a9a976` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c4dee249e8f5` · [字段定义](../../DATASET.md)*

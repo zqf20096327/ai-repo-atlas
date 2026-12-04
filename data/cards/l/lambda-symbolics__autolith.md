@@ -2,9 +2,9 @@
 
 ⭐ 738 · Common Lisp · ISC · 推送 2026-12-03 · [GitHub](https://github.com/lambda-symbolics/autolith) · [官网](https://autolith.org) · 组织维护
 
-**自修改的 Common Lisp 终端 AI agent，面向长时程任务**
+**运行于 Common Lisp 镜像的可自修改通用 AI agent 终端程序**
 
-Autolith 是一个驻留在实时 Common Lisp 镜像中的通用 agent：支持对自身代码与运行状态的检查/修改（带检查点与失败恢复）、持久记忆与符号推理以减少 LLM 调用、基于递归语言模型（RLM）的大规模数据处理、多 agent 通过 World of Channels 协作、以及面向长时程目标的自主执行与计划。输入是带语法糖的 REPL，Lisp 求值、工具调用与命令无区别。提供多平台独立二进制、Nix 包、安装脚本与源码构建路径，通过 auth 命令配置十余家模型提供方。
+Autolith 是一个嵌入活跃 Common Lisp 镜像中的 agent，架构介于 Emacs 与 Lisp Machine 之间：提示输入即 REPL，Lisp 求值、工具调用与命令无区别。关键机制包括带检查点与恢复的自修改、持久记忆与符号推理以减少 LLM 调用、通过递归语言模型（RLM）处理大规模数据、经由 World of Channels 的多 agent 协调，以及通过工具、skills、MCP 服务器扩展能力。面向需要长程自治任务的用户；支持 Linux/macOS/BSD/Windows 平台，说明用户无需懂 Lisp。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Autolith 是一个驻留在实时 Common Lisp 镜像中的通用 agent：支持�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | ISC |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实时自修改自身代码与运行状态，带检查点与恢复机制
-- 符号推理与持久记忆减少不必要的 LLM 调用
-- 多 agent 通过 World of Channels 以不同模型与角色协作
-- 通过 tools/skills/MCP 服务器扩展能力
+- 检查点与恢复机制支撑的实时代码自修改
+- 持久记忆与符号推理减少不必要的 LLM 调用
+- 多 agent 通道协调（World of Channels）
+- 通过工具、skills、MCP 服务器扩展能力
 
 ## 适用场景
 
-- 在终端 REPL 中运行可自主推进的长时程任务
-- 需要处理大规模数据且不撑爆上下文窗口的场景
-- 多个模型/角色组成 agent 层级协同工作
+- 需要长时间自治推进并持久保留计划与状态的任务
+- 在 REPL 中让 agent 检查并修改自身代码与运行状态
+- 处理超出上下文窗口的大规模信息
+- 用不同模型与角色组成多 agent 协作
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Autolith (or AL), is an agent plopped into a live [[https://en.wikipedia.org/wiki/Common_Lisp][Common Lisp]] image:
-> L22:  of persistent agents through a /World of Channels/, with different models, reasoning efforts, and roles.
-> L25: - *Extensibility:* Extend its capabilities through tools, skills, [[https://modelcontextprotocol.io/][MCP]] servers
+> L15: - *Live self-modification:* Inspect, modify, and extend its own code and running state,
+> L110: autolith
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8267dc888979` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `efc54be28d27` · [字段定义](../../DATASET.md)*

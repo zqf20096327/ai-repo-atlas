@@ -2,9 +2,9 @@
 
 ⭐ 1,169 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zylos-ai/zylos-core) · [官网](https://zylos.ai) · 组织维护 · 中文 README
 
-**开源 agent 基础设施：为个人/团队 AI 提供记忆、调度与多渠道**
+**在自托管服务器上 7×24 运行 AI agent 的基础设施**
 
-Zylos 是部署在自有 Linux/macOS 服务器上的 agent 运行基础设施：提供跨会话持久记忆（五层 Inside Out 架构）、定时任务调度器、崩溃恢复与心跳监控、Web 控制台及 Telegram/Lark 等通信渠道，所有消息经 C4 网关持久化到 SQLite。它以 Claude Code（Anthropic）或 Codex（OpenAI）作为可互换的 AI 运行时，依赖用户的 Claude 订阅按月固定成本运行。通过 curl 安装脚本、npm 手动安装或 Docker 部署，要求 Node.js 20+。由 OpenMax 构建，MIT 许可。
+Zylos 在用户自己的 Linux 服务器或 Mac 上运行 Claude Code、Codex 或 Antigravity 运行时，为 AI 会话补充持久记忆（服务器上的 Markdown 文件）、定时任务、多会话并行、上下文耗尽前的续接、自动恢复与重启，以及经 Telegram、微信、Slack、Lark 等聊天渠道和 Dashboard 访问。通过 zylos CLI 脚本安装，init 过程负责装依赖、配置运行时凭证、启动 PM2 后台服务；依赖已有的 Claude/ChatGPT 订阅或 Anthropic/OpenAI/Gemini API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Zylos 是部署在自有 Linux/macOS 服务器上的 agent 运行基础设施：
 
 ## 能力要点
 
-- 五层 Inside Out 记忆架构，上下文压缩前自动保存
-- 内置崩溃恢复、心跳探活与自动升级，无需第三方监控
-- Claude Code 与 Codex 双运行时可切换（zylos runtime codex）
-- C4 统一消息网关，SQLite 持久化且可查询
+- 支持 claude/codex/agy 三种运行时，一条命令切换且保留记忆与技能
+- 持久记忆存于用户可读写的 Markdown 文件
+- 多会话模式：每个 DM/群组/论坛话题独立会话，共享同一记忆
+- 支持脚本安装、npm 手动安装与 Docker 部署，含非交互模式与 CI 环境变量配置
 
 ## 适用场景
 
-- 在自建服务器上运行 7×24 常驻个人 AI 助理
-- 通过 Telegram/Lark/Web 与同一个有记忆的 AI 对话
-- 让 AI 在夜间自主执行定时任务并自我修复故障
-- 避免按 token 计费的高额常驻 agent 运行成本
+- 在自有服务器上部署一个长期在线、可定时的个人/团队 AI 助手
+- 通过 Telegram、微信、Slack 等聊天工具与同一个 agent 对话
+- 让 agent 执行长任务并自动续接、崩溃后自恢复
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Zylos 是部署在自有 Linux/macOS 服务器上的 agent 运行基础设施：
 
 ## 证据(README 行号)
 
-> L19: Zylos gives it a life. Memory that survives restarts. A scheduler that works while you sleep. Communication through
-> L21: Supports Claude Code (Anthropic) and Codex (OpenAI). Fully compatible with the OpenClaw ecosystem.
-> L224: Zylos supports Claude Code (Anthropic) and Codex (OpenAI) as interchangeable AI runtimes. Start with one, switch t
+> L17: **Zylos** (/ˈzaɪ.lɒs/) gives your AI a life. It runs Claude Code, Codex or Antigravity on your own Linux server or 
+> L43: The script installs what is missing (git, tmux, Node.js, the zylos CLI) and runs `zylos init`, which signs in your 
+> L207: Every message enters through the C4 bridge, which routes it to the session of its conversation and records it. The
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d43401be31cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9ff70dc901f8` · [字段定义](../../DATASET.md)*

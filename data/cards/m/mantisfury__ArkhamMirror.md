@@ -2,9 +2,9 @@
 
 ⭐ 510 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mantisfury/ArkhamMirror) · 个人维护
 
-**本地优先的调查性文档情报分析平台**
+**为调查记者提供的本地优先文档情报分析平台**
 
-面向调查性研究的模块化平台：以不可变 Frame（17 个服务）加可插拔 shard 组成，覆盖多格式文档摄取（PDF/DOCX/图像/HTML）、OCR（PaddleOCR 与 Vision LLM）、解析分块、嵌入、spaCy 实体抽取，以及 ACH 假设分析、矛盾检测、模式识别、可信度评估、图谱与时间线可视化、媒体取证等分析能力。LLM 通过 OpenAI 兼容服务接入本地（LM Studio/Ollama/vLLM）或云端（OpenAI/Groq）端点，支持一键切换；无 AI/GPU 时优雅降级仍可运行。数据本地存储（PostgreSQL + pgvector），无遥测。
+名为 SHATTERED 的模块化本地优先平台，用于文档分析与调查性研究。采用 ArkhamFrame 核心加可插拔 shard 的架构，核心 Frame 提供 17 项服务（数据库、向量存储、LLM 接入、任务队列等），shard 覆盖文档摄取、OCR、实体抽取、语义/关键词混合搜索、ACH 假设分析、可信度评估、模式/异常/矛盾检测、图与时间线可视化及多格式导出。默认 Docker 部署，标准配置阻断对外 provider 连接，支持无 AI/GPU 的降级运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地优先架构：PostgreSQL+pgvector 存储，无遥测与云依赖
-- 26 个已实现 shard 覆盖摄取→抽取→组织→分析→导出全流程
-- LLM 服务兼容 LM Studio/Ollama/vLLM/OpenAI/Groq，一键切换
-- ACH 矩阵分析、矛盾检测、欺骗检测清单（MOM/POP/MOSES/EVE）等结构化分析技术
+- ArkhamFrame 17 项核心服务 + 模块化 shard 插拔架构
+- 本地 Tesseract OCR，可选 Vision LLM（本地 Qwen-VL 或云端 API）
+- ACH 竞争性假设分析含魔鬼代言人模式与 premortem
+- pgvector 语义搜索 + PostgreSQL BM25 混合检索
 
 ## 适用场景
 
-- 调查记者对大量文档做实体抽取、矛盾检测与假设分析
-- 在离线/隔离环境（air-gapped）中完成文档情报分析
-- 生成 FOIA 请求、调查报告与完整调查证据包
+- 对大量 PDF/DOCX/图片文档做结构化摄取与实体抽取
+- 用 ACH 矩阵组织竞争假设与证据评分
+- 构建调查对象的实体关系图谱与时间线
+- 离线/隔离环境下处理敏感调查材料
 
 ## 场景标签
 
-`OCR` `文档解析` `RAG` `知识图谱` · 领域:知识与检索
+`知识图谱` `RAG` `语义搜索` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: **A modular, local-first platform for document analysis and investigative research**
-> L17: Configure local or cloud LLM providers with one-click switching between LM Studio, Ollama, OpenAI, Groq, and custom
-> L110: |**AI Junior Analyst**|LLM-powered analysis across all shards - anomaly detection, contradiction finding, pattern 
+> L89: SHATTERED uses the **Voltron** architectural philosophy: a modular, plug-and-play system where self-contained shard
+> L112: |**AI Junior Analyst**|LLM-powered analysis across all shards - anomaly detection, contradiction finding, pattern 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0d87a9b1453e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6ef65449d5bc` · [字段定义](../../DATASET.md)*

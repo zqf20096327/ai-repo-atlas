@@ -2,9 +2,9 @@
 
 ⭐ 731 · Python · 推送 2026-12-02 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 个人维护 · 中文 README
 
-**无人机辅助 MEC 计算卸载优化的 DDPG 论文代码**
+**研究者复现无人机辅助边缘计算卸载的 DDPG 算法**
 
-论文《Computation Offloading Optimization for UAV-assisted Mobile Edge Computing: A Deep Deterministic Policy Gradient Approach》（Wireless Networks 2021）的源代码。用 TensorFlow 1.X 实现基于 DDPG 的强化学习算法，在自建仿真环境中联合优化用户调度、任务卸载比例、无人机飞行角度与速度，以最小化最大处理延迟。提供环境模拟器（UAV/UE/信道/能耗模型）、DDPG agent、状态归一化模块、DQN 基线及两个消融变体。面向科研人员复现与扩展研究。
+论文《Computation Offloading Optimization for UAV-assisted Mobile Edge Computing》的源码，实现基于 DDPG 的计算卸载策略：联合优化用户调度、任务卸载比例、无人机飞行角度与速度，以最小化最大处理延迟。仓库包含 UAV 环境仿真器（信道/能耗模型）、DDPG agent、状态归一化模块、DQN 基线及两组消融变体。面向移动边缘计算与无人机通信方向的科研人员，需 TensorFlow 1.x，README 提供依赖安装与运行方式，并附 Wireless Networks 论文引用信息。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- DDPG 算法联合优化用户调度、卸载比例与无人机飞行参数
-- 内置含信道模型与能耗模型的 UAV-MEC 仿真环境
-- 提供 DQN 基线与去掉探索噪声/状态归一化的两个消融变体
-- 依赖 TensorFlow 1.X（如 1.14.0）
+- DDPG agent 含经验回放与软目标更新
+- UAV 环境仿真器建模信道、能耗与 LOS/NLOS 阻挡
+- 提供 DQN 基线与行为噪声/状态归一化消融变体
+- 状态归一化模块按最大值归一到 [0,1]
 
 ## 适用场景
 
-- 复现论文中的 UAV-MEC 计算卸载优化实验
-- 在仿真环境上扩展或对比自己的强化学习算法
-- 学习 DDPG 在连续动作空间问题中的实现细节
+- 复现无人机辅助 MEC 计算卸载优化的论文实验
+- 作为 DDPG 在连续动作空间资源调度问题上的参考实现
+- 对比 DDPG 与 DQN 基线在处理延迟上的差异
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: This is the source code for our paper: **Computation Offloading Optimization for UAV-assisted Mobile Edge Computing:
-> L7: > Unmanned Aerial Vehicle (UAV) can play an important role in wireless systems as it can be deployed flexibly to hel
+> L13: ## Required software
+> L71: ### DDPG (`ddpg_algo.py`)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `9d04ce29184e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `59b3a68b4861` · [字段定义](../../DATASET.md)*

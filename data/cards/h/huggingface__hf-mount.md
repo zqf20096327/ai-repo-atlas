@@ -2,9 +2,9 @@
 
 ⭐ 830 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/huggingface/hf-mount) · 组织维护
 
-**把 Hugging Face 仓库挂载为本地文件系统，按需读取不下载**
+**把 Hugging Face 仓库/桶挂载为本地文件系统，按需读取免下载**
 
-用 Rust 编写的 CLI 工具，通过 NFS 或 FUSE 后端将 Hugging Face Buckets 与 Hub 模型/数据集仓库挂载为本地目录，文件在首次读取时按需从网络拉取。支持公共仓库只读挂载与带 token 的私有仓库读写，Bucket 提供 --advanced-writes 随机写与异步 flush。NFS 后端无需 root 与系统依赖；FUSE 需 fuse3 或 macFUSE。提供 brew 安装、GitHub Releases 二进制与源码构建。限制：首读有网络往返、元数据可滞后最长 10 秒、多挂载并发写不检测冲突。
+通过 NFS 或 FUSE 将 Hugging Face Hub 仓库与 Buckets 暴露为本地文件系统，文件在首次读取时按需拉取，只有实际访问的字节走网络。支持只读挂载任意模型/数据集仓库，读写挂载 S3 风格 Bucket；提供 chunk/file 两种磁盘缓存、远程变更轮询与 SSE 实时跟随、advanced-writes 暂存写入等选项。后端为 Rust 编写，提供 Homebrew 安装、GitHub Releases 二进制与源码构建，覆盖 Linux x86_64/aarch64 与 macOS Apple Silicon，Windows 仅 NFS 后端。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- NFS/FUSE 双后端，NFS 无需 root 与系统依赖
-- 按需懒加载，仅读取实际触碰的字节
-- Bucket 支持 SSE live-follow 与轮询两种远程变更感知方式
-- 提供 chunk/file 两种磁盘缓存模式（默认约 10 GB）
+- NFS/FUSE 双后端：NFS 免 root 免内核扩展，FUSE 提供更紧的内核集成
+- 懒加载按需读取，只拉取实际访问的字节，适合磁盘受限环境
+- 支持 flock/fcntl 本地建议锁，兼容 Python filelock 与 huggingface_hub 缓存协调
+- 提供 20 余项运行选项：缓存大小/模式、轮询间隔、读取预取、刷盘策略等
 
 ## 适用场景
 
-- 训练或推理时直接加载模型文件而不下载整个仓库
-- 用 ls/cat/grep 浏览仓库内容而无需 clone
-- 磁盘空间受限的环境里读取大型数据集
-- 将训练 checkpoint、日志写入 Hub Bucket 存储
+- 不下载完整仓库就加载模型/数据集做训练或推理
+- 用 ls/cat/grep 直接浏览仓库内容而不 clone
+- 挂载 Bucket 存取训练 checkpoint、日志与 artifacts
+- 给 Agent 提供基于文件系统（UNIX 管道）的数据访问方式
 
 ## 场景标签
 
- · 领域:机器学习基础设施/存储
+ · 领域:ML 基础设施/存储挂载
 
 ## 证据(README 行号)
 
-> L5: Mount Hugging Face Buckets and repos as local filesystems. No download, no copy, no waiting.
 > L25: hf-mount exposes Hugging Face Buckets and Hub repos as a local filesystem via FUSE or NFS. Files are fetched lazily
+> L31: Agentic storage: Agents don't require complex APIs or SDKs, they thrive on the filesystem: ls, cat, find, grep, and
 > L97: - Read-heavy ML workloads (training, inference, evaluation)
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d2e89e7eef29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `aa617e2fe921` · [字段定义](../../DATASET.md)*

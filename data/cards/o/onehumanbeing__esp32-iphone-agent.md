@@ -1,10 +1,10 @@
 # onehumanbeing/esp32-iphone-agent
 
-⭐ 5,847 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai?ref=github) · 个人维护
+⭐ 5,847 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai?ref=github) · 个人维护 · 中文 README
 
-**用 $7 ESP32 板让视觉模型操控真实 iPhone**
+**用 $7 ESP32-S3 板让 AI 操控真实 iPhone**
 
-让 AI agent 像人一样操作真实 iPhone 的开源方案：ESP32-S3 板作为 AirPlay 接收端获取屏幕画面（H.264 直传），同时作为 USB/蓝牙 HID 鼠标键盘执行点击与输入；iPhone 上的 App 解码截图后发送给任意 OpenAI 兼容视觉模型，运行 planner/actor 循环完成 tap、swipe、type 等动作，含指针校准、运行回放与轨迹导出。无需越狱、无需常驻电脑；固件可用浏览器一键烧录或 arduino-cli 构建，App 经 TestFlight 安装或自行用 Xcode 编译。另提供 npm CLI 作为 MCP server 供编码 agent 驱动手机。
+开源手机自动化 agent 项目：ESP32-S3 板通过 AirPlay 接收 iPhone 屏幕镜像（眼睛），并以 USB/蓝牙 HID 模拟鼠标键盘（手），配合 iOS App 内的 planner/actor 模型闭环执行任务，无需越狱、Mac 或开发者账号。支持 iPhone 8 及以上（iOS 16.4+）与 Android 6.0+，可接入内置免费线路、Manina API 或任意 OpenAI 兼容视觉端点，另提供 MCP/CLI 供编码 agent 从电脑驱动手机。限制包括 AirPlay 源须为 iPhone/iPad、镜像 480×1040 至多 5 fps。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- ESP32-S3 一板承担 AirPlay 视觉输入与 USB/蓝牙 HID 操作输出
-- App 发送截图到任意 OpenAI 兼容视觉 API，支持分别配置 planner 与 actor 模型
-- 指针相对移动的闭环校准与断链暂停恢复
-- esp32agent CLI 提供 MCP server，可由 Claude Code/Cursor 等驱动
+- ESP32-S3 板替代电脑：AirPlay 取屏 + USB/蓝牙 HID 操作
+- 支持任意 OpenAI 兼容视觉 API（vLLM/SGLang/llama.cpp/Ollama/云端）
+- 提供 MCP server 与 esp32agent CLI，可由 Claude Code/Cursor 等驱动
+- 发布 Manina-4B-HD 开源权重（ScreenSpot-v2 mobile 96.81%）
 
 ## 适用场景
 
-- 让 AI 自动完成 iPhone 上的应用任务（如语言课程练习）
-- 不装 Xcode、不开开发者模式地搭建 iPhone 自动化环境
-- 通过 MCP 把真机操作接入编码 agent 工作流
+- 让 AI 在真机上自动完成 App 内任务（如刷课、点选）
+- 从 Claude Code/Cursor 里通过 MCP 驱动一台真实 iPhone
+- 不想配 Mac/Xcode/WebDriverAgent 的 iOS 自动化
+- 用自有视觉模型端点跑手机操作 agent
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16:  An AI agent uses a real iPhone like a person.
-> L107: - **Brain — the app.** The app decodes the stream, sends screenshots to any OpenAI-compatible vision model, and ru
-> L197: The `esp32agent` CLI (npm, `npx -y esp32agent mcp`) is an MCP server, so a coding agent on your computer can see
+> L16:  An AI agent that uses a real iPhone like a person.
+> L84: - **Closed-loop brain (the app).** Decodes frames in the background (with Dynamic Island status), runs planner + ac
+> L172: - **Models & prompts:** Any OpenAI-compatible vision API works (`vLLM`, `SGLang`, `llama.cpp`, `Ollama`, cloud API
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `bdde9f467180` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e5b55ea44f92` · [字段定义](../../DATASET.md)*

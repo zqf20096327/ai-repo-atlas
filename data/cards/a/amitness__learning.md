@@ -2,9 +2,9 @@
 
 ⭐ 7,004 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/amitness/learning) · [官网](https://twitter.com/amitness) · 个人维护
 
-**个人学习记录：AI/软件工程学习资源清单与进度追踪**
+**个人学习日志：按类别记录 AI/软件工程学习资源与进度**
 
-作者以表格形式记录自己学习过的书籍、课程与视频，按通用技能（系统设计、数学、算法、SQL、Linux、Git、技术写作、Python）与专项技能（NLP、LLM 理论、后训练/RLHF、多模态）分类组织，逐条标注资源格式、时长/页数与完成进度。当前关注方向为生成式 AI，每月更新一次。不含可运行的代码或安装说明，仅作为资源清单与进度日志供浏览。
+作者以 Markdown 表格维护的持续学习记录，按通用技能（系统设计、数学、算法、数据库、Linux、Git、测试、技术写作、职业）与专业技能（生成式 AI 下的 NLP、LLM 理论、后训练、多模态）分类，每条资源标注形式、时长/页数与完成进度（✅/⬜/⏳），每月更新一次，当前聚焦生成式 AI。仓库不包含可运行代码，内容为书籍、课程、视频与文章的清单，供读者浏览作者的学习路径与进度安排。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按通用技能与专项技能两级分类组织学习资源
-- 每条资源标注格式、页数/时长与完成进度标记
-- 覆盖 NLP、LLM 理论、RLHF/后训练与视觉多模态等方向
-- 每月更新，当前聚焦生成式 AI
+- 按通用技能与专业技能两大类组织的资源清单
+- 每条资源标注格式、时长/页数与完成进度状态
+- 覆盖 NLP、LLM 理论、RLHF/后训练、多模态等生成式 AI 子领域
 
 ## 适用场景
 
-- 查找 AI 与软件工程方向的学习资源线索
-- 参考他人规划的系统化学习路径
-- 了解 LLM 后训练与 RLHF 的入门材料有哪些
+- 查找 LLM/NLP 方向的书籍、课程与视频资源线索
+- 参考他人组织个人学习计划与进度追踪的方式
+- 了解生成式 AI 学习路径的构成
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 
 > L3: A running log of things I'm learning to build strong fundamentals while also expanding my knowledge of adjacent tech
 > L5: **Updated**: Once a month | **Current** **Focus**: Generative AI
+> L181: ### Generative AI
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `03cea7542f42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `37b6a916edfe` · [字段定义](../../DATASET.md)*

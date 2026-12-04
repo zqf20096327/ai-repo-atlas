@@ -2,9 +2,9 @@
 
 ⭐ 671 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/openai/tunnel-client) · 组织维护
 
-**客户自运行的隧道客户端，将私有 MCP 服务器安全接入 ChatGPT/Codex**
+**把私有/本地 MCP 服务器安全接入 ChatGPT/Codex 的客户端**
 
-OpenAI 官方提供的 Go CLI 与 SDK，是 Secure MCP Tunnel 的客户侧组件：在私有或本地 MCP 服务器旁运行，通过 OpenAI 托管的 /v1/mcp/{tunnel_id} 端点，使 ChatGPT、Codex、Responses API 与 AgentKit 能访问该服务器，而无需暴露公网入站端点。提供 /healthz、/readyz、/metrics、/ui 运维端点、区域控制面选择、mTLS、请求 ID 转发、可选 W3C trace 转发、嵌入式演示 MCP stub，以及内存 transport 的 Go SDK 嵌入方式。macOS 经 Homebrew 安装并支持 brew services 开机自启。
+OpenAI 官方提供的客户侧 CLI 与 Go SDK，运行在私有 MCP（Model Context Protocol）服务器旁，通过 OpenAI 托管的隧道端点把笔记本、虚拟机或 Kubernetes 集群上的 MCP 服务器接入 ChatGPT、Codex、Responses API 与 AgentKit，无需开放入站防火墙规则或公网端点。提供 /healthz、/readyz、/metrics 与 /ui 运维端点，支持区域控制面端点选择、mTLS、OAuth、W3C 链路追踪（默认关闭）、请求 ID 转发，并可经 Homebrew 服务或 Docker/Kubernetes 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ OpenAI 官方提供的 Go CLI 与 SDK，是 Secure MCP Tunnel 的客户侧组件
 
 ## 能力要点
 
-- CLI 与 Go SDK 双形态，SDK 支持在 Go 进程内以内存 transport 嵌入 MCP 服务器
-- 提供 /healthz、/readyz、/metrics、/ui 运维端点与 doctor/health 诊断命令
-- 内嵌演示 MCP stub（server_info/echo/uppercase）可在无独立服务器时验证
-- brew services 支持登录自启、配置文件托管与 shell 补全
+- CLI 与 Go SDK 两种形态，SDK 支持内存传输内嵌进同一 Go 进程
+- 内置 embedded MCP stub 演示工具（server_info/echo/uppercase）
+- 健康检查、就绪探针、指标与本地 UI 端点
+- Homebrew 安装含 shell 补全与 brew services 开机自启
 
 ## 适用场景
 
-- 让 ChatGPT/Codex 访问笔记本、VM 或 Kubernetes 集群上的内部 MCP 服务器
-- 安全部门不允许开放入站防火墙规则时的 MCP 接入方案
-- 以 SDK 将 MCP 服务器与隧道客户端嵌入同一 Go 进程
-- 将私有 MCP 服务器作为企业内受监管的守护进程运行
+- 把本地或内网 MCP 服务器接入 ChatGPT/Codex 而不暴露到公网
+- 企业内安全策略不允许新增入站防火墙规则时连接私有工具
+- 在 Kubernetes 或虚拟机上部署受监管的 MCP 隧道运行时
 
 ## 场景标签
 
- · 领域:AI 基础设施/MCP 连接
+ · 领域:开发者工具/MCP 基础设施
 
 ## 证据(README 行号)
 
 > L3: `tunnel-client` is the customer-run agent behind Secure MCP Tunnel. It connects
-> L5: the Responses API, and AgentKit through an OpenAI-hosted MCP tunnel endpoint,
 > L8: This CLI and its Go SDK run beside your private MCP server.
+> L45: - **Building a compatible client in another language?** Read
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `79979b31e122` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `67c4c14a85e3` · [字段定义](../../DATASET.md)*

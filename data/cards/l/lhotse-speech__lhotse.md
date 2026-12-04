@@ -2,9 +2,9 @@
 
 ⭐ 1,165 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/lhotse-speech/lhotse) · [官网](https://lhotse.readthedocs.io/en/latest/) · 组织维护
 
-**多模态数据集准备与 PyTorch 数据管道构建库**
+**为多模态 ML 项目准备数据集与构建 PyTorch 数据管线的库**
 
-Python 库，为音频、视频、图像和文本提供清单（manifest）表示，配合在线增强、动态分批、分片存储与可断点续传的 dataloading，用于构建可扩展的 PyTorch 数据管道。核心抽象是 RecordingSet、SupervisionSet 与 CutSet，清单以 JSONL 懒加载方式流式处理，无需全部载入内存。要求 Python 3.11+ 与 PyTorch；torchaudio、TorchCodec、FFmpeg 等为可选后端。安装走 PyPI 或源码，另提供 Colab 教程与常用语料库的 recipe。
+Lhotse 是一个 Python 库，用于准备多模态（音频、视频、图像、文本）数据集并构建可扩展的 PyTorch 数据管线。核心机制包括：以 JSONL 清单描述录音与标注（RecordingSet/SupervisionSet/CutSet）、懒加载流式处理大清单、在线截断/填充/混合/增强、按时长动态分桶批处理、分片存储格式 Lhotse Shar，以及可索引、可断点续跑的 dataloader。提供标准语料集的 prepare recipes 与示例教程 notebook。安装依赖 PyTorch；音频后端 torchaudio/TorchCodec 可选，TorchCodec 需 FFmpeg。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Python 库，为音频、视频、图像和文本提供清单（manifest）表�
 
 ## 能力要点
 
-- 多模态清单表示（音频/视频/图像/文本），含 Python 与 CLI API
-- JSONL 清单懒加载与流式过滤、混洗、数据集混合
-- 按时长动态分批与分布式 rank 切分，减少 padding
-- Lhotse Shar 分片存储与索引化、可断点续传的 dataloading
+- 多模态清单系统：RecordingSet/SupervisionSet/CutSet 描述录音、标注与训练样例
+- 懒加载流式处理与按时长动态分桶批处理，避免全量载入内存
+- Lhotse Shar 分片存储支持本地/远程模块化顺序 I/O，可索引可断点续跑
+- 提供常用语料集 prepare recipes 与 Colab 教程
 
 ## 适用场景
 
-- 为语音识别/多模态训练准备大规模数据集清单
-- 构建可断点续传的多 worker PyTorch DataLoader
-- 导入导出 Kaldi 格式数据或对接 WebDataset
-- 在 Colab 中运行数据管道教程笔记本
+- 为语音识别训练准备带转写与说话人标注的音频数据集
+- 构建分布式训练中不重叠、可断点续跑的数据加载管线
+- 将 Kaldi 数据导入导出并与 PyTorch 训练流程衔接
 
 ## 场景标签
 
-`语音识别` `多模态` · 领域:感知与多模态
+ · 领域:机器学习/语音数据处理
 
 ## 证据(README 行号)
 
 > L15: Lhotse is a Python library for preparing multimodal datasets and building scalable
 > L16: PyTorch data pipelines. It provides manifests for audio, video, images, and text,
-> L118: - Icefall: speech recognition recipes combining
+> L117: - Icefall: speech recognition recipes combining
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `cdca38c36881` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `87eed522b13d` · [字段定义](../../DATASET.md)*

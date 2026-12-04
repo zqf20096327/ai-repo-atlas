@@ -2,9 +2,9 @@
 
 ⭐ 505 · HTML · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**500+ AI 工具与模型在线目录：按 40+ 类别检索发现**
+**500+ AI 工具与模型的分类目录，供发现与检索**
 
-该仓库是一份以 Markdown 清单形式维护的 AI 工具目录，收录 500+ 条目并划分为 40+ 类别，覆盖文本生成图像、多模态助手、商业与开源 LLM、自托管方案、内容摘要等领域。每条目附带免费/付费/免费增值标签，另有可搜索、可过滤的在线网页版本（GitHub Pages）。维护者说明条目来自其个人浏览收集，更新节奏不定；接受 PR 贡献。
+以 awesome-list 形式维护的 AI 资源目录，收录 500+ 工具与模型，按创意生成、助手与聊天、LLM、内容写作等 40+ 类别组织，条目带 Free/Paid/Freemium 等标签图例。提供可搜索、可过滤的在线浏览站点，接受社区 PR 贡献。README 声明条目由维护者自行浏览收集，更新周期不定，仓库本身不含安装或运行内容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 500+ 条目、40+ 类别的分类组织
-- 在线网页版支持搜索与过滤
-- 每条目标注 Free/Paid/Freemium 等标签
-- 接受社区 PR 贡献
+- 500+ 工具条目按 40+ 类别组织
+- 提供可搜索可过滤的在线浏览站点
+- 条目带免费/付费/增值模式标签图例
+- 开放 PR 社区贡献
 
 ## 适用场景
 
-- 按类别浏览发现 AI 工具与模型
-- 查找某类任务下的免费或开源选项
-- 了解自托管 LLM 方案的候选清单
+- 按类别查找某领域的 AI 工具
+- 比较同类工具的免费与付费形态
+- 关注开源 LLM 与本地部署方案条目
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
-> L78: ## 🎨 Creative AI
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `41aa796f5bcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `25d82638add2` · [字段定义](../../DATASET.md)*

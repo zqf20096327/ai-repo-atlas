@@ -2,9 +2,9 @@
 
 ⭐ 5,880 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/unslothai/notebooks) · [官网](https://unsloth.ai/docs) · 组织维护
 
-**250+ 模型微调与强化学习 Colab 笔记本集合，按模型分类**
+**给模型微调学习者的 250+ 个 Colab 微调与强化学习笔记本**
 
-Unsloth 维护的微调与 RL 笔记本仓库：按模型（Gemma、Qwen、Llama、Mistral、gpt-oss、DeepSeek、Phi 等）分类收录 250+ 个 Colab 笔记本，覆盖文本、视觉、音频、嵌入、TTS 等类型，任务类型包括对话微调、Alpaca、GRPO/DPO/PPO/ORPO/DAPO 强化学习、工具调用、OCR、分类等。每个笔记本含数据准备、训练与推理环节，可在 Colab 打开，也可本地运行。另有部分笔记本标注 A100/DGX Spark 等运行环境。
+Unsloth 维护的笔记本集合，按模型（Gemma、Llama、Qwen、Mistral、GPT-OSS 等）与任务类型（对话、视觉、音频、TTS、嵌入、GRPO/DPO/PPO 强化学习、工具调用、OCR、BERT 分类）组织，每条指向一个可在 Colab 打开的笔记本。笔记本覆盖数据准备、训练与推理流程，也可本地运行；部分条目标注 A100/DGX Spark 等运行环境。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Unsloth 维护的微调与 RL 笔记本仓库：按模型（Gemma、Qwen、Llama
 
 ## 能力要点
 
-- 250+ 个按模型分类组织的 Colab 微调/RL 笔记本
-- 覆盖文本、视觉、音频、嵌入、TTS、STT、OCR 等模态
-- 包含 GRPO、DPO、PPO、ORPO、DAPO 等强化学习任务笔记本
-- 笔记本含数据准备、训练与推理流程，支持 Colab 打开或本地运行
+- 250+ 个按模型与任务类型组织的 Colab 笔记本
+- 覆盖微调与 GRPO/DPO/PPO/ORPO 强化学习场景
+- 包含视觉、音频、TTS、嵌入、OCR 等多模态任务
+- 笔记本含数据准备、训练与推理完整流程，可本地运行
 
 ## 适用场景
 
-- 为指定模型（如 Qwen3、Llama3、Gemma3）找现成的微调笔记本
-- 学习 GRPO 等强化学习训练流程
-- 微调 TTS、OCR、嵌入等特定任务模型
-- 在 Colab 中跑通数据准备到推理的完整流程
+- 在 Colab 上按步骤微调一个开源对话或视觉模型
+- 学习 GRPO 等强化学习训练流程的实操示例
+- 微调 TTS、嵌入或 OCR 等特定任务模型
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `3aa4c024b077` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e4a6631d6d18` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 808 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/CopilotStudioSamples) · 组织维护
 
-**微软 Copilot Studio 官方示例与制品合集**
+**Microsoft Copilot Studio 官方示例与构件仓库**
 
-微软维护的 Microsoft Copilot Studio 样例仓库，按类别组织可导入内容与代码：authoring 目录提供 PnP 格式可导入解决方案与话题/Adaptive Cards 片段，extensibility 目录含 MCP 服务器、A2A 协议与 M365 Agents SDK 示例，另有联系中心集成、SSO（Entra ID/Okta）、部署模板与 VNet 配置、pytest/JMeter 测试及自定义聊天 UI 等示例。旧版 Power Virtual Agents 样例移至 Legacy 分支；EmployeeSelfServiceAgent 目录标注待弃用。面向在 Copilot Studio 上构建 agent 的开发者。
+微软维护的 Copilot Studio 示例聚合仓库：按类别提供可导入的 PnP 格式解决方案、主题与 Adaptive Cards 片段、客服中心集成与坐席转接、MCP 服务器与 A2A 协议示例、部署模板与 VNet 配置、SSO（Entra ID/Okta）、pytest 功能测试与 JMeter 负载测试、自定义聊天 UI 等内容。原 Employee Self-Service 样例已迁移至 Employee Self-Service Agent Developer Kit，对应文件夹将于 2026-12-31 删除；旧 Power Virtual Agents 示例移至 Legacy 分支。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- authoring/ 提供可导入的 PnP 格式解决方案与复制粘贴片段
-- extensibility/ 含 MCP 服务器、A2A 协议与 M365 Agents SDK 示例
-- 覆盖 SSO（Entra ID/Okta）、部署模板、VNet 配置与测试示例
-- 联系中心集成与人工坐席转接示例
+- 按 8 个类别组织示例：authoring/contact-center/extensibility/guides/infrastructure/sso/testing/ui
+- 包含 MCP 服务器与 A2A 协议示例
+- 提供部署模板、VNet 配置与 SSO 集成样例
+- 提供示例浏览器站点与官方文档链接集合
 
 ## 适用场景
 
-- 为 Copilot Studio 构建话题与 Adaptive Cards
-- 将 copilot 扩展为 MCP 服务器或对接 M365 Agents SDK
-- 参考部署模板与 VNet 配置上线 agent
-- 实现 ServiceNow/Power Apps 等平台内嵌聊天 UI
+- 查找 Copilot Studio 各功能的可导入解决方案与代码片段
+- 参考客服中心集成和人工坐席转接的实现
+- 按部署模板搭建企业 Copilot 基础设施
+- 为 Copilot 应用做功能测试与负载测试
 
 ## 场景标签
 
-`Agent 框架` `教程课程` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: This repository contains samples and artifacts for Microsoft Copilot Studio.
-> L44: |extensibility/|MCP servers, A2A protocol, and M365 Agents SDK samples|
+> L23: This repository contains samples and artifacts for Microsoft Copilot Studio.
+> L54: |Folder|Description|
+> L58: |extensibility/|MCP servers, A2A protocol, and M365 Agents SDK samples|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `c11f4a886b2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a7b7b63b5e05` · [字段定义](../../DATASET.md)*

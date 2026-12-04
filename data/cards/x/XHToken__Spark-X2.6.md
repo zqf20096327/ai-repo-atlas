@@ -1,10 +1,10 @@
 # XHToken/Spark-X2.6
 
-⭐ 948 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/XHToken/Spark-X2.6) · [官网](https://xhtoken.ai/) · 组织维护 · 中文 README
+⭐ 948 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/XHToken/Spark-X2.6) · [官网](https://xhtoken.ai/) · 组织维护
 
-**面向端侧部署的开源 4B/1.7B 智能体语言模型系列**
+**面向端侧部署的开源小模型系列（4B/1.7B），面向 agent 与编码任务**
 
-Spark-X26 是 XHToken 发布的开源端侧语言模型系列（4B 与 1.7B），定位为在设备端运行、处理工具调用与多步规划等智能体任务。README 提供 FAQ、模型下载入口（Hugging Face/ModelScope/Ollama）、基准评测结果，并给出多种本地推理路径：Transformers、SGLang、vLLM、MLX、llama.cpp、Ollama、LM Studio、Unsloth，含 Docker 镜像与 OpenAI 兼容 API 服务器部署方式，另附微调建议（Llama-Factory）与引用信息。模型采用 Apache 2.0 许可，架构沿用上一代，通过后训练获得能力提升。
+XHToken 发布的端侧开源语言模型系列，含 4B 与 1.7B 两个规格，架构沿用 Spark-X2.5，通过 post-training 提升 coding、agent 工具调用、长上下文与多语言能力；提供 none/low/high 三档思考预算配置。README 提供多平台下载（Hugging Face、ModelScope、Ollama），并给出 Transformers、SGLang、vLLM、MLX、llama.cpp、LM Studio、Ollama、Unsloth 等运行方式与部署命令，支持 OpenAI 兼容 API 服务。模型采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Spark-X26 是 XHToken 发布的开源端侧语言模型系列（4B 与 1.7B）�
 
 ## 能力要点
 
-- 提供 4B 与 1.7B 两个规格的端侧模型，Hugging Face/ModelScope/Ollama 多平台下载
-- 支持三档思考预算（none/low/high），可在推理质量与延迟间配置
-- 多种本地运行路径：Transformers、SGLang、vLLM、MLX、llama.cpp、Ollama、LM Studio
-- 1,048,576 token 最大上下文的 OpenAI 兼容 API 服务器部署
+- 提供 4B 与 1.7B 两个端侧模型规格，Apache 2.0 许可
+- 三档可配置思考预算（none/low/high）平衡推理质量与延迟
+- README 给出 SGLang/vLLM/MLX/llama.cpp/Ollama/LM Studio 多种运行路径
+- 支持 1,048,576 tokens 最大上下文的 OpenAI 兼容 API 服务
 
 ## 适用场景
 
-- 在本地设备上运行模型进行工具调用与多步规划的智能体任务
-- 用 vLLM/SGLang 在 NVIDIA GPU 或昇腾 NPU 上部署推理服务
-- 在 Apple Silicon 或 Linux CPU 上用 MLX/llama.cpp 运行本地模型
-- 使用 Llama-Factory 对模型进行微调
+- 在本地设备运行小模型执行 agent 与编码任务
+- 在 NVIDIA GPU 或 Ascend NPU 上部署推理服务
+- 在 Apple Silicon 上无需 GGUF 转换直接本地推理
+- 用 Llama-Factory 微调模型
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+`推理引擎` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L19: Building on the Spark-X2.5, we introduce **Spark-X2.6-4B&1.7B**, the latest generation of our compact, general-purp
-> L234: ### llama.cpp
-> L249: ### Ollama
+> L22: - **Stronger Coding, Agentic, and Long-Context Capabilities**: The models deliver substantial improvements in agent
+> L301: The Spark-X2.6 model series is licensed under the Apache 2.0 License.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `21fec622a844` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `db38a86f5775` · [字段定义](../../DATASET.md)*

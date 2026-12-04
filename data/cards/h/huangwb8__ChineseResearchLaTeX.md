@@ -2,9 +2,9 @@
 
 ⭐ 3,106 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
 
-**为中国科研者提供 AI 辅助的国自然/SCI/学位论文 LaTeX 模板与技能集**
+**中国科研文档 LaTeX 模板与 AI 写作技能集**
 
-面向中国研究者的 LaTeX 模板集合，覆盖国自然标书（青年/面上/地区）、省区自然科学基金、SCI 论文、16 所院校的学位论文/博士后模板及学术简历，提供标准包与 Overleaf 包下载。项目基于 Vibe Coding 理念，内置约 28 个 Agent Skills（文献调研、标书写作、论文写作、模板开发），需在 Claude Code 或 OpenAI Codex 中以 Prompt 方式安装和调用；编译须使用 XeLaTeX（xelatex→bibtex→xelatex→xelatex），依赖 Python 3 与 TeX Live/MacTeX。
+面向中国研究者的 LaTeX 模板集合，覆盖国自然（青年/面上/地区）、多省自然科学基金、SCI 论文、十余所高校学位论文/博士后与学术简历场景，提供标准包与 Overleaf 包下载。项目基于 Vibe Coding 理念重构，内置约 28 个 Agent Skills（模板开发、文献调研、标书写作、SCI 写作四类），兼容 Claude Code、OpenAI Codex、Cursor、GitHub Actions、VS Code；编译要求 XeLaTeX，支持 PDF/DOCX 双输出。不推荐但持续支持 Overleaf 在线使用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- NSFC、省区基金、SCI、学位论文、简历等多类 LaTeX 模板与下载包
-- 约 28 个 AI Skills 覆盖文献调研、标书写作、SCI 论文与模板开发
-- 支持 PDF / DOCX 双输出的论文公共包与像素级验收脚本
-- 提供 Gitee 镜像与 Overleaf 包分发
+- 覆盖 NSFC、省级基金、SCI、学位论文、简历的模板矩阵，含 Overleaf 打包分发
+- 约 28 个 AI Skills，含 NSFC 摘要生成、标书质量控制、多专家评审模拟等
+- 通过 Claude Code / Codex CLI 的 Prompt 完成包安装与模板编译
+- 支持 PDF / DOCX 双输出与像素级验收脚本
 
 ## 适用场景
 
-- 撰写国自然标书并用 AI 生成摘要、立项依据等章节
-- 用院校学位论文模板排版毕业论文
-- 维护中英双语学术简历
-- 用 AI 技能做文献检索与综述写作
+- 撰写国自然标书并用 AI 做摘要、预算与质量控制
+- 按学校规范生成毕业论文 LaTeX 工程
+- 搭建中英文科研简历与 SCI 投稿材料
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10:  🤝 打造最适合中国研究者的科研文档 AI Agent，让天下没有难写的国自然标书、SCI 论文、毕业论文、学术简历！🚀
-> L41: - 🔬 **科研导向**：专为国自然标书、SCI 论文、毕业论文、学术简历等科研文档场景深度优化
-> L212: 项目内置多个符合 我预定义规范 的强大 Skills，辅助 LaTeX 写作和模板优化。**兼容 Claude Code、OpenAI Codex、Cursor、GitHub Actions、VS Code！** 通过灵活运用 
+> L219: 项目内置多个符合 我预定义规范 的强大 Skills，辅助 LaTeX 写作和模板优化。**兼容 Claude Code、OpenAI Codex、Cursor、GitHub Actions、VS Code！** 通过灵活运用 
+> L229: 本项目提供多个 AI 技能，覆盖文献调研、模板迁移、标书写作与模板开发等协作场景。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `55af3ce643ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `63ec1146d252` · [字段定义](../../DATASET.md)*

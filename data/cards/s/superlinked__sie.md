@@ -2,9 +2,9 @@
 
 ⭐ 3,582 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/superlinked/sie) · [官网](https://superlinked.com) · 组织维护
 
-**为 agent 自托管 100+ 开放模型的统一推理服务器与集群**
+**给 agent 开发者的自托管推理服务器：一个集群跑全部所需模型**
 
-SIE（Superlinked Inference Engine）是一个自托管推理引擎，把 agent 所需的各类模型——检索嵌入与重排、文档转 Markdown、结构化输出、分类与决策、内容安全、agent 循环、翻译、语音转写与图像理解——收敛到单一 API 与一个集群中，按需加载模型并以 LRU 淘汰。提供 OpenAI 兼容端点（/v1/embeddings、/v1/chat/completions 等）便于迁移，内置预配置模型目录，附 Kubernetes/Helm 部署配置、KEDA 自动伸缩与 Grafana 看板。提供 Python 与 TypeScript SDK，及 LangChain、LlamaIndex、Qdrant 等九项集成。遥测自 0.13.0 起默认关闭。
+SIE 是开源推理引擎，通过一个 API 服务 agent 任务背后的全部模型：检索与重排、文档转 markdown、结构化输出、内容安全、agent 循环及翻译、转录、视觉调用，预置 100+ 模型按需加载并提供 LRU 淘汰。提供 OpenAI 兼容 API（/v1/embeddings、/v1/chat/completions 等）便于迁移，随附 Kubernetes/Helm 部署配置、KEDA 自动伸缩与 Grafana 面板，并集成 LangChain、LlamaIndex 等 9 个框架与向量库。面向需要在自有云中自托管推理的开发者与团队。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ SIE（Superlinked Inference Engine）是一个自托管推理引擎，把 agent 
 
 ## 能力要点
 
-- OpenAI 兼容 API（/v1/embeddings、/v1/chat/completions、/v1/completions、/v1/responses）
-- 100+ 模型按需加载与 LRU 淘汰，覆盖检索、OCR、分类、生成、语音等任务
-- Kubernetes/Helm 部署配置，含 KEDA 自动伸缩（缩至零）与 Grafana 看板
-- Python 与 TypeScript SDK，及 LangChain/LlamaIndex/Qdrant 等九项集成
+- OpenAI 兼容 API：/v1/embeddings、/v1/chat/completions、/v1/completions、/v1/responses
+- 一个集群同时服务多个模型，按需加载与 LRU 淘汰
+- 预置模型目录覆盖检索、OCR、分类、守卫、翻译、转录、TTS 等任务
+- 随附 Kubernetes/Helm 部署、KEDA 缩容到零与 Grafana 面板
 
 ## 适用场景
 
-- 为 agent 应用在自有云中自托管搜索、OCR、安全审核等模型推理
-- 用 OpenAI 兼容端点把现有调用迁移到自托管开放模型
-- 以 Helm/KEDA 在生产集群部署可伸缩的多模型推理服务
-- 通过 MCP 从 Claude 等 MCP 客户端卸载文档与结构化输出任务以节省 token
+- 在自有云中为 agent 搭建统一的模型推理后端
+- 为 RAG 流水线提供嵌入、重排与文档解析服务
+- 用 Kubernetes 生产集群托管并自动伸缩推理负载
+- 通过 MCP 把文档与结构化输出任务从客户端卸载到集群
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ SIE（Superlinked Inference Engine）是一个自托管推理引擎，把 agent 
 
 > L9:  Self-hosted inference for agents. Every open model your agents call, served from one cluster in your cloud.
 > L26: SIE is an open-source inference engine that runs the models behind every agent task through one API: search and ret
-> L152: The same code works against a production cluster. SIE ships a load-balancing gateway and Kubernetes deployment sur
+> L31: - Ships Kubernetes and Helm deployment configs for the load-balancing gateway, KEDA autoscaling, and Grafana dashbo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `5857473317e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `22b4afeeb5ea` · [字段定义](../../DATASET.md)*

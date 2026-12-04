@@ -2,9 +2,9 @@
 
 ⭐ 612 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/uu201/character-arc) · 个人维护 · 中文 README
 
-**面向小说创作者的 AI 桌面写作工作台，管理设定、大纲与章节**
+**小说创作者的本地优先 AI 写作桌面工作台**
 
-基于 Electron + Vue 3 的本地优先小说创作桌面应用：项目数据存于本机 SQLite，按项目维护世界观、角色关系、剧情大纲、章节正文与知识库。AI 部分通过 OpenAI 兼容协议、Anthropic 协议或本机 Codex CLI 接入多厂商模型，提供章节润色、续写、初稿流程、Agent Loop 与 Skill 包调度；内置 3 组共 30 个写作类 Skill。Windows 打 NSIS 包，macOS 打 DMG/ZIP，从源码运行需 Node.js 18+ 与 pnpm 10+。
+基于 Electron + Vue 3 的小说创作桌面应用，围绕项目组织设定、角色关系、剧情大纲与章节正文。数据保存在本机 SQLite，无需在线服务。AI 部分通过 OpenAI 兼容协议、Anthropic 协议或本机 Codex CLI 接入多家模型，内置 3 组共 30 个 Skill 包（长篇规划、拆文、去 AI 味、节奏设计等），支持 Agent Loop 循环调用与按任务自动匹配技能。提供章节初稿流程、封面 Prompt 生成与图像生成对比，需 Node.js 与 pnpm 从源码构建运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地 SQLite 存储，项目数据不上传第三方服务
-- 多厂商接入：OpenAI 兼容接口、Anthropic 协议与本机 Codex CLI
-- 内置 3 组共 30 个 Skill 包，支持 Agent Loop 调度与项目级 Skill 导入
-- 章节初稿流程：备忘→初稿→审计→修复/去 AI 味
+- 内置 3 组 30 个 Skill 包，覆盖写作、拆文、去 AI 味与商业化方向
+- 多协议接入：OpenAI 兼容接口、Anthropic 协议与本机 Codex CLI
+- 数据本地存储于 SQLite，支持项目隔离与历史版本回滚
+- 章节初稿流程：备忘→初稿→审计→自动修复，支持流式生成
 
 ## 适用场景
 
-- 长期维护一部小说的设定、伏笔与章节进度
-- 用 AI 协作完成章节润色、续写与初稿生成
-- 按番茄、起点等平台风格生成封面 Prompt 并出预览图
-- 导入参考作品拆解风格并沉淀到知识库
+- 长期维护一部小说的设定、大纲与章节并借 AI 续写润色
+- 导入参考作品拆解风格并沉淀知识库
+- 生成番茄、起点等平台的封面 Prompt 并出预览图
+- 通过 Skill 工作流按步骤引导长篇或短篇创作
 
 ## 场景标签
 
-`AI 写作` `知识库管理` · 领域:内容生成
+`AI 写作` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L28: CharacterArc（弧光）不是"只会对话的 AI 壳子"，而是一套围绕小说项目组织、章节写作与 AI 协作搭起来的桌面工作台。
 > L43:  支持 Codex CLI、OpenAI 兼容接口（DeepSeek、通义千问、智谱、Kimi、SiliconFlow、Ollama 等）和 Anthropic 协议（官方及中转站）。
+> L199: 应用当前在 `resources/skills/` 下内置 3 组、共 30 个 Skill。技能面板会按来源分组展示，开发版与打包版使用同一套目录结构；外部工具类技能按兼容性标记保留，不一定默认启用。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `b5f570dd6aab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `96961d98b78f` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 39,665 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/The-Vibe-Company/quivr) · [官网](https://www.thevibecompany.co/en/portfolio/quivr) · 组织维护
 
-**为开发者把持续内容流转成可搜索可告警的引擎**
+**将文档与图像流转化为搜索和警报的开源引擎**
 
-以 HTTP API 交付的开源内容引擎，无自带界面：接收文档（PDF、新闻、邮件、帖子），可从 RSS、Microsoft 365 邮箱与 X 列表定时拉取；保留每个版本，数秒内可检索，并按保存的告警规则匹配新文档、以签名 webhook 推送。检索支持关键词、语义或混合方式，结果指向具体段落与版本，最多联合检索 16 个语料库。格式、嵌入模型、排序与告警规则均为可替换的 HTTP 插件，存储基于 PostgreSQL 17，需 Linux x86_64 或 Apple Silicon Mac 自托管。
+Quivr 是一个开源引擎，通过 HTTP API 或源连接器接收文档与图像，经插件解析文件格式、准备可检索内容，并按警报规则检查新文档。架构由源连接器、归一化器、嵌入处理组成，写入共享索引，支持按需搜索和对新内容持续检查警报。本地运行需 Docker、Go、Python 3.12 等环境，通过 git clone 后 make dev 启动，支持插件扩展。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,27 +26,25 @@
 
 ## 能力要点
 
-- 持久化摄取：确认入库后异步处理，故障不丢已确认文档，索引可重建
-- 混合检索并溯源到精确段落/文档/版本，最多 16 语料库联合检索
-- 告警规则（布尔语法或自然语言描述）以签名 webhook 通知匹配
-- 格式/来源/嵌入模型/排序/告警规则均为任意语言实现的插件
+- HTTP API 与源连接器两种内容接入方式
+- 插件机制处理文件格式、搜索预处理与警报规则
+- 混合检索与嵌入共享索引，支持搜索与警报
+- 可自建插件扩展格式、模型与业务规则
 
 ## 适用场景
 
-- 为自己的应用接入持续到达的文档流并提供带出处的搜索
-- 监控主题词：新文档命中告警时自动通知
-- 对修订与撤稿有版本与可见性要求的文档管理
-- 让 AI Agent 通过 quivr mcp 检索并引用来源
+- 把持续流入的文档变成可搜索的知识库
+- 对新到内容按规则自动触发警报
+- 通过插件接入自定义文件格式与模型
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: application talks to Quivr over an HTTP API; Quivr has no user interface of its own.
-> L34: - **Plug in your own logic.** File formats, sources, embedding models, ranking and alert
-> L40: - **Let AI agents use it.** `quivr mcp` lets an agent search Quivr and quote what it
+> L5: Quivr is an open-source engine that turns incoming documents and images into search
+> L12:  A flow from source connectors through normalizers and embedding to a shared index for search and alerts.
 
 ## 星数曲线
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `63a45e494c7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `77a0fb0dd371` · [字段定义](../../DATASET.md)*

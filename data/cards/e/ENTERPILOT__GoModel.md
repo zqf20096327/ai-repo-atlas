@@ -2,9 +2,9 @@
 
 ⭐ 1,439 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
-**Go 编写的 AI 网关：统一多家 LLM 的接入、路由与成本追踪**
+**面向开发者的 Go 编写 AI 网关：统一 API 接入多家模型提供商**
 
-用 Go 编写的 AI 网关/代理：在 `/v1` 与 `/v1/messages` 暴露 OpenAI 与 Anthropic 兼容 API，官方 SDK 改 base URL 即可使用。网关层提供缓存、按请求成本追踪与预算、速率限制、虚拟模型负载均衡、会话粘滞、故障转移重试、守卫策略、MCP 聚合、Prometheus/OpenTelemetry 可观测性与仪表盘。配置支持 config.yaml、.env 与环境变量分层覆盖。另含商业版 GoModel Pro，提供提示压缩、智能路由与 OIDC 单点登录扩展。
+用 Go 编写的 AI 网关/控制平面/代理，提供 OpenAI、Anthropic、Gemini 三种兼容 API 格式，官方 SDK 无需改动即可使用。功能覆盖响应缓存、成本跟踪、预算与速率限制、虚拟模型与负载均衡、会话保持、故障转移、护栏、MCP 网关、可观测性（Prometheus/OpenTelemetry）等。通过 Docker、安装脚本或 Docker Compose 部署，提供 Web 管理面板。商业版 GoModel Pro 增加提示压缩、智能路由、OIDC 单点登录扩展。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容端点，官方 SDK 无需改动即接入
-- 缓存、预算、速率限制、failover、虚拟模型等网关功能
-- Prometheus 指标、OpenTelemetry 追踪与请求日志仪表盘
-- MCP gateway 聚合与 Passthrough 原生 API 透传
+- OpenAI/Anthropic/Gemini 三种兼容 API，官方 SDK 不改动即可接入
+- 缓存、预算、速率限制、成本跟踪与用量分析
+- 故障转移、会话保持与虚拟模型负载均衡
+- Prometheus 指标、OpenTelemetry 追踪与仪表盘实时请求流
 
 ## 适用场景
 
-- 统一接入多家 LLM 并在一个仪表盘查看用量与花费
-- 为团队/API key 设置预算与速率限制
-- 多 provider 间做自动故障转移与负载均衡
+- 为多个模型提供商做统一 API 接入与密钥管理
+- 追踪和限制团队/用户的 LLM 支出与用量
+- 为上游模型服务配置故障转移与负载均衡
+- 在网关层实施请求/响应护栏策略
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17:  GoModel is the fastest and the most resource-efficient AI Gateway (the self-reproducible benchmarks). It's an alte
 > L84: - OpenAI-compatible at `/v1`
-> L165: - Caching - exact and semantic response caching, so repeated prompts cost nothing
+> L94: ## List of Supported LLM Providers
+> L168: - Caching - exact and semantic response caching, so repeated prompts cost nothing
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `7b39e84f83d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `ce2acb9b2ecf` · [字段定义](../../DATASET.md)*

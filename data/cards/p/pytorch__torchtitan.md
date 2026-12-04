@@ -2,9 +2,9 @@
 
 ⭐ 6,047 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/pytorch/torchtitan) · 组织维护
 
-**面向开发者的 PyTorch 原生大规模生成式 AI 模型训练平台**
+**给研究者的 PyTorch 原生大规模生成式 AI 模型训练平台**
 
-torchtitan 是 PyTorch 原生的大规模训练实现，覆盖预训练、监督微调到强化学习全流程，通过 DeviceMesh 与 DTensor 将 FSDP2、张量、流水线、上下文与专家并行组合成 N-D 布局，无需改写模型。以 Python recipe 形式组织训练配置，提供 TensorBoard/W&B 指标、分布式检查点、HF safetensors 互转、SLurm 多节点脚本。要求 Python 3.11+ 与 PyTorch nightly；稳定版已发布 v0.2.0，并报告最高 512 GPU 的性能验证。
+PyTorch 原生的大规模预训练与后训练平台：同一代码库覆盖预训练、监督微调到强化学习，通过 DeviceMesh 与 DTensor 组合 FSDP2、张量、流水线、上下文与专家并行，模型无需改写即可切换并行布局。以 Python recipe 形式配置训练，内置 Llama、Qwen、DeepSeek 等模型的验证 recipe，支持 MXFP8/NVFP4 低精度、分布式检查点、TensorBoard/W&B 指标与 Slurm 多节点训练。需 PyTorch nightly 与 GPU 环境。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ torchtitan 是 PyTorch 原生的大规模训练实现，覆盖预训练、监督
 
 ## 能力要点
 
-- 可组合并行：FSDP2/TP/PP/CP/EP 通过 DeviceMesh 与 DTensor 组合
-- TitanRL 在训练器与 vLLM 生成间复用同一模型定义，支持 bitwise 一致的 batch-invariant 模式
-- 支持 Llama、Qwen3、DeepSeek V3、gpt-oss、Kimi、FLUX 等模型及 MXFP8/NVFP4 低精度训练
-- 分布式检查点、HF safetensors 直接读写与 SLurm 多节点训练脚本
+- FSDP2/TP/PP/CP/EP 通过 DeviceMesh 与 DTensor 组合为 N-D 并行布局
+- TitanRL 复用同一模型定义于训练器与 vLLM 生成，支持 batch-invariant 位级一致模式
+- 覆盖 Llama 3、Qwen3、DeepSeek V3、gpt-oss、FLUX 等模型及验证 recipe
+- 支持 MXFP8/NVFP4 低精度训练与分布式异步检查点
 
 ## 适用场景
 
-- 在多 GPU/多节点集群上预训练大语言模型
-- 对聊天数据做 SFT 或 LoRA 微调
-- 用 GRPO/DAPO 做强化学习后训练
-- 在单 GPU 上用 fake-backend 干跑验证大规模并行布局
+- 在多 GPU 集群上做 LLM 预训练与扩展实验
+- 对已有模型做 SFT 或 LoRA 微调
+- 搭建 GRPO/DAPO 强化学习后训练流程
+- 研究并行策略组合与训练收敛性验证
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ torchtitan 是 PyTorch 原生的大规模训练实现，覆盖预训练、监督
 ## 证据(README 行号)
 
 > L14: `torchtitan` is a clean-room, PyTorch-native implementation of large-scale
-> L16: supervised fine-tuning to reinforcement learning, composing FSDP, tensor,
-> L23: - **Pretraining to RL in one stack.** TitanRL runs the
+> L3: **A PyTorch-native platform for pretraining and post-training generative AI models at scale**
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `5c0e7bba97a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9ecd060d93e6` · [字段定义](../../DATASET.md)*

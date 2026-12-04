@@ -2,9 +2,9 @@
 
 ⭐ 1,382 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/zanllp/infinite-image-browsing) · 个人维护 · 中文 README
 
-**图像/视频管理与语义检索工具，支持多种 AI 绘图软件元数据**
+**给 AI 生图用户管理图片/视频库并按语义整理检索**
 
-Infinite Image Browsing 是一个图像/视频管理应用，以三种方式使用：作为 SD-webui 扩展安装、独立 Python 程序运行、或桌面应用。核心机制包括基于标签的图像搜索（prompt/model/Lora 信息转为标签）、缩略图缓存加速、文件树预览与批量文件操作。AI 相关功能为 Smart Organize：用 embedding 按语义聚类图像并自动生成文件夹名，需配置 OPENAI_BASE_URL/OPENAI_API_KEY。可读取 SD-webui、ComfyUI、Fooocus、NovelAI、StableSwarmUI、Invoke.AI 等工具生成的元数据，并可作为 AI Agent 技能使用。
+一个图片/视频管理应用，以独立程序、SD-webui 扩展或 Python 库形式运行，可读取 SD-webui、ComfyUI、Fooocus、NovelAI、StableSwarmUI、Invoke.AI 等工具生成的元数据。核心功能包括缩略图浏览、文件树操作、标签检索与收藏、生成趋势统计、TikTok 式浏览、重复/近似图检测、变体分组，以及基于 AI embedding 的 Smart Organize 自动整理（需配置 OPENAI_BASE_URL/API_KEY）。提供 Windows/macOS 桌面安装包与 macOS 未签名构建说明。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Infinite Image Browsing 是一个图像/视频管理应用，以三种方式使�
 
 ## 能力要点
 
-- 读取 SD-webui/ComfyUI/Fooocus/NovelAI/StableSwarmUI 等工具的生成元数据
-- Smart Organize：基于 embedding 语义聚类自动整理图像并生成文件夹名
-- 基于内容的重复/近似重复图像检测（图像哈希增量计算）
-- 可作为 SD-webui 扩展、独立程序、桌面应用或 AI Agent 技能使用
+- 读取多种 AI 生图工具的元数据（SD-webui/ComfyUI/Fooocus/NovelAI 等）
+- Smart Organize：AI embedding 语义聚类并自动生成文件夹名，可预览后执行
+- 按内容检测重复与近似图片，增量后台计算哈希
+- 提供独立运行、SD-webui 扩展、桌面应用三种使用方式
 
 ## 适用场景
 
-- 管理 Stable Diffusion 等工具批量生成的大量图像并按标签检索
-- 用语义聚类自动整理按 prompt 分类的图像文件夹
-- 远程服务器上的图像浏览与批量下载
-- 查找重复或近似重复的图像文件
+- 整理 Stable Diffusion / ComfyUI 等工具生成的大量图片
+- 按提示词、模型、Lora 等标签精确检索图片库
+- 查找并清理重复或近似重复的生成图片
+- 远程服务器上的图片/视频预览与文件管理
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`图像视频处理` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L51: - You can install it as an extension on SD-webui.
-> L102: AI-powered automatic file organization
-> L104: - **Semantic Clustering**: Automatically groups similar images based on prompt semantics using AI embeddings
+> L50: ### 💻 Multiple Usage Methods
+> L114: ### 🗂️ Smart Organize
+> L117: - **Semantic Clustering**: Automatically groups similar images based on prompt semantics using AI embeddings
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `28bdf9388236` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `075e910fe944` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # tover0314-w/opentypeless
 
-⭐ 717 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tover0314-w/opentypeless) · [官网](https://www.opentypeless.com) · 个人维护 · 中文 README
+⭐ 717 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tover0314-w/opentypeless) · [官网](https://www.opentypeless.com) · 组织维护 · 中文 README
 
-**开源跨平台 AI 语音输入应用：按热键说话即得润色文本**
+**开源跨平台 AI 语音输入工具：按键说话即得润色文本**
 
-基于 Tauri 的桌面应用，覆盖 macOS/Windows/Linux。按热键说话后经语音识别与 LLM 润色，在当前应用中输出文本；另提供选中文本改写、翻译与一问一答式 Ask Anything。语音识别与改写模型可分开配置，支持托管云、自带 API key 或本地/自托管兼容端点。本地保存词典、纠正规则、应用感知映射与历史记录；界面支持 10 种语言，20+ 翻译目标语言。发布安装包见 Releases，开发构建标注为非稳定版。
+OpenTypeless 是运行于 macOS/Windows/Linux 的桌面语音输入应用：按热键说话后，将语音转录并交由配置的 LLM 润色，再以键盘模拟或剪贴板方式插入当前应用。提供听写、翻译、选中文本改写、一键语音问答（Ask Anything）四类工作流，支持按活跃应用本地检测调整文风、本地词典与纠错规则、多语言界面。语音识别与润色模型可分别配置为托管云、自带 API key 或本地自托管端点。听写与问答历史、词典本地存储；云端备份为手动操作。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 应用感知写作：本地检测活动应用并适配文体
-- 语音识别与 LLM 润色可分别配置（云/BYOK/本地端点）
-- 本地词典、纠正规则、导入导出与可搜索历史
-- 听写/改写/翻译/Ask Anything 多热键工作流
+- 听写/翻译/选中文本改写/一键语音问答四类工作流
+- 语音识别与 LLM 润色分别可配：托管云、自带 key 或本地端点
+- 本地检测活跃应用并按应用映射文风（app-aware writing）
+- 本地词典、纠错规则及导入/导出，20+ 翻译目标语言
 
 ## 适用场景
 
-- 在任何应用中按热键语音输入并自动润色
-- 对选中文字口述改写、摘要或翻译指令
-- 用自带 API key 或本地模型端点运行语音输入
-- 自定义术语词典纠正专有名词的转写错误
+- 在邮件、聊天、文档、工单等任意应用中语音输入并自动润色
+- 按热键对选中文本下达改写、摘要或翻译指令
+- 不打开聊天应用直接语音提问获得一次性回答
+- 需要自带 API key 或本地模型端点的语音听写方案
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9:  Open-source alternative to Wispr Flow and Superwhisper for AI voice input, rewriting, and voice Q&A on macOS, Windo
-> L66: |Dictation and cleanup|Turn speech into text, optionally organize it with your chosen model, then copy or use suppo
-> L105: Configure speech recognition and AI rewriting separately. Use managed Cloud, your own provider keys, or compatible
+> L111: Configure speech recognition and AI rewriting separately. Use managed Cloud, your own provider keys, or compatible
+> L77: Ask Anything is a shortcut-first voice Q&A flow, not a chat tab. Press the Ask Anything hotkey, speak a question, s
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `c9d7211e2987` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `49a9fb59dce0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 4,863 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) · [官网](https://locallyuncensored.com) · 个人维护
 
-**本地运行的一体式 AI 桌面应用：聊天、图像视频生成与编码 agent**
+**本地桌面 AI 一体化工作台：聊天、图像视频生成与编码 Agent**
 
-面向桌面端的开源（AGPL-3.0）AI 应用，将聊天、图像/视频生成（通过应用自动安装和管理的 ComfyUI）、编码 agent（按 hunk 审查 diff、运行测试、.lurules 项目规则）与通用 agent（网页搜索、文件读写、shell、MCP 服务器、权限门控）集成在单一窗口中。本地模式不依赖 Docker、终端或云服务，支持 Windows/Linux 安装包、macOS dmg 与 Android APK；本地模型可复用已有的 Ollama 或 LM Studio 存储。可选 LU Cloud 以积分或订阅方式在托管 GPU 上运行大模型，本地模式保持免费。
+一个免费开源（AGPL-3.0）的桌面应用，将聊天、图像与视频生成、编码 Agent、语音对话与屏幕操作整合在同一窗口。安装时自动安装 AI 引擎与 ComfyUI，模型管理器按硬件标注适配模型并一键下载，可联动已装的 Ollama/LM Studio。提供 Windows/Linux/macOS/Android 安装包，无需 Docker、终端或云。可选 LU Cloud 以积分或订阅在托管 GPU 上运行大模型，本地模式免费。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一键安装 AI 引擎与 ComfyUI，无需 Docker、终端或配置文件
-- 编码 agent：diff 预览、测试执行、按项目 .lurules 规则
-- 本地 OpenAI 兼容 API 地址，将本地模型暴露给其他工具
-- 模型管理器按硬件标记适配模型并一键下载
+- 首次启动向导自动安装 AI 引擎与 ComfyUI，无需终端与配置文件
+- 模型管理器按硬件标注适配模型，联动已有 Ollama/LM Studio 的模型
+- 编码 Agent 先展示 diff 再应用，支持逐块审查与回退
+- 本地 OpenAI 兼容 API 地址，使其他编码工具复用同一批本地模型
 
 ## 适用场景
 
-- 在个人电脑上离线运行聊天、图像和视频生成
-- 不想配置 Docker 和终端的本地 AI 入门使用
-- 用编码 agent 修改本地仓库代码并审查 diff
-- 手机通过局域网或 Cloudflare 隧道访问桌面端模型
+- 在没有 Docker 和终端的电脑上运行本地聊天与图像生成
+- 用带 diff 审查的编码 Agent 在本地改代码
+- 在同一 GPU 上做角色训练（LoRA）与图像/视频创作
+- 通过局域网或隧道从手机访问家里电脑上的模型
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `视频生成` `推理引擎` · 领域:编码与开发
+`编码 Agent` `图像生成` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5: **The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pi
 > L30: - **What it is:** one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open
-> L31: - **Who it is for:** anyone who wants local AI without a terminal, Docker or config files, from first try to daily 
-> L101: **Create.** Images and video on your own GPU through a ComfyUI the app installs, starts, repairs and updates for y
+> L79: 1. **Install.** Run the installer like any other program. On first launch a wizard looks for an AI engine that is a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `c8a63ec76d55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c75826da70a3` · [字段定义](../../DATASET.md)*

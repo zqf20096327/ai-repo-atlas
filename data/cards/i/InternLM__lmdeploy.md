@@ -1,10 +1,10 @@
 # InternLM/lmdeploy
 
-⭐ 8,166 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/lmdeploy) · [官网](https://lmdeploy.readthedocs.io/en/latest) · 组织维护 · 中文 README
+⭐ 8,166 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/InternLM/lmdeploy) · [官网](https://lmdeploy.readthedocs.io/en/latest) · 组织维护
 
-**LLM 压缩、部署与推理服务工具包**
+**面向开发者的 LLM 压缩、部署与服务工具包**
 
-由 MMRazor 与 MMDeploy 团队开发的 LLM 推理部署工具包，覆盖量化、离线批推理与在线服务。内置两个推理引擎：TurboMind 侧重性能优化（persistent batch、blocked KV cache、CUDA kernel），PyTorch 引擎纯 Python 实现便于开发者实验。支持 weight-only 与 KV cache 量化、AWQ、自动前缀缓存，提供多机多卡的多模型分发服务，支持大量 LLM 与 VLM 模型。pip 安装，默认 wheel 基于 CUDA 12.8 构建。
+由 MMRazor 和 MMDeploy 团队开发的 LLM/VLM 推理部署工具包，核心功能包括推理、量化（AWQ、KV cache 量化）和多模型分布式服务。提供 TurboMind 与 PyTorch 两个推理引擎，支持 70+ 种 LLM 与 VLM 的离线批推理和在线服务。通过 pip 安装，预编译 wheel 默认基于 CUDA 12.8 构建；默认从 HuggingFace 下载模型，可切换 ModelScope 或 openMind Hub。项目以 Apache 2.0 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- TurboMind 与 PyTorch 双推理引擎
-- 支持 weight-only 与 KV cache 量化，兼容 AWQ
-- 多模型、多机、多卡推理服务与 PD 分离部署（DeepSeek）
-- 支持 LLM 与 VLM 离线推理 pipeline 及 serving
+- TurboMind 与纯 Python PyTorch 双推理引擎
+- 支持 weight-only 与 KV cache 量化，4-bit 推理
+- 持续批处理、张量并行、CUDA graph 等推理特性
+- 支持多模型、多机、多卡推理服务分发
 
 ## 适用场景
 
-- 把开源大模型量化后部署为推理服务
-- 在多 GPU 环境下托管多个模型
-- 离线批量推理生成文本
+- 本地或服务器上部署 LLM/VLM 推理服务
+- 对模型做 4-bit 量化以降低显存占用
+- 多 GPU 环境下运行张量并行推理
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L74: LMDeploy is a toolkit for compressing, deploying, and serving LLM, developed by the MMRazor and MMDeploy teams. It 
 > L169: LMDeploy has developed two inference engines - TurboMind and PyTorch, each with a different focus. The former stri
-> L177: It is recommended to install lmdeploy using pip in a conda environment (python 3.10 - 3.13):
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `dd0e8266ec91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `39069429af07` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 7,277 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rcourtman/Pulse) · [官网](https://pulserelay.pro) · 个人维护
 
-**面向自托管基础设施的实时监控与告警面板**
+**面向 Proxmox 等自托管基础设施的实时监控告警面板**
 
-Pulse 是一个自托管的监控与告警仪表盘，覆盖 Proxmox VE/PBS、Docker/Podman、Kubernetes、TrueNAS 及 Linux/Windows/macOS 主机，跟踪健康状态、备份覆盖、可用性检查与指标历史，并在磁盘满、容器异常、节点离线等情况下通过邮件/Discord/Slack/Telegram 等渠道告警。单 Go 二进制 + 内置 SQLite，无外部数据库；Proxmox 等通过只读 token 走 API 接入，通常无需安装 agent。AI 为可选项：Pulse Patrol 使用用户自备的 AI provider 或本地模型执行定时检查，pulse-mcp 供 Claude Code 等查询变更。仓库本体为 MIT，Pro/MSP 为单独商业产品。
+Pulse 是一个自托管的监控与告警仪表盘，覆盖 Proxmox VE/PBS、Docker/Podman、Kubernetes、TrueNAS 及 Linux/Windows/macOS 主机，提供指标历史、备份覆盖检查、Ping/TCP/HTTP 等可用性检查和多种渠道告警。单 Go 二进制运行，内置 SQLite，无外部数据库依赖。可选的 Pulse Patrol 可接入用户自己的 AI 提供商或本地模型执行定时检查，pulse-mcp 允许 Claude Code 等工具查询变更。社区版 MIT 许可，另有商业 Pro 与 MSP 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pulse 是一个自托管的监控与告警仪表盘，覆盖 Proxmox VE/PBS、Do
 
 ## 能力要点
 
-- 单一轻量 server 覆盖 Proxmox/Docker/Kubernetes/TrueNAS 等平台监控
-- 内置指标历史与 SQLite，无需外部数据库，基线 1-2 vCPU/1 GiB RAM
-- 阈值加 Ping/TCP/UDP/HTTP(S)/TLS 过期检查，多渠道告警
-- 可选 AI：Pulse Patrol 定时检查与 pulse-mcp 查询接口
+- 单容器/单 Go 二进制部署，内置 SQLite 历史存储
+- 无需挂载 Docker socket 即可监控容器与镜像更新
+- 通过只读 API token 连接 Proxmox，通常无需 agent
+- 支持 email/Discord/Slack/Telegram/ntfy/PagerDuty/webhook 等告警渠道
 
 ## 适用场景
 
-- 自托管 Proxmox/Kubernetes 集群的健康与备份监控
-- 及时发现失败的备份任务、满磁盘、离线节点并告警
-- MSP 按客户端隔离管理多套基础设施
+- 为家庭实验室的 Proxmox 和 Docker 环境搭建统一监控面板
+- 发现未受保护的虚拟机与失败的备份任务
+- 集中查看多个 Kubernetes 集群健康状态并接收告警
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Pulse 是一个自托管的监控与告警仪表盘，覆盖 Proxmox VE/PBS、Do
 
 > L13: Pulse is a self-hosted monitoring and alerting dashboard for Proxmox, Docker,
 > L63: ### Optional AI & MCP
-> L64: Pulse Patrol runs scheduled checks with your own AI provider or local model. `pulse-mcp` lets Claude Code, Codex, o
+> L116: - **Community (free, MIT):** full self-hosted monitoring (not gated by system or resource count), core SSO, update
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `2d10f87026c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f038fb5fddf9` · [字段定义](../../DATASET.md)*

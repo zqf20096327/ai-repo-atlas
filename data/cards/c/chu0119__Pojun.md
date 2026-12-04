@@ -2,9 +2,9 @@
 
 ⭐ 651 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
 
-**面向授权渗透测试的多 Agent 自主推进与证据留痕平台**
+**给安全团队的多 Agent 自主渗透测试与红队作战平台**
 
-以 Go 单体后端 + Next.js 前端 + PostgreSQL 构建的渗透测试平台：输入一句话目标与授权范围后，由 planner/worker/mainagent 多 Agent 自主拆解、执行与续跳，覆盖小程序、APK、源码、云/K8s、AD、智能合约等攻击面。关键机制包括 goal_met 目标闸门、L1–L4 证据分级与流量绑定、双图（资产图×探索图）架构、Index/Summary/Raw 三层上下文、多通道 LLM 轮询与预算闸门。边界方面：范围硬约束仅覆盖原生 HTTP 执行器，Bash/MCP 出口按提示词自律。
+Go 单体后端 + Next.js 前端 + PostgreSQL 的渗透测试平台，以一句话目标与授权范围为输入，由 planner/worker/mainagent 多 Agent 推进侦察、验证与报告。关键机制包括：带 criteria 的目标闸门、资产图与探索图双图架构、L1–L4 证据分级与四类流量绑定、Index/Summary/Raw 三层上下文、多通道 LLM 轮询与预算闸门、Program Profile 硬约束范围控制。依赖 PostgreSQL 与 UI 内配置的 LLM 通道；Bash/MCP 等旁路执行面不在 HTTP 硬约束覆盖范围内。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 多 Agent 事件驱动推进：planner 派意图、worker 领取执行、goal_met 闸门控制收官
-- L1–L4 证据分级 + 四类流量绑定 + 可重放的 finding 确定性回归
-- 多通道 LLM 轮询、熔断、角色路由与任务/意图级预算闸门
-- SRC Program Profile：scope/RPS/时间窗/并发以原生 HTTP 硬约束落地
+- 多 Agent 事件驱动推进：planner 派意图、worker 执行、goal_met 目标闸门收官
+- 证据分级 L1–L4 + baseline/proof/verification/supporting 四类流量绑定与确定性回归
+- 多通道 LLM 轮询、熔断、角色路由与任务级 token/USD/分钟预算闸门
+- 多攻击面覆盖：小程序/APK/源码/AI-LLM/云/K8s/AD/中间件/无线/智能合约
 
 ## 适用场景
 
-- 授权渗透测试项目的自动化推进与可验收漏洞报告交付
-- SRC/众测项目中按 scope 与速率约束执行测试
-- 漏洞修复后的回归验证：重放 proof 流量判定是否仍成立
-- 企业红队建设中的后渗透与 C2 场景演练
+- 在授权范围内对 SRC/众测项目执行自动化渗透测试
+- 生成带流量证据与复测入口的 Word 级漏洞交付报告
+- 对微信小程序、APK、智能合约等非 Web 攻击面做专项审计
+- 用内置评测场景与 finding 回归库做质量回归
 
 ## 场景标签
 
-`多智能体` `网络安全` · 领域:Agent 开发
+`多智能体` `网络安全` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `7415a5cf44cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `5190c818b411` · [字段定义](../../DATASET.md)*

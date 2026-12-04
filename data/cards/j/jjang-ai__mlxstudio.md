@@ -2,9 +2,9 @@
 
 ⭐ 1,000 · 推送 2026-12-02 · [GitHub](https://github.com/jjang-ai/mlxstudio) · [官网](https://mlx.studio) · 组织维护
 
-**macOS 本地 LLM 运行应用：Apple Silicon 上跑模型并供 OpenAI 兼容 API**
+**Mac 用户本地运行 LLM 的原生推理服务应用**
 
-原生 macOS 应用，封装 vMLX 推理服务器，基于 Apple MLX 框架在 Apple Silicon 上 GPU 加速运行大语言模型、视觉模型与图像生成，并以 OpenAI 兼容 HTTP API（localhost）对外服务。面向 Mac 用户与开发者：应用内可浏览下载 Hugging Face 模型，提供聊天、视觉、推理模型、工具调用、文生图、TTS、Whisper 转写等界面；引擎支持连续批处理、投机解码、KV Cache 量化。提供签名公证的 DMG 安装包，捆绑 Python 3.12 环境，无需系统 Python。要求 macOS 14.0+ 与 Apple Silicon。
+面向 Apple Silicon 的原生 macOS 应用，封装 vMLX 推理服务器：通过应用内界面浏览并下载 Hugging Face 模型，提供聊天、视觉问答、工具调用、图像生成、语音转写（Whisper）与文字转语音（Kokoro），并在 localhost 暴露 OpenAI 兼容 HTTP API。基于 Apple MLX 框架做 GPU 加速推理，内置 Python 3.12 环境与全部依赖，DMG 安装即用；需 macOS 14+ 与 Apple Silicon 芯片，另提供源码构建与 PyPI CLI 版本。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 服务器（/v1/chat/completions、/v1/responses）
-- 基于 Apple MLX 框架的 GPU 加速推理，支持连续批处理/投机解码/KV Cache 量化
-- 应用内从 Hugging Face 浏览并下载模型，无需 Python 配置
-- 捆绑 Python 3.12 环境，DMG 签名并公证
+- OpenAI 兼容本地 API 服务器（/v1/chat/completions、/v1/responses）
+- 应用内直接浏览下载 Hugging Face 模型，无需 Python 与终端配置
+- 支持视觉模型、推理模型、工具调用与扩散模型图像生成
+- 引擎特性：连续批处理、投机解码、KV 缓存量化、前缀缓存
 
 ## 适用场景
 
-- 在 Mac 上本地运行开源模型并进行对话/图像生成
-- 为 OpenAI 兼容客户端提供本机推理 API 端点
-- 在应用内做模型转换、量化与诊断
+- 在 Mac 上以图形界面本地运行大语言模型
+- 为兼容 OpenAI API 的客户端提供本地推理服务
+- 本地进行多模态（图像输入/图像生成/语音）任务
+- 对模型做格式转换、量化与诊断检查
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `语音识别` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `06971237357a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `68a5996292a9` · [字段定义](../../DATASET.md)*

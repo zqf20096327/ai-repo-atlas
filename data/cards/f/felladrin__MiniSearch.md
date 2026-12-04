@@ -2,9 +2,9 @@
 
 ⭐ 613 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/felladrin/MiniSearch) · [官网](https://felladrin-minisearch.hf.space) · 个人维护
 
-**自托管浏览器内运行的隐私 AI 搜索引擎**
+**浏览器内运行的私有 AI 搜索引擎，自托管单容器部署**
 
-自托管的元搜索引擎加 AI 助手，以单个 Docker 容器交付。搜索结果由内置 SearXNG 从多个引擎聚合，服务端用小型 cross-encoder 模型本地重排序；AI 回答由 WebGPU/CPU 上的浏览器内模型生成，或通过 OpenAI 兼容 API、AI Horde、服务器代理 API 等后端提供，回答附带来源引用并支持追问记忆。无 API key 即可运行，历史与缓存存于浏览器本地。安装方式为 Docker 运行/Compose/源码构建，亦可复制 Hugging Face Space 托管。
+自托管搜索引擎加 AI 助手：AI 模型经 WebGPU 在浏览器标签页内运行（支持 GPU 或 CPU），无需 API key 与独立推理服务器。检索管线由内置 SearXNG 聚合文本与图片结果，服务端用小型 cross-encoder 模型本地重排，浏览器缓存结果并由模型生成带来源引用的回答，支持追问的对话记忆与推理展示。历史与统计存于浏览器本地。以单个 Docker 容器发布，也可部署到 Hugging Face Space。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- AI 全程在浏览器标签内运行（WebGPU/CPU），无需 API key
-- SearXNG 聚合文本与图片结果，服务端 cross-encoder 本地重排序
-- 支持 OpenAI 兼容 API 后端及服务器端代理隐藏 API key
-- 回答附来源引用、可展示推理过程、支持朗读
+- AI 模型经 WebGPU 在浏览器内运行，模型下载一次由浏览器缓存
+- SearXNG 聚合结果 + cross-encoder 本地重排的完整搜索管线
+- 回答附来源引用，支持对话记忆、推理展示与朗读
+- 可接入 OpenAI 兼容 API，服务端可代理 API key 不暴露给用户
 
 ## 适用场景
 
-- 搭建不向第三方暴露查询的私有 AI 搜索入口
-- 设为浏览器默认搜索引擎或通过 Raycast 触发搜索
-- 自托管带引用来源的问答助手
-- 嵌入自己的页面提供搜索功能
+- 自托管一个不留查询记录到第三方的私人 AI 搜索入口
+- 把自定义搜索引擎设为浏览器默认搜索或接入 Raycast
+- 通过 OpenAI 兼容后端让实例使用自己的模型
 
 ## 场景标签
 
-`AI 助手` `RAG` `语义搜索` · 领域:对话与助手
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `838abfb994f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b16aeca17576` · [字段定义](../../DATASET.md)*

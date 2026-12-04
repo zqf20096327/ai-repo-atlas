@@ -2,9 +2,9 @@
 
 ⭐ 1,663 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hhyqhh/inno-agent) · [官网](https://hhyqhh.github.io/inno-agent-website) · 个人维护 · 中文 README
 
-**个人学习 agent：分层记忆+主动调度+IM 通道**
+**面向个人学习者的 AI 学习助手：分层记忆+调度+练习实验室**
 
-基于 Pi coding-agent SDK（不修改内核）构建的单用户学习陪伴 agent，将学习支持组织为三层显式记忆：L1 学习者画像、L2 wiki 知识库（BM25+知识图混合检索、文档摄取）、L3 基于 SQLite FTS5 的跨会话检索，并配 cron 调度器、飞书/微信个人 IM 通道和带浏览器终端的 Practice Lab。刻意不做多用户并发与横向扩容，无认证模型，团队场景需每人一个实例。以桌面应用（Electron）、Web UI、终端 CLI 三种形态交付，共享运行时状态。
+基于 Pi coding-agent SDK 构建的单用户学习 agent，不改内核、通过注册工具与扩展钩子实现教学行为。核心机制是三层记忆：L1 学习者画像（可编辑、需证据支撑）、L2 原生 wiki 知识库（BM25+知识图混合检索、PDF/Office/图片摄取）、L3 会话记录（SQLite FTS5 索引、跨会话检索）。配 cron 调度器、飞书/微信个人 IM 通道与带浏览器终端的 Practice Lab。明确非目标：无多用户并发、无鉴权与租户隔离，团队场景需每人一实例。提供桌面（Electron）、Web UI、终端 CLI 三种形态。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三层记忆：学习者画像、wiki 知识库（BM25+知识图）、SQLite FTS5 跨会话检索
-- 自然语言创建 cron 任务的主动调度器
-- 飞书原生 + 微信/QQ bridge 个人 IM 通道
-- 可选 OS 级沙箱与桌面端 computer use（默认关闭）
+- L1/L2/L3 三层记忆：学习者画像、wiki 知识库、跨会话召回
+- 自然语言创建 cron 任务，飞书原生+微信通道接入
+- 权限层（allow/ask/deny）与可选 OS 级沙箱双护栏
+- 桌面版支持计算机操作（辅助功能树观察+审批卡控制）
 
 ## 适用场景
 
-- 作为长期学习伙伴记录我的知识状态并跨会话跟进
-- 通过微信/飞书接收学习提醒并直接对话
-- 在 Practice Lab 终端里做练习并让 agent 读取运行记录
-- 一键使用预设工作区（教案/PPT/情景讲解）
+- 让 AI 持续跟踪我的学习进度并生成练习与复习计划
+- 把课件 PDF/文档导入个人知识库供 agent 检索问答
+- 通过飞书或微信接收 agent 的主动提醒与对话
+- 在浏览器终端的 Practice Lab 里练习编程并获得反馈
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `69d644090034` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0757aa903c78` · [字段定义](../../DATASET.md)*

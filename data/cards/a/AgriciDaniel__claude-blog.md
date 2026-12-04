@@ -2,9 +2,9 @@
 
 ⭐ 2,965 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AgriciDaniel/claude-blog) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**Claude Code 插件：调研来源并生成经审校打分的博客文章**
+**Claude Code 博客写作插件：调研、成文、评分、门禁后交付**
 
-以 Claude Code 插件形式分发的博客写作工具集：32 个 skills、5 个专职 agent、30 条 /blog 命令。输入主题后执行调研（分层引用来源并带日期）、写作、SEO 检查、独立 reviewer 百分制打分（低于 90 分或有 P0 问题即阻断），通过全部五道交付门后才输出成品，产物含 Markdown、HTML、PDF、hero 图与多尺寸截图。支持多语言本地化与 hreflang、/blog factcheck 逐条核验引用页、适配 Next.js/Astro/Hugo 等多种发布平台。需 Claude Code 与 Python 3.11+，渲染与截图依赖可选的 presentation extra。
+以 Claude Code 插件形式分发的博客写作工具集：输入主题后由研究 agent 检索分级来源，写作 agent 生成 answer-first 文章，SEO agent 检查页面元素，独立 reviewer 按 100 分制评分并阻止低于 90 分或含 P0 问题的稿件，另有五道交付门禁。输出 Markdown、HTML、PDF 与带许可信息的配图。由 32 个 skills、5 个 agents 和 30 个 /blog 子命令组成，依赖 Claude Code 与 Python 3.11.5+。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 5 个专职 agent 分工：researcher 是唯一可联网的，仅 writer/translator 可改文件
-- reviewer 百分制打分并可阻断交付（<90 分或 P0 即拦截）
-- /blog factcheck 抓取每条引用页面核验声明是否存在于原文
-- 30 条命令覆盖策略、选题聚类、审计、翻译本地化、图像与音频生成
+- 5 个专职 agent（研究/写作/SEO/评审/翻译），agent 均不能直接写文件，由 /blog 校验路径后保存
+- blog-reviewer 100 分制评分，低于 90 或 P0 问题阻止交付，五道交付门禁
+- /blog factcheck 抓取每条引用来源核实论断
+- 多语言写作与 hreflang 本地化，支持识别 Next.js/Astro/Hugo 等 10 种平台
 
 ## 适用场景
 
-- 给一个主题一句话生成一篇带来源和评分的博客文章
-- 内容团队按统一流程对每篇文章打分、溯源与 SEO 检查
-- 把文章翻译本地化成多语言版本并加 hreflang
-- 用 /blog audit 检查整个博客目录的健康状况
+- 为一篇文章完成从选题调研、写作到评分交付的全流程
+- 内容团队按统一标准对文章打分与事实核查
+- 多语言市场的一次性写作、翻译与本地化
+- 检查已有文章被 AI 搜索引用的就绪度
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Free, open-source AI blog writer for Claude Code.
 > L24: **Claude Blog is a free blog writing skill for Claude Code.** Give it a topic and it researches current sources, wr
 > L34: Claude Blog is built from 32 skills and 5 specialist agents, with 30 `/blog` commands for everything around the pos
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `526a6dc430a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `9040adb441b1` · [字段定义](../../DATASET.md)*

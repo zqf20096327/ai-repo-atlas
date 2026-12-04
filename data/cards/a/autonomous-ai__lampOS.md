@@ -2,9 +2,9 @@
 
 ⭐ 595 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/autonomous-ai/lampOS) · [官网](autonomous.ai/lamp) · 组织维护
 
-**让 AI agent 拥有身体与感知的机器人操作系统**
+**为 Autonomous 台灯编写感知、移动、发光与对话程序的 SDK 与 OS**
 
-面向物理 AI agent 的开源操作系统：在 Lamp、Reachy Mini、Intern 等机器人上运行，协调摄像头、麦克风、扬声器、电机等硬件与 agent 任务。支持 Hermes、Claude Code、Codex、OpenClaw、OpenCode、PicoClaw 六种 agent 运行时，通过 76 方法 AgentGateway 统一封装，可在 Web UI 中切换。语音路径支持 Gemini Live、OpenAI Realtime、GPT-Live 与 Pipecat 管线；意图命令先走本地规则再经 Jev 校验回退。机器人硬件用四个 markdown 文件（ROBOT/SOUL/SAFETY/SKILL）描述，技能经 Skill Store 安装。Lamp 等经手机 App 配置，Reachy Mini 经 SSH 脚本安装。
+lampOS 是 Autonomous 台灯随附的操作系统，本仓库为开发者指南：通过 Python 库与 `lm` CLI 连接台灯，读写其 eyes/ears/voice/body/tasks 等程序发布的 topics 与 services；支持快速思考（台灯内置聊天模型）与慢思考（OpenClaw 或 Hermes 代理，语音时也可用 Claude Code、Codex、OpenCode）。提供 CLI、无代码 Physical Skills、Python 教程与完整示例程序四部分，并支持把技能或程序部署到台灯上独立运行；无实体灯时可用 `lm sim` 模拟器。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 六种 agent 运行时（Hermes/Claude Code/Codex 等）经统一 AgentGateway 可切换
-- 四个 markdown 文件描述任意机器人（ROBOT/SOUL/SAFETY/SKILL）
-- 语音路径支持 Gemini Live、OpenAI Realtime、GPT-Live、Pipecat
-- 技能经 Skill Store 一键安装，可由自然语言生成
+- Python 库 + `lm` CLI 访问台灯的 topics/services，其他语言可经 WebSocket/JSON 直连桥接
+- 快思考用台灯内置聊天模型，慢思考走 OpenClaw/Hermes 代理
+- 无代码 Physical Skills：动作、灯光与语音技能可推送到台灯自主触发
+- `lm sim` 模拟器与 `lm mirror` 3D 预览，无需实体灯即可开发
 
 ## 适用场景
 
-- 给桌面机器人接上语音 agent，让它看、听、说、动
-- 通过语音或聊天控制灯光、音量等设备命令
-- 把编码/研究任务委派给配对电脑上的 Harness agent
-- 为自己的机器人硬件接入 agent 能力
+- 为自己的台灯编写感知房间、点头、发光的定制程序
+- 用无代码 Physical Skills 做主动提醒（晚安、庆祝）
+- 在浏览器里实时观察台灯状态并回放 topic 记录
+- 把程序部署到台灯上脱离电脑长期运行
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L16: # Physical AI Operating System
-> L30: Run Hermes, Claude Code, Codex, OpenClaw, OpenCode, or PicoClaw. Choose a compatible model and configure its voice,
-> L154: The engine that thinks. Six of them — Hermes, OpenClaw, PicoClaw, Codex, Claude Code, OpenCode — behind one 76-met
+> L41: Your lamp is a set of programs: `lamp-eyes` sees, `lamp-ears` hears, `lamp-voice` talks,
+> L64: - **Think slow:** a task for the lamp's agent (OpenClaw or Hermes); by voice, also Claude Code, Codex or OpenCode.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1a1fdd59e76f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b6a49445c90a` · [字段定义](../../DATASET.md)*

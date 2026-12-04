@@ -2,9 +2,9 @@
 
 ⭐ 1,392 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
 
-**集成音视频/图片/文本处理与本地 MCP 服务的桌面工具集**
+**桌面多功能工具集：音视频/图片/文本处理并内置 AI 功能与本地 MCP 服务**
 
-基于 Python 与 Flet 的跨平台桌面工具集，覆盖音视频处理、图片编辑、文本操作与编码工具。AI 功能包括语音识别（经 sherpa-onnx 本地运行 SenseVoice/Paraformer）、OCR、AI 证件照与去水印、字幕修复与翻译（经 OpenAI 兼容 API）。内置 Streamable HTTP MCP 服务，开启后可被本地 Agent 调用其工具能力。提供 Windows/macOS/Linux 预编译可执行文件，亦可从源码运行；普通版支持 DirectML/Core ML 加速，CUDA 版需自行安装 CUDA 12.x + cuDNN 9.x。
+基于 Python 与 Flet 构建的跨平台桌面工具集，集成图片处理、音视频编辑、文本操作、开发辅助等功能。AI 部分包括本地语音识别（经 sherpa-onnx 集成 SenseVoice/Paraformer）、OCR、AI 证件照、去水印、字幕修复与 AI 翻译（经 OpenAI 兼容 API），并提供内置 Streamable HTTP MCP 服务，供 Agent 客户端调用本地工具。提供 Windows/macOS/Linux 预编译可执行文件，也可从源码运行；GPU 加速依赖 ONNX Runtime（DirectML/CUDA/Core ML）。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 内置 Streamable HTTP MCP 服务，供本地 Agent 调用本地工具
-- 通过 sherpa-onnx 本地运行 SenseVoice/Paraformer 语音识别
-- 集成 OCR、AI 证件照、去水印、字幕修复等 AI 功能
-- 提供含 CUDA_FULL 内置加速环境的预编译版本
+- 集成音视频、图片、文本、编码等多类工具的桌面应用
+- 本地语音识别：sherpa-onnx 集成 SenseVoice/Paraformer，无需 funasr Python 包
+- 内置 Streamable HTTP MCP 服务，供 OpenClaw/Hermes/Cursor 等调用
+- 提供普通/DirectML/CUDA/CUDA_FULL 多种预编译版本，支持 GPU 加速
 
 ## 适用场景
 
-- 在桌面端一站式处理音视频转码与图片编辑
-- 本地离线转录语音与识别图片文字
-- 把本地工具能力通过 MCP 接入 Cursor 等 Agent 客户端
-- 为视频生成并修复字幕、做多语言翻译
+- 本地离线语音转文字与 OCR 识别
+- 字幕修复与 AI 翻译等音视频处理
+- 通过 MCP 让本地 Agent 调用桌面工具能力
+- 制作 AI 证件照、去除视频水印
 
 ## 场景标签
 
-`语音识别` `图像视频处理` `OCR` · 领域:感知与多模态
+`语音识别` `OCR` `图像视频处理` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: # MTools
-> L16: 集成图片处理、音视频编辑、AI 智能工具、开发辅助等功能，支持跨平台GPU加速
-> L105: ## MCP / Agent 接入
-> L107: MTools 内置 **Streamable HTTP MCP**，可在应用内开启后供 OpenClaw、Hermes、Cursor 等调用本地工具能力。
+> L109: ## MCP / Agent 接入
+> L118: 语音识别已通过 **sherpa-onnx** 集成 SenseVoice / Paraformer（完全本地，无需 `funasr` Python 包）。
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b33a3ae1f026` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e11f6a1099d4` · [字段定义](../../DATASET.md)*

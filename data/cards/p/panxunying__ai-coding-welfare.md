@@ -2,15 +2,15 @@
 
 ⭐ 1,460 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
-**AI 编程工具免费额度中转/公益站导航合集**
+**为 AI 编程用户汇总免费额度的中转/公益站点导航**
 
-收录 Claude Code / Codex / Cursor 等编程工具可用中转站与公益站的导航清单：以表格列出各站点在线状态、注册/邀请/签到额度构成、兼容协议与注册门槛，站点详情页提供环境变量接入配置、连通性自测命令、注册要求与站点公告。站点模型、价格、在线状态由脚本抓取站点公开接口自动更新，提供 macOS/Linux 与 Windows 的一键配置脚本，并附按次/按量折算横评、可用性历史与变动日志。
+收录十余个提供免费额度的 API 中转站与公益站，表格列出各站首日可得额度、签到机制、兼容协议（Anthropic/OpenAI）、注册要求与邀请码；站点数据由脚本抓取公开接口自动生成，并提供按次/按量折算、可用性历史、变动日志与 Atom 订阅。配套一键配置脚本（bash/PowerShell）写好 Claude Code 环境变量，逐站给出环境变量、Codex CLI config 与通用客户端配置示例及风险提示（倍率、站内刀计价、SLA 缺失等）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录多个站点并给出额度构成、兼容协议与注册门槛表格
-- 提供 macOS/Linux 与 Windows 的一键环境变量配置脚本（git clone + bash/powershell）
-- 站点数据由脚本抓取公开接口自动更新，附变动日志与 Atom 订阅
-- 每个站点给出 Claude Code / Codex CLI / OpenAI SDK 的接入配置与 curl 自测
+- 站点表格含首日额度、协议、模型与注册门槛，脚本自动抓取更新
+- 一键脚本写入 Claude Code 环境变量（bash/PowerShell）
+- 逐站提供 Claude Code/Codex CLI/通用客户端接入配置与连通性自测
+- 含倍率折算、站点可用性快照与变动日志
 
 ## 适用场景
 
-- 想免费用 Claude Code 或 Codex CLI 做编程，找有免费额度的中转站
-- 对比各站点额度、倍率与注册门槛后选择注册哪个
-- 注册后照着配置说明把 Key 接入本地编程客户端
+- 想找免费额度来跑 Claude Code 或 Codex CLI
+- 对比各中转站的协议兼容性与每日签到额度
+- 按脚本快速完成某站的 API Key 接入配置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: AI Coding 福利站导航
-> L40: |站点|状态|首日可得|额度构成|之后每天|兼容协议|模型|注册|邀请码|备注|
-> L54: > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-01 02:10 UTC`。
+> L5:  免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集
+> L69: # 交互式写好 Claude Code 的环境变量（macOS / Linux，需要 Node.js）
+> L93: - Anthropic 与 OpenAI 两条原生路由都开着（不带 key 探 /v1/messages 与 /v1/chat/completions 都回 New API 的 401 Invalid token），Claude 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `af7abe3832f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `10f0ef2ce87a` · [字段定义](../../DATASET.md)*

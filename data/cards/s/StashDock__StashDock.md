@@ -1,10 +1,10 @@
 # StashDock/StashDock
 
-⭐ 883 · HTML · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/StashDock/StashDock) · [官网](https://stashdock.app) · 个人维护 · 中文 README
+⭐ 883 · HTML · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/StashDock/StashDock) · [官网](https://stashdock.app) · 组织维护 · 中文 README
 
-**面向 AI 对话的本地个人上下文库：收集并复用参考资料**
+**本地可视化上下文库：管理链接/文件/提示词供 AI 对话复用**
 
-StashDock 将网页链接、本地文件与提示词/规则集中存为本机上的可视化个人库，用卡片、搜索、收藏与标签组织，通过复制或拖拽把选中的资料带入任意 AI 对话。提供 Windows/macOS 桌面应用、ChatGPT 插件（侧边栏插入选中引用）、DeepSeek Harness 插件，并通过 MCP 与 Skill 暴露检索、保存与标签整理工具。数据存储在本地设备（SQLite FTS5），不同电脑不自动同步。许可为 AGPL v3。
+StashDock 将散落在书签、文件夹和历史会话中的参考资料集中到本地个人库，以卡片形式浏览检索，再插入到 AI 对话中。提供三 种形态：桌面应用（Windows/macOS）、ChatGPT 侧边栏插件、DeepSeek Harness 插件，另有 Chrome 扩展捕获网页；通过 MCP 协议与 Skills 暴露引用检索、保存和标签整理工具。数据存于本地设备，不自动跨机同步。AGPL v3 许可，技术栈为 Tauri/Rust 与 SQLite FTS5。
 
 ## 筛选速览
 
@@ -16,28 +16,29 @@ StashDock 将网页链接、本地文件与提示词/规则集中存为本机上
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器书签一键导入（Chrome/Edge/Firefox/Safari，无需扩展）
-- Chrome 扩展捕获当前页面链接、可读内容与封面
-- 通过 MCP 与 Skill 支持参考资料检索推荐、对话内容入库、标签整理
-- 本地存储与 SQLite FTS5 全文检索，不同设备不自动同步
+- 桌面端、ChatGPT 插件、DeepSeek Harness 插件共享同一本地库
+- 通过 MCP 协议与 Skill 暴露引用检索、上下文捕获与标签整理工具
+- 从 Chrome/Edge/Firefox/Safari 导入书签，Chrome 扩展可捕获页面链接与可读内容
+- 本地存储，SQLite FTS5 全文检索，用户自行选择提供给 AI 的内容
 
 ## 适用场景
 
-- 把分散在书签、文件夹和历史对话里的资料集中管理，随时带入 AI 对话
-- 为项目或设计调研维护可复用的参考资料库
-- 让 MCP 客户端按当前任务检索并复用已保存的笔记与链接
+- 为 AI 会话准备可复用的项目参考资料与提示词/规则
+- 浏览网页时一键保存页面到个人上下文库
+- 按标签组织上下文集合，跨任务与跨 AI 应用复用
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L31: StashDock brings that context into one personal library on your computer.
+> L70: |Reference import|Import bookmarks from Chrome, Edge, Firefox and Safari; add links, local files and notes for prom
 > L78: StashDock exposes library tools through the Model Context Protocol (MCP) and
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `96c83e76e7ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ffdfaac12309` · [字段定义](../../DATASET.md)*

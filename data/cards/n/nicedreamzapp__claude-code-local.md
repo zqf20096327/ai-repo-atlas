@@ -2,9 +2,9 @@
 
 ⭐ 3,578 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**让 Claude Code 在用量耗尽后切换到本地模型继续编程**
+**让 Claude Code 在本地模型上继续运行的 MLX/llama.cpp 代理服务器**
 
-一个 Python 代理服务器（proxy/server.py），用 Apple MLX 在本机运行开源模型，并以 Anthropic Messages API 格式（含流式与工具调用 JSON 解析修复）直接应答 Claude Code，无需 API key。附带 keepgoing 命令在上次 Claude Code 会话处续接本地或免费云模型、单文件终端编码 Agent、doctor 环境自检脚本，以及语音/浏览器/手机等可选附加组件。安装脚本按机器内存自动选模型；Mac 走 MLX，Linux/Windows 走 llama.cpp；不支持 Docker 部署方式，README 未提及。
+一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式应答 Claude Code，将本地模型（macOS 上经 Apple MLX，Linux/Windows 上经 llama.cpp）接入 Claude Code，使会话在用量限额用尽后可切换到本地模型继续。提供 keepgoing 命令恢复上一段 Claude Code 会话、按 Mac 内存自动选型的模型表、工具 JSON 修复与 prompt cache 复用，以及 doctor 自检脚本与桌面启动器。安装脚本一条命令完成，需 Apple Silicon（M1+）或 Linux/Windows。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MLX 服务器直接讲 Anthropic Messages API，无需中间翻译层
-- keepgoing 命令续接上次 Claude Code 会话到本地或 OpenRouter 免费云模型
-- setup.sh 按内存自动选型：8GB 到 96GB+ 分五档（Qwen 3.5 2B 至 Qwen 3.8 27B）
-- doctor 脚本检查 Claude Code、模型服务、Python、llama.cpp 等组件
+- 代理服务器直接说 Anthropic API 格式，无需中间转换层
+- keepgoing：exit 后用本地或免费云模型恢复同一段 Claude Code 会话
+- 按内存自动选型：8GB 到 96GB+ 共 5 档模型（Qwen/Gemma 系列）
+- 附 doctor 自检、tool-call 解析测试与终端 coding agent（Native Engine）
 
 ## 适用场景
 
-- Claude Code 用量到限或额度用完时，本地离线继续同一会话编程
-- 无 API key 的离线环境运行 Claude Code 工作流
-- 按本机内存自动配置合适的本地编码模型
+- Claude Code 用量限额触发后继续在同一项目里工作
+- 无 API key、离线环境下使用 Claude Code 的编码流程
+- 在小内存 MacBook 上以量化模型跑编码任务
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L46: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
-> L53:  01. What I built. The glue that makes local models usable inside Claude Code
 > L58: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
+> L61: - 🔋 **`bin/keepgoing`** + `bin/keepgoing.py`: finds your last Claude Code conversation in this folder and resumes i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `bbd6d9601ceb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `b782b22bab1c` · [字段定义](../../DATASET.md)*

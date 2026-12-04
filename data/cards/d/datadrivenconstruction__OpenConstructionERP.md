@@ -2,9 +2,9 @@
 
 ⭐ 1,561 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionERP) · [官网](https://openconstructionerp.com) · 组织维护
 
-**给建筑企业做 BOQ/算量/5D 成本与招投标的自托管 ERP**
+**给建筑与造价从业者的开源自托管 ERP：算量、BOQ 与 5D 成本建模**
 
-自托管的开源建筑 ERP，覆盖工程量清单、IFC/Revit/DWG/PDF 算量、4D 进度、5D 成本与招投标流程。内置 120,000+ 条计价项（9 个成本库，覆盖 40+ 市场）、DIN 276/NRM/MasterFormat 校验规则、45 种界面语言与 240+ 模块市场。AI 部分为可接入 LLM 提供商的估价、PDF 量提取与快速估算功能，附置信度评分。提供 Windows/macOS/Linux 桌面安装包、pip 与 Docker 三种安装方式，启动后打开 localhost:8080 并自带演示数据。AGPL-3.0 许可。
+面向建筑工程行业的开源自托管 ERP 平台，覆盖 BOQ 编辑、IFC/Revit/DWG/PDF 算量、4D 进度计划、5D 成本与招投标管理。内置 12 万+条价格项目、覆盖 40+ 市场的 9 个成本库，支持 45 种语言界面与 30+ 地区标准（DIN 276、NRM、MasterFormat、GAEB 等）。AI 部分通过接入任意 LLM 提供商实现智能估算与 PDF 量提取，输出带置信度评分的 BOQ。桌面安装包开箱即用，也可 pip 或 Docker 安装，数据留在自有服务器，AGPL-3.0 许可、无按席位收费。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- IFC/Revit/DWG/PDF 多源算量，量值与图元关联
-- 120,000+ 条计价项覆盖 40+ 市场的成本库
-- DIN 276/NRM/MasterFormat 规则校验并输出质量评分
-- 接入任意 LLM 提供商的文本/照片/PDF 快速估价
+- 从 IFC/Revit 3D 模型与 DWG/PDF 图纸提取工程量并关联到构件
+- 接入任意 LLM 提供商（Anthropic、OpenAI、Gemini、Mistral、Groq、DeepSeek）做智能估算
+- 120,000+ 成本项目，9 个成本库覆盖 40+ 市场（含中国、土耳其、巴西等）
+- 内置 DIN 276、NRM、MasterFormat 规则校验引擎，输出质量评分报告
 
 ## 适用场景
 
-- 从 BIM 模型和图纸提取工程量并生成报价清单
-- 多国项目中套用本地成本库和地区标准编制估算
-- 自托管管理项目财务、进度与招投标数据
+- 把模型或图纸的工程量直接算成带价格的清单项
+- 在自有服务器上管理项目财务、招投标与 4D 进度
+- 从文字、照片、PDF 或表格快速生成初步 BOQ
+- 按 DIN/NRM/MasterFormat 规则校验估算文件质量
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `b15012cdae5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `04ea399d72ce` · [字段定义](../../DATASET.md)*

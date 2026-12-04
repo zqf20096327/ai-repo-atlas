@@ -2,9 +2,9 @@
 
 ⭐ 740 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/uclanlp/OpenVLHarness) · [官网](https://openvlharness.github.io/) · 组织维护
 
-**让多模态大模型以工具与代码求解视觉问题的 agent 框架**
+**让多模态模型以工具调用方式回答视觉问题的 agent 框架**
 
-论文 OpenVLHarness 的官方代码：一个免训练的多模态 agent 框架，通过九个能力接口（视觉定位、OCR、深度估计、图像/网页搜索、Python 编码等）与多模态记忆（图像、掩码、深度图、网页引用全程可寻址），使 Qwen3-VL、GPT-5/6、Kimi K3 等骨干模型以原生 tool calling 在视觉空间中思考与写代码。面向多模态 agent 研究者，附 22 个基准的评测层（openvlharness-eval）。需自建 GPU 模型服务与 Serper 搜索 API；编码工具在宿主机子进程运行，无沙箱。
+论文 OpenVLHarness 的官方代码实现：围绕多模态大模型构建 agent harness，提供九项任务级能力（视觉定位、OCR、深度估计、缩放检查、文本/图像搜索、网页访问、Python 编码 agent），配合多模态记忆机制让图像、掩码、深度图等中间证据在整个问题过程中保持可寻址。通过工具路由服务接入 SAM 3、PaddleOCR-VL、Depth Anything 3 等感知服务与 Serper 搜索 API，支持在 seven 个 backbone 间切换 preset，无需微调，附带 22 个基准的评测层（openvlharness-eval 命令）。部署需自建 GPU 模型服务并配置 Serper 付费 API 密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 九个任务级能力接口：定位/OCR/深度/相机轨迹/缩放/搜索/网页访问/Python 编码
-- 多模态记忆：图像、boxes、masks、深度图与网页引用在整个问题过程中可寻址
-- 免训练：通过骨干模型原生 tool calling 运行，不微调权重
-- 提供 22 个基准的评测层与可复现采样评测
+- 九项能力接口 + 多模态记忆（图像/框/掩码/深度图全程可寻址）
+- 训练-free：经原生 tool calling 使用 backbone 现有权重，支持在模型注册表中添加自定义模型
+- 工具路由服务统一管理 GPU 感知服务，并上报降级/失败诊断（/backend-status）
+- 内置评测层：基准加载器、judge 与 runner，支持可复现采样评测
 
 ## 适用场景
 
-- 为视觉问答/定位/空间理解基准复现论文评测
-- 在自己的多模态模型上接入工具调用与多模态记忆
-- 构建需要定位、深度估计与网络检索组合的多步视觉 agent
+- 为视觉问答任务搭建带工具调用与证据链的多模态 agent
+- 在自选 backbone 上复现论文的多基准评测结果
+- 构建需要定位、深度估计与网络检索组合的视觉推理流水线
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L19:  Teach any MLLM to think and code in visual space with precise multimodal evidence
 > L56: The model chooses tools, inspects their evidence, and continues until it can answer.
 > L63: - **Python Coding Agent:** the backbone writes code in a separate context to
-> L127: The release includes agent presets for seven of the paper's eight backbones:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `71b1c8623890` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2b0772bb25db` · [字段定义](../../DATASET.md)*

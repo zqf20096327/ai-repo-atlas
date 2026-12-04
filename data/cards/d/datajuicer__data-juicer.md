@@ -2,9 +2,9 @@
 
 ⭐ 7,299 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/datajuicer/data-juicer) · [官网](https://datajuicer.github.io/data-juicer/) · 组织维护 · 中文 README
 
-**面向基础模型的数据处理系统：清洗/合成/分析数据**
+**面向基础模型研发的数据处理系统：清洗/合成/分析数据**
 
-Data-Juicer 将数据处理组织为可组合的基础设施，提供 200+ 覆盖文本、图像、音频、视频与多模态数据的算子，支持通过 YAML 配方构建可复现的清洗、去重、合成与分析流水线，应用于预训练语料、Agent 交互轨迹、RAG 索引等数据准备环节。提供 PyPI 安装、Python API 与 JupyterLab 教程，支持从单机到 Ray 集群扩缩，内置算子融合与自适应并行等优化，并包含自然语言数据精炼模型 Juicer。
+定位为「基础模型时代的数据操作系统」，提供 200+ 算子覆盖文本、图像、音频、视频与多模态数据的清洗、去重、合成与分析，支持 YAML 配方式可复现流水线、热重载算子、Ray 分布式执行与自动算子融合优化，从单机扩展到千节点集群。附自然语言数据精炼模型 Juicer、JupyterLab Playground 教程与 DJ Copilot。由阿里云 PAI 团队维护，其云产品已集成；支持 PyPI 安装与 Docker 镜像。
 
 ## 筛选速览
 
@@ -21,26 +21,26 @@ Data-Juicer 将数据处理组织为可组合的基础设施，提供 200+ 覆�
 ## 能力要点
 
 - 200+ 算子覆盖文本/图像/音频/视频/多模态数据
-- Recipe-first：YAML 流水线可版本化、共享与 fork
-- 支持 Ray 集群分布式处理与自动算子融合
-- 内置自然语言数据精炼模型 Juicer
+- Recipe-first YAML 流水线可版本化、分享与复现
+- Ray 分布式执行：50 节点 2 小时处理 70B 样本
+- 自然语言数据精炼模型 Juicer 提供 HuggingFace/ModelScope 试用
 
 ## 适用场景
 
-- 清洗与去重网络规模的预训练语料
-- 整理 Agent 交互轨迹数据并做质量过滤
-- 为 RAG 构建语义分块与去重的索引数据
-- 在大规模集群上并行处理多模态数据集
+- 为预训练/微调/RL 去重和清洗网络级语料
+- 整理 agent 交互轨迹并做去标识化与质量把关
+- 为领域 RAG 构建索引前的抽取、分块与去重
+- 检测训练数据与基准测试的 n-gram 重叠污染
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+ · 领域:AI 数据基础设施/数据处理
 
 ## 证据(README 行号)
 
 > L19: Data-Juicer (DJ) transforms raw data chaos into AI-ready intelligence. It treats data processing as *composable inf
 > L56: - **Foundation Models**: Pre-training, fine-tuning, RL, and evaluation-grade curation
-> L61: - **Scale**: Process 70B samples in 2h on 50 Ray nodes (6400 cores)
+> L63: - **Optimization**: Automatic OP fusion (2-10x speedup), adaptive parallelism, CUDA acceleration, robustness
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `bd01b943af0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3b4ae4879c02` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 3,840 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lightly-ai/lightly) · [官网](https://docs.lightly.ai/self-supervised-learning/) · 组织维护
 
-**图像自监督学习与潜在世界模型的 PyTorch 框架**
+**面向 CV 研究者的自监督学习与潜在世界模型 PyTorch 库**
 
-LightlySSL 是面向计算机视觉的自监督学习框架，提供 MoCo、SimCLR、DINO、MAE、LeJEPA 等 20 余种模型实现以及世界模型 LeWM，暴露损失函数、模型头等低层组件，支持自定义 backbone 与基于 PyTorch Lightning 的分布式训练，并给出 ImageNet 等数据集的基准结果与 Colab 示例。面向需要在自己数据上做表征预训练的研究者与开发者。限制：要求 Python 3.8+（不支持 3.13），推荐 Linux/OSX 环境；Docker 支持等更多功能位于商业版本。
+LightlySSL 是一个基于 PyTorch 的自监督学习框架，提供 MoCo、SimCLR、DINO、MAE 等 24 个视觉模型实现与 LeWM 世界模型，以模块化方式暴露损失函数与模型头等底层组件，支持自定义 backbone、PyTorch Lightning 分布式训练与 timm 模型骨干。README 提供 ImageNet/CIFAR 等基准结果、Colab 笔记本与教程。开源版本不含 Docker 与一键预训练功能，该能力由商业版本提供。要求 Python 3.8+（3.13 暂不支持），依赖 PyTorch≥1.11。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ LightlySSL 是面向计算机视觉的自监督学习框架，提供 MoCo、SimC
 
 ## 能力要点
 
-- 实现 20+ 自监督学习模型（MoCo/SimCLR/DINO/MAE/LeJEPA 等），附论文、文档与 Colab
-- 提供世界模型 LeWM：从原始帧与动作学习并用其规划
-- 模块化设计，支持自定义 backbone 与 PyTorch Lightning 分布式多 GPU 训练
-- 提供 ImageNet1k/100、CIFAR-10 等基准与 checkpoint 下载
+- 实现 24 个自监督学习模型（MoCo/SimCLR/DINO/MAE/LeJEPA 等）及 LeWM 世界模型
+- 模块化暴露损失函数、模型头，支持自定义 backbone 与 timm 模型
+- 支持 PyTorch Lightning 多 GPU 分布式训练
+- 提供各模型 Colab 笔记本、教程与 ImageNet/CIFAR-10 基准
 
 ## 适用场景
 
-- 在自己的图像数据集上训练自监督预训练表征
-- 复现或对比 SSL 论文方法并查看基准指标
-- 为检测/分割任务预训练 Detectron2 或 timm backbone
-- 训练世界模型并用于规划任务
+- 在自己的图像数据集上训练自监督预训练表示
+- 复现或实验对比不同对比学习/掩码建模方法
+- 为检测、分割任务预训练 Detectron2 backbone
+- 训练可规划动作的世界模型（LeWM）
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ LightlySSL 是面向计算机视觉的自监督学习框架，提供 MoCo、SimC
 ## 证据(README 行号)
 
 > L11: Lightly**SSL** is a computer vision framework for self-supervised learning and latent world models.
-> L63: - Supports custom backbone models for self-supervised pre-training.
+> L142: pip3 install lightly
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `e4bffb461bce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `85d6509981d1` · [字段定义](../../DATASET.md)*

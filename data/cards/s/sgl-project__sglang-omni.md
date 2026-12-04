@@ -1,10 +1,10 @@
 # sgl-project/sglang-omni
 
-⭐ 2,003 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护 · 中文 README
+⭐ 2,003 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
 
-**面向多模态与语音模型的多阶段高性能推理服务运行时**
+**面向全双工/语音/多模态模型的多阶段推理服务运行时**
 
-SGLang-Omni 是针对 omni、语音与 TTS 模型的多阶段服务运行时，将生成过程拆分为预处理、编码器、自回归引擎、talker、解码器、vocoder 等阶段并分别调度，控制面协调请求，数据面经共享内存、NCCL、NIXL、Mooncake 等后端传输张量。提供 OpenAI 兼容端点覆盖多模态对话、语音生成、批量/流式语音与转录。默认后端为 NVIDIA CUDA，Apple Silicon 为实验性支持，Intel XPU 支持列表内模型端到端运行。面向部署与集成此类模型的开发者。
+SGLang-Omni 是一个面向 omni、语音与 TTS 模型的多阶段服务运行时：将生成过程拆分为预处理、编码器、自回归引擎、talker、解码器、vocoder 等阶段，由各阶段专属调度器协调，控制面与中继数据面通过共享内存、NCCL、NIXL、Mooncake 后端搬运张量。对外暴露 OpenAI 兼容端点（对话、语音生成、转写、实时全双工），并与 SGLang 组合完成自回归调度与模型执行。硬件上默认支持 NVIDIA CUDA，另支持 Intel XPU 与实验性 Apple Silicon。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ SGLang-Omni 是针对 omni、语音与 TTS 模型的多阶段服务运行时，�
 
 ## 能力要点
 
-- 多阶段运行时：按阶段专用调度器协调预处理、编码、自回归、vocoder 等
-- 传输感知执行：共享内存、NCCL、NIXL、Mooncake 多后端数据面
-- OpenAI 兼容端点：多模态对话、语音生成、转录、说话人分离等
-- 支持 CUDA（默认）、Apple Silicon（实验性）与 Intel XPU 后端
+- 多阶段建模：预处理→编码→自回归→vocoder 的管线拓扑与阶段生命周期管理
+- OpenAI 兼容 API 覆盖多模态对话、语音生成、流式语音与转写
+- 传输感知执行：共享内存、NCCL、NIXL、Mooncake 数据面后端
+- 支持全双工实时对话、级联语音助手、音乐生成与说话人分离
 
 ## 适用场景
 
-- 部署 Qwen3-Omni 等全双工多模态对话服务
-- 搭建 ASR → LLM → TTS 的级联流式语音助手
-- 托管 TTS 模型提供批量与流式语音生成 API
-- 提供语音转录与说话人分离服务
+- 部署 TTS/ASR/全双工语音模型的流式推理服务
+- 用 OpenAI 兼容端点搭建语音助手（ASR→LLM→TTS 级联）
+- 在 Intel Arc GPU 上跑多模态与语音模型推理
 
 ## 场景标签
 
-`推理引擎` `语音合成` `语音识别` `多模态` · 领域:内容生成
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `3fef0f0e0d60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3de959e16e48` · [字段定义](../../DATASET.md)*

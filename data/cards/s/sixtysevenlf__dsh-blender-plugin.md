@@ -2,9 +2,9 @@
 
 ⭐ 2,408 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/sixtysevenlf/dsh-blender-plugin) · 个人维护 · 中文 README
 
-**让 DSH agent 在真实 Blender 会话中建模的工具插件**
+**让 AI Agent 驱动 Blender 建模渲染的 DSH 插件**
 
-将 DeepSeek Harness 接入 Blender 的插件：agent 通过 6 个模型面工具（session/op/py/see/run/inspect）驱动 GUI 会话，读写场景、截取视口帧、提交渲染或无头作业；能力目录为 34 family / 228 op 契约层，支持事务快照回滚、装配审计、参数化曲面与 GLB/FBX/OBJ 导出。GUI 优先，无 GUI 时走 headless 作业路径；随包附带建模 skill，支持 npm 安装或源码构建。
+该仓库是连接 DeepSeek Harness（DSH）与 Blender 的插件：AI Agent 通过 6 个模型侧工具（会话管理、op 目录、持久 Python 内核、视口截图、作业提交、只读命令）驱动真实 Blender 会话完成建模、检查、验证与导出。工作流以 GUI 优先，无 GUI 时走无头后台作业；能力目录含 36 family / 239 op，支持事务快照回滚、装配审计修复、参数曲面与视觉验收门禁。安装需先装捆绑 addon zip，再经 npm 或源码构建接入 DSH profile。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 个模型面工具，228 个 op 契约化能力目录
-- GUI 交互优先，headless 作业路径返回渲染帧
-- 事务快照/标记回滚与交付门（defect gate）
-- dsh-TUI 选中 chip、@ 提及与 /blender 命令
+- 6 个模型侧工具覆盖会话、执行、截图与作业，操作目录 36 family / 239 op
+- GUI 优先交互 + 无头后台作业（blender_run kind=headless）双路径
+- 事务快照/回滚、装配审计修复与视觉验收门禁
+- 随包提供建模 skill，dsh-TUI 支持选中 chip、@ 提及与 /blender 命令
 
 ## 适用场景
 
-- 让 agent 在真实 Blender 会话中逐步建模并验证
-- 无 GUI 环境提交批量渲染或脚本作业
-- 装配体检、碰撞分类与自动修复后导出模型
-- 为视频模型生成 turntable 参考素材
+- 让 AI Agent 在真实 Blender 会话中逐步建模并截图验证
+- 无 GUI 服务器上提交 Blender 无头渲染/建模作业
+- 对装配体做碰撞、间隙等审计并导出 GLB/FBX/OBJ
+- 用声明式参数曲面规格生成可复现的网格模型
 
 ## 场景标签
 
-`GUI 自动化` `图像生成` · 领域:效率与自动化
+`编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: DSH × Blender connects DeepSeek Harness to Blender so an agent can build, inspect, validate, and export 3D scenes in
-> L28: - DSH (DeepSeek Harness) installed and working.
 > L143: The plugin exposes exactly 6 model-facing tools; all planning, audit, assembly, export, and evaluation operations 
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `6223aff6443f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b9e3e2a89d90` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 801 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**为编程 agent 提供跨工具共享的本地记忆存储**
+**为多个编码 agent 提供仓库内共享记忆存储的工具**
 
-Hippo 把用户在某个编程 agent 会话中纠正的规则与错误写入仓库内 `.hippo/` 存储（SQLite 加 markdown 镜像），其他 agent 从同一存储读取，避免换 agent 后重新教学。默认存储零 LLM 调用，召回用 BM25 关键词加本地 Transformers.js 嵌入（约 480 MB，可用 `--no-embeddings` 跳过）；支持钉住规则、bad outcome 削弱记忆、supersede 替换、年度衰减。安装方式为 `npm install -g hippo-memory` 加 `hippo init`，Node.js 22.16+，零运行时依赖。
+在项目内建立 .hippo/ 记忆库（SQLite 加 markdown 镜像），用会话结束 hook 捕获用户纠正的规则与错误，供其他 agent 会话加载；关键词召回默认零模型调用，可选本地 Transformers.js 嵌入做语义检索，支持记忆衰减、弱化、取代机制。通过 MCP server、hooks、插件接入 Claude Code、Codex、Cursor、Gemini CLI 等 15+ 编码 agent。npm 全局安装，Node.js 22.16+，零运行时依赖。团队版按开发者月费提供 SSO/SCIM 等功能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hippo 把用户在某个编程 agent 会话中纠正的规则与错误写入仓�
 
 ## 能力要点
 
-- 一条记忆被多个 agent 共享：Claude Code、Codex、Cursor、MCP 客户端等读取同一存储
-- 默认路径零模型调用存储记忆，召回支持 `--why` 展示匹配依据
-- markdown 镜像可 grep、commit 与 PR 评审
-- 支持团队服务器共享存储（API key、角色、审计日志）
+- 一个仓库级存储被所有 agent 共享读写，切换 agent 不丢规则
+- 存储默认零 LLM 调用，关键词召回无网络请求
+- 记忆衰减/弱化/supersede 机制与本地 dashboard 管理
+- 支持本地嵌入（Transformers.js，约 480MB）或 API 嵌入（OpenAI/Voyage/Cohere 可选）
 
 ## 适用场景
 
-- 在使用多个编程 agent 的机器上共享同一套编码规则记忆
-- 把团队 agent 教训提交到仓库供 PR 评审
-- 减少重复犯相同错误（内置与公开基准测试）
+- 在多个编码 agent 之间共享我教过的项目规则
+- 让团队把 agent 记忆提交进 git 一起评审
+- 审计 agent 记忆中过时或错误的条目
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Hippo 把用户在某个编程 agent 会话中纠正的规则与错误写入仓�
 ## 证据(README 行号)
 
 > L5: Inspired by the human hippocampus, hippo saves what you teach one coding agent in your repo, and your other agents r
-> L17: Works with:    Claude Code, Codex, Cursor, Pi, OpenClaw, OpenCode, Hermes Agent, Junie,
 > L162: |Any MCP client|`hippo mcp`, 13 tools|
+> L177: - **Today:** a team server that shares one store over MCP, with API keys, roles, an audit log, and Slack and GitHu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6f220c11c444` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `68de17448835` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,059 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Blizaine/Maestro) · [官网](https://pinokio.computer) · 个人维护
 
-**面向创作者的本地 AI 视频/图像/音乐制作工作室**
+**创作者的全本地 AI 视频/图像/音乐工作室**
 
-Maestro 将图像、视频、音频生成、LLM 规划与多轨非破坏剪辑整合为一个本地运行的工作室，分 Studio（生成）、Director（从歌曲/故事生成镜头计划并成片）、Editor（时间线剪辑）三个模块。基于 WanGP 管线，本地模型在用户 PC 上运行，支持 MiniMax H3、LTX、Flux、Qwen 等模型；内置 MCP 供外部 agent 调用，可选接入 OpenAI、Anthropic、ComfyUI。通过 Pinokio 安装，支持手机/平板界面与 Tailscale 远程访问。
+面向创作者的本地一体化创意工作室，包含三个模块：Studio 生成视频、图像与音频（音乐、语音、克隆声音、音效）；Director 从一首歌或故事生成完整分镜计划与短片，支持 Auto/Manual 两种模式；Editor 提供多轨时间线剪辑并可把片段回送 AI 生成。本地模型运行在用户自己的 PC 上，外部 AI 服务与远程访问为可选。通过 Pinokio 安装，Auto-Tune 按本机 GPU/VRAM/RAM 自动匹配性能设置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Maestro 将图像、视频、音频生成、LLM 规划与多轨非破坏剪辑�
 
 ## 能力要点
 
-- Director 模式从单曲提示生成完整音乐视频/短片的镜头计划
-- Studio 支持 MiniMax H3、LTX、Flux、Qwen、MOSS、Fish Audio 等模型
-- 内置 MCP 服务器，兼容 agent 可提交生成任务并管理项目
-- Auto-Tune 依据 GPU/VRAM/RAM 自动匹配生成设置
+- Director 模式从单条提示规划完整音乐视频或短片
+- Studio 支持文本/参考生成视频、图像、音乐、语音与音效
+- 内置 MCP 供外部 AI agent 调用 Studio 与 Director 功能
+- 可选接入 ComfyUI 与 LM Studio 等本地端点
 
 ## 适用场景
 
-- 在一台本地 PC 上完成从提示词到成片的视频制作
-- 本地生成图像、音乐、语音与克隆音色
-- 把外部 AI agent 接入自己的生成工作流
-- 用时间线编辑器剪辑并导出 AI 生成的片段
+- 在本地 PC 上从文字或参考图生成视频与图像
+- 用一首歌或故事自动规划并生成音乐视频
+- 在多轨时间线上剪辑并把片段回送 AI 重新生成
+- 通过 MCP 让自己的 AI agent 提交生成任务与管理项目
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Maestro 将图像、视频、音频生成、LLM 规划与多轨非破坏剪辑�
 
 ## 证据(README 行号)
 
-> L3: A one-click local AI **creative studio, director, and video editor** for creators. Maestro combines a modern interfa
 > L11: Create with **Studio**, plan a production with **Director**, and finish it in the **Editor**. Local models run on y
+> L15: - **Director — music videos and short films.** Turn a song or story into a shot plan, prepare character references 
 > L16: - **Studio — video, images and audio.** Generate from text or references; animate, extend, blend and edit video; cr
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `910614e65cdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a6c8a9b98dd8` · [字段定义](../../DATASET.md)*

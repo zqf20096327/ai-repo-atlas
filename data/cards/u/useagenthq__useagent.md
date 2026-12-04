@@ -2,9 +2,9 @@
 
 ⭐ 482 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/useagenthq/useagent) · [官网](https://app.useagent.org) · 组织维护
 
-**开源 Devin 替代：在可自托管的隔离工作区运行 Claude Code 等编码代理**
+**自托管的 Devin 开源替代：给编码 agent 隔离云工作区**
 
-面向团队的 AI 编码代理运行平台：为 Claude Code、Codex、OpenCode、Pi 提供统一的共享工作区（仓库、终端、浏览器、文件），通过 Web、Slack、API 下发任务并收回 PR 与产出物。关键机制包括：每线程独立沙箱（Daytona/CubeSandbox/Box 插件式）、Postgres 只追加事件日志支持回放与恢复、引擎适配器统一事件格式可换引擎保留会话、密钥经可信网关留在控制平面。需自备 bun 与 Postgres 16+（含 pgvector），代理任务另需沙箱与模型 key。自我声明 alpha 状态，API 与 schema 可能变更。
+UseAgent 为 Claude Code、Codex、OpenCode 和 Pi 四个编码 agent 提供隔离的 Linux 沙盒工作区，每个线程有独立终端与浏览器，产出 pull request 与文件。功能包括审批门控、Bot 常驻任务、定时例程、工件文件管理、GitHub 导入技能、团队 wiki 与记忆。所有运行步骤以 append-only 日志存于 Postgres，可重放；密钥保存在控制平面不进入沙盒。可托管使用，也可 Docker Compose 或源码自托管（AGPL-3.0，alpha 阶段）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持 Claude Code、Codex、OpenCode、Pi 四种引擎，统一事件格式可切换
-- Postgres 事件日志：每步可回放、审批可审计、重启后可恢复
-- 自托管于任意 Linux 主机，凭据不进入代理沙箱
-- 通过 Slack、邮件、REST API、CLI、MCP 多渠道下发任务
+- 四个 agent（Claude Code/Codex/OpenCode/Pi）共享统一事件格式，切换不丢上下文
+- 每线程隔离 Linux 计算机，全程命令可见可接管
+- 审批门控：风险操作等待用户批准，一次性能力绑定参数
+- Postgres 事件日志记录每步工具调用与审批，可重放
 
 ## 适用场景
 
-- 团队用自有账号和 API key 运行 AI 编码代理做代码修改与研究
-- 在自有服务器上托管代理工作区以满足合规要求
-- 从 Slack 直接派发任务并接收 PR 和文件产出
+- 让 agent 修 bug 并直接产出 pull request
+- 把研究、做表、建网站等任务交给带审批的 agent 线程
+- 在 Slack 中 @机器人 查询仓库变更与生成周报
+- 在自有服务器上运行 agent 工作区并保留完整运行记录
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L19: UseAgent gives Claude Code, Codex, OpenCode and Pi a shared workspace with
-> L193:  UseAgent architecture: channels enter one run API on a self-hosted control plane with a Postgres event log and en
-> L197: 1. **The engine is a plug.** Every engine speaks one event format through its
+> L5:  UseAgent gives Claude Code, Codex, OpenCode and Pi a computer of their own.
+> L99:  How UseAgent fits together: work from the web app, Slack, email, the API or a schedule enters the control plane on
+> L109: - **Four agents, one workspace.** Claude Code, Codex, OpenCode and Pi share one
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d4b6a0a395f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e006f153e89b` · [字段定义](../../DATASET.md)*

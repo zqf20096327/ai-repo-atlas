@@ -2,9 +2,9 @@
 
 ⭐ 2,989 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pingcap/autoflow) · [官网](https://tidb.ai) · 组织维护
 
-**基于 GraphRAG 与 TiDB 向量存储的对话式知识库工具**
+**基于 GraphRAG 的对话式知识库工具**
 
-AutoFlow 是构建在 TiDB Vector、LlamaIndex 与 DSPy 之上的开源知识图谱 RAG 工具：内置网站爬虫可抓取官方文档站点并通过 sitemap 抓取建立索引，提供 Perplexity 风格的对话式搜索页面，用户可直接获得基于知识库的回答；另提供可嵌入网站的 JavaScript 代码片段，在站点角落以对话窗口形式响应产品相关问题。通过 Docker Compose 部署（要求 4 CPU 核与 8GB 内存），README 声明项目仍处早期开发阶段，后续计划发布为 Python 包并以 pip 安装。
+AutoFlow 是基于 TiDB Vector、LlamaIndex 与 DSPy 构建的开源 GraphRAG 知识库工具。提供 Perplexity 风格的对话式搜索页面，内置网站爬虫可通过 sitemap 抓取官网与文档站点内容；支持生成 JavaScript 代码片段，将对话搜索窗口嵌入到网站中即时响应产品相关问题。通过 Docker Compose 部署，要求 4 CPU 核与 8GB 内存，可选启用本地嵌入/重排模型 profile。README 声明项目处于早期开发阶段，后续计划打包为 pip 包。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ AutoFlow 是构建在 TiDB Vector、LlamaIndex 与 DSPy 之上的开源知识图
 
 ## 能力要点
 
-- 基于知识图谱的 GraphRAG，底层使用 TiDB Vector 存储
-- 内置网站爬虫，支持通过 sitemap URL 抓取文档站点
-- 可嵌入网站的 JavaScript 对话搜索组件
-- 技术栈含 LlamaIndex（RAG 框架）与 DSPy
+- 基于知识图谱的 GraphRAG 知识库问答
+- 内置爬虫通过 sitemap 抓取官网/文档站点
+- JavaScript 代码片段嵌入网站的对话搜索窗口
+- 技术栈：TiDB Vector + LlamaIndex + DSPy + Next.js
 
 ## 适用场景
 
-- 为官方文档站点搭建对话式搜索问答
-- 在自家网站右下角嵌入产品问答窗口
-- 基于自有知识库构建 GraphRAG 问答系统
+- 为官网和文档站搭建对话式搜索
+- 将问答窗口嵌入产品网站回答用户提问
+- 基于自有知识库构建 RAG 问答服务
 
 ## 场景标签
 
-`聊天机器人` `RAG` `知识图谱` `文档问答` · 领域:对话与助手
+`聊天机器人` `文档问答` `RAG` `知识图谱` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L17: AutoFlow is an open source graph rag (graphrag: knowledge graph rag) based knowledge base tool built on top of TiDB
 > L24: 1. **Perplexity-style Conversational Search page**: Our platform features an advanced built-in website crawler, des
+> L28: 2. **Embeddable JavaScript Snippet**: Integrate our conversational search window effortlessly into your website by 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `3247ca575a65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `716bfa176922` · [字段定义](../../DATASET.md)*

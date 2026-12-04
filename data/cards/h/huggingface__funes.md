@@ -2,9 +2,9 @@
 
 ⭐ 652 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/funes) · 组织维护
 
-**为 AI 编码 agent 提供可检索、可发布的会话记忆库**
+**为 AI 编码 agent 索引并检索历史会话的可持久化记忆工具**
 
-以 Rust 编写的命令行工具：将 Claude Code、Codex、pi、Hermes 等编码 agent 的历史会话索引为本地 Lance 数据集，向 agent 注入 recall/get 工具与 session-end hook，使其可在任务中自动检索过去的决策与依据。索引管线将各 agent 转录转为统一 turns 格式，分块、嵌入，检索时融合向量与 BM25 并用 cross-encoder 重排。记忆可作为数据集发布到 Hugging Face Hub（默认私有），并带凭据脱敏门控；通过 funes ask 可借用某个 agent 生成带来源的答案。
+funes 将多个编码 agent 的历史会话解析为统一的 turns 格式，分块后写入本地 Lance 数据集，用本地嵌入模型做向量检索并与 BM25 融合、以 cross-encoder 重排，供 agent 在任务中通过 recall 工具调取过往决策与依据。记忆可作为数据集发布到 Hugging Face Hub，支持跨 agent、跨机器共享；推送前有凭证脱敏门控。安装脚本覆盖 Linux/macOS/Windows，通过 `funes add` 接入支持的 agent。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 agent 共享单一记忆：Claude Code/Codex/pi/Hermes 交叉检索并标注来源
-- 发布记忆到 Hugging Face Hub，他人可用 --memory 直接召回
-- 向量+BM25 融合检索与 cross-encoder 重排，内置本地嵌入/重排模型
-- 发布前凭据脱敏门控，提供 MCP 通用客户端接入
+- 一次索引、多 agent 共享：每个命中标注来源 agent
+- 本地嵌入+BM25 融合检索，cross-encoder 重排
+- 记忆以数据集形式发布/读取 Hugging Face Hub，默认私有
+- 发布门控自动脱敏凭证，无法脱敏的内容被扣留
 
 ## 适用场景
 
-- 让编码 agent 在任务中自动回顾此前的设计决策与理由
-- 跨机器、跨团队共享 agent 会话记忆
-- 在 Claude Code 与 Codex 之间切换任务而不丢上下文
+- 让编码 agent 在任务中自动调取此前会话的决策与理由
+- 团队把决策过程作为数据集共享，供他人 recall
+- 在 Claude Code 与 Codex 等不同 agent 间切换而不丢失历史
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Durable memory for your AI coding agents.** `funes` indexes your past sessions across Claude
-> L160: `funes add` runs one loop: **index** what you've done, **recall** it when it matters — and index what
-> L59: One command onboards you: your agent gets `recall` and `get` as tools, and — for Claude, Codex, and
+> L5: **Durable memory for your AI coding agents.** `funes` indexes your past sessions across all of them
+> L149: `funes add` runs one loop: **index** what you've done, **recall** it when it matters — and index what
+> L152: with a pinned local model; recall fuses vector + BM25 search, and reranks the pool with a cross-encoder.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `565a80fcb9fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3d9c33c0fbce` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 860 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
 
-**Hermes Agent 官方插件集：一条命令安装官方集成**
+**Hermes Agent 官方插件集：一条命令接入各种平台与服务**
 
-Nous Research 维护的 Hermes Agent 第一方插件仓库，经 Hermes 插件目录（按评审过的 commit 固定版本）分发。插件覆盖：Home Assistant 与 Spotify 等产品集成、个人微信/QQ/X 加密私信等消息网关、Claude 订阅作为模型提供方、Memory Wiki 仪表盘、Langfuse 观测、Blender/Snyk/Meshy 等 MCP 服务器封装、Bubblewrap 与 Apptainer 沙箱终端后端，以及从 Claude Code/Cursor 等 agent 迁移配置的导入器。各插件通过 hermes plugins install 安装，部分需对应平台账号或外部工具。
+Nous Research 维护的 Hermes Agent 官方插件仓库，涵盖 Home Assistant、Spotify、微信/QQ 网关、Claude 订阅模型通道、Langfuse 观测、MCP 服务器、容器沙箱终端后端、3D 建模与逆向工程工具等。插件经 Hermes 插件目录按 reviewed commit 钉定安装，通过 `hermes plugins install/update` 命令管理。核心 agent 循环与工具运行时留在主程序，插件按需安装、独立发版，分 official 与 community 两级。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Nous Research 维护的 Hermes Agent 第一方插件仓库，经 Hermes 插件�
 
 ## 能力要点
 
-- 全部第一方插件经 Hermes 插件目录评审并固定到 commit 安装
-- 覆盖消息网关（微信/QQ/X 加密私信）、Home Assistant、Spotify 等集成
-- Claude Pro/Max 订阅可直接作为模型提供方（经 Claude Code CLI）
-- 内置 OpenClaw/Claude Code/Codex/Cursor 等 agent 配置一键导入
+- 插件目录按 reviewed commit 钉定，更新需通过新的审查钉定
+- 提供消息平台网关（微信/QQ/X Chat/Discord 等）与 Home Assistant 自动化插件
+- Claude Subscription DirectSDK 插件用 Claude Pro/Max 订阅驱动 Hermes 回合，无需单独 API key
+- 提供 Singularity/Bubblewrap 沙箱终端后端与 `hermes import-agent` 一键导入其他 agent 配置
 
 ## 适用场景
 
-- 让 Hermes Agent 控制智能家居设备并接收通知
-- 在微信/QQ/X 私信中与自己的 agent 对话
-- 用订阅而非按 token 计费的方式运行 Hermes
-- 把已有 Claude Code/Cursor 的配置迁移到 Hermes
+- 让 Hermes Agent 控制智能家居设备并以通知回复
+- 在微信、QQ、X 私信中与自己的 agent 对话
+- 把会话轨迹接入 Langfuse 做用量与成本观测
+- 将 Claude Code/Cursor 等现有 agent 配置迁移到 Hermes
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`LLM 可观测性` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  The official plugins for Hermes Agent, built and maintained by Nous Research.
-> L24: The Hermes core keeps the parts every user needs: the agent loop, memory, skills, the gateway, model routing and th
+> L6:  One repo, every first-party plugin, installed in one line from the Hermes plugin catalog.
 > L34: The **Hermes plugin catalog** is the reviewed index of everything you can install: model providers, memory provider
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `66d061b2870b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6e568be0e4b3` · [字段定义](../../DATASET.md)*

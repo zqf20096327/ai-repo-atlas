@@ -2,9 +2,9 @@
 
 ⭐ 2,628 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/huggingface/huggingface.js) · [官网](https://hf.co/docs/huggingface.js) · 组织维护
 
-**面向 JS 开发者的 Hugging Face API 客户端库集合**
+**JS 开发者接入 Hugging Face API 的官方库集合**
 
-一组带 TypeScript 类型的 JavaScript 库，用于与 Hugging Face API 交互：@huggingface/hub 创建/删除仓库、提交与下载文件；@huggingface/inference 通过 Inference Providers 或专用 Inference Endpoints 调用 100,000+ 机器学习模型；另有 MCP 客户端、GGUF/DDUF 解析器、LeRobot 数据集读取、Jinja 模板、tiny-agents 等 12 个子包。运行环境要求现代浏览器或 Node.js >= 18 / Bun / Deno，通过 NPM 或 CDN 导入使用。
+Hugging Face 官方维护的 JavaScript 库集合，内含 TypeScript 类型：@huggingface/hub 用于在 huggingface.co 上创建/删除仓库及提交/下载文件；@huggingface/inference 通过 Inference Providers 或专用 Inference Endpoints 调用 100,000+ 机器学习模型；另有 MCP 客户端与微型 Agent 库、GGUF/DDUF/LeRobot 数据集解析器、OpenUSD 网页查看器等包。库依赖现代特性，仅支持现代浏览器与 Node.js >= 18 / Bun / Deno，README 注明这些库仍处于早期阶段。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 12 个子包覆盖 Hub 仓库管理与推理调用
-- @huggingface/inference 支持 serverless Inference Providers 与专用 Inference Endpoints
-- 内置 TS 类型，支持浏览器/Node.js>=18/Bun/Deno
-- 提供 MCP 客户端与模型无关的 tiny-agents 库
+- 提供 @huggingface/hub、inference、mcp-client 等多个 JS 库
+- @huggingface/inference 调用 100,000+ 机器学习模型
+- 支持 npm、CDN/静态托管与 Deno（esm.sh）三种引入方式
+- 内置 TS 类型，仅依赖现代浏览器 / Node.js >= 18 / Bun / Deno
 
 ## 适用场景
 
-- 在 JS 应用中上传/下载模型与数据集文件
-- 从浏览器或 Node 调用 Hugging Face 托管的推理模型
-- 构建可使用工具的 AI agent（mcp-client / tiny-agents）
+- 在 Node.js 或浏览器中调用 Hugging Face 推理接口
+- 用 JS 管理 HF Hub 上的仓库与文件提交下载
+- 构建可使用工具的 AI Agent（mcp-client / tiny-agents）
 
 ## 场景标签
 
- · 领域:AI 基础设施/SDK
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a09b8538f199` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `62cb1a0a8a28` · [字段定义](../../DATASET.md)*

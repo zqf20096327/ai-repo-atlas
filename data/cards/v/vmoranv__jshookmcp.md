@@ -1,10 +1,10 @@
 # vmoranv/jshookmcp
 
-⭐ 2,140 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护
+⭐ 2,140 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护 · 中文 README
 
-**给 AI agent 的 JS 逆向工程 MCP 服务器，聚合 36 域工具**
+**给 AI agent 的搜索优先逆向工程 MCP 服务器**
 
-面向 AI agent 的搜索优先逆向工程工作区，以单个 MCP 服务器聚合 735 个工具、覆盖 36 个领域，包括浏览器自动化（CDP/Camoufox）、网络拦截、JS 反混淆、WASM 反汇编（wabt）、Frida/Ghidra/IDA 桥接、进程内存取证与 APK 分析。通过 `search`→`workflow`→`full` 三级工具档案控制 token 消耗，支持 stdio 与 Streamable HTTP 两种传输、会话恢复与多 agent 状态隔离。需 Node.js 22.22.2+，默认开启可关闭的遥测。
+一个面向 AI agent 的 JavaScript/前端逆向工程工作区，以 MCP 服务器形式运行，覆盖 36 个域、839 个工具：浏览器自动化（CDP、反检测、CAPTCHA 显式输入求解）、网络拦截（MITM CA、HTTP/2、WebSocket、GraphQL）、JS 反混淆、WASM 反汇编、进程/内存取证、Frida/Ghidra/IDA 桥接与 APK 分析。通过 search/workflow/full 三档工具画像控制 token 开销，支持 stdio 与 Streamable HTTP 传输、会话恢复与多 agent 共享 daemon。遥测默认开启，可用环境变量关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 MCP 服务器聚合 735 个工具、36 个领域，search 档案约 3K token 元数据
-- 覆盖浏览器自动化、网络 MITM、WASM 反汇编、Frida/Ghidra/IDA 桥接、APK 分析
-- Streamable HTTP 会话恢复与按客户端隔离的浏览器状态
-- 热重载插件、声明式 YAML 工作流与自动领域发现
+- search/workflow/full 三档工具画像，search 档约 3K tokens 元数据
+- Chromium 与 Camoufox 的 CDP 浏览器自动化，含反检测预设与会话恢复
+- wabt WASM 反汇编、Frida/Ghidra/IDA 桥接、APK 静态分析与 jadx 反编译
+- 热重载插件与 YAML 声明式工作流的自发现扩展注册表
 
 ## 适用场景
 
-- 让 AI agent 反混淆并理解压缩后的前端 bundle
-- 抓取并重放 OAuth/GraphQL 流量做逆向分析
+- 让 AI agent 抓包并重放 OAuth 流程
+- 逆向混淆后的前端 bundle 或 CAPTCHA 挑战
 - 对可疑 APK 做静态分诊与反编译
-- 在活进程里 hook 函数、扫内存找凭据
+- 在 MCP 客户端间共享一个浏览器运行时 daemon
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L13: **A search-first, profile-aware reverse-engineering workspace for AI agents.**
-> L15: **Hook the page, capture the network, deobfuscate the bundle, disassemble the WASM, instrument the process — and le
+> L60: - **Search-first, profile-aware.** The `search` profile loads about 3K tokens of tool metadata; the `full` profile 
 > L119: **This is a Node.js service, not a browser library.** It runs over stdio or a local
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b1c3524ffdbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2df767a38c52` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 508 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
 
-**为 AI 编码助手配置文件提供校验与修复的 linter/LSP**
+**面向开发者的 AI 编码助手配置校验器与 LSP**
 
-agnix 是针对 AI 编码助手配置的静态校验工具：对 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等配置文件执行 763 条规则校验，并支持自动修复。支持 Claude Code、Codex CLI、Cursor、Copilot 等多工具的不同配置格式，提供 npm 安装、预编译二进制，以及 VS Code/JetBrains/Neovim/Zed 编辑器扩展与 GitHub Action。以 Rust 实现，含 CLI、LSP、MCP server 与 WASM 绑定。
+agnix 提供 763 条规则校验 AI 编码助手的配置文件，覆盖 Claude Code、Codex CLI、OpenCode、Cursor、Copilot、Kiro 等工具的 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 配置等格式，并支持安全自动修复。以 Rust 实现，通过 npm/pip/Cargo/Homebrew/二进制发布，附带 VS Code、JetBrains、Neovim、Zed 编辑器插件、LSP 语言服务器、MCP 服务器、GitHub Action 与浏览器 Playground。按维护优先级分 S-D 五档管理工具支持，部分工具（Aider、Roo Code 等）已停止支持或移除。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ agnix 是针对 AI 编码助手配置的静态校验工具：对 CLAUDE.md、AGE
 
 ## 能力要点
 
-- 763 条规则校验 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等配置文件
-- 支持 14 种工具的配置格式校验，含分级维护优先级
-- 提供 CLI 自动修复、LSP、MCP server 与 WASM 浏览器集成
-- VS Code、JetBrains、Neovim、Zed 编辑器扩展与 GitHub Action
+- 763 条规则校验 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等配置
+- 内置安全自动修复（--fix / --fix-safe 模式）
+- 提供 VS Code、JetBrains、Neovim、Zed 编辑器插件与 LSP
+- 另有 MCP 服务器、WASM 绑定、GitHub Action 与浏览器 Playground
 
 ## 适用场景
 
-- 在提交前校验 AI 助手配置文件，避免工具静默忽略配置
-- 在多工具（Cursor + Claude Code + Copilot）混用时统一校验各格式
-- 通过 GitHub Action 在 CI 中校验仓库内 agent 配置
-- 为编辑器接入 LSP 实时诊断 agent 配置
+- CI 中用 GitHub Action 校验仓库里的 agent 配置
+- 编辑器内实时诊断并自动修复 Claude Code / Cursor 配置
+- 团队统一维护多工具（Claude Code + Codex + Copilot）配置栈
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ agnix 是针对 AI 编码助手配置的静态校验工具：对 CLAUDE.md、AGE
 
 ## 证据(README 行号)
 
+> L3:  Lint agent configurations before they break your workflow
 > L18:  Catch broken agent configs before your AI tools silently ignore them. 763 rules across Claude Code, Codex CLI, Ope
-> L140: - `agnix-lsp` - language server binary
+> L103: ## Supported Tools
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `03ebade27720` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e7a2e71f5e23` · [字段定义](../../DATASET.md)*

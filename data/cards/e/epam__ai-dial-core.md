@@ -2,9 +2,9 @@
 
 ⭐ 663 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/epam/ai-dial-core) · [官网](https://dialx.ai) · 组织维护
 
-**DIAL 平台核心组件：统一 API 接入聊天/嵌入模型与应用**
+**DIAL 平台核心组件：为聊天/嵌入模型与应用提供统一 API**
 
-DIAL Core 是 AI DIAL 平台的主组件，以 HTTP 代理形式为不同的聊天补全、嵌入模型、助手与应用提供统一 API。基于 Java 25 与 Eclipse Vert.x 构建，自动从源码生成 OpenAPI 3.0 规范描述全部 REST 端点。配置分静态（启动时环境变量/文件）与动态（可热加载）两类，插件机制按目录模式加载插件代码。构建需 GitHub 凭据访问 JClouds 包，支持 Gradle 构建运行与 Kubernetes Helm 部署。
+DIAL 平台的主组件，以 HTTP 代理形式向不同的聊天补全与嵌入模型、助手及应用提供统一 REST API，基于 Java 25 与 Eclipse Vert.x 构建。README 给出自动生成的 OpenAPI 3.0 规范（含实验性端点标记）、Gradle 构建流程（需 GitHub Packages 凭据访问 JClouds 依赖）、运行方式，以及 Helm/Kubernetes 部署路径。配置分静态与动态两类，静态设置涵盖插件加载、多 HTTP 实例、出站代理、MCP 调用、分析日志采集与堆占比限制等大量参数。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DIAL Core 是 AI DIAL 平台的主组件，以 HTTP 代理形式为不同的聊�
 
 ## 能力要点
 
-- 统一 API 代理聊天补全、嵌入模型、助手与应用
-- 从源码自动生成 OpenAPI 3.0 规范
-- 静态/动态双配置体系，支持运行时热加载与插件机制
-- 提供 Helm chart 支持 Kubernetes 部署
+- 以 HTTP 代理统一接入聊天补全与嵌入模型、助手及应用
+- 自动生成 OpenAPI 3.0 规范并标记实验性端点（x-preview）
+- 支持 Helm chart 部署到 Kubernetes（整套 DIAL 或仅 Core）
+- 静态/动态双配置体系，含插件目录加载与细粒度分析日志控制
 
 ## 适用场景
 
-- 企业内部统一接入多种 LLM 与 AI 应用
-- 在 Kubernetes 集群上部署 LLM 网关
-- 为多模型服务提供统一的 REST API 入口
+- 在企业内部为多个模型和应用提供统一的 API 接入层
+- 通过 Helm 将 DIAL 组件部署到 Kubernetes 集群
+- 基于 OpenAPI 规范生成客户端或集成代码
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ DIAL Core 是 AI DIAL 平台的主组件，以 HTTP 代理形式为不同的聊�
 
 > L16: > HTTP Proxy provides unified API to different chat completion and embedding models and applications.
 > L17: > Written in Java 25 and built on top of Eclipse Vert.x.
+> L82: You have the option to deploy the DIAL Core on the Kubernetes cluster by utilizing an _umbrella_ dial Helm chart, w
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `7a0e397dac7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f2aadd123ff3` · [字段定义](../../DATASET.md)*

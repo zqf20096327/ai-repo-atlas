@@ -2,9 +2,9 @@
 
 ⭐ 6,298 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/rlaope/oh-my-hermes) · [官网](https://omher.app/) · 个人维护 · 中文 README
 
-**为 Hermes Agent 加装并行 AI 协作层的开发工作流工具**
+**为 Hermes Agent 提供多模型并行分道的操作层**
 
-oh-my-hermes 是构建在 Hermes Agent 之上的操作层（官方声明为独立非官方层）：用户输入 `/dag-ulw` 等触发词后，目标被拆为可并行执行的小节点图，每条 lane 按工作类别路由到不同模型与推理力度，provider 拒绝模型时链式降级到下一个。提供 100+ 个按需加载的 omh-* 专家技能、10 个 ulw- 工作流、LSP 工具、带写入理由的长期记忆，以及仅在实际测试/评审/CI 通过后判定 done 的证据机制。安装方式含脚本、Homebrew、Bun、npm 与桌面应用。
+oh-my-hermes 是构建在 Hermes Agent 之上的操作层，不修改也不替换 Hermes 本体。它将用户目标拆成节点图并行执行，每个分道按工作类别（模型+推理强度）路由到对应模型链，provider 拒绝时自动切换下一个模型；内置百余个按需加载的 omh-* 专家技能、LSP 工具、带审计的长期记忆，并以测试/评审/CI 通过作为 done 的判定。提供 CLI（curl/brew/npm/bun 安装）与 omher desktop 桌面应用，依赖 Hermes Agent 运行。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ oh-my-hermes 是构建在 Hermes Agent 之上的操作层（官方声明为独�
 
 ## 能力要点
 
-- `/dag-ulw` 将目标拆为并行节点图，节点按类别路由到不同模型链与推理力度
-- 100+ 个 `omh-*` 专家技能由 router 按需加载为工具调用
-- 验证机制：只有测试/评审/CI 实际通过才计为 verified
-- 提供桌面应用统一管理 Hermes bots 与编码 agent 会话
+- /dag-ulw 将目标拆为并行节点图，失败节点先修复再报告
+- 按类别路由模型链，provider 拒绝时自动 fall through
+- 百余个 omh-* 专家技能由 router 按需以工具调用加载
+- omher desktop 桌面端聚合 Hermes bots 与编码 agent 会话
 
 ## 适用场景
 
-- 把大型开发任务拆成并行 lane 并按任务类型分配模型
-- 在 Hermes 中按流程（访谈→计划→执行→验证）驱动编码工作
-- 按模型族定制 prompt 校准并管理每类别的模型链
+- 把大任务拆成并行分道，各分道用不同模型执行编码工作
+- 统一管理各分道使用的模型与推理强度配置
+- 在桌面端同时查看多个编码 agent 的会话与终端
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `09932301c7d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f90d8d0cc7a1` · [字段定义](../../DATASET.md)*

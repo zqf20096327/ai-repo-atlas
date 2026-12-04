@@ -1,10 +1,10 @@
 # cosmicstack-labs/mercury-agent
 
-⭐ 4,100 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) · [官网](https://mercuryagent.sh/) · 组织维护
+⭐ 4,100 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) · [官网](https://mercuryagent.sh/) · 组织维护 · 中文 README
 
-**本地常驻 AI agent：权限加固工具+记忆+多渠道访问**
+**个人本地常驻 AI agent：代你操作文件/账号并多渠道触达**
 
-以单个后台进程运行的本地 AI agent，通过终端 UI、Telegram、Discord、Slack、Signal、本地 Web 面板等多个渠道访问同一实例。机制上包括：基于 Markdown 文件（soul.md 等）自定义人格、SQLite 存储的本地记忆（Second Brain）、shell 命令黑名单与按文件夹的读写权限范围、每轮与每日 token 预算限制、多 provider 自动回退。附带 Mercury Code（经构建/测试验证后才报完成）与 Mercury Bots（持久化专属子 agent，按计划执行任务）。安装器提供独立二进制，npm 路径需 Node.js 22+。
+运行在用户自己电脑上的常驻 AI agent，通过后台服务提供 24/7 服务，可从 Desktop 应用（Tauri 构建）、iOS/Android 应用、终端 TUI 及 Telegram/WhatsApp/Discord/Slack/Signal 接入同一 agent 与记忆。工具覆盖文件、shell、git/GitHub、网页、Gmail/Drive/Docs 与 MCP server，可生成图像/视频/音乐/语音。安全机制包括三档权限模式、审阅模型自动审批、prompt-injection 防御、shell 黑名单与每日 token 预算。MIT 许可，配置与数据存于 ~/.mercury。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 约 50 个内置工具（文件、shell、git、GitHub、网络、调度器、记忆、子 agent）
-- 权限系统：shell 黑名单、文件夹级读写范围、审批提示、SSRF 防护、日志密钥脱敏
-- Second Brain 本地记忆：SQLite+FTS5，10 种记忆类型，每小时整合
-- 后台守护进程支持崩溃恢复与各 OS 登录服务，7×24 运行
+- 多渠道接入同一 agent：Desktop、手机（QR 配对）、终端、五个聊天应用
+- 三档权限模式与审阅模型自动审批，含 prompt-injection 防御与 shell 黑名单
+- 支持 15+ 模型提供商及本地模型（Ollama/LM Studio），带自动回退与每日 token 预算
+- Mercury Bots 持久化子 agent 与 Second Brain 本地记忆（SQLite 存储）
 
 ## 适用场景
 
-- 通过 Telegram/Discord 随时与同一常驻 agent 对话并交付文件
-- 让 Mercury Code 在仓库内规划并执行编码任务，测试通过才报完成
-- 用 Mercury Bots 组建定时执行研究与写作的 agent 舰队
-- 用 Kanban 与调度器按卡片顺序推进任务并跟踪 token 消耗
+- 让 agent 在自己电脑上执行文件、shell、git 等实际操作任务
+- 从手机与电脑接力处理同一任务并保持共享记忆
+- 定时运行的自动化研究/写作 bot 流水线
+- 通过 Telegram/Discord 等聊天工具远程控制家里电脑上的 agent
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L27: Mercury is an open-source agent with a personality you write yourself, a memory that stays on your disk, and a perm
-> L29: It reads and writes your files, runs commands, ships code through git and GitHub, researches the web and keeps a sc
-> L45: |**Models**|DeepSeek, OpenAI, Anthropic, Amazon Bedrock, Grok, Ollama (cloud and local), LM Studio, any OpenAI-comp
+> L34: |🖥️ **Everywhere you are**|One agent, one memory, on **Mercury Desktop** (macOS, Windows, Linux), **iPhone and Andr
+> L36: |🛡️ **Safe by design**|Every action goes through permissions. **Auto mode** lets a reviewer model approve routine w
+> L39: |💸 **Your models, your budget**|15+ providers (Anthropic, OpenAI, Gemini, DeepSeek, Grok, Bedrock, OpenRouter, Olla
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `aee0a582c4b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `56587a76a9f6` · [字段定义](../../DATASET.md)*

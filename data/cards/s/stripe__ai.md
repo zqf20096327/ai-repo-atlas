@@ -2,9 +2,9 @@
 
 ⭐ 2,110 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/stripe/ai) · [官网](https://docs.stripe.com/agents) · 组织维护
 
-**为开发者提供在 Stripe 上构建 AI 产品的 agent 插件与技能**
+**给开发者在 Stripe 上构建 AI 产品的 agent 插件与技能集**
 
-Stripe 官方维护的仓库，包含 agent 插件、agent skills 与基准，用于在 Stripe 之上构建 AI 驱动的产品与业务。Stripe 托管远程 MCP 服务器（mcp.stripe.com），支持 OAuth 的 MCP 客户端访问，并可用于构建自主 agent。提供面向 Claude Code、Codex、Cursor、Grok Build、Gemini 等 agent 宿主的官方插件安装命令，以及通过 npx 的手动技能安装方式。旧版 npm 包（agent-toolkit/mcp/ai-sdk/token-meter）已弃用，仅保留源码供参考。
+Stripe 官方仓库，包含 agent 插件与技能（skills）及基准，用于在 Stripe 之上构建 AI 产品与业务。提供托管远程 MCP 服务器（OAuth 接入），并为 Claude Code、Codex、Cursor、Grok Build、Gemini 等 agent 客户端提供官方插件安装命令；旧包（agent-toolkit、mcp、ai-sdk、token-meter）已弃用，不再更新含安全修复，仅保留源码供参考，用户可通过邮件咨询迁移。许可证为 MIT。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Stripe 官方维护的仓库，包含 agent 插件、agent skills 与基准，�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 托管远程 MCP 服务器，OAuth 安全接入
-- 面向 Claude Code/Codex/Cursor/Grok Build/Gemini 的官方插件
-- 提供 agent skills 集合与手动安装途径
-- 旧包已弃用并给出迁移联系方式
+- 提供托管远程 MCP 服务器（mcp.stripe.com，OAuth 接入）
+- 面向 Claude Code/Codex/Cursor/Grok Build/Gemini 的官方插件与技能
+- Agent skills 提供 Stripe 最佳实践指令集
+- 旧版 SDK 包已弃用并保留源码供参考
 
 ## 适用场景
 
-- 让 agent 在开发中按 Stripe 最佳实践集成支付
-- 通过 MCP 将 Stripe 接入自主 agent
-- 为团队统一安装 Stripe agent 插件
+- 让 AI agent 在应用中调用 Stripe 支付能力
+- 为编码 agent 安装 Stripe 最佳实践技能
+- 通过 MCP 构建可操作 Stripe 的自治 agent
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `8d92ca353ddb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f3a5e34dc310` · [字段定义](../../DATASET.md)*

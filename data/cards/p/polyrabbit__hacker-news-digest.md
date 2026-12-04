@@ -1,10 +1,10 @@
 # polyrabbit/hacker-news-digest
 
-⭐ 754 · Python · LGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/polyrabbit/hacker-news-digest) · [官网](http://hackernews.betacat.io/) · 个人维护
+⭐ 754 · Python · LGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/polyrabbit/hacker-news-digest) · [官网](http://hackernews.betacat.io/) · 个人维护 · 中文 README
 
-**为 Hacker News 首页新闻自动生成 AI 摘要与配图的静态站**
+**为 Hacker News 首页新闻生成 AI 摘要的静态站点**
 
-通过 GitHub Actions 定时抓取 Hacker News 首页文章，用评分算法抽取正文，调用 OpenAI API 生成短摘要（无 API 时回退到本地 Qwen 模型），并自动挑选配图、内嵌视频与 GitHub gist，渲染为托管在 GitHub Pages 的静态站点。支持按 points/评论数/时间排序与 top N 过滤、每日存档、RSS 订阅，翻译亦由 LLM 完成（当前支持中文）。摘要所用模型会在页面中标注。
+一个自动化的 Hacker News 摘要站点：GitHub Actions 定时抓取 HN 首页，用评分算法提取正文，调用 OpenAI API 生成短摘要（失败时回退到本地 Qwen 模型），并配图渲染成静态页面部署到 GitHub Pages。功能含按分数/评论数/时间排序、按分数过滤、每日归档、归档内搜索、RSS 订阅及中文翻译（也由 LLM 完成）。README 未给出本地部署安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 远程 LLM 生成摘要，本地 Qwen 作为回退
-- GitHub Actions 定时流水线：抓取→正文抽取→配图→摘要→部署
-- 每日存档与 RSS 订阅
-- LLM 驱动的中文翻译
+- LLM 生成短摘要，远程 OpenAI API 为主、本地 Qwen 模型为回退
+- 每日归档与归档全文搜索（Cloudflare AI Search）
+- RSS 订阅与中文翻译（翻译亦由 LLM 完成）
+- 静态站点架构：GitHub Actions 定时构建，托管于 GitHub Pages
 
 ## 适用场景
 
 - 快速浏览 Hacker News 首页值得读的内容
-- 通过 RSS 订阅每日新闻摘要
-- 阅读新闻的中文翻译版本
+- 通过 RSS 在阅读器里订阅 HN 摘要
+- 阅读 HN 新闻的中文翻译版本
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: Hacker News Summary adds short AI summaries and images to stories
-> L39: Hacker News Summary is a static site hosted on GitHub Pages. A GitHub Actions workflow periodically performs the fo
-> L45: 4. Generating summaries of the article's content using OpenAI API, or falling back to a local model.
+> L42: 1. Parsing the Hacker News page to obtain a list of news articles.
+> L46: 4. Generating summaries of the article's content using OpenAI API, or falling back to a local model.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `0eda3aabaefb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `13dfdb109099` · [字段定义](../../DATASET.md)*

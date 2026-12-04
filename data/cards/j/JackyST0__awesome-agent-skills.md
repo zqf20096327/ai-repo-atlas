@@ -2,9 +2,9 @@
 
 ⭐ 673 · JavaScript · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护
 
-**AI 编程工具的 Agent Skills 精选清单**
+**面向 AI 编程工具用户的 Agent Skills 精选目录**
 
-收录公开 GitHub 仓库中至少 512 stars 的 Agent Skills 与集合，按开发测试、效率任务、部署运维、数据处理、写作等用例分类组织，并标注所属平台、stars 数与来源。附安装脚本（macOS/Linux/Windows）将仓库自带的示例 skill 复制到 Cursor、Claude Code、Copilot、Windsurf、Codex、OpenCode、OpenClaw 等工具的技能目录；安装器仅安装 examples/ 目录中的示例，不管理清单内第三方项目。提供在线搜索页与使用指南。
+按用例分类的 Agent Skills 聚合清单，条目分为单一 skill 与 collection 两种类型，覆盖开发测试、任务效率、部署运维、数据处理、写作、设计六大类。每个条目标注兼容工具（Claude Code、GitHub Copilot、Cursor、OpenAI Codex 等）、Star 数与上游来源链接，并提供可按关键词、工具、用例筛选的在线目录。README 提示使用者自行查阅上游 SKILL.md 的安装说明、依赖与权限要求，本体不提供运行时。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录标准为 GitHub 仓库至少 512 stars，一/三方 skills 同标准
-- 提供 curl/PowerShell 一键安装脚本与 checksum 校验流程
-- 给出 7 个工具平台的全局与项目级技能目录对照表
-- 提供 code-review、git-commit 等自带示例 skill
+- 按六大用例类别组织的 Skills 条目，区分单一 skill 与 collection
+- 每条标注 Compatible tools、Star 数与上游 GitHub 来源
+- 在线目录支持按关键词、工具、用例与类型筛选
 
 ## 适用场景
 
-- 为 Cursor 或 Claude Code 查找可安装的 agent 技能
-- 按用途（调试、部署、写作）浏览社区 skills 集合
-- 快速把示例 skill 装进本地编程工具的技能目录
+- 为 Claude Code 或 Cursor 查找某一用例的现成 Skill
+- 按兼容工具筛选适配自己编程助手的 Skills 集合
+- 了解 AI Agent Skills 生态中各项目的收录与热度
 
 ## 场景标签
 
@@ -37,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L14: This catalog lists usable Agent Skills and collections from public GitHub repositories with **at least 512 stars**.
-> L92: Agent Skills are instruction sets, scripts, and resources that AI agents can discover and use to perform specific t
+> L10: > A directory of Agent Skills and collections for code review, data analysis, writing, and more.
+> L24: Choose a section by what you want to do. **Type** distinguishes a single skill from a collection. **Compatible tool
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `73125e8a81e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `db1dcf5c9aaf` · [字段定义](../../DATASET.md)*

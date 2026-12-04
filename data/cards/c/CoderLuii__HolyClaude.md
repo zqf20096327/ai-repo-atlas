@@ -2,9 +2,9 @@
 
 ⭐ 2,687 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
 
-**面向开发者的 Docker 容器化 AI 编码工作站：一站式预装 Claude Code 与多个 AI CLI**
+**容器化 AI 编码工作站：Claude Code+Web UI+多 CLI 一键启动**
 
-以 Docker 镜像形式分发的开发环境容器：预装 Claude Code CLI、Web UI（CloudCLI）、8 个 AI 编码 CLI、Playwright 配置的 Chromium 无头浏览器及 50+ 开发工具，通过 docker compose 一条命令启动，浏览器访问端口 3001 使用。直接运行官方 Claude Code CLI，支持 Claude Max/Pro 订阅 OAuth 或 Anthropic API key 认证，不中转凭证。提供 Full 与 slim 两种镜像变体，支持 AMD64/ARM64、NAS 与 WSL2，内置 s6-overlay 进程管理与 bind mount 持久化。托管云端版本为付费服务。
+以 Docker 镜像交付的 AI 开发环境：预装官方 Claude Code CLI、CloudCLI Web UI、无头浏览器（Chromium+Xvfb+Playwright）、8 个 AI 编码 CLI 与 50+ 开发工具，提供 Full/Slim 两种镜像变体和 AMD64/ARM64 架构。用户复用已有的 Anthropic 订阅或 API key，凭证由容器内工具直接对接各服务商，项目本身不做凭证中转。通过 docker compose 启动，Web UI 暴露在 3001 端口，支持 Linux/macOS/Windows WSL2 与 NAS 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- docker compose 一条命令启动，预装 Claude Code、Web UI 与 50+ 工具
-- 8 个 AI CLI（Codex、Gemini CLI、Cursor、OpenCode 等）随容器提供
-- Chromium + Xvfb + Playwright 无头浏览器已配置（含 shm_size 调优）
-- Full/slim 双镜像变体，AMD64 + ARM64 多架构构建
+- 单条 docker compose up -d 启动完整 AI 编码工作站
+- 直接运行官方 Claude Code CLI，支持 Max/Pro 订阅 OAuth 或 API key
+- 捆绑 8 个 AI CLI（Codex、Gemini、Cursor、OpenCode 等）与无头浏览器环境
+- Full/Slim 双镜像变体，支持 AMD64/ARM64 多架构
 
 ## 适用场景
 
-- 在浏览器中使用 Claude Code 而非终端
-- 在 NAS/VPS 上搭建可远程访问的 AI 编码环境
-- 避免每次重复手动配置 Chromium、权限、进程守护等容器问题
+- 在浏览器里使用 Claude Code 而不装本地环境
+- 在 NAS/VPS 上部署一个随时可用的远程 AI 编码环境
+- 一次容器化获得多 AI CLI 和 Playwright 测试环境
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L25: One command. Full AI development workstation. Claude Code, web UI, headless browser, 8 AI CLIs, 50+ dev tools — con
-> L127: |**AI CLIs**|8 providers, one container|Install each one separately across 3 package managers|
+> L59: **This runs the real Claude Code CLI.** Not a wrapper. Not a proxy. Not a knock-off.
+> L121: HolyClaude bundles those tools in one Docker image.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `2ec2b7869e4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `4b4200416621` · [字段定义](../../DATASET.md)*

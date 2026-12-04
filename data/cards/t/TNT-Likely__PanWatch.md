@@ -2,9 +2,9 @@
 
 ⭐ 2,614 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
 
-**自托管的 A股/港股/美股 AI 盯盘与持仓分析工具**
+**自托管 AI 股票盯盘工具：持仓分析与实时提醒**
 
-以 Docker 部署的自托管股票监控平台，覆盖中国大陆、香港和美国市场的股票与上市 ETF。核心机制：基于 TradingAgents 的多角色深度分析（分析师、多空辩论、风险审查、投资经理决策），支持按交易日历调度的盘前/盘中/收盘定时 Agent、组合条件价格提醒、模拟交易与权益曲线跟踪，结果可通过 Telegram、企业微信、钉钉、飞书、Bark 或 webhook 推送。可配置 OpenAI 兼容服务或经 Ollama 使用本地模型。限制：ETF 深度分析不提供持仓、费率等结构化数据；模拟交易未建模 ETF 的 T+0 例外与费率表。
+自托管 Web 服务（PWA），监控 A股/港股/美股：管理多个券商账户持仓与盈亏、AI 评分机会列表、条件组合价格提醒、模拟交易与权益曲线，并接入 TradingAgents 九代理研究流程（技术/情绪/新闻/基本面分析师→多空辩论→风控→投资经理决策备忘录）。定时代理按交易日历执行盘前/盘中/收盘任务，结果经 Telegram、企业微信、钉钉、飞书、Bark 或 webhook 推送。通过 Docker 部署，接入 OpenAI 兼容服务商或 Ollama 本地模型；ETF 深度分析暂不含基金持仓、费率等结构化数据。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 九个 Agent 的 TradingAgents 研究流程：多空辩论、风险审查与 PM 决策备忘录
-- 盘前/盘中/收盘定时 Agent，内置 2026 年市场日历并过滤非交易日
-- 价格提醒支持 AND/OR 组合条件、冷却、每日限额与多通知渠道
-- 模拟交易含 T+1/T+2 结算规则与市场本地时钟处理
+- TradingAgents 深度分析：分析师、多空辩论、风控与 PM 决策及推理轨迹
+- 盘前/盘中/收盘定时代理，按交易所日历过滤节假日
+- 价格提醒支持 AND/OR 条件、冷却、日限与多通知渠道
+- 模拟交易含 T+1/T+2 结算与两地日历的本地化规则
 
 ## 适用场景
 
-- 自托管盯盘多账户持仓并获取 AI 深度分析
-- 设置多条件价格提醒并通过即时通讯工具接收推送
-- 用模拟交易跟踪策略的权益曲线和绩效
+- 自托管盯盘工具监控多市场持仓并接收实时提醒
+- 用多代理研究流程生成个股深度分析报告
+- 用模拟交易跟踪信号的模拟表现
+- 在手机上通过 PWA 或原生 App 查看盯盘结果
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5:  Monitor A-shares, Hong Kong, and U.S. stocks, manage your portfolios, and research ideas with TradingAgents. Self-h
+> L1: PanWatch — Self-hosted AI stock monitoring
 > L25: > 🧠 **Start from a portfolio holding → let a nine-agent TradingAgents research team analyze it → follow the bull/be
-> L62: |**AI research**|Follow technical, sentiment, news, and fundamentals analysis through debate, risk review, and a po
+> L94: 3. In the main tour, configure a service in **Settings → AI Services**, set the default model, and test the connect
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `2571e0213857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3154913b4091` · [字段定义](../../DATASET.md)*

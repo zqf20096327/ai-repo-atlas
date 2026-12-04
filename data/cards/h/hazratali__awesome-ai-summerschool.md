@@ -2,9 +2,9 @@
 
 ⭐ 756 · 推送 2026-12-03 · [GitHub](https://github.com/hazratali/awesome-ai-summerschool) · 个人维护
 
-**AI/机器学习/医疗领域夏季学校与冬季学校信息清单**
+**AI/机器学习/医疗方向暑校与冬校信息清单**
 
-按年份（2027、2026 等）以表格形式汇总人工智能、机器学习、医学影像与医疗相关夏季学校和冬季学校的信息，条目包含名称、地点、日期、申请截止时间、主办方、费用与奖学金情况，覆盖欧洲、亚洲、非洲、美洲等多个地区的学术机构项目。清单通过社区 fork 仓库并提交 pull request 的方式补充新学校。仓库本身不包含课程内容或代码，仅做活动信息编目。
+按年份组织的学校/研究机构暑期与冬季学校清单，覆盖人工智能、机器学习、医学影像与医疗健康方向。每条目以表格列出名称、举办地点、日期、申请截止、主办方、费用与奖学金信息，收录 2027、2026 等年度条目，并通过 fork + pull request 的方式接受社区补充。内容为信息聚合，不包含代码或可安装组件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按年份组织的夏校/冬校表格（名称/地点/日期/截止/主办方/费用/奖学金）
-- 覆盖 AI、机器学习、医疗影像、机器人、材料化学等多个方向
-- 收录学校主办方可查：ELLIS、OIST、RIKEN AIP、CERN、MIT/Caltech 等
-- 通过 pull request 接受社区补充条目
+- 按年份分节的暑校/冬校条目表格
+- 每条含地点、日期、截止日期、主办方、费用、奖学金六项信息
+- 覆盖 AI、机器学习、医学影像、医疗健康等多个方向
+- 通过 fork + pull request 接受社区贡献
 
 ## 适用场景
 
-- 查找下一年可申请的 AI/机器学习暑期学校
-- 比较不同学校的费用与奖学金机会
-- 按申请截止时间规划暑期学习安排
+- 查找近期可申请的 AI/机器学习暑期学校
+- 对比各学校的费用与奖学金机会
+- 规划学生或研究人员的暑期学习安排
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Summer Schools in Artificial Intelligence
 > L2: > Various summer schools / winter schools in the field of artificial intelligence, machine learning, medical imaging
-> L13: Name | Venue | Date | Deadline :alarm_clock: | Organizers | Fee :euro: | Scholarship :droplet:
+> L12: ## Summer Schools in 2027
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `3723fabf44e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e8acc53b3165` · [字段定义](../../DATASET.md)*

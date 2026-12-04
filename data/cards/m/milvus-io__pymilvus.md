@@ -4,7 +4,7 @@
 
 **Milvus 向量数据库的官方 Python SDK**
 
-为 Milvus 向量数据库提供的 Python SDK，面向使用 Python 接入 Milvus 的开发者。支持 Python 3.9+，通过 pip 安装，提供 model、bulk_writer 等可选安装附加项。README 附带 Milvus 版本与推荐 PyMilvus 版本对照表（1.0 至 3.0），并说明基于 uv 的本地开发流程（proto 生成、lint、pre-commit、单元测试与 Milvus Lite 集成测试）。采用 Apache 2.0 许可证，由 Milvus 团队维护。
+PyMilvus 是 Milvus 向量数据库的 Python SDK，提供同步与异步客户端（MilvusClient/AsyncMilvusClient），支持 gRPC 压缩、bulk_writer 与 milvus-model 扩展模块。README 给出各 Milvus 服务器版本与 SDK 版本的兼容对照表，支持 Python 3.9+，通过 pip 安装，开发版以 rc 包形式发布到 Test PyPI。贡献者部分说明使用 uv、pre-commit 与 make 目标进行子模块管理、proto 生成、代码风格检查与测试。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 Milvus 1.0–3.0 各版本对应的 SDK 版本对照表
-- pip 安装，提供 model / bulk_writer 可选组件
-- 基于 uv + make 的本地开发与测试流程（含 Milvus Lite 集成测试）
-- 开发分支自动打包发布到 Test PyPI
+- 提供同步 MilvusClient 与 AsyncMilvusClient 两类客户端
+- 支持 gRPC 消息 gzip 压缩配置（拒绝 DEFLATE）
+- 可选扩展：milvus-model 与 bulk_writer
+- 给出 Milvus 1.0–3.0 各版本兼容对照表
 
 ## 适用场景
 
-- 在 Python 项目中连接和操作 Milvus 向量数据库
-- 结合 milvus-model 做向量嵌入相关处理
-- 参与 SDK 源码开发与测试
+- 在 Python 应用中读写和检索 Milvus 向量数据库
+- 批量导入数据（bulk_writer）到 Milvus
+- 参与 PyMilvus 源码开发与测试
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:向量数据库/数据基础设施
 
 ## 证据(README 行号)
 
 > L12: Python SDK for Milvus. To contribute code to this project, please read our contribution guidelines first. If you ha
-> L32: You can install PyMilvus via `pip` or `pip3` for Python 3.9+:
+> L126: client = MilvusClient(uri="http://localhost:19530", grpc_compression="gzip")
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2d65008f6e78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `73937014dd74` · [字段定义](../../DATASET.md)*

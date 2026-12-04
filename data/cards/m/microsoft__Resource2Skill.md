@@ -1,10 +1,10 @@
 # microsoft/Resource2Skill
 
-⭐ 571 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/Resource2Skill) · [官网](https://aka.ms/Resource2Skill) · 组织维护 · 中文 README
+⭐ 571 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/Resource2Skill) · [官网](https://aka.ms/Resource2Skill) · 组织维护
 
-**将人类多模态资源蒸馏为 agent 可执行技能的框架**
+**把人类多模态资源蒸馏为可执行 agent 技能的框架**
 
-微软官方开源的 Resource2Skill，把教程视频、文章、代码等人类创作资源蒸馏成可复用的可执行技能，供软件 agent 通过 skills_wiki 浏览检索、经 MCP 服务器运行 skills_library 中的可执行资产。运行时为 Python 3.11 项目，覆盖 Web、PowerPoint、Excel、Blender、REAPER 音频五个域，各域有独立系统依赖（Playwright、LibreOffice、fluidsynth、bpy）。技能库发布在 Hugging Face 数据集，附论文引用。
+微软开源的 Resource2Skill 框架：将教程视频、参考制品、文章、代码等人类资源蒸馏为可复用、可执行的 agent 技能，供软件 agent 浏览、组合并通过真实软件工具运行，产出网页、PPT、Excel、Blender 场景与 REAPER 风格音频。仓库包含可运行运行时与技能库，技能库发布于 Hugging Face；运行时读取 skills_wiki 与 skills_library 两类资产，通过 MCP 服务器与 CLI 驱动。需 Python 3.11，各领域需额外系统依赖（LibreOffice、fluidsynth 等）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 蒸馏生成可浏览/检索/组合/执行的 agent 技能库（wiki + executable assets 双结构）
-- 跨 Web/PPT/Excel/Blender/REAPER 五个域验证，CLI 提供 agent 调用入口
-- 技能库以 Hugging Face 数据集形式发布
-- 基于 MCP 服务器执行域内工具
+- 将人类创建的多模态资源蒸馏为可复用、可执行的 agent 技能
+- 覆盖 web、PowerPoint、Excel、Blender、REAPER 风格音频多个领域
+- 技能库发布于 Hugging Face，运行时含 skills_wiki 与 skills_library 两类资产
+- 属于微软 AgentOpt 系列项目之一，获 Microsoft Global Hackathon 2026 奖
 
 ## 适用场景
 
-- 让 agent 根据人类教程资源自动生成 PPT、Excel 等工作产物
-- 为 agent 构建可组合的领域技能库
-- 在不同软件工具域中验证技能蒸馏方法
+- 为 agent 构建可浏览、可组合、可运行的技能库
+- 用蒸馏出的技能生成 PPT、Excel、Blender 场景等产物
+- 研究从人类教程到可执行技能的蒸馏流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: This repository is the official Microsoft open-source release of Resource2Skill.
-> L17: artifacts, articles, code) into reusable executable skills that a software agent
-> L113: At runtime the agent reads from two roots in this repo: `skills_wiki/<domain>/`
+> L8: > 🧭 **Resource2Skill is part of the AgentOpt series**, which covers each part of an agent system: SkillLens · SkillO
+> L18: Resource2Skill turns human-created resources (tutorial videos, reference
+> L121: Resource2Skill is part of the **AgentOpt** series from Microsoft Research. Each project tackles one part of an age
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c693134e6bcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5b7308f731cc` · [字段定义](../../DATASET.md)*

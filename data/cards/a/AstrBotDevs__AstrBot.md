@@ -2,9 +2,9 @@
 
 ⭐ 47,904 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/AstrBotDevs/AstrBot) · [官网](https://astrbot.app) · 组织维护 · 中文 README
 
-**面向个人与团队的多平台 IM 聊天机器人与 Agent 开发框架**
+**接入主流 IM 与多 LLM 的开源 Agent 聊天机器人平台**
 
-开源的一体化 Agent 聊天机器人平台，接入 QQ、微信、飞书、钉钉、Telegram、Discord 等主流即时通讯平台，提供 LLM 对话、多模态、Agent、MCP、技能、知识库、人设与自动上下文压缩等能力，并通过 1000+ 插件与 Agent 沙箱扩展。部署方式包括 uv 一键安装、Docker/Docker Compose、桌面应用与启动器；维护团队提供 WebUI、文档、Roadmap 与多语言 README。
+开源的一体化 Agent 聊天机器人平台，接入 QQ、微信、飞书、Telegram、Slack 等 17+ 即时通讯平台，可在个人陪伴、智能客服、自动化助手、企业知识库等场景使用。内置 agent harness 与 Agent Sandbox（隔离执行代码与 shell），支持 3000+ 插件一键安装与 Web ChatUI。模型侧接入多家 LLM、语音转文字与文字转语音服务；提供一键脚本、Docker、桌面应用、Launcher 等多种部署方式。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@
 
 ## 能力要点
 
-- 接入 QQ、微信、Telegram、Discord 等 20+ 即时通讯平台
-- 支持 MCP、技能、知识库、Agent 沙箱与自动上下文压缩
-- 1000+ 插件一键安装扩展
-- 提供 uv、Docker、桌面应用、启动器等多种部署方式
+- 支持 17+ 即时通讯平台（QQ/微信/飞书/Telegram/Slack 等）
+- 内置 agent harness 与 Agent Sandbox 隔离执行环境
+- 3000+ 插件一键安装，支持 Web ChatUI
+- 接入多家 LLM/STT/TTS 服务及 LLMOps 平台
 
 ## 适用场景
 
-- 在 QQ/微信/飞书等 IM 里搭建个人 AI 伴聊助手
-- 为团队构建智能客服与自动化助手
-- 在 IM 工作流中部署企业知识库问答
-- 通过插件与 Agent 沙箱扩展机器人能力
+- 在 QQ/微信群里搭建个人 AI 陪伴或群聊机器人
+- 搭建接入企业知识库的智能客服
+- 通过插件扩展构建 IM 内自动化助手
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `Agent 框架` · 领域:Agent 开发
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L24: AstrBot is an open-source all-in-one Agent chatbot platform that integrates with mainstream instant messaging apps.
-> L31: 2. ✨ AI LLM Conversations, Multimodal, Agent, MCP, Skills, Knowledge Base, Persona Settings, Auto Context Compressi
-> L33: 4. 🌐 Multi-Platform: QQ, WeChat Work, Feishu, DingTalk, WeChat Official Accounts, Telegram, Slack, and more.
+> L116: ## Supported Model Services
+> L120: |OpenAI and Compatible Services|LLM Services|
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `639ef65d80de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `517876fd092a` · [字段定义](../../DATASET.md)*

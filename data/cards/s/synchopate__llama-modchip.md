@@ -2,9 +2,9 @@
 
 ⭐ 1,457 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
 
-**零 GPU CPU 推理引擎：在 16-64GB 内存运行大型 MoE 模型**
+**在纯 CPU 上运行 26B-284B MoE 大模型的推理引擎**
 
-基于 llama.cpp 重打包的统一 CPU 推理引擎，提供单一二进制自动探测 CPU ISA（AVX-512/AVX2/ARM NEON/Metal）、系统内存与模型家族，按 16/32/64 GB 三档 RAM 矩阵推荐对应量化检查点；集成 RouteCrack 2.0、AVX-512 Fusion、Split-KV 解码与 HARP-Cache。通过 ./modchip 脚本一键安装模型并启动本地服务（SSE 网关），支持终端聊天、Web HUD、基准测试及将 Claude Code 接入本地引擎。
+基于 llama.cpp 的推理引擎发行版（v3.2.5），提供统一二进制，按系统 RAM（16/32/64 GB）与 CPU ISA（AVX-512/AVX2/NEON/Metal）自动选择预置 checkpoint，运行 Qwen3.8、DeepSeek-V4、Nemotron-3.5、Inkling-2-Mini 等 MoE 模型，宣称无需 GPU。机制包括 RouteCrack 2.0 投机解码、AVX-512 融合、Split-KV 解码与 HARP-Cache。通过 ./modchip 脚本完成安装、启动 llama-server（:8789）与 SSE 网关（:8787），支持终端聊天、Web HUD、基准测试与接入 Claude Code CLI。
 
 ## 筛选速览
 
@@ -13,32 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一二进制自动探测 RAM 档位与 CPU 指令集
-- 0 GPU 纯 CPU 推理 26B-284B MoE 模型
-- ./modchip 一键安装、启动服务、聊天与评测
-- 可将本地引擎接入 Claude Code CLI
+- 单一二进制自动检测 RAM 档位与 CPU ISA 并选型
+- 支持 llama-server 与 :8787 SSE 网关的终端/Web 聊天
+- 提供 bench、eval、perplexity、quantize 等工具
+- 支持接入 Claude Code CLI 本地引擎
 
 ## 适用场景
 
-- 无 GPU 的 16-64GB 内存机器上本地运行 MoE 大模型
-- 把 Claude Code 等 CLI 接到本地引擎上使用
-- 对 CPU 推理性能做基准测试与打分
+- 在没有 GPU 的机器上本地运行大参数 MoE 模型
+- 为本地代码 Agent 提供本地推理后端
+- 对 CPU 推理性能做基准评测打分
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L29: One unified `llama-modchip v3.2.2` binary (`GLIBC <= 2.30`, static `libstdc++` & `libgomp`, zero external OpenMP `.
-> L44: git clone https://github.com/synchopate/llama-modchip.git
+> L29: One unified `llama-modchip v3.2.5` binary (`GLIBC <= 2.30`, static `libstdc++` & `libgomp`, zero external OpenMP `.
 > L79: |**`./modchip start` / `stop`**|Starts or stops background `llama-server` (`:8789`) + Agentic SSE Gateway (`:8787`)
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `603c3cbc1502` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `471a57540a62` · [字段定义](../../DATASET.md)*

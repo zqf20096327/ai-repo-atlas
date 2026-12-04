@@ -4,7 +4,7 @@
 
 **基于 Doom 的视觉强化学习研究环境库**
 
-ViZDoom 基于 ZDoom 引擎构建强化学习环境，使 AI bot 仅凭屏幕缓冲等视觉信息玩 Doom，主要面向机器视觉学习与深度强化学习研究。提供 Python（含 Gymnasium/Gym 封装）与 C++ API，支持 Linux/macOS/Windows，具备异步/同步单人与多人模式、深度缓冲与音频缓冲访问、游戏对象自动标注、对局录制等能力，并支持用脚本语言与可视化编辑器创建自定义场景。pip 提供预编译 wheel；无 wheel 平台需从源码构建，依赖 C++11 编译器、CMake、Boost、SDL2。
+ViZDoom 基于 ZDoom 引擎提供强化学习环境，AI bot 仅凭屏幕缓冲的视觉信息玩 Doom，主要面向机器视觉学习与深度强化学习研究。提供 Python（含 Gymnasium/Gym 封装）与 C++ API，支持单人/多人、同步/异步模式，可获取深度缓冲、音频缓冲、对象标注与游戏内消息，支持自定义场景脚本与回合计录制。跨 Linux/macOS/Windows，通过 pip 安装；音频功能需系统安装 OpenAL，无预编译 wheel 的平台需从源码构建（C++11 编译器、CMake、Boost、SDL2）。原版 Doom 图形不可分发，需用户自备 WAD 文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ViZDoom 基于 ZDoom 引擎构建强化学习环境，使 AI bot 仅凭屏幕缓
 
 ## 能力要点
 
-- 仅凭屏幕视觉信息训练 AI bot 的强化学习环境
 - Python（含 Gymnasium/Gym 封装）与 C++ 双 API
-- 同步模式单线程可达 7000 帧/秒，自定义场景工具与示例齐备
-- 示例含 PyTorch、TensorFlow、Theano 的学习实现
+- 同步模式单线程可达 7000 帧/秒
+- 自动标注帧内可见游戏对象，可访问深度/音频缓冲
+- 示例含 PyTorch、TensorFlow、Theano 实现的学习代码
 
 ## 适用场景
 
-- 开展基于视觉的深度强化学习算法研究
-- 训练与评测像素输入的智能体 baseline
-- 构建自定义 RL 场景或举办竞赛环境
+- 训练仅用屏幕像素输入的强化学习智能体
+- 深度强化学习算法的基准实验与教学示例
+- 构建自定义视觉学习场景与导航任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `6e70c9843041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b46ac0a249f4` · [字段定义](../../DATASET.md)*

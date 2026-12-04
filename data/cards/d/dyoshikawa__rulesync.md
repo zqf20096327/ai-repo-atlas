@@ -4,7 +4,7 @@
 
 **为多种 AI 编码工具统一生成配置文件的 CLI**
 
-Node.js CLI 工具，从统一的 .rulesync 规则文件为多种 AI 开发工具自动生成配置文件，覆盖 rules、ignore、MCP、commands、subagents、skills、hooks、permissions 等特性。支持从既有配置（CLAUDE.md、.cursorrules 等）导入，可用 convert 命令在工具间直接转换配置而不落盘中间文件。通过 npm、Homebrew tap 或单文件脚本安装，附带 init 脚手架命令与支持工具特性矩阵文档。
+Node.js 命令行工具：从统一的 AI 规则文件（.rulesync/）为多种 AI 开发工具自动生成配置文件，覆盖 rules、commands、MCP、ignore、subagents、skills、hooks、permissions 等类别，支持项目/全局等模式。提供 init 脚手架、import 从既有配置（如 CLAUDE.md、.cursorrules）导入、以及 convert 在工具间直接转换。通过 npm、Homebrew tap 或单二进制脚本安装。README 附有数十个支持工具的功能矩阵及废弃说明。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Node.js CLI 工具，从统一的 .rulesync 规则文件为多种 AI 开发工�
 
 ## 能力要点
 
-- 从统一 .rulesync 源文件为数十种 AI 编码工具生成配置
-- 支持导入既有配置与 convert 一键跨工具转换
-- 覆盖 rules/MCP/commands/subagents/skills/hooks/permissions 等特性
-- 提供 init 脚手架与支持工具特性矩阵
+- 从 .rulesync/ 统一规则源生成各 AI 工具配置文件
+- import 命令可从 CLAUDE.md、.cursorrules 等既有配置导入
+- convert 命令不经 .rulesync/ 直接在工具间转换配置
+- 支持 rules/MCP/commands/subagents/skills/hooks/permissions 多类配置
 
 ## 适用场景
 
-- 团队在多种 AI 编码工具间维护同一套规则
-- 把 Cursor 规则批量转换为 Copilot 与 Claude Code 配置
-- 将已有工具配置导入 .rulesync 统一管理
+- 在 Claude Code、Cursor、Copilot 等多个 AI 编码工具间维护同一套规则
+- 把现有工具的配置文件批量迁移到统一格式
+- 团队内统一分发 AI 编码规范与 MCP 配置
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码配置同步
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `9cc6b1844915` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05fb98213885` · [字段定义](../../DATASET.md)*

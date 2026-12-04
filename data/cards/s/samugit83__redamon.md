@@ -2,9 +2,9 @@
 
 ⭐ 3,600 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/samugit83/redamon) · [官网](https://www.redamon.org) · 组织维护
 
-**自托管 AI 渗透测试平台：图谱化攻击面、代理式利用、PR 修复**
+**自托管 AI 渗透测试平台：图谱化攻击面，代理自动利用并提交修复 PR**
 
-自托管的多用户/多租户平台，面向企业安全团队在其自有基础设施上执行 AI 驱动的渗透测试：并行侦察工具将子域、端口、端点、参数合并进 Neo4j 知识图谱；自主 agent 在 Kali 沙箱内验证 CVE 可利用性、测试凭据策略、映射横向移动路径，全过程设有人工审批门；CypherFix 对发现做分诊后由 CodeFix agent 克隆代码库实施修复并开 GitHub PR。平台支持 RBAC、RoE 强制与追加式审计日志，本地模型可用。经 Docker 一键部署，含 OpenVAS 可选全栈。
+自托管的多用户/多租户平台，面向安全团队在其授权控制的资产上执行渗透测试。机制上：并行侦察工具将子域、端口、端点等攻击面合入 Neo4j 知识图谱；自治 AI 代理在 Kali 沙箱中验证 CVE 可利用性，执行带人工审批门的利用流程；CypherFix 代理对发现做分诊去重后由代码修复代理开 GitHub PR。支持 MCP 双向集成（可挂任意 MCP server 作工具，也可由 Claude Code 驱动），支持本地模型以保持数据不出环境。附法律免责声明，仅限授权测试。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行侦察管线实时汇入 Neo4j 攻击面知识图谱，可自然语言查询
-- Kali 沙箱内自主利用，人工审批门控制，每步工具调用可审计
-- CodeFix agent 用 11 个代码感知工具修复漏洞并开 GitHub PR
-- RBAC、RoE 强制、追加式审计日志；支持本地模型防止数据外流
+- 侦察结果实时汇入 Neo4j 知识图谱，支持自然语言查询
+- 自治利用代理带人工审批门，Kali 沙箱内运行
+- CypherFix 分诊与代码修复代理自动开 GitHub 修复 PR
+- MCP 双向集成，支持本地模型与多租户 RBAC、append-only 审计
 
 ## 适用场景
 
-- 对企业自有基础设施执行全范围黑盒/白盒渗透评估
-- Web 漏洞扫描后将修复以 PR 形式交给开发团队评审
-- 在数据不能离开内网的环境下用本地模型做渗透测试
-- 安全团队多成员协作管理测试范围与用户权限
+- 对自有基础设施执行全范围授权渗透测试
+- 将攻击面建模为图谱并自然语言查询发现
+- 让代理自动修复漏洞并走 PR 评审流程
+- 数据敏感场景下用本地模型跑测试
 
 ## 场景标签
 
-`知识图谱` `网络安全` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `知识图谱` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  RedAmon is a next-generation, enterprise-grade platform for AI-driven penetration testing, at the forefront of agen
 > L64: RedAmon doesn't stop at finding vulnerabilities, it fixes them. The pipeline starts with a 6-phase reconnaissance e
-> L98: - Docker Engine 28.0.0 or newer & Docker Compose v2+ (check with `docker version --format '{{.Server.Version}}'`)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `076baf74d698` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f104408459bb` · [字段定义](../../DATASET.md)*

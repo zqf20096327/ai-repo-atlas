@@ -2,9 +2,9 @@
 
 ⭐ 836 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Haozhe-Xing/agent_learning) · [官网](https://haozhe-xing.github.io/agent_learning/) · 个人维护 · 中文 README
 
-**面向工程师的 AI Agent 开发系统教程（26 章，中英双语）**
+**AI Agent 开发教程书：从函数调用到多智能体与部署**
 
-以教科书形式组织的开源 AI Agent 学习仓库，覆盖 LLM 基础、工具调用、记忆、规划、RAG、上下文工程、Agentic RL、多智能体、评测、安全与部署，共 26 章，提供英文与中文两套 mdBook 版本及 330+ SVG 图与 5 个交互演示。附可运行的 reference-agent 教学基线实现（ReAct 循环、工具注册、记忆、注入防护、MCP server、FastAPI、离线测试），章节含 ReAct、MemGPT、GRPO 等论文解读。仓库声明这不是 awesome 清单或框架手册，而是结构化学习路径。
+开源 AI Agent 教科书仓库，面向已能调用 LLM API 但尚不能构建、评测、部署 Agent 系统的工程师。包含 26 章中英双语内容（mdBook 源码）、330+ SVG 图、5 个交互演示，覆盖工具调用、记忆、规划、RAG、上下文工程、Agentic RL、多智能体、评测与安全部署；附一个可运行的 reference-agent 教学基线实现（ReAct 循环、MCP server、FastAPI、离线测试），离线路径无需 API key。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 26 章结构化教程，中英双语版本目录对齐
-- 附可运行教学基线 Agent（工具、记忆、安全门、评测、MCP server）
-- 330+ 原创 SVG 架构图与 5 个交互式演示
-- 离线测试无需 API key 即可运行
+- 26 章双语教程覆盖从 LLM 基础到生产部署的完整路径
+- 可运行的教学基线 Agent：ReAct 循环、MCP server、FastAPI、离线测试
+- 330+ 原创图示与 5 个交互演示
+- ReAct、Reflexion、MemGPT、GraphRAG、GRPO、MCP 等论文的工程化解读
 
 ## 适用场景
 
-- 系统学习从 LLM API 调用到 Agent 生产部署的完整路径
-- 在动手章节中阅读并改造可运行的参考 Agent 实现
-- 查阅 ReAct、MemGPT、GRPO、MCP 等论文的工程解读
+- 系统学习从调用 LLM API 到构建完整 Agent 系统
+- 按章节动手实践 LangChain/LangGraph/MCP 等框架
+- 通过可运行的 reference-agent 理解 Agent 工程细节
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L22: `agent_learning` is an open-source AI Agent textbook and learning repository. It is designed for the gap between **
-> L33: - **Paper-to-practice explanations** covering ReAct, Reflexion, MemGPT/Letta, GraphRAG, GRPO, MCP, A2A, and more.
+> L44: `agent_learning` is an open-source AI Agent textbook and learning repository. It is designed for the gap between **
+> L52: - **26 chapters** across foundations, core capabilities, frameworks, multi-agent systems, production, and capstone 
+> L58: > This is not an awesome-list and not a framework manual. It is a structured path from first principles to producti
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `e1c996e4ad9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `fb71f8ae42e0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,340 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**面向初学者的 Python、数据科学与机器学习教程仓库**
+**面向初学者的 Python、数据科学与机器学习教程合集**
 
-以 Jupyter Notebook 为载体、配合 Google Colab 使用的学习资料集：内容按章节组织，覆盖 Python 基础语法、内置函数、NumPy/Pandas 等库、API 使用、练习与测验、面试题和设计原则；另有数据科学分级材料（EDA、爬虫、数据预处理）与机器学习材料（回归、聚类、神经网络、模型部署）及多个端到端项目示例。定位为从零开始的学习资源，无独立软件本体，不涉及安装运行环节。
+以 Jupyter Notebook 为主体的学习资源库，内容按章节组织：Python 基础语法、内置函数、NumPy/Pandas 等库、API 调用示例、练习与测验、面试题库、设计原则，以及机器学习（回归、分类、聚类、神经网络、部署监控）和数据科学（数据探索、网页抓取、端到端项目）材料。面向零基础学习者与进阶开发者，推荐配合 VS Code、Jupyter Notebook 或 Google Colab 使用，含贡献指南与版本发布记录。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Python 九章节内容：基础概念、内置函数、库、API、练习、测验、面试题、设计原则
-- 机器学习材料覆盖回归/分类、聚类、神经网络、MLOps 与部署监控
-- 多个端到端项目：房价预测、欺诈检测、MNIST 手写数字识别、情感分析等
-- 提供 Gitpod 一键打开与 Google Colab 云端运行说明
+- 9 章Python 教程：基础语法到内置函数、库、API、设计原则
+- 机器学习材料覆盖回归、分类、聚类、神经网络与部署监控
+- 11 个端到端 ML 项目（房价预测、欺诈检测、MNIST 等）
+- 含练习题、测验与面试准备材料
 
 ## 适用场景
 
-- 零基础系统学习 Python 语法与常用库
-- 按题目练习数据科学与机器学习项目
-- 准备 Python/ML 相关的技术面试
+- 从零开始系统学习 Python 基础语法
+- 查找机器学习入门到进阶的中文/英文教程笔记本
+- 准备 Python 编程面试题库练习
+- 参考端到端数据科学项目实现
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  The Best Place to Learn Python, Data Science and Machine Learning!
+> L45: #### 3. Python Materials
 > L130: #### 4. Machine Learning Materials
-> L168: * **Python Proficiency** - Elevate your Python skills from beginner to advanced levels with my curated tutorials, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `3b56e39ceff6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6b22c1e6d21f` · [字段定义](../../DATASET.md)*

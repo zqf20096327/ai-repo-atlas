@@ -1,10 +1,10 @@
 # adithya-s-k/FineEnvs
 
-⭐ 596 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/adithya-s-k/FineEnvs) · [官网](https://huggingface.co/FineEnvs) · 组织维护
+⭐ 596 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/adithya-s-k/FineEnvs) · [官网](https://huggingface.co/FineEnvs) · 个人维护
 
-**面向 LLM 从业者的开源 RL 环境教程与项目合集**
+**训练 LLM agent 的开源 RL 环境教程与项目集**
 
-围绕 LLM 强化学习环境的开源合集，主张环境而非算法是当前瓶颈：以编号项目组织，每个项目自含环境代码、notebook、结果与 README。项目 00 是教程，用同一环境在 6 个框架各实现一遍（共 18 个实现、8 个已部署为 Spaces）；后续项目覆盖 LaTeX OCR、绘画偏好奖励、视觉地理定位、数据分析任务集、多语言 OCR/ASR、模拟环境与数学证明等，训练记录与模型发布在 Hugging Face Hub，部分项目处于 wip 状态。
+面向 LLM 强化学习从业者的开源资源集：包含 11 个编号自包含项目，从三环境六框架并排对照的入门项目，到 LaTeX OCR、水彩生成、地理定位、数据分析任务、多语言 OCR/ASR、模拟调度、数学证明、逆合成规划、图形设计重建等，各自提供环境源码、notebook、训练脚本与已发布的模型/数据集。核心机制是可验证或模型评分的奖励、OpenEnv 服务器托管环境、HF Jobs/Slurm 运行训练，宣称无需自有 GPU 即可一条命令复现。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 同一环境在 openenv/ors/nemo_gym/verifiers/skyrl_gym/gem 六框架并排实现（18 个实现、8 个已部署）
-- 每个编号项目自含环境、notebook、结果与 README，索引由 project.yaml 自动生成
-- SmolDataEnvs 提供 5,394 条经沙箱验证的数据分析任务与 4,677 条 SFT 轨迹
-- 训练脚本支持 HF Jobs 与 Slurm，可在单命令启动的 GPU 上复现
+- 11 个端到端 RL 环境项目，含环境源码、notebook 与训练结果
+- 项目 00 以同一环境六种框架实现并排对照
+- 环境/数据集/模型发布在 Hugging Face Hub，可一条命令启动训练
+- 奖励形式覆盖可验证比较、Lean 内核校验、偏好模型与 VLM 评分
 
 ## 适用场景
 
-- 对比不同 RL 环境框架在实现同一环境时的写法差异
-- 按教程训练 VLM 读取数学图像生成 LaTeX 并复现训练曲线
-- 获取经沙箱验证的数据分析 RL 任务集用于训练与评测
-- 为模拟类场景（港口调度、航空运营）查找带评测卡的环境
+- 学习不同 RL 环境框架的写法差异
+- 复现或改造针对 VLM 的 GRPO 训练流程
+- 为 agent 训练寻找带可验证奖励的现成环境
+- 在 HF Jobs/Slurm 上搭建无本地 GPU 的训练管线
 
 ## 场景标签
 
-`强化学习` `教程课程` · 领域:学习与行业
+`教程课程` `强化学习` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: The ultimate guide to RL environments
-> L21: So we're building the resource we wanted. Open source, end to end, and reproducible: how to *design* an
-> L38: |**00**|**RL Environments 101**|Three environments, six frameworks, side by side.|3|6|8|✅ stable|
+> L31: ## Projects
+> L33: Each numbered folder is a **self-contained, end-to-end project** — its own environments, notebooks,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `b2d5260fb437` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `e3b8783bd6e0` · [字段定义](../../DATASET.md)*

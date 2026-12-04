@@ -2,9 +2,9 @@
 
 ⭐ 5,317 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Kiln-AI/Kiln) · [官网](https://kiln.app) · 组织维护
 
-**AI 开发全流程工作台：评测、RAG、微调、合成数据一站式**
+**团队协作的 AI 开发全流程工作台：评测、RAG、微调、合成数据**
 
-覆盖 AI 开发完整循环的桌面应用加 Python 库：评测构建（自动生成 judge 与评测数据集）、RAG（拖拽文档导入并自动生成评测）、多层级子代理编排、零代码微调（60+ 模型，部署于 Fireworks/Together/Vertex）、合成数据生成与数据集管理。内置 MCP server，可从 Claude Code/Codex/OpenCode 等 agent 调用。本地运行，自带 API key 或用 Ollama 完全离线。桌面应用供非技术人员协作打分，MIT 协议的 Python 库负责生产部署；桌面应用为 fair-code 模式的 source-available。
+Kiln 是覆盖 AI 开发闭环的桌面应用加 MIT 许可的 Python 库：在同一任务与数据集上运行评测、提示词优化、微调、RAG、多 agent 编排与合成数据生成。桌面应用供 PM、领域专家、QA 等非工程角色评分与添加数据，并自动同步 Git；Python 库将相同任务交付到生产，可集成 Pandas/Polars。本地运行，可自带 API key 或通过 Ollama 完全离线；内置 MCP server，可从 Claude Code、Codex 等 agent 操作 Kiln。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Eval Builder 自动生成评测并对齐偏好
-- 拖拽文档创建 RAG 并自动生成 RAG 评测
-- 零代码微调 60+ 模型（Fireworks/Together/Vertex）
-- 内置 MCP server，可被外部 agent 连接操作
+- 同一数据集贯通评测、提示优化、微调、RAG、合成数据全流程
+- Eval Builder 自动生成评测集，约 10 分钟对齐偏好
+- 零代码微调 60+ 模型（Fireworks/Together/Vertex），含 serverless 部署
+- 内置 MCP server，可从 Claude Code/Codex/OpenCode 远程操作
 
 ## 适用场景
 
-- 团队协作标注数据、给模型输出打分并追踪质量回归
-- 为微调和评测快速生成合成数据
-- 用自有文档搭建带评测的 RAG
-- 在应用中构建 agent 后通过 Python 库部署到生产
+- 团队协作地为模型输出打分并构建评测集
+- 零代码微调模型并部署到生产
+- 拖拽文档快速搭建带自动评测的 RAG
+- 在笔记本中用 Python 库运行与集成 Kiln 任务
 
 ## 场景标签
 
-`模型评测` `RAG` `微调` · 领域:评测与运维
+`模型评测` `微调` `RAG` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `33e4fb0b2084` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6408f03d9df2` · [字段定义](../../DATASET.md)*

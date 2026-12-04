@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 562 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 562 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
-**开源 AI 桌面 Agent：可审批地操作文件、浏览器、收件箱与定时任务**
+**本地优先的开源 AI 代理桌面应用，执行文件/邮件/浏览等实际任务**
 
-CoWork OS 是一个面向 macOS/Windows 的开源 AI agent 桌面应用，用于让 agent 实际完成工作：处理文件与文档、操作可见浏览器、整理收件箱、运行带记忆的定时 bot，并支持 Telegram/Slack/Discord/WhatsApp 通道接入。默认「Ask for approval」档案下，工作区内自由执行，越出工作区（发送、网络、凭据、导出）需逐步审批，时间线展示每个步骤。本地优先：API key、工作区、记忆（本地 git 中的 markdown）、历史均留在本机；接入 OpenAI/Anthropic/Gemini/OpenRouter 或经 Ollama/LM Studio 运行本地模型。
+面向 macOS 与 Windows 的开源 AI agent 桌面应用，可操作文件与文档、浏览器、收件箱并运行定时机器人，通过 WhatsApp/Telegram/Slack 与其对话。核心机制是时间线展示每一步操作，默认 Ask for approval 配置下工作区内自由执行、越界操作（发送、联网、凭据、导出）需用户批准；访问配置档与硬性限制控制权限。本地优先：工作区、记忆、技能与历史保存在本机，模型经 API key、OpenRouter 登录或本地 Ollama/LM Studio 接入。另提供 cowork CLI 与 Linux headless 服务器。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ CoWork OS 是一个面向 macOS/Windows 的开源 AI agent 桌面应用，用于
 
 ## 能力要点
 
-- 时间线逐步可见 + 审批卡：每个越界动作先询问
-- 四种访问档案与硬性限制，审批后仍受限
-- 产物在聊天旁打开可编辑（表格/文档/网页/PDF）
-- 可导入 Hermes/OpenClaw/Claude Code/Cursor 的既有配置
+- 时间线逐步展示文件读取、命令与编辑，越界操作需批准
+- 本地 Ollama/LM Studio 或 OpenRouter/ChatGPT 登录/API key 多种模型接入，可随时切换
+- 记忆为本地 git 文件夹中的 markdown，可读取编辑删除
+- 支持导入 Hermes/OpenClaw/Claude Code/Cursor 的配置、技能与 MCP 服务器
 
 ## 适用场景
 
-- 让 agent 把一堆发票整理成带汇总的电子表格
-- 自动分类邮件并起草回复，发送前由我确认
-- 定时 bot 每早向 Telegram/Slack 推送摘要
-- 在本机用 Ollama 本地模型处理文件与代码任务
+- 让 agent 把一批发票整理成带合计的电子表格并就地修改
+- 邮件分类、摘要与回复草稿，发送前由我批准
+- 在可见浏览器窗口中做研究并返回带来源的报告
+- 部署定时机器人向 Telegram/Slack/Discord 发晨间摘要
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `a0a3e8a2ec0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8cd87ac0f42d` · [字段定义](../../DATASET.md)*

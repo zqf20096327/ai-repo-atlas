@@ -2,9 +2,9 @@
 
 ⭐ 4,288 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Mesh-LLM/mesh-llm) · [官网](http://meshllm.cloud/) · 组织维护
 
-**跨机器聚合 GPU/内存的分布式 LLM 推理网络**
+**把多台机器的 GPU/内存组成网格，对外暴露一个 OpenAI 兼容 API**
 
-将多台机器的 GPU 与内存池化，对外暴露统一的 OpenAI 兼容 API（端口 9337）。节点可动态加入，由 mesh 决定模型本地运行、路由到对等节点，或使用 Skippy stage splits 运行单机放不下的大模型。传输用 QUIC 端到端加密，通过 Nostr 做公开发现，支持邀请 token 加入私有 mesh；提供 web 控制台、插件系统（支付、Flash-MoE、MoA 委员会等）与 agent 工具集成命令。支持 GGUF 直接加载、模型 mesh 自动选择（model: "mesh"）。发布版覆盖 Apple Silicon/Linux/Windows 多平台及 CUDA/ROCm/Vulkan 后端。
+Mesh LLM 将跨机器的 GPU 与内存池化为一个网格，统一暴露 OpenAI 兼容 API（默认 localhost:9337/v1）。它负责节点发现、传输（QUIC/Iroh 加密）、路由、插件与 Web 控制台；模型管理、原生推理与拆分执行由其姊妹仓库 Skippy 承担。支持单机本地推理、路由到对等节点、以及超单机容量的阶段拆分执行，发布网格经 Nostr 发现或邀请令牌加入。提供安装脚本、Homebrew/系统包/便携归档安装与 just 源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 跨节点池化算力，暴露单一 OpenAI 兼容 /v1 API
-- QUIC 端到端加密传输与 Nostr 公开发现、邀请 token 准入
-- Skippy stage splits 支持单机放不下的大模型分层加载
-- 支持 72 个 P0/P1 模型家族（Qwen、Llama、DeepSeek、GLM 等）及多模态 split serving
+- 跨机器池化 GPU/内存，暴露 OpenAI 兼容 /v1 API
+- 节点间 QUIC 端到端加密传输，Nostr 公开发现与邀请令牌加入
+- Skippy 阶段拆分运行超单机容量的大模型
+- 插件机制：ds4、Flash-MoE SSD 后端、支付插件、Mixture-of-Agents 等
 
 ## 适用场景
 
-- 把家里多台机器的 GPU 拼起来跑大模型
-- 和朋友们组成私有/公开 mesh 共享推理算力
-- 通过 LN 支付插件对外提供付费推理服务
-- 给 Claude Code/Goose 等 agent 提供本地模型后端
+- 在局域网多台机器上聚合算力跑单个大模型
+- 给本地 agent（Goose/Claude Code 等）提供 OpenAI 兼容端点
+- 公开或私密共享算力，通过付费推理获取收益
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Mesh LLM pools GPUs and memory across machines and exposes the result as one
-> L15: adds peer discovery, transport, routing, plugins and the console around the
-> L122: - **Mesh routing.** Every node exposes the same `/v1` API. Requests are routed
+> L6: OpenAI-compatible API at `http://localhost:9337/v1`. Start one node, add more
+> L123: - **Mesh routing.** Every node exposes the same `/v1` API. Requests are routed
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `a3c7d63e7ba3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b7fdb25bae53` · [字段定义](../../DATASET.md)*

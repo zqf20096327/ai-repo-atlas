@@ -1,10 +1,10 @@
 # Gloriaameng/Awesome-Agent-Harness
 
-⭐ 458 · Python · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 个人维护 · 中文 README
+⭐ 458 · Python · CC-BY-4.0 · 推送 2026-12-03 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 组织维护 · 中文 README
 
-**LLM agent harness 专题综述论文与资源索引库**
+**LLM agent harness 专题综述：168 篇文献、34 系统矩阵、30 条评测条目**
 
-一篇聚焦 LLM agent harness（运行时外壳层）的综述论文的官方仓库：提出 ETCSLV 分析框架（执行、工具、上下文、状态、生命周期、评估），梳理从测试 harness、RL 环境到当代 agent 运行时的历史脉络；以同一证据编码矩阵比较 34 个系统（Claude Code、Codex、DeepSeek Harness、OpenClaw 为锚例），收录 30 条 harness 评测条目与 168 篇文献。仓库作为论文的证据索引层持续更新，含 BibTeX 引用与版本说明（v4 在库、v5 修订中）。
+《Agent Harness for Large Language Model Agents: A Survey》的官方仓库，以论文为核心：提出 ETCSLV（执行、工具、上下文、状态、生命周期、评测）分析框架，梳理从测试 harness、RL 环境到 LLM agent 运行时的历史脉络，用证据编码矩阵比较 34 个系统，并整理 168 篇文献的研究库与 30 条 harness 评测条目。仓库附资源索引，在论文版本间隔期持续维护证据基础，提供 PDF、预印本 DOI 与引用条目。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- ETCSLV 六函数分析框架（E/T/C/S/L/V）
-- 34 系统证据编码比较矩阵与 4 个锚例深析
+- 提出 ETCSLV 六组件分析框架（E/T/C/S/L/V）
+- 34 系统证据编码比较矩阵，含 4 个锚定案例
 - 168 篇文献按工程问题组织的研究库
-- 30 条 harness 直接评测基准的评估图谱
+- 30 条 harness 评测与任务环境条目
 
 ## 适用场景
 
-- 研究 agent harness 架构设计与评测方法
-- 为 agent 系统选型查找证据编码的比较矩阵
-- 引用该综述的 DOI 与 BibTeX 用于学术写作
+- 研究 agent 运行时架构时查找系统对比与文献
+- 为 harness 设计中的工具、上下文、状态管理寻找工程证据
+- 选择 harness 评测基准时参考评测地图
 
 ## 场景标签
 
-`模型评测` `精选清单` `科研工具` · 领域:评测与运维
+`Agent 框架` `模型评测` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: # Agent Harness for Large Language Model Agents: A Survey
 > L22: This is the official repository for **_Agent Harness for Large Language Model Agents: A Survey_**. The paper is the
+> L48: 2. **A shared architectural lens.** **ETCSLV** organizes recurring harness functions into execution, tools, context
 > L71: |What evidence supports each engineering problem?|5. Research Library|168 papers, specifications, architecture note
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d7dd434589a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `992aa50264a5` · [字段定义](../../DATASET.md)*

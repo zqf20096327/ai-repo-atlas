@@ -2,9 +2,9 @@
 
 ⭐ 1,302 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
-**把 Google AI Studio 网页协议反代成 OpenAI/Anthropic/Gemini 兼容 API 的代理服务**
+**把 Google AI Studio 网页反代为 OpenAI/Anthropic/Gemini 兼容 API**
 
-基于 Go 的代理服务，将 Google AI Studio 的 Playground 生成与 Build 对话通道转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容接口，供 Claude Code、Codex 等 Agent 客户端与各类前端调用。关键机制：多账户轮询高并发、SpiderMonkey/Camoufox 双 WAA proof 后端、实时模型目录发现与路由、网页管理界面（账户/用量/日志/配置）。限制：需登录 Google 账户，Build 通道上游已停用默认关闭，-build 模型请求带系统提示词注入。
+基于 Go 的代理服务，将 Google AI Studio 网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容接口。每个账户经 Playground 或 Build 通道生成，支持多账户轮询与权益识别；WAA proof 默认由进程内 SpiderMonkey 生成，可切换 Camoufox 后端。提供网页管理界面管理账户、用量、日志与模型，另有 Windows/macOS/Linux 桌面版、Release 包、源码构建与 Docker 四种部署方式。使用需登录 Google 账户，Build 通道模型带系统提示词注入且账户曾被上游限制。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四套协议兼容：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
-- 多账户权益识别与轮询，实时模型目录发现（含隐藏模型探测）
-- SpiderMonkey（无浏览器）与 Camoufox 双 WAA 后端，反指纹检测
-- 支持函数调用、TTS、图片/视频生成、Deep Research、Live WebSocket
+- 四套 API 协议兼容：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
+- 多账户高并发：识别 Free/Pro/Ultra/Plus 权益，按实时模型目录轮询
+- 支持函数调用、TTS、Nano Banana 图片生成、Gemini Omni 视频生成与 Deep Research
+- 网页管理界面与桌面版，支持七种界面语言
 
 ## 适用场景
 
-- 给 Claude Code、Codex 等 Agent 客户端接入 AI Studio 模型
-- 为 SillyTavern 等前端提供 OpenAI 兼容接口
-- 在本地网页界面管理多个 Google 账户的用量与额度
+- 把 AI Studio 账户的模型接入 OpenAI/Anthropic 兼容客户端使用
+- 为 Claude Code、Codex 等 Agent 客户端配置本地 Base URL
+- 在 Cherry Studio 等前端中通过本地 API 调用 Gemini 模型
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `44e0960c15d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ee1d7fe92c6f` · [字段定义](../../DATASET.md)*

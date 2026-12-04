@@ -2,9 +2,9 @@
 
 ⭐ 4,533 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
-**多模型交叉审查的 Claude Code 插件：出货前暴露模型分歧**
+**给 Claude Code 用户在同一任务上获取多模型意见的插件**
 
-以 Claude Code 插件形式安装的多模型编排工具，可在 Codex CLI、Cursor（经 MCP）、OpenCode、Factory Droid 等宿主中运行。接入最多 12 个外部模型提供方，对研究、设计、编码任务并行获取多模型意见，以 75% 共识门标记分歧。内置 31 个角色化 persona、56 个斜杠命令、64 个技能模块；默认休眠，仅经显式 /octo:* 调用。零外部提供方即可启动，仅支持 Linux/macOS，Windows 需 WSL 或 SSH。
+以 Claude Code 插件形式运行的多模型工作流编排工具：在内置 Claude Code 之外接入十二个外部提供方（Codex、Copilot、Qwen、Ollama、OpenRouter 等），通过 /octo:* 命令显式触发升级路径，用 75% 共识门在发布前标记模型间分歧。默认休眠，不拦截普通提示。提供 31 个角色 persona、56 个命令、64 个技能模块，支持会话间持久记忆与自主执行全流程的 Dark Factory 模式。要求 Claude Code v2.1.14+，支持 Linux/macOS，Windows 需经 WSL。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 最多 12 个外部提供方集成，75% 共识门标记多模型分歧
-- 31 个 persona、56 个命令、64 个技能模块，按工作流显式选用
-- Dark Factory 模式从规格自主运行研究到交付全流程
-- 集成 claude-mem/agentmemory/deja-vu 实现跨会话记忆
+- 接入十二个外部提供方，每个提供方检测到即可用
+- 75% 共识门在多模型意见分歧时标记
+- 31 persona / 56 命令 / 64 技能的显式调用体系
+- 支持 Claude Code、Codex CLI、Cursor（MCP）、OpenCode、Factory Droid 多宿主安装
 
 ## 适用场景
 
-- 出货前让多个模型交叉审查代码与设计并暴露分歧
-- 在 Claude Code/Codex/Cursor 中运行多 LLM 对抗式评审
-- 按任务选择架构、调试、TDD 等专项工作流
+- 在代码合入前用多个模型做对抗式审查
+- 研究或设计任务需要多模型意见交叉验证
+- 已有多种 AI 订阅或本地模型想统一编排使用
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Every AI model has blind spots. Claude Octopus supports twelve external provider integrations — Codex, Antigravity C
-> L25: 🐙 **31 specialized personas** (role-specific AI agents like security-auditor, backend-architect), **56 commands** (
+> L17: 🐙 **Research, build, review, and ship — with twelve external providers checking the host's work.** Claude-native ha
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `1d165f79b5a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f7ad80e22926` · [字段定义](../../DATASET.md)*

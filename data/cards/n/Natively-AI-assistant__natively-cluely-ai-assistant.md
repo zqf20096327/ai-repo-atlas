@@ -2,9 +2,9 @@
 
 ⭐ 3,437 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://natively.software) · 组织维护
 
-**面试/会议 AI 助手：实时转录并现场生成应答**
+**开源本地会议与面试 AI 助手，实时转录并生成回答**
 
-面向会议与面试场景的桌面 AI 助手，提供实时转录（本地 Whisper/Moonshine/Parakeet ONNX 模型与 Apple Speech）、滚动上下文、屏幕截图分析、自动应答、本地 RAG 记忆与 9 种内置场景模式。支持自带 API key、本地 Ollama 模型或付费内置方案，数据存储在本机。提供 stealth 隐藏模式。macOS 与 Windows 提供 Homebrew 与安装包分发，含付费计划与个人免费使用条款。
+Source-available 的桌面应用（macOS 12+、Windows 10/11），覆盖会议与面试场景：实时转录（本地 ONNX Whisper/Moonshine/Parakeet STT 与 Apple Speech）、滚动上下文与本地 SQLite RAG 记忆、屏幕截图分析、9 种内置模式（技术面试/销售/讲座等）、隐形模式（对屏幕共享隐藏）、笔记面板与连接器导出（Gmail/Slack/Notion 等）。开箱内置免费试用与付费计划，也可自带 API key 或本地 Ollama 离线运行。README 宣称对标 Cluely、Final Round AI 等付费产品。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地 on-device 语音转写：Moonshine/Whisper/Parakeet 等 ONNX 模型，CoreML/Metal/DirectML 加速
-- 系统音频与麦克风双通道转录，支持 25 种语言
-- 本地 RAG 记忆（SQLite 向量检索）与自选 embeddings/rerankers
-- 9 种内置场景模式及自定义 overlay 按钮
+- 本地端 STT：ONNX 模型（Moonshine/Whisper/distil/Parakeet，25 语言），CoreML/Metal/DirectML 硬件加速
+- 本地 RAG 记忆：SQLite 向量搜索历史会议，嵌入与重排模型可自选
+- 9 种内置模式（persona）与自定义 overlay 按钮
+- 隐形模式：对屏幕共享、Dock、任务栏隐藏进程
 
 ## 适用场景
 
-- 面试时实时获取应答与系统设计图示
-- 会议中生成纪要、待办清单与追问
-- 课上或研讨会录制并做基于文件的问答
-- 本地离线环境下完成会议转录与问答
+- 面试时实时获取回答与系统设计图示
+- 会议实时转录并生成 AI 笔记与待办清单
+- 完全离线使用本地模型记录与问答
+- 课后讲座录制与文件内问答（Seminar 模式）
 
 ## 场景标签
 
-`AI 助手` `RAG` `语音识别` · 领域:对话与助手
+`AI 助手` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: # Natively — AI Interview Copilot & Meeting Assistant
 > L103: - **Local Whisper STT (On-Device):** 100% on-device speech-to-text using optimized ONNX models (Moonshine-tiny, Mo
+> L118: - **Local RAG Memory:** We embed your meetings locally using SQLite vector search so you can ask, "What did John s
 > L122: - **Fully Offline, If You Want It:** Rather nothing left your machine? Run Natively 100% offline with local Ollama
 
 ## 星数曲线
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `1e6b1e3a60f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `18991f7b1fe1` · [字段定义](../../DATASET.md)*

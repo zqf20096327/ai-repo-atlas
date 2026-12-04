@@ -2,9 +2,9 @@
 
 ⭐ 1,101 · JavaScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vllm-project/recipes) · [官网](https://recipes.vllm.ai) · 组织维护
 
-**vLLM 运行配方聚合站：按模型×硬件×任务给出运行指引**
+**为开发者提供在各硬件上运行 vLLM 模型的社区配方集**
 
-vLLM 官方生态的社区维护配方仓库，回答「如何在硬件 Y 上为任务 Z 运行模型 X」：聚合 DeepSeek、Qwen、GLM、Llama、Kimi、Ernie 等 20+ 组织的模型运行配方。每个配方为结构化 YAML 文件，存于最了解该模型的上游仓库，本仓库作为渲染器合并各来源，构建 recipes.vllm.ai 网站与 JSON API；overlay 机制按硬件品牌限制来源可添加的内容。维护方面，sources.lock.json 锁定每个远程来源的 commit，每 20 分钟自动校验更新，失败时回滚到上一个可用 commit 并自动开 issue。
+社区维护的 vLLM 运行配方仓库，回答"如何在硬件 Y 上为任务 Z 运行模型 X"。每个配方为结构化 YAML 文件，存放在最了解该模型的项目仓库中，本仓库作为渲染器聚合各来源（vllm、vllm-omni、vllm-metal、vllm-ascend），构建 recipes.vllm.ai 网站与 JSON API。通过 sources.yaml 声明来源渠道、sources.lock.json 锁定提交保证可复现构建，每 20 分钟自动检查更新并校验。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM 官方生态的社区维护配方仓库，回答「如何在硬件 Y 上为
 
 ## 能力要点
 
-- 聚合 20+ 模型组织的 vLLM 运行配方（DeepSeek/Qwen/GLM/Kimi/Ernie 等）
-- 配方为结构化 YAML，本仓库渲染为 recipes.vllm.ai 网站与 JSON API
-- sources.lock.json 锁定来源 commit，每 20 分钟自动校验更新，失败回滚并自动开 issue
-- 每个配方页带 Edit recipe 链接，JSON 携带 source 字段可溯源到 YAML
+- 配方以 models/<hf_org>/<hf_repo>.yaml 结构化 YAML 维护
+- 聚合 vllm/vllm-omni/vllm-metal/vllm-ascend 多个来源仓库并渲染为站点与 JSON API
+- sources.lock.json 锁定提交、每 20 分钟自动同步与校验，构建可复现
+- overlay 机制仅允许添加键，不能改变 NVIDIA/AMD 命令的渲染结果
 
 ## 适用场景
 
-- 查询某个模型在指定硬件上运行 vLLM 的命令与配置
-- 通过 JSON API 程序化获取 vLLM 配方数据
-- 为自家模型提交或维护 vLLM 运行配方
+- 查询某个模型在特定硬件上用 vLLM 运行的推荐配置
+- 为自家模型提交 vLLM 运行配方
+- 追溯某条运行命令对应的 YAML 来源与提交
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `78db34d4725b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f38949a2e8e6` · [字段定义](../../DATASET.md)*

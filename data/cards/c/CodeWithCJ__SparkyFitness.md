@@ -2,9 +2,9 @@
 
 ⭐ 6,925 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) · [官网](https://codewithcj.github.io/SparkyFitness/) · 个人维护
 
-**自托管家庭健康追踪平台，可选 AI 聊天记录饮食与运动**
+**自托管家庭健康追踪平台，AI 聊天记录饮食与运动**
 
-自托管的健身与健康追踪平台，由后端服务、Web 前端、iOS/Android 原生应用及 Apple Watch/Wear OS 伴侣应用组成，数据存储在用户自有基础设施上。功能覆盖营养、运动、饮水、睡眠、禁食、情绪与身体指标追踪，支持多用户与家庭共享、OIDC/TOTP/Passkey 认证，并接入多种可穿戴平台与食物营养数据库。提供可选的 SparkyAI 聊天界面（Beta），通过 BYOK 或本地模型记录数据与查看进度。README 声明其为 source-available 而非开源，许可证禁止商用。
+自托管的健康追踪平台，由后端服务、Web 前端、iOS/Android 原生应用及 Apple Watch/Wear OS 伴侣应用组成，在用户自有基础设施上存储健康数据。核心覆盖营养、运动、饮水、睡眠、禁食、情绪与身体测量追踪，支持多用户档案与家庭共享、OIDC/TOTP/Passkey 登录，并与 Apple Health、Garmin、Fitbit 等 8+ 平台及 13 个食物数据库同步。SparkyAI 提供对话式记录与拍照识别餐食，属可选 Beta 功能，需自带 API key 或本地模型。许可为 source-available，非商业许可，商用需授权。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自托管架构：后端 + Web 前端 + 移动应用 + 手表伴侣应用
-- 接入 10+ 可穿戴/健康平台与 12+ 食物营养数据库
-- SparkyAI 支持 BYOK 与本地模型（Ollama、OpenAI 兼容端点）
-- 多用户配置与家庭细粒度权限共享
+- 自托管架构：后端 API + Web 前端 + 移动端与手表伴侣应用
+- 对接 Apple Health、Garmin、Fitbit、Oura 等 8+ 可穿戴与健康平台
+- 接入 13 个食物营养数据库（Open Food Facts、USDA 等）
+- SparkyAI 支持对话记录与食物图片自动记录（BYOK/本地模型，Beta）
 
 ## 适用场景
 
-- 在自有服务器上记录全家人的饮食与运动数据
-- 将手表、体重秤等设备数据汇总到一个平台
-- 通过对话或拍照自动记录一餐
+- 家庭多人共用一套系统追踪饮食、运动与健康指标
+- 在没有第三方服务依赖的前提下管理自己的健康数据
+- 通过聊天或拍照快速记录一餐的摄入情况
 
 ## 场景标签
 
- · 领域:健康/健身追踪
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L24: A self-hosted, privacy-first alternative to MyFitnessPal, Flo, Hevy, Shotsy & more. Track nutrition, exercise, body
-> L133: ## Optional AI Features (Beta)
-> L146: Note: AI features are completely optional.
+> L137: SparkyAI provides a conversational interface for logging data and reviewing progress.
+> L148: Note: AI features are completely optional.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `34d7b4acdd33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `53c8ceabf65a` · [字段定义](../../DATASET.md)*

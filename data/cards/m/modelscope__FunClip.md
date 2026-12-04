@@ -2,9 +2,9 @@
 
 ⭐ 6,668 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
 
-**给内容创作者：本地视频转录、字幕生成与 LLM 辅助切片工具**
+**本地视频转写与字幕烧录剪辑工具，支持 LLM 选段**
 
-FunClip 是本地部署的自动化视频切片工具，基于 FunASR Paraformer 系列模型对视频做语音识别，用户从识别结果中选取文本片段或说话人，点击切片获得对应视频段，并输出整段与目标段 SRT 字幕。集成 SeACo-Paraformer 热词定制与 CAM++ 说话人识别；LLM 辅助切片通过可选网关配置 API key 使用。以 Gradio 提供本地网页界面，也可部署在服务器浏览器访问，另支持命令行与 Modelscope/HuggingFace Space 在线体验；模型权重在启动时单独下载，源码包不含。
+FunClip 是全开源、本地部署的自动化视频剪辑工具：先用 FunASR Paraformer 系列模型对视频做语音识别，用户从识别结果中选取文本片段或说话人 ID，点击裁剪得到对应视频片段，可同时输出完整视频与目标片段的 SRT 字幕并将字幕烧录进视频。集成 SeACo-Paraformer 热词定制与 CAM++ 说话人识别；可选接入 LLM 网关或 TwelveLabs Pegasus 做基于内容的选段。通过 Gradio 界面运行，也可部署到服务器经浏览器访问；另提供 Modelscope 与 HuggingFace Space 在线体验。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FunClip 是本地部署的自动化视频切片工具，基于 FunASR Paraformer
 
 ## 能力要点
 
-- Paraformer-Large 中文语音识别并一体化预测时间戳
-- SeACo-Paraformer 热词定制与 CAM++ 说话人识别切片
-- 多段自由切片并自动输出全片与目标段 SRT 字幕
-- 可选 MOSS（vLLM 后端）与 TwelveLabs Pegasus 视频理解模型路径
+- 基于 FunASR Paraformer 的语音识别与时间戳预测，支持中文与英文模型
+- SeACo-Paraformer 热词定制提升实体词识别
+- CAM++ 说话人识别，可按说话人 ID 裁剪片段
+- 可选 LLM 网关（OrcaRouter/Cheaper Inference）与 TwelveLabs Pegasus 辅助选段
 
 ## 适用场景
 
-- 上传视频后按文本片段或说话人剪出片段并生成字幕
-- 为中文视频做带时间戳的语音转录
-- 用热词定制提升人名、实体词的识别结果
-- 在服务器上部署 Gradio 服务供浏览器访问
+- 从长视频中按台词文本快速剪出片段并烧录字幕
+- 按说话人裁剪特定人物的发言片段
+- 用热词定制提升含专有名词视频的识别质量
+- 想尝试 LLM 根据转写内容自动选取高光片段
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ FunClip 是本地部署的自动化视频切片工具，基于 FunASR Paraformer
 ## 证据(README 行号)
 
 > L16: **FunClip** is a fully open-source, locally deployed automated video clipping tool. It leverages Alibaba TONGYI spe
-> L20: - 🔥Try AI clipping using LLM in FunClip now.
-> L24: - The functionalities are realized through Gradio interaction, offering simple installation and ease of use. It can
+> L21: - FunClip integrates Alibaba's open-source industrial-grade model Paraformer-Large, which is one of the best-perfor
+> L115: Besides the transcript-based LLMs above, FunClip can route LLM-assisted clipping through OrcaRouter, an OpenAI-com
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `2057e572c0c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `212c64986c0e` · [字段定义](../../DATASET.md)*

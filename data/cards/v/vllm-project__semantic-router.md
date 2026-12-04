@@ -2,9 +2,9 @@
 
 ⭐ 6,616 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vllm-project/semantic-router) · [官网](https://vllm-sr.ai) · 组织维护
 
-**给 agent 多模型调用提供可编程路由决策层**
+**为多模型智能体提供统一 API 的可编程路由决策层**
 
-vLLM Semantic Router 定位为模型与算力之上的可编程决策层：为 agent harness 提供统一 API，按用户策略为每次调用选择或组合多个模型，并在本地、私有与云等已配置后端之间路由；支持按质量、延迟、成本设置优先级，约束调用保持在批准的位置。项目随附 Decision/Vela 系列路由模型与白皮书、论文，通过安装脚本或 pip/uv 安装，并提供浏览器内在线试用（System Duo）。
+vLLM Semantic Router 定位为模型与算力之上的可编程决策层：为 agent harness 提供单一 API，按用户策略在多个已配置后端（本地、私有、云端）之间选择或组合模型，支持按质量、延迟、成本设置优先级，并可将调用限制在指定位置。harness 保留 agent 循环、工具与任务状态，Router 负责后端选择。安装提供 shell 脚本与 pip/uv 途径，另有浏览器内运行的 System Duo 在线试用与 Recipe Lab 用于构建路由配方和评估。项目还发布 Decision/Vela 系列路由模型，并有论文、白皮书与博客记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM Semantic Router 定位为模型与算力之上的可编程决策层：为 a
 
 ## 能力要点
 
-- 单一 API 路由多个模型，支持选择与组合（mixture-of-models）
-- 按策略在本地、私有、云后端间路由并约束调用位置
-- 随附 Decision、Vela 系列开放路由模型
-- 提供幻觉检测（LettuceDetect v2）作为 vLLM endpoint
+- 单一 API 接入多个模型后端，按策略选择或组合模型
+- 跨本地、私有、云端算力的后端路由，可限定调用位置
+- 支持质量、延迟、成本优先级配置
+- 发布 Decision/Vela 系列开放路由模型与 Recipe Lab 评估工具
 
 ## 适用场景
 
-- agent 应用接入多个模型并按任务自动选择或组合
-- 按质量、延迟、成本优先级控制模型调用
-- 将推理调用限制在私有或合规的算力位置
+- 智能体应用需在多个模型间按任务动态路由
+- 需要按延迟/成本/质量策略调度推理后端
+- 企业需将模型调用限制在指定部署位置
 
 ## 场景标签
 
@@ -37,6 +37,7 @@ vLLM Semantic Router 定位为模型与算力之上的可编程决策层：为 a
 
 ## 证据(README 行号)
 
+> L3:  An open, programmable decision layer for models and compute.
 > L29: Give your agent harness one API for many models. vLLM Semantic Router selects or combines models for each call, gui
 > L31: Your harness keeps the agent loop, tools, and task state. The Router chooses among configured backends across local
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `1aea47a48b54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `487b08b4ee20` · [字段定义](../../DATASET.md)*

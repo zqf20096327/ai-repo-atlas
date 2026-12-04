@@ -2,9 +2,9 @@
 
 ⭐ 474 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/runpod-workers/worker-vllm) · 组织维护
 
-**RunPod 无服务器端点的 vLLM 部署模板，OpenAI 兼容**
+**在 RunPod Serverless 上以 vLLM 部署 OpenAI 兼容 LLM 端点的 worker 模板**
 
-RunPod 平台的 LLM 无服务器端点 worker 模板：基于官方 vLLM OpenAI 镜像构建，提供三种部署方式（预构建 Docker 镜像、把模型烘焙进镜像、直接用官方 vLLM 镜像做负载均衡）。通过环境变量映射为 vllm serve CLI 参数进行配置，支持 config.yaml 与 VLLM_EXTRA_ARGS 透传；可识别模型不适合 GPU 等启动失败原因，保持在线并向任务返回错误与修复建议。API 层 OpenAI 兼容，改 3 行即可接入现有代码。限定在 RunPod 平台使用。
+面向 RunPod Serverless 平台的 LLM 推理 worker 模板，基于 vLLM 推理引擎，提供三种部署路径：使用预构建 Docker 镜像部署任意模型、将模型烘焙进镜像构建、或直接部署官方 vLLM 镜像做负载均衡端点。配置通过环境变量或 config.yaml 传入，env 变量名映射为 vllm serve CLI 参数；提供 OpenAI 兼容 API（Chat Completions/Models/Responses/Messages 路由，含流式）。启动失败时向任务返回错误原因而非无限重启，任务在模型加载期间保持排队。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ RunPod 平台的 LLM 无服务器端点 worker 模板：基于官方 vLLM OpenAI
 
 ## 能力要点
 
-- 环境变量自动映射为 vllm serve CLI 参数，支持 config.yaml 与 VLLM_EXTRA_ARGS 透传
-- OpenAI API 兼容，现有代码改 3 行即可接入
-- 识别启动失败原因（模型放不下 GPU 等）并以错误消息回应队列任务
-- 预构建镜像与烘焙模型进镜像两种 Docker 部署途径
+- 环境变量自动映射为 vllm serve CLI 参数，支持任意引擎参数透传
+- OpenAI API 兼容，改动 3 行即可接入现有 OpenAI 代码库
+- 启动失败分类处理：可识别错误返回原因与修复建议，保持 worker 在线
+- 支持 AWQ/GPTQ/bitsandbytes 量化与张量并行配置
 
 ## 适用场景
 
-- 在 RunPod 无服务器端点上按请求部署 Hugging Face 上的 LLM
-- 将现有 OpenAI SDK 代码切换到自部署的 vLLM 端点
-- 使用 AWQ/GPTQ 等量化方法部署大上下文模型
+- 在 RunPod Serverless 上按需部署 Hugging Face 模型推理端点
+- 用现有 OpenAI SDK 代码库无缝切换到自有部署的模型
+- 将模型烘焙进 Docker 镜像实现自包含部署
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Deploy OpenAI-Compatible Blazing-Fast LLM Endpoints powered by the vLLM Inference Engine on Runpod Serverless with j
-> L43: **Pass any vLLM engine arg** as an environment variable: the worker translates env vars into `vllm serve` CLI flags
-> L187: The vLLM Worker is fully compatible with OpenAI's API, and you can use it with any OpenAI Codebase by changing onl
+> L189: The vLLM Worker is fully compatible with OpenAI's API, and you can use it with any OpenAI Codebase by changing onl
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `b2e3325b7358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e1081f6c2e61` · [字段定义](../../DATASET.md)*

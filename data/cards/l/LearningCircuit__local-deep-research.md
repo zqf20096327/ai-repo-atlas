@@ -2,9 +2,9 @@
 
 ⭐ 9,727 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
 
-**本地运行的 AI 研究助手：多引擎搜索并生成带引用的报告**
+**本地运行的 AI 深度研究助手：多 LLM+多搜索引擎生成带引用报告**
 
-一个可本地部署的 AI 研究助手（LDR）：接收复杂问题后自动执行多轮检索（网页、arXiv、PubMed、Semantic Scholar、本地文档），综合为带引用的研究报告。提供 LangGraph agent 策略与快速 pipeline 两种研究模式，支持将检索到的来源下载进加密资料库做索引与检索。数据按用户隔离存于 SQLCipher/AES-256 加密数据库，API key 也加密存放。支持 Docker、Docker Compose 与 pip 三种安装方式；需要 AVX 能力 CPU（2011 年后 x86-64），ARM64 完整支持，Windows PDF 导出需 Pango。
+以 Web UI 运行的研究助手：用户提出复杂问题后，系统自动检索网络、学术论文与本地文档，综合生成带引用的研究报告；提供 LangGraph Agent 策略，由 LLM 自主决定检索路径与引擎切换。检索到的来源可下载至 SQLCipher 加密的个人资料库，索引嵌入后可与实时网络联合查询。安装支持 Docker、Docker Compose 与 pip，跨 Windows/macOS/Linux，API 密钥与数据按用户隔离加密存储，并提供 egress 范围控制限制流量去向。依赖外部 Ollama 或 OpenAI 兼容端点与 SearXNG。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 LLM + 10+ 搜索引擎的 agentic 深度研究，输出带引用报告
-- 每用户独立的 SQLCipher AES-256 加密数据库，密码不落盘
-- egress 范围控制（Adaptive/Public/Private/Strict/Unprotected）限制流量去向
-- 研究来源可下载进加密资料库，建立可检索的个人知识库
+- 多 LLM 与 10+ 搜索引擎（arXiv、PubMed、私有文档）自动研究并生成带引用报告
+- SQLCipher AES-256 每用户加密数据库，密码不落盘
+- egress 范围控制（Adaptive/Public/Private/Strict/Unprotected）与 SSRF 检查
+- LangGraph Agent 策略自主选择搜索引擎与综合时机
 
 ## 适用场景
 
-- 本地隐私环境下做文献与网页的深度研究
-- 将论文与文档沉淀为可检索的私人知识库
-- 自托管服务器上搭建多用户研究助手
+- 在本地硬件上做隐私优先的深度文献与网络调研
+- 把检索到的论文和网页沉淀为可搜索的个人知识库
+- 自托管环境下限制 AI 研究流量的出站范围
 
 ## 场景标签
 
-`RAG` `科研工具` `知识库管理` · 领域:知识与检索
+`RAG` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L28: **AI-powered research assistant for deep, agentic research**
-> L30: *Performs deep, agentic research using multiple LLMs and search engines with proper citations*
-> L88: You ask a complex question. Local Deep Research (LDR):
+> L25: **AI-powered research assistant for deep, agentic research**
+> L37: AI research assistant you control. Run locally for privacy, use any LLM and build your own searchable knowledge bas
+> L88: - Synthesizes everything into a report with proper citations
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3730048d2fb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1eedeb5b08f0` · [字段定义](../../DATASET.md)*

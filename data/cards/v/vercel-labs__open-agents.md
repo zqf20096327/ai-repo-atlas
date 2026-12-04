@@ -2,9 +2,9 @@
 
 ⭐ 5,925 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/vercel-labs/open-agents) · [官网](https://open-agents.dev) · 组织维护
 
-**在 Vercel 上构建后台编码 agent 的开源参考应用模板**
+**云端后台编码 agent 模板，已迁移至 eve 框架**
 
-三层架构（Web → agent workflow → 沙箱 VM）的参考应用：Web 层负责认证、会话与流式聊天 UI，agent 以 Vercel Workflow SDK 持久化工作流运行（可断点恢复），沙箱提供文件系统、shell、git 与预览端口；agent 与沙箱分离运行，通过工具调用交互。支持仓库克隆、自动 commit/push/PR 创建、会话只读分享，可选 ElevenLabs 语音转录。面向开发者 fork 后自行部署与改造，需配置 Vercel OAuth、GitHub App 等环境变量。
+Vercel 开源的云端后台编码 agent 模板，展示如何在 Vercel 云端运行编码 agent：在 Slack/GitHub 中触发、在隔离沙箱中执行代码、自动提交并开启 PR。该项目已迁移至 eve 框架，README 将原有能力对应到 eve 的三套模板（编码 agent、Slack 知识助手、issue 转 PR 工厂），新用户被引导用 npx 命令初始化 eve 项目；本仓库仅保留 open-agents.dev 站点源码，旧版本可查阅指定 commit。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- agent 与沙箱分离：agent 在 VM 外通过工具（文件/搜索/shell）操作执行环境
-- Workflow SDK 支撑的多步持久化执行，支持流式、取消与重连恢复
-- 沙箱支持快照恢复、闲置休眠、克隆仓库与分支作业
-- 成功运行后可选自动 commit、push 与 PR 创建
+- 提供 Slack/GitHub 触发、沙箱执行、自动开 PR 的云端编码 agent 能力对应表
+- 会话在 Vercel Workflows 上持久化，模型经 AI Gateway 路由
+- npx eve init 一条命令初始化新 agent 项目
+- 仓库保留原站点源码与旧版 commit 引用
 
 ## 适用场景
 
-- 部署一个自己的云端后台编码 agent，从对话直接产出代码变更
-- fork 并改造该模板，构建自定义 agent 应用
-- 研究 agent-沙箱分离架构的参考实现
+- 在云端运行后台编码 agent 处理 bug 与代码审查
+- 从 GitHub issue 自动生成待审查的草稿 PR
+- 为团队搭建带引用出处的 Slack 知识助手
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `代码审查` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: Open Agents is an open-source reference app for building and running background coding agents on Vercel. It includes
-> L7: The repo is meant to be forked and adapted, not treated as a black box.
-> L18: - The agent runs as a durable workflow on Vercel.
+> L3: Open Agents showed how to run background coding agents in the cloud on Vercel. That work continues in **eve**, Verce
+> L29: |Multi-model access|Models route through AI Gateway|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `8ba549eb372c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8dcece0a5bb9` · [字段定义](../../DATASET.md)*

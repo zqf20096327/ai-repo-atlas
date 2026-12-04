@@ -1,16 +1,16 @@
 # nejib1/Free-LLM
 
-⭐ 1,222 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
+⭐ 1,222 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
 
-**免费 LLM API 目录与本地路由：聚合 75 家免费渠道给开发者**
+**为开发者聚合 75 家免费 LLM API 并提供带故障转移的本地路由**
 
-以每日更新的免费 LLM API 目录为主体：按注册门槛（无卡/邮箱/手机号）与速率限制整理 75 家服务商、450+ 免费模型，记录免费档位变动历史，并以 JSON 数据源、Agent Skill 与 15 个框架接入模板发布。附带 Free-LLM Router：npm 全局安装后在本机提供 OpenAI/Anthropic 兼容单一端点，聚合多个免费 key 并在配额耗尽时故障转移，支持为 Claude Code/Codex/Cursor 等生成配置。数据每晚从 free-llm.com 数据库重建，各服务商每日验证。
+从 free-llm.com 数据库每晚重建的免费 LLM API 清单：覆盖 75 家提供商、450+ 免费模型，标注是否需要信用卡/手机号/邮箱及速率限制，并每日验证可用性。附带 Free-LLM Router：本机 npm 安装后暴露一个 OpenAI/Anthropic 兼容端点，堆叠多个免费 key，配额耗尽时切换到下一家；密钥加密存储、无遥测。另提供 JSON 数据源、Agent Skill 与 Claude Code/Codex/Cursor/OpenCode 的接入指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 75 家服务商、450+ 免费模型的目录，标注注册要求与速率限制，每日验证
-- 免费档位变动日志（新增/失效记录）与 STATUS 每日测试页
-- Free-LLM Router：单一 OpenAI/Anthropic 兼容本地端点，多 key 故障转移，key 加密存储无遥测
-- JSON 数据源 + Claude Agent Skill + 15 个框架启动模板
+- 75 家免费提供商清单，标注注册门槛（无卡/邮箱/手机号）与速率限制
+- 每日对照各提供商定价页/文档验证，夜间重建表格
+- Free-LLM Router：单一 OpenAI/Anthropic 兼容本地端点，多 key 故障转移
+- JSON feed、Agent Skill 及 15 个框架的接入示例
 
 ## 适用场景
 
-- 为个人项目寻找无需信用卡的免费模型 API 并比较限额
-- 把 Claude Code/Cursor 等编码代理切换到免费模型上运行
-- 在免费配额之间自动故障转移，避免 429 限流中断
-- 以 JSON 订阅方式在自己的工具中消费免费模型数据
+- 为个人项目找到无需信用卡的免费模型 API
+- 把 Claude Code/Cursor 等编码代理接到免费模型上
+- 多个免费额度通过路由器聚合避免限流
+- 需要本地私有无限制使用时选本地工具方案
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L19: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
 > L24: - 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
-> L91: ## ⚡ Free-LLM Router: many small free plans, one big one
+> L93: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
+> L96: npm install -g github:nejib1/Free-LLM   # installs the `free-llm` command
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `90cbd5d9b6f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `a08f668b6c4a` · [字段定义](../../DATASET.md)*

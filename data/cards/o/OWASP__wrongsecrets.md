@@ -2,9 +2,9 @@
 
 ⭐ 1,482 · HTML · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
 
-**面向开发者的密钥存储错误用法挑战游戏与安全训练应用**
+**面向安全从业者的密钥泄露攻防练习应用（70+ 挑战）**
 
-OWASP 旗下的密钥安全教学游戏：仓库内置故意暴露的代码与配置文件，将真实与伪造的密钥隐藏其中，参与者通过工具与技术逐题破解挑战，从而识别常见的密钥管理错误并反思自身策略。挑战按部署层级组织：Docker 基础题、Kubernetes/Minikube 题、AWS/GCP/Azure 云题，可定制题目集用于 CTF 与培训；支持 Heroku/Render/Railway/Fly/Vercel 托管部署，8090 端口提供 MCP server 供挑战 60 使用。
+OWASP 旗下的密钥管理教学游戏：仓库内含故意不安全存放的代码与配置文件，用户通过工具与技术解出隐藏的密钥挑战，覆盖 Docker、Kubernetes/Minikube、AWS/GCP/Azure 云环境及 Vault、Keepass 等场景。提供 Heroku 在线演示、单容器 Docker 本地运行、Minikube 脚本与自建 K8s 等多种部署路径，支持可自定义挑战集的 CTF 模式与 workshop 用途。部分挑战涉及 MCP 服务器（端口 8090）与 Google Service Account 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OWASP 旗下的密钥安全教学游戏：仓库内置故意暴露的代码与�
 
 ## 能力要点
 
-- 内嵌故意漏洞的代码与配置，挑战形式覆盖 70+ 道题
-- 分层部署路径：Docker、Kubernetes/Minikube、云（AWS/GCP/Azure）
-- 可定制挑战集用于 workshop 与 CTF
-- 8090 端口提供 MCP server（挑战 60 需要）
+- 70+ 密钥泄露挑战，覆盖代码、配置、容器、云部署多层
+- Docker 单容器即可本地运行（no-vault 镜像，端口 8080/8090）
+- 提供 Heroku/Render/Railway/Fly/Vercel 多平台部署方案
+- 支持 CTF 与 workshop 的可定制挑战集
 
 ## 适用场景
 
-- 本地用 Docker 起环境练习发现暴露的密钥
-- 在 Minikube 上学习 Kubernetes secrets 的错误用法
-- 组织安全培训或 CTF 并定制挑战集
+- 自学密钥管理的常见错误与检测手法
+- 团队安全培训或组织 CTF 活动
+- 在 K8s 与云环境中练习密钥存储实践
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ OWASP 旗下的密钥安全教学游戏：仓库内置故意暴露的代码与�
 ## 证据(README 行号)
 
 > L15: Welcome to the OWASP WrongSecrets game! The game is packed with real life examples of how to _not_ store secrets in
-> L127: - Port **8080**: Main application (challenges 0-73)
-> L255: **Important:** WrongSecrets is intentionally vulnerable and contains
+> L128: - Port **8090**: MCP server (required for Challenge 60)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `904d3d24d8a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `228b360d4912` · [字段定义](../../DATASET.md)*

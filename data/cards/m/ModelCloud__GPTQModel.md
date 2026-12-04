@@ -2,15 +2,15 @@
 
 ⭐ 1,298 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
-**LLM 量化压缩工具包，支持多硬件后端推理部署**
+**面向开发者的 LLM 量化压缩工具包，支持多硬件加速**
 
-将校准、量化、评估、转换与加速推理整合为单一工作流：从预训练模型出发，选择压缩方案（GPTQ、AWQ、QQQ、EXL3、Paro、MACaQ、NVFP4 等多种量化方法），验证质量后保存检查点，供原生推理或兼容部署引擎使用。以 PyPI 包形式发布，支持 NVIDIA CUDA、AMD ROCm/HIP、Intel XPU、Tenstorrent、Apple Metal/MLX 等硬件路径，并可导出 GGUF（需 llama-cpp-python extra）。
+GPTQModel 是一个可扩展的 LLM 量化平台，提供压缩、评估与运行量化模型的工具链，覆盖 CUDA GPU、ROCm、Intel XPU、Tenstorrent、华为昇腾 NPU 及多种 CPU 路径。核心机制包括多种量化器（GPTQ、AWQ、EXL3、QQQ、SINQ 等）、校准配置（spill_path 磁盘流式、attention sink 排除）、断点续跑与分层保存的检查点，以及通过 GPTQModel.load 的 placement 参数控制权重放置。7.x 起移除 Accelerate，改用自带 WeightLoader，并拒绝仅 pickle 格式检查点。以 PyPI 包分发，含 gptqmodel 命令行 doctor 环境检查。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 整合校准、量化、评估、转换与加速推理的统一工作流
-- 支持 GPTQ/AWQ/QQQ/EXL3/MACaQ/NVFP4 等多种量化方法
-- 覆盖 CUDA、ROCm、XPU、Tenstorrent、Metal/MLX 等硬件后端
-- model.budget() 可估算上下文长度与批量大小是否适配显存预算
+- 多种量化方法：GPTQ/AWQ/EXL3/QQQ/SINQ/TWLA/NVFP4 等
+- 跨硬件推理后端：CUDA、ROCm、Metal/Apple silicon、Tenstorrent TTNN
+- package() API 将量化检查点打包为单文件运行时容器（GGUF 等格式）
+- 量化任务支持子集粒度断点续跑，恢复校验 packed tensor schema
 
 ## 适用场景
 
-- 将本地大模型压缩到低比特以减少显存占用
-- 为 vLLM/SGLang 等部署引擎生成兼容检查点
-- 在 AMD、Apple、华为等非 NVIDIA 硬件上运行量化模型
-- 对比不同量化方法在 WikiText-2 困惑度上的质量表现
+- 把大模型量化为低比特检查点以降低显存占用
+- 在 AMD ROCm 或 Apple silicon 上运行量化模型推理
+- 量化中断后从检查点恢复继续训练/压缩流程
+- 将量化检查点打包为 GGUF 供 llama.cpp 使用
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3:  An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators
-> L74: GPT-QModel brings calibration, quantization, evaluation, conversion, and accelerated
-> L83: |**GPTQ**|Calibration-driven, low-bit weight quantization with mixed precision and broad checkpoint/runtime support
+> L26: - **New `package()` API:** `gptqmodel.package(PackageConfig)` converts a quantized checkpoint into a single-file ru
+> L66: - **Tenstorrent:** Packed GPTQ inference through Torch/XLA and TTNN, multi-card execution, and block-float quantiza
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `79be27623c5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fb04a36574da` · [字段定义](../../DATASET.md)*

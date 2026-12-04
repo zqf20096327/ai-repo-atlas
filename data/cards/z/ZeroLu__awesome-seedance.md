@@ -1,10 +1,10 @@
 # ZeroLu/awesome-seedance
 
-⭐ 2,899 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护
+⭐ 2,899 · Shell · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 组织维护 · 中文 README
 
-**Seedance 2.0 视频生成提示词与资源的策展清单**
+**面向视频创作者的 Seedance 2.0 提示词与资源策展清单**
 
-面向 Seedance 2.0 视频生成用户的提示词聚合仓库：从 X (Twitter)、微信与提示词工程师来源收集提示词，按电影风格、广告、社交媒体、UGC、动漫、短剧、特效等类别组织，每条附示例视频链接与出处标注；另含 API 与使用教程资源章节。仓库提供多语言（英/中/德/法/西/日）版本，MIT 许可，由赞助商（APIMart、Cyberbara）支持。
+以 awesome 清单形式收录来自 X、微信与提示词工程师的 Seedance 2.0 视频生成提示词，按电影风格、广告、社交媒体、UGC、动漫、短剧、特效等类别组织，每条附时间轴分镜结构与示例视频链接及来源署名；另有章节汇总 API 指南与使用教程资源。README 提供多语言版本与 MIT 许可，维护方接受 APIMart 等赞助。仓库本身不包含代码或模型，仅提供提示词文本与资源链接。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 7 个内容类别组织的 Seedance 2.0 提示词合集
-- 每条提示词附示例视频链接与来源（X、微信、Replicate 博客）
-- 含带时间戳分镜的多段场景提示词示例
-- 多语言版本（英/中/德/法/西/日）
+- 按 7 个创作场景分类收录提示词与示例视频
+- 提示词包含 15 秒时间轴分镜结构（[0-4s]/[4-8s] 段落）
+- 收录 Replicate 博客的电影级提示词包与时间轴序列
+- 提供 Seedance API 指南与使用教程资源章节
 
 ## 适用场景
 
-- 查找电影感视频生成的提示词模板
-- 参考带时间戳的分镜写法生成 15 秒场景
-- 寻找 Seedance API 与使用教程资源
+- 为 Seedance 2.0 生成电影级视频寻找可复用的提示词
+- 学习时间轴分镜式提示词的写法
+- 查找 Seedance API 与视频生成工作流教程
 
 ## 场景标签
 
-`视频生成` `精选清单` · 领域:内容生成
+`精选清单` `提示工程` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: > A curated collection of the **best Seedance 2.0 prompts**, video generation techniques, and resources for advanced
-> L27: 1. Cinematic Film Styles
+> L11: This repository focuses on **high-fidelity Seedance 2.0 prompts** sourced from X (Twitter), WeChat, and top prompt 
+> L34: 8. Resources (API & How-to-use)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `93051f9b9baf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d12ba5c0acb9` · [字段定义](../../DATASET.md)*

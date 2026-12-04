@@ -2,9 +2,9 @@
 
 ⭐ 469 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护
 
-**面向工业部署的对话语音识别模型，支持中英粤语川话**
+**给开发者提供基于 LLM 解码器的语音识别模型**
 
-Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的语音识别模型，采用 Encoder-Adapter-LLM 框架，经多阶段模块化训练与强化学习优化，针对嘈杂环境、非正式发音、口语纠错与中英混说等复杂场景。支持普通话、英语、粤语和四川话识别，附公开英文基准的 WER 数据。以 PyPI 包 hojo_asr_fa 提供，需 Linux、NVIDIA Ampere/Ada/Hopper GPU 及 FFmpeg；另有商业支持（集成协助、定制语音开发、企业许可）。
+Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的对话语音识别模型，采用 Encoder-Adapter-LLM 框架，经多阶段模块化训练与强化学习优化，面向嘈杂环境、非正式发音、口头更正与中英混说等场景，支持普通话、英语、粤语、四川话识别。通过 PyPI 包安装使用，需 Linux 与 NVIDIA Ampere/Ada/Hopper GPU，提供公开数据集 WER 基准，另提供商业支持服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的语音识别模型，采用 Encode
 
 ## 能力要点
 
-- 基于 Qwen3 LLM 解码器的 Encoder-Adapter-LLM 框架
+- Encoder-Adapter-LLM 架构，使用 Qwen3 解码器
 - 支持普通话、英语、粤语、四川话及中英混说
-- 经强化学习优化的推理速度，面向工业部署
-- PyPI 包安装，提供 Python 用法示例与公开基准 WER
+- 提供公开数据集 WER 基准评测结果
+- Apache 2.0 开源，允许学术与商业二次开发
 
 ## 适用场景
 
-- 对话语音转录（含嘈杂环境与口语化表达）
-- 中英混说场景的语音识别集成
-- 需要方言识别的语音输入应用
+- 为工业部署场景转录对话语音
+- 处理含噪声、口语更正的音频识别
+- 中英文混合语音的转写
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Hojo-ASR-V1.5 是基于 Qwen3 LLM 解码器的语音识别模型，采用 Encode
 
 > L7: Hojo-ASR-V1.5 is a high-performance conversational speech recognition model powered by the Qwen3 LLM decoder. It ado
 > L9: Optimized with multi-stage modular training and reinforcement learning, the model specializes in complex real-world 
+> L17: The easiest way to use Hojo-ASR is to install the `hojo_asr_fa` Python package from PyPI.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `206dbe823580` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `727799ff5827` · [字段定义](../../DATASET.md)*

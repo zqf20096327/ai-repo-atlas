@@ -2,9 +2,9 @@
 
 ⭐ 974 · MIT · 推送 2026-12-03 · [GitHub](https://github.com/dalisoft/awesome-hosting) · 个人维护
 
-**按最低套餐价格排序的托管服务商清单**
+**为开发者按最低套餐价格排序的云托管服务清单**
 
-一个 awesome 类策展清单：将各类托管/云服务按最低套餐价格排序收录，覆盖 Web 服务、BaaS、容器、Serverless（Lambda）、Node.js、静态站点、WordPress 与 VPS 八个类别；每条记录最低套餐、试用、免费额度、是否开源及 Lambda 支持等信息，并使用作者自定的信任状态标记（✅/⚠️/⛔️/🛑）区分已验证、不可信与已停止服务的条目。README 仅提供清单与分类组织，不包含本产品的安装或运行方式。
+一份以最低套餐价格为排序依据的托管服务清单（awesome list），覆盖 Web 服务平台、BaaS、容器托管、Serverless/Lambda、Node.js、静态站点、WordPress 与 VPS 等类别。每个条目列出最低套餐价、试用期、免费额度、是否开源、类型与 Lambda 支持等字段，并用作者标注体系区分已验证、不推荐、已停止服务等状态。清单由个人维护，纯静态编目，不含安装或运行内容。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 8 类托管服务：Web 平台、BaaS、容器、Lambda、Node.js、静态、WordPress、VPS
-- 条目按最低套餐价格排序，标注试用/免费额度/开源/Lambda 支持列
-- 使用 ✅/⚠️/⛔️/🛑 状态徽标标记作者验证与推荐情况
+- 条目按最低套餐价格排序
+- 覆盖 BaaS、容器、Serverless、静态托管、VPS 等 8 个类别
+- 以 ✅/⚠️/⛔️/🛑 等徽标标注作者验证与服务状态
+- 每条列出试用额度与免费额度信息
 
 ## 适用场景
 
-- 挑选按价格起步的 VPS 或云主机方案
-- 比较不同 BaaS 和静态站点托管的免费额度
-- 查找已停止服务的平台以避免选型踩坑
+- 为新项目挑选最低成本的托管方案
+- 对比各家平台的免费额度和试用期
+- 寻找支持自托管的开源 PaaS（如 Coolify、Dokku）
 
 ## 场景标签
 
@@ -36,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # awesome-hosting
 > L3: List of awesome hosting sorted by minimal plan price
-> L31: |Name|Minimal plan|Trial|Free|Open Source|Type|Lambda|
-> L200: |Name|Minimal plan|Trial|Free|Open Source|
+> L25: ## Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `cc897e7722cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a2c825118b0a` · [字段定义](../../DATASET.md)*

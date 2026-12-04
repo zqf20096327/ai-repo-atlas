@@ -2,9 +2,9 @@
 
 ⭐ 992 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Kentucky-ai/opentakeoff) · [官网](https://kentucky-ai.com) · 组织维护
 
-**给建筑/地板估价人的浏览器端 PDF 工程量测算引擎，可交由 AI agent 经 MCP 驱动**
+**给建筑承包商的本地开源工程量计算、估价与投标工具**
 
-OpenTakeoff 是开源（AGPL-3.0）的建筑投标工程量测算（takeoff）引擎，完全在浏览器本地运行，不上传文件。提供两个前端：人工操作的画布（拖入图纸、设比例、描房间、导出报告）与面向 AI agent 的 MCP 服务器（stdio 上 70 个工具）。两者共享同一格式与数学；agent 的成果以虚线提案呈现，需人工接受才生效；比例需显式设置，未设比例的图纸拒绝测量。需要 Node 20+ 运行 MCP 服务器。
+在本地电脑运行的建筑招标图纸算量（takeoff）、估价与投标应用：测量墙、地坪、门、窗、电气等工程量，直接流转为估价单、投标表（XLSX/PDF）、提案与 RFI。AI 部分为可选功能：从 Kentucky AI 市场添加识图模型（墙/门/窗等，识别结果以建议形式待人工确认），Assistant 引用图纸行号作答；并提供 MCP 服务器，把 188 个工具开放给外部 AI agent。免费离线功能完整，市场模型按次付费。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@ OpenTakeoff 是开源（AGPL-3.0）的建筑投标工程量测算（takeoff）�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | NOASSERTION |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 服务器提供 70 个工具，与浏览器画布共用同一测算引擎与格式
-- agent 工作保持虚线提案状态，仅画布上的操作者可批准生效
-- 比例作为门禁：读取图纸比例注释但不自动应用，未设比例拒绝测量
-- 本地运行，数据存于 IndexedDB/localStorage，不上传
+- 识别结果以建议形式呈现，需人工确认才计入，低置信度会询问
+- MCP 服务器将 Assistant 的 188 个工具开放给 Claude Code、Cursor、ChatGPT 等 MCP 客户端
+- 免费离线模式覆盖全部手动工具、估价投标流程与开源门检测器
+- 支持英语、西班牙语、法语界面
 
 ## 适用场景
 
-- 投标前在浏览器里量算地板面积、墙面与工程量并导出报告
-- 把 MCP 服务器接入 Claude Code/Cursor 等，让 agent 批量描图后人工审核
-- 自托管一份给施工队内部使用（Netlify 或任意静态主机）
+- 投标前从 PDF 图纸测量各专业工程量并生成报价
+- 让 AI 识图模型自动布点后逐项人工审核保留
+- 通过自己的 AI agent 以自然语言驱动算量工具
+- 跟踪投标日期、往来投标邀请与中标记录
 
 ## 场景标签
 
- · 领域:建筑/工程估算
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L23: engine for that job. It has two front ends:
-> L27: - **🤖 An MCP server for agents.** It offers 70 tools over
-> L149: |**Privacy**|Runs only in the client. Work is stored in IndexedDB and localStorage and is never uploaded|
+> L31: fixtures, on which sheet, at what scale. OpenTakeoff does that job, and the estimate that follows it, on your own
+> L129: OpenTakeoff's MCP server connects **Claude Code, Codex, Cursor, Claude Desktop, ChatGPT** or any MCP client to the
+> L162: **🔒 Yours, on your machine**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `823cc5a6dbed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e4e161949a27` · [字段定义](../../DATASET.md)*

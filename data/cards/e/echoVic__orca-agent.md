@@ -1,16 +1,16 @@
 # echoVic/orca-agent
 
-⭐ 520 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/echoVic/orca-agent) · [官网](https://orcaagent.dev/) · 个人维护 · 中文 README
+⭐ 520 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/echoVic/orca-agent) · [官网](https://orcaagent.dev/) · 组织维护 · 中文 README
 
-**面向终端的 DeepSeek 原生编码 agent**
+**面向开发者的 DeepSeek 原生终端编码 Agent**
 
-以 Rust 编写、本地运行的终端编码 agent：读取代码、编辑文件、运行 shell 命令并验证结果，提供交互式 TUI 与适用于脚本/CI 的 `orca exec` 两种使用方式。直接使用 DeepSeek 的推理与工具调用语义（SSE 流式输出、上下文管理、重试）。机制包括四级审批模式（suggest/auto-edit/full-auto/plan）、按文件夹信任、MCP 服务器接入、子代理与工作流、会话恢复/分叉/回滚检查点，以及 macOS 14+ 上的 computer use。通过 npm 包或原生二进制安装，MIT 许可，支持 macOS/Linux/Windows 的 ARM64 与 x64。
+以 Rust 编写、本地运行的终端编码 Agent：接收任务后读取代码、编辑文件、运行命令并验证结果，直到任务完成或需要用户介入。提供交互式 TUI 与面向脚本/CI 的 `orca exec` 两种形态。机制上直接使用 DeepSeek 的推理与工具调用语义、SSE 流式输出、MCP 服务器接入、子代理与工作流、多级审批模式（suggest/auto-edit/full-auto/plan）与文件检查点回滚。MIT 许可，通过 npm 或安装脚本分发，支持 macOS/Linux/Windows 的 ARM64 与 x64。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 直接使用 DeepSeek 推理与工具调用语义，SSE 流式输出
-- 四级审批模式与受限沙箱，按文件夹信任机制
-- 支持 MCP 服务器、子代理与工作流的持久执行范围
-- 文件检查点回滚、会话恢复/分叉，`orca exec` 支持 CI
+- 直接使用 DeepSeek 推理与工具调用语义，SSE 流式输出与自动上下文管理
+- 多级执行模式与按文件夹信任机制控制风险操作
+- MCP 服务器接入与文件定义的子代理、工作流
+- 编辑前保存文件检查点，支持会话回滚与 fork
 
 ## 适用场景
 
-- 在终端里让 agent 完成读取、编辑、运行并验证的编码任务
-- 在 CI 或脚本中通过 `orca exec` 无头运行编码任务
-- 接入 MCP 服务器扩展 agent 工具能力
-- macOS 上让 agent 检查与操作其他应用界面
+- 在终端里给 Agent 派发编码任务并自动完成编辑与验证
+- 在 CI 或脚本中通过 orca exec 无人值守执行任务
+- 接入 MCP 服务器扩展 Agent 工具能力
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Orca Agent is a DeepSeek-native coding agent for your terminal.
-> L178: - Uses DeepSeek's reasoning and tool-use semantics directly, with SSE streaming,
-> L193: - Gates risky actions with `suggest`, sandboxed `auto-edit`, full-access
+> L210: - Uses DeepSeek's reasoning and tool-use semantics directly, with SSE streaming,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ffbd6803f84a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `cca436d14018` · [字段定义](../../DATASET.md)*

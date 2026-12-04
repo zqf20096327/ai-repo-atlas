@@ -2,9 +2,9 @@
 
 ⭐ 4,447 · JavaScript · 推送 2026-12-01 · [GitHub](https://github.com/CortexReach/memory-lancedb-pro) · [官网](https://www.bilibili.com/video/BV1zUf2BGEgn/) · 个人维护 · 中文 README
 
-**为 OpenClaw Agent 提供长期记忆的 LanceDB 插件**
+**基于数据管道的可定制知识库问答系统**
 
-面向 OpenClaw Agent 的记忆插件，以 LanceDB 为向量存储，自动从对话中捕获偏好、决策与项目上下文，并在后续会话中自动召回注入。机制包括 LLM 驱动的 6 类记忆分类、Weibull 衰减遗忘模型、向量+BM25 混合检索与 cross-encoder 重排、按 Agent/用户/项目的多范围隔离，并提供 CLI 备份、迁移、导出导入等管理工具。要求 OpenClaw 2026.3+，CPU 需支持 AVX 指令。
+该系统支持将 Markdown、PDF、Word 等格式文档读取并切分，通过可配置的嵌入模型生成向量并存入向量数据库，检索时召回相关片段并调用大语言模型生成回答。文档处理流程覆盖数据读取、清洗、索引构建到查询与对话交互。后端采用 FastAPI 提供接口，前端提供对话界面，用户可通过配置文件调整嵌入与生成模型参数。项目提供文档导入命令与 API 服务启动方式，适用于需要基于自有文档内容进行问答的场景。
 
 ## 筛选速览
 
@@ -13,33 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自动捕获 + LLM 6 类记忆分类（profiles/preferences/entities/events/cases/patterns）
-- 混合检索：Vector + BM25 融合 cross-encoder 重排
-- Weibull 衰减的智能遗忘与多范围记忆隔离
-- CLI 工具链：备份、迁移、升级、导出/导入
+- 支持 Markdown、PDF、Word 等多格式文档读取与切分
+- 提供可配置的嵌入模型与向量检索流程
+- 后端 API 服务与前端对话界面分离部署
+- 文档摄取、索引构建与查询流程可独立运行
 
 ## 适用场景
 
-- 让 Agent 记住我的编码偏好并在新会话自动应用
-- 查询团队过去讨论过的技术选型决策
-- 多个 Agent/项目各自维护独立的记忆边界
+- 把团队内部文档导入后搭建问答服务
+- 通过 API 把知识库问答能力接入自己的应用
+- 基于自有资料构建检索增强的对话助手
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
-
-## 证据(README 行号)
-
-> L9: A LanceDB-backed OpenClaw memory plugin that stores preferences, decisions, and project context, then auto-recalls t
-> L28: **memory-lancedb-pro** is a production-grade long-term memory plugin for OpenClaw that turns your agent into an **A
-> L60: |**Any Provider**|OpenAI, Jina, Gemini, Ollama, or any OpenAI-compatible API|
+`文档问答` `RAG` · 领域:知识与检索
 
 ## 星数曲线
 
@@ -55,4 +49,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `4da9bedf5076` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `8d58a45437f8` · [字段定义](../../DATASET.md)*

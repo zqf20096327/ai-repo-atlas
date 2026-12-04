@@ -1,10 +1,10 @@
 # yilewang/llm-for-zotero
 
-⭐ 3,697 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/yilewang/llm-for-zotero) · [官网](https://yilewang.github.io/llm-for-zotero) · 个人维护 · 中文 README
+⭐ 3,697 · TypeScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/yilewang/llm-for-zotero) · [官网](https://yilewang.github.io/llm-for-zotero) · 个人维护
 
-**让科研人员在 Zotero 内直接对文献提问、总结并管理笔记的 AI 插件**
+**让研究者在 Zotero 内直接与文献对话、做笔记的 LLM 插件**
 
-一个 Zotero 插件，将 LLM 接入 Zotero 阅读器：对当前 PDF、选中文本、图表、截图或上传文档进行问答，生成带跳转源文引用的回答，支持多篇论文对比与外部文件作为上下文。后端可配置 API key、本地 OpenAI 兼容模型、ChatGPT WebChat、Codex App-Server 或 Claude Code。可选开启 Agent Mode（beta），对文献库执行读/写工具操作，写入需确认且可撤销；笔记可保存到 Zotero 或本地 Markdown 目录（如 Obsidian、Logseq）。安装方式为从 Releases 下载 .xpi 并在 Zotero 内安装。
+以 Zotero 插件（.xpi）形式安装的文献研究助手：在 Zotero 阅读器侧边栏中与当前 PDF、选中文本、图表截图或上传文件对话，回答带可点击引用并可跳回原文段落；支持多论文对比、摘要、把答案保存为 Zotero 笔记或写入本地 Markdown 目录（Obsidian/Logseq），笔记使用 Pandoc 引用语法。可选开启 Agent 模式（默认关闭），通过读/写工具执行库内检索、打标签、改元数据、导入文献等操作，写入需确认且可撤销。需自行配置 provider 的 base URL、key 与模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 带源文引用跳转的论文问答与选中文本解释
-- Agent Mode 提供库内读写、文献发现、笔记、撤销等约 30 个工具
-- 支持多种协议后端：responses_api、openai_chat_compat、anthropic_messages、gemini_native
-- 笔记导出为 Markdown，兼容 Obsidian/Logseq 与 Pandoc 引用语法
+- 与当前 PDF、选中文本、图表截图及上传文档（PDF/DOCX/PPTX/TXT/Markdown）对话
+- 引用可点击跳回原文段落，支持多论文以 / 斜杠命令交叉引用
+- Agent 模式提供约 30 类工具：文献库读写、OpenAlex/arXiv/Europe PMC 检索、Tavily 网页搜索、写入确认与撤销
+- 笔记写入 Zotero 或本地 Markdown 目录，保留引用、高亮与图片占位符
 
 ## 适用场景
 
-- 在 Zotero 里直接向 PDF 提问并核对引用出处
-- 让 Agent 批量打标签、整理元数据和导入文献
-- 把论文总结自动写成 Obsidian/Logseq 笔记
-- 跨多篇论文做对比阅读
+- 读论文时直接向 PDF 提问并生成带引用的摘要
+- 把论文笔记整理进 Obsidian/Logseq 知识库
+- 在 Zotero 中对比多篇论文并导入相关文献
+- 让 Agent 批量打标签、整理文献库元数据
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: **LLM-for-Zotero** brings Large Language Models into the Zotero reader, so
-> L47: - Enable Agent Mode for library-wide read, search, tagging, metadata, import,
-> L83: The plugin supports multiple provider protocols, including `responses_api`,
+> L43: - Get grounded answers with citations that jump back to the source passage.
+> L210: ## Agent Mode (beta)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `00899af093e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3c1b003d862b` · [字段定义](../../DATASET.md)*

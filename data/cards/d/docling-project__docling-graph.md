@@ -2,15 +2,15 @@
 
 ⭐ 1,003 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/docling-project/docling-graph) · 组织维护
 
-**把非结构化文档转成可查询知识图谱的抽取工具链**
+**将非结构化文档转换为可查询知识图谱的工具包**
 
-IBM 维护的 Docling 生态工具：将 PDF、Office、markdown 等文档转换为经校验的 Pydantic 对象，再构建带语义关系的有向知识图（NetworkX），节点附确定性溯源属性。抽取支持本地 VLM（经 Docling）与经 LiteLLM 路由的 LLM 后端（vLLM/Ollama 本地运行时及 OpenAI/Gemini/watsonx 等 API）。面向化学、金融、法律等需精确实体连接的领域，提供 Pydantic 模板生成（含从样例文档、OWL/RDFS 本体生成）、图融合、CSV/Cypher 导出与 HTML 可视化，以 Python 包与 CLI 提供。
+Docling Graph 把文档先转换为经校验的 Pydantic 对象，再构建带语义关系的有向知识图谱，面向化学、金融、法律等需要精确实体连接的场景。支持两条抽取路径：经 Docling 的本地 VLM 抽取，以及经 LiteLLM 路由到 vLLM、Ollama 本地运行时或 OpenAI、Gemini 等 API 提供商的 LLM 抽取。图谱基于 NetworkX 构建，每个节点带确定性 provenance 属性指向来源片段与页面；支持多图谱确定性合并、CSV/Cypher 导出，并可从文档示例或 OWL/LinkML 等本体生成 Pydantic 模板。默认安装不含 PyTorch，本地 PDF/图像转换需 docling extra 或远程 docling-serve。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@ IBM 维护的 Docling 生态工具：将 PDF、Office、markdown 等文档转换
 
 ## 能力要点
 
-- 文档→Pydantic 校验对象→NetworkX 有向知识图，节点带确定性溯源属性
-- 双抽取路径：Docling 本地 VLM 与 LiteLLM 路由的 LLM（本地 vLLM/Ollama 与多家 API）
-- Pydantic 模板可从样例文档或 OWL/RDFS/SKOS/LinkML 本体生成，规则书 lint 校验
-- 图融合、确定性溯源账本、CSV/Cypher 导出与 HTML 可视化
+- 文档→Pydantic 对象→NetworkX 有向知识图谱的完整管线
+- 节点自带确定性 provenance，指回来源 chunk 与页面，无需额外 LLM 调用
+- 从示例文档或 OWL/LinkML/JSON Schema 本体生成抽取模板，模板可 lint 校验
+- 多图谱确定性合并，支持批量 Cypher 导出
 
 ## 适用场景
 
-- 把化学/金融/法律文档抽取为精确实体关系知识图
-- 从多份样例文档自动归纳抽取模板再批量处理
-- 将抽取结果导出 Cypher 接入图数据库或生成可视化报告
+- 把化学文献、财报、法律文件抽成实体关系图谱
+- 从发票等示例文档自动归纳抽取模板
+- 将多个来源的图谱合并为一个可审计的知识库
+- 把图谱导出为 Cypher 导入图数据库
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ IBM 维护的 Docling 生态工具：将 PDF、Office、markdown 等文档转换
 
 > L23: Docling-Graph turns documents into validated **Pydantic** objects, then builds a **directed knowledge graph** with 
 > L27: This toolkit supports two extraction paths: **local VLM extraction** via Docling, and **LLM-based extraction** rout
+> L35: - **💎 Build:** Pydantic to NetworkX directed graphs with stable IDs and deterministic provenance.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3ff5d4e080d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6a4cd8bba8c9` · [字段定义](../../DATASET.md)*

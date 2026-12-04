@@ -2,9 +2,9 @@
 
 ⭐ 5,428 · Stata · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
 
-**面向社科实证研究的 AI Agent 技能策展库**
+**面向社科实证研究的 23,000+ AI Agent 技能策展库**
 
-由 Stanford REAP（CoPaper.AI）维护的 Agent 技能合集仓库，将 78 个合集、1,151 个 skill vendor 进本仓库，按选题、文献综述、数据获取、识别策略、估计建模、稳健性审计、表格图形、写作评审、投稿 9 个阶段组织，覆盖 Python/Stata/R 三条计量流水线。提供 Skill Search 过滤、`make validate` 目录校验、19 项数值 benchmark 与 42 项行为评测场景。安装方式包括把仓库 URL 交给 Claude Code/Codex 自动安装、Claude 插件市场命令、以及 git clone 后手动拷贝 skill 文件夹。
+由斯坦福 REAP × StatsPAI 团队维护的实证研究技能策展库，将 78 个合集、1,151 个 skill 以子模块/vendor 形式收录进仓库，组织为选题→文献综述→数据获取→识别策略→估计建模→稳健性审计→表格图形→写作评审→降 AIGC 投稿的 9 阶段流水线，其中 7 个自研 skill 由数值 benchmark 与行为评测覆盖。技能以 SKILL.md 格式安装到 Claude Code / Codex 等 agent 的 skills 目录，支持插件市场安装或直接拷贝文件夹，并提供 aers-score 外部评分机制。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 78 个合集、1,151 个 skill 按实证研究 9 阶段流水线组织
-- 端到端 Paper-WorkFlow 元编排器串联各阶段 skill，支持人工介入
-- 内置 benchmark 与 eval-harness，提供 aers-score 外部评分榜
-- 多语言 README 与 docs/CONTENT_ZH.md 分级中文文档
+- 78 个合集 / 1,151 个 skill 全部 vendor 进仓库，由 catalog/skills.json 跟踪
+- 9 阶段端到端实证研究流水线，Paper-WorkFlow 元编排器串联
+- Python / Stata / R 三栈计量估计（DID / RD / IV / SCM / DML）
+- 含 benchmark 与 eval-harness 的信任面及外部记分板机制
 
 ## 适用场景
 
-- 为 Claude Code/Codex 查找社会科学实证研究类 agent 技能
-- 从研究 idea 到投稿用 agent 流水线完成一篇实证论文
-- 给自研 agent 用同一套 benchmark 跑分对比
+- 让 Claude Code / Codex 按自然语言自动调用社科计量分析 skill
+- 按方法、阶段、语言筛选所需的实证研究技能
+- 用 aers-score 给自己的 agent 在同一套基准上打分
 
 ## 场景标签
 
-`编码 Agent` `模型评测` `精选清单` `科研工具` · 领域:编码与开发
+`模型评测` `精选清单` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L33: > ### 🚀 New here? Open the **Skill Search →** to filter all 1,151 skills by method, stage, language, and license. T
 > L184: > **打开仓库 → 看见整座库。** 全部 **78 个合集 · 1,151 个 skill**，每一个都已 vendor 进本仓库，由 `catalog/skills.json` 跟踪。**⭐ = Stanford REAP
-> L129: > **AERS 不只是 78 个散装 skill —— 它能陪你走完一篇论文。** 从模糊 idea → 选题精炼 → 文献综述 → 数据获取 → 识别策略 → 估计建模 → 稳健性审计 → 出版级表格 / 图形 → 写作与同
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `47efac6d85ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3813e3943bb0` · [字段定义](../../DATASET.md)*

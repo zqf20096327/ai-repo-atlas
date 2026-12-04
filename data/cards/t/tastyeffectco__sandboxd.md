@@ -2,9 +2,9 @@
 
 ⭐ 1,007 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tastyeffectco/sandboxd) · [官网](https://sandboxd.io/) · 个人维护
 
-**自托管 AI 应用构建器：agent 在沙箱中为您持续工作并构建应用**
+**自托管 AI 代理平台：代理在隔离沙箱中定时工作并按需构建应用**
 
-自托管的 agent 基础设施：一个 Go 程序驱动 Docker，为每个 agent/应用提供隔离容器、独立记忆与预览 URL，空闲应用休眠按需唤醒。提供 Home 统一对话入口、定时任务、Telegram 通知、一键安装开源应用，以及由编码 agent（OpenCode、Claude Code 等）按对话生成应用的流程。控制台全部功能以 /v1 HTTP API 暴露，可用于搭建 agent 平台或按用户隔离的预览环境。MIT 许可，另有付费 Cloud 公网域名与管理服务；当前为 0.x Beta。
+sandboxd 是一个自托管的开源代理基础设施：通过 Home 聊天将任务分派给多个代理（Hermes、OpenClaw、OpenMausBot），代理在各自隔离容器中运行定时任务、浏览网页、通过 Telegram 通知用户；编码代理（OpenCode、Claude Code、Codex、Pi）在私有沙箱中构建应用并生成预览链接。底层为单个 Go 程序驱动 Docker，配合 Traefik 与 SQLite，提供 /v1 HTTP API。自托管版 MIT 免费，另有 sandboxd Cloud 公网域名服务（$9.99/服务器/月）与托管选项。当前为 Beta 0.x，API 认证默认关闭。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单 Go 程序 + Docker + Traefik + SQLite，无 Kubernetes/独立数据库/队列
-- 每应用独立加固容器与实时预览 URL，任务可检查点回退
-- 编码 agent 凭据经代理注入，永不进入沙箱
-- 全部控制台功能即 /v1 HTTP API
+- 代理在锁定容器中运行定时任务并经 Telegram 汇报
+- 编码代理在沙箱内构建应用，每步可检查点回退
+- /v1 HTTP API 支持为自有用户运行多个沙箱
+- 接入 OpenAI/Anthropic 兼容端点、本地服务器与 LiteLLM 网关
 
 ## 适用场景
 
-- 在自己的服务器上运行 agent 执行定时监控与提醒任务
-- 用自然语言生成小应用并在预览 URL 中查看
-- 为自己的用户搭建多沙箱 agent 平台或 coding playground
+- 在自己服务器上运行长期定时代理（如监控价格、按周规划）
+- 用一句话让编码代理生成带预览链接的应用
+- 为自己的产品搭建每用户隔离的预览环境
+- 一键安装开源应用（白板、图表、笔记等）
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L132: sandboxd is also an **engine you can build on**. Everything the console does is a
-> L152: - **Coding agents:** OpenCode, Claude Code, Codex and Pi. **No credential ever
-> L68: 3. **Apps when you need them.** A coding agent builds each app in a private
+> L147: - **One Go program driving Docker,** with Traefik for links and SQLite for state:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `dbb2dafb9853` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `874de3ba5fcb` · [字段定义](../../DATASET.md)*

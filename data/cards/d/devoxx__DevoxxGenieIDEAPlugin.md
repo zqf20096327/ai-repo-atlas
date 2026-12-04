@@ -4,7 +4,7 @@
 
 **IntelliJ IDEA 的 LLM 代码助手插件，支持本地与云端模型**
 
-纯 Java 实现的 IntelliJ IDEA 插件，接入本地 LLM 提供方（Ollama、LMStudio、GPT4All、Llama.cpp、Nativ、Exo、Rapid-MLX）与云端提供方（OpenAI、Anthropic、Mistral、Groq、Gemini、DeepSeek 等），用于代码审查、测试与解释。机制包括 Agent Mode（读写编辑搜索文件、并行子代理）、SKILL.md 技能文件、Spec Driven Development（Backlog.md + 看板 + Agent Loop 批量执行）、MCP 市场、RAG 项目上下文、Gitleaks/OpenGrep/Trivy 安全扫描集成。通过 JetBrains Marketplace 分发。
+面向 IntelliJ IDEA 用户的 Java 实现 LLM 代码助手插件，提供代码评审、测试、解释与 Agent 模式的自主代码修改。接入 Ollama、LMStudio、GPT4All、Llama.cpp、Exo 等本地运行时及多家云端 API。关键机制包括：基于 Backlog.md 的规格驱动开发与 Kanban 任务浏览、带依赖排序的 Agent Loop 批量执行、Gitleaks/OpenGrep/Trivy 扫描器作为 LLM 工具调用、SKILL.md 技能文件加载、FIM 代码补全、Agent Traces 离线记录。安装方式为 JetBrains Marketplace 插件。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Agent Mode 自主读写编辑搜索文件，支持并行子代理
-- Spec Driven Development：Backlog.md 任务 + 看板 + Agent Loop 批量执行
-- 本地 LLM 接入（Ollama/LMStudio/GPT4All/Llama.cpp/MLX）与云端多提供方接入
-- MCP 服务器市场与 RAG 项目上下文
+- 支持本地 LLM（Ollama、LMStudio、GPT4All、Llama.cpp、Nativ、Exo、Rapid-MLX）与多家云端提供商
+- 规格驱动开发：Backlog.md 任务 + Spec Browser + Agent Loop 批量执行
+- 安全扫描器（Gitleaks/OpenGrep/Trivy）作为 LLM agent 工具并自动生成任务
+- SKILL.md 技能文件与 ACP/CLI Runners 接入外部 agent（Claude Code、Gemini CLI、Copilot）
 
 ## 适用场景
 
-- 在 IDE 内用本地模型审查和解释项目代码
-- 用自然语言任务驱动 Agent 自主实现 Backlog 中的需求
-- 通过 LLM 代理运行 Gitleaks/Trivy 等安全扫描并生成待办任务
-- 在 Apple Silicon 设备集群上分布式运行本地模型辅助开发
+- 在 IDE 中用本地模型做代码评审与解释
+- 用 Agent 模式自主修改代码并按任务清单批量实现
+- 让 LLM 运行安全扫描并把发现转为待办任务
+- 在 Apple Silicon 设备集群上运行本地推理
 
 ## 场景标签
 
-`代码审查` `RAG` `推理引擎` `编码 Agent` · 领域:编码与开发
+`代码审查` `编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: Devoxx Genie is a fully Java-based LLM Code Assistant plugin for IntelliJ IDEA, designed to integrate with local LLM
-> L131: - **🤖 Agent Mode** *(v0.9.4+)*: Autonomous code exploration and modification with built-in tools (read, write, edi
+> L18: **🆕 Spec Driven Development (SDD)** — Define tasks in `Backlog.md`, browse them in the Spec Browser with Task List 
+> L135: - **🤖 Agent Mode** *(v0.9.4+)*: Autonomous code exploration and modification with built-in tools (read, write, edi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `a824f5344796` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `caf00117d089` · [字段定义](../../DATASET.md)*

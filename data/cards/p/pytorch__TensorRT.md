@@ -2,9 +2,9 @@
 
 ⭐ 3,025 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/pytorch/TensorRT) · [官网](https://pytorch.org/TensorRT) · 组织维护
 
-**面向 NVIDIA GPU 的 PyTorch 编译器，加速模型推理**
+**将 PyTorch 模型编译到 NVIDIA TensorRT 的推理加速工具**
 
-Torch-TensorRT 将 TensorRT 引入 PyTorch，通过 torch.compile 一行代码或在导出工作流中编译优化 PyTorch/TorchScript/FX 模型，以降低 NVIDIA GPU 上的推理延迟。支持在 Python 或 C++（libtorch，无 Python 依赖）环境部署序列化后的优化模块。平台覆盖 Linux AMD64/SBSA、Windows（仅 Dynamo）、Jetson（含 DLA，源码编译，JetPack-4.4+）。通过 PyPI、PyTorch nightly 索引或 NVIDIA NGC PyTorch 容器分发，BSD 风格许可。
+Torch-TensorRT 把 TensorRT 引入 PyTorch 工作流：通过 torch.compile 一行代码加速推理，或用 export 工作流先行优化并序列化模块，再部署到 PyTorch 或 C++/libtorch 环境（去除 Python 依赖）。通过 PyPI 与 PyTorch nightly 索引发布 wheel，也随 NVIDIA NGC PyTorch 容器分发。平台覆盖 Linux x86-64/SBSA GPU、Windows（仅 Dynamo）、Jetson（JetPack-4.4+ 需源码编译）。维护方提供 6 个月的弃用迁移期政策。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Torch-TensorRT 将 TensorRT 引入 PyTorch，通过 torch.compile 一行代码�
 
 ## 能力要点
 
-- 可在任意使用 torch.compile 的位置启用 TensorRT 编译
-- 导出式工作流支持序列化优化模块并在 C++（libtorch）环境部署
-- 平台支持 Linux AMD64/SBSA、Windows（仅 Dynamo）、Jetson GPU/DLA（源码编译）
-- 提供 NGC PyTorch 容器分发，含依赖与示例 notebook
+- 一行 torch.compile 调用即可启用 TensorRT 加速推理
+- export 工作流支持 AOT 序列化并部署到 C++/libtorch
+- 支持 FP8 与扩散模型、Hugging Face LLM 的优化文档路径
+- Linux、Windows、Jetson（含 DLA）多平台 wheel 与 NGC 容器分发
 
 ## 适用场景
 
-- 降低已有 PyTorch 模型在 NVIDIA GPU 上的推理延迟
-- 将优化后的模型部署到无 Python 依赖的 C++ 环境
-- 在 Jetson 设备上运行优化推理
+- 为 NVIDIA GPU 上的 PyTorch 模型降低推理延迟
+- 在 C++ 服务中部署去除 Python 依赖的优化模型
+- 在 Jetson 边缘设备上编译运行加速模型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Torch-TensorRT 将 TensorRT 引入 PyTorch，通过 torch.compile 一行代码�
 
 ## 证据(README 行号)
 
-> L2:  Easily achieve the best inference performance for any PyTorch model on the NVIDIA platform.
 > L13: Torch-TensorRT brings the power of TensorRT to PyTorch. Accelerate inference latency by up to 5x compared to eager 
 > L32: ### Option 1: torch.compile
+> L43: If you want to optimize your model ahead-of-time and/or deploy in a C++ environment, Torch-TensorRT provides an exp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `e1ff99c8ceaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `27f9d5304ae8` · [字段定义](../../DATASET.md)*

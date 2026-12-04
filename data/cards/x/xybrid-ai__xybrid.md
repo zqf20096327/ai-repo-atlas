@@ -2,9 +2,9 @@
 
 ⭐ 534 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护
 
-**面向应用与游戏开发者的跨平台端侧 LLM/ASR/TTS 运行工具包**
+**给移动/游戏开发者的端侧 LLM、语音 SDK**
 
-提供统一 API 在 iOS、Android、macOS、Linux、Windows 及 Unity 内运行端侧模型，覆盖语音转文本、文本转语音、LLM 与视觉语言模型，支持 Metal/Vulkan 硬件加速与可选云端回退。核心机制包括：YAML 定义的多模型推理管线（ASR→LLM→TTS 串接）、运行时从注册表解析并缓存模型、本地工具调用，以及通过 model_metadata.json 接入任意 ONNX/GGUF/SafeTensors 模型。模型首次下载后可完全离线推理，无需 API key。
+跨平台端侧推理工具包，提供 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web、CLI 多种 SDK 形态，在 iOS/Android/macOS/Linux/Windows 上本地运行 LLM、语音识别与语音合成模型，模型首次下载后可离线工作。核心机制包括：多模型推理管线（MMP）用 YAML 将 ASR→LLM→TTS 串联、运行时从 registry 解析模型并缓存、tool calling、可选云端回退与遥测。支持 ONNX、GGUF、SafeTensors 自定义模型。 limitations：Android/Windows 目前为 CPU 推理，Embeddings 尚未在 registry 提供。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一套 API 覆盖 Flutter/Swift/Kotlin/React Native/Unity/Rust/Python/Web/CLI 多端接入
-- YAML 多模型推理管线（MMP），可读取每个阶段的中间输出
-- 支持 Whisper、Kokoro、LFM2.5、Gemma、Qwen 等注册表模型与 BYM 自带模型
-- 端侧推理无需云端与 API key，支持按次选择云端回退
+- 一套 API 覆盖 iOS/Android/macOS/Linux/Windows 五个平台
+- YAML 定义多模型推理管线，串联 ASR→LLM→TTS
+- 运行时从 registry 解析模型并缓存，可不发版换模型
+- 支持 ONNX/GGUF/SafeTensors 任意自定义模型（BYM）
 
 ## 适用场景
 
-- 在手游或移动应用中内置离线语音助手
-- 在无网络环境下运行本地 LLM 与语音识别
-- 用 YAML 管线把 ASR、LLM、TTS 串成一次调用
-- 不重新发版即通过注册表更换应用内模型
+- 在 App 或游戏里内置离线语音助手（识别+对话+合成）
+- 隐私敏感场景下本地运行 LLM，不依赖云 API key
+- 运行时切换模型而无需重新发布应用
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  Run LLMs, ASR, and TTS natively in apps and games.
-> L358: - **Private / offline** — inference runs on-device and keeps working with no
 > L361: - **Many backends, one API** — ONNX Runtime, llama.cpp (GGUF), whisper.cpp,
+> L377: ||Xybrid|Ollama|llama.cpp|ONNX Runtime|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `001c0156d3cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dacebb26c761` · [字段定义](../../DATASET.md)*

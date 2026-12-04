@@ -2,9 +2,9 @@
 
 ⭐ 602 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](minuspod.app) · 个人维护
 
-**自托管播客去广告服务器：播放前自动剪除广告**
+**自托管播客去广告服务器：播放前由 LLM 剪除广告**
 
-自托管服务器，订阅 RSS 播客源或 YouTube 频道/播放列表，在用户收听前完成广告检测与剪切：本地转录（faster-whisper、Parakeet）或远程 API，LLM 在转录文本中定位广告段落并二次校验，FFmpeg 执行剪切后重新发布 RSS。支持音频线索、指纹、跨下载差分与 SponsorBlock 标记等多种检测手段；人工修正沉淀为跨集 pattern，重复广告无需再次 LLM 调用。LLM 可选（LLM_PROVIDER=none），无 LLM 时仅 SponsorBlock 覆盖 YouTube。提供 Web UI、REST API、加密备份与口令认证。
+自托管服务器，订阅 RSS 播客或 YouTube 频道，在播放前完成去广告：本地（faster-whisper/Parakeet）或远程 API 转录文本，LLM 标记广告段并由二次校验确认边界，FFmpeg 完成剪切后重新发布 RSS 供播客客户端订阅。支持按 feed 配置处理模式（remove/beep/keep/章节标记），用户修正会沉淀为跨集模式以捕获重复赞助商而无需再次调用 LLM。可用 Docker 在 amd64/arm64 部署，LLM 提供商可运行时切换，也可设为 none 完全不用 LLM（此时依赖音频线索与 SponsorBlock）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- LLM 检测广告 + 二次校验 + 可选复核者确认边界
-- 人工修正转为跨集 pattern，重复广告免 LLM 调用
-- 支持 LLM_PROVIDER=none 的无 LLM 运行模式
-- 剪切后重新生成 RSS 与 Podcasting 2.0 标签
+- 转录+LLM 标记+二次校验+可选人工复核队列（含波形编辑器）的检测管线
+- 本地转录支持 faster-whisper 与 NVIDIA Parakeet（GPU/CPU），远程支持 whisper.cpp、Groq、OpenAI、OpenVINO
+- 可运行时切换 Anthropic/OpenRouter/Ollama/System One/OpenAI 兼容端点，支持 A/B 路由与故障切换
+- 提供 Web UI、REST API、加密备份、每调用粒度的 LLM 成本账本
 
 ## 适用场景
 
-- 自托管订阅播客，收听前自动去除广告
-- 把 YouTube 频道转成无广告的播客源
-- 管理大量订阅源并按源设置不同处理模式
+- 订阅播客 RSS 自动去除赞助商广告后收听
+- 把 YouTube 频道转为去广告的音频播客 feed
+- 本地推理环境下自托管管理个人播客库
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+ · 领域:媒体/播客工具
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `0cb8d24527a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `95ed75cf42ed` · [字段定义](../../DATASET.md)*

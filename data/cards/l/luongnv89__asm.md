@@ -2,9 +2,9 @@
 
 ⭐ 976 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
-**为 AI 编码 agent 统一安装与管理技能的 CLI**
+**为 AI coding agent 统一安装、检索与审计 skills 的 CLI**
 
-agent-skill-manager（asm）是一个面向 AI agent 与自动化的可脚本化 CLI，用于在 Claude Code、Codex、Cursor 等 21 个工具间安装、搜索、审计与组织技能。每个命令支持 --json 与 --yes 实现非交互使用；提供预安装安全扫描、重复与语义重叠审计、常驻上下文 token 成本统计，以及不安装即读取技能正文的 get 命令。另含可选 TUI；目录收录 88 个仓库的 7,298 个技能。要求 Node.js 22+ 与 git 2.20+。
+agent-skill-manager（asm）是一个面向 AI agent 与自动化的可脚本化 CLI：跨 Claude Code、Codex、Cursor 等 21 个 provider 安装、搜索、审计与组织 skills，目录收录 7,298 个 skills（88 个仓库）。所有命令支持 --json 与 --yes 实现非交互使用，另提供可选 TUI 本地浏览。关键机制包括安装前安全扫描（shell 执行/网络访问/凭证暴露）、常驻上下文 token 成本统计（stats --tokens）、residency 审计降级阶梯（installed/library/disabled/reference）以及 asm get 以零常驻方式读取 skill 正文。需要 Node.js 22+ 与 git 2.20+，MIT 许可、无遥测。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ agent-skill-manager（asm）是一个面向 AI agent 与自动化的可脚本化
 
 ## 能力要点
 
-- 跨 21 个 provider 的技能统一清单（asm list --json）
-- 预安装安全扫描：shell 执行、网络访问、凭据暴露检查
-- 常驻上下文 token 成本统计与 residency 审计降级阶梯
-- asm get 不安装即输出技能正文，零常驻成本
+- 跨 21 个 provider 的统一 skills 清单与重复审计（asm list/audit）
+- 每个 skill 的常驻 vs 正文 token 成本分别统计与 residency 审计
+- 安装前安全扫描：shell 执行、网络访问、凭证暴露检测
+- asm get 按 installed/library/index/registry 四级阶梯解析并输出 SKILL.md 正文
 
 ## 适用场景
 
-- 统一管理散落在多个 agent 工具目录中的技能
-- 在 CI 或脚本中非交互地安装与审计技能
-- 按 token 成本决定哪些技能降出常驻上下文
-- 临时借取一个技能目录供单次任务使用
+- 统一管理散落在 Claude Code、Codex、Cursor 等多个 agent 的 skills 安装
+- 控制 skills 对 agent 上下文窗口的常驻 token 开销
+- 在 CI 或脚本中以 --json/--yes 非交互方式安装与审计 skills
+- 安装前扫描第三方 skill 的安全风险
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:开发工具/agent 生态
 
 ## 证据(README 行号)
 
-> L12: **agent-skill-manager** (`asm`) is a scriptable CLI built for AI agents and automation — install, search, audit, an
 > L10: # CLI to install and manage agent skills
+> L12: **agent-skill-manager** (`asm`) is a scriptable CLI built for AI agents and automation — install, search, audit, an
+> L33: |**Providers**|21 providers (Agents, Claude Code, Pi, OpenCode, Codex, …)|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `c73b38a73b73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `b2707065d3c1` · [字段定义](../../DATASET.md)*

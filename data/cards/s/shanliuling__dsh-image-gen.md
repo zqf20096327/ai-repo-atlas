@@ -2,9 +2,9 @@
 
 ⭐ 1,965 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
 
-**DeepSeek Harness 对话内批量生图/改图的插件**
+**DeepSeek Harness 的对话生图插件：批量生成、编辑与多模型对比**
 
-以插件形式运行于 DeepSeek Harness 的图像创作工具：在对话中由 Agent 规划 Prompt 并批量生成图片（单次最多 10 张）、读取画布草图与圈选做局部编辑、按角色一致性做图生图、生成 GIF 与 SVG 输出。内置 500+ Prompt 灵感库与本地缓存，提供 Studio 参数工作台、多模型对比与图库管理。依赖宿主 DeepSeek Harness 与 Node.js ^22.19.0/>=24.0.0；通过 pnpm 安装插件，Provider 需自备 API Key 或订阅登录；tldraw 画布在 HTTPS 部署需另行填写 License Key。
+作为 DeepSeek Harness 的原生插件，让对话中的 Agent 具备图像生成能力：一句话批量生成最多 10 张图、识别画布草图与圈选区域做局部编辑、自动检索内置 500+ Prompt 灵感库并套用模板。提供 Studio 工作台精细调参、多模型并发对比、图库收藏与批量管理、GIF 动图与 SVG 输出。通过 pnpm 安装，需 Node.js 22.19+/24+，接入 Gemini、OpenAI、Seedream、DashScope、Grok、GLM-Image 等云 Provider 或本地 ComfyUI，订阅账号可免 API Key 登录使用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 对话批量生图：Agent 规划一组 Prompt 逐张生成，单次最多 10 张
-- AI 画布读取草图与圈选，支持局部编辑与草图转成图
-- 内置 500+ Prompt 灵感库，Agent 检索后自动套用模板
+- 对话批量生图单次最多 10 张，单张失败不影响其余图片
+- AI 画布读取草图与圈选区域，实现圈哪改哪的局部编辑
+- 内置 500+ Prompt 灵感库，Agent 自动检索并套用风格模板
 - 支持本地 ComfyUI 多命名工作流与多模型并发对比
 
 ## 适用场景
 
-- 给文章或小红书笔记一键配一组风格统一的插图
-- 在画布上圈出图片局部并要求替换
-- 同一 Prompt 用多个模型出图对比挑选
-- 用本地 ComfyUI 工作流在对话里生图
+- 为文章、小红书笔记批量生成统一风格的配图
+- 在画布上圈出图片局部并指示修改
+- 用本地 ComfyUI 算力在对话中私有化绘图
+- 同一 Prompt 并发调用多个模型对比出图效果
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L35: `dsh-image-gen` 是 DeepSeek Harness 的原生图像创作插件。它不是在对话框里塞一个生图按钮，而是让 **Agent 本身学会画图**：它能一次规划并生成一整组图，能看懂你在画布上的涂鸦和圈选，能自己去
-> L39: 支持：Gemini · OpenAI / Compatible · Seedream · DashScope · Grok Imagine · GLM-Image · 本地 ComfyUI
-> L76: 环境要求：DeepSeek Harness 稳定版本，Node.js `^22.19.0` 或 `>= 24.0.0`。
+> L148: - 用一句话描述数量和统一要求，Agent 会自己规划出一组 Prompt，**单次最多 10 张**，图片按顺序附在同一条回复里。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `23aca5c74c88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3204c2d695c9` · [字段定义](../../DATASET.md)*

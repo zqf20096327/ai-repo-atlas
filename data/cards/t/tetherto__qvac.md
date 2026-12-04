@@ -2,9 +2,9 @@
 
 ⭐ 850 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/tetherto/qvac) · [官网](https://qvac.tether.io) · 组织维护
 
-**在本地设备运行多种 AI 工作负载的开源 SDK**
+**本地端运行 AI 的开源 SDK：跨五平台离线推理**
 
-面向开发者的本地优先 AI SDK：提供 JavaScript/TypeScript 与 Python 客户端，以及带 OpenAI 兼容 API 的本地 HTTP 服务器，可作为模型提供方接入 OpenCode、OpenClaw 等工具。能力覆盖文本生成、嵌入、RAG、LoRA 微调、多模态推理、图像/视频/音乐生成、语音转写、说话人分离、TTS、翻译、OCR、BCI 与 VLA。内置 P2P 模型分发与盲中继，可在 NAT/防火墙环境下不经中心化基础设施获取模型。跨 Linux/macOS/Windows/Android/iOS。
+QVAC 是在本地设备运行 AI 工作负载的 SDK，支持 Linux、macOS、Windows、Android、iOS，提供 JavaScript/TypeScript 与 Python 客户端以及一个 OpenAI 兼容的本地 HTTP 服务器。能力覆盖文本生成、嵌入、RAG、LoRA 微调、图像/视频/音乐生成、语音转写、说话人分离、TTS、翻译、OCR、BCI 与 VLA 等，通过模块化后端包（llamacpp、diffusion-cpp、asr-ggml 等）实现。内置 P2P 模型获取与盲中继，无需集中式模型托管。面向构建本地优先、离线可用的 AI 应用开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- JS/TS 与 Python 双 SDK，附 OpenAI 兼容 HTTP 服务器（默认 127.0.0.1:11435）
-- 任务表覆盖生成、嵌入、RAG、LoRA 微调、多模态、图像/视频/音乐生成、转写、TTS、OCR、BCI、VLA
-- P2P 模型注册表直接从对等节点下载模型，含盲中继路由
-- 跨 Linux、macOS、Windows、Android、iOS 五平台单一代码库
+- SDK 提供 JS/TS 与 Python 客户端，另有 OpenAI 兼容的本地 HTTP 服务器（默认 127.0.0.1:11435）
+- 覆盖文本生成、RAG、图像/视频/音乐生成、转写、TTS、OCR、翻译等任务的能力表
+- 内置 P2P：从对等节点分布式获取模型，NAT 场景下经盲中继路由
+- 为 OpenCode、OpenClaw 等工具提供专用插件接入
 
 ## 适用场景
 
-- 在无网络/无云端 API 的设备上本地运行 LLM 推理
-- 为本地 AI 应用提供统一的多模态与语音 SDK
-- 把本地模型作为 OpenAI 兼容提供方接入现有 AI 工具
-- 构建点对点分发模型的去中心化应用
+- 在手机和桌面应用中离线运行 LLM 推理
+- 把本地模型作为 OpenAI 兼容 provider 接入现有 AI 工具
+- 在无云依赖的前提下部署 RAG 与语音转写功能
+- 通过 P2P 网络分发和获取模型权重
 
 ## 场景标签
 
-`模型网关` `RAG` `语音识别` `语音合成` · 领域:Agent 开发
+`推理引擎` `RAG` `语音识别` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L31: - **SDK** for building local-first AI applications and systems in JavaScript/TypeScript and Python.
 > L32: - **HTTP server** for using QVAC as a local model provider. Its OpenAI-compatible API lets you connect AI tools suc
+> L28: **QVAC** lets you run a comprehensive range of AI workloads locally using open models across Linux, macOS, Windows,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `c4f3bda858b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c762e585a9fe` · [字段定义](../../DATASET.md)*

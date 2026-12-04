@@ -2,9 +2,9 @@
 
 ⭐ 1,767 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/birdnet-team/BirdNET-Analyzer) · [官网](https://birdnet-team.github.io/BirdNET-Analyzer/) · 组织维护
 
-**面向科研人员的鸟类声学识别分析工具**
+**为科研人员处理音频数据的鸟类声学深度学习分析器**
 
-提供处理大量音频数据或单个音频文件的脚本与命令行工具（birdnet-analyze/segments/species/train/evaluate），面向无计算机背景的科研人员运行声学分析。通过 PyPI 安装，可选 extras 提供嵌入提取与相似性搜索、自定义分类器训练与超参自动调优、图形界面。模型托管于 Zenodo，支持 Windows/macOS/Linux 安装包及 Docker 镜像，要求 Python 3.11–3.13。
+BirdNET 的深度学习分析脚本集，用于处理大量音频数据或单个音频文件，识别鸟类声音以支持声学分析与研究。目标是让没有计算机背景的科学家能运行分析，仓库持续更新新模型与改进接口。提供 Windows/macOS 安装包、Linux AppImage 与 .deb、PyPI 包（含 CLI 工具与 GUI、嵌入检索、自定义分类器训练等可选扩展）以及 Docker 镜像。源码 MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 5 个命令行工具覆盖分析、片段、物种、训练与评估
-- 可选 extras：嵌入提取与相似性搜索、分类器训练自动调优、GUI
-- 提供 Windows/macOS/Linux 安装包及 Docker 镜像
-- 模型文件在 Zenodo 公开（BirdNET 3.0 与 2.4）
+- 识别鸟类声音的深度学习模型（BirdNET 3.0/2.4，模型托管于 Zenodo）
+- 提供 CLI 工具：analyze、segments、species、train、evaluate
+- 可选扩展：嵌入提取与相似度搜索、超参自动调优训练、GUI
+- 多种分发形式：PyPI、安装包/AppImage/.deb、Docker
 
 ## 适用场景
 
-- 批量分析野外录音中的鸟类物种
-- 训练自定义分类器识别本地物种
-- 提取音频嵌入并做相似性搜索
+- 批量处理野外观测录音并识别鸟类物种
+- 训练自定义鸟类声学分类器
+- 提取音频嵌入并做相似度检索
 
 ## 场景标签
 
-`科研工具` `微调` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L21: This repo contains BirdNET scripts for processing large amounts of audio data or single audio files.
 > L22: This is the most advanced version of BirdNET for acoustic analyses and we will keep this repository up-to-date with
-> L57: This provides the command line tools `birdnet-analyze`, `birdnet-segments`, `birdnet-species`, `birdnet-train` and 
+> L75: Developed by the K. Lisa Yang Center for Conservation Bioacoustics at the Cornell Lab of Ornithology in collaborati
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8bac174027b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a4db60158202` · [字段定义](../../DATASET.md)*

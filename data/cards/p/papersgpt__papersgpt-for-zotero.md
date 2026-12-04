@@ -1,10 +1,10 @@
 # papersgpt/papersgpt-for-zotero
 
-⭐ 2,724 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com)
+⭐ 2,724 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com) · 组织维护
 
-**为 Zotero 用户提供的全库检索与文献问答 AI 插件**
+**Zotero 的 AI 研究插件：深度研究、全文库检索与多 PDF 对话**
 
-运行于 Zotero 内的插件（.xpi 安装），本地解析并索引整个文献库，支持单篇/多篇/全库三种问答模式，附带 Literature Radar 订阅 arXiv、PubMed 等源的新论文摘要，AutoPilot 可批量读取文献集合并将结果写入 Zotero 笔记。模型侧支持 30+ 云端 LLM、内置本地模型、自定义 OpenAI 兼容端点与 Ollama，解析、索引与检索均在本地完成，回答附带可点击跳转的引文。提供 MCP Server 与 Agent SKILL 接入 Claude Desktop、Cursor 等客户端。需 Zotero 7 及以上，App 部分暂不可在中国大陆和欧盟使用。
+以 Zotero 插件（.xpi）形式提供的 AI 研究工具，本地解析并索引库内 PDF，提供 Deep Research 代理模式（规划→检索→阅读→核验→撰写带引用报告）、单篇/多篇/全库对话、Literature Radar 新文献追踪（arXiv、PubMed 等七个来源）以及 AutoPilot 批量阅读并写入 Zotero 笔记。支持 30+ 云端模型、内置本地模型、自定义 OpenAI 兼容端点与 Ollama；解析与检索全部本地进行。兼容 Zotero 7-10，覆盖 macOS/Windows/Linux，AGPL-3.0 许可，暂不在中国大陆与欧盟提供。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 全库检索：对数千篇 PDF 索引后自然语言提问，附可点击跳转引文
-- Literature Radar 订阅 arXiv/PubMed 等 7 个源，摘要直达 Zotero
-- AutoPilot 批量读取文献集合并输出结构化 Zotero 笔记
-- 内置 MCP Server 与 Agent SKILL，接入 Claude Desktop/Cursor 等客户端
+- Deep Research 代理模式：多步骤规划执行并输出可点击跳转的引用
+- 全库本地索引与检索（1 万 PDF 实测约 7 分钟索引、19.5 ms 平均查询）
+- 支持 30+ 云端 LLM、内置离线本地模型、OpenAI 兼容端点与 Ollama
+- 内置 Zotero MCP Server，可接入 Claude Desktop/Cursor 等 MCP 客户端
 
 ## 适用场景
 
-- 对整个 Zotero 文献库跨论文提问和横向对比
-- 订阅研究方向的新论文每日摘要
-- 让 AI 过夜批量阅读一个文献集合并整理笔记
-- 把本地 Zotero 库接入 Claude Desktop 等客户端
+- 让 AI 通读整个 Zotero 文献库并回答跨论文问题
+- 自动追踪研究主题的新论文并接收每日摘要
+- 夜间批量阅读上百篇论文并生成结构化笔记
+- 对比多篇论文的方法、结果与争议点
 
 ## 场景标签
 
-`知识库管理` `科研工具` `文档问答` · 领域:知识与检索
+`科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: **PapersGPT** is a professional AI research tool for Zotero, built for deep research across your entire library. Mor
-> L20: |**What it is**|Professional AI research agent and plugin for Zotero — deep-research your library: chat with PDFs, 
-> L52: PapersGPT parses and indexes every PDF in your Zotero library **locally** — structure-aware, so headings, sections 
+> L5: **PapersGPT** is a professional AI research tool for Zotero. Its newest capability, **Deep Research**, turns PapersG
+> L22: |**What it is**|Professional AI research agent and plugin for Zotero — Deep Research agents that plan and execute m
+> L48: PapersGPT indexes your entire Zotero library (thousands of PDFs) locally. Just ask in natural language and get answ
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a81f48c652b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b0ed52136279` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # instavm/coderunner
 
-⭐ 903 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
+⭐ 903 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 个人维护
 
-**给 AI agent 的本地沙箱：隔离执行其代码与操作**
+**在本地设备运行沙箱 AI 助手并为其他 agent 提供沙箱与文件搜索**
 
-基于 Apple container 的本地沙箱工具，将 AI agent 生成的代码放入 VM 级隔离容器中执行，可配置 CPU/内存限制、/workspace 主机目录挂载（默认只读）与 outbound 网络开关。通过内置 MCP server（端口 8222）向 Claude Code、Claude Desktop、OpenCode、OpenAI Agents、Gemini CLI、Kiro 等客户端暴露 execute_python_code、命名会话隔离内核、Playwright 抓取及技能系统（PDF/图像处理，可自定义 SKILL.md）。要求 Mac + Apple Silicon + Python 3.10+，提供 InstaVM 云端托管方案。
+CodeRunner 运行在用户自己的电脑上：安装时读取芯片与内存自动挑选并下载合适的本地模型（自带 llama.cpp，无需另装运行时），助手在带桌面和 Chrome 的 Linux 沙箱 VM 内规划、浏览并执行代码，屏幕实时可见且用户可随时接管。付费、发送、删除等敏感操作需用户审批。沙箱通过带令牌认证的 MCP 服务器向 Claude Code、Codex、Gemini CLI 等客户端开放，另提供本地文件索引搜索（语义+关键词混合）供其他 agent 调用。macOS 26（Apple silicon）或 Linux Docker 可安装，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- VM 级隔离容器，支持 CPU/内存限制与只读/读写挂载控制
-- 内置 MCP server，兼容 Claude Code/Desktop、OpenCode、Gemini CLI、Kiro 等客户端
-- 命名会话隔离的持久 Jupyter 内核，最多 5 个并发会话
-- 可扩展技能系统（SKILL.md + scripts），含 PDF 表单替换等内置技能
+- 读取硬件自动选型本地模型，自带 llama.cpp 或可切换 Ollama
+- Linux 沙箱 VM 可实时观看并接管，敏感操作需审批
+- 通过 MCP 向 Claude Code/Codex/Gemini CLI 等提供沙箱执行
+- 本地文件索引搜索：语义+关键词， secrets 与隐私文件不索引
 
 ## 适用场景
 
-- 让 AI agent 写的代码在隔离沙箱中执行，不直接碰主机
-- 处理不可信输入的代码或多个互不共享状态的 agent 并行运行
-- 限制 agent 的网络与文件访问范围
+- 让 AI 助手在本地 VM 里自主完成研究型任务
+- 给 Claude Code 等 agent 提供安全的代码执行沙箱
+- 在本地对文档、笔记、截图等内容做语义搜索
+- 对联网浏览任务做审批与网络边界控制
 
 ## 场景标签
 
- · 领域:开发工具/agent 基础设施
+`AI 助手` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L6: CodeRunner helps you sandbox your AI agents and its actions inside a sandbox.
-> L101: MCP server will be available at: `http://coderunner.local:8222/mcp`
-> L331: - **Sandbox Container:** Isolated execution environment with Jupyter kernel
+> L8: The sandbox also serves your own agents: Claude Code, Codex and others can run code in it over MCP.
+> L26: - You do not need a model runtime. Setup fetches its own `llama.cpp`: on a Mac with a Core ML embedding model, on L
+> L71: Code runs in a Linux VM (Apple `container` on macOS 26, Docker elsewhere) with an authenticated MCP server and a `/
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `a46bd61c5ea9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `058a77382f36` · [字段定义](../../DATASET.md)*

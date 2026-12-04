@@ -2,9 +2,9 @@
 
 ⭐ 678 · Kotlin · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
 
-**本地离线 LLM 聊天与图像/视频/音乐生成应用**
+**移动端与桌面的本地 LLM 聊天及图像/视频/音乐生成应用**
 
-面向 Android、iOS 与 Windows/macOS/Linux 桌面的开源端侧 AI 应用：在同一 App 内提供多轮聊天（RAG 记忆、联网搜索、TTS）、自主 Agent（函数调用、MCP 工具、Termux 命令生成）、Stable Diffusion 图像生成、LTX-Video 视频生成、Magenta Realtime 2 音乐生成，以及转录、翻译、图像超分、物件擦除等工具。推理全部在设备端完成，支持 LiteRT-LM、llama.cpp（GGUF）、ONNX Runtime 等引擎与 CPU/GPU/NPU 加速；Flash streaming 使超出内存的 MoE 模型也能运行。Windows 安装包尚未代码签名。
+跨 Android、iOS、Windows、macOS、Linux 的开源本地 AI 应用：聊天（RAG 记忆、网页搜索、TTS、多模态输入）、自主 AI Agent（设备函数调用、MCP 工具、Termux 命令生成与执行）、基于 Stable Diffusion 1.5 的图像生成、LTX-Video/SANA-Video 端侧视频生成、Stable Audio/Magenta Realtime 本地音乐生成，以及离线转录、翻译、图像超分、媒体搜索等工具。桌面版可运行 Claude Code 与 Codex 于本地模型上，并对外提供 OpenAI/Anthropic 兼容 API。无账户、无云端，模型经 NPU/GPU/CPU 加速本地运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 端侧运行聊天、图像/视频/音乐生成，无需联网与账号
-- llama.cpp/LiteRT-LM/ONNX Runtime 等多引擎，支持 CPU/GPU/NPU 加速与自动回退
-- Flash streaming 可运行超过设备内存的 MoE 模型
-- AI Agent 支持设备函数调用、MCP 工具与 Termux 命令执行
+- 端侧 LLM 聊天、图像、视频、音乐生成的多工具套件
+- AI Agent 支持设备函数调用、MCP 工具与 Termux 命令执行（含错误自动修正循环）
+- 视频生成支持 Snapdragon/MediaTek/Tensor NPU 分芯片编译构建
+- 桌面版对外提供 OpenAI 与 Anthropic 兼容 API
 
 ## 适用场景
 
-- 在手机上离线运行本地大模型聊天和文生图/文生视频
-- 用本地模型跑 Codex 或 Claude Code 进行代码编辑
-- 无网络环境下离线转录、翻译语音和图像
-- 本地索引并按文字描述搜索手机相册和视频片段
+- 在无网络或注重隐私的设备上离线使用聊天、转录与翻译
+- 在手机上从文本生成本地图片、视频与音乐
+- 用本地模型在 Termux 中运行 Codex/Claude Code 编写应用
+- 为其他本地应用提供 OpenAI/Anthropic 兼容 API 服务
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `视频生成` `RAG` · 领域:对话与助手
+`聊天机器人` `编码 Agent` `图像生成` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **LLM Hub** is an open-source app for on-device LLM chat, image generation, video generation, and music generation, 
-> L114: - **100% on-device processing** - no internet required for inference
-> L121: - Several on-device engines: LiteRT-LM, MediaPipe, llama.cpp (GGUF) and ONNX Runtime on Android; llama.cpp, Apple 
+> L63: |**Video Generator**|Generate videos from text prompts or images: LTX-Video and SANA-Video 2B on Android (NPU on Sn
+> L13: **LLM Hub Desktop 0.1.3** is out: native apps for Windows, macOS and Linux. Chat with local models, run Claude Code
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3002615f8054` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d16ea19356b0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,190 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/fangwei123456/spikingjelly) · [官网](https://spikingjelly.readthedocs.io) · 组织维护 · 中文 README
 
-**基于 PyTorch 的脉冲神经网络开源深度学习框架**
+**基于 PyTorch 的脉冲神经网络（SNN）深度学习框架**
 
-SpikingJelly 是一个 PyTorch 原生的 SNN 框架，支持大规模脉冲神经网络训练与推理。提供脉冲神经元、代理梯度等组件与预定义模型，支持 ANN2SNN 转换、14 个神经形态/事件数据集、FLOPs/SynOps 剖析与能耗估计，以及 NIR、Lava、灵汐硬件的交换/部署接口。算子执行按设备自动选择 Torch/Triton/原生 CUDA；支持内存高效训练、分布式与混合精度。安装要求 Python>=3.11、Torch>=2.6，许可证 Apache-2.0，由北京大学与鹏城实验室等机构维护。
+SpikingJelly 是构建在 PyTorch 之上的 SNN 框架，提供脉冲神经元、代理梯度等组件与预定义模型，支持大规模训练与推理。关键机制包括：ANN2SNN 转换、Torch/Triton/原生 CUDA 算子自动选择、脉冲压缩的省内存训练与实验性多 GPU 分布式执行；内置 14 个脉冲神经形态数据集（如 CIFAR10-DVS、DVS128 Gesture），并提供 NIR/Lava/灵汐硬件的模型导出接口。安装要求 Python>=3.11、Torch>=2.6，原生 CUDA 扩展为可选构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ SpikingJelly 是一个 PyTorch 原生的 SNN 框架，支持大规模脉冲神�
 
 ## 能力要点
 
-- PyTorch 原生 API 与 ANN2SNN 转换
-- 14 个事件驱动/神经形态数据集及预处理流水线
-- 自动选择 Torch/Triton/原生 CUDA 算子执行，支持 fp8 等低精度
-- 导出至 NIR、Lava 与灵汐神经形态硬件
+- PyTorch 原生 SNN 组件：脉冲神经元、代理梯度、ANN2SNN 转换
+- Torch/Triton/可选原生 CUDA 算子按设备与执行路径自动选择
+- 14 个事件/神经形态数据集支持原始事件与帧表示
+- NIR、Lava、灵汐神经形态硬件的导出与部署接口
 
 ## 适用场景
 
-- 构建和训练脉冲神经网络模型
-- 在神经形态数据集上做事件视觉/语音任务训练
-- 将 ANN 转换为 SNN 并部署到神经形态硬件
-- 分析 SNN 推理的脉冲数与能耗
+- 训练脉冲神经网络做事件相机数据分类
+- 把已训练的 ANN 模型转换为 SNN
+- 将 SNN 模型导出到神经形态芯片或其他框架
+- 对 SNN 做 FLOPs/SynOps/能耗估算分析
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ SpikingJelly 是一个 PyTorch 原生的 SNN 框架，支持大规模脉冲神�
 
 > L18: SpikingJelly is a PyTorch-native framework for spiking neural networks (SNNs), with support for large-scale SNN tra
 > L72: |SNN modeling|Activation-based SNN components: spiking neurons, surrogate gradients, stateful and stateless modules
-> L105: SpikingJelly includes the following event-based and neuromorphic datasets:
+> L187: The main institutions behind SpikingJelly are Multimedia Learning Group, Institute of Digital Media (NELVT), Pekin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `0e7eda5222bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0154487904b5` · [字段定义](../../DATASET.md)*

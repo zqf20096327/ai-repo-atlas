@@ -2,9 +2,9 @@
 
 ⭐ 82,178 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
 
-**用 AI 工具从文档或主题生成原生可编辑 PPTX 的工作流**
+**让 AI 从文档或主题生成原生可编辑 PPTX 的工作流**
 
-PPT Master 是运行在具备 agent 能力的 AI 工具（如 Claude Code）中的本地工作流：用户给出主题或源文件（PDF、DOCX、网页等），由 AI 在本地完成分析、分页设计与导出，生成原生可编辑的 .pptx，包含原生形状、母版/版式、数据图表与表格、过渡动画、旁白音频等。它本身是流程定义而非模型，效果取决于所用模型（README 建议大上下文窗口模型），token 消耗较高；除模型调用及可选的搜索/图像/语音服务外，数据留在本机。
+以工作流（skill）形式运行在任何具备 agent 能力的 AI 工具中：用户在聊天里给出主题或源文件，工具在本机完成分析、逐页设计与导出，生成原生可编辑的 .pptx（母版、原生形状、数据图表与表格、过渡动画、旁白音频）。除 AI 模型调用及可选的搜索/图像/语音服务外，全部流程在本地运行。需要自行安装 Python 并自担模型 token 成本；SmartArt 为有意省略项，低成本模型的输出质量有差距。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@ PPT Master 是运行在具备 agent 能力的 AI 工具（如 Claude Code）中�
 
 ## 能力要点
 
-- 生成原生 PowerPoint 对象：形状、母版/版式（p:sldMaster 继承）、数据图表与表格
-- 支持从自有 .pptx 模板生成、填充已有演示文稿并保留设计、添加原生动画与旁白
-- 本地运行，任何具备 agent 能力的 AI 工具均可驱动
-- MIT 许可，免费开源，成本仅为模型 token
+- 生成原生 PowerPoint 对象：母版、形状、数据图表/表格，而非文本框或贴图
+- 支持从自有 .pptx 模板生成、填充旧模板保留设计、为成品添加动画与旁白
+- 数据本地处理，任何 agent 型 AI 工具均可驱动，无平台锁定
+- 非 .docx 等旧格式需可选安装 Pandoc
 
 ## 适用场景
 
-- 把 PDF 或 DOCX 报告转成可继续编辑的 PPT
-- 基于公司自有模板生成品牌风格演示文稿
-- 为完成的幻灯片添加原生过渡、动画和语音旁白
+- 把 PDF/DOCX 资料一键变成可在 PowerPoint 里继续编辑的演示文稿
+- 从参考资料提炼可复用的品牌/版式模板
+- 为已完成的 PPT 补充原生过渡、动画和旁白
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L73: In practice, it runs as a workflow ("skill") inside any agent-capable AI tool: ask in chat — "make a deck from this
 > L81: - **No platform lock-in** — any agent-capable AI tool can drive it; Kimi, Gemini, GPT, Claude, and other models all
+> L87: > `harness + model = agent` — PPT Master only owns the workflow; the model sets the ceiling. Recommended: **Kimi K3
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `a169826549bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `58f08667aaf9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,205 · C++ · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
 
-**从 SSD 流式加载 MoE 专家，跑超内存/显存的大模型**
+**让个人用户从 SSD 运行超出内存/显存的 MoE 大模型**
 
-基于 llama.cpp 构建的推理引擎，通过从 SSD 流式加载 MoE 专家权重，使模型体积超出 RAM/VRAM 时仍可运行；读取标准 GGUF 文件，提供终端聊天、浏览器 Web UI 及 OpenAI 兼容 API。macOS (Metal) 提供预编译包，Windows (CUDA/Vulkan) 同样有预编译包，Linux 从源码构建（支持 CUDA/ROCm/Vulkan），另有 NVIDIA GPU 的 Docker 镜像和无终端的桌面应用。已测试 DeepSeek、Qwen、Gemma 等多款 MoE 模型的多种量化版本。
+基于 llama.cpp 的推理引擎，通过从 SSD 流式加载 MoE 专家权重，运行总参数量超过 RAM/VRAM 的大模型；读取标准 GGUF 文件，提供浏览器聊天界面与 OpenAI 兼容 API（默认 127.0.0.1:8080/v1，无鉴权）。macOS/Windows 提供预编译包与桌面应用 WiCi Infer，Linux 从源码构建（约 2-12 分钟，需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 及 CUDA 或 ROCm SDK），Linux 上也可直接使用预构建 Docker 镜像。已测试 DeepSeek-V4.1-Flash-1017、Qwen3.8 Flash Next 等模型的多种量化版本，并在四种硬件上给出与 llama.cpp 的 token/s 基准数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MoE 专家权重从 SSD 流式加载，模型可超出 RAM/VRAM 容量
-- 读取标准 GGUF 文件，无内存参数配置
-- 提供 OpenAI 兼容 API 与浏览器聊天界面
-- 提供 macOS/Windows 预编译包、Linux 源码构建与 Docker 镜像
+- 从 SSD 流式加载 MoE 专家，运行超出 RAM/VRAM 的模型
+- 读取标准 GGUF 文件，支持 Unsloth/mrfakename 等多种量化
+- 提供浏览器聊天界面与 OpenAI 兼容 API
+- macOS Metal 与 Windows CUDA/Vulkan，Linux CUDA/ROCm（部分进行中）
 
 ## 适用场景
 
-- 在消费级显卡和有限内存的机器上运行数百 GB 的 MoE 大模型
-- 本地起 OpenAI 兼容 API 供客户端调用
-- 不想装开发工具链时用桌面应用下载模型并聊天
+- 在没有大内存工作站的机器上运行 763B/816B 级 MoE 模型
+- 本地启动兼容 OpenAI API 的推理服务供其他客户端调用
+- 为不同 GPU/内存配置的机器挑选合适量化版本并测速
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `996a5fd9664d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `59532822943b` · [字段定义](../../DATASET.md)*

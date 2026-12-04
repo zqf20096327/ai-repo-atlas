@@ -2,9 +2,9 @@
 
 ⭐ 4,182 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护 · 中文 README
 
-**为 AI 代理与企业搜索提供带权限感知的知识上下文层**
+**为企业与 AI agent 提供跨 50+ 系统的权限感知搜索与引用回答**
 
-开源的企业上下文平台：通过 50+ 连接器同步 Slack、Google Drive、Jira、Confluence、GitHub、Microsoft 365 等系统及其权限，建立统一索引与知识图谱。查询由代理循环处理，组合混合检索、grep 模式匹配、图谱导航与全文阅读，每个工具调用按请求者权限过滤，答案带块级引用。可通过 MCP、Node/Python/Go SDK 将同一上下文提供给自己的代理与应用；支持 Docker 自托管或云版本，另设含多租户、SSO、审计日志的 Enterprise Edition。
+PipesHub 是一个开源的企业上下文层平台：通过 50+ 连接器同步 Slack、Google Drive、Jira、Confluence、GitHub、Microsoft 365 等系统的内容与权限，构建索引与知识图谱。回答由 agent 循环产生，结合混合检索、grep 模式匹配、知识图谱导航与全文阅读，每次工具调用按请求者权限过滤，回答附带块级引用。可通过 MCP、Node/Python/Go SDK 被自建 agent 与编码助手调用，支持自托管或使用官方云服务，另提供含多租户、SSO、审计日志的 Enterprise Edition。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 50+ 企业系统连接器，同步数据并保留源系统权限
-- 代理循环式检索：混合搜索 + grep + 知识图谱导航 + 全文阅读
-- 块级引用答案，权限在每次工具调用时按请求者校验
-- MCP Server 与 Node.js/Python/Go SDK 供外部代理和应用接入
+- 50+ 企业系统连接器，实时与定时索引并同步权限
+- agent 循环回答：混合检索、grep、知识图谱导航、全文阅读
+- 每次工具调用按请求者权限过滤，答案带块级引用
+- 通过 MCP server 与 Node/Python/Go SDK 对外提供检索能力
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等编码代理安全读取公司知识并带引用回答
-- 为团队搭建跨 50+ 应用的统一企业搜索与问答
-- 以 SDK 在自有应用中嵌入带权限过滤的检索
-- 以无代码方式构建执行企业工具动作的代理
+- 让企业员工跨 Slack、Drive、Jira 等系统统一搜索并获得带引用的回答
+- 给 Claude Code 或 Cursor 等编码助手接入公司内部知识
+- 在自己的 agent 或应用中嵌入权限过滤的企业检索
 
 ## 场景标签
 
-`RAG` `语义搜索` `知识图谱` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L41:  PipesHub is an open-source platform for connecting AI applications to the knowledge stored across your company's b
 > L43: Connect Slack, Google Drive, GitHub, Microsoft 365, Notion and 50+ other systems. Search across them and get answer
-> L57: PipesHub builds a **unified context layer** across documents, conversations, structured data, wikis, tickets and co
-> L229: over MCP for any compatible client, or through the SDKs when you are calling it
+> L66: Questions are answered by an **agent loop**, not a single retrieve-then-generate pass. The agent plans, calls tools
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8d7e2e3266c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ba09cf8d76cd` · [字段定义](../../DATASET.md)*

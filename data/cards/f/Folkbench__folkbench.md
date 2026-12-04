@@ -2,9 +2,9 @@
 
 ⭐ 5,593 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Folkbench/folkbench) · [官网](https://folkbench.com) · 组织维护 · 中文 README
 
-**为开发者评测与比较 AI API 中转站的榜单与切换工具**
+**AI API 中转站评测榜单与客户端配置切换工具**
 
-Folkbench 将 AI API 中转站（第三方 API 网关）的公开目录、榜单快照与降智监控汇总在一起：按模型比较各线路的可用率、稳定性、响应速度与会话成本，并附选站指南与充值风险提示。另提供开源桌面客户端 Folkbench Switch（Tauri + Rust），保存服务商的 Base URL 与 API Key，预览配置差异后写入 Claude Code、Codex、Gemini CLI 等工具的本地配置文件，支持凭据暂存与恢复、托盘快速切换与本机脱敏代理。
+Folkbench 提供 AI API 中转站的公开榜单、快照与降智监控：按可用率、稳定性、响应速度、会话成本等维度收录探针结果，并给出选站指南与充值风险提示。配套开源桌面客户端 Folkbench Switch（Tauri + Rust），保存服务商 Base URL 与 API Key，在 Claude Code、Codex、Gemini CLI、Aider 等工具的本地配置文件间写入/切换线路，支持配置差异预览、凭据暂存与本机脱敏代理。提供 macOS/Windows 安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Folkbench 将 AI API 中转站（第三方 API 网关）的公开目录、榜单
 
 ## 能力要点
 
-- 公开快照榜单：按模型比较可用率、稳定性、价格与会话成本
-- 降智监控：探针一致率、输入/思考 Token 与模型指纹
-- Switch 桌面客户端一键写入 7 类 CLI 工具的本地配置
-- 可选本机代理脱敏：请求发出前替换 API Key、邮箱与 IP
+- 公开快照榜单：比较各中转站可用率、稳定性、响应速度与成本
+- 降智监控：身份探针一致率、Token 与模型指纹检测
+- Folkbench Switch 桌面客户端在多工具间一键切换中转线路
+- Codex OAuth 凭据暂存恢复与本机 API Key 脱敏代理
 
 ## 适用场景
 
-- 为中转站充值前查看可用率与价格榜单
-- 检测某个中转站接口的模型一致性
-- 在多个 CLI 编程工具间切换中转站配置
+- 接入 Claude Code 前对比各中转站的可用率与会话成本
+- 检测所购中转线路是否返回与官方一致的模型结果
+- 在多家服务商之间切换而不手工改各 CLI 的配置文件
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Folkbench 将 AI API 中转站（第三方 API 网关）的公开目录、榜单
 
 ## 证据(README 行号)
 
-> L170: Folkbench 把 AI 中转站的公开目录与榜单快照放在一起，让你按模型比较可用率、稳定性、响应速度和成本。选好线路后，用 **Folkbench Switch** 在本地管理 Claude Code、Codex、Gemin
-> L203: Switch 是基于 Tauri + Rust 的开源桌面客户端。保存服务商的 Base URL 与 API Key，预览配置差异，再应用到目标工具；需要时切换线路或恢复原有配置。
+> L171: Folkbench 把 AI 中转站的公开目录与榜单快照放在一起，让你按模型比较可用率、稳定性、响应速度和成本。选好线路后，用 **Folkbench Switch** 在本地管理 Claude Code、Codex、Gemin
+> L204: Switch 是基于 Tauri + Rust 的开源桌面客户端。保存服务商的 Base URL 与 API Key，预览配置差异，再应用到目标工具；需要时切换线路或恢复原有配置。
+> L185: |不同中转站的模型表现是否一致？|降智监控|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `303b9e351054` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fefa107aeb7c` · [字段定义](../../DATASET.md)*

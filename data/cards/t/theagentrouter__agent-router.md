@@ -2,9 +2,9 @@
 
 ⭐ 2,483 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/theagentrouter/agent-router) · [官网](https://theagentrouter.ai/) · 组织维护
 
-**为应用与平台团队统一接入生成式 AI 服务的 API 网关**
+**平台团队的 AI 流量网关：统一接入各家生成式 AI 服务**
 
-基于 Envoy Gateway 构建的 AI 流量控制平面，前身是 Envoy AI Gateway，现为 Agentic AI Foundation 项目。为应用团队提供统一的 OpenAI 兼容 API，覆盖托管服务商、自托管推理服务与 MCP 服务器；平台团队可在同一位置集中管理凭证、路由、配额、故障转移与用量归属。支持 Kubernetes 部署的两级网关模式，一级网关负责认证与全局限流，二级网关对自托管模型集群做细粒度控制。以 Go 模块、CLI（aigw）、容器镜像与 Helm chart 形式分发，采用 Apache 2.0 许可。
+基于 Envoy Gateway 构建的 AI/Agent 流量控制面（前身为 Envoy AI Gateway，现属 Agentic AI Foundation）。为应用团队提供统一的 OpenAI 兼容 API，覆盖托管服务商、自托管推理与 MCP 服务器；平台团队集中管理凭证、路由、配额、故障转移与用量归因。提供两层网关模式：一级网关负责认证、顶层路由与全局限流，二级网关对自托管模型提供细粒度控制与 endpoint picker。可单机运行（aigw CLI）或部署于 Kubernetes。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 提供 OpenAI 兼容的统一 API，对接多种托管与自托管推理服务
-- 集中管理凭证、路由、配额、failover 与用量归属
-- 两级网关模式支持自托管模型集群与 endpoint picker
-- 部署物延续原 Envoy AI Gateway 命名（CRD、CLI、镜像、Helm chart 不变）
+- 统一的 OpenAI 兼容 API 接入托管与自托管模型及 MCP 服务器
+- 两层网关模式：认证/限流/路由与自托管推理的细粒度控制分层
+- 由 Envoy 强制执行凭证、配额、故障转移与用量归因
+- 从 Envoy AI Gateway 更名，CRD、CLI、镜像与许可（Apache 2.0）均不变
 
 ## 适用场景
 
-- 在 Kubernetes 上为多个模型服务商做统一入口与认证
-- 为自托管模型推理集群做细粒度接入控制与限流
-- 让应用通过一个 OpenAI 兼容端点访问不同 LLM 服务
+- 为多个模型服务商提供统一 API 入口并集中管理密钥
+- 在 Kubernetes 上用 Envoy Gateway 管理自托管推理集群的流量
+- 跨服务商配置配额、限流与故障转移
+- 对多团队的 AI 调用做用量归因与配额分配
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L7:  The open source control plane for AI and agent traffic, powered by Envoy.
 > L18: Agent Router gives application teams one consistent, OpenAI-compatible API for every model and tool, from hosted pr
-> L46: When using Agent Router, we refer to a two-tier gateway pattern. **The Tier One Gateway** functions as a centralize
+> L42: Then point any OpenAI-compatible client at `http://localhost:1975/v1`. See the CLI guide for installation and provi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `719e6184a771` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b47603e75acc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 4,512 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
-**为 AI 编码 agent 管理技能/插件/MCP 依赖的包管理器**
+**面向编码 agent 供应链的依赖管理器**
 
-APM 将 coding agent 加载的技能、指令、提示词、hooks、插件与 MCP 服务器当作依赖管理：apm.yml 声明一次，apm install 按每个工具各自的配置格式写入并记录 commit 与 SHA-256 到 apm.lock.yaml，支持传递依赖解析与 GitHub Action CI 安装。面向在多仓库、多 agent 工具环境下协作的团队，提供完整性校验、漂移检测、内容扫描、审批机制与组织级策略（apm-policy.yml）在 PR 上强制执行。定位是依赖管理层，不充当沙箱。
+APM 把 agent 加载的 skills、plugins、MCP servers 等当作依赖管理：用一个 apm.yml 清单声明，apm install 按各 harness（Claude Code、GitHub Copilot、Cursor、Codex 等）的自身格式写入配置，并用 apm.lock.yaml 记录 commit 与 SHA-256 哈希以保证可复现与完整性校验。提供传递依赖解析、漂移检测、隐藏 Unicode 内容扫描、组织级策略（apm-policy.yml）与 CI 门禁。面向在团队/组织规模运行编码 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ APM 将 coding agent 加载的技能、指令、提示词、hooks、插件与 MC
 
 ## 能力要点
 
-- 一份 manifest 写入 Copilot/Claude Code/Cursor 等九种 harness 各自格式
-- lockfile 记录 commit 与 SHA-256，哈希不符即拒绝
-- apm audit 做漂移检测与 PR 门禁，支持 CycloneDX/SPDX 导出
-- org policy 支持 warn/block 模式与审批 hooks/MCP 服务器
+- 一个清单声明、按各 harness 自身格式写入，支持 9 种编码 agent 工具
+- 锁文件记录 commit 与 SHA-256 哈希，支持 --frozen 可复现安装与漂移检测
+- 安装时扫描隐藏 Unicode 指令注入字符并阻断高危发现
+- 组织级 apm-policy.yml 策略与 apm audit --ci PR 门禁，支持 CycloneDX/SPDX 导出
 
 ## 适用场景
 
-- 团队统一管理多仓库的 agent 技能与 MCP 服务器依赖
-- 在 CI 中校验 agent 配置未漂移或引入未审批来源
-- 企业通过内部 marketplace 分发审批过的插件与技能
+- 团队统一管理各仓库中 agent 的 skills 与 MCP server 配置
+- 在 CI 中校验 agent 依赖与锁文件一致，防止配置漂移
+- 企业通过自建 marketplace 发布经审批的 agent 能力包
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:AI 开发工具链/依赖管理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `a89a30904201` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `d3b4d965b3a9` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # aipoch/open-science
 
-⭐ 5,529 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护
+⭐ 5,529 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护 · 中文 README
 
-**面向科研人员的本地优先 AI 研究工作台**
+**面向科研人员的本地优先 AI 研究工作台，产出可复现研究包**
 
-本地优先的开源桌面应用，面向科研与 agent 工作流：会话中可运行 Python/R Notebook、引用 Zotero 文献、生成图表并通过 Provenance 追溯文件版本的输入、代码与执行历史；结果可导出为可共享的 .science 研究包或英文配音的 Research Film。通过 MCP 暴露 Core/Research/Literature 三组服务器供外部 agent 接入，模型后端可配置任意 provider。提供桌面安装包、独立 CLI 与 npm 包，覆盖 macOS/Windows/Linux。
+本地优先、模型后端可配置的开源桌面研究工作台，覆盖 macOS、Windows 与 Linux。核心工作流为创建研究项目、描述目标并附带文件、选择模型与审批模式后由 agent 执行 Python/R 代码；结果带 Provenance 溯源证据。可将对话分支、文件版本与验证证据导出为 .science 研究包供他人导入审查，或生成带英文旁白的 Research Film（HTML 播放器/MP4）。提供桌面安装包、独立 CLI 与 Web UI；通过 MCP 服务器（core/research/literature 三组）接入外部 agent 客户端。导入的会话为只读，且不复制原配置的凭据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- .science 研究包与 Research Film 用于结果交接与追溯
-- MCP 三组服务器（Core/Research/Literature）供外部 agent 连接
-- Notebook 支持 Python/R 执行与 Provenance 溯源
-- 提供桌面安装包、独立 CLI 与 npm 三种安装方式
+- .science 研究包：导出对话分支、文件版本与验证证据，接收方可溯源审查
+- Research Film：从会话记录生成带英文旁白的 HTML 播放器或 MP4
+- 通过 MCP 三组本地服务器（core/research/literature）接入外部 agent 客户端
+- 内嵌 Python/R 执行与 Notebook 管理，Artifacts 按轮次归组并批量下载
 
 ## 适用场景
 
-- 管理文献筛选、数据分析与结果复现的科研流程
-- 把研究过程打包分享给同行复核证据
-- 让自有 agent 通过 MCP 操作科研工作台
-- 在本地环境运行可追溯的 Python/R 分析
+- 本地运行 agent 完成数据分析并保留每步证据链
+- 把研究结果打包给同行复现和核查
+- 给已有的 coding agent 客户端挂接科研工作台工具
 
 ## 场景标签
 
-`数据分析` `科研工具` `工作流自动化` · 领域:效率与自动化
+`数据分析` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L132: ### Connect your own agent through MCP
-> L211: |Choose a model|Connect a supported provider or custom gateway, or use a supported Claude or Codex subscription. A
+> L3:  AIPOCH Open-Science is a local-first open-source AI research workbench for reproducible science, with flexible mode
+> L60: **Hand off a result with a `.science` package.** Export the conversation branches, file versions, Notebook records,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `d1e2e6594f67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `6159aaf8ad17` · [字段定义](../../DATASET.md)*

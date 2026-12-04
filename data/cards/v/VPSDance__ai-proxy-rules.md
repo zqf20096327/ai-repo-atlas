@@ -2,9 +2,9 @@
 
 ⭐ 807 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
 
-**AI 服务代理分流规则集：每日更新，适配主流代理客户端**
+**AI 服务代理分流规则集：每日更新、多客户端适配**
 
-整合 v2fly、blackmatrix7 等上游来源并合并去重的 AI 服务分流规则集，针对 OpenAI、Anthropic 等服务汇集更多来源以补全遗漏并修正规则。按范围（all/global/cn）、用途（coding/model/media）和单个服务组织订阅地址，海外与中国 AI 服务分别汇总。以 jsDelivr CDN 分发 YAML/JSON/list 格式规则文件，支持 Clash/Mihomo、sing-box、Surge、Shadowrocket、Loon、Stash、Quantumult X 和 Egern 客户端；维护侧提供 pnpm 脚本生成规则并由 GitHub Actions 自动同步。
+整合 v2fly、blackmatrix7 等上游域名规则，去重合并并针对 OpenAI、Anthropic 等服务补充来源，生成按范围（global/cn/all）与用途（coding/model/media）组织的分流规则集。通过 jsDelivr 提供订阅地址，适配 Clash/Mihomo、sing-box、Surge、Shadowrocket、Loon、Stash、Quantumult X、Egern 等客户端。维护侧提供 pnpm 脚本完成同步、生成、校验，GitHub Actions 自动更新。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每日自动更新，整合 v2fly、blackmatrix7 等上游并合并去重
-- 按范围/用途/单个服务三种维度组织规则集订阅地址
-- 海外与中国 AI 服务分别汇总，覆盖 100 余项服务
-- 适配 Clash/Mihomo、sing-box、Surge 等 8 类代理客户端
+- 每日自动更新，整合多上游来源并去重补全
+- 按范围（global/cn/all）与用途（coding/model/media）多维度规则集
+- 覆盖 Clash/Mihomo、sing-box、Surge 等 8 种客户端格式
+- 维护流程含 pnpm sync/generate/check/test 与 GitHub Actions 自动化
 
 ## 适用场景
 
-- 在 Clash/Mihomo 中将 OpenAI、Claude 等服务流量分流到指定节点
-- 按编程工具、模型 API、媒体生成等用途分类管理代理规则
-- 汇总中国大陆与海外 AI 服务的域名分流配置
+- 给代理客户端添加 AI 服务的分流规则
+- 将编程工具、模型 API、AI 生成媒体分别路由到不同节点
+- 单独订阅某个 AI 服务（如 Anthropic/Claude）的域名规则
 
 ## 场景标签
 
- · 领域:网络工具/代理规则配置
+ · 领域:网络工具/代理规则
 
 ## 证据(README 行号)
 
 > L7: AI 服务分流规则, 每日自动更新. 整合 v2fly, blackmatrix7 等上游并合并去重; 针对 OpenAI, Anthropic 等热门服务汇集更多来源, 补全遗漏并修正规则. 海外与中国 AI 服务分别汇总, 支持
-> L9: ## 规则订阅
-> L161: ```text
+> L14: |按用途|`coding`: 编程工具; `model`: 模型与 API; `media`: 图片, 视频和音频生成. 均含中国及海外服务|
+> L163: data/sources/   人工维护的来源配置
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `261bca066784` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `f655a39bfffd` · [字段定义](../../DATASET.md)*

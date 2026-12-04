@@ -4,7 +4,7 @@
 
 **统一接口调用多家 LLM 提供商的 Python SDK**
 
-mozilla-ai 维护的 Python SDK（3.11+），用一个 completion/AnyLLM 接口对接 OpenAI、Anthropic、Azure/Microsoft Foundry、Mistral、Ollama 等提供商，切换提供商只需改字符串并配置相应 API key。基于各官方 SDK 实现，框架无关、无需代理服务器，支持流式输出、工具调用与 OpenAI 风格 Responses API；另提供 provider:model 组合写法、list_models 查询，并附 LiteLLM 迁移说明。Apache 2.0 许可。
+面向开发者的 Python SDK，通过单一 completion 接口调用 OpenAI、Anthropic、Azure、Mistral、Ollama 等 LLM 提供商，切换提供商只需改字符串，无需改代码。底层复用各提供商官方 SDK，无需代理服务器，支持流式输出、工具调用与 Responses API；提供 Direct API 函数与 AnyLLM 类两种用法，后者支持连接池复用。要求 Python 3.11+，按需以 extras 安装各提供商依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ mozilla-ai 维护的 Python SDK（3.11+），用一个 completion/AnyLLM 接口�
 
 ## 能力要点
 
-- 单一接口切换多家 LLM 提供商，仅改字符串与密钥
-- 基于官方提供商 SDK 实现，框架无关、无代理
-- 支持流式、工具调用、Responses API 与 AnyLLM 类连接复用
-- 提供 pip extras 按提供商安装（[openai]/[mistral,ollama]/[all]）
+- 单一 completion 接口覆盖多家提供商，切换仅需改字符串
+- 复用官方提供商 SDK，无需代理服务器
+- 支持流式输出、工具调用、Responses API 与 list_models
+- 提供 LiteLLM 迁移路径，环境变量可直接沿用
 
 ## 适用场景
 
-- 在脚本或生产应用中用统一代码访问不同 LLM 提供商
-- 从 LiteLLM 迁移而不改变环境变量与密钥配置
-- 通过 OpenAI 兼容端点接入网关或本地服务器
+- 在同一应用中切换或组合多家 LLM 提供商
+- 将现有 LiteLLM 项目迁移到统一接口
+- 通过 OpenAI 兼容端点接入未列出的网关或本地服务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ mozilla-ai 维护的 Python SDK（3.11+），用一个 completion/AnyLLM 接口�
 ## 证据(README 行号)
 
 > L19: **Communicate with any LLM provider using a single, unified interface.**
-> L20: Switch between OpenAI, Anthropic, Azure / Microsoft Foundry, Mistral, Ollama, and more without changing your code.
 > L93: - **Simple, unified interface** - Single function for all providers, switch models with just a string change
+> L164: The landscape of LLM provider interfaces is fragmented. While OpenAI's API has become the de facto standard, provi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `4f412c1ddd2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `551064904c90` · [字段定义](../../DATASET.md)*

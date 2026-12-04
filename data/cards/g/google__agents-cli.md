@@ -2,9 +2,9 @@
 
 ⭐ 6,487 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/google/agents-cli) · [官网](https://google.github.io/agents-cli/) · 组织维护
 
-**让编码助手学会在 Google Cloud 上构建、评估、部署 AI Agent 的 CLI**
+**让编码助手成为在 Google Cloud 上构建、评估、部署 AI Agent 的专家的 CLI**
 
-提供 CLI 命令与技能包，安装后供 Antigravity CLI、Claude Code、Codex 等编码助手调用，覆盖 ADK agent 项目的创建、脚手架、评估（含 LLM-as-judge 与数据集合成）、部署到 Agent Runtime/Cloud Run/GKE、发布与可观测性等环节；也可脱离编码助手独立在终端使用。前置条件为 Python 3.11+、uv、Node.js；本地开发可用 AI Studio API key，云端部署需 Google Cloud 项目，且默认向用户自己的 GCP 项目发送遥测（可关闭）。
+面向使用编码助手的开发者提供 CLI 命令与 Agent 技能集：覆盖 ADK（Python/Go 等）项目脚手架、代码规范、评估方法（指标、数据集、LLM-as-judge）、部署到 Google Cloud（Agent Runtime/Cloud Run/GKE）、Gemini 注册与可观测性。可被 Claude Code、Codex、Antigravity 等编码代理加载技能调用，也可独立在终端运行全部命令。前置要求 Python 3.11+、uv 与 Node.js；云部署需 Google Cloud 项目，本地开发可用 AI Studio API key。默认发送遥测，可用环境变量关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 7 个技能覆盖 agent 开发全生命周期（脚手架/ADK 代码/评估/部署/发布/可观测性）
-- eval 子命令集支持推理、评分、数据集合成、结果对比与失败模式聚类
-- 兼容 Antigravity CLI、Claude Code、Codex 等编码助手，也可独立运行
-- 默认遥测可经环境变量关闭，日志写入用户自己的 GCP 项目
+- 以技能包形式让编码代理掌握 ADK 开发、评估、部署生命周期
+- CLI 可脱离编码代理独立运行 scaffold/eval/deploy 等命令
+- 评估工具链含数据集合成、对比、失败模式聚类与 prompt 自动调优
+- 支持通过扩展机制添加第三方技能套件
 
 ## 适用场景
 
-- 在 Google Cloud 上搭建并部署 ADK Python agent 项目
-- 用评估数据集自动调优 agent 提示词并聚类失败模式
-- 为已有 agent 项目补充部署与 CI/CD 配置
+- 在 Google Cloud 上从零创建并部署 ADK agent 项目
+- 为已有 agent 项目补充评估与 CI/CD 流程
+- 用 eval 命令对 agent 推理结果进行评分与失败分析
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  The CLI and skills for building agents on Gemini platform.
 > L16: **Agents CLI in Gemini platform** (`agents-cli`) gives your coding agent the skills and commands to build, scale, g
 > L118: No. **`agents-cli` is a tool *for* coding agents, not a coding agent itself.** It provides the CLI commands and sk
-> L121: ADK is an agent framework. `agents-cli` gives your coding agent the skills and tools to build, evaluate, and deplo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `3289ba9705f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `1fc189cfec68` · [字段定义](../../DATASET.md)*

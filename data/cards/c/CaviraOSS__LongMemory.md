@@ -2,9 +2,9 @@
 
 ⭐ 4,610 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
 
-**为 LLM 应用与 AI agent 提供本地持久化记忆存储引擎**
+**为 LLM 应用与 Agent 提供本地持久化记忆存储**
 
-LongMemory 是面向 LLM 应用和自主 agent 的认知记忆引擎：模型保持无状态，由本产品提供持久记忆层。基于 SQLite 本地优先存储，记录不可变内容、来源与时间真值；提供严格、历史、联想、接地、多语言五种召回模式，带权限治理与衰减生命周期。以 npm 库、CLI、自托管 HTTP 服务、MCP 服务器、dashboard 与 VS Code 扩展多种形态运行，并通过 MCP 接入 Claude Code、Codex、Cursor、Copilot 等 agent 宿主。
+TypeScript 实现的认知记忆引擎，为 LLM 应用和自主 Agent 提供持久化记忆层：SQLite 本地存储、时序真值（记录时间与有效时间分离）、不可变内容与溯源、多模式召回（strict/historical/associative/grounded）、生命周期衰减与治理策略。提供库、CLI、HTTP 服务、MCP、dashboard 与 VS Code 扩展等多种形态，通过 MCP 接入 Claude Code、Codex、Gemini CLI、Cursor 等主机，Python SDK 为零依赖 HTTP 客户端，引擎保留在自托管服务端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ LongMemory 是面向 LLM 应用和自主 agent 的认知记忆引擎：模型保
 
 ## 能力要点
 
-- SQLite 本地优先持久存储，库模式下无需外部数据库
-- 时间性真值、不可变内容与来源追溯
-- 五种召回模式（严格/历史/联想/接地/多语言）与 token 预算约束
-- 通过 MCP 接入 Claude Code、Codex、Cursor、Copilot、Dify 等宿主
+- SQLite 本地优先存储，内存模式无需外部数据库
+- 多模式召回：时序门控、矛盾检测、置信度与权限门控
+- 通过 MCP 接入 Claude Code/Codex/Cursor/VS Code 等 Agent 主机
+- 嵌入支持 OpenAI 兼容 API、Gemini、AWS Bedrock、Ollama 及本地 HTTP 模型
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话记住项目决策、架构与历史故障
-- 团队共享持久记忆空间，避免向每个新会话重复交代背景
-- 为 agent 工作流接入带来源与权限治理的记忆召回
+- 让编码 Agent 跨会话记住项目决策、架构与故障历史
+- 团队共享持久化项目记忆空间
+- 为自动化工作流（n8n/Dify/Flowise）添加可治理的记忆工具
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ LongMemory 是面向 LLM 应用和自主 agent 的认知记忆引擎：模型保
 
 > L15: LongMemory is a cognitive memory engine for LLM applications and autonomous agents.
 > L22: - One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code
-> L174: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
+> L169: - **Operational surfaces** through HTTP, MCP, dashboard, VS Code, n8n, and framework-native MCP clients.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `24d2c1bedb00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3b44a7f7d40a` · [字段定义](../../DATASET.md)*

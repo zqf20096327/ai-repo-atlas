@@ -2,9 +2,9 @@
 
 ⭐ 1,541 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
-**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen3.8 的推理服务器**
+**在 AMD Strix Halo 上以 OpenAI/Anthropic API 运行 Qwen3.8 系列的本地推理服务器**
 
-针对 AMD Strix Halo 单一 GPU 与 Qwen3.8 模型族逐内核编写的本地推理服务器，不使用通用运行时；以容器镜像分发，在同一端口暴露 OpenAI 兼容与 Anthropic Messages API，面向编码 agent 的长会话场景。支持 Qwen3.8-27B 与 Flash-Next 共用镜像、直接读取 llama.cpp GGUF 文件、NPU 小模型，并提供投机解码的字节级贪心一致性保证。仅能在该 GPU 上运行；镜像须在 BIOS 中设置 UMA carve-out。
+面向单一 GPU（AMD Strix Halo / Ryzen AI Max+ 395）与指定模型家族（Qwen3.8-Flash-Next、Qwen3.8-27B、Flint、Inkling-2-Mini）编写的推理服务器，不经通用运行时；以容器镜像发布，在同一端口暴露 OpenAI 兼容与 Anthropic Messages 两种 API，供 Codex、Claude Code 等客户端与 agent 接入。提供预设性能指标表、投机解码与输出一致性保证、llama.cpp GGUF 直接加载，以及 NPU 小模型支持。部署前提是手工设置 BIOS UMA carve-out 为最小值。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 同一端口提供 OpenAI 兼容 API 与 Anthropic Messages API
-- 直接读取 llama.cpp GGUF 文件，无需转换步骤
-- 支持 Qwen3.8-27B、图像输入与 LoRA 适配器，以及 NPU 小模型
-- 投机解码在每个发布版本验证，输出与串行贪心解码字节一致
+- 支持直接加载 llama.cpp GGUF 文件，无需转换
+- 投机解码在 temperature 0 下输出与串行贪心解码字节一致
+- 支持 NPU 上运行小模型，并提供 llms.txt 与 AGENTS.md 供 agent 使用
 
 ## 适用场景
 
-- 在 Strix Halo 机器上本地部署编码 agent 的推理后端
-- 用 OpenAI 或 Anthropic 客户端接入本地长上下文模型
-- 直接加载已有的 GGUF 权重文件运行
+- 在 Strix Halo 机器上本地运行 Qwen3.8 系列模型
+- 为 coding agent 提供长上下文、低首 token 延迟的本地后端
+- 用现有 GGUF 权重直接启动服务
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L9: Every kernel is written for this one GPU and this one model family. No
+> L64: Since 0.7.0 the engine also opens a **llama.cpp GGUF** of this model directly:
 > L89: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
 > L102: podman run --rm -p 8731:8731 \
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `061655c6fd5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b98fe73dc98c` · [字段定义](../../DATASET.md)*

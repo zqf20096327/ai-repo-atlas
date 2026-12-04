@@ -1,10 +1,10 @@
 # agentscope-ai/ReMe
 
-⭐ 3,887 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护
+⭐ 3,887 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/agentscope-ai/ReMe) · [官网](https://reme.agentscope.io/) · 组织维护 · 中文 README
 
-**面向 AI agent 的本地优先自演化 Markdown 记忆管理工具包**
+**面向 AI Agent 的本地优先自演化记忆库与管理套件**
 
-将 agent 的对话与资源转化为可读、可编辑、可检索的 Markdown 记忆文件（frontmatter + wikilink），按 capture → index → consolidate → recall 生命周期演化知识。检索默认 BM25、可选嵌入、wikilink 扩展，基本文件操作与 BM25 搜索无需 LLM 凭据。通过 CLI、HTTP、MCP、Python API 或各 runtime 的插件接入 DeepSeek Harness、OpenClaw、Claude Code、Codex 等多种 agent，并提供 Proactive Runtime 按事件或 cron 调度任务。安装需 Python 3.11+，提供 pip、源码与 Docker 方式。
+ReMe 将对话与外部资源逐步整理为可读、可编辑、可搜索的 Markdown 记忆文件（frontmatter + wikilink），索引与生成元数据可重建。提供 capture→index→consolidate→recall 的记忆生命周期，检索基于 BM25、可选嵌入与 wikilink 扩展。可通过 CLI、HTTP API、MCP、SKILL.md 或 Python API 接入各类 Agent 运行时，并提供 Proactive Runtime 按事件或 cron 调度任务。需 Python 3.11+；基础文件操作与 BM25 检索无需 LLM 凭据，嵌入检索与记忆演化需另行配置。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 记忆以普通 Markdown 文件存储，索引与元数据可重建
+- 记忆以普通 Markdown 文件存储，用户可直接查看、编辑、备份
 - BM25 + 可选嵌入 + wikilink 扩展的行级检索
-- 同一记忆工作区可被多个 agent 共享（插件/SKILL.md/CLI/HTTP/MCP/Python API）
-- Proactive Runtime 支持事件触发与 cron 触发的任务调度
+- 通过插件接入 DeepSeek Harness、OpenClaw、Claude Code、Codex、Hermes 等多种 Agent 运行时
+- Proactive Runtime 支持事件触发与 cron 时间触发并记录提醒
 
 ## 适用场景
 
-- 为个人助理或编码 agent 提供跨 runtime 共享的长期记忆
-- 把对话与文档逐步整理成可维护的知识库
-- 按日程或事件自动跟进任务并提醒结果
+- 为个人助理或编码 Agent 提供跨运行时共享的本地长期记忆
+- 让 Agent 自动沉淀对话中的事实、偏好与流程知识
+- 按事件或定时计划让 Agent 跟进任务并提醒用户
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16:  A local-first, self-evolving personal knowledge base for AI agents.
-> L38:  the same local workspace through native integrations, SKILL.md, CLI, HTTP, MCP, or Python APIs.
 > L207: ReMe can run as a local memory service accessed through the CLI, HTTP API, or MCP server, or it can be embedded in
+> L37: - **One memory workspace works across agents.** Personal assistants, coding agents, and other agent runtimes can sh
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `5cbfd1f5503d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a12cd5e5f766` · [字段定义](../../DATASET.md)*

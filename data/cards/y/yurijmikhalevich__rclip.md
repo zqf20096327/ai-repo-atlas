@@ -2,9 +2,9 @@
 
 ⭐ 1,077 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
 
-**终端本地离线图片语义搜索工具：自然语言或示例图检索照片**
+**终端本地离线图片语义搜索工具：自然语言或示例图找图**
 
-命令行图片搜索工具，对当前目录及子目录建索引后按文本描述、示例图片或两者组合（支持加减与权重）排序返回相似图片，全程本地运行、无需上传或导入照片库。使用 OpenCLIP ViT-B/32 模型在本机嵌入图像与文本并按相似度排序。提供交互式终端 UI（需 Kitty 图形支持的终端）、结果预览、xargs/feh 管道输出及供脚本与 AI agent 调用的 --json 模式。首次索引耗时不等（5 万张约 7 分钟，M1 Max）。
+以命令行运行的本地图片搜索工具，对当前目录及子目录建立索引，支持自然语言查询、以图搜图，以及文本与图像查询的加减与权重组合；索引与推理全部在本机完成，文件不上传。输出支持纯路径、NUL 分隔、JSON 等模式，可管道接入 xargs、feh 等工具并供 AI agent 调用；在支持 Kitty 图形协议的终端提供交互式 UI 与结果预览。首次运行需索引，耗时可观数分钟至数小时；macOS 仅支持 Apple Silicon，HEIC 需系统安装编解码器。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自然语言、示例图或组合查询的本地图片语义搜索，支持加减与权重前缀
-- --json 输出供脚本与 AI agents 调用，可与 xargs/feh 等 Unix 工具配合
-- 交互式终端 UI 与 Kitty 图形预览，支持 SSH 远程使用
-- 索引增量更新，仅处理新增或变更图片
+- 本地离线运行，索引与模型均不离开本机，支持 SSH 场景
+- 文本查询、图像查询可加减组合并带权重（如 2:cat）
+- 多种输出模式（--json/--null/--filepath-only）便于脚本与 AI agent 调用
+- 基于 OpenCLIP ViT-B/32 模型做图文共享空间嵌入与相似度排序
 
 ## 适用场景
 
-- 在本地磁盘、外接硬盘或 NAS 上按内容检索照片
-- 通过 SSH 在无头服务器上搜索图片目录
-- 在脚本或 AI agent 中用 --json 批量筛选相似图片
+- 不导入相册应用、直接在本地文件夹按内容语义搜图
+- 在无图形界面的服务器上通过 SSH 搜索图片
+- 把搜索结果管道给 xargs/feh 等工具批量处理
+- 在脚本或 AI agent 中以 JSON 形式消费搜索结果
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: Search any folder by what its images contain. Use natural language, an example image, or both – without tagging, upl
 > L243: **rclip** currently uses OpenCLIP's ViT-B/32 model, based on OpenAI's CLIP architecture, to embed images and text 
+> L5: Search any folder by what its images contain. Use natural language, an example image, or both – without tagging, upl
+> L26: - **Built for the terminal.** Use it over SSH on a headless server, pipe results into `xargs` or `feh`, or call it 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `8033ea56bade` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c64be92ebc9c` · [字段定义](../../DATASET.md)*

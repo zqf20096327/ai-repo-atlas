@@ -2,16 +2,16 @@
 
 ⭐ 528 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ysunyang4/Nexus) · [官网](https://blog.ycu.de5.net) · 个人维护
 
-**AI agent 的本地执行运行时：任务、记忆与回滚留在自己机器上**
+**给 AI 客户端用的本地执行层：任务、记忆与回滚存于本机**
 
-Nexus 将 AI 模型推理与本地工具执行分离：提供 Action Ledger WAL、检查点回滚、持久任务与项目记忆、令牌权限守卫，并通过 3 个通用元工具（发现/执行/脚本）暴露 332 项能力，统一连接 ComfyUI、Blender、Unity、Playwright、Git、终端与外部 MCP 服务器。接入方式包括桌面安装包（Windows/macOS/Linux）、WebAgent 浏览器扩展桥接网页 AI，以及 MCP 客户端配置；也可从源码构建（需 Node.js>=24、pnpm>=10、Rust）。适合希望在本地托管 agent 执行环境的开发者。
+Nexus 是一个本地 AI 代理运行时，将模型推理与本地工具执行分离：通过 MCP 网关连接网页版 AI（浏览器扩展桥接）、本地开源模型（经 OpenCode/Cline 等兼容客户端）与 MCP 编码代理，统一执行文件、终端、Git、ComfyUI/Blender/Unity 等操作。核心机制包括 Action Ledger WAL、检查点回滚、持久任务与记忆、3 个元工具调度 330 个能力、lb_ 令牌的 Read-Only/Read & Write/Full Control 分级权限。提供 Windows/macOS/Linux 桌面安装包，也可从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@ Nexus 将 AI 模型推理与本地工具执行分离：提供 Action Ledger WAL�
 
 ## 能力要点
 
-- 3 个元工具暴露 332 项能力，降低上下文开销
 - Action Ledger WAL 与检查点回滚机制
-- 桌面安装包 + WebAgent 浏览器扩展 + MCP 网关多种接入
-- 本地令牌与工作区权限控制（Read-Only 默认）
+- 3 元工具架构调度 330 个规范能力
+- lb_ 令牌分级权限（Read-Only / Read & Write / Full Control）
+- ChatGPT 内置 OpenAI MCP Tunnel，仅出站连接
 
 ## 适用场景
 
-- 让 ChatGPT/DeepSeek 等网页 AI 直接操作本地工作区文件
-- 为 Claude Code、Cursor 等 MCP 客户端提供统一本地执行环境
-- AI 编码工作流中的多文件编辑与版本回滚
-- 通过 MCP 统一驱动 ComfyUI/Blender/Unity 等创意软件
+- 让 ChatGPT/Claude Code 等客户端安全执行本地文件与命令
+- 用本地 Ollama/LM Studio 模型操作授权工作区
+- 编码代理运行出错后通过检查点回滚恢复版本
+- 将 ComfyUI、Blender 等桌面软件统一接入 MCP 网关
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Nexus 将 AI 模型推理与本地工具执行分离：提供 Action Ledger WAL�
 
 ## 证据(README 行号)
 
+> L23: **Nexus** separates AI model reasoning from local tool execution. It connects browser-based AI assistants, local op
 > L25: Nexus is a local runtime that keeps tasks, memory and rollback state outside the chat window. MCP is one of the way
-> L29: - **Execution Intelligence** — Discover, compose, and execute tools through a context-efficient 3-meta-tool archite
-> L44: |**Claude Code**|Streamable HTTP MCP|One-line `claude mcp add` setup|
+> L7:  Action Ledger WAL · Checkpoint Rollback · Persistent Tasks · Token Guardrail · 3 Meta-Tools · 330 Canonical Capabil
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `f62a57760e1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `38eefe95fac3` · [字段定义](../../DATASET.md)*

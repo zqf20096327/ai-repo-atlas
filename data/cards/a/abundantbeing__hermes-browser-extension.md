@@ -2,9 +2,9 @@
 
 ⭐ 1,902 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/abundantbeing/hermes-browser-extension) · 个人维护
 
-**给 Hermes Agent 的浏览器侧边栏客户端：接入网页上下文**
+**Hermes Agent 的浏览器侧边栏客户端，接入本地网关/云端**
 
-由 Jon Komet 维护的社区扩展（MIT 许可），为 Nous Research 的 Hermes Agent 提供 Chromium 侧边栏/Firefox 侧边栏客户端。通过本地网关、Hermes Cloud 或自托管远程网关连接 Hermes 运行时，读取活动网页上下文并发送附件。提供 Bot Mode 多代理群聊、Hermes Control 标签页控制（点击/输入/滚动，Chromium 完整、Firefox 受限）、文件附件、标签截图、语音朗读、主题外观等功能。要求已安装 Hermes Agent（API_SERVER_KEY），Chromium 116+ 或 Firefox 142+，源码构建需 Node.js 20+。
+面向 Hermes Agent 用户的浏览器扩展，以 Chromium 侧边栏或 Firefox 侧边栏形式提供聊天与网页上下文接入。支持本地网关、Hermes Cloud 与自托管远程三种连接，可使用 Hermes 已配置的模型、工具、技能、会话、记忆与 MCP 服务器。功能含 Bot Mode 多代理群聊、附件与截图、Hermes Control 浏览器控制（Chromium 完整、Firefox 受限，无点击/输入）、实时会话、Projects、读出与主题外观。为社区扩展，MIT 许可，需已安装 Hermes Agent。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 连接本地网关、Hermes Cloud 或自托管远程网关三种通道
-- Hermes Control：代理可对附加标签页执行点击、输入、滚动、导航（Chromium 完整支持）
-- Bot Mode 支持多代理群聊与代理配置编辑
-- 审批门控：改变页面的操作需用户逐次批准
+- 三种连接方式：本地网关、Hermes Cloud、自托管远程网关
+- Hermes Control 可让代理读取页面、开关标签页并在 Chromium 上点击/输入，操作需逐项批准
+- Bot Mode 多代理群聊与代理档案编辑
+- 实时会话跟随（Steer/Queue/Stop）与 Projects 会话管理
 
 ## 适用场景
 
-- 在浏览器侧边栏直接与本地 Hermes Agent 对话并附带当前网页上下文
-- 让 Hermes Agent 代为操作标签页（点击、填表、打开页面）
-- 多个 Hermes 代理在同一房间群聊回答问题
+- 在浏览器侧边栏与本地 Hermes 代理对话并附带当前网页上下文
+- 让 Hermes 代理代为操作浏览器标签页中的点击与输入
+- 多个代理在同一房间进行群聊问答
+- 通过面板管理会话、项目与多个网关连接
 
 ## 场景标签
 
-`浏览器自动化` `聊天机器人` `多智能体` · 领域:Agent 开发
+`聊天机器人` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Browser-native side panel for Hermes Agent — connect active web context through a local gateway, Hermes Cloud, or a 
 > L31: Hermes Browser Extension is not a browser chatbot. It is a Chromium side panel or Firefox sidebar for the real Herm
+> L64: ## Requirements
+> L67: - Chrome, Edge, Brave, Comet, or another Chromium browser with Side Panel API support (Chrome 116+), or Firefox 142
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `e670fe677356` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `fac50520fec0` · [字段定义](../../DATASET.md)*

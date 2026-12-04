@@ -4,7 +4,7 @@
 
 **给 AI agent 接入 SonarQube 代码质量与安全数据的 MCP 服务器**
 
-SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server 与 SonarQube Cloud 的代码质量与安全能力接入各类 AI agent 客户端，并支持在 agent 上下文中直接分析代码片段。提供交互式配置生成器，通过官方容器镜像分发，为 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot、Kiro、VS Code、Windsurf、Zed 等客户端给出各自的一键或手动安装路径。要求提供 SonarQube User token，需配合已部署的 SonarQube Server 或 Cloud 使用，不可独立运行。
+SonarSource 官方的 Model Context Protocol 服务器，让 AI agent 客户端读取 SonarQube Server/Cloud 的代码质量与安全数据，并支持在 agent 上下文中直接分析代码片段。通过 Docker 容器镜像分发，以环境变量（SONARQUBE_TOKEN、SONARQUBE_URL 等）配置，README 提供 Antigravity、Claude Code、Codex CLI、Cursor、Gemini CLI、Copilot、Kiro、VS Code、Windsurf、Zed 等客户端的接入步骤，并可与 SonarQube for IDE 集成。token 属敏感凭据，README 强调避免硬编码与提交到版本控制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server �
 
 ## 能力要点
 
-- 官方 MCP 服务器，接入 SonarQube Server/Cloud 的代码质量与安全数据
+- 官方 MCP 服务器，对接 SonarQube Server 与 SonarQube Cloud
 - 支持在 agent 上下文中直接分析代码片段
-- 提供交互式配置生成器与容器镜像（支持版本固定与对齐 SonarQube Server 版本）
-- 覆盖 10 种 AI agent 客户端的安装配置说明
+- 提供交互式配置生成器与多个 agent 客户端的接入指引
+- 可与 SonarQube for IDE 集成（SONARQUBE_IDE_PORT 配置）
 
 ## 适用场景
 
-- 在 AI 编程助手中查询代码质量与安全扫描结果
-- 让 coding agent 在 CI/CD 中调用 SonarQube 分析能力
-- 在 IDE 的 agent 环境内做代码片段质量分析
+- 让 IDE 里的 AI 编码助手查询项目的质量门与安全问题
+- 在 GitHub Copilot coding agent 的 CI/CD 流程中调用 SonarQube 工具
+- 让 agent 直接分析待提交的代码片段
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ SonarSource 官方的 Model Context Protocol 服务器，将 SonarQube Server �
 ## 证据(README 行号)
 
 > L8: The SonarQube MCP Server is a Model Context Protocol (MCP) server that enables seamless integration with SonarQube S
+> L9: It also supports the analysis of code snippet directly within the agent context.
 > L33: If you prefer to configure things yourself, the simplest method is to use our container image at sonarsource/sonarq
-> L193: GitHub Copilot coding agent can leverage the SonarQube MCP server directly in your CI/CD.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `98608ff0e105` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `bd8d2c133484` · [字段定义](../../DATASET.md)*

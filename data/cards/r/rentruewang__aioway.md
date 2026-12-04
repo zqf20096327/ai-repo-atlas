@@ -2,15 +2,15 @@
 
 ⭐ 1,820 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/rentruewang/aioway) · [官网](https://aioway.rentruewang.com/) · 个人维护
 
-**面向开发者的深度学习算法优化编译器，构建白盒可解释模型**
+**白盒深度学习管线库：用优化编译器方式构建透明模型**
 
-Aioway 自述为深度学习算法的优化编译器：将机器学习模型/算法视为指令并据此构建 pipeline。机制上基于规则优化（相对神经架构搜索的搜索式优化），自动检测任务与可用资源以选择算法和模型，产出白盒（可解释）模型，支持部分模型升级与跨机器扩展，提供 SQL 风格关系代数与 Python 库两种接口，可用自定义 PyTorch 扩展。项目处于 v0.1.0 发布前的开发阶段，README 自述多数功能已完成但尚未打磨。构建于 koila 分支之上。
+aioway 定位为白盒深度学习工具，目标是让深度学习模型透明、可控，以优化编译器的思路构建管线，并声称适用于各类深度学习架构，可廉价、快速、可扩展地增强 agent 等工具。项目基于原 koila 分支构建，但 koila 因与 torch 团队 FakeTensor 功能重叠已停止维护。当前处于 alpha 版本开发阶段，功能路线图尚未完成，以 PyPI 形式发布，采用 Apache 许可证，接受社区贡献。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,24 @@ Aioway 自述为深度学习算法的优化编译器：将机器学习模型/算
 
 ## 能力要点
 
-- 将模型/算法视为指令的优化编译器架构
-- 基于规则的优化路径与资源感知的算法/模型选择
-- 白盒可解释模型，支持部分升级与跨机器扩展
-- SQL 风格关系代数与 Python 库双接口
+- 以优化编译器思路构建透明可控的白盒深度学习管线
+- 面向算法构建层面的高层抽象（区别于 Tensor 级操作）
+- 基于 koila 分支发展而来
 
 ## 适用场景
 
-- 希望以规则化方式自动选择算法与模型构建训练 pipeline
-- 需要可解释、可部分升级的模型构建流程
-- 基于 PyTorch 定制扩展算法构建能力
+- 需要模型透明可解释的深度学习管线构建
+- 为 agent 等工具提供快速可扩展的分析能力
 
 ## 场景标签
 
- · 领域:深度学习/开发框架
+ · 领域:深度学习框架/工具库
 
 ## 证据(README 行号)
 
-> L11: > Aioway is an optimizing compiler for deep learning algorithms.
-> L25: - 🔥 Extensible with custom pytorch.
+> L12: > build transparent deep learning pipelines with an optimizing compiler approach.
+> L16: - 🎁 Make deep learning transparent and controllable (white box).
+> L32: I'm working on building features on the alpha version.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `817615772a85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 low · 依据 README sha `b252122229e9` · [字段定义](../../DATASET.md)*

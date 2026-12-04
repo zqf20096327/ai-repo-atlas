@@ -2,9 +2,9 @@
 
 ⭐ 611 · Java · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/TimefoldAI/timefold-quickstarts) · [官网](https://solver.timefold.ai) · 组织维护
 
-**Timefold Solver 约束求解器的快速上手示例集**
+**Java/Kotlin 约束求解器 Timefold 的用例快速上手示例集**
 
-为 Timefold Solver（Java/Kotlin 的约束求解库）提供的一组快速启动示例项目，覆盖车辆路径、员工排班、维护调度、课表编排等 15+ 规划用例，每类附约束展示与 Quarkus/Spring Boot 运行方式。仓库提供 Maven/Gradle 构建的入门指南项目，含简易 UI 与 REST API/控制台两种无 UI 形式。该仓库于 2023 年 4 月从 OptaPlanner Quickstarts 分叉，源码基于 Apache-2.0。
+Timefold Solver（面向 Java 与 Kotlin 的 AI 约束求解器）的官方快速上手仓库，收录 16 类规划用例的示例实现：车辆路径、员工排班、维护调度、食品包装、课程表、床位分配、航班机组、会议与赛事排程等，覆盖 Planning List Variable、Shadow Variable、Load Balancing、Pinning 等求解器概念。示例以 Quarkus 或 Spring Boot 集成形式提供，含简易 UI 与 REST API/控制台两种无 UI 运行方式；构建工具为 Maven 或 Gradle。仓库本身是起点示例，不含生产 UI。2023 年 4 月自 OptaPlanner Quickstarts 分叉，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 15+ 规划用例示例：车辆路径、员工排班、维护调度、课表、床位分配等
-- 提供 Quarkus 与 Spring Boot 两种集成示例（Java 与 Kotlin）
-- 每类用例附约束定义展示与可运行项目
-- 入门指南项目含库模式（控制台/REST API）与服务模式
+- 16 类规划用例示例：车辆路径、排班、课表、设施选址等
+- 提供 Quarkus 与 Spring Boot 两种框架集成示例
+- 支持 Java 与 Kotlin，Maven 或 Gradle 构建
+- 含 REST API 服务与无 UI 控制台运行形式
 
 ## 适用场景
 
-- 学习用约束求解器解决排班与路径优化问题
-- 为员工排班或车辆路径系统找可改造的起点代码
-- 评估 Timefold Solver 在 Quarkus/Spring Boot 中的接入方式
+- 为车辆路径或员工排班问题搭建优化求解起点
+- 学习 Timefold Solver 的约束建模与求解器概念
+- 在企业 Java/Spring Boot 项目中接入排程求解能力
 
 ## 场景标签
 
- · 领域:运筹优化/约束求解
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: This repository contains quickstarts for Timefold Solver, an AI constraint solver for Java and Kotlin.
-> L8: It shows different use cases and basic implementations to get you started on your optimization journey.
 > L31: > The implementations in this repository serve as a starting point and/or inspiration when creating your own applic
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `85b9d4699461` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `65f5d48916d2` · [字段定义](../../DATASET.md)*

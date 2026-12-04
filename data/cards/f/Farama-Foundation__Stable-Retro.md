@@ -2,15 +2,15 @@
 
 ⭐ 1,046 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
 
-**为强化学习研究者将复古游戏转为 Gymnasium 环境的库**
+**为强化学习研究者把复古游戏转成 Gymnasium 环境**
 
-gym-retro 的维护分支，将经典电子游戏封装为 Gymnasium 强化学习环境，覆盖 17 类模拟系统（Atari 2600 至 Dreamcast）并集成超过 1000 款游戏。每个游戏整合包含内存变量位置、基于变量的奖励函数、回合结束条件与存档状态；提供整合工具以便为受支持系统添加新游戏。用户需自行提供 ROM（部分平台另需 BIOS），通过脚本按校验和导入。README 给出基于 Stable-Baselines3 PPO 的示例训练流程，文档站点标注为进行中，各核心的许可见 LICENSES.md。
+Farama Foundation 维护的 gym-retro 分支，将经典电子游戏封装为 Gymnasium 强化学习环境。内置 16 类模拟器核心（Atari 2600、NES/SNES、GameBoy 系、Sega 系、N64、街机等），集成超过 1000 个游戏，通过内存变量、奖励函数与结束条件构成环境定义。提供游戏集成工具以添加新游戏，含基于 PPO 与 Stable-Baselines3 的训练示例。ROM 与部分平台 BIOS 不随库分发，需用户自行提供并按校验和导入。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ gym-retro 的维护分支，将经典电子游戏封装为 Gymnasium 强化学�
 
 ## 能力要点
 
-- 集成超过 1000 款复古游戏与 17 类模拟系统
-- 每个游戏整合含内存变量、奖励函数与回合结束条件
-- 提供向受支持系统添加新游戏的整合工具
-- 自带 Airstriker 非商业 ROM 与 PPO 训练示例
+- 集成 1000+ 复古游戏与 16 类模拟器核心的 Gymnasium 环境
+- 每个游戏集成含内存映射、奖励函数与回合结束条件定义
+- 提供游戏集成工具与 Integration UI 添加新游戏
+- 附带 PPO + Stable-Baselines3 训练示例与 RetroArch 模型覆盖输入方案
 
 ## 适用场景
 
-- 在复古游戏环境上训练和评估强化学习算法
-- 为新游戏编写环境整合并贡献回上游
-- 构建游戏类基准测试 LLM Agent 的多回合环境
+- 训练强化学习智能体玩复古游戏
+- 为 RL 研究构建跨模拟器的标准环境基准
+- 集成自制 ROM 集成文件扩充游戏环境
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ gym-retro 的维护分支，将经典电子游戏封装为 Gymnasium 强化学�
 ## 证据(README 行号)
 
 > L7: A fork of gym-retro ('lets you turn classic video games into Gymnasium environments for reinforcement learning') wit
-> L36: ## Supported Games
+> L38: Currently over 1000 games are integrated including:
 > L113: Each game integration has files listing memory locations for in-game variables, reward functions based on those va
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `5f6ed8aaef36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `98ffbb68569c` · [字段定义](../../DATASET.md)*

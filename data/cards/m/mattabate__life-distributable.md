@@ -2,9 +2,9 @@
 
 ⭐ 489 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mattabate/life-distributable) · [官网](https://lifedistributable.com/) · 个人维护
 
-**自托管的个人 AI agent 团队：替你规划日程、理财与日常事务**
+**自托管的 AI agent 团队，帮你规划与执行个人目标**
 
-基于 Claude Code 构建的自托管 agent 团队，在常开的 Mac/Linux 机器上运行，通过 Tailscale 私有网络连接 iPhone、桌面与 Web 应用。每个 agent 是带角色（如 chief of staff、CTO）的长会话，互相传递任务并维护日历；界面采用卡片而非聊天流，花钱、删除、发消息等操作需用户凭 decider code 审批。安装方式为向 Claude Code 粘贴一条提示词，由 agent 按 SETUP.md 完成约 2 小时的部署；用户需 Claude 订阅，iPhone/桌面应用另需 Apple 开发者会员。
+基于 Claude Code 构建的自托管多 agent 系统：在一台常开的 Mac/Linux 机器上运行一组长期会话的 agent（如 chief of staff、CTO 等角色），通过私有 Tailscale VPN 从 iPhone、桌面或 Web 应用交互。agent 之间按角色传递任务，用卡片而非聊天流呈现待办与审批；花钱、发消息、删文件等操作需用户带 decider code 审批。agent 维护自身代码，可按提示修改前后端。部署约 2 小时，需 Claude 订阅（$20–200/月），iPhone/桌面应用需 Apple Developer 会员（$99/年）。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多角色 agent 团队互相传递任务并维护共享日历
-- 审批门控：花钱/删除/联系他人等操作需 decider code 批准
-- 仅经 Tailscale 私网访问，无开放端口，备份先加密再上传
-- agent 可自行修改前后端代码，应用按用户要求自我改造
+- 多个长会话 agent 按角色分工并在任务间互相传递
+- 审批门机制：花钱/删除/对外联系类操作需用户 decider code 批准
+- 数据仅经私有 Tailscale 网络访问，无公网端口
+- agent 自维护代码，可按一条提示修改应用界面或数据源
 
 ## 适用场景
 
-- 规划每周日程并跟踪待办
-- 记录开销并执行投资计划
-- 用手机随时审批 agent 的操作卡片
-- 管理健康、跑腿与副业项目进度
+- 规划每周日程并让 agent 跟进执行
+- 跟踪支出并按既定投资计划执行
+- 让 agent 提醒并协助处理健康与待办事务
+- 推进副业项目或运营个人受众
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `24f1a33f195d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `48134646382e` · [字段定义](../../DATASET.md)*

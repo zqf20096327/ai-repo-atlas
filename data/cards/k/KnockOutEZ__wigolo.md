@@ -2,9 +2,9 @@
 
 ⭐ 5,576 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
 
-**为 AI agent 提供本地化网络搜索、抓取与研究能力的 MCP 服务器**
+**给 AI agent 的本地优先网页工具：搜索、抓取、爬取与研究**
 
-wigolo 将搜索、抓取、爬取、结构化抽取、缓存、相似页查找、研究与自动收集循环整合为一个 MCP/REST 接口层，供编码 agent、自托管 agent 或嵌入 SDK 的应用调用。核心工具无需 API key，缓存、嵌入与模型存放在 ~/.wigolo/ 本地目录；research/agent 类合成功能可通过 Gemini/Anthropic/OpenAI/Groq 的 key 或本地 Ollama 获得 LLM 支持。安装通过 npx init 完成，要求 Node ≥ 22 与约 1.5 GB 磁盘，另提供 Docker、Homebrew、单文件二进制与 TypeScript/Python SDK 渠道。
+wigolo 是一个面向 AI agent 的本地优先网页能力层，通过 MCP 服务器、REST API（wigolo serve）与 TypeScript/Python SDK 提供十个工具：search、fetch、crawl、extract、cache、find_similar、research、agent、diff/watch。核心搜索/抓取/爬取无需 API key，重排序与嵌入模型在本机运行，数据留存于 ~/.wigolo/。research 与 agent 的综合答案需配 LLM provider（Gemini/anthropic/openai/groq/Ollama 任一，或无 key 返回原始 brief）。要求 Node ≥22，约 1.5 GB 磁盘，支持 macOS/Linux/Windows，另提供 Docker、Homebrew 与单文件二进制渠道。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ wigolo 将搜索、抓取、爬取、结构化抽取、缓存、相似页查找�
 
 ## 能力要点
 
-- 10 个工具覆盖 search/fetch/crawl/extract/cache/find_similar/research/agent/diff/watch
-- 多引擎搜索（18 个直连适配器）+ 端上重排与可解释逐结果评分
-- 同一进程提供 MCP、REST（含 OpenAPI 3.1）、CLI、交互 shell 与 TS/Python SDK
-- 默认无 key：核心工具走公共引擎，重排与嵌入在端上运行
+- 十个工具经 MCP、REST、SDK、CLI 多种表面提供
+- 核心搜索/抓取/爬取/缓存无需 API key，嵌入与重排序在本机运行
+- fetch 经分层路由从 HTTP 自动升级到无头浏览器，处理反爬与 SPA
+- --agents 参数一条命令写入 claude-code、cursor 等客户端的 MCP 配置
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等编码 agent 接入可核查出处的网络搜索
-- 自托管 agent 通过 REST API 调用抓取与结构化抽取
-- 在本地缓存中检索已见页面并监测网页变更
-- 无云依赖环境下让 agent 自主完成网页研究任务
+- 给编码 agent 接入本地搜索抓取工具而不走云端 API
+- 自托管 agent 通过 REST 端点调用网页研究能力
+- 监控页面变更并通过 webhook 推送差异
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `语义搜索` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L33: wigolo gives an AI agent one surface for everything web-related: **search, fetch, crawl, extract, cache, find-simil
-> L5:  works with&nbsp;&nbsp;**Claude Code · Cursor · Codex · Gemini CLI · OpenCode · VS Code · Windsurf · Zed · Antigravi
-> L145: The same ten tools serve every kind of agent, over whichever surface fits: MCP for coding agents, REST for everyth
+> L47: - **Any other setup** — any MCP client, agent framework, or self-hosted agent registers `npx -y wigolo` in its own 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ae9779566ecd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0dcacfc6cf58` · [字段定义](../../DATASET.md)*

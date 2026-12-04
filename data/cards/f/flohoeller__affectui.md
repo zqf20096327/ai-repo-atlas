@@ -1,10 +1,10 @@
 # flohoeller/affectui
 
-⭐ 1,095 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 组织维护
+⭐ 1,095 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 个人维护
 
-**面向 AI Agent 界面的 React 组件库，每个组件单文件**
+**为 AI agent 产品提供 React UI 组件库（agent 运行树、工具调用、审批等）**
 
-affectUI 提供用于渲染 Agent 行为的 React 组件：Agent 树、工具调用卡片、Trace 瀑布图、Handoff、审批收件箱、上下文窗口可视化，以及聊天输入、流式回答、引用等通用 UI；另有按钮、表单、菜单等常规组件。每个组件为单个 .tsx 文件、样式内联，不依赖 Tailwind 或动画库；需 React 19，通过 shadcn CLI 从 registry 安装，或由 Claude Code、Cursor、Codex 经 MCP 服务器添加；部分条目标注 Pro，不在本仓库内。
+面向构建 AI agent 应用的开发者：提供渲染 agent 运行状态（子代理树、工具调用、trace、handoff、审批、上下文窗口）及通用界面元素（输入、菜单、图表、插画、动效）的 React 组件。每个组件为单个 .tsx 文件、样式内联，无需 Tailwind 或 CSS 框架配置；通过 shadcn CLI 的 registry 安装，或经 MCP server 让编码助手自动添加。需要 React 19；标注 Pro 的组件不在本仓库，需另付费获取。MIT 许可，免费项共 75 个。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ affectUI 提供用于渲染 Agent 行为的 React 组件：Agent 树、工具调
 
 ## 能力要点
 
-- 组件覆盖 Agent 运行状态：runs、tool calls、traces、handoffs、approvals、context window
-- 每个组件为单个 .tsx 文件、样式内联，无需 Tailwind 或 CSS 配置
-- 提供 MCP 服务器与 llms.txt，供 Claude Code、Cursor、Codex、v0 查找并安装组件
-- 内建暗色模式、键盘支持、container queries 与 prefers-reduced-motion 支持
+- agent 专用组件：Agent Tree、Tool Call Card、Trace Waterfall、Decision Inbox、Agent Inbox、Context Map、Agent Handoff 等
+- 每个组件是单个 .tsx 文件，样式内联，无 Tailwind/CSS 配置
+- 提供 MCP server 与 llms.txt，支持 Claude Code、Cursor、Codex 等自动查找并安装组件
+- 内置暗色模式、无障碍支持、容器查询响应式与 prefers-reduced-motion
 
 ## 适用场景
 
-- 为 Agent 应用构建运行进度、任务计划与审批界面
-- 展示 Agent 的工具调用过程、耗时与每步成本
-- 实现人在环中的动作审核界面
-- 为通过 MCP 接入的工具构建展示界面
+- 为 agent 应用构建运行进度、审批与任务收件箱界面
+- 展示 agent 运行的逐步成本与耗时瀑布图
+- 构建带流式回答与引用的 AI 聊天界面
+- 让人工在执行前审阅 agent 提议的操作
 
 ## 场景标签
 
- · 领域:AI 应用开发/前端组件库
+ · 领域:AI 应用前端/开发工具
 
 ## 证据(README 行号)
 
 > L23: **UI for AI agents.** affectUI is a library of React components for what agents do – runs, tool calls, traces, hand
-> L91: - **Made for agents.** Components for what agents actually do: trees of sub-agents, tool calls, traces with cost pe
+> L92: - **Agent-ready.** An MCP server and `llms.txt` let Claude Code, Cursor, Codex or v0 find and add items for you.
 > L101: affectUI is the presentation layer of an AI product. Your application supplies runtime data, connects tools and en
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `2d0e7c24f809` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d7030a474b50` · [字段定义](../../DATASET.md)*

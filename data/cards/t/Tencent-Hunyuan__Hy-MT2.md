@@ -2,9 +2,9 @@
 
 ⭐ 1,808 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-MT2) · 组织维护 · 中文 README
 
-**腾讯混元 Hy-MT2 多语言翻译模型系列（1.8B/7B/30B-A3B）**
+**腾讯开源的多语言翻译模型系列（1.8B/7B/30B-A3B，33 种语言）**
 
-Hy-MT2 是面向复杂真实场景的“快思考”多语言翻译模型家族，提供 1.8B、7B、30B-A3B（MoE）三个规模，支持 33 种语言互译与多语言翻译指令遵循。配套发布 FP8、GGUF 及 AngelSlim 1.25-bit 极限量化版本（1.8B 压缩至 440 MB），可经 transformers、vLLM、SGLang、llama.cpp 部署推理；同时开源翻译指令跟随评测基准 IFMTBench 与训练管线（全参/LoRA 微调、LLaMA-Factory 集成）。上下文长度 8192。
+腾讯混元发布的"fast-thinking"多语言翻译模型系列，含 1.8B、7B、30B-A3B(MoE) 三个规格，支持 33 种语言互译并遵循翻译指令。README 给出 transformers/vLLM/SGLang/llama.cpp 四条推理部署路径及推荐采样参数，提供术语表、风格控制、结构化数据、分隔符保留等任务提示词模板，附带完整训练管线（全参/LoRA 微调、DeepSpeed、LLaMA-Factory）与 AngelSlim 量化工具；同时开源翻译指令遵循评测集 IFMTBench。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Hy-MT2 是面向复杂真实场景的“快思考”多语言翻译模型家族�
 
 ## 能力要点
 
-- 1.8B/7B/30B-A3B（MoE）三个规模的翻译模型，支持 33 种语言
-- AngelSlim 1.25-bit 量化将 1.8B 模型压缩至 440 MB
-- 提供默认翻译、术语、风格、个性化、结构化数据等提示词模板
-- 配套 IFMTBench 评测基准与全参/LoRA 训练管线
+- 三个规格模型均支持 33 种语言与多语言翻译指令遵循
+- 提供术语/风格/个性化/结构化数据/分隔符保留等提示词模板
+- AngelSlim 1.25-bit 量化将 1.8B 模型存储压缩至 440MB
+- 提供全参/LoRA 微调训练管线与 IFMTBench 评测集
 
 ## 适用场景
 
-- 搭建多语言机器翻译服务或本地翻译工具
-- 在终端设备上用 1.25-bit 量化版做离线翻译
-- 参加 WMT26 通用机器翻译与视频字幕翻译任务
+- 在业务系统中部署多语言机器翻译
+- 按术语表和风格要求定制翻译输出
+- 对软件界面等结构化数据做选择性翻译
+- 微调翻译模型以适配垂直领域
 
 ## 场景标签
 
- · 领域:NLP/机器翻译
+ · 领域:自然语言处理/机器翻译
 
 ## 证据(README 行号)
 
-> L14: Hy-MT2 is a family of “fast-thinking” multilingual translation models designed for complex real-world scenarios. It
-> L18: In this release, we also open-source IFMTBench, a benchmark for evaluating translation instruction-following capabi
+> L16: Hy-MT2 is a family of “fast-thinking” multilingual translation models designed for complex real-world scenarios. It
+> L66: ## Inference and Deployment
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `6390e4052887` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `cdef30a65bcd` · [字段定义](../../DATASET.md)*

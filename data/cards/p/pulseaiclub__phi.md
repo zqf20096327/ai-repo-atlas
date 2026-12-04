@@ -2,9 +2,9 @@
 
 ⭐ 1,014 · Go · MIT · 推送 2026-12-03 · [GitHub](https://github.com/pulseaiclub/phi) · [官网](https://pulseaiclub.github.io/) · 组织维护 · 中文 README
 
-**终端里的 AI 编码 Agent，支持子 Agent、MCP 与 diff 审查**
+**终端里的轻量 AI 编码 agent，含 TUI、子代理与 MCP 管理**
 
-基于 Go 编写的终端 AI 编码 Agent：启动 TUI 后模型通过 read/write/edit/bash/grep 等工具读取与修改代码；支持子 Agent（jobs）、SKILL.md 技能、渐进式 MCP、PXB 扩展、会话持久化与 fork/compact、headless 单轮运行（--jsonl 输出）。内建 /diff 全屏 git 审查、/code 源码查看器、/branch 分支切换。默认以安装脚本分发二进制，也可用 Go 从源码构建；首次运行需配置模型与 API key。
+以 Go 编写的终端编码 agent：提供 TUI 交互界面与 headless 两种运行方式，给模型提供 read/write/edit/bash 等工具执行编码任务。内置 diff 审查、源码查看器、分支切换、会话持久化与 fork/compact、子代理任务记录，支持 SKILL.md 技能文件与扩展插件，`phi mcp` 命令管理 MCP 服务器。二进制约 15 MB，仅链接系统库；从源码构建需 Go 1.26.3+。面向在终端进行编码工作的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- TUI 提供 read/write/edit/bash/grep 等核心工具，模型直接操作代码
-- 子 Agent 任务转录、SKILL.md 技能与 PXB 扩展机制
-- 内建 /diff 全屏 git 审查，可把行级备注交给 Agent
-- headless 模式 phi run -p 单轮运行，支持 JSONL 事件输出
+- TUI 与 headless（`phi run -p`，--jsonl 输出）两种模式
+- TUI 内置 /diff git 审查、/code 源码查看、/branch 分支切换
+- 按工作目录持久化会话（JSONL），支持 fork 与 /compact 上下文压缩
+- 子代理、SKILL.md 技能、PXB 扩展与 `phi mcp` 服务器管理
 
 ## 适用场景
 
-- 在终端里让 Agent 读取、修改代码并审查 diff
-- 无界面环境下用 phi run 批量执行一次编码任务
-- 按项目目录持久化会话并在不同会话间 fork/续跑
+- 在终端中让 agent 读写代码、执行命令完成编码任务
+- 无头模式下批量运行 agent 循环并解析 JSONL 事件
+- 在 TUI 中审查 agent 产生的 diff 并把行级注释交给 agent
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Lean, high-performance AI coding agent for your terminal.
-> L82: The TUI gives the model four core tools — `read`, `write`, `edit`, and
-> L167: Provider routing uses the explicit `api` field (`OpenAI` / `Anthropic` /
+> L83: The TUI gives the model four core tools — `read`, `write`, `edit`, and
+> L274: |`phi run -p "…"`|Run one agent loop headlessly (see below)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `003803ffa35c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `1cfc4dbedaa1` · [字段定义](../../DATASET.md)*

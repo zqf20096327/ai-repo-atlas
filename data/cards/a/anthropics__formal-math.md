@@ -2,9 +2,9 @@
 
 ⭐ 1,781 · Lean · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/anthropics/formal-math) · 组织维护
 
-**Anthropic 发布的 Lean 4 机器校验数学形式化项目集**
+**Anthropic 发布的 Lean 4 机器验证形式化数学证明集合**
 
-Anthropic 发布的 Lean 4 形式化仓库：每个子目录是自包含的 Lake 工程，带工具链钉扎与构建说明，按 Palomar 提交模板组织（Challenge.lean / Solution.lean / comparator.json / formalization.yaml）。收录 ζ 函数零点、3SUM/APSP 下界、ETH 反驳、VP≠VNP、格密码等论文级定理的形式化证明，部分项目标注由 Claude 生成。CI 按变更目录选择性验证，通过 lake build 无 sorry 及 Palomar 注册表独立内核（nanoda）与沙箱（landrun）验收。Apache-2.0 许可。
+Anthropic 以仓库形式发布的 Lean 4 形式化项目集合，每个子目录是独立的 Lake 项目，含工具链锁定与构建说明。项目遵循 Palomar 提交模板（Challenge.lean/Solution.lean/comparator.json），覆盖黎曼 zeta 函数零点、3SUM/APSP 下界、ETH 反例、VP≠VNP、格密码与不变子空间问题等定理。CI 按变更的项目目录增量验证，通过标准为 lake build 无 sorry 且经 Palomar 注册表的 comparator、nanoda 独立内核与 landrun 沙箱验收。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@ Anthropic 发布的 Lean 4 形式化仓库：每个子目录是自包含的 Lake
 
 ## 能力要点
 
-- 5 个自包含 Lake 工程，各自钉扎 lean4/Mathlib 工具链版本
-- 按 Palomar 提交模板组织并通过注册表独立内核验收
-- GitHub Actions 按变更目录选择性验证，支持分拆作业与手动触发
-- 部分项目标注由 Claude 生成，论文存于项目文件夹
+- 6 个独立 Lean 4 形式化项目，各带工具链锁定与构建说明
+- CI 按目录增量验证，含 nanoda 独立内核与 landrun 沙箱的验收检查
+- 遵循 Palomar 提交模板， comparator 配置声明于 comparator.json
 
 ## 适用场景
 
-- 查阅 Riemann ζ 函数零点等定理的机器校验证明
-- 为 Palomar 类形式化挑战准备符合模板的 Lean 工程
-- 复用其 CI 工作流验证多个 Lean 项目的正确性
+- 查阅特定数学定理的机器验证 Lean 4 证明
+- 按相同模板向 Palomar 提交自己的形式化项目
+- 在本地用 comparator-check.sh 验证项目
 
 ## 场景标签
 
- · 领域:科研/形式化数学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `116faa6fa6c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a9f224836940` · [字段定义](../../DATASET.md)*

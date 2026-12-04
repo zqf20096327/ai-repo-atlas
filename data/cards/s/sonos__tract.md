@@ -2,9 +2,9 @@
 
 ⭐ 3,149 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/sonos/tract) · 组织维护
 
-**给开发者的轻量级 Rust 神经网络推理引擎，加载并运行 ONNX/NNEF 模型**
+**面向嵌入式到服务器的 Rust 神经网络推理引擎**
 
-Sonos 开源的神经网络推理引擎，读取 ONNX、NNEF（含 tract-OPL 扩展）及 legacy TFLite/TF1 模型，优化后在 CPU（x86/ARM/RISC-V）、Apple Metal、NVIDIA CUDA 和 WebAssembly 上运行；在 Sonos 生产环境用于 wake-word 与流式语音识别，也覆盖 LLM、文生图、CV 模型。核心机制是
+Sonos 开源的神经网络推理引擎：加载 ONNX、NNEF（含 tract-OPL 扩展）、TFLite 及 TF1 冻结图模型，经优化后在嵌入式 ARM CPU 到 NVIDIA/Apple GPU、WebAssembly 浏览器环境运行。核心机制为 pulsification 流式推理（训练期全序列网络转为定长脉冲推理）与 translate-once/ship-tiny-runtime 部署流程：构建期用 CLI 转 NNEF，运行期只带小体积核心 crate。提供 Rust、Python（PyPI）、Go（外部仓库维护）三种接口，附带多平台基准测试。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Sonos 开源的神经网络推理引擎，读取 ONNX、NNEF（含 tract-OPL 扩
 
 ## 能力要点
 
-- 读取 ONNX/NNEF/TFLite(legacy)/TF1(legacy) 模型格式，NNEF 支持加载与保存
-- 提供 pulsification 流式推理机制，同一模型可服务批量与低延迟实时场景
-- CPU/Metal/CUDA/WebAssembly 多运行时共享 TypedModel IR，模型可跨平台迁移
-- 提供 Rust crate 与 PyPI 上的 Python 包两种使用方式
+- 加载 ONNX/NNEF/TFLite/TF1 冻结图并优化后跨平台推理（CPU SIMD/Metal/CUDA/WASM）
+- pulsification 流式推理：同一模型支持批处理与低延迟实时推理（唤醒词、流式 ASR）
+- Rust/Python/Go 三语言 API，Go 绑定提供预编译静态库
+- 夜间在 ARM 板、RISC-V、桌面与 GPU 设备上跑基准测试并公开追踪
 
 ## 适用场景
 
-- 在嵌入式 ARM/嵌入式设备上部署 wake-word、流式 ASR 等实时推理
-- 构建后转换为 NNEF、运行时只带小体积 runtime 的边缘部署
-- 在浏览器中经 WebAssembly 运行模型推理
-- 推理运行 CV 目标检测、人脸识别、文本生成、文生图模型
+- 在嵌入式 ARM/RISC-V 设备上部署唤醒词与语音识别模型
+- 将 ONNX/PyTorch 模型转换为 NNEF 后以小运行时随应用分发
+- 在浏览器 WebAssembly 中运行视觉模型
+- 对 LLM、文生图、CV 模型做多平台推理基准评估
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `d7a361920a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `93478504cba2` · [字段定义](../../DATASET.md)*

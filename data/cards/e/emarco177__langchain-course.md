@@ -2,9 +2,9 @@
 
 ⭐ 1,826 · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
-**面向开发者的 LangChain/LangGraph AI Agent 实战课程仓库**
+**面向开发者的 LangChain/LangGraph 实战课程项目仓库**
 
-以项目驱动的教学仓库，通过按分支组织（如 project/hello-world、project/search-agent）与外部仓库项目，引导学习者用 LangChain v1+ 的 create_agent 接口与 LangGraph 构建 7 个 Agent 项目，涵盖搜索 Agent、RAG、反思/Reflexion 自纠错 Agent、文档助手等；配套按提交顺序学习的方式、环境变量与 uv 包管理器设置说明；要求学习者具备 git、Python、类与调试基础，非零基础课程。
+以项目式教学组织的课程仓库，围绕 LangChain v1+ 与 LangGraph 构建多个 AI agent 项目，覆盖 hello-world、搜索 agent（Tavily 集成）、RAG、reflection/reflexion agent、agentic RAG 等，其中部分项目位于外部仓库。学习路径按分支（branch）与提交（commit）推进，环境使用 Python 3.10+ 与 uv 包管理器搭建，需具备 git、Python 等基础工程知识，定位为非初学者课程。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 7 个按分支组织与外部仓库的项目，含搜索 Agent、RAG、反思与 Reflexion Agent
-- 使用 LangChain v1 的 create_agent 接口与自定义工具、Tavily 集成、结构化输出
-- 按 commit 顺序逐步学习的教学组织方式
-- 技术栈含 LangGraph、Pinecone、FAISS、Streamlit
+- 7 个项目式 agent 项目，按分支组织并通过提交推进学习
+- 涵盖搜索 agent、RAG、reflection/reflexion 与 agentic RAG 等模式
+- 技术栈含 LangChain v0.3+、LangGraph、Pinecone、FAISS、Streamlit
+- 课程环境基于 Python 3.10+ 与 uv 包管理器
 
 ## 适用场景
 
-- 学习用 LangChain v1 与 LangGraph 从零构建 AI Agent
-- 按分支与提交逐步理解 Agent 项目实现过程
-- 掌握工具调用、RAG 与向量数据库集成等实践
+- 想通过动手构建项目学习 LangChain 与 LangGraph
+- 学习 tool calling、RAG 与向量数据库的实践方法
+- 按提交记录逐步跟学 agent 开发流程
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **Learn LangChain and LangGraph by building real world AI Agents (Python, Latest Version V.1.0+)**
 > L17: This course takes you through building 7 real-world AI agent projects, from simple hello-world applications to adva
-> L35: - **Modern Tech Stack** - LangChain v0.3+, LangGraph, Pinecone, FAISS, Streamlit
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `d1c1da584dc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `edb9e4c19612` · [字段定义](../../DATASET.md)*

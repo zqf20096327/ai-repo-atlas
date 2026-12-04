@@ -2,9 +2,9 @@
 
 ⭐ 707 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
 
-**给开发者的终端优先 AI 编码 agent 并行管理器**
+**终端优先的开源 AI 编码 agent 并行管理器**
 
-以终端为核心的开源 AI agent 管理器，运行于 macOS/Windows/Linux，可在终端中直接承载任意 CLI 编码 agent（Claude Code、Codex、Cursor Agent、Aider 等），无需插件或 SDK 集成。核心机制包括：自动创建与清理 git worktree 实现并行会话隔离、每 pane 独立端口段、审批队列（MCP notify 工具）、secrets 托管、可自托管的 Remote Pane 支持从桌面或手机浏览器控制远程机器，并提供 runpane CLI 供 agent 自行调用。以安装包、npm/pnpm/pipx 一步运行及源码构建方式分发。
+一个 agent 无关的 AI 编码 agent 管理工具：任何能在终端运行的 CLI agent（Claude Code、Codex、Cursor Agent、Aider 等）零集成即可放入 Pane，提供会话管理、git worktree 自动创建/清理/rebase、跨仓库编排的 Pane Chat、自托管 Remote Pane（桌面/手机/浏览器控制）、审批队列、secrets 管理、定时任务 Loops、机器资源监控等。提供桌面安装包与 npm/pnpm/pipx 安装方式，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- agent 无关（agent agnostic）：任何可在终端运行的 CLI agent 即可使用，零集成
-- git worktree 自动化：创建/删除会话即创建/清理 worktree，并支持快捷 rebase
-- Remote Pane 自托管远程机，可从桌面或手机浏览器管理与审批
-- runpane CLI 与 MCP 工具使 agent 可操作 Pane（创建 repo、开 pane、请求密钥）
+- agent 无关：终端可运行即可接入，无需插件/SDK
+- git worktree 全流程自动化（创建、清理、rebase）
+- Remote Pane：自托管远程机，桌面/浏览器/手机控制
+- 审批队列、secrets 卡片、cron 式 Loops 定时任务
 
 ## 适用场景
 
-- 同时并行运行多个编码 agent 处理不同任务
-- 在手机上远程查看和审批 agent 的操作请求
-- 批量管理 git worktree 并行开发流程
-- 定时任务方式运行 agent 做夜间 bug 扫描
+- 在同一界面并行运行和管理多个 AI 编码 agent
+- 用 git worktree 隔离跑多 agent 而不手敲命令
+- 从手机远程查看和批准服务器上 agent 的操作
+- 给团队或个人项目设置定时的夜间 agent 任务
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Run any coding agent, on any OS, from desktop or phone.
 > L71: Pane manages AI coding agents without replacing them. If it runs in a terminal, it runs in Pane — instantly, with z
+> L92: |**Remote Pane**|Run panes, worktrees, terminals, files, git state, and approval prompts on a self-hosted remote ma
+> L94: |**Agent-Operable CLI**|Pane ships with `runpane agent-context`, `runpane repos add`, and `runpane panes create`, s
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `8675a4cf0013` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `583ba0e81074` · [字段定义](../../DATASET.md)*

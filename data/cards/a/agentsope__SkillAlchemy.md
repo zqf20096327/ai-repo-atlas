@@ -2,9 +2,9 @@
 
 ⭐ 516 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agentsope/SkillAlchemy) · 组织维护 · 中文 README
 
-**将开放来源与简述编译为可安装 agent 技能的系统**
+**把简略需求与公开来源编译成可安装 agent 技能包**
 
-面向 agent 技能构建流程的系统：输入欠规范的技能简述，从文档、代码仓库、论文、issue 等公开来源中抽取程序性知识，划分证据支撑范围（可复用指令/限定示例/排除），并编译为 agent 可直接加载安装的技能包。提供隐含需求发现、Persona/方法论蒸馏、技能融合等功能。在 SkillsBench v1.1 的 87 个任务上评测，四种配置平均通过率 55.8%。通过 npx skills 命令安装，配有 arXiv 论文。
+SkillAlchemy 是一个开放世界 agent 技能创建系统：输入不完整的技能简述，从文档、仓库、论文、issue 等公开来源中发现隐含需求、提取可执行流程，判定每条流程的证据支持范围，并编译为 agent 可直接加载的技能包，输出到当前项目的 output/ 目录。在 SkillsBench v1.1 的 87 个任务、4 种 agent-模型配置上做了评测，论文被 AAAI 2027 接收。安装方式为通过 Claude Code/Codex 或 npx skills 命令添加。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 从异构公开来源获取有据可依的程序并判定适用范围
-- 发现技能简述中遗漏的隐含需求
-- 将人员、方法论、文档蒸馏为可执行技能包
-- 支持融合既有工作流生成新技能
+- 四步流程：发现隐含需求→获取来源流程→判定证据范围→编译技能包
+- 支持从人物、方法论、文档、论文、访谈等异质来源蒸馏技能
+- 提供 Lens/LEAP 等组件级技能的单独安装
+- 基于 SkillsBench v1.1 的 87 任务评测并给出对比数据
 
 ## 适用场景
 
-- 把领域文档和方法论转成 agent 可加载的技能
-- 为不熟悉的任务自动生成带证据支撑的技能包
-- 将多个已有工作流融合为一个新技能
+- 为陌生的目标能力自动生成可安装的 agent 技能包
+- 把书籍/方法论/仓库文档整理成带分支与失败处理的流程技能
+- 从公开证据构建人物风格的 Persona Skill
+- 将现有工作流融合成新的 agent 能力
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: SkillAlchemy is an **open-world agent skill creation system** that turns underspecified skill briefs and open-world
-> L32: 4. **Compiles an installable Skill package** that agents can load and use directly.
+> L33: 4. **Compiles an installable Skill package** that agents can load and use directly.
+> L114: The easiest way to install SkillAlchemy is to ask Claude Code or Codex:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `9401a8aa60d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `e0566936b8ed` · [字段定义](../../DATASET.md)*

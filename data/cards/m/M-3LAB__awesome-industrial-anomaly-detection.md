@@ -2,9 +2,9 @@
 
 ⭐ 3,881 · 推送 2026-12-03 · [GitHub](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) · [官网](https://link.springer.com/content/pdf/10.1007/s11633-023-1459-z.pdf) · 组织维护 · 中文 README
 
-**工业图像异常检测的论文与数据集检索清单**
+**工业图像异常/瑕疵检测的论文与数据集索引清单**
 
-以清单形式整理工业图像异常/瑕疵检测领域的论文、数据集与基准：按 SOTA 方法（教师-学生、重建、少样本、多类统一、零样本等主题）、推荐基准、近期会议论文（NeurIPS/ECCV 2026 等）分节组织，多数条目附论文与代码链接。维护团队同期发布综述论文、IM-IAD 基准（open-iad）、MMAD 多模态大模型评测基准及 AD-Copilot 等衍生项目，并持续更新。面向该领域研究者做文献检索与选型。
+该仓库以清单形式收录工业图像异常检测领域的方法论文、基准与数据集，按 SOTA 方法（附代码链接与主题标签）、推荐基准（Anomalib、IM-IAD、ADer、MMAD 等）及按会议年份组织的最新研究分类；维护团队同时发布综述论文与基准（IM-IAD、MMAD、AD-Copilot）。面向该领域研究者做文献检索，欢迎社区通过 pull request 补充分类。仓库本身为索引，无运行时依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SOTA 方法清单按 Teacher-Student、Reconstruction、Few-Shot 等主题标注
-- 推荐基准一节收录 Anomalib、IM-IAD、ADer、MMAD 等
-- 收录数据集条目并持续更新（3D、点云、多模态、逻辑异常等方向）
-- 关联团队发布的综述、IM-IAD 基准与 AD-Copilot/MMAD 项目
+- SOTA 方法清单按主题（Teacher-Student、Few-Shot、Multi-Class 等）组织并附代码链接
+- 收录推荐基准：Anomalib、IM-IAD、ADer、MMAD、RobustMAD
+- 按会议（NeurIPS/ECCV 2026）分类的最新研究条目
+- 配套发布综述论文、3D 异常检测与异常合成相关姊妹清单
 
 ## 适用场景
 
-- 做工业缺陷检测研究时查找相关论文与代码
-- 为异常检测实验挑选公开数据集与基准
-- 了解零样本、少样本、多类统一等方向的最新进展
+- 检索工业异常检测方向的论文与开源实现
+- 为实验挑选合适的异常检测基准与数据集
+- 追踪该领域最新会议论文动态
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Awesome Industrial Anomaly Detection Awesome
-> L13: Keywords: anomaly detection, anomaly segmentation, industrial image, defect detection
 > L31: # SOTA methods with code
+> L66: # Recommended Benchmarks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c4a4c0a4e391` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a0379ad061f4` · [字段定义](../../DATASET.md)*

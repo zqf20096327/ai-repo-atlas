@@ -2,9 +2,9 @@
 
 ⭐ 1,492 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 个人维护
 
-**本地优先的 AI agent 桌面操作系统：统一管理多 agent 与共享记忆**
+**面向个人与团队的本地优先多 Agent 桌面工作区，统一记忆与协作**
 
-面向开发者与专业用户的开源桌面工作区，将多个 AI agent、模型、工具与项目组织为一个可协作的团队：本地协调 agent 接收指令、按权限过滤上下文并分派任务，重要步骤等待用户批准。核心机制是本地运行的统一记忆系统（基于 qwen3-embedding:0.6b 的混合检索、知识图谱、版本化与审批流），跨机器共享并可通过 MCP 提供 AGENTS.md 供编码工具读取。支持本地模型或连接外部 provider，GDPR/EU AI Act 为设计目标而非认证。
+自称 Agent OS 的开源桌面应用（macOS/Windows/Linux，Android/iPhone 标注为 roadmap），将多个 AI agent、模型、工具和项目组织进一个共享工作区：本地协调 agent 理解请求、选择上下文、按权限过滤并委派任务。核心机制是本地统一记忆系统，基于 qwen3-embedding:0.6b 嵌入模型做混合检索与知识图谱，README 给出检索速度与命中率测量表。可接 OpenAI/Claude/Gemini 订阅或本地模型；另有 Girru Store 分发应用、扩展与 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地记忆检索：100 万条记忆 36ms，混合搜索支持英/德/阿拉伯语及方言
-- 统一记忆通过 AGENTS.md 与 MCP 供 Claude Code、Cursor、Copilot 等编码工具共用
-- 多 agent 部门化组织、权限分级、任务审批与跨机器交接笔记
-- 夜间自动整理项目变更、隐藏密钥，新事实需用户批准
+- 多个 agent 按部门/角色组织，共享上下文与权限协作
+- 本地记忆系统：qwen3-embedding:0.6b 混合检索 + 知识图谱，版本化与审批机制
+- 通过 AGENTS.md 与 MCP memory server 向 Claude Code、Cursor、Copilot 等编码工具提供同一份项目记忆
+- Girru Store 分发应用、扩展、MCP 服务器与技能
 
 ## 适用场景
 
-- 让多个 agent 分工协作处理后端运维、支付系统等日常工作
-- 为多个 AI 编码工具提供同一份项目知识与记忆
-- 在本地离线运行 agent 团队以保护敏感数据
+- 把客户支持、内容发布等日常任务交给一组按规则协作的 agent
+- 在本地模型上运行需要数据不出机器的工作流
+- 让多个编码助手共享同一份项目知识与记忆
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` `知识图谱` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` `知识图谱` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: An open-source operating system for AI agents—bringing your agents, models, tools, and projects into one workspace.
-> L63: > **Memory is the core of Girru.** Our memory is new, and we improve it every week. Here is where it stands today:
-> L122: Memory is the core of Girru. Every agent, chat and coding tool works from the same organised, versioned knowledge 
+> L18: An open-source operating system for AI agents—bringing your agents, models, tools, and projects into one workspace.
+> L124: Girru brings conversations, knowledge, tasks, tools, and agent roles into a connected workspace. Organise agents i
+> L136: Use supported local models alongside connected providers such as OpenAI, Anthropic, and Google. Available connecti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ec5893f6384e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `8be39d411a4b` · [字段定义](../../DATASET.md)*

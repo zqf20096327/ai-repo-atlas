@@ -2,9 +2,9 @@
 
 ⭐ 479 · Jupyter Notebook · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/luochang212/dive-into-langgraph) · [官网](http://www.luochang.ink/dive-into-langgraph/) · 个人维护 · 中文 README
 
-**帮助 Agent 开发者学习 LangGraph 1.0 框架的开源中文电子书教程**
+**面向 Agent 开发者的 LangGraph 1.0 中文电子书教程**
 
-开源电子书项目，面向 Agent 开发者讲解 LangGraph 1.0 与 LangChain 框架，内容分为 14 章，覆盖 ReAct Agent、状态图、中间件、人机交互、记忆、上下文工程、MCP Server、监督者模式、并发、RAG、联网搜索、Deep Agents、Gradio 应用与调试页面。代码依赖用 uv 管理，调试页通过 langgraph-cli 启动。项目已转为 Claude Code 的 Agent Skill，可通过 npx 安装后辅助生成 LangChain/LangGraph 代码。采用 CC BY-NC-SA 4.0 许可。
+开源电子书项目，帮助 Agent 开发者掌握 LangGraph 框架。内容基于 LangGraph v1.0 编写，覆盖 14 个章节：ReAct Agent、StateGraph 工作流、中间件、人机交互、记忆、上下文工程、MCP Server、监督者模式、并发、RAG、联网搜索、Deep Agents、Gradio 应用与 langgraph-cli 调试页面。依赖用 uv sync 安装，配有 pre-commit 代码检查。2026 年起转为 Agent Skill，可通过 npx 安装到 Claude Code 使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 章教程覆盖 LangGraph 1.0 与 LangChain 主要功能
-- 可转为 Claude Code Agent Skill，通过 npx 安装
-- 提供基于 Gradio + LangChain 的实战智能体应用示例
-- 提供 langgraph-cli 调试页面与 pre-commit 代码检查
+- 14 章节覆盖 LangChain 与 LangGraph 主要功能
+- 提供可运行的实战章节：Gradio 流式对话智能体应用
+- 支持 langgraph dev 启动调试页面
+- 可转为 Agent Skill 安装到 Claude Code
 
 ## 适用场景
 
-- 从零开始学习 LangGraph 1.0 的智能体开发
-- 按章节动手实践 RAG、多智能体、记忆等工作流
-- 在 Claude Code 中安装 Skill 辅助编写 LangChain/LangGraph 代码
+- 从零学习 LangGraph 1.0 的状态图与工作流开发
+- 参考教程实现 RAG、记忆与多智能体模式
+- 为 Claude Code 安装 Skill 辅助编写 LangGraph 代码
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L32: 这是一个开源电子书项目，旨在帮助 Agent 开发者快速掌握 LangGraph 框架。LangGraph 是由 LangChain 团队开发的开源智能体框架。它功能强大，你要的记忆、MCP、护栏、状态管理、多智能体它全都有。La
 > L13:  📖《LangGraph 1.0 完全指南》
+> L32: 这是一个开源电子书项目，旨在帮助 Agent 开发者快速掌握 LangGraph 框架。LangGraph 是由 LangChain 团队开发的开源智能体框架。它功能强大，你要的记忆、MCP、护栏、状态管理、多智能体它全都有。La
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `fef40a0fbcf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `39df75368091` · [字段定义](../../DATASET.md)*

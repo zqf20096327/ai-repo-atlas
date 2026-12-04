@@ -2,9 +2,9 @@
 
 ⭐ 8,898 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**AIMA 教材算法的 Python 实现与配套笔记本**
+**AIMA 教材算法的 Python 实现集合：配套《人工智能：一种现代方法》学习**
 
-实现 Russell 与 Norvig《人工智能：一种现代方法》（第 4 版）中的算法，覆盖搜索、博弈、CSP、逻辑、规划、概率、MDP、博弈论等章节，逐算法索引并配 pytest 测试与 Jupyter 演示笔记本。代码目标 Python 3.11+，需克隆仓库并附带 aima-data 数据集子模块；部分笔记本依赖 Graphviz 二进制，部分可选依赖（tensorflow/keras/opencv-python）尚无 3.13+ 轮子。笔记本可通过 Binder 或 JupyterLite 在浏览器中运行。
+Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》第 4 版算法的 Python 实现仓库，按教材章节组织算法索引表，覆盖搜索、博弈、CSP、逻辑、规划、概率、MDP、博弈论等主题，每个算法条目链接到 aima-pseudocode 伪代码并提供对应测试文件。代码目标 Python 3.11+，通过 git clone（含 aima-data 数据子模块）与 pip 安装，附带逐主题的 Jupyter notebooks，可在 Binder 或 JupyterLite 浏览器中免安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按教材章节逐算法提供 Python 实现、伪代码链接与测试
-- 每主题配 Jupyter 笔记本，jupytext 维护 .py 镜像
-- 支持 Binder 与 JupyterLite 浏览器内免安装运行
-- 附带 aima-data 数据集子模块
+- 按教材章节索引的算法表，条目链接伪代码与测试
+- 覆盖搜索、博弈、CSP、逻辑、规划、概率、MDP、博弈论等主题
+- notebooks 提供 Binder 与 JupyterLite 浏览器免安装运行
+- 需 Python 3.11+（部分可选依赖尚无 3.13+ wheel）
 
 ## 适用场景
 
-- 对照 AIMA 教材学习并运行各章算法
-- 为搜索、CSP、逻辑、规划等算法做代码级实验
-- 在浏览器中通过 Binder/JupyterLite 浏览章节演示
+- 跟着 AIMA 教材章节运行和调试书中算法
+- 为搜索、规划、概率推理等算法课程做编程练习
+- 在浏览器中直接交互运行算法演示 notebook
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Python code for the book *Artificial Intelligence: A Modern Approach*.
-> L21: The folder `notebooks/` holds the Jupyter notebooks that explain and demonstrate the code, one per topic plus the p
-> L25: One row per algorithm, in the order of the book, with the same rows in every aimacode repository. Figure is the fig
+> L7: The code targets the 4th edition of the book and runs on Python 3.11 and up; the CI runs the tests on 3.11 and 3.12,
+> L25: The table has one row per algorithm, in the order of the book, and the same rows in all the aimacode repositories. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `ddc1f76941af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `13965bc5e280` · [字段定义](../../DATASET.md)*

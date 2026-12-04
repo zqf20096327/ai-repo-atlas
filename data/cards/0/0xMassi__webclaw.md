@@ -1,16 +1,16 @@
 # 0xMassi/webclaw
 
-⭐ 2,471 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护 · 中文 README
+⭐ 2,471 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
 
-**面向 LLM 的本地网页内容提取工具：抓取、爬取并输出结构化数据**
+**面向 LLM 与 agent 的本地网页内容提取工具（CLI/MCP/REST）**
 
-Rust 编写的网页提取工具，把 URL 转为干净的 markdown、JSON 或 LLM 就绪文本。功能覆盖单页抓取、爬取、CSS/XPath 选择器取值、表格转 JSON、按文本查找元素、按问题筛选段落、为检索生成带 heading_path 与 token 估计的分块、链接转编号引用。通过 CLI、REST API、MCP server 与 Python 包（捆绑二进制、无 API key、无 Python 依赖）提供；发布到 npm，另附 Homebrew、预编译二进制、Cargo 源码构建与 Docker 镜像，服务端可自托管。
+Rust 编写的网页抓取与结构化提取工具，将 URL 转为干净的 markdown、JSON 或 LLM 就绪文本。提供 CLI、REST API、MCP server 与 Python 绑定，可通过 npx 安装器接入 Claude Code、Cursor 等 MCP 客户端，也可自托管服务器。功能覆盖单页抓取、主内容过滤、CSS/XPath 选择器、表格转 JSON、按文本查找元素、按问题保留相关段落、RAG 分块与编号引用。Windows 源码构建需 Rust、CMake、LLVM、NASM 等工具链。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Rust 编写的网页提取工具，把 URL 转为干净的 markdown、JSON 或 L
 
 ## 能力要点
 
-- CLI、REST API、MCP server 与 Python 包多形态分发
-- CSS 选择器、XPath、--find-text/--similar 与表格转 JSON 的结构化提取
-- --chunk 输出带 heading_path 与 token 估计的 RAG 分块，--query 按问题筛段落
-- 预编译二进制与捆绑二进制的 Python 包，无需 API key
+- CLI、MCP server、REST API 与 Python 包多种接入方式
+- CSS/XPath 选择器与 --field 输出结构化 JSON 记录
+- --chunk 按 token 估算生成 RAG 检索分块，支持 overlap 与爬取
+- --query 按问题对段落打分，仅保留相关内容
 
 ## 适用场景
 
-- 为 AI agent 或 RAG 管道抓取网页并生成干净上下文
-- 把搜索索引的分块与结构化字段提取交给本地工具
-- 通过 MCP 从 Claude Code、Cursor 等客户端调用网页提取
+- 为 RAG 管道把网页转成分块文本入库
+- 让 agent 通过 MCP 读取并提取页面结构化数据
+- 抓取页面数据表格导出为 JSON
+- 在长文档中按问题只保留相关段落供 agent 阅读
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  Turn websites into clean markdown, JSON, and LLM-ready context.
 > L10:  CLI, MCP server, REST API, and SDKs for AI agents and RAG pipelines.
-> L47: Use it from the terminal, wire it into Claude/Cursor through MCP, call the hosted API from your app, or self-host t
+> L31: webclaw.io is the hosted web extraction API for webclaw. This repo contains the open-source CLI, MCP server, extrac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `0638826aad59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `48470f3c1792` · [字段定义](../../DATASET.md)*

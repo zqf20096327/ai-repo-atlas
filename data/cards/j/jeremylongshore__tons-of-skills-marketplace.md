@@ -1,10 +1,10 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 2,965 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 个人维护
+⭐ 2,965 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
-**面向 agent 开发者的模型无关技能市场与包管理器**
+**模型无关的 agent 技能市场平台，含 ccpi 包管理器**
 
-一个 agent-skills 市场：canonical 层不绑定特定 harness，目前经验证的原生 harness 是 Claude Code，其他 harness 在完成原生路径验证前仅列为工程候选。仓库含 428 个目录插件、2,716 个市场可见技能、19 个类别，并通过 ccpi CLI（npm 发布）与 Claude Code 内的 marketplace 命令安装技能包。四类工件（canonical skill、生成适配器、一方包、上游镜像）按来源标注，外部插件默认镜像托管并记录上游出处。开发需 Node.js ≥22.12.0 与 pnpm ≥9.15.9。
+由 Intent Solutions 维护的 agent-skills 市场平台：包含 428 个编目插件、2,716 个技能、19 个分类，通过 ccpi CLI（npm 发布）或在 Claude Code 内以 marketplace 命令安装。仓库区分四类工件（canonical skill、生成 adapter、一方包、上游镜像），外部插件默认以镜像托管并锁定上游提交与许可。canonical 层不绑定特定 harness，Claude Code 为当前已验证的原生 harness。开发要求 Node.js >=22.12.0 与 pnpm >=9.15.9，认证计划尚未启动。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 428 个目录插件、2,716 个市场可见技能，按 19 类组织
-- ccpi CLI（pnpm/npm 安装）与 Claude Code 内 /plugin marketplace 安装路径
-- 四类工件来源标注：canonical/生成适配器/一方包/上游镜像（.source.json）
-- 镜像默认托管：上游作者、许可证、pinned commit 记录在内容锁文件中
+- 428 个编目插件、2,716 个技能，覆盖 19 个分类，计数附复现命令
+- 四类工件区分：canonical skill / 生成 adapter / 一方包 / 上游镜像
+- ccpi CLI 支持 npm 全局安装与技能包安装
+- 外部插件镜像托管，内容 lockfile 记录上游作者、许可与提交
 
 ## 适用场景
 
-- 为 Claude Code 查找并一键安装 devops 自动化等技能包
-- 按类别浏览 agent skills 市场目录
-- 将自己的 agent 技能通过 intake/review 流程提交上架
-- 镜像上游 agent 技能仓库并保留其许可证与出处
+- 在 Claude Code 中安装 DevOps 自动化等技能包
+- 按分类或任务浏览并下载 agent 技能插件
+- 向市场提交技能插件并通过 intake/review 标准
 
 ## 场景标签
 
- · 领域:开发者工具/agent 技能生态
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **A model-agnostic agent-skills platform.** The canonical layer is harness-free by construction; Claude Code is curr
+> L22: ## Install
 > L33: pnpm add -g @intentsolutionsio/ccpi
-> L54: |428|catalog plugins (catalog-entry cohort)|`node scripts/generate-readme-toc.mjs` over `marketplace.extended.json`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `9746a3c9fbd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `43f54961d4c7` · [字段定义](../../DATASET.md)*

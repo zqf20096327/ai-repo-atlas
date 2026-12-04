@@ -2,9 +2,9 @@
 
 ⭐ 469 · Markdown · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**机器学习面试问答速查表，面向 AI/ML 求职者**
+**机器学习面试问答清单：面向 AI/ML 岗位求职者**
 
-由 Outcome School 创始人 Amit Shekhar 维护的面试问答清单：按 AI 工程（LLM/RAG/MCP/Agent/微调/量化）、机器学习基础、算法、特征工程、优化、深度学习等主题组织问题，每题链接到外部文章答案。覆盖强化学习、Transformer、VAE/GAN、超参数调优等题目，声明会持续更新新增问答。内容为纯文档形式，无代码与安装步骤。
+由 Outcome School 创始人 Amit Shekhar 维护的机器学习面试题集，按 AI Engineering（LLM、RAG、MCP、Agent、微调、量化）、机器学习基础、算法、数据预处理与特征工程、优化、深度学习等主题组织问答条目，多数问题附外部文章链接作为答案。README 声明会持续更新新题，并在 Outcome School 提供相关课程。纯文档型仓库，无代码、无安装与运行说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 AI 工程/ML 基础/算法/特征工程/优化/深度学习分类的问答清单
-- AI 工程部分覆盖 LLM、RAG、MCP、Agent、Fine-tuning、Quantization
-- 每题附外部文章形式的答案链接
-- 声明持续更新问答内容
+- 按 AI Engineering、ML 基础、算法、预处理、优化、深度学习等主题分类的问答清单
+- 覆盖 LLM、RAG、MCP、Agent、微调、量化等 AI Engineering 主题
+- 多数问题附指向解答文章的链接
+- README 声明持续更新
 
 ## 适用场景
 
-- 准备 AI 工程师/ML 工程师/MLOps 等岗位面试
-- 按主题清单自查机器学习知识盲区
-- 复习强化学习与深度学习核心概念
+- 准备 AI 工程师、MLOps、数据科学家等岗位的面试
+- 按主题查阅机器学习概念的定义与讲解
+- 复习强化学习、优化器、正则化等常见考点
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: # Machine Learning Interview Questions and Answers
 > L5: > Machine Learning Interview Questions and Answers - Your Cheat Sheet For Machine Learning Interview
 > L53: ### Fundamentals of Machine Learning
-> L214: ### Deep Learning
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `645b4ddcb8fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05d580edcf58` · [字段定义](../../DATASET.md)*

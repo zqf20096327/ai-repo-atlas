@@ -2,9 +2,9 @@
 
 ⭐ 8,460 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/repowise-dev/repowise) · [官网](https://repowise.dev) · 组织维护 · 中文 README
 
-**为编程 agent 与开发者建本地代码库索引，减少重复读代码**
+**为开发者与编码 agent 提供本地代码库索引与分析的 MCP 工具**
 
-在本地对代码、git 历史、测试与决策做一次索引，通过 MCP 供 Claude Code、Codex、Cursor 等 agent 查询，替代逐文件 grep；同时提供本地仪表盘展示调用图、架构图、文件健康评分、变更风险、死代码与重构建议。索引与健康评分不调用 LLM、无需 API key；语义搜索可选接 ollama 嵌入模型。支持 29 种语言解析，另有云托管版与 PR 审查机器人。需 Python 3.11+、Git，仪表盘需 Node 20+。
+Repowise 在本地对代码、git 历史、测试与决策建立一次索引，通过十个任务型 MCP 工具供 Claude Code、Codex、Cursor 等 agent 查询，替代逐文件 grep；同时提供浏览器仪表盘展示调用图、架构图、健康评分、变更影响、死代码与决策记录。核心分析（图、风险、健康、死代码）不调用 LLM、索引无需 API key，本地语义搜索可用 Ollama 嵌入模型。安装需 Python 3.11+、Git，仪表盘需 Node 20+。另有 repowise.dev 托管版与 PR bot。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 十个面向任务的 MCP 工具，一次调用返回调用者、风险、测试与原因
-- 调用图覆盖 29 种语言，索引与健康评分零 LLM 调用、无需 API key
-- 59 个确定性检测器生成 1-10 分文件健康评分并对照真实 bug 历史校验
-- 从 ADR、注释、commit/PR 与 agent 会话中挖掘架构决策
+- 十个任务型 MCP 工具，覆盖 30 种语言的调用图与架构图
+- 1-10 分文件健康评分（59 个确定性检测器），基于 bug 历史验证
+- 符号级变更影响分析、测试选择与跨仓库 API 契约守卫
+- repowise distill 压缩命令输出并保留错误行
 
 ## 适用场景
 
-- 让编程 agent 不再每次任务都重新检索整个代码库
-- 合并前评估某个 diff 会影响哪些调用方与测试
-- 按修复优先级队列持续清偿技术债与死代码
-- 跨仓库检查 API 契约破坏性变更
+- 让编码 agent 查询本地索引而不用重复读文件
+- 评估 PR 风险与改动影响范围
+- 生成并维护模块 wiki 与文档漂移检查
+- 按修复优先级队列治理代码债务
 
 ## 场景标签
 
-`编码 Agent` `语义搜索` `RAG` · 领域:编码与开发
+`编码 Agent` `语义搜索` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  Repowise indexes your code, git history, tests and decisions once, on your machine.
-> L21: 29 languages · Claude Code, Codex, Cursor and any MCP host · free and open source
-> L79: - Your agent gets **ten task-shaped MCP tools**. Ask about several files at once
+> L8: Your coding agent asks the index instead of grepping and opening files, so it does about half the work.
+> L21: 30 languages · Claude Code, Codex, Cursor and any MCP host · free and open source
+> L48: uv tool install repowise          # needs Python 3.11+ and Git. Or: pipx install repowise
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `edbf6e808bf1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `8e9a4d8bfd58` · [字段定义](../../DATASET.md)*

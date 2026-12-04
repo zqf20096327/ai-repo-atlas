@@ -2,9 +2,9 @@
 
 ⭐ 511 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/statelyai/agent) · [官网](https://stately.ai/docs/agents) · 组织维护
 
-**用 XState 状态机构建 LLM agent 的 TypeScript 框架**
+**给开发者用 XState 状态机约束 LLM agent 行为的 TypeScript 库**
 
-在 XState 之上扩展模型请求与决策：状态机拥有控制流，模型只能从合法事件中选择，守卫拒绝越界选择。提供无 API key 的规则可达性验证（canReach）、基于事件日志的暂停恢复与回放（runAgent snapshot/replay）、新旧代码行为对齐检查（checkParity/checkConformance）、可流式接入 Stately inspector 可视化。核心不绑定 SDK，通过 Vercel AI SDK、OpenAI SDK、TanStack AI 等可选执行器对接模型。要求 Node 22+、TypeScript 5.4+、zod 等 Standard Schema 库，当前为 2.0 alpha。
+在 XState 之上添加模型请求与决策能力的库：状态机拥有控制流，模型只能提出事件、由机器的 guard 决定是否合法。提供无 API key 的不变量证明（canReach）、基于事件日志的恢复/重放（runAgent snapshot/replay）、以及新旧代码行为对齐检查（checkParity/compareRuns）。支持 ReAct、RAG、supervisor 等模式模板，可将既有 while 循环 agent 改造为机器。核心不直接依赖 AI SDK，通过可插拔 executor 接入模型。2.0 版本处于 alpha，API 可能变动。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 状态机约束模型只能选择合法事件，守卫拒绝越界决策
-- 无模型调用的测试：canReach 证明规则，replay 从事件日志重建运行
-- checkParity/checkConformance 对照旧代码检查迁移一致性
-- 多种可选执行器适配 Vercel AI SDK / OpenAI SDK / TanStack AI，核心不导入 SDK
+- 无模型调用即可做规则证明与测试（sentinel 状态 + canReach）
+- 事件日志支持暂停恢复与确定性重放
+- 可选接入 Vercel AI SDK、OpenAI SDK、TanStack AI 三种 executor
+- 附带 loop-to-machine 等编码 agent 技能，用于迁移既有代码
 
 ## 适用场景
 
-- 把退款审批这类带硬性限额的业务规则接入 LLM 决策
-- 将手写 while 循环的现有 agent 迁移为可验证的状态机
-- 需要暂停/恢复、事件回放与运行可视化的长流程 agent
-- 为 agent 编写按状态分层的 evals 与行为验证
+- 给 LLM agent 加上状态机控制流，防止模型执行非法动作
+- 对既有 agent 做行为验证与渐进迁移（strangler-fig 改造）
+- 需要可恢复、可重放的长时间运行 agent 流程
 
 ## 场景标签
 
-`Agent 框架` `模型评测` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Agent logic as state machines: deterministic, inspectable, resumable, runs anywhere. The machine owns control flow; 
 > L15: Stately Agent adds model requests and decisions to XState:
-> L18: - Your application chooses the model, runs the requests, and stores the state.
+> L17: - The machine defines what the agent can do.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f7a47a7b491b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `8148ad1830d8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 596 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yicheng47/runner) · [官网](https://runnersh.dev/) · 个人维护 · 中文 README
 
-**在真实终端中协作运行多个 CLI 编码 agent 的桌面工具**
+**给开发者的多终端编码 Agent 协调桌面端**
 
-桌面应用（macOS Apple Silicon/Intel、Windows x64，Linux beta），把多个 CLI 编码 agent 组成可复用的 crew，在同一任务（mission）中协作：每个 agent 保留自己的 PTY 终端与 TUI，共享任务 feed，可 @ 交接、单独停启某个 slot。提供 runner CLI（支持 --json）、后台服务 runnerd 保持会话、iOS 配对远程控制（中继私有测试）、MCP/技能统一管理、桌面通知与项目目录绑定。本地存储会话与历史。
+一款 macOS/Windows/Linux 桌面应用，把 Claude Code、Codex、Antigravity CLI、pi 等命令行编码 Agent 编组为可复用 crew，在同一任务（mission）中协作：每个 Agent 保留独立真实 PTY 终端，共享任务信息流，支持会话分槽停止/恢复、`.crew.toml` 模板导入导出、`runner` CLI 启动、后台 `runnerd` 服务在应用关闭后维持会话。iOS App 可远程查看终端并回复提问，但中转服务器处于私测且目前仅限中国大陆。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一等支持的四个 agent 运行时：Claude Code、Codex、Antigravity CLI、pi
-- crew 以 .crew.toml/.role.toml 离线导入导出，examples/ 提供多套模板
-- runnerd 后台服务使 agent 会话在应用关闭后继续存在
-- runner CLI 支持启动 chat/crew 并跟踪 mission，含 --json 输出
+- 可复用 crew：按角色编组多个 Agent，支持 .crew.toml/.role.toml 导入导出
+- 每个 Agent 在真实 PTY 终端保持独立 TUI，含 IME/拼音输入与鼠标上报
+- runner CLI 与 runnerd 后台服务：应用关闭后 Agent 会话仍存活
+- Settings 内集中管理各 Agent 的 MCP 服务器与 skills 配置
 
 ## 适用场景
 
-- 让一个 agent 写代码、另一个 agent 审查 diff 的结对流程
-- 在桌面与 iPhone 之间跟随并响应正在运行的编码任务
-- 统一管理各 agent 的 MCP 服务器与技能开关
+- 让 coder 与 reviewer 两个 Agent 组队完成编码与审查流程
+- 在一台机器上同时管理 Claude Code/Codex 等多个编码 Agent 会话
+- 通过手机远程查看终端并回答 Agent 提出的问题
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `3e1518d31198` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `aa5c7c87519a` · [字段定义](../../DATASET.md)*

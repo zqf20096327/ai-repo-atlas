@@ -2,15 +2,15 @@
 
 ⭐ 2,870 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
 
-**为开发者提供低延迟网页抓取的 Rust 爬虫引擎**
+**给开发者的 Rust 并发爬虫/抓取库，可输出 Markdown 供模型使用**
 
-并发优先的 Rust 爬虫引擎：页面到达即流式返回，仅在需要时启动无头 Chrome 渲染 JavaScript，内置代理、重试、限速与反屏蔽机制，同一套 API 可从单脚本扩展到分布式集群。同一引擎驱动 Spider Cloud 托管服务，本地运行无需 API key。分发形态包括 Rust 库、CLI、Node.js 与 Python 包、MCP server，README 列出 50+ 可运行示例。License 为 MIT。
+Rust 编写的网站并发爬取与抓取库，以 crate、CLI、Node.js、Python 包和 MCP server 多种形态分发。默认走纯 HTTP 抓取，页面需要 JS 渲染时启用 headless Chrome（chrome/smart feature）；支持流式逐页交付、页数/深度/预算/并发等限制、cron 定时与磁盘/内存缓存、sitemap 发现、WARC 1.1 输出、代理列表与 decentralized 多机抓取。开源版 MIT 免费；Spider Cloud 提供代理、托管浏览器与抓取 API，按量付费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 页面流式返回，HTTP 优先、按需启动无头 Chrome
-- 本地无 key 运行与 Spider Cloud 托管共用同一 API
-- 提供 CLI、Node.js、Python 包及 MCP server 多种分发形态
-- 内置代理、重试、限速与 stealth 能力
+- HTTP 优先、按需 headless Chrome 渲染的 smart 抓取模式
+- subscribe() 流式逐页回调，输出可直接给模型或向量库的 Markdown
+- 页数/深度/预算/延迟/robots.txt/正则黑白名单等可配置限制
+- spider_worker 多机分布式抓取与 cron 定时、缓存、WARC 输出
 
 ## 适用场景
 
-- 把网页数据导入向量库供 LLM 与 RAG 管线使用
-- 监控网站 SEO 与价格变化
-- 将页面导出为 Markdown/JSON/WARC
-- 驱动无头 Chrome 供 AI 浏览 agent 使用
+- 为 RAG 管道批量抓取站点并输出 Markdown
+- 定时抓取与缓存站点内容做数据采集
+- 通过 MCP server 让 coding agent 调用爬取工具
+- 需要代理或托管浏览器的大规模抓取迁移到 Spider Cloud
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L21: Spider is a concurrency-first crawling engine written in Rust. It streams pages as they arrive, renders JavaScript 
-> L93: Teams use Spider to feed the open web into vector stores for LLM and RAG pipelines, monitor sites for SEO and price
-> L73: |MCP server (Claude, Cursor, …)|`cargo install spider_mcp`|
+> L95: ## For AI agents
+> L97: Spider Cloud hosts an MCP server at `https://mcp.spider.cloud/mcp`. It signs in with OAuth on the first tool call. 
+> L50: `Smart` mode sends each request through Spider's proxies. When that fetch fails, it hands the page to the scrape AP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `c7b66c1fe70d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `aa8c7dc3341e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,685 · Go · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/kubeshop/testkube) · [官网](https://testkube.io) · 组织维护
 
-**为团队与 AI agent 提供统一的测试编排执行平台**
+**在 Kubernetes 集群中编排、执行与分析各类测试的平台**
 
-运行在 Kubernetes 集群中的开源测试编排 agent（MIT 许可）：支持创建、调度、执行与分析 API、E2E、性能、安全等各类测试，聚合测试结果、日志与产物用于集中报告。测试可手动触发、按计划、经 CI/CD/GitOps 流水线、Kubernetes 事件或 REST API/MCP 触发；通过 Webhook、REST API 与 MCP Server 与现有工具集成。另提供商业控制平面实现跨集群统一管理与 AI 工作流生成等功能。
+Testkube 提供统一入口创建、编排、执行和分析 API、E2E、性能、安全等测试，测试可由手动、定时、CI/CD/GitOps 流水线、Kubernetes 事件或 REST API/MCP 触发；结果、工件与日志集中汇总用于排障与报告。开源 Runner（MIT 及部分 Testkube Community License 功能）可独立运行于用户 Kubernetes 集群，通过 Helm 或 CLI 安装；另有商业化 Control Plane 提供跨集群控制台与 AI 工作流生成等能力。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 在自有 Kubernetes 集群内独立运行，无需控制平面
-- 支持手动/定时/CI-CD/GitOps/K8s 事件/REST API/MCP 多种测试触发方式
-- 聚合测试结果、产物、日志与资源指标做集中报告
-- 提供 Testkube MCP Server 供 AI agent 集成
+- 支持任意测试工具/脚本在 Kubernetes 中规模化执行
+- 支持 CI/CD、GitOps、定时、K8s 事件、REST API 与 MCP 等多种触发方式
+- 测试结果、工件、日志与资源指标集中聚合
+- 通过 Webhooks、REST API 或 MCP Server 与现有工具集成
 
 ## 适用场景
 
-- 在 Kubernetes 环境中统一编排和执行 API/E2E/性能等测试
-- 把测试触发接入现有 CI/CD 与 GitOps 流水线
-- 集中汇总多测试工具的结果与日志做故障排查
-- 通过 MCP 让 AI agent 调用测试执行与分析能力
+- 在 Kubernetes 集群中统一管理团队的功能与性能测试
+- 在 CI/CD 或 GitOps 流水线中自动触发测试
+- 集中查看多环境测试结果并排障
 
 ## 场景标签
 
- · 领域:DevOps/测试自动化
+ · 领域:软件测试/DevOps
 
 ## 证据(README 行号)
 
 > L7: Testkube gives teams and AI agents one place to create, orchestrate, execute and analyze any test in their existing 
-> L25: - **Testkube AI**: Use the Testkube MCP Server or native AI Agents for troubleshooting, analysis, remediation, etc 
-> L36: MIT-licensed, runs standalone in your Kubernetes cluster, no control plane required. Great for single-cluster setup
+> L36: Open source (MIT, with some features under the Testkube Community License), runs standalone in your Kubernetes clus
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `3043f351b9cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d125baeeea7c` · [字段定义](../../DATASET.md)*

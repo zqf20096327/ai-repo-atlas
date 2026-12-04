@@ -4,7 +4,7 @@
 
 **面向开发者的 Claude Code 使用与工程化指南**
 
-以 Markdown 源码形式维护的 Claude Code 综合指南，网站为主阅读界面，仓库提供规范 Markdown 源、可复用文件、机器可读索引（navigation.json、llms.txt）与贡献历史。内容按 Start/Build/Scale 组织：安装与首次任务、七模块学习路径、Agent Harness/上下文工程/工作流、安全加固、可观测性、团队指标与企业治理等。另提供 npx 安装的 stdio MCP 服务器（17 个工具、7 个资源），可在 Claude Code、Codex、Cursor 等客户端查询指南内容。许可为 CC BY-SA 4.0。
+一份关于 Claude Code 的开源指南（CC BY-SA 4.0），覆盖安装配置、agent 工程化、上下文与记忆管理、工作流（TDD、规范先行、代码评审）、安全加固、可观测性、团队采纳与成本核算等主题。内容以 Markdown 源文件存放于仓库，网站为主阅读界面，另通过 npx 提供 MCP server，使 Claude Code、Codex、Cursor 等客户端可查询其 17 个工具与 7 类资源。提供学习路径、测验、速查表与可运行示例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以机器可读索引（navigation.json、llms.txt、reference.yaml）暴露指南结构
-- 提供 npx 安装的 stdio MCP 服务器，含 17 个工具与 7 个资源
-- 按 Start/Build/Scale 组织学习路径、Agent 工程、安全与治理内容
-- 指南正文以 CC BY-SA 4.0 许可发布
+- 以 stdio MCP server 形式发布（npx claude-code-ultimate-guide-mcp），含 17 个工具与 7 类资源
+- 覆盖 Start/Build/Scale 三阶段的章节体系与机器可读导航索引
+- 提供学习路径、知识测验、速查表与 PDF/EPUB 离线版本
+- 含安全加固、沙箱隔离、企业治理与 AI 单位经济等规模化主题
 
 ## 适用场景
 
-- 从零学习 Claude Code 并完成第一个任务
-- 为团队制定 Claude Code 使用规范与治理策略
-- 在 Cursor/Codex 等客户端通过 MCP 查询指南内容
+- 作为个人开发者学习 Claude Code 的安装与首个任务流程
+- 为团队制定 AI 辅助开发的安全边界与治理规范
+- 在编码客户端中通过 MCP 查询指南内容与示例
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L17: Learn Claude Code, build reliable agents, and scale their use safely. The website is the primary reading and discov
+> L239: ## MCP Server: Use the guide from any coding client
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `9d58e262c4fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `90e04ccd69c0` · [字段定义](../../DATASET.md)*

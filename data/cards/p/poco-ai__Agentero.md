@@ -2,15 +2,15 @@
 
 ⭐ 3,096 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/poco-ai/Agentero) · [官网](https://agentero.app) · 组织维护 · 中文 README
 
-**与 Agent 协同读论文的本地科研工作台，含 PDF 问答与笔记**
+**给科研人员与 Agent 协作的本地文献阅读与笔记工作台**
 
-面向科研人员与 AI Agent 协作的文献工作台：本地保存论文、笔记与对话，读 PDF 时可将选中原文、图表或批注发给 Agent 分析。通过 ACP 协议连接本机 Agent（如 Claude Code），内置 MCP 服务让 ChatGPT Web、Claude Desktop 等客户端查询文献库。提供结构化 PDF 解析（公式/表格转 Markdown/LaTeX）、双链笔记、学术雷达（Cool Papers/arXiv Daily）、Zotero 迁移、S3 同步与 CLI 批量处理。桌面端覆盖 macOS/Windows/Linux。
+面向论文阅读场景的桌面科研工作台：内置 PDF 阅读器（批注、划词、双栏解析）、Markdown 双链笔记、公式/表格解析为 Markdown/LaTeX，并把选中原文交给通过 ACP 连接的 Agent 分析。内置 MCP 服务让支持 MCP 的客户端查询本地知识库；提供文献发现（Cool Papers、arXiv Daily、RSS、引用追踪）、Zotero 迁移与 BibTeX 导出、S3 同步。数据以 PDF/Markdown/SQLite 存本地。桌面客户端支持 macOS/Windows/Linux，另提供 Homebrew 安装的 CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 通过 ACP 连接 Claude Code、OpenCode、Codex 等本机 Agent 伴读 PDF
-- 内置 MCP 服务，外部客户端可查询本地文献库
-- 公式、伪代码、表格解析为 Markdown/LaTeX 供 Agent 读取
-- 兼容 Zotero 生态，支持迁移导入与 BibTeX 导出
+- 通过 ACP 连接 Claude Code、OpenCode、Codex 等本机 Agent 协同读 PDF
+- 内置 MCP 服务，支持 ChatGPT Web、Claude Desktop 等客户端查询知识库
+- 图表/公式/表格解析为 Markdown 与 LaTeX，笔记可跳回原文
+- Zotero 迁移、BibTeX 导出、S3 同步与 CLI 批量处理
 
 ## 适用场景
 
-- 读论文时把选中段落和图发给 Agent 一起分析
-- 把分散在 Zotero、Obsidian、网页对话里的资料集中到一个工作台
-- 通过 MCP 让其他 AI 客户端检索自己的文献库
-- 批量导入新论文并自动补齐元数据
+- 在一个应用里完成读 PDF、做笔记、让 Agent 分析原文
+- 从 Zotero 迁移文献并保留标签与笔记
+- 用 arXiv Daily 和引用追踪发现并入库新论文
+- 通过 MCP 让其他 AI 客户端查询本地文献库
 
 ## 场景标签
 
-`科研工具` `知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` `RAG` `科研工具` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `e22f56126389` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `19aa5d04f536` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 699 · Go · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
-**本地常驻 AI agent 工具框架：一句话建工具并跨 agent 共享**
+**本地常驻 AI agent 运行器：一句话生成工具并供多 agent 共用**
 
-以单个 Go 二进制运行于本机的 agent harness：守护进程常驻，将对话拆解为步骤、调用或自动生成工具（先调用免密钥公共 API，无合适则编写脚本工具并沙箱测试后留存复用），支持一句话创建 cron 定时任务、三层记忆（上下文/向量检索/SQLite 归档）、子 agent 协作与七点生命周期钩子。同时作为 MCP server 向 Claude Code、Codex 等开放同一工具库。数据存于本地 SQLite，凭据入 OS keychain，命令默认在 macOS sandbox-exec / Linux bubblewrap 沙箱执行。安装脚本支持 macOS/Linux，Windows 需经 WSL，Android 经内置 Terminal 或 Termux+Ubuntu。
+以单个 Go 二进制运行的本地 agent harness，作为守护进程 24/7 常驻，数据与凭据保存在本机。核心机制：无合适工具时自动调用无密钥公共 API 或编写脚本工具并在沙箱测试后注册；内置 MCP server 与 client，使 Claude Code、Codex 等 agent 共享同一工具库；支持 cron 调度、三层记忆、语音交互与 Telegram/Discord 外联。命令经 macOS sandbox-exec 或 Linux bubblewrap 沙箱执行，网络默认关闭。当前处于 review-and-cleanup 阶段。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自动工具生成：无工具可用时写脚本、沙箱测试并注册复用
-- 内置 MCP server，向 Claude Code/Codex/Cursor 等共享同一工具库
-- 一句话创建一次性与 cron 定时任务，结果可推送 Telegram/Discord
-- 三层记忆与命令沙箱执行（sandbox-exec/bubblewrap）
+- 自动生成脚本工具并在沙箱测试后注册复用
+- 内置 MCP server/client，工具库供 Claude Code、Codex 等 agent 共享
+- 一句话创建 cron/一次性调度任务并推送结果
+- 十一家模型服务商单接口接入，支持订阅 OAuth 登录
 
 ## 适用场景
 
-- 让 agent 查询实时数据（天气、股价）并定时推送结果
-- 检索并回答本地文件问题（File Search / RAG）
-- 多 agent 共享一套自动生成的工具库
-- 通过 Telegram/Discord 远程操控本机 agent
+- 让 agent 查询实时数据并在无工具时自动生成工具
+- 把每日股票/报告类重复工作变成定时自动化任务
+- 对本地文件做搜索问答（RAG）
+- 通过 MCP 让多个 agent 复用同一套沙箱工具
 
 ## 场景标签
 
-`AI 助手` `RAG` `多智能体` · 领域:Agent 开发
+`RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  Say what you need in one sentence; it builds the tool, sandbox-tests it, and shares it with Claude Code, Codex and 
 > L206: OpenClaw, Hermes Agent, DeepSeek Harness and pi are TypeScript or Python projects; Agenvoy's core is a single Go b
-> L244: ## Providers
+> L212: |Multi-model dispatch|Eleven providers behind one interface plus any OpenAI-compatible endpoint; each task is rout
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e53a3cc90ce9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d59caf7430b5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,006 · Swift · MIT · 推送 2026-12-03 · [GitHub](https://github.com/uzairansaruzi/hermex) · [官网](https://hermexapp.com/) · 个人维护
 
-**连接自托管 Hermes Agent 的原生成 iOS 客户端**
+**自托管 Hermes agent 的 iPhone/iPad 原生客户端**
 
-Hermex 是一款 Swift/SwiftUI 编写的 iPhone/iPad 原生应用，作为自托管 Hermes Agent 服务器的客户端：从手机启动与引导会话、流式查看 agent 思考与工具调用、回复审批提问、审阅文件改动并执行 Git 暂存/提交/推送。支持语音输入与播报、会话管理、Bots 一对一及群聊、定时任务与看板、多服务器切换。应用本身免费、无内购；不含服务器端，用户需自行安装并暴露 Hermes Agent（0.21.3+）。
+Hermex 是 SwiftUI 编写的原生 iOS/iPadOS 应用（需 iOS 18+），连接用户自建机器上的 Hermes Agent 服务器。客户端提供流式对话、语音输入输出、会话管理与分组、bot 单聊群聊、工作区文件浏览与 Git 操作、定时任务与看板、技能/记忆编辑、推送通知与 Live Activities 等。Hermex 本身只是客户端，不含服务器；需自装 Hermes Agent 0.21.3+ 并经 Tailscale/Cloudflare Tunnel 等方式暴露 dashboard。App Store 可下载，也支持 Xcode 源码构建与模拟器测试。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Hermex 是一款 Swift/SwiftUI 编写的 iPhone/iPad 原生应用，作为自托
 
 ## 能力要点
 
-- 原生 SwiftUI 应用，非 Web 封装，要求 iOS/iPadOS 18+
-- 流式对话、审批应答、HTML 报告内嵌渲染与 Git 操作
-- 语音输入输出依赖主机端 speech-to-text 与 voice
-- 推送通知经可自托管的开源 relay，不上传消息文本
+- 流式对话含 agent 思考与工具调用，可中途插话、审批或停止
+- 工作区文件预览与 Git 暂存、提交、推送、切分支
+- 推送通知经可自托管的开源 relay，relay 不接触消息文本与凭据
+- 多服务器管理，会话可离线缓存
 
 ## 适用场景
 
-- 在手机上远程引导和监控自托管 agent 的工作会话
-- 移动端审阅并提交 agent 的代码改动
-- 通过定时任务和看板管理 agent 的长期工作
+- 在手机上启动和引导自托管 agent 的工作会话
+- 移动端回答 agent 提问并审查其代码改动
+- 管理定时任务、看板和多个服务器实例
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` · 领域:编码与开发
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L26: Hermex is a native SwiftUI app for iPhone and iPad. It connects directly to a Hermes Agent host that you run. From 
 > L49: Hermex is a client only. It doesn't ship, host, or provision a server. You run Hermes Agent on a machine you contro
+> L5: **Run your self-hosted Hermes agent from your iPhone and iPad.**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `e46dbd8fbc69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `762b8664e655` · [字段定义](../../DATASET.md)*

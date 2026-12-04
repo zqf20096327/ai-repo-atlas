@@ -2,15 +2,15 @@
 
 ⭐ 7,393 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/NVIDIA/warp) · [官网](https://nvidia.github.io/warp/stable/) · 组织维护
 
-**面向仿真、机器人与 ML 的 GPU 加速 Python 框架**
+**给仿真/机器人/ML 开发者的 GPU 可微分 Python 核框架**
 
-Warp 将常规 Python 函数 JIT 编译为可运行于 CPU 或 GPU 的内核代码，内置物理仿真、机器人、几何处理等原语；内核可微，可嵌入 PyTorch、JAX、Paddle 的机器学习流水线。通过 PyPI 发布 warp-lang 轮子（Windows/Linux/macOS），CUDA 加速需 R580+ 驱动与 Turing 及更新 GPU，macOS 仅支持 CPU；Windows/Linux CUDA 路径依赖 CUDA Toolkit 13.4，CUDA 12 环境需专用轮子或源码构建。Apache-2.0 许可。
+Warp 将普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的 kernel，提供物理仿真、机器人学、几何处理等领域的原语集合，kernel 可微分并可与 PyTorch、JAX、Paddle 组成机器学习管线。通过 PyPI 以 warp-lang 包分发，支持 Windows/Linux（CUDA 加速）与 macOS（仅 CPU），要求 Python 3.11+；示例覆盖流体、FEM、优化与 tile GPU 编程，并托管可在 Colab 打开的教程笔记本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Warp 将常规 Python 函数 JIT 编译为可运行于 CPU 或 GPU 的内核代�
 
 ## 能力要点
 
-- Python 函数 JIT 编译为 CPU/GPU 内核
-- 可微内核，可接入 PyTorch/JAX/Paddle 流水线
-- 内置物理仿真、机器人、几何处理原语与示例库
-- 提供 Colab 教程笔记本与 tile 式 GPU 编程示例
+- Python 函数 JIT 编译为 CPU/GPU kernel
+- kernel 可微分，接入 PyTorch/JAX/Paddle 机器学习管线
+- 提供物理仿真、机器人、几何处理原语与多类示例（流体/FEM/优化/tile）
+- 教程笔记本可在 Colab 打开
 
 ## 适用场景
 
-- 构建 GPU 加速的物理仿真与机器人模拟
-- 将可微仿真嵌入机器学习训练流水线
-- 学习基于 tile 的 GPU 编程与几何处理
+- 编写 GPU 加速的物理仿真（粒子、流体、接触）
+- 把可微分仿真嵌入机器学习训练管线
+- 学习 tile-based GPU 编程与几何处理
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L12: Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes
 > L16: and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines
-> L34: Warp requires Python 3.11 or newer. We publish `warp-lang` wheels on PyPI for Windows (x86-64 and experimental Arm6
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `5837efd08b94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ec82da94197b` · [字段定义](../../DATASET.md)*

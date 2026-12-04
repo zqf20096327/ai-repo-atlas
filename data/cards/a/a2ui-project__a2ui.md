@@ -2,9 +2,9 @@
 
 ⭐ 19,265 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/a2ui-project/a2ui) · [官网](https://a2ui.org/) · 组织维护
 
-**为 agent 应用提供的生成式 UI 框架与协议**
+**生成式 UI 框架：agent 流式输出 UI 数据，应用用原生组件渲染**
 
-A2UI（Agent-to-User Interface）是开源生成式 UI 框架，包含面向低延迟流式动态界面的协议、Web 与移动端原生渲染器，以及多语言的 Agent SDK。Agent 以数据（受 schema 约束，而非可执行代码）描述界面，由核心库、框架适配器与组件目录组合成原生控件渲染到 React、Angular、Lit、Flutter、SwiftUI、Jetpack Compose 等框架。强调安全边界（禁止任意代码）、模型友好与流式渐进渲染、跨平台一致性。提供 Python/TypeScript/Dart/Swift 包发布。
+A2UI（Agent-to-User Interface）是开源生成式 UI 框架，包含低延迟流式 UI 协议、面向 React/Angular/Lit/Flutter/SwiftUI/Jetpack Compose 的原生渲染器，以及多语言 Agent SDK。架构分推理、传输、渲染三层：agent 用 SDK 生成 UI 数据描述，SDK 解析校验并转为传输协议消息，渲染器将消息映射为原生组件。UI 以数据而非可执行代码表达，通过 schema 校验约束 agent 能力边界，支持跨信任边界使用。以 PyPI/npm/pub/Swift Package Manager 多端包发布。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ A2UI（Agent-to-User Interface）是开源生成式 UI 框架，包含面向低�
 
 ## 能力要点
 
-- 以数据表达 UI 并经 schema 校验，禁止任意可执行代码
-- 渲染器覆盖 React、Angular、Lit、Flutter、SwiftUI、Jetpack Compose
-- 支持流式渐进渲染与可替换推理格式
-- 含 MCP 目录包（调用 MCP 工具并渲染返回的 A2UI 消息）
+- UI 以 schema 校验的数据表达，不含可执行代码，支持跨信任边界
+- 多层渲染器：React、Angular、Lit、Flutter、SwiftUI、Jetpack Compose
+- Python/TypeScript/Dart/Swift 多语言 Agent SDK
+- A2UI Composer 可视化编辑器与 Theater 示例场景，无需安装即可试用
 
 ## 适用场景
 
-- 让 agent 以原生控件而非纯文本与用户交互
-- 同一 agent 向多平台/多框架流式输出一致的 UI
-- 跨信任边界的第三方 agent 需限制其能力范围
-- 远程/服务端驱动并动态组合界面流程的应用
+- 让 agent 动态生成引导用户完成任务的界面流程
+- 同一 agent 向多平台流式输出一致的 UI
+- 在应用与第三方 agent 之间建立数据能力边界
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ A2UI（Agent-to-User Interface）是开源生成式 UI 框架，包含面向低�
 ## 证据(README 行号)
 
 > L5: A2UI (Agent-to-User Interface) is an open-source generative UI framework,
-> L87: 1. **Inference**: An agent (typically backed by a language or a decision model)
+> L34: business requirements of your application. A _core library_, a _native
 > L91: 2. **Transport**: An A2UI Agent SDK, embedded in a larger agent architecture,
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `4481eb24ff44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `806d8fad7179` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 8,189 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/leejet/stable-diffusion.cpp) · 个人维护
 
-**纯 C/C++ 的扩散模型推理引擎：本地生成图像与视频**
+**纯 C/C++ 实现的扩散模型推理引擎，本地生成图像/视频**
 
-基于 ggml 的纯 C/C++ 实现的扩散模型推理工具，无外部依赖，支持 SD/FLUX/Qwen Image/Wan 等大量图像、图像编辑、视频与视频放大模型，提供 CLI（sd-cli）与内置 Web UI 服务器（sd-server）两种使用方式。权重支持 ckpt/safetensors/GGUF 格式并可互相转换；后端覆盖 CPU（AVX 系列指令集）、CUDA、Vulkan、Metal、OpenCL、SYCL，支持 LoRA、ControlNet、IP-Adapter、Flash Attention 等特性。预编译二进制可从 releases 下载，也可从源码构建；项目处于活跃开发期，API 与命令行选项可能频繁变动。
+基于 ggml 的纯 C/C++ 扩散模型推理实现，无需外部依赖，以 llama.cpp 相同的方式工作。支持 SD1.x-SD3.5、FLUX 系列、Qwen Image、Wan 视频、LTX 等大量图像编辑与视频模型的 Day-0 接入；后端覆盖 CPU（AVX/AVX2/AVX512）、CUDA、Vulkan、Metal、OpenCL、SYCL，可运行于 Linux/macOS/Windows/Android。权重支持 ckpt/safetensors/GGUF 并可互相转换，内置 Web UI 与 sd-cli 命令行两种使用方式，支持 LoRA、ControlNet、IP-Adapter、TAESD、Flash Attention 等特性。项目处于活跃开发期，API 与命令行选项可能频繁变更。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持图像生成、图像编辑、视频生成与视频放大多类模型
-- CPU/CUDA/Vulkan/Metal/OpenCL/SYCL 多后端，跨 Linux/macOS/Windows/Android 运行
-- 支持 .ckpt/.safetensors/.gguf 权重格式及格式转换
-- 内置 Web UI 与 CLI 两种生成入口
+- 纯 C/C++ 实现基于 ggml，无外部依赖，支持 Linux/macOS/Windows/Android
+- 后端覆盖 CPU/CUDA/Vulkan/Metal/OpenCL/SYCL，权重支持 ckpt/safetensors/GGUF
+- 内置 Web UI 与 CLI 两种图像/视频生成方式
+- 支持 LoRA、ControlNet、IP-Adapter、PhotoMaker、ESRGAN 放大与权重转换
 
 ## 适用场景
 
-- 在本地 CPU 或多种 GPU 上运行扩散模型生成图片
-- 不依赖 Python 环境部署图像/视频生成能力
-- 将模型权重转换为 GGUF 后进行量化推理
-- 通过 Web UI 或命令行批量生成图像
+- 在没有 Python 环境的设备上本地运行扩散模型生成图像
+- 在 CPU 或 Vulkan/Metal 设备上推理 SD/FLUX/Wan 等模型
+- 转换和量化模型权重为 GGUF 格式以便本地部署
+- 通过内置 Web UI 或 CLI 完成文生图与图像编辑
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `91251e0aeb74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `df06bdacf629` · [字段定义](../../DATASET.md)*

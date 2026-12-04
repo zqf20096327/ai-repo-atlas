@@ -2,9 +2,9 @@
 
 ⭐ 1,243 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/zqiren/Orbital) · [官网](https://orbital.top/) · 个人维护 · 中文 README
 
-**本地项目上下文管家：让多个编码 Agent 共享同一份项目记忆**
+**把分散在各 agent 的上下文沉淀为个人可复用资产的工作台**
 
-Orbital 是一个桌面应用（Windows .exe / macOS .dmg，无需 Python 或 Node），将项目上下文从各 Agent 会话中取出，以本地明文文件维护状态、决策、经验、任务队列与产出五类记录；切换 Claude Code、Codex、Gemini CLI 等 worker 时从同一项目上下文继续。任务队列强制以 Completed/Blocked 结束，支持预算控制、自主级别预设、远程审批与凭据管理（OS keychain）。自带项目 Agent 负责规划与委派，任意 CLI Agent 可经 manifest 注册接入；上下文超 80% 时触发压缩，并有前缀缓存优化。
+桌面端 agent 工作台：运行用户本机已安装并登录的 CLI agent（Claude Code、Codex、Cursor 等），将每次会话产生的决策、教训与产出写回项目文件夹中的纯文本文件（PROJECT_STATE.md、DECISIONS.md、LESSONS.md），并自动替换过期内容、归档旧条目。同一对话内可切换 agent、agent 之间可互相移交任务；提供 Workbench 任务分发、定时任务与任务路由。提供 Windows/macOS 安装包，也可从源码运行（Python 3.11+、Node.js 18+），Windows 安装包未签名。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Orbital 是一个桌面应用（Windows .exe / macOS .dmg，无需 Python 或 No
 
 ## 能力要点
 
-- 以 PROJECT_STATE.md/DECISIONS.md/LESSONS.md 等本地文件承载跨会话项目上下文
-- Agent 用量限额中断后可在 picker 中切换其他 Agent 续接同一对话
-- 任务队列强制 Completed/Blocked 收尾，防止排队任务漂移
-- 任意 CLI Agent 经 manifest 注册；Claude Code/Codex/Cursor 等预置接入
+- 运行本机已装 agent，同一对话内切换不丢上下文
+- agent 间可互相移交任务，结果回到同一会话
+- 将每次工作记录为项目内纯文本记忆文件并自动维护
+- Tree/Orbit 双视图可视化上下文资产
 
 ## 适用场景
 
-- Codex 用量到顶时切换到 Claude Code 继续当前任务
-- 多个编码 Agent 在同一项目上协作而不互相重复交代背景
-- 需要审批、预算与任务队列治理的多 Agent 项目管理
+- 在多个编码 agent 之间切换而不重述项目背景
+- 让一个 agent 请另一个 agent 审查代码
+- 保留并复用跨会话的项目决策与经验记录
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14:  Orbital is the context steward for your agents. It maintains your project's context so every agent works from the 
-> L58: - **Work** — what is running, completed, or blocked (`queue.json`). Every queued task ends **Completed** or **Block
-> L170: Orbital is not tied to a single AI tool. The project agent plans and delegates, while specialized workers execute 
+> L7:  Open-source context steward · Agent workbench Turns the context scattered across agents into your personal asset.
+> L27: Orbital runs the agents already installed and signed in on your computer, on the plans you already pay for: Claude 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `30171e884fe4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `098cada3adb4` · [字段定义](../../DATASET.md)*

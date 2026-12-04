@@ -2,9 +2,9 @@
 
 ⭐ 931 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**给中文开发者的 Claude Code Skills 精选清单与原创技能集**
+**中文开发者的 Claude Code Skills 精选清单与原创技能包**
 
-面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：收录 453+ 条按场景分类的第三方技能（平台运营、开发效率、内容创作、学术科研、AI Agent、金融等），每条附中文说明与适用场景；另含 22 个自研原创中文技能（skill-translator、zh-code-reviewer、api-tester 等），可通过 Claude Code 插件市场一条命令安装，或 git clone 后复制到各工具技能目录，兼容 Codex / Cursor / Gemini CLI / OpenClaw 的技能路径。MIT 许可。
+面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：收录 456+ 条按场景分类（平台运营、开发效率、内容创作、学术科研、AI Agent、中文专属等）的第三方技能，每条附中文说明；另含 22 个原创中文技能（skill-translator、zh-code-reviewer、api-tester 等）。安装路径覆盖 Claude Code 插件市场、npx skills CLI 及跨工具（Codex/Cursor/Gemini CLI/OpenClaw）技能目录复制，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 453+ 条精选技能按场景分类，每条附中文说明与限制说明
-- 22 个可一键安装的原创中文技能包
-- 公众号/小红书/飞书/企微等国内平台技能独立分类
-- skill-translator 支持英文 SKILL.md 无损汉化与 Windows 兼容预检
+- 456+ 条精选第三方技能，附中文场景说明
+- 22 个原创中文技能，支持插件市场一键安装
+- 跨 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的技能目录速查表
+- skill-translator 提供英文 SKILL.md 汉化与安全预检流程
 
 ## 适用场景
 
-- 为 Claude Code / Codex / Cursor 快速补齐代码审查、测试、重构等技能
-- 查找公众号、小红书、飞书等国内平台运营技能
-- 将高星英文 Skill 汉化为中文触发版
+- 为 Claude Code 补齐代码审查、README、API 测试等技能
+- 查找公众号、小红书、飞书、企微等国内平台运营技能
+- 把英文高星 Skill 汉化为中文触发版
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L47: **claude-code-skills-zh（Claude Code Skills 中文精选集）** 是面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：**453+** 个
-> L53: - 适合：使用 Claude Code、Codex、Gemini CLI、Cursor、OpenClaw 的中文开发者与团队
-> L131: Claude Code Skills 是可复用的指令模块，让 Claude Code 拥有特定领域的专业能力。只需一个 `SKILL.md` 文件，就能让 Claude 变成代码审查专家、安全审计师、文档写手…
+> L3: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 456+ | 按场景分类 | 复制即装 | 持续更新
+> L47: **claude-code-skills-zh（Claude Code Skills 中文精选集）** 是面向中文开发者的 Claude Code Skills / Agents / Plugins 精选仓库：**456+** 个
+> L129: ## 📖 什么是 Claude Code Skills？
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `f5e701bef922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `1f383609a6c5` · [字段定义](../../DATASET.md)*

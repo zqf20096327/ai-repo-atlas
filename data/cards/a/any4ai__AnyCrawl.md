@@ -2,15 +2,15 @@
 
 ⭐ 3,617 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/any4ai/AnyCrawl) · [官网](https://anycrawl.dev) · 组织维护
 
-**面向 LLM 的 Node.js 网页爬虫：抓取页面并生成 SERP 结果**
+**把网站转成 LLM 就绪数据的 Node.js 爬虫与 SERP 提取工具**
 
-Node.js/TypeScript 编写的爬虫与抓取工具包，提供单页抓取、全站爬取、批量抓取与搜索引擎结果页（SERP）提取四类接口，输出 LLM-ready 数据；支持 cheerio/playwright/puppeteer 多引擎、多线程/多进程、代理配置与缓存，并提供基于 LLM 的页面结构化 JSON 提取功能。可通过托管 API 或 Docker 自托管方式使用，自托管支持 API Key 鉴权。
+Node.js/TypeScript 编写的爬取与抓取工具包，提供四类能力：SERP 抓取、单页内容提取、整站遍历、批量抓取任务，并支持用 LLM 从页面提取结构化 JSON 数据。通过 HTTP API 调用，可自托管，支持 Docker Compose 与单容器运行，需 Redis 作为组件。抓取引擎可选 cheerio（静态解析）、playwright、puppeteer（JS 渲染），自托管浏览器引擎默认经 CloakBrowser 启动，需 Node.js 20+；支持 HTTP/SOCKS 代理与缓存控制。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Node.js/TypeScript 编写的爬虫与抓取工具包，提供单页抓取、全�
 
 ## 能力要点
 
-- 单页抓取/全站爬取/批量抓取/SERP 提取四类 API
-- 支持 cheerio、playwright、puppeteer 三种抓取引擎
-- LLM 驱动的页面结构化 JSON 提取，支持 OpenAI 兼容 provider
-- 多线程/多进程批量任务，Docker Compose 自托管与 API Key 鉴权
+- 单页抓取、整站爬取、批量抓取、SERP 结果提取四类任务
+- LLM 驱动的页面结构化 JSON 提取，支持 OpenAI 兼容 provider 配置
+- cheerio/playwright/puppeteer 多引擎，多线程/多进程批处理
+- Docker Compose 与单容器自托管，内置 API key 认证机制
 
 ## 适用场景
 
-- 为 RAG 应用准备 LLM-ready 的网页语料
-- 批量采集搜索引擎结果页数据
-- 整站遍历并提取结构化内容
-- 对已知 URL 列表执行异步批量抓取任务
+- 为 RAG 或 LLM 训练准备网页语料数据
+- 批量抓取搜索引擎结果页做结构化提取
+- 整站遍历采集并转成 Markdown 等友好格式
+- 通过代理与浏览器引擎抓取 JS 渲染页面
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Node.js/TypeScript 编写的爬虫与抓取工具包，提供单页抓取、全�
 
 > L31: AnyCrawl is a high‑performance crawling and scraping toolkit:
 > L38: - **AI extraction**: LLM‑powered structured data (JSON) extraction from pages
-> L40: LLM‑friendly. Easy to integrate and use.
+> L244: We build simple, reliable, and scalable tools for the AI ecosystem.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `d85f1abf022e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f22760cb2e2d` · [字段定义](../../DATASET.md)*

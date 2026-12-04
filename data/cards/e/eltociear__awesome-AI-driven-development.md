@@ -2,9 +2,9 @@
 
 ⭐ 582 · 推送 2026-12-01 · [GitHub](https://github.com/eltociear/awesome-AI-driven-development) · 个人维护
 
-**AI 驱动开发工具/框架/资源策展清单（612 条）**
+**AI 驱动开发工具的资源清单（收录 615 个工具）**
 
-一个 awesome 格式的 AI 驱动开发资源清单，收录 612 个工具，按 AI 代码编辑器与 IDE、终端/CLI Agent、IDE 扩展等章节组织，条目为一句话描述加仓库链接。灵感来自 AI 驱动开发理念，不包含安装说明或使用文档，仅提供目录导航；页首预告了相关线上峰会与直播。
+一份按类别组织的 AI 驱动开发工具精选清单，收录 615 个条目，覆盖 AI 代码编辑器与 IDE、终端/CLI 编码代理、IDE 扩展等类别。每个条目为简短描述与仓库链接，用于查找和浏览 AI 开发工具生态。清单受 AI駆動開発 启发，本身不提供可运行的软件，仅作为资源目录，读者需自行到各条目仓库查看安装方式。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录 612 个 AI 驱动开发工具与资源
-- 按代码编辑器、终端 Agent、IDE 扩展等类别组织
-- 覆盖 spec-driven development 与代码生成主题
+- 收录 615 个 AI 驱动开发相关工具
+- 按 AI 编辑器/IDE、终端 CLI 代理、IDE 扩展等类别组织
+- 覆盖 VS Code 等编辑器的扩展插件分类
 
 ## 适用场景
 
-- 为团队挑选 AI 编码编辑器或终端 Agent 时浏览候选
-- 了解 AI 驱动开发生态中各类工具的分布
-- 寻找 VS Code 的 AI 编码助手扩展
+- 查找适合自己工作流的 AI 编码助手或 CLI 代理
+- 浏览 AI 开发工具生态有哪些开源选项
+- 为团队选型 IDE 内编码代理时做初步调研
 
 ## 场景标签
 
@@ -36,8 +36,9 @@
 
 ## 证据(README 行号)
 
-> L8: A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **612 tools** 
-> L10: ## Contents
+> L8: A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **615 tools** 
+> L12: ## AI Code Editors & IDEs
+> L41: ## Terminal & CLI Agents
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `252bec1d5ef6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `308058cf20ed` · [字段定义](../../DATASET.md)*

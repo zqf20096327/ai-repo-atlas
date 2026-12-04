@@ -2,9 +2,9 @@
 
 ⭐ 8,352 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/MoonshotAI/kimi-code) · [官网](https://www.kimi.com/code/docs/) · 组织维护 · 中文 README
 
-**终端内运行的 AI 编码 agent CLI，连接 Kimi 模型**
+**终端内运行的 AI 编码 agent CLI，读写代码并执行任务**
 
-Kimi Code CLI 是运行在终端中的 AI 编码 agent：可读取与编辑代码、执行 shell 命令、搜索文件、抓取网页，并根据执行反馈决定下一步操作。默认对接 Moonshot AI 的 Kimi 模型，也可配置为其他兼容 provider。以单二进制分发，一条命令安装且无需 Node.js；提供专用 TUI、视频输入、对话式 MCP 配置、插件市场、内置子 agent 与生命周期钩子，并通过 ACP 协议被 Zed、JetBrains 等编辑器驱动。开发参与需 Node.js ≥ 24.15.0 与 pnpm，采用 MIT 许可证。
+在终端运行的 AI 编码 agent：可读取与编辑代码、运行 shell 命令、搜索文件、抓取网页，并根据执行反馈决定下一步。默认接入 Moonshot AI 的 Kimi 模型，也可配置其他兼容 provider。分发形式为单二进制文件，官方脚本一键安装，无需 Node.js；支持对话式配置 MCP 服务器、从 marketplace 安装插件、内置 coder/explore/plan 子 agent 并行工作，并可通过 ACP 协议由 Zed、JetBrains 等编辑器驱动会话。开发需 Node.js ≥24.16.0 与 pnpm。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Kimi Code CLI 是运行在终端中的 AI 编码 agent：可读取与编辑代�
 
 ## 能力要点
 
-- 单二进制分发，一条命令安装，无需 Node.js
-- 视频输入：屏幕录制/演示片段可直接进入对话由 agent 解读
-- 对话式 MCP 配置（/mcp-config）与插件市场
-- ACP 集成：Zed/JetBrains 可直接驱动 CLI 会话
+- 单二进制分发，一条命令安装，无需 Node.js 环境
+- 对话式添加/编辑/认证 MCP 服务器（/mcp-config）
+- 内置 coder、explore、plan 子 agent，隔离上下文并行执行
+- 通过 ACP 协议接入 Zed、JetBrains 等编辑器
 
 ## 适用场景
 
-- 在终端中让 agent 读取、编辑代码并执行命令完成任务
-- 在 Zed 或 JetBrains 中通过 ACP 驱动编码会话
-- 将屏幕录制交给 agent 生成代码或转换任务
+- 在终端里让 agent 阅读、修改项目代码并执行 shell 命令
+- 把屏幕录制视频交给 agent 转化为代码或处理脚本
+- 在 Zed/JetBrains 编辑器中直接驱动 CLI agent 会话
+- 从 marketplace 或 GitHub 仓库安装技能与 MCP 服务器
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Kimi Code CLI is an AI coding agent that runs in your terminal — it can read and edit code, run shell commands, sea
-> L55: - **Single-binary distribution.** Install with one command: no Node.js setup, PATH gymnastics, or global module con
+> L59: - **AI-native MCP configuration.** Add, edit, and authenticate Model Context Protocol servers conversationally with
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `1b14e9891518` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `669efb80d741` · [字段定义](../../DATASET.md)*

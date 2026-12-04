@@ -2,16 +2,16 @@
 
 ⭐ 1,268 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/test-zeus-ai/testzeus-hercules) · [官网](https://testzeus.com/hercules) · 组织维护
 
-**开源 QA 测试 agent：用自然语言在真实浏览器跑端到端测试**
+**开源测试 agent：自然语言写用例，真实浏览器出结果**
 
-TestZeus 开发的开源 QA 引擎：用户以自然语言写测试步骤，模型读取步骤并决定点击操作，代码在真实 Chromium 浏览器执行动作并校验结果，每步保留截图与证据。支持命令行、本地 Tester UI 与通过 MCP 接入的编码 agent 三种用法；可测 Web UI、API、数据库、移动端，内置 axe-core 无障碍检查、视觉基线与探索性测试。提供 v1 用例迁移导入，导出为 Playwright/pytest 代码后运行无需模型。需 Python 3.13+ 与模型端点。
+TestZeus 出品的开源 QA 测试引擎：用户以纯语言编写测试步骤，模型读取步骤并决定点击目标，代码在本地真实 Chromium 浏览器中执行操作并校验结果，每步保留截图与证据。提供命令行、本地 Web Tester UI 与 MCP 接入编码代理三种使用方式；覆盖 Web UI、API、数据库、移动端、无障碍与视觉检查及探索性测试。需 macOS/Linux、Python 3.13+ 与一个模型端点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@ TestZeus 开发的开源 QA 引擎：用户以自然语言写测试步骤，模�
 
 ## 能力要点
 
-- 自然语言测试步骤在真实 Chromium 浏览器执行，逐步留存截图与证据
-- 三种运行方式：CLI（含 CI 退出码与 junit.xml）、本地 Tester UI、编码 agent 经 MCP 调用
-- 覆盖 Web UI、API（OpenAPI 导入）、数据库 SELECT、移动端（Playwright 设备档案与 Appium）
-- 通过 OpenAI chat-completions 兼容接口接入本地或托管模型端点
+- 纯语言用例在真实 Chromium 中执行，每步产出截图与证据
+- 通过 OpenAI chat-completions API 对接任意兼容端点（本地 Ollama/llama.cpp/vLLM 或托管 API）
+- MCP 方式接入 Claude Code、Codex、Cursor、GitHub Copilot、Gemini CLI
+- 支持 axe-core 无障碍检查、视觉基线、探索性测试与 BrowserStack/Sauce Labs 云测试
 
 ## 适用场景
 
-- 不写选择器就能给 Web 应用做端到端回归测试
-- 让编码 agent 在改完代码后自动编写并运行浏览器验证
-- 对 API 和数据库做带断言的结构化校验
-- 用探索模式挖掘未被测试覆盖的 bug
+- 不用写选择器就能给 Web 应用做端到端回归测试
+- 让编码代理写用例、跑测试、读失败截图并修复代码
+- 从 OpenAPI 文档批量生成 API 测试用例
+- 长时间自动探索寻找没被测试覆盖的 bug
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ TestZeus 开发的开源 QA 引擎：用户以自然语言写测试步骤，模�
 ## 证据(README 行号)
 
 > L10: Hercules is an open-source QA engine by TestZeus. You write test steps in plain
-> L58: - **Coding agents**: Claude Code, Codex, Cursor, GitHub Copilot and Gemini CLI call Hercules over MCP. The agent
+> L16: It is for developers and testers who want end-to-end tests without writing selectors,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `b790d655d915` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `40eda913b088` · [字段定义](../../DATASET.md)*

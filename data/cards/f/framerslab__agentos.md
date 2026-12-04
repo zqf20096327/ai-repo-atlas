@@ -2,9 +2,9 @@
 
 ⭐ 692 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
-**TypeScript AI agent 框架：认知记忆、人格与运行时工具锻造**
+**TypeScript AI agent 框架：认知记忆、工具锻造与多智能体编排**
 
-面向 TypeScript 开发者的开源 AI agent 框架（Apache-2.0），核心机制包括带遗忘曲线与 8 种神经科学机制的认知记忆、可选 HEXACO 人格向量、运行时工具锻造（agent 编写 JS 函数并经测试用例与 LLM judge 审批后加入工具列表，在 node:vm 或 QuickJS WASM 沙箱运行）、GMI 会话运行时与 7 种多智能体编排策略。提供统一分发接口接入 13 个 LLM 提供商、RAG 管线、guardrails、语音/电话与 37 个渠道适配器。通过 npm 安装。
+面向开发者的开源 TypeScript agent 框架，提供持久认知记忆（8 种机制、艾宾浩斯衰减）、可选 HEXACO 人格向量、运行时工具锻造（agent 生成 JS 函数经测试与 LLM 评审后加入工具列表，在 node:vm 或 QuickJS WebAssembly 中运行）、GMI 运行时（人格、情绪、推理轨迹）、7 种多智能体编排策略、RAG 管线、护栏与 37 个平台通道适配器。npm 安装，Apache-2.0 许可，公布 LongMemEval-S/M 复现基准结果。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 持久认知记忆：Ebbinghaus 遗忘衰减等 8 种机制
-- 运行时工具锻造：LLM judge 审批后在 node:vm/QuickJS WASM 沙箱执行
-- 13 个 LLM 提供商统一接口（含 Ollama 及 2 个本地 CLI）
-- 7 种多智能体编排策略与 guardrails、语音/37 渠道适配器
+- 持久认知记忆：8 种机制含再巩固、检索诱发遗忘、来源置信衰减
+- 运行时工具锻造：生成的代码经测试与 LLM 评审后进入工具列表，node:vm/QuickJS 沙箱执行
+- GMI 运行时：每会话人格、情绪加权记忆、情绪触发元提示与推理轨迹
+- 13 个 LLM 提供商接口、7 种向量后端 RAG 管线、37 个通道适配器
 
 ## 适用场景
 
-- 构建具备长期记忆与工具自我扩展的 agent 应用
-- 多智能体协作与工作流 DAG 编排
-- 需要人格化、情绪追踪的对话 agent（SOUL.md 身份文件）
-- 接入多个 LLM 提供商并统一管理 prompt 缓存与成本
+- 构建需要跨会话长期记忆的对话 agent
+- 搭建多智能体团队协作与工作流编排（DAG/图/任务）
+- 让 agent 在受控沙箱中自行生成并验证新工具
+- 为 agent 接入 Telegram/Discord/Slack 等多平台通道
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `1a26088967a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `f540592f5c6c` · [字段定义](../../DATASET.md)*

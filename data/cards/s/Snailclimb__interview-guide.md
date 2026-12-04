@@ -2,9 +2,9 @@
 
 ⭐ 3,569 · Java · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Snailclimb/interview-guide) · [官网](https://javaguide.cn/zhuanlan/interview-guide.html) · 个人维护 · 中文 README
 
-**面向求职者/HR/培训机构的开源 AI 面试平台**
+**为求职者与 HR 提供简历分析、模拟面试与 RAG 知识库的 AI 平台**
 
-基于 Spring Boot、Spring AI、React 与 PostgreSQL/pgvector 的智能面试辅助平台，功能覆盖简历多格式解析与 AI 分析报告、文字与语音模拟面试（含 Skill 驱动出题、多轮追问、统一评估引擎）、面试日程安排、知识库 RAG 问答与题库生成。语音面试基于 WebSocket 与百炼 ASR/TTS，异步任务走 Redis Stream。支持多 Provider 配置与默认模型切换；Docker Compose 可一键部署全部服务。声明完整功能免费开源，配套付费教程内容。
+InterviewGuide 是基于 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 与 RustFS 构建的开源 AI 面试平台。功能覆盖多格式简历解析与异步 AI 分析、10+ 方向的 Skill 驱动模拟面试（文字与实时语音，WebSocket + 千问3 ASR/TTS）、知识库文档向量化与 RAG 问答、从知识库生成题库并执行专项面试，以及多 Provider 模型配置。项目声明完整功能免费开源，配套教程为付费内容；Docker 可一键部署前后端与依赖服务。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 简历多格式解析、异步分析与 PDF 报告导出（含失败重试与重复检测）
-- 文字/语音面试共用统一评估引擎，Skill 驱动 10+ 面试方向出题
-- 知识库 RAG：pgvector 向量存储、查询改写、SSE 流式响应
-- 多 Provider 管理：DashScope、LM Studio、Kimi、DeepSeek、GLM 等 OpenAI 兼容配置
+- 简历多格式解析 + Redis Stream 异步分析 + PDF 报告导出
+- Skill 驱动出题（10+ 面试方向）与统一文字/语音评估引擎
+- pgvector RAG 检索增强与 SSE 流式问答
+- 多 Provider 管理：DashScope、LM Studio、Kimi、DeepSeek、GLM 等兼容接入
 
 ## 适用场景
 
-- 上传简历获取 AI 分析建议，进行模拟面试练习
-- 批量分析简历评估候选人能力
-- 培训机构管理知识库并提供面试培训服务
-- 基于自有文档生成题库并组织专项面试
+- 上传简历获得 AI 分析报告并导出 PDF
+- 用文字或实时语音做模拟面试并获取评估报告
+- 搭建知识库做 RAG 问答并从文档生成题库面试
+- 求职者、HR、培训机构管理面试安排与日程
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`语音 Agent` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: InterviewGuide 是一个集成了简历分析、模拟面试（文字 + 语音）、面试安排、知识库管理、知识库题库面试和多模型配置的智能面试辅助平台。系统利用大语言模型（LLM）、向量数据库、Redis Stream 异步任务和实时
+> L81: - **Skill 驱动出题**：内置 10+ 面试方向（Java 后端、阿里/字节/腾讯专项、前端、Python、算法、系统设计、测开、AI Agent 等），每个方向由 `SKILL.md` 定义考察范围、难度分布和参考知识库
 > L127: - **多 Provider 管理**：内置 DashScope、LM Studio、Kimi、DeepSeek、GLM 等 OpenAI 兼容 Provider 配置。
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `98b55feaa2d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `c1afcec6c583` · [字段定义](../../DATASET.md)*

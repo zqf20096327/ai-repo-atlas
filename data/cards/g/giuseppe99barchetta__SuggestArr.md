@@ -2,9 +2,9 @@
 
 ⭐ 1,403 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
 
-**根据观看历史自动向 Seer 提交影视推荐请求的工具**
+**根据 Jellyfin/Plex/Emby 观看记录自动向 Seer 发起影视推荐请求**
 
-读取 Jellyfin/Plex/Emby 的观看记录，通过 TMDb 或 OpenAI 兼容 LLM 生成相似内容推荐，并自动向 Jellyseerr/Overseerr 或直接向 Radarr/Sonarr 提交下载请求。提供 Web 界面管理配置、定时任务与实时日志，支持请求审批、待处理暂停、清理旧请求等控制机制，可选接入 Trakt/Simkl 历史与 MDBList 公开列表导入。需 Docker 或 Python 3 运行，须配置 TMDb API key 与媒体服务器。
+SuggestArr 读取媒体服务器上的观看历史，通过 TMDb 或 OpenAI 兼容 LLM 生成相似片单，并自动向 Jellyseerr/Overseerr/Ombi 或直接向 Radarr/Sonarr 发送下载请求。提供 Web 界面管理任务调度、用户、请求审批与实时日志；支持按地区流媒体可用性、画质与用户维度过滤，可清理无人收藏的旧请求，支持 SQLite/PostgreSQL/MySQL 存储。Docker 部署，也在 TrueNAS SCALE 与 Unraid 应用目录中提供；LLM 为可选项，默认可用 TMDb 推荐。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 Jellyfin/Plex/Emby 观看历史生成推荐并自动提交下载请求
-- 推荐来源支持 TMDb 或任意 OpenAI 兼容 LLM，附每条推荐理由
-- AI Search 支持自然语言描述想看的内容并一键请求
-- 提供公开 REST API 与 Swagger UI，支持 SQLite/PostgreSQL/MySQL
+- 以 TMDb 或任意 OpenAI 兼容 LLM 生成推荐并附推荐理由
+- AI Search：自然语言描述想看内容后一键请求
+- 请求控制：审批、任务暂停、自动拒绝过期请求
+- 提供 REST API 与 Swagger UI，支持三种数据库
 
 ## 适用场景
 
-- 自动根据我看过的剧集向 Overseerr 提交相似内容请求
-- 定期从 Trakt 或 MDBList 导入片单并定时请求
-- 自动清理没人收藏的旧请求及其媒体文件
+- 家庭媒体库根据观看记录自动补充相似新片
+- 为观看临近结局的剧集自动请求下一季
+- 通过自然语言搜索想看的内容并直接发起下载
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `推荐系统` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1e5ce0491a17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6541d999a3cc` · [字段定义](../../DATASET.md)*

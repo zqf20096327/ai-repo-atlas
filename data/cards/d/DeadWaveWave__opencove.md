@@ -2,9 +2,9 @@
 
 ⭐ 1,658 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/DeadWaveWave/opencove) · 组织维护 · 中文 README
 
-**给 AI 编码 agent 用的无限画布工作区**
+**为 Claude Code/Codex 等 CLI agent 提供无限画布工作区**
 
-基于 Electron + React + TypeScript 的桌面应用，把 Claude Code、Codex 等 CLI agent 会话、终端、任务与笔记放在同一张无限 2D 画布上，支持并行运行多个 agent 会话、持久化布局与 agent 状态、空间快照归档、全局搜索与工作区隔离（目录/git worktree）。提供 macOS/Windows/Linux 安装包与独立 CLI/Server，可无头启动并托管 Web UI。当前处于 Alpha 阶段，官方建议早期使用者与高级用户尝试。
+面向每天使用 AI 编码 agent 的开发者的空间化开发工作区（Electron + React 桌面应用）：把 AI agent 会话、终端、任务和笔记放在同一无限 2D 画布上，支持并行运行多个 Claude Code 或 Codex 会话、持久化工作区布局与 agent 状态、空间快照存档、全局搜索、基于目录与 git worktree 的项目隔离。提供 macOS/Windows/Linux 安装包、opencove CLI 与可托管 Web UI 的 worker 服务，agent 生成运行时受深度与数量配额限制。当前处于 Alpha 阶段。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 无限空间画布统一承载 agent 会话、终端、任务与笔记
-- 多 agent 并行会话与重启后恢复布局、输出与状态
-- 独立 CLI 支持 agent 协调（配额管理、节点读写、会话终止）
-- 可无头部署 Worker 并托管局域网 Web UI
+- 无限 2D 画布承载终端、笔记、任务与 agent 会话
+- 并行运行多个 Claude Code / Codex 会话，重启后恢复布局与 agent 状态
+- opencove CLI 可读取/停止 agent 节点，spawn 配额限制每棵树深度≤3、活跃 agent 运行时≤6
+- Worker 托管实验性 Web UI，支持 LAN 访问与密码登录
 
 ## 适用场景
 
-- 并排运行多个 Claude Code / Codex 会话并对比输出
-- 把任务计划、笔记和终端输出放在同一工作区管理
-- 无头服务器上通过浏览器远程访问画布工作区
+- 并行跑多个 Claude Code / Codex 会话并同屏对比监控
+- 把任务计划、笔记和终端输出集中在一个项目工作区
+- 在无头服务器上启动 worker，通过浏览器访问画布
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `7c09c9e62d8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `53ebc7af3e38` · [字段定义](../../DATASET.md)*

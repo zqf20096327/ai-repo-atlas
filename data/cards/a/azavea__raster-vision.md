@@ -2,9 +2,9 @@
 
 ⭐ 2,247 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/azavea/raster-vision) · [官网](https://docs.rastervision.io) · 组织维护
 
-**面向卫星/航空影像的深度学习库与低代码框架**
+**面向开发者与遥感分析者的卫星/航拍影像深度学习库与框架**
 
-Python 库与框架，用于在卫星、航空及无人机等大型影像集上构建计算机视觉模型，内置 chip 分类、目标检测与语义分割能力，后端基于 PyTorch。作为库，提供读取地理参考数据、训练模型、预测并按地理参考格式输出等工具；作为低代码框架，用户通过配置少量参数即可执行含数据分析、切片、训练、预测、评估与打包部署的机器学习流水线。支持通过 AWS Batch 与 AWS SageMaker 在云端运行实验。
+Raster Vision 是一个开源 Python 库与框架，用于在卫星、航拍及其他大幅面影像（含斜视无人机影像）上构建计算机视觉模型。以库形式提供读取地理参考数据、训练模型、预测并输出地理参考结果的全流程工具；以低代码框架形式提供可重复配置的机器学习流水线（分析数据、生成训练切片、训练、预测、评估、打包部署），支持芯片分类、目标检测与语义分割，后端基于 PyTorch，并支持 AWS Batch 与 SageMaker 云端实验。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@ Python 库与框架，用于在卫星、航空及无人机等大型影像集上�
 
 ## 能力要点
 
-- chip 分类、目标检测、语义分割三种任务内置支持，PyTorch 后端
-- 低代码方式配置完整机器学习流水线（数据切片→训练→预测→评估→打包）
-- 支持 AWS Batch 与 AWS SageMaker 云端运行实验
+- 内置芯片分类、目标检测与语义分割支持，后端使用 PyTorch
+- 库与低代码框架双形态：开发者可深度定制，非专家仅需配置少量参数
+- 流水线输出打包的模型文件与配置便于部署
+- 支持 AWS Batch 与 AWS SageMaker 云端实验运行
 
 ## 适用场景
 
-- 对卫星或航空影像做语义分割/目标检测模型训练
-- 不深入深度学习细节、以配置参数方式跑通地学 CV 流水线
-- 将预测结果以地理参考格式写出并部署模型
+- 对卫星或航拍影像做语义分割与目标检测
+- 以低代码方式配置可重复的遥感深度学习实验
+- 在云端批量运行遥感模型训练与评估流水线
+- 将训练好的模型打包部署做地理参考预测
 
 ## 场景标签
 
@@ -37,7 +39,8 @@ Python 库与框架，用于在卫星、航空及无人机等大型影像集上�
 ## 证据(README 行号)
 
 > L10: Raster Vision is an open source Python **library** and **framework** for building computer vision models on satelli
-> L12: It has built-in support for chip classification, object detection, and semantic segmentation with backends using Py
+> L16: **As a library**, Raster Vision provides a full suite of utilities for dealing with all aspects of a geospatial dee
+> L18: **As a low-code framework**, Raster Vision allows users (who don't need to be experts in deep learning!) to quickly
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `928fc72cccbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `a826dc69f1e2` · [字段定义](../../DATASET.md)*

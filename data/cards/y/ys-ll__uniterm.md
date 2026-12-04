@@ -2,9 +2,9 @@
 
 ⭐ 1,364 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
 
-**覆盖30+协议的一体化终端，内置自主执行命令的 AI Agent**
+**多协议一体化终端：SSH/RDP/数据库/K8s 管理，内置可执行命令的 AI Agent**
 
-基于 Wails v3 + Go + Vue 3 的跨平台终端工具，覆盖 SSH/Telnet/Mosh、SFTP/SCP/WebDAV 等文件传输、RDP/VNC/SPICE 远程桌面、30+ 数据库客户端以及 Kubernetes/Docker/Podman 容器管理。内置 AI Agent 支持多轮自主规划并执行 shell 命令，通过 Anthropic/OpenAI 兼容 API 接入模型，提供四种执行管控模式；另内置 MCP Server 供外部 AI agent 操作已保存连接。提供 Windows/macOS/Linux/Android 安装包及 Docker 多租户部署。作者声明为业余个人项目，无商业化计划。
+基于 Wails v3（Go 后端 + Vue 3 前端）的跨平台终端应用，覆盖 30+ 协议：SSH/Telnet/Mosh/串口终端、SFTP/SCP/SMB/WebDAV/S3 文件传输、RDP/VNC/SPICE 远程桌面、30+ 数据库客户端、Kubernetes 与 Docker/Podman/nerdctl 容器管理、服务器监控。AI 部分：内置 Agent 在终端内自主规划并多轮执行 shell 命令，通过 Anthropic/OpenAI 兼容 API 接入模型，提供四种执行确认模式、内置 MCP Server 供外部 agent 操作已保存连接，以及技能工作流与命令补全。提供 Windows/macOS/Linux/Android 预编译包与 Docker Web 多租户部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI Agent 在终端内多轮自主规划执行命令，四种人工管控模式
-- 内置 MCP Server，外部 AI agent 可操作已保存连接且凭据不出应用
-- 30+ 协议覆盖：终端、文件传输、远程桌面、数据库、容器
-- 五种加密云同步方式（Git/WebDAV/SFTP/S3/SMB）
+- AI Agent 在终端内自主规划并多轮执行 shell 命令，四种 oversight 确认模式
+- 内置 MCP Server：外部 agent（Claude Code、Codex 等）可操作已保存连接，凭证不出应用
+- 30+ 协议覆盖：终端、文件传输、远程桌面、30+ 数据库、K8s/容器管理
+- 加密云同步五种模式（Git/WebDAV/SFTP/S3/SMB）与 11 语言界面
 
 ## 适用场景
 
-- 用一个工具统一管理服务器 SSH、文件传输与远程桌面
-- 让 AI Agent 在终端里自动执行多步运维命令
-- 以自然语言查询数据库并编辑数据行
-- 在浏览器中通过 Docker 多租户方式使用终端
+- 在一个应用里管理服务器 SSH 连接、传文件和远程桌面
+- 通过对话让 AI Agent 代为执行终端命令与运维任务
+- 用自然语言查询数据库并编辑数据行
+- 浏览器访问的 Docker 多租户部署给团队共用终端工作区
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  All-in-one terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more With a built-in AI Agen
-> L42: - **Autonomous AI Agent** — The AI Agent can plan, execute, observe results, and iterate across multiple rounds of 
-> L223: This is a personal hobby project maintained in the author's spare time, with no commercialization or sponsorship p
+> L40: Autonomous AI Agent that independently plans and executes multi-turn shell commands directly in your terminal.
+> L29: Remote terminal, local & serial terminal, file transfer, remote desktop, database, containers, and server monitor —
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `fff956f46587` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `97ceb50aee36` · [字段定义](../../DATASET.md)*

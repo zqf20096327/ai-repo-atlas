@@ -2,9 +2,9 @@
 
 ⭐ 1,282 · Python · BSD-3-Clause · 推送 2026-12-03 · [GitHub](https://github.com/qualcomm/ai-hub-models) · [官网](https://aihub.qualcomm.com/models) · 组织维护
 
-**面向 Qualcomm 设备部署的优化 ML 模型集合**
+**为 Qualcomm 设备部署优化的机器学习模型集合**
 
-高通官方维护的机器学习模型库，收录生成式 AI 与计算机视觉类模型（文本生成、图像分类、超分辨率、语义分割等），模型针对性能（延迟、内存）优化。提供 qai-hub-models CLI 浏览目录、下载可部署资产（TFLite/ONNX/QNN 等运行时格式），并借助 Qualcomm AI Hub Workbench 在云端托管真机上进行量化、编译、性能剖析与评估。以 pip 包分发，需 Qualcomm ID 与 API token 使用云端流程；Windows ARM64 Python 不受支持。
+面向高通设备部署的模型集合：按生成式 AI（文本/图像生成）与计算机视觉（分类、编辑、超分、分割等）类别编目模型，提供 CLI 浏览目录、下载可部署资产（TFLite/ONNX/QNN 等运行时格式）。通过 Qualcomm AI Hub Workbench 在云端托管的真机上进行量化、编译、性能剖析与评估，也可经 PyTorch 在本地 CPU/GPU 运行端到端示例。以 PyPI 包分发，支持 Python 3.10-3.13；编译与真机剖析需配置 Qualcomm ID 与 API token。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 提供 CLI 浏览模型目录、查看性能与评估数据并下载可部署资产
-- 支持导出到 Qualcomm AI Engine Direct、LiteRT (TFLite)、ONNX 三类设备端运行时
-- 覆盖 CPU/GPU/NPU 计算单元，支持 FP32/FP16/INT8/INT16 精度量化
-- 面向 Snapdragon 手机、PC、汽车、IoT、XR 等平台芯片
+- 提供 qai-hub-models CLI 浏览模型目录并下载可部署资产
+- 经 AI Hub Workbench 在云端真机上完成量化、编译、剖析与评估
+- 支持 Qualcomm AI Engine Direct、LiteRT、ONNX 三类目标运行时
+- 覆盖生成式 AI 与计算机视觉两大类模型（Llama、Qwen、Stable Diffusion、MobileNet 等）
 
 ## 适用场景
 
-- 为 Snapdragon 设备准备可直接部署的量化模型
-- 在云端托管真机上剖析模型延迟与内存表现
-- 下载 TFLite/ONNX 等格式的部署资产用于端侧应用
-- 按类别查找可部署的视觉与生成式 AI 模型
+- 查找并下载针对高通芯片优化的模型资产用于端侧部署
+- 在云托管的高通真机上测量模型的延迟与内存表现
+- 通过端到端示例（含前后处理）了解模型完整用法
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`图像生成` `推理引擎` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: The Qualcomm® AI Hub Models are a collection of
+> L9: state-of-the-art machine learning models optimized for deployment on Qualcomm® devices.
 > L61: All models in our directory can be compiled and profiled on a hosted
-> L89: Export and evaluate use _Qualcomm® AI Hub Workbench_ to:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `a89f57386590` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `efe5d4c76adf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,295 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**面向 9 种编码 Agent 的上下文压缩插件，减少 token 消耗**
+**给 AI Agent 削减上下文 token 的自进化插件**
 
-以插件形式接入 Claude Code、Codex、GitHub Copilot CLI 等 9 个编码 Agent 及任意 shell：在内容送达模型前过滤冗余指令、日志与工具输出，保留任务关键上下文；从真实使用中学习压缩规则并在多个 Agent 与平台间共享。每次回答末尾展示节省的 token 数与百分比，提供 saved/dashboard/report/checkup/teach/learn/rules/recall 等命令。数据本地保存，原始输出 14 天后删除；学习轮次由用户自行启动并会经过所用 Agent 的模型提供方。支持 macOS 与 Linux，手动安装需 Node.js 22 与 pnpm。
+作为插件嵌入 Claude Code、Codex、GitHub Copilot CLI 等 9 个编码 Agent 及任意 shell，在模型读取前裁剪命令输出与日志中的冗余信息，保留任务关键上下文，并从真实工作流中学习裁剪规则、跨 Agent 共享。每次回答末尾展示节省的 token 数，支持 recall 取回被裁剪原文、dashboard 可视化统计。本地运行，原文 14 天后删除；学习环节会将记录的输出发给该 Agent 自己的模型提供方。要求 Node.js 22 与 pnpm，支持 macOS 和 Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 9 个 Agent 的适配器，含 in-process、hooks、MCP recall 等不同接入方式
-- 从真实工作流学习压缩规则，可跨 Agent 共享策略
-- 每次响应实时显示 token 节省量，附 dashboard 与 per-session 报告
-- 原始内容仅存本地，14 天后删除，可用 TOKENWISE_DISABLE 关闭
+- 在上下文进入模型前裁剪冗余输出，保留任务关键信息
+- 从真实工作流自学习裁剪规则，可跨 Agent 共享
+- 每条回答实时展示节省 token 数，支持统计面板与报告
+- 被裁剪的原文可按 id 取回（recall），14 天后本地删除
 
 ## 适用场景
 
-- 多模块大型代码库的长期软件工程任务中降低 token 开销
-- 长文档深度问答场景压缩历史上下文
-- 同时使用多个编码 Agent 时统一管理与统计 token 节省
+- 长周期多模块代码库的 Agent 编程中压缩 token 消耗
+- 长文档问答场景下减少重复历史带来的上下文成本
+- 为已有编码 Agent 批量安装并验证 token 优化集成
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L42: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L134: |Claude Code 2.1+|hooks; the catalog follows Claude's own summary|`/tokenwise:learn`|
-> L139: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L51: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L137: |Agent|Context on demand|Learning from inside the agent|
+> L148: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `67563b6a7e3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2bc320897dc7` · [字段定义](../../DATASET.md)*

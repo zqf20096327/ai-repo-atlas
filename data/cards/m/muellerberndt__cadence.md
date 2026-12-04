@@ -2,9 +2,9 @@
 
 ⭐ 646 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/muellerberndt/cadence) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
-**从实时经验中学习的类脑神经网络 Python 库**
+**在线局部学习的类脑平衡网络 Python 库：边运行边学习**
 
-Cadence 是一个 Python 库，实现持续运行的平衡态网络：神经元相互驱动至活动收敛，动作从收敛状态读取，每个突触依据两次收敛之差做局部更新，无反向传播、无训练/使用切换。默认 System 1 提供感知、记忆、可塑性与动作；可选 System 2 添加观察者区域做自我观察与慢速修正。通过 pip 安装，支持 NumPy CPU、Numba 加速、MLX 与 PyTorch 后端，README 标注其为 alpha 研究软件。
+一个 Python 库，实现持续学习的平衡态神经网络：神经元相互驱动至活动收敛（settle），动作从收敛态读取，每个突触由两次 settle 之差做局部更新，无反向传播、无训练/使用切换。默认 System 1 含感知、工作记忆、回忆存储与联想记忆；可选 System 2 递归观察者区域做慢速校正。提供 Brain.compose/live/step/grow/graft/imagine 等接口，另附浏览器在线演示与文档。声明为 alpha 研究软件，Python 3.11+ 与 NumPy 必需，Numba/SciPy 可选提速。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Cadence 是一个 Python 库，实现持续运行的平衡态网络：神经元�
 
 ## 能力要点
 
-- 局部可塑性的持续学习：无反向传播、无训练/推理切换
-- 工作痕迹、历史、回忆与联想四种记忆，支持 grow/graft 扩展与移植
-- 私有想象接口在不改写实时记忆与状态下检查响应
-- 多后端：NumPy CPU、Numba、Apple MLX、PyTorch CUDA、Pyodide WebAssembly
+- 局部可塑性学习：free/nudged 两阶段对比更新，无反向传播与时间回传
+- 持续状态与记忆：工作轨迹、历史、回忆与联想记忆，支持 grow/graft 组合大脑
+- imagine 提供不改动在线记忆与随机状态的私有推演
+- 后端可选：NumPy/CPU、Numba、Apple MLX、PyTorch CUDA、Pyodide/WebAssembly
 
 ## 适用场景
 
-- 研究持续/在线学习与平衡传播机制
-- 构建需要边运行边学习的交互式智能体
-- 在浏览器中体验看、动、玩的实时学习演示
+- 研究在线/持续学习与平衡传播类学习机制
+- 构建边交互边学习的具身智能体（机械臂、游戏环境）
+- 在无 GPU 条件下用 NumPy 在 CPU 上运行小型神经网络实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:机器学习/神经网络研究
 
 ## 证据(README 行号)
 
 > L12: Cadence is a Python library for brains that learn while they live. Animal and human brains learn
 > L34: The brain settles: its neurons drive each other until their activity comes to rest, the action
-> L54: failed and cheap stable operation are work in progress; Cadence is alpha research software.
+> L161: ## For machine-learning readers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `bc9883a097cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c9d81335bdd6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 514 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Interactive-Active-AI/NextTransformer) · [官网](https://interactive-active-ai.github.io/NextTransformer/) · 组织维护 · 中文 README
 
-**下一代 Transformer 架构的训练、基准测试与自动化研究平台**
+**下一代 Transformer/LLM 的统一训练评测基准与自动化架构研究平台**
 
-PyTorch 框架，将循环深度、稀疏/线性注意力、残差流变体及混合架构接入同一训练器、数据管线与评估协议：所有模型在相同数据（49.152B tokens）、相同理论 FLOPs、相同检查点上训练与评估，结果经审计落盘。面向研究者在固定算力预算下比较架构，支持通过插件提交新方法；并提供 agent 可参与的 Arena v2 研究竞技场（MCP 工具、计量算力）。要求 Linux 与 NVIDIA GPU，数据准备需约 600 GB 数据集。
+在同一计算预算协议下训练与评测多种 Transformer 架构（稠密基线、循环深度、稀疏/线性注意力、残差变体与混合模型）：统一数据、token 数、优化器与检查点评估，计算量控制在 ±1% 内并全程审计，每条结果为可复核的文件记录。提供观测站（学习曲线、排行榜、模型卡）、MoE 赛道与 agent 可参与的 Arena 自动研究环境。面向架构研究者与 agent 研究者，要求 Linux 与 NVIDIA GPU，经 uv 从源码安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PyTorch 框架，将循环深度、稀疏/线性注意力、残差流变体及�
 
 ## 能力要点
 
-- 多架构共享训练器/数据管线/评估（GQA、NSA、MoBA、GDN、KDA、looped 等）
-- 算力匹配协议：训练 FLOPs ±1% 准入、全程 ±2% 审计
-- Arena v2 agent-native 研究：research gym 含 MCP 工具、计量算力与研究轨迹
-- 模型权重发布于 Hugging Face 组织与排行榜
+- 多架构共用一套训练器、数据管线与评估：GQA、NSA、MoBA、GDN、Ouro 等按家族组织
+- 计算匹配协议：同数据同 FLOPs 训练，±1% 准入、±2% 全程审计
+- Arena v2：带 MCP 工具、计量算力与研究轨迹的 agent 自动架构研究环境
+- 47 个已审计运行的排行榜、22 个 CORE 评测任务与 Hugging Face 模型权重
 
 ## 适用场景
 
-- 在统一协议下对比稀疏/线性注意力等架构的训练效率
-- 提交自有架构插件并进入公共排行榜
-- 让 LLM agent 在同一规则下自主研究新架构
+- 在固定训练预算下对比不同注意力与架构变体的表现
+- 让 LLM agent 在同一协议下提出并训练新架构、进入排行榜
+- 复现或提交自己的架构方法参与社区基准
 
 ## 场景标签
 
-`模型训练` `模型评测` `科研工具` · 领域:评测与运维
+`模型评测` `模型训练` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Tra
-> L22: **When the training budget is fixed, how should a language model spend its computation?** NextTransformer trains
-> L45: Agent-native research: hand the arena task to your agent; the full version, Arena v2, has been live since November 
+> L25: result is an audited, file-backed record, and AI agents can research new architectures under the very same rules.
+> L181: > **Arena v2 is live.** Autonomous agent research is supported end to end: a research gym with MCP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `43ed439aaa6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `0e19cacdf32a` · [字段定义](../../DATASET.md)*

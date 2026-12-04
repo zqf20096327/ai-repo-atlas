@@ -2,9 +2,9 @@
 
 ⭐ 1,773 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [官网](https://sag-wiki.zleap.com) · 组织维护 · 中文 README
 
-**面向人与 agent 的本地文件知识库：快速索引、可溯源检索问答**
+**面向个人与 agent 的本地知识库：索引本地文件并溯源问答**
 
-基于 Rust + Tauri + Svelte 的桌面与 CLI 知识库：将本地文件夹中的文档、笔记与代码建立索引，检索与建索不调用 LLM，核心为自研 SAG2 证据检索方法（Jev 证据评分与查询时扩展）。支持 PDF/Office/EPUB 开箱转换，OCR 与音视频转写为可选组件；问答需配置决策模型与回答模型的 API key，回答附原文出处引用。桌面支持 macOS/Windows，CLI 提供 npm 包并支持 Linux 浏览器模式，官方 Skill 供 Claude Code/Codex/OpenCode 接入。
+基于 Rust + Tauri + Svelte 的桌面知识库与 CLI：将本地文件夹（Markdown、PDF、Office、EPUB、CHM 等）建成本地索引，索引与检索过程不调用 LLM；其 SAG2 检索方法使用 Jev 证据评分与查询时扩展定位支撑段落。生成回答需另行配置答案模型与 API key。提供 macOS/Windows 桌面应用、npm 安装的 CLI 及 Web 服务模式（Linux 浏览器访问），可通过 Skill 供 Claude Code、Codex、OpenCode 等编码 agent 访问同一知识库，回答带引用并高亮原文段落。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- SAG2 检索：无嵌入、无 LLM 调用建索引，百万字符约 200ms
-- 回答附引用，可定位并高亮原文段落
-- 提供 SKILL.md，供 Claude Code/Codex/OpenCode 等直接安装使用
-- CLI 与桌面共享设置与知识库，CLI 可独立运行
+- 本地索引约每百万字符 200ms，索引与检索不调用 LLM
+- SAG2 证据检索：回答可点击引用定位到原文段落
+- CLI 可脱离桌面独立运行，并提供可安装到各 agent 的 Skill
+- 支持导入 Claude Code、Evernote、Notion、飞书、语雀、RSS 等数据源
 
 ## 适用场景
 
-- 把本地文档和笔记变成可搜索、可问答的知识库
-- 给编码 agent 提供项目内知识检索能力
-- 在 Linux 服务器上以浏览器方式访问知识库
-- 对混合或扫描版 PDF 做后台 OCR 与表格增强后检索
+- 把本地文档、笔记和代码建成可搜索的知识库
+- 跨文件提问并核对答案引用的原文出处
+- 给编码 agent 配一个共享的项目知识库
+- 在 Linux 服务器上用浏览器访问文档检索服务
 
 ## 场景标签
 
-`知识库管理` `RAG` `文档问答` · 领域:知识与检索
+`知识库管理` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1332a2d48ad0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c9e41ad68e8e` · [字段定义](../../DATASET.md)*

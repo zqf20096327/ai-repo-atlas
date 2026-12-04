@@ -2,15 +2,15 @@
 
 ⭐ 1,092 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/process-intelligence-solutions/pm4py) · [官网](https://processintelligence.solutions/pm4py) · 组织维护
 
-**Python 过程挖掘库：从事件日志分析业务流程**
+**给流程分析师与开发者提供 Python 流程挖掘算法库**
 
-PM4Py（Process Mining for Python）是一个开源 Python 库，提供过程挖掘算法与工具，用于探索、分析和优化业务流程，由 Process Intelligence Solutions GmbH 开发维护。安装指南、教程、功能概览与 API 文档托管在其官网。默认安装覆盖主流用法，另在 pyproject.toml 中按功能分组可选依赖（日历、连接器、LLM、机器学习、OCEL、Polars 数据框、求解器、可视化、Windows 支持），stable 额外项锁定经 CI 验证的版本。SciPy 为默认 LP 求解器，PuLP 可选；库以 AGPL-3.0 许可发布，支持学术引用（附论文与 BibTeX）。
+PM4Py 是由 Process Intelligence Solutions GmbH 开发维护的 Python 库，提供流程挖掘领域的算法与工具，用于探索、分析和优化业务流程。功能以可选 extras 方式组织：日历工时计算、远程日志读取、漂移检测与流程版本聚类、LLM API 查询、轨迹聚类与分类、OCEL 对象事件日志验证、Polars DataFrame 流程挖掘、交互式可视化及 Windows 事件日志读取。默认线性规划求解器为 SciPy，可选 PuLP；安装指引、教程与完整文档托管在官网。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ PM4Py（Process Mining for Python）是一个开源 Python 库，提供过程挖
 
 ## 能力要点
 
-- 过程挖掘算法与工具的 Python 库实现
-- 按功能分组的可选依赖体系（llm/ml/polars/ocel 等）
-- 支持 Polars 1.40.1 与 2.x，含流式引擎下的保序过滤
-- 提供论文引用信息与第三方依赖许可清单
+- 提供流程挖掘算法与工具的 Python 库
+- 按 extras 组织可选功能：llm、ml、ocel、polars、drift 等
+- SciPy 为默认线性规划求解器，可选 PuLP 并适配 3.x/4.x
+- 依赖许可清单完整收录于 third_party/ 目录
 
 ## 适用场景
 
-- 从业务系统事件日志中发现和分析流程模型
-- 对业务流程进行一致性与性能检查以支持优化
-- 在数据科学工作流中以 Python 处理过程挖掘任务
+- 从事件日志中分析和优化业务流程
+- 用 Polars DataFrame 做流程挖掘过滤与富化
+- 对 OCEL 对象事件日志做 JSON 校验与 Parquet 导入导出
+- 做轨迹聚类、分类与流程漂移检测
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ PM4Py（Process Mining for Python）是一个开源 Python 库，提供过程挖
 ## 证据(README 行号)
 
 > L8: PM4Py is a Python library providing state-of-the-art algorithms and tools for process mining.
-> L31: |`llm`|openai, requests|
-> L32: |`ml`|pyemd, scikit-learn|
+> L33: |`ml`|pyemd, scikit-learn|Trace clustering and classification|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `941e9f72d723` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bf60ba80d3b1` · [字段定义](../../DATASET.md)*

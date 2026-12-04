@@ -2,9 +2,9 @@
 
 ⭐ 686 · Python · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/fuxiaoai/tidings-rss) · [官网](https://tidings.info/) · 组织维护 · 中文 README
 
-**经持续验证的 AI/科研/新闻等 RSS 订阅 OPML 合集（718 源）**
+**为 RSS 用户提供经活体验证的 AI/科技/研究等 OPML 订阅源合集**
 
-仓库提供可导入任意阅读器的 OPML 订阅源合集：Top 200 精选、718 源完整目录及 14 个主题分包（中文独立博客、AI、安全、微信公众号、播客等），配套 SHA-256 校验与机器可读目录。收录标准基于作者声誉与一手来源，每个源经生产解析器三轮验证可达性并定期复查。同站推荐配套的 Tidings macOS 阅读器（12+），支持 RSS/Atom/JSON Feed 聚合、播客播放、AI 摘要与逐段翻译等。
+本仓库提供 718 个经生产解析器三轮活体验证的 RSS 源，组织为 Top 200、完整合集及 14 个主题 OPML 包（AI、安全、中文独立博客、播客、视频等），供任何兼容阅读器直接导入；附带 SHA-256 校验与机器可读目录。仓库同时推广配套的 macOS 应用 Tidings（12+），该应用支持 RSS/Atom/JSON Feed 聚合、播客播放、笔记高亮，以及 AI 摘要、AI Radar 分组、逐段翻译等功能，AI 需用户自配模型服务商。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 718 源完整目录按 14 类组织，提供 Top 200 与多主题 OPML 分包
-- 每个订阅源经生产解析器三轮验证并定期复查（目录最近核查 2026-11-03）
-- 中英来源均衡，含 469 个中文源分包与微信公众号源
-- 配套 macOS 阅读器 Tidings，支持 AI Radar、摘要、逐段翻译与 FreshRSS 同步
+- 718 个源全部经 Tidings 生产解析器三轮活体验证，记录于选择报告
+- Top 200 / 完整合集 / 14 类主题包共 14 种 OPML 下载，附 SHA-256 校验
+- 中英文源平衡覆盖，含 469 个中文语言源与 349 个中文独立博客
+- 目录定期复查，支持提交失效或误分类源的反馈
 
 ## 适用场景
 
-- 一键导入高质量 RSS 订阅合集到任意阅读器
-- 系统跟踪 AI、安全、科研领域的博客与官方发布
+- 初次接触 RSS，想一次性导入高质量精选订阅源
+- 为 AI 领域跟踪模型厂商、arXiv 分类与开源项目发布日志
 - 在应用外阅读精选微信公众号文章
-- 搭建个人播客与视频订阅库
+- 批量整理中文技术博客与播客订阅
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L4:  High-quality feeds, organized into OPML bundles you can import directly.
-> L107: All 718 feeds in the complete collection are listed below with their primary category and bundles. This appendix i
+> L5:  Start with the Top 200, then use topic bundles or the 718-source directory when you want more. Catalog last checked
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `1a993eafa865` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `3700b181538b` · [字段定义](../../DATASET.md)*

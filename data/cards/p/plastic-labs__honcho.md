@@ -2,9 +2,9 @@
 
 ⭐ 8,383 · Python · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/plastic-labs/honcho) · [官网](https://honcho.dev/docs) · 组织维护
 
-**给有状态 Agent 提供记忆基础设施：存储消息并后台推理生成可查询表示**
+**为构建有状态 agent 提供记忆基础设施的库与服务**
 
-以 PyPI/npm SDK、CLI、托管 API 与自托管 FastAPI 服务形式提供的 Agent 记忆基础设施。工作流为四步循环：将对话/事件/文档存入 session，后台队列推理更新每个 peer 的表示，再通过 Chat Endpoint、representation 或混合搜索（BM25+向量）查询结果，注入到任意 LLM 调用。核心概念为 workspace/peer/session/scope/message，peer 涵盖人类与 AI Agent。提供 Python 与 TypeScript SDK，后台推理为异步，新消息需等待处理后反映到响应。
+Honcho 提供面向 agent 的记忆基础设施：按 Store→Reason→Query→Inject 循环，把消息/事件存入 session，后台推理生成 peer 表示，再通过 Chat、representation、hybrid search（BM25+向量）等 API 取回结果注入任意 LLM 调用。核心抽象为 Workspace/Peer/Session/Scope/Message，人与 AI 均为一等 peer，支持跨 peer 视角建模。可通过托管 API、CLI 本地栈（Docker 起 API/deriver/Postgres/Redis）或 FastAPI 自托管使用；提供 Python/TypeScript SDK 及多个编码 agent 的插件与 MCP 接入。注意后台推理为异步，新消息需等待才反映到查询。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- peer 中心模型：以 (observer, observed) 对组织集合与向量文档，支持跨 peer 建模与自我表示
-- Hybrid search（BM25+向量）与低延迟静态 representation 端点
-- 为 Claude Code、Cursor、Codex 等编码 Agent 提供第一方记忆插件，共用一份 ~/.honcho/config.json
-- 三种运行方式：托管 api.honcho.dev、本地 `honcho start`、自托管 FastAPI 服务器
+- Store→Reason→Query→Inject 的记忆循环，后台异步推理生成 peer 表示
+- 混合检索：BM25 + 向量的 peer/session/workspace 级搜索
+- Python/TypeScript SDK，输出可直接转为 OpenAI/Anthropic 消息格式
+- 为 Claude Code、Codex、Cursor、OpenClaw 等 agent 提供官方插件与 MCP 服务器
 
 ## 适用场景
 
-- 给我的编码 Agent（Claude Code/Cursor 等）接持久记忆
-- 在我的产品中通过 Python/TypeScript SDK 加入用户级记忆
-- 本地用 Docker 跑一套记忆栈供开发调试
-- 多人与多 Agent 混合会话中维护各参与者的状态表示
+- 给编码 agent（Claude Code/Cursor 等）加持久共享记忆
+- 在自有产品中保存用户交互历史并查询用户画像与上下文
+- 多 agent/多参与者会话中维护各自视角的记忆
+- 本地或自托管运行个人记忆栈
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L11: **Honcho is memory infrastructure for building stateful agents that understand changing people, agents, groups, pro
-> L13: Store messages and events, let Honcho reason in the background, then query peer representations, session context, s
 > L46: 4. **Inject** — drop the result into any LLM call or agent framework.
+> L102: Honcho ships a first-party memory plugin for every major coding agent. They all read the same
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `84d465d09d19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b48d93338ed0` · [字段定义](../../DATASET.md)*

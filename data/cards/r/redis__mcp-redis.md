@@ -2,9 +2,9 @@
 
 ⭐ 649 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/redis/mcp-redis) · [官网](https://redis.io/docs/latest/integrate/redis-mcp/) · 组织维护
 
-**Redis 官方 MCP 服务器：让 AI 代理用自然语言管理并检索 Redis 数据**
+**给 AI agent 提供自然语言管理 Redis 数据的 MCP 服务器**
 
-Redis 官方维护的 MCP 服务器，为代理型应用提供自然语言接口来操作 Redis 数据。以 MCP 工具形式暴露 string、hash、list、set、sorted set、pub/sub、streams、JSON 文档的读写操作，另含向量索引与检索、Redis 文档搜索、服务器信息查询工具。通过 CLI 参数或环境变量配置连接（URI、SSL/TLS、集群模式），支持 Redis ACL 限权与白名单式工具暴露控制，支持 EntraID 认证接入 Azure Managed Redis。传输支持 stdio，streamable-http 待加入。以 PyPI 包、GitHub 源码、Docker 镜像三种方式分发。
+Redis 官方 MCP 服务器，为 agentic 应用提供自然语言接口以管理和检索 Redis 数据。提供覆盖 string、hash、list、set、sorted set、pub/sub、streams、JSON 文档的工具集，另含向量索引与向量搜索、Redis 文档搜索、数据库信息查询等附加工具。支持 stdio 传输（streamable-http 待加入），支持 EntraID 认证与 Redis ACL，可通过 MCP_REDIS_ALLOWED_TOOLS 白名单限制暴露的工具。以 PyPI 包、GitHub 源码及 Docker 镜像形式分发，可配置到 Claude Desktop 等 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Redis 官方维护的 MCP 服务器，为代理型应用提供自然语言接口
 
 ## 能力要点
 
-- 覆盖 hash/list/set/sorted set/streams/JSON 等 Redis 数据结构的 MCP 工具集
-- 向量索引与向量检索工具
-- 支持 Redis ACL 与 MCP_REDIS_ALLOWED_TOOLS 工具白名单控制
-- EntraID 认证接入 Azure Managed Redis（服务主体/托管身份）
+- 覆盖 Redis 全部主要数据结构的 MCP 工具集（含 pub/sub 与 streams 消费组）
+- 向量索引管理与向量搜索工具
+- 工具白名单 MCP_REDIS_ALLOWED_TOOLS 与 Redis ACL 组合控制权限
+- 支持 uvx 直接运行、pip 安装、git 源码与官方 Docker 镜像
 
 ## 适用场景
 
-- 让 MCP 客户端中的 AI 代理用自然语言读写与检索 Redis 数据
-- 为会话/缓存/消息流等场景由代理执行存储指令
-- 通过向量检索工具在 Redis 中做语义搜索
-- 以只读 ACL 与工具白名单限定代理可执行的操作范围
+- 让 AI agent 用自然语言读写和检索 Redis 中的数据
+- 为 agent 应用存储会话、缓存与向量嵌入
+- 通过工具白名单与 ACL 限制 agent 可执行的操作范围
 
 ## 场景标签
 
- · 领域:数据库/AI 代理基础设施
+ · 领域:数据库/AI 基础设施
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `569a8f115836` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `fe64406f2acb` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # RustingStudio/RustingStrata
 
-⭐ 665 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 个人维护
+⭐ 665 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
 
-**为 MoE GGUF 模型提供纯 Rust 推理引擎，支持超出显存的模型运行**
+**纯 Rust 的 GGUF LLM 推理引擎：让超显存 MoE 模型在消费级 GPU 上运行**
 
-纯 Rust 编写的 GGUF 推理引擎，面向放不进显存的 MoE 模型：CUDA 核由 NVRTC 运行时编译并可在 Vulkan 上复用，无 C++ 构建步骤与 ggml；放不进显存的专家在 CPU 上与 GPU 工作并行执行，专家放置随路由自适应。内置 OpenAI/Anthropic 兼容 API 服务器与聊天页面，支持批量并发解码、MTP 草稿、LoRA 适配器与图像输入。提供 Windows/Linux 安装脚本、AUR 包与 cargo 源码构建。
+纯 Rust 编写的 GGUF 模型推理引擎，面向超出 VRAM 容量的 MoE 模型：CUDA 内核经 NVRTC 运行时编译，同一内核可在 Vulkan 上运行，装不进显存的专家在 CPU 上与 GPU 并行执行且放置随路由自适应。提供 OpenAI/Anthropic 兼容 API 服务器、聊天页面与 CLI 交互界面，支持从 Hugging Face 下载模型，支持批量并行解码、MTP 草稿、视觉输入与 LoRA。支持 Qwen3、DeepSeek-V4.1、GLM-5.3 等多种架构。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家超出显存时在 CPU 与 GPU 并行运行，放置随路由自适应
-- CUDA 核运行时编译（NVRTC），同一套核可跑 Vulkan，无 C++ 构建步骤
-- serve --parallel 将多请求合并为一次批量前向解码
-- 提供 OpenAI 兼容 /v1 地址与 Anthropic API、MCP 工具
+- 纯 Rust 实现，CUDA 内核运行时编译（NVRTC），无 C++ 构建步骤
+- 专家超出显存时在 CPU 上与 GPU 并行运行，放置随路由自适应
+- serve --parallel N 将多请求合入一次批量前向解码
+- 提供 OpenAI/Anthropic 兼容服务器、聊天页面与终端交互界面
 
 ## 适用场景
 
-- 在 12 GB 显卡上本地运行 27 GB 级 MoE GGUF 模型
-- 给 Open WebUI/SillyTavern/代码编辑器提供本地 OpenAI 兼容接口
-- 多人共用一台机器同时聊天（批量并发推理）
+- 在 12 GB 显卡上运行超出显存容量的 MoE 模型
+- 本地起一个 OpenAI 兼容 API 供 Open WebUI/SillyTavern 等应用接入
+- 为多人同时使用搭建本地推理服务并做负载测试
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `10442e315196` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c61fa7cfabdc` · [字段定义](../../DATASET.md)*

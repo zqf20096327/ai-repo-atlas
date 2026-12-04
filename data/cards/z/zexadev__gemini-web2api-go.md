@@ -4,7 +4,7 @@
 
 **把 Gemini 网页端反代成 OpenAI 兼容 API 的自托管网关**
 
-Go 编写的自托管代理，把 gemini.google.com 网页协议转换为 `/v1/chat/completions`、Gemini 原生 `/v1beta` 接口与 MCP 工具，同一端口提供，不需要 Google API key。关键机制：模拟 Chrome 146 TLS 指纹、Cookie 池多账号轮转与自动续期、代理池熔断与独立限流、`strict_model` 使模型降级时返回 429 而非静默降级；支持图像/音乐/视频生成、内置中文管理面板与 SQLite/MySQL/PostgreSQL 持久化。视频与 Neon/Carbon 模型需付费账号 cookie。
+单 Go 二进制的自托管代理：直接反代 gemini.google.com 浏览器协议，不依赖 Google API Key。对外提供 OpenAI 兼容 `/v1/chat/completions`、Gemini 原生 `/v1beta` 接口、`/v1/videos` 异步视频生成与 `/mcp` MCP server（联网搜索/生图/音乐/视频工具）。运维机制包括 Chrome 146 TLS 指纹模拟、多账号 Cookie 池自动续期、代理池熔断轮转、strict_model 防静默降级（降级回 429）、中文管理面板与 SQLite/MySQL/PostgreSQL 持久化。匿名账号可跑，付费号 cookie 解锁更多模型；prompt 与回复内容不入库，仅存元数据。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Go 编写的自托管代理，把 gemini.google.com 网页协议转换为 `/v1/c
 
 ## 能力要点
 
-- 单二进制提供 OpenAI 兼容 + Gemini 原生 + MCP 三种接口
-- Cookie 池多账号轮转、自动续期，代理池熔断与轮转
-- strict_model 使静默降级返回 429，响应记录实际使用模型
-- 视频额度跨账号换号与 5 小时滚动窗口用量查询
+- 同一端口提供 OpenAI 兼容、Gemini 原生格式与 MCP 工具三类接口
+- Cookie 池多账号轮转 + 代理池熔断，每个出口 IP 独立限流
+- strict_model 防静默降级：降级回答换号重试，全池降级回 429
+- 单二进制交叉编译 6 平台，内置中文管理面板与 30 天请求明细
 
 ## 适用场景
 
-- 给 Cherry Studio/Cursor 等 OpenAI 兼容客户端接入 Gemini 网页端模型
-- 在 newapi/one-api 中建 OpenAI 类型渠道对接
-- 通过 MCP 在 Claude Desktop 中调用联网搜索与生图工具
+- 给 Cherry Studio / ChatBox 等本地客户端接入 Gemini 网页端模型
+- 在 newapi / one-api 中建渠道统一管理模型接入
+- 让 Claude Desktop / Claude Code 通过 MCP 调用联网搜索与生图工具
+- 自托管视频生成任务队列并按账号额度自动换号
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `87935ad03373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0f02ffb73917` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 703 · Rust · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队：多机器人协作核验完成任务**
+**自托管的 AI 机器人团队服务：多机器人协作与任务核验**
 
-kwant 是一个自托管的开源 AI 机器人团队应用，以单个二进制发布（Rust + Tokio/Axum/SQLite，内嵌 React 前端）。机器人在共享空间中通过 @mention 移交工作、按日程运行例行任务；任务需 kwant 自身运行检查后标记为 Verified。支持每个 bot 的角色规则、多 AI 账户按优先级回退、风险操作审批卡（支付命令始终询问）、Mission 看板、Inbox 收尾事项与 Telegram 审批。面向想在本地/服务器运行自动化机器人团队的个人与团队。
+以单个 Rust 二进制（内嵌 React 网页）分发的自托管机器人团队应用：机器人通过 @mention 交接工作，任务以卡片形式呈现在 Mission board，仅当本体验证通过才标记 Verified；支持多个空间、定时例程、审批卡（支付操作始终需确认）、带来源核验的事实引用、IMAP/GitHub 只读松散事项发现。可运行于 Mac/Linux/Windows 桌面应用或服务器，接入已有的 Claude、Codex、Grok CLI 账号或 API key。AGPL-3.0 许可，无遥测。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ kwant 是一个自托管的开源 AI 机器人团队应用，以单个二进制�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 bot 空间协作，@mention 移交工作，路由器为每条消息挑选合适 bot
-- 任务仅在 kwant 自行运行检查后才标记 Verified，并保留凭证
-- 每引擎多账户：CLI 登录、API key 或自建兼容服务器，可设优先级回退
-- 审批机制：风险步骤弹审批卡，支付命令在任何模式下都需确认
+- 单 ~40MB Rust 二进制，Web 应用内嵌，支持桌面与服务器部署
+- Mission board：仅当本体验证通过才标记 Verified，并保留证据收据
+- 多账号管理：多引擎账号、默认与优先级、用量耗尽自动切换
+- 风险步骤审批卡机制，支付操作在所有模式下均需确认
 
 ## 适用场景
 
-- 在本地或服务器上运行一支互相核验的 AI bot 团队处理日常工作
-- 通过审批卡控制 git push、网络调用等风险操作的执行
-- 按日程自动运行检查、汇总等例行任务并收到失败通知
-- 让 bot 只读取账单、表单和 IMAP 邮件，草拟回复但从不自动发送
+- 在自有服务器或笔记本上运行一组协作 AI 机器人
+- 为高风险操作（如 git push、支付）设置审批控制
+- 按工作/个人/家庭分空间管理不同的机器人与账号
+- 定时例程与收件箱跟进未完成事项
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L28: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
-> L45: - **"Done" means checked.** The Mission board turns work into cards, one per hand-off. A card turns **Verified** on
-> L51: - **Autonomous, with a safety net you control.** Ordinary work runs without stopping. On *Ask only when risky*, the
+> L5:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
+> L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `5d06e1e276aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `cd4bde7b5602` · [字段定义](../../DATASET.md)*

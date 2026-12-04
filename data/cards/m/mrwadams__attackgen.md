@@ -2,9 +2,9 @@
 
 ⭐ 1,280 · Python · GPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/mrwadams/attackgen) · 个人维护
 
-**基于 LLM 与 MITRE ATT&CK 生成事件响应演练场景的安全测试工具**
+**安全团队用 LLM 生成定制化事件响应演练场景的工具**
 
-面向安全团队的的事件响应测试工具：按用户选择的威胁组织或 ATLAS 案例，结合组织规模与行业信息，通过大语言模型生成定制化事件响应场景，输出 Markdown 下载件、检测与响应报告及 ATT&CK Navigator 层。支持 ATT&CK Enterprise/ICS/ATLAS 三套框架、自定义技术组合、AI 内部威胁场景模板，并提供聊天助手修改场景、MCP server 与 agent skill 供 agentic 客户端调用。模型调用统一经 LiteLLM 路由；需用户自备各模型提供商的 API key，场景生成质量依赖所选模型。
+面向安全从业者的事件响应测试工具：基于用户选择的威胁组织、AI 攻击案例与组织规模/行业信息，结合 MITRE ATT&CK（企业/ICS）与 ATLAS 框架生成演练场景，输出 Markdown 场景、检测与响应报告及 ATT&CK Navigator layer。提供聊天助手修改场景、MCP server、多提供商路由（经 LiteLLM 封装）、.env 凭据管理与 Docker 部署，需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按威胁组织、ATLAS 案例或自定义 ATT&CK 技术组合生成事件响应场景
-- 支持 ATT&CK Enterprise/ICS/ATLAS 框架及 AI 增强对手、紫队叙事开关
-- 生成检测策略、分析、日志源与缓解措施的配套报告及 Navigator layer 下载
-- MCP server 与 attackgen-tabletop Agent Skill 供 agentic 客户端调用
+- 基于 ATT&CK/ATLAS 框架与威胁组织选择生成定制场景
+- 支持 AI 内部威胁场景与 AI 增强对手、紫队叙事选项
+- 多 LLM 提供商经 LiteLLM 统一路由，含自定义 OpenAI 兼容端点
+- 提供 MCP server 与攻击面检测报告/Navigator layer 下载
 
 ## 适用场景
 
-- 为紫队桌面推演快速生成针对特定威胁组织的事件响应场景
-- 按本组织规模与行业定制事件响应演练脚本
-- 为场景中的技术生成检测策略与缓解措施清单
-- 通过 MCP 在 agent 客户端中生成与查询演练场景
+- 为紫队演练生成针对性的事件响应桌面推演场景
+- 针对组织行业与规模定制安全演练内容
+- 通过 ATT&CK Navigator 查看场景涉及的技术与检测策略
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L3: AttackGen is a cybersecurity incident response testing tool that leverages the power of large language models and th
 > L29: - Use the OpenAI API, Anthropic API (Claude models), Google AI API, Mistral API, Groq API, or any custom OpenAI-com
-> L30: - Available as a Docker container image for easy deployment.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `d18381e579e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `0ad32dec0293` · [字段定义](../../DATASET.md)*

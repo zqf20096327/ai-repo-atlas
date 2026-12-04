@@ -2,9 +2,9 @@
 
 ⭐ 685 · Python · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Acly/comfyui-tooling-nodes) · 个人维护
 
-**将 ComfyUI 作为外部工具后端的节点与 HTTP API 扩展**
+**让外部工具把 ComfyUI 当后端的节点与 API 扩展**
 
-ComfyUI 自定义节点集合，面向把 ComfyUI 用作后端的外部工具开发者：提供图像收发节点（Base64 嵌入提示词、WebSocket 二进制传输、RAM 缓存上传下载），绕过文件系统交换；区域注意力遮罩节点让提示词只作用于遮罩区域；图像分块节点用于加速扩散并节省显存；另有本地文本翻译（Argos Translate）、NSFW 过滤，以及模型分类查询、翻译、模型上传等 HTTP API 扩展。安装方式为克隆仓库至 custom_nodes 目录。
+为 ComfyUI 提供一组面向外部工具集成的自定义节点与 HTTP/WebSocket API 扩展：通过 base64 或 RAM 缓存直接收发图像，避免文件系统上传/下载的多步流程；提供区域注意力遮罩、图像分块拆分与合并、本地翻译、NSFW 过滤节点，以及模型信息查询、翻译接口和模型上传等 API 端点。以 git clone 放入 ComfyUI custom_nodes 目录的方式安装，重启 ComfyUI 后生效。面向开发外部图像工具的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ ComfyUI 自定义节点集合，面向把 ComfyUI 用作后端的外部工具开
 
 ## 能力要点
 
-- Base64/WebSocket/RAM 缓存三种图像收发机制，无需文件系统上传下载
-- 区域注意力遮罩：多个提示词分别作用于图像不同区域
-- 图像分块与合并节点，加速扩散并节省显存
-- HTTP API：模型分类识别（含 GGUF/SVDQuant 量化检测）、翻译、模型上传
+- base64/RAM 缓存直接收发图像，避免文件系统中转
+- 区域注意力遮罩节点支持任意数量图像区域
+- 分块拆分/合并节点支持按 tile 生成独立工作流
+- HTTP API 扩展：模型信息检测（含 GGUF/SVDQuant 量化）、翻译、模型上传
 
 ## 适用场景
 
-- 为外部工具（如 Photoshop 插件、Web 应用）提供 ComfyUI 后端接口
-- 大图生成时用分块处理降低显存占用
-- 多区域分别提示词控制的图像生成
-- 工具内集成多语言提示词翻译与 NSFW 过滤
+- 在外部工具中直接调用 ComfyUI 生成与返回图像
+- 大图分块处理以减少 VRAM 占用
+- 对图像提示词做多语言混合输入与本地翻译
 
 ## 场景标签
 
@@ -39,7 +38,8 @@ ComfyUI 自定义节点集合，面向把 ComfyUI 用作后端的外部工具开
 ## 证据(README 行号)
 
 > L3: Provides nodes and API geared towards using ComfyUI as a backend for external tools.
-> L187: ### GET /api/etn/model_info/{folder_name}
+> L14: ComfyUI exchanges images via the filesystem. This requires a
+> L299: ## Installation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `64573edc3eab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `951c33eb8a8d` · [字段定义](../../DATASET.md)*

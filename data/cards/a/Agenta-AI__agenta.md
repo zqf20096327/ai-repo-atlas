@@ -2,9 +2,9 @@
 
 ⭐ 4,961 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
 
-**团队协作构建与运行 AI agent 和自动化的开源工作区**
+**团队协作构建 AI agent 与自动化的开源工作区**
 
-开源的多用户 agent 工作区：用户通过对话构建专用 agent，连接应用与工具（MCP、Composio 超 1,000 个应用），设置权限与触发条件，agent 可按计划或事件自动运行并保留运行轨迹与成本记录。支持在 Slack、Telegram、WhatsApp 中与 agent 交互，agent 各自拥有沙箱、浏览器与文件系统，可互相调用组成团队。提供 Cloud 托管与自托管两种方式，MIT 许可。明确面向 IT、GTM、HR、法务、财务、支持等团队工作场景，而非写代码的开发环境。
+开源的 agent 工作区：用户通过对话构建可自动执行工作的 agent，连接其所需的应用（MCP、Composio 集成 1,000+ 应用），并可通过反馈迭代。agent 可在 Web 应用中使用，也可在 Slack、Telegram、WhatsApp 中对话；支持按计划或事件触发的自动化、多用户角色与权限控制、会话沙箱隔离、每次运行的追踪与成本记录、agent 间协作与技能库。MIT 许可，提供 Cloud 版与自托管路径。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 通过聊天构建 agent，支持多用户共享与角色权限设置
-- 每次运行可追踪（traced）并记录成本，会话沙箱隔离
-- 通过 MCP 或 Composio 连接 Gmail、Slack、Notion、GitHub 等 1,000+ 应用
-- 支持 Claude Code、Pi、Codex 等 harness，可用自有订阅或 Ollama 自托管模型
+- 通过聊天构建 agent，非技术人员可参与
+- 多用户共享：角色、权限、会话分享，运行有追踪与成本记录
+- 每个 agent 配浏览器与文件系统沙箱
+- 定时/事件触发自动化，agent 保留记忆并自建技能
 
 ## 适用场景
 
-- 让团队在 Slack 里共享使用自动化 agent 处理销售线索
-- 设定时任务定期生成竞品跟踪摘要发送到 Gmail
-- 自托管在自有服务器上，用自有模型和数据运行 agent
+- 为 IT 运维、GTM、HR、法务、财务、支持等团队工作构建共享 agent
+- 在 Slack/WhatsApp/Telegram 中直接与团队 agent 对话
+- 将重复性工作（如每周竞品跟踪）设为定时自动化
+- 自托管并在自有模型与数据上运行 agent
 
 ## 场景标签
 
-`工作流自动化` `LLM 可观测性` `多智能体` · 领域:Agent 开发
+`工作流自动化` `LLM 可观测性` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L59: Agenta is an open-source workspace where you build specialized agents that automate and augment your work.
-> L65: For recurring work, you can create automations. Your agents run on a schedule or when an event occurs in a connecte
-> L105: 5. **Auditable.** Every run is traced. Every cost is tracked.
+> L103: 3. **Controllable, with you in the loop.** You set exact permissions per agent: which tools it can use, and whethe
+> L123: **Integrations.** Connect your agents through MCP, or to more than 1,000 apps through Composio, including Gmail, S
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `c37eabc862c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `aabddbeb370d` · [字段定义](../../DATASET.md)*

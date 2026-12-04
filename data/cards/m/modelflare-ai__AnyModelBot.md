@@ -2,9 +2,9 @@
 
 ⭐ 5,333 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/modelflare-ai/AnyModelBot) · [官网](https://anymodel.bot/) · 组织维护 · 中文 README
 
-**本地优先的多模型 AI 机器人桌面应用，经微信/飞书可达**
+**本地优先的开源 AI 机器人团队：接任意模型，微信/飞书可达**
 
-运行在 Windows/macOS/Linux 上的 AI 机器人团队应用：每个机器人有独立人设、默认模型、工作区与记忆，可读写文件、在沙箱执行命令、经授权操作桌面，写工作区之外需审批。模型经 Modelflare 按量付费，或用官方 API Key 直连厂商；可接入微信、飞书、Telegram、Slack、Discord。支持后台任务、定时规则、预算控制、群聊与技能导入。安装包含签名与公证；源码构建需 Node.js 22.13+ 与 Go 1.26.8+。
+运行在 Windows/macOS/Linux 桌面端的 AI 机器人应用：每个机器人有独立人设、默认模型、工作区和记忆，可读写文件、沙箱执行命令、授权后操作桌面，并通过微信、飞书、Telegram、Slack、Discord、WhatsApp 接入聊天。数据（对话、记忆、API Key）存本地 SQLite 与 Markdown；模型经 Modelflare 按量付费或用官方 API Key 直连。内置后台任务、定时规则、审批卡片与预算控制，自带多个现成 Bot（尽调、PPT、影视等）。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 机器人具备三档权限（只读/工作区/完全）与审批卡片机制
-- 支持 OpenAI、Anthropic、Gemini、DeepSeek 等 10 家官方 API 直连或经 Modelflare 统一接入
-- 后台任务、定时规则、预算与免打扰等主动消息控制
-- 内置 Cua Driver 电脑操作与图片/视频生成
+- 多机器人团队：各自人设、模型、工作区、记忆与三档权限
+- 接入微信、飞书、Telegram、Slack、Discord、WhatsApp 六个聊天渠道
+- 后台任务、定时规则、预算控制与审批卡片机制
+- 电脑操作（Cua Driver）、图片视频生成、SKILL.md 技能导入
 
 ## 适用场景
 
-- 在微信或飞书里随时联系自己的 AI 机器人处理任务
-- 让机器人定时检查信息并在满足条件时通知我
-- 让机器人在授权范围内整理本地文件、生成 PPT 和研报
+- 让机器人在本机整理文件、生成报告并发回微信
+- 设定时规则定时查看价格并在达到条件时通知我
+- 在飞书里给团队部署一个可对话的 AI 机器人
+- 用现成 Bot 做尽调简报或 PPT
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `GUI 自动化` `视频生成` · 领域:效率与自动化
+`聊天机器人` `AI 助手` `GUI 自动化` `视频生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L46: AnyModelBot 是跑在 Windows / macOS / Linux 上的 AI 机器人团队。每个机器人有自己的人设、默认模型、工作区和记忆；可在应用内聊天，也可接入微信、飞书、Telegram、Slack、Discor
-> L216: - **或者用自己的官方 API Key。** 支持 OpenAI、Anthropic、Google Gemini、xAI、DeepSeek、Kimi、GLM、Qwen、MiniMax 和 Mistral。Key 只存在你的设备
+> L48: 对话、记忆、文件和 API Key 留在你的设备上。模型可走 Modelflare（登录后按用量付费），或使用自己的官方 API Key 直连厂商。AnyModelBot 本身没有订阅费。
+> L219: - **或者用自己的官方 API Key。** 支持 OpenAI、Anthropic、Google Gemini、xAI、DeepSeek、Kimi、GLM、Qwen、MiniMax 和 Mistral。Key 只存在你的设备
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `7d180c91603a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `b68fb60ae735` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # microsoft/FLAML
 
-⭐ 4,426 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/FLAML) · [官网](https://microsoft.github.io/FLAML/) · 组织维护 · 中文 README
+⭐ 4,426 · Jupyter Notebook · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/FLAML) · [官网](https://microsoft.github.io/FLAML/) · 组织维护
 
-**轻量 AutoML 与超参数优化 Python 库，低算力选出可用模型**
+**面向开发者的轻量级 AutoML 与超参数调优 Python 库**
 
-微软开源的机器学习自动化库：在资源约束下自动完成分类/回归任务的模型选择与超参数优化，以 scikit-learn 风格 estimator 三行代码即可启动；也可作为 XGBoost/LightGBM/Random Forest 等的通用调优工具，支持自定义评估函数调优、zero-shot AutoML（按训练数据自动设超参）及大搜索空间与异构评估成本场景。研究来自微软研究院及多所大学，另有 ML.NET 的 .NET 实现。AutoGen 模块已移出。要求 Python >= 3.10 且 < 3.14。
+FLAML 是一个轻量级 Python 库，用于机器学习与 AI 操作的自动化：对分类、回归等常见任务在资源约束下进行模型选择与超参数优化，也可作为通用调优工具用于自定义函数、基础模型推理超参数、MLOps/LMOps 流水线配置。提供 scikit-learn 风格的估计器接口、zero-shot AutoML 默认超参设置，由微软研究院等多机构研究支撑，另有 ML.NET 中的 .NET 实现。支持 Python 3.10-3.14，autogen 模块已移出至独立仓库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AutoML 引擎可作 scikit-learn 风格 estimator，三行代码完成分类/回归
-- 对 XGBoost/LightGBM/自定义 learner 做快速超参数调优
-- zero-shot AutoML：沿用 lightgbm/xgboost 训练 API，超参按训练数据自动设置
-- 支持大搜索空间、异构评估成本与复杂约束/提前停止的调优
+- scikit-learn 风格估计器接口，三行代码运行 AutoML
+- 支持通用超参数调优，可处理异构评估成本与复杂约束/提前停止
+- zero-shot AutoML：沿用 lightgbm/xgboost 训练 API 自动设定超参
+- ML.NET 提供 .NET 实现
 
 ## 适用场景
 
-- 我用表格数据快速训练一个分类或回归模型
-- 给 XGBoost/LightGBM 或自定义模型做超参数优化
-- 在算力预算有限时自动选取可用模型
+- 对自定义数据快速完成分类/回归的模型选择与调参
+- 为 XGBoost、LightGBM、随机森林等做快速超参数调优
+- 对自定义函数或计算实验配置做通用调优
+- 在 MLOps/LMOps 流水线中做经济高效的配置搜索
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+ · 领域:机器学习/AutoML
 
 ## 证据(README 行号)
 
 > L17: FLAML is a lightweight Python library for efficient automation of machine
-> L22: - For common machine learning tasks like classification and regression, it quickly finds quality models for user-pr
-> L55: automl.fit(X_train, y_train, task="classification")
+> L21: - FLAML enables economical automation and tuning for ML/AI workflows, including model selection and hyperparameter 
+> L23: - It supports fast and economical automatic tuning (e.g., inference hyperparameters for foundation models, configur
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `36fbe767fd1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `73134f1cbce2` · [字段定义](../../DATASET.md)*

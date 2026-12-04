@@ -1,10 +1,10 @@
 # ronak-create/FableCut
 
-⭐ 841 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
+⭐ 841 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护 · 中文 README
 
-**AI agent 可驱动的浏览器视频编辑器，时间线即 JSON**
+**浏览器内视频剪辑器，可被 AI agent 经 JSON/MCP/REST 驱动**
 
-在浏览器中运行的 Premiere 风格非线性视频编辑器，把整个时间线暴露为一份 project.json，可通过 UI、手写 JSON 或 MCP/REST 由 AI agent 编辑，界面通过 server-sent events 实时热刷新，人与 agent 可同时编辑同一时间线；agent 的每次修改独立成撤销步骤，并有 Versions 版本历史与强制确认机制。功能覆盖轨道管理、混音与 LUFS、转场、字幕、转录（浏览器内 Whisper）、降噪、节拍对齐等。零 npm 依赖，一条 node server.js 启动。
+运行在浏览器中的非线性的、Premiere 风格视频编辑器，把整个时间线暴露为一个 project.json 文档：媒体、片段、轨道、特效、关键帧与转场均可编辑，浏览器 UI 通过 server-sent events 约 150 ms 热重载。零 npm 依赖，一条 node server.js 启动。AI agent（Claude Code、Claude Desktop 或任何支持 MCP/REST 的程序）可通过工具修改时间线，agent 的每次编辑是独立的撤销步骤，并提供 Versions 版本回滚。功能含多轨剪辑、音频混音/降噪、转写（本地 Whisper）、字幕、Reframe、静音删除、节拍对齐等。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- project.json 作为接口，任何能写 JSON 的进程都可编辑视频
-- MCP + REST 双协议供 Claude Code/Claude Desktop 等 agent 驱动
-- agent 编辑独立撤销步骤与自动版本保存机制
-- 浏览器内 Whisper 转录，音频不离开本机
+- 整个项目文件为 JSON 文档，agent 与人可同时编辑同一时间线
+- 提供 MCP 工具（fablecut_patch_project、fablecut_auto_duck、fablecut_transcribe 等）
+- 浏览器内 Whisper 转写与文本化剪辑，音频不出本机
+- agent 编辑独立撤销 + Versions 自动版本回滚
 
 ## 适用场景
 
-- 让 agent 从长视频自动剪出短视频片段
-- 人机协同剪辑，同一时间线实时协作
-- 基于转录文本删词剪口播内容
-- 播客清理、对齐节拍剪辑等重复流程固化
+- 让 AI agent 按指令剪辑视频，人在浏览器里实时查看并撤销
+- 把长播客/访谈一键切成竖屏短视频与字幕
+- 浏览器内完成混音、降噪、转写等多轨剪辑工作
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:视频/创作工具
 
 ## 证据(README 行号)
 
+> L3: **A browser video editor that AI agents can drive.**
 > L20: FableCut is a Premiere-style non-linear video editor that runs entirely in your
-> L22: from the UI, or let an AI agent (Claude Code, Claude Desktop, or anything that
-> L26: Zero npm dependencies. One `node server.js`. That's it.
+> L32: Most "AI video" tools hide the edit behind an API. FableCut flips that: the
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `d1b0b9fcaa7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `12485fac8a93` · [字段定义](../../DATASET.md)*

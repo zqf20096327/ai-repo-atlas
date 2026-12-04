@@ -2,9 +2,9 @@
 
 ⭐ 2,190 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/alfredfrancis/ai-chatbot-framework) · 个人维护
 
-**自托管团队 AI 助手：每人一个带私有沙盒电脑的 agent**
+**自托管团队 AI agent 平台：每人一个带私有沙箱电脑的助手**
 
-自托管的多用户 AI agent 平台。版本 2 由意图/实体 NLU 聊天机器人构建器重建为 agent（旧代码留在 git 历史）。面向想直接干活的用户：输入需求后 agent 读取文件、运行代码、调用应用。机制包括：每用户一个 Docker 沙盒（持久 /workspace、资源限制、无 Linux capabilities）、四工具 agent 循环、子 agent 并行、纯文件记忆（context.md/memory.md）、Agent Skills 格式技能（11 个内置）、MCP 应用连接、定时任务。默认模型 Claude，可换任意 LangChain chat provider。依赖 PostgreSQL/Redis/Caddy，支持水平扩展；公开部署前需按文档准备 gVisor 等主机安全配置。
+自托管的 agent 应用（Version 2 由 intent/entity NLU 聊天机器人构建器重构而来）：每个用户获得一个 Docker 沙箱作为私有电脑，agent 通过 read/write/edit/bash 四个工具读写文件、运行代码、连接应用并执行定时任务。模型默认 Claude，可换用 OpenAI、Ollama、OpenRouter、vLLM、LiteLLM 等 LangChain chat provider，用户可自带 key。支持子 agent 并行、文件式记忆（context.md/memory.md）、Agent Skills 格式技能、MCP 应用连接（Linear/Notion/Jira 等一键配置）与 Agent Client Protocol WebSocket 协议。部署依赖 Docker、PostgreSQL 与 Caddy，多副本需 Redis；Kubernetes 提供 Helm chart。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每用户一个 Docker 沙盒，含持久 /workspace 与资源限制
-- 四工具 agent 循环（read/write/edit/bash）与并行子 agent
-- 纯文件记忆 context.md/memory.md，agent 每轮读取并自行编辑
-- MCP 应用连接（Linear/Notion/Jira 等一键配置）与 Agent Client Protocol
+- 每用户独立 Docker 沙箱（gVisor、非 root、egress 防火墙）与持久 /workspace
+- 四个工具的 agent loop、并行工具调用、后台命令与 steering（工作中可插话）
+- 文件式记忆 context.md/memory.md，后台任务定期从聊天更新记忆与技能
+- MCP 应用连接与 Agent Client Protocol WebSocket 开放协议
 
 ## 适用场景
 
-- 团队自托管每人一个私有助手，数据留在自己服务器
-- 让 agent 读写文件、跑代码并连接 Notion/Jira 等应用
-- 用定时任务每天固定时间自动跑提示词
+- 团队自托管，为每个成员提供可读写文件、跑代码的私人助手
+- 让 agent 连接 Linear/Notion/Jira 等工具并执行定时任务
+- 通过编辑器和自有应用经 WebSocket 协议接入同一 agent
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `e43ea93c83fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `3ef7eb008603` · [字段定义](../../DATASET.md)*

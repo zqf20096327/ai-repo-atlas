@@ -4,7 +4,7 @@
 
 **Milvus 向量数据库的 Java 客户端 SDK**
 
-为 Java 应用提供连接与操作 Milvus 向量数据库的 SDK，提供 MilvusClientV2 客户端与连接配置。通过 Maven Central 分发，兼容 Milvus 2.0 至 3.0.x 各版本。自 v2.5.2 起拆分为 milvus-sdk-java 与 milvus-sdk-java-bulkwriter 两个包，BulkWriter 因依赖较多可按需引入。另提供 Spring Boot starter（Java 17+）自动配置客户端，支持可选的 zstd gRPC 压缩。要求 Java 8 或更高，依赖 SLF4J 记录日志。
+面向 Java 开发者提供连接与操作 Milvus 向量数据库的客户端 SDK，通过 Maven 或 Gradle 引入依赖即可使用，要求 Java 8 及以上。README 给出 SDK 与 Milvus 各版本（2.0 至 3.0.x）的兼容对照表；自 v2.5.2 起拆分为 milvus-sdk-java 与 milvus-sdk-java-bulkwriter 两个包；另提供 Spring Boot Starter 自动配置 MilvusClientV2，可选启用 zstd gRPC 压缩。SLF4J 为日志所需依赖，examples 目录提供示例代码。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 提供 MilvusClientV2 客户端与 ConnectConfig 连接配置
-- v2.5.2 起拆分出独立的 BulkWriter 包
-- 提供 Spring Boot starter 自动配置 MilvusClientV2
-- 支持可选 zstd gRPC 压缩（需服务端支持）
+- Maven Central 发布，Maven/Gradle 三种方式引入依赖
+- SDK 与 Milvus 2.0–3.0.x 版本兼容对照表
+- v2.5.2 起拆分出独立 bulkwriter 包
+- Spring Boot Starter 从 milvus.* 属性自动配置客户端
 
 ## 适用场景
 
-- 在 Java 项目中通过 Maven/Gradle 接入 Milvus
-- Spring Boot 应用自动装配 Milvus 客户端
-- 批量导入数据时按需引入 BulkWriter 包
+- 在 Java 应用中读写 Milvus 向量数据库
+- Spring Boot 项目集成 Milvus 客户端
+- 批量导入数据到 Milvus（BulkWriter）
 
 ## 场景标签
 
- · 领域:数据库/向量检索基础设施
+ · 领域:数据库/基础设施
 
 ## 证据(README 行号)
 
+> L1: # Milvus Java SDK
 > L5: Java SDK for Milvus. To contribute to this project, please read our contribution guidelines first.
 > L79: For Spring Boot applications (Java 17+), the `milvus-sdk-java-spring-boot-starter` package auto-configures a `Milvu
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `82b94e2f3758` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `4695fd548ca4` · [字段定义](../../DATASET.md)*

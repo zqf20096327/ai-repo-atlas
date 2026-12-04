@@ -2,9 +2,9 @@
 
 ⭐ 484 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/songshikang0111/awesome-REA-cases) · 个人维护 · 中文 README
 
-**AI 辅助逆向工程案例聚合清单（3099 条，每 4 小时更新）**
+**AI 辅助逆向工程案例集：3264 条策展条目供查阅**
 
-聚合 AI 辅助逆向工程（REA）项目、实验与想法的策展清单，覆盖游戏保存、设备互操作、行为保持的应用重建等方向，共 3099 条，按游戏保存/硬件互操作/应用与客户端/算法恢复四类组织，每日更新 6 次。条目为原创摘要加公开链接，标注来源日期、证据边界与状态（如 Unverified here / In progress），声明未经独立复现，含失败尝试与作者更正。维护者自称非官方集合，原创内容采用 MIT 许可。
+收录 AI 辅助逆向工程项目、实验与想法的清单，覆盖设备互操作、行为保持式应用重建与游戏保存，也收录失败尝试与作者更正。条目按游戏保存、硬件互操作、应用客户端、算法恢复四类组织，每六小时更新一次，每条记录来源日期与证据边界，并注明未经独立复现。以链接与摘要形式提供，本身不安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3099 条案例按 4 个类别组织，每日更新 6 次
-- 每条记录来源日期、证据边界与验证状态标注
-- 收录失败尝试与作者更正，非仅成功案例
-- 提供英文/简体中文双语页面
+- 3264 条案例按 4 个类别组织
+- 每 6 小时自动更新一次
+- 收录失败尝试并标注证据状态（如 Unverified here / In progress）
+- 提供中英双语入口
 
 ## 适用场景
 
-- 查找用编码 agent 做驱动、固件、老游戏重建的参考案例
-- 了解 REA（通过 CLI/MCP 连接逆向工具）的应用范围
-- 评估他人公开的 AI 逆向项目报告及其验证边界
+- 查找 AI 辅助逆向工程的参考案例
+- 调研设备互操作与驱动重建思路
+- 了解游戏保存类项目的方法与证据
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperabi
-> L11: # 3099 cases & projects
-> L69: **Unofficial collection.** Original summaries and public links only; no proprietary software, game assets, keys, or
+> L11: # 3264 cases & projects
+> L59: **View all cases →** · Contribute (中文) · Maintenance (中文)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `c27e08e400ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `9f1baa3bb58e` · [字段定义](../../DATASET.md)*

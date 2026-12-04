@@ -2,9 +2,9 @@
 
 ⭐ 614 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
 
-**把 Databricks Unity Catalog 表转成知识图谱并以 MCP 提供给 AI agent**
+**Databricks 企业用户：把 Unity Catalog 表变成知识图谱并通过 MCP 供 agent 使用**
 
-以 Databricks App 形式部署的企业知识图谱工具：从 Unity Catalog 导入表元数据，经本体设计（可视化画布、AI 向导或导入 OWL/FIBO/CDISC 等标准）、LLM 自动生成 R2RML SQL 映射、增量物化三元组四个步骤构建图谱，支持 OWL 2 RL 推理、SWRL 规则与 SHACL 校验、SPARQL/GraphQL 查询与可视化探索，并通过 MCP 向 Cursor、Claude Desktop 等发布图谱工具。提供 No LLM 严格退出模式，此时确定性推理与校验仍可用；域有版本与评审生命周期管理。
+以 Databricks App 形式部署的应用，将 Unity Catalog 表转化为可探索、可查询的知识图谱。四步流水线：导入元数据、LLM 生成本体（OWL/R2RML）、自动生成 SQL 映射、物化三元组，每一步也可走手动流程。基于 OWL 2 RL、SWRL、SHACL 做推理与校验，支持 Lakebase/Lakehouse/Neo4j 图引擎，并提供版本化治理流程（DRAFT/IN-REVIEW/PUBLISHED）。支持域级 No LLM 严格退出模式，此时确定性推理与校验仍可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四步流程（导入元数据→生成本体→自动映射→同步）构建知识图谱，另有手动全程工作流
-- 以 MCP 发布域工具，可按域配置暴露内容，含仅本体域
-- OWL 2 RL 推理、SWRL 规则、SHACL 校验与 Louvain 等社区发现
-- 可插拔图引擎：Lakebase/Lakehouse/Neo4j/无后端，按域选择
+- LLM 驱动的本体生成与自动映射，输出 W3C R2RML
+- OWL 2 RL 推理、SWRL 规则与 SHACL 数据质量校验
+- 通过 MCP 将知识图谱发布给 Cursor、Claude Desktop 等 agent，可按域配置发布内容
+- 域版本生命周期治理：状态机、单编辑者锁定、追加式审计
 
 ## 适用场景
 
-- 把 Lakehouse 业务表建成可探索、可查询的知识图谱
-- 让 LLM agent 通过 MCP 查询有治理的业务语义
-- 导入并定制 FIBO、HL7 FHIR 等行业标准本体
-- 对实体执行 SHACL 数据质量检查与业务规则
+- 把 Lakehouse 里的业务表整理成带语义的知识图谱
+- 让企业内 AI agent 通过 MCP 查询有治理的业务语义
+- 导入 FIBO、CDISC、HL7 FHIR 等行业标准本体并映射到自有数据
+- 在不上 RDF 专业团队的前提下做图谱查询与 cohort 发现
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L117: Selecting **No LLM** is a strict domain-level opt-out. LLM actions remain
-> L161: ### Publish to AI agents (MCP)
+> L87: **OntoBricks closes that gap.** It is a Databricks-native app that turns Unity
+> L104: - **Built for the AI era.** Publish any domain to LLM agents over the Model
+> L129: Selecting **No LLM** is a strict domain-level opt-out. LLM actions remain
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `ad7a5cf870cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `631af739336e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 581 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
 
-**给开发者的本地优先 AI 长任务收件箱**
+**给开发者的本地优先 AI 长任务收件箱，异步运行与审批**
 
-本地优先的 AI 长时间任务管理工具：任务在客户端离开或断开后仍持续运行，完成的工作进入 Unread 队列，需要人工审批的决策进入 Action 队列。支持 cron/webhook 触发、检查点恢复、技能子代理委派、人审门控与本地文件夹显式授权。以 Electron 桌面、浏览器 Web 与终端 CLI 三种形态连接同一 api-server（Hono），图引擎基于 LangGraph，运行需 Node.js 24+。由 Amazon 开发，Apache 2.0 许可发布。
+一款本地优先的收件箱式桌面应用，用于启动、调度和跟踪长时间运行的 AI 任务：任务在离开会话或断开连接后继续运行，完成的工作进入 Unread 队列，需要人工决策的审批请求进入 Action 队列。支持 Electron 桌面、浏览器与终端 CLI 三种前端，均通过 HTTP/SSE 连接 api-server；带检查点恢复、cron/webhook 触发、MCP 服务器与 Agent Skills 扩展、本地文件夹显式授权。需 Node.js 24+，api-server 须配置至少一个模型提供商。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 断开连接后代理仍继续运行，检查点恢复会话
-- Unread/Action 双队列组织完成工作与待审批决策
-- 支持 Bedrock/Anthropic/Gemini/OpenAI/Ollama 等多家模型接入
-- MCP 服务器与 Agent Skills 插件扩展机制
+- Unread/Action 双队列管理异步 AI 任务与人工审批
+- 检查点运行可跨客户端断连恢复，支持 cron/webhook 触发
+- 支持 Amazon Bedrock、Anthropic、Gemini、Ollama 等 14 个提供商
+- MCP 服务器与 Agent Skills/插件扩展机制
 
 ## 适用场景
 
-- 启动长时 AI 任务后离开，回来查看结果与待审批项
-- 通过 cron 或 webhook 触发无人值守任务
-- 按文件夹组织多线程 AI 工作并保留全局队列
+- 发起长时 AI 任务后离开，回来查看结果与待审批项
+- 在桌面收件箱中集中管理多个 AI agent 会话
+- 通过 Skills 将任务委派给工具范围内的子 agent
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:AI 工作流/Agent 基础设施
 
 ## 证据(README 行号)
 
 > L5:  A local-first inbox for long-running AI work.
-> L99: A running api-server needs access to at least one model provider; HTTP clients
-> L154: The production graph engine is isolated to `packages/runtime-langgraph`;
+> L27: Agents keep working when you navigate away or disconnect; only the api-server
+> L141: apps/        api-server (Hono) | cli | desktop-shell (Electron) | web (React)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c2919a0a3e22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `50cd73d415ce` · [字段定义](../../DATASET.md)*

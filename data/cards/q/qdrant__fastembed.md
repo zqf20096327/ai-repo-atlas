@@ -2,9 +2,9 @@
 
 ⭐ 3,322 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/qdrant/fastembed) · [官网](https://qdrant.github.io/fastembed/) · 组织维护
 
-**轻量 Python 嵌入生成库：文本/图像/多模态向量与重排**
+**轻量 Python 嵌入生成库：文本/图像/多模态向量化与重排**
 
-基于 ONNX Runtime 的 Python 嵌入生成库，无需 GPU 与 PyTorch 依赖，可在 AWS Lambda 等 serverless 环境运行。支持稠密文本嵌入、稀疏嵌入（SPLADE++）、Late Interaction 模型（ColBERT）、图像嵌入、多模态 ColPali 以及交叉编码重排器，并支持接入列表外自定义模型与 GPU 运行（需另装 fastembed-gpu 包）。默认模型为 MTEB 排行榜中的 Flag Embedding，支持 query/passage 前缀。与 Qdrant 客户端提供集成安装方式。
+基于 ONNX Runtime 的 Python 嵌入生成库，无需 GPU 即可运行，不下载 PyTorch 依赖。提供稠密文本嵌入、稀疏嵌入（SPLADE++）、Late interaction 模型（ColBERT）、图像嵌入、ColPali 多模态嵌入及交叉编码重排器；支持加载列表外模型与查询/段落前缀。提供 fastembed-gpu 包以启用 GPU，并支持 Apple Silicon 上通过 CoreML 运行 TextEmbedding。与 Qdrant 客户端配合使用的安装路径亦在文档中给出。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 基于 ONNX Runtime，无需 GPU 与 PyTorch 大体积依赖
-- 支持稠密、稀疏（SPLADE++）、Late Interaction（ColBERT）、图像与多模态（ColPali）嵌入
-- 提供交叉编码重排器（TextCrossEncoder）
-- 支持加载受支持列表之外的自定义模型（ModelSource/PoolingType）
+- 支持稠密/稀疏/Late interaction/图像/多模态嵌入及重排器
+- 基于 ONNX Runtime，不依赖 PyTorch，可运行于 serverless 环境
+- 可选 fastembed-gpu 包支持 CUDA GPU 与 Apple Silicon CoreML
+- 支持加载模型列表之外的模型
 
 ## 适用场景
 
-- 为检索增强生成（RAG）流程批量生成文档与查询向量
-- 为向量数据库（如 Qdrant）构建检索索引
-- 在无 GPU 的 serverless 环境中生成嵌入
-- 对检索结果做交叉编码重排
+- 为检索与 RAG 流程生成文本向量
+- 为图像与文档页面生成多模态嵌入
+- 在无 GPU 的 serverless 环境中运行嵌入生成
 
 ## 场景标签
 
@@ -39,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: FastEmbed is a lightweight, fast, Python library built for embedding generation. We support popular text models. Ple
-> L9: 1. Light: FastEmbed is a lightweight library with few external dependencies. We don't require a GPU and don't downlo
 > L35: Fastembed supports a variety of models for different tasks and modalities.
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `033ef5854bf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `2cbe30226d96` · [字段定义](../../DATASET.md)*
